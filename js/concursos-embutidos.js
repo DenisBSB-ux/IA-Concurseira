@@ -9275,5 +9275,878 @@ const CONCURSOS_EMBUTIDOS = [
     }
    }
   ]
+ },
+ {
+  "id": "bcb-2024-analista-pre",
+  "embutido": true,
+  "preEdital": true,
+  "nome": "BCB 2024 — Analista do Banco Central",
+  "orgao": "Banco Central do Brasil (BCB)",
+  "cargo": "Analista do Banco Central — Economia e Finanças",
+  "banca": "Cebraspe",
+  "data": "2024-05-19",
+  "rotulo": "19/05/2024 (edital nº 1/2024, usado como pré-edital; objetivas de manhã e discursivas à tarde)",
+  "link": "http://www.cebraspe.org.br/concursos/bcb_24",
+  "remuneracao": "R$ 20.924,80 (subsídio)",
+  "vagas": "50 imediatas por área (37 ampla, 3 PcD, 10 pretos e pardos) e cadastro até 150 aprovados por área",
+  "itens": [
+   [
+    "Edital",
+    "Nº 1 – BCB, de 15/01/2024 (Cebraspe). Pré-edital: referência para o próximo concurso do cargo."
+   ],
+   [
+    "Cargo",
+    "Analista do Banco Central, Classe A, Padrão I. Áreas: Economia e Finanças; Tecnologia da Informação. Regime: Lei nº 8.112/1990."
+   ],
+   [
+    "Requisito",
+    "Diploma de nível superior em qualquer área de formação"
+   ],
+   [
+    "Jornada",
+    "40 horas semanais"
+   ],
+   [
+    "Fases",
+    "1ª etapa: objetivas (eliminatória e classificatória), discursivas (eliminatória e classificatória), sindicância de vida pregressa (eliminatória) e títulos (classificatória). 2ª etapa: Programa de Capacitação (Procap)."
+   ],
+   [
+    "Objetivas",
+    "P1 (básicos, 60 itens) e P2 (específicos, 70 itens), certo/errado; 3h30; manhã"
+   ],
+   [
+    "Pontuação",
+    "+1,00 por acerto e −0,50 por erro. Eliminado com menos de 10 pontos na P1, menos de 21 na P2 ou menos de 36 no conjunto"
+   ],
+   [
+    "Observação",
+    "Noções de lógica e estatística e Fundamentos de macro e microeconomia foram separadas em menus próprios; o edital dá os itens ao conjunto, aqui divididos em partes iguais (estimativa). Atualidades é só da discursiva."
+   ]
+  ],
+  "materias": [],
+  "comuns": [
+   "Língua Portuguesa",
+   "Raciocínio Lógico",
+   "Estatística",
+   "Direito Administrativo",
+   "Fundamentos de Macroeconomia",
+   "Fundamentos de Microeconomia"
+  ],
+  "qtdComuns": {
+   "Língua Portuguesa": 25,
+   "Raciocínio Lógico": 5,
+   "Estatística": 5,
+   "Direito Administrativo": 5,
+   "Fundamentos de Macroeconomia": 5,
+   "Fundamentos de Microeconomia": 5
+  },
+  "topicosComuns": {
+   "Língua Portuguesa": [
+    {
+     "n": 1,
+     "t": "Compreensão e interpretação de textos de gêneros variados",
+     "subs": []
+    },
+    {
+     "n": 2,
+     "t": "Reconhecimento de tipos e gêneros textuais",
+     "subs": []
+    },
+    {
+     "n": 3,
+     "t": "Domínio da ortografia oficial",
+     "subs": []
+    },
+    {
+     "n": 4,
+     "t": "Domínio dos mecanismos de coesão textual",
+     "subs": [
+      "4.1 Emprego de elementos de referenciação, substituição e repetição, de conectores e de outros elementos de sequenciação textual.",
+      "4.2 Emprego de tempos e modos verbais."
+     ]
+    },
+    {
+     "n": 5,
+     "t": "Domínio da estrutura morfossintática do período",
+     "subs": [
+      "5.1 Emprego das classes de palavras.",
+      "5.2 Relações de coordenação entre orações e entre termos da oração.",
+      "5.3 Relações de subordinação entre orações e entre termos da oração.",
+      "5.4 Emprego dos sinais de pontuação.",
+      "5.5 Concordância verbal e nominal.",
+      "5.6 Regência verbal e nominal.",
+      "5.7 Emprego do sinal indicativo de crase.",
+      "5.8 Colocação dos pronomes átonos."
+     ]
+    },
+    {
+     "n": 6,
+     "t": "Reescrita de frases e parágrafos do texto",
+     "subs": [
+      "6.1 Significação das palavras.",
+      "6.2 Substituição de palavras ou de trechos de texto.",
+      "6.3 Reorganização da estrutura de orações e de períodos do texto.",
+      "6.4 Reescrita de textos de diferentes gêneros e níveis de formalidade."
+     ]
+    }
+   ],
+   "Raciocínio Lógico": [
+    {
+     "n": 1,
+     "t": "Raciocínio lógico",
+     "subs": [
+      "1.1 Estruturas lógicas.",
+      "1.2 Lógica de argumentação: analogias, inferências, deduções e conclusões.",
+      "1.3 Lógica sentencial (ou proposicional). 10.3.1 Proposições simples e compostas. 10.3.2 Tabelas-verdade. 10.3.3 Equivalências. 10.3.4 Leis de Morgan; problemas."
+     ]
+    }
+   ],
+   "Estatística": [
+    {
+     "n": 1,
+     "t": "Noções de estatística",
+     "subs": [
+      "1.1 População e amostra.",
+      "1.2 Histogramas e curvas de frequência.",
+      "1.3 Medidas de posição: média, moda, mediana e separatrizes.",
+      "1.4 Medidas de dispersão absoluta e relativa.",
+      "1.5 Probabilidade condicional, independência.",
+      "1.6 Variável aleatória e funções de distribuição."
+     ]
+    }
+   ],
+   "Direito Administrativo": [
+    {
+     "n": 1,
+     "t": "Administração pública: princípios básicos",
+     "subs": [
+      "1.1 Administração direta e indireta."
+     ]
+    },
+    {
+     "n": 2,
+     "t": "Poderes administrativos",
+     "subs": [
+      "2.1 Espécies de poder: hierárquico, disciplinar, regulamentar, de polícia e normativo.",
+      "2.2 Uso e abuso do poder."
+     ]
+    },
+    {
+     "n": 3,
+     "t": "Organização administrativa brasileira",
+     "subs": [
+      "3.1 Serviços públicos: conceito e princípios.",
+      "3.2 Autarquias, agências reguladoras, agências executivas, fundações públicas, empresas públicas, sociedades de economia mista."
+     ]
+    },
+    {
+     "n": 4,
+     "t": "Ato administrativo",
+     "subs": [
+      "4.1 Conceito, requisitos e atributos.",
+      "4.2 Comunicação dos atos administrativos.",
+      "4.3 Anulação, revogação e convalidação.",
+      "4.4 Discricionariedade e vinculação."
+     ]
+    },
+    {
+     "n": 5,
+     "t": "Servidores públicos: cargo, emprego e função públicos",
+     "subs": [
+      "5.1 Lei nº 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União) e alterações.",
+      "5.1.1 Disposições preliminares.",
+      "5.1.2 Provimento, vacância, remoção, redistribuição e substituição.",
+      "5.1.3 Direitos e vantagens.",
+      "5.1.4 Regime disciplinar.",
+      "5.1.5 Seguridade social do servidor: aposentadoria e pensão civil.",
+      "5.1.6 Processo administrativo disciplinar."
+     ]
+    },
+    {
+     "n": 6,
+     "t": "Improbidade administrativa",
+     "subs": []
+    },
+    {
+     "n": 7,
+     "t": "Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal (Decreto nº 1.171/1994)",
+     "subs": []
+    },
+    {
+     "n": 8,
+     "t": "Código de Conduta da Alta Administração Federal",
+     "subs": []
+    },
+    {
+     "n": 9,
+     "t": "Lei de conflito de interesses (Lei nº 11.813/2013)",
+     "subs": []
+    },
+    {
+     "n": 10,
+     "t": "Lei de Acesso à Informação (Lei nº 12.527/2011)",
+     "subs": []
+    },
+    {
+     "n": 11,
+     "t": "Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais)",
+     "subs": []
+    }
+   ],
+   "Fundamentos de Macroeconomia": [
+    {
+     "n": 1,
+     "t": "Contas nacionais",
+     "subs": []
+    },
+    {
+     "n": 2,
+     "t": "Agregados monetários",
+     "subs": []
+    },
+    {
+     "n": 3,
+     "t": "Multiplicador monetário, criação e destruição de moeda",
+     "subs": []
+    },
+    {
+     "n": 4,
+     "t": "Contas do sistema monetário",
+     "subs": []
+    },
+    {
+     "n": 5,
+     "t": "Balanço de pagamentos",
+     "subs": []
+    }
+   ],
+   "Fundamentos de Microeconomia": [
+    {
+     "n": 1,
+     "t": "Estrutura de mercado",
+     "subs": [
+      "1.1 Formas de organização da atividade econômica, o papel dos preços, custo de oportunidade e fronteiras das possibilidades de produção."
+     ]
+    },
+    {
+     "n": 2,
+     "t": "Oferta e demanda",
+     "subs": [
+      "2.1 Curvas de indiferença.",
+      "2.2 Restrição orçamentária.",
+      "2.3 Equilíbrio do consumidor.",
+      "2.4 Efeitos preço, renda e substituição.",
+      "2.5 Curva de demanda.",
+      "2.6 Elasticidade da demanda."
+     ]
+    }
+   ]
+  },
+  "cargos": [
+   {
+    "nome": "Analista — Economia e Finanças",
+    "materias": [
+     "Macroeconomia",
+     "Microeconomia",
+     "Finanças",
+     "Estatística e Econometria",
+     "Contabilidade de Instituições Financeiras (COSIF)"
+    ],
+    "qtd": {
+     "Macroeconomia": 18,
+     "Microeconomia": 10,
+     "Finanças": 18,
+     "Estatística e Econometria": 12,
+     "Contabilidade de Instituições Financeiras (COSIF)": 12
+    },
+    "itens": [
+     [
+      "Requisito",
+      "Diploma de nível superior em qualquer área de formação"
+     ]
+    ],
+    "topicos": {
+     "Macroeconomia": [
+      {
+       "n": 1,
+       "t": "Principais modelos macroeconômicos: modelo clássico, modelo novo-keynesiano, modelos de oferta e demanda agregadas; modelos de crescimento; modelos de",
+       "subs": []
+      },
+      {
+       "n": 2,
+       "t": "Política monetária: regras versus discricionariedade; modelos de credibilidade; convencionais e não convencionais; objetivos e instrumentos; regime de",
+       "subs": []
+      },
+      {
+       "n": 3,
+       "t": "Política macroprudencial e estabilidade financeira",
+       "subs": []
+      },
+      {
+       "n": 4,
+       "t": "Política fiscal",
+       "subs": []
+      },
+      {
+       "n": 5,
+       "t": "Modelo de paridade coberta e descoberta de taxa de juros",
+       "subs": []
+      },
+      {
+       "n": 6,
+       "t": "Curva de Phillips, expectativas racionais e inflação",
+       "subs": []
+      },
+      {
+       "n": 7,
+       "t": "Teoria dos ciclos econômicos reais",
+       "subs": []
+      },
+      {
+       "n": 8,
+       "t": "Mercado de trabalho – determinação dos salários no modelo novo-keynesiano e clássico e taxa natural de desemprego",
+       "subs": []
+      }
+     ],
+     "Microeconomia": [
+      {
+       "n": 1,
+       "t": "Teoria do consumidor",
+       "subs": []
+      },
+      {
+       "n": 2,
+       "t": "Análise de concentração e competição",
+       "subs": []
+      },
+      {
+       "n": 3,
+       "t": "Teoria dos jogos e leilões",
+       "subs": []
+      },
+      {
+       "n": 4,
+       "t": "Falhas de mercado: informação assimétrica, seleção adversa e risco moral (moral hazard)",
+       "subs": []
+      },
+      {
+       "n": 5,
+       "t": "Equilíbrio geral, lei de Walras e equilíbrio de Pareto",
+       "subs": []
+      },
+      {
+       "n": 6,
+       "t": "Bem-estar social",
+       "subs": []
+      },
+      {
+       "n": 7,
+       "t": "Economia comportamental",
+       "subs": []
+      }
+     ],
+     "Finanças": [
+      {
+       "n": 1,
+       "t": "Características de operações e instrumentos do mercado financeiro e de capitais",
+       "subs": [
+        "1.1 Títulos emitidos pelo Tesouro Nacional.",
+        "1.2 Títulos de dívida privada.",
+        "1.3 Securitização.",
+        "1.4 Operações compromissadas.",
+        "1.5 Depósito a prazo e depósito interfinanceiro ou interbancário.",
+        "1.6 Ações.",
+        "1.7 Fundos de investimento.",
+        "1.8 Contratos futuros, a termo, swaps e de opções.",
+        "1.9 Derivativos de crédito."
+       ]
+      },
+      {
+       "n": 2,
+       "t": "Eficiência de Mercado",
+       "subs": [
+        "2.1 Tipos de eficiência.",
+        "2.2 Propriedades dos mercados e dos agentes financeiros.",
+        "2.3 Estratégias de investimento."
+       ]
+      },
+      {
+       "n": 3,
+       "t": "Teoria de Carteiras",
+       "subs": [
+        "3.1 Risco e retorno.",
+        "3.2 Seleção de investimentos por média-variância.",
+        "3.3 Diversificação do risco.",
+        "3.4 Fronteira eficiente.",
+        "3.5 Funções de utilidade e aversão ao risco.",
+        "3.6 Ativo livre de risco.",
+        "3.7 Custos de transações."
+       ]
+      },
+      {
+       "n": 4,
+       "t": "Apreçamento de ativos",
+       "subs": [
+        "4.1 Modelo CAPM e suas extensões.",
+        "4.2 Teoria de Apreçamento por Arbitragem (APT)."
+       ]
+      },
+      {
+       "n": 5,
+       "t": "Estrutura a termo de taxas de juros",
+       "subs": [
+        "5.1 Principais teorias.",
+        "5.2 Taxas à vista e a termo.",
+        "5.3 Movimentos nas curvas de juros."
+       ]
+      },
+      {
+       "n": 6,
+       "t": "Renda fixa",
+       "subs": [
+        "6.1 Apreçamento de instrumentos de renda fixa.",
+        "6.2 Gestão de carteiras de renda fixa.",
+        "6.3 Duration e convexidade."
+       ]
+      },
+      {
+       "n": 7,
+       "t": "Riscos dos fatores sociais, ambientais e de governança (ESG)",
+       "subs": []
+      },
+      {
+       "n": 8,
+       "t": "Risco",
+       "subs": [
+        "8.1 Medidas de volatilidade.",
+        "8.2 VaR.",
+        "8.3 Premissas do modelo VaR.",
+        "8.4 Testes de estresse e de cenários."
+       ]
+      }
+     ],
+     "Estatística e Econometria": [
+      {
+       "n": 1,
+       "t": "Distribuições de probabilidade, esperança matemática, momentos, esperança condicionais",
+       "subs": []
+      },
+      {
+       "n": 2,
+       "t": "Lei dos grandes números",
+       "subs": []
+      },
+      {
+       "n": 3,
+       "t": "Inferência: Estimação de parâmetros por ponto e por intervalo de confiança; Testes de hipóteses; Amostragem",
+       "subs": []
+      },
+      {
+       "n": 4,
+       "t": "Regressão simples e múltipla",
+       "subs": []
+      },
+      {
+       "n": 5,
+       "t": "Econometria de séries temporais: Vetor auto regressivo; estacionaridade",
+       "subs": []
+      },
+      {
+       "n": 6,
+       "t": "Econometria de dados em painel: Efeito fixo; Efeito aleatório",
+       "subs": []
+      },
+      {
+       "n": 7,
+       "t": "Processos estocásticos",
+       "subs": []
+      }
+     ],
+     "Contabilidade de Instituições Financeiras (COSIF)": [
+      {
+       "n": 1,
+       "t": "Princípios gerais",
+       "subs": []
+      },
+      {
+       "n": 2,
+       "t": "Instrumentos Financeiros",
+       "subs": [
+        "2.1 Operações Interfinanceiras de Liquidez, Operações com Títulos e Valores Mobiliários e Derivativos.",
+        "2.2 Operações de Crédito.",
+        "2.3 Investimentos Mantidos para Venda."
+       ]
+      },
+      {
+       "n": 3,
+       "t": "Arrendamento mercantil",
+       "subs": []
+      },
+      {
+       "n": 4,
+       "t": "Ativos Não Financeiros Mantidos para Venda",
+       "subs": []
+      },
+      {
+       "n": 5,
+       "t": "Ativo Imobilizado",
+       "subs": []
+      },
+      {
+       "n": 6,
+       "t": "Ativo Intangível",
+       "subs": []
+      },
+      {
+       "n": 7,
+       "t": "Provisões, Passivos Contingentes e Ativos Contingentes",
+       "subs": []
+      },
+      {
+       "n": 8,
+       "t": "Patrimônio Líquido e Remuneração do Capital Próprio",
+       "subs": []
+      },
+      {
+       "n": 9,
+       "t": "Demonstrações Financeiras de Divulgação",
+       "subs": []
+      },
+      {
+       "n": 10,
+       "t": "Conglomerado Prudencial",
+       "subs": []
+      },
+      {
+       "n": 11,
+       "t": "Combinado Cooperativo",
+       "subs": [
+        "11.1 Balancete Cooperativo.",
+        "11.2 Auditoria Cooperativa."
+       ]
+      },
+      {
+       "n": 12,
+       "t": "Grupos de Consórcio",
+       "subs": []
+      },
+      {
+       "n": 13,
+       "t": "Empresas em Liquidação Extrajudicial",
+       "subs": []
+      },
+      {
+       "n": 14,
+       "t": "Auditoria Independente",
+       "subs": []
+      }
+     ]
+    }
+   },
+   {
+    "nome": "Analista — Tecnologia da Informação",
+    "materias": [
+     "Ciência de Dados",
+     "Segurança da Informação",
+     "Engenharia de Software",
+     "Infraestrutura em TI",
+     "Bancos de Dados",
+     "Gestão em TI"
+    ],
+    "qtd": {
+     "Ciência de Dados": 14,
+     "Segurança da Informação": 7,
+     "Engenharia de Software": 24,
+     "Infraestrutura em TI": 17,
+     "Bancos de Dados": 4,
+     "Gestão em TI": 4
+    },
+    "itens": [
+     [
+      "Requisito",
+      "Diploma de nível superior em qualquer área de formação"
+     ]
+    ],
+    "topicos": {
+     "Ciência de Dados": [
+      {
+       "n": 1,
+       "t": "Aprendizado de Máquina",
+       "subs": []
+      },
+      {
+       "n": 2,
+       "t": "Deep learning",
+       "subs": []
+      },
+      {
+       "n": 3,
+       "t": "Processamento de linguagem natural",
+       "subs": []
+      },
+      {
+       "n": 4,
+       "t": "Big data",
+       "subs": []
+      },
+      {
+       "n": 5,
+       "t": "Qualidade de Dados",
+       "subs": []
+      },
+      {
+       "n": 6,
+       "t": "Tipos de Aprendizado: Supervisionado, Não Supervisionado, Semi Supervisionado, Por Reforço, Por Transferência",
+       "subs": []
+      },
+      {
+       "n": 7,
+       "t": "Grandes Modelos de Linguagem (LLM), IA Generativa",
+       "subs": []
+      },
+      {
+       "n": 8,
+       "t": "Redes Neurais",
+       "subs": []
+      },
+      {
+       "n": 9,
+       "t": "MLOps: Gestão de código, treinamento, implantação, monitoramento e versionamento de modelos, automação do ciclo de produção",
+       "subs": []
+      },
+      {
+       "n": 10,
+       "t": "Governança e Ética na IA: Transparência, Responsabilidade, Explicabilidade, Privacidade, Segurança, Viés",
+       "subs": []
+      }
+     ],
+     "Segurança da Informação": [
+      {
+       "n": 1,
+       "t": "Gestão de Identidades e Acesso: Autenticação e Autorização, Single Sign-On (SSO), Security Assertion Markup Language (SAML), OAuth2 e OpenId Connect",
+       "subs": []
+      },
+      {
+       "n": 2,
+       "t": "Privacidade e segurança por padrão",
+       "subs": []
+      },
+      {
+       "n": 3,
+       "t": "Principais tipos de ataques e vulnerabilidades",
+       "subs": []
+      },
+      {
+       "n": 4,
+       "t": "Controles e testes de segurança para aplicações Web e Web Services",
+       "subs": []
+      },
+      {
+       "n": 5,
+       "t": "Múltiplos Fatores de Autenticação (MFA)",
+       "subs": []
+      },
+      {
+       "n": 6,
+       "t": "Soluções para Segurança da Informação: Firewall, Intrusion Detection System (IDS), Intrusion Prevention System (IPS), Security Information and Event M",
+       "subs": []
+      },
+      {
+       "n": 7,
+       "t": "Frameworks de segurança da informação e segurança cibernética, como, por exemplo, MITRE ATT&CK, CIS Controls e NIST CyberSecurity Framework (NIST CSF)",
+       "subs": []
+      },
+      {
+       "n": 8,
+       "t": "Tratamento de Incidentes Cibernéticos",
+       "subs": []
+      },
+      {
+       "n": 9,
+       "t": "Assinatura e certificação digital, criptografia e proteção de dados em trânsito e em repouso",
+       "subs": []
+      },
+      {
+       "n": 10,
+       "t": "Segurança em nuvens e de contêineres",
+       "subs": []
+      }
+     ],
+     "Engenharia de Software": [
+      {
+       "n": 1,
+       "t": "Arquitetura de sistemas web: protocolo HTTP, HTTP/2, gRPC, WebSockets, TLS, servidores proxy, cache, DNS, balanceamento de carga, tolerância a falhas ",
+       "subs": []
+      },
+      {
+       "n": 2,
+       "t": "Princípios e práticas de DevOps e DevSecOps, integração e entrega contínuas (CI/CD)",
+       "subs": []
+      },
+      {
+       "n": 3,
+       "t": "Técnicas de desenvolvimento seguro",
+       "subs": []
+      },
+      {
+       "n": 4,
+       "t": "Testes de software: Testes unitários, Testes de Integração, TDD, BDD",
+       "subs": []
+      },
+      {
+       "n": 5,
+       "t": "Arquiteturas em camadas, baseada em serviços, microsserviços (orquestração de serviços e API gateway), orientação a eventos, cliente-servidor, serverl",
+       "subs": []
+      },
+      {
+       "n": 6,
+       "t": "Práticas de UX e UI design",
+       "subs": []
+      },
+      {
+       "n": 7,
+       "t": "Programação assíncrona",
+       "subs": []
+      },
+      {
+       "n": 8,
+       "t": "RESTful e GraphQL",
+       "subs": []
+      },
+      {
+       "n": 9,
+       "t": "Web services",
+       "subs": []
+      },
+      {
+       "n": 10,
+       "t": "Padrões: GoF e GRASP",
+       "subs": []
+      },
+      {
+       "n": 11,
+       "t": "Git",
+       "subs": []
+      },
+      {
+       "n": 12,
+       "t": "Python e Java",
+       "subs": []
+      },
+      {
+       "n": 13,
+       "t": "Transações distribuídas",
+       "subs": []
+      },
+      {
+       "n": 14,
+       "t": "Distributed Ledger Technology (DLT)",
+       "subs": []
+      }
+     ],
+     "Infraestrutura em TI": [
+      {
+       "n": 1,
+       "t": "Conceitos de infraestrutura como código e automação de infraestrutura de TI",
+       "subs": []
+      },
+      {
+       "n": 2,
+       "t": "Docker, Kubernetes: boas práticas para infraestrutura e orquestração de containers",
+       "subs": []
+      },
+      {
+       "n": 3,
+       "t": "Serviços de Rede Microsoft Windows Server: DNS, DHCP, Radius, Autenticação, Certificados, Active Directory (AD)",
+       "subs": []
+      },
+      {
+       "n": 4,
+       "t": "Monitoração, observabilidade e análise de sistemas em produção por meio do uso de ferramentas de monitoramento e logging, como o Nagios, Prometheus, G",
+       "subs": []
+      },
+      {
+       "n": 5,
+       "t": "Protocolos da camada de aplicação, como Simple Mail Transfer Protocol (SMTP), Hypertext Transfer Protocol (HTTP), Hypertext Transfer Protocol (HTTPS),",
+       "subs": []
+      },
+      {
+       "n": 6,
+       "t": "Tolerância a falhas e continuidade de operação",
+       "subs": []
+      },
+      {
+       "n": 7,
+       "t": "Implantação e administração de serviços de nuvem (IaaS, PaaS e SaaS)",
+       "subs": []
+      },
+      {
+       "n": 8,
+       "t": "Administração e gerenciamento de ambientes de virtualização",
+       "subs": []
+      },
+      {
+       "n": 9,
+       "t": "Administração e operação de sistemas operacionais Microsoft Windows Server e Linux",
+       "subs": []
+      },
+      {
+       "n": 10,
+       "t": "Conceitos de LAN, WAN e SDN",
+       "subs": []
+      },
+      {
+       "n": 11,
+       "t": "Conceitos e ferramentas de orquestração e automação de infraestrutura: Puppet, Ansible",
+       "subs": []
+      }
+     ],
+     "Bancos de Dados": [
+      {
+       "n": 1,
+       "t": "SGBDs SQL e NOSQL",
+       "subs": []
+      },
+      {
+       "n": 2,
+       "t": "Modelagens de dados: relacional, multidimensional, nosql",
+       "subs": []
+      },
+      {
+       "n": 3,
+       "t": "SQL (Procedural Language / Structured Query Language)",
+       "subs": []
+      },
+      {
+       "n": 4,
+       "t": "Arquitetura de Inteligência de Negócio: DataWarehouse, DataMart, DataLake, DataMesh",
+       "subs": []
+      }
+     ],
+     "Gestão em TI": [
+      {
+       "n": 1,
+       "t": "Kanban",
+       "subs": []
+      },
+      {
+       "n": 2,
+       "t": "Scrum",
+       "subs": []
+      },
+      {
+       "n": 3,
+       "t": "Governança de Dados",
+       "subs": []
+      },
+      {
+       "n": 4,
+       "t": "ITIL v4",
+       "subs": []
+      }
+     ]
+    }
+   }
+  ]
  }
 ];
