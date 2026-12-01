@@ -3169,3 +3169,8 @@ body.theme-light .lg-pontos li i{ background:rgba(91,75,219,.12); color:#5b4bdb;
 .cx-tema:focus-visible{ outline:2px solid var(--gold,#a5b4fc); outline-offset:2px; }
 body.theme-light .cx-tema{ background:rgba(255,255,255,.8); border-color:rgba(60,60,110,.16); }
 @media (max-width:560px){ .cx-user{ gap:8px; } .cx-conta{ width:auto; flex:1; } }
+
+/* botão "Resumo do certame" abaixo do link do edital */
+.pv-resumo{ display:inline-flex; align-items:center; gap:6px; margin-top:10px; font:inherit; font-size:12.5px; font-weight:700; padding:6px 12px; border-radius:999px; border:1px solid currentColor; background:transparent; color:inherit; cursor:pointer; }
+.pv-resumo:hover{ background:rgba(79,143,214,.18); }
+.pv-resumo:focus-visible{ outline:2px solid var(--gold,#a5b4fc); outline-offset:2px; }

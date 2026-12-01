@@ -413,8 +413,8 @@ document.addEventListener('change', async e => {
 /* ---------- textos que dependem do concurso ---------- */
 function concursoDetalhesHtml(){
   const c = CONCURSO, li = (r, v) => v ? `<li><b>${esc(r)}:</b> ${esc(v)}</li>` : '';
-  return `<ul>${li('Concurso', c.nome)}${li('Órgão', c.orgao)}${li('Cargo', c.cargo)}${li('Banca', c.banca)}${li('Data da prova', PROVA_TCDF.rotulo)}${li('Remuneração inicial', c.remuneracao)}${li('Vagas', c.vagas)}${(c.itens || []).map(p => li(p[0], p[1])).join('')}${(c.itensCargo || []).map(p => li(p[0] + ' (cargo)', p[1])).join('')}</ul>
-    ${(c.materias || []).length ? `<div class="prova-sub">Matérias do edital</div><ul>${c.materias.map(m => `<li>${esc(m)}</li>`).join('')}</ul>` : ''}
+  return `${c.preEdital ? '<p><span class="tag-pre">Pré-edital</span> <small>Cadastrado a partir de um edital anterior, como referência para o próximo concurso do cargo.</small></p>' : ''}<ul>${li('Concurso', c.nome)}${li('Órgão', c.orgao)}${li('Cargo', c.cargo)}${li('Banca', c.banca)}${li('Data da prova', PROVA_TCDF.rotulo)}${li('Remuneração inicial', c.remuneracao)}${li('Vagas', c.vagas)}${(c.itens || []).map(p => li(p[0], p[1])).join('')}${(c.itensCargo || []).map(p => li(p[0] + ' (cargo)', p[1])).join('')}</ul>
+    ${(c.materias || []).length ? `<div class="prova-sub">Matérias do edital${Object.keys(c.qtd || {}).length ? ' (itens na prova)' : ''}</div><ul>${c.materias.map(m => `<li>${esc(m)}${(c.qtd || {})[m] ? ' <small>· ' + concNum(c.qtd[m]) + (c.qtd[m] === 1 ? ' item' : ' itens') + '</small>' : ''}</li>`).join('')}</ul>` : ''}
     <small>Dados lidos do edital: confira no documento oficial${c.link ? ' (link na barra lateral)' : ''}.</small>`;
 }
 const MOTIVACAO_GERAL = [

@@ -1121,7 +1121,7 @@ document.addEventListener('click', (ev)=>{
   let el = document.getElementById('prova-modal');
   if(!el){
     el = document.createElement('div'); el.id = 'prova-modal'; el.className = 'lei-modal'; el.hidden = true;
-    el.innerHTML = `<div class="lei-caixa prova-caixa" role="dialog" aria-label="Detalhes do edital"><div class="lei-barra"><strong>Detalhes do edital</strong><button type="button" class="btn-ui" data-prova-fechar="1" title="Fechar (Esc)">✕</button></div><div class="lei-corpo prova-det" id="prova-corpo"></div></div>`;
+    el.innerHTML = `<div class="lei-caixa prova-caixa" role="dialog" aria-label="Resumo do certame"><div class="lei-barra"><strong>Resumo do certame</strong><button type="button" class="btn-ui" data-prova-fechar="1" title="Fechar (Esc)">✕</button></div><div class="lei-corpo prova-det" id="prova-corpo"></div></div>`;
     el.addEventListener('mousedown', e=>{ if(e.target===el || (e.target.closest && e.target.closest('[data-prova-fechar]'))) el.hidden = true; });
     el.addEventListener('click', e=>{ if(e.target.closest && e.target.closest('[data-prova-fechar]')) el.hidden = true; });
     document.addEventListener('keydown', e=>{ if(e.key==='Escape' && !el.hidden) el.hidden = true; });
@@ -1144,6 +1144,7 @@ function provaContagemHtml(){
     <div class="pv-dias">${num !== '' ? `<b>${num}</b>` : ''} <span>${lbl}</span></div>
     ${cp ? `<div class="pv-compat" title="Quanto da prova deste cargo já tem questões na plataforma"><div class="pv-compat-t"><span>Base × cargo</span><b>${cp.pct}%</b></div><div class="pv-barra"><i style="width:${cp.pct}%"></i></div></div>` : ''}
     ${PROVA_TCDF.link ? `<a class="pv-link" href="${esc(PROVA_TCDF.link)}" target="_blank" rel="noopener noreferrer">${CONCURSO.padrao ? 'Cespe' : esc(CONCURSO.banca||'Banca')}: edital e avisos ↗</a>` : ''}
+    <button type="button" class="pv-resumo" data-prova-detalhes="1" title="Abre um resumo do edital: cargo, vagas, remuneração, fases, matérias e pesos">📋 Resumo do certame</button>
   </div>`;
 }
 function renderSyncSidebarBlock(){
