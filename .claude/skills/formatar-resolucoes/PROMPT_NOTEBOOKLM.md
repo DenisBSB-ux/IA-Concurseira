@@ -6,6 +6,7 @@ Uso em 4 passos. Uma lista (uma matéria) por caderno.
 1. **A lista original** (PDF, TXT ou MD, com enunciado, alternativas, gabarito e banca/cargo).
 2. **Os textos de lei, norma ou apostila da matéria** (PDF do Planalto, da norma técnica etc.). É a única fonte permitida para citar dispositivo (linha ⚖️). Sem isso, a linha ⚖️ sai omitida.
 3. (Opcional) o edital, para nomear os assuntos como o edital.
+4. **Português:** suba também `fontes/PORTUGUES_teoria_edital.pdf` (teoria pelos itens do edital). Com ele, use a PARTE B normal, sem a variante "sem lei".
 
 ## PASSO 2 — Configurar o chat
 Em **Configurar chat → Personalizado**, cole o texto da **PARTE B** (tem ~6.400 caracteres, dentro do limite de 10.000 do campo). Se a sua versão limitar menos, cole a PARTE B como a primeira mensagem do chat.
