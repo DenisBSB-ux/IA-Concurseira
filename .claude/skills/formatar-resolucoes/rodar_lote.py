@@ -42,7 +42,7 @@ GAB = { idx: ('gabarito do arquivo', 'gabarito proposto', 'motivo em 1 linha') }
 
 Regras: não invente número, prazo, valor, artigo ou jurisprudência; na dúvida, omita. Não repita o gabarito na resolução. Não cite 'art.', '§', 'inciso' ou 'alínea' nas linhas de texto (só em base). Marcadores ==, ** e ~~ sempre fechados. Português do Brasil, frases curtas."""
 
-PROIBIDO = re.compile(r'\b(art\.|artigo|inciso|al[ií]nea)\b|§', re.I)
+PROIBIDO = re.compile(r'\b[Aa]rts?\.|§|\b[Ii]nciso|\b[Aa]l[ií]nea|\bparágrafo único', re.I)      # igual a verificar_modelo.py: a palavra "artigo" (classe gramatical) não é citação
 
 
 def blocos(total, tam, ini, fim):

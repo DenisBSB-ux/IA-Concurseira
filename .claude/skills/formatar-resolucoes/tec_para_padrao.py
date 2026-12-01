@@ -16,7 +16,7 @@ for ln in linhas:
         atual = []; blocos.append(atual); continue
     if atual is None or RUIDO.match(ln.strip()): continue
     atual.append(ln.rstrip())
-out = ['# ' + a.titulo, '']; problemas = []; n_ok = 0; vistos = set()
+out = ['# ' + a.titulo, '']; problemas = []; n_ok = 0; vistos = set(); avisos_num = []
 for b in blocos:
     b = [x for x in b]
     while b and not b[0].strip(): b.pop(0)
@@ -24,9 +24,10 @@ for b in blocos:
     banca, assunto = b[0].strip(), b[1].strip()
     m = re.match(r'^(\d+)\)\s*$', b[2].strip())
     if not m: problemas.append(f'sem número: {b[2][:40]}'); continue
-    num = int(m.group(1)); corpo = b[3:]
+    num_tec = int(m.group(1)); corpo = b[3:]
+    num = len(vistos) + 1       # numeração sequencial pela ordem do arquivo (o TEC às vezes repete ou pula números)
+    if num_tec != num: avisos_num.append((num, num_tec))
     if not (a.ini <= num <= a.fim): continue
-    if num in vistos: problemas.append(f'#{num} repetida')
     vistos.add(num)
     gi = max((i for i, x in enumerate(corpo) if re.match(r'^Gabarito:\s*\S+\s*$', x.strip())), default=None)
     if gi is None: problemas.append(f'#{num} sem Gabarito'); continue
@@ -60,4 +61,5 @@ for b in blocos:
     out += [f'**Gabarito:** {gab}', '', '### Resolução', '', '', '---', '']
     n_ok += 1
 open(a.saida, 'w', encoding='utf-8').write('\n'.join(out))
+if avisos_num: print(f'AVISO: numeração do TEC difere da sequência em {len(avisos_num)} questões (primeira: posição {avisos_num[0][0]} veio como {avisos_num[0][1]}); usei a sequência.')
 print(f'{n_ok} questões gravadas em {a.saida}' + (f'; PROBLEMAS ({len(problemas)}): {problemas[:12]}' if problemas else ''))
