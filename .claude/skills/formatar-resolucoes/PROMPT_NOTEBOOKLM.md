@@ -16,13 +16,14 @@ Mande, um de cada vez, a mensagem da **PARTE C**. Lotes de **10 questões** em i
 
 ## PASSO 4 — Fechar
 1. **Salve cada bloco** copiando o bloco de código (botão "Copiar") para um arquivo com o nome da linha `ARQUIVO:` (ex.: `PT_bloco01_q001-q004.md`), todos na mesma pasta.
-2. **Junte num arquivo único**, na ordem que o `FINALIZAR` indicar, de um destes jeitos:
+2. **Montador de blocos (recomendado para muitas questões e várias matérias):** abra `tools/montador-blocos.html` no navegador (duplo clique). Cole a resposta de cada bloco (pode vir com `\*`, `\#` e sem quebras de linha: ele arruma), e ele guarda cada matéria separada, confere trechos, lacunas, repetições e enunciado contra a lista original, e baixa **o arquivo único** `Banca - Matéria - data.md`.
+3. **Outras formas de juntar**, na ordem que o `FINALIZAR` indicar:
    - **Comigo (recomendado):** envie os arquivos dos blocos ao Claude Code. Eu junto, acerto o título `# Banca - Matéria - AAAA-MM-DD`, confiro lacunas e repetições e rodo os verificadores.
    - **No Windows (Prompt de Comando, na pasta dos blocos):** `echo # Cebraspe - Português - 2026-12-01> final.md && type PT_bloco*.md >> final.md`
    - **No Mac/Linux:** `(echo "# Cebraspe - Português - 2026-12-01"; echo; cat PT_bloco*.md) > final.md`
    - O nome do arquivo final é o mesmo do título, com `.md`.
-3. Na plataforma: **Importar (Admin) → 🔁 Substituir por matéria**.
-4. Para o fechamento automático (verificadores, destaque dos pop-ups, conferência de trechos), envie o `.md` ao Claude Code do projeto.
+4. Na plataforma: **Importar (Admin) → 🔁 Substituir por matéria**.
+5. Para o fechamento automático (verificadores, destaque dos pop-ups, conferência de trechos), envie o `.md` ao Claude Code do projeto.
 
 ---
 
