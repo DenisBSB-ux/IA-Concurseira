@@ -3180,3 +3180,14 @@ body.theme-light .cx-tema{ background:rgba(255,255,255,.8); border-color:rgba(60
 .ap-pop-aba{ font:inherit; font-size:12px; font-weight:650; padding:5px 11px; border-radius:999px; border:1px solid currentColor; background:transparent; color:inherit; cursor:pointer; opacity:.75; max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
 .ap-pop-aba:hover{ opacity:1; }
 .ap-pop-aba.on{ opacity:1; background:rgba(79,143,214,.28); }
+
+/* escolhas destacadas (filtros e ordem das questões), claro e escuro */
+.bc-btn.ativo{ border-color:#4f46e5; border-width:1.5px; background:rgba(79,70,229,.13); font-weight:700; box-shadow:0 0 0 2px rgba(79,70,229,.18); }
+.bc-btn.ativo::before{ content:""; width:8px; height:8px; border-radius:50%; background:#4f46e5; flex:none; }
+body:not(.theme-light) .bc-btn.ativo{ border-color:#9a95ff; background:rgba(139,135,255,.24); color:#fff; box-shadow:0 0 0 2px rgba(139,135,255,.28); }
+body:not(.theme-light) .bc-btn.ativo::before{ background:#b7b3ff; }
+.bc-op.sel{ font-weight:700; }
+.qm-ordem .chip.selected, #chip-ordem .chip.selected{ background:#4f46e5; border-color:#4f46e5; color:#fff; font-weight:700; box-shadow:0 0 0 2px rgba(79,70,229,.3); }
+.qm-ordem .chip.selected::before, #chip-ordem .chip.selected::before{ content:"✓ "; }
+body:not(.theme-light) .qm-ordem .chip.selected, body:not(.theme-light) #chip-ordem .chip.selected{ background:#6b63ff; border-color:#b7b3ff; color:#fff; box-shadow:0 0 0 2px rgba(183,179,255,.35); }
+.qm-ordem .chip:not(.selected){ opacity:.82; }
