@@ -1,6 +1,14 @@
 /* Apostilas em PDF: matéria da base, título, id do arquivo no Drive e tamanho em KB. "url" aponta para a cópia no site (pasta apostilas/); sem "url", abre no Drive. */
 const APOSTILAS = [
  {
+  "m": "Português",
+  "t": "Língua Portuguesa — apostila pelos assuntos cobrados (1455 questões)",
+  "id": "",
+  "kb": 289,
+  "url": "apostilas/portugues/Portugues_apostila.pdf",
+  "local": true
+ },
+ {
   "m": "Redes de Computadores",
   "t": "DPDF — Analista de Apoio à Assistência Judiciária · Informática - Redes",
   "id": "",
