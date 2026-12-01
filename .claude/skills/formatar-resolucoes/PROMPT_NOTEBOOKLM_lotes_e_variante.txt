@@ -1,0 +1,18 @@
+# PARTE C — Mensagem de cada lote (colar no chat, trocando os números)
+
+```
+Processe o BLOCO 01: questões 1 a 4 da lista original, no formato fechado das instruções. Matéria: <Matéria> (prefixo do arquivo: <PT>). Fontes de apoio: <lista das normas ou da teoria>. Use o mesmo número da lista em "## QUESTÃO n". Entregue a linha ARQUIVO, um único bloco de código só com as questões, o relatório do bloco e o fecho (FIM DO BLOCO / PRÓXIMO).
+```
+Blocos seguintes: "Processe o BLOCO 02: questões 5 a 8…" e assim por diante.
+
+**No fim, mande:** `FINALIZAR` (o NotebookLM confere lacunas e repetições e dá a ordem de junção). Se a resposta cortar no meio, mande: `Continue exatamente de onde parou, a partir da questão <n>, sem repetir as anteriores.`
+
+**Conferência rápida de cada lote (30 segundos):** a quantidade de `## QUESTÃO` bate com o pedido; todo item ERRADO tem Trecho, Correção e Explicação; toda ⚖️ aponta para um artigo que existe nas normas anexadas; nenhum enunciado foi resumido.
+
+# VARIANTE — matéria sem lei (Português, Raciocínio Lógico, Matemática, Estatística, TI, Economia...)
+Nessas matérias **não há texto de lei para anexar**: o caderno leva só a lista original (e, se tiver, uma apostila ou manual). Na PARTE B, **troque a regra de ouro nº 1 por este texto**:
+
+```
+1. Fontes e conhecimento. Use primeiro as fontes do caderno. Como esta matéria não tem base legal, é permitido usar conhecimento consolidado e não controvertido da área (norma-padrão da gramática, definições e fórmulas padrão), sempre em linguagem curta. Nunca invente número, data, nome, valor, fórmula, jurisprudência nem o que a banca "já cobrou". Se a regra for controvertida ou você não tiver certeza, escreva "conferir" no ⚠️ e liste no relatório. NÃO escreva a linha ⚖️ em nenhuma questão (matéria sem base legal) e deixe de fora o campo "Artigo".
+```
+O resto da PARTE B continua igual. Em Português, a 📌 deve dizer a regra gramatical aplicada (ex.: "a crase exige ==preposição + artigo==") e o bloco de erros explica, letra por letra, por que cada alternativa fere a norma-padrão. Em questões de interpretação de texto, aponte o trecho do texto que sustenta a resposta.

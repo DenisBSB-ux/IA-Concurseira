@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Montador de blocos · IAC</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1b1d2a;--soft:#5b6075;--line:#dfe2ee;--acc:#4f46e5;--ok:#15803d;--warn:#b45309;--err:#b91c1c;--okbg:#dcfce7;--warnbg:#fef3c7;--errbg:#fee2e2}
+@media (prefers-color-scheme:dark){:root{--bg:#12121c;--card:#1c1c2b;--ink:#ecebf5;--soft:#a3a6bd;--line:#33344a;--acc:#8b87ff;--ok:#4ade80;--warn:#fbbf24;--err:#f87171;--okbg:#14351f;--warnbg:#3a2d0c;--errbg:#3d1414}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:980px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:22px;margin:4px 0 2px}h2{font-size:16px;margin:0 0 10px}
+p.sub{margin:0 0 18px;color:var(--soft)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+label{display:block;font-size:12.5px;font-weight:600;color:var(--soft);margin:0 0 4px}
+input[type=text],input[type=date],select,textarea{width:100%;padding:9px 10px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+textarea{min-height:160px;font:13px/1.45 ui-monospace,Consolas,monospace;resize:vertical}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+button,.btn{font:inherit;font-weight:650;padding:9px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button.p{background:var(--acc);border-color:var(--acc);color:#fff}
+button.d{color:var(--err)}button:disabled{opacity:.5;cursor:not-allowed}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:700}
+.ok{background:var(--okbg);color:var(--ok)}.wn{background:var(--warnbg);color:var(--warn)}.er{background:var(--errbg);color:var(--err)}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:12px;color:var(--soft)}
+ul.al{margin:6px 0 0;padding-left:18px}ul.al li{margin:3px 0}
+.kpi{display:flex;flex-wrap:wrap;gap:10px}.kpi div{flex:1 1 130px;border:1px solid var(--line);border-radius:12px;padding:10px 12px}.kpi b{display:block;font-size:22px}
+small{color:var(--soft)}details summary{cursor:pointer;font-weight:650}
+.steps li{margin:4px 0}
+@media (max-width:560px){main{padding:14px 12px 50px}}
+</style>
+</head>
+<body>
+<main>
+<h1>Montador de blocos</h1>
+<p class="sub">Cole as respostas do NotebookLM, bloco a bloco. A ferramenta limpa o texto, confere e junta tudo num único arquivo .md por matéria. Fica salvo neste navegador.</p>
+
+<div class="card">
+  <h2>1. Matéria</h2>
+  <div class="row">
+    <div><label for="sel">Matérias salvas</label><select id="sel"></select></div>
+    <div><label for="banca">Banca predominante</label><input type="text" id="banca" placeholder="Cebraspe"></div>
+    <div><label for="mat">Matéria</label><input type="text" id="mat" placeholder="Português"></div>
+    <div><label for="data">Data (entrega)</label><input type="date" id="data"></div>
+  </div>
+  <div class="btns">
+    <button id="nova">+ Nova matéria</button>
+    <button id="excl" class="d">Excluir esta matéria</button>
+    <label style="margin:0;display:flex;gap:6px;align-items:center;font-weight:600"><input type="checkbox" id="semlei"> Matéria sem lei (avisar se houver ⚖️)</label>
+  </div>
+  <p style="margin:10px 0 0"><small>Título do arquivo: <b id="titulo"></b></small></p>
+</div>
+
+<div class="card">
+  <h2>2. Adicionar bloco</h2>
+  <label for="cola">Cole aqui a resposta do NotebookLM (pode vir com \* e \# e sem quebras de linha; eu arrumo)</label>
+  <textarea id="cola" placeholder="## QUESTÃO 1 ..."></textarea>
+  <div class="btns">
+    <button class="p" id="add">Adicionar bloco</button>
+    <label class="btn" for="arqs">Adicionar arquivos .md</label><input id="arqs" type="file" accept=".md,.txt,text/markdown,text/plain" multiple hidden>
+    <span id="msg"></span>
+  </div>
+  <details style="margin-top:12px"><summary>Lista original (opcional): conferir se os enunciados estão idênticos</summary>
+    <p style="margin:8px 0"><small>Cole o texto da lista original ou escolha o arquivo. Cada enunciado será comparado com ele. Fica só no navegador.</small></p>
+    <textarea id="orig" style="min-height:90px" placeholder="Texto da lista original..."></textarea>
+    <div class="btns"><label class="btn" for="origf">Escolher arquivo</label><input id="origf" type="file" accept=".md,.txt,text/plain" hidden><span id="origmsg"></span></div>
+  </details>
+</div>
+
+<div class="card">
+  <h2>3. Conferência</h2>
+  <div class="kpi" id="kpi"></div>
+  <div id="blocos" style="margin-top:12px"></div>
+  <div id="avisos" style="margin-top:12px"></div>
+</div>
+
+<div class="card">
+  <h2>4. Arquivo único</h2>
+  <div class="btns">
+    <button class="p" id="baixar">Baixar arquivo único (.md)</button>
+    <button id="copiar">Copiar tudo</button>
+    <button id="rel">Baixar relatório (.txt)</button>
+    <button id="bkp">Backup (.json)</button>
+    <label class="btn" for="rbkp">Restaurar backup</label><input id="rbkp" type="file" accept=".json" hidden>
+  </div>
+  <p><small>Depois, na plataforma: Importar (Admin) → 🔁 Substituir por matéria. Para o fechamento (verificadores e pop-ups), envie o arquivo ao Claude Code.</small></p>
+</div>
+</main>
+<script>
+(function(){
+'use strict';
+var KEY='iac_montador_v1';
+var S={ativa:null,mats:{}};
+function $(i){return document.getElementById(i);}
+function hoje(){var d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+function salvar(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){$('msg').textContent='Aviso: não consegui salvar neste navegador.';}}
+function carregar(){try{var v=JSON.parse(localStorage.getItem(KEY)||'null');if(v&&v.mats)S=v;}catch(e){}if(!S.ativa||!S.mats[S.ativa])novaMat();}
+function novaMat(){var id='m'+Date.now().toString(36);S.mats[id]={banca:'',mat:'',data:hoje(),semlei:false,q:[],orig:'',nbloco:0};S.ativa=id;}
+function M(){return S.mats[S.ativa];}
+function titulo(){var m=M();var p=[m.banca||'Banca',m.mat||'Matéria',m.data||hoje()];return p.join(' - ');}
+
+/* ---------- limpeza e reconstrução das quebras de linha ---------- */
+function limpar(t){
+  t=t.replace(/\r\n?/g,'\n').replace(/ /g,' ');
+  t=t.replace(/\\([*#_~`>\[\]()\-+.!|])/g,'$1');           /* desfaz \* \# etc. */
+  t=t.replace(/^```[a-z]*\s*$/gmi,'');                      /* cercas de código */
+  var emojis='(?:⚖️?|📌|🔑|⚠️?|🪤|💡)';
+  var campos='(?:Banca\\/Cargo|Nível|Tendência|Assunto|Artigo|Armadilha|Sinal|Trecho|Correção|Explicação|Origem da classificação|Gabarito)';
+  var chato=(t.match(/\n/g)||[]).length < (t.match(/## ?QUEST[ÃA]O/gi)||[]).length*6;   /* poucas linhas: texto achatado */
+  if(chato){
+    t=t.replace(/\s+(?=## ?QUEST[ÃA]O \d+)/g,'\n\n');
+    t=t.replace(/\s+---\s+(?=## ?QUEST)/g,'\n\n---\n\n');
+    t=t.replace(new RegExp('\\s+(?=\\*\\*'+campos+':\\*\\*)','g'),'\n');
+    t=t.replace(/\s+(?=### (?:Enunciado|Alternativas|Resolução))/g,'\n\n');
+    t=t.replace(/(### (?:Enunciado|Alternativas|Resolução))\s+/g,'$1\n\n');
+    t=t.replace(new RegExp('\\s+(?='+emojis+' )','g'),'\n');
+    t=t.replace(/\s+(?=- \*\*[A-E]\)\*\*)/g,'\n');
+    t=t.replace(/\s+(?=- Letra [A-E]:)/g,'\n');
+    t=t.replace(/\s+(?=⚠️? ERROS)/g,'\n');
+    t=t.replace(/(\*\*Gabarito:\*\* [^\n]*?)\s+(?=### Resolução)/g,'$1\n\n');
+  }
+  t=t.replace(/([^\n])\n(\*\*Gabarito:\*\*)/g,'$1\n\n$2').replace(/(### Resolução)\n(?!\n)/g,'$1\n\n');
+  return t;
+}
+function extrair(t){
+  t=limpar(t);
+  var i=t.search(/^##\s*QUEST[ÃA]O\s+\d+/m);
+  if(i<0)return [];
+  t=t.slice(i);
+  var partes=t.split(/\n(?=##\s*QUEST[ÃA]O\s+\d+)/);
+  return partes.map(function(p){
+    /* corta o que vem depois da última questão: relatório, fecho, linhas de controle */
+    p=p.replace(/\n\s*(?:\*\*)?(?:Relat[óo]rio do (?:bloco|lote)|FIM DO BLOCO|PR[ÓO]XIMO:|CONTINUA NA QUEST|Lote concluído|ARQUIVO:)[\s\S]*$/i,'');
+    p=p.replace(/^ARQUIVO:.*$/gm,'').replace(/\n+\s*---\s*$/,'').trim();
+    var m=p.match(/^##\s*QUEST[ÃA]O\s+(\d+)/i);
+    return {n:+m[1],t:p.replace(/^##\s*QUEST[ÃA]O\s+(\d+)/i,'## QUESTÃO $1')};
+  });
+}
+
+/* ---------- conferência ---------- */
+function plano(s){return s.replace(/[*_`~]/g,'').replace(/[“”«»]/g,'"').replace(/[‘’]/g,"'").replace(/\\/g,'').replace(/\s+/g,' ').trim().toLowerCase();}
+function campo(t,nome){var m=t.match(new RegExp('^\\*\\*'+nome+':\\*\\*\\s*(.*)$','mi'));return m?m[1].trim():'';}
+function secao(t,nome,prox){var m=t.match(new RegExp('###\\s*'+nome+'\\s*\\n([\\s\\S]*?)(?=\\n###\\s|\\n\\*\\*Gabarito|$)','i'));return m?m[1].trim():'';}
+function conferir(q,m,origN){
+  var t=q.t,av=[],gab=campo(t,'Gabarito');
+  var enun=secao(t,'Enunciado');
+  var res=(t.split(/\n###\s*Resolução\s*\n/i)[1]||'').trim();
+  var alts=(t.match(/^- \*\*[A-E]\)\*\*/gm)||[]);
+  if(!gab)av.push(['er','sem Gabarito']);
+  if(!enun)av.push(['er','sem Enunciado']);
+  if(!res)av.push(['er','sem Resolução']);
+  if(!campo(t,'Banca\\/Cargo'))av.push(['wn','sem Banca/Cargo']);
+  if(!campo(t,'Assunto'))av.push(['wn','sem Assunto']);
+  var ce=/^(certo|errado)$/i.test(gab);
+  if(/^errado$/i.test(gab)){
+    ['Trecho','Correção','Explicação'].forEach(function(c){if(!campo(t,c))av.push(['er','item Errado sem '+c]);});
+    if(!campo(t,'Armadilha'))av.push(['wn','item Errado sem Armadilha']);
+    var tr=campo(t,'Trecho');
+    if(tr){tr.split(' | ').forEach(function(x){var p=plano(x),e=plano(enun);if(p){var k=e.split(p).length-1;if(k===0)av.push(['er','Trecho não encontrado no enunciado: “'+x.slice(0,70)+'”']);else if(k>1)av.push(['wn','Trecho aparece '+k+' vezes no enunciado (precisa ser único): “'+x.slice(0,50)+'”']);}});}
+    var c1=campo(t,'Trecho').split(' | ').length,c2=campo(t,'Correção').split(' | ').length;
+    if(c1!==c2)av.push(['wn','Trecho e Correção com número de partes diferente']);
+  }else if(/^certo$/i.test(gab)){
+    if(!campo(t,'Sinal'))av.push(['wn','item Certo sem Sinal']);
+  }else if(/^[A-E]$/i.test(gab)){
+    if(alts.length<2)av.push(['er','múltipla escolha sem alternativas']);
+    var erros=(t.match(/^- Letra [A-E]:/gm)||[]).length;
+    if(alts.length&&erros!==alts.length-1)av.push(['wn','bloco ERROS com '+erros+' linhas (esperado '+(alts.length-1)+')']);
+    if(/Letra [A-E]\)/.test(t))av.push(['wn','há “)” logo depois da letra no bloco ERROS']);
+  }else if(gab){av.push(['wn','Gabarito fora do padrão: '+gab]);}
+  /* citação de artigo fora do ⚖️ */
+  res.split('\n').forEach(function(l){
+    if(/^(📌|⚠️?|🪤|💡)/.test(l)&&/\b[Aa]rt\.|§|\binciso\b|\balínea\b/.test(l))av.push(['wn','citação de artigo/§ fora da linha ⚖️: '+l.slice(0,60)+'…']);
+  });
+  if(m.semlei&&/^⚖️?/m.test(res))av.push(['wn','matéria sem lei, mas há linha ⚖️']);
+  if(m.semlei&&/^\*\*Artigo:\*\*/m.test(t))av.push(['wn','matéria sem lei, mas há campo Artigo']);
+  /* resumo flash e campos proibidos */
+  if(/Resumo Flash/i.test(t))av.push(['wn','contém Resumo Flash (remover)']);
+  if(/^\*\*(ID|Fonte|Ano):\*\*/mi.test(t))av.push(['wn','contém campo ID/Fonte/Ano solto']);
+  /* redundância */
+  var pi=(res.match(/^📌 (.*)$/m)||[])[1];
+  if(pi){['⚠️?','💡'].forEach(function(s){var r=res.match(new RegExp('^'+s+' (.*)$','m'));if(r){var a=new Set(plano(pi).split(' ').filter(function(w){return w.length>3})),b=plano(r[1]).split(' ').filter(function(w){return w.length>3});if(b.length&&b.filter(function(w){return a.has(w)}).length/b.length>=0.7)av.push(['wn','linha '+s.replace('?','')+' repete o 📌']);}});}
+  /* enunciado idêntico ao original */
+  if(origN&&enun){
+    var e=plano(enun);
+    if(origN.indexOf(e)<0){var lo=0,hi=e.length;while(lo<hi){var mid=(lo+hi+1)>>1;if(origN.indexOf(e.slice(0,mid))>=0)lo=mid;else hi=mid-1;}
+      av.push(['er','enunciado difere do original a partir de: “…'+enun.slice(Math.max(0,lo-10),lo+50).replace(/\n/g,' ')+'”']);}
+  }
+  return av;
+}
+
+/* ---------- interface ---------- */
+function opcoes(){var s=$('sel');s.innerHTML='';Object.keys(S.mats).forEach(function(id){var m=S.mats[id],o=document.createElement('option');o.value=id;o.textContent=(m.mat||'(sem nome)')+' · '+m.q.length+' questões';if(id===S.ativa)o.selected=true;s.appendChild(o);});}
+function pintaCampos(){var m=M();$('banca').value=m.banca;$('mat').value=m.mat;$('data').value=m.data;$('semlei').checked=!!m.semlei;$('orig').value=m.orig||'';$('titulo').textContent=titulo()+'.md';}
+function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+var ULT=null;
+function render(){
+  var m=M();opcoes();$('titulo').textContent=titulo()+'.md';
+  var origN=m.orig?plano(m.orig):'';
+  var qs=m.q.slice().sort(function(a,b){return a.n-b.n;});
+  var nums=qs.map(function(q){return q.n;});
+  var dup=[],lac=[];
+  for(var i=1;i<nums.length;i++){if(nums[i]===nums[i-1])dup.push(nums[i]);}
+  if(nums.length){for(var k=nums[0];k<=nums[nums.length-1];k++){if(nums.indexOf(k)<0)lac.push(k);}}
+  var todos=[],nEr=0,nWn=0;
+  qs.forEach(function(q){var av=conferir(q,m,origN);av.forEach(function(a){todos.push({n:q.n,nv:a[0],tx:a[1]});if(a[0]==='er')nEr++;else nWn++;});});
+  $('kpi').innerHTML='<div><b>'+qs.length+'</b>questões</div><div><b>'+(nums.length?nums[0]+'–'+nums[nums.length-1]:'—')+'</b>intervalo</div><div><b>'+lac.length+'</b>lacunas</div><div><b>'+nEr+'</b>erros</div><div><b>'+nWn+'</b>avisos</div>';
+  /* blocos */
+  var bl={};m.q.forEach(function(q){(bl[q.b]=bl[q.b]||[]).push(q.n);});
+  var linhas=Object.keys(bl).sort(function(a,b){return Math.min.apply(null,bl[a])-Math.min.apply(null,bl[b]);}).map(function(b){var ns=bl[b].slice().sort(function(a,c){return a-c;});return '<tr><td>'+esc(b)+'</td><td>'+ns[0]+'–'+ns[ns.length-1]+'</td><td>'+ns.length+'</td><td><button class="d" data-rm="'+esc(b)+'">remover</button></td></tr>';}).join('');
+  $('blocos').innerHTML=linhas?'<table><thead><tr><th>Bloco</th><th>Questões</th><th>Qtd</th><th></th></tr></thead><tbody>'+linhas+'</tbody></table>':'<small>Nenhum bloco adicionado ainda.</small>';
+  var h='';
+  if(lac.length)h+='<p><span class="pill wn">Lacunas</span> faltam as questões: '+lac.join(', ')+'</p>';
+  if(dup.length)h+='<p><span class="pill er">Repetidas</span> '+dup.join(', ')+'</p>';
+  if(todos.length){h+='<ul class="al">'+todos.slice(0,300).map(function(a){return '<li><span class="pill '+(a.nv==='er'?'er':'wn')+'">'+(a.nv==='er'?'erro':'aviso')+'</span> <b>Q'+a.n+'</b>: '+esc(a.tx)+'</li>';}).join('')+'</ul>';if(todos.length>300)h+='<small>… e mais '+(todos.length-300)+'</small>';}
+  else if(qs.length)h+='<p><span class="pill ok">Tudo certo</span> nenhuma pendência nas questões adicionadas.</p>';
+  $('avisos').innerHTML=h;
+  ULT={qs:qs,todos:todos,lac:lac,dup:dup};
+  $('baixar').disabled=!qs.length;$('copiar').disabled=!qs.length;
+}
+function adicionar(texto,rotulo){
+  var m=M();var qs=extrair(texto);
+  if(!qs.length){$('msg').innerHTML='<span class="pill er">Não achei “## QUESTÃO n” nesse texto.</span>';return 0;}
+  m.nbloco=(m.nbloco||0)+1;
+  var nome=rotulo||('Bloco '+String(m.nbloco).padStart(2,'0'));
+  var subst=0;
+  qs.forEach(function(q){var i=m.q.findIndex(function(x){return x.n===q.n;});if(i>=0){m.q.splice(i,1);subst++;}m.q.push({n:q.n,t:q.t,b:nome});});
+  salvar();
+  $('msg').innerHTML='<span class="pill ok">'+qs.length+' questões adicionadas em “'+esc(nome)+'”'+(subst?' ('+subst+' substituíram versões anteriores)':'')+'</span>';
+  return qs.length;
+}
+function baixar(nome,txt,tipo){var b=new Blob([txt],{type:tipo||'text/markdown;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=nome;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);}
+function unico(){var m=M();var qs=m.q.slice().sort(function(a,b){return a.n-b.n;});return '# '+titulo()+'\n\n'+qs.map(function(q){return q.t.trim()+'\n\n---\n';}).join('\n')+'\n';}
+function nomeArq(){return titulo().replace(/[\\/:*?"<>|]/g,'-');}
+
+/* eventos */
+$('sel').onchange=function(){S.ativa=this.value;salvar();pintaCampos();render();};
+['banca','mat','data'].forEach(function(id){$(id).oninput=function(){M()[id]=this.value;salvar();render();};});
+$('semlei').onchange=function(){M().semlei=this.checked;salvar();render();};
+$('orig').oninput=function(){M().orig=this.value;try{salvar();}catch(e){}render();};
+$('nova').onclick=function(){novaMat();salvar();pintaCampos();render();};
+$('excl').onclick=function(){if(!confirm('Excluir esta matéria e todos os blocos dela?'))return;delete S.mats[S.ativa];S.ativa=null;carregar();salvar();pintaCampos();render();};
+$('add').onclick=function(){var t=$('cola').value;if(!t.trim()){$('msg').innerHTML='<span class="pill wn">Cole o texto primeiro.</span>';return;}if(adicionar(t)){$('cola').value='';}render();};
+$('arqs').onchange=function(){var fs=Array.prototype.slice.call(this.files),inp=this;var n=0,i=0;
+  fs.sort(function(a,b){return a.name.localeCompare(b.name,'pt',{numeric:true});});
+  (function prox(){if(i>=fs.length){render();$('msg').innerHTML='<span class="pill ok">'+n+' questões vindas de '+fs.length+' arquivo(s)</span>';inp.value='';return;}
+    var f=fs[i++],r=new FileReader();r.onload=function(){n+=adicionar(r.result,f.name.replace(/\.[^.]+$/,''))||0;prox();};r.readAsText(f,'utf-8');})();};
+$('origf').onchange=function(){var f=this.files[0];if(!f)return;var r=new FileReader();r.onload=function(){M().orig=r.result;$('orig').value=r.result;$('origmsg').textContent=f.name+' carregado';try{salvar();}catch(e){}render();};r.readAsText(f,'utf-8');};
+$('blocos').onclick=function(e){var b=e.target.getAttribute&&e.target.getAttribute('data-rm');if(!b)return;if(!confirm('Remover “'+b+'”?'))return;M().q=M().q.filter(function(q){return q.b!==b;});salvar();render();};
+$('baixar').onclick=function(){if(ULT.dup.length||ULT.lac.length){if(!confirm('Há lacunas ou repetições na numeração. Baixar mesmo assim?'))return;}baixar(nomeArq()+'.md',unico());};
+$('copiar').onclick=function(){var t=unico();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){$('msg').innerHTML='<span class="pill ok">Copiado.</span>';},function(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();$('msg').innerHTML='<span class="pill ok">Copiado.</span>';});};
+$('rel').onclick=function(){var r=['Relatório de conferência — '+titulo(),'Questões: '+ULT.qs.length,'Lacunas: '+(ULT.lac.join(', ')||'nenhuma'),'Repetidas: '+(ULT.dup.join(', ')||'nenhuma'),''].concat(ULT.todos.map(function(a){return '['+(a.nv==='er'?'ERRO':'AVISO')+'] Q'+a.n+': '+a.tx;}));baixar(nomeArq()+' (relatório).txt',r.join('\n'),'text/plain;charset=utf-8');};
+$('bkp').onclick=function(){baixar('montador-backup-'+hoje()+'.json',JSON.stringify(S),'application/json');};
+$('rbkp').onchange=function(){var f=this.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var v=JSON.parse(r.result);if(!v.mats)throw 0;S=v;if(!S.ativa||!S.mats[S.ativa])S.ativa=Object.keys(S.mats)[0];salvar();pintaCampos();render();}catch(e){alert('Backup inválido.');}};r.readAsText(f);};
+window.__montador={limpar:limpar,extrair:extrair,conferir:conferir};
+carregar();pintaCampos();render();
+})();
+</script>
+</body>
+</html>

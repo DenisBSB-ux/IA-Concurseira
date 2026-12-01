@@ -437,9 +437,22 @@ function doutrinaDadmDaQuestao(q){
   for(const tm of [String(q.tema||''), String(q.temaOriginal||'')]){ const f = DADM_TEMAS.find(([re])=>re.test(tm)); if(f) return 'dadm:'+f[1]; }
   return null;
 }
+/* Português: o assunto da questão aponta a ficha da apostila (js/doutrina-pt.js, carregado ao abrir) */
+/* PT_BLOCO:INI (gerado por tools/gerar_apostila_pt.py) */
+const PT_MAPA = [["interpreta", "interpretacao"], ["ordena", "interpretacao"], ["^oracoes", "oracoes"], ["reescrita|parale|linguagem formal|clareza|vozes", "reescrita"], ["^coer|^coes|conjun|pronomes relativos|funcoes sintaticas dos pronomes relativos|vocabulo .que|vocabulo .como|correlacao|pronomes demonstrativos|pronomes possessivos|pronomes indefinidos|pronomes pessoais|pronomes de tratamento|questoes mescladas sobre pronomes", "coesao"], ["tipologia|discurso|variacoes|elementos da comunicacao", "tipologia"], ["pontuacao|convencoes", "pontuacao"], ["concordancia|particula", "concordancia"], ["crase", "crase"], ["conjugacao|locucao verbal|questoes variadas de verbo", "verbos"], ["figuras|denotacao|polissemia|vicios", "figuras"], ["significacao|semantica|sinonimos|homonimos", "semantica"], ["sujeito|predicado|termos acessorios|transitividade|adjunto adnominal|frase, oracao|questoes mescladas de sintaxe", "sintaxe"], ["regencia", "regencia"], ["colocacao|funcao sintatica dos pronomes pessoais", "colocacao"], ["formacao|adjetivo|substantivo|adverbio|preposicao|artigo|numeral|classe de palavras", "morfologia"], ["acentuacao|hifen|ortografia|fatos da lingua|fonetica|inicial maiuscula", "ortografia"]].map(([r,k])=>[new RegExp(r),k]);
+const PT_TITULOS = {"interpretacao": "Interpretação de textos", "coesao": "Coesão, coerência, conjunções e pronomes de retomada", "reescrita": "Reescrita, substituição e formalidade", "semantica": "Semântica: significação, sinônimos e parônimos", "tipologia": "Tipologia, gêneros, discurso e funções da linguagem", "sintaxe": "Termos da oração: sujeito, predicado, objetos e termos acessórios", "concordancia": "Concordância verbal e nominal", "figuras": "Figuras de linguagem, sentido e vícios", "pontuacao": "Pontuação", "oracoes": "Período composto: orações coordenadas e subordinadas", "ortografia": "Ortografia, acentuação, hífen e palavras que se confundem", "morfologia": "Morfologia: classes de palavras e formação de palavras", "crase": "Crase", "verbos": "Verbos: tempos, modos, locuções e vozes", "regencia": "Regência verbal e nominal", "colocacao": "Colocação dos pronomes átonos", "geral": "Lista de verificação de pegadinhas (todas as questões)"};
+/* PT_BLOCO:FIM */
+function doutrinaPtDaQuestao(q){
+  if(!/portugu[êe]s/i.test(String(q.materia||''))) return null;
+  for(const tm of [String(q.tema||''), String(q.temaOriginal||'')]){
+    const t = doutrinaNorm(tm).replace(/^lingua portuguesa \(portugues\)\s*-\s*/, '').trim(); if(!t) continue;
+    for(const [re,k] of PT_MAPA) if(re.test(t)) return 'pt:'+k;
+  }
+  return 'pt:geral';
+}
 function doutrinaDaQuestao(q){
   if(!q) return null;
-  { const k = doutrinaDfDaQuestao(q) || doutrinaDadmDaQuestao(q); if(k) return k; } const t = String(q.q||'') + ' ' + String(q.tema||'');
+  { const k = doutrinaDfDaQuestao(q) || doutrinaDadmDaQuestao(q) || doutrinaPtDaQuestao(q); if(k) return k; } const t = String(q.q||'') + ' ' + String(q.tema||'');
   const ehConst = /constitucional/i.test(String(q.materia||''));   // 'gerações futuras' e 'eficácia' aparecem em outras disciplinas
   if(ehConst && /Bonavides|gera[çc][õo]es|dimens[õo]es.{0,30}direitos fundamentais/i.test(t)) return 'geracoes';
   if(ehConst && /efic[áa]cia (plena|contida|limitada)|normas (constitucionais )?program[áa]ticas|classifica[çc][ãa]o tripartite|aplicabilidade das normas|restringida pelo legislador infraconstitucional/i.test(t)) return 'eficacia';
@@ -456,6 +469,7 @@ function doutrinaDaQuestao(q){
   return null;
 }
 function doutrinaTitulo(chave){
+  if(/^pt:/.test(chave)) return 'Português · ' + (PT_TITULOS[String(chave).slice(3)] || 'apostila');
   if(/^df:/.test(chave)) return DF_TITULOS[String(chave).slice(3)] || 'Conhecimentos do DF';
   if(/^cst:/.test(chave)) return 'Constitucional: jurisprudência e doutrina';
   if(/^dadm:/.test(chave)) return DADM_TITULOS[String(chave).slice(5)] || 'Direito Administrativo';
@@ -486,6 +500,17 @@ function doutrinaPsCarregar(){
     anexarScriptComTimeout(sc);
   });
   return doutrinaPsPromessa;
+}
+let doutrinaPtPromessa = null;
+function doutrinaPtCarregar(){
+  if(typeof DOUTRINA_PT!=='undefined') return Promise.resolve();
+  if(doutrinaPtPromessa) return doutrinaPtPromessa;
+  doutrinaPtPromessa = new Promise((ok,falha)=>{
+    const sc = document.createElement('script'); sc.src = 'js/doutrina-pt.js?v=' + ((window.__TCDF_BUILD__||{}).versao||'');
+    sc.onload = ok; sc.onerror = ()=>{ doutrinaPtPromessa = null; falha(new Error('Não foi possível carregar a apostila.')); };
+    anexarScriptComTimeout(sc);
+  });
+  return doutrinaPtPromessa;
 }
 let doutrinaPdpmPromessa = null;
 function doutrinaPdpmCarregar(){
@@ -557,6 +582,10 @@ async function doutrinaAbrir(chave, uid){
     document.getElementById('lei-corpo').textContent = 'Carregando…';
     try{ await doutrinaDfCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
     d = DOUTRINA_DF[String(chave).slice(3)]; if(d) ini = doutrinaDfSecao(d, BY_UID[uid]||{});
+  } else if(!d && /^pt:/.test(chave)){
+    document.getElementById('lei-corpo').textContent = 'Carregando…';
+    try{ await doutrinaPtCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
+    d = DOUTRINA_PT[String(chave).slice(3)]; if(d) ini = doutrinaDfSecao(d, BY_UID[uid]||{});
   } else if(!d && /^dadm:/.test(chave)){
     document.getElementById('lei-corpo').textContent = 'Carregando…';
     try{ await doutrinaDadmCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
