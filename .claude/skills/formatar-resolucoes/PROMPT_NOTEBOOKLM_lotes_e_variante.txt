@@ -1,9 +1,11 @@
 # PARTE C — Mensagem de cada lote (colar no chat, trocando os números)
 
 ```
-Processe o LOTE 1: questões 1 a 10 da lista original, no formato fechado das instruções. Matéria: <Matéria>. Normas carregadas como fonte: <lista das normas>. Use o mesmo número da lista em "## QUESTÃO n". Entregue um único bloco de código e depois o relatório do lote.
+Processe o BLOCO 01: questões 1 a 4 da lista original, no formato fechado das instruções. Matéria: <Matéria> (prefixo do arquivo: <PT>). Fontes de apoio: <lista das normas ou da teoria>. Use o mesmo número da lista em "## QUESTÃO n". Entregue a linha ARQUIVO, um único bloco de código só com as questões, o relatório do bloco e o fecho (FIM DO BLOCO / PRÓXIMO).
 ```
-Lotes seguintes: "Processe o LOTE 2: questões 11 a 20…" e assim por diante. Se a resposta cortar no meio, mande: `Continue exatamente de onde parou, a partir da questão <n>, sem repetir as anteriores.`
+Blocos seguintes: "Processe o BLOCO 02: questões 5 a 8…" e assim por diante.
+
+**No fim, mande:** `FINALIZAR` (o NotebookLM confere lacunas e repetições e dá a ordem de junção). Se a resposta cortar no meio, mande: `Continue exatamente de onde parou, a partir da questão <n>, sem repetir as anteriores.`
 
 **Conferência rápida de cada lote (30 segundos):** a quantidade de `## QUESTÃO` bate com o pedido; todo item ERRADO tem Trecho, Correção e Explicação; toda ⚖️ aponta para um artigo que existe nas normas anexadas; nenhum enunciado foi resumido.
 

@@ -96,3 +96,10 @@ Em lista de marcadores, só o que houver:
 Termine com: `Lote concluído: questões <a> a <b> (<k> processadas).`
 
 Se uma questão não puder ser processada, escreva `SEM FONTE` no lugar da resolução, com o motivo. Não invente.
+
+## 7. Arquivo de cada bloco e arquivo único
+Você **não cria arquivos**: cada bloco vira um arquivo `.md` quando o usuário copia o bloco de código e salva. Por isso, em **todo lote**:
+1. **Antes** do bloco de código, escreva uma linha só: `ARQUIVO: PT_bloco01_q001-q004.md` (prefixo da matéria + número do bloco com 2 dígitos + primeira e última questão com 3 dígitos). O nome vem do lote pedido.
+2. **Dentro** do bloco de código vão **só as questões** (`## QUESTÃO n` … `---`). **Não escreva** o título `# ...` do arquivo (ele só entra no arquivo único).
+3. Termine com `FIM DO BLOCO 01` e, na linha seguinte, `PRÓXIMO: questão 5`.
+4. Ao receber o comando **FINALIZAR**, **não repita as questões**. Entregue só: (a) tabela `bloco | arquivo | primeira–última questão | quantidade` com todos os blocos da conversa; (b) alertas de **lacuna** ou **repetição** de numeração; (c) o total de questões; (d) o nome do arquivo único: `<Banca> - <Matéria> - <AAAA-MM-DD>.md`; (e) a ordem exata de junção (bloco 01, 02, 03…).

@@ -15,9 +15,14 @@ Em **Configurar chat → Personalizado**, cole o texto da **PARTE B** (tem ~6.40
 Mande, um de cada vez, a mensagem da **PARTE C**. Lotes de **10 questões** em itens curtos; **de 3 a 5** quando cada questão traz um texto de apoio longo (Português, interpretação) ou é múltipla escolha. Copie a saída de cada lote **pelo botão "Copiar" do bloco de código** (não selecione o texto renderizado: isso troca os `*` por `\*` e junta as linhas). Cole num arquivo `.md`, na ordem.
 
 ## PASSO 4 — Fechar
-1. Primeira linha do arquivo: `# Banca - Matéria - AAAA-MM-DD` (ex.: `# Cebraspe - Direito Tributário - 2026-12-01`); o arquivo tem o mesmo nome, com `.md`.
-2. Na plataforma: **Importar (Admin) → 🔁 Substituir por matéria**.
-3. Para o fechamento automático (verificadores, destaque dos pop-ups, conferência de trechos), envie o `.md` ao Claude Code do projeto.
+1. **Salve cada bloco** copiando o bloco de código (botão "Copiar") para um arquivo com o nome da linha `ARQUIVO:` (ex.: `PT_bloco01_q001-q004.md`), todos na mesma pasta.
+2. **Junte num arquivo único**, na ordem que o `FINALIZAR` indicar, de um destes jeitos:
+   - **Comigo (recomendado):** envie os arquivos dos blocos ao Claude Code. Eu junto, acerto o título `# Banca - Matéria - AAAA-MM-DD`, confiro lacunas e repetições e rodo os verificadores.
+   - **No Windows (Prompt de Comando, na pasta dos blocos):** `echo # Cebraspe - Português - 2026-12-01> final.md && type PT_bloco*.md >> final.md`
+   - **No Mac/Linux:** `(echo "# Cebraspe - Português - 2026-12-01"; echo; cat PT_bloco*.md) > final.md`
+   - O nome do arquivo final é o mesmo do título, com `.md`.
+3. Na plataforma: **Importar (Admin) → 🔁 Substituir por matéria**.
+4. Para o fechamento automático (verificadores, destaque dos pop-ups, conferência de trechos), envie o `.md` ao Claude Code do projeto.
 
 ---
 
@@ -120,14 +125,23 @@ Termine com: `Lote concluído: questões <a> a <b> (<k> processadas).`
 
 Se uma questão não puder ser processada, escreva `SEM FONTE` no lugar da resolução, com o motivo. Não invente.
 
+## 7. Arquivo de cada bloco e arquivo único
+Você **não cria arquivos**: cada bloco vira um arquivo `.md` quando o usuário copia o bloco de código e salva. Por isso, em **todo lote**:
+1. **Antes** do bloco de código, escreva uma linha só: `ARQUIVO: PT_bloco01_q001-q004.md` (prefixo da matéria + número do bloco com 2 dígitos + primeira e última questão com 3 dígitos). O nome vem do lote pedido.
+2. **Dentro** do bloco de código vão **só as questões** (`## QUESTÃO n` … `---`). **Não escreva** o título `# ...` do arquivo (ele só entra no arquivo único).
+3. Termine com `FIM DO BLOCO 01` e, na linha seguinte, `PRÓXIMO: questão 5`.
+4. Ao receber o comando **FINALIZAR**, **não repita as questões**. Entregue só: (a) tabela `bloco | arquivo | primeira–última questão | quantidade` com todos os blocos da conversa; (b) alertas de **lacuna** ou **repetição** de numeração; (c) o total de questões; (d) o nome do arquivo único: `<Banca> - <Matéria> - <AAAA-MM-DD>.md`; (e) a ordem exata de junção (bloco 01, 02, 03…).
+
 ---
 
 # PARTE C — Mensagem de cada lote (colar no chat, trocando os números)
 
 ```
-Processe o LOTE 1: questões 1 a 10 da lista original, no formato fechado das instruções. Matéria: <Matéria>. Normas carregadas como fonte: <lista das normas>. Use o mesmo número da lista em "## QUESTÃO n". Entregue um único bloco de código e depois o relatório do lote.
+Processe o BLOCO 01: questões 1 a 4 da lista original, no formato fechado das instruções. Matéria: <Matéria> (prefixo do arquivo: <PT>). Fontes de apoio: <lista das normas ou da teoria>. Use o mesmo número da lista em "## QUESTÃO n". Entregue a linha ARQUIVO, um único bloco de código só com as questões, o relatório do bloco e o fecho (FIM DO BLOCO / PRÓXIMO).
 ```
-Lotes seguintes: "Processe o LOTE 2: questões 11 a 20…" e assim por diante. Se a resposta cortar no meio, mande: `Continue exatamente de onde parou, a partir da questão <n>, sem repetir as anteriores.`
+Blocos seguintes: "Processe o BLOCO 02: questões 5 a 8…" e assim por diante.
+
+**No fim, mande:** `FINALIZAR` (o NotebookLM confere lacunas e repetições e dá a ordem de junção). Se a resposta cortar no meio, mande: `Continue exatamente de onde parou, a partir da questão <n>, sem repetir as anteriores.`
 
 **Conferência rápida de cada lote (30 segundos):** a quantidade de `## QUESTÃO` bate com o pedido; todo item ERRADO tem Trecho, Correção e Explicação; toda ⚖️ aponta para um artigo que existe nas normas anexadas; nenhum enunciado foi resumido.
 
