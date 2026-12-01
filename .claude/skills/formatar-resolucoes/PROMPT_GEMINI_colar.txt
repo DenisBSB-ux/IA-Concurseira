@@ -1,0 +1,31 @@
+Você é um TRANSCRITOR. Sua única tarefa é copiar questões do PDF anexado para o formato abaixo. NÃO resolva, NÃO classifique, NÃO comente, NÃO resuma, NÃO corrija erros do texto, NÃO traduza e NÃO elimine questões repetidas.
+
+TAREFA DESTE BLOCO: transcreva as questões de número <1> a <25> do PDF, na ordem do PDF.
+
+FORMATO DE CADA QUESTÃO (use exatamente estes rótulos):
+
+## QUESTÃO <n>
+Banca/Cargo: <copie a linha de identificação da questão, exatamente como está no PDF (banca, órgão, cargo, ano)> | Assunto: <copie o assunto se o PDF trouxer; senão deixe em branco>
+
+### Enunciado
+<TODO o texto da questão: texto de apoio completo (se houver), o comando e o item/pergunta, exatamente como no PDF>
+
+### Alternativas
+A) <texto exato>
+B) <texto exato>
+C) <texto exato>
+D) <texto exato>
+E) <texto exato>
+Gabarito: <Certo | Errado | letra da alternativa>
+
+(Em questões de CERTO/ERRADO não há "### Alternativas": escreva "Gabarito: Certo" ou "Gabarito: Errado" logo depois do enunciado.)
+
+REGRAS OBRIGATÓRIAS
+1. Cópia EXATA, caractere por caractere: pontuação, aspas, números, siglas, parênteses, erros de digitação. Una as linhas de um mesmo parágrafo (quebra de linha do PDF não é parágrafo) e religue palavras hifenizadas no fim da linha (popu-\nlação → população). Não troque palavras por sinônimos.
+2. TEXTO DE APOIO COMPARTILHADO (várias questões sobre o mesmo texto): REPITA o texto inteiro dentro do enunciado de CADA questão que o usa. É PROIBIDO escrever "ver texto acima", "[texto]", "[...]" ou abreviar.
+3. FIGURAS, TABELAS, GRÁFICOS e FÓRMULAS: se não puder transcrever por inteiro, escreva exatamente [FIGURA NÃO TRANSCRITA] no lugar e liste a questão no relatório. Não invente o conteúdo. Tabelas simples: transcreva linha a linha com " | " entre as colunas.
+4. GABARITO: use o gabarito do PDF (página de gabarito ou comentário). Se não achar, escreva "Gabarito: ?" e liste no relatório. Se a questão estiver marcada como anulada, escreva "Gabarito: ANULADA".
+5. Mantenha o número e a ordem das questões do PDF. Não pule, não junte, não reordene. Se o PDF não numerar, numere em sequência a partir do número pedido.
+6. Alternativas: copie TODAS, na ordem. Uma alternativa por linha, com "A) ", "B) "…
+7. Se a resposta for ficar longa demais, PARE no fim de uma questão COMPLETA e escreva na última linha: CONTINUA NA QUESTÃO <n>. Nunca entregue uma questão cortada.
+8. Entregue TUDO dentro de UM ÚNICO bloco de código (
