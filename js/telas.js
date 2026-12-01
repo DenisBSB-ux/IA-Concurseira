@@ -1207,27 +1207,35 @@ function renderMateriaPage(){
 }
 
 /* ---------- aba "Matérias": todas as apostilas em PDF (abrem no Google Drive) ---------- */
-function apostilasDe(materia){ if(typeof APOSTILAS === 'undefined') return []; const m = apostilaMateria(materia); return APOSTILAS.filter(a => a.m === materia || a.m === m); }
+function apostilasDe(materia){
+  if(typeof APOSTILAS === 'undefined') return [];
+  const sem = String(materia || '').replace(/^[^-]+ - /, '');      // "Banca - Matéria" (sem data) também acha a apostila
+  const cand = new Set([materia, apostilaMateria(materia), sem, apostilaMateria(sem)]);
+  return APOSTILAS.filter(a => cand.has(a.m));
+}
 function apostilaChip(materia){
   const ap = apostilasDe(materia), n = ap.length; if(!n) return '';
   const um = n === 1;
-  return ` <button type="button" class="ap-link" ${um ? 'data-apostila-pop="' + esc(String(APOSTILAS.indexOf(ap[0]))) + '"' : 'data-apostilas-mat="' + esc(materia) + '"'} title="${um ? 'Ler a apostila em PDF (abre numa janela)' : 'Ver as ' + n + ' apostilas desta matéria'}"><span class="ap-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6M9 12h6"/></svg></span><span class="ap-tx">${um ? 'Apostila' : n + ' apostilas'}</span></button>`;
+  return ` <button type="button" class="ap-link" data-apostila-pop="${esc(String(APOSTILAS.indexOf(ap[0])))}" title="${um ? 'Ler a apostila em PDF (abre numa janela)' : 'Ler as ' + n + ' apostilas desta matéria (abre numa janela)'}"><span class="ap-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6M9 12h6"/></svg></span><span class="ap-tx">${um ? 'Apostila' : n + ' apostilas'}</span></button>`;
 }
 /* janela (pop-up) com o PDF da apostila: arquivo do site direto; do Drive, pela visualização incorporada */
 function apostilaPopAbrir(i){
   const a = (typeof APOSTILAS !== 'undefined') ? APOSTILAS[i] : null; if(!a) return;
+  const irmas = APOSTILAS.map((x, j) => x.m === a.m ? j : -1).filter(j => j >= 0);
   const url = apostilaUrl(a), src = a.url ? a.url + '#view=FitH&toolbar=1' : 'https://drive.google.com/file/d/' + a.id + '/preview';
   let box = document.getElementById('ap-pop'); if(box) box.remove();
   box = document.createElement('div'); box.id = 'ap-pop'; box.className = 'ap-pop'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', a.t);
   box.innerHTML = `<div class="ap-pop-cx"><div class="ap-pop-top"><div class="ap-pop-t"><b>${esc(a.m)}</b><small>${esc(a.t)}</small></div>
     <a class="ap-pop-bt" href="${esc(url)}" target="_blank" rel="noopener noreferrer" title="Abrir em outra aba">↗ Abrir</a>${a.url ? `<a class="ap-pop-bt" href="${esc(a.url)}" download title="Baixar o PDF">⬇ Baixar</a>` : ''}
     <button type="button" class="ap-pop-x" data-ap-pop-fechar="1" aria-label="Fechar">✕</button></div>
+    ${irmas.length > 1 ? `<div class="ap-pop-abas" role="tablist" aria-label="Apostilas de ${esc(a.m)}">${irmas.map(j => `<button type="button" role="tab" class="ap-pop-aba${j === i ? ' on' : ''}" data-ap-pop-troca="${j}" aria-selected="${j === i}" title="${esc(APOSTILAS[j].t)}">${esc(APOSTILAS[j].t.replace(/^.*? · /, '').slice(0, 60))}</button>`).join('')}</div>` : ''}
     <iframe class="ap-pop-fr" src="${esc(src)}" title="${esc(a.t)}"></iframe>
     <p class="ap-pop-ajuda">Se o PDF não aparecer aqui (alguns celulares não mostram PDF em janela), use <b>↗ Abrir</b> ou <b>⬇ Baixar</b>.</p></div>`;
   document.body.appendChild(box);
 }
 document.addEventListener('click', e => {
   const t = e.target; if(!t || !t.closest) return;
+  const tr = t.closest('[data-ap-pop-troca]'); if(tr){ e.preventDefault(); e.stopPropagation(); apostilaPopAbrir(+tr.dataset.apPopTroca); return; }
   const b = t.closest('[data-apostila-pop]'); if(b){ e.preventDefault(); e.stopPropagation(); apostilaPopAbrir(+b.dataset.apostilaPop); return; }
   const l = t.closest('a[data-ap-i]'); if(l && !(e.ctrlKey || e.metaKey || e.shiftKey || e.button)){ e.preventDefault(); apostilaPopAbrir(+l.dataset.apI); return; }
   if(t.closest('[data-ap-pop-fechar]') || t === document.getElementById('ap-pop')){ const p = document.getElementById('ap-pop'); if(p) p.remove(); }

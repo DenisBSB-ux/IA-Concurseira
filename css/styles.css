@@ -3174,3 +3174,9 @@ body.theme-light .cx-tema{ background:rgba(255,255,255,.8); border-color:rgba(60
 .pv-resumo{ display:inline-flex; align-items:center; gap:6px; margin-top:10px; font:inherit; font-size:12.5px; font-weight:700; padding:6px 12px; border-radius:999px; border:1px solid currentColor; background:transparent; color:inherit; cursor:pointer; }
 .pv-resumo:hover{ background:rgba(79,143,214,.18); }
 .pv-resumo:focus-visible{ outline:2px solid var(--gold,#a5b4fc); outline-offset:2px; }
+
+/* abas das apostilas da mesma matéria dentro do pop-up */
+.ap-pop-abas{ display:flex; gap:6px; flex-wrap:wrap; padding:8px 12px; border-bottom:1px solid var(--paper-line,#444); }
+.ap-pop-aba{ font:inherit; font-size:12px; font-weight:650; padding:5px 11px; border-radius:999px; border:1px solid currentColor; background:transparent; color:inherit; cursor:pointer; opacity:.75; max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.ap-pop-aba:hover{ opacity:1; }
+.ap-pop-aba.on{ opacity:1; background:rgba(79,143,214,.28); }
