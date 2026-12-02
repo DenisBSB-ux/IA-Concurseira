@@ -1710,10 +1710,21 @@ function distribuicaoAssuntosMateriaHtml(m){
     // todos os itens e subitens do edital, na ordem e um por linha; as questões entram na linha do seu item e as vazias esperam ser preenchidas
     const nrm = x => String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
     const porLabel = new Map(); temas.forEach(x => porLabel.set(nrm(x), x)); const usados = new Set(), out = [];
+    // assunto da lista que não tem o mesmo texto do item (ex.: "2.1 Pessoas naturais", "1 LINDB" × item "2 Pessoas naturais" do edital): vai para o item de maior afinidade de palavras
+    const candidatos = linhasEd.filter(L => !L.cab).map(L => ({ L, st: concStems(L.label.replace(/^\d+(?:\.\d+)*\s+/, '')) }));
+    const doItem = new Map();      // label do item -> assuntos da lista que caem nele
+    temas.forEach(x => {
+      if(linhasEd.some(L => !L.cab && nrm(L.label) === nrm(x))) return;
+      const ts = concStems(String(x).replace(/^\d+(?:\.\d+)*\s+/, '')); if(!ts.size) return;
+      let melhor = null, pts = 0;
+      candidatos.forEach(c => { let n = 0; ts.forEach(w => { if(c.st.has(w)) n++; }); if(n > pts){ pts = n; melhor = c.L; } });
+      if(melhor){ const k = melhor.label; doItem.set(k, (doItem.get(k) || []).concat(x)); }
+    });
     linhasEd.forEach(L => {
       if(L.cab){ out.push(`<div class="ed-materia">${esc(L.cab)}</div>`); return; }
-      const x = porLabel.get(nrm(L.label));
+      const x = porLabel.get(nrm(L.label)), ass = doItem.get(L.label);
       if(x){ usados.add(x); out.push(linhaTema(x)); }
+      else if(ass && ass.length){ ass.forEach(a => usados.add(a)); out.push(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)}</div></div>`, ...ass.map(linhaTema)); }
       else if(L.pai) out.push(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)}</div></div>`);
       else out.push(`<div class="bar-row composicao-linha conc-assunto-falta" title="Assunto do edital sem questões nesta lista"><div class="name">⚠️ ${esc(L.label)} <span class="conc-tag-falta">FALTA</span></div><div class="bar-track"><div class="bar-fill" style="width:0%;"></div></div><div class="pct">0</div></div>`);
     });
