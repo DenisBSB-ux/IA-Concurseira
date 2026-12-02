@@ -795,14 +795,17 @@ function concursoAnaliseAssuntos(){
   const cmp = concursoComparar(CONCURSO), tp = CONCURSO.topicos || {};
   const temasPorMateria = {}; ALL_QUESTIONS.forEach(q => { (temasPorMateria[q.materia] = temasPorMateria[q.materia] || new Set()).add(q.tema || 'Geral'); });
   const filtro = {};      // matéria da base -> { permitidos:Set, faltam:[...] }
-  CONC_CATALOGO.forEach(e => {
+  // matérias criadas pela importação com o nome exato de uma matéria do edital (ex.: "Legislação Tributária") também filtram pelo edital
+  const imps = []; cmp.linhas.forEach(l => l.diretas.forEach(e => { if(String(e.slug).startsWith('imp:') && concNorm(e.mat) === concNorm(l.materia) && !imps.includes(e)) imps.push(e); }));
+  CONC_CATALOGO.concat(imps).forEach(e => {
     const linhas = cmp.linhas.filter(l => l.diretas.includes(e) && (tp[l.materia] || []).length);
     if(!linhas.length) return;                                   // lista só relacionada (ou sem tópicos no edital): não filtra
     const nomes = [e.mat].concat(e.mat2 || []);
     const temas = new Set(); nomes.forEach(n => (temasPorMateria[n] || new Set()).forEach(t => temas.add(t)));
     const itens = [];
     linhas.forEach(l => tp[l.materia].forEach(x => { const texto = x.t + ' ' + (x.subs || []).join(' '); itens.push({ materia: l.materia, n: x.n, t: x.t, texto, stems: concStems(texto) }); }));
-    const permitidos = new Set([...temas].filter(t => concursoTemaCasa(t, itens)));
+    // matéria criada pela importação: o assunto de cada questão já foi trocado pelo "N item do edital"; sem número = fora do edital
+    const permitidos = new Set([...temas].filter(t => imps.includes(e) ? /^\d+(?:\.\d+)*\s/.test(t) : concursoTemaCasa(t, itens)));
     filtro[e.mat] = { permitidos, todos: temas, itens, nomes };
     (e.mat2 || []).forEach(n => { filtro[n] = filtro[e.mat]; });
   });
