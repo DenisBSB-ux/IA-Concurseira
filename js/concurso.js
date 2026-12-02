@@ -411,11 +411,30 @@ document.addEventListener('change', async e => {
 });
 
 /* ---------- textos que dependem do concurso ---------- */
+/* destaca palavras-chave do resumo do edital: valores, datas, quantidades e termos decisivos */
+function concDestaque(v){
+  let h = esc(String(v == null ? '' : v));
+  const marca = (re, cls) => { h = h.replace(re, m => '\u0001' + cls + '\u0002' + m + '\u0003'); };
+  marca(/R\$\s?[\d.]+(?:,\d{2})?/g, 'k-v');
+  marca(/\b\d{1,2}\/\d{1,2}(?:\/\d{2,4})?\b/g, 'k-d');
+  marca(/\b\d+(?:,\d+)?\s?%/g, 'k-v');
+  marca(/\b\d+\s?(?:horas?|h|questões|questão|itens|vagas?|anos?|meses|dias|pontos?)\b/gi, 'k-n');
+  marca(/\b(?:eliminatória|classificatória|eliminatório|classificatório|Certo\/Errado|não zerar|dissertação|prorrogável|previsto|mínimo)\b/gi, 'k-p');
+  return h.replace(/\u0001(k-[a-z])\u0002/g, '<mark class="$1">').replace(/\u0003/g, '</mark>');
+}
 function concursoDetalhesHtml(){
-  const c = CONCURSO, li = (r, v) => v ? `<li><b>${esc(r)}:</b> ${esc(v)}</li>` : '';
-  return `${c.preEdital ? '<p><span class="tag-pre">Pré-edital</span> <small>Cadastrado a partir de um edital anterior, como referência para o próximo concurso do cargo.</small></p>' : ''}<ul>${li('Concurso', c.nome)}${li('Órgão', c.orgao)}${li('Cargo', c.cargo)}${li('Banca', c.banca)}${li('Data da prova', PROVA_TCDF.rotulo)}${li('Remuneração inicial', c.remuneracao)}${li('Vagas', c.vagas)}${(c.itens || []).map(p => li(p[0], p[1])).join('')}${(c.itensCargo || []).map(p => li(p[0] + ' (cargo)', p[1])).join('')}</ul>
-    ${(c.materias || []).length ? `<div class="prova-sub">Matérias do edital${Object.keys(c.qtd || {}).length ? ' (itens na prova)' : ''}</div><ul>${c.materias.map(m => `<li>${esc(m)}${(c.qtd || {})[m] ? ' <small>· ' + concNum(c.qtd[m]) + (c.qtd[m] === 1 ? ' item' : ' itens') + '</small>' : ''}</li>`).join('')}</ul>` : ''}
-    <small>Dados lidos do edital: confira no documento oficial${c.link ? ' (link na barra lateral)' : ''}.</small>`;
+  const c = CONCURSO, ico = { 'Concurso':'🏛️', 'Órgão':'🏢', 'Cargo':'💼', 'Banca':'📝', 'Data da prova':'📅', 'Remuneração inicial':'💰', 'Vagas':'👥' };
+  const rows = [['Concurso', c.nome], ['Órgão', c.orgao], ['Cargo', c.cargo], ['Banca', c.banca], ['Data da prova', PROVA_TCDF.rotulo], ['Remuneração inicial', c.remuneracao], ['Vagas', c.vagas]]
+    .concat(c.itens || [], (c.itensCargo || []).map(p => [p[0] + ' (cargo)', p[1]])).filter(r => r[1]);
+  const topo = ['Data da prova', 'Remuneração inicial', 'Vagas', 'Banca'].map(k => rows.find(r => r[0] === k)).filter(Boolean);
+  const resto = rows.filter(r => !topo.includes(r));
+  const card = r => `<div class="rs-card"><span class="rs-ic" aria-hidden="true">${ico[r[0]] || '•'}</span><span class="rs-l">${esc(r[0])}</span><b class="rs-v">${concDestaque(r[1])}</b></div>`;
+  const mats = c.materias || [], qtd = c.qtd || {};
+  return `<div class="rs">${c.preEdital ? '<p class="rs-pre"><span class="tag-pre">Pré-edital</span> <small>Cadastrado a partir de um edital anterior, como referência para o próximo concurso do cargo.</small></p>' : ''}
+    ${topo.length ? `<div class="rs-cards">${topo.map(card).join('')}</div>` : ''}
+    <dl class="rs-lista">${resto.map(r => `<div class="rs-lin"><dt>${esc(r[0])}</dt><dd>${concDestaque(r[1])}</dd></div>`).join('')}</dl>
+    ${mats.length ? `<div class="rs-tit">Matérias do edital${Object.keys(qtd).length ? ' <small>itens na prova</small>' : ''}</div><div class="rs-mats">${mats.map(m => `<span class="rs-mat">${esc(m)}${qtd[m] ? `<b>${concNum(qtd[m])}</b>` : ''}</span>`).join('')}</div>` : ''}
+    <p class="rs-nota">Dados lidos do edital: confira no documento oficial${c.link ? ' (link na barra lateral)' : ''}.</p></div>`;
 }
 const MOTIVACAO_GERAL = [
   'Constância vence intensidade: um pouco todo dia leva mais longe do que um dia heroico.',
