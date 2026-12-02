@@ -599,6 +599,51 @@ function parseTxtQuestions(content){
   return { results, ignoradas, semGabarito };
 }
 
+/* Distribuição automática pelo edital: com um concurso e cargo ativos, cada questão vai para a matéria do edital cujo item casa com o assunto dela
+   (número da lei/decreto e palavras do item), e o assunto passa a ser "N título do item". Questão sem item claro fica na matéria dominante
+   (aparece como fora do edital). Só vale se a maioria das questões casar. */
+function distribuirPorEdital(results){
+  try{
+    if(typeof CONCURSO === 'undefined' || CONCURSO.padrao || typeof concStems !== 'function') return null;
+    const top = CONCURSO.topicos || {}, mats = (CONCURSO.materias || []).filter(m => (top[m] || []).length);
+    if(!mats.length) return null;
+    const cands = [];
+    mats.forEach(m => top[m].forEach(x => {
+      const ents = [{ n:String(x.n), t:String(x.t) }].concat((x.subs || []).map(sb => { const mm = String(sb).match(/^(\d+(?:\.\d+)*)\.?\s+(.*)$/); return mm ? { n:mm[1], t:mm[2] } : null; }).filter(Boolean));
+      ents.forEach(e => { const t = e.t.replace(/\s*\.\s*$/, ''); cands.push({ materia:m, label:e.n + ' ' + t, raw:t, stems:concStems(t) }); });
+    }));
+    const grupos = new Map(), semItem = [];
+    results.forEach(r => {
+      const txt = String(r.tema || r.assunto || '').replace(/^Fora do edital.*$/i, '');
+      const alvo = concStems(txt), nums = [...alvo].filter(w => String(w).startsWith('n:'));
+      const mSigla = txt.match(/\barts?\.[^)]*?\b(?:do|da)\s+([A-Z]{2,})\b/), sigla = mSigla && mSigla[1] !== 'LC' ? mSigla[1] : '';      // "(arts. 33 a 65 do RIR)": a fonte precisa constar do item
+      let melhor = null, ps = 0;
+      cands.forEach(c => {
+        if(sigla && !c.raw.includes(sigla)) return;
+        let comum = 0; alvo.forEach(w => { if(c.stems.has(w)) comum++; });
+        const okNum = nums.length ? nums.some(n => c.stems.has(n)) : (alvo.size && (comum >= 3 || (comum >= 2 && comum / alvo.size >= 0.8)) && comum / alvo.size >= 0.6);
+        if(okNum && comum > ps){ ps = comum; melhor = c; }
+      });
+      if(melhor){ r.tema = melhor.label; if(!grupos.has(melhor.materia)) grupos.set(melhor.materia, []); grupos.get(melhor.materia).push(r); }
+      else semItem.push(r);
+    });
+    const casadas = results.length - semItem.length;
+    if(!grupos.size || casadas / results.length < 0.6) return null;
+    let dominante = null, mx = 0; grupos.forEach((v, k) => { if(v.length > mx){ mx = v.length; dominante = k; } });
+    semItem.forEach(r => { grupos.get(dominante).push(r); });
+    return { grupos, casadas, total: results.length, dominante };
+  }catch(_){ return null; }
+}
+async function aplicarDistribuicao(dist, content, ignoradas, semGabarito){
+  const resumo = []; let importadas = 0, puladas = 0;
+  for(const [mat, lista] of dist.grupos){
+    lista.sort((a, b) => (a.n || 0) - (b.n || 0));
+    await aplicarImportacao(mat, content, lista, ignoradas, semGabarito, 'somar');
+    const lg = STATE.importLog || {}; importadas += lg.importadas || 0; puladas += lg.puladasPorJaExistir || 0; resumo.push(mat + ' (' + lista.length + ')');
+  }
+  STATE.importLog = Object.assign({}, STATE.importLog, { importadas, puladasPorJaExistir: puladas, materia: resumo.join(' · '), distribuidoPeloEdital: true });
+  STATE.materia = dist.dominante; render();
+}
 async function processImportedText(content, sugestaoNome, modoForcado){
   let materiaNome = (STATE.importDeckName||'').trim();
   // Um "# Nome da Matéria" no início (formato do "⬇ Baixar", ver
@@ -637,6 +682,12 @@ async function processImportedText(content, sugestaoNome, modoForcado){
       STATE.importPendente = { content, materiaNome, results, ignoradas, semGabarito, existentesCount: existentes.length };
       render();
       return;
+    }
+
+    // lista misturada (ou de nome genérico): o site reconhece o assunto de cada questão e a coloca na matéria do edital correspondente
+    if(existentes.length===0 && !modoForcado && !noExistente){
+      const dist = distribuirPorEdital(results);
+      if(dist){ await aplicarDistribuicao(dist, content, ignoradas, semGabarito); return; }
     }
 
     // Nome novo: compara o CONTEÚDO (enunciados) com as matérias existentes e, se
