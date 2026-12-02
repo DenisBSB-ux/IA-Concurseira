@@ -617,6 +617,10 @@ async function processImportedText(content, sugestaoNome, modoForcado){
   // matéria que já existe.
   const mesmoSlug = materiaComMesmoSlug(materiaNome);
   if(mesmoSlug) materiaNome = mesmoSlug;
+  // título "Banca - Matéria - data" cuja matéria já existe na base (ex.: "CEBRASPE - AFO - 2026-12-02" → AFO): as questões entram nessa
+  // matéria, sem criar uma aba nova, e os assuntos caem nos itens do edital dela. Soma (nunca substitui) o que já existe.
+  const noExistente = materiaDoTituloExistente(materiaNome);
+  if(noExistente){ materiaNome = noExistente; if(!modoForcado) modoForcado = 'somar'; }
 
   try{
     const { results, ignoradas, semGabarito } = parseTxtQuestions(content);
@@ -940,6 +944,12 @@ function comLimiteDeTempo(promise, ms, mensagemTimeout){
     promise,
     new Promise((_, reject) => setTimeout(() => reject(new Error(mensagemTimeout||'Tempo esgotado.')), ms)),
   ]);
+}
+function materiaDoTituloExistente(nome){
+  const m = String(nome||'').match(/^.+? - (.+) - \d{4}(?:-\d{2}-\d{2})?$/); if(!m) return '';
+  const chave = x => String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  const alvo = chave(m[1]); if(!alvo) return '';
+  return materiasDisponiveis().find(x => x !== nome && chave(x) === alvo) || '';
 }
 function materiaComMesmoSlug(materiaNome){
   const slug = slugify(materiaNome);
