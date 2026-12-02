@@ -1121,7 +1121,7 @@ document.addEventListener('click', (ev)=>{
   let el = document.getElementById('prova-modal');
   if(!el){
     el = document.createElement('div'); el.id = 'prova-modal'; el.className = 'lei-modal'; el.hidden = true;
-    el.innerHTML = `<div class="lei-caixa prova-caixa" role="dialog" aria-label="Resumo do certame"><div class="lei-barra"><strong>Resumo do certame</strong><button type="button" class="btn-ui" data-prova-fechar="1" title="Fechar (Esc)">✕</button></div><div class="lei-corpo prova-det" id="prova-corpo"></div></div>`;
+    el.innerHTML = `<div class="lei-caixa prova-caixa" role="dialog" aria-label="Resumo do Edital"><div class="lei-barra"><strong>Resumo do Edital</strong><button type="button" class="btn-ui" data-prova-fechar="1" title="Fechar (Esc)">✕</button></div><div class="lei-corpo prova-det" id="prova-corpo"></div></div>`;
     el.addEventListener('mousedown', e=>{ if(e.target===el || (e.target.closest && e.target.closest('[data-prova-fechar]'))) el.hidden = true; });
     el.addEventListener('click', e=>{ if(e.target.closest && e.target.closest('[data-prova-fechar]')) el.hidden = true; });
     document.addEventListener('keydown', e=>{ if(e.key==='Escape' && !el.hidden) el.hidden = true; });
@@ -1129,7 +1129,7 @@ document.addEventListener('click', (ev)=>{
   }
   document.getElementById('prova-corpo').innerHTML = provaDetalhesHtml(); el.hidden = false;
 });
-function provaContagemHtml(){
+function provaContagemHtml(semResumo){
   const dias = provaDias();
   const rot = String(PROVA_TCDF.rotulo || ''), mp = /^(.*?)\s*\((.*)\)\s*$/.exec(rot);
   const dataTxt = mp ? mp[1] : rot, detalhe = mp ? mp[2] : '';
@@ -1144,7 +1144,7 @@ function provaContagemHtml(){
     <div class="pv-dias">${num !== '' ? `<b>${num}</b>` : ''} <span>${lbl}</span></div>
     ${cp ? `<div class="pv-compat" title="Quanto da prova deste cargo já tem questões na plataforma"><div class="pv-compat-t"><span>Base × cargo</span><b>${cp.pct}%</b></div><div class="pv-barra"><i style="width:${cp.pct}%"></i></div></div>` : ''}
     ${PROVA_TCDF.link ? `<a class="pv-link" href="${esc(PROVA_TCDF.link)}" target="_blank" rel="noopener noreferrer">${CONCURSO.padrao ? 'Cespe' : esc(CONCURSO.banca||'Banca')}: edital e avisos ↗</a>` : ''}
-    <button type="button" class="pv-resumo" data-prova-detalhes="1" title="Abre um resumo do edital: cargo, vagas, remuneração, fases, matérias e pesos">📋 Resumo do certame</button>
+    ${semResumo ? '' : '<button type="button" class="pv-resumo" data-prova-detalhes="1" title="Abre o resumo do edital: cargo, vagas, remuneração, fases, matérias e pesos"><svg class="pv-ic" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h6"/></svg><span>Resumo do Edital</span><i aria-hidden="true">›</i></button>'}
   </div>`;
 }
 function renderSyncSidebarBlock(){
@@ -1173,7 +1173,7 @@ function renderSyncSidebarBlock(){
       <button class="side-action-btn compact" id="btn-dispensar-alertas-sobrescrita" style="margin-top:4px;">Dispensar</button>
     </div>` : ''}
     <button class="side-action-btn compact" id="btn-sair-google" title="Sair da conta Google neste aparelho (o progresso continua salvo na nuvem)"><span class="sair-ic" aria-hidden="true">⎋</span> Sair da conta</button>
-    ${provaContagemHtml()}
+    ${provaContagemHtml(!STATE.viewImportar && getLocalTab(STATE.materia)==='reta')}
   </div></div>`;
 }
 
@@ -1250,12 +1250,12 @@ function renderApostilas(){
   const kb = n => n >= 1024 ? (n/1024).toFixed(1).replace('.', ',') + ' MB' : n + ' KB';
   return `<div class="ap-aba">
     ${(typeof teoriaPainelHtml === 'function' && STATE.materia) ? teoriaPainelHtml(STATE.materia) : ''}
-    <h3 class="ap-h">📚 Matérias — apostilas em PDF</h3>
-    <p class="ap-sub">${todas.length} apostilas em ${ordem.length} matérias. As apostilas abrem direto do site.</p>
-    <input type="search" id="ap-busca" class="ap-busca" placeholder="Buscar apostila ou matéria…" aria-label="Buscar apostila">
+    <div class="ap-topo"><h3 class="ap-h">📚 Matérias</h3><span class="ap-cont"><b>${todas.length}</b> apostilas · <b>${ordem.length}</b> matérias</span></div>
+    <p class="ap-sub">Apostilas em PDF por matéria. Toque para ler numa janela.</p>
+    <div class="ap-busca-cx"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input type="search" id="ap-busca" class="ap-busca" placeholder="Buscar apostila ou matéria…" aria-label="Buscar apostila"></div>
     ${ordem.map(m => `<section class="ap-grupo ${m===foco?'foco':''}" data-ap-grupo="${esc(m)}">
-      <h4>${esc(m)} <small>${grupos[m].length} apostila${grupos[m].length>1?'s':''}</small></h4>${teoriaBotoesMateria(m)}
-      <ul>${grupos[m].map(a => `<li data-ap-item="${esc((m+' '+a.t).toLowerCase())}"><a href="${esc(apostilaUrl(a))}" data-ap-i="${APOSTILAS.indexOf(a)}" target="_blank" rel="noopener noreferrer">📄 ${esc(a.t)}</a> <small>${kb(a.kb)}${a.local ? '' : ' · Drive'}</small></li>`).join('')}</ul>
+      <h4><span class="ap-ini" aria-hidden="true">${esc(m.replace(/[^A-Za-zÀ-ú0-9]/g,'').slice(0,2).toUpperCase())}</span><span class="ap-nome">${esc(m)}</span><small class="ap-n">${grupos[m].length}</small></h4>${teoriaBotoesMateria(m)}
+      <ul>${grupos[m].map(a => `<li data-ap-item="${esc((m+' '+a.t).toLowerCase())}"><a href="${esc(apostilaUrl(a))}" data-ap-i="${APOSTILAS.indexOf(a)}" target="_blank" rel="noopener noreferrer"><span class="ap-pdf" aria-hidden="true">PDF</span><span class="ap-tt">${esc(a.t)}</span><small>${kb(a.kb)}</small><i aria-hidden="true">›</i></a></li>`).join('')}</ul>
     </section>`).join('')}
     <p class="ap-vazio" hidden>Nenhuma apostila encontrada.</p>
   </div>`;

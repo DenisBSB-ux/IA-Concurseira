@@ -3171,8 +3171,6 @@ body.theme-light .cx-tema{ background:rgba(255,255,255,.8); border-color:rgba(60
 @media (max-width:560px){ .cx-user{ gap:8px; } .cx-conta{ width:auto; flex:1; } }
 
 /* botão "Resumo do certame" abaixo do link do edital */
-.pv-resumo{ display:inline-flex; align-items:center; gap:6px; margin-top:10px; font:inherit; font-size:12.5px; font-weight:700; padding:6px 12px; border-radius:999px; border:1px solid currentColor; background:transparent; color:inherit; cursor:pointer; }
-.pv-resumo:hover{ background:rgba(79,143,214,.18); }
 .pv-resumo:focus-visible{ outline:2px solid var(--gold,#a5b4fc); outline-offset:2px; }
 
 /* abas das apostilas da mesma matéria dentro do pop-up */
@@ -3191,3 +3189,19 @@ body:not(.theme-light) .bc-btn.ativo::before{ background:#b7b3ff; }
 .qm-ordem .chip.selected::before, #chip-ordem .chip.selected::before{ content:"✓ "; }
 body:not(.theme-light) .qm-ordem .chip.selected, body:not(.theme-light) #chip-ordem .chip.selected{ background:#6b63ff; border-color:#b7b3ff; color:#fff; box-shadow:0 0 0 2px rgba(183,179,255,.35); }
 .qm-ordem .chip:not(.selected){ opacity:.82; }
+
+/* v725 — botão "Resumo do Edital" e aba Matérias renovados */
+.pv-resumo{ display:flex; align-items:center; gap:8px; width:100%; box-sizing:border-box; margin-top:10px; font:inherit; font-size:13px; font-weight:700; padding:9px 12px; border-radius:10px; border:1px solid rgba(79,143,214,.55); background:linear-gradient(135deg,rgba(79,143,214,.28),rgba(79,143,214,.10)); color:inherit; cursor:pointer; text-align:left; transition:background .15s,transform .1s,border-color .15s; }
+.pv-resumo .pv-ic{ flex:none; opacity:.95; } .pv-resumo span{ flex:1; } .pv-resumo i{ font-style:normal; font-size:18px; line-height:1; opacity:.7; transition:transform .15s; }
+.pv-resumo:hover{ background:linear-gradient(135deg,rgba(79,143,214,.42),rgba(79,143,214,.18)); border-color:#4f8fd6; } .pv-resumo:hover i{ transform:translateX(3px); } .pv-resumo:active{ transform:scale(.98); }
+.pv-resumo:focus-visible{ outline:2px solid var(--gold,#a5b4fc); outline-offset:2px; }
+.ap-aba{ max-width:none; } .ap-topo{ display:flex; align-items:baseline; justify-content:space-between; gap:10px; flex-wrap:wrap; } .ap-cont{ font-size:12.5px; opacity:.75; } .ap-cont b{ font-size:14px; }
+.ap-busca-cx{ position:relative; margin:0 0 14px; } .ap-busca-cx svg{ position:absolute; left:11px; top:50%; transform:translateY(-50%); opacity:.55; pointer-events:none; } .ap-busca-cx .ap-busca{ margin:0; padding:10px 12px 10px 34px; border-radius:10px; }
+.ap-aba{ display:block; } .ap-aba .ap-grupo{ margin-bottom:12px; padding:12px 14px; border-radius:12px; }
+.ap-grupo h4{ display:flex; align-items:center; gap:10px; margin:0 0 8px; font-size:15px; } .ap-ini{ flex:none; width:30px; height:30px; border-radius:8px; display:inline-flex; align-items:center; justify-content:center; font-size:12px; font-weight:800; background:rgba(79,143,214,.22); border:1px solid rgba(79,143,214,.4); } .ap-nome{ flex:1; min-width:0; overflow-wrap:anywhere; }
+.ap-grupo h4 .ap-n{ flex:none; margin:0; opacity:1; font-size:11.5px; font-weight:700; padding:2px 9px; border-radius:999px; background:color-mix(in srgb,currentColor 12%,transparent); }
+.ap-grupo li{ padding:0; border-top:0; margin-top:6px; } .ap-grupo li a{ display:flex; align-items:center; gap:10px; padding:9px 10px; border-radius:9px; text-decoration:none; border:1px solid var(--paper-line); background:color-mix(in srgb,currentColor 4%,transparent); transition:background .15s,border-color .15s,transform .1s; }
+.ap-grupo li a:hover{ background:rgba(79,143,214,.18); border-color:#4f8fd6; } .ap-grupo li a:active{ transform:scale(.99); }
+.ap-pdf{ flex:none; font-size:10px; font-weight:800; letter-spacing:.4px; padding:3px 6px; border-radius:5px; background:#c0392b; color:#fff; } .ap-tt{ flex:1; min-width:0; overflow-wrap:anywhere; line-height:1.3; }
+.ap-grupo li a small{ flex:none; margin:0; font-size:11.5px; opacity:.65; } .ap-grupo li a i{ flex:none; font-style:normal; font-size:18px; opacity:.55; }
+@media (min-width:900px){ .ap-aba .ap-grupo ul{ display:grid; grid-template-columns:1fr 1fr; gap:0 10px; } }
