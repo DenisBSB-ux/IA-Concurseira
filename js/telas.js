@@ -1693,18 +1693,35 @@ function distribuicaoAssuntosMateriaHtml(m){
   // lista adaptada ao cargo: assuntos do edital que ainda não têm questões nesta lista ficam em destaque
   const an = (typeof concursoAssuntosDe==='function') ? concursoAssuntosDe(m) : null;
   const faltamHtml = (an && an.faltam.length) ? `<div class="conc-assuntos-falta">${an.faltam.map(x=>`<div class="bar-row composicao-linha conc-assunto-falta" title="Assunto do edital sem questões nesta lista"><div class="name">⚠️ ${x.n} ${esc(concCurto(x.t))} <span class="conc-tag-falta">FALTA</span></div><div class="bar-track"><div class="bar-fill" style="width:0%;"></div></div><div class="pct">0</div></div>`).join('')}</div>` : '';
-  if(!temas.length) return '<div class="composicao-art-vazio">Nenhuma questão nesta matéria.</div>' + faltamHtml;
-  const max = Math.max(...Object.values(cont));
+  const linhasEd = (typeof concursoEditalLinhas==='function') ? concursoEditalLinhas(m) : null;
+  if(!temas.length && !linhasEd) return '<div class="composicao-art-vazio">Nenhuma questão nesta matéria.</div>' + faltamHtml;
+  const max = Math.max(1, ...Object.values(cont));
   // matérias sem base legal (Português, Redes, Análise de Dados e IA): sem o menu de artigos (não se aplica)
   const semArt = materiaSemArtigos(m);
-  return temas.map(t=>{
+  const linhaTema = t=>{
     const k = 'ass:'+m+'||'+t;
     if(semArt) return `<div class="composicao-det"><div class="bar-row composicao-linha" title="${esc(t)}"><div class="name">${esc(t)}${(an && !an.permitidos.has(t)) ? ' <span class="conc-tag-fora">fora do edital</span>' : ''}</div><div class="bar-track"><div class="bar-fill" style="width:${Math.max(4, Math.round(cont[t]*100/max))}%;"></div></div><div class="pct">${cont[t]} <button type="button" class="btn-treinar-tema" data-treinar-tema="1" title="Estudar só as questões deste assunto">▶</button></div></div></div>`;
     return `<details class="composicao-det" data-comp-tema="${esc(k)}" ${COMPOSICAO_ABERTOS.has(k)?'open':''}>
       <summary class="bar-row composicao-linha" title="${esc(t)}"><div class="name">${esc(t)}${(an && !an.permitidos.has(t)) ? ' <span class="conc-tag-fora">fora do edital</span>' : ''}</div><div class="bar-track"><div class="bar-fill" style="width:${Math.max(4, Math.round(cont[t]*100/max))}%;"></div></div><div class="pct">${cont[t]} <button type="button" class="btn-treinar-tema" data-treinar-tema="1" title="Estudar só as questões deste assunto">▶</button></div></summary>
       <div class="composicao-arts">${COMPOSICAO_ABERTOS.has(k)?detalharArtigosDoAssunto(m,t):''}</div>
     </details>`;
-  }).join('') + faltamHtml;
+  };
+  if(linhasEd){
+    // todos os itens e subitens do edital, na ordem e um por linha; as questões entram na linha do seu item e as vazias esperam ser preenchidas
+    const nrm = x => String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+    const porLabel = new Map(); temas.forEach(x => porLabel.set(nrm(x), x)); const usados = new Set(), out = [];
+    linhasEd.forEach(L => {
+      if(L.cab){ out.push(`<div class="ed-materia">${esc(L.cab)}</div>`); return; }
+      const x = porLabel.get(nrm(L.label));
+      if(x){ usados.add(x); out.push(linhaTema(x)); }
+      else if(L.pai) out.push(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)}</div></div>`);
+      else out.push(`<div class="bar-row composicao-linha conc-assunto-falta" title="Assunto do edital sem questões nesta lista"><div class="name">⚠️ ${esc(L.label)} <span class="conc-tag-falta">FALTA</span></div><div class="bar-track"><div class="bar-fill" style="width:0%;"></div></div><div class="pct">0</div></div>`);
+    });
+    const extras = temas.filter(x => !usados.has(x));
+    if(extras.length) out.push('<div class="ed-materia">Outros assuntos desta lista</div>', ...extras.map(linhaTema));
+    return out.join('');
+  }
+  return temas.map(linhaTema).join('') + faltamHtml;
 }
 // artigos de um assunto; matérias que citam a mesma norma (ex.: Lei 14.133 em Licitações, Contratos, IN 5, Decreto 44.330)
 // têm os artigos somados em conjunto (questões, acertos e erros)

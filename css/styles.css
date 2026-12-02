@@ -3234,3 +3234,7 @@ body:not(.theme-light) .sair-conf-cx{ background:#1b1f27; color:#e6e8ec; }
 
 /* v728 — Resumo do Edital: palavras-chave só em negrito (sem cor de fundo) */
 .rs mark, .rs mark.k-v, .rs mark.k-d, .rs mark.k-n, .rs mark.k-p{ background:transparent; padding:0; font-weight:800; }
+
+/* v748 — assuntos na ordem do edital: matéria, itens com subitens e linhas aguardando questões */
+.ed-materia{ margin:14px 0 6px; font-size:12px; font-weight:800; letter-spacing:.4px; text-transform:uppercase; opacity:.75; }
+.ed-pai{ font-weight:800; margin-top:8px; background:transparent !important; border-bottom:1px solid rgba(128,128,128,.25); } .ed-pai .name{ white-space:normal; }
