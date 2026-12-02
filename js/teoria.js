@@ -272,6 +272,7 @@ const LEI_FONTES = {
   'Lei 12.527':{ arquivo:'js/l12527-texto.js', global:'L12527_TEXTO', titulo:'Lei 12.527/2011 · Lei de Acesso à Informação (LAI)', max:47 },
   'Lei 8.429':{ arquivo:'js/l8429-texto.js', global:'L8429_TEXTO', titulo:'Lei 8.429/1992 · Improbidade Administrativa (com a Lei 14.230/2021)', max:25 },
   'Lei 9.784':{ arquivo:'js/l9784-texto.js', global:'L9784_TEXTO', titulo:'Lei 9.784/1999 · Processo Administrativo Federal', max:70 },
+  'Lei 4.717':{ arquivo:'js/l4717-texto.js', global:'L4717_TEXTO', titulo:'Lei Distrital 4.717/2011 · Carreira de Auditoria Tributária do DF (texto compilado do SINJ-DF, art. 11 com a LC 959/2019; conferir a Lei 7.351/2023, que reestruturou a tabela e os vencimentos)', max:21 },
   'Lei 2.834':{ arquivo:'js/l2834-texto.js', global:'L2834_TEXTO', titulo:'Lei Distrital 2.834/2001 · recepciona a Lei 9.784/1999', max:3 },
   'Decreto-lei 4.657':{ arquivo:'js/lindb-texto.js', global:'LINDB_TEXTO', titulo:'LINDB · Decreto-Lei 4.657/1942 (Lei de Introdução às normas do Direito Brasileiro)', max:30 },
   LODF:{ arquivo:'js/lodf-texto.js', global:'LODF_TEXTO', titulo:'Lei Orgânica do Distrito Federal', max:365 },

@@ -279,6 +279,14 @@ const APOSTILAS = [
   "kb": 389,
   "url": "apostilas/afo-decreto-distrital-32-598-2010.pdf",
   "local": true
+ },
+ {
+  "m": "Auditoria Tributária DF",
+  "t": "Lei 4.717/2011 — Auditoria Tributária do DF (apostila por capítulos)",
+  "id": "",
+  "kb": 71,
+  "url": "apostilas/auditoria-tributaria-df/Auditoria_Tributaria_DF_apostila.pdf",
+  "local": true
  }
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
