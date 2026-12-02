@@ -828,6 +828,8 @@ function concursoMarcarForaDoCargo(){
   const f = concursoAnaliseAssuntos(); if(!f) return;
   const ver = concursoForaVisivel();      // ligado: a questão aparece, só marcada como fora do edital
   ALL_QUESTIONS.forEach(q => { const a = f[q.materia]; if(a && !a.permitidos.has(q.tema || 'Geral')){ q.foraAssunto = true; if(!ver) q.duplicataOculta = true; } });
+  // assunto "Fora do edital — …" é fora do edital em qualquer matéria: some com a chave em "Matérias do edital" e volta em "Todas as matérias"
+  ALL_QUESTIONS.forEach(q => { if(!q.foraAssunto && typeof ehForaDoEdital === 'function' && String(q.tema || '').startsWith('Fora do edital')){ q.foraAssunto = true; if(!ver) q.duplicataOculta = true; } });
 }
 function concursoAssuntosDe(matBase){ const f = concursoAnaliseAssuntos(); return f ? (f[matBase] || null) : null; }
 function concursoChipFaltam(matBase){
