@@ -796,7 +796,7 @@ function concursoAnaliseAssuntos(){
   const temasPorMateria = {}; ALL_QUESTIONS.forEach(q => { (temasPorMateria[q.materia] = temasPorMateria[q.materia] || new Set()).add(q.tema || 'Geral'); });
   const filtro = {};      // matéria da base -> { permitidos:Set, faltam:[...] }
   // matérias criadas pela importação com o nome exato de uma matéria do edital (ex.: "Legislação Tributária") também filtram pelo edital
-  const imps = []; cmp.linhas.forEach(l => l.diretas.forEach(e => { if(String(e.slug).startsWith('imp:') && concNorm(e.mat) === concNorm(l.materia) && !imps.includes(e)) imps.push(e); }));
+  const imps = []; cmp.linhas.forEach(l => l.diretas.forEach(e => { if(String(e.slug).startsWith('imp:') && (concNorm(e.mat) === concNorm(l.materia) || concNucleo(e.mat) === concNucleo(l.materia)) && !imps.includes(e)) imps.push(e); }));
   CONC_CATALOGO.concat(imps).forEach(e => {
     const linhas = cmp.linhas.filter(l => l.diretas.includes(e) && (tp[l.materia] || []).length);
     if(!linhas.length) return;                                   // lista só relacionada (ou sem tópicos no edital): não filtra
