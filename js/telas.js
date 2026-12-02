@@ -1717,7 +1717,7 @@ function distribuicaoAssuntosMateriaHtml(m){
       if(linhasEd.some(L => !L.cab && nrm(L.label) === nrm(x))) return;
       const ts = concStems(String(x).replace(/^\d+(?:\.\d+)*\s+/, '')); if(!ts.size) return;
       let melhor = null, pts = 0;
-      candidatos.forEach(c => { let n = 0; ts.forEach(w => { if(c.st.has(w)) n++; }); if(n > pts){ pts = n; melhor = c.L; } });
+      candidatos.forEach(c => { let n = 0; ts.forEach(w => { if(c.st.has(w)) n++; }); const sc = n ? n + (/^\d+\s/.test(c.L.label) ? 0.5 : 0) + n / (c.st.size || 1) * 0.1 : 0; if(sc > pts){ pts = sc; melhor = c.L; } });      // mais palavras em comum; empate: item de nível 1 e depois o mais específico
       if(melhor){ const k = melhor.label; doItem.set(k, (doItem.get(k) || []).concat(x)); }
     });
     linhasEd.forEach(L => {
