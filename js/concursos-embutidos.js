@@ -7397,7 +7397,7 @@ const CONCURSOS_EMBUTIDOS = [
   "embutido": true,
   "naoCobradas": ["adm-lgpd-lai", "analise-dados-ia"],
   "tambemMostrar": ["lei-14133", "contratos"],
-  "semListaMaterias": ["Economia e Finanças Públicas", "Contabilidade Pública", "Direito Financeiro", "Direito Tributário", "Legislação Tributária", "Direito Civil, Empresarial e Penal"],
+  "semListaMaterias": ["Economia e Finanças Públicas", "Contabilidade Pública", "Direito Financeiro", "Direito Tributário", "Legislação Tributária"],
   "mantemVisiveis": ["afo", "d-tributario", "direito-civil"],
   "preEdital": true,
   "nome": "SEEC 2019 — Auditor Fiscal da Receita do DF",
@@ -7458,7 +7458,9 @@ const CONCURSOS_EMBUTIDOS = [
    "Contabilidade Pública",
    "Direito Administrativo",
    "Direito Constitucional",
-   "Direito Civil, Empresarial e Penal",
+   "Direito Civil",
+   "Direito Empresarial",
+   "Direito Penal",
    "Economia e Finanças Públicas",
    "Tecnologia da Informação",
    "Matemática",
@@ -7470,7 +7472,6 @@ const CONCURSOS_EMBUTIDOS = [
    "Contabilidade Pública": 8,
    "Direito Administrativo": 10,
    "Direito Constitucional": 10,
-   "Direito Civil, Empresarial e Penal": 10,
    "Economia e Finanças Públicas": 10,
    "Tecnologia da Informação": 10,
    "Matemática": 5,
@@ -7822,306 +7823,310 @@ const CONCURSOS_EMBUTIDOS = [
      ]
     }
    ],
-   "Direito Civil, Empresarial e Penal": [
-    {
-     "n": 1,
-     "t": "Direito Civil — Lei de introdução às normas do direito brasileiro",
-     "subs": [
-      "1.1 Vigência, aplicação, obrigatoriedade, interpretação e integração das leis.",
-      "1.2 Conflito das leis no tempo.",
-      "1.3 Eficácia das leis no espaço."
-     ]
-    },
-    {
-     "n": 2,
-     "t": "Direito Civil — Pessoas naturais",
-     "subs": [
-      "2.1 Conceito.",
-      "2.2 Início da pessoa natural.",
-      "2.3 Personalidade.",
-      "2.4 Capacidade.",
-      "2.5 Direitos da personalidade.",
-      "2.6 Domicílio."
-     ]
-    },
-    {
-     "n": 3,
-     "t": "Direito Civil — Pessoas jurídicas",
-     "subs": [
-      "3.1 Disposições Gerais.",
-      "3.2 Constituição.",
-      "3.3 Extinção.",
-      "3.4 Sociedades de fato.",
-      "3.5 Associações.",
-      "3.6 Fundações."
-     ]
-    },
-    {
-     "n": 4,
-     "t": "Direito Civil — Bens imóveis, móveis e públicos",
-     "subs": []
-    },
-    {
-     "n": 5,
-     "t": "Direito Civil — Fato jurídico",
-     "subs": []
-    },
-    {
-     "n": 6,
-     "t": "Direito Civil — Negócio jurídico",
-     "subs": [
-      "6.1 Disposições gerais.",
-      "6.2 Invalidade."
-     ]
-    },
-    {
-     "n": 7,
-     "t": "Direito Civil — Prescrição",
-     "subs": [
-      "7.1 Disposições gerais."
-     ]
-    },
-    {
-     "n": 8,
-     "t": "Direito Civil — Decadência",
-     "subs": []
-    },
-    {
-     "n": 9,
-     "t": "Direito Civil — Direitos reais e obrigacionais",
-     "subs": [
-      "9.1 Conceito; natureza; distinção. 8 Propriedade.",
-      "9.1 Conceito.",
-      "9.2 Noções gerais.",
-      "9.3 Aquisição, perda; restrições ao direito de propriedade.",
-      "9.4 Condomínio."
-     ]
-    },
-    {
-     "n": 10,
-     "t": "Direito Civil — Posse",
-     "subs": [
-      "10.1 Conceito.",
-      "10.2 Classificação.",
-      "10.3 Aquisição.",
-      "10.4 Perda.",
-      "10.5 Efeitos da posse.",
-      "10.6 Posse e detenção."
-     ]
-    },
-    {
-     "n": 11,
-     "t": "Direito Civil — Direitos reais sobre a coisa alheia",
-     "subs": [
-      "11.1 Conceito, superfície, servidões, usufruto, uso, habitação, penhor, hipoteca e propriedade fiduciária."
-     ]
-    },
-    {
-     "n": 12,
-     "t": "Direito Civil — Obrigações",
-     "subs": [
-      "12.1 Direitos reais, direitos pessoais.",
-      "12.2 Obrigações de dar, de fazer, de não fazer.",
-      "12.3 Obrigações decorrentes de atos ilícitos.",
-      "12.4 Solidariedade, indivisibilidade, inexecução.",
-      "12.5 Transmissão das obrigações.",
-      "12.6 Adimplemento e extinção."
-     ]
-    },
-    {
-     "n": 13,
-     "t": "Direito Civil — Contratos",
-     "subs": [
-      "13.1 Conceito.",
-      "13.2 Classificação.",
-      "13.3 Formação.",
-      "13.4 Efeitos.",
-      "13.5 Revisão.",
-      "13.6 Extinção.",
-      "13.7 Contrato, pré-contrato e negociações preliminares.",
-      "13.8 Compra e venda.",
-      "13.9 Troca ou permuta.",
-      "13.10 Doação.",
-      "13.11 Empréstimo.",
-      "13.12 Prestação de serviço.",
-      "13.13 Empreitada.",
-      "13.14 Depósito.",
-      "13.15 Mandato, fiança e aval.",
-      "13.16 Sociedade. Parceria rural.",
-      "13.17 Transporte."
-     ]
-    },
-    {
-     "n": 14,
-     "t": "Direito Civil — Alienação fiduciária em garantia",
-     "subs": []
-    },
-    {
-     "n": 15,
-     "t": "Direito Civil — Cooperativas",
-     "subs": [
-      "15.1 Conceito.",
-      "15.2 Natureza.",
-      "15.3 Regime jurídico.",
-      "15.4 Atos cooperativos, operações de mercado."
-     ]
-    },
-    {
-     "n": 16,
-     "t": "Direito Civil — Casamento",
-     "subs": [
-      "16.1 Regime de bens.",
-      "16.2 Dissolução da sociedade conjugal."
-     ]
-    },
-    {
-     "n": 17,
-     "t": "Direito Civil — Sucessão legítima",
-     "subs": [
-      "17.1 Ordem de vocação hereditária.",
-      "17.2 Herdeiros legítimos, necessários.",
-      "17.3 Direito de representação."
-     ]
-    },
-    {
-     "n": 18,
-     "t": "Direito Civil — Sucessão testamentária",
-     "subs": [
-      "18.1 Noções.",
-      "18.2 Testamento público.",
-      "18.3 Particular.",
-      "18.4 Capacidade para testar.",
-      "18.5 Usufruto.",
-      "18.6 Revogação dos testamentos."
-     ]
-    },
-    {
-     "n": 19,
-     "t": "Direito Civil — Herança",
-     "subs": [
-      "19.1 Noções.",
-      "19.2 Aceitação.",
-      "19.3 Desistência.",
-      "19.4 Exclusão."
-     ]
-    },
-    {
-     "n": 20,
-     "t": "Direito Civil — Inventário e partilha",
-     "subs": []
-    },
-    {
-     "n": 21,
-     "t": "Direito Empresarial — Direito empresarial",
-     "subs": [
-      "1.1 Empresário.",
-      "1.1.1 Conceito, caracterização, inscrição, capacidade.",
-      "1.2 Institutos complementares.",
-      "1.2.1 Nome empresarial, estabelecimento empresarial, escrituração.",
-      "1.2.2 Microempresa e empresa de pequeno porte.",
-      "1.2.3 Prepostos.",
-      "1.2.4 Escrituração."
-     ]
-    },
-    {
-     "n": 22,
-     "t": "Direito Empresarial — Títulos de crédito",
-     "subs": [
-      "2.1 Classificação dos títulos de crédito.",
-      "2.2 Letra de câmbio.",
-      "2.3 Nota promissória.",
-      "2.4 Cheque.",
-      "2.5 Duplicata.",
-      "2.6 Protesto."
-     ]
-    },
-    {
-     "n": 23,
-     "t": "Direito Empresarial — Direito societário",
-     "subs": [
-      "3.1 Conceito de sociedades.",
-      "3.1.1 Sociedades simples e empresárias.",
-      "3.2 Sociedade limitada.",
-      "3.3 Sociedade anônima.",
-      "3.4 Lei Federal nº 6.404/1976 e suas alterações.",
-      "3.5 Operações societárias.",
-      "3.6 Dissolução e liquidação de sociedades."
-     ]
-    },
-    {
-     "n": 24,
-     "t": "Direito Empresarial — Contratos mercantis",
-     "subs": [
-      "4.1 Características.",
-      "4.2 Compra e venda mercantil.",
-      "4.3 Franquia (franchising).",
-      "4.4 Contratos bancários impróprios.",
-      "4.4.1 Alienação fiduciária em garantia, arrendamento mercantil (leasing), faturização (factoring)."
-     ]
-    },
-    {
-     "n": 25,
-     "t": "Direito Empresarial — Direito falimentar",
-     "subs": [
-      "5.1 Lei Federal nº 11.101/2005 e suas alterações.",
-      "5.2 Teoria geral do direito falimentar."
-     ]
-    },
-    {
-     "n": 26,
-     "t": "Direito Empresarial — O comércio eletrônico",
-     "subs": []
-    },
-    {
-     "n": 27,
-     "t": "Direito Penal — Aplicação da lei penal",
-     "subs": []
-    },
-    {
-     "n": 28,
-     "t": "Direito Penal — Crime",
-     "subs": []
-    },
-    {
-     "n": 29,
-     "t": "Direito Penal — Dolo e culpa",
-     "subs": []
-    },
-    {
-     "n": 30,
-     "t": "Direito Penal — Crimes contra a fé pública",
-     "subs": [
-      "4.1 Falsidade de títulos e outros papéis públicos; falsidade documental; fraudes em certames de interesse público."
-     ]
-    },
-    {
-     "n": 31,
-     "t": "Direito Penal — Crimes contra a administração pública",
-     "subs": [
-      "5.1 Crimes praticados por funcionário público e por particular contra a administração pública."
-     ]
-    },
-    {
-     "n": 32,
-     "t": "Direito Penal — Lei Federal nº 8.429/1992 e suas alterações (improbidade administrativa)",
-     "subs": []
-    },
-    {
-     "n": 33,
-     "t": "Direito Penal — Lei Federal nº 8.137/1990 e suas alterações (crimes contra a ordem tributária)",
-     "subs": []
-    },
-    {
-     "n": 34,
-     "t": "Direito Penal — Lei Federal nº 10.028/2000 (crimes contra as finanças públicas)",
-     "subs": []
-    },
-    {
-     "n": 35,
-     "t": "Direito Penal — Infração administrativa",
-     "subs": []
-    }
-   ],
+   "Direito Civil": [
+      {
+       "n": 1,
+       "t": "Lei de introdução às normas do direito brasileiro",
+       "subs": [
+        "1.1 Vigência, aplicação, obrigatoriedade, interpretação e integração das leis.",
+        "1.2 Conflito das leis no tempo.",
+        "1.3 Eficácia das leis no espaço."
+       ]
+      },
+      {
+       "n": 2,
+       "t": "Pessoas naturais",
+       "subs": [
+        "2.1 Conceito.",
+        "2.2 Início da pessoa natural.",
+        "2.3 Personalidade.",
+        "2.4 Capacidade.",
+        "2.5 Direitos da personalidade.",
+        "2.6 Domicílio."
+       ]
+      },
+      {
+       "n": 3,
+       "t": "Pessoas jurídicas",
+       "subs": [
+        "3.1 Disposições Gerais.",
+        "3.2 Constituição.",
+        "3.3 Extinção.",
+        "3.4 Sociedades de fato.",
+        "3.5 Associações.",
+        "3.6 Fundações."
+       ]
+      },
+      {
+       "n": 4,
+       "t": "Bens imóveis, móveis e públicos",
+       "subs": []
+      },
+      {
+       "n": 5,
+       "t": "Fato jurídico",
+       "subs": []
+      },
+      {
+       "n": 6,
+       "t": "Negócio jurídico",
+       "subs": [
+        "6.1 Disposições gerais.",
+        "6.2 Invalidade."
+       ]
+      },
+      {
+       "n": 7,
+       "t": "Prescrição",
+       "subs": [
+        "7.1 Disposições gerais."
+       ]
+      },
+      {
+       "n": 8,
+       "t": "Decadência",
+       "subs": []
+      },
+      {
+       "n": 9,
+       "t": "Direitos reais e obrigacionais",
+       "subs": [
+        "9.1 Conceito; natureza; distinção. 8 Propriedade.",
+        "9.1 Conceito.",
+        "9.2 Noções gerais.",
+        "9.3 Aquisição, perda; restrições ao direito de propriedade.",
+        "9.4 Condomínio."
+       ]
+      },
+      {
+       "n": 10,
+       "t": "Posse",
+       "subs": [
+        "10.1 Conceito.",
+        "10.2 Classificação.",
+        "10.3 Aquisição.",
+        "10.4 Perda.",
+        "10.5 Efeitos da posse.",
+        "10.6 Posse e detenção."
+       ]
+      },
+      {
+       "n": 11,
+       "t": "Direitos reais sobre a coisa alheia",
+       "subs": [
+        "11.1 Conceito, superfície, servidões, usufruto, uso, habitação, penhor, hipoteca e propriedade fiduciária."
+       ]
+      },
+      {
+       "n": 12,
+       "t": "Obrigações",
+       "subs": [
+        "12.1 Direitos reais, direitos pessoais.",
+        "12.2 Obrigações de dar, de fazer, de não fazer.",
+        "12.3 Obrigações decorrentes de atos ilícitos.",
+        "12.4 Solidariedade, indivisibilidade, inexecução.",
+        "12.5 Transmissão das obrigações.",
+        "12.6 Adimplemento e extinção."
+       ]
+      },
+      {
+       "n": 13,
+       "t": "Contratos",
+       "subs": [
+        "13.1 Conceito.",
+        "13.2 Classificação.",
+        "13.3 Formação.",
+        "13.4 Efeitos.",
+        "13.5 Revisão.",
+        "13.6 Extinção.",
+        "13.7 Contrato, pré-contrato e negociações preliminares.",
+        "13.8 Compra e venda.",
+        "13.9 Troca ou permuta.",
+        "13.10 Doação.",
+        "13.11 Empréstimo.",
+        "13.12 Prestação de serviço.",
+        "13.13 Empreitada.",
+        "13.14 Depósito.",
+        "13.15 Mandato, fiança e aval.",
+        "13.16 Sociedade. Parceria rural.",
+        "13.17 Transporte."
+       ]
+      },
+      {
+       "n": 14,
+       "t": "Alienação fiduciária em garantia",
+       "subs": []
+      },
+      {
+       "n": 15,
+       "t": "Cooperativas",
+       "subs": [
+        "15.1 Conceito.",
+        "15.2 Natureza.",
+        "15.3 Regime jurídico.",
+        "15.4 Atos cooperativos, operações de mercado."
+       ]
+      },
+      {
+       "n": 16,
+       "t": "Casamento",
+       "subs": [
+        "16.1 Regime de bens.",
+        "16.2 Dissolução da sociedade conjugal."
+       ]
+      },
+      {
+       "n": 17,
+       "t": "Sucessão legítima",
+       "subs": [
+        "17.1 Ordem de vocação hereditária.",
+        "17.2 Herdeiros legítimos, necessários.",
+        "17.3 Direito de representação."
+       ]
+      },
+      {
+       "n": 18,
+       "t": "Sucessão testamentária",
+       "subs": [
+        "18.1 Noções.",
+        "18.2 Testamento público.",
+        "18.3 Particular.",
+        "18.4 Capacidade para testar.",
+        "18.5 Usufruto.",
+        "18.6 Revogação dos testamentos."
+       ]
+      },
+      {
+       "n": 19,
+       "t": "Herança",
+       "subs": [
+        "19.1 Noções.",
+        "19.2 Aceitação.",
+        "19.3 Desistência.",
+        "19.4 Exclusão."
+       ]
+      },
+      {
+       "n": 20,
+       "t": "Inventário e partilha",
+       "subs": []
+      }
+     ],
+     "Direito Empresarial": [
+      {
+       "n": 1,
+       "t": "Direito empresarial",
+       "subs": [
+        "1.1 Empresário.",
+        "1.1.1 Conceito, caracterização, inscrição, capacidade.",
+        "1.2 Institutos complementares.",
+        "1.2.1 Nome empresarial, estabelecimento empresarial, escrituração.",
+        "1.2.2 Microempresa e empresa de pequeno porte.",
+        "1.2.3 Prepostos.",
+        "1.2.4 Escrituração."
+       ]
+      },
+      {
+       "n": 2,
+       "t": "Títulos de crédito",
+       "subs": [
+        "2.1 Classificação dos títulos de crédito.",
+        "2.2 Letra de câmbio.",
+        "2.3 Nota promissória.",
+        "2.4 Cheque.",
+        "2.5 Duplicata.",
+        "2.6 Protesto."
+       ]
+      },
+      {
+       "n": 3,
+       "t": "Direito societário",
+       "subs": [
+        "3.1 Conceito de sociedades.",
+        "3.1.1 Sociedades simples e empresárias.",
+        "3.2 Sociedade limitada.",
+        "3.3 Sociedade anônima.",
+        "3.4 Lei Federal nº 6.404/1976 e suas alterações.",
+        "3.5 Operações societárias.",
+        "3.6 Dissolução e liquidação de sociedades."
+       ]
+      },
+      {
+       "n": 4,
+       "t": "Contratos mercantis",
+       "subs": [
+        "4.1 Características.",
+        "4.2 Compra e venda mercantil.",
+        "4.3 Franquia (franchising).",
+        "4.4 Contratos bancários impróprios.",
+        "4.4.1 Alienação fiduciária em garantia, arrendamento mercantil (leasing), faturização (factoring)."
+       ]
+      },
+      {
+       "n": 5,
+       "t": "Direito falimentar",
+       "subs": [
+        "5.1 Lei Federal nº 11.101/2005 e suas alterações.",
+        "5.2 Teoria geral do direito falimentar."
+       ]
+      },
+      {
+       "n": 6,
+       "t": "O comércio eletrônico",
+       "subs": []
+      }
+     ],
+     "Direito Penal": [
+      {
+       "n": 1,
+       "t": "Aplicação da lei penal",
+       "subs": []
+      },
+      {
+       "n": 2,
+       "t": "Crime",
+       "subs": []
+      },
+      {
+       "n": 3,
+       "t": "Dolo e culpa",
+       "subs": []
+      },
+      {
+       "n": 4,
+       "t": "Crimes contra a fé pública",
+       "subs": [
+        "4.1 Falsidade de títulos e outros papéis públicos; falsidade documental; fraudes em certames de interesse público."
+       ]
+      },
+      {
+       "n": 5,
+       "t": "Crimes contra a administração pública",
+       "subs": [
+        "5.1 Crimes praticados por funcionário público e por particular contra a administração pública."
+       ]
+      },
+      {
+       "n": 6,
+       "t": "Lei Federal nº 8.429/1992 e suas alterações (improbidade administrativa)",
+       "subs": []
+      },
+      {
+       "n": 7,
+       "t": "Lei Federal nº 8.137/1990 e suas alterações (crimes contra a ordem tributária)",
+       "subs": []
+      },
+      {
+       "n": 8,
+       "t": "Lei Federal nº 10.028/2000 (crimes contra as finanças públicas)",
+       "subs": []
+      },
+      {
+       "n": 9,
+       "t": "Infração administrativa",
+       "subs": []
+      }
+     ],
    "Economia e Finanças Públicas": [
     {
      "n": 1,
