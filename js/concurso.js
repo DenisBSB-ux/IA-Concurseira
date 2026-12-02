@@ -521,6 +521,12 @@ function concPalavrasContidas(nome, alvo){
   const a = tk(nome), b = new Set(tk(alvo));
   return a.length >= 3 && a.every(w => b.has(w));
 }
+/* lista importada cujo nome é o de um assunto do edital (ex.: item 13 "Lei Distrital nº 4.717/2011 (…)"): a lista cobre esse assunto e conta como do cargo */
+function concListaCasaTopico(nome, titulo){
+  const a = concNucleo(nome), b = concNorm(titulo);
+  return a.length >= 12 && b.length >= 12 && (a === b || b.includes(a) || a.includes(b));
+}
+function concTopicosDoCargo(){ try{ return [].concat(...Object.values(CONCURSO.topicos || {})); }catch(_){ return []; } }
 /* listas importadas (fora do catálogo das 20) cujo núcleo bate com a matéria do edital: a lista é da base e vale para qualquer edital */
 function concImportadasDaMateria(m){
   const alvo = concNucleo(m); if(!alvo) return [];
@@ -726,6 +732,7 @@ function concursoMateriaNoCargo(nome, cmp){
   if(e) return cmp.usados.has(e.slug);
   // lista importada por você que não é uma das 20 da base: fica se o nome bater com alguma matéria do edital
   const nn = concNucleo(nome);
+  if(concTopicosDoCargo().some(x => concListaCasaTopico(nome, x.t))) return true;
   return cmp.linhas.some(l => { const ln = concNorm(l.materia), lc = concNucleo(l.materia); return ln.includes(nm) || nm.includes(ln) || (nn && lc && (nn === lc || lc.includes(nn) || nn.includes(lc))); });
 }
 /* para o cargo ativo: quais matérias da base ficam visíveis, quais saem e quais do edital ainda não têm lista */
@@ -741,8 +748,11 @@ function concursoListaAdaptada(nomes){
 function materiasDoPerfil(){
   const todas = materiasDisponiveis();
   const a = concursoListaAdaptada(todas);
-  return (a.adapta && !concursoForaVisivel()) ? a.visiveis : todas;
+  const lista = (a.adapta && !concursoForaVisivel()) ? a.visiveis : todas;
+  return lista.filter(m => !MATERIAS_FORA_DA_LISTA.has(concNorm(m)));
 }
+/* matérias tiradas da lista (pedido do usuário em 02/12/2026): Adm Geral & Pub e Administrativo (geral); as questões continuam guardadas */
+const MATERIAS_FORA_DA_LISTA = new Set(['adm geral pub', 'administrativo geral']);
 document.addEventListener('click', e => {
   const t = e.target.closest && e.target.closest('[data-conc-fora],[data-conc-importar]'); if(!t) return;
   if(t.hasAttribute('data-conc-fora')){ try{ localStorage.setItem('ia_conc_fora_v2', concursoForaVisivel() ? '0' : '1'); }catch(_){} try{ marcarDuplicatas(); }catch(_){} if(typeof render === 'function') render(); return; }
@@ -805,6 +815,9 @@ function concursoAnaliseAssuntos(){
     const temas = new Set(); l.diretas.concat(l.relacionadas, l.vizinhas || []).forEach(e => [e.mat].concat(e.mat2 || []).forEach(n => (temasPorMateria[n] || new Set()).forEach(t => temas.add(t))));
     its.forEach(x => { const texto = x.t + ' ' + (x.subs || []).join(' '), it = { texto, stems: concStems(texto) }; if([...temas].some(t => concursoTemaCasa(t, [it]))) cobertos.add(l.materia + '|' + x.n); });
   });
+  // lista importada com o nome do próprio assunto do edital também cobre esse assunto
+  const nomesListas = Object.keys(temasPorMateria).filter(n => !concEntradaDaMateria(n));
+  Object.keys(tp).forEach(m => (tp[m] || []).forEach(x => { if(nomesListas.some(n => concListaCasaTopico(n, x.t))) cobertos.add(m + '|' + x.n); }));
   Object.keys(filtro).forEach(k => { const f = filtro[k]; f.faltam = f.itens.filter(it => !cobertos.has(it.materia + '|' + it.n)).map(it => ({ materia: it.materia, n: it.n, t: it.t })); });
   _concAnaliseCache = { chave, v: filtro };
   return filtro;
