@@ -502,6 +502,7 @@ function concCatQtd(e){
 /* retorna { diretas:[entradas], relacionadas:[entradas] } para uma matéria do edital */
 function concursoCompararMateria(m){
   const t = ' ' + concNorm(m) + ' '; const dir = [], rel = [];
+  try{ if((CONCURSO.semListaMaterias || []).some(x => concNorm(x) === concNorm(m))) return { diretas: [], relacionadas: [], vizinhas: [] }; }catch(_){}      // matéria do edital que o usuário quer separada de qualquer lista da base (fica "FALTA LISTA")
   CONC_CATALOGO.forEach(e => {
     const has = k => { const kk = concNorm(k); return t.includes(' ' + kk + ' ') || (kk.length > 5 && t.includes(kk)); };
     const ti = t.includes('tecnologia da informacao');      // contratos de TI: aproveita só em parte a lista de contratos gerais
@@ -542,11 +543,12 @@ function concursoComparar(c){
   const mats = c.padrao ? [] : (c.materias || []);
   const qt = c.qtd || {}, qn = {}; Object.keys(qt).forEach(k => { qn[concNorm(k)] = qt[k]; });
   const fora = new Set(c.naoCobradas || []);      // listas da base que ESTE edital não cobre (não entram nem como "vizinhas")
+  const porNome = new Set(); mats.forEach(m => concursoCompararMateria(m).diretas.forEach(e => porNome.add(e.slug)));      // listas já ligadas por nome: a busca por norma só traz as que sobraram, uma vez
   const linhas = mats.map(m => {
     const r = concursoCompararMateria(m); const imp = concImportadasDaMateria(m); if(imp.length) r.diretas = r.diretas.concat(imp);
     // norma citada nos itens/subitens do edital (ex.: 4.8 "Lei Complementar nº 840/2011") liga a lista da base mesmo que o nome da matéria não a cite
     const txt = ' ' + concNorm(((c.topicos || {})[m] || []).map(x => x.t + ' ' + (x.subs || []).join(' ')).join(' ')) + ' ';
-    CONC_CATALOGO.forEach(e => { if(!r.diretas.includes(e) && e.dir.some(k => /\d{2,}|\d\.\d/.test(k) && new RegExp('(^|[^0-9.])' + concNorm(k).replace(/\./g, '\\.') + '(?![0-9])').test(txt))) r.diretas.push(e); });
+    CONC_CATALOGO.forEach(e => { if(!porNome.has(e.slug) && !r.diretas.includes(e) && e.dir.some(k => /\d{2,}|\d\.\d/.test(k) && new RegExp('(^|[^0-9.])' + concNorm(k).replace(/\./g, '\\.') + '(?![0-9])').test(txt))){ r.diretas.push(e); porNome.add(e.slug); } });
     if(fora.size){ r.diretas = r.diretas.filter(e => !fora.has(e.slug)); r.relacionadas = r.relacionadas.filter(e => !fora.has(e.slug)); r.vizinhas = r.vizinhas.filter(e => !fora.has(e.slug)); }
     if(/ licitac/.test(txt)) CONC_CATALOGO.forEach(e => { if((c.tambemMostrar || []).includes(e.slug) && !r.vizinhas.includes(e) && !r.diretas.includes(e)) r.vizinhas.push(e); });      // escolha do usuário: listas de licitações/contratos ficam visíveis
     if(r.diretas.length) r.relacionadas = [];
