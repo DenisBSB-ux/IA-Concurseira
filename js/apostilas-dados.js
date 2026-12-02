@@ -2,9 +2,9 @@
 const APOSTILAS = [
  {
   "m": "Português",
-  "t": "Língua Portuguesa — apostila pelos assuntos cobrados (1455 questões)",
+  "t": "Língua Portuguesa — apostila por assuntos do edital",
   "id": "",
-  "kb": 289,
+  "kb": 88,
   "url": "apostilas/portugues/Portugues_apostila.pdf",
   "local": true
  },

@@ -1,0 +1,107 @@
+{
+ "esquema": 1,
+ "slug": "portugues",
+ "concursoId": "abdi-2026-api",
+ "concurso": "ABDI 2026 — Analista de Produtividade e Inovação (API)",
+ "versao": 1,
+ "atualizado": "2026-12-02",
+ "padrao": [
+  {
+   "n": 1,
+   "t": "Compreensão e interpretação de textos de gêneros variados",
+   "topicos": [
+    "pt.1.interpretacao.o-que-o-item-cobra",
+    "pt.1.interpretacao.os-cinco-erros-mais-comuns-do-item-errado",
+    "pt.1.interpretacao.pressuposto-subentendido-e-ironia",
+    "pt.1.interpretacao.metodo-em-4-passos"
+   ]
+  },
+  {
+   "n": 2,
+   "t": "Reconhecimento de tipos e gêneros textuais",
+   "topicos": [
+    "pt.2.tipologia.tipo-genero",
+    "pt.2.tipologia.elementos-da-comunicacao-e-funcoes-da-linguagem",
+    "pt.2.tipologia.discurso-direto-indireto-e-indireto-livre",
+    "pt.2.tipologia.variacao-linguistica"
+   ]
+  },
+  {
+   "n": 3,
+   "t": "Domínio da ortografia oficial",
+   "topicos": [
+    "pt.3.ortografia.acentuacao-grafica",
+    "pt.3.ortografia.hifen",
+    "pt.3.ortografia.palavras-e-expressoes-que-se-confundem",
+    "pt.3.ortografia.fonetica-convencoes-de-escrita-e-inicial-maiuscu"
+   ]
+  },
+  {
+   "n": 4,
+   "t": "Domínio dos mecanismos de coesão textual",
+   "topicos": [
+    "pt.4.coesao.coesao-e-coerencia",
+    "pt.4.coesao.anafora-e-catafora",
+    "pt.4.coesao.conectores-e-a-relacao-que-criam",
+    "pt.4.coesao.pronomes-relativos-e-o-vocabulo-que",
+    "pt.4.coesao.correlacao-de-tempos-e-modos",
+    "pt.4.verbos.modos-e-tempos",
+    "pt.4.verbos.locucao-verbal",
+    "pt.4.verbos.vozes"
+   ]
+  },
+  {
+   "n": 5,
+   "t": "Domínio da estrutura morfossintática do período",
+   "topicos": [
+    "pt.5.morfologia.classes-de-palavras",
+    "pt.5.morfologia.o-se",
+    "pt.5.morfologia.formacao-e-estrutura-das-palavras",
+    "pt.5.sintaxe.sujeito-e-predicado",
+    "pt.5.sintaxe.transitividade-e-termos-integrantes",
+    "pt.5.sintaxe.termos-acessorios",
+    "pt.5.oracoes.coordenadas",
+    "pt.5.oracoes.subordinadas-substantivas",
+    "pt.5.oracoes.subordinadas-adjetivas",
+    "pt.5.oracoes.subordinadas-adverbiais-e-reduzidas",
+    "pt.5.pontuacao.virgula-quando-nao-usar",
+    "pt.5.pontuacao.virgula-quando-usar",
+    "pt.5.pontuacao.outros-sinais",
+    "pt.5.concordancia.verbal-sujeito-composto-e-coletivo",
+    "pt.5.concordancia.verbal-relativos-impessoais-se-e-ser",
+    "pt.5.concordancia.nominal",
+    "pt.5.regencia.verbos-mais-cobrados",
+    "pt.5.regencia.regencia-nominal",
+    "pt.5.crase.o-que-e-e-o-teste",
+    "pt.5.crase.ha-crase",
+    "pt.5.crase.nao-ha-crase",
+    "pt.5.crase.facultativa-e-pegadinhas",
+    "pt.5.colocacao.proclise-enclise-e-mesoclise",
+    "pt.5.colocacao.funcao-sintatica-dos-pronomes-atonos"
+   ]
+  },
+  {
+   "n": 6,
+   "t": "Reescrita de frases e parágrafos do texto",
+   "topicos": [
+    "pt.6.reescrita.checklist-de-equivalencia",
+    "pt.6.reescrita.equivalencias-que-valem",
+    "pt.6.reescrita.paralelismo",
+    "pt.6.reescrita.registro-formal-informal",
+    "pt.6.semantica.relacoes-de-sentido",
+    "pt.6.semantica.homonimos-e-paronimos-frequentes",
+    "pt.6.semantica.como-resolver-significado-no-contexto",
+    "pt.6.figuras.denotacao-e-conotacao",
+    "pt.6.figuras.figuras-mais-cobradas",
+    "pt.6.figuras.polissemia-e-vicios-de-linguagem"
+   ]
+  },
+  {
+   "n": 7,
+   "t": "Anexo: lista de verificação de pegadinhas",
+   "topicos": [
+    "pt.7.geral.antes-de-marcar"
+   ]
+  }
+ ]
+}

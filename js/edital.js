@@ -328,6 +328,9 @@ const EDITAL = {
     mapa: { 'Fiscalização':_GESTAO.fiscal, 'Fiscalização Setorial':_GESTAO.fiscal, 'Fiscalização Administrativa':_GESTAO.fiscal, 'Reunião Inicial':_GESTAO.fiscal, 'Segregação de Funções':_GESTAO.fiscal, 'Único Servidor':_GESTAO.fiscal, 'IMR':_GESTAO.clausulas, 'IMR e Glosas':_GESTAO.irregular, 'Diário de Ocorrências':_GESTAO.irregular, 'Repactuação':_GESTAO.repact, 'Preclusão de Repactuação':_GESTAO.repact, 'Preposto':_GESTAO.preposto, 'Preposto da Empresa':_GESTAO.preposto, 'Sanções Contratuais':_GESTAO.sancoes },
     artigos: [[11,11,_GESTAO.clausulas],[17,17,_GESTAO.clausulas],[44,44,_GESTAO.preposto],[46,46,_GESTAO.irregular],[49,49,_GESTAO.irregular],[51,51,_GESTAO.irregular],[39,50,_GESTAO.fiscal],[52,53,_GESTAO.execucao],[54,60,_GESTAO.repact],[61,61,_GESTAO.reajuste],[72,73,_GESTAO.sancoes]],
   },
+  /* PT_EDITAL:INI (gerado por tools/gerar_apostila_pt.py) */
+  'Português': { itens: ["1 Compreensão e interpretação de textos de gêneros variados", "2 Reconhecimento de tipos e gêneros textuais", "3 Domínio da ortografia oficial", "4 Domínio dos mecanismos de coesão textual", "5 Domínio da estrutura morfossintática do período", "6 Reescrita de frases e parágrafos do texto"], regras: [["interpreta", "1 Compreensão e interpretação de textos de gêneros variados"], ["ordena", "1 Compreensão e interpretação de textos de gêneros variados"], ["^oracoes", "5 Domínio da estrutura morfossintática do período"], ["reescrita|parale|linguagem formal|clareza|vozes", "6 Reescrita de frases e parágrafos do texto"], ["^coer|^coes|conjun|pronomes relativos|funcoes sintaticas dos pronomes relativos|vocabulo .que|vocabulo .como|correlacao|pronomes demonstrativos|pronomes possessivos|pronomes indefinidos|pronomes pessoais|pronomes de tratamento|questoes mescladas sobre pronomes", "4 Domínio dos mecanismos de coesão textual"], ["tipologia|discurso|variacoes|elementos da comunicacao", "2 Reconhecimento de tipos e gêneros textuais"], ["pontuacao|convencoes", "5 Domínio da estrutura morfossintática do período"], ["concordancia|particula", "5 Domínio da estrutura morfossintática do período"], ["crase", "5 Domínio da estrutura morfossintática do período"], ["conjugacao|locucao verbal|questoes variadas de verbo", "4 Domínio dos mecanismos de coesão textual"], ["figuras|denotacao|polissemia|vicios", "6 Reescrita de frases e parágrafos do texto"], ["significacao|semantica|sinonimos|homonimos", "6 Reescrita de frases e parágrafos do texto"], ["sujeito|predicado|termos acessorios|transitividade|adjunto adnominal|frase, oracao|questoes mescladas de sintaxe", "5 Domínio da estrutura morfossintática do período"], ["regencia", "5 Domínio da estrutura morfossintática do período"], ["colocacao|funcao sintatica dos pronomes pessoais", "5 Domínio da estrutura morfossintática do período"], ["formacao|adjetivo|substantivo|adverbio|preposicao|artigo|numeral|classe de palavras", "5 Domínio da estrutura morfossintática do período"], ["acentuacao|hifen|ortografia|fatos da lingua|fonetica|inicial maiuscula", "3 Domínio da ortografia oficial"]].map(([r,i])=>[new RegExp(r),i]) },
+  /* PT_EDITAL:FIM */
   /* Redes de Computadores — DPDF 2026, Analista de Apoio à Assistência Judiciária (Informática/Redes): 12 assuntos na ordem do edital.
      O assunto do caderno (tecconcursos) vira o item do edital; o que o edital de Redes não cobra fica como "Fora do edital — …". */
   'Redes de Computadores': {
@@ -373,6 +376,7 @@ const EDITAL = {
 /* o título da lista pode vir como "Banca - Matéria - data" (padrão das listas): a configuração vale para a matéria dentro dele */
 function editalCfgDe(materia){
   if(EDITAL[materia]) return EDITAL[materia];
+  if(/^l[ií]ngua portuguesa$/i.test(String(materia||'').trim())) return EDITAL['Português'] || null;
   const t = String(materia || '').match(/^.+? - (.+) - \d{4}(?:-\d{2}-\d{2})?$/);
   return t ? (EDITAL[t[1]] || null) : null;
 }
@@ -404,6 +408,10 @@ function temaDoEdital(q){
     if(faixa) return faixa[2];
   }
   if(cfg.mapa && cfg.mapa[orig]) return cfg.mapa[orig];
+  if(cfg.regras){      // assunto do caderno -> item do edital por regex (assunto sem acento e sem o prefixo da matéria)
+    const t = String(orig||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/^lingua portuguesa \(portugues\)\s*-\s*/,'');
+    for(const [re,item] of cfg.regras){ if(re.test(t)) return item; }
+  }
   if(cfg.artigos){
     const a = _artigoCitado(q);
     const faixa = a!=null && cfg.artigos.find(([de,ate]) => a>=de && a<=ate);
