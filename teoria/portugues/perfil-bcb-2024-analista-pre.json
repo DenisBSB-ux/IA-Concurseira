@@ -3,11 +3,11 @@
  "slug": "portugues",
  "concursoId": "bcb-2024-analista-pre",
  "concurso": "BCB 2024 — Analista do Banco Central",
- "versao": 1,
+ "versao": 2,
  "atualizado": "2026-12-02",
  "padrao": [
   {
-   "n": 1,
+   "n": "1",
    "t": "Compreensão e interpretação de textos de gêneros variados",
    "topicos": [
     "pt.1.interpretacao.o-que-o-item-cobra",
@@ -17,7 +17,7 @@
    ]
   },
   {
-   "n": 2,
+   "n": "2",
    "t": "Reconhecimento de tipos e gêneros textuais",
    "topicos": [
     "pt.2.tipologia.tipo-genero",
@@ -27,7 +27,7 @@
    ]
   },
   {
-   "n": 3,
+   "n": "3",
    "t": "Domínio da ortografia oficial",
    "topicos": [
     "pt.3.ortografia.acentuacao-grafica",
@@ -37,57 +37,101 @@
    ]
   },
   {
-   "n": 4,
-   "t": "Domínio dos mecanismos de coesão textual",
+   "n": "4.1",
+   "t": "Emprego de elementos de referenciação, substituição e repetição, de conectores e de outros elementos de sequenciação textual",
    "topicos": [
     "pt.4.coesao.coesao-e-coerencia",
     "pt.4.coesao.anafora-e-catafora",
     "pt.4.coesao.conectores-e-a-relacao-que-criam",
     "pt.4.coesao.pronomes-relativos-e-o-vocabulo-que",
-    "pt.4.coesao.correlacao-de-tempos-e-modos",
+    "pt.4.coesao.correlacao-de-tempos-e-modos"
+   ]
+  },
+  {
+   "n": "4.2",
+   "t": "Emprego de tempos e modos verbais",
+   "topicos": [
     "pt.4.verbos.modos-e-tempos",
     "pt.4.verbos.locucao-verbal",
     "pt.4.verbos.vozes"
    ]
   },
   {
-   "n": 5,
-   "t": "Domínio da estrutura morfossintática do período",
+   "n": "5.1",
+   "t": "Emprego das classes de palavras",
    "topicos": [
     "pt.5.morfologia.classes-de-palavras",
     "pt.5.morfologia.o-se",
-    "pt.5.morfologia.formacao-e-estrutura-das-palavras",
+    "pt.5.morfologia.formacao-e-estrutura-das-palavras"
+   ]
+  },
+  {
+   "n": "5.2",
+   "t": "Relações de coordenação entre orações e entre termos da oração",
+   "topicos": [
+    "pt.5.oracoes.coordenadas",
     "pt.5.sintaxe.sujeito-e-predicado",
     "pt.5.sintaxe.transitividade-e-termos-integrantes",
-    "pt.5.sintaxe.termos-acessorios",
-    "pt.5.oracoes.coordenadas",
+    "pt.5.sintaxe.termos-acessorios"
+   ]
+  },
+  {
+   "n": "5.3",
+   "t": "Relações de subordinação entre orações e entre termos da oração",
+   "topicos": [
     "pt.5.oracoes.subordinadas-substantivas",
     "pt.5.oracoes.subordinadas-adjetivas",
-    "pt.5.oracoes.subordinadas-adverbiais-e-reduzidas",
+    "pt.5.oracoes.subordinadas-adverbiais-e-reduzidas"
+   ]
+  },
+  {
+   "n": "5.4",
+   "t": "Emprego dos sinais de pontuação",
+   "topicos": [
     "pt.5.pontuacao.virgula-quando-nao-usar",
     "pt.5.pontuacao.virgula-quando-usar",
-    "pt.5.pontuacao.outros-sinais",
+    "pt.5.pontuacao.outros-sinais"
+   ]
+  },
+  {
+   "n": "5.5",
+   "t": "Concordância verbal e nominal",
+   "topicos": [
     "pt.5.concordancia.verbal-sujeito-composto-e-coletivo",
     "pt.5.concordancia.verbal-relativos-impessoais-se-e-ser",
-    "pt.5.concordancia.nominal",
+    "pt.5.concordancia.nominal"
+   ]
+  },
+  {
+   "n": "5.6",
+   "t": "Regência verbal e nominal",
+   "topicos": [
     "pt.5.regencia.verbos-mais-cobrados",
-    "pt.5.regencia.regencia-nominal",
+    "pt.5.regencia.regencia-nominal"
+   ]
+  },
+  {
+   "n": "5.7",
+   "t": "Emprego do sinal indicativo de crase",
+   "topicos": [
     "pt.5.crase.o-que-e-e-o-teste",
     "pt.5.crase.ha-crase",
     "pt.5.crase.nao-ha-crase",
-    "pt.5.crase.facultativa-e-pegadinhas",
+    "pt.5.crase.facultativa-e-pegadinhas"
+   ]
+  },
+  {
+   "n": "5.8",
+   "t": "Colocação dos pronomes átonos",
+   "topicos": [
     "pt.5.colocacao.proclise-enclise-e-mesoclise",
     "pt.5.colocacao.funcao-sintatica-dos-pronomes-atonos"
    ]
   },
   {
-   "n": 6,
-   "t": "Reescrita de frases e parágrafos do texto",
+   "n": "6.1",
+   "t": "Significação das palavras",
    "topicos": [
-    "pt.6.reescrita.checklist-de-equivalencia",
-    "pt.6.reescrita.equivalencias-que-valem",
-    "pt.6.reescrita.paralelismo",
-    "pt.6.reescrita.registro-formal-informal",
     "pt.6.semantica.relacoes-de-sentido",
     "pt.6.semantica.homonimos-e-paronimos-frequentes",
     "pt.6.semantica.como-resolver-significado-no-contexto",
@@ -97,7 +141,29 @@
    ]
   },
   {
-   "n": 7,
+   "n": "6.2",
+   "t": "Substituição de palavras ou de trechos de texto",
+   "topicos": [
+    "pt.6.reescrita.checklist-de-equivalencia",
+    "pt.6.reescrita.equivalencias-que-valem"
+   ]
+  },
+  {
+   "n": "6.3",
+   "t": "Reorganização da estrutura de orações e de períodos do texto",
+   "topicos": [
+    "pt.6.reescrita.paralelismo"
+   ]
+  },
+  {
+   "n": "6.4",
+   "t": "Reescrita de textos de diferentes gêneros e níveis de formalidade",
+   "topicos": [
+    "pt.6.reescrita.registro-formal-informal"
+   ]
+  },
+  {
+   "n": "7",
    "t": "Anexo: lista de verificação de pegadinhas",
    "topicos": [
     "pt.7.geral.antes-de-marcar"

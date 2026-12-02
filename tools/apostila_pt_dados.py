@@ -281,7 +281,7 @@ EDITAL = [
 ANEXO = ['geral']
 # concursos cadastrados que têm esses seis itens (os títulos de cada edital vêm de js/concursos-embutidos.js)
 CONCURSOS = ['dpdf-2026-analista', 'abdi-2026-api', 'seec-2019-afrdf-pre', 'bcb-2024-analista-pre']
-REFERENCIA = 'dpdf-2026-analista'
+REFERENCIA = 'seec-2019-afrdf-pre'
 
 # ---------------- tabelas e macetes ----------------
 def T(titulo, cab, linhas): return dict(titulo=titulo, cab=cab, linhas=linhas)
