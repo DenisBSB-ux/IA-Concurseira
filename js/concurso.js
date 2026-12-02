@@ -548,6 +548,7 @@ function concursoComparar(c){
     const txt = ' ' + concNorm(((c.topicos || {})[m] || []).map(x => x.t + ' ' + (x.subs || []).join(' ')).join(' ')) + ' ';
     CONC_CATALOGO.forEach(e => { if(!r.diretas.includes(e) && e.dir.some(k => /\d{2,}|\d\.\d/.test(k) && new RegExp('(^|[^0-9.])' + concNorm(k).replace(/\./g, '\\.') + '(?![0-9])').test(txt))) r.diretas.push(e); });
     if(fora.size){ r.diretas = r.diretas.filter(e => !fora.has(e.slug)); r.relacionadas = r.relacionadas.filter(e => !fora.has(e.slug)); r.vizinhas = r.vizinhas.filter(e => !fora.has(e.slug)); }
+    if(/ licitac/.test(txt)) CONC_CATALOGO.forEach(e => { if((c.tambemMostrar || []).includes(e.slug) && !r.vizinhas.includes(e) && !r.diretas.includes(e)) r.vizinhas.push(e); });      // escolha do usuário: listas de licitações/contratos ficam visíveis
     if(r.diretas.length) r.relacionadas = [];
     return { materia: m, peso: qn[concNorm(m)] || 0, ...r };
   });

@@ -7396,6 +7396,7 @@ const CONCURSOS_EMBUTIDOS = [
   "id": "seec-2019-afrdf-pre",
   "embutido": true,
   "naoCobradas": ["adm-lgpd-lai", "analise-dados-ia"],
+  "tambemMostrar": ["lei-14133", "contratos"],
   "preEdital": true,
   "nome": "SEEC 2019 — Auditor Fiscal da Receita do DF",
   "orgao": "Secretaria de Estado de Economia do Distrito Federal (SEEC/DF)",
