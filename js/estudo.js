@@ -765,7 +765,7 @@ function renderResults(){
       return `<div class="error-row"><span class="num">${esc(String(q.n).padStart(3,'0'))}</span>
         <div class="summary">${esc(q.rf)}<div class="meta">${esc(q.bc)}</div></div></div>`;
     }).join('')}
-    <p style="font-size:12.5px;color:var(--ink-soft);margin-top:10px;">Essas questões já estão salvas automaticamente no caderno de erros desta matéria.</p>
+    <p style="font-size:12px;color:var(--ink-soft);margin-top:10px;">Essas questões já estão salvas automaticamente no caderno de erros desta matéria.</p>
   </div>` : (respondidas.length>0 ? `<div class="card-block"><h3>Gabarito impecável — nenhum erro registrado nesta sessão.</h3></div>` : '')}
   <div style="display:flex; gap:10px; flex-wrap:wrap;">
     <button class="btn-outline" id="btn-voltar-resultado">${quiz.origemReta ? '← Voltar para a Reta Final' : '← Voltar para "' + esc(STATE.materia||'') + '"'}</button>

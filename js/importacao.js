@@ -90,15 +90,15 @@ function renderBackupCard(){
   const log = STATE.importProgressoLog;
   return `<div class="card-block" id="card-backup" style="margin-top:10px;">
     <h3 class="section-title" style="font-size:15px;margin-bottom:6px;">💾 Backup do progresso</h3>
-    <p style="font-size:12.5px;color:var(--ink-soft);margin-bottom:10px;">O progresso é salvo sozinho no aparelho e na nuvem. O arquivo é uma garantia extra (guarde em outro lugar). ${esc(aviso)}</p>
+    <p style="font-size:12px;color:var(--ink-soft);margin-bottom:10px;">O progresso é salvo sozinho no aparelho e na nuvem. O arquivo é uma garantia extra (guarde em outro lugar). ${esc(aviso)}</p>
     <button class="side-action-btn" id="btn-exportar-progresso" title="Baixa um arquivo .json com progresso, edições e gabaritos corrigidos">⬇ Baixar backup</button>
     <button class="side-action-btn" id="btn-baixar-todas-listas" title="Baixa um .zip com todas as listas de questões (um arquivo .md por matéria, no formato de importação)">📚 Baixar todas as listas (.zip)</button>
     <button class="side-action-btn" id="btn-importar-progresso" title="Mescla um backup .json no progresso atual (nada é apagado)">⬆ Importar backup</button>
     <input type="file" id="file-input-progresso" accept=".json,application/json" style="display:none;">
-    <label style="display:flex;gap:8px;align-items:center;font-size:12.5px;margin:10px 0 4px;cursor:pointer;"><input type="checkbox" id="chk-backup-arquivo-auto" ${(typeof backupArquivoAutoLigado==='function' ? backupArquivoAutoLigado() : true) ? 'checked' : ''}> Baixar o arquivo de backup automaticamente todo dia (na primeira abertura do dia)</label>
+    <label style="display:flex;gap:8px;align-items:center;font-size:12px;margin:10px 0 4px;cursor:pointer;"><input type="checkbox" id="chk-backup-arquivo-auto" ${(typeof backupArquivoAutoLigado==='function' ? backupArquivoAutoLigado() : true) ? 'checked' : ''}> Baixar o arquivo de backup automaticamente todo dia (na primeira abertura do dia)</label>
     ${log ? (log.ok ? `<div class="side-status ok">✓ ${esc(log.msg||'backup importado')}</div>` : `<div class="side-status err">${esc(log.error||'')}</div>`) : ''}
     <h4 style="font-size:13px;margin:14px 0 6px;">Última cópia automática neste aparelho (só a mais recente é mantida)</h4>
-    ${snaps.length ? snaps.map(sn=>`<div style="display:flex;gap:8px;align-items:center;font-size:12.5px;margin:4px 0;">
+    ${snaps.length ? snaps.map(sn=>`<div style="display:flex;gap:8px;align-items:center;font-size:12px;margin:4px 0;">
       <span style="flex:1;">${esc(new Date(sn.ts).toLocaleString('pt-BR'))}</span>
       <button class="btn-outline btn-sm" data-snap-recuperar="${Number(sn.ts)}" title="Mescla esta cópia no progresso atual (nada é apagado)">Recuperar</button>
       <button class="btn-outline btn-sm" data-snap-baixar="${Number(sn.ts)}" title="Baixa esta cópia como arquivo">Baixar</button>
