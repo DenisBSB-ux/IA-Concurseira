@@ -268,3 +268,75 @@ MAPA = [
  (r'formacao|adjetivo|substantivo|adverbio|preposicao|artigo|numeral|classe de palavras', 'morfologia'),
  (r'acentuacao|hifen|ortografia|fatos da lingua|fonetica|inicial maiuscula', 'ortografia'),
 ]
+
+# ---------------- estrutura pelo edital (padrão das demais apostilas: capítulos = itens do edital) ----------------
+EDITAL = [
+ (1, 'Compreensão e interpretação de textos de gêneros variados', ['interpretacao']),
+ (2, 'Reconhecimento de tipos e gêneros textuais', ['tipologia']),
+ (3, 'Domínio da ortografia oficial', ['ortografia']),
+ (4, 'Domínio dos mecanismos de coesão textual', ['coesao', 'verbos']),
+ (5, 'Domínio da estrutura morfossintática do período', ['morfologia', 'sintaxe', 'oracoes', 'pontuacao', 'concordancia', 'regencia', 'crase', 'colocacao']),
+ (6, 'Reescrita de frases e parágrafos do texto', ['reescrita', 'semantica', 'figuras']),
+]
+ANEXO = ['geral']
+# concursos cadastrados que têm esses seis itens (os títulos de cada edital vêm de js/concursos-embutidos.js)
+CONCURSOS = ['dpdf-2026-analista', 'abdi-2026-api', 'seec-2019-afrdf-pre', 'bcb-2024-analista-pre']
+REFERENCIA = 'dpdf-2026-analista'
+
+# ---------------- tabelas e macetes ----------------
+def T(titulo, cab, linhas): return dict(titulo=titulo, cab=cab, linhas=linhas)
+FICHAS['coesao']['secs'][2]['tabelas'] = [T('Conectores por relação lógica', ['Relação', 'Conectores', 'Exemplo'], [
+ ['Adição', 'e, nem, além disso, ademais', 'Estuda e trabalha.'],
+ ['Oposição', 'mas, porém, contudo, todavia, no entanto', 'Estudou, mas não passou.'],
+ ['Concessão (cede, não impede)', 'embora, ainda que, mesmo que, conquanto, apesar de', 'Embora chovesse, saímos.'],
+ ['Condição', 'se, caso, desde que, a menos que', 'Se estudar, passará.'],
+ ['Causa', 'porque, já que, visto que, uma vez que', 'Faltou porque adoeceu.'],
+ ['Consequência', 'de modo que, tanto que, tão… que', 'Estudou tanto que passou.'],
+ ['Conclusão', 'logo, portanto, por isso, então', 'Penso, logo existo.'],
+ ['Finalidade', 'para que, a fim de que, a fim de', 'Estudou para que passasse.'],
+ ['Tempo', 'quando, enquanto, assim que, logo que', 'Ligue assim que chegar.'],
+ ['Comparação', 'como, tal qual, mais… (do) que', 'Forte como uma pedra.'],
+ ['Conformidade', 'conforme, segundo, consoante', 'Fez conforme o edital.'],
+ ['Proporção', 'à medida que, quanto mais… mais', 'À medida que lê, aprende.']])]
+FICHAS['coesao']['secs'][2]['macete'] = 'Troque o conector e releia: se a relação lógica mudou, o sentido mudou.'
+FICHAS['crase']['secs'][1]['tabelas'] = [T('Crase: com e sem', ['Há crase', 'Não há crase'], [
+ ['Palavra feminina com artigo: Fui à escola.', 'Palavra masculina: a pé, a cavalo.'],
+ ['Locuções femininas: à noite, às vezes, à direita.', 'Verbo: disposto a falar.'],
+ ['Horas: às oito, à uma.', 'Pronomes pessoais e de tratamento (exceto senhora, senhorita, dona).'],
+ ['aquele, aquela, aquilo (a + aquele).', 'este, esse, isto, isso.'],
+ ['a qual, as quais (preposição + artigo).', 'Plural só com “a”: vou a festas.'],
+ ['à moda de (mesmo subentendida).', 'Palavras repetidas: cara a cara, gota a gota.']])]
+FICHAS['crase']['secs'][0]['macete'] = 'Troque a palavra por um masculino: se aparecer “ao”, há crase.'
+FICHAS['concordancia']['secs'][1]['macete'] = 'Ache o núcleo do sujeito antes de flexionar o verbo.'
+FICHAS['regencia']['secs'][0]['macete'] = 'Pergunte: o verbo, nesse sentido, pede preposição? Teste com o pronome (o/a ou lhe).'
+FICHAS['pontuacao']['secs'][1]['macete'] = 'Vírgula nunca separa sujeito de verbo nem verbo de complemento.'
+FICHAS['interpretacao']['secs'][3]['macete'] = 'O texto autoriza isto? Se não, é extrapolação.'
+FICHAS['colocacao']['secs'][0]['macete'] = 'Palavra atrativa (não, que, já) puxa o pronome: próclise.'
+FICHAS['verbos']['secs'][0]['macete'] = '-asse/-esse = imperfeito do subjuntivo; -ria = futuro do pretérito.'
+FICHAS['figuras']['secs'][1]['tabelas'] = [T('Figuras de linguagem mais cobradas', ['Figura', 'O que é', 'Exemplo'], [
+ ['Metáfora', 'Comparação implícita', 'Aquele homem é uma pedra.'],
+ ['Comparação', 'Com conectivo', 'Forte como uma pedra.'],
+ ['Metonímia', 'Troca por proximidade (autor pela obra, parte pelo todo)', 'Li Machado de Assis.'],
+ ['Antítese', 'Palavras de sentido oposto', 'Amor e ódio.'],
+ ['Paradoxo', 'Ideias contraditórias na aparência', 'Nada tenho, mas tudo me basta.'],
+ ['Hipérbole', 'Exagero', 'Morri de rir.'],
+ ['Eufemismo', 'Suaviza a ideia', 'Partiu desta vida.'],
+ ['Ironia', 'Diz o contrário do que pensa', 'Que ótimo, perdi o voo!'],
+ ['Prosopopeia', 'Ação humana em ser não humano', 'O vento sussurrava.'],
+ ['Gradação', 'Sequência crescente ou decrescente', 'Veio, viu, venceu.']])]
+FICHAS['ortografia']['secs'][2]['tabelas'] = [T('Palavras e expressões que se confundem', ['Par', 'Regra de uso'], [
+ ['mas × mais', 'mas = oposição; mais = quantidade'],
+ ['mau × mal', 'mau ≠ bom (adjetivo); mal ≠ bem (advérbio)'],
+ ['há × a', 'há = verbo (tempo decorrido); a = distância ou futuro'],
+ ['onde × aonde', 'onde = lugar em que; aonde = lugar a que'],
+ ['afim × a fim de', 'afim = semelhante; a fim de = finalidade'],
+ ['porque / por que / porquê / por quê', 'causa / pergunta ou “pelo qual” / substantivo / fim de frase'],
+ ['senão × se não', 'senão = caso contrário; se não = condição'],
+ ['tampouco × tão pouco', 'tampouco = também não; tão pouco = muito pouco'],
+ ['ao encontro de × de encontro a', 'a favor × contra'],
+ ['a princípio × em princípio', 'no começo × em tese']])]
+FICHAS['ortografia']['secs'][0]['macete'] = 'Proparoxítona: sempre acento. Paroxítona: acento nos terminados em l, n, r, x, ps, i(s), us, ã(s), ão(s).'
+FICHAS['semantica']['secs'][1]['tabelas'] = [T('Homônimos e parônimos frequentes', ['Par', 'Sentidos'], [
+ ['cassar × caçar', 'anular × perseguir'], ['concertar × consertar', 'harmonizar × reparar'],
+ ['descriminar × discriminar', 'tornar lícito × separar, tratar diferente'], ['emergir × imergir', 'vir à tona × mergulhar'],
+ ['eminente × iminente', 'elevado × prestes a acontecer'], ['infringir × infligir', 'violar × aplicar pena'], ['tráfego × tráfico', 'circulação × comércio ilegal']])]
