@@ -7,7 +7,7 @@
 /* matéria do edital (texto sem acento) → lista da plataforma que a cobre. Várias matérias do edital podem apontar para a mesma lista:
    a lista é a mesma matéria vista por nomes diferentes. Usado junto com as palavras-chave do catálogo (CONC_CATALOGO.dir) em js/concurso.js. */
 const EQUIV_MATERIAS = [
-  { lista: 'AFO',          edital: ['direito financeiro', 'contabilidade publica', 'administracao financeira e orcamentaria', 'orcamento publico', 'financas publicas', 'afo'] },
+  { lista: 'AFO',          edital: ['direito financeiro', 'contabilidade publica', 'administracao financeira e orcamentaria', 'orcamento publico', 'afo'] },
   { lista: 'D.Tributário', edital: ['direito tributario', 'legislacao tributaria', 'sistema tributario', 'd tributario'] },
 ];
 
