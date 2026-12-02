@@ -634,9 +634,22 @@ function distribuirPorEdital(results){
     return { grupos, casadas, total: results.length, dominante };
   }catch(_){ return null; }
 }
+/* nome com que a matéria do edital já existe no site (ex.: "Direito Tributário" do edital = lista "D.Tributário"): evita criar uma segunda aba */
+function nomeNoSiteDaMateriaDoEdital(m){
+  try{
+    const existe = materiasDisponiveis();
+    if(existe.includes(m)) return m;
+    const r = concursoCompararMateria(m), e = (r.diretas || []).find(x => !String(x.slug).startsWith('imp:') && existe.some(n => [x.mat].concat(x.mat2 || []).includes(n)));
+    if(e) return [e.mat].concat(e.mat2 || []).find(n => existe.includes(n));
+  }catch(_){}
+  return m;
+}
 async function aplicarDistribuicao(dist, content, ignoradas, semGabarito){
   const resumo = []; let importadas = 0, puladas = 0;
-  for(const [mat, lista] of dist.grupos){
+  const juntos = new Map();
+  dist.grupos.forEach((lista, mat) => { const nome = nomeNoSiteDaMateriaDoEdital(mat); juntos.set(nome, (juntos.get(nome) || []).concat(lista)); });
+  if(!juntos.has(dist.dominante)){ const alvo = nomeNoSiteDaMateriaDoEdital(dist.dominante); dist.dominante = alvo; }
+  for(const [mat, lista] of juntos){
     lista.sort((a, b) => (a.n || 0) - (b.n || 0));
     await aplicarImportacao(mat, content, lista, ignoradas, semGabarito, 'somar');
     const lg = STATE.importLog || {}; importadas += lg.importadas || 0; puladas += lg.puladasPorJaExistir || 0; resumo.push(mat + ' (' + lista.length + ')');
