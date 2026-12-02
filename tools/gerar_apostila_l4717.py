@@ -3,7 +3,7 @@
   teoria/auditoria-tributaria-df/base.json + perfil-padrao.json, TEORIA_BASE_INDICE, itens em js/edital.js, PDF e .md em apostilas/auditoria-tributaria-df/.
 Conteúdo extraído do texto compilado do SINJ-DF (Lei 4.717/2011, LC 959/2019, Lei 7.351/2023, Decreto 36.552/2015, Portarias 79 e 122/2022). Uso: python3 tools/gerar_apostila_l4717.py"""
 import re, os, json, datetime
-RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); HOJE = datetime.date.today().isoformat(); SLUG = 'auditoria-tributaria-df'; MAT = 'Auditoria Tributária DF'
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); HOJE = datetime.date.today().isoformat(); SLUG = 'auditoria-tributaria-df'; MAT = 'Lei Distrital nº 4.717/2011 (reestrutura a Carreira de Auditoria Tributária do Distrito Federal)'
 def T(titulo, cab, linhas): return dict(titulo=titulo, cab=cab, linhas=linhas)
 CAPS = [
  dict(n='1', t='Disposições gerais e estrutura da carreira', art='arts. 1º a 3º', topicos=[
@@ -188,7 +188,7 @@ for c in CAPS:
 open(os.path.join(RAIZ, 'apostilas', SLUG, 'Auditoria_Tributaria_DF_apostila.md'), 'w', encoding='utf-8').write('\n'.join(L))
 kb = round(os.path.getsize(pdf) / 1024)
 ap = os.path.join(RAIZ, 'js', 'apostilas-dados.js'); a = open(ap, encoding='utf-8').read()
-reg = {"m": MAT, "t": "Lei 4.717/2011 — Auditoria Tributária do DF (apostila por capítulos)", "id": "", "kb": kb, "url": "apostilas/" + SLUG + "/Auditoria_Tributaria_DF_apostila.pdf", "local": True}
+reg = {"m": MAT, "t": "Apostila por capítulos da lei", "id": "", "kb": kb, "url": "apostilas/" + SLUG + "/Auditoria_Tributaria_DF_apostila.pdf", "local": True}
 bloco = ' ' + json.dumps(reg, ensure_ascii=False, indent=1).replace('\n', '\n ')
 if '"m": "' + MAT + '"' in a: a = re.sub(r' \{\s*"m": "' + MAT + r'".*?\n \},?\n', lambda _m: bloco + ',\n', a, count=1, flags=re.S)
 else: a = a.replace('\n];\n', ',\n' + bloco + '\n];\n', 1) if '\n];\n' in a else a
