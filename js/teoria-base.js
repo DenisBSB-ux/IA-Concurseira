@@ -7,6 +7,7 @@ const tbEsc = s => esc(String(s == null ? "" : s));
 const TEORIA_BASE_INDICE = {
   'redes-de-computadores': { materia: 'Redes de Computadores', perfis: ['dpdf-2026-analista'] },
   'portugues': { materia: 'Português', perfis: ['dpdf-2026-analista', 'abdi-2026-api', 'seec-2019-afrdf-pre', 'bcb-2024-analista-pre'] },
+  'auditoria-tributaria-df': { materia: 'Auditoria Tributária DF', perfis: ['padrao'] },
   'constitucional': { materia: 'Constitucional', perfis: ['padrao', 'dpdf-2026-analista', 'abdi-2026-api'] }
 };
 const TEORIA_ADMIN_UIDS = ['LjkZLfBRfNRuDxHqbA3ivlywlq23'];   // os mesmos de firestore.rules (a regra é quem de fato protege a escrita)
