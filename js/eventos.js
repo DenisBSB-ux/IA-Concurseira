@@ -116,7 +116,7 @@ function attachHandlers(){
   const btnEntrarGoogleBanner = document.getElementById('btn-entrar-google-banner');
   if(btnEntrarGoogleBanner) btnEntrarGoogleBanner.addEventListener('click', entrarComGoogle);
   const btnSairGoogle = document.getElementById('btn-sair-google');
-  if(btnSairGoogle) btnSairGoogle.addEventListener('click', sairDaConta);
+  if(btnSairGoogle) btnSairGoogle.addEventListener('click', sairDaContaConfirmar);
 
   const btnVerAlertasSobrescrita = document.getElementById('btn-ver-alertas-sobrescrita');
   if(btnVerAlertasSobrescrita) btnVerAlertasSobrescrita.addEventListener('click', ()=>{

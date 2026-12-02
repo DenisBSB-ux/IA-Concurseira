@@ -674,7 +674,7 @@ function concursoTelaBind(){
     const t = e.target.closest && e.target.closest('[data-ct-conc],[data-ct-entrar],[data-ct-voltar],[data-ct-excluir],[data-ct-sair],[data-ct-tema]'); if(!t) return;
     if(t.hasAttribute('data-ct-conc')){ CONC_SEL = t.dataset.ctConc; CONC_SEL_CARGO = (CONC_SEL === CONC_DB.ativo) ? CONC_DB.cargo : ''; return render(); }
     if(t.hasAttribute('data-ct-tema')){ if(typeof alternarTema === 'function') alternarTema(); return; }
-    if(t.hasAttribute('data-ct-sair')){ if(typeof sairDaConta === 'function') sairDaConta(); return; }
+    if(t.hasAttribute('data-ct-sair')){ if(typeof sairDaContaConfirmar === 'function') sairDaContaConfirmar(); return; }
     if(t.hasAttribute('data-ct-voltar')){ CONC_TELA_ABERTA = false; concursoSessaoMarcar(true); return render(); }
     if(t.hasAttribute('data-ct-excluir')){ if(confirm('Remover este concurso da lista?')){ concursoExcluir(CONC_SEL); CONC_SEL = 'padrao'; render(); } return; }
     if(t.hasAttribute('data-ct-entrar')){

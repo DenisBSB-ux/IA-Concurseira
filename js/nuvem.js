@@ -256,6 +256,21 @@ async function entrarComGoogle(forcarRedirect){
 // próximo usuário do aparelho começa do zero. Correções de gabarito não
 // são apagadas: não vão pra nuvem e se perderiam de vez.
 let SAINDO_DA_CONTA = false;
+/* pop-up de confirmação antes de sair da conta */
+function sairDaContaConfirmar(){
+  if(document.getElementById('sair-conf')) return;
+  const b = document.createElement('div'); b.id = 'sair-conf'; b.className = 'sair-conf'; b.setAttribute('role', 'alertdialog'); b.setAttribute('aria-modal', 'true'); b.setAttribute('aria-label', 'Sair da conta');
+  b.innerHTML = '<div class="sair-conf-cx"><div class="sair-conf-ic" aria-hidden="true">⎋</div><h3>Sair da conta?</h3><p>O progresso fica salvo na nuvem. Para voltar, entre de novo com o Google.</p><div class="sair-conf-bt"><button type="button" class="sair-nao" data-sair-nao="1">Cancelar</button><button type="button" class="sair-sim" data-sair-sim="1">Sair</button></div></div>';
+  const fechar = () => { b.remove(); document.removeEventListener('keydown', tecla, true); };
+  const tecla = e => { if(e.key === 'Escape'){ e.preventDefault(); fechar(); } };
+  b.addEventListener('click', e => {
+    if(e.target === b || (e.target.closest && e.target.closest('[data-sair-nao]'))) fechar();
+    else if(e.target.closest && e.target.closest('[data-sair-sim]')){ fechar(); sairDaConta(); }
+  });
+  document.addEventListener('keydown', tecla, true);
+  document.body.appendChild(b);
+  const nao = b.querySelector('.sair-nao'); if(nao) nao.focus();
+}
 async function sairDaConta(){
   if(!fbAuth || SAINDO_DA_CONTA) return;
   SAINDO_DA_CONTA = true;
