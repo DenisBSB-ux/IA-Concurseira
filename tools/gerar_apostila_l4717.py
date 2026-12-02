@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Apostila da Lei Distrital 4.717/2011 (Carreira de Auditoria Tributária do DF) no padrão das demais:
-  teoria/auditoria-tributaria-df/base.json + perfil-padrao.json, TEORIA_BASE_INDICE, itens em js/edital.js, PDF e .md em apostilas/auditoria-tributaria-df/.
+  PDF e .md em apostilas/auditoria-tributaria-df/ e botão em js/apostilas-dados.js (sem teoria-base, perfil nem itens de edital).
 Conteúdo extraído do texto compilado do SINJ-DF (Lei 4.717/2011, LC 959/2019, Lei 7.351/2023, Decreto 36.552/2015, Portarias 79 e 122/2022). Uso: python3 tools/gerar_apostila_l4717.py"""
 import re, os, json, datetime
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); HOJE = datetime.date.today().isoformat(); SLUG = 'auditoria-tributaria-df'; MAT = 'Lei Distrital nº 4.717/2011 (reestrutura a Carreira de Auditoria Tributária do Distrito Federal)'
@@ -75,40 +75,7 @@ CAPS = [
 ]
 FONTES = [['Lei Distrital 4.717/2011 — texto compilado (SINJ-DF)', 'https://www.sinj.df.gov.br/sinj/DetalhesDeNorma.aspx?id_norma=70239'], ['Lei 7.351/2023 — Carreira Auditoria Tributária (SINJ-DF)', 'https://www.sinj.df.gov.br/sinj/Norma/0cf975a71c8248f4a03c4261c95f4c2b/Lei_7351_2023.html'], ['Lei Complementar 959/2019 (SINJ-DF)', 'https://www.sinj.df.gov.br/sinj/Norma/16e0ee40e40c409096ae1e771ae0fb6d/LC_959_2019.html'], ['Decreto 36.552/2015 (SINJ-DF)', 'https://www.sinj.df.gov.br/sinj/Norma/c7f0197d169f448aa6512f9953c2c8c5/exec_dec_36552_2015.html'], ['Decreto 47.385/2025 (SINJ-DF)', 'https://www.sinj.df.gov.br/sinj/Norma/1849d8b03a5e46419dc737fe407f6a6b/exec_dec_47385_2025.html'], ['Portaria 79/2022 e Portaria 122/2022 (SINJ-DF)', 'https://www.sinj.df.gov.br/sinj/Norma/1f3a5624b6d7467d9338eaf312b9ce14/seec_prt_79_2022.html'], ['Apostila de Auditoria Tributária DF (material da plataforma)', 'apostilas/auditoria-tributaria-df/Auditoria_Tributaria_DF_apostila.pdf']]
 
-# ---- 1) teoria-base e perfil ----
-topicos = []
-for c in CAPS:
-    for t in c['topicos']:
-        x = {'id': t['id'], 't': t['t'], 'resumo': t['resumo']}
-        for k in ('pontos', 'tabelas', 'macete', 'pegadinhas'): 
-            if t.get(k): x[k] = t[k]
-        if t.get('peg'): x['pegadinhas'] = t['peg']
-        pal = []
-        for m in re.findall(r'\*\*(.+?)\*\*|==(.+?)==', t['resumo']):
-            for w in m:
-                if w and 3 <= len(w) <= 40 and w not in pal: pal.append(w)
-        if pal[:8]: x['palavras'] = pal[:8]
-        x['origem'] = 'externa'; topicos.append(x)
-VERSAO = 1
-pasta = os.path.join(RAIZ, 'teoria', SLUG); os.makedirs(pasta, exist_ok=True)
-json.dump({'esquema': 1, 'slug': SLUG, 'materia': MAT, 'versao': VERSAO, 'atualizado': HOJE, 'fontes': FONTES, 'topicos': topicos}, open(os.path.join(pasta, 'base.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-json.dump({'esquema': 1, 'slug': SLUG, 'concursoId': 'padrao', 'concurso': 'Padrão (TCDF)', 'versao': VERSAO, 'atualizado': HOJE, 'referencia': True,
-           'padrao': [{'n': c['n'], 't': c['t'], 'topicos': [t['id'] for t in c['topicos']]} for c in CAPS]}, open(os.path.join(pasta, 'perfil-padrao.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-tb = os.path.join(RAIZ, 'js', 'teoria-base.js'); s = open(tb, encoding='utf-8').read()
-lin = f"  '{SLUG}': {{ materia: '{MAT}', perfis: ['padrao'] }}"
-if f"'{SLUG}':" in s: s = re.sub(rf"  '{SLUG}': \{{[^\n]*\}}", lin, s, count=1)
-else: s = s.replace("  'constitucional': {", lin + ",\n  'constitucional': {", 1)
-open(tb, 'w', encoding='utf-8').write(s)
-
-# ---- 2) itens (js/edital.js): assunto da lista -> capítulo ----
-itens = [f"{c['n']} {c['t']} ({c['art']})" for c in CAPS[:11]]
-REGRAS = [('criacao|extincao|estrutura', 0), ('atribuic', 1), ('prerrogativ', 2), ('ingresso', 3), ('lotacao|remocao', 4), ('progressao|promocao', 5), ('remuneracao|vencimento', 6), ('indenizacao|transporte', 7), ('jornada|regime', 8), ('capacitacao|treinamento', 9), ('disposicoes finais|transitor', 10)]
-regras = [[r, itens[i]] for r, i in REGRAS]
-bl = "  /* AT_EDITAL:INI (gerado por tools/gerar_apostila_l4717.py) */\n  '" + MAT + "': { itens: " + json.dumps(itens, ensure_ascii=False) + ", regras: " + json.dumps(regras, ensure_ascii=False) + ".map(([r,i])=>[new RegExp(r),i]) },\n  /* AT_EDITAL:FIM */"
-ej = os.path.join(RAIZ, 'js', 'edital.js'); et = open(ej, encoding='utf-8').read()
-if 'AT_EDITAL:INI' in et: et = re.sub(r'  /\* AT_EDITAL:INI.*?AT_EDITAL:FIM \*/', lambda _m: bl, et, flags=re.S)
-else: et = et.replace("  /* PT_EDITAL:INI", bl + "\n  /* PT_EDITAL:INI", 1)
-open(ej, 'w', encoding='utf-8').write(et)
+# (sem teoria-base, perfil nem itens de edital: o usuário não pediu; só o PDF da apostila)
 
 # ---- 3) PDF e .md ----
 from reportlab.lib.pagesizes import A4
@@ -193,4 +160,4 @@ bloco = ' ' + json.dumps(reg, ensure_ascii=False, indent=1).replace('\n', '\n ')
 if '"m": "' + MAT + '"' in a: a = re.sub(r' \{\s*"m": "' + MAT + r'".*?\n \},?\n', lambda _m: bloco + ',\n', a, count=1, flags=re.S)
 else: a = a.replace('\n];\n', ',\n' + bloco + '\n];\n', 1) if '\n];\n' in a else a
 open(ap, 'w', encoding='utf-8').write(a)
-print('tópicos:', len(topicos), '| PDF', kb, 'KB')
+print('PDF', kb, 'KB')
