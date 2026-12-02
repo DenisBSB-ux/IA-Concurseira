@@ -1689,8 +1689,11 @@ function distribuicaoAssuntosMateriaHtml(m){
   const faltamHtml = (an && an.faltam.length) ? `<div class="conc-assuntos-falta">${an.faltam.map(x=>`<div class="bar-row composicao-linha conc-assunto-falta" title="Assunto do edital sem questões nesta lista"><div class="name">⚠️ ${x.n} ${esc(concCurto(x.t))} <span class="conc-tag-falta">FALTA</span></div><div class="bar-track"><div class="bar-fill" style="width:0%;"></div></div><div class="pct">0</div></div>`).join('')}</div>` : '';
   if(!temas.length) return '<div class="composicao-art-vazio">Nenhuma questão nesta matéria.</div>' + faltamHtml;
   const max = Math.max(...Object.values(cont));
+  // matérias sem base legal (Português, Redes, Análise de Dados e IA): sem o menu de artigos (não se aplica)
+  const semArt = /^(portugues|redes de computadores|analise dados ia)$/.test(String(m).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase());
   return temas.map(t=>{
     const k = 'ass:'+m+'||'+t;
+    if(semArt) return `<div class="composicao-det"><div class="bar-row composicao-linha" title="${esc(t)}"><div class="name">${esc(t)}${(an && !an.permitidos.has(t)) ? ' <span class="conc-tag-fora">fora do edital</span>' : ''}</div><div class="bar-track"><div class="bar-fill" style="width:${Math.max(4, Math.round(cont[t]*100/max))}%;"></div></div><div class="pct">${cont[t]} <button type="button" class="btn-treinar-tema" data-treinar-tema="1" title="Estudar só as questões deste assunto">▶</button></div></div></div>`;
     return `<details class="composicao-det" data-comp-tema="${esc(k)}" ${COMPOSICAO_ABERTOS.has(k)?'open':''}>
       <summary class="bar-row composicao-linha" title="${esc(t)}"><div class="name">${esc(t)}${(an && !an.permitidos.has(t)) ? ' <span class="conc-tag-fora">fora do edital</span>' : ''}</div><div class="bar-track"><div class="bar-fill" style="width:${Math.max(4, Math.round(cont[t]*100/max))}%;"></div></div><div class="pct">${cont[t]} <button type="button" class="btn-treinar-tema" data-treinar-tema="1" title="Estudar só as questões deste assunto">▶</button></div></summary>
       <div class="composicao-arts">${COMPOSICAO_ABERTOS.has(k)?detalharArtigosDoAssunto(m,t):''}</div>
