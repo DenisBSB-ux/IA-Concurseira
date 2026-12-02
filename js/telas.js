@@ -860,7 +860,8 @@ function renderTabelaEstatisticas(linhas, estiloCelula){
       if(l.faltante){
         // matéria do edital sem lista: mesma estrutura das demais (seta, número, assuntos do edital), destacada
         const tp = ((typeof CONCURSO!=='undefined' && CONCURSO.topicos) || {})[l.nome] || [], kf = 'fal:' + l.nome;
-        const assuntosF = tp.length ? tp.map(x => `<details class="composicao-det" data-comp-tema="${esc(kf + '||' + x.n)}" ${COMPOSICAO_ABERTOS.has(kf + '||' + x.n) ? 'open' : ''}>
+        const repF = ((typeof CONCURSO!=='undefined' && CONCURSO.itensRepetidos) || {})[l.nome] || [];
+        const assuntosF = tp.length ? tp.map(x => repF.includes(x.n) ? `<div class="composicao-art-vazio">↪ ${x.n} ${esc(concCurto(x.t))} — já está na lista AFO (não duplicado aqui)</div>` : `<details class="composicao-det" data-comp-tema="${esc(kf + '||' + x.n)}" ${COMPOSICAO_ABERTOS.has(kf + '||' + x.n) ? 'open' : ''}>
             <summary class="bar-row composicao-linha" title="${esc(x.t)}"><div class="name">${x.n} ${esc(concCurto(x.t))}</div><div class="bar-track"><div class="bar-fill" style="width:0%;"></div></div><div class="pct">0</div></summary>
             <div class="composicao-arts">${(x.subs || []).map(sb => `<div class="composicao-art-vazio">${esc(sb)}</div>`).join('') || '<div class="composicao-art-vazio">Sem subitens no edital.</div>'}</div></details>`).join('')
           : '<div class="composicao-art-vazio">Conteúdo conforme o edital (assuntos não identificados no texto).</div>';
@@ -1725,6 +1726,7 @@ function distribuicaoAssuntosMateriaHtml(m){
       const x = porLabel.get(nrm(L.label)), ass = doItem.get(L.label);
       if(x){ usados.add(x); out.push(linhaTema(x)); }
       else if(ass && ass.length){ ass.forEach(a => usados.add(a)); out.push(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)}</div></div>`, ...ass.map(linhaTema)); }
+      else if(L.rep) return;      // item repetido em outra matéria do edital: já aparece lá, não duplica aqui
       else if(L.pai) out.push(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)}</div></div>`);
       else out.push(`<div class="bar-row composicao-linha conc-assunto-falta" title="Assunto do edital sem questões nesta lista"><div class="name">⚠️ ${esc(L.label)} <span class="conc-tag-falta">FALTA</span></div><div class="bar-track"><div class="bar-fill" style="width:0%;"></div></div><div class="pct">0</div></div>`);
     });

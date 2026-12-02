@@ -863,8 +863,9 @@ function concursoEditalLinhas(m){
         const it = an.itens.find(i => i.materia === em && i.n === x.n); if(an.itens.some(i => i.reN) && !it) return;      // lista ligada por norma: só os itens que citam a norma
         const t = String(x.t).replace(/\s*\.\s*$/, '');
         const soSubs = it && it.reN && !it.reN.test(' ' + concNorm(x.t) + ' ');
-        out.push({ n: String(x.n), label: x.n + ' ' + t, pai: (x.subs || []).length > 0 });
-        (x.subs || []).forEach(sb => { if(soSubs && !it.reN.test(' ' + concNorm(sb) + ' ')) return; const mm = String(sb).match(/^(\d+(?:\.\d+)*)\.?\s+(.*)$/); if(mm) out.push({ n: mm[1], label: mm[1] + ' ' + mm[2].replace(/\s*\.\s*$/, ''), pai: false }); });
+        const rep = ((CONCURSO.itensRepetidos || {})[em] || []).includes(x.n);      // assunto que o edital repete em outra matéria e a lista já cobre lá
+        out.push({ n: String(x.n), label: x.n + ' ' + t, pai: (x.subs || []).length > 0, rep });
+        (x.subs || []).forEach(sb => { if(soSubs && !it.reN.test(' ' + concNorm(sb) + ' ')) return; const mm = String(sb).match(/^(\d+(?:\.\d+)*)\.?\s+(.*)$/); if(mm) out.push({ n: mm[1], label: mm[1] + ' ' + mm[2].replace(/\s*\.\s*$/, ''), pai: false, rep }); });
       });
     });
     return out;
