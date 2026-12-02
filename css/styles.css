@@ -1634,11 +1634,11 @@ body.theme-light .sync-quem small{ color:#4b5563; }
 .seal-logo{ width:44px; height:44px; border-radius:9px; flex-shrink:0; object-fit:cover; box-shadow:0 1px 6px rgba(0,0,0,.25); }
 body::before{
   content:''; position:fixed; inset:0; z-index:-1; pointer-events:none;
-  background:url('../img/painel-bancas.png') center top / 738px auto repeat;      /* painel com os logos das bancas (img/bancas/) no lugar da foto do TCDF */
+  background:var(--fundo-banca, url('../img/bancas/cebraspe.png')) center top / 300px auto repeat;      /* só o logo da banca do concurso escolhido (img/bancas/) */
   opacity:.07; filter:grayscale(.6);
 }
 body:not(.theme-light)::before{ opacity:.07; filter:grayscale(1) brightness(.9); }
-@media (max-width:720px){ body::before{ background-size:520px auto; } }
+@media (max-width:720px){ body::before{ background-size:220px auto; } }
 body::after{
   content:''; position:fixed; right:28px; bottom:22px; width:200px; height:200px; z-index:-1; pointer-events:none;
   background:url('../img/logo-ia-concurseira.png') center / contain no-repeat; opacity:.04; border-radius:24px;
@@ -3231,3 +3231,6 @@ body:not(.theme-light) .sair-conf-cx{ background:#1b1f27; color:#e6e8ec; }
 .sair-conf-cx h3{ margin:0 0 6px; font-size:18px; } .sair-conf-cx p{ margin:0 0 16px; font-size:13.5px; line-height:1.45; opacity:.8; }
 .sair-conf-bt{ display:flex; gap:10px; } .sair-conf-bt button{ flex:1; font:inherit; font-weight:700; padding:10px 12px; border-radius:10px; cursor:pointer; border:1px solid rgba(128,128,128,.5); background:transparent; color:inherit; }
 .sair-conf-bt .sair-sim{ background:#c0392b; border-color:#c0392b; color:#fff; } .sair-conf-bt .sair-sim:hover{ background:#a93226; } .sair-conf-bt .sair-nao:hover{ background:rgba(128,128,128,.15); }
+
+/* v728 — Resumo do Edital: palavras-chave só em negrito (sem cor de fundo) */
+.rs mark, .rs mark.k-v, .rs mark.k-d, .rs mark.k-n, .rs mark.k-p{ background:transparent; padding:0; font-weight:800; }
