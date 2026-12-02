@@ -514,6 +514,13 @@ function concNucleo(nome){
   let m = String(nome || ''); try{ if(typeof apostilaMateria === 'function') m = apostilaMateria(m); }catch(_){}
   return concNorm(m).replace(/^lingua /, '');
 }
+/* todas as palavras do nome da lista (2 ou mais) aparecem no nome da matéria do edital; "DF" vale "Distrito Federal" e artigos/preposições não contam
+   (ex.: lista "Auditoria Tributária DF" × "Lei Distrital nº 4.717/2011 (… Carreira de Auditoria Tributária do Distrito Federal)") */
+function concPalavrasContidas(nome, alvo){
+  const tk = t => String(t).replace(/\bdf\b/g, 'distrito federal').split(' ').filter(w => w.length > 1 && !['de', 'da', 'do', 'das', 'dos', 'e', 'em', 'a', 'o'].includes(w));
+  const a = tk(nome), b = new Set(tk(alvo));
+  return a.length >= 3 && a.every(w => b.has(w));
+}
 /* listas importadas (fora do catálogo das 20) cujo núcleo bate com a matéria do edital: a lista é da base e vale para qualquer edital */
 function concImportadasDaMateria(m){
   const alvo = concNucleo(m); if(!alvo) return [];
@@ -521,7 +528,7 @@ function concImportadasDaMateria(m){
   try{ ALL_QUESTIONS.forEach(q => {
     const nm = q.materia; if(!nm || vistos.has(nm) || q.duplicataOculta) return; vistos.add(nm);
     if(concEntradaDaMateria(nm)) return;
-    const n = concNucleo(nm); if(n && (n === alvo || alvo.includes(n) || n.includes(alvo))) out.push({ slug: 'imp:' + concNorm(nm), mat: nm, nome: nm, n: 0, dir: [], rel: [] });
+    const n = concNucleo(nm); if(n && (n === alvo || alvo.includes(n) || n.includes(alvo) || concPalavrasContidas(n, alvo))) out.push({ slug: 'imp:' + concNorm(nm), mat: nm, nome: nm, n: 0, dir: [], rel: [] });
   }); }catch(_){}
   return out;
 }
