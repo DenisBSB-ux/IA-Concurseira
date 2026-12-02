@@ -1552,6 +1552,7 @@ function renderComposicaoSimulado(queue, titulo, destaque){
       <div class="pct">${cont[t]}</div>`;
       if(!destaque) return `<div class="bar-row composicao-linha" title="${esc(t)}">${linha}</div>`;
       const det = detalharArtigosDoTema(queue, t);
+      if(!det) return `<div class="bar-row composicao-linha" title="${esc(t)}">${linha}</div>`;
       return `<details class="composicao-det" data-comp-tema="${esc(t)}" ${COMPOSICAO_ABERTOS.has(t)?'open':''}>
         <summary class="bar-row composicao-linha" title="${esc(t)}">${linha}</summary>
         <div class="composicao-arts">${det}</div>
@@ -1679,6 +1680,11 @@ function notaArtigosHtml(ag){
     + `<div class="composicao-art-nota">${ag.comCampo===ag.total && ag.total ? 'Contagem exata, pelo campo Artigo de cada questão.' : (ag.comCampo ? `${ag.comCampo} de ${ag.total} questões com o campo Artigo; as demais foram lidas do enunciado/resolução.` : 'Estimativa: conta as questões que citam o artigo no enunciado ou na resolução (uma questão pode citar mais de um).')} Artigos em vermelho têm questões erradas.</div>`;
 }
 // Estatísticas por matéria: distribuição das questões por assunto, cada um com o menu de artigos
+/* matérias sem base legal: o detalhe por artigo não se aplica (Português, Redes, Análise de Dados e IA; com ou sem banca/data no nome) */
+function materiaSemArtigos(m){
+  const n = String(m||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  return /portugues|redes de computadores|analise (de )?dados/.test(n);
+}
 function distribuicaoAssuntosMateriaHtml(m){
   const qs = questoesDaMateria(m), cont = {};
   qs.forEach(q=>{ const t = q.tema||'Geral'; cont[t] = (cont[t]||0)+1; });
@@ -1690,7 +1696,7 @@ function distribuicaoAssuntosMateriaHtml(m){
   if(!temas.length) return '<div class="composicao-art-vazio">Nenhuma questão nesta matéria.</div>' + faltamHtml;
   const max = Math.max(...Object.values(cont));
   // matérias sem base legal (Português, Redes, Análise de Dados e IA): sem o menu de artigos (não se aplica)
-  const semArt = /^(portugues|redes de computadores|analise dados ia)$/.test(String(m).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase());
+  const semArt = materiaSemArtigos(m);
   return temas.map(t=>{
     const k = 'ass:'+m+'||'+t;
     if(semArt) return `<div class="composicao-det"><div class="bar-row composicao-linha" title="${esc(t)}"><div class="name">${esc(t)}${(an && !an.permitidos.has(t)) ? ' <span class="conc-tag-fora">fora do edital</span>' : ''}</div><div class="bar-track"><div class="bar-fill" style="width:${Math.max(4, Math.round(cont[t]*100/max))}%;"></div></div><div class="pct">${cont[t]} <button type="button" class="btn-treinar-tema" data-treinar-tema="1" title="Estudar só as questões deste assunto">▶</button></div></div></div>`;
@@ -1703,6 +1709,7 @@ function distribuicaoAssuntosMateriaHtml(m){
 // artigos de um assunto; matérias que citam a mesma norma (ex.: Lei 14.133 em Licitações, Contratos, IN 5, Decreto 44.330)
 // têm os artigos somados em conjunto (questões, acertos e erros)
 function detalharArtigosDoAssunto(m, t){
+  if(materiaSemArtigos(m)) return '';
   const todas = questoesDaMateria(m);
   const ag = agruparArtigos(todas.filter(q=>(q.tema||'Geral')===t), t, m, todas);
   const gn = agruparPorNorma(), juntas = [];
@@ -1724,6 +1731,7 @@ function questoesDaMateria(m){ return ALL_QUESTIONS.filter(q=>q.materia===m && !
 function detalharArtigosDoTema(queue, tema){
   const qs = queue.map(u=>BY_UID[u]).filter(q=>q && (q.tema||'Geral')===tema);
   const m = qs[0] && qs[0].materia;
+  if(m && materiaSemArtigos(m)) return '';
   const ag = agruparArtigos(qs, tema, m, m ? questoesDaMateria(m) : null);
   const linhas = linhasArtigosHtml(ag, true);
   return (linhas || '<div class="composicao-art-vazio">Nenhum artigo identificado no texto das questões deste assunto.</div>') + notaArtigosHtml(ag);
