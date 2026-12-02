@@ -731,6 +731,7 @@ function concursoMateriaNoCargo(nome, cmp){
   const e = concEntradaDaMateria(nome);
   if(e) return cmp.usados.has(e.slug);
   // lista importada por você que não é uma das 20 da base: fica se o nome bater com alguma matéria do edital
+  if(/4\.717\/2011/.test(nm)) return true;      // Lei Distrital 4.717/2011 consta do edital: nunca recebe o selo "fora do cargo"
   const nn = concNucleo(nome);
   if(concTopicosDoCargo().some(x => concListaCasaTopico(nome, x.t))) return true;
   return cmp.linhas.some(l => { const ln = concNorm(l.materia), lc = concNucleo(l.materia); return ln.includes(nm) || nm.includes(ln) || (nn && lc && (nn === lc || lc.includes(nn) || nn.includes(lc))); });
@@ -748,11 +749,8 @@ function concursoListaAdaptada(nomes){
 function materiasDoPerfil(){
   const todas = materiasDisponiveis();
   const a = concursoListaAdaptada(todas);
-  const lista = (a.adapta && !concursoForaVisivel()) ? a.visiveis : todas;
-  return lista.filter(m => !MATERIAS_FORA_DA_LISTA.has(concNorm(m)));
+  return (a.adapta && !concursoForaVisivel()) ? a.visiveis : todas;
 }
-/* matérias tiradas da lista (pedido do usuário em 02/12/2026): Adm Geral & Pub e Administrativo (geral); as questões continuam guardadas */
-const MATERIAS_FORA_DA_LISTA = new Set(['adm geral pub', 'administrativo geral']);
 document.addEventListener('click', e => {
   const t = e.target.closest && e.target.closest('[data-conc-fora],[data-conc-importar]'); if(!t) return;
   if(t.hasAttribute('data-conc-fora')){ try{ localStorage.setItem('ia_conc_fora_v2', concursoForaVisivel() ? '0' : '1'); }catch(_){} try{ marcarDuplicatas(); }catch(_){} if(typeof render === 'function') render(); return; }
