@@ -104,6 +104,13 @@ function concursoAplicar(){
   PROVA_TCDF.semData = !d;
   try{ CONFIG.eyebrow = c.orgao || ''; CONFIG.footer = c.padrao ? 'PROCESSO Nº LO-TCDF/2026 · MATERIAL DE ESTUDO PRIVADO' : 'MATERIAL DE ESTUDO PRIVADO · ' + String(c.nome || '').toUpperCase(); }catch(_){}
   try{ document.title = 'IAC'; }catch(_){}
+  try{ concursoFundoLogo(c); }catch(_){}
+}
+/* pano de fundo: só o logo da banca do concurso escolhido (img/bancas/) */
+function concursoFundoLogo(c){
+  const b = String((c && c.banca) || 'Cebraspe').toLowerCase();
+  const arq = /cebraspe|cespe/.test(b) ? 'cebraspe' : /fgv/.test(b) ? 'fgv' : /access/.test(b) ? 'access' : '';
+  document.documentElement.style.setProperty('--fundo-banca', arq ? "url('../img/bancas/" + arq + ".png')" : 'none');
 }
 
 /* ---------- extração do edital (heurística; o usuário confere antes de aplicar) ---------- */
