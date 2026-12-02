@@ -831,6 +831,23 @@ function concursoMarcarForaDoCargo(){
   // assunto "Fora do edital — …" é fora do edital em qualquer matéria: some com a chave em "Matérias do edital" e volta em "Todas as matérias"
   ALL_QUESTIONS.forEach(q => { if(!q.foraAssunto && typeof ehForaDoEdital === 'function' && String(q.tema || '').startsWith('Fora do edital')){ q.foraAssunto = true; if(!ver) q.duplicataOculta = true; } });
 }
+/* linhas do edital (item, subitem, em ordem) das matérias do edital ligadas a esta matéria; null se a matéria não segue o edital do cargo */
+function concursoEditalLinhas(m){
+  try{
+    const an = concursoAssuntosDe(m); if(!an || !an.itens || !an.itens.length) return null;
+    const mats = []; an.itens.forEach(it => { if(!mats.includes(it.materia)) mats.push(it.materia); });
+    const tp = CONCURSO.topicos || {}, out = [];
+    mats.forEach(em => {
+      if(mats.length > 1) out.push({ cab: em });
+      (tp[em] || []).forEach(x => {
+        const t = String(x.t).replace(/\s*\.\s*$/, '');
+        out.push({ n: String(x.n), label: x.n + ' ' + t, pai: (x.subs || []).length > 0 });
+        (x.subs || []).forEach(sb => { const mm = String(sb).match(/^(\d+(?:\.\d+)*)\.?\s+(.*)$/); if(mm) out.push({ n: mm[1], label: mm[1] + ' ' + mm[2].replace(/\s*\.\s*$/, ''), pai: false }); });
+      });
+    });
+    return out;
+  }catch(_){ return null; }
+}
 function concursoAssuntosDe(matBase){ const f = concursoAnaliseAssuntos(); return f ? (f[matBase] || null) : null; }
 function concursoChipFaltam(matBase){
   const a = concursoAssuntosDe(matBase); if(!a || !a.faltam.length) return '';
