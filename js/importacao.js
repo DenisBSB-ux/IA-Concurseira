@@ -613,16 +613,26 @@ function distribuirPorEdital(results){
       ents.forEach(e => { const t = e.t.replace(/\s*\.\s*$/, ''); cands.push({ materia:m, label:e.n + ' ' + t, raw:t, stems:concStems(t) }); });
     }));
     const grupos = new Map(), semItem = [];
+    const nrm = x => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const dic = (typeof EQUIV_ASSUNTOS !== 'undefined') ? EQUIV_ASSUNTOS : [];
+    cands.forEach(c => { c.rawN = nrm(c.raw); });
     results.forEach(r => {
-      const txt = String(r.tema || r.assunto || '').replace(/^Fora do edital.*$/i, '');
+      let txt = String(r.tema || r.assunto || '').replace(/^Fora do edital.*$/i, '');
+      txt = txt.replace(/^[^-\d][^-]{2,70}?\s-\s(?=\S)/, '');      // tira a matéria do TEC ("Legislação Tributária Federal - ", "AFO, Direito Financeiro e … - "); fica só o assunto
       const alvo = concStems(txt), nums = [...alvo].filter(w => String(w).startsWith('n:'));
       const mSigla = txt.match(/\barts?\.[^)]*?\b(?:do|da)\s+([A-Z]{2,})\b/), sigla = mSigla && mSigla[1] !== 'LC' ? mSigla[1] : '';      // "(arts. 33 a 65 do RIR)": a fonte precisa constar do item
+      // dicionário de equivalências: regras do assunto (e, sem resposta, do começo do enunciado) apontam o item do edital; com número de lei no assunto só valem regras que citam número
+      let eqs = dic.filter(([ra]) => ra.test(nrm(txt)) && (!nums.length || /\d{2,}/.test(ra.source)));
+      if(!eqs.length && !nums.length && !sigla && !/\barts?\./i.test(txt) && txt) eqs = dic.filter(([ra]) => ra.test(nrm(String(r.q || '').slice(0, 500))));
+      if(sigla) eqs = [];      // norma citada que não consta do edital (RIR…): só casa se o item a citar
       let melhor = null, ps = 0;
       cands.forEach(c => {
-        if(sigla && !c.raw.includes(sigla)) return;
+        const eqHit = eqs.some(([, rb]) => rb.test(c.rawN));
+        if(sigla && !eqHit && !c.raw.includes(sigla)) return;
         let comum = 0; alvo.forEach(w => { if(c.stems.has(w)) comum++; });
         const okNum = nums.length ? nums.some(n => c.stems.has(n)) : (alvo.size && (comum >= 3 || (comum >= 2 && comum / alvo.size >= 0.8)) && comum / alvo.size >= 0.6);
-        if(okNum && comum > ps){ ps = comum; melhor = c; }
+        const pontos = eqHit ? 5 + comum : (okNum ? comum : 0);
+        if(pontos > ps){ ps = pontos; melhor = c; }
       });
       if(melhor){ r.tema = melhor.label; if(!grupos.has(melhor.materia)) grupos.set(melhor.materia, []); grupos.get(melhor.materia).push(r); }
       else semItem.push(r);
@@ -638,9 +648,9 @@ function distribuirPorEdital(results){
 function nomeNoSiteDaMateriaDoEdital(m){
   try{
     const existe = materiasDisponiveis();
-    if(existe.includes(m)) return m;
     const r = concursoCompararMateria(m), e = (r.diretas || []).find(x => !String(x.slug).startsWith('imp:') && existe.some(n => [x.mat].concat(x.mat2 || []).includes(n)));
-    if(e) return [e.mat].concat(e.mat2 || []).find(n => existe.includes(n));
+    if(e) return [e.mat].concat(e.mat2 || []).find(n => existe.includes(n));      // a lista da plataforma que cobre a matéria do edital tem prioridade (AFO = Direito Financeiro + Contabilidade Pública)
+    if(existe.includes(m)) return m;
   }catch(_){}
   return m;
 }
