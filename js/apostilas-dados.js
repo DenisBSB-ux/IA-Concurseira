@@ -4,7 +4,7 @@ const APOSTILAS = [
   "m": "Português",
   "t": "Língua Portuguesa — apostila por assuntos do edital",
   "id": "",
-  "kb": 88,
+  "kb": 94,
   "url": "apostilas/portugues/Portugues_apostila.pdf",
   "local": true
  },

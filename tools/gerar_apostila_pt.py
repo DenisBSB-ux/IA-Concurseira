@@ -25,6 +25,51 @@ def plano(t, manter_negrito=False):     # *exemplo* -> “exemplo”; ==x== e **
         t = re.sub(r'==(.+?)==', r'\1', t); t = re.sub(r'\*\*(.+?)\*\*', r'\1', t)
     return re.sub(r'(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)', r'“\1”', t)
 
+
+# ---- estrutura em folhas (subitens do edital) por concurso ----
+FICHA_PADRAO = {'interpretacao': '1', 'tipologia': '2', 'ortografia': '3', 'coesao': '4.1', 'verbos': '4.2', 'morfologia': '5.1', 'sintaxe': '5.2', 'oracoes': '5.3', 'pontuacao': '5.4', 'concordancia': '5.5',
+                'regencia': '5.6', 'crase': '5.6', 'colocacao': '5.8', 'semantica': '6.1', 'figuras': '6.1', 'reescrita': '6.2', 'geral': '7'}
+MAPA_FINO = [(r'coordenad', '5.2'), (r'acentuacao', '5.7'), (r'paralel', '6.3'), (r'linguagem formal|registro|nivel de formalidade', '6.4')]
+def folhas(c):
+    its = c['topicosComuns']['Língua Portuguesa']; L = []
+    for it in its:
+        if it.get('subs'):
+            for sb in it['subs']:
+                m = re.match(r'^(\d+\.\d+)\s+(.*?)\.?\s*$', sb); L.append((m.group(1), m.group(2)))
+        else: L.append((str(it['n']), it['t'].rstrip('.')))
+    ac = any(re.match(r'^Acentua', t) for n, t in L); cr = any(re.search(r'crase', t, re.I) for n, t in L); R = []
+    for n, t in L:
+        if n == '1': r = [('interpretacao', None)]
+        elif n == '2': r = [('tipologia', None)]
+        elif n == '3': r = [('ortografia', [1, 2, 3] + ([] if ac else [0]))]
+        elif n == '4.1': r = [('coesao', None)]
+        elif n == '4.2': r = [('verbos', None)]
+        elif n == '5.1': r = [('morfologia', None)]
+        elif n == '5.2': r = [('oracoes', [0]), ('sintaxe', None)]
+        elif n == '5.3': r = [('oracoes', [1, 2, 3])]
+        elif n == '5.4': r = [('pontuacao', None)]
+        elif n == '5.5': r = [('concordancia', None)]
+        elif n == '5.6': r = [('regencia', None)] + ([] if cr else [('crase', None)])
+        elif n == '5.7': r = [('crase', None)] if cr else [('ortografia', [0])]
+        elif n == '5.8': r = [('colocacao', None)]
+        elif n == '6.1': r = [('semantica', None), ('figuras', None)]
+        elif n == '6.2': r = [('reescrita', [0, 1])]
+        elif n == '6.3': r = [('reescrita', [2])]
+        elif n == '6.4': r = [('reescrita', [3])]
+        else: r = []
+        R.append((n, t, r))
+    return R
+
+cont_f = collections.Counter()
+for i in range(1, len(q), 2):
+    a_ = norm(re.search(r'\*\*Assunto:\*\* (.*)', q[i + 1]).group(1).split(' - ', 1)[-1]); f_ = None
+    for rx, n_ in MAPA_FINO:
+        if re.search(rx, a_): f_ = n_; break
+    if not f_:
+        for rx, k in d.MAPA:
+            if re.search(rx, a_): f_ = FICHA_PADRAO.get(k); break
+    cont_f[f_ or '7'] += 1
+
 # ---- 1) teoria-base + perfis ----
 def n_do_item(k):
     for n, t, fs in d.EDITAL:
@@ -55,7 +100,7 @@ for k in ids_por_ficha:
     for r, u in d.FICHAS[k]['fontes']:
         if (r, u) not in vistos and u: vistos.add((r, u)); fontes.append([r, u])
 fontes.insert(0, ['Língua Portuguesa — apostila por assuntos do edital (material da plataforma)', 'apostilas/portugues/Portugues_apostila.pdf'])
-VERSAO = 1
+VERSAO = 2
 base = {'esquema': 1, 'slug': 'portugues', 'materia': 'Português', 'versao': VERSAO, 'atualizado': HOJE, 'fontes': fontes, 'topicos': topicos}
 pasta = os.path.join(RAIZ, 'teoria', 'portugues'); os.makedirs(pasta, exist_ok=True)
 json.dump(base, open(os.path.join(pasta, 'base.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -63,13 +108,16 @@ json.dump(base, open(os.path.join(pasta, 'base.json'), 'w', encoding='utf-8'), e
 src = open(os.path.join(RAIZ, 'js', 'concursos-embutidos.js'), encoding='utf-8').read()
 import subprocess
 dados = json.loads(subprocess.run(['node', '-e', "global.window={};eval(require('fs').readFileSync('%s','utf8')+';console.log(JSON.stringify(CONCURSOS_EMBUTIDOS))')" % os.path.join(RAIZ, 'js', 'concursos-embutidos.js')], capture_output=True, text=True, check=True).stdout)
+def ids_refs(refs):
+    out = []
+    for k, sj in refs:
+        for j, tid in enumerate(ids_por_ficha[k]):
+            if (sj is None or j in sj) and tid not in out: out.append(tid)
+    return out
 for cid in d.CONCURSOS:
-    c = next(x for x in dados if x['id'] == cid); its = c['topicosComuns']['Língua Portuguesa']
-    padrao = []
-    for n, t, fs in d.EDITAL:
-        item = next((x for x in its if x['n'] == n), None)
-        padrao.append({'n': n, 't': item['t'] if item else t, 'topicos': [i for k in fs for i in ids_por_ficha[k]]})
-    padrao.append({'n': 7, 't': 'Anexo: lista de verificação de pegadinhas', 'topicos': ids_por_ficha['geral']})
+    c = next(x for x in dados if x['id'] == cid); fo = folhas(c)
+    padrao = [{'n': n, 't': t, 'topicos': ids_refs(rf)} for n, t, rf in fo]
+    padrao.append({'n': '7', 't': 'Anexo: lista de verificação de pegadinhas', 'topicos': ids_por_ficha['geral']})
     perfil = {'esquema': 1, 'slug': 'portugues', 'concursoId': cid, 'concurso': c['nome'], 'versao': VERSAO, 'atualizado': HOJE, 'padrao': padrao}
     if cid == d.REFERENCIA: perfil['referencia'] = True
     json.dump(perfil, open(os.path.join(pasta, f'perfil-{cid}.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -81,8 +129,10 @@ else: s = s.replace("  'constitucional': {", linha + ",\n  'constitucional': {",
 open(tb, 'w', encoding='utf-8').write(s)
 
 # assuntos do caderno -> item do edital (js/edital.js), pelo mesmo mapa assunto -> ficha da apostila
-itens_ed = [f'{n} {t}' for n, t, fs in d.EDITAL]
-regras = [[rx, itens_ed[n_do_item(k) - 1]] for rx, k in d.MAPA if n_do_item(k) <= len(itens_ed)]
+FO = folhas(next(x for x in dados if x['id'] == d.REFERENCIA))
+itens_ed = [f'{n} {t}' for n, t, rf in FO]
+ITEM = {n: f'{n} {t}' for n, t, rf in FO}
+regras = [[rx, ITEM[n]] for rx, n in MAPA_FINO if n in ITEM] + [[rx, ITEM[FICHA_PADRAO[k]]] for rx, k in d.MAPA if FICHA_PADRAO.get(k) in ITEM]
 bl_ed = "  /* PT_EDITAL:INI (gerado por tools/gerar_apostila_pt.py) */\n  'Português': { itens: " + json.dumps(itens_ed, ensure_ascii=False) + ", regras: " + json.dumps(regras, ensure_ascii=False) + ".map(([r,i])=>[new RegExp(r),i]) },\n  /* PT_EDITAL:FIM */"
 ej = os.path.join(RAIZ, 'js', 'edital.js'); et = open(ej, encoding='utf-8').read()
 et = re.sub(r'  /\* PT_EDITAL:INI.*?PT_EDITAL:FIM \*/', lambda _m: bl_ed, et, flags=re.S); open(ej, 'w', encoding='utf-8').write(et)
@@ -152,24 +202,33 @@ nomes_ed = [c['nome'].split(' — ')[0] for c in dados if c['id'] in d.CONCURSOS
 E += [Spacer(1, 30 * mm), Paragraph('M A T E R I A L &nbsp; D E &nbsp; E S T U D O &nbsp;·&nbsp; L Í N G U A &nbsp; P O R T U G U E S A', st['kick']), Paragraph('Língua Portuguesa', st['capa']),
       Paragraph('Apostila organizada pela sequência dos assuntos do edital', st['sub']),
       Paragraph('Itens de Língua Portuguesa comuns aos editais cadastrados: ' + ' · '.join(nomes_ed), st['meta']),
-      Paragraph(f'Matéria do edital: Língua Portuguesa ({len(d.EDITAL)} assuntos)', st['meta']), Spacer(1, 10 * mm),
+      Paragraph(f'Matéria do edital: Língua Portuguesa ({len(FO)} assuntos: itens 1 a 6 e subitens)', st['meta']), Spacer(1, 10 * mm),
       Paragraph(f'Teoria objetiva, tabelas de consulta rápida e as pegadinhas que mais aparecem nas questões de Português. Baseada nos {total} assuntos da lista de Português da plataforma. Complementa a lista de questões de Português.', st['txt']), PageBreak()]
 E += [Paragraph('Sumário — assuntos do edital', st['h1']), Spacer(1, 6)]
-for n, t, fs in d.EDITAL: E.append(Paragraph(f'{n}. {t}', st['sum']))
+TOPO = {str(it['n']): it['t'] for it in next(x for x in dados if x['id'] == d.REFERENCIA)['topicosComuns']['Língua Portuguesa']}
+def pai(n): return n.split('.')[0]
+vistos_pai = set()
+for n, t, rf in FO:
+    if pai(n) != n and pai(n) not in vistos_pai: vistos_pai.add(pai(n)); E.append(Paragraph(f'{pai(n)}. {TOPO[pai(n)]}', st['sum']))
+    E.append(Paragraph(('&nbsp;&nbsp;&nbsp;&nbsp;' if pai(n) != n else '') + f'{n}. {t}' if pai(n) != n else f'{n}. {t}', st['sum']))
 E += [Paragraph('Anexo: lista de verificação de pegadinhas (todas as questões).', st['sum']), Spacer(1, 10),
       caixa('Como usar.', 'Estude cada assunto na ordem do edital e resolva, em seguida, as questões de Português do mesmo tema. Os quadros **Pegadinha** resumem o que as bancas costumam trocar no enunciado. Pontos em que as gramáticas divergem levam **(conferir)**.', FUNDO), PageBreak()]
-for n, t, fs in d.EDITAL:
-    qtd = sum(cont[k] for k in fs)
-    E += [Paragraph(f'{n}. {t}', st['h1']), Paragraph(f'Assunto {n} do edital · cai em {qtd} das {total} questões da lista ({qtd * 100 // total}%)', st['sel'])]
+vistos_pai = set()
+for n, t, rf in FO:
+    qtd = cont_f[n]
+    if pai(n) != n and pai(n) not in vistos_pai:
+        vistos_pai.add(pai(n)); E += [Paragraph(f'{pai(n)}. {TOPO[pai(n)]}', st['h1']), Paragraph(f'Assunto {pai(n)} do edital · subitens {pai(n)}.1 em diante', st['sel'])]
+    E += [Paragraph(f'{n} {t}', st['h1'] if pai(n) == n else ParagraphStyle('h1b', parent=st['h1'], fontSize=15, leading=20)), Paragraph(f'Assunto {n} do edital · cai em {qtd} das {total} questões da lista ({qtd * 100 // total}%)', st['sel'])]
     m = 0
-    for k in fs:
-        for s in d.FICHAS[k]['secs']:
-            m += 1; bloco = [Paragraph(f'{n}.{m} {s["titulo"]}', st['h2'])]
-            for j, x in enumerate(s['lei']): bloco.append(Paragraph(('' if j == 0 else '•&nbsp; ') + rich(x), st['txt'] if j == 0 else ParagraphStyle('li', parent=st['txt'], leftIndent=10, firstLineIndent=-8)))
+    for k, sj in rf:
+        for j, s_ in enumerate(d.FICHAS[k]['secs']):
+            if sj is not None and j not in sj: continue
+            m += 1; bloco = [Paragraph(f'{n}.{m} {s_["titulo"]}', st['h2'])]
+            for jj, x in enumerate(s_['lei']): bloco.append(Paragraph(('' if jj == 0 else '•&nbsp; ') + rich(x), st['txt'] if jj == 0 else ParagraphStyle('li', parent=st['txt'], leftIndent=10, firstLineIndent=-8)))
             E += [KeepTogether(bloco[:2])] + bloco[2:]
-            for tb in s.get('tabelas', []): E += [Paragraph(tb['titulo'], st['tt']), tabela(tb), Spacer(1, 4)]
-            if s.get('macete'): E += [caixa('Macete.', s['macete'], colors.HexColor('#e8f5ee')), Spacer(1, 4)]
-            if s.get('peg'): E += [caixa('Pegadinha.', s['peg'], PEG), Spacer(1, 4)]
+            for tb in s_.get('tabelas', []): E += [Paragraph(tb['titulo'], st['tt']), tabela(tb), Spacer(1, 4)]
+            if s_.get('macete'): E += [caixa('Macete.', s_['macete'], colors.HexColor('#e8f5ee')), Spacer(1, 4)]
+            if s_.get('peg'): E += [caixa('Pegadinha.', s_['peg'], PEG), Spacer(1, 4)]
     E.append(PageBreak())
 E += [Paragraph('Anexo: lista de verificação de pegadinhas', st['h1']), Paragraph('Para qualquer questão', st['sel'])]
 for s in d.FICHAS['geral']['secs']:
@@ -178,15 +237,18 @@ E += [Spacer(1, 10), Paragraph('<b>Fontes.</b> Síntese própria a partir de mat
 doc.build(E, canvasmaker=Num)
 # md (fonte para o NotebookLM)
 L = ['# Língua Portuguesa: apostila por assuntos do edital', '']
-for n, t, fs in d.EDITAL:
-    L += [f'## {n}. {t}', '']
+vistos_pai = set()
+for n, t, rf in FO:
+    if pai(n) != n and pai(n) not in vistos_pai: vistos_pai.add(pai(n)); L += [f'## {pai(n)}. {TOPO[pai(n)]}', '']
+    L += [f'## {n} {t}' if pai(n) == n else f'### {n} {t}', '']
     m = 0
-    for k in fs:
-        for s in d.FICHAS[k]['secs']:
-            m += 1; L += [f'### {n}.{m} {s["titulo"]}', ''] + [f'- {plano(x, True)}' for x in s['lei']] + ['']
-            for tb in s.get('tabelas', []): L += [f'**{tb["titulo"]}**', '', '| ' + ' | '.join(tb['cab']) + ' |', '|' + '---|' * len(tb['cab'])] + ['| ' + ' | '.join(l) + ' |' for l in tb['linhas']] + ['']
-            if s.get('macete'): L += [f'> Macete: {plano(s["macete"], True)}', '']
-            if s.get('peg'): L += [f'> Pegadinha: {plano(s["peg"], True)}', '']
+    for k, sj in rf:
+        for j, s_ in enumerate(d.FICHAS[k]['secs']):
+            if sj is not None and j not in sj: continue
+            m += 1; L += [f'#### {n}.{m} {s_["titulo"]}', ''] + [f'- {plano(x, True)}' for x in s_['lei']] + ['']
+            for tb in s_.get('tabelas', []): L += [f'**{tb["titulo"]}**', '', '| ' + ' | '.join(tb['cab']) + ' |', '|' + '---|' * len(tb['cab'])] + ['| ' + ' | '.join(l) + ' |' for l in tb['linhas']] + ['']
+            if s_.get('macete'): L += [f'> Macete: {plano(s_["macete"], True)}', '']
+            if s_.get('peg'): L += [f'> Pegadinha: {plano(s_["peg"], True)}', '']
 L += ['## Anexo: lista de verificação de pegadinhas', ''] + [f'- {plano(x, True)}' for s in d.FICHAS['geral']['secs'] for x in s['lei']] + ['']
 open(os.path.join(RAIZ, 'apostilas', 'portugues', 'Portugues_apostila.md'), 'w', encoding='utf-8').write('\n'.join(L))
 for ext in ('docx',):
