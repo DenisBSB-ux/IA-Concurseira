@@ -287,7 +287,15 @@ const APOSTILAS = [
   "kb": 71,
   "url": "apostilas/auditoria-tributaria-df/Auditoria_Tributaria_DF_apostila.pdf",
   "local": true
- }
+ },
+ {
+  "m": "AFO",
+  "t": "Contabilidade Pública: MCASP e NBC TSP (Estrutura Conceitual, mensuração, variações patrimoniais e DVP)",
+  "id": "",
+  "kb": 77,
+  "url": "apostilas/afo/AFO_apostila_MCASP.pdf",
+  "local": true
+ },
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
 const APOSTILA_ALIAS = { 'auditoria tributaria df': 'Lei Distrital nº 4.717/2011 (reestrutura a Carreira de Auditoria Tributária do Distrito Federal)', 'redes': 'Redes de Computadores', 'direito constitucional': 'Constitucional', 'lingua portuguesa': 'Português', 'portugues': 'Português' };

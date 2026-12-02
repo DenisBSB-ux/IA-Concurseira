@@ -451,9 +451,24 @@ function doutrinaPtDaQuestao(q){
   }
   return 'pt:geral';
 }
+/* AFO_BLOCO:INI (gerado por tools/gerar_apostila_afo.py) */
+const AFO_TITULOS = {"conceitos": "Conceituação, objeto e campo de aplicação (MCASP)", "nbctsp": "NBC TSP Estrutura Conceitual: objetivos, usuários e características qualitativas", "elementos": "Elementos do patrimônio e reconhecimento", "mensuracao": "Bases de mensuração de ativos e passivos", "variacoes": "Variações patrimoniais: conceito, classificação e reconhecimento", "dvp": "Demonstração das Variações Patrimoniais (DVP) e resultado patrimonial", "regime": "Regime contábil e integração orçamentária e patrimonial"};
+function doutrinaAfoDaQuestao(q){
+  if(!/\bAFO\b/i.test(String(q.materia||''))) return null;
+  const tm = doutrinaNorm(String(q.temaOriginal||q.tema||'')).replace(/^afo, direito financeiro e contabilidade publica\s*-\s*/, '').trim();
+  if(/^demonstracao das variacoes/.test(tm)) return 'afo:dvp';
+  if(/^variacoes patrimoniais/.test(tm)) return 'afo:variacoes';
+  if(/^bases de mensuracao/.test(tm)) return 'afo:mensuracao';
+  if(!/^conceitos, objeto/.test(tm)) return null;
+  const t = doutrinaNorm(String(q.q||''));
+  if(/caracteristic|relevanc|fidedign|compreensibil|tempestiv|comparabil|verificabil|materialidade|usuario|proposito geral|rcpg|custo.benefic|accountability|transparencia/.test(t)) return 'afo:nbctsp';
+  if(/\bativo\b|passivo|patrimonio liquido|reconhec|elemento|controle/.test(t)) return 'afo:elementos';
+  return 'afo:conceitos';
+}
+/* AFO_BLOCO:FIM */
 function doutrinaDaQuestao(q){
   if(!q) return null;
-  { const k = doutrinaDfDaQuestao(q) || doutrinaDadmDaQuestao(q) || doutrinaPtDaQuestao(q); if(k) return k; } const t = String(q.q||'') + ' ' + String(q.tema||'');
+  { const k = doutrinaDfDaQuestao(q) || doutrinaDadmDaQuestao(q) || doutrinaPtDaQuestao(q) || doutrinaAfoDaQuestao(q); if(k) return k; } const t = String(q.q||'') + ' ' + String(q.tema||'');
   const ehConst = /constitucional/i.test(String(q.materia||''));   // 'gerações futuras' e 'eficácia' aparecem em outras disciplinas
   if(ehConst && /Bonavides|gera[çc][õo]es|dimens[õo]es.{0,30}direitos fundamentais/i.test(t)) return 'geracoes';
   if(ehConst && /efic[áa]cia (plena|contida|limitada)|normas (constitucionais )?program[áa]ticas|classifica[çc][ãa]o tripartite|aplicabilidade das normas|restringida pelo legislador infraconstitucional/i.test(t)) return 'eficacia';
@@ -470,6 +485,7 @@ function doutrinaDaQuestao(q){
   return null;
 }
 function doutrinaTitulo(chave){
+  if(/^afo:/.test(chave)) return 'AFO · ' + (AFO_TITULOS[String(chave).slice(4)] || 'apostila');
   if(/^pt:/.test(chave)) return 'Português · ' + (PT_TITULOS[String(chave).slice(3)] || 'apostila');
   if(/^df:/.test(chave)) return DF_TITULOS[String(chave).slice(3)] || 'Conhecimentos do DF';
   if(/^cst:/.test(chave)) return 'Constitucional: jurisprudência e doutrina';
@@ -501,6 +517,17 @@ function doutrinaPsCarregar(){
     anexarScriptComTimeout(sc);
   });
   return doutrinaPsPromessa;
+}
+let doutrinaAfoPromessa = null;
+function doutrinaAfoCarregar(){
+  if(typeof DOUTRINA_AFO!=='undefined') return Promise.resolve();
+  if(doutrinaAfoPromessa) return doutrinaAfoPromessa;
+  doutrinaAfoPromessa = new Promise((ok,falha)=>{
+    const sc = document.createElement('script'); sc.src = 'js/doutrina-afo.js?v=' + ((window.__TCDF_BUILD__||{}).versao||'');
+    sc.onload = ok; sc.onerror = ()=>{ doutrinaAfoPromessa = null; falha(new Error('Não foi possível carregar a apostila.')); };
+    anexarScriptComTimeout(sc);
+  });
+  return doutrinaAfoPromessa;
 }
 let doutrinaPtPromessa = null;
 function doutrinaPtCarregar(){
@@ -583,6 +610,10 @@ async function doutrinaAbrir(chave, uid){
     document.getElementById('lei-corpo').textContent = 'Carregando…';
     try{ await doutrinaDfCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
     d = DOUTRINA_DF[String(chave).slice(3)]; if(d) ini = doutrinaDfSecao(d, BY_UID[uid]||{});
+  } else if(!d && /^afo:/.test(chave)){
+    document.getElementById('lei-corpo').textContent = 'Carregando…';
+    try{ await doutrinaAfoCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
+    d = DOUTRINA_AFO[String(chave).slice(4)]; if(d) ini = doutrinaDfSecao(d, BY_UID[uid]||{});
   } else if(!d && /^pt:/.test(chave)){
     document.getElementById('lei-corpo').textContent = 'Carregando…';
     try{ await doutrinaPtCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }

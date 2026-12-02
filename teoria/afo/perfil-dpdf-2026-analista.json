@@ -1,0 +1,75 @@
+{
+ "esquema": 1,
+ "slug": "afo",
+ "concursoId": "dpdf-2026-analista",
+ "concurso": "DPDF 2026 — Analista de Apoio à Assistência Judiciária",
+ "versao": 1,
+ "atualizado": "2026-12-02",
+ "referencia": true,
+ "padrao": [
+  {
+   "n": 1,
+   "t": "Conceituação, objeto e campo de aplicação",
+   "topicos": [
+    "af.1.conceitos.objeto-e-natureza-da-contabilidade-publica",
+    "af.1.conceitos.campo-de-aplicacao"
+   ]
+  },
+  {
+   "n": 2,
+   "t": "Composição do Patrimônio Público",
+   "topicos": [
+    "af.2.elementos.ativo-passivo-receita-despesa-e-situacao-patrimo",
+    "af.2.elementos.reconhecimento-e-incerteza-de-mensuracao"
+   ]
+  },
+  {
+   "n": 3,
+   "t": "Variações Patrimoniais",
+   "topicos": [
+    "af.3.variacoes.qualitativas-quantitativas",
+    "af.3.variacoes.reconhecimento-fato-gerador-e-competencia"
+   ]
+  },
+  {
+   "n": 4,
+   "t": "Mensuração de ativos",
+   "topicos": [
+    "af.4.mensuracao.para-que-serve-a-base-de-mensuracao",
+    "af.4.mensuracao.bases-para-ativos",
+    "af.4.mensuracao.atualizacao-nbc-tsp-38-mensuracao"
+   ]
+  },
+  {
+   "n": 5,
+   "t": "Mensuração de passivos",
+   "topicos": [
+    "af.4.mensuracao.bases-para-passivos"
+   ]
+  },
+  {
+   "n": 9,
+   "t": "Demonstrações contábeis aplicadas ao setor público",
+   "topicos": [
+    "af.9.dvp.o-que-a-dvp-evidencia-e-o-resultado-patrimonial",
+    "af.9.dvp.estrutura-natureza-funcao-e-contas"
+   ]
+  },
+  {
+   "n": 11,
+   "t": "NBC TSP Estrutura Conceitual – Estrutura Conceitual para Elaboração e Divulgação de Informação Contábil de Propósito Geral pelas Entidades do Setor Público",
+   "topicos": [
+    "af.11.nbctsp.objetivo-rcpg-e-usuarios",
+    "af.11.nbctsp.caracteristicas-qualitativas",
+    "af.11.nbctsp.restricoes"
+   ]
+  },
+  {
+   "n": 13,
+   "t": "Regime contábil",
+   "topicos": [
+    "af.13.regime.competencia-orcamento-e-fato-gerador"
+   ]
+  }
+ ]
+}

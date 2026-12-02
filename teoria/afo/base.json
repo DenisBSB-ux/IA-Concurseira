@@ -1,0 +1,549 @@
+{
+ "esquema": 1,
+ "slug": "afo",
+ "materia": "AFO",
+ "versao": 1,
+ "atualizado": "2026-12-02",
+ "fontes": [
+  [
+   "NBC TSP Estrutura Conceitual (2016): Quadros 1 e 2 e itens do capítulo de mensuração (texto do CFC)",
+   "https://portalrestore.cfc.org.br/wp-content/uploads/2016/06/ESTRUTURA-CONCEITUAL-minuta-para-consulta-p%C3%BAblica-Vers%C3%A3o-Limpa.doc"
+  ],
+  [
+   "NBC TSP 38 — Mensuração, de 09/04/2026 (LegisWeb)",
+   "https://www.legisweb.com.br/legislacao/?id=494368"
+  ],
+  [
+   "MCASP — Manual de Contabilidade Aplicada ao Setor Público (STN)",
+   "https://www.tesourotransparente.gov.br/"
+  ],
+  [
+   "AFO — apostila de MCASP e NBC TSP (material da plataforma)",
+   "apostilas/afo/AFO_apostila_MCASP.pdf"
+  ]
+ ],
+ "topicos": [
+  {
+   "id": "af.1.conceitos.objeto-e-natureza-da-contabilidade-publica",
+   "t": "Objeto e natureza da contabilidade pública",
+   "resumo": "A Contabilidade Aplicada ao Setor Público (CASP) é um **ramo da ciência contábil**, e não uma ciência autônoma. Seu **objeto é o patrimônio público**: o conjunto de direitos, bens e obrigações da entidade.",
+   "pontos": [
+    "Fornece informação **útil à tomada de decisão** e à **prestação de contas** (accountability) a quem se interessa pelo desempenho das entidades do setor público.",
+    "Registra e evidencia os aspectos **orçamentário, financeiro e patrimonial**: não é só orçamento, nem só caixa, nem só bens.",
+    "O **MCASP** padroniza procedimentos e demonstrações contábeis do setor público. Não regula licitações nem fixa metas fiscais."
+   ],
+   "macete": "Objeto = patrimônio público (não orçamento, não arrecadação, não gastos).",
+   "pegadinhas": "A banca troca ==patrimônio público== por ~~orçamento~~, ~~gastos públicos~~ ou ~~dívida pública~~; ou diz que a contabilidade pública é ciência autônoma.",
+   "palavras": [
+    "ramo da ciência contábil",
+    "objeto é o patrimônio público",
+    "útil à tomada de decisão",
+    "prestação de contas",
+    "orçamentário, financeiro e patrimonial",
+    "MCASP"
+   ],
+   "origem": "externa"
+  },
+  {
+   "id": "af.1.conceitos.campo-de-aplicacao",
+   "t": "Campo de aplicação",
+   "resumo": "Aplica-se a **todas as entidades do setor público**: administração **direta e indireta** (autarquias, fundações públicas, fundos), nos **três Poderes** e **níveis de governo**; a adoção é **obrigatória**, não facultativa.",
+   "pontos": [
+    "As **empresas estatais dependentes** (as que recebem recursos do ente para despesas de pessoal ou custeio) entram no campo de aplicação; as demais empresas estatais não.",
+    "OSCIP, organização social e outras entidades privadas que apenas recebem recursos não integram o campo de aplicação.",
+    "O perímetro de relatório pode incluir entidades controladas (demonstrações consolidadas), e não apenas a administração direta."
+   ],
+   "pegadinhas": "A banca diz que a adoção é ~~facultativa~~, que vale só para ==entes federados== ou que ==todas as estatais== entram.",
+   "palavras": [
+    "todas as entidades do setor público",
+    "direta e indireta",
+    "três Poderes",
+    "níveis de governo",
+    "obrigatória",
+    "empresas estatais dependentes"
+   ],
+   "origem": "externa"
+  },
+  {
+   "id": "af.11.nbctsp.objetivo-rcpg-e-usuarios",
+   "t": "Objetivo, RCPG e usuários",
+   "resumo": "O **objetivo** da informação contábil é fornecer informação **útil aos usuários** dos relatórios contábeis de propósito geral (RCPG), para **prestação de contas e responsabilização (accountability)** e **tomada de decisão**. Não é maximizar resultado, atrair investimento nem gerar lucro.",
+   "pontos": [
+    "Os **RCPG** são componentes centrais da **transparência**: informam se a entidade prestou serviços de forma **eficiente e eficaz** à sociedade. São elaborados pelo **regime de competência** (base de acumulação).",
+    "Os **principais usuários** são os **usuários dos serviços** (cidadãos) e os **provedores de recursos** que não podem exigir informação específica; legisladores são usuários primários que representam esses interesses. Só precisa elaborar RCPG a entidade com **usuários dependentes** do relatório.",
+    "Os RCPG **não atendem a necessidades específicas** de cada usuário, mas relatórios específicos podem ser elaborados à parte. Têm custo: só se justificam para entidades que captam e/ou usam recursos em benefício da sociedade.",
+    "As entidades do setor público **devem obrigatoriamente** seguir a Estrutura Conceitual e as demais NBC TSP ao elaborar os RCPG.",
+    "Os efeitos de muitas decisões aparecem **anos depois** (longevidade das entidades e dos programas): a informação deve ser avaliada em **longo prazo**, e há informação prospectiva (necessidades futuras de recursos) a evidenciar."
+   ],
+   "macete": "Setor público: serviço à sociedade, não lucro. RCPG = transparência e prestação de contas.",
+   "pegadinhas": "A banca troca ==prestação de contas e decisão== por ~~lucro, dividendos~~ ou ~~atração de investimentos~~; ou diz que o desempenho se avalia só por ~~resultado financeiro~~.",
+   "palavras": [
+    "objetivo",
+    "útil aos usuários",
+    "tomada de decisão",
+    "RCPG",
+    "transparência",
+    "eficiente e eficaz",
+    "regime de competência",
+    "principais usuários"
+   ],
+   "origem": "externa"
+  },
+  {
+   "id": "af.11.nbctsp.caracteristicas-qualitativas",
+   "t": "Características qualitativas",
+   "resumo": "São **seis**: **relevância**, **representação fidedigna**, **compreensibilidade**, **tempestividade**, **comparabilidade** e **verificabilidade**.",
+   "pontos": [
+    "**Relevância:** a informação influencia significativamente o cumprimento dos objetivos; tem valor **confirmatório**, **preditivo** ou ambos. (O valor confirmatório não exclui o preditivo.)",
+    "**Representação fidedigna:** informação **completa, neutra e livre de erro material**, que retrata a **substância** da transação (que pode diferir da forma jurídica). Omitir estimativa relevante só por incerteza torna a informação enganosa.",
+    "**Compreensibilidade:** apresentar com a maior clareza possível; informação relevante não se exclui por ser complexa. **Tempestividade:** disponível a tempo de ser usada na decisão.",
+    "**Comparabilidade:** uso **consistente** das políticas contábeis (permite comparar períodos e entidades). **Uniformidade excessiva** faz fatos distintos parecerem semelhantes e **reduz** a comparabilidade. Mudar o método de custeio compromete a comparabilidade entre períodos.",
+    "**Verificabilidade:** observadores independentes chegam a valores semelhantes; admite estimativas com **intervalo de valores** e probabilidades associadas."
+   ],
+   "tabelas": [
+    {
+     "titulo": "Característica × o que a banca descreve",
+     "cab": [
+      "Característica",
+      "Sinal no enunciado"
+     ],
+     "linhas": [
+      [
+       "Relevância",
+       "Influencia o cumprimento dos objetivos; valor confirmatório/preditivo"
+      ],
+      [
+       "Representação fidedigna",
+       "Completa, neutra, livre de erro material; substância sobre a forma"
+      ],
+      [
+       "Compreensibilidade",
+       "Clareza; critérios divulgados (ex.: rateio de custos indiretos)"
+      ],
+      [
+       "Tempestividade",
+       "Informação a tempo da decisão"
+      ],
+      [
+       "Comparabilidade",
+       "Consistência das políticas; mudança de método; uniformidade excessiva"
+      ],
+      [
+       "Verificabilidade",
+       "Observadores independentes chegam a valores semelhantes; conferência"
+      ]
+     ]
+    }
+   ],
+   "macete": "Ordem do enunciado: comparar → comparabilidade; conferir → verificabilidade; a tempo → tempestividade.",
+   "pegadinhas": "A banca atribui a característica ==errada== ao exemplo (ex.: conferência de estoque é ~~relevância~~; é verificabilidade).",
+   "palavras": [
+    "seis",
+    "relevância",
+    "representação fidedigna",
+    "compreensibilidade",
+    "tempestividade",
+    "comparabilidade",
+    "verificabilidade",
+    "Relevância:"
+   ],
+   "origem": "externa"
+  },
+  {
+   "id": "af.11.nbctsp.restricoes",
+   "t": "Restrições",
+   "resumo": "As **restrições** à informação nos RCPG são **materialidade**, **custo-benefício** e **equilíbrio entre as características qualitativas**. Relevância, consistência e continuidade não são restrições.",
+   "pontos": [
+    "**Materialidade:** depende da **natureza e das circunstâncias**, avaliada com julgamento; não há limite quantitativo uniforme. Distorção é material quando **pode influenciar as decisões** dos usuários, e não por ter grande valor monetário.",
+    "**Custo-benefício:** ponderar custos de produzir a informação frente ao benefício; a restrição não parte da premissa de que todas as características serão plenamente atendidas."
+   ],
+   "macete": "Restrições: materialidade, custo-benefício, equilíbrio.",
+   "pegadinhas": "A banca lista ==relevância== ou ==consistência== entre as restrições, ou fixa um ~~percentual~~ para a materialidade.",
+   "palavras": [
+    "restrições",
+    "materialidade",
+    "custo-benefício",
+    "Materialidade:",
+    "natureza e das circunstâncias",
+    "pode influenciar as decisões",
+    "Custo-benefício:"
+   ],
+   "origem": "externa"
+  },
+  {
+   "id": "af.2.elementos.ativo-passivo-receita-despesa-e-situacao-patrimo",
+   "t": "Ativo, passivo, receita, despesa e situação patrimonial líquida",
+   "resumo": "**Ativo:** recurso **presente**, **controlado** pela entidade, resultante de **evento passado**, com **potencial de serviços ou benefícios econômicos**. No setor público, o motivo principal de manter ativos é o **potencial de serviços**, não a geração de caixa.",
+   "pontos": [
+    "**Passivo:** **obrigação presente** decorrente de **evento passado**, cuja liquidação deve resultar em **saída de recursos**. É registrado quando há obrigação presente, **mesmo sem previsão ou empenho** orçamentário.",
+    "**Situação patrimonial líquida** = ativos − passivos, após outros recursos e outras obrigações. **Receitas e despesas** (variações aumentativas e diminutivas) incluem ganhos e perdas não realizados, consumo por depreciação e redução ao valor recuperável.",
+    "**Controle** do recurso: a capacidade de negar ou restringir o acesso de terceiros **não é prova determinante e conclusiva**; é um indicador a ser avaliado."
+   ],
+   "macete": "Ativo: recurso presente, controlado, de evento passado, com potencial de serviços.",
+   "pegadinhas": "A banca diz que o passivo só nasce com ~~empenho~~, ou que o ativo exige ~~propriedade legal~~ ou ~~geração de caixa~~.",
+   "palavras": [
+    "Ativo:",
+    "presente",
+    "controlado",
+    "evento passado",
+    "potencial de serviços",
+    "Passivo:",
+    "obrigação presente",
+    "saída de recursos"
+   ],
+   "origem": "externa"
+  },
+  {
+   "id": "af.2.elementos.reconhecimento-e-incerteza-de-mensuracao",
+   "t": "Reconhecimento e incerteza de mensuração",
+   "resumo": "**Reconhece-se** o item se atender à **definição de elemento** e permitir **mensuração relevante e fidedigna**, observadas as restrições. Se a mensuração não satisfaz as características qualitativas, o recurso **não é reconhecido**.",
+   "pontos": [
+    "A **incerteza** não impede, por si, o reconhecimento: **estimativas** são parte essencial da contabilidade por competência e usam a melhor informação disponível (dados apropriados, sem exigir laudo prévio). Nota explicativa **não supre** a falha de reconhecimento de item que satisfaz a definição de elemento.",
+    "Reconhecimento (inclusão do item nas demonstrações) **não é o mesmo que mensuração** (atribuir valor monetário ao item)."
+   ],
+   "pegadinhas": "A banca diz que ==qualquer incerteza== impede o reconhecimento, ou que a nota explicativa ==corrige== o item não reconhecido.",
+   "palavras": [
+    "Reconhece-se",
+    "definição de elemento",
+    "mensuração relevante e fidedigna",
+    "não é reconhecido",
+    "incerteza",
+    "estimativas",
+    "não supre",
+    "não é o mesmo que mensuração"
+   ],
+   "origem": "externa"
+  },
+  {
+   "id": "af.4.mensuracao.para-que-serve-a-base-de-mensuracao",
+   "t": "Para que serve a base de mensuração",
+   "resumo": "A base de mensuração deve permitir avaliar o **custo dos serviços**, a **capacidade operacional** e a **capacidade financeira** da entidade (todas as três), e atender às características qualitativas. A seleção visa informar, entre outros, a capacidade de a entidade financiar suas atividades.",
+   "pontos": [
+    "Uma base pode ser **valor de entrada** (custo de adquirir ou assumir) ou **valor de saída** (benefício da venda ou da utilização; custo de cumprir ou de se liberar), **observável** ou não em mercado, e **específica** ou não da entidade.",
+    "O **reconhecimento** do item depende de mensuração **confiável**, que pode usar várias bases (não só valor justo). **Disponibilidades** (caixa e equivalentes) são mensuradas pelo **valor original (nominal)**, convertido à taxa de câmbio da data da transação se em moeda estrangeira.",
+    "Pelo MCASP, **aplicações financeiras de liquidez imediata** são avaliadas a **valor justo**; participações em coligadas e bens de almoxarifado não."
+   ],
+   "palavras": [
+    "custo dos serviços",
+    "capacidade operacional",
+    "capacidade financeira",
+    "valor de entrada",
+    "valor de saída",
+    "observável",
+    "específica",
+    "reconhecimento"
+   ],
+   "origem": "externa"
+  },
+  {
+   "id": "af.4.mensuracao.bases-para-ativos",
+   "t": "Bases para ativos",
+   "resumo": "**Custo histórico:** valor de **entrada**, geralmente observável, **específico da entidade**; reflete os custos de aquisição, construção ou desenvolvimento; pode ser alocado como despesa por **depreciação ou amortização**. Pode não refletir o custo dos ativos no momento do consumo.",
+   "pontos": [
+    "**Valor de mercado:** em mercado aberto, ativo e organizado é valor de **entrada e saída**, observável, **não específico**; em mercado inativo é de **saída**. Na aquisição com contraprestação, coincide com o custo histórico (ignorados os custos da transação). Na **reavaliação** de ativo adota-se valor de mercado ou de consenso entre as partes.",
+    "**Custo de reposição (ou substituição):** valor de **entrada**, observável, **específico da entidade**; é o custo mais econômico de substituir o potencial de serviços. Sem mercado ativo para ativo especializado (ex.: infraestrutura), o valor justo é estimado pelo **custo de reposição depreciado**.",
+    "**Preço líquido de venda:** valor de **saída** (preço de venda menos gastos de alienação), observável, específico da entidade.",
+    "**Valor em uso:** valor de **saída**, **não observável**, específico da entidade: valor presente dos fluxos da operação do ativo mais o valor presente do valor líquido da venda ao fim da vida útil."
+   ],
+   "tabelas": [
+    {
+     "titulo": "Ativos (Quadro 1 da Estrutura Conceitual)",
+     "cab": [
+      "Base",
+      "Entrada ou saída",
+      "Específica da entidade?"
+     ],
+     "linhas": [
+      [
+       "Custo histórico",
+       "Entrada",
+       "Sim"
+      ],
+      [
+       "Valor de mercado (mercado ativo)",
+       "Entrada e saída",
+       "Não"
+      ],
+      [
+       "Custo de reposição",
+       "Entrada",
+       "Sim"
+      ],
+      [
+       "Preço líquido de venda",
+       "Saída",
+       "Sim"
+      ],
+      [
+       "Valor em uso",
+       "Saída",
+       "Sim (não observável)"
+      ]
+     ]
+    }
+   ],
+   "macete": "Entrada: histórico e reposição. Saída: preço líquido de venda e valor em uso.",
+   "pegadinhas": "A banca troca ==entrada== por ~~saída~~ (custo de reposição não é de saída) ou usa o custo histórico como ~~valor de mercado~~.",
+   "palavras": [
+    "Custo histórico:",
+    "entrada",
+    "específico da entidade",
+    "depreciação ou amortização",
+    "Valor de mercado:",
+    "entrada e saída",
+    "não específico",
+    "saída"
+   ],
+   "origem": "externa"
+  },
+  {
+   "id": "af.4.mensuracao.bases-para-passivos",
+   "t": "Bases para passivos",
+   "resumo": "**Custo histórico:** valor recebido em caixa quando a entidade assumiu a obrigação (valor de **entrada**, específico da entidade). Serve para o imobilizado (ativo) e também para provisão (passivo).",
+   "pontos": [
+    "**Custo de cumprimento da obrigação:** a **melhor estimativa do desembolso** para liquidar a obrigação presente (ex.: dano ambiental). Específico da entidade; **não** é valor de mercado nem valor em uso.",
+    "**Custo de liberação:** valor de **saída** que libera a entidade da obrigação (o credor aceitaria). **Preço presumido:** valor de **entrada**, o montante que a entidade racionalmente aceitaria em troca da assunção do passivo; no passivo corresponde ao custo de reposição do ativo.",
+    "**Valor de mercado:** passivo com cotação em bolsa é evidenciado pelo valor de mercado no encerramento do exercício. Com **valor temporal material**, evidencia-se o pagamento futuro **descontado**.",
+    "Só **custo histórico e preço presumido** são valores de entrada para passivos. **Reavaliação** é conceito de ativo (não de passivo). Passivos **não** usam custo de reposição, preço líquido de venda nem valor em uso."
+   ],
+   "tabelas": [
+    {
+     "titulo": "Passivos",
+     "cab": [
+      "Base",
+      "O que é"
+     ],
+     "linhas": [
+      [
+       "Custo histórico",
+       "Valor recebido ao assumir a obrigação (entrada)"
+      ],
+      [
+       "Custo de cumprimento",
+       "Melhor estimativa do desembolso para liquidar"
+      ],
+      [
+       "Custo de liberação",
+       "Valor para se liberar da obrigação (saída)"
+      ],
+      [
+       "Preço presumido",
+       "Montante aceito para assumir o passivo (entrada)"
+      ],
+      [
+       "Valor de mercado",
+       "Passivo com cotação; pagamento futuro descontado se o prazo for material"
+      ]
+     ]
+    }
+   ],
+   "pegadinhas": "A banca confunde ==custo de liberação== com ~~preço presumido~~, ou aplica ao passivo ==custo de reposição==, ==valor em uso== ou ==preço líquido de venda==.",
+   "palavras": [
+    "Custo histórico:",
+    "entrada",
+    "Custo de cumprimento da obrigação:",
+    "melhor estimativa do desembolso",
+    "não",
+    "Custo de liberação:",
+    "saída",
+    "Preço presumido:"
+   ],
+   "origem": "externa"
+  },
+  {
+   "id": "af.4.mensuracao.atualizacao-nbc-tsp-38-mensuracao",
+   "t": "Atualização: NBC TSP 38 (Mensuração)",
+   "resumo": "A **NBC TSP 38 (Mensuração)**, de 09/04/2026 (DOU de 17/04/2026), alinhada à IPSAS 46, define quatro bases: **custo histórico**, **valor corrente operacional**, **custo de cumprimento da obrigação** e **valor justo**. Deve ser aplicada **a partir de 1º/1/2027**, salvo normativo nacional com prazo específico.",
+   "pontos": [
+    "As questões da lista seguem a Estrutura Conceitual de 2016 (custo de reposição, preço líquido de venda, valor em uso etc.). **Confira** qual norma o edital adota antes de responder a itens que usam os termos novos (valor corrente operacional)."
+   ],
+   "pegadinhas": "Termos novos (==valor corrente operacional==) não equivalem a ~~preço líquido de venda~~ ou ~~valor em uso~~ da norma de 2016: leia qual norma o item cita.",
+   "palavras": [
+    "NBC TSP 38 (Mensuração)",
+    "custo histórico",
+    "valor corrente operacional",
+    "custo de cumprimento da obrigação",
+    "valor justo",
+    "a partir de 1º/1/2027",
+    "Confira"
+   ],
+   "origem": "externa"
+  },
+  {
+   "id": "af.3.variacoes.qualitativas-quantitativas",
+   "t": "Qualitativas × quantitativas",
+   "resumo": "As variações patrimoniais podem ser **qualitativas** (permutativas: **não alteram o patrimônio líquido**; troca de elementos) ou **quantitativas** (**alteram** o patrimônio líquido: **aumentativas** VPA ou **diminutivas** VPD), efetivas ou potenciais.",
+   "pontos": [
+    "**Qualitativas (exemplos):** compra à vista (ativo por ativo), operação de crédito (aumenta ativo e passivo), arrecadação de crédito já reconhecido, pagamento de obrigação já reconhecida, inscrição em dívida ativa (reclassificação), reclassificação de longo para curto prazo, recebimento antecipado por serviço futuro (ativo e passivo).",
+    "**Quantitativas (exemplos):** VPA: lançamento de impostos (IPTU, ITR), doação sem encargos, geração natural de ativo (semovente), dividendos, juros auferidos, reversão de provisão, passivo que deixa de ser exigível sem sacrifício de recursos. VPD: depreciação, consumo de material, salários por competência, perda por redução ao valor recuperável, perda na alienação, provisão.",
+    "Distribuição de recursos aos proprietários reduz diretamente o patrimônio líquido e **não é VPD**."
+   ],
+   "tabelas": [
+    {
+     "titulo": "Como classificar",
+     "cab": [
+      "Fato",
+      "Variação"
+     ],
+     "linhas": [
+      [
+       "Compra à vista de veículo",
+       "Qualitativa (permutativa)"
+      ],
+      [
+       "Operação de crédito",
+       "Qualitativa (ativo e passivo)"
+      ],
+      [
+       "Lançamento de IPTU",
+       "Quantitativa aumentativa (VPA)"
+      ],
+      [
+       "Depreciação",
+       "Quantitativa diminutiva (VPD)"
+      ],
+      [
+       "Recebimento de crédito já lançado",
+       "Qualitativa"
+      ],
+      [
+       "Doação recebida sem encargos",
+       "VPA"
+      ]
+     ]
+    }
+   ],
+   "macete": "Mexe no patrimônio líquido? Quantitativa. Só troca de lugar? Qualitativa.",
+   "pegadinhas": "A banca chama de ==qualitativa== a variação que muda o PL (ou o contrário), ou diz que a qualitativa ~~altera o patrimônio líquido~~.",
+   "palavras": [
+    "qualitativas",
+    "não alteram o patrimônio líquido",
+    "quantitativas",
+    "alteram",
+    "aumentativas",
+    "diminutivas",
+    "Qualitativas (exemplos):",
+    "Quantitativas (exemplos):"
+   ],
+   "origem": "externa"
+  },
+  {
+   "id": "af.3.variacoes.reconhecimento-fato-gerador-e-competencia",
+   "t": "Reconhecimento: fato gerador e competência",
+   "resumo": "VPA e VPD seguem o **regime de competência**: reconhecem-se na **ocorrência do fato gerador**, ainda que sem movimentação financeira. Não dependem de entrada ou saída de caixa, nem do ato administrativo, empenho ou liquidação.",
+   "pontos": [
+    "**VPA:** ocorre quando o fato gerador altera o patrimônio (ex.: IPTU em janeiro, com ativo a receber e VPA), com pagamento ou **compromisso firme** de contribuintes ou terceiros. Receita arrecadada **antes** do fato gerador gera **passivo**, não VPA. Há VPA **sem receita orçamentária** (doações, reavaliações, geração natural).",
+    "**VPD:** ocorre no **consumo ou na entrega** (fato gerador patrimonial), podendo vir **antes, durante ou depois** do empenho e da liquidação: 13º e férias por competência (mensal), consumo de material (não a estocagem), serviço prestado (não o empenho nem o pagamento). Se a liquidação é concomitante ao serviço, despesa orçamentária e VPD são simultâneas.",
+    "Tributos **retidos** na fonte geram passivo (obrigação a recolher). Créditos tributários a receber têm **ajuste para perdas**: VPD com contrapartida em conta retificadora do ativo. **Multas e juros de mora** compõem VPA quando cabíveis. A **VPA diferida** é baixada a débito na prestação do serviço, com VPA a crédito."
+   ],
+   "macete": "Competência: fato gerador, não caixa, não empenho, não pagamento.",
+   "pegadinhas": "A banca diz que a VPD nasce no ==pagamento== ou só até a ==liquidação==, ou que a receita arrecadada antes do fato gerador já é ~~VPA~~.",
+   "palavras": [
+    "regime de competência",
+    "ocorrência do fato gerador",
+    "VPA:",
+    "compromisso firme",
+    "antes",
+    "passivo",
+    "sem receita orçamentária",
+    "VPD:"
+   ],
+   "origem": "externa"
+  },
+  {
+   "id": "af.9.dvp.o-que-a-dvp-evidencia-e-o-resultado-patrimonial",
+   "t": "O que a DVP evidencia e o resultado patrimonial",
+   "resumo": "A **DVP** evidencia as **alterações no patrimônio** (qualitativas e quantitativas), **resultantes ou independentes da execução orçamentária**, e indica o **resultado patrimonial do exercício**. Não evidencia o saldo patrimonial (é do balanço patrimonial).",
+   "pontos": [
+    "**Resultado patrimonial = VPA − VPD** (confronto das variações aumentativas e diminutivas do período). É **superávit** se VPA > VPD e **déficit** se VPA < VPD. Não depende de fluxos financeiros ou orçamentários, nem de variações qualitativas.",
+    "O resultado patrimonial apurado integra o **saldo patrimonial** do próprio exercício no balanço patrimonial. **Não é indicador de desempenho** no setor público (o foco é a prestação de serviços, não lucro); a DVP tem função semelhante à DRE.",
+    "**BP e DVP** são os instrumentos do aspecto patrimonial. A integração orçamentária e patrimonial ocorre em **conjunto de demonstrações** (BO, BF, BP, DVP e DFC), não em uma só."
+   ],
+   "tabelas": [
+    {
+     "titulo": "Passo a passo da conta",
+     "cab": [
+      "Passo",
+      "O que fazer"
+     ],
+     "linhas": [
+      [
+       "1",
+       "Separar os fatos em qualitativos (fora) e quantitativos (dentro)"
+      ],
+      [
+       "2",
+       "Somar as VPA (impostos lançados, doações, dividendos…)"
+      ],
+      [
+       "3",
+       "Somar as VPD (pessoal, consumo, depreciação, perdas…)"
+      ],
+      [
+       "4",
+       "Resultado = VPA − VPD (positivo: superávit)"
+      ]
+     ]
+    }
+   ],
+   "macete": "Quantitativas entram; caixa, empenho, caução e compra de ativo ficam de fora.",
+   "pegadinhas": "A banca ==inclui no resultado== fatos qualitativos (operação de crédito, caução, compra de imóvel ou veículo, arrecadação) ou usa o ~~valor arrecadado~~ em vez do lançado.",
+   "palavras": [
+    "DVP",
+    "alterações no patrimônio",
+    "resultado patrimonial do exercício",
+    "Resultado patrimonial = VPA − VPD",
+    "superávit",
+    "déficit",
+    "saldo patrimonial",
+    "Não é indicador de desempenho"
+   ],
+   "origem": "externa"
+  },
+  {
+   "id": "af.9.dvp.estrutura-natureza-funcao-e-contas",
+   "t": "Estrutura: natureza, função e contas",
+   "resumo": "A DVP usa as contas dos grupos de **variações patrimoniais diminutivas (3)** e **aumentativas (4)** do PCASP. As VPD são detalhadas pelo **método da natureza** (pessoal e encargos, uso de bens e serviços, depreciação, benefícios previdenciários e assistenciais, transferências concedidas…); as aumentativas por **natureza** da receita (impostos, exploração e venda, transferências…).",
+   "pontos": [
+    "Quem classificar a despesa por **função** (educação, saúde…) continua obrigado a divulgar informação adicional sobre a **natureza** (depreciação, amortização, pessoal). Despesa com educação é função, não natureza.",
+    "**VPA financeiras:** juros auferidos, descontos obtidos, prêmio de resgate de títulos. **VPD financeiras:** juros incorridos, descontos concedidos, comissões e correções. **Outras VPA:** resultado positivo de equivalência patrimonial, dividendos. Reversão de provisão e perda por impairment são itens da própria DVP.",
+    "Perdas com alienação, perdas involuntárias e desincorporação de ativos são **VPD** na DVP. Ganho ou perda na baixa do imobilizado entra no resultado quando o item é desreconhecido. Notas explicativas podem detalhar baixas e provisões mesmo sem valor relevante.",
+    "Na **DVP consolidada** de cada ente, as contas **intraorçamentárias são excluídas**; a individual as mantém. **VPA e VPD não se compensam**, salvo exigência ou permissão de norma específica. Atos potenciais (contas de compensação) não integram a DVP."
+   ],
+   "pegadinhas": "A banca diz que a DVP mostra o ==saldo patrimonial==, que dispensa a informação por ~~natureza~~ quando se usa função, ou que o resultado patrimonial mede ~~desempenho~~.",
+   "palavras": [
+    "variações patrimoniais diminutivas (3)",
+    "aumentativas (4)",
+    "método da natureza",
+    "natureza",
+    "função",
+    "VPA financeiras:",
+    "VPD financeiras:",
+    "Outras VPA:"
+   ],
+   "origem": "externa"
+  },
+  {
+   "id": "af.13.regime.competencia-orcamento-e-fato-gerador",
+   "t": "Competência, orçamento e fato gerador",
+   "resumo": "O **aspecto patrimonial** é reconhecido pelo **regime de competência** (fato gerador), e os RCPG são elaborados nessa base de acumulação, não por regime de caixa. No **aspecto orçamentário**, a receita é reconhecida na **arrecadação** e a despesa no **empenho**.",
+   "pontos": [
+    "Assim, um mesmo fato pode ter efeito patrimonial e orçamentário em **momentos diferentes**: o serviço prestado em 2025 gera VPD e passivo em 2025, ainda que o empenho seja de 2026. A receita tributária é fato orçamentário que também gera VPA.",
+    "Os procedimentos contábeis dividem-se em **orçamentários** (acompanham a execução de receitas e despesas), **patrimoniais** (reconhecimento, mensuração e evidenciação) e **específicos**; os indicadores da LRF são do campo fiscal."
+   ],
+   "macete": "Patrimonial: competência. Orçamento: arrecadação e empenho.",
+   "pegadinhas": "A banca diz que o regime de caixa rege os ==RCPG==, ou que a VPD só nasce com o ==empenho==.",
+   "palavras": [
+    "aspecto patrimonial",
+    "regime de competência",
+    "aspecto orçamentário",
+    "arrecadação",
+    "empenho",
+    "momentos diferentes",
+    "orçamentários",
+    "patrimoniais"
+   ],
+   "origem": "externa"
+  }
+ ]
+}
