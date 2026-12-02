@@ -998,8 +998,10 @@ async function carregarMateriasPublicas(){
         if(mudancaLocal > versaoNuvem) return;
         marcarPublicacaoPendente(materiaNome, false);
       }
+      const extrasLocais = ALL_QUESTIONS.filter(q => q.materia===materiaNome && q.extraLocal);      // importadas aqui sem poder publicar (conta não administradora)
       ALL_QUESTIONS = ALL_QUESTIONS.filter(q => q.materia !== materiaNome);
       questoesNuvem.forEach(q=>{ ALL_QUESTIONS.push({ ...q, origem: 'importado' }); });
+      if(extrasLocais.length){ const naNuvem = new Set(questoesNuvem.map(q => q.uid)); extrasLocais.forEach(q => { if(!naNuvem.has(q.uid)) ALL_QUESTIONS.push(q); }); }
       mudou = true;
     });
     if(mudou){ reindex(); await saveCustomQuestions(); }
@@ -1066,7 +1068,7 @@ async function publicarQuestoesNoFirestore(nomesMaterias, force){
       // mesclado com o que já estava na nuvem. Mesclar por uid trazia de volta
       // questões antigas/duplicadas de pedaços velhos (e desfazia "Substituir tudo").
       // O local já foi sincronizado com a nuvem por carregarMateriasPublicas().
-      const questoesAtuais = ALL_QUESTIONS.filter(q=>q.materia===materiaNome).map(q=>({ ...q, origem:'publico' }));
+      const questoesAtuais = ALL_QUESTIONS.filter(q=>q.materia===materiaNome).map(q=>{ const { extraLocal, ...resto } = q; return { ...resto, origem:'publico' }; });      // 'extraLocal' é só deste aparelho
       totalNovas += questoesAtuais.length;
 
       // divide em pedaços por tamanho em bytes (acumula questões até chegar perto

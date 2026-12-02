@@ -739,6 +739,7 @@ async function aplicarImportacao(materiaNome, content, results, ignoradas, semGa
   }
   const existingUids = new Set(ALL_QUESTIONS.map(q=>q.uid));
   let added = 0, puladasPorJaExistir = 0, progressosMantidos = 0;
+  const uidsNovos = new Set();
   results.forEach(r=>{
     const equivalentes = equivalentesAnteriores(r);
     // Inserir/somar: só entra o que falta — a questão equivalente já existe
@@ -750,7 +751,7 @@ async function aplicarImportacao(materiaNome, content, results, ignoradas, semGa
     let uid = uidBase;
     let suffix = 1;
     while(existingUids.has(uid)){ uid = `${uidBase}-${suffix++}`; }
-    existingUids.add(uid);
+    existingUids.add(uid); uidsNovos.add(uid);
     const temaAuto = r.tema || classifyTemaPorFonte(r.ft) || classifyTema(r.q, r.es);
     ALL_QUESTIONS.push({ ...r, materia: materiaNome, tema: temaAuto || 'Geral', uid, origem:'importado' });
     if(progressoAnterior){
@@ -822,6 +823,12 @@ async function aplicarImportacao(materiaNome, content, results, ignoradas, semGa
   const pub = await publicarQuestoesNoFirestore([materiaNome], true);
   STATE.importLog.publicadoAutomaticamente = pub.ok;
   STATE.importLog.erroPublicacao = pub.ok ? null : pub.motivo;
+  if(!pub.ok){
+    // sem publicar (conta que não é a do administrador, ou sem rede): a matéria pública da nuvem substituiria a lista local na próxima
+    // abertura e as questões novas sumiriam. Marca as recém-importadas como "extras locais": elas ficam neste aparelho e voltam por cima da nuvem.
+    ALL_QUESTIONS.forEach(q => { if(q.materia===materiaNome && uidsNovos.has(q.uid)) q.extraLocal = true; });
+    try{ await saveCustomQuestions(); }catch(_){}
+  }
   render();
   });
 }
