@@ -555,6 +555,7 @@ function concursoComparar(c){
     return { materia: m, peso: qn[concNorm(m)] || 0, ...r };
   });
   const usados = new Set(); linhas.forEach(l => l.diretas.concat(l.relacionadas, l.vizinhas || []).forEach(e => usados.add(e.slug)));
+  (c.mantemVisiveis || []).forEach(sl => usados.add(sl));      // listas da base que continuam visíveis mesmo com a matéria do edital separada (FALTA LISTA)
   return { linhas, usados, cobertas: linhas.filter(l => l.diretas.length).length, parciais: linhas.filter(l => !l.diretas.length && l.relacionadas.length).length, semLista: linhas.filter(l => !l.diretas.length && !l.relacionadas.length) };
 }
 function concursoAbrirMateriaQuestoes(slug){
