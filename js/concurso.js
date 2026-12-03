@@ -748,7 +748,8 @@ function concursoForaVisivel(){ try{ return localStorage.getItem('ia_conc_fora_v
 function concursoMateriaNoCargo(nome, cmp){
   const nm = concNorm(nome);
   const e = concEntradaDaMateria(nome);
-  if(e) return cmp.usados.has(e.slug);
+  if(e) return e.slug === 'licitacoes-contratos' || cmp.usados.has(e.slug);
+  if(/\bd\.?\s*administrativo\s*\(/i.test(String(nome))) return true;   // D. Administrativo (leis): partes do item 10.4/11/13/14 do edital, não ficam "fora do cargo"
   // lista importada por você que não é uma das 20 da base: fica se o nome bater com alguma matéria do edital
   if(/4\.717\/2011/.test(nm)) return true;      // Lei Distrital 4.717/2011 consta do edital: nunca recebe o selo "fora do cargo"
   const nn = concNucleo(nome);
