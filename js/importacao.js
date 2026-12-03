@@ -623,7 +623,7 @@ function distribuirPorEdital(results){
       const fol = cands.filter(o => o.materia === c.materia && o.item === c.item && o.nivel === 1 && o.folha); if(!fol.length) return c; if(fol.length === 1) return fol[0];
       const alvoT = concStems(txt + ' ' + String(r.q || '').slice(0, 600)); let mel = null, pt = 0;
       fol.forEach(o => { let n = 0; alvoT.forEach(w => { if(o.stems.has(w)) n++; }); if(n > pt){ pt = n; mel = o; } });
-      return mel || c;
+      return mel || fol[0];      // sem afinidade: o primeiro subitem (disposições gerais), nunca o item
     };
     results.forEach(r => {
       let txt = String(r.tema || r.assunto || '').replace(/^Fora do edital.*$/i, '');
