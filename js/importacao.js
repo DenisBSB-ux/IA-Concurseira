@@ -650,7 +650,7 @@ function distribuirPorEdital(results){
       else semItem.push(r);
     });
     const casadas = results.length - semItem.length;
-    if(!grupos.size || casadas / results.length < 0.6) return null;
+    if(!grupos.size || casadas / results.length < (typeof CONCURSO.__limiar === 'number' ? CONCURSO.__limiar : 0.6)) return null;
     let dominante = null, mx = 0; grupos.forEach((v, k) => { if(v.length > mx){ mx = v.length; dominante = k; } });
     semItem.forEach(r => { grupos.get(dominante).push(r); });
     return { grupos, casadas, total: results.length, dominante };
