@@ -620,9 +620,9 @@ function distribuirPorEdital(results){
       let txt = String(r.tema || r.assunto || '').replace(/^Fora do edital.*$/i, '');
       txt = txt.replace(/^[^-\d][^-]{2,70}?\s-\s(?=\S)/, '');      // tira a matéria do TEC ("Legislação Tributária Federal - ", "AFO, Direito Financeiro e … - "); fica só o assunto
       const alvo = concStems(txt), nums = [...alvo].filter(w => String(w).startsWith('n:'));
-      const mSigla = txt.match(/\barts?\.[^)]*?\b(?:do|da)\s+([A-Z]{2,})\b/), sigla = mSigla && mSigla[1] !== 'LC' ? mSigla[1] : '';      // "(arts. 33 a 65 do RIR)": a fonte precisa constar do item
+      const mSigla = txt.match(/\barts?\.[^)]*?\b(?:do|da)\s+([A-Z]{2,})\b/), sigla = mSigla && !['LC', 'CC', 'CF', 'CP', 'CPC', 'CPP', 'CTN', 'CLT', 'CDC'].includes(mSigla[1]) ? mSigla[1] : '';      // "(arts. 33 a 65 do RIR)": a fonte precisa constar do item
       // dicionário de equivalências: regras do assunto (e, sem resposta, do começo do enunciado) apontam o item do edital; com número de lei no assunto só valem regras que citam número
-      let eqs = dic.filter(([ra]) => ra.test(nrm(txt)) && (!nums.length || /\d{2,}/.test(ra.source)));
+      let eqs = dic.filter(([ra, , , forte]) => ra.test(nrm(txt)) && (!nums.length || forte || /\d{2,}/.test(ra.source)));
       if(!eqs.length && !nums.length && !sigla && !/\barts?\./i.test(txt) && txt) eqs = dic.filter(([ra]) => ra.test(nrm(String(r.q || '').slice(0, 500))));
       if(sigla) eqs = [];      // norma citada que não consta do edital (RIR…): só casa se o item a citar
       let melhor = null, ps = 0;

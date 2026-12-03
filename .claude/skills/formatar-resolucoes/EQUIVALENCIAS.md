@@ -67,3 +67,8 @@ As palavras-chave de cada lista também ficam em `CONC_CATALOGO` (js/concurso.js
 - Edital com matéria de nome novo: acrescente a linha em `EQUIV_MATERIAS` (e as palavras no `dir` do catálogo).
 - Assunto do TEC que não casou: veja o relatório do `rotear_por_edital.js` (itens "sem item"), escreva a regra A (como o TEC escreve) e a B (como o item aparece no edital) em `EQUIV_ASSUNTOS`.
 - Rode o teste: `node .claude/skills/formatar-resolucoes/rotear_por_edital.js <lista.md> <pasta> --concurso <id>` e confira o relatório.
+
+## Direito Empresarial (adicionado em 03/12/2026, lista "D. Empresarial" do TEC, 200 questões)
+Regras novas em `EQUIV_ASSUNTOS` (bloco "Direito Empresarial"): empresário (1.1.1), nome empresarial, prepostos, títulos de crédito (2.1 a 2.6), tipos de sociedade (3.1, 3.1.1, 3.2, 3.3, 3.4, 3.5, 3.6), contratos mercantis (4, 4.4.1), cooperativa (Direito Civil 15).
+Novidade: o 4º elemento `true` da regra vale mesmo quando o assunto traz número de lei ou código (ex.: "arts. 966 a 971 do CC", "Lei nº 6.404/1976"); siglas de código (CC, CF, CP, CPC, CPP, CTN, CLT, CDC) não bloqueiam mais o casamento.
+Sem item no edital SEEC (ficam "fora do edital", só separadas): Sociedade Dependente de Autorização (arts. 1.123 a 1.141 do CC).
