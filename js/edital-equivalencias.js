@@ -82,4 +82,12 @@ const EQUIV_ASSUNTOS = [
   [/franquia|franchising/, /franquia/, 0, true],
   [/compra e venda mercantil/, /compra e venda mercantil/, 0, true],
   [/falencia|recuperacao judicial|11\.?101/, /11\.?101|falimentar/, 0, true],
+  // ---- Direito Penal (SEEC 2019) ----
+  [/extraterritorialidade|territorialidade|lugar do crime|tempo do crime|lei excepcional|conflitos? de leis penais|contagem dos prazos|conflito aparente|pena cumprida no estrangeiro|arts?\. (1|2|3|4|5|6|7|8|10|11|12)o do cp/, /^aplicacao da lei penal$/, 0, true],
+  [/dolo, culpa|preterdolo|arts?\. 18 e 19/, /^dolo e culpa$/, 0, true],
+  [/falsidade|falsific|moeda falsa|falsa identidade|fe publica|falso reconhecimento|atestado|certidao\/atestado/, /^falsidade de titulos/, 0, true],
+  [/peculato|corrupcao|concussao|excesso de exacao|prevaricacao|condescendencia|funcionario publico|resistencia|desobediencia|trafico de influencia|abandono de funcao|emprego irregular|insercao de dados falsos|sonegacao de contribuicao|administracao em geral|particular contra a administracao/, /^crimes praticados por funcionario publico/, 0, true],
+  [/8\.?137|ordem tributaria/, /^lei federal n.{1,3}8\.?137/, 0, true],
+  [/10\.?028|infracao administrativa contra as leis de financas/, /^lei federal n.{1,3}10\.?028/, 0, true],
+  [/8\.?429|improbidade/, /^lei federal n.{1,3}8\.?429/, 0, true],
 ];
