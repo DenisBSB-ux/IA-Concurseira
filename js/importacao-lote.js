@@ -147,6 +147,11 @@ function renderImportLote(){
 }
 
 async function loteExecutar(){
+  desfImpAbrir();
+  try{ return await _loteExecutarCore(); }
+  finally{ await desfImpFechar(); }
+}
+async function _loteExecutarCore(){
   const L = STATE.importLote; if(!L || L.fase === 'rodando') return;
   const itens = L.itens.filter(i => !i.erro && _loteAlvoFinal(i));
   if(!itens.length || loteConflitos().length) return;

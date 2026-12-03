@@ -547,6 +547,8 @@ function attachHandlers(){
     render();
   });
 
+  const btnDesfazerImp = document.getElementById('btn-desfazer-importacao');
+  if(btnDesfazerImp) btnDesfazerImp.addEventListener('click', ()=>{ try{ desfazerUltimaImportacao(); }catch(e){ console.error(e); } });
   const btnNovaMateria = document.getElementById('btn-nova-materia');
   if(btnNovaMateria) btnNovaMateria.addEventListener('click', ()=>{ STATE.importFormAberto = true; render(); });
   const btnAbrirConfig = { addEventListener:(ev,fn)=> root.querySelectorAll('#btn-abrir-config, .js-config').forEach(el=>el.addEventListener(ev,fn)) };

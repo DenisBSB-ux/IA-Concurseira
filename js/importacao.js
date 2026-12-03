@@ -23,9 +23,14 @@ function renderImportarConteudo(){
   return `
         <div class="imp-wrap">
         <h2 class="section-title">Importar questões</h2>
-        <div class="lote-topo"><button type="button" class="btn btn-primary btn-sm" id="btn-importar-lote" title="Escolha vários arquivos .md/.txt de uma vez: a plataforma identifica a matéria de cada um e importa no lugar certo">📚 Importar várias matérias</button><input type="file" id="file-input-lote" accept=".txt,text/plain,.md,text/markdown" multiple style="display:none;"></div>
+        <div class="imp-botoes">
+          <button type="button" class="btn btn-primary btn-sm" id="btn-importar-lote" title="Escolha vários arquivos .md/.txt de uma vez: a plataforma identifica a matéria de cada um e importa no lugar certo">📚 Importar várias matérias</button>
+          ${(vazio || STATE.importFormAberto || STATE.importPendente || STATE.importSemelhante || STATE.importLog) ? '' : `<button type="button" class="btn btn-primary btn-sm" id="btn-nova-materia">+ Nova matéria</button>`}
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-desfazer-importacao" ${(typeof desfImpDisponivel==='function' && desfImpDisponivel()) ? '' : 'disabled'} title="${(typeof desfImpDisponivel==='function' && desfImpDisponivel()) ? 'Devolve as matérias da última importação ao que eram antes dela (questões, progresso, edições e gabaritos)' : 'Nenhuma importação para desfazer'}">↶ Desfazer última importação</button>
+          <input type="file" id="file-input-lote" accept=".txt,text/plain,.md,text/markdown" multiple style="display:none;">
+        </div>
         ${typeof renderImportLote==='function' ? renderImportLote() : ''}
-        ${(vazio || STATE.importFormAberto || STATE.importPendente || STATE.importSemelhante || STATE.importLog) ? form_ : `<button type="button" class="btn btn-primary btn-sm" id="btn-nova-materia">+ Nova matéria</button>`}
+        ${(vazio || STATE.importFormAberto || STATE.importPendente || STATE.importSemelhante || STATE.importLog) ? form_ : ''}
 
         ${STATE.importPendente ? renderImportPendente() : ''}
         ${STATE.importSemelhante ? renderImportSemelhante() : ''}
@@ -112,6 +117,9 @@ function renderImportLog(){
   }
   if(log.error){
     return `<div class="import-log err"><b>Falha na importação.</b> ${esc(log.error)}</div>`;
+  }
+  if(log.desfeito){
+    return `<div class="import-log ok"><b>↶ Importação desfeita</b> — ${esc(log.materia)}.</div>`;
   }
   if(log.modo==='mesclar'){
     return `<div class="import-log ok">
@@ -667,6 +675,11 @@ function nomeNoSiteDaMateriaDoEdital(m){
   return m;
 }
 async function aplicarDistribuicao(dist, content, ignoradas, semGabarito){
+  desfImpAbrir();
+  try{ return await _aplicarDistribuicaoCore(dist, content, ignoradas, semGabarito); }
+  finally{ await desfImpFechar(); }
+}
+async function _aplicarDistribuicaoCore(dist, content, ignoradas, semGabarito){
   const resumo = []; let importadas = 0, puladas = 0;
   const juntos = new Map();
   dist.grupos.forEach((lista, mat) => { const nome = nomeNoSiteDaMateriaDoEdital(mat); juntos.set(nome, (juntos.get(nome) || []).concat(lista)); });
@@ -762,6 +775,12 @@ async function processImportedText(content, sugestaoNome, modoForcado){
 //   matéria são tratadas como a mesma questão sendo reimportada e são puladas
 //   (em vez de duplicadas com um uid renomeado, que era o bug).
 async function aplicarImportacao(materiaNome, content, results, ignoradas, semGabarito, modo, opcoes){
+  // guarda a cópia da matéria antes de mexer nela (botão "Desfazer última importação", js/desfazer-importacao.js)
+  desfImpAbrir();
+  try{ desfImpCapturar(materiaNome); return await _aplicarImportacaoCore(materiaNome, content, results, ignoradas, semGabarito, modo, opcoes); }
+  finally{ await desfImpFechar(); }
+}
+async function _aplicarImportacaoCore(materiaNome, content, results, ignoradas, semGabarito, modo, opcoes){
   const publicar = !(opcoes && opcoes.publicar===false);
   return comTravaDeEscrita(async ()=>{
   const bucket = getBucket(materiaNome);
@@ -951,6 +970,8 @@ async function confirmarImportSemelhante(acao){
   }
   // 'mesclar': nome temporário garantidamente livre, só existe durante a
   // fração de segundo entre importar e mesclar — nunca fica visível pro usuário
+  desfImpAbrir(); desfImpCapturar(p.materiaExistente);
+  try{
   const nomeTemp = `__mesclagem_temp__${Date.now()}`;
   // publicar:false — a matéria temporária nunca vai pra nuvem. Antes ela era
   // publicada e, se a marcação de removida falhasse depois da mescla, aparecia
@@ -961,6 +982,7 @@ async function confirmarImportSemelhante(acao){
   STATE.importLog = resultado.ok
     ? { materia: p.materiaExistente, mescladoDe: p.materiaNome, importadas: (resultado.movidas||0)+(resultado.fundidas||0), fundidas: resultado.fundidas, movidas: resultado.movidas, modo: 'mesclar' }
     : { error: 'Falha ao mesclar: ' + (resultado.motivo||'motivo desconhecido') };
+  }finally{ await desfImpFechar(); }
   render();
 }
 function cancelarImportSemelhante(){
@@ -1049,7 +1071,14 @@ function materiaDoTituloExistente(nome){
   const m = String(nome||'').match(/^.+? - (.+) - \d{4}(?:-\d{2}-\d{2})?$/); if(!m) return '';
   const chave = x => String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
   const alvo = chave(m[1]); if(!alvo) return '';
-  return materiasDisponiveis().find(x => x !== nome && chave(x) === alvo) || '';
+  const disp = materiasDisponiveis();
+  const exata = disp.find(x => x !== nome && chave(x) === alvo); if(exata) return exata;
+  // apelido do catálogo (ex.: "D. Administrativo" = matéria "Administrativo (geral)")
+  try{
+    const e = (typeof concEntradaDaMateria === 'function') ? concEntradaDaMateria(m[1]) : null;
+    if(e) return [e.mat].concat(e.mat2 || []).map(n => disp.find(x => x !== nome && chave(x) === chave(n))).find(Boolean) || '';
+  }catch(_){}
+  return '';
 }
 function materiaComMesmoSlug(materiaNome){
   const slug = slugify(materiaNome);
