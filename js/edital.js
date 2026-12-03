@@ -405,6 +405,8 @@ function temaDoEdital(q){
   const cfg = editalCfgDe(q.materia);
   const orig = q.temaOriginal || q.tema;
   if(!cfg) return orig;
+  // matéria que reúne outras (Licitações e contratos administrativos): cada questão segue a regra da matéria de onde veio
+  if(cfg.fontes && q.subMateria && EDITAL[q.subMateria]) return temaDoEdital(Object.assign({}, q, { materia: q.subMateria }));
   if(cfg.itens && cfg.itens.includes(orig)) return orig; // já é item do edital (ex.: trocado à mão)
   const div = cfg.dividir && cfg.dividir[orig];
   if(div){
@@ -454,3 +456,14 @@ function ordemNoEdital(materia, tema){
   const i = cfg && cfg.itens ? cfg.itens.indexOf(tema) : -1;
   return i===-1 ? (ehForaDoEdital(tema) ? 1e6 : 1e5) : i;
 }
+
+/* Matéria "Licitações e contratos administrativos" (item 12 do edital da SEEC): reúne Lei 14.133, Contratos e IN nº 5.
+   Cada questão guarda em q.subMateria a matéria de origem e segue a regra dela; os itens 12.2 a 12.4 ficam à espera de questões. */
+EDITAL['Licitações e contratos administrativos'] = {
+  fontes: ['Lei 14.133 220', 'Contratos', 'IN nº 5'],
+  itens: Array.from(new Set([].concat(
+    EDITAL['Lei 14.133 220'].itens, EDITAL['Contratos'].itens, EDITAL['IN nº 5'].itens,
+    ['12.2 Lei Federal nº 10.520/2002 e demais disposições normativas relativas ao pregão',
+     '12.3 Decreto Distrital nº 26.851/2006',
+     '12.4 Decreto Federal nº 7.892/2013 e suas alterações (sistema de registro de preços)']))),
+};

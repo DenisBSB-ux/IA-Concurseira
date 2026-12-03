@@ -90,3 +90,30 @@ async function desfazerUltimaImportacao(){
     try{ render(); }catch(_){}
   }
 }
+
+
+/* Transferir Lei 14.133, Contratos e IN nº 5 para a matéria "Licitações e contratos administrativos" (item 12 do edital da SEEC).
+   Cada questão guarda em subMateria de onde veio (o edital segue a regra da matéria de origem). Tem desfazer (mesma cópia da última importação). */
+const LIC_DESTINO = 'Licitações e contratos administrativos';
+const LIC_FONTES = ['Lei 14.133 220', 'Contratos', 'IN nº 5'];
+function licFontesExistentes(){ const d = materiasDisponiveis(); return LIC_FONTES.filter(n => d.includes(n)); }
+async function transferirParaLicitacoes(){
+  if(_desfBusy) return;
+  const fontes = licFontesExistentes();
+  if(!fontes.length){ alert('Nenhuma das matérias (' + LIC_FONTES.join(', ') + ') está na plataforma.'); return; }
+  const total = fontes.reduce((s, n) => s + ALL_QUESTIONS.filter(q => q.materia === n).length, 0);
+  if(!window.confirm(`Transferir para "${LIC_DESTINO}"?\n\n` + fontes.map(n => '• ' + n + ' (' + ALL_QUESTIONS.filter(q => q.materia === n).length + ')').join('\n') + `\n\nTotal: ${total} questões. As matérias de origem deixam de existir; o progresso acompanha as questões. Dá para desfazer em "Desfazer última importação".`)) return;
+  _desfBusy = true;
+  try{
+    desfImpAbrir();
+    desfImpCapturar(LIC_DESTINO);
+    fontes.forEach(n => desfImpCapturar(n));
+    for(const n of fontes){
+      ALL_QUESTIONS.forEach(q => { if(q.materia === n) q.subMateria = n; });
+      const r = await mesclarMaterias(n, LIC_DESTINO);
+      if(!r.ok){ STATE.importLog = { error: 'Não foi possível transferir "' + n + '": ' + (r.motivo || 'erro') }; break; }
+    }
+    if(!STATE.importLog || !STATE.importLog.error) STATE.importLog = { transferido: true, materia: LIC_DESTINO, importadas: total };
+  }catch(e){ STATE.importLog = { error: 'Falha ao transferir: ' + (e && e.message || e) }; }
+  finally{ _desfBusy = false; await desfImpFechar(); }
+}
