@@ -90,4 +90,12 @@ const EQUIV_ASSUNTOS = [
   [/8\.?137|ordem tributaria/, /^lei federal n.{1,3}8\.?137/, 0, true],
   [/10\.?028|infracao administrativa contra as leis de financas/, /^lei federal n.{1,3}10\.?028/, 0, true],
   [/8\.?429|improbidade/, /^lei federal n.{1,3}8\.?429/, 0, true],
+  // ---- Economia e Finanças Públicas (SEEC 2019) ----
+  [/escassez|conceito de economia|curva de possibilidades|custo de oportunidade/, /introducao geral/, 0, true],
+  [/demanda e oferta|elasticidade|^producao$|\bproducao$|custos|concorrencia perfeita|monopolio|oligopolio|concorrencia monopolistica|tipos de estrutura|preferencias e curvas|equilibrio do consumidor|efeitos renda|eficiencia nas trocas|eficiencia \(ou otimo\)|externalidades|bens publicos|informacoes assimetricas|teoria dos jogos|economia comportamental|mercado de fatores/, /microeconomia/, 0, true],
+  [/conceitos e identidades macro|conceitos basicos da macroeconomia/, /macroeconomia/, 0, true],
+  [/teoria da regulacao/, /instrumentos e recursos da economia publica/, 0, true],
+  [/incidencia tributaria/, /^financas publicas . tributacao$/, 0, true],
+  [/politicas de comercio internacional/, /comercio exterior/, 0, true],
+  [/sistema financeiro nacional/, /moeda e credito/, 0, true],
 ];
