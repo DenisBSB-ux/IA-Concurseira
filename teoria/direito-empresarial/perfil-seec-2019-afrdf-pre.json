@@ -1,0 +1,75 @@
+{
+ "esquema": 1,
+ "slug": "direito-empresarial",
+ "concursoId": "seec-2019-afrdf-pre",
+ "concurso": "SEEC-DF 2019 — Auditor Fiscal da Receita do Distrito Federal",
+ "versao": 1,
+ "atualizado": "2026-12-03",
+ "referencia": true,
+ "padrao": [
+  {
+   "n": "1",
+   "t": "Direito empresarial",
+   "topicos": [
+    "em.1.1-1-empresario",
+    "em.1.1-1-1-conceito-caracterizacao-inscricao-e-capaci",
+    "em.1.1-2-institutos-complementares",
+    "em.1.1-2-1-nome-empresarial-e-estabelecimento-empresa",
+    "em.1.1-2-2-microempresa-e-empresa-de-pequeno-porte",
+    "em.1.1-2-3-prepostos",
+    "em.1.1-2-4-escrituracao"
+   ]
+  },
+  {
+   "n": "2",
+   "t": "Títulos de crédito",
+   "topicos": [
+    "em.2.2-1-classificacao-dos-titulos-de-credito",
+    "em.2.2-2-letra-de-cambio",
+    "em.2.2-3-nota-promissoria",
+    "em.2.2-4-cheque-lei-7-357-1985",
+    "em.2.2-5-duplicata-lei-5-474-1968",
+    "em.2.2-6-protesto-lei-9-492-1997"
+   ]
+  },
+  {
+   "n": "3",
+   "t": "Direito societário",
+   "topicos": [
+    "em.3.3-1-conceito-de-sociedades",
+    "em.3.3-1-1-sociedades-simples-e-empresarias",
+    "em.3.3-2-sociedade-limitada",
+    "em.3.3-3-sociedade-anonima",
+    "em.3.3-4-lei-federal-n-6-404-1976-e-suas-alteracoes",
+    "em.3.3-5-operacoes-societarias",
+    "em.3.3-6-dissolucao-e-liquidacao-de-sociedades"
+   ]
+  },
+  {
+   "n": "4",
+   "t": "Contratos mercantis",
+   "topicos": [
+    "em.4.4-1-caracteristicas",
+    "em.4.4-2-compra-e-venda-mercantil",
+    "em.4.4-3-franquia-franchising-lei-13-966-2019",
+    "em.4.4-4-contratos-bancarios-improprios",
+    "em.4.4-4-1-alienacao-fiduciaria-em-garantia-leasing-e"
+   ]
+  },
+  {
+   "n": "5",
+   "t": "Direito falimentar",
+   "topicos": [
+    "em.5.5-1-lei-federal-n-11-101-2005-e-suas-alteracoes",
+    "em.5.5-2-teoria-geral-do-direito-falimentar"
+   ]
+  },
+  {
+   "n": "6",
+   "t": "O comércio eletrônico",
+   "topicos": [
+    "em.6.6-o-comercio-eletronico"
+   ]
+  }
+ ]
+}
