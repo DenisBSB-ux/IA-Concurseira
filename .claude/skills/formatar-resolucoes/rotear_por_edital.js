@@ -1,7 +1,8 @@
 // Organiza uma lista (original.md no padrão) pelas matérias e itens do edital de um concurso/cargo, com o MESMO algoritmo do site (distribuirPorEdital).
 // Uso (na raiz do repositório): node .claude/skills/formatar-resolucoes/rotear_por_edital.js <original.md> <pasta_saida> --concurso <id> [--cargo "<nome>"] [--data AAAA-MM-DD] [--banca "CEBRASPE"]
-// Saída: um .md por matéria ("Banca - Matéria - data.md", numeração 1..N, Assunto = "N item do edital"; sem item claro = "Fora do edital — <assunto do TEC>")
+// Saída: um .md por matéria ("Banca - Matéria - data.md", numeração 1..N, Assunto = "N item do edital" (se o item tem subitens, o assunto é o subitem folha: "N.M texto"); sem item claro = "Fora do edital — <assunto do TEC>")
 //        + relatorio.md (questões por matéria e por item; itens do edital sem questão). Não mexe em enunciado, alternativas nem gabarito; resoluções ficam como vieram.
+// Opção --so-materias "A,B": só distribui entre essas matérias do edital (ex.: AFO = "Contabilidade Pública,Direito Financeiro"); --manter-original: questão sem item mantém o assunto da lista.
 // Opção --separar-fora: as questões 'Fora do edital' saem num arquivo à parte (<pasta>/fora_do_edital/), para NÃO gastar resolução com elas.
 // Requer playwright + Chromium (como os auditores). O nome da matéria é o que o site já usa quando ela existe (ex.: "Direito Tributário" do edital = "D.Tributário").
 const { execSync, spawn } = require('child_process'); const fs = require('fs'); const path = require('path');
@@ -17,18 +18,18 @@ const srv = spawn('python3', ['-m', 'http.server', '8397'], { stdio: 'ignore' })
   const b = await chromium.launch({ args: ['--no-sandbox'] }); const p = await b.newPage();
   await p.route(/^https?:\/\/(?!localhost)/, r => r.abort());
   await p.goto('http://localhost:8397/index.html'); await p.waitForTimeout(1500);
-  const r = await p.evaluate(([md, cid, cargo]) => {
+  const r = await p.evaluate(([md, cid, cargo, so]) => {
     const c = CONCURSOS_EMBUTIDOS.find(x => x.id === cid); if (!c) return { erro: 'concurso não encontrado: ' + cid + ' (ids: ' + CONCURSOS_EMBUTIDOS.map(x => x.id).join(', ') + ')' };
     const cg = c.cargos.find(x => !cargo || x.nome === cargo || x.nome.includes(cargo)) || c.cargos[0];
-    CONCURSO = Object.assign({}, CONCURSO_PADRAO, c, { padrao: false, cargo: cg.nome, materias: concursoMateriasDoCargo(c, cg.nome), qtd: {}, topicos: Object.assign({}, c.topicosComuns || {}, cg.topicos || {}) });
+    CONCURSO = Object.assign({}, CONCURSO_PADRAO, c, { padrao: false, __soMaterias: so.length ? so : undefined, cargo: cg.nome, materias: concursoMateriasDoCargo(c, cg.nome), qtd: {}, topicos: Object.assign({}, c.topicosComuns || {}, cg.topicos || {}) });
     const R = parseMarkdownQuestoes(md).results; const antes = R.map(x => x.tema); const d = distribuirPorEdital(R);
     const nomeSite = m => { try { const rr = concursoCompararMateria(m), e = (rr.diretas || []).find(x => !String(x.slug).startsWith('imp:')); return e ? e.mat : m; } catch (_) { return m; } };
     const itens = {}; (CONCURSO.materias || []).forEach(m => (CONCURSO.topicos[m] || []).forEach(x => { (itens[m] = itens[m] || []).push(x.n + ' ' + x.t); }));
     if (!d) return { erro: 'menos de 60% das questões casam com o edital deste cargo; confira concurso/cargo', total: R.length, cargo: cg.nome };
     const destino = new Map(); d.grupos.forEach((lista, mat) => lista.forEach(q => destino.set(q.n, { mat: nomeSite(mat), edital: mat, tema: q.tema, ok: true })));
-    const out = R.map((q, i) => { const dd = destino.get(q.n); const semItem = !dd || dd.tema === antes[i]; return { n: q.n, mat: dd ? dd.mat : nomeSite(d.dominante), edital: dd ? dd.edital : d.dominante, tema: semItem ? null : dd.tema, orig: antes[i] }; });
+    const out = R.map((q, i) => { const dd = destino.get(q.n); const semItem = !dd || !q._casou; return { n: q.n, mat: dd ? dd.mat : nomeSite(d.dominante), edital: dd ? dd.edital : d.dominante, tema: semItem ? null : dd.tema, orig: antes[i] }; });
     return { out, cargo: cg.nome, itens, casadas: d.casadas, total: d.total, dominante: nomeSite(d.dominante) };
-  }, [MD, arg('concurso'), arg('cargo', '')]);
+  }, [MD, arg('concurso'), arg('cargo', ''), (arg('so-materias', '') || '').split(',').map(x => x.trim()).filter(Boolean)]);
   await b.close(); srv.kill();
   if (r.erro) { console.log('ERRO:', r.erro); process.exit(1); }
   // separa os blocos do original
@@ -46,7 +47,7 @@ const srv = spawn('python3', ['-m', 'http.server', '8397'], { stdio: 'ignore' })
       fs.writeFileSync(path.join(saida, 'fora_do_edital', `${banca} - ${mat} (fora do edital) - ${DATA}.md`), lf.join('\n')); }
     g.forEach(x => {
       i++; let t = bloco[x.n].replace(/## QUESTÃO \d+/, '## QUESTÃO ' + i);
-      const tema = x.tema || ('Fora do edital — ' + semPrefixo(x.orig)); cont[tema] = (cont[tema] || 0) + 1;
+      const tema = x.tema || (process.argv.includes('--manter-original') ? x.orig : ('Fora do edital — ' + semPrefixo(x.orig))); cont[tema] = (cont[tema] || 0) + 1;
       t = t.replace(/\*\*Assunto:\*\*[^\n]*/, '**Assunto:** ' + tema); linhas.push(t.replace(/\n+$/, ''), '');
     });
     const arq = path.join(saida, `${banca} - ${mat} - ${DATA}.md`); fs.writeFileSync(arq, linhas.join('\n'));

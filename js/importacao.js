@@ -605,22 +605,31 @@ function parseTxtQuestions(content){
 function distribuirPorEdital(results){
   try{
     if(typeof CONCURSO === 'undefined' || CONCURSO.padrao || typeof concStems !== 'function') return null;
-    const top = CONCURSO.topicos || {}, mats = (CONCURSO.materias || []).filter(m => (top[m] || []).length);
+    const top = CONCURSO.topicos || {}, so = CONCURSO.__soMaterias, mats = (CONCURSO.materias || []).filter(m => (top[m] || []).length && (!so || so.includes(m)));      // __soMaterias: só o roteador (lista de uma matéria da plataforma que cobre poucas matérias do edital, ex.: AFO)
     if(!mats.length) return null;
     const cands = [];
     mats.forEach(m => top[m].forEach(x => {
       const ents = [{ n:String(x.n), t:String(x.t) }].concat((x.subs || []).map(sb => { const mm = String(sb).match(/^(\d+(?:\.\d+)*)\.?\s+(.*)$/); return mm ? { n:mm[1], t:mm[2] } : null; }).filter(Boolean));
-      ents.forEach(e => { const t = e.t.replace(/\s*\.\s*$/, ''); cands.push({ materia:m, label:e.n + ' ' + t, raw:t, stems:concStems(t) }); });
+      ents.forEach((e, k) => { const t = e.t.replace(/\s*\.\s*$/, ''); cands.push({ materia:m, label:e.n + ' ' + t, raw:t, stems:concStems(t), item:String(x.n), nivel:k ? 1 : 0, num:e.n }); });
     }));
     const grupos = new Map(), semItem = [];
     const nrm = x => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
     const dic = (typeof EQUIV_ASSUNTOS !== 'undefined') ? EQUIV_ASSUNTOS : [];
     cands.forEach(c => { c.rawN = nrm(c.raw); });
+    cands.forEach(c => { c.folha = !cands.some(o => o !== c && o.materia === c.materia && o.num && o.num.startsWith(c.num + '.')); });
+    // divisão estrita do edital (matéria > item > subitem): item que tem subitens nunca recebe questão direto; ela desce ao subitem folha (único, ou o de maior afinidade com o assunto e o enunciado)
+    const descer = (c, r, txt) => {
+      if(!c || c.nivel !== 0) return c;
+      const fol = cands.filter(o => o.materia === c.materia && o.item === c.item && o.nivel === 1 && o.folha); if(!fol.length) return c; if(fol.length === 1) return fol[0];
+      const alvoT = concStems(txt + ' ' + String(r.q || '').slice(0, 600)); let mel = null, pt = 0;
+      fol.forEach(o => { let n = 0; alvoT.forEach(w => { if(o.stems.has(w)) n++; }); if(n > pt){ pt = n; mel = o; } });
+      return mel || c;
+    };
     results.forEach(r => {
       let txt = String(r.tema || r.assunto || '').replace(/^Fora do edital.*$/i, '');
       txt = txt.replace(/^[^-\d][^-]{2,70}?\s-\s(?=\S)/, '');      // tira a matéria do TEC ("Legislação Tributária Federal - ", "AFO, Direito Financeiro e … - "); fica só o assunto
       const exato = cands.find(c => nrm(c.label) === nrm(txt).trim());      // assunto já escrito como "N item do edital" (lista organizada pelo roteador): mantém o item, sem reclassificar
-      if(exato){ r.tema = exato.label; if(!grupos.has(exato.materia)) grupos.set(exato.materia, []); grupos.get(exato.materia).push(r); return; }
+      if(exato){ const ex2 = descer(exato, r, txt); r.tema = ex2.label; r._casou = true; if(!grupos.has(ex2.materia)) grupos.set(ex2.materia, []); grupos.get(ex2.materia).push(r); return; }
       const alvo = concStems(txt), nums = [...alvo].filter(w => String(w).startsWith('n:'));
       const mSigla = txt.match(/\barts?\.[^)]*?\b(?:do|da)\s+([A-Z]{2,})\b/), sigla = mSigla && !['LC', 'CC', 'CF', 'CP', 'CPC', 'CPP', 'CTN', 'CLT', 'CDC'].includes(mSigla[1]) ? mSigla[1] : '';      // "(arts. 33 a 65 do RIR)": a fonte precisa constar do item
       // dicionário de equivalências: regras do assunto (e, sem resposta, do começo do enunciado) apontam o item do edital; com número de lei no assunto só valem regras que citam número
@@ -636,7 +645,8 @@ function distribuirPorEdital(results){
         const pontos = eqHit ? 5 + comum : (okNum ? comum : 0);
         if(pontos > ps){ ps = pontos; melhor = c; }
       });
-      if(melhor){ r.tema = melhor.label; if(!grupos.has(melhor.materia)) grupos.set(melhor.materia, []); grupos.get(melhor.materia).push(r); }
+      if(melhor) melhor = descer(melhor, r, txt);
+      if(melhor){ r.tema = melhor.label; r._casou = true; if(!grupos.has(melhor.materia)) grupos.set(melhor.materia, []); grupos.get(melhor.materia).push(r); }
       else semItem.push(r);
     });
     const casadas = results.length - semItem.length;

@@ -1721,17 +1721,11 @@ function distribuicaoAssuntosMateriaHtml(m){
       candidatos.forEach(c => { let n = 0; ts.forEach(w => { if(c.st.has(w)) n++; }); const sc = n ? n + (/^\d+\s/.test(c.L.label) ? 0.5 : 0) + n / (c.st.size || 1) * 0.1 : 0; if(sc > pts){ pts = sc; melhor = c.L; } });      // mais palavras em comum; empate: item de nível 1 e depois o mais específico
       if(melhor){ const k = melhor.label; doItem.set(k, (doItem.get(k) || []).concat(x)); }
     });
-    // item cujo assunto da lista é o próprio item (ex.: "1 Economia — Introdução geral…") e nenhum subitem tem assunto próprio: o subitem (1.1, 2.1…) é o texto do item e já está contemplado nele
-    const subCoberto = new Set();
-    linhasEd.forEach(P => { if(P.cab || !P.pai || !/^\d+$/.test(P.n || '') || !porLabel.get(nrm(P.label))) return;
-      const subs = linhasEd.filter(L => !L.cab && L.n && L.n.startsWith(P.n + '.'));
-      if(subs.length && !subs.some(L => porLabel.get(nrm(L.label)) || (doItem.get(L.label) || []).length)) subs.forEach(L => subCoberto.add(L.label)); });
     linhasEd.forEach(L => {
       if(L.cab){ out.push(`<div class="ed-materia">${esc(L.cab)}</div>`); return; }
       const x = porLabel.get(nrm(L.label)), ass = doItem.get(L.label);
       if(x){ usados.add(x); out.push(linhaTema(x)); }
       else if(ass && ass.length){ ass.forEach(a => usados.add(a)); out.push(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)}</div></div>`, ...ass.map(linhaTema)); }
-      else if(subCoberto.has(L.label)) return;
       else if(L.rep) return;      // item repetido em outra matéria do edital: já aparece lá, não duplica aqui
       else if(L.pai) out.push(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)}</div></div>`);
       else out.push(`<div class="bar-row composicao-linha conc-assunto-falta" title="Assunto do edital sem questões nesta lista"><div class="name">⚠️ ${esc(L.label)} <span class="conc-tag-falta">FALTA</span></div><div class="bar-track"><div class="bar-fill" style="width:0%;"></div></div><div class="pct">0</div></div>`);
