@@ -472,7 +472,7 @@ function concursoMotivacao(dias){
 /* ---------- comparação do cargo com as listas que já existem ---------- */
 const CONC_CATALOGO = [
   { slug: 'constitucional', mat: 'Constitucional', nome: 'Direito Constitucional', n: 250, dir: ['constitucional', 'constituicao'], rel: [] },
-  { slug: 'administrativo-geral', mat: 'Administrativo (geral)', nome: 'Administrativo (geral)', n: 500, dir: ['direito administrativo', 'atos administrativos', 'poderes administrativos'], rel: ['administrativo'] },
+  { slug: 'administrativo-geral', mat: 'Administrativo (geral)', mat2: ['D. Administrativo'], nome: 'Administrativo (geral)', n: 500, dir: ['direito administrativo', 'atos administrativos', 'poderes administrativos'], rel: ['administrativo'] },
   { slug: 'adm-geral-pub', mat: 'Adm Geral & Pub', nome: 'Adm Geral & Pub (administração geral e pública)', n: 200, dir: ['administracao publica', 'administracao geral', 'gestao publica'], rel: ['administracao'] },
   { slug: 'adm-8429', mat: 'Adm (Lei nº 8.429; nº 9.784; nº 2.834)', nome: 'Adm: Lei 8.429, 9.784 e 2.834', n: 200, dir: ['improbidade', 'processo administrativo', '8.429', '9.784', '2.834'], rel: ['direito administrativo'] },
   { slug: 'adm-lgpd-lai', mat: 'Adm (LGPD + LAI)', nome: 'Adm: LGPD + LAI', n: 203, dir: ['lgpd', 'protecao de dados', 'acesso a informacao', 'lei de acesso', 'transparencia', 'ouvidoria'], rel: ['direito administrativo'] },

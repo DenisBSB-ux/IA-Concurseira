@@ -106,6 +106,7 @@ setTimeout(verificarNovaVersao, _tentativaDeAtualizar() ? 3000 : 20000);      //
     window.__LOAD_PROGRESS_FALHOU = true;
   }
   ensureMateriaSelecionada();
+  try{ if(typeof desfImpCarregar==='function') desfImpCarregar(); }catch(_){}
   // linha de sincronização: atualiza o "há N min" sozinha e reage a perder/voltar a conexão (ao voltar, envia o pendente)
   setInterval(()=>{ try{ atualizarLinhaSync(); atualizarIndicadorNuvem(); }catch(_){} }, 30000);
   // sincronização automática a cada 1 min (e ao voltar para a aba)
