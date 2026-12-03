@@ -18,10 +18,10 @@ const srv = spawn('python3', ['-m', 'http.server', '8397'], { stdio: 'ignore' })
   const b = await chromium.launch({ args: ['--no-sandbox'] }); const p = await b.newPage();
   await p.route(/^https?:\/\/(?!localhost)/, r => r.abort());
   await p.goto('http://localhost:8397/index.html'); await p.waitForTimeout(1500);
-  const r = await p.evaluate(([md, cid, cargo, so]) => {
+  const r = await p.evaluate(([md, cid, cargo, so, lim]) => {
     const c = CONCURSOS_EMBUTIDOS.find(x => x.id === cid); if (!c) return { erro: 'concurso não encontrado: ' + cid + ' (ids: ' + CONCURSOS_EMBUTIDOS.map(x => x.id).join(', ') + ')' };
     const cg = c.cargos.find(x => !cargo || x.nome === cargo || x.nome.includes(cargo)) || c.cargos[0];
-    CONCURSO = Object.assign({}, CONCURSO_PADRAO, c, { padrao: false, __soMaterias: so.length ? so : undefined, cargo: cg.nome, materias: concursoMateriasDoCargo(c, cg.nome), qtd: {}, topicos: Object.assign({}, c.topicosComuns || {}, cg.topicos || {}) });
+    CONCURSO = Object.assign({}, CONCURSO_PADRAO, c, { padrao: false, __soMaterias: so.length ? so : undefined, __limiar: lim, cargo: cg.nome, materias: concursoMateriasDoCargo(c, cg.nome), qtd: {}, topicos: Object.assign({}, c.topicosComuns || {}, cg.topicos || {}) });
     const R = parseMarkdownQuestoes(md).results; const antes = R.map(x => x.tema); const d = distribuirPorEdital(R);
     const nomeSite = m => { try { const rr = concursoCompararMateria(m), e = (rr.diretas || []).find(x => !String(x.slug).startsWith('imp:')); return e ? e.mat : m; } catch (_) { return m; } };
     const itens = {}; (CONCURSO.materias || []).forEach(m => (CONCURSO.topicos[m] || []).forEach(x => { (itens[m] = itens[m] || []).push(x.n + ' ' + x.t); }));
@@ -29,7 +29,7 @@ const srv = spawn('python3', ['-m', 'http.server', '8397'], { stdio: 'ignore' })
     const destino = new Map(); d.grupos.forEach((lista, mat) => lista.forEach(q => destino.set(q.n, { mat: nomeSite(mat), edital: mat, tema: q.tema, ok: true })));
     const out = R.map((q, i) => { const dd = destino.get(q.n); const semItem = !dd || !q._casou; return { n: q.n, mat: dd ? dd.mat : nomeSite(d.dominante), edital: dd ? dd.edital : d.dominante, tema: semItem ? null : dd.tema, orig: antes[i] }; });
     return { out, cargo: cg.nome, itens, casadas: d.casadas, total: d.total, dominante: nomeSite(d.dominante) };
-  }, [MD, arg('concurso'), arg('cargo', ''), (arg('so-materias', '') || '').split(',').map(x => x.trim()).filter(Boolean)]);
+  }, [MD, arg('concurso'), arg('cargo', ''), (arg('so-materias', '') || '').split(',').map(x => x.trim()).filter(Boolean), arg('limiar') !== undefined ? +arg('limiar') : undefined]);
   await b.close(); srv.kill();
   if (r.erro) { console.log('ERRO:', r.erro); process.exit(1); }
   // separa os blocos do original
