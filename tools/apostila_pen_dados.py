@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Conteúdo da apostila de Direito Penal (edital SEEC-DF 2019, Auditor Fiscal da Receita do DF), item por item.
-Fontes: texto consolidado do Código Penal e das Leis 8.137/1990, 8.429/1992 e 10.028/2000 (js/*-texto.js da plataforma, Senado)
+Fontes: texto consolidado do Código Penal e das Leis 8.137/1990 e 10.028/2000 (js/*-texto.js da plataforma, Senado)
 e as 181 questões da lista. Valores e prazos que mudam por norma: conferir o vigente."""
 def T(titulo, cab, linhas): return dict(titulo=titulo, cab=cab, linhas=linhas)
 F = {}
@@ -65,17 +65,6 @@ F['e5'] = dict(titulo='Crimes contra a administração pública', secs=[
   'Jurisprudência: o STJ, em regra, **não admite o princípio da insignificância** nos crimes contra a administração pública (Súmula 599), com exceções pontuais. O **falso** que se exaure no descaminho, sem potencialidade lesiva posterior, é **absorvido** por este (consunção).'],
   tabelas=[T('Concussão × corrupção passiva × prevaricação', ['Crime', 'Verbo', 'Observação'], [['Concussão (art. 316)', 'Exigir', 'Imposição que intimida a vítima'], ['Corrupção passiva (art. 317)', 'Solicitar, receber ou aceitar promessa', 'Vantagem indevida em razão da função'], ['Prevaricação (art. 319)', 'Retardar, omitir ou praticar contra a lei', 'Visa interesse ou sentimento pessoal']])],
   macete='Exigir = concussão. Pedir ou receber = corrupção passiva. Oferecer = corrupção ativa (particular).', peg='A banca diz que o peculato só existe com bem ~~público~~ (pode ser particular, sob guarda do funcionário) ou que a insignificância é ==sempre admitida== nesses crimes.')])
-F['e6'] = dict(titulo='Improbidade administrativa (Lei 8.429/1992)', secs=[
- dict(titulo='Conceito, dolo e agentes', lei=[
-  'O sistema tutela a **probidade** e a integridade do patrimônio público e social (art. 1º). Consideram-se atos de improbidade as **condutas dolosas** tipificadas nos arts. 9º, 10 e 11 (§ 1º). **Dolo** é a vontade livre e consciente de alcançar o resultado ilícito, **não bastando a voluntariedade** do agente (§ 2º). O mero exercício da função, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade (§ 3º). Aplicam-se os princípios do **direito administrativo sancionador** (§ 4º).',
-  '**Agente público** (art. 2º): o agente político, o servidor público e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, mandato, cargo, emprego ou função. As disposições alcançam também quem, **mesmo não sendo agente público, induza ou concorra dolosamente** para o ato (art. 3º).',
-  '**Prescrição** (art. 23): **8 anos**, contados da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência. A instauração de inquérito civil ou de processo administrativo suspende o prazo por, no máximo, **180 dias**. **Ação** (art. 17): proposta pelo Ministério Público (conferir ADIs 7.042 e 7.043 do STF, sobre a legitimidade).'],
-  macete='Improbidade exige dolo: culpa não basta (após a Lei 14.230/2021).', peg='A banca diz que a improbidade admite ==modalidade culposa== (hoje, só dolosa) ou que o prazo prescricional é ~~5 anos~~ (é 8).'),
- dict(titulo='Espécies de atos e sanções', lei=[
-  '**Enriquecimento ilícito** (art. 9º): auferir, por ato doloso, vantagem patrimonial indevida em razão do exercício de cargo, mandato, função ou emprego. **Lesão ao erário** (art. 10): ação ou omissão **dolosa** que enseje, **efetiva e comprovadamente**, perda patrimonial, desvio, apropriação, malbaratamento ou dilapidação. **Violação de princípios** (art. 11): ação ou omissão dolosa que viole os deveres de honestidade, imparcialidade e legalidade, por uma das condutas do rol.',
-  'A aplicação das sanções independe da efetiva ocorrência de dano, **salvo** o ressarcimento e as condutas do art. 10, e da aprovação ou rejeição das contas (art. 21).'],
-  tabelas=[T('Sanções do art. 12', ['Ato', 'Suspensão dos direitos políticos', 'Multa civil', 'Proibição de contratar'], [['Art. 9º (enriquecimento)', 'Até 14 anos', 'Equivalente ao acréscimo patrimonial', 'Até 14 anos'], ['Art. 10 (lesão ao erário)', 'Até 12 anos', 'Equivalente ao valor do dano', 'Até 12 anos'], ['Art. 11 (princípios)', 'Não prevista', 'Até 24 vezes a remuneração do agente', 'Até 4 anos']])],
-  macete='14 · 12 · 4: enriquecimento, lesão ao erário, princípios.', peg='A banca diz que o ato do art. 11 gera ~~suspensão dos direitos políticos~~ (não gera) ou troca os prazos 14 e 12.')])
 F['e7'] = dict(titulo='Crimes contra a ordem tributária (Lei 8.137/1990)', secs=[
  dict(titulo='Crimes dos arts. 1º e 2º', lei=[
   '**Art. 1º** — suprimir ou reduzir tributo ou contribuição social, e qualquer acessório, **mediante fraude** (omitir informação ou prestar declaração falsa; fraudar a fiscalização inserindo elementos inexatos; falsificar nota fiscal ou documento; usar documento falso; negar ou deixar de fornecer nota). Pena: **reclusão de 2 a 5 anos e multa**. É **crime material**: só se consuma com a **supressão ou a redução** do tributo, após o **lançamento definitivo** (**Súmula Vinculante 24 do STF**).',
@@ -106,7 +95,6 @@ EDITAL = [
  (3, 'Dolo e culpa', ['e3']),
  (4, 'Crimes contra a fé pública', ['e4']),
  (5, 'Crimes contra a administração pública', ['e5']),
- (6, 'Lei Federal nº 8.429/1992 e suas alterações (improbidade administrativa)', ['e6']),
  (7, 'Lei Federal nº 8.137/1990 e suas alterações (crimes contra a ordem tributária)', ['e7']),
  (8, 'Lei Federal nº 10.028/2000 (crimes contra as finanças públicas)', ['e8']),
  (9, 'Infração administrativa', ['e9']),

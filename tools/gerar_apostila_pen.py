@@ -37,7 +37,7 @@ for k, f in d.F.items():
         if s.get('peg'): t['pegadinhas'] = plano(s['peg'], True)
         if pal[:8]: t['palavras'] = pal[:8]
         t['origem'] = 'externa'; topicos.append(t)
-FONTES = [['Código Penal (Decreto-Lei 2.848/1940), em especial arts. 1º a 31, 289 a 334 e 359-A a 359-H (texto consolidado, Senado)', 'https://legis.senado.leg.br/norma/'], ['Lei 8.137/1990, Lei 8.429/1992 (com a Lei 14.230/2021) e Lei 10.028/2000 (texto consolidado, Senado)', 'https://legis.senado.leg.br/'], ['Direito Penal — apostila do edital SEEC-DF (material da plataforma)', 'apostilas/direito-penal/Direito_Penal_apostila.pdf']]
+FONTES = [['Código Penal (Decreto-Lei 2.848/1940), em especial arts. 1º a 31, 289 a 334 e 359-A a 359-H (texto consolidado, Senado)', 'https://legis.senado.leg.br/norma/'], ['Lei 8.137/1990 e Lei 10.028/2000 (texto consolidado, Senado)', 'https://legis.senado.leg.br/'], ['Direito Penal — apostila do edital SEEC-DF (material da plataforma)', 'apostilas/direito-penal/Direito_Penal_apostila.pdf']]
 VERSAO = 1; pasta = os.path.join(RAIZ, 'teoria', SLUG); os.makedirs(pasta, exist_ok=True)
 json.dump({'esquema': 1, 'slug': SLUG, 'materia': MAT, 'versao': VERSAO, 'atualizado': HOJE, 'fontes': FONTES, 'topicos': topicos}, open(os.path.join(pasta, 'base.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 def ids_de(fs):
@@ -103,7 +103,7 @@ pdf = os.path.join(RAIZ, 'apostilas', SLUG, 'Direito_Penal_apostila.pdf')
 doc = BaseDocTemplate(pdf, pagesize=A4, leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=20 * mm, title='Direito Penal — Apostila do edital SEEC-DF', author='IAC', subject='Direito penal')
 doc.addPageTemplates([PageTemplate(id='p', frames=[Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id='f')])])
 E = [Spacer(1, 30 * mm), Paragraph('M A T E R I A L &nbsp; D E &nbsp; E S T U D O &nbsp;·&nbsp; D I R E I T O &nbsp; P E N A L', st['kick']), Paragraph('Direito Penal', st['capa']),
-     Paragraph('Aplicação da lei penal, crime, dolo e culpa, crimes contra a fé pública e a administração, improbidade, ordem tributária e finanças públicas', st['sub']), Paragraph('Organizada pelos itens do edital de Direito Penal (SEEC-DF 2019, Auditor Fiscal da Receita do DF).', st['meta']),
+     Paragraph('Aplicação da lei penal, crime, dolo e culpa, crimes contra a fé pública e a administração, ordem tributária e finanças públicas', st['sub']), Paragraph('Organizada pelos itens do edital de Direito Penal (SEEC-DF 2019, Auditor Fiscal da Receita do DF).', st['meta']),
      Paragraph(f'Matéria do edital: Direito Penal ({len(d.EDITAL)} itens). Conferido em {datetime.date.today().strftime("%d/%m/%Y")}.', st['meta']), Spacer(1, 10 * mm),
      Paragraph('Resumo objetivo, com tabelas de consulta rápida, macetes e as pegadinhas que a banca explora, com base no texto consolidado das leis e nas questões da lista de Direito Penal da plataforma.', st['txt']), PageBreak(), Paragraph('Sumário — itens do edital', st['h1']), Spacer(1, 6)]
 for n, t, fs in d.EDITAL: E.append(Paragraph(f'{n}. {t}', st['sum']))
