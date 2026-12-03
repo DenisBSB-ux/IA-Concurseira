@@ -10,7 +10,7 @@
    "https://legis.senado.leg.br/norma/"
   ],
   [
-   "Lei 8.137/1990, Lei 8.429/1992 (com a Lei 14.230/2021) e Lei 10.028/2000 (texto consolidado, Senado)",
+   "Lei 8.137/1990 e Lei 10.028/2000 (texto consolidado, Senado)",
    "https://legis.senado.leg.br/"
   ],
   [
@@ -374,78 +374,6 @@
     "posse em razão do cargo",
     "desvia",
     "peculato-furto"
-   ],
-   "origem": "externa"
-  },
-  {
-   "id": "pe.6.conceito-dolo-e-agentes",
-   "t": "Conceito, dolo e agentes",
-   "resumo": "O sistema tutela a **probidade** e a integridade do patrimônio público e social (art. 1º). Consideram-se atos de improbidade as **condutas dolosas** tipificadas nos arts. 9º, 10 e 11 (§ 1º). **Dolo** é a vontade livre e consciente de alcançar o resultado ilícito, **não bastando a voluntariedade** do agente (§ 2º). O mero exercício da função, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade (§ 3º). Aplicam-se os princípios do **direito administrativo sancionador** (§ 4º).",
-   "pontos": [
-    "**Agente público** (art. 2º): o agente político, o servidor público e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, mandato, cargo, emprego ou função. As disposições alcançam também quem, **mesmo não sendo agente público, induza ou concorra dolosamente** para o ato (art. 3º).",
-    "**Prescrição** (art. 23): **8 anos**, contados da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência. A instauração de inquérito civil ou de processo administrativo suspende o prazo por, no máximo, **180 dias**. **Ação** (art. 17): proposta pelo Ministério Público (conferir ADIs 7.042 e 7.043 do STF, sobre a legitimidade)."
-   ],
-   "macete": "Improbidade exige dolo: culpa não basta (após a Lei 14.230/2021).",
-   "pegadinhas": "A banca diz que a improbidade admite ==modalidade culposa== (hoje, só dolosa) ou que o prazo prescricional é ~~5 anos~~ (é 8).",
-   "palavras": [
-    "probidade",
-    "condutas dolosas",
-    "Dolo",
-    "não bastando a voluntariedade",
-    "direito administrativo sancionador",
-    "Agente público",
-    "Prescrição",
-    "8 anos"
-   ],
-   "origem": "externa"
-  },
-  {
-   "id": "pe.6.especies-de-atos-e-sancoes",
-   "t": "Espécies de atos e sanções",
-   "resumo": "**Enriquecimento ilícito** (art. 9º): auferir, por ato doloso, vantagem patrimonial indevida em razão do exercício de cargo, mandato, função ou emprego. **Lesão ao erário** (art. 10): ação ou omissão **dolosa** que enseje, **efetiva e comprovadamente**, perda patrimonial, desvio, apropriação, malbaratamento ou dilapidação. **Violação de princípios** (art. 11): ação ou omissão dolosa que viole os deveres de honestidade, imparcialidade e legalidade, por uma das condutas do rol.",
-   "pontos": [
-    "A aplicação das sanções independe da efetiva ocorrência de dano, **salvo** o ressarcimento e as condutas do art. 10, e da aprovação ou rejeição das contas (art. 21)."
-   ],
-   "tabelas": [
-    {
-     "titulo": "Sanções do art. 12",
-     "cab": [
-      "Ato",
-      "Suspensão dos direitos políticos",
-      "Multa civil",
-      "Proibição de contratar"
-     ],
-     "linhas": [
-      [
-       "Art. 9º (enriquecimento)",
-       "Até 14 anos",
-       "Equivalente ao acréscimo patrimonial",
-       "Até 14 anos"
-      ],
-      [
-       "Art. 10 (lesão ao erário)",
-       "Até 12 anos",
-       "Equivalente ao valor do dano",
-       "Até 12 anos"
-      ],
-      [
-       "Art. 11 (princípios)",
-       "Não prevista",
-       "Até 24 vezes a remuneração do agente",
-       "Até 4 anos"
-      ]
-     ]
-    }
-   ],
-   "macete": "14 · 12 · 4: enriquecimento, lesão ao erário, princípios.",
-   "pegadinhas": "A banca diz que o ato do art. 11 gera ~~suspensão dos direitos políticos~~ (não gera) ou troca os prazos 14 e 12.",
-   "palavras": [
-    "Enriquecimento ilícito",
-    "Lesão ao erário",
-    "dolosa",
-    "efetiva e comprovadamente",
-    "Violação de princípios",
-    "salvo"
    ],
    "origem": "externa"
   },
