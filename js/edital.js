@@ -406,7 +406,12 @@ function temaDoEdital(q){
   const orig = q.temaOriginal || q.tema;
   if(!cfg) return orig;
   // matéria que reúne outras (Licitações e contratos administrativos): cada questão segue a regra da matéria de onde veio
-  if(cfg.fontes && q.subMateria && EDITAL[q.subMateria]) return temaDoEdital(Object.assign({}, q, { materia: q.subMateria }));
+  if(cfg.fontes && cfg.itens.includes(orig)) return orig;
+  if(cfg.fontes && q.subMateria && EDITAL[q.subMateria]){
+    const t = temaDoEdital(Object.assign({}, q, { materia: q.subMateria }));
+    const pre = (cfg.prefixos || {})[q.subMateria];
+    return (pre && t && !ehForaDoEdital(t)) ? pre + t : t;
+  }
   if(cfg.itens && cfg.itens.includes(orig)) return orig; // já é item do edital (ex.: trocado à mão)
   const div = cfg.dividir && cfg.dividir[orig];
   if(div){
@@ -459,11 +464,16 @@ function ordemNoEdital(materia, tema){
 
 /* Matéria "Licitações e contratos administrativos" (item 12 do edital da SEEC): reúne Lei 14.133, Contratos e IN nº 5.
    Cada questão guarda em q.subMateria a matéria de origem e segue a regra dela; os itens 12.2 a 12.4 ficam à espera de questões. */
+const _LIC_PREF = { 'Lei 14.133 220': 'Lei 14.133/2021 — ', 'Contratos': 'Gestão e fiscalização de contratos — ', 'IN nº 5': 'IN nº 5/2017 — ' };
 EDITAL['Licitações e contratos administrativos'] = {
   fontes: ['Lei 14.133 220', 'Contratos', 'IN nº 5'],
-  itens: Array.from(new Set([].concat(
-    EDITAL['Lei 14.133 220'].itens, EDITAL['Contratos'].itens, EDITAL['IN nº 5'].itens,
+  prefixos: _LIC_PREF,
+  // um grupo por norma, na ordem: Lei 14.133, gestão de contratos, IN nº 5, Lei 10.520, Decretos; "fora do edital" no fim
+  itens: [].concat(
+    ...['Lei 14.133 220', 'Contratos', 'IN nº 5'].map(f => EDITAL[f].itens.filter(i => !ehForaDoEdital(i)).map(i => _LIC_PREF[f] + i)),
     ['12.2 Lei Federal nº 10.520/2002 e demais disposições normativas relativas ao pregão',
      '12.3 Decreto Distrital nº 26.851/2006',
-     '12.4 Decreto Federal nº 7.892/2013 e suas alterações (sistema de registro de preços)']))),
+     '12.4 Decreto Federal nº 7.892/2013 e suas alterações (sistema de registro de preços)'],
+    ...['Lei 14.133 220', 'Contratos', 'IN nº 5'].map(f => EDITAL[f].itens.filter(i => ehForaDoEdital(i)))
+  ),
 };
