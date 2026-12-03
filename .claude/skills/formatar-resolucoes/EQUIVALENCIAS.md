@@ -75,3 +75,6 @@ Sem item no edital SEEC (ficam "fora do edital", só separadas): Sociedade Depen
 
 ## Direito Penal (adicionado em 03/12/2026, lista "D. Penal" do TEC, 165 questões + 16 inéditas)
 Regras no fim de `EQUIV_ASSUNTOS` (todas `forte`): aplicação da lei penal (1), dolo e culpa (3), falsidade de títulos (4.1), crimes de funcionário público (5.1), Lei 8.137 (7), Lei 10.028 (8), Lei 8.429 (6). Itens 2 (Crime) e 9 (Infração administrativa) recebem só questões inéditas (rótulo exato `N item do edital`). Textos de lei para o pop-up ⚖️: `js/cp-texto.js`, `l8137-texto.js`, `l10028-texto.js`, `l8429-texto.js` (registrados em `LEI_FONTES`).
+
+## Economia e Finanças Públicas (SEEC 2019, 03/12/2026)
+Regras em `EQUIV_ASSUNTOS` (fim do arquivo): oferta/demanda, elasticidade, produção, custos, mercados, externalidades, bens públicos, teoria dos jogos → item 2 Microeconomia; conceitos macro → 3; regulação → 10 (instrumentos e recursos); incidência tributária → 11 Tributação; comércio internacional → 5; SFN → 4. Itens 6–9 e 12–22 vieram sem questão (listas futuras). Limite 50 por assunto (mais recentes); as cortadas ficam em arquivo à parte.
