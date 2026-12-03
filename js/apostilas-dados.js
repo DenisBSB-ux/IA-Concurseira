@@ -304,6 +304,14 @@ const APOSTILAS = [
   "url": "apostilas/direito-empresarial/Direito_Empresarial_apostila.pdf",
   "local": true
  },
+ {
+  "m": "Direito Penal",
+  "t": "Direito Penal — apostila por itens do edital (SEEC-DF)",
+  "id": "",
+  "kb": 80,
+  "url": "apostilas/direito-penal/Direito_Penal_apostila.pdf",
+  "local": true
+ }
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
 const APOSTILA_ALIAS = { 'auditoria tributaria df': 'Lei Distrital nº 4.717/2011 (reestrutura a Carreira de Auditoria Tributária do Distrito Federal)', 'redes': 'Redes de Computadores', 'direito constitucional': 'Constitucional', 'lingua portuguesa': 'Português', 'portugues': 'Português' };

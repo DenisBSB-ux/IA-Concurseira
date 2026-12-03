@@ -1,0 +1,79 @@
+{
+ "esquema": 1,
+ "slug": "direito-penal",
+ "concursoId": "seec-2019-afrdf-pre",
+ "concurso": "SEEC-DF 2019 — Auditor Fiscal da Receita do Distrito Federal",
+ "versao": 1,
+ "atualizado": "2026-12-03",
+ "referencia": true,
+ "padrao": [
+  {
+   "n": "1",
+   "t": "Aplicação da lei penal",
+   "topicos": [
+    "pe.1.principios-e-lei-penal-no-tempo",
+    "pe.1.lugar-do-crime-territorialidade-e-extraterritori"
+   ]
+  },
+  {
+   "n": "2",
+   "t": "Crime",
+   "topicos": [
+    "pe.2.fato-tipico-ilicitude-e-culpabilidade",
+    "pe.2.iter-criminis-concurso-de-pessoas-e-erros"
+   ]
+  },
+  {
+   "n": "3",
+   "t": "Dolo e culpa",
+   "topicos": [
+    "pe.3.dolo-e-suas-especies",
+    "pe.3.culpa-preterdolo-e-diferencas"
+   ]
+  },
+  {
+   "n": "4",
+   "t": "Crimes contra a fé pública",
+   "topicos": [
+    "pe.4.4-1-falsidade-de-titulos-e-outros-papeis-publico"
+   ]
+  },
+  {
+   "n": "5",
+   "t": "Crimes contra a administração pública",
+   "topicos": [
+    "pe.5.5-1-crimes-praticados-por-funcionario-publico-e-"
+   ]
+  },
+  {
+   "n": "6",
+   "t": "Lei Federal nº 8.429/1992 e suas alterações (improbidade administrativa)",
+   "topicos": [
+    "pe.6.conceito-dolo-e-agentes",
+    "pe.6.especies-de-atos-e-sancoes"
+   ]
+  },
+  {
+   "n": "7",
+   "t": "Lei Federal nº 8.137/1990 e suas alterações (crimes contra a ordem tributária)",
+   "topicos": [
+    "pe.7.crimes-dos-arts-1-e-2",
+    "pe.7.crimes-funcionais-agravantes-e-regras-gerais"
+   ]
+  },
+  {
+   "n": "8",
+   "t": "Lei Federal nº 10.028/2000 (crimes contra as finanças públicas)",
+   "topicos": [
+    "pe.8.crimes-dos-arts-359-a-a-359-h-do-codigo-penal"
+   ]
+  },
+  {
+   "n": "9",
+   "t": "Infração administrativa",
+   "topicos": [
+    "pe.9.infracoes-administrativas-contra-as-leis-de-fina"
+   ]
+  }
+ ]
+}
