@@ -72,3 +72,6 @@ As palavras-chave de cada lista também ficam em `CONC_CATALOGO` (js/concurso.js
 Regras novas em `EQUIV_ASSUNTOS` (bloco "Direito Empresarial"): empresário (1.1.1), nome empresarial, prepostos, títulos de crédito (2.1 a 2.6), tipos de sociedade (3.1, 3.1.1, 3.2, 3.3, 3.4, 3.5, 3.6), contratos mercantis (4, 4.4.1), cooperativa (Direito Civil 15).
 Novidade: o 4º elemento `true` da regra vale mesmo quando o assunto traz número de lei ou código (ex.: "arts. 966 a 971 do CC", "Lei nº 6.404/1976"); siglas de código (CC, CF, CP, CPC, CPP, CTN, CLT, CDC) não bloqueiam mais o casamento.
 Sem item no edital SEEC (ficam "fora do edital", só separadas): Sociedade Dependente de Autorização (arts. 1.123 a 1.141 do CC).
+
+## Direito Penal (adicionado em 03/12/2026, lista "D. Penal" do TEC, 165 questões + 16 inéditas)
+Regras no fim de `EQUIV_ASSUNTOS` (todas `forte`): aplicação da lei penal (1), dolo e culpa (3), falsidade de títulos (4.1), crimes de funcionário público (5.1), Lei 8.137 (7), Lei 10.028 (8), Lei 8.429 (6). Itens 2 (Crime) e 9 (Infração administrativa) recebem só questões inéditas (rótulo exato `N item do edital`). Textos de lei para o pop-up ⚖️: `js/cp-texto.js`, `l8137-texto.js`, `l10028-texto.js`, `l8429-texto.js` (registrados em `LEI_FONTES`).
