@@ -839,7 +839,7 @@ function concursoAnaliseAssuntos(){
   // lista importada com o nome do próprio assunto do edital também cobre esse assunto
   const nomesListas = Object.keys(temasPorMateria).filter(n => !concEntradaDaMateria(n));
   Object.keys(tp).forEach(m => (tp[m] || []).forEach(x => { if(nomesListas.some(n => concListaCasaTopico(n, x.t))) cobertos.add(m + '|' + x.n); }));
-  Object.keys(filtro).forEach(k => { const f = filtro[k]; f.faltam = f.itens.filter(it => !cobertos.has(it.materia + '|' + it.n)).map(it => ({ materia: it.materia, n: it.n, t: it.t })); });
+  Object.keys(filtro).forEach(k => { const f = filtro[k]; f.faltam = f.itens.filter(it => !cobertos.has(it.materia + '|' + it.n) && !(((CONCURSO.itensRepetidos || {})[it.materia] || []).includes(it.n))).map(it => ({ materia: it.materia, n: it.n, t: it.t })); });
   _concAnaliseCache = { chave, v: filtro };
   return filtro;
 }

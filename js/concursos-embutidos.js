@@ -7398,7 +7398,7 @@ const CONCURSOS_EMBUTIDOS = [
   "naoCobradas": ["adm-lgpd-lai", "analise-dados-ia"],
   "tambemMostrar": ["lei-14133", "contratos"],
   "semListaMaterias": ["Economia e Finanças Públicas"],
-  "itensRepetidos": {"Economia e Finanças Públicas": [12, 13, 14, 15, 16, 18, 21], "Contabilidade Pública": [13]},
+  "itensRepetidos": {"Economia e Finanças Públicas": [12, 13, 14, 15, 16, 18, 21], "Contabilidade Pública": [13], "Direito Penal": [6]},
   "preEdital": true,
   "nome": "SEEC 2019 — Auditor Fiscal da Receita do DF",
   "orgao": "Secretaria de Estado de Economia do Distrito Federal (SEEC/DF)",
