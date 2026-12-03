@@ -484,6 +484,7 @@ const CONC_CATALOGO = [
   { slug: 'decreto-44330', mat: 'Decreto 44.330', nome: 'Decreto 44.330', n: 53, dir: ['44.330', '44330'], rel: [] },
   { slug: 'direito-civil', mat: 'Direito Civil', nome: 'Direito Civil', n: 233, dir: ['direito civil', 'codigo civil'], rel: [] },
   { slug: 'in5', mat: 'IN nº 5', nome: 'IN nº 5', n: 100, dir: ['instrucao normativa 5', 'instrucao normativa n 5', 'in 5', 'in n 5', 'terceirizacao'], rel: ['contratos'] },
+  { slug: 'licitacoes-contratos', mat: 'Licitações e contratos administrativos', nome: 'Licitações e contratos administrativos', n: 0, dir: ['licitacoes e contratos administrativos', 'licitacoes e contratos'], rel: [] },
   { slug: 'lei-14133', mat: 'Lei 14.133 220', nome: 'Lei 14.133/2021 (Licitações)', n: 232, dir: ['14.133', 'licitacoes', 'licitacao', 'licitacoes e contratos'], rel: ['contratos administrativos'] },
   { slug: 'lei-organica-tcdf', mat: 'Lei Orgânica do TCDF', nome: 'Lei Orgânica do TCDF (LC 1/1994)', n: 225, dir: ['lei organica do tcdf', 'lei organica do tribunal de contas', 'lc 1/1994'], rel: ['controle externo', 'tribunal de contas'] },
   { slug: 'lodf', mat: 'LODF', nome: 'LODF', n: 224, dir: ['lei organica do distrito federal', 'lodf', 'lei organica do df'], rel: ['distrito federal'] },

@@ -27,6 +27,7 @@ function renderImportarConteudo(){
           <button type="button" class="btn btn-primary btn-sm" id="btn-importar-lote" title="Escolha vários arquivos .md/.txt de uma vez: a plataforma identifica a matéria de cada um e importa no lugar certo">📚 Importar várias matérias</button>
           ${(vazio || STATE.importFormAberto || STATE.importPendente || STATE.importSemelhante || STATE.importLog) ? '' : `<button type="button" class="btn btn-primary btn-sm" id="btn-nova-materia">+ Nova matéria</button>`}
           <button type="button" class="btn btn-ghost btn-sm" id="btn-desfazer-importacao" ${(typeof desfImpDisponivel==='function' && desfImpDisponivel()) ? '' : 'disabled'} title="${(typeof desfImpDisponivel==='function' && desfImpDisponivel()) ? 'Devolve as matérias da última importação ao que eram antes dela (questões, progresso, edições e gabaritos)' : 'Nenhuma importação para desfazer'}">↶ Desfazer última importação</button>
+          ${(typeof licFontesExistentes==='function' && licFontesExistentes().length) ? `<button type="button" class="btn btn-ghost btn-sm" id="btn-transferir-licitacoes" title="Reúne Lei 14.133, Contratos e IN nº 5 na matéria Licitações e contratos administrativos (item 12 do edital)">🔀 Transferir para Licitações e contratos</button>` : ''}
           <input type="file" id="file-input-lote" accept=".txt,text/plain,.md,text/markdown" multiple style="display:none;">
         </div>
         ${typeof renderImportLote==='function' ? renderImportLote() : ''}
@@ -117,6 +118,9 @@ function renderImportLog(){
   }
   if(log.error){
     return `<div class="import-log err"><b>Falha na importação.</b> ${esc(log.error)}</div>`;
+  }
+  if(log.transferido){
+    return `<div class="import-log ok"><b>🔀 ${log.importadas} questão(ões) transferida(s)</b> para "${esc(log.materia)}". Para voltar atrás, use ↶ Desfazer última importação.</div>`;
   }
   if(log.desfeito){
     return `<div class="import-log ok"><b>↶ Importação desfeita</b> — ${esc(log.materia)}.</div>`;
