@@ -722,8 +722,12 @@ async function processImportedText(content, sugestaoNome, modoForcado){
     // lista com o nome de uma matéria da plataforma (ex.: "AFO", "CEBRASPE - AFO - 2026-12-03"): fica inteira nessa matéria, sem distribuir pelo edital
     let nomeDaPlataforma = false;
     try{ const nuc = (String(materiaNome).match(/^.+? - (.+) - \d{4}(?:-\d{2}-\d{2})?$/) || [])[1] || materiaNome; const ent = concEntradaDaMateria(nuc); if(ent && !modoForcado){ materiaNome = ent.mat; nomeDaPlataforma = true; } }catch(_){}
+    // matéria própria de leis, com o escopo no nome (ex.: "CEBRASPE - D. Administrativo (Lei nº 8.429; nº 9.784) - 2026-12-03"): fica independente,
+    // sem distribuir pelo edital e sem se misturar com a matéria da plataforma (pedido do usuário, 03/12/2026)
+    let materiaDeLeis = false;
+    try{ const nuc2 = (String(materiaNome).match(/^.+? - (.+) - \d{4}(?:-\d{2}-\d{2})?$/) || [])[1] || materiaNome; materiaDeLeis = /\((?:[^)]*\b)?(?:Leis?|Decretos?)\b[^)]*\)/i.test(nuc2); }catch(_){}
     // lista misturada (ou de nome genérico): o site reconhece o assunto de cada questão e a coloca na matéria do edital correspondente
-    if(existentes.length===0 && !modoForcado && !noExistente && !nomeDaPlataforma){
+    if(existentes.length===0 && !modoForcado && !noExistente && !nomeDaPlataforma && !materiaDeLeis){
       const dist = distribuirPorEdital(results);
       if(dist){ await aplicarDistribuicao(dist, content, ignoradas, semGabarito); return; }
     }
