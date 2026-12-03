@@ -505,6 +505,7 @@ function concursoCompararMateria(m){
   try{ if((CONCURSO.semListaMaterias || []).some(x => concNorm(x) === concNorm(m))) return { diretas: [], relacionadas: [], vizinhas: [] }; }catch(_){}      // matéria do edital que o usuário quer separada de qualquer lista da base (fica "FALTA LISTA")
   CONC_CATALOGO.forEach(e => {
     const has = k => { const kk = concNorm(k); return t.includes(' ' + kk + ' ') || (kk.length > 5 && t.includes(kk)); };
+    if(e.slug === 'afo' && t.includes(' economia ')) return;      // "Economia e Finanças Públicas" é matéria própria, não a lista de AFO (que tem 'financas publicas' nas palavras-chave)
     const ti = t.includes('tecnologia da informacao');      // contratos de TI: aproveita só em parte a lista de contratos gerais
     if(e.dir.some(has) && !(ti && e.slug === 'contratos')) dir.push(e); else if(e.rel.some(has) || (ti && e.slug === 'contratos' && e.dir.some(has))) rel.push(e);
   });
