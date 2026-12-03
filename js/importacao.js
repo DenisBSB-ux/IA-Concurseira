@@ -709,8 +709,11 @@ async function processImportedText(content, sugestaoNome, modoForcado){
       return;
     }
 
+    // lista com o nome de uma matéria da plataforma (ex.: "AFO", "CEBRASPE - AFO - 2026-12-03"): fica inteira nessa matéria, sem distribuir pelo edital
+    let nomeDaPlataforma = false;
+    try{ const nuc = (String(materiaNome).match(/^.+? - (.+) - \d{4}(?:-\d{2}-\d{2})?$/) || [])[1] || materiaNome; const ent = concEntradaDaMateria(nuc); if(ent && !modoForcado){ materiaNome = ent.mat; nomeDaPlataforma = true; } }catch(_){}
     // lista misturada (ou de nome genérico): o site reconhece o assunto de cada questão e a coloca na matéria do edital correspondente
-    if(existentes.length===0 && !modoForcado && !noExistente){
+    if(existentes.length===0 && !modoForcado && !noExistente && !nomeDaPlataforma){
       const dist = distribuirPorEdital(results);
       if(dist){ await aplicarDistribuicao(dist, content, ignoradas, semGabarito); return; }
     }
