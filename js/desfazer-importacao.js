@@ -97,12 +97,12 @@ async function desfazerUltimaImportacao(){
 const LIC_DESTINO = 'Licitações e contratos administrativos';
 const LIC_FONTES = ['Lei 14.133 220', 'Contratos', 'IN nº 5'];
 function licFontesExistentes(){ const d = materiasDisponiveis(); return LIC_FONTES.filter(n => d.includes(n)); }
-async function transferirParaLicitacoes(){
-  if(_desfBusy) return;
+async function transferirParaLicitacoes(auto){
+  if(_desfBusy) return false;
   const fontes = licFontesExistentes();
-  if(!fontes.length){ alert('Nenhuma das matérias (' + LIC_FONTES.join(', ') + ') está na plataforma.'); return; }
+  if(!fontes.length){ if(auto) return false; alert('Nenhuma das matérias (' + LIC_FONTES.join(', ') + ') está na plataforma.'); return; }
   const total = fontes.reduce((s, n) => s + ALL_QUESTIONS.filter(q => q.materia === n).length, 0);
-  if(!window.confirm(`Transferir para "${LIC_DESTINO}"?\n\n` + fontes.map(n => '• ' + n + ' (' + ALL_QUESTIONS.filter(q => q.materia === n).length + ')').join('\n') + `\n\nTotal: ${total} questões. As matérias de origem deixam de existir; o progresso acompanha as questões. Dá para desfazer em "Desfazer última importação".`)) return;
+  if(!auto && !window.confirm(`Transferir para "${LIC_DESTINO}"?\n\n` + fontes.map(n => '• ' + n + ' (' + ALL_QUESTIONS.filter(q => q.materia === n).length + ')').join('\n') + `\n\nTotal: ${total} questões. As matérias de origem deixam de existir; o progresso acompanha as questões. Dá para desfazer em "Desfazer última importação".`)) return false;
   _desfBusy = true;
   try{
     desfImpAbrir();
@@ -116,4 +116,33 @@ async function transferirParaLicitacoes(){
     if(!STATE.importLog || !STATE.importLog.error) STATE.importLog = { transferido: true, materia: LIC_DESTINO, importadas: total };
   }catch(e){ STATE.importLog = { error: 'Falha ao transferir: ' + (e && e.message || e) }; }
   finally{ _desfBusy = false; await desfImpFechar(); }
+  return true;
+}
+
+
+/* Arrumação automática (uma vez por aparelho, pedido do usuário em 03/12/2026): matérias de leis importadas com o nome da lista
+   ("CEBRASPE - D. Administrativo (Lei nº …) - 2026-12-03") passam a se chamar só "D. Administrativo (Lei nº …)", e Lei 14.133,
+   Contratos e IN nº 5 vão para "Licitações e contratos administrativos". Tudo entra na cópia do "Desfazer última importação". */
+const ORG_LEIS_KEY = 'tcdf-org-leis-v1';
+async function organizarMateriasDeLeis(){
+  try{
+    if(localStorage.getItem(ORG_LEIS_KEY) === '1' || _desfBusy) return;
+    const re = /^.+? - (D\.\s*Administrativo\s*\([^)]*(?:Leis?|Decretos?)[^)]*\)) - \d{4}(?:-\d{2}-\d{2})?$/i;
+    const renomear = materiasDisponiveis().map(n => { const m = String(n).match(re); return m ? [n, m[1]] : null; }).filter(Boolean);
+    const temLic = licFontesExistentes().length > 0;
+    if(!renomear.length && !temLic) return;
+    _desfBusy = true;
+    desfImpAbrir();
+    try{
+      for(const [velho, novo] of renomear){
+        if(materiasDisponiveis().includes(novo)) continue;
+        desfImpCapturar(novo); desfImpCapturar(velho);
+        const r = await mesclarMaterias(velho, novo);
+        if(!r.ok) console.warn('Não foi possível renomear ' + velho, r.motivo);
+      }
+    }finally{ _desfBusy = false; }
+    if(temLic) await transferirParaLicitacoes(true);
+    await desfImpFechar();
+    try{ localStorage.setItem(ORG_LEIS_KEY, '1'); }catch(_){}
+  }catch(e){ console.warn('Arrumação automática das matérias de leis falhou', e); try{ await desfImpFechar(); }catch(_){} }
 }
