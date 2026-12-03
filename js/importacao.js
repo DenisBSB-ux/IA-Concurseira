@@ -619,6 +619,8 @@ function distribuirPorEdital(results){
     results.forEach(r => {
       let txt = String(r.tema || r.assunto || '').replace(/^Fora do edital.*$/i, '');
       txt = txt.replace(/^[^-\d][^-]{2,70}?\s-\s(?=\S)/, '');      // tira a matéria do TEC ("Legislação Tributária Federal - ", "AFO, Direito Financeiro e … - "); fica só o assunto
+      const exato = cands.find(c => nrm(c.label) === nrm(txt).trim());      // assunto já escrito como "N item do edital" (lista organizada pelo roteador): mantém o item, sem reclassificar
+      if(exato){ r.tema = exato.label; if(!grupos.has(exato.materia)) grupos.set(exato.materia, []); grupos.get(exato.materia).push(r); return; }
       const alvo = concStems(txt), nums = [...alvo].filter(w => String(w).startsWith('n:'));
       const mSigla = txt.match(/\barts?\.[^)]*?\b(?:do|da)\s+([A-Z]{2,})\b/), sigla = mSigla && !['LC', 'CC', 'CF', 'CP', 'CPC', 'CPP', 'CTN', 'CLT', 'CDC'].includes(mSigla[1]) ? mSigla[1] : '';      // "(arts. 33 a 65 do RIR)": a fonte precisa constar do item
       // dicionário de equivalências: regras do assunto (e, sem resposta, do começo do enunciado) apontam o item do edital; com número de lei no assunto só valem regras que citam número
