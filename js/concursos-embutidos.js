@@ -8144,36 +8144,66 @@ const CONCURSOS_EMBUTIDOS = [
      "n": 1,
      "t": "Economia — Introdução geral aos problemas econômicos",
      "subs": [
-      "1.1 Escassez e escolha; a curva de possibilidades de produção; fatores de produção; produtividade e remuneração dos fatores de produção; livre mercado; o papel do governo em uma economia em desenvolvimento."
+      "1.1 Escassez e escolha",
+      "1.2 A curva de possibilidades de produção",
+      "1.3 Fatores de produção",
+      "1.4 Produtividade e remuneração dos fatores de produção",
+      "1.5 Livre mercado",
+      "1.6 O papel do governo em uma economia em desenvolvimento"
      ]
     },
     {
      "n": 2,
      "t": "Economia — Microeconomia",
      "subs": [
-      "2.1 Lei da oferta e da demanda; as curvas de demanda e de oferta; elasticidade-preço; fatores que afetam a elasticidade-preço; elasticidade-renda; noções de teoria da produção; função de produção; conceitos básicos de custos de produção; preço e produto em concorrência perfeita e no monopólio; eficiência econômica; bens públicos e falhas no sistema de mercado."
+      "2.1 Lei da oferta e da demanda",
+      "2.2 As curvas de demanda e de oferta",
+      "2.3 Elasticidade-preço",
+      "2.4 Fatores que afetam a elasticidade-preço",
+      "2.5 Elasticidade-renda",
+      "2.6 Noções de teoria da produção",
+      "2.7 Função de produção",
+      "2.8 Conceitos básicos de custos de produção",
+      "2.9 Preço e produto em concorrência perfeita e no monopólio",
+      "2.10 Eficiência econômica",
+      "2.11 Bens públicos e falhas no sistema de mercado"
      ]
     },
     {
      "n": 3,
      "t": "Economia — Macroeconomia",
      "subs": [
-      "3.1 As contas nacionais; conceitos de produto e de renda; os agregados macroeconômicos; renda e produto de equilíbrio; consumo, poupança e investimento; o multiplicador; o setor governo e a política fiscal; déficits e dívida pública; políticas de estabilização."
+      "3.1 As contas nacionais",
+      "3.2 Conceitos de produto e de renda",
+      "3.3 Os agregados macroeconômicos",
+      "3.4 Renda e produto de equilíbrio",
+      "3.5 Consumo, poupança e investimento",
+      "3.6 O multiplicador",
+      "3.7 O setor governo e a política fiscal",
+      "3.8 Déficits e dívida pública",
+      "3.9 Políticas de estabilização"
      ]
     },
     {
      "n": 4,
      "t": "Economia — Moeda e crédito",
      "subs": [
-      "4.1 Conceitos e funções da moeda; base monetária e meios de pagamento; o multiplicador monetário; o Banco Central e os instrumentos de controle monetário; o Sistema Financeiro Nacional."
+      "4.1 Conceitos e funções da moeda",
+      "4.2 Base monetária e meios de pagamento",
+      "4.3 O multiplicador monetário",
+      "4.4 O Banco Central e os instrumentos de controle monetário",
+      "4.5 O Sistema Financeiro Nacional"
      ]
     },
     {
      "n": 5,
      "t": "Economia — Comércio exterior",
      "subs": [
-      "5.1 Balanço de Pagamentos.",
-      "5.1.1 Conceito e estrutura das principais contas; equilíbrio e desequilíbrio do balanço de pagamentos; taxas de câmbio; sistemas de taxas de câmbio fixas e flexíveis."
+      "5.1 Balanço de Pagamentos",
+      "5.1.1 Conceito e estrutura das principais contas",
+      "5.1.2 Equilíbrio e desequilíbrio do balanço de pagamentos",
+      "5.1.3 Taxas de câmbio",
+      "5.1.4 Sistemas de taxas de câmbio fixas e flexíveis"
      ]
     },
     {
@@ -8207,28 +8237,38 @@ const CONCURSOS_EMBUTIDOS = [
      "n": 11,
      "t": "Finanças Públicas — Tributação",
      "subs": [
-      "6.1 Tipos de tributos; progressividade, regressividade e neutralidade."
+      "6.1 Tipos de tributos",
+      "6.2 Progressividade",
+      "6.3 Regressividade",
+      "6.4 Neutralidade"
      ]
     },
     {
      "n": 12,
      "t": "Finanças Públicas — Receita orçamentária",
      "subs": [
-      "7.1 Classificação, estágios (etapas) da receita, regime de execução orçamentária, recursos orçamentários, deduções da receita orçamentária."
+      "7.1 Classificação",
+      "7.2 Estágios (etapas) da receita",
+      "7.3 Regime de execução orçamentária",
+      "7.4 Recursos orçamentários",
+      "7.5 Deduções da receita orçamentária"
      ]
     },
     {
      "n": 13,
      "t": "Finanças Públicas — Despesa orçamentária",
      "subs": [
-      "8.1 Classificação da despesa orçamentária sob seus diversos enfoques, estágios (fases) da despesa orçamentária."
+      "8.1 Classificação da despesa orçamentária sob seus diversos enfoques",
+      "8.2 Estágios (fases) da despesa orçamentária"
      ]
     },
     {
      "n": 14,
      "t": "Finanças Públicas — Orçamento público",
      "subs": [
-      "9.1 Conceitos e princípios orçamentários, tipos de orçamento, técnicas de elaboração orçamentária."
+      "9.1 Conceitos e princípios orçamentários",
+      "9.2 Tipos de orçamento",
+      "9.3 Técnicas de elaboração orçamentária"
      ]
     },
     {
@@ -8240,7 +8280,11 @@ const CONCURSOS_EMBUTIDOS = [
      "n": 16,
      "t": "Finanças Públicas — Créditos adicionais",
      "subs": [
-      "11.1 Conceitos, tipos, requisitos para abertura, fontes de recursos, incorporação ao orçamento."
+      "11.1 Conceitos",
+      "11.2 Tipos",
+      "11.3 Requisitos para abertura",
+      "11.4 Fontes de recursos",
+      "11.5 Incorporação ao orçamento"
      ]
     },
     {
@@ -8252,7 +8296,8 @@ const CONCURSOS_EMBUTIDOS = [
      "n": 18,
      "t": "Finanças Públicas — Crédito público",
      "subs": [
-      "13.1 Fonte alternativa de financiamento das despesas públicas; limites do crédito público."
+      "13.1 Fonte alternativa de financiamento das despesas públicas",
+      "13.2 Limites do crédito público"
      ]
     },
     {
@@ -8264,25 +8309,35 @@ const CONCURSOS_EMBUTIDOS = [
      "n": 20,
      "t": "Finanças Públicas — Política fiscal",
      "subs": [
-      "15.1 Equilíbrio orçamentário; estabilização da moeda; pleno emprego; desenvolvimento econômico; redistribuição da renda."
+      "15.1 Equilíbrio orçamentário",
+      "15.2 Estabilização da moeda",
+      "15.3 Pleno emprego",
+      "15.4 Desenvolvimento econômico",
+      "15.5 Redistribuição da renda"
      ]
     },
     {
      "n": 21,
      "t": "Finanças Públicas — Tópicos da Lei de Responsabilidade Fiscal (Lei Complementar Federal nº 101/2000 e suas alterações)",
      "subs": [
-      "16.1 Princípios, objetivos; limites para dívida; “regra de ouro” (Constituição Federal, art. 167, III); renúncia de receita; geração de despesas.",
-      "16.2 Transferências voluntárias.",
-      "16.2.1 Conceito e requisitos.",
-      "16.3 Destinação de recursos para o setor privado.",
-      "16.3.1 Requisitos e vedações."
+      "16.1 Princípios, objetivos",
+      "16.2 Limites para dívida",
+      "16.3 “Regra de ouro” (Constituição Federal, art. 167, III)",
+      "16.4 Renúncia de receita",
+      "16.5 Geração de despesas",
+      "16.2 Transferências voluntárias",
+      "16.2.1 Conceito e requisitos",
+      "16.3 Destinação de recursos para o setor privado",
+      "16.3.1 Requisitos e vedações"
      ]
     },
     {
      "n": 22,
      "t": "Finanças Públicas — Ordenador de despesa",
      "subs": [
-      "17.1 Conceito; ordenador primário; delegação de competência."
+      "17.1 Conceito",
+      "17.2 Ordenador primário",
+      "17.3 Delegação de competência"
      ]
     }
    ],
