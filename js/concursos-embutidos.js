@@ -8381,44 +8381,52 @@ const CONCURSOS_EMBUTIDOS = [
      "n": 8,
      "t": "Gerência de Projetos",
      "subs": [
-      "8.1 Conceitos.",
-      "8.2 Processos do PMBOK."
+      "8.1 Conceitos",
+      "8.2 Processos do PMBOK"
      ]
     },
     {
      "n": 9,
      "t": "Gestão de Processos de Negócio",
      "subs": [
-      "9.1 Modelagem de processos.",
-      "9.2 Técnicas de análise e modelagem de processo."
+      "9.1 Modelagem de processos",
+      "9.2 Técnicas de análise e modelagem de processo"
      ]
     },
     {
      "n": 10,
      "t": "Gerência de Serviços de TI",
      "subs": [
-      "10.1 Fundamentos da ITIL® (Versão 3)."
+      "10.1 Fundamentos da ITIL® (Versão 3)"
      ]
     },
     {
      "n": 11,
      "t": "Banco de dados",
      "subs": [
-      "11.1 Conceito: entidade, atributos, relacionamentos e cardinalidade.",
-      "11.2 Modelagem de dados relacional.",
-      "11.3 Modelagem de dados multidimensional.",
-      "11.4 Conceitos e estratégias de implantação de Data Warehouse, OLAP, Data Mining, ETL e Business Intelligence."
+      "11.1 Conceito: entidade, atributos, relacionamentos e cardinalidade",
+      "11.2 Modelagem de dados relacional",
+      "11.3 Modelagem de dados multidimensional",
+      "11.4 Conceitos e estratégias de implantação de Data Warehouse",
+      "11.5 OLAP",
+      "11.6 Data Mining",
+      "11.7 ETL",
+      "11.8 Business Intelligence"
      ]
     },
     {
      "n": 12,
      "t": "Segurança da informação",
      "subs": [
-      "12.1 Conceitos básicos.",
-      "12.2 Plano de continuidade de negócio.",
-      "12.3 Noções sobre criptografia, assinatura digital e autenticação.",
-      "12.4 Certificação digital.",
-      "12.5 Auditoria, vulnerabilidade e conformidade"
+      "12.1 Conceitos básicos",
+      "12.2 Plano de continuidade de negócio",
+      "12.3 Noções sobre criptografia",
+      "12.4 Assinatura digital",
+      "12.5 Autenticação",
+      "12.6 Certificação digital",
+      "12.7 Auditoria",
+      "12.8 Vulnerabilidade",
+      "12.9 Conformidade"
      ]
     }
    ],
@@ -8427,21 +8435,24 @@ const CONCURSOS_EMBUTIDOS = [
      "n": 1,
      "t": "Regra de três simples e composta",
      "subs": [
-      "1.1 Porcentagens."
+      "1.1 Porcentagens"
      ]
     },
     {
      "n": 2,
      "t": "Juros simples e compostos",
      "subs": [
-      "2.1 Capitalização e desconto."
+      "2.1 Capitalização",
+      "2.2 Desconto"
      ]
     },
     {
      "n": 3,
      "t": "Taxas de juros",
      "subs": [
-      "3.1 Nominal, efetiva e equivalente."
+      "3.1 Nominal",
+      "3.2 Efetiva",
+      "3.3 Equivalente"
      ]
     },
     {
@@ -8458,7 +8469,7 @@ const CONCURSOS_EMBUTIDOS = [
      "n": 6,
      "t": "Cálculo financeiro",
      "subs": [
-      "6.1 Custo efetivo de operações de financiamento, empréstimo e investimento."
+      "6.1 Custo efetivo de operações de financiamento, empréstimo e investimento"
      ]
     },
     {
@@ -8480,22 +8491,31 @@ const CONCURSOS_EMBUTIDOS = [
      "n": 10,
      "t": "Estatística: Análise exploratória de dados",
      "subs": [
-      "2.1 Gráficos, diagramas, tabelas, medidas descritivas (posição, dispersão, assimetria e curtose)."
+      "2.1 Gráficos",
+      "2.2 Diagramas",
+      "2.3 Tabelas",
+      "2.4 Medidas descritivas (posição)",
+      "2.5 Dispersão",
+      "2.6 Assimetria",
+      "2.7 Curtose"
      ]
     },
     {
      "n": 11,
      "t": "Estatística: Probabilidade",
      "subs": [
-      "3.1 Definições básicas e axiomas.",
-      "3.2 Probabilidade condicional e independência."
+      "3.1 Definições básicas e axiomas",
+      "3.2 Probabilidade condicional e independência"
      ]
     },
     {
      "n": 12,
      "t": "Estatística: Amostragem",
      "subs": [
-      "4.1 Amostragem aleatória simples, estratificada, sistemática e por conglomerados."
+      "4.1 Amostragem aleatória simples",
+      "4.2 Estratificada",
+      "4.3 Sistemática",
+      "4.4 Conglomerados"
      ]
     }
    ],
@@ -8509,18 +8529,18 @@ const CONCURSOS_EMBUTIDOS = [
      "n": 2,
      "t": "Lógica de argumentação",
      "subs": [
-      "2.1 Analogias, inferências, deduções e conclusões."
+      "2.1 Analogias, inferências, deduções e conclusões"
      ]
     },
     {
      "n": 3,
      "t": "Lógica sentencial (ou proposicional)",
      "subs": [
-      "3.1 Proposições simples e compostas.",
-      "3.2 Tabelas-verdade.",
-      "3.3 Equivalências.",
-      "3.4 Leis de De Morgan.",
-      "3.5 Diagramas lógicos."
+      "3.1 Proposições simples e compostas",
+      "3.2 Tabelas-verdade",
+      "3.3 Equivalências",
+      "3.4 Leis de De Morgan",
+      "3.5 Diagramas lógicos"
      ]
     },
     {
@@ -8749,8 +8769,18 @@ const CONCURSOS_EMBUTIDOS = [
        "n": 36,
        "t": "Auditoria na apuração da base de cálculo do ISS",
        "subs": [
-        "36.1 Auditoria na apuração da base de cálculo do ISS nos serviços de construção civil; diversões, lazer e entretenimento; propaganda e publicidade; intermediação e congêneres; informática e congêneres; setor bancário ou financeiro; locação/cessão de veículo, máquina, equipamento ou qualquer bem, mediante quantia certa e previamente estipulada ao usuário, em que seja fornecido conjuntamente motorista ou operador para a execução do serviço; saúde, assistência médica e congêneres prestados por hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros, ambulatórios, casas de repouso e de recuperação, creches, asilos e congêneres, medicina e assistência veterinária e congêneres, centros de emagrecimentos, spa e congêneres; agência de turismo.",
-        "36.2 Auditoria na apuração da base de cálculo do ISS nas prestações de serviços com aplicação de materiais, de peças e partes."
+        "36.1 Construção civil",
+        "36.2 Diversões, lazer e entretenimento",
+        "36.3 Propaganda e publicidade",
+        "36.4 Intermediação e congêneres",
+        "36.5 Informática e congêneres",
+        "36.6 Setor bancário ou financeiro",
+        "36.7 Locação/cessão de veículo, máquina, equipamento ou qualquer bem, mediante quantia certa e previamente estipulada ao usuário, em que seja fornecido conjuntamente motorista ou operador para a execução do serviço",
+        "36.8 Saúde, assistência médica e congêneres prestados por hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros, ambulatórios, casas de repouso e de recuperação, creches, asilos e congêneres",
+        "36.9 Medicina e assistência veterinária e congêneres",
+        "36.9.1 Centros de emagrecimentos, spa e congêneres",
+        "36.9.2 Agência de turismo",
+        "36.10 Auditoria na apuração da base de cálculo do ISS nas prestações de serviços com aplicação de materiais, de peças e partes"
        ]
       },
       {
@@ -8769,7 +8799,11 @@ const CONCURSOS_EMBUTIDOS = [
        "n": 1,
        "t": "Contabilidade Geral — Contabilidade",
        "subs": [
-        "1.1 Conceito, objeto, objetivos, campo de atuação e usuários da informação contábil."
+        "1.1 Conceito",
+        "1.2 Objeto",
+        "1.3 Objetivos",
+        "1.4 Campo de atuação",
+        "1.5 Usuários da informação contábil"
        ]
       },
       {
@@ -8796,7 +8830,10 @@ const CONCURSOS_EMBUTIDOS = [
        "n": 6,
        "t": "Contabilidade Geral — Variação do patrimônio líquido",
        "subs": [
-        "6.1 Receita, despesa, ganhos e perdas."
+        "6.1 Receita",
+        "6.2 Despesa",
+        "6.3 Ganhos",
+        "6.4 Perdas"
        ]
       },
       {
@@ -8808,42 +8845,55 @@ const CONCURSOS_EMBUTIDOS = [
        "n": 8,
        "t": "Contabilidade Geral — Regimes de apuração",
        "subs": [
-        "8.1 Caixa e competência."
+        "8.1 Caixa",
+        "8.2 Competência"
        ]
       },
       {
        "n": 9,
        "t": "Contabilidade Geral — Escrituração contábil",
        "subs": [
-        "9.1 Lançamentos contábeis; contas patrimoniais, resultado."
+        "9.1 Lançamentos contábeis",
+        "9.2 Contas patrimoniais",
+        "9.3 Resultado"
        ]
       },
       {
        "n": 10,
        "t": "Contabilidade Geral — Fatos contábeis",
        "subs": [
-        "10.1 Permutativos, modificativos e mistos."
+        "10.1 Permutativos",
+        "10.2 Modificativos",
+        "10.3 Mistos"
        ]
       },
       {
        "n": 11,
        "t": "Contabilidade Geral — Itens Patrimoniais",
        "subs": [
-        "11.1 Conteúdo, conceitos, estrutura, formas de avaliação e classificação dos itens patrimoniais do ativo, do passivo e do patrimônio líquido."
+        "11.1 Conteúdo",
+        "11.2 Conceitos",
+        "11.3 Estrutura",
+        "11.4 Formas de avaliação e classificação dos itens patrimoniais do ativo, do passivo e do patrimônio líquido"
        ]
       },
       {
        "n": 12,
        "t": "Contabilidade Geral — Demonstrações contábeis",
        "subs": [
-        "12.1 Balanço patrimonial, demonstração do resultado do exercício, demonstração de lucros ou prejuízos acumulados, demonstração das mutações do patrimônio líquido, demonstração dos fluxos de caixa e demonstração do valor adicionado."
+        "12.1 Balanço patrimonial",
+        "12.2 Demonstração do resultado do exercício",
+        "12.3 Demonstração de lucros ou prejuízos acumulados",
+        "12.4 Demonstração das mutações do patrimônio líquido",
+        "12.5 Demonstração dos fluxos de caixa",
+        "12.6 Demonstração do valor adicionado"
        ]
       },
       {
        "n": 13,
        "t": "Contabilidade Geral — Notas explicativas às demonstrações contábeis",
        "subs": [
-        "13.1 Conteúdo, forma de apresentação e exigências legais de informações."
+        "13.1 Conteúdo, forma de apresentação e exigências legais de informações"
        ]
       },
       {
@@ -8855,7 +8905,7 @@ const CONCURSOS_EMBUTIDOS = [
        "n": 15,
        "t": "Contabilidade Geral — Estoques",
        "subs": [
-        "15.1 Tipos de inventários, critérios e métodos de avaliação."
+        "15.1 Tipos de inventários, critérios e métodos de avaliação"
        ]
       },
       {
@@ -8877,14 +8927,14 @@ const CONCURSOS_EMBUTIDOS = [
        "n": 19,
        "t": "Contabilidade De Custos — Apropriação dos custos à produção",
        "subs": [
-        "3.1 Conceito e critérios de atribuição dos custos."
+        "3.1 Conceito e critérios de atribuição dos custos"
        ]
       },
       {
        "n": 20,
        "t": "Contabilidade De Custos — Departamentalização",
        "subs": [
-        "4.1 Conceito, tratamento contábil, forma de apropriação e impacto no custo do produto."
+        "4.1 Conceito, tratamento contábil, forma de apropriação e impacto no custo do produto"
        ]
       },
       {
@@ -8906,8 +8956,8 @@ const CONCURSOS_EMBUTIDOS = [
        "n": 24,
        "t": "Contabilidade De Custos — Tipos de produção",
        "subs": [
-        "8.1 Conceito, aplicabilidade, tratamento contábil e apropriação dos custos.",
-        "8.2 Produção por ordem, produção contínua, produção conjunta."
+        "8.1 Conceito, aplicabilidade, tratamento contábil e apropriação dos custos",
+        "8.2 Produção por ordem, produção contínua, produção conjunta"
        ]
       },
       {
@@ -8924,28 +8974,28 @@ const CONCURSOS_EMBUTIDOS = [
        "n": 27,
        "t": "Contabilidade De Custos — Custos estimados",
        "subs": [
-        "11.1 Conceito, tratamento contábil, análise das variações."
+        "11.1 Conceito, tratamento contábil, análise das variações"
        ]
       },
       {
        "n": 28,
        "t": "Contabilidade De Custos — Custos controláveis",
        "subs": [
-        "12.1 Conceito, tratamento contábil e aplicação."
+        "12.1 Conceito, tratamento contábil e aplicação"
        ]
       },
       {
        "n": 29,
        "t": "Contabilidade De Custos — Custo padrão",
        "subs": [
-        "13.1 Conceito, tratamento contábil, aplicação e análises das variações."
+        "13.1 Conceito, tratamento contábil, aplicação e análises das variações"
        ]
       },
       {
        "n": 30,
        "t": "Contabilidade De Custos — Margem de contribuição",
        "subs": [
-        "14.1 Conceito, cálculos e aplicação."
+        "14.1 Conceito, cálculos e aplicação"
        ]
       },
       {
@@ -9255,17 +9305,22 @@ const CONCURSOS_EMBUTIDOS = [
        "n": 4,
        "t": "Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunic",
        "subs": [
-        "4.1 Lei Distrital nº 1.254/1996 e suas alterações (Lei do ICMS no DF), Lei Kandir (Lei Federal nº 87/1996 e suas alterações).",
-        "4.2 Lei Distrital nº 5.005/2012 e suas alterações (Regime Especial de tributação do ICMS nas operações realizadas por contribuinte industrial, atacadista e distribuidor).",
-        "4.3 Decreto Distrital nº 18.955/1997 e seus anexos e suas alterações (Regulamento do ICMS - RICMS)."
+        "4.1 Lei Distrital nº 1.254/1996 e suas alterações (Lei do ICMS no DF)",
+        "4.2 Lei Kandir (Lei Federal nº 87/1996 e suas alterações)",
+        "4.3 Lei Distrital nº 5.005/2012 e suas alterações (Regime Especial de tributação do ICMS nas operações realizadas por contribuinte industrial, atacadista e distribuidor)",
+        "4.4 Decreto Distrital nº 18.955/1997 e seus anexos e suas alterações (Regulamento do ICMS - RICMS)"
        ]
       },
       {
        "n": 5,
        "t": "Imposto Sobre Serviços de Qualquer Natureza (ISS)",
        "subs": [
-        "5.1 Lei Complementar Federal nº 116/2003 e suas alterações (Lei do ISS), Lei Complementar Federal nº 157/2016, Lei Complementar Distrital nº 687/2003 e suas alterações, Lei Complementar Distrital nº 937/2017 e suas alterações, Decreto-Lei nº 82/1966 e suas alterações aplicável por força Art. 70, inciso II, da Lei Complementar Distrital nº 4/1994 e suas alterações).",
-        "5.2 Decreto Distrital nº 25.508/2005 (regulamenta o Imposto sobre Serviços de qualquer natureza - ISS)."
+        "5.1 Lei Complementar Federal nº 116/2003 e suas alterações (Lei do ISS)",
+        "5.2 Lei Complementar Federal nº 157/2016",
+        "5.3 Lei Complementar Distrital nº 687/2003 e suas alterações",
+        "5.4 Lei Complementar Distrital nº 937/2017 e suas alterações",
+        "5.5 Decreto-Lei nº 82/1966 e suas alterações aplicável por força Art. 70, inciso II, da Lei Complementar Distrital nº 4/1994 e suas alterações",
+        "5.6 Decreto Distrital nº 25.508/2005 (regulamenta o Imposto sobre Serviços de qualquer natureza - ISS)"
        ]
       },
       {
@@ -9329,22 +9384,47 @@ const CONCURSOS_EMBUTIDOS = [
       },
       {
        "n": 15,
-       "t": "Lei Complementar Federal nº 24/1975 (Concessão ou Revogação de Benefícios e Incentivos Fiscais do ICMS), Lei Complementar Federal nº 160/2017 e suas a",
+       "t": "Lei Complementar Federal nº 24/1975",
        "subs": []
       },
       {
        "n": 16,
-       "t": "Lei Complementar Federal nº 123/2006 e suas alterações (Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte - Simples Nacional)",
+       "t": "Lei Complementar Federal nº 160/2017",
        "subs": []
       },
       {
        "n": 17,
+       "t": "Lei Distrital nº 6.225/2018",
+       "subs": []
+      },
+      {
+       "n": 18,
+       "t": "Decreto Distrital nº 39.753/2019",
+       "subs": []
+      },
+      {
+       "n": 19,
+       "t": "Decreto Distrital nº 39.803/2019",
+       "subs": []
+      },
+      {
+       "n": 20,
+       "t": "Decreto Distrital nº 39.828/2019",
+       "subs": []
+      },
+      {
+       "n": 21,
+       "t": "Lei Complementar Federal nº 123/2006",
+       "subs": []
+      },
+      {
+       "n": 22,
        "t": "Legislação Diversa",
        "subs": [
-        "17.1 Lei Complementar Distrital nº 53/1997 (Equipamento Emissor de Cupom Fiscal – ECF).",
-        "17.2 Ajuste SINIEF nº 07/2005 (Nota Fiscal Eletrônica - NF-e).",
-        "17.3 Decreto Distrital nº 26.529/2006 e Portaria SEF nº 210/2006 (Livro Fiscal Eletrônico).",
-        "17.4 Lei Federal nº 9.784/1999 e suas alterações, aplicável no Distrito Federal por força da Lei Distrital nº 2.834/2001 e suas alterações. André Clemente Lara de Oliveira Secretário de Economia do Distrito Federal"
+        "22.1 Lei Complementar Distrital nº 53/1997 (Equipamento Emissor de Cupom Fiscal – ECF)",
+        "22.2 Ajuste SINIEF nº 07/2005 (Nota Fiscal Eletrônica - NF-e)",
+        "22.3 Decreto Distrital nº 26.529/2006 e Portaria SEF nº 210/2006 (Livro Fiscal Eletrônico)",
+        "22.4 Lei Federal nº 9.784/1999 e suas alterações, aplicável no Distrito Federal por força da Lei Distrital nº 2.834/2001 e suas alterações"
        ]
       }
      ]
