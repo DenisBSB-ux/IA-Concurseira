@@ -950,6 +950,7 @@ function apostilaDesenhar(){
     c.innerHTML = atuAviso + x.lei.map((p,i)=>`<p class="${i===0 ? 'lei-art' : 'lei-inc'}${ehAlvo(p,i) ? ' lei-alvo' : ''}">${ehAlvo(p,i) && kwQ.length ? leiDestacarTermos(p, kwQ) : esc(p)}</p>`).join('')
       + (x.peg ? `<div class="lei-peg"><strong>⚠️ Pegadinha provável.</strong> ${esc(x.peg)}</div>` : '')
       + `<p class="lei-nota">${esc(x.doutrina.titulo)}. Síntese própria; fontes: ` + x.doutrina.fontes.map(f=> f[1] ? `<a href="${esc(f[1])}" target="_blank" rel="noopener">${esc(f[0])}</a>` : esc(f[0])).join(' · ') + `.</p>`;
+    try{ if(typeof apedAplicarNoPopup==='function') apedAplicarNoPopup(c, x, ehAlvo); }catch(_){}
     c.scrollTop = 0; const centrar = ()=>{ const al = c.querySelector('.lei-alvo'); if(al) c.scrollTop += al.getBoundingClientRect().top - c.getBoundingClientRect().top - 60; }; centrar(); requestAnimationFrame(centrar); return;
   }
   document.getElementById('lei-titulo').textContent = `Apostila · ${x.titulo}`;
