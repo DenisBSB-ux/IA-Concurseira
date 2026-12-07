@@ -613,7 +613,11 @@ const DOUTRINA_CP = {
      "Custos finalísticos (atividades ligadas à missão institucional) × custos de suporte (apoiam as atividades finalísticas). Custo controlável: o gestor influencia o consumo; não controlável: não pode ser atribuído a um gestor do nível.",
      "Macete: Quatro métodos: direto, variável, absorção parcial e absorção integral (pleno). ABC é técnica."
     ],
-    "peg": "A banca lista ABC, custo-meta ou custo-padrão como \"métodos principais\", ou diz que o ABC é obrigatório."
+    "peg": "A banca lista ABC, custo-meta ou custo-padrão como \"métodos principais\", ou diz que o ABC é obrigatório.",
+    "atu": {
+     "d": "2026-12-07",
+     "m": "NBC TSP 34 (vigente desde 1/1/2024) substituiu a NBC T 16.11"
+    }
    }
   ],
   "fontes": [
@@ -637,7 +641,11 @@ const DOUTRINA_CP = {
      "O Decreto-Lei 200/1967 (art. 79) determina que a contabilidade apure custos dos serviços, de modo a evidenciar os resultados da gestão. A Lei 4.320/1964 organiza a contabilidade para permitir a determinação dos custos dos serviços industriais (art. 85) e exige contabilidade especial para os serviços públicos industriais (art. 99).",
      "A NBC TSP 34 – Custos no Setor Público (aprovada em 18/11/2021; aplicável a partir de 1º/1/2024) revogou a NBC T 16.11 (SICSP): trata o sistema de custos como instrumento de governança pública e de uso gerencial."
     ],
-    "peg": "A banca diz que a custos é exigência só do setor privado, ou que a LRF dispensa a LDO de tratar custos."
+    "peg": "A banca diz que a custos é exigência só do setor privado, ou que a LRF dispensa a LDO de tratar custos.",
+    "atu": {
+     "d": "2026-12-07",
+     "m": "NBC TSP 34 revogou a NBC T 16.11"
+    }
    }
   ],
   "fontes": [
@@ -663,7 +671,11 @@ const DOUTRINA_CP = {
      "O sistema de informação deve integrar bases de dados (folha, patrimônio), podendo usar planilhas, desde que haja conformidade e rastreabilidade; o porte da entidade não justifica ausência de modelo de custos. A geração da informação é atribuição do profissional da contabilidade.",
      "Macete: Sistema de custos = modelo + sistema de informação + funções e responsabilidades. Custo se apura por competência, no momento do consumo."
     ],
-    "peg": "A banca diz que o custo segue a execução orçamentária (empenho), que o porte dispensa o sistema ou que o ABC é obrigatório."
+    "peg": "A banca diz que o custo segue a execução orçamentária (empenho), que o porte dispensa o sistema ou que o ABC é obrigatório.",
+    "atu": {
+     "d": "2026-12-07",
+     "m": "NBC TSP 34 substituiu a NBC T 16.11"
+    }
    }
   ],
   "fontes": [
@@ -688,7 +700,11 @@ const DOUTRINA_CP = {
      "Divulgação: recomenda-se relatório de custos em base regular, com periodicidade mínima anual. Os relatórios vêm acompanhados de notas explicativas sobre o modelo (objetos, método de custeio, bases de mensuração), fatores de desempenho e predições; também sobre uso de base não contábil, mudanças de critérios e seus impactos.",
      "Perdas (redução a valor recuperável, indenizações, catástrofes) não são atribuídas aos objetos de custo. A alocação de indiretos deve ser dispensada quando for arbitrária."
     ],
-    "peg": "A banca troca representação fidedigna por \"confiabilidade\", inclui atributos da norma revogada (valor social, granularidade) ou diz que o relatório de custos é trimestral obrigatório."
+    "peg": "A banca troca representação fidedigna por \"confiabilidade\", inclui atributos da norma revogada (valor social, granularidade) ou diz que o relatório de custos é trimestral obrigatório.",
+    "atu": {
+     "d": "2026-12-07",
+     "m": "NBC TSP 34 substituiu os atributos da NBC T 16.11"
+    }
    }
   ],
   "fontes": [
@@ -714,7 +730,11 @@ const DOUTRINA_CP = {
      "Recursos consumidos sem desembolso (doações, servidores ou prédios cedidos) são atribuídos ao objeto de custo.",
      "Macete: Perda: anormal e imprevisível. Custo = consumo de recursos; gasto = dispêndio de ativo ou criação de passivo."
     ],
-    "peg": "A banca diz que o recurso cedido (prédio cedido) não gera custo, ou define perda como gasto voluntário."
+    "peg": "A banca diz que o recurso cedido (prédio cedido) não gera custo, ou define perda como gasto voluntário.",
+    "atu": {
+     "d": "2026-12-07",
+     "m": "NBC TSP 34 substituiu a NBC T 16.11"
+    }
    }
   ],
   "fontes": [
@@ -881,7 +901,11 @@ const DOUTRINA_CP = {
      "Não envolvem caixa (e ficam de fora): depreciação, doação de bens, provisões, reavaliação. Aquisição de ativo por financiamento direto do fornecedor é transação sem fluxo.",
      "Macete: DFC: operacional, investimento, financiamento. Método direto no setor público."
     ],
-    "peg": "A banca inclui depreciação ou doação como fluxo, ou diz que o método do MCASP é o indireto."
+    "peg": "A banca inclui depreciação ou doação como fluxo, ou diz que o método do MCASP é o indireto.",
+    "atu": {
+     "d": "2026-12-07",
+     "m": "MCASP 11ª ed.: método direto; NBC TSP 12 admite direto ou indireto"
+    }
    }
   ],
   "fontes": [
@@ -905,7 +929,11 @@ const DOUTRINA_CP = {
      "Ela conecta a DVP (resultado do período) ao BP (saldo do PL) e mostra ajustes de exercícios anteriores e mudanças de políticas contábeis.",
      "No MCASP, a DMPL é obrigatória para as empresas estatais dependentes constituídas sob a forma de sociedades anônimas e facultativa para os demais órgãos e entidades dos entes da Federação."
     ],
-    "peg": "A banca diz que a DMPL evidencia o fluxo de caixa ou o resultado orçamentário."
+    "peg": "A banca diz que a DMPL evidencia o fluxo de caixa ou o resultado orçamentário.",
+    "atu": {
+     "d": "2026-12-07",
+     "m": "MCASP: obrigatória só para estatais dependentes S.A.; facultativa aos demais"
+    }
    }
   ],
   "fontes": [

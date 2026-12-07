@@ -946,7 +946,8 @@ function apostilaDesenhar(){
       if(mx>=2){ const lim = Math.max(2, Math.ceil(mx*0.7)); const ok = new Set(); sc.forEach((v,i)=>{ if(v>=lim) ok.add(i); }); ehAlvo = (p,i)=> ok.has(i); }
     }
     if(x.lei.some((p,i)=>ehAlvo(p,i))) c.classList.add('lei-com-alvo');
-    c.innerHTML = x.lei.map((p,i)=>`<p class="${i===0 ? 'lei-art' : 'lei-inc'}${ehAlvo(p,i) ? ' lei-alvo' : ''}">${ehAlvo(p,i) && kwQ.length ? leiDestacarTermos(p, kwQ) : esc(p)}</p>`).join('')
+    const atuAviso = (()=>{ try{ if(!x.atu) return ''; const dias = (Date.now() - new Date(x.atu.d+'T12:00:00').getTime())/864e5; if(!(dias>=0 && dias<=90)) return ''; const [aa,mm,dd] = x.atu.d.split('-'); return `<div class="lei-peg"><strong>⚠️ Atualizado em ${dd}/${mm}/${aa}.</strong> ${esc(x.atu.m||'')}</div>`; }catch(_){ return ''; } })();
+    c.innerHTML = atuAviso + x.lei.map((p,i)=>`<p class="${i===0 ? 'lei-art' : 'lei-inc'}${ehAlvo(p,i) ? ' lei-alvo' : ''}">${ehAlvo(p,i) && kwQ.length ? leiDestacarTermos(p, kwQ) : esc(p)}</p>`).join('')
       + (x.peg ? `<div class="lei-peg"><strong>⚠️ Pegadinha provável.</strong> ${esc(x.peg)}</div>` : '')
       + `<p class="lei-nota">${esc(x.doutrina.titulo)}. Síntese própria; fontes: ` + x.doutrina.fontes.map(f=> f[1] ? `<a href="${esc(f[1])}" target="_blank" rel="noopener">${esc(f[0])}</a>` : esc(f[0])).join(' · ') + `.</p>`;
     c.scrollTop = 0; const centrar = ()=>{ const al = c.querySelector('.lei-alvo'); if(al) c.scrollTop += al.getBoundingClientRect().top - c.getBoundingClientRect().top - 60; }; centrar(); requestAnimationFrame(centrar); return;
