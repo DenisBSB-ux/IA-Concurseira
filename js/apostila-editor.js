@@ -53,10 +53,11 @@ async function apedNuvem(acao, html){
 
 function apedBarra(){
   const b = (a, t, h) => `<button type="button" class="aped-bt" data-aped="${a}" title="${t}">${h}</button>`;
-  const cores = ['#fff3b0', '#c8f7c5', '#bfe3ff', '#ffd1dc'].map(c => `<button type="button" class="aped-bt aped-cor" data-aped="destaque" data-cor="${c}" style="background:${c}" title="Destacar"></button>`).join('');
+  const paleta = ['#fff3b0','#ffe066','#ffd54f','#ffb74d','#ff8a65','#ef9a9a','#ffd1dc','#f48fb1','#ce93d8','#b39ddb','#9fa8da','#bfe3ff','#81d4fa','#80deea','#a5d6a7','#c8f7c5','#e6ee9c','#d7ccc8','#cfd8dc','#ffffff'];
+  const cores = `<span class="aped-pal-wrap"><button type="button" class="aped-bt" data-aped="paleta" title="Escolher a cor do destaque">🎨 Destaque ▾</button><div class="aped-pal" id="aped-pal" hidden>${paleta.map(c => `<button type="button" class="aped-cor" data-aped="destaque" data-cor="${c}" style="background:${c}" title="${c}" aria-label="Cor ${c}"></button>`).join('')}</div></span>`;
   return `<div class="aped-barra" role="toolbar" aria-label="Edição do texto">
     ${b('bold', 'Negrito', '<b>B</b>')}${b('italic', 'Itálico', '<i>I</i>')}${b('underline', 'Sublinhado', '<u>U</u>')}${b('strike', 'Tachado', '<s>S</s>')}
-    <span class="aped-sep"></span>${cores}<label class="aped-livre" title="Escolher outra cor de destaque: selecione o texto e escolha a cor">🎨 Cor do destaque <input type="color" data-aped="destaque-livre" class="aped-cor-in" value="#ffe066"></label>${b('semdestaque', 'Remover destaque', '⌫ Destaque')}
+    <span class="aped-sep"></span>${cores}${b('semdestaque', 'Remover destaque', '⌫ Destaque')}
     <span class="aped-sep"></span>
     <select data-aped="tamanho" class="aped-sel" title="Tamanho do trecho selecionado"><option value="">Tamanho</option>${[11, 12, 13, 14, 15, 16, 18, 20, 22, 24].map(n => `<option value="${n}">${n}</option>`).join('')}</select>
     <input type="color" data-aped="cor" class="aped-cor-in" value="#d9534f" title="Cor do texto">
@@ -104,7 +105,8 @@ async function apedAcao(el){
   const a = el.dataset.aped; const c = apedCorpo(); if(!c && a !== 'verpdf') return;
   const cmd = (x, v) => { c.focus(); document.execCommand(x, false, v); APED.sujo = true; };
   if(a === 'bold') return cmd('bold'); if(a === 'italic') return cmd('italic'); if(a === 'underline') return cmd('underline'); if(a === 'strike') return cmd('strikeThrough');
-  if(a === 'destaque'){ try{ cmd('hiliteColor', el.dataset.cor); }catch(_){ cmd('backColor', el.dataset.cor); } return; }
+  if(a === 'paleta'){ const p = document.getElementById('aped-pal'); if(p) p.hidden = !p.hidden; return; }
+  if(a === 'destaque'){ apedRestaurarSel(); try{ cmd('hiliteColor', el.dataset.cor); }catch(_){ cmd('backColor', el.dataset.cor); } const p = document.getElementById('aped-pal'); if(p) p.hidden = true; return; }
   if(a === 'semdestaque'){ try{ cmd('hiliteColor', 'transparent'); }catch(_){ cmd('backColor', 'transparent'); } return; }
   if(a === 'ul') return cmd('insertUnorderedList'); if(a === 'ol') return cmd('insertOrderedList'); if(a === 'undo') return cmd('undo'); if(a === 'redo') return cmd('redo'); if(a === 'limpar') return cmd('removeFormat');
   if(a === 'buscar'){ const q = (document.querySelector('.aped-busca') || {}).value; if(!q) return; if(!window.find(q, false, false, true)) apedMsg('Não encontrado.'); return; }
@@ -197,3 +199,5 @@ async function apedBaixarPdf(){
   try{ await html2pdf().set({ margin: [12, 10, 14, 10], filename: nome, image: { type: 'jpeg', quality: 0.85 }, html2canvas: { scale: 1.5, useCORS: true }, jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }, pagebreak: { mode: ['css', 'legacy'], avoid: ['tr', 'blockquote', 'h2', 'h3'] } }).from(doc).save(); apedMsg('PDF baixado.'); }
   catch(e){ console.warn(e); apedMsg('Falhou ao gerar o PDF: abrindo a impressão.'); apedImprimir(); }
 }
+
+document.addEventListener('click', e => { const p = document.getElementById('aped-pal'); if(p && !p.hidden && !(e.target.closest && e.target.closest('.aped-pal-wrap'))) p.hidden = true; });
