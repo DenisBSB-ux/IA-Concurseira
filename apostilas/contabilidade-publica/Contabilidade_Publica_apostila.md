@@ -429,6 +429,8 @@
 
 ### 9.1.1 Classificação e métodos de custeio (NBC TSP 34)
 
+⚠️ **Atualizado em 07/12/2026:** NBC TSP 34 (vigente desde 1/1/2024) substituiu a NBC T 16.11
+
 - Custo direto é identificado e apropriado direta e objetivamente ao objeto de custo; indireto não pode ser assim apropriado e é alocado por direcionadores de custos ou, em última instância, por bases de rateio razoáveis e consistentes. Custo fixo não varia na proporção do volume, mantendo-se constante em intervalo relevante; variável oscila de forma proporcional ao volume.
 - Métodos de custeio (NBC TSP 34): direto, variável, por absorção parcial e por absorção integral (pleno). O ABC é técnica de rastreamento dos indiretos, usada para operacionalizar a absorção parcial ou integral; a norma o encoraja, mas não obriga. Em estágios iniciais recomenda-se o custeio direto.
 - Sistemas de acumulação: por ordem de serviço ou produção (especificações predeterminadas, duração limitada; obras e projetos) e contínua (demandas continuadas, período a período).
@@ -452,6 +454,8 @@
 
 ### 9.2.1 Base legal do sistema de custos
 
+⚠️ **Atualizado em 07/12/2026:** NBC TSP 34 revogou a NBC T 16.11
+
 - A Lei de Responsabilidade Fiscal (art. 50, § 3º) manda a administração pública manter sistema de custos que permita a avaliação e o acompanhamento da gestão orçamentária, financeira e patrimonial. A LDO (LRF, art. 4º, I, "e") traz normas de controle de custos e avaliação de resultados dos programas financiados com o orçamento.
 - O Decreto-Lei 200/1967 (art. 79) determina que a contabilidade apure custos dos serviços, de modo a evidenciar os resultados da gestão. A Lei 4.320/1964 organiza a contabilidade para permitir a determinação dos custos dos serviços industriais (art. 85) e exige contabilidade especial para os serviços públicos industriais (art. 99).
 - A NBC TSP 34 – Custos no Setor Público (aprovada em 18/11/2021; aplicável a partir de 1º/1/2024) revogou a NBC T 16.11 (SICSP): trata o sistema de custos como instrumento de governança pública e de uso gerencial.
@@ -461,6 +465,8 @@
 ## 9.3. Sistema de custos: Ambiente da informação de custos
 
 ### 9.3.1 Sistema de custos, modelo e sistema de informação (NBC TSP 34)
+
+⚠️ **Atualizado em 07/12/2026:** NBC TSP 34 substituiu a NBC T 16.11
 
 - O sistema de custos compreende o modelo de gerenciamento de custos, o sistema de informação de custos e a definição de funções e responsabilidades organizacionais, como instrumento de governança pública. O modelo reúne diretrizes, escopo, objetos de custo, sistema de acumulação, método de custeio e bases de mensuração.
 - Cada entidade deve identificar, acumular e relatar os custos dos objetos em base regular, por meio de sistema de custos. O custo do período é apurado pelo regime de competência, independentemente da execução orçamentária (o que determina o custo é o momento do consumo).
@@ -475,6 +481,8 @@
 
 ### 9.4.1 Características qualitativas e evidenciação (NBC TSP 34)
 
+⚠️ **Atualizado em 07/12/2026:** NBC TSP 34 substituiu os atributos da NBC T 16.11
+
 - As características qualitativas da informação de custos são as da Estrutura Conceitual: relevância, representação fidedigna, compreensibilidade, tempestividade, comparabilidade e verificabilidade. As restrições são materialidade, custo-benefício e equilíbrio entre as características.
 - Comparabilidade: exige uso consistente do mesmo modelo de gerenciamento de custos no tempo e entre entidades; o método de custeio, uma vez adotado, é usado de forma consistente, e mudanças têm de ser documentadas e explicadas. A informação deve ser rastreável até a fonte; refinamentos desnecessários devem ser evitados.
 - Divulgação: recomenda-se relatório de custos em base regular, com periodicidade mínima anual. Os relatórios vêm acompanhados de notas explicativas sobre o modelo (objetos, método de custeio, bases de mensuração), fatores de desempenho e predições; também sobre uso de base não contábil, mudanças de critérios e seus impactos.
@@ -485,6 +493,8 @@
 ## 9.5. Sistema de custos: Terminologia de custos
 
 ### 9.5.1 Terminologia (NBC TSP 34)
+
+⚠️ **Atualizado em 07/12/2026:** NBC TSP 34 substituiu a NBC T 16.11
 
 - Gasto: dispêndio de um ativo ou criação de um passivo, estando ou não relacionado à obtenção de bem ou serviço. Desembolso: o pagamento resultante do gasto. Investimento: bens ou direitos reconhecidos no ativo pelos benefícios futuros esperados. Custo: consumo ou utilização de recursos para a geração de bens ou serviços.
 - Perda: consumo ou utilização de recursos de forma anormal e imprevisível, que não contribui para a geração de bens e serviços. Recursos: insumos à disposição da entidade (força de trabalho, serviços de terceiros, materiais, equipamentos). Valor público: produtos e resultados gerados pelas atividades da entidade que atendem ao interesse público.
@@ -613,6 +623,8 @@
 
 ### 11.5.1 DFC (NBC TSP 12)
 
+⚠️ **Atualizado em 07/12/2026:** MCASP 11ª ed.: método direto; NBC TSP 12 admite direto ou indireto
+
 - A DFC evidencia as alterações no caixa e equivalentes de caixa, no período, por três fluxos: operacionais, de investimento e de financiamento. O MCASP (11ª ed.) manda elaborar a DFC pelo método direto (ingressos e pagamentos brutos), obrigatório para todos os entes; a NBC TSP 12 admite direto ou indireto.
 - Operacionais: atividades que determinam o resultado (receitas, transferências, pessoal, custeio, juros). Investimento: aquisição e alienação de ativos não circulantes (imobilizado, investimentos). Financiamento: captação e amortização de empréstimos e financiamentos, com impacto no passivo e no PL.
 - Equivalentes de caixa: investimentos de curto prazo, alta liquidez, prontamente conversíveis em valor conhecido e com insignificante risco de mudança de valor. O saldo de caixa e equivalentes inicial mais a variação do período iguala o saldo final.
@@ -633,6 +645,8 @@
 ## 11.6. Demonstrações contábeis: Demonstração das Mutações do Patrimônio Líquido
 
 ### 11.6.1 DMPL
+
+⚠️ **Atualizado em 07/12/2026:** MCASP: obrigatória só para estatais dependentes S.A.; facultativa aos demais
 
 - A DMPL evidencia a movimentação das contas do patrimônio líquido no período: saldo inicial, ajustes, resultado do período, aumentos e reduções, saldo final, em colunas (patrimônio ou capital social, reservas, ajustes de avaliação, resultados acumulados etc.).
 - Ela conecta a DVP (resultado do período) ao BP (saldo do PL) e mostra ajustes de exercícios anteriores e mudanças de políticas contábeis.

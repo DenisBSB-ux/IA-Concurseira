@@ -7,6 +7,11 @@ Uso: python3 tools/gerar_apostila_cp.py"""
 import re, os, json, datetime, unicodedata, importlib.util
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); HOJE = datetime.date.today().isoformat()
 spec = importlib.util.spec_from_file_location('d', os.path.join(RAIZ, 'tools', 'apostila_cp_dados.py')); d = importlib.util.module_from_spec(spec); spec.loader.exec_module(d)
+import datetime
+def recente(s_):
+    try: return (datetime.date.today() - datetime.date.fromisoformat(s_['atualizado'])).days <= 90
+    except Exception: return False
+def fdata(d): a, m, dd = d.split('-'); return f'{dd}/{m}/{a}'
 def norm(x): return ''.join(c for c in unicodedata.normalize('NFD', x.lower()) if unicodedata.category(c) != 'Mn')
 def slug(x): return re.sub(r'[^a-z0-9]+', '-', norm(x)).strip('-')[:48]
 def plano(t, manter=False):
@@ -56,7 +61,7 @@ if f"  '{SLUG}':" in s: s = re.sub(rf"  '{SLUG}': \{{[^\n]*\}}", lin, s, count=1
 else: s = s.replace("  'constitucional': {", lin + ",\n  'constitucional': {", 1)
 open(tb, 'w', encoding='utf-8').write(s)
 # ---- 2) pop-up 📖 ----
-js = {k: {'titulo': f['titulo'], 'secs': [{'titulo': s_['titulo'], 'lei': [plano(x) for x in s_['lei']] + ([ 'Macete: ' + plano(s_['macete']) ] if s_.get('macete') else []), **({'peg': plano(s_['peg'])} if s_.get('peg') else {}), **({'chaves': d.CHAVES[(k, j_)]} if (k, j_) in d.CHAVES else {})} for j_, s_ in enumerate(f['secs'])], 'fontes': [[r, u] for r, u in FONTES[:2]]} for k, f in d.F.items()}
+js = {k: {'titulo': f['titulo'], 'secs': [{'titulo': s_['titulo'], 'lei': [plano(x) for x in s_['lei']] + ([ 'Macete: ' + plano(s_['macete']) ] if s_.get('macete') else []), **({'peg': plano(s_['peg'])} if s_.get('peg') else {}), **({'atu': {'d': s_['atualizado'], 'm': s_.get('motivo','')}} if s_.get('atualizado') else {}), **({'chaves': d.CHAVES[(k, j_)]} if (k, j_) in d.CHAVES else {})} for j_, s_ in enumerate(f['secs'])], 'fontes': [[r, u] for r, u in FONTES[:2]]} for k, f in d.F.items()}
 open(os.path.join(RAIZ, 'js', 'doutrina-cp.js'), 'w', encoding='utf-8').write('/* Doutrina de Contabilidade Pública (edital SEEC): apostila própria pelos assuntos da lista (gerada por tools/gerar_apostila_cp.py a partir de tools/apostila_cp_dados.py).\n   Carregado só ao abrir o pop-up (o mapa assunto -> ficha fica em js/teoria.js, bloco CP_BLOCO). */\nconst DOUTRINA_CP = ' + json.dumps(js, ensure_ascii=False, indent=1) + ';\n')
 titulos = {k: f['titulo'] for k, f in d.F.items()}
 bloco = '''/* CP_BLOCO:INI (gerado por tools/gerar_apostila_cp.py) */
@@ -160,6 +165,7 @@ for n, t, fs in d.EDITAL:
         for j, s_ in enumerate(d.F[k]['secs']):
             if sj is not None and j not in sj: continue
             m += 1; bl = [Paragraph(f'{n}.{m} {s_["titulo"]}', st['h2'])]
+            if recente(s_): bl.insert(1, Paragraph(f'⚠️ <b>Atualizado em {fdata(s_["atualizado"])}:</b> {s_.get("motivo","")}', st['txt']))
             for jj, x in enumerate(s_['lei']): bl.append(Paragraph(('' if jj == 0 else '•&nbsp; ') + rich(x), st['txt'] if jj == 0 else ParagraphStyle('li', parent=st['txt'], leftIndent=10, firstLineIndent=-8)))
             E += [KeepTogether(bl[:2])] + bl[2:]
             for tb_ in s_.get('tabelas', []): E += [Paragraph(tb_['titulo'], st['tt']), tabela(tb_), Spacer(1, 4)]
@@ -175,7 +181,7 @@ for n, t, fs in d.EDITAL:
         k, sj = refs(f)
         for j, s_ in enumerate(d.F[k]['secs']):
             if sj is not None and j not in sj: continue
-            m += 1; L += [f'### {n}.{m} {s_["titulo"]}', ''] + [f'- {plano(x)}' for x in s_['lei']] + ['']
+            m += 1; L += [f'### {n}.{m} {s_["titulo"]}', ''] + ([f'⚠️ **Atualizado em {fdata(s_["atualizado"])}:** {s_.get("motivo","")}', ''] if recente(s_) else []) + [f'- {plano(x)}' for x in s_['lei']] + ['']
             for tb_ in s_.get('tabelas', []): L += [f'**{tb_["titulo"]}**', '', '| ' + ' | '.join(tb_['cab']) + ' |', '|' + '---|' * len(tb_['cab'])] + ['| ' + ' | '.join(plano(x) for x in l) + ' |' for l in tb_['linhas']] + ['']
             if s_.get('macete'): L += [f'> Macete: {plano(s_["macete"])}', '']
             if s_.get('peg'): L += [f'> Pegadinha: {plano(s_["peg"])}', '']

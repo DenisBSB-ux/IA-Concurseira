@@ -1,5 +1,26 @@
 # IA Concurseira — instruções do projeto
 
+## Instruções globais (pedido do usuário, 07/12/2026)
+
+Responda sempre em português do Brasil.
+
+**Antes de executar qualquer pedido: coleta de requisitos.** Em todo pedido, antes de escrever ou alterar código:
+
+1. **Entender** — reescreva em uma frase o que entendeu e o resultado esperado.
+2. **Investigar primeiro** — leia os arquivos relevantes (README, estrutura de pastas, código relacionado). Não pergunte o que dá para descobrir lendo o projeto.
+3. **Verificar lacunas** — confira se estão claros: objetivo (problema e efeito para o usuário final); escopo (o que pode e o que não pode ser tocado); entrada e saída (dados, formato, exemplos); tecnologia (linguagem, bibliotecas, padrões; se pode adicionar dependências); ambiente (navegador, servidor, Google Sheets/Apps Script, extensão Chrome etc.); testes (como validar); critério de pronto.
+4. **Perguntar só o essencial** — no máximo 5 perguntas numeradas e curtas, da mais para a menos importante, de preferência em múltipla escolha (a, b, c) com a opção recomendada. Em itens com padrão óbvio, assuma o padrão e informe a suposição.
+5. **Aguardar** — não altere nenhum arquivo até o usuário responder.
+6. **Confirmar o plano** — após as respostas, resumo de 3 a 5 linhas (o que será feito, arquivos afetados, premissas) e execute, sem pedir nova confirmação.
+7. **Entregar e validar** — rode os testes ou verifique o resultado de forma concreta; liste os arquivos alterados e as premissas; sugira no máximo um próximo passo.
+
+**Regras gerais:**
+- Nunca apague arquivos, faça commit/push ou instale dependências sem autorização explícita do usuário. **Exceção já concedida:** o fluxo de publicação descrito mais abaixo (commit, push, PR e squash-merge) continua autorizado, mas só para o que o usuário pediu.
+- Prefira mudanças pequenas e focadas no pedido; não refatore o que não foi pedido.
+- Comente o código em português quando a lógica não for óbvia.
+- Se encontrar um problema fora do escopo, avise; não corrija por conta própria.
+- Pedido já detalhado pelas regras deste arquivo (ex.: processar uma lista, atualizar apostila) segue o roteiro próprio; faça só as perguntas que faltarem de fato.
+
 - App estático (HTML/JS) de estudo para o concurso do TCDF. Mudou JS/CSS: subir `vNNN` em todas as ocorrências do `index.html`.
 - **Listas de questões (.md):** ao criar, atualizar, reduzir ou entregar qualquer lista de matéria, siga **sempre** `.claude/skills/formatar-resolucoes/PADRAO.md` (padrão único) e o roteiro `ATUALIZAR_LISTA.md`; feche com `bash .claude/skills/formatar-resolucoes/finalizar_lista.sh <pasta> <original.md> "<Matéria>"`. Todas as matérias saem iguais.
 - Responder em português, curto. Uma lista por vez. Não colocar identificador de modelo em arquivos do repositório.
@@ -66,3 +87,4 @@
 - **Fluxo da lista TEC contra a lista do site (usuário, 07/12/2026):** (1) **só comparar** a lista original do TEC com a lista que já está no site (pela mesma regra de duplicata do site: início + fim do enunciado), sem formatar nem responder nada nessa etapa; (2) **filtrar apenas as questões faltantes** (as que o site ainda não tem, nos itens/subitens pendentes); (3) só então formatar, **responder e justificar** essas questões e, quando necessário para chegar a 10 por item/subitem, **gerar inéditas** (com a estimativa e a confirmação de sempre). Entrega: o `.md` só com as faltantes (importação normal **+ Nova matéria**, que soma e pula as de mesmo enunciado: aparece "N importada(s)… M já existiam… puladas — não duplicadas") **e**, se alguma questão já existente mudou de assunto (as "puladas" caem no assunto antigo), a **lista completa** da matéria para **🔁 Substituir por matéria**. Exemplo real (Contabilidade Pública): 607 do TEC → 559 importadas + 48 puladas (eram 4.1, 4.2 e 4.4 já cadastradas em 4.3) → lista completa de 847 para substituir.
 - **Conferir em fontes oficiais antes de resolver e de escrever apostila (usuário, 07/12/2026):** o `claude -p` do lote não tem internet. Por isso, **antes** de resolver uma lista ou escrever apostila/pop-up de matéria técnica ou de norma que muda (Contabilidade Pública, Direito Financeiro, Tributário, Licitações, AFO etc.): (1) levantar as normas e a **edição vigente** em fonte oficial e confiável (STN/Tesouro Transparente para o MCASP, CFC para NBC TSP, Planalto/SINJ/Senado para leis; conferir notas de atualização e datas de vigência); (2) salvar um **resumo da conferência** (norma, edição/versão, data de vigência, link, o que mudou) e passá-lo ao prompt dos lotes (`--materia` ou arquivo de contexto) e à apostila; (3) **depois de resolver**, revisar as resoluções contra esse resumo e listar divergências; (4) no resumo da entrega, informar o que foi conferido, em que fonte e data, e o que não foi possível confirmar. Corrigir apostila, pop-ups e resoluções que divergirem; **gabarito só com aviso e confirmação** (regra de sempre). Registrar atualização relevante em `js/atualizacoes-legais.js` quando for lei/norma da plataforma.
 
+- **Selo ⚠️ de trecho atualizado (usuário, 07/12/2026):** na apostila (PDF e .md) e no pop-up 📖, o trecho alterado recentemente leva "⚠️ Atualizado em DD/MM/AAAA: motivo", por **90 dias** (some sozinho: no pop-up em tempo de execução; no PDF/.md ao regerar). Registro: `atualizado='AAAA-MM-DD'` e `motivo='...'` na seção (`dict(titulo=...)`) de `tools/apostila_<slug>_dados.py`; o gerador grava `atu` em `js/doutrina-*.js` e `apostilaDesenhar` (`js/teoria.js`) exibe. Aplicado em Contabilidade Pública (custos NBC TSP 34, DFC, DMPL); usar os mesmos campos nas próximas correções.
