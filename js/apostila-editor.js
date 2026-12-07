@@ -1,0 +1,136 @@
+/* Janela da apostila: maximizar/redimensionar + modo "Editar texto" (conteúdo da apostila em HTML editável).
+   Usa o .md que acompanha cada PDF (apostilas/<slug>/*.md). Alterações: aparelho (localStorage) + nuvem
+   (progresso/{código}__apostilas, só do dono). "Restaurar original" volta ao .md do site. */
+const APED = { chave: null, original: '', url: '' };
+
+function apedEsc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function apedInline(s){
+  return apedEsc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/==(.+?)==/g, '<mark>$1</mark>').replace(/~~(.+?)~~/g, '<s>$1</s>').replace(/(^|[^*])\*([^*\s][^*]*?)\*/g, '$1<i>$2</i>');
+}
+/* Markdown simples (títulos, listas, tabelas, citações, parágrafos) → HTML */
+function apedMdParaHtml(md){
+  const L = String(md).replace(/\r/g, '').split('\n'); const out = []; let i = 0;
+  while(i < L.length){
+    const l = L[i];
+    if(!l.trim()){ i++; continue; }
+    let m = l.match(/^(#{1,4})\s+(.*)$/);
+    if(m){ out.push(`<h${m[1].length}>${apedInline(m[2])}</h${m[1].length}>`); i++; continue; }
+    if(/^\s*\|/.test(l)){
+      const lin = []; while(i < L.length && /^\s*\|/.test(L[i])){ lin.push(L[i]); i++; }
+      const cel = r => r.trim().replace(/^\||\|$/g, '').split('|').map(x => x.trim());
+      const cab = cel(lin[0]); const corpo = lin.slice(2).map(cel);
+      out.push(`<table><thead><tr>${cab.map(c => `<th>${apedInline(c)}</th>`).join('')}</tr></thead><tbody>${corpo.map(r => `<tr>${r.map(c => `<td>${apedInline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`);
+      continue;
+    }
+    if(/^\s*[-*]\s+/.test(l)){
+      const it = []; while(i < L.length && /^\s*[-*]\s+/.test(L[i])){ it.push(L[i].replace(/^\s*[-*]\s+/, '')); i++; }
+      out.push(`<ul>${it.map(x => `<li>${apedInline(x)}</li>`).join('')}</ul>`); continue;
+    }
+    if(/^>\s?/.test(l)){
+      const q = []; while(i < L.length && /^>\s?/.test(L[i])){ q.push(L[i].replace(/^>\s?/, '')); i++; }
+      out.push(`<blockquote>${apedInline(q.join(' '))}</blockquote>`); continue;
+    }
+    const p = []; while(i < L.length && L[i].trim() && !/^(#{1,4}\s|\s*\||\s*[-*]\s|>)/.test(L[i])){ p.push(L[i]); i++; }
+    out.push(`<p>${apedInline(p.join(' '))}</p>`);
+  }
+  return out.join('\n');
+}
+function apedLocal(){ try{ return localStorage.getItem('tcdf-apostila-ed:' + APED.chave); }catch(_){ return null; } }
+function apedMsg(t){ const el = document.getElementById('aped-msg'); if(el){ el.textContent = t; clearTimeout(apedMsg._t); apedMsg._t = setTimeout(() => { el.textContent = ''; }, 4000); } }
+
+async function apedNuvem(acao, html){
+  try{
+    if(typeof fbDb === 'undefined' || !fbDb || !STATE.syncCode) return null;
+    const ref = fbDb.collection('progresso').doc(`${STATE.syncCode}__apostilas`);
+    if(acao === 'ler'){ const d = await comLimiteDeTempo(ref.get(), 12000, 'tempo esgotado'); const v = d.exists ? JSON.parse((d.data() || {}).apostilas || '{}') : {}; return v[APED.chave] || null; }
+    const d = await comLimiteDeTempo(ref.get(), 12000, 'tempo esgotado'); const v = d.exists ? JSON.parse((d.data() || {}).apostilas || '{}') : {};
+    if(html == null) delete v[APED.chave]; else v[APED.chave] = html;
+    await comLimiteDeTempo(ref.set(sanitizarParaFirestore(comDono({ apostilas: JSON.stringify(v), updatedAt: Date.now() }))), 15000, 'tempo esgotado');
+    return true;
+  }catch(e){ console.warn('Apostila editável: nuvem indisponível', e); return null; }
+}
+
+function apedBarra(){
+  const b = (a, t, h) => `<button type="button" class="aped-bt" data-aped="${a}" title="${t}">${h}</button>`;
+  const cores = ['#fff3b0', '#c8f7c5', '#bfe3ff', '#ffd1dc'].map(c => `<button type="button" class="aped-bt aped-cor" data-aped="destaque" data-cor="${c}" style="background:${c}" title="Destacar"></button>`).join('');
+  return `<div class="aped-barra" role="toolbar" aria-label="Edição do texto">
+    ${b('bold', 'Negrito', '<b>B</b>')}${b('italic', 'Itálico', '<i>I</i>')}${b('underline', 'Sublinhado', '<u>U</u>')}${b('strike', 'Tachado', '<s>S</s>')}
+    <span class="aped-sep"></span>${cores}${b('semdestaque', 'Remover destaque', '⌫ Destaque')}
+    <span class="aped-sep"></span>
+    <select data-aped="tamanho" class="aped-sel" title="Tamanho do trecho selecionado"><option value="">Tamanho</option>${[11, 12, 13, 14, 15, 16, 18, 20, 22, 24].map(n => `<option value="${n}">${n}</option>`).join('')}</select>
+    <input type="color" data-aped="cor" class="aped-cor-in" value="#d9534f" title="Cor do texto">
+    <select data-aped="bloco" class="aped-sel" title="Título ou parágrafo"><option value="">Estilo</option><option value="p">Parágrafo</option><option value="h2">Título 2</option><option value="h3">Título 3</option><option value="h4">Título 4</option></select>
+    <span class="aped-sep"></span>
+    ${b('ul', 'Lista com marcadores', '• Lista')}${b('ol', 'Lista numerada', '1. Lista')}${b('undo', 'Desfazer (Ctrl+Z)', '↶')}${b('redo', 'Refazer (Ctrl+Y)', '↷')}${b('limpar', 'Limpar formatação', 'Tx')}
+    <span class="aped-sep"></span>
+    <input type="search" class="aped-busca" placeholder="Localizar…" aria-label="Localizar no texto" data-aped="busca">
+    ${b('buscar', 'Próxima ocorrência', '🔍')}${b('copiar', 'Copiar todo o texto', '⧉ Copiar')}
+  </div>
+  <div class="aped-acoes">
+    ${b('salvar', 'Salvar alterações', '💾 Salvar alterações')}${b('descartar', 'Descartar alterações não salvas', '✖ Descartar')}${b('restaurar', 'Voltar ao texto original da apostila', '↺ Restaurar original')}
+    ${b('pdf', 'Abrir o diálogo de impressão e escolher "Salvar como PDF"', '📄 Salvar como PDF')}${b('imprimir', 'Imprimir', '🖨 Imprimir')}${b('verpdf', 'Voltar ao PDF original', '📕 Ver PDF original')}
+    <span id="aped-msg" class="aped-msg" role="status"></span>
+  </div>`;
+}
+
+async function apostilaEditorAbrir(i){
+  const a = (typeof APOSTILAS !== 'undefined') ? APOSTILAS[i] : null; const box = document.getElementById('ap-pop'); if(!a || !a.url || !box) return;
+  APED.url = a.url.replace(/\.pdf$/i, '.md'); APED.chave = APED.url; APED.i = i;
+  const cx = box.querySelector('.ap-pop-cx'); const fr = box.querySelector('.ap-pop-fr'); if(!cx || !fr) return;
+  let res; try{ res = await fetch(APED.url); if(!res.ok) throw new Error(res.status); }catch(e){ alert('Não foi possível carregar o texto desta apostila para edição.'); return; }
+  APED.original = apedMdParaHtml(await res.text());
+  const nuvem = apedLocal() == null ? await apedNuvem('ler') : null; if(nuvem){ try{ localStorage.setItem('tcdf-apostila-ed:' + APED.chave, nuvem); }catch(_){} }
+  const salvo = apedLocal();
+  const ajuda = cx.querySelector('.ap-pop-ajuda'); if(ajuda) ajuda.style.display = 'none';
+  const ed = document.createElement('div'); ed.className = 'aped'; ed.innerHTML = apedBarra() + `<div class="aped-corpo" id="aped-corpo" contenteditable="true" spellcheck="false">${salvo || APED.original}</div>`;
+  fr.replaceWith(ed); cx.classList.add('aped-on');
+  APED.base = salvo || APED.original; APED.sujo = false;
+  ed.querySelector('#aped-corpo').addEventListener('input', () => { APED.sujo = true; });
+}
+function apedCorpo(){ return document.getElementById('aped-corpo'); }
+function apedImprimir(){
+  const c = apedCorpo(); if(!c) return;
+  const w = window.open('', '_blank'); if(!w){ alert('Libere as janelas pop-up para imprimir.'); return; }
+  w.document.write(`<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>${apedEsc(((APOSTILAS[APED.i] || {}).t) || 'Apostila')}</title><style>
+    body{font:14px/1.55 system-ui,sans-serif;color:#111;max-width:780px;margin:20px auto;padding:0 14px} h1,h2,h3,h4{color:#1d3f6e} table{border-collapse:collapse;width:100%;margin:8px 0} th,td{border:1px solid #999;padding:4px 7px;text-align:left}
+    th{background:#e8eef6} blockquote{margin:8px 0;padding:6px 10px;border-left:4px solid #c9a227;background:#faf5e3} mark{background:#fff3b0} @media print{h2{page-break-after:avoid} table,blockquote{page-break-inside:avoid}}</style></head><body>${c.innerHTML}</body></html>`);
+  w.document.close(); w.focus(); setTimeout(() => { w.print(); }, 300);
+}
+async function apedAcao(el){
+  const a = el.dataset.aped; const c = apedCorpo(); if(!c && a !== 'verpdf') return;
+  const cmd = (x, v) => { c.focus(); document.execCommand(x, false, v); APED.sujo = true; };
+  if(a === 'bold') return cmd('bold'); if(a === 'italic') return cmd('italic'); if(a === 'underline') return cmd('underline'); if(a === 'strike') return cmd('strikeThrough');
+  if(a === 'destaque'){ try{ cmd('hiliteColor', el.dataset.cor); }catch(_){ cmd('backColor', el.dataset.cor); } return; }
+  if(a === 'semdestaque'){ try{ cmd('hiliteColor', 'transparent'); }catch(_){ cmd('backColor', 'transparent'); } return; }
+  if(a === 'ul') return cmd('insertUnorderedList'); if(a === 'ol') return cmd('insertOrderedList'); if(a === 'undo') return cmd('undo'); if(a === 'redo') return cmd('redo'); if(a === 'limpar') return cmd('removeFormat');
+  if(a === 'buscar'){ const q = (document.querySelector('.aped-busca') || {}).value; if(!q) return; if(!window.find(q, false, false, true)) apedMsg('Não encontrado.'); return; }
+  if(a === 'copiar'){ try{ await navigator.clipboard.writeText(c.innerText); apedMsg('Texto copiado.'); }catch(_){ apedMsg('Não foi possível copiar.'); } return; }
+  if(a === 'salvar'){
+    try{ localStorage.setItem('tcdf-apostila-ed:' + APED.chave, c.innerHTML); }catch(_){ apedMsg('Não foi possível salvar neste aparelho.'); return; }
+    APED.base = c.innerHTML; APED.sujo = false; apedMsg('Salvo neste aparelho…');
+    const ok = await apedNuvem('gravar', c.innerHTML); apedMsg(ok ? 'Salvo no aparelho e na nuvem.' : 'Salvo no aparelho (nuvem indisponível: entre com sua conta).'); return;
+  }
+  if(a === 'descartar'){ if(APED.sujo && !confirm('Descartar as alterações não salvas?')) return; c.innerHTML = APED.base; APED.sujo = false; apedMsg('Alterações descartadas.'); return; }
+  if(a === 'restaurar'){
+    if(!confirm('Voltar ao texto original da apostila? Sua versão editada salva será apagada.')) return;
+    try{ localStorage.removeItem('tcdf-apostila-ed:' + APED.chave); }catch(_){} c.innerHTML = APED.original; APED.base = APED.original; APED.sujo = false;
+    await apedNuvem('gravar', null); apedMsg('Texto original restaurado.'); return;
+  }
+  if(a === 'pdf'){ apedMsg('Na janela de impressão, escolha "Salvar como PDF" como destino.'); return apedImprimir(); }
+  if(a === 'imprimir') return apedImprimir();
+  if(a === 'verpdf'){ if(APED.sujo && !confirm('Há alterações não salvas. Sair mesmo assim?')) return; apostilaPopAbrir(APED.i); return; }
+}
+document.addEventListener('click', e => {
+  const t = e.target; if(!t || !t.closest) return;
+  const ed = t.closest('[data-ap-editar]'); if(ed){ e.preventDefault(); e.stopPropagation(); apostilaEditorAbrir(+ed.dataset.apEditar); return; }
+  const mx = t.closest('[data-ap-max]'); if(mx){ e.preventDefault(); e.stopPropagation(); const cx = document.querySelector('#ap-pop .ap-pop-cx'); if(cx){ cx.classList.toggle('ap-max'); mx.textContent = cx.classList.contains('ap-max') ? '❐ Restaurar' : '⛶ Maximizar'; } return; }
+  const b = t.closest('button[data-aped]'); if(b){ e.preventDefault(); apedAcao(b); }
+}, true);
+document.addEventListener('change', e => {
+  const s = e.target; if(!s || !s.dataset || !s.dataset.aped) return; const c = apedCorpo(); if(!c) return;
+  c.focus(); APED.sujo = true;
+  if(s.dataset.aped === 'cor') document.execCommand('foreColor', false, s.value);
+  if(s.dataset.aped === 'tamanho' && s.value){ document.execCommand('fontSize', false, '7'); c.querySelectorAll('font[size="7"]').forEach(f => { f.removeAttribute('size'); f.style.fontSize = s.value + 'px'; }); s.value = ''; }
+  if(s.dataset.aped === 'bloco' && s.value){ document.execCommand('formatBlock', false, s.value); s.value = ''; }
+});
+document.addEventListener('keydown', e => { if(e.key === 'Enter' && e.target && e.target.classList && e.target.classList.contains('aped-busca')){ e.preventDefault(); apedAcao({ dataset: { aped: 'buscar' } }); } });
