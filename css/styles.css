@@ -3243,3 +3243,22 @@ body:not(.theme-light) .sair-conf-cx{ background:#1b1f27; color:#e6e8ec; }
 .imp-botoes{ display:flex; flex-wrap:wrap; gap:10px; align-items:stretch; margin:0 0 14px; }
 .imp-botoes .btn{ flex:0 1 auto; min-width:230px; min-height:40px; justify-content:center; font-size:14px; padding:8px 16px; }
 @media (max-width:520px){ .imp-botoes .btn{ flex:1 1 100%; min-width:0; } }
+
+/* Janela da apostila: redimensionar, maximizar e editor de texto (v792) */
+.ap-pop-cx{ resize:both; min-width:320px; min-height:260px; max-width:100vw; }
+.ap-pop-cx.ap-max{ width:100vw !important; height:100vh !important; max-height:100vh; border-radius:0; resize:none; }
+.ap-pop:has(.ap-max){ padding:0; }
+.aped{ flex:1; display:flex; flex-direction:column; min-height:0; }
+.aped-barra, .aped-acoes{ display:flex; flex-wrap:wrap; align-items:center; gap:5px; padding:6px 10px; border-bottom:1px solid rgba(128,128,128,.35); }
+.aped-bt, .aped-sel{ font:inherit; font-size:13px; padding:4px 9px; border-radius:7px; border:1px solid rgba(128,128,128,.5); background:transparent; color:inherit; cursor:pointer; }
+.aped-bt:hover{ background:rgba(79,143,214,.22); }
+.aped-cor{ width:24px; height:24px; padding:0; }
+.aped-cor-in{ width:30px; height:28px; padding:0; border:1px solid rgba(128,128,128,.5); border-radius:7px; background:transparent; cursor:pointer; }
+.aped-sep{ width:1px; height:22px; background:rgba(128,128,128,.45); margin:0 3px; }
+.aped-busca{ font:inherit; font-size:13px; width:130px; padding:4px 8px; border-radius:7px; border:1px solid rgba(128,128,128,.5); background:transparent; color:inherit; }
+.aped-msg{ margin-left:auto; font-size:12px; opacity:.85; }
+.aped-corpo{ flex:1; overflow:auto; padding:16px 22px; background:#fff; color:#15212b; font-size:15px; line-height:1.6; outline:none; }
+.aped-corpo h1,.aped-corpo h2,.aped-corpo h3,.aped-corpo h4{ color:#1d3f6e; margin:.9em 0 .4em; }
+.aped-corpo table{ border-collapse:collapse; width:100%; margin:8px 0; } .aped-corpo th,.aped-corpo td{ border:1px solid #999; padding:4px 7px; text-align:left; } .aped-corpo th{ background:#e8eef6; }
+.aped-corpo blockquote{ margin:8px 0; padding:6px 10px; border-left:4px solid #c9a227; background:#faf5e3; } .aped-corpo mark{ background:#fff3b0; }
+@media (max-width:560px){ .ap-pop-cx{ resize:none; } .aped-corpo{ padding:12px; } }
