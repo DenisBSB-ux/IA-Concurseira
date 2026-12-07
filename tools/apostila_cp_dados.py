@@ -132,41 +132,44 @@ ficha('8', 'Tratamento contábil aplicável aos impostos e contribuições', [
   macete='Tributo: fato gerador = ativo e VPA; arrecadação = receita orçamentária.', peg='A banca diz que o imposto só se reconhece na ==arrecadação==, que o crédito lançado é ==passivo==, ou troca ==imposto== por ==taxa== no conceito.')])
 
 ficha('9.1', 'Sistema de custos: Classificação e nomenclatura de custos', [
- dict(titulo='Classificação e nomenclatura', lei=[
-  '**Custos diretos** são apropriados **diretamente** ao objeto de custo (sem rateio); **indiretos** dependem de **rateio** (critério de alocação). **Fixos:** o total **não varia** com o volume, dentro de um intervalo relevante; **variáveis:** o total **varia** com o volume.',
-  '**Custos de transformação ou de serviço** e **custos de aquisição** compõem o custo do objeto; **objeto de custo** é o bem, serviço, programa ou unidade para o qual se mensura o custo. **Centro de custos:** unidade de acumulação (por órgão ou atividade).',
-  'Métodos: **custeio por absorção** (todos os custos aos objetos, inclusive fixos), **custeio variável** (só os variáveis; os fixos vão ao resultado) e **custeio por atividades (ABC)** (rastreia atividades e direcionadores).',
-  '**Custo × despesa × gasto:** gasto é o sacrifício financeiro para obter bem ou serviço; **custo** é o gasto consumido na produção; **despesa** é o consumo para outros fins; **investimento** é o gasto ativado.'],
-  tabelas=[T('Classificação', ['Critério', 'Tipos'], [['Apropriação', 'Direto × indireto'], ['Comportamento', 'Fixo × variável'], ['Método', 'Absorção, variável, ABC']])],
-  macete='Direto: sem rateio. Fixo: total constante; variável: total muda com o volume.', peg='A banca diz que o custo fixo ==unitário== é constante (o total é que é), ou que o indireto dispensa ==rateio==.')])
+ dict(titulo='Classificação e métodos de custeio (NBC TSP 34)', lei=[
+  '**Custo direto** é identificado e apropriado **direta e objetivamente** ao objeto de custo; **indireto** não pode ser assim apropriado e é **alocado** por **direcionadores de custos** ou, em última instância, por **bases de rateio razoáveis e consistentes**. **Custo fixo** não varia na proporção do volume, mantendo-se constante em **intervalo relevante**; **variável** oscila de forma **proporcional** ao volume.',
+  '**Métodos de custeio** (NBC TSP 34): **direto**, **variável**, **por absorção parcial** e **por absorção integral (pleno)**. O **ABC** é **técnica** de rastreamento dos indiretos, usada para operacionalizar a absorção parcial ou integral; a norma o **encoraja, mas não obriga**. Em estágios iniciais recomenda-se o **custeio direto**.',
+  '**Sistemas de acumulação:** **por ordem de serviço ou produção** (especificações predeterminadas, duração limitada; obras e projetos) e **contínua** (demandas continuadas, período a período).',
+  '**Custos finalísticos** (atividades ligadas à missão institucional) × **custos de suporte** (apoiam as atividades finalísticas). **Custo controlável:** o gestor influencia o consumo; **não controlável:** não pode ser atribuído a um gestor do nível.'],
+  tabelas=[T('Métodos de custeio (NBC TSP 34)', ['Método', 'Observação'], [['Direto', 'Só custos diretos aos objetos; indicado em estágio inicial'], ['Variável', 'Só os custos variáveis'], ['Absorção parcial', 'Diretos e parte dos indiretos'], ['Absorção integral (pleno)', 'Todos os custos'], ['ABC', 'Técnica de rastreamento, não é método principal']])],
+  macete='Quatro métodos: direto, variável, absorção parcial e absorção integral (pleno). ABC é técnica.', peg='A banca lista ==ABC==, custo-meta ou custo-padrão como "métodos principais", ou diz que o ABC é ==obrigatório==.')])
 
 ficha('9.2', 'Sistema de custos: Aspectos legais', [
  dict(titulo='Base legal do sistema de custos', lei=[
   'A **Lei de Responsabilidade Fiscal (art. 50, § 3º)** manda a administração pública manter **sistema de custos** que permita a **avaliação e o acompanhamento da gestão orçamentária, financeira e patrimonial**. A **LDO** (LRF, art. 4º, I, "e") traz normas de **controle de custos e avaliação de resultados** dos programas financiados com o orçamento.',
   'O **Decreto-Lei 200/1967 (art. 79)** determina que a contabilidade **apure custos dos serviços**, de modo a evidenciar os resultados da gestão. A **Lei 4.320/1964** organiza a contabilidade para permitir a **determinação dos custos dos serviços industriais** (art. 85) e exige **contabilidade especial** para os serviços públicos industriais (art. 99).',
-  'O **Sistema de Informação de Custos do Setor Público (SICSP)** é tratado na **NBC T 16.11**: subsistema da informação contábil que **mensura, registra e evidencia** custos de bens e serviços.'],
+  'A **NBC TSP 34 – Custos no Setor Público** (aprovada em 18/11/2021; aplicável a partir de **1º/1/2024**) **revogou a NBC T 16.11** (SICSP): trata o **sistema de custos** como instrumento de **governança pública** e de uso **gerencial**.'],
   peg='A banca diz que a custos é exigência só do ==setor privado==, ou que a LRF ==dispensa== a LDO de tratar custos.')])
 
 ficha('9.3', 'Sistema de custos: Ambiente da informação de custos', [
- dict(titulo='Ambiente do sistema de custos', lei=[
-  'O sistema de custos funciona como **subsistema do sistema de informação contábil**, alimentado também pelos sistemas de **planejamento, orçamento, almoxarifado, patrimônio e pessoal**. Sem integração, os dados não são confiáveis.',
-  'A informação de custos serve à **gestão**: apoia **decisão, avaliação de desempenho, eficiência e transparência**, comparação de custos entre unidades e **precificação de serviços** quando houver cobrança.',
-  '**Objetos de custos** (produtos, serviços, programas, órgãos) e **centros de custos** devem ser **definidos previamente**; o sistema deve ser **flexível** ao porte e estrutura de cada ente, com **responsabilidades** definidas.'],
-  macete='Custos: subsistema integrado, alimentado por outros sistemas; fim = gestão e transparência.', peg='A banca diz que o sistema de custos é ==independente== da contabilidade ou que serve só à ~~tributação~~.')])
+ dict(titulo='Sistema de custos, modelo e sistema de informação (NBC TSP 34)', lei=[
+  'O **sistema de custos** compreende o **modelo de gerenciamento de custos**, o **sistema de informação de custos** e a definição de **funções e responsabilidades** organizacionais, como instrumento de **governança pública**. O **modelo** reúne diretrizes, escopo, **objetos de custo**, **sistema de acumulação**, **método de custeio** e **bases de mensuração**.',
+  'Cada entidade deve **identificar, acumular e relatar** os custos dos objetos em **base regular**, por meio de sistema de custos. O custo do período é apurado pelo **regime de competência**, independentemente da execução orçamentária (o que determina o custo é o **momento do consumo**).',
+  '**Objetos de custo** são **finais** (bens e serviços entregues à sociedade) ou **intermediários**. A **alta administração** define os **centros de responsabilidade**, tendo como fator predominante a **estrutura organizacional**. O **direcionador de custo** estabelece **causa e efeito** na alocação dos indiretos.',
+  'O sistema de informação deve **integrar bases de dados** (folha, patrimônio), podendo usar **planilhas**, desde que haja **conformidade e rastreabilidade**; o **porte** da entidade **não justifica** ausência de modelo de custos. A geração da informação é atribuição do **profissional da contabilidade**.'],
+  macete='Sistema de custos = modelo + sistema de informação + funções e responsabilidades. Custo se apura por competência, no momento do consumo.', peg='A banca diz que o custo segue a ==execução orçamentária== (empenho), que o ==porte== dispensa o sistema ou que o ABC é obrigatório.')])
 
 ficha('9.4', 'Sistema de custos: Características da informação de custos', [
- dict(titulo='Qualidades da informação de custos', lei=[
-  'A informação de custos deve ser **útil à tomada de decisão**: **relevante, tempestiva, confiável, compreensível e comparável**, com as mesmas características qualitativas da informação contábil geral.',
-  '**Confiável** exige **mensuração criteriosa**, rastreabilidade das fontes e **rateios** justificados; estimativas sem verificação reduzem a confiança. **Comparável:** critérios **consistentes** no tempo e entre unidades.',
-  '**Custo-benefício:** a informação de custos deve ter benefício **maior** que o custo de produzi-la; o nível de detalhe se ajusta a isso.'],
-  peg='A banca diz que a ==confiabilidade== é dispensável ou que o rateio ==não precisa== de critério.')])
+ dict(titulo='Características qualitativas e evidenciação (NBC TSP 34)', lei=[
+  'As **características qualitativas** da informação de custos são as da **Estrutura Conceitual**: **relevância, representação fidedigna, compreensibilidade, tempestividade, comparabilidade e verificabilidade**. As **restrições** são **materialidade, custo-benefício** e **equilíbrio** entre as características.',
+  '**Comparabilidade:** exige uso **consistente** do mesmo modelo de gerenciamento de custos no tempo e entre entidades; o método de custeio, uma vez adotado, é usado de forma **consistente**, e mudanças têm de ser **documentadas e explicadas**. A informação deve ser **rastreável** até a fonte; refinamentos desnecessários devem ser evitados.',
+  '**Divulgação:** recomenda-se **relatório de custos em base regular**, com periodicidade **mínima anual**. Os relatórios vêm acompanhados de **notas explicativas** sobre o **modelo** (objetos, método de custeio, bases de mensuração), fatores de desempenho e predições; também sobre uso de **base não contábil**, **mudanças de critérios** e seus impactos.',
+  '**Perdas** (redução a valor recuperável, indenizações, catástrofes) **não** são atribuídas aos objetos de custo. A alocação de indiretos deve ser **dispensada** quando for **arbitrária**.'],
+  peg='A banca troca ==representação fidedigna== por "confiabilidade", inclui atributos da norma revogada (==valor social==, ==granularidade==) ou diz que o relatório de custos é ==trimestral== obrigatório.')])
 
 ficha('9.5', 'Sistema de custos: Terminologia de custos', [
- dict(titulo='Terminologia', lei=[
-  '**Gasto:** sacrifício financeiro para obter bem ou serviço (entrega ou promessa de entrega de ativos). **Desembolso:** o **pagamento**, que pode ocorrer **antes, durante ou depois** da entrada do bem. **Investimento:** gasto **ativado** pela vida útil ou benefício futuro.',
-  '**Custo:** gasto **consumido** na produção de bens ou serviços. **Despesa:** consumo de bens ou serviços **não ligado** à produção. **Perda:** gasto **involuntário** por fato anormal. **Desperdício:** consumo além do necessário (ineficiência).',
-  '**Custo de oportunidade:** valor do **ganho a que se renuncia** ao escolher uma alternativa (**não** é valor desembolsado). **Custo direto/indireto, fixo/variável:** ver item 9.1.'],
-  macete='Gasto → investimento (ativo) ou custo/despesa (consumo). Perda: anormal e involuntária.', peg='A banca define ==custo de oportunidade== como valor desembolsado, ou chama ==perda== de gasto voluntário.')])
+ dict(titulo='Terminologia (NBC TSP 34)', lei=[
+  '**Gasto:** dispêndio de um ativo ou criação de um passivo, **estando ou não** relacionado à obtenção de bem ou serviço. **Desembolso:** o **pagamento** resultante do gasto. **Investimento:** bens ou direitos **reconhecidos no ativo** pelos benefícios futuros esperados. **Custo:** consumo ou utilização de recursos para a geração de bens ou serviços.',
+  '**Perda:** consumo ou utilização de recursos de forma **anormal e imprevisível**, que não contribui para a geração de bens e serviços. **Recursos:** insumos à disposição da entidade (força de trabalho, serviços de terceiros, materiais, equipamentos). **Valor público:** produtos e resultados gerados pelas atividades da entidade que atendem ao interesse público.',
+  '**Apropriação** (custos diretos) ou **alocação** (indiretos): reconhecimento do consumo de recursos por objeto de custo. **Base regular:** critérios uniformes, de forma contínua, comparável e consistente. **Centro de responsabilidade:** unidade que conduz atividades e entrega bens ou serviços, cujos gestores prestam contas à alta administração.',
+  'Recursos consumidos **sem desembolso** (doações, servidores ou prédios cedidos) **são atribuídos** ao objeto de custo.'],
+  macete='Perda: anormal e imprevisível. Custo = consumo de recursos; gasto = dispêndio de ativo ou criação de passivo.', peg='A banca diz que o recurso cedido (==prédio cedido==) não gera custo, ou define perda como gasto ==voluntário==.')])
 
 ficha('10', 'Plano de contas aplicado ao setor público (PCASP)', [
  dict(titulo='Estrutura e classes do PCASP', lei=[
@@ -207,18 +210,18 @@ ficha('11.4', 'Demonstrações contábeis: Balanço Patrimonial', [
 
 ficha('11.5', 'Demonstrações contábeis: Demonstração dos Fluxos de Caixa', [
  dict(titulo='DFC (NBC TSP 12)', lei=[
-  'A **DFC** evidencia as **alterações no caixa e equivalentes de caixa**, no período, por **três fluxos**: **operacionais, de investimento e de financiamento**. O **MCASP** adota o **método direto** (ingressos e pagamentos brutos).',
+  'A **DFC** evidencia as **alterações no caixa e equivalentes de caixa**, no período, por **três fluxos**: **operacionais, de investimento e de financiamento**. O **MCASP (11ª ed.)** manda elaborar a DFC pelo **método direto** (ingressos e pagamentos brutos), obrigatório para todos os entes; a **NBC TSP 12** admite direto ou indireto.',
   '**Operacionais:** atividades que determinam o resultado (**receitas, transferências, pessoal, custeio, juros**). **Investimento:** aquisição e alienação de **ativos não circulantes** (imobilizado, investimentos). **Financiamento:** captação e **amortização** de empréstimos e financiamentos, com impacto no **passivo e no PL**.',
   '**Equivalentes de caixa:** investimentos de **curto prazo, alta liquidez**, prontamente conversíveis em valor conhecido e com **insignificante risco** de mudança de valor. O **saldo de caixa e equivalentes** inicial mais a variação do período iguala o saldo final.',
   '**Não envolvem caixa** (e ficam de fora): depreciação, doação de bens, provisões, reavaliação. Aquisição de ativo por **financiamento direto do fornecedor** é transação sem fluxo.'],
   tabelas=[T('Fluxos da DFC', ['Fluxo', 'Exemplos'], [['Operacional', 'Receitas tributárias, transferências, pagamento de pessoal e custeio'], ['Investimento', 'Compra e venda de imobilizado e investimentos'], ['Financiamento', 'Operações de crédito, amortização de dívida']])],
-  macete='DFC: operacional, investimento, financiamento. Método direto no setor público.', peg='A banca inclui ==depreciação== ou ==doação== como fluxo, ou diz que o método obrigatório é o ==indireto==.')])
+  macete='DFC: operacional, investimento, financiamento. Método direto no setor público.', peg='A banca inclui ==depreciação== ou ==doação== como fluxo, ou diz que o método do MCASP é o ==indireto==.')])
 
 ficha('11.6', 'Demonstrações contábeis: Demonstração das Mutações do Patrimônio Líquido', [
  dict(titulo='DMPL', lei=[
   'A **DMPL** evidencia a **movimentação das contas do patrimônio líquido** no período: **saldo inicial, ajustes, resultado do período, aumentos e reduções, saldo final**, em colunas (patrimônio ou capital social, reservas, ajustes de avaliação, resultados acumulados etc.).',
   'Ela conecta a **DVP** (resultado do período) ao **BP** (saldo do PL) e mostra **ajustes de exercícios anteriores** e **mudanças de políticas contábeis**.',
-  'No **MCASP**, é demonstração **obrigatória para as empresas estatais dependentes**; confira o MCASP vigente para os demais entes.'],
+  'No **MCASP**, a DMPL é **obrigatória para as empresas estatais dependentes constituídas sob a forma de sociedades anônimas** e **facultativa** para os demais órgãos e entidades dos entes da Federação.'],
   peg='A banca diz que a DMPL evidencia o ==fluxo de caixa== ou o resultado ==orçamentário==.')])
 
 ficha('11.7', 'Demonstrações contábeis: Notas explicativas', A('elementos', 1) + [
