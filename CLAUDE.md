@@ -1,5 +1,26 @@
 # IA Concurseira — instruções do projeto
 
+## Instruções globais (pedido do usuário, 07/12/2026)
+
+Responda sempre em português do Brasil.
+
+**Antes de executar qualquer pedido: coleta de requisitos.** Em todo pedido, antes de escrever ou alterar código:
+
+1. **Entender** — reescreva em uma frase o que entendeu e o resultado esperado.
+2. **Investigar primeiro** — leia os arquivos relevantes (README, estrutura de pastas, código relacionado). Não pergunte o que dá para descobrir lendo o projeto.
+3. **Verificar lacunas** — confira se estão claros: objetivo (problema e efeito para o usuário final); escopo (o que pode e o que não pode ser tocado); entrada e saída (dados, formato, exemplos); tecnologia (linguagem, bibliotecas, padrões; se pode adicionar dependências); ambiente (navegador, servidor, Google Sheets/Apps Script, extensão Chrome etc.); testes (como validar); critério de pronto.
+4. **Perguntar só o essencial** — no máximo 5 perguntas numeradas e curtas, da mais para a menos importante, de preferência em múltipla escolha (a, b, c) com a opção recomendada. Em itens com padrão óbvio, assuma o padrão e informe a suposição.
+5. **Aguardar** — não altere nenhum arquivo até o usuário responder.
+6. **Confirmar o plano** — após as respostas, resumo de 3 a 5 linhas (o que será feito, arquivos afetados, premissas) e execute, sem pedir nova confirmação.
+7. **Entregar e validar** — rode os testes ou verifique o resultado de forma concreta; liste os arquivos alterados e as premissas; sugira no máximo um próximo passo.
+
+**Regras gerais:**
+- Nunca apague arquivos, faça commit/push ou instale dependências sem autorização explícita do usuário. **Exceção já concedida:** o fluxo de publicação descrito mais abaixo (commit, push, PR e squash-merge) continua autorizado, mas só para o que o usuário pediu.
+- Prefira mudanças pequenas e focadas no pedido; não refatore o que não foi pedido.
+- Comente o código em português quando a lógica não for óbvia.
+- Se encontrar um problema fora do escopo, avise; não corrija por conta própria.
+- Pedido já detalhado pelas regras deste arquivo (ex.: processar uma lista, atualizar apostila) segue o roteiro próprio; faça só as perguntas que faltarem de fato.
+
 - App estático (HTML/JS) de estudo para o concurso do TCDF. Mudou JS/CSS: subir `vNNN` em todas as ocorrências do `index.html`.
 - **Listas de questões (.md):** ao criar, atualizar, reduzir ou entregar qualquer lista de matéria, siga **sempre** `.claude/skills/formatar-resolucoes/PADRAO.md` (padrão único) e o roteiro `ATUALIZAR_LISTA.md`; feche com `bash .claude/skills/formatar-resolucoes/finalizar_lista.sh <pasta> <original.md> "<Matéria>"`. Todas as matérias saem iguais.
 - Responder em português, curto. Uma lista por vez. Não colocar identificador de modelo em arquivos do repositório.
