@@ -56,7 +56,7 @@ function apedBarra(){
   const cores = ['#fff3b0', '#c8f7c5', '#bfe3ff', '#ffd1dc'].map(c => `<button type="button" class="aped-bt aped-cor" data-aped="destaque" data-cor="${c}" style="background:${c}" title="Destacar"></button>`).join('');
   return `<div class="aped-barra" role="toolbar" aria-label="Edição do texto">
     ${b('bold', 'Negrito', '<b>B</b>')}${b('italic', 'Itálico', '<i>I</i>')}${b('underline', 'Sublinhado', '<u>U</u>')}${b('strike', 'Tachado', '<s>S</s>')}
-    <span class="aped-sep"></span>${cores}${b('semdestaque', 'Remover destaque', '⌫ Destaque')}
+    <span class="aped-sep"></span>${cores}<label class="aped-livre" title="Escolher outra cor de destaque: selecione o texto e escolha a cor">🎨 Cor do destaque <input type="color" data-aped="destaque-livre" class="aped-cor-in" value="#ffe066"></label>${b('semdestaque', 'Remover destaque', '⌫ Destaque')}
     <span class="aped-sep"></span>
     <select data-aped="tamanho" class="aped-sel" title="Tamanho do trecho selecionado"><option value="">Tamanho</option>${[11, 12, 13, 14, 15, 16, 18, 20, 22, 24].map(n => `<option value="${n}">${n}</option>`).join('')}</select>
     <input type="color" data-aped="cor" class="aped-cor-in" value="#d9534f" title="Cor do texto">
@@ -69,7 +69,7 @@ function apedBarra(){
   </div>
   <div class="aped-acoes">
     ${b('salvar', 'Salvar alterações', '💾 Salvar alterações')}${b('descartar', 'Descartar alterações não salvas', '✖ Descartar')}${b('restaurar', 'Voltar ao texto original da apostila', '↺ Restaurar original')}
-    ${b('pdf', 'Abrir o diálogo de impressão e escolher "Salvar como PDF"', '📄 Salvar como PDF')}${b('imprimir', 'Imprimir', '🖨 Imprimir')}${b('verpdf', 'Voltar ao PDF original', '📕 Ver PDF original')}
+    ${b('pdf', 'Gerar e baixar o arquivo PDF do texto editado', '📄 Baixar PDF')}${b('imprimir', 'Imprimir', '🖨 Imprimir')}${b('verpdf', 'Voltar ao PDF original', '📕 Ver PDF original')}
     <span id="aped-msg" class="aped-msg" role="status"></span>
   </div>`;
 }
@@ -88,6 +88,9 @@ async function apostilaEditorAbrir(i){
   APED.base = salvo || APED.original; APED.sujo = false;
   ed.querySelector('#aped-corpo').addEventListener('input', () => { APED.sujo = true; });
 }
+let apedSel = null;
+document.addEventListener('selectionchange', () => { const c = document.getElementById('aped-corpo'); const s = window.getSelection(); if(c && s && s.rangeCount && c.contains(s.anchorNode) && !s.isCollapsed) apedSel = s.getRangeAt(0).cloneRange(); });
+function apedRestaurarSel(){ const c = document.getElementById('aped-corpo'); if(!c || !apedSel) return; c.focus(); const s = window.getSelection(); s.removeAllRanges(); s.addRange(apedSel); }
 function apedCorpo(){ return document.getElementById('aped-corpo'); }
 function apedImprimir(){
   const c = apedCorpo(); if(!c) return;
@@ -117,7 +120,7 @@ async function apedAcao(el){
     try{ localStorage.removeItem('tcdf-apostila-ed:' + APED.chave); }catch(_){} c.innerHTML = APED.original; APED.base = APED.original; APED.sujo = false;
     await apedNuvem('gravar', null); apedMsg('Texto original restaurado.'); return;
   }
-  if(a === 'pdf'){ apedMsg('Na janela de impressão, escolha "Salvar como PDF" como destino.'); return apedImprimir(); }
+  if(a === 'pdf') return apedBaixarPdf();
   if(a === 'imprimir') return apedImprimir();
   if(a === 'verpdf'){ if(APED.sujo && !confirm('Há alterações não salvas. Sair mesmo assim?')) return; apostilaPopAbrir(APED.i, true); return; }
 }
@@ -130,7 +133,8 @@ document.addEventListener('click', e => {
 document.addEventListener('change', e => {
   const s = e.target; if(!s || !s.dataset || !s.dataset.aped) return; const c = apedCorpo(); if(!c) return;
   c.focus(); APED.sujo = true;
-  if(s.dataset.aped === 'cor') document.execCommand('foreColor', false, s.value);
+  if(s.dataset.aped === 'cor'){ apedRestaurarSel(); document.execCommand('foreColor', false, s.value); }
+  if(s.dataset.aped === 'destaque-livre'){ apedRestaurarSel(); try{ document.execCommand('hiliteColor', false, s.value); }catch(_){ document.execCommand('backColor', false, s.value); } }
   if(s.dataset.aped === 'tamanho' && s.value){ document.execCommand('fontSize', false, '7'); c.querySelectorAll('font[size="7"]').forEach(f => { f.removeAttribute('size'); f.style.fontSize = s.value + 'px'; }); s.value = ''; }
   if(s.dataset.aped === 'bloco' && s.value){ document.execCommand('formatBlock', false, s.value); s.value = ''; }
 });
@@ -174,3 +178,22 @@ function apedAplicarNoPopup(c, x, ehAlvo){
   if(achou) c.classList.add('lei-com-alvo');
 }
 document.addEventListener('click', e => { const b = e.target && e.target.closest && e.target.closest('[data-aped-orig]'); if(!b) return; e.preventDefault(); e.stopPropagation(); if(typeof LEI !== 'undefined'){ LEI.verOriginal = !LEI.verOriginal; if(typeof apostilaDesenhar === 'function') apostilaDesenhar(); } }, true);
+
+/* Baixar PDF: gera o arquivo direto (html2pdf.js, carregado só no primeiro uso). Se não carregar, cai na impressão do navegador. */
+function apedCarregarPdf(){
+  if(window.html2pdf) return Promise.resolve();
+  return new Promise((ok, falha) => { const s = document.createElement('script'); s.src = 'https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js'; s.integrity = 'sha384-Yv5O+t3uE3hunW8uyrbpPW3iw6/5/Y7HitWJBLgqfMoA36NogMmy+8wWZMpn3HWc'; s.crossOrigin = 'anonymous'; s.onload = ok; s.onerror = () => falha(new Error('Não foi possível carregar o gerador de PDF.')); document.head.appendChild(s); });
+}
+async function apedBaixarPdf(){
+  const c = apedCorpo(); if(!c) return;
+  apedMsg('Gerando o PDF…');
+  try{ await apedCarregarPdf(); }catch(e){ apedMsg('Gerador de PDF indisponível: abrindo a impressão (escolha "Salvar como PDF").'); return apedImprimir(); }
+  const nome = (((APOSTILAS[APED.i] || {}).t) || 'apostila').replace(/[^\wÀ-ÿ\- ]+/g, '').trim().replace(/\s+/g, '_').slice(0, 80) + '_editada.pdf';
+  const doc = document.createElement('div'); doc.className = 'aped-pdf'; doc.innerHTML = c.innerHTML;
+  doc.style.cssText = 'font:12px/1.5 Arial,sans-serif;color:#111;background:#fff;width:720px;padding:0';
+  doc.querySelectorAll('table').forEach(tb => { tb.style.cssText = 'border-collapse:collapse;width:100%;margin:6px 0'; tb.querySelectorAll('th,td').forEach(x => { x.style.cssText = 'border:1px solid #999;padding:3px 6px;text-align:left;font-size:11px' + (x.tagName === 'TH' ? ';background:#e8eef6' : ''); }); });
+  doc.querySelectorAll('blockquote').forEach(q => { q.style.cssText = 'margin:6px 0;padding:5px 9px;border-left:4px solid #c9a227;background:#faf5e3'; });
+  doc.querySelectorAll('h1,h2,h3,h4').forEach(h => { h.style.color = '#1d3f6e'; h.style.pageBreakAfter = 'avoid'; });
+  try{ await html2pdf().set({ margin: [12, 10, 14, 10], filename: nome, image: { type: 'jpeg', quality: 0.85 }, html2canvas: { scale: 1.5, useCORS: true }, jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }, pagebreak: { mode: ['css', 'legacy'], avoid: ['tr', 'blockquote', 'h2', 'h3'] } }).from(doc).save(); apedMsg('PDF baixado.'); }
+  catch(e){ console.warn(e); apedMsg('Falhou ao gerar o PDF: abrindo a impressão.'); apedImprimir(); }
+}
