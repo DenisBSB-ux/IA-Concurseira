@@ -3266,3 +3266,5 @@ body:not(.theme-light) .sair-conf-cx{ background:#1b1f27; color:#e6e8ec; }
 .aped-corpo-pop table{ border-collapse:collapse; width:100%; margin:8px 0; } .aped-corpo-pop th,.aped-corpo-pop td{ border:1px solid rgba(128,128,128,.6); padding:4px 7px; text-align:left; }
 .aped-corpo-pop blockquote{ margin:8px 0; padding:6px 10px; border-left:4px solid #c9a227; background:rgba(201,162,39,.15); } .aped-corpo-pop mark{ color:inherit; }
 .aped-aviso{ display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+
+.aped-livre{ display:inline-flex; align-items:center; gap:5px; font-size:13px; cursor:pointer; }
