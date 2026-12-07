@@ -1,0 +1,269 @@
+{
+ "esquema": 1,
+ "slug": "contabilidade-publica",
+ "concursoId": "seec-2019-afrdf-pre",
+ "concurso": "SEEC-DF 2019 — Auditor Fiscal da Receita do Distrito Federal",
+ "versao": 1,
+ "atualizado": "2026-12-07",
+ "referencia": true,
+ "padrao": [
+  {
+   "n": "1",
+   "t": "Conceituação, objeto e campo de aplicação",
+   "topicos": [
+    "cp.1.objeto-e-natureza-da-contabilidade-publica",
+    "cp.1.campo-de-aplicacao"
+   ]
+  },
+  {
+   "n": "2",
+   "t": "Princípios e Normas de Contabilidade sob a perspectiva do Setor Público (NBCASP, NBC TSP — Estrutura Conceitual)",
+   "topicos": [
+    "cp.2.principios-de-contabilidade",
+    "cp.2.nbcasp-e-nbc-tsp-no-setor-publico",
+    "cp.2.objetivo-rcpg-e-usuarios",
+    "cp.2.caracteristicas-qualitativas",
+    "cp.2.restricoes"
+   ]
+  },
+  {
+   "n": "3.1",
+   "t": "Patrimônio Público: Ativo",
+   "topicos": [
+    "cp.3.1.ativo-passivo-receita-despesa-e-situacao-patrimo",
+    "cp.3.1.classificacao-do-ativo"
+   ]
+  },
+  {
+   "n": "3.2",
+   "t": "Patrimônio Público: Passivo",
+   "topicos": [
+    "cp.3.2.ativo-passivo-receita-despesa-e-situacao-patrimo",
+    "cp.3.2.classificacao-do-passivo"
+   ]
+  },
+  {
+   "n": "3.3",
+   "t": "Patrimônio Público: Saldo Patrimonial",
+   "topicos": [
+    "cp.3.3.patrimonio-liquido-saldo-patrimonial-e-superavit"
+   ]
+  },
+  {
+   "n": "4.1",
+   "t": "Variações Patrimoniais: Qualitativas",
+   "topicos": [
+    "cp.4.1.qualitativas-quantitativas"
+   ]
+  },
+  {
+   "n": "4.2",
+   "t": "Variações Patrimoniais: Quantitativas",
+   "topicos": [
+    "cp.4.2.qualitativas-quantitativas",
+    "cp.4.2.vpa-e-vpd-aumentativas-e-diminutivas"
+   ]
+  },
+  {
+   "n": "4.3",
+   "t": "Variações Patrimoniais: Realização da variação patrimonial",
+   "topicos": [
+    "cp.4.3.reconhecimento-fato-gerador-e-competencia",
+    "cp.4.3.competencia-orcamento-e-fato-gerador"
+   ]
+  },
+  {
+   "n": "4.4",
+   "t": "Variações Patrimoniais: Resultado patrimonial",
+   "topicos": [
+    "cp.4.4.o-que-a-dvp-evidencia-e-o-resultado-patrimonial"
+   ]
+  },
+  {
+   "n": "5",
+   "t": "Receita e Despesa sob o enfoque patrimonial",
+   "topicos": [
+    "cp.5.receita-e-despesa-patrimoniais-orcamentarias"
+   ]
+  },
+  {
+   "n": "6.1",
+   "t": "Mensuração de ativos: Ativo Imobilizado",
+   "topicos": [
+    "cp.6.1.reconhecimento-e-mensuracao-inicial-nbc-tsp-07"
+   ]
+  },
+  {
+   "n": "6.2",
+   "t": "Mensuração de ativos: Ativo Intangível",
+   "topicos": [
+    "cp.6.2.conceito-reconhecimento-e-amortizacao-nbc-tsp-08"
+   ]
+  },
+  {
+   "n": "6.3",
+   "t": "Mensuração de ativos: Reavaliação e redução ao valor recuperável",
+   "topicos": [
+    "cp.6.3.reavaliacao",
+    "cp.6.3.reducao-ao-valor-recuperavel-impairment"
+   ]
+  },
+  {
+   "n": "6.4",
+   "t": "Mensuração de ativos: Depreciação, amortização e exaustão",
+   "topicos": [
+    "cp.6.4.depreciacao-amortizacao-e-exaustao"
+   ]
+  },
+  {
+   "n": "7.1",
+   "t": "Mensuração de passivos: Provisões",
+   "topicos": [
+    "cp.7.1.provisoes-nbc-tsp-03"
+   ]
+  },
+  {
+   "n": "7.2",
+   "t": "Mensuração de passivos: Passivos Contingentes",
+   "topicos": [
+    "cp.7.2.passivos-e-ativos-contingentes-nbc-tsp-03"
+   ]
+  },
+  {
+   "n": "8",
+   "t": "Tratamento contábil aplicável aos impostos e contribuições",
+   "topicos": [
+    "cp.8.conceito-e-reconhecimento-nbc-tsp-01"
+   ]
+  },
+  {
+   "n": "9.1",
+   "t": "Sistema de custos: Classificação e nomenclatura de custos",
+   "topicos": [
+    "cp.9.1.classificacao-e-nomenclatura"
+   ]
+  },
+  {
+   "n": "9.2",
+   "t": "Sistema de custos: Aspectos legais",
+   "topicos": [
+    "cp.9.2.base-legal-do-sistema-de-custos"
+   ]
+  },
+  {
+   "n": "9.3",
+   "t": "Sistema de custos: Ambiente da informação de custos",
+   "topicos": [
+    "cp.9.3.ambiente-do-sistema-de-custos"
+   ]
+  },
+  {
+   "n": "9.4",
+   "t": "Sistema de custos: Características da informação de custos",
+   "topicos": [
+    "cp.9.4.qualidades-da-informacao-de-custos"
+   ]
+  },
+  {
+   "n": "9.5",
+   "t": "Sistema de custos: Terminologia de custos",
+   "topicos": [
+    "cp.9.5.terminologia"
+   ]
+  },
+  {
+   "n": "10",
+   "t": "Plano de contas aplicado ao setor público",
+   "topicos": [
+    "cp.10.estrutura-e-classes-do-pcasp"
+   ]
+  },
+  {
+   "n": "11.1",
+   "t": "Demonstrações contábeis: Balanço orçamentário",
+   "topicos": [
+    "cp.11.1.balanco-orcamentario-bo"
+   ]
+  },
+  {
+   "n": "11.2",
+   "t": "Demonstrações contábeis: Balanço Financeiro",
+   "topicos": [
+    "cp.11.2.balanco-financeiro-bf"
+   ]
+  },
+  {
+   "n": "11.3",
+   "t": "Demonstrações contábeis: Demonstração das variações patrimoniais",
+   "topicos": [
+    "cp.11.3.o-que-a-dvp-evidencia-e-o-resultado-patrimonial",
+    "cp.11.3.estrutura-natureza-funcao-e-contas"
+   ]
+  },
+  {
+   "n": "11.4",
+   "t": "Demonstrações contábeis: Balanço patrimonial",
+   "topicos": [
+    "cp.11.4.balanco-patrimonial-bp"
+   ]
+  },
+  {
+   "n": "11.5",
+   "t": "Demonstrações contábeis: Demonstração de fluxos de caixa",
+   "topicos": [
+    "cp.11.5.dfc-nbc-tsp-12"
+   ]
+  },
+  {
+   "n": "11.6",
+   "t": "Demonstrações contábeis: Demonstração das Mutações do Patrimônio Líquido",
+   "topicos": [
+    "cp.11.6.dmpl"
+   ]
+  },
+  {
+   "n": "11.7",
+   "t": "Demonstrações contábeis: Notas explicativas",
+   "topicos": [
+    "cp.11.7.reconhecimento-e-incerteza-de-mensuracao",
+    "cp.11.7.notas-explicativas-as-demonstracoes"
+   ]
+  },
+  {
+   "n": "11.8",
+   "t": "Demonstrações contábeis: Consolidação",
+   "topicos": [
+    "cp.11.8.consolidacao-das-demonstracoes"
+   ]
+  },
+  {
+   "n": "12",
+   "t": "Transações no setor público",
+   "topicos": [
+    "cp.12.transacoes-com-e-sem-contraprestacao-nbc-tsp-01-"
+   ]
+  },
+  {
+   "n": "13.1",
+   "t": "Receita e Despesa pública: conceito, etapas, estágios e categorias econômicas",
+   "topicos": [
+    "cp.13.1.receita-publica",
+    "cp.13.1.despesa-publica"
+   ]
+  },
+  {
+   "n": "14",
+   "t": "Execução orçamentária e financeira",
+   "topicos": [
+    "cp.14.programacao-e-execucao"
+   ]
+  },
+  {
+   "n": "15",
+   "t": "Suprimento de Fundos",
+   "topicos": [
+    "cp.15.regime-de-adiantamento-lei-4-320-arts-68-e-69"
+   ]
+  }
+ ]
+}

@@ -10,6 +10,7 @@ const TEORIA_BASE_INDICE = {
   'afo': { materia: 'AFO', perfis: ['dpdf-2026-analista'] },
   'direito-empresarial': { materia: 'Direito Empresarial', perfis: ['seec-2019-afrdf-pre'] },
   'direito-penal': { materia: 'Direito Penal', perfis: ['seec-2019-afrdf-pre'] },
+  'contabilidade-publica': { materia: 'Contabilidade Pública', perfis: ['seec-2019-afrdf-pre'] },
   'constitucional': { materia: 'Constitucional', perfis: ['padrao', 'dpdf-2026-analista', 'abdi-2026-api'] }
 };
 const TEORIA_ADMIN_UIDS = ['LjkZLfBRfNRuDxHqbA3ivlywlq23'];   // os mesmos de firestore.rules (a regra é quem de fato protege a escrita)

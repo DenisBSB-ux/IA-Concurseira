@@ -478,9 +478,20 @@ function doutrinaAfoDaQuestao(q){
   return 'afo:conceitos';
 }
 /* AFO_BLOCO:FIM */
+/* CP_BLOCO:INI (gerado por tools/gerar_apostila_cp.py) */
+const CP_TITULOS = {"1": "Conceituação, objeto e campo de aplicação", "2": "Princípios e normas de contabilidade sob a perspectiva do setor público", "3.1": "Patrimônio Público: Ativo", "3.2": "Patrimônio Público: Passivo", "3.3": "Patrimônio Público: Saldo Patrimonial", "4.1": "Variações Patrimoniais: Qualitativas", "4.2": "Variações Patrimoniais: Quantitativas", "4.3": "Variações Patrimoniais: Realização da variação patrimonial", "4.4": "Variações Patrimoniais: Resultado patrimonial", "5": "Receita e Despesa sob o enfoque patrimonial", "6.1": "Mensuração de ativos: Ativo Imobilizado", "6.2": "Mensuração de ativos: Ativo Intangível", "6.3": "Mensuração de ativos: Reavaliação e redução ao valor recuperável", "6.4": "Mensuração de ativos: Depreciação, amortização e exaustão", "7.1": "Mensuração de passivos: Provisões", "7.2": "Mensuração de passivos: Passivos Contingentes", "8": "Tratamento contábil aplicável aos impostos e contribuições", "9.1": "Sistema de custos: Classificação e nomenclatura de custos", "9.2": "Sistema de custos: Aspectos legais", "9.3": "Sistema de custos: Ambiente da informação de custos", "9.4": "Sistema de custos: Características da informação de custos", "9.5": "Sistema de custos: Terminologia de custos", "10": "Plano de contas aplicado ao setor público (PCASP)", "11.1": "Demonstrações contábeis: Balanço Orçamentário", "11.2": "Demonstrações contábeis: Balanço Financeiro", "11.3": "Demonstrações contábeis: Demonstração das Variações Patrimoniais", "11.4": "Demonstrações contábeis: Balanço Patrimonial", "11.5": "Demonstrações contábeis: Demonstração dos Fluxos de Caixa", "11.6": "Demonstrações contábeis: Demonstração das Mutações do Patrimônio Líquido", "11.7": "Demonstrações contábeis: Notas explicativas", "11.8": "Demonstrações contábeis: Consolidação", "12": "Transações no setor público", "13.1": "Receita e Despesa pública: conceito, etapas, estágios e categorias econômicas", "14": "Execução orçamentária e financeira", "15": "Suprimento de Fundos"};
+function doutrinaCpDaQuestao(q){
+  if(!/^contabilidade p[uú]blica\b/i.test(String(q.materia||'').trim())) return null;
+  for(const x of [q.tema, q.temaOriginal]){
+    const m = String(x||'').trim().match(/^(\d+(?:\.\d+)*)\b/);
+    if(m && CP_TITULOS[m[1]]) return 'cp:' + m[1];
+  }
+  return null;
+}
+/* CP_BLOCO:FIM */
 function doutrinaDaQuestao(q){
   if(!q) return null;
-  { const k = doutrinaDfDaQuestao(q) || doutrinaDadmDaQuestao(q) || doutrinaPtDaQuestao(q) || doutrinaAfoDaQuestao(q); if(k) return k; } const t = String(q.q||'') + ' ' + String(q.tema||'');
+  { const k = doutrinaDfDaQuestao(q) || doutrinaDadmDaQuestao(q) || doutrinaPtDaQuestao(q) || doutrinaAfoDaQuestao(q) || doutrinaCpDaQuestao(q); if(k) return k; } const t = String(q.q||'') + ' ' + String(q.tema||'');
   const ehConst = /constitucional/i.test(String(q.materia||''));   // 'gerações futuras' e 'eficácia' aparecem em outras disciplinas
   if(ehConst && /Bonavides|gera[çc][õo]es|dimens[õo]es.{0,30}direitos fundamentais/i.test(t)) return 'geracoes';
   if(ehConst && /efic[áa]cia (plena|contida|limitada)|normas (constitucionais )?program[áa]ticas|classifica[çc][ãa]o tripartite|aplicabilidade das normas|restringida pelo legislador infraconstitucional/i.test(t)) return 'eficacia';
@@ -498,6 +509,7 @@ function doutrinaDaQuestao(q){
 }
 function doutrinaTitulo(chave){
   if(/^afo:/.test(chave)) return 'AFO · ' + (AFO_TITULOS[String(chave).slice(4)] || 'apostila');
+  if(/^cp:/.test(chave)) return 'Contabilidade Pública · ' + (CP_TITULOS[String(chave).slice(3)] || 'apostila');
   if(/^pt:/.test(chave)) return 'Português · ' + (PT_TITULOS[String(chave).slice(3)] || 'apostila');
   if(/^df:/.test(chave)) return DF_TITULOS[String(chave).slice(3)] || 'Conhecimentos do DF';
   if(/^cst:/.test(chave)) return 'Constitucional: jurisprudência e doutrina';
@@ -540,6 +552,17 @@ function doutrinaAfoCarregar(){
     anexarScriptComTimeout(sc);
   });
   return doutrinaAfoPromessa;
+}
+let doutrinaCpPromessa = null;
+function doutrinaCpCarregar(){
+  if(typeof DOUTRINA_CP!=='undefined') return Promise.resolve();
+  if(doutrinaCpPromessa) return doutrinaCpPromessa;
+  doutrinaCpPromessa = new Promise((ok,falha)=>{
+    const sc = document.createElement('script'); sc.src = 'js/doutrina-cp.js?v=' + ((window.__TCDF_BUILD__||{}).versao||'');
+    sc.onload = ok; sc.onerror = ()=>{ doutrinaCpPromessa = null; falha(new Error('Não foi possível carregar a apostila.')); };
+    anexarScriptComTimeout(sc);
+  });
+  return doutrinaCpPromessa;
 }
 let doutrinaPtPromessa = null;
 function doutrinaPtCarregar(){
@@ -626,6 +649,10 @@ async function doutrinaAbrir(chave, uid){
     document.getElementById('lei-corpo').textContent = 'Carregando…';
     try{ await doutrinaAfoCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
     d = DOUTRINA_AFO[String(chave).slice(4)]; if(d) ini = doutrinaDfSecao(d, BY_UID[uid]||{});
+  } else if(!d && /^cp:/.test(chave)){
+    document.getElementById('lei-corpo').textContent = 'Carregando…';
+    try{ await doutrinaCpCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
+    d = DOUTRINA_CP[String(chave).slice(3)]; if(d) ini = doutrinaDfSecao(d, BY_UID[uid]||{});
   } else if(!d && /^pt:/.test(chave)){
     document.getElementById('lei-corpo').textContent = 'Carregando…';
     try{ await doutrinaPtCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
