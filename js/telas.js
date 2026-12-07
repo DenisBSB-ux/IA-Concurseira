@@ -1220,7 +1220,7 @@ function apostilaChip(materia){
   return ` <button type="button" class="ap-link" data-apostila-pop="${esc(String(APOSTILAS.indexOf(ap[0])))}" title="${um ? 'Ler a apostila em PDF (abre numa janela)' : 'Ler as ' + n + ' apostilas desta matéria (abre numa janela)'}"><span class="ap-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6M9 12h6"/></svg></span><span class="ap-tx">${um ? 'Apostila' : n + ' apostilas'}</span></button>`;
 }
 /* janela (pop-up) com o PDF da apostila: arquivo do site direto; do Drive, pela visualização incorporada */
-function apostilaPopAbrir(i){
+function apostilaPopAbrir(i, semEditor){
   const a = (typeof APOSTILAS !== 'undefined') ? APOSTILAS[i] : null; if(!a) return;
   const irmas = APOSTILAS.map((x, j) => x.m === a.m ? j : -1).filter(j => j >= 0);
   const url = apostilaUrl(a), src = a.url ? a.url + '#view=FitH&toolbar=1' : 'https://drive.google.com/file/d/' + a.id + '/preview';
@@ -1233,6 +1233,7 @@ function apostilaPopAbrir(i){
     <iframe class="ap-pop-fr" src="${esc(src)}" title="${esc(a.t)}"></iframe>
     <p class="ap-pop-ajuda">Se o PDF não aparecer aqui (alguns celulares não mostram PDF em janela), use <b>↗ Abrir</b> ou <b>⬇ Baixar</b>.</p></div>`;
   document.body.appendChild(box);
+  try{ if(!semEditor && typeof apedTemSalvo === 'function' && apedTemSalvo(a)) apostilaEditorAbrir(i); }catch(_){}   // já tem versão editada salva: abre direto nela
 }
 document.addEventListener('click', e => {
   const t = e.target; if(!t || !t.closest) return;
