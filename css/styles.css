@@ -3268,3 +3268,10 @@ body:not(.theme-light) .sair-conf-cx{ background:#1b1f27; color:#e6e8ec; }
 .aped-aviso{ display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
 
 .aped-livre{ display:inline-flex; align-items:center; gap:5px; font-size:13px; cursor:pointer; }
+
+.aped-pal-wrap{ position:relative; display:inline-block; }
+.aped-pal{ position:absolute; top:100%; left:0; z-index:30; margin-top:4px; padding:8px; display:grid; grid-template-columns:repeat(5,26px); gap:6px; border-radius:10px; background:#1b2229; border:1px solid rgba(128,128,128,.5); box-shadow:0 8px 24px rgba(0,0,0,.45); }
+.aped-pal[hidden]{ display:none; }
+.aped-pal .aped-cor{ width:26px; height:26px; border-radius:6px; padding:0; border:1px solid rgba(0,0,0,.35); cursor:pointer; }
+.aped-pal .aped-cor:hover{ outline:2px solid #4f8fd6; }
+body.theme-light .aped-pal{ background:#fff; }
