@@ -1233,7 +1233,8 @@ function apostilaPopAbrir(i, semEditor){
     <iframe class="ap-pop-fr" src="${esc(src)}" title="${esc(a.t)}"></iframe>
     <p class="ap-pop-ajuda">Se o PDF não aparecer aqui (alguns celulares não mostram PDF em janela), use <b>↗ Abrir</b> ou <b>⬇ Baixar</b>.</p></div>`;
   document.body.appendChild(box);
-  try{ if(!semEditor && typeof apedTemSalvo === 'function' && apedTemSalvo(a)) apostilaEditorAbrir(i); }catch(_){}   // já tem versão editada salva: abre direto nela
+  try{ if(!semEditor && typeof apedTemSalvo === 'function' && apedTemSalvo(a)) apostilaEditorAbrir(i); }catch(_){}
+  try{ const bt = box.querySelector('[data-ap-editar]'); if(bt){ bt.hidden = true; fetch(a.url.replace(/\.pdf$/i, '.md'), { method: 'HEAD' }).then(r => { if(r.ok) bt.hidden = false; }).catch(() => {}); } }catch(_){}   // só mostra Editar texto quando existe o .md da apostila   // já tem versão editada salva: abre direto nela
 }
 document.addEventListener('click', e => {
   const t = e.target; if(!t || !t.closest) return;
