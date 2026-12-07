@@ -35,6 +35,7 @@ function apedMdParaHtml(md){
   }
   return out.join('\n');
 }
+function apedTemSalvo(a){ try{ return !!(a && a.url && localStorage.getItem('tcdf-apostila-ed:' + a.url.replace(/\.pdf$/i, '.md'))); }catch(_){ return false; } }
 function apedLocal(){ try{ return localStorage.getItem('tcdf-apostila-ed:' + APED.chave); }catch(_){ return null; } }
 function apedMsg(t){ const el = document.getElementById('aped-msg'); if(el){ el.textContent = t; clearTimeout(apedMsg._t); apedMsg._t = setTimeout(() => { el.textContent = ''; }, 4000); } }
 
@@ -118,7 +119,7 @@ async function apedAcao(el){
   }
   if(a === 'pdf'){ apedMsg('Na janela de impressão, escolha "Salvar como PDF" como destino.'); return apedImprimir(); }
   if(a === 'imprimir') return apedImprimir();
-  if(a === 'verpdf'){ if(APED.sujo && !confirm('Há alterações não salvas. Sair mesmo assim?')) return; apostilaPopAbrir(APED.i); return; }
+  if(a === 'verpdf'){ if(APED.sujo && !confirm('Há alterações não salvas. Sair mesmo assim?')) return; apostilaPopAbrir(APED.i, true); return; }
 }
 document.addEventListener('click', e => {
   const t = e.target; if(!t || !t.closest) return;
