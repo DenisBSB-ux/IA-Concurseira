@@ -81,14 +81,6 @@ const APOSTILAS = [
   "local": true
  },
  {
-  "m": "D.Tributário",
-  "t": "Direito Tributário (04/09)",
-  "id": "1KrMXL6RCTKdSc8yCsNEPq24y3Bt9pRbz",
-  "kb": 561,
-  "url": "apostilas/d-tributario-direito-tributario-04-09.pdf",
-  "local": true
- },
- {
   "m": "Lei 14.133 220",
   "t": "Nova Lei de Licitações e Contratos (Lei 14.133/2021)",
   "id": "1xWibJ_HBoicKwv8pH_B4DkFGeWYNBIr6",
@@ -322,12 +314,20 @@ const APOSTILAS = [
  },
  {
   "m": "D.Tributário",
-  "t": "Direito Tributário e Legislação Tributária — apostila por itens do edital",
+  "t": "Direito Tributário — apostila completa (04/09 + itens complementares)",
   "id": "",
-  "kb": 692,
-  "url": "apostilas/d-tributario/Direito_e_Legislacao_Tributaria_apostila.pdf",
+  "kb": 945,
+  "url": "apostilas/d-tributario/Direito_Tributario_apostila.pdf",
   "local": true
  },
+ {
+  "m": "D.Tributário",
+  "t": "Legislação Tributária do DF — apostila por itens do edital",
+  "id": "",
+  "kb": 411,
+  "url": "apostilas/legislacao-tributaria/Legislacao_Tributaria_apostila.pdf",
+  "local": true
+ }
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
 const APOSTILA_ALIAS = { 'auditoria tributaria df': 'Lei Distrital nº 4.717/2011 (reestrutura a Carreira de Auditoria Tributária do Distrito Federal)', 'redes': 'Redes de Computadores', 'direito constitucional': 'Constitucional', 'lingua portuguesa': 'Português', 'portugues': 'Português' };
