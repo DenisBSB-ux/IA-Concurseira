@@ -1,0 +1,1850 @@
+# Legislação Tributária do DF
+
+## 1. Legislação tributária básica do Distrito Federal
+
+### 1.1 Lei Orgânica do Distrito Federal (Título IV - Da Tributação e do Orçamento do Distrito Federal)
+
+**Texto da lei**
+
+- Art. 150. · CF Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
+  - I - exigir ou aumentar tributo sem lei que o estabeleça;
+  - II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
+  - III - cobrar tributos:
+  - a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;
+  - b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou; (Vide Emenda Constitucional nº 3, de 1993)
+  - c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+  - IV - utilizar tributo com efeito de confisco;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 149. · CF Compete exclusivamente à União instituir contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas, observado o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às contribuições a que alude o dispositivo.
+  - § 1º A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões.
+  - § 1º-A. Quando houver déficit atuarial, a contribuição ordinária dos aposentados e pensionistas poderá incidir sobre o valor dos proventos de aposentadoria e de pensões que supere o salário-mínimo.
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 131. · LODF As isenções, anistias, remissões, benefícios e incentivos fiscais que envolvam matéria tributária e previdenciária, inclusive as que sejam objeto de convênios celebrados entre o Distrito Federal e a União, Estados e Municípios, observarão o seguinte:
+  - I - só poderão ser concedidos ou revogados por meio de lei específica, aprovada por dois terços dos membros da Câmara Legislativa, obedecidos os limites de prazo e valor;
+  - II – não serão concedidos no último exercício de cada legislatura, salvo os benefícios fiscais relativos ao imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, deliberados na forma do inciso VII do § 5º do art. 135, e no caso de calamidade pública, nos termos da lei. (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 38 de 10/04/2002)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 145. · CF A União, os Estados, o Distrito Federal e os Municípios poderão instituir os seguintes tributos:
+  - I - impostos;
+  - II - taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição;
+  - III - contribuição de melhoria, decorrente de obras públicas.
+  - § 1º Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte.
+  - § 2º As taxas não poderão ter base de cálculo própria de impostos.
+  - § 3º O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente. (Incluído pela Emenda Constitucional nº 132, de 2023)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 155. · CF Compete aos Estados e ao Distrito Federal instituir impostos sobre: (Redação dada pela Emenda Constitucional nº 3, de 1993)
+  - I - transmissão causa mortis e doação, de quaisquer bens ou direitos; (Redação dada pela Emenda Constitucional nº 3, de 1993)
+  - II - operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior; (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+  - III - propriedade de veículos automotores. (Redação dada pela Emenda Constitucional nº 3, de 1993)
+  - § 1º O imposto previsto no inciso I: (Redação dada pela Emenda Constitucional nº 3, de 1993)
+  - I - relativamente a bens imóveis e respectivos direitos, compete ao Estado da situação do bem, ou ao Distrito Federal;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+
+**O que a banca cobra**
+
+- Compete ao DF instituir contribuição de iluminação pública, podendo cobrá-la na fatura de energia elétrica.
+- Taxa não pode ter base de cálculo própria de imposto, ainda que o serviço seja específico e divisível, e não pode tê-la.
+- A contribuição previdenciária dos servidores do DF não pode ter alíquota inferior à cobrada dos servidores efetivos da União.
+- Nenhuma taxa pode ser aplicada em despesa estranha ao serviço, exceto as decorrentes do poder de polícia, e não inclusive essas.
+- Veda-se cobrar tributo no mesmo exercício da lei e antes de noventa dias; a contribuição previdenciária dos servidores escapa só do exercício financeiro.
+- A vedação dos noventa dias não se aplica à fixação da base de cálculo de IPVA e IPTU, e não se aplica também.
+- A lei pode atribuir a sujeito passivo a condição de responsável por imposto de fato gerador futuro, com restituição imediata e preferencial se o fato presumido não ocorrer.
+- Isenções, anistias e benefícios fiscais exigem lei específica, sem o quórum de maioria absoluta citado.
+
+> Macete: Contribuição previdenciária: só noventena.
+
+> Pegadinha: A contribuição previdenciária continua sujeita aos noventa dias.
+
+## 2. Lei Complementar Distrital nº 4/1994 e suas alterações (Código Tributário do Distrito Federal)
+
+### 2.1 Decreto-Lei nº 82/1966 (regula o Sistema Tributário do Distrito Federal)
+
+**Texto da lei**
+
+- Art. 136. · Decreto-lei 82 A obrigação tributária é principal ou acessória.
+  - § 1º A obrigação principal surge com a ocorrência do fato gerador, tem por objeto o pagamento do tributo ou penalidade pecuniária e extingue-se juntamente com o crédito dela decorrente.
+  - § 2º A obrigação acessória decorre da legislação tributária e tem por objeto as prestações, positivas ou negativas, nela previstas no interêsse da arrecadação ou da fiscalização dos tributos.
+  - § 3º A ilicitude do fato gerador, inclusive a prática de ato simulado, nulo ou anulável, bem como a prática de ato sem licença, licença ainda não concedida ou inconcedível, não exime o pagamento dos tributos correspondentes.
+  - § 4º A inobservância da obrigação acessória converte-a em obrigação principal relativamente à penalidade pecuniária.
+- Art. 2º · Decreto-lei 82 Integram o Sistema Tributário do Distrito Federal:
+  - I - Impostos:
+  - a) Impôsto Predial e Territorial Urbano;
+  - b) Impôsto de Transmissão;
+  - c) Impôsto sôbre a Circulação de Mercadorias;
+  - d) Impôsto sôbre Serviços.
+  - II - Taxas:
+  - a) Taxa de Veículos;
+  - b) Taxa de Cemitérios;
+  - c) Taxa de Fiscalização de Obras;
+  - d) Taxa de Uso de Logradouros;
+  - e) Taxa de Expediente.
+  - III - Contribuição de Melhoria.
+  - TÍTULO II
+  - Dos Impostos
+  - CAPÍTULO I
+  - Do Impôsto Predial e Territorial Urbano
+  - SEÇÃO I
+  - Incidência e Contribuintes
+- Art. 113. · CTN A obrigação tributária é principal ou acessória.
+  - § 1º A obrigação principal surge com a ocorrência do fato gerador, tem por objeto o pagamento de tributo ou penalidade pecuniária e extingue-se juntamente com o crédito dela decorrente.
+  - § 2º A obrigação acessória decorre da legislação tributária e tem por objeto as prestações, positivas ou negativas, nela previstas no interêsse da arrecadação ou da fiscalização dos tributos.
+  - § 3º A obrigação acessória, pelo simples fato da sua inobservância, converte-se em obrigação principal relativamente à penalidade pecuniária.
+- Art. 137. · Decreto-lei 82 Ainda quando gozarem de isenção, os contribuintes e responsáveis facilitarão o lançamento, a fiscalização e a cobrança dos tributos, ficando especialmente obrigados a:
+  - I - Apresentar guias e declarações, e escriturar nos livros próprios os fatos geradores da obrigação tributária, segundo as normas desta lei e de seus regulamentos;
+  - II - Conservar e apresentar os livros e os documentos que, de algum modo, se refiram a operação ou situação que possa constituir fato gerador de obrigação tributária ou que constituam comprovante da veracidade dos dados consignados nas guias, documentos e livros fiscais.
+  - III - Prestar, sempre que solicitados pelas autoridades fiscais, informações e esclarecimentos relativos a operações que, a juízo do fisco, possa constituir fato gerador de obrigação tributária.
+  - CAPÍTULO II
+  - Do Fato Gerador e da Aplicação da Lei Tributária
+- Art. 140. · Decreto-lei 82 Esta Lei e seus regulamentos aplicam-se ao ato ou fato pretérito:
+  - I - Em qualquer caso, quando seja expressamente interpretativa, excluída a aplicação de penalidade à infração dos dispositivos interpretados;
+  - II - tratando-se de ato não definitivamente julgado:
+  - a) quando deixa de defini-lo como infração;
+  - b) quando lhe comine penalidade menos severa que a lei anterior.
+  - c) quando deixe de tratá-lo como contrário a qualquer exigência de ação ou omissão, desde que não tenha sido fraudulento e não tenha implicado em falta do pagamento de tributo.
+  - CAPÍTULO III
+  - Da Consulta e dos Atos Normativos
+- Art. 141. · Decreto-lei 82 É facultado a qualquer interessado dirigir consulta às repartições competentes sôbre assuntos relacionados com a interpretação e a aplicação das leis tributárias e seus regulamentos.
+  - Parágrafo único. A consulta será formulada com objetividade e clareza e sòmente focalizará dúvidas ou circunstâncias atinentes à situação do contribuinte.
+
+**O que a banca cobra**
+
+- O Sistema Tributário do DF inclui, entre os impostos, IPTU, imposto de transmissão, ICM e ISS.
+- O Sistema Tributário do DF compreende taxas, como cemitérios, fiscalização de obras e expediente, e ainda a contribuição de melhoria.
+- A obrigação principal nasce com o fato gerador, tem por objeto tributo ou penalidade pecuniária e se extingue juntamente com o crédito, e não independentemente dele.
+- Obrigação acessória decorre da legislação tributária e tem por objeto prestações positivas ou negativas no interesse da arrecadação ou da fiscalização dos tributos.
+- A ilicitude do fato gerador não exime o sujeito passivo do tributo, que é devido além da penalidade, e não apenas a penalidade.
+- A inobservância de obrigação acessória converte-a em obrigação principal quanto à penalidade pecuniária.
+- A isenção não dispensa o cumprimento de obrigações acessórias, e não dispensa de guias, declarações e livros.
+- Lei expressamente interpretativa aplica-se a ato pretérito, excluída a penalidade pela infração dos dispositivos interpretados.
+
+> Macete: Acessória = fazer ou não fazer; principal = pagar. Tributo não tem natureza de sanção; a ilicitude é irrelevante para devê-lo.
+
+> Pegadinha: Item reproduz a definição clássica; as prestações podem ser de fazer ou de não fazer. A conversão vale só para a penalidade pecuniária, não para o dever acessório em si.
+
+## 3. Processo Administrativo Fiscal Contencioso e Voluntário do Distrito Federal (Lei Distrital nº 4.567/2011 e Decreto nº 33.269/2011)
+
+### 3 Processo Administrativo Fiscal Contencioso e Voluntário do Distrito Federal (Lei Distrital nº 4.567/2011 e Decreto nº 33.269/2011)
+
+**Texto da lei**
+
+- Art. 12. · Lei 4.567 Considera-se feita a intimação:
+  - I – na data da ciência ou da declaração de que trata o art. 11, I;
+  - II – na data da ciência no aviso de recebimento, na hipótese do art. 11, II, ou, se a data for omitida, 15 (quinze) dias após a entrega da intimação nos correios;
+  - III – 30 dias após a publicação no DODF; (Inciso Alterado(a) pelo(a) Lei 7587 de 28/11/2024)
+  - V – na data da publicação, na hipótese do art. 11, V.
+  - § 1º O comparecimento espontâneo do contribuinte supre a falta de intimação.
+  - § 2º Nas hipóteses previstas no art. 11, § 3º, a intimação dos atos e das decisões se considerará efetuada na data da publicação no DODF.
+  - CAPÍTULO IV
+  - DOS IMPEDIMENTOS E DA SUSPEIÇÃO
+- Art. 1º · Lei 4.567 Esta Lei disciplina o Processo Administrativo Fiscal – PAF, de jurisdição contenciosa ou voluntária, no âmbito do Distrito Federal.
+- Art. 3º · Lei 4.567 Os atos serão públicos, exceto quando o sigilo se impuser por motivo de ordem pública, caso em que será assegurada a participação do sujeito passivo.
+- Art. 7º · Lei 4.567 Os atos serão praticados no prazo de 30 (trinta) dias, salvo disposição em contrário.
+- Art. 8º · Lei 4.567 Os prazos para a prática de atos não correm contra o Fisco na pendência do cumprimento de diligências ou intimações expedidas pela autoridade fiscal.
+- Art. 10. · Lei 4.567 O documento remetido pelo sujeito passivo por via postal será considerado entregue, para efeito de contagem de prazo, na data do recebimento pela autoridade fiscal.
+  - CAPÍTULO III
+  - DA INTIMAÇÃO
+
+**O que a banca cobra**
+
+- PAF no DF tem jurisdição contenciosa ou voluntária e segue motivação, duração razoável e devido processo legal.
+- Os atos do processo administrativo fiscal são em regra públicos, mas admite-se sigilo nas hipóteses legais, como proteção do sigilo fiscal, e não em nenhuma hipótese.
+- Atos praticados no prazo padrão, contando-se dias úteis, excluído o dia de início e incluído o do vencimento.
+- Prazos não correm contra o Fisco durante diligências ou intimações pendentes expedidas pela autoridade fiscal.
+- O documento enviado por via postal considera-se entregue na data do recebimento pelo órgão, e não na data da postagem.
+- Prazo processual no TARF fica suspenso de 20 de dezembro a 10 de janeiro, inclusive.
+- Intimação postal vale na data da ciência no aviso; se omitida, 15 dias após a entrega nos correios.
+- A intimação por publicação no DODF considera-se feita na data da publicação, exceto na intimação dos atos dos órgãos julgadores, em que a regra é outra distinta.
+
+> Macete: Publicidade é regra, não absoluta. Prazo conta do recebimento, não da postagem.
+
+## 4. Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunic
+
+### 4.1 Lei Distrital nº 1.254/1996 e suas alterações (Lei do ICMS no DF)
+
+**Texto da lei**
+
+- Art. 155. · CF Compete aos Estados e ao Distrito Federal instituir impostos sobre: (Redação dada pela Emenda Constitucional nº 3, de 1993)
+  - I - transmissão causa mortis e doação, de quaisquer bens ou direitos; (Redação dada pela Emenda Constitucional nº 3, de 1993)
+  - II - operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior; (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+  - III - propriedade de veículos automotores. (Redação dada pela Emenda Constitucional nº 3, de 1993)
+  - § 1º O imposto previsto no inciso I: (Redação dada pela Emenda Constitucional nº 3, de 1993)
+  - I - relativamente a bens imóveis e respectivos direitos, compete ao Estado da situação do bem, ou ao Distrito Federal;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 150. · CF Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
+  - I - exigir ou aumentar tributo sem lei que o estabeleça;
+  - II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
+  - III - cobrar tributos:
+  - a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;
+  - b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou; (Vide Emenda Constitucional nº 3, de 1993)
+  - c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+  - IV - utilizar tributo com efeito de confisco;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 4º · LC 87 Contribuinte é qualquer pessoa, física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior.
+  - Parágrafo único. É também contribuinte a pessoa física ou jurídica que, mesmo sem habitualidade: Parágrafo único. É também contribuinte a pessoa física ou jurídica que, mesmo sem habitualidade ou intuito comercial: (Redação dada pela Lcp 114, de 16.12.2002)
+  - § 1º É também contribuinte a pessoa física ou jurídica que, mesmo sem habitualidade ou intuito comercial: (Transformado do parágrafo único pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+  - I – importe mercadorias ou bens do exterior, qualquer que seja a sua finalidade; (Redação dada pela Lcp 114, de 16.12.2002)
+  - II - seja destinatária de serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 20. · LC 87 Para a compensação a que se refere o artigo anterior, é assegurado ao sujeito passivo o direito de creditar-se do imposto anteriormente cobrado em operações de que tenha resultado a entrada de mercadoria, real ou simbólica, no estabelecimento, inclusive a destinada ao seu uso ou consumo ou ao ativo permanente, ou o recebimento de serviços de transporte interestadual e intermunicipal ou de comunicação.
+  - § 1º Não dão direito a crédito as entradas de mercadorias ou utilização de serviços resultantes de operações ou prestações isentas ou não tributadas, ou que se refiram a mercadorias ou serviços alheios à atividade do estabelecimento.
+  - § 2º Salvo prova em contrário, presumem-se alheios à atividade do estabelecimento os veículos de transporte pessoal.
+  - § 3º É vedado o crédito relativo a mercadoria entrada no estabelecimento ou a prestação de serviços a ele feita:
+  - I - para integração ou consumo em processo de industrialização ou produção rural, quando a saída do produto resultante não for tributada ou estiver isenta do imposto, exceto se tratar-se de saída para o exterior;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 8º · LC 87 A base de cálculo, para fins de substituição tributária, será:
+  - I - em relação às operações ou prestações antecedentes ou concomitantes, o valor da operação ou prestação praticado pelo contribuinte substituído;
+  - II - em relação às operações ou prestações subseqüentes, obtida pelo somatório das parcelas seguintes:
+  - a) o valor da operação ou prestação própria realizada pelo substituto tributário ou pelo substituído intermediário;
+  - b) o montante dos valores de seguro, de frete e de outros encargos cobrados ou transferíveis aos adquirentes ou tomadores de serviço;
+  - c) a margem de valor agregado, inclusive lucro, relativa às operações ou prestações subseqüentes.
+  - § 1º Na hipótese de responsabilidade tributária em relação às operações ou prestações antecedentes, o imposto devido pelas referidas operações ou prestações será pago pelo responsável, quando:
+  - I – da entrada ou recebimento da mercadoria, do bem ou do serviço; (Redação dada pela Lcp 114, de 16.12.2002)
+  - II - da saída subseqüente por ele promovida, ainda que isenta ou não tributada;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 2º · LC 87 O imposto incide sobre:
+  - I - operações relativas à circulação de mercadorias, inclusive o fornecimento de alimentação e bebidas em bares, restaurantes e estabelecimentos similares;
+  - II - prestações de serviços de transporte interestadual e intermunicipal, por qualquer via, de pessoas, bens, mercadorias ou valores;III - prestações onerosas de serviços de comunicação, por qualquer meio, inclusive a geração, a emissão, a recepção, a transmissão, a retransmissão, a repetição e a ampliação de comunicação de qualquer natureza;
+  - IV - fornecimento de mercadorias com prestação de serviços não compreendidos na competência tributária dos Municípios;
+  - V - fornecimento de mercadorias com prestação de serviços sujeitos ao imposto sobre serviços, de competência dos Municípios, quando a lei complementar aplicável expressamente o sujeitar à incidência do imposto estadual.
+  - § 1º O imposto incide também:
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+
+**O que a banca cobra**
+
+- Contribuinte do ICMS é quem realiza, com habitualidade ou em volume que caracterize intuito comercial, circulação de mercadoria ou transporte interestadual, intermunicipal e comunicação, mesmo iniciados no exterior.
+- Crédito de CIAP de R$ 432.000 é apropriado à razão de 1/48 ao mês, ou seja, R$ 9.000, e não livremente nem em 24 ou 96 meses.
+- Em operação interestadual, o ICMS é partilhado entre origem e destino; não é recolhido totalmente ao estado do vendedor.
+- Livros, jornais, periódicos e papel de impressão gozam de imunidade de ICMS, e não crédito imprescritível nem competência municipal.
+- O ICMS não incide sobre operações interestaduais com petróleo, lubrificantes e combustíveis derivados, e não incide com recolhimento ao destino.
+- Na substituição tributária, a base de cálculo inclui seguro, frete e outros encargos, e não exclui.
+- Há incidência de ICMS no fornecimento de alimentação e bebidas em bares e restaurantes, e não no ouro financeiro nem nos salvados.
+- Aplica-se a alíquota interestadual, e o estado do destinatário fica com a diferença para a interna, e não a origem.
+
+> Macete: 432.000 ÷ 48 = 9.000. Interestadual de combustível: sem ICMS na origem.
+
+> Pegadinha: As alternativas que mudam o prazo para 24 ou 96 meses ou liberam a apropriação ignoram a fração fixa de 1/48. Competência para fixar alíquota de ICMS é de Estados e DF, e o direito ao crédito se sujeita a prazo.
+
+### 4.2 Lei Kandir (Lei Federal nº 87/1996 e suas alterações)
+
+**Texto da lei**
+
+- Art. 3º · LC 87 O imposto não incide sobre:
+  - I - operações com livros, jornais, periódicos e o papel destinado a sua impressão;
+  - II - operações e prestações que destinem ao exterior mercadorias, inclusive produtos primários e produtos industrializados semi-elaborados, ou serviços; (Vide Lei Complementar nº 102, de 2000) (Vide Lei Complementar nº 102, de 2000)
+  - III - operações interestaduais relativas a energia elétrica e petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, quando destinados à industrialização ou à comercialização;
+  - IV - operações com ouro, quando definido em lei como ativo financeiro ou instrumento cambial;
+  - V - operações relativas a mercadorias que tenham sido ou que se destinem a ser utilizadas na prestação, pelo próprio autor da saída, de serviço de qualquer natureza definido em lei complementar como sujeito ao imposto sobre serviços, de competência dos Municípios, ressalvadas as hipóteses previstas na mesma lei complementar;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 4º · LC 87 Contribuinte é qualquer pessoa, física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior.
+  - Parágrafo único. É também contribuinte a pessoa física ou jurídica que, mesmo sem habitualidade: Parágrafo único. É também contribuinte a pessoa física ou jurídica que, mesmo sem habitualidade ou intuito comercial: (Redação dada pela Lcp 114, de 16.12.2002)
+  - § 1º É também contribuinte a pessoa física ou jurídica que, mesmo sem habitualidade ou intuito comercial: (Transformado do parágrafo único pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+  - I – importe mercadorias ou bens do exterior, qualquer que seja a sua finalidade; (Redação dada pela Lcp 114, de 16.12.2002)
+  - II - seja destinatária de serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 1º · LC 87 Compete aos Estados e ao Distrito Federal instituir o imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior.
+- Art. 2º · LC 87 O imposto incide sobre:
+  - I - operações relativas à circulação de mercadorias, inclusive o fornecimento de alimentação e bebidas em bares, restaurantes e estabelecimentos similares;
+  - II - prestações de serviços de transporte interestadual e intermunicipal, por qualquer via, de pessoas, bens, mercadorias ou valores;III - prestações onerosas de serviços de comunicação, por qualquer meio, inclusive a geração, a emissão, a recepção, a transmissão, a retransmissão, a repetição e a ampliação de comunicação de qualquer natureza;
+  - IV - fornecimento de mercadorias com prestação de serviços não compreendidos na competência tributária dos Municípios;
+  - V - fornecimento de mercadorias com prestação de serviços sujeitos ao imposto sobre serviços, de competência dos Municípios, quando a lei complementar aplicável expressamente o sujeitar à incidência do imposto estadual.
+  - § 1º O imposto incide também:
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 11. · LC 87 O local da operação ou da prestação, para os efeitos da cobrança do imposto e definição do estabelecimento responsável, é:
+  - I - tratando-se de mercadoria ou bem:
+  - a) o do estabelecimento onde se encontre, no momento da ocorrência do fato gerador;
+  - b) onde se encontre, quando em situação irregular pela falta de documentação fiscal ou quando acompanhado de documentação inidônea, como dispuser a legislação tributária;
+  - c) o do estabelecimento que transfira a propriedade, ou o título que a represente, de mercadoria por ele adquirida no País e que por ele não tenha transitado;
+  - d) importado do exterior, o do estabelecimento onde ocorrer a entrada física;
+  - e) importado do exterior, o do domicílio do adquirente, quando não estabelecido;
+  - f) aquele onde seja realizada a licitação, no caso de arrematação de mercadoria ou bem importados do exterior e apreendidos ou abandonados; (Redação dada pela Lcp 114, de 16.12.2002)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+
+**O que a banca cobra**
+
+- A instituição do ICMS compete aos Estados e ao Distrito Federal, e não à União nem aos Municípios.
+- Itens I e III certos: ICMS não incide sobre livros, jornais e periódicos, e na importação o local é onde ocorre a entrada física; contribuinte não exige só habitualidade.
+- O ICMS é de competência dos Estados e do DF, mesmo que a operação ou prestação se inicie no exterior.
+- Na importação, o ICMS incide ainda que o importador não seja contribuinte habitual, qualquer que seja a finalidade, e não desde que seja habitual.
+- O ICMS abrange o fornecimento de alimentação e bebidas em bares e restaurantes e de mercadorias com serviços não sujeitos ao ISS municipal.
+- Não incide ICMS na exportação; equipara-se a ela a saída com fim específico de exportação para trading ou armazém alfandegado.
+- Em operações interestaduais com energia elétrica e petróleo, o ICMS não incide quando destinados à industrialização ou comercialização, e não ao consumo final.
+- O ICMS não incide sobre arrendamento mercantil, mas incide sobre a venda do bem arrendado ao arrendatário; não é operação financeira isenta.
+
+> Macete: I e III certos; II só com habitualidade é falso. ICMS = mercadorias + transporte interestadual/intermunicipal + comunicação.
+
+> Pegadinha: Contribuintes e empresas apenas figuram no polo passivo; não detêm competência para instituir o imposto. O item II soa correto, mas esquece o volume que caracteriza intuito comercial e o importador sem habitualidade.
+
+### 4.3 Lei Distrital nº 5.005/2012 e suas alterações (Regime Especial de tributação do ICMS nas operações realizadas por contribuinte industrial, atacadista e distribuidor)
+
+**Texto da lei**
+
+- Art. 149. · CF Compete exclusivamente à União instituir contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas, observado o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às contribuições a que alude o dispositivo.
+  - § 1º A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões.
+  - § 1º-A. Quando houver déficit atuarial, a contribuição ordinária dos aposentados e pensionistas poderá incidir sobre o valor dos proventos de aposentadoria e de pensões que supere o salário-mínimo.
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 40. · CF O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+  - § 1º O servidor abrangido por regime próprio de previdência social será aposentado: (Redação dada pela Emenda Constitucional nº 103, de 2019)
+  - I - por incapacidade permanente para o trabalho, no cargo em que estiver investido, quando insuscetível de readaptação, hipótese em que será obrigatória a realização de avaliações periódicas para verificação da continuidade das condições que ensejaram a concessão da aposentadoria, na forma de lei do respectivo ente federativo; (Redação dada pela Emenda Constitucional nº 103, de 2019)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 167. · CF São vedados:
+  - I - o início de programas ou projetos não incluídos na lei orçamentária anual;
+  - II - a realização de despesas ou a assunção de obrigações diretas que excedam os créditos orçamentários ou adicionais;
+  - III - a realização de operações de créditos que excedam o montante das despesas de capital, ressalvadas as autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados pelo Poder Legislativo por maioria absoluta; (Vide Emenda constitucional nº 106, de 2020)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 20. · CF São bens da União:
+  - I - os que atualmente lhe pertencem e os que lhe vierem a ser atribuídos;
+  - II - as terras devolutas indispensáveis à defesa das fronteiras, das fortificações e construções militares, das vias federais de comunicação e à preservação ambiental, definidas em lei;
+  - III - os lagos, rios e quaisquer correntes de água em terrenos de seu domínio, ou que banhem mais de um Estado, sirvam de limites com outros países, ou se estendam a território estrangeiro ou dele provenham, bem como os terrenos marginais e as praias fluviais;
+  - IV - as ilhas fluviais e lacustres nas zonas limítrofes com outros países; as praias marítimas; as ilhas oceânicas e as costeiras, excluídas, destas, as áreas referidas no art. 26, II; IV as ilhas fluviais e lacustres nas zonas limítrofes com outros países; as praias marítimas; as ilhas oceânicas e as costeiras, excluídas, destas, as que contenham a sede de Municípios, exceto aquelas áreas afetadas ao serviço público e a unidade ambiental federal, e as referidas no art. 26, II; (Redação dada pela Emenda Constitucional nº 46, de 2005)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 152. · CF É vedado aos Estados, ao Distrito Federal e aos Municípios estabelecer diferença tributária entre bens e serviços, de qualquer natureza, em razão de sua procedência ou destino.
+- Art. 195. · CF A seguridade social será financiada por toda a sociedade, de forma direta e indireta, nos termos da lei, mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das seguintes contribuições sociais: (Vide Emenda Constitucional nº 20, de 1998)
+  - I - do empregador, da empresa e da entidade a ela equiparada na forma da lei, incidentes sobre: (Redação dada pela Emenda Constitucional nº 20, de 1998)
+  - a) a folha de salários e demais rendimentos do trabalho pagos ou creditados, a qualquer título, à pessoa física que lhe preste serviço, mesmo sem vínculo empregatício; (Incluído pela Emenda Constitucional nº 20, de 1998)
+  - b) a receita ou o faturamento;
+  - b) a receita ou o faturamento; (Incluído pela Emenda Constitucional nº 20, de 1998) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+  - c) o lucro; (Incluído pela Emenda Constitucional nº 20, de 1998)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+
+**O que a banca cobra**
+
+- A União pode cobrar contribuição previdenciária de comissionado exclusivo e empregado público, que estão no regime geral, e não é vedado.
+- A reforma tributária ampliou a contribuição de iluminação pública para custear também sistemas de monitoramento para segurança e preservação de logradouros.
+- A contribuição de iluminação pública custeia, expande e melhora a iluminação e também monitoramento de logradouros, e não somente iluminação.
+- A CIDE é de competência exclusiva da União; estados não podem instituí-la, e não é legítima pelos estados.
+- Os municípios e o Distrito Federal podem instituir a contribuição para custeio, expansão e melhoria da iluminação e do monitoramento de logradouros, cobrável na fatura de energia.
+- As contribuições do empregador sobre a folha e do trabalhador financiam benefícios do regime geral, e não saúde e assistência.
+- A CIDE pode ter alíquota ad valorem com base no faturamento, e não só específica nem sob lei complementar.
+- A dedução da CIDE-combustíveis segue a lei específica, e não só por produto importado.
+
+> Macete: Comissionado puro e empregado público = RGPS. CIP agora: luz e monitoramento.
+
+> Pegadinha: Itens que limitam a contribuição só à iluminação ignoram a ampliação da EC 132/2023. Pegadinha clássica: CIDE incide sobre importação, não incide sobre exportação e se institui por lei ordinária.
+
+### 4.4 Decreto Distrital nº 18.955/1997 e seus anexos e suas alterações (Regulamento do ICMS - RICMS)
+
+**Texto da lei**
+
+- Art. 3º · Lei 1.254 O imposto não incide sobre:
+  - I – operação ou prestação que destine ao exterior mercadorias, inclusive produtos primários e industrializados, bem como os semi-elaborados, ou serviços;
+  - II – operação que destine a outra unidade federada energia elétrica e petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, quando destinados à comercialização ou à industrialização;
+  - III – operação com ouro, quando definido em lei como ativo financeiro ou instrumento cambial;
+  - IV – operação com livros, jornais e periódicos, bem como o papel destinado a sua impressão;
+  - V – operação relativa a mercadorias que tenham sido ou que se destinem a ser utilizadas na prestação, pelo próprio autor da saída, de serviço compreendido na competência tributária dos Municípios, ressalvadas as hipóteses previstas em lei complementar aplicável;
+  - VI – operação de qualquer natureza, dentro do território do Distrito Federal, de que decorra transferência de propriedade de estabelecimento industrial, comercial ou de outra espécie, ou mudança de endereço;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 2º · Lei 1.254 O imposto incide sobre:
+  - I – operações relativas à circulação de mercadorias, inclusive o fornecimento de alimentação e bebidas em qualquer estabelecimento, incluídos os serviços prestados;
+  - II – prestações de serviços de transporte interestadual e intermunicipal, por qualquer via, de pessoas, bens, mercadorias ou valores;
+  - III – prestações onerosas de serviços de comunicação, por qualquer meio, inclusive a geração, a emissão, a recepção, a transmissão, a retransmissão, a repetição e a ampliação de comunicação de qualquer natureza;
+  - IV – fornecimento de mercadoria com prestação de serviços:
+  - a) não compreendidos na competência tributária dos Municípios;
+  - b) compreendidos na competência tributária dos Municípios e com indicação expressa, em lei complementar aplicável, da incidência do ICMS.
+  - Parágrafo único. O imposto incide também sobre:
+  - I - a entrada de mercadoria ou bem importados do exterior, por pessoa física ou jurídica, ainda que não seja contribuinte habitual do imposto, qualquer que seja a sua finalidade; (Inciso alterado(a) pelo(a) Lei 3123 de 06/01/2003)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 5º · Lei 1.254 Considera-se ocorrido o fato gerador do imposto no momento:
+  - I – da saída de mercadoria, a qualquer título, de estabelecimento de contribuinte; (Inciso Alterado(a) pelo(a) Lei 7601 de 12/12/2024)
+  - II – da saída de ouro, na operação em que este não for ativo financeiro ou instrumento cambial;
+  - III - da aquisição em licitação pública de mercadorias ou bens importados do exterior apreendidos ou abandonados; (Inciso alterado(a) pelo(a) Lei 3123 de 06/01/2003)
+  - IV - do desembaraço aduaneiro de mercadorias ou bens importados do exterior; (Inciso alterado(a) pelo(a) Lei 3123 de 06/01/2003)
+  - V – da transmissão a terceiro de mercadoria depositada em armazém geral ou em depósito fechado, no Distrito Federal;
+  - VI – do fornecimento de alimentação, bebidas e outras mercadorias, por qualquer estabelecimento, incluídos os serviços prestados;
+  - VII – do fornecimento de mercadoria com prestação de serviços:
+  - a) não compreendidos na competência tributária dos Municípios;
+  - b) compreendidos na competência tributária dos Municípios e com indicação expressa, em lei complementar aplicável, da incidência do ICMS;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+
+**O que a banca cobra**
+
+- ICMS incide sobre fornecimento de alimentação e bebidas em qualquer estabelecimento, incluídos os serviços prestados, por ser operação com mercadoria.
+- O ICMS incide sobre importação feita por qualquer pessoa, física ou jurídica, contribuinte habitual ou não do imposto.
+- Incide ICMS na entrada no DF de energia elétrica e petróleo de outra unidade federada quando não destinados à comercialização ou industrialização.
+- Operação interestadual com energia elétrica e petróleo destinados a consumo do adquirente não sofre incidência; a não incidência vale só para comercialização ou industrialização.
+- Operação de arrendamento mercantil, inclusive a venda do bem ao arrendatário pelo valor residual, não é hipótese de não incidência; há incidência.
+- Não incide o imposto na alienação fiduciária em garantia, nem na operação do credor em razão de inadimplemento do devedor.
+- Saída com fim específico de exportação para trading ou armazém alfandegado equipara-se a operação destinada ao exterior, observado o controle do regulamento.
+- Em bilhete, ficha ou cartão, o fato gerador ocorre no fornecimento do instrumento, não na efetiva utilização.
+
+> Macete: Bar e restaurante: ICMS, com o serviço incluído. Importação: habitualidade é irrelevante.
+
+## 5. Imposto Sobre Serviços de Qualquer Natureza (ISS)
+
+### 5.1 Lei Complementar Federal nº 116/2003 e suas alterações (Lei do ISS)
+
+**Texto da lei**
+
+- Art. 3º · LC 116 O serviço considera-se prestado, e o imposto, devido, no local do estabelecimento prestador ou, na falta do estabelecimento, no local do domicílio do prestador, exceto nas hipóteses previstas nos incisos I a XXV, quando o imposto será devido no local: (Redação dada pela Lei Complementar nº 157, de 2016)(Vide ADIN 3142)
+  - I – do estabelecimento do tomador ou intermediário do serviço ou, na falta de estabelecimento, onde ele estiver domiciliado, na hipótese do § 1o do art. 1o desta Lei Complementar;
+  - II – da instalação dos andaimes, palcos, coberturas e outras estruturas, no caso dos serviços descritos no subitem 3.05 da lista anexa;
+  - III – da execução da obra, no caso dos serviços descritos nos subitens 7.02, 7.19 e 14.14 da lista anexa; (Redação dada pela Lei Complementar nº 218, de 2025)
+  - IV – da demolição, no caso dos serviços descritos no subitem 7.04 da lista anexa;
+  - V – das edificações em geral, estradas, pontes, portos e congêneres, no caso dos serviços descritos no subitem 7.05 da lista anexa;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 2º · LC 116 O imposto não incide sobre:
+  - I – as exportações de serviços para o exterior do País;
+  - II – a prestação de serviços em relação de emprego, dos trabalhadores avulsos, dos diretores e membros de conselho consultivo ou de conselho fiscal de sociedades e fundações, bem como dos sócios-gerentes e dos gerentes-delegados;
+  - III – o valor intermediado no mercado de títulos e valores mobiliários, o valor dos depósitos bancários, o principal, juros e acréscimos moratórios relativos a operações de crédito realizadas por instituições financeiras.
+  - Parágrafo único. Não se enquadram no disposto no inciso I os serviços desenvolvidos no Brasil, cujo resultado aqui se verifique, ainda que o pagamento seja feito por residente no exterior.
+- Art. 6º · LC 116 Os Municípios e o Distrito Federal, mediante lei, poderão atribuir de modo expresso a responsabilidade pelo crédito tributário a terceira pessoa, vinculada ao fato gerador da respectiva obrigação, excluindo a responsabilidade do contribuinte ou atribuindo-a a este em caráter supletivo do cumprimento total ou parcial da referida obrigação, inclusive no que se refere à multa e aos acréscimos legais.
+  - § 1o Os responsáveis a que se refere este artigo estão obrigados ao recolhimento integral do imposto devido, multa e acréscimos legais, independentemente de ter sido efetuada sua retenção na fonte.
+  - § 2o Sem prejuízo do disposto no caput e no § 1o deste artigo, são responsáveis: (Vide Lei Complementar nº 123, de 2006).
+  - I – o tomador ou intermediário de serviço proveniente do exterior do País ou cuja prestação se tenha iniciado no exterior do País;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 1º · LC 116 O Imposto Sobre Serviços de Qualquer Natureza, de competência dos Municípios e do Distrito Federal, tem como fato gerador a prestação de serviços constantes da lista anexa, ainda que esses não se constituam como atividade preponderante do prestador.
+  - § 1o O imposto incide também sobre o serviço proveniente do exterior do País ou cuja prestação se tenha iniciado no exterior do País.
+  - § 2o Ressalvadas as exceções expressas na lista anexa, os serviços nela mencionados não ficam sujeitos ao Imposto Sobre Operações Relativas à Circulação de Mercadorias e Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS, ainda que sua prestação envolva fornecimento de mercadorias.
+  - § 3o O imposto de que trata esta Lei Complementar incide ainda sobre os serviços prestados mediante a utilização de bens e serviços públicos explorados economicamente mediante autorização, permissão ou concessão, com o pagamento de tarifa, preço ou pedágio pelo usuário final do serviço.
+  - § 4o A incidência do imposto não depende da denominação dada ao serviço prestado.
+- Art. 7º · LC 116 A base de cálculo do imposto é o preço do serviço.
+  - § 1o Quando os serviços descritos pelo subitem 3.04 da lista anexa forem prestados no território de mais de um Município, a base de cálculo será proporcional, conforme o caso, à extensão da ferrovia, rodovia, dutos e condutos de qualquer natureza, cabos de qualquer natureza, ou ao número de postes, existentes em cada Município.
+  - § 2o Não se incluem na base de cálculo do Imposto Sobre Serviços de Qualquer Natureza:
+  - I - o valor dos materiais fornecidos pelo prestador dos serviços previstos nos itens 7.02 e 7.05 da lista de serviços anexa a esta Lei Complementar;
+  - II - (VETADO)
+  - § 3o (VETADO)
+- Art. 8º · LC 116 As alíquotas máximas do Imposto Sobre Serviços de Qualquer Natureza são as seguintes:
+  - I – (VETADO)
+  - II – demais serviços, 5% (cinco por cento). Art. 8o-A. A alíquota mínima do Imposto sobre Serviços de Qualquer Natureza é de 2% (dois por cento). (Incluído pela Lei Complementar nº 157, de 2016)
+  - § 1º No período de que trata o caput, os benefícios ou os incentivos fiscais ou financeiros relativos ao imposto serão reduzidos na mesma proporção da redução das alíquotas prevista nos incisos do caput. (Incluído pela Lei Complementar nº 214, de 2025) Produção de efeitos
+  - § 2º Para os fins da aplicação do disposto no § 1º, os percentuais e outros parâmetros utilizados para calcular os benefícios ou incentivos fiscais ou financeiros relativos ao imposto serão reduzidos na mesma proporção da redução das alíquotas, em decorrência do disposto no caput deste artigo. (Incluído pela Lei Complementar nº 214, de 2025) Produção de efeitos
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+
+**O que a banca cobra**
+
+- Fabricação por encomenda sujeita-se ao ISS apenas se o bem não for destinado a comercialização ou industrialização posterior; se for, incide ICMS, e não ISS sempre.
+- O ISS não incide sobre locação de bens móveis nem sobre principal, juros e acréscimos moratórios de operações de crédito de instituições financeiras.
+- ISS tem como fato gerador a prestação de serviços da lista anexa, ainda que não seja atividade preponderante do prestador, e não só a principal.
+- ISS incide sobre serviço desenvolvido no Brasil, com resultado aqui verificado, ainda que pago do exterior, e não sobre exportação nem trabalhador avulso.
+- Exportação de serviços para o exterior não sofre ISSQN, e não serviço vindo do exterior nem prestação iniciada lá, que são tributados.
+- Em regra, o ISS é devido ao município do estabelecimento prestador; o local da prestação vale só nas exceções legais, não como regra geral.
+- No ISSQN, em administração de consórcios, o tomador é o consorciado, e não a administradora nem o grupo.
+- Execução de obra, como demolição, gera ISSQN devido ao município onde está a obra, exceção à regra do estabelecimento prestador.
+
+> Macete: Destino do bem define: comércio = ICMS. Locação e crédito bancário: sem ISS.
+
+> Pegadinha: A locação de bens móveis já constou da lista, mas foi afastada pelo STF por não ser obrigação de fazer. Imunidade recíproca e bitributação soam plausíveis, mas serviço público concedido com tarifa e serviço vindo do exterior são tributados.
+
+### 5.2 Lei Complementar Federal nº 157/2016
+
+**Texto da lei**
+
+- Art. 1o · LC 157  A Lei Complementar no 116,
+  - de 31 de julho de 2003, passa a vigorar com as seguintes alterações:
+  - (Vide ADPF
+  - nº 499)
+  - (Vide ADI
+  - nº 5862)
+  - (Vide ADI
+  - nº 5835)
+  - “Art. 3o
+  - O serviço considera-se prestado, e o imposto, devido, no local do
+  - estabelecimento prestador ou, na falta do estabelecimento, no local do
+  - domicílio do prestador, exceto nas hipóteses previstas nos incisos I a
+  - XXV, quando o imposto será devido no local:
+  - .............................................................................................
+  - XII - do florestamento, reflorestamento, semeadura, adubação, reparação de solo,
+  - plantio, silagem, colheita, corte, descascamento de árvores,
+  - silvicultura, exploração florestal e serviços congêneres indissociáveis
+  - da formação, manutenção e colheita de florestas para quaisquer fins e
+  - por quaisquer meios;
+  - .............................................................................................
+  - XVI - dos bens,
+  - dos semoventes ou do domicílio das pessoas vigiados, segurados ou
+  - monitorados, no caso dos serviços descritos no subitem 11.02 da lista
+  - anexa;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 2o · LC 157  A Lei
+  - Complementar nº 116, de 31 de julho de 2003, passa a vigorar acrescida do
+  - seguinte art. 8o-A:
+  - (Produção de efeito)
+  - “Art. 8o-A.
+  - A alíquota mínima do Imposto sobre Serviços de Qualquer Natureza é de
+  - 2% (dois por cento).
+  - § 1o
+  - O imposto não será objeto de concessão de isenções, incentivos ou
+  - benefícios tributários ou financeiros, inclusive de redução de base de
+  - cálculo ou de crédito presumido ou outorgado, ou sob qualquer outra
+  - forma que resulte, direta ou indiretamente, em carga tributária menor
+  - que a decorrente da aplicação da alíquota mínima estabelecida no
+  - caput, exceto para os serviços a que se referem os subitens 7.02,
+  - 7.05 e 16.01 da lista anexa a esta Lei Complementar.
+  - § 2o
+  - É nula a lei ou o ato do Município ou do Distrito Federal que não
+  - respeite as disposições relativas à alíquota mínima previstas neste
+  - artigo no caso de serviço prestado a tomador ou intermediário localizado
+  - em Município diverso daquele onde está localizado o prestador do
+  - serviço.
+  - § 3o
+  - A nulidade a que se refere o § 2o deste artigo gera,
+  - para o prestador do serviço, perante o Município ou o Distrito Federal
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 6o · LC 157  Os entes federados
+  - deverão, no prazo de 1 (um) ano contado da publicação desta Lei Complementar,
+  - revogar os dispositivos que contrariem o disposto no
+  - caput e no
+  - § 1º do art. 8º-A da Lei Complementar nº 116, de 31
+  - de julho de 2003.
+
+**O que a banca cobra**
+
+- Alíquota mínima do ISS é 2%, vedados benefícios que reduzam a carga abaixo disso, ressalvados os subitens 7.02, 7.05 e 16.01.
+- A alíquota mínima do ISS é de 2%, e não 5%; o limite de 5% é a alíquota máxima.
+- Lei ou ato municipal que desrespeite a alíquota mínima é nulo, e não válido por simples aprovação da Câmara.
+- Reconhecida a nulidade da lei ou ato, o prestador tem direito à restituição do ISS efetivamente pago perante o Município que desrespeitou a regra.
+- Regra geral: ISS devido no estabelecimento do prestador; nos serviços de cartão e subitem 15.01, no domicílio do tomador.
+- Nos serviços de cartão, terminais e máquinas são registrados no domicílio do tomador, e não no estabelecimento da administradora.
+- Nos subitens 10.04 e 15.09, o ISS é devido ao Município do domicílio tributário do tomador, conforme informação prestada por este.
+- Descumprida a vedação de benefícios abaixo do mínimo, o ISS é devido no local do tomador ou intermediário, que é responsável mesmo se imune ou isento.
+
+> Macete: Mínimo 2%; exceções 7.02, 7.05 e 16.01. Aprovação legislativa não convalida violação da alíquota mínima.
+
+> Pegadinha: A vedação de benefícios tem ressalvas expressas: construção civil e transporte coletivo municipal. A restituição é do valor efetivamente pago sob a lei nula, e é devida pelo Município que não observou a regra.
+
+### 5.3 Lei Complementar Distrital nº 687/2003 e suas alterações
+
+**Texto da lei**
+
+- Art. 1º · LC 687 Ficam aplicadas, no âmbito do Distrito Federal, as disposições da Lei Complementar nº 116, de 31 de julho de 2003, que resultem alterações na legislação tributária do Imposto sobre Serviços de Qualquer Natureza - ISS, especialmente no que se refere a:
+  - I - instituição das novas hipóteses de incidência e de não-incidência;
+  - II - definição de fato gerador, sujeição passiva, base de cálculo e suas deduções, local da prestação e estabelecimento prestador;
+  - III - fixação de alíquota máxima.
+- Art. 3º · LC 687 Nos termos do § 4º do art. 24 da Constituição Federal, está suspensa, a partir da data da publicação da Lei Complementar nº 116, de 31 de julho de 2003, a eficácia:
+  - I - da aplicação da alíquota de dez por cento prevista no inciso II do art. 93 do Decreto-Lei nº 82, de 26 de dezembro de 1966;
+  - II - das hipóteses de incidência de saneamento ambiental e de locação de bens móveis previstas, respectivamente, no item 19 e na parte inicial do item 78 da Lista de Serviços a que se refere o art. 89 do Decreto-Lei nº 82, de 26 de dezembro de 1966;
+  - III - a dedução de base de cálculo prevista no art. 1º da Lei nº 746, de 18 de agosto de 1994.
+- Art. 4º · LC 687 Para efeito de aplicação da legislação tributária, ficam estabelecidas as seguintes correlações entre os itens da Lista de Serviços do art. 89 do Decreto-Lei nº 82, de 26 de dezembro de 1966, e os itens/subitens da Lista de Serviço anexa à Lei Complementar nº 116, de 31 de julho de 2003:
+  - Decreto-Lei nº 82 de 1966
+  - Lei Complementar nº 116 de 2003
+  - Itens 1, 2, 3, 4, 5, 6, 89 e 91
+  - Item 4 e respectivos subitens
+  - Itens 31, 32, 33 e 36
+  - Subitens 7.02, 7.03, 7.04, 7.05, 7.17 e 7.19 (Alterado(a) pelo(a) Lei Complementar 691 de 08/01/2004)
+  - Item 39
+  - Subitens 6.04, 8.01 e 8.02
+  - Itens 94 e 95
+  - Item 15 e respectivos subitens
+  - Item 99
+  - Subitens 10.09 e 10.10
+  - Item 100
+  - Subitem 22.01
+- Art. 5º · LC 687 Fica mantido o tratamento tributário dispensado aos profissionais autônomos e às sociedades uniprofissionais de que tratam o §1º e o § 3º do art. 90 e o art. 94 do Decreto-Lei nº 82, de 26 de dezembro de 1966.
+- Art. 6º · LC 687 Esta Lei entra em vigor na data de sua publicação, produzindo efeitos:
+  - I - a partir de:
+  - a) 1º de agosto de 2003, relativamente à definição dos locais da prestação constantes dos incisos de I a XX do art. 3º da Lei Complementar nº 116, de 31 de julho de 2003, que impliquem na eleição do Distrito Federal como sujeito ativo;
+  - b) 1º de janeiro de 2004, relativamente à instituição das novas hipóteses de incidência e à majoração de alíquotas.
+  - II - imediatos, quanto aos demais dispositivos.
+
+**O que a banca cobra**
+
+- No DF, aplicam-se as disposições da lei complementar federal que alterem o ISS, em especial novas hipóteses de incidência e não incidência.
+- A norma federal sobre ISS se aplica no DF em fato gerador, sujeição passiva, base de cálculo, local da prestação, estabelecimento prestador e alíquota máxima.
+- A aplicação da norma federal no DF não se limita a novas hipóteses de incidência, alcançando também local da prestação e estabelecimento prestador.
+- Pela competência concorrente em direito tributário, está suspensa a eficácia da alíquota de dez por cento da legislação distrital anterior do ISS, desde a publicação da lei federal.
+- Estão suspensas no DF as hipóteses de incidência de saneamento ambiental e de locação de bens móveis (parte inicial) da lista distrital anterior.
+- A suspensão alcança incidência de saneamento ambiental e locação de bens móveis e também a dedução de base de cálculo prevista na lei distrital de 1994, e não a preserva.
+- Os itens 94 e 95 da lista distrital anterior correspondem ao item 15 e subitens da lista federal, para aplicação da legislação tributária.
+- O item 100 da lista distrital anterior não corresponde ao subitem 10.09 da lista federal; a correlação segue a tabela da lei.
+
+> Macete: Norma federal do ISS vale direto no DF. Lista ampla: fato gerador a alíquota máxima.
+
+> Pegadinha: O alcance é amplo, não limitado às novas hipóteses de incidência. A lista inclui também a alíquota máxima e o estabelecimento prestador.
+
+### 5.4 Lei Complementar Distrital nº 937/2017 e suas alterações
+
+**Texto da lei**
+
+- Art. 3º · LC 937 A alíquota mínima do ISS é de 2%.
+  - § 1º O imposto não pode ser objeto de concessão de isenções, incentivos ou benefícios tributários ou financeiros, inclusive de redução de base de cálculo ou de crédito presumido ou outorgado, ou sob qualquer outra forma que resulte, direta ou indiretamente, em carga tributária menor que a decorrente da aplicação da alíquota mínima estabelecida no caput, exceto para os serviços a que se referem os subitens 7.02, 7.05 e 16.01 da lista do Anexo Único.
+  - § 2º É nula a lei ou o ato que não respeite as disposições relativas à alíquota mínima previstas neste artigo no caso de serviço prestado por estabelecimento localizado no Distrito Federal a tomador ou intermediário localizado em outro município.
+  - § 3º A nulidade a que se refere o § 2º deste artigo gera, para o prestador do serviço, perante o Distrito Federal, o direito à restituição do valor efetivamente pago do imposto calculado sob a égide da lei nula.
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 4º · LC 937 O serviço considera-se prestado, e o imposto, devido, no local do estabelecimento prestador ou, na falta do estabelecimento, no local do domicílio do prestador, exceto nas hipóteses previstas nos incisos de I a XXIII, quando o imposto é devido no local:
+  - I - do estabelecimento do tomador ou intermediário do serviço ou, na falta de estabelecimento, onde ele esteja domiciliado, na hipótese de serviço proveniente do exterior do País ou cuja prestação se tenha iniciado no exterior do País;
+  - II - da instalação de andaimes, palcos, coberturas e outras estruturas, no caso dos serviços descritos no subitem 3.05 da lista do Anexo Único;
+  - III - da execução de obra, no caso dos serviços descritos nos subitens 7.02 e 7.19 da lista do Anexo Único;
+  - IV - da demolição, no caso dos serviços descritos no subitem 7.04 da lista do Anexo Único;
+  - V - das edificações em geral, estradas, pontes, portos e congêneres, no caso dos serviços descritos no subitem 7.05 da lista do Anexo Único;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 2º · LC 937 A lista de serviços sujeitos à incidência do ISS, no Distrito Federal, passa a vigorar na forma do Anexo Único a esta Lei Complementar.
+
+**O que a banca cobra**
+
+- A lista de serviços do ISS no DF passou a anexo único da lei distrital, incorporando as alterações da LC 157/2016 à LC 116/2003.
+- A alíquota mínima do ISS é de 2%, e não 3%.
+- O ISS não admite benefício que resulte em carga inferior à alíquota mínima, ressalvados os subitens 7.02, 7.05 e 16.01.
+- A vedação a benefícios abaixo da alíquota mínima admite exceções nos subitens 7.02, 7.05 e 16.01, e não nenhuma exceção.
+- É nula a lei ou ato que desrespeite a alíquota mínima, e a nulidade gera ao prestador direito à restituição do imposto pago.
+- A nulidade gera direito à restituição do valor pago, e não apenas compensação em períodos futuros.
+- Regra: ISS devido no local do estabelecimento prestador ou, na falta, do domicílio do prestador, salvo exceções expressas.
+- Em planos de medicina de grupo e convênios, o imposto é devido no domicílio do tomador, e não no estabelecimento prestador.
+
+> Macete: Mínimo 2%, máximo 5%. Ressalvas: 7.02, 7.05 e 16.01.
+
+### 5.5 Decreto-Lei nº 82/1966 e suas alterações aplicável por força Art. 70, inciso II, da Lei Complementar Distrital nº 4/1994 e suas alterações
+
+**Texto da lei**
+
+- Art. 89. · Decreto-lei 82 O Imposto sobre Serviços tem como fato gerador a prestação, por empresa ou profissional autônomo com ou sem estabelecimento fixo, de serviço constante da lista anexa. (Redação dada pela Lei nº 6.392, de 1976)
+  - § 1º Os serviços incluídos na lista ficam sujeitos apenas ao imposto previsto neste artigo, ainda que sua prestação envolva fornecimento de mercadorias. (Redação dada pela Lei nº 6.392, de 1976)
+  - § 2º - O fornecimento de mercadorias com prestação de serviços não especificados na lista fica sujeito ao imposto sobre circulação de mercadorias. (Redação dada pela Lei nº 6.392, de 1976)
+  - § 3° As informações individualizadas sobre serviços prestados a terceiros, necessárias à comprovação dos fatos geradores citados nos itens 94 e 95, serão prestadas pelas instituições financeiras na forma prescrita pelo inciso II do art. 197 da Lei n° 5.172, de 25 de outubro de 1966 - Código Tributário Nacional. (Incluído pelo Decreto Lei nº 2.393, de 1987)
+- Art. 90. · Decreto-lei 82 A base de cálculo do imposto é o preço do serviço. (Redação dada pela Lei nº 6.392, de 1976)
+  - § 1º Quando se tratar de prestação de serviços sob a forma de trabalho pessoal do próprio contribuinte, o imposto será calculado, por meio de alíquotas fixas ou variáveis, em função da natureza do serviço ou de outros fatores pertinentes, nestes não compreendida a importância paga a título de remuneração do próprio trabalho. (Incluído pela Lei nº 6.392, de 1976)
+  - § 2° Na prestação dos serviços a que se referem os itens 31, 32 e 33 da lista anexa, o imposto será calculado sobre o respectivo preço, deduzido das parcelas correspondentes: (Redação dada pelo Decreto Lei nº 2.393, de 1987)
+  - a) ao valor dos materiais fornecidos pelo prestador dos serviços; (Redação dada pelo Decreto Lei nº 2.393, de 1987)
+  - b) ao valor das subempreitadas já tributadas pelo imposto. (Redação dada pelo Decreto Lei nº 2.393, de 1987)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 93. · Decreto-lei 82 As alíquotas do Imposto sobre Serviços, quando o preço de serviço for utilizado como base de cálculo, são: (Redação dada pelo Decreto-lei nº 2.316, de 1986)
+  - I - execução de construção civil, de obras hidráulicas e de outras obras semelhantes, inclusive serviços auxiliares ou complementares: 2% (dois por cento); (Redação dada pelo Decreto-lei nº 2.316, de 1986)
+  - II - jogos e diversões públicas, exceto cinema: 10% (dez por cento); (Redação dada pelo Decreto-lei nº 2.316, de 1986)
+  - III - cinema: 1% (um por cento); (Redação dada pelo Decreto-lei nº 2.316, de 1986)
+  - IV - transporte coletivo: 1% (um por cento); (Redação dada pelo Decreto-lei nº 2.316, de 1986)
+  - V - demais serviços: 5% (cinco por cento). (Incluído pelo Decreto-lei nº 2.316, de 1986)
+  - Parágrafo único. Para efeito do disposto no inciso IV deste artigo, transporte coletivo é o que serve à coletividade mediante concessão e fiscalização do poder público. (Incluído pelo Decreto-lei nº 2.316, de 1986)
+- Art. 152. · CF É vedado aos Estados, ao Distrito Federal e aos Municípios estabelecer diferença tributária entre bens e serviços, de qualquer natureza, em razão de sua procedência ou destino.
+- Art. 91. · Decreto-lei 82 Contribuinte é o prestador do serviço. (Redação dada pela Lei nº 6.392, de 1976)
+  - Parágrafo único. Não são contribuintes os que prestam serviços em relação de emprego, os trabalhadores avulsos, os diretores e membros de conselhos consultivo ou fiscal de sociedades. (Redação dada pela Lei nº 6.392, de 1976)
+  - SEÇÃO II
+  - Das isenções
+- Art. 92. · Decreto-lei 82 Estão isentos do impôsto:
+  - I - Os hospitais, casas de saúde e ambulatórios, no que concerne às suas atividades específicas;
+  - (Revogado pelo Decreto-lei nº 2.316, de 1986)
+  - (Revogado pelo Decreto-lei nº 2.316, de 1986)
+  - (Revogado pelo Decreto-lei nº 2.316, de 1986)
+  - V - Os restaurantes e bares mantidos sem fins lucrativos, por entidades de direito público, por instituições de assistência social, ou por emprêsas privadas, neste caso quando destinados exclusivamente aos empregados;
+  - VI - as empresas de radiodifusão e agências de notícias, no que concerne às suas atividades específicas; (Redação dada pelo Decreto-lei nº 2.316, de 1986)
+  - (Revogado pelo Decreto-lei nº 2.316, de 1986)
+  - (Revogado pelo Decreto-lei nº 2.316, de 1986)
+  - IX - Entidades de caráter filantrópico, assistencial ou cultural pelos espetáculos públicos que realizarem;
+  - (Revogado pelo Decreto-lei nº 2.316, de 1986)
+  - XI - Os estabelecimentos de ensino de nível elementar, médio e superior;
+  - XII - A Fundação Cultural do Distrito Federal e o Departamento de Turismo do Distrito Federal pelas suas promoções;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+
+**O que a banca cobra**
+
+- É vedado ao município estabelecer diferença tributária em razão de procedência ou destino dos serviços; alíquota maior para serviço de outro município é inválida.
+- O Imposto sobre Serviços tem fato gerador na prestação, por empresa ou profissional autônomo, com ou sem estabelecimento fixo, de serviço da lista anexa.
+- Serviço da lista anexa sujeita-se só ao ISS, mesmo que envolva fornecimento de mercadorias.
+- Fornecimento de mercadorias com serviço não listado sujeita-se ao imposto sobre circulação de mercadorias, e não ao Imposto sobre Serviços.
+- Na construção civil, o imposto incide sobre o preço, deduzidos materiais fornecidos pelo prestador e subempreitadas já tributadas.
+- No trabalho pessoal do contribuinte, o imposto usa alíquotas fixas ou variáveis, e a remuneração do próprio trabalho não se inclui nos fatores, e não se inclui.
+- Não são contribuintes do ISS quem presta serviço em relação de emprego, trabalhadores avulsos e diretores ou membros de conselhos consultivo ou fiscal.
+- Estão isentos estabelecimentos de ensino elementar, médio e superior e federações e clubes desportivos sediados no DF pelas competições que realizarem.
+
+> Macete: Procedência ou destino não distinguem. Serviço listado atrai o ISS e afasta o imposto de mercadorias.
+
+> Pegadinha: Só serviço constante da lista anexa gera o imposto. Não se soma imposto sobre mercadorias ao serviço listado.
+
+### 5.6 Decreto Distrital nº 25.508/2005 (regulamenta o Imposto sobre Serviços de qualquer natureza - ISS)
+
+**Texto da lei**
+
+- Art. 156. · CF Compete aos Municípios instituir impostos sobre:
+  - I - propriedade predial e territorial urbana;
+  - II - transmissão "inter vivos", a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos a sua aquisição;
+  - III - serviços de qualquer natureza, não compreendidos no art. 155, II, definidos em lei complementar. (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+  - § 1º Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II, o imposto previsto no inciso I poderá:
+  - I - ser progressivo em razão do valor do imóvel; e
+  - II - ter alíquotas diferentes de acordo com a localização e o uso do imóvel;
+  - III - ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal.
+  - IV - serviços de qualquer natureza, não compreendidos no art. 155, I, b, definidos em lei complementar. (Revogado pela Emenda Constitucional nº 3, de 1993)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 1º · LC 116 O Imposto Sobre Serviços de Qualquer Natureza, de competência dos Municípios e do Distrito Federal, tem como fato gerador a prestação de serviços constantes da lista anexa, ainda que esses não se constituam como atividade preponderante do prestador.
+  - § 1o O imposto incide também sobre o serviço proveniente do exterior do País ou cuja prestação se tenha iniciado no exterior do País.
+  - § 2o Ressalvadas as exceções expressas na lista anexa, os serviços nela mencionados não ficam sujeitos ao Imposto Sobre Operações Relativas à Circulação de Mercadorias e Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS, ainda que sua prestação envolva fornecimento de mercadorias.
+  - § 3o O imposto de que trata esta Lei Complementar incide ainda sobre os serviços prestados mediante a utilização de bens e serviços públicos explorados economicamente mediante autorização, permissão ou concessão, com o pagamento de tarifa, preço ou pedágio pelo usuário final do serviço.
+  - § 4o A incidência do imposto não depende da denominação dada ao serviço prestado.
+- Art. 8º · LC 116 As alíquotas máximas do Imposto Sobre Serviços de Qualquer Natureza são as seguintes:
+  - I – (VETADO)
+  - II – demais serviços, 5% (cinco por cento). Art. 8o-A. A alíquota mínima do Imposto sobre Serviços de Qualquer Natureza é de 2% (dois por cento). (Incluído pela Lei Complementar nº 157, de 2016)
+  - § 1º No período de que trata o caput, os benefícios ou os incentivos fiscais ou financeiros relativos ao imposto serão reduzidos na mesma proporção da redução das alíquotas prevista nos incisos do caput. (Incluído pela Lei Complementar nº 214, de 2025) Produção de efeitos
+  - § 2º Para os fins da aplicação do disposto no § 1º, os percentuais e outros parâmetros utilizados para calcular os benefícios ou incentivos fiscais ou financeiros relativos ao imposto serão reduzidos na mesma proporção da redução das alíquotas, em decorrência do disposto no caput deste artigo. (Incluído pela Lei Complementar nº 214, de 2025) Produção de efeitos
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 2º · LC 116 O imposto não incide sobre:
+  - I – as exportações de serviços para o exterior do País;
+  - II – a prestação de serviços em relação de emprego, dos trabalhadores avulsos, dos diretores e membros de conselho consultivo ou de conselho fiscal de sociedades e fundações, bem como dos sócios-gerentes e dos gerentes-delegados;
+  - III – o valor intermediado no mercado de títulos e valores mobiliários, o valor dos depósitos bancários, o principal, juros e acréscimos moratórios relativos a operações de crédito realizadas por instituições financeiras.
+  - Parágrafo único. Não se enquadram no disposto no inciso I os serviços desenvolvidos no Brasil, cujo resultado aqui se verifique, ainda que o pagamento seja feito por residente no exterior.
+
+**O que a banca cobra**
+
+- O ISSQN incide sobre transporte intramunicipal de pessoas; o transporte intermunicipal e interestadual é de ICMS e não ISS.
+- Alíquotas máximas e mínimas do ISS são fixadas por lei complementar, e não resolução do Senado.
+- O ISS incide sobre serviço proveniente do exterior ou iniciado fora do País, e não sobre a exportação.
+- O município fixa a alíquota do ISS respeitando mínimos e máximos definidos em lei complementar.
+- Lei complementar define as alíquotas mínimas e máximas do ISS e exclui as exportações de serviços da incidência.
+- O teto de 5% sobre o preço do serviço é o máximo da alíquota do ISS fixado em lei complementar.
+- O ISS incide sobre serviços provenientes do exterior ou iniciados fora do País, e não sobre exportações nem relação de emprego.
+- O ISSQN alcança transporte municipal, e não o transporte intermunicipal, que é tributado pelo ICMS.
+
+> Macete: Dentro do município: ISS. Cruzou a divisa: ICMS. ISS: lei complementar. ICMS, IPVA, ITCMD: Senado.
+
+> Pegadinha: Transporte de cargas entre municípios é ICMS, não ISS. Resolução do Senado fixa alíquotas de ICMS, IPVA e ITCMD, não do ISS.
+
+## 6. Decreto-Lei nº 82/1966 e suas alterações aplicável por força do Art
+
+### 6.1 Decreto Distrital nº 28.445/2007 (regulamenta o Imposto sobre a Propriedade Predial e Territorial Urbana - IPTU)
+
+**Texto da lei**
+
+- Art. 156. · CF Compete aos Municípios instituir impostos sobre:
+  - I - propriedade predial e territorial urbana;
+  - II - transmissão "inter vivos", a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos a sua aquisição;
+  - III - serviços de qualquer natureza, não compreendidos no art. 155, II, definidos em lei complementar. (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+  - § 1º Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II, o imposto previsto no inciso I poderá:
+  - I - ser progressivo em razão do valor do imóvel; e
+  - II - ter alíquotas diferentes de acordo com a localização e o uso do imóvel;
+  - III - ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal.
+  - IV - serviços de qualquer natureza, não compreendidos no art. 155, I, b, definidos em lei complementar. (Revogado pela Emenda Constitucional nº 3, de 1993)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 153. · CF Compete à União instituir impostos sobre: (Texto atualizado em 26/10/2026, base Normas.leg.br)
+  - I - importação de produtos estrangeiros;
+  - II - exportação, para o exterior, de produtos nacionais ou nacionalizados;
+  - III - renda e proventos de qualquer natureza;
+  - IV - produtos industrializados;
+  - V - operações de crédito, câmbio e seguro, ou relativas a títulos ou valores mobiliários;
+  - VI - propriedade territorial rural;
+  - VII - grandes fortunas, nos termos de lei complementar.
+  - VIII - produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023)
+  - § 1º É facultado ao Poder Executivo, atendidas as condições e os limites estabelecidos em lei, alterar as alíquotas dos impostos enumerados nos incisos I, II, IV e V.
+  - § 2º O imposto previsto no inciso III:
+  - I - será informado pelos critérios da generalidade, da universalidade e da progressividade, na forma da lei;
+  - II - (Revogado)
+  - § 3º O imposto previsto no inciso IV:
+  - I - será seletivo, em função da essencialidade do produto;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 150. · CF Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
+  - I - exigir ou aumentar tributo sem lei que o estabeleça;
+  - II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
+  - III - cobrar tributos:
+  - a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;
+  - b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou; (Vide Emenda Constitucional nº 3, de 1993)
+  - c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+  - IV - utilizar tributo com efeito de confisco;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 32. · CTN O impôsto, de competência dos Municípios, sôbre a propriedade predial e territorial urbana tem como fato gerador a propriedade, o domínio útil ou a posse de bem imóvel por natureza ou por acessão física, como definido na lei civil, localizado na zona urbana do Município.
+  - § 1º Para os efeitos dêste impôsto, entende-se como zona urbana a definida em lei municipal; observado o requisito mínimo da existência de melhoramentos indicados em pelo menos 2 (dois) dos incisos seguintes, construídos ou mantidos pelo Poder Público:
+  - I - meio-fio ou calçamento, com canalização de águas pluviais;
+  - II - abastecimento de água;
+  - III - sistema de esgotos sanitários;
+  - IV - rêde de iluminação pública, com ou sem posteamento para distribuição domiciliar;
+  - V - escola primária ou pôsto de saúde a uma distância máxima de 3 (três) quilômetros do imóvel considerado.
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 145. · CF A União, os Estados, o Distrito Federal e os Municípios poderão instituir os seguintes tributos:
+  - I - impostos;
+  - II - taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição;
+  - III - contribuição de melhoria, decorrente de obras públicas.
+  - § 1º Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte.
+  - § 2º As taxas não poderão ter base de cálculo própria de impostos.
+  - § 3º O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente. (Incluído pela Emenda Constitucional nº 132, de 2023)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+
+**O que a banca cobra**
+
+- Lei de dezembro de 2024 que aumenta alíquota e base do IPTU respeita a noventena (exceção), mas não escapa da anterioridade anual; cobrança em janeiro de 2025 é indevida.
+- Majoração de alíquota de IPTU exige anterioridade anual e nonagesimal; urgência de caixa não dispensa, e cobrança em março do mesmo ano está em conformidade com os princípios é erro.
+- Itens I e III certos: capacidade econômica com caráter pessoal e IPTU com alíquotas por localização; item II é errado, pois a CF veda diferença por procedência ou destino.
+- O ITR incide sobre pequena gleba rural explorada por proprietário que tem outro imóvel, e não sobre o valor venal ou é municipal.
+- A competência do ITR é exclusiva da União; o município pode optar por fiscalizar e cobrar, e não ser competência comum ou concorrente.
+- O ITR será progressivo, com alíquotas que desestimulem propriedades improdutivas, e não não progressivo.
+- O ITR é imposto da União, e não municipal; o município só pode optar por fiscalizar e cobrar.
+- O município pode fiscalizar e cobrar o ITR por opção, mesmo sem competência para instituí-lo, e não instituir o imposto.
+
+> Macete: Carência de recursos não afasta limitação ao poder de tributar. Origem ou destino: vedado distinguir.
+
+> Pegadinha: Aceitar que qualquer ente discrimine bens e serviços pela origem ou destino. Esquecer que a não incidência em pequenas glebas exige que o proprietário não possua outro imóvel.
+
+## 7. Imposto sobre a Propriedade de Veículos Automotores (IPVA)
+
+### 7.1 Lei Federal nº 7.431/1985 (institui no Distrito Federal, o imposto sobre a propriedade de veículos automotores)
+
+**Texto da lei**
+
+- Art. 1º · Lei 7.431 - É instituído, no Distrito Federal, o imposto sobre a propriedade de veículos automotores devido anualmente, a partir do exercício de 1986, pelos proprietários de veículos automotores registrados e licenciados nesta Unidade da Federação.
+  - § 1º - O valor do imposto será recolhido diretamente pelo contribuinte na rede bancária autorizada, nos prazos e formas previstos no regulamento.
+  - § 2º - O imposto será vinculado ao veículo. No caso de sua alienação, o comprovante do pagamento será transferido ao novo proprietário para efeito de registro ou averbação no órgão de trânsito.
+  - § 3º - No caso de transferência do veículo regularizado de outra Unidade da Federação, não será exigido novo pagamento do imposto, respeitando-se o prazo de validade do recolhimento anterior.
+  - § 4º - Em razão do ano de fabricação, o Governador do Distrito Federal poderá excluir determinados veículos da incidência do imposto.
+- Art. 155. · CF Compete aos Estados e ao Distrito Federal instituir impostos sobre: (Redação dada pela Emenda Constitucional nº 3, de 1993)
+  - I - transmissão causa mortis e doação, de quaisquer bens ou direitos; (Redação dada pela Emenda Constitucional nº 3, de 1993)
+  - II - operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior; (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+  - III - propriedade de veículos automotores. (Redação dada pela Emenda Constitucional nº 3, de 1993)
+  - § 1º O imposto previsto no inciso I: (Redação dada pela Emenda Constitucional nº 3, de 1993)
+  - I - relativamente a bens imóveis e respectivos direitos, compete ao Estado da situação do bem, ou ao Distrito Federal;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 2º · Lei 7.431 - A base de cálculo do imposto é o valor venal do veículo automotor.
+  - § 1º - Para a fixação do valor venal poderá ser levado em consideração o preço usualmente praticado no mercado do Distrito Federal, os preços médios aferidos por publicações especializadas, a potência, a capacidade máxima de tração, ano de fabricação, o peso, a cilindrada, o número de eixos, tipo de combustível, a dimensão e o modelo do veículo.
+  - § 2º - No caso de veículo novo, o valor venal será o preço comercial tabelado pelos órgãos competentes ou, na sua falta, o preço a vista constante do documento fiscal emitido pelo revendedor ou pela autoridade federal, por ocasião do desembaraço.
+  - § 3º - A base de cálculo prevista neste artigo constará de tabela trimestralmente corrigida que deverá ser publicada antes do trimestre da ocorrência do fato gerador.
+  - § 4º - O Governador do Distrito Federal poderá reduzir a base de cálculo do imposto quando a situação de ordem tecnológica, estratégica ou política assim recomendar.
+- Art. 3º · Lei 7.431 - As alíquotas máximas do imposto sobre a propriedade de veículos automotores são:
+  - I - 7% (sete por cento) para carros de passeio, inclusive de esporte e de corrida, bem como camionetas de uso misto e veículos utilitários;
+  - II - 3% (três por cento) para os veículos mencionados no item I, detentores de permissão para transporte público de passageiros;
+  - III - 2% (dois por cento) para os demais veículos, inclusive motocicletas e ciclomotores.
+- Art. 4º · Lei 7.431 - São isentos do pagamento do imposto:
+  - I - os veículos empregados em serviços agrícolas, que apenas transitem dentro dos limites das propriedades agrícolas a que pertençam;
+  - II - as ambulâncias;
+  - III - o Corpo Diplomático acreditado junto ao Governo Brasileiro;
+  - IV - as máquinas agrícolas e de terraplenagem, desde que não circulem em vias públicas abertas à circulação.
+  - Parágrafo único - O regulamento disporá sobre a forma do requerimento e reconhecimento da isenção.
+- Art. 7º · Lei 7.431 - O pagamento do imposto sobre a propriedade de veículos automotores exclui a incidência de taxa ou imposto que grave a utilização do veículo.
+  - Parágrafo único - O disposto neste artigo não se aplica às multas ou sanções previstas no Regulamento do Código Nacional de Trânsito.
+
+**O que a banca cobra**
+
+- IPVA não incide sobre aeronaves agrícolas, e não sobre embarcações de pesca industrial, tratores ou máquinas agrícolas.
+- IPVA poderá ter alíquotas diferenciadas por tipo, valor, utilização e impacto ambiental, e não incidir sobre todo veículo.
+- CTN não disciplina o IPVA, criado por lei estadual ou distrital, e não II, IR, ITBI e IPTU, que constam do CTN.
+- O IPVA é devido anualmente pelos proprietários de veículos registrados e licenciados no DF, recolhido pelo contribuinte na rede bancária autorizada.
+- Na alienação, o imposto permanece vinculado ao veículo e o comprovante de pagamento passa ao novo proprietário para registro ou averbação.
+- Na transferência de veículo regularizado em outra UF para o DF, aproveita-se o pagamento anterior no prazo de validade, e não novo pagamento integral.
+- A tabela da base de cálculo, corrigida trimestralmente, é publicada antes do trimestre do fato gerador; veículo novo usa preço tabelado ou preço à vista do documento fiscal.
+- As alíquotas máximas do imposto têm outros percentuais na lei, e não 7% para carros de passeio.
+
+> Macete: Registro e licenciamento no DF definem a competência. O IPVA acompanha o veículo.
+
+> Pegadinha: A EC 132 ampliou a incidência a aeronaves e embarcações, mas manteve exceções, e elas não incidem. A EC 132 estendeu o IPVA a aeronaves e embarcações, mas com exceções expressas.
+
+### 7.2 Decreto Distrital nº 34.024/2012 (regulamenta a legislação do IPVA)
+
+**Texto da lei**
+
+- Art. 5º · Decreto 34.024 O imposto não incide sobre:
+  - I – a propriedade de veículo automotor integrante do patrimônio:
+  - a) da União, dos Estados, do Distrito Federal e dos Municípios;
+  - b) dos templos, unicamente quando vinculado às suas finalidades essenciais;
+  - c) dos partidos políticos, inclusive suas fundações, entidades sindicais dos trabalhadores, das instituições de educação e de assistência social, sem fins lucrativos, unicamente quando vinculado às suas finalidades essenciais e desde que:
+  - 1) não distribuam parcela do seu patrimônio ou de suas rendas;
+  - 2) apliquem integralmente no País os seus recursos, na manutenção dos seus objetivos institucionais;
+  - 3) mantenham escrituração de suas receitas e despesas em livro revestido de formalidades capazes de assegurar a sua exatidão;
+  - d) das Autarquias e das Fundações instituídas e mantidas pelo Poder Público, unicamente quando vinculado às suas finalidades essenciais ou às delas decorrentes.
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 3º · Decreto 34.024 O fato gerador do IPVA é a propriedade, o domínio útil ou a posse legítima de veículo automotor, registrado e licenciado, inscrito ou matriculado no Distrito Federal, perante as autoridades de trânsito nas vias terrestres, aquáticas ou aéreas.
+  - § 1º Para os efeitos deste Regulamento, considera-se veículo automotor toda estrutura destinada a transporte ou locomoção de pessoas, mercadorias ou bens, por via terrestre, aquática ou aérea, em virtude de autopropulsão por meio de motor.
+  - § 2º O disposto no §1º abrange qualquer estrutura dotada de autopropulsão, como os veículos terrestres, as embarcações e as aeronaves.
+  - § 3º É irrelevante, para fins do disposto neste artigo, que o motor seja acoplável ou concebido originariamente na construção do veículo automotor.
+- Art. 4º · Decreto 34.024 Ocorre o fato gerador do imposto:
+  - I - tratando-se de veículo importado do exterior por consumidor final, diretamente ou por meio de terceiros, na data do desembaraço aduaneiro;
+  - II - tratando-se de veículo usado:
+  - a) licenciado no Distrito Federal, no 1º dia do mês de janeiro de cada ano;
+  - b) licenciado em outra unidade federada, na data de seu licenciamento no Distrito Federal;
+  - c) anteriormente contemplado com imunidade, não incidência ou isenção, na data em que ocorrer o evento que der ensejo à obrigação do pagamento do imposto;
+  - d) na data de sua recuperação ou de seu reparo, em relação a veículo roubado, furtado ou sinistrado;
+  - e) na data do arremate em leilão, em relação a veículo automotor que se encontrava ao abrigo do disposto nos artigos 5º ou 6º;
+  - f) na data da incorporação de veículo automotor ao ativo permanente do fabricante, do revendedor ou do importador.
+  - III - tratando-se de veículo de fabricação nacional novo:
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 6º · Decreto 34.024 São isentos do pagamento do IPVA: (Artigo Alterado(a) pelo(a) Decreto 46799 de 29/01/2025)
+  - I – o trator de roda, o trator de esteira ou o trator misto destinado à execução de trabalho agrícola ou de terraplanagem, desde que transitem apenas na propriedade ou nas áreas em que são utilizados;
+  - II – os veículos pertencentes às missões diplomáticas e aos membros do corpo diplomático acreditados junto ao Governo Brasileiro, bem como os pertencentes aos funcionários estrangeiros das mencionadas missões, sob condição de reciprocidade no país sede da missão considerada;
+  - III – os veículos pertencentes aos organismos internacionais com representação no Distrito Federal, bem como os pertencentes aos funcionários estrangeiros dos mencionados organismos, sob condição de reciprocidade no país sede do organismo considerado;
+  - IV – os veículos destinados ao transporte público de pessoas comprovadamente registrados na categoria de aluguel (táxis), quando pertencentes a profissionais autônomos ou cooperativas de motoristas;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 2º · Decreto 34.024 O IPVA é o tributo incidente sobre a propriedade, o domínio útil ou a posse legítima de veículo automotor, que se caracteriza por prestação pecuniária independente de atividade estatal específica que não constitui contraprestação de serviços públicos específicos e divisíveis relativos ao contribuinte.
+
+**O que a banca cobra**
+
+- O IPVA incide sobre propriedade, domínio útil ou posse legítima de veículo automotor e é tributo não vinculado a atividade estatal.
+- O fato gerador do IPVA é a propriedade, domínio útil ou posse legítima de veículo registrado e licenciado no DF.
+- O conceito de veículo automotor não se restringe ao motor concebido originariamente na construção; o decreto traz regra própria sobre motor acoplável.
+- Em veículo importado por consumidor final, o fato gerador ocorre no desembaraço aduaneiro.
+- Em veículo usado já licenciado no DF, o fato gerador ocorre em 1º de janeiro de cada ano, e não no último dia de dezembro.
+- O IPVA não incide sobre veículos dos templos, desde que vinculados às finalidades essenciais.
+- Os beneficiários devem comunicar a cessação do benefício em prazo diverso do indicado; o prazo de 60 dias está errado.
+- Veículo sinistrado é o retirado de circulação por laudo de perda total, com não incidência condicionada à comprovação da baixa do registro.
+
+> Macete: Imunidade de templos: patrimônio vinculado às finalidades.
+
+## 8. Imposto sobre Transmissão Causa Mortis e Doação de quaisquer Bens ou Direitos (ITCD)
+
+### 8.1 Lei Distrital nº 3.804/2006 e suas alterações (Lei do ITCD)
+
+**Texto da lei**
+
+- Art. 155. · CF Compete aos Estados e ao Distrito Federal instituir impostos sobre: (Redação dada pela Emenda Constitucional nº 3, de 1993)
+  - I - transmissão causa mortis e doação, de quaisquer bens ou direitos; (Redação dada pela Emenda Constitucional nº 3, de 1993)
+  - II - operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior; (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+  - III - propriedade de veículos automotores. (Redação dada pela Emenda Constitucional nº 3, de 1993)
+  - § 1º O imposto previsto no inciso I: (Redação dada pela Emenda Constitucional nº 3, de 1993)
+  - I - relativamente a bens imóveis e respectivos direitos, compete ao Estado da situação do bem, ou ao Distrito Federal;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 3º · Lei 3.804 Considera-se ocorrido o fato gerador do Imposto:
+  - I - nas transmissões causa mortis, na data da:
+  - a) abertura da sucessão legítima ou testamentária, mesmo no caso de sucessão provisória ou decorrente de morte presumida;
+  - b) morte do fiduciário, na substituição do fideicomisso;
+  - II - nas transmissões por doação, na data em que ocorrer o fato ou formalização do ato ou negócio jurídico.
+
+**O que a banca cobra**
+
+- ITCMD é imposto estadual e distrital, e não municipal.
+- Não incidem: rendimento do espólio após a morte, doações a municípios e renúncia pura e simples, e não excesso do meeiro nem sucessão provisória.
+- ITCMD é progressivo em razão do valor do quinhão, legado ou doação, e não de alíquota única; alíquotas máximas são do Senado.
+- Em causa mortis, o fato gerador do ITCMD ocorre com a abertura da sucessão, e não no início do inventário.
+- ITCMD tem alíquota fixada por lei estadual e pode incidir na doação da nua-propriedade das quotas, e não ser afastado pela holding ou pelo usufruto.
+- ITCMD é progressivo em razão do valor do quinhão, do legado ou da doação.
+- Doação de imóvel é fato gerador do ITCMD, de competência municipal não: é estadual e distrital, e não do ITBI.
+- A transmissão causa mortis a herdeiro sofre ITCMD, de competência estadual, com alíquotas que variam conforme a unidade da Federação (respeitado o teto do Senado).
+
+> Macete: ITCMD: Estado e DF. ITBI: Município. Doação e herança: imposto estadual/DF. Compra e venda onerosa de imóvel: ITBI municipal.
+
+> Pegadinha: O excesso adquirido pelo cônjuge meeiro na partilha é tributável. A competência por domicílio do de cujus também veio da EC 132, o que atrai erros nas alternativas de competência.
+
+### 8.2 Decreto Distrital nº 34.982/2013 (regulamenta o ITCD)
+
+**Texto da lei**
+
+- Art. 2º · Decreto 34.982 O ITCD incide sobre a transmissão de quaisquer bens ou direitos havidos:
+  - I - por sucessão legítima ou testamentária, inclusive por sucessão decorrente de morte presumida e por sucessão provisória, nos termos da lei civil;
+  - II - por doação.
+  - § 1º Considera-se doação qualquer transferência não onerosa de bens ou direitos.
+  - § 2º Para efeitos deste artigo:
+  - I - presume-se doação o excesso não-oneroso na divisão de patrimônio comum ou partilhado, em virtude de dissolução da sociedade conjugal por separação judicial ou divórcio, de extinção de condomínio ou sociedade de fato e de sucessão legítima ou testamentária.
+  - II - considera-se excedente de meação ou de quinhão, o valor atribuído, conforme o caso, ao cônjuge, ao companheiro ou ao herdeiro superior à fração ideal à qual fazem jus, conforme determinado pela lei civil;
+  - § 3º No caso de sucessão provisória, aparecendo o ausente, fica assegurada a restituição do imposto recolhido.
+  - § 4º A incidência do Imposto alcança:
+  - I - as transmissões causa mortis:
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 4º · Decreto 34.982 O Imposto não incide sobre:
+  - I - a renúncia à herança ou ao legado, desde que seja feita sem ressalva ou condição, em benefício do monte;
+  - II - os honorários do advogado contratado pelo inventariante, com homologação do juiz;
+  - III - o capital segurado pago aos beneficiários, no caso de seguro de vida ou acidentes pessoais para o caso de morte, inclusive quando se tratar de seguro prestamista;
+  - IV – a transmissão causa mortis ou doação de bens a compor o patrimônio:
+  - a) da União, dos Estados, do Distrito Federal e dos Municípios;
+  - b) de templos de qualquer culto;
+  - c) de partidos políticos, inclusive suas fundações;
+  - d) de entidades sindicais dos trabalhadores;
+  - e) de instituições de educação e de assistência social sem fins lucrativos, atendidos os requisitos legais;
+  - f) de autarquia;
+  - g) de fundações instituídas e mantidas pelo Poder Público.
+  - V – a transmissão ou doação de livro, jornal, periódico e de papel destinado a sua impressão.
+  - Parágrafo único. O disposto no inciso IV do caput deste artigo:
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 11. · Decreto 34.982 A base de cálculo do imposto, observado o disposto no § 4º do art. 2º, é:
+  - I - nas transmissões causa mortis, o valor do patrimônio transmitido, assim entendida a soma do valor dos títulos, dos créditos e do valor venal dos bens móveis, imóveis e direitos a eles relativos deixados, deduzida das dívidas contraídas pelo de cujus;
+  - II - nas transmissões por doação, o valor dos bens doados, assim entendida a soma do valor dos títulos, dos créditos e do valor venal dos bens móveis, imóveis e direitos a eles relativos.
+  - § 1º O valor venal de que trata este artigo será determinado pela Administração Tributária por meio de avaliação feita com base nos elementos de que dispuser e na declaração do sujeito passivo.
+  - § 2º Na avaliação a que se refere o §1º deste artigo, serão considerados, quanto a bem imóvel, entre outros, os seguintes elementos:
+  - I - forma, dimensão e utilidade;
+  - II - localização;
+  - III - estado de conservação;
+  - IV - valores das áreas vizinhas ou situadas em zonas economicamente equivalentes;
+  - V - custo unitário de construção;
+  - VI - valores aferidos no mercado imobiliário.
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 3º · Decreto 34.982 Considera-se ocorrido o fato gerador do Imposto:
+  - I - nas transmissões causa mortis, na data da:
+  - a) abertura da sucessão legítima ou testamentária, mesmo no caso de sucessão provisória ou decorrente de morte presumida;
+  - b) morte do fiduciário, na substituição do fideicomisso.
+  - II - nas transmissões por doação, na data em que ocorrer o fato ou a formalização do ato ou negócio jurídico que caracterize a doação.
+  - CAPÍTULO III
+  - Da Não-Incidência
+
+**O que a banca cobra**
+
+- O ITCD incide sobre bens ou direitos por sucessão legítima ou testamentária, inclusive morte presumida e sucessão provisória, e por doação.
+- Doação é transferência não onerosa de bens ou direitos, e o excesso não oneroso na divisão de patrimônio comum também incide, não sendo irrelevante.
+- Na sucessão provisória, se o ausente aparecer, o imposto recolhido será restituído.
+- Em causa mortis de bens móveis, direitos, títulos e créditos, incide o imposto se o inventário ou arrolamento se processar no DF, mesmo com de cujus residente no exterior.
+- Bem imóvel situado no DF: o imposto incide pela situação do imóvel, independe do domicílio das partes, e não só se doador ou donatário residir no DF.
+- Na doação, o fato gerador ocorre na data do fato ou da formalização do ato ou negócio jurídico que caracterize a doação.
+- O ITCD não incide sobre capital segurado de seguro de vida ou acidentes pessoais por morte, inclusive o prestamista, e não incide no prestamista.
+- A não incidência para templos, partidos, sindicatos de trabalhadores e instituições de educação e assistência social alcança exclusivamente bens vinculados às finalidades essenciais.
+
+> Macete: Móveis: vale onde corre o inventário. Imóvel: vale o lugar do bem.
+
+## 9. Imposto sobre a Transmissão Inter Vivos de Bens Imóveis e de Direitos a eles relativos (ITBI)
+
+### 9.1 Lei Distrital nº 3.830/2006 e suas alterações (Lei do ITBI)
+
+**Texto da lei**
+
+- Art. 156. · CF Compete aos Municípios instituir impostos sobre:
+  - I - propriedade predial e territorial urbana;
+  - II - transmissão "inter vivos", a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos a sua aquisição;
+  - III - serviços de qualquer natureza, não compreendidos no art. 155, II, definidos em lei complementar. (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+  - § 1º Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II, o imposto previsto no inciso I poderá:
+  - I - ser progressivo em razão do valor do imóvel; e
+  - II - ter alíquotas diferentes de acordo com a localização e o uso do imóvel;
+  - III - ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal.
+  - IV - serviços de qualquer natureza, não compreendidos no art. 155, I, b, definidos em lei complementar. (Revogado pela Emenda Constitucional nº 3, de 1993)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 150. · CF Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
+  - I - exigir ou aumentar tributo sem lei que o estabeleça;
+  - II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
+  - III - cobrar tributos:
+  - a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;
+  - b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou; (Vide Emenda Constitucional nº 3, de 1993)
+  - c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+  - IV - utilizar tributo com efeito de confisco;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 148. · CTN Quando o cálculo do tributo tenha por base, ou tome em consideração, o valor ou o preço de bens, direitos, serviços ou atos jurídicos, a autoridade lançadora, mediante processo regular, arbitrará aquele valor ou preço, sempre que sejam omissos ou não mereçam fé as declarações ou os esclarecimentos prestados, ou os documentos expedidos pelo sujeito passivo ou pelo terceiro legalmente obrigado, ressalvada, em caso de contestação, avaliação contraditória, administrativa ou judicial.
+- Art. 42. · CTN Contribuinte do impôsto é qualquer das partes na operação tributada, como dispuser a lei.
+
+**O que a banca cobra**
+
+- ITBI não admite alíquotas progressivas pelo valor venal do imóvel, conforme o STF, e não o contrário.
+- ITBI compete ao município da situação do bem imóvel, e não ao domicílio das partes nem ao local do inventário ou do registro.
+- Município pode, por lei própria específica, conceder isenção de ITBI, pois quem tem competência para instituir o tributo pode isentá-lo.
+- ITBI não incide sobre direitos reais de garantia, como hipoteca; afirmar que é possível instituí-lo sobre eles é erro.
+- O valor da transação declarado goza de presunção de compatibilidade com o mercado, afastável só por processo administrativo próprio, e não por valor de referência unilateral do fisco.
+- O fato gerador do ITBI ocorre com a transmissão da propriedade pelo registro no ofício competente, e não com o contrato.
+- ITBI incide só sobre ato oneroso de bens imóveis e direitos reais sobre imóveis, exceto os de garantia; não alcança bens móveis nem ato gratuito.
+- O fato gerador do ITBI é o registro da transmissão no ofício imobiliário; promessa de compra e venda não o realiza.
+
+> Macete: ITBI: alíquota proporcional, Súmula 656 do STF. Imóvel: quem manda é o chão, ou seja, o município da situação.
+
+> Pegadinha: O IBS é de competência compartilhada, mas não integra a própria base; o ISS não é exclusivo de municípios, pois o IBS será compartilhado. Domicílio das partes e local do inventário atraem quem confunde ITBI com outros impostos de transmissão.
+
+### 9.2 Decreto Distrital nº 27.576/2006 e suas alterações (regulamenta o ITBI)
+
+**Texto da lei**
+
+- Art. 1º · Decreto 27.576 O Imposto sobre a Transmissão “Inter Vivos” de Bens Imóveis e Direitos a eles Relativos – ITBI - incide sobre (art. 2º da Lei nº 3.830, de 14 de março de 2006):
+  - I – a transmissão “inter vivos”, a qualquer título, por ato oneroso, da propriedade ou domínio útil de bens imóveis por natureza ou acessão física;
+  - II – a transmissão “inter vivos”, a qualquer título, por ato oneroso, de direitos reais sobre imóveis, exceto os de garantia;
+  - III – a cessão de direitos à sua aquisição, por ato oneroso, relativo às transmissões referidas nos incisos anteriores.
+  - § 1º O Imposto refere-se a atos e contratos relativos a imóveis situados no território do Distrito Federal (art. 2º, § 1º, da Lei nº 3.830, de 14 de março de 2006).
+  - § 3º Estão compreendidos na incidência do Imposto (art. 2º, § 3º, da Lei nº 3.830, de 14 de março de 2006):
+  - I – a compra e venda;
+  - II – a dação em pagamento;
+  - III – a permuta;
+  - IV – a arrematação, a adjudicação e a remição;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 2º · Decreto 27.576 O imposto não incide sobre (art. 3º da Lei nº 3.830, de 14 de março de 2006):
+  - I – a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica, em realização de capital nela subscrito;
+  - II – a transmissão de bens ou direitos em decorrência de fusão, incorporação, cisão ou extinção de pessoa jurídica;
+  - III – a transmissão aos mesmos alienantes dos bens e direitos adquiridos na forma do inciso I deste artigo, em decorrência de sua desincorporação do patrimônio da pessoa jurídica a que foram conferidos;
+  - IV – a aquisição de bens e direitos por usucapião;
+  - V – a transmissão de bens imóveis e respectivos direitos ao patrimônio:
+  - a) da União, dos Estados, do Distrito Federal e dos Municípios;
+  - b) de templos de qualquer culto;
+  - c) de partidos políticos, inclusive suas fundações, e entidades sindicais dos trabalhadores;
+  - d) de instituições de educação e de assistência social sem fins lucrativos;
+  - e) de autarquias, fundações instituídas e mantidas pelo Poder Público.
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 12. · Decreto 27.576 O imposto será pago nos seguintes prazos (art. 10 da Lei nº 3.830, de 14 de março de 2006):
+  - I - antes da lavratura do instrumento, na hipótese de instrumento lavrado no Distrito Federal;
+  - III – em até 30 (trinta) dias, contados da data: (Inciso alterado pelo(a) Decreto 34913 de 03/12/2013)
+  - a) da lavratura, na hipótese de instrumento lavrado fora do Distrito Federal;
+  - c) da verificação da preponderância de que trata o § 1º do art. 2º;
+  - d) do registro na junta comercial ou no cartório de registros civis, quando a pessoa jurídica adquirente tiver como atividade preponderante a compra e venda de bens imóveis e seus direitos reais, a locação de bens imóveis ou o arrendamento mercantil, relativamente aos atos de:
+  - 1. transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica, em realização de capital nela subscrito;
+  - 2. transmissão de bens ou direitos em decorrência de fusão, incorporação, cisão ou extinção de pessoa jurídica;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 5º · Decreto 27.576 A base de cálculo do Imposto é o valor venal dos bens ou direitos transmitidos ou cedidos (art. 5º da Lei nº 3.830, de 14 de março de 2006).
+  - § 1º Não são dedutíveis do valor venal, para fins de cálculo do Imposto, eventuais dívidas que onerem o imóvel transmitido ou cedido (art. 5º, § 1º, da Lei nº 3.830, de 14 de março de 2006).
+  - § 2º Sem prejuízo do disposto no parágrafo anterior, para os efeitos deste artigo (art. 5º, § 2º, da Lei nº 3.830, de 14 de março de 2006):
+  - I – o valor venal dos direitos reais corresponde a 70% (setenta por cento) do valor venal do imóvel;
+  - II – o valor da propriedade nua corresponde a 30% (trinta por cento) do valor venal do imóvel.
+  - § 3º A base de cálculo do imposto, no caso de aquisição em hasta pública, é o valor da arrematação. (Parágrafo acrescido pelo(a) Decreto 37151 de 04/03/2016)
+
+**O que a banca cobra**
+
+- O ITBI incide sobre transmissão inter vivos onerosa de propriedade ou domínio útil de imóveis e de direitos reais sobre imóveis, exceto os de garantia.
+- Cessão onerosa de direitos à sucessão e instituição de direito real de uso e superfície estão na incidência do ITBI.
+- A extinção do usufruto por morte ou renúncia ou consolidação na pessoa do nu proprietário não está na incidência do ITBI, e não compreendida nela.
+- Não incide ITBI na usucapião nem na integralização de capital em pessoa jurídica.
+- A não incidência na integralização de capital, fusão, incorporação, cisão ou extinção não se aplica quando a adquirente tem atividade preponderante imobiliária, e não aplica-se mesmo nesse caso.
+- Há atividade preponderante se mais de 50% da receita nos 24 meses anteriores e posteriores decorrer de compra e venda, locação ou arrendamento mercantil imobiliário.
+- Se a adquirente iniciar atividades após a aquisição ou menos de 24 meses antes, a preponderância é apurada nos 36 primeiros meses seguintes, e não 24.
+- A imunidade de templos, partidos e instituições de educação e assistência social sem fins lucrativos alcança exclusivamente bens ligados às finalidades essenciais.
+
+> Macete: Garantia (hipoteca) fica fora. Hipoteca e penhor não pagam ITBI.
+
+## 10. Taxa de Limpeza Pública (TLP): Lei Federal nº 6.945/1981 e suas alterações, Decreto-lei nº 82/1966 e suas alterações aplicável por força do Art
+
+### 10 Taxa de Limpeza Pública (TLP): Lei Federal nº 6.945/1981 e suas alterações, Decreto-lei nº 82/1966 e suas alterações aplicável por força do Art
+
+**Texto da lei**
+
+- Art. 2º · Lei 6.945 - A Taxa de Limpeza Pública tem como fato gerador a utilização,
+  - efetiva ou potencial, dos serviços de limpeza pública, prestados aos
+  - contribuintes ou postos à sua disposição.
+  - Parágrafo único -
+  - Consideram-se serviços de limpeza pública, para efeito de cobrança da Taxa de
+  - que trata este artigo, as seguintes atividades realizadas pelo órgão competente
+  - do Governo do Distrito Federal, no âmbito do seu respectivo território:
+  - a) a retirada
+  - periódica de lixo nos prazos e nas formas estabelecidas pelo órgão de limpeza,
+  - pública, de imóveis de qualquer natureza ou destinação;
+  - b) a execução e a
+  - conservação da limpeza de vias e logradouros públicos;
+  - c) a destinação
+  - sanitária dada ao lixo coletado, na forma das alíneas anteriores.
+- Art. 3º · Lei 6.945 - Contribuinte da taxa é o proprietário, o titular do domínio útil ou o
+  - possuidor, a qualquer titulo, do imóvel situado em logradouro ou via em que os
+  - serviços relacionados no artigo anterior sejam prestados ou postos à sua
+  - disposição.
+  - Parágrafo único -
+  - A taxa é anual e, na forma da Lei Civil, se transmite aos adquirentes,
+  - salvo se constando de escritura certidão negativa de débitos referentes ao
+  - tributo.
+- Art. 4º · Lei 6.945 A taxa será calculada em
+  - função da área do imóvel, aplicando-se coeficientes ao valor da Unidade Padrão
+  - do Distrito Federal, de que trata o
+  - artigo 2º do Decreto-lei
+  - nº 2.316, de 23 de dezembro de 1986, na forma dos Anexos I,
+  - II, III e IV. (Redação dada pela Lei nº 7.640.de
+  - 1987)
+- Art. 6º · Lei 6.945 - O recolhimento da taxa fora do prazo fixado no regulamento sujeitará o
+  - contribuinte ao pagamento das seguintes multas:
+  - a) de 5% (cinco
+  - por cento) quando o pagamento se verificar nos 30 (trinta) dias subseqüentes ao
+  - término do prazo;
+  - b) de 10% (dez
+  - por cento) quando o pagamento se verificar até 60 (sessenta) dias subseqüentes
+  - ao término do prazo;
+  - c) de 20% (vinte
+  - por cento) quando o pagamento se verificar após 60 (sessenta) dias.
+- Art. 7º · Lei 6.945 - O pagamento da Taxa de Limpeza Pública e das penalidades a ela referentes
+  - não exclui:
+  - I - o pagamento:
+  - a) de preços pela
+  - prestação de serviços especiais contratados, expressa ou tacitamente, entre o
+  - usuário e o órgão de limpeza pública;
+  - b) das
+  - penalidades decorrentes do exercício da fiscalização de posturas referentes à
+  - limpeza pública;
+  - Il o cumprimento
+  - de quaisquer normas e exigências relativas à coleta de lixo ou a execução e
+  - conservação da limpeza das vias e logradouros públicos.
+
+**O que a banca cobra**
+
+- O fato gerador da taxa é a utilização efetiva ou potencial de serviços de limpeza pública prestados ou postos à disposição.
+- A destinação sanitária do lixo coletado integra os serviços de limpeza pública para a taxa.
+- A retirada periódica de lixo abrange imóveis residenciais, comerciais e industriais, e não apenas residenciais.
+- Contribuinte é o proprietário, titular do domínio útil ou possuidor a qualquer título de imóvel em via com serviço prestado ou à disposição.
+- A taxa de limpeza pública tem periodicidade anual, e não mensal, e acompanha o imóvel nas transmissões.
+- A taxa é calculada pela área do imóvel, aplicando coeficientes ao valor da Unidade Padrão do DF, conforme anexos.
+- Taxa pode ter acréscimo de até 100% quando o imóvel é ocupado por hotéis, hospitais, bancos, fábricas, restaurantes, supermercados e semelhantes.
+- O Governador pode reduzir a taxa por razões socioeconômicas para contribuintes de pequena capacidade econômica.
+
+> Macete: Estabelecimento grande: taxa maior. Quanto mais atraso, maior a multa: 5, 10, 20.
+
+> Pegadinha: Confundir o acréscimo máximo de 100% com redução ou isenção. Achar que a redução depende de lei nova, quando a norma a autoriza ao Governador.
+
+## 11. Contribuição de Iluminação Pública (CIP)
+
+### 11.1 Lei Distrital nº 673/2002 (Lei da CIP)
+
+**Texto da lei**
+
+- Art. 1° A Lei Complementar n° 04, de 30 de dezembro de 1994 passa a vigorar acrescida do art. 4°A - com a seguinte redação:
+  - “Art. 4°-A Fica instituída a Contribuição de Iluminação Pública - CIP, para o custeio dos serviços de iluminação pública prestados aos contribuintes nas vias e logradouros públicos do Distrito Federal.
+  - § 1° A CIP incidirá sobre a prestação do serviço de iluminação pública, efetuada no Distrito Federal;
+  - § 2° Contribuinte é o proprietário, o titular do domínio útil ou o possuidor, a qualquer título, de unidade imobiliária localizada em área servida por iluminação pública;
+  - § 3° A base de cálculo da CIP é o resultado do rateio do custo dos serviços de iluminação das vias e logradouros públicos pelos contribuintes, em função do número de unidades imobiliárias servidas pelo sistema de iluminação pública;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+
+**O que a banca cobra**
+
+- A CIP foi instituída para custear a iluminação pública de vias e logradouros do Distrito Federal.
+- Contribuinte da CIP é o proprietário, o titular do domínio útil ou o possuidor de unidade imobiliária em área servida.
+- A base de cálculo da CIP é o rateio do custo do serviço, e não o valor do consumo de energia elétrica.
+- Base de cálculo da CIP é o rateio do custo da iluminação entre os contribuintes, conforme o número de unidades imobiliárias servidas.
+- O rateio da CIP faz distinção entre naturezas de contribuintes, e não valor idêntico para industriais, comerciais e residenciais.
+- O rateio da CIP é pago em 12 parcelas mensais fixadas em ato do Poder Executivo.
+- O custeio abrange energia consumida e despesas de administração, operação, manutenção, eficientização e ampliação do sistema.
+- A CIP é cobrada na fatura de energia pela concessionária, e não em documento próprio do órgão fazendário distrital.
+
+> Macete: Dono, usufrutuário de domínio ou possuidor. Natureza do contribuinte importa no rateio.
+
+> Pegadinha: Achar que a CIP custeia só a energia, sem o restante do serviço. Limitar o contribuinte ao proprietário, esquecendo o possuidor a qualquer título.
+
+### 11.2 Decreto Distrital nº 23.499/2002 e suas alterações (regulamenta a CIP)
+
+**Texto da lei**
+
+- Art. 3º · Decreto 23.499 A contribuição é anual, e para todos os efeitos legais, considera-se ocorrido o fato gerador da CIP em 1º de janeiro de cada ano, observado, quanto ao recolhimento, o disposto no art. 8º deste Decreto.
+- Art. 2º · Decreto 23.499 Consideram-se serviços de iluminação pública, para efeito de cobrança da contribuição de que trata este Regulamento, as atividades de manutenção, expansão, operação, administração, eficientização, mo-dernização e gestão da iluminação pública, realizadas, no âmbito do território do Distrito Federal.
+- Art. 1° A Lei Complementar n° 04, de 30 de dezembro de 1994 passa a vigorar acrescida do art. 4°A - com a seguinte redação:
+  - “Art. 4°-A Fica instituída a Contribuição de Iluminação Pública - CIP, para o custeio dos serviços de iluminação pública prestados aos contribuintes nas vias e logradouros públicos do Distrito Federal.
+  - § 1° A CIP incidirá sobre a prestação do serviço de iluminação pública, efetuada no Distrito Federal;
+  - § 2° Contribuinte é o proprietário, o titular do domínio útil ou o possuidor, a qualquer título, de unidade imobiliária localizada em área servida por iluminação pública;
+  - § 3° A base de cálculo da CIP é o resultado do rateio do custo dos serviços de iluminação das vias e logradouros públicos pelos contribuintes, em função do número de unidades imobiliárias servidas pelo sistema de iluminação pública;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 1º · Decreto 23.499 A Contribuição de Iluminação Pública  CIP -, prevista no art. 149-A da Constituição da República e instituída pela Lei Complementar n.º 673, de 27 de dezembro de 2002, incidirá sobre a prestação do serviço de iluminação pública, prestado aos contribuintes nas vias e logradouros públicos do Distrito Federal.
+
+**O que a banca cobra**
+
+- A CIP, instituída por lei complementar distrital, incide sobre o serviço de iluminação pública prestado aos contribuintes em vias e logradouros do DF.
+- Serviços de iluminação pública incluem expansão, eficientização e modernização, além de manutenção e operação; não apenas manutenção e operação.
+- Administração, eficientização, modernização e gestão da iluminação pública integram o conceito de serviços para fins de cobrança da contribuição.
+- A CIP é anual, com fato gerador em 1º de janeiro, não mensal.
+- O fato gerador da CIP ocorre em 1º de janeiro de cada ano, sendo anual a contribuição, com regras de recolhimento no decreto.
+- Estados estrangeiros são isentos da CIP para embaixadas, consulados e residências de agentes diplomáticos, desde que haja reciprocidade.
+- A isenção de estados estrangeiros independe de reciprocidade; exige reciprocidade de tratamento ao Governo Brasileiro e seus funcionários.
+- A isenção da CIP a estados estrangeiros segue as regras do regulamento do ICMS do DF e produz efeitos desde 1º de janeiro de 2005.
+
+> Macete: Conceito amplo: inclui expansão e modernização. Anual, mas paga em parcelas mensais.
+
+## 12. Contribuição de Melhoria (Decreto-Lei nº 82/1966 e suas alterações aplicável por força do Art
+
+### 12 Contribuição de Melhoria (Decreto-Lei nº 82/1966 e suas alterações aplicável por força do Art
+
+**Texto da lei**
+
+- Art. 127. · Decreto-lei 82 Para cobrança da contribuição de melhoria a repartição competente deverá:
+  - I - publicar prèviamente os seguintes elementos:
+  - a) Memorial descritivo do projeto;
+  - b) Orçamento do custo da obra;
+  - c) Determinação da parcela ao custo da obra a ser financiada pela contribuição;
+  - d) delimitação da zona beneficiada;
+  - e) Determinação do fator de absorção do benefício da valorização para tôda a zona ou para cada uma das áreas diferenciadas, nela contida.
+  - II - Fixar o prazo não inferior a 30 (trinta) dias para impugnação, pelos interessados, de qualquer dos elementos referidos no número anterior.
+  - § 1º A contribuição relativa a cada imóvel será determinada pelo rateio da parcela de custo da obra a que se refere a alínea “C", do inciso I pelos imóveis situados na zona beneficiada, em função dos respectivos fatôres individuais de valorização.
+  - § 2º Por ocasião do respectivo lançamento, cada contribuinte deverá ser notificado do montante da contribuição, da forma e dos prazos de seu pagamento e dos elementos que integrarem o respectivo cálculo.
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 129. · Decreto-lei 82 As obras ou melhoramentos que justifiquem a cobrança da contribuição de melhoria enquadrar-se-ão em dois programas:
+  - I - Ordinário, quando referente a obras preferenciais e de iniciativa da própria administração;
+  - II - Extraordinário, quando referente a obra de menor interêsse geral, solicitada por pelo menos 2/3 (dois têrços) dos proprietários interessados.
+- Art. 126. · Decreto-lei 82 A contribuição de melhoria será arrecadada dos proprietários de imóveis beneficiados por obras públicas, tendo como limite total a despesa realizada. (Redação dada pelo Decreto-lei nº 2.316, de 1986)
+  - Parágrafo único. É defeso onerar os proprietários de imóveis com os encargos fundamentais da construção da Capital. (Redação dada pelo Decreto-lei nº 2.316, de 1986)
+  - I - Abertura ou alagamento de vias e logradouros públicos, inclusive estradas, pontes e viadutos;
+  - II - Nivelamento, retificação, pavimentação, impermeabilização ou iluminação de vias e logradouros públicos;
+  - III - Calçadas e meio-fio;
+  - IV - Instalação de esgotos pluvais e sanitários;
+  - V - Proteção contra inundações, saneamento em geral, drenagens, retificação e regularização de curso d'água;
+  - VI - canalização de água potável e instalação de rêde elétrica;
+  - VII - Aterros e obras de embelezamento em geral;
+  - VIII - Serviços gerais de urbanização e ajardinamento;
+  - IX - Quaisquer outras obras públicas de que decorra valorização imobialiária.
+- Art. 128. · Decreto-lei 82 Responde pelo pagamento da contribuição de melhoria o proprietário do imóvel ao tempo do respectivo lançamento, transmitindo-se a responsabilidade aos adquirentes ou sucessores, a qualquer título.
+- Art. 130. · Decreto-lei 82 No custo das obras não serão computadas as despesas de estudo e administração, desapropriação e operações de financiamento, inclusive juros.
+
+**O que a banca cobra**
+
+- A contribuição de melhoria é cobrada dos proprietários de imóveis beneficiados por obra pública, tendo como limite total a despesa realizada.
+- Antes da cobrança, publica-se memorial, orçamento e zona beneficiada, com prazo não inferior a 30 dias para impugnação.
+- O prazo de impugnação não pode ser inferior a 30 dias, e não 60 dias.
+- A contribuição de cada imóvel resulta do rateio da parcela do custo da obra entre os imóveis da zona, conforme fatores individuais de valorização.
+- Ao impugnar os elementos publicados, o ônus da prova cabe ao impugnante, e não à administração.
+- No lançamento, o contribuinte é notificado do montante, da forma e dos prazos de pagamento e dos elementos do cálculo.
+- Responde o proprietário ao tempo do lançamento, e a responsabilidade se transmite aos adquirentes ou sucessores a qualquer título.
+- Programa ordinário: obras preferenciais por iniciativa da administração. Programa extraordinário: obra de menor interesse geral pedida por 2/3 dos proprietários.
+
+> Macete: Teto: custo da obra. 30 dias mínimos.
+
+> Pegadinha: Esquecer que o limite total é o custo da obra, além do limite individual da valorização. Trocar o prazo mínimo de 30 dias por outro prazo.
+
+## 13. Lei Complementar Distrital nº 833/2011 e suas alterações (Parcelamento de créditos de natureza tributária e não tributária de titularidade do Distrito
+
+### 13 Lei Complementar Distrital nº 833/2011 e suas alterações (Parcelamento de créditos de natureza tributária e não tributária de titularidade do Distrito
+
+**Texto da lei**
+
+- Art. 1º · LC 833 Os créditos de titularidade do Distrito Federal, inscritos ou não em dívida ativa, ajuizados ou por ajuizar, desde que vencidos, poderão ser parcelados em até 60 (sessenta) meses, na forma e nas condições estabelecidas nesta Lei Complementar.
+  - Parágrafo único. Poderão ser incluídos no parcelamento os créditos tributários oriundos de ação fiscal, exceto nos casos de ocorrência de sonegação, fraude ou conluio.
+- Art. 6º · LC 833 O valor de cada parcela será obtido mediante a divisão do valor apurado no art. 4º pelo número de parcelas concedidas.
+  - § 1º O valor de cada parcela não poderá ser inferior a R$ 100,00 (cem reais).
+  - § 2º No caso dos tributos diretos devidos por pessoa física, a parcela a que se refere o parágrafo anterior poderá ser reduzida para o valor de R$ 30,00 (trinta reais).
+  - § 3º Cada parcela é acrescida de juros equivalentes à taxa referencial do Sistema Especial de Liquidação e Custódia - SELIC, para títulos federais, acumulada mensalmente, calculados a partir do mês seguinte ao do deferimento até o último mês anterior ao do pagamento, e juros de 1% no mês do pagamento. (Parágrafo alterado(a) pelo(a) Lei Complementar 943 de 16/04/2018)
+  - § 5º A parcela não paga até o dia do vencimento será acrescida, ainda, de multa de 10% (dez por cento).
+  - § 6º A multa de mora prevista no § 5º será de 5% (cinco por cento), quando efetuado o pagamento até trinta dias após a data do respectivo vencimento.
+- Art. 3º · LC 833 A concessão do parcelamento fica condicionada ao pagamento de, no mínimo, 5% (cinco por cento) do valor total do crédito consolidado.
+  - § 1º Por crédito consolidado compreende-se o total da dívida atinente ao pedido de parcelamento, computados os encargos e os acréscimos legais vencidos até a data da consolidação, monetariamente atualizado.
+  - § 2º A consolidação do crédito não exclui a possibilidade de posterior verificação de sua exatidão e a cobrança ou devolução de eventuais diferenças.
+- Art. 7º · LC 833 A falta de pagamento de três parcelas consecutivas ou não, ou de qualquer parcela por mais de noventa dias, acarretará o cancelamento do parcelamento.
+  - Parágrafo único. O saldo devedor remanescente será objeto de prosseguimento de cobrança judicial, de ajuizamento ou de inscrição em dívida ativa, conforme o caso.
+- Art. 8º · LC 833 É facultada a concessão de até dois reparcelamentos ao crédito objeto de parcelamento cancelado, nos termos do art. 7º, observadas as seguintes condições:
+  - I – quando se tratar de primeiro reparcelamento, o pagamento a que se refere o art. 3º será de, no mínimo, 10% (dez por cento);
+  - II – quando se tratar de segundo reparcelamento, o pagamento a que se refere o art. 3º será de, no mínimo, 25% (vinte e cinco por cento).
+  - Parágrafo único. O saldo devedor remanescente poderá ser objeto de reparcelamento por período nunca superior ao previsto no caput do art. 1º, deste deduzidos os meses correspondentes ao número de prestações efetivamente pagas nos parcelamentos anteriores.
+
+**O que a banca cobra**
+
+- Créditos do DF, inscritos ou não em dívida ativa, ajuizados ou por ajuizar e vencidos, podem ser parcelados em até 60 meses.
+- Crédito de ação fiscal com sonegação, fraude ou conluio pode ser incluído no parcelamento, mesmo com parcela inicial.
+- Empresário com processamento de recuperação judicial deferido parcela débitos em até 84 parcelas mensais, a última correspondente ao saldo devedor remanescente.
+- O parcelamento da recuperação judicial só se considera deferido com o pagamento inicial, não com o simples protocolo do pedido.
+- A concessão do parcelamento não libera os bens e direitos dados em garantia dos débitos, nem os do devedor nem os dos responsáveis.
+- A concessão do parcelamento exige pagamento inicial mínimo do crédito consolidado, e o percentual não se mantém nos reparcelamentos, que têm percentuais próprios.
+- A parcela mínima é de R$ 100,00, podendo cair para R$ 30,00 nos tributos diretos devidos por pessoa física.
+- Três parcelas, consecutivas ou não, ou qualquer parcela com mais de noventa dias de atraso cancelam o parcelamento, e o saldo segue para cobrança ou inscrição em dívida ativa.
+
+> Macete: Fraude, sonegação e conluio: porta fechada. Protocolo pede; pagamento defere.
+
+> Pegadinha: Limitar o parcelamento a créditos já inscritos em dívida ativa. Confundir o prazo da recuperação judicial com o do parcelamento comum.
+
+## 14. Lei Complementar Distrital nº 435/2001 (Atualização monetária dos créditos de natureza tributária e não tributária do Distrito Federal)
+
+### 14 Lei Complementar Distrital nº 435/2001 (Atualização monetária dos créditos de natureza tributária e não tributária do Distrito Federal)
+
+**Texto da lei**
+
+- Art. 1° Os valores expressos em moeda corrente nacional na legislação do Distrito Federal deverão ser atualizados anualmente pelo índice Nacional de Preços ao Consumidor – INPC calculado pelo Instituto Brasileiro de Geografia e Estatística - IBGE. (Legislação correlata - Ordem de Serviço 7 de 03/03/2015) (Legislação Correlata - Lei Complementar 772 de 17/07/2008) (Legislação correlata - Lei Complementar 904 de 28/12/2015)
+  - § 1° A atualização prevista neste artigo será efetuada no dia 1° de janeiro de cada ano, considerando a variação acumulada do INPC nos doze meses, contados até o mês de novembro, inclusive, do ano anterior.
+  - § 2° O Secretário de Fazenda e Planejamento divulgará a variação acumulada do INPC prevista no parágrafo anterior.
+  - § 3° Incluem-se na atualização prevista neste artigo os valores expressos em Unidade Padrão do Distrito Federal - UPDF - e em Unidade Fiscal de Referência - UFIR - convertidos para moeda corrente nacional à época da extinção destas Unidades, e atualizados na forma da Legislação vigente.
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 2º · LC 435 Sobre os tributos da competência do Distrito Federal vencidos incide multa de mora de 10%, que será reduzida para 5% quando o pagamento for efetuado até 30 dias corridos após a data do respectivo vencimento. (Artigo alterado(a) pelo(a) Lei Complementar 943 de 16/04/2018) (Legislação correlata - Lei 6435 de 20/12/2019)
+  - § 1º Finalizado em dia não útil o prazo de 30 dias a que se refere o caput, a multa de mora de 5% é aplicada até o primeiro dia útil subsequente. (Parágrafo alterado(a) pelo(a) Lei Complementar 943 de 16/04/2018)
+  - § 2º Sobre o montante a que se refere o caput incidem juros de mora equivalentes à taxa referencial do Sistema Especial de Liquidação e Custódia - SELIC, para títulos federais, acumulada mensalmente, calculados a partir do primeiro dia do mês subsequente ao vencimento do prazo até o último dia do mês anterior ao do pagamento, e juros de 1% no mês do pagamento. (Parágrafo alterado(a) pelo(a) Lei Complementar 943 de 16/04/2018)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 3º · LC 435 Aplicam-se aos créditos vencidos de natureza não tributária do Distrito Federal as regras de multa moratória e juros moratórios previstas no art. 2º, caput e § 2º. (Artigo alterado(a) pelo(a) Lei Complementar 943 de 16/04/2018)
+
+**O que a banca cobra**
+
+- Valores em moeda corrente na legislação distrital são atualizados anualmente pelo INPC do IBGE, em 1º de janeiro de cada ano.
+- A atualização anual usa a variação acumulada do INPC nos doze meses até novembro, inclusive, do ano anterior.
+- A variação acumulada do INPC é divulgada pelo Secretário de Fazenda e Planejamento, não pelo Presidente do IBGE.
+- Valores em UPDF e UFIR entram na atualização anual pelo INPC se convertidos em moeda corrente à época da extinção e atualizados conforme a legislação vigente.
+- Sem o INPC, o Secretário de Fazenda e Planejamento pode substituí-lo por outro índice, e a atualização não fica suspensa.
+- Tributo distrital vencido sofre multa de mora de 10%, reduzida para 5% se pago até 30 dias corridos após o vencimento.
+- Se o prazo de 30 dias termina em dia não útil, a multa de 5% vale até o primeiro dia útil seguinte, não o anterior.
+- Os juros de mora equivalem à SELIC acumulada mensalmente, do primeiro dia do mês seguinte ao vencimento até o mês anterior ao pagamento, mais 1% no mês do pagamento.
+
+> Macete: Todo 1º de janeiro, INPC. O IBGE calcula; o Secretário divulga.
+
+> Pegadinha: Trocar o INPC por outro índice, como o IPCA. Contar até dezembro em vez de novembro.
+
+## 15. Lei Complementar Federal nº 24/1975
+
+### 15 Lei Complementar Federal nº 24/1975
+
+**Texto da lei**
+
+- Art. 2º · LC 24 - Os
+  - convênios a que alude o art. 1º, serão celebrados em reuniões para as quais tenham
+  - sido convocados representantes de todos os Estados e do Distrito Federal, sob a
+  - presidência de representantes do Governo federal.
+  - (Vide Lei Complementar
+  - nº 214, de 2025)
+  - Produção de efeitos
+  - § 1º - As reuniões
+  - se realizarão com a presença de representantes da maioria das Unidades da Federação.
+  - § 2º - A concessão
+  - de benefícios dependerá sempre de decisão unânime dos Estados representados; a sua
+  - revogação total ou parcial dependerá de aprovação de quatro quintos, pelo menos, dos
+  - representantes presentes.
+  - § 3º - Dentro de 10
+  - (dez) dias, contados da data final da reunião a que se refere este artigo, a resolução
+  - nela adotada será publicada no Diário Oficial da União.
+- Art. 4º · LC 24 - Dentro do
+  - prazo de 15 (quinze) dias contados da publicação dos convênios no Diário Oficial da
+  - União, e independentemente de qualquer outra comunicação, o Poder Executivo de cada
+  - Unidade da Federação publicará decreto ratificando ou não os convênios celebrados,
+  - considerando-se ratificação tácita dos convênios a falta de manifestação no prazo
+  - assinalado neste artigo.
+  - (Vide Lei Complementar
+  - nº 214, de 2025)
+  - Produção de efeitos
+  - § 1º - O disposto
+  - neste artigo aplica-se também às Unidades da Federação cujos representantes não
+  - tenham comparecido à reunião em que hajam sido celebrados os convênios.
+  - § 2º -
+  - Considerar-se-á rejeitado o convênio que não for expressa ou tacitamente ratificado
+  - pelo Poder Executivo de todas as Unidades da Federação ou, nos casos de revogação a
+  - que se refere o art. 2º, § 2º, desta Lei, pelo Poder Executivo de, no mínimo, quatro
+  - quintos das Unidades da Federação.
+- Art. 1º · LC 24 - As
+  - isenções do imposto sobre operações relativas à circulação de mercadorias serão
+  - concedidas ou revogadas nos termos de convênios celebrados e ratificados pelos Estados e
+  - pelo Distrito Federal, segundo esta Lei.
+  - (Vide Lei Complementar
+  - nº 214, de 2025)
+  - Produção de efeitos
+  - Parágrafo único - O
+  - disposto neste artigo também se aplica:
+  - I - à redução da
+  - base de cálculo;
+  - II - à devolução
+  - total ou parcial, direta ou indireta, condicionada ou não, do tributo, ao contribuinte, a
+  - responsável ou a terceiros;
+  - III - à concessão
+  - de créditos presumidos;
+  - IV - à quaisquer
+  - outros incentivos ou favores fiscais ou financeiro-fiscais, concedidos com base no Imposto
+  - de Circulação de Mercadorias, dos quais resulte redução ou eliminação, direta ou
+  - indireta, do respectivo ônus;
+  - V - às
+  - prorrogações e às extensões das isenções vigentes nesta data.
+- Art. 7º · LC 24 - Os
+  - convênios ratificados obrigam todas as Unidades da Federação inclusive as que,
+  - regularmente convocadas, não se tenham feito representar na reunião.
+  - (Vide Lei Complementar
+  - nº 214, de 2025)
+  - Produção de efeitos
+- Art. 8º · LC 24 - A
+  - inobservância dos dispositivos desta Lei acarretará, cumulativamente:
+  - (Vide Lei Complementar
+  - nº 214, de 2025)
+  - Produção de efeitos
+  - I - a nulidade do ato
+  - e a ineficácia do crédito fiscal atribuído ao estabelecimento recebedor da mercadoria;
+  - Il - a exigibilidade
+  - do imposto não pago ou devolvido e a ineficácia da lei ou ato que conceda remissão do
+  - débito correspondente.
+  - Parágrafo único -
+  - As sanções previstas neste artigo poder-se-ão acrescer a presunção de irregularidade
+  - das contas correspondentes ao exercício, a juízo do Tribunal de Contas da União, e a
+  - suspensão do pagamento das quotas referentes ao Fundo de Participação, ao Fundo
+  - Especial e aos impostos referidos nos
+  - itens VIII e
+  - IX do art. 21 da
+  - Constituição federal.
+
+**O que a banca cobra**
+
+- Convênio CONFAZ que autoriza isenção de ICMS só vale após ratificação por decreto legislativo, admitida a tácita se houver previsão legal estadual, e não vigência imediata.
+- Revogação de benefício de ICMS no CONFAZ não exige unanimidade, bastando maioria qualificada, e não unanimidade como na concessão.
+- A concessão e a revogação de isenções do imposto sobre circulação de mercadorias dependem de convênios, o que vale também para redução de base de cálculo e crédito presumido.
+- Concessão de benefício exige decisão unânime dos Estados representados, e a revogação exige quatro quintos dos representantes presentes.
+- A reunião exige presença da maioria das Unidades da Federação, sob presidência de representante do Governo federal, com convocação de todos os Estados e do Distrito Federal.
+- Benefício fiscal exige decisão unânime dos Estados presentes e a revogação exige quatro quintos; os quóruns estão invertidos no item.
+- Publicado o convênio no Diário Oficial da União, cada Executivo tem 15 dias para publicar decreto ratificando ou não, e o silêncio vale como ratificação tácita.
+- Convênio não ratificado por todas as Unidades da Federação é rejeitado, e na revogação exigem-se pelo menos quatro quintos, não a maioria.
+
+> Macete: Conceder: unânime. Revogar: quatro quintos. Conceder: todos; revogar: 4/5.
+
+> Pegadinha: Comunicar o convênio à assembleia ou exigir lei com quórum especial parece seguro, mas o STF trata de decreto legislativo. Unanimidade vale para conceder o benefício; para revogar basta maioria qualificada.
+
+## 16. Lei Complementar Federal nº 160/2017
+
+### 16 Lei Complementar Federal nº 160/2017
+
+**Texto da lei**
+
+- Art. 3o
+  - O convênio de que trata o art. 1o desta Lei Complementar
+  - atenderá, no mínimo, às seguintes condicionantes, a serem observadas pelas
+  - unidades federadas:
+  - I - publicar, em
+  - seus respectivos diários oficiais, relação com a identificação de todos os atos
+  - normativos relativos às isenções, aos incentivos e aos benefícios fiscais ou
+  - financeiro-fiscais abrangidos pelo art. 1o desta Lei
+  - Complementar;
+  - II - efetuar o
+  - registro e o depósito, na Secretaria Executiva do Conselho Nacional de Política
+  - Fazendária (Confaz), da documentação comprobatória correspondente aos atos
+  - concessivos das isenções, dos incentivos e dos benefícios fiscais ou
+  - financeiro-fiscais mencionados no inciso I deste artigo, que serão publicados no
+  - Portal Nacional da Transparência Tributária, que será instituído pelo Confaz e
+  - disponibilizado em seu sítio eletrônico.
+  - § 1o
+  - O disposto no art. 1o desta Lei Complementar não se aplica
+  - aos atos relativos às isenções, aos incentivos e aos benefícios fiscais ou
+  - financeiro-fiscais vinculados ao Imposto sobre Operações Relativas à Circulação
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 1o
+  - Mediante convênio celebrado nos termos da Lei Complementar no
+  - 24, de 7 de janeiro de 1975, os Estados e o Distrito Federal poderão
+  - deliberar sobre:
+  - (Vide Lei Complementar nº 186, de 2021)
+  - I - a remissão dos
+  - créditos tributários, constituídos ou não, decorrentes das isenções, dos
+  - incentivos e dos benefícios fiscais ou financeiro-fiscais instituídos em
+  - desacordo com o disposto na
+  - alínea “g” do inciso
+  - XII do § 2o do art. 155 da Constituição Federal por
+  - legislação estadual publicada até a data de início de produção de efeitos desta
+  - Lei Complementar;
+  - II - a
+  - reinstituição das isenções, dos incentivos e dos benefícios fiscais ou
+  - financeiro-fiscais referidos no inciso I deste artigo que ainda se encontrem em
+  - vigor.
+- Art. 5o
+  - A remissão ou a não constituição de créditos concedidas por lei da unidade
+  - federada de origem da mercadoria, do bem ou do serviço afastam as sanções
+  - previstas no art. 8º da Lei Complementar nº 24, de 7 de
+  - janeiro de 1975, retroativamente à data original de concessão da isenção, do
+  - incentivo ou do benefício fiscal ou financeiro-fiscal, vedadas a restituição e a
+  - compensação de tributo e a apropriação de crédito extemporâneo por sujeito
+  - passivo.
+- Art. 6o
+  - Ressalvado o disposto nesta Lei Complementar, a concessão ou a manutenção de
+  - isenções, incentivos e benefícios fiscais ou financeiro-fiscais em desacordo com
+  - a Lei Complementar nº 24, de 7 de janeiro de 1975,
+  - implica a sujeição da unidade federada responsável aos impedimentos previstos
+  - nos incisos I,
+  - II e III do § 3º do art. 23 da Lei
+  - Complementar nº 101, de 4 de maio de 2000, pelo prazo em que perdurar a
+  - concessão ou a manutenção das isenções, dos incentivos e dos benefícios fiscais
+  - ou financeiro-fiscais.
+  - § 1o
+  - A aplicação do disposto no caput deste artigo é condicionada ao
+  - acolhimento, pelo Ministro de Estado da Fazenda, de representação apresentada
+  - por Governador de Estado ou do Distrito Federal.
+  - § 2o
+  - Admitida a representação e ouvida, no prazo de 30 (trinta) dias, a unidade
+  - federada interessada, o Ministro de Estado da Fazenda, em até 90 (noventa)
+  - dias:
+  - I - determinará o
+  - arquivamento da representação, caso não seja constatada a infração;
+  - II - editará
+  - portaria declarando a existência da infração, a qual produzirá efeitos a partir
+  - de sua publicação.
+  - § 3o
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+
+**O que a banca cobra**
+
+- Convalidação com remissão afasta as sanções retroativamente à concessão original, vedadas restituição, compensação e crédito extemporâneo, e não só a partir da convalidação.
+- Estados e DF podem deliberar por convênio a remissão de créditos, constituídos ou não, de benefícios instituídos sem convênio, se a lei estadual foi publicada até o início dos efeitos da LC 160.
+- Convênio de remissão e reinstituição exige voto de 2/3 das unidades federadas e 1/3 das de cada uma das cinco regiões.
+- Aprovação do convênio exige 2/3 das unidades federadas e 1/3 de cada região, e não 3/4.
+- Quem não cumpriu publicação, registro e depósito não é alcançado pela convalidação e deve revogar os atos concessivos.
+- Benefícios para atividades agropecuária e industrial podem ter fruição até 31 de dezembro do décimo quinto ano, e não do oitavo ano.
+- O ente pode revogar ou reduzir o ato concessivo antes do fim da fruição, desde que não resulte em benefício maior que o anterior.
+- A adesão a benefícios de outra unidade federada só vale para a mesma região, e não de qualquer região do País.
+
+> Macete: Remissão retroativa, sem devolução nem crédito. Remissão só vale para lei estadual já publicada na data-limite.
+
+> Pegadinha: Retroagir não basta: a lei veda restituição, compensação e apropriação de crédito extemporâneo.
+
+## 17. Lei Distrital nº 6.225/2018
+
+### 17 Lei Distrital nº 6.225/2018
+
+**Texto da lei**
+
+- Art. 2º · Lei 6.225 Ficam remitidos os créditos tributários do ICMS, constituídos ou não, decorrentes das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais relacionados nos Anexos I e II.
+  - § 1º A remissão prevista no caput fica condicionada à desistência: (Artigo regulamentado(a) pelo(a) Decreto 40837 de 27/05/2020) (Parágrafo Renumerado(a) pelo(a) Lei 7156 de 10/06/2022)
+  - I - de ações ou embargos à execução fiscal relacionados com os respectivos créditos tributários, com renúncia ao direito sobre o qual se fundam, nos autos judiciais respectivos, com a quitação integral pelo sujeito passivo das custas e demais despesas processuais;
+  - II - de impugnações, defesas e recursos eventualmente apresentados pelo sujeito passivo no âmbito administrativo;
+  - III - pelo advogado do sujeito passivo da cobrança de eventuais honorários de sucumbência do Distrito Federal.
+  - § 2º A concessão da remissão não se aplica aos créditos tributários do ICMS, constituídos ou não, devidos pelos contribuintes: (Acrescido(a) pelo(a) Lei 7156 de 10/06/2022)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 1º · Lei 6.225 Esta Lei dispõe sobre a remissão dos créditos tributários, constituídos ou não, decorrentes das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais, relativos ao Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, instituídos pela legislação tributária do Distrito Federal publicada até 8 de agosto de 2017 em desacordo com o disposto no art. 155, § 2º, XII, g, da Constituição Federal, bem como sobre a reinstituição dessas isenções, incentivos e benefícios fiscais ou financeiro-fiscais, observado o contido na Lei Complementar federal nº 160, de 7 de agosto de 2017, e no Convênio ICMS 190, de 15 de dezembro de 2017.
+- Art. 7º · Lei 6.225 A remissão ou a não constituição de créditos tributários concedidas por esta Lei afastam as sanções previstas no art. 8º da Lei Complementar federal nº 24, de 7 de janeiro de 1975, retroativamente à data original de concessão dos benefícios fiscais de que trata o art. 1º, vedadas a restituição e a compensação de tributo e a apropriação de crédito extemporâneo por sujeito passivo. (Artigo regulamentado(a) pelo(a) Decreto 40837 de 27/05/2020)
+- Art. 3º · Lei 6.225 Ficam reinstituídas as isenções, os incentivos e os benefícios fiscais ou financeiro-fiscais relacionados no Anexo I instituídos por leis vigentes e publicadas até 8 de agosto de 2017, exceto os previstos nos itens 5, 6, 7, 10 e 16, observados os prazos de fruição estabelecidos no art. 3º, § 2º, da Lei Complementar federal nº 160, de 2017.
+  - Parágrafo único. Na hipótese de haver ato concessivo das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais de que trata o caput, cujos termos finais de fruição ultrapassem os prazos-limites previstos no art. 3º, § 2º, da Lei Complementar federal nº 160, de 2017, os prazos de fruição devem ser ajustados aos correspondentes prazos-limites previstos naquele artigo.
+- Art. 4º · Lei 6.225 A remissão e a reinstituição de que tratam os arts. 2º e 3º, respectivamente, ficam condicionadas ao atendimento pelo Distrito Federal das exigências previstas no art. 3º, I e II, da Lei Complementar federal nº 160, de 2017.
+- Art. 5º · Lei 6.225 A reinstituição das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais de que trata o art. 3º, bem como quaisquer de suas alterações, devem ser informadas à Secretaria Executiva do Conselho Nacional de Política Fazendária - Confaz até o último dia útil do mês subsequente ao da publicação do ato normativo que os reinstituiu, alterou ou revogou.
+
+**O que a banca cobra**
+
+- A remissão do ICMS alcança créditos, constituídos ou não, de benefícios instituídos por legislação distrital publicada até 8 de agosto de 2017 sem convênio prévio.
+- A remissão exige desistência de ações e embargos, com renúncia ao direito, e quitação das custas e despesas processuais pelo sujeito passivo.
+- A remissão exige desistir de impugnações, defesas e recursos administrativos e também a renúncia do advogado aos honorários de sucumbência do DF, e não dispensa disso.
+- A remissão não se aplica a contribuintes definitivamente excluídos do benefício que deixaram de recolher o imposto ou se apropriaram de créditos com base nas normas do benefício.
+- A remissão não implica restituição de juros ou emolumentos já recolhidos, e não a restituição ao contribuinte.
+- A remissão incide sobre o imposto incentivado apurado até 15/12/2017; fatos geradores posteriores ao fim do processo administrativo continuam exigíveis.
+- Os benefícios do anexo vigentes em 8 de agosto de 2017 são reinstituídos com ressalvas, e não todos, sem exceção; prazos que excedam o limite são ajustados a ele.
+- Remissão e reinstituição dependem de o DF cumprir as exigências da lei complementar federal sobre convalidação dos benefícios.
+
+> Macete: Data-limite: 8/8/2017. Perdão em troca de fim do litígio.
+
+## 18. Decreto Distrital nº 39.753/2019
+
+### 18 Decreto Distrital nº 39.753/2019
+
+**Texto da lei**
+
+- Art. 1º · Decreto 39.753 Este Decreto dispõe sobre a adesão do Distrito Federal ao benefício fiscal previsto no art. 2º, inciso II, alínea "h", da Lei nº 13.194, de 26 de dezembro de 1997, regulamentado pelo art. 11, inciso III, do Anexo IX, do Decreto nº 4.852, de 29 de dezembro de 1997, e reinstituído pela Lei nº 20.367, de 11 de dezembro de 2018, todos do Estado de Goiás.
+  - § 1º A adesão referida no caput atende ao disposto no art. 3º, § 8º, da Lei Complementar federal nº 160, de 7 de agosto de 2017, e na cláusula décima terceira do Convênio ICMS nº 190/2017.
+  - § 2º Fica vedada a ampliação dos benefícios fiscais ao qual se adere, admitida a respectiva redução, nos termos do § 2º da cláusula décima terceira do Convênio ICMS 190/2017.
+  - § 3º A adesão não abrange a parcela adicional do imposto destinada ao Fundo de Combate e Erradicação da Pobreza de que trata a Lei nº 4.220, de 9 de outubro de 2008.
+- Art. 2º · Decreto 39.753 Constituem créditos outorgados, para efeito de compensação com o Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS devido na saída interestadual que destine mercadoria para comercialização, os seguintes percentuais a serem aplicados sobre a base de cálculo da operação: (Artigo Alterado(a) pelo(a) Decreto 44806 de 03/08/2023)
+  - I - 1%, para contribuinte industrial; e (Inciso Alterado(a) pelo(a) Decreto 45836 de 23/05/2024)
+  - II - 3% (três por cento), para contribuinte comerciante atacadista. (Inciso Alterado(a) pelo(a) Decreto 44806 de 03/08/2023)
+  - § 1º O benefício de que trata o caput: (Parágrafo Alterado(a) pelo(a) Decreto 45836 de 23/05/2024)
+  - I - não se aplica à operação com petróleo, combustível, lubrificante, energia elétrica e outras mercadorias e operações que forem indicadas em ato do Secretário de Estado de Fazenda; (Acrescido(a) pelo(a) Decreto 44806 de 03/08/2023)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 3º · Decreto 39.753 O pedido de concessão do benefício de que trata o art. 2º será dirigido à Subsecretaria da Receita da Secretaria de Estado de Fazenda, Planejamento, Orçamento e Gestão - SUREC, por meio do sítio da SEFP/DF na rede mundial de computadores (www.fazenda.df.gov.br), com utilização de certificado digital.
+  - § 1º O interessado no benefício deverá:
+  - I - estar estabelecido no território do Distrito Federal;
+  - II - estar regularmente inscrito no Cadastro Fiscal do Distrito Federal, nos termos da legislação específica;
+  - III - estar em situação regular perante a Fazenda Pública Distrital, relativamente às obrigações tributárias principal e acessória;
+  - IV- estar em dia com o sistema de seguridade social, de acordo com que estabelece o § 3º do art. 195 da Constituição Federal;
+  - V - atender outras condições que forem fixadas em ato da Secretaria de Estado de Fazenda, Planejamento, Orçamento e Gestão - SEFP/DF.
+  - § 2º A SEFP/DF definirá a relação de documentos que o interessado deverá apresentar por ocasião do pedido.
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 4º · Decreto 39.753 Perderá o direito ao benefício de que trata o art. 2º, com a consequente restauração da sistemática normal de apuração do imposto a partir do primeiro dia do mês subsequente, o estabelecimento que:
+  - I - esteja irregular com sua obrigação tributária principal concernente aos valores lançados em livros e documentos fiscais, ainda que referente a períodos anteriores à concessão do benefício;
+  - II - incorrer em qualquer das situações elencadas no § 2º do art. 62 da Lei Complementar nº 4, de 30 de dezembro de 1994, considerando-se, neste caso, o resultado do julgamento em definitivo do respectivo processo na instância administrativa.
+  - § 1º Ao estabelecimento enquadrado na situação prevista no inciso I do caput será enviada notificação com prazo, improrrogável, de 30 dias, para saneamento da irregularidade.
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+
+**O que a banca cobra**
+
+- O DF aderiu por decreto a benefício fiscal de Goiás, com base na LC 160/2017 e no Convênio ICMS 190/2017.
+- Os benefícios aderidos não podem ser ampliados nem reduzidos, e não é permitida a ampliação, vedada só a redução.
+- A adesão ao benefício de Goiás não abrange o adicional de imposto destinado ao Fundo de Combate e Erradicação da Pobreza.
+- Créditos outorgados incidem sobre a base de cálculo e compensam o ICMS da saída interestadual para comercialização; atacadista tem 3%.
+- Crédito outorgado não alcança petróleo, combustível, lubrificante e energia elétrica; não é aplicação normal com ato do Secretário só para as demais mercadorias.
+- Crédito outorgado não cumulativo com EMPREGA-DF, Financiamento Especial e IDEAS, com opção pelo benefício mais favorável.
+- Pedido de concessão vai à Subsecretaria da Receita pelo sítio da Secretaria de Fazenda, com certificado digital, e o interessado deve estar estabelecido no DF.
+- O ato declaratório é publicado no sítio da Secretaria, mas seus efeitos seguem o termo fixado no decreto e não a data da própria publicação.
+
+> Macete: Adesão veda ampliar e reduzir. FECP fica fora da adesão.
+
+## 19. Decreto Distrital nº 39.803/2019
+
+### 19 Decreto Distrital nº 39.803/2019
+
+**Texto da lei**
+
+- Art. 2º · Decreto 39.803 Fica instituído o Programa de Incentivo Fiscal à Industrialização e ao desenvolvimento sustentável do Distrito Federal, denominado EMPREGA - DF, no formato e condições estabelecidos neste Decreto e em ato conjunto dos Secretários de Estado de Economia e de Desenvolvimento Econômico do Distrito Federal. (Artigo Alterado(a) pelo(a) Decreto 42513 de 16/09/2021)
+  - § 1º Fica também instituído no DF, de modo complementar, o Programa de Estímulo à Importação pelos Recintos Alfandegados do Distrito Federal - PROIMP - DF, conforme disciplinado na Seção III do Capítulo IV. (Parágrafo Alterado(a) pelo(a) Decreto 42513 de 16/09/2021)
+  - § 2º Os interessados nos benefícios de que trata este Decreto apresentarão carta de intenções dos empreendimentos à Secretaria Executiva da Fazenda - SEF da Secretaria de Estado de Economia do Distrito Federal (SEEC/DF), a quem competirá o juízo de admissibilidade. (Acrescido(a) pelo(a) Decreto 42513 de 16/09/2021)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 4º · Decreto 39.803 Para fins deste Decreto considera-se:
+  - I - empreendimento econômico produtivo de interesse prioritário: aquele que, direcionado para a atividade de industrialização, atenda aos requisitos do parágrafo único do art. 3º;
+  - II - empreendimento econômico produtivo de interesse adicional: aquele que, mediante recursos financeiros privados, a cargo do empreendedor, esteja voltado para a realização de investimentos de relevante interesse do DF, definido por ato do Governador, observado o parágrafo único do art. 3º;
+  - III - industrialização: qualquer operação que modifique a natureza, o funcionamento, o acabamento, a apresentação ou a finalidade do produto, ou o aperfeiçoe para o consumo, tais como:
+  - a) a que, exercida sobre matéria-prima ou produto intermediário, importe a obtenção de espécie nova (transformação);
+  - b) a que importe modificar, aperfeiçoar ou, de qualquer forma, alterar o funcionamento, a utilização, o acabamento ou a aparência de produto (beneficiamento);
+  - c) a que consista na reunião de produtos, peças ou partes de que resulte um novo produto ou unidade autônoma (montagem);
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 1º · Decreto 39.803 Este Decreto dispõe sobre a adesão do Distrito Federal (DF) aos benefícios fiscais previstos nas seguintes Leis do Estado de Mato Grosso do Sul:
+  - I - Lei Complementar nº 93, de 5 de novembro de 2001;
+  - II - Lei nº 4.049, de 30 de junho de 2011.
+  - Parágrafo único. De modo adicional, para disciplinar o tratamento fiscal a ser dado às importações do exterior efetuadas por empreendimentos produtivos enquadrados no regramento deste Decreto, desembaraçadas localmente, o DF adere às disposições do Decreto nº 14.426, de 16 de março de 2016, editado pelo Estado de Mato Grosso do Sul.
+  - CAPÍTULO I
+  - DISPOSIÇÕES PRELIMINARES E GERAIS
+- Art. 3º · Decreto 39.803 Às empresas beneficiadas pelo EMPREGA - DF são cabíveis os benefícios ou incentivos, fiscais, financeiro-fiscais ou extrafiscais, compreendidos neste Decreto, que possam ser utilizados como instrumentos de política fiscal ou de fomento à industrialização do Distrito Federal e à circulação de bens econômicos em seu território, visando ao atingimento dos seguintes objetivos governamentais:
+  - I - a instalação de novas empresas e a ampliação, modernização, reativação ou relocalização das existentes, especialmente no sentido aproximar as unidades geradoras de emprego e renda das regiões de relevante interesse social;
+  - II - a transformação de produtos primários em produtos industrializados, favorecendo a integração e verticalização das cadeias produtivas e agregando valores a esses bens, observado o disposto no inciso anterior;
+  - III - a diversificação das bases produtiva e circulatória de bens e serviços, dinamizando a economia e propiciando a geração de emprego, renda e a melhor distribuição dos bens econômicos, com o consequente aumento generalizado da arrecadação de tributos;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 14. · Decreto 39.803 Para fins deste Decreto considera-se industrialização qualquer operação que modifique a natureza, o funcionamento, o acabamento, a apresentação ou a finalidade do produto, ou o aperfeiçoe para o consumo, tais como:
+  - I - a que, exercida sobre matéria-prima ou produto intermediário, importe a obtenção de espécie nova (transformação);
+  - II - a que importe modificar, aperfeiçoar ou, de qualquer forma, alterar o funcionamento, a utilização, o acabamento ou a aparência de produto (beneficiamento);
+  - III - a que consista na reunião de produtos, peças ou partes de que resulte um novo produto ou unidade autônoma (montagem);
+  - IV - a que importe alterar a apresentação do produto, pela colocação de embalagem, ainda que em substituição à original, salvo quando a embalagem colocada se destine apenas ao transporte da mercadoria (acondicionamento ou reacondicionamento);
+  - V - a que, exercida sobre produto usado ou partes remanescentes de produto deteriorado ou inutilizado, o renove ou restaure para utilização (renovação ou recondicionamento).
+- Art. 5º · Decreto 39.803 Observadas as regras do artigo anterior, pode usufruir dos benefícios ou incentivos estabelecidos neste Decreto o empreendimento econômico produtivo, qualificado como de interesse prioritário ou adicional para o desenvolvimento integrado do DF, em conformidade com as diretrizes governamentais explicitadas, e que, preenchendo os requisitos legais e regulamentares, possa concretizar o atingimento dos objetivos do Programa.
+  - § 1º Independentemente da exigência de outros requisitos e da natureza de outros empreendimentos, fica qualificado como de interesse prioritário o empreendimento econômico produtivo industrial:
+  - I - pioneiro ou inovador na economia local, capaz de gerar novas oportunidades mercadológicas, desencadear o surgimento de outras unidades produtivas e alavancar a vocação de centro distribuidor do DF, localizado preferencialmente em zonas de relevante interesse social e que fabrique ou venha a fabricar produto sem similar no mercado local ou neste existente em quantidade insuficiente;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+
+**O que a banca cobra**
+
+- DF aderiu a benefícios de Mato Grosso do Sul (lei complementar de 2001 e lei de 2011) e também a decreto do próprio Estado, para importações do exterior.
+- O PROIMP-DF tem natureza e instrumento de disciplina próprios; a afirmação de ato conjunto de Secretários e de programa complementar ao EMPREGA-DF não confere com o decreto.
+- Carta de intenções vai à Secretaria Executiva da Fazenda, a quem cabe o juízo de admissibilidade.
+- Admitida a carta de intenções, os documentos complementares são entregues à Secretaria de Desenvolvimento Econômico no prazo do decreto, que não é 60 dias.
+- EMPREGA-DF visa ampliar ou manter postos de trabalho e estimular parceria entre empresas e universidades em pesquisa e tecnologia.
+- Embalagem que apenas transporta a mercadoria não é industrialização; só a que altera a apresentação do produto conta, e não a embalagem para transporte.
+- Reativação de unidade paralisada exige laudo técnico prévio de técnicos credenciados comprovando a suspensão dos fatores da paralisação.
+- Nas áreas de energia, gás e telecomunicações, o incentivo alcança a aquisição de ativo fixo, mas não incide sobre circulação de energia e gás nem serviços de telecomunicações.
+
+> Macete: Embalagem de transporte não industrializa.
+
+## 20. Decreto Distrital nº 39.828/2019
+
+### 20 Decreto Distrital nº 39.828/2019
+
+**Texto da lei**
+
+- Art. 2º · Decreto 39.828 São isentos do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS:
+  - I - a saída de bertalha, flores utilizadas na alimentação humana e frutas frescas, exceto as importadas, em estado natural e desde que não destinados à industrialização;
+  - II - a saída interna de gado asinino, bovino, bufalino, caprino, equino, muar, ovino e suíno realizada entre produtores agropecuários, destinados à cria, recria e engorda, desde que acobertada por nota fiscal e demais documentos de controle exigidos;
+  - III - a entrada de trator agrícola de quatro rodas e de colheitadeira mecânica de algodão, classificados, respectivamente, nos códigos 8701.90.00 e 8433.59.1 da NBM/SH, sem similar produzido no País, adquiridos do exterior para integrar o ativo imobilizado do importador, para uso exclusivo na sua atividade agrícola, desde que contemplados com isenção ou alíquota reduzida a zero dos Impostos de Importação e sobre Produtos Industrializados;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 1º · Decreto 39.828 Este Decreto dispõe sobre a adesão do Distrito Federal aos benefícios fiscais previstos no art. 6º, incisos XI, alínea "a", números 2 e 5, XLIII, XLVII e LXXXI, do Anexo IX, do Decreto do Estado de Goiás nº 4.852, de 29 de dezembro de 1997, e no art. 5º do Anexo IV do Decreto do Estado do Mato Grosso nº 2.212, de 20 de março de 2014.
+  - § 1º A adesão referida no caput atende ao disposto no art. 3º, § 8º, da Lei Complementar federal nº 160, de 7 de agosto de 2017, e na cláusula décima terceira do Convênio ICMS nº 190/2017, e, ainda, refere-se a benefícios mantidos no Estado de Goiás pela Lei estadual nº 20.367, de 11 de dezembro de 2018, e no Estado do Mato Grosso pelo Decreto estadual nº 1.420, de 28 de março de 2018.
+  - § 2º Fica vedada a ampliação dos benefícios fiscais ao qual se adere, admitida a respectiva redução, nos termos do § 2º da cláusula décima terceira do Convênio ICMS 190/2017.
+- Art. 3º · Decreto 39.828 A vigência dos benefícios previstos neste Decreto é condicionada temporalmente ao disposto no art. 3º, § 2º, da Lei Complementar federal nº 160, de 7 de agosto de 2017.
+
+**O que a banca cobra**
+
+- Decreto trata da adesão do DF a benefícios de Goiás e Mato Grosso, em atendimento à LC 160/2017 e ao Convênio ICMS 190/2017.
+- O Convênio ICMS 190/2017 veda a ampliação dos benefícios aderidos e permite a redução, e não permite ampliar e veda reduzir.
+- Isenção na saída de bertalha, flores comestíveis e frutas frescas exceto importadas, em estado natural e sem industrialização.
+- Isenção na saída interna de gado entre produtores agropecuários, para cria, recria e engorda, com nota fiscal e documentos de controle.
+- A isenção na importação de trator agrícola e colheitadeira de algodão depende de inexistência de similar nacional, e não independe de similar produzido no País.
+- Isenção na saída de animal silvestre ou exótico reproduzido exige criatório no DF autorizado por IBRAM e IBAMA.
+- A exigência de adimplência do remetente não alcança o ICMS com exigibilidade suspensa; o item erra ao dizer inclusive aquele com exigibilidade suspensa.
+- Isenção vale para sucessivas saídas internas entre estabelecimentos autorizados a criar o animal ou a realizar etapa de seu ciclo biológico.
+
+> Macete: Ampliar: proibido; reduzir: permitido.
+
+## 21. Lei Complementar Federal nº 123/2006
+
+### 21 Lei Complementar Federal nº 123/2006
+
+**Texto da lei**
+
+- Art. 3º · LC 123 Para os efeitos desta Lei Complementar, consideram-se microempresas ou empresas de pequeno porte a sociedade empresária, a sociedade simples, a empresa individual de responsabilidade limitada e o empresário a que se refere o art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), devidamente registrados no Registro de Empresas Mercantis ou no Registro Civil de Pessoas Jurídicas, conforme o caso, desde que:
+  - I - no caso da microempresa, aufira, em cada ano-calendário, receita bruta igual ou inferior a R$ 360.000,00 (trezentos e sessenta mil reais); e
+  - II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, receita bruta superior a R$ 360.000,00 (trezentos e sessenta mil reais) e igual ou inferior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais). (Inciso com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 13. · LC 123 O Simples Nacional implica o recolhimento mensal, mediante documento único de arrecadação, dos seguintes impostos e contribuições:
+  - I - Imposto sobre a Renda da Pessoa Jurídica - IRPJ;
+  - II - Imposto sobre Produtos Industrializados - IPI, observado o disposto no inciso XII do § 1º deste artigo;
+  - III - Contribuição Social sobre o Lucro Líquido - CSLL;
+  - IV - Contribuição para o Financiamento da Seguridade Social - COFINS, observado o disposto no inciso XII do § 1º deste artigo; (Vide Lei Complementar nº 214, de 16/1/2025)
+  - V - Contribuição para o PIS/PASEP, observado o disposto no inciso XII do § 1º deste artigo; (Vide Lei Complementar nº 214, de 16/1/2025)
+  - VI - Contribuição Patronal Previdenciária - CPP para a Seguridade Social, a cargo da pessoa jurídica, de que trata o art. 22 da Lei nº 8.212, de 24 de julho de 1991, exceto no caso da microempresa e da empresa de pequeno porte que se dediquem às atividades de prestação de serviços referidas no § 5º-C do art. 18 desta Lei Complementar;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 18. · LC 123 O valor devido mensalmente pela microempresa ou empresa de pequeno porte optante pelo Simples Nacional será determinado mediante aplicação das alíquotas efetivas, calculadas a partir das alíquotas nominais constantes das tabelas dos Anexos I a V desta Lei Complementar, sobre a base de cálculo de que trata o § 3º deste artigo, observado o disposto no § 15 do art. 3º. (“Caput” do artigo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+  - § 1º Para efeito de determinação da alíquota nominal, o sujeito passivo utilizará a receita bruta acumulada nos doze meses anteriores ao do período de apuração. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+  - § 1ºA. A alíquota efetiva é o resultado de: RBT12 x Aliq-PD, em que:
+  - I - RBT12: receita bruta acumulada nos doze meses anteriores ao período de apuração; (Vide Lei Complementar nº 214, de 16/1/2025)
+  - II - Aliq: alíquota nominal constante dos Anexos I a V desta Lei Complementar;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 9º · LC 123 O registro dos atos constitutivos, de suas alterações e extinções (baixas), referentes a empresários e pessoas jurídicas em qualquer órgão dos 3 (três) âmbitos de governo ocorrerá independentemente da regularidade de obrigações tributárias, previdenciárias ou trabalhistas, principais ou acessórias, do empresário, da sociedade, dos sócios, dos administradores ou de empresas de que participem, sem prejuízo das responsabilidades do empresário, dos titulares, dos sócios ou dos administradores por tais obrigações, apuradas antes ou após o ato de extinção. (“Caput” do artigo com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+  - § 1º O arquivamento, nos órgãos de registro, dos atos constitutivos de empresários, de sociedades empresárias e de demais equiparados que se enquadrarem como microempresa ou empresa de pequeno porte bem como o arquivamento de suas alterações são dispensados das seguintes exigências:
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 17. · LC 123 Não poderão recolher os impostos e contribuições na forma do Simples Nacional a microempresa ou empresa de pequeno porte: (“Caput” do artigo com redação dada pela Lei Complementar nº 167, de 24/4/2019)
+  - I - que explore atividade de prestação cumulativa e contínua de serviços de assessoria creditícia, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, gerenciamento de ativos (asset management) ou compra de direitos creditórios resultantes de vendas mercantis a prazo ou de prestação de serviços (factoring) ou que execute operações de empréstimo, de financiamento e de desconto de títulos de crédito, exclusivamente com recursos próprios, tendo como contrapartes microempreendedores individuais, microempresas e empresas de pequeno porte, inclusive sob a forma de empresa simples de crédito; (Inciso com redação dada pela Lei Complementar nº 167, de 24/4/2019)
+  - II - cujo titular ou sócio seja domiciliado no exterior; (Inciso com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 31. · LC 123 A exclusão das microempresas ou das empresas de pequeno porte do Simples Nacional produzirá efeitos:
+  - I - na hipótese do inciso I do caput do art. 30 desta Lei Complementar, a partir de 1º de janeiro do ano-calendário subsequente, ressalvado o disposto no § 4º deste artigo;
+  - II - na hipótese do inciso II do caput do art. 30 desta Lei Complementar, a partir do mês seguinte da ocorrência da situação impeditiva;
+  - III - na hipótese do inciso III do caput do art. 30 desta Lei Complementar:
+  - a) desde o início das atividades;
+  - b) a partir de 1º de janeiro do ano-calendário subsequente, na hipótese de não ter ultrapassado em mais de 20% (vinte por cento) o limite proporcional de que trata o § 10 do art. 3º;
+  - IV - na hipótese do inciso V do caput do art. 17 desta Lei Complementar, a partir do ano-calendário subsequente ao da ciência da comunicação da exclusão;
+  - V - na hipótese do inciso IV do caput do art. 30:
+  - a) a partir do mês subsequente à ultrapassagem em mais de 20% (vinte por cento) do limite de receita bruta previsto no inciso II do art. 3º;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+
+**O que a banca cobra**
+
+- As regras da lei, exceto as de tributos e contribuições, valem para ME e EPP mesmo fora do Simples Nacional, e não só para optantes.
+- Veda o Simples Nacional a ME ou EPP com sócio domiciliado no exterior, e não a que apura a alíquota pela receita de 24 meses.
+- Empresário individual pode ser enquadrado como ME ou EPP se a receita bruta anual respeitar os limites legais.
+- ME e EPP têm tratamento diferenciado, mas não são dispensadas de registro; apenas há simplificação, e não dispensa.
+- No início de atividade no ano, o limite proporcional considera os meses de funcionamento, desconsideradas as frações de meses.
+- Sociedade com pessoa jurídica no capital não recebe o tratamento diferenciado de ME e EPP.
+- Empresa de pequeno porte aufere receita bruta superior ao limite da microempresa e igual ou inferior ao limite próprio da EPP, e não igual ou inferior ao da microempresa.
+- Simples dá tratamento favorecido a impostos estaduais, como o ICMS, e não a taxas federais, que ficam fora do recolhimento unificado.
+
+> Macete: Receita define o porte. Fração de mês não conta.
+
+> Pegadinha: Achar que a opção pelo Simples é retratável no ano-calendário; ela vale para o ano todo. A alíquota usa a receita dos 12 meses anteriores, e o transporte intermunicipal tem exceções.
+
+## 22. Legislação Diversa
+
+### 22.1 Lei Complementar Distrital nº 53/1997 (Equipamento Emissor de Cupom Fiscal – ECF)
+
+**Texto da lei**
+
+- Art. 3° - Fica instituído o Programa de Estímulo à Aquisição de ECF - PróECF, com o objetivo de reduzir os custos de aquisição dos equipamentos obrigatórios de que trata esta Lei Complementar.
+  - § 1° Para o cumprimento do objetivo do PróECF, fica o Poder Executivo autorizado a conceder crédito presumido do ICMS, sem prejuízo do crédito fiscal do ativo permanente, correspondente a até 70% (setenta por cento) do valor de aquisição de equipamentos novos de leitura óptica, de impressão de código de barras e ECF, desde que:
+  - I - atendam aos requisitos determinados em acordo celebrado entre as unidades da Federação;
+  - II - tenham o uso autorizado pela Secretaria de Fazenda e Planejamento.
+  - § 2° O beneficio autorizado neste artigo estende-se a contribuintes exclusivos de ISS, sob a forma de compensação com o imposto devido em até 82% (oitenta e dois por cento) do valor de aquisição dos equipamentos.
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 2° - Qualquer outro meio de emissão de documento fiscal, inclusive o manual, somente poderá ser utilizado com expressa autorização da Secretaria de Fazenda e Planejamento.
+  - § 1° Respeitado o disposto no art. 1°, é vedada a utilização ou a permanência de equipamentos que possibilitem o registro ou o processamento de dados relativos a operações com mercadorias ou a prestações de serviços em estabelecimento contribuinte do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS - e do Imposto sobre Serviços - ISS, sem expressa autorização da Secretaria de Fazenda e Planejamento para integrarem sistema de emissão de documentos fiscais.
+  - § 2° Os equipamentos não autorizados serão apreendidos pela fiscalização tributária, sem prejuízo das demais penalidades legais, ressalvada a hipótese de que, submetidos a vistoria in loco, não tenha a fiscalização apurado indícios de fraude ou sonegação fiscal.
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 4° - Na hipótese de perda, roubo, furto, extravio, destruição, alienação ou cessão de uso dos equipamentos incentivados em prazo inferior a dois anos a contar da data da autorização de seu uso, o contribuinte beneficiário deverá:
+  - I - estornar integralmente, no período de apuração em que houver ocorrido o fato, os créditos fiscais de ICMS referidos no § 1° do artigo anterior;
+  - II - recolher o valor correspondente ao benefício concedido até o último dia do mês em que ocorrer o fato, na hipótese em que tenha havido a compensação com o ISS.
+  - § 1° O estorno e o recolhimento de que tratam os incisos do caput serão atualizados monetariamente, na forma da legislação específica.
+  - § 2° Não se aplicará o disposto no caput na hipótese de:
+  - I - transferência do equipamento a outro estabelecimento do mesmo contribuinte, situado no Distrito Federal;
+  - II - fusão, cisão, incorporação ou venda do estabelecimento ou fundo de comércio;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 1° - As empresas que exercem a atividade de venda ou revenda de bens a varejo e as empresas prestadoras de serviços estão obrigadas ao uso de equipamento emissor de cupom fiscal - ECF.
+  - Parágrafo único. O disposto neste artigo observará convénio a ser celebrado no âmbito do Conselho de Política Fazendária - CONFAZ, a ser implementado por ato do Secretário de Fazenda e Planejamento, cujas regras se estenderão ao Imposto sobre Serviços - ISS.
+- Art. 5° - Perderá o beneficio do PróECF o contribuinte que:
+  - I - utilizar o equipamento em desacordo com a legislação, inclusive com lacre rompido ou violado,
+  - II - deixar de emitir e entregar ao consumidor o cupom fiscal,
+  - III - deixar de recolher ou recolher a menor o imposto devido.
+  - Parágrafo único. O contribuinte que tiver cassado o beneficio do PróECF deverá recolher o valor do benefício atualizado monetariamente na forma da legislação específica, sem prejuízo da sanção cabível.
+- Art. 7° - Os efeitos do PróECF cessarão decorridos cento e oitenta dias da implementação da obrigatoriedade da utilização do equipamento.
+  - Parágrafo único. O prazo de que trata este artigo poderá ser prorrogado por ato do Secretário de Fazenda e Planejamento.
+
+**O que a banca cobra**
+
+- Varejistas e prestadores de serviços estão obrigados ao uso de ECF.
+- Outro meio de emissão, inclusive o manual, só com autorização expressa da Secretaria de Fazenda.
+- Equipamento não autorizado é apreendido sempre, mesmo sem indício de fraude; a vistoria sem indícios afasta a apreensão.
+- No roubo ou furto do ECF, o contribuinte mantém o benefício do PróECF para novo equipamento.
+- Crédito presumido do ICMS tem percentual próprio, e não até 82% como no ISS.
+- Contribuinte exclusivo de ISS recebe o benefício como compensação com o imposto devido, em até 82% da aquisição.
+- Aproveitamento do crédito ou da compensação em até vinte e quatro meses, do mês seguinte ao da utilização do equipamento.
+- Alienação do equipamento em menos de dois anos gera estorno dos créditos, e não vedada a atualização monetária.
+
+> Macete: Varejo e serviço: os dois usam ECF.
+
+> Pegadinha: Item Certo: a obrigação abrange também prestadores de serviços, não só o comércio varejista. Item Certo: até o meio manual exige autorização expressa, não é livre.
+
+### 22.2 Ajuste SINIEF nº 07/2005 (Nota Fiscal Eletrônica - NF-e)
+
+> Atenção: Texto da norma não carregado na plataforma: o conteúdo abaixo vem das resoluções das questões. Confira o dispositivo na fonte oficial.
+
+**O que a banca cobra**
+
+- A NF-e só vale como documento fiscal após transmissão à administração tributária e Autorização de Uso.
+- NF-e regular na forma, mas emitida com dolo, fraude, simulação ou erro que permita falta de pagamento ou vantagem indevida, não é idônea.
+- A Autorização de Uso não impede a desconsideração posterior da idoneidade, pois não implica validação das informações da NF-e.
+- A transmissão do arquivo da NF-e ocorre via Internet, com protocolo de segurança ou criptografia, usando software desenvolvido ou adquirido pelo contribuinte.
+- A análise prévia à Autorização de Uso cabe à administração tributária da unidade federada do emitente, e não do destinatário; ela confere regularidade fiscal, credenciamento, assinatura, integridade, leiaute e numeração.
+- Antes da Autorização de Uso, a administração analisa o leiaute do arquivo previsto em Ato COTEPE e a numeração do documento.
+- Duplicidade de número e falha de autoria ou integridade levam à rejeição da NF-e, sem autorização; a denegação decorre de duplicidade e falha de assinatura, e sim de irregularidade fiscal.
+- Rejeitado o arquivo digital, o interessado pode sanar a falha e transmitir novamente o arquivo.
+
+> Macete: Autorizar não é validar o conteúdo. Quem autoriza o uso é o fisco do emitente; o destinatário só consulta.
+
+### 22.3 Decreto Distrital nº 26.529/2006 e Portaria SEF nº 210/2006 (Livro Fiscal Eletrônico)
+
+> Atenção: Texto da norma não carregado na plataforma: o conteúdo abaixo vem das resoluções das questões. Confira o dispositivo na fonte oficial.
+
+**O que a banca cobra**
+
+- Contribuinte de ICMS e ISS escritura livros em arquivo digital conforme o Manual de Orientação de Leiaute Fiscal do Ato COTEPE.
+- Simples Nacional iniciado no ano fica dispensado do livro fiscal eletrônico, com regra própria se ultrapassar o limite.
+- Contribuinte em paralisação temporária fica dispensado do livro fiscal eletrônico, e não obrigado normalmente.
+- A receita bruta considera o total dos estabelecimentos, e não apenas os localizados no Distrito Federal.
+- Ao ultrapassar o limite do MEI, escritura-se a partir de janeiro do ano, ou do mês de início da atividade.
+- Quem ultrapassa o limite do MEI tem 90 dias, do primeiro dia do mês seguinte, para cumprir os meses anteriores.
+- O arquivo digital é a escrituração do contribuinte para todos os fins, sem impressão em papel.
+- O arquivo é enviado pela Internet, e não exclusivamente em Agência de Atendimento.
+
+> Pegadinha: Item Certo: a escrituração é digital, no leiaute do Ato COTEPE. Item Certo: a dispensa vale, ressalvada a regra da ultrapassagem do limite.
+
+### 22.4 Lei Federal nº 9.784/1999 e suas alterações, aplicável no Distrito Federal por força da Lei Distrital nº 2.834/2001 e suas alterações
+
+**Texto da lei**
+
+- Art. 1º · Lei 9.784 Esta Lei estabelece normas básicas sobre o processo administrativo no âmbito da Administração Federal direta e indireta, visando, em especial, à proteção dos direitos dos administrados e ao melhor cumprimento dos fins da Administração.
+  - § 1o Os preceitos desta Lei também se aplicam aos órgãos dos Poderes Legislativo e Judiciário da União, quando no desempenho de função administrativa.
+  - § 2o Para os fins desta Lei, consideram-se:
+  - I - órgão - a unidade de atuação integrante da estrutura da Administração direta e da estrutura da Administração indireta;
+  - II - entidade - a unidade de atuação dotada de personalidade jurídica;
+  - III - autoridade - o servidor ou agente público dotado de poder de decisão.
+- Art. 2º · Lei 9.784 A Administração Pública obedecerá, dentre outros, aos princípios da legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência.
+  - Parágrafo único. Nos processos administrativos serão observados, entre outros, os critérios de:
+  - I - atuação conforme a lei e o Direito;
+  - II - atendimento a fins de interesse geral, vedada a renúncia total ou parcial de poderes ou competências, salvo autorização em lei;
+  - III - objetividade no atendimento do interesse público, vedada a promoção pessoal de agentes ou autoridades;
+  - IV - atuação segundo padrões éticos de probidade, decoro e boa-fé;
+  - V - divulgação oficial dos atos administrativos, ressalvadas as hipóteses de sigilo previstas na Constituição;
+  - VI - adequação entre meios e fins, vedada a imposição de obrigações, restrições e sanções em medida superior àquelas estritamente necessárias ao atendimento do interesse público;
+  - VII - indicação dos pressupostos de fato e de direito que determinarem a decisão;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 6º · Lei 9.784 O requerimento inicial do interessado, salvo casos em que for admitida solicitação oral, deve ser formulado por escrito e conter os seguintes dados:
+  - I - órgão ou autoridade administrativa a que se dirige;
+  - II - identificação do interessado ou de quem o represente;
+  - III - domicílio do requerente ou local para recebimento de comunicações;
+  - IV - formulação do pedido, com exposição dos fatos e de seus fundamentos;
+  - V - data e assinatura do requerente ou de seu representante.
+  - Parágrafo único. É vedada à Administração a recusa imotivada de recebimento de documentos, devendo o servidor orientar o interessado quanto ao suprimento de eventuais falhas.
+- Art. 3º · Lei 9.784 O administrado tem os seguintes direitos perante a Administração, sem prejuízo de outros que lhe sejam assegurados:
+  - I - ser tratado com respeito pelas autoridades e servidores, que deverão facilitar o exercício de seus direitos e o cumprimento de suas obrigações;
+  - II - ter ciência da tramitação dos processos administrativos em que tenha a condição de interessado, ter vista dos autos, obter cópias de documentos neles contidos e conhecer as decisões proferidas;
+  - III - formular alegações e apresentar documentos antes da decisão, os quais serão objeto de consideração pelo órgão competente;
+  - IV - fazer-se assistir, facultativamente, por advogado, salvo quando obrigatória a representação, por força de lei.
+- Art. 4º · Lei 9.784 São deveres do administrado perante a Administração, sem prejuízo de outros previstos em ato normativo:
+  - I - expor os fatos conforme a verdade;
+  - II - proceder com lealdade, urbanidade e boa-fé;
+  - III - não agir de modo temerário;
+  - IV - prestar as informações que lhe forem solicitadas e colaborar para o esclarecimento dos fatos.
+- Art. 13. · Lei 9.784 Não podem ser objeto de delegação:
+  - I - a edição de atos de caráter normativo;
+  - II - a decisão de recursos administrativos;
+  - III - as matérias de competência exclusiva do órgão ou autoridade.
+
+**O que a banca cobra**
+
+- A lei do processo administrativo federal alcança Legislativo e Judiciário da União quando exercem função administrativa.
+- Autoridade é o servidor ou agente com poder de decisão, e entidade é a unidade com personalidade jurídica; o item inverteu os conceitos.
+- Exige-se atendimento a fins de interesse geral, vedada a renúncia de poderes ou competências, salvo autorização em lei.
+- Nova interpretação da norma administrativa não retroage, e não admite aplicação retroativa nem em benefício da Administração.
+- O administrado pode fazer-se assistir por advogado de forma facultativa, salvo quando a lei tornar obrigatória a representação.
+- Os deveres do administrado incluem verdade, lealdade, urbanidade, boa-fé, não agir de modo temerário e colaborar com o esclarecimento dos fatos.
+- O requerimento inicial é, em regra, escrito, mas solicitação oral é admitida nos casos em que a norma permitir; não é sempre escrito, sem exceção.
+- É vedada a recusa imotivada de recebimento de documentos, e o servidor deve orientar o interessado sobre o suprimento de falhas.
+
+> Macete: Advogado é facultativo; só é obrigatório se a lei exigir. Indelegáveis: atos normativos, recursos e competência exclusiva.
+
+> Pegadinha: Item Certo: o critério é a função administrativa, não o Poder. Item Certo: a renúncia de competência só é possível se a lei autorizar.
