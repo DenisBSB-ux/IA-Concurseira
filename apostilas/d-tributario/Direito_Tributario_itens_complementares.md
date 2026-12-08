@@ -1,29 +1,103 @@
 # Direito Tributário — itens complementares
 
+## Sumário
+
+🔴 1º nível: 40 a 60 questões · 🟡 2º nível: 20 a 39 · 🟢 3º nível: 0 a 19 (questões de prova real por assunto)
+
+- **[2. Receitas públicas](#2-receitas-públicas)**
+  - 🟢 [2.1 Receitas tributárias](#21-receitas-tributárias) · 0
+- **[3. Sistema Tributário Nacional na Constituição Federal](#3-sistema-tributário-nacional-na-constituição-federal)**
+  - 🟢 [3.5 Limitações constitucionais do poder de tributar da União, dos estados, do Distrito Federal e dos municípios](#35-limitações-constitucionais-do-poder-de-tributar-da-união-dos-estados-do-distrito-federal-e-dos-municípios) · 0
+- **[4. Lei Federal nº 5.172/1966 e suas alterações (Sistema Tributário no Código Tributário Nacional)](#4-lei-federal-nº-51721966-e-suas-alterações-sistema-tributário-no-código-tributário-nacional)**
+  - 🟢 [4.1 Disposições Gerais](#41-disposições-gerais) · 0
+  - 🟢 [4.4 Classificação dos tributos](#44-classificação-dos-tributos) · 0
+  - 🟢 [4.5 Limitações da Competência Tributária](#45-limitações-da-competência-tributária) · 0
+  - 🟢 [4.6.1 Conceito](#461-conceito) · 0
+  - 🟢 [4.7 Impostos extraordinários](#47-impostos-extraordinários) · 0
+- **[6. Lei Orgânica do Distrito Federal](#6-lei-orgânica-do-distrito-federal)**
+  - 🟢 [6.1 Do Sistema Tributário do Distrito Federal (Arts. 125 a 142)](#61-do-sistema-tributário-do-distrito-federal-arts-125-a-142) · 0
+- **[7. Normas legais](#7-normas-legais)**
+  - 🟢 [7.1 Leis Complementares](#71-leis-complementares) · 0
+  - 🟢 [7.2 Leis Ordinárias](#72-leis-ordinárias) · 0
+  - 🟢 [7.3 Leis Delegadas](#73-leis-delegadas) · 0
+  - 🟢 [7.4 Medidas Provisórias](#74-medidas-provisórias) · 0
+  - 🟢 [7.5 Tratados Internacionais](#75-tratados-internacionais) · 0
+  - 🟢 [7.6 Decretos](#76-decretos) · 0
+  - 🟢 [7.7 Resoluções](#77-resoluções) · 0
+  - 🟢 [7.8 Decretos Legislativos](#78-decretos-legislativos) · 0
+  - 🟢 [7.9 Convênios](#79-convênios) · 0
+  - 🟢 [7.10 Normas Complementares](#710-normas-complementares) · 0
+- **[8. Vigência da legislação tributária](#8-vigência-da-legislação-tributária)**
+  - 🟢 [8 Vigência da legislação tributária](#8-vigência-da-legislação-tributária) · 7
+- **[9. Aplicação da legislação tributária](#9-aplicação-da-legislação-tributária)**
+  - 🟢 [9 Aplicação da legislação tributária](#9-aplicação-da-legislação-tributária) · 0
+- **[10. Interpretação e integração da legislação tributária](#10-interpretação-e-integração-da-legislação-tributária)**
+  - 🟢 [10 Interpretação e integração da legislação tributária](#10-interpretação-e-integração-da-legislação-tributária) · 14
+- **[11. Obrigação tributária principal e acessória](#11-obrigação-tributária-principal-e-acessória)**
+  - 🔴 [11 Obrigação tributária principal e acessória](#11-obrigação-tributária-principal-e-acessória) · 60
+- **[12. Fato gerador da obrigação tributária](#12-fato-gerador-da-obrigação-tributária)**
+  - 🟢 [12 Fato gerador da obrigação tributária](#12-fato-gerador-da-obrigação-tributária) · 0
+- **[13. Sujeição ativa e passiva](#13-sujeição-ativa-e-passiva)**
+  - 🟢 [13.1 Solidariedade](#131-solidariedade) · 0
+  - 🟢 [13.2 Capacidade tributária](#132-capacidade-tributária) · 13
+- **[14. Domicílio tributário](#14-domicílio-tributário)**
+  - 🟢 [14 Domicílio tributário](#14-domicílio-tributário) · 5
+- **[15. Responsabilidade tributária](#15-responsabilidade-tributária)**
+  - 🔴 [15 Responsabilidade tributária](#15-responsabilidade-tributária) · 56
+- **[16. Responsabilidade dos sucessores](#16-responsabilidade-dos-sucessores)**
+  - 🟢 [16 Responsabilidade dos sucessores](#16-responsabilidade-dos-sucessores) · 0
+- **[17. Responsabilidade de terceiros](#17-responsabilidade-de-terceiros)**
+  - 🟢 [17 Responsabilidade de terceiros](#17-responsabilidade-de-terceiros) · 0
+- **[18. Responsabilidade por infrações](#18-responsabilidade-por-infrações)**
+  - 🟢 [18 Responsabilidade por infrações](#18-responsabilidade-por-infrações) · 0
+- **[19. Crédito tributário](#19-crédito-tributário)**
+  - 🟢 [19.1 Constituição do crédito tributário](#191-constituição-do-crédito-tributário) · 0
+- **[20. Lançamento](#20-lançamento)**
+  - 🟢 [20.1 Efeitos](#201-efeitos) · 0
+  - 🟡 [20.2 Modalidades de lançamento](#202-modalidades-de-lançamento) · 22
+  - 🟢 [20.3 Hipóteses de alteração do lançamento](#203-hipóteses-de-alteração-do-lançamento) · 4
+- **[21. Suspensão da exigibilidade do crédito tributário](#21-suspensão-da-exigibilidade-do-crédito-tributário)**
+  - 🟡 [21 Suspensão da exigibilidade do crédito tributário](#21-suspensão-da-exigibilidade-do-crédito-tributário) · 29
+- **[22. Exclusão do crédito tributário](#22-exclusão-do-crédito-tributário)**
+  - 🟢 [22 Exclusão do crédito tributário](#22-exclusão-do-crédito-tributário) · 16
+- **[23. Extinção do crédito tributário](#23-extinção-do-crédito-tributário)**
+  - 🔴 [23 Extinção do crédito tributário](#23-extinção-do-crédito-tributário) · 46
+- **[24. Pagamento indevido](#24-pagamento-indevido)**
+  - 🟢 [24.1 Repetição do indébito](#241-repetição-do-indébito) · 0
+- **[25. Garantias e privilégios do crédito tributário](#25-garantias-e-privilégios-do-crédito-tributário)**
+  - 🟢 [25 Garantias e privilégios do crédito tributário](#25-garantias-e-privilégios-do-crédito-tributário) · 16
+- **[26. Administração Tributária](#26-administração-tributária)**
+  - 🟡 [26.1 Fiscalização](#261-fiscalização) · 27
+  - 🟢 [26.2 Competência](#262-competência) · 0
+- **[27. Dívida ativa](#27-dívida-ativa)**
+  - 🟢 [27.1 Certidões negativas](#271-certidões-negativas) · 9
+- **[28. Informações fiscais e sigilo fiscal](#28-informações-fiscais-e-sigilo-fiscal)**
+  - 🟢 [28 Informações fiscais e sigilo fiscal](#28-informações-fiscais-e-sigilo-fiscal) · 0
+
 ## Assuntos mais cobrados
 
-| Assunto | Qtd | Banca / ano (quantidade) |
+| Assunto | Qtd | Banca: ano (quantidade) |
 |---|---|---|
-| 11 Obrigação tributária principal e acessória | 60 | CEBRASPE 2022 (17); CEBRASPE 2024 (14); CEBRASPE 2021 (13); +3 outras |
-| 15 Responsabilidade tributária | 56 | CEBRASPE 2025 (11); CEBRASPE 2024 (11); CEBRASPE 2021 (10); +3 outras |
-| 23 Extinção do crédito tributário | 46 | CEBRASPE 2026 (14); CEBRASPE 2025 (9); CEBRASPE 2021 (8); +4 outras |
-| 21 Suspensão da exigibilidade do crédito tributário | 29 | CEBRASPE 2026 (7); CEBRASPE 2025 (7); CEBRASPE 2024 (4); +3 outras |
-| 26.1 Fiscalização | 27 | CEBRASPE 2025 (9); CEBRASPE 2021 (5); CEBRASPE 2026 (4); +3 outras |
-| 20.2 Modalidades de lançamento | 22 | CEBRASPE 2024 (6); CEBRASPE 2023 (5); CEBRASPE 2022 (5); +3 outras |
-| 22 Exclusão do crédito tributário | 16 | CEBRASPE 2023 (4); CEBRASPE 2022 (4); CEBRASPE 2025 (3); +3 outras |
-| 25 Garantias e privilégios do crédito tributário | 16 | CEBRASPE 2026 (5); CEBRASPE 2025 (4); CEBRASPE 2024 (3); +3 outras |
-| 10 Interpretação e integração da legislação tributária | 14 | CEBRASPE 2023 (6); CEBRASPE 2022 (3); CEBRASPE 2024 (2); +3 outras |
-| 13.2 Capacidade tributária | 13 | CEBRASPE 2024 (3); CEBRASPE 2022 (3); CEBRASPE 2021 (3); +3 outras |
-| 27.1 Certidões negativas | 9 | CEBRASPE 2025 (3); CEBRASPE 2024 (2); CEBRASPE 2022 (2); +2 outras |
-| 8 Vigência da legislação tributária | 7 | CEBRASPE 2026 (2); CEBRASPE 2025 (2); CEBRASPE 2023 (2); +1 outras |
-| 14 Domicílio tributário | 5 | CEBRASPE 2025 (3); CEBRASPE 2022 (1); CEBRASPE 2021 (1) |
-| 20.3 Hipóteses de alteração do lançamento | 4 | CEBRASPE 2023 (2); CEBRASPE 2026 (1); CEBRASPE 2021 (1) |
+| 🔴 11 Obrigação tributária principal e acessória | 60 | CEBRASPE: 2022 (17), 2024 (14), 2021 (13) +3 |
+| 🔴 15 Responsabilidade tributária | 56 | CEBRASPE: 2025 (11), 2024 (11), 2021 (10) +3 |
+| 🔴 23 Extinção do crédito tributário | 46 | CEBRASPE: 2026 (14), 2025 (9), 2021 (8) +3; Estratégia Concursos: 2026 (1) |
+| 🟡 21 Suspensão da exigibilidade do crédito tributário | 29 | CEBRASPE: 2026 (7), 2025 (7), 2024 (4) +3 |
+| 🟡 26.1 Fiscalização | 27 | CEBRASPE: 2025 (9), 2021 (5), 2026 (4) +3 |
+| 🟡 20.2 Modalidades de lançamento | 22 | CEBRASPE: 2024 (6), 2023 (5), 2022 (5) +3 |
+| 🟢 22 Exclusão do crédito tributário | 16 | CEBRASPE: 2023 (4), 2022 (4), 2025 (3) +3 |
+| 🟢 25 Garantias e privilégios do crédito tributário | 16 | CEBRASPE: 2026 (5), 2025 (4), 2024 (3) +3 |
+| 🟢 10 Interpretação e integração da legislação tributária | 14 | CEBRASPE: 2023 (6), 2022 (3), 2024 (2) +3 |
+| 🟢 13.2 Capacidade tributária | 13 | CEBRASPE: 2024 (3), 2022 (3), 2021 (3) +3 |
+| 🟢 27.1 Certidões negativas | 9 | CEBRASPE: 2025 (3), 2024 (2), 2022 (2) +2 |
+| 🟢 8 Vigência da legislação tributária | 7 | CEBRASPE: 2026 (2), 2025 (2), 2023 (2) +1 |
+| 🟢 14 Domicílio tributário | 5 | CEBRASPE: 2025 (3), 2022 (1), 2021 (1) |
+| 🟢 20.3 Hipóteses de alteração do lançamento | 4 | CEBRASPE: 2023 (2), 2026 (1), 2021 (1) |
 
 ## 2. Receitas públicas
 
 ### 2.1 Receitas tributárias
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** poder de polícia · contribuições sociais · instituir ou majorar tributo · ressalvadas · exceções · patrimônio e renda · lei posterior · exercício financeiro
 
@@ -87,7 +161,7 @@
 
 ### 3.5 Limitações constitucionais do poder de tributar da União, dos estados, do Distrito Federal e dos municípios
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** mesmo exercício financeiro · imunidade recíproca · finalidades essenciais · exigir ou aumentar tributo · sem lei que o estabeleça · garantia · sem prejuízo de outras · tratamento desigual
 
@@ -124,7 +198,7 @@
 
 ### 4.1 Disposições Gerais
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** sistema tributário nacional · sanção de ato ilícito · fato gerador · destinação legal · normas gerais · legislação complementar · regulamentar · emenda constitucional
 
@@ -154,7 +228,7 @@
 
 ### 4.4 Classificação dos tributos
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** fato gerador · denominação · destinação legal · natureza jurídica · impostos · natureza jurídica específica · arrecadação · taxas
 
@@ -185,7 +259,7 @@
 
 ### 4.5 Limitações da Competência Tributária
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** competência tributária · pessoa jurídica de direito público · competência legislativa plena · limitações · constituição federal · leis orgânicas · receita distribuída · competência legislativa
 
@@ -227,7 +301,7 @@
 
 ### 4.6.1 Conceito
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** imposto · fato gerador · atividade estatal específica · cumulativamente · base de cálculo · serviço público divisível · impostos componentes · sistema tributário nacional
 
@@ -259,7 +333,7 @@
 
 ### 4.7 Impostos extraordinários
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** impostos extraordinários · empréstimo compulsório · guerra externa · iminência · suprimidos · cessadas as causas · lei complementar · calamidade pública
 
@@ -296,7 +370,7 @@
 
 ### 6.1 Do Sistema Tributário do Distrito Federal (Arts. 125 a 142)
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** distrito federal · taxas · poder de polícia · contribuição previdenciária · regime próprio · isenções · contribuição de melhoria · alíquota
 
@@ -353,7 +427,7 @@
 
 ### 7.1 Leis Complementares
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** lei complementar · lei ordinária · maioria absoluta · conflitos de competência · empréstimos compulsórios · calamidade pública · guerra externa · processo legislativo
 
@@ -399,7 +473,7 @@
 
 ### 7.2 Leis Ordinárias
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 12 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 12 inéditas
 
 **Palavras-chave:** mesmo exercício financeiro · procurador-geral da república · cidadãos · presidente da república · iniciativa popular · cinco estados · noventa dias · lei ordinária
 
@@ -449,7 +523,7 @@
 
 ### 7.3 Leis Delegadas
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** leis delegadas · congresso nacional · presidente da república · resolução do congresso nacional · conteúdo da delegação · termos de seu exercício · lei complementar · votação única
 
@@ -489,7 +563,7 @@
 
 ### 7.4 Medidas Provisórias
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** medida provisória · sessenta dias · decreto legislativo · relevância e urgência · medidas provisórias · força de lei · de imediato · direito penal
 
@@ -521,7 +595,7 @@
 
 ### 7.5 Tratados Internacionais
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** legislação tributária interna · tratados e convenções · direitos humanos · dois turnos · emendas constitucionais · revogar ou modificar · sobrevenha · não revogam nem modificam
 
@@ -555,7 +629,7 @@
 
 ### 7.6 Decretos
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** decretos · regras de interpretação · decreto · delegar · ministros de estado · advogado-geral da união · alterar as alíquotas · conteúdo e alcance
 
@@ -608,7 +682,7 @@
 
 ### 7.7 Resoluções
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** senado federal · supremo tribunal federal · procurador-geral da república · voto secreto · crimes de responsabilidade · comandantes da marinha · conexos · conselho nacional de justiça
 
@@ -637,7 +711,7 @@
 
 ### 7.8 Decretos Legislativos
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** congresso nacional · exclusivamente ao congresso nacional · tratados · encargos ou compromissos gravosos · patrimônio nacional · forças estrangeiras · transitem pelo território nacional · ressalvados
 
@@ -689,7 +763,7 @@
 
 ### 7.9 Convênios
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** convênios · combustíveis · normas complementares · deliberação · icms · alíquotas · distrito federal · municípios
 
@@ -726,7 +800,7 @@
 
 ### 7.10 Normas Complementares
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** normas complementares · penalidades · juros de mora · atos normativos · autoridades administrativas · decisões · jurisdição administrativa · eficácia normativa
 
@@ -758,18 +832,15 @@
 
 ### 8 Vigência da legislação tributária
 
-**Cobrança baixa** · 7 questões de prova real · 3 inéditas
+🟢 **3º nível — cobrança baixa** · 7 questões de prova real · 3 inéditas
 
 **Palavras-chave:** multa · lei de 2025 · recurso administrativo · retroage · convênio · união · distrito federal · entra em vigor
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2026 | 2 |
-| CEBRASPE | 2025 | 2 |
-| CEBRASPE | 2023 | 2 |
-| CEBRASPE | 2021 | 1 |
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (2), 2025 (2), 2023 (2), 2021 (1) — total 7 |
 
 **Texto da lei**
 
@@ -818,7 +889,7 @@
 
 ### 9 Aplicação da legislação tributária
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** não definitivamente julgado · fatos geradores futuros · ato pretérito · fraudulento · falta de pagamento de tributo · pendentes · imediatamente · ocorrência
 
@@ -849,20 +920,15 @@
 
 ### 10 Interpretação e integração da legislação tributária
 
-**Cobrança baixa** · 14 questões de prova real · 0 inéditas
+🟢 **3º nível — cobrança baixa** · 14 questões de prova real · 0 inéditas
 
 **Palavras-chave:** analogia · equidade · isenção · ausência de disposição expressa · administração tributária · sucessivamente · literalmente · obrigações acessórias
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2023 | 6 |
-| CEBRASPE | 2022 | 3 |
-| CEBRASPE | 2024 | 2 |
-| CEBRASPE | 2026 | 1 |
-| CEBRASPE | 2025 | 1 |
-| CEBRASPE | 2021 | 1 |
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (6), 2022 (3), 2024 (2), 2026 (1), 2025 (1), 2021 (1) — total 14 |
 
 **Texto da lei**
 
@@ -902,20 +968,15 @@
 
 ### 11 Obrigação tributária principal e acessória
 
-**Mais cobrado** · 60 questões de prova real · 0 inéditas
+🔴 **1º nível — cobrança alta** · 60 questões de prova real · 0 inéditas
 
 **Palavras-chave:** fato gerador · obrigação principal · obrigação tributária principal · impostos · capacidade contributiva · anterioridade · obrigação acessória · penalidade pecuniária
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2022 | 17 |
-| CEBRASPE | 2024 | 14 |
-| CEBRASPE | 2021 | 13 |
-| CEBRASPE | 2023 | 7 |
-| CEBRASPE | 2026 | 6 |
-| CEBRASPE | 2025 | 3 |
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2022 (17), 2024 (14), 2021 (13), 2023 (7), 2026 (6), 2025 (3) — total 60 |
 
 **Texto da lei**
 
@@ -967,7 +1028,7 @@
 
 ### 12 Fato gerador da obrigação tributária
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** fato gerador da obrigação principal · perfeito e acabado · definida em lei · necessária e suficiente · regulamento ou em lei · necessária · suficiente · obrigação acessória
 
@@ -1003,7 +1064,7 @@
 
 ### 13.1 Solidariedade
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** obrigados solidários · interesse comum · solidariamente · coobrigados · pagamento · isenção · pessoalmente · interrupção da prescrição
 
@@ -1033,20 +1094,15 @@
 
 ### 13.2 Capacidade tributária
 
-**Cobrança baixa** · 13 questões de prova real · 0 inéditas
+🟢 **3º nível — cobrança baixa** · 13 questões de prova real · 0 inéditas
 
 **Palavras-chave:** capacidade tributária passiva · capacidade civil · capacidade tributária · unidade econômica ou profissional · capacidade tributária ativa · cnpj · pessoa física · iptu
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2024 | 3 |
-| CEBRASPE | 2022 | 3 |
-| CEBRASPE | 2021 | 3 |
-| CEBRASPE | 2026 | 2 |
-| CEBRASPE | 2025 | 1 |
-| CEBRASPE | 2023 | 1 |
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2024 (3), 2022 (3), 2021 (3), 2026 (2), 2025 (1), 2023 (1) — total 13 |
 
 **Texto da lei**
 
@@ -1078,17 +1134,15 @@
 
 ### 14 Domicílio tributário
 
-**Cobrança baixa** · 5 questões de prova real · 5 inéditas
+🟢 **3º nível — cobrança baixa** · 5 questões de prova real · 5 inéditas
 
 **Palavras-chave:** domicílio tributário · residência habitual · centro habitual de sua atividade · situação dos bens · firmas individuais · sede · estabelecimento · pessoa natural
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2025 | 3 |
-| CEBRASPE | 2022 | 1 |
-| CEBRASPE | 2021 | 1 |
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (3), 2022 (1), 2021 (1) — total 5 |
 
 **Texto da lei**
 
@@ -1118,20 +1172,15 @@
 
 ### 15 Responsabilidade tributária
 
-**Mais cobrado** · 56 questões de prova real · 0 inéditas
+🔴 **1º nível — cobrança alta** · 56 questões de prova real · 0 inéditas
 
 **Palavras-chave:** denúncia espontânea · responsabilidade tributária · falência · lançamento por homologação · responsável · fundo de comércio · redirecionamento · dissolução irregular
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2025 | 11 |
-| CEBRASPE | 2024 | 11 |
-| CEBRASPE | 2021 | 10 |
-| CEBRASPE | 2026 | 9 |
-| CEBRASPE | 2022 | 9 |
-| CEBRASPE | 2023 | 6 |
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (11), 2024 (11), 2021 (10), 2026 (9), 2022 (9), 2023 (6) — total 56 |
 
 **Texto da lei**
 
@@ -1179,7 +1228,7 @@
 
 ### 16 Responsabilidade dos sucessores
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** sub-rogam-se · prova de sua quitação · de cujus · adquirentes · contribuições de melhoria · propriedade de bens imóveis · adquirente · arrematação
 
@@ -1219,7 +1268,7 @@
 
 ### 17 Responsabilidade de terceiros
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** solidariamente · impossível exigir · obrigação principal · excesso de poderes · pais · filho menor · tutores e curadores · subsidiária
 
@@ -1258,7 +1307,7 @@
 
 ### 18 Responsabilidade por infrações
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** responsabilidade por infrações · pessoal ao agente · ordem expressa · dolo específico · direta e exclusivamente · denúncia espontânea · juros de mora · independe da intenção
 
@@ -1294,7 +1343,7 @@
 
 ### 19.1 Constituição do crédito tributário
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** lançamento · responsabilidade funcional · sujeito passivo · crédito tributário · obrigação principal · mesma natureza · modificam o crédito tributário · exigibilidade
 
@@ -1330,7 +1379,7 @@
 
 ### 20.1 Efeitos
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** crédito tributário · obrigação principal · modificam o crédito tributário · excluem sua exigibilidade · responsabilidade funcional · lançamento · mesma natureza · obrigação tributária
 
@@ -1360,20 +1409,15 @@
 
 ### 20.2 Modalidades de lançamento
 
-**Cobrança média** · 22 questões de prova real · 0 inéditas
+🟡 **2º nível — cobrança média** · 22 questões de prova real · 0 inéditas
 
 **Palavras-chave:** lançamento · lançamento por homologação · lançamento de ofício · lançamento tributário · fato gerador · declaração · autoridade administrativa · crédito tributário
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2024 | 6 |
-| CEBRASPE | 2023 | 5 |
-| CEBRASPE | 2022 | 5 |
-| CEBRASPE | 2026 | 3 |
-| CEBRASPE | 2021 | 2 |
-| CEBRASPE | 2025 | 1 |
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2024 (6), 2023 (5), 2022 (5), 2026 (3), 2021 (2), 2025 (1) — total 22 |
 
 **Texto da lei**
 
@@ -1416,17 +1460,15 @@
 
 ### 20.3 Hipóteses de alteração do lançamento
 
-**Cobrança baixa** · 4 questões de prova real · 6 inéditas
+🟢 **3º nível — cobrança baixa** · 4 questões de prova real · 6 inéditas
 
 **Palavras-chave:** fato gerador · icms · impugnação do sujeito passivo · recurso de ofício · iniciativa de ofício · critérios jurídicos · mesmo sujeito passivo · lançamento por declaração
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2023 | 2 |
-| CEBRASPE | 2026 | 1 |
-| CEBRASPE | 2021 | 1 |
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (2), 2026 (1), 2021 (1) — total 4 |
 
 **Texto da lei**
 
@@ -1465,20 +1507,15 @@
 
 ### 21 Suspensão da exigibilidade do crédito tributário
 
-**Mais cobrado** · 29 questões de prova real · 4 inéditas
+🟡 **2º nível — cobrança média** · 29 questões de prova real · 4 inéditas
 
 **Palavras-chave:** moratória · suspensão da exigibilidade · parcelamento · crédito tributário · remissão · anistia · suspende · mandado de segurança
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2026 | 7 |
-| CEBRASPE | 2025 | 7 |
-| CEBRASPE | 2024 | 4 |
-| CEBRASPE | 2023 | 4 |
-| CEBRASPE | 2022 | 4 |
-| CEBRASPE | 2021 | 3 |
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (7), 2025 (7), 2024 (4), 2023 (4), 2022 (4), 2021 (3) — total 29 |
 
 **Texto da lei**
 
@@ -1544,20 +1581,15 @@
 
 ### 22 Exclusão do crédito tributário
 
-**Cobrança média** · 16 questões de prova real · 0 inéditas
+🟢 **3º nível — cobrança baixa** · 16 questões de prova real · 0 inéditas
 
 **Palavras-chave:** isenção · anistia · exclusão do crédito tributário · exclusão · moratória · isenções heterônomas · iptu · tratado internacional
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2023 | 4 |
-| CEBRASPE | 2022 | 4 |
-| CEBRASPE | 2025 | 3 |
-| CEBRASPE | 2026 | 2 |
-| CEBRASPE | 2024 | 2 |
-| CEBRASPE | 2021 | 1 |
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (4), 2022 (4), 2025 (3), 2026 (2), 2024 (2), 2021 (1) — total 16 |
 
 **Texto da lei**
 
@@ -1607,21 +1639,16 @@
 
 ### 23 Extinção do crédito tributário
 
-**Mais cobrado** · 46 questões de prova real · 3 inéditas
+🔴 **1º nível — cobrança alta** · 46 questões de prova real · 3 inéditas
 
 **Palavras-chave:** prazo prescricional · restituição · crédito tributário · prescrição · decadência · compensação · moratória · repetição de indébito
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2026 | 14 |
-| CEBRASPE | 2025 | 9 |
-| CEBRASPE | 2021 | 8 |
-| CEBRASPE | 2024 | 6 |
-| CEBRASPE | 2023 | 6 |
-| CEBRASPE | 2022 | 2 |
-| Estratégia Concursos | 2026 | 1 |
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (14), 2025 (9), 2021 (8), 2024 (6), 2023 (6), 2022 (2) — total 45 |
+| Estratégia Concursos | 2026 (1) — total 1 |
 
 **Texto da lei**
 
@@ -1689,7 +1716,7 @@
 
 ### 24.1 Repetição do indébito
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** restituição · cinco anos · extinção do crédito tributário · prévio protesto · transferência do encargo financeiro · trânsito em julgado · indevidamente pago · modalidade de pagamento
 
@@ -1728,20 +1755,15 @@
 
 ### 25 Garantias e privilégios do crédito tributário
 
-**Cobrança média** · 16 questões de prova real · 0 inéditas
+🟢 **3º nível — cobrança baixa** · 16 questões de prova real · 0 inéditas
 
 **Palavras-chave:** dívida ativa · extraconcursais · falência · fatos geradores · fraudulenta · alienação · indisponibilidade · citado
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2026 | 5 |
-| CEBRASPE | 2025 | 4 |
-| CEBRASPE | 2024 | 3 |
-| CEBRASPE | 2022 | 2 |
-| CEBRASPE | 2023 | 1 |
-| CEBRASPE | 2021 | 1 |
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (5), 2025 (4), 2024 (3), 2022 (2), 2023 (1), 2021 (1) — total 16 |
 
 **Texto da lei**
 
@@ -1782,20 +1804,15 @@
 
 ### 26.1 Fiscalização
 
-**Cobrança média** · 27 questões de prova real · 0 inéditas
+🟡 **2º nível — cobrança média** · 27 questões de prova real · 0 inéditas
 
 **Palavras-chave:** sigilo fiscal · representações fiscais para fins penais · divulgação · parcelamento · situação econômica ou financeira · administração tributária · dívida ativa · imunidade
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2025 | 9 |
-| CEBRASPE | 2021 | 5 |
-| CEBRASPE | 2026 | 4 |
-| CEBRASPE | 2023 | 3 |
-| CEBRASPE | 2024 | 3 |
-| CEBRASPE | 2022 | 3 |
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (9), 2021 (5), 2026 (4), 2023 (3), 2024 (3), 2022 (3) — total 27 |
 
 **Texto da lei**
 
@@ -1843,7 +1860,7 @@
 
 ### 26.2 Competência
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** fiscalização · imunidade tributária · isenção de caráter pessoal · força pública · embaraço · desacato · crime ou contravenção · contribuintes ou não
 
@@ -1888,19 +1905,15 @@
 
 ### 27.1 Certidões negativas
 
-**Cobrança baixa** · 9 questões de prova real · 1 inéditas
+🟢 **3º nível — cobrança baixa** · 9 questões de prova real · 1 inéditas
 
 **Palavras-chave:** dívida ativa · execução fiscal · certidão positiva · certidão de dívida ativa · substituição · sujeito passivo · prova pré-constituída · penalidades pecuniárias
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2025 | 3 |
-| CEBRASPE | 2024 | 2 |
-| CEBRASPE | 2022 | 2 |
-| CEBRASPE | 2021 | 1 |
-| CEBRASPE | 2026 | 1 |
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (3), 2024 (2), 2022 (2), 2021 (1), 2026 (1) — total 9 |
 
 **Texto da lei**
 
@@ -1942,7 +1955,7 @@
 
 ### 28 Informações fiscais e sigilo fiscal
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** intimação escrita · tabeliães · escrivães · serventuários de ofício · informações · terceiros · segredo · ofício ou profissão
 
