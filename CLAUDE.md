@@ -37,6 +37,7 @@ App estático (HTML/JS) de estudo para o concurso do TCDF/SEEC-DF. **Responda em
 - Nome de matéria = o que o site já mostra; não juntar nomes parecidos (Adm Geral & Pub ≠ Administrativo (geral); Economia e Finanças Públicas ≠ AFO). Lista com nome de matéria da plataforma entra inteira nela; só lista mista é distribuída pelo edital (`rotear_por_edital.js`, dicionário `js/edital-equivalencias.js`).
 - Divisão estrita do edital: questão cai no subitem folha; subitem sem questão aparece como FALTA.
 - Interface: fontes só na escala 11–24 px; progresso da revisão sobe sempre para a nuvem (preservar chaves `n:h`); apostila nova gera PDF + `.md` ao lado (padrão em `docs/regras-detalhadas.md`).
+- **Apostila de matéria com lista:** destacar os assuntos mais cobrados (tabela de ranking no início) e, em cada assunto, **Banca / ano / quantidade** só de questão de prova real (inéditas à parte); gerar com `tools/gerar_apostila_trib.py` (PDF + `.md`; Legislação Tributária é a versão completa, com mais artigos e regras por assunto).
 - Lista grande/mista (2000+): perguntar concurso/cargo e se o fora do edital é resolvido ou só separado; estimativa ~1.200 tokens por questão; `processar_pasta.sh` em segundo plano.
 
 ## Decisões padrão e modelo por etapa

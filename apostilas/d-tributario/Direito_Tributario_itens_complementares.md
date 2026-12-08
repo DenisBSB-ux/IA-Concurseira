@@ -1,8 +1,29 @@
 # Direito Tributário — itens complementares
 
+## Assuntos mais cobrados
+
+| Assunto | Qtd | Banca / ano (quantidade) |
+|---|---|---|
+| 11 Obrigação tributária principal e acessória | 60 | CEBRASPE 2022 (17); CEBRASPE 2024 (14); CEBRASPE 2021 (13); +3 outras |
+| 15 Responsabilidade tributária | 56 | CEBRASPE 2025 (11); CEBRASPE 2024 (11); CEBRASPE 2021 (10); +3 outras |
+| 23 Extinção do crédito tributário | 46 | CEBRASPE 2026 (14); CEBRASPE 2025 (9); CEBRASPE 2021 (8); +4 outras |
+| 21 Suspensão da exigibilidade do crédito tributário | 29 | CEBRASPE 2026 (7); CEBRASPE 2025 (7); CEBRASPE 2024 (4); +3 outras |
+| 26.1 Fiscalização | 27 | CEBRASPE 2025 (9); CEBRASPE 2021 (5); CEBRASPE 2026 (4); +3 outras |
+| 20.2 Modalidades de lançamento | 22 | CEBRASPE 2024 (6); CEBRASPE 2023 (5); CEBRASPE 2022 (5); +3 outras |
+| 22 Exclusão do crédito tributário | 16 | CEBRASPE 2023 (4); CEBRASPE 2022 (4); CEBRASPE 2025 (3); +3 outras |
+| 25 Garantias e privilégios do crédito tributário | 16 | CEBRASPE 2026 (5); CEBRASPE 2025 (4); CEBRASPE 2024 (3); +3 outras |
+| 10 Interpretação e integração da legislação tributária | 14 | CEBRASPE 2023 (6); CEBRASPE 2022 (3); CEBRASPE 2024 (2); +3 outras |
+| 13.2 Capacidade tributária | 13 | CEBRASPE 2024 (3); CEBRASPE 2022 (3); CEBRASPE 2021 (3); +3 outras |
+| 27.1 Certidões negativas | 9 | CEBRASPE 2025 (3); CEBRASPE 2024 (2); CEBRASPE 2022 (2); +2 outras |
+| 8 Vigência da legislação tributária | 7 | CEBRASPE 2026 (2); CEBRASPE 2025 (2); CEBRASPE 2023 (2); +1 outras |
+| 14 Domicílio tributário | 5 | CEBRASPE 2025 (3); CEBRASPE 2022 (1); CEBRASPE 2021 (1) |
+| 20.3 Hipóteses de alteração do lançamento | 4 | CEBRASPE 2023 (2); CEBRASPE 2026 (1); CEBRASPE 2021 (1) |
+
 ## 2. Receitas públicas
 
 ### 2.1 Receitas tributárias
+
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
 
 **Texto da lei**
 
@@ -64,6 +85,8 @@
 
 ### 3.5 Limitações constitucionais do poder de tributar da União, dos estados, do Distrito Federal e dos municípios
 
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+
 **Texto da lei**
 
 - Art. 150. · CF Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
@@ -97,6 +120,8 @@
 
 ### 4.1 Disposições Gerais
 
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+
 **Texto da lei**
 
 - Art. 2º · CTN O sistema tributário nacional é regido pelo disposto na Emenda Constitucional n. 18, de 1º de dezembro de 1965, em leis complementares, em resoluções do Senado Federal e, nos limites das respectivas competências, em leis federais, nas Constituições e em leis estaduais, e em leis municipais.
@@ -122,6 +147,8 @@
 > Macete: Leis de todos os entes integram o sistema nos limites de suas competências. Tributo não é multa.
 
 ### 4.4 Classificação dos tributos
+
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
 
 **Texto da lei**
 
@@ -149,6 +176,8 @@
 > Macete: Só o fato gerador define; destino é irrelevante. CTN: três espécies.
 
 ### 4.5 Limitações da Competência Tributária
+
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
 
 **Texto da lei**
 
@@ -188,6 +217,8 @@
 
 ### 4.6.1 Conceito
 
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+
 **Texto da lei**
 
 - Art. 16. · CTN Imposto é o tributo cuja obrigação tem por fato gerador uma situação independente de qualquer atividade estatal específica, relativa ao contribuinte.
@@ -215,6 +246,8 @@
 > Macete: Imposto: não vinculado. Território: União acumula.
 
 ### 4.7 Impostos extraordinários
+
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
 
 **Texto da lei**
 
@@ -248,6 +281,8 @@
 ## 6. Lei Orgânica do Distrito Federal
 
 ### 6.1 Do Sistema Tributário do Distrito Federal (Arts. 125 a 142)
+
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
 
 **Texto da lei**
 
@@ -302,6 +337,8 @@
 
 ### 7.1 Leis Complementares
 
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+
 **Texto da lei**
 
 - Art. 146. · CF Cabe à lei complementar:
@@ -343,6 +380,8 @@
 > Pegadinha: A lista é de sete espécies; não inclui decretos do Executivo nem portarias. Não confundir com emenda constitucional, que exige três quintos em dois turnos.
 
 ### 7.2 Leis Ordinárias
+
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 12 inéditas
 
 **Texto da lei**
 
@@ -390,6 +429,8 @@
 
 ### 7.3 Leis Delegadas
 
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+
 **Texto da lei**
 
 - Art. 68. · CF As leis delegadas serão elaboradas pelo Presidente da República, que deverá solicitar a delegação ao Congresso Nacional.
@@ -426,6 +467,8 @@
 
 ### 7.4 Medidas Provisórias
 
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+
 **Texto da lei**
 
 - Art. 62. · CF Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional. (Redação dada pela Emenda Constitucional nº 32, de 2001)
@@ -453,6 +496,8 @@
 > Pegadinha: Os dois requisitos são cumulativos: relevância e urgência. Ambos os grupos de matérias estão corretos.
 
 ### 7.5 Tratados Internacionais
+
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
 
 **Texto da lei**
 
@@ -483,6 +528,8 @@
 > Pegadinha: Na prática, o tratado prevalece sobre a lei interna anterior e posterior em matéria tributária. O rol de direitos é aberto, não taxativo.
 
 ### 7.6 Decretos
+
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
 
 **Texto da lei**
 
@@ -533,6 +580,8 @@
 
 ### 7.7 Resoluções
 
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+
 **Texto da lei**
 
 - Art. 52. · CF Compete privativamente ao Senado Federal:
@@ -557,6 +606,8 @@
 > Pegadinha: Aqui o julgamento no Senado vale para qualquer crime de responsabilidade, sem exigir conexão. Confundir com a arguição pública do banco central.
 
 ### 7.8 Decretos Legislativos
+
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
 
 **Texto da lei**
 
@@ -606,6 +657,8 @@
 
 ### 7.9 Convênios
 
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+
 **Texto da lei**
 
 - Art. 155. · CF Compete aos Estados e ao Distrito Federal instituir impostos sobre: (Redação dada pela Emenda Constitucional nº 3, de 1993)
@@ -639,6 +692,8 @@
 
 ### 7.10 Normas Complementares
 
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+
 **Texto da lei**
 
 - Art. 100. · CTN São normas complementares das leis, dos tratados e das convenções internacionais e dos decretos:
@@ -666,6 +721,17 @@
 ## 8. Vigência da legislação tributária
 
 ### 8 Vigência da legislação tributária
+
+**Cobrança baixa** · 7 questões de prova real · 3 inéditas
+
+**Banca / ano / quantidade**
+
+| Banca | Ano | Quantidade |
+|---|---|---|
+| CEBRASPE | 2026 | 2 |
+| CEBRASPE | 2025 | 2 |
+| CEBRASPE | 2023 | 2 |
+| CEBRASPE | 2021 | 1 |
 
 **Texto da lei**
 
@@ -714,6 +780,8 @@
 
 ### 9 Aplicação da legislação tributária
 
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+
 **Texto da lei**
 
 - Art. 106. · CTN A lei aplica-se a ato ou fato pretérito:
@@ -740,6 +808,19 @@
 ## 10. Interpretação e integração da legislação tributária
 
 ### 10 Interpretação e integração da legislação tributária
+
+**Cobrança baixa** · 14 questões de prova real · 0 inéditas
+
+**Banca / ano / quantidade**
+
+| Banca | Ano | Quantidade |
+|---|---|---|
+| CEBRASPE | 2023 | 6 |
+| CEBRASPE | 2022 | 3 |
+| CEBRASPE | 2024 | 2 |
+| CEBRASPE | 2026 | 1 |
+| CEBRASPE | 2025 | 1 |
+| CEBRASPE | 2021 | 1 |
 
 **Texto da lei**
 
@@ -778,6 +859,19 @@
 ## 11. Obrigação tributária principal e acessória
 
 ### 11 Obrigação tributária principal e acessória
+
+**Mais cobrado** · 60 questões de prova real · 0 inéditas
+
+**Banca / ano / quantidade**
+
+| Banca | Ano | Quantidade |
+|---|---|---|
+| CEBRASPE | 2022 | 17 |
+| CEBRASPE | 2024 | 14 |
+| CEBRASPE | 2021 | 13 |
+| CEBRASPE | 2023 | 7 |
+| CEBRASPE | 2026 | 6 |
+| CEBRASPE | 2025 | 3 |
 
 **Texto da lei**
 
@@ -829,6 +923,8 @@
 
 ### 12 Fato gerador da obrigação tributária
 
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+
 **Texto da lei**
 
 - Art. 116. · CTN Salvo disposição de lei em contrário, considera-se ocorrido o fato gerador e existentes os seus efeitos:
@@ -861,6 +957,8 @@
 
 ### 13.1 Solidariedade
 
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+
 **Texto da lei**
 
 - Art. 125. · CTN Salvo disposição de lei em contrário, são os seguintes os efeitos da solidariedade:
@@ -886,6 +984,19 @@
 > Macete: Pagou um, aproveita aos demais (efeitos comuns). Isenção pessoal: demais pagam o saldo.
 
 ### 13.2 Capacidade tributária
+
+**Cobrança baixa** · 13 questões de prova real · 0 inéditas
+
+**Banca / ano / quantidade**
+
+| Banca | Ano | Quantidade |
+|---|---|---|
+| CEBRASPE | 2024 | 3 |
+| CEBRASPE | 2022 | 3 |
+| CEBRASPE | 2021 | 3 |
+| CEBRASPE | 2026 | 2 |
+| CEBRASPE | 2025 | 1 |
+| CEBRASPE | 2023 | 1 |
 
 **Texto da lei**
 
@@ -917,6 +1028,16 @@
 
 ### 14 Domicílio tributário
 
+**Cobrança baixa** · 5 questões de prova real · 5 inéditas
+
+**Banca / ano / quantidade**
+
+| Banca | Ano | Quantidade |
+|---|---|---|
+| CEBRASPE | 2025 | 3 |
+| CEBRASPE | 2022 | 1 |
+| CEBRASPE | 2021 | 1 |
+
 **Texto da lei**
 
 - Art. 127. · CTN Na falta de eleição, pelo contribuinte ou responsável, de domicílio tributário, na forma da legislação aplicável, considera- se como tal:
@@ -944,6 +1065,19 @@
 ## 15. Responsabilidade tributária
 
 ### 15 Responsabilidade tributária
+
+**Mais cobrado** · 56 questões de prova real · 0 inéditas
+
+**Banca / ano / quantidade**
+
+| Banca | Ano | Quantidade |
+|---|---|---|
+| CEBRASPE | 2025 | 11 |
+| CEBRASPE | 2024 | 11 |
+| CEBRASPE | 2021 | 10 |
+| CEBRASPE | 2026 | 9 |
+| CEBRASPE | 2022 | 9 |
+| CEBRASPE | 2023 | 6 |
 
 **Texto da lei**
 
@@ -991,6 +1125,8 @@
 
 ### 16 Responsabilidade dos sucessores
 
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+
 **Texto da lei**
 
 - Art. 130. · CTN Os créditos tributários relativos a impostos cujo fato gerador seja a propriedade, o domínio útil ou a posse de bens imóveis, e bem assim os relativos a taxas pela prestação de serviços referentes a tais bens, ou a contribuições de melhoria, sub- rogam-se na pessoa dos respectivos adquirentes, salvo quando conste do título a prova de sua quitação.
@@ -1027,6 +1163,8 @@
 
 ### 17 Responsabilidade de terceiros
 
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+
 **Texto da lei**
 
 - Art. 134. · CTN Nos casos de impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte, respondem solidàriamente com êste nos atos em que intervierem ou pelas omissões de que forem responsáveis:
@@ -1062,6 +1200,8 @@
 
 ### 18 Responsabilidade por infrações
 
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+
 **Texto da lei**
 
 - Art. 137. · CTN A responsabilidade é pessoal ao agente:
@@ -1093,6 +1233,8 @@
 ## 19. Crédito tributário
 
 ### 19.1 Constituição do crédito tributário
+
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
 
 **Texto da lei**
 
@@ -1126,6 +1268,8 @@
 
 ### 20.1 Efeitos
 
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+
 **Texto da lei**
 
 - Art. 139. · CTN O crédito tributário decorre da obrigação principal e tem a mesma natureza desta.
@@ -1151,6 +1295,19 @@
 > Macete: Vicissitudes do crédito não atingem a obrigação. Só a lei complementar tributária mexe no crédito.
 
 ### 20.2 Modalidades de lançamento
+
+**Cobrança média** · 22 questões de prova real · 0 inéditas
+
+**Banca / ano / quantidade**
+
+| Banca | Ano | Quantidade |
+|---|---|---|
+| CEBRASPE | 2024 | 6 |
+| CEBRASPE | 2023 | 5 |
+| CEBRASPE | 2022 | 5 |
+| CEBRASPE | 2026 | 3 |
+| CEBRASPE | 2021 | 2 |
+| CEBRASPE | 2025 | 1 |
 
 **Texto da lei**
 
@@ -1193,6 +1350,16 @@
 
 ### 20.3 Hipóteses de alteração do lançamento
 
+**Cobrança baixa** · 4 questões de prova real · 6 inéditas
+
+**Banca / ano / quantidade**
+
+| Banca | Ano | Quantidade |
+|---|---|---|
+| CEBRASPE | 2023 | 2 |
+| CEBRASPE | 2026 | 1 |
+| CEBRASPE | 2021 | 1 |
+
 **Texto da lei**
 
 - Art. 145. · CTN O lançamento regularmente notificado ao sujeito passivo só pode ser alterado em virtude de:
@@ -1229,6 +1396,19 @@
 ## 21. Suspensão da exigibilidade do crédito tributário
 
 ### 21 Suspensão da exigibilidade do crédito tributário
+
+**Mais cobrado** · 29 questões de prova real · 4 inéditas
+
+**Banca / ano / quantidade**
+
+| Banca | Ano | Quantidade |
+|---|---|---|
+| CEBRASPE | 2026 | 7 |
+| CEBRASPE | 2025 | 7 |
+| CEBRASPE | 2024 | 4 |
+| CEBRASPE | 2023 | 4 |
+| CEBRASPE | 2022 | 4 |
+| CEBRASPE | 2021 | 3 |
 
 **Texto da lei**
 
@@ -1294,6 +1474,19 @@
 
 ### 22 Exclusão do crédito tributário
 
+**Cobrança média** · 16 questões de prova real · 0 inéditas
+
+**Banca / ano / quantidade**
+
+| Banca | Ano | Quantidade |
+|---|---|---|
+| CEBRASPE | 2023 | 4 |
+| CEBRASPE | 2022 | 4 |
+| CEBRASPE | 2025 | 3 |
+| CEBRASPE | 2026 | 2 |
+| CEBRASPE | 2024 | 2 |
+| CEBRASPE | 2021 | 1 |
+
 **Texto da lei**
 
 - Art. 175. · CTN Excluem o crédito tributário:
@@ -1341,6 +1534,20 @@
 ## 23. Extinção do crédito tributário
 
 ### 23 Extinção do crédito tributário
+
+**Mais cobrado** · 46 questões de prova real · 3 inéditas
+
+**Banca / ano / quantidade**
+
+| Banca | Ano | Quantidade |
+|---|---|---|
+| CEBRASPE | 2026 | 14 |
+| CEBRASPE | 2025 | 9 |
+| CEBRASPE | 2021 | 8 |
+| CEBRASPE | 2024 | 6 |
+| CEBRASPE | 2023 | 6 |
+| CEBRASPE | 2022 | 2 |
+| Estratégia Concursos | 2026 | 1 |
 
 **Texto da lei**
 
@@ -1408,6 +1615,8 @@
 
 ### 24.1 Repetição do indébito
 
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+
 **Texto da lei**
 
 - Art. 168. · CTN O direito de pleitear a restituição extingue-se com o decurso do prazo de 5 (cinco) anos, contados:
@@ -1442,6 +1651,19 @@
 ## 25. Garantias e privilégios do crédito tributário
 
 ### 25 Garantias e privilégios do crédito tributário
+
+**Cobrança média** · 16 questões de prova real · 0 inéditas
+
+**Banca / ano / quantidade**
+
+| Banca | Ano | Quantidade |
+|---|---|---|
+| CEBRASPE | 2026 | 5 |
+| CEBRASPE | 2025 | 4 |
+| CEBRASPE | 2024 | 3 |
+| CEBRASPE | 2022 | 2 |
+| CEBRASPE | 2023 | 1 |
+| CEBRASPE | 2021 | 1 |
 
 **Texto da lei**
 
@@ -1481,6 +1703,19 @@
 ## 26. Administração Tributária
 
 ### 26.1 Fiscalização
+
+**Cobrança média** · 27 questões de prova real · 0 inéditas
+
+**Banca / ano / quantidade**
+
+| Banca | Ano | Quantidade |
+|---|---|---|
+| CEBRASPE | 2025 | 9 |
+| CEBRASPE | 2021 | 5 |
+| CEBRASPE | 2026 | 4 |
+| CEBRASPE | 2023 | 3 |
+| CEBRASPE | 2024 | 3 |
+| CEBRASPE | 2022 | 3 |
 
 **Texto da lei**
 
@@ -1528,6 +1763,8 @@
 
 ### 26.2 Competência
 
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+
 **Texto da lei**
 
 - Art. 200. · CTN As autoridades administrativas federais poderão requisitar o auxílio da fôrça pública federal, estadual ou municipal, e recìprocamente, quando vítimas de embaraço ou desacato no exercício de suas funções, ou quando necessário à efetivação de medida prevista na legislação tributária, ainda que não se configure fato definido em lei como crime ou contravenção.
@@ -1569,6 +1806,18 @@
 
 ### 27.1 Certidões negativas
 
+**Cobrança baixa** · 9 questões de prova real · 1 inéditas
+
+**Banca / ano / quantidade**
+
+| Banca | Ano | Quantidade |
+|---|---|---|
+| CEBRASPE | 2025 | 3 |
+| CEBRASPE | 2024 | 2 |
+| CEBRASPE | 2022 | 2 |
+| CEBRASPE | 2021 | 1 |
+| CEBRASPE | 2026 | 1 |
+
 **Texto da lei**
 
 - Art. 203. · CTN A omissão de quaisquer dos requisitos previstos no artigo anterior, ou o erro a eles relativo, são causas de nulidade da inscrição e do processo de cobrança dela decorrente, mas a nulidade poderá ser sanada até a decisão de primeira instância, mediante substituição da certidão nula, devolvido ao sujeito passivo, acusado ou interessado o prazo para defesa, que somente poderá versar sobre a parte modificada.
@@ -1608,6 +1857,8 @@
 ## 28. Informações fiscais e sigilo fiscal
 
 ### 28 Informações fiscais e sigilo fiscal
+
+**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
 
 **Texto da lei**
 
