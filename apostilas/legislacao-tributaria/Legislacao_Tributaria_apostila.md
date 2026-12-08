@@ -1,28 +1,92 @@
 # Legislação Tributária do DF
 
+## Sumário
+
+🔴 1º nível: 25 a 37 questões · 🟡 2º nível: 13 a 24 · 🟢 3º nível: 0 a 12 (questões de prova real por assunto)
+
+- **[1. Legislação tributária básica do Distrito Federal](#1-legislação-tributária-básica-do-distrito-federal)**
+  - 🟢 [1.1 Lei Orgânica do Distrito Federal (Título IV - Da Tributação e do Orçamento do Distrito Federal)](#11-lei-orgânica-do-distrito-federal-título-iv---da-tributação-e-do-orçamento-do-distrito-federal) · 0
+- **[2. Lei Complementar Distrital nº 4/1994 e suas alterações (Código Tributário do Distrito Federal)](#2-lei-complementar-distrital-nº-41994-e-suas-alterações-código-tributário-do-distrito-federal)**
+  - 🟢 [2.1 Decreto-Lei nº 82/1966 (regula o Sistema Tributário do Distrito Federal)](#21-decreto-lei-nº-821966-regula-o-sistema-tributário-do-distrito-federal) · 0
+- **[3. Processo Administrativo Fiscal Contencioso e Voluntário do Distrito Federal (Lei Distrital nº 4.567/2011 e Decreto nº 33.269/2011)](#3-processo-administrativo-fiscal-contencioso-e-voluntário-do-distrito-federal-lei-distrital-nº-45672011-e-decreto-nº-332692011)**
+  - 🟢 [3 Processo Administrativo Fiscal Contencioso e Voluntário do Distrito Federal (Lei Distrital nº 4.567/2011 e Decreto nº 33.269/2011)](#3-processo-administrativo-fiscal-contencioso-e-voluntário-do-distrito-federal-lei-distrital-nº-45672011-e-decreto-nº-332692011) · 0
+- **[4. Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunic](#4-imposto-sobre-operações-relativas-à-circulação-de-mercadorias-e-sobre-prestações-de-serviços-de-transporte-interestadual-e-intermunicipal-e-de-comunic)**
+  - 🔴 [4.1 Lei Distrital nº 1.254/1996 e suas alterações (Lei do ICMS no DF)](#41-lei-distrital-nº-12541996-e-suas-alterações-lei-do-icms-no-df) · 28
+  - 🟢 [4.2 Lei Kandir (Lei Federal nº 87/1996 e suas alterações)](#42-lei-kandir-lei-federal-nº-871996-e-suas-alterações) · 2
+  - 🔴 [4.3 Lei Distrital nº 5.005/2012 e suas alterações (Regime Especial de tributação do ICMS nas operações realizadas por contribuinte industrial, atacadista e distribuidor)](#43-lei-distrital-nº-50052012-e-suas-alterações-regime-especial-de-tributação-do-icms-nas-operações-realizadas-por-contribuinte-industrial-atacadista-e-distribuidor) · 29
+  - 🟢 [4.4 Decreto Distrital nº 18.955/1997 e seus anexos e suas alterações (Regulamento do ICMS - RICMS)](#44-decreto-distrital-nº-189551997-e-seus-anexos-e-suas-alterações-regulamento-do-icms---ricms) · 0
+- **[5. Imposto Sobre Serviços de Qualquer Natureza (ISS)](#5-imposto-sobre-serviços-de-qualquer-natureza-iss)**
+  - 🟡 [5.1 Lei Complementar Federal nº 116/2003 e suas alterações (Lei do ISS)](#51-lei-complementar-federal-nº-1162003-e-suas-alterações-lei-do-iss) · 17
+  - 🟢 [5.2 Lei Complementar Federal nº 157/2016](#52-lei-complementar-federal-nº-1572016) · 0
+  - 🟢 [5.3 Lei Complementar Distrital nº 687/2003 e suas alterações](#53-lei-complementar-distrital-nº-6872003-e-suas-alterações) · 0
+  - 🟢 [5.4 Lei Complementar Distrital nº 937/2017 e suas alterações](#54-lei-complementar-distrital-nº-9372017-e-suas-alterações) · 0
+  - 🟢 [5.5 Decreto-Lei nº 82/1966 e suas alterações aplicável por força Art. 70, inciso II, da Lei Complementar Distrital nº 4/1994 e suas alterações](#55-decreto-lei-nº-821966-e-suas-alterações-aplicável-por-força-art-70-inciso-ii-da-lei-complementar-distrital-nº-41994-e-suas-alterações) · 1
+  - 🟢 [5.6 Decreto Distrital nº 25.508/2005 (regulamenta o Imposto sobre Serviços de qualquer natureza - ISS)](#56-decreto-distrital-nº-255082005-regulamenta-o-imposto-sobre-serviços-de-qualquer-natureza---iss) · 10
+- **[6. Decreto-Lei nº 82/1966 e suas alterações aplicável por força do Art](#6-decreto-lei-nº-821966-e-suas-alterações-aplicável-por-força-do-art)**
+  - 🟡 [6.1 Decreto Distrital nº 28.445/2007 (regulamenta o Imposto sobre a Propriedade Predial e Territorial Urbana - IPTU)](#61-decreto-distrital-nº-284452007-regulamenta-o-imposto-sobre-a-propriedade-predial-e-territorial-urbana---iptu) · 17
+- **[7. Imposto sobre a Propriedade de Veículos Automotores (IPVA)](#7-imposto-sobre-a-propriedade-de-veículos-automotores-ipva)**
+  - 🟢 [7.1 Lei Federal nº 7.431/1985 (institui no Distrito Federal, o imposto sobre a propriedade de veículos automotores)](#71-lei-federal-nº-74311985-institui-no-distrito-federal-o-imposto-sobre-a-propriedade-de-veículos-automotores) · 3
+  - 🟢 [7.2 Decreto Distrital nº 34.024/2012 (regulamenta a legislação do IPVA)](#72-decreto-distrital-nº-340242012-regulamenta-a-legislação-do-ipva) · 0
+- **[8. Imposto sobre Transmissão Causa Mortis e Doação de quaisquer Bens ou Direitos (ITCD)](#8-imposto-sobre-transmissão-causa-mortis-e-doação-de-quaisquer-bens-ou-direitos-itcd)**
+  - 🟢 [8.1 Lei Distrital nº 3.804/2006 e suas alterações (Lei do ITCD)](#81-lei-distrital-nº-38042006-e-suas-alterações-lei-do-itcd) · 12
+  - 🟢 [8.2 Decreto Distrital nº 34.982/2013 (regulamenta o ITCD)](#82-decreto-distrital-nº-349822013-regulamenta-o-itcd) · 0
+- **[9. Imposto sobre a Transmissão Inter Vivos de Bens Imóveis e de Direitos a eles relativos (ITBI)](#9-imposto-sobre-a-transmissão-inter-vivos-de-bens-imóveis-e-de-direitos-a-eles-relativos-itbi)**
+  - 🟡 [9.1 Lei Distrital nº 3.830/2006 e suas alterações (Lei do ITBI)](#91-lei-distrital-nº-38302006-e-suas-alterações-lei-do-itbi) · 13
+  - 🟢 [9.2 Decreto Distrital nº 27.576/2006 e suas alterações (regulamenta o ITBI)](#92-decreto-distrital-nº-275762006-e-suas-alterações-regulamenta-o-itbi) · 0
+- **[10. Taxa de Limpeza Pública (TLP): Lei Federal nº 6.945/1981 e suas alterações, Decreto-lei nº 82/1966 e suas alterações aplicável por força do Art](#10-taxa-de-limpeza-pública-tlp-lei-federal-nº-69451981-e-suas-alterações-decreto-lei-nº-821966-e-suas-alterações-aplicável-por-força-do-art)**
+  - 🟢 [10 Taxa de Limpeza Pública (TLP): Lei Federal nº 6.945/1981 e suas alterações, Decreto-lei nº 82/1966 e suas alterações aplicável por força do Art](#10-taxa-de-limpeza-pública-tlp-lei-federal-nº-69451981-e-suas-alterações-decreto-lei-nº-821966-e-suas-alterações-aplicável-por-força-do-art) · 0
+- **[11. Contribuição de Iluminação Pública (CIP)](#11-contribuição-de-iluminação-pública-cip)**
+  - 🟢 [11.1 Lei Distrital nº 673/2002 (Lei da CIP)](#111-lei-distrital-nº-6732002-lei-da-cip) · 0
+  - 🟢 [11.2 Decreto Distrital nº 23.499/2002 e suas alterações (regulamenta a CIP)](#112-decreto-distrital-nº-234992002-e-suas-alterações-regulamenta-a-cip) · 0
+- **[12. Contribuição de Melhoria (Decreto-Lei nº 82/1966 e suas alterações aplicável por força do Art](#12-contribuição-de-melhoria-decreto-lei-nº-821966-e-suas-alterações-aplicável-por-força-do-art)**
+  - 🟢 [12 Contribuição de Melhoria (Decreto-Lei nº 82/1966 e suas alterações aplicável por força do Art](#12-contribuição-de-melhoria-decreto-lei-nº-821966-e-suas-alterações-aplicável-por-força-do-art) · 0
+- **[13. Lei Complementar Distrital nº 833/2011 e suas alterações (Parcelamento de créditos de natureza tributária e não tributária de titularidade do Distrito](#13-lei-complementar-distrital-nº-8332011-e-suas-alterações-parcelamento-de-créditos-de-natureza-tributária-e-não-tributária-de-titularidade-do-distrito)**
+  - 🟢 [13 Lei Complementar Distrital nº 833/2011 e suas alterações (Parcelamento de créditos de natureza tributária e não tributária de titularidade do Distrito](#13-lei-complementar-distrital-nº-8332011-e-suas-alterações-parcelamento-de-créditos-de-natureza-tributária-e-não-tributária-de-titularidade-do-distrito) · 0
+- **[14. Lei Complementar Distrital nº 435/2001 (Atualização monetária dos créditos de natureza tributária e não tributária do Distrito Federal)](#14-lei-complementar-distrital-nº-4352001-atualização-monetária-dos-créditos-de-natureza-tributária-e-não-tributária-do-distrito-federal)**
+  - 🟢 [14 Lei Complementar Distrital nº 435/2001 (Atualização monetária dos créditos de natureza tributária e não tributária do Distrito Federal)](#14-lei-complementar-distrital-nº-4352001-atualização-monetária-dos-créditos-de-natureza-tributária-e-não-tributária-do-distrito-federal) · 0
+- **[15. Lei Complementar Federal nº 24/1975](#15-lei-complementar-federal-nº-241975)**
+  - 🟢 [15 Lei Complementar Federal nº 24/1975](#15-lei-complementar-federal-nº-241975) · 2
+- **[16. Lei Complementar Federal nº 160/2017](#16-lei-complementar-federal-nº-1602017)**
+  - 🟢 [16 Lei Complementar Federal nº 160/2017](#16-lei-complementar-federal-nº-1602017) · 1
+- **[17. Lei Distrital nº 6.225/2018](#17-lei-distrital-nº-62252018)**
+  - 🟢 [17 Lei Distrital nº 6.225/2018](#17-lei-distrital-nº-62252018) · 0
+- **[18. Decreto Distrital nº 39.753/2019](#18-decreto-distrital-nº-397532019)**
+  - 🟢 [18 Decreto Distrital nº 39.753/2019](#18-decreto-distrital-nº-397532019) · 0
+- **[19. Decreto Distrital nº 39.803/2019](#19-decreto-distrital-nº-398032019)**
+  - 🟢 [19 Decreto Distrital nº 39.803/2019](#19-decreto-distrital-nº-398032019) · 0
+- **[20. Decreto Distrital nº 39.828/2019](#20-decreto-distrital-nº-398282019)**
+  - 🟢 [20 Decreto Distrital nº 39.828/2019](#20-decreto-distrital-nº-398282019) · 0
+- **[21. Lei Complementar Federal nº 123/2006](#21-lei-complementar-federal-nº-1232006)**
+  - 🔴 [21 Lei Complementar Federal nº 123/2006](#21-lei-complementar-federal-nº-1232006) · 37
+- **[22. Legislação Diversa](#22-legislação-diversa)**
+  - 🟢 [22.1 Lei Complementar Distrital nº 53/1997 (Equipamento Emissor de Cupom Fiscal – ECF)](#221-lei-complementar-distrital-nº-531997-equipamento-emissor-de-cupom-fiscal-ecf) · 0
+  - 🟢 [22.2 Ajuste SINIEF nº 07/2005 (Nota Fiscal Eletrônica - NF-e)](#222-ajuste-sinief-nº-072005-nota-fiscal-eletrônica---nf-e) · 0
+  - 🟢 [22.3 Decreto Distrital nº 26.529/2006 e Portaria SEF nº 210/2006 (Livro Fiscal Eletrônico)](#223-decreto-distrital-nº-265292006-e-portaria-sef-nº-2102006-livro-fiscal-eletrônico) · 0
+  - 🟢 [22.4 Lei Federal nº 9.784/1999 e suas alterações, aplicável no Distrito Federal por força da Lei Distrital nº 2.834/2001 e suas alterações](#224-lei-federal-nº-97841999-e-suas-alterações-aplicável-no-distrito-federal-por-força-da-lei-distrital-nº-28342001-e-suas-alterações) · 0
+
 ## Assuntos mais cobrados
 
-| Assunto | Qtd | Banca / ano (quantidade) |
+| Assunto | Qtd | Ano (quantidade) |
 |---|---|---|
-| 21 Lei Complementar Federal nº 123/2006 | 37 | CEBRASPE 2024 (16); CEBRASPE 2023 (11); CEBRASPE 2025 (7); +1 outras |
-| 4.3 Lei Distrital nº 5.005/2012 e suas alterações (Regime Especial de tributação do ICMS nas operações realiza | 29 | CEBRASPE 2022 (10); CEBRASPE 2024 (5); CEBRASPE 2023 (5); +3 outras |
-| 4.1 Lei Distrital nº 1.254/1996 e suas alterações (Lei do ICMS no DF) | 28 | CEBRASPE 2022 (8); CEBRASPE 2021 (8); CEBRASPE 2024 (5); +3 outras |
-| 5.1 Lei Complementar Federal nº 116/2003 e suas alterações (Lei do ISS) | 17 | CEBRASPE 2025 (8); CEBRASPE 2026 (3); CEBRASPE 2023 (3); +1 outras |
-| 6.1 Decreto Distrital nº 28.445/2007 (regulamenta o Imposto sobre a Propriedade Predial e Territorial Urbana - | 17 | CEBRASPE 2022 (7); CEBRASPE 2024 (5); CEBRASPE 2021 (3); +1 outras |
-| 9.1 Lei Distrital nº 3.830/2006 e suas alterações (Lei do ITBI) | 13 | CEBRASPE 2024 (5); CEBRASPE 2021 (4); CEBRASPE 2022 (3); +1 outras |
-| 8.1 Lei Distrital nº 3.804/2006 e suas alterações (Lei do ITCD) | 12 | CEBRASPE 2025 (3); CEBRASPE 2021 (3); CEBRASPE 2026 (2); +3 outras |
-| 5.6 Decreto Distrital nº 25.508/2005 (regulamenta o Imposto sobre Serviços de qualquer natureza - ISS) | 10 | CEBRASPE 2024 (4); CEBRASPE 2023 (3); CEBRASPE 2021 (2); +1 outras |
-| 7.1 Lei Federal nº 7.431/1985 (institui no Distrito Federal, o imposto sobre a propriedade de veículos automot | 3 | CEBRASPE 2026 (1); CEBRASPE 2025 (1); CEBRASPE 2023 (1) |
-| 4.2 Lei Kandir (Lei Federal nº 87/1996 e suas alterações) | 2 | CEBRASPE 2023 (1); CEBRASPE 2024 (1) |
-| 15 Lei Complementar Federal nº 24/1975 | 2 | CEBRASPE 2024 (2) |
-| 5.5 Decreto-Lei nº 82/1966 e suas alterações aplicável por força Art. 70, inciso II, da Lei Complementar Distr | 1 | CEBRASPE 2024 (1) |
-| 16 Lei Complementar Federal nº 160/2017 | 1 | CEBRASPE 2025 (1) |
+| 🔴 21 Lei Complementar Federal nº 123/2006 | 37 | 2024 (16), 2023 (11), 2025 (7) +1 |
+| 🔴 4.3 Lei Distrital nº 5.005/2012 e suas alterações (Regime Especial de tributação do ICMS nas operações realiza | 29 | 2022 (10), 2024 (5), 2023 (5) +3 |
+| 🔴 4.1 Lei Distrital nº 1.254/1996 e suas alterações (Lei do ICMS no DF) | 28 | 2022 (8), 2021 (8), 2024 (5) +3 |
+| 🟡 5.1 Lei Complementar Federal nº 116/2003 e suas alterações (Lei do ISS) | 17 | 2025 (8), 2026 (3), 2023 (3) +1 |
+| 🟡 6.1 Decreto Distrital nº 28.445/2007 (regulamenta o Imposto sobre a Propriedade Predial e Territorial Urbana - | 17 | 2022 (7), 2024 (5), 2021 (3) +1 |
+| 🟡 9.1 Lei Distrital nº 3.830/2006 e suas alterações (Lei do ITBI) | 13 | 2024 (5), 2021 (4), 2022 (3) +1 |
+| 🟢 8.1 Lei Distrital nº 3.804/2006 e suas alterações (Lei do ITCD) | 12 | 2025 (3), 2021 (3), 2026 (2) +3 |
+| 🟢 5.6 Decreto Distrital nº 25.508/2005 (regulamenta o Imposto sobre Serviços de qualquer natureza - ISS) | 10 | 2024 (4), 2023 (3), 2021 (2) +1 |
+| 🟢 7.1 Lei Federal nº 7.431/1985 (institui no Distrito Federal, o imposto sobre a propriedade de veículos automot | 3 | 2026 (1), 2025 (1), 2023 (1) |
+| 🟢 4.2 Lei Kandir (Lei Federal nº 87/1996 e suas alterações) | 2 | 2023 (1), 2024 (1) |
+| 🟢 15 Lei Complementar Federal nº 24/1975 | 2 | 2024 (2) |
+| 🟢 5.5 Decreto-Lei nº 82/1966 e suas alterações aplicável por força Art. 70, inciso II, da Lei Complementar Distr | 1 | 2024 (1) |
+| 🟢 16 Lei Complementar Federal nº 160/2017 | 1 | 2025 (1) |
 
 ## 1. Legislação tributária básica do Distrito Federal
 
 ### 1.1 Lei Orgânica do Distrito Federal (Título IV - Da Tributação e do Orçamento do Distrito Federal)
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** contribuição previdenciária · noventa dias · contribuição · iluminação pública · fatura de consumo de energia elétrica · taxas · base de cálculo própria de impostos · específicos e divisíveis
 
@@ -97,7 +161,7 @@
 
 ### 2.1 Decreto-Lei nº 82/1966 (regula o Sistema Tributário do Distrito Federal)
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** obrigação principal · fato gerador · penalidade pecuniária · obrigação acessória · penalidade · consulta · sistema tributário do distrito federal · imposto predial e territorial urbano
 
@@ -170,7 +234,7 @@
 
 ### 3 Processo Administrativo Fiscal Contencioso e Voluntário do Distrito Federal (Lei Distrital nº 4.567/2011 e Decreto nº 33.269/2011)
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** via postal · suspeição · jurisdição contenciosa · voluntária · motivação · devido processo legal · públicos · sigilo
 
@@ -222,20 +286,20 @@
 
 ### 4.1 Lei Distrital nº 1.254/1996 e suas alterações (Lei do ICMS no DF)
 
-**Mais cobrado** · 28 questões de prova real · 0 inéditas
+🔴 **1º nível — cobrança alta** · 28 questões de prova real · 0 inéditas
 
 **Palavras-chave:** icms · lubrificantes · alíquota interestadual · base de cálculo · substituição tributária · consumidor final · alíquota interna · pessoa física
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2022 | 8 |
-| CEBRASPE | 2021 | 8 |
-| CEBRASPE | 2024 | 5 |
-| CEBRASPE | 2023 | 3 |
-| CEBRASPE | 2025 | 2 |
-| CEBRASPE | 2026 | 2 |
+| Ano | Quantidade |
+|---|---|
+| 2022 | 8 |
+| 2021 | 8 |
+| 2024 | 5 |
+| 2023 | 3 |
+| 2025 | 2 |
+| 2026 | 2 |
 
 **Texto da lei**
 
@@ -328,16 +392,16 @@
 
 ### 4.2 Lei Kandir (Lei Federal nº 87/1996 e suas alterações)
 
-**Cobrança baixa** · 2 questões de prova real · 8 inéditas
+🟢 **3º nível — cobrança baixa** · 2 questões de prova real · 8 inéditas
 
 **Palavras-chave:** habitualidade · icms · estados e do distrito federal · lei kandir · competência · livros, jornais e periódicos · importação de mercadoria · entrada física
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2023 | 1 |
-| CEBRASPE | 2024 | 1 |
+| Ano | Quantidade |
+|---|---|
+| 2023 | 1 |
+| 2024 | 1 |
 
 **Texto da lei**
 
@@ -407,20 +471,20 @@
 
 ### 4.3 Lei Distrital nº 5.005/2012 e suas alterações (Regime Especial de tributação do ICMS nas operações realizadas por contribuinte industrial, atacadista e distribuidor)
 
-**Mais cobrado** · 29 questões de prova real · 0 inéditas
+🔴 **1º nível — cobrança alta** · 29 questões de prova real · 0 inéditas
 
 **Palavras-chave:** icms · iluminação pública · contribuições sociais · cofins · contribuição de intervenção no domínio econômico · fatura de consumo de energia elétrica · sistemas de monitoramento · contribuição de iluminação pública
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2022 | 10 |
-| CEBRASPE | 2024 | 5 |
-| CEBRASPE | 2023 | 5 |
-| CEBRASPE | 2025 | 4 |
-| CEBRASPE | 2021 | 4 |
-| CEBRASPE | 2026 | 1 |
+| Ano | Quantidade |
+|---|---|
+| 2022 | 10 |
+| 2024 | 5 |
+| 2023 | 5 |
+| 2025 | 4 |
+| 2021 | 4 |
+| 2026 | 1 |
 
 **Texto da lei**
 
@@ -513,7 +577,7 @@
 
 ### 4.4 Decreto Distrital nº 18.955/1997 e seus anexos e suas alterações (Regulamento do ICMS - RICMS)
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** fato gerador · energia elétrica · petróleo · não incide · alimentação e bebidas · icms · estabelecimento · circulação de mercadorias
 
@@ -581,18 +645,18 @@
 
 ### 5.1 Lei Complementar Federal nº 116/2003 e suas alterações (Lei do ISS)
 
-**Mais cobrado** · 17 questões de prova real · 0 inéditas
+🟡 **2º nível — cobrança média** · 17 questões de prova real · 0 inéditas
 
 **Palavras-chave:** issqn · município · trabalhadores avulsos · exportações de serviços · execução de obra · estabelecimento do prestador · sede · base de cálculo
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2025 | 8 |
-| CEBRASPE | 2026 | 3 |
-| CEBRASPE | 2023 | 3 |
-| CEBRASPE | 2024 | 3 |
+| Ano | Quantidade |
+|---|---|
+| 2025 | 8 |
+| 2026 | 3 |
+| 2023 | 3 |
+| 2024 | 3 |
 
 **Texto da lei**
 
@@ -656,7 +720,7 @@
 
 ### 5.2 Lei Complementar Federal nº 157/2016
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** alíquota mínima · alíquota mínima do iss · 7.02 e 7.05 · 16.01 · benefícios tributários · lei municipal · tomador · câmara municipal
 
@@ -756,7 +820,7 @@
 
 ### 5.3 Lei Complementar Distrital nº 687/2003 e suas alterações
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** lei complementar federal · novas hipóteses de incidência · local da prestação · legislação distrital anterior · saneamento ambiental · locação de bens móveis · lista anexa · legislação tributária do iss
 
@@ -811,7 +875,7 @@
 
 ### 5.4 Lei Complementar Distrital nº 937/2017 e suas alterações
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** alíquota mínima · anexo único · estabelecimento prestador · restituição · local · lista de serviços · lei complementar federal nº 157/2016 · distrito federal
 
@@ -851,15 +915,15 @@
 
 ### 5.5 Decreto-Lei nº 82/1966 e suas alterações aplicável por força Art. 70, inciso II, da Lei Complementar Distrital nº 4/1994 e suas alterações
 
-**Cobrança baixa** · 1 questões de prova real · 9 inéditas
+🟢 **3º nível — cobrança baixa** · 1 questões de prova real · 9 inéditas
 
 **Palavras-chave:** imposto sobre serviços · lista anexa · fornecimento de mercadorias · alíquota diferenciada · procedência · município vizinho · profissional autônomo · estabelecimento fixo
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2024 | 1 |
+| Ano | Quantidade |
+|---|---|
+| 2024 | 1 |
 
 **Texto da lei**
 
@@ -923,18 +987,18 @@
 
 ### 5.6 Decreto Distrital nº 25.508/2005 (regulamenta o Imposto sobre Serviços de qualquer natureza - ISS)
 
-**Cobrança baixa** · 10 questões de prova real · 0 inéditas
+🟢 **3º nível — cobrança baixa** · 10 questões de prova real · 0 inéditas
 
 **Palavras-chave:** lei complementar · issqn · exportações de serviços · transporte intramunicipal · pessoas · alíquotas máximas e mínimas · serviço proveniente do exterior · prestação
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2024 | 4 |
-| CEBRASPE | 2023 | 3 |
-| CEBRASPE | 2021 | 2 |
-| CEBRASPE | 2022 | 1 |
+| Ano | Quantidade |
+|---|---|
+| 2024 | 4 |
+| 2023 | 3 |
+| 2021 | 2 |
+| 2022 | 1 |
 
 **Texto da lei**
 
@@ -988,18 +1052,18 @@
 
 ### 6.1 Decreto Distrital nº 28.445/2007 (regulamenta o Imposto sobre a Propriedade Predial e Territorial Urbana - IPTU)
 
-**Mais cobrado** · 17 questões de prova real · 0 inéditas
+🟡 **2º nível — cobrança média** · 17 questões de prova real · 0 inéditas
 
 **Palavras-chave:** iptu · base de cálculo · não cumulativo · fiscalização · cobrança · poder executivo · zona urbana · lei municipal
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2022 | 7 |
-| CEBRASPE | 2024 | 5 |
-| CEBRASPE | 2021 | 3 |
-| CEBRASPE | 2026 | 2 |
+| Ano | Quantidade |
+|---|---|
+| 2022 | 7 |
+| 2024 | 5 |
+| 2021 | 3 |
+| 2026 | 2 |
 
 **Texto da lei**
 
@@ -1088,17 +1152,17 @@
 
 ### 7.1 Lei Federal nº 7.431/1985 (institui no Distrito Federal, o imposto sobre a propriedade de veículos automotores)
 
-**Cobrança baixa** · 3 questões de prova real · 7 inéditas
+🟢 **3º nível — cobrança baixa** · 3 questões de prova real · 7 inéditas
 
 **Palavras-chave:** ipva · aeronaves agrícolas · embarcações · tratores e máquinas agrícolas · alíquotas diferenciadas · impacto ambiental · ec n.º 132/2023 · imposto
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2026 | 1 |
-| CEBRASPE | 2025 | 1 |
-| CEBRASPE | 2023 | 1 |
+| Ano | Quantidade |
+|---|---|
+| 2026 | 1 |
+| 2025 | 1 |
+| 2023 | 1 |
 
 **Texto da lei**
 
@@ -1158,7 +1222,7 @@
 
 ### 7.2 Decreto Distrital nº 34.024/2012 (regulamenta a legislação do IPVA)
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** veículo automotor · fato gerador · não incidência · ipva · posse legítima · contraprestação · registrado e licenciado · autoridades de trânsito
 
@@ -1230,20 +1294,20 @@
 
 ### 8.1 Lei Distrital nº 3.804/2006 e suas alterações (Lei do ITCD)
 
-**Cobrança média** · 12 questões de prova real · 0 inéditas
+🟢 **3º nível — cobrança baixa** · 12 questões de prova real · 0 inéditas
 
 **Palavras-chave:** itcmd · doação · progressivo · quinhão · causa mortis · senado federal · imposto municipal · herança
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2025 | 3 |
-| CEBRASPE | 2021 | 3 |
-| CEBRASPE | 2026 | 2 |
-| CEBRASPE | 2022 | 2 |
-| CEBRASPE | 2024 | 1 |
-| CEBRASPE | 2023 | 1 |
+| Ano | Quantidade |
+|---|---|
+| 2025 | 3 |
+| 2021 | 3 |
+| 2026 | 2 |
+| 2022 | 2 |
+| 2024 | 1 |
+| 2023 | 1 |
 
 **Texto da lei**
 
@@ -1288,7 +1352,7 @@
 
 ### 8.2 Decreto Distrital nº 34.982/2013 (regulamenta o ITCD)
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** doação · causa mortis · itcd · sucessão legítima ou testamentária · morte presumida · transferência onerosa · excesso não oneroso · patrimônio comum
 
@@ -1369,18 +1433,18 @@
 
 ### 9.1 Lei Distrital nº 3.830/2006 e suas alterações (Lei do ITBI)
 
-**Cobrança média** · 13 questões de prova real · 0 inéditas
+🟡 **2º nível — cobrança média** · 13 questões de prova real · 0 inéditas
 
 **Palavras-chave:** itbi · município · fato gerador · imóvel · alíquotas progressivas · valor venal · situação do bem · domicílio
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2024 | 5 |
-| CEBRASPE | 2021 | 4 |
-| CEBRASPE | 2022 | 3 |
-| CEBRASPE | 2026 | 1 |
+| Ano | Quantidade |
+|---|---|
+| 2024 | 5 |
+| 2021 | 4 |
+| 2022 | 3 |
+| 2026 | 1 |
 
 **Texto da lei**
 
@@ -1433,7 +1497,7 @@
 
 ### 9.2 Decreto Distrital nº 27.576/2006 e suas alterações (regulamenta o ITBI)
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** direitos reais · itbi · garantia · realização de capital · atividade preponderante · 24 meses · inter vivos · imóveis
 
@@ -1508,7 +1572,7 @@
 
 ### 10 Taxa de Limpeza Pública (TLP): Lei Federal nº 6.945/1981 e suas alterações, Decreto-lei nº 82/1966 e suas alterações aplicável por força do Art
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** taxa de limpeza pública · fato gerador · efetiva ou potencial · posto à disposição · destinação sanitária · lixo coletado · limpeza de vias · logradouros
 
@@ -1587,7 +1651,7 @@
 
 ### 11.1 Lei Distrital nº 673/2002 (Lei da CIP)
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** rateio · base de cálculo · concessionária · iluminação pública · vias e logradouros · distrito federal · contribuinte · proprietário
 
@@ -1624,7 +1688,7 @@
 
 ### 11.2 Decreto Distrital nº 23.499/2002 e suas alterações (regulamenta a CIP)
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** estados estrangeiros · eficientização · fato gerador · isenção · contribuição de iluminação pública · lei complementar distrital · vias e logradouros · distrito federal
 
@@ -1664,7 +1728,7 @@
 
 ### 12 Contribuição de Melhoria (Decreto-Lei nº 82/1966 e suas alterações aplicável por força do Art
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** contribuição de melhoria · zona beneficiada · programa extraordinário · menor interesse geral · proprietários · obras públicas · despesa realizada · memorial descritivo
 
@@ -1719,7 +1783,7 @@
 
 ### 13 Lei Complementar Distrital nº 833/2011 e suas alterações (Parcelamento de créditos de natureza tributária e não tributária de titularidade do Distrito
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** recuperação judicial · dívida ativa · créditos · 60 meses · parcelados · ação fiscal · sonegação, fraude ou conluio · parcela inicial mínima
 
@@ -1764,7 +1828,7 @@
 
 ### 14 Lei Complementar Distrital nº 435/2001 (Atualização monetária dos créditos de natureza tributária e não tributária do Distrito Federal)
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** inpc · secretário de fazenda e planejamento · taxa selic · ibge · 1° de janeiro · atualizados anualmente · doze meses · novembro
 
@@ -1804,15 +1868,15 @@
 
 ### 15 Lei Complementar Federal nº 24/1975
 
-**Cobrança baixa** · 2 questões de prova real · 8 inéditas
+🟢 **3º nível — cobrança baixa** · 2 questões de prova real · 8 inéditas
 
 **Palavras-chave:** convênios · confaz · ratificação tácita · decisão unânime · revogação total ou parcial · quatro quintos · maioria das unidades da federação · diário oficial da união
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2024 | 2 |
+| Ano | Quantidade |
+|---|---|
+| 2024 | 2 |
 
 **Texto da lei**
 
@@ -1917,15 +1981,15 @@
 
 ### 16 Lei Complementar Federal nº 160/2017
 
-**Cobrança baixa** · 1 questões de prova real · 9 inéditas
+🟢 **3º nível — cobrança baixa** · 1 questões de prova real · 9 inéditas
 
 **Palavras-chave:** remissão · crédito extemporâneo · benefícios fiscais · cinco regiões · publicação, registro e depósito · convalidada · restituição · créditos tributários
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2025 | 1 |
+| Ano | Quantidade |
+|---|---|
+| 2025 | 1 |
 
 **Texto da lei**
 
@@ -2033,7 +2097,7 @@
 
 ### 17 Lei Distrital nº 6.225/2018
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** desistência · remissão · 8 de agosto de 2017 · constituídos ou não · prévio convênio · embargos à execução fiscal · renúncia · custas
 
@@ -2078,7 +2142,7 @@
 
 ### 18 Decreto Distrital nº 39.753/2019
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** goiás · crédito outorgado · distrito federal · convênio icms 190/2017 · lei complementar federal · ampliação · benefícios fiscais · vedada apenas
 
@@ -2138,7 +2202,7 @@
 
 ### 19 Decreto Distrital nº 39.803/2019
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** emprega-df · carta de intenções · mato grosso do sul · importações do exterior · decreto · proimp-df · ato conjunto · secretários de estado
 
@@ -2208,7 +2272,7 @@
 
 ### 20 Decreto Distrital nº 39.828/2019
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** convênio icms 190/2017 · goiás · mato grosso · lc 160/2017 · benefícios fiscais · ampliação · redução · bertalha
 
@@ -2245,18 +2309,18 @@
 
 ### 21 Lei Complementar Federal nº 123/2006
 
-**Mais cobrado** · 37 questões de prova real · 5 inéditas
+🔴 **1º nível — cobrança alta** · 37 questões de prova real · 5 inéditas
 
 **Palavras-chave:** simples nacional · microempresa · empresa de pequeno porte · receita bruta · microempresas · pessoa jurídica · capital · empresário individual
 
 **Banca / ano / quantidade**
 
-| Banca | Ano | Quantidade |
-|---|---|---|
-| CEBRASPE | 2024 | 16 |
-| CEBRASPE | 2023 | 11 |
-| CEBRASPE | 2025 | 7 |
-| CEBRASPE | 2026 | 3 |
+| Ano | Quantidade |
+|---|---|
+| 2024 | 16 |
+| 2023 | 11 |
+| 2025 | 7 |
+| 2026 | 3 |
 
 **Texto da lei**
 
@@ -2346,7 +2410,7 @@
 
 ### 22.1 Lei Complementar Distrital nº 53/1997 (Equipamento Emissor de Cupom Fiscal – ECF)
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** próecf · crédito presumido do icms · venda ou revenda de bens a varejo · prestadoras de serviços · meio de emissão · manual · expressa autorização · equipamentos não autorizados
 
@@ -2399,7 +2463,7 @@
 
 ### 22.2 Ajuste SINIEF nº 07/2005 (Nota Fiscal Eletrônica - NF-e)
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** autorização de uso · arquivo digital · nf-e · transmitido eletronicamente · dolo, fraude, simulação · documento fiscal idôneo · formalmente regular · vantagem indevida
 
@@ -2422,7 +2486,7 @@
 
 ### 22.3 Decreto Distrital nº 26.529/2006 e Portaria SEF nº 210/2006 (Livro Fiscal Eletrônico)
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** arquivo digital · simples nacional · limite de receita bruta · livros fiscais · ato cotepe · cadastro fiscal · iniciado suas atividades · dispensados
 
@@ -2445,7 +2509,7 @@
 
 ### 22.4 Lei Federal nº 9.784/1999 e suas alterações, aplicável no Distrito Federal por força da Lei Distrital nº 2.834/2001 e suas alterações
 
-**Sem questão de prova real (só inéditas)** · 0 questões de prova real · 10 inéditas
+🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas
 
 **Palavras-chave:** poderes legislativo e judiciário · função administrativa · processo administrativo federal · autoridade · entidade · personalidade jurídica · poder de decisão · interesse geral
 
