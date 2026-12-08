@@ -327,7 +327,7 @@ const APOSTILAS = [
   "kb": 411,
   "url": "apostilas/legislacao-tributaria/Legislacao_Tributaria_apostila.pdf",
   "local": true
- }
+ },
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
 const APOSTILA_ALIAS = { 'auditoria tributaria df': 'Lei Distrital nº 4.717/2011 (reestrutura a Carreira de Auditoria Tributária do Distrito Federal)', 'redes': 'Redes de Computadores', 'direito constitucional': 'Constitucional', 'lingua portuguesa': 'Português', 'portugues': 'Português' };
