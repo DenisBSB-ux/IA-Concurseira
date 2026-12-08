@@ -3,7 +3,7 @@
 (edital SEEC-DF 2019) a partir da lista final de questões e dos textos de lei já carregados na plataforma (js/*-texto.js).
 Conteúdo = texto literal dos artigos mais cobrados + regras (📌), armadilhas (🪤) e macetes (💡) das resoluções; nada é inventado.
 Saída: apostilas/<slug>/<Nome>_apostila.pdf + .md ao lado e o botão em js/apostilas-dados.js (padrão da Lei 4.717: só PDF + botão).
-Uso: python3 tools/gerar_apostila_trib.py <lista_final.md> [dt|lt|todas]"""
+Uso: python3 tools/gerar_apostila_trib.py <lista_final.md> [dt|lt|todas|cp]   (cp = Contabilidade Pública, só com a lista dela)"""
 import re, os, sys, math, json, datetime, unicodedata, subprocess, collections
 from urllib.parse import quote
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); HOJE = datetime.date.today()
@@ -157,6 +157,11 @@ def render(ap, pdf, md):
         i0 = PAG.get('pIstart')
         if i0 and i0 <= c.getPageNumber() < i0 + ORIG_N: return
         c.saveState(); c.setFont('DJ', 8); c.setFillColor(CZ); c.drawCentredString(A4[0] / 2, 12 * mm, f'{ap["nome"]} — edital SEEC-DF · página {c.getPageNumber()} de {TOT[0] or "?"}'); c.restoreState()
+    def tabela_cp(tb):
+        n = len(tb['cab']); pesos = {3: [0.9, 1.1, 1.1], 2: [1, 1.6]}.get(n, [1.0] * n); cw = [170 * mm * p_ / sum(pesos) for p_ in pesos]
+        stc = ParagraphStyle('cel', parent=st['box'], fontSize=8.6, leading=12); stb = ParagraphStyle('celb', parent=stc, fontName='DJ-B', textColor=colors.white)
+        t = Table([[Paragraph(rich(c), stb) for c in tb['cab']]] + [[Paragraph(rich(c), stc) for c in l] for l in tb['linhas']], colWidths=cw, repeatRows=1)
+        t.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, 0), AZ), ('ROWBACKGROUNDS', (0, 1), (-1, -1), [colors.white, FUNDO]), ('GRID', (0, 0), (-1, -1), 0.4, BORDA), ('VALIGN', (0, 0), (-1, -1), 'TOP'), ('LEFTPADDING', (0, 0), (-1, -1), 5), ('RIGHTPADDING', (0, 0), (-1, -1), 5), ('TOPPADDING', (0, 0), (-1, -1), 4), ('BOTTOMPADDING', (0, 0), (-1, -1), 4)])); return t
     def caixa(rot, texto, cor):
         t = Table([[Paragraph(f'<b>{rot}</b> {rich(texto)}', st['box'])]], colWidths=[170 * mm])
         t.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, -1), cor), ('BOX', (0, 0), (-1, -1), 0.5, BORDA), ('LEFTPADDING', (0, 0), (-1, -1), 8), ('RIGHTPADDING', (0, 0), (-1, -1), 8), ('TOPPADDING', (0, 0), (-1, -1), 5), ('BOTTOMPADDING', (0, 0), (-1, -1), 5)])); return t
@@ -171,7 +176,7 @@ def render(ap, pdf, md):
     doc = Doc(pdf, pagesize=A4, leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=20 * mm, title=f'{ap["nome"]} — Apostila do edital SEEC-DF', author='IAC')
     doc.addPageTemplates([PageTemplate(id='p', frames=[Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id='f')], onPage=rodape)])
     def treino(x, md=False):       # link para o app (relativo ao PDF/.md): inicia só as questões do assunto
-        u = '../../index.html?treinar=' + quote(MATERIA_SITE + '||' + x['tema'], safe='')
+        u = '../../index.html?treinar=' + quote(ap.get('site', MATERIA_SITE) + '||' + x['tema'], safe='')
         return f'[🎯 Treinar este assunto]({u})' if md else f'<a href="{u}" color="#1f4e8c">➤ Treinar este assunto</a>'
     def pg(id_): return f'p. {PAG.get(id_, 0):>2}'
     def construir_E():
@@ -193,12 +198,13 @@ def render(ap, pdf, md):
             if not ss: continue
             E.append(Paragraph(f'<b>{link(c["id"], str(c["n"]) + ". " + rich(c["t"]))}</b>', st['sum']))
             E += [entrada(x) for x in ss]
+        E += [Spacer(1, 6), caixa('Como usar.', 'Estude o conteúdo do assunto, leia as regras que a banca cobra e resolva em seguida as questões do mesmo assunto (botão ➤ Treinar em cada assunto). Valores e prazos mudam por reforma: **confira o vigente** na fonte oficial antes da prova.', FUNDO)]
         if ap.get('rank'):
             E += [PageBreak(), Paragraph('Assuntos mais cobrados', st['h1']), Paragraph('Ordem pela pontuação (questões de prova real; as inéditas não entram). Estude primeiro o topo da lista.' + (f' Banca: {UN} (todas as questões).' if UN else ''), st['sel'])]
             dados = [[Paragraph(f'<b>{c}</b>', st['box']) for c in ('Assunto', 'Qtd', '▲ 24-26', ('Ano (quantidade)' if UN else 'Banca: ano (quantidade)'))]] + [[Paragraph(link(tid(x), rich(x['titulo'])[:100]) + f' <font size=7 color="#5b6577">{pg(tid(x))}</font>', st['box']), Paragraph(str(x['reais']), st['box']), Paragraph(str(x['recentes'] or '—'), st['box']), Paragraph(rich(resumo_bancas(x['bancas'], UN)), st['box'])] for x in ap['rank']]
             t = Table(dados, colWidths=[66 * mm, 13 * mm, 17 * mm, 74 * mm], repeatRows=1)
             t.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, 0), colors.HexColor('#dfe8f5')), ('GRID', (0, 0), (-1, -1), 0.4, BORDA), ('VALIGN', (0, 0), (-1, -1), 'TOP')] + [('BACKGROUND', (0, k + 1), (-1, k + 1), COR[x['lv']]) for k, x in enumerate(ap['rank'])])); E.append(t)
-        E += [Spacer(1, 8), caixa('Como usar.', 'Estude o texto da lei, leia as regras que a banca cobra e resolva em seguida as questões do mesmo assunto (botão ➤ Treinar em cada assunto). Valores e prazos mudam por reforma: **confira o vigente** na fonte oficial antes da prova.', FUNDO), PageBreak()]
+        E += [PageBreak()]
         if EXT:       # Parte I: páginas em branco aqui, substituídas pelas páginas do PDF de 04/09 no fim (pypdf)
             for k in range(1, ORIG_N + 1):
                 bl = [b for b, pgn in BLOCO_PAG.items() if pgn == k]
@@ -213,6 +219,13 @@ def render(ap, pdf, md):
             E += [anc(c['id']), h, Paragraph(f'Assunto {c["n"]} do edital · {link("sumario", "↑ sumário")}', st['sel'])]
             for s in c['secs']:
                 kt = KeepTogether([anc(s['id']), faixa(s['lv'], [Paragraph(f'<a name="{s["id"]}"/>{rich(s["titulo"])}', ParagraphStyle('h2c', parent=st['h2'], spaceBefore=0, spaceAfter=1)), Paragraph(f'<b>{s["nivel"]}</b>{"" if s["lv"] == 4 else " · " + str(s["reais"]) + " questões de prova real"}{" · <b>▲ " + str(s["recentes"]) + " de 2024–26</b>" if s["recentes"] else ""} · {s["ined"]} inéditas · {link("sumario", "↑ sumário")} · {treino(s)}', st['sel'])])]); E.append(kt)
+                for bq in s.get('blocos', []):      # conteúdo autoral por subtópico (Contabilidade Pública): texto, tabelas, macete e pegadinha
+                    E.append(Paragraph(rich(bq['titulo']), st['h3']))
+                    if bq.get('atualizado'): E.append(Paragraph(f'⚠️ <b>Atualizado em {bq["atualizado"]}:</b> {rich(bq.get("motivo", ""))}', st['txt']))
+                    for jj, x in enumerate(bq['lei']): E.append(Paragraph(('' if jj == 0 else '•&nbsp; ') + rich(destacar(x, s['chaves'])), st['txt'] if jj == 0 else ParagraphStyle('li', parent=st['txt'], leftIndent=10, firstLineIndent=-8)))
+                    for tb_ in bq.get('tabelas', []): E += [Paragraph(rich(tb_['titulo']), st['h3']), tabela_cp(tb_), Spacer(1, 4)]
+                    if bq.get('macete'): E += [caixa('Macete.', bq['macete'], colors.HexColor('#e8f5ee')), Spacer(1, 3)]
+                    if bq.get('peg'): E += [caixa('Pegadinha.', bq['peg'], PEG), Spacer(1, 3)]
                 if s['lei']:
                     E.append(Paragraph('Texto da lei', st['h3']))
                     for x in s['lei']: E.append(Paragraph(rich(x), ParagraphStyle('li', parent=st['txt'], leftIndent=8 if x.startswith('•') else 0)))
@@ -244,7 +257,11 @@ def render(ap, pdf, md):
     doc.build(construir_E()); TOT[0] = doc.page      # 1ª passagem: descobre a página de cada assunto e o total
     doc = Doc(pdf, pagesize=A4, leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=20 * mm, title=f'{ap["nome"]} — Apostila do edital SEEC-DF', author='IAC')
     doc.addPageTemplates([PageTemplate(id='p', frames=[Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id='f')], onPage=rodape)])
-    doc.build(construir_E())      # 2ª passagem: sumário e ranking com o número da página
+    for _k in range(3):      # 2ª passagem em diante: sumário e ranking com o nº da página; repete se o total de páginas mudar
+        doc = Doc(pdf, pagesize=A4, leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=20 * mm, title=f'{ap["nome"]} — Apostila do edital SEEC-DF', author='IAC')
+        doc.addPageTemplates([PageTemplate(id='p', frames=[Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id='f')], onPage=rodape)])
+        ant = TOT[0]; doc.build(construir_E()); TOT[0] = doc.page
+        if TOT[0] == ant: break
     if EXT:
         from pypdf import PdfReader, PdfWriter
         w = PdfWriter(clone_from=PdfReader(pdf)); o = PdfReader(ORIG04); i0 = PAG['pIstart'] - 1
@@ -279,6 +296,11 @@ def render(ap, pdf, md):
             L += [f'### {s["titulo"]}', '', f'{EM[s["lv"]]} **{s["nivel"]}**{"" if s["lv"] == 4 else " · " + str(s["reais"]) + " questões de prova real"}{" · ▲ " + str(s["recentes"]) + " de 2024–26" if s["recentes"] else ""} · {s["ined"]} inéditas · {treino(s, True)}', '']
             if s['chaves']: L += ['**Palavras-chave:** ' + ' · '.join(s['chaves']), '']
             if s['bancas']: L += ['**Banca / ano / quantidade**', '', '| ' + ' | '.join(['Ano', 'Quantidade'] if un_ else ['Banca', 'Anos (quantidade)']) + ' |', '|---|---|'] + ['| ' + ' | '.join(l) + ' |' for l in tabela_bancas(s, un_)] + ['']
+            for bq in s.get('blocos', []):
+                L += [f'**{plano(bq["titulo"])}**', ''] + ([f'⚠️ **Atualizado em {bq["atualizado"]}:** {plano(bq.get("motivo", ""))}', ''] if bq.get('atualizado') else []) + [f'- {plano(x)}' for x in bq['lei']] + ['']
+                for tb_ in bq.get('tabelas', []): L += [f'**{plano(tb_["titulo"])}**', '', '| ' + ' | '.join(tb_['cab']) + ' |', '|' + '---|' * len(tb_['cab'])] + ['| ' + ' | '.join(plano(x) for x in l) + ' |' for l in tb_['linhas']] + ['']
+                if bq.get('macete'): L += [f'> Macete: {plano(bq["macete"])}', '']
+                if bq.get('peg'): L += [f'> Pegadinha: {plano(bq["peg"])}', '']
             if s['lei']: L += ['**Texto da lei**', ''] + [('  - ' + plano(x[1:].strip()) if x.startswith('•') else '- ' + plano(x)) for x in s['lei']] + ['']
             elif s.get('aviso'): L += [f'> Atenção: {plano(s["aviso"])}', '']
             if s['pontos']: L += ['**O que a banca cobra**', ''] + [f'- {plano(x)}' for x in s['pontos']] + ['']
@@ -287,7 +309,38 @@ def render(ap, pdf, md):
     open(md, 'w', encoding='utf-8').write('\n'.join(L))
 FONTES_BASE = ['Textos das leis consolidados e carregados na plataforma (Planalto, Senado e SINJ-DF); o dispositivo citado em cada tópico vem desse texto.',
                'Resoluções das questões da lista de D.Tributário (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete).']
+def construir_cp():       # Contabilidade Pública: conteúdo autoral de tools/apostila_cp_dados.py + estatística das questões da lista
+    import importlib.util
+    sp = importlib.util.spec_from_file_location('cpd', os.path.join(RAIZ, 'tools', 'apostila_cp_dados.py')); d = importlib.util.module_from_spec(sp); sp.loader.exec_module(d)
+    HJ = HOJE.strftime('%d/%m/%Y'); por = collections.OrderedDict(); caps = collections.OrderedDict()
+    for q in Q: por.setdefault(q['ass'].split(' ')[0], []).append(q)
+    for n_, t_, fs in d.EDITAL:
+        qs = por.get(n_, [])
+        if not qs: continue
+        rot = f'{n_} {t_}'; cn = int(n_.split('.')[0]); ct = t_.split(':')[0] if ('.' in n_ and ':' in t_) else t_
+        sec = secao(rot, qs, 0, {}, 0, 8); sec['nivel'] = None; sec['sem_texto'] = False; sec['blocos'] = []
+        for f in fs:
+            k, _, sj = f.partition(':'); sel = [int(x) for x in sj.split(',')] if sj else None
+            for j, b in enumerate(d.F[k]['secs']):
+                if sel is not None and j not in sel: continue
+                bq = dict(titulo=b['titulo'], lei=b['lei'], tabelas=b.get('tabelas', []), macete=b.get('macete'), peg=b.get('peg'))
+                try:
+                    if (HOJE - datetime.date.fromisoformat(b['atualizado'])).days <= 90: bq.update(atualizado=b['atualizado'].split('-')[2] + '/' + b['atualizado'].split('-')[1] + '/' + b['atualizado'].split('-')[0], motivo=b.get('motivo', ''))
+                except Exception: pass
+                sec['blocos'].append(bq)
+        caps.setdefault(cn, dict(n=cn, t=ct, secs=[]))['secs'].append(sec)
+    todas = [x for c in caps.values() for x in c['secs']]; leg = niveis(todas)
+    for k, x in enumerate(todas): x['id'] = f'scp{k}'
+    for c in caps.values(): c['id'] = f'ccp{c["n"]}'
+    rank = sorted([x for x in todas if x['reais']], key=lambda x: -x['score'])
+    intro = ['Organizada pelos itens e subitens do edital de **Contabilidade Pública** (SEEC-DF 2019). Cada assunto traz o **resumo** da norma, tabelas de consulta, **palavras-chave**, os **pontos mais cobrados (★)**, a **pegadinha**, o **macete** e a estatística **Banca / ano / quantidade** das questões de prova real.']
+    fontes = ['MCASP (Manual de Contabilidade Aplicada ao Setor Público), STN/Tesouro Transparente; NBC TSP (Estrutura Conceitual, 01, 03, 07, 08, 11, 12 e demais), CFC; Lei 4.320/1964 e LRF (LC 101/2000), Planalto.',
+              f'Conferência em {HJ}: MCASP 11ª edição (Portaria Conjunta STN/SOF 26/2024, Parte I aplicada desde 1/1/2025) confirmada em fonte oficial; não foi possível confirmar se há edição mais nova. NBC TSP 34 (custos, em vigor desde 1/1/2024), conforme CFC.',
+              'ATENÇÃO: em março de 2026 o CFC publicou 30 normas NBC TSP revisadas (R1, alinhadas ao Ipsasb), entre elas as NBC TSP 3, 4, 5, 6 e 8 a 33, além da NBC TSP 37 (ativo imobilizado). A página do CFC não informa a data de vigência nem o que mudou: o conteúdo desta apostila segue as versões anteriores e **deve ser conferido** nos textos R1 (cfc.org.br) antes da prova.',
+              f'Resoluções das {len(Q)} questões da lista de Contabilidade Pública (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete). Conferência das normas em {HJ}; confira sempre a edição vigente antes da prova.']
+    return dict(nome='Contabilidade Pública', materia='Contabilidade Pública', site='Contabilidade Pública', sub='MCASP, NBC TSP, Lei 4.320/1964 e LRF, pelos itens do edital', intro=intro, rank=rank, leg=leg, caps=[caps[k] for k in sorted(caps)], fontes=fontes), 'contabilidade-publica', 'Contabilidade_Publica_apostila'
 def construir(cod):
+    if cod == 'cp': return construir_cp()
     if cod == 'dt':
         mat, cob = 'Direito Tributário', set(); nome = 'Direito Tributário'; slug = 'd-tributario'; arq = 'Direito_Tributario_apostila'
         sub = 'Apostila completa: a apostila de estudo ativo de 04/09 (Parte I, sem alteração) e os itens do edital que ela não cobre (Parte II): CTN, fontes, crédito tributário, lançamento, garantias, administração e dívida ativa'
@@ -327,20 +380,20 @@ def niveis(todas):         # nível 1/2/3 pela amplitude (mín–máx) da pontua
 def fmt(v): return str(int(v)) if float(v).is_integer() else f'{v:.1f}'.replace('.', ',')
 def faixas_txt(lg):       # texto das 3 faixas de pontuação
     a, b = math.ceil(lg['c2'] * 2) / 2, math.ceil(lg['c1'] * 2) / 2; return (f'{fmt(b)} a {fmt(lg["hi"])} pts', f'{fmt(a)} a {fmt(b - .5)} pts', f'{fmt(lg["lo"])} a {fmt(a - .5)} pts')
-def publicar(slug, arq, nome, titulo_botao):
+def publicar(slug, arq, nome, titulo_botao, materia='D.Tributário'):
     pdf = f'apostilas/{slug}/{arq}.pdf'; kb = round(os.path.getsize(os.path.join(RAIZ, pdf)) / 1024)
     ap = os.path.join(RAIZ, 'js', 'apostilas-dados.js'); a = open(ap, encoding='utf-8').read()
-    for velho in ANTIGOS: a = re.sub(r' \{\s*"m": "D\.Tributário",\s*"t": "[^"]*",\s*"id": "[^"]*",\s*"kb": \d+,\s*"url": "%s",\s*"local": true\s*\},?\n' % re.escape(velho), '', a)
-    reg = {"m": "D.Tributário", "t": titulo_botao, "id": "", "kb": kb, "url": pdf, "local": True}
+    for velho in ANTIGOS: a = re.sub(r' \{\s*"m": "%s",\s*"t": "[^"]*",\s*"id": "[^"]*",\s*"kb": \d+,\s*"url": "%s",\s*"local": true\s*\},?\n' % (re.escape(materia), re.escape(velho)), '', a)
+    reg = {"m": materia, "t": titulo_botao, "id": "", "kb": kb, "url": pdf, "local": True}
     bloco = ' ' + json.dumps(reg, ensure_ascii=False, indent=1).replace('\n', '\n ')
-    if pdf in a: a = re.sub(r' \{\s*"m": "D\.Tributário",\s*"t": "[^"]*",\s*"id": "",\s*"kb": \d+,\s*"url": "%s",\s*"local": true\s*\},?\n' % re.escape(pdf), lambda _m: bloco + ',\n', a, count=1)
+    if pdf in a: a = re.sub(r' \{\s*"m": "%s",\s*"t": "[^"]*",\s*"id": "",\s*"kb": \d+,\s*"url": "%s",\s*"local": true\s*\},?\n' % (re.escape(materia), re.escape(pdf)), lambda _m: bloco + ',\n', a, count=1)
     else: a = re.sub(r',?\s*\n\];\n', lambda _m: ',\n' + bloco + '\n];\n', a, count=1)
     open(ap, 'w', encoding='utf-8').write(a); return kb
 ANTIGOS = ['apostilas/d-tributario/Direito_Tributario_itens_complementares.pdf', 'apostilas/d-tributario/Direito_e_Legislacao_Tributaria_apostila.pdf', 'apostilas/d-tributario-direito-tributario-04-09.pdf']      # botões que esta geração substitui
 for cod in (['dt', 'lt'] if QUAL in ('todas', 'uni') else [QUAL]):
     ap, slug, arq = construir(cod); os.makedirs(os.path.join(RAIZ, 'apostilas', slug), exist_ok=True)
     pdf = os.path.join(RAIZ, 'apostilas', slug, arq + '.pdf'); render(ap, pdf, pdf[:-4] + '.md')
-    kb = publicar(slug, arq, ap['nome'], ap['nome'] + (' — apostila completa (04/09 + itens complementares)' if cod == 'dt' else ' — apostila por itens do edital'))
+    kb = publicar(slug, arq, ap['nome'], ap['nome'] + (' — apostila completa (04/09 + itens complementares)' if cod == 'dt' else ' — apostila por itens do edital (SEEC-DF)' if cod == 'cp' else ' — apostila por itens do edital'), ap['materia'] if cod == 'cp' else 'D.Tributário')
     print(cod, '| capítulos', len(ap['caps']), '| seções', sum(len(c['secs']) for c in ap['caps']), '| PDF', kb, 'KB')
 for velho in ['apostilas/d-tributario/Direito_Tributario_itens_complementares', 'apostilas/d-tributario/Direito_e_Legislacao_Tributaria_apostila']:      # arquivos das versões anteriores, substituídos
     for ext in ('.pdf', '.md'):
