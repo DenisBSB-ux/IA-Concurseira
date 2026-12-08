@@ -305,6 +305,7 @@ const LEI_FONTES = {
   'Lei 1.254':{ arquivo:'js/l1254-texto.js', global:'L1254_TEXTO', titulo:'Lei Distrital 1.254/1996 · ICMS no Distrito Federal (texto compilado do SINJ-DF)', max:83 },
   'Lei 5.005':{ arquivo:'js/l5005-texto.js', global:'L5005_TEXTO', titulo:'Lei Distrital 5.005/2012 · Sistemática especial de apuração do ICMS (texto compilado do SINJ-DF)', max:11 },
   'Lei 3.804':{ arquivo:'js/l3804-texto.js', global:'L3804_TEXTO', titulo:'Lei Distrital 3.804/2006 · ITCD no Distrito Federal (texto compilado do SINJ-DF)', max:13 },
+  'Decreto 23.499':{ arquivo:'js/d23499-texto.js', global:'D23499_TEXTO', titulo:'Decreto Distrital 23.499/2002 · Regulamento da CIP (arts. 1º a 3º-A e 8º; compilação não oficial, conferir o texto vigente no SINJ-DF)', max:8 },
   'Lei 9.430':{ arquivo:'js/l9430-texto.js', global:'L9430_TEXTO', titulo:'Lei 9.430/1996', max:88 },
   'Decreto-lei 2.848':{ arquivo:'js/cp-texto.js', global:'CP_TEXTO', titulo:'Código Penal · Decreto-Lei 2.848/1940 (texto consolidado: Legislação Federal do Senado; conferir o oficial)', max:361 },
   'Decreto-lei 1.598':{ arquivo:'js/del1598-texto.js', global:'DEL1598_TEXTO', titulo:'Decreto-Lei 1.598/1977 · Lucro real', max:67 },
