@@ -292,7 +292,7 @@ def render(ap, pdf, md):
             if s.get('peg'): L += [f'> Pegadinha: {plano(s["peg"])}', '']
     open(md, 'w', encoding='utf-8').write('\n'.join(L))
 FONTES_BASE = ['Textos das leis consolidados e carregados na plataforma (Planalto, Senado e SINJ-DF); o dispositivo citado em cada tópico vem desse texto.',
-               'Resoluções das 1.472 questões da lista de D.Tributário (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete).']
+               'Resoluções das questões da lista de D.Tributário (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete).']
 def construir(cod):
     if cod == 'dt':
         mat, cob = 'Direito Tributário', set(); nome = 'Direito Tributário'; slug = 'd-tributario'; arq = 'Direito_Tributario_apostila'
@@ -322,7 +322,7 @@ def construir(cod):
     for k, x in enumerate(todas): x['id'] = f's{cod}{k}'
     for c in caps.values(): c['id'] = f'c{cod}{c["n"]}'
     rank = sorted([x for x in todas if x['reais']], key=lambda x: -x['score'])
-    return dict(nome=nome, materia=mat, sub=sub, intro=intro, rank=rank, leg=leg, caps=[caps[k] for k in sorted(caps)], fontes=FONTES_BASE + (['Texto consolidado dos tributos distritais: SINJ-DF (sinj.df.gov.br), sem as redações revogadas.'] if cod == 'lt' else ['Código Tributário Nacional (Lei 5.172/1966) e Constituição Federal, texto consolidado (Planalto e Senado).'])), slug, arq
+    return dict(nome=nome, materia=mat, sub=sub, intro=intro, rank=rank, leg=leg, caps=[caps[k] for k in sorted(caps)], fontes=FONTES_BASE[:1] + ['Resoluções das questões da lista de D.Tributário classificadas nos itens da Legislação Tributária do edital (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete).'] * (cod == 'lt') + FONTES_BASE[1:] * (cod != 'lt') + (['Texto consolidado dos tributos distritais: SINJ-DF (sinj.df.gov.br), sem as redações revogadas.'] if cod == 'lt' else ['Código Tributário Nacional (Lei 5.172/1966) e Constituição Federal, texto consolidado (Planalto e Senado).'])), slug, arq
 def niveis(todas):         # nível 1/2/3 pela amplitude (mín–máx) da pontuação, em 3 faixas iguais (banca-alvo = 1 ponto; demais = 0,5)
     lo = min(x['score'] for x in todas); hi = max(x['score'] for x in todas); t = (hi - lo) / 3; c1, c2 = hi - t, lo + t
     NOM = {1: '1º nível — cobrança alta', 2: '2º nível — cobrança média', 3: '3º nível — cobrança baixa'}
