@@ -42,7 +42,8 @@ for b in bl:
                 nm, _, nums = p.rpartition(':')
                 for x in re.split(r'[,\s]+', nums.strip()):
                     if x: arts.append((sigla(nm), x))
-    Q.append(dict(ass=a, arts=arts, pt=[x for x in lin('📌') if x], peg=[x for x in lin('🪤') if x], mac=[x for x in lin('💡') if x], **banca_ano(b)))
+    chaves = [re.sub(r'\*\*', '', k).strip() for l in lin('🔑') for k in l.split('·')]
+    Q.append(dict(ass=a, chaves=[k for k in chaves if k], arts=arts, pt=[x for x in lin('📌') if x], peg=[x for x in lin('🪤') if x], mac=[x for x in lin('💡') if x], **banca_ano(b)))
 def rotula(m, itens):         # assunto -> (item, folha)
     d = {}
     for n, t, ss in itens:
@@ -70,6 +71,15 @@ def dedup(xs, lim, tam=240):
         if len(x) <= tam: out.append(x)
         if len(out) >= lim: break
     return out
+PARADAS = set('de da do das dos a o e em para por com sem ao aos que ou um uma na no nas nos'.split())
+def mais_repetidos(xs):       # ordena pela frequência da regra entre as questões (a mais cobrada primeiro)
+    ks = [set(norm(re.sub(r'==|~~|\*\*', '', x)).split()) - PARADAS for x in xs]
+    pes = [sum(1 for k2 in ks if len(k & k2) / max(1, len(k | k2)) > .5) for k in ks]
+    return [x for _, _, x in sorted(zip([-p for p in pes], range(len(xs)), xs))]
+def destacar(txt, chaves):    # marca ==palavra-chave== no texto da lei (só marcação; o texto não muda)
+    for k in chaves:
+        txt = re.sub(r'(?<![\w=])(%s)(?![\w=])' % re.escape(k), r'==\1==', txt, flags=re.I)
+    return txt
 def secao(rot, qs, kart, tx, cap=1100, npts=8):
     cont = collections.Counter(a for q in qs for a in q['arts'])
     lei = []; usados = 0
@@ -81,9 +91,13 @@ def secao(rot, qs, kart, tx, cap=1100, npts=8):
             if sum(len(x) for x in ls) + len(l) > cap: ls.append('(…) trecho; veja o artigo completo no ⚖️ da questão.'); break
             ls.append(l)
         lei.append(re.sub(r'^(Art\.\s*[\w\-º\.]+?\.?)(\s)', r'**\1** · ' + sg + r'\2', ls[0], count=1)); lei += ['• ' + l for l in ls[1:]]; usados += 1
-    pontos = dedup([x for q in qs for x in q['pt']], npts)
+    cc = collections.Counter(k.lower() for q in qs for k in q['chaves'] if len(k) >= 4 and norm(k) not in PARADAS)
+    chaves = [k for k, _ in cc.most_common(8)]
+    lei = [destacar(l, chaves) if not l.startswith('(…)') else l for l in lei]
+    pontos = dedup(mais_repetidos([x for q in qs for x in q['pt']]), npts)
+    pontos = [('★ ' if i < 3 else '') + x for i, x in enumerate(pontos)]
     reais = [q for q in qs if not q['ined']]; cb = collections.Counter((q['banca'], q['ano']) for q in reais)
-    s = dict(titulo=rot, lei=lei, pontos=pontos, sem_texto=not lei, n=len(qs), reais=len(reais), ined=len(qs) - len(reais), bancas=cb.most_common())
+    s = dict(chaves=chaves, titulo=rot, lei=lei, pontos=pontos, sem_texto=not lei, n=len(qs), reais=len(reais), ined=len(qs) - len(reais), bancas=cb.most_common())
     pg = dedup([x for q in qs for x in q['peg']], 2, 200); mc = dedup([x for q in qs for x in q['mac']], 2, 120)
     if pg: s['peg'] = ' '.join(pg)
     if mc: s['macete'] = ' '.join(mc)
@@ -150,12 +164,13 @@ def render(ap, pdf, md):
                 E.append(Paragraph('Texto da lei', st['h3']))
                 for x in s['lei']: E.append(Paragraph(rich(x), ParagraphStyle('li', parent=st['txt'], leftIndent=8 if x.startswith('•') else 0)))
             elif s.get('aviso'): E.append(caixa('Atenção.', s['aviso'], PEG))
+            if s['chaves']: E += [Spacer(1, 2), caixa('Palavras-chave.', ' · '.join('==' + k + '==' for k in s['chaves']), colors.HexColor('#fffbe6'))]
             if s['bancas']:
                 E.append(Paragraph('Banca / ano / quantidade', st['h3']))
                 tb = Table([[Paragraph('<b>Banca</b>', st['box']), Paragraph('<b>Ano</b>', st['box']), Paragraph('<b>Quantidade</b>', st['box'])]] + [[Paragraph(c, st['box']) for c in l] for l in tabela_bancas(s)], colWidths=[90 * mm, 30 * mm, 30 * mm], hAlign='LEFT')
                 tb.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, 0), colors.HexColor('#dfe8f5')), ('GRID', (0, 0), (-1, -1), 0.4, BORDA)])); E.append(tb)
             if s['pontos']:
-                E.append(Paragraph('O que a banca cobra', st['h3']))
+                E.append(Paragraph('O que a banca cobra <font size=8 color="#5b6577">(★ = pontos mais repetidos nas questões)</font>', st['h3']))
                 for x in s['pontos']: E.append(Paragraph('•&nbsp; ' + rich(x), ParagraphStyle('li2', parent=st['txt'], leftIndent=10, firstLineIndent=-8)))
             if s.get('macete'): E += [Spacer(1, 3), caixa('Macete.', s['macete'], colors.HexColor('#e8f5ee'))]
             if s.get('peg'): E += [Spacer(1, 3), caixa('Pegadinha.', s['peg'], PEG)]
@@ -168,6 +183,7 @@ def render(ap, pdf, md):
         L += [f'## {c["n"]}. {c["t"]}', '']
         for s in c['secs']:
             L += [f'### {s["titulo"]}', '', f'**{s["nivel"]}** · {s["reais"]} questões de prova real · {s["ined"]} inéditas', '']
+            if s['chaves']: L += ['**Palavras-chave:** ' + ' · '.join(s['chaves']), '']
             if s['bancas']: L += ['**Banca / ano / quantidade**', '', '| Banca | Ano | Quantidade |', '|---|---|---|'] + ['| ' + ' | '.join(l) + ' |' for l in tabela_bancas(s)] + ['']
             if s['lei']: L += ['**Texto da lei**', ''] + [('  - ' + plano(x[1:].strip()) if x.startswith('•') else '- ' + plano(x)) for x in s['lei']] + ['']
             elif s.get('aviso'): L += [f'> Atenção: {plano(s["aviso"])}', '']
