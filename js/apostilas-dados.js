@@ -322,18 +322,10 @@ const APOSTILAS = [
  },
  {
   "m": "D.Tributário",
-  "t": "Direito Tributário — itens complementares — apostila por itens do edital",
+  "t": "Direito Tributário e Legislação Tributária — apostila por itens do edital",
   "id": "",
-  "kb": 310,
-  "url": "apostilas/d-tributario/Direito_Tributario_itens_complementares.pdf",
-  "local": true
- },
- {
-  "m": "D.Tributário",
-  "t": "Legislação Tributária do DF — apostila por itens do edital",
-  "id": "",
-  "kb": 385,
-  "url": "apostilas/legislacao-tributaria/Legislacao_Tributaria_apostila.pdf",
+  "kb": 692,
+  "url": "apostilas/d-tributario/Direito_e_Legislacao_Tributaria_apostila.pdf",
   "local": true
  },
 ];
