@@ -152,17 +152,11 @@ def render(ap, pdf, md):
     def rich(t):
         t = t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
         t = re.sub(r'==(.+?)==', r'<b><font backColor="#fff3b0">\1</font></b>', t); t = re.sub(r'~~(.+?)~~', r'<u>\1</u>', t); return re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t)
-    class Num(rl_canvas.Canvas):
-        def __init__(s, *a, **k): rl_canvas.Canvas.__init__(s, *a, **k); s._p = []
-        def showPage(s): s._p.append(dict(s.__dict__)); s._startPage()
-        def save(s):
-            n = len(s._p)
-            for p in s._p:
-                s.__dict__.update(p)
-                i0 = PAG.get('pIstart')
-                if i0 and i0 <= s._pageNumber < i0 + ORIG_N: rl_canvas.Canvas.showPage(s); continue
-                s.setFont('DJ', 8); s.setFillColor(CZ); s.drawCentredString(A4[0] / 2, 12 * mm, f'{ap["nome"]} — edital SEEC-DF · página {s._pageNumber} de {n}'); rl_canvas.Canvas.showPage(s)
-            rl_canvas.Canvas.save(s)
+    TOT = [0]      # total de páginas (vem da 1ª passagem). Canvas comum: o canvas "numerado" (showPage adiado) fazia todos os links internos apontarem para a página 1
+    def rodape(c, d):
+        i0 = PAG.get('pIstart')
+        if i0 and i0 <= c.getPageNumber() < i0 + ORIG_N: return
+        c.saveState(); c.setFont('DJ', 8); c.setFillColor(CZ); c.drawCentredString(A4[0] / 2, 12 * mm, f'{ap["nome"]} — edital SEEC-DF · página {c.getPageNumber()} de {TOT[0] or "?"}'); c.restoreState()
     def caixa(rot, texto, cor):
         t = Table([[Paragraph(f'<b>{rot}</b> {rich(texto)}', st['box'])]], colWidths=[170 * mm])
         t.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, -1), cor), ('BOX', (0, 0), (-1, -1), 0.5, BORDA), ('LEFTPADDING', (0, 0), (-1, -1), 8), ('RIGHTPADDING', (0, 0), (-1, -1), 8), ('TOPPADDING', (0, 0), (-1, -1), 5), ('BOTTOMPADDING', (0, 0), (-1, -1), 5)])); return t
@@ -175,7 +169,7 @@ def render(ap, pdf, md):
             a = getattr(f, 'anc', None)
             if a: PAG[a] = self.page
     doc = Doc(pdf, pagesize=A4, leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=20 * mm, title=f'{ap["nome"]} — Apostila do edital SEEC-DF', author='IAC')
-    doc.addPageTemplates([PageTemplate(id='p', frames=[Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id='f')])])
+    doc.addPageTemplates([PageTemplate(id='p', frames=[Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id='f')], onPage=rodape)])
     def treino(x, md=False):       # link para o app (relativo ao PDF/.md): inicia só as questões do assunto
         u = '../../index.html?treinar=' + quote(MATERIA_SITE + '||' + x['tema'], safe='')
         return f'[🎯 Treinar este assunto]({u})' if md else f'<a href="{u}" color="#1f4e8c">➤ Treinar este assunto</a>'
@@ -247,10 +241,10 @@ def render(ap, pdf, md):
                 E += [faixa(1, bl), Spacer(1, 3)]
         E += [PageBreak(), Paragraph('Fontes', st['h1']), Spacer(1, 6)] + [Paragraph('•&nbsp; ' + rich(f), st['txt']) for f in ap['fontes']]
         return E
-    doc.build(construir_E(), canvasmaker=Num)      # 1ª passagem: descobre a página de cada assunto
+    doc.build(construir_E()); TOT[0] = doc.page      # 1ª passagem: descobre a página de cada assunto e o total
     doc = Doc(pdf, pagesize=A4, leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=20 * mm, title=f'{ap["nome"]} — Apostila do edital SEEC-DF', author='IAC')
-    doc.addPageTemplates([PageTemplate(id='p', frames=[Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id='f')])])
-    doc.build(construir_E(), canvasmaker=Num)      # 2ª passagem: sumário e ranking com o número da página
+    doc.addPageTemplates([PageTemplate(id='p', frames=[Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id='f')], onPage=rodape)])
+    doc.build(construir_E())      # 2ª passagem: sumário e ranking com o número da página
     if EXT:
         from pypdf import PdfReader, PdfWriter
         w = PdfWriter(clone_from=PdfReader(pdf)); o = PdfReader(ORIG04); i0 = PAG['pIstart'] - 1
