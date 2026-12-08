@@ -324,7 +324,7 @@ const APOSTILAS = [
   "m": "D.Tributário",
   "t": "Direito Tributário — itens complementares — apostila por itens do edital",
   "id": "",
-  "kb": 247,
+  "kb": 275,
   "url": "apostilas/d-tributario/Direito_Tributario_itens_complementares.pdf",
   "local": true
  },
@@ -332,7 +332,7 @@ const APOSTILAS = [
   "m": "D.Tributário",
   "t": "Legislação Tributária do DF — apostila por itens do edital",
   "id": "",
-  "kb": 314,
+  "kb": 344,
   "url": "apostilas/legislacao-tributaria/Legislacao_Tributaria_apostila.pdf",
   "local": true
  },
