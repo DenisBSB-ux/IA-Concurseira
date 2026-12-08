@@ -2,12 +2,12 @@
 
 ## Sumário
 
-🔴 1º nível: 55,5 a 83 pts · 🟡 2º nível: 28 a 55 pts · 🟢 3º nível: 0 a 27,5 pts (pontuação por assunto: questões de prova real da banca CEBRASPE + metade das demais; ▲ = com questões de 2024 a 2026)
+🔴 1º nível: 57 a 83 pts · 🟡 2º nível: 30,5 a 56,5 pts · 🟢 3º nível: 4 a 30 pts · ⚪ Questões Inéditas: só inéditas, sem prova real (pontuação por assunto: questões de prova real da banca CEBRASPE + metade das demais; ▲ = com questões de 2024 a 2026)
 
 **Parte I** (apostila de estudo ativo de 04/09, sem alteração; só no PDF):
 
-- 🟢 1.1 Conceito · 0
-- 🟢 1.2 Fontes do direito tributário · 0
+- ⚪ 1.1 Conceito · Questões Inéditas
+- ⚪ 1.2 Fontes do direito tributário · Questões Inéditas
 - 🟡 3.1 Princípios · 45 · ▲25
 - 🔴 3.2 Limitações constitucionais do poder de tributar · 84 · ▲43
 - 🔴 3.3 Competência tributária · 59 · ▲33
@@ -20,74 +20,74 @@
 **Parte II** (itens complementares):
 
 - **[2. Receitas públicas](#2-receitas-públicas)**
-  - 🟢 [2.1 Receitas tributárias](#21-receitas-tributárias) · 0
+  - ⚪ [2.1 Receitas tributárias](#21-receitas-tributárias) · Questões Inéditas
 - **[3. Sistema Tributário Nacional na Constituição Federal](#3-sistema-tributário-nacional-na-constituição-federal)**
-  - 🟢 [3.5 Limitações constitucionais do poder de tributar da União, dos estados, do Distrito Federal e dos municípios](#35-limitações-constitucionais-do-poder-de-tributar-da-união-dos-estados-do-distrito-federal-e-dos-municípios) · 0
+  - ⚪ [3.5 Limitações constitucionais do poder de tributar da União, dos estados, do Distrito Federal e dos municípios](#35-limitações-constitucionais-do-poder-de-tributar-da-união-dos-estados-do-distrito-federal-e-dos-municípios) · Questões Inéditas
 - **[4. Lei Federal nº 5.172/1966 e suas alterações (Sistema Tributário no Código Tributário Nacional)](#4-lei-federal-nº-51721966-e-suas-alterações-sistema-tributário-no-código-tributário-nacional)**
-  - 🟢 [4.1 Disposições Gerais](#41-disposições-gerais) · 0
-  - 🟢 [4.4 Classificação dos tributos](#44-classificação-dos-tributos) · 0
-  - 🟢 [4.5 Limitações da Competência Tributária](#45-limitações-da-competência-tributária) · 0
-  - 🟢 [4.6.1 Conceito](#461-conceito) · 0
-  - 🟢 [4.7 Impostos extraordinários](#47-impostos-extraordinários) · 0
+  - ⚪ [4.1 Disposições Gerais](#41-disposições-gerais) · Questões Inéditas
+  - ⚪ [4.4 Classificação dos tributos](#44-classificação-dos-tributos) · Questões Inéditas
+  - ⚪ [4.5 Limitações da Competência Tributária](#45-limitações-da-competência-tributária) · Questões Inéditas
+  - ⚪ [4.6.1 Conceito](#461-conceito) · Questões Inéditas
+  - ⚪ [4.7 Impostos extraordinários](#47-impostos-extraordinários) · Questões Inéditas
 - **[6. Lei Orgânica do Distrito Federal](#6-lei-orgânica-do-distrito-federal)**
-  - 🟢 [6.1 Do Sistema Tributário do Distrito Federal (Arts. 125 a 142)](#61-do-sistema-tributário-do-distrito-federal-arts-125-a-142) · 0
+  - ⚪ [6.1 Do Sistema Tributário do Distrito Federal (Arts. 125 a 142)](#61-do-sistema-tributário-do-distrito-federal-arts-125-a-142) · Questões Inéditas
 - **[7. Normas legais](#7-normas-legais)**
-  - 🟢 [7.1 Leis Complementares](#71-leis-complementares) · 0
-  - 🟢 [7.2 Leis Ordinárias](#72-leis-ordinárias) · 0
-  - 🟢 [7.3 Leis Delegadas](#73-leis-delegadas) · 0
-  - 🟢 [7.4 Medidas Provisórias](#74-medidas-provisórias) · 0
-  - 🟢 [7.5 Tratados Internacionais](#75-tratados-internacionais) · 0
-  - 🟢 [7.6 Decretos](#76-decretos) · 0
-  - 🟢 [7.7 Resoluções](#77-resoluções) · 0
-  - 🟢 [7.8 Decretos Legislativos](#78-decretos-legislativos) · 0
-  - 🟢 [7.9 Convênios](#79-convênios) · 0
-  - 🟢 [7.10 Normas Complementares](#710-normas-complementares) · 0
+  - ⚪ [7.1 Leis Complementares](#71-leis-complementares) · Questões Inéditas
+  - ⚪ [7.2 Leis Ordinárias](#72-leis-ordinárias) · Questões Inéditas
+  - ⚪ [7.3 Leis Delegadas](#73-leis-delegadas) · Questões Inéditas
+  - ⚪ [7.4 Medidas Provisórias](#74-medidas-provisórias) · Questões Inéditas
+  - ⚪ [7.5 Tratados Internacionais](#75-tratados-internacionais) · Questões Inéditas
+  - ⚪ [7.6 Decretos](#76-decretos) · Questões Inéditas
+  - ⚪ [7.7 Resoluções](#77-resoluções) · Questões Inéditas
+  - ⚪ [7.8 Decretos Legislativos](#78-decretos-legislativos) · Questões Inéditas
+  - ⚪ [7.9 Convênios](#79-convênios) · Questões Inéditas
+  - ⚪ [7.10 Normas Complementares](#710-normas-complementares) · Questões Inéditas
 - **[8. Vigência da legislação tributária](#8-vigência-da-legislação-tributária)**
   - 🟢 [8 Vigência da legislação tributária](#8-vigência-da-legislação-tributária) · 7 · ▲4
 - **[9. Aplicação da legislação tributária](#9-aplicação-da-legislação-tributária)**
-  - 🟢 [9 Aplicação da legislação tributária](#9-aplicação-da-legislação-tributária) · 0
+  - ⚪ [9 Aplicação da legislação tributária](#9-aplicação-da-legislação-tributária) · Questões Inéditas
 - **[10. Interpretação e integração da legislação tributária](#10-interpretação-e-integração-da-legislação-tributária)**
   - 🟢 [10 Interpretação e integração da legislação tributária](#10-interpretação-e-integração-da-legislação-tributária) · 14 · ▲4
 - **[11. Obrigação tributária principal e acessória](#11-obrigação-tributária-principal-e-acessória)**
   - 🔴 [11 Obrigação tributária principal e acessória](#11-obrigação-tributária-principal-e-acessória) · 60 · ▲23
 - **[12. Fato gerador da obrigação tributária](#12-fato-gerador-da-obrigação-tributária)**
-  - 🟢 [12 Fato gerador da obrigação tributária](#12-fato-gerador-da-obrigação-tributária) · 0
+  - ⚪ [12 Fato gerador da obrigação tributária](#12-fato-gerador-da-obrigação-tributária) · Questões Inéditas
 - **[13. Sujeição ativa e passiva](#13-sujeição-ativa-e-passiva)**
-  - 🟢 [13.1 Solidariedade](#131-solidariedade) · 0
+  - ⚪ [13.1 Solidariedade](#131-solidariedade) · Questões Inéditas
   - 🟢 [13.2 Capacidade tributária](#132-capacidade-tributária) · 13 · ▲6
 - **[14. Domicílio tributário](#14-domicílio-tributário)**
   - 🟢 [14 Domicílio tributário](#14-domicílio-tributário) · 5 · ▲3
 - **[15. Responsabilidade tributária](#15-responsabilidade-tributária)**
-  - 🔴 [15 Responsabilidade tributária](#15-responsabilidade-tributária) · 56 · ▲31
+  - 🟡 [15 Responsabilidade tributária](#15-responsabilidade-tributária) · 56 · ▲31
 - **[16. Responsabilidade dos sucessores](#16-responsabilidade-dos-sucessores)**
-  - 🟢 [16 Responsabilidade dos sucessores](#16-responsabilidade-dos-sucessores) · 0
+  - ⚪ [16 Responsabilidade dos sucessores](#16-responsabilidade-dos-sucessores) · Questões Inéditas
 - **[17. Responsabilidade de terceiros](#17-responsabilidade-de-terceiros)**
-  - 🟢 [17 Responsabilidade de terceiros](#17-responsabilidade-de-terceiros) · 0
+  - ⚪ [17 Responsabilidade de terceiros](#17-responsabilidade-de-terceiros) · Questões Inéditas
 - **[18. Responsabilidade por infrações](#18-responsabilidade-por-infrações)**
-  - 🟢 [18 Responsabilidade por infrações](#18-responsabilidade-por-infrações) · 0
+  - ⚪ [18 Responsabilidade por infrações](#18-responsabilidade-por-infrações) · Questões Inéditas
 - **[19. Crédito tributário](#19-crédito-tributário)**
-  - 🟢 [19.1 Constituição do crédito tributário](#191-constituição-do-crédito-tributário) · 0
+  - ⚪ [19.1 Constituição do crédito tributário](#191-constituição-do-crédito-tributário) · Questões Inéditas
 - **[20. Lançamento](#20-lançamento)**
-  - 🟢 [20.1 Efeitos](#201-efeitos) · 0
+  - ⚪ [20.1 Efeitos](#201-efeitos) · Questões Inéditas
   - 🟢 [20.2 Modalidades de lançamento](#202-modalidades-de-lançamento) · 22 · ▲10
   - 🟢 [20.3 Hipóteses de alteração do lançamento](#203-hipóteses-de-alteração-do-lançamento) · 4 · ▲1
 - **[21. Suspensão da exigibilidade do crédito tributário](#21-suspensão-da-exigibilidade-do-crédito-tributário)**
-  - 🟡 [21 Suspensão da exigibilidade do crédito tributário](#21-suspensão-da-exigibilidade-do-crédito-tributário) · 29 · ▲18
+  - 🟢 [21 Suspensão da exigibilidade do crédito tributário](#21-suspensão-da-exigibilidade-do-crédito-tributário) · 29 · ▲18
 - **[22. Exclusão do crédito tributário](#22-exclusão-do-crédito-tributário)**
   - 🟢 [22 Exclusão do crédito tributário](#22-exclusão-do-crédito-tributário) · 16 · ▲7
 - **[23. Extinção do crédito tributário](#23-extinção-do-crédito-tributário)**
   - 🟡 [23 Extinção do crédito tributário](#23-extinção-do-crédito-tributário) · 46 · ▲30
 - **[24. Pagamento indevido](#24-pagamento-indevido)**
-  - 🟢 [24.1 Repetição do indébito](#241-repetição-do-indébito) · 0
+  - ⚪ [24.1 Repetição do indébito](#241-repetição-do-indébito) · Questões Inéditas
 - **[25. Garantias e privilégios do crédito tributário](#25-garantias-e-privilégios-do-crédito-tributário)**
   - 🟢 [25 Garantias e privilégios do crédito tributário](#25-garantias-e-privilégios-do-crédito-tributário) · 16 · ▲12
 - **[26. Administração Tributária](#26-administração-tributária)**
   - 🟢 [26.1 Fiscalização](#261-fiscalização) · 27 · ▲16
-  - 🟢 [26.2 Competência](#262-competência) · 0
+  - ⚪ [26.2 Competência](#262-competência) · Questões Inéditas
 - **[27. Dívida ativa](#27-dívida-ativa)**
   - 🟢 [27.1 Certidões negativas](#271-certidões-negativas) · 9 · ▲6
 - **[28. Informações fiscais e sigilo fiscal](#28-informações-fiscais-e-sigilo-fiscal)**
-  - 🟢 [28 Informações fiscais e sigilo fiscal](#28-informações-fiscais-e-sigilo-fiscal) · 0
+  - ⚪ [28 Informações fiscais e sigilo fiscal](#28-informações-fiscais-e-sigilo-fiscal) · Questões Inéditas
 
 ## Assuntos mais cobrados
 
@@ -96,13 +96,13 @@
 | 🔴 3.2 Limitações constitucionais do poder de tributar | 84 | 43 | CEBRASPE: 2024 (21), 2025 (13), 2022 (10) +7; IADES: 2023 (1); Elaboração própria: 2026 (1) |
 | 🔴 11 Obrigação tributária principal e acessória | 60 | 23 | CEBRASPE: 2022 (17), 2024 (14), 2021 (13) +3 |
 | 🔴 3.3 Competência tributária | 59 | 33 | CEBRASPE: 2024 (17), 2023 (10), 2026 (9) +6; IADES: 2023 (2) |
-| 🔴 15 Responsabilidade tributária | 56 | 31 | CEBRASPE: 2025 (11), 2024 (11), 2021 (10) +3 |
+| 🟡 15 Responsabilidade tributária | 56 | 31 | CEBRASPE: 2025 (11), 2024 (11), 2021 (10) +3 |
 | 🟡 4.6.2 Impostos de competência da União, dos estados, do Distrito Federal e dos municípios: fato gerador, base  | 48 | 24 | CEBRASPE: 2024 (11), 2023 (9), 2022 (8) +4; Elaboração própria: 2026 (1) |
 | 🟡 23 Extinção do crédito tributário | 46 | 30 | CEBRASPE: 2026 (14), 2025 (9), 2021 (8) +3; Estratégia Concursos: 2026 (1) |
 | 🟡 3.1 Princípios | 45 | 25 | CEBRASPE: 2023 (20), 2024 (12), 2026 (7) +1; Elaboração própria: 2026 (1) |
 | 🟡 4.2 Tributos | 42 | 30 | CEBRASPE: 2024 (18), 2023 (8), 2026 (7) +2; IADES: 2013 (1), 2023 (1); Elaboração própria: 2026 (1) |
 | 🟡 5 Taxas e Contribuição de Melhoria: conceito | 32 | 12 | CEBRASPE: 2023 (8), 2024 (5), 2025 (4) +6; IADES: 2013 (1) |
-| 🟡 21 Suspensão da exigibilidade do crédito tributário | 29 | 18 | CEBRASPE: 2026 (7), 2025 (7), 2024 (4) +3 |
+| 🟢 21 Suspensão da exigibilidade do crédito tributário | 29 | 18 | CEBRASPE: 2026 (7), 2025 (7), 2024 (4) +3 |
 | 🟢 26.1 Fiscalização | 27 | 16 | CEBRASPE: 2025 (9), 2021 (5), 2026 (4) +3 |
 | 🟢 4.3 Espécies de tributos | 27 | 10 | CEBRASPE: 2023 (11), 2025 (5), 2026 (3) +5; IADES: 2024 (1) |
 | 🟢 20.2 Modalidades de lançamento | 22 | 10 | CEBRASPE: 2024 (6), 2023 (5), 2022 (5) +3 |
@@ -120,7 +120,7 @@
 
 ### 2.1 Receitas tributárias
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.1%20Receitas%20tribut%C3%A1rias)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.1%20Receitas%20tribut%C3%A1rias)
 
 **Palavras-chave:** poder de polícia · contribuições sociais · instituir ou majorar tributo · ressalvadas · exceções · patrimônio e renda · lei posterior · exercício financeiro
 
@@ -184,7 +184,7 @@
 
 ### 3.5 Limitações constitucionais do poder de tributar da União, dos estados, do Distrito Federal e dos municípios
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.5%20Limita%C3%A7%C3%B5es%20constitucionais%20do%20poder%20de%20tributar%20da%20Uni%C3%A3o%2C%20dos%20estados%2C%20do%20Distrito%20Federal%20e%20dos%20munic%C3%ADpios)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.5%20Limita%C3%A7%C3%B5es%20constitucionais%20do%20poder%20de%20tributar%20da%20Uni%C3%A3o%2C%20dos%20estados%2C%20do%20Distrito%20Federal%20e%20dos%20munic%C3%ADpios)
 
 **Palavras-chave:** mesmo exercício financeiro · imunidade recíproca · finalidades essenciais · exigir ou aumentar tributo · sem lei que o estabeleça · garantia · sem prejuízo de outras · tratamento desigual
 
@@ -221,7 +221,7 @@
 
 ### 4.1 Disposições Gerais
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.1%20Disposi%C3%A7%C3%B5es%20Gerais)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.1%20Disposi%C3%A7%C3%B5es%20Gerais)
 
 **Palavras-chave:** sistema tributário nacional · sanção de ato ilícito · fato gerador · destinação legal · normas gerais · legislação complementar · regulamentar · emenda constitucional
 
@@ -251,7 +251,7 @@
 
 ### 4.4 Classificação dos tributos
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.4%20Classifica%C3%A7%C3%A3o%20dos%20tributos)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.4%20Classifica%C3%A7%C3%A3o%20dos%20tributos)
 
 **Palavras-chave:** fato gerador · denominação · destinação legal · natureza jurídica · impostos · natureza jurídica específica · arrecadação · taxas
 
@@ -282,7 +282,7 @@
 
 ### 4.5 Limitações da Competência Tributária
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.5%20Limita%C3%A7%C3%B5es%20da%20Compet%C3%AAncia%20Tribut%C3%A1ria)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.5%20Limita%C3%A7%C3%B5es%20da%20Compet%C3%AAncia%20Tribut%C3%A1ria)
 
 **Palavras-chave:** competência tributária · pessoa jurídica de direito público · competência legislativa plena · limitações · constituição federal · leis orgânicas · receita distribuída · competência legislativa
 
@@ -324,7 +324,7 @@
 
 ### 4.6.1 Conceito
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.6.1%20Conceito)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.6.1%20Conceito)
 
 **Palavras-chave:** imposto · fato gerador · atividade estatal específica · cumulativamente · base de cálculo · serviço público divisível · impostos componentes · sistema tributário nacional
 
@@ -356,7 +356,7 @@
 
 ### 4.7 Impostos extraordinários
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.7%20Impostos%20extraordin%C3%A1rios)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.7%20Impostos%20extraordin%C3%A1rios)
 
 **Palavras-chave:** impostos extraordinários · empréstimo compulsório · guerra externa · iminência · suprimidos · cessadas as causas · lei complementar · calamidade pública
 
@@ -393,7 +393,7 @@
 
 ### 6.1 Do Sistema Tributário do Distrito Federal (Arts. 125 a 142)
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C6.1%20Do%20Sistema%20Tribut%C3%A1rio%20do%20Distrito%20Federal%20%28Arts.%20125%20a%20142%29)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C6.1%20Do%20Sistema%20Tribut%C3%A1rio%20do%20Distrito%20Federal%20%28Arts.%20125%20a%20142%29)
 
 **Palavras-chave:** distrito federal · taxas · poder de polícia · contribuição previdenciária · regime próprio · isenções · contribuição de melhoria · alíquota
 
@@ -450,7 +450,7 @@
 
 ### 7.1 Leis Complementares
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.1%20Leis%20Complementares)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.1%20Leis%20Complementares)
 
 **Palavras-chave:** lei complementar · lei ordinária · maioria absoluta · conflitos de competência · empréstimos compulsórios · calamidade pública · guerra externa · processo legislativo
 
@@ -496,7 +496,7 @@
 
 ### 7.2 Leis Ordinárias
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 12 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.2%20Leis%20Ordin%C3%A1rias)
+⚪ **Questões Inéditas** · 12 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.2%20Leis%20Ordin%C3%A1rias)
 
 **Palavras-chave:** mesmo exercício financeiro · procurador-geral da república · cidadãos · presidente da república · iniciativa popular · cinco estados · noventa dias · lei ordinária
 
@@ -546,7 +546,7 @@
 
 ### 7.3 Leis Delegadas
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.3%20Leis%20Delegadas)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.3%20Leis%20Delegadas)
 
 **Palavras-chave:** leis delegadas · congresso nacional · presidente da república · resolução do congresso nacional · conteúdo da delegação · termos de seu exercício · lei complementar · votação única
 
@@ -586,7 +586,7 @@
 
 ### 7.4 Medidas Provisórias
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.4%20Medidas%20Provis%C3%B3rias)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.4%20Medidas%20Provis%C3%B3rias)
 
 **Palavras-chave:** medida provisória · sessenta dias · decreto legislativo · relevância e urgência · medidas provisórias · força de lei · de imediato · direito penal
 
@@ -618,7 +618,7 @@
 
 ### 7.5 Tratados Internacionais
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.5%20Tratados%20Internacionais)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.5%20Tratados%20Internacionais)
 
 **Palavras-chave:** legislação tributária interna · tratados e convenções · direitos humanos · dois turnos · emendas constitucionais · revogar ou modificar · sobrevenha · não revogam nem modificam
 
@@ -652,7 +652,7 @@
 
 ### 7.6 Decretos
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.6%20Decretos)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.6%20Decretos)
 
 **Palavras-chave:** decretos · regras de interpretação · decreto · delegar · ministros de estado · advogado-geral da união · alterar as alíquotas · conteúdo e alcance
 
@@ -705,7 +705,7 @@
 
 ### 7.7 Resoluções
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.7%20Resolu%C3%A7%C3%B5es)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.7%20Resolu%C3%A7%C3%B5es)
 
 **Palavras-chave:** senado federal · supremo tribunal federal · procurador-geral da república · voto secreto · crimes de responsabilidade · comandantes da marinha · conexos · conselho nacional de justiça
 
@@ -734,7 +734,7 @@
 
 ### 7.8 Decretos Legislativos
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.8%20Decretos%20Legislativos)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.8%20Decretos%20Legislativos)
 
 **Palavras-chave:** congresso nacional · exclusivamente ao congresso nacional · tratados · encargos ou compromissos gravosos · patrimônio nacional · forças estrangeiras · transitem pelo território nacional · ressalvados
 
@@ -786,7 +786,7 @@
 
 ### 7.9 Convênios
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.9%20Conv%C3%AAnios)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.9%20Conv%C3%AAnios)
 
 **Palavras-chave:** convênios · combustíveis · normas complementares · deliberação · icms · alíquotas · distrito federal · municípios
 
@@ -823,7 +823,7 @@
 
 ### 7.10 Normas Complementares
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.10%20Normas%20Complementares)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.10%20Normas%20Complementares)
 
 **Palavras-chave:** normas complementares · penalidades · juros de mora · atos normativos · autoridades administrativas · decisões · jurisdição administrativa · eficácia normativa
 
@@ -912,7 +912,7 @@
 
 ### 9 Aplicação da legislação tributária
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C9%20Aplica%C3%A7%C3%A3o%20da%20legisla%C3%A7%C3%A3o%20tribut%C3%A1ria)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C9%20Aplica%C3%A7%C3%A3o%20da%20legisla%C3%A7%C3%A3o%20tribut%C3%A1ria)
 
 **Palavras-chave:** não definitivamente julgado · fatos geradores futuros · ato pretérito · fraudulento · falta de pagamento de tributo · pendentes · imediatamente · ocorrência
 
@@ -1051,7 +1051,7 @@
 
 ### 12 Fato gerador da obrigação tributária
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C12%20Fato%20gerador%20da%20obriga%C3%A7%C3%A3o%20tribut%C3%A1ria)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C12%20Fato%20gerador%20da%20obriga%C3%A7%C3%A3o%20tribut%C3%A1ria)
 
 **Palavras-chave:** fato gerador da obrigação principal · perfeito e acabado · definida em lei · necessária e suficiente · regulamento ou em lei · necessária · suficiente · obrigação acessória
 
@@ -1087,7 +1087,7 @@
 
 ### 13.1 Solidariedade
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C13.1%20Solidariedade)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C13.1%20Solidariedade)
 
 **Palavras-chave:** obrigados solidários · interesse comum · solidariamente · coobrigados · pagamento · isenção · pessoalmente · interrupção da prescrição
 
@@ -1195,7 +1195,7 @@
 
 ### 15 Responsabilidade tributária
 
-🔴 **1º nível — cobrança alta** · 56 questões de prova real · ▲ 31 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C15%20Responsabilidade%20tribut%C3%A1ria)
+🟡 **2º nível — cobrança média** · 56 questões de prova real · ▲ 31 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C15%20Responsabilidade%20tribut%C3%A1ria)
 
 **Palavras-chave:** denúncia espontânea · responsabilidade tributária · falência · lançamento por homologação · responsável · fundo de comércio · redirecionamento · dissolução irregular
 
@@ -1251,7 +1251,7 @@
 
 ### 16 Responsabilidade dos sucessores
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C16%20Responsabilidade%20dos%20sucessores)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C16%20Responsabilidade%20dos%20sucessores)
 
 **Palavras-chave:** sub-rogam-se · prova de sua quitação · de cujus · adquirentes · contribuições de melhoria · propriedade de bens imóveis · adquirente · arrematação
 
@@ -1291,7 +1291,7 @@
 
 ### 17 Responsabilidade de terceiros
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C17%20Responsabilidade%20de%20terceiros)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C17%20Responsabilidade%20de%20terceiros)
 
 **Palavras-chave:** solidariamente · impossível exigir · obrigação principal · excesso de poderes · pais · filho menor · tutores e curadores · subsidiária
 
@@ -1330,7 +1330,7 @@
 
 ### 18 Responsabilidade por infrações
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C18%20Responsabilidade%20por%20infra%C3%A7%C3%B5es)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C18%20Responsabilidade%20por%20infra%C3%A7%C3%B5es)
 
 **Palavras-chave:** responsabilidade por infrações · pessoal ao agente · ordem expressa · dolo específico · direta e exclusivamente · denúncia espontânea · juros de mora · independe da intenção
 
@@ -1366,7 +1366,7 @@
 
 ### 19.1 Constituição do crédito tributário
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C19.1%20Constitui%C3%A7%C3%A3o%20do%20cr%C3%A9dito%20tribut%C3%A1rio)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C19.1%20Constitui%C3%A7%C3%A3o%20do%20cr%C3%A9dito%20tribut%C3%A1rio)
 
 **Palavras-chave:** lançamento · responsabilidade funcional · sujeito passivo · crédito tributário · obrigação principal · mesma natureza · modificam o crédito tributário · exigibilidade
 
@@ -1402,7 +1402,7 @@
 
 ### 20.1 Efeitos
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C20.1%20Efeitos)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C20.1%20Efeitos)
 
 **Palavras-chave:** crédito tributário · obrigação principal · modificam o crédito tributário · excluem sua exigibilidade · responsabilidade funcional · lançamento · mesma natureza · obrigação tributária
 
@@ -1530,7 +1530,7 @@
 
 ### 21 Suspensão da exigibilidade do crédito tributário
 
-🟡 **2º nível — cobrança média** · 29 questões de prova real · ▲ 18 de 2024–26 · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C21%20Suspens%C3%A3o%20da%20exigibilidade%20do%20cr%C3%A9dito%20tribut%C3%A1rio)
+🟢 **3º nível — cobrança baixa** · 29 questões de prova real · ▲ 18 de 2024–26 · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C21%20Suspens%C3%A3o%20da%20exigibilidade%20do%20cr%C3%A9dito%20tribut%C3%A1rio)
 
 **Palavras-chave:** moratória · suspensão da exigibilidade · parcelamento · crédito tributário · remissão · anistia · suspende · mandado de segurança
 
@@ -1739,7 +1739,7 @@
 
 ### 24.1 Repetição do indébito
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C24.1%20Repeti%C3%A7%C3%A3o%20do%20ind%C3%A9bito)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C24.1%20Repeti%C3%A7%C3%A3o%20do%20ind%C3%A9bito)
 
 **Palavras-chave:** restituição · cinco anos · extinção do crédito tributário · prévio protesto · transferência do encargo financeiro · trânsito em julgado · indevidamente pago · modalidade de pagamento
 
@@ -1883,7 +1883,7 @@
 
 ### 26.2 Competência
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C26.2%20Compet%C3%AAncia)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C26.2%20Compet%C3%AAncia)
 
 **Palavras-chave:** fiscalização · imunidade tributária · isenção de caráter pessoal · força pública · embaraço · desacato · crime ou contravenção · contribuintes ou não
 
@@ -1978,7 +1978,7 @@
 
 ### 28 Informações fiscais e sigilo fiscal
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C28%20Informa%C3%A7%C3%B5es%20fiscais%20e%20sigilo%20fiscal)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C28%20Informa%C3%A7%C3%B5es%20fiscais%20e%20sigilo%20fiscal)
 
 **Palavras-chave:** intimação escrita · tabeliães · escrivães · serventuários de ofício · informações · terceiros · segredo · ofício ou profissão
 

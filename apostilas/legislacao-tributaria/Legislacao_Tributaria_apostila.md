@@ -2,67 +2,67 @@
 
 ## Sumário
 
-🔴 1º nível: 25 a 37 pts · 🟡 2º nível: 12,5 a 24,5 pts · 🟢 3º nível: 0 a 12 pts (pontuação por assunto: questões de prova real da banca CEBRASPE + metade das demais; ▲ = com questões de 2024 a 2026)
+🔴 1º nível: 25 a 37 pts · 🟡 2º nível: 13 a 24,5 pts · 🟢 3º nível: 1 a 12,5 pts · ⚪ Questões Inéditas: só inéditas, sem prova real (pontuação por assunto: questões de prova real da banca CEBRASPE + metade das demais; ▲ = com questões de 2024 a 2026)
 
 - **[1. Legislação tributária básica do Distrito Federal](#1-legislação-tributária-básica-do-distrito-federal)**
-  - 🟢 [1.1 Lei Orgânica do Distrito Federal (Título IV - Da Tributação e do Orçamento do Distrito Federal)](#11-lei-orgânica-do-distrito-federal-título-iv---da-tributação-e-do-orçamento-do-distrito-federal) · 0
+  - ⚪ [1.1 Lei Orgânica do Distrito Federal (Título IV - Da Tributação e do Orçamento do Distrito Federal)](#11-lei-orgânica-do-distrito-federal-título-iv---da-tributação-e-do-orçamento-do-distrito-federal) · Questões Inéditas
 - **[2. Lei Complementar Distrital nº 4/1994 e suas alterações (Código Tributário do Distrito Federal)](#2-lei-complementar-distrital-nº-41994-e-suas-alterações-código-tributário-do-distrito-federal)**
-  - 🟢 [2.1 Decreto-Lei nº 82/1966 (regula o Sistema Tributário do Distrito Federal)](#21-decreto-lei-nº-821966-regula-o-sistema-tributário-do-distrito-federal) · 0
+  - ⚪ [2.1 Decreto-Lei nº 82/1966 (regula o Sistema Tributário do Distrito Federal)](#21-decreto-lei-nº-821966-regula-o-sistema-tributário-do-distrito-federal) · Questões Inéditas
 - **[3. Processo Administrativo Fiscal Contencioso e Voluntário do Distrito Federal (Lei Distrital nº 4.567/2011 e Decreto nº 33.269/2011)](#3-processo-administrativo-fiscal-contencioso-e-voluntário-do-distrito-federal-lei-distrital-nº-45672011-e-decreto-nº-332692011)**
-  - 🟢 [3 Processo Administrativo Fiscal Contencioso e Voluntário do Distrito Federal (Lei Distrital nº 4.567/2011 e Decreto nº 33.269/2011)](#3-processo-administrativo-fiscal-contencioso-e-voluntário-do-distrito-federal-lei-distrital-nº-45672011-e-decreto-nº-332692011) · 0
+  - ⚪ [3 Processo Administrativo Fiscal Contencioso e Voluntário do Distrito Federal (Lei Distrital nº 4.567/2011 e Decreto nº 33.269/2011)](#3-processo-administrativo-fiscal-contencioso-e-voluntário-do-distrito-federal-lei-distrital-nº-45672011-e-decreto-nº-332692011) · Questões Inéditas
 - **[4. Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunic](#4-imposto-sobre-operações-relativas-à-circulação-de-mercadorias-e-sobre-prestações-de-serviços-de-transporte-interestadual-e-intermunicipal-e-de-comunic)**
   - 🔴 [4.1 Lei Distrital nº 1.254/1996 e suas alterações (Lei do ICMS no DF)](#41-lei-distrital-nº-12541996-e-suas-alterações-lei-do-icms-no-df) · 28 · ▲9
   - 🟢 [4.2 Lei Kandir (Lei Federal nº 87/1996 e suas alterações)](#42-lei-kandir-lei-federal-nº-871996-e-suas-alterações) · 2 · ▲1
   - 🔴 [4.3 Lei Distrital nº 5.005/2012 e suas alterações (Regime Especial de tributação do ICMS nas operações realizadas por contribuinte industrial, atacadista e distribuidor)](#43-lei-distrital-nº-50052012-e-suas-alterações-regime-especial-de-tributação-do-icms-nas-operações-realizadas-por-contribuinte-industrial-atacadista-e-distribuidor) · 29 · ▲10
-  - 🟢 [4.4 Decreto Distrital nº 18.955/1997 e seus anexos e suas alterações (Regulamento do ICMS - RICMS)](#44-decreto-distrital-nº-189551997-e-seus-anexos-e-suas-alterações-regulamento-do-icms---ricms) · 0
+  - ⚪ [4.4 Decreto Distrital nº 18.955/1997 e seus anexos e suas alterações (Regulamento do ICMS - RICMS)](#44-decreto-distrital-nº-189551997-e-seus-anexos-e-suas-alterações-regulamento-do-icms---ricms) · Questões Inéditas
 - **[5. Imposto Sobre Serviços de Qualquer Natureza (ISS)](#5-imposto-sobre-serviços-de-qualquer-natureza-iss)**
   - 🟡 [5.1 Lei Complementar Federal nº 116/2003 e suas alterações (Lei do ISS)](#51-lei-complementar-federal-nº-1162003-e-suas-alterações-lei-do-iss) · 17 · ▲14
-  - 🟢 [5.2 Lei Complementar Federal nº 157/2016](#52-lei-complementar-federal-nº-1572016) · 0
-  - 🟢 [5.3 Lei Complementar Distrital nº 687/2003 e suas alterações](#53-lei-complementar-distrital-nº-6872003-e-suas-alterações) · 0
-  - 🟢 [5.4 Lei Complementar Distrital nº 937/2017 e suas alterações](#54-lei-complementar-distrital-nº-9372017-e-suas-alterações) · 0
+  - ⚪ [5.2 Lei Complementar Federal nº 157/2016](#52-lei-complementar-federal-nº-1572016) · Questões Inéditas
+  - ⚪ [5.3 Lei Complementar Distrital nº 687/2003 e suas alterações](#53-lei-complementar-distrital-nº-6872003-e-suas-alterações) · Questões Inéditas
+  - ⚪ [5.4 Lei Complementar Distrital nº 937/2017 e suas alterações](#54-lei-complementar-distrital-nº-9372017-e-suas-alterações) · Questões Inéditas
   - 🟢 [5.5 Decreto-Lei nº 82/1966 e suas alterações aplicável por força Art. 70, inciso II, da Lei Complementar Distrital nº 4/1994 e suas alterações](#55-decreto-lei-nº-821966-e-suas-alterações-aplicável-por-força-art-70-inciso-ii-da-lei-complementar-distrital-nº-41994-e-suas-alterações) · 1 · ▲1
   - 🟢 [5.6 Decreto Distrital nº 25.508/2005 (regulamenta o Imposto sobre Serviços de qualquer natureza - ISS)](#56-decreto-distrital-nº-255082005-regulamenta-o-imposto-sobre-serviços-de-qualquer-natureza---iss) · 10 · ▲4
 - **[6. Decreto-Lei nº 82/1966 e suas alterações aplicável por força do Art](#6-decreto-lei-nº-821966-e-suas-alterações-aplicável-por-força-do-art)**
   - 🟡 [6.1 Decreto Distrital nº 28.445/2007 (regulamenta o Imposto sobre a Propriedade Predial e Territorial Urbana - IPTU)](#61-decreto-distrital-nº-284452007-regulamenta-o-imposto-sobre-a-propriedade-predial-e-territorial-urbana---iptu) · 17 · ▲7
 - **[7. Imposto sobre a Propriedade de Veículos Automotores (IPVA)](#7-imposto-sobre-a-propriedade-de-veículos-automotores-ipva)**
   - 🟢 [7.1 Lei Federal nº 7.431/1985 (institui no Distrito Federal, o imposto sobre a propriedade de veículos automotores)](#71-lei-federal-nº-74311985-institui-no-distrito-federal-o-imposto-sobre-a-propriedade-de-veículos-automotores) · 3 · ▲2
-  - 🟢 [7.2 Decreto Distrital nº 34.024/2012 (regulamenta a legislação do IPVA)](#72-decreto-distrital-nº-340242012-regulamenta-a-legislação-do-ipva) · 0
+  - ⚪ [7.2 Decreto Distrital nº 34.024/2012 (regulamenta a legislação do IPVA)](#72-decreto-distrital-nº-340242012-regulamenta-a-legislação-do-ipva) · Questões Inéditas
 - **[8. Imposto sobre Transmissão Causa Mortis e Doação de quaisquer Bens ou Direitos (ITCD)](#8-imposto-sobre-transmissão-causa-mortis-e-doação-de-quaisquer-bens-ou-direitos-itcd)**
   - 🟢 [8.1 Lei Distrital nº 3.804/2006 e suas alterações (Lei do ITCD)](#81-lei-distrital-nº-38042006-e-suas-alterações-lei-do-itcd) · 12 · ▲6
-  - 🟢 [8.2 Decreto Distrital nº 34.982/2013 (regulamenta o ITCD)](#82-decreto-distrital-nº-349822013-regulamenta-o-itcd) · 0
+  - ⚪ [8.2 Decreto Distrital nº 34.982/2013 (regulamenta o ITCD)](#82-decreto-distrital-nº-349822013-regulamenta-o-itcd) · Questões Inéditas
 - **[9. Imposto sobre a Transmissão Inter Vivos de Bens Imóveis e de Direitos a eles relativos (ITBI)](#9-imposto-sobre-a-transmissão-inter-vivos-de-bens-imóveis-e-de-direitos-a-eles-relativos-itbi)**
   - 🟡 [9.1 Lei Distrital nº 3.830/2006 e suas alterações (Lei do ITBI)](#91-lei-distrital-nº-38302006-e-suas-alterações-lei-do-itbi) · 13 · ▲6
-  - 🟢 [9.2 Decreto Distrital nº 27.576/2006 e suas alterações (regulamenta o ITBI)](#92-decreto-distrital-nº-275762006-e-suas-alterações-regulamenta-o-itbi) · 0
+  - ⚪ [9.2 Decreto Distrital nº 27.576/2006 e suas alterações (regulamenta o ITBI)](#92-decreto-distrital-nº-275762006-e-suas-alterações-regulamenta-o-itbi) · Questões Inéditas
 - **[10. Taxa de Limpeza Pública (TLP): Lei Federal nº 6.945/1981 e suas alterações, Decreto-lei nº 82/1966 e suas alterações aplicável por força do Art](#10-taxa-de-limpeza-pública-tlp-lei-federal-nº-69451981-e-suas-alterações-decreto-lei-nº-821966-e-suas-alterações-aplicável-por-força-do-art)**
-  - 🟢 [10 Taxa de Limpeza Pública (TLP): Lei Federal nº 6.945/1981 e suas alterações, Decreto-lei nº 82/1966 e suas alterações aplicável por força do Art](#10-taxa-de-limpeza-pública-tlp-lei-federal-nº-69451981-e-suas-alterações-decreto-lei-nº-821966-e-suas-alterações-aplicável-por-força-do-art) · 0
+  - ⚪ [10 Taxa de Limpeza Pública (TLP): Lei Federal nº 6.945/1981 e suas alterações, Decreto-lei nº 82/1966 e suas alterações aplicável por força do Art](#10-taxa-de-limpeza-pública-tlp-lei-federal-nº-69451981-e-suas-alterações-decreto-lei-nº-821966-e-suas-alterações-aplicável-por-força-do-art) · Questões Inéditas
 - **[11. Contribuição de Iluminação Pública (CIP)](#11-contribuição-de-iluminação-pública-cip)**
-  - 🟢 [11.1 Lei Distrital nº 673/2002 (Lei da CIP)](#111-lei-distrital-nº-6732002-lei-da-cip) · 0
-  - 🟢 [11.2 Decreto Distrital nº 23.499/2002 e suas alterações (regulamenta a CIP)](#112-decreto-distrital-nº-234992002-e-suas-alterações-regulamenta-a-cip) · 0
+  - ⚪ [11.1 Lei Distrital nº 673/2002 (Lei da CIP)](#111-lei-distrital-nº-6732002-lei-da-cip) · Questões Inéditas
+  - ⚪ [11.2 Decreto Distrital nº 23.499/2002 e suas alterações (regulamenta a CIP)](#112-decreto-distrital-nº-234992002-e-suas-alterações-regulamenta-a-cip) · Questões Inéditas
 - **[12. Contribuição de Melhoria (Decreto-Lei nº 82/1966 e suas alterações aplicável por força do Art](#12-contribuição-de-melhoria-decreto-lei-nº-821966-e-suas-alterações-aplicável-por-força-do-art)**
-  - 🟢 [12 Contribuição de Melhoria (Decreto-Lei nº 82/1966 e suas alterações aplicável por força do Art](#12-contribuição-de-melhoria-decreto-lei-nº-821966-e-suas-alterações-aplicável-por-força-do-art) · 0
+  - ⚪ [12 Contribuição de Melhoria (Decreto-Lei nº 82/1966 e suas alterações aplicável por força do Art](#12-contribuição-de-melhoria-decreto-lei-nº-821966-e-suas-alterações-aplicável-por-força-do-art) · Questões Inéditas
 - **[13. Lei Complementar Distrital nº 833/2011 e suas alterações (Parcelamento de créditos de natureza tributária e não tributária de titularidade do Distrito](#13-lei-complementar-distrital-nº-8332011-e-suas-alterações-parcelamento-de-créditos-de-natureza-tributária-e-não-tributária-de-titularidade-do-distrito)**
-  - 🟢 [13 Lei Complementar Distrital nº 833/2011 e suas alterações (Parcelamento de créditos de natureza tributária e não tributária de titularidade do Distrito](#13-lei-complementar-distrital-nº-8332011-e-suas-alterações-parcelamento-de-créditos-de-natureza-tributária-e-não-tributária-de-titularidade-do-distrito) · 0
+  - ⚪ [13 Lei Complementar Distrital nº 833/2011 e suas alterações (Parcelamento de créditos de natureza tributária e não tributária de titularidade do Distrito](#13-lei-complementar-distrital-nº-8332011-e-suas-alterações-parcelamento-de-créditos-de-natureza-tributária-e-não-tributária-de-titularidade-do-distrito) · Questões Inéditas
 - **[14. Lei Complementar Distrital nº 435/2001 (Atualização monetária dos créditos de natureza tributária e não tributária do Distrito Federal)](#14-lei-complementar-distrital-nº-4352001-atualização-monetária-dos-créditos-de-natureza-tributária-e-não-tributária-do-distrito-federal)**
-  - 🟢 [14 Lei Complementar Distrital nº 435/2001 (Atualização monetária dos créditos de natureza tributária e não tributária do Distrito Federal)](#14-lei-complementar-distrital-nº-4352001-atualização-monetária-dos-créditos-de-natureza-tributária-e-não-tributária-do-distrito-federal) · 0
+  - ⚪ [14 Lei Complementar Distrital nº 435/2001 (Atualização monetária dos créditos de natureza tributária e não tributária do Distrito Federal)](#14-lei-complementar-distrital-nº-4352001-atualização-monetária-dos-créditos-de-natureza-tributária-e-não-tributária-do-distrito-federal) · Questões Inéditas
 - **[15. Lei Complementar Federal nº 24/1975](#15-lei-complementar-federal-nº-241975)**
   - 🟢 [15 Lei Complementar Federal nº 24/1975](#15-lei-complementar-federal-nº-241975) · 2 · ▲2
 - **[16. Lei Complementar Federal nº 160/2017](#16-lei-complementar-federal-nº-1602017)**
   - 🟢 [16 Lei Complementar Federal nº 160/2017](#16-lei-complementar-federal-nº-1602017) · 1 · ▲1
 - **[17. Lei Distrital nº 6.225/2018](#17-lei-distrital-nº-62252018)**
-  - 🟢 [17 Lei Distrital nº 6.225/2018](#17-lei-distrital-nº-62252018) · 0
+  - ⚪ [17 Lei Distrital nº 6.225/2018](#17-lei-distrital-nº-62252018) · Questões Inéditas
 - **[18. Decreto Distrital nº 39.753/2019](#18-decreto-distrital-nº-397532019)**
-  - 🟢 [18 Decreto Distrital nº 39.753/2019](#18-decreto-distrital-nº-397532019) · 0
+  - ⚪ [18 Decreto Distrital nº 39.753/2019](#18-decreto-distrital-nº-397532019) · Questões Inéditas
 - **[19. Decreto Distrital nº 39.803/2019](#19-decreto-distrital-nº-398032019)**
-  - 🟢 [19 Decreto Distrital nº 39.803/2019](#19-decreto-distrital-nº-398032019) · 0
+  - ⚪ [19 Decreto Distrital nº 39.803/2019](#19-decreto-distrital-nº-398032019) · Questões Inéditas
 - **[20. Decreto Distrital nº 39.828/2019](#20-decreto-distrital-nº-398282019)**
-  - 🟢 [20 Decreto Distrital nº 39.828/2019](#20-decreto-distrital-nº-398282019) · 0
+  - ⚪ [20 Decreto Distrital nº 39.828/2019](#20-decreto-distrital-nº-398282019) · Questões Inéditas
 - **[21. Lei Complementar Federal nº 123/2006](#21-lei-complementar-federal-nº-1232006)**
   - 🔴 [21 Lei Complementar Federal nº 123/2006](#21-lei-complementar-federal-nº-1232006) · 37 · ▲26
 - **[22. Legislação Diversa](#22-legislação-diversa)**
-  - 🟢 [22.1 Lei Complementar Distrital nº 53/1997 (Equipamento Emissor de Cupom Fiscal – ECF)](#221-lei-complementar-distrital-nº-531997-equipamento-emissor-de-cupom-fiscal-ecf) · 0
-  - 🟢 [22.2 Ajuste SINIEF nº 07/2005 (Nota Fiscal Eletrônica - NF-e)](#222-ajuste-sinief-nº-072005-nota-fiscal-eletrônica---nf-e) · 0
-  - 🟢 [22.3 Decreto Distrital nº 26.529/2006 e Portaria SEF nº 210/2006 (Livro Fiscal Eletrônico)](#223-decreto-distrital-nº-265292006-e-portaria-sef-nº-2102006-livro-fiscal-eletrônico) · 0
-  - 🟢 [22.4 Lei Federal nº 9.784/1999 e suas alterações, aplicável no Distrito Federal por força da Lei Distrital nº 2.834/2001 e suas alterações](#224-lei-federal-nº-97841999-e-suas-alterações-aplicável-no-distrito-federal-por-força-da-lei-distrital-nº-28342001-e-suas-alterações) · 0
+  - ⚪ [22.1 Lei Complementar Distrital nº 53/1997 (Equipamento Emissor de Cupom Fiscal – ECF)](#221-lei-complementar-distrital-nº-531997-equipamento-emissor-de-cupom-fiscal-ecf) · Questões Inéditas
+  - ⚪ [22.2 Ajuste SINIEF nº 07/2005 (Nota Fiscal Eletrônica - NF-e)](#222-ajuste-sinief-nº-072005-nota-fiscal-eletrônica---nf-e) · Questões Inéditas
+  - ⚪ [22.3 Decreto Distrital nº 26.529/2006 e Portaria SEF nº 210/2006 (Livro Fiscal Eletrônico)](#223-decreto-distrital-nº-265292006-e-portaria-sef-nº-2102006-livro-fiscal-eletrônico) · Questões Inéditas
+  - ⚪ [22.4 Lei Federal nº 9.784/1999 e suas alterações, aplicável no Distrito Federal por força da Lei Distrital nº 2.834/2001 e suas alterações](#224-lei-federal-nº-97841999-e-suas-alterações-aplicável-no-distrito-federal-por-força-da-lei-distrital-nº-28342001-e-suas-alterações) · Questões Inéditas
 
 ## Assuntos mais cobrados
 
@@ -86,7 +86,7 @@
 
 ### 1.1 Lei Orgânica do Distrito Federal (Título IV - Da Tributação e do Orçamento do Distrito Federal)
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.1%20Lei%20Org%C3%A2nica%20do%20Distrito%20Federal%20%28T%C3%ADtulo%20IV%20-%20Da%20Tributa%C3%A7%C3%A3o%20e%20do%20Or%C3%A7amento%20do%20Distrito%20Federal%29)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.1%20Lei%20Org%C3%A2nica%20do%20Distrito%20Federal%20%28T%C3%ADtulo%20IV%20-%20Da%20Tributa%C3%A7%C3%A3o%20e%20do%20Or%C3%A7amento%20do%20Distrito%20Federal%29)
 
 **Palavras-chave:** contribuição previdenciária · noventa dias · contribuição · iluminação pública · fatura de consumo de energia elétrica · taxas · base de cálculo própria de impostos · específicos e divisíveis
 
@@ -161,7 +161,7 @@
 
 ### 2.1 Decreto-Lei nº 82/1966 (regula o Sistema Tributário do Distrito Federal)
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.1%20Decreto-Lei%20n%C2%BA%2082%2F1966%20%28regula%20o%20Sistema%20Tribut%C3%A1rio%20do%20Distrito%20Federal%29)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.1%20Decreto-Lei%20n%C2%BA%2082%2F1966%20%28regula%20o%20Sistema%20Tribut%C3%A1rio%20do%20Distrito%20Federal%29)
 
 **Palavras-chave:** obrigação principal · fato gerador · penalidade pecuniária · obrigação acessória · penalidade · consulta · sistema tributário do distrito federal · imposto predial e territorial urbano
 
@@ -234,7 +234,7 @@
 
 ### 3 Processo Administrativo Fiscal Contencioso e Voluntário do Distrito Federal (Lei Distrital nº 4.567/2011 e Decreto nº 33.269/2011)
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Processo%20Administrativo%20Fiscal%20Contencioso%20e%20Volunt%C3%A1rio%20do%20Distrito%20Federal%20%28Lei%20Distrital%20n%C2%BA%204.567%2F2011%20e%20Decreto%20n%C2%BA%2033.269%2F2011%29)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Processo%20Administrativo%20Fiscal%20Contencioso%20e%20Volunt%C3%A1rio%20do%20Distrito%20Federal%20%28Lei%20Distrital%20n%C2%BA%204.567%2F2011%20e%20Decreto%20n%C2%BA%2033.269%2F2011%29)
 
 **Palavras-chave:** via postal · suspeição · jurisdição contenciosa · voluntária · motivação · devido processo legal · públicos · sigilo
 
@@ -577,7 +577,7 @@
 
 ### 4.4 Decreto Distrital nº 18.955/1997 e seus anexos e suas alterações (Regulamento do ICMS - RICMS)
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.4%20Decreto%20Distrital%20n%C2%BA%2018.955%2F1997%20e%20seus%20anexos%20e%20suas%20altera%C3%A7%C3%B5es%20%28Regulamento%20do%20ICMS%20-%20RICMS%29)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.4%20Decreto%20Distrital%20n%C2%BA%2018.955%2F1997%20e%20seus%20anexos%20e%20suas%20altera%C3%A7%C3%B5es%20%28Regulamento%20do%20ICMS%20-%20RICMS%29)
 
 **Palavras-chave:** fato gerador · energia elétrica · petróleo · não incide · alimentação e bebidas · icms · estabelecimento · circulação de mercadorias
 
@@ -720,7 +720,7 @@
 
 ### 5.2 Lei Complementar Federal nº 157/2016
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.2%20Lei%20Complementar%20Federal%20n%C2%BA%20157%2F2016)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.2%20Lei%20Complementar%20Federal%20n%C2%BA%20157%2F2016)
 
 **Palavras-chave:** alíquota mínima · alíquota mínima do iss · 7.02 e 7.05 · 16.01 · benefícios tributários · lei municipal · tomador · câmara municipal
 
@@ -820,7 +820,7 @@
 
 ### 5.3 Lei Complementar Distrital nº 687/2003 e suas alterações
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.3%20Lei%20Complementar%20Distrital%20n%C2%BA%20687%2F2003%20e%20suas%20altera%C3%A7%C3%B5es)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.3%20Lei%20Complementar%20Distrital%20n%C2%BA%20687%2F2003%20e%20suas%20altera%C3%A7%C3%B5es)
 
 **Palavras-chave:** lei complementar federal · novas hipóteses de incidência · local da prestação · legislação distrital anterior · saneamento ambiental · locação de bens móveis · lista anexa · legislação tributária do iss
 
@@ -875,7 +875,7 @@
 
 ### 5.4 Lei Complementar Distrital nº 937/2017 e suas alterações
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.4%20Lei%20Complementar%20Distrital%20n%C2%BA%20937%2F2017%20e%20suas%20altera%C3%A7%C3%B5es)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.4%20Lei%20Complementar%20Distrital%20n%C2%BA%20937%2F2017%20e%20suas%20altera%C3%A7%C3%B5es)
 
 **Palavras-chave:** alíquota mínima · anexo único · estabelecimento prestador · restituição · local · lista de serviços · lei complementar federal nº 157/2016 · distrito federal
 
@@ -1222,7 +1222,7 @@
 
 ### 7.2 Decreto Distrital nº 34.024/2012 (regulamenta a legislação do IPVA)
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.2%20Decreto%20Distrital%20n%C2%BA%2034.024%2F2012%20%28regulamenta%20a%20legisla%C3%A7%C3%A3o%20do%20IPVA%29)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.2%20Decreto%20Distrital%20n%C2%BA%2034.024%2F2012%20%28regulamenta%20a%20legisla%C3%A7%C3%A3o%20do%20IPVA%29)
 
 **Palavras-chave:** veículo automotor · fato gerador · não incidência · ipva · posse legítima · contraprestação · registrado e licenciado · autoridades de trânsito
 
@@ -1352,7 +1352,7 @@
 
 ### 8.2 Decreto Distrital nº 34.982/2013 (regulamenta o ITCD)
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C8.2%20Decreto%20Distrital%20n%C2%BA%2034.982%2F2013%20%28regulamenta%20o%20ITCD%29)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C8.2%20Decreto%20Distrital%20n%C2%BA%2034.982%2F2013%20%28regulamenta%20o%20ITCD%29)
 
 **Palavras-chave:** doação · causa mortis · itcd · sucessão legítima ou testamentária · morte presumida · transferência onerosa · excesso não oneroso · patrimônio comum
 
@@ -1497,7 +1497,7 @@
 
 ### 9.2 Decreto Distrital nº 27.576/2006 e suas alterações (regulamenta o ITBI)
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C9.2%20Decreto%20Distrital%20n%C2%BA%2027.576%2F2006%20e%20suas%20altera%C3%A7%C3%B5es%20%28regulamenta%20o%20ITBI%29)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C9.2%20Decreto%20Distrital%20n%C2%BA%2027.576%2F2006%20e%20suas%20altera%C3%A7%C3%B5es%20%28regulamenta%20o%20ITBI%29)
 
 **Palavras-chave:** direitos reais · itbi · garantia · realização de capital · atividade preponderante · 24 meses · inter vivos · imóveis
 
@@ -1572,7 +1572,7 @@
 
 ### 10 Taxa de Limpeza Pública (TLP): Lei Federal nº 6.945/1981 e suas alterações, Decreto-lei nº 82/1966 e suas alterações aplicável por força do Art
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C10%20Taxa%20de%20Limpeza%20P%C3%BAblica%20%28TLP%29%3A%20Lei%20Federal%20n%C2%BA%206.945%2F1981%20e%20suas%20altera%C3%A7%C3%B5es%2C%20Decreto-lei%20n%C2%BA%2082%2F1966%20e%20suas%20altera%C3%A7%C3%B5es%20aplic%C3%A1vel%20por%20for%C3%A7a%20do%20Art)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C10%20Taxa%20de%20Limpeza%20P%C3%BAblica%20%28TLP%29%3A%20Lei%20Federal%20n%C2%BA%206.945%2F1981%20e%20suas%20altera%C3%A7%C3%B5es%2C%20Decreto-lei%20n%C2%BA%2082%2F1966%20e%20suas%20altera%C3%A7%C3%B5es%20aplic%C3%A1vel%20por%20for%C3%A7a%20do%20Art)
 
 **Palavras-chave:** taxa de limpeza pública · fato gerador · efetiva ou potencial · posto à disposição · destinação sanitária · lixo coletado · limpeza de vias · logradouros
 
@@ -1651,7 +1651,7 @@
 
 ### 11.1 Lei Distrital nº 673/2002 (Lei da CIP)
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C11.1%20Lei%20Distrital%20n%C2%BA%20673%2F2002%20%28Lei%20da%20CIP%29)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C11.1%20Lei%20Distrital%20n%C2%BA%20673%2F2002%20%28Lei%20da%20CIP%29)
 
 **Palavras-chave:** rateio · base de cálculo · concessionária · iluminação pública · vias e logradouros · distrito federal · contribuinte · proprietário
 
@@ -1688,7 +1688,7 @@
 
 ### 11.2 Decreto Distrital nº 23.499/2002 e suas alterações (regulamenta a CIP)
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C11.2%20Decreto%20Distrital%20n%C2%BA%2023.499%2F2002%20e%20suas%20altera%C3%A7%C3%B5es%20%28regulamenta%20a%20CIP%29)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C11.2%20Decreto%20Distrital%20n%C2%BA%2023.499%2F2002%20e%20suas%20altera%C3%A7%C3%B5es%20%28regulamenta%20a%20CIP%29)
 
 **Palavras-chave:** estados estrangeiros · eficientização · fato gerador · isenção · contribuição de iluminação pública · lei complementar distrital · vias e logradouros · distrito federal
 
@@ -1728,7 +1728,7 @@
 
 ### 12 Contribuição de Melhoria (Decreto-Lei nº 82/1966 e suas alterações aplicável por força do Art
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C12%20Contribui%C3%A7%C3%A3o%20de%20Melhoria%20%28Decreto-Lei%20n%C2%BA%2082%2F1966%20e%20suas%20altera%C3%A7%C3%B5es%20aplic%C3%A1vel%20por%20for%C3%A7a%20do%20Art)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C12%20Contribui%C3%A7%C3%A3o%20de%20Melhoria%20%28Decreto-Lei%20n%C2%BA%2082%2F1966%20e%20suas%20altera%C3%A7%C3%B5es%20aplic%C3%A1vel%20por%20for%C3%A7a%20do%20Art)
 
 **Palavras-chave:** contribuição de melhoria · zona beneficiada · programa extraordinário · menor interesse geral · proprietários · obras públicas · despesa realizada · memorial descritivo
 
@@ -1783,7 +1783,7 @@
 
 ### 13 Lei Complementar Distrital nº 833/2011 e suas alterações (Parcelamento de créditos de natureza tributária e não tributária de titularidade do Distrito
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C13%20Lei%20Complementar%20Distrital%20n%C2%BA%20833%2F2011%20e%20suas%20altera%C3%A7%C3%B5es%20%28Parcelamento%20de%20cr%C3%A9ditos%20de%20natureza%20tribut%C3%A1ria%20e%20n%C3%A3o%20tribut%C3%A1ria%20de%20titularidade%20do%20Distrito)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C13%20Lei%20Complementar%20Distrital%20n%C2%BA%20833%2F2011%20e%20suas%20altera%C3%A7%C3%B5es%20%28Parcelamento%20de%20cr%C3%A9ditos%20de%20natureza%20tribut%C3%A1ria%20e%20n%C3%A3o%20tribut%C3%A1ria%20de%20titularidade%20do%20Distrito)
 
 **Palavras-chave:** recuperação judicial · dívida ativa · créditos · 60 meses · parcelados · ação fiscal · sonegação, fraude ou conluio · parcela inicial mínima
 
@@ -1828,7 +1828,7 @@
 
 ### 14 Lei Complementar Distrital nº 435/2001 (Atualização monetária dos créditos de natureza tributária e não tributária do Distrito Federal)
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C14%20Lei%20Complementar%20Distrital%20n%C2%BA%20435%2F2001%20%28Atualiza%C3%A7%C3%A3o%20monet%C3%A1ria%20dos%20cr%C3%A9ditos%20de%20natureza%20tribut%C3%A1ria%20e%20n%C3%A3o%20tribut%C3%A1ria%20do%20Distrito%20Federal%29)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C14%20Lei%20Complementar%20Distrital%20n%C2%BA%20435%2F2001%20%28Atualiza%C3%A7%C3%A3o%20monet%C3%A1ria%20dos%20cr%C3%A9ditos%20de%20natureza%20tribut%C3%A1ria%20e%20n%C3%A3o%20tribut%C3%A1ria%20do%20Distrito%20Federal%29)
 
 **Palavras-chave:** inpc · secretário de fazenda e planejamento · taxa selic · ibge · 1° de janeiro · atualizados anualmente · doze meses · novembro
 
@@ -2097,7 +2097,7 @@
 
 ### 17 Lei Distrital nº 6.225/2018
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C17%20Lei%20Distrital%20n%C2%BA%206.225%2F2018)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C17%20Lei%20Distrital%20n%C2%BA%206.225%2F2018)
 
 **Palavras-chave:** desistência · remissão · 8 de agosto de 2017 · constituídos ou não · prévio convênio · embargos à execução fiscal · renúncia · custas
 
@@ -2142,7 +2142,7 @@
 
 ### 18 Decreto Distrital nº 39.753/2019
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C18%20Decreto%20Distrital%20n%C2%BA%2039.753%2F2019)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C18%20Decreto%20Distrital%20n%C2%BA%2039.753%2F2019)
 
 **Palavras-chave:** goiás · crédito outorgado · distrito federal · convênio icms 190/2017 · lei complementar federal · ampliação · benefícios fiscais · vedada apenas
 
@@ -2202,7 +2202,7 @@
 
 ### 19 Decreto Distrital nº 39.803/2019
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C19%20Decreto%20Distrital%20n%C2%BA%2039.803%2F2019)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C19%20Decreto%20Distrital%20n%C2%BA%2039.803%2F2019)
 
 **Palavras-chave:** emprega-df · carta de intenções · mato grosso do sul · importações do exterior · decreto · proimp-df · ato conjunto · secretários de estado
 
@@ -2272,7 +2272,7 @@
 
 ### 20 Decreto Distrital nº 39.828/2019
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C20%20Decreto%20Distrital%20n%C2%BA%2039.828%2F2019)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C20%20Decreto%20Distrital%20n%C2%BA%2039.828%2F2019)
 
 **Palavras-chave:** convênio icms 190/2017 · goiás · mato grosso · lc 160/2017 · benefícios fiscais · ampliação · redução · bertalha
 
@@ -2410,7 +2410,7 @@
 
 ### 22.1 Lei Complementar Distrital nº 53/1997 (Equipamento Emissor de Cupom Fiscal – ECF)
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C22.1%20Lei%20Complementar%20Distrital%20n%C2%BA%2053%2F1997%20%28Equipamento%20Emissor%20de%20Cupom%20Fiscal%20%E2%80%93%20ECF%29)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C22.1%20Lei%20Complementar%20Distrital%20n%C2%BA%2053%2F1997%20%28Equipamento%20Emissor%20de%20Cupom%20Fiscal%20%E2%80%93%20ECF%29)
 
 **Palavras-chave:** próecf · crédito presumido do icms · venda ou revenda de bens a varejo · prestadoras de serviços · meio de emissão · manual · expressa autorização · equipamentos não autorizados
 
@@ -2463,7 +2463,7 @@
 
 ### 22.2 Ajuste SINIEF nº 07/2005 (Nota Fiscal Eletrônica - NF-e)
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C22.2%20Ajuste%20SINIEF%20n%C2%BA%2007%2F2005%20%28Nota%20Fiscal%20Eletr%C3%B4nica%20-%20NF-e%29)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C22.2%20Ajuste%20SINIEF%20n%C2%BA%2007%2F2005%20%28Nota%20Fiscal%20Eletr%C3%B4nica%20-%20NF-e%29)
 
 **Palavras-chave:** autorização de uso · arquivo digital · nf-e · transmitido eletronicamente · dolo, fraude, simulação · documento fiscal idôneo · formalmente regular · vantagem indevida
 
@@ -2486,7 +2486,7 @@
 
 ### 22.3 Decreto Distrital nº 26.529/2006 e Portaria SEF nº 210/2006 (Livro Fiscal Eletrônico)
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C22.3%20Decreto%20Distrital%20n%C2%BA%2026.529%2F2006%20e%20Portaria%20SEF%20n%C2%BA%20210%2F2006%20%28Livro%20Fiscal%20Eletr%C3%B4nico%29)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C22.3%20Decreto%20Distrital%20n%C2%BA%2026.529%2F2006%20e%20Portaria%20SEF%20n%C2%BA%20210%2F2006%20%28Livro%20Fiscal%20Eletr%C3%B4nico%29)
 
 **Palavras-chave:** arquivo digital · simples nacional · limite de receita bruta · livros fiscais · ato cotepe · cadastro fiscal · iniciado suas atividades · dispensados
 
@@ -2509,7 +2509,7 @@
 
 ### 22.4 Lei Federal nº 9.784/1999 e suas alterações, aplicável no Distrito Federal por força da Lei Distrital nº 2.834/2001 e suas alterações
 
-🟢 **3º nível — cobrança baixa** · 0 questões de prova real · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C22.4%20Lei%20Federal%20n%C2%BA%209.784%2F1999%20e%20suas%20altera%C3%A7%C3%B5es%2C%20aplic%C3%A1vel%20no%20Distrito%20Federal%20por%20for%C3%A7a%20da%20Lei%20Distrital%20n%C2%BA%202.834%2F2001%20e%20suas%20altera%C3%A7%C3%B5es)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C22.4%20Lei%20Federal%20n%C2%BA%209.784%2F1999%20e%20suas%20altera%C3%A7%C3%B5es%2C%20aplic%C3%A1vel%20no%20Distrito%20Federal%20por%20for%C3%A7a%20da%20Lei%20Distrital%20n%C2%BA%202.834%2F2001%20e%20suas%20altera%C3%A7%C3%B5es)
 
 **Palavras-chave:** poderes legislativo e judiciário · função administrativa · processo administrativo federal · autoridade · entidade · personalidade jurídica · poder de decisão · interesse geral
 
