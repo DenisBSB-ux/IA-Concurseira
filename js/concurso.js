@@ -874,7 +874,8 @@ function concursoEditalLinhas(m){
         const soSubs = it && it.reN && !it.reN.test(' ' + concNorm(x.t) + ' ');
         const rep = ((CONCURSO.itensRepetidos || {})[em] || []).includes(x.n);      // assunto que o edital repete em outra matéria e a lista já cobre lá
         out.push({ n: String(x.n), label: x.n + ' ' + t, pai: (x.subs || []).length > 0, rep });
-        (x.subs || []).forEach(sb => { if(soSubs && !it.reN.test(' ' + concNorm(sb) + ' ')) return; const mm = String(sb).match(/^(\d+(?:\.\d+)*)\.?\s+(.*)$/); if(mm) out.push({ n: mm[1], label: mm[1] + ' ' + mm[2].replace(/\s*\.\s*$/, ''), pai: false, rep }); });
+        const numsSubs = (x.subs || []).map(sb => (String(sb).match(/^(\d+(?:\.\d+)*)\.?\s/) || [])[1]).filter(Boolean);      // subitem que tem filhos (ex.: 4.6 com 4.6.1 e 4.6.2) é cabeçalho: a questão cai na folha, então ele não é FALTA
+        (x.subs || []).forEach(sb => { if(soSubs && !it.reN.test(' ' + concNorm(sb) + ' ')) return; const mm = String(sb).match(/^(\d+(?:\.\d+)*)\.?\s+(.*)$/); if(mm) out.push({ n: mm[1], label: mm[1] + ' ' + mm[2].replace(/\s*\.\s*$/, ''), pai: numsSubs.some(n => n.startsWith(mm[1] + '.')), rep }); });
       });
     });
     return out;
