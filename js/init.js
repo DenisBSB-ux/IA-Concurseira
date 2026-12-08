@@ -119,6 +119,19 @@ setTimeout(verificarNovaVersao, _tentativaDeAtualizar() ? 3000 : 20000);      //
   setInterval(()=>{ try{ snapshotDiario(); backupArquivoAutomatico(); }catch(_){} }, 6*3600*1000);
   APP_INICIADO = true;
   render();
+  // link direto das apostilas (botão "Treinar este assunto"): ?treinar=Matéria||Assunto inicia só as questões daquele assunto
+  try{
+    const tr = new URLSearchParams(location.search).get('treinar');
+    if(tr){
+      const [m, tema] = tr.split('||'), qs = questoesDaMateria(m).filter(q=>(q.tema||'Geral')===tema);
+      try{ history.replaceState(null, '', location.pathname + location.hash); }catch(_){}
+      if(qs.length){
+        STATE.materia = m; setLocalTab(m, 'simulado');
+        STATE.quiz = { queue: shuffle(qs.map(q=>q.uid)), idx:0, respostas:{}, finished:false, materia:m, tema, origemErros:true };
+        salvarQuizEmAndamento(); render();
+      }
+    }
+  }catch(e){ console.warn('link treinar falhou', e); }
   // salvamento automático silencioso a cada minuto, além do salvamento
   // já disparado a cada resposta/ação
   setInterval(()=>{ saveProgress(); }, 60000);

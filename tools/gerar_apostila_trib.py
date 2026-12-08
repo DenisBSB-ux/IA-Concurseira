@@ -5,8 +5,11 @@ Conteúdo = texto literal dos artigos mais cobrados + regras (📌), armadilhas 
 Saída: apostilas/<slug>/<Nome>_apostila.pdf + .md ao lado e o botão em js/apostilas-dados.js (padrão da Lei 4.717: só PDF + botão).
 Uso: python3 tools/gerar_apostila_trib.py <lista_final.md> [dt|lt|todas]"""
 import re, os, sys, math, json, datetime, unicodedata, subprocess, collections
+from urllib.parse import quote
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); HOJE = datetime.date.today()
-LISTA = sys.argv[1]; QUAL = sys.argv[2] if len(sys.argv) > 2 else 'todas'
+LISTA = sys.argv[1]; QUAL = sys.argv[2] if len(sys.argv) > 2 else 'uni'
+BANCA_ALVO = os.environ.get('BANCA_ALVO', 'CEBRASPE')      # banca da prova: peso 1; as demais valem 0,5 na pontuação do nível
+MATERIA_SITE = 'D.Tributário'
 def norm(x): return re.sub(r'[^a-z0-9]+', ' ', ''.join(c for c in unicodedata.normalize('NFD', x.lower()) if unicodedata.category(c) != 'Mn')).strip()
 # ---- edital (SEEC-DF 2019): folhas por matéria ----
 emb = open(os.path.join(RAIZ, 'js', 'concursos-embutidos.js'), encoding='utf-8').read()
@@ -97,7 +100,9 @@ def secao(rot, qs, kart, tx, cap=1100, npts=8):
     pontos = dedup(mais_repetidos([x for q in qs for x in q['pt']]), npts)
     pontos = [('★ ' if i < 3 else '') + x for i, x in enumerate(pontos)]
     reais = [q for q in qs if not q['ined']]; cb = collections.Counter((q['banca'], q['ano']) for q in reais)
-    s = dict(chaves=chaves, titulo=rot, lei=lei, pontos=pontos, sem_texto=not lei, n=len(qs), reais=len(reais), ined=len(qs) - len(reais), bancas=cb.most_common())
+    alvo = sum(1 for q in reais if q['banca'].upper().startswith(BANCA_ALVO.upper())); rec = sum(1 for q in reais if q['ano'].isdigit() and int(q['ano']) >= 2024)
+    tema = collections.Counter(q['ass'] for q in qs).most_common(1)[0][0]
+    s = dict(recentes=rec, score=alvo + 0.5 * (len(reais) - alvo), tema=tema, chaves=chaves, titulo=rot, lei=lei, pontos=pontos, sem_texto=not lei, n=len(qs), reais=len(reais), ined=len(qs) - len(reais), bancas=cb.most_common())
     pg = dedup([x for q in qs for x in q['peg']], 2, 200); mc = dedup([x for q in qs for x in q['mac']], 2, 120)
     if pg: s['peg'] = ' '.join(pg)
     if mc: s['macete'] = ' '.join(mc)
@@ -155,58 +160,92 @@ def render(ap, pdf, md):
     def caixa(rot, texto, cor):
         t = Table([[Paragraph(f'<b>{rot}</b> {rich(texto)}', st['box'])]], colWidths=[170 * mm])
         t.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, -1), cor), ('BOX', (0, 0), (-1, -1), 0.5, BORDA), ('LEFTPADDING', (0, 0), (-1, -1), 8), ('RIGHTPADDING', (0, 0), (-1, -1), 8), ('TOPPADDING', (0, 0), (-1, -1), 5), ('BOTTOMPADDING', (0, 0), (-1, -1), 5)])); return t
-    doc = BaseDocTemplate(pdf, pagesize=A4, leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=20 * mm, title=f'{ap["nome"]} — Apostila do edital SEEC-DF', author='IAC')
+    PAG = {}
+    def anc(id_): m = Spacer(1, 0.1); m.anc = id_; return m      # marcador sem altura: registra a página do assunto (afterFlowable)
+    class Doc(BaseDocTemplate):
+        def afterFlowable(self, f):
+            a = getattr(f, 'anc', None)
+            if a: PAG[a] = self.page
+    doc = Doc(pdf, pagesize=A4, leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=20 * mm, title=f'{ap["nome"]} — Apostila do edital SEEC-DF', author='IAC')
     doc.addPageTemplates([PageTemplate(id='p', frames=[Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id='f')])])
-    E = [Spacer(1, 30 * mm), Paragraph('M A T E R I A L &nbsp; D E &nbsp; E S T U D O', st['kick']), Paragraph(ap['nome'], st['capa']), Paragraph(ap['sub'], st['sub']),
-         Paragraph(f'Organizada pelos itens do edital de {ap["materia"]} (SEEC-DF 2019, Auditor Fiscal da Receita do DF). Conferido em {HOJE.strftime("%d/%m/%Y")}.', st['meta']), Spacer(1, 8 * mm)]
-    for p in ap['intro']: E.append(Paragraph(rich(p), st['txt']))
-    E += [PageBreak(), Paragraph('<a name="sumario"/>Sumário — itens do edital (clique para ir ao assunto)', st['h1']), Spacer(1, 4)]
-    leg = Table([[Paragraph(f'<b>{n}</b>', st['box']) for n in ('1º nível — alta', '2º nível — média', '3º nível — baixa')], [Paragraph(x, st['box']) for x in (f'{math.ceil(lg["c1"])} a {lg["hi"]} questões', f'{math.ceil(lg["c2"])} a {math.ceil(lg["c1"]) - 1} questões', f'{lg["lo"]} a {math.ceil(lg["c2"]) - 1} questões')]], colWidths=[56 * mm] * 3)
-    leg.setStyle(TableStyle([('BACKGROUND', (0, 0), (0, -1), COR[1]), ('BACKGROUND', (1, 0), (1, -1), COR[2]), ('BACKGROUND', (2, 0), (2, -1), COR[3]), ('GRID', (0, 0), (-1, -1), 0.4, BORDA)]))
-    E += [Paragraph(f'Cores pela amplitude de questões de prova real por assunto (mínimo {lg["lo"]}, máximo {lg["hi"]}), dividida em 3 faixas iguais:', st['sel']), leg, Spacer(1, 6)]
-    for c in ap['caps']:
-        E.append(Paragraph(f'<b>{link(c["id"], str(c["n"]) + ". " + rich(c["t"]))}</b>', st['sum']))
-        for x in c['secs']: E.append(faixa(x['lv'], Paragraph(link(x['id'], rich(x['titulo'])) + f' <font size=8 color="#5b6577">· {x["reais"]} questões</font>', ParagraphStyle('is', parent=st['sum'], fontSize=9, leading=12.5)), 160))
-    if ap.get('rank'):
-        E += [PageBreak(), Paragraph('Assuntos mais cobrados', st['h1']), Paragraph('Ordem pela quantidade de questões de prova real (as inéditas não entram). Estude primeiro o topo da lista.' + (f' Banca: {UN} (todas as questões).' if UN else ''), st['sel'])]
-        dados = [[Paragraph('<b>Assunto</b>', st['box']), Paragraph('<b>Qtd</b>', st['box']), Paragraph('<b>' + ('Ano (quantidade)' if UN else 'Banca: ano (quantidade)') + '</b>', st['box'])]] + [[Paragraph(link(x['id'], rich(x['titulo'])[:110]), st['box']), Paragraph(str(x['reais']), st['box']), Paragraph(rich(resumo_bancas(x['bancas'], UN)), st['box'])] for x in ap['rank'] if x['reais']]
-        t = Table(dados, colWidths=[78 * mm, 12 * mm, 80 * mm], repeatRows=1)
-        t.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, 0), colors.HexColor('#dfe8f5')), ('GRID', (0, 0), (-1, -1), 0.4, BORDA), ('VALIGN', (0, 0), (-1, -1), 'TOP')] + [('BACKGROUND', (0, k + 1), (-1, k + 1), COR[x['lv']]) for k, x in enumerate([y for y in ap['rank'] if y['reais']])])); E.append(t)
-    E += [Spacer(1, 8), caixa('Como usar.', 'Estude o texto da lei, leia as regras que a banca cobra e resolva em seguida as questões do mesmo assunto. Valores e prazos mudam por reforma: **confira o vigente** na fonte oficial antes da prova.', FUNDO), PageBreak()]
-    for c in ap['caps']:
-        E += [Paragraph(f'<a name="{c["id"]}"/>{c["n"]}. {c["t"]}', st['h1']), Paragraph(f'Assunto {c["n"]} do edital · {link("sumario", "↑ sumário")}', st['sel'])]
-        for s in c['secs']:
-            E.append(KeepTogether([faixa(s['lv'], [Paragraph(f'<a name="{s["id"]}"/>{rich(s["titulo"])}', ParagraphStyle('h2c', parent=st['h2'], spaceBefore=0, spaceAfter=1)), Paragraph(f'<b>{s["nivel"]}</b> · {s["reais"]} questões de prova real · {s["ined"]} inéditas · {link("sumario", "↑ sumário")}', st['sel'])])]))
-            if s['lei']:
-                E.append(Paragraph('Texto da lei', st['h3']))
-                for x in s['lei']: E.append(Paragraph(rich(x), ParagraphStyle('li', parent=st['txt'], leftIndent=8 if x.startswith('•') else 0)))
-            elif s.get('aviso'): E.append(caixa('Atenção.', s['aviso'], PEG))
-            if s['chaves']: E += [Spacer(1, 2), caixa('Palavras-chave.', ' · '.join('==' + k + '==' for k in s['chaves']), colors.HexColor('#fffbe6'))]
-            if s['bancas']:
-                E.append(Paragraph('Banca / ano / quantidade', st['h3']))
-                cab = ['Ano', 'Quantidade'] if UN else ['Banca', 'Anos (quantidade)']
-                tb = Table([[Paragraph(f'<b>{c}</b>', st['box']) for c in cab]] + [[Paragraph(c, st['box']) for c in l] for l in tabela_bancas(s, UN)], colWidths=[40 * mm, 60 * mm] if UN else [35 * mm, 135 * mm], hAlign='LEFT')
-                tb.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, 0), colors.HexColor('#dfe8f5')), ('GRID', (0, 0), (-1, -1), 0.4, BORDA)])); E.append(tb)
-            if s['pontos']:
-                E.append(Paragraph('O que a banca cobra <font size=8 color="#5b6577">(★ = pontos mais repetidos nas questões)</font>', st['h3']))
-                for x in s['pontos']: E.append(Paragraph('•&nbsp; ' + rich(x), ParagraphStyle('li2', parent=st['txt'], leftIndent=10, firstLineIndent=-8)))
-            if s.get('macete'): E += [Spacer(1, 3), caixa('Macete.', s['macete'], colors.HexColor('#e8f5ee'))]
-            if s.get('peg'): E += [Spacer(1, 3), caixa('Pegadinha.', s['peg'], PEG)]
-        E.append(PageBreak())
-    E += [Paragraph('Fontes', st['h1']), Spacer(1, 6)] + [Paragraph('•&nbsp; ' + rich(f), st['txt']) for f in ap['fontes']]
-    doc.build(E, canvasmaker=Num)
+    def treino(x, md=False):       # link para o app (relativo ao PDF/.md): inicia só as questões do assunto
+        u = '../../index.html?treinar=' + quote(MATERIA_SITE + '||' + x['tema'], safe='')
+        return f'[🎯 Treinar este assunto]({u})' if md else f'<a href="{u}" color="#1f4e8c">➤ Treinar este assunto</a>'
+    def pg(id_): return f'p. {PAG.get(id_, 0):>2}'
+    def construir_E():
+        E = [Spacer(1, 30 * mm), Paragraph('M A T E R I A L &nbsp; D E &nbsp; E S T U D O', st['kick']), Paragraph(ap['nome'], st['capa']), Paragraph(ap['sub'], st['sub']),
+             Paragraph(f'Organizada pelos itens do edital de {ap["materia"]} (SEEC-DF 2019, Auditor Fiscal da Receita do DF). Conferido em {HOJE.strftime("%d/%m/%Y")}.', st['meta']), Spacer(1, 8 * mm)]
+        for p_ in ap['intro']: E.append(Paragraph(rich(p_), st['txt']))
+        E += [PageBreak(), Paragraph('<a name="sumario"/>Sumário — itens do edital (clique para ir ao assunto)', st['h1']), Spacer(1, 4)]
+        ft = faixas_txt(lg)
+        leg_ = Table([[Paragraph(f'<b>{n}</b>', st['box']) for n in ('1º nível — alta', '2º nível — média', '3º nível — baixa')], [Paragraph(x, st['box']) for x in ft]], colWidths=[56 * mm] * 3)
+        leg_.setStyle(TableStyle([('BACKGROUND', (0, 0), (0, -1), COR[1]), ('BACKGROUND', (1, 0), (1, -1), COR[2]), ('BACKGROUND', (2, 0), (2, -1), COR[3]), ('GRID', (0, 0), (-1, -1), 0.4, BORDA)]))
+        E += [Paragraph(f'Cores pela amplitude da pontuação por assunto (mínimo {fmt(lg["lo"])}, máximo {fmt(lg["hi"])}), em 3 faixas iguais. Pontuação = questões de prova real da banca da prova ({BANCA_ALVO}) + metade das demais. ▲ = com questões de 2024 a 2026.', st['sel']), leg_, Spacer(1, 6)]
+        pa = None
+        for c in ap['caps']:
+            if c.get('parte') and c['parte'] != pa: pa = c['parte']; E += [Spacer(1, 6), Paragraph(f'<b>{pa}</b>', ParagraphStyle('pp', parent=st['h2'], textColor=AZ))]
+            E.append(Paragraph(f'<b>{link(c["id"], str(c["n"]) + ". " + rich(c["t"]))}</b>', st['sum']))
+            for x in c['secs']: E.append(faixa(x['lv'], Paragraph(link(x['id'], rich(x['titulo'])) + f' <font size=8 color="#5b6577">· {x["reais"]} questões{" · ▲" + str(x["recentes"]) if x["recentes"] else ""} · {pg(x["id"])}</font>', ParagraphStyle('is', parent=st['sum'], fontSize=9, leading=12.5)), 160))
+        if ap.get('rank'):
+            E += [PageBreak(), Paragraph('Assuntos mais cobrados', st['h1']), Paragraph('Ordem pela pontuação (questões de prova real; as inéditas não entram). Estude primeiro o topo da lista.' + (f' Banca: {UN} (todas as questões).' if UN else ''), st['sel'])]
+            dados = [[Paragraph(f'<b>{c}</b>', st['box']) for c in ('Assunto', 'Qtd', '▲ 24-26', ('Ano (quantidade)' if UN else 'Banca: ano (quantidade)'))]] + [[Paragraph(link(x['id'], rich(x['titulo'])[:100]) + f' <font size=7 color="#5b6577">{pg(x["id"])}</font>', st['box']), Paragraph(str(x['reais']), st['box']), Paragraph(str(x['recentes'] or '—'), st['box']), Paragraph(rich(resumo_bancas(x['bancas'], UN)), st['box'])] for x in ap['rank']]
+            t = Table(dados, colWidths=[66 * mm, 13 * mm, 17 * mm, 74 * mm], repeatRows=1)
+            t.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, 0), colors.HexColor('#dfe8f5')), ('GRID', (0, 0), (-1, -1), 0.4, BORDA), ('VALIGN', (0, 0), (-1, -1), 'TOP')] + [('BACKGROUND', (0, k + 1), (-1, k + 1), COR[x['lv']]) for k, x in enumerate(ap['rank'])])); E.append(t)
+        E += [Spacer(1, 8), caixa('Como usar.', 'Estude o texto da lei, leia as regras que a banca cobra e resolva em seguida as questões do mesmo assunto (botão ➤ Treinar em cada assunto). Valores e prazos mudam por reforma: **confira o vigente** na fonte oficial antes da prova.', FUNDO), PageBreak()]
+        pa = None
+        for c in ap['caps']:
+            if c.get('parte') and c['parte'] != pa: pa = c['parte']; E += [Spacer(1, 50 * mm), Paragraph(pa, st['capa']), Paragraph('Itens na ordem do edital.', st['sub']), PageBreak()]
+            h = Paragraph(f'<a name="{c["id"]}"/>{c["n"]}. {c["t"]}', st['h1'])
+            E += [anc(c['id']), h, Paragraph(f'Assunto {c["n"]} do edital · {link("sumario", "↑ sumário")}', st['sel'])]
+            for s in c['secs']:
+                kt = KeepTogether([anc(s['id']), faixa(s['lv'], [Paragraph(f'<a name="{s["id"]}"/>{rich(s["titulo"])}', ParagraphStyle('h2c', parent=st['h2'], spaceBefore=0, spaceAfter=1)), Paragraph(f'<b>{s["nivel"]}</b> · {s["reais"]} questões de prova real{" · <b>▲ " + str(s["recentes"]) + " de 2024–26</b>" if s["recentes"] else ""} · {s["ined"]} inéditas · {link("sumario", "↑ sumário")} · {treino(s)}', st['sel'])])]); E.append(kt)
+                if s['lei']:
+                    E.append(Paragraph('Texto da lei', st['h3']))
+                    for x in s['lei']: E.append(Paragraph(rich(x), ParagraphStyle('li', parent=st['txt'], leftIndent=8 if x.startswith('•') else 0)))
+                elif s.get('aviso'): E.append(caixa('Atenção.', s['aviso'], PEG))
+                if s['chaves']: E += [Spacer(1, 2), caixa('Palavras-chave.', ' · '.join('==' + k + '==' for k in s['chaves']), colors.HexColor('#fffbe6'))]
+                if s['bancas']:
+                    E.append(Paragraph('Banca / ano / quantidade', st['h3']))
+                    cab = ['Ano', 'Quantidade'] if UN else ['Banca', 'Anos (quantidade)']
+                    tb = Table([[Paragraph(f'<b>{c_}</b>', st['box']) for c_ in cab]] + [[Paragraph(c_, st['box']) for c_ in l] for l in tabela_bancas(s, UN)], colWidths=[40 * mm, 60 * mm] if UN else [35 * mm, 135 * mm], hAlign='LEFT')
+                    tb.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, 0), colors.HexColor('#dfe8f5')), ('GRID', (0, 0), (-1, -1), 0.4, BORDA)])); E.append(tb)
+                if s['pontos']:
+                    E.append(Paragraph('O que a banca cobra <font size=8 color="#5b6577">(★ = pontos mais repetidos nas questões)</font>', st['h3']))
+                    for x in s['pontos']: E.append(Paragraph('•&nbsp; ' + rich(x), ParagraphStyle('li2', parent=st['txt'], leftIndent=10, firstLineIndent=-8)))
+                if s.get('macete'): E += [Spacer(1, 3), caixa('Macete.', s['macete'], colors.HexColor('#e8f5ee'))]
+                if s.get('peg'): E += [Spacer(1, 3), caixa('Pegadinha.', s['peg'], PEG)]
+            E.append(PageBreak())
+        # revisão final: só os assuntos do 1º nível, com palavras-chave e os pontos ★
+        E += [Paragraph('<a name="revisao"/>Revisão final — assuntos do 1º nível', st['h1']), Paragraph('Para a véspera da prova: palavras-chave e os pontos mais repetidos dos assuntos de cobrança alta.', st['sel'])]
+        for c in ap['caps']:
+            for s in c['secs']:
+                if s['lv'] != 1: continue
+                bl = [Paragraph(f'<b>{link(s["id"], rich(s["titulo"])[:120])}</b> <font size=8 color="#5b6577">· {s["reais"]} questões · {pg(s["id"])}</font>', st['box'])]
+                if s['chaves']: bl.append(Paragraph('<b>Chaves:</b> ' + rich(' · '.join('==' + k + '==' for k in s['chaves'][:6])), st['box']))
+                for x in [y for y in s['pontos'] if y.startswith('★')][:3]: bl.append(Paragraph('•&nbsp; ' + rich(x[2:]), ParagraphStyle('rv', parent=st['box'], leftIndent=8, firstLineIndent=-8)))
+                E += [faixa(1, bl), Spacer(1, 3)]
+        E += [PageBreak(), Paragraph('Fontes', st['h1']), Spacer(1, 6)] + [Paragraph('•&nbsp; ' + rich(f), st['txt']) for f in ap['fontes']]
+        return E
+    doc.build(construir_E(), canvasmaker=Num)      # 1ª passagem: descobre a página de cada assunto
+    doc = Doc(pdf, pagesize=A4, leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=20 * mm, title=f'{ap["nome"]} — Apostila do edital SEEC-DF', author='IAC')
+    doc.addPageTemplates([PageTemplate(id='p', frames=[Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id='f')])])
+    doc.build(construir_E(), canvasmaker=Num)      # 2ª passagem: sumário e ranking com o número da página
     EM = {1: '🔴', 2: '🟡', 3: '🟢'}
     def slug(t): return re.sub(r'\s+', '-', re.sub(r'[^\w\s-]', '', plano(t).lower().strip()))
-    L = [f'# {ap["nome"]}', '', '## Sumário', '', f'🔴 1º nível: {math.ceil(lg_["c1"])} a {lg_["hi"]} questões · 🟡 2º nível: {math.ceil(lg_["c2"])} a {math.ceil(lg_["c1"]) - 1} · 🟢 3º nível: {lg_["lo"]} a {math.ceil(lg_["c2"]) - 1} (questões de prova real por assunto)', '']
+    L = [f'# {ap["nome"]}', '', '## Sumário', '', f'🔴 1º nível: {faixas_txt(lg_)[0]} · 🟡 2º nível: {faixas_txt(lg_)[1]} · 🟢 3º nível: {faixas_txt(lg_)[2]} (pontuação por assunto: questões de prova real da banca {BANCA_ALVO} + metade das demais; ▲ = com questões de 2024 a 2026)', '']
+    pa = None
     for c in ap['caps']:
+        if c.get('parte') and c['parte'] != pa: pa = c['parte']; L += ['', f'**{pa}**', '']
         L.append(f'- **[{c["n"]}. {c["t"]}](#{slug(str(c["n"]) + ". " + c["t"])})**')
-        L += [f'  - {EM[x["lv"]]} [{plano(x["titulo"])}](#{slug(x["titulo"])}) · {x["reais"]}' for x in c['secs']]
+        L += [f'  - {EM[x["lv"]]} [{plano(x["titulo"])}](#{slug(x["titulo"])}) · {x["reais"]}{" · ▲" + str(x["recentes"]) if x["recentes"] else ""}' for x in c['secs']]
     L.append('')
-    if ap.get('rank'): L += ['## Assuntos mais cobrados', '', '| Assunto | Qtd | ' + ('Ano (quantidade)' if un_ else 'Banca: ano (quantidade)') + ' |', '|---|---|---|'] + [f'| {EM[x["lv"]]} {plano(x["titulo"])[:110]} | {x["reais"]} | {resumo_bancas(x["bancas"], un_)} |' for x in ap['rank'] if x['reais']] + ['']
+    if ap.get('rank'): L += ['## Assuntos mais cobrados', '', '| Assunto | Qtd | ▲ 2024–26 | ' + ('Ano (quantidade)' if un_ else 'Banca: ano (quantidade)') + ' |', '|---|---|---|---|'] + [f'| {EM[x["lv"]]} {plano(x["titulo"])[:110]} | {x["reais"]} | {x["recentes"] or "—"} | {resumo_bancas(x["bancas"], un_)} |' for x in ap['rank']] + ['']
+    pa = None
     for c in ap['caps']:
+        if c.get('parte') and c['parte'] != pa: pa = c['parte']; L += [f'## {pa}', '']
         L += [f'## {c["n"]}. {c["t"]}', '']
         for s in c['secs']:
-            L += [f'### {s["titulo"]}', '', f'{EM[s["lv"]]} **{s["nivel"]}** · {s["reais"]} questões de prova real · {s["ined"]} inéditas', '']
+            L += [f'### {s["titulo"]}', '', f'{EM[s["lv"]]} **{s["nivel"]}** · {s["reais"]} questões de prova real{" · ▲ " + str(s["recentes"]) + " de 2024–26" if s["recentes"] else ""} · {s["ined"]} inéditas · {treino(s, True)}', '']
             if s['chaves']: L += ['**Palavras-chave:** ' + ' · '.join(s['chaves']), '']
             if s['bancas']: L += ['**Banca / ano / quantidade**', '', '| ' + ' | '.join(['Ano', 'Quantidade'] if un_ else ['Banca', 'Anos (quantidade)']) + ' |', '|---|---|'] + ['| ' + ' | '.join(l) + ' |' for l in tabela_bancas(s, un_)] + ['']
             if s['lei']: L += ['**Texto da lei**', ''] + [('  - ' + plano(x[1:].strip()) if x.startswith('•') else '- ' + plano(x)) for x in s['lei']] + ['']
@@ -240,25 +279,52 @@ def construir(cod):
         caps.setdefault(n, dict(n=n, t=t, secs=[]))['secs'].append(sec)
     def chave(s): return [int(x) for x in re.findall(r'\d+', num(s['titulo']))]
     for c in caps.values(): c['secs'].sort(key=chave)
-    todas = [x for c in caps.values() for x in c['secs']]; lo = min(x['reais'] for x in todas); hi = max(x['reais'] for x in todas); t = (hi - lo) / 3
-    c1, c2 = hi - t, lo + t        # 1º nível: reais >= c1 (alta) · 2º: >= c2 (média) · 3º: abaixo (baixa)
-    NOM = {1: '1º nível — cobrança alta', 2: '2º nível — cobrança média', 3: '3º nível — cobrança baixa'}
-    for k, x in enumerate(todas):
-        x['lv'] = 1 if x['reais'] >= c1 else (2 if x['reais'] >= c2 else 3); x['nivel'] = NOM[x['lv']]; x['id'] = f's{k}'
-    for c in caps.values(): c['id'] = f'c{c["n"]}'
-    unica = {b for x in todas for (b, _), _n in x['bancas']}; unica = next(iter(unica)) if len(unica) == 1 else None
-    leg = dict(lo=lo, hi=hi, c1=c1, c2=c2, unica=unica)
+    todas = [x for c in caps.values() for x in c['secs']]; leg = niveis(todas)
+    for k, x in enumerate(todas): x['id'] = f's{cod}{k}'
+    for c in caps.values(): c['id'] = f'c{cod}{c["n"]}'
     rank = sorted(todas, key=lambda x: -x['reais'])[:15]
     return dict(nome=nome, materia=mat, sub=sub, intro=intro, rank=rank, leg=leg, caps=[caps[k] for k in sorted(caps)], fontes=FONTES_BASE + (['Texto consolidado dos tributos distritais: SINJ-DF (sinj.df.gov.br), sem as redações revogadas.'] if cod == 'lt' else ['Código Tributário Nacional (Lei 5.172/1966) e Constituição Federal, texto consolidado (Planalto e Senado).'])), slug, arq
+def niveis(todas):         # nível 1/2/3 pela amplitude (mín–máx) da pontuação, em 3 faixas iguais (banca-alvo = 1 ponto; demais = 0,5)
+    lo = min(x['score'] for x in todas); hi = max(x['score'] for x in todas); t = (hi - lo) / 3; c1, c2 = hi - t, lo + t
+    NOM = {1: '1º nível — cobrança alta', 2: '2º nível — cobrança média', 3: '3º nível — cobrança baixa'}
+    for x in todas: x['lv'] = 1 if x['score'] >= c1 else (2 if x['score'] >= c2 else 3); x['nivel'] = NOM[x['lv']]
+    un = {b for x in todas for (b, _), _n in x['bancas']}
+    return dict(lo=lo, hi=hi, c1=c1, c2=c2, unica=next(iter(un)) if len(un) == 1 else None)
+def fmt(v): return str(int(v)) if float(v).is_integer() else f'{v:.1f}'.replace('.', ',')
+def faixas_txt(lg):       # texto das 3 faixas de pontuação
+    a, b = math.ceil(lg['c2'] * 2) / 2, math.ceil(lg['c1'] * 2) / 2; return (f'{fmt(b)} a {fmt(lg["hi"])} pts', f'{fmt(a)} a {fmt(b - .5)} pts', f'{fmt(lg["lo"])} a {fmt(a - .5)} pts')
+def unir():                # uma só apostila: Parte I (Direito Tributário, itens complementares) + Parte II (Legislação Tributária)
+    a1, _, _ = construir('dt'); a2, _, _ = construir('lt')
+    for c in a1['caps']: c['parte'] = 'Parte I — Direito Tributário (itens complementares à apostila de 04/09)'
+    for c in a2['caps']: c['parte'] = 'Parte II — Legislação Tributária do DF'
+    caps = a1['caps'] + a2['caps']; todas = [x for c in caps for x in c['secs']]; leg = niveis(todas)
+    rank = sorted([x for x in todas if x['reais']], key=lambda x: -x['score'])
+    intro = ['Reúne em um só material o **Direito Tributário** (itens do edital que a apostila de 04/09 não cobre) e a **Legislação Tributária** do DF. A Parte I complementa a apostila "Direito Tributário (04/09)", que já cobre os itens 1, 3.1 a 3.4, 4.2, 4.3, 4.6.2 e 5.',
+             'Cada assunto traz o **texto literal** dos artigos mais cobrados, as **palavras-chave**, as **regras** que a banca explora (★ = mais repetidas), a **pegadinha** e o **macete**, com o **nível de cobrança** (vermelho = alta, amarelo = média, verde = baixa), a tabela **Banca / ano / quantidade**, o selo **▲ recente** (questões de 2024 a 2026) e o botão **➤ Treinar este assunto**.',
+             a2['intro'][1]]
+    return dict(nome='Direito Tributário e Legislação Tributária', materia='Direito Tributário e Legislação Tributária', sub='Direito Tributário (CTN e fontes) e Legislação Tributária do DF (LC 4/1994, ICMS, ISS, IPVA, ITCD, ITBI, TLP, CIP, parcelamento, Simples Nacional e processo administrativo fiscal)',
+                intro=intro, rank=rank, leg=leg, caps=caps, fontes=list(dict.fromkeys(a1['fontes'] + a2['fontes'])))
 def publicar(slug, arq, nome, titulo_botao):
     pdf = f'apostilas/{slug}/{arq}.pdf'; kb = round(os.path.getsize(os.path.join(RAIZ, pdf)) / 1024)
     ap = os.path.join(RAIZ, 'js', 'apostilas-dados.js'); a = open(ap, encoding='utf-8').read()
+    for velho in ANTIGOS: a = re.sub(r' \{\s*"m": "D\.Tributário",\s*"t": "[^"]*",\s*"id": "",\s*"kb": \d+,\s*"url": "%s",\s*"local": true\s*\},?\n' % re.escape(velho), '', a)
     reg = {"m": "D.Tributário", "t": titulo_botao, "id": "", "kb": kb, "url": pdf, "local": True}
     bloco = ' ' + json.dumps(reg, ensure_ascii=False, indent=1).replace('\n', '\n ')
     if pdf in a: a = re.sub(r' \{\s*"m": "D\.Tributário",\s*"t": "[^"]*",\s*"id": "",\s*"kb": \d+,\s*"url": "%s",\s*"local": true\s*\},?\n' % re.escape(pdf), lambda _m: bloco + ',\n', a, count=1)
     else: a = re.sub(r',?\s*\n\];\n', lambda _m: ',\n' + bloco + '\n];\n', a, count=1)
     open(ap, 'w', encoding='utf-8').write(a); return kb
-for cod in (['dt', 'lt'] if QUAL == 'todas' else [QUAL]):
+ANTIGOS = ['apostilas/d-tributario/Direito_Tributario_itens_complementares.pdf', 'apostilas/legislacao-tributaria/Legislacao_Tributaria_apostila.pdf']
+if QUAL == 'uni':          # padrão: as duas em uma apostila só (pedido do usuário, 08/12/2026)
+    ap = unir(); slug, arq = 'd-tributario', 'Direito_e_Legislacao_Tributaria_apostila'; os.makedirs(os.path.join(RAIZ, 'apostilas', slug), exist_ok=True)
+    pdf = os.path.join(RAIZ, 'apostilas', slug, arq + '.pdf'); render(ap, pdf, pdf[:-4] + '.md')
+    kb = publicar(slug, arq, ap['nome'], ap['nome'] + ' — apostila por itens do edital')
+    for velho in ANTIGOS:   # arquivos das duas apostilas separadas, substituídos por esta
+        for ext in ('.pdf', '.md'):
+            f = os.path.join(RAIZ, velho[:-4] + ext)
+            if os.path.exists(f): os.remove(f)
+    print('uni | capítulos', len(ap['caps']), '| seções', sum(len(c['secs']) for c in ap['caps']), '| PDF', kb, 'KB')
+else:
+  for cod in (['dt', 'lt'] if QUAL == 'todas' else [QUAL]):
     ap, slug, arq = construir(cod); os.makedirs(os.path.join(RAIZ, 'apostilas', slug), exist_ok=True)
     pdf = os.path.join(RAIZ, 'apostilas', slug, arq + '.pdf'); render(ap, pdf, pdf[:-4] + '.md')
     kb = publicar(slug, arq, ap['nome'], ap['nome'] + ' — apostila por itens do edital')
