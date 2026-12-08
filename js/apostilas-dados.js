@@ -320,6 +320,22 @@ const APOSTILAS = [
   "url": "apostilas/contabilidade-publica/Contabilidade_Publica_apostila.pdf",
   "local": true
  },
+ {
+  "m": "D.Tributário",
+  "t": "Direito Tributário — itens complementares — apostila por itens do edital",
+  "id": "",
+  "kb": 235,
+  "url": "apostilas/d-tributario/Direito_Tributario_itens_complementares.pdf",
+  "local": true
+ },
+ {
+  "m": "D.Tributário",
+  "t": "Legislação Tributária do DF — apostila por itens do edital",
+  "id": "",
+  "kb": 251,
+  "url": "apostilas/legislacao-tributaria/Legislacao_Tributaria_apostila.pdf",
+  "local": true
+ },
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
 const APOSTILA_ALIAS = { 'auditoria tributaria df': 'Lei Distrital nº 4.717/2011 (reestrutura a Carreira de Auditoria Tributária do Distrito Federal)', 'redes': 'Redes de Computadores', 'direito constitucional': 'Constitucional', 'lingua portuguesa': 'Português', 'portugues': 'Português' };
