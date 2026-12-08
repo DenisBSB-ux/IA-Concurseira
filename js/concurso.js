@@ -805,6 +805,9 @@ function concIntervalos(txt){      // "arts. 53 a 124", "arts. 114 a 116", "art.
 }
 /* o assunto da lista (tema) consta em algum dos tópicos do edital? */
 function concursoTemaCasa(tema, itens){
+  // assunto numerado que é exatamente um subitem do edital (ex.: "1.1 Conceito", "4.6.1 Conceito"): casa pelo texto inteiro,
+  // pois palavras genéricas sozinhas ("conceito") não geram radicais e a lista ficava "fora do edital" mesmo com o número certo
+  if(/^\d+(?:\.\d+)+\s/.test(String(tema))){ const sp = x => ' ' + concNorm(x).replace(/\.(?=\s|$)/g, '') + ' ', tn = sp(tema); if(itens.some(it => sp(it.texto || '').includes(tn))) return true; }
   const ts = concStems(tema), ti = concIntervalos(tema);
   return itens.some(it => {
     if(ti.length && concIntervalos(it.texto).some(a => ti.some(b => a[0] <= b[1] && b[0] <= a[1]))) return true;
