@@ -65,8 +65,6 @@
 
 ⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.1%20Empres%C3%A1rio)
 
-**Palavras-chave:** empresário · registro público de empresas mercantis · inscrição · profissionalmente · atividade econômica organizada · circulação de bens ou de serviços · profissão intelectual · elemento de empresa
-
 **Resumo teórico**
 
 Considera-se empresário quem exerce profissionalmente atividade econômica organizada para a produção ou a circulação de bens ou de serviços (art. 966). Não é empresário quem exerce profissão intelectual, de natureza científica, literária ou artística, ainda com auxiliares ou colaboradores, salvo se o exercício da profissão constituir elemento de empresa. O empresário deve se inscrever no Registro Público de Empresas Mercantis da respectiva sede antes de iniciar a atividade (art. 967). A lei assegura tratamento favorecido, diferenciado e simplificado ao empresário rural e ao pequeno empresário quanto à inscrição e seus efeitos (art. 970). O empresário rural, cuja atividade rural seja sua principal profissão, pode requerer a inscrição (facultativa) e, uma vez inscrito, fica equiparado ao empresário sujeito a registro (art. 971).
@@ -115,6 +113,8 @@ Parágrafo único. Aplica-se o disposto no caput deste artigo à associação qu
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. A inscrição no Registro Público de Empresas Mercantis é obrigatória para o empresário cuja atividade rural constitua sua principal profissão, nos mesmos termos exigidos dos demais empresários. **Gabarito:** Errado. **Justificativa:** A inscrição do empresário rural no registro é facultativa (ele "pode requerer"), e não obrigatória nos mesmos termos dos demais empresários.
 
+**Palavras-chave:** empresário · registro público de empresas mercantis · inscrição · profissionalmente · atividade econômica organizada · circulação de bens ou de serviços · profissão intelectual · elemento de empresa
+
 **O que a banca cobra**
 
 - ★ É empresário quem exerce profissionalmente atividade econômica organizada para produção ou circulação de bens ou serviços.
@@ -139,14 +139,6 @@ Parágrafo único. Aplica-se o disposto no caput deste artigo à associação qu
 ### 1.1.1 Conceito, caracterização, inscrição, capacidade
 
 🟢 **3º nível — cobrança baixa** · 24 questões de prova real · ▲ 18 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.1.1%20Conceito%2C%20caracteriza%C3%A7%C3%A3o%2C%20inscri%C3%A7%C3%A3o%2C%20capacidade)
-
-**Palavras-chave:** inscrição · registro público de empresas mercantis · pequeno empresário · empresário individual · filial · outorga conjugal · incapaz · continuar a empresa
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (9), 2026 (6), 2023 (6), 2024 (3) — total 24 |
 
 **Resumo teórico**
 
@@ -275,6 +267,14 @@ Parágrafo único. Aplica-se o disposto no caput deste artigo à associação qu
 
 > **Pegadinha provável:** A inscrição é obrigatória e prévia, mas não é requisito para ser empresário.
 
+**Palavras-chave:** inscrição · registro público de empresas mercantis · pequeno empresário · empresário individual · filial · outorga conjugal · incapaz · continuar a empresa
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (9), 2026 (6), 2023 (6), 2024 (3) — total 24 |
+
 **O que a banca cobra**
 
 - ★ Tratamento favorecido e diferenciado no registro: pequeno empresário e empresário rural, e não sociedade unipessoal.
@@ -307,8 +307,6 @@ Parágrafo único. Aplica-se o disposto no caput deste artigo à associação qu
 
 ⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.2%20Institutos%20complementares)
 
-**Palavras-chave:** estabelecimento · nome empresarial · complexo de bens organizado · exercício da empresa · sociedade empresária · objeto unitário de direitos · negócios jurídicos · translativos ou constitutivos
-
 **Resumo teórico**
 
 Estabelecimento é todo complexo de bens organizado para o exercício da empresa, por empresário ou sociedade empresária. Pode ser objeto unitário de direitos e de negócios jurídicos, translativos ou constitutivos, desde que compatíveis com sua natureza. O adquirente responde pelos débitos anteriores regularmente contabilizados, mas o devedor primitivo continua solidariamente responsável por um ano, não sendo exonerado de imediato. Nome empresarial é a firma ou a denominação adotada para o exercício da empresa. O nome empresarial não pode ser objeto de alienação; o adquirente do estabelecimento só pode usá-lo se o contrato permitir, precedido do seu próprio nome, com a qualificação de sucessor. (Os textos de lei fornecidos para este assunto trazem apenas o art. 1º do Código Civil: toda pessoa é capaz de direitos e deveres na ordem civil.)
@@ -323,6 +321,8 @@ Estabelecimento é todo complexo de bens organizado para o exercício da empresa
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. Considera-se nome empresarial a firma ou a denominação adotada para o exercício de empresa. **Gabarito:** Certo. **Justificativa:** Nome empresarial é a firma ou a denominação adotada para o exercício da empresa.
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. O nome empresarial pode ser livremente alienado, independentemente de qualquer limitação legal. **Gabarito:** Errado. **Justificativa:** O nome empresarial não pode ser objeto de alienação; o adquirente do estabelecimento só pode usá-lo se o contrato permitir, precedido do seu próprio nome, com a qualificação de sucessor.
+
+**Palavras-chave:** estabelecimento · nome empresarial · complexo de bens organizado · exercício da empresa · sociedade empresária · objeto unitário de direitos · negócios jurídicos · translativos ou constitutivos
 
 **O que a banca cobra**
 
@@ -349,8 +349,6 @@ Estabelecimento é todo complexo de bens organizado para o exercício da empresa
 
 ⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.2.1%20Nome%20empresarial%2C%20estabelecimento%20empresarial%2C%20escritura%C3%A7%C3%A3o)
 
-**Palavras-chave:** firma · empresário individual · nome · gênero de atividade · sociedade limitada · firma ou denominação · objeto da sociedade · nomes de sócios
-
 **Resumo teórico**
 
 O nome empresarial pode ser firma ou denominação. A firma do empresário individual é formada com o nome do próprio empresário, e pode acrescentar designação mais precisa da pessoa ou do gênero de atividade. Na sociedade limitada, admitem-se firma ou denominação. A denominação pode designar o objeto da sociedade e nela podem constar nomes de sócios. A inscrição ou o arquivamento no registro assegura o uso exclusivo do nome nos limites do respectivo estado. A alienação do estabelecimento só produz efeitos perante terceiros após averbação no registro e publicação na imprensa oficial. Sem autorização expressa, o alienante não pode fazer concorrência ao adquirente nos cinco anos seguintes à transferência.
@@ -372,6 +370,8 @@ O nome empresarial pode ser firma ou denominação. A firma do empresário indiv
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. A firma do empresário individual deve ser formada com o seu nome, ao qual pode ser aditada designação mais precisa da sua pessoa ou do gênero de atividade. **Gabarito:** Certo. **Justificativa:** Firma do empresário individual é formada com nome do empresário, podendo acrescentar designação mais precisa da pessoa ou do gênero de atividade.
 
 > **Como já foi cobrado (questão inédita):** Considerando o regime do estabelecimento empresarial, julgue o item a seguir. Não havendo autorização expressa, o alienante do estabelecimento pode fazer concorrência ao adquirente nos cinco anos seguintes à transferência. **Gabarito:** Errado. **Justificativa:** Sem autorização expressa, o alienante não pode fazer concorrência ao adquirente nos cinco anos seguintes à transferência; pode fazer está errado.
+
+**Palavras-chave:** firma · empresário individual · nome · gênero de atividade · sociedade limitada · firma ou denominação · objeto da sociedade · nomes de sócios
 
 **O que a banca cobra**
 
@@ -397,8 +397,6 @@ O nome empresarial pode ser firma ou denominação. A firma do empresário indiv
 ### 1.2.2 Microempresa e empresa de pequeno porte
 
 ⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.2.2%20Microempresa%20e%20empresa%20de%20pequeno%20porte)
-
-**Palavras-chave:** microempresa · empresa de pequeno porte · receita bruta · empresário individual · registro público de empresas mercantis · registro civil de pessoas jurídicas · início de atividade · limite
 
 **Resumo teórico**
 
@@ -432,6 +430,8 @@ II - no caso de ==empresa de pequeno porte==, aufira, em cada ano-calendário, =
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei Complementar n.º 123/2006, julgue o item a seguir. O empresário individual pode ser enquadrado como microempresa ou empresa de pequeno porte, desde que a receita bruta anual esteja dentro dos limites previstos em lei. **Gabarito:** Certo. **Justificativa:** Empresário individual pode ser enquadrado como ME ou EPP se a receita bruta anual respeitar os limites legais.
 
+**Palavras-chave:** microempresa · empresa de pequeno porte · receita bruta · empresário individual · registro público de empresas mercantis · registro civil de pessoas jurídicas · início de atividade · limite
+
 **O que a banca cobra**
 
 - ★ Empresário individual pode ser enquadrado como ME ou EPP se a receita bruta anual respeitar os limites legais.
@@ -457,8 +457,6 @@ II - no caso de ==empresa de pequeno porte==, aufira, em cada ano-calendário, =
 
 ⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.2.3%20Prepostos)
 
-**Palavras-chave:** preponente · preposto · autorização escrita · substituir · responder pessoalmente · conta própria ou de terceiro · mesmo gênero · prepostos
-
 **Resumo teórico**
 
 O preposto atua em nome do preponente, que é o empresário. O preposto não pode se fazer substituir sem autorização escrita. Se o fizer, responde pessoalmente pelos atos do substituto. Sem autorização do preponente, o preposto não pode negociar por conta própria ou de terceiro, mesmo que a operação não seja do mesmo gênero. O preponente responde pelos atos de prepostos praticados no estabelecimento e relativos à atividade, ainda que sem autorização escrita. Na falta de estipulação diversa, os poderes de dois ou mais gerentes são solidários. O gerente pode estar em juízo em nome do preponente pelas obrigações resultantes do exercício da sua função.
@@ -473,6 +471,8 @@ O preposto atua em nome do preponente, que é o empresário. O preposto não pod
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. O gerente pode estar em juízo em nome do preponente pelas obrigações resultantes do exercício da sua função. **Gabarito:** Certo. **Justificativa:** O gerente pode estar em juízo em nome do preponente pelas obrigações resultantes do exercício da sua função.
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. Na falta de estipulação diversa, os poderes conferidos a dois ou mais gerentes são exercidos de forma isolada, não se considerando solidários. **Gabarito:** Errado. **Justificativa:** Na falta de estipulação diversa, os poderes de dois ou mais gerentes são solidários, e não exercidos isoladamente.
+
+**Palavras-chave:** preponente · preposto · autorização escrita · substituir · responder pessoalmente · conta própria ou de terceiro · mesmo gênero · prepostos
 
 **O que a banca cobra**
 
@@ -498,8 +498,6 @@ O preposto atua em nome do preponente, que é o empresário. O preposto não pod
 
 ⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.2.4%20Escritura%C3%A7%C3%A3o)
 
-**Palavras-chave:** sistema de contabilidade · escrituração uniforme · mecanizado · documentação · pequeno empresário · balanço patrimonial · resultado econômico · livro diário
-
 **Resumo teórico**
 
 O empresário e a sociedade empresária devem seguir um sistema de contabilidade, mecanizado ou não, com escrituração uniforme dos livros, em correspondência com a documentação respectiva. O pequeno empresário não está obrigado a esse sistema nem ao balanço anual (o balanço patrimonial e o resultado econômico são exigidos dos demais empresários). O livro Diário é indispensável e pode ser substituído por fichas, em escrituração mecanizada ou eletrônica. Os livros obrigatórios são autenticados no Registro Público de Empresas Mercantis (Junta Comercial), e não no Registro Civil de Pessoas Naturais. A escrituração é feita em idioma e moeda nacionais, em ordem cronológica, sem intervalos em branco, entrelinhas, borrões, rasuras ou emendas.
@@ -514,6 +512,8 @@ O empresário e a sociedade empresária devem seguir um sistema de contabilidade
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. Antes de postos em uso, os livros obrigatórios do empresário devem ser autenticados no Registro Civil de Pessoas Naturais do domicílio do empresário. **Gabarito:** Errado. **Justificativa:** Os livros obrigatórios são autenticados no Registro Público de Empresas Mercantis (Junta Comercial), e não no Registro Civil de Pessoas Naturais.
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. Além dos demais livros exigidos por lei, é indispensável o livro Diário, que pode ser substituído por fichas no caso de escrituração mecanizada ou eletrônica. **Gabarito:** Certo. **Justificativa:** O Diário é livro indispensável e pode ser substituído por fichas em escrituração mecanizada ou eletrônica.
+
+**Palavras-chave:** sistema de contabilidade · escrituração uniforme · mecanizado · documentação · pequeno empresário · balanço patrimonial · resultado econômico · livro diário
 
 **O que a banca cobra**
 
@@ -541,14 +541,6 @@ O empresário e a sociedade empresária devem seguir um sistema de contabilidade
 ### 2.1 Classificação dos títulos de crédito
 
 🟢 **3º nível — cobrança baixa** · 7 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.1%20Classifica%C3%A7%C3%A3o%20dos%20t%C3%ADtulos%20de%20cr%C3%A9dito)
-
-**Palavras-chave:** título de crédito · cartularidade · autonomia · relação · emissão · posse · ação cambial · coobrigados
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (3), 2023 (2), 2026 (1), 2025 (1) — total 7 |
 
 **Resumo teórico**
 
@@ -579,6 +571,14 @@ O título de crédito rege-se por princípios como a cartularidade, a literalida
 
 > **Pegadinha provável:** Alternativas A, B, C e E invertem regras do título: o pagamento parcial não pode ser recusado, o aval parcial é vedado e a omissão de requisito não invalida o negócio de origem.
 
+**Palavras-chave:** título de crédito · cartularidade · autonomia · relação · emissão · posse · ação cambial · coobrigados
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2024 (3), 2023 (2), 2026 (1), 2025 (1) — total 7 |
+
 **O que a banca cobra**
 
 - ★ O princípio da autonomia impede a oposição de exceções pessoais a terceiro de boa-fé, sem discutir a relação originária.
@@ -605,14 +605,6 @@ O título de crédito rege-se por princípios como a cartularidade, a literalida
 ### 2.2 Letra de câmbio
 
 🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 2 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.2%20Letra%20de%20c%C3%A2mbio)
-
-**Palavras-chave:** letra de câmbio · sacador · inoponibilidade de exceções · direito pessoal do réu · defeito de forma · exercício da ação · avalista · ação de regresso
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (3) — total 3 |
 
 **Resumo teórico**
 
@@ -666,6 +658,14 @@ A letra de câmbio é uma ordem de pagamento: o sacador manda o sacado pagar qua
 
 > **Pegadinha provável:** Confundir endosso com cessão civil de crédito, que se dá fora do título.
 
+**Palavras-chave:** letra de câmbio · sacador · inoponibilidade de exceções · direito pessoal do réu · defeito de forma · exercício da ação · avalista · ação de regresso
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2024 (3) — total 3 |
+
 **O que a banca cobra**
 
 - ★ A inoponibilidade de exceções limita a defesa a direito pessoal do réu contra o autor, defeito de forma e falta de requisito para a ação.
@@ -691,6 +691,10 @@ A letra de câmbio é uma ordem de pagamento: o sacador manda o sacado pagar qua
 
 🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.3%20Nota%20promiss%C3%B3ria)
 
+**Resumo teórico**
+
+A nota promissória é uma promessa de pagamento. O emitente se obriga diretamente perante o beneficiário. Não existe sacado: o emitente promete pagar e não dá ordem de pagamento a ninguém. A nota promissória sem data de vencimento é válida e vale como à vista. Nesse caso, o lugar de pagamento é o domicílio do emitente. A cambial emitida com omissões ou em branco pode ser completada pelo credor de boa-fé antes da cobrança ou do protesto. Se a nota promissória estiver vinculada a contrato de abertura de crédito, ela perde a autonomia, porque o contrato que a originou é ilíquido.
+
 **Palavras-chave:** nota promissória · emitente · data de vencimento · lugar de pagamento · domicílio do emitente · promessa de pagamento · beneficiário · sacado
 
 **Banca / ano / quantidade**
@@ -698,10 +702,6 @@ A letra de câmbio é uma ordem de pagamento: o sacador manda o sacado pagar qua
 | Banca | Anos (quantidade) |
 |---|---|
 | CEBRASPE | 2025 (1) — total 1 |
-
-**Resumo teórico**
-
-A nota promissória é uma promessa de pagamento. O emitente se obriga diretamente perante o beneficiário. Não existe sacado: o emitente promete pagar e não dá ordem de pagamento a ninguém. A nota promissória sem data de vencimento é válida e vale como à vista. Nesse caso, o lugar de pagamento é o domicílio do emitente. A cambial emitida com omissões ou em branco pode ser completada pelo credor de boa-fé antes da cobrança ou do protesto. Se a nota promissória estiver vinculada a contrato de abertura de crédito, ela perde a autonomia, porque o contrato que a originou é ilíquido.
 
 **O que a banca cobra**
 
@@ -727,8 +727,6 @@ A nota promissória é uma promessa de pagamento. O emitente se obriga diretamen
 ### 2.4 Cheque
 
 ⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.4%20Cheque)
-
-**Palavras-chave:** pagável à vista · não escrita · data de emissão · apresentação · cheque · qualquer pessoa · provisão de fundos · sacado
 
 **Resumo teórico**
 
@@ -784,6 +782,8 @@ Parágrafo único - A ação de regresso de um obrigado ao pagamento do ==cheque
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei do Cheque, julgue o item a seguir. A ação de execução do portador contra o emitente do cheque prescreve em seis meses, contados da expiração do prazo de apresentação. **Gabarito:** Certo. **Justificativa:** A ação de execução do portador contra o emitente prescreve em seis meses, contados da expiração do prazo de apresentação.
 
+**Palavras-chave:** pagável à vista · não escrita · data de emissão · apresentação · cheque · qualquer pessoa · provisão de fundos · sacado
+
 **O que a banca cobra**
 
 - ★ Cheque é pagável à vista, e qualquer menção em contrário considera-se não escrita; cheque apresentado antes da data é pago na apresentação.
@@ -808,14 +808,6 @@ Parágrafo único - A ação de regresso de um obrigado ao pagamento do ==cheque
 ### 2.5 Duplicata
 
 🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.5%20Duplicata)
-
-**Palavras-chave:** duplicata · compra e venda · prestação de serviços · forma escritural · meio de pagamento · sistemas eletrônicos de escrituração · título causal · título abstrato
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -910,6 +902,14 @@ III - divergência nos prazos ou nos preços ajustados.
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei das Duplicatas, julgue o item a seguir. O comprador pode recusar o aceite da duplicata por mera liberalidade, sem necessidade de qualquer justificativa legal. **Gabarito:** Errado. **Justificativa:** O comprador só pode recusar o aceite da duplicata nas hipóteses legais, e não por mera liberalidade.
 
+**Palavras-chave:** duplicata · compra e venda · prestação de serviços · forma escritural · meio de pagamento · sistemas eletrônicos de escrituração · título causal · título abstrato
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Qualquer meio de pagamento do sistema brasileiro prova pagamento total ou parcial da duplicata escritural, e não apenas recibo.
@@ -934,14 +934,6 @@ III - divergência nos prazos ou nos preços ajustados.
 ### 2.6 Protesto
 
 🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 7 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.6%20Protesto)
-
-**Palavras-chave:** tabelião de protesto · vícios formais · prescrição · caducidade · qualificação dos títulos · tabelionatos de protesto · desqualificação · decisão motivada
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (7), 2023 (2) — total 9 |
 
 **Resumo teórico**
 
@@ -1055,6 +1047,14 @@ Parágrafo único. Qualquer irregularidade formal observada pelo Tabelião obsta
 
 > **Pegadinha provável:** Achar que o título é encaminhado ao juízo de imediato ou pago sem autorização judicial.
 
+**Palavras-chave:** tabelião de protesto · vícios formais · prescrição · caducidade · qualificação dos títulos · tabelionatos de protesto · desqualificação · decisão motivada
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (7), 2023 (2) — total 9 |
+
 **O que a banca cobra**
 
 - ★ O tabelião examina os caracteres formais do título e não investiga prescrição ou caducidade.
@@ -1085,14 +1085,6 @@ Parágrafo único. Qualquer irregularidade formal observada pelo Tabelião obsta
 ### 3.1 Conceito de sociedades
 
 🟢 **3º nível — cobrança baixa** · 11 questões de prova real · ▲ 10 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.1%20Conceito%20de%20sociedades)
-
-**Palavras-chave:** personalidade jurídica · simples nacional · eireli · conta de participação · contrato social · sociedades · único sócio · código civil
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (5), 2024 (4), 2025 (1), 2023 (1) — total 11 |
 
 **Resumo teórico**
 
@@ -1180,6 +1172,14 @@ Parágrafo único. Independentemente de seu objeto, considera-se empresária a s
 
 > **Como já foi cobrado — CEBRASPE / 2024:** No que concerne às sociedades personificadas e não personificadas, julgue os itens a seguir. As sociedades não personificadas são aquelas que não possuem personalidade jurídica em razão de não terem sido registradas em junta comercial ou cartório de registro de pessoas jurídicas, a exemplo da sociedade em conta de participação e da sociedade em nome coletivo. **Gabarito:** Errado. **Justificativa:** Sociedade em nome coletivo é personificada; as não personificadas são a em comum e a em conta de participação, e não a em nome coletivo.
 
+**Palavras-chave:** personalidade jurídica · simples nacional · eireli · conta de participação · contrato social · sociedades · único sócio · código civil
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (5), 2024 (4), 2025 (1), 2023 (1) — total 11 |
+
 **O que a banca cobra**
 
 - ★ As regras do contrato social aplicam-se à sociedade unipessoal, no que couber, e não não se aplicam.
@@ -1210,14 +1210,6 @@ Parágrafo único. Independentemente de seu objeto, considera-se empresária a s
 ### 3.1.1 Sociedades simples e empresárias
 
 🟡 **2º nível — cobrança média** · 26 questões de prova real · ▲ 18 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.1.1%20Sociedades%20simples%20e%20empres%C3%A1rias)
-
-**Palavras-chave:** comandita simples · sócio ostensivo · solidária e ilimitadamente · sociedade em nome coletivo · pessoas físicas · benefício de ordem · sociedade em comum · terceiros
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (8), 2023 (8), 2025 (5), 2024 (5) — total 26 |
 
 **Resumo teórico**
 
@@ -1305,6 +1297,14 @@ Parágrafo único. Sem prejuízo do direito de fiscalizar a gestão dos negócio
 
 > **Pegadinha provável:** Falência do participante apenas submete o contrato às regras da falência nos contratos bilaterais.
 
+**Palavras-chave:** comandita simples · sócio ostensivo · solidária e ilimitadamente · sociedade em nome coletivo · pessoas físicas · benefício de ordem · sociedade em comum · terceiros
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (8), 2023 (8), 2025 (5), 2024 (5) — total 26 |
+
 **O que a banca cobra**
 
 - ★ Em nome coletivo, os sócios respondem solidária e ilimitadamente, mas podem limitar entre si a responsabilidade, sem eficácia perante terceiros.
@@ -1337,14 +1337,6 @@ Parágrafo único. Sem prejuízo do direito de fiscalizar a gestão dos negócio
 
 🟢 **3º nível — cobrança baixa** · 11 questões de prova real · ▲ 7 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.2%20Sociedade%20limitada)
 
-**Palavras-chave:** sociedade limitada · integralização do capital social · sociedades limitadas · capital é dividido em quotas · solidariamente pela integralização · exclusão · justa causa · junta comercial
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (4), 2024 (3), 2026 (2), 2025 (2) — total 11 |
-
 **Resumo teórico**
 
 A sociedade limitada tem o capital dividido em quotas. Pode ser pluripessoal ou unipessoal, e não há capital mínimo. A responsabilidade de cada sócio é restrita ao valor de suas quotas, mas todos os sócios respondem solidariamente pela integralização do capital social. A regência supletiva é a da sociedade simples, e não a da anônima por padrão. A firma deve conter o nome de um ou mais sócios. Não se exigem dois sócios no mínimo. A renúncia de administrador produz efeitos perante a sociedade desde o conhecimento da comunicação escrita, sem depender de averbação. Quando o capital está totalmente integralizado, a designação de administrador não sócio não exige unanimidade, bastando o quórum legal menor. A aprovação das contas da administração se decide por maioria dos presentes, se o contrato não exigir mais. O direito de preferência no aumento de capital pode ser cedido a sócio ou a terceiro. Um documento paraestatutário assinado por todos os sócios pode complementar o contrato e suprir a previsão de exclusão, sem exigir arquivamento.
@@ -1370,6 +1362,14 @@ A sociedade limitada tem o capital dividido em quotas. Pode ser pluripessoal ou 
 > **Como já foi cobrado — CEBRASPE / 2026:** Os cinco sócios de determinada sociedade limitada, logo após o arquivamento do contrato social na junta comercial, firmaram documento por todos assinado, denominado estatuto, no qual disciplinaram deveres e obrigações dos sócios, participação nos lucros e hipóteses de exclusão extrajudicial por justa causa. O documento não foi levado a registro. Anos depois, sócios representativos de mais da metade do capital social da sociedade deliberaram a exclusão de um dos sócios por atos de inegável gravidade, o que foi feito em reunião especialmente convocada para esse fim, assegurado o direito de defesa ao acusado. Com base nessa situação hipotética, no Código Civil e no entendimento do STJ, assinale a opção correta. - A) O sócio excluído tem direito ao reembolso pelo valor nominal de sua quota, vedada a apuração de haveres com base em balanço especialmente levantado. - B) A exclusão do sócio pre **Gabarito:** E. **Justificativa:** Documento paraestatutário assinado por todos os sócios pode complementar o contrato social e supre a previsão contratual de exclusão, mesmo sem registro, e não exige arquivamento.
 
 > **Pegadinha provável:** Quotas e responsabilidade limitada também lembram a comandita por ações, que tem capital em ações.
+
+**Palavras-chave:** sociedade limitada · integralização do capital social · sociedades limitadas · capital é dividido em quotas · solidariamente pela integralização · exclusão · justa causa · junta comercial
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (4), 2024 (3), 2026 (2), 2025 (2) — total 11 |
 
 **O que a banca cobra**
 
@@ -1402,16 +1402,6 @@ A sociedade limitada tem o capital dividido em quotas. Pode ser pluripessoal ou 
 ### 3.3 Sociedade anônima
 
 🔴 **1º nível — cobrança alta** · 73 questões de prova real · ▲ 56 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.3%20Sociedade%20an%C3%B4nima)
-
-**Palavras-chave:** valores mobiliários · ações · preço de emissão · capital social · subsidiária integral · companhia · comissão de valores mobiliários · sociedade anônima
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (26), 2023 (17), 2025 (16), 2024 (10) — total 69 |
-| Elaboração própria | 2026 (3) — total 3 |
-| AprovaLegis | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -1599,6 +1589,16 @@ a) prioridade no recebimento dos dividendos mencionados neste inciso corresponde
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Julgue o seguinte item, referentes às sociedades coligadas e às cooperativas. Sociedade coligada ou filiada é aquela de cujo capital outra sociedade participa com percentual superior a 10% e detém o controle sobre a primeira, controlando-a. **Gabarito:** Errado. **Justificativa:** Coligada é aquela em que a investidora tem influência significativa, sem controle; e não controle.
 
+**Palavras-chave:** valores mobiliários · ações · preço de emissão · capital social · subsidiária integral · companhia · comissão de valores mobiliários · sociedade anônima
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (26), 2023 (17), 2025 (16), 2024 (10) — total 69 |
+| Elaboração própria | 2026 (3) — total 3 |
+| AprovaLegis | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A companhia é aberta quando seus valores mobiliários são admitidos à negociação em mercado, e não fechada por critério de quotas ou contrato.
@@ -1631,14 +1631,6 @@ a) prioridade no recebimento dos dividendos mencionados neste inciso corresponde
 ### 3.4 Lei Federal nº 6.404/1976 e suas alterações
 
 🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 6 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.4%20Lei%20Federal%20n%C2%BA%206.404%2F1976%20e%20suas%20altera%C3%A7%C3%B5es)
-
-**Palavras-chave:** consorciadas · consórcio · sem presunção de solidariedade · personalidade jurídica · contrato · falência de uma consorciada · dissolução do consórcio · demais
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (4), 2023 (3), 2024 (1), 2026 (1) — total 9 |
 
 **Resumo teórico**
 
@@ -1710,6 +1702,14 @@ Parágrafo único. O ==contrato== de ==consórcio== e suas alterações serão a
 
 > **Pegadinha provável:** A banca pode ignorar a ressalva de educação, saúde e assistência social.
 
+**Palavras-chave:** consorciadas · consórcio · sem presunção de solidariedade · personalidade jurídica · contrato · falência de uma consorciada · dissolução do consórcio · demais
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (4), 2023 (3), 2024 (1), 2026 (1) — total 9 |
+
 **O que a banca cobra**
 
 - ★ A falência de uma consorciada não se estende às demais; o consórcio subsiste com as outras contratantes.
@@ -1738,14 +1738,6 @@ Parágrafo único. O ==contrato== de ==consórcio== e suas alterações serão a
 ### 3.5 Operações societárias
 
 🟢 **3º nível — cobrança baixa** · 15 questões de prova real · ▲ 11 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.5%20Opera%C3%A7%C3%B5es%20societ%C3%A1rias)
-
-**Palavras-chave:** fusão · incorporação · cisão · transformação · sucederá · sociedade nova · absorvidas · cindida
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (7), 2023 (4), 2024 (3), 2026 (1) — total 15 |
 
 **Resumo teórico**
 
@@ -1853,6 +1845,14 @@ II - pela ==incorporação== ou ==fusão==, e pela ==cisão== com versão de tod
 
 > **Como já foi cobrado — CEBRASPE / 2023:** No que se refere às transformações a que estão sujeitas as sociedades, julgue o item a seguir. O processo de cisão pode ser total ou parcial, de acordo com a parcela que se transfere do patrimônio da companhia cindida. **Gabarito:** Certo. **Justificativa:** A cisão pode ser total ou parcial, conforme a parcela do patrimônio transferida.
 
+**Palavras-chave:** fusão · incorporação · cisão · transformação · sucederá · sociedade nova · absorvidas · cindida
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (7), 2023 (4), 2024 (3), 2026 (1) — total 15 |
+
 **O que a banca cobra**
 
 - ★ Fusão une duas ou mais sociedades em sociedade nova, que sucede em direitos e obrigações; e não incorporação ou cisão.
@@ -1884,14 +1884,6 @@ II - pela ==incorporação== ou ==fusão==, e pela ==cisão== com versão de tod
 ### 3.6 Dissolução e liquidação de sociedades
 
 🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.6%20Dissolu%C3%A7%C3%A3o%20e%20liquida%C3%A7%C3%A3o%20de%20sociedades)
-
-**Palavras-chave:** personalidade jurídica · extinção · incorporação · fusão · desconsideração inversa · abuso da personalidade jurídica · obrigação pessoal do sócio · dissolução parcial
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (4), 2026 (3), 2025 (1), 2024 (1) — total 9 |
 
 **Resumo teórico**
 
@@ -2005,6 +1997,14 @@ III - por decisão de autoridade administrativa competente, nos casos e na forma
 
 > **Como já foi cobrado — CEBRASPE / 2026:** No que se refere à Lei n.º 6.404/1976 e legislação complementar, julgue o item a seguir. Constitui motivo para a dissolução da companhia a existência de um único acionista, ressalvadas as disposições legais. **Gabarito:** Certo. **Justificativa:** Acionista único é causa de dissolução da companhia, salvo se o mínimo de dois não for reconstituído ou nas ressalvas legais, como a subsidiária integral.
 
+**Palavras-chave:** personalidade jurídica · extinção · incorporação · fusão · desconsideração inversa · abuso da personalidade jurídica · obrigação pessoal do sócio · dissolução parcial
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (4), 2026 (3), 2025 (1), 2024 (1) — total 9 |
+
 **O que a banca cobra**
 
 - ★ A desconsideração inversa alcança o patrimônio da sociedade para pagar obrigação pessoal do sócio, havendo abuso da personalidade, e não só dissolução irregular.
@@ -2036,8 +2036,6 @@ III - por decisão de autoridade administrativa competente, nos casos e na forma
 
 ⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.1%20Caracter%C3%ADsticas)
 
-**Palavras-chave:** contratos empresariais · intervenção mínima · revisão contratual · relações contratuais privadas · excepcional · boa-fé objetiva · execução do contrato · conclusão
-
 **Resumo teórico**
 
 A liberdade contratual é exercida nos limites da função social do contrato (art. 421). Nas relações contratuais privadas prevalecem o princípio da intervenção mínima e a excepcionalidade da revisão contratual. Os contratantes devem guardar os princípios de probidade e boa-fé tanto na conclusão quanto na execução do contrato (art. 422). Em contratos civis e empresariais, presume-se paridade e simetria entre as partes, até que elementos concretos afastem a presunção. As partes de contrato empresarial podem estabelecer parâmetros objetivos de interpretação e de revisão ou resolução. Os contratos empresariais são, em regra, bilaterais e onerosos, regidos pela autonomia privada.
@@ -2061,6 +2059,8 @@ Parágrafo único. Nas ==relações contratuais privadas==, prevalecerão o prin
 
 
 > **Como já foi cobrado (questão inédita):** A respeito dos contratos mercantis, julgue o item a seguir. A boa-fé objetiva deve ser observada pelos contratantes apenas na execução do contrato, não incidindo na fase de sua conclusão. **Gabarito:** Errado. **Justificativa:** A boa-fé objetiva incide na conclusão e na execução do contrato, e não apenas na execução.
+
+**Palavras-chave:** contratos empresariais · intervenção mínima · revisão contratual · relações contratuais privadas · excepcional · boa-fé objetiva · execução do contrato · conclusão
 
 **O que a banca cobra**
 
@@ -2086,14 +2086,6 @@ Parágrafo único. Nas ==relações contratuais privadas==, prevalecerão o prin
 ### 4.2 Compra e venda mercantil
 
 🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.2%20Compra%20e%20venda%20mercantil)
-
-**Palavras-chave:** tradição · compra e venda · concessão mercantil · cláusula de exclusividade · concedente · concessionário · domínio · preço em dinheiro
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -2178,6 +2170,14 @@ Parágrafo único. O proponente pode conferir poderes ao agente para que este o 
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. No contrato de agência, o agente promove negócios por conta do proponente em caráter eventual e com vínculo de dependência em relação a este. **Gabarito:** Errado. **Justificativa:** Na agência, o agente promove negócios por conta do proponente em caráter não eventual e sem vínculo de dependência; não há eventualidade nem subordinação.
 
+**Palavras-chave:** tradição · compra e venda · concessão mercantil · cláusula de exclusividade · concedente · concessionário · domínio · preço em dinheiro
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Na concessão mercantil, a exclusividade liga-se ao concessionário, que não comercializa bens concorrentes, e não é proibição ao concedente de vender na área.
@@ -2207,8 +2207,6 @@ Parágrafo único. O proponente pode conferir poderes ao agente para que este o 
 ### 4.3 Franquia (franchising)
 
 ⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.3%20Franquia%20%28franchising%29)
-
-**Palavras-chave:** franqueador · vínculo empregatício · contrato de franquia · franquia empresarial · propriedade intelectual · relação de consumo · circular de oferta de franquia · dez dias
 
 **Resumo teórico**
 
@@ -2262,6 +2260,8 @@ c) valor estimado das instalações, dos equipamentos e do estoque inicial e sua
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei de Franquia, julgue o item a seguir. O franqueador deve entregar a circular de oferta de franquia ao candidato a franqueado com antecedência mínima de dez dias da assinatura do contrato ou do pagamento de qualquer taxa. **Gabarito:** Certo. **Justificativa:** A circular de oferta de franquia deve ser entregue com antecedência mínima de dez dias da assinatura ou de pagamento de taxa.
 
+**Palavras-chave:** franqueador · vínculo empregatício · contrato de franquia · franquia empresarial · propriedade intelectual · relação de consumo · circular de oferta de franquia · dez dias
+
 **O que a banca cobra**
 
 - ★ Franquia é cessão de uso de marcas e propriedade intelectual com direito de distribuição, sem vínculo empregatício.
@@ -2287,8 +2287,6 @@ c) valor estimado das instalações, dos equipamentos e do estoque inicial e sua
 
 ⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.4%20Contratos%20banc%C3%A1rios%20impr%C3%B3prios)
 
-**Palavras-chave:** fiduciária · propriedade resolúvel · coisa móvel infungível · escopo de garantia · alienação fiduciária · credor · propriedade · devedor
-
 **Resumo teórico**
 
 Contratos bancários impróprios são os que não envolvem intermediação do crédito, como a locação de cofres e os serviços de cobrança. A propriedade fiduciária é a propriedade resolúvel de coisa móvel infungível que o devedor transfere ao credor com escopo de garantia. Na alienação fiduciária, o credor tem propriedade resolúvel e posse indireta; paga a dívida, o devedor recupera o bem, e o credor não detém propriedade plena e definitiva. No leasing, o arrendatário, ao fim do contrato, pode comprar o bem pelo valor residual, renovar ou devolver. A faturização (factoring) é contrato atípico, sem disciplina específica no Código Civil, ao contrário do contrato de agência, que é típico. Os textos de lei fornecidos para este assunto limitam-se ao art. 1º do Código Civil (toda pessoa é capaz de direitos e deveres na ordem civil), sem dispositivos específicos sobre esses contratos.
@@ -2311,6 +2309,8 @@ Contratos bancários impróprios são os que não envolvem intermediação do cr
 > **Como já foi cobrado (questão inédita):** Acerca dos contratos mercantis, julgue o item a seguir. Considera-se fiduciária a propriedade resolúvel de coisa móvel infungível que o devedor, com escopo de garantia, transfere ao credor. **Gabarito:** Certo. **Justificativa:** Propriedade fiduciária é a propriedade resolúvel de coisa móvel infungível que o devedor transfere ao credor com escopo de garantia.
 
 > **Como já foi cobrado (questão inédita):** Acerca dos contratos mercantis, julgue o item a seguir. Na alienação fiduciária em garantia de coisa móvel, o credor torna-se proprietário pleno e definitivo do bem desde a contratação, sem que o devedor possa recuperá-lo com o pagamento da dívida. **Gabarito:** Errado. **Justificativa:** Na alienação fiduciária, o credor tem propriedade resolúvel e posse indireta; paga a dívida, o devedor recupera o bem, e não propriedade plena e definitiva.
+
+**Palavras-chave:** fiduciária · propriedade resolúvel · coisa móvel infungível · escopo de garantia · alienação fiduciária · credor · propriedade · devedor
 
 **O que a banca cobra**
 
@@ -2337,6 +2337,10 @@ Contratos bancários impróprios são os que não envolvem intermediação do cr
 
 🟢 **3º nível — cobrança baixa** · 1 questões de prova real · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.4.1%20Aliena%C3%A7%C3%A3o%20fiduci%C3%A1ria%20em%20garantia%2C%20arrendamento%20mercantil%20%28leasing%29%2C%20faturiza%C3%A7%C3%A3o%20%28factoring%29)
 
+**Resumo teórico**
+
+Na alienação fiduciária em garantia, o devedor transfere ao credor a propriedade resolúvel e a posse indireta do bem. O devedor conserva a posse direta. No arrendamento mercantil (leasing), o arrendatário pode, ao final do contrato, comprar o bem pelo valor residual, renovar ou devolver. Ele não é obrigado a adquirir o bem. O leasing operacional tem prazo mínimo de 90 dias, e a soma dos pagamentos fica em até 90% do valor do bem. Segundo súmula do STJ, a cobrança antecipada do valor residual garantido não descaracteriza o arrendamento mercantil. A faturização (factoring) não é atividade privativa de instituição financeira e não exige autorização do Banco Central.
+
 **Palavras-chave:** arrendamento mercantil · leasing operacional · prazo mínimo · 90 dias · valor do bem arrendado · alienação fiduciária · propriedade resolúvel · posse indireta
 
 **Banca / ano / quantidade**
@@ -2344,10 +2348,6 @@ Contratos bancários impróprios são os que não envolvem intermediação do cr
 | Banca | Anos (quantidade) |
 |---|---|
 | CEBRASPE | 2023 (1) — total 1 |
-
-**Resumo teórico**
-
-Na alienação fiduciária em garantia, o devedor transfere ao credor a propriedade resolúvel e a posse indireta do bem. O devedor conserva a posse direta. No arrendamento mercantil (leasing), o arrendatário pode, ao final do contrato, comprar o bem pelo valor residual, renovar ou devolver. Ele não é obrigado a adquirir o bem. O leasing operacional tem prazo mínimo de 90 dias, e a soma dos pagamentos fica em até 90% do valor do bem. Segundo súmula do STJ, a cobrança antecipada do valor residual garantido não descaracteriza o arrendamento mercantil. A faturização (factoring) não é atividade privativa de instituição financeira e não exige autorização do Banco Central.
 
 **O que a banca cobra**
 
@@ -2375,8 +2375,6 @@ Na alienação fiduciária em garantia, o devedor transfere ao credor a propried
 ### 5.1 Lei Federal nº 11.101/2005 e suas alterações
 
 ⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.1%20Lei%20Federal%20n%C2%BA%2011.101%2F2005%20e%20suas%20altera%C3%A7%C3%B5es)
-
-**Palavras-chave:** recuperação judicial · plano de recuperação judicial · crise econômico-financeira · fonte produtora · função social · empresas públicas · sociedades de economia mista · falência
 
 **Resumo teórico**
 
@@ -2460,6 +2458,8 @@ III - garantia da integralidade do pagamento dos créditos trabalhistas. (Parág
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei n.º 11.101/2005, julgue o item a seguir. O plano de recuperação judicial não pode prever prazo superior a um ano para o pagamento dos créditos derivados da legislação trabalhista ou decorrentes de acidentes de trabalho vencidos até a data do pedido de recuperação judicial. **Gabarito:** Certo. **Justificativa:** O plano não pode prever prazo superior a um ano para pagar créditos trabalhistas e de acidente de trabalho vencidos até o pedido.
 
+**Palavras-chave:** recuperação judicial · plano de recuperação judicial · crise econômico-financeira · fonte produtora · função social · empresas públicas · sociedades de economia mista · falência
+
 **O que a banca cobra**
 
 - ★ A recuperação judicial busca superar a crise do devedor, mantendo a fonte produtora, os empregos e os interesses dos credores, com preservação da empresa e função social.
@@ -2484,8 +2484,6 @@ III - garantia da integralidade do pagamento dos créditos trabalhistas. (Parág
 ### 5.2 Teoria geral do direito falimentar
 
 ⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.2%20Teoria%20geral%20do%20direito%20falimentar)
-
-**Palavras-chave:** falência · execução coletiva · devedor empresário · igualdade entre os credores · profissional liberal · atividade empresária · decretação de falência · juízo
 
 **Resumo teórico**
 
@@ -2547,6 +2545,8 @@ d) (Alínea acrescida pela Lei Complementar nº 147, de 7/8/2014, e revogada pel
 
 > **Como já foi cobrado (questão inédita):** A respeito da teoria geral do direito falimentar, julgue o item a seguir. A decretação da falência determina o vencimento antecipado das dívidas do devedor e dos sócios ilimitada e solidariamente responsáveis, com o abatimento proporcional dos juros. **Gabarito:** Certo. **Justificativa:** A falência gera vencimento antecipado das dívidas do devedor e dos sócios ilimitada e solidariamente responsáveis, abatidos os juros proporcionalmente.
 
+**Palavras-chave:** falência · execução coletiva · devedor empresário · igualdade entre os credores · profissional liberal · atividade empresária · decretação de falência · juízo
+
 **O que a banca cobra**
 
 - ★ A falência é execução coletiva sobre o patrimônio do devedor empresário, pagando credores pela ordem legal e com igualdade na mesma classe (par conditio creditorum).
@@ -2573,8 +2573,6 @@ d) (Alínea acrescida pela Lei Complementar nº 147, de 7/8/2014, e revogada pel
 ### 6 O comércio eletrônico
 
 ⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C6%20O%20com%C3%A9rcio%20eletr%C3%B4nico)
-
-**Palavras-chave:** direito de arrependimento · sete dias · fora do estabelecimento comercial · internet · recebimento do produto · nome empresarial · cadastro de pessoas jurídicas · endereço
 
 **Resumo teórico**
 
@@ -2610,6 +2608,8 @@ Parágrafo único. Se o consumidor exercitar o ==direito de arrependimento== pre
 > **Como já foi cobrado (questão inédita):** A respeito do comércio eletrônico, julgue o item a seguir. Exercido o direito de arrependimento em compra pela internet, os custos de devolução do produto devem ser arcados pelo consumidor. **Gabarito:** Errado. **Justificativa:** Exercido o arrependimento, os custos de devolução ficam com o fornecedor, e não com o consumidor.
 
 > **Como já foi cobrado (questão inédita):** A respeito do comércio eletrônico, julgue o item a seguir. O consumidor pode desistir da contratação realizada fora do estabelecimento comercial, inclusive pela internet, no prazo de sete dias, contados da assinatura do contrato ou do recebimento do produto ou serviço. **Gabarito:** Certo. **Justificativa:** O consumidor tem sete dias para desistir de contratação feita fora do estabelecimento, inclusive pela internet, contados da assinatura ou do recebimento.
+
+**Palavras-chave:** direito de arrependimento · sete dias · fora do estabelecimento comercial · internet · recebimento do produto · nome empresarial · cadastro de pessoas jurídicas · endereço
 
 **O que a banca cobra**
 

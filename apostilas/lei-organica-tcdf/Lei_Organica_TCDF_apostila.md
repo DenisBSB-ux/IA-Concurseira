@@ -27,21 +27,6 @@
 
 🔴 **1º nível — cobrança alta** · 98 questões de prova real · ▲ 26 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.1%20Natureza%2C%20compet%C3%AAncia%20e%20jurisdi%C3%A7%C3%A3o)
 
-**Palavras-chave:** câmara legislativa · parecer prévio · tomada de contas especial · cinco anos · iliquidáveis · consulta · iniciativa própria · recursos federais
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (35), 1994 (14) — total 49 |
-| CEBRASPE | 2021 (8), 2002 (6), 2023 (3), 2022 (1), 2017 (1), 2006 (1) — total 20 |
-| Gran Cursos Online | 2026 (12) — total 12 |
-| AprovaLegis | 2026 (6) — total 6 |
-| CEBRASPE, Auditor de Controle Externo | 2024 (5), 2023 (1) — total 6 |
-| Estratégia Concursos | 2026 (2), 2023 (1) — total 3 |
-| CEBRASPE, Procurador do Ministério Público de Contas | 2024 (1) — total 1 |
-| CEBRASPE, Analista | 2023 (1) — total 1 |
-
 **Resumo teórico**
 
 O Tribunal de Contas do DF é órgão de controle externo. Quanto às contas anuais do Governador, ele as aprecia, faz relatório analítico e emite parecer prévio; o julgamento é da Câmara Legislativa. As contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos são julgadas pelo Tribunal (art. 1º, II). O julgamento pode ser de contas regulares, regulares com ressalva (impropriedade ou falta formal sem dano ao Erário) ou irregulares (omissão, ato ilegal, ilegítimo ou antieconômico, dano ao Erário, desfalque ou desvio). A jurisdição (art. 6º) alcança quem use, arrecade, guarde, gerencie ou administre recursos públicos, quem cause dano ao Erário, responsáveis por convênios (até o valor do repasse) e sucessores (até o limite do patrimônio transferido). O Tribunal tem poder de normatizar sobre suas atribuições e processos (art. 3º), aprecia para registro atos de admissão e de concessão inicial de aposentadorias, reformas e pensões (art. 39), e, verificada ilegalidade, assina prazo para correção e pode sustar ato (art. 45).
@@ -221,6 +206,21 @@ Parágrafo único. Os atos a que se refere este artigo serão apreciados pelo Tr
 
 > **Como já foi cobrado — Elaboração própria / s/d:** Caso a autoridade administrativa verifique a ocorrência de desvio de bens públicos distritais em valor inferior ao limite mínimo de alçada fixado anualmente pelo TCDF, a instauração da tomada de contas especial fica dispensada, devendo o débito ser considerado quitado por razões de economia processual. **Gabarito:** Errado. **Justificativa:** Dano abaixo do limite de alçada não é dispensado nem quitado: a tomada de contas especial é anexada às contas anuais do administrador, para julgamento em conjunto.
 
+**Palavras-chave:** câmara legislativa · parecer prévio · tomada de contas especial · cinco anos · iliquidáveis · consulta · iniciativa própria · recursos federais
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | s/d (35), 1994 (14) — total 49 |
+| CEBRASPE | 2021 (8), 2002 (6), 2023 (3), 2022 (1), 2017 (1), 2006 (1) — total 20 |
+| Gran Cursos Online | 2026 (12) — total 12 |
+| AprovaLegis | 2026 (6) — total 6 |
+| CEBRASPE, Auditor de Controle Externo | 2024 (5), 2023 (1) — total 6 |
+| Estratégia Concursos | 2026 (2), 2023 (1) — total 3 |
+| CEBRASPE, Procurador do Ministério Público de Contas | 2024 (1) — total 1 |
+| CEBRASPE, Analista | 2023 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ As contas do governador são apreciadas por parecer prévio, e não julgadas pelo Tribunal; o julgamento é da Câmara Legislativa.
@@ -252,19 +252,6 @@ Parágrafo único. Os atos a que se refere este artigo serão apreciados pelo Tr
 ### 1.2 Composição
 
 🟢 **3º nível — cobrança baixa** · 18 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.2%20Composi%C3%A7%C3%A3o)
-
-**Palavras-chave:** auditor · rodízio · antiguidade · sete conselheiros · auditores · juiz de direito · completar quórum · vacância
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2002 (3), 2021 (2), 2014 (2), 2023 (2) — total 9 |
-| Elaboração própria | 1994 (2), 2026 (2), s/d (1) — total 5 |
-| Gran Cursos Online | 2026 (1) — total 1 |
-| Estratégia Concursos | 2023 (1) — total 1 |
-| CEBRASPE, Auditor de Controle Externo | 2024 (1) — total 1 |
-| CEBRASPE, Procurador do Ministério Público de Contas | 2024 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -414,6 +401,19 @@ VII – elaborar e propor à Câmara Legislativa outros projetos de lei de seu i
 
 > **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024:** 73) A respeito da composição do TCDF, do seu Plenário, das suas câmaras e das competências do seu presidente, julgue o item que se seguem. O auditor, ao substituir um conselheiro, terá as mesmas garantias e prerrogativas do titular, não podendo, entretanto, tomar parte nas eleições para presidente do TCDF. **Gabarito:** Certo. **Justificativa:** O auditor substituto tem as garantias do titular, mas só conselheiros titulares votam na eleição do presidente.
 
+**Palavras-chave:** auditor · rodízio · antiguidade · sete conselheiros · auditores · juiz de direito · completar quórum · vacância
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2002 (3), 2021 (2), 2014 (2), 2023 (2) — total 9 |
+| Elaboração própria | 1994 (2), 2026 (2), s/d (1) — total 5 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+| Estratégia Concursos | 2023 (1) — total 1 |
+| CEBRASPE, Auditor de Controle Externo | 2024 (1) — total 1 |
+| CEBRASPE, Procurador do Ministério Público de Contas | 2024 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O rodízio da relatoria das contas do governador é entre conselheiros efetivos, por antiguidade decrescente, sem substitutos.
@@ -445,17 +445,6 @@ VII – elaborar e propor à Câmara Legislativa outros projetos de lei de seu i
 ### 1.3 Plenário e câmaras
 
 🟢 **3º nível — cobrança baixa** · 7 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.3%20Plen%C3%A1rio%20e%20c%C3%A2maras)
-
-**Palavras-chave:** câmaras · plenário · maioria absoluta · representação · membro do mp · presidente · resolução · 4 conselheiros titulares
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (2), 2014 (1) — total 3 |
-| CEBRASPE, Auditor de Controle Externo | 2024 (2) — total 2 |
-| CEBRASPE, Procurador do Ministério Público de Contas | 2024 (1) — total 1 |
-| Elaboração própria | s/d (1) — total 1 |
 
 **Resumo teórico**
 
@@ -555,6 +544,17 @@ d) dos dirigentes de entidades dotadas de personalidade jurídica de direito pri
 
 > **Como já foi cobrado — Elaboração própria / s/d:** A decisão preliminar do Conselheiro Relator que resolve ordenar a citação do responsável para apresentar defesa obsta, temporariamente, que o Plenário ou a Câmara do TCDF profiram julgamento sobre o mérito das contas. **Gabarito:** Certo. **Justificativa:** A decisão preliminar antecede o mérito: sobrestar o julgamento, ordenar citação ou audiência dos responsáveis e determinar diligências.
 
+**Palavras-chave:** câmaras · plenário · maioria absoluta · representação · membro do mp · presidente · resolução · 4 conselheiros titulares
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (2), 2014 (1) — total 3 |
+| CEBRASPE, Auditor de Controle Externo | 2024 (2) — total 2 |
+| CEBRASPE, Procurador do Ministério Público de Contas | 2024 (1) — total 1 |
+| Elaboração própria | s/d (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A representação do Ministério Público de Contas é matéria privativa do Plenário, e não regra das câmaras.
@@ -579,18 +579,6 @@ d) dos dirigentes de entidades dotadas de personalidade jurídica de direito pri
 ### 1.4 Presidente, vice-presidente, conselheiros, auditores e MP
 
 🔴 **1º nível — cobrança alta** · 84 questões de prova real · ▲ 42 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.4%20Presidente%2C%20vice-presidente%2C%20conselheiros%2C%20auditores%20e%20MP)
-
-**Palavras-chave:** auditores · procurador-geral · vitaliciedade · conselheiro · lista tríplice · auditor · presidente · recondução
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 2026 (37), 1994 (12), s/d (4) — total 53 |
-| CEBRASPE | 2002 (11), 2014 (6), 2021 (4), 2023 (3) — total 24 |
-| CEBRASPE, Auditor de Controle Externo | 2024 (3) — total 3 |
-| CEBRASPE, Procurador do Ministério Público de Contas | 2024 (2) — total 2 |
-| Estratégia Concursos | 2023 (2) — total 2 |
 
 **Resumo teórico**
 
@@ -758,6 +746,18 @@ VII – dedicar-se à atividade político-partidária.
 
 > **Como já foi cobrado — Elaboração própria / 2026:** É expressamente vedado aos conselheiros do TCDF receber, a qualquer título ou pretexto, custas ou participação em processos submetidos ao seu crivo de fiscalização técnica. **Gabarito:** Certo. **Justificativa:** Receber participação nos processos é uma das vedações impostas ao Conselheiro.
 
+**Palavras-chave:** auditores · procurador-geral · vitaliciedade · conselheiro · lista tríplice · auditor · presidente · recondução
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (37), 1994 (12), s/d (4) — total 53 |
+| CEBRASPE | 2002 (11), 2014 (6), 2021 (4), 2023 (3) — total 24 |
+| CEBRASPE, Auditor de Controle Externo | 2024 (3) — total 3 |
+| CEBRASPE, Procurador do Ministério Público de Contas | 2024 (2) — total 2 |
+| Estratégia Concursos | 2023 (2) — total 2 |
+
 **O que a banca cobra**
 
 - ★ Conselheiros são julgados originariamente no Superior Tribunal de Justiça tanto por crime comum quanto por crime de responsabilidade, e não no Tribunal de Justiça do DF.
@@ -789,16 +789,6 @@ VII – dedicar-se à atividade político-partidária.
 ### 1.5 Serviços auxiliares do TCDF
 
 🟢 **3º nível — cobrança baixa** · 18 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.5%20Servi%C3%A7os%20auxiliares%20do%20TCDF)
-
-**Palavras-chave:** teto remuneratório · serviços auxiliares · fundamento legal · conselheiro · livre ingresso · vantagem de caráter pessoal · jurisdição · vantagens de caráter pessoal
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 1994 (4), s/d (3), 2026 (3) — total 10 |
-| CEBRASPE | 2014 (4), 2023 (1), 2021 (1) — total 6 |
-| CEBRASPE, Auditor de Controle Externo | 2024 (2) — total 2 |
 
 **Resumo teórico**
 
@@ -916,6 +906,16 @@ II – os requisitos para a investidura. (Inciso acrescido(a) pelo(a) Emenda à 
 
 
 > **Como já foi cobrado — Elaboração própria / s/d:** Os servidores dos serviços auxiliares do TCDF são regidos pelo regime jurídico próprio dos servidores públicos do Distrito Federal, aplicando-se-lhes, no que for compatível, as disposições da Lei Orgânica do TCDF. **Gabarito:** Certo. **Justificativa:** O pessoal dos Serviços Auxiliares segue o regime jurídico único dos servidores do Distrito Federal.
+
+**Palavras-chave:** teto remuneratório · serviços auxiliares · fundamento legal · conselheiro · livre ingresso · vantagem de caráter pessoal · jurisdição · vantagens de caráter pessoal
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 1994 (4), s/d (3), 2026 (3) — total 10 |
+| CEBRASPE | 2014 (4), 2023 (1), 2021 (1) — total 6 |
+| CEBRASPE, Auditor de Controle Externo | 2024 (2) — total 2 |
 
 **O que a banca cobra**
 

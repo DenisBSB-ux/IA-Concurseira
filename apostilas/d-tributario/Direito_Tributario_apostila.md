@@ -122,8 +122,6 @@
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.1%20Receitas%20tribut%C3%A1rias)
 
-**Palavras-chave:** poder de polícia · contribuições sociais · instituir ou majorar tributo · ressalvadas · exceções · patrimônio e renda · lei posterior · exercício financeiro
-
 **Resumo teórico**
 
 Receitas tributárias são as receitas derivadas de tributos, que só podem ser instituídos ou majorados por lei, com as exceções de majoração previstas no CTN. Para impostos sobre patrimônio e renda, a lei precisa ser publicada antes do início do exercício financeiro em que o imposto será cobrado. A imunidade recíproca protege os serviços do ente e, nas autarquias, o patrimônio, a renda e os serviços ligados às finalidades essenciais. Essa imunidade não impede que a lei atribua a essas entidades a condição de responsáveis por tributos que devam reter na fonte. A taxa nasce do poder de polícia ou de serviço público específico e divisível, efetivo ou potencial. A contribuição de melhoria nasce de obra pública que valorize o imóvel.
@@ -248,6 +246,8 @@ b) entidades religiosas e templos de qualquer culto, inclusive suas organizaçõ
 
 > **Como já foi cobrado (questão inédita):** A imunidade tributária das entidades religiosas, dos templos de qualquer culto e das instituições de educação e de assistência social sem fins lucrativos impede que a lei lhes atribua a condição de responsáveis pelos tributos que lhes caiba reter na fonte. **Gabarito:** Errado. **Justificativa:** A imunidade não impede que a lei atribua a essas entidades a condição de responsáveis por tributos que lhes caiba reter na fonte; e não impede.
 
+**Palavras-chave:** poder de polícia · contribuições sociais · instituir ou majorar tributo · ressalvadas · exceções · patrimônio e renda · lei posterior · exercício financeiro
+
 **O que a banca cobra**
 
 - ★ Veda-se instituir ou majorar tributo sem lei, ressalvadas as exceções previstas no CTN para a majoração.
@@ -277,8 +277,6 @@ b) entidades religiosas e templos de qualquer culto, inclusive suas organizaçõ
 ### 3.5 Limitações constitucionais do poder de tributar da União, dos estados, do Distrito Federal e dos municípios
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.5%20Limita%C3%A7%C3%B5es%20constitucionais%20do%20poder%20de%20tributar%20da%20Uni%C3%A3o%2C%20dos%20estados%2C%20do%20Distrito%20Federal%20e%20dos%20munic%C3%ADpios)
-
-**Palavras-chave:** mesmo exercício financeiro · imunidade recíproca · finalidades essenciais · exigir ou aumentar tributo · sem lei que o estabeleça · garantia · sem prejuízo de outras · tratamento desigual
 
 **Resumo teórico**
 
@@ -331,6 +329,8 @@ III - instituir isenções de tributos da competência dos Estados, do Distrito 
 
 > **Como já foi cobrado (questão inédita):** É vedado à União instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios, razão pela qual ela não pode, em hipótese alguma, instituir isenção de tributos estaduais e municipais, nem mesmo para os serviços públicos que conceder. **Gabarito:** Errado. **Justificativa:** A União não pode instituir isenção de tributo estadual ou municipal, salvo os casos de vedação absoluta: a exceção são os serviços públicos que conceder.
 
+**Palavras-chave:** mesmo exercício financeiro · imunidade recíproca · finalidades essenciais · exigir ou aumentar tributo · sem lei que o estabeleça · garantia · sem prejuízo de outras · tratamento desigual
+
 **O que a banca cobra**
 
 - ★ Lei é exigida para instituir ou aumentar tributo, e essa garantia do contribuinte não exclui outras.
@@ -360,8 +360,6 @@ III - instituir isenções de tributos da competência dos Estados, do Distrito 
 ### 4.1 Disposições Gerais
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.1%20Disposi%C3%A7%C3%B5es%20Gerais)
-
-**Palavras-chave:** sistema tributário nacional · sanção de ato ilícito · fato gerador · destinação legal · normas gerais · legislação complementar · regulamentar · emenda constitucional
 
 **Resumo teórico**
 
@@ -424,6 +422,8 @@ Parágrafo único. Os tributos cuja receita seja distribuída, no todo ou em par
 
 > **Como já foi cobrado (questão inédita):** A atribuição constitucional de competência tributária compreende a competência legislativa plena, ressalvadas as limitações constantes da Constituição Federal, das Constituições dos Estados e das Leis Orgânicas do Distrito Federal e dos Municípios. Quando a receita de um tributo é distribuída a outras pessoas jurídicas de direito público, a competência legislativa pertence àquela a que o tributo foi atribuído. **Gabarito:** Certo. **Justificativa:** A competência tributária inclui legislação plena, respeitadas as limitações constitucionais, e não se altera pela distribuição da receita a outros entes.
 
+**Palavras-chave:** sistema tributário nacional · sanção de ato ilícito · fato gerador · destinação legal · normas gerais · legislação complementar · regulamentar · emenda constitucional
+
 **O que a banca cobra**
 
 - ★ O sistema tributário é regido pela EC 18/1965, leis complementares, resoluções do Senado e, nos limites de competência, leis federais, estaduais e municipais.
@@ -452,8 +452,6 @@ Parágrafo único. Os tributos cuja receita seja distribuída, no todo ou em par
 ### 4.4 Classificação dos tributos
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.4%20Classifica%C3%A7%C3%A3o%20dos%20tributos)
-
-**Palavras-chave:** fato gerador · denominação · destinação legal · natureza jurídica · impostos · natureza jurídica específica · arrecadação · taxas
 
 **Resumo teórico**
 
@@ -520,6 +518,8 @@ II - ao Distrito Federal e aos Estados não divididos em Municípios, instituir,
 
 > **Como já foi cobrado (questão inédita):** Nos Territórios Federais, compete à União instituir os impostos atribuídos aos Estados e, caso o Território não seja dividido em Municípios, cumulativamente também os atribuídos aos Municípios. **Gabarito:** Certo. **Justificativa:** Nos Territórios Federais, a União institui os impostos estaduais e, se não houver Municípios, também os municipais.
 
+**Palavras-chave:** fato gerador · denominação · destinação legal · natureza jurídica · impostos · natureza jurídica específica · arrecadação · taxas
+
 **O que a banca cobra**
 
 - ★ A natureza do tributo é definida pelo fato gerador; denominação e destinação são irrelevantes.
@@ -548,8 +548,6 @@ II - ao Distrito Federal e aos Estados não divididos em Municípios, instituir,
 ### 4.5 Limitações da Competência Tributária
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.5%20Limita%C3%A7%C3%B5es%20da%20Compet%C3%AAncia%20Tribut%C3%A1ria)
-
-**Palavras-chave:** competência tributária · pessoa jurídica de direito público · competência legislativa plena · limitações · constituição federal · leis orgânicas · receita distribuída · competência legislativa
 
 **Resumo teórico**
 
@@ -637,6 +635,8 @@ Parágrafo único. A lei fixará obrigatoriamente o prazo do empréstimo e as co
 
 > **Como já foi cobrado (questão inédita):** Somente a União, em caso de guerra externa ou sua iminência, de calamidade pública que exija auxílio federal impossível de atender com os recursos orçamentários disponíveis ou de conjuntura que exija a absorção temporária de poder aquisitivo, pode instituir empréstimos compulsórios, devendo a lei fixar obrigatoriamente o prazo e as condições de resgate. **Gabarito:** Certo. **Justificativa:** Só a União, por lei complementar, institui empréstimo compulsório nos casos de guerra, calamidade ou conjuntura, com prazo e condições de resgate fixados.
 
+**Palavras-chave:** competência tributária · pessoa jurídica de direito público · competência legislativa plena · limitações · constituição federal · leis orgânicas · receita distribuída · competência legislativa
+
 **O que a banca cobra**
 
 - ★ A competência tributária compreende competência legislativa plena, ressalvadas as limitações da Constituição Federal, das Constituições estaduais e das leis orgânicas.
@@ -665,8 +665,6 @@ Parágrafo único. A lei fixará obrigatoriamente o prazo do empréstimo e as co
 ### 4.6.1 Conceito
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.6.1%20Conceito)
-
-**Palavras-chave:** imposto · fato gerador · atividade estatal específica · cumulativamente · base de cálculo · serviço público divisível · impostos componentes · sistema tributário nacional
 
 **Resumo teórico**
 
@@ -733,6 +731,8 @@ III - quando se trate de produto apreendido ou abandonado, levado a leilão, o p
 
 > **Como já foi cobrado (questão inédita):** O imposto de competência da União sobre a importação de produtos estrangeiros tem como fato gerador o registro da declaração de importação, e não a entrada dos produtos no território nacional. **Gabarito:** Errado. **Justificativa:** O fato gerador do imposto de importação é a entrada dos produtos estrangeiros no território nacional, e não o registro da declaração.
 
+**Palavras-chave:** imposto · fato gerador · atividade estatal específica · cumulativamente · base de cálculo · serviço público divisível · impostos componentes · sistema tributário nacional
+
 **O que a banca cobra**
 
 - ★ Imposto tem fato gerador independente de atividade estatal específica relativa ao contribuinte.
@@ -761,8 +761,6 @@ III - quando se trate de produto apreendido ou abandonado, levado a leilão, o p
 ### 4.7 Impostos extraordinários
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.7%20Impostos%20extraordin%C3%A1rios)
-
-**Palavras-chave:** impostos extraordinários · empréstimo compulsório · guerra externa · iminência · suprimidos · cessadas as causas · lei complementar · calamidade pública
 
 **Resumo teórico**
 
@@ -828,6 +826,8 @@ Parágrafo único. A lei fixará obrigatoriamente o prazo do empréstimo e as co
 
 > **Como já foi cobrado (questão inédita):** De acordo com o CTN, a lei que instituir empréstimo compulsório deve fixar obrigatoriamente o prazo do empréstimo e as condições de seu resgate. **Gabarito:** Certo. **Justificativa:** A lei do compulsório fixa obrigatoriamente o prazo e as condições de resgate.
 
+**Palavras-chave:** impostos extraordinários · empréstimo compulsório · guerra externa · iminência · suprimidos · cessadas as causas · lei complementar · calamidade pública
+
 **O que a banca cobra**
 
 - ★ Cessadas as causas, os impostos extraordinários são suprimidos gradativamente.
@@ -857,8 +857,6 @@ Parágrafo único. A lei fixará obrigatoriamente o prazo do empréstimo e as co
 ### 6.1 Do Sistema Tributário do Distrito Federal (Arts. 125 a 142)
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C6.1%20Do%20Sistema%20Tribut%C3%A1rio%20do%20Distrito%20Federal%20%28Arts.%20125%20a%20142%29)
-
-**Palavras-chave:** distrito federal · taxas · poder de polícia · contribuição previdenciária · regime próprio · isenções · contribuição de melhoria · alíquota
 
 **Resumo teórico**
 
@@ -963,6 +961,8 @@ III - ==contribuição de melhoria==, decorrente de obras públicas.
 
 > **Como já foi cobrado (questão inédita):** A cobrança da contribuição para o custeio do serviço de iluminação pública na fatura de consumo de energia elétrica é obrigatória. **Gabarito:** Errado. **Justificativa:** A cobrança da contribuição de iluminação pública na fatura de energia é facultativa, e não obrigatória.
 
+**Palavras-chave:** distrito federal · taxas · poder de polícia · contribuição previdenciária · regime próprio · isenções · contribuição de melhoria · alíquota
+
 **O que a banca cobra**
 
 - ★ O DF tem competência para impostos, taxas e contribuição de melhoria, nos moldes constitucionais.
@@ -993,8 +993,6 @@ III - ==contribuição de melhoria==, decorrente de obras públicas.
 ### 7.1 Leis Complementares
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.1%20Leis%20Complementares)
-
-**Palavras-chave:** lei complementar · lei ordinária · maioria absoluta · conflitos de competência · empréstimos compulsórios · calamidade pública · guerra externa · processo legislativo
 
 **Resumo teórico**
 
@@ -1085,6 +1083,8 @@ Parágrafo único. A aplicação dos recursos provenientes de empréstimo compul
 
 > **Pegadinha provável:** Não confundir com emenda constitucional, que exige três quintos em dois turnos.
 
+**Palavras-chave:** lei complementar · lei ordinária · maioria absoluta · conflitos de competência · empréstimos compulsórios · calamidade pública · guerra externa · processo legislativo
+
 **O que a banca cobra**
 
 - ★ Empréstimo compulsório exige lei complementar, e não lei ordinária, mesmo para calamidade ou guerra externa.
@@ -1113,8 +1113,6 @@ Parágrafo único. A aplicação dos recursos provenientes de empréstimo compul
 ### 7.2 Leis Ordinárias
 
 ⚪ **Questões Inéditas** · 12 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.2%20Leis%20Ordin%C3%A1rias)
-
-**Palavras-chave:** mesmo exercício financeiro · procurador-geral da república · cidadãos · presidente da república · iniciativa popular · cinco estados · noventa dias · lei ordinária
 
 **Resumo teórico**
 
@@ -1205,6 +1203,8 @@ Parágrafo único. Lei complementar disporá sobre a elaboração, redação, al
 
 > **Como já foi cobrado (questão inédita):** Cabe a lei ordinária, e não a lei complementar, dispor sobre a elaboração, redação, alteração e consolidação das leis. **Gabarito:** Errado. **Justificativa:** A elaboração, redação, alteração e consolidação das leis dependem de lei complementar, e não lei ordinária.
 
+**Palavras-chave:** mesmo exercício financeiro · procurador-geral da república · cidadãos · presidente da república · iniciativa popular · cinco estados · noventa dias · lei ordinária
+
 **O que a banca cobra**
 
 - ★ A elaboração, redação, alteração e consolidação das leis dependem de lei complementar, e não lei ordinária.
@@ -1232,8 +1232,6 @@ Parágrafo único. Lei complementar disporá sobre a elaboração, redação, al
 ### 7.3 Leis Delegadas
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.3%20Leis%20Delegadas)
-
-**Palavras-chave:** leis delegadas · congresso nacional · presidente da república · resolução do congresso nacional · conteúdo da delegação · termos de seu exercício · lei complementar · votação única
 
 **Resumo teórico**
 
@@ -1305,6 +1303,8 @@ Parágrafo único. ==Lei complementar== disporá sobre a elaboração, redação
 
 > **Como já foi cobrado (questão inédita):** As leis delegadas integram o rol de espécies normativas que compõem o processo legislativo, ao lado das emendas à Constituição, das leis complementares, das leis ordinárias, das medidas provisórias, dos decretos legislativos e das resoluções. **Gabarito:** Certo. **Justificativa:** As leis delegadas integram o processo legislativo ao lado de emendas, leis complementares, ordinárias, medidas provisórias, decretos legislativos e resoluções.
 
+**Palavras-chave:** leis delegadas · congresso nacional · presidente da república · resolução do congresso nacional · conteúdo da delegação · termos de seu exercício · lei complementar · votação única
+
 **O que a banca cobra**
 
 - ★ As leis delegadas integram o processo legislativo ao lado de emendas, leis complementares, ordinárias, medidas provisórias, decretos legislativos e resoluções.
@@ -1332,8 +1332,6 @@ Parágrafo único. ==Lei complementar== disporá sobre a elaboração, redação
 ### 7.4 Medidas Provisórias
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.4%20Medidas%20Provis%C3%B3rias)
-
-**Palavras-chave:** medida provisória · sessenta dias · decreto legislativo · relevância e urgência · medidas provisórias · força de lei · de imediato · direito penal
 
 **Resumo teórico**
 
@@ -1384,6 +1382,8 @@ d) planos plurianuais, diretrizes orçamentárias, orçamento e créditos adicio
 
 > **Pegadinha provável:** O recesso não consome o prazo de vigência.
 
+**Palavras-chave:** medida provisória · sessenta dias · decreto legislativo · relevância e urgência · medidas provisórias · força de lei · de imediato · direito penal
+
 **O que a banca cobra**
 
 - ★ Em caso de relevância e urgência, o Presidente adota medidas provisórias com força de lei e as submete de imediato ao Congresso.
@@ -1412,8 +1412,6 @@ d) planos plurianuais, diretrizes orçamentárias, orçamento e créditos adicio
 ### 7.5 Tratados Internacionais
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.5%20Tratados%20Internacionais)
-
-**Palavras-chave:** legislação tributária interna · tratados e convenções · direitos humanos · dois turnos · emendas constitucionais · revogar ou modificar · sobrevenha · não revogam nem modificam
 
 **Resumo teórico**
 
@@ -1459,6 +1457,8 @@ VII - é assegurada, nos termos da lei, a prestação de assistência religiosa 
 
 > **Pegadinha provável:** Na prática, o tratado prevalece sobre a lei interna anterior e posterior em matéria tributária.
 
+**Palavras-chave:** legislação tributária interna · tratados e convenções · direitos humanos · dois turnos · emendas constitucionais · revogar ou modificar · sobrevenha · não revogam nem modificam
+
 **O que a banca cobra**
 
 - ★ Tratado de direitos humanos equivale a emenda se aprovado em dois turnos por três quintos em cada Casa, e não por maioria absoluta.
@@ -1487,8 +1487,6 @@ VII - é assegurada, nos termos da lei, a prestação de assistência religiosa 
 ### 7.6 Decretos
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.6%20Decretos)
-
-**Palavras-chave:** decretos · regras de interpretação · decreto · delegar · ministros de estado · advogado-geral da união · alterar as alíquotas · conteúdo e alcance
 
 **Resumo teórico**
 
@@ -1580,6 +1578,8 @@ I - será seletivo, em função da essencialidade do produto;
 
 > **Pegadinha provável:** A alteração por ato do Executivo só é válida dentro dos limites fixados em lei.
 
+**Palavras-chave:** decretos · regras de interpretação · decreto · delegar · ministros de estado · advogado-geral da união · alterar as alíquotas · conteúdo e alcance
+
 **O que a banca cobra**
 
 - ★ O decreto regulamentar fica restrito ao conteúdo e alcance da lei que regulamenta, com observância das regras de interpretação da lei de regência.
@@ -1607,8 +1607,6 @@ I - será seletivo, em função da essencialidade do produto;
 ### 7.7 Resoluções
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.7%20Resolu%C3%A7%C3%B5es)
-
-**Palavras-chave:** senado federal · supremo tribunal federal · procurador-geral da república · voto secreto · crimes de responsabilidade · comandantes da marinha · conexos · conselho nacional de justiça
 
 **Resumo teórico**
 
@@ -1642,6 +1640,8 @@ II - processar e julgar os Ministros do ==Supremo Tribunal Federal==, o ==Procur
 
 > **Pegadinha provável:** Confundir com a arguição pública do banco central.
 
+**Palavras-chave:** senado federal · supremo tribunal federal · procurador-geral da república · voto secreto · crimes de responsabilidade · comandantes da marinha · conexos · conselho nacional de justiça
+
 **O que a banca cobra**
 
 - ★ O Senado processa e julga o Presidente e o Vice nos crimes de responsabilidade e os Ministros de Estado e Comandantes militares nos conexos.
@@ -1670,8 +1670,6 @@ II - processar e julgar os Ministros do ==Supremo Tribunal Federal==, o ==Procur
 ### 7.8 Decretos Legislativos
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.8%20Decretos%20Legislativos)
-
-**Palavras-chave:** congresso nacional · exclusivamente ao congresso nacional · tratados · encargos ou compromissos gravosos · patrimônio nacional · forças estrangeiras · transitem pelo território nacional · ressalvados
 
 **Resumo teórico**
 
@@ -1772,6 +1770,8 @@ Parágrafo único. Lei complementar disporá sobre a elaboração, redação, al
 
 > **Como já foi cobrado (questão inédita):** O processo legislativo compreende a elaboração de emendas à Constituição, leis complementares, leis ordinárias, leis delegadas, medidas provisórias, decretos legislativos e resoluções, cabendo a uma lei ordinária dispor sobre a elaboração, redação, alteração e consolidação das leis. **Gabarito:** Errado. **Justificativa:** A elaboração, redação, alteração e consolidação das leis é matéria de lei complementar, e não de lei ordinária.
 
+**Palavras-chave:** congresso nacional · exclusivamente ao congresso nacional · tratados · encargos ou compromissos gravosos · patrimônio nacional · forças estrangeiras · transitem pelo território nacional · ressalvados
+
 **O que a banca cobra**
 
 - ★ É competência exclusiva do Congresso resolver definitivamente sobre tratados que acarretem encargos ou compromissos gravosos ao patrimônio nacional.
@@ -1799,8 +1799,6 @@ Parágrafo único. Lei complementar disporá sobre a elaboração, redação, al
 ### 7.9 Convênios
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.9%20Conv%C3%AAnios)
-
-**Palavras-chave:** convênios · combustíveis · normas complementares · deliberação · icms · alíquotas · distrito federal · municípios
 
 **Resumo teórico**
 
@@ -1859,6 +1857,8 @@ Parágrafo único. A observância das normas referidas neste artigo exclui a imp
 
 > **Pegadinha provável:** Convênio entre entes públicos integra o rol; com particulares, não.
 
+**Palavras-chave:** convênios · combustíveis · normas complementares · deliberação · icms · alíquotas · distrito federal · municípios
+
 **O que a banca cobra**
 
 - ★ Convênios entre União, Estados, DF e Municípios são normas complementares das leis, tratados, convenções e decretos.
@@ -1886,8 +1886,6 @@ Parágrafo único. A observância das normas referidas neste artigo exclui a imp
 ### 7.10 Normas Complementares
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.10%20Normas%20Complementares)
-
-**Palavras-chave:** normas complementares · penalidades · juros de mora · atos normativos · autoridades administrativas · decisões · jurisdição administrativa · eficácia normativa
 
 **Resumo teórico**
 
@@ -1925,6 +1923,8 @@ Parágrafo único. A observância das normas referidas neste artigo exclui a imp
 
 > **Pegadinha provável:** Os três efeitos são excluídos, inclusive a correção monetária.
 
+**Palavras-chave:** normas complementares · penalidades · juros de mora · atos normativos · autoridades administrativas · decisões · jurisdição administrativa · eficácia normativa
+
 **O que a banca cobra**
 
 - ★ Atos normativos das autoridades administrativas são normas complementares das leis, tratados, convenções internacionais e decretos.
@@ -1954,14 +1954,6 @@ Parágrafo único. A observância das normas referidas neste artigo exclui a imp
 ### 8 Vigência da legislação tributária
 
 🟢 **3º nível — cobrança baixa** · 7 questões de prova real · ▲ 4 de 2024–26 · 3 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C8%20Vig%C3%AAncia%20da%20legisla%C3%A7%C3%A3o%20tribut%C3%A1ria)
-
-**Palavras-chave:** multa · lei de 2025 · recurso administrativo · retroage · convênio · união · distrito federal · entra em vigor
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (2), 2025 (2), 2023 (2), 2021 (1) — total 7 |
 
 **Resumo teórico**
 
@@ -2060,6 +2052,14 @@ III - que extinguem ou reduzem isenções, salvo se a lei dispuser de maneira ma
 
 > **Como já foi cobrado (questão inédita):** Os dispositivos de lei que instituem ou majoram impostos sobre o patrimônio ou a renda entram em vigor no primeiro dia do exercício seguinte àquele em que ocorra sua publicação. **Gabarito:** Certo. **Justificativa:** Impostos sobre patrimônio ou renda instituídos ou majorados entram em vigor no primeiro dia do exercício seguinte ao da publicação.
 
+**Palavras-chave:** multa · lei de 2025 · recurso administrativo · retroage · convênio · união · distrito federal · entra em vigor
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (2), 2025 (2), 2023 (2), 2021 (1) — total 7 |
+
 **O que a banca cobra**
 
 - ★ Lei que reduz penalidade retroage a ato não definitivamente julgado, e não somente se expressa.
@@ -2089,8 +2089,6 @@ III - que extinguem ou reduzem isenções, salvo se a lei dispuser de maneira ma
 ### 9 Aplicação da legislação tributária
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C9%20Aplica%C3%A7%C3%A3o%20da%20legisla%C3%A7%C3%A3o%20tribut%C3%A1ria)
-
-**Palavras-chave:** não definitivamente julgado · fatos geradores futuros · ato pretérito · fraudulento · falta de pagamento de tributo · pendentes · imediatamente · ocorrência
 
 **Resumo teórico**
 
@@ -2135,6 +2133,8 @@ c) quando lhe comine penalidade menos severa que a prevista na lei vigente ao te
 
 > **Como já foi cobrado (questão inédita):** A legislação tributária aplica-se imediatamente aos fatos geradores futuros e aos pendentes, entendendo-se por pendentes aqueles cuja ocorrência tenha tido início, mas ainda não esteja completa nos termos legalmente previstos. **Gabarito:** Certo. **Justificativa:** Legislação tributária aplica-se imediatamente aos fatos geradores futuros e pendentes, sendo pendente o iniciado e ainda não completo.
 
+**Palavras-chave:** não definitivamente julgado · fatos geradores futuros · ato pretérito · fraudulento · falta de pagamento de tributo · pendentes · imediatamente · ocorrência
+
 **O que a banca cobra**
 
 - ★ Lei que deixa de definir ato como infração retroage a ato não definitivamente julgado.
@@ -2164,14 +2164,6 @@ c) quando lhe comine penalidade menos severa que a prevista na lei vigente ao te
 ### 10 Interpretação e integração da legislação tributária
 
 🟢 **3º nível — cobrança baixa** · 14 questões de prova real · ▲ 4 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C10%20Interpreta%C3%A7%C3%A3o%20e%20integra%C3%A7%C3%A3o%20da%20legisla%C3%A7%C3%A3o%20tribut%C3%A1ria)
-
-**Palavras-chave:** analogia · equidade · isenção · ausência de disposição expressa · administração tributária · sucessivamente · literalmente · obrigações acessórias
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (6), 2022 (3), 2024 (2), 2026 (1), 2025 (1), 2021 (1) — total 14 |
 
 **Resumo teórico**
 
@@ -2247,6 +2239,14 @@ III - dispensa do cumprimento de obrigações tributárias acessórias.
 
 > **Pegadinha provável:** Isenção não alcança taxas nem dispensa acessórias, e pode ter prazo determinado.
 
+**Palavras-chave:** analogia · equidade · isenção · ausência de disposição expressa · administração tributária · sucessivamente · literalmente · obrigações acessórias
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (6), 2022 (3), 2024 (2), 2026 (1), 2025 (1), 2021 (1) — total 14 |
+
 **O que a banca cobra**
 
 - ★ A ordem é analogia, princípios gerais de direito tributário, princípios gerais de direito público e equidade, e não equidade antes.
@@ -2276,14 +2276,6 @@ III - dispensa do cumprimento de obrigações tributárias acessórias.
 ### 11 Obrigação tributária principal e acessória
 
 🔴 **1º nível — cobrança alta** · 60 questões de prova real · ▲ 23 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C11%20Obriga%C3%A7%C3%A3o%20tribut%C3%A1ria%20principal%20e%20acess%C3%B3ria)
-
-**Palavras-chave:** fato gerador · obrigação principal · obrigação tributária principal · impostos · capacidade contributiva · anterioridade · obrigação acessória · penalidade pecuniária
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2022 (17), 2024 (14), 2021 (13), 2023 (7), 2026 (6), 2025 (3) — total 60 |
 
 **Resumo teórico**
 
@@ -2400,6 +2392,14 @@ II - a destinação legal do produto da sua arrecadação.
 
 > **Pegadinha provável:** Banca contraria a literalidade do CTN, que torna a destinação irrelevante para a natureza do tributo.
 
+**Palavras-chave:** fato gerador · obrigação principal · obrigação tributária principal · impostos · capacidade contributiva · anterioridade · obrigação acessória · penalidade pecuniária
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2022 (17), 2024 (14), 2021 (13), 2023 (7), 2026 (6), 2025 (3) — total 60 |
+
 **O que a banca cobra**
 
 - ★ O descumprimento de obrigação acessória gera penalidade pecuniária, que se converte em obrigação principal, e não é isento de sanções.
@@ -2429,8 +2429,6 @@ II - a destinação legal do produto da sua arrecadação.
 ### 12 Fato gerador da obrigação tributária
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C12%20Fato%20gerador%20da%20obriga%C3%A7%C3%A3o%20tribut%C3%A1ria)
-
-**Palavras-chave:** fato gerador da obrigação principal · perfeito e acabado · definida em lei · necessária e suficiente · regulamento ou em lei · necessária · suficiente · obrigação acessória
 
 **Resumo teórico**
 
@@ -2504,6 +2502,8 @@ II - dos efeitos dos fatos efetivamente ocorridos.
 
 > **Como já foi cobrado (questão inédita):** A definição legal do fato gerador deve ser interpretada levando-se em conta a validade jurídica dos atos efetivamente praticados pelos contribuintes, de modo que atos inválidos não ensejam a ocorrência do fato gerador, assim como a natureza do seu objeto e os efeitos dos fatos ocorridos. **Gabarito:** Errado. **Justificativa:** A definição do fato gerador interpreta-se abstraindo-se da validade jurídica dos atos praticados, e da natureza do objeto e dos efeitos; atos inválidos não ensejam é errado.
 
+**Palavras-chave:** fato gerador da obrigação principal · perfeito e acabado · definida em lei · necessária e suficiente · regulamento ou em lei · necessária · suficiente · obrigação acessória
+
 **O que a banca cobra**
 
 - ★ Fato gerador da obrigação principal é a situação definida em lei como necessária e suficiente à sua ocorrência.
@@ -2533,8 +2533,6 @@ II - dos efeitos dos fatos efetivamente ocorridos.
 ### 13.1 Solidariedade
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C13.1%20Solidariedade)
-
-**Palavras-chave:** obrigados solidários · interesse comum · solidariamente · coobrigados · pagamento · isenção · pessoalmente · interrupção da prescrição
 
 **Resumo teórico**
 
@@ -2581,6 +2579,8 @@ Parágrafo único. A solidariedade referida neste artigo não comporta benefíci
 
 > **Como já foi cobrado (questão inédita):** Pessoas que tenham interesse comum na situação que constitua o fato gerador da obrigação principal são solidariamente obrigadas pelo tributo correspondente. **Gabarito:** Certo. **Justificativa:** Quem tem interesse comum na situação que constitui o fato gerador responde solidariamente pelo tributo.
 
+**Palavras-chave:** obrigados solidários · interesse comum · solidariamente · coobrigados · pagamento · isenção · pessoalmente · interrupção da prescrição
+
 **O que a banca cobra**
 
 - ★ O pagamento por um dos solidários aproveita aos demais, salvo disposição de lei em contrário.
@@ -2608,14 +2608,6 @@ Parágrafo único. A solidariedade referida neste artigo não comporta benefíci
 ### 13.2 Capacidade tributária
 
 🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 6 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C13.2%20Capacidade%20tribut%C3%A1ria)
-
-**Palavras-chave:** capacidade tributária passiva · capacidade civil · capacidade tributária · unidade econômica ou profissional · capacidade tributária ativa · cnpj · pessoa física · iptu
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (3), 2022 (3), 2021 (3), 2026 (2), 2025 (1), 2023 (1) — total 13 |
 
 **Resumo teórico**
 
@@ -2666,6 +2658,14 @@ III - de estar a pessoa jurídica regularmente constituída, bastando que config
 
 > **Pegadinha provável:** Ativa lembra o credor; passiva lembra o devedor.
 
+**Palavras-chave:** capacidade tributária passiva · capacidade civil · capacidade tributária · unidade econômica ou profissional · capacidade tributária ativa · cnpj · pessoa física · iptu
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2024 (3), 2022 (3), 2021 (3), 2026 (2), 2025 (1), 2023 (1) — total 13 |
+
 **O que a banca cobra**
 
 - ★ Capacidade tributária passiva independe da capacidade civil da pessoa natural, e não da emancipação.
@@ -2695,14 +2695,6 @@ III - de estar a pessoa jurídica regularmente constituída, bastando que config
 ### 14 Domicílio tributário
 
 🟢 **3º nível — cobrança baixa** · 5 questões de prova real · ▲ 3 de 2024–26 · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C14%20Domic%C3%ADlio%20tribut%C3%A1rio)
-
-**Palavras-chave:** domicílio tributário · residência habitual · centro habitual de sua atividade · situação dos bens · firmas individuais · sede · estabelecimento · pessoa natural
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (3), 2022 (1), 2021 (1) — total 5 |
 
 **Resumo teórico**
 
@@ -2739,6 +2731,14 @@ III - quanto às pessoas jurídicas de direito público, qualquer de suas repart
 
 > **Pegadinha provável:** Eleição é a regra; as demais hipóteses só valem na falta dela.
 
+**Palavras-chave:** domicílio tributário · residência habitual · centro habitual de sua atividade · situação dos bens · firmas individuais · sede · estabelecimento · pessoa natural
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (3), 2022 (1), 2021 (1) — total 5 |
+
 **O que a banca cobra**
 
 - ★ O domicílio de pessoa jurídica de direito privado e de firma individual é a sede; quanto aos atos, o local de cada estabelecimento.
@@ -2768,14 +2768,6 @@ III - quanto às pessoas jurídicas de direito público, qualquer de suas repart
 ### 15 Responsabilidade tributária
 
 🟡 **2º nível — cobrança média** · 56 questões de prova real · ▲ 31 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C15%20Responsabilidade%20tribut%C3%A1ria)
-
-**Palavras-chave:** denúncia espontânea · responsabilidade tributária · falência · lançamento por homologação · responsável · fundo de comércio · redirecionamento · dissolução irregular
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (11), 2024 (11), 2021 (10), 2026 (9), 2022 (9), 2023 (6) — total 56 |
 
 **Resumo teórico**
 
@@ -2883,6 +2875,14 @@ Parágrafo único. O disposto neste artigo só se aplica, em matéria de penalid
 
 > **Pegadinha provável:** O item I troca impossibilidade por possibilidade de exigir do contribuinte.
 
+**Palavras-chave:** denúncia espontânea · responsabilidade tributária · falência · lançamento por homologação · responsável · fundo de comércio · redirecionamento · dissolução irregular
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (11), 2024 (11), 2021 (10), 2026 (9), 2022 (9), 2023 (6) — total 56 |
+
 **O que a banca cobra**
 
 - ★ Na falência, o produto da alienação fica em conta de depósito por um ano e só paga créditos extraconcursais ou que preferem ao tributário, e não qualquer credor.
@@ -2912,8 +2912,6 @@ Parágrafo único. O disposto neste artigo só se aplica, em matéria de penalid
 ### 16 Responsabilidade dos sucessores
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C16%20Responsabilidade%20dos%20sucessores)
-
-**Palavras-chave:** sub-rogam-se · prova de sua quitação · de cujus · adquirentes · contribuições de melhoria · propriedade de bens imóveis · adquirente · arrematação
 
 **Resumo teórico**
 
@@ -2995,6 +2993,8 @@ Parágrafo único. O disposto neste artigo aplica-se aos casos de extinção de 
 
 > **Como já foi cobrado (questão inédita):** A pessoa jurídica de direito privado resultante de fusão, transformação ou incorporação de outra responde pelos tributos devidos até a data do ato pelas pessoas jurídicas fusionadas, transformadas ou incorporadas. Essa regra também se aplica à extinção de pessoa jurídica cuja atividade seja continuada por sócio remanescente, ou seu espólio, sob a mesma ou outra razão social, ou sob firma individual. **Gabarito:** Certo. **Justificativa:** A pessoa jurídica resultante de fusão, transformação ou incorporação responde pelos tributos anteriores ao ato; vale também para a extinção com continuação por sócio remanescente.
 
+**Palavras-chave:** sub-rogam-se · prova de sua quitação · de cujus · adquirentes · contribuições de melhoria · propriedade de bens imóveis · adquirente · arrematação
+
 **O que a banca cobra**
 
 - ★ Créditos de imóveis sub-rogam-se no adquirente, salvo prova de quitação constante do título.
@@ -3024,8 +3024,6 @@ Parágrafo único. O disposto neste artigo aplica-se aos casos de extinção de 
 ### 17 Responsabilidade de terceiros
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C17%20Responsabilidade%20de%20terceiros)
-
-**Palavras-chave:** solidariamente · impossível exigir · obrigação principal · excesso de poderes · pais · filho menor · tutores e curadores · subsidiária
 
 **Resumo teórico**
 
@@ -3089,6 +3087,8 @@ III - os diretores, gerentes ou representantes de pessoas jurídicas de direito 
 
 > **Pegadinha provável:** Aqui a responsabilidade é pessoal, e não solidária subsidiária como no rol de impossibilidade de exigência.
 
+**Palavras-chave:** solidariamente · impossível exigir · obrigação principal · excesso de poderes · pais · filho menor · tutores e curadores · subsidiária
+
 **O que a banca cobra**
 
 - ★ Os administradores de bens de terceiros respondem solidariamente se for impossível exigir do contribuinte a obrigação principal.
@@ -3118,8 +3118,6 @@ III - os diretores, gerentes ou representantes de pessoas jurídicas de direito 
 ### 18 Responsabilidade por infrações
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C18%20Responsabilidade%20por%20infra%C3%A7%C3%B5es)
-
-**Palavras-chave:** responsabilidade por infrações · pessoal ao agente · ordem expressa · dolo específico · direta e exclusivamente · denúncia espontânea · juros de mora · independe da intenção
 
 **Resumo teórico**
 
@@ -3183,6 +3181,8 @@ Parágrafo único. Não se considera espontânea a denúncia apresentada após o
 
 > **Pegadinha provável:** A responsabilidade é objetiva: dolo ou culpa não entram na regra geral.
 
+**Palavras-chave:** responsabilidade por infrações · pessoal ao agente · ordem expressa · dolo específico · direta e exclusivamente · denúncia espontânea · juros de mora · independe da intenção
+
 **O que a banca cobra**
 
 - ★ A responsabilidade por infrações tributárias independe da intenção do agente ou do responsável, salvo lei em contrário.
@@ -3212,8 +3212,6 @@ Parágrafo único. Não se considera espontânea a denúncia apresentada após o
 ### 19.1 Constituição do crédito tributário
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C19.1%20Constitui%C3%A7%C3%A3o%20do%20cr%C3%A9dito%20tribut%C3%A1rio)
-
-**Palavras-chave:** lançamento · responsabilidade funcional · sujeito passivo · crédito tributário · obrigação principal · mesma natureza · modificam o crédito tributário · exigibilidade
 
 **Resumo teórico**
 
@@ -3284,6 +3282,8 @@ O crédito tributário decorre da obrigação principal e tem a mesma natureza d
 
 > **Pegadinha provável:** Dispensar crédito ou garantias fora das hipóteses legais gera sanção funcional.
 
+**Palavras-chave:** lançamento · responsabilidade funcional · sujeito passivo · crédito tributário · obrigação principal · mesma natureza · modificam o crédito tributário · exigibilidade
+
 **O que a banca cobra**
 
 - ★ O crédito tributário decorre da obrigação principal e tem a mesma natureza dela.
@@ -3313,8 +3313,6 @@ O crédito tributário decorre da obrigação principal e tem a mesma natureza d
 ### 20.1 Efeitos
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C20.1%20Efeitos)
-
-**Palavras-chave:** crédito tributário · obrigação principal · modificam o crédito tributário · excluem sua exigibilidade · responsabilidade funcional · lançamento · mesma natureza · obrigação tributária
 
 **Resumo teórico**
 
@@ -3371,6 +3369,8 @@ O crédito tributário decorre da obrigação principal e tem a mesma natureza d
 
 > **Como já foi cobrado (questão inédita):** Salvo disposição de lei em contrário, quando o valor tributário estiver expresso em moeda estrangeira, o lançamento fará sua conversão em moeda nacional ao câmbio do dia do lançamento. **Gabarito:** Errado. **Justificativa:** Valor em moeda estrangeira converte-se em moeda nacional ao câmbio do dia da ocorrência do fato gerador, e não do dia do lançamento, salvo lei em contrário.
 
+**Palavras-chave:** crédito tributário · obrigação principal · modificam o crédito tributário · excluem sua exigibilidade · responsabilidade funcional · lançamento · mesma natureza · obrigação tributária
+
 **O que a banca cobra**
 
 - ★ O crédito tributário decorre da obrigação principal e tem a mesma natureza desta.
@@ -3398,14 +3398,6 @@ O crédito tributário decorre da obrigação principal e tem a mesma natureza d
 ### 20.2 Modalidades de lançamento
 
 🟢 **3º nível — cobrança baixa** · 22 questões de prova real · ▲ 10 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C20.2%20Modalidades%20de%20lan%C3%A7amento)
-
-**Palavras-chave:** lançamento · lançamento por homologação · lançamento de ofício · lançamento tributário · fato gerador · declaração · autoridade administrativa · crédito tributário
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (6), 2023 (5), 2022 (5), 2026 (3), 2021 (2), 2025 (1) — total 22 |
 
 **Resumo teórico**
 
@@ -3506,6 +3498,14 @@ VI - quando se comprove ação ou omissão do sujeito passivo, ou de terceiro le
 
 > **Como já foi cobrado — CEBRASPE / 2021:** Considerando o que dispõem o Código Tributário Nacional e a legislação tributária, julgue o item a seguir. No âmbito do lançamento tributário, não pode a lei prever que o valor do tributo seja expresso em moeda estrangeira. **Gabarito:** Errado. **Justificativa:** Lei pode prever tributo em moeda estrangeira, convertido em moeda nacional ao câmbio do dia do fato gerador, e não é vedado.
 
+**Palavras-chave:** lançamento · lançamento por homologação · lançamento de ofício · lançamento tributário · fato gerador · declaração · autoridade administrativa · crédito tributário
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2024 (6), 2023 (5), 2022 (5), 2026 (3), 2021 (2), 2025 (1) — total 22 |
+
 **O que a banca cobra**
 
 - ★ Lançamento reporta-se à data do fato gerador e rege-se pela lei então vigente, ainda que depois revogada.
@@ -3533,14 +3533,6 @@ VI - quando se comprove ação ou omissão do sujeito passivo, ou de terceiro le
 ### 20.3 Hipóteses de alteração do lançamento
 
 🟢 **3º nível — cobrança baixa** · 4 questões de prova real · ▲ 1 de 2024–26 · 6 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C20.3%20Hip%C3%B3teses%20de%20altera%C3%A7%C3%A3o%20do%20lan%C3%A7amento)
-
-**Palavras-chave:** fato gerador · icms · impugnação do sujeito passivo · recurso de ofício · iniciativa de ofício · critérios jurídicos · mesmo sujeito passivo · lançamento por declaração
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (2), 2026 (1), 2021 (1) — total 4 |
 
 **Resumo teórico**
 
@@ -3623,6 +3615,14 @@ Parágrafo único. O direito a que se refere êste artigo extingue-se definitiva
 
 > **Pegadinha provável:** Cuidado com a contagem do prazo: parte omitida sem pagamento conta do primeiro dia do exercício seguinte.
 
+**Palavras-chave:** fato gerador · icms · impugnação do sujeito passivo · recurso de ofício · iniciativa de ofício · critérios jurídicos · mesmo sujeito passivo · lançamento por declaração
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (2), 2026 (1), 2021 (1) — total 4 |
+
 **O que a banca cobra**
 
 - ★ Mudança nos critérios jurídicos do lançamento vale, para o mesmo sujeito passivo, só para fatos geradores posteriores à sua introdução.
@@ -3652,14 +3652,6 @@ Parágrafo único. O direito a que se refere êste artigo extingue-se definitiva
 ### 21 Suspensão da exigibilidade do crédito tributário
 
 🟢 **3º nível — cobrança baixa** · 29 questões de prova real · ▲ 18 de 2024–26 · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C21%20Suspens%C3%A3o%20da%20exigibilidade%20do%20cr%C3%A9dito%20tribut%C3%A1rio)
-
-**Palavras-chave:** moratória · suspensão da exigibilidade · parcelamento · crédito tributário · remissão · anistia · suspende · mandado de segurança
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (7), 2025 (7), 2024 (4), 2023 (4), 2022 (4), 2021 (3) — total 29 |
 
 **Resumo teórico**
 
@@ -3792,6 +3784,14 @@ Parágrafo único. No caso do inciso I dêste artigo, o tempo decorrido entre a 
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Acerca de denúncia espontânea, suspensão, extinção e exclusão do crédito tributário, julgue o item a seguir. No caso de um contribuinte em recuperação judicial requerer parcelamento de sua dívida tributária no ente da federação em que não houver regulamentação legal e específica, deverá ser aplicada a legislação geral, não podendo, nesse caso, ser o prazo de parcelamento inferior ao concedido pela lei federal específica. **Gabarito:** Certo. **Justificativa:** Sem lei específica de parcelamento para recuperação judicial, aplica-se a lei geral, com prazo não inferior ao da lei federal específica.
 
+**Palavras-chave:** moratória · suspensão da exigibilidade · parcelamento · crédito tributário · remissão · anistia · suspende · mandado de segurança
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (7), 2025 (7), 2024 (4), 2023 (4), 2022 (4), 2021 (3) — total 29 |
+
 **O que a banca cobra**
 
 - ★ Moratória suspende a exigibilidade do crédito tributário; não exclui o crédito.
@@ -3821,14 +3821,6 @@ Parágrafo único. No caso do inciso I dêste artigo, o tempo decorrido entre a 
 ### 22 Exclusão do crédito tributário
 
 🟢 **3º nível — cobrança baixa** · 16 questões de prova real · ▲ 7 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C22%20Exclus%C3%A3o%20do%20cr%C3%A9dito%20tribut%C3%A1rio)
-
-**Palavras-chave:** isenção · anistia · exclusão do crédito tributário · exclusão · moratória · isenções heterônomas · iptu · tratado internacional
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (4), 2022 (4), 2025 (3), 2026 (2), 2024 (2), 2021 (1) — total 16 |
 
 **Resumo teórico**
 
@@ -3933,6 +3925,14 @@ VI - as hipóteses de ==exclusão==, suspensão e extinção de créditos tribut
 
 > **Pegadinha provável:** Achar que a anistia alcança fraude, simulação ou crimes.
 
+**Palavras-chave:** isenção · anistia · exclusão do crédito tributário · exclusão · moratória · isenções heterônomas · iptu · tratado internacional
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (4), 2022 (4), 2025 (3), 2026 (2), 2024 (2), 2021 (1) — total 16 |
+
 **O que a banca cobra**
 
 - ★ Isenção é causa de exclusão do crédito tributário, e não extinção nem suspensão.
@@ -3962,15 +3962,6 @@ VI - as hipóteses de ==exclusão==, suspensão e extinção de créditos tribut
 ### 23 Extinção do crédito tributário
 
 🟡 **2º nível — cobrança média** · 46 questões de prova real · ▲ 30 de 2024–26 · 3 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C23%20Extin%C3%A7%C3%A3o%20do%20cr%C3%A9dito%20tribut%C3%A1rio)
-
-**Palavras-chave:** prazo prescricional · restituição · crédito tributário · prescrição · decadência · compensação · moratória · repetição de indébito
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (14), 2025 (9), 2021 (8), 2024 (6), 2023 (6), 2022 (2) — total 45 |
-| Estratégia Concursos | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -4128,6 +4119,15 @@ IV - na ordem decrescente dos montantes.
 
 > **Pegadinha provável:** Inverter a ordem: prescrição é crescente e montante é decrescente.
 
+**Palavras-chave:** prazo prescricional · restituição · crédito tributário · prescrição · decadência · compensação · moratória · repetição de indébito
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (14), 2025 (9), 2021 (8), 2024 (6), 2023 (6), 2022 (2) — total 45 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A decadência conta do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado, e não do primeiro dia útil.
@@ -4157,8 +4157,6 @@ IV - na ordem decrescente dos montantes.
 ### 24.1 Repetição do indébito
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C24.1%20Repeti%C3%A7%C3%A3o%20do%20ind%C3%A9bito)
-
-**Palavras-chave:** restituição · cinco anos · extinção do crédito tributário · prévio protesto · transferência do encargo financeiro · trânsito em julgado · indevidamente pago · modalidade de pagamento
 
 **Resumo teórico**
 
@@ -4237,6 +4235,8 @@ Parágrafo único. O prazo de prescrição é interrompido pelo início da açã
 
 > **Como já foi cobrado (questão inédita):** A ação anulatória da decisão administrativa que denegar a restituição prescreve em dois anos. O início da ação judicial interrompe a prescrição, que recomeça seu curso por metade a partir da intimação validamente feita ao representante judicial da Fazenda Pública interessada. **Gabarito:** Certo. **Justificativa:** A ação anulatória da decisão administrativa que denegar a restituição prescreve em dois anos; a ação interrompe a prescrição, que recomeça por metade após intimação do representante da Fazenda.
 
+**Palavras-chave:** restituição · cinco anos · extinção do crédito tributário · prévio protesto · transferência do encargo financeiro · trânsito em julgado · indevidamente pago · modalidade de pagamento
+
 **O que a banca cobra**
 
 - ★ O sujeito passivo tem direito à restituição total ou parcial do tributo indevido, independentemente de prévio protesto e da modalidade de pagamento.
@@ -4266,14 +4266,6 @@ Parágrafo único. O prazo de prescrição é interrompido pelo início da açã
 ### 25 Garantias e privilégios do crédito tributário
 
 🟢 **3º nível — cobrança baixa** · 16 questões de prova real · ▲ 12 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C25%20Garantias%20e%20privil%C3%A9gios%20do%20cr%C3%A9dito%20tribut%C3%A1rio)
-
-**Palavras-chave:** dívida ativa · extraconcursais · falência · fatos geradores · fraudulenta · alienação · indisponibilidade · citado
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (5), 2025 (4), 2024 (3), 2022 (2), 2023 (1), 2021 (1) — total 16 |
 
 **Resumo teórico**
 
@@ -4358,6 +4350,14 @@ III - Municípios, conjuntamente e pró rata. (Vide ADPF 357)
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Julgue o item a seguir, relativo a garantias e privilégios do crédito tributário, com base na jurisprudência dos tribunais superiores. No concurso de preferências entre créditos de pessoas jurídicas de direito público, os créditos da União preferem aos dos estados, do Distrito Federal e dos territórios, e os créditos de todos estes preferem aos dos municípios. **Gabarito:** Errado. **Justificativa:** O STF afastou a preferência entre entes federados; a ordem União, estados e municípios no concurso não prevalece.
 
+**Palavras-chave:** dívida ativa · extraconcursais · falência · fatos geradores · fraudulenta · alienação · indisponibilidade · citado
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (5), 2025 (4), 2024 (3), 2022 (2), 2023 (1), 2021 (1) — total 16 |
+
 **O que a banca cobra**
 
 - ★ Créditos de fatos geradores ocorridos no curso da falência são extraconcursais, e não concursais.
@@ -4387,14 +4387,6 @@ III - Municípios, conjuntamente e pró rata. (Vide ADPF 357)
 ### 26.1 Fiscalização
 
 🟢 **3º nível — cobrança baixa** · 27 questões de prova real · ▲ 16 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C26.1%20Fiscaliza%C3%A7%C3%A3o)
-
-**Palavras-chave:** sigilo fiscal · representações fiscais para fins penais · divulgação · parcelamento · situação econômica ou financeira · administração tributária · dívida ativa · imunidade
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (9), 2021 (5), 2026 (4), 2023 (3), 2024 (3), 2022 (3) — total 27 |
 
 **Resumo teórico**
 
@@ -4503,6 +4495,14 @@ III - contribuição de melhoria, decorrente de obras públicas.
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Com base no que dispõe a Constituição Federal de 1988 acerca de princípios do direito tributário e de espécies de tributo, julgue o seguinte item. Sempre que possível, os tributos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio e os rendimentos, mas não as atividades econômicas do contribuinte. **Gabarito:** Errado. **Justificativa:** A administração tributária pode identificar patrimônio, rendimentos e atividades econômicas do contribuinte; afirmar mas não as atividades econômicas é erro.
 
+**Palavras-chave:** sigilo fiscal · representações fiscais para fins penais · divulgação · parcelamento · situação econômica ou financeira · administração tributária · dívida ativa · imunidade
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (9), 2021 (5), 2026 (4), 2023 (3), 2024 (3), 2022 (3) — total 27 |
+
 **O que a banca cobra**
 
 - ★ No cálculo por fora, a alíquota incide sobre o valor do produto, sem incluir o próprio imposto na base.
@@ -4530,8 +4530,6 @@ III - contribuição de melhoria, decorrente de obras públicas.
 ### 26.2 Competência
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C26.2%20Compet%C3%AAncia)
-
-**Palavras-chave:** fiscalização · imunidade tributária · isenção de caráter pessoal · força pública · embaraço · desacato · crime ou contravenção · contribuintes ou não
 
 **Resumo teórico**
 
@@ -4614,6 +4612,8 @@ Parágrafo único. A obrigação prevista neste artigo não abrange a prestaçã
 
 > **Como já foi cobrado (questão inédita):** Mediante intimação escrita, bancos e demais instituições financeiras são obrigados a prestar à autoridade administrativa todas as informações de que disponham sobre bens, negócios ou atividades de terceiros, inclusive quanto a fatos sobre os quais estejam legalmente obrigados a observar segredo em razão de sua atividade. **Gabarito:** Errado. **Justificativa:** Bancos e instituições financeiras não são obrigados a informar fatos sobre os quais devam guardar sigilo; a obrigação de informar não alcança fatos protegidos por segredo em razão da atividade.
 
+**Palavras-chave:** fiscalização · imunidade tributária · isenção de caráter pessoal · força pública · embaraço · desacato · crime ou contravenção · contribuintes ou não
+
 **O que a banca cobra**
 
 - ★ As normas de fiscalização aplicam-se a pessoas naturais ou jurídicas, contribuintes ou não, inclusive às com imunidade ou isenção de caráter pessoal.
@@ -4643,14 +4643,6 @@ Parágrafo único. A obrigação prevista neste artigo não abrange a prestaçã
 ### 27.1 Certidões negativas
 
 🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 6 de 2024–26 · 1 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C27.1%20Certid%C3%B5es%20negativas)
-
-**Palavras-chave:** dívida ativa · execução fiscal · certidão positiva · certidão de dívida ativa · substituição · sujeito passivo · prova pré-constituída · penalidades pecuniárias
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (3), 2024 (2), 2022 (2), 2021 (1), 2026 (1) — total 9 |
 
 **Resumo teórico**
 
@@ -4741,6 +4733,14 @@ IV - serviços de qualquer natureza, não compreendidos no art. 155, I, b, defin
 
 > **Como já foi cobrado — CEBRASPE / 2021:** A Lei n.º 4.320/1964 é de suma importância para a administração pública, haja vista que versa sobre direito financeiro, tema que afeta o dia-dia das repartições públicas no que se refere ao ingresso e à saída de recursos. Considerando o disposto nessa lei, julgue o item que se segue. Os créditos da fazenda pública estadual provenientes de obrigação legal relativa ao ITBI exigíveis pelo transcurso do prazo regular para pagamento, devem ser inscritos, na forma da legislação própria, como dívida ativa tributária. **Gabarito:** Errado. **Justificativa:** Dívida ativa tributária abrange tributo exigível; o ITBI é imposto municipal, e não estadual.
 
+**Palavras-chave:** dívida ativa · execução fiscal · certidão positiva · certidão de dívida ativa · substituição · sujeito passivo · prova pré-constituída · penalidades pecuniárias
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (3), 2024 (2), 2022 (2), 2021 (1), 2026 (1) — total 9 |
+
 **O que a banca cobra**
 
 - ★ Substituição da CDA para corrigir erro é possível até a decisão de primeira instância, mas vedada se mudar o sujeito passivo, e não a qualquer momento.
@@ -4770,8 +4770,6 @@ IV - serviços de qualquer natureza, não compreendidos no art. 155, I, b, defin
 ### 28 Informações fiscais e sigilo fiscal
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C28%20Informa%C3%A7%C3%B5es%20fiscais%20e%20sigilo%20fiscal)
-
-**Palavras-chave:** intimação escrita · tabeliães · escrivães · serventuários de ofício · informações · terceiros · segredo · ofício ou profissão
 
 **Resumo teórico**
 
@@ -4840,6 +4838,8 @@ Parágrafo único. A Fazenda Pública da União, na forma estabelecida em tratad
 
 
 > **Como já foi cobrado (questão inédita):** A Fazenda Pública da União poderá permutar informações com Estados estrangeiros no interesse da arrecadação e da fiscalização de tributos, desde que haja previsão em tratados, acordos ou convênios; já a permuta entre as Fazendas Públicas da União, dos Estados, do Distrito Federal e dos Municípios dependerá exclusivamente de convênio, vedada a previsão por lei. **Gabarito:** Errado. **Justificativa:** A permuta de informações entre as Fazendas Públicas da União, Estados, DF e Municípios pode ser prevista em lei ou convênio, e não exclusivamente convênio.
+
+**Palavras-chave:** intimação escrita · tabeliães · escrivães · serventuários de ofício · informações · terceiros · segredo · ofício ou profissão
 
 **O que a banca cobra**
 

@@ -36,22 +36,6 @@
 
 🔴 **1º nível — cobrança alta** · 61 questões de prova real · ▲ 13 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2%20PDP%20Mulheres%20%282020%E2%80%932023%29)
 
-**Palavras-chave:** meta · eixo 9 · eixo 5 · eixo 2 · eixo 8 · eixo 3 · eixo 6 · eixo 7
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (28), 2021 (5) — total 33 |
-| CEBRASPE | 2023 (4), 2025 (4), 2022 (4), 2021 (1) — total 13 |
-| Gran Cursos Online | 2026 (7) — total 7 |
-| Estratégia Concursos | 2023 (2), 2026 (1) — total 3 |
-| IBFC, Enfermeiro | 2022 (1) — total 1 |
-| IBFC, Médico | 2022 (1) — total 1 |
-| IADES, Auditor de Atividades Urbanas | 2023 (1) — total 1 |
-| IADES, Escriturário | 2022 (1) — total 1 |
-| QUADRIX, Administrador | 2024 (1) — total 1 |
-
 **Resumo teórico**
 
 O acompanhamento, a articulação, o monitoramento e a avaliação periódica do cumprimento dos objetivos, metas e ações do II PDPM cabem ao Comitê de Articulação e Monitoramento (CAM). O Comitê é vinculado à Secretaria de Estado da Mulher do DF (Decreto 42.590, art. 3º). Ele delibera por resolução, por maioria simples dos presentes. Em caso de empate, a coordenadora tem voto de qualidade (art. 8º). Entre os membros estão 4 representantes do Conselho dos Direitos da Mulher do DF, obrigatoriamente da sociedade civil, e 1 representante titular e suplente de cada órgão listado no art. 4º. A atividade dos membros do Comitê e das câmaras técnicas é serviço público relevante, não remunerado (art. 11). O plano é organizado em eixos. O Eixo 1 trata de qualificação profissional, emprego e renda, para a igualdade no trabalho e a autonomia econômica. O Eixo 2 inclui programas de gênero na política educacional. O Eixo 8 traz o microcrédito. O Eixo 9 traz o Projeto Terezas. É preciso distinguir objetivo específico de meta. A escuta virtual reuniu nove grupos de mulheres vulnerabilizadas.
@@ -156,6 +140,22 @@ x) Secretaria Extraordinária da Família.
 
 > **Como já foi cobrado — Elaboração própria / 2021:** Nos termos das diretrizes de composição do Comitê de Articulação e Monitoramento (CAM), estabelecidas pelo Decreto nº 42.590/2021, o Conselho dos Direitos da Mulher do Distrito Federal (CDM) indicará 4 (quatro) representantes, os quais deverão ser recrutados obrigatoriamente dentre os representantes governamentais e não governamentais paritários do órgão. **Gabarito:** Errado. **Justificativa:** Os 4 representantes do CDM no CAM saem obrigatoriamente da sociedade civil, não de representantes governamentais.
 
+**Palavras-chave:** meta · eixo 9 · eixo 5 · eixo 2 · eixo 8 · eixo 3 · eixo 6 · eixo 7
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | s/d (28), 2021 (5) — total 33 |
+| CEBRASPE | 2023 (4), 2025 (4), 2022 (4), 2021 (1) — total 13 |
+| Gran Cursos Online | 2026 (7) — total 7 |
+| Estratégia Concursos | 2023 (2), 2026 (1) — total 3 |
+| IBFC, Enfermeiro | 2022 (1) — total 1 |
+| IBFC, Médico | 2022 (1) — total 1 |
+| IADES, Auditor de Atividades Urbanas | 2023 (1) — total 1 |
+| IADES, Escriturário | 2022 (1) — total 1 |
+| QUADRIX, Administrador | 2024 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O Projeto Terezas é do Eixo 9 (jovens, negras e com deficiência), não do Eixo 2.
@@ -190,15 +190,6 @@ x) Secretaria Extraordinária da Família.
 
 🟢 **3º nível — cobrança baixa** · 3 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20disposi%C3%A7%C3%B5es%20preliminares%20%28arts.%201%C2%BA%20a%204%C2%BA%29)
 
-**Palavras-chave:** direitos humanos das mulheres · poder público · políticas públicas · relações domésticas e familiares · discriminação e opressão · violência · direitos fundamentais · toda mulher
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (1), 2022 (1) — total 2 |
-| Elaboração própria | s/d (1) — total 1 |
-
 **Resumo teórico**
 
 O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, orientação sexual, renda, cultura, nível educacional, idade e religião, os direitos fundamentais inerentes à pessoa humana. A ela são asseguradas oportunidades e facilidades para viver sem violência, preservar a saúde física e mental e se aperfeiçoar moral, intelectual e socialmente. Esses direitos não dependem de coabitar com o agressor. O art. 3º assegura as condições para o exercício efetivo de direitos como vida, segurança, saúde, educação, moradia, acesso à justiça, trabalho, liberdade e dignidade. O poder público desenvolverá políticas que garantam os direitos humanos das mulheres nas relações domésticas e familiares. O objetivo é resguardá-las de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão. Cabe também à família, à sociedade e ao poder público criar as condições para o exercício desses direitos.
@@ -227,6 +218,15 @@ O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, ori
 
 > **Como já foi cobrado — Elaboração própria / s/d:** É assegurado à mulher em situação de violência doméstica e familiar o exercício efetivo dos direitos à vida, à segurança, à saúde e à dignidade, entre outros, desde que ela resida no âmbito da unidade doméstica com o agressor. **Gabarito:** Errado. **Justificativa:** Os direitos do art. 2º valem para toda mulher, sem condição de coabitar com o agressor.
 
+**Palavras-chave:** direitos humanos das mulheres · poder público · políticas públicas · relações domésticas e familiares · discriminação e opressão · violência · direitos fundamentais · toda mulher
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (1), 2022 (1) — total 2 |
+| Elaboração própria | s/d (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O Poder Público desenvolve políticas para garantir os direitos humanos das mulheres nas relações domésticas e familiares, protegendo-as de toda forma de violência, discriminação e opressão.
@@ -248,16 +248,6 @@ O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, ori
 ### 3 Maria da Penha — violência doméstica e familiar (arts. 5º a 7º)
 
 🔴 **1º nível — cobrança alta** · 42 questões de prova real · ▲ 15 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20viol%C3%AAncia%20dom%C3%A9stica%20e%20familiar%20%28arts.%205%C2%BA%20a%207%C2%BA%29)
-
-**Palavras-chave:** relação íntima de afeto · violência psicológica · coabitação · violência patrimonial · violência moral · violência sexual · formas de violência · unidade doméstica
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2022 (12), 2025 (8), 2024 (4), 2021 (4), 2016 (3), 2020 (2), 2018 (2), 2026 (1), 2023 (1) — total 37 |
-| Elaboração própria | s/d (3), 2024 (1) — total 4 |
-| AprovaLegis | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -321,6 +311,16 @@ Parágrafo único. As relações pessoais enunciadas neste artigo independem de 
 
 > **Pegadinha provável:** A banca pode oferecer alternativas que excluam a união estável, restrinjam as formas de violência ou exijam inquérito.
 
+**Palavras-chave:** relação íntima de afeto · violência psicológica · coabitação · violência patrimonial · violência moral · violência sexual · formas de violência · unidade doméstica
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2022 (12), 2025 (8), 2024 (4), 2021 (4), 2016 (3), 2020 (2), 2018 (2), 2026 (1), 2023 (1) — total 37 |
+| Elaboração própria | s/d (3), 2024 (1) — total 4 |
+| AprovaLegis | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A lei alcança a violência na unidade doméstica, na família e em qualquer relação íntima de afeto.
@@ -351,16 +351,6 @@ Parágrafo único. As relações pessoais enunciadas neste artigo independem de 
 ### 3 Maria da Penha — disposições transitórias e finais (arts. 33 a 46)
 
 🟢 **3º nível — cobrança baixa** · 10 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20disposi%C3%A7%C3%B5es%20transit%C3%B3rias%20e%20finais%20%28arts.%2033%20a%2046%29)
-
-**Palavras-chave:** lei 9.099/1995 · inquérito policial · sujeito passivo mulher · violência contra idoso · lei maria da penha · súmulas do stj · varas criminais · competência cível e criminal
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2022 (3), 2021 (2), 2020 (1) — total 6 |
-| Elaboração própria | s/d (3) — total 3 |
-| FUNDATEC, Farmacêutico | 2021 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -427,6 +417,16 @@ Parágrafo único. As Secretarias de Segurança Pública dos Estados e do Distri
 
 > **Pegadinha provável:** O item ficaria errado se atribuísse o banco de dados ao Ministério da Justiça.
 
+**Palavras-chave:** lei 9.099/1995 · inquérito policial · sujeito passivo mulher · violência contra idoso · lei maria da penha · súmulas do stj · varas criminais · competência cível e criminal
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2022 (3), 2021 (2), 2020 (1) — total 6 |
+| Elaboração própria | s/d (3) — total 3 |
+| FUNDATEC, Farmacêutico | 2021 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A Lei 9.099/1995 não se aplica aos crimes com violência doméstica: não cabe termo circunstanciado no lugar do inquérito.
@@ -455,16 +455,6 @@ Parágrafo único. As Secretarias de Segurança Pública dos Estados e do Distri
 ### 3 Maria da Penha — procedimentos: disposições gerais (arts. 13 a 17)
 
 🟢 **3º nível — cobrança baixa** · 14 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20procedimentos%3A%20disposi%C3%A7%C3%B5es%20gerais%20%28arts.%2013%20a%2017%29)
-
-**Palavras-chave:** renúncia à representação · adi 4424 · cesta básica · prestação pecuniária · súmula 588 · audiência especialmente designada · recebimento da denúncia · retratação
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2022 (3), 2020 (2), 2019 (2), 2021 (2), 2024 (1) — total 10 |
-| Elaboração própria | s/d (3) — total 3 |
-| AprovaLegis | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -507,6 +497,16 @@ Parágrafo único. Os atos processuais poderão realizar-se em horário noturno,
 
 > **Pegadinha provável:** O item ficaria errado se admitisse pena de cesta básica.
 
+**Palavras-chave:** renúncia à representação · adi 4424 · cesta básica · prestação pecuniária · súmula 588 · audiência especialmente designada · recebimento da denúncia · retratação
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2022 (3), 2020 (2), 2019 (2), 2021 (2), 2024 (1) — total 10 |
+| Elaboração própria | s/d (3) — total 3 |
+| AprovaLegis | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A renúncia à representação só vale perante o juiz, em audiência designada, antes do recebimento da denúncia e ouvido o MP.
@@ -537,17 +537,6 @@ Parágrafo único. Os atos processuais poderão realizar-se em horário noturno,
 ### 3 Maria da Penha — medidas protetivas de urgência (arts. 18 a 24-A)
 
 🟡 **2º nível — cobrança média** · 28 questões de prova real · ▲ 11 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20medidas%20protetivas%20de%20urg%C3%AAncia%20%28arts.%2018%20a%2024-A%29)
-
-**Palavras-chave:** medidas protetivas de urgência · descumprimento de medida protetiva · medida protetiva · tipificação penal · medidas protetivas ao agressor · afastamento do lar · monitoração eletrônica · auxílio-aluguel
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (5), 2022 (5), 2021 (3), 2023 (2), 2024 (2), 2020 (1), 2019 (1) — total 19 |
-| Elaboração própria | s/d (5), 2026 (2) — total 7 |
-| AprovaLegis | 2026 (1) — total 1 |
-| Gran Cursos Online | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -707,6 +696,17 @@ Parágrafo único. A ofendida não poderá entregar intimação ou notificação
 
 > **Como já foi cobrado — Elaboração própria / s/d:** É vedado ao agressor entregar intimação ou notificação à ofendida referente aos atos do processo. **Gabarito:** Certo. **Justificativa:** É vedado entregar intimação ou notificação à ofendida por intermédio do agressor.
 
+**Palavras-chave:** medidas protetivas de urgência · descumprimento de medida protetiva · medida protetiva · tipificação penal · medidas protetivas ao agressor · afastamento do lar · monitoração eletrônica · auxílio-aluguel
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (5), 2022 (5), 2021 (3), 2023 (2), 2024 (2), 2020 (1), 2019 (1) — total 19 |
+| Elaboração própria | s/d (5), 2026 (2) — total 7 |
+| AprovaLegis | 2026 (1) — total 1 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Descumprir medida protetiva é crime e, em flagrante, só o juiz concede fiança.
@@ -737,16 +737,6 @@ Parágrafo único. A ofendida não poderá entregar intimação ou notificação
 ### 3 Maria da Penha — assistência à mulher (arts. 8 a 12-C)
 
 🔴 **1º nível — cobrança alta** · 37 questões de prova real · ▲ 12 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20assist%C3%AAncia%20%C3%A0%20mulher%20%28arts.%208%C2%BA%20a%2012-C%29)
-
-**Palavras-chave:** assistência à mulher · vínculo trabalhista · delegado de polícia · seis meses · município não sede de comarca · ressarcimento pelo agressor · art. 9º § 2º · contracepção de emergência
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2022 (9), 2025 (7), 2021 (5), 2019 (3), 2024 (2), 2023 (2), 2020 (2), 2026 (1), 2018 (1), 2016 (1) — total 33 |
-| Gran Cursos Online | 2026 (2) — total 2 |
-| Elaboração própria | s/d (2) — total 2 |
 
 **Resumo teórico**
 
@@ -888,6 +878,16 @@ V - a promoção e a realização de campanhas educativas de prevenção da viol
 
 > **Como já foi cobrado — CEBRASPE / 2025:** A prestação de assistência à mulher em situação de violência é condicionada à formalização de boletim de ocorrência policial e à representação criminal. **Gabarito:** Errado. **Justificativa:** A assistência à mulher não depende de boletim de ocorrência nem de representação criminal.
 
+**Palavras-chave:** assistência à mulher · vínculo trabalhista · delegado de polícia · seis meses · município não sede de comarca · ressarcimento pelo agressor · art. 9º § 2º · contracepção de emergência
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2022 (9), 2025 (7), 2021 (5), 2019 (3), 2024 (2), 2023 (2), 2020 (2), 2026 (1), 2018 (1), 2016 (1) — total 33 |
+| Gran Cursos Online | 2026 (2) — total 2 |
+| Elaboração própria | s/d (2) — total 2 |
+
 **O que a banca cobra**
 
 - ★ A assistência inclui contracepção de emergência e profilaxia de DST/AIDS e outros procedimentos médicos nos casos de violência sexual.
@@ -918,15 +918,6 @@ V - a promoção e a realização de campanhas educativas de prevenção da viol
 ### 3 Maria da Penha — Ministério Público e assistência jurídica (arts. 25 a 28)
 
 🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 1 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20Minist%C3%A9rio%20P%C3%BAblico%20e%20assist%C3%AAncia%20jur%C3%ADdica%20%28arts.%2025%20a%2028%29)
-
-**Palavras-chave:** ministério público · intervenção obrigatória · causas cíveis e criminais · violência doméstica · fiscalizar estabelecimentos · medidas administrativas ou judiciais · irregularidades · acompanhamento por advogado
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (1), 2025 (1) — total 2 |
-| Elaboração própria | s/d (1) — total 1 |
 
 **Resumo teórico**
 
@@ -965,6 +956,15 @@ III - cadastrar os casos de ==violência doméstica== e familiar contra a mulher
 
 > **Como já foi cobrado — CEBRASPE / 2025:** No atendimento judicial ou policial à mulher vítima de violência doméstica, a assistência por advogado ou defensor público é obrigatória para a formulação do pedido inicial de concessão de medidas protetivas de urgência. **Gabarito:** Errado. **Justificativa:** A mulher deve estar acompanhada de advogado em todos os atos processuais, ressalvado o art. 19: o pedido de medidas protetivas dispensa advogado.
 
+**Palavras-chave:** ministério público · intervenção obrigatória · causas cíveis e criminais · violência doméstica · fiscalizar estabelecimentos · medidas administrativas ou judiciais · irregularidades · acompanhamento por advogado
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (1), 2025 (1) — total 2 |
+| Elaboração própria | s/d (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O Ministério Público intervém, quando não for parte, nas causas cíveis e criminais decorrentes da violência doméstica.
@@ -987,14 +987,6 @@ III - cadastrar os casos de ==violência doméstica== e familiar contra a mulher
 
 🟢 **3º nível — cobrança baixa** · 2 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20equipe%20multidisciplinar%20%28arts.%2029%20a%2032%29)
 
-**Palavras-chave:** equipe multidisciplinar · subsídios ao juiz · orientação e encaminhamento · ofendida, agressor e familiares · defensoria pública · laudos ou audiência · prevenção
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2017 (1), 2016 (1) — total 2 |
-
 **Resumo teórico**
 
 O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, orientação sexual, renda, cultura, nível educacional, idade e religião, os direitos fundamentais inerentes à pessoa humana. A ela são asseguradas oportunidades e facilidades para viver sem violência, preservar a saúde física e mental e se aperfeiçoar moral, intelectual e socialmente. Esses direitos não dependem de coabitar com o agressor. O art. 3º assegura as condições para o exercício efetivo de direitos como vida, segurança, saúde, educação, moradia, acesso à justiça, trabalho, liberdade e dignidade. O poder público desenvolverá políticas que garantam os direitos humanos das mulheres nas relações domésticas e familiares. O objetivo é resguardá-las de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão. Cabe também à família, à sociedade e ao poder público criar as condições para o exercício desses direitos.
@@ -1011,6 +1003,14 @@ O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, ori
 > **Como já foi cobrado — CEBRASPE / 2016:** O atendimento multidisciplinar realizado no âmbito da Defensoria Pública, voltado para a ofendida, para o agressor e para os familiares, inclui a elaboração de laudos ou subsídios verbais em audiência, além de trabalhos de orientação, encaminhamento e prevenção. **Gabarito:** Certo. **Justificativa:** A equipe multidisciplinar subsidia o juiz, o MP e a Defensoria Pública e trabalha com ofendida, agressor e familiares.
 
 > **Pegadinha provável:** O item ficaria errado se limitasse a equipe à ofendida.
+
+**Palavras-chave:** equipe multidisciplinar · subsídios ao juiz · orientação e encaminhamento · ofendida, agressor e familiares · defensoria pública · laudos ou audiência · prevenção
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2017 (1), 2016 (1) — total 2 |
 
 **O que a banca cobra**
 

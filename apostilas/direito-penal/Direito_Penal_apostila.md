@@ -30,17 +30,6 @@
 
 🔴 **1º nível — cobrança alta** · 57 questões de prova real · ▲ 37 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1%20Aplica%C3%A7%C3%A3o%20da%20lei%20penal)
 
-**Palavras-chave:** extraterritorialidade · nova lei penal · alto-mar · tempo do crime · genocídio · peculato · trânsito em julgado · ultratividade
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2023 | 20 |
-| 2025 | 18 |
-| 2024 | 10 |
-| 2026 | 9 |
-
 **Resumo teórico**
 
 A lei penal brasileira aplica-se ao crime cometido no território nacional (Art. 5º), que inclui por extensão embarcações e aeronaves brasileiras públicas ou a serviço do governo onde quer que estejam, e as mercantes ou privadas no espaço aéreo correspondente ou em alto-mar. Também se aplica a bordo de aeronaves e embarcações estrangeiras privadas em pouso, voo ou porto/mar territorial do Brasil. O crime considera-se praticado no momento da ação ou omissão (teoria da atividade, Art. 4º) e no lugar da ação/omissão, no todo ou em parte, ou do resultado (Art. 6º). A abolitio criminis (Art. 2º) faz cessar execução e efeitos penais da condenação, e a lei posterior que favoreça o agente retroage, mesmo após o trânsito em julgado. A lei excepcional ou temporária tem ultratividade: aplica-se ao fato praticado durante sua vigência, mesmo após cessada (Art. 3º). Na extraterritorialidade (Art. 7º), os casos do inciso I (como genocídio por brasileiro ou domiciliado no Brasil) são incondicionados e o agente é punido ainda que absolvido ou condenado no exterior; os do inciso II dependem das condições do § 2º.
@@ -210,6 +199,17 @@ X - são invioláveis a intimidade, a vida privada, a honra e a imagem das pesso
 
 > **Pegadinha provável:** Pegadinha: a nova lei é posterior ao fato; a fase processual é irrelevante.
 
+**Palavras-chave:** extraterritorialidade · nova lei penal · alto-mar · tempo do crime · genocídio · peculato · trânsito em julgado · ultratividade
+
+**Banca / ano / quantidade**
+
+| Ano | Quantidade |
+|---|---|
+| 2023 | 20 |
+| 2025 | 18 |
+| 2024 | 10 |
+| 2026 | 9 |
+
 **O que a banca cobra**
 
 - ★ Genocídio praticado no exterior por agente brasileiro ou domiciliado no Brasil sujeita-se à lei brasileira, de forma incondicionada.
@@ -243,8 +243,6 @@ X - são invioláveis a intimidade, a vida privada, a honra e a imagem das pesso
 ### 2 Crime
 
 ⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2%20Crime)
-
-**Palavras-chave:** resultado · imputável · causa · ação ou omissão · tentativa · iniciada a execução · consumar o crime · própria vontade
 
 **Resumo teórico**
 
@@ -336,6 +334,8 @@ Parágrafo único. Considera-se evitável o erro se o agente atua ou se omite se
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Penal, julgue o item a seguir. O desconhecimento da lei isenta o agente de pena, ainda que o erro sobre a ilicitude do fato seja evitável. **Gabarito:** Errado. **Justificativa:** O desconhecimento da lei é inescusável; só o erro sobre a ilicitude inevitável isenta, e o evitável apenas reduz a pena, não isenta.
 
+**Palavras-chave:** resultado · imputável · causa · ação ou omissão · tentativa · iniciada a execução · consumar o crime · própria vontade
+
 **O que a banca cobra**
 
 - ★ O resultado só é imputável a quem lhe deu causa, entendida como a ação ou omissão sem a qual o resultado não teria ocorrido.
@@ -362,15 +362,6 @@ Parágrafo único. Considera-se evitável o erro se o agente atua ou se omite se
 ### 3 Dolo e culpa
 
 🟢 **3º nível — cobrança baixa** · 5 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Dolo%20e%20culpa)
-
-**Palavras-chave:** resultado · bomba · dolo · culpa · elementos do crime · fato típico · negligência · conduta culposa
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2023 | 3 |
-| 2024 | 2 |
 
 **Resumo teórico**
 
@@ -403,6 +394,15 @@ Parágrafo único. Salvo os casos expressos em lei, ninguém pode ser punido por
 
 > **Pegadinha provável:** Na teoria finalista, dolo e culpa saíram da culpabilidade e foram para a conduta típica.
 
+**Palavras-chave:** resultado · bomba · dolo · culpa · elementos do crime · fato típico · negligência · conduta culposa
+
+**Banca / ano / quantidade**
+
+| Ano | Quantidade |
+|---|---|
+| 2023 | 3 |
+| 2024 | 2 |
+
 **O que a banca cobra**
 
 - ★ Dolo e culpa integram o fato típico, na conduta, e não a culpabilidade.
@@ -429,17 +429,6 @@ Parágrafo único. Salvo os casos expressos em lei, ninguém pode ser punido por
 ### 4.1 Falsidade de títulos e outros papéis públicos; falsidade documental; fraudes em certames de interesse público
 
 🟢 **3º nível — cobrança baixa** · 23 questões de prova real · ▲ 16 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.1%20Falsidade%20de%20t%C3%ADtulos%20e%20outros%20pap%C3%A9is%20p%C3%BAblicos%3B%20falsidade%20documental%3B%20fraudes%20em%20certames%20de%20interesse%20p%C3%BAblico)
-
-**Palavras-chave:** falsidade ideológica · fé pública · documento público · declaração falsa · moeda falsa · sujeito passivo · falsificação de documento público · falsa identidade
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2025 | 8 |
-| 2023 | 7 |
-| 2024 | 6 |
-| 2026 | 2 |
 
 **Resumo teórico**
 
@@ -609,6 +598,17 @@ Pena - reclusão, de um a cinco anos, e multa, se o documento é público; e de 
 
 > **Pegadinha provável:** O crime é próprio de quem tem fé pública, e só existe a forma dolosa.
 
+**Palavras-chave:** falsidade ideológica · fé pública · documento público · declaração falsa · moeda falsa · sujeito passivo · falsificação de documento público · falsa identidade
+
+**Banca / ano / quantidade**
+
+| Ano | Quantidade |
+|---|---|
+| 2025 | 8 |
+| 2023 | 7 |
+| 2024 | 6 |
+| 2026 | 2 |
+
 **O que a banca cobra**
 
 - ★ Nos crimes contra a fé pública, o sujeito passivo é a coletividade, sendo dispensável vítima específica.
@@ -643,17 +643,6 @@ Pena - reclusão, de um a cinco anos, e multa, se o documento é público; e de 
 ### 5.1 Crimes praticados por funcionário público e por particular contra a administração pública
 
 🔴 **1º nível — cobrança alta** · 62 questões de prova real · ▲ 43 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.1%20Crimes%20praticados%20por%20funcion%C3%A1rio%20p%C3%BAblico%20e%20por%20particular%20contra%20a%20administra%C3%A7%C3%A3o%20p%C3%BAblica)
-
-**Palavras-chave:** corrupção passiva · funcionário público · peculato · prevaricação · vantagem indevida · concussão · ato de ofício · peculato culposo
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2023 | 19 |
-| 2025 | 15 |
-| 2024 | 15 |
-| 2026 | 13 |
 
 **Resumo teórico**
 
@@ -802,6 +791,17 @@ Pena - detenção, de quinze dias a um mês, ou multa.
 > **Como já foi cobrado — CEBRASPE / 2023:** Ronaldo, que é servidor público, recebe a denúncia anônima de que um subordinado está utilizando indevidamente bens públicos para fins particulares. Apesar de ter competência para tomar alguma medida para responsabilizá-lo, Ronaldo decide não agir, por clemência. Nessa situação hipotética, Ronaldo praticou o crime de - A) condescendência criminosa. - B) advocacia administrativa. - C) tráfico de influência. - D) prevaricação. **Gabarito:** A. **Justificativa:** Superior que, por indulgência, deixa de responsabilizar subordinado por infração é condescendência criminosa, e não prevaricação.
 
 > **Pegadinha provável:** Prevaricação exige interesse ou sentimento pessoal; clemência com subordinado é condescendência.
+
+**Palavras-chave:** corrupção passiva · funcionário público · peculato · prevaricação · vantagem indevida · concussão · ato de ofício · peculato culposo
+
+**Banca / ano / quantidade**
+
+| Ano | Quantidade |
+|---|---|
+| 2023 | 19 |
+| 2025 | 15 |
+| 2024 | 15 |
+| 2026 | 13 |
 
 **O que a banca cobra**
 

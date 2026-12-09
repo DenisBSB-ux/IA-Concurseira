@@ -383,8 +383,6 @@ def render(ap, pdf, md):
         for s in [x for x in c['secs'] if not x.get('ext')]:
             L += [f'### {s["titulo"]}', '', f'{EM[s["lv"]]} **{s["nivel"]}**{"" if s["lv"] == 4 else " · " + str(s["reais"]) + " questões de prova real"}{" · ▲ " + str(s["recentes"]) + " de 2024–26" if s["recentes"] else ""} · {s["ined"]} inéditas · {treino(s, True)}', '']
             if s.get('anexo'): L += [f'**Teoria completa nas apostilas originais:** Anexo, p. {PAG.get("pI%d" % s["anexo"], 0)}', '']
-            if s['chaves']: L += ['**Palavras-chave:** ' + ' · '.join(s['chaves']), '']
-            if s['bancas']: L += ['**Banca / ano / quantidade**', '', '| ' + ' | '.join(['Ano', 'Quantidade'] if un_ else ['Banca', 'Anos (quantidade)']) + ' |', '|---|---|'] + ['| ' + ' | '.join(l) + ' |' for l in tabela_bancas(s, un_)] + ['']
             for bq in s.get('blocos', []):
                 L += [f'**{plano(bq["titulo"])}**', ''] + ([f'⚠️ **Atualizado em {bq["atualizado"]}:** {plano(bq.get("motivo", ""))}', ''] if bq.get('atualizado') else []) + [f'- {pm(x)}' for x in bq['lei']] + ['']
                 for tb_ in bq.get('tabelas', []): L += [f'**{plano(tb_["titulo"])}**', '', '| ' + ' | '.join(tb_['cab']) + ' |', '|' + '---|' * len(tb_['cab'])] + ['| ' + ' | '.join(plano(x) for x in l) + ' |' for l in tb_['linhas']] + ['']
@@ -404,6 +402,8 @@ def render(ap, pdf, md):
                     if a_.get('peg'): L += [f'> **Pegadinha provável:** {plano(a_["peg"])}', '']
             elif s['lei']: L += ['**Texto da lei**', ''] + lei_md(s['lei']) + ['']
             elif s.get('aviso'): L += [f'> Atenção: {plano(s["aviso"])}', '']
+            if s['chaves']: L += ['**Palavras-chave:** ' + ' · '.join(s['chaves']), '']
+            if s['bancas']: L += ['**Banca / ano / quantidade**', '', '| ' + ' | '.join(['Ano', 'Quantidade'] if un_ else ['Banca', 'Anos (quantidade)']) + ' |', '|---|---|'] + ['| ' + ' | '.join(l) + ' |' for l in tabela_bancas(s, un_)] + ['']
             if s['pontos']: L += ['**O que a banca cobra**', ''] + [f'- {plano(x)}' for x in s['pontos']] + ['']
             if s.get('macete'): L += [f'> Macete: {plano(s["macete"])}', '']
             if s.get('peg') and not s.get('merge'): L += [f'> Pegadinha: {plano(s["peg"])}', '']

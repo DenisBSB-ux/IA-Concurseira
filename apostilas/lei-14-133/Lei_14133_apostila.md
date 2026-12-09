@@ -117,18 +117,6 @@
 
 🟢 **3º nível — cobrança baixa** · 31 questões de prova real · ▲ 28 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CFora%20do%20edital%20%E2%80%94%20garantias%2C%20dura%C3%A7%C3%A3o%20e%20extin%C3%A7%C3%A3o%20dos%20contratos)
 
-**Palavras-chave:** garantia contratual · extinção do contrato · garantia em dinheiro · caução · títulos da dívida pública · escritural · suspender a execução · indenizações
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (8), 2026 (6) — total 14 |
-| Gran Cursos Online | 2026 (8) — total 8 |
-| Elaboração própria | 2026 (4) — total 4 |
-| Estratégia Concursos | 2023 (3), 2026 (1) — total 4 |
-| AprovaLegis | 2026 (1) — total 1 |
-
 **Resumo teórico**
 
 A garantia contratual é facultativa: a autoridade decide, em cada caso, e ela precisa estar prevista no edital (art. 96). Cabe ao contratado escolher a modalidade: caução em dinheiro ou em títulos da dívida pública escriturais, seguro-garantia, fiança bancária ou título de capitalização. Se o contrato for suspenso por ordem ou inadimplemento da Administração, o contratado não precisa renovar a garantia nem endossar a apólice até o reinício ou o adimplemento. A garantia é liberada ou restituída após a fiel execução ou após a extinção por culpa exclusiva da Administração, e, se em dinheiro, é atualizada monetariamente (art. 100). A duração segue o edital, com verificação de créditos orçamentários na contratação e a cada exercício, e previsão no plano plurianual quando passar de um exercício (art. 105). Em contratos que gerem receita ou eficiência, o prazo é de até 10 anos sem investimento e até 35 anos com investimento (art. 110). A extinção exige motivação formal, contraditório e ampla defesa (art. 137), e pode ser unilateral, consensual ou por decisão arbitral ou judicial (art. 138). Se a culpa for exclusiva da Administração, o contratado é ressarcido e recebe a garantia de volta, os pagamentos devidos e o custo da desmobilização.
@@ -300,6 +288,18 @@ Parágrafo único. Nas contratações de serviços e fornecimentos contínuos co
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** A elevação da garantia acima de 5% do valor inicial do contrato pode alcançar 10%, desde que a Administração fundamente a majoração em análise da complexidade técnica ou dos riscos envolvidos, sendo suficiente a presença de um desses elementos para justificar a adoção do percentual superior. **Gabarito:** Errado. **Justificativa:** Elevar a garantia de 5% para até 10% exige análise de complexidade técnica e riscos em conjunto; não basta um desses elementos.
 
+**Palavras-chave:** garantia contratual · extinção do contrato · garantia em dinheiro · caução · títulos da dívida pública · escritural · suspender a execução · indenizações
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (8), 2026 (6) — total 14 |
+| Gran Cursos Online | 2026 (8) — total 8 |
+| Elaboração própria | 2026 (4) — total 4 |
+| Estratégia Concursos | 2023 (3), 2026 (1) — total 4 |
+| AprovaLegis | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A caução pode ser em dinheiro ou em títulos da dívida pública escriturais, à escolha do contratado.
@@ -335,18 +335,6 @@ Parágrafo único. Nas contratações de serviços e fornecimentos contínuos co
 ### 2 IN nº 5/2017 — 2.2 Papel do fiscalizador do contrato
 
 🟢 **3º nível — cobrança baixa** · 16 questões de prova real · ▲ 16 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.2%20Papel%20do%20fiscalizador%20do%20contrato)
-
-**Palavras-chave:** fiscalização administrativa · pesquisa de satisfação · fiscalização técnica · dedicação exclusiva de mão de obra · fiscalização setorial · fiscalização pelo público usuário · desempenho dos serviços · gestor ou fiscal de contrato
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 2026 (10) — total 10 |
-| CEBRASPE | 2025 (2) — total 2 |
-| FGV | 2026 (1), 2025 (1) — total 2 |
-| AprovaLegis | 2026 (1) — total 1 |
-| Gran Cursos Online | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -435,6 +423,18 @@ Parágrafo único. Ocorrendo a situação de que trata o caput, observado o § 2
 
 > **Como já foi cobrado — Elaboração própria / 2026:** O encargo de gestor ou fiscal pode ser recusado pelo servidor quando entender não possuir qualificação técnica, por se tratar de ordem manifestamente ilegal. **Gabarito:** Errado. **Justificativa:** O encargo não pode ser recusado: o servidor expõe ao superior suas limitações e a Administração o qualifica ou designa outro; não é ordem manifestamente ilegal.
 
+**Palavras-chave:** fiscalização administrativa · pesquisa de satisfação · fiscalização técnica · dedicação exclusiva de mão de obra · fiscalização setorial · fiscalização pelo público usuário · desempenho dos serviços · gestor ou fiscal de contrato
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (10) — total 10 |
+| CEBRASPE | 2025 (2) — total 2 |
+| FGV | 2026 (1), 2025 (1) — total 2 |
+| AprovaLegis | 2026 (1) — total 1 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A Fiscalização pelo Público Usuário mede a execução por pesquisa de satisfação, e não pela fiscalização técnica.
@@ -470,15 +470,6 @@ Parágrafo único. Ocorrendo a situação de que trata o caput, observado o § 2
 ### 3 Lei 14.133/2021 — 1.1.1 Disposições preliminares (arts. 1º a 10)
 
 🟢 **3º nível — cobrança baixa** · 26 questões de prova real · ▲ 26 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.1%20Disposi%C3%A7%C3%B5es%20preliminares%20%28arts.%201%C2%BA%20a%2010%29)
-
-**Palavras-chave:** diálogo competitivo · pregão · agente de contratação · equipe de apoio · princípios · concorrência · acordos internacionais · cooperação estrangeira
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (14), 2026 (11) — total 25 |
-| Estratégia Concursos | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -646,6 +637,15 @@ III - não sejam cônjuge ou companheiro de licitantes ou contratados habituais 
 
 > **Como já foi cobrado — CEBRASPE / 2026:** De acordo com o disposto na Lei n.º 14.133/2021, julgue o item seguinte, acerca das compras e contratações públicas. O princípio da segregação de funções veda a designação do mesmo agente público para atuar simultaneamente em funções suscetíveis a riscos, tais como a preparação do edital e a fiscalização do contrato. **Gabarito:** Certo. **Justificativa:** É vedado designar o mesmo agente para funções de maior risco ao mesmo tempo, para reduzir a ocultação de erros e as fraudes na contratação.
 
+**Palavras-chave:** diálogo competitivo · pregão · agente de contratação · equipe de apoio · princípios · concorrência · acordos internacionais · cooperação estrangeira
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (14), 2026 (11) — total 25 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O agente de contratação responde individualmente pelos seus atos, salvo se induzido a erro pela atuação da equipe de apoio.
@@ -682,17 +682,6 @@ III - não sejam cônjuge ou companheiro de licitantes ou contratados habituais 
 ### 11 Lei Federal nº 9.784/1999
 
 🔴 **1º nível — cobrança alta** · 95 questões de prova real · ▲ 95 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C11%20Lei%20Federal%20n%C2%BA%209.784%2F1999)
-
-**Palavras-chave:** prazo decadencial · delegação · motivação · interesse público · cinco anos · má-fé · anular · efeitos patrimoniais contínuos
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (57), 2026 (30) — total 87 |
-| Gran Cursos Online | 2026 (5) — total 5 |
-| Estratégia Concursos | 2026 (2) — total 2 |
-| AprovaLegis | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -871,6 +860,17 @@ III - esteja litigando judicial ou administrativamente com o interessado ou resp
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Os atos do processo administrativo dependem de forma determinada somente quando a lei expressamente a exigir. **Gabarito:** Certo. **Justificativa:** Na ausência de exigência legal expressa, prevalece o informalismo dos atos do processo.
 
+**Palavras-chave:** prazo decadencial · delegação · motivação · interesse público · cinco anos · má-fé · anular · efeitos patrimoniais contínuos
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (57), 2026 (30) — total 87 |
+| Gran Cursos Online | 2026 (5) — total 5 |
+| Estratégia Concursos | 2026 (2) — total 2 |
+| AprovaLegis | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Em efeitos patrimoniais contínuos a decadência conta do primeiro pagamento, e não renova a cada prestação.
@@ -905,8 +905,6 @@ III - esteja litigando judicial ou administrativamente com o interessado ou resp
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C13%20Lei%20Distrital%20n%C2%BA%202.834%2F2001%20e%20suas%20altera%C3%A7%C3%B5es)
 
-**Palavras-chave:** lei distrital nº 2.834/2001 · lei federal nº 9.784/1999 · lei maria da penha · prioridade de tramitação · violência doméstica e familiar · entra em vigor · administração direta e indireta · no que couber
-
 **Resumo teórico**
 
 A Lei Distrital 2.834/2001 manda aplicar, no que couber, a Lei federal 9.784/1999 (com a redação da Lei 12.008/2009) aos atos e processos da Administração direta e indireta do DF. A aplicação é, portanto, adaptada, e não irrestrita, e alcança também a administração indireta. O parágrafo único, acrescido pela Lei 6.811/2021, dá prioridade de tramitação aos processos em que figure como parte ou interessada a vítima de violência doméstica e familiar, nos termos da Lei Maria da Penha (Lei 11.340/2006). A prioridade vale em qualquer órgão ou instância da administração direta ou indireta do DF. A lei entra em vigor na data de sua publicação e revoga as disposições em contrário.
@@ -940,6 +938,8 @@ Parágrafo único. Os processos administrativos em que figure como parte ou inte
 
 > **Como já foi cobrado (questão inédita):** Acerca de a Lei distrital nº 2.834/2001, julgue o item a seguir. A Lei distrital nº 2.834/2001 revoga as disposições em contrário. **Gabarito:** Certo. **Justificativa:** A lei distrital traz cláusula de revogação das disposições em contrário.
 
+**Palavras-chave:** lei distrital nº 2.834/2001 · lei federal nº 9.784/1999 · lei maria da penha · prioridade de tramitação · violência doméstica e familiar · entra em vigor · administração direta e indireta · no que couber
+
 **O que a banca cobra**
 
 - ★ A lei distrital entra em vigor na data de sua publicação.
@@ -970,18 +970,6 @@ Parágrafo único. Os processos administrativos em que figure como parte ou inte
 ### 94 Gestão e fiscalização de contratos — 1 Legislação aplicável à contratação de bens e serviços
 
 🟢 **3º nível — cobrança baixa** · 15 questões de prova real · ▲ 14 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%201%20Legisla%C3%A7%C3%A3o%20aplic%C3%A1vel%20%C3%A0%20contrata%C3%A7%C3%A3o%20de%20bens%20e%20servi%C3%A7os)
-
-**Palavras-chave:** substituição do contrato · entrega imediata e integral · instrumento hábil · independe do valor · contratos de eficiência · 10 anos · 35 anos · benfeitorias permanentes
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Gran Cursos Online | 2026 (8) — total 8 |
-| CEBRASPE | 2024 (1), 2026 (1), 2025 (1) — total 3 |
-| Estratégia Concursos | 2026 (1), 2023 (1) — total 2 |
-| DIRENS Aeronáutica | 2024 (1) — total 1 |
-| Elaboração própria | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -1167,6 +1155,18 @@ IV - após eventos relevantes, durante a gestão do contrato pelos servidores re
 
 > **Como já foi cobrado — CEBRASPE / 2024:** No processo de planejamento e execução de contratos continuados de terceirização, o mapa de riscos deve ser considerado um documento estático, devendo ser elaborado e juntado aos autos do processo de contratação estritamente antes do início da fase de seleção do fornecedor, vedada sua modificação durante a gestão contratual. **Gabarito:** Errado. **Justificativa:** O mapa de riscos é atualizado após a seleção do fornecedor e após eventos relevantes na gestão; não é vedada sua modificação.
 
+**Palavras-chave:** substituição do contrato · entrega imediata e integral · instrumento hábil · independe do valor · contratos de eficiência · 10 anos · 35 anos · benfeitorias permanentes
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Gran Cursos Online | 2026 (8) — total 8 |
+| CEBRASPE | 2024 (1), 2026 (1), 2025 (1) — total 3 |
+| Estratégia Concursos | 2026 (1), 2023 (1) — total 2 |
+| DIRENS Aeronáutica | 2024 (1) — total 1 |
+| Elaboração própria | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Nas compras com entrega imediata e integral sem obrigações futuras (inclusive assistência técnica), o contrato pode ser substituído por outro instrumento hábil, independentemente do valor.
@@ -1198,17 +1198,6 @@ IV - após eventos relevantes, durante a gestão do contrato pelos servidores re
 ### 95 IN nº 5/2017 — 1.2 Instrução Normativa nº 5/2017 (demais dispositivos)
 
 🟢 **3º nível — cobrança baixa** · 42 questões de prova real · ▲ 41 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%201.2%20Instru%C3%A7%C3%A3o%20Normativa%20n%C2%BA%205%2F2017%20%28demais%20dispositivos%29)
-
-**Palavras-chave:** conta-depósito vinculada · termo de referência · estudos preliminares · apoio administrativo · ponto facultativo · ingerência · desvio de funções · notificação direta
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 2026 (29) — total 29 |
-| CEBRASPE | 2025 (6), 2026 (4) — total 10 |
-| Instituto Consulplan | 2026 (1), 2025 (1) — total 2 |
-| Estratégia Concursos | 2023 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -1371,6 +1360,17 @@ IV - após eventos relevantes, durante a gestão do contrato pelos servidores re
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Conforme o Decreto n.º 7.983/2013 e a IN/MPOG n.º 5/2017, julgue o item a seguir. O mapa de riscos deve, pelo menos ao final da elaboração dos estudos preliminares e ao final da elaboração do termo de referência da licitação, ser atualizado e juntado aos autos do processo de contratação. **Gabarito:** Certo. **Justificativa:** O mapa de riscos é atualizado e juntado aos autos ao menos ao final dos estudos preliminares e do termo de referência; a IN prevê ainda outras atualizações (após a seleção do fornecedor e eventos relevantes).
 
+**Palavras-chave:** conta-depósito vinculada · termo de referência · estudos preliminares · apoio administrativo · ponto facultativo · ingerência · desvio de funções · notificação direta
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (29) — total 29 |
+| CEBRASPE | 2025 (6), 2026 (4) — total 10 |
+| Instituto Consulplan | 2026 (1), 2025 (1) — total 2 |
+| Estratégia Concursos | 2023 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Ponto facultativo é prerrogativa de servidor; estendê-lo a terceirizados configura ingerência vedada.
@@ -1404,17 +1404,6 @@ IV - após eventos relevantes, durante a gestão do contrato pelos servidores re
 ### 96 IN nº 5/2017 — 2.7.2 Repactuação
 
 🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 9 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.7.2%20Repactua%C3%A7%C3%A3o)
-
-**Palavras-chave:** repactuação · dedicação exclusiva · termo aditivo · dissídio coletivo · integralmente · serviços continuados · interregno mínimo · repactuações subsequentes
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 2026 (5) — total 5 |
-| Gran Cursos Online | 2026 (2) — total 2 |
-| Estratégia Concursos | 2026 (1), 2023 (1) — total 2 |
-| CEBRASPE | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -1538,6 +1527,17 @@ II - da data do Acordo, Convenção, ==Dissídio Coletivo== de Trabalho ou equiv
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Para fins de concessão da primeira repactuação de custos do contrato, o interregno mínimo de um ano para insumos e custos de mercado (não vinculados a mão de obra) deve ter como termo inicial de contagem a data-base indicada na respectiva Convenção Coletiva de Trabalho da categoria. **Gabarito:** Errado. **Justificativa:** Nos custos de mercado o prazo conta da data limite para apresentação das propostas, e não da data-base da convenção coletiva, que vale para a mão de obra.
 
+**Palavras-chave:** repactuação · dedicação exclusiva · termo aditivo · dissídio coletivo · integralmente · serviços continuados · interregno mínimo · repactuações subsequentes
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (5) — total 5 |
+| Gran Cursos Online | 2026 (2) — total 2 |
+| Estratégia Concursos | 2026 (1), 2023 (1) — total 2 |
+| CEBRASPE | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Novo acordo, convenção ou dissídio gera repactuação com repasse integral do aumento de custo da mão de obra, sem diluição.
@@ -1569,16 +1569,6 @@ II - da data do Acordo, Convenção, ==Dissídio Coletivo== de Trabalho ou equiv
 ### 97 Lei 14.133/2021 — 1.1.2 Processo licitatório e fase preparatória (arts. 11 a 27)
 
 🟡 **2º nível — cobrança média** · 36 questões de prova real · ▲ 36 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Processo%20licitat%C3%B3rio%20e%20fase%20preparat%C3%B3ria%20%28arts.%2011%20a%2027%29)
-
-**Palavras-chave:** estudo técnico preliminar · margem de preferência · habilitação · julgamento das propostas · facultativa · parcelamento · mediana · portal nacional de contratações públicas
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (20), 2026 (14) — total 34 |
-| Gran Cursos Online | 2026 (1) — total 1 |
-| Estratégia Concursos | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -1791,6 +1781,16 @@ Parágrafo único. A alta administração do órgão ou entidade é responsável
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Assegurar a seleção da proposta menos onerosa economicamente é objetivo preponderante de um processo licitatório, independentemente do ciclo de vida do objeto. **Gabarito:** Errado. **Justificativa:** A proposta mais vantajosa considera o ciclo de vida do objeto, e não só a menor onerosidade independentemente dele.
 
+**Palavras-chave:** estudo técnico preliminar · margem de preferência · habilitação · julgamento das propostas · facultativa · parcelamento · mediana · portal nacional de contratações públicas
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (20), 2026 (14) — total 34 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A audiência pública é facultativa: a Administração poderá convocá-la, e não obrigatória por faixa de valor.
@@ -1824,16 +1824,6 @@ Parágrafo único. A alta administração do órgão ou entidade é responsável
 ### 98 IN nº 5/2017 — 2.4 Acompanhamento da execução contratual
 
 🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 10 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.4%20Acompanhamento%20da%20execu%C3%A7%C3%A3o%20contratual)
-
-**Palavras-chave:** seleção do fornecedor · reunião inicial · preposto · relatório final · conclusão da prestação do serviço · fiscais · planejamento da contratação · gestão do contrato
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Gran Cursos Online | 2026 (5) — total 5 |
-| Elaboração própria | 2026 (3) — total 3 |
-| Estratégia Concursos | 2026 (2) — total 2 |
 
 **Resumo teórico**
 
@@ -1958,6 +1948,16 @@ VI - a satisfação do público usuário.
 
 > **Como já foi cobrado — Estratégia Concursos / 2026:** Quando for o caso, os instrumentos de controle utilizados no acompanhamento e na fiscalização da execução contratual deverão compreender, entre outros aspectos, a verificação dos resultados alcançados, dos recursos humanos empregados, da qualidade e quantidade dos recursos materiais utilizados e da satisfação do público usuário. **Gabarito:** Certo. **Justificativa:** Os instrumentos de controle medem resultados, recursos humanos, qualidade e quantidade dos materiais e a satisfação do público usuário.
 
+**Palavras-chave:** seleção do fornecedor · reunião inicial · preposto · relatório final · conclusão da prestação do serviço · fiscais · planejamento da contratação · gestão do contrato
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Gran Cursos Online | 2026 (5) — total 5 |
+| Elaboração própria | 2026 (3) — total 3 |
+| Estratégia Concursos | 2026 (2) — total 2 |
+
 **O que a banca cobra**
 
 - ★ O relatório final dos fiscais é feito após a conclusão do serviço, e não logo antes dela.
@@ -1989,15 +1989,6 @@ VI - a satisfação do público usuário.
 ### 99 Lei 14.133/2021 — 1.1.2 Modalidades e critérios de julgamento (arts. 28 a 39)
 
 🟢 **3º nível — cobrança baixa** · 27 questões de prova real · ▲ 27 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Modalidades%20e%20crit%C3%A9rios%20de%20julgamento%20%28arts.%2028%20a%2039%29)
-
-**Palavras-chave:** pregão · maior retorno econômico · diálogo competitivo · maior desconto · técnica e preço · contratos de eficiência · maior lance · bens e serviços comuns
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (14), 2026 (12) — total 26 |
-| Gran Cursos Online | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -2223,6 +2214,15 @@ VI - ==maior retorno econômico==.
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A respeito de processos licitatórios, julgue o item subsequente. Na modalidade leilão, destinada à alienação de bens públicos, o critério de julgamento utilizado para definir o vencedor é o de maior retorno econômico. **Gabarito:** Errado. **Justificativa:** No leilão vence o maior lance; o maior retorno econômico é critério do contrato de eficiência.
 
+**Palavras-chave:** pregão · maior retorno econômico · diálogo competitivo · maior desconto · técnica e preço · contratos de eficiência · maior lance · bens e serviços comuns
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (14), 2026 (12) — total 26 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O maior retorno econômico é exclusivo dos contratos de eficiência: a remuneração é percentual sobre a economia efetivamente obtida.
@@ -2257,15 +2257,6 @@ VI - ==maior retorno econômico==.
 
 🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.6%20Penalidades%20e%20san%C3%A7%C3%B5es%20administrativas)
 
-**Palavras-chave:** multa · sanções administrativas · valor global do contrato · pesquisa de preços · garantia prestada · diferença · cobrada judicialmente
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (1) — total 1 |
-| Elaboração própria | 2026 (1) — total 1 |
-
 **Resumo teórico**
 
 A IN 5/2017 permite ao órgão, em caso de multa devida pela contratada, reter a garantia prestada para execução conforme a legislação aplicável. Quando houver necessidade de ressarcimento de prejuízos causados à Administração, o órgão pode reter os eventuais créditos da contratada decorrentes do contrato. Se a multa for de valor superior ao da garantia, a contratada perde a garantia e responde pela diferença. Essa diferença é descontada dos pagamentos eventualmente devidos pela Administração ou, quando for o caso, cobrada judicialmente.
@@ -2284,6 +2275,15 @@ Parágrafo único. Se a ==multa== for de valor superior ao valor da ==garantia p
 
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Se a multa aplicada à contratada for de valor superior ao da garantia prestada, além da perda desta responderá a contratada pela diferença, que será descontada dos pagamentos eventualmente devidos pela Administração ou, quando for o caso, cobrada judicialmente. **Gabarito:** Certo. **Justificativa:** Multa maior que a garantia: perde a garantia e responde pela diferença, descontada dos pagamentos ou cobrada judicialmente.
+
+**Palavras-chave:** multa · sanções administrativas · valor global do contrato · pesquisa de preços · garantia prestada · diferença · cobrada judicialmente
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (1) — total 1 |
+| Elaboração própria | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -2306,15 +2306,6 @@ Parágrafo único. Se a ==multa== for de valor superior ao valor da ==garantia p
 ### 101 Lei 14.133/2021 — 1.1.2 Edital, propostas, julgamento, habilitação e encerramento (arts. 53 a 71)
 
 🟡 **2º nível — cobrança média** · 54 questões de prova real · ▲ 54 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Edital%2C%20propostas%2C%20julgamento%2C%20habilita%C3%A7%C3%A3o%20e%20encerramento%20%28arts.%2053%20a%2071%29)
-
-**Palavras-chave:** menor preço · desclassificadas · desempate · programa de integridade · atestados · garantia de proposta · saneamento · modo de disputa fechado
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (31), 2025 (21) — total 52 |
-| Gran Cursos Online | 2026 (2) — total 2 |
 
 **Resumo teórico**
 
@@ -2561,6 +2552,15 @@ II - atualização de documentos cuja validade tenha expirado após a data de re
 
 > **Pegadinha provável:** A banca poderia permitir a juntada posterior de documento exigido desde o início.
 
+**Palavras-chave:** menor preço · desclassificadas · desempate · programa de integridade · atestados · garantia de proposta · saneamento · modo de disputa fechado
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (31), 2025 (21) — total 52 |
+| Gran Cursos Online | 2026 (2) — total 2 |
+
 **O que a banca cobra**
 
 - ★ No pregão de bens comuns julgado por menor preço ou maior desconto, o prazo mínimo para propostas é de 8 dias úteis da divulgação do edital.
@@ -2594,15 +2594,6 @@ II - atualização de documentos cuja validade tenha expirado após a data de re
 ### 102 Lei 14.133/2021 — 1.1.2 Contratação direta (arts. 72 a 75)
 
 🟡 **2º nível — cobrança média** · 34 questões de prova real · ▲ 34 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Contrata%C3%A7%C3%A3o%20direta%20%28arts.%2072%20a%2075%29)
-
-**Palavras-chave:** inexigibilidade · notória especialização · dispensa de licitação · publicidade e divulgação · emergência ou calamidade pública · condições preestabelecidas · crítica especializada · marca específica
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (27), 2026 (5) — total 32 |
-| Gran Cursos Online | 2026 (2) — total 2 |
 
 **Resumo teórico**
 
@@ -2735,6 +2726,15 @@ Parágrafo único. O ato que autoriza a contratação direta ou o extrato decorr
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item a seguir, referente às contratações diretas por dispensa de licitação conforme a Nova Lei de Licitações. A dispensa de licitação em razão de emergência ou calamidade pública afasta a necessidade de instauração de processo administrativo de contratação direta, permitindo a contratação imediata e informal de prestadores por simples troca de e-mails de autorização. **Gabarito:** Errado. **Justificativa:** A emergência não afasta o processo de contratação direta, instruído com documentos como parecer jurídico e autorização da autoridade.
 
+**Palavras-chave:** inexigibilidade · notória especialização · dispensa de licitação · publicidade e divulgação · emergência ou calamidade pública · condições preestabelecidas · crítica especializada · marca específica
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (27), 2026 (5) — total 32 |
+| Gran Cursos Online | 2026 (2) — total 2 |
+
 **O que a banca cobra**
 
 - ★ Serviço técnico especializado intelectual exige notória especialização, e a inexigibilidade é vedada para publicidade e divulgação.
@@ -2768,15 +2768,6 @@ Parágrafo único. O ato que autoriza a contratação direta ou o extrato decorr
 ### 103 Fora do edital — contratos e demais dispositivos (art. 89 em diante)
 
 🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 4 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CFora%20do%20edital%20%E2%80%94%20contratos%20e%20demais%20dispositivos%20%28art.%2089%20em%20diante%29)
-
-**Palavras-chave:** meios alternativos · direitos patrimoniais disponíveis · resolução de controvérsias · modelo de gestão do contrato · crédito · classificação funcional programática · categoria econômica · contrato administrativo verbal
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Estratégia Concursos | 2023 (5) — total 5 |
-| CEBRASPE | 2025 (2), 2026 (2) — total 4 |
 
 **Resumo teórico**
 
@@ -2958,6 +2949,15 @@ II - iguais ou superiores ao menor já ofertado, quando adotados os demais crit�
 
 > **Pegadinha provável:** A banca poderia trocar quinze anos por prazo geral menor ou estender a regra a qualquer serviço.
 
+**Palavras-chave:** meios alternativos · direitos patrimoniais disponíveis · resolução de controvérsias · modelo de gestão do contrato · crédito · classificação funcional programática · categoria econômica · contrato administrativo verbal
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Estratégia Concursos | 2023 (5) — total 5 |
+| CEBRASPE | 2025 (2), 2026 (2) — total 4 |
+
 **O que a banca cobra**
 
 - ★ Cabem meios alternativos de prevenção e solução de controvérsias, como conciliação, mediação, comitê de disputas e arbitragem, nos direitos patrimoniais disponíveis.
@@ -2988,22 +2988,6 @@ II - iguais ou superiores ao menor já ofertado, quando adotados os demais crit�
 ### 104 Gestão e fiscalização de contratos — 2.2 Papel do fiscalizador do contrato
 
 🟢 **3º nível — cobrança baixa** · 33 questões de prova real · ▲ 30 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.2%20Papel%20do%20fiscalizador%20do%20contrato)
-
-**Palavras-chave:** ateste · fiscal do contrato · fiscal técnico · terceiros na fiscalização · atos próprios e exclusivos · responsabilidade civil objetiva · fiscal · comunicar tempestivamente
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (7), 2026 (5) — total 12 |
-| Elaboração própria | 2026 (9) — total 9 |
-| Gran Cursos Online | 2026 (3) — total 3 |
-| AprovaLegis | 2026 (2) — total 2 |
-| COGEPE FIOCRUZ | 2024 (2) — total 2 |
-| Estratégia Concursos | 2026 (1), 2023 (1) — total 2 |
-| FCC | 2018 (1) — total 1 |
-| FGV | 2025 (1) — total 1 |
-| IADES | 2023 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -3158,6 +3142,22 @@ III - Fiscalização Administrativa: é o acompanhamento dos aspectos administra
 
 > **Como já foi cobrado — Elaboração própria / 2026:** O fiscal setorial do contrato limita-se a representar o público usuário, não exercendo as atribuições próprias dos fiscais técnico e administrativo. **Gabarito:** Errado. **Justificativa:** O fiscal setorial exerce as atribuições dos fiscais técnico e administrativo, e não limita-se a representar o público usuário.
 
+**Palavras-chave:** ateste · fiscal do contrato · fiscal técnico · terceiros na fiscalização · atos próprios e exclusivos · responsabilidade civil objetiva · fiscal · comunicar tempestivamente
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (7), 2026 (5) — total 12 |
+| Elaboração própria | 2026 (9) — total 9 |
+| Gran Cursos Online | 2026 (3) — total 3 |
+| AprovaLegis | 2026 (2) — total 2 |
+| COGEPE FIOCRUZ | 2024 (2) — total 2 |
+| Estratégia Concursos | 2026 (1), 2023 (1) — total 2 |
+| FCC | 2018 (1) — total 1 |
+| FGV | 2025 (1) — total 1 |
+| IADES | 2023 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O terceiro só assiste e subsidia o fiscal, sem exercer atribuição exclusiva dele; compromisso de confidencialidade e responsabilidade objetiva são exigências, não autorização.
@@ -3191,15 +3191,6 @@ III - Fiscalização Administrativa: é o acompanhamento dos aspectos administra
 ### 105 IN nº 5/2017 — 2.1 Cláusulas e indicadores de nível de serviço
 
 🟢 **3º nível — cobrança baixa** · 11 questões de prova real · ▲ 11 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.1%20Cl%C3%A1usulas%20e%20indicadores%20de%20n%C3%ADvel%20de%20servi%C3%A7o)
-
-**Palavras-chave:** fiscal técnico · redimensionamento do pagamento · garantia · instituição sem fins lucrativos · quadros funcionais · profissionais · indicadores de desempenho · qualidade mínima
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 2026 (9) — total 9 |
-| CEBRASPE | 2025 (2) — total 2 |
 
 **Resumo teórico**
 
@@ -3242,6 +3233,15 @@ Parágrafo único. Considerando-se que as instituições sem fins lucrativos goz
 
 > **Como já foi cobrado — Elaboração própria / 2026:** O ônus decorrente de eventual equívoco no dimensionamento dos quantitativos da proposta da contratada deve ser suportado pela Administração, que complementa os quantitativos sempre que o previsto na proposta for insatisfatório. **Gabarito:** Errado. **Justificativa:** O erro de dimensionamento da proposta é ônus da contratada, que complementa os quantitativos, e não da Administração.
 
+**Palavras-chave:** fiscal técnico · redimensionamento do pagamento · garantia · instituição sem fins lucrativos · quadros funcionais · profissionais · indicadores de desempenho · qualidade mínima
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (9) — total 9 |
+| CEBRASPE | 2025 (2) — total 2 |
+
 **O que a banca cobra**
 
 - ★ A instituição sem fins lucrativos executa o serviço obrigatoriamente com profissionais do próprio quadro; é vedado usar profissionais não pertencentes a ele.
@@ -3274,17 +3274,6 @@ Parágrafo único. Considerando-se que as instituições sem fins lucrativos goz
 ### 106 Gestão e fiscalização de contratos — 2.1 Cláusulas e indicadores de nível de serviço
 
 🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 10 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.1%20Cl%C3%A1usulas%20e%20indicadores%20de%20n%C3%ADvel%20de%20servi%C3%A7o)
-
-**Palavras-chave:** contratação direta · cláusula de vinculação · edital · proposta · casos de extinção · extinção contratual · conteúdo necessário · postos de trabalho
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 2026 (5) — total 5 |
-| Gran Cursos Online | 2026 (2) — total 2 |
-| CEBRASPE | 2025 (1), 2026 (1) — total 2 |
-| Estratégia Concursos | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -3336,6 +3325,17 @@ XIII - o prazo de garantia mínima do objeto, observados os prazos mínimos esta
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Nos contratos de serviços contínuos com dedicação exclusiva de mão de obra, o prazo para resposta ao pedido de repactuação de preços deve ser, obrigatoriamente, de quinze dias, contado da data do protocolo do pedido. **Gabarito:** Errado. **Justificativa:** A resposta à repactuação é, preferencialmente, de 1 mês, contado da entrega da documentação; não é obrigatoriamente de quinze dias.
 
+**Palavras-chave:** contratação direta · cláusula de vinculação · edital · proposta · casos de extinção · extinção contratual · conteúdo necessário · postos de trabalho
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (5) — total 5 |
+| Gran Cursos Online | 2026 (2) — total 2 |
+| CEBRASPE | 2025 (1), 2026 (1) — total 2 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Na contratação direta a vinculação é ao ato que a autorizou e à respectiva proposta, e não ao edital.
@@ -3364,15 +3364,6 @@ XIII - o prazo de garantia mínima do objeto, observados os prazos mínimos esta
 ### 107 IN nº 5/2017 — 2.7 Equação econômico-financeira
 
 🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 1 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.7%20Equa%C3%A7%C3%A3o%20econ%C3%B4mico-financeira)
-
-**Palavras-chave:** predominância de mão de obra · equilíbrio econômico-financeiro · reajustamento em sentido estrito · repactuação · repactuações · a qualquer momento · equilíbrio econômico
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Estratégia Concursos | 2023 (1) — total 1 |
-| Elaboração própria | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -3413,6 +3404,15 @@ II - ao acordo, à convenção coletiva ou ao dissídio coletivo ao qual a propo
 
 > **Como já foi cobrado — Elaboração própria / 2026:** As repactuações não interferem no direito das partes de solicitar, a qualquer momento, a manutenção do equilíbrio econômico dos contratos. **Gabarito:** Certo. **Justificativa:** A repactuação não impede pedir, a qualquer momento, a manutenção do equilíbrio econômico do contrato.
 
+**Palavras-chave:** predominância de mão de obra · equilíbrio econômico-financeiro · reajustamento em sentido estrito · repactuação · repactuações · a qualquer momento · equilíbrio econômico
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Estratégia Concursos | 2023 (1) — total 1 |
+| Elaboração própria | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Na dedicação exclusiva ou predominância de mão de obra o equilíbrio vem pela repactuação; o reajustamento em sentido estrito fica para os demais casos.
@@ -3436,16 +3436,6 @@ II - ao acordo, à convenção coletiva ou ao dissídio coletivo ao qual a propo
 ### 108 Gestão e fiscalização de contratos — 2.7.1 Reajuste
 
 🟢 **3º nível — cobrança baixa** · 8 questões de prova real · ▲ 8 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.7.1%20Reajuste)
-
-**Palavras-chave:** súmula nº 277/tcu · primeiro reajuste · assinatura · interstício mínimo · reajustamento · índice · data-base · setorial
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (2), 2025 (2) — total 4 |
-| Elaboração própria | 2026 (3) — total 3 |
-| Gran Cursos Online | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -3514,6 +3504,16 @@ XIII - o prazo de garantia mínima do objeto, observados os prazos mínimos esta
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Os preços contratados serão alterados, para mais ou para menos, se houver, após a data da apresentação da proposta, criação, alteração ou extinção de quaisquer tributos ou encargos legais, ou superveniência de disposições legais, com comprovada repercussão sobre os preços contratados. **Gabarito:** Certo. **Justificativa:** Tributos ou encargos legais criados, alterados ou extintos após a proposta, com repercussão comprovada, alteram os preços para mais ou para menos.
 
+**Palavras-chave:** súmula nº 277/tcu · primeiro reajuste · assinatura · interstício mínimo · reajustamento · índice · data-base · setorial
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (2), 2025 (2) — total 4 |
+| Elaboração própria | 2026 (3) — total 3 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O interstício de um ano conta da data da proposta ou do orçamento, e não da assinatura do contrato.
@@ -3542,14 +3542,6 @@ XIII - o prazo de garantia mínima do objeto, observados os prazos mínimos esta
 
 🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.3%20Papel%20do%20preposto%20da%20contratada)
 
-**Palavras-chave:** preposto · local de execução do contrato · manutenção diária · fiscalização · segregação de funções · designado · poderes e deveres
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 2026 (3) — total 3 |
-
 **Resumo teórico**
 
 O preposto é o representante da contratada na execução do contrato. Deve ser designado formalmente pela contratada antes do início da prestação dos serviços, em instrumento que indique expressamente seus poderes e deveres quanto à execução do objeto. A Administração pode recusar a indicação ou a manutenção do preposto, desde que justifique, e a empresa deve designar outro. O órgão pode convocá-lo para providências de cumprimento imediato. Conforme a natureza dos serviços, pode ser exigida sua manutenção no local da execução, com possibilidade de escala semanal ou mensal. As comunicações devem ser escritas quando o ato exigir, admitindo-se excepcionalmente mensagem eletrônica.
@@ -3572,6 +3564,14 @@ O preposto é o representante da contratada na execução do contrato. Deve ser 
 > **Como já foi cobrado — Elaboração própria / 2026:** O preposto da empresa deve ser formalmente designado pela Administração antes do início da prestação dos serviços, em instrumento que contenha expressamente os poderes e deveres em relação à execução do objeto. **Gabarito:** Errado. **Justificativa:** O preposto é designado formalmente pela contratada, antes do início, e não pela Administração.
 
 > **Como já foi cobrado — Elaboração própria / 2026:** De acordo com a Instrução Normativa nº 5/2017 da Secretaria de Gestão, a indicação do preposto da empresa contratada no local de execução do contrato administrativo constitui obrigação de manutenção diária em todos os contratos de prestação de serviços continuados. **Gabarito:** Errado. **Justificativa:** A manutenção do preposto no local depende da natureza dos serviços e admite escala semanal ou mensal, não manutenção diária em todos os contratos.
+
+**Palavras-chave:** preposto · local de execução do contrato · manutenção diária · fiscalização · segregação de funções · designado · poderes e deveres
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (3) — total 3 |
 
 **O que a banca cobra**
 
@@ -3598,17 +3598,6 @@ O preposto é o representante da contratada na execução do contrato. Deve ser 
 
 🟢 **3º nível — cobrança baixa** · 6 questões de prova real · ▲ 6 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.3%20Papel%20do%20preposto%20da%20contratada)
 
-**Palavras-chave:** preposto · aceitação da administração · local da obra ou do serviço · representação
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (2), 2026 (1) — total 3 |
-| AprovaLegis | 2026 (1) — total 1 |
-| Gran Cursos Online | 2026 (1) — total 1 |
-| Estratégia Concursos | 2026 (1) — total 1 |
-
 **Resumo teórico**
 
 O preposto é o representante do contratado na execução do contrato. Conforme o art. 118, o contratado deve manter preposto aceito pela Administração no local da obra ou do serviço. Assim, a indicação do preposto não é livre: depende da aceitação da Administração. A presença no local garante a representação do contratado perante a fiscalização. Na reunião inicial e nas reuniões periódicas de acompanhamento (IN 5, art. 45), o preposto é o interlocutor da contratada.
@@ -3621,6 +3610,17 @@ O preposto é o representante do contratado na execução do contrato. Conforme 
 
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** A indicação de preposto pelo contratado depende da aceitação da Administração e sua manutenção deve ocorrer no local da obra ou do serviço, de modo a permitir a representação do particular durante a execução contratual. **Gabarito:** Certo. **Justificativa:** O preposto depende de aceitação da Administração e permanece no local da obra ou do serviço para representar o contratado.
+
+**Palavras-chave:** preposto · aceitação da administração · local da obra ou do serviço · representação
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (2), 2026 (1) — total 3 |
+| AprovaLegis | 2026 (1) — total 1 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+| Estratégia Concursos | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -3643,18 +3643,6 @@ O preposto é o representante do contratado na execução do contrato. Conforme 
 ### 111 Gestão e fiscalização de contratos — 2.4 Acompanhamento da execução contratual
 
 🟢 **3º nível — cobrança baixa** · 19 questões de prova real · ▲ 19 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.4%20Acompanhamento%20da%20execu%C3%A7%C3%A3o%20contratual)
-
-**Palavras-chave:** recebimento definitivo · um mês · solidez · retardamento imotivado · novo chefe do poder executivo · retardar a execução · incorreção · materiais empregados
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 2026 (9) — total 9 |
-| CEBRASPE | 2026 (2), 2025 (1), 2024 (1) — total 4 |
-| Gran Cursos Online | 2026 (3) — total 3 |
-| Estratégia Concursos | 2026 (2) — total 2 |
-| AprovaLegis | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -3796,6 +3784,18 @@ IV - em caso de inadimplemento, efetuar diretamente o pagamento das verbas traba
 
 > **Como já foi cobrado — Elaboração própria / 2026:** A formalização do termo aditivo é condição para a execução, pelo contratado, das prestações determinadas pela Administração no curso do contrato, salvo justificada necessidade de antecipar seus efeitos, caso em que a formalização deve ocorrer em, no máximo, um mês. **Gabarito:** Certo. **Justificativa:** O termo aditivo condiciona a execução das prestações novas; na antecipação justificada, a formalização sai em até um mês.
 
+**Palavras-chave:** recebimento definitivo · um mês · solidez · retardamento imotivado · novo chefe do poder executivo · retardar a execução · incorreção · materiais empregados
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (9) — total 9 |
+| CEBRASPE | 2026 (2), 2025 (1), 2024 (1) — total 4 |
+| Gran Cursos Online | 2026 (3) — total 3 |
+| Estratégia Concursos | 2026 (2) — total 2 |
+| AprovaLegis | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Posse de novo chefe do Executivo ou de novo titular do órgão não justifica retardar a execução; o retardamento imotivado é vedado.
@@ -3826,14 +3826,6 @@ IV - em caso de inadimplemento, efetuar diretamente o pagamento das verbas traba
 ### 112 Lei 14.133/2021 — 1.1.2 Procedimentos auxiliares (arts. 78 a 88)
 
 🟡 **2º nível — cobrança média** · 34 questões de prova real · ▲ 34 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Procedimentos%20auxiliares%20%28arts.%2078%20a%2088%29)
-
-**Palavras-chave:** ata de registro de preços · pré-qualificação · credenciamento · caronas · quíntuplo · bens · procedimento de manifestação de interesse · fornecedores
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (18), 2025 (16) — total 34 |
 
 **Resumo teórico**
 
@@ -4047,6 +4039,14 @@ X - compra: aquisição remunerada de ==bens== para fornecimento de uma só vez 
 
 > **Pegadinha provável:** A banca trocaria "deverão utilizar" por "poderão utilizar", tornando o uso facultativo.
 
+**Palavras-chave:** ata de registro de preços · pré-qualificação · credenciamento · caronas · quíntuplo · bens · procedimento de manifestação de interesse · fornecedores
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (18), 2025 (16) — total 34 |
+
 **O que a banca cobra**
 
 - ★ A ata de registro de preços vale um ano e é prorrogável por igual período, desde que o preço continue vantajoso.
@@ -4082,14 +4082,6 @@ X - compra: aquisição remunerada de ==bens== para fornecimento de uma só vez 
 
 🟢 **3º nível — cobrança baixa** · 4 questões de prova real · ▲ 4 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.5%20Registro%20e%20notifica%C3%A7%C3%A3o%20de%20irregularidades)
 
-**Palavras-chave:** registrar · gestor · competência · ocorrências · glosas parciais · sanções · fiel cumprimento · toda a vigência
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 2026 (4) — total 4 |
-
 **Resumo teórico**
 
 As ocorrências da execução contratual devem ser registradas durante toda a vigência da prestação dos serviços. Gestor e fiscais, dentro de suas atribuições, adotam as providências necessárias ao fiel cumprimento das cláusulas contratuais (Art. 46 da IN 5). O registro das ocorrências, as comunicações entre as partes e os demais documentos poderão ser organizados em processo de fiscalização, o que é uma faculdade. Quando a situação exigir decisão que ultrapasse a competência do fiscal, ele a registra e a encaminha ao gestor. O gestor a envia ao superior em tempo hábil para a adoção de medidas saneadoras. Na desconformidade contínua, a glosa não afasta as sanções previstas no edital.
@@ -4108,6 +4100,14 @@ As ocorrências da execução contratual devem ser registradas durante toda a vi
 > **Como já foi cobrado — Elaboração própria / 2026:** O registro das ocorrências, as comunicações entre as partes e os demais documentos da execução devem obrigatoriamente ser organizados em processo de fiscalização autônomo, sob pena de nulidade dos atos praticados. **Gabarito:** Errado. **Justificativa:** Registros e comunicações poderão ser organizados em processo de fiscalização; é faculdade, sem obrigatoriamente nem nulidade.
 
 > **Como já foi cobrado — Elaboração própria / 2026:** As ocorrências acerca da execução contratual devem ser registradas durante toda a vigência da prestação dos serviços, cabendo ao gestor e aos fiscais, observadas as suas atribuições, adotar as providências necessárias ao fiel cumprimento das cláusulas contratuais. **Gabarito:** Certo. **Justificativa:** As ocorrências são registradas durante toda a vigência, e gestor e fiscais adotam as providências para o fiel cumprimento das cláusulas.
+
+**Palavras-chave:** registrar · gestor · competência · ocorrências · glosas parciais · sanções · fiel cumprimento · toda a vigência
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (4) — total 4 |
 
 **O que a banca cobra**
 
@@ -4134,16 +4134,6 @@ As ocorrências da execução contratual devem ser registradas durante toda a vi
 ### 114 Gestão e fiscalização de contratos — 2.5 Registro e notificação de irregularidades
 
 🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 9 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.5%20Registro%20e%20notifica%C3%A7%C3%A3o%20de%20irregularidades)
-
-**Palavras-chave:** retenção · fiscal técnico · condutor do processo · segregação · fgts · fiscal administrativo · glosa parcial · nota fiscal ou fatura
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (4), 2026 (2) — total 6 |
-| Elaboração própria | 2026 (2) — total 2 |
-| FGV | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -4244,6 +4234,16 @@ b) emitir termo circunstanciado para efeito de recebimento definitivo dos servi�
 
 > **Pegadinha provável:** Pagar o valor cheio e glosar depois, gerando tributo sobre o valor glosado.
 
+**Palavras-chave:** retenção · fiscal técnico · condutor do processo · segregação · fgts · fiscal administrativo · glosa parcial · nota fiscal ou fatura
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (4), 2026 (2) — total 6 |
+| Elaboração própria | 2026 (2) — total 2 |
+| FGV | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O fiscal registra as ocorrências e as informa; a condução do processo punitivo cabe a comissão, por segregação de funções, e não ao fiscal condutor do processo.
@@ -4269,18 +4269,6 @@ b) emitir termo circunstanciado para efeito de recebimento definitivo dos servi�
 ### 115 Gestão e fiscalização de contratos — 2.6 Penalidades e sanções administrativas
 
 🟢 **3º nível — cobrança baixa** · 30 questões de prova real · ▲ 27 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.6%20Penalidades%20e%20san%C3%A7%C3%B5es%20administrativas)
-
-**Palavras-chave:** 15 dias úteis · advertência · impedimento de licitar e contratar · declaração de inidoneidade · multa · todos os entes federativos · inidoneidade · rol de sanções
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (7), 2025 (2) — total 9 |
-| Elaboração própria | 2026 (8) — total 8 |
-| Estratégia Concursos | 2026 (5), 2023 (3) — total 8 |
-| Gran Cursos Online | 2026 (3) — total 3 |
-| AprovaLegis | 2026 (2) — total 2 |
 
 **Resumo teórico**
 
@@ -4440,6 +4428,18 @@ Parágrafo único. (VETADO).
 
 > **Como já foi cobrado — Elaboração própria / 2026:** As infrações da Lei 14.133/2021 que também sejam tipificadas como atos lesivos na Lei Anticorrupção devem ser apuradas e julgadas em autos distintos, cada qual com seu rito e sua autoridade competente. **Gabarito:** Errado. **Justificativa:** Infração que também é ato lesivo da Lei Anticorrupção é apurada e julgada conjuntamente, nos mesmos autos, e não em autos distintos.
 
+**Palavras-chave:** 15 dias úteis · advertência · impedimento de licitar e contratar · declaração de inidoneidade · multa · todos os entes federativos · inidoneidade · rol de sanções
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (7), 2025 (2) — total 9 |
+| Elaboração própria | 2026 (8) — total 8 |
+| Estratégia Concursos | 2026 (5), 2023 (3) — total 8 |
+| Gran Cursos Online | 2026 (3) — total 3 |
+| AprovaLegis | 2026 (2) — total 2 |
+
 **O que a banca cobra**
 
 - ★ A advertência segue no rol, ao lado de multa, impedimento e inidoneidade; ela não deixou de integrar o rol.
@@ -4473,17 +4473,6 @@ Parágrafo único. (VETADO).
 ### 116 Gestão e fiscalização de contratos — 2.7 Equação econômico-financeira
 
 🟢 **3º nível — cobrança baixa** · 20 questões de prova real · ▲ 20 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.7%20Equa%C3%A7%C3%A3o%20econ%C3%B4mico-financeira)
-
-**Palavras-chave:** acordo entre as partes · alteração unilateral · forma de pagamento · valor inicial atualizado · matriz de alocação de riscos · equilíbrio econômico-financeiro · antecipação · reforma de edifício
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Gran Cursos Online | 2026 (8) — total 8 |
-| CEBRASPE | 2025 (4), 2026 (2) — total 6 |
-| Elaboração própria | 2026 (5) — total 5 |
-| AprovaLegis | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -4589,6 +4578,17 @@ Parágrafo único. O pedido de restabelecimento do ==equilíbrio econômico-fina
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Havendo alteração unilateral do contrato que aumente ou diminua os encargos do contratado, a Administração deverá restabelecer, no mesmo termo aditivo, o equilíbrio econômico-financeiro inicial. **Gabarito:** Certo. **Justificativa:** Na alteração unilateral que muda os encargos, o equilíbrio é restabelecido no mesmo termo aditivo.
 
+**Palavras-chave:** acordo entre as partes · alteração unilateral · forma de pagamento · valor inicial atualizado · matriz de alocação de riscos · equilíbrio econômico-financeiro · antecipação · reforma de edifício
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Gran Cursos Online | 2026 (8) — total 8 |
+| CEBRASPE | 2025 (4), 2026 (2) — total 6 |
+| Elaboração própria | 2026 (5) — total 5 |
+| AprovaLegis | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A forma de pagamento pode mudar por acordo diante de circunstância superveniente, mantido o valor inicial atualizado e sem antecipação.
@@ -4622,14 +4622,6 @@ Parágrafo único. O pedido de restabelecimento do ==equilíbrio econômico-fina
 ### 117 Lei 14.133/2021 — 1.1.2 Disposições setoriais (arts. 40 a 52)
 
 🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 9 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Disposi%C3%A7%C3%B5es%20setoriais%20%28arts.%2040%20a%2052%29)
-
-**Palavras-chave:** padronização do objeto · padronização · marcas ou modelos · justificativa formal · pessoa específica · substituição de um vigilante · vigilante · termo de referência
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (6), 2026 (3) — total 9 |
 
 **Resumo teórico**
 
@@ -4744,6 +4736,14 @@ Parágrafo único. Na hipótese prevista no caput deste artigo, a Administraçã
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Quando houver a possibilidade de compra ou de locação de bens, o Estudo Técnico Preliminar deverá considerar os custos e os benefícios de cada opção, com indicação da alternativa mais vantajosa. **Gabarito:** Certo. **Justificativa:** Se cabem compra ou locação, o ETP compara custos e benefícios de cada opção e indica a alternativa mais vantajosa.
 
+**Palavras-chave:** padronização do objeto · padronização · marcas ou modelos · justificativa formal · pessoa específica · substituição de um vigilante · vigilante · termo de referência
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (6), 2026 (3) — total 9 |
+
 **O que a banca cobra**
 
 - ★ Em compra de bens a Administração pode excepcionalmente indicar marcas ou modelos, se formalmente justificado, como na padronização do objeto.
@@ -4774,17 +4774,6 @@ Parágrafo único. Na hipótese prevista no caput deste artigo, a Administraçã
 ### 118 Gestão e fiscalização de contratos — 2.7.2 Repactuação
 
 🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 13 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.7.2%20Repactua%C3%A7%C3%A3o)
-
-**Palavras-chave:** repactuação · dissídios coletivos · interregno mínimo · data de apresentação da proposta · custos de mão de obra · convenção coletiva · repactuados · datas-bases diferenciadas
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 2026 (5) — total 5 |
-| CEBRASPE | 2026 (3), 2025 (2) — total 5 |
-| Estratégia Concursos | 2026 (2) — total 2 |
-| AprovaLegis | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -4851,6 +4840,17 @@ V - a disponibilidade orçamentária do órgão ou entidade contratante.
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Se a empresa contratada fizer jus à repactuação de preços decorrente de nova convenção coletiva de trabalho e deixar de solicitá-la antes da assinatura da prorrogação do prazo de vigência, ocorrerá a preclusão lógica e a perda definitiva do direito àquela repactuação. **Gabarito:** Certo. **Justificativa:** A repactuação a que o contratado tem direito e que não é solicitada na vigência sofre preclusão com a assinatura da prorrogação ou o encerramento do contrato.
 
+**Palavras-chave:** repactuação · dissídios coletivos · interregno mínimo · data de apresentação da proposta · custos de mão de obra · convenção coletiva · repactuados · datas-bases diferenciadas
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (5) — total 5 |
+| CEBRASPE | 2026 (3), 2025 (2) — total 5 |
+| Estratégia Concursos | 2026 (2) — total 2 |
+| AprovaLegis | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Repactuação não solicitada na vigência preclui com a assinatura da prorrogação contratual ou o encerramento do contrato.
@@ -4880,14 +4880,6 @@ V - a disponibilidade orçamentária do órgão ou entidade contratante.
 ### 119 Lei 14.133/2021 — 1.1.2 Alienações (arts. 76 e 77)
 
 🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Aliena%C3%A7%C3%B5es%20%28arts.%2076%20e%2077%29)
-
-**Palavras-chave:** alienação de bens imóveis · autorização legislativa · modalidade concorrência · doação com encargo · licitação · interesse público justificado · cláusula de reversão · doação
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (2), 2026 (1) — total 3 |
 
 **Resumo teórico**
 
@@ -4934,6 +4926,14 @@ g) alienação gratuita ou onerosa, aforamento, concessão de direito real de us
 
 > **Pegadinha provável:** A banca trocaria "interesse social" por "qualquer interesse público", ampliando a dispensa.
 
+**Palavras-chave:** alienação de bens imóveis · autorização legislativa · modalidade concorrência · doação com encargo · licitação · interesse público justificado · cláusula de reversão · doação
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (2), 2026 (1) — total 3 |
+
 **O que a banca cobra**
 
 - ★ A alienação de bens exige licitação na modalidade leilão, e não concorrência.
@@ -4959,14 +4959,6 @@ g) alienação gratuita ou onerosa, aforamento, concessão de direito real de us
 ### 120 Gestão e fiscalização de contratos — 1 Legislação aplicável à contratação
 
 🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%201%20Legisla%C3%A7%C3%A3o%20aplic%C3%A1vel%20%C3%A0%20contrata%C3%A7%C3%A3o)
-
-**Palavras-chave:** prazos contratuais · lei especial · não excluem · decreto distrital 44.330/2023 · empresas públicas · sociedades de economia mista · forma presencial · forma eletrônica
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 2026 (3) — total 3 |
 
 **Resumo teórico**
 
@@ -5008,6 +5000,14 @@ Parágrafo único. As impugnações, os pedidos de esclarecimento e os recursos 
 
 > **Como já foi cobrado — Elaboração própria / 2026:** No âmbito da Administração Pública do Distrito Federal, as licitações devem ser realizadas exclusivamente na forma presencial, vedada a forma eletrônica. **Gabarito:** Errado. **Justificativa:** As licitações do DF são realizadas preferencialmente na forma eletrônica, e não exclusivamente presenciais.
 
+**Palavras-chave:** prazos contratuais · lei especial · não excluem · decreto distrital 44.330/2023 · empresas públicas · sociedades de economia mista · forma presencial · forma eletrônica
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (3) — total 3 |
+
 **O que a banca cobra**
 
 - ★ Os prazos da Lei 14.133 não excluem nem revogam os prazos de lei especial.
@@ -5032,14 +5032,6 @@ Parágrafo único. As impugnações, os pedidos de esclarecimento e os recursos 
 ### 121 Gestão e fiscalização de contratos — 2.5 Registro e notificação de ocorrências
 
 🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.5%20Registro%20e%20notifica%C3%A7%C3%A3o%20de%20ocorr%C3%AAncias)
-
-**Palavras-chave:** emitentes das garantias · notificados · processo administrativo · por escrito · mensagem eletrônica · vedado
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 2026 (2) — total 2 |
 
 **Resumo teórico**
 
@@ -5093,6 +5085,14 @@ IX - não cumprimento das obrigações relativas à reserva de cargos prevista e
 
 > **Como já foi cobrado — Elaboração própria / 2026:** As comunicações entre o órgão ou entidade e a contratada, quando o ato exigir formalidade, devem ser realizadas por escrito, sendo vedado, em qualquer hipótese, o uso de mensagem eletrônica para esse fim. **Gabarito:** Errado. **Justificativa:** Comunicações formais são por escrito, mas se admite, excepcionalmente, mensagem eletrônica; não é vedado em qualquer hipótese.
 
+**Palavras-chave:** emitentes das garantias · notificados · processo administrativo · por escrito · mensagem eletrônica · vedado
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (2) — total 2 |
+
 **O que a banca cobra**
 
 - ★ O emitente da garantia (seguradora, banco) deve ser notificado do início do processo de apuração de descumprimento.
@@ -5118,14 +5118,6 @@ IX - não cumprimento das obrigações relativas à reserva de cargos prevista e
 
 🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.3%20Preposto)
 
-**Palavras-chave:** preposto · recusada · devidamente justificada
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 2026 (1) — total 1 |
-
 **Resumo teórico**
 
 O preposto é o representante da empresa contratada perante o órgão ou entidade contratante, e deve ser formalmente designado pela contratada antes do início da prestação dos serviços. O instrumento de designação deve constar expressamente os poderes e deveres do preposto em relação à execução do objeto. A indicação ou a manutenção do preposto pode ser recusada pelo órgão ou entidade, desde que devidamente justificada, devendo a empresa designar outro. As comunicações entre órgão e contratada devem ser por escrito sempre que o ato exigir essa formalidade, admitindo-se excepcionalmente mensagem eletrônica. O órgão pode convocar o preposto para providências de cumprimento imediato e, conforme a natureza dos serviços, exigir sua manutenção no local da execução, ou estabelecer escala semanal ou mensal.
@@ -5146,6 +5138,14 @@ O preposto é o representante da empresa contratada perante o órgão ou entidad
 
 
 > **Como já foi cobrado — Elaboração própria / 2026:** A indicação ou a manutenção do preposto da empresa contratada poderá ser recusada pelo órgão ou entidade, desde que devidamente justificada, devendo a empresa designar outro para o exercício da atividade. **Gabarito:** Certo. **Justificativa:** O órgão pode recusar o preposto (indicação ou manutenção), com justificativa; a empresa designa outro.
+
+**Palavras-chave:** preposto · recusada · devidamente justificada
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 
