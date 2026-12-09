@@ -42,7 +42,7 @@ function apedMdParaHtml(md){
 }
 function apedTemSalvo(a){ try{ return !!(a && a.url && localStorage.getItem('tcdf-apostila-ed:' + a.url.replace(/\.pdf$/i, '.md'))); }catch(_){ return false; } }
 function apedLocal(){ try{ return localStorage.getItem('tcdf-apostila-ed:' + APED.chave); }catch(_){ return null; } }
-function apedMsg(t){ const el = document.getElementById('aped-msg'); if(el){ el.textContent = t; clearTimeout(apedMsg._t); apedMsg._t = setTimeout(() => { el.textContent = ''; }, 4000); } }
+function apedMsg(t){ const els = ['aped-msg', 'aped-msg-l'].map(id => document.getElementById(id)).filter(Boolean); els.forEach(el => { el.textContent = t; }); clearTimeout(apedMsg._t); apedMsg._t = setTimeout(() => { els.forEach(el => { el.textContent = ''; }); }, 4000); }
 
 async function apedNuvem(acao, html){
   try{
@@ -89,7 +89,7 @@ async function apostilaEditorAbrir(i){
   const nuvem = apedLocal() == null ? await apedNuvem('ler') : null; if(nuvem){ try{ localStorage.setItem('tcdf-apostila-ed:' + APED.chave, nuvem); }catch(_){} }
   const salvo = apedLocal();
   const ajuda = cx.querySelector('.ap-pop-ajuda'); if(ajuda) ajuda.style.display = 'none';
-  const ed = document.createElement('div'); ed.className = 'aped'; ed.innerHTML = apedBarra() + `<div class="aped-corpo" id="aped-corpo" contenteditable="true" spellcheck="false">${salvo || APED.original}</div>`;
+  const ed = document.createElement('div'); ed.className = 'aped'; ed.innerHTML = apedBarra() + `<div class="aped-leit" hidden><button type="button" class="aped-bt" data-aped="editar" title="Voltar a editar o texto">✏️ Editar texto</button><button type="button" class="aped-bt" data-aped="pdf" title="Baixar PDF">📄 Baixar PDF</button><button type="button" class="aped-bt" data-aped="imprimir" title="Imprimir">🖨 Imprimir</button><button type="button" class="aped-bt" data-aped="verpdf" title="Ver o PDF original">📕 Ver PDF original</button><span id="aped-msg-l" class="aped-msg"></span></div><div class="aped-corpo" id="aped-corpo" contenteditable="true" spellcheck="false">${salvo || APED.original}</div>`;
   fr.replaceWith(ed); cx.classList.add('aped-on');
   APED.base = salvo || APED.original; APED.sujo = false;
   ed.querySelector('#aped-corpo').addEventListener('input', () => { APED.sujo = true; });
@@ -97,6 +97,13 @@ async function apostilaEditorAbrir(i){
 let apedSel = null;
 document.addEventListener('selectionchange', () => { const c = document.getElementById('aped-corpo'); const s = window.getSelection(); if(c && s && s.rangeCount && c.contains(s.anchorNode) && !s.isCollapsed) apedSel = s.getRangeAt(0).cloneRange(); });
 function apedRestaurarSel(){ const c = document.getElementById('aped-corpo'); if(!c || !apedSel) return; c.focus(); const s = window.getSelection(); s.removeAllRanges(); s.addRange(apedSel); }
+/* modo leitura (depois de salvar): o texto salvo continua aberto, sem a barra de edição; "Editar texto" volta a editar */
+function apedLeitura(sim){
+  const ed = document.querySelector('.aped'), c = apedCorpo(); if(!ed || !c) return;
+  const barra = ed.querySelector('.aped-barra'), leit = ed.querySelector('.aped-leit');
+  if(barra) barra.hidden = !!sim; if(leit) leit.hidden = !sim;
+  c.setAttribute('contenteditable', sim ? 'false' : 'true'); if(!sim) c.focus();
+}
 function apedCorpo(){ return document.getElementById('aped-corpo'); }
 function apedImprimir(){
   const c = apedCorpo(); if(!c) return;
@@ -119,8 +126,10 @@ async function apedAcao(el){
   if(a === 'salvar'){
     try{ localStorage.setItem('tcdf-apostila-ed:' + APED.chave, c.innerHTML); }catch(_){ apedMsg('Não foi possível salvar neste aparelho.'); return; }
     APED.base = c.innerHTML; APED.sujo = false; apedMsg('Salvo neste aparelho…');
-    const ok = await apedNuvem('gravar', c.innerHTML); apedMsg(ok ? 'Salvo no aparelho e na nuvem.' : 'Salvo no aparelho (nuvem indisponível: entre com sua conta).'); return;
+    const ok = await apedNuvem('gravar', c.innerHTML);
+    apedLeitura(true); apedMsg(ok ? 'Salvo no aparelho e na nuvem. Modo edição fechado.' : 'Salvo no aparelho (nuvem indisponível: entre com sua conta). Modo edição fechado.'); return;      // salvar sai do modo edição e mantém a apostila aberta
   }
+  if(a === 'editar'){ apedLeitura(false); return; }
   if(a === 'descartar'){ if(APED.sujo && !confirm('Descartar as alterações não salvas?')) return; c.innerHTML = APED.base; APED.sujo = false; apedMsg('Alterações descartadas.'); return; }
   if(a === 'restaurar'){
     if(!confirm('Voltar ao texto original da apostila? Sua versão editada salva será apagada.')) return;

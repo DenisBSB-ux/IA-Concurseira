@@ -244,7 +244,7 @@ const APOSTILAS = [
   "m": "Contabilidade Pública",
   "t": "Contabilidade Pública — apostila por itens do edital (SEEC-DF)",
   "id": "",
-  "kb": 304,
+  "kb": 374,
   "url": "apostilas/contabilidade-publica/Contabilidade_Publica_apostila.pdf",
   "local": true
  },
@@ -252,7 +252,7 @@ const APOSTILAS = [
   "m": "D.Tributário",
   "t": "Direito Tributário — apostila completa (04/09 + itens complementares)",
   "id": "",
-  "kb": 944,
+  "kb": 1165,
   "url": "apostilas/d-tributario/Direito_Tributario_apostila.pdf",
   "local": true
  },
@@ -260,7 +260,7 @@ const APOSTILAS = [
   "m": "D.Tributário",
   "t": "Legislação Tributária do DF — apostila por itens do edital",
   "id": "",
-  "kb": 411,
+  "kb": 617,
   "url": "apostilas/legislacao-tributaria/Legislacao_Tributaria_apostila.pdf",
   "local": true
  },

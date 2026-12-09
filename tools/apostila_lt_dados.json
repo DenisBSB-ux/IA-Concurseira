@@ -1,0 +1,1394 @@
+{
+ "1.1": {
+  "resumo": "O Título IV da Lei Orgânica do DF trata da tributação e do orçamento. O DF pode instituir **contribuição de iluminação pública** e cobrá-la na fatura de energia elétrica. As **taxas** só podem incidir sobre serviços específicos e divisíveis e não podem ter **base de cálculo própria de impostos**. A cobrança de tributo exige respeito à anterioridade (exercício financeiro) e aos **noventa dias**. Isenções, anistias e benefícios fiscais dependem de **lei específica** e são vedados a empresas que explorem trabalho de crianças e adolescentes em desacordo com a Constituição. Na regra do ICMS, a isenção ou não incidência, salvo determinação em contrário, não gera crédito para as operações seguintes e anula o das anteriores.",
+  "tabelas": [
+   {
+    "titulo": "Anterioridade e noventa dias: quem escapa de quê",
+    "cab": [
+     "Situação",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Tributo em geral",
+      "Veda-se cobrar no mesmo exercício da lei que o instituiu ou aumentou e antes de noventa dias"
+     ],
+     [
+      "Contribuição previdenciária dos servidores",
+      "Escapa só da vedação do exercício financeiro; continua sujeita aos noventa dias"
+     ],
+     [
+      "Fixação da base de cálculo de IPVA e IPTU",
+      "A vedação dos noventa dias não se aplica"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Compete ao DF instituir contribuição de iluminação pública, que pode ser cobrada na fatura de energia elétrica.",
+   "Taxa não pode ter base de cálculo própria de imposto, mesmo que o serviço seja específico e divisível.",
+   "A contribuição previdenciária dos servidores do DF não pode ter alíquota inferior à cobrada dos servidores efetivos da União.",
+   "Nenhuma taxa pode ser aplicada em despesa estranha ao serviço; a ressalva para o poder de polícia não existe.",
+   "Veda-se cobrar tributo no mesmo exercício da lei e antes de noventa dias; a contribuição previdenciária dos servidores escapa só do exercício financeiro.",
+   "A vedação dos noventa dias não se aplica à fixação da base de cálculo de IPVA e IPTU.",
+   "A lei pode atribuir a sujeito passivo a condição de responsável por imposto de fato gerador futuro, com restituição imediata e preferencial se o fato presumido não ocorrer.",
+   "Isenções, anistias e benefícios fiscais exigem lei específica, e não são concedidos a empresa que use trabalho de crianças e adolescentes em desacordo com a Constituição.",
+   "Salvo determinação em contrário, isenção ou não incidência do ICMS não gera crédito para as operações seguintes e anula o crédito das anteriores."
+  ]
+ },
+ "2.1": {
+  "resumo": "O Decreto-Lei nº 82/1966 regula o Sistema Tributário do DF, que compreende impostos (como IPTU, imposto de transmissão, ICM e ISS), taxas (como cemitérios, fiscalização de obras e expediente) e contribuição de melhoria. A **obrigação principal** nasce com o **fato gerador**, tem por objeto tributo ou penalidade pecuniária e se extingue juntamente com o crédito. A **obrigação acessória** decorre da legislação tributária e tem por objeto prestações positivas ou negativas no interesse da arrecadação ou fiscalização. A ilicitude do fato gerador não exime do tributo, e a isenção não dispensa as obrigações acessórias. A **consulta** pode ser formulada por qualquer interessado e, enquanto pendente, o contribuinte não é compelido a cumprir a obrigação.",
+  "tabelas": [
+   {
+    "titulo": "Obrigação principal x obrigação acessória",
+    "cab": [
+     "Aspecto",
+     "Principal",
+     "Acessória"
+    ],
+    "linhas": [
+     [
+      "Origem",
+      "Nasce com o fato gerador",
+      "Decorre da legislação tributária"
+     ],
+     [
+      "Objeto",
+      "Tributo ou penalidade pecuniária",
+      "Prestações positivas ou negativas no interesse da arrecadação ou da fiscalização"
+     ],
+     [
+      "Extinção / efeito",
+      "Extingue-se juntamente com o crédito",
+      "Se inobservada, converte-se em principal quanto à penalidade pecuniária"
+     ],
+     [
+      "Isenção",
+      "-",
+      "Não dispensa o cumprimento (guias, declarações e livros)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O Sistema Tributário do DF inclui, entre os impostos, IPTU, imposto de transmissão, ICM e ISS.",
+   "O Sistema Tributário do DF compreende taxas (cemitérios, fiscalização de obras, expediente) e a contribuição de melhoria.",
+   "A obrigação principal nasce com o fato gerador, tem por objeto tributo ou penalidade pecuniária e se extingue juntamente com o crédito.",
+   "A ilicitude do fato gerador não exime o sujeito passivo do tributo, que é devido além da penalidade.",
+   "A inobservância de obrigação acessória converte-a em obrigação principal quanto à penalidade pecuniária.",
+   "A isenção não dispensa o cumprimento de obrigações acessórias, como guias, declarações e livros.",
+   "Lei expressamente interpretativa aplica-se a ato pretérito, excluída a penalidade pela infração dos dispositivos interpretados.",
+   "Qualquer interessado pode formular consulta, de forma objetiva e clara, sobre dúvidas ligadas à sua situação.",
+   "Pendente a consulta, o contribuinte não é compelido a cumprir a obrigação; a resposta desfavorável o obriga ao recolhimento após o julgamento do recurso."
+  ]
+ },
+ "3": {
+  "resumo": "O **processo administrativo fiscal** do DF (Lei nº 4.567/2011 e Decreto nº 33.269/2011) tem **jurisdição contenciosa ou voluntária** e segue motivação, duração razoável e devido processo legal. Os atos são em regra **públicos**, com **sigilo** nas hipóteses legais, como a proteção do sigilo fiscal. Os prazos contam-se em dias úteis, excluído o dia de início e incluído o do vencimento. Não correm contra o Fisco durante diligências ou intimações pendentes expedidas pela autoridade fiscal, e ficam suspensos no TARF de 20 de dezembro a 10 de janeiro, inclusive. O servidor deve declarar **impedimento ou suspeição** em 2 dias; sendo procedente a exceção, anulam-se os atos do servidor ou autoridade afastado.",
+  "tabelas": [
+   {
+    "titulo": "Formas de intimação e momento em que se consideram feitas",
+    "cab": [
+     "Forma",
+     "Considera-se feita"
+    ],
+    "linhas": [
+     [
+      "Via postal",
+      "Na data da ciência no aviso de recebimento; se omitida, 15 dias após a entrega nos correios"
+     ],
+     [
+      "Publicação no DODF",
+      "Na data da publicação, exceto na intimação dos atos dos órgãos julgadores, que segue regra distinta"
+     ],
+     [
+      "Documento enviado por via postal ao órgão (peça do contribuinte)",
+      "Entregue na data do recebimento pelo órgão, não na da postagem"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O PAF no DF tem jurisdição contenciosa ou voluntária e segue motivação, duração razoável e devido processo legal.",
+   "Os atos do PAF são em regra públicos, admitido o sigilo nas hipóteses legais, como a proteção do sigilo fiscal.",
+   "Os prazos contam-se em dias úteis, excluído o dia de início e incluído o do vencimento.",
+   "Os prazos não correm contra o Fisco durante diligências ou intimações pendentes expedidas pela autoridade fiscal.",
+   "O documento enviado por via postal considera-se entregue na data do recebimento pelo órgão, e não na da postagem.",
+   "O prazo processual no TARF fica suspenso de 20 de dezembro a 10 de janeiro, inclusive.",
+   "A intimação postal vale na data da ciência no aviso; se omitida, 15 dias após a entrega nos correios.",
+   "A intimação por publicação no DODF vale na data da publicação, salvo na intimação dos atos dos órgãos julgadores.",
+   "Impedimento ou suspeição deve ser declarado pelo servidor em 2 dias da designação ou do recebimento dos autos; procedente a exceção, anulam-se os atos do servidor ou autoridade afastado."
+  ]
+ },
+ "4.1": {
+  "resumo": "**Contribuinte** do ICMS é quem realiza, com **habitualidade** ou em volume que caracterize **intuito comercial**, circulação de mercadoria, transporte interestadual e intermunicipal ou comunicação, ainda que iniciados no exterior. Na operação interestadual, o imposto é **partilhado** entre origem e destino: a origem fica com a **alíquota interestadual** e o destino (DF) com o **diferencial** até a alíquota interna. Quando o destinatário não é contribuinte, o diferencial fica a cargo do **remetente**. Na **substituição tributária**, a base de cálculo inclui seguro, frete e outros encargos. O **crédito de CIAP** é apropriado em 1/48 ao mês, ou seja, R$ 9.000 sobre R$ 432.000. Há **imunidade** para livros, jornais, periódicos e papel de impressão, e **não incidência** nas operações interestaduais com petróleo, lubrificantes e combustíveis derivados. O ICMS incide sobre bem importado por **pessoa física**, mesmo sem habitualidade.",
+  "tabelas": [
+   {
+    "titulo": "Partilha em operação interestadual (ex.: SP para DF)",
+    "cab": [
+     "Ente",
+     "Fica com"
+    ],
+    "linhas": [
+     [
+      "Estado de origem (SP)",
+      "Alíquota interestadual"
+     ],
+     [
+      "Estado de destino (DF)",
+      "Diferença entre a alíquota interna e a interestadual"
+     ]
+    ]
+   },
+   {
+    "titulo": "Responsável pelo diferencial de alíquota",
+    "cab": [
+     "Destinatário",
+     "A cargo de"
+    ],
+    "linhas": [
+     [
+      "Não é contribuinte",
+      "Remetente"
+     ],
+     [
+      "É contribuinte",
+      "Destinatário"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Contribuinte é quem realiza, com habitualidade ou intuito comercial, circulação de mercadoria, transporte interestadual e intermunicipal ou comunicação, mesmo se iniciados no exterior.",
+   "O crédito de CIAP de R$ 432.000 é apropriado à razão de 1/48 ao mês, ou seja, R$ 9.000.",
+   "Na operação interestadual, o ICMS é partilhado entre origem e destino, e não recolhido totalmente ao estado do vendedor.",
+   "Livros, jornais, periódicos e papel de impressão gozam de imunidade de ICMS.",
+   "O ICMS não incide sobre operações interestaduais com petróleo, lubrificantes e combustíveis derivados.",
+   "Na substituição tributária, a base de cálculo inclui seguro, frete e outros encargos.",
+   "Há incidência de ICMS no fornecimento de alimentação e bebidas em bares e restaurantes.",
+   "Aplica-se a alíquota interestadual, e o estado do destinatário fica com a diferença para a interna.",
+   "O ICMS incide sobre bem importado por pessoa física mesmo sem habitualidade."
+  ]
+ },
+ "4.2": {
+  "resumo": "A instituição do **ICMS** compete aos **Estados e ao Distrito Federal**, mesmo que a operação ou prestação se inicie no exterior. **Contribuinte** é quem pratica operações com habitualidade ou intuito comercial. O **importador** também é contribuinte, ainda que sem habitualidade e qualquer que seja a finalidade da importação. Na importação, o local da operação é onde ocorre a **entrada física** da mercadoria. O imposto abrange o fornecimento de alimentação e bebidas em bares e restaurantes e o de mercadorias com serviços não sujeitos ao ISS municipal. **Não incide** sobre livros, jornais e periódicos, nem na **exportação**, e a ela se equipara a saída com fim específico de exportação para trading ou armazém alfandegado. No arrendamento mercantil não há incidência, mas há sobre a venda do bem arrendado ao arrendatário.",
+  "tabelas": [
+   {
+    "titulo": "Contribuinte no diferencial de alíquota (consumidor final de outro Estado)",
+    "cab": [
+     "Situação do destinatário",
+     "Quem é o contribuinte"
+    ],
+    "linhas": [
+     [
+      "É contribuinte do imposto",
+      "O destinatário"
+     ],
+     [
+      "Não é contribuinte do imposto",
+      "O remetente"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A competência para instituir o ICMS é dos Estados e do DF, e não da União nem dos Municípios.",
+   "O ICMS é de competência dos Estados e do DF mesmo quando a operação ou prestação se inicia no exterior.",
+   "O ICMS não incide sobre livros, jornais e periódicos.",
+   "Na importação, o local da operação é onde ocorre a entrada física da mercadoria.",
+   "Na importação, o ICMS incide ainda que o importador não seja contribuinte habitual, qualquer que seja a finalidade.",
+   "O ICMS abrange o fornecimento de alimentação e bebidas em bares e restaurantes.",
+   "Não incide ICMS na exportação, e se equipara a ela a saída com fim específico de exportação para trading ou armazém alfandegado.",
+   "Em operações interestaduais com energia elétrica e petróleo, o ICMS não incide quando destinados à industrialização ou comercialização.",
+   "O arrendamento mercantil não sofre ICMS, mas a venda do bem arrendado ao arrendatário sofre."
+  ]
+ },
+ "4.3": {
+  "resumo": "As regras fornecidas para este assunto tratam de **contribuições**, e não do regime especial do ICMS. A **CIDE** é de competência **exclusiva da União** e os estados não podem instituí-la. Pode ter alíquota **ad valorem** com base no faturamento, e a dedução da CIDE-combustíveis segue a lei específica. **Municípios e DF** podem instituir a **contribuição de iluminação pública** (CIP), que custeia a expansão e a melhoria da iluminação e, após a reforma tributária, também o **monitoramento de logradouros**. A cobrança na **fatura de energia** é facultativa e exige lei municipal que institua contribuição. **PIS, PASEP e COFINS** são contribuições sociais, espécie de contribuição especial, e são não cumulativos. Por isso, na revenda o estoque é contabilizado pelo valor da nota deduzido do ICMS, PIS e COFINS recuperáveis. Os dispositivos da Lei nº 5.005/2012 não foram fornecidos.",
+  "tabelas": [],
+  "checklist": [
+   "A CIDE é de competência exclusiva da União, e os estados não podem instituí-la.",
+   "A CIDE pode ter alíquota ad valorem com base no faturamento.",
+   "A dedução da CIDE-combustíveis segue a lei específica.",
+   "Municípios e DF podem instituir a contribuição para custeio, expansão e melhoria da iluminação pública e do monitoramento de logradouros.",
+   "A reforma tributária ampliou a contribuição de iluminação pública para custear também sistemas de monitoramento para segurança e preservação de logradouros.",
+   "A cobrança da CIP na fatura de energia é facultativa e exige lei municipal que institua contribuição, e não taxa, imposto ou tarifa.",
+   "A União pode cobrar contribuição previdenciária de comissionado exclusivo e de empregado público, que estão no regime geral.",
+   "PIS, PASEP e COFINS são contribuições sociais, espécie de contribuição especial.",
+   "Na revenda, o estoque é contabilizado pelo valor da nota deduzido de ICMS, PIS e COFINS recuperáveis, por serem não cumulativos."
+  ]
+ },
+ "4.4": {
+  "resumo": "O **ICMS** incide sobre operações relativas à circulação de mercadorias, inclusive o fornecimento de **alimentação e bebidas** em qualquer estabelecimento, com os serviços prestados, por ser operação com mercadoria. Incide também sobre a **importação** feita por qualquer pessoa, física ou jurídica, habitual ou não contribuinte. Há incidência na entrada no DF de **energia elétrica e petróleo** de outra UF quando não destinados à comercialização ou industrialização; a **não incidência** nas operações interestaduais com esses bens vale apenas quando destinados a comercialização ou industrialização. Arrendamento mercantil (inclusive venda ao arrendatário pelo valor residual) tem incidência, ao passo que a alienação fiduciária em garantia e a operação do credor por inadimplemento do devedor não são tributadas. O fato gerador ocorre, em bilhete, ficha ou cartão, no fornecimento do instrumento, e no transporte interestadual e intermunicipal, no início da prestação; são irrelevantes a natureza e a validade jurídicas das operações.",
+  "tabelas": [
+   {
+    "titulo": "Energia elétrica e petróleo: incidência x não incidência",
+    "cab": [
+     "Situação",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Operação interestadual destinada a comercialização ou industrialização",
+      "Não incidência"
+     ],
+     [
+      "Operação interestadual destinada a consumo do adquirente",
+      "Há incidência"
+     ],
+     [
+      "Entrada no DF, de outra UF, não destinada a comercialização ou industrialização",
+      "Incide ICMS"
+     ]
+    ]
+   },
+   {
+    "titulo": "Momento do fato gerador",
+    "cab": [
+     "Hipótese",
+     "Ocorrência"
+    ],
+    "linhas": [
+     [
+      "Bilhete, ficha ou cartão",
+      "Fornecimento do instrumento, não a utilização"
+     ],
+     [
+      "Transporte interestadual e intermunicipal",
+      "Início da prestação"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O fornecimento de **alimentação e bebidas** em qualquer estabelecimento, com os serviços prestados, sofre ICMS por ser operação com mercadoria.",
+   "A importação por qualquer pessoa, física ou jurídica, habitual ou não, sofre ICMS.",
+   "Energia elétrica e petróleo de outra UF que entram no DF sem destinação a comercialização ou industrialização sofrem incidência.",
+   "A não incidência em operação interestadual com energia elétrica e petróleo vale só para comercialização ou industrialização.",
+   "Arrendamento mercantil, inclusive venda do bem pelo valor residual, tem incidência do ICMS.",
+   "Alienação fiduciária em garantia e operação do credor por inadimplência do devedor não sofrem ICMS.",
+   "Saída com fim específico de exportação para trading ou armazém alfandegado equipara-se a operação destinada ao exterior, observado o controle do regulamento.",
+   "No transporte, o fato gerador ocorre no início da prestação; em bilhete, ficha ou cartão, no fornecimento do instrumento."
+  ]
+ },
+ "5.1": {
+  "resumo": "O **ISS** tem como fato gerador a prestação de serviços da lista anexa à LC 116/2003, ainda que não seja atividade preponderante do prestador. Não incide sobre locação de bens móveis, nem sobre principal, juros e acréscimos moratórios de operações de crédito de instituições financeiras. Na fabricação por encomenda, há ISS apenas se o bem não se destinar a comercialização ou industrialização posterior; se destinar, incide ICMS. Incide sobre serviço desenvolvido no Brasil com resultado aqui verificado, ainda que pago do exterior; a exportação de serviços não sofre ISSQN. Em regra, o imposto é devido ao município do **estabelecimento prestador**; exceções, como execução de obra (inclusive demolição) e acompanhamento e fiscalização de obras de engenharia, levam o imposto ao local da obra. O terceiro a quem a lei atribui responsabilidade responde pelo imposto, multa e acréscimos legais.",
+  "tabelas": [
+   {
+    "titulo": "Local de devolução do ISS",
+    "cab": [
+     "Situação",
+     "Município competente"
+    ],
+    "linhas": [
+     [
+      "Regra geral",
+      "Estabelecimento do prestador"
+     ],
+     [
+      "Execução de obra (construção civil, demolição)",
+      "Local da obra"
+     ],
+     [
+      "Acompanhamento e fiscalização de obras de engenharia",
+      "Local da obra"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O ISS incide sobre serviços da lista anexa, ainda que não sejam a atividade preponderante do prestador.",
+   "Fabricação por encomenda para comercialização ou industrialização posterior sofre ICMS, não ISS.",
+   "O ISS não incide sobre locação de bens móveis.",
+   "Não incide ISS sobre principal, juros e acréscimos moratórios de operações de crédito de instituições financeiras.",
+   "A exportação de serviços para o exterior não sofre ISSQN; serviço vindo do exterior e prestação iniciada lá são tributados.",
+   "Em regra, o ISS é devido ao município do estabelecimento prestador; o local da prestação só nas exceções legais.",
+   "Na administração de consórcios, o tomador é o consorciado.",
+   "Órgãos federais que tomam vigilância, segurança ou monitoramento retêm o ISS como responsáveis, ainda que imunes."
+  ]
+ },
+ "5.2": {
+  "resumo": "A **LC 157/2016** fixou a **alíquota mínima** do ISS em **2%**, vedados benefícios que reduzam a carga abaixo disso, ressalvados os subitens 7.02, 7.05 e 16.01; o limite de 5% é a alíquota máxima. Lei ou ato municipal que desrespeite o mínimo é **nulo**, assegurada ao prestador a restituição do ISS efetivamente pago perante o Município. Em regra o ISS é devido no estabelecimento do prestador; nos serviços de cartão e no subitem 15.01 é devido no domicílio do tomador, onde terminais e máquinas são registrados. Nos subitens 10.04 e 15.09, o ISS é devido ao Município do domicílio tributário do tomador, conforme informação por este prestada. Descumprida a vedação, o ISS é devido no local do tomador ou intermediário, que é responsável mesmo se imune ou isento. Os entes tinham 1 ano da publicação para revogar normas contrárias, e alíquota mínima e improbidade só produzem efeitos após esse prazo.",
+  "tabelas": [
+   {
+    "titulo": "Alíquotas e local de recolhimento",
+    "cab": [
+     "Tema",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Alíquota mínima",
+      "2% (exceções: subitens 7.02, 7.05 e 16.01)"
+     ],
+     [
+      "Alíquota máxima",
+      "5%"
+     ],
+     [
+      "Regra geral do local",
+      "Estabelecimento do prestador"
+     ],
+     [
+      "Cartão e subitem 15.01",
+      "Domicílio do tomador"
+     ],
+     [
+      "Subitens 10.04 e 15.09",
+      "Domicílio tributário do tomador, conforme sua informação"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A alíquota mínima do ISS é de 2%; 5% é a alíquota máxima.",
+   "São vedados benefícios que reduzam a carga abaixo de 2%, ressalvados os subitens 7.02, 7.05 e 16.01.",
+   "Lei ou ato municipal que desrespeite a alíquota mínima é nulo.",
+   "Reconhecida a nulidade, o prestador tem direito à restituição do ISS efetivamente pago ao Município que desrespeitou a regra.",
+   "Nos serviços de cartão, terminais e máquinas são registrados no domicílio do tomador.",
+   "Nos subitens 10.04 e 15.09, o ISS é devido ao Município do domicílio tributário do tomador.",
+   "Descumprida a vedação, o ISS é devido no local do tomador ou intermediário, responsável mesmo se imune ou isento.",
+   "Os entes tinham 1 ano da publicação para revogar normas contrárias; alíquota mínima e improbidade só produzem efeitos após esse prazo."
+  ]
+ },
+ "5.3": {
+  "resumo": "No DF, aplicam-se as disposições da **lei complementar federal** que alterem o ISS, em especial novas hipóteses de incidência e não incidência, mas também **fato gerador, sujeição passiva, base de cálculo, local da prestação, estabelecimento prestador e alíquota máxima**. Pela **competência concorrente** em direito tributário, ficou suspensa a eficácia da **alíquota de dez por cento** da legislação distrital anterior, desde a publicação da lei federal. Também estão suspensas as hipóteses de incidência de **saneamento ambiental** e de **locação de bens móveis** (parte inicial) da lista distrital anterior, bem como a **dedução de base de cálculo** prevista na lei distrital de 1994. Os itens 94 e 95 da lista distrital anterior correspondem ao **item 15 e subitens** da lista federal, e a correlação dos demais segue a tabela da lei. Fica mantido o tratamento tributário dos **autônomos e sociedades uniprofissionais** da legislação distrital anterior.",
+  "tabelas": [],
+  "checklist": [
+   "Aplicam-se no DF as disposições da lei complementar federal que alterem o ISS, em especial novas hipóteses de incidência e não incidência.",
+   "A norma federal do ISS se aplica no DF também quanto a fato gerador, sujeição passiva, base de cálculo, local da prestação, estabelecimento prestador e alíquota máxima.",
+   "A aplicação da norma federal não se limita a novas hipóteses de incidência: alcança local da prestação e estabelecimento prestador.",
+   "Pela competência concorrente, está suspensa a eficácia da alíquota de dez por cento da legislação distrital anterior, desde a publicação da lei federal.",
+   "Estão suspensas as hipóteses de incidência de saneamento ambiental e de locação de bens móveis (parte inicial) da lista distrital anterior.",
+   "A suspensão alcança também a dedução de base de cálculo prevista na lei distrital de 1994; ela não é preservada.",
+   "Os itens 94 e 95 da lista distrital anterior correspondem ao item 15 e subitens da lista federal.",
+   "O item 100 da lista anterior não corresponde ao subitem 10.09 da lista federal; a correlação segue a tabela da lei, e o tratamento dos autônomos e sociedades uniprofissionais é mantido."
+  ]
+ },
+ "5.4": {
+  "resumo": "A **lista de serviços** do ISS no DF passou a ser **anexo único** da lei distrital, incorporando as alterações da **LC 157/2016** à LC 116/2003. A **alíquota mínima** do ISS é de **2%** (e não 3%). Não se admite benefício que resulte em carga inferior à alíquota mínima, **ressalvados os subitens 7.02, 7.05 e 16.01**. É **nula** a lei ou ato que desrespeite a alíquota mínima, e a nulidade gera ao prestador **direito à restituição** do imposto pago. Como regra, o ISS é devido no **local do estabelecimento prestador** ou, na falta, no **domicílio do prestador**, com exceções expressas.",
+  "tabelas": [
+   {
+    "titulo": "Local de devimento do ISS: regra e exceções",
+    "cab": [
+     "Situação",
+     "Local em que o imposto é devido"
+    ],
+    "linhas": [
+     [
+      "Regra geral",
+      "Estabelecimento prestador ou, na falta, domicílio do prestador"
+     ],
+     [
+      "Planos de medicina de grupo e convênios",
+      "Domicílio do tomador"
+     ],
+     [
+      "Serviços do item 12 (diversão, lazer), exceto o subitem 12.13",
+      "Local da execução"
+     ],
+     [
+      "Serviços executados em águas marítimas, exceto o subitem 20.01",
+      "Fato gerador ocorre no estabelecimento prestador"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A lista de serviços do ISS no DF é anexo único da lei distrital, incorporando as alterações da LC 157/2016 à LC 116/2003.",
+   "A alíquota mínima do ISS é de 2%, e não 3%.",
+   "Não se admite benefício que resulte em carga inferior à alíquota mínima, ressalvados os subitens 7.02, 7.05 e 16.01.",
+   "A vedação a benefícios abaixo da alíquota mínima admite exceções (7.02, 7.05 e 16.01); não é sem exceção.",
+   "É nula a lei ou ato que desrespeite a alíquota mínima.",
+   "A nulidade gera ao prestador direito à restituição do valor pago, e não apenas compensação em períodos futuros.",
+   "Regra: ISS devido no local do estabelecimento prestador ou, na falta, do domicílio do prestador, salvo exceções expressas.",
+   "Em planos de medicina de grupo e convênios, o ISS é devido no domicílio do tomador; no item 12 (exceto 12.13), no local da execução."
+  ]
+ },
+ "5.5": {
+  "resumo": "O **Imposto sobre Serviços** tem fato gerador na prestação, por **empresa ou profissional autônomo**, com ou sem estabelecimento fixo, de serviço da **lista anexa**. Serviço da lista sujeita-se **só ao ISS**, mesmo que envolva fornecimento de mercadorias; já o fornecimento de mercadorias com serviço **não listado** sujeita-se ao imposto sobre circulação de mercadorias. É **vedado** estabelecer diferença tributária em razão de **procedência ou destino** dos serviços. Na construção civil, o imposto incide sobre o preço, deduzidos os materiais fornecidos pelo prestador e as subempreitadas já tributadas. Não são contribuintes os empregados, os trabalhadores avulsos e os diretores ou membros de conselhos consultivo ou fiscal; estão isentos estabelecimentos de ensino e federações e clubes desportivos sediados no DF pelas competições que realizarem.",
+  "tabelas": [
+   {
+    "titulo": "Serviço da lista x mercadoria sem serviço listado",
+    "cab": [
+     "Situação",
+     "Imposto aplicável"
+    ],
+    "linhas": [
+     [
+      "Serviço da lista anexa, ainda que com fornecimento de mercadorias",
+      "Somente ISS"
+     ],
+     [
+      "Fornecimento de mercadorias com serviço não listado",
+      "Imposto sobre circulação de mercadorias"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "É vedado ao município estabelecer diferença tributária em razão de procedência ou destino dos serviços; alíquota maior para serviço de outro município é inválida.",
+   "O fato gerador do ISS é a prestação, por empresa ou profissional autônomo, com ou sem estabelecimento fixo, de serviço da lista anexa.",
+   "Serviço da lista anexa sujeita-se só ao ISS, mesmo que envolva fornecimento de mercadorias.",
+   "Fornecimento de mercadorias com serviço não listado sujeita-se ao imposto sobre circulação de mercadorias, e não ao ISS.",
+   "Na construção civil, o imposto incide sobre o preço, deduzidos materiais fornecidos pelo prestador e subempreitadas já tributadas.",
+   "No trabalho pessoal do contribuinte, o imposto usa alíquotas fixas ou variáveis, e a remuneração do próprio trabalho não se inclui nos fatores.",
+   "Não são contribuintes quem presta serviço em relação de emprego, trabalhadores avulsos e diretores ou membros de conselhos consultivo ou fiscal.",
+   "Estão isentos estabelecimentos de ensino elementar, médio e superior e federações e clubes desportivos sediados no DF pelas competições que realizarem; a alíquota para cinema difere da de jogos e diversões públicas."
+  ]
+ },
+ "5.6": {
+  "resumo": "O **ISSQN** é imposto sobre serviços cuja instituição se dá por lei ordinária do ente competente (município/DF), observada a lista de serviços da **lei complementar**, sem criar novos serviços. As **alíquotas máximas e mínimas** são fixadas por lei complementar, e não por resolução do Senado; o teto de 5% sobre o preço do serviço é o máximo previsto. O imposto incide sobre o serviço **proveniente do exterior ou iniciado fora do País**, e as **exportações de serviços** ficam fora da incidência, assim como a relação de emprego. O ISS alcança o **transporte intramunicipal** de pessoas; o transporte intermunicipal e interestadual é tributado pelo **ICMS**. A EC 132 prevê a substituição gradual de ICMS e ISS pelo **IBS**, imposto único sobre bens e serviços.",
+  "tabelas": [
+   {
+    "titulo": "ISS x ICMS no transporte de pessoas",
+    "cab": [
+     "Tipo de transporte",
+     "Imposto"
+    ],
+    "linhas": [
+     [
+      "Intramunicipal",
+      "ISSQN"
+     ],
+     [
+      "Intermunicipal",
+      "ICMS"
+     ],
+     [
+      "Interestadual",
+      "ICMS"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Alíquotas máximas e mínimas do ISS são fixadas por lei complementar, não por resolução do Senado.",
+   "O ISS incide sobre serviço proveniente do exterior ou cuja prestação se iniciou fora do País.",
+   "A exportação de serviços não sofre incidência do ISS.",
+   "O ISSQN incide sobre transporte intramunicipal de pessoas.",
+   "Transporte intermunicipal e interestadual é tributado pelo ICMS, não pelo ISS.",
+   "O ente institui o ISS por lei ordinária, observada a lista da lei complementar, sem criar novos serviços.",
+   "O teto de 5% sobre o preço do serviço é o máximo da alíquota do ISS fixado em lei complementar.",
+   "A EC 132 substitui gradualmente ICMS e ISS pelo IBS."
+  ]
+ },
+ "6.1": {
+  "resumo": "O **IPTU** pode ter **alíquotas diferentes conforme localização e uso** do imóvel, além de **progressividade**; a CF veda diferenciação por procedência ou destino. A **EC 132** autorizou o **Poder Executivo** a atualizar a **base de cálculo** do IPTU, conforme critérios definidos em **lei municipal**. A majoração de alíquota exige **anterioridade anual e nonagesimal**; em relação à base de cálculo do IPTU há exceção apenas quanto à noventena, mas não quanto à anterioridade anual (lei de dezembro de 2024 não permite cobrança em janeiro de 2025). O **ITR** é imposto da **União**, progressivo para desestimular propriedades improdutivas; o município pode **optar por fiscalizar e cobrar**, sem competência para instituí-lo.",
+  "tabelas": [
+   {
+    "titulo": "IPTU x ITR",
+    "cab": [
+     "Aspecto",
+     "IPTU",
+     "ITR"
+    ],
+    "linhas": [
+     [
+      "Competência",
+      "Município/DF",
+      "União"
+     ],
+     [
+      "Papel do município",
+      "Institui o imposto",
+      "Pode optar por fiscalizar e cobrar, sem instituir"
+     ],
+     [
+      "Alíquotas",
+      "Podem variar por localização e uso, com progressividade",
+      "Progressivas, desestimulando propriedades improdutivas"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A EC 132 permite ao Executivo atualizar a base de cálculo do IPTU, conforme critérios de lei municipal.",
+   "O IPTU pode ter alíquotas diferentes conforme localização e uso do imóvel, além de progressividade.",
+   "A CF veda diferenciação de alíquotas por procedência ou destino.",
+   "Majoração de alíquota do IPTU exige anterioridade anual e nonagesimal.",
+   "Lei de dezembro de 2024 que majora o IPTU não autoriza cobrança em janeiro de 2025.",
+   "Urgência de caixa não dispensa os princípios da anterioridade.",
+   "O ITR é imposto da União; a competência não é comum nem concorrente.",
+   "O município pode fiscalizar e cobrar o ITR por opção, mas não instituí-lo.",
+   "O ITR é progressivo, com alíquotas que desestimulam propriedades improdutivas."
+  ]
+ },
+ "7.1": {
+  "resumo": "O **IPVA** no DF é devido **anualmente** pelos proprietários de veículos registrados e licenciados no DF, recolhido pelo contribuinte na **rede bancária autorizada**. O CTN não disciplina o IPVA, que é criado por **lei estadual ou distrital**. Pode ter **alíquotas diferenciadas** por tipo, valor, utilização e impacto ambiental. Na **alienação**, o imposto permanece vinculado ao veículo e o comprovante passa ao novo proprietário; na transferência de outra UF, aproveita-se o pagamento anterior no prazo de validade. A base de cálculo é a **tabela corrigida trimestralmente**, publicada antes do trimestre do fato gerador; veículo novo usa preço tabelado ou preço à vista do documento fiscal.",
+  "tabelas": [],
+  "checklist": [
+   "O CTN não disciplina o IPVA, criado por lei estadual ou distrital.",
+   "O IPVA pode ter alíquotas diferenciadas por tipo, valor, utilização e impacto ambiental.",
+   "O IPVA não incide sobre todo veículo; aeronaves agrícolas não são tributadas.",
+   "O IPVA é devido anualmente por proprietários de veículos registrados e licenciados no DF.",
+   "Na alienação, o imposto fica vinculado ao veículo e o comprovante passa ao novo proprietário.",
+   "Veículo regularizado em outra UF e transferido ao DF aproveita o pagamento anterior no prazo de validade.",
+   "A tabela da base de cálculo é corrigida trimestralmente e publicada antes do trimestre do fato gerador.",
+   "Máquinas agrícolas e de terraplenagem são isentas se não circularem em vias públicas abertas à circulação.",
+   "O pagamento do IPVA não exclui taxa ou imposto sobre a utilização do veículo, nem multas de trânsito."
+  ]
+ },
+ "7.2": {
+  "resumo": "O **IPVA** incide sobre a **propriedade, o domínio útil ou a posse legítima** de **veículo automotor** registrado e licenciado no DF. É tributo **não vinculado** a atividade estatal, ou seja, não há contraprestação específica do Estado ao contribuinte. O conceito de veículo automotor não se limita ao motor concebido na construção, pois o decreto traz regra própria para **motor acoplável**. No veículo importado por consumidor final, o fato gerador ocorre no **desembaraço aduaneiro**; no usado já licenciado no DF, em **1º de janeiro** de cada ano. Há **não incidência** para templos (veículos vinculados às finalidades essenciais) e para veículo sinistrado (laudo de perda total, condicionada à comprovação da baixa do registro).",
+  "tabelas": [
+   {
+    "titulo": "Momento do fato gerador do IPVA",
+    "cab": [
+     "Situação do veículo",
+     "Fato gerador"
+    ],
+    "linhas": [
+     [
+      "Importado por consumidor final",
+      "Desembaraço aduaneiro"
+     ],
+     [
+      "Usado já licenciado no DF",
+      "1º de janeiro de cada ano (e não 31 de dezembro)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O IPVA incide sobre propriedade, domínio útil ou posse legítima de veículo automotor.",
+   "O IPVA é tributo não vinculado a atividade estatal.",
+   "O fato gerador pressupõe veículo registrado e licenciado no DF.",
+   "O conceito de veículo automotor não se restringe ao motor original; há regra própria para motor acoplável.",
+   "No veículo importado por consumidor final, o fato gerador é o desembaraço aduaneiro.",
+   "No veículo usado já licenciado no DF, o fato gerador é 1º de janeiro de cada ano.",
+   "Não há incidência sobre veículos de templos vinculados às finalidades essenciais.",
+   "Veículo sinistrado é o retirado de circulação por laudo de perda total; a não incidência depende da comprovação da baixa do registro."
+  ]
+ },
+ "8.1": {
+  "resumo": "O **ITCMD** (ITCD no DF) é imposto de competência **estadual e distrital**, e não municipal, incidente sobre **transmissão causa mortis** e **doação**. A doação de imóvel sofre ITCMD, e não ITBI. É **progressivo** em razão do valor do quinhão, legado ou doação; as **alíquotas máximas** são fixadas por **resolução do Senado Federal**, e as alíquotas são fixadas por lei de cada ente. Na causa mortis, o fato gerador ocorre com a **abertura da sucessão**. Não incidem, por exemplo, rendimento do espólio após a morte, doações a municípios e renúncia pura e simples.",
+  "tabelas": [],
+  "checklist": [
+   "ITCMD é imposto estadual e distrital, não municipal.",
+   "A doação de imóvel é fato gerador do ITCMD, e não do ITBI.",
+   "O ITCMD é progressivo em razão do valor do quinhão, legado ou doação.",
+   "As alíquotas máximas são fixadas por resolução do Senado Federal.",
+   "Na causa mortis, o fato gerador ocorre com a abertura da sucessão, e não com o início do inventário.",
+   "Não incidem o rendimento do espólio após a morte, as doações a municípios e a renúncia pura e simples.",
+   "O imposto causa mortis sobre imóvel é devido ao ente da situação do bem.",
+   "A holding ou o usufruto não afastam o ITCMD sobre a doação da nua-propriedade das quotas."
+  ]
+ },
+ "8.2": {
+  "resumo": "O **ITCD** incide sobre bens ou direitos transmitidos por **sucessão legítima ou testamentária** (inclusive **morte presumida** e **sucessão provisória**) e por **doação**. Doação é transferência **não onerosa**, e o **excesso não oneroso** na divisão de patrimônio comum também sofre incidência. Na sucessão provisória, se o ausente aparecer, o imposto recolhido é **restituído**. Imóvel situado no DF é tributado pela **situação do bem**, independentemente do domicílio das partes. Na causa mortis, a base de cálculo é o patrimônio líquido, com **dedução das dívidas** do de cujus. Não incide sobre **capital segurado** de seguro de vida ou acidentes pessoais por morte, inclusive o prestamista.",
+  "tabelas": [
+   {
+    "titulo": "Fato gerador conforme a modalidade",
+    "cab": [
+     "Modalidade",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Doação",
+      "Data do fato ou da formalização do ato ou negócio jurídico que a caracterize"
+     ],
+     [
+      "Causa mortis de imóvel no DF",
+      "Incide pela situação do imóvel, independentemente do domicílio das partes"
+     ],
+     [
+      "Causa mortis de móveis, direitos, títulos e créditos",
+      "Incide se o inventário ou arrolamento se processar no DF, mesmo com de cujus residente no exterior"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O ITCD incide sobre sucessão legítima ou testamentária, inclusive morte presumida e sucessão provisória, e sobre doação.",
+   "Doação é transferência não onerosa de bens ou direitos.",
+   "O excesso não oneroso na divisão de patrimônio comum também é tributado.",
+   "Na sucessão provisória, o imposto é restituído se o ausente aparecer.",
+   "Imóvel situado no DF é tributado pela situação do bem, independentemente do domicílio de doador ou donatário.",
+   "Na doação, o fato gerador ocorre na data do fato ou da formalização do ato ou negócio jurídico.",
+   "Não incide ITCD sobre capital segurado de seguro de vida ou acidentes pessoais por morte, inclusive o prestamista.",
+   "A não incidência para templos, partidos, sindicatos de trabalhadores e instituições de educação e assistência social alcança só bens vinculados às finalidades essenciais.",
+   "Na causa mortis, a base de cálculo é o patrimônio líquido, com dedução das dívidas do de cujus."
+  ]
+ },
+ "9.1": {
+  "resumo": "O **ITBI** é imposto sobre a transmissão **inter vivos**, a título **oneroso**, de **bens imóveis** e de **direitos reais sobre imóveis**, exceto os **direitos reais de garantia** (como a hipoteca). Sua competência é municipal (e do DF), não estadual, e cabe ao ente da **situação do bem**, não ao domicílio das partes nem ao local do inventário ou do registro. O **fato gerador** ocorre com a **transmissão da propriedade pelo registro** no ofício imobiliário; contrato ou promessa de compra e venda não o realizam. Segundo o STF, não se admitem **alíquotas progressivas** pelo valor venal do imóvel. O **valor da transação declarado** presume-se compatível com o mercado, e só se afasta por **processo administrativo próprio**, não por valor de referência unilateral do fisco. Não há incidência na extinção de pessoa jurídica nem na incorporação de empresa, pela natureza da operação, salvo **atividade preponderante imobiliária**. A lei própria específica pode conceder **isenção**, pois quem pode instituir o tributo pode isentá-lo.",
+  "tabelas": [
+   {
+    "titulo": "Incide ou não incide ITBI",
+    "cab": [
+     "Situação",
+     "ITBI"
+    ],
+    "linhas": [
+     [
+      "Transmissão onerosa inter vivos de imóvel",
+      "Incide"
+     ],
+     [
+      "Direitos reais sobre imóveis, exceto garantia",
+      "Incide"
+     ],
+     [
+      "Hipoteca e demais direitos reais de garantia",
+      "Não incide"
+     ],
+     [
+      "Bens móveis",
+      "Não incide"
+     ],
+     [
+      "Ato gratuito",
+      "Não incide"
+     ],
+     [
+      "Extinção de pessoa jurídica ou incorporação de empresa",
+      "Não incide, salvo atividade preponderante imobiliária"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O ITBI incide sobre transmissão onerosa de bens imóveis e de direitos reais sobre imóveis, exceto os de garantia.",
+   "O fato gerador é o registro da transmissão no ofício imobiliário, não o contrato.",
+   "A promessa de compra e venda não realiza o fato gerador do ITBI.",
+   "A competência é do município (e do DF) da situação do bem, não do domicílio das partes nem do local do inventário ou do registro.",
+   "O STF não admite alíquotas progressivas de ITBI pelo valor venal do imóvel.",
+   "O valor da transação declarado presume-se compatível com o mercado e só é afastado por processo administrativo próprio.",
+   "Lei própria específica pode conceder isenção de ITBI.",
+   "Na extinção de pessoa jurídica e na incorporação, o ITBI não incide pela natureza da operação, salvo atividade preponderante imobiliária."
+  ]
+ },
+ "9.2": {
+  "resumo": "O Decreto regulamenta o **ITBI** e fixa a incidência sobre a transmissão **inter vivos onerosa** de propriedade ou domínio útil de imóveis e de **direitos reais sobre imóveis**, exceto os de **garantia**. Estão na incidência a **cessão onerosa de direitos à sucessão** e a instituição de **direito real de uso e superfície**. Não estão na incidência a **extinção do usufruto** (por morte, renúncia ou consolidação no nu proprietário), a **usucapião** e a **integralização de capital**. A não incidência na integralização de capital, fusão, incorporação, cisão ou extinção **não se aplica** se a adquirente tem **atividade preponderante imobiliária**, ou seja, mais de **50%** da receita nos **24 meses** anteriores e posteriores vindos de compra e venda, locação ou arrendamento mercantil imobiliário. Se a adquirente iniciou atividades após a aquisição ou há menos de 24 meses, a apuração se faz nos **36 primeiros meses** seguintes. A **imunidade** alcança só bens ligados às finalidades essenciais. Na base de cálculo, os direitos reais valem **70%** do valor venal e a nua-propriedade **30%**, sem dedução de dívidas.",
+  "tabelas": [
+   {
+    "titulo": "Incidência do ITBI no Decreto",
+    "cab": [
+     "Situação",
+     "Incide?"
+    ],
+    "linhas": [
+     [
+      "Transmissão inter vivos onerosa de propriedade ou domínio útil",
+      "Sim"
+     ],
+     [
+      "Cessão onerosa de direitos à sucessão",
+      "Sim"
+     ],
+     [
+      "Instituição de direito real de uso e superfície",
+      "Sim"
+     ],
+     [
+      "Extinção de usufruto por morte, renúncia ou consolidação",
+      "Não"
+     ],
+     [
+      "Usucapião",
+      "Não"
+     ],
+     [
+      "Integralização de capital em pessoa jurídica",
+      "Não, salvo atividade preponderante imobiliária"
+     ]
+    ]
+   },
+   {
+    "titulo": "Apuração da atividade preponderante",
+    "cab": [
+     "Hipótese",
+     "Período de apuração"
+    ],
+    "linhas": [
+     [
+      "Adquirente já em atividade há 24 meses ou mais",
+      "24 meses anteriores e posteriores à aquisição"
+     ],
+     [
+      "Adquirente que iniciou atividades após a aquisição ou há menos de 24 meses",
+      "36 primeiros meses seguintes"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O ITBI incide sobre transmissão inter vivos onerosa de propriedade ou domínio útil e de direitos reais sobre imóveis, exceto os de garantia.",
+   "A cessão onerosa de direitos à sucessão está na incidência do ITBI.",
+   "A instituição de direito real de uso e superfície está na incidência do ITBI.",
+   "A extinção do usufruto por morte, renúncia ou consolidação no nu proprietário não está na incidência.",
+   "Usucapião e integralização de capital em pessoa jurídica não geram ITBI.",
+   "A não incidência em integralização, fusão, incorporação, cisão ou extinção não vale quando a adquirente tem atividade preponderante imobiliária.",
+   "Há atividade preponderante quando mais de 50% da receita nos 24 meses anteriores e posteriores decorre de compra e venda, locação ou arrendamento mercantil imobiliário.",
+   "Se a adquirente iniciou atividades após a aquisição ou há menos de 24 meses, a preponderância é apurada nos 36 primeiros meses seguintes.",
+   "Na base de cálculo, direitos reais valem 70% do valor venal e a nua-propriedade 30%, sem dedução de dívidas."
+  ]
+ },
+ "10": {
+  "resumo": "O fato gerador da **Taxa de Limpeza Pública (TLP)** é a **utilização efetiva ou potencial** de serviços de limpeza pública prestados ou postos à disposição. A **destinação sanitária do lixo coletado** integra esses serviços, e a retirada periódica de lixo abrange imóveis **residenciais, comerciais e industriais**. **Contribuinte** é o proprietário, titular do domínio útil ou possuidor a qualquer título de imóvel em via com serviço prestado ou à disposição. A taxa é **anual**, acompanha o imóvel nas transmissões e é calculada pela **área do imóvel**, com coeficientes sobre o valor da **Unidade Padrão do DF**, conforme anexos. Pode ter **acréscimo de até 100%** para hotéis, hospitais, bancos, fábricas, restaurantes, supermercados e semelhantes, e o Governador pode **reduzi-la** por razões socioeconômicas para contribuintes de pequena capacidade econômica. O atraso gera **multa escalonada de 5%, 10% e 20%**. O pagamento da taxa e das penalidades **não exclui** preços de serviços especiais nem penalidades de posturas.",
+  "tabelas": [],
+  "checklist": [
+   "O fato gerador da TLP é a utilização efetiva ou potencial de serviços de limpeza pública, prestados ou postos à disposição.",
+   "A destinação sanitária do lixo coletado integra os serviços de limpeza pública.",
+   "A retirada periódica de lixo abrange imóveis residenciais, comerciais e industriais.",
+   "Contribuinte é o proprietário, titular do domínio útil ou possuidor a qualquer título do imóvel.",
+   "A TLP tem periodicidade anual e acompanha o imóvel nas transmissões.",
+   "A taxa é calculada pela área do imóvel, com coeficientes aplicados ao valor da Unidade Padrão do DF.",
+   "Há acréscimo de até 100% para imóveis ocupados por hotéis, hospitais, bancos, fábricas, restaurantes, supermercados e semelhantes.",
+   "O Governador pode reduzir a taxa, por razões socioeconômicas, para contribuintes de pequena capacidade econômica.",
+   "A multa por atraso é escalonada em 5%, 10% e 20%, conforme o tempo de atraso.",
+   "O pagamento da taxa e das penalidades não exclui preços de serviços especiais nem penalidades de posturas."
+  ]
+ },
+ "11.1": {
+  "resumo": "A **Contribuição de Iluminação Pública (CIP)** foi instituída para custear a **iluminação pública** de vias e logradouros do Distrito Federal. **Contribuinte** é o proprietário, o titular do domínio útil ou o possuidor de unidade imobiliária em área servida. A **base de cálculo** é o **rateio do custo do serviço** entre os contribuintes, conforme o número de unidades imobiliárias servidas, e não o valor do consumo de energia elétrica. O rateio distingue as naturezas dos contribuintes (industrial, comercial, residencial) e é pago em **12 parcelas mensais** fixadas em ato do Poder Executivo. O custeio abrange a energia consumida e as despesas de administração, operação, manutenção, eficientização e ampliação do sistema. A cobrança é feita na **fatura de energia** pela concessionária; o CTN e a legislação tributária distrital se aplicam quanto a infrações e penalidades.",
+  "tabelas": [],
+  "checklist": [
+   "A CIP custeia a iluminação pública de vias e logradouros do DF.",
+   "Contribuinte: proprietário, titular do domínio útil ou possuidor de unidade imobiliária em área servida.",
+   "A base de cálculo é o rateio do custo do serviço, não o valor do consumo de energia elétrica.",
+   "O rateio é feito entre os contribuintes conforme o número de unidades imobiliárias servidas.",
+   "O rateio distingue as naturezas dos contribuintes; não há valor idêntico para industriais, comerciais e residenciais.",
+   "O pagamento se dá em 12 parcelas mensais fixadas em ato do Poder Executivo.",
+   "O custeio inclui energia consumida e despesas de administração, operação, manutenção, eficientização e ampliação do sistema.",
+   "A cobrança é feita na fatura de energia pela concessionária, e não em documento próprio do órgão fazendário.",
+   "O CTN e a legislação tributária distrital se aplicam à CIP quanto a infrações e penalidades."
+  ]
+ },
+ "11.2": {
+  "resumo": "O **Decreto nº 23.499/2002** regulamenta a CIP, instituída por **lei complementar distrital**, que incide sobre o serviço de iluminação pública prestado aos contribuintes em vias e logradouros do DF. O conceito de **serviços** abrange administração, operação, manutenção, **expansão, eficientização, modernização** e gestão da iluminação pública. A contribuição é **anual**, com **fato gerador em 1º de janeiro** de cada ano, e o recolhimento segue regras do decreto, em doze parcelas mensais fixadas em ato do Poder Executivo. A cobrança é feita na **fatura de energia elétrica** da concessionária. **Estados estrangeiros** são isentos para embaixadas, consulados e residências de agentes diplomáticos, desde que haja **reciprocidade** de tratamento ao Governo Brasileiro e seus funcionários, conforme as regras do regulamento do ICMS do DF, com efeitos desde 1º de janeiro de 2005.",
+  "tabelas": [],
+  "checklist": [
+   "A CIP é instituída por lei complementar distrital e incide sobre o serviço de iluminação pública em vias e logradouros do DF.",
+   "Os serviços incluem expansão, eficientização e modernização, além de manutenção e operação.",
+   "Administração, eficientização, modernização e gestão integram o conceito de serviços para a cobrança.",
+   "A CIP é anual, com fato gerador em 1º de janeiro de cada ano; não é mensal.",
+   "O rateio é pago em doze parcelas mensais fixadas em ato do Poder Executivo.",
+   "A isenção de estados estrangeiros (embaixadas, consulados e residências de agentes diplomáticos) exige reciprocidade de tratamento.",
+   "A isenção segue as regras do regulamento do ICMS do DF e produz efeitos desde 1º de janeiro de 2005.",
+   "A CIP é cobrada na fatura de energia da concessionária, sem vedação a essa inclusão."
+  ]
+ },
+ "12": {
+  "resumo": "A **contribuição de melhoria** é cobrada dos **proprietários de imóveis beneficiados** por obra pública, tendo como **limite total a despesa realizada**. Antes da cobrança, publicam-se **memorial descritivo, orçamento e zona beneficiada**, com prazo **não inferior a 30 dias** para impugnação, cujo ônus da prova cabe ao **impugnante**. A contribuição de cada imóvel resulta do **rateio** da parcela do custo da obra entre os imóveis da zona, conforme fatores individuais de valorização. No lançamento, o contribuinte é notificado do montante, da forma e dos prazos de pagamento e dos elementos do cálculo. Responde o proprietário ao tempo do lançamento, transmitindo-se a responsabilidade aos adquirentes ou sucessores a qualquer título. Há programa **ordinário** (obras preferenciais, por iniciativa da administração) e **extraordinário** (obra de menor interesse geral, pedida por **2/3 dos proprietários** interessados).",
+  "tabelas": [
+   {
+    "titulo": "Programas de obras",
+    "cab": [
+     "Aspecto",
+     "Ordinário",
+     "Extraordinário"
+    ],
+    "linhas": [
+     [
+      "Iniciativa",
+      "Administração",
+      "Pedido de 2/3 dos proprietários interessados"
+     ],
+     [
+      "Natureza da obra",
+      "Obras preferenciais",
+      "Obra de menor interesse geral"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A contribuição é cobrada dos proprietários de imóveis beneficiados por obra pública.",
+   "O limite total da cobrança é a despesa realizada.",
+   "Antes da cobrança publicam-se memorial, orçamento e zona beneficiada.",
+   "O prazo de impugnação não pode ser inferior a 30 dias.",
+   "Na impugnação, o ônus da prova cabe ao impugnante, e não à administração.",
+   "A contribuição de cada imóvel é o rateio da parcela do custo da obra conforme fatores individuais de valorização.",
+   "No lançamento o contribuinte é notificado do montante, da forma e dos prazos de pagamento e dos elementos do cálculo.",
+   "Responde o proprietário ao tempo do lançamento, e a responsabilidade se transmite a adquirentes ou sucessores a qualquer título.",
+   "No programa extraordinário, a obra exige pedido de 2/3 dos proprietários interessados.",
+   "No custo das obras não se computam despesas de estudo e administração, desapropriação e financiamento, inclusive juros."
+  ]
+ },
+ "13": {
+  "resumo": "A **LC 833/2011** permite parcelar créditos do DF, de natureza tributária e não tributária, inscritos ou não em **dívida ativa**, ajuizados ou por ajuizar, desde que vencidos. O prazo geral é de até **60 meses**. Créditos de ação fiscal com **sonegação, fraude ou conluio** também podem ser incluídos, mesmo com parcela inicial. O empresário com **recuperação judicial** deferida parcela em até **84 parcelas** mensais, a última correspondente ao saldo devedor remanescente, e o parcelamento só se considera deferido com o pagamento inicial. A concessão exige **pagamento inicial mínimo** do crédito consolidado e não libera as garantias, nem as do devedor nem as dos responsáveis. A parcela mínima é de **R$ 100,00**, ou **R$ 30,00** nos tributos diretos devidos por pessoa física. Três parcelas (consecutivas ou não) ou uma parcela com mais de 90 dias de atraso **cancelam** o parcelamento.",
+  "tabelas": [
+   {
+    "titulo": "Parcelamento geral x recuperação judicial",
+    "cab": [
+     "Aspecto",
+     "Parcelamento geral",
+     "Recuperação judicial"
+    ],
+    "linhas": [
+     [
+      "Número máximo de parcelas",
+      "Até 60 meses",
+      "Até 84 parcelas mensais, a última correspondente ao saldo devedor remanescente"
+     ],
+     [
+      "Quando se considera deferido",
+      "Com o cumprimento das exigências, incluindo o pagamento inicial mínimo",
+      "Só com o pagamento inicial, não com o simples protocolo do pedido"
+     ]
+    ]
+   },
+   {
+    "titulo": "Cancelamento e reparcelamento",
+    "cab": [
+     "Situação",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Causas de cancelamento",
+      "Três parcelas, consecutivas ou não, ou qualquer parcela com mais de 90 dias de atraso"
+     ],
+     [
+      "Efeito do cancelamento",
+      "O saldo segue para cobrança ou inscrição em dívida ativa"
+     ],
+     [
+      "Reparcelamento",
+      "Até dois, com entrada mínima de 10% no primeiro e 25% no segundo"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Podem ser parcelados créditos do DF vencidos, inscritos ou não em dívida ativa, ajuizados ou por ajuizar.",
+   "O prazo geral de parcelamento é de até 60 meses.",
+   "Crédito de ação fiscal com sonegação, fraude ou conluio pode ser incluído no parcelamento, mesmo com parcela inicial.",
+   "Empresário com recuperação judicial deferida parcela em até 84 parcelas mensais, a última correspondente ao saldo devedor remanescente.",
+   "O parcelamento da recuperação judicial só se considera deferido com o pagamento inicial, não com o protocolo do pedido.",
+   "A concessão do parcelamento não libera as garantias, nem as do devedor nem as dos responsáveis.",
+   "A parcela mínima é de R$ 100,00, podendo ser de R$ 30,00 nos tributos diretos devidos por pessoa física.",
+   "Três parcelas (consecutivas ou não) ou uma parcela com mais de 90 dias de atraso cancelam o parcelamento; são admitidos até dois reparcelamentos, com entrada de 10% e 25%."
+  ]
+ },
+ "14": {
+  "resumo": "A **LC 435/2001** manda atualizar os valores em moeda corrente da legislação distrital pelo **INPC/IBGE**, em **1º de janeiro** de cada ano. Usa-se a variação acumulada do INPC nos **doze meses até novembro**, inclusive, do ano anterior. Quem divulga essa variação é o **Secretário de Fazenda e Planejamento**, não o Presidente do IBGE. Se o INPC deixar de existir, o Secretário pode substituí-lo por outro índice, e a atualização não fica suspensa. Valores em UPDF e UFIR entram na atualização se tiverem sido convertidos em moeda corrente à época da extinção. O tributo vencido sofre **multa de mora de 10%**, reduzida a **5%** se pago em até 30 dias corridos. Os **juros de mora** seguem a **SELIC**. As mesmas regras de multa e juros valem para os créditos vencidos de natureza não tributária, sem espaço para fixação contratual.",
+  "tabelas": [
+   {
+    "titulo": "Multa e juros de mora x restituição/compensação",
+    "cab": [
+     "Situação",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Multa de mora (tributo vencido)",
+      "10%, reduzida para 5% se pago até 30 dias corridos após o vencimento"
+     ],
+     [
+      "Prazo de 30 dias termina em dia não útil",
+      "A multa de 5% vale até o primeiro dia útil seguinte"
+     ],
+     [
+      "Juros de mora",
+      "SELIC acumulada mensalmente, do primeiro dia do mês seguinte ao vencimento até o mês anterior ao pagamento, mais 1% no mês do pagamento"
+     ],
+     [
+      "Restituição ou compensação",
+      "SELIC acumulada desde o mês seguinte ao recolhimento indevido, mais 1% no mês da restituição ou compensação"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Os valores em moeda corrente da legislação distrital são atualizados anualmente pelo INPC/IBGE, em 1º de janeiro.",
+   "A atualização usa a variação acumulada do INPC nos doze meses até novembro, inclusive, do ano anterior.",
+   "A variação acumulada do INPC é divulgada pelo Secretário de Fazenda e Planejamento, não pelo Presidente do IBGE.",
+   "Valores em UPDF e UFIR entram na atualização se tiverem sido convertidos em moeda corrente à época da extinção.",
+   "Sem o INPC, o Secretário pode substituí-lo por outro índice, e a atualização não fica suspensa.",
+   "A multa de mora é de 10%, reduzida para 5% se o pagamento ocorrer em até 30 dias corridos após o vencimento.",
+   "Se o prazo de 30 dias termina em dia não útil, a multa de 5% vale até o primeiro dia útil seguinte.",
+   "Aos créditos vencidos de natureza não tributária aplicam-se as mesmas regras de multa e juros dos tributos distritais, não valendo fixação contratual."
+  ]
+ },
+ "15": {
+  "resumo": "A **LC 24/1975** diz que a concessão e a revogação de isenções de ICMS dependem de **convênios** celebrados no **CONFAZ**. A regra vale também para redução de base de cálculo e crédito presumido. A reunião exige a presença da **maioria das Unidades da Federação**, sob a presidência de representante do Governo federal, e todos os Estados e o DF são convocados. A **concessão** exige decisão **unânime** dos Estados representados, e a **revogação** exige **quatro quintos** dos representantes presentes. Publicado o convênio no **Diário Oficial da União**, cada Executivo tem **15 dias** para publicar decreto ratificando ou não, e o silêncio vale como **ratificação tácita**. Os convênios entram em vigor, salvo disposição em contrário, no **trigésimo dia** após a publicação da ratificação ou rejeição. O descumprimento das regras gera, cumulativamente, **nulidade do ato** e **exigibilidade do imposto**.",
+  "tabelas": [
+   {
+    "titulo": "Quórum: concessão x revogação",
+    "cab": [
+     "Ato",
+     "Quórum de decisão"
+    ],
+    "linhas": [
+     [
+      "Concessão de benefício",
+      "Decisão unânime dos Estados representados"
+     ],
+     [
+      "Revogação total ou parcial",
+      "Quatro quintos dos representantes presentes, sem exigir unanimidade"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A concessão e a revogação de isenções de ICMS dependem de convênios, o que vale também para redução de base de cálculo e crédito presumido.",
+   "A concessão de benefício exige decisão unânime dos Estados representados.",
+   "A revogação exige quatro quintos dos representantes presentes, não unanimidade.",
+   "A reunião exige presença da maioria das Unidades da Federação, sob presidência de representante do Governo federal, com convocação de todos os Estados e do DF.",
+   "Publicado o convênio no DOU, cada Executivo tem 15 dias para publicar decreto ratificando ou não, e o silêncio vale como ratificação tácita.",
+   "O convênio só vale após ratificação, expressa ou tácita (esta se houver previsão legal estadual), e não tem vigência imediata.",
+   "Salvo disposição em contrário, os convênios entram em vigor no trigésimo dia após a publicação da ratificação ou rejeição, e os ratificados obrigam também quem, convocado, não compareceu.",
+   "O descumprimento das regras gera cumulativamente a nulidade do ato e a exigibilidade do imposto."
+  ]
+ },
+ "16": {
+  "resumo": "A **LC 160/2017** permite a **convalidação** dos benefícios fiscais de ICMS instituídos sem prévio convênio, mediante **convênio** aprovado por **2/3 das unidades federadas e 1/3 de cada uma das cinco regiões**. Estados e DF podem deliberar a **remissão** de créditos, constituídos ou não, de benefícios cuja lei estadual tenha sido publicada até o início dos efeitos da LC. A convalidação com remissão afasta as sanções **retroativamente à concessão original**, mas são **vedadas restituição, compensação e crédito extemporâneo**. Quem não cumpriu **publicação, registro e depósito** não é alcançado e deve revogar os atos concessivos. O ente pode revogar ou reduzir o ato concessivo antes do fim da fruição, sem resultar em benefício maior que o anterior. A adesão a benefícios de outra unidade só vale para a **mesma região**.",
+  "tabelas": [
+   {
+    "titulo": "Quórum do convênio e efeitos da remissão",
+    "cab": [
+     "Ponto",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Quórum de aprovação",
+      "2/3 das unidades federadas e 1/3 de cada uma das cinco regiões (não 3/4)"
+     ],
+     [
+      "Efeito sobre sanções",
+      "Afastadas retroativamente à concessão original, não só a partir da convalidação"
+     ],
+     [
+      "Restituição de tributo pago",
+      "Vedada"
+     ],
+     [
+      "Compensação e crédito extemporâneo",
+      "Vedados"
+     ],
+     [
+      "Prazo de fruição (agropecuária e industrial)",
+      "Até 31 de dezembro do décimo quinto ano (não oitavo)"
+     ],
+     [
+      "Adesão a benefícios de outra UF",
+      "Somente da mesma região"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O convênio de remissão e reinstituição exige 2/3 das unidades federadas e 1/3 de cada uma das cinco regiões.",
+   "A exigência de quórum não é de 3/4.",
+   "A convalidação com remissão afasta as sanções retroativamente à concessão original.",
+   "Remissão e não constituição de créditos vedam restituição, compensação e crédito extemporâneo.",
+   "Quem não cumpriu publicação, registro e depósito não é alcançado pela convalidação e deve revogar os atos concessivos.",
+   "Benefícios para atividades agropecuária e industrial podem ter fruição até 31 de dezembro do décimo quinto ano.",
+   "O ente pode revogar ou reduzir o ato concessivo antes do fim da fruição, sem gerar benefício maior que o anterior.",
+   "A adesão a benefícios de outra unidade federada só vale para a mesma região.",
+   "Os impedimentos da LRF só se aplicam após acolhimento, pelo Ministro da Fazenda, de representação de Governador de Estado ou do DF."
+  ],
+  "__nota": "checklist com 9 itens por engano; ver abaixo"
+ },
+ "17": {
+  "resumo": "A **Lei Distrital 6.225/2018** concede **remissão** do ICMS sobre créditos, constituídos ou não, de benefícios instituídos por legislação distrital publicada até **8 de agosto de 2017** sem prévio convênio. Exige-se **desistência** de ações, embargos, impugnações, defesas e recursos administrativos, com **renúncia ao direito**, quitação de custas e despesas e renúncia do advogado aos honorários de sucumbência do DF. Não alcança contribuintes definitivamente excluídos do benefício que deixaram de recolher o imposto ou se apropriaram de créditos com base nele, e não gera restituição de juros ou emolumentos já recolhidos. A remissão incide sobre o imposto incentivado apurado até **15/12/2017**. Os benefícios do anexo vigentes em 8/8/2017 são **reinstituídos com ressalvas**, ajustando-se prazos que excedam o limite. Tudo depende do cumprimento pelo DF das exigências da lei complementar federal, e reinstituição e alterações são informadas à Secretaria Executiva do Confaz até o último dia útil do mês seguinte à publicação.",
+  "tabelas": [],
+  "checklist": [
+   "A remissão alcança créditos, constituídos ou não, de benefícios instituídos por legislação distrital publicada até 8 de agosto de 2017 sem convênio prévio.",
+   "A remissão exige desistência de ações e embargos, com renúncia ao direito, e quitação de custas e despesas processuais.",
+   "Exige-se também desistir de impugnações, defesas e recursos administrativos e renunciar aos honorários de sucumbência do DF.",
+   "A remissão não se aplica a contribuintes definitivamente excluídos do benefício que não recolheram o imposto ou se apropriaram de créditos com base nele.",
+   "A remissão não implica restituição de juros ou emolumentos já recolhidos.",
+   "A remissão incide sobre o imposto incentivado apurado até 15/12/2017.",
+   "Os benefícios do anexo vigentes em 8/8/2017 são reinstituídos com ressalvas, e não todos sem exceção.",
+   "O Executivo pode aderir a benefícios de unidade da mesma região sem reduzir seu alcance, vedada a relocalização de estabelecimento."
+  ]
+ },
+ "18": {
+  "resumo": "O **Decreto 39.753/2019** formaliza a adesão do DF a benefício fiscal de **Goiás**, com base na **LC 160/2017** e no **Convênio ICMS 190/2017**. Os benefícios aderidos **não podem ser ampliados nem reduzidos**, e a adesão não abrange o adicional destinado ao **Fundo de Combate e Erradicação da Pobreza**. Os **créditos outorgados** incidem sobre a base de cálculo e compensam o ICMS da saída interestadual para comercialização (atacadista: 3%), não alcançam petróleo, combustíveis, lubrificantes e energia elétrica, e não se cumulam com EMPREGA-DF, Financiamento Especial e IDEAS, cabendo opção pelo mais favorável. O pedido vai à Subsecretaria da Receita pelo sítio da Secretaria de Fazenda, com certificado digital, por interessado estabelecido no DF. O estabelecimento irregular é notificado a sanear em **30 dias improrrogáveis**.",
+  "tabelas": [
+   {
+    "titulo": "Crédito outorgado: pontos de atenção",
+    "cab": [
+     "Tema",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Incidência",
+      "Sobre a base de cálculo; compensa o ICMS da saída interestadual para comercialização"
+     ],
+     [
+      "Atacadista",
+      "3%"
+     ],
+     [
+      "Exclusões",
+      "Petróleo, combustível, lubrificante e energia elétrica"
+     ],
+     [
+      "Cumulação",
+      "Vedada com EMPREGA-DF, Financiamento Especial e IDEAS; opção pelo mais favorável"
+     ],
+     [
+      "Alteração do benefício",
+      "Não pode ser ampliado nem reduzido"
+     ],
+     [
+      "FECP",
+      "Adicional não abrangido pela adesão"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O DF aderiu por decreto a benefício fiscal de Goiás, com base na LC 160/2017 e no Convênio ICMS 190/2017.",
+   "Os benefícios aderidos não podem ser ampliados nem reduzidos.",
+   "A adesão não abrange o adicional destinado ao Fundo de Combate e Erradicação da Pobreza.",
+   "O crédito outorgado incide sobre a base de cálculo e compensa o ICMS da saída interestadual para comercialização; o atacadista tem 3%.",
+   "O crédito outorgado não alcança petróleo, combustível, lubrificante e energia elétrica.",
+   "O crédito outorgado não é cumulativo com EMPREGA-DF, Financiamento Especial e IDEAS, com opção pelo mais favorável.",
+   "O pedido vai à Subsecretaria da Receita pelo sítio da Secretaria de Fazenda, com certificado digital, e o interessado deve estar estabelecido no DF.",
+   "O estabelecimento irregular tem 30 dias improrrogáveis para sanear; regularizando antes do termo de cassação, mantém o benefício."
+  ]
+ },
+ "19": {
+  "resumo": "O Decreto 39.803/2019 trata do **EMPREGA-DF**, programa que visa ampliar ou manter postos de trabalho e estimular a parceria entre empresas e universidades em pesquisa e tecnologia. O DF aderiu a benefícios de **Mato Grosso do Sul** (lei complementar de 2001 e lei de 2011) e a decreto daquele Estado, para **importações do exterior**. O **PROIMP-DF** tem natureza e instrumento de disciplina próprios. Não é ato conjunto de Secretários nem programa complementar ao EMPREGA-DF. A **carta de intenções** vai à Secretaria Executiva da Fazenda, a quem cabe o juízo de admissibilidade. Admitida a carta, os documentos complementares são entregues à Secretaria de Desenvolvimento Econômico no prazo do decreto (que não é de 60 dias).",
+  "tabelas": [
+   {
+    "titulo": "Pontos de atenção do EMPREGA-DF",
+    "cab": [
+     "Tema",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Carta de intenções",
+      "Vai à Secretaria Executiva da Fazenda, que faz o juízo de admissibilidade"
+     ],
+     [
+      "Documentos complementares",
+      "Entregues à Secretaria de Desenvolvimento Econômico, após a admissão da carta, no prazo do decreto"
+     ],
+     [
+      "Embalagem",
+      "Só a que altera a apresentação do produto é industrialização; a embalagem apenas para transporte não é"
+     ],
+     [
+      "Reativação de unidade paralisada",
+      "Exige laudo técnico prévio de técnicos credenciados, comprovando a suspensão dos fatores da paralisação"
+     ],
+     [
+      "Arrendatária ou locatária",
+      "Frui o benefício só pelo restante do prazo da arrendante ou locadora"
+     ],
+     [
+      "Interesse prioritário",
+      "Exige mão de obra local em percentual da folha superior a 50%"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O EMPREGA-DF visa ampliar ou manter postos de trabalho e estimular a parceria entre empresas e universidades em pesquisa e tecnologia.",
+   "O DF aderiu a benefícios de Mato Grosso do Sul (lei complementar de 2001 e lei de 2011) e a decreto desse Estado, para importações do exterior.",
+   "O PROIMP-DF tem natureza e instrumento de disciplina próprios; não é ato conjunto de Secretários nem programa complementar ao EMPREGA-DF.",
+   "A carta de intenções é dirigida à Secretaria Executiva da Fazenda, que faz o juízo de admissibilidade.",
+   "Os documentos complementares são entregues à Secretaria de Desenvolvimento Econômico no prazo do decreto, e esse prazo não é de 60 dias.",
+   "Embalagem apenas para transporte não é industrialização; conta a que altera a apresentação do produto.",
+   "A reativação de unidade paralisada exige laudo técnico prévio de técnicos credenciados, comprovando a suspensão dos fatores da paralisação.",
+   "Em energia, gás e telecomunicações, o incentivo alcança a aquisição de ativo fixo, mas não incide sobre a circulação de energia e gás nem sobre serviços de telecomunicações."
+  ]
+ },
+ "20": {
+  "resumo": "O Decreto 39.828/2019 dispõe sobre a adesão do DF a benefícios fiscais de **Goiás** e **Mato Grosso**, em atendimento à **LC 160/2017** e ao **Convênio ICMS 190/2017**. O Convênio veda a **ampliação** dos benefícios aderidos e permite a **redução**. Entre as isenções estão a saída de bertalha, flores comestíveis e frutas frescas (exceto importadas), em estado natural e sem industrialização, e a saída interna de gado entre produtores agropecuários. A isenção na importação de trator agrícola e colheitadeira de algodão depende da inexistência de similar nacional. O decreto produz efeitos desde a publicação.",
+  "tabelas": [
+   {
+    "titulo": "Isenções tratadas no decreto e suas condições",
+    "cab": [
+     "Benefício",
+     "Condição ou característica"
+    ],
+    "linhas": [
+     [
+      "Bertalha, flores comestíveis e frutas frescas",
+      "Exceto importadas; em estado natural e sem industrialização"
+     ],
+     [
+      "Gado entre produtores agropecuários",
+      "Saída interna, para cria, recria e engorda, com nota fiscal e documentos de controle"
+     ],
+     [
+      "Trator agrícola e colheitadeira de algodão (importação)",
+      "Depende da inexistência de similar nacional"
+     ],
+     [
+      "Animal silvestre ou exótico reproduzido",
+      "Exige criatório no DF autorizado por IBRAM e IBAMA"
+     ],
+     [
+      "Peixes, carnes e partes; carne e pele de jacaré",
+      "Criados em cativeiro no DF"
+     ],
+     [
+      "Sucessivas saídas internas de animais",
+      "Entre estabelecimentos autorizados a criar o animal ou a realizar etapa de seu ciclo biológico"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O decreto trata da adesão do DF a benefícios de Goiás e Mato Grosso, em atendimento à LC 160/2017 e ao Convênio ICMS 190/2017.",
+   "O Convênio ICMS 190/2017 veda a ampliação dos benefícios aderidos e permite a redução.",
+   "Está isenta a saída de bertalha, flores comestíveis e frutas frescas, exceto importadas, em estado natural e sem industrialização.",
+   "A isenção na saída interna de gado entre produtores agropecuários vale para cria, recria e engorda, com nota fiscal e documentos de controle.",
+   "A isenção na importação de trator agrícola e colheitadeira de algodão depende de inexistência de similar nacional.",
+   "A isenção na saída de animal silvestre ou exótico reproduzido exige criatório no DF autorizado por IBRAM e IBAMA.",
+   "A exigência de adimplência do remetente não alcança o ICMS com exigibilidade suspensa.",
+   "O decreto produz efeitos desde a publicação, sem prazo posterior; a isenção abrange também peixes de cativeiro no DF, suas carnes e partes, e a carne e a pele de jacaré criado em cativeiro no DF."
+  ]
+ },
+ "21": {
+  "resumo": "A **LC 123/2006** estabelece o tratamento diferenciado a **ME** e **EPP**. Suas regras, exceto as de tributos e contribuições, valem para ME e EPP mesmo fora do Simples Nacional. O **empresário individual** pode ser enquadrado como ME ou EPP se a receita bruta anual respeitar os limites legais. A EPP aufere receita bruta superior ao limite da microempresa e igual ou inferior ao seu limite próprio. No início de atividade no ano, o limite é proporcional aos meses de funcionamento, desconsideradas as frações de meses. ME e EPP têm tratamento simplificado, mas não são dispensadas de registro. Não recebe o tratamento diferenciado a sociedade com **pessoa jurídica no capital**, e também é vedado o ingresso no Simples Nacional de EPP cujo capital tenha participação de outra pessoa jurídica. O Simples dá tratamento favorecido a impostos, como o ICMS, e não a taxas.",
+  "tabelas": [
+   {
+    "titulo": "Pode x não pode no tratamento diferenciado e no Simples Nacional",
+    "cab": [
+     "Situação",
+     "Consequência"
+    ],
+    "linhas": [
+     [
+      "Sócio domiciliado no exterior",
+      "Veda o Simples Nacional"
+     ],
+     [
+      "Apuração da alíquota pela receita de 24 meses",
+      "Não é vedação ao Simples"
+     ],
+     [
+      "Pessoa jurídica no capital",
+      "Sem tratamento diferenciado de ME e EPP; vedado o ingresso da EPP no Simples"
+     ],
+     [
+      "Participação da microempresa em cooperativa de crédito",
+      "Lícita; não gera exclusão do Simples"
+     ],
+     [
+      "Representante no Brasil de pessoa jurídica com sede no exterior",
+      "Vedado o tratamento diferenciado, mesmo cumpridas as demais exigências"
+     ],
+     [
+      "Empresário individual",
+      "Pode ser ME ou EPP, se a receita bruta anual respeitar os limites"
+     ]
+    ]
+   },
+   {
+    "titulo": "ME x EPP",
+    "cab": [
+     "Porte",
+     "Receita bruta"
+    ],
+    "linhas": [
+     [
+      "Microempresa",
+      "Dentro do limite da microempresa"
+     ],
+     [
+      "Empresa de pequeno porte",
+      "Superior ao limite da ME e igual ou inferior ao limite próprio da EPP"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "As regras da lei, exceto as de tributos e contribuições, valem para ME e EPP mesmo fora do Simples Nacional, e não só para optantes.",
+   "Sócio domiciliado no exterior veda o Simples Nacional; apurar a alíquota pela receita de 24 meses não veda.",
+   "O empresário individual pode ser enquadrado como ME ou EPP se a receita bruta anual respeitar os limites legais.",
+   "ME e EPP têm tratamento diferenciado e simplificado, mas não são dispensadas de registro.",
+   "No início de atividade no ano, o limite é proporcional aos meses de funcionamento, desconsideradas as frações de meses.",
+   "Sociedade com pessoa jurídica no capital não recebe o tratamento diferenciado de ME e EPP, e a EPP com capital participado por outra pessoa jurídica não pode ingressar no Simples Nacional.",
+   "O Simples favorece impostos estaduais, como o ICMS; as taxas federais ficam fora do recolhimento unificado.",
+   "O desenquadramento de ME ou EPP não implica denúncia, alteração ou rescisão dos contratos anteriores."
+  ]
+ },
+ "22.1": {
+  "resumo": "A LC distrital nº 53/1997 trata do **ECF** (Equipamento Emissor de Cupom Fiscal) e do **PróECF**. Varejistas (venda ou revenda de bens a varejo) e prestadores de serviços são obrigados ao uso do ECF; outro meio de emissão, inclusive o manual, só com **expressa autorização** da Secretaria de Fazenda. Equipamento não autorizado é apreendido sempre, mesmo sem indício de fraude, e a vistoria sem indícios afasta a apreensão. O PróECF concede **crédito presumido do ICMS** (com percentual próprio) e, ao contribuinte exclusivo de ISS, compensação com o imposto devido em até **82%** da aquisição, aproveitada em até **24 meses**, a partir do mês seguinte ao da utilização do equipamento. A alienação em menos de dois anos gera estorno dos créditos, e há perda do benefício em hipóteses de infração.",
+  "tabelas": [
+   {
+    "titulo": "Benefício do PróECF: ICMS x ISS",
+    "cab": [
+     "Aspecto",
+     "Contribuinte de ICMS",
+     "Contribuinte exclusivo de ISS"
+    ],
+    "linhas": [
+     [
+      "Forma do benefício",
+      "Crédito presumido do ICMS",
+      "Compensação com o imposto devido"
+     ],
+     [
+      "Percentual",
+      "Percentual próprio (não é o limite de até 82%)",
+      "Até 82% do valor da aquisição"
+     ],
+     [
+      "Prazo de aproveitamento",
+      "Até 24 meses, do mês seguinte ao da utilização do equipamento",
+      "Até 24 meses, do mês seguinte ao da utilização do equipamento"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Varejistas e prestadores de serviços são obrigados ao uso de ECF.",
+   "Outro meio de emissão, inclusive o manual, exige autorização expressa da Secretaria de Fazenda.",
+   "Equipamento não autorizado é apreendido sempre, mesmo sem indício de fraude.",
+   "Vistoria sem indícios afasta a apreensão.",
+   "No roubo ou furto do ECF, o contribuinte mantém o benefício do PróECF para novo equipamento.",
+   "O crédito presumido do ICMS tem percentual próprio; o limite de até 82% refere-se ao ISS.",
+   "Alienação do equipamento em menos de dois anos gera estorno dos créditos; não é vedada a atualização monetária.",
+   "Perde o PróECF quem usa ECF com lacre rompido, não emite cupom ou recolhe imposto a menor.",
+   "Os efeitos do PróECF cessam em 120 dias, prazo que admite prorrogação."
+  ]
+ },
+ "22.2": {
+  "resumo": "O Ajuste SINIEF nº 07/2005 disciplina a **NF-e**, documento emitido e armazenado eletronicamente. Ela só vale como documento fiscal após **transmissão** à administração tributária e **Autorização de Uso**. A transmissão ocorre via Internet, com protocolo de segurança ou criptografia, por software desenvolvido ou adquirido pelo contribuinte. A análise prévia cabe à administração da unidade federada do **emitente** e confere regularidade fiscal, credenciamento, assinatura, integridade, leiaute e numeração. A Autorização de Uso não implica validação das informações, de modo que a idoneidade pode ser desconsiderada depois, em caso de dolo, fraude, simulação ou erro que permita falta de pagamento ou vantagem indevida.",
+  "tabelas": [
+   {
+    "titulo": "Rejeição x Denegação",
+    "cab": [
+     "Aspecto",
+     "Rejeição",
+     "Denegação da Autorização de Uso"
+    ],
+    "linhas": [
+     [
+      "Causas",
+      "Duplicidade de número; falha de autoria ou integridade",
+      "Irregularidade fiscal (e também falha de assinatura, conforme regra de estudo)"
+     ],
+     [
+      "Autorização",
+      "Não há autorização",
+      "Autorização de Uso denegada"
+     ],
+     [
+      "Saneamento",
+      "Pode sanar a falha e transmitir novamente o arquivo",
+      "Não é possível sanar e pedir nova autorização com a mesma numeração"
+     ],
+     [
+      "Arquivo",
+      "Arquivo digital rejeitado",
+      "Fica arquivado na administração para consulta, identificado como Denegada a Autorização de Uso; o protocolo informa o motivo"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A NF-e só vale como documento fiscal após transmissão e Autorização de Uso.",
+   "NF-e formalmente regular, mas com dolo, fraude, simulação ou erro que permita falta de pagamento ou vantagem indevida, não é idônea.",
+   "A Autorização de Uso não impede a desconsideração posterior da idoneidade.",
+   "A Autorização de Uso não implica validação das informações da NF-e.",
+   "A transmissão é via Internet, com protocolo de segurança ou criptografia.",
+   "A análise prévia cabe à administração da unidade federada do emitente, não do destinatário.",
+   "A análise prévia verifica regularidade fiscal, credenciamento, assinatura, integridade, leiaute (Ato COTEPE) e numeração.",
+   "Rejeitado o arquivo, o interessado pode sanar a falha e transmitir novamente.",
+   "Na denegação, é vedado sanar e reutilizar a mesma numeração."
+  ]
+ },
+ "22.3": {
+  "resumo": "O Decreto distrital nº 26.529/2006 e a Portaria SEF nº 210/2006 tratam do **livro fiscal eletrônico**: contribuintes de ICMS e ISS escrituram os livros em **arquivo digital** conforme o Manual de Orientação de Leiaute Fiscal do Ato COTEPE. O arquivo é enviado pela Internet e é a escrituração do contribuinte para todos os fins, sem impressão em papel. Após a transmissão, mantém-se cópia de segurança autêntica e segura durante o prazo de decadência do imposto. Há dispensas, como o Simples Nacional iniciado no ano (com regra própria se ultrapassar o limite) e a paralisação temporária. A receita bruta considera o total dos estabelecimentos.",
+  "tabelas": [
+   {
+    "titulo": "Obrigação x dispensa do livro fiscal eletrônico",
+    "cab": [
+     "Situação",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Contribuinte de ICMS e ISS",
+      "Escritura livros em arquivo digital (leiaute do Ato COTEPE)"
+     ],
+     [
+      "Simples Nacional que iniciou atividades no ano",
+      "Dispensado, com regra própria se ultrapassar o limite"
+     ],
+     [
+      "Paralisação temporária",
+      "Dispensado"
+     ],
+     [
+      "Ultrapassou o limite do MEI",
+      "Escritura a partir de janeiro do ano, ou do mês de início da atividade; 90 dias, do primeiro dia do mês seguinte, para cumprir os meses anteriores"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Contribuinte de ICMS e ISS escritura livros em arquivo digital conforme o Manual de Orientação de Leiaute Fiscal do Ato COTEPE.",
+   "Simples Nacional iniciado no ano é dispensado do livro fiscal eletrônico, com regra própria se ultrapassar o limite.",
+   "Contribuinte em paralisação temporária é dispensado do livro fiscal eletrônico.",
+   "A receita bruta considera o total dos estabelecimentos, não apenas os do DF.",
+   "Ao ultrapassar o limite do MEI, escritura-se desde janeiro do ano ou do mês de início da atividade.",
+   "Quem ultrapassa o limite do MEI tem 90 dias, do primeiro dia do mês seguinte, para cumprir os meses anteriores.",
+   "O arquivo digital é a escrituração para todos os fins, sem impressão em papel.",
+   "O arquivo é enviado pela Internet, não exclusivamente em Agência de Atendimento.",
+   "Após a transmissão, mantém-se cópia de segurança durante o prazo de decadência do imposto.",
+   "Escrituração manuscrita ou impressa, mesmo autenticada pela repartição, não substitui o arquivo digital."
+  ]
+ },
+ "22.4": {
+  "resumo": "A **Lei nº 9.784/1999** disciplina o **processo administrativo federal** e, por força da Lei Distrital nº 2.834/2001, é aplicada no Distrito Federal. Alcança os órgãos dos Poderes **Legislativo e Judiciário** da União quando exercem **função administrativa**. Na administração, exige-se atuação conforme **fins de interesse geral**, sendo **vedada a renúncia total ou parcial de poderes ou competências, salvo autorização em lei**. A **nova interpretação** da norma administrativa **não retroage**, nem mesmo em benefício da Administração. O administrado pode ser assistido por **advogado de forma facultativa**, salvo se a lei exigir representação, e tem deveres de **verdade, lealdade, urbanidade e boa-fé**. O requerimento inicial é em regra **escrito**, admitida **solicitação oral** quando a norma permitir. É **vedada a recusa imotivada** de recebimento de documentos, e o servidor deve orientar o interessado a suprir falhas. A **decisão de recursos administrativos não pode ser delegada**, e a decisão por delegação menciona essa qualidade e considera-se editada pelo **delegado**.",
+  "tabelas": [
+   {
+    "titulo": "Conceitos legais: autoridade x entidade",
+    "cab": [
+     "Conceito",
+     "Definição"
+    ],
+    "linhas": [
+     [
+      "Autoridade",
+      "Servidor ou agente público dotado de **poder de decisão**"
+     ],
+     [
+      "Entidade",
+      "Unidade de atuação dotada de **personalidade jurídica**"
+     ]
+    ]
+   },
+   {
+    "titulo": "Delegação de competência: regra x vedação",
+    "cab": [
+     "Aspecto",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Matérias em geral",
+      "Delegação permitida"
+     ],
+     [
+      "Decisão de recursos administrativos",
+      "**Não pode** ser delegada, ainda que o ato seja publicado e fixe limites"
+     ],
+     [
+      "Autoria da decisão por delegação",
+      "Menciona a qualidade de delegada e considera-se editada pelo **delegado**"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A Lei 9.784/1999 alcança Legislativo e Judiciário da União quando exercem função administrativa.",
+   "Autoridade é o servidor ou agente com poder de decisão; entidade é a unidade com personalidade jurídica.",
+   "A atuação administrativa exige atendimento a fins de interesse geral, vedada a renúncia de poderes ou competências, salvo autorização em lei.",
+   "Nova interpretação da norma administrativa não retroage, nem em benefício da Administração.",
+   "A assistência por advogado é facultativa, salvo quando a lei tornar obrigatória a representação.",
+   "São deveres do administrado: verdade, lealdade, urbanidade, boa-fé, não agir de modo temerário e colaborar com o esclarecimento dos fatos.",
+   "O requerimento inicial é em regra escrito, mas a solicitação oral é admitida quando a norma permitir.",
+   "É vedada a recusa imotivada de recebimento de documentos, e o servidor deve orientar o interessado sobre o suprimento de falhas.",
+   "A decisão de recursos administrativos não pode ser delegada; a decisão por delegação considera-se editada pelo delegado."
+  ]
+ }
+}
