@@ -3316,3 +3316,10 @@ body:not(.theme-light) .busca-geral-li:hover, body:not(.theme-light) .busca-gera
 .aped-corpo th{ background:#dfe8f5; }
 
 .aped-leit{ display:flex; flex-wrap:wrap; gap:6px; padding:8px 12px; border-bottom:1px solid rgba(128,128,128,.35); } .aped-leit[hidden], .aped-barra[hidden]{ display:none; }
+
+/* sumário e legenda dos níveis no editor: mesmas cores e faixas do PDF */
+.aped-corpo .aped-sum{ margin:6px 0 10px; } .aped-corpo .aped-capit{ margin:10px 0 3px; font-weight:700; font-size:15px; color:#1d3f6e; }
+.aped-corpo .aped-lin{ padding:4px 10px; border-left:4px solid #999; font-size:13px; margin:0; } .aped-corpo .aped-lin a{ color:#1d3f6e; }
+.aped-corpo .aped-lin.aped-n1, .aped-corpo table.aped-leg .aped-n1{ background:#fde2e0; border-left-color:#d9534f; } .aped-corpo .aped-lin.aped-n2, .aped-corpo table.aped-leg .aped-n2{ background:#fff3c4; border-left-color:#e0a800; }
+.aped-corpo .aped-lin.aped-n3, .aped-corpo table.aped-leg .aped-n3{ background:#dff1e3; border-left-color:#2e9e5b; } .aped-corpo .aped-lin.aped-n4, .aped-corpo table.aped-leg .aped-n4{ background:#e8eaed; border-left-color:#8a93a0; }
+.aped-corpo table.aped-leg th, .aped-corpo table.aped-leg td{ color:#1a1a1a; border:1px solid #c9d2dc; padding:5px 9px; }
