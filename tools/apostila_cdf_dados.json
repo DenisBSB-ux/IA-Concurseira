@@ -1,0 +1,69 @@
+{
+ "1": {
+  "resumo": "A **RIDE** (Região Integrada de Desenvolvimento do Distrito Federal e **Entorno**) é criada por lei complementar federal (LC 94) para articular a ação administrativa da União, de Goiás, de Minas Gerais e do DF. Ela é formada pelo DF, por municípios goianos e por quatro municípios mineiros (Arinos, Buritis, Cabeceira Grande e Unaí). Os municípios que surgirem do desmembramento de município integrante passam a compor a RIDE automaticamente. Têm interesse da RIDE os **serviços públicos comuns** ao DF, aos estados e aos municípios, especialmente infraestrutura e **geração de empregos**. O COARIDE coordena as ações, aprova e supervisiona planos e projetos, e harmoniza os programas da RIDE com os planos regionais de desenvolvimento. O financiamento é compartilhado: recursos orçamentários da União, do DF, de Goiás, de Minas Gerais e dos municípios, além de operações de crédito internas e externas. Quanto ao DF, a CF (art. 32) veda sua divisão em municípios e o rege por lei orgânica, com as competências legislativas de estados e municípios. Outros fatos do DF: clima tropical semiúmido, com verão úmido de outubro a abril e inverno seco de maio a setembro; Ceilândia é a RA mais populosa; e a Missão Cruls (1892) demarcou o Quadrilátero Cruls, de 14.400 km².",
+  "tabelas": [
+   {
+    "titulo": "RIDE: instrumentos e conteúdo",
+    "cab": [
+     "Dispositivo",
+     "Conteúdo essencial"
+    ],
+    "linhas": [
+     [
+      "LC 94, art. 1º",
+      "Autoriza a criar a RIDE para articular União, Goiás, Minas Gerais e DF; municípios desmembrados entram automaticamente"
+     ],
+     [
+      "LC 94, art. 3º",
+      "Interesse da RIDE: serviços públicos comuns, especialmente infraestrutura e geração de empregos"
+     ],
+     [
+      "LC 94, art. 4º",
+      "Programa Especial de Desenvolvimento do Entorno, com normas unificadas por convênio (tarifas, crédito, incentivos fiscais temporários)"
+     ],
+     [
+      "LC 94, art. 5º",
+      "Financiamento: recursos orçamentários da União, do DF, dos estados e dos municípios, mais operações de crédito"
+     ],
+     [
+      "Decreto 7.469, art. 3º",
+      "Competências do COARIDE: coordenar, aprovar e supervisionar planos, integrar serviços e harmonizar programas com os planos regionais"
+     ]
+    ]
+   },
+   {
+    "titulo": "Fontes de financiamento da RIDE (art. 5º, LC 94)",
+    "cab": [
+     "Inciso",
+     "Origem dos recursos"
+    ],
+    "linhas": [
+     [
+      "I",
+      "Orçamentários da União, na forma da lei"
+     ],
+     [
+      "II",
+      "Orçamentários do DF, de Goiás, de Minas Gerais e dos municípios integrantes"
+     ],
+     [
+      "III",
+      "Operações de crédito externas e internas"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A RIDE nasce de lei complementar federal e articula a União, o DF e dois estados (Goiás e Minas Gerais).",
+   "Região metropolitana é outra figura, instituída pelo estado, e não se confunde com a RIDE.",
+   "O interesse da RIDE recai sobre serviços públicos comuns ao DF e aos municípios, e não sobre serviços exclusivos de um ente ou da União.",
+   "Os serviços comuns têm destaque em infraestrutura e geração de empregos, e não apenas em saúde e educação.",
+   "Ao COARIDE cabe harmonizar os programas e projetos da RIDE com os planos regionais de desenvolvimento.",
+   "O financiamento é compartilhado entre União, DF, Goiás, Minas Gerais e municípios, além de crédito, e não é exclusivo da União.",
+   "O município criado por desmembramento de município da RIDE passa a integrá-la automaticamente.",
+   "O DF não pode ser dividido em municípios (CF, art. 32) e é regido por lei orgânica aprovada por dois terços da Câmara Legislativa.",
+   "A RA mais populosa é Ceilândia, e não o Plano Piloto.",
+   "A Missão Cruls (1892) demarcou o Quadrilátero Cruls, de 14.400 km², para a futura capital."
+  ]
+ }
+}

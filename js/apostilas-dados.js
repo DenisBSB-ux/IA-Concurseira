@@ -17,70 +17,6 @@ const APOSTILAS = [
   "local": true
  },
  {
-  "m": "Lei 14.133 220",
-  "t": "Nova Lei de Licitações e Contratos (Lei 14.133/2021)",
-  "id": "1xWibJ_HBoicKwv8pH_B4DkFGeWYNBIr6",
-  "kb": 1993,
-  "url": "apostilas/lei-14-133-220-nova-lei-de-licitacoes-e-contratos-lei-14-133-2021.pdf",
-  "local": true
- },
- {
-  "m": "Lei 14.133 220",
-  "t": "Licitações e Contratos Administrativos",
-  "id": "1VobUxGrNrWLq1M4IQtoz6kq6pJNnq3tg",
-  "kb": 644,
-  "url": "apostilas/lei-14-133-220-licitacoes-e-contratos-administrativos.pdf",
-  "local": true
- },
- {
-  "m": "Lei Orgânica do TCDF",
-  "t": "Lei Orgânica do TCDF (LC 1/1994)",
-  "id": "1GWb5xY5nDvkxs3vOkqP0deDilM97jJUP",
-  "kb": 657,
-  "url": "apostilas/lei-organica-do-tcdf-lei-organica-do-tcdf-lc-1-1994.pdf",
-  "local": true
- },
- {
-  "m": "Reg. Interno",
-  "t": "Regimento Interno do TCDF (Res. 296/2016)",
-  "id": "1uJ_SUxo4xT0ie7cYl2Fe-zGFZFhn3_0U",
-  "kb": 991,
-  "url": "apostilas/reg-interno-regimento-interno-do-tcdf-res-296-2016.pdf",
-  "local": true
- },
- {
-  "m": "Conhec. DF",
-  "t": "Conhecimentos do DF e RIDE — parte 1",
-  "id": "1VzYkFkTKQLnY2GoPM5V4SPgbqGMnMQg1",
-  "kb": 611,
-  "url": "apostilas/conhec-df-conhecimentos-do-df-e-ride-parte-1.pdf",
-  "local": true
- },
- {
-  "m": "Conhec. DF",
-  "t": "Conhecimentos do DF e RIDE — parte 2",
-  "id": "1-Ua5D_cwoQYqWBouwahiyKy5bWcZjFJ9",
-  "kb": 414,
-  "url": "apostilas/conhec-df-conhecimentos-do-df-e-ride-parte-2.pdf",
-  "local": true
- },
- {
-  "m": "PDPM Mulheres",
-  "t": "Lei Maria da Penha (Lei 11.340/2006)",
-  "id": "1yljVtDMrrr2J5nkynDPZ-iSZa2Y8wFmY",
-  "kb": 895,
-  "url": "apostilas/pdpm-mulheres-lei-maria-da-penha-lei-11-340-2006.pdf",
-  "local": true
- },
- {
-  "m": "PDPM Mulheres",
-  "t": "PDPM II-DF e Decreto Distrital 42.590",
-  "id": "1j7-KrOSV_gx-75q-RY7tovG4jHM44rTR",
-  "kb": 437,
-  "url": "apostilas/pdpm-mulheres-pdpm-ii-df-e-decreto-distrital-42-590.pdf",
-  "local": true
- },
- {
   "m": "Primeiros Socorros",
   "t": "Primeiros Socorros",
   "id": "14w3EpZCJlZthh6Xc8DfJTzJfUWQyeaUx",
@@ -200,6 +136,46 @@ const APOSTILAS = [
   "url": "apostilas/rju-lc840/RJU_LC840_apostila.pdf",
   "local": true
  },
+ {
+  "m": "Lei Orgânica do TCDF",
+  "t": "Lei Orgânica do TCDF — apostila por itens do edital + anexo",
+  "id": "",
+  "kb": 1341,
+  "url": "apostilas/lei-organica-tcdf/Lei_Organica_TCDF_apostila.pdf",
+  "local": true
+ },
+ {
+  "m": "Reg. Interno",
+  "t": "Regimento Interno do TCDF — apostila por itens do edital + anexo",
+  "id": "",
+  "kb": 950,
+  "url": "apostilas/regimento-interno-tcdf/Regimento_Interno_TCDF_apostila.pdf",
+  "local": true
+ },
+ {
+  "m": "Lei 14.133 220",
+  "t": "Lei 14.133/2021 (Licitações e Contratos) — apostila por itens do edital + anexo",
+  "id": "",
+  "kb": 2783,
+  "url": "apostilas/lei-14-133/Lei_14133_apostila.pdf",
+  "local": true
+ },
+ {
+  "m": "PDPM Mulheres",
+  "t": "PDPM Mulheres (Lei Maria da Penha e PDPM-II DF) — apostila por itens do edital + anexo",
+  "id": "",
+  "kb": 2072,
+  "url": "apostilas/pdpm-mulheres/PDPM_Mulheres_apostila.pdf",
+  "local": true
+ },
+ {
+  "m": "Conhec. DF",
+  "t": "Conhecimentos do Distrito Federal — apostila por itens do edital + anexo",
+  "id": "",
+  "kb": 1143,
+  "url": "apostilas/conhec-df/Conhecimentos_DF_apostila.pdf",
+  "local": true
+ }
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
 const APOSTILA_ALIAS = { 'auditoria tributaria df': 'Lei Distrital nº 4.717/2011 (reestrutura a Carreira de Auditoria Tributária do Distrito Federal)', 'redes': 'Redes de Computadores', 'direito constitucional': 'Constitucional', 'lingua portuguesa': 'Português', 'portugues': 'Português' };

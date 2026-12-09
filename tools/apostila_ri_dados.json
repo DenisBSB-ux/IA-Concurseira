@@ -1,0 +1,739 @@
+{
+ "1": {
+  "resumo": "O **Auditor**, quando substitui Conselheiro, tem as mesmas garantias e impedimentos do titular e os direitos e prerrogativas dele no **Plenário** (art. 43). Não pode votar nem ser votado nas eleições para Presidente, Vice-Presidente, Corregedor, Conselheiro-Ouvidor, Regente da Escola de Contas Públicas, Conselheiro de Relações Institucionais e Conselheiro-Presidente da Comissão de Regimento e de Jurisprudência. Nas demais atribuições do cargo, tem as garantias e impedimentos de **Juiz de Direito** do TJDFT. O Presidente convoca o Auditor para ausências superiores a duas sessões consecutivas (art. 44). A convocação cessa se o Auditor entrar em férias. O art. 45 trata das competências do Auditor e da ordem de preferência, que segue a antiguidade no cargo, depois a idade maior e, por fim, o maior tempo de serviço público. Os Conselheiros tomam posse em sessão especial, com prazo de **trinta dias** da publicação da nomeação, prorrogável por até sessenta dias (art. 25). A escala de férias é aprovada pelo Plenário na primeira quinzena de dezembro (art. 32). Não podem coincidir as férias de mais de três Conselheiros. Parentes até o 2º grau não podem ser Conselheiros ao mesmo tempo (art. 28).",
+  "tabelas": [
+   {
+    "titulo": "Garantias do Auditor conforme a situação",
+    "cab": [
+     "Situação",
+     "Garantias e impedimentos",
+     "Base"
+    ],
+    "linhas": [
+     [
+      "Substituindo Conselheiro",
+      "Os mesmos do titular, com direitos e prerrogativas no Plenário; não vota nem é votado nas eleições internas do Tribunal",
+      "Art. 43, caput"
+     ],
+     [
+      "Demais atribuições do cargo",
+      "As de Juiz de Direito do TJDFT (não as de desembargador)",
+      "Art. 43, parágrafo único"
+     ]
+    ]
+   },
+   {
+    "titulo": "Solução da incompatibilidade entre parentes Conselheiros (art. 28)",
+    "cab": [
+     "Momento",
+     "Contra quem se resolve"
+    ],
+    "linhas": [
+     [
+      "Antes da posse",
+      "Contra o último nomeado ou, se nomeados na mesma data, contra o mais moço"
+     ],
+     [
+      "Depois da posse",
+      "Contra o que lhe deu causa"
+     ],
+     [
+      "Se imputável a ambos",
+      "Contra o que tiver menos tempo de exercício no Tribunal"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Ao substituir Conselheiro, o Auditor tem as mesmas garantias e impedimentos do titular e os direitos e prerrogativas dele no Plenário.",
+   "O Auditor substituto não vota nem é votado nas eleições para Presidente, Vice-Presidente, Corregedor, Conselheiro-Ouvidor, Regente da Escola de Contas Públicas, Conselheiro de Relações Institucionais e Conselheiro-Presidente da Comissão de Regimento e de Jurisprudência.",
+   "Nas demais atribuições do cargo, o Auditor tem as garantias e impedimentos de Juiz de Direito do TJDFT, e não de desembargador.",
+   "O Presidente convoca Auditor para substituir Conselheiro nas ausências superiores a duas sessões consecutivas.",
+   "A convocação do Auditor cessa se ele entrar em gozo de férias.",
+   "A preferência entre Auditores segue a antiguidade no cargo, depois a idade maior e, por fim, o maior tempo de serviço público.",
+   "O prazo para posse e exercício do Conselheiro é de trinta dias da publicação da nomeação no DODF, prorrogável por no máximo sessenta dias, mediante solicitação escrita.",
+   "Na escala de férias, não podem coincidir as férias de mais de três Conselheiros, e é vedada a acumulação de mais de dois períodos."
+  ]
+ },
+ "2": {
+  "resumo": "O TCDF é órgão de controle externo e tem **jurisdição própria e privativa** sobre as pessoas e matérias sujeitas à sua competência (arts. 1º e 5º). Ele aprecia as contas anuais do Governador e emite parecer prévio, mas não as julga. Julga as contas dos administradores e de quem utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos. A jurisdição (art. 6º) abrange também dirigentes de estatais, responsáveis por recursos de convênios (até o valor do repasse) e representantes do DF em **assembleia geral** de sociedades anônimas. O Tribunal tem irrestrito acesso às informações dos jurisdicionados, inclusive a despesas sigilosas, sem autorização judicial (art. 4º). Se um ato ou contrato em execução for ilegal, o Tribunal assina prazo de até trinta dias para a correção (art. 249). Cabe ao Plenário criar comissões e deliberar sobre questões administrativas relevantes (art. 14). A Comissão de Regimento e de Jurisprudência é permanente.",
+  "tabelas": [
+   {
+    "titulo": "Ilegalidade em execução: ato administrativo x contrato (art. 249)",
+    "cab": [
+     "Aspecto",
+     "Ato administrativo",
+     "Contrato"
+    ],
+    "linhas": [
+     [
+      "Prazo inicial",
+      "Até trinta dias para o responsável adotar as providências",
+      "Até trinta dias para o responsável adotar as providências"
+     ],
+     [
+      "Se não atendido",
+      "O Tribunal susta a execução do ato, comunica a Câmara Legislativa e aplica a multa do art. 272, VII",
+      "O Tribunal aplica a multa e comunica a Câmara Legislativa"
+     ],
+     [
+      "Quem susta",
+      "O próprio Tribunal",
+      "A Câmara Legislativa, que solicita ao Executivo as medidas cabíveis"
+     ],
+     [
+      "Inércia",
+      "Não prevista",
+      "Se Câmara ou Executivo não agirem em noventa dias, o Tribunal decide sobre a sustação"
+     ],
+     [
+      "Se o Tribunal susta o contrato",
+      "Não se aplica",
+      "Determina ao responsável, em até quinze dias, as medidas de cumprimento e comunica a Câmara e o Executivo"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O Tribunal tem jurisdição própria e privativa sobre as pessoas e matérias de sua competência.",
+   "Quanto às contas anuais do Governador, o Tribunal apenas as aprecia e emite parecer prévio; não as julga.",
+   "O Tribunal tem irrestrito acesso às informações dos jurisdicionados, inclusive a despesas sigilosas, sem autorização judicial.",
+   "A jurisdição alcança os responsáveis por recursos repassados por convênio, acordo ou ajuste, até o valor do repasse.",
+   "Os sucessores respondem até o limite do valor do patrimônio transferido.",
+   "Em ato ilegal em execução, o Tribunal assina prazo de até trinta dias para correção.",
+   "No contrato ilegal, quem susta é a Câmara Legislativa; se nem ela nem o Executivo agirem em noventa dias, o Tribunal decide a respeito da sustação.",
+   "Compete ao Plenário criar comissões permanentes ou temporárias, e a Comissão de Regimento e de Jurisprudência é permanente."
+  ]
+ },
+ "3": {
+  "resumo": "O **Ministério Público** junto ao Tribunal atua na guarda da lei e na fiscalização de sua observância (art. 54). Ele promove a defesa da ordem jurídica e comparece às sessões. Sua audiência é **obrigatória** nos processos de tomada ou prestação de contas e na apreciação de admissões, aposentadorias, reformas e pensões, inclusive na fase de recurso. Promove, junto à Procuradoria-Geral do DF, as medidas de arresto e de cobrança judicial de débitos, interpõe os recursos permitidos em lei e apresenta relatório anual ao Plenário até 1º de março. A falta de manifestação do MP gera nulidade do processo a partir do momento em que ele deveria ter se pronunciado (art. 146). A manifestação posterior sana a nulidade se ocorrer antes da decisão definitiva de mérito e o MP anuir expressamente aos atos anteriores. Os Procuradores auxiliam o **Procurador-Geral** e o substituem por designação dele (art. 55). Sem **designação expressa**, a substituição recai no Procurador mais antigo. O MP pode interpor recurso de revisão, sem efeito suspensivo, no prazo de cinco anos (art. 288).",
+  "tabelas": [],
+  "checklist": [
+   "A audiência do MP é obrigatória nos processos de tomada ou prestação de contas e na apreciação de admissões, aposentadorias, reformas e pensões, inclusive em recurso.",
+   "A falta de manifestação do MP nos processos em que deva intervir implica nulidade a partir do momento em que ele deveria ter se pronunciado.",
+   "A manifestação posterior do MP sana a nulidade se vier antes da decisão definitiva de mérito e se ele anuir expressamente aos atos anteriores.",
+   "Sem designação expressa, o Procurador-Geral é substituído pelo Procurador mais antigo.",
+   "Os Procuradores substituem o Procurador-Geral por designação deste, nas ausências e impedimentos por licença, férias ou outro afastamento legal.",
+   "O MP promove, junto à Procuradoria-Geral do DF, as medidas de arresto de bens e cobrança judicial de débitos; não é ele quem propõe a execução.",
+   "O relatório anual do MP, com o andamento da execução dos Acórdãos, é apresentado ao Plenário até 1º de março subsequente.",
+   "O recurso de revisão não tem efeito suspensivo, pode ser interposto uma só vez, em até cinco anos, também pelo MP, e se funda em erro de cálculo, falsidade ou ineficácia de documentos, ou documento novo."
+  ]
+ },
+ "4": {
+  "resumo": "No processo de **contas do Governador**, o Tribunal faz relatório analítico e emite **parecer prévio** em **sessenta dias** do recebimento (art. 220). Até a última sessão ordinária de **setembro**, o **Plenário** designa, entre os Conselheiros efetivos, o relator das contas do exercício subsequente. As contas são **iliquidáveis** quando caso fortuito ou força maior, alheio à vontade do responsável, impossibilita o julgamento de mérito: ordena-se o **trancamento** e o arquivamento; em **cinco anos** da publicação da decisão terminativa pode haver desarquivamento à vista de novos elementos, e, sem nova decisão, as contas são encerradas com **baixa na responsabilidade** (art. 206). Quanto à fiscalização, **acompanhamento** examina e avalia a gestão ao longo de período predeterminado, ao passo que **monitoramento** verifica o **cumprimento das deliberações** e seus resultados (arts. 234 e 236). Na **denúncia** (art. 229), qualquer cidadão, partido, associação ou sindicato é parte legítima. Cidadão comprova a condição pelo **título de eleitor**. A denúncia que preenche os requisitos é apurada em **caráter sigiloso** e só é arquivada após diligências, por despacho fundamentado do relator. Nas sanções, quando o responsável é julgado em débito, pode haver multa de até **cem por cento** do valor atualizado do dano (art. 56 da LC 1).",
+  "tabelas": [
+   {
+    "titulo": "Acompanhamento x Monitoramento",
+    "cab": [
+     "Instrumento",
+     "Finalidade"
+    ],
+    "linhas": [
+     [
+      "Acompanhamento (art. 234)",
+      "Examinar, ao longo de período predeterminado, a legalidade e a legitimidade dos atos de gestão (aspectos contábil, financeiro, orçamentário e patrimonial) e avaliar o desempenho quanto a economicidade, eficiência e eficácia"
+     ],
+     [
+      "Monitoramento (art. 236)",
+      "Verificar o cumprimento das deliberações do Tribunal e os resultados delas advindos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O parecer prévio sobre as contas anuais do Governador é emitido em sessenta dias contados do recebimento.",
+   "O Plenário designa, entre os Conselheiros efetivos, o relator das contas do Governador até a última sessão ordinária de setembro.",
+   "Contas iliquidáveis decorrem de caso fortuito ou força maior comprovadamente alheio à vontade do responsável e levam ao trancamento.",
+   "Em cinco anos da publicação da decisão terminativa, o processo pode ser desarquivado à vista de novos elementos; sem nova decisão, há baixa na responsabilidade.",
+   "Monitoramento verifica o cumprimento das deliberações e seus resultados; acompanhamento não tem essa finalidade.",
+   "Na denúncia de cidadão, a condição é comprovada por meio do título de eleitor.",
+   "Em urgência, a denúncia pode ir por telegrama ou meio eletrônico, com confirmação de recebimento e remessa do original em dez dias contados da confirmação.",
+   "A denúncia que preenche os requisitos é apurada em caráter sigiloso e só é arquivada após diligências, por despacho fundamentado do relator.",
+   "Julgado em débito o responsável, a multa pode chegar a cem por cento do valor atualizado do dano ao Erário."
+  ]
+ },
+ "5": {
+  "resumo": "O TCDF tem sede em Brasília e compõe-se de **sete Conselheiros**, com título de Desembargador do TCDF (art. 7º). **Três** são escolhidos pelo Governador, com aprovação da **Câmara Legislativa**: um de livre escolha e dois alternadamente entre auditores e membros do MP junto ao Tribunal, por **antiguidade e merecimento**. **Quatro** são escolhidos pela Câmara Legislativa. Os **Conselheiros efetivos** elegem Presidente, Vice-Presidente, Corregedor, Conselheiro-Ouvidor, Regente da Escola de Contas Públicas, Conselheiro de Relações Institucionais e Conselheiro-Presidente da Comissão de Regimento e de Jurisprudência, para **mandato de dois anos**, com início em 1º de janeiro dos anos ímpares (art. 15). A eleição é por **escrutínio secreto**, na última sessão ordinária de dezembro dos anos pares, com presença de ao menos **cinco** Conselheiros titulares; efetivos em licença, férias ou afastamento podem votar. O Auditor substituto não vota nem é votado nessas eleições (art. 43). O **Corregedor** exerce correição e inspeção gerais e permanentes (art. 20).",
+  "tabelas": [
+   {
+    "titulo": "Escolha dos sete Conselheiros",
+    "cab": [
+     "Origem",
+     "Quantidade",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "Governador, com aprovação da Câmara Legislativa",
+      "3",
+      "Um de livre escolha e dois alternadamente entre auditores e membros do MP, por antiguidade e merecimento"
+     ],
+     [
+      "Câmara Legislativa",
+      "4",
+      "Escolha direta pela Câmara"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O TCDF tem sede em Brasília e sete Conselheiros, com título de Desembargador do TCDF.",
+   "Três Conselheiros são escolhidos pelo Governador com aprovação da Câmara Legislativa; quatro, pela Câmara Legislativa.",
+   "Dos três do Governador, um é de livre escolha e dois são alternadamente auditores e membros do MP, por antiguidade e merecimento.",
+   "Os dirigentes são eleitos pelos Conselheiros efetivos para mandato de dois anos, iniciado em 1º de janeiro dos anos ímpares.",
+   "A eleição é em escrutínio secreto, na última sessão ordinária de dezembro dos anos pares, com ao menos cinco Conselheiros titulares presentes.",
+   "Conselheiros efetivos podem participar da eleição mesmo em licença, férias ou outro afastamento legal.",
+   "Entre os eleitos estão também o Conselheiro de Relações Institucionais e o Conselheiro-Presidente da Comissão de Regimento e de Jurisprudência.",
+   "O Auditor em substituição a Conselheiro não vota nem é votado nas eleições dos dirigentes.",
+   "O Corregedor faz correições e inspeções ordinárias conforme plano anual aprovado pelo Plenário e extraordinárias por fatos que possam constituir irregularidades."
+  ]
+ },
+ "6": {
+  "resumo": "Integram os **Serviços Auxiliares** as Secretarias de Controle Externo, a Secretaria-Geral de Administração, a Secretaria das Sessões, a Procuradoria-Geral do Tribunal de Contas, a Consultoria Jurídica, a Escola de Contas Públicas e os Gabinetes indicados (art. 61). Os cargos de direção e assessoramento da **área fim**, inclusive o de Secretário-Geral de Controle Externo, são ocupados por servidores da carreira de **Controle Externo**. As deliberações do Tribunal têm formas distintas (art. 63): **resolução** para estrutura, atribuições ou funcionamento dos Serviços Auxiliares e matérias administrativas internas; **instrução normativa** para regulamentar matéria que envolva pessoas, órgãos ou entidades sujeitas à **jurisdição**; decisão normativa, parecer prévio, decisão e acórdão. Instruções normativas, resoluções e decisões normativas são redigidas pelo relator ou autor da proposta e assinadas pelo **Presidente** (art. 66). O parecer prévio das contas do Governador é redigido pelo relator e assinado por todos os Conselheiros, Auditores e representante do MP presentes (art. 67). O acórdão é redigido pelo relator, e, vencido este, pelo Conselheiro do **voto vencedor** (art. 68). O servidor de controle externo deve manter independência, serenidade e imparcialidade, guardar sigilo e propor multas nos casos previstos (art. 78 da LC 1).",
+  "tabelas": [
+   {
+    "titulo": "Formas de deliberação: resolução x instrução normativa x decisão normativa",
+    "cab": [
+     "Forma",
+     "Quando se usa"
+    ],
+    "linhas": [
+     [
+      "Resolução",
+      "Ato administrativo que defina estrutura, atribuições ou funcionamento dos Serviços Auxiliares; outras matérias administrativas internas"
+     ],
+     [
+      "Instrução normativa",
+      "Regulamentação de matéria que envolva pessoas, órgãos ou entidades sujeitas à jurisdição do Tribunal"
+     ],
+     [
+      "Decisão normativa",
+      "Fixação de critério ou orientação, quando não se justificar instrução normativa"
+     ]
+    ]
+   },
+   {
+    "titulo": "Quem redige e quem assina",
+    "cab": [
+     "Deliberação",
+     "Redação",
+     "Assinatura"
+    ],
+    "linhas": [
+     [
+      "Parecer prévio (contas do Governador)",
+      "Relator",
+      "Todos os Conselheiros, Auditores e representante do MP presentes"
+     ],
+     [
+      "Acórdão",
+      "Relator (se vencido, o Conselheiro do voto vencedor)",
+      "Relator, Presidente e representante do MP"
+     ],
+     [
+      "Instrução normativa, resolução e decisão normativa",
+      "Relator ou autor da proposta",
+      "Presidente"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Integram os Serviços Auxiliares, entre outros, a Secretaria das Sessões, a Consultoria Jurídica e a Escola de Contas Públicas.",
+   "Cargos de direção e assessoramento da área fim, inclusive o de Secretário-Geral de Controle Externo, são ocupados por servidores da carreira de Controle Externo.",
+   "A estrutura, as atribuições e o funcionamento dos Serviços Auxiliares são definidos por resolução, e não por instrução normativa.",
+   "Instrução normativa regulamenta matéria que envolva pessoas, órgãos ou entidades sujeitas à jurisdição do Tribunal.",
+   "Vencido o relator, a redação do acórdão cabe ao Conselheiro que proferiu o voto vencedor.",
+   "O parecer prévio sobre as contas do Governador é redigido pelo relator e assinado por todos os Conselheiros, Auditores e representante do MP presentes.",
+   "Instruções normativas, resoluções e decisões normativas são assinadas pelo Presidente, com numeração sequencial em séries distintas e referência ao ano de aprovação.",
+   "O servidor de controle externo deve propor a aplicação de multas nos casos previstos no Regimento e guardar sigilo sobre dados obtidos em suas funções."
+  ]
+ },
+ "7": {
+  "resumo": "O **Art. 27** do RI TCDF traz as vedações ao Conselheiro: outro cargo ou função (salvo **magistério**), cargo técnico ou de direção em sociedade civil, associação ou fundação (salvo **associação de classe, sem remuneração**), comissão remunerada ou não, profissão liberal, comércio, contrato com o Poder Público fora de normas uniformes, participação nos processos, opinião sobre processos pendentes e atividade político-partidária. Nas ausências ou impedimentos, o **Art. 30** prevê a substituição do Conselheiro por **Auditores**, convocados pelo Presidente. A ordem é a **antiguidade no cargo**; se idêntica, a **idade maior**; por fim, o maior **tempo de serviço público**. Em caso de vacância, o cargo é exercido por Auditor, mediante convocação do Presidente, até seu provimento.",
+  "tabelas": [
+   {
+    "titulo": "Exceções às vedações do Art. 27",
+    "cab": [
+     "Vedação",
+     "Exceção prevista"
+    ],
+    "linhas": [
+     [
+      "Exercer, ainda que em disponibilidade, outro cargo ou função (inciso I)",
+      "Magistério"
+     ],
+     [
+      "Cargo técnico ou de direção de sociedade civil, associação ou fundação (inciso II)",
+      "Associação de classe, sem remuneração"
+     ],
+     [
+      "Profissão liberal, emprego particular, comércio ou participação em sociedade comercial (inciso IV)",
+      "Acionista ou cotista sem poder de controle, direção ou administração"
+     ],
+     [
+      "Contrato com pessoa jurídica de direito público, estatais, concessionárias etc. (inciso V)",
+      "Contrato que obedeça a normas uniformes para todo e qualquer contratante"
+     ],
+     [
+      "Opinião sobre processos pendentes ou juízo depreciativo sobre despachos, votos ou sentenças (inciso VII)",
+      "Crítica nos autos, em obras técnicas ou no exercício do magistério"
+     ]
+    ]
+   },
+   {
+    "titulo": "Critérios de substituição do Conselheiro (Art. 30)",
+    "cab": [
+     "Ordem",
+     "Critério"
+    ],
+    "linhas": [
+     [
+      "1º",
+      "Antiguidade no cargo"
+     ],
+     [
+      "2º",
+      "Se idêntica, idade maior"
+     ],
+     [
+      "3º",
+      "Por fim, maior tempo de serviço público"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "É vedado ao Conselheiro exercer outro cargo ou função, salvo o magistério.",
+   "Cargo técnico ou de direção em associação é vedado, salvo em associação de classe, sem remuneração.",
+   "Negar a exceção da associação de classe, sem remuneração, torna o item falso.",
+   "É vedada comissão remunerada ou não, inclusive em órgãos de controle ou concessionárias de serviço público.",
+   "Conselheiro só pode ser acionista ou cotista sem poder de controle, direção ou administração.",
+   "É vedado receber, a qualquer título, participação nos processos e dedicar-se à atividade político-partidária.",
+   "Os Conselheiros ausentes ou impedidos são substituídos por Auditores, convocados pelo Presidente.",
+   "A ordem de substituição é antiguidade no cargo, depois idade maior e, por fim, maior tempo de serviço público."
+  ]
+ },
+ "8": {
+  "resumo": "O **Art. 165** trata das formas de comunicação processual: citação, comunicação de audiência, notificação, comunicação de diligência e de rejeição de alegações de defesa. Ela se faz preferencialmente por **meio eletrônico** (aplicativos de mensagens, e-mail, plataforma eletrônica ou outra forma), desde que a entrega ao destinatário seja confirmada de modo inequívoco. Também são admitidos **carta registrada** com aviso de recebimento, publicação no **DOE-TCDF**, servidor designado e **edital**, quando o destinatário não for localizado. Se a parte tem advogado, a comunicação vai preferencialmente ao procurador constituído, e a publicação no DOE-TCDF vale como notificação realizada. Falecido o responsável, o Tribunal ordena a citação do cônjuge ou companheiro supérstite, herdeiros ou sucessores e corresponsáveis por fiança ou seguro.",
+  "tabelas": [],
+  "checklist": [
+   "A comunicação pode ser por meio eletrônico, carta registrada com aviso de recebimento ou edital.",
+   "O meio eletrônico é o preferencial; não é subsidiário à via postal.",
+   "No meio eletrônico, deve ficar confirmada a entrega inequívoca ao destinatário.",
+   "A carta registrada exige aviso de recebimento que comprove a entrega no endereço do destinatário.",
+   "A publicação no DOE-TCDF é uma das formas de comunicação.",
+   "O edital é usado quando o destinatário não for localizado.",
+   "Com advogado constituído, a comunicação é dirigida preferencialmente ao procurador nos autos.",
+   "Falecido o responsável, cita-se o cônjuge ou companheiro supérstite, herdeiros ou sucessores e corresponsáveis por fiança ou seguro."
+  ]
+ },
+ "9": {
+  "resumo": "A alteração do Regimento se dá por **emenda regimental**, aprovada por **maioria absoluta** dos Conselheiros efetivos, por proposta justificada do Presidente, de Conselheiro, da Comissão de Regimento e de Jurisprudência, de Auditor ou do **Procurador-Geral** do MP junto ao Tribunal. Em sessão administrativa, o Presidente coloca em votação a preliminar de conveniência e oportunidade; se admitida, a proposta fica em mesa por **dez dias** para sugestões e depois o mérito é votado. A iniciativa de projeto de **súmula**, instrução normativa, resolução ou decisão normativa é do Presidente, dos Conselheiros e da Comissão; Auditor e MP apenas sugerem. Incluir, rever, cancelar ou restabelecer enunciado de súmula exige aprovação do Plenário por **maioria absoluta**. A citação da súmula pelo número do enunciado dispensa, perante o Tribunal, a indicação de julgados no mesmo sentido. A resposta à **consulta** tem caráter normativo e prejulga a tese, não o caso concreto.",
+  "tabelas": [
+   {
+    "titulo": "Emenda regimental x projeto de súmula e outros atos normativos",
+    "cab": [
+     "Aspecto",
+     "Emenda regimental (Arts. 69 e 70)",
+     "Súmula, IN, resolução, decisão normativa (Arts. 72 e 76)"
+    ],
+    "linhas": [
+     [
+      "Iniciativa",
+      "Presidente, Conselheiro, Comissão de Regimento e de Jurisprudência, Auditor ou Procurador-Geral",
+      "Presidente, Conselheiros e Comissão; Auditor e MP podem sugerir"
+     ],
+     [
+      "Quórum de aprovação",
+      "Maioria absoluta dos Conselheiros efetivos",
+      "Súmula: maioria absoluta do Plenário"
+     ],
+     [
+      "Preliminar",
+      "Conveniência e oportunidade, em sessão administrativa, posta em votação pelo Presidente",
+      "Conveniência e oportunidade, apresentada em Plenário, posta em votação pelo Presidente"
+     ],
+     [
+      "Sessão de apreciação",
+      "Administrativa",
+      "Súmula, IN e decisão normativa: ordinária; resolução: administrativa"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A alteração do Regimento se faz por emenda regimental, aprovada por maioria absoluta dos Conselheiros efetivos, e não por dois terços.",
+   "Podem propor emenda: Presidente, Conselheiro, Comissão de Regimento e de Jurisprudência, Auditor e Procurador-Geral; não é privativa do Presidente.",
+   "A proposta de emenda deve apontar expressamente os dispositivos a modificar, suprimir ou acrescentar.",
+   "Na emenda, o Presidente, e não a Comissão, coloca em votação a preliminar de conveniência e oportunidade.",
+   "Admitida a preliminar, a proposta de emenda permanece em mesa por dez dias para sugestões.",
+   "A iniciativa de projeto de súmula é do Presidente, dos Conselheiros e da Comissão; Auditor e MP podem sugerir.",
+   "Inclusão, revisão, cancelamento ou restabelecimento de súmula exige maioria absoluta do Plenário.",
+   "Citar a súmula pelo número do enunciado dispensa indicar julgados no mesmo sentido perante o Tribunal.",
+   "A resposta à consulta tem caráter normativo e prejulga a tese, mas não o fato ou caso concreto."
+  ]
+ },
+ "10": {
+  "resumo": "O **Presidente**, o **Vice-Presidente**, o Corregedor, o Conselheiro-Ouvidor, o Regente da Escola de Contas Públicas, o Conselheiro de Relações Institucionais e o Conselheiro-Presidente da Comissão de Regimento e de Jurisprudência são eleitos pelos Conselheiros efetivos, em **escrutínio secreto**, para mandato de **dois anos**, com início em 1º de janeiro dos anos ímpares. A eleição ocorre na última sessão ordinária de dezembro dos anos pares ou, havendo vacância, na primeira sessão ordinária após a vaga. Exige-se a presença de pelo menos **cinco Conselheiros titulares**, inclusive quem preside. Sem quórum, convoca-se sessão extraordinária (art. 84), com antecedência mínima de 24 horas, salvo motivo relevante ou urgente justificado. O Vice-Presidente substitui o Presidente nas ausências e impedimentos e o sucede nos casos de vacância. Para as demais sessões, o quórum é de quatro Conselheiros efetivos ou substitutos, mais o representante do Ministério Público.",
+  "tabelas": [
+   {
+    "titulo": "Sessões e requisitos",
+    "cab": [
+     "Sessão",
+     "Quórum / requisito",
+     "Convocação ou finalidade"
+    ],
+    "linhas": [
+     [
+      "Ordinária, extraordinária, especial e reservada",
+      "Quatro Conselheiros efetivos ou substitutos, inclusive o Presidente, e presença do representante do MP",
+      "Regra geral do art. 81"
+     ],
+     [
+      "Eleição dos cargos de direção",
+      "Pelo menos cinco Conselheiros titulares, inclusive quem preside",
+      "Art. 15 e parágrafo único do art. 81"
+     ],
+     [
+      "Extraordinária",
+      "Segue o quórum geral do art. 81",
+      "Convocada pelo Presidente, com 24 horas de antecedência, salvo motivo relevante ou urgente justificado"
+     ],
+     [
+      "Especial",
+      "Segue o quórum geral do art. 81",
+      "Contas do Governador; posse de Conselheiro, do Procurador-Geral ou de Auditor; outras solenidades a critério do Plenário"
+     ],
+     [
+      "Administrativa",
+      "Pelo menos cinco membros titulares, inclusive quem preside",
+      "Quartas-feiras, após a sessão ordinária, com pauta administrativa e convocação do Presidente"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O mandato dos cargos eleitos é de dois anos, com início em 1º de janeiro dos anos ímpares.",
+   "Somente os Conselheiros efetivos participam das eleições, ainda que em licença, férias ou outro afastamento legal.",
+   "A eleição exige a presença de pelo menos cinco Conselheiros titulares, e não metade deles.",
+   "A eleição é em escrutínio secreto, na última sessão ordinária de dezembro dos anos pares.",
+   "A eleição do Presidente precede a do Vice-Presidente, e esta precede a do Corregedor.",
+   "No empate, elege-se o mais antigo no cargo; só se a antiguidade for igual vale o mais idoso.",
+   "O Vice-Presidente sucede o Presidente em caso de vacância nos 60 dias finais do mandato, quando não há nova eleição.",
+   "As sessões ordinárias, extraordinárias, especiais e reservadas exigem quórum de quatro e a presença do MP.",
+   "A sessão administrativa exige cinco titulares, incluindo quem preside, e não quatro."
+  ],
+  "_nota": "checklist com 9 itens por zelo; mantenha os 8 primeiros se necessário"
+ },
+ "11": {
+  "resumo": "O **Presidente** dirige o Tribunal e seus Serviços Auxiliares, convoca e preside as sessões, vota em desempate e leva ao Plenário a programação anual de fiscalização na primeira quinzena de dezembro. Em caráter excepcional e havendo **urgência**, pode decidir matéria da competência do Tribunal, mas o ato vai à homologação do Plenário na próxima sessão ordinária. O **Corregedor** exerce correição e inspeção gerais e permanentes, recebe e processa reclamações contra membros do Plenário e servidores, instaura sindicâncias e processos administrativos, e relata e preside a instrução dos processos sobre deveres e infrações de membros do Plenário e de servidores. A medida cautelar pode ser adotada pelo Plenário, pelo relator ou pelo Presidente (art. 16, XIV), de ofício ou por provocação. A decisão singular é submetida a referendo do Plenário na primeira sessão subsequente. As contas do Governador são distribuídas em rodízio, por ordem decrescente de antiguidade.",
+  "tabelas": [
+   {
+    "titulo": "Quem faz o quê",
+    "cab": [
+     "Autoridade",
+     "Atribuição de destaque"
+    ],
+    "linhas": [
+     [
+      "Presidente",
+      "Dirige o Tribunal; convoca e preside as sessões; vota no desempate; decide com urgência, em caráter excepcional, com homologação do Plenário na próxima sessão ordinária"
+     ],
+     [
+      "Corregedor",
+      "Correição e inspeção; reclamações; sindicâncias e processos administrativos; relata e preside a instrução dos processos sobre deveres e infrações de membros do Plenário e servidores"
+     ],
+     [
+      "Conselheiro-Ouvidor",
+      "Arquiva, de forma fundamentada, as manifestações vagas ou genéricas após o prazo de complementação, sem remessa ao Presidente"
+     ],
+     [
+      "Regente da Escola de Contas Públicas",
+      "Coordena e propõe o Plano Bianual de Capacitação; a aprovação final é do Plenário"
+     ],
+     [
+      "Plenário",
+      "Delibera sobre as matérias de sua competência privativa (art. 13), como o parecer prévio das contas do Governador; pode adotar cautelar de ofício"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O Presidente vota em desempate em processo submetido ao Plenário.",
+   "A decisão excepcional e urgente do Presidente vai à homologação do Plenário na próxima sessão ordinária, e não em prazo de 30 dias.",
+   "O Corregedor relata e preside a instrução dos processos administrativos sobre deveres e infrações de membros do Plenário e de servidores, e não o Presidente.",
+   "O Corregedor não julga sozinho nem aplica demissão; ele relata e preside a instrução.",
+   "O Conselheiro-Ouvidor arquiva, de forma fundamentada, as manifestações vagas ou genéricas, e não submete a decisão ao Presidente.",
+   "O Regente coordena e propõe o Plano Bianual de Capacitação, e quem o aprova é o Plenário.",
+   "A cautelar pode ser adotada pelo Plenário de ofício; a decisão singular de Presidente ou relator é submetida a referendo do Plenário na primeira sessão subsequente.",
+   "O relator das contas do Governador é definido em rodízio por ordem decrescente de antiguidade, e não atribuído ao Vice-Presidente."
+  ]
+ },
+ "12": {
+  "resumo": "Iniciada a fase de julgamento, os processos são relatados primeiro pelos Conselheiros e depois pelos Auditores, em ordem decrescente de **antiguidade**, salvo **pedido de preferência** deferido pelo Plenário. Têm **preferência** os **processos urgentes** e, em seguida, aquele em que deva ocorrer **sustentação oral**. Questões preliminares ou prejudiciais são decididas antes do mérito, com palavra prévia ao Ministério Público. Os Conselheiros vencidos nelas participam da discussão e votação do mérito. A **sustentação oral** é feita após o relatório e antes do voto do relator, por até quinze minutos, sem aparte e com vedação de prorrogação. Havendo pluralidade de responsáveis sem o mesmo procurador, o prazo é contado em dobro e dividido igualmente entre eles. O **pedido de vista** obriga a devolver os autos à Presidência em dez dias, com voto ou parecer escrito.",
+  "tabelas": [
+   {
+    "titulo": "Ordem de apreciação",
+    "cab": [
+     "Ordem",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "1º",
+      "Processos urgentes"
+     ],
+     [
+      "2º",
+      "Processo em pauta com sustentação oral"
+     ],
+     [
+      "Demais",
+      "Relatam primeiro os Conselheiros e depois os Auditores, em ordem decrescente de antiguidade, salvo pedido de preferência deferido pelo Plenário"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Os processos são relatados em ordem decrescente de antiguidade dos Conselheiros e, em seguida, dos Auditores, e não em ordem alfabética.",
+   "O pedido de preferência pode ser deferido pelo Plenário, então a ordem não é rígida.",
+   "Processos urgentes precedem os de sustentação oral, e não o contrário.",
+   "O Conselheiro vencido em preliminar participa normalmente da discussão e votação do mérito.",
+   "Levantada preliminar ou prejudicial, dá-se a palavra ao Ministério Público.",
+   "O pedido de vista obriga a devolução dos autos à Presidência em dez dias, com voto ou parecer escrito.",
+   "Quem pediu vista não pode determinar diligência ou juntada de documentos; isso depende de aprovação do Plenário, ouvido o relator.",
+   "A parte tem até quinze minutos para a sustentação oral, sem aparte e com vedação de prorrogação, após o relatório e antes do voto do relator.",
+   "Com pluralidade de responsáveis sem o mesmo procurador, o prazo é contado em dobro e dividido igualmente entre eles."
+  ]
+ },
+ "13": {
+  "resumo": "A pauta das sessões é organizada pela Secretaria das Sessões, sob supervisão do **Presidente**, observadas a antiguidade dos relatores e a forma de apreciação (art. 116). Ela é divulgada no **segundo dia útil** antes da sessão, nos órgãos oficiais e no Portal do TCDF. O **voto de desempate** cabe ao Presidente ou a quem presidir o Plenário (art. 106). O Conselheiro pode **modificar seu voto** até a **proclamação** do resultado pelo Presidente (art. 109). A **declaração de voto** exige protesto para constar da ata e entrega por escrito em **vinte e quatro horas** (art. 111). Cabem os recursos do art. 278, e a **sustentação oral** segue o art. 136: até **quinze minutos**, após o relatório e antes do voto do relator.",
+  "tabelas": [
+   {
+    "titulo": "Prazos e momentos do julgamento",
+    "cab": [
+     "Ato",
+     "Prazo/momento",
+     "Base"
+    ],
+    "linhas": [
+     [
+      "Gabinetes enviam informações da pauta à Secretaria das Sessões",
+      "Até 14h do terceiro dia útil anterior à sessão",
+      "Art. 116, § 1º"
+     ],
+     [
+      "Pauta disponibilizada aos gabinetes e ao MP",
+      "Terceiro dia útil antecedente à sessão",
+      "Art. 116, § 2º"
+     ],
+     [
+      "Pauta divulgada (órgãos oficiais e Portal)",
+      "Segundo dia útil antes da sessão",
+      "Art. 116, § 3º"
+     ],
+     [
+      "Declaração de voto por escrito",
+      "24 horas, com protesto prévio",
+      "Art. 111"
+     ],
+     [
+      "Sustentação oral",
+      "Até 15 minutos, sem prorrogação",
+      "Art. 136, § 4º"
+     ],
+     [
+      "Informação da data do julgamento à parte",
+      "Antecedência mínima de 10 dias, salvo cautelar",
+      "Art. 136, § 2º"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O voto de desempate cabe ao Presidente ou ao Conselheiro que estiver na Presidência do Plenário, e não ao relator.",
+   "O Conselheiro pode modificar o voto até o Presidente proclamar o resultado da votação.",
+   "A declaração de voto exige protesto para constar da ata e entrega por escrito em 24 horas.",
+   "A declaração de voto recebida fora do prazo, ou sem protesto prévio, é apenas juntada aos autos.",
+   "A pauta é divulgada no segundo dia útil antes da sessão, nos órgãos oficiais e no Portal do TCDF.",
+   "A pauta com medida cautelar urgente dispensa publicação em órgão oficial.",
+   "Embargos de declaração e agravo dispensam publicação prévia em pauta, e o processo não julgado permanece em pauta na sessão seguinte sem nova publicação.",
+   "Cabem reconsideração, pedido de reexame, embargos de declaração, revisão e agravo. Contra cautelar do Plenário cabe recurso inominado.",
+   "Na sustentação oral, a parte fala por até 15 minutos, sem aparte, após o relatório e antes do voto do relator. Em embargos de declaração ela não é admitida."
+  ]
+ },
+ "14": {
+  "resumo": "Os **embargos de declaração** cabem por obscuridade, omissão ou contradição, no prazo de **dez dias**, e em regra suspendem os prazos. Os meramente protelatórios são recebidos como petição e não suspendem (art. 287). O **recurso de reconsideração** cabe de decisão definitiva em prestação ou tomada de contas, em **trinta dias**, com **efeito suspensivo**. O intempestivo só é conhecido se houver fatos novos supervenientes, e então sem efeito suspensivo (art. 285). O **recurso de revisão** é interposto uma só vez, em **cinco anos**, **sem efeito suspensivo**, e se funda nos três motivos do art. 288. O **agravo** cabe em **cinco dias** contra decisão monocrática desfavorável e contra cautelar adotada singularmente (art. 290).",
+  "tabelas": [
+   {
+    "titulo": "Comparativo de recursos",
+    "cab": [
+     "Recurso",
+     "Prazo",
+     "Efeito suspensivo",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "Embargos de declaração (art. 287)",
+      "10 dias",
+      "Suspendem os prazos, salvo os protelatórios",
+      "Obscuridade, omissão ou contradição; sob pena de rejeição in limine se faltar a indicação do ponto"
+     ],
+     [
+      "Reconsideração (art. 285)",
+      "30 dias",
+      "Sim; não se intempestivo com fatos novos",
+      "Decisão definitiva em prestação ou tomada de contas; uma só vez, por escrito"
+     ],
+     [
+      "Revisão (art. 288)",
+      "5 anos",
+      "Não",
+      "Erro de cálculo; falsidade ou ineficácia de documentos; documento novo com eficácia sobre a prova"
+     ],
+     [
+      "Agravo (art. 290)",
+      "5 dias",
+      "Pode ser conferido pelo Presidente ou relator",
+      "Decisão monocrática desfavorável e cautelar do art. 277"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Os embargos de declaração são opostos em dez dias, contados na forma do art. 168, com indicação do ponto obscuro, contraditório ou omisso.",
+   "Os embargos de declaração suspendem os prazos, mas os meramente protelatórios são recebidos como petição e não suspendem.",
+   "Se forem conferidos efeitos infringentes aos embargos, os prazos são devolvidos a todos os interessados.",
+   "O recurso de reconsideração tem efeito suspensivo e prazo de trinta dias.",
+   "O recurso de reconsideração intempestivo não é conhecido, salvo fatos novos supervenientes, e nesse caso não tem efeito suspensivo.",
+   "O recurso de revisão não tem efeito suspensivo, só é interposto uma vez e no prazo de cinco anos.",
+   "O agravo cabe em cinco dias contra decisão monocrática desfavorável do Presidente ou do relator e contra cautelar adotada com base no art. 277.",
+   "Interposto o agravo, o prolator pode reconsiderar ou, em cinco dias, submeter o feito ao Plenário até a terceira sessão seguinte.",
+   "A cautelar pode ser adotada com ou sem prévia oitiva da parte, e a lei não exige oitiva prévia do Ministério Público sob pena de nulidade."
+  ]
+ },
+ "15": {
+  "resumo": "O **impedimento** (art. 152) veda o exercício das funções do Conselheiro no processo, nos casos de atuação anterior como advogado, perito ou membro do MP, juízo de mérito já emitido, interesse próprio ou de parentes e outros. Quando o parente atua como **advogado**, o impedimento vai até o **terceiro grau**. O **segundo grau** é o limite da incompatibilidade entre parentes que ocupam simultaneamente cargos de Conselheiro (art. 28). A **suspeição** (art. 153) abrange amizade íntima ou inimizade, presentes, relação de crédito ou débito e interesse no julgamento, e pode ser declarada por foro íntimo. A **exceção de suspeição** deve ser oferecida na primeira oportunidade em que a parte falar nos autos ou em **quinze dias** da ciência do fato.",
+  "tabelas": [
+   {
+    "titulo": "Graus de parentesco no Regimento",
+    "cab": [
+     "Situação",
+     "Grau",
+     "Base"
+    ],
+    "linhas": [
+     [
+      "Parentes ocupando simultaneamente cargos de Conselheiro (incompatibilidade)",
+      "Até o segundo grau",
+      "Art. 28"
+     ],
+     [
+      "Impedimento: parente ou cônjuge postulando como advogado; interesse de parente",
+      "Até o terceiro grau",
+      "Art. 152, III e IV"
+     ],
+     [
+      "Suspeição: parte credora ou devedora do cônjuge, companheiro ou parentes destes, em linha reta",
+      "Até o terceiro grau",
+      "Art. 153, III"
+     ]
+    ]
+   },
+   {
+    "titulo": "Impedimento x suspeição",
+    "cab": [
+     "Aspecto",
+     "Impedimento (art. 152)",
+     "Suspeição (art. 153)"
+    ],
+    "linhas": [
+     [
+      "Natureza",
+      "Vedação de exercer as funções no processo",
+      "Hipóteses de amizade íntima, inimizade, presentes, crédito ou débito e interesse no julgamento"
+     ],
+     [
+      "Declaração por foro íntimo",
+      "Não prevista",
+      "Admitida, sem declarar as razões (§ 1º)"
+     ],
+     [
+      "Arguição",
+      "Não há prazo específico nos textos fornecidos",
+      "Exceção na primeira oportunidade ou em 15 dias da ciência do fato (§ 3º)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Não podem ocupar simultaneamente cargos de Conselheiro parentes até o segundo grau, consanguíneos ou afins, em linha reta ou colateral.",
+   "Quando o parente atua como advogado no processo, o impedimento do Conselheiro vai até o terceiro grau.",
+   "O impedimento por advogado parente só se verifica quando o advogado já exercia o patrocínio da causa.",
+   "Há impedimento do Conselheiro que já emitiu juízo de mérito sobre a matéria.",
+   "Há impedimento quando a matéria examinada é objeto de Representação de autoria do próprio Conselheiro.",
+   "É suspeito o Conselheiro amigo íntimo ou inimigo de qualquer das partes ou de seus advogados.",
+   "O Conselheiro pode declarar-se suspeito por foro íntimo, sem declarar suas razões.",
+   "A exceção de suspeição é oferecida na primeira oportunidade de manifestação da parte ou em quinze dias da ciência do fato, e não em cinco dias úteis da portaria.",
+   "É ilegítima a suspeição provocada por quem a alega ou quando a parte praticou ato de manifesta aceitação do arguido."
+  ]
+ },
+ "16": {
+  "resumo": "Compete ao relator decidir, por **despacho singular**, sobre **pedidos de prorrogação** dos prazos regimentais ou dos fixados em diligências, e sobre representações de unidade técnica informando descumprimento de prazo (art. 172). O pedido deve ser **fundamentado** e ingressar **antes do vencimento** do prazo. Os pedidos de órgãos e entidades do **Complexo Administrativo** do DF devem ser subscritos pelos **dirigentes máximos** ou substitutos legalmente designados. Sem decisão tempestiva sobre pedido que cumpra os requisitos, o prazo fica **automaticamente prorrogado**. Quanto à diligência (art. 174), o ato deve assinar prazo; se for **omisso**, o prazo é de **trinta dias**, salvo disposição especial. Decorrido o prazo, extingue-se o direito de praticar o ato, independentemente de declaração, salvo **justo motivo** comprovado.",
+  "tabelas": [
+   {
+    "titulo": "Prorrogação de prazo (art. 172) e prazo de diligência (art. 174)",
+    "cab": [
+     "Tema",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Competência para decidir a prorrogação",
+      "Relator, por despacho singular"
+     ],
+     [
+      "Momento do pedido",
+      "Antes do vencimento do prazo fixado, com fundamentação"
+     ],
+     [
+      "Subscritores (Complexo Administrativo do DF)",
+      "Dirigentes máximos ou substitutos legalmente designados"
+     ],
+     [
+      "Falta de decisão tempestiva",
+      "Prazo automaticamente prorrogado, na forma solicitada"
+     ],
+     [
+      "Limite da prorrogação por despacho singular",
+      "Não pode superar o período inicialmente fixado"
+     ],
+     [
+      "Prorrogação de prazo recursal",
+      "Despacho singular uma única vez; segundo pedido apreciado pelo Plenário"
+     ],
+     [
+      "Diligência com ato omisso",
+      "Trinta dias, salvo disposição especial"
+     ],
+     [
+      "Decurso do prazo",
+      "Extingue-se o direito de praticar o ato, salvo justo motivo comprovado"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O relator decide, por despacho singular, os pedidos de prorrogação de prazos regimentais ou de diligências.",
+   "O pedido de prorrogação deve ser fundamentado e ingressar antes do vencimento do prazo.",
+   "Pedidos de órgãos do Complexo Administrativo do DF são subscritos pelos dirigentes máximos ou seus substitutos legalmente designados, e não por quaisquer servidores comissionados.",
+   "Sem decisão tempestiva sobre pedido fundamentado e tempestivo, o prazo fica automaticamente prorrogado, e não tacitamente indeferido.",
+   "A prorrogação por despacho singular não pode ser superior ao período inicialmente fixado.",
+   "A prorrogação do prazo recursal por despacho singular vale uma única vez; o segundo pedido vai ao Plenário.",
+   "Se o ato da diligência for omisso, o prazo é de trinta dias, e não quinze, salvo disposição especial.",
+   "Decorrido o prazo, extingue-se o direito de praticar o ato, independentemente de declaração, salvo justo motivo comprovado."
+  ]
+ }
+}

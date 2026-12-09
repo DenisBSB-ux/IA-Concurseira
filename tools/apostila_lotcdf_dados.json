@@ -1,0 +1,231 @@
+{
+ "1.1": {
+  "resumo": "O Tribunal de Contas do DF é órgão de controle externo. Quanto às **contas anuais do Governador**, ele as **aprecia**, faz **relatório analítico** e emite **parecer prévio**; o julgamento é da Câmara Legislativa. As contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos são **julgadas** pelo Tribunal (art. 1º, II). O julgamento pode ser de contas **regulares**, **regulares com ressalva** (impropriedade ou falta formal sem dano ao Erário) ou **irregulares** (omissão, ato ilegal, ilegítimo ou antieconômico, dano ao Erário, desfalque ou desvio). A jurisdição (art. 6º) alcança quem use, arrecade, guarde, gerencie ou administre recursos públicos, quem cause dano ao Erário, responsáveis por convênios (até o valor do repasse) e sucessores (até o limite do patrimônio transferido). O Tribunal tem **poder de normatizar** sobre suas atribuições e processos (art. 3º), aprecia para **registro** atos de admissão e de concessão inicial de aposentadorias, reformas e pensões (art. 39), e, verificada ilegalidade, assina prazo para correção e pode **sustar ato** (art. 45).",
+  "tabelas": [
+   {
+    "titulo": "Contas do Governador x contas dos demais responsáveis",
+    "cab": [
+     "Aspecto",
+     "Governador",
+     "Demais responsáveis"
+    ],
+    "linhas": [
+     [
+      "Atuação do Tribunal",
+      "Apreciação com relatório analítico e **parecer prévio**",
+      "**Julgamento** das contas"
+     ],
+     [
+      "Quem julga",
+      "Câmara Legislativa",
+      "Tribunal de Contas"
+     ],
+     [
+      "Base",
+      "Art. 1º, I",
+      "Art. 1º, II"
+     ]
+    ]
+   },
+   {
+    "titulo": "Providências diante de ilegalidade (art. 45)",
+    "cab": [
+     "Objeto",
+     "Se o responsável não atender ao prazo"
+    ],
+    "linhas": [
+     [
+      "Ato administrativo",
+      "Tribunal **sustará** a execução, comunicará a Câmara Legislativa e aplicará a multa do art. 57, II"
+     ],
+     [
+      "Contrato",
+      "Tribunal comunica a Câmara Legislativa, a quem compete a **sustação** e solicitar medidas ao Poder Executivo; se, em **noventa dias**, nada for feito, o Tribunal decide sobre a sustação"
+     ]
+    ]
+   },
+   {
+    "titulo": "Julgamento das contas (art. 17)",
+    "cab": [
+     "Resultado",
+     "Hipótese"
+    ],
+    "linhas": [
+     [
+      "Regulares",
+      "Exatidão dos demonstrativos, legalidade, legitimidade e economicidade"
+     ],
+     [
+      "Regulares com ressalva",
+      "Impropriedade ou falta formal **sem dano** ao Erário"
+     ],
+     [
+      "Irregulares",
+      "Omissão em prestar contas; ato ilegal, ilegítimo ou antieconômico; dano ao Erário; desfalque ou desvio"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "As contas anuais do Governador são apreciadas pelo Tribunal mediante parecer prévio; quem julga é a Câmara Legislativa.",
+   "As contas dos demais administradores e responsáveis são julgadas pelo próprio Tribunal.",
+   "Impropriedade ou falta formal sem dano ao Erário leva a contas regulares com ressalva.",
+   "Nas contas irregulares por dano ao Erário ou desfalque/desvio, fixa-se responsabilidade solidária do agente e do terceiro que concorreu para o dano.",
+   "O poder de normatizar do Tribunal refere-se às suas atribuições e à organização dos processos, com obrigatoriedade sob pena de responsabilidade.",
+   "Admissão de pessoal (exceto cargo em comissão) e concessão inicial de aposentadorias, reformas e pensões são apreciadas para registro.",
+   "Em caso de contrato ilegal não atendido, a sustação cabe à Câmara Legislativa; se ela ou o Executivo não agirem em noventa dias, o Tribunal decide.",
+   "Em caso de ato administrativo ilegal não atendido, o próprio Tribunal susta a execução e aplica multa (art. 57, II)."
+  ]
+ },
+ "1.2": {
+  "resumo": "O Tribunal de Contas compõe-se de **sete Conselheiros** (art. 62). Os **Auditores** não integram esse número, mas substituem os Conselheiros: em ausências e impedimentos por licença, férias ou outro afastamento legal **superior a trinta dias**, para completar quórum quando o titular comunica a impossibilidade de comparecer, e na **vacância** do cargo, até novo provimento. A convocação é feita pelo Presidente, observada a antiguidade no cargo; em caso de empate, a maior idade e, por fim, o maior tempo de serviço público (RI, art. 30). O Auditor em substituição tem as garantias, prerrogativas e impedimentos do titular e, nas demais atribuições da judicatura, as de **Juiz de Direito** da Justiça do DF e Territórios. Na distribuição das contas do Governador usa-se **rodízio** por ordem decrescente de antiguidade (RI, art. 121).",
+  "tabelas": [
+   {
+    "titulo": "Hipóteses de convocação do Auditor",
+    "cab": [
+     "Hipótese",
+     "Condição"
+    ],
+    "linhas": [
+     [
+      "Ausência ou impedimento",
+      "Licença, férias ou outro afastamento legal por prazo superior a trinta dias"
+     ],
+     [
+      "Completar quórum",
+      "Titular comunica ao Presidente do Tribunal ou da Câmara a impossibilidade de comparecer à sessão"
+     ],
+     [
+      "Vacância",
+      "Exercício das funções do cargo vago até novo provimento"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O Tribunal compõe-se de sete Conselheiros.",
+   "O Auditor substitui Conselheiro em afastamento por prazo superior a trinta dias.",
+   "O Auditor também é convocado para completar quórum e na vacância do cargo de Conselheiro.",
+   "A convocação é feita pelo Presidente do Tribunal.",
+   "A ordem de convocação é a antiguidade no cargo; depois, a maior idade; por fim, o maior tempo de serviço público.",
+   "Em substituição, o Auditor tem as mesmas garantias, prerrogativas e impedimentos do Conselheiro titular.",
+   "Nas demais atribuições da judicatura, o Auditor tem as de Juiz de Direito da Justiça do DF e Territórios.",
+   "O rodízio das contas do Governador segue a ordem decrescente de antiguidade (RI, art. 121)."
+  ]
+ },
+ "1.3": {
+  "resumo": "O Tribunal pode **dividir-se em Câmaras** por deliberação da **maioria absoluta** de seus membros titulares (art. 66 da LC); a competência, o número, a composição, a presidência e o funcionamento das Câmaras são regulados no Regimento Interno. A divisão é facultativa. Ao **Plenário** compete privativamente deliberar originariamente sobre matérias como o parecer prévio e relatório analítico das contas do Governador, pedidos da Câmara Legislativa, inabilitação de responsável e medidas cautelares, **representação** de Conselheiro, Auditor ou membro do Ministério Público junto ao Tribunal, denúncias, auditorias, inspeções e consultas (RI, art. 13). As decisões em processos de contas podem ser **preliminares** (sobrestar, citar, ouvir, diligenciar), **definitivas** (regulares, regulares com ressalva ou irregulares) ou **terminativas** (trancamento de contas iliquidáveis), conforme o art. 11.",
+  "tabelas": [
+   {
+    "titulo": "Espécies de decisão em contas (art. 11)",
+    "cab": [
+     "Espécie",
+     "Conteúdo"
+    ],
+    "linhas": [
+     [
+      "Preliminar",
+      "Antes do mérito: sobrestar o julgamento, ordenar citação ou audiência dos responsáveis, determinar diligências"
+     ],
+     [
+      "Definitiva",
+      "Julga as contas regulares, regulares com ressalva ou irregulares"
+     ],
+     [
+      "Terminativa",
+      "Ordena o trancamento das contas consideradas iliquidáveis (arts. 21 e 22)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O Tribunal pode dividir-se em Câmaras; é faculdade, não obrigação.",
+   "A divisão em Câmaras exige maioria absoluta dos membros titulares.",
+   "Competência, número, composição, presidência e funcionamento das Câmaras são regulados no Regimento Interno.",
+   "O parecer prévio sobre as contas do Governador é deliberado originariamente pelo Plenário.",
+   "A representação de Conselheiro, Auditor ou membro do Ministério Público junto ao Tribunal é matéria privativa do Plenário.",
+   "Inabilitação de responsável e medidas cautelares competem ao Plenário.",
+   "Decisão preliminar antecede o mérito; definitiva julga as contas; terminativa tranca as iliquidáveis.",
+   "O Tribunal aprecia (não julga) as contas do Governador, com relatório analítico e parecer prévio."
+  ]
+ },
+ "1.4": {
+  "resumo": "Os Conselheiros elegem, entre si, o **Presidente**, o **Vice-Presidente**, o Corregedor, o Ouvidor e o Regente da Escola de Contas para mandato de 2 anos, com início em 1º de janeiro dos anos ímpares (art. 67). A eleição é por escrutínio secreto, na última sessão ordinária de dezembro dos anos pares, exigindo-se pelo menos cinco Conselheiros titulares presentes; a do Presidente precede a dos demais. Os Conselheiros (sete: dois escolhidos pelo Governador, com aprovação da Câmara Legislativa, e cinco pela CLDF) têm as garantias de **vitaliciedade**, inamovibilidade e irredutibilidade, os mesmos direitos dos Desembargadores do TJDFT, e são julgados originariamente pelo **STJ** em crime comum e de responsabilidade (arts. 70 e 71). Os **Auditores**, em número de três, são nomeados pelo Governador mediante concurso público de provas e títulos, e só perdem o cargo por sentença judicial transitada em julgado após dois anos de exercício (arts. 74 e 75). O **Ministério Público** junto ao Tribunal rege-se pelos princípios de unidade, indivisibilidade e independência funcional, com atribuição de guarda da lei e fiscal de sua execução (art. 76).",
+  "tabelas": [
+   {
+    "titulo": "Conselheiros x Auditores",
+    "cab": [
+     "Aspecto",
+     "Conselheiros",
+     "Auditores"
+    ],
+    "linhas": [
+     [
+      "Investidura",
+      "Escolhidos pelo Governador (2, com aprovação da CLDF) e pela Câmara Legislativa (5)",
+      "Nomeados pelo Governador, mediante concurso público de provas e títulos, observada a ordem de classificação (3 Auditores)"
+     ],
+     [
+      "Vitaliciedade",
+      "Perdem o cargo só por sentença judicial transitada em julgado",
+      "Só após dois anos de exercício; antes disso não há vitaliciedade"
+     ],
+     [
+      "Regime aplicável",
+      "Mesmos direitos, garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Desembargadores do TJDFT",
+      "Vedações e restrições dos arts. 72 e 73 e exigências do art. 69, itens I a IV"
+     ],
+     [
+      "Foro",
+      "STJ, originariamente, em crime comum e de responsabilidade",
+      "Não consta foro específico nos artigos fornecidos"
+     ]
+    ]
+   },
+   {
+    "titulo": "Escolha dos Conselheiros",
+    "cab": [
+     "Autoridade",
+     "Vagas",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "Governador do DF (com aprovação da CLDF)",
+      "Dois",
+      "Um, alternadamente, entre Auditores e membros do MP junto ao Tribunal, em lista tríplice do Tribunal, por antiguidade e merecimento"
+     ],
+     [
+      "Câmara Legislativa",
+      "Cinco",
+      "Indica para a 1ª, 2ª, 4ª, 6ª e 7ª vagas; o Executivo, para a 3ª e a 5ª"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Os Conselheiros elegem, entre si, Presidente, Vice-Presidente, Corregedor, Ouvidor e Regente da Escola de Contas para mandato de 2 anos, iniciado em 1º de janeiro dos anos ímpares.",
+   "A eleição é por escrutínio secreto, exigida a presença de pelo menos cinco Conselheiros titulares, inclusive quem presidir o ato.",
+   "Na vaga eventual, a eleição ocorre na primeira sessão ordinária após a vacância; o eleito exerce o cargo no período restante.",
+   "Se a vaga ocorrer nos sessenta dias anteriores ao término do mandato, não há nova eleição.",
+   "Na ausência do Vice-Presidente, o Presidente é substituído pelo Conselheiro mais antigo em exercício no cargo.",
+   "Os Conselheiros são julgados originariamente pelo STJ, tanto em crime comum quanto em crime de responsabilidade.",
+   "O Auditor só perde o cargo por sentença judicial transitada em julgado após dois anos de exercício.",
+   "Dos Conselheiros escolhidos pelo Governador, um é, alternadamente, Auditor ou membro do MP, em lista tríplice do Tribunal, e não todos são de livre escolha."
+  ]
+ },
+ "1.5": {
+  "resumo": "Os cargos efetivos dos **Serviços Auxiliares** são providos por concurso público; as funções de confiança são exercidas exclusivamente por servidores efetivos, e os cargos em comissão são preenchidos por servidores de carreira nos percentuais mínimos legais (art. 62 do RI). O servidor de controle externo deve manter independência, serenidade e imparcialidade, representar à chefia contra falhas ou irregularidades, propor multas e guardar sigilo (art. 78). Quando credenciado pelo Presidente (ou por delegação, pelos dirigentes das unidades técnicas) para auditorias, inspeções e diligências, tem **livre ingresso** nos órgãos sujeitos à jurisdição do Tribunal, acesso a documentos e informações e competência para requerer informações (art. 79). O **teto remuneratório** dos servidores é a soma da remuneração em espécie de Conselheiro, mas ficam fora dele as vantagens dos incisos II a VII do art. 61 da Lei 8.112/1990 e as **vantagens de caráter pessoal** (art. 81). O Tribunal registra atos de admissão (exceto cargo em comissão) e a concessão inicial de aposentadorias, reformas e pensões, bem como melhorias posteriores que alterem o **fundamento legal** do ato inicial (art. 39).",
+  "tabelas": [],
+  "checklist": [
+   "Os cargos efetivos dos Serviços Auxiliares são providos por concurso público.",
+   "As funções de confiança são exercidas exclusivamente por servidores ocupantes de cargo efetivo.",
+   "O livre ingresso nos órgãos jurisdicionados é do servidor de controle externo credenciado, e não de qualquer servidor.",
+   "O credenciamento é feito pelo Presidente do Tribunal ou, por delegação, pelos dirigentes das unidades técnicas dos Serviços Auxiliares.",
+   "O servidor de controle externo deve manter rigoroso sigilo sobre dados e informações obtidos em razão do cargo.",
+   "O teto dos servidores é a remuneração em espécie percebida por Conselheiro, e não o subsídio do chefe do Poder Executivo.",
+   "As vantagens de caráter pessoal de qualquer natureza ficam excluídas do teto.",
+   "O Tribunal registra melhorias posteriores de aposentadoria, reforma ou pensão apenas quando alterarem o fundamento legal do ato concessório inicial; as demais dispensam novo registro."
+  ]
+ }
+}
