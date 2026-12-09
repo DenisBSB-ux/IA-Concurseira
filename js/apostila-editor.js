@@ -4,8 +4,9 @@
 const APED = { chave: null, original: '', url: '' };
 
 function apedEsc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function apedSlug(t){ return String(t).toLowerCase().trim().replace(/[^\p{L}\p{N}_\s-]/gu, '').replace(/\s+/g, '-'); }      // mesmo critério dos links do sumário (.md)
 function apedInline(s){
-  return apedEsc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/==(.+?)==/g, '<mark>$1</mark>').replace(/~~(.+?)~~/g, '<s>$1</s>').replace(/(^|[^*])\*([^*\s][^*]*?)\*/g, '$1<i>$2</i>');
+  return apedEsc(s).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, t, u) => /^(#|\.\.\/\.\.\/index\.html\?|https?:)/.test(u) ? `<a href="${u}" data-aped-a="1">${t}</a>` : m).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/==(.+?)==/g, '<mark>$1</mark>').replace(/~~(.+?)~~/g, '<s>$1</s>').replace(/(^|[^*])\*([^*\s][^*]*?)\*/g, '$1<i>$2</i>');
 }
 /* Markdown simples (títulos, listas, tabelas, citações, parágrafos) → HTML */
 function apedMdParaHtml(md){
@@ -14,7 +15,7 @@ function apedMdParaHtml(md){
     const l = L[i];
     if(!l.trim()){ i++; continue; }
     let m = l.match(/^(#{1,4})\s+(.*)$/);
-    if(m){ out.push(`<h${m[1].length}>${apedInline(m[2])}</h${m[1].length}>`); i++; continue; }
+    if(m){ out.push(`<h${m[1].length} id="${apedSlug(m[2].replace(/\*\*|==|~~/g, ''))}">${apedInline(m[2])}</h${m[1].length}>`); i++; continue; }
     if(/^\s*\|/.test(l)){
       const lin = []; while(i < L.length && /^\s*\|/.test(L[i])){ lin.push(L[i]); i++; }
       const cel = r => r.trim().replace(/^\||\|$/g, '').split('|').map(x => x.trim());
@@ -130,6 +131,12 @@ document.addEventListener('click', e => {
   const t = e.target; if(!t || !t.closest) return;
   const ed = t.closest('[data-ap-editar]'); if(ed){ e.preventDefault(); e.stopPropagation(); apostilaEditorAbrir(+ed.dataset.apEditar); return; }
   const mx = t.closest('[data-ap-max]'); if(mx){ e.preventDefault(); e.stopPropagation(); const cx = document.querySelector('#ap-pop .ap-pop-cx'); if(cx){ cx.classList.toggle('ap-max'); mx.textContent = cx.classList.contains('ap-max') ? '❐ Restaurar' : '⛶ Maximizar'; } return; }
+  const lk = t.closest('a[data-aped-a]'); if(lk){      // links do sumário e do "Treinar" dentro do texto editável
+    e.preventDefault(); e.stopPropagation(); const h = lk.getAttribute('href') || '';
+    if(h.charAt(0) === '#'){ const c = apedCorpo(); let alvo = null; try{ alvo = c && c.querySelector('[id="' + h.slice(1).replace(/"/g, '') + '"]'); }catch(_){} if(alvo) alvo.scrollIntoView({ block: 'start' }); else apedMsg('Destino não encontrado.'); return; }
+    if(/^\.\.\/\.\.\/index\.html\?/.test(h)){ if(APED.sujo && !confirm('Há alterações não salvas. Sair mesmo assim?')) return; location.href = 'index.html' + h.slice(h.indexOf('?')); return; }
+    window.open(h, '_blank', 'noopener'); return;
+  }
   const b = t.closest('button[data-aped]'); if(b){ e.preventDefault(); apedAcao(b); }
 }, true);
 document.addEventListener('change', e => {
