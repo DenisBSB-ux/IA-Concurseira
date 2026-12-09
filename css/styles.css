@@ -3304,3 +3304,13 @@ body:not(.theme-light) .busca-geral-topo input{ background:rgba(255,255,255,.07)
 body:not(.theme-light) .busca-geral-topo button{ color:#eef1f8; border-color:rgba(255,255,255,.25); }
 body:not(.theme-light) .busca-geral-li{ color:#eef1f8; }
 body:not(.theme-light) .busca-geral-li:hover, body:not(.theme-light) .busca-geral-li:focus-visible{ background:rgba(79,143,214,.28); }
+
+/* modo edição com a mesma formatação do PDF: faixas de nível, caixas, checklist e subtítulos */
+.aped-corpo p.aped-niv{ padding:6px 10px; border-left:4px solid #999; border-radius:4px; font-size:13px; }
+.aped-corpo p.aped-n1{ background:#fde2e0; border-left-color:#d9534f; } .aped-corpo p.aped-n2{ background:#fff3c4; border-left-color:#e0a800; }
+.aped-corpo p.aped-n3{ background:#dcf3e2; border-left-color:#2e9b57; } .aped-corpo p.aped-n4{ background:#ececf2; border-left-color:#9a9aa8; }
+.aped-corpo p.aped-chv{ background:#fffbe6; border:1px solid #e6d98a; border-radius:6px; padding:6px 10px; }
+.aped-corpo p.aped-sub{ color:#1d3f6e; font-weight:700; margin:1em 0 .3em; }
+.aped-corpo blockquote.aped-cob{ background:#e9f1fb; border-left-color:#3b78c2; } .aped-corpo blockquote.aped-peg{ background:#fdeceb; border-left-color:#d9534f; } .aped-corpo blockquote.aped-mac{ background:#e8f5ee; border-left-color:#2e9b57; }
+.aped-corpo ul.aped-ck{ list-style:none; padding-left:6px; } .aped-corpo ul.aped-ck .aped-cx{ margin-right:6px; }
+.aped-corpo th{ background:#dfe8f5; }
