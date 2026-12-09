@@ -266,9 +266,9 @@ const APOSTILAS = [
  },
  {
   "m": "Direito Civil",
-  "t": "Direito Civil — apostila completa (8 apostilas + itens complementares)",
+  "t": "Direito Civil — apostila completa (todos os itens do edital + anexo)",
   "id": "",
-  "kb": 4071,
+  "kb": 4241,
   "url": "apostilas/direito-civil/Direito_Civil_apostila.pdf",
   "local": true
  },
