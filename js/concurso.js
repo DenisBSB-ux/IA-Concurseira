@@ -891,3 +891,42 @@ function concursoChipFaltam(matBase){
 }
 
 concursoCarregar();
+
+
+/* ---------- busca geral (botão ao lado de "Todas as matérias"): matérias, assuntos, itens e subitens ---------- */
+function buscaGeralIndice(){
+  const mats = {}, out = [];
+  ALL_QUESTIONS.forEach(q => { if(q.duplicataOculta || !(q.t === 'CE' || q.t === 'MC')) return; const k = q.materia + '||' + (q.tema || 'Geral'); mats[k] = (mats[k] || 0) + 1; });
+  const nomes = [...new Set(ALL_QUESTIONS.map(q => q.materia))].filter(Boolean);
+  nomes.forEach(m => out.push({ tipo: 'Matéria', m, tema: '', n: ALL_QUESTIONS.filter(q => q.materia === m && !q.duplicataOculta).length, txt: concNorm(m) }));
+  Object.keys(mats).forEach(k => { const [m, tema] = k.split('||'); out.push({ tipo: /^\d+(\.\d+)+\.?\s/.test(tema) ? 'Subitem' : (/^\d+\.?\s/.test(tema) ? 'Item' : 'Assunto'), m, tema, n: mats[k], txt: concNorm(m + ' ' + tema) }); });
+  return out;
+}
+function buscaGeralAbrir(){
+  let el = document.getElementById('busca-geral-modal'); if(el) el.remove();
+  el = document.createElement('div'); el.id = 'busca-geral-modal'; el.className = 'busca-geral-modal';
+  el.innerHTML = '<div class="busca-geral-cx" role="dialog" aria-label="Busca geral"><div class="busca-geral-topo"><input type="search" id="busca-geral-in" placeholder="Buscar em todas as matérias, assuntos, itens e subitens…" autocomplete="off"><button type="button" data-busca-fechar="1" aria-label="Fechar">✕</button></div><div id="busca-geral-res" class="busca-geral-res"><p class="busca-geral-dica">Digite ao menos 2 letras.</p></div></div>';
+  document.body.appendChild(el);
+  const idx = buscaGeralIndice(), inp = el.querySelector('#busca-geral-in'), res = el.querySelector('#busca-geral-res');
+  const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  inp.addEventListener('input', () => {
+    const termos = concNorm(inp.value).split(' ').filter(Boolean);
+    if(inp.value.trim().length < 2){ res.innerHTML = '<p class="busca-geral-dica">Digite ao menos 2 letras.</p>'; return; }
+    const ach = idx.filter(x => termos.every(t => x.txt.includes(t))).slice(0, 80);
+    res.innerHTML = ach.length ? ach.map((x, i) => `<button type="button" class="busca-geral-li" data-busca-i="${i}"><span class="busca-geral-tp">${x.tipo}</span><span class="busca-geral-tx">${esc(x.tema || x.m)}${x.tema ? '<small>' + esc(x.m) + '</small>' : ''}</span><span class="busca-geral-n">${x.n}</span></button>`).join('') : '<p class="busca-geral-dica">Nada encontrado.</p>';
+    res._ach = ach;
+  });
+  el.addEventListener('click', ev => {
+    if(ev.target === el || ev.target.closest('[data-busca-fechar]')){ el.remove(); return; }
+    const b = ev.target.closest('[data-busca-i]'); if(!b || !res._ach) return;
+    const x = res._ach[+b.dataset.buscaI]; el.remove();
+    if(x.tema){   // assunto/item/subitem: treina só as questões dele
+      const qs = questoesDaMateria(x.m).filter(q => (q.tema || 'Geral') === x.tema);
+      if(qs.length){ STATE.materia = x.m; setLocalTab(x.m, 'simulado'); STATE.quiz = { queue: shuffle(qs.map(q => q.uid)), idx: 0, respostas: {}, finished: false, materia: x.m, tema: x.tema, origemErros: true }; salvarQuizEmAndamento(); render(); return; }
+    }
+    STATE.materia = x.m; render();
+  });
+  document.addEventListener('keydown', function fx(ev){ if(ev.key === 'Escape'){ el.remove(); document.removeEventListener('keydown', fx); } });
+  inp.focus();
+}
+document.addEventListener('click', e => { const t = e.target.closest && e.target.closest('[data-busca-geral]'); if(t) buscaGeralAbrir(); });
