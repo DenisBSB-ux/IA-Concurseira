@@ -95,7 +95,7 @@ async function apostilaEditorAbrir(i){
   const a = (typeof APOSTILAS !== 'undefined') ? APOSTILAS[i] : null; const box = document.getElementById('ap-pop'); if(!a || !a.url || !box) return;
   APED.url = a.url.replace(/\.pdf$/i, '.md'); APED.chave = APED.url; APED.i = i;
   const cx = box.querySelector('.ap-pop-cx'); const fr = box.querySelector('.ap-pop-fr'); if(!cx || !fr) return;
-  let res; try{ res = await fetch(APED.url); if(!res.ok) throw new Error(res.status); }catch(e){ alert('Não foi possível carregar o texto desta apostila para edição.'); return; }
+  let res; try{ res = await fetch(APED.url, { cache: 'no-cache' }); if(!res.ok) throw new Error(res.status); }catch(e){ alert('Não foi possível carregar o texto desta apostila para edição.'); return; }
   APED.original = apedMdParaHtml(await res.text());
   const nuvem = apedLocal() == null ? await apedNuvem('ler') : null; if(nuvem){ try{ localStorage.setItem('tcdf-apostila-ed:' + APED.chave, nuvem); }catch(_){} }
   let salvo = apedLocal(), antigo = false;
