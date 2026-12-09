@@ -7,9 +7,9 @@
 - **Legislação Tributária:** aguardar a lista TEC para conferir duplicatas e substituir as inéditas dos subitens 4.4, 11.2 e 22.2.
 
 
-## Decisões que dependem de você (09/12/2026)
-- [ ] **Anexo em todas as apostilas:** (a) Anexo com as páginas originais em PDF das apostilas antigas, ou (b) estrutura mesclada (resumo, tabelas, 2 questões por artigo, checklist) em todas? Recomendo (b).
-- [ ] **Varredura entre matérias:** aprovar o relatório (destino, item, quantidade, origem) antes de copiar; confirmar que a mesma questão pode ficar em duas matérias.
-- [ ] **Sem teto na importação do TEC:** confirmar que as questões deixadas de fora de D. Civil (264) e D. Tributário, só por o item já ter 10 ou mais, devem ser importadas.
-- [ ] **AFO (198):** aceitar a classificação em Contabilidade Pública (1: 76 · 11.3: 71 · 6.1: 26 · 4.2: 15 · 4.1: 9 · 6.3: 1) e importar em **+ Nova matéria**.
+## Decisões tomadas em 09/12/2026 (executar)
+- [x] **Anexo em todas as apostilas:** estrutura mesclada (resumo, tabelas, 2 questões por artigo, checklist) em todas, no padrão do Direito Civil (itens 9 a 20).
+- [x] **Varredura entre matérias:** entregar o relatório (destino, item, quantidade, origem) antes de copiar; só depois gerar os arquivos.
+- [x] **Sem teto na importação do TEC:** importar também as questões deixadas de fora só por o item já ter 10 ou mais (D. Civil 264 em andamento; D. Tributário a seguir).
+- [x] **AFO (198):** classificada em Contabilidade Pública e entregue em **+ Nova matéria**.
 - [ ] **TEC da LODF:** enviar o arquivo para comparar com o zip de 09/12.
