@@ -794,7 +794,7 @@ function renderEstatisticasPorMateria(){
   <div class="card-block" style="margin-top:22px;">
     <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
       <h3 style="margin:0;color:inherit;font-size:22px;">📈 Estatísticas por matéria</h3>
-      ${adapt.adapta ? `${(adapt.ocultas.length || foraDoCargoResumo().questoes) ? '<div class="conc-adapt">' + foraDoCargoBotao() + '</div>' : ''}` : ''}
+      <div class="conc-adapt" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;"><button type="button" class="conc-busca-bt" data-busca-geral="1" title="Buscar em todas as matérias, assuntos, itens e subitens">🔎 Busca geral</button>${adapt.adapta && (adapt.ocultas.length || foraDoCargoResumo().questoes) ? foraDoCargoBotao() : ''}</div>
     </div>
     <div class="resumo-dia">
       <div class="resumo-esq">

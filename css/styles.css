@@ -3275,3 +3275,21 @@ body:not(.theme-light) .sair-conf-cx{ background:#1b1f27; color:#e6e8ec; }
 .aped-pal .aped-cor{ width:26px; height:26px; border-radius:6px; padding:0; border:1px solid rgba(0,0,0,.35); cursor:pointer; }
 .aped-pal .aped-cor:hover{ outline:2px solid #4f8fd6; }
 body.theme-light .aped-pal{ background:#fff; }
+
+/* busca geral (botão ao lado de "Todas as matérias") */
+.conc-busca-bt{ display:inline-flex; align-items:center; gap:6px; font:inherit; font-size:12px; font-weight:600; padding:6px 12px; border-radius:999px; border:1px solid var(--paper-line); background:transparent; color:inherit; cursor:pointer; }
+.conc-busca-bt:hover{ border-color:var(--gold); background:rgba(79,143,214,.10); }
+.conc-busca-bt:focus-visible{ outline:2px solid var(--gold); outline-offset:2px; }
+.busca-geral-modal{ position:fixed; inset:0; z-index:9999; background:rgba(0,0,0,.55); display:flex; align-items:flex-start; justify-content:center; padding:8vh 16px 16px; }
+.busca-geral-cx{ background:var(--paper,#1c1f26); color:inherit; border:1px solid var(--paper-line); border-radius:12px; width:min(640px,100%); max-height:80vh; display:flex; flex-direction:column; overflow:hidden; }
+.busca-geral-topo{ display:flex; gap:8px; padding:12px; border-bottom:1px solid var(--paper-line); }
+.busca-geral-topo input{ flex:1; font:inherit; font-size:15px; padding:8px 12px; border-radius:8px; border:1px solid var(--paper-line); background:transparent; color:inherit; }
+.busca-geral-topo button{ font:inherit; font-size:16px; padding:4px 12px; border:1px solid var(--paper-line); border-radius:8px; background:transparent; color:inherit; cursor:pointer; }
+.busca-geral-res{ overflow:auto; padding:6px; }
+.busca-geral-dica{ font-size:13px; opacity:.7; padding:10px; margin:0; }
+.busca-geral-li{ display:flex; align-items:center; gap:10px; width:100%; text-align:left; font:inherit; font-size:14px; padding:8px 10px; border:0; border-radius:8px; background:transparent; color:inherit; cursor:pointer; }
+.busca-geral-li:hover, .busca-geral-li:focus-visible{ background:rgba(79,143,214,.14); outline:none; }
+.busca-geral-tp{ font-size:11px; font-weight:700; text-transform:uppercase; opacity:.75; min-width:62px; }
+.busca-geral-tx{ flex:1; display:flex; flex-direction:column; }
+.busca-geral-tx small{ font-size:12px; opacity:.65; }
+.busca-geral-n{ font-size:12px; opacity:.7; }
