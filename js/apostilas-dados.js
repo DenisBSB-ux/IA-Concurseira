@@ -17,70 +17,6 @@ const APOSTILAS = [
   "local": true
  },
  {
-  "m": "Direito Civil",
-  "t": "LINDB",
-  "id": "10sqZzerU1Qyq4xHTAKRPE-OUclfSh8rV",
-  "kb": 484,
-  "url": "apostilas/direito-civil-lindb.pdf",
-  "local": true
- },
- {
-  "m": "Direito Civil",
-  "t": "Pessoas Naturais",
-  "id": "1w1KqEoTTX4f3jK4Rgp_wCxYIs185MSm7",
-  "kb": 2657,
-  "url": "apostilas/direito-civil-pessoas-naturais.pdf",
-  "local": true
- },
- {
-  "m": "Direito Civil",
-  "t": "Pessoas Jurídicas",
-  "id": "1iJpxlqyVZxPU9WvkmOkGs03nAouFXEjI",
-  "kb": 520,
-  "url": "apostilas/direito-civil-pessoas-juridicas.pdf",
-  "local": true
- },
- {
-  "m": "Direito Civil",
-  "t": "Domicílio",
-  "id": "1ua37AamSKYEpGjl4kDr0tBLq7yAtdBbr",
-  "kb": 1197,
-  "url": "apostilas/direito-civil-domicilio.pdf",
-  "local": true
- },
- {
-  "m": "Direito Civil",
-  "t": "Bens",
-  "id": "1KOdtOQSIUtBB_c1q4o0jnRqQSc3XYXjH",
-  "kb": 840,
-  "url": "apostilas/direito-civil-bens.pdf",
-  "local": true
- },
- {
-  "m": "Direito Civil",
-  "t": "Negócio Jurídico",
-  "id": "1dDiFuZcHSyQbVRYIw7UPMSjPh1X9423w",
-  "kb": 796,
-  "url": "apostilas/direito-civil-negocio-juridico.pdf",
-  "local": true
- },
- {
-  "m": "Direito Civil",
-  "t": "Atos Jurídicos Lícitos e Ilícitos e Responsabilidade Civil",
-  "id": "1C0J4YYeLeYwI8bYXdY-RdSKKfzGbikzo",
-  "kb": 2439,
-  "url": "apostilas/direito-civil-atos-juridicos-licitos-e-ilicitos-e-responsabilidade-civil.pdf",
-  "local": true
- },
- {
-  "m": "Direito Civil",
-  "t": "Prescrição e Decadência",
-  "id": "10FKQOx4QBW9_E2CCOm_7r3rNbfg2kpRo",
-  "kb": 318,
-  "url": "apostilas/direito-civil-prescricao-e-decadencia.pdf",
-  "local": true
- },
- {
   "m": "Lei 14.133 220",
   "t": "Nova Lei de Licitações e Contratos (Lei 14.133/2021)",
   "id": "1xWibJ_HBoicKwv8pH_B4DkFGeWYNBIr6",
@@ -326,6 +262,14 @@ const APOSTILAS = [
   "id": "",
   "kb": 411,
   "url": "apostilas/legislacao-tributaria/Legislacao_Tributaria_apostila.pdf",
+  "local": true
+ },
+ {
+  "m": "Direito Civil",
+  "t": "Direito Civil — apostila completa (8 apostilas + itens complementares)",
+  "id": "",
+  "kb": 4071,
+  "url": "apostilas/direito-civil/Direito_Civil_apostila.pdf",
   "local": true
  },
 ];
