@@ -7906,7 +7906,6 @@ const CONCURSOS_EMBUTIDOS = [
      "n": 9,
      "t": "Direitos reais e obrigacionais",
      "subs": [
-      "9.1 Conceito; natureza; distinção. 8 Propriedade.",
       "9.1 Conceito.",
       "9.2 Noções gerais.",
       "9.3 Aquisição, perda; restrições ao direito de propriedade.",
