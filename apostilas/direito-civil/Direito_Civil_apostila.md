@@ -4,33 +4,35 @@
 
 🔴 1º nível: 65,5 a 98 pts · 🟡 2º nível: 33 a 65 pts · 🟢 3º nível: 0,5 a 32,5 pts · ⚪ Questões Inéditas: só inéditas, sem prova real (pontuação por assunto: questões de prova real da banca CEBRASPE + metade das demais; ▲ = com questões de 2024 a 2026)
 
-**Parte I** (8 apostilas de Direito Civil, sem alteração; só no PDF):
-
-- 🟢 1.1 Vigência, aplicação, obrigatoriedade, interpretação e integração das leis · 24 · ▲20
-- ⚪ 1.2 Conflito das leis no tempo · Questões Inéditas
-- 🟢 1.3 Eficácia das leis no espaço · 1 · ▲1
-- 🟢 2.1 Conceito · 11 · ▲4
-- 🟢 2.2 Início da pessoa natural · 5 · ▲5
-- 🟢 2.3 Personalidade · 8 · ▲6
-- 🟢 2.4 Capacidade · 32 · ▲21
-- 🟡 2.5 Direitos da personalidade · 54 · ▲30
-- 🟢 2.6 Domicílio · 29 · ▲27
-- 🟢 3.1 Disposições Gerais · 10 · ▲8
-- 🟢 3.2 Constituição · 14 · ▲8
-- 🟢 3.3 Extinção · 2 · ▲1
-- 🟢 3.4 Sociedades de fato · 4 · ▲4
-- 🟢 3.5 Associações · 20 · ▲12
-- 🟢 3.6 Fundações · 13 · ▲8
-- 🟢 4 Bens imóveis, móveis e públicos · 35 · ▲30
-- 🟢 5 Fato jurídico · 21 · ▲20
-- 🟡 6.1 Disposições gerais · 40 · ▲26
-- 🔴 6.2 Invalidade · 69 · ▲37
-- 🟢 7.1 Disposições gerais · 16 · ▲14
-- 🟢 8 Decadência · 13 · ▲9
-- 🔴 12.3 Obrigações decorrentes de atos ilícitos · 98 · ▲65
-
-**Parte II** (itens complementares):
-
+- **[1. Lei de introdução às normas do direito brasileiro](#1-lei-de-introdução-às-normas-do-direito-brasileiro)**
+  - 🟢 [1.1 Vigência, aplicação, obrigatoriedade, interpretação e integração das leis](#11-vigência-aplicação-obrigatoriedade-interpretação-e-integração-das-leis) · 24 · ▲20
+  - ⚪ [1.2 Conflito das leis no tempo](#12-conflito-das-leis-no-tempo) · Questões Inéditas
+  - 🟢 [1.3 Eficácia das leis no espaço](#13-eficácia-das-leis-no-espaço) · 1 · ▲1
+- **[2. Pessoas naturais](#2-pessoas-naturais)**
+  - 🟢 [2.1 Conceito](#21-conceito) · 11 · ▲4
+  - 🟢 [2.2 Início da pessoa natural](#22-início-da-pessoa-natural) · 5 · ▲5
+  - 🟢 [2.3 Personalidade](#23-personalidade) · 8 · ▲6
+  - 🟢 [2.4 Capacidade](#24-capacidade) · 32 · ▲21
+  - 🟡 [2.5 Direitos da personalidade](#25-direitos-da-personalidade) · 54 · ▲30
+  - 🟢 [2.6 Domicílio](#26-domicílio) · 29 · ▲27
+- **[3. Pessoas jurídicas](#3-pessoas-jurídicas)**
+  - 🟢 [3.1 Disposições Gerais](#31-disposições-gerais) · 10 · ▲8
+  - 🟢 [3.2 Constituição](#32-constituição) · 14 · ▲8
+  - 🟢 [3.3 Extinção](#33-extinção) · 2 · ▲1
+  - 🟢 [3.4 Sociedades de fato](#34-sociedades-de-fato) · 4 · ▲4
+  - 🟢 [3.5 Associações](#35-associações) · 20 · ▲12
+  - 🟢 [3.6 Fundações](#36-fundações) · 13 · ▲8
+- **[4. Bens imóveis, móveis e públicos](#4-bens-imóveis-móveis-e-públicos)**
+  - 🟢 [4 Bens imóveis, móveis e públicos](#4-bens-imóveis-móveis-e-públicos) · 35 · ▲30
+- **[5. Fato jurídico](#5-fato-jurídico)**
+  - 🟢 [5 Fato jurídico](#5-fato-jurídico) · 21 · ▲20
+- **[6. Negócio jurídico](#6-negócio-jurídico)**
+  - 🟡 [6.1 Disposições gerais](#61-disposições-gerais) · 40 · ▲26
+  - 🔴 [6.2 Invalidade](#62-invalidade) · 69 · ▲37
+- **[7. Prescrição](#7-prescrição)**
+  - 🟢 [7.1 Disposições gerais](#71-disposições-gerais) · 16 · ▲14
+- **[8. Decadência](#8-decadência)**
+  - 🟢 [8 Decadência](#8-decadência) · 13 · ▲9
 - **[9. Direitos reais e obrigacionais](#9-direitos-reais-e-obrigacionais)**
   - ⚪ [9.1 Conceito](#91-conceito) · Questões Inéditas
   - 🟢 [9.2 Noções gerais](#92-noções-gerais) · 3 · ▲3
@@ -48,6 +50,7 @@
 - **[12. Obrigações](#12-obrigações)**
   - 🟢 [12.1 Direitos reais, direitos pessoais](#121-direitos-reais-direitos-pessoais) · 1
   - 🟢 [12.2 Obrigações de dar, de fazer, de não fazer](#122-obrigações-de-dar-de-fazer-de-não-fazer) · 14 · ▲8
+  - 🔴 [12.3 Obrigações decorrentes de atos ilícitos](#123-obrigações-decorrentes-de-atos-ilícitos) · 98 · ▲65
   - 🟡 [12.4 Solidariedade, indivisibilidade, inexecução](#124-solidariedade-indivisibilidade-inexecução) · 41 · ▲32
   - 🟢 [12.5 Transmissão das obrigações](#125-transmissão-das-obrigações) · 10 · ▲7
   - 🟢 [12.6 Adimplemento e extinção](#126-adimplemento-e-extinção) · 29 · ▲19
@@ -161,6 +164,1158 @@
 | 🟢 18.3 Particular | 1 | 1 | CEBRASPE: 2026 (1) |
 | 🟢 18.4 Capacidade para testar | 1 | 1 | CEBRASPE: 2026 (1) |
 | 🟢 1.3 Eficácia das leis no espaço | 1 | 1 | Elaboração própria: 2026 (1) |
+
+## 1. Lei de introdução às normas do direito brasileiro
+
+### 1.1 Vigência, aplicação, obrigatoriedade, interpretação e integração das leis
+
+🟢 **3º nível — cobrança baixa** · 24 questões de prova real · ▲ 20 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C1.1%20Vig%C3%AAncia%2C%20aplica%C3%A7%C3%A3o%2C%20obrigatoriedade%2C%20interpreta%C3%A7%C3%A3o%20e%20integra%C3%A7%C3%A3o%20das%20leis)
+
+**Palavras-chave:** consequências práticas · valores jurídicos abstratos · costumes · direito adquirido · ato jurídico perfeito · coisa julgada · analogia · lei estrangeira
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (6), 2024 (6), 2023 (3), 2026 (1), 2022 (1) — total 17 |
+| Elaboração própria | 2026 (3) — total 3 |
+| Gran Cursos Online | 2026 (2) — total 2 |
+| AprovaLegis | 2026 (1) — total 1 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+
+**Texto da lei**
+
+- Art. 2º · Decreto-lei 4.657 Não se destinando à vigência temporária, a lei terá vigor até que outra a modifique ou revogue.
+  - § 1º A lei posterior revoga a anterior quando expressamente o declare, quando seja com ela incompatível ou quando regule inteiramente a matéria de que tratava a lei anterior.
+  - § 2º A lei nova, que estabeleça disposições gerais ou especiais a par das já existentes, não revoga nem modifica a lei anterior.
+  - § 3º Salvo disposição em contrário, a lei revogada não se restaura por ter a lei revogadora perdido a vigência.
+- Art. 1º · Decreto-lei 4.657 Salvo disposição contrária, a lei começa a vigorar em todo o país quarenta e cinco dias depois de oficialmente publicada.
+  - § 1º Nos Estados estrangeiros, a obrigatoriedade da lei brasileira, quando admitida, se inicia três meses depois de oficialmente publicada. (Vide Lei nº 5.338, de 16/10/1967)
+  - § 2º (Revogado pela Lei nº 12.036, de 1/10/2009)
+  - § 3º Se, antes de entrar a lei em vigor, ocorrer nova publicação de seu texto, destinada a correção, o prazo deste artigo e dos parágrafos anteriores começará a correr da nova publicação.
+  - § 4º As correções a texto de lei já em vigor consideram-se lei nova.
+- Art. 20. · Decreto-lei 4.657 Nas esferas administrativa, controladora e judicial, não se decidirá com base em valores jurídicos abstratos sem que sejam consideradas as consequências práticas da decisão.
+  - Parágrafo único. A motivação demonstrará a necessidade e a adequação da medida imposta ou da invalidação de ato, contrato, ajuste, processo ou norma administrativa, inclusive em face das possíveis alternativas. (Artigo acrescido pela Lei nº 13.655, de 25/4/2018)
+- Art. 4º · Decreto-lei 4.657 Quando a lei for omissa, o juiz decidirá o caso de acordo com a analogia, os costumes e os princípios gerais de direito.
+- Art. 6º · Decreto-lei 4.657 A Lei em vigor terá efeito imediato e geral, respeitados o ato jurídico perfeito, o direito adquirido e a coisa julgada. (“Caput” do artigo com redação dada pela Lei nº 3.238, de 1/8/1957)
+  - § 1º Reputa-se ato jurídico perfeito o já consumado segundo a lei vigente ao tempo em que se efetuou. (Parágrafo acrescido pela Lei nº 3.238, de 1/8/1957)
+  - § 2º Consideram-se adquiridos assim os direitos que o seu titular, ou alguém por ele, possa exercer, como aqueles cujo começo do exercício tenha termo prefixo, ou condição preestabelecida inalterável, a arbítrio de outrem. (Parágrafo acrescido pela Lei nº 3.238, de 1/8/1957)
+  - § 3º Chama-se coisa julgada ou caso julgado a decisão judicial de que já não caiba recurso. (Parágrafo acrescido pela Lei nº 3.238, de 1/8/1957)
+- Art. 22. · Decreto-lei 4.657 Na interpretação de normas sobre gestão pública, serão considerados os obstáculos e as dificuldades reais do gestor e as exigências das políticas públicas a seu cargo, sem prejuízo dos direitos dos administrados.
+  - § 1º Em decisão sobre regularidade de conduta ou validade de ato, contrato, ajuste, processo ou norma administrativa, serão consideradas as circunstâncias práticas que houverem imposto, limitado ou condicionado a ação do agente.
+  - § 2º Na aplicação de sanções, serão consideradas a natureza e a gravidade da infração cometida, os danos que dela provierem para a administração pública, as circunstâncias agravantes ou atenuantes e os antecedentes do agente.
+  - § 3º As sanções aplicadas ao agente serão levadas em conta na dosimetria das demais sanções de mesma natureza e relativas ao mesmo fato. (Artigo acrescido pela Lei nº 13.655, de 25/4/2018)
+- Art. 23. · Decreto-lei 4.657 A decisão administrativa, controladora ou judicial que estabelecer interpretação ou orientação nova sobre norma de conteúdo indeterminado, impondo novo dever ou novo condicionamento de direito, deverá prever regime de transição quando indispensável para que o novo dever ou condicionamento de direito seja cumprido de modo proporcional, equânime e eficiente e sem prejuízo aos interesses gerais.
+  - Parágrafo único. (VETADO). (Artigo acrescido pela Lei nº 13.655, de 25/4/2018)
+- Art. 7º · Decreto-lei 4.657 A lei do país em que for domiciliada a pessoa determina as regras sobre o começo e o fim da personalidade, o nome, a capacidade e os direitos de família.
+  - § 1º Realizando-se o casamento no Brasil, será aplicada a lei brasileira quanto aos impedimentos dirimentes e às formalidades da celebração.
+  - § 2º O casamento de estrangeiros poderá celebrar-se perante autoridades diplomáticas ou consulares do país de ambos os nubentes. (Parágrafo com redação dada pela Lei nº 3.238, de 1/8/1957)
+  - § 3º Tendo os nubentes domicílio diverso, regerá os casos de invalidade do matrimônio a lei do primeiro domicílio conjugal.
+  - § 4º O regime de bens, legal ou convencional, obedece à lei do país em que tiverem os nubentes domicílio, e, se este for diverso, à do primeiro domicílio conjugal. (Parágrafo retificado no DOU de 17/6/1943)
+  - § 5º O estrangeiro casado, que se naturalizar brasileiro, pode, mediante expressa anuência de seu cônjuge, requerer ao juiz, no ato de entrega do decreto de naturalização, se apostile ao mesmo a adoção do regime de comunhão parcial de bens, respeitados os direitos de terceiros e dada esta adoção ao competente registro. (Parágrafo com redação dada pela Lei nº 6.515, de 26/12/1977)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+
+**O que a banca cobra**
+
+- ★ Na gestão pública, os obstáculos e dificuldades reais do gestor e as exigências das políticas públicas devem ser considerados; a indisponibilidade do interesse público não afasta isso.
+- ★ Não há repristinação automática: a lei revogada só volta a valer se a nova lei assim determinar.
+- ★ Sem data fixada, a lei vigora 45 dias depois de oficialmente publicada, e não 30 (trinta) dias.
+- A decisão exige exame das consequências práticas e das alternativas; não se decide com base em valores jurídicos abstratos.
+- Na omissão da lei, o juiz decide por analogia, costumes e princípios gerais; os costumes são fonte subsidiária, e é falso que não são considerados fonte.
+- São adquiridos também os direitos que o titular possa exercer, ainda que não exercidos, e os de exercício sujeito a termo ou condição inalterável; não apenas o que já foi efetivamente exercido.
+- Analogia integra lacuna; a interpretação extensiva é método de interpretação, aplicado quando há lei cujo texto disse menos que o pretendido.
+- O juiz recorre a analogia, costumes e princípios gerais sem ordem rígida de preferência; não deve obedecer estritamente a uma ordem preferencial.
+- Consequencialismo: a decisão administrativa, controladora ou judicial exige exame das consequências práticas, e não só de valores abstratos.
+- O regime de transição vale para nova orientação sobre norma de conteúdo indeterminado, e não de conteúdo determinado.
+- É admitida a motivação por declaração de concordância com notas técnicas ou pareceres, que a integram; a vedação (não pode) não existe.
+- As correções a texto de lei já em vigor consideram-se lei nova; as feitas antes da vigência reabrem o prazo de vacância.
+
+> Macete: Gestor real, não ideal: a lei manda olhar a realidade dele. Repristinar só com ordem expressa.
+
+> Pegadinha: A banca confundiria a correção antes da vigência, que reabre o prazo, com a feita depois, que vira lei nova. A banca trocaria teleológico por literal ou gramatical, que se prendem ao texto e não à finalidade.
+
+### 1.2 Conflito das leis no tempo
+
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C1.2%20Conflito%20das%20leis%20no%20tempo)
+
+**Palavras-chave:** ato jurídico perfeito · coisa julgada · direito adquirido · termo prefixo · arbítrio de outrem · lei vigente · efetuado · direitos adquiridos
+
+**Texto da lei**
+
+- Art. 6º · Decreto-lei 4.657 A Lei em vigor terá efeito imediato e geral, respeitados o ato jurídico perfeito, o direito adquirido e a coisa julgada. (“Caput” do artigo com redação dada pela Lei nº 3.238, de 1/8/1957)
+  - § 1º Reputa-se ato jurídico perfeito o já consumado segundo a lei vigente ao tempo em que se efetuou. (Parágrafo acrescido pela Lei nº 3.238, de 1/8/1957)
+  - § 2º Consideram-se adquiridos assim os direitos que o seu titular, ou alguém por ele, possa exercer, como aqueles cujo começo do exercício tenha termo prefixo, ou condição preestabelecida inalterável, a arbítrio de outrem. (Parágrafo acrescido pela Lei nº 3.238, de 1/8/1957)
+  - § 3º Chama-se coisa julgada ou caso julgado a decisão judicial de que já não caiba recurso. (Parágrafo acrescido pela Lei nº 3.238, de 1/8/1957)
+
+**O que a banca cobra**
+
+- ★ Ato jurídico perfeito é o já consumado segundo a lei vigente ao tempo em que foi efetuado.
+- ★ A lei em vigor tem efeito imediato e geral, respeitando ato jurídico perfeito, direito adquirido e coisa julgada.
+- ★ Direitos adquiridos são os que o titular ou alguém por ele possa exercer, inclusive os sujeitos a termo prefixo ou condição inalterável a arbítrio de outrem.
+- Coisa julgada ou caso julgado é a decisão judicial de que já não caiba recurso.
+- Lei nova respeita ato jurídico perfeito, direito adquirido e coisa julgada; esta também é protegida, não podendo ser alcançada pela nova lei.
+- Direito adquirido é o que já pode ser exercido, inclusive o sujeito a termo prefixo ou condição preestabelecida inalterável ao arbítrio de outrem; não exige exercício efetivo.
+- Coisa julgada é a decisão de que não caiba recurso, e não a sentença ainda recorrível apenas publicada.
+- Tem direito adquirido quem tem exercício com termo prefixo ou condição preestabelecida inalterável a arbítrio de outrem, mesmo sem exercê-lo.
+- Direito sujeito a condição preestabelecida só é adquirido se inalterável ao arbítrio de outrem; condição alterável livremente por outrem afasta o direito adquirido.
+
+> Macete: Imediato e geral, mas com três limites. Condição inalterável por outrem ainda gera direito adquirido.
+
+### 1.3 Eficácia das leis no espaço
+
+🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C1.3%20Efic%C3%A1cia%20das%20leis%20no%20espa%C3%A7o)
+
+**Palavras-chave:** lei do país · domiciliada · soberania nacional · ordem pública · bons costumes · personalidade · direitos de família · qualificar os bens
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (1) — total 1 |
+
+**Texto da lei**
+
+- Art. 7º · Decreto-lei 4.657 A lei do país em que for domiciliada a pessoa determina as regras sobre o começo e o fim da personalidade, o nome, a capacidade e os direitos de família.
+  - § 1º Realizando-se o casamento no Brasil, será aplicada a lei brasileira quanto aos impedimentos dirimentes e às formalidades da celebração.
+  - § 2º O casamento de estrangeiros poderá celebrar-se perante autoridades diplomáticas ou consulares do país de ambos os nubentes. (Parágrafo com redação dada pela Lei nº 3.238, de 1/8/1957)
+  - § 3º Tendo os nubentes domicílio diverso, regerá os casos de invalidade do matrimônio a lei do primeiro domicílio conjugal.
+  - § 4º O regime de bens, legal ou convencional, obedece à lei do país em que tiverem os nubentes domicílio, e, se este for diverso, à do primeiro domicílio conjugal. (Parágrafo retificado no DOU de 17/6/1943)
+  - § 5º O estrangeiro casado, que se naturalizar brasileiro, pode, mediante expressa anuência de seu cônjuge, requerer ao juiz, no ato de entrega do decreto de naturalização, se apostile ao mesmo a adoção do regime de comunhão parcial de bens, respeitados os direitos de terceiros e dada esta adoção ao competente registro. (Parágrafo com redação dada pela Lei nº 6.515, de 26/12/1977)
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 10. · Decreto-lei 4.657 A sucessão por morte ou por ausência obedece à lei do país em que domiciliado o defunto ou o desaparecido, qualquer que seja a natureza e a situação dos bens.
+  - § 1º A sucessão de bens de estrangeiros, situados no País, será regulada pela lei brasileira em benefício do cônjuge ou dos filhos brasileiros, ou de quem os represente, sempre que não lhes seja mais favorável a lei pessoal do de cujus. (Parágrafo com redação dada pela Lei nº 9.047, de 18/5/1995)
+  - § 2º A lei do domicílio do herdeiro ou legatário regula a capacidade para suceder.
+- Art. 17. · Decreto-lei 4.657 As leis, atos e sentenças de outro país, bem como quaisquer declarações de vontade, não terão eficácia no Brasil, quando ofenderem a soberania nacional, a ordem pública e os bons costumes.
+- Art. 8º · Decreto-lei 4.657 Para qualificar os bens e regular as relações a eles concernentes, aplicar-se-á a lei do país em que estiverem situados.
+  - § 1º Aplicar-se-á a lei do país em que for domiciliado o proprietário, quanto aos bens moveis que ele trouxer ou se destinarem a transporte para outros lugares.
+  - § 2º O penhor regula-se pela lei do domicílio que tiver a pessoa, em cuja posse se encontre a coisa apenhada.
+- Art. 9º · Decreto-lei 4.657 Para qualificar e reger as obrigações, aplicar-se-á a lei do país em que se constituírem.
+  - § 1º Destinando-se a obrigação a ser executada no Brasil e dependendo de forma essencial, será esta observada, admitidas as peculiaridades da lei estrangeira quanto aos requisitos extrínsecos do ato.
+  - § 2º A obrigação resultante do contrato reputa-se constituida no lugar em que residir o proponente.
+
+**O que a banca cobra**
+
+- ★ Barreira à eficácia de lei, ato ou sentença estrangeira: ordem pública, soberania nacional e bons costumes, em conjunto, e não exclusivamente um deles.
+- ★ A lei do país de domicílio da pessoa rege começo e fim da personalidade, nome, capacidade e direitos de família.
+- ★ Para bens aplica-se a lei do país onde estiverem situados, e não a do domicílio do proprietário.
+- Para qualificar e reger as obrigações aplica-se a lei do país em que se constituírem.
+- A sucessão por morte obedece à lei do país de domicílio do falecido, e não à do país dos bens.
+- Personalidade, nome, capacidade e direitos de família regem-se pela lei do domicílio da pessoa; sem domicílio, vale a residência ou o lugar onde se encontre.
+- No casamento celebrado no Brasil, aplica-se a lei brasileira quanto aos impedimentos dirimentes e formalidades da celebração; a lei do domicílio dos nubentes não rege esses pontos.
+- Com domicílios diversos dos nubentes, vale a lei do primeiro domicílio conjugal para invalidade e regime de bens.
+- Divórcio estrangeiro de brasileiro exige homologação e, segundo a redação originária da LINDB, prazo de um ano da sentença; independe de prazo não é a regra literal.
+- Sucessão de bens de estrangeiro no Brasil segue a lei brasileira em favor de cônjuge ou filhos brasileiros, salvo se mais favorável a lei pessoal; capacidade sucessória segue o domicílio do herdeiro.
+
+> Macete: Estatuto pessoal = domicílio. Bens = lugar da situação.
+
+> Pegadinha: A banca restringiria a ofensa a um só dos limites, como a soberania ou os bons costumes. Aplicar a lei da nacionalidade, e não a do domicílio.
+
+## 2. Pessoas naturais
+
+### 2.1 Conceito
+
+🟢 **3º nível — cobrança baixa** · 11 questões de prova real · ▲ 4 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C2.1%20Conceito)
+
+**Palavras-chave:** direito ao esquecimento · constituição federal · passagem do tempo · intenção difamatória · desprezo público · emprego do nome · voz humana · direito à imagem
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (7), 2026 (1) — total 8 |
+| Elaboração própria | 2026 (3) — total 3 |
+
+**Texto da lei**
+
+- Art. 20. · Lei 10.406 Salvo se autorizadas, ou se necessárias à administração da justiça ou à manutenção da ordem pública, a divulgação de escritos, a transmissão da palavra, ou a publicação, a exposição ou a utilização da imagem de uma pessoa poderão ser proibidas, a seu requerimento e sem prejuízo da indenização que couber, se lhe atingirem a honra, a boa fama ou a respeitabilidade, ou se se destinarem a fins comerciais.
+  - Parágrafo único. Em se tratando de morto ou de ausente, são partes legítimas para requerer essa proteção o cônjuge, os ascendentes ou os descendentes.
+- Art. 21. · Lei 10.406 A vida privada da pessoa natural é inviolável, e o juiz, a requerimento do interessado, adotará as providências necessárias para impedir ou fazer cessar ato contrário a esta norma.
+- Art. 17. · Lei 10.406 O nome da pessoa não pode ser empregado por outrem em publicações ou representações que a exponham ao desprezo público, ainda quando não haja intenção difamatória.
+- Art. 7º · Lei 10.406 Pode ser declarada a morte presumida, sem decretação de ausência:
+  - I - se for extremamente provável a morte de quem estava em perigo de vida;
+  - II - se alguém, desaparecido em campanha ou feito prisioneiro, não for encontrado até dois anos após o término da guerra.
+  - Parágrafo único. A declaração da morte presumida, nesses casos, somente poderá ser requerida depois de esgotadas as buscas e averiguações, devendo a sentença fixar a data provável do falecimento.
+- Art. 30. · Lei 10.406 Os herdeiros, para se imitirem na posse dos bens do ausente, darão garantias da restituição deles, mediante penhores ou hipotecas equivalentes aos quinhões respectivos.
+  - § 1º Aquele que tiver direito à posse provisória, mas não puder prestar a garantia exigida neste artigo, será excluído, mantendo-se os bens que lhe deviam caber sob a administração do curador, ou de outro herdeiro designado pelo juiz, e que preste essa garantia.
+  - § 2º Os ascendentes, os descendentes e o cônjuge, uma vez provada a sua qualidade de herdeiros, poderão, independentemente de garantia, entrar na posse dos bens do ausente.
+- Art. 39. · Lei 10.406 Regressando o ausente nos dez anos seguintes à abertura da sucessão definitiva, ou algum de seus descendentes ou ascendentes, aquele ou estes haverão só os bens existentes no estado em que se acharem, os sub-rogados em seu lugar, ou o preço que os herdeiros e demais interessados houverem recebido pelos bens alienados depois daquele tempo.
+  - Parágrafo único. Se, nos dez anos a que se refere este artigo, o ausente não regressar, e nenhum interessado promover a sucessão definitiva, os bens arrecadados passarão ao domínio do Município ou do Distrito Federal, se localizados nas respectivas circunscrições, incorporando-se ao domínio da União, quando situados em território federal.
+- Art. 8º · Lei 10.406 Se dois ou mais indivíduos falecerem na mesma ocasião, não se podendo averiguar se algum dos comorientes precedeu aos outros, presumir-se-ão simultaneamente mortos.
+- Art. 14. · Lei 10.406 É válida, com objetivo científico, ou altruístico, a disposição gratuita do próprio corpo, no todo ou em parte, para depois da morte.
+  - Parágrafo único. O ato de disposição pode ser livremente revogado a qualquer tempo.
+
+**O que a banca cobra**
+
+- ★ O direito ao esquecimento é incompatível com a Constituição, e não compatível; abusos de expressão são julgados caso a caso.
+- ★ Expor a pessoa ao desprezo público pelo uso do nome é ilícito mesmo sem intenção difamatória, e não lícito por falta de dolo.
+- ★ A voz integra o direito à imagem e à identidade pessoal; não é direito autônomo desvinculado deles.
+- A indenização por uso comercial não autorizado da imagem independe de prova do prejuízo, e não depende de provas de efetivo dano.
+- A regra legal da imagem exige autorização, mas o STF a afastou para biografias: prescinde de autorização prévia, inclusive de familiares.
+- A morte presumida sem ausência só pode ser requerida depois de esgotadas as buscas e averiguações; não se prescinde delas.
+- Os herdeiros necessários, ascendentes, descendentes e cônjuge, entram na posse provisória independentemente de garantia, provada a qualidade de herdeiros.
+- No regresso em dez anos, o ausente recebe apenas os bens no estado em que se acharem, os sub-rogados ou o preço pago, e não a integralidade originária.
+- Falecidos na mesma ocasião sem se saber quem precedeu, os comorientes presumem-se simultaneamente mortos e um não herda do outro.
+- O corpo pode ser disposto gratuitamente para depois da morte, com objetivo científico ou altruístico, e o ato é livremente revogável.
+- A ausência só é declarada se o desaparecido não deixou procurador a quem caiba administrar os bens, e não ainda que tenha deixado.
+
+> Macete: Esquecimento: incompatível com a Constituição; cada abuso se julga no caso. Desprezo público pelo nome: ilícito, com ou sem ânimo de difamar.
+
+> Pegadinha: A banca trocaria “prescinde” por “exige” autorização prévia. A banca estenderia a dispensa de garantia a todos os herdeiros, inclusive colaterais.
+
+### 2.2 Início da pessoa natural
+
+🟢 **3º nível — cobrança baixa** · 5 questões de prova real · ▲ 5 de 2024–26 · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C2.2%20In%C3%ADcio%20da%20pessoa%20natural)
+
+**Palavras-chave:** nascimento com vida · nascituro · concepção · teoria concepcionista · personalidade civil · teoria natalista · alimentos gravídicos · condição suspensiva
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (2), 2026 (2) — total 4 |
+| Elaboração própria | 2026 (1) — total 1 |
+
+**Texto da lei**
+
+- Art. 2º · Lei 10.406 A personalidade civil da pessoa começa do nascimento com vida; mas a lei põe a salvo, desde a concepção, os direitos do nascituro.
+- Art. 5º · Lei 10.406 A menoridade cessa aos dezoito anos completos, quando a pessoa fica habilitada à prática de todos os atos da vida civil.
+  - Parágrafo único. Cessará, para os menores, a incapacidade:
+  - I - pela concessão dos pais, ou de um deles na falta do outro, mediante instrumento público, independentemente de homologação judicial, ou por sentença do juiz, ouvido o tutor, se o menor tiver dezesseis anos completos;
+  - II - pelo casamento;
+  - III - pelo exercício de emprego público efetivo;
+  - IV - pela colação de grau em curso de ensino superior;
+  - V - pelo estabelecimento civil ou comercial, ou pela existência de relação de emprego, desde que, em função deles, o menor com dezesseis anos completos tenha economia própria.
+- Art. 9º · Lei 10.406 Serão registrados em registro público:
+  - I - os nascimentos, casamentos e óbitos;
+  - II - a emancipação por outorga dos pais ou por sentença do juiz;
+  - III - a interdição por incapacidade absoluta ou relativa;
+  - IV - a sentença declaratória de ausência e de morte presumida.
+- Art. 6º · Lei 10.406 A existência da pessoa natural termina com a morte; presume-se esta, quanto aos ausentes, nos casos em que a lei autoriza a abertura de sucessão definitiva.
+
+**O que a banca cobra**
+
+- ★ É natalista: o nascimento com vida inicia a personalidade, e a lei resguarda desde a concepção os direitos do nascituro.
+- ★ A personalidade civil começa do nascimento com vida, mas a lei protege desde a concepção os direitos do nascituro.
+- ★ Quem sustenta que a personalidade começa com o nascimento e o nascituro tem direitos sob condição é a teoria natalista; a concepcionista reconhece personalidade desde a concepção.
+- Nascimentos, casamentos e óbitos são registrados em registro público por força de lei; o registro é obrigatório, não facultativo.
+- A existência da pessoa natural termina com a morte, e a morte presumida também é admitida em hipóteses legais, e não apenas a morte real.
+- Personalidade começa com o nascimento com vida, com direitos do nascituro postos a salvo desde a concepção, e a menoridade cessa aos 18 anos, e não concepção ou 16 anos.
+- Estão certos os itens sobre a lei pôr a salvo os direitos do nascituro desde a concepção e sobre a ausência de dano moral em erro de exame sem repercussão.
+- A cessação da incapacidade do menor com dezesseis anos pela concessão dos pais se faz por instrumento público, independentemente de homologação judicial; exige homologação é erro.
+- A menoridade cessa aos dezoito anos; antes, a incapacidade cessa também pelo casamento ou colação de grau em curso superior.
+
+> Macete: Natalista: nasce com vida; o nascituro tem direitos resguardados. Natalista: nasce, vira pessoa. Concepcionista: concebido, já é pessoa.
+
+> Pegadinha: A banca trocaria “natalista” por “concepcionista”. Confundir capacidade plena (18 anos) com os 16 anos, que só permitem emancipação.
+
+### 2.3 Personalidade
+
+🟢 **3º nível — cobrança baixa** · 8 questões de prova real · ▲ 6 de 2024–26 · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C2.3%20Personalidade)
+
+**Palavras-chave:** gênero neutro · absolutamente incapazes · legitimidade · cessação de lesão · colaterais · pessoa · capaz · direitos e deveres
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (4), 2024 (2), 2022 (2) — total 8 |
+
+**Texto da lei**
+
+- Art. 4º · Lei 10.406 São incapazes, relativamente a certos atos ou à maneira de os exercer:
+  - I - os maiores de dezesseis e menores de dezoito anos;
+  - II - os ébrios habituais e os viciados em tóxico;
+  - III - aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade;
+  - IV - os pródigos.
+  - Parágrafo único. A capacidade dos indígenas será regulada por legislação especial.
+- Art. 12. · Lei 10.406 Pode-se exigir que cesse a ameaça, ou a lesão, a direito da personalidade, e reclamar perdas e danos, sem prejuízo de outras sanções previstas em lei.
+  - Parágrafo único. Em se tratando de morto, terá legitimação para requerer a medida prevista neste artigo o cônjuge sobrevivente, ou qualquer parente em linha reta, ou colateral até o quarto grau.
+- Art. 1º · Lei 10.406 Toda pessoa é capaz de direitos e deveres na ordem civil.
+- Art. 6º · Lei 10.406 A existência da pessoa natural termina com a morte; presume-se esta, quanto aos ausentes, nos casos em que a lei autoriza a abertura de sucessão definitiva.
+- Art. 4º · Decreto-lei 4.657 Quando a lei for omissa, o juiz decidirá o caso de acordo com a analogia, os costumes e os princípios gerais de direito.
+- Art. 7º · Lei 10.406 Pode ser declarada a morte presumida, sem decretação de ausência:
+  - I - se for extremamente provável a morte de quem estava em perigo de vida;
+  - II - se alguém, desaparecido em campanha ou feito prisioneiro, não for encontrado até dois anos após o término da guerra.
+  - Parágrafo único. A declaração da morte presumida, nesses casos, somente poderá ser requerida depois de esgotadas as buscas e averiguações, devendo a sentença fixar a data provável do falecimento.
+- Art. 8º · Lei 10.406 Se dois ou mais indivíduos falecerem na mesma ocasião, não se podendo averiguar se algum dos comorientes precedeu aos outros, presumir-se-ão simultaneamente mortos.
+- Art. 11. · Lei 10.406 Com exceção dos casos previstos em lei, os direitos da personalidade são intransmissíveis e irrenunciáveis, não podendo o seu exercício sofrer limitação voluntária.
+
+**O que a banca cobra**
+
+- ★ Podem requerer a cessação da lesão ao morto o cônjuge, qualquer parente em linha reta e os colaterais até o quarto grau, e não somente cônjuge, ascendente e descendente.
+- ★ Toda pessoa é capaz de direitos e deveres na ordem civil; trata-se da capacidade de direito, inerente à personalidade.
+- ★ Os maiores de dezesseis e menores de dezoito anos são relativamente incapazes a certos atos ou à maneira de exercê-los, e não absolutamente incapazes.
+- Os pródigos são relativamente incapazes a certos atos ou à maneira de os exercer.
+- A capacidade dos indígenas é regulada por legislação especial, e o Código Civil não os considera absolutamente incapazes.
+- Existência legal termina com a morte; quanto aos ausentes, presume-se quando a lei autoriza a sucessão definitiva.
+- Lacuna normativa não impede reconhecer gênero neutro no registro; juiz supre por analogia e princípios gerais, e legalidade estrita não obsta.
+- Existência termina com a morte, e a morte presumida sem ausência é possível se for extremamente provável a morte de quem estava em perigo de vida.
+- Comorientes são presumidos mortos simultaneamente quando não se sabe quem morreu primeiro, e não o mais idoso antes.
+- O Judiciário pode acolher o pedido de retificação para gênero neutro, com base na dignidade da pessoa humana; a ausência de previsão legal não impede a decisão.
+- A autodeterminação de gênero decorre da proteção geral à personalidade, e a falta de lei específica não nega o direito material.
+- O direito à indenização por dano moral é transmissível aos herdeiros, que têm legitimidade para ajuizar ou prosseguir a ação.
+
+> Macete: Cessar lesão: vai até colateral de 4º grau; imagem: só cônjuge, ascendente e descendente. Capacidade de direito: todos têm.
+
+### 2.4 Capacidade
+
+🟢 **3º nível — cobrança baixa** · 32 questões de prova real · ▲ 21 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C2.4%20Capacidade)
+
+**Palavras-chave:** absolutamente incapazes · exprimir sua vontade · emancipação · dezesseis anos · instrumento público · pródigos · capacidade · capacidade civil plena
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2022 (8), 2025 (7), 2024 (5), 2026 (5), 2023 (3) — total 28 |
+| Elaboração própria | 2026 (2) — total 2 |
+| AprovaLegis | 2026 (1) — total 1 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+
+**Texto da lei**
+
+- Art. 5º · Lei 10.406 A menoridade cessa aos dezoito anos completos, quando a pessoa fica habilitada à prática de todos os atos da vida civil.
+  - Parágrafo único. Cessará, para os menores, a incapacidade:
+  - I - pela concessão dos pais, ou de um deles na falta do outro, mediante instrumento público, independentemente de homologação judicial, ou por sentença do juiz, ouvido o tutor, se o menor tiver dezesseis anos completos;
+  - II - pelo casamento;
+  - III - pelo exercício de emprego público efetivo;
+  - IV - pela colação de grau em curso de ensino superior;
+  - V - pelo estabelecimento civil ou comercial, ou pela existência de relação de emprego, desde que, em função deles, o menor com dezesseis anos completos tenha economia própria.
+- Art. 4º · Lei 10.406 São incapazes, relativamente a certos atos ou à maneira de os exercer:
+  - I - os maiores de dezesseis e menores de dezoito anos;
+  - II - os ébrios habituais e os viciados em tóxico;
+  - III - aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade;
+  - IV - os pródigos.
+  - Parágrafo único. A capacidade dos indígenas será regulada por legislação especial.
+- Art. 3º · Lei 10.406 São absolutamente incapazes de exercer pessoalmente os atos da vida civil os menores de 16 (dezesseis) anos.
+  - I - (Revogado)
+  - II - (Revogado)
+  - III - (Revogado)
+- Art. 1º · Lei 10.406 Toda pessoa é capaz de direitos e deveres na ordem civil.
+- Art. 666. · Lei 10.406 O maior de dezesseis e menor de dezoito anos não emancipado pode ser mandatário, mas o mandante não tem ação contra ele senão de conformidade com as regras gerais, aplicáveis às obrigações contraídas por menores.
+
+**O que a banca cobra**
+
+- ★ Entre os relativamente incapazes estão os pródigos, e não menores de dezesseis anos, que são absolutamente incapazes.
+- ★ Os pródigos são relativamente incapazes, e não absolutamente.
+- ★ A emancipação concedida pelos pais por instrumento público dispensa homologação judicial, bastando dezesseis anos completos.
+- Deficiência não gera incapacidade absoluta; só o menor de 16 anos é absolutamente incapaz.
+- Viciados em tóxicos são relativamente incapazes, e não absolutamente incapazes.
+- Emancipação voluntária pelos pais, aos 16 anos, vale com o instrumento público e dispensa homologação judicial.
+- Enfermidade ou deficiência mental não gera incapacidade absoluta; só os menores de 16 anos são absolutamente incapazes.
+- São absolutamente incapazes apenas os menores de dezesseis anos, e não os demais casos listados.
+- Absolutamente incapazes são só os menores de dezesseis anos; quem não pode exprimir sua vontade é relativamente incapaz.
+- Redução da capacidade de exprimir a vontade não torna incapaz por si só; a incapacidade relativa exige não poder exprimir a vontade, e a absoluta é só do menor de dezesseis anos.
+- Só a deficiência mental saiu das causas de incapacidade absoluta; a idade (menores de 16 anos) permanece critério, e não deixaram de ser consideradas ambas.
+- O relativamente incapaz age sozinho em hipóteses legais, como ser mandatário e testemunhar, sem assistência do representante.
+
+> Macete: Absoluta: só menor de 16. De 16 a 18 anos: pode ser mandatário e testemunha.
+
+> Pegadinha: A banca trocaria “relativamente incapaz” por “absolutamente incapaz”. A banca trocaria “dispensa-se” por “exige-se” a homologação judicial.
+
+### 2.5 Direitos da personalidade
+
+🟡 **2º nível — cobrança média** · 54 questões de prova real · ▲ 30 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C2.5%20Direitos%20da%20personalidade)
+
+**Palavras-chave:** direitos da personalidade · nome civil · nascituro · imagem · direito da personalidade · nascimento com vida · concepção · pseudônimo
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (19), 2023 (13), 2022 (11), 2024 (8), 2025 (3) — total 54 |
+
+**Texto da lei**
+
+- Art. 16. · Lei 10.406 Toda pessoa tem direito ao nome, nele compreendidos o prenome e o sobrenome.
+- Art. 20. · Lei 10.406 Salvo se autorizadas, ou se necessárias à administração da justiça ou à manutenção da ordem pública, a divulgação de escritos, a transmissão da palavra, ou a publicação, a exposição ou a utilização da imagem de uma pessoa poderão ser proibidas, a seu requerimento e sem prejuízo da indenização que couber, se lhe atingirem a honra, a boa fama ou a respeitabilidade, ou se se destinarem a fins comerciais.
+  - Parágrafo único. Em se tratando de morto ou de ausente, são partes legítimas para requerer essa proteção o cônjuge, os ascendentes ou os descendentes.
+- Art. 11. · Lei 10.406 Com exceção dos casos previstos em lei, os direitos da personalidade são intransmissíveis e irrenunciáveis, não podendo o seu exercício sofrer limitação voluntária.
+- Art. 12. · Lei 10.406 Pode-se exigir que cesse a ameaça, ou a lesão, a direito da personalidade, e reclamar perdas e danos, sem prejuízo de outras sanções previstas em lei.
+  - Parágrafo único. Em se tratando de morto, terá legitimação para requerer a medida prevista neste artigo o cônjuge sobrevivente, ou qualquer parente em linha reta, ou colateral até o quarto grau.
+- Art. 2º · Lei 10.406 A personalidade civil da pessoa começa do nascimento com vida; mas a lei põe a salvo, desde a concepção, os direitos do nascituro.
+- Art. 19. · Lei 10.406 O pseudônimo adotado para atividades lícitas goza da proteção que se dá ao nome.
+- Art. 15. · Lei 10.406 Ninguém pode ser constrangido a submeter-se, com risco de vida, a tratamento médico ou a intervenção cirúrgica.
+- Art. 21. · Lei 10.406 A vida privada da pessoa natural é inviolável, e o juiz, a requerimento do interessado, adotará as providências necessárias para impedir ou fazer cessar ato contrário a esta norma.
+
+**O que a banca cobra**
+
+- ★ O pseudônimo para atividades lícitas tem a mesma proteção do nome civil, e não proteção menor; pseudônimo não é anonimato.
+- ★ A disposição gratuita do corpo, no todo ou em parte, com objetivo científico ou altruístico é válida, e não vedada.
+- ★ O nome de uma pessoa não pode ser usado em publicações que a exponham ao desprezo público, ainda sem intenção difamatória.
+- O nome da pessoa não pode ser empregado em publicação que o exponha ao desprezo público, ainda que sem intenção difamatória; é lícito é falso.
+- A tutela da imagem alcança a voz humana, protegida como direito da personalidade; não se estende é falso.
+- A voz humana é protegida como direito da personalidade, autônomo ou ligado à imagem ou à identidade, e não sem tutela.
+- Pessoas jurídicas de direito público respondem civilmente pelos atos dos agentes, cabendo regresso se houve culpa ou dolo; é falso que não respondem.
+- Os direitos da personalidade são intransmissíveis e irrenunciáveis salvo os casos previstos em lei, que podem excepcioná-los.
+- Relação de emprego com economia própria aos 16 anos emancipa o menor de forma irrevogável, e a dispensa não restaura a incapacidade.
+- A teoria concepcionista diz que a personalidade começa na concepção; começar com o nascimento com vida, sob condição suspensiva, é a teoria da personalidade condicional.
+- Direitos do nascituro ficam a salvo desde a concepção, mas a personalidade civil começa com o nascimento com vida.
+- Os direitos da personalidade têm proteção após a morte por legitimados, e não cessam com a morte.
+
+> Macete: Estado paga e depois cobra do agente culpado ou doloso. Regra: intransmissíveis e irrenunciáveis; exceção só por lei.
+
+> Pegadinha: A banca trocaria “pode excetuar” por “jamais admite exceção”. Achar que o fim do emprego devolve a incapacidade ou que exige sentença ou escritura.
+
+### 2.6 Domicílio
+
+🟢 **3º nível — cobrança baixa** · 29 questões de prova real · ▲ 27 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C2.6%20Domic%C3%ADlio)
+
+**Palavras-chave:** domicílio necessário · domicílio · residência habitual · servidor público · permanentemente · sede · ânimo definitivo · domicílio profissional
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (18), 2024 (5) — total 23 |
+| CEBRASPE | 2023 (2), 2024 (1) — total 3 |
+| Gran Cursos Online | 2026 (2) — total 2 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+
+**Texto da lei**
+
+- Art. 76. · Lei 10.406 Têm domicílio necessário o incapaz, o servidor público, o militar, o marítimo e o preso.
+  - Parágrafo único. O domicílio do incapaz é o do seu representante ou assistente; o do servidor público, o lugar em que exercer permanentemente suas funções; o do militar, onde servir, e, sendo da Marinha ou da Aeronáutica, a sede do comando a que se encontrar imediatamente subordinado; o do marítimo, onde o navio estiver matriculado; e o do preso, o lugar em que cumprir a sentença.
+- Art. 75. · Lei 10.406 Quanto às pessoas jurídicas, o domicílio é:
+  - I - da União, o Distrito Federal;
+  - II - dos Estados e Territórios, as respectivas capitais;
+  - III - do Município, o lugar onde funcione a administração municipal;
+  - IV - das demais pessoas jurídicas, o lugar onde funcionarem as respectivas diretorias e administrações, ou onde elegerem domicílio especial no seu estatuto ou atos constitutivos.
+  - § 1º Tendo a pessoa jurídica diversos estabelecimentos em lugares diferentes, cada um deles será considerado domicílio para os atos nele praticados.
+  - § 2º Se a administração, ou diretoria, tiver a sede no estrangeiro, haver-se-á por domicílio da pessoa jurídica, no tocante às obrigações contraídas por cada uma das suas agências, o lugar do estabelecimento, sito no Brasil, a que ela corresponder.
+- Art. 72. · Lei 10.406 É também domicílio da pessoa natural, quanto às relações concernentes à profissão, o lugar onde esta é exercida.
+  - Parágrafo único. Se a pessoa exercitar profissão em lugares diversos, cada um deles constituirá domicílio para as relações que lhe corresponderem.
+- Art. 71. · Lei 10.406 Se, porém, a pessoa natural tiver diversas residências, onde, alternadamente, viva, considerar-se-á domicílio seu qualquer delas.
+- Art. 70. · Lei 10.406 O domicílio da pessoa natural é o lugar onde ela estabelece a sua residência com ânimo definitivo.
+- Art. 73. · Lei 10.406 Ter-se-á por domicílio da pessoa natural, que não tenha residência habitual, o lugar onde for encontrada.
+- Art. 78. · Lei 10.406 Nos contratos escritos, poderão os contratantes especificar domicílio onde se exercitem e cumpram os direitos e obrigações deles resultantes.
+- Art. 74. · Lei 10.406 Muda-se o domicílio, transferindo a residência, com a intenção manifesta de o mudar.
+  - Parágrafo único. A prova da intenção resultará do que declarar a pessoa às municipalidades dos lugares, que deixa, e para onde vai, ou, se tais declarações não fizer, da própria mudança, com as circunstâncias que a acompanharem.
+
+**O que a banca cobra**
+
+- ★ O domicílio do servidor é o lugar onde exerce permanentemente suas funções, e não onde as exerce temporariamente.
+- ★ Sem residência habitual, o domicílio é onde a pessoa for encontrada.
+- ★ O domicílio necessário é imposto pela lei a incapaz, servidor público, militar, marítimo e preso.
+- O domicílio do servidor público é o lugar em que exerce permanentemente suas funções, e não onde reside com sua família.
+- O comerciante autônomo não tem domicílio necessário: a lei o impõe só a incapaz, servidor público, militar, marítimo e preso.
+- O servidor tem domicílio necessário onde exerce suas funções, mas isso não exclui outros domicílios, como o de quem tem várias residências; não afasta o plúrimo.
+- O marítimo tem domicílio no lugar em que o navio estiver matriculado, e não onde for encontrado, regra de quem não tem residência habitual.
+- O domicílio da pessoa jurídica é a sede; cada filial só é domicílio para os atos nela praticados, e aqui a obrigação não foi contraída em nenhuma delas.
+- Havendo várias residências habitadas alternadamente, qualquer delas é domicílio da pessoa.
+- Só há mudança de domicílio se a residência é transferida com a intenção manifesta de mudá-lo; não vale ainda que não haja essa intenção.
+- Residência mais ânimo definitivo: o elemento subjetivo pesa tanto quanto o tempo no local.
+- O lugar do exercício da profissão é domicílio profissional, distinto do residencial, para as relações ligadas a ela.
+
+> Macete: Cada estabelecimento é domicílio só para o que nele se pratica. Mais de uma residência, mais de um domicílio.
+
+> Pegadinha: A banca trocaria "pluralidade" por "unidade domiciliar". A banca trocaria "ânimo definitivo" por mero tempo de permanência.
+
+## 3. Pessoas jurídicas
+
+### 3.1 Disposições Gerais
+
+🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 8 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C3.1%20Disposi%C3%A7%C3%B5es%20Gerais)
+
+**Palavras-chave:** abuso da personalidade jurídica · desvio de finalidade · desconsideração da personalidade jurídica · confusão patrimonial · desconsideração · tribunal de contas · fraude à licitação · teoria maior
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (2), 2025 (2), 2023 (2), 2024 (1) — total 7 |
+| Elaboração própria | 2026 (2) — total 2 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+
+**Texto da lei**
+
+- Art. 50. · Lei 10.406 Em caso de abuso da personalidade jurídica, caracterizado pelo desvio de finalidade ou pela confusão patrimonial, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso.
+  - § 1º Para os fins do disposto neste artigo, desvio de finalidade é a utilização da pessoa jurídica com o propósito de lesar credores e para a prática de atos ilícitos de qualquer natureza.
+  - § 2º Entende-se por confusão patrimonial a ausência de separação de fato entre os patrimônios, caracterizada por:
+  - I - cumprimento repetitivo pela sociedade de obrigações do sócio ou do administrador ou vice-versa;
+  - II - transferência de ativos ou de passivos sem efetivas contraprestações, exceto os de valor proporcionalmente insignificante; e
+  - III - outros atos de descumprimento da autonomia patrimonial.
+  - § 3º O disposto no caput e nos §§ 1º e 2º deste artigo também se aplica à extensão das obrigações de sócios ou de administradores à pessoa jurídica.
+  - § 4º A mera existência de grupo econômico sem a presença dos requisitos de que trata o caput deste artigo não autoriza a desconsideração da personalidade da pessoa jurídica.
+  - § 5º Não constitui desvio de finalidade a mera expansão ou a alteração da finalidade original da atividade econômica específica da pessoa jurídica.
+- Art. 45. · Lei 10.406 Começa a existência legal das pessoas jurídicas de direito privado com a inscrição do ato constitutivo no respectivo registro, precedida, quando necessário, de autorização ou aprovação do Poder Executivo, averbando-se no registro todas as alterações por que passar o ato constitutivo.
+  - Parágrafo único. Decai em três anos o direito de anular a constituição das pessoas jurídicas de direito privado, por defeito do ato respectivo, contado o prazo da publicação de sua inscrição no registro.
+- Art. 51. · Lei 10.406 Nos casos de dissolução da pessoa jurídica ou cassada a autorização para seu funcionamento, ela subsistirá para os fins de liquidação, até que esta se conclua.
+  - § 1º Far-se-á, no registro onde a pessoa jurídica estiver inscrita, a averbação de sua dissolução.
+  - § 2º As disposições para a liquidação das sociedades aplicam-se, no que couber, às demais pessoas jurídicas de direito privado.
+  - § 3º Encerrada a liquidação, promover-se-á o cancelamento da inscrição da pessoa jurídica.
+- Art. 47. · Lei 10.406 Obrigam a pessoa jurídica os atos dos administradores, exercidos nos limites de seus poderes definidos no ato constitutivo.
+- Art. 52. · Lei 10.406 Aplica-se às pessoas jurídicas, no que couber, a proteção dos direitos da personalidade.
+
+**O que a banca cobra**
+
+- ★ A desconsideração é medida judicial, a requerimento da parte ou do Ministério Público; o Tribunal de Contas não pode aplicar diretamente o instituto.
+- ★ A teoria maior só autoriza a desconsideração se houver abuso da personalidade, por desvio de finalidade ou confusão patrimonial.
+- ★ Alcança os bens de administradores ou de sócios beneficiados direta ou indiretamente pelo abuso, e não está limitada aos sócios.
+- O prazo de três anos para anular a constituição da pessoa jurídica por defeito do ato conta da publicação da inscrição no registro.
+- A desconsideração depende de requerimento da parte ou do Ministério Público quando lhe couber intervir; não pode ser de ofício.
+- Alterar a finalidade original da atividade econômica não é desvio de finalidade, que exige propósito de lesar credores ou de praticar ilícitos; não autoriza a desconsideração.
+- A pessoa jurídica dissolvida subsiste para fins de liquidação até que esta se conclua; só encerrada a liquidação se cancela a inscrição.
+- A mera existência de grupo econômico não autoriza a desconsideração sem abuso da personalidade, por desvio de finalidade ou confusão patrimonial; não vale ainda que sem abuso.
+- Obrigam a pessoa jurídica os atos exercidos nos limites dos poderes definidos no ato constitutivo, cujo registro declara como ela se administra e representa; ainda que sem registro é ressalva indevida.
+- A proteção dos direitos da personalidade vale para as pessoas jurídicas no que couber, sem condição de lucro; não é condicionada à finalidade lucrativa.
+
+> Macete: Desconsiderar a pessoa jurídica: só o juiz. Defeito do ato constitutivo: decadência de três anos.
+
+> Pegadinha: A banca trocaria “teoria maior” por “teoria menor”, dispensando o abuso. A banca trocaria “publicação da inscrição” por “data do ato constitutivo”.
+
+### 3.2 Constituição
+
+🟢 **3º nível — cobrança baixa** · 14 questões de prova real · ▲ 8 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C3.2%20Constitui%C3%A7%C3%A3o)
+
+**Palavras-chave:** registro · existência legal · inscrição · ato constitutivo · publicação de sua inscrição · anular a constituição · economia solidária · pessoas jurídicas de direito privado
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2022 (4), 2026 (3), 2025 (3), 2024 (2), 2023 (2) — total 14 |
+
+**Texto da lei**
+
+- Art. 45. · Lei 10.406 Começa a existência legal das pessoas jurídicas de direito privado com a inscrição do ato constitutivo no respectivo registro, precedida, quando necessário, de autorização ou aprovação do Poder Executivo, averbando-se no registro todas as alterações por que passar o ato constitutivo.
+  - Parágrafo único. Decai em três anos o direito de anular a constituição das pessoas jurídicas de direito privado, por defeito do ato respectivo, contado o prazo da publicação de sua inscrição no registro.
+- Art. 48. · Lei 10.406 Se a pessoa jurídica tiver administração coletiva, as decisões se tomarão pela maioria de votos dos presentes, salvo se o ato constitutivo dispuser de modo diverso.
+  - Parágrafo único. Decai em três anos o direito de anular as decisões a que se refere este artigo, quando violarem a lei ou estatuto, ou forem eivadas de erro, dolo, simulação ou fraude.
+- Art. 44. · Lei 10.406 São pessoas jurídicas de direito privado:
+  - I - as associações;
+  - II - as sociedades;
+  - III - as fundações;
+  - IV - (Revogado)
+  - V - os partidos políticos.
+  - VI - (Revogado)
+  - § 1º São livres a criação, a organização, a estruturação interna e o funcionamento das organizações religiosas, sendo vedado ao poder público negar-lhes reconhecimento ou registro dos atos constitutivos e necessários ao seu funcionamento.
+  - § 2º As disposições concernentes às associações aplicam-se subsidiariamente às sociedades que são objeto do Livro II da Parte Especial deste Código.
+  - § 3º Os partidos políticos serão organizados e funcionarão conforme o disposto em lei específica.
+- Art. 990. · Lei 10.406 Todos os sócios respondem solidária e ilimitadamente pelas obrigações sociais, excluído do benefício de ordem, previsto no art. 1.024, aquele que contratou pela sociedade.
+- Art. 1150. · Lei 10.406 O empresário e a sociedade empresária vinculam-se ao Registro Público de Empresas Mercantis a cargo das Juntas Comerciais, e a sociedade simples ao Registro Civil das Pessoas Jurídicas, o qual deverá obedecer às normas fixadas para aquele registro, se a sociedade simples adotar um dos tipos de sociedade empresária.
+- Art. 52. · Lei 10.406 Aplica-se às pessoas jurídicas, no que couber, a proteção dos direitos da personalidade.
+- Art. 981. · Lei 10.406 Celebram contrato de sociedade as pessoas que reciprocamente se obrigam a contribuir, com bens ou serviços, para o exercício de atividade econômica e a partilha, entre si, dos resultados.
+  - Parágrafo único. A atividade pode restringir-se à realização de um ou mais negócios determinados.
+- Art. 50. · Lei 10.406 Em caso de abuso da personalidade jurídica, caracterizado pelo desvio de finalidade ou pela confusão patrimonial, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso.
+  - § 1º Para os fins do disposto neste artigo, desvio de finalidade é a utilização da pessoa jurídica com o propósito de lesar credores e para a prática de atos ilícitos de qualquer natureza.
+  - § 2º Entende-se por confusão patrimonial a ausência de separação de fato entre os patrimônios, caracterizada por:
+  - I - cumprimento repetitivo pela sociedade de obrigações do sócio ou do administrador ou vice-versa;
+  - II - transferência de ativos ou de passivos sem efetivas contraprestações, exceto os de valor proporcionalmente insignificante; e
+  - III - outros atos de descumprimento da autonomia patrimonial.
+  - § 3º O disposto no caput e nos §§ 1º e 2º deste artigo também se aplica à extensão das obrigações de sócios ou de administradores à pessoa jurídica.
+  - § 4º A mera existência de grupo econômico sem a presença dos requisitos de que trata o caput deste artigo não autoriza a desconsideração da personalidade da pessoa jurídica.
+  - § 5º Não constitui desvio de finalidade a mera expansão ou a alteração da finalidade original da atividade econômica específica da pessoa jurídica.
+
+**O que a banca cobra**
+
+- ★ Empreendimentos de economia solidária são pessoas jurídicas de direito privado, e não entes despersonalizados.
+- ★ A existência legal começa com a inscrição do ato constitutivo no registro, ainda que precedida de aprovação do Poder Executivo, quando necessária.
+- ★ O registro posterior produz efeitos ex nunc, sem retroagir nem afastar a responsabilidade pessoal dos sócios pelos atos anteriores.
+- O Código Civil inovou ao prever o registro das sociedades simples no Registro Civil de Pessoas Jurídicas, e não empresas jornalísticas.
+- O direito de anular a constituição da pessoa jurídica por defeito do ato decai em três anos, contados da publicação da inscrição, e não prescreve.
+- O prazo decadencial de três anos conta da publicação da inscrição no registro, e não da data do registro.
+- A assembleia por meio eletrônico é admitida sem exceção para destituição de administradores ou alteração do estatuto, e não vedada nessas hipóteses.
+- A existência legal das pessoas jurídicas de direito privado começa com a inscrição do ato constitutivo, precedida, quando necessário, de autorização do Poder Executivo.
+- A existência legal das pessoas jurídicas de direito privado começa com a inscrição do ato constitutivo no registro, e não com publicação no diário oficial.
+- O prazo decadencial para anular a constituição da pessoa jurídica corre da publicação da inscrição no registro, e não do início das atividades.
+- Na administração coletiva, decide-se por maioria dos presentes, salvo disposição diversa do ato constitutivo, que é nula.
+- Aplica-se às pessoas jurídicas, no que couber, a proteção dos direitos da personalidade, e não somente às pessoas naturais.
+
+> Macete: Registro dá nascimento à PJ. Publicou, contou.
+
+> Pegadinha: Achar que a forma de cooperativa é obrigatória para todo empreendimento solidário. Empresas de imprensa lembram o registro civil, mas a novidade do Código foi a sociedade simples.
+
+### 3.3 Extinção
+
+🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 1 de 2024–26 · 8 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C3.3%20Extin%C3%A7%C3%A3o)
+
+**Palavras-chave:** liquidação · pessoa jurídica · dissolvida · dissolução · cancelamento da inscrição · personalidade jurídica · cassada a autorização · averbada
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (1), 2023 (1) — total 2 |
+
+**Texto da lei**
+
+- Art. 51. · Lei 10.406 Nos casos de dissolução da pessoa jurídica ou cassada a autorização para seu funcionamento, ela subsistirá para os fins de liquidação, até que esta se conclua.
+  - § 1º Far-se-á, no registro onde a pessoa jurídica estiver inscrita, a averbação de sua dissolução.
+  - § 2º As disposições para a liquidação das sociedades aplicam-se, no que couber, às demais pessoas jurídicas de direito privado.
+  - § 3º Encerrada a liquidação, promover-se-á o cancelamento da inscrição da pessoa jurídica.
+- Art. 54. · Lei 10.406 Sob pena de nulidade, o estatuto das associações conterá:
+  - I - a denominação, os fins e a sede da associação;
+  - II - os requisitos para a admissão, demissão e exclusão dos associados;
+  - III - os direitos e deveres dos associados;
+  - IV - as fontes de recursos para sua manutenção;
+  - V - o modo de constituição e de funcionamento dos órgãos deliberativos;
+  - VI - as condições para a alteração das disposições estatutárias e para a dissolução.
+  - VII - a forma de gestão administrativa e de aprovação das respectivas contas.
+- Art. 55. · Lei 10.406 Os associados devem ter iguais direitos, mas o estatuto poderá instituir categorias com vantagens especiais.
+
+**O que a banca cobra**
+
+- ★ Dissolvida, a pessoa jurídica subsiste para os atos de liquidação, até ultimada a liquidação.
+- ★ Dissolvida a pessoa jurídica, ela subsiste para fins de liquidação.
+- ★ Dissolvida a pessoa jurídica ou cassada a autorização, ela subsiste para liquidação até sua conclusão.
+- A dissolução da pessoa jurídica deve ser averbada no registro em que estiver inscrita.
+- Encerrada a liquidação, promove-se o cancelamento da inscrição da pessoa jurídica.
+- As regras de liquidação das sociedades aplicam-se, no que couber, às demais pessoas jurídicas de direito privado.
+- Cassada a autorização de funcionamento, a pessoa jurídica subsiste para fins de liquidação até o fim desta; extingue-se imediatamente é incorreto.
+- A falta de requisitos no estatuto das associações gera nulidade, e não anulabilidade.
+- Associados têm iguais direitos, mas o estatuto pode instituir categorias com vantagens especiais.
+- Dissolvida a pessoa jurídica, o cancelamento da inscrição só ocorre após a liquidação concluída, e não logo após a averbação da dissolução.
+
+> Macete: Dissolução ≠ extinção imediata. Dissolução não extingue de imediato.
+
+### 3.4 Sociedades de fato
+
+🟢 **3º nível — cobrança baixa** · 4 questões de prova real · ▲ 4 de 2024–26 · 6 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C3.4%20Sociedades%20de%20fato)
+
+**Palavras-chave:** confusão patrimonial · sociedade em comum · sociedade não inscrita · grupo econômico · desvio de finalidade · transferência de ativos · efetivas contraprestações · desconsideração inversa
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (1), 2025 (1), 2024 (1) — total 3 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+
+**Texto da lei**
+
+- Art. 50. · Lei 10.406 Em caso de abuso da personalidade jurídica, caracterizado pelo desvio de finalidade ou pela confusão patrimonial, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso.
+  - § 1º Para os fins do disposto neste artigo, desvio de finalidade é a utilização da pessoa jurídica com o propósito de lesar credores e para a prática de atos ilícitos de qualquer natureza.
+  - § 2º Entende-se por confusão patrimonial a ausência de separação de fato entre os patrimônios, caracterizada por:
+  - I - cumprimento repetitivo pela sociedade de obrigações do sócio ou do administrador ou vice-versa;
+  - II - transferência de ativos ou de passivos sem efetivas contraprestações, exceto os de valor proporcionalmente insignificante; e
+  - III - outros atos de descumprimento da autonomia patrimonial.
+  - § 3º O disposto no caput e nos §§ 1º e 2º deste artigo também se aplica à extensão das obrigações de sócios ou de administradores à pessoa jurídica.
+  - § 4º A mera existência de grupo econômico sem a presença dos requisitos de que trata o caput deste artigo não autoriza a desconsideração da personalidade da pessoa jurídica.
+  - § 5º Não constitui desvio de finalidade a mera expansão ou a alteração da finalidade original da atividade econômica específica da pessoa jurídica.
+- Art. 990. · Lei 10.406 Todos os sócios respondem solidária e ilimitadamente pelas obrigações sociais, excluído do benefício de ordem, previsto no art. 1.024, aquele que contratou pela sociedade.
+- Art. 986. · Lei 10.406 Enquanto não inscritos os atos constitutivos, reger-se-á a sociedade, exceto por ações em organização, pelo disposto neste Capítulo, observadas, subsidiariamente e no que com ele forem compatíveis, as normas da sociedade simples.
+- Art. 987. · Lei 10.406 Os sócios, nas relações entre si ou com terceiros, somente por escrito podem provar a existência da sociedade, mas os terceiros podem prová-la de qualquer modo.
+- Art. 988. · Lei 10.406 Os bens e dívidas sociais constituem patrimônio especial, do qual os sócios são titulares em comum.
+- Art. 989. · Lei 10.406 Os bens sociais respondem pelos atos de gestão praticados por qualquer dos sócios, salvo pacto expresso limitativo de poderes, que somente terá eficácia contra o terceiro que o conheça ou deva conhecer.
+
+**O que a banca cobra**
+
+- ★ Grupo econômico sozinho não autoriza desconsiderar a personalidade; exige-se abuso: desvio de finalidade ou confusão patrimonial.
+- ★ Transferir ativos ou passivos sem efetiva contraprestação, salvo valor proporcionalmente insignificante, é confusão patrimonial, e não mera expansão da atividade.
+- ★ Na desconsideração inversa, a pessoa jurídica responde por obrigações do sócio ou do administrador, e não os bens pessoais do sócio.
+- A confusão patrimonial é a ausência de separação de fato entre os patrimônios, caracterizada, entre outros fatores, pelo cumprimento repetitivo de obrigações de um pelo outro.
+- Na sociedade em comum os sócios respondem solidária e ilimitadamente pelas obrigações sociais.
+- Sem inscrição dos atos constitutivos, a sociedade é regida pela sociedade não personificada, com aplicação subsidiária das normas da sociedade simples.
+- Na sociedade não inscrita, sócios provam a existência da sociedade só por escrito; terceiros podem prová-la por qualquer meio, e não o inverso.
+- Bens e dívidas sociais da sociedade não inscrita formam patrimônio especial, do qual os sócios são titulares em comum.
+- Pacto que limita poderes de gestão só tem eficácia contra terceiro que o conheça ou deva conhecê-lo, e não contra qualquer terceiro.
+- Sócios respondem solidária e ilimitadamente; o sócio que contratou pela sociedade não tem benefício de ordem, e os demais têm.
+
+> Macete: Grupo econômico não basta; precisa de abuso. Confusão: patrimônios misturados, não só dívida ou grupo.
+
+> Pegadinha: A banca poderia suprimir a ressalva do valor insignificante, tornando absoluta a regra. A banca poderia descrever a desconsideração direta (atingir o sócio) como se fosse a inversa.
+
+### 3.5 Associações
+
+🟢 **3º nível — cobrança baixa** · 20 questões de prova real · ▲ 12 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C3.5%20Associa%C3%A7%C3%B5es)
+
+**Palavras-chave:** associações · estatuto · associação · exclusão de associados · associação civil · desvio de finalidade · confusão patrimonial · existência legal
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (5), 2023 (5), 2026 (4), 2022 (3), 2024 (2) — total 19 |
+| Elaboração própria | 2026 (1) — total 1 |
+
+**Texto da lei**
+
+- Art. 57. · Lei 10.406 A exclusão do associado só é admissível havendo justa causa, assim reconhecida em procedimento que assegure direito de defesa e de recurso, nos termos previstos no estatuto.
+  - Parágrafo único. (Revogado)
+- Art. 53. · Lei 10.406 Constituem-se as associações pela união de pessoas que se organizem para fins não econômicos.
+  - Parágrafo único. Não há, entre os associados, direitos e obrigações recíprocos.
+- Art. 50. · Lei 10.406 Em caso de abuso da personalidade jurídica, caracterizado pelo desvio de finalidade ou pela confusão patrimonial, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso.
+  - § 1º Para os fins do disposto neste artigo, desvio de finalidade é a utilização da pessoa jurídica com o propósito de lesar credores e para a prática de atos ilícitos de qualquer natureza.
+  - § 2º Entende-se por confusão patrimonial a ausência de separação de fato entre os patrimônios, caracterizada por:
+  - I - cumprimento repetitivo pela sociedade de obrigações do sócio ou do administrador ou vice-versa;
+  - II - transferência de ativos ou de passivos sem efetivas contraprestações, exceto os de valor proporcionalmente insignificante; e
+  - III - outros atos de descumprimento da autonomia patrimonial.
+  - § 3º O disposto no caput e nos §§ 1º e 2º deste artigo também se aplica à extensão das obrigações de sócios ou de administradores à pessoa jurídica.
+  - § 4º A mera existência de grupo econômico sem a presença dos requisitos de que trata o caput deste artigo não autoriza a desconsideração da personalidade da pessoa jurídica.
+  - § 5º Não constitui desvio de finalidade a mera expansão ou a alteração da finalidade original da atividade econômica específica da pessoa jurídica.
+- Art. 55. · Lei 10.406 Os associados devem ter iguais direitos, mas o estatuto poderá instituir categorias com vantagens especiais.
+- Art. 54. · Lei 10.406 Sob pena de nulidade, o estatuto das associações conterá:
+  - I - a denominação, os fins e a sede da associação;
+  - II - os requisitos para a admissão, demissão e exclusão dos associados;
+  - III - os direitos e deveres dos associados;
+  - IV - as fontes de recursos para sua manutenção;
+  - V - o modo de constituição e de funcionamento dos órgãos deliberativos;
+  - VI - as condições para a alteração das disposições estatutárias e para a dissolução.
+  - VII - a forma de gestão administrativa e de aprovação das respectivas contas.
+- Art. 45. · Lei 10.406 Começa a existência legal das pessoas jurídicas de direito privado com a inscrição do ato constitutivo no respectivo registro, precedida, quando necessário, de autorização ou aprovação do Poder Executivo, averbando-se no registro todas as alterações por que passar o ato constitutivo.
+  - Parágrafo único. Decai em três anos o direito de anular a constituição das pessoas jurídicas de direito privado, por defeito do ato respectivo, contado o prazo da publicação de sua inscrição no registro.
+- Art. 44. · Lei 10.406 São pessoas jurídicas de direito privado:
+  - I - as associações;
+  - II - as sociedades;
+  - III - as fundações;
+  - IV - (Revogado)
+  - V - os partidos políticos.
+  - VI - (Revogado)
+  - § 1º São livres a criação, a organização, a estruturação interna e o funcionamento das organizações religiosas, sendo vedado ao poder público negar-lhes reconhecimento ou registro dos atos constitutivos e necessários ao seu funcionamento.
+  - § 2º As disposições concernentes às associações aplicam-se subsidiariamente às sociedades que são objeto do Livro II da Parte Especial deste Código.
+  - § 3º Os partidos políticos serão organizados e funcionarão conforme o disposto em lei específica.
+- Art. 48. · Lei 10.406 Se a pessoa jurídica tiver administração coletiva, as decisões se tomarão pela maioria de votos dos presentes, salvo se o ato constitutivo dispuser de modo diverso.
+  - Parágrafo único. Decai em três anos o direito de anular as decisões a que se refere este artigo, quando violarem a lei ou estatuto, ou forem eivadas de erro, dolo, simulação ou fraude.
+
+**O que a banca cobra**
+
+- ★ A exclusão de associado exige justa causa, reconhecida em procedimento com direito de defesa e de recurso; a discricionariedade dos administradores não basta.
+- ★ A exclusão de associado exige justa causa reconhecida em procedimento com defesa e recurso, nos termos do estatuto, e não via exclusivamente judicial.
+- ★ As assembleias gerais das pessoas jurídicas de direito privado podem ser feitas por meio eletrônico, inclusive para alterar o estatuto, e não só em assembleia presencial.
+- Associados têm iguais direitos, mas o estatuto pode instituir categorias com vantagens especiais; é falso que não podendo.
+- Entre os associados não há direitos e obrigações recíprocos (não existem); o vínculo é de cada um com a associação.
+- A personalidade jurídica também pertence às pessoas jurídicas, como empresas e associações, e não só às pessoas físicas.
+- O estatuto da associação deve conter o modo de constituição e funcionamento dos órgãos deliberativos, sob pena de nulidade, e não vedação a categorias de associados.
+- Associação não tem fins econômicos, logo não pode distribuir lucros aos associados, ainda que o estatuto preveja.
+- O estatuto da associação deve prever a forma de gestão administrativa e de aprovação das contas, entre os requisitos obrigatórios.
+- Os bens particulares dos administradores respondem em caso de abuso da personalidade, por desvio de finalidade ou confusão patrimonial, e não por qualquer ato de gestão.
+- Associações podem ser de direito privado ou público, como as associações públicas, que são autarquias.
+- A existência legal das associações começa com a inscrição do ato constitutivo no registro competente, e não com sua aprovação ou assinatura.
+
+> Macete: Estatuto sem requisitos obrigatórios é nulo. Associação não distribui lucro.
+
+> Pegadinha: A banca trocaria “ilegal” por “lícita” na exclusão discricionária. A alternativa A mistura o prazo decadencial com nulidade absoluta; o prazo é de 3 anos.
+
+### 3.6 Fundações
+
+🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 8 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C3.6%20Funda%C3%A7%C3%B5es)
+
+**Palavras-chave:** fundação · estatuto · testamento · dotação especial de bens livres · dois terços · ministério público · quarenta e cinco dias · hipóteses taxativas
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2024 (3), 2023 (3), 2025 (2), 2022 (2), 2026 (1) — total 11 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+| Elaboração própria | 2026 (1) — total 1 |
+
+**Texto da lei**
+
+- Art. 62. · Lei 10.406 Para criar uma fundação, o seu instituidor fará, por escritura pública ou testamento, dotação especial de bens livres, especificando o fim a que se destina, e declarando, se quiser, a maneira de administrá-la.
+  - Parágrafo único. A fundação somente poderá constituir-se para fins de:
+  - I - assistência social;
+  - II - cultura, defesa e conservação do patrimônio histórico e artístico;
+  - III - educação;
+  - IV - saúde;
+  - V - segurança alimentar e nutricional;
+  - VI - defesa, preservação e conservação do meio ambiente e promoção do desenvolvimento sustentável;
+  - VII - pesquisa científica, desenvolvimento de tecnologias alternativas, modernização de sistemas de gestão, produção e divulgação de informações e conhecimentos técnicos e científicos;
+  - VIII - promoção da ética, da cidadania, da democracia e dos direitos humanos;
+  - IX - atividades religiosas; e
+  - X - (VETADO).
+- Art. 63. · Lei 10.406 Quando insuficientes para constituir a fundação, os bens a ela destinados serão, se de outro modo não dispuser o instituidor, incorporados em outra fundação que se proponha a fim igual ou semelhante.
+- Art. 67. · Lei 10.406 Para que se possa alterar o estatuto da fundação é mister que a reforma:
+  - I - seja deliberada por dois terços dos competentes para gerir e representar a fundação;
+  - II - não contrarie ou desvirtue o fim desta;
+  - III - seja aprovada pelo órgão do Ministério Público no prazo máximo de 45 (quarenta e cinco) dias, findo o qual ou no caso de o Ministério Público a denegar, poderá o juiz supri-la, a requerimento do interessado.
+- Art. 66. · Lei 10.406 Velará pelas fundações o Ministério Público do Estado onde situadas.
+  - § 1º Se funcionarem no Distrito Federal ou em Território, caberá o encargo ao Ministério Público do Distrito Federal e Territórios.
+  - § 2º Se estenderem a atividade por mais de um Estado, caberá o encargo, em cada um deles, ao respectivo Ministério Público.
+- Art. 65. · Lei 10.406 Aqueles a quem o instituidor cometer a aplicação do patrimônio, em tendo ciência do encargo, formularão logo, de acordo com as suas bases (art. 62), o estatuto da fundação projetada, submetendo-o, em seguida, à aprovação da autoridade competente, com recurso ao juiz.
+  - Parágrafo único. Se o estatuto não for elaborado no prazo assinado pelo instituidor, ou, não havendo prazo, em cento e oitenta dias, a incumbência caberá ao Ministério Público.
+- Art. 41. · Lei 10.406 São pessoas jurídicas de direito público interno:
+  - I - a União;
+  - II - os Estados, o Distrito Federal e os Territórios;
+  - III - os Municípios;
+  - IV - as autarquias, inclusive as associações públicas;
+  - V - as demais entidades de caráter público criadas por lei.
+  - Parágrafo único. Salvo disposição em contrário, as pessoas jurídicas de direito público, a que se tenha dado estrutura de direito privado, regem-se, no que couber, quanto ao seu funcionamento, pelas normas deste Código.
+- Art. 45. · Lei 10.406 Começa a existência legal das pessoas jurídicas de direito privado com a inscrição do ato constitutivo no respectivo registro, precedida, quando necessário, de autorização ou aprovação do Poder Executivo, averbando-se no registro todas as alterações por que passar o ato constitutivo.
+  - Parágrafo único. Decai em três anos o direito de anular a constituição das pessoas jurídicas de direito privado, por defeito do ato respectivo, contado o prazo da publicação de sua inscrição no registro.
+- Art. 69. · Lei 10.406 Tornando-se ilícita, impossível ou inútil a finalidade a que visa a fundação, ou vencido o prazo de sua existência, o órgão do Ministério Público, ou qualquer interessado, lhe promoverá a extinção, incorporando-se o seu patrimônio, salvo disposição em contrário no ato constitutivo, ou no estatuto, em outra fundação, designada pelo juiz, que se proponha a fim igual ou semelhante.
+
+**O que a banca cobra**
+
+- ★ Alterar o estatuto da fundação exige dois terços de deliberação, respeito ao fim e aprovação do Ministério Público em 45 dias, com suprimento judicial.
+- ★ O rol de finalidades da fundação é taxativo e abrange segurança alimentar e nutricional, modernização de sistemas de gestão e desenvolvimento sustentável.
+- ★ Velam pelas fundações o Ministério Público do Estado onde situadas, que também elabora o estatuto se não feito no prazo; não o tribunal de contas.
+- O estatuto da fundação é submetido à aprovação da autoridade competente, com recurso ao juiz; não segue direto ao cartório sem necessidade de aprovação.
+- As empresas públicas são necessariamente pessoas jurídicas de direito privado, e não de direito público.
+- A existência legal da fundação começa com a inscrição do ato constitutivo no registro civil de pessoas jurídicas.
+- A entidade com dotação especial de bens livres, instituída por testamento, para fins culturais ou científicos é fundação, e não associação ou sociedade.
+- A fundação pode ser criada por testamento ou escritura pública, e não apenas por ato entre vivos.
+- Se os bens forem insuficientes, a fundação não se constitui e a insuficiência é impedimento; os bens vão para outra fundação de fim igual ou semelhante.
+- Impossível o fim da fundação, extingue-se e o patrimônio vai para outra fundação de fim igual ou semelhante, e não necessariamente igual.
+- Se os bens forem insuficientes, o patrimônio é incorporado a outra fundação já existente de fim igual ou semelhante, salvo disposição em contrário do instituidor.
+- A pessoa jurídica criada por instituidor para conservar patrimônio histórico e artístico é fundação, e não associação ou sociedade.
+
+> Macete: 2/3 delibera, MP aprova em 45 dias, juiz supre. Estatuto de fundação: aprova antes de registrar.
+
+> Pegadinha: A banca incluiria no rol uma finalidade que a lei não prevê. Autarquias e empresas públicas parecem equivalentes por serem estatais, mas só a autarquia é de direito público.
+
+## 4. Bens imóveis, móveis e públicos
+
+### 4 Bens imóveis, móveis e públicos
+
+🟢 **3º nível — cobrança baixa** · 35 questões de prova real · ▲ 30 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C4%20Bens%20im%C3%B3veis%2C%20m%C3%B3veis%20e%20p%C3%BAblicos)
+
+**Palavras-chave:** dominicais · universalidade de fato · inalienáveis · usucapião · benfeitorias necessárias · fundação · bens imóveis · herança
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (19) — total 19 |
+| CEBRASPE | 2023 (5), 2025 (4), 2024 (2), 2026 (1) — total 12 |
+| Gran Cursos Online | 2026 (2) — total 2 |
+| AprovaLegis | 2026 (1) — total 1 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+
+**Texto da lei**
+
+- Art. 96. · Lei 10.406 As benfeitorias podem ser voluptuárias, úteis ou necessárias.
+  - § 1º São voluptuárias as de mero deleite ou recreio, que não aumentam o uso habitual do bem, ainda que o tornem mais agradável ou sejam de elevado valor.
+  - § 2º São úteis as que aumentam ou facilitam o uso do bem.
+  - § 3º São necessárias as que têm por fim conservar o bem ou evitar que se deteriore.
+- Art. 100. · Lei 10.406 Os bens públicos de uso comum do povo e os de uso especial são inalienáveis, enquanto conservarem a sua qualificação, na forma que a lei determinar.
+- Art. 90. · Lei 10.406 Constitui universalidade de fato a pluralidade de bens singulares que, pertinentes à mesma pessoa, tenham destinação unitária.
+  - Parágrafo único. Os bens que formam essa universalidade podem ser objeto de relações jurídicas próprias.
+- Art. 98. · Lei 10.406 São públicos os bens do domínio nacional pertencentes às pessoas jurídicas de direito público interno; todos os outros são particulares, seja qual for a pessoa a que pertencerem.
+- Art. 95. · Lei 10.406 Apesar de ainda não separados do bem principal, os frutos e produtos podem ser objeto de negócio jurídico.
+- Art. 86. · Lei 10.406 São consumíveis os bens móveis cujo uso importa destruição imediata da própria substância, sendo também considerados tais os destinados à alienação.
+- Art. 91. · Lei 10.406 Constitui universalidade de direito o complexo de relações jurídicas, de uma pessoa, dotadas de valor econômico.
+- Art. 10. · Decreto-lei 4.657 A sucessão por morte ou por ausência obedece à lei do país em que domiciliado o defunto ou o desaparecido, qualquer que seja a natureza e a situação dos bens.
+  - § 1º A sucessão de bens de estrangeiros, situados no País, será regulada pela lei brasileira em benefício do cônjuge ou dos filhos brasileiros, ou de quem os represente, sempre que não lhes seja mais favorável a lei pessoal do de cujus. (Parágrafo com redação dada pela Lei nº 9.047, de 18/5/1995)
+  - § 2º A lei do domicílio do herdeiro ou legatário regula a capacidade para suceder.
+
+**O que a banca cobra**
+
+- ★ Vale a lei mais favorável ao cônjuge ou aos filhos brasileiros: a brasileira ou, se lhes for melhor, a pessoal do falecido.
+- ★ Os bens de uso especial são inalienáveis enquanto conservarem a qualificação; os dominicais podem ser alienados, e não inalienáveis.
+- ★ Bem público, de qualquer classe, não se usucape: o abandono não cria exceção, e o terreno dominical não está sujeito a usucapião.
+- Benfeitoria necessária conserva o bem; sendo acessória, segue o principal e pertence ao titular do solo, salvo contrato em contrário.
+- Regra de conexão para bens: a lei do local da coisa, móvel ou imóvel; móveis que o dono leve consigo ou destine a transporte seguem a lei do domicílio dele.
+- Materiais provisoriamente separados do prédio seguem imóveis; os da demolição voltam a ser móveis; pertenças não seguem o principal, e acréscimos sem intervenção não são benfeitorias.
+- Provada a ausência voluntária e injustificada, o ausente que reaparece perde sua parte nos frutos e rendimentos em favor do sucessor provisório.
+- Inexistência de bens penhoráveis não basta para desconsiderar: é preciso abuso da personalidade, por desvio de finalidade ou confusão patrimonial.
+- Bens insuficientes para a fundação vão para outra de fim igual ou semelhante, não de conservação do meio ambiente ou outra finalidade diversa.
+- O instituidor cria a fundação por escritura pública ou testamento, com dotação especial de bens livres; não exclusivamente por escritura.
+- Extinta a fundação, o patrimônio é incorporado a outra fundação de fim igual ou semelhante, designada pelo juiz; não volta aos antigos administradores.
+- Bens do domínio nacional de pessoa jurídica de direito público interno são públicos, e autarquias e entidades públicas criadas por lei integram esse grupo.
+
+> Macete: Afetado não vende; dominical vende, nos termos da lei. Bem público nunca se usucape.
+
+> Pegadinha: A banca trocaria “voluntária e injustificada” por “involuntária”. A banca trocaria “insuficiente” por “suficiente”.
+
+## 5. Fato jurídico
+
+### 5 Fato jurídico
+
+🟢 **3º nível — cobrança baixa** · 21 questões de prova real · ▲ 20 de 2024–26 · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C5%20Fato%20jur%C3%ADdico)
+
+**Palavras-chave:** abuso de direito · boa-fé · ato ilícito · bons costumes · dolo · indenização · legítima defesa · exercício regular de um direito
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (16) — total 16 |
+| CEBRASPE | 2024 (3), 2023 (1) — total 4 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+
+**Texto da lei**
+
+- Art. 188. · Lei 10.406 Não constituem atos ilícitos:
+  - I - os praticados em legítima defesa ou no exercício regular de um direito reconhecido;
+  - II - a deterioração ou destruição da coisa alheia, ou a lesão a pessoa, a fim de remover perigo iminente.
+  - Parágrafo único. No caso do inciso II, o ato será legítimo somente quando as circunstâncias o tornarem absolutamente necessário, não excedendo os limites do indispensável para a remoção do perigo.
+- Art. 186. · Lei 10.406 Aquele que, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem, ainda que exclusivamente moral, comete ato ilícito.
+- Art. 187. · Lei 10.406 Também comete ato ilícito o titular de um direito que, ao exercê-lo, excede manifestamente os limites impostos pelo seu fim econômico ou social, pela boa-fé ou pelos bons costumes.
+- Art. 930. · Lei 10.406 No caso do inciso II do art. 188, se o perigo ocorrer por culpa de terceiro, contra este terá o autor do dano ação regressiva para haver a importância que tiver ressarcido ao lesado.
+  - Parágrafo único. A mesma ação competirá contra aquele em defesa de quem se causou o dano (art. 188, inciso I).
+- Art. 929. · Lei 10.406 Se a pessoa lesada, ou o dono da coisa, no caso do inciso II do art. 188, não forem culpados do perigo, assistir-lhes-á direito à indenização do prejuízo que sofreram.
+- Art. 928. · Lei 10.406 O incapaz responde pelos prejuízos que causar, se as pessoas por ele responsáveis não tiverem obrigação de fazê-lo ou não dispuserem de meios suficientes.
+  - Parágrafo único. A indenização prevista neste artigo, que deverá ser eqüitativa, não terá lugar se privar do necessário o incapaz ou as pessoas que dele dependem.
+- Art. 927. · Lei 10.406 Aquele que, por ato ilícito (arts. 186 e 187), causar dano a outrem, fica obrigado a repará-lo.
+  - Parágrafo único. Haverá obrigação de reparar o dano, independentemente de culpa, nos casos especificados em lei, ou quando a atividade normalmente desenvolvida pelo autor do dano implicar, por sua natureza, risco para os direitos de outrem.
+
+**O que a banca cobra**
+
+- ★ O abuso de direito é ato ilícito: o titular excede manifestamente fim econômico ou social, boa-fé ou bons costumes, sem exigir culpa.
+- ★ O abuso de direito é objetivo: basta exceder manifestamente fim social, boa-fé ou bons costumes, sem dolo ou intenção.
+- ★ Dano material e moral do mesmo fato são cumuláveis, sem bis in idem.
+- O estado de necessidade não afasta de plano o dever de indenizar: o dono inocente do bem destruído tem direito à indenização.
+- Inscrição legítima anterior afasta o dano moral da nova negativação indevida, segundo a súmula; o direito não é automático.
+- Violar direito e causar dano a outrem, por ação ou omissão culposa, é ilícito, e o dano exclusivamente moral também basta.
+- A legítima defesa e o exercício regular de um direito afastam a ilicitude civil do ato.
+- O incapaz responde de forma subsidiária e equitativa, quando os responsáveis não podem ou não têm meios; não vale nunca nem exclusivamente os vigilantes.
+- O abuso de direito é ilícito objetivo: dispensa culpa e dolo, e não depende de natureza subjetiva.
+- Se o erro de percepção decorre de negligência, subsiste o dever de reparar; não há afastamento automático da indenização.
+- O agente responde perante o terceiro inocente, com regresso contra o agressor; não há isenção nem responsabilidade apenas do agressor.
+- O ilícito, seja culposo ou por abuso de direito, gera o dever de reparar o dano; é a regra geral da responsabilidade civil.
+
+> Macete: Ato lícito, mas inocente indenizado. Incapaz paga por último e com equidade.
+
+> Pegadinha: As letras B e D negam limite e excludente que a lei traz expressamente; as demais invertem o alcance da defesa. A banca sugere que ato lícito em estado de necessidade dispensa indenizar o lesado inocente.
+
+## 6. Negócio jurídico
+
+### 6.1 Disposições gerais
+
+🟡 **2º nível — cobrança média** · 40 questões de prova real · ▲ 26 de 2024–26 · 1 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C6.1%20Disposi%C3%A7%C3%B5es%20gerais)
+
+**Palavras-chave:** coação · anulação · fraude contra credores · confirmação · negócio jurídico nulo · simulação · condição · erro
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (14), 2025 (10), 2024 (7), 2026 (4) — total 35 |
+| Elaboração própria | 2026 (2) — total 2 |
+| AprovaLegis | 2026 (1) — total 1 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+
+**Texto da lei**
+
+- Art. 150. · Lei 10.406 Se ambas as partes procederem com dolo, nenhuma pode alegá-lo para anular o negócio, ou reclamar indenização.
+- Art. 167. · Lei 10.406 É nulo o negócio jurídico simulado, mas subsistirá o que se dissimulou, se válido for na substância e na forma.
+  - § 1º Haverá simulação nos negócios jurídicos quando:
+  - I - aparentarem conferir ou transmitir direitos a pessoas diversas daquelas às quais realmente se conferem, ou transmitem;
+  - II - contiverem declaração, confissão, condição ou cláusula não verdadeira;
+  - III - os instrumentos particulares forem antedatados, ou pós-datados.
+  - § 2º Ressalvam-se os direitos de terceiros de boa-fé em face dos contraentes do negócio jurídico simulado.
+- Art. 139. · Lei 10.406 O erro é substancial quando:
+  - I - interessa à natureza do negócio, ao objeto principal da declaração, ou a alguma das qualidades a ele essenciais;
+  - II - concerne à identidade ou à qualidade essencial da pessoa a quem se refira a declaração de vontade, desde que tenha influído nesta de modo relevante;
+  - III - sendo de direito e não implicando recusa à aplicação da lei, for o motivo único ou principal do negócio jurídico.
+- Art. 169. · Lei 10.406 O negócio jurídico nulo não é suscetível de confirmação, nem convalesce pelo decurso do tempo.
+- Art. 156. · Lei 10.406 Configura-se o estado de perigo quando alguém, premido da necessidade de salvar-se, ou a pessoa de sua família, de grave dano conhecido pela outra parte, assume obrigação excessivamente onerosa.
+  - Parágrafo único. Tratando-se de pessoa não pertencente à família do declarante, o juiz decidirá segundo as circunstâncias.
+- Art. 157. · Lei 10.406 Ocorre a lesão quando uma pessoa, sob premente necessidade, ou por inexperiência, se obriga a prestação manifestamente desproporcional ao valor da prestação oposta.
+  - § 1º Aprecia-se a desproporção das prestações segundo os valores vigentes ao tempo em que foi celebrado o negócio jurídico.
+  - § 2º Não se decretará a anulação do negócio, se for oferecido suplemento suficiente, ou se a parte favorecida concordar com a redução do proveito.
+- Art. 119. · Lei 10.406 É anulável o negócio concluído pelo representante em conflito de interesses com o representado, se tal fato era ou devia ser do conhecimento de quem com aquele tratou.
+  - Parágrafo único. É de cento e oitenta dias, a contar da conclusão do negócio ou da cessação da incapacidade, o prazo de decadência para pleitear-se a anulação prevista neste artigo.
+- Art. 113. · Lei 10.406 Os negócios jurídicos devem ser interpretados conforme a boa-fé e os usos do lugar de sua celebração.
+  - § 1º A interpretação do negócio jurídico deve lhe atribuir o sentido que:
+  - I - for confirmado pelo comportamento das partes posterior à celebração do negócio;
+  - II - corresponder aos usos, costumes e práticas do mercado relativas ao tipo de negócio;
+  - III - corresponder à boa-fé;
+  - IV - for mais benéfico à parte que não redigiu o dispositivo, se identificável; e
+  - V - corresponder a qual seria a razoável negociação das partes sobre a questão discutida, inferida das demais disposições do negócio e da racionalidade econômica das partes, consideradas as informações disponíveis no momento de sua celebração.
+  - § 2º As partes poderão livremente pactuar regras de interpretação, de preenchimento de lacunas e de integração dos negócios jurídicos diversas daquelas previstas em lei.
+
+**O que a banca cobra**
+
+- ★ Dolo de ambas as partes: nenhuma pode alegá-lo para anular o negócio nem para reclamar indenização.
+- ★ Se ambas as partes agiram com dolo, nenhuma pode alegá-lo para anular o negócio ou reclamar indenização, ainda que uma sofra prejuízo mais expressivo.
+- ★ O erro de direito anula o negócio quando for o motivo único ou principal e não implicar recusa à aplicação da lei; a obrigatoriedade da lei não o impede em absoluto.
+- O negócio nulo não se confirma nem convalesce com o tempo; a vontade das partes não o sana, e do simulado subsiste o dissimulado se válido.
+- Dolo, quando causa do negócio, torna-o anulável (nulidade relativa), e não nulidade absoluta.
+- O erro grosseiro é o manifesto e evidente, percebido por pessoa de diligência média, e não abaixo da média.
+- Os quadros que aformoseiam o imóvel de modo duradouro são pertenças; no silêncio do contrato, não acompanham o bem principal.
+- Negócio nulo pode ser convertido em outro se contiver os requisitos deste (aptidão objetiva) e as partes o teriam querido (vontade hipotética).
+- O anulável pode ser confirmado pelas partes, salvo direito de terceiro; a decadência é de quatro anos e, na coação, conta-se do dia em que ela cessa.
+- Simulação gera nulidade, seja inocente ou maliciosa, e não anulabilidade.
+- É nulo o negócio simulado, mas subsiste o dissimulado se for válido na substância e na forma.
+- É condição defesa a que priva o negócio de todo efeito ou o sujeita ao puro arbítrio de uma das partes.
+
+> Macete: Nulo não se confirma; anulável, sim. Dolo anula; não torna nulo.
+
+> Pegadinha: A banca trocaria "não acompanham" por "acompanham", pela regra de que o acessório segue o principal.
+
+### 6.2 Invalidade
+
+🔴 **1º nível — cobrança alta** · 69 questões de prova real · ▲ 37 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C6.2%20Invalidade)
+
+**Palavras-chave:** fraude contra credores · coação · nulo · simulação · dolo · insolvência · lesão · anulabilidade
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (16), 2022 (16), 2025 (14), 2026 (13), 2024 (10) — total 69 |
+
+**Texto da lei**
+
+- Art. 167. · Lei 10.406 É nulo o negócio jurídico simulado, mas subsistirá o que se dissimulou, se válido for na substância e na forma.
+  - § 1º Haverá simulação nos negócios jurídicos quando:
+  - I - aparentarem conferir ou transmitir direitos a pessoas diversas daquelas às quais realmente se conferem, ou transmitem;
+  - II - contiverem declaração, confissão, condição ou cláusula não verdadeira;
+  - III - os instrumentos particulares forem antedatados, ou pós-datados.
+  - § 2º Ressalvam-se os direitos de terceiros de boa-fé em face dos contraentes do negócio jurídico simulado.
+- Art. 158. · Lei 10.406 Os negócios de transmissão gratuita de bens ou remissão de dívida, se os praticar o devedor já insolvente, ou por eles reduzido à insolvência, ainda quando o ignore, poderão ser anulados pelos credores quirografários, como lesivos dos seus direitos.
+  - § 1º Igual direito assiste aos credores cuja garantia se tornar insuficiente.
+  - § 2º Só os credores que já o eram ao tempo daqueles atos podem pleitear a anulação deles.
+- Art. 171. · Lei 10.406 Além dos casos expressamente declarados na lei, é anulável o negócio jurídico:
+  - I - por incapacidade relativa do agente;
+  - II - por vício resultante de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores.
+- Art. 166. · Lei 10.406 É nulo o negócio jurídico quando:
+  - I - celebrado por pessoa absolutamente incapaz;
+  - II - for ilícito, impossível ou indeterminável o seu objeto;
+  - III - o motivo determinante, comum a ambas as partes, for ilícito;
+  - IV - não revestir a forma prescrita em lei;
+  - V - for preterida alguma solenidade que a lei considere essencial para a sua validade;
+  - VI - tiver por objetivo fraudar lei imperativa;
+  - VII - a lei taxativamente o declarar nulo, ou proibir-lhe a prática, sem cominar sanção.
+- Art. 178. · Lei 10.406 É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado:
+  - I - no caso de coação, do dia em que ela cessar;
+  - II - no de erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia em que se realizou o negócio jurídico;
+  - III - no de atos de incapazes, do dia em que cessar a incapacidade.
+- Art. 157. · Lei 10.406 Ocorre a lesão quando uma pessoa, sob premente necessidade, ou por inexperiência, se obriga a prestação manifestamente desproporcional ao valor da prestação oposta.
+  - § 1º Aprecia-se a desproporção das prestações segundo os valores vigentes ao tempo em que foi celebrado o negócio jurídico.
+  - § 2º Não se decretará a anulação do negócio, se for oferecido suplemento suficiente, ou se a parte favorecida concordar com a redução do proveito.
+- Art. 169. · Lei 10.406 O negócio jurídico nulo não é suscetível de confirmação, nem convalesce pelo decurso do tempo.
+- Art. 159. · Lei 10.406 Serão igualmente anuláveis os contratos onerosos do devedor insolvente, quando a insolvência for notória, ou houver motivo para ser conhecida do outro contratante.
+
+**O que a banca cobra**
+
+- ★ Simulação torna nulo o negócio simulado, mas o dissimulado subsiste se válido em substância e forma.
+- ★ Simulação nulifica o negócio simulado; só subsiste o dissimulado, se válido na substância e na forma, e não a validade de ambos.
+- ★ A decadência para anular é de quatro anos nas hipóteses de dolo, coação, erro, lesão e estado de perigo, variando só o termo inicial.
+- Contratos onerosos do devedor insolvente são anuláveis quando a insolvência é notória, e não imunes à anulação.
+- Erro de direito pode invalidar testamento se for o único motivo determinante; coação gera anulabilidade; lesão não se aplica ao testamento, e não a todos os vícios.
+- Dolo do representante convencional gera responsabilidade solidária do representado por perdas e danos; o do representante legal limita-se ao proveito obtido, e não o inverso.
+- Fundado temor de dano iminente e considerável à própria pessoa é coação, e não erro.
+- Se ambas as partes agem com dolo, nenhuma pode alegá-lo para anular o negócio nem reclamar indenização.
+- Lesão é a prestação manifestamente desproporcional assumida por premente necessidade ou inexperiência, admitindo anulação ou revisão equitativa, e não dolo da outra parte.
+- Anulação por dolo sujeita-se a prazo decadencial de quatro anos, contado da celebração do negócio, e não prescricional.
+- Erro e dolo são vícios do consentimento; lesão também; só fraude contra credores é vício social. Logo, todos serem vícios sociais está errado, embora gerem anulabilidade.
+- Fraude contra credores em negócio oneroso exige ciência do terceiro sobre a insolvência; não se prescinde dela.
+
+> Macete: Anulabilidade: quatro anos; na coação, conta da cessação. Dolo dos dois lados = ninguém alega.
+
+> Pegadinha: Dolo recíproco e dolo de terceiro são distratores que invertem as regras do Código. Coação gera anulabilidade, não nulidade absoluta.
+
+## 7. Prescrição
+
+### 7.1 Disposições gerais
+
+🟢 **3º nível — cobrança baixa** · 16 questões de prova real · ▲ 14 de 2024–26 · 13 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C7.1%20Disposi%C3%A7%C3%B5es%20gerais)
+
+**Palavras-chave:** prescrição · absolutamente incapazes · decadência · reparação civil · pretensão · poder familiar · juízo criminal · usucapião
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2024 (5), 2025 (4), 2023 (2) — total 11 |
+| Elaboração própria | 2026 (2) — total 2 |
+| AprovaLegis | 2026 (1) — total 1 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+
+**Texto da lei**
+
+- Art. 206. · Lei 10.406 Prescreve:
+  - § 1º Em um ano:
+  - I - a pretensão dos hospedeiros ou fornecedores de víveres destinados a consumo no próprio estabelecimento, para o pagamento da hospedagem ou dos alimentos;
+  - II - a pretensão do segurado contra o segurador, ou a deste contra aquele, contado o prazo:
+  - a) para o segurado, no caso de seguro de responsabilidade civil, da data em que é citado para responder à ação de indenização proposta pelo terceiro prejudicado, ou da data que a este indeniza, com a anuência do segurador;
+  - b) quanto aos demais seguros, da ciência do fato gerador da pretensão;
+  - III - a pretensão dos tabeliães, auxiliares da justiça, serventuários judiciais, árbitros e peritos, pela percepção de emolumentos, custas e honorários;
+  - IV - a pretensão contra os peritos, pela avaliação dos bens que entraram para a formação do capital de sociedade anônima, contado da publicação da ata da assembléia que aprovar o laudo;
+  - V - a pretensão dos credores não pagos contra os sócios ou acionistas e os liquidantes, contado o prazo da publicação da ata de encerramento da liquidação da sociedade.
+  - § 2º Em dois anos, a pretensão para haver prestações alimentares, a partir da data em que se vencerem.
+  - § 3º Em três anos:
+  - I - a pretensão relativa a aluguéis de prédios urbanos ou rústicos;
+  - II - a pretensão para receber prestações vencidas de rendas temporárias ou vitalícias;
+  - III - a pretensão para haver juros, dividendos ou quaisquer prestações acessórias, pagáveis, em períodos não maiores de um ano, com capitalização ou sem ela;
+  - IV - a pretensão de ressarcimento de enriquecimento sem causa;
+  - V - a pretensão de reparação civil;
+  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+- Art. 189. · Lei 10.406 Violado o direito, nasce para o titular a pretensão, a qual se extingue, pela prescrição, nos prazos a que aludem os arts. 205 e 206.
+- Art. 197. · Lei 10.406 Não corre a prescrição:
+  - I - entre os cônjuges, na constância da sociedade conjugal;
+  - II - entre ascendentes e descendentes, durante o poder familiar;
+  - III - entre tutelados ou curatelados e seus tutores ou curadores, durante a tutela ou curatela.
+- Art. 202. · Lei 10.406 A interrupção da prescrição, que somente poderá ocorrer uma vez, dar-se-á:
+  - I - por despacho do juiz, mesmo incompetente, que ordenar a citação, se o interessado a promover no prazo e na forma da lei processual;
+  - II - por protesto, nas condições do inciso antecedente;
+  - III - por protesto cambial;
+  - IV - pela apresentação do título de crédito em juízo de inventário ou em concurso de credores;
+  - V - por qualquer ato judicial que constitua em mora o devedor;
+  - VI - por qualquer ato inequívoco, ainda que extrajudicial, que importe reconhecimento do direito pelo devedor.
+  - Parágrafo único. A prescrição interrompida recomeça a correr da data do ato que a interrompeu, ou do último ato do processo para a interromper.
+- Art. 198. · Lei 10.406 Também não corre a prescrição:
+  - I - contra os incapazes de que trata o art. 3º;
+  - II - contra os ausentes do País em serviço público da União, dos Estados ou dos Municípios;
+  - III - contra os que se acharem servindo nas Forças Armadas, em tempo de guerra.
+- Art. 102. · Lei 10.406 Os bens públicos não estão sujeitos a usucapião.
+- Art. 191. · Lei 10.406 A renúncia da prescrição pode ser expressa ou tácita, e só valerá, sendo feita, sem prejuízo de terceiro, depois que a prescrição se consumar; tácita é a renúncia quando se presume de fatos do interessado, incompatíveis com a prescrição.
+- Art. 209. · Lei 10.406 É nula a renúncia à decadência fixada em lei.
+
+**O que a banca cobra**
+
+- ★ A renúncia à decadência legal é nula; a prescrição só pode ser renunciada depois de consumada.
+- ★ A renúncia só vale depois de consumada a prescrição; não há renúncia prévia, e a da decadência legal é nula.
+- ★ A pretensão de reparação civil prescreve em três anos; a prescrição intercorrente segue o prazo da pretensão, e o prazo não é de 5x anos.
+- A prescrição extingue a pretensão violada; o direito potestativo pertence à decadência.
+- Não corre a prescrição durante o poder familiar entre ascendentes e descendentes, nem com condição suspensiva ou apuração no juízo criminal; a decadência convencional pode ser alegada em qualquer grau.
+- Bens públicos, inclusive dominicais, não estão sujeitos a usucapião; não podem ser adquiridos mesmo sem afetação.
+- Bem público de qualquer categoria é imune a usucapião, mesmo desafetado, e não após vinte anos de posse.
+- Contra os absolutamente incapazes (menores de 16 anos) a prescrição não corre.
+- A interrupção só ocorre uma vez e o prazo recomeça a correr por inteiro da data do ato que a interrompeu.
+- Dívida líquida em instrumento público ou particular prescreve em prazo quinquenal.
+- A causa que impede a prescrição protege só os absolutamente incapazes; não alcança a incapacidade relativa.
+- O impedimento vale na constância da sociedade conjugal; separados de fato, o prazo pode correr sem divórcio definitivo.
+
+> Macete: Bem público não se usucape, afetado ou não. Público não se usucape.
+
+> Pegadinha: A banca insere prazo de posse para levar o candidato a admitir usucapião de bem desafetado ou de uso especial. As letras C, D e E embaralham prazos de outros parágrafos e o prazo geral.
+
+## 8. Decadência
+
+### 8 Decadência
+
+🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 9 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C8%20Decad%C3%AAncia)
+
+**Palavras-chave:** decadência · de ofício · juiz · decadência convencional · prazo decadencial · renúncia · decadencial de quatro anos · qualquer grau de jurisdição
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (5), 2026 (3), 2023 (3), 2024 (1), 2022 (1) — total 13 |
+
+**Texto da lei**
+
+- Art. 211. · Lei 10.406 Se a decadência for convencional, a parte a quem aproveita pode alegá-la em qualquer grau de jurisdição, mas o juiz não pode suprir a alegação.
+- Art. 210. · Lei 10.406 Deve o juiz, de ofício, conhecer da decadência, quando estabelecida por lei.
+- Art. 178. · Lei 10.406 É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado:
+  - I - no caso de coação, do dia em que ela cessar;
+  - II - no de erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia em que se realizou o negócio jurídico;
+  - III - no de atos de incapazes, do dia em que cessar a incapacidade.
+- Art. 207. · Lei 10.406 Salvo disposição legal em contrário, não se aplicam à decadência as normas que impedem, suspendem ou interrompem a prescrição.
+- Art. 1481. · Lei 10.406 Dentro em trinta dias, contados do registro do título aquisitivo, tem o adquirente do imóvel hipotecado o direito de remi-lo, citando os credores hipotecários e propondo importância não inferior ao preço por que o adquiriu.
+  - § 1º Se o credor impugnar o preço da aquisição ou a importância oferecida, realizar-se-á licitação, efetuando-se a venda judicial a quem oferecer maior preço, assegurada preferência ao adquirente do imóvel.
+  - § 2º Não impugnado pelo credor, o preço da aquisição ou o preço proposto pelo adquirente, haver-se-á por definitivamente fixado para a remissão do imóvel, que ficará livre de hipoteca, uma vez pago ou depositado o preço.
+  - § 3º Se o adquirente deixar de remir o imóvel, sujeitando-o a execução, ficará obrigado a ressarcir os credores hipotecários da desvalorização que, por sua culpa, o mesmo vier a sofrer, além das despesas judiciais da execução.
+  - § 4º Disporá de ação regressiva contra o vendedor o adquirente que ficar privado do imóvel em conseqüência de licitação ou penhora, o que pagar a hipoteca, o que, por causa de adjudicação ou licitação, desembolsar com o pagamento da hipoteca importância excedente à da compra e o que suportar custas e despesas judiciais.
+- Art. 209. · Lei 10.406 É nula a renúncia à decadência fixada em lei.
+- Art. 189. · Lei 10.406 Violado o direito, nasce para o titular a pretensão, a qual se extingue, pela prescrição, nos prazos a que aludem os arts. 205 e 206.
+
+**O que a banca cobra**
+
+- ★ A remissão do imóvel hipotecado pelo adquirente é prazo decadencial, e não prescricional como as demais hipóteses.
+- ★ A renúncia à decadência legal é nula, e não anulável, e a decadência legal é irrenunciável.
+- ★ O erro leva à anulação em prazo decadencial de quatro anos, contado da celebração do negócio, e não prescricional.
+- Lei nova que amplia prazo decadencial em curso é aplicada, computando-se o tempo já decorrido sob a lei antiga.
+- Na decadência convencional, o juiz não pode suprir a omissão da parte a quem ela aproveita.
+- A ação de reconhecimento de união estável post mortem não se sujeita a decadência, por ser declaratória de estado.
+- O dolo gera anulabilidade com prazo decadencial de quatro anos, contado da celebração do ato, e não da lesão.
+- O vencimento antecipado da dívida não altera o termo inicial da prescrição, contado do vencimento da última parcela originalmente pactuada, e não do vencimento antecipado.
+- A decadência convencional não pode ser conhecida de ofício; só a convencional exige alegação, pois o juiz conhece de ofício apenas a legal.
+- Na decadência convencional, o juiz não pode conhecê-la de ofício se a parte beneficiada não a alegar.
+- A decadência convencional pode ser alegada em qualquer grau, mas o juiz não pode suprir a alegação, e não pode suprir.
+- Na decadência legal, o juiz deve conhecer de ofício, sem provocação da parte, e não depende de provocação.
+
+> Macete: Pretensão = prescrição; direito potestativo = decadência. Anulabilidade: 4 anos, decadência.
+
+> Pegadinha: As demais alternativas tratam de pretensões, sujeitas a prazos prescricionais. Cuidado: a redução de prazo segue regra própria de transição.
 
 ## 9. Direitos reais e obrigacionais
 
@@ -744,6 +1899,60 @@
 > Macete: Escolha + ciência = coisa certa. Sem tradição, o dono é o devedor.
 
 > Pegadinha: A pegadinha é achar que a escolha por si só já torna a coisa certa. A pegadinha é achar que o contrato já transferiu a propriedade com os acréscimos.
+
+### 12.3 Obrigações decorrentes de atos ilícitos
+
+🔴 **1º nível — cobrança alta** · 98 questões de prova real · ▲ 65 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C12.3%20Obriga%C3%A7%C3%B5es%20decorrentes%20de%20atos%20il%C3%ADcitos)
+
+**Palavras-chave:** responsabilidade civil · culpa · abuso de direito · ato ilícito · estado de necessidade · responsabilidade objetiva · indenização · lucros cessantes
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (28), 2023 (23), 2024 (19), 2026 (18), 2022 (10) — total 98 |
+
+**Texto da lei**
+
+- Art. 927. · Lei 10.406 Aquele que, por ato ilícito (arts. 186 e 187), causar dano a outrem, fica obrigado a repará-lo.
+  - Parágrafo único. Haverá obrigação de reparar o dano, independentemente de culpa, nos casos especificados em lei, ou quando a atividade normalmente desenvolvida pelo autor do dano implicar, por sua natureza, risco para os direitos de outrem.
+- Art. 188. · Lei 10.406 Não constituem atos ilícitos:
+  - I - os praticados em legítima defesa ou no exercício regular de um direito reconhecido;
+  - II - a deterioração ou destruição da coisa alheia, ou a lesão a pessoa, a fim de remover perigo iminente.
+  - Parágrafo único. No caso do inciso II, o ato será legítimo somente quando as circunstâncias o tornarem absolutamente necessário, não excedendo os limites do indispensável para a remoção do perigo.
+- Art. 935. · Lei 10.406 A responsabilidade civil é independente da criminal, não se podendo questionar mais sobre a existência do fato, ou sobre quem seja o seu autor, quando estas questões se acharem decididas no juízo criminal.
+- Art. 932. · Lei 10.406 São também responsáveis pela reparação civil:
+  - I - os pais, pelos filhos menores que estiverem sob sua autoridade e em sua companhia;
+  - II - o tutor e o curador, pelos pupilos e curatelados, que se acharem nas mesmas condições;
+  - III - o empregador ou comitente, por seus empregados, serviçais e prepostos, no exercício do trabalho que lhes competir, ou em razão dele;
+  - IV - os donos de hotéis, hospedarias, casas ou estabelecimentos onde se albergue por dinheiro, mesmo para fins de educação, pelos seus hóspedes, moradores e educandos;
+  - V - os que gratuitamente houverem participado nos produtos do crime, até a concorrente quantia.
+- Art. 187. · Lei 10.406 Também comete ato ilícito o titular de um direito que, ao exercê-lo, excede manifestamente os limites impostos pelo seu fim econômico ou social, pela boa-fé ou pelos bons costumes.
+- Art. 186. · Lei 10.406 Aquele que, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem, ainda que exclusivamente moral, comete ato ilícito.
+- Art. 928. · Lei 10.406 O incapaz responde pelos prejuízos que causar, se as pessoas por ele responsáveis não tiverem obrigação de fazê-lo ou não dispuserem de meios suficientes.
+  - Parágrafo único. A indenização prevista neste artigo, que deverá ser eqüitativa, não terá lugar se privar do necessário o incapaz ou as pessoas que dele dependem.
+- Art. 948. · Lei 10.406 No caso de homicídio, a indenização consiste, sem excluir outras reparações:
+  - I - no pagamento das despesas com o tratamento da vítima, seu funeral e o luto da família;
+  - II - na prestação de alimentos às pessoas a quem o morto os devia, levando-se em conta a duração provável da vida da vítima.
+
+**O que a banca cobra**
+
+- ★ A responsabilidade civil é independente da criminal, mas não se discute fato ou autoria já decididos no juízo criminal, e não dependente dela.
+- ★ Incapaz responde de forma subsidiária se os responsáveis não tiverem obrigação ou meios, com indenização equitativa e sem privá-lo do necessário; e não solidariamente.
+- ★ Condenação penal torna certos fato e autoria no cível; absolvição por inexistência do fato ou negativa de autoria impede indenização, e não insuficiência de provas.
+- Atividade que, por sua natureza, implique risco a direito alheio gera dever de reparar independentemente de culpa.
+- Responsabilidade do incapaz é subsidiária e mitigada: responde só se os responsáveis não tiverem meios, sem privá-lo do necessário, e não direta e integral.
+- Absolvição criminal por inexistência do fato ou negativa de autoria impede a condenação cível, e não qualquer absolvição.
+- Responsabilidade civil é independente da criminal, mas fato e autoria decididos no juízo criminal não podem ser questionados no cível.
+- É devida pensão mensal aos pais de baixa renda pela morte de filho menor, com presunção relativa de dependência econômica.
+- Abuso de direito é excesso manifesto dos limites da finalidade econômica ou social, boa-fé ou bons costumes, independe de intenção de prejudicar, e não dolo.
+- Age em ato ilícito quem causa dano por ação ou omissão voluntária, negligência ou imprudência; a culpa em sentido estrito basta, e não somente o dolo.
+- O excesso no exercício do direito configura ilícito (abuso de direito) e gera dever de indenizar, e não não configura.
+- A destruição de coisa alheia para remover perigo iminente é ato lícito (estado de necessidade), e não ato ilícito, embora possa haver indenização ao dono inocente.
+
+> Macete: Abuso de direito é objetivo. Dolo ou culpa: ambos configuram ilícito.
+
+> Pegadinha: Exigir dolo ou intenção de prejudicar: o critério é objetivo. A alternativa D confunde licitude do ato com ausência de dever de indenizar; o terceiro inocente sempre é ressarcido.
 
 ### 12.4 Solidariedade, indivisibilidade, inexecução
 
