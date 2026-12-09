@@ -1233,8 +1233,16 @@ function apostilaPopAbrir(i, semEditor){
     <iframe class="ap-pop-fr" src="${esc(src)}" title="${esc(a.t)}"></iframe>
     <p class="ap-pop-ajuda">Se o PDF não aparecer aqui (alguns celulares não mostram PDF em janela), use <b>↗ Abrir</b> ou <b>⬇ Baixar</b>.</p></div>`;
   document.body.appendChild(box);
-  try{ if(!semEditor && typeof apedTemSalvo === 'function' && apedTemSalvo(a)) apostilaEditorAbrir(i); }catch(_){}
-  try{ const bt = box.querySelector('[data-ap-editar]'); if(bt){ bt.hidden = true; fetch(a.url.replace(/\.pdf$/i, '.md'), { method: 'HEAD' }).then(r => { if(r.ok) bt.hidden = false; }).catch(() => {}); } }catch(_){}   // só mostra Editar texto quando existe o .md da apostila   // já tem versão editada salva: abre direto nela
+  /* leitura = o mesmo texto formatado do editor (travado); ✏️ Editar texto libera a edição na mesma tela; o PDF fica em "📕 PDF original".
+     Sem .md (apostilas só em PDF) ou ao voltar do editor (semEditor), abre o PDF. */
+  try{
+    const bt = box.querySelector('[data-ap-editar]'); if(bt) bt.hidden = true;
+    if(a.url && /\.pdf$/i.test(a.url)) fetch(a.url.replace(/\.pdf$/i, '.md'), { method: 'HEAD' }).then(async r => {
+      if(!r.ok || !document.body.contains(box)) return;
+      if(!semEditor && typeof apostilaEditorAbrir === 'function'){ await apostilaEditorAbrir(i); if(typeof apedLeitura === 'function' && document.getElementById('aped-corpo')) apedLeitura(true); }
+      else if(bt) bt.hidden = false;
+    }).catch(() => {});
+  }catch(_){}
 }
 document.addEventListener('click', e => {
   const t = e.target; if(!t || !t.closest) return;
