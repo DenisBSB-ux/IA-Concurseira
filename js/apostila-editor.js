@@ -139,9 +139,10 @@ async function apedAcao(el){
   if(a === 'copiar'){ try{ await navigator.clipboard.writeText(c.innerText); apedMsg('Texto copiado.'); }catch(_){ apedMsg('Não foi possível copiar.'); } return; }
   if(a === 'salvar'){
     try{ localStorage.setItem('tcdf-apostila-ed:' + APED.chave, APED_VER + c.innerHTML); }catch(_){ apedMsg('Não foi possível salvar neste aparelho.'); return; }
-    APED.base = c.innerHTML; APED.sujo = false; apedMsg('Salvo neste aparelho…');
+    APED.base = c.innerHTML; APED.sujo = false;
+    apedLeitura(true); apedMsg('Salvo neste aparelho. Enviando para a nuvem…');      // fecha o menu de edição na hora (a nuvem pode levar até ~30 s)
     const ok = await apedNuvem('gravar', APED_VER + c.innerHTML);
-    apedLeitura(true); apedMsg(ok ? 'Salvo no aparelho e na nuvem. Modo edição fechado.' : 'Salvo no aparelho (nuvem indisponível: entre com sua conta). Modo edição fechado.'); return;      // salvar sai do modo edição e mantém a apostila aberta
+    apedMsg(ok ? 'Salvo no aparelho e na nuvem.' : 'Salvo no aparelho (nuvem indisponível: entre com sua conta).'); return;
   }
   if(a === 'editar'){ apedLeitura(false); return; }
   if(a === 'descartar'){ if(APED.sujo && !confirm('Descartar as alterações não salvas?')) return; c.innerHTML = APED.base; APED.sujo = false; apedMsg('Alterações descartadas.'); return; }
