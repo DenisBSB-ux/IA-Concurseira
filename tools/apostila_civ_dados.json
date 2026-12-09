@@ -1,0 +1,2292 @@
+{
+ "9.1": {
+  "resumo": "Os **direitos reais** estão listados no rol do art. 1.225 do Código Civil, que inclui propriedade, superfície, servidões, usufruto, uso, habitação, direito do promitente comprador do imóvel, penhor, hipoteca, anticrese, concessão de uso especial para fins de moradia, concessão de direito real de uso, laje e os direitos oriundos da imissão provisória na posse concedida ao Poder Público (com cessão e promessa de cessão). Sobre **coisas móveis**, os direitos reais constituídos ou transmitidos por **atos entre vivos** só se adquirem com a **tradição** (art. 1.226). Sobre **imóveis**, só se adquirem com o **registro** do título no Cartório de Registro de Imóveis, salvo os casos expressos no Código (art. 1.227). Locatário e comodatário têm direitos pessoais, que não constam do rol legal.",
+  "tabelas": [
+   {
+    "titulo": "Aquisição de direitos reais por atos entre vivos",
+    "cab": [
+     "Objeto",
+     "Modo de aquisição",
+     "Artigo"
+    ],
+    "linhas": [
+     [
+      "Coisas móveis",
+      "Tradição",
+      "Art. 1.226"
+     ],
+     [
+      "Imóveis",
+      "Registro do título no Cartório de Registro de Imóveis (salvo casos expressos)",
+      "Art. 1.227"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Direitos reais sobre móveis, por atos entre vivos, só se adquirem com a tradição.",
+   "Para móveis, o registro em Títulos e Documentos não substitui a tradição.",
+   "Direitos reais sobre imóveis, por atos entre vivos, só se adquirem com o registro do título no Cartório de Registro de Imóveis, salvo casos expressos no Código.",
+   "Para imóveis, a simples tradição não basta, ressalvados os casos expressos.",
+   "Propriedade, superfície, servidões, usufruto, uso e habitação constam do rol do art. 1.225.",
+   "O direito do promitente comprador do imóvel é direito real expresso no rol legal.",
+   "Penhor, hipoteca e anticrese, a laje e a concessão de direito real de uso são direitos reais.",
+   "A concessão de uso especial para moradia e a imissão provisória na posse ao Poder Público integram o rol, apesar da origem administrativa."
+  ]
+ },
+ "9.2": {
+  "resumo": "O art. 1.225 do Código Civil traz o rol de **direitos reais**: propriedade, superfície, servidões, usufruto, uso, **habitação**, direito do **promitente comprador**, penhor, hipoteca, anticrese, concessão de uso especial para moradia, concessão de **direito real de uso**, laje e direitos da imissão provisória na posse concedida a entes públicos, com a cessão e promessa de cessão. Por atos entre vivos, os direitos reais sobre **coisas móveis** exigem **tradição** (art. 1.226) e os direitos reais sobre imóveis exigem **registro** no Cartório de Registro de Imóveis, salvo casos expressos (art. 1.227). Na transferência da propriedade imóvel, o alienante continua sendo havido como dono até o registro do título translativo, e o adquirente continua sendo havido como dono enquanto o registro não for invalidado e cancelado por ação própria (art. 1.245). Segundo as regras fornecidas, o registro não é a única forma de criar direito oponível a terceiros: o STJ admite a oponibilidade da promessa de compra e venda sem registro em certas situações, como a boa-fé. O titular de direito real de uso registrado em loteamento é morador com posse própria. A associação de moradores não pode discriminar não associados nem barrar terceiros identificados, sob pena de dano moral.",
+  "tabelas": [
+   {
+    "titulo": "Modo de aquisição de direitos reais por atos entre vivos",
+    "cab": [
+     "Objeto",
+     "Exigência",
+     "Artigo"
+    ],
+    "linhas": [
+     [
+      "Coisas móveis",
+      "Tradição",
+      "Art. 1.226"
+     ],
+     [
+      "Imóveis",
+      "Registro no Cartório de Registro de Imóveis (salvo casos expressos)",
+      "Art. 1.227"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O rol do art. 1.225 inclui propriedade, superfície, servidões, usufruto, uso e habitação.",
+   "Promitente comprador, laje e concessão de direito real de uso são direitos reais previstos no Código Civil.",
+   "Penhor, hipoteca e anticrese são direitos reais.",
+   "A concessão de uso especial para moradia consta do rol legal, não sendo exclusivamente administrativa.",
+   "Direitos reais sobre móveis, por atos entre vivos, exigem tradição, e o registro em Títulos e Documentos não dispensa a tradição.",
+   "Direitos reais sobre imóveis, por atos entre vivos, exigem registro no Cartório de Registro de Imóveis, salvo casos expressos.",
+   "Os direitos da imissão provisória na posse ao Poder Público, com cessão e promessa de cessão, são direitos reais independentemente de registro definitivo da desapropriação.",
+   "O STJ admite, em certas situações como a boa-fé, a oponibilidade da promessa de compra e venda sem registro.",
+   "Titular de direito real de uso registrado tem posse própria, e a associação não pode discriminar não associados nem barrar terceiros identificados, sob pena de dano moral."
+  ]
+ },
+ "9.3": {
+  "resumo": "O proprietário tem a faculdade de **usar, gozar e dispor** da coisa e o direito de reavê-la de quem a possua ou detenha injustamente (art. 1.228). A propriedade deve cumprir suas finalidades econômicas e sociais e preservar flora, fauna, belezas naturais, equilíbrio ecológico e patrimônio histórico e artístico. São vedados os atos sem utilidade ao proprietário e animados pela intenção de prejudicar outrem. O proprietário pode ser privado da coisa por desapropriação, requisição em perigo público iminente ou pela posse-trabalho de considerável número de pessoas em extensa área (mais de cinco anos, boa-fé, mediante justa indenização). A **usucapião** de imóveis pode ser extraordinária (15 anos, ou 10 com moradia habitual ou obras produtivas, sem título e boa-fé), ordinária (10 anos com **justo título** e **boa-fé**, ou 5 nas condições do parágrafo único do art. 1.242) ou familiar (2 anos). Para móveis, a ordinária exige 3 anos com justo título e boa-fé. Na acessão, quem semeia, planta ou edifica em terreno alheio perde a obra em favor do proprietário, com indenização se de boa-fé.",
+  "tabelas": [
+   {
+    "titulo": "Usucapião de imóveis e de móveis (textos fornecidos)",
+    "cab": [
+     "Modalidade",
+     "Prazo",
+     "Requisitos principais",
+     "Artigo"
+    ],
+    "linhas": [
+     [
+      "Extraordinária (imóvel)",
+      "15 anos",
+      "Posse como seu, sem interrupção nem oposição; independe de título e boa-fé",
+      "Art. 1.238"
+     ],
+     [
+      "Extraordinária reduzida (imóvel)",
+      "10 anos",
+      "Moradia habitual ou obras/serviços de caráter produtivo",
+      "Art. 1.238, parágrafo único"
+     ],
+     [
+      "Ordinária (imóvel)",
+      "10 anos",
+      "Posse contínua e incontestada, com justo título e boa-fé",
+      "Art. 1.242"
+     ],
+     [
+      "Ordinária reduzida (imóvel)",
+      "5 anos",
+      "Imóvel adquirido onerosamente com base em registro posteriormente cancelado; moradia ou investimentos de interesse social e econômico",
+      "Art. 1.242, parágrafo único"
+     ],
+     [
+      "Familiar (imóvel urbano)",
+      "2 anos",
+      "Posse direta e exclusiva, sem oposição, de imóvel urbano de até 250 m² dividido com ex-cônjuge ou ex-companheiro que abandonou o lar; uso para moradia; não ser proprietário de outro imóvel urbano ou rural; não reconhecida mais de uma vez",
+      "Art. 1.240-A"
+     ],
+     [
+      "Ordinária (móvel)",
+      "3 anos",
+      "Posse como sua, contínua e incontestada, com justo título e boa-fé",
+      "Art. 1.260"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O proprietário tem as faculdades de usar, gozar e dispor da coisa e o direito de reavê-la de quem a possua ou detenha injustamente.",
+   "O proprietário resolúvel mantém todos os poderes enquanto não ocorre a condição resolutiva.",
+   "A usucapião extraordinária de imóvel exige 15 anos e dispensa justo título e boa-fé; cai para 10 anos com moradia habitual ou obras/serviços produtivos.",
+   "A usucapião ordinária de imóvel exige justo título e boa-fé, com posse contínua e incontestada por 10 anos.",
+   "A usucapião familiar exige 2 anos de posse direta e exclusiva, imóvel urbano de até 250 m² dividido com ex-cônjuge ou ex-companheiro que abandonou o lar, e não ter outro imóvel.",
+   "A usucapião ordinária de coisa móvel exige 3 anos, com justo título e boa-fé.",
+   "A usucapião extraordinária dispensa boa-fé e justo título, mas exige posse mansa, pacífica, ininterrupta e com ânimo de dono.",
+   "A posse precária é viciada e não gera usucapião, por faltar posse justa e ânimo de dono.",
+   "A usucapião é forma originária de aquisição e extingue ônus reais anteriores, como a hipoteca, mesmo que o possuidor soubesse deles.",
+   "Em veículo, a propriedade se transfere pela tradição; o registro no órgão de trânsito serve para publicidade perante terceiros."
+  ]
+ },
+ "9.4": {
+  "resumo": "No **condomínio** comum, cada **condômino** pode usar a coisa conforme sua destinação, exercer os direitos compatíveis com a indivisão, reivindicá-la de terceiro, defender a posse e alhear ou gravar a **parte ideal** (art. 1314). Nenhum condômino pode alterar a destinação nem dar posse, uso ou gozo a estranhos sem o consenso dos outros. Cada um concorre para as despesas de conservação ou divisão e para os ônus **na proporção de sua parte**, e as partes ideais presumem-se iguais (art. 1315). Para escapar das despesas e dívidas, o condômino pode **renunciar à parte ideal**, e a renúncia aproveita aos demais na proporção dos pagamentos que fizerem. Se ninguém pagar, a coisa é dividida (art. 1316). Nas edificações há partes de propriedade exclusiva e partes comuns, inseparáveis entre si, e a convenção fixa quota de contribuições, administração, assembleias, sanções e regimento interno. Promitentes compradores e cessionários equiparam-se aos proprietários, salvo disposição em contrário (art. 1334, § 2º).",
+  "tabelas": [
+   {
+    "titulo": "Condomínio em edificações: partes exclusivas x partes comuns",
+    "cab": [
+     "Aspecto",
+     "Parte exclusiva",
+     "Parte comum"
+    ],
+    "linhas": [
+     [
+      "Exemplos",
+      "Apartamentos, escritórios, salas, lojas e sobrelojas (art. 1331, § 1º)",
+      "Solo, estrutura, telhado, redes gerais de água, esgoto, gás e eletricidade, acesso ao logradouro (art. 1331, § 2º)"
+     ],
+     [
+      "Alienação e gravame",
+      "Livremente alienadas e gravadas, exceto abrigos para veículos, que não podem ser alienados ou alugados a estranhos, salvo autorização expressa na convenção",
+      "Não podem ser alienadas separadamente nem divididas"
+     ],
+     [
+      "Fração ideal",
+      "Cabe a cada unidade, como parte inseparável, fração ideal no solo e nas partes comuns (art. 1331, § 3º)",
+      "Direitos às partes comuns são inseparáveis da propriedade exclusiva (art. 1339)"
+     ],
+     [
+      "Terraço de cobertura",
+      "—",
+      "É parte comum, salvo disposição contrária da escritura de constituição (art. 1331, § 5º)"
+     ]
+    ]
+   },
+   {
+    "titulo": "Direitos e deveres do condômino (arts. 1314 a 1316)",
+    "cab": [
+     "Tema",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Uso da coisa",
+      "Conforme a destinação e de modo compatível com a indivisão"
+     ],
+     [
+      "Parte ideal",
+      "Pode ser alheada ou gravada"
+     ],
+     [
+      "Terceiros",
+      "Não se dá posse, uso ou gozo a estranhos sem consenso dos demais"
+     ],
+     [
+      "Despesas",
+      "Proporcionais à parte de cada um; partes presumem-se iguais"
+     ],
+     [
+      "Exoneração",
+      "Renúncia à parte ideal; os demais que pagarem adquirem-na proporcionalmente"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Cada condômino concorre para as despesas de conservação na proporção de sua parte, e não em cotas iguais.",
+   "O uso exclusivo do bem indiviso por um condômino não o obriga a pagar sozinho IPTU e despesas.",
+   "O condômino pode usar a coisa, defender a posse, alhear a parte ideal e também gravá-la.",
+   "Para se exonerar das despesas e dívidas, o condômino renuncia à parte ideal, e não basta a posse exclusiva.",
+   "Na renúncia, os demais que assumem os pagamentos adquirem a parte ideal na proporção do que pagarem.",
+   "Parte acessória, como vaga de garagem, só pode ser alienada a estranho se o ato constitutivo permitir e a assembleia geral não se opuser.",
+   "Nenhuma unidade pode ser privada do acesso ao logradouro público.",
+   "Promissário comprador imitido na posse, com ciência do condomínio, vota nas assembleias mesmo sem registro ou averbação do compromisso."
+  ]
+ },
+ "10.1": {
+  "resumo": "**Possuidor** é todo aquele que tem de fato o exercício, **pleno ou não**, de algum dos **poderes inerentes à propriedade** (art. 1196). Basta exercer algum desses poderes, sem exigir todos. A **posse direta** é de quem tem a coisa em seu poder **temporariamente**, em virtude de direito pessoal ou real. Ela **não anula** a posse indireta, de quem a coisa foi havida (art. 1197). Direta e indireta coexistem sobre o mesmo bem, e o possuidor direto pode defender sua posse inclusive contra o possuidor indireto.",
+  "tabelas": [
+   {
+    "titulo": "Posse direta x posse indireta (art. 1197)",
+    "cab": [
+     "Aspecto",
+     "Posse direta",
+     "Posse indireta"
+    ],
+    "linhas": [
+     [
+      "Titular",
+      "Quem tem a coisa em seu poder",
+      "Quem cedeu a coisa ao possuidor direto"
+     ],
+     [
+      "Duração",
+      "Temporária",
+      "Não se anula pela existência da direta"
+     ],
+     [
+      "Origem",
+      "Direito pessoal ou real",
+      "Subsiste ao lado da posse direta"
+     ],
+     [
+      "Defesa",
+      "Pode defender a posse contra o indireto",
+      "Coexiste com a direta"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Possuidor é quem exerce de fato algum dos poderes inerentes à propriedade.",
+   "O exercício dos poderes pode ser pleno ou não, e não se exige exercício de todos.",
+   "Posse direta e indireta coexistem sobre o mesmo bem.",
+   "A posse direta não anula a indireta, e o possuidor indireto não perde a condição de possuidor.",
+   "O possuidor direto pode defender a posse contra o possuidor indireto.",
+   "A posse direta pode decorrer de direito pessoal ou real, como locação e comodato.",
+   "A posse direta é exercida temporariamente, e não em caráter definitivo e perpétuo.",
+   "A posse indireta é de quem cedeu a coisa ao possuidor direto."
+  ]
+ },
+ "10.2": {
+  "resumo": "**Posse justa** é a que não é **violenta**, **clandestina** ou **precária** (art. 1200). Os três vícios a tornam injusta, e a justiça da posse não depende de o possuidor ser proprietário. Posse de **boa-fé** é a do possuidor que ignora o vício ou obstáculo que impede a aquisição da coisa. O **justo título** gera presunção de boa-fé, que admite prova em contrário (art. 1201). A boa-fé só se perde no caso e desde o momento em que as **circunstâncias** façam presumir que o possuidor sabe que possui indevidamente (art. 1202). Salvo prova em contrário, a posse mantém o caráter com que foi adquirida (art. 1203). O **detentor** está em relação de dependência com outro e conserva a posse em nome deste, cumprindo ordens ou instruções (art. 1198). Quem passa a se comportar assim presume-se detentor até prova em contrário.",
+  "tabelas": [
+   {
+    "titulo": "Possuidor x detentor",
+    "cab": [
+     "Aspecto",
+     "Possuidor",
+     "Detentor (art. 1198)"
+    ],
+    "linhas": [
+     [
+      "Relação",
+      "Exerce de fato poder inerente à propriedade",
+      "Relação de dependência com outro"
+     ],
+     [
+      "Em nome de quem",
+      "Em nome próprio",
+      "Conserva a posse em nome de outro"
+     ],
+     [
+      "Conduta",
+      "Autônoma",
+      "Cumpre ordens ou instruções"
+     ],
+     [
+      "Exemplos",
+      "—",
+      "Caseiro e motorista que conservam o bem em dependência"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Posse justa é a que não é violenta, clandestina nem precária, e não a do proprietário.",
+   "Os três vícios (violência, clandestinidade, precariedade) tornam a posse injusta.",
+   "Posse de boa-fé é a do possuidor que ignora o vício ou obstáculo que impede a aquisição da coisa.",
+   "O justo título gera presunção relativa de boa-fé, que admite prova em contrário.",
+   "A boa-fé só se perde quando as circunstâncias fazem presumir que o possuidor sabe da ilegitimidade.",
+   "Salvo prova em contrário, a posse mantém o caráter com que foi adquirida.",
+   "Caseiro e motorista que conservam o bem em dependência e sob ordens são detentores, e não possuidores.",
+   "Quem começou a se comportar como detentor presume-se detentor até prova em contrário."
+  ]
+ },
+ "10.3": {
+  "resumo": "Adquire-se a **posse** desde o momento em que se torna possível o exercício, em nome próprio, de qualquer dos **poderes inerentes à propriedade** (art. 1.204). Ela pode ser adquirida pela própria pessoa, por seu representante, ou por terceiro sem mandato, caso em que depende de **ratificação** (art. 1.205). A posse transmite-se aos **herdeiros** e **legatários** com os mesmos caracteres (art. 1.206). O **sucessor universal** continua de direito a posse do antecessor, enquanto o **sucessor singular** pode **unir sua posse** à do antecessor (art. 1.207). Atos de mera permissão ou tolerância não induzem posse, e atos violentos ou clandestinos só a autorizam depois de cessada a violência ou a clandestinidade (art. 1.208). A posse do imóvel faz presumir, até prova contrária, a das coisas móveis nele existentes (art. 1.209).",
+  "tabelas": [
+   {
+    "titulo": "Sucessão na posse: universal x singular (art. 1.207)",
+    "cab": [
+     "Sucessor",
+     "Efeito sobre a posse do antecessor"
+    ],
+    "linhas": [
+     [
+      "Universal",
+      "Continua de direito a posse do antecessor"
+     ],
+     [
+      "Singular",
+      "É facultado unir sua posse à do antecessor, para os efeitos legais"
+     ]
+    ]
+   },
+   {
+    "titulo": "Formas de aquisição da posse (art. 1.205)",
+    "cab": [
+     "Forma",
+     "Condição"
+    ],
+    "linhas": [
+     [
+      "Pela própria pessoa",
+      "Sem condição adicional"
+     ],
+     [
+      "Por representante",
+      "Sem condição adicional"
+     ],
+     [
+      "Por terceiro sem mandato",
+      "Depende de ratificação"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A posse se adquire quando se torna possível exercer, em nome próprio, qualquer dos poderes inerentes à propriedade.",
+   "A posse pode ser adquirida pela própria pessoa ou por seu representante.",
+   "A posse adquirida por terceiro sem mandato depende de ratificação.",
+   "A posse transmite-se aos herdeiros e legatários com os mesmos caracteres.",
+   "O sucessor universal continua de direito a posse do antecessor.",
+   "O sucessor singular tem a faculdade de unir sua posse à do antecessor.",
+   "Atos de mera permissão ou tolerância não induzem posse.",
+   "Atos violentos ou clandestinos só autorizam a aquisição da posse depois de cessarem a violência ou a clandestinidade.",
+   "A posse do imóvel faz presumir a dos móveis nele existentes, mas a presunção é relativa (até prova contrária)."
+  ]
+ },
+ "10.4": {
+  "resumo": "Perde-se a **posse** quando cessa, embora **contra a vontade** do possuidor, o **poder sobre o bem** a que se refere o art. 1.196 (art. 1.223). Para quem **não presenciou o esbulho**, a perda não é automática. Só se considera perdida a posse se, tendo **notícia** do esbulho, o possuidor **se abstém de retornar** à coisa, ou se, tentando recuperá-la, é **violentamente repelido** (art. 1.224). As duas hipóteses do art. 1.224 são alternativas, e basta uma delas. A omissão só gera perda se houve notícia do esbulho.",
+  "tabelas": [
+   {
+    "titulo": "Perda da posse por quem não presenciou o esbulho (art. 1.224)",
+    "cab": [
+     "Hipótese",
+     "Requisito"
+    ],
+    "linhas": [
+     [
+      "Omissão",
+      "Ter notícia do esbulho e se abster de retornar à coisa"
+     ],
+     [
+      "Repulsa violenta",
+      "Tentar recuperar a coisa e ser violentamente repelido"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Perde-se a posse quando cessa o poder sobre o bem, mesmo contra a vontade do possuidor.",
+   "Quem não presenciou o esbulho não perde a posse automaticamente.",
+   "Quem não presenciou o esbulho perde a posse se, tendo notícia dele, se abstém de retornar à coisa.",
+   "Quem não presenciou o esbulho perde a posse se, ao tentar recuperar a coisa, é violentamente repelido.",
+   "As hipóteses do art. 1.224 são alternativas, e não cumulativas.",
+   "A omissão em retornar só gera perda se o possuidor teve notícia do esbulho.",
+   "Ser impedido sem violência não equivale a ser violentamente repelido.",
+   "O possuidor ausente informado do esbulho que não retorna à coisa perde a posse."
+  ]
+ },
+ "10.5": {
+  "resumo": "O possuidor tem direito a ser mantido na posse em caso de turbação, restituído no de esbulho e segurado de violência iminente, se tiver justo receio de ser molestado (art. 1.210). Pode defender-se por sua própria força (desforço imediato), contanto que o faça logo e sem ir além do indispensável. A alegação de propriedade não obsta a manutenção ou reintegração na posse. Havendo disputa entre possuidores, mantém-se provisoriamente quem tem a coisa, salvo posse obtida de outro por modo vicioso manifesto (art. 1.211). O possuidor de **má-fé** responde pela **perda** ou **deterioração**, ainda que acidentais, salvo prova de que ocorreriam igualmente com o reivindicante (art. 1.218). Quanto às benfeitorias, o de **boa-fé** é indenizado pelas necessárias e úteis, tem retenção e pode levantar as **voluptuárias**, enquanto o de **má-fé** só tem ressarcidas as **benfeitorias necessárias**, sem retenção nem levantamento das voluptuárias (arts. 1.219 e 1.220).",
+  "tabelas": [
+   {
+    "titulo": "Benfeitorias: possuidor de boa-fé x má-fé (arts. 1.219 e 1.220)",
+    "cab": [
+     "Benfeitoria",
+     "Boa-fé",
+     "Má-fé"
+    ],
+    "linhas": [
+     [
+      "Necessárias",
+      "Indenização e direito de retenção",
+      "Ressarcimento, sem direito de retenção"
+     ],
+     [
+      "Úteis",
+      "Indenização e direito de retenção",
+      "Sem ressarcimento"
+     ],
+     [
+      "Voluptuárias",
+      "Levantá-las, se não pagas, quando puder sem detrimento da coisa",
+      "Não pode levantá-las"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O possuidor pode ser mantido na posse na turbação, restituído no esbulho e segurado de violência iminente.",
+   "O desforço imediato exige que seja feito logo e sem ir além do indispensável.",
+   "A alegação de propriedade ou de outro direito sobre a coisa não obsta a manutenção ou reintegração na posse.",
+   "Com várias pessoas se dizendo possuidoras, mantém-se provisoriamente a que tiver a coisa, salvo posse obtida de modo vicioso manifesto.",
+   "O possuidor de má-fé responde pela perda ou deterioração, ainda que acidentais, salvo prova de que ocorreriam igualmente com o reivindicante.",
+   "O possuidor de boa-fé tem direito à indenização das benfeitorias necessárias e úteis e à retenção por elas.",
+   "O possuidor de boa-fé pode levantar as voluptuárias não pagas, se o puder sem detrimento da coisa.",
+   "Ao possuidor de má-fé só se ressarcem as benfeitorias necessárias, sem direito de retenção e sem levantamento das voluptuárias."
+  ]
+ },
+ "10.6": {
+  "resumo": "**Detentor** é quem se encontra em **relação de dependência** para com outro e conserva a posse **em nome deste**, em cumprimento de **ordens ou instruções** suas (art. 1.198). Ele não possui em nome próprio. Quem começou a se comportar assim, em relação ao bem e à outra pessoa, **presume-se detentor** até prova em contrário, ou seja, a presunção é **relativa**. Já na **composse** de **coisa indivisa**, cada compossuidor pode exercer atos possessórios, contanto que não excluam os dos demais (art. 1.199).",
+  "tabelas": [
+   {
+    "titulo": "Detenção x composse",
+    "cab": [
+     "Aspecto",
+     "Detenção (art. 1.198)",
+     "Composse (art. 1.199)"
+    ],
+    "linhas": [
+     [
+      "Em nome de quem",
+      "Em nome de outro, de quem depende",
+      "Cada compossuidor exerce atos possessórios sobre a coisa"
+     ],
+     [
+      "Fundamento",
+      "Relação de dependência e ordens ou instruções",
+      "Coisa indivisa possuída por duas ou mais pessoas"
+     ],
+     [
+      "Limite ou presunção",
+      "Presume-se detentor quem começou a se comportar como tal, até prova em contrário",
+      "Os atos de um não podem excluir os dos outros compossuidores"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Detentor conserva a posse em nome de outro, e não em nome próprio.",
+   "A detenção pressupõe relação de dependência.",
+   "O detentor cumpre ordens ou instruções daquele de quem depende.",
+   "Quem começou a se comportar como detentor, em relação ao bem e à outra pessoa, presume-se detentor.",
+   "A presunção de detenção é relativa e admite prova em contrário.",
+   "Na composse, a coisa é indivisa.",
+   "Cada compossuidor exerce atos possessórios, desde que não exclua os dos demais.",
+   "Na composse, não se pode excluir os demais compossuidores, mesmo sendo o maior possuidor."
+  ]
+ },
+ "11.1": {
+  "resumo": "O **direito de superfície** permite ao proprietário conceder a outrem o direito de **construir ou plantar** em seu terreno, por **tempo determinado**, por **escritura pública registrada** no Registro de Imóveis. Ele não autoriza obra no **subsolo**, salvo se inerente ao objeto da concessão (art. 1.369). O **usufruto** pode recair em um ou mais bens, móveis ou imóveis, em um patrimônio inteiro ou parte dele, abrangendo frutos e utilidades (art. 1.390). O promitente comprador, sem arrependimento pactuado e com a promessa registrada, adquire **direito real** à aquisição do imóvel (art. 1.417). A **hipoteca** é registrada no cartório do lugar do imóvel (art. 1.492). É nula a cláusula que proíbe alienar o imóvel hipotecado, mas pode-se convencionar o vencimento do crédito se houver alienação (art. 1.475). O art. 1.473 traz o rol de bens hipotecáveis, que inclui a propriedade superficiária e os direitos oriundos da imissão provisória na posse concedida a entes públicos.",
+  "tabelas": [
+   {
+    "titulo": "Superfície x usufruto",
+    "cab": [
+     "Aspecto",
+     "Superfície (art. 1.369)",
+     "Usufruto (art. 1.390)"
+    ],
+    "linhas": [
+     [
+      "Conteúdo",
+      "Direito de construir ou plantar em terreno alheio",
+      "Frutos e utilidades de bens"
+     ],
+     [
+      "Objeto",
+      "Terreno do proprietário",
+      "Um ou mais bens móveis ou imóveis, ou patrimônio inteiro ou parte dele"
+     ],
+     [
+      "Prazo e forma",
+      "Tempo determinado, por escritura pública registrada no Registro de Imóveis",
+      "Os textos fornecidos não trazem forma nem prazo"
+     ],
+     [
+      "Subsolo",
+      "Não autoriza obra no subsolo, salvo se inerente ao objeto da concessão",
+      "Os textos fornecidos não tratam do tema"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Conceder por escritura pública registrada o direito de plantar em terreno alheio por tempo determinado é superfície, e não usufruto.",
+   "A superfície é direito real, e não obrigacional.",
+   "A superfície não autoriza obra no subsolo, salvo se inerente ao objeto da concessão.",
+   "O usufruto pode recair em bens móveis ou imóveis, ou em patrimônio inteiro ou parte dele.",
+   "O usufruto abrange frutos e utilidades, no todo ou em parte.",
+   "É nula a cláusula que proíbe o proprietário de alienar imóvel hipotecado.",
+   "Pode-se convencionar o vencimento do crédito hipotecário se o imóvel for alienado.",
+   "Os direitos oriundos da imissão provisória na posse concedida a ente público podem ser hipotecados."
+  ]
+ },
+ "12.1": {
+  "resumo": "O art. 1.225 enumera os **direitos reais**: propriedade, superfície, servidões, usufruto, uso, habitação, direito do promitente comprador, penhor, hipoteca, anticrese, concessão de uso especial para fins de moradia, concessão de direito real de uso, laje e os direitos oriundos da imissão provisória na posse a entes públicos, com a cessão e a promessa de cessão. Na obrigação de **dar coisa certa**, os **acessórios** são abrangidos mesmo sem menção, salvo se o título ou as circunstâncias indicarem o contrário (art. 233). Se a coisa se **perde sem culpa** do devedor antes da tradição, a obrigação se resolve para ambas as partes. Se a perda for por **culpa do devedor**, ele responde pelo **equivalente** e por **perdas e danos** (art. 234). Na **deterioração** sem culpa, o credor resolve a obrigação ou aceita a coisa com abatimento do preço (art. 235). Se o devedor for culpado, o credor exige o equivalente ou aceita a coisa no estado em que se acha, com perdas e danos em ambos os casos (art. 236).",
+  "tabelas": [
+   {
+    "titulo": "Perda e deterioração da coisa certa",
+    "cab": [
+     "Situação",
+     "Sem culpa do devedor",
+     "Com culpa do devedor"
+    ],
+    "linhas": [
+     [
+      "Perda antes da tradição (arts. 234)",
+      "Obrigação resolvida para ambas as partes",
+      "Devedor responde pelo equivalente e mais perdas e danos"
+     ],
+     [
+      "Deterioração (arts. 235 e 236)",
+      "Credor resolve a obrigação ou aceita a coisa, abatido o valor que perdeu",
+      "Credor exige o equivalente ou aceita a coisa no estado em que se acha, com perdas e danos em ambos os casos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O elemento imaterial da obrigação é o vínculo jurídico que sujeita o devedor à prestação em favor do credor.",
+   "Na obrigação de dar coisa certa, os acessórios são abrangidos ainda que não mencionados.",
+   "Título ou circunstâncias do caso podem afastar a inclusão dos acessórios.",
+   "Perda da coisa sem culpa do devedor antes da tradição resolve a obrigação para ambas as partes.",
+   "Perda por culpa do devedor gera dever de pagar o equivalente e perdas e danos.",
+   "Deterioração sem culpa: o credor resolve a obrigação ou aceita a coisa com abatimento do preço.",
+   "Deterioração com culpa: o credor exige o equivalente ou aceita a coisa no estado, com perdas e danos em ambos os casos.",
+   "Promitente comprador do imóvel, laje e concessão de direito real de uso são direitos reais do rol do art. 1.225."
+  ]
+ },
+ "12.2": {
+  "resumo": "Na obrigação de **dar coisa certa**, os acessórios são abrangidos ainda que não mencionados, salvo se o título ou as circunstâncias indicarem o contrário (art. 233). Até a **tradição**, a coisa pertence ao devedor com seus melhoramentos e acrescidos, e ele pode exigir aumento do preço. Se o credor não concordar, o devedor pode resolver a obrigação (art. 237). Nesse caso os bezerros nascidos antes da tradição são do devedor. Na **obrigação de dar coisa incerta**, cientificado o credor da escolha (concentração), aplica-se o regime da coisa certa (art. 245). Na **obrigação de fazer** fungível, havendo recusa ou mora do devedor, o credor pode mandar executar por terceiro à custa do devedor, sem prejuízo de indenização. Em **urgência**, pode executar ou mandar executar sem autorização judicial e ser ressarcido depois (art. 249). Nas **obrigações alternativas**, a escolha cabe ao devedor, salvo estipulação em contrário. O devedor não pode obrigar o credor a receber parte em uma prestação e parte em outra (art. 252). Se todas as prestações se tornarem impossíveis sem culpa do devedor, a obrigação se extingue, sem indenização (art. 256).",
+  "tabelas": [
+   {
+    "titulo": "Obrigações alternativas: regras de escolha (art. 252)",
+    "cab": [
+     "Situação",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Regra geral",
+      "A escolha cabe ao devedor, se outra coisa não se estipulou"
+     ],
+     [
+      "Pagamento parcelado em prestações diferentes",
+      "O devedor não pode obrigar o credor a receber parte em uma prestação e parte em outra (§ 1º)"
+     ],
+     [
+      "Prestações periódicas",
+      "A opção pode ser exercida em cada período (§ 2º)"
+     ],
+     [
+      "Pluralidade de optantes sem acordo unânime",
+      "O juiz decide, findo o prazo que assinar para a deliberação (§ 3º)"
+     ],
+     [
+      "Opção deferida a terceiro que não quer ou não pode exercê-la",
+      "O juiz escolhe, se não houver acordo entre as partes (§ 4º)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A obrigação de dar coisa certa abrange os acessórios, ainda que não mencionados, salvo se o título ou as circunstâncias indicarem o contrário.",
+   "Até a tradição, a coisa pertence ao devedor com seus melhoramentos e acrescidos. Por isso os bezerros nascidos antes da tradição são do devedor.",
+   "Se o credor não anuir ao aumento de preço decorrente de melhoramentos, o devedor pode resolver a obrigação.",
+   "Cientificado o credor da escolha na obrigação de coisa incerta, passa a valer o regime da coisa certa.",
+   "Na obrigação de fazer, havendo recusa ou mora do devedor, o credor pode mandar executar por terceiro à custa do devedor, sem prejuízo de indenização.",
+   "Em urgência, o credor pode executar ou mandar executar o fato sem autorização judicial e ser ressarcido depois.",
+   "Nas obrigações alternativas, a escolha é do devedor, salvo estipulação contrária, e ele não pode impor ao credor parte em cada prestação.",
+   "Se todas as prestações alternativas se tornarem impossíveis sem culpa do devedor, a obrigação se extingue, sem indenização nem perdas e danos."
+  ]
+ },
+ "12.4": {
+  "resumo": "A **solidariedade** não se presume: resulta da lei ou da vontade das partes (art. 265). Na solidariedade passiva, o credor pode exigir e receber de um ou de alguns devedores, parcial ou totalmente, a dívida comum. Se o pagamento for parcial, todos os demais continuam obrigados solidariamente pelo resto. Propor ação contra um ou alguns devedores não importa renúncia da solidariedade (art. 275). Se um devedor solidário falecer, cada herdeiro só paga a quota do seu quinhão hereditário, salvo se a obrigação for indivisível. Todos os herdeiros reunidos são considerados um devedor solidário em relação aos demais devedores (art. 276). Quanto à inexecução, a parte lesada pode pedir a resolução do contrato ou exigir o cumprimento. Em qualquer dos casos cabe indenização por perdas e danos (art. 475). A cláusula penal estipulada para a mora, ou em segurança especial de outra cláusula, permite ao credor exigir a pena juntamente com a obrigação principal (art. 411). Os juros sem taxa convencionada, ou determinados por lei, seguem a taxa legal, que corresponde à Selic deduzido o índice de atualização monetária. Se a taxa legal for negativa, considera-se zero (art. 406).",
+  "tabelas": [
+   {
+    "titulo": "Efeitos na solidariedade passiva",
+    "cab": [
+     "Situação",
+     "Consequência"
+    ],
+    "linhas": [
+     [
+      "Pagamento parcial por um devedor",
+      "Os demais continuam obrigados solidariamente pelo resto (art. 275)"
+     ],
+     [
+      "Ação do credor contra um ou alguns devedores",
+      "Não importa renúncia da solidariedade (art. 275, parágrafo único)"
+     ],
+     [
+      "Morte de devedor solidário com herdeiros",
+      "Cada herdeiro paga só a quota do quinhão hereditário, salvo obrigação indivisível (art. 276)"
+     ],
+     [
+      "Herdeiros reunidos",
+      "São considerados um devedor solidário em relação aos demais devedores (art. 276)"
+     ]
+    ]
+   },
+   {
+    "titulo": "Inadimplemento: opções da parte lesada e cláusula penal",
+    "cab": [
+     "Instituto",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Art. 475",
+      "A parte lesada pede a resolução ou exige o cumprimento, com indenização por perdas e danos em qualquer caso"
+     ],
+     [
+      "Art. 411",
+      "Cláusula penal moratória ou em segurança especial de outra cláusula: o credor pode exigir a pena junto com a obrigação principal"
+     ],
+     [
+      "Art. 406",
+      "Juros sem taxa convencionada ou legais: taxa legal igual à Selic menos a atualização monetária, e resultado negativo vale zero"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A solidariedade não se presume: resulta da lei ou da vontade das partes, e não só da lei.",
+   "O credor pode exigir e receber de um ou de alguns devedores solidários, parcial ou totalmente, a dívida comum.",
+   "O pagamento parcial por um devedor solidário não o exonera do restante, e os demais continuam obrigados pelo resto.",
+   "Propor ação contra um ou alguns devedores não importa renúncia da solidariedade.",
+   "Falecido devedor solidário, cada herdeiro paga só a quota do seu quinhão hereditário, salvo obrigação indivisível.",
+   "A parte lesada pelo inadimplemento pode pedir a resolução ou exigir o cumprimento, cabendo perdas e danos em qualquer caso.",
+   "Na cláusula penal moratória, o credor pode exigir a pena junto com a obrigação principal.",
+   "A taxa legal de juros corresponde à Selic deduzido o índice de atualização monetária, e se for negativa considera-se zero."
+  ]
+ },
+ "12.5": {
+  "resumo": "Na **cessão de crédito**, abrangem-se, salvo disposição em contrário, todos os acessórios (art. 287). A cessão é ineficaz perante terceiros se não for feita por instrumento público ou particular com as solenidades do § 1º do art. 654 (art. 288). Em relação ao devedor, a cessão só tem eficácia quando ele é notificado. Considera-se notificado o devedor que, em escrito público ou particular, declarou-se ciente da cessão (art. 290). A cessão não depende de consentimento do devedor, bastando a notificação. Havendo várias cessões do mesmo crédito, prevalece a que se completar com a **tradição do título** (art. 291). Na **assunção de dívida**, terceiro assume a obrigação com o **consentimento expresso do credor**. O devedor primitivo fica exonerado, salvo se o novo devedor era insolvente ao tempo da assunção e o credor o ignorava. O silêncio do credor, diante do prazo assinado por qualquer das partes, é interpretado como recusa (art. 299). Quanto à prescrição, violado o direito nasce a pretensão, que se extingue pela prescrição nos prazos dos arts. 205 e 206 (art. 189).",
+  "tabelas": [
+   {
+    "titulo": "Cessão de crédito x assunção de dívida",
+    "cab": [
+     "Aspecto",
+     "Cessão de crédito",
+     "Assunção de dívida"
+    ],
+    "linhas": [
+     [
+      "O que se transmite",
+      "O crédito (lado ativo)",
+      "A dívida (lado passivo)"
+     ],
+     [
+      "Anuência necessária",
+      "Não depende de consentimento do devedor; basta notificá-lo para que a cessão lhe seja eficaz (art. 290)",
+      "Exige consentimento expresso do credor (art. 299)"
+     ],
+     [
+      "Silêncio",
+      "Não se aplica; a eficácia perante o devedor depende de notificação ou ciência",
+      "O silêncio do credor, diante de prazo assinado, é recusa (art. 299, parágrafo único)"
+     ],
+     [
+      "Acessórios e exoneração",
+      "Abrangem-se todos os acessórios, salvo disposição em contrário (art. 287)",
+      "O devedor primitivo fica exonerado, salvo insolvência do novo devedor ignorada pelo credor (art. 299)"
+     ],
+     [
+      "Pluralidade de cessões",
+      "Prevalece a cessão completada com a tradição do título (art. 291)",
+      "Não se aplica"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A assunção de dívida exige o consentimento expresso do credor, e o ajuste só entre devedor e terceiro não basta perante o credor.",
+   "Com a assunção consentida, o devedor primitivo fica exonerado, salvo se o novo devedor era insolvente e o credor o ignorava.",
+   "O silêncio do credor, diante de prazo assinado para consentir na assunção, é interpretado como recusa.",
+   "A cessão de crédito não depende de anuência do devedor, mas só é eficaz perante ele quando notificado.",
+   "Considera-se notificado o devedor que, em escrito público ou particular, declarou-se ciente da cessão.",
+   "Na cessão de crédito, abrangem-se todos os acessórios, salvo disposição em contrário.",
+   "Em várias cessões do mesmo crédito, prevalece a que se completar com a tradição do título cedido.",
+   "Violado o direito, nasce a pretensão, que se extingue pela prescrição nos prazos dos arts. 205 e 206."
+  ]
+ },
+ "12.6": {
+  "resumo": "O adimplemento extingue a obrigação pelo pagamento, que pode ser feito pelo devedor ou por terceiro. O **terceiro não interessado** que paga em nome próprio tem direito a reembolso, mas não o recebe se o devedor tinha meios para ilidir a ação (art. 306). O pagamento feito de boa-fé ao **credor putativo** é válido, ainda que depois se prove que ele não era credor (art. 309), o que exige aparência de legitimidade e **boa-fé objetiva** do devedor. O credor pode consentir em receber **prestação diversa** da devida (art. 356), mas não é obrigado a isso, ainda que a prestação seja mais valiosa. A **sub-rogação** é convencional quando o credor recebe de terceiro e expressamente lhe transfere seus direitos, ou quando terceiro empresta ao devedor o valor para pagar, sob condição expressa de ficar sub-rogado (art. 347). Havendo vários débitos líquidos e vencidos da mesma natureza com um só credor, o devedor indica qual deles paga (art. 352). A cláusula penal deve ser reduzida equitativamente pelo juiz se a obrigação foi cumprida em parte ou se a penalidade for manifestamente excessiva (art. 413).",
+  "tabelas": [
+   {
+    "titulo": "Sub-rogação convencional (art. 347)",
+    "cab": [
+     "Hipótese",
+     "Requisito essencial",
+     "Efeito"
+    ],
+    "linhas": [
+     [
+      "Inciso I: credor recebe de terceiro",
+      "Transferência expressa de todos os direitos pelo credor",
+      "Terceiro fica sub-rogado nos direitos do credor"
+     ],
+     [
+      "Inciso II: terceiro empresta ao devedor",
+      "Condição expressa de o mutuante ficar sub-rogado nos direitos do credor satisfeito",
+      "Mutuante fica sub-rogado nos direitos do credor"
+     ]
+    ]
+   },
+   {
+    "titulo": "Pagamento de terceiro e reembolso (art. 306)",
+    "cab": [
+     "Situação",
+     "Consequência"
+    ],
+    "linhas": [
+     [
+      "Paga com desconhecimento ou oposição do devedor, e o devedor tinha meios para ilidir a ação",
+      "Não há reembolso"
+     ],
+     [
+      "Paga com desconhecimento ou oposição do devedor, e o devedor não tinha meios para ilidir a ação",
+      "Pela leitura a contrario do artigo, o reembolso não é afastado"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O terceiro que paga com desconhecimento ou oposição do devedor não tem reembolso se o devedor tinha meios para ilidir a ação.",
+   "Terceiro que paga e recebe do credor a transferência expressa dos direitos opera **sub-rogação convencional**, e não cessão.",
+   "Transferir os direitos do credor a quem pagou ou emprestou para o pagamento é sub-rogação, e não dação ou consignação.",
+   "O pagamento de boa-fé ao **credor putativo** é válido, e não nulo, anulável ou ineficaz.",
+   "Para o pagamento ao credor aparente valer, exige-se aparência de legitimidade e **boa-fé objetiva** do devedor.",
+   "O credor não é obrigado a receber prestação diversa da devida, ainda que mais valiosa.",
+   "A entrega do título ao devedor firma presunção de pagamento.",
+   "Se o credor recusa sem justa causa dar quitação, o devedor pode consignar o pagamento."
+  ]
+ },
+ "13.1": {
+  "resumo": "A **liberdade contratual** é exercida nos limites da **função social** do contrato (art. 421), de modo que a função social limita a autonomia da vontade. Nas relações contratuais privadas prevalecem a **intervenção mínima** e a excepcionalidade da revisão contratual. Os contratantes devem guardar probidade e boa-fé tanto na conclusão quanto na execução do contrato (art. 422). Nos contratos de adesão, cláusulas ambíguas ou contraditórias são interpretadas a favor do **aderente** (art. 423), e é nula a renúncia antecipada do aderente a direito resultante da natureza do negócio (art. 424). São lícitos os contratos atípicos, observadas as normas gerais do Código (art. 425), e a herança de pessoa viva não pode ser objeto de contrato (art. 426). A ideia de que o contrato vincula só as partes decorre da **relatividade dos efeitos**, e não da autonomia privada.",
+  "tabelas": [],
+  "checklist": [
+   "A liberdade contratual é exercida nos limites da **função social** do contrato.",
+   "A função social limita a autonomia da vontade, e não a boa-fé objetiva.",
+   "A ideia de que o contrato vincula só as partes decorre da relatividade dos efeitos contratuais, e não da autonomia privada.",
+   "Nas relações privadas prevalecem a intervenção mínima e a excepcionalidade da revisão contratual.",
+   "Probidade e boa-fé são exigidas na conclusão e na execução do contrato, e não apenas na execução.",
+   "Cláusulas ambíguas ou contraditórias em contrato de adesão são interpretadas a favor do aderente.",
+   "Cláusula de renúncia antecipada do aderente a direito resultante da natureza do negócio é nula, e não anulável.",
+   "Contratos atípicos são lícitos, se observadas as normas gerais do Código Civil.",
+   "Herança de pessoa viva não pode ser objeto de contrato, nem com consentimento do autor da herança."
+  ]
+ },
+ "13.2": {
+  "resumo": "Na classificação dos contratos, o fato de os efeitos atingirem só as partes decorre da **relatividade** dos contratos, e não da obrigatoriedade. A liberdade contratual segue limitada pela função social, com intervenção mínima e revisão excepcional (art. 421). Quanto à mora, o inadimplemento de obrigação positiva e líquida no termo constitui o devedor em mora de pleno direito; sem termo, exige-se interpelação judicial ou extrajudicial (art. 397). No seguro, a mora do segurador em pagar o **sinistro** obriga à atualização monetária da **indenização**, sem prejuízo de juros moratórios (art. 772). O segurado perde a garantia se agravar intencionalmente o risco (art. 768) e, se fizer declarações inexatas ou omitir circunstâncias relevantes, perde a garantia e deve o prêmio vencido; sem má-fé, o segurador pode resolver o contrato ou cobrar a diferença do prêmio (art. 766). A transação permite prevenir ou terminar litígio por concessões mútuas (art. 840), e, concluída, vincula as partes sem depender de homologação.",
+  "tabelas": [
+   {
+    "titulo": "Declarações inexatas ou omissão do segurado (art. 766)",
+    "cab": [
+     "Situação",
+     "Consequência"
+    ],
+    "linhas": [
+     [
+      "Declaração inexata ou omissão que possa influir na aceitação ou na taxa do prêmio",
+      "Perde o direito à garantia e fica obrigado ao prêmio vencido"
+     ],
+     [
+      "Inexatidão ou omissão sem má-fé",
+      "O segurador pode resolver o contrato ou cobrar, mesmo após o sinistro, a diferença do prêmio"
+     ]
+    ]
+   },
+   {
+    "titulo": "Constituição em mora (art. 397)",
+    "cab": [
+     "Situação",
+     "Como se constitui a mora"
+    ],
+    "linhas": [
+     [
+      "Obrigação positiva e líquida com termo",
+      "De pleno direito, pelo inadimplemento no termo"
+     ],
+     [
+      "Obrigação sem termo",
+      "Mediante interpelação judicial ou extrajudicial"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Efeitos só entre as partes decorrem da **relatividade** dos contratos, e não da obrigatoriedade.",
+   "A mora do segurador em pagar o sinistro obriga à atualização monetária da indenização, além dos juros moratórios.",
+   "A correção monetária da indenização securitária incide desde a contratação até o pagamento, e não apenas do sinistro ao pagamento.",
+   "O segurado perde a garantia se agravar intencionalmente o risco.",
+   "No seguro de vida, a embriaguez em regra não exime a seguradora, salvo agravamento intencional do risco comprovado.",
+   "Provada a embriaguez ao volante, há presunção relativa de agravamento do risco no seguro de automóvel.",
+   "Se o acidente ocorreria independentemente da embriaguez, a seguradora continua obrigada a indenizar.",
+   "Concluída a transação, não cabe retratação unilateral antes da homologação, que não é condição de validade.",
+   "A mora do devedor fiduciante pode ser provada por notificação extrajudicial enviada ao e-mail indicado no contrato, com prova do recebimento."
+  ]
+ },
+ "13.3": {
+  "resumo": "Os contratantes devem guardar os princípios de **probidade** e **boa-fé** tanto na conclusão quanto na execução do contrato (art. 422); a **boa-fé objetiva** alcança as fases pré-contratual, de execução e pós-contratual, conforme a natureza do contrato. No **contrato de adesão**, cláusulas ambíguas ou contraditórias são interpretadas de modo mais favorável ao **aderente** (art. 423), e são **nulas** (não anuláveis) as que estipulam **renúncia antecipada** do aderente a direito resultante da natureza do negócio (art. 424). A **oferta ao público** equivale a proposta quando encerra os requisitos essenciais do contrato, salvo se o contrário resultar das circunstâncias ou dos usos, e pode ser revogada pela mesma via de divulgação, se a faculdade foi ressalvada na oferta (art. 429). Na **estipulação em favor de terceiro**, tanto o estipulante quanto o terceiro podem exigir o cumprimento; o terceiro que anuir fica sujeito às condições e normas do contrato (art. 436). Quanto à evicção, o adquirente não pode demandar se sabia que a coisa era alheia ou litigiosa (art. 457).",
+  "tabelas": [
+   {
+    "titulo": "Regras do contrato de adesão e da oferta",
+    "cab": [
+     "Instituto",
+     "Regra",
+     "Artigo"
+    ],
+    "linhas": [
+     [
+      "Cláusula ambígua ou contraditória em contrato de adesão",
+      "Interpretação mais favorável ao aderente",
+      "Art. 423"
+     ],
+     [
+      "Renúncia antecipada do aderente a direito resultante da natureza do negócio",
+      "Cláusula nula",
+      "Art. 424"
+     ],
+     [
+      "Oferta ao público",
+      "Equivale a proposta se tiver os requisitos essenciais, salvo circunstâncias ou usos em contrário",
+      "Art. 429"
+     ],
+     [
+      "Revogação da oferta ao público",
+      "Pela mesma via de divulgação, se a faculdade foi ressalvada na oferta",
+      "Art. 429, parágrafo único"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A boa-fé objetiva vale nas fases pré-contratual, de execução e pós-contratual, conforme a natureza do contrato.",
+   "Os contratantes devem observar probidade e boa-fé na conclusão e na execução do contrato (art. 422).",
+   "No contrato de adesão, cláusula de renúncia antecipada a direito do aderente resultante da natureza do negócio é nula, e não anulável.",
+   "Cláusulas ambíguas ou contraditórias em contrato de adesão são interpretadas de modo mais favorável ao aderente.",
+   "Na estipulação em favor de terceiro, o estipulante também pode exigir o cumprimento da obrigação.",
+   "O terceiro beneficiário que anui ao contrato fica sujeito às suas condições e normas.",
+   "A oferta ao público vincula o proponente quando contiver os requisitos essenciais do contrato; não se afasta por ausência de oblato.",
+   "Não pode demandar pela evicção o adquirente que sabia que a coisa era alheia ou litigiosa."
+  ]
+ },
+ "13.4": {
+  "resumo": "A coisa recebida em contrato **comutativo** pode ser enjeitada por **vícios ou defeitos ocultos** que a tornem imprópria ao uso ou lhe diminuam o valor, regra aplicável também às doações onerosas (art. 441). Na **evicção**, salvo estipulação em contrário, o evicto tem direito à restituição integral do preço, à indenização pelos frutos restituídos, às despesas contratuais e prejuízos diretos, e às custas e honorários; o preço é o do valor da coisa à época em que se evenceu, proporcional ao desfalque se parcial (art. 450). As **arras** (sinal) são pacto acessório: se dadas em dinheiro ou outro bem móvel, são restituídas ou computadas na prestação devida, se do mesmo gênero da principal (art. 417). Na inexecução por quem as deu, a outra parte retém as arras e tem o contrato por desfeito; na inexecução por quem as recebeu, quem as deu exige devolução mais o equivalente, com atualização, juros e honorários (art. 418). A herança de pessoa viva não pode ser objeto de contrato (art. 426), e a liberdade contratual se exerce nos limites da função social, prevalecendo a intervenção mínima e a excepcionalidade da revisão (art. 421).",
+  "tabelas": [
+   {
+    "titulo": "Inexecução do contrato com arras (art. 418)",
+    "cab": [
+     "Quem inexecutou",
+     "Consequência"
+    ],
+    "linhas": [
+     [
+      "Quem deu as arras",
+      "A outra parte pode ter o contrato por desfeito, retendo as arras"
+     ],
+     [
+      "Quem recebeu as arras",
+      "Quem as deu pode haver o contrato por desfeito e exigir devolução mais o equivalente, com atualização monetária, juros e honorários de advogado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Direitos do evicto (art. 450)",
+    "cab": [
+     "Verba",
+     "Previsão"
+    ],
+    "linhas": [
+     [
+      "Preço ou quantias pagas",
+      "Restituição integral"
+     ],
+     [
+      "Frutos",
+      "Indenização pelos que foi obrigado a restituir"
+     ],
+     [
+      "Despesas e prejuízos",
+      "Despesas dos contratos e prejuízos diretamente resultantes da evicção"
+     ],
+     [
+      "Custas e honorários",
+      "Custas judiciais e honorários do advogado por ele constituído"
+     ],
+     [
+      "Valor de referência",
+      "Valor da coisa à época da evicção, proporcional ao desfalque se parcial"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O sinal ou arras é pacto acessório ao contrato principal, e não mora, encargo, condição ou cláusula penal.",
+   "Se a inexecução for de quem recebeu as arras, devolve-as mais o equivalente, com atualização, juros e honorários.",
+   "Se a inexecução for de quem deu as arras, a outra parte pode ter o contrato por desfeito, retendo-as.",
+   "Contrato sobre herança de pessoa viva é nulo; essa herança não pode ser objeto de contrato.",
+   "Vício oculto que diminui o valor da coisa em contrato comutativo permite rejeitar a coisa ou pedir abatimento no preço.",
+   "O evicto tem direito à restituição integral do preço, considerado o valor da coisa ao tempo da evicção, e não ao do negócio.",
+   "Evicção parcial gera restituição proporcional ao desfalque sofrido.",
+   "O Código Civil permite contratos atípicos, respeitadas as normas gerais e a lei; renovação automática por silêncio vale para o mesmo contrato, mas ampliar escopo e criar obrigações novas exige consentimento expresso do cliente."
+  ]
+ },
+ "13.5": {
+  "resumo": "A liberdade contratual (**autonomia da vontade**, que faculta às partes se vincularem) é exercida nos limites da função social do contrato, prevalecendo a intervenção mínima e a excepcionalidade da revisão (art. 421). Nos contratos de execução continuada ou diferida, se a prestação de uma parte se tornar **excessivamente onerosa**, com **extrema vantagem** para a outra, por acontecimentos **extraordinários e imprevisíveis**, o devedor pode pedir a **resolução**, com efeitos retroagindo à data da citação (art. 478). A **teoria da imprevisão** foi acolhida expressamente pelo Código Civil; exige desproporção manifesta entre o valor da prestação devida e o do momento da execução, e o juiz pode corrigi-lo, a pedido da parte, para assegurar o valor real da prestação (art. 317). A onerosidade isolada não basta: são necessários todos os requisitos legais, e a pandemia, por exemplo, pode ser evento imprevisível, mas não dispensa a onerosidade excessiva. O contrato definitivo firmado com anuência das partes prevalece sobre o preliminar, sendo que este, sem cláusula de arrependimento, permite exigir a celebração do definitivo e deve ser levado a registro (art. 463). Na falta de prazo menor fixado em lei, a prescrição ocorre em dez anos (art. 205).",
+  "tabelas": [
+   {
+    "titulo": "Art. 478 x Art. 317",
+    "cab": [
+     "Aspecto",
+     "Art. 478 (resolução)",
+     "Art. 317 (correção da prestação)"
+    ],
+    "linhas": [
+     [
+      "Requisito central",
+      "Prestação excessivamente onerosa com extrema vantagem para a outra parte",
+      "Desproporção manifesta entre o valor devido e o do momento da execução"
+     ],
+     [
+      "Fato gerador",
+      "Acontecimentos extraordinários e imprevisíveis",
+      "Motivos imprevisíveis"
+     ],
+     [
+      "Providência",
+      "Devedor pede a resolução do contrato",
+      "Juiz corrige o valor, a pedido da parte"
+     ],
+     [
+      "Efeito",
+      "Sentença retroage à data da citação",
+      "Assegura, quanto possível, o valor real da prestação"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O princípio que faculta às partes se vincularem é a autonomia da vontade, e não função social ou boa-fé.",
+   "A resolução por onerosidade excessiva exige também extrema vantagem para a outra parte e fato extraordinário e imprevisível; a onerosidade isolada não basta.",
+   "Os efeitos da sentença que decreta a resolução por onerosidade excessiva retroagem à data da citação.",
+   "Diante de fato superveniente imprevisível, a parte pode pedir resolução ou revisão das cláusulas, e não suspensão automática de prestações.",
+   "A teoria da imprevisão foi acolhida expressamente pelo Código Civil brasileiro, e não apenas pela jurisprudência.",
+   "A teoria da imprevisão exige desproporção manifesta entre o valor da prestação devida e o do momento de sua execução, e não mero aumento de custo.",
+   "Pandemia pode ser evento imprevisível e extraordinário, mas a revisão exige onerosidade excessiva e demais requisitos legais.",
+   "O contrato definitivo posterior, firmado com anuência das partes, prevalece sobre o preliminar."
+  ]
+ },
+ "13.6": {
+  "resumo": "A extinção do contrato por inadimplemento pode ocorrer por **resolução**, com cláusula resolutiva **expressa** (opera de **pleno direito**) ou **tácita** (depende de **interpelação judicial**). A parte lesada pelo inadimplemento pode pedir a resolução ou exigir o cumprimento, cabendo em qualquer caso indenização por perdas e danos. A **resilição unilateral** só cabe quando a lei expressa ou implicitamente a permita e opera por **denúncia** notificada à outra parte. Havendo investimentos consideráveis, a denúncia só produz efeito após prazo compatível com a natureza do contrato e o vulto dos investimentos. Nos contratos bilaterais, vale a **exceção do contrato não cumprido**: ninguém exige o implemento da obrigação do outro antes de cumprir a sua. Também é possível recusar a prestação diante de diminuição patrimonial da outra parte que torne duvidoso o cumprimento, até que cumpra ou dê garantia. Na compra e venda, o vendedor pode sobrestar a entrega se o comprador cair em insolvência antes da tradição, até receber caução.",
+  "tabelas": [
+   {
+    "titulo": "Cláusula resolutiva expressa x tácita (art. 474)",
+    "cab": [
+     "Aspecto",
+     "Expressa",
+     "Tácita"
+    ],
+    "linhas": [
+     [
+      "Forma de operar",
+      "De pleno direito",
+      "Depende de interpelação judicial"
+     ],
+     [
+      "Opera de pleno direito?",
+      "Sim",
+      "Não"
+     ],
+     [
+      "Escolha da parte lesada (art. 475)",
+      "Não se aplica ao texto do art. 474",
+      "Pode pedir a resolução ou exigir o cumprimento, com perdas e danos em ambos os casos"
+     ]
+    ]
+   },
+   {
+    "titulo": "Mecanismos de defesa e extinção",
+    "cab": [
+     "Instituto",
+     "Artigo",
+     "Essência"
+    ],
+    "linhas": [
+     [
+      "Exceção do contrato não cumprido",
+      "476",
+      "Nos contratos bilaterais, nenhum contratante pode exigir o implemento da obrigação do outro antes de cumprida a sua"
+     ],
+     [
+      "Diminuição patrimonial",
+      "477",
+      "A outra parte pode recusar a prestação até que se cumpra ou se dê garantia bastante"
+     ],
+     [
+      "Insolvência do comprador",
+      "495",
+      "O vendedor pode sobrestar a entrega antes da tradição, até receber caução"
+     ],
+     [
+      "Resilição unilateral",
+      "473",
+      "Opera por denúncia notificada; com investimentos consideráveis, o efeito aguarda prazo compatível"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Só a cláusula resolutiva expressa opera de pleno direito.",
+   "A cláusula resolutiva tácita depende de interpelação judicial e não opera de pleno direito.",
+   "A parte lesada pelo inadimplemento pode pedir a resolução ou exigir o cumprimento, e não ambos juntos, cabendo perdas e danos em qualquer caso.",
+   "A resilição unilateral exige previsão legal expressa ou implícita e opera por denúncia notificada, e não por justa causa ou decisão judicial.",
+   "Havendo investimentos consideráveis, a denúncia só produz efeito após prazo compatível com a natureza do contrato e o vulto dos investimentos.",
+   "A exceção do contrato não cumprido é própria dos contratos bilaterais (sinalagmáticos) e pressupõe reciprocidade e simultaneidade das obrigações.",
+   "Com a cláusula solve et repete, o contratante renuncia à exceção do contrato não cumprido e deve pagar para depois reclamar.",
+   "Diante de diminuição patrimonial que torne duvidosa a prestação, a outra parte pode recusar a sua até a satisfação ou garantia bastante."
+  ]
+ },
+ "13.7": {
+  "resumo": "O **contrato preliminar** deve conter todos os **requisitos essenciais** do contrato definitivo, exceto a **forma**, de modo que não basta indicar partes e objeto. Sem cláusula de arrependimento, qualquer das partes pode exigir a celebração do definitivo, assinando **prazo** à outra. O contrato preliminar deve ser levado ao registro competente. Esgotado o prazo, o juiz, a pedido do interessado, pode suprir a vontade da parte inadimplente e conferir caráter definitivo ao preliminar, salvo se a **natureza da obrigação** se opuser. Se o estipulante não der execução ao preliminar, a outra parte pode considerá-lo desfeito e pedir **perdas e danos**. Na promessa unilateral, o credor deve se manifestar no prazo previsto ou, se não houver, no prazo razoável assinado pelo devedor, sob pena de a promessa ficar sem efeito.",
+  "tabelas": [
+   {
+    "titulo": "Etapas e consequências do contrato preliminar",
+    "cab": [
+     "Situação",
+     "Consequência",
+     "Artigo"
+    ],
+    "linhas": [
+     [
+      "Conteúdo do preliminar",
+      "Todos os requisitos essenciais do definitivo, exceto a forma",
+      "462"
+     ],
+     [
+      "Sem cláusula de arrependimento",
+      "Qualquer parte pode exigir o definitivo, assinando prazo à outra",
+      "463"
+     ],
+     [
+      "Prazo esgotado",
+      "O juiz, a pedido do interessado, supre a vontade do inadimplente, salvo se a natureza da obrigação se opuser",
+      "464"
+     ],
+     [
+      "Estipulante não executa",
+      "A outra parte pode considerá-lo desfeito e pedir perdas e danos",
+      "465"
+     ],
+     [
+      "Promessa unilateral",
+      "O credor deve se manifestar no prazo previsto ou no razoável assinado pelo devedor, sob pena de ficar sem efeito",
+      "466"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O contrato preliminar contém todos os requisitos essenciais do definitivo, exceto a forma.",
+   "Não basta que o preliminar indique partes e objeto.",
+   "O contrato preliminar não exige forma especial para sua celebração, seguindo a consensualidade.",
+   "Sem cláusula de arrependimento, qualquer das partes pode exigir a celebração do definitivo, assinando prazo à outra.",
+   "Havendo cláusula de arrependimento, nenhuma das partes pode exigir o definitivo.",
+   "Esgotado o prazo, o juiz supre a vontade do inadimplente a pedido do interessado, e não de ofício.",
+   "O juiz não confere caráter definitivo ao preliminar quando a natureza da obrigação se opõe.",
+   "Se o estipulante não executa o preliminar, a outra parte pode considerá-lo desfeito e pedir perdas e danos."
+  ]
+ },
+ "13.8": {
+  "resumo": "A **compra e venda** pode ter por objeto coisa atual ou futura. Sendo futura e não vindo a existir, o contrato fica sem efeito, salvo se a intenção das partes era de contrato aleatório. É lícita a compra e venda entre **cônjuges** quanto aos bens **excluídos da comunhão**. O vendedor de imóvel pode reservar-se o direito de recobrá-lo (retrato) no prazo máximo de decadência de três anos, restituindo o preço e reembolsando as despesas do comprador, inclusive as autorizadas por escrito e as de benfeitorias necessárias. Nas ações de venda por medida de extensão, decai o direito de propô-las quem não o fizer em um ano, contado do registro do título; havendo atraso na imissão de posse atribuível ao alienante, o prazo flui a partir dela. O promitente comprador, titular de direito real, pode exigir a escritura definitiva e, havendo recusa, requerer a adjudicação do imóvel. As perdas e danos abrangem o que o credor efetivamente perdeu e o que razoavelmente deixou de lucrar.",
+  "tabelas": [
+   {
+    "titulo": "Prazos de decadência na compra e venda de imóvel",
+    "cab": [
+     "Instituto",
+     "Prazo",
+     "Termo inicial / condição",
+     "Artigo"
+    ],
+    "linhas": [
+     [
+      "Retrovenda (direito de recobrar)",
+      "Máximo de três anos",
+      "Restituição do preço e reembolso das despesas do comprador, inclusive as autorizadas por escrito e as benfeitorias necessárias",
+      "505"
+     ],
+     [
+      "Ações do artigo antecedente",
+      "Um ano",
+      "Registro do título; se houver atraso na imissão de posse atribuível ao alienante, conta-se da imissão",
+      "501"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A compra e venda pode ter por objeto coisa atual ou futura.",
+   "Na venda de coisa futura que não vem a existir, o contrato fica sem efeito, salvo intenção de contrato aleatório.",
+   "É lícita a compra e venda entre cônjuges quanto aos bens excluídos da comunhão, e não é vedada em qualquer caso.",
+   "No direito de retrato, o vendedor deve restituir o preço e reembolsar as despesas do comprador, inclusive as autorizadas por escrito e as benfeitorias necessárias.",
+   "O prazo máximo do direito de recobrar o imóvel é de três anos, de decadência.",
+   "O prazo de um ano para as ações do art. 501 é decadencial e conta-se do registro do título.",
+   "O promitente comprador, titular de direito real, pode exigir a escritura definitiva e, havendo recusa, requerer a adjudicação do imóvel.",
+   "As perdas e danos abrangem danos emergentes e lucros cessantes (o que razoavelmente deixou de lucrar)."
+  ]
+ },
+ "13.9": {
+  "resumo": "Aplicam-se à **troca** (permuta) as disposições da **compra e venda**, com duas modificações (art. 533). Primeira: salvo disposição em contrário, cada contratante paga por **metade** as **despesas** com o instrumento da troca, e não quem recebeu bem de maior valor. Segunda: é **anulável** a troca de **valores desiguais** entre ascendentes e descendentes, sem consentimento dos outros descendentes e do cônjuge do alienante. Por isso valem à troca as regras da compra e venda: a coisa pode ser atual ou futura, e, se futura e não vier a existir, o contrato fica **sem efeito**, salvo contrato aleatório (art. 483). Vale também a regra da amostra, que prevalece em caso de contradição com a descrição do contrato (art. 484). Quanto ao preço, o terceiro designado que não aceita a incumbência torna o contrato **sem efeito**, salvo nova designação (art. 485). Sem preço ou critério, aplica-se o preço corrente das vendas habituais do vendedor, e havendo diversidade e falta de acordo prevalece o termo médio (art. 488).",
+  "tabelas": [
+   {
+    "titulo": "Modificações da troca em relação à compra e venda (art. 533)",
+    "cab": [
+     "Ponto",
+     "Regra na troca"
+    ],
+    "linhas": [
+     [
+      "Despesas com o instrumento",
+      "Salvo disposição em contrário, cada contratante paga metade"
+     ],
+     [
+      "Troca de valores desiguais entre ascendentes e descendentes",
+      "Anulável, se sem consentimento dos outros descendentes e do cônjuge do alienante"
+     ],
+     [
+      "Demais regras",
+      "Seguem as disposições da compra e venda"
+     ]
+    ]
+   },
+   {
+    "titulo": "Preço na compra e venda (aplicável à troca)",
+    "cab": [
+     "Situação",
+     "Consequência"
+    ],
+    "linhas": [
+     [
+      "Fixação deixada a terceiro que não aceita",
+      "Contrato sem efeito, salvo acordo para designar outra pessoa (art. 485)"
+     ],
+     [
+      "Venda sem preço nem critérios e sem tabelamento oficial",
+      "Preço corrente nas vendas habituais do vendedor (art. 488)"
+     ],
+     [
+      "Diversidade de preço e falta de acordo",
+      "Prevalece o termo médio (art. 488, parágrafo único)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Aplicam-se à troca as disposições da compra e venda, com as modificações do art. 533.",
+   "Salvo disposição em contrário, cada contratante paga metade das despesas com o instrumento da troca.",
+   "As despesas da troca não ficam a cargo de quem recebeu o bem de maior valor.",
+   "A troca de valores desiguais entre ascendentes e descendentes, sem consentimento dos outros descendentes e do cônjuge do alienante, é anulável.",
+   "Na compra e venda de coisa futura, se ela não existir, o contrato fica sem efeito, salvo intenção de contrato aleatório.",
+   "Na venda à vista de amostra, protótipo ou modelo, havendo contradição com a descrição do contrato, prevalece a amostra.",
+   "Se o terceiro escolhido para fixar o preço não aceitar, o contrato fica sem efeito, salvo acordo para designar outra pessoa.",
+   "Sem fixação de preço, vale o preço corrente das vendas habituais do vendedor, e na diversidade sem acordo prevalece o termo médio, não o maior preço."
+  ]
+ },
+ "13.10": {
+  "resumo": "A **doação** far-se-á por escritura pública ou instrumento particular, sendo contrato solene. A doação verbal só vale se versar sobre **bens móveis** de pequeno valor e se seguir incontinenti a **tradição** (art. 541). O doador pode fixar **prazo** para o donatário declarar se aceita. Se o donatário, ciente do prazo, se calar, presume-se a **aceitação**, salvo doação sujeita a encargo (art. 539). Ao absolutamente incapaz, a doação pura dispensa aceitação (art. 543). A doação de ascendentes a descendentes, ou de um cônjuge a outro, é válida e importa **adiantamento** do que cabe por herança (art. 544). É nula a doação quanto à parte que exceder o que o doador, no momento da liberalidade, poderia dispor em testamento (art. 549). Não pode ser objeto de contrato a herança de pessoa viva (art. 426).",
+  "tabelas": [],
+  "checklist": [
+   "A doação far-se-á por escritura pública ou instrumento particular; é contrato solene.",
+   "A doação verbal só é válida se versar sobre bens móveis de pequeno valor e se lhe seguir incontinenti a tradição.",
+   "Se o donatário, ciente do prazo fixado pelo doador, não declarar nada, entende-se que aceitou, salvo doação sujeita a encargo.",
+   "A doação pura a absolutamente incapaz dispensa aceitação; não se exige consentimento dos pais.",
+   "A doação de ascendente a descendente ou de um cônjuge a outro é válida e importa adiantamento da herança.",
+   "É nula a doação na parte que excede o que o doador poderia dispor em testamento no momento da liberalidade.",
+   "O excesso da doação inoficiosa é aferido no momento da liberalidade, isto é, na data da doação.",
+   "Não pode ser objeto de contrato a herança de pessoa viva."
+  ]
+ },
+ "13.11": {
+  "resumo": "O **comodato** é o empréstimo gratuito de coisas não fungíveis e perfaz-se com a **tradição** do objeto, sendo contrato real (art. 579). Tutores, curadores e administradores de bens alheios não podem dá-los em comodato sem autorização especial (art. 580). Sem prazo convencional, presume-se o necessário para o uso concedido. O **comodante** só pode suspender o uso antes do fim do prazo em caso de necessidade imprevista e urgente, reconhecida pelo juiz (art. 581). O **comodatário** deve conservar a coisa como se sua fosse e usá-la conforme o contrato ou a natureza dela, sob pena de perdas e danos. Em mora, paga o **aluguel** arbitrado pelo comodante até restituir a coisa (art. 582). Se, em risco, salvar os seus bens e abandonar o do comodante, responde pelo dano mesmo por caso fortuito ou força maior (art. 583). No **mútuo**, sem prazo convencionado, ele será: até a próxima colheita, se de produtos agrícolas; de pelo menos trinta dias, se de dinheiro; e o que o mutuante declarar, se de outra coisa fungível (art. 592).",
+  "tabelas": [
+   {
+    "titulo": "Prazo do mútuo quando não convencionado (art. 592)",
+    "cab": [
+     "Objeto do mútuo",
+     "Prazo"
+    ],
+    "linhas": [
+     [
+      "Produtos agrícolas (consumo ou semeadura)",
+      "Até a próxima colheita"
+     ],
+     [
+      "Dinheiro",
+      "De trinta dias, pelo menos"
+     ],
+     [
+      "Qualquer outra coisa fungível",
+      "Espaço de tempo que declarar o mutuante"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Comodato é empréstimo gratuito de coisas não fungíveis.",
+   "O comodato é contrato real: perfaz-se com a tradição do objeto.",
+   "Tutores, curadores e administradores de bens alheios não podem dar em comodato os bens sob sua guarda sem autorização especial.",
+   "Sem prazo convencional, presume-se o prazo necessário ao uso concedido.",
+   "Antes do fim do prazo, o comodante só suspende o uso por necessidade imprevista e urgente reconhecida pelo juiz.",
+   "O comodatário em mora paga o aluguel da coisa arbitrado pelo comodante até restituí-la.",
+   "O comodatário que salva os próprios bens e abandona o do comodante responde pelo dano, ainda que por caso fortuito ou força maior.",
+   "O mútuo de dinheiro sem prazo convencionado tem prazo de pelo menos trinta dias; o agrícola vai até a próxima colheita."
+  ]
+ },
+ "13.12": {
+  "resumo": "A **prestação de serviço** que não esteja sujeita às leis trabalhistas nem a lei especial segue o Código Civil. Qualquer serviço lícito, material ou imaterial, pode ser contratado mediante **retribuição**. O contrato é **comutativo** e de **forma livre**, ou seja, informal. Não é aleatório nem solene. Se uma parte não souber ler nem escrever, o instrumento pode ser assinado a rogo e subscrito por duas testemunhas. Salvo convenção ou costume, a retribuição é paga **depois de prestado o serviço**. Sem estipulação nem acordo, ela é fixada por **arbitramento**, segundo o costume do lugar, o tempo e a qualidade do serviço. O prazo máximo é de **quatro anos**, mesmo para obra certa ou para pagamento de dívida. Sem prazo, qualquer parte pode resolver o contrato mediante aviso prévio.",
+  "tabelas": [
+   {
+    "titulo": "Aviso prévio na prestação de serviço sem prazo",
+    "cab": [
+     "Forma de fixação do salário",
+     "Antecedência do aviso"
+    ],
+    "linhas": [
+     [
+      "Por tempo de um mês ou mais",
+      "Oito dias"
+     ],
+     [
+      "Por semana ou quinzena",
+      "Quatro dias"
+     ],
+     [
+      "Contratação por menos de sete dias",
+      "De véspera"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A prestação de serviço é contrato comutativo e de forma livre, não aleatório nem solene.",
+   "Se não houver lei trabalhista ou lei especial aplicável, o Código Civil rege a prestação de serviço.",
+   "Salvo convenção ou costume, a retribuição é paga depois de prestado o serviço, e não antes.",
+   "Se a parte não souber ler nem escrever, o instrumento pode ser assinado a rogo e subscrito por duas testemunhas.",
+   "Sem estipulação nem acordo, a retribuição é fixada por arbitramento, segundo o costume do lugar, o tempo e a qualidade do serviço.",
+   "A prestação de serviço não pode ser convencionada por mais de quatro anos, mesmo para obra certa.",
+   "Decorridos quatro anos, o contrato se dá por findo, ainda que a obra não esteja concluída.",
+   "Sem prazo estipulado nem inferível, qualquer parte pode resolver o contrato mediante prévio aviso. Se o salário é de um mês ou mais, o aviso é de oito dias."
+  ]
+ },
+ "13.13": {
+  "resumo": "Na **empreitada**, o **empreiteiro** pode contribuir só com **trabalho** (mão de obra) ou com trabalho e **materiais**. A obrigação de fornecer materiais **não se presume**: resulta da lei ou da vontade das partes. Os **riscos** dependem de quem fornece os materiais. Se o empreiteiro forneceu só mão de obra, o dono suporta os riscos em que o empreiteiro não tiver culpa. Se forneceu os materiais, os riscos são dele até a **entrega da obra**, salvo mora do dono em receber. Em obra por medida ou de partes distintas, o pagamento pode ser proporcional, e o que se mediu presume-se verificado se não houver denúncia de vícios em trinta dias. Em edifícios e construções consideráveis, o empreiteiro de materiais e execução responde por cinco anos pela solidez e segurança, e o dono decai se não agir em cento e oitenta dias do aparecimento do vício.",
+  "tabelas": [
+   {
+    "titulo": "Riscos conforme a contribuição do empreiteiro",
+    "cab": [
+     "Situação",
+     "Quem suporta os riscos"
+    ],
+    "linhas": [
+     [
+      "Só mão de obra",
+      "O dono, quanto aos riscos em que o empreiteiro não tiver culpa"
+     ],
+     [
+      "Materiais e trabalho, antes da entrega",
+      "O empreiteiro, até a entrega da obra a contento"
+     ],
+     [
+      "Materiais e trabalho, dono em mora de receber",
+      "O dono"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O empreiteiro pode contribuir só com seu trabalho ou com trabalho e materiais.",
+   "A obrigação de fornecer materiais não se presume. Resulta da lei ou da vontade das partes.",
+   "Na empreitada só de mão de obra, o dono suporta os riscos em que o empreiteiro não tiver culpa.",
+   "Se o empreiteiro fornece os materiais, os riscos são dele até a entrega, salvo mora do dono em receber.",
+   "O contrato para elaborar projeto não implica, em regra, obrigação de executá-lo nem de fiscalizar a execução.",
+   "Em obra por medida ou de partes distintas, o empreiteiro pode exigir pagamento proporcional à obra executada.",
+   "O que se mediu presume-se verificado se os vícios não forem denunciados em trinta dias da medição.",
+   "Concluída a obra conforme o ajuste, o dono deve recebê-la, mas pode rejeitá-la se o empreiteiro se afastou das instruções, dos planos ou das regras técnicas.",
+   "Em edifícios ou construções consideráveis, o prazo irredutível é de cinco anos pela solidez e segurança. O dono decai se não propuser a ação em cento e oitenta dias do aparecimento do vício."
+  ]
+ },
+ "13.14": {
+  "resumo": "O **depósito** é, em regra, **gratuito**. É oneroso se houver convenção, se resultar de atividade negocial ou se o **depositário** o praticar por profissão. No depósito oneroso sem retribuição fixada em lei ou ajuste, ela é determinada pelos usos do lugar e, na falta destes, por arbitramento. O depósito entregue fechado, colado, selado ou lacrado deve ser mantido nesse estado. Salvo disposição em contrário, a **restituição** se faz no lugar da guarda, com despesas por conta do depositante. Mesmo com prazo fixado, o depositário devolve a coisa quando exigido. As exceções são o direito de retenção, o embargo judicial, a execução pendente notificada e a suspeita razoável de obtenção dolosa. Havendo motivo plausível para não guardar a coisa e recusa do depositante em recebê-la, o depositário pode requerer o **depósito judicial**. Se o depositário em mora recusar a restituição devida, responde por prejuízos, juros, atualização monetária e honorários.",
+  "tabelas": [],
+  "checklist": [
+   "O depósito é gratuito, salvo convenção em contrário, atividade negocial ou prática do depositário por profissão.",
+   "No depósito oneroso sem retribuição fixada, valem primeiro os usos do lugar e, na falta destes, o arbitramento.",
+   "O depósito entregue fechado, colado, selado ou lacrado deve ser mantido nesse mesmo estado.",
+   "Salvo disposição em contrário, a restituição se faz no lugar em que a coisa devia ser guardada.",
+   "As despesas de restituição correm por conta do depositante, e não do depositário.",
+   "Mesmo com prazo fixado, o depositário entrega a coisa logo que lhe seja exigida, salvo as hipóteses legais de recusa.",
+   "Podem justificar a recusa: retenção, objeto embargado judicialmente, execução pendente notificada ao depositário ou suspeita razoável de obtenção dolosa.",
+   "Se não puder guardar a coisa por motivo plausível e o depositante não quiser recebê-la, o depositário pode requerer o depósito judicial.",
+   "O depositário em mora responde por juros, atualização monetária e honorários de advogado. O banco que recusa a restituição devida paga atualização e juros de mora, e não juros remuneratórios."
+  ]
+ },
+ "13.15": {
+  "resumo": "O **mandato** em termos gerais só confere poderes de **administração**. Para alienar, hipotecar, transigir ou praticar atos que exorbitem a administração ordinária, a **procuração** exige **poderes especiais e expressos**, e o poder de transigir não inclui o de firmar compromisso (art. 661). A outorga segue a forma exigida por lei para o ato a praticar, e não se admite mandato verbal quando o ato deva ser escrito (art. 657). Atos de quem não tem mandato, ou o tem sem poderes suficientes, são **ineficazes** perante o mandante, salvo **ratificação** expressa ou por ato inequívoco, que retroage à data do ato (art. 662). A **cláusula de irrevogabilidade** é válida, e sua violação gera perdas e danos (art. 683). A renúncia deve ser comunicada ao mandante, e o mandatário indeniza o prejuízo causado por renúncia inoportuna (art. 688). Com a morte do mandante, o mandatário deve concluir o negócio já começado se houver perigo na demora (art. 674).",
+  "tabelas": [
+   {
+    "titulo": "Poderes no mandato",
+    "cab": [
+     "Situação",
+     "Poderes exigidos",
+     "Base"
+    ],
+    "linhas": [
+     [
+      "Mandato em termos gerais",
+      "Só administração",
+      "Art. 661, caput"
+     ],
+     [
+      "Alienar, hipotecar, transigir ou atos que exorbitem a administração ordinária",
+      "Poderes especiais e expressos",
+      "Art. 661, § 1º"
+     ],
+     [
+      "Firmar compromisso",
+      "Não decorre do poder de transigir",
+      "Art. 661, § 2º"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O mandato em termos gerais só confere poderes de administração.",
+   "Alienar, hipotecar e transigir exigem poderes especiais e expressos na procuração.",
+   "A doação por procuração exige poderes especiais, com identificação expressa do objeto e do donatário.",
+   "A cláusula de irrevogabilidade é válida, e a revogação do mandante gera perdas e danos.",
+   "Atos de mandatário sem poderes suficientes são ineficazes perante o mandante, salvo ratificação.",
+   "A ratificação deve ser expressa ou resultar de ato inequívoco, e retroage à data do ato.",
+   "A renúncia ao mandato é comunicada ao mandante, e a renúncia inoportuna gera indenização ao mandante.",
+   "Se o ato deve ser escrito, não vale mandato verbal.",
+   "Com a morte do mandante, o mandatário conclui o negócio já começado se houver perigo na demora."
+  ]
+ },
+ "13.16": {
+  "resumo": "Celebram **contrato de sociedade** as pessoas que reciprocamente se obrigam a contribuir, com bens ou serviços, para o exercício de **atividade econômica** e a **partilha** dos resultados. A atividade pode se restringir a um ou mais **negócios determinados** (art. 981). É **empresária** a sociedade cujo objeto é atividade própria de empresário sujeito a registro, e **simples** são as demais. A sociedade por ações é sempre empresária e a cooperativa é sempre simples (art. 982). A sociedade adquire **personalidade jurídica** com a **inscrição** dos atos constitutivos no registro próprio (art. 985). A sociedade de empresário rural, constituída em tipo de sociedade empresária, pode requerer inscrição no Registro de Empresas e, inscrita, equipara-se à sociedade empresária (art. 984). Entre sócios, e destes com terceiros, a sociedade só se prova por escrito, mas os terceiros podem prová-la de qualquer modo (art. 987). Todos os sócios respondem solidária e ilimitadamente pelas obrigações sociais, e quem contratou pela sociedade não goza de benefício de ordem (art. 990).",
+  "tabelas": [
+   {
+    "titulo": "Sociedade empresária x simples",
+    "cab": [
+     "Critério",
+     "Empresária",
+     "Simples"
+    ],
+    "linhas": [
+     [
+      "Regra geral (art. 982)",
+      "Objeto é atividade própria de empresário sujeito a registro",
+      "As demais"
+     ],
+     [
+      "Independentemente do objeto",
+      "Sociedade por ações",
+      "Cooperativa"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O contrato de sociedade exige contribuição recíproca com bens ou serviços, atividade econômica e partilha dos resultados.",
+   "A atividade da sociedade pode se restringir a negócios determinados.",
+   "A sociedade por ações é sempre empresária, e a cooperativa é sempre simples.",
+   "A personalidade jurídica nasce com a inscrição dos atos constitutivos no registro próprio, que não é dispensável.",
+   "A sociedade de empresário rural, em tipo empresário, pode se inscrever no Registro de Empresas e fica equiparada à sociedade empresária.",
+   "Entre sócios e com terceiros, a sociedade só se prova por escrito, mas os terceiros podem prová-la por qualquer meio.",
+   "Os sócios respondem solidária e ilimitadamente, mas quem contratou pela sociedade não goza de benefício de ordem.",
+   "Na conta de participação, só o sócio ostensivo exerce a atividade e se obriga perante terceiros.",
+   "A inscrição do contrato não confere personalidade jurídica à conta de participação, que produz efeitos só entre os sócios.",
+   "A falência do sócio ostensivo dissolve a sociedade e liquida a conta, e o saldo é crédito quirografário."
+  ]
+ },
+ "13.17": {
+  "resumo": "O **transportador** responde pelos danos às pessoas transportadas e às suas **bagagens**, salvo **força maior**. É nula qualquer **cláusula** excludente dessa responsabilidade, mas ele pode exigir declaração do valor da bagagem para limitar a indenização (art. 734). A responsabilidade contratual por **acidente** com o passageiro não é elidida por **culpa de terceiro**, e o transportador tem **ação regressiva** contra o terceiro (art. 735). O transporte gratuito por amizade ou cortesia não se subordina ao contrato de transporte, mas deixa de ser gratuito se o transportador auferir vantagens indiretas (art. 736). No transporte cumulativo, cada transportador responde pelo seu percurso. O dano por atraso ou interrupção é apurado pela totalidade do percurso, e a responsabilidade solidária se estende ao substituto (art. 733). Se a viagem for interrompida por motivo alheio à vontade do transportador, ainda que imprevisível, ele deve concluir o transporte à sua custa, inclusive com estada e alimentação (art. 741).",
+  "tabelas": [
+   {
+    "titulo": "Desistência do passageiro (art. 740)",
+    "cab": [
+     "Situação",
+     "Restituição",
+     "Condição"
+    ],
+    "linhas": [
+     [
+      "Rescisão antes de iniciada a viagem",
+      "Valor da passagem",
+      "Comunicar ao transportador em tempo de a passagem ser renegociada"
+     ],
+     [
+      "Desistência após iniciada a viagem",
+      "Valor do trecho não utilizado",
+      "Provar que outra pessoa foi transportada em seu lugar"
+     ],
+     [
+      "Deixar de embarcar",
+      "Sem reembolso",
+      "Salvo prova de que outra pessoa foi transportada em seu lugar"
+     ],
+     [
+      "Qualquer das hipóteses acima",
+      "Transportador pode reter até 5% da importância a restituir",
+      "Multa compensatória"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O transportador responde pelos danos às pessoas e bagagens, salvo força maior.",
+   "É nula a cláusula que exclua a responsabilidade do transportador por danos às pessoas e bagagens.",
+   "O transportador pode exigir declaração do valor da bagagem para fixar o limite da indenização.",
+   "A culpa de terceiro não elide a responsabilidade do transportador, que tem ação regressiva contra o terceiro.",
+   "O transporte gratuito por amizade ou cortesia foge às normas do contrato, mas deixa de ser gratuito se houver vantagens indiretas.",
+   "No transporte cumulativo, cada transportador responde pelo seu percurso, e o dano por atraso ou interrupção é apurado pela totalidade do percurso.",
+   "Quem desiste antes da viagem recebe a passagem de volta se avisar a tempo de renegociá-la, e o transportador pode reter até 5% como multa.",
+   "Interrompida a viagem por motivo alheio, ainda que imprevisível, o transportador conclui o transporte à sua custa, com estada e alimentação durante a espera.",
+   "A ação por informação inexata no conhecimento de transporte decai em cento e vinte dias.",
+   "Na avaria não perceptível à primeira vista, o destinatário conserva a ação se denunciar o dano em dez dias da entrega."
+  ]
+ },
+ "14": {
+  "resumo": "A **propriedade fiduciária** é a **propriedade resolúvel** de coisa **móvel infungível** que o **devedor** transfere ao credor com escopo de **garantia**. Constitui-se com o **registro do contrato** (instrumento público ou particular) no Registro de Títulos e Documentos do domicílio do devedor ou, em veículos, na repartição competente para o licenciamento, com anotação no certificado de registro. Há **desdobramento da posse**: o devedor é possuidor direto e o credor, possuidor indireto. A propriedade superveniente adquirida pelo devedor torna eficaz, desde o arquivamento, a transferência fiduciária. Vencida e não paga a dívida, o credor deve vender a coisa, aplicar o preço no crédito e nas despesas de cobrança e entregar o saldo ao devedor. É nula a cláusula que permite ao credor ficar com a coisa (**pacto comissório**); só se admite dação em pagamento, com anuência do credor, após o vencimento.",
+  "tabelas": [
+   {
+    "titulo": "Posição das partes na alienação fiduciária",
+    "cab": [
+     "Aspecto",
+     "Devedor fiduciante",
+     "Credor fiduciário"
+    ],
+    "linhas": [
+     [
+      "Propriedade",
+      "Não tem a propriedade plena; recupera o bem com o pagamento",
+      "Propriedade resolúvel, em garantia"
+     ],
+     [
+      "Posse",
+      "Possuidor direto",
+      "Possuidor indireto"
+     ],
+     [
+      "Vencida e não paga a dívida",
+      "Recebe o saldo da venda, se houver",
+      "Deve vender a coisa, aplicar o preço no crédito e nas despesas e entregar o saldo"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Propriedade fiduciária é propriedade resolúvel de coisa móvel infungível transferida pelo devedor ao credor em garantia.",
+   "O credor fiduciário tem propriedade resolúvel e posse indireta, não propriedade plena e definitiva.",
+   "Paga a dívida, o devedor recupera o bem.",
+   "Constitui-se com o registro do contrato no RTD do domicílio do devedor.",
+   "Em veículos, o registro é feito na repartição competente para o licenciamento, com anotação no certificado de registro.",
+   "Há desdobramento da posse: devedor é possuidor direto e credor é possuidor indireto.",
+   "Vencida e não paga a dívida, o credor deve vender a coisa e entregar o saldo ao devedor, se houver.",
+   "É nula a cláusula que autoriza o credor a ficar com a coisa no vencimento; só cabe dação em pagamento após o vencimento, com anuência do credor."
+  ]
+ },
+ "15.1": {
+  "resumo": "A **sociedade cooperativa** reger-se-á pelo Capítulo do Código Civil que a disciplina, ressalvada a **legislação especial**. Suas características incluem capital social variável ou sua **dispensa**, número mínimo de sócios para compor a **administração** sem limite máximo, e limitação do valor das quotas que cada sócio pode tomar. As quotas são intransferíveis a estranhos, ainda que por herança. O quorum da assembleia baseia-se no número de sócios presentes, cada sócio tem um só voto, e os resultados se distribuem conforme as operações do sócio com a sociedade, sendo o fundo de reserva indivisível. A responsabilidade dos sócios pode ser limitada ou ilimitada, e, na omissão da lei, aplicam-se as normas da sociedade simples.",
+  "tabelas": [
+   {
+    "titulo": "Responsabilidade dos sócios na cooperativa",
+    "cab": [
+     "Modalidade",
+     "Como o sócio responde"
+    ],
+    "linhas": [
+     [
+      "Limitada",
+      "Somente pelo valor de suas quotas e pelo prejuízo verificado nas operações sociais, guardada a proporção de sua participação nas mesmas operações"
+     ],
+     [
+      "Ilimitada",
+      "Solidária e ilimitadamente pelas obrigações sociais"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A cooperativa rege-se pelo Código Civil, ressalvada a legislação especial.",
+   "Capital social variável ou dispensado é característica da cooperativa.",
+   "Exige-se número mínimo de sócios para compor a administração, sem limite máximo.",
+   "As quotas são intransferíveis a terceiros estranhos, ainda que por herança.",
+   "O quorum da assembleia funda-se no número de sócios presentes, não no capital representado.",
+   "Cada sócio tem um só voto, qualquer que seja o valor de sua participação.",
+   "Os resultados são distribuídos proporcionalmente ao valor das operações do sócio com a sociedade, podendo haver juro fixo ao capital realizado.",
+   "O fundo de reserva é indivisível entre os sócios, mesmo na dissolução; na omissão da lei aplicam-se as regras da sociedade simples."
+  ]
+ },
+ "15.2": {
+  "resumo": "A **sociedade cooperativa** reger-se-á pelo Capítulo próprio do Código Civil, ressalvada a **legislação especial**. São características: capital social variável ou sua **dispensa**; número mínimo de sócios para compor a **administração da sociedade**, sem limitação de número máximo; e limitação da soma de quotas que cada sócio pode tomar. As quotas são intransferíveis a estranhos, mesmo por herança, e o quorum da assembleia depende do número de sócios presentes. Cada sócio tem um voto, os resultados são distribuídos proporcionalmente às operações do sócio com a sociedade (admitido juro fixo ao capital realizado) e o fundo de reserva é indivisível. A responsabilidade pode ser limitada ou ilimitada, e, no silêncio da lei, aplicam-se as normas da sociedade simples, resguardadas as características do art. 1.094.",
+  "tabelas": [
+   {
+    "titulo": "Responsabilidade limitada x ilimitada",
+    "cab": [
+     "Modalidade",
+     "Alcance da responsabilidade do sócio"
+    ],
+    "linhas": [
+     [
+      "Limitada",
+      "Valor de suas quotas e prejuízo das operações sociais, na proporção de sua participação nelas"
+     ],
+     [
+      "Ilimitada",
+      "Solidária e ilimitada pelas obrigações sociais"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A cooperativa rege-se pelo capítulo do Código Civil, ressalvada a legislação especial.",
+   "O capital da cooperativa é variável, admitida a dispensa do capital.",
+   "Exige-se número mínimo de sócios para compor a administração, sem limite máximo.",
+   "As quotas não podem ser transferidas a terceiros estranhos, ainda que por herança.",
+   "O quorum da assembleia funda-se no número de sócios presentes, não no capital representado.",
+   "Cada sócio tem um só voto, tenha ou não capital a sociedade.",
+   "Resultado distribuído proporcionalmente às operações do sócio com a sociedade; juro fixo ao capital realizado é admitido.",
+   "O fundo de reserva é indivisível, mesmo na dissolução; na omissão da lei aplica-se a sociedade simples, não a anônima."
+  ]
+ },
+ "15.3": {
+  "resumo": "A **sociedade cooperativa** rege-se pelo capítulo próprio do Código Civil, **ressalvada a legislação especial** (art. 1.093). Suas características estão no art. 1.094: **capital variável ou dispensado**, número mínimo de sócios para a administração sem limite máximo, limite de quotas por sócio e **intransferibilidade das quotas** a estranhos, ainda que por herança. O **quórum** da assembleia baseia-se no número de sócios presentes, e não no capital representado. Cada sócio tem **um só voto**. Os resultados são distribuídos conforme as **operações** do sócio com a sociedade, com juro fixo possível ao capital realizado, e o **fundo de reserva é indivisível**, mesmo na dissolução. A responsabilidade dos sócios pode ser **limitada** ou **ilimitada** (art. 1.095). Na omissão da lei, aplicam-se as normas da **sociedade simples**, resguardadas as características do art. 1.094 (art. 1.096).",
+  "tabelas": [
+   {
+    "titulo": "Responsabilidade dos sócios na cooperativa (art. 1.095)",
+    "cab": [
+     "Modalidade",
+     "Como o sócio responde"
+    ],
+    "linhas": [
+     [
+      "Limitada (§ 1º)",
+      "Somente pelo valor de suas quotas e pelo prejuízo verificado nas operações sociais, guardada a proporção de sua participação nas mesmas operações"
+     ],
+     [
+      "Ilimitada (§ 2º)",
+      "Solidária e ilimitadamente pelas obrigações sociais"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A cooperativa rege-se pelo capítulo do Código Civil que a disciplina, ressalvada a legislação especial.",
+   "O capital social da cooperativa é variável, admitindo-se até sua dispensa.",
+   "Exige-se número mínimo de sócios para compor a administração, sem limitação de número máximo.",
+   "As quotas são intransferíveis a terceiros estranhos à sociedade, ainda que por herança.",
+   "O quórum da assembleia funda-se no número de sócios presentes, e não no capital representado.",
+   "Cada sócio tem um só voto, tenha ou não capital a sociedade e qualquer que seja o valor de sua participação.",
+   "Os resultados são distribuídos proporcionalmente ao valor das operações do sócio com a sociedade, admitido juro fixo ao capital realizado.",
+   "O fundo de reserva é indivisível entre os sócios, ainda que em caso de dissolução; na omissão da lei aplica-se a sociedade simples."
+  ]
+ },
+ "15.4": {
+  "resumo": "A **sociedade cooperativa** é disciplinada pelo capítulo próprio do Código Civil, ressalvada a **legislação especial** (art. 1.093). O art. 1.094 traz suas características: **capital variável ou dispensado**, número mínimo de sócios para a administração sem limite máximo, limitação das quotas por sócio, **intransferibilidade das quotas** a estranhos, **quórum por sócios presentes** e **voto igual** (um sócio, um voto). A distribuição dos resultados segue o **valor das operações** do sócio com a sociedade, e não o valor das quotas, com juro fixo possível ao capital realizado. O **fundo de reserva** é indivisível, mesmo na dissolução. A responsabilidade dos sócios pode ser **limitada** ou **ilimitada** (art. 1.095). Na omissão da lei aplicam-se as regras da **sociedade simples**, resguardadas as características do art. 1.094 (art. 1.096).",
+  "tabelas": [
+   {
+    "titulo": "Responsabilidade dos sócios na cooperativa (art. 1.095)",
+    "cab": [
+     "Modalidade",
+     "Como o sócio responde"
+    ],
+    "linhas": [
+     [
+      "Limitada (§ 1º)",
+      "Somente pelo valor de suas quotas e pelo prejuízo verificado nas operações sociais, na proporção de sua participação nas mesmas operações"
+     ],
+     [
+      "Ilimitada (§ 2º)",
+      "Solidária e ilimitadamente pelas obrigações sociais"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A cooperativa rege-se pelo capítulo próprio do Código Civil, ressalvada a legislação especial.",
+   "A cooperativa tem capital variável, admitida inclusive a dispensa do capital social.",
+   "Exige-se número mínimo de sócios para a administração, sem limite máximo.",
+   "As quotas são intransferíveis a estranhos, inclusive por herança.",
+   "O quórum da assembleia é fundado no número de sócios presentes, não no capital representado.",
+   "Cada sócio tem um só voto, independentemente de ter capital ou do valor de sua participação.",
+   "Os resultados seguem o valor das operações do sócio com a sociedade, e não o valor das quotas; admite-se juro fixo ao capital realizado.",
+   "O fundo de reserva é indivisível entre os sócios, mesmo na dissolução; na omissão da lei aplica-se a sociedade simples."
+  ]
+ },
+ "16.1": {
+  "resumo": "Os nubentes podem estipular livremente, antes do casamento, o regime quanto aos seus bens; o **regime de bens** vigora desde a data do casamento, e sua alteração exige **autorização judicial** em pedido motivado de ambos os cônjuges, ressalvados direitos de terceiros (art. 1.639). É **obrigatória a separação de bens** nas hipóteses do art. 1.641 (inobservância de causas suspensivas, maior de 70 anos e dependência de suprimento judicial para casar). Na separação, cada cônjuge administra e pode alienar ou gravar livremente seus bens (art. 1.687). Salvo na **separação absoluta**, nenhum cônjuge pode sem **autorização do outro** alienar ou gravar imóveis, pleitear sobre eles, prestar fiança ou aval, ou fazer doação não remuneratória de bens comuns ou que possam integrar futura meação (art. 1.647). A invalidade dos atos sem outorga só pode ser demandada pelo cônjuge a quem cabia concedê-la, ou por seus herdeiros (art. 1.650). Na comunhão, o art. 1.659 lista os bens excluídos, como os recebidos por doação ou sucessão, os sub-rogados, os proventos do trabalho pessoal e as obrigações anteriores ao casamento.",
+  "tabelas": [
+   {
+    "titulo": "Regras gerais: outorga conjugal e separação",
+    "cab": [
+     "Tema",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Atos que exigem autorização do outro cônjuge (art. 1.647)",
+      "Alienar ou gravar de ônus real imóveis; pleitear sobre eles; prestar fiança ou aval; doar bens comuns ou que possam integrar futura meação (salvo doação remuneratória)"
+     ],
+     [
+      "Exceção à outorga (art. 1.647, caput)",
+      "Regime da separação absoluta"
+     ],
+     [
+      "Doações nupciais (art. 1.647, par. único)",
+      "São válidas as feitas aos filhos quando casarem ou estabelecerem economia separada"
+     ],
+     [
+      "Separação de bens (art. 1.687)",
+      "Administração exclusiva de cada cônjuge, que pode livremente alienar ou gravar de ônus real"
+     ],
+     [
+      "Quem pede a invalidação (art. 1.650)",
+      "O cônjuge a quem cabia conceder a outorga, ou seus herdeiros"
+     ]
+    ]
+   },
+   {
+    "titulo": "Separação obrigatória (art. 1.641)",
+    "cab": [
+     "Hipótese",
+     "Situação"
+    ],
+    "linhas": [
+     [
+      "Inciso I",
+      "Pessoas que casarem com inobservância das causas suspensivas da celebração"
+     ],
+     [
+      "Inciso II",
+      "Pessoa maior de 70 anos"
+     ],
+     [
+      "Inciso III",
+      "Todos os que dependerem de suprimento judicial para casar"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Os nubentes podem estipular, antes do casamento, o regime de bens que lhes aprouver; ele vigora desde a data do casamento.",
+   "A alteração do regime exige autorização judicial em pedido motivado de ambos os cônjuges, ressalvados direitos de terceiros.",
+   "É obrigatória a separação de bens para quem casar sem observar causa suspensiva, para o maior de 70 anos e para quem depender de suprimento judicial.",
+   "Fora da separação absoluta, alienar ou gravar imóveis, prestar fiança ou aval exige autorização do outro cônjuge.",
+   "A doação não remuneratória de bens comuns, ou que possam integrar futura meação, exige autorização do outro cônjuge.",
+   "A invalidade do ato praticado sem outorga só pode ser demandada pelo cônjuge a quem cabia concedê-la, ou por seus herdeiros.",
+   "Na separação de bens, cada cônjuge administra com exclusividade seus bens e pode alienar ou gravar livremente.",
+   "Excluem-se da comunhão os bens recebidos por doação ou sucessão, os sub-rogados, os proventos do trabalho pessoal e as obrigações anteriores ao casamento."
+  ]
+ },
+ "16.2": {
+  "resumo": "A **sociedade conjugal** termina pela morte de um dos cônjuges, pela nulidade ou anulação do casamento, pela **separação judicial** e pelo **divórcio**. O **casamento válido** só se dissolve pela morte ou pelo divórcio. Quanto ao **ausente**, aplica-se a presunção prevista no Código. A separação judicial pode ser pedida por grave violação dos deveres do casamento que torne insuportável a vida em comum. Também pode ser pedida por **ruptura da vida em comum há mais de um ano** com impossibilidade de reconstituição, ou por **doença mental grave** manifestada após o casamento. Nesse último caso, a enfermidade deve ser reconhecida de cura improvável após **dois anos** de duração. A separação consensual exige casamento há mais de um ano e homologação judicial. Após o divórcio direto ou por conversão, o cônjuge pode manter o **nome de casado**. Na conversão, a regra pode ser afastada pela sentença de separação judicial.",
+  "tabelas": [
+   {
+    "titulo": "Término da sociedade conjugal x dissolução do casamento válido",
+    "cab": [
+     "Aspecto",
+     "Causas"
+    ],
+    "linhas": [
+     [
+      "Término da sociedade conjugal",
+      "Morte de um dos cônjuges; nulidade ou anulação do casamento; separação judicial; divórcio"
+     ],
+     [
+      "Dissolução do casamento válido",
+      "Somente morte de um dos cônjuges ou divórcio (com a presunção aplicável ao ausente)"
+     ]
+    ]
+   },
+   {
+    "titulo": "Hipóteses de pedido de separação judicial",
+    "cab": [
+     "Hipótese",
+     "Requisito essencial"
+    ],
+    "linhas": [
+     [
+      "Grave violação dos deveres do casamento",
+      "Ato imputado ao outro que torne insuportável a vida em comum"
+     ],
+     [
+      "Ruptura da vida em comum",
+      "Mais de um ano e impossibilidade de reconstituição"
+     ],
+     [
+      "Doença mental grave",
+      "Manifestada após o casamento, impossibilitando a vida em comum, e reconhecida de cura improvável após dois anos de duração"
+     ],
+     [
+      "Mútuo consentimento",
+      "Casados há mais de um ano e convenção homologada pelo juiz"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A sociedade conjugal termina por morte, nulidade ou anulação, separação judicial e divórcio.",
+   "O casamento válido só se dissolve pela morte de um dos cônjuges ou pelo divórcio.",
+   "Quanto ao ausente, aplica-se a presunção estabelecida no Código.",
+   "Ruptura da vida em comum há mais de um ano, com impossibilidade de reconstituição, autoriza o pedido de separação judicial.",
+   "A separação por doença mental grave exige que a doença tenha sido reconhecida de cura improvável após dois anos de duração.",
+   "Na separação por doença mental, revertem ao cônjuge enfermo os remanescentes dos bens que levou e, se o regime permitir, a meação dos adquiridos na constância da sociedade conjugal.",
+   "O abandono voluntário do lar conjugal durante um ano contínuo pode caracterizar a impossibilidade da comunhão de vida, e o juiz pode considerar outros fatos que a tornem evidente.",
+   "A separação consensual exige casamento há mais de um ano e homologação, e o juiz pode recusá-la se a convenção não preservar suficientemente os interesses dos filhos ou de um dos cônjuges.",
+   "Após o divórcio, direto ou por conversão, o cônjuge pode manter o nome de casado, salvo, na conversão, disposição em contrário da sentença de separação judicial."
+  ]
+ },
+ "17.1": {
+  "resumo": "Têm legitimidade para suceder as pessoas **nascidas ou já concebidas** na abertura da sucessão. Isso inclui o **nascituro** já concebido. Na sucessão testamentária também podem ser chamados os filhos ainda não concebidos de pessoas indicadas pelo testador, desde que estas estejam vivas na abertura da sucessão. Podem ser chamadas ainda as pessoas jurídicas e as fundações. A sucessão legítima defere-se aos descendentes (em concorrência com o cônjuge, salvo exceções), aos ascendentes (em concorrência com o cônjuge), ao cônjuge sobrevivente e, por fim, aos colaterais. Sem descendentes e ascendentes, o cônjuge herda por inteiro. O cônjuge só tem direito sucessório se, ao tempo da morte, não estava separado judicialmente nem separado de fato há mais de dois anos. Exceção: prova de que a convivência se tornara impossível sem culpa do sobrevivente. Irmãos unilaterais herdam metade do que herdar cada irmão bilateral.",
+  "tabelas": [
+   {
+    "titulo": "Ordem de vocação hereditária",
+    "cab": [
+     "Ordem",
+     "Herdeiros",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "1ª",
+      "Descendentes, em concorrência com o cônjuge",
+      "Sem concorrência se o regime for comunhão universal ou separação obrigatória, ou, na comunhão parcial, se o autor da herança não deixou bens particulares"
+     ],
+     [
+      "2ª",
+      "Ascendentes, em concorrência com o cônjuge",
+      ""
+     ],
+     [
+      "3ª",
+      "Cônjuge sobrevivente",
+      "Herda por inteiro na falta de descendentes e ascendentes"
+     ],
+     [
+      "4ª",
+      "Colaterais",
+      "Irmãos unilaterais herdam metade do que cada bilateral herdar"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Legitimam-se a suceder as pessoas nascidas ou já concebidas na abertura da sucessão.",
+   "O nascituro já concebido na abertura da sucessão pode suceder.",
+   "Na sucessão testamentária podem ser chamados os filhos ainda não concebidos de pessoas vivas ao abrir-se a sucessão.",
+   "Pessoas jurídicas, inclusive fundações organizadas conforme determinação do testador, podem suceder por testamento.",
+   "A sucessão legítima segue a ordem: descendentes, ascendentes, cônjuge e colaterais.",
+   "Descendentes concorrem com o cônjuge, salvo comunhão universal, separação obrigatória ou comunhão parcial sem bens particulares do autor da herança.",
+   "Sem descendentes e ascendentes, o cônjuge sobrevivente recebe a sucessão por inteiro, e não os irmãos.",
+   "O cônjuge separado de fato há mais de dois anos só herda se provar que a convivência se tornara impossível sem culpa sua.",
+   "Irmãos unilaterais herdam metade do que herdar cada irmão bilateral."
+  ]
+ },
+ "17.2": {
+  "resumo": "São **herdeiros necessários** os descendentes, os ascendentes e o cônjuge. A eles pertence de pleno direito a **metade dos bens da herança**, que constitui a **legítima**. A legítima calcula-se sobre o valor dos bens existentes na **abertura da sucessão**, abatidas as dívidas e as **despesas do funeral**. Em seguida, soma-se o valor dos bens sujeitos a colação. A doação é nula na parte que exceder o que o doador poderia dispor em testamento no momento da liberalidade. Por isso, doar além da parte disponível, ainda que com reserva de usufruto, não afasta a inoficiosidade. Sobre a legítima, cláusulas de inalienabilidade, impenhorabilidade e incomunicabilidade exigem **justa causa declarada no testamento**. O testador não pode converter os bens da legítima em outros de espécie diversa. Com **autorização judicial** e justa causa, os bens gravados podem ser alienados, e o produto fica sub-rogado nos ônus. Colaterais não são herdeiros necessários.",
+  "tabelas": [
+   {
+    "titulo": "Regras sobre a legítima",
+    "cab": [
+     "Tema",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Titulares",
+      "Descendentes, ascendentes e cônjuge (herdeiros necessários)"
+     ],
+     [
+      "Montante",
+      "Metade dos bens da herança"
+     ],
+     [
+      "Cálculo",
+      "Bens existentes na abertura da sucessão, menos dívidas e despesas do funeral, mais bens sujeitos a colação"
+     ],
+     [
+      "Cláusulas restritivas",
+      "Inalienabilidade, impenhorabilidade e incomunicabilidade só com justa causa declarada no testamento"
+     ],
+     [
+      "Conversão dos bens",
+      "Vedada ao testador"
+     ],
+     [
+      "Alienação dos bens gravados",
+      "Com autorização judicial e justa causa; produto convertido em outros bens, sub-rogados nos ônus"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "São herdeiros necessários os descendentes, os ascendentes e o cônjuge.",
+   "Aos herdeiros necessários pertence de pleno direito a metade dos bens da herança, a legítima.",
+   "A legítima é calculada sobre os bens existentes na abertura da sucessão.",
+   "Do valor dos bens abatem-se as dívidas e as despesas do funeral, e depois se adiciona o valor dos bens sujeitos a colação.",
+   "É nula a doação na parte que exceder o que o doador poderia dispor em testamento no momento da liberalidade.",
+   "Reserva de usufruto não afasta a inoficiosidade da doação que excede a parte disponível.",
+   "Cláusulas de inalienabilidade, impenhorabilidade e incomunicabilidade sobre a legítima exigem justa causa declarada no testamento.",
+   "O testador não pode converter os bens da legítima em outros de espécie diversa.",
+   "Com autorização judicial e justa causa, os bens gravados podem ser alienados, e o produto fica sub-rogado nos ônus dos primeiros.",
+   "Colaterais não são herdeiros necessários, e basta dispor do patrimônio sem contemplá-los para excluí-los."
+  ]
+ },
+ "17.3": {
+  "resumo": "Dá-se o **direito de representação** quando a lei chama certos parentes do falecido para suceder em todos os direitos em que ele sucederia, **se vivo fosse** (art. 1851). Ocorre na **linha reta descendente**, nunca na ascendente (art. 1852). Na **linha transversal**, só beneficia os filhos de irmãos do falecido, quando concorrerem com irmãos deste (art. 1853). Os representantes herdam apenas o que herdaria o representado, se vivo fosse (art. 1854), e o quinhão do representado divide-se por igual entre eles (art. 1855). Ninguém pode suceder representando herdeiro renunciante (art. 1811), mas, se ele for o único legítimo da classe, ou se todos da classe renunciarem, os filhos vêm à sucessão por direito próprio e por cabeça.",
+  "tabelas": [
+   {
+    "titulo": "Onde cabe a representação",
+    "cab": [
+     "Linha",
+     "Há representação?",
+     "Quem representa"
+    ],
+    "linhas": [
+     [
+      "Reta descendente",
+      "Sim (art. 1852)",
+      "Descendentes do herdeiro pré-morto, em todos os direitos dele"
+     ],
+     [
+      "Reta ascendente",
+      "Nunca (art. 1852)",
+      "Ninguém"
+     ],
+     [
+      "Transversal",
+      "Só em hipótese restrita (art. 1853)",
+      "Filhos de irmãos do falecido, quando concorrerem com irmãos deste"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Representação é a chamada pela lei de certos parentes para suceder em todos os direitos do representado, se vivo fosse.",
+   "Na linha reta, a representação ocorre só na descendente; na ascendente nunca há.",
+   "Na linha transversal, só os filhos de irmãos do falecido representam, e apenas se concorrerem com irmãos do falecido.",
+   "A representação colateral não alcança todos os colaterais até o quarto grau.",
+   "Os representantes herdam só o que o representado herdaria se vivo fosse, sem quinhão superior ao dele.",
+   "O quinhão do representado divide-se por igual entre os representantes, e não conforme as necessidades.",
+   "Ninguém sucede representando herdeiro renunciante (art. 1811).",
+   "Se o renunciante for o único da classe, ou todos da classe renunciarem, os filhos herdam por direito próprio e por cabeça.",
+   "Em exemplo de concurso: Pedro e Marcos herdam 1/3 cada; Cleide, 1/6 por Antônio; Marcelo e Milena, 1/12 cada por Priscila."
+  ]
+ },
+ "18.1": {
+  "resumo": "Toda pessoa capaz pode dispor por **testamento** da totalidade ou de parte dos seus bens para depois da morte (art. 1857), mas a **legítima** dos **herdeiros necessários** não pode ser incluída (§ 1º). São válidas as disposições de caráter não patrimonial, mesmo que o testador só a elas se limite (§ 2º). O testamento é ato **personalíssimo** e pode ser mudado a qualquer tempo (art. 1858). O **testamento conjuntivo** é proibido, seja simultâneo, recíproco ou correspectivo (art. 1863). São nulas as disposições em favor de pessoas não legitimadas a suceder, ainda que simuladas em contrato oneroso ou feitas por interposta pessoa (art. 1802). Sobre a legítima, só com justa causa declarada no testamento cabem cláusulas de inalienabilidade, impenhorabilidade e incomunicabilidade (art. 1848).",
+  "tabelas": [],
+  "checklist": [
+   "Toda pessoa capaz pode dispor por testamento da totalidade ou de parte dos bens.",
+   "A legítima dos herdeiros necessários não pode ser incluída no testamento.",
+   "São válidas as disposições testamentárias de caráter não patrimonial, mesmo que o testador só a elas se limite.",
+   "O testamento é ato personalíssimo e pode ser mudado a qualquer tempo, sem autorização judicial.",
+   "O testamento conjuntivo é proibido em qualquer forma: simultâneo, recíproco ou correspectivo.",
+   "Testamento feito por dois cônjuges no mesmo ato é conjuntivo e proibido.",
+   "Disposição em favor de pessoa não legitimada a suceder é nula, e não anulável.",
+   "Presumem-se interpostos os ascendentes, descendentes, irmãos e cônjuge ou companheiro do não legitimado.",
+   "Cláusulas de inalienabilidade, impenhorabilidade e incomunicabilidade sobre a legítima exigem justa causa declarada no testamento.",
+   "Legado de renda vitalícia ou pensão periódica corre da morte do testador (art. 1926)."
+  ]
+ },
+ "18.2": {
+  "resumo": "São **testamentos ordinários** o público, o **cerrado** e o **particular** (art. 1862). O **testamento público** deve ser escrito por **tabelião** ou substituto legal em seu **livro de notas**, conforme as declarações do **testador**, que pode servir-se de minuta, notas ou apontamentos (art. 1864, I). Lavrado, é lido em voz alta pelo tabelião ao testador e a duas **testemunhas**, a um só tempo, ou pelo próprio testador, se quiser, na presença destas e do oficial (II). Em seguida à leitura, é assinado pelo testador, pelas testemunhas e pelo tabelião (III). Pode ser escrito manual ou mecanicamente, ou feito em **partes impressas** de livro de notas, com rubrica do testador em todas as páginas, se mais de uma (parágrafo único). O testamento conjuntivo é proibido (art. 1863).",
+  "tabelas": [
+   {
+    "titulo": "Requisitos essenciais do testamento público (art. 1864)",
+    "cab": [
+     "Inciso",
+     "Requisito"
+    ],
+    "linhas": [
+     [
+      "I",
+      "Escrito por tabelião ou substituto legal em livro de notas, conforme declarações do testador (pode usar minuta, notas ou apontamentos)"
+     ],
+     [
+      "II",
+      "Leitura em voz alta pelo tabelião ao testador e a duas testemunhas, a um só tempo; ou pelo testador, se quiser, na presença delas e do oficial"
+     ],
+     [
+      "III",
+      "Assinatura, após a leitura, pelo testador, pelas testemunhas e pelo tabelião"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Os testamentos ordinários são o público, o cerrado e o particular.",
+   "O testamento público é escrito por tabelião ou substituto legal em seu livro de notas.",
+   "O tabelião escreve conforme as declarações do testador, que pode usar minuta, notas ou apontamentos.",
+   "A leitura é feita em voz alta ao testador e a duas testemunhas, a um só tempo.",
+   "O testador pode, se quiser, ler pessoalmente o testamento na presença das testemunhas e do oficial.",
+   "Após a leitura, assinam o testador, as testemunhas e o tabelião.",
+   "Pode ser escrito manual ou mecanicamente, e não só de forma manual.",
+   "Em partes impressas de livro de notas, o testador rubrica todas as páginas, se houver mais de uma.",
+   "O testamento conjuntivo é vedado em todas as modalidades, inclusive o recíproco."
+  ]
+ },
+ "18.3": {
+  "resumo": "O **testamento particular** pode ser escrito de **próprio punho** ou por **processo mecânico**. No de próprio punho, o testador o lê e assina na presença de pelo menos **três testemunhas**, que o subscrevem. No mecânico, não pode haver **rasuras** nem espaços em branco, e o testador assina depois de lê-lo perante pelo menos três testemunhas, que também subscrevem. Morto o testador, o testamento é **publicado em juízo**, com citação dos herdeiros legítimos. Para a **confirmação**, as testemunhas devem ser contestes sobre a disposição ou ao menos sobre a leitura, e reconhecer as próprias assinaturas e a do testador. Faltando testemunhas por morte ou ausência, basta que uma o reconheça, se o juiz entender haver prova suficiente de sua veracidade. Pode ser escrito em língua estrangeira, desde que as testemunhas a compreendam.",
+  "tabelas": [
+   {
+    "titulo": "Testamento particular: próprio punho x processo mecânico",
+    "cab": [
+     "Aspecto",
+     "Próprio punho",
+     "Processo mecânico"
+    ],
+    "linhas": [
+     [
+      "Escrita",
+      "Escrito pelo próprio testador",
+      "Elaborado por meio mecânico"
+     ],
+     [
+      "Leitura e assinatura",
+      "Lido e assinado por quem o escreveu",
+      "Assinado pelo testador depois de lê-lo"
+     ],
+     [
+      "Testemunhas",
+      "Pelo menos três, que o subscrevem",
+      "Pelo menos três, que o subscrevem"
+     ],
+     [
+      "Restrição",
+      "Não há restrição específica no texto",
+      "Não pode conter rasuras ou espaços em branco"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O testamento particular pode ser escrito de próprio punho ou por processo mecânico.",
+   "No testamento particular de próprio punho são exigidas pelo menos três testemunhas, e não duas.",
+   "O testamento particular mecânico não admite rasuras nem espaços em branco.",
+   "No testamento mecânico, o testador assina depois de ler o texto perante as testemunhas.",
+   "Morto o testador, o testamento é publicado em juízo, com citação dos herdeiros legítimos.",
+   "Para confirmar o testamento, as testemunhas devem ser contestes sobre a disposição ou sobre a leitura e reconhecer as assinaturas.",
+   "Faltando testemunhas, o juiz pode confirmar o testamento se ao menos uma o reconhecer e houver prova suficiente de sua veracidade.",
+   "A confirmação em circunstâncias excepcionais cabe ao juiz, e não ao tabelião.",
+   "O testamento particular pode ser em língua estrangeira, desde que as testemunhas a compreendam."
+  ]
+ },
+ "18.4": {
+  "resumo": "Não podem **testar** os **incapazes** nem quem, no ato de fazê-lo, não tiver **pleno discernimento**. Podem testar os **maiores de dezesseis anos**. A capacidade é aferida no momento do ato, isto é, na feitura do testamento, e não na abertura da sucessão. Por isso, a **incapacidade superveniente** do testador não invalida o testamento já feito. Em sentido inverso, o testamento do incapaz não se valida com a superveniência da capacidade.",
+  "tabelas": [],
+  "checklist": [
+   "Não podem testar os incapazes.",
+   "Também não pode testar quem, no ato, não tiver pleno discernimento, mesmo sem ser incapaz legal.",
+   "Podem testar os maiores de dezesseis anos.",
+   "A idade mínima legal para testar é dezesseis anos, e não dezoito.",
+   "A capacidade para testar é aferida no momento do ato, e não na abertura da sucessão.",
+   "A incapacidade superveniente do testador não invalida o testamento já feito.",
+   "O testamento do incapaz não se valida com a capacidade adquirida depois.",
+   "A capacidade é presumida, e episódios esporádicos de confusão não bastam sem prova robusta."
+  ]
+ },
+ "18.5": {
+  "resumo": "O **usufruto** não pode ser transferido por **alienação**, mas o seu **exercício** pode ser cedido, a título gratuito ou oneroso. O usufruto de imóveis, quando não resulta de usucapião, constitui-se mediante **registro** no Cartório de Registro de Imóveis. O **legado de usufruto** sem fixação de tempo entende-se deixado ao legatário por toda a sua vida. Quanto aos frutos, o usufrutuário faz seus os **frutos naturais** pendentes ao começar o usufruto, sem pagar as despesas de produção. Os pendentes ao cessar o usufruto pertencem ao dono, sem compensação. Os **frutos civis** vencidos na data inicial pertencem ao proprietário, e os vencidos na data em que cessa o usufruto pertencem ao usufrutuário. O usufrutuário pode usar o prédio pessoalmente ou arrendá-lo, mas não pode mudar-lhe a destinação econômica sem autorização expressa do proprietário.",
+  "tabelas": [
+   {
+    "titulo": "Frutos no início e no fim do usufruto",
+    "cab": [
+     "Fruto",
+     "Pendentes/vencidos ao começar",
+     "Pendentes/vencidos ao cessar"
+    ],
+    "linhas": [
+     [
+      "Naturais (pendentes)",
+      "Do usufrutuário, sem pagar despesas de produção",
+      "Do dono, sem compensação das despesas"
+     ],
+     [
+      "Civis (vencidos)",
+      "Do proprietário",
+      "Do usufrutuário"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O usufruto não se transfere por alienação.",
+   "O exercício do usufruto pode ser cedido, a título gratuito ou oneroso.",
+   "O usufruto de imóvel não decorrente de usucapião exige registro no Cartório de Registro de Imóveis.",
+   "O legado de usufruto sem fixação de tempo vale por toda a vida do legatário.",
+   "O usufrutuário faz seus os frutos naturais pendentes ao começar o usufruto, sem pagar as despesas de produção.",
+   "Os frutos naturais pendentes ao cessar o usufruto pertencem ao dono, sem compensação das despesas.",
+   "Os frutos civis vencidos ao começar o usufruto pertencem ao proprietário, e os vencidos ao cessar pertencem ao usufrutuário.",
+   "O usufrutuário pode usar o prédio em pessoa ou arrendá-lo, mas não pode mudar a destinação econômica sem autorização expressa do proprietário."
+  ]
+ },
+ "18.6": {
+  "resumo": "O testamento pode ser **revogado** pelo **mesmo modo e forma** como pode ser feito (art. 1969). A revogação pode ser **total ou parcial**. Se for parcial, ou se o **testamento posterior** não tiver cláusula revogatória expressa, o anterior subsiste em tudo que não contrarie o posterior (art. 1970). A revogação produz efeitos mesmo que o testamento que a contém **caduque** por exclusão, incapacidade ou renúncia do herdeiro nomeado. Não vale, porém, se o testamento revogatório for anulado por omissão ou infração de solenidades essenciais ou por vícios intrínsecos (art. 1971). O **testamento cerrado** que o testador abrir ou dilacerar, ou que for aberto ou dilacerado com seu consentimento, considera-se **revogado** (art. 1972).",
+  "tabelas": [
+   {
+    "titulo": "Efeitos da revogação conforme a sorte do testamento revogatório (art. 1971)",
+    "cab": [
+     "Situação do testamento revogatório",
+     "Efeito sobre a revogação"
+    ],
+    "linhas": [
+     [
+      "Caduca por exclusão, incapacidade ou renúncia do herdeiro nomeado",
+      "A revogação produz efeitos; o anterior não volta a valer"
+     ],
+     [
+      "Anulado por omissão ou infração de solenidades essenciais",
+      "A revogação não vale; subsiste o testamento anterior"
+     ],
+     [
+      "Anulado por vícios intrínsecos",
+      "A revogação não vale; subsiste o testamento anterior"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O testamento é revogável pelo mesmo modo e forma como pode ser feito (art. 1969).",
+   "A revogação pode ser total ou parcial, e não somente total (art. 1970).",
+   "Na revogação parcial, o testamento anterior subsiste em tudo que não contrarie o posterior.",
+   "Testamento posterior sem cláusula revogatória expressa revoga só o que for incompatível com o anterior, e não todo ele.",
+   "A revogação vale mesmo que o testamento que a contém caduque por exclusão, incapacidade ou renúncia do herdeiro nomeado (art. 1971).",
+   "Testamento revogatório anulado por omissão de solenidades essenciais ou por vício intrínseco não revoga; vale o anterior.",
+   "Testamento cerrado aberto ou dilacerado pelo testador, ou com seu consentimento, tem-se por revogado (art. 1972).",
+   "A revogação deve seguir a forma exigida para a feitura do testamento, ou outra ao menos tão solene."
+  ]
+ },
+ "19.1": {
+  "resumo": "Aberta a **sucessão**, a herança transmite-se desde logo aos herdeiros legítimos e testamentários (art. 1784, princípio de Saisine), sem esperar o inventário nem exigir registro. O direito à sucessão aberta e o quinhão do coerdeiro podem ser cedidos por **escritura pública**, e não por instrumento particular (art. 1793). É ineficaz a cessão de direito hereditário sobre bem singular da herança. Também é ineficaz a disposição de bem do acervo, enquanto pendente a indivisibilidade, sem autorização do juiz da sucessão. Na **comoriência**, os indivíduos que falecem na mesma ocasião, sem como saber quem morreu antes, presumem-se simultaneamente mortos (art. 8º). A sucessão legítima segue a ordem do art. 1829: descendentes, ascendentes, cônjuge e colaterais. A pretensão prescreve em dez anos quando a lei não fixar prazo menor (art. 205).",
+  "tabelas": [
+   {
+    "titulo": "Ordem da sucessão legítima (art. 1829)",
+    "cab": [
+     "Ordem",
+     "Chamados",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "I",
+      "Descendentes",
+      "Concorrem com o cônjuge, salvo comunhão universal, separação obrigatória de bens, ou comunhão parcial sem bens particulares do autor da herança"
+     ],
+     [
+      "II",
+      "Ascendentes",
+      "Em concorrência com o cônjuge"
+     ],
+     [
+      "III",
+      "Cônjuge sobrevivente",
+      "Herda sozinho na falta de descendentes e ascendentes"
+     ],
+     [
+      "IV",
+      "Colaterais",
+      "Chamados na falta das classes anteriores"
+     ]
+    ]
+   },
+   {
+    "titulo": "Cessão de direitos hereditários (art. 1793)",
+    "cab": [
+     "Objeto",
+     "Consequência"
+    ],
+    "linhas": [
+     [
+      "Direito à sucessão aberta ou quinhão do coerdeiro",
+      "Pode ser cedido, por escritura pública"
+     ],
+     [
+      "Direito hereditário sobre bem singular da herança",
+      "Cessão ineficaz (§ 2º)"
+     ],
+     [
+      "Disposição de bem do acervo, pendente a indivisibilidade, sem autorização do juiz",
+      "Ineficaz (§ 3º)"
+     ],
+     [
+      "Direitos decorrentes de substituição ou direito de acrescer",
+      "Presumem-se não abrangidos por cessão anterior (§ 1º)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Aberta a sucessão, a herança transmite-se desde logo aos herdeiros legítimos e testamentários (Saisine), e não só após o inventário.",
+   "Na sucessão causa mortis, a propriedade transmite-se com a abertura da sucessão, sem exigir registro do título.",
+   "A cessão de direitos hereditários exige escritura pública, e não instrumento particular.",
+   "É ineficaz a cessão, pelo coerdeiro, de seu direito hereditário sobre bem da herança considerado singularmente.",
+   "Há comoriência quando os que morrem na mesma ocasião não permitem saber quem morreu primeiro; presumem-se simultaneamente mortos.",
+   "Em lesão a direito da personalidade do morto, têm legitimidade o cônjuge sobrevivente e parentes em linha reta ou colaterais até o quarto grau (art. 12).",
+   "A sucessão legítima defere-se na ordem: descendentes, ascendentes, cônjuge e colaterais.",
+   "Na falta de prazo menor fixado em lei, a prescrição ocorre em dez anos (art. 205)."
+  ]
+ },
+ "19.2": {
+  "resumo": "Aceita a herança, a **transmissão** torna-se definitiva desde a **abertura da sucessão**. Se o herdeiro renuncia, a transmissão tem-se por não verificada (art. 1804). A aceitação é expressa, por declaração escrita, ou tácita, resultante só de atos próprios da qualidade de herdeiro. Não são aceitação os **atos oficiosos** (como o **funeral**), os **conservatórios** e os de administração e guarda provisória. Também não é aceitação a cessão gratuita, pura e simples, da herança aos demais coerdeiros (art. 1805). A **renúncia** deve constar expressamente de instrumento público ou termo judicial (art. 1806). O interessado pode requerer ao juiz prazo, de no máximo trinta dias, para o herdeiro se pronunciar; vencido o prazo, a herança é havida por aceita (art. 1807). Não se aceita nem renuncia em parte, sob condição ou a termo (art. 1808). Morrendo o herdeiro sem declarar, o poder de aceitar passa aos seus herdeiros (art. 1809).",
+  "tabelas": [
+   {
+    "titulo": "Aceitação expressa x tácita x atos que não a configuram (art. 1805)",
+    "cab": [
+     "Modalidade",
+     "Requisito",
+     "Exemplos"
+    ],
+    "linhas": [
+     [
+      "Aceitação expressa",
+      "Declaração escrita",
+      "Declaração escrita do herdeiro"
+     ],
+     [
+      "Aceitação tácita",
+      "Atos próprios da qualidade de herdeiro",
+      "Somente atos próprios de herdeiro"
+     ],
+     [
+      "Não é aceitação",
+      "Atos oficiosos, conservatórios, de administração e guarda provisória, ou cessão gratuita, pura e simples, aos coerdeiros",
+      "Funeral do finado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Regras sobre aceitar e renunciar (arts. 1806 a 1809)",
+    "cab": [
+     "Tema",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Forma da renúncia",
+      "Instrumento público ou termo judicial (art. 1806)"
+     ],
+     [
+      "Prazo judicial para declarar-se",
+      "Não maior de trinta dias; vencido, a herança é havida por aceita (art. 1807)"
+     ],
+     [
+      "Aceitação ou renúncia parcial, condicional ou a termo",
+      "Não se admite (art. 1808)"
+     ],
+     [
+      "Legados",
+      "Podem ser aceitos renunciando à herança, ou repudiados aceitando-a (art. 1808, § 1º)"
+     ],
+     [
+      "Mais de um quinhão sob títulos diversos",
+      "Livre deliberação sobre cada quinhão (art. 1808, § 2º)"
+     ],
+     [
+      "Morte do herdeiro antes de declarar",
+      "O poder de aceitar passa aos herdeiros, salvo condição suspensiva pendente (art. 1809)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Aceita a herança, a transmissão é definitiva e retroage à abertura da sucessão.",
+   "Havendo renúncia, a transmissão tem-se por não verificada.",
+   "A aceitação expressa se faz por declaração escrita; a tácita decorre só de atos próprios de herdeiro.",
+   "Funeral, atos conservatórios e de administração e guarda provisória não configuram aceitação.",
+   "A cessão gratuita, pura e simples, da herança aos demais coerdeiros não importa aceitação.",
+   "A renúncia deve constar expressamente de instrumento público ou termo judicial.",
+   "Vencido o prazo judicial para o herdeiro se declarar, presume-se a herança aceita, e não renunciada.",
+   "Não se aceita nem renuncia a herança em parte, sob condição ou a termo."
+  ]
+ },
+ "19.3": {
+  "resumo": "A **renúncia à herança** é ato solene e expresso. Só vale por **instrumento público** ou **termo judicial** (art. 1.806), e não por escrito particular nem sem forma. Não se pode aceitar ou renunciar a herança **em parte, sob condição ou a termo** (art. 1.808). O herdeiro com legados pode aceitá-los renunciando à herança, ou aceitar a herança e repudiar os legados. Se for chamado a mais de um quinhão por títulos sucessórios diversos, pode deliberar livremente sobre cada um. O interessado pode, **vinte dias após a abertura**, pedir ao juiz prazo **não maior de trinta dias** para o herdeiro se pronunciar. O silêncio faz a herança ser havida por aceita (art. 1.807). Se o herdeiro morrer sem se declarar, o poder de aceitar passa aos seus herdeiros, salvo vocação sob condição suspensiva ainda não verificada (art. 1.809). Também é vedado contrato sobre herança de pessoa viva (art. 426).",
+  "tabelas": [],
+  "checklist": [
+   "A renúncia à herança exige instrumento público ou termo judicial, de forma expressa.",
+   "Escrito particular, ou mandato por instrumento particular sem poderes especiais, não formaliza a renúncia.",
+   "Não se pode aceitar nem renunciar a herança em parte, sob condição ou a termo, mesmo por instrumento público.",
+   "O herdeiro a quem se testarem legados pode aceitá-los renunciando à herança ou, aceitando-a, repudiá-los.",
+   "Quem é chamado a mais de um quinhão por títulos sucessórios diversos pode aceitar uns e renunciar a outros.",
+   "Vinte dias após a abertura, o interessado pede ao juiz prazo de até trinta dias; o silêncio importa herança aceita.",
+   "Se o herdeiro morre sem declarar-se, o poder de aceitar passa aos seus herdeiros, salvo vocação adstrita a condição suspensiva ainda não verificada.",
+   "Contrato sobre herança de pessoa viva é nulo, mesmo com anuência do herdeiro e homologação judicial (art. 426)."
+  ]
+ },
+ "19.4": {
+  "resumo": "São **excluídos da sucessão** por **indignidade** os herdeiros ou legatários que: foram autores, coautores ou partícipes de **homicídio doloso** (ou tentativa) contra o autor da herança, seu cônjuge, companheiro, ascendente ou descendente; **acusaram caluniosamente** em juízo o autor da herança ou cometeram crime contra a honra dele, do cônjuge ou do companheiro; ou inibiram ou obstaram, por violência ou meios fraudulentos, que ele dispusesse livremente por ato de última vontade (art. 1.814). A exclusão é declarada por **sentença**, e o direito de demandá-la se extingue em **quatro anos** da abertura da sucessão. No caso de homicídio doloso, o Ministério Público tem legitimidade (art. 1.815). Os efeitos são **pessoais**: os descendentes do excluído sucedem como se ele fosse morto antes da abertura. O excluído não tem usufruto nem administração dos bens que couberem a seus sucessores (art. 1.816). São válidas as alienações onerosas a terceiros de boa-fé e os atos de administração anteriores à sentença, e os herdeiros prejudicados podem pedir perdas e danos (art. 1.817). A **deserdação** atinge os herdeiros necessários, que podem ser privados da legítima em todos os casos de exclusão (art. 1.961). Há ainda causas próprias para descendentes (art. 1.962).",
+  "tabelas": [
+   {
+    "titulo": "Indignidade x Deserdação",
+    "cab": [
+     "Aspecto",
+     "Indignidade (exclusão)",
+     "Deserdação"
+    ],
+    "linhas": [
+     [
+      "Fundamento",
+      "Art. 1.814: homicídio doloso, denunciação caluniosa/crime contra a honra, violência ou fraude contra a liberdade de testar",
+      "Todos os casos de exclusão (art. 1.961) e, para descendentes, ofensa física, injúria grave, relações ilícitas com madrasta ou padrasto e desamparo do ascendente em alienação mental ou grave enfermidade (art. 1.962)"
+     ],
+     [
+      "Alcance",
+      "Herdeiros ou legatários, em qualquer sucessão",
+      "Herdeiros necessários, privados da legítima"
+     ],
+     [
+      "Como se declara",
+      "Por sentença (art. 1.815)",
+      "Pelas hipóteses legais (arts. 1.961 e 1.962); depende de testamento, conforme as regras do tema"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Homicídio doloso, ou tentativa, contra o autor da herança, cônjuge, companheiro, ascendente ou descendente leva à exclusão.",
+   "Acusar caluniosamente em juízo o autor da herança, ou cometer crime contra a honra dele, do cônjuge ou do companheiro, é causa de exclusão.",
+   "Inibir o autor da herança de dispor livremente por ato de última vontade, por violência ou fraude, gera exclusão.",
+   "A exclusão não opera de pleno direito: exige sentença.",
+   "O direito de demandar a exclusão se extingue em quatro anos da abertura da sucessão.",
+   "O Ministério Público tem legitimidade para demandar a exclusão no caso de homicídio doloso ou tentativa.",
+   "Os efeitos da exclusão são pessoais: os descendentes do excluído sucedem como se ele tivesse morrido antes da abertura.",
+   "O excluído não tem usufruto nem administração dos bens dos seus sucessores, e as alienações onerosas a terceiros de boa-fé anteriores à sentença são válidas."
+  ]
+ },
+ "20": {
+  "resumo": "A herança responde pelas **dívidas do falecido**. Feita a **partilha**, só respondem os **herdeiros**, cada qual na proporção da parte que lhe coube (art. 1.997). Antes da partilha, o credor com documento revestido de formalidades legais pode requerer o pagamento no **inventário**. Havendo impugnação que não se funde em pagamento comprovado, o juiz manda reservar bens com o inventariante. O credor deve então propor a ação de cobrança em **trinta dias**, sob pena de a providência perder o efeito. O **herdeiro** que **sonega** bens, não os descrevendo no inventário, omitindo-os na colação ou deixando de restituí-los, **perde o direito** que tinha sobre eles (art. 1.992). Na **colação**, vale o valor que o ato de liberalidade atribuir ao bem. Se não houver valor certo nem estimação da época, o bem é conferido pelo valor que se calcular ao tempo da liberalidade. Só o valor dos bens doados entra em colação, e as benfeitorias, os rendimentos e os riscos ficam com o donatário (art. 2.004). A doação se faz por escritura pública ou instrumento particular (art. 541). Na união estável, salvo contrato escrito, aplica-se a comunhão parcial (art. 1.725). A usucapião extraordinária exige quinze anos de posse sem interrupção nem oposição, reduzidos a dez com moradia habitual ou obras produtivas (art. 1.238).",
+  "tabelas": [
+   {
+    "titulo": "Usucapião extraordinária (art. 1.238)",
+    "cab": [
+     "Situação do possuidor",
+     "Prazo",
+     "Exige título e boa-fé?"
+    ],
+    "linhas": [
+     [
+      "Posse como seu, sem interrupção nem oposição",
+      "Quinze anos",
+      "Não"
+     ],
+     [
+      "Estabeleceu moradia habitual ou realizou obras ou serviços de caráter produtivo",
+      "Dez anos",
+      "Não"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Antes da partilha, a herança responde pelas dívidas do falecido; feita a partilha, respondem os herdeiros, cada um na proporção da parte que lhe coube.",
+   "Antes da partilha, o espólio responde pelas dívidas do falecido e os herdeiros não têm legitimidade passiva.",
+   "O credor cuja dívida é impugnada obtém a reserva de bens com o inventariante e deve iniciar a cobrança em trinta dias, sob pena de a providência perder o efeito.",
+   "O herdeiro que sonega bens em seu poder perde o direito que tinha sobre eles, sem multa e sem se tornar indigno.",
+   "Na colação, o valor é o do ato de liberalidade; sem valor certo ou estimação da época, vale o valor calculado ao tempo da liberalidade.",
+   "Só o valor dos bens doados entra em colação; benfeitorias, rendimentos e danos ficam por conta do herdeiro donatário.",
+   "O herdeiro pode usucapir imóvel da herança com posse exclusiva, contínua e sem oposição por quinze anos, e não com posse compartilhada.",
+   "Na união estável sem contrato escrito, aplica-se a comunhão parcial; o FGTS auferido na união integra a partilha, ainda que o saque não seja imediato."
+  ]
+ }
+}

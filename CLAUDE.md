@@ -43,3 +43,5 @@ App estático (HTML/JS) de estudo para o concurso do TCDF/SEEC-DF. **Responda em
 ## Decisões padrão e modelo por etapa
 - Sem fonte oficial acessível: usar a melhor compilação e avisar. Gabarito: norma vigente vence; doutrina/jurisprudência mantêm a banca.
 - Modelo: `sonnet` em lote; modelo maior só em gabarito duvidoso. Inéditas: uma única rodada ao final. Para achar o dispositivo de um assunto, comece por `.claude/skills/formatar-resolucoes/mapa_artigos.json` (assunto → ⚖️ mais usados) e `lei.js`.
+
+- **Apostila de Direito Civil, itens 9 a 20: estrutura mesclada** (apostilas antigas + padrão atual): Resumo teórico → Tabelas comparativas → Análise artigo por artigo (texto com destaque + 2 questões reais "Como já foi cobrado" + Pegadinha provável) → Banca/ano/quantidade → Palavras-chave/★/Macete → Checklist de fixação. Resumo, tabelas e checklist redigidos por IA só do texto da lei carregado e das resoluções (`python3 tools/gerar_apostila_trib.py <lista> civdados` grava `tools/apostila_civ_dados.json`; depois `... civ`). Itens 1–8 ficam nas 8 apostilas antigas (Anexo, páginas originais em PDF).

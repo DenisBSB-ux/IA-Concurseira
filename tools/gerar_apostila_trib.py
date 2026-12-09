@@ -47,7 +47,10 @@ for b in bl:
                 for x in re.split(r'[,\s]+', nums.strip()):
                     if x: arts.append((sigla(nm), x))
     chaves = [re.sub(r'\*\*', '', k).strip() for l in lin('🔑') for k in l.split('·')]
-    Q.append(dict(ass=a, chaves=[k for k in chaves if k], arts=arts, pt=[x for x in lin('📌') if x], peg=[x for x in lin('🪤') if x], mac=[x for x in lin('💡') if x], **banca_ano(b)))
+    mE = re.search(r'### Enunciado\s*\n(.*?)(?=\n### |\n\*\*Gabarito)', b, re.S); mA = re.search(r'### Alternativas\s*\n(.*?)(?=\n\*\*Gabarito|\n### )', b, re.S); mG = re.search(r'\*\*Gabarito:\*\*\s*(.+)', b)
+    limpo = lambda t: re.sub(r'\*\*|==|~~', '', t).strip()
+    Q.append(dict(enun=(mE.group(1).strip() if mE else ''), alts=([re.sub(r'\*\*', '', x).strip() for x in mA.group(1).strip().split('\n') if x.strip()] if mA else []), gab=(mG.group(1).strip() if mG else ''), just=limpo((lin('📌') or [''])[0]),
+                  ass=a, chaves=[k for k in chaves if k], arts=arts, pt=[x for x in lin('📌') if x], peg=[x for x in lin('🪤') if x], mac=[x for x in lin('💡') if x], **banca_ano(b)))
 def rotula(m, itens):         # assunto -> (item, folha)
     d = {}
     for n, t, ss in itens:
@@ -97,7 +100,7 @@ def destacar(txt, chaves):    # marca ==palavra-chave== no texto da lei (só mar
     return txt
 def secao(rot, qs, kart, tx, cap=1100, npts=8):
     cont = collections.Counter(a for q in qs for a in q['arts'])
-    lei = []; usados = 0
+    lei = []; usados = 0; ad = []
     for (sg, n), _ in cont.most_common(kart):
         linhas = tx.get(f'{sg}|{n}')
         if not linhas: continue
@@ -105,16 +108,24 @@ def secao(rot, qs, kart, tx, cap=1100, npts=8):
         for l in linhas:
             if sum(len(x) for x in ls) + len(l) > cap: ls.append('(…) trecho; veja o artigo completo no ⚖️ da questão.'); break
             ls.append(l)
-        lei.append(re.sub(r'^(Art\.\s*[\w\-º\.]+?\.?)(\s)', r'**\1** · ' + sg + r'\2', ls[0], count=1)); lei += ['• ' + l for l in ls[1:]]; usados += 1
+        lei.append(re.sub(r'^(Art\.\s*[\w\-º\.]+?\.?)(\s)', r'**\1** · ' + sg + r'\2', ls[0], count=1)); lei += ['• ' + l for l in ls[1:]]; usados += 1; ad.append((sg, n, list(ls)))
     cc = collections.Counter(k.lower() for q in qs for k in q['chaves'] if len(k) >= 4 and norm(k) not in PARADAS)
     chaves = [k for k, _ in cc.most_common(8)]
     lei = [destacar(l, chaves) if not l.startswith('(…)') else l for l in lei]
+    usadas = set(); artigos = []
+    for sg, n, ls in ad:      # análise artigo por artigo (estrutura das apostilas antigas): texto + 2 questões "como já foi cobrado" + pegadinha provável
+        cand = [q for q in qs if (sg, n) in q['arts']]
+        cand.sort(key=lambda q: (q['ined'], not q['banca'].upper().startswith(BANCA_ALVO.upper()), -(int(q['ano']) if q['ano'].isdigit() else 0), len(q['enun'])))
+        esc = [q for q in cand if id(q) not in usadas][:2] or cand[:2]
+        if len(esc) < 2: esc += [q for q in cand if q not in esc][:2 - len(esc)]
+        usadas |= {id(q) for q in esc}
+        artigos.append(dict(rot=f'Art. {n}', sg=sg, linhas=[destacar(l, chaves) for l in ls], cobradas=[dict(banca=q['banca'], ano=q['ano'], ined=q['ined'], enun=q['enun'], alts=q['alts'], gab=q['gab'], just=q['just']) for q in esc], peg=(dedup([x for q in esc for x in q['peg']], 1, 220) or [''])[0]))
     pontos = dedup(mais_repetidos([x for q in qs for x in q['pt']]), npts)
     pontos = [('★ ' if i < 3 else '') + x for i, x in enumerate(pontos)]
     reais = [q for q in qs if not q['ined']]; cb = collections.Counter((q['banca'], q['ano']) for q in reais)
     alvo = sum(1 for q in reais if q['banca'].upper().startswith(BANCA_ALVO.upper())); rec = sum(1 for q in reais if q['ano'].isdigit() and int(q['ano']) >= 2024)
     tema = collections.Counter(q['ass'] for q in qs).most_common(1)[0][0]
-    s = dict(recentes=rec, score=alvo + 0.5 * (len(reais) - alvo), tema=tema, chaves=chaves, titulo=rot, lei=lei, pontos=pontos, sem_texto=not lei, n=len(qs), reais=len(reais), ined=len(qs) - len(reais), bancas=cb.most_common())
+    s = dict(artigos=artigos, recentes=rec, score=alvo + 0.5 * (len(reais) - alvo), tema=tema, chaves=chaves, titulo=rot, lei=lei, pontos=pontos, sem_texto=not lei, n=len(qs), reais=len(reais), ined=len(qs) - len(reais), bancas=cb.most_common())
     pg = dedup([x for q in qs for x in q['peg']], 2, 200); mc = dedup([x for q in qs for x in q['mac']], 2, 120)
     if pg: s['peg'] = ' '.join(pg)
     if mc: s['macete'] = ' '.join(mc)
@@ -161,6 +172,7 @@ def render(ap, pdf, md):
     def rich(t):
         t = t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
         t = re.sub(r'==(.+?)==', r'<b><font backColor="#fff3b0">\1</font></b>', t); t = re.sub(r'~~(.+?)~~', r'<u>\1</u>', t); return re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t)
+    limpa_q = lambda t: re.sub(r'\s+', ' ', re.sub(r'\*\*|==|~~', '', t)).strip()
     TOT = [0]      # total de páginas (vem da 1ª passagem). Canvas comum: o canvas "numerado" (showPage adiado) fazia todos os links internos apontarem para a página 1
     def rodape(c, d):
         i0 = PAG.get('pIstart')
@@ -237,7 +249,22 @@ def render(ap, pdf, md):
                     for tb_ in bq.get('tabelas', []): E += [Paragraph(rich(tb_['titulo']), st['h3']), tabela_cp(tb_), Spacer(1, 4)]
                     if bq.get('macete'): E += [caixa('Macete.', bq['macete'], colors.HexColor('#e8f5ee')), Spacer(1, 3)]
                     if bq.get('peg'): E += [caixa('Pegadinha.', bq['peg'], PEG), Spacer(1, 3)]
-                if s['lei']:
+                if s.get('merge'):      # estrutura mesclada (apostilas antigas + padrão atual): resumo, tabelas, artigo por artigo, destaques, checklist
+                    if s.get('resumo'): E += [Paragraph('Resumo teórico', st['h3']), Paragraph(rich(s['resumo']), st['txt'])]
+                    for tg in s.get('tab_g', []):
+                        try:
+                            n_ = len(tg['cab']); tb = Table([[Paragraph(f'<b>{rich(str(c_))}</b>', st['box']) for c_ in tg['cab']]] + [[Paragraph(rich(str(c_)), st['box']) for c_ in (r_ + [''] * n_)[:n_]] for r_ in tg['linhas']], colWidths=[170 * mm / n_] * n_, repeatRows=1)
+                            tb.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, 0), colors.HexColor('#dfe8f5')), ('GRID', (0, 0), (-1, -1), 0.4, BORDA), ('VALIGN', (0, 0), (-1, -1), 'TOP')])); E += [Paragraph('Tabela comparativa — ' + rich(str(tg.get('titulo', ''))), st['h3']), tb, Spacer(1, 4)]
+                        except Exception: pass
+                    if s.get('artigos'): E.append(Paragraph('Análise artigo por artigo', st['h3']))
+                    for a_ in s.get('artigos', []):
+                        E.append(Paragraph(f'<b>{a_["rot"]} · {a_["sg"]}</b>', ParagraphStyle('ah', parent=st['txt'], textColor=AZ, spaceBefore=4)))
+                        for jj, l_ in enumerate(a_['linhas']): E.append(Paragraph(rich(re.sub(r'^Art\.\s*[\w\-º\.]+?\.?\s', '', l_) if jj == 0 else '•&nbsp; ' + l_.lstrip('• ')), ParagraphStyle('al', parent=st['txt'], leftIndent=0 if jj == 0 else 8)))
+                        for q_ in a_['cobradas']:
+                            pergunta = limpa_q(q_['enun']) + ((' ' + ' '.join(q_['alts'])) if q_['alts'] else '')
+                            E += [caixa('Como já foi cobrado' + (' (questão inédita).' if q_['ined'] else f' — {q_["banca"]} / {q_["ano"]}.'), f'{pergunta[:900]} **Gabarito:** {q_["gab"]}. ' + (f'**Justificativa:** {q_["just"]}' if q_['just'] else ''), FUNDO), Spacer(1, 2)]
+                        if a_.get('peg'): E += [caixa('Pegadinha provável.', a_['peg'], PEG), Spacer(1, 3)]
+                elif s['lei']:
                     E.append(Paragraph('Texto da lei', st['h3']))
                     for x in s['lei']: E.append(Paragraph(rich(x), ParagraphStyle('li', parent=st['txt'], leftIndent=8 if x.startswith('•') else 0)))
                 elif s.get('aviso'): E.append(caixa('Atenção.', s['aviso'], PEG))
@@ -251,7 +278,8 @@ def render(ap, pdf, md):
                     E.append(Paragraph('O que a banca cobra <font size=8 color="#5b6577">(★ = pontos mais repetidos nas questões)</font>', st['h3']))
                     for x in s['pontos']: E.append(Paragraph('•&nbsp; ' + rich(x), ParagraphStyle('li2', parent=st['txt'], leftIndent=10, firstLineIndent=-8)))
                 if s.get('macete'): E += [Spacer(1, 3), caixa('Macete.', s['macete'], colors.HexColor('#e8f5ee'))]
-                if s.get('peg'): E += [Spacer(1, 3), caixa('Pegadinha.', s['peg'], PEG)]
+                if s.get('peg') and not s.get('merge'): E += [Spacer(1, 3), caixa('Pegadinha.', s['peg'], PEG)]
+                if s.get('merge') and s.get('checklist'): E += [Paragraph('Checklist de fixação', st['h3'])] + [Paragraph('☐&nbsp; ' + rich(str(x)), ParagraphStyle('ck', parent=st['txt'], leftIndent=10, firstLineIndent=-10)) for x in s['checklist']]
             E.append(PageBreak())
         # revisão final: só os assuntos do 1º nível, com palavras-chave e os pontos ★
         E += [Paragraph('<a name="revisao"/>Revisão final — assuntos do 1º nível', st['h1']), Paragraph('Para a véspera da prova: palavras-chave e os pontos mais repetidos dos assuntos de cobrança alta.', st['sel'])]
@@ -319,11 +347,24 @@ def render(ap, pdf, md):
                 for tb_ in bq.get('tabelas', []): L += [f'**{plano(tb_["titulo"])}**', '', '| ' + ' | '.join(tb_['cab']) + ' |', '|' + '---|' * len(tb_['cab'])] + ['| ' + ' | '.join(plano(x) for x in l) + ' |' for l in tb_['linhas']] + ['']
                 if bq.get('macete'): L += [f'> Macete: {plano(bq["macete"])}', '']
                 if bq.get('peg'): L += [f'> Pegadinha: {plano(bq["peg"])}', '']
-            if s['lei']: L += ['**Texto da lei**', ''] + [('  - ' + plano(x[1:].strip()) if x.startswith('•') else '- ' + plano(x)) for x in s['lei']] + ['']
+            if s.get('merge'):      # estrutura mesclada: resumo, tabelas, artigo por artigo (2 questões), checklist
+                if s.get('resumo'): L += ['**Resumo teórico**', '', plano(s['resumo']), '']
+                for tg in s.get('tab_g', []):
+                    try: L += [f'**Tabela comparativa — {plano(str(tg.get("titulo", "")))}**', '', '| ' + ' | '.join(plano(str(c_)) for c_ in tg['cab']) + ' |', '|' + '---|' * len(tg['cab'])] + ['| ' + ' | '.join(plano(str(c_)) for c_ in (r_ + [''] * len(tg['cab']))[:len(tg['cab'])]) + ' |' for r_ in tg['linhas']] + ['']
+                    except Exception: pass
+                if s.get('artigos'): L += ['**Análise artigo por artigo**', '']
+                for a_ in s.get('artigos', []):
+                    L += [f'**{a_["rot"]} · {a_["sg"]}**', ''] + [('  - ' + plano(x.lstrip('• ')) if i_ else plano(x)) + '' for i_, x in enumerate(a_['linhas'])] + ['']
+                    for q_ in a_['cobradas']:
+                        pe = re.sub(r'\s+', ' ', re.sub(r'\*\*|==|~~', '', q_['enun'])).strip() + ((' ' + ' '.join(q_['alts'])) if q_['alts'] else '')
+                        L += [f'> **Como já foi cobrado' + (' (questão inédita)' if q_['ined'] else f' — {q_["banca"]} / {q_["ano"]}') + f':** {pe[:900]} **Gabarito:** {q_["gab"]}.' + (f' **Justificativa:** {plano(q_["just"])}' if q_['just'] else ''), '']
+                    if a_.get('peg'): L += [f'> **Pegadinha provável:** {plano(a_["peg"])}', '']
+            elif s['lei']: L += ['**Texto da lei**', ''] + [('  - ' + plano(x[1:].strip()) if x.startswith('•') else '- ' + plano(x)) for x in s['lei']] + ['']
             elif s.get('aviso'): L += [f'> Atenção: {plano(s["aviso"])}', '']
             if s['pontos']: L += ['**O que a banca cobra**', ''] + [f'- {plano(x)}' for x in s['pontos']] + ['']
             if s.get('macete'): L += [f'> Macete: {plano(s["macete"])}', '']
-            if s.get('peg'): L += [f'> Pegadinha: {plano(s["peg"])}', '']
+            if s.get('peg') and not s.get('merge'): L += [f'> Pegadinha: {plano(s["peg"])}', '']
+            if s.get('merge') and s.get('checklist'): L += ['**Checklist de fixação**', ''] + [f'- [ ] {plano(str(x))}' for x in s['checklist']] + ['']
     open(md, 'w', encoding='utf-8').write('\n'.join(L))
 FONTES_BASE = ['Textos das leis consolidados e carregados na plataforma (Planalto, Senado e SINJ-DF); o dispositivo citado em cada tópico vem desse texto.',
                'Resoluções das questões da lista de D.Tributário (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete).']
@@ -357,6 +398,33 @@ def construir_cp():       # Contabilidade Pública: conteúdo autoral de tools/a
               'ATENÇÃO: em março de 2026 o CFC publicou 30 normas NBC TSP revisadas (R1, alinhadas ao Ipsasb), entre elas as NBC TSP 3, 4, 5, 6 e 8 a 33, além da NBC TSP 37 (ativo imobilizado). A página do CFC não informa a data de vigência nem o que mudou: o conteúdo desta apostila segue as versões anteriores e **deve ser conferido** nos textos R1 (cfc.org.br) antes da prova.',
               f'Resoluções das {len(Q)} questões da lista de Contabilidade Pública (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete). Conferência das normas em {HJ}; confira sempre a edição vigente antes da prova.']
     return dict(nome='Contabilidade Pública', materia='Contabilidade Pública', site='Contabilidade Pública', sub='MCASP, NBC TSP, Lei 4.320/1964 e LRF, pelos itens do edital', intro=intro, rank=rank, leg=leg, caps=[caps[k] for k in sorted(caps)], fontes=fontes), 'contabilidade-publica', 'Contabilidade_Publica_apostila'
+DADOS_CIV_ARQ = os.path.join(RAIZ, 'tools', 'apostila_civ_dados.json')
+DADOS_CIV = json.load(open(DADOS_CIV_ARQ, encoding='utf-8')) if os.path.exists(DADOS_CIV_ARQ) else {}      # resumo, tabelas e checklist por assunto (redigidos pelo modo civdados)
+def gerar_dados_civ():      # redige, em lote (sonnet, sem ferramentas), resumo + tabelas comparativas + checklist de cada assunto dos itens 9–20, só a partir do texto da lei carregado e das resoluções
+    import tempfile, concurrent.futures as cf
+    ap = construir('civ')[0]; secs = [x for c in ap['caps'] for x in c['secs'] if x.get('merge') and num(x['titulo']) not in DADOS_CIV]
+    SIS = ('Você redige material de estudo de Direito Civil para concurso (TCDF/SEEC-DF), ESTRITAMENTE a partir dos textos de lei e das regras fornecidos. '
+           'É PROIBIDO inventar número, prazo, valor, artigo ou jurisprudência que não esteja nos textos fornecidos; cite só artigos fornecidos. Português do Brasil, conciso, sem markdown além de **negrito** em termos-chave. '
+           'Para cada assunto devolva: "resumo" (3 a 6 frases com a essência do assunto), "tabelas" (0 a 2 tabelas comparativas úteis, cada uma {"titulo","cab":[colunas],"linhas":[[células]]}, só se houver comparação real nos textos; senão []) e '
+           '"checklist" (6 a 8 itens curtos de fixação, cada um uma afirmação verdadeira e objetiva que o aluno deve saber). Responda SÓ com um JSON {"<número do assunto>": {"resumo":..., "tabelas":[...], "checklist":[...]}, ...}.')
+    def prompt(lote):
+        out = []
+        for x in lote:
+            arts = '\n'.join(f'{a["rot"]} · {a["sg"]}: ' + ' '.join(a['linhas'])[:1500] for a in x['artigos'][:6])
+            out.append(f'=== ASSUNTO {num(x["titulo"])} — {x["titulo"]}\nARTIGOS:\n{arts or "(texto da norma não carregado)"}\nREGRAS DAS QUESTÕES:\n' + '\n'.join('- ' + re.sub(r'==|~~|\*\*', '', y) for y in x['pontos'][:12]) + '\nPALAVRAS-CHAVE: ' + ', '.join(x['chaves']))
+        return '\n\n'.join(out)
+    def rodar(lote):
+        for tent in range(2):
+            try:
+                r = subprocess.run(['claude', '-p', '--model', 'sonnet', '--output-format', 'json', '--tools', '', '--system-prompt', SIS, '--no-session-persistence', '--disable-slash-commands'], input=prompt(lote), capture_output=True, text=True, cwd=tempfile.mkdtemp(prefix='civd_'), timeout=900, env=dict(os.environ, MAX_THINKING_TOKENS='0'))
+                t = json.loads(r.stdout)['result']; return json.loads(t[t.index('{'):t.rindex('}') + 1])
+            except Exception as e: err = e
+        print('falhou o lote', [num(x['titulo']) for x in lote], err); return {}
+    lotes = [secs[i:i + 3] for i in range(0, len(secs), 3)]; print(len(secs), 'assuntos em', len(lotes), 'lotes')
+    with cf.ThreadPoolExecutor(4) as ex:
+        for res in ex.map(rodar, lotes):
+            DADOS_CIV.update({k: v for k, v in res.items() if isinstance(v, dict) and v.get('resumo')})
+            json.dump(DADOS_CIV, open(DADOS_CIV_ARQ, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); print('gravados', len(DADOS_CIV))
 def construir(cod):
     global ORIGS, ORIG_N, BLOCO_PAG, PI_TIT, PI_NOTA, PII_SUB, PI_MD
     if cod == 'cp': return construir_cp()
@@ -392,6 +460,8 @@ def construir(cod):
         sec['nivel'] = None
         COB_ = COB_BLOCO if cod == 'dt' else {}
         if cod == 'civ' and num(rot) in COB_CIV: sec['anexo'] = COB_CIV[num(rot)]
+        elif cod == 'civ':      # itens 9 a 20: estrutura mesclada (resumo, tabelas comparativas, artigo por artigo com 2 questões, checklist) + padrão atual
+            sec['merge'] = True; dd = DADOS_CIV.get(num(rot), {}); sec['resumo'] = dd.get('resumo', ''); sec['tab_g'] = dd.get('tabelas', []); sec['checklist'] = dd.get('checklist', [])
         if num(rot) in COB_:      # conteúdo já está na Parte I (apostila de 04/09): aqui só estatística, nível e link
             sec.update(ext=COB_[num(rot)], lei=[], pontos=[], chaves=[], sem_texto=False); sec.pop('peg', None); sec.pop('macete', None)
         if sec['sem_texto'] and not sec.get('ext'): sec['aviso'] = 'Texto da norma não carregado na plataforma: o conteúdo abaixo vem das resoluções das questões. Confira o dispositivo na fonte oficial.'
@@ -423,6 +493,7 @@ def publicar(slug, arq, nome, titulo_botao, materia='D.Tributário'):
     else: a = re.sub(r',?\s*\n\];\n', lambda _m: ',\n' + bloco + '\n];\n', a, count=1)
     open(ap, 'w', encoding='utf-8').write(a); return kb
 ANTIGOS = ['apostilas/d-tributario/Direito_Tributario_itens_complementares.pdf', 'apostilas/d-tributario/Direito_e_Legislacao_Tributaria_apostila.pdf', 'apostilas/d-tributario-direito-tributario-04-09.pdf']      # botões que esta geração substitui
+if QUAL == 'civdados': gerar_dados_civ(); sys.exit(0)
 for cod in (['dt', 'lt'] if QUAL in ('todas', 'uni') else [QUAL]):
     ap, slug, arq = construir(cod)
     if cod == 'civ': ANTIGOS += ['apostilas/' + a + '.pdf' for a, _ in CIV_PDFS]
