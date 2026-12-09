@@ -49,6 +49,8 @@ function apedMdParaHtml(md){
   }
   return out.join('\n');
 }
+/* versão do formato do texto salvo: o que foi salvo por versões antigas do editor (sem a marca) não tem a formatação do PDF (sumário colorido, caixas, tabelas); é guardado à parte e o texto novo formatado é aberto */
+const APED_VER = '<!--aped3-->';
 function apedTemSalvo(a){ try{ return !!(a && a.url && localStorage.getItem('tcdf-apostila-ed:' + a.url.replace(/\.pdf$/i, '.md'))); }catch(_){ return false; } }
 function apedLocal(){ try{ return localStorage.getItem('tcdf-apostila-ed:' + APED.chave); }catch(_){ return null; } }
 function apedMsg(t){ const els = ['aped-msg', 'aped-msg-l'].map(id => document.getElementById(id)).filter(Boolean); els.forEach(el => { el.textContent = t; }); clearTimeout(apedMsg._t); apedMsg._t = setTimeout(() => { els.forEach(el => { el.textContent = ''; }); }, 4000); }
@@ -96,11 +98,14 @@ async function apostilaEditorAbrir(i){
   let res; try{ res = await fetch(APED.url); if(!res.ok) throw new Error(res.status); }catch(e){ alert('Não foi possível carregar o texto desta apostila para edição.'); return; }
   APED.original = apedMdParaHtml(await res.text());
   const nuvem = apedLocal() == null ? await apedNuvem('ler') : null; if(nuvem){ try{ localStorage.setItem('tcdf-apostila-ed:' + APED.chave, nuvem); }catch(_){} }
-  const salvo = apedLocal();
+  let salvo = apedLocal(), antigo = false;
+  if(salvo && !salvo.startsWith(APED_VER)){ antigo = true; try{ if(!localStorage.getItem('tcdf-apostila-ed-antigo:' + APED.chave)) localStorage.setItem('tcdf-apostila-ed-antigo:' + APED.chave, salvo); localStorage.removeItem('tcdf-apostila-ed:' + APED.chave); }catch(_){} salvo = null; }
+  else if(salvo) salvo = salvo.slice(APED_VER.length);
   const ajuda = cx.querySelector('.ap-pop-ajuda'); if(ajuda) ajuda.style.display = 'none';
   const ed = document.createElement('div'); ed.className = 'aped'; ed.innerHTML = apedBarra() + `<div class="aped-leit" hidden><span class="aped-grp"><button type="button" class="aped-bt aped-prim" data-aped="editar" title="Voltar a editar o texto">✏️ Editar texto</button></span><span id="aped-msg-l" class="aped-msg"></span><span class="aped-grp aped-dir"><button type="button" class="aped-bt" data-aped="pdf" title="Baixar o PDF do texto salvo">📄 PDF</button><button type="button" class="aped-bt" data-aped="imprimir" title="Imprimir">🖨 Imprimir</button><button type="button" class="aped-bt" data-aped="verpdf" title="Ver o PDF original">📕 PDF original</button></span></div><div class="aped-corpo" id="aped-corpo" contenteditable="true" spellcheck="false">${salvo || APED.original}</div>`;
   fr.replaceWith(ed); cx.classList.add('aped-on');
   APED.base = salvo || APED.original; APED.sujo = false;
+  if(antigo) apedMsg('A versão salva anterior (sem a formatação do PDF) foi trocada pelo texto novo formatado; a cópia antiga ficou guardada neste aparelho.');
   ed.querySelector('#aped-corpo').addEventListener('input', () => { APED.sujo = true; });
 }
 let apedSel = null;
@@ -133,9 +138,9 @@ async function apedAcao(el){
   if(a === 'buscar'){ const q = (document.querySelector('.aped-busca') || {}).value; if(!q) return; if(!window.find(q, false, false, true)) apedMsg('Não encontrado.'); return; }
   if(a === 'copiar'){ try{ await navigator.clipboard.writeText(c.innerText); apedMsg('Texto copiado.'); }catch(_){ apedMsg('Não foi possível copiar.'); } return; }
   if(a === 'salvar'){
-    try{ localStorage.setItem('tcdf-apostila-ed:' + APED.chave, c.innerHTML); }catch(_){ apedMsg('Não foi possível salvar neste aparelho.'); return; }
+    try{ localStorage.setItem('tcdf-apostila-ed:' + APED.chave, APED_VER + c.innerHTML); }catch(_){ apedMsg('Não foi possível salvar neste aparelho.'); return; }
     APED.base = c.innerHTML; APED.sujo = false; apedMsg('Salvo neste aparelho…');
-    const ok = await apedNuvem('gravar', c.innerHTML);
+    const ok = await apedNuvem('gravar', APED_VER + c.innerHTML);
     apedLeitura(true); apedMsg(ok ? 'Salvo no aparelho e na nuvem. Modo edição fechado.' : 'Salvo no aparelho (nuvem indisponível: entre com sua conta). Modo edição fechado.'); return;      // salvar sai do modo edição e mantém a apostila aberta
   }
   if(a === 'editar'){ apedLeitura(false); return; }
