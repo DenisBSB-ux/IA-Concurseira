@@ -7,12 +7,6 @@
 - **[1. Domínio de tópicos atuais e relevantes acerca da realidade étnica, social, histórica, geográfica, cultural, política e econômica do Distrito Federal e](#1-domínio-de-tópicos-atuais-e-relevantes-acerca-da-realidade-étnica-social-histórica-geográfica-cultural-política-e-econômica-do-distrito-federal-e)**
   - 🔴 [1 Domínio de tópicos atuais e relevantes acerca da realidade étnica, social, histórica, geográfica, cultural, política e econômica do Distrito Federal e](#1-domínio-de-tópicos-atuais-e-relevantes-acerca-da-realidade-étnica-social-histórica-geográfica-cultural-política-e-econômica-do-distrito-federal-e) · 199 · ▲49
 
-## Assuntos mais cobrados
-
-| Assunto | Qtd | ▲ 2024–26 | Banca: ano (quantidade) |
-|---|---|---|---|
-| 🔴 1 Domínio de tópicos atuais e relevantes acerca da realidade étnica, social, histórica, geográfica, cultural,  | 199 | 49 | CEBRASPE: 2025 (20), 2021 (19), 2023 (5) +3; Elaboração própria: s/d (36), 2023 (1); QUADRIX, SEE: 2022 (11), 2025 (2), 2021 (1); +36 bancas |
-
 ## 1. Domínio de tópicos atuais e relevantes acerca da realidade étnica, social, histórica, geográfica, cultural, política e econômica do Distrito Federal e
 
 ### 1 Domínio de tópicos atuais e relevantes acerca da realidade étnica, social, histórica, geográfica, cultural, política e econômica do Distrito Federal e

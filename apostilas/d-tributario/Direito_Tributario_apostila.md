@@ -89,33 +89,6 @@
 - **[28. Informações fiscais e sigilo fiscal](#28-informações-fiscais-e-sigilo-fiscal)**
   - ⚪ [28 Informações fiscais e sigilo fiscal](#28-informações-fiscais-e-sigilo-fiscal) · Questões Inéditas
 
-## Assuntos mais cobrados
-
-| Assunto | Qtd | ▲ 2024–26 | Banca: ano (quantidade) |
-|---|---|---|---|
-| 🔴 3.2 Limitações constitucionais do poder de tributar | 84 | 43 | CEBRASPE: 2024 (21), 2025 (13), 2022 (10) +7; IADES: 2023 (1); Elaboração própria: 2026 (1) |
-| 🔴 11 Obrigação tributária principal e acessória | 60 | 23 | CEBRASPE: 2022 (17), 2024 (14), 2021 (13) +3 |
-| 🔴 3.3 Competência tributária | 59 | 33 | CEBRASPE: 2024 (17), 2023 (10), 2026 (9) +6; IADES: 2023 (2) |
-| 🟡 15 Responsabilidade tributária | 56 | 31 | CEBRASPE: 2025 (11), 2024 (11), 2021 (10) +3 |
-| 🟡 4.6.2 Impostos de competência da União, dos estados, do Distrito Federal e dos municípios: fato gerador, base  | 48 | 24 | CEBRASPE: 2024 (11), 2023 (9), 2022 (8) +4; Elaboração própria: 2026 (1) |
-| 🟡 23 Extinção do crédito tributário | 46 | 30 | CEBRASPE: 2026 (14), 2025 (9), 2021 (8) +3; Estratégia Concursos: 2026 (1) |
-| 🟡 3.1 Princípios | 45 | 25 | CEBRASPE: 2023 (20), 2024 (12), 2026 (7) +1; Elaboração própria: 2026 (1) |
-| 🟡 4.2 Tributos | 42 | 30 | CEBRASPE: 2024 (18), 2023 (8), 2026 (7) +2; IADES: 2013 (1), 2023 (1); Elaboração própria: 2026 (1) |
-| 🟡 5 Taxas e Contribuição de Melhoria: conceito | 32 | 12 | CEBRASPE: 2023 (8), 2024 (5), 2025 (4) +6; IADES: 2013 (1) |
-| 🟢 21 Suspensão da exigibilidade do crédito tributário | 29 | 18 | CEBRASPE: 2026 (7), 2025 (7), 2024 (4) +3 |
-| 🟢 26.1 Fiscalização | 27 | 16 | CEBRASPE: 2025 (9), 2021 (5), 2026 (4) +3 |
-| 🟢 4.3 Espécies de tributos | 27 | 10 | CEBRASPE: 2023 (11), 2025 (5), 2026 (3) +5; IADES: 2024 (1) |
-| 🟢 20.2 Modalidades de lançamento | 22 | 10 | CEBRASPE: 2024 (6), 2023 (5), 2022 (5) +3 |
-| 🟢 22 Exclusão do crédito tributário | 16 | 7 | CEBRASPE: 2023 (4), 2022 (4), 2025 (3) +3 |
-| 🟢 25 Garantias e privilégios do crédito tributário | 16 | 12 | CEBRASPE: 2026 (5), 2025 (4), 2024 (3) +3 |
-| 🟢 3.4 Repartição das Receitas Tributárias | 15 | 6 | CEBRASPE: 2023 (5), 2026 (4), 2025 (2) +4 |
-| 🟢 10 Interpretação e integração da legislação tributária | 14 | 4 | CEBRASPE: 2023 (6), 2022 (3), 2024 (2) +3 |
-| 🟢 13.2 Capacidade tributária | 13 | 6 | CEBRASPE: 2024 (3), 2022 (3), 2021 (3) +3 |
-| 🟢 27.1 Certidões negativas | 9 | 6 | CEBRASPE: 2025 (3), 2024 (2), 2022 (2) +2 |
-| 🟢 8 Vigência da legislação tributária | 7 | 4 | CEBRASPE: 2026 (2), 2025 (2), 2023 (2) +1 |
-| 🟢 14 Domicílio tributário | 5 | 3 | CEBRASPE: 2025 (3), 2022 (1), 2021 (1) |
-| 🟢 20.3 Hipóteses de alteração do lançamento | 4 | 1 | CEBRASPE: 2023 (2), 2026 (1), 2021 (1) |
-
 ## 2. Receitas públicas
 
 ### 2.1 Receitas tributárias

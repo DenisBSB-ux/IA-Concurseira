@@ -14,17 +14,6 @@
   - 🟡 [3.1–3.2 Previdência complementar (LC 108 e LC 109/2001)](#3132-previdência-complementar-lc-108-e-lc-1092001) · 48 · ▲37
   - 🟢 [3.3 Previdência complementar do DF (LCDF nº 932/2017)](#33-previdência-complementar-do-df-lcdf-nº-9322017) · 19
 
-## Assuntos mais cobrados
-
-| Assunto | Qtd | ▲ 2024–26 | Banca: ano (quantidade) |
-|---|---|---|---|
-| 🔴 1.3–1.4 RGPS (CF art. 201; Leis 8.212 e 8.213) | 74 | 72 | CEBRASPE: 2025 (50), 2026 (12); Estratégia Concursos: 2026 (5), 2023 (2); Gran Cursos Online: 2026 (4); +1 bancas |
-| 🟡 3.1–3.2 Previdência complementar (LC 108 e LC 109/2001) | 48 | 37 | CEBRASPE: 2025 (30), 2026 (4), 2023 (4); Elaboração própria: s/d (6); AprovaLegis: 2026 (1); +3 bancas |
-| 🟢 1.5 RPPS (CF art. 40; Lei 9.717/1998) | 28 | 26 | CEBRASPE: 2025 (13), 2026 (8); AprovaLegis: 2026 (3); Gran Cursos Online: 2026 (2); +1 bancas |
-| 🟢 2.1 RPPS/DF (LCDF nº 769/2008) | 40 | 3 | Elaboração própria: s/d (22); CEBRASPE: 2014 (4), 2023 (3), 2021 (2); Gran Cursos Online: 2026 (3); +3 bancas |
-| 🟢 1.1–1.2 Seguridade social: origem, conceito e princípios | 24 | 22 | CEBRASPE: 2025 (14), 2026 (5); Gran Cursos Online: 2026 (2); Estratégia Concursos: 2023 (2); +1 bancas |
-| 🟢 3.3 Previdência complementar do DF (LCDF nº 932/2017) | 19 | — | Elaboração própria: s/d (17); Estratégia Concursos: 2023 (2) |
-
 ## 1. Seguridade social: origem, conceito e princípios
 
 ### 1.1–1.2 Seguridade social: origem, conceito e princípios

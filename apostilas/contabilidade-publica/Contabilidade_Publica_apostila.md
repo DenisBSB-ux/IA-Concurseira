@@ -55,45 +55,6 @@
 - **[15. Suprimento de Fundos](#15-suprimento-de-fundos)**
   - 🟢 [15 Suprimento de Fundos](#15-suprimento-de-fundos) · 13 · ▲13
 
-## Assuntos mais cobrados
-
-| Assunto | Qtd | ▲ 2024–26 | Banca: ano (quantidade) |
-|---|---|---|---|
-| 🔴 11.1 Demonstrações contábeis: Balanço orçamentário | 68 | 67 | CEBRASPE: 2025 (26), 2024 (21), 2026 (20); Elaboração própria: 2010 (1) |
-| 🔴 5 Receita e Despesa sob o enfoque patrimonial | 55 | 55 | CEBRASPE: 2025 (34), 2026 (21) |
-| 🔴 6.3 Mensuração de ativos: Reavaliação e redução ao valor recuperável | 47 | 47 | CEBRASPE: 2025 (24), 2026 (20), 2024 (3) |
-| 🔴 1 Conceituação, objeto e campo de aplicação | 52 | 52 | CEBRASPE: 2026 (24), 2025 (16); FGV: 2026 (12) |
-| 🔴 7.2 Mensuração de passivos: Passivos Contingentes | 49 | 44 | CEBRASPE: 2025 (22), 2026 (20), 2022 (1); FGV: 2024 (2), 2023 (2), 2022 (2) |
-| 🟡 10 Plano de contas aplicado ao setor público | 45 | 45 | CEBRASPE: 2025 (25), 2026 (20) |
-| 🟡 6.2 Mensuração de ativos: Ativo Intangível | 42 | 42 | CEBRASPE: 2025 (22), 2026 (20) |
-| 🟡 11.4 Demonstrações contábeis: Balanço patrimonial | 41 | 41 | CEBRASPE: 2024 (16), 2025 (14), 2026 (11) |
-| 🟡 13.1 Receita e Despesa pública: conceito, etapas, estágios e categorias econômicas | 44 | 44 | CEBRASPE: 2026 (30); Gran Cursos Online: 2026 (7); AprovaLegis: 2026 (4); +1 bancas |
-| 🟡 11.2 Demonstrações contábeis: Balanço Financeiro | 37 | 37 | CEBRASPE: 2025 (16), 2024 (13), 2026 (7); Gran Cursos Online: 2026 (1) |
-| 🟡 6.4 Mensuração de ativos: Depreciação, amortização e exaustão | 36 | 36 | CEBRASPE: 2026 (18), 2025 (18) |
-| 🟡 4.2 Variações Patrimoniais: Quantitativas | 34 | 34 | CEBRASPE: 2025 (18), 2026 (16) |
-| 🟡 11.5 Demonstrações contábeis: Demonstração de fluxos de caixa | 28 | 28 | CEBRASPE: 2026 (14), 2025 (11), 2024 (3) |
-| 🟡 6.1 Mensuração de ativos: Ativo Imobilizado | 33 | 20 | CEBRASPE: 2026 (6), 2025 (3), 2024 (3) +2; FGV: 2022 (6), 2024 (5), 2025 (2) +2 |
-| 🟡 11.3 Demonstrações contábeis: Demonstração das variações patrimoniais | 30 | 30 | CEBRASPE: 2026 (11), 2025 (5), 2024 (4); FGV: 2025 (5), 2026 (3); Instituto ACCESS: 2026 (1), 2025 (1) |
-| 🟢 9.1 Sistema de custos: Classificação e nomenclatura de custos | 21 | 21 | CEBRASPE: 2025 (12), 2026 (6), 2024 (3) |
-| 🟢 9.3 Sistema de custos: Ambiente da informação de custos | 19 | 19 | CEBRASPE: 2025 (8), 2024 (6), 2026 (5) |
-| 🟢 14 Execução orçamentária e financeira | 17 | 17 | CEBRASPE: 2026 (16); Estratégia Concursos: 2026 (1) |
-| 🟢 4.1 Variações Patrimoniais: Qualitativas | 15 | 15 | CEBRASPE: 2026 (11), 2025 (4) |
-| 🟢 11.8 Demonstrações contábeis: Consolidação | 15 | 15 | CEBRASPE: 2026 (10), 2025 (3), 2024 (2) |
-| 🟢 3.1 Patrimônio Público: Ativo | 13 | 13 | CEBRASPE: 2026 (8), 2025 (5) |
-| 🟢 7.1 Mensuração de passivos: Provisões | 13 | 13 | CEBRASPE: 2025 (7), 2026 (6) |
-| 🟢 3.2 Patrimônio Público: Passivo | 12 | 12 | CEBRASPE: 2026 (7), 2025 (5) |
-| 🟢 11.6 Demonstrações contábeis: Demonstração das Mutações do Patrimônio Líquido | 12 | 12 | CEBRASPE: 2025 (9), 2024 (3) |
-| 🟢 15 Suprimento de Fundos | 13 | 13 | CEBRASPE: 2026 (8); Gran Cursos Online: 2026 (4); AprovaLegis: 2026 (1) |
-| 🟢 11.7 Demonstrações contábeis: Notas explicativas | 11 | 11 | CEBRASPE: 2026 (3), 2024 (3), 2025 (1); FGV: 2025 (3), 2026 (1) |
-| 🟢 9.4 Sistema de custos: Características da informação de custos | 7 | 7 | CEBRASPE: 2026 (3), 2025 (3), 2024 (1) |
-| 🟢 9.2 Sistema de custos: Aspectos legais | 5 | 5 | CEBRASPE: 2026 (5) |
-| 🟢 12 Transações no setor público | 4 | 4 | CEBRASPE: 2026 (4) |
-| 🟢 2 Princípios e Normas de Contabilidade sob a perspectiva do Setor Público (NBCASP, NBC TSP — Estrutura Conceit | 3 | 3 | CEBRASPE: 2025 (2), 2026 (1) |
-| 🟢 3.3 Patrimônio Público: Saldo Patrimonial | 3 | 3 | CEBRASPE: 2026 (2), 2025 (1) |
-| 🟢 9.5 Sistema de custos: Terminologia de custos | 3 | 3 | CEBRASPE: 2026 (2), 2024 (1) |
-| 🟢 4.4 Variações Patrimoniais: Resultado patrimonial | 2 | 2 | CEBRASPE: 2026 (1), 2025 (1) |
-| 🟢 4.3 Variações Patrimoniais: Realização da variação patrimonial | 2 | 2 | FGV: 2026 (2) |
-
 ## 1. Conceituação, objeto e campo de aplicação
 
 ### 1 Conceituação, objeto e campo de aplicação

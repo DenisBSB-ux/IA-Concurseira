@@ -37,27 +37,6 @@
 - **[16. Prazos Regimentais](#16-prazos-regimentais)**
   - 🟢 [16 Prazos Regimentais](#16-prazos-regimentais) · 4
 
-## Assuntos mais cobrados
-
-| Assunto | Qtd | ▲ 2024–26 | Banca: ano (quantidade) |
-|---|---|---|---|
-| 🔴 1 Composição, Conselheiros e Auditores | 46 | 19 | Elaboração própria: s/d (14), 2026 (4); CEBRASPE, Procurador do MP de Contas: 2024 (15); CEBRASPE, Conselheiro: 2021 (10); +1 bancas |
-| 🟡 2 Competência e Atribuições do TCDF | 28 | 10 | Elaboração própria: s/d (8), 2026 (2); CEBRASPE, Conselheiro: 2021 (5); CEBRASPE, Auditor de Controle Externo: 2021 (3), 2023 (1), 2002 (1); +4 bancas |
-| 🟡 11 Competências da Cúpula Diretiva | 24 | 12 | CEBRASPE, Procurador do MP de Contas: 2024 (10); Elaboração própria: s/d (8), 2026 (2); CEBRASPE, Conselheiro: 2021 (3); +1 bancas |
-| 🟢 3 Ministério Público de Contas (MP/TCDF) | 15 | 9 | CEBRASPE, Procurador do MP de Contas: 2024 (7); Elaboração própria: s/d (4), 2026 (2); CEBRASPE, Auditor de Controle Externo: 2014 (1), 2023 (1) |
-| 🟢 10 Plenário e Eleições | 16 | 7 | Elaboração própria: s/d (6), 2026 (3); CEBRASPE, Procurador do MP de Contas: 2024 (4); CEBRASPE, Conselheiro: 2021 (3) |
-| 🟢 13 Discussão, Votação e Decisões | 13 | 12 | CEBRASPE, Procurador do MP de Contas: 2024 (9); Elaboração própria: 2026 (3); CEBRASPE, Auditor de Controle Externo: 2021 (1) |
-| 🟢 4 Processo, Fiscalização e Sanções | 16 | 2 | Elaboração própria: s/d (10); CEBRASPE, Conselheiro: 2021 (3); CEBRASPE, Procurador do MP de Contas: 2024 (2); +1 bancas |
-| 🟢 6 Serviços Auxiliares e Servidores | 13 | 7 | Elaboração própria: s/d (4), 2026 (2); CEBRASPE, Procurador do MP de Contas: 2024 (5); CEBRASPE, Auditor de Controle Externo: 2021 (1), 2023 (1) |
-| 🟢 9 Processo Normativo e Jurisprudência | 10 | 4 | Elaboração própria: s/d (5), 2026 (1); CEBRASPE, Procurador do MP de Contas: 2024 (3); CEBRASPE, Conselheiro: 2021 (1) |
-| 🟢 12 Ordem dos Trabalhos e Sessões | 10 | 5 | Elaboração própria: s/d (5), 2026 (1); CEBRASPE, Procurador do MP de Contas: 2024 (4) |
-| 🟢 14 Recursos e Reconsideração | 8 | — | Elaboração própria: s/d (8) |
-| 🟢 5 Composição, organização e eleição dos dirigentes | 6 | 6 | Gran Cursos Online: 2026 (5); Estratégia Concursos: 2026 (1) |
-| 🟢 16 Prazos Regimentais | 4 | — | Elaboração própria: s/d (4) |
-| 🟢 7 Conselheiros: vedações, ausências e impedimentos | 3 | 3 | Gran Cursos Online: 2026 (2); Estratégia Concursos: 2026 (1) |
-| 🟢 15 Impedimento e Suspeição | 2 | — | Elaboração própria: s/d (2) |
-| 🟢 8 Comunicação das decisões | 1 | 1 | Gran Cursos Online: 2026 (1) |
-
 ## 1. Composição, Conselheiros e Auditores
 
 ### 1 Composição, Conselheiros e Auditores

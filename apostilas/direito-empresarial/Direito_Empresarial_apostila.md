@@ -39,26 +39,6 @@
 - **[6. O comércio eletrônico](#6-o-comércio-eletrônico)**
   - ⚪ [6 O comércio eletrônico](#6-o-comércio-eletrônico) · Questões Inéditas
 
-## Assuntos mais cobrados
-
-| Assunto | Qtd | ▲ 2024–26 | Banca: ano (quantidade) |
-|---|---|---|---|
-| 🔴 3.3 Sociedade anônima | 73 | 56 | CEBRASPE: 2026 (26), 2023 (17), 2025 (16) +1; Elaboração própria: 2026 (3); AprovaLegis: 2026 (1) |
-| 🟡 3.1.1 Sociedades simples e empresárias | 26 | 18 | CEBRASPE: 2026 (8), 2023 (8), 2025 (5) +1 |
-| 🟢 1.1.1 Conceito, caracterização, inscrição, capacidade | 24 | 18 | CEBRASPE: 2025 (9), 2026 (6), 2023 (6) +1 |
-| 🟢 3.5 Operações societárias | 15 | 11 | CEBRASPE: 2025 (7), 2023 (4), 2024 (3) +1 |
-| 🟢 3.1 Conceito de sociedades | 11 | 10 | CEBRASPE: 2026 (5), 2024 (4), 2025 (1) +1 |
-| 🟢 3.2 Sociedade limitada | 11 | 7 | CEBRASPE: 2023 (4), 2024 (3), 2026 (2) +1 |
-| 🟢 3.4 Lei Federal nº 6.404/1976 e suas alterações | 9 | 6 | CEBRASPE: 2025 (4), 2023 (3), 2024 (1) +1 |
-| 🟢 3.6 Dissolução e liquidação de sociedades | 9 | 5 | CEBRASPE: 2023 (4), 2026 (3), 2025 (1) +1 |
-| 🟢 2.6 Protesto | 9 | 7 | CEBRASPE: 2025 (7), 2023 (2) |
-| 🟢 2.1 Classificação dos títulos de crédito | 7 | 5 | CEBRASPE: 2024 (3), 2023 (2), 2026 (1) +1 |
-| 🟢 2.2 Letra de câmbio | 3 | 3 | CEBRASPE: 2024 (3) |
-| 🟢 2.3 Nota promissória | 1 | 1 | CEBRASPE: 2025 (1) |
-| 🟢 2.5 Duplicata | 1 | 1 | CEBRASPE: 2025 (1) |
-| 🟢 4.2 Compra e venda mercantil | 1 | 1 | CEBRASPE: 2026 (1) |
-| 🟢 4.4.1 Alienação fiduciária em garantia, arrendamento mercantil (leasing), faturização (factoring) | 1 | — | CEBRASPE: 2023 (1) |
-
 ## 1. Direito empresarial
 
 ### 1.1 Empresário

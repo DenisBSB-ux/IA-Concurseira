@@ -11,16 +11,6 @@
   - 🔴 [1.4 Presidente, vice-presidente, conselheiros, auditores e MP](#14-presidente-vice-presidente-conselheiros-auditores-e-mp) · 84 · ▲42
   - 🟢 [1.5 Serviços auxiliares do TCDF](#15-serviços-auxiliares-do-tcdf) · 18 · ▲5
 
-## Assuntos mais cobrados
-
-| Assunto | Qtd | ▲ 2024–26 | Banca: ano (quantidade) |
-|---|---|---|---|
-| 🔴 1.1 Natureza, competência e jurisdição | 98 | 26 | Elaboração própria: s/d (35), 1994 (14); CEBRASPE: 2021 (8), 2002 (6), 2023 (3) +3; Gran Cursos Online: 2026 (12); +5 bancas |
-| 🔴 1.4 Presidente, vice-presidente, conselheiros, auditores e MP | 84 | 42 | Elaboração própria: 2026 (37), 1994 (12), s/d (4); CEBRASPE: 2002 (11), 2014 (6), 2021 (4) +1; CEBRASPE, Auditor de Controle Externo: 2024 (3); +2 bancas |
-| 🟢 1.2 Composição | 18 | 5 | CEBRASPE: 2002 (3), 2021 (2), 2014 (2) +1; Elaboração própria: 1994 (2), 2026 (2), s/d (1); Gran Cursos Online: 2026 (1); +3 bancas |
-| 🟢 1.5 Serviços auxiliares do TCDF | 18 | 5 | Elaboração própria: 1994 (4), s/d (3), 2026 (3); CEBRASPE: 2014 (4), 2023 (1), 2021 (1); CEBRASPE, Auditor de Controle Externo: 2024 (2) |
-| 🟢 1.3 Plenário e câmaras | 7 | 3 | CEBRASPE: 2023 (2), 2014 (1); CEBRASPE, Auditor de Controle Externo: 2024 (2); CEBRASPE, Procurador do Ministério Público de Contas: 2024 (1); +1 bancas |
-
 ## 1. Natureza, competência e jurisdição
 
 ### 1.1 Natureza, competência e jurisdição

@@ -64,24 +64,6 @@
   - ⚪ [22.3 Decreto Distrital nº 26.529/2006 e Portaria SEF nº 210/2006 (Livro Fiscal Eletrônico)](#223-decreto-distrital-nº-265292006-e-portaria-sef-nº-2102006-livro-fiscal-eletrônico) · Questões Inéditas
   - ⚪ [22.4 Lei Federal nº 9.784/1999 e suas alterações, aplicável no Distrito Federal por força da Lei Distrital nº 2.834/2001 e suas alterações](#224-lei-federal-nº-97841999-e-suas-alterações-aplicável-no-distrito-federal-por-força-da-lei-distrital-nº-28342001-e-suas-alterações) · Questões Inéditas
 
-## Assuntos mais cobrados
-
-| Assunto | Qtd | ▲ 2024–26 | Ano (quantidade) |
-|---|---|---|---|
-| 🔴 21 Lei Complementar Federal nº 123/2006 | 37 | 26 | 2024 (16), 2023 (11), 2025 (7) +1 |
-| 🔴 4.3 Lei Distrital nº 5.005/2012 e suas alterações (Regime Especial de tributação do ICMS nas operações realiza | 29 | 10 | 2022 (10), 2024 (5), 2023 (5) +3 |
-| 🔴 4.1 Lei Distrital nº 1.254/1996 e suas alterações (Lei do ICMS no DF) | 28 | 9 | 2022 (8), 2021 (8), 2024 (5) +3 |
-| 🟡 5.1 Lei Complementar Federal nº 116/2003 e suas alterações (Lei do ISS) | 17 | 14 | 2025 (8), 2026 (3), 2023 (3) +1 |
-| 🟡 6.1 Decreto Distrital nº 28.445/2007 (regulamenta o Imposto sobre a Propriedade Predial e Territorial Urbana - | 17 | 7 | 2022 (7), 2024 (5), 2021 (3) +1 |
-| 🟡 9.1 Lei Distrital nº 3.830/2006 e suas alterações (Lei do ITBI) | 13 | 6 | 2024 (5), 2021 (4), 2022 (3) +1 |
-| 🟢 8.1 Lei Distrital nº 3.804/2006 e suas alterações (Lei do ITCD) | 12 | 6 | 2025 (3), 2021 (3), 2026 (2) +3 |
-| 🟢 5.6 Decreto Distrital nº 25.508/2005 (regulamenta o Imposto sobre Serviços de qualquer natureza - ISS) | 10 | 4 | 2024 (4), 2023 (3), 2021 (2) +1 |
-| 🟢 7.1 Lei Federal nº 7.431/1985 (institui no Distrito Federal, o imposto sobre a propriedade de veículos automot | 3 | 2 | 2026 (1), 2025 (1), 2023 (1) |
-| 🟢 4.2 Lei Kandir (Lei Federal nº 87/1996 e suas alterações) | 2 | 1 | 2023 (1), 2024 (1) |
-| 🟢 15 Lei Complementar Federal nº 24/1975 | 2 | 2 | 2024 (2) |
-| 🟢 5.5 Decreto-Lei nº 82/1966 e suas alterações aplicável por força Art. 70, inciso II, da Lei Complementar Distr | 1 | 1 | 2024 (1) |
-| 🟢 16 Lei Complementar Federal nº 160/2017 | 1 | 1 | 2025 (1) |
-
 ## 1. Legislação tributária básica do Distrito Federal
 
 ### 1.1 Lei Orgânica do Distrito Federal (Título IV - Da Tributação e do Orçamento do Distrito Federal)

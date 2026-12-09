@@ -441,7 +441,7 @@ def construir_cp():       # Contabilidade Pública: conteúdo autoral de tools/a
     todas = [x for c in caps.values() for x in c['secs']]; leg = niveis(todas)
     for k, x in enumerate(todas): x['id'] = f'scp{k}'
     for c in caps.values(): c['id'] = f'ccp{c["n"]}'
-    rank = sorted([x for x in todas if x['reais']], key=lambda x: -x['score'])
+    rank = []      # sem páginas de ranking "Assuntos mais cobrados" em nenhuma apostila (usuário, 09/12/2026)
     intro = ['Organizada pelos itens e subitens do edital de **Contabilidade Pública** (SEEC-DF 2019). Cada assunto traz o **resumo** da norma, tabelas de consulta, **palavras-chave**, os **pontos mais cobrados (★)**, a **pegadinha**, o **macete** e a estatística **Banca / ano / quantidade** das questões de prova real.']
     fontes = ['MCASP (Manual de Contabilidade Aplicada ao Setor Público), STN/Tesouro Transparente; NBC TSP (Estrutura Conceitual, 01, 03, 07, 08, 11, 12 e demais), CFC; Lei 4.320/1964 e LRF (LC 101/2000), Planalto.',
               f'Conferência em {HJ}: MCASP 11ª edição (Portaria Conjunta STN/SOF 26/2024, Parte I aplicada desde 1/1/2025) confirmada em fonte oficial; não foi possível confirmar se há edição mais nova. NBC TSP 34 (custos, em vigor desde 1/1/2024), conforme CFC.',
@@ -564,7 +564,7 @@ def construir(cod):
     todas = [x for c in caps.values() for x in c['secs']]; leg = niveis(todas)
     for k, x in enumerate(todas): x['id'] = f's{cod}{k}'
     for c in caps.values(): c['id'] = f'c{cod}{c["n"]}'
-    rank = [] if cod == 'civ' else sorted([x for x in todas if x['reais']], key=lambda x: -x['score'])      # Direito Civil: sem páginas de ranking (usuário, 09/12/2026)
+    rank = []      # sem páginas de ranking "Assuntos mais cobrados" em nenhuma apostila (usuário, 09/12/2026)
     return dict(anexo=(cod == 'civ' or cod in GERAL), site=('Direito Civil' if cod == 'civ' else MATERIA_SITE), nome=nome, materia=mat, sub=sub, intro=intro, rank=rank, leg=leg, caps=[caps[k] for k in sorted(caps)], fontes=FONTES_BASE[:1] + ['Resoluções das questões da lista de D.Tributário classificadas nos itens da Legislação Tributária do edital (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete).'] * (cod == 'lt') + ([f'Resoluções das questões da lista de Direito Civil (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete). Conferência em {HOJE.strftime("%d/%m/%Y")}: o texto do Código Civil carregado é o consolidado vigente (Normas.leg.br, Senado); a reforma do Código Civil (PL 4/2025) segue em tramitação no Senado e **não está em vigor**; não encontrei alteração recente da LINDB. Confira sempre o texto vigente no Planalto antes da prova.'] if cod == 'civ' else FONTES_BASE[1:] * (cod != 'lt')) + (['Texto consolidado dos tributos distritais: SINJ-DF (sinj.df.gov.br), sem as redações revogadas.'] if cod == 'lt' else ['Código Civil (Lei 10.406/2002), LINDB (Decreto-Lei 4.657/1942) e demais normas do edital, texto consolidado (Planalto e Senado).'] if cod == 'civ' else ['Código Tributário Nacional (Lei 5.172/1966) e Constituição Federal, texto consolidado (Planalto e Senado).'])), slug, arq
 def niveis(todas):         # nível 1/2/3 pela amplitude (mín–máx) da pontuação, em 3 faixas iguais (banca-alvo = 1 ponto; demais = 0,5)
     com = [x for x in todas if x['reais'] > 0]      # inéditas não contam: item só com inéditas fica cinza e fora da amplitude
