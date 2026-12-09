@@ -88,8 +88,6 @@
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.1%20Lei%20Org%C3%A2nica%20do%20Distrito%20Federal%20%28T%C3%ADtulo%20IV%20-%20Da%20Tributa%C3%A7%C3%A3o%20e%20do%20Or%C3%A7amento%20do%20Distrito%20Federal%29)
 
-**Palavras-chave:** contribuição previdenciária · noventa dias · contribuição · iluminação pública · fatura de consumo de energia elétrica · taxas · base de cálculo própria de impostos · específicos e divisíveis
-
 **Resumo teórico**
 
 O Título IV da Lei Orgânica do DF trata da tributação e do orçamento. O DF pode instituir contribuição de iluminação pública e cobrá-la na fatura de energia elétrica. As taxas só podem incidir sobre serviços específicos e divisíveis e não podem ter base de cálculo própria de impostos. A cobrança de tributo exige respeito à anterioridade (exercício financeiro) e aos noventa dias. Isenções, anistias e benefícios fiscais dependem de lei específica e são vedados a empresas que explorem trabalho de crianças e adolescentes em desacordo com a Constituição. Na regra do ICMS, a isenção ou não incidência, salvo determinação em contrário, não gera crédito para as operações seguintes e anula o das anteriores.
@@ -229,6 +227,8 @@ IV - terá suas alíquotas máximas fixadas pelo Senado Federal;
 
 > **Como já foi cobrado (questão inédita):** Quando a isenção ou a não incidência do imposto sobre operações relativas à circulação de mercadorias e prestações de serviços de transporte interestadual e intermunicipal e de comunicação não houver determinação em contrário da legislação, ela implicará crédito para compensação com o montante devido nas operações seguintes e preservará o crédito das operações anteriores. **Gabarito:** Errado. **Justificativa:** Salvo determinação em contrário, isenção ou não incidência do ICMS não gera crédito para as operações seguintes e anula o crédito das anteriores, e não preserva o crédito.
 
+**Palavras-chave:** contribuição previdenciária · noventa dias · contribuição · iluminação pública · fatura de consumo de energia elétrica · taxas · base de cálculo própria de impostos · específicos e divisíveis
+
 **O que a banca cobra**
 
 - ★ Compete ao DF instituir contribuição de iluminação pública, podendo cobrá-la na fatura de energia elétrica.
@@ -261,8 +261,6 @@ IV - terá suas alíquotas máximas fixadas pelo Senado Federal;
 ### 2.1 Decreto-Lei nº 82/1966 (regula o Sistema Tributário do Distrito Federal)
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.1%20Decreto-Lei%20n%C2%BA%2082%2F1966%20%28regula%20o%20Sistema%20Tribut%C3%A1rio%20do%20Distrito%20Federal%29)
-
-**Palavras-chave:** obrigação principal · fato gerador · penalidade pecuniária · obrigação acessória · penalidade · consulta · sistema tributário do distrito federal · imposto predial e territorial urbano
 
 **Resumo teórico**
 
@@ -412,6 +410,8 @@ Parágrafo único. A ==consulta== será formulada com objetividade e clareza e s
 
 > **Como já foi cobrado (questão inédita):** Enquanto a matéria controvertida estiver pendente de solução de consulta, o contribuinte não pode ser compelido a cumprir obrigação tributária principal ou acessória; contudo, a resposta desfavorável o obriga ao recolhimento do tributo, se for o caso, apenas após o julgamento do recurso administrativo cabível. **Gabarito:** Errado. **Justificativa:** Pendente a consulta, o contribuinte não é compelido a cumprir a obrigação; a resposta desfavorável o obriga ao recolhimento após o julgamento do recurso.
 
+**Palavras-chave:** obrigação principal · fato gerador · penalidade pecuniária · obrigação acessória · penalidade · consulta · sistema tributário do distrito federal · imposto predial e territorial urbano
+
 **O que a banca cobra**
 
 - ★ O Sistema Tributário do DF inclui, entre os impostos, IPTU, imposto de transmissão, ICM e ISS.
@@ -444,8 +444,6 @@ Parágrafo único. A ==consulta== será formulada com objetividade e clareza e s
 ### 3 Processo Administrativo Fiscal Contencioso e Voluntário do Distrito Federal (Lei Distrital nº 4.567/2011 e Decreto nº 33.269/2011)
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Processo%20Administrativo%20Fiscal%20Contencioso%20e%20Volunt%C3%A1rio%20do%20Distrito%20Federal%20%28Lei%20Distrital%20n%C2%BA%204.567%2F2011%20e%20Decreto%20n%C2%BA%2033.269%2F2011%29)
-
-**Palavras-chave:** via postal · suspeição · jurisdição contenciosa · voluntária · motivação · devido processo legal · públicos · sigilo
 
 **Resumo teórico**
 
@@ -555,6 +553,8 @@ II – discordando, determinará a atuação do servidor ou autoridade.
 
 > **Como já foi cobrado (questão inédita):** O servidor ou autoridade que incorrer em impedimento ou suspeição deve declarar o fato e as razões no prazo de 2 dias contados da designação para atuar no procedimento ou do recebimento dos autos para relatório, voto, parecer, decisão ou julgamento. **Gabarito:** Certo. **Justificativa:** Impedimento ou suspeição deve ser declarado pelo servidor no prazo de 2 dias da designação ou do recebimento dos autos.
 
+**Palavras-chave:** via postal · suspeição · jurisdição contenciosa · voluntária · motivação · devido processo legal · públicos · sigilo
+
 **O que a banca cobra**
 
 - ★ PAF no DF tem jurisdição contenciosa ou voluntária e segue motivação, duração razoável e devido processo legal.
@@ -587,19 +587,6 @@ II – discordando, determinará a atuação do servidor ou autoridade.
 ### 4.1 Lei Distrital nº 1.254/1996 e suas alterações (Lei do ICMS no DF)
 
 🔴 **1º nível — cobrança alta** · 28 questões de prova real · ▲ 9 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.1%20Lei%20Distrital%20n%C2%BA%201.254%2F1996%20e%20suas%20altera%C3%A7%C3%B5es%20%28Lei%20do%20ICMS%20no%20DF%29)
-
-**Palavras-chave:** icms · lubrificantes · alíquota interestadual · base de cálculo · substituição tributária · consumidor final · alíquota interna · pessoa física
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2022 | 8 |
-| 2021 | 8 |
-| 2024 | 5 |
-| 2023 | 3 |
-| 2025 | 2 |
-| 2026 | 2 |
 
 **Resumo teórico**
 
@@ -797,6 +784,19 @@ III - sobre a entrada, no território do Estado destinatário, de petróleo, inc
 
 > **Pegadinha provável:** Tomar como fato gerador hipóteses de não incidência, como alienação fiduciária, salvados e ouro financeiro.
 
+**Palavras-chave:** icms · lubrificantes · alíquota interestadual · base de cálculo · substituição tributária · consumidor final · alíquota interna · pessoa física
+
+**Banca / ano / quantidade**
+
+| Ano | Quantidade |
+|---|---|
+| 2022 | 8 |
+| 2021 | 8 |
+| 2024 | 5 |
+| 2023 | 3 |
+| 2025 | 2 |
+| 2026 | 2 |
+
 **O que a banca cobra**
 
 - ★ Contribuinte do ICMS é quem realiza, com habitualidade ou em volume que caracterize intuito comercial, circulação de mercadoria ou transporte interestadual, intermunicipal e comunicação, mesmo iniciados no exterior.
@@ -829,15 +829,6 @@ III - sobre a entrada, no território do Estado destinatário, de petróleo, inc
 ### 4.2 Lei Kandir (Lei Federal nº 87/1996 e suas alterações)
 
 🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 1 de 2024–26 · 8 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.2%20Lei%20Kandir%20%28Lei%20Federal%20n%C2%BA%2087%2F1996%20e%20suas%20altera%C3%A7%C3%B5es%29)
-
-**Palavras-chave:** habitualidade · icms · estados e do distrito federal · lei kandir · competência · livros, jornais e periódicos · importação de mercadoria · entrada física
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2023 | 1 |
-| 2024 | 1 |
 
 **Resumo teórico**
 
@@ -987,6 +978,15 @@ b) onde se encontre o transportador, quando em situação irregular pela falta d
 
 > **Pegadinha provável:** O item II soa correto, mas esquece o volume que caracteriza intuito comercial e o importador sem habitualidade.
 
+**Palavras-chave:** habitualidade · icms · estados e do distrito federal · lei kandir · competência · livros, jornais e periódicos · importação de mercadoria · entrada física
+
+**Banca / ano / quantidade**
+
+| Ano | Quantidade |
+|---|---|
+| 2023 | 1 |
+| 2024 | 1 |
+
 **O que a banca cobra**
 
 - ★ A instituição do ICMS compete aos Estados e ao Distrito Federal, e não à União nem aos Municípios.
@@ -1017,19 +1017,6 @@ b) onde se encontre o transportador, quando em situação irregular pela falta d
 ### 4.3 Lei Distrital nº 5.005/2012 e suas alterações (Regime Especial de tributação do ICMS nas operações realizadas por contribuinte industrial, atacadista e distribuidor)
 
 🔴 **1º nível — cobrança alta** · 29 questões de prova real · ▲ 10 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.3%20Lei%20Distrital%20n%C2%BA%205.005%2F2012%20e%20suas%20altera%C3%A7%C3%B5es%20%28Regime%20Especial%20de%20tributa%C3%A7%C3%A3o%20do%20ICMS%20nas%20opera%C3%A7%C3%B5es%20realizadas%20por%20contribuinte%20industrial%2C%20atacadista%20e%20distribuidor%29)
-
-**Palavras-chave:** icms · iluminação pública · contribuições sociais · cofins · contribuição de intervenção no domínio econômico · fatura de consumo de energia elétrica · sistemas de monitoramento · contribuição de iluminação pública
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2022 | 10 |
-| 2024 | 5 |
-| 2023 | 5 |
-| 2025 | 4 |
-| 2021 | 4 |
-| 2026 | 1 |
 
 **Resumo teórico**
 
@@ -1216,6 +1203,19 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo cont
 
 > **Pegadinha provável:** Estender a regra a todo ouro: só o ouro financeiro ou cambial é exclusivo do IOF.
 
+**Palavras-chave:** icms · iluminação pública · contribuições sociais · cofins · contribuição de intervenção no domínio econômico · fatura de consumo de energia elétrica · sistemas de monitoramento · contribuição de iluminação pública
+
+**Banca / ano / quantidade**
+
+| Ano | Quantidade |
+|---|---|
+| 2022 | 10 |
+| 2024 | 5 |
+| 2023 | 5 |
+| 2025 | 4 |
+| 2021 | 4 |
+| 2026 | 1 |
+
 **O que a banca cobra**
 
 - ★ A União pode cobrar contribuição previdenciária de comissionado exclusivo e empregado público, que estão no regime geral, e não é vedado.
@@ -1248,8 +1248,6 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo cont
 ### 4.4 Decreto Distrital nº 18.955/1997 e seus anexos e suas alterações (Regulamento do ICMS - RICMS)
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.4%20Decreto%20Distrital%20n%C2%BA%2018.955%2F1997%20e%20seus%20anexos%20e%20suas%20altera%C3%A7%C3%B5es%20%28Regulamento%20do%20ICMS%20-%20RICMS%29)
-
-**Palavras-chave:** fato gerador · energia elétrica · petróleo · não incide · alimentação e bebidas · icms · estabelecimento · circulação de mercadorias
 
 **Resumo teórico**
 
@@ -1377,6 +1375,8 @@ XI – da entrada no território do Distrito Federal, procedente de outra unidad
 
 > **Como já foi cobrado (questão inédita):** Quando a mercadoria for fornecida ou o serviço prestado mediante bilhete, ficha, cartão ou assemelhado, considera-se ocorrido o fato gerador no momento da efetiva utilização do instrumento pelo usuário. **Gabarito:** Errado. **Justificativa:** Em bilhete, ficha ou cartão, o fato gerador ocorre no fornecimento do instrumento, não na efetiva utilização.
 
+**Palavras-chave:** fato gerador · energia elétrica · petróleo · não incide · alimentação e bebidas · icms · estabelecimento · circulação de mercadorias
+
 **O que a banca cobra**
 
 - ★ ICMS incide sobre fornecimento de alimentação e bebidas em qualquer estabelecimento, incluídos os serviços prestados, por ser operação com mercadoria.
@@ -1408,17 +1408,6 @@ XI – da entrada no território do Distrito Federal, procedente de outra unidad
 ### 5.1 Lei Complementar Federal nº 116/2003 e suas alterações (Lei do ISS)
 
 🟡 **2º nível — cobrança média** · 17 questões de prova real · ▲ 14 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.1%20Lei%20Complementar%20Federal%20n%C2%BA%20116%2F2003%20e%20suas%20altera%C3%A7%C3%B5es%20%28Lei%20do%20ISS%29)
-
-**Palavras-chave:** issqn · município · trabalhadores avulsos · exportações de serviços · execução de obra · estabelecimento do prestador · sede · base de cálculo
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2025 | 8 |
-| 2026 | 3 |
-| 2023 | 3 |
-| 2024 | 3 |
 
 **Resumo teórico**
 
@@ -1554,6 +1543,17 @@ II – demais serviços, 5% (cinco por cento). Art. 8o-A. A alíquota mínima do
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Com base na Lei Complementar n.º 116/2003, julgue o item a seguir, observando, no que couber, a jurisprudência do STF. A base de cálculo do ISS é o valor do serviço e, atualmente, a legislação estabelece apenas o patamar da alíquota máxima, que, no caso, corresponde a 5%, não havendo patamar mínimo do imposto. **Gabarito:** Errado. **Justificativa:** ISS tem alíquota máxima de 5% e também alíquota mínima de 2%; dizer que não há mínimo está errado.
 
+**Palavras-chave:** issqn · município · trabalhadores avulsos · exportações de serviços · execução de obra · estabelecimento do prestador · sede · base de cálculo
+
+**Banca / ano / quantidade**
+
+| Ano | Quantidade |
+|---|---|
+| 2025 | 8 |
+| 2026 | 3 |
+| 2023 | 3 |
+| 2024 | 3 |
+
 **O que a banca cobra**
 
 - ★ Fabricação por encomenda sujeita-se ao ISS apenas se o bem não for destinado a comercialização ou industrialização posterior; se for, incide ICMS, e não ISS sempre.
@@ -1585,8 +1585,6 @@ II – demais serviços, 5% (cinco por cento). Art. 8o-A. A alíquota mínima do
 ### 5.2 Lei Complementar Federal nº 157/2016
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.2%20Lei%20Complementar%20Federal%20n%C2%BA%20157%2F2016)
-
-**Palavras-chave:** alíquota mínima · alíquota mínima do iss · 7.02 e 7.05 · 16.01 · benefícios tributários · lei municipal · tomador · câmara municipal
 
 **Resumo teórico**
 
@@ -1777,6 +1775,8 @@ de julho de 2003.
 
 > **Pegadinha provável:** A eficácia dos dispositivos de alíquota mínima e improbidade fica diferida até o fim do prazo.
 
+**Palavras-chave:** alíquota mínima · alíquota mínima do iss · 7.02 e 7.05 · 16.01 · benefícios tributários · lei municipal · tomador · câmara municipal
+
 **O que a banca cobra**
 
 - ★ Alíquota mínima do ISS é 2%, vedados benefícios que reduzam a carga abaixo disso, ressalvados os subitens 7.02, 7.05 e 16.01.
@@ -1806,8 +1806,6 @@ de julho de 2003.
 ### 5.3 Lei Complementar Distrital nº 687/2003 e suas alterações
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.3%20Lei%20Complementar%20Distrital%20n%C2%BA%20687%2F2003%20e%20suas%20altera%C3%A7%C3%B5es)
-
-**Palavras-chave:** lei complementar federal · novas hipóteses de incidência · local da prestação · legislação distrital anterior · saneamento ambiental · locação de bens móveis · lista anexa · legislação tributária do iss
 
 **Resumo teórico**
 
@@ -1908,6 +1906,8 @@ II - imediatos, quanto aos demais dispositivos.
 
 > **Como já foi cobrado (questão inédita):** A norma distrital produz efeitos, quanto à instituição das novas hipóteses de incidência e à majoração de alíquotas, a partir de 1º de agosto de 2003, mesma data fixada para a definição dos locais da prestação que elejam o Distrito Federal como sujeito ativo. **Gabarito:** Errado. **Justificativa:** A produção de efeitos da instituição de novas hipóteses e majoração de alíquotas não coincide com a data do local da prestação; mesma data está errado.
 
+**Palavras-chave:** lei complementar federal · novas hipóteses de incidência · local da prestação · legislação distrital anterior · saneamento ambiental · locação de bens móveis · lista anexa · legislação tributária do iss
+
 **O que a banca cobra**
 
 - ★ No DF, aplicam-se as disposições da lei complementar federal que alterem o ISS, em especial novas hipóteses de incidência e não incidência.
@@ -1937,8 +1937,6 @@ II - imediatos, quanto aos demais dispositivos.
 ### 5.4 Lei Complementar Distrital nº 937/2017 e suas alterações
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.4%20Lei%20Complementar%20Distrital%20n%C2%BA%20937%2F2017%20e%20suas%20altera%C3%A7%C3%B5es)
-
-**Palavras-chave:** alíquota mínima · anexo único · estabelecimento prestador · restituição · local · lista de serviços · lei complementar federal nº 157/2016 · distrito federal
 
 **Resumo teórico**
 
@@ -2006,6 +2004,8 @@ VIII - da execução de decoração e jardinagem, do corte e poda de árvores, n
 
 > **Como já foi cobrado (questão inédita):** A lista de serviços sujeitos à incidência do ISS no Distrito Federal passou a vigorar na forma de anexo único à lei complementar distrital que incorporou as alterações promovidas pela Lei Complementar federal nº 157/2016 à Lei Complementar federal nº 116/2003. **Gabarito:** Certo. **Justificativa:** A lista de serviços do ISS no DF passou a anexo único da lei distrital, incorporando as alterações da LC 157/2016 à LC 116/2003.
 
+**Palavras-chave:** alíquota mínima · anexo único · estabelecimento prestador · restituição · local · lista de serviços · lei complementar federal nº 157/2016 · distrito federal
+
 **O que a banca cobra**
 
 - ★ A lista de serviços do ISS no DF passou a anexo único da lei distrital, incorporando as alterações da LC 157/2016 à LC 116/2003.
@@ -2035,14 +2035,6 @@ VIII - da execução de decoração e jardinagem, do corte e poda de árvores, n
 ### 5.5 Decreto-Lei nº 82/1966 e suas alterações aplicável por força Art. 70, inciso II, da Lei Complementar Distrital nº 4/1994 e suas alterações
 
 🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.5%20Decreto-Lei%20n%C2%BA%2082%2F1966%20e%20suas%20altera%C3%A7%C3%B5es%20aplic%C3%A1vel%20por%20for%C3%A7a%20Art.%2070%2C%20inciso%20II%2C%20da%20Lei%20Complementar%20Distrital%20n%C2%BA%204%2F1994%20e%20suas%20altera%C3%A7%C3%B5es)
-
-**Palavras-chave:** imposto sobre serviços · lista anexa · fornecimento de mercadorias · alíquota diferenciada · procedência · município vizinho · profissional autônomo · estabelecimento fixo
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2024 | 1 |
 
 **Resumo teórico**
 
@@ -2177,6 +2169,14 @@ XV - a execução, por administração, empreitada e subempreitada, de obras hid
 
 > **Como já foi cobrado (questão inédita):** Estão isentos do imposto os estabelecimentos de ensino de nível elementar, médio e superior, bem como as federações e clubes desportivos com sede no Distrito Federal pelas competições desportivas que realizarem. **Gabarito:** Certo. **Justificativa:** Estão isentos estabelecimentos de ensino elementar, médio e superior e federações e clubes desportivos sediados no DF pelas competições que realizarem.
 
+**Palavras-chave:** imposto sobre serviços · lista anexa · fornecimento de mercadorias · alíquota diferenciada · procedência · município vizinho · profissional autônomo · estabelecimento fixo
+
+**Banca / ano / quantidade**
+
+| Ano | Quantidade |
+|---|---|
+| 2024 | 1 |
+
 **O que a banca cobra**
 
 - ★ É vedado ao município estabelecer diferença tributária em razão de procedência ou destino dos serviços; alíquota maior para serviço de outro município é inválida.
@@ -2206,17 +2206,6 @@ XV - a execução, por administração, empreitada e subempreitada, de obras hid
 ### 5.6 Decreto Distrital nº 25.508/2005 (regulamenta o Imposto sobre Serviços de qualquer natureza - ISS)
 
 🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 4 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.6%20Decreto%20Distrital%20n%C2%BA%2025.508%2F2005%20%28regulamenta%20o%20Imposto%20sobre%20Servi%C3%A7os%20de%20qualquer%20natureza%20-%20ISS%29)
-
-**Palavras-chave:** lei complementar · issqn · exportações de serviços · transporte intramunicipal · pessoas · alíquotas máximas e mínimas · serviço proveniente do exterior · prestação
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2024 | 4 |
-| 2023 | 3 |
-| 2021 | 2 |
-| 2022 | 1 |
 
 **Resumo teórico**
 
@@ -2314,6 +2303,17 @@ Parágrafo único. Não se enquadram no disposto no inciso I os serviços desenv
 
 > **Pegadinha provável:** Exportação de serviços e emprego estão fora da incidência.
 
+**Palavras-chave:** lei complementar · issqn · exportações de serviços · transporte intramunicipal · pessoas · alíquotas máximas e mínimas · serviço proveniente do exterior · prestação
+
+**Banca / ano / quantidade**
+
+| Ano | Quantidade |
+|---|---|
+| 2024 | 4 |
+| 2023 | 3 |
+| 2021 | 2 |
+| 2022 | 1 |
+
 **O que a banca cobra**
 
 - ★ O ISSQN incide sobre transporte intramunicipal de pessoas; o transporte intermunicipal e interestadual é de ICMS e não ISS.
@@ -2345,17 +2345,6 @@ Parágrafo único. Não se enquadram no disposto no inciso I os serviços desenv
 ### 6.1 Decreto Distrital nº 28.445/2007 (regulamenta o Imposto sobre a Propriedade Predial e Territorial Urbana - IPTU)
 
 🟡 **2º nível — cobrança média** · 17 questões de prova real · ▲ 7 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C6.1%20Decreto%20Distrital%20n%C2%BA%2028.445%2F2007%20%28regulamenta%20o%20Imposto%20sobre%20a%20Propriedade%20Predial%20e%20Territorial%20Urbana%20-%20IPTU%29)
-
-**Palavras-chave:** iptu · base de cálculo · não cumulativo · fiscalização · cobrança · poder executivo · zona urbana · lei municipal
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2022 | 7 |
-| 2024 | 5 |
-| 2021 | 3 |
-| 2026 | 2 |
 
 **Resumo teórico**
 
@@ -2532,6 +2521,17 @@ III - contribuição de melhoria, decorrente de obras públicas.
 
 > **Pegadinha provável:** Aceitar que qualquer ente discrimine bens e serviços pela origem ou destino.
 
+**Palavras-chave:** iptu · base de cálculo · não cumulativo · fiscalização · cobrança · poder executivo · zona urbana · lei municipal
+
+**Banca / ano / quantidade**
+
+| Ano | Quantidade |
+|---|---|
+| 2022 | 7 |
+| 2024 | 5 |
+| 2021 | 3 |
+| 2026 | 2 |
+
 **O que a banca cobra**
 
 - ★ A EC 132 autoriza o Poder Executivo a atualizar a base de cálculo do IPTU conforme critérios de lei municipal.
@@ -2566,16 +2566,6 @@ III - contribuição de melhoria, decorrente de obras públicas.
 ### 7.1 Lei Federal nº 7.431/1985 (institui no Distrito Federal, o imposto sobre a propriedade de veículos automotores)
 
 🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 2 de 2024–26 · 7 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.1%20Lei%20Federal%20n%C2%BA%207.431%2F1985%20%28institui%20no%20Distrito%20Federal%2C%20o%20imposto%20sobre%20a%20propriedade%20de%20ve%C3%ADculos%20automotores%29)
-
-**Palavras-chave:** ipva · aeronaves agrícolas · embarcações · tratores e máquinas agrícolas · alíquotas diferenciadas · impacto ambiental · ec n.º 132/2023 · imposto
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2026 | 1 |
-| 2025 | 1 |
-| 2023 | 1 |
 
 **Resumo teórico**
 
@@ -2693,6 +2683,16 @@ Parágrafo único - O disposto neste artigo não se aplica às multas ou sançõ
 
 > **Como já foi cobrado (questão inédita):** O pagamento do imposto sobre a propriedade de veículos automotores exclui a incidência de taxa ou imposto que grave a utilização do veículo, inclusive das multas ou sanções previstas no Regulamento do Código Nacional de Trânsito. **Gabarito:** Errado. **Justificativa:** O pagamento do imposto não exclui taxa ou imposto sobre a utilização do veículo, nem as multas previstas no regulamento de trânsito.
 
+**Palavras-chave:** ipva · aeronaves agrícolas · embarcações · tratores e máquinas agrícolas · alíquotas diferenciadas · impacto ambiental · ec n.º 132/2023 · imposto
+
+**Banca / ano / quantidade**
+
+| Ano | Quantidade |
+|---|---|
+| 2026 | 1 |
+| 2025 | 1 |
+| 2023 | 1 |
+
 **O que a banca cobra**
 
 - ★ IPVA não incide sobre aeronaves agrícolas, e não sobre embarcações de pesca industrial, tratores ou máquinas agrícolas.
@@ -2723,8 +2723,6 @@ Parágrafo único - O disposto neste artigo não se aplica às multas ou sançõ
 ### 7.2 Decreto Distrital nº 34.024/2012 (regulamenta a legislação do IPVA)
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.2%20Decreto%20Distrital%20n%C2%BA%2034.024%2F2012%20%28regulamenta%20a%20legisla%C3%A7%C3%A3o%20do%20IPVA%29)
-
-**Palavras-chave:** veículo automotor · fato gerador · não incidência · ipva · posse legítima · contraprestação · registrado e licenciado · autoridades de trânsito
 
 **Resumo teórico**
 
@@ -2864,6 +2862,8 @@ a) para os efeitos deste Decreto, é considerada pessoa portadora de:
 
 > **Como já foi cobrado (questão inédita):** O IPVA incide sobre a propriedade, o domínio útil ou a posse legítima de veículo automotor, sendo tributo caracterizado por prestação pecuniária independente de atividade estatal específica, que não constitui contraprestação de serviços públicos específicos e divisíveis relativos ao contribuinte. **Gabarito:** Certo. **Justificativa:** O IPVA incide sobre propriedade, domínio útil ou posse legítima de veículo automotor e é tributo não vinculado a atividade estatal.
 
+**Palavras-chave:** veículo automotor · fato gerador · não incidência · ipva · posse legítima · contraprestação · registrado e licenciado · autoridades de trânsito
+
 **O que a banca cobra**
 
 - ★ O IPVA incide sobre propriedade, domínio útil ou posse legítima de veículo automotor e é tributo não vinculado a atividade estatal.
@@ -2895,19 +2895,6 @@ a) para os efeitos deste Decreto, é considerada pessoa portadora de:
 ### 8.1 Lei Distrital nº 3.804/2006 e suas alterações (Lei do ITCD)
 
 🟢 **3º nível — cobrança baixa** · 12 questões de prova real · ▲ 6 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C8.1%20Lei%20Distrital%20n%C2%BA%203.804%2F2006%20e%20suas%20altera%C3%A7%C3%B5es%20%28Lei%20do%20ITCD%29)
-
-**Palavras-chave:** itcmd · doação · progressivo · quinhão · causa mortis · senado federal · imposto municipal · herança
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2025 | 3 |
-| 2021 | 3 |
-| 2026 | 2 |
-| 2022 | 2 |
-| 2024 | 1 |
-| 2023 | 1 |
 
 **Resumo teórico**
 
@@ -2969,6 +2956,19 @@ II - nas transmissões por ==doação==, na data em que ocorrer o fato ou formal
 
 > **Pegadinha provável:** O recolhimento depende da legislação estadual; o fato gerador é a morte, não o inventário.
 
+**Palavras-chave:** itcmd · doação · progressivo · quinhão · causa mortis · senado federal · imposto municipal · herança
+
+**Banca / ano / quantidade**
+
+| Ano | Quantidade |
+|---|---|
+| 2025 | 3 |
+| 2021 | 3 |
+| 2026 | 2 |
+| 2022 | 2 |
+| 2024 | 1 |
+| 2023 | 1 |
+
 **O que a banca cobra**
 
 - ★ ITCMD é imposto estadual e distrital, e não municipal.
@@ -3000,8 +3000,6 @@ II - nas transmissões por ==doação==, na data em que ocorrer o fato ou formal
 ### 8.2 Decreto Distrital nº 34.982/2013 (regulamenta o ITCD)
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C8.2%20Decreto%20Distrital%20n%C2%BA%2034.982%2F2013%20%28regulamenta%20o%20ITCD%29)
-
-**Palavras-chave:** doação · causa mortis · itcd · sucessão legítima ou testamentária · morte presumida · transferência onerosa · excesso não oneroso · patrimônio comum
 
 **Resumo teórico**
 
@@ -3153,6 +3151,8 @@ Da Não-Incidência
 
 > **Como já foi cobrado (questão inédita):** Nas transmissões por doação, considera-se ocorrido o fato gerador na data em que ocorrer o fato ou a formalização do ato ou negócio jurídico que caracterize a doação. **Gabarito:** Certo. **Justificativa:** Na doação, o fato gerador ocorre na data do fato ou da formalização do ato ou negócio jurídico que caracterize a doação.
 
+**Palavras-chave:** doação · causa mortis · itcd · sucessão legítima ou testamentária · morte presumida · transferência onerosa · excesso não oneroso · patrimônio comum
+
 **O que a banca cobra**
 
 - ★ O ITCD incide sobre bens ou direitos por sucessão legítima ou testamentária, inclusive morte presumida e sucessão provisória, e por doação.
@@ -3185,17 +3185,6 @@ Da Não-Incidência
 ### 9.1 Lei Distrital nº 3.830/2006 e suas alterações (Lei do ITBI)
 
 🟡 **2º nível — cobrança média** · 13 questões de prova real · ▲ 6 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C9.1%20Lei%20Distrital%20n%C2%BA%203.830%2F2006%20e%20suas%20altera%C3%A7%C3%B5es%20%28Lei%20do%20ITBI%29)
-
-**Palavras-chave:** itbi · município · fato gerador · imóvel · alíquotas progressivas · valor venal · situação do bem · domicílio
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2024 | 5 |
-| 2021 | 4 |
-| 2022 | 3 |
-| 2026 | 1 |
 
 **Resumo teórico**
 
@@ -3298,6 +3287,17 @@ b) entidades religiosas e templos de qualquer culto, inclusive suas organizaçõ
 
 > **Pegadinha provável:** ITBI é imposto real, com alíquota proporcional (Súmula 656 do STF), e não incide em ato gratuito.
 
+**Palavras-chave:** itbi · município · fato gerador · imóvel · alíquotas progressivas · valor venal · situação do bem · domicílio
+
+**Banca / ano / quantidade**
+
+| Ano | Quantidade |
+|---|---|
+| 2024 | 5 |
+| 2021 | 4 |
+| 2022 | 3 |
+| 2026 | 1 |
+
 **O que a banca cobra**
 
 - ★ ITBI não admite alíquotas progressivas pelo valor venal do imóvel, conforme o STF, e não o contrário.
@@ -3329,8 +3329,6 @@ b) entidades religiosas e templos de qualquer culto, inclusive suas organizaçõ
 ### 9.2 Decreto Distrital nº 27.576/2006 e suas alterações (regulamenta o ITBI)
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C9.2%20Decreto%20Distrital%20n%C2%BA%2027.576%2F2006%20e%20suas%20altera%C3%A7%C3%B5es%20%28regulamenta%20o%20ITBI%29)
-
-**Palavras-chave:** direitos reais · itbi · garantia · realização de capital · atividade preponderante · 24 meses · inter vivos · imóveis
 
 **Resumo teórico**
 
@@ -3480,6 +3478,8 @@ II – o valor da propriedade nua corresponde a 30% (trinta por cento) do valor 
 
 > **Como já foi cobrado (questão inédita):** Para fins de base de cálculo do ITBI, o valor venal dos direitos reais corresponde a 70% do valor venal do imóvel, e o valor da propriedade nua corresponde a 30% desse valor. Eventuais dívidas que onerem o imóvel transmitido não são dedutíveis do valor venal. **Gabarito:** Certo. **Justificativa:** Na base de cálculo do ITBI, direitos reais valem 70% do valor venal e a nua-propriedade 30%, sem dedução de dívidas.
 
+**Palavras-chave:** direitos reais · itbi · garantia · realização de capital · atividade preponderante · 24 meses · inter vivos · imóveis
+
 **O que a banca cobra**
 
 - ★ O ITBI incide sobre transmissão inter vivos onerosa de propriedade ou domínio útil de imóveis e de direitos reais sobre imóveis, exceto os de garantia.
@@ -3511,8 +3511,6 @@ II – o valor da propriedade nua corresponde a 30% (trinta por cento) do valor 
 ### 10 Taxa de Limpeza Pública (TLP): Lei Federal nº 6.945/1981 e suas alterações, Decreto-lei nº 82/1966 e suas alterações aplicável por força do Art
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C10%20Taxa%20de%20Limpeza%20P%C3%BAblica%20%28TLP%29%3A%20Lei%20Federal%20n%C2%BA%206.945%2F1981%20e%20suas%20altera%C3%A7%C3%B5es%2C%20Decreto-lei%20n%C2%BA%2082%2F1966%20e%20suas%20altera%C3%A7%C3%B5es%20aplic%C3%A1vel%20por%20for%C3%A7a%20do%20Art)
-
-**Palavras-chave:** taxa de limpeza pública · fato gerador · efetiva ou potencial · posto à disposição · destinação sanitária · lixo coletado · limpeza de vias · logradouros
 
 **Resumo teórico**
 
@@ -3653,6 +3651,8 @@ conservação da limpeza das vias e ==logradouros== públicos.
 
 > **Como já foi cobrado (questão inédita):** O pagamento da taxa de limpeza pública e das penalidades a ela referentes exclui o pagamento de preços por serviços especiais contratados com o órgão de limpeza pública e das penalidades decorrentes da fiscalização de posturas. **Gabarito:** Errado. **Justificativa:** Pagamento da taxa e das penalidades não exclui preços de serviços especiais nem penalidades de posturas; o item diz que exclui.
 
+**Palavras-chave:** taxa de limpeza pública · fato gerador · efetiva ou potencial · posto à disposição · destinação sanitária · lixo coletado · limpeza de vias · logradouros
+
 **O que a banca cobra**
 
 - ★ O fato gerador da taxa é a utilização efetiva ou potencial de serviços de limpeza pública prestados ou postos à disposição.
@@ -3686,8 +3686,6 @@ conservação da limpeza das vias e ==logradouros== públicos.
 ### 11.1 Lei Distrital nº 673/2002 (Lei da CIP)
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C11.1%20Lei%20Distrital%20n%C2%BA%20673%2F2002%20%28Lei%20da%20CIP%29)
-
-**Palavras-chave:** rateio · base de cálculo · concessionária · iluminação pública · vias e logradouros · distrito federal · contribuinte · proprietário
 
 **Resumo teórico**
 
@@ -3726,6 +3724,8 @@ II - despesas com administração, operações, manutenção, eficientização e
 
 > **Pegadinha provável:** Achar que as parcelas ou valores são fixados em lei a cada ano.
 
+**Palavras-chave:** rateio · base de cálculo · concessionária · iluminação pública · vias e logradouros · distrito federal · contribuinte · proprietário
+
 **O que a banca cobra**
 
 - ★ A CIP foi instituída para custear a iluminação pública de vias e logradouros do Distrito Federal.
@@ -3756,8 +3756,6 @@ II - despesas com administração, operações, manutenção, eficientização e
 ### 11.2 Decreto Distrital nº 23.499/2002 e suas alterações (regulamenta a CIP)
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C11.2%20Decreto%20Distrital%20n%C2%BA%2023.499%2F2002%20e%20suas%20altera%C3%A7%C3%B5es%20%28regulamenta%20a%20CIP%29)
-
-**Palavras-chave:** estados estrangeiros · eficientização · fato gerador · isenção · contribuição de iluminação pública · lei complementar distrital · vias e logradouros · distrito federal
 
 **Resumo teórico**
 
@@ -3819,6 +3817,8 @@ II - despesas com administração, operações, manutenção, ==eficientização
 
 > **Como já foi cobrado (questão inédita):** A Contribuição de Iluminação Pública, prevista na Constituição da República e instituída por lei complementar distrital, incide sobre a prestação do serviço de iluminação pública prestado aos contribuintes nas vias e logradouros públicos do Distrito Federal. **Gabarito:** Certo. **Justificativa:** A CIP, instituída por lei complementar distrital, incide sobre o serviço de iluminação pública prestado aos contribuintes em vias e logradouros do DF.
 
+**Palavras-chave:** estados estrangeiros · eficientização · fato gerador · isenção · contribuição de iluminação pública · lei complementar distrital · vias e logradouros · distrito federal
+
 **O que a banca cobra**
 
 - ★ A CIP, instituída por lei complementar distrital, incide sobre o serviço de iluminação pública prestado aos contribuintes em vias e logradouros do DF.
@@ -3850,8 +3850,6 @@ II - despesas com administração, operações, manutenção, ==eficientização
 ### 12 Contribuição de Melhoria (Decreto-Lei nº 82/1966 e suas alterações aplicável por força do Art
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C12%20Contribui%C3%A7%C3%A3o%20de%20Melhoria%20%28Decreto-Lei%20n%C2%BA%2082%2F1966%20e%20suas%20altera%C3%A7%C3%B5es%20aplic%C3%A1vel%20por%20for%C3%A7a%20do%20Art)
-
-**Palavras-chave:** contribuição de melhoria · zona beneficiada · programa extraordinário · menor interesse geral · proprietários · obras públicas · despesa realizada · memorial descritivo
 
 **Resumo teórico**
 
@@ -3955,6 +3953,8 @@ IX - Quaisquer outras ==obras públicas== de que decorra valorização imobiali�
 
 > **Como já foi cobrado (questão inédita):** No custo das obras sujeitas à contribuição de melhoria computam-se as despesas de estudo e administração, desapropriação e operações de financiamento, inclusive juros. **Gabarito:** Errado. **Justificativa:** No custo das obras não são computadas as despesas de estudo e administração, desapropriação e operações de financiamento, inclusive juros.
 
+**Palavras-chave:** contribuição de melhoria · zona beneficiada · programa extraordinário · menor interesse geral · proprietários · obras públicas · despesa realizada · memorial descritivo
+
 **O que a banca cobra**
 
 - ★ A contribuição de melhoria é cobrada dos proprietários de imóveis beneficiados por obra pública, tendo como limite total a despesa realizada.
@@ -3988,8 +3988,6 @@ IX - Quaisquer outras ==obras públicas== de que decorra valorização imobiali�
 ### 13 Lei Complementar Distrital nº 833/2011 e suas alterações (Parcelamento de créditos de natureza tributária e não tributária de titularidade do Distrito
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C13%20Lei%20Complementar%20Distrital%20n%C2%BA%20833%2F2011%20e%20suas%20altera%C3%A7%C3%B5es%20%28Parcelamento%20de%20cr%C3%A9ditos%20de%20natureza%20tribut%C3%A1ria%20e%20n%C3%A3o%20tribut%C3%A1ria%20de%20titularidade%20do%20Distrito)
-
-**Palavras-chave:** recuperação judicial · dívida ativa · créditos · 60 meses · parcelados · ação fiscal · sonegação, fraude ou conluio · parcela inicial mínima
 
 **Resumo teórico**
 
@@ -4083,6 +4081,8 @@ Parágrafo único. O saldo devedor remanescente poderá ser objeto de reparcelam
 
 > **Pegadinha provável:** Trocar a ordem dos percentuais entre o primeiro e o segundo reparcelamento.
 
+**Palavras-chave:** recuperação judicial · dívida ativa · créditos · 60 meses · parcelados · ação fiscal · sonegação, fraude ou conluio · parcela inicial mínima
+
 **O que a banca cobra**
 
 - ★ Créditos do DF, inscritos ou não em dívida ativa, ajuizados ou por ajuizar e vencidos, podem ser parcelados em até 60 meses.
@@ -4114,8 +4114,6 @@ Parágrafo único. O saldo devedor remanescente poderá ser objeto de reparcelam
 ### 14 Lei Complementar Distrital nº 435/2001 (Atualização monetária dos créditos de natureza tributária e não tributária do Distrito Federal)
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C14%20Lei%20Complementar%20Distrital%20n%C2%BA%20435%2F2001%20%28Atualiza%C3%A7%C3%A3o%20monet%C3%A1ria%20dos%20cr%C3%A9ditos%20de%20natureza%20tribut%C3%A1ria%20e%20n%C3%A3o%20tribut%C3%A1ria%20do%20Distrito%20Federal%29)
-
-**Palavras-chave:** inpc · secretário de fazenda e planejamento · taxa selic · ibge · 1° de janeiro · atualizados anualmente · doze meses · novembro
 
 **Resumo teórico**
 
@@ -4179,6 +4177,8 @@ Art. 1° Os valores expressos em moeda corrente nacional na legislação do Dist
 
 > **Como já foi cobrado (questão inédita):** Aos créditos vencidos de natureza não tributária do Distrito Federal não se aplicam as regras de multa moratória e de juros moratórios previstas para os tributos distritais, devendo ser fixadas em cada contrato ou ato administrativo. **Gabarito:** Errado. **Justificativa:** Aos créditos vencidos de natureza não tributária aplicam-se as mesmas regras de multa e juros de mora dos tributos distritais, não valendo fixação contratual.
 
+**Palavras-chave:** inpc · secretário de fazenda e planejamento · taxa selic · ibge · 1° de janeiro · atualizados anualmente · doze meses · novembro
+
 **O que a banca cobra**
 
 - ★ Valores em moeda corrente na legislação distrital são atualizados anualmente pelo INPC do IBGE, em 1º de janeiro de cada ano.
@@ -4210,14 +4210,6 @@ Art. 1° Os valores expressos em moeda corrente nacional na legislação do Dist
 ### 15 Lei Complementar Federal nº 24/1975
 
 🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 2 de 2024–26 · 8 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C15%20Lei%20Complementar%20Federal%20n%C2%BA%2024%2F1975)
-
-**Palavras-chave:** convênios · confaz · ratificação tácita · decisão unânime · revogação total ou parcial · quatro quintos · maioria das unidades da federação · diário oficial da união
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2024 | 2 |
 
 **Resumo teórico**
 
@@ -4425,6 +4417,14 @@ Constituição federal.
 
 > **Como já foi cobrado (questão inédita):** A inobservância das regras da lei complementar sobre convênios do ICMS acarreta, alternativamente, a nulidade do ato ou a exigibilidade do imposto não pago ou devolvido, a critério da autoridade fiscal. **Gabarito:** Errado. **Justificativa:** Descumprir as regras sobre convênios gera cumulativamente nulidade do ato e exigibilidade do imposto, e não alternativamente, nem a critério da autoridade fiscal.
 
+**Palavras-chave:** convênios · confaz · ratificação tácita · decisão unânime · revogação total ou parcial · quatro quintos · maioria das unidades da federação · diário oficial da união
+
+**Banca / ano / quantidade**
+
+| Ano | Quantidade |
+|---|---|
+| 2024 | 2 |
+
 **O que a banca cobra**
 
 - ★ Convênio CONFAZ que autoriza isenção de ICMS só vale após ratificação por decreto legislativo, admitida a tácita se houver previsão legal estadual, e não vigência imediata.
@@ -4456,14 +4456,6 @@ Constituição federal.
 ### 16 Lei Complementar Federal nº 160/2017
 
 🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C16%20Lei%20Complementar%20Federal%20n%C2%BA%20160%2F2017)
-
-**Palavras-chave:** remissão · crédito extemporâneo · benefícios fiscais · cinco regiões · publicação, registro e depósito · convalidada · restituição · créditos tributários
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2025 | 1 |
 
 **Resumo teórico**
 
@@ -4674,6 +4666,14 @@ sanção prevista no caput deste artigo.
 
 > **Como já foi cobrado (questão inédita):** A aplicação à unidade federada dos impedimentos previstos na Lei de Responsabilidade Fiscal, em razão de concessão ou manutenção de benefícios em desacordo com a LC 24/1975, depende do acolhimento, pelo Ministro de Estado da Fazenda, de representação apresentada por Governador de Estado ou do Distrito Federal. **Gabarito:** Certo. **Justificativa:** Impedimentos da Lei de Responsabilidade Fiscal só se aplicam após acolhimento pelo Ministro da Fazenda de representação de Governador de Estado ou do DF.
 
+**Palavras-chave:** remissão · crédito extemporâneo · benefícios fiscais · cinco regiões · publicação, registro e depósito · convalidada · restituição · créditos tributários
+
+**Banca / ano / quantidade**
+
+| Ano | Quantidade |
+|---|---|
+| 2025 | 1 |
+
 **O que a banca cobra**
 
 - ★ Convalidação com remissão afasta as sanções retroativamente à concessão original, vedadas restituição, compensação e crédito extemporâneo, e não só a partir da convalidação.
@@ -4706,8 +4706,6 @@ sanção prevista no caput deste artigo.
 ### 17 Lei Distrital nº 6.225/2018
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C17%20Lei%20Distrital%20n%C2%BA%206.225%2F2018)
-
-**Palavras-chave:** desistência · remissão · 8 de agosto de 2017 · constituídos ou não · prévio convênio · embargos à execução fiscal · renúncia · custas
 
 **Resumo teórico**
 
@@ -4790,6 +4788,8 @@ Parágrafo único. Na hipótese de haver ato concessivo das isenções, dos ince
 
 > **Como já foi cobrado (questão inédita):** O Poder Executivo pode aderir a benefícios fiscais reinstituídos por outra unidade federada da região Centro-Oeste. O ato de adesão não pode reduzir o alcance ou o montante dos benefícios, e dele pode resultar a relocalização de estabelecimento do contribuinte de uma unidade federada para outra. **Gabarito:** Errado. **Justificativa:** O Executivo pode aderir a benefícios de unidade federada da mesma região sem reduzir seu alcance, mas dele não pode resultar relocalização de estabelecimento, e não pode resultar.
 
+**Palavras-chave:** desistência · remissão · 8 de agosto de 2017 · constituídos ou não · prévio convênio · embargos à execução fiscal · renúncia · custas
+
 **O que a banca cobra**
 
 - ★ A remissão do ICMS alcança créditos, constituídos ou não, de benefícios instituídos por legislação distrital publicada até 8 de agosto de 2017 sem convênio prévio.
@@ -4821,8 +4821,6 @@ Parágrafo único. Na hipótese de haver ato concessivo das isenções, dos ince
 ### 18 Decreto Distrital nº 39.753/2019
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C18%20Decreto%20Distrital%20n%C2%BA%2039.753%2F2019)
-
-**Palavras-chave:** goiás · crédito outorgado · distrito federal · convênio icms 190/2017 · lei complementar federal · ampliação · benefícios fiscais · vedada apenas
 
 **Resumo teórico**
 
@@ -4937,6 +4935,8 @@ I - na hipótese do inciso I do caput, caso ocorra o atendimento integral da not
 
 > **Como já foi cobrado (questão inédita):** O estabelecimento irregular com a obrigação tributária principal lançada em livros e documentos fiscais será notificado para sanear a irregularidade no prazo improrrogável de 30 dias; se a regularizar integralmente antes da publicação do termo de cassação, não perderá o benefício. **Gabarito:** Certo. **Justificativa:** Estabelecimento irregular é notificado para sanear em 30 dias improrrogáveis; regularizando antes do termo de cassação, mantém o benefício.
 
+**Palavras-chave:** goiás · crédito outorgado · distrito federal · convênio icms 190/2017 · lei complementar federal · ampliação · benefícios fiscais · vedada apenas
+
 **O que a banca cobra**
 
 - ★ O DF aderiu por decreto a benefício fiscal de Goiás, com base na LC 160/2017 e no Convênio ICMS 190/2017.
@@ -4968,8 +4968,6 @@ I - na hipótese do inciso I do caput, caso ocorra o atendimento integral da not
 ### 19 Decreto Distrital nº 39.803/2019
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C19%20Decreto%20Distrital%20n%C2%BA%2039.803%2F2019)
-
-**Palavras-chave:** emprega-df · carta de intenções · mato grosso do sul · importações do exterior · decreto · proimp-df · ato conjunto · secretários de estado
 
 **Resumo teórico**
 
@@ -5110,6 +5108,8 @@ c) processo industrial complexo destinado à reciclagem de materiais, especialme
 
 > **Como já foi cobrado (questão inédita):** Um dos casos em que o empreendimento industrial é qualificado como de interesse prioritário é aquele que utilize mão de obra local representando, no mínimo, 50% do total da folha de pagamento do empreendimento beneficiário, entendida como local também a mão de obra deslocada para o DF com ânimo de permanência. **Gabarito:** Errado. **Justificativa:** A qualificação como interesse prioritário exige mão de obra local em percentual da folha superior a 50%, conforme o decreto.
 
+**Palavras-chave:** emprega-df · carta de intenções · mato grosso do sul · importações do exterior · decreto · proimp-df · ato conjunto · secretários de estado
+
 **O que a banca cobra**
 
 - ★ DF aderiu a benefícios de Mato Grosso do Sul (lei complementar de 2001 e lei de 2011) e também a decreto do próprio Estado, para importações do exterior.
@@ -5141,8 +5141,6 @@ c) processo industrial complexo destinado à reciclagem de materiais, especialme
 ### 20 Decreto Distrital nº 39.828/2019
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C20%20Decreto%20Distrital%20n%C2%BA%2039.828%2F2019)
-
-**Palavras-chave:** convênio icms 190/2017 · goiás · mato grosso · lc 160/2017 · benefícios fiscais · ampliação · redução · bertalha
 
 **Resumo teórico**
 
@@ -5202,6 +5200,8 @@ V - operações internas e interestaduais relativas à comercialização e indus
 
 > **Como já foi cobrado (questão inédita):** A vigência dos benefícios previstos no decreto é condicionada temporalmente ao disposto na Lei Complementar federal nº 160/2017, e o decreto passou a produzir efeitos apenas após o decurso de prazo posterior à sua publicação. **Gabarito:** Errado. **Justificativa:** Benefícios do decreto vinculam-se à LC 160/2017, mas o decreto produz efeitos desde a publicação, e não após decurso de prazo posterior.
 
+**Palavras-chave:** convênio icms 190/2017 · goiás · mato grosso · lc 160/2017 · benefícios fiscais · ampliação · redução · bertalha
+
 **O que a banca cobra**
 
 - ★ Decreto trata da adesão do DF a benefícios de Goiás e Mato Grosso, em atendimento à LC 160/2017 e ao Convênio ICMS 190/2017.
@@ -5233,17 +5233,6 @@ V - operações internas e interestaduais relativas à comercialização e indus
 ### 21 Lei Complementar Federal nº 123/2006
 
 🔴 **1º nível — cobrança alta** · 37 questões de prova real · ▲ 26 de 2024–26 · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C21%20Lei%20Complementar%20Federal%20n%C2%BA%20123%2F2006)
-
-**Palavras-chave:** simples nacional · microempresa · empresa de pequeno porte · receita bruta · microempresas · pessoa jurídica · capital · empresário individual
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2024 | 16 |
-| 2023 | 11 |
-| 2025 | 7 |
-| 2026 | 3 |
 
 **Resumo teórico**
 
@@ -5455,6 +5444,17 @@ II - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Tendo como base as disposições da Lei Complementar n.º 123/2006, assinale a opção correta. - A) As empresas de pequeno porte que participem de licitações públicas estão dispensadas da apresentação da documentação relativa à regularidade fiscal e trabalhista. - B) A pessoa jurídica de cujo capital participe outra pessoa jurídica poderá beneficiar-se do Simples Nacional. - C) Processo de abertura, registro, alteração e baixa da empresa de pequeno porte, bem como qualquer exigência para o início de seu funcionamento, deverão ter trâmite especial e simplificado, preferencialmente eletrônico, opcional para o empreendedor. - D) Em relação ao parâmetro financeiro, considera-se empresa de pequeno porte aquela que aufira, em cada ano-calendário, receita bruta igual ou inferior a R$ 360.000. - E) O enquadramento/desenquadramento da sociedade empresária como empresa de pequeno porte implicará alter **Gabarito:** C. **Justificativa:** Abertura, registro, alteração e baixa têm trâmite especial e simplificado, preferencialmente eletrônico, opcional ao empreendedor, e não obrigatório.
 
+**Palavras-chave:** simples nacional · microempresa · empresa de pequeno porte · receita bruta · microempresas · pessoa jurídica · capital · empresário individual
+
+**Banca / ano / quantidade**
+
+| Ano | Quantidade |
+|---|---|
+| 2024 | 16 |
+| 2023 | 11 |
+| 2025 | 7 |
+| 2026 | 3 |
+
 **O que a banca cobra**
 
 - ★ As regras da lei, exceto as de tributos e contribuições, valem para ME e EPP mesmo fora do Simples Nacional, e não só para optantes.
@@ -5488,8 +5488,6 @@ II - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8
 ### 22.1 Lei Complementar Distrital nº 53/1997 (Equipamento Emissor de Cupom Fiscal – ECF)
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C22.1%20Lei%20Complementar%20Distrital%20n%C2%BA%2053%2F1997%20%28Equipamento%20Emissor%20de%20Cupom%20Fiscal%20%E2%80%93%20ECF%29)
-
-**Palavras-chave:** próecf · crédito presumido do icms · venda ou revenda de bens a varejo · prestadoras de serviços · meio de emissão · manual · expressa autorização · equipamentos não autorizados
 
 **Resumo teórico**
 
@@ -5605,6 +5603,8 @@ Parágrafo único. O prazo de que trata este artigo poderá ser prorrogado por a
 
 > **Como já foi cobrado (questão inédita):** Os efeitos do PróECF cessarão decorridos cento e vinte dias da implementação da obrigatoriedade da utilização do equipamento, prazo que não admite prorrogação. **Gabarito:** Errado. **Justificativa:** Efeitos do PróECF cessam em cento e vinte dias, mas o prazo admite prorrogação, e não não admite.
 
+**Palavras-chave:** próecf · crédito presumido do icms · venda ou revenda de bens a varejo · prestadoras de serviços · meio de emissão · manual · expressa autorização · equipamentos não autorizados
+
 **O que a banca cobra**
 
 - ★ Varejistas e prestadores de serviços estão obrigados ao uso de ECF.
@@ -5636,8 +5636,6 @@ Parágrafo único. O prazo de que trata este artigo poderá ser prorrogado por a
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C22.2%20Ajuste%20SINIEF%20n%C2%BA%2007%2F2005%20%28Nota%20Fiscal%20Eletr%C3%B4nica%20-%20NF-e%29)
 
-**Palavras-chave:** autorização de uso · arquivo digital · nf-e · transmitido eletronicamente · dolo, fraude, simulação · documento fiscal idôneo · formalmente regular · vantagem indevida
-
 **Resumo teórico**
 
 O Ajuste SINIEF nº 07/2005 disciplina a NF-e, documento emitido e armazenado eletronicamente. Ela só vale como documento fiscal após transmissão à administração tributária e Autorização de Uso. A transmissão ocorre via Internet, com protocolo de segurança ou criptografia, por software desenvolvido ou adquirido pelo contribuinte. A análise prévia cabe à administração da unidade federada do emitente e confere regularidade fiscal, credenciamento, assinatura, integridade, leiaute e numeração. A Autorização de Uso não implica validação das informações, de modo que a idoneidade pode ser desconsiderada depois, em caso de dolo, fraude, simulação ou erro que permita falta de pagamento ou vantagem indevida.
@@ -5650,6 +5648,8 @@ O Ajuste SINIEF nº 07/2005 disciplina a NF-e, documento emitido e armazenado el
 | Autorização | Não há autorização | Autorização de Uso denegada |
 | Saneamento | Pode sanar a falha e transmitir novamente o arquivo | Não é possível sanar e pedir nova autorização com a mesma numeração |
 | Arquivo | Arquivo digital rejeitado | Fica arquivado na administração para consulta, identificado como Denegada a Autorização de Uso; o protocolo informa o motivo |
+
+**Palavras-chave:** autorização de uso · arquivo digital · nf-e · transmitido eletronicamente · dolo, fraude, simulação · documento fiscal idôneo · formalmente regular · vantagem indevida
 
 **O que a banca cobra**
 
@@ -5682,8 +5682,6 @@ O Ajuste SINIEF nº 07/2005 disciplina a NF-e, documento emitido e armazenado el
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C22.3%20Decreto%20Distrital%20n%C2%BA%2026.529%2F2006%20e%20Portaria%20SEF%20n%C2%BA%20210%2F2006%20%28Livro%20Fiscal%20Eletr%C3%B4nico%29)
 
-**Palavras-chave:** arquivo digital · simples nacional · limite de receita bruta · livros fiscais · ato cotepe · cadastro fiscal · iniciado suas atividades · dispensados
-
 **Resumo teórico**
 
 O Decreto distrital nº 26.529/2006 e a Portaria SEF nº 210/2006 tratam do livro fiscal eletrônico: contribuintes de ICMS e ISS escrituram os livros em arquivo digital conforme o Manual de Orientação de Leiaute Fiscal do Ato COTEPE. O arquivo é enviado pela Internet e é a escrituração do contribuinte para todos os fins, sem impressão em papel. Após a transmissão, mantém-se cópia de segurança autêntica e segura durante o prazo de decadência do imposto. Há dispensas, como o Simples Nacional iniciado no ano (com regra própria se ultrapassar o limite) e a paralisação temporária. A receita bruta considera o total dos estabelecimentos.
@@ -5696,6 +5694,8 @@ O Decreto distrital nº 26.529/2006 e a Portaria SEF nº 210/2006 tratam do livr
 | Simples Nacional que iniciou atividades no ano | Dispensado, com regra própria se ultrapassar o limite |
 | Paralisação temporária | Dispensado |
 | Ultrapassou o limite do MEI | Escritura a partir de janeiro do ano, ou do mês de início da atividade; 90 dias, do primeiro dia do mês seguinte, para cumprir os meses anteriores |
+
+**Palavras-chave:** arquivo digital · simples nacional · limite de receita bruta · livros fiscais · ato cotepe · cadastro fiscal · iniciado suas atividades · dispensados
 
 **O que a banca cobra**
 
@@ -5726,8 +5726,6 @@ O Decreto distrital nº 26.529/2006 e a Portaria SEF nº 210/2006 tratam do livr
 ### 22.4 Lei Federal nº 9.784/1999 e suas alterações, aplicável no Distrito Federal por força da Lei Distrital nº 2.834/2001 e suas alterações
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C22.4%20Lei%20Federal%20n%C2%BA%209.784%2F1999%20e%20suas%20altera%C3%A7%C3%B5es%2C%20aplic%C3%A1vel%20no%20Distrito%20Federal%20por%20for%C3%A7a%20da%20Lei%20Distrital%20n%C2%BA%202.834%2F2001%20e%20suas%20altera%C3%A7%C3%B5es)
-
-**Palavras-chave:** poderes legislativo e judiciário · função administrativa · processo administrativo federal · autoridade · entidade · personalidade jurídica · poder de decisão · interesse geral
 
 **Resumo teórico**
 
@@ -5886,6 +5884,8 @@ III - as matérias de competência exclusiva do órgão ou ==autoridade==.
 
 
 > **Como já foi cobrado (questão inédita):** As decisões adotadas por delegação devem mencionar explicitamente essa qualidade e consideram-se editadas pelo delegante, que permanece como autor do ato. **Gabarito:** Errado. **Justificativa:** A decisão por delegação deve mencionar essa qualidade e considera-se editada pelo delegado, não pelo delegante.
+
+**Palavras-chave:** poderes legislativo e judiciário · função administrativa · processo administrativo federal · autoridade · entidade · personalidade jurídica · poder de decisão · interesse geral
 
 **O que a banca cobra**
 

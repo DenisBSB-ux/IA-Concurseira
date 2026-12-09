@@ -100,15 +100,6 @@
 
 🔴 **1º nível — cobrança alta** · 52 questões de prova real · ▲ 52 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C1%20Conceitua%C3%A7%C3%A3o%2C%20objeto%20e%20campo%20de%20aplica%C3%A7%C3%A3o)
 
-**Palavras-chave:** representação fidedigna · prestação de contas · contabilidade pública · incerteza · verificabilidade · ativo · características qualitativas · tempestividade
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (24), 2025 (16) — total 40 |
-| FGV | 2026 (12) — total 12 |
-
 **Objeto e natureza da contabilidade pública**
 
 - A Contabilidade Aplicada ao Setor Público (CASP) é um **ramo da ciência contábil**, e não uma ciência autônoma. Seu **objeto é o patrimônio público**: o conjunto de direitos, bens e obrigações da entidade.
@@ -128,6 +119,15 @@
 - O perímetro de relatório pode incluir entidades controladas (demonstrações consolidadas), e não apenas a administração direta.
 
 > Pegadinha: A banca diz que a adoção é facultativa, que vale só para entes federados ou que todas as estatais entram.
+
+**Palavras-chave:** representação fidedigna · prestação de contas · contabilidade pública · incerteza · verificabilidade · ativo · características qualitativas · tempestividade
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (24), 2025 (16) — total 40 |
+| FGV | 2026 (12) — total 12 |
 
 **O que a banca cobra**
 
@@ -166,14 +166,6 @@
 ### 2 Princípios e Normas de Contabilidade sob a perspectiva do Setor Público (NBCASP, NBC TSP — Estrutura Conceitual)
 
 🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 7 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C2%20Princ%C3%ADpios%20e%20Normas%20de%20Contabilidade%20sob%20a%20perspectiva%20do%20Setor%20P%C3%BAblico%2C%20em%20especial%20as%20seguintes%20normas%3A%20NBCASP%208%C2%AA%20edi%C3%A7%C3%A3o%2C%20NBC%20TSP%20%E2%80%93%20Estrutura%20Cont%C3%A1b)
-
-**Palavras-chave:** dimensões jurídica, econômica e patrimonial · essência econômica · forma legal · entidades públicas · acesso à informação contábil · ainda for útil · relevância · essência jurídica
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (2), 2026 (1) — total 3 |
 
 **Princípios de contabilidade**
 
@@ -252,6 +244,14 @@
 
 > Pegadinha: A banca lista relevância ou consistência entre as restrições, ou fixa um percentual para a materialidade.
 
+**Palavras-chave:** dimensões jurídica, econômica e patrimonial · essência econômica · forma legal · entidades públicas · acesso à informação contábil · ainda for útil · relevância · essência jurídica
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (2), 2026 (1) — total 3 |
+
 **O que a banca cobra**
 
 - ★ Na contabilização, a essência econômica prevalece sobre a forma jurídica em caso de conflito, considerando-se as dimensões jurídica, econômica e patrimonial do evento.
@@ -291,14 +291,6 @@
 
 🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 13 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C3.1%20Ativo)
 
-**Palavras-chave:** ativo · propriedade legal · recurso controlado · evento passado · potencial de serviços · benefícios econômicos · ativo patrimonial · controle
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (8), 2025 (5) — total 13 |
-
 **Ativo, passivo, receita, despesa e situação patrimonial líquida**
 
 - **Ativo:** recurso **presente**, **controlado** pela entidade, resultante de **evento passado**, com **potencial de serviços ou benefícios econômicos**. No setor público, o motivo principal de manter ativos é o **potencial de serviços**, não a geração de caixa.
@@ -328,6 +320,14 @@
 > Macete: Circulante = até 12 meses; financeiro = sem autorização legislativa; permanente = com autorização.
 
 > Pegadinha: A banca troca o prazo de 12 meses por exercício seguinte ou inverte financeiro e permanente.
+
+**Palavras-chave:** ativo · propriedade legal · recurso controlado · evento passado · potencial de serviços · benefícios econômicos · ativo patrimonial · controle
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (8), 2025 (5) — total 13 |
 
 **O que a banca cobra**
 
@@ -366,14 +366,6 @@
 
 🟢 **3º nível — cobrança baixa** · 12 questões de prova real · ▲ 12 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C3.2%20Passivo)
 
-**Palavras-chave:** passivo · saída de recursos · evento passado · obrigação presente · direito incondicional · refinanciamento · doze meses · obrigação atual
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (7), 2025 (5) — total 12 |
-
 **Ativo, passivo, receita, despesa e situação patrimonial líquida**
 
 - **Ativo:** recurso **presente**, **controlado** pela entidade, resultante de **evento passado**, com **potencial de serviços ou benefícios econômicos**. No setor público, o motivo principal de manter ativos é o **potencial de serviços**, não a geração de caixa.
@@ -401,6 +393,14 @@
 > Macete: Flutuante = curto prazo e flutua; fundada = longo prazo, "fundou" um financiamento.
 
 > Pegadinha: A banca diz que o passivo só nasce com o empenho, ou troca flutuante por fundada.
+
+**Palavras-chave:** passivo · saída de recursos · evento passado · obrigação presente · direito incondicional · refinanciamento · doze meses · obrigação atual
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (7), 2025 (5) — total 12 |
 
 **O que a banca cobra**
 
@@ -439,14 +439,6 @@
 
 🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 7 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C3.3%20Saldo%20Patrimonial)
 
-**Palavras-chave:** patrimônio líquido · resultado patrimonial · saldo patrimonial · passivos · ativos · balanço patrimonial · passivo permanente · superávit financeiro
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (2), 2025 (1) — total 3 |
-
 **Patrimônio líquido, saldo patrimonial e superávit financeiro**
 
 - O **saldo patrimonial** (Lei 4.320, art. 105) é a diferença entre o **ativo** e o **passivo**: o **patrimônio líquido**. Quando o passivo supera o ativo, há **passivo a descoberto** (patrimônio líquido negativo).
@@ -457,6 +449,14 @@
 > Macete: Saldo patrimonial = ativo − passivo. Superávit financeiro = ativo financeiro − passivo financeiro.
 
 > Pegadinha: A banca troca por ativo permanente − passivo permanente ou diz que o resultado patrimonial é a diferença entre receita e despesa orçamentárias.
+
+**Palavras-chave:** patrimônio líquido · resultado patrimonial · saldo patrimonial · passivos · ativos · balanço patrimonial · passivo permanente · superávit financeiro
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (2), 2025 (1) — total 3 |
 
 **O que a banca cobra**
 
@@ -497,14 +497,6 @@
 
 🟢 **3º nível — cobrança baixa** · 15 questões de prova real · ▲ 15 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C4.1%20Qualitativas)
 
-**Palavras-chave:** variação patrimonial aumentativa · variações patrimoniais qualitativas · variação patrimonial qualitativa · variação patrimonial diminutiva · efeito monetário · compra à vista · bem de alto valor · passivo patrimonial
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (11), 2025 (4) — total 15 |
-
 **Qualitativas × quantitativas**
 
 - As variações patrimoniais podem ser **qualitativas** (permutativas: **não alteram o patrimônio líquido**; troca de elementos) ou **quantitativas** (**alteram** o patrimônio líquido: **aumentativas** VPA ou **diminutivas** VPD), efetivas ou potenciais.
@@ -526,6 +518,14 @@
 > Macete: Mexe no patrimônio líquido? Quantitativa. Só troca de lugar? Qualitativa.
 
 > Pegadinha: A banca chama de qualitativa a variação que muda o PL (ou o contrário), ou diz que a qualitativa altera o patrimônio líquido.
+
+**Palavras-chave:** variação patrimonial aumentativa · variações patrimoniais qualitativas · variação patrimonial qualitativa · variação patrimonial diminutiva · efeito monetário · compra à vista · bem de alto valor · passivo patrimonial
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (11), 2025 (4) — total 15 |
 
 **O que a banca cobra**
 
@@ -564,14 +564,6 @@
 
 🟡 **2º nível — cobrança média** · 34 questões de prova real · ▲ 34 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C4.2%20Quantitativas)
 
-**Palavras-chave:** variação patrimonial diminutiva · variação patrimonial aumentativa · fato gerador · terceiro · compromisso firme · regime contábil · iptu · ativo imobilizado
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (18), 2026 (16) — total 34 |
-
 **Qualitativas × quantitativas**
 
 - As variações patrimoniais podem ser **qualitativas** (permutativas: **não alteram o patrimônio líquido**; troca de elementos) ou **quantitativas** (**alteram** o patrimônio líquido: **aumentativas** VPA ou **diminutivas** VPD), efetivas ou potenciais.
@@ -603,6 +595,14 @@
 > Macete: Mexeu no PL = quantitativa. Só trocou ativo por ativo, ou ativo por passivo = qualitativa.
 
 > Pegadinha: A banca classifica a compra de bem ou o empréstimo obtido como VPD/VPA, ou diz que a depreciação é despesa orçamentária.
+
+**Palavras-chave:** variação patrimonial diminutiva · variação patrimonial aumentativa · fato gerador · terceiro · compromisso firme · regime contábil · iptu · ativo imobilizado
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (18), 2026 (16) — total 34 |
 
 **O que a banca cobra**
 
@@ -640,14 +640,6 @@
 
 🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 2 de 2024–26 · 8 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C4.3%20Realiza%C3%A7%C3%A3o%20da%20varia%C3%A7%C3%A3o%20patrimonial)
 
-**Palavras-chave:** variação patrimonial diminutiva · crédito tributário · depreciação · variações patrimoniais aumentativas · fato gerador · regime de competência · execução orçamentária · receita orçamentária
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| FGV | 2026 (2) — total 2 |
-
 **Reconhecimento: fato gerador e competência**
 
 - VPA e VPD seguem o **regime de competência**: reconhecem-se na **ocorrência do fato gerador**, ainda que sem movimentação financeira. Não dependem de entrada ou saída de caixa, nem do ato administrativo, empenho ou liquidação.
@@ -668,6 +660,14 @@
 > Macete: Patrimonial: competência. Orçamento: arrecadação e empenho.
 
 > Pegadinha: A banca diz que o regime de caixa rege os RCPG, ou que a VPD só nasce com o empenho.
+
+**Palavras-chave:** variação patrimonial diminutiva · crédito tributário · depreciação · variações patrimoniais aumentativas · fato gerador · regime de competência · execução orçamentária · receita orçamentária
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| FGV | 2026 (2) — total 2 |
 
 **O que a banca cobra**
 
@@ -705,14 +705,6 @@
 
 🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 2 de 2024–26 · 8 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C4.4%20Resultado%20patrimonial)
 
-**Palavras-chave:** resultado patrimonial · variação patrimonial aumentativa · variações patrimoniais diminutivas · depreciação · autarquia · doação sem encargos · variação patrimonial diminutiva · empenho da despesa
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (1), 2025 (1) — total 2 |
-
 **O que a DVP evidencia e o resultado patrimonial**
 
 - A **DVP** evidencia as **alterações no patrimônio** (qualitativas e quantitativas), **resultantes ou independentes da execução orçamentária**, e indica o **resultado patrimonial do exercício**. Não evidencia o saldo patrimonial (é do balanço patrimonial).
@@ -732,6 +724,14 @@
 > Macete: Quantitativas entram; caixa, empenho, caução e compra de ativo ficam de fora.
 
 > Pegadinha: A banca inclui no resultado fatos qualitativos (operação de crédito, caução, compra de imóvel ou veículo, arrecadação) ou usa o valor arrecadado em vez do lançado.
+
+**Palavras-chave:** resultado patrimonial · variação patrimonial aumentativa · variações patrimoniais diminutivas · depreciação · autarquia · doação sem encargos · variação patrimonial diminutiva · empenho da despesa
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (1), 2025 (1) — total 2 |
 
 **O que a banca cobra**
 
@@ -771,14 +771,6 @@
 
 🔴 **1º nível — cobrança alta** · 55 questões de prova real · ▲ 55 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C5%20Receita%20e%20Despesa%20sob%20o%20enfoque%20patrimonial)
 
-**Palavras-chave:** fato gerador · receita orçamentária · arrecadação · regime orçamentário · variação patrimonial aumentativa · enfoque patrimonial · regime contábil · iptu
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (34), 2026 (21) — total 55 |
-
 **Receita e despesa patrimoniais × orçamentárias**
 
 - Sob o **enfoque patrimonial**, a **receita** é a **VPA** e a **despesa** é a **VPD**, reconhecidas pelo **regime de competência** (fato gerador). Sob o **enfoque orçamentário**, a receita é reconhecida na **arrecadação** (Lei 4.320, art. 35) e a despesa no **empenho**.
@@ -800,6 +792,14 @@
 > Macete: Orçamento: arrecadação e empenho. Patrimônio: fato gerador.
 
 > Pegadinha: A banca diz que toda receita orçamentária é VPA, ou que toda despesa orçamentária é VPD.
+
+**Palavras-chave:** fato gerador · receita orçamentária · arrecadação · regime orçamentário · variação patrimonial aumentativa · enfoque patrimonial · regime contábil · iptu
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (34), 2026 (21) — total 55 |
 
 **O que a banca cobra**
 
@@ -839,15 +839,6 @@
 
 🟡 **2º nível — cobrança média** · 33 questões de prova real · ▲ 20 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C6.1%20Ativo%20Imobilizado)
 
-**Palavras-chave:** custo histórico · custo de reposição · base de mensuração · valor de mercado · capacidade financeira · valor justo · mensuração · ativos
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (6), 2025 (3), 2024 (3), 2022 (3), 2023 (2) — total 17 |
-| FGV | 2022 (6), 2024 (5), 2025 (2), 2023 (2), 2026 (1) — total 16 |
-
 **Reconhecimento e mensuração inicial (NBC TSP 07)**
 
 - **Ativo imobilizado:** item tangível **mantido para uso na produção ou fornecimento de bens e serviços**, para aluguel a terceiros ou fins administrativos, que se espera **utilizar por mais de um período**. Inclui **bens de uso comum do povo** (infraestrutura) quando atendem ao reconhecimento.
@@ -858,6 +849,15 @@
 > Macete: Custo inicial: preço + gastos para deixar pronto. Manutenção = despesa; ampliação = capitaliza.
 
 > Pegadinha: A banca manda capitalizar a manutenção ou mensurar a doação pelo custo histórico (a regra é o valor justo).
+
+**Palavras-chave:** custo histórico · custo de reposição · base de mensuração · valor de mercado · capacidade financeira · valor justo · mensuração · ativos
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (6), 2025 (3), 2024 (3), 2022 (3), 2023 (2) — total 17 |
+| FGV | 2022 (6), 2024 (5), 2025 (2), 2023 (2), 2026 (1) — total 16 |
 
 **O que a banca cobra**
 
@@ -895,14 +895,6 @@
 
 🟡 **2º nível — cobrança média** · 42 questões de prova real · ▲ 42 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C6.2%20Ativo%20Intang%C3%ADvel)
 
-**Palavras-chave:** ativo intangível · valor justo · fase de pesquisa · reavaliação · variação patrimonial diminutiva · valor recuperável · mercado ativo · despesa
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (22), 2026 (20) — total 42 |
-
 **Conceito, reconhecimento e amortização (NBC TSP 08)**
 
 - **Intangível:** ativo **não monetário, identificável e sem substância física**. É identificável quando **separável** (pode ser vendido, transferido, licenciado) ou decorre de **direitos legais ou contratuais**. Ex.: softwares, licenças, direitos de uso, marcas e patentes adquiridas.
@@ -913,6 +905,14 @@
 > Macete: Software e licença = intangível. Pesquisa = despesa. Vida útil indefinida: sem amortização, com teste.
 
 > Pegadinha: A banca diz que o ágio gerado internamente é ativo, ou que a pesquisa é capitalizada, ou que o intangível de vida indefinida é amortizado.
+
+**Palavras-chave:** ativo intangível · valor justo · fase de pesquisa · reavaliação · variação patrimonial diminutiva · valor recuperável · mercado ativo · despesa
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (22), 2026 (20) — total 42 |
 
 **O que a banca cobra**
 
@@ -950,14 +950,6 @@
 
 🔴 **1º nível — cobrança alta** · 47 questões de prova real · ▲ 47 de 2024–26 · 2 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C6.3%20Reavalia%C3%A7%C3%A3o%20e%20redu%C3%A7%C3%A3o%20ao%20valor%20recuper%C3%A1vel)
 
-**Palavras-chave:** valor em uso · valor contábil · valor recuperável · valor justo líquido · potencial de serviços · ativo não gerador de caixa · ativo gerador de caixa · perda
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (24), 2026 (20), 2024 (3) — total 47 |
-
 **Reavaliação**
 
 - No **modelo de reavaliação**, o ativo é mantido pelo **valor justo na data da reavaliação**, menos depreciação e perdas acumuladas. As reavaliações devem ser **regulares** e abranger **toda a classe** de ativos.
@@ -983,6 +975,14 @@
 | Contrapartida | PL (aumento) ou resultado (redução) | Resultado (ou saldo de reavaliação) |
 
 > Pegadinha: A banca diz que o valor recuperável é o menor entre valor justo e valor em uso (é o maior), ou que a perda não admite reversão.
+
+**Palavras-chave:** valor em uso · valor contábil · valor recuperável · valor justo líquido · potencial de serviços · ativo não gerador de caixa · ativo gerador de caixa · perda
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (24), 2026 (20), 2024 (3) — total 47 |
 
 **O que a banca cobra**
 
@@ -1020,14 +1020,6 @@
 
 🟡 **2º nível — cobrança média** · 36 questões de prova real · ▲ 36 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C6.4%20Deprecia%C3%A7%C3%A3o%2C%20amortiza%C3%A7%C3%A3o%20e%20exaust%C3%A3o)
 
-**Palavras-chave:** depreciação · valor residual · ativo imobilizado · vida útil · cotas constantes · valor líquido contábil · exaustão · soma dos dígitos
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (18), 2025 (18) — total 36 |
-
 **Depreciação, amortização e exaustão**
 
 - **Depreciação:** alocação **sistemática** do **valor depreciável** (custo − valor residual) ao longo da **vida útil** do ativo imobilizado tangível. **Amortização:** o mesmo para o **intangível** de vida definida. **Exaustão:** redução de recursos **naturais esgotáveis** (minerais, florestais).
@@ -1038,6 +1030,14 @@
 > Macete: Depreciação: imobilizado. Amortização: intangível. Exaustão: recursos naturais. Terreno não deprecia.
 
 > Pegadinha: A banca manda depreciar terrenos, suspender a depreciação do ativo ocioso, ou trata a revisão da vida útil como erro retroativo.
+
+**Palavras-chave:** depreciação · valor residual · ativo imobilizado · vida útil · cotas constantes · valor líquido contábil · exaustão · soma dos dígitos
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (18), 2025 (18) — total 36 |
 
 **O que a banca cobra**
 
@@ -1077,14 +1077,6 @@
 
 🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 13 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C7.1%20Provis%C3%B5es)
 
-**Palavras-chave:** provisão · provisões · variação patrimonial diminutiva · obrigação presente · perda provável · confiabilidade · 2024 · passivos
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (7), 2026 (6) — total 13 |
-
 **Provisões (NBC TSP 03)**
 
 - **Provisão** é o **passivo de prazo ou valor incertos**. Reconhece-se quando: (a) há **obrigação presente** (legal ou não formalizada) resultante de **evento passado**; (b) é **provável** a saída de recursos (mais provável que improvável); (c) o **valor** pode ser **estimado com confiabilidade**. Faltando qualquer condição, não se reconhece.
@@ -1095,6 +1087,14 @@
 > Macete: Provisão = obrigação presente + provável + estimável.
 
 > Pegadinha: A banca troca provável por possível, ou aceita provisionar perda operacional futura.
+
+**Palavras-chave:** provisão · provisões · variação patrimonial diminutiva · obrigação presente · perda provável · confiabilidade · 2024 · passivos
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (7), 2026 (6) — total 13 |
 
 **O que a banca cobra**
 
@@ -1132,15 +1132,6 @@
 
 🔴 **1º nível — cobrança alta** · 49 questões de prova real · ▲ 44 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C7.2%20Passivos%20Contingentes)
 
-**Palavras-chave:** provisão · passivo contingente · passivo · notas explicativas · provável · passivos contingentes · possível · obrigação presente
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (22), 2026 (20), 2022 (1) — total 43 |
-| FGV | 2024 (2), 2023 (2), 2022 (2) — total 6 |
-
 **Passivos e ativos contingentes (NBC TSP 03)**
 
 - **Passivo contingente:** (a) **obrigação possível**, cuja existência será confirmada por **evento futuro incerto** fora do controle da entidade; ou (b) **obrigação presente** **não reconhecida** porque a saída **não é provável** ou o valor **não é mensurável com confiabilidade**.
@@ -1158,6 +1149,15 @@
 > Macete: Provável: balanço. Possível: nota. Remota: nada.
 
 > Pegadinha: A banca manda provisionar o possível ou divulgar o remoto, ou reconhecer o ativo contingente provável.
+
+**Palavras-chave:** provisão · passivo contingente · passivo · notas explicativas · provável · passivos contingentes · possível · obrigação presente
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (22), 2026 (20), 2022 (1) — total 43 |
+| FGV | 2024 (2), 2023 (2), 2022 (2) — total 6 |
 
 **O que a banca cobra**
 
@@ -1198,8 +1198,6 @@
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C8%20Tratamento%20cont%C3%A1bil%20aplic%C3%A1vel%20aos%20impostos%20e%20contribui%C3%A7%C3%B5es)
 
-**Palavras-chave:** fato gerador · impostos · imposto · atividade estatal específica · transações sem contraprestação · reconhecidos como receita · arrecadação em caixa · evento passado
-
 **Conceito e reconhecimento (NBC TSP 01)**
 
 - **Tributos** (CF e CTN): **impostos**, **taxas** e **contribuições de melhoria**; há ainda as **contribuições sociais** e empréstimos compulsórios. **Imposto** é o tributo cujo fato gerador independe de atividade estatal específica relativa ao contribuinte (CTN, art. 16). **Taxa:** serviço público específico e divisível ou poder de polícia. **Contribuição de melhoria:** valorização de imóvel por obra pública.
@@ -1219,6 +1217,8 @@
 > Macete: Tributo: fato gerador = ativo e VPA; arrecadação = receita orçamentária.
 
 > Pegadinha: A banca diz que o imposto só se reconhece na arrecadação, que o crédito lançado é passivo, ou troca imposto por taxa no conceito.
+
+**Palavras-chave:** fato gerador · impostos · imposto · atividade estatal específica · transações sem contraprestação · reconhecidos como receita · arrecadação em caixa · evento passado
 
 **O que a banca cobra**
 
@@ -1257,14 +1257,6 @@
 
 🟢 **3º nível — cobrança baixa** · 21 questões de prova real · ▲ 21 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C9.1%20Classifica%C3%A7%C3%A3o%20e%20Nomenclatura%20de%20custos)
 
-**Palavras-chave:** direcionadores de custos · bases de rateio · custo · custos indiretos · sistema de custos · objetos de custos · custo do período · regime de competência
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (12), 2026 (6), 2024 (3) — total 21 |
-
 **Classificação e métodos de custeio (NBC TSP 34)**
 
 ⚠️ **Atualizado em 07/12/2026:** NBC TSP 34 (vigente desde 1/1/2024) substituiu a NBC T 16.11
@@ -1287,6 +1279,14 @@
 > Macete: Quatro métodos: direto, variável, absorção parcial e absorção integral (pleno). ABC é técnica.
 
 > Pegadinha: A banca lista ABC, custo-meta ou custo-padrão como "métodos principais", ou diz que o ABC é obrigatório.
+
+**Palavras-chave:** direcionadores de custos · bases de rateio · custo · custos indiretos · sistema de custos · objetos de custos · custo do período · regime de competência
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (12), 2026 (6), 2024 (3) — total 21 |
 
 **O que a banca cobra**
 
@@ -1325,14 +1325,6 @@
 
 🟢 **3º nível — cobrança baixa** · 5 questões de prova real · ▲ 5 de 2024–26 · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C9.2%20Aspectos%20legais%20do%20sistema%20de%20custos)
 
-**Palavras-chave:** lei n.º 4.320/1964 · lei de responsabilidade fiscal · sistema de custos · apuração de custos · serviços industriais · secretaria do tesouro nacional · contabilidade de custos · projetos e atividades
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (5) — total 5 |
-
 **Base legal do sistema de custos**
 
 ⚠️ **Atualizado em 07/12/2026:** NBC TSP 34 revogou a NBC T 16.11
@@ -1342,6 +1334,14 @@
 - A **NBC TSP 34 – Custos no Setor Público** (aprovada em 18/11/2021; aplicável a partir de **1º/1/2024**) **revogou a NBC T 16.11** (SICSP): trata o **sistema de custos** como instrumento de **governança pública** e de uso **gerencial**.
 
 > Pegadinha: A banca diz que a custos é exigência só do setor privado, ou que a LRF dispensa a LDO de tratar custos.
+
+**Palavras-chave:** lei n.º 4.320/1964 · lei de responsabilidade fiscal · sistema de custos · apuração de custos · serviços industriais · secretaria do tesouro nacional · contabilidade de custos · projetos e atividades
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (5) — total 5 |
 
 **O que a banca cobra**
 
@@ -1379,14 +1379,6 @@
 
 🟢 **3º nível — cobrança baixa** · 19 questões de prova real · ▲ 19 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C9.3%20Ambiente%20da%20informa%C3%A7%C3%A3o%20de%20custos)
 
-**Palavras-chave:** siafi · sistema de informação de custos · direcionador de custo · causa e efeito · custos indiretos · custo do período · objetos de custos · siape
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (8), 2024 (6), 2026 (5) — total 19 |
-
 **Sistema de custos, modelo e sistema de informação (NBC TSP 34)**
 
 ⚠️ **Atualizado em 07/12/2026:** NBC TSP 34 substituiu a NBC T 16.11
@@ -1399,6 +1391,14 @@
 > Macete: Sistema de custos = modelo + sistema de informação + funções e responsabilidades. Custo se apura por competência, no momento do consumo.
 
 > Pegadinha: A banca diz que o custo segue a execução orçamentária (empenho), que o porte dispensa o sistema ou que o ABC é obrigatório.
+
+**Palavras-chave:** siafi · sistema de informação de custos · direcionador de custo · causa e efeito · custos indiretos · custo do período · objetos de custos · siape
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (8), 2024 (6), 2026 (5) — total 19 |
 
 **O que a banca cobra**
 
@@ -1436,14 +1436,6 @@
 
 🟢 **3º nível — cobrança baixa** · 7 questões de prova real · ▲ 7 de 2024–26 · 3 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C9.4%20Caracter%C3%ADsticas%20da%20informa%C3%A7%C3%A3o%20de%20custos)
 
-**Palavras-chave:** relevância · informação de custos · custo variável · tempestividade · volume de atividades · relação direta · representação fidedigna · comparabilidade
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (3), 2025 (3), 2024 (1) — total 7 |
-
 **Características qualitativas e evidenciação (NBC TSP 34)**
 
 ⚠️ **Atualizado em 07/12/2026:** NBC TSP 34 substituiu os atributos da NBC T 16.11
@@ -1454,6 +1446,14 @@
 - **Perdas** (redução a valor recuperável, indenizações, catástrofes) **não** são atribuídas aos objetos de custo. A alocação de indiretos deve ser **dispensada** quando for **arbitrária**.
 
 > Pegadinha: A banca troca representação fidedigna por "confiabilidade", inclui atributos da norma revogada (valor social, granularidade) ou diz que o relatório de custos é trimestral obrigatório.
+
+**Palavras-chave:** relevância · informação de custos · custo variável · tempestividade · volume de atividades · relação direta · representação fidedigna · comparabilidade
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (3), 2025 (3), 2024 (1) — total 7 |
 
 **O que a banca cobra**
 
@@ -1491,14 +1491,6 @@
 
 🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 7 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C9.5%20Terminologia%20de%20custos)
 
-**Palavras-chave:** desembolso · pagamento · gasto · valor total · volume de produção · custo indireto · perda · custo direto
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (2), 2024 (1) — total 3 |
-
 **Terminologia (NBC TSP 34)**
 
 ⚠️ **Atualizado em 07/12/2026:** NBC TSP 34 substituiu a NBC T 16.11
@@ -1511,6 +1503,14 @@
 > Macete: Perda: anormal e imprevisível. Custo = consumo de recursos; gasto = dispêndio de ativo ou criação de passivo.
 
 > Pegadinha: A banca diz que o recurso cedido (prédio cedido) não gera custo, ou define perda como gasto voluntário.
+
+**Palavras-chave:** desembolso · pagamento · gasto · valor total · volume de produção · custo indireto · perda · custo direto
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (2), 2024 (1) — total 3 |
 
 **O que a banca cobra**
 
@@ -1550,14 +1550,6 @@
 
 🟡 **2º nível — cobrança média** · 45 questões de prova real · ▲ 45 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C10%20Plano%20de%20contas%20aplicado%20ao%20setor%20p%C3%BAblico)
 
-**Palavras-chave:** pcasp · regras de integridade · contrapartida · classe 6 · natureza de informação de controle · natureza patrimonial · conta de ativo · classe 5
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (25), 2026 (20) — total 45 |
-
 **Estrutura e classes do PCASP**
 
 - O **PCASP** é o plano de contas **padronizado**, aplicável a **todos os entes** (União, estados, DF e municípios) e a **todos os Poderes**, com a **mesma estrutura de contas** para consolidação nacional; cada ente detalha seus níveis inferiores.
@@ -1581,6 +1573,14 @@
 > Macete: 1 e 2 = balanço; 3 e 4 = DVP; 5 e 6 = orçamento; 7 e 8 = controles.
 
 > Pegadinha: A banca troca a posição das classes (ex.: VPA na classe 3) ou diz que o PCASP é facultativo ou só da União.
+
+**Palavras-chave:** pcasp · regras de integridade · contrapartida · classe 6 · natureza de informação de controle · natureza patrimonial · conta de ativo · classe 5
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (25), 2026 (20) — total 45 |
 
 **O que a banca cobra**
 
@@ -1620,15 +1620,6 @@
 
 🔴 **1º nível — cobrança alta** · 68 questões de prova real · ▲ 67 de 2024–26 · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C11.1%20Balan%C3%A7o%20or%C3%A7ament%C3%A1rio)
 
-**Palavras-chave:** balanço orçamentário · resultado orçamentário · restos a pagar · despesa empenhada · superavitário · superávit financeiro · previsão atualizada da receita · créditos adicionais
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (26), 2024 (21), 2026 (20) — total 67 |
-| Elaboração própria | 2010 (1) — total 1 |
-
 **Balanço Orçamentário (BO)**
 
 - **Lei 4.320 (art. 102):** demonstra as **receitas e despesas previstas em confronto com as realizadas**. É o demonstrativo do **aspecto orçamentário**.
@@ -1647,6 +1638,15 @@
 > Macete: BO: previsto × realizado. Resultado = receita realizada − despesa empenhada.
 
 > Pegadinha: A banca usa a despesa paga (ou liquidada) no resultado orçamentário, ou diz que o BO mostra o saldo de caixa.
+
+**Palavras-chave:** balanço orçamentário · resultado orçamentário · restos a pagar · despesa empenhada · superavitário · superávit financeiro · previsão atualizada da receita · créditos adicionais
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (26), 2024 (21), 2026 (20) — total 67 |
+| Elaboração própria | 2010 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -1684,15 +1684,6 @@
 
 🟡 **2º nível — cobrança média** · 37 questões de prova real · ▲ 37 de 2024–26 · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C11.2%20Balan%C3%A7o%20Financeiro)
 
-**Palavras-chave:** balanço financeiro · resultado financeiro · restos a pagar · superávit financeiro · superavitário · saldos em espécie · extraorçamentários · créditos adicionais
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (16), 2024 (13), 2026 (7) — total 36 |
-| Gran Cursos Online | 2026 (1) — total 1 |
-
 **Balanço Financeiro (BF)**
 
 - **Lei 4.320 (art. 103):** demonstra a **receita e a despesa orçamentárias**, os **recebimentos e pagamentos extraorçamentários**, conjugados com os **saldos de caixa** do exercício anterior e os que passam ao seguinte.
@@ -1712,6 +1703,15 @@
 > Macete: BF: orçamentário + extraorçamentário + saldo anterior = saldo seguinte. Ingresso = dispêndio.
 
 > Pegadinha: A banca diz que o BF não traz recebimentos extraorçamentários, ou que a inscrição em restos a pagar é dispêndio.
+
+**Palavras-chave:** balanço financeiro · resultado financeiro · restos a pagar · superávit financeiro · superavitário · saldos em espécie · extraorçamentários · créditos adicionais
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (16), 2024 (13), 2026 (7) — total 36 |
+| Gran Cursos Online | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -1749,16 +1749,6 @@
 
 🟡 **2º nível — cobrança média** · 30 questões de prova real · ▲ 30 de 2024–26 · 1 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C11.3%20Demonstra%C3%A7%C3%A3o%20das%20varia%C3%A7%C3%B5es%20patrimoniais)
 
-**Palavras-chave:** resultado patrimonial · demonstração das variações patrimoniais · variações patrimoniais aumentativas · variações patrimoniais diminutivas · execução orçamentária · indicador de desempenho · saldo patrimonial · variações patrimoniais
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (11), 2025 (5), 2024 (4) — total 20 |
-| FGV | 2025 (5), 2026 (3) — total 8 |
-| Instituto ACCESS | 2026 (1), 2025 (1) — total 2 |
-
 **O que a DVP evidencia e o resultado patrimonial**
 
 - A **DVP** evidencia as **alterações no patrimônio** (qualitativas e quantitativas), **resultantes ou independentes da execução orçamentária**, e indica o **resultado patrimonial do exercício**. Não evidencia o saldo patrimonial (é do balanço patrimonial).
@@ -1788,6 +1778,16 @@
 - Na **DVP consolidada** de cada ente, as contas **intraorçamentárias são excluídas**; a individual as mantém. **VPA e VPD não se compensam**, salvo exigência ou permissão de norma específica. Atos potenciais (contas de compensação) não integram a DVP.
 
 > Pegadinha: A banca diz que a DVP mostra o saldo patrimonial, que dispensa a informação por natureza quando se usa função, ou que o resultado patrimonial mede desempenho.
+
+**Palavras-chave:** resultado patrimonial · demonstração das variações patrimoniais · variações patrimoniais aumentativas · variações patrimoniais diminutivas · execução orçamentária · indicador de desempenho · saldo patrimonial · variações patrimoniais
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (11), 2025 (5), 2024 (4) — total 20 |
+| FGV | 2025 (5), 2026 (3) — total 8 |
+| Instituto ACCESS | 2026 (1), 2025 (1) — total 2 |
 
 **O que a banca cobra**
 
@@ -1825,14 +1825,6 @@
 
 🟡 **2º nível — cobrança média** · 41 questões de prova real · ▲ 41 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C11.4%20Balan%C3%A7o%20patrimonial)
 
-**Palavras-chave:** balanço patrimonial · passivo financeiro · saldo patrimonial · ativo financeiro · autorização orçamentária · superávit financeiro · quadro principal · passivo permanente
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (16), 2025 (14), 2026 (11) — total 41 |
-
 **Balanço Patrimonial (BP)**
 
 - **Lei 4.320 (art. 105):** demonstra o **ativo financeiro e permanente**, o **passivo financeiro e permanente**, o **saldo patrimonial** e as **contas de compensação**. É o demonstrativo do **aspecto patrimonial** em **data certa** (posição).
@@ -1843,6 +1835,14 @@
 > Macete: BP = foto do patrimônio. Quadro do superávit financeiro: ativo financeiro − passivo financeiro.
 
 > Pegadinha: A banca diz que o BP mostra o fluxo do período, ou usa ativo permanente no cálculo do superávit financeiro.
+
+**Palavras-chave:** balanço patrimonial · passivo financeiro · saldo patrimonial · ativo financeiro · autorização orçamentária · superávit financeiro · quadro principal · passivo permanente
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2024 (16), 2025 (14), 2026 (11) — total 41 |
 
 **O que a banca cobra**
 
@@ -1880,14 +1880,6 @@
 
 🟡 **2º nível — cobrança média** · 28 questões de prova real · ▲ 28 de 2024–26 · 3 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C11.5%20Demonstra%C3%A7%C3%A3o%20de%20fluxos%20de%20caixa)
 
-**Palavras-chave:** fluxos de caixa · atividades operacionais · método direto · equivalentes de caixa · atividades de investimento · financiamento · ativo imobilizado · método indireto
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (14), 2025 (11), 2024 (3) — total 28 |
-
 **DFC (NBC TSP 12)**
 
 ⚠️ **Atualizado em 07/12/2026:** MCASP 11ª ed.: método direto; NBC TSP 12 admite direto ou indireto
@@ -1908,6 +1900,14 @@
 > Macete: DFC: operacional, investimento, financiamento. Método direto no setor público.
 
 > Pegadinha: A banca inclui depreciação ou doação como fluxo, ou diz que o método do MCASP é o indireto.
+
+**Palavras-chave:** fluxos de caixa · atividades operacionais · método direto · equivalentes de caixa · atividades de investimento · financiamento · ativo imobilizado · método indireto
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (14), 2025 (11), 2024 (3) — total 28 |
 
 **O que a banca cobra**
 
@@ -1945,14 +1945,6 @@
 
 🟢 **3º nível — cobrança baixa** · 12 questões de prova real · ▲ 12 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C11.6%20Demonstra%C3%A7%C3%A3o%20das%20Muta%C3%A7%C3%B5es%20do%20Patrim%C3%B4nio%20L%C3%ADquido)
 
-**Palavras-chave:** resultado patrimonial · lançamento de impostos · imóvel em doação · folha de pessoal · operação de crédito · recebimento de bem em doação · superavitário · doação
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (9), 2024 (3) — total 12 |
-
 **DMPL**
 
 ⚠️ **Atualizado em 07/12/2026:** MCASP: obrigatória só para estatais dependentes S.A.; facultativa aos demais
@@ -1962,6 +1954,14 @@
 - No **MCASP**, a DMPL é **obrigatória para as empresas estatais dependentes constituídas sob a forma de sociedades anônimas** e **facultativa** para os demais órgãos e entidades dos entes da Federação.
 
 > Pegadinha: A banca diz que a DMPL evidencia o fluxo de caixa ou o resultado orçamentário.
+
+**Palavras-chave:** resultado patrimonial · lançamento de impostos · imóvel em doação · folha de pessoal · operação de crédito · recebimento de bem em doação · superavitário · doação
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (9), 2024 (3) — total 12 |
 
 **O que a banca cobra**
 
@@ -1997,15 +1997,6 @@
 
 🟢 **3º nível — cobrança baixa** · 11 questões de prova real · ▲ 11 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C11.7%20Notas%20explicativas%20%C3%A0s%20demonstra%C3%A7%C3%B5es%20cont%C3%A1beis)
 
-**Palavras-chave:** notas explicativas · demonstrações contábeis · parte integrante · ativo imobilizado · baixa · resultado do período · desreconhecido · investimentos em imóveis
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (3), 2024 (3), 2025 (1) — total 7 |
-| FGV | 2025 (3), 2026 (1) — total 4 |
-
 **Reconhecimento e incerteza de mensuração**
 
 - **Reconhece-se** o item se atender à **definição de elemento** e permitir **mensuração relevante e fidedigna**, observadas as restrições. Se a mensuração não satisfaz as características qualitativas, o recurso **não é reconhecido**.
@@ -2023,6 +2014,15 @@
 > Macete: Nota explica; não conserta o que o balanço deixou de reconhecer.
 
 > Pegadinha: A banca diz que a nota supre a falta de reconhecimento, ou que ela é facultativa.
+
+**Palavras-chave:** notas explicativas · demonstrações contábeis · parte integrante · ativo imobilizado · baixa · resultado do período · desreconhecido · investimentos em imóveis
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (3), 2024 (3), 2025 (1) — total 7 |
+| FGV | 2025 (3), 2026 (1) — total 4 |
 
 **O que a banca cobra**
 
@@ -2060,14 +2060,6 @@
 
 🟢 **3º nível — cobrança baixa** · 15 questões de prova real · ▲ 15 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C11.8%20Consolida%C3%A7%C3%A3o%20das%20demonstra%C3%A7%C3%B5es%20cont%C3%A1beis)
 
-**Palavras-chave:** consolidação · transações recíprocas · políticas contábeis · saldos recíprocos · secretaria do tesouro nacional · intragovernamental · intergovernamental · demonstrações individuais
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (10), 2025 (3), 2024 (2) — total 15 |
-
 **Consolidação das demonstrações**
 
 - **Demonstrações consolidadas** apresentam o **conjunto de entidades** (controladora e controladas) **como se fossem uma só**: somam-se os saldos e **excluem-se** os saldos e as transações **entre as entidades** do conjunto (intragovernamentais), para não duplicar ativos, passivos, receitas e despesas.
@@ -2076,6 +2068,14 @@
 - Na **DVP consolidada**, as contas **intraorçamentárias** são **excluídas**; **VPA e VPD não se compensam**, salvo norma que exija ou permita.
 
 > Pegadinha: A banca diz que a consolidação soma tudo (sem excluir transações internas), ou que só envolve o Poder Executivo.
+
+**Palavras-chave:** consolidação · transações recíprocas · políticas contábeis · saldos recíprocos · secretaria do tesouro nacional · intragovernamental · intergovernamental · demonstrações individuais
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (10), 2025 (3), 2024 (2) — total 15 |
 
 **O que a banca cobra**
 
@@ -2115,14 +2115,6 @@
 
 🟢 **3º nível — cobrança baixa** · 4 questões de prova real · ▲ 4 de 2024–26 · 6 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C12%20Transa%C3%A7%C3%B5es%20no%20setor%20p%C3%BAblico)
 
-**Palavras-chave:** sem contraprestação · contabilidade de hedge · documentação formal · facultada · eficácia do instrumento · instrumento financeiro · contratos formais · não contratual
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (4) — total 4 |
-
 **Transações com e sem contraprestação (NBC TSP 01 e 02)**
 
 - **Sem contraprestação:** a entidade **recebe valor sem entregar valor aproximadamente igual**, ou **entrega valor sem receber** valor aproximadamente igual. São **impostos, transferências, doações, multas e penalidades, perdão de dívida**. **Com contraprestação:** troca de valores aproximadamente iguais (**venda de bens, prestação de serviços**, juros, royalties, dividendos).
@@ -2140,6 +2132,14 @@
 > Macete: Imposto: sem contraprestação. Venda e serviço: com contraprestação.
 
 > Pegadinha: A banca diz que imposto é transação com contraprestação, ou aplica o regime de caixa à venda de serviços.
+
+**Palavras-chave:** sem contraprestação · contabilidade de hedge · documentação formal · facultada · eficácia do instrumento · instrumento financeiro · contratos formais · não contratual
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (4) — total 4 |
 
 **O que a banca cobra**
 
@@ -2179,17 +2179,6 @@
 
 🟡 **2º nível — cobrança média** · 44 questões de prova real · ▲ 44 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C13.1%20Conceito%2C%20etapas%2C%20est%C3%A1gios%20e%20categorias%20econ%C3%B4micas)
 
-**Palavras-chave:** empenho · despesas de exercícios anteriores · investimentos · liquidação · restos a pagar · despesa total com pessoal · orçamento de desempenho · limitação de empenho
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (30) — total 30 |
-| Gran Cursos Online | 2026 (7) — total 7 |
-| AprovaLegis | 2026 (4) — total 4 |
-| Estratégia Concursos | 2026 (3) — total 3 |
-
 **Receita pública**
 
 - **Receita orçamentária** (Lei 4.320): **correntes** (tributária, de contribuições, patrimonial, agropecuária, industrial, de serviços, transferências correntes e outras) e **de capital** (operações de crédito, alienação de bens, amortização de empréstimos concedidos, transferências de capital e outras). **Receitas intraorçamentárias** são entre órgãos do mesmo ente.
@@ -2217,6 +2206,17 @@
 > Macete: Empenho, liquidação, pagamento. Restos a pagar: empenhada e não paga em 31/12.
 
 > Pegadinha: A banca diz que a despesa se reconhece no pagamento ou que o empenho cria direito adquirido.
+
+**Palavras-chave:** empenho · despesas de exercícios anteriores · investimentos · liquidação · restos a pagar · despesa total com pessoal · orçamento de desempenho · limitação de empenho
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (30) — total 30 |
+| Gran Cursos Online | 2026 (7) — total 7 |
+| AprovaLegis | 2026 (4) — total 4 |
+| Estratégia Concursos | 2026 (3) — total 3 |
 
 **O que a banca cobra**
 
@@ -2256,15 +2256,6 @@
 
 🟢 **3º nível — cobrança baixa** · 17 questões de prova real · ▲ 17 de 2024–26 · 2 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C14%20Execu%C3%A7%C3%A3o%20or%C3%A7ament%C3%A1ria%20e%20financeira)
 
-**Palavras-chave:** termo de execução descentralizada · provisão · orçamentos fiscal e da seguridade · trinta dias · siafi · execução orçamentária e financeira · descentralização externa · convênio
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (16) — total 16 |
-| Estratégia Concursos | 2026 (1) — total 1 |
-
 **Programação e execução**
 
 - A **LRF (art. 8º)** manda estabelecer a **programação financeira e o cronograma de execução mensal de desembolso** até **30 dias após a publicação dos orçamentos**. Se a **realização da receita** não comportar o cumprimento das metas, aplica-se a **limitação de empenho e movimentação financeira** (LRF, art. 9º).
@@ -2283,6 +2274,15 @@
 > Macete: Suplementar reforça, especial cria, extraordinário é urgência.
 
 > Pegadinha: A banca diz que o crédito extraordinário depende de lei prévia, ou que a LRF dispensa cronograma de desembolso.
+
+**Palavras-chave:** termo de execução descentralizada · provisão · orçamentos fiscal e da seguridade · trinta dias · siafi · execução orçamentária e financeira · descentralização externa · convênio
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (16) — total 16 |
+| Estratégia Concursos | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -2323,16 +2323,6 @@
 
 🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 13 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Contabilidade%20P%C3%BAblica%7C%7C15%20Suprimento%20de%20Fundos)
 
-**Palavras-chave:** suprimento de fundos · empenho · regime de adiantamento · prestar contas · liquidação · prazo de prestação de contas · forma ordinária · servidor em alcance
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (8) — total 8 |
-| Gran Cursos Online | 2026 (4) — total 4 |
-| AprovaLegis | 2026 (1) — total 1 |
-
 **Regime de adiantamento (Lei 4.320, arts. 68 e 69)**
 
 - **Suprimento de fundos** é o **regime de adiantamento**: entrega de **numerário a servidor**, **sempre precedida de empenho** na dotação própria, para **despesas que não possam subordinar-se ao processo normal de aplicação**; só nos **casos expressamente definidos em lei** (art. 68).
@@ -2343,6 +2333,16 @@
 > Macete: Suprimento: empenho primeiro, servidor responsável, prestação de contas depois; sem alcance e sem 2 adiantamentos.
 
 > Pegadinha: A banca diz que o adiantamento dispensa empenho ou que o servidor em alcance pode receber.
+
+**Palavras-chave:** suprimento de fundos · empenho · regime de adiantamento · prestar contas · liquidação · prazo de prestação de contas · forma ordinária · servidor em alcance
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (8) — total 8 |
+| Gran Cursos Online | 2026 (4) — total 4 |
+| AprovaLegis | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 

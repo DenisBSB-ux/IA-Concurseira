@@ -23,30 +23,6 @@
 
 🟢 **3º nível — cobrança baixa** · 23 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.1%20Fundamentos%20da%20Organiza%C3%A7%C3%A3o%20dos%20Poderes%20e%20do%20Distrito%20Federal%20%28Poder%20Legislativo%2C%20Poder%20Executivo%20e%20Administra%C3%A7%C3%A3o%20P%C3%BAblica%29.)
 
-**Palavras-chave:** objetivos prioritários · valores fundamentais · pluralismo político · valor fundamental · plena cidadania · objetivo prioritário · autonomia como unidade federativa · direito de petição
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (2), 2022 (1) — total 3 |
-| IADES, Administrador | 2023 (2) — total 2 |
-| QUADRIX, Fiscal de Defesa do Consumidor | 2023 (2) — total 2 |
-| IADES, Agente de Vigilância Sanitária | 2023 (2) — total 2 |
-| IBFC, Médico | 2022 (2) — total 2 |
-| IDECAN, Oficial Bombeiro Militar | 2025 (1) — total 1 |
-| Gran Cursos Online | 2026 (1) — total 1 |
-| Estratégia Concursos | 2026 (1) — total 1 |
-| IADES, Gestor Governamental | 2023 (1) — total 1 |
-| QUADRIX, Administrador | 2023 (1) — total 1 |
-| FUNATEC, Técnico em Enfermagem | 2023 (1) — total 1 |
-| FUNATEC, Agente de Vigilância Ambiental em Saúde | 2023 (1) — total 1 |
-| IADES, Tecnólogo | 2022 (1) — total 1 |
-| IBFC, Técnico de Atividades de Trânsito | 2022 (1) — total 1 |
-| IBFC, Assistente de Atividades de Trânsito | 2022 (1) — total 1 |
-| IADES, Professor | 2022 (1) — total 1 |
-| Elaboração própria | s/d (1) — total 1 |
-
 **Resumo teórico**
 
 O DF integra a união indissolúvel da República Federativa do Brasil e tem como valores fundamentais (Art. 2º): a preservação de sua autonomia como unidade federativa, a plena cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa e o pluralismo político. O rol de valores é fechado e não inclui soberania. Os objetivos prioritários (Art. 3º) são outro conjunto: direitos humanos, controle da legalidade pelo cidadão, interesses gerais e coletivos, bem de todos, vida digna, prioridade a educação, saúde, trabalho, transporte, segurança, moradia, saneamento, lazer e assistência social, assistência jurídica integral e gratuita, preservação da identidade, valorização da cultura local e proteção individualizada a vítimas e testemunhas. É assegurado o direito de petição ou representação sem pagamento de taxas ou emolumentos e sem garantia de instância (Art. 4º). A soberania popular é exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos, e mediante plebiscito, referendo e iniciativa popular (Art. 5º). São símbolos a bandeira, o hino e o brasão, e a lei pode estabelecer outros (Art. 7º).
@@ -151,6 +127,30 @@ III - iniciativa popular.
 
 > **Pegadinha provável:** Termos como sessão e orçamento participativo soam a participação, mas não são modalidades de soberania.
 
+**Palavras-chave:** objetivos prioritários · valores fundamentais · pluralismo político · valor fundamental · plena cidadania · objetivo prioritário · autonomia como unidade federativa · direito de petição
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (2), 2022 (1) — total 3 |
+| IADES, Administrador | 2023 (2) — total 2 |
+| QUADRIX, Fiscal de Defesa do Consumidor | 2023 (2) — total 2 |
+| IADES, Agente de Vigilância Sanitária | 2023 (2) — total 2 |
+| IBFC, Médico | 2022 (2) — total 2 |
+| IDECAN, Oficial Bombeiro Militar | 2025 (1) — total 1 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+| IADES, Gestor Governamental | 2023 (1) — total 1 |
+| QUADRIX, Administrador | 2023 (1) — total 1 |
+| FUNATEC, Técnico em Enfermagem | 2023 (1) — total 1 |
+| FUNATEC, Agente de Vigilância Ambiental em Saúde | 2023 (1) — total 1 |
+| IADES, Tecnólogo | 2022 (1) — total 1 |
+| IBFC, Técnico de Atividades de Trânsito | 2022 (1) — total 1 |
+| IBFC, Assistente de Atividades de Trânsito | 2022 (1) — total 1 |
+| IADES, Professor | 2022 (1) — total 1 |
+| Elaboração própria | s/d (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Entre os valores fundamentais está a preservação da autonomia federativa; as demais opções são objetivos prioritários redigidos como valores, e não valores.
@@ -182,41 +182,6 @@ III - iniciativa popular.
 ### 5.2 Da Organização do Distrito Federal.
 
 🟡 **2º nível — cobrança média** · 67 questões de prova real · ▲ 18 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.2%20Da%20Organiza%C3%A7%C3%A3o%20do%20Distrito%20Federal.)
-
-**Palavras-chave:** regiões administrativas · maioria absoluta · descentralização administrativa · deputados distritais · domínio e jurisdição · propaganda político-partidária · reconduzido ao cargo de origem · indenização
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (6), 2022 (3), 2019 (1), 2024 (1) — total 11 |
-| Gran Cursos Online | 2026 (10) — total 10 |
-| Elaboração própria | s/d (5) — total 5 |
-| QUADRIX, Agente Administrativo | 2023 (4), 2021 (1) — total 5 |
-| IADES, Administrador | 2023 (3), 2018 (1) — total 4 |
-| FUNATEC, Agente de Vigilância Ambiental em Saúde | 2023 (3) — total 3 |
-| FCC, Analista Legislativo | 2018 (3) — total 3 |
-| QUADRIX, Administrador | 2024 (3) — total 3 |
-| FUNATEC, Técnico em Enfermagem | 2023 (2) — total 2 |
-| FCC, Consultor Legislativo | 2018 (2) — total 2 |
-| IADES, Especialista em Saúde | 2023 (1), 2018 (1) — total 2 |
-| AprovaLegis | 2026 (1) — total 1 |
-| Estratégia Concursos | 2026 (1) — total 1 |
-| IADES, Técnico de Desenvolvimento Fiscal e Agropecuário | 2023 (1) — total 1 |
-| IBFC, Médico | 2022 (1) — total 1 |
-| IDECAN, Cadete Bombeiro Militar | 2025 (1) — total 1 |
-| QUADRIX, Técnico Administrativo | 2024 (1) — total 1 |
-| IADES, Gestor Governamental | 2023 (1) — total 1 |
-| QUADRIX, Fiscal de Defesa do Consumidor | 2023 (1) — total 1 |
-| QUADRIX, Professor | 2021 (1) — total 1 |
-| Instituto AOCP, Médico | 2018 (1) — total 1 |
-| IADES, Assistente em Serviços de Saúde | 2018 (1) — total 1 |
-| QUADRIX, Analista | 2023 (1) — total 1 |
-| IADES, Soldado | 2018 (1) — total 1 |
-| IADES, Médico | 2018 (1) — total 1 |
-| FUNATEC, Enfermeiro | 2023 (1) — total 1 |
-| FCC, Consultor Técnico Legislativo | 2018 (1) — total 1 |
-| IADES, Técnico | 2022 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -422,6 +387,41 @@ XVI - organização, garantias, direitos e deveres da polícia civil. (Inciso re
 
 > **Pegadinha provável:** Trocar concorrentemente por privativamente ou excluir o orçamento da lista.
 
+**Palavras-chave:** regiões administrativas · maioria absoluta · descentralização administrativa · deputados distritais · domínio e jurisdição · propaganda político-partidária · reconduzido ao cargo de origem · indenização
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (6), 2022 (3), 2019 (1), 2024 (1) — total 11 |
+| Gran Cursos Online | 2026 (10) — total 10 |
+| Elaboração própria | s/d (5) — total 5 |
+| QUADRIX, Agente Administrativo | 2023 (4), 2021 (1) — total 5 |
+| IADES, Administrador | 2023 (3), 2018 (1) — total 4 |
+| FUNATEC, Agente de Vigilância Ambiental em Saúde | 2023 (3) — total 3 |
+| FCC, Analista Legislativo | 2018 (3) — total 3 |
+| QUADRIX, Administrador | 2024 (3) — total 3 |
+| FUNATEC, Técnico em Enfermagem | 2023 (2) — total 2 |
+| FCC, Consultor Legislativo | 2018 (2) — total 2 |
+| IADES, Especialista em Saúde | 2023 (1), 2018 (1) — total 2 |
+| AprovaLegis | 2026 (1) — total 1 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+| IADES, Técnico de Desenvolvimento Fiscal e Agropecuário | 2023 (1) — total 1 |
+| IBFC, Médico | 2022 (1) — total 1 |
+| IDECAN, Cadete Bombeiro Militar | 2025 (1) — total 1 |
+| QUADRIX, Técnico Administrativo | 2024 (1) — total 1 |
+| IADES, Gestor Governamental | 2023 (1) — total 1 |
+| QUADRIX, Fiscal de Defesa do Consumidor | 2023 (1) — total 1 |
+| QUADRIX, Professor | 2021 (1) — total 1 |
+| Instituto AOCP, Médico | 2018 (1) — total 1 |
+| IADES, Assistente em Serviços de Saúde | 2018 (1) — total 1 |
+| QUADRIX, Analista | 2023 (1) — total 1 |
+| IADES, Soldado | 2018 (1) — total 1 |
+| IADES, Médico | 2018 (1) — total 1 |
+| FUNATEC, Enfermeiro | 2023 (1) — total 1 |
+| FCC, Consultor Técnico Legislativo | 2018 (1) — total 1 |
+| IADES, Técnico | 2022 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O território é o espaço sob domínio e jurisdição do próprio DF, e não da União.
@@ -453,40 +453,6 @@ XVI - organização, garantias, direitos e deveres da polícia civil. (Inciso re
 ### 5.3 Da Organização dos Poderes.
 
 🔴 **1º nível — cobrança alta** · 86 questões de prova real · ▲ 20 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.3%20Da%20Organiza%C3%A7%C3%A3o%20dos%20Poderes.)
-
-**Palavras-chave:** câmara legislativa · governador · maioria absoluta · tribunal de contas · secretários de estado · estado de sítio · mesa diretora · parecer prévio
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (11), 2021 (11), 2024 (2), 2019 (1) — total 25 |
-| IADES, Advogado | 2024 (6), 2022 (2), 2021 (1) — total 9 |
-| FCC, Consultor Legislativo | 2018 (3), 2023 (2), 2025 (1) — total 6 |
-| IADES, Soldado | 2018 (4), 2023 (1) — total 5 |
-| FCC, Técnico Legislativo | 2018 (4) — total 4 |
-| IADES, Especialista em Saúde | 2018 (4) — total 4 |
-| FCC, Analista Legislativo | 2021 (3), 2018 (1) — total 4 |
-| Estratégia Concursos | 2026 (2), 2023 (1) — total 3 |
-| AprovaLegis | 2026 (2) — total 2 |
-| Elaboração própria | s/d (2) — total 2 |
-| IADES, Gestor Governamental | 2023 (2) — total 2 |
-| QUADRIX, Técnico Administrativo | 2024 (2) — total 2 |
-| IDECAN, Cadete Bombeiro Militar | 2025 (2) — total 2 |
-| Instituto AOCP, Médico Intensivista | 2018 (2) — total 2 |
-| QUADRIX, Agente Administrativo | 2023 (2) — total 2 |
-| Gran Cursos Online | 2026 (1) — total 1 |
-| FCC, Consultor Técnico Legislativo | 2018 (1) — total 1 |
-| IADES, Gestor | 2024 (1) — total 1 |
-| QUADRIX, Advogado | 2023 (1) — total 1 |
-| FUNATEC, Técnico Administrativo | 2023 (1) — total 1 |
-| FCC, Agente de Polícia Legislativa | 2018 (1) — total 1 |
-| Instituto AOCP, 2º Tenente de Administração | 2023 (1) — total 1 |
-| QUADRIX, Agente de Trânsito | 2022 (1) — total 1 |
-| IADES, Professor | 2022 (1) — total 1 |
-| IDECAN, Oficial Bombeiro Militar | 2025 (1) — total 1 |
-| FUNATEC, Técnico em Enfermagem | 2023 (1) — total 1 |
-| QUADRIX, Fiscal de Defesa do Consumidor | 2023 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -728,6 +694,40 @@ XI – remeter mensagem à ==Câmara Legislativa== por ocasião da abertura da s
 > **Como já foi cobrado — CEBRASPE / 2021:** A respeito das disposições sobre a Polícia Civil na LODF, julgue o item. A função de policial civil é considerada técnica, exigindo do candidato aprovação em concurso público de provas ou de provas e títulos. **Gabarito:** Certo. **Justificativa:** A função de policial civil é de natureza técnica, e o ingresso na carreira exige concurso público, na forma da lei.
 
 > **Pegadinha provável:** A banca pode trocar técnica por jurídica ou administrativa para falsear a natureza da função.
+
+**Palavras-chave:** câmara legislativa · governador · maioria absoluta · tribunal de contas · secretários de estado · estado de sítio · mesa diretora · parecer prévio
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (11), 2021 (11), 2024 (2), 2019 (1) — total 25 |
+| IADES, Advogado | 2024 (6), 2022 (2), 2021 (1) — total 9 |
+| FCC, Consultor Legislativo | 2018 (3), 2023 (2), 2025 (1) — total 6 |
+| IADES, Soldado | 2018 (4), 2023 (1) — total 5 |
+| FCC, Técnico Legislativo | 2018 (4) — total 4 |
+| IADES, Especialista em Saúde | 2018 (4) — total 4 |
+| FCC, Analista Legislativo | 2021 (3), 2018 (1) — total 4 |
+| Estratégia Concursos | 2026 (2), 2023 (1) — total 3 |
+| AprovaLegis | 2026 (2) — total 2 |
+| Elaboração própria | s/d (2) — total 2 |
+| IADES, Gestor Governamental | 2023 (2) — total 2 |
+| QUADRIX, Técnico Administrativo | 2024 (2) — total 2 |
+| IDECAN, Cadete Bombeiro Militar | 2025 (2) — total 2 |
+| Instituto AOCP, Médico Intensivista | 2018 (2) — total 2 |
+| QUADRIX, Agente Administrativo | 2023 (2) — total 2 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+| FCC, Consultor Técnico Legislativo | 2018 (1) — total 1 |
+| IADES, Gestor | 2024 (1) — total 1 |
+| QUADRIX, Advogado | 2023 (1) — total 1 |
+| FUNATEC, Técnico Administrativo | 2023 (1) — total 1 |
+| FCC, Agente de Polícia Legislativa | 2018 (1) — total 1 |
+| Instituto AOCP, 2º Tenente de Administração | 2023 (1) — total 1 |
+| QUADRIX, Agente de Trânsito | 2022 (1) — total 1 |
+| IADES, Professor | 2022 (1) — total 1 |
+| IDECAN, Oficial Bombeiro Militar | 2025 (1) — total 1 |
+| FUNATEC, Técnico em Enfermagem | 2023 (1) — total 1 |
+| QUADRIX, Fiscal de Defesa do Consumidor | 2023 (1) — total 1 |
 
 **O que a banca cobra**
 

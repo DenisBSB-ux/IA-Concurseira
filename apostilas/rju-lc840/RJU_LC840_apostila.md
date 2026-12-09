@@ -46,14 +46,6 @@
 
 🟢 **3º nível — cobrança baixa** · 2 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CDisposi%C3%A7%C3%B5es%20preliminares%20%28arts.%201%C2%BA%20a%203%C2%BA%29)
 
-**Palavras-chave:** lei complementar distrital n.º 840/2011 · aplicável aos dois servidores · provimento efetivo · provimento em comissão · somente podem ser criados por lei · cargos a serem providos em comissão · decreto
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2021 (1), 2014 (1) — total 2 |
-
 **Resumo teórico**
 
 O cargo público é o conjunto de atribuições e responsabilidades previstas na estrutura organizacional e cometidas a um servidor público (art. 3º). Os cargos são criados por lei, com denominação própria e subsídio ou vencimentos pagos pelos cofres públicos. O provimento pode ser em caráter efetivo ou em comissão. A LC 840/2011 vale para quem ocupa cargo público, seja efetivo ou em comissão. Nenhum dos dois tipos de cargo pode ser criado por decreto do chefe do Executivo.
@@ -70,6 +62,14 @@ Parágrafo único. Os cargos públicos são criados por lei, com denominação p
 > **Como já foi cobrado — CEBRASPE / 2021:** Situação hipotética: Jane e Caio exercem cargos públicos em determinado órgão da administração direta em âmbito distrital. O cargo de Jane é de provimento efetivo e o de Caio é de provimento em comissão. Assertiva: Nessa situação, a Lei Complementar Distrital n.º 840/2011 é aplicável aos dois servidores. **Gabarito:** Certo. **Justificativa:** A lei vale para quem ocupa cargo público, seja de provimento efetivo ou em comissão.
 
 > **Como já foi cobrado — CEBRASPE / 2014:** Os cargos para provimento em caráter efetivo somente podem ser criados por lei. No caso de cargos a serem providos em comissão, faculta-se ao chefe do Poder Executivo a sua criação mediante decreto. **Gabarito:** Errado. **Justificativa:** Todo cargo, efetivo ou em comissão, só se cria por lei; não cabe decreto do chefe do Executivo.
+
+**Palavras-chave:** lei complementar distrital n.º 840/2011 · aplicável aos dois servidores · provimento efetivo · provimento em comissão · somente podem ser criados por lei · cargos a serem providos em comissão · decreto
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2021 (1), 2014 (1) — total 2 |
 
 **O que a banca cobra**
 
@@ -93,18 +93,6 @@ Parágrafo único. Os cargos públicos são criados por lei, com denominação p
 ### 2 Cargos públicos e funções de confiança (arts. 4º a 54)
 
 🔴 **1º nível — cobrança alta** · 57 questões de prova real · ▲ 15 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CCargos%20p%C3%BAblicos%20e%20fun%C3%A7%C3%B5es%20de%20confian%C3%A7a%20%28arts.%204%C2%BA%20a%2054%29)
-
-**Palavras-chave:** estágio probatório · recondução · disponibilidade · reintegração · nomeação · efeito retroativo · interinamente · cargo em comissão
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2021 (8), 2017 (7), 2022 (6), 2009 (6), 2023 (2), 2014 (2), 2004 (2), 2024 (1), 2019 (1), 2013 (1), 2002 (1) — total 37 |
-| Gran Cursos Online | 2026 (6) — total 6 |
-| Elaboração própria | s/d (6) — total 6 |
-| AprovaLegis | 2026 (4) — total 4 |
-| Estratégia Concursos | 2026 (4) — total 4 |
 
 **Resumo teórico**
 
@@ -262,6 +250,18 @@ IV – licença para o serviço militar.
 
 > **Pegadinha provável:** A banca troca as consequências: sem posse, a nomeação fica sem efeito; empossado que não entra em exercício é exonerado.
 
+**Palavras-chave:** estágio probatório · recondução · disponibilidade · reintegração · nomeação · efeito retroativo · interinamente · cargo em comissão
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2021 (8), 2017 (7), 2022 (6), 2009 (6), 2023 (2), 2014 (2), 2004 (2), 2024 (1), 2019 (1), 2013 (1), 2002 (1) — total 37 |
+| Gran Cursos Online | 2026 (6) — total 6 |
+| Elaboração própria | s/d (6) — total 6 |
+| AprovaLegis | 2026 (4) — total 4 |
+| Estratégia Concursos | 2026 (4) — total 4 |
+
 **O que a banca cobra**
 
 - ★ Posse em trinta dias da publicação da nomeação; depois dela, cinco dias úteis para entrar em exercício.
@@ -297,18 +297,6 @@ IV – licença para o serviço militar.
 ### 3 Direitos (arts. 66 a 179)
 
 🔴 **1º nível — cobrança alta** · 43 questões de prova real · ▲ 11 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CDireitos%20%28arts.%2066%20a%20179%29)
-
-**Palavras-chave:** periculosidade · estágio probatório · gratificação por encargo de curso ou concurso · insalubridade · parcelamento · setenta e duas horas · doença em pessoa da família · acumuláveis
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (15), 2021 (3), 2022 (3), 2024 (2), 2009 (2), 2019 (1), 2017 (1) — total 27 |
-| Estratégia Concursos | 2023 (5), 2026 (2) — total 7 |
-| Gran Cursos Online | 2026 (6) — total 6 |
-| Elaboração própria | s/d (2) — total 2 |
-| AprovaLegis | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -480,6 +468,18 @@ IV – indenizações.
 
 > **Como já foi cobrado — Elaboração própria / s/d:** A remuneração de caráter proporcional percebida por servidor distrital em virtude de substituição legal de cargo em comissão integra a base de cálculo para fins de pagamento do décimo terceiro salário. **Gabarito:** Certo. **Justificativa:** O décimo terceiro incide sobre a parcela paga pelo exercício de função de confiança ou cargo em comissão, de forma proporcional.
 
+**Palavras-chave:** periculosidade · estágio probatório · gratificação por encargo de curso ou concurso · insalubridade · parcelamento · setenta e duas horas · doença em pessoa da família · acumuláveis
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (15), 2021 (3), 2022 (3), 2024 (2), 2009 (2), 2019 (1), 2017 (1) — total 27 |
+| Estratégia Concursos | 2023 (5), 2026 (2) — total 7 |
+| Gran Cursos Online | 2026 (6) — total 6 |
+| Elaboração própria | s/d (2) — total 2 |
+| AprovaLegis | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Quem recebe diária ou passagem e não viaja, por qualquer motivo, devolve tudo em setenta e duas horas da data da viagem.
@@ -515,15 +515,6 @@ IV – indenizações.
 ### 4 Deveres (art. 180)
 
 🟢 **3º nível — cobrança baixa** · 5 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CDeveres%20%28art.%20180%29)
-
-**Palavras-chave:** defesa de direito · economia do material · presteza · expedição de certidões · patrimônio público · dever funcional · certidões · requisições
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2022 (1), 2025 (1), 2023 (1), 2004 (1) — total 4 |
-| Gran Cursos Online | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -586,6 +577,15 @@ c) as ==requisições== para a defesa da administração pública.
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Constitui dever do servidor zelar pela economia do material e pela conservação do patrimônio público. **Gabarito:** Certo. **Justificativa:** Zelar pela economia do material e pela conservação do patrimônio público é dever do servidor.
 
+**Palavras-chave:** defesa de direito · economia do material · presteza · expedição de certidões · patrimônio público · dever funcional · certidões · requisições
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2022 (1), 2025 (1), 2023 (1), 2004 (1) — total 4 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O dever de atender com presteza alcança o público, as certidões para defesa de direito pessoal e as requisições de defesa da administração.
@@ -608,16 +608,6 @@ c) as ==requisições== para a defesa da administração pública.
 ### 5 Regime disciplinar (arts. 181 a 210)
 
 🔴 **1º nível — cobrança alta** · 53 questões de prova real · ▲ 16 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CRegime%20disciplinar%20%28arts.%20181%20a%20210%29)
-
-**Palavras-chave:** suspensão · advertência · responsabilidade administrativa · reincidência · demissão · identificação funcional · cancelamento · dois anos
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (18), 2024 (8), 2019 (5), 2009 (4), 2021 (3), 2014 (3), 2004 (2), 2022 (1), 2026 (1), 2017 (1) — total 46 |
-| Gran Cursos Online | 2026 (6) — total 6 |
-| AprovaLegis | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -856,6 +846,16 @@ II – o servidor fica obrigado a cumprir integralmente a jornada de trabalho a 
 
 > **Pegadinha provável:** Outros percentuais ou a dispensa do trabalho, que trocam a regra da multa.
 
+**Palavras-chave:** suspensão · advertência · responsabilidade administrativa · reincidência · demissão · identificação funcional · cancelamento · dois anos
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (18), 2024 (8), 2019 (5), 2009 (4), 2021 (3), 2014 (3), 2004 (2), 2022 (1), 2026 (1), 2017 (1) — total 46 |
+| Gran Cursos Online | 2026 (6) — total 6 |
+| AprovaLegis | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Só a absolvição criminal por negativa de autoria ou inexistência do fato afasta a responsabilidade administrativa; falta de provas não basta.
@@ -891,16 +891,6 @@ II – o servidor fica obrigado a cumprir integralmente a jornada de trabalho a 
 ### 6 Processos de apuração de infração disciplinar (arts. 211 a 267)
 
 🟡 **2º nível — cobrança média** · 27 questões de prova real · ▲ 7 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CProcessos%20de%20apura%C3%A7%C3%A3o%20de%20infra%C3%A7%C3%A3o%20disciplinar%20%28arts.%20211%20a%20267%29)
-
-**Palavras-chave:** sindicância patrimonial · sessenta dias · três servidores estáveis · processo disciplinar · comissão processante · investigação preliminar · exclusivamente investigativo · sindicância
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2019 (4), 2023 (3), 2009 (3), 2021 (2), 2024 (2), 2017 (1), 2014 (1) — total 16 |
-| Elaboração própria | s/d (6) — total 6 |
-| Gran Cursos Online | 2026 (5) — total 5 |
 
 **Resumo teórico**
 
@@ -1091,6 +1081,16 @@ II – apurar a materialidade de infração disciplinar sobre a qual haja apenas
 
 > **Pegadinha provável:** A banca usaria o prazo do processo disciplinar ou tornaria a sindicância improrrogável.
 
+**Palavras-chave:** sindicância patrimonial · sessenta dias · três servidores estáveis · processo disciplinar · comissão processante · investigação preliminar · exclusivamente investigativo · sindicância
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2019 (4), 2023 (3), 2009 (3), 2021 (2), 2024 (2), 2017 (1), 2014 (1) — total 16 |
+| Elaboração própria | s/d (6) — total 6 |
+| Gran Cursos Online | 2026 (5) — total 5 |
+
 **O que a banca cobra**
 
 - ★ A sindicância tem prazo de até trinta dias, prorrogável por igual período a critério da autoridade, e não sessenta dias.
@@ -1126,14 +1126,6 @@ II – apurar a materialidade de infração disciplinar sobre a qual haja apenas
 ### 7 Carreiras, regime e jornada de trabalho (arts. 55 a 65)
 
 🟢 **3º nível — cobrança baixa** · 12 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CCarreiras%2C%20regime%20e%20jornada%20de%20trabalho%20%28arts.%2055%20a%2065%29)
-
-**Palavras-chave:** horário especial · anuência do servidor · junta médica oficial · educação superior · decreto · provimento efetivo · jornada de trabalho · 30 horas semanais
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (7), 2024 (2), 2021 (2), 2019 (1) — total 12 |
 
 **Resumo teórico**
 
@@ -1269,6 +1261,14 @@ b) falecimento do cônjuge, companheiro, parceiro homoafetivo, pai, mãe, padras
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Em regra, a promoção é a movimentação de servidor público do último padrão de uma classe para o primeiro padrão da classe imediatamente superior e ocorre - A) somente por merecimento, não interrompendo o tempo de exercício no cargo. - B) somente por antiguidade, interrompendo o tempo de exercício no cargo. - C) por merecimento ou por antiguidade, não interrompendo o tempo de exercício no cargo. - D) por merecimento ou por antiguidade, interrompendo o tempo de exercício no cargo. **Gabarito:** C. **Justificativa:** A promoção ocorre por merecimento ou antiguidade e não interrompe o tempo de exercício, e não só por merecimento.
 
+**Palavras-chave:** horário especial · anuência do servidor · junta médica oficial · educação superior · decreto · provimento efetivo · jornada de trabalho · 30 horas semanais
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (7), 2024 (2), 2021 (2), 2019 (1) — total 12 |
+
 **O que a banca cobra**
 
 - ★ Abandono exige mais de trinta dias consecutivos; faltas interpoladas (mais de sessenta dias em doze meses) são inassiduidade habitual, e não abandono.
@@ -1302,15 +1302,6 @@ b) falecimento do cônjuge, companheiro, parceiro homoafetivo, pai, mãe, padras
 ### 8 Seguridade social (arts. 268 a 277)
 
 🟢 **3º nível — cobrança baixa** · 12 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CSeguridade%20social%20%28arts.%20268%20a%20277%29)
-
-**Palavras-chave:** tratamento especializado · instituição privada · readaptação funcional · pensão por morte · acidentado em serviço · capacidade física ou mental · reintegração · comprovadamente reduzida
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (10) — total 10 |
-| CEBRASPE | 2019 (1), 2009 (1) — total 2 |
 
 **Resumo teórico**
 
@@ -1441,6 +1432,15 @@ II – à totalidade da remuneração do servidor no cargo efetivo na data anter
 
 > **Como já foi cobrado — Elaboração própria / s/d:** O cálculo e a concessão do benefício de pensão por morte devem ser regidos de forma estrita pela legislação vigente na data em que ocorrer o falecimento do segurado instituidor do benefício. **Gabarito:** Certo. **Justificativa:** A pensão é concedida com base na legislação vigente na data do falecimento, vedado novo cálculo pelo reajuste do teto do RGPS.
 
+**Palavras-chave:** tratamento especializado · instituição privada · readaptação funcional · pensão por morte · acidentado em serviço · capacidade física ou mental · reintegração · comprovadamente reduzida
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | s/d (10) — total 10 |
+| CEBRASPE | 2019 (1), 2009 (1) — total 2 |
+
 **O que a banca cobra**
 
 - ★ O servidor acidentado em serviço pode ser tratado em instituição privada às expensas do DF, em caráter de exceção.
@@ -1476,15 +1476,6 @@ II – à totalidade da remuneração do servidor no cargo efetivo na data anter
 ### 9 Disposições finais e transitórias (arts. 278 a 295)
 
 🟢 **3º nível — cobrança baixa** · 10 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CDisposi%C3%A7%C3%B5es%20finais%20e%20transit%C3%B3rias%20%28arts.%20278%20a%20295%29)
-
-**Palavras-chave:** elogio · premiação · ideias, inventos ou trabalhos · dia do servidor público · vinte e oito de outubro · livre associação sindical · substituto processual · sindicato
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (9) — total 9 |
-| CEBRASPE | 2017 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -1572,6 +1563,15 @@ II – concessão de medalha, diploma de honra ao mérito, condecoração e ==el
 
 > **Como já foi cobrado — Elaboração própria / s/d:** Ficam mantidas as normas regulamentares e decretos distritais expedidos sob a legislação anterior, as quais perdem vigência unicamente se conflitarem expressamente com as disposições da Lei Complementar Distrital nº 840/2011. **Gabarito:** Errado. **Justificativa:** As normas regulamentares anteriores ficam mantidas até sua adequação, exceto no que conflitarem; o item restringe a regra com unicamente e expressamente.
 
+**Palavras-chave:** elogio · premiação · ideias, inventos ou trabalhos · dia do servidor público · vinte e oito de outubro · livre associação sindical · substituto processual · sindicato
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | s/d (9) — total 9 |
+| CEBRASPE | 2017 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Podem ser instituídos incentivos funcionais: prêmio por ideias, inventos ou trabalhos e concessão de elogio, medalha e diploma de honra ao mérito.
@@ -1604,14 +1604,6 @@ II – concessão de medalha, diploma de honra ao mérito, condecoração e ==el
 ### 10 CF/88 arts. 37 a 41 (servidores públicos)
 
 🟢 **3º nível — cobrança baixa** · 20 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CCF%2F88%20arts.%2037%20a%2041%20%28servidores%20p%C3%BAblicos%29)
-
-**Palavras-chave:** compatibilidade de horários · estrangeiros · terminantemente vedado · requisitos estabelecidos em lei · concurso público de provas ou de provas e títulos · cargo em comissão · livre nomeação e exoneração · até dois anos
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (20) — total 20 |
 
 **Resumo teórico**
 
@@ -1717,6 +1709,14 @@ III - no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e
 
 
 > **Como já foi cobrado — Elaboração própria / s/d:** A Constituição Federal de 1988 proíbe a existência de mais de um regime próprio de previdência social e de mais de um órgão ou entidade gestora desse regime em cada ente federativo. **Gabarito:** Certo. **Justificativa:** É vedada a existência de mais de um regime próprio de previdência e de mais de um órgão gestor desse regime em cada ente federativo.
+
+**Palavras-chave:** compatibilidade de horários · estrangeiros · terminantemente vedado · requisitos estabelecidos em lei · concurso público de provas ou de provas e títulos · cargo em comissão · livre nomeação e exoneração · até dois anos
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | s/d (20) — total 20 |
 
 **O que a banca cobra**
 

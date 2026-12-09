@@ -64,17 +64,6 @@
 
 🔴 **1º nível — cobrança alta** · 46 questões de prova real · ▲ 19 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CComposi%C3%A7%C3%A3o%2C%20Conselheiros%20e%20Auditores)
 
-**Palavras-chave:** auditor · auditores · vitaliciedade · juiz de direito · plenário · trinta dias · acionista ou cotista · sociedade comercial
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (14), 2026 (4) — total 18 |
-| CEBRASPE, Procurador do MP de Contas | 2024 (15) — total 15 |
-| CEBRASPE, Conselheiro | 2021 (10) — total 10 |
-| CEBRASPE, Auditor de Controle Externo | 2021 (2), 2014 (1) — total 3 |
-
 **Resumo teórico**
 
 O Auditor, quando substitui Conselheiro, tem as mesmas garantias e impedimentos do titular e os direitos e prerrogativas dele no Plenário (art. 43). Não pode votar nem ser votado nas eleições para Presidente, Vice-Presidente, Corregedor, Conselheiro-Ouvidor, Regente da Escola de Contas Públicas, Conselheiro de Relações Institucionais e Conselheiro-Presidente da Comissão de Regimento e de Jurisprudência. Nas demais atribuições do cargo, tem as garantias e impedimentos de Juiz de Direito do TJDFT. O Presidente convoca o Auditor para ausências superiores a duas sessões consecutivas (art. 44). A convocação cessa se o Auditor entrar em férias. O art. 45 trata das competências do Auditor e da ordem de preferência, que segue a antiguidade no cargo, depois a idade maior e, por fim, o maior tempo de serviço público. Os Conselheiros tomam posse em sessão especial, com prazo de trinta dias da publicação da nomeação, prorrogável por até sessenta dias (art. 25). A escala de férias é aprovada pelo Plenário na primeira quinzena de dezembro (art. 32). Não podem coincidir as férias de mais de três Conselheiros. Parentes até o 2º grau não podem ser Conselheiros ao mesmo tempo (art. 28).
@@ -224,6 +213,17 @@ Parágrafo único. A preferência dos ==Auditores== será determinada, sucessiva
 
 > **Pegadinha provável:** A banca trocaria dois anos por outro prazo.
 
+**Palavras-chave:** auditor · auditores · vitaliciedade · juiz de direito · plenário · trinta dias · acionista ou cotista · sociedade comercial
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | s/d (14), 2026 (4) — total 18 |
+| CEBRASPE, Procurador do MP de Contas | 2024 (15) — total 15 |
+| CEBRASPE, Conselheiro | 2021 (10) — total 10 |
+| CEBRASPE, Auditor de Controle Externo | 2021 (2), 2014 (1) — total 3 |
+
 **O que a banca cobra**
 
 - ★ Não podem coincidir, no todo ou em parte, as férias de mais de três Conselheiros, e não de mais de dois.
@@ -257,20 +257,6 @@ Parágrafo único. A preferência dos ==Auditores== será determinada, sucessiva
 ### 2 Competência e Atribuições do TCDF
 
 🟡 **2º nível — cobrança média** · 28 questões de prova real · ▲ 10 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CCompet%C3%AAncia%20e%20Atribui%C3%A7%C3%B5es%20do%20TCDF)
-
-**Palavras-chave:** câmara legislativa · sucessores · plenário · comissão de regimento e de jurisprudência · reparar o débito · quaisquer atos de gestão · assembleia geral · sociedades anônimas
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (8), 2026 (2) — total 10 |
-| CEBRASPE, Conselheiro | 2021 (5) — total 5 |
-| CEBRASPE, Auditor de Controle Externo | 2021 (3), 2023 (1), 2002 (1) — total 5 |
-| Gran Cursos Online | 2026 (3) — total 3 |
-| CEBRASPE, Procurador do MP de Contas | 2024 (3) — total 3 |
-| AprovaLegis | 2026 (1) — total 1 |
-| Estratégia Concursos | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -470,6 +456,20 @@ XI - decidir as questões administrativas ou, quando considerá-las relevantes, 
 
 > **Pegadinha provável:** A banca atribuiria a direção do Plenário a outro Conselheiro ou tornaria a jurisdição compartilhada.
 
+**Palavras-chave:** câmara legislativa · sucessores · plenário · comissão de regimento e de jurisprudência · reparar o débito · quaisquer atos de gestão · assembleia geral · sociedades anônimas
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | s/d (8), 2026 (2) — total 10 |
+| CEBRASPE, Conselheiro | 2021 (5) — total 5 |
+| CEBRASPE, Auditor de Controle Externo | 2021 (3), 2023 (1), 2002 (1) — total 5 |
+| Gran Cursos Online | 2026 (3) — total 3 |
+| CEBRASPE, Procurador do MP de Contas | 2024 (3) — total 3 |
+| AprovaLegis | 2026 (1) — total 1 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A jurisdição alcança os sucessores dos responsáveis, que respondem apenas até o limite do valor do patrimônio transferido.
@@ -503,16 +503,6 @@ XI - decidir as questões administrativas ou, quando considerá-las relevantes, 
 ### 3 Ministério Público de Contas (MP/TCDF)
 
 🟢 **3º nível — cobrança baixa** · 15 questões de prova real · ▲ 9 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CMinist%C3%A9rio%20P%C3%BAblico%20de%20Contas%20%28MP%2FTCDF%29)
-
-**Palavras-chave:** legitimidade · mandado de segurança · própria corte · procurador-geral · designação expressa · legitimidade ativa · obrigatória · tomada ou prestação de contas
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE, Procurador do MP de Contas | 2024 (7) — total 7 |
-| Elaboração própria | s/d (4), 2026 (2) — total 6 |
-| CEBRASPE, Auditor de Controle Externo | 2014 (1), 2023 (1) — total 2 |
 
 **Resumo teórico**
 
@@ -576,6 +566,16 @@ III - superveniência de documento novo com eficácia sobre a prova produzida.
 
 > **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2014:** Com a finalidade de assegurar a devida isenção no julgamento, o Ministério Público pode recorrer de decisão do TCDF in processo de tomada de contas, interpondo pedido de revisão, com efeito suspensivo, que será distribuído a outro relator. **Gabarito:** Errado. **Justificativa:** O pedido de revisão é interposto sem efeito suspensivo; o item lhe dá efeito suspensivo.
 
+**Palavras-chave:** legitimidade · mandado de segurança · própria corte · procurador-geral · designação expressa · legitimidade ativa · obrigatória · tomada ou prestação de contas
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE, Procurador do MP de Contas | 2024 (7) — total 7 |
+| Elaboração própria | s/d (4), 2026 (2) — total 6 |
+| CEBRASPE, Auditor de Controle Externo | 2014 (1), 2023 (1) — total 2 |
+
 **O que a banca cobra**
 
 - ★ Sem designação expressa, o Procurador-Geral é substituído pelo Procurador mais antigo, e não pelo mais idoso.
@@ -607,17 +607,6 @@ III - superveniência de documento novo com eficácia sobre a prova produzida.
 ### 4 Processo, Fiscalização e Sanções
 
 🟢 **3º nível — cobrança baixa** · 16 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CProcesso%2C%20Fiscaliza%C3%A7%C3%A3o%20e%20San%C3%A7%C3%B5es)
-
-**Palavras-chave:** plenário · medidas cautelares urgentes · trancamento das contas · sinistro · 5 anos · monitoramento · cumprimento de suas deliberações · acompanhamento
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (10) — total 10 |
-| CEBRASPE, Conselheiro | 2021 (3) — total 3 |
-| CEBRASPE, Procurador do MP de Contas | 2024 (2) — total 2 |
-| CEBRASPE, Auditor de Controle Externo | 2014 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -760,6 +749,17 @@ VII – reincidência no descumprimento de determinação do Tribunal.
 
 > **Como já foi cobrado — CEBRASPE, Conselheiro / 2021:** O Regimento Interno do TCDF prevê as sanções de multa, inabilitação para o exercício de cargo em comissão ou função de confiança no âmbito da administração pública do Distrito Federal, desde que haja concordância da maioria absoluta do Plenário do tribunal, e declaração de inidoneidade de licitante fraudador para participar de licitação na administração pública do Distrito Federal. **Gabarito:** Errado. **Justificativa:** O Regimento prevê multa e inabilitação por maioria absoluta, mas não a inidoneidade de licitante fraudador.
 
+**Palavras-chave:** plenário · medidas cautelares urgentes · trancamento das contas · sinistro · 5 anos · monitoramento · cumprimento de suas deliberações · acompanhamento
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | s/d (10) — total 10 |
+| CEBRASPE, Conselheiro | 2021 (3) — total 3 |
+| CEBRASPE, Procurador do MP de Contas | 2024 (2) — total 2 |
+| CEBRASPE, Auditor de Controle Externo | 2014 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Contas iliquidáveis por sinistro levam ao trancamento; passados cinco anos da publicação da decisão terminativa sem fatos novos, há baixa na responsabilidade.
@@ -794,15 +794,6 @@ VII – reincidência no descumprimento de determinação do Tribunal.
 ### 5 Composição, organização e eleição dos dirigentes
 
 🟢 **3º nível — cobrança baixa** · 6 questões de prova real · ▲ 6 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CComposi%C3%A7%C3%A3o%2C%20organiza%C3%A7%C3%A3o%20e%20elei%C3%A7%C3%A3o%20dos%20dirigentes)
-
-**Palavras-chave:** eleição · sete conselheiros · câmara legislativa · conselheiros efetivos · mandato de dois anos · antiguidade e merecimento · escrutínio secreto · quórum de cinco
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Gran Cursos Online | 2026 (5) — total 5 |
-| Estratégia Concursos | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -887,6 +878,15 @@ Parágrafo único. Quando no exercício regular das demais atribuições de seu 
 
 > **Como já foi cobrado — Estratégia Concursos / 2026:** Os conselheiros e os conselheiros-substitutos convocados elegem o Presidente, o Vice-Presidente, o Corregedor, o Ouvidor, o Regente da Escola de Contas Públicas, o Conselheiro de Relações Institucionais e o Conselheiro-Presidente da Comissão de Regimento e de Jurisprudência, para mandato de dois anos. **Gabarito:** Errado. **Justificativa:** Os Conselheiros efetivos elegem os cargos de direção para mandato de dois anos.
 
+**Palavras-chave:** eleição · sete conselheiros · câmara legislativa · conselheiros efetivos · mandato de dois anos · antiguidade e merecimento · escrutínio secreto · quórum de cinco
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Gran Cursos Online | 2026 (5) — total 5 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O TCDF tem sete Conselheiros: três escolhidos pelo Governador, com aprovação da Câmara Legislativa (um livre e dois alternadamente entre Auditores e MP), e quatro pela Câmara.
@@ -914,16 +914,6 @@ Parágrafo único. Quando no exercício regular das demais atribuições de seu 
 ### 6 Serviços Auxiliares e Servidores
 
 🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 7 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CServi%C3%A7os%20Auxiliares%20e%20Servidores)
-
-**Palavras-chave:** instrução normativa · serviços auxiliares · área fim · controle externo · jurisdição · voto vencedor · livre provimento · regulamentar matéria
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (4), 2026 (2) — total 6 |
-| CEBRASPE, Procurador do MP de Contas | 2024 (5) — total 5 |
-| CEBRASPE, Auditor de Controle Externo | 2021 (1), 2023 (1) — total 2 |
 
 **Resumo teórico**
 
@@ -1054,6 +1044,16 @@ IV – guardar sigilo sobre dados e informações obtidos em decorrência do exe
 
 > **Como já foi cobrado — Elaboração própria / s/d:** As unidades de instrução técnica integrantes dos Serviços Auxiliares do TCDF submetem-se ao poder hierárquico e diretivo de mérito dos órgãos de cúpula e dos gabinetes de relatores, os quais detêm poderes de alteração ou veto sobre os relatórios técnicos elaborados pelas auditorias antes do envio dos autos ao Plenário. **Gabarito:** Errado. **Justificativa:** Os Serviços Auxiliares prestam apoio técnico e executam serviços administrativos; o Regimento não dá à cúpula poder de alteração ou veto sobre relatórios técnicos.
 
+**Palavras-chave:** instrução normativa · serviços auxiliares · área fim · controle externo · jurisdição · voto vencedor · livre provimento · regulamentar matéria
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | s/d (4), 2026 (2) — total 6 |
+| CEBRASPE, Procurador do MP de Contas | 2024 (5) — total 5 |
+| CEBRASPE, Auditor de Controle Externo | 2021 (1), 2023 (1) — total 2 |
+
 **O que a banca cobra**
 
 - ★ Os cargos de direção e assessoramento da área fim são ocupados por servidores da carreira de Controle Externo, e não de livre provimento.
@@ -1084,15 +1084,6 @@ IV – guardar sigilo sobre dados e informações obtidos em decorrência do exe
 ### 7 Conselheiros: vedações, ausências e impedimentos
 
 🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CConselheiros%3A%20veda%C3%A7%C3%B5es%2C%20aus%C3%AAncias%20e%20impedimentos)
-
-**Palavras-chave:** vedações do conselheiro · associação de classe · sem remuneração · cargo de direção · substituição de conselheiro · auditor · ordem de antiguidade · tempo de serviço público
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Gran Cursos Online | 2026 (2) — total 2 |
-| Estratégia Concursos | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -1152,6 +1143,15 @@ Parágrafo único. O cargo de Conselheiro, no caso de vacância, será exercido,
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** Nas ausências ou impedimentos dos Conselheiros, sua substituição pelos Auditores, mediante convocação do Presidente, observará inicialmente a antiguidade no cargo; havendo idêntica antiguidade, prevalecerá a maior idade e, persistindo a igualdade, o maior tempo de serviço público. **Gabarito:** Certo. **Justificativa:** Na substituição de Conselheiro por Auditor, vale a antiguidade no cargo; se idêntica, a idade maior e, por fim, o maior tempo de serviço público.
 
+**Palavras-chave:** vedações do conselheiro · associação de classe · sem remuneração · cargo de direção · substituição de conselheiro · auditor · ordem de antiguidade · tempo de serviço público
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Gran Cursos Online | 2026 (2) — total 2 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ É vedado ao Conselheiro exercer cargo técnico ou de direção em sociedade civil, associação ou fundação, salvo em associação de classe, sem remuneração.
@@ -1176,14 +1176,6 @@ Parágrafo único. O cargo de Conselheiro, no caso de vacância, será exercido,
 ### 8 Comunicação das decisões
 
 🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CComunica%C3%A7%C3%A3o%20das%20decis%C3%B5es)
-
-**Palavras-chave:** comunicações processuais · meio eletrônico · carta registrada · edital
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Gran Cursos Online | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -1218,6 +1210,14 @@ II – consideram-se realizadas as notificações pela publicação no Diário O
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** As comunicações processuais no âmbito do TCDF devem ser realizadas prioritariamente por correspondência registrada com aviso de recebimento, admitindo-se a utilização de aplicativos de mensagens ou correio eletrônico apenas subsidiariamente, quando frustrada a comunicação postal. **Gabarito:** Errado. **Justificativa:** A comunicação processual pode ser feita por meio eletrônico, carta registrada com aviso de recebimento ou edital; o item torna a via postal a regra e a eletrônica subsidiária.
 
+**Palavras-chave:** comunicações processuais · meio eletrônico · carta registrada · edital
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Gran Cursos Online | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A comunicação processual pode ser feita por meio eletrônico, carta registrada com aviso de recebimento ou edital; o item torna a via postal a regra e a eletrônica subsidiária.
@@ -1240,16 +1240,6 @@ II – consideram-se realizadas as notificações pela publicação no Diário O
 ### 9 Processo Normativo e Jurisprudência
 
 🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 4 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CProcesso%20Normativo%20e%20Jurisprud%C3%AAncia)
-
-**Palavras-chave:** súmula · procurador-geral · maioria absoluta · comissão de regimento e jurisprudência · emenda ao regimento interno · dois terços · número do enunciado · dispensa
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (5), 2026 (1) — total 6 |
-| CEBRASPE, Procurador do MP de Contas | 2024 (3) — total 3 |
-| CEBRASPE, Conselheiro | 2021 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -1344,6 +1334,16 @@ Parágrafo único. Ficarão vagos, com nota de cancelamento, os números dos enu
 
 > **Como já foi cobrado — Elaboração própria / s/d:** O TCDF possui competência para responder a consultas formuladas por dirigentes de entidades sindicais de servidores públicos distritais, sendo que os prejulgados de tese adotados pelo Plenário possuem natureza meramente consultiva e não vinculante para a atuação da Administração Direta. **Gabarito:** Errado. **Justificativa:** A resposta à consulta tem caráter normativo e prejulga a tese, não é meramente consultiva; dirigentes sindicais não consultam.
 
+**Palavras-chave:** súmula · procurador-geral · maioria absoluta · comissão de regimento e jurisprudência · emenda ao regimento interno · dois terços · número do enunciado · dispensa
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | s/d (5), 2026 (1) — total 6 |
+| CEBRASPE, Procurador do MP de Contas | 2024 (3) — total 3 |
+| CEBRASPE, Conselheiro | 2021 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A citação da súmula pelo número do enunciado dispensa, perante o Tribunal, a indicação de julgados no mesmo sentido.
@@ -1376,16 +1376,6 @@ Parágrafo único. Ficarão vagos, com nota de cancelamento, os números dos enu
 ### 10 Plenário e Eleições
 
 🟢 **3º nível — cobrança baixa** · 16 questões de prova real · ▲ 7 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CPlen%C3%A1rio%20e%20Elei%C3%A7%C3%B5es)
-
-**Palavras-chave:** conselheiros titulares · vice-presidente · eleição · presidente do tcdf · empate · vacância · procurador-geral · maior idade
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (6), 2026 (3) — total 9 |
-| CEBRASPE, Procurador do MP de Contas | 2024 (4) — total 4 |
-| CEBRASPE, Conselheiro | 2021 (3) — total 3 |
 
 **Resumo teórico**
 
@@ -1525,6 +1515,16 @@ Parágrafo único. Nas sessões reservadas serão julgados processos cuja preser
 
 > **Como já foi cobrado — Elaboração própria / s/d:** O TCDF possui duas Câmaras em sua estrutura organizacional, sendo cada uma delas constituída por três Conselheiros titulares, cabendo ao Vice-Presidente do Tribunal presidir a Primeira Câmara e ao Conselheiro mais antigo dentre os integrantes presidir a Segunda Câmara. **Gabarito:** Errado. **Justificativa:** As Câmaras são uma possibilidade de organização regulada por emenda regimental; o item descreve presidência e composição sem respaldo no texto.
 
+**Palavras-chave:** conselheiros titulares · vice-presidente · eleição · presidente do tcdf · empate · vacância · procurador-geral · maior idade
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | s/d (6), 2026 (3) — total 9 |
+| CEBRASPE, Procurador do MP de Contas | 2024 (4) — total 4 |
+| CEBRASPE, Conselheiro | 2021 (3) — total 3 |
+
 **O que a banca cobra**
 
 - ★ A eleição exige a presença de pelo menos cinco Conselheiros titulares, e não metade deles.
@@ -1559,17 +1559,6 @@ Parágrafo único. Nas sessões reservadas serão julgados processos cuja preser
 ### 11 Competências da Cúpula Diretiva
 
 🟡 **2º nível — cobrança média** · 24 questões de prova real · ▲ 12 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CCompet%C3%AAncias%20da%20C%C3%BApula%20Diretiva)
-
-**Palavras-chave:** corregedor · presidente · plano bianual de capacitação · regente · urgência · plenário · infrações disciplinares · conselheiro
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE, Procurador do MP de Contas | 2024 (10) — total 10 |
-| Elaboração própria | s/d (8), 2026 (2) — total 10 |
-| CEBRASPE, Conselheiro | 2021 (3) — total 3 |
-| CEBRASPE, Auditor de Controle Externo | 2014 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -1735,6 +1724,17 @@ Parágrafo único. Se o ==Conselheiro== escolhido se declarar impedido ou em sus
 
 > **Como já foi cobrado — Elaboração própria / s/d:** Ao Vice-Presidente do TCDF incumbe, de forma ordinária e cumulativamente com as suas atribuições ordinárias de cúpula administrativa, atuar como Relator permanente e impositivo do parecer prévio das contas de governo apresentadas pelo Governador do Distrito Federal. **Gabarito:** Errado. **Justificativa:** O relator das contas do Governador é definido em rodízio por antiguidade entre os Conselheiros, e não atribuído ao Vice-Presidente.
 
+**Palavras-chave:** corregedor · presidente · plano bianual de capacitação · regente · urgência · plenário · infrações disciplinares · conselheiro
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE, Procurador do MP de Contas | 2024 (10) — total 10 |
+| Elaboração própria | s/d (8), 2026 (2) — total 10 |
+| CEBRASPE, Conselheiro | 2021 (3) — total 3 |
+| CEBRASPE, Auditor de Controle Externo | 2014 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O conselheiro-ouvidor arquiva, de forma fundamentada, as manifestações vagas ou genéricas após o prazo de complementação, sem remessa ao presidente.
@@ -1768,15 +1768,6 @@ Parágrafo único. Se o ==Conselheiro== escolhido se declarar impedido ou em sus
 ### 12 Ordem dos Trabalhos e Sessões
 
 🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7COrdem%20dos%20Trabalhos%20e%20Sess%C3%B5es)
-
-**Palavras-chave:** sustentação oral · presidente · ordem alfabética · antiguidade · pedido de preferência · processos urgentes · preferência · pediu vista
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (5), 2026 (1) — total 6 |
-| CEBRASPE, Procurador do MP de Contas | 2024 (4) — total 4 |
 
 **Resumo teórico**
 
@@ -1873,6 +1864,15 @@ Iniciada a fase de julgamento, os processos são relatados primeiro pelos Consel
 
 > **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** O conselheiro do TCDF vencido em questão preliminar fica impedido de participar da discussão e votação do mérito do processo. **Gabarito:** Errado. **Justificativa:** O conselheiro vencido em preliminar participa normalmente da discussão e votação do mérito, e não fica impedido.
 
+**Palavras-chave:** sustentação oral · presidente · ordem alfabética · antiguidade · pedido de preferência · processos urgentes · preferência · pediu vista
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | s/d (5), 2026 (1) — total 6 |
+| CEBRASPE, Procurador do MP de Contas | 2024 (4) — total 4 |
+
 **O que a banca cobra**
 
 - ★ Quem pediu vista não pode determinar diligência ou juntada de documentos; isso depende de aprovação do Plenário, ouvido o relator.
@@ -1904,16 +1904,6 @@ Iniciada a fase de julgamento, os processos são relatados primeiro pelos Consel
 ### 13 Discussão, Votação e Decisões
 
 🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 12 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CDiscuss%C3%A3o%2C%20Vota%C3%A7%C3%A3o%20e%20Decis%C3%B5es)
-
-**Palavras-chave:** embargos de declaração · medida cautelar urgente · nova publicação · empate · voto de desempate · presidente · modificar seu voto · proclamado
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE, Procurador do MP de Contas | 2024 (9) — total 9 |
-| Elaboração própria | 2026 (3) — total 3 |
-| CEBRASPE, Auditor de Controle Externo | 2021 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -2062,6 +2052,16 @@ V - agravo.
 
 > **Como já foi cobrado — Elaboração própria / 2026:** O Conselheiro do TCDF vencido em questão preliminar fica impedido de proferir voto ou participar da discussão e votação do mérito do processo principal correspondente. **Gabarito:** Errado. **Justificativa:** O Conselheiro vencido na preliminar vota no mérito, e não fica impedido de participar da discussão e votação.
 
+**Palavras-chave:** embargos de declaração · medida cautelar urgente · nova publicação · empate · voto de desempate · presidente · modificar seu voto · proclamado
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE, Procurador do MP de Contas | 2024 (9) — total 9 |
+| Elaboração própria | 2026 (3) — total 3 |
+| CEBRASPE, Auditor de Controle Externo | 2021 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O voto de desempate cabe ao presidente (ou a quem presidir o Plenário), e não ao relator.
@@ -2096,14 +2096,6 @@ V - agravo.
 ### 14 Recursos e Reconsideração
 
 🟢 **3º nível — cobrança baixa** · 8 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CRecursos%20e%20Reconsidera%C3%A7%C3%A3o)
-
-**Palavras-chave:** embargos de declaração · agravo · cinco dias · recurso de revisão · efeito suspensivo · execução do acórdão · pauta regularmente publicada · nova e completa publicação
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (8) — total 8 |
 
 **Resumo teórico**
 
@@ -2228,6 +2220,14 @@ Parágrafo único. Não se conhecerá de recurso de reconsideração quando inte
 
 > **Como já foi cobrado — Elaboração própria / s/d:** QUESTÃO 173 🟥🟨 INÉDITA 🟨🟥 Com fulcro no Regimento Interno do TCDF (Resolução nº 296/2016), julgue o item subsequente. A intempestividade do recurso de reconsideração em face de decisões definitivas em processo de tomada ou prestação de contas constitui vício absoluto que impede o seu conhecimento pelo Tribunal de Contas, ainda que o recorrente apresente fatos novos supervenientes na sua peça. **Gabarito:** Errado. **Justificativa:** O recurso de reconsideração intempestivo não é conhecido, salvo com fatos novos supervenientes, e não ainda que haja fatos novos; nesse caso, sem efeito suspensivo.
 
+**Palavras-chave:** embargos de declaração · agravo · cinco dias · recurso de revisão · efeito suspensivo · execução do acórdão · pauta regularmente publicada · nova e completa publicação
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | s/d (8) — total 8 |
+
 **O que a banca cobra**
 
 - ★ O pedido de revisão corre sem efeito suspensivo; o item lhe atribui efeito suspensivo automático.
@@ -2258,14 +2258,6 @@ Parágrafo único. Não se conhecerá de recurso de reconsideração quando inte
 ### 15 Impedimento e Suspeição
 
 🟢 **3º nível — cobrança baixa** · 2 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CImpedimento%20e%20Suspei%C3%A7%C3%A3o)
-
-**Palavras-chave:** impedimento · advogado · segundo grau · terceiro grau · exceção de suspeição · cinco dias úteis · portaria de instauração · quinze dias
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (2) — total 2 |
 
 **Resumo teórico**
 
@@ -2362,6 +2354,14 @@ II - a parte que a alega houver praticado ato que signifique manifesta aceitaç�
 
 > **Como já foi cobrado — Elaboração própria / s/d:** A exceção de suspeição de membro da comissão processante ou de Conselheiro relatante deve ser oferecida pela parte no prazo improrrogável de cinco dias úteis, contados da data de publicação da portaria de instauração do feito. **Gabarito:** Errado. **Justificativa:** A exceção de suspeição é oferecida na primeira oportunidade ou em quinze dias da ciência do fato, e não em cinco dias úteis da portaria.
 
+**Palavras-chave:** impedimento · advogado · segundo grau · terceiro grau · exceção de suspeição · cinco dias úteis · portaria de instauração · quinze dias
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | s/d (2) — total 2 |
+
 **O que a banca cobra**
 
 - ★ Quando o parente atua como advogado, o impedimento do Conselheiro vai até o terceiro grau, e não ao segundo grau (limite só para parentes no cargo de Conselheiro).
@@ -2384,14 +2384,6 @@ II - a parte que a alega houver praticado ato que signifique manifesta aceitaç�
 ### 16 Prazos Regimentais
 
 🟢 **3º nível — cobrança baixa** · 4 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CPrazos%20Regimentais)
-
-**Palavras-chave:** diligência · omisso · quinze dias · trinta dias · pedidos de prorrogação · complexo administrativo · quaisquer servidores · dirigentes máximos
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (4) — total 4 |
 
 **Resumo teórico**
 
@@ -2449,6 +2441,14 @@ II - representações de unidade técnica do Tribunal, informando o descumprimen
 
 
 > **Como já foi cobrado — Elaboração própria / s/d:** Na hipótese de o ato que ordenar diligência de saneamento processual ser omisso a respeito do limite temporal para o seu cumprimento, o responsável terá o prazo geral de quinze dias para prestar as informações. **Gabarito:** Errado. **Justificativa:** Se o ato da diligência for omisso, o prazo é de trinta dias, e não quinze dias, salvo disposição especial.
+
+**Palavras-chave:** diligência · omisso · quinze dias · trinta dias · pedidos de prorrogação · complexo administrativo · quaisquer servidores · dirigentes máximos
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | s/d (4) — total 4 |
 
 **O que a banca cobra**
 

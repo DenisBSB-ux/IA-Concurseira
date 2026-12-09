@@ -109,18 +109,6 @@
 
 **Teoria completa nas apostilas originais:** Anexo, p. 271
 
-**Palavras-chave:** consequências práticas · valores jurídicos abstratos · costumes · direito adquirido · ato jurídico perfeito · coisa julgada · analogia · lei estrangeira
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (6), 2024 (6), 2023 (3), 2026 (1), 2022 (1) — total 17 |
-| Elaboração própria | 2026 (3) — total 3 |
-| Gran Cursos Online | 2026 (2) — total 2 |
-| AprovaLegis | 2026 (1) — total 1 |
-| Estratégia Concursos | 2026 (1) — total 1 |
-
 **Texto da lei**
 
 **Art. 2º** · Decreto-lei 4.657 Não se destinando à vigência temporária, a lei terá vigor até que outra a modifique ou revogue.
@@ -161,6 +149,18 @@
   - (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
+**Palavras-chave:** consequências práticas · valores jurídicos abstratos · costumes · direito adquirido · ato jurídico perfeito · coisa julgada · analogia · lei estrangeira
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (6), 2024 (6), 2023 (3), 2026 (1), 2022 (1) — total 17 |
+| Elaboração própria | 2026 (3) — total 3 |
+| Gran Cursos Online | 2026 (2) — total 2 |
+| AprovaLegis | 2026 (1) — total 1 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Na gestão pública, os obstáculos e dificuldades reais do gestor e as exigências das políticas públicas devem ser considerados; a indisponibilidade do interesse público não afasta isso.
@@ -186,8 +186,6 @@
 
 **Teoria completa nas apostilas originais:** Anexo, p. 271
 
-**Palavras-chave:** ato jurídico perfeito · coisa julgada · direito adquirido · termo prefixo · arbítrio de outrem · lei vigente · efetuado · direitos adquiridos
-
 **Texto da lei**
 
 **Art. 6º** · Decreto-lei 4.657 A Lei em vigor terá efeito imediato e geral, respeitados o ==ato jurídico perfeito==, o ==direito adquirido== e a ==coisa julgada==. (“Caput” do artigo com redação dada pela Lei nº 3.238, de 1/8/1957)
@@ -195,6 +193,8 @@
   - § 2º Consideram-se adquiridos assim os direitos que o seu titular, ou alguém por ele, possa exercer, como aqueles cujo começo do exercício tenha ==termo prefixo==, ou condição preestabelecida inalterável, a ==arbítrio de outrem==. (Parágrafo acrescido pela Lei nº 3.238, de 1/8/1957)
   - § 3º Chama-se ==coisa julgada== ou caso julgado a decisão judicial de que já não caiba recurso. (Parágrafo acrescido pela Lei nº 3.238, de 1/8/1957)
 
+
+**Palavras-chave:** ato jurídico perfeito · coisa julgada · direito adquirido · termo prefixo · arbítrio de outrem · lei vigente · efetuado · direitos adquiridos
 
 **O que a banca cobra**
 
@@ -215,14 +215,6 @@
 🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C1.3%20Efic%C3%A1cia%20das%20leis%20no%20espa%C3%A7o)
 
 **Teoria completa nas apostilas originais:** Anexo, p. 271
-
-**Palavras-chave:** lei do país · domiciliada · soberania nacional · ordem pública · bons costumes · personalidade · direitos de família · qualificar os bens
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 2026 (1) — total 1 |
 
 **Texto da lei**
 
@@ -249,6 +241,14 @@
   - § 2º A obrigação resultante do contrato reputa-se constituida no lugar em que residir o proponente.
 
 
+**Palavras-chave:** lei do país · domiciliada · soberania nacional · ordem pública · bons costumes · personalidade · direitos de família · qualificar os bens
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Barreira à eficácia de lei, ato ou sentença estrangeira: ordem pública, soberania nacional e bons costumes, em conjunto, e não exclusivamente um deles.
@@ -273,15 +273,6 @@
 🟢 **3º nível — cobrança baixa** · 11 questões de prova real · ▲ 4 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C2.1%20Conceito)
 
 **Teoria completa nas apostilas originais:** Anexo, p. 294
-
-**Palavras-chave:** direito ao esquecimento · constituição federal · passagem do tempo · intenção difamatória · desprezo público · emprego do nome · voz humana · direito à imagem
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (7), 2026 (1) — total 8 |
-| Elaboração própria | 2026 (3) — total 3 |
 
 **Texto da lei**
 
@@ -310,6 +301,15 @@
   - Parágrafo único. O ato de disposição pode ser livremente revogado a qualquer tempo.
 
 
+**Palavras-chave:** direito ao esquecimento · constituição federal · passagem do tempo · intenção difamatória · desprezo público · emprego do nome · voz humana · direito à imagem
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (7), 2026 (1) — total 8 |
+| Elaboração própria | 2026 (3) — total 3 |
+
 **O que a banca cobra**
 
 - ★ O direito ao esquecimento é incompatível com a Constituição, e não compatível; abusos de expressão são julgados caso a caso.
@@ -334,15 +334,6 @@
 
 **Teoria completa nas apostilas originais:** Anexo, p. 294
 
-**Palavras-chave:** nascimento com vida · nascituro · concepção · teoria concepcionista · personalidade civil · teoria natalista · alimentos gravídicos · condição suspensiva
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (2), 2026 (2) — total 4 |
-| Elaboração própria | 2026 (1) — total 1 |
-
 **Texto da lei**
 
 **Art. 2º** · Lei 10.406 A ==personalidade civil== da pessoa começa do ==nascimento com vida==; mas a lei põe a salvo, desde a ==concepção==, os direitos do ==nascituro==.
@@ -363,6 +354,15 @@
 
 **Art. 6º** · Lei 10.406 A existência da pessoa natural termina com a morte; presume-se esta, quanto aos ausentes, nos casos em que a lei autoriza a abertura de sucessão definitiva.
 
+
+**Palavras-chave:** nascimento com vida · nascituro · concepção · teoria concepcionista · personalidade civil · teoria natalista · alimentos gravídicos · condição suspensiva
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (2), 2026 (2) — total 4 |
+| Elaboração própria | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -385,14 +385,6 @@
 🟢 **3º nível — cobrança baixa** · 8 questões de prova real · ▲ 6 de 2024–26 · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C2.3%20Personalidade)
 
 **Teoria completa nas apostilas originais:** Anexo, p. 294
-
-**Palavras-chave:** gênero neutro · absolutamente incapazes · legitimidade · cessação de lesão · colaterais · pessoa · capaz · direitos e deveres
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (4), 2024 (2), 2022 (2) — total 8 |
 
 **Texto da lei**
 
@@ -422,6 +414,14 @@
 **Art. 11.** · Lei 10.406 Com exceção dos casos previstos em lei, os direitos da personalidade são intransmissíveis e irrenunciáveis, não podendo o seu exercício sofrer limitação voluntária.
 
 
+**Palavras-chave:** gênero neutro · absolutamente incapazes · legitimidade · cessação de lesão · colaterais · pessoa · capaz · direitos e deveres
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (4), 2024 (2), 2022 (2) — total 8 |
+
 **O que a banca cobra**
 
 - ★ Podem requerer a cessação da lesão ao morto o cônjuge, qualquer parente em linha reta e os colaterais até o quarto grau, e não somente cônjuge, ascendente e descendente.
@@ -444,17 +444,6 @@
 🟢 **3º nível — cobrança baixa** · 32 questões de prova real · ▲ 21 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C2.4%20Capacidade)
 
 **Teoria completa nas apostilas originais:** Anexo, p. 294
-
-**Palavras-chave:** absolutamente incapazes · exprimir sua vontade · emancipação · dezesseis anos · instrumento público · pródigos · capacidade · capacidade civil plena
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2022 (8), 2025 (7), 2024 (5), 2026 (5), 2023 (3) — total 28 |
-| Elaboração própria | 2026 (2) — total 2 |
-| AprovaLegis | 2026 (1) — total 1 |
-| Gran Cursos Online | 2026 (1) — total 1 |
 
 **Texto da lei**
 
@@ -483,6 +472,17 @@
 **Art. 666.** · Lei 10.406 O maior de dezesseis e menor de dezoito anos não emancipado pode ser mandatário, mas o mandante não tem ação contra ele senão de conformidade com as regras gerais, aplicáveis às obrigações contraídas por menores.
 
 
+**Palavras-chave:** absolutamente incapazes · exprimir sua vontade · emancipação · dezesseis anos · instrumento público · pródigos · capacidade · capacidade civil plena
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2022 (8), 2025 (7), 2024 (5), 2026 (5), 2023 (3) — total 28 |
+| Elaboração própria | 2026 (2) — total 2 |
+| AprovaLegis | 2026 (1) — total 1 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Entre os relativamente incapazes estão os pródigos, e não menores de dezesseis anos, que são absolutamente incapazes.
@@ -508,14 +508,6 @@
 
 **Teoria completa nas apostilas originais:** Anexo, p. 294
 
-**Palavras-chave:** direitos da personalidade · nome civil · nascituro · imagem · direito da personalidade · nascimento com vida · concepção · pseudônimo
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (19), 2023 (13), 2022 (11), 2024 (8), 2025 (3) — total 54 |
-
 **Texto da lei**
 
 **Art. 16.** · Lei 10.406 Toda pessoa tem direito ao nome, nele compreendidos o prenome e o sobrenome.
@@ -536,6 +528,14 @@
 
 **Art. 21.** · Lei 10.406 A vida privada da pessoa natural é inviolável, e o juiz, a requerimento do interessado, adotará as providências necessárias para impedir ou fazer cessar ato contrário a esta norma.
 
+
+**Palavras-chave:** direitos da personalidade · nome civil · nascituro · imagem · direito da personalidade · nascimento com vida · concepção · pseudônimo
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (19), 2023 (13), 2022 (11), 2024 (8), 2025 (3) — total 54 |
 
 **O que a banca cobra**
 
@@ -561,17 +561,6 @@
 🟢 **3º nível — cobrança baixa** · 29 questões de prova real · ▲ 27 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C2.6%20Domic%C3%ADlio)
 
 **Teoria completa nas apostilas originais:** Anexo, p. 332
-
-**Palavras-chave:** domicílio necessário · domicílio · residência habitual · servidor público · permanentemente · sede · ânimo definitivo · domicílio profissional
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 2026 (18), 2024 (5) — total 23 |
-| CEBRASPE | 2023 (2), 2024 (1) — total 3 |
-| Gran Cursos Online | 2026 (2) — total 2 |
-| Estratégia Concursos | 2026 (1) — total 1 |
 
 **Texto da lei**
 
@@ -601,6 +590,17 @@
   - Parágrafo único. A prova da intenção resultará do que declarar a pessoa às municipalidades dos lugares, que deixa, e para onde vai, ou, se tais declarações não fizer, da própria mudança, com as circunstâncias que a acompanharem.
 
 
+**Palavras-chave:** domicílio necessário · domicílio · residência habitual · servidor público · permanentemente · sede · ânimo definitivo · domicílio profissional
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (18), 2024 (5) — total 23 |
+| CEBRASPE | 2023 (2), 2024 (1) — total 3 |
+| Gran Cursos Online | 2026 (2) — total 2 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O domicílio do servidor é o lugar onde exerce permanentemente suas funções, e não onde as exerce temporariamente.
@@ -628,16 +628,6 @@
 
 **Teoria completa nas apostilas originais:** Anexo, p. 342
 
-**Palavras-chave:** abuso da personalidade jurídica · desvio de finalidade · desconsideração da personalidade jurídica · confusão patrimonial · desconsideração · tribunal de contas · fraude à licitação · teoria maior
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (2), 2025 (2), 2023 (2), 2024 (1) — total 7 |
-| Elaboração própria | 2026 (2) — total 2 |
-| Gran Cursos Online | 2026 (1) — total 1 |
-
 **Texto da lei**
 
 **Art. 50.** · Lei 10.406 Em caso de ==abuso da personalidade jurídica==, caracterizado pelo ==desvio de finalidade== ou pela ==confusão patrimonial==, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso.
@@ -663,6 +653,16 @@
 **Art. 52.** · Lei 10.406 Aplica-se às pessoas jurídicas, no que couber, a proteção dos direitos da personalidade.
 
 
+**Palavras-chave:** abuso da personalidade jurídica · desvio de finalidade · desconsideração da personalidade jurídica · confusão patrimonial · desconsideração · tribunal de contas · fraude à licitação · teoria maior
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (2), 2025 (2), 2023 (2), 2024 (1) — total 7 |
+| Elaboração própria | 2026 (2) — total 2 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A desconsideração é medida judicial, a requerimento da parte ou do Ministério Público; o Tribunal de Contas não pode aplicar diretamente o instituto.
@@ -685,14 +685,6 @@
 🟢 **3º nível — cobrança baixa** · 14 questões de prova real · ▲ 8 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C3.2%20Constitui%C3%A7%C3%A3o)
 
 **Teoria completa nas apostilas originais:** Anexo, p. 342
-
-**Palavras-chave:** registro · existência legal · inscrição · ato constitutivo · publicação de sua inscrição · anular a constituição · economia solidária · pessoas jurídicas de direito privado
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2022 (4), 2026 (3), 2025 (3), 2024 (2), 2023 (2) — total 14 |
 
 **Texto da lei**
 
@@ -733,6 +725,14 @@
   - § 5º Não constitui desvio de finalidade a mera expansão ou a alteração da finalidade original da atividade econômica específica da pessoa jurídica.
 
 
+**Palavras-chave:** registro · existência legal · inscrição · ato constitutivo · publicação de sua inscrição · anular a constituição · economia solidária · pessoas jurídicas de direito privado
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2022 (4), 2026 (3), 2025 (3), 2024 (2), 2023 (2) — total 14 |
+
 **O que a banca cobra**
 
 - ★ Empreendimentos de economia solidária são pessoas jurídicas de direito privado, e não entes despersonalizados.
@@ -758,14 +758,6 @@
 
 **Teoria completa nas apostilas originais:** Anexo, p. 342
 
-**Palavras-chave:** liquidação · pessoa jurídica · dissolvida · dissolução · cancelamento da inscrição · personalidade jurídica · cassada a autorização · averbada
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (1), 2023 (1) — total 2 |
-
 **Texto da lei**
 
 **Art. 51.** · Lei 10.406 Nos casos de ==dissolução== da ==pessoa jurídica== ou ==cassada a autorização== para seu funcionamento, ela subsistirá para os fins de ==liquidação==, até que esta se conclua.
@@ -784,6 +776,14 @@
 
 **Art. 55.** · Lei 10.406 Os associados devem ter iguais direitos, mas o estatuto poderá instituir categorias com vantagens especiais.
 
+
+**Palavras-chave:** liquidação · pessoa jurídica · dissolvida · dissolução · cancelamento da inscrição · personalidade jurídica · cassada a autorização · averbada
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (1), 2023 (1) — total 2 |
 
 **O que a banca cobra**
 
@@ -805,15 +805,6 @@
 🟢 **3º nível — cobrança baixa** · 4 questões de prova real · ▲ 4 de 2024–26 · 6 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C3.4%20Sociedades%20de%20fato)
 
 **Teoria completa nas apostilas originais:** Anexo, p. 342
-
-**Palavras-chave:** confusão patrimonial · sociedade em comum · sociedade não inscrita · grupo econômico · desvio de finalidade · transferência de ativos · efetivas contraprestações · desconsideração inversa
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (1), 2025 (1), 2024 (1) — total 3 |
-| Gran Cursos Online | 2026 (1) — total 1 |
 
 **Texto da lei**
 
@@ -838,6 +829,15 @@
 **Art. 989.** · Lei 10.406 Os bens sociais respondem pelos atos de gestão praticados por qualquer dos sócios, salvo pacto expresso limitativo de poderes, que somente terá eficácia contra o terceiro que o conheça ou deva conhecer.
 
 
+**Palavras-chave:** confusão patrimonial · sociedade em comum · sociedade não inscrita · grupo econômico · desvio de finalidade · transferência de ativos · efetivas contraprestações · desconsideração inversa
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (1), 2025 (1), 2024 (1) — total 3 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Grupo econômico sozinho não autoriza desconsiderar a personalidade; exige-se abuso: desvio de finalidade ou confusão patrimonial.
@@ -860,15 +860,6 @@
 🟢 **3º nível — cobrança baixa** · 20 questões de prova real · ▲ 12 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C3.5%20Associa%C3%A7%C3%B5es)
 
 **Teoria completa nas apostilas originais:** Anexo, p. 342
-
-**Palavras-chave:** associações · estatuto · associação · exclusão de associados · associação civil · desvio de finalidade · confusão patrimonial · existência legal
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (5), 2023 (5), 2026 (4), 2022 (3), 2024 (2) — total 19 |
-| Elaboração própria | 2026 (1) — total 1 |
 
 **Texto da lei**
 
@@ -917,6 +908,15 @@
   - Parágrafo único. Decai em três anos o direito de anular as decisões a que se refere este artigo, quando violarem a lei ou ==estatuto==, ou forem eivadas de erro, dolo, simulação ou fraude.
 
 
+**Palavras-chave:** associações · estatuto · associação · exclusão de associados · associação civil · desvio de finalidade · confusão patrimonial · existência legal
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (5), 2023 (5), 2026 (4), 2022 (3), 2024 (2) — total 19 |
+| Elaboração própria | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A exclusão de associado exige justa causa, reconhecida em procedimento com direito de defesa e de recurso; a discricionariedade dos administradores não basta.
@@ -941,16 +941,6 @@
 🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 8 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C3.6%20Funda%C3%A7%C3%B5es)
 
 **Teoria completa nas apostilas originais:** Anexo, p. 342
-
-**Palavras-chave:** fundação · estatuto · testamento · dotação especial de bens livres · dois terços · ministério público · quarenta e cinco dias · hipóteses taxativas
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (3), 2023 (3), 2025 (2), 2022 (2), 2026 (1) — total 11 |
-| Estratégia Concursos | 2026 (1) — total 1 |
-| Elaboração própria | 2026 (1) — total 1 |
 
 **Texto da lei**
 
@@ -995,6 +985,16 @@
 **Art. 69.** · Lei 10.406 Tornando-se ilícita, impossível ou inútil a finalidade a que visa a ==fundação==, ou vencido o prazo de sua existência, o órgão do ==Ministério Público==, ou qualquer interessado, lhe promoverá a extinção, incorporando-se o seu patrimônio, salvo disposição em contrário no ato constitutivo, ou no ==estatuto==, em outra ==fundação==, designada pelo juiz, que se proponha a fim igual ou semelhante.
 
 
+**Palavras-chave:** fundação · estatuto · testamento · dotação especial de bens livres · dois terços · ministério público · quarenta e cinco dias · hipóteses taxativas
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2024 (3), 2023 (3), 2025 (2), 2022 (2), 2026 (1) — total 11 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+| Elaboração própria | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Alterar o estatuto da fundação exige dois terços de deliberação, respeito ao fim e aprovação do Ministério Público em 45 dias, com suprimento judicial.
@@ -1022,18 +1022,6 @@
 
 **Teoria completa nas apostilas originais:** Anexo, p. 364
 
-**Palavras-chave:** dominicais · universalidade de fato · inalienáveis · usucapião · benfeitorias necessárias · fundação · bens imóveis · herança
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 2026 (19) — total 19 |
-| CEBRASPE | 2023 (5), 2025 (4), 2024 (2), 2026 (1) — total 12 |
-| Gran Cursos Online | 2026 (2) — total 2 |
-| AprovaLegis | 2026 (1) — total 1 |
-| Estratégia Concursos | 2026 (1) — total 1 |
-
 **Texto da lei**
 
 **Art. 96.** · Lei 10.406 As benfeitorias podem ser voluptuárias, úteis ou necessárias.
@@ -1058,6 +1046,18 @@
   - § 1º A sucessão de bens de estrangeiros, situados no País, será regulada pela lei brasileira em benefício do cônjuge ou dos filhos brasileiros, ou de quem os represente, sempre que não lhes seja mais favorável a lei pessoal do de cujus. (Parágrafo com redação dada pela Lei nº 9.047, de 18/5/1995)
   - § 2º A lei do domicílio do herdeiro ou legatário regula a capacidade para suceder.
 
+
+**Palavras-chave:** dominicais · universalidade de fato · inalienáveis · usucapião · benfeitorias necessárias · fundação · bens imóveis · herança
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (19) — total 19 |
+| CEBRASPE | 2023 (5), 2025 (4), 2024 (2), 2026 (1) — total 12 |
+| Gran Cursos Online | 2026 (2) — total 2 |
+| AprovaLegis | 2026 (1) — total 1 |
+| Estratégia Concursos | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -1086,16 +1086,6 @@
 
 **Teoria completa nas apostilas originais:** Anexo, p. 375
 
-**Palavras-chave:** abuso de direito · boa-fé · ato ilícito · bons costumes · dolo · indenização · legítima defesa · exercício regular de um direito
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 2026 (16) — total 16 |
-| CEBRASPE | 2024 (3), 2023 (1) — total 4 |
-| Gran Cursos Online | 2026 (1) — total 1 |
-
 **Texto da lei**
 
 **Art. 188.** · Lei 10.406 Não constituem atos ilícitos:
@@ -1118,6 +1108,16 @@
 **Art. 927.** · Lei 10.406 Aquele que, por ==ato ilícito== (arts. 186 e 187), causar dano a outrem, fica obrigado a repará-lo.
   - Parágrafo único. Haverá obrigação de reparar o dano, independentemente de culpa, nos casos especificados em lei, ou quando a atividade normalmente desenvolvida pelo autor do dano implicar, por sua natureza, risco para os direitos de outrem.
 
+
+**Palavras-chave:** abuso de direito · boa-fé · ato ilícito · bons costumes · dolo · indenização · legítima defesa · exercício regular de um direito
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | 2026 (16) — total 16 |
+| CEBRASPE | 2024 (3), 2023 (1) — total 4 |
+| Gran Cursos Online | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -1145,18 +1145,6 @@
 🟡 **2º nível — cobrança média** · 40 questões de prova real · ▲ 26 de 2024–26 · 1 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C6.1%20Disposi%C3%A7%C3%B5es%20gerais)
 
 **Teoria completa nas apostilas originais:** Anexo, p. 375
-
-**Palavras-chave:** coação · anulação · fraude contra credores · confirmação · negócio jurídico nulo · simulação · condição · erro
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (14), 2025 (10), 2024 (7), 2026 (4) — total 35 |
-| Elaboração própria | 2026 (2) — total 2 |
-| AprovaLegis | 2026 (1) — total 1 |
-| Gran Cursos Online | 2026 (1) — total 1 |
-| Estratégia Concursos | 2026 (1) — total 1 |
 
 **Texto da lei**
 
@@ -1196,6 +1184,18 @@
   - § 2º As partes poderão livremente pactuar regras de interpretação, de preenchimento de lacunas e de integração dos negócios jurídicos diversas daquelas previstas em lei.
 
 
+**Palavras-chave:** coação · anulação · fraude contra credores · confirmação · negócio jurídico nulo · simulação · condição · erro
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (14), 2025 (10), 2024 (7), 2026 (4) — total 35 |
+| Elaboração própria | 2026 (2) — total 2 |
+| AprovaLegis | 2026 (1) — total 1 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Dolo de ambas as partes: nenhuma pode alegá-lo para anular o negócio nem para reclamar indenização.
@@ -1220,14 +1220,6 @@
 🔴 **1º nível — cobrança alta** · 69 questões de prova real · ▲ 37 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C6.2%20Invalidade)
 
 **Teoria completa nas apostilas originais:** Anexo, p. 375
-
-**Palavras-chave:** fraude contra credores · coação · nulo · simulação · dolo · insolvência · lesão · anulabilidade
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (16), 2022 (16), 2025 (14), 2026 (13), 2024 (10) — total 69 |
 
 **Texto da lei**
 
@@ -1269,6 +1261,14 @@
 **Art. 159.** · Lei 10.406 Serão igualmente anuláveis os contratos onerosos do devedor insolvente, quando a ==insolvência== for notória, ou houver motivo para ser conhecida do outro contratante.
 
 
+**Palavras-chave:** fraude contra credores · coação · nulo · simulação · dolo · insolvência · lesão · anulabilidade
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (16), 2022 (16), 2025 (14), 2026 (13), 2024 (10) — total 69 |
+
 **O que a banca cobra**
 
 - ★ Simulação torna nulo o negócio simulado, mas o dissimulado subsiste se válido em substância e forma.
@@ -1295,18 +1295,6 @@
 🟢 **3º nível — cobrança baixa** · 16 questões de prova real · ▲ 14 de 2024–26 · 13 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C7.1%20Disposi%C3%A7%C3%B5es%20gerais)
 
 **Teoria completa nas apostilas originais:** Anexo, p. 443
-
-**Palavras-chave:** prescrição · absolutamente incapazes · decadência · reparação civil · pretensão · poder familiar · juízo criminal · usucapião
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (5), 2025 (4), 2023 (2) — total 11 |
-| Elaboração própria | 2026 (2) — total 2 |
-| AprovaLegis | 2026 (1) — total 1 |
-| Gran Cursos Online | 2026 (1) — total 1 |
-| Estratégia Concursos | 2026 (1) — total 1 |
 
 **Texto da lei**
 
@@ -1356,6 +1344,18 @@
 **Art. 209.** · Lei 10.406 É nula a renúncia à ==decadência== fixada em lei.
 
 
+**Palavras-chave:** prescrição · absolutamente incapazes · decadência · reparação civil · pretensão · poder familiar · juízo criminal · usucapião
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2024 (5), 2025 (4), 2023 (2) — total 11 |
+| Elaboração própria | 2026 (2) — total 2 |
+| AprovaLegis | 2026 (1) — total 1 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A renúncia à decadência legal é nula; a prescrição só pode ser renunciada depois de consumada.
@@ -1383,14 +1383,6 @@
 
 **Teoria completa nas apostilas originais:** Anexo, p. 443
 
-**Palavras-chave:** decadência · de ofício · juiz · decadência convencional · prazo decadencial · renúncia · decadencial de quatro anos · qualquer grau de jurisdição
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (5), 2026 (3), 2023 (3), 2024 (1), 2022 (1) — total 13 |
-
 **Texto da lei**
 
 **Art. 211.** · Lei 10.406 Se a ==decadência== for convencional, a parte a quem aproveita pode alegá-la em ==qualquer grau de jurisdição==, mas o ==juiz== não pode suprir a alegação.
@@ -1414,6 +1406,14 @@
 
 **Art. 189.** · Lei 10.406 Violado o direito, nasce para o titular a pretensão, a qual se extingue, pela prescrição, nos prazos a que aludem os arts. 205 e 206.
 
+
+**Palavras-chave:** decadência · de ofício · juiz · decadência convencional · prazo decadencial · renúncia · decadencial de quatro anos · qualquer grau de jurisdição
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (5), 2026 (3), 2023 (3), 2024 (1), 2022 (1) — total 13 |
 
 **O que a banca cobra**
 
@@ -1439,8 +1439,6 @@
 ### 9.1 Conceito
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C9.1%20Conceito)
-
-**Palavras-chave:** direitos reais · rol legal · atos entre vivos · coisas móveis · tradição · imóveis · propriedade · superfície
 
 **Resumo teórico**
 
@@ -1510,6 +1508,8 @@ XIV - os direitos oriundos da imissão provisória na posse, quando concedida à
 
 > **Como já foi cobrado (questão inédita):** Acerca de Conceito no Direito Civil, julgue o item a seguir. Os direitos reais sobre imóveis constituídos ou transmitidos por atos entre vivos só se adquirem com o registro do título no Cartório de Registro de Imóveis, salvo os casos expressamente previstos no Código. **Gabarito:** Certo. **Justificativa:** Direitos reais sobre imóveis por atos entre vivos só se adquirem com o registro do título no Cartório de Registro de Imóveis, salvo casos expressos.
 
+**Palavras-chave:** direitos reais · rol legal · atos entre vivos · coisas móveis · tradição · imóveis · propriedade · superfície
+
 **O que a banca cobra**
 
 - ★ Direitos reais sobre coisas móveis, constituídos ou transmitidos por atos entre vivos, só se adquirem com a tradição.
@@ -1539,14 +1539,6 @@ XIV - os direitos oriundos da imissão provisória na posse, quando concedida à
 ### 9.2 Noções gerais
 
 🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 7 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C9.2%20No%C3%A7%C3%B5es%20gerais)
-
-**Palavras-chave:** habitação · promitente comprador · coisas móveis · direito real de uso · loteamento · associação de moradores · dano moral · direitos reais
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (2), 2026 (1) — total 3 |
 
 **Resumo teórico**
 
@@ -1627,6 +1619,14 @@ XIV - os direitos oriundos da imissão provisória na posse, quando concedida à
 
 > **Como já foi cobrado (questão inédita):** Acerca de Noções gerais no Direito Civil, julgue o item a seguir. Os direitos reais sobre imóveis constituídos ou transmitidos por atos entre vivos só se adquirem com o registro dos títulos no Cartório de Registro de Imóveis, salvo os casos expressos no Código Civil. **Gabarito:** Certo. **Justificativa:** Direitos reais sobre imóveis por atos entre vivos só se adquirem com registro no Cartório de Registro de Imóveis, salvo casos expressos.
 
+**Palavras-chave:** habitação · promitente comprador · coisas móveis · direito real de uso · loteamento · associação de moradores · dano moral · direitos reais
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (2), 2026 (1) — total 3 |
+
 **O que a banca cobra**
 
 - ★ Titular de direito real de uso registrado é morador com posse própria; a associação não pode discriminar não associados nem barrar terceiros identificados, e o transtorno gera dano moral.
@@ -1657,14 +1657,6 @@ XIV - os direitos oriundos da imissão provisória na posse, quando concedida à
 ### 9.3 Aquisição, perda; restrições ao direito de propriedade
 
 🟡 **2º nível — cobrança média** · 36 questões de prova real · ▲ 24 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C9.3%20Aquisi%C3%A7%C3%A3o%2C%20perda%3B%20restri%C3%A7%C3%B5es%20ao%20direito%20de%20propriedade)
-
-**Palavras-chave:** boa-fé · usucapião · justo título · usucapião extraordinária · cinco anos · veículo automotor · registro · sem oposição
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (13), 2022 (7), 2026 (7), 2023 (5), 2024 (4) — total 36 |
 
 **Resumo teórico**
 
@@ -1797,6 +1789,14 @@ Parágrafo único. Proíbem-se as interferências considerando-se a natureza da 
 
 > **Pegadinha provável:** Não se exige que o ocupante seja proprietário; basta ser vizinho no uso do imóvel.
 
+**Palavras-chave:** boa-fé · usucapião · justo título · usucapião extraordinária · cinco anos · veículo automotor · registro · sem oposição
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (13), 2022 (7), 2026 (7), 2023 (5), 2024 (4) — total 36 |
+
 **O que a banca cobra**
 
 - ★ A usucapião familiar exige 2 anos de posse direta e exclusiva, imóvel urbano até 250 m² dividido com ex-cônjuge ou ex-companheiro que abandonou o lar, e não ter outro imóvel.
@@ -1830,14 +1830,6 @@ Parágrafo único. Proíbem-se as interferências considerando-se a natureza da 
 ### 9.4 Condomínio
 
 🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C9.4%20Condom%C3%ADnio)
-
-**Palavras-chave:** condômino · parte ideal · convenção de condomínio · uso exclusivo · bem indiviso · iptu · promissário comprador · imitido na posse
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (3), 2023 (3), 2022 (2), 2025 (1), 2024 (1) — total 10 |
 
 **Resumo teórico**
 
@@ -1976,6 +1968,14 @@ III - votar nas deliberações da assembléia e delas participar, estando quite.
 
 > **Como já foi cobrado — CEBRASPE / 2022:** Em agosto de 2019, Caio firmou com determinada construtora um contrato de promessa de compra e venda de um apartamento de 90 m² de área privativa e uma vaga de garagem no mesmo prédio. A promessa de compra e venda não foi levada a registro. Por outro lado, a convenção de condomínio foi registrada no cartório de registro de imóveis em outubro de 2019. Caio locou o apartamento a terceiro em novembro de 2019. A partir dessa situação hipotética, julgue o seguinte item. Se Caio resolvesse alugar a citada vaga de garagem, os demais condôminos só teriam preferência sobre estranhos para efetuar a locação se assim autorizasse a convenção de condomínio. **Gabarito:** Errado. **Justificativa:** Na locação de vaga de garagem, os condôminos têm preferência sobre estranhos por previsão legal, e não se assim autorizasse a convenção.
 
+**Palavras-chave:** condômino · parte ideal · convenção de condomínio · uso exclusivo · bem indiviso · iptu · promissário comprador · imitido na posse
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (3), 2023 (3), 2022 (2), 2025 (1), 2024 (1) — total 10 |
+
 **O que a banca cobra**
 
 - ★ Uso exclusivo de bem indiviso por um condômino não o obriga a pagar sozinho IPTU e despesas; cada condômino responde na proporção da sua parte.
@@ -2007,8 +2007,6 @@ III - votar nas deliberações da assembléia e delas participar, estando quite.
 ### 10.1 Conceito
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C10.1%20Conceito)
-
-**Palavras-chave:** posse direta · posse indireta · possuidor indireto · possuidor direto · possuidor · poderes inerentes à propriedade · temporariamente · pleno ou não
 
 **Resumo teórico**
 
@@ -2045,6 +2043,8 @@ Possuidor é todo aquele que tem de fato o exercício, pleno ou não, de algum d
 
 > **Pegadinha provável:** Posse exige só o exercício de algum poder, como usar ou fruir.
 
+**Palavras-chave:** posse direta · posse indireta · possuidor indireto · possuidor direto · possuidor · poderes inerentes à propriedade · temporariamente · pleno ou não
+
 **O que a banca cobra**
 
 - ★ Possuidor é quem exerce de fato algum dos poderes inerentes à propriedade, de forma plena ou não.
@@ -2074,14 +2074,6 @@ Possuidor é todo aquele que tem de fato o exercício, pleno ou não, de algum d
 ### 10.2 Classificação
 
 🟢 **3º nível — cobrança baixa** · 4 questões de prova real · ▲ 1 de 2024–26 · 6 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C10.2%20Classifica%C3%A7%C3%A3o)
-
-**Palavras-chave:** boa-fé · posse justa · violenta · clandestina · precária · circunstâncias · caseiro · manutenção de posse
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (3), 2025 (1) — total 4 |
 
 **Resumo teórico**
 
@@ -2150,6 +2142,14 @@ Parágrafo único. O possuidor com justo título tem por si a presunção de ==b
 
 > **Como já foi cobrado (questão inédita):** Acerca de Classificação no Direito Civil, julgue o item a seguir. Considera-se justa a posse que não for violenta, clandestina ou precária, e a posse de boa-fé perde esse caráter desde o momento em que o possuidor for citado em ação judicial, independentemente de as circunstâncias fazerem presumir que ele não ignora a ilegitimidade de sua posse. **Gabarito:** Errado. **Justificativa:** A boa-fé cessa quando as circunstâncias fazem presumir que o possuidor conhece a ilegitimidade, e não independentemente delas com a citação.
 
+**Palavras-chave:** boa-fé · posse justa · violenta · clandestina · precária · circunstâncias · caseiro · manutenção de posse
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (3), 2025 (1) — total 4 |
+
 **O que a banca cobra**
 
 - ★ Posse justa é a que não é violenta, clandestina ou precária, e não a do proprietário.
@@ -2178,14 +2178,6 @@ Parágrafo único. O possuidor com justo título tem por si a presunção de ==b
 ### 10.3 Aquisição
 
 🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C10.3%20Aquisi%C3%A7%C3%A3o)
-
-**Palavras-chave:** poderes inerentes à propriedade · ratificação · herdeiros · legatários · sucessor universal · sucessor singular · unir sua posse · aquisição da posse
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -2262,6 +2254,14 @@ II - por terceiro sem mandato, dependendo de ==ratificação==.
 
 > **Como já foi cobrado (questão inédita):** Acerca de Aquisição no Direito Civil, julgue o item a seguir. A posse do imóvel faz presumir, de modo absoluto e sem admitir prova em contrário, a posse das coisas móveis que nele estiverem. **Gabarito:** Errado. **Justificativa:** A posse do imóvel faz presumir a das móveis nele existentes, mas a presunção é relativa, e não absoluta.
 
+**Palavras-chave:** poderes inerentes à propriedade · ratificação · herdeiros · legatários · sucessor universal · sucessor singular · unir sua posse · aquisição da posse
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2024 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A posse transmite-se a herdeiros e legatários com os mesmos caracteres que tinha.
@@ -2291,8 +2291,6 @@ II - por terceiro sem mandato, dependendo de ==ratificação==.
 ### 10.4 Perda
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C10.4%20Perda)
-
-**Palavras-chave:** não presenciou o esbulho · notícia · abstém de retornar · violentamente repelido · recuperar a coisa · perde-se a posse · poder sobre o bem · contra a vontade
 
 **Resumo teórico**
 
@@ -2327,6 +2325,8 @@ Perde-se a posse quando cessa, embora contra a vontade do possuidor, o poder sob
 
 > **Como já foi cobrado (questão inédita):** Acerca de Perda no Direito Civil, julgue o item a seguir. A perda da posse só se configura quando a cessação do poder sobre o bem decorre da vontade do possuidor. Se a cessação ocorre contra a sua vontade, a posse é mantida. **Gabarito:** Errado. **Justificativa:** A posse perde-se quando cessa o poder sobre o bem, ainda que contra a vontade do possuidor; não só por vontade dele.
 
+**Palavras-chave:** não presenciou o esbulho · notícia · abstém de retornar · violentamente repelido · recuperar a coisa · perde-se a posse · poder sobre o bem · contra a vontade
+
 **O que a banca cobra**
 
 - ★ Perde-se a posse quando cessa o poder sobre o bem, mesmo contra a vontade do possuidor.
@@ -2355,14 +2355,6 @@ Perde-se a posse quando cessa, embora contra a vontade do possuidor, o poder sob
 ### 10.5 Efeitos da posse
 
 🟢 **3º nível — cobrança baixa** · 4 questões de prova real · ▲ 2 de 2024–26 · 6 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C10.5%20Efeitos%20da%20posse)
-
-**Palavras-chave:** voluptuárias · benfeitorias necessárias · frutos percebidos · boa-fé · má-fé · possuidor de má-fé · perda · deterioração
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (2), 2023 (1), 2022 (1) — total 4 |
 
 **Resumo teórico**
 
@@ -2462,6 +2454,14 @@ Parágrafo único. Os frutos pendentes ao tempo em que cessar a ==boa-fé== deve
 
 > **Como já foi cobrado (questão inédita):** Acerca de Efeitos da posse no Direito Civil, julgue o item a seguir. O possuidor de má-fé responde apenas pelos frutos efetivamente colhidos e percebidos desde que se constituiu de má-fé, não sendo responsabilizado pelos frutos que, por culpa sua, deixou de perceber, e não tem direito às despesas da produção e custeio. **Gabarito:** Errado. **Justificativa:** O possuidor de má-fé responde também pelos frutos que deixou de perceber por culpa sua, e não tem direito às despesas, o que se admite.
 
+**Palavras-chave:** voluptuárias · benfeitorias necessárias · frutos percebidos · boa-fé · má-fé · possuidor de má-fé · perda · deterioração
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (2), 2023 (1), 2022 (1) — total 4 |
+
 **O que a banca cobra**
 
 - ★ Possuidor de má-fé responde até pela perda acidental, salvo prova de que ocorreria igualmente com o reivindicante.
@@ -2491,8 +2491,6 @@ Parágrafo único. Os frutos pendentes ao tempo em que cessar a ==boa-fé== deve
 ### 10.6 Posse e detenção
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C10.6%20Posse%20e%20deten%C3%A7%C3%A3o)
-
-**Palavras-chave:** detentor · relação de dependência · ordens ou instruções · coisa indivisa · atos possessórios · em nome deste · em nome próprio · começou a comportar-se como detentor
 
 **Resumo teórico**
 
@@ -2532,6 +2530,8 @@ Parágrafo único. Aquele que começou a comportar-se do modo como prescreve est
 
 > **Pegadinha provável:** Limite: não excluir os demais.
 
+**Palavras-chave:** detentor · relação de dependência · ordens ou instruções · coisa indivisa · atos possessórios · em nome deste · em nome próprio · começou a comportar-se como detentor
+
 **O que a banca cobra**
 
 - ★ Detentor é quem, em relação de dependência, conserva a posse em nome de outro e em cumprimento de ordens ou instruções.
@@ -2561,14 +2561,6 @@ Parágrafo único. Aquele que começou a comportar-se do modo como prescreve est
 ### 11.1 Conceito, superfície, servidões, usufruto, uso, habitação, penhor, hipoteca e propriedade fiduciária
 
 🟢 **3º nível — cobrança baixa** · 30 questões de prova real · ▲ 16 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C11.1%20Conceito%2C%20superf%C3%ADcie%2C%20servid%C3%B5es%2C%20usufruto%2C%20uso%2C%20habita%C3%A7%C3%A3o%2C%20penhor%2C%20hipoteca%20e%20propriedade%20fiduci%C3%A1ria)
-
-**Palavras-chave:** usufruto · superfície · registro de imóveis · hipoteca · direito real · direito de construir · dez anos · direito de superfície
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (11), 2023 (10), 2022 (4), 2026 (3), 2024 (2) — total 30 |
 
 **Resumo teórico**
 
@@ -2699,6 +2691,14 @@ XI - os direitos oriundos da imissão provisória na posse, quando concedida à 
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item seguinte, referentes a servidões, responsabilidade civil, posse, parcelamento do solo urbano e proteção de dados pessoais. Caso necessidades da indústria imponham ao prédio dominante servidão mais ampliada, o dono do prédio serviente será obrigado a sofrê-la. **Gabarito:** Certo. **Justificativa:** Se a indústria do prédio dominante exigir servidão maior, o dono do prédio serviente é obrigado a sofrer o alargamento.
 
+**Palavras-chave:** usufruto · superfície · registro de imóveis · hipoteca · direito real · direito de construir · dez anos · direito de superfície
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (11), 2023 (10), 2022 (4), 2026 (3), 2024 (2) — total 30 |
+
 **O que a banca cobra**
 
 - ★ Concessão, por escritura pública registrada, do direito de plantar em terreno alheio por dez anos configura direito de superfície, e não usufruto.
@@ -2732,14 +2732,6 @@ XI - os direitos oriundos da imissão provisória na posse, quando concedida à 
 ### 12.1 Direitos reais, direitos pessoais
 
 🟢 **3º nível — cobrança baixa** · 1 questões de prova real · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C12.1%20Direitos%20reais%2C%20direitos%20pessoais)
-
-**Palavras-chave:** coisa certa · sem culpa · culpa do devedor · perdas e danos · equivalente · elemento imaterial · vínculo · devedor
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2022 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -2827,6 +2819,14 @@ XIV - os direitos oriundos da imissão provisória na posse, quando concedida à
 
 > **Como já foi cobrado (questão inédita):** Acerca de Direitos reais, direitos pessoais no Direito Civil, julgue o item a seguir. Deteriorada a coisa devida sem culpa do devedor, o credor poderá resolver a obrigação ou aceitar a coisa, abatido de seu preço o valor que perdeu. **Gabarito:** Certo. **Justificativa:** Deterioração sem culpa do devedor: o credor escolhe entre resolver a obrigação ou aceitar a coisa com abatimento do preço.
 
+**Palavras-chave:** coisa certa · sem culpa · culpa do devedor · perdas e danos · equivalente · elemento imaterial · vínculo · devedor
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2022 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O elemento imaterial é o vínculo jurídico que sujeita o devedor à prestação em favor do credor, e não o objeto ou os sujeitos.
@@ -2856,14 +2856,6 @@ XIV - os direitos oriundos da imissão provisória na posse, quando concedida à
 ### 12.2 Obrigações de dar, de fazer, de não fazer
 
 🟢 **3º nível — cobrança baixa** · 14 questões de prova real · ▲ 8 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C12.2%20Obriga%C3%A7%C3%B5es%20de%20dar%2C%20de%20fazer%2C%20de%20n%C3%A3o%20fazer)
-
-**Palavras-chave:** obrigação de fazer · obrigações alternativas · coisa certa · bezerros · urgência · devedor · obrigação alternativa · impossíveis
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (4), 2025 (3), 2024 (3), 2022 (2), 2026 (2) — total 14 |
 
 **Resumo teórico**
 
@@ -2960,6 +2952,14 @@ Parágrafo único. Os frutos percebidos são do ==devedor==, cabendo ao credor o
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Em relação ao direito das obrigações, julgue o item a seguir, à luz do Código Civil. Deteriorada a coisa, independentemente da culpa do devedor, o credor poderá aceitá-la ou resolver a obrigação, desde que abatido de seu preço o valor perdido. **Gabarito:** Errado. **Justificativa:** Se a coisa se deteriora sem culpa do devedor, o credor resolve ou aceita com abatimento; havendo culpa, o regime difere, e não independe da culpa.
 
+**Palavras-chave:** obrigação de fazer · obrigações alternativas · coisa certa · bezerros · urgência · devedor · obrigação alternativa · impossíveis
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (4), 2025 (3), 2024 (3), 2022 (2), 2026 (2) — total 14 |
+
 **O que a banca cobra**
 
 - ★ Se todas as prestações se tornam impossíveis sem culpa do devedor, a obrigação extingue-se sem responsabilização; e não indenização.
@@ -2994,14 +2994,6 @@ Parágrafo único. Os frutos percebidos são do ==devedor==, cabendo ao credor o
 
 **Teoria completa nas apostilas originais:** Anexo, p. 418
 
-**Palavras-chave:** responsabilidade civil · culpa · abuso de direito · ato ilícito · estado de necessidade · responsabilidade objetiva · indenização · lucros cessantes
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (28), 2023 (23), 2024 (19), 2026 (18), 2022 (10) — total 98 |
-
 **Texto da lei**
 
 **Art. 927.** · Lei 10.406 Aquele que, por ==ato ilícito== (arts. 186 e 187), causar dano a outrem, fica obrigado a repará-lo.
@@ -3033,6 +3025,14 @@ Parágrafo único. Os frutos percebidos são do ==devedor==, cabendo ao credor o
   - II - na prestação de alimentos às pessoas a quem o morto os devia, levando-se em conta a duração provável da vida da vítima.
 
 
+**Palavras-chave:** responsabilidade civil · culpa · abuso de direito · ato ilícito · estado de necessidade · responsabilidade objetiva · indenização · lucros cessantes
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (28), 2023 (23), 2024 (19), 2026 (18), 2022 (10) — total 98 |
+
 **O que a banca cobra**
 
 - ★ A responsabilidade civil é independente da criminal, mas não se discute fato ou autoria já decididos no juízo criminal, e não dependente dela.
@@ -3055,14 +3055,6 @@ Parágrafo único. Os frutos percebidos são do ==devedor==, cabendo ao credor o
 ### 12.4 Solidariedade, indivisibilidade, inexecução
 
 🟡 **2º nível — cobrança média** · 41 questões de prova real · ▲ 32 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C12.4%20Solidariedade%2C%20indivisibilidade%2C%20inexecu%C3%A7%C3%A3o)
-
-**Palavras-chave:** cláusula penal moratória · obrigação principal · cláusula penal · solidariedade · lucros cessantes · devedores solidários · perdas e danos · selic
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (18), 2025 (10), 2023 (5), 2024 (4), 2022 (4) — total 41 |
 
 **Resumo teórico**
 
@@ -3181,6 +3173,14 @@ Parágrafo único. Não importará renúncia da ==solidariedade== a propositura 
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Em relação à prática de ato ilícito, julgue o seguinte item. As perdas e os danos passíveis de indenização em decorrência da prática de ato ilícito compreendem danos emergentes e lucros cessantes. **Gabarito:** Certo. **Justificativa:** Perdas e danos compreendem danos emergentes e lucros cessantes, isto é, o que se perdeu e o que razoavelmente se deixou de lucrar.
 
+**Palavras-chave:** cláusula penal moratória · obrigação principal · cláusula penal · solidariedade · lucros cessantes · devedores solidários · perdas e danos · selic
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (18), 2025 (10), 2023 (5), 2024 (4), 2022 (4) — total 41 |
+
 **O que a banca cobra**
 
 - ★ A solidariedade não se presume, mas resulta de lei ou da vontade das partes, e não somente da lei.
@@ -3212,14 +3212,6 @@ Parágrafo único. Não importará renúncia da ==solidariedade== a propositura 
 ### 12.5 Transmissão das obrigações
 
 🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 7 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C12.5%20Transmiss%C3%A3o%20das%20obriga%C3%A7%C3%B5es)
-
-**Palavras-chave:** assunção de dívida · cessão de crédito · consentimento expresso do credor · cessões · mesmo crédito · tradição do título · terceiros · registro
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (4), 2025 (3), 2022 (2), 2023 (1) — total 10 |
 
 **Resumo teórico**
 
@@ -3289,6 +3281,14 @@ Parágrafo único. Qualquer das partes pode assinar prazo ao credor para que con
 
 > **Pegadinha provável:** Pegadinha: confundir cessão pro solvendo com pro soluto e a regra de que o cedente não responde pela solvência.
 
+**Palavras-chave:** assunção de dívida · cessão de crédito · consentimento expresso do credor · cessões · mesmo crédito · tradição do título · terceiros · registro
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2024 (4), 2025 (3), 2022 (2), 2023 (1) — total 10 |
+
 **O que a banca cobra**
 
 - ★ Terceiro que assume a dívida com consentimento expresso do credor, exonerando o devedor primitivo, realiza assunção de dívida, e não novação.
@@ -3317,14 +3317,6 @@ Parágrafo único. Qualquer das partes pode assinar prazo ao credor para que con
 ### 12.6 Adimplemento e extinção
 
 🟢 **3º nível — cobrança baixa** · 29 questões de prova real · ▲ 19 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C12.6%20Adimplemento%20e%20extin%C3%A7%C3%A3o)
-
-**Palavras-chave:** novação · dação em pagamento · credor putativo · boa-fé objetiva · prestação diversa · reembolso · credor · sub-rogação
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (10), 2025 (6), 2022 (6), 2023 (4), 2026 (3) — total 29 |
 
 **Resumo teórico**
 
@@ -3432,6 +3424,14 @@ II - quando terceira pessoa empresta ao devedor a quantia precisa para solver a 
 
 > **Pegadinha provável:** Pegadinha: invocar aceitação tácita e dever de mitigar para dar razão ao devedor.
 
+**Palavras-chave:** novação · dação em pagamento · credor putativo · boa-fé objetiva · prestação diversa · reembolso · credor · sub-rogação
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2024 (10), 2025 (6), 2022 (6), 2023 (4), 2026 (3) — total 29 |
+
 **O que a banca cobra**
 
 - ★ Terceiro não interessado que paga em nome próprio tem reembolso, mas não o recebe se o devedor tinha meios para ilidir a ação, e não sempre.
@@ -3465,14 +3465,6 @@ II - quando terceira pessoa empresta ao devedor a quantia precisa para solver a 
 ### 13.1 Conceito
 
 🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 2 de 2024–26 · 7 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C13.1%20Conceito)
-
-**Palavras-chave:** função social · liberdade contratual · aderente · vincula · partes · relatividade dos efeitos · limitador · autonomia da vontade
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (1), 2024 (1), 2022 (1) — total 3 |
 
 **Resumo teórico**
 
@@ -3526,6 +3518,14 @@ Parágrafo único. Nas relações contratuais privadas, prevalecerão o princíp
 
 > **Como já foi cobrado (questão inédita):** Acerca de Conceito no Direito Civil, julgue o item a seguir. A herança de pessoa viva pode ser objeto de contrato, desde que haja consentimento expresso do autor da herança. **Gabarito:** Errado. **Justificativa:** Herança de pessoa viva não pode ser objeto de contrato, nem com consentimento do autor da herança.
 
+**Palavras-chave:** função social · liberdade contratual · aderente · vincula · partes · relatividade dos efeitos · limitador · autonomia da vontade
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (1), 2024 (1), 2022 (1) — total 3 |
+
 **O que a banca cobra**
 
 - ★ A função social do contrato limita a liberdade de contratar, que será exercida nos limites dela.
@@ -3556,14 +3556,6 @@ Parágrafo único. Nas relações contratuais privadas, prevalecerão o princíp
 ### 13.2 Classificação
 
 🟢 **3º nível — cobrança baixa** · 12 questões de prova real · ▲ 6 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C13.2%20Classifica%C3%A7%C3%A3o)
-
-**Palavras-chave:** embriaguez · indenização · indenização securitária · correção monetária · sinistro · seguro de vida · efeitos · partes
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2022 (4), 2024 (3), 2026 (2), 2023 (2), 2025 (1) — total 12 |
 
 **Resumo teórico**
 
@@ -3663,6 +3655,14 @@ Parágrafo único. Se houver atraso na imissão de posse no imóvel, atribuível
 
 > **Como já foi cobrado — CEBRASPE / 2022:** Valéria comprou, no ano de 2017, um apartamento pronto de João, pelo valor de R$ 400 mil. João havia indicado que o imóvel tinha área de 168 m², tendo sido expresso no contrato que se tratava de venda ad mensuram. Ao realizar uma reforma, em 2021, decorridos quatro anos da data em que recebera o apartamento, Valéria percebeu que a metragem estava a menor. Depois de realizada a perícia, descobriu que, na verdade, o imóvel media 153 m². Considerando essa situação hipotética e a jurisprudência do Superior Tribunal de Justiça a respeito do tema, assinale a opção correta. - A) A entrega de bem imóvel em metragem diversa da contratada pode ser considerada vício oculto, razão pela qual o prazo decadencial iniciou-se apenas no momento em que Valéria tomou conhecimento do defeito. - B) Como se trata de vício aparente, o prazo decadencial para Valéria exigir o complemento da área, reclamar a resol **Gabarito:** B. **Justificativa:** Em venda ad mensuram o prazo decadencial de um ano a contar do registro vale para o vício aparente de metragem, e não vício oculto ou prazo de noventa dias.
 
+**Palavras-chave:** embriaguez · indenização · indenização securitária · correção monetária · sinistro · seguro de vida · efeitos · partes
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2022 (4), 2024 (3), 2026 (2), 2023 (2), 2025 (1) — total 12 |
+
 **O que a banca cobra**
 
 - ★ Efeitos só entre as partes decorrem da relatividade dos contratos, e não da obrigatoriedade.
@@ -3695,14 +3695,6 @@ Parágrafo único. Se houver atraso na imissão de posse no imóvel, atribuível
 ### 13.3 Formação
 
 🟢 **3º nível — cobrança baixa** · 7 questões de prova real · ▲ 7 de 2024–26 · 3 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C13.3%20Forma%C3%A7%C3%A3o)
-
-**Palavras-chave:** contratos de adesão · aderente · boa-fé objetiva · negociações preliminares · após a execução · renúncia antecipada · nulas · beneficiário
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (3), 2024 (2), 2026 (2) — total 7 |
 
 **Resumo teórico**
 
@@ -3793,6 +3785,14 @@ IV - se, antes dela, ou simultaneamente, chegar ao conhecimento da outra parte a
 
 > **Como já foi cobrado (questão inédita):** Acerca de Formação no Direito Civil, julgue o item a seguir. A proposta feita sem prazo a pessoa presente deixa de ser obrigatória se não for imediatamente aceita, considerando-se também presente a pessoa que contrata por telefone ou por meio de comunicação semelhante. **Gabarito:** Certo. **Justificativa:** Proposta sem prazo a pessoa presente deixa de ser obrigatória se não aceita imediatamente; telefone e meio semelhante equivalem a presente.
 
+**Palavras-chave:** contratos de adesão · aderente · boa-fé objetiva · negociações preliminares · após a execução · renúncia antecipada · nulas · beneficiário
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (3), 2024 (2), 2026 (2) — total 7 |
+
 **O que a banca cobra**
 
 - ★ A boa-fé objetiva vale nas fases pré-contratual, de execução e pós-contratual, conforme a natureza do contrato.
@@ -3822,14 +3822,6 @@ IV - se, antes dela, ou simultaneamente, chegar ao conhecimento da outra parte a
 ### 13.4 Efeitos
 
 🟢 **3º nível — cobrança baixa** · 16 questões de prova real · ▲ 11 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C13.4%20Efeitos)
-
-**Palavras-chave:** evicção · vício oculto · abatimento · evicto · arras · inexecução · equivalente · honorários
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2022 (5), 2025 (5), 2026 (4), 2024 (2) — total 16 |
 
 **Resumo teórico**
 
@@ -3936,6 +3928,14 @@ Parágrafo único. Nas relações contratuais privadas, prevalecerão o princíp
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Acerca de prescrição, decadência, responsabilidade civil, defeitos do negócio jurídico, inadimplemento de obrigações e gestão de negócios, julgue o item que se segue, à luz da jurisprudência do STJ. O prazo decadencial para a propositura da ação redibitória tem início na data em que o adquirente toma ciência do vício oculto. **Gabarito:** Certo. **Justificativa:** O prazo decadencial da ação redibitória conta da ciência do vício oculto, conforme a jurisprudência do STJ.
 
+**Palavras-chave:** evicção · vício oculto · abatimento · evicto · arras · inexecução · equivalente · honorários
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2022 (5), 2025 (5), 2026 (4), 2024 (2) — total 16 |
+
 **O que a banca cobra**
 
 - ★ Se a inexecução for de quem recebeu as arras, devolve-as mais o equivalente, com atualização, juros e honorários.
@@ -3967,14 +3967,6 @@ Parágrafo único. Nas relações contratuais privadas, prevalecerão o princíp
 ### 13.5 Revisão
 
 🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 4 de 2024–26 · 1 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C13.5%20Revis%C3%A3o)
-
-**Palavras-chave:** teoria da imprevisão · resolução · excessivamente onerosa · pandemia · autonomia da vontade · vincularem · direitos e obrigações · empréstimo
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (5), 2025 (3), 2024 (1) — total 9 |
 
 **Resumo teórico**
 
@@ -4040,6 +4032,14 @@ Parágrafo único. O contrato preliminar deverá ser levado ao registro competen
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Durante a vigência de contrato em relação de trato sucessivo, foi proposta ação em que se pretende o reconhecimento da abusividade de cláusula contratual e, por consequência, a restituição dos valores indevidamente pagos. Não houve, por sua vez, a negativa do próprio direito de fundo. Em casos semelhantes ao da situação hipotética anterior, o STJ entende que a revisão da cláusula contratual - A) pode ser requerida durante a vigência do contrato, caso em que o prazo será decadencial, sendo imprescindível discutir-se na ação a validade do próprio negócio jurídico. - B) exige a conclusão do contrato, a partir de quando se inicia a contagem do prazo decadencial, sendo imprescindível discutir-se na ação a validade do próprio negócio jurídico. - C) pode ser requerida durante a vigência do contrato, caso em que o prazo será prescricional, sendo desnecessário discutir na ação a validade do própr **Gabarito:** C. **Justificativa:** Revisão de cláusula abusiva em contrato vigente sujeita-se a prazo prescricional e dispensa discutir a validade do negócio, e não prazo decadencial.
 
+**Palavras-chave:** teoria da imprevisão · resolução · excessivamente onerosa · pandemia · autonomia da vontade · vincularem · direitos e obrigações · empréstimo
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (5), 2025 (3), 2024 (1) — total 9 |
+
 **O que a banca cobra**
 
 - ★ O princípio que faculta às partes se vincularem é a autonomia da vontade, e não função social ou boa-fé.
@@ -4069,14 +4069,6 @@ Parágrafo único. O contrato preliminar deverá ser levado ao registro competen
 ### 13.6 Extinção
 
 🟢 **3º nível — cobrança baixa** · 8 questões de prova real · ▲ 2 de 2024–26 · 2 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C13.6%20Extin%C3%A7%C3%A3o)
-
-**Palavras-chave:** pleno direito · resilição unilateral · denúncia · exceção do contrato não cumprido · cláusula resolutiva tácita · cláusulas resolutivas · expressamente · tácita
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (6), 2025 (1), 2024 (1) — total 8 |
 
 **Resumo teórico**
 
@@ -4157,6 +4149,14 @@ Parágrafo único. Se, porém, dada a natureza do contrato, uma das partes houve
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Julgue os itens subsequentes, referentes à chamada exceção de inseguridade. I Não há previsão da exceção de inseguridade no direito brasileiro. II Também conhecida como exceção de contrato não cumprido, a exceção de inseguridade ocorre quando, em contrato bilateral, nenhuma das partes pode, antes de cumprida a sua obrigação, exigir o cumprimento da do outro. III A exceção de inseguridade pode ser oposta à parte cuja conduta ponha manifestamente em risco a execução do programa contratual. IV Revela hipótese de exceção de inseguridade o art. 495 do Código Civil, ao estabelecer que, não obstante o prazo ajustado para o pagamento, se antes da tradição o comprador cair em insolvência, poderá o vendedor sobrestar na entrega da coisa, até que o comprador lhe dê caução de pagar no tempo ajustado. Estão certos apenas os itens - A) I e II. - B) II e IV. - C) III e IV. - D) I, II e III. - E) I, III **Gabarito:** C. **Justificativa:** A exceção de inseguridade permite recusar a prestação quando a conduta da outra parte ou a insolvência ameaça o programa contratual, e a venda com comprador insolvente é exemplo; o contrato não cumprido é figura distinta, e não ausência de previsão.
 
+**Palavras-chave:** pleno direito · resilição unilateral · denúncia · exceção do contrato não cumprido · cláusula resolutiva tácita · cláusulas resolutivas · expressamente · tácita
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (6), 2025 (1), 2024 (1) — total 8 |
+
 **O que a banca cobra**
 
 - ★ Só a cláusula resolutiva expressa opera de pleno direito; a tácita depende de interpelação judicial e não opera de pleno direito.
@@ -4184,14 +4184,6 @@ Parágrafo único. Se, porém, dada a natureza do contrato, uma das partes houve
 ### 13.7 Contrato, pré-contrato e negociações preliminares
 
 🟢 **3º nível — cobrança baixa** · 1 questões de prova real · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C13.7%20Contrato%2C%20pr%C3%A9-contrato%20e%20negocia%C3%A7%C3%B5es%20preliminares)
-
-**Palavras-chave:** contrato preliminar · contrato definitivo · forma · requisitos essenciais · prazo · natureza da obrigação · estipulante · perdas e danos
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -4254,6 +4246,14 @@ Parágrafo único. O ==contrato preliminar== deverá ser levado ao registro comp
 
 > **Como já foi cobrado (questão inédita):** Acerca de Contrato, pré-contrato e negociações preliminares no Direito Civil, julgue o item a seguir. Na promessa de contrato unilateral, o credor deve manifestar-se no prazo nela previsto ou, se este não existir, no prazo razoavelmente assinado pelo devedor, sob pena de ficar a promessa sem efeito. **Gabarito:** Certo. **Justificativa:** Na promessa de contrato unilateral, o credor deve manifestar-se no prazo previsto ou, na falta, no prazo razoável assinado pelo devedor, sob pena de a promessa ficar sem efeito.
 
+**Palavras-chave:** contrato preliminar · contrato definitivo · forma · requisitos essenciais · prazo · natureza da obrigação · estipulante · perdas e danos
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O contrato preliminar contém todos os requisitos essenciais do definitivo, exceto a forma.
@@ -4282,14 +4282,6 @@ Parágrafo único. O ==contrato preliminar== deverá ser levado ao registro comp
 ### 13.8 Compra e venda
 
 🟢 **3º nível — cobrança baixa** · 7 questões de prova real · ▲ 4 de 2024–26 · 3 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C13.8%20Compra%20e%20venda)
-
-**Palavras-chave:** restituição · compra e venda · compromisso de compra e venda · comprador · consórcio · cláusula resolutiva · cônjuges · excluídos da comunhão
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (2), 2023 (2), 2025 (2), 2022 (1) — total 7 |
 
 **Resumo teórico**
 
@@ -4372,6 +4364,14 @@ Parágrafo único. Se houver atraso na imissão de posse no imóvel, atribuível
 
 > **Como já foi cobrado (questão inédita):** Acerca de Compra e venda no Direito Civil, julgue o item a seguir. Salvo cláusula em contrário, ficam a cargo do vendedor as despesas de escritura e registro, e a cargo do comprador as despesas da tradição. **Gabarito:** Errado. **Justificativa:** Salvo cláusula em contrário, escritura e registro ficam a cargo do comprador e a tradição a cargo do vendedor; o item inverteu as partes.
 
+**Palavras-chave:** restituição · compra e venda · compromisso de compra e venda · comprador · consórcio · cláusula resolutiva · cônjuges · excluídos da comunhão
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2024 (2), 2023 (2), 2025 (2), 2022 (1) — total 7 |
+
 **O que a banca cobra**
 
 - ★ Venda de coisa futura com cláusula resolutiva é válida; não recebido o bem, perde efeito e há restituição, e não nulidade.
@@ -4401,8 +4401,6 @@ Parágrafo único. Se houver atraso na imissão de posse no imóvel, atribuível
 ### 13.9 Troca ou permuta
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C13.9%20Troca%20ou%20permuta)
-
-**Palavras-chave:** preço · troca · compra e venda · troca de valores desiguais · sem efeito · metade · despesas · despesas com o instrumento
 
 **Resumo teórico**
 
@@ -4485,6 +4483,8 @@ Parágrafo único. Na falta de acordo, por ter havido diversidade de ==preço==,
 
 > **Como já foi cobrado (questão inédita):** Acerca de Troca ou permuta no Direito Civil, julgue o item a seguir. É nulo o contrato de compra e venda quando a fixação do preço é deixada ao arbítrio exclusivo de uma das partes. **Gabarito:** Certo. **Justificativa:** É nulo o contrato de compra e venda cujo preço fica ao arbítrio exclusivo de uma das partes.
 
+**Palavras-chave:** preço · troca · compra e venda · troca de valores desiguais · sem efeito · metade · despesas · despesas com o instrumento
+
 **O que a banca cobra**
 
 - ★ A troca de valores desiguais entre ascendentes e descendentes sem consentimento dos demais descendentes e do cônjuge é anulável.
@@ -4513,14 +4513,6 @@ Parágrafo único. Na falta de acordo, por ter havido diversidade de ==preço==,
 ### 13.10 Doação
 
 🟢 **3º nível — cobrança baixa** · 6 questões de prova real · ▲ 3 de 2024–26 · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C13.10%20Doa%C3%A7%C3%A3o)
-
-**Palavras-chave:** doação · bens móveis · tradição · adiantamento · prazo · aceitação · forma verbal · ascendente
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2022 (2), 2026 (1), 2024 (1), 2023 (1), 2025 (1) — total 6 |
 
 **Resumo teórico**
 
@@ -4585,6 +4577,14 @@ Parágrafo único. A ==doação== verbal será válida, se, versando sobre ==ben
 
 > **Como já foi cobrado (questão inédita):** Acerca de Doação no Direito Civil, julgue o item a seguir. A doação do cônjuge adúltero ao seu cúmplice pode ser anulada pelo outro cônjuge ou por seus herdeiros necessários, até cinco anos depois de dissolvida a sociedade conjugal. **Gabarito:** Errado. **Justificativa:** A doação do cônjuge adúltero ao cúmplice é anulável pelo outro cônjuge ou herdeiros necessários até dois anos após dissolvida a sociedade conjugal, e não cinco anos.
 
+**Palavras-chave:** doação · bens móveis · tradição · adiantamento · prazo · aceitação · forma verbal · ascendente
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2022 (2), 2026 (1), 2024 (1), 2023 (1), 2025 (1) — total 6 |
+
 **O que a banca cobra**
 
 - ★ Doação é contrato solene; a forma verbal só vale para bens móveis de pequeno valor com tradição imediata.
@@ -4613,14 +4613,6 @@ Parágrafo único. A ==doação== verbal será válida, se, versando sobre ==ben
 ### 13.11 Empréstimo
 
 🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 2 de 2024–26 · 7 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C13.11%20Empr%C3%A9stimo)
-
-**Palavras-chave:** comodato · comodatário · comodante · mútuo · aluguel · doze meses · aviso prévio · feneratício
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (1), 2025 (1), 2022 (1) — total 3 |
 
 **Resumo teórico**
 
@@ -4708,6 +4700,14 @@ III - do espaço de tempo que declarar o mutuante, se for de qualquer outra cois
 
 > **Pegadinha provável:** Não confundir: a regra protetiva cessa nas hipóteses legais, como o benefício ao menor.
 
+**Palavras-chave:** comodato · comodatário · comodante · mútuo · aluguel · doze meses · aviso prévio · feneratício
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (1), 2025 (1), 2022 (1) — total 3 |
+
 **O que a banca cobra**
 
 - ★ Findo o prazo, o comodatário em mora deve aluguel arbitrado pelo comodante até restituir a coisa.
@@ -4737,14 +4737,6 @@ III - do espaço de tempo que declarar o mutuante, se for de qualquer outra cois
 ### 13.12 Prestação de serviço
 
 🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 1 de 2024–26 · 8 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C13.12%20Presta%C3%A7%C3%A3o%20de%20servi%C3%A7o)
-
-**Palavras-chave:** retribuição · prestação de serviço · comutativo · informal · aleatório · solene · serviço · prestado
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (1), 2023 (1) — total 2 |
 
 **Resumo teórico**
 
@@ -4834,6 +4826,14 @@ Parágrafo único. Se se despedir sem justa causa, terá direito à ==retribuiç
 
 > **Como já foi cobrado (questão inédita):** Acerca de Prestação de serviço no Direito Civil, julgue o item a seguir. Se o prestador de serviço for despedido sem justa causa, a outra parte será obrigada a pagar-lhe por inteiro a retribuição vencida e, por inteiro também, a que lhe tocaria de então até o termo legal do contrato. **Gabarito:** Errado. **Justificativa:** Prestador despedido sem justa causa recebe a retribuição vencida e, por metade, a vincenda até o termo, e não por inteiro.
 
+**Palavras-chave:** retribuição · prestação de serviço · comutativo · informal · aleatório · solene · serviço · prestado
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2024 (1), 2023 (1) — total 2 |
+
 **O que a banca cobra**
 
 - ★ Prestação de serviços é contrato comutativo e de forma livre, isto é, informal; e não aleatório nem solene.
@@ -4863,14 +4863,6 @@ Parágrafo único. Se se despedir sem justa causa, terá direito à ==retribuiç
 ### 13.13 Empreitada
 
 🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C13.13%20Empreitada)
-
-**Palavras-chave:** empreiteiro · riscos · materiais · mão de obra · culpa · trabalho · não se presume · entrega da obra
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -4962,6 +4954,14 @@ Parágrafo único. Ainda que não tenha havido autorização escrita, o dono da 
 
 > **Como já foi cobrado (questão inédita):** Acerca de Empreitada no Direito Civil, julgue o item a seguir. Se ocorrer diminuição no preço do material ou da mão-de-obra superior a um quinto do preço global convencionado, este poderá ser revisto a pedido do dono da obra, para que se lhe assegure a diferença apurada. **Gabarito:** Errado. **Justificativa:** O preço global pode ser revisto a pedido do dono se a diminuição do material ou da mão de obra for superior a um décimo, e não um quinto.
 
+**Palavras-chave:** empreiteiro · riscos · materiais · mão de obra · culpa · trabalho · não se presume · entrega da obra
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Na empreitada só de mão de obra, o dono suporta os riscos em que o empreiteiro não tiver culpa, e não independentemente de culpa.
@@ -4992,14 +4992,6 @@ Parágrafo único. Ainda que não tenha havido autorização escrita, o dono da 
 ### 13.14 Depósito
 
 🟢 **3º nível — cobrança baixa** · 1 questões de prova real · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C13.14%20Dep%C3%B3sito)
-
-**Palavras-chave:** depositário · restituição · depósito judicial · depósito · alvará · juros de mora · atualização monetária · gratuito
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -5075,6 +5067,14 @@ Parágrafo único. Se o ==depositário==, devidamente autorizado, confiar a cois
 
 > **Como já foi cobrado (questão inédita):** Acerca de Depósito no Direito Civil, julgue o item a seguir. Sob pena de responder por perdas e danos, o depositário não pode, sem licença expressa do depositante, servir-se da coisa depositada nem dá-la em depósito a outrem. Se, devidamente autorizado, confiar a coisa a terceiro, será responsável caso tenha agido com culpa na escolha deste. **Gabarito:** Certo. **Justificativa:** Sem licença expressa, o depositário não usa a coisa nem a transfere a outrem; se autorizado a confiar a terceiro, responde pela culpa na escolha deste.
 
+**Palavras-chave:** depositário · restituição · depósito judicial · depósito · alvará · juros de mora · atualização monetária · gratuito
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O banco depositário que recusa a restituição devida paga atualização monetária e juros de mora, e não juros remuneratórios.
@@ -5105,14 +5105,6 @@ Parágrafo único. Se o ==depositário==, devidamente autorizado, confiar a cois
 ### 13.15 Mandato, fiança e aval
 
 🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 9 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C13.15%20Mandato%2C%20fian%C3%A7a%20e%20aval)
-
-**Palavras-chave:** mandato · fiador · procuração · cláusula · fiança · doação · donatário · objeto
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (5), 2024 (3), 2023 (2), 2022 (2), 2026 (1) — total 13 |
 
 **Resumo teórico**
 
@@ -5216,6 +5208,14 @@ Parágrafo único. São válidas as doações nupciais feitas aos filhos quando 
 
 > **Pegadinha provável:** Achar que a fiança só é ineficaz quanto à meação do cônjuge que não assentiu.
 
+**Palavras-chave:** mandato · fiador · procuração · cláusula · fiança · doação · donatário · objeto
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (5), 2024 (3), 2023 (2), 2022 (2), 2026 (1) — total 13 |
+
 **O que a banca cobra**
 
 - ★ Doação por procuração exige poderes especiais com identificação expressa do objeto e do donatário, e não poderes gerais de administração.
@@ -5248,8 +5248,6 @@ Parágrafo único. São válidas as doações nupciais feitas aos filhos quando 
 ### 13.16 Sociedade. Parceria rural
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C13.16%20Sociedade.%20Parceria%20rural)
-
-**Palavras-chave:** personalidade jurídica · inscrição · conta de participação · sócio ostensivo · contrato de sociedade · atividade econômica · partilha · negócios determinados
 
 **Resumo teórico**
 
@@ -5330,6 +5328,8 @@ Parágrafo único. Sem prejuízo do direito de fiscalizar a gestão dos negócio
 
 > **Como já foi cobrado (questão inédita):** Acerca de Sociedade. Parceria rural no Direito Civil, julgue o item a seguir. A inscrição do instrumento do contrato da sociedade em conta de participação em qualquer registro confere personalidade jurídica à sociedade, passando o contrato a produzir efeitos perante terceiros. **Gabarito:** Errado. **Justificativa:** A inscrição do contrato em qualquer registro não confere personalidade jurídica à conta de participação, que produz efeito só entre os sócios.
 
+**Palavras-chave:** personalidade jurídica · inscrição · conta de participação · sócio ostensivo · contrato de sociedade · atividade econômica · partilha · negócios determinados
+
 **O que a banca cobra**
 
 - ★ Contrato de sociedade exige contribuição recíproca com bens ou serviços para atividade econômica e partilha dos resultados; pode limitar-se a negócios determinados.
@@ -5361,8 +5361,6 @@ Parágrafo único. Sem prejuízo do direito de fiscalizar a gestão dos negócio
 ### 13.17 Transporte
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C13.17%20Transporte)
-
-**Palavras-chave:** transportador · passagem · bagagens · força maior · cláusula · acidente · culpa de terceiro · ação regressiva
 
 **Resumo teórico**
 
@@ -5449,6 +5447,8 @@ Parágrafo único. Não se considera gratuito o transporte quando, embora feito 
 
 > **Como já foi cobrado (questão inédita):** Acerca de Transporte no Direito Civil, julgue o item a seguir. Havendo informação inexata ou falsa descrição no conhecimento de transporte de coisas, o transportador será indenizado pelo prejuízo sofrido, devendo a ação ser ajuizada no prazo de cento e oitenta dias, contado daquele ato, sob pena de decadência. **Gabarito:** Errado. **Justificativa:** Em informação inexata no conhecimento de transporte, o transportador é indenizado, mas a ação decai em cento e vinte dias, cento e oitenta.
 
+**Palavras-chave:** transportador · passagem · bagagens · força maior · cláusula · acidente · culpa de terceiro · ação regressiva
+
 **O que a banca cobra**
 
 - ★ O transportador responde pelos danos às pessoas e bagagens, salvo força maior, sendo nula cláusula que exclua essa responsabilidade.
@@ -5482,14 +5482,6 @@ Parágrafo único. Não se considera gratuito o transporte quando, embora feito 
 ### 14 Alienação fiduciária em garantia
 
 🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C14%20Aliena%C3%A7%C3%A3o%20fiduci%C3%A1ria%20em%20garantia)
-
-**Palavras-chave:** devedor · propriedade fiduciária · garantia · desdobramento da posse · possuidor direto · proprietário fiduciário · propriedade resolúvel · alienação fiduciária
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -5540,6 +5532,14 @@ Parágrafo único. O ==devedor== pode, com a anuência do credor, dar seu direit
 
 > **Como já foi cobrado (questão inédita):** Acerca de Alienação fiduciária em garantia no Direito Civil, julgue o item a seguir. Vencida e não paga a dívida garantida por alienação fiduciária, o credor fica obrigado a vender a coisa a terceiros, judicial ou extrajudicialmente, aplicar o preço no pagamento de seu crédito e das despesas de cobrança e entregar o saldo, se houver, ao devedor. Se o produto da venda não bastar, o devedor continuará obrigado pelo restante. **Gabarito:** Certo. **Justificativa:** Vencida a dívida, o credor deve vender a coisa, aplicar o preço no crédito e despesas e devolver o saldo; se faltar, o devedor responde pelo restante.
 
+**Palavras-chave:** devedor · propriedade fiduciária · garantia · desdobramento da posse · possuidor direto · proprietário fiduciário · propriedade resolúvel · alienação fiduciária
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Na alienação fiduciária, o credor tem propriedade resolúvel e posse indireta; paga a dívida, o devedor recupera o bem, e não propriedade plena e definitiva.
@@ -5571,8 +5571,6 @@ Parágrafo único. O ==devedor== pode, com a anuência do credor, dar seu direit
 ### 15.1 Conceito
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C15.1%20Conceito)
-
-**Palavras-chave:** sociedade cooperativa · código civil · legislação especial · variabilidade do capital social · dispensa · número mínimo de sócios · administração · número máximo
 
 **Resumo teórico**
 
@@ -5637,6 +5635,8 @@ VIII - indivisibilidade do fundo de reserva entre os sócios, ainda que em caso 
 
 > **Como já foi cobrado (questão inédita):** Acerca de Conceito no Direito Civil, julgue o item a seguir. Havendo omissão da lei quanto à sociedade cooperativa, aplicam-se subsidiariamente as disposições da sociedade anônima, afastadas as características legais próprias da cooperativa. **Gabarito:** Errado. **Justificativa:** Na omissão da lei, aplicam-se à cooperativa as normas da sociedade simples, e não da sociedade anônima, resguardadas as características próprias.
 
+**Palavras-chave:** sociedade cooperativa · código civil · legislação especial · variabilidade do capital social · dispensa · número mínimo de sócios · administração · número máximo
+
 **O que a banca cobra**
 
 - ★ A sociedade cooperativa rege-se pelo Código Civil, ressalvada a legislação especial.
@@ -5666,8 +5666,6 @@ VIII - indivisibilidade do fundo de reserva entre os sócios, ainda que em caso 
 ### 15.2 Natureza
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C15.2%20Natureza)
-
-**Palavras-chave:** sociedade cooperativa · capítulo · legislação especial · variabilidade do capital social · dispensa · número mínimo de sócios · administração da sociedade · número máximo
 
 **Resumo teórico**
 
@@ -5732,6 +5730,8 @@ VIII - indivisibilidade do fundo de reserva entre os sócios, ainda que em caso 
 
 > **Como já foi cobrado (questão inédita):** Acerca de Natureza no Direito Civil, julgue o item a seguir. Havendo omissão da lei quanto à sociedade cooperativa, aplicam-se subsidiariamente as disposições referentes à sociedade anônima, ainda que contrariem as características legais da cooperativa. **Gabarito:** Errado. **Justificativa:** Na omissão da lei, aplicam-se à cooperativa as normas da sociedade simples, e não da sociedade anônima, resguardadas as características legais próprias.
 
+**Palavras-chave:** sociedade cooperativa · capítulo · legislação especial · variabilidade do capital social · dispensa · número mínimo de sócios · administração da sociedade · número máximo
+
 **O que a banca cobra**
 
 - ★ A cooperativa rege-se pelo capítulo do Código Civil, ressalvada a legislação especial.
@@ -5761,8 +5761,6 @@ VIII - indivisibilidade do fundo de reserva entre os sócios, ainda que em caso 
 ### 15.3 Regime jurídico
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C15.3%20Regime%20jur%C3%ADdico)
-
-**Palavras-chave:** sociedade cooperativa · quotas · capítulo do código civil · legislação especial · variabilidade · capital social · dispensa · número máximo
 
 **Resumo teórico**
 
@@ -5831,6 +5829,8 @@ VIII - indivisibilidade do fundo de reserva entre os sócios, ainda que em caso 
 
 > **Pegadinha provável:** Aplicar normas de sociedade empresária em vez da simples.
 
+**Palavras-chave:** sociedade cooperativa · quotas · capítulo do código civil · legislação especial · variabilidade · capital social · dispensa · número máximo
+
 **O que a banca cobra**
 
 - ★ A cooperativa rege-se pelo capítulo do Código Civil, ressalvada a legislação especial.
@@ -5860,8 +5860,6 @@ VIII - indivisibilidade do fundo de reserva entre os sócios, ainda que em caso 
 ### 15.4 Atos cooperativos, operações de mercado
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C15.4%20Atos%20cooperativos%2C%20opera%C3%A7%C3%B5es%20de%20mercado)
-
-**Palavras-chave:** sociedade cooperativa · cooperativa · sócios · disposições · capítulo · legislação especial · variabilidade · capital social
 
 **Resumo teórico**
 
@@ -5932,6 +5930,8 @@ VIII - indivisibilidade do fundo de reserva entre os ==sócios==, ainda que em c
 
 > **Pegadinha provável:** Aplicar normas de outro tipo societário.
 
+**Palavras-chave:** sociedade cooperativa · cooperativa · sócios · disposições · capítulo · legislação especial · variabilidade · capital social
+
 **O que a banca cobra**
 
 - ★ Cooperativa rege-se pelo capítulo do Código Civil que a disciplina, ressalvada a legislação especial.
@@ -5963,14 +5963,6 @@ VIII - indivisibilidade do fundo de reserva entre os ==sócios==, ainda que em c
 ### 16.1 Regime de bens
 
 🟢 **3º nível — cobrança baixa** · 12 questões de prova real · ▲ 10 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C16.1%20Regime%20de%20bens)
-
-**Palavras-chave:** comunhão parcial · outorga uxória · união estável · partilha · doação · regime de bens · separação convencional · esforço comum
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (5), 2025 (3), 2024 (2), 2023 (2) — total 12 |
 
 **Resumo teórico**
 
@@ -6102,6 +6094,14 @@ VII - as pensões, meios-soldos, montepios e outras rendas semelhantes.
 
 > **Como já foi cobrado — CEBRASPE / 2023:** À luz do Código Civil, julgue o item a seguir, relativos ao casamento. Casal de nubentes que pretenda adotar o regime de participação final nos aquestos poderá, no pacto antenupcial, convencionar a livre disposição dos bens imóveis, desde que sejam particulares. **Gabarito:** Certo. **Justificativa:** Na participação final nos aquestos, o pacto antenupcial pode convencionar a livre disposição dos bens imóveis particulares.
 
+**Palavras-chave:** comunhão parcial · outorga uxória · união estável · partilha · doação · regime de bens · separação convencional · esforço comum
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (5), 2025 (3), 2024 (2), 2023 (2) — total 12 |
+
 **O que a banca cobra**
 
 - ★ Na separação convencional, o bem adquirido onerosamente por um cônjuge só se partilha se provado o esforço comum, e não presunção absoluta ou registro em nome de ambos.
@@ -6133,8 +6133,6 @@ VII - as pensões, meios-soldos, montepios e outras rendas semelhantes.
 ### 16.2 Dissolução da sociedade conjugal
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C16.2%20Dissolu%C3%A7%C3%A3o%20da%20sociedade%20conjugal)
-
-**Palavras-chave:** separação judicial · divórcio · doença mental grave · sociedade conjugal · casamento válido · ausente · nome de casado · conversão
 
 **Resumo teórico**
 
@@ -6272,6 +6270,8 @@ Parágrafo único. A reconciliação em nada prejudicará o direito de terceiros
 
 > **Como já foi cobrado (questão inédita):** Acerca de Dissolução da sociedade conjugal no Direito Civil, julgue o item a seguir. Seja qual for a causa da separação judicial e o modo como esta se faça, os cônjuges podem restabelecer a sociedade conjugal a qualquer tempo, por ato regular em juízo. A reconciliação prejudicará o direito de terceiros adquirido durante o estado de separado, mas não o adquirido antes dele. **Gabarito:** Errado. **Justificativa:** A reconciliação prejudicará direitos de terceiros adquiridos durante a separação; na verdade em nada prejudica os adquiridos antes e durante o estado de separado.
 
+**Palavras-chave:** separação judicial · divórcio · doença mental grave · sociedade conjugal · casamento válido · ausente · nome de casado · conversão
+
 **O que a banca cobra**
 
 - ★ Sociedade conjugal termina por morte, nulidade ou anulação, separação judicial e divórcio; o casamento válido só se dissolve por morte ou divórcio, com presunção de morte do ausente.
@@ -6304,14 +6304,6 @@ Parágrafo único. A reconciliação em nada prejudicará o direito de terceiros
 ### 17.1 Ordem de vocação hereditária
 
 🟢 **3º nível — cobrança baixa** · 4 questões de prova real · ▲ 2 de 2024–26 · 6 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C17.1%20Ordem%20de%20voca%C3%A7%C3%A3o%20heredit%C3%A1ria)
-
-**Palavras-chave:** ascendentes · metade da herança · testamento · filha de um amigo · lavratura · nascido · nascituro · grávida
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (2), 2025 (1), 2024 (1) — total 4 |
 
 **Resumo teórico**
 
@@ -6402,6 +6394,14 @@ IV - aos colaterais.
 
 > **Como já foi cobrado (questão inédita):** Acerca de Ordem de vocação hereditária no Direito Civil, julgue o item a seguir. Em concorrência com descendentes, o cônjuge recebe quinhão igual ao dos que sucederem por cabeça, mas sua quota não poderá ser inferior à metade da herança se for ascendente dos herdeiros com os quais concorrer. **Gabarito:** Errado. **Justificativa:** Cônjuge ascendente dos herdeiros com quem concorre tem quota mínima de quarta parte da herança, e não metade.
 
+**Palavras-chave:** ascendentes · metade da herança · testamento · filha de um amigo · lavratura · nascido · nascituro · grávida
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (2), 2025 (1), 2024 (1) — total 4 |
+
 **O que a banca cobra**
 
 - ★ Pode ser contemplada por testamento a prole eventual de pessoa viva ao abrir a sucessão, mesmo não nascida na data do testamento.
@@ -6432,14 +6432,6 @@ IV - aos colaterais.
 ### 17.2 Herdeiros legítimos, necessários
 
 🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 1 de 2024–26 · 8 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C17.2%20Herdeiros%20leg%C3%ADtimos%2C%20necess%C3%A1rios)
-
-**Palavras-chave:** legítima · justa causa · parte disponível · abertura da sucessão · despesas do funeral · autorização judicial · holding familiar · reserva de usufruto
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (1), 2023 (1) — total 2 |
 
 **Resumo teórico**
 
@@ -6532,6 +6524,14 @@ São herdeiros necessários os descendentes, os ascendentes e o cônjuge. A eles
 
 > **Pegadinha provável:** Excluir descendentes, ascendentes ou cônjuge exige deserdação com causa; a exclusão de colaterais não.
 
+**Palavras-chave:** legítima · justa causa · parte disponível · abertura da sucessão · despesas do funeral · autorização judicial · holding familiar · reserva de usufruto
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (1), 2023 (1) — total 2 |
+
 **O que a banca cobra**
 
 - ★ Doação com reserva de usufruto não afasta a inoficiosidade; excedendo a parte disponível, a liberalidade é imune só em aparência e sujeita a questionamento.
@@ -6563,14 +6563,6 @@ São herdeiros necessários os descendentes, os ascendentes e o cônjuge. A eles
 ### 17.3 Direito de representação
 
 🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C17.3%20Direito%20de%20representa%C3%A7%C3%A3o)
-
-**Palavras-chave:** direito de representação · se vivo fosse · linha transversal · representantes · representá-la · neta · bisnetos · representação
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -6649,6 +6641,14 @@ Dá-se o direito de representação quando a lei chama certos parentes do faleci
 
 > **Como já foi cobrado (questão inédita):** Acerca de Direito de representação no Direito Civil, julgue o item a seguir. O renunciante à herança de uma pessoa fica impedido de representá-la na sucessão de qualquer outra pessoa, em razão do ato de renúncia. **Gabarito:** Errado. **Justificativa:** O renunciante à herança de uma pessoa pode representá-la na sucessão de outra; o impedimento vale só quanto à herança renunciada, não qualquer outra pessoa.
 
+**Palavras-chave:** direito de representação · se vivo fosse · linha transversal · representantes · representá-la · neta · bisnetos · representação
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2024 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ Não há representação na linha ascendente; ela só ocorre na descendente, e não na ascendente.
@@ -6681,14 +6681,6 @@ Dá-se o direito de representação quando a lei chama certos parentes do faleci
 ### 18.1 Noções
 
 🟢 **3º nível — cobrança baixa** · 4 questões de prova real · ▲ 3 de 2024–26 · 6 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C18.1%20No%C3%A7%C3%B5es)
-
-**Palavras-chave:** testamento · disposição testamentária · legítima · herdeiros necessários · único documento · cônjuge sobrevivente · parte disponível · não legitimada
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (1), 2023 (1), 2025 (1), 2024 (1) — total 4 |
 
 **Resumo teórico**
 
@@ -6778,6 +6770,14 @@ V - que favoreça as pessoas a que se referem os arts. 1.801 e 1.802.
 
 > **Como já foi cobrado (questão inédita):** Acerca de Noções no Direito Civil, julgue o item a seguir. É válida a disposição testamentária que deixe ao arbítrio do herdeiro ou de outrem fixar o valor do legado, desde que o legado seja de natureza patrimonial e tenha sido instituído a título gratuito. **Gabarito:** Errado. **Justificativa:** É nula a disposição que deixa ao arbítrio de herdeiro ou de outrem fixar o valor do legado, mesmo gratuito e patrimonial.
 
+**Palavras-chave:** testamento · disposição testamentária · legítima · herdeiros necessários · único documento · cônjuge sobrevivente · parte disponível · não legitimada
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (1), 2023 (1), 2025 (1), 2024 (1) — total 4 |
+
 **O que a banca cobra**
 
 - ★ O testamento feito por dois cônjuges no mesmo ato é conjuntivo e proibido, e não válido por ser só correspectivo.
@@ -6809,8 +6809,6 @@ V - que favoreça as pessoas a que se referem os arts. 1.801 e 1.802.
 ### 18.2 Testamento público
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C18.2%20Testamento%20p%C3%BAblico)
-
-**Palavras-chave:** tabelião · testamento público · livro de notas · testemunhas · testador · partes impressas · cerrado · particular
 
 **Resumo teórico**
 
@@ -6863,6 +6861,8 @@ III - o ==particular==.
 
 > **Como já foi cobrado (questão inédita):** Acerca de Testamento público no Direito Civil, julgue o item a seguir. O ordenamento jurídico admite o testamento conjuntivo quando ele é recíproco, sendo vedadas apenas as modalidades simultânea e correspectiva. **Gabarito:** Errado. **Justificativa:** O testamento conjuntivo é vedado em todas as modalidades, inclusive a recíproca.
 
+**Palavras-chave:** tabelião · testamento público · livro de notas · testemunhas · testador · partes impressas · cerrado · particular
+
 **O que a banca cobra**
 
 - ★ Testamento público, cerrado e particular são os testamentos ordinários; os especiais são marítimo, aeronáutico e militar.
@@ -6893,14 +6893,6 @@ III - o ==particular==.
 ### 18.3 Particular
 
 🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C18.3%20Particular)
-
-**Palavras-chave:** testamento particular · testemunhas · próprio punho · processo mecânico · vontade · formalidades · subscrevê-lo · rasuras
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -6957,6 +6949,14 @@ Parágrafo único. Se faltarem ==testemunhas==, por morte ou ausência, e se pel
 
 > **Como já foi cobrado (questão inédita):** Acerca de Particular no Direito Civil, julgue o item a seguir. O testamento particular pode ser escrito em língua estrangeira, contanto que o testador a domine, sendo dispensável que as testemunhas a compreendam. **Gabarito:** Errado. **Justificativa:** Testamento particular pode ser em língua estrangeira, desde que as testemunhas a compreendam, e não dispensável a compreensão delas.
 
+**Palavras-chave:** testamento particular · testemunhas · próprio punho · processo mecânico · vontade · formalidades · subscrevê-lo · rasuras
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O STJ flexibiliza formalidades do testamento particular quando a vontade da testadora é confirmada, e não exige rigor formal absoluto.
@@ -6988,14 +6988,6 @@ Parágrafo único. Se faltarem ==testemunhas==, por morte ou ausência, e se pel
 
 🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C18.4%20Capacidade%20para%20testar)
 
-**Palavras-chave:** incapazes · pleno discernimento · testamento · testar · incapacidade superveniente · incapaz · abertura da sucessão · testamento cerrado
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (1) — total 1 |
-
 **Resumo teórico**
 
 Não podem testar os incapazes nem quem, no ato de fazê-lo, não tiver pleno discernimento. Podem testar os maiores de dezesseis anos. A capacidade é aferida no momento do ato, isto é, na feitura do testamento, e não na abertura da sucessão. Por isso, a incapacidade superveniente do testador não invalida o testamento já feito. Em sentido inverso, o testamento do incapaz não se valida com a superveniência da capacidade.
@@ -7026,6 +7018,14 @@ Parágrafo único. Podem ==testar== os maiores de dezesseis anos.
 
 > **Pegadinha provável:** Imaginar que a capacidade posterior convalida o ato.
 
+**Palavras-chave:** incapazes · pleno discernimento · testamento · testar · incapacidade superveniente · incapaz · abertura da sucessão · testamento cerrado
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A incapacidade superveniente do testador não invalida o testamento já feito, pois a capacidade é aferida no momento do ato.
@@ -7054,8 +7054,6 @@ Parágrafo único. Podem ==testar== os maiores de dezesseis anos.
 ### 18.5 Usufruto
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C18.5%20Usufruto)
-
-**Palavras-chave:** usufrutuário · usufruto · exercício · proprietário · legado de usufruto · tempo de duração · toda a sua vida · bens imóveis
 
 **Resumo teórico**
 
@@ -7142,6 +7140,8 @@ Parágrafo único. Não é obrigado à caução o doador que se reservar o ==usu
 
 > **Como já foi cobrado (questão inédita):** Acerca de Usufruto no Direito Civil, julgue o item a seguir. O usufrutuário que não quiser ou não puder dar caução suficiente perde o direito de usufruir dos bens, os quais passam a ser administrados pelo proprietário, que não terá o dever de lhe entregar o rendimento. **Gabarito:** Errado. **Justificativa:** Sem caução suficiente, o proprietário administra os bens, mas deve entregar o rendimento ao usufrutuário, deduzidas as despesas, e não perde-se o direito de usufruir.
 
+**Palavras-chave:** usufrutuário · usufruto · exercício · proprietário · legado de usufruto · tempo de duração · toda a sua vida · bens imóveis
+
 **O que a banca cobra**
 
 - ★ O usufruto não se transfere por alienação, mas seu exercício pode ser cedido a título gratuito ou oneroso.
@@ -7171,8 +7171,6 @@ Parágrafo único. Não é obrigado à caução o doador que se reservar o ==usu
 ### 18.6 Revogação dos testamentos
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C18.6%20Revoga%C3%A7%C3%A3o%20dos%20testamentos)
-
-**Palavras-chave:** revogado · revogação · mesmo modo e forma · testamento anterior · testamento posterior · caduque · testamento cerrado · total ou parcial
 
 **Resumo teórico**
 
@@ -7232,6 +7230,8 @@ Parágrafo único. Se parcial, ou se o ==testamento posterior== não contiver cl
 
 > **Como já foi cobrado (questão inédita):** Acerca de Revogação dos testamentos no Direito Civil, julgue o item a seguir. O testamento cerrado aberto ou dilacerado por terceiro, sem o consentimento do testador, considera-se revogado, pois o rompimento do lacre basta para extinguir a manifestação de vontade. **Gabarito:** Errado. **Justificativa:** Testamento cerrado aberto ou dilacerado pelo testador ou com seu consentimento presume-se revogado; rompimento por terceiro sem consentimento não revoga.
 
+**Palavras-chave:** revogado · revogação · mesmo modo e forma · testamento anterior · testamento posterior · caduque · testamento cerrado · total ou parcial
+
 **O que a banca cobra**
 
 - ★ Testamento cerrado aberto ou dilacerado pelo testador, ou com seu consentimento, presume-se revogado.
@@ -7262,14 +7262,6 @@ Parágrafo único. Se parcial, ou se o ==testamento posterior== não contiver cl
 ### 19.1 Noções
 
 🟢 **3º nível — cobrança baixa** · 14 questões de prova real · ▲ 9 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C19.1%20No%C3%A7%C3%B5es)
-
-**Palavras-chave:** petição de herança · sucessão · abertura da sucessão · cessão de direitos hereditários · escritura pública · instrumento particular · direitos reais · registro
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (4), 2026 (3), 2023 (3), 2025 (2), 2022 (2) — total 14 |
 
 **Resumo teórico**
 
@@ -7381,6 +7373,14 @@ IV - aos colaterais.
 
 > **Como já foi cobrado — CEBRASPE / 2023:** João, nascido em Brasília – DF, viveu toda a sua vida em Penha – SC e morreu em Florianópolis – SC. Quando ele morreu, Ana, sua esposa, estava grávida. Considerando essa situação hipotética e o disposto no Código Civil sobre o direito das sucessões, julgue o item subsequente. Como João morreu em um hospital localizado em Florianópolis – SC, este deverá ser o lugar da abertura de sua sucessão. **Gabarito:** Errado. **Justificativa:** A sucessão abre-se no último domicílio do falecido, e não no local do óbito.
 
+**Palavras-chave:** petição de herança · sucessão · abertura da sucessão · cessão de direitos hereditários · escritura pública · instrumento particular · direitos reais · registro
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2024 (4), 2026 (3), 2023 (3), 2025 (2), 2022 (2) — total 14 |
+
 **O que a banca cobra**
 
 - ★ A cessão de direitos hereditários exige escritura pública para ser válida, e não instrumento particular.
@@ -7412,8 +7412,6 @@ IV - aos colaterais.
 ### 19.2 Aceitação
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C19.2%20Aceita%C3%A7%C3%A3o)
-
-**Palavras-chave:** renunciar · aceitação tácita · aceita a herança · transmissão · abertura da sucessão · atos oficiosos · funeral · conservatórios
 
 **Resumo teórico**
 
@@ -7516,6 +7514,8 @@ Parágrafo único. Os chamados à sucessão do herdeiro falecido antes da aceita
 
 > **Como já foi cobrado (questão inédita):** Acerca de Aceitação no Direito Civil, julgue o item a seguir. Quando o herdeiro prejudicar seus credores renunciando à herança, estes poderão aceitá-la em nome do renunciante independentemente de autorização judicial, devendo habilitar-se em sessenta dias contados do conhecimento do fato. **Gabarito:** Errado. **Justificativa:** Os credores aceitam a herança em nome do renunciante com autorização do juiz, habilitando-se em sessenta dias, e não sem autorização.
 
+**Palavras-chave:** renunciar · aceitação tácita · aceita a herança · transmissão · abertura da sucessão · atos oficiosos · funeral · conservatórios
+
 **O que a banca cobra**
 
 - ★ Aceita a herança, a transmissão é definitiva e retroage à abertura da sucessão; se houver renúncia, tem-se por não verificada.
@@ -7545,14 +7545,6 @@ Parágrafo único. Os chamados à sucessão do herdeiro falecido antes da aceita
 ### 19.3 Desistência
 
 🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 7 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C19.3%20Desist%C3%AAncia)
-
-**Palavras-chave:** renúncia à herança · instrumento público · termo judicial · renunciando à herança · ato solene · instrumento particular · mandato · poderes especiais
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (2), 2024 (1) — total 3 |
 
 **Resumo teórico**
 
@@ -7632,6 +7624,14 @@ Parágrafo único. Os chamados à sucessão do herdeiro falecido antes da aceita
 
 > **Como já foi cobrado (questão inédita):** Acerca de Desistência no Direito Civil, julgue o item a seguir. Quando o herdeiro prejudicar seus credores renunciando à herança, estes poderão aceitá-la em nome do renunciante independentemente de autorização judicial, devendo habilitar-se em sessenta dias contados do conhecimento do fato. **Gabarito:** Errado. **Justificativa:** Os credores aceitam a herança em nome do renunciante com autorização do juiz, habilitando-se em sessenta dias, e não sem autorização.
 
+**Palavras-chave:** renúncia à herança · instrumento público · termo judicial · renunciando à herança · ato solene · instrumento particular · mandato · poderes especiais
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (2), 2024 (1) — total 3 |
+
 **O que a banca cobra**
 
 - ★ A renúncia à herança é ato solene e expresso, por escritura pública ou termo judicial, e não por escrito particular nem sem forma.
@@ -7661,14 +7661,6 @@ Parágrafo único. Os chamados à sucessão do herdeiro falecido antes da aceita
 ### 19.4 Exclusão
 
 🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 1 de 2024–26 · 7 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C19.4%20Exclus%C3%A3o)
-
-**Palavras-chave:** homicídio doloso · indignidade · acusado caluniosamente · companheiro · última vontade · excluídos da sucessão · deserdação · herdeiros necessários
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (2), 2024 (1) — total 3 |
 
 **Resumo teórico**
 
@@ -7765,6 +7757,14 @@ Parágrafo único. Não havendo reabilitação expressa, o indigno, contemplado 
 
 > **Como já foi cobrado (questão inédita):** Acerca de Exclusão no Direito Civil, julgue o item a seguir. O indigno contemplado em testamento do ofendido, quando o testador, ao testar, já conhecia a causa da indignidade, não pode suceder em hipótese alguma, ainda que não tenha havido reabilitação expressa, pois somente esta autoriza a sucessão. **Gabarito:** Errado. **Justificativa:** Sem reabilitação expressa, o indigno contemplado em testamento, se o testador conhecia a causa ao testar, pode suceder nos limites da disposição; em hipótese alguma é erro.
 
+**Palavras-chave:** homicídio doloso · indignidade · acusado caluniosamente · companheiro · última vontade · excluídos da sucessão · deserdação · herdeiros necessários
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2023 (2), 2024 (1) — total 3 |
+
 **O que a banca cobra**
 
 - ★ As três hipóteses descrevem indignidade e levam à exclusão do herdeiro ou legatário da sucessão.
@@ -7796,14 +7796,6 @@ Parágrafo único. Não havendo reabilitação expressa, o indigno, contemplado 
 ### 20 Inventário e partilha
 
 🟢 **3º nível — cobrança baixa** · 8 questões de prova real · ▲ 5 de 2024–26 · 2 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C20%20Invent%C3%A1rio%20e%20partilha)
-
-**Palavras-chave:** partilha · herdeiros · dívidas do falecido · usucapião · posse do bem · quinze anos · herdeiro · inventário
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (3), 2022 (2), 2026 (1), 2025 (1), 2023 (1) — total 8 |
 
 **Resumo teórico**
 
@@ -7895,6 +7887,14 @@ Parágrafo único. A doação verbal será válida, se, versando sobre bens móv
 
 
 > **Como já foi cobrado (questão inédita):** Acerca de Inventário e partilha no Direito Civil, julgue o item a seguir. Na partilha dos bens, deve-se observar a maior igualdade possível quanto ao valor, sendo irrelevantes, para a formação de cada quinhão, a comodidade dos coerdeiros e a natureza e a qualidade dos bens. **Gabarito:** Errado. **Justificativa:** Na partilha, observa-se a maior igualdade possível quanto ao valor, natureza e qualidade dos bens, e esses critérios não são irrelevantes.
+
+**Palavras-chave:** partilha · herdeiros · dívidas do falecido · usucapião · posse do bem · quinze anos · herdeiro · inventário
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2024 (3), 2022 (2), 2026 (1), 2025 (1), 2023 (1) — total 8 |
 
 **O que a banca cobra**
 

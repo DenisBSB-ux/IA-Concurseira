@@ -31,17 +31,6 @@
 
 🟢 **3º nível — cobrança baixa** · 24 questões de prova real · ▲ 22 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.1%E2%80%931.2%20Seguridade%20social%3A%20origem%2C%20conceito%20e%20princ%C3%ADpios)
 
-**Palavras-chave:** diversidade da base de financiamento · seletividade · distributividade · contribuições sociais · universalidade da cobertura e do atendimento · independentemente de contribuição · universalidade da cobertura · contributiva
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (14), 2026 (5) — total 19 |
-| Gran Cursos Online | 2026 (2) — total 2 |
-| Estratégia Concursos | 2023 (2) — total 2 |
-| AprovaLegis | 2026 (1) — total 1 |
-
 **Resumo teórico**
 
 A seguridade social (CF, art. 194) é um conjunto integrado de ações dos Poderes Públicos e da sociedade para assegurar os direitos à saúde, previdência e assistência social. Cabe ao Poder Público organizá-la, nos termos da lei, com base nos objetivos do parágrafo único do art. 194. Entre eles estão a universalidade da cobertura e do atendimento, a seletividade e distributividade, a irredutibilidade do valor dos benefícios, a diversidade da base de financiamento e a gestão quadripartite (trabalhadores, empregadores, aposentados e Governo). O financiamento é de toda a sociedade, de forma direta e indireta (art. 195), com recursos dos orçamentos dos entes federativos e das contribuições sociais. No âmbito federal, o orçamento da seguridade reúne receitas da União, das contribuições sociais e de outras fontes (Lei 8.212, art. 11). A previdência é contributiva e de filiação obrigatória (art. 201), ao contrário da saúde, cuja universalidade alcança quem precisa, mesmo sem vínculo previdenciário.
@@ -276,6 +265,17 @@ Parágrafo único. (Revogado pela Medida Provisória nº 871, de 18/1/2019, conv
 
 > **Pegadinha provável:** Alternativas com "apenas", "exclusivo" e "não pode" costumam ser as erradas.
 
+**Palavras-chave:** diversidade da base de financiamento · seletividade · distributividade · contribuições sociais · universalidade da cobertura e do atendimento · independentemente de contribuição · universalidade da cobertura · contributiva
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (14), 2026 (5) — total 19 |
+| Gran Cursos Online | 2026 (2) — total 2 |
+| Estratégia Concursos | 2023 (2) — total 2 |
+| AprovaLegis | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A previdência social é contributiva e de filiação obrigatória; ninguém recebe benefício independentemente de contribuição.
@@ -307,17 +307,6 @@ Parágrafo único. (Revogado pela Medida Provisória nº 871, de 18/1/2019, conv
 ### 1.3–1.4 RGPS (CF art. 201; Leis 8.212 e 8.213)
 
 🔴 **1º nível — cobrança alta** · 74 questões de prova real · ▲ 72 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.3%E2%80%931.4%20RGPS%20%28CF%20art.%20201%3B%20Leis%208.212%20e%208.213%29)
-
-**Palavras-chave:** auxílio-acidente · carência · aposentadoria · qualidade de segurado · contribuinte individual · acidente · aposentadoria por incapacidade permanente · auxílio por incapacidade temporária
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (50), 2026 (12) — total 62 |
-| Estratégia Concursos | 2026 (5), 2023 (2) — total 7 |
-| Gran Cursos Online | 2026 (4) — total 4 |
-| AprovaLegis | 2026 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -583,6 +572,17 @@ III - no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** O ocupante exclusivamente de cargo em comissão, declarado em lei de livre nomeação e exoneração em órgão da administração pública direta do Distrito Federal, vincula-se obrigatoriamente ao Regime Próprio de Previdência Social (RPPS/DF), visto que exerce função pública de natureza administrativa. **Gabarito:** Errado. **Justificativa:** O ocupante exclusivamente de cargo em comissão vincula-se ao Regime Geral, e não ao Regime Próprio, reservado aos cargos efetivos.
 
+**Palavras-chave:** auxílio-acidente · carência · aposentadoria · qualidade de segurado · contribuinte individual · acidente · aposentadoria por incapacidade permanente · auxílio por incapacidade temporária
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (50), 2026 (12) — total 62 |
+| Estratégia Concursos | 2026 (5), 2023 (2) — total 7 |
+| Gran Cursos Online | 2026 (4) — total 4 |
+| AprovaLegis | 2026 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O servidor de RPPS que exerce atividade paralela do RGPS torna-se segurado obrigatório quanto a ela, como contribuinte individual.
@@ -614,17 +614,6 @@ III - no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e
 ### 1.5 RPPS (CF art. 40; Lei 9.717/1998)
 
 🟢 **3º nível — cobrança baixa** · 28 questões de prova real · ▲ 26 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.5%20RPPS%20%28CF%20art.%2040%3B%20Lei%209.717%2F1998%29)
-
-**Palavras-chave:** rpps · equilíbrio financeiro e atuarial · rgps · déficit atuarial · contagem recíproca · aposentadoria · contributividade · cargo temporário
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (13), 2026 (8) — total 21 |
-| AprovaLegis | 2026 (3) — total 3 |
-| Gran Cursos Online | 2026 (2) — total 2 |
-| Estratégia Concursos | 2023 (2) — total 2 |
 
 **Resumo teórico**
 
@@ -820,6 +809,17 @@ I - a natureza pública das unidades gestoras desses regimes e dos recursos apli
 
 > **Como já foi cobrado — CEBRASPE / 2026:** O princípio do equilíbrio financeiro e atuarial no RPPS determina que as despesas com benefícios sejam cobertas pelas receitas de contribuições correntes no mesmo exercício financeiro, sendo vedada a formação de reservas ou fundos previdenciários. **Gabarito:** Errado. **Justificativa:** O equilíbrio financeiro e atuarial pede planejamento de longo prazo, com fundos e reservas; não é mesmo exercício nem vedada a formação de reservas.
 
+**Palavras-chave:** rpps · equilíbrio financeiro e atuarial · rgps · déficit atuarial · contagem recíproca · aposentadoria · contributividade · cargo temporário
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (13), 2026 (8) — total 21 |
+| AprovaLegis | 2026 (3) — total 3 |
+| Gran Cursos Online | 2026 (2) — total 2 |
+| Estratégia Concursos | 2023 (2) — total 2 |
+
 **O que a banca cobra**
 
 - ★ O filho inválido deve sê-lo à época do óbito; invalidez posterior não gera pensão, e a Súmula 340 do STJ aplica a lei da data da morte.
@@ -853,19 +853,6 @@ I - a natureza pública das unidades gestoras desses regimes e dos recursos apli
 ### 2.1 RPPS/DF (LCDF nº 769/2008)
 
 🟢 **3º nível — cobrança baixa** · 40 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.1%20RPPS%2FDF%20%28LCDF%20n%C2%BA%20769%2F2008%29)
-
-**Palavras-chave:** iprev/df · aposentadoria por invalidez · dependência econômica · qualidade de segurado · abono de permanência · rpps/df · pensão por morte · autarquia distrital
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (22) — total 22 |
-| CEBRASPE | 2014 (4), 2023 (3), 2021 (2) — total 9 |
-| Gran Cursos Online | 2026 (3) — total 3 |
-| FCC, Ana Leg | 2018 (3) — total 3 |
-| Estratégia Concursos | 2023 (2) — total 2 |
-| FCC, Proc Leg | 2018 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -1073,6 +1060,19 @@ Parágrafo único. O segurado pode renunciar a qualquer dos benefícios previsto
 
 > **Pegadinha provável:** A banca poderia tratar o registro como mera formalidade declaratória ou exigi-lo antes da publicação.
 
+**Palavras-chave:** iprev/df · aposentadoria por invalidez · dependência econômica · qualidade de segurado · abono de permanência · rpps/df · pensão por morte · autarquia distrital
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | s/d (22) — total 22 |
+| CEBRASPE | 2014 (4), 2023 (3), 2021 (2) — total 9 |
+| Gran Cursos Online | 2026 (3) — total 3 |
+| FCC, Ana Leg | 2018 (3) — total 3 |
+| Estratégia Concursos | 2023 (2) — total 2 |
+| FCC, Proc Leg | 2018 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ A aposentadoria por invalidez do RPPS/DF é devida ao segurado incapaz de readaptação e paga a partir da publicação do ato, enquanto durar a incapacidade.
@@ -1106,19 +1106,6 @@ Parágrafo único. O segurado pode renunciar a qualquer dos benefícios previsto
 ### 3.1–3.2 Previdência complementar (LC 108 e LC 109/2001)
 
 🟡 **2º nível — cobrança média** · 48 questões de prova real · ▲ 37 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.1%E2%80%933.2%20Previd%C3%AAncia%20complementar%20%28LC%20108%20e%20LC%20109%2F2001%29)
-
-**Palavras-chave:** patrocinador · previdência complementar · portabilidade · reserva especial · contribuição normal · contribuição definida · efpc · entidades abertas
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (30), 2026 (4), 2023 (4) — total 38 |
-| Elaboração própria | s/d (6) — total 6 |
-| AprovaLegis | 2026 (1) — total 1 |
-| Gran Cursos Online | 2026 (1) — total 1 |
-| Estratégia Concursos | 2026 (1) — total 1 |
-| QUADRIX, Ana Prev | 2023 (1) — total 1 |
 
 **Resumo teórico**
 
@@ -1271,6 +1258,19 @@ II - coletivos, quando tenham por objetivo garantir benefícios previdenciários
 
 > **Pegadinha provável:** A banca diria que o filiado ao RGPS não pode aderir a plano aberto.
 
+**Palavras-chave:** patrocinador · previdência complementar · portabilidade · reserva especial · contribuição normal · contribuição definida · efpc · entidades abertas
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (30), 2026 (4), 2023 (4) — total 38 |
+| Elaboração própria | s/d (6) — total 6 |
+| AprovaLegis | 2026 (1) — total 1 |
+| Gran Cursos Online | 2026 (1) — total 1 |
+| Estratégia Concursos | 2026 (1) — total 1 |
+| QUADRIX, Ana Prev | 2023 (1) — total 1 |
+
 **O que a banca cobra**
 
 - ★ O empregado é segurado obrigatório do RGPS e pode aderir a plano de previdência complementar aberto, acessível a quaisquer pessoas físicas.
@@ -1302,15 +1302,6 @@ II - coletivos, quando tenham por objetivo garantir benefícios previdenciários
 ### 3.3 Previdência complementar do DF (LCDF nº 932/2017)
 
 🟢 **3º nível — cobrança baixa** · 19 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.3%20Previd%C3%AAncia%20complementar%20do%20DF%20%28LCDF%20n%C2%BA%20932%2F2017%29)
-
-**Palavras-chave:** previdência complementar · df-previcom · 8,5% · patrocinador · contribuição definida · teto do rgps · regime próprio · segurado facultativo
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (17) — total 17 |
-| Estratégia Concursos | 2023 (2) — total 2 |
 
 **Resumo teórico**
 
@@ -1473,6 +1464,15 @@ II – na limitação do valor da base de cálculo para o custeio do ==regime pr
 > **Como já foi cobrado — Elaboração própria / s/d:** A Lei Complementar Distrital nº 932/2017 estabelece o teto dos benefícios do RGPS (INSS) como o limite máximo absoluto para a fixação do valor das aposentadorias e pensões por morte concedidas pelo RPPS/DF para os novos servidores públicos efetivos distritais. Sobre a aplicabilidade desse regramento constitucional e legal, assinale a opção correta. - A) A limitação dos proventos ao teto do RGPS atinge de forma retroativa e imediata todos os servidores ativos distritais empossados antes de 2017, independentemente de sua concordância. - B) Os servidores públicos distritais empossados antes da instituição do DF-PREVICOM em hipótese alguma poderão migrar ou ter seus proventos limitados ao teto do RGPS. - C) A limitação aplica-se de forma compulsória e automática aos servidores que ingressarem no serviço público distrital em cargo efetivo a partir da instituição e início de vigência do plano  **Gabarito:** C. **Justificativa:** A limitação ao teto do RGPS vale de forma automática para o servidor novo; o antigo só entra se optar.
 
 > **Pegadinha provável:** A banca poderia estender a limitação, de forma retroativa, a quem já era servidor.
+
+**Palavras-chave:** previdência complementar · df-previcom · 8,5% · patrocinador · contribuição definida · teto do rgps · regime próprio · segurado facultativo
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| Elaboração própria | s/d (17) — total 17 |
+| Estratégia Concursos | 2023 (2) — total 2 |
 
 **O que a banca cobra**
 

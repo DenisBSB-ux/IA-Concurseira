@@ -19,52 +19,6 @@
 
 🔴 **1º nível — cobrança alta** · 199 questões de prova real · ▲ 49 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1%20Dom%C3%ADnio%20de%20t%C3%B3picos%20atuais%20e%20relevantes%20acerca%20da%20realidade%20%C3%A9tnica%2C%20social%2C%20hist%C3%B3rica%2C%20geogr%C3%A1fica%2C%20cultural%2C%20pol%C3%ADtica%20e%20econ%C3%B4mica%20do%20Distrito%20Federal%20e)
 
-**Palavras-chave:** lúcio costa · regiões administrativas · geração de empregos · plano piloto · entorno · descoberto · ride · serviços públicos comuns
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (20), 2021 (19), 2023 (5), 2024 (2), 2022 (2), 2020 (1) — total 49 |
-| Elaboração própria | s/d (36), 2023 (1) — total 37 |
-| QUADRIX, SEE | 2022 (11), 2025 (2), 2021 (1) — total 14 |
-| IBFC | 2022 (9) — total 9 |
-| IADES, SEE | 2023 (7) — total 7 |
-| QUADRIX | 2022 (6), 2023 (1) — total 7 |
-| Estratégia Concursos | 2026 (4), 2023 (3) — total 7 |
-| Gran Cursos Online | 2026 (5) — total 5 |
-| IDECAN, CBM DF | 2025 (5) — total 5 |
-| IADES | 2024 (3), 2022 (2) — total 5 |
-| QUADRIX, NOVACAP | 2024 (4) — total 4 |
-| Instituto AOCP, PMDF | 2023 (4) — total 4 |
-| IADES, SEPLAD | 2023 (4) — total 4 |
-| QUADRIX, IPREV | 2023 (4) — total 4 |
-| IADES, ADASA | 2022 (3) — total 3 |
-| QUADRIX, CREFITO 11ª Região | 2023 (3) — total 3 |
-| IADES, SEPLAD DF | 2023 (2) — total 2 |
-| AprovaLegis | 2026 (2) — total 2 |
-| FUNIVERSA, PC | 2009 (2) — total 2 |
-| IADES, METRÔ | 2014 (2) — total 2 |
-| Instituto Verbena, Prefeitura de Cidade Ocidental | 2023 (2) — total 2 |
-| QUADRIX, PROCON | 2023 (2) — total 2 |
-| IADES, SEAGRI | 2023 (2) — total 2 |
-| Instituto AOCP, PM | 2022 (2) — total 2 |
-| CESPE | 2022 (1), 2019 (1) — total 2 |
-| IDECAN | 2025 (1) — total 1 |
-| IADES, EMATER | 2024 (1) — total 1 |
-| IADES, PC | 2016 (1) — total 1 |
-| OBJETIVA, Prefeitura de Piratininga | 2023 (1) — total 1 |
-| CONSULPLAN, Prefeitura de Congonhas | 2010 (1) — total 1 |
-| ASSEGE, Prefeitura de Aramari | 2023 (1) — total 1 |
-| FAU UNICENTRO, Prefeitura de Nossa Senhora das Graças | 2023 (1) — total 1 |
-| W2, Prefeitura de Paranaíta | 2023 (1) — total 1 |
-| QUADRIX, CRA | 2023 (1) — total 1 |
-| QUADRIX, CRN 1ª Região | 2022 (1) — total 1 |
-| QUADRIX, CRTR 4ª Região | 2022 (1) — total 1 |
-| QUADRIX, COREN | 2023 (1) — total 1 |
-| IBFC, DETRAN | 2022 (1) — total 1 |
-| IBRAE, SEDES | 2019 (1) — total 1 |
-
 **Resumo teórico**
 
 A RIDE (Região Integrada de Desenvolvimento do Distrito Federal e Entorno) é criada por lei complementar federal (LC 94) para articular a ação administrativa da União, de Goiás, de Minas Gerais e do DF. Ela é formada pelo DF, por municípios goianos e por quatro municípios mineiros (Arinos, Buritis, Cabeceira Grande e Unaí). Os municípios que surgirem do desmembramento de município integrante passam a compor a RIDE automaticamente. Têm interesse da RIDE os serviços públicos comuns ao DF, aos estados e aos municípios, especialmente infraestrutura e geração de empregos. O COARIDE coordena as ações, aprova e supervisiona planos e projetos, e harmoniza os programas da RIDE com os planos regionais de desenvolvimento. O financiamento é compartilhado: recursos orçamentários da União, do DF, de Goiás, de Minas Gerais e dos municípios, além de operações de crédito internas e externas. Quanto ao DF, a CF (art. 32) veda sua divisão em municípios e o rege por lei orgânica, com as competências legislativas de estados e municípios. Outros fatos do DF: clima tropical semiúmido, com verão úmido de outubro a abril e inverno seco de maio a setembro; Ceilândia é a RA mais populosa; e a Missão Cruls (1892) demarcou o Quadrilátero Cruls, de 14.400 km².
@@ -236,6 +190,52 @@ Parágrafo único. As atribuições e a composição do Conselho de que trata es
 
 
 > **Como já foi cobrado — QUADRIX, SEE / 2022:** Quanto aos aspectos históricos, étnicos, políticos, sociais e culturais do Distrito Federal, julgue o item a seguir. O número de deputados federais eleito por cada unidade da Federação é proporcional à população de cada uma delas. O Distrito Federal, que possui um contingente populacional reduzido em relação ao total nacional, elege apenas onze deputados federais, de um total de 513, a cada quatro anos. **Gabarito:** Errado. **Justificativa:** O DF elege oito deputados federais, o piso assegurado a cada unidade da Federação, e não onze.
+
+**Palavras-chave:** lúcio costa · regiões administrativas · geração de empregos · plano piloto · entorno · descoberto · ride · serviços públicos comuns
+
+**Banca / ano / quantidade**
+
+| Banca | Anos (quantidade) |
+|---|---|
+| CEBRASPE | 2025 (20), 2021 (19), 2023 (5), 2024 (2), 2022 (2), 2020 (1) — total 49 |
+| Elaboração própria | s/d (36), 2023 (1) — total 37 |
+| QUADRIX, SEE | 2022 (11), 2025 (2), 2021 (1) — total 14 |
+| IBFC | 2022 (9) — total 9 |
+| IADES, SEE | 2023 (7) — total 7 |
+| QUADRIX | 2022 (6), 2023 (1) — total 7 |
+| Estratégia Concursos | 2026 (4), 2023 (3) — total 7 |
+| Gran Cursos Online | 2026 (5) — total 5 |
+| IDECAN, CBM DF | 2025 (5) — total 5 |
+| IADES | 2024 (3), 2022 (2) — total 5 |
+| QUADRIX, NOVACAP | 2024 (4) — total 4 |
+| Instituto AOCP, PMDF | 2023 (4) — total 4 |
+| IADES, SEPLAD | 2023 (4) — total 4 |
+| QUADRIX, IPREV | 2023 (4) — total 4 |
+| IADES, ADASA | 2022 (3) — total 3 |
+| QUADRIX, CREFITO 11ª Região | 2023 (3) — total 3 |
+| IADES, SEPLAD DF | 2023 (2) — total 2 |
+| AprovaLegis | 2026 (2) — total 2 |
+| FUNIVERSA, PC | 2009 (2) — total 2 |
+| IADES, METRÔ | 2014 (2) — total 2 |
+| Instituto Verbena, Prefeitura de Cidade Ocidental | 2023 (2) — total 2 |
+| QUADRIX, PROCON | 2023 (2) — total 2 |
+| IADES, SEAGRI | 2023 (2) — total 2 |
+| Instituto AOCP, PM | 2022 (2) — total 2 |
+| CESPE | 2022 (1), 2019 (1) — total 2 |
+| IDECAN | 2025 (1) — total 1 |
+| IADES, EMATER | 2024 (1) — total 1 |
+| IADES, PC | 2016 (1) — total 1 |
+| OBJETIVA, Prefeitura de Piratininga | 2023 (1) — total 1 |
+| CONSULPLAN, Prefeitura de Congonhas | 2010 (1) — total 1 |
+| ASSEGE, Prefeitura de Aramari | 2023 (1) — total 1 |
+| FAU UNICENTRO, Prefeitura de Nossa Senhora das Graças | 2023 (1) — total 1 |
+| W2, Prefeitura de Paranaíta | 2023 (1) — total 1 |
+| QUADRIX, CRA | 2023 (1) — total 1 |
+| QUADRIX, CRN 1ª Região | 2022 (1) — total 1 |
+| QUADRIX, CRTR 4ª Região | 2022 (1) — total 1 |
+| QUADRIX, COREN | 2023 (1) — total 1 |
+| IBFC, DETRAN | 2022 (1) — total 1 |
+| IBRAE, SEDES | 2019 (1) — total 1 |
 
 **O que a banca cobra**
 
