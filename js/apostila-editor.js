@@ -23,7 +23,16 @@ function apedMdParaHtml(md){
       out.push(`<table><thead><tr>${cab.map(c => `<th>${apedInline(c)}</th>`).join('')}</tr></thead><tbody>${corpo.map(r => `<tr>${r.map(c => `<td>${apedInline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`);
       continue;
     }
+    if(/^(🔴|🟡|🟢|⚪)\s\d?º?\s?[^:]*:/.test(l) && /(🟡|⚪)/.test(l)){      // legenda dos níveis de cobrança: tabela de 4 faixas coloridas (como no PDF)
+      const cel = []; l.replace(/(🔴|🟡|🟢|⚪)\s*([^:]+):\s*(.*?)(?=\s·\s(?:🔴|🟡|🟢|⚪)|$)/g, (_, e, t, v) => { cel.push([e, t.trim(), v.replace(/\s*\(.*$/, '').trim()]); return ''; });
+      if(cel.length >= 3){ const k = { '🔴': 1, '🟡': 2, '🟢': 3, '⚪': 4 }; out.push(`<table class="aped-leg"><thead><tr>${cel.map(c => `<th class="aped-n${k[c[0]]}">${apedInline(c[1])}</th>`).join('')}</tr></thead><tbody><tr>${cel.map(c => `<td class="aped-n${k[c[0]]}">${apedInline(c[2])}</td>`).join('')}</tr></tbody></table>`); i++; continue; }
+    }
     if(/^\s*[-*]\s+/.test(l)){
+      const bloco = []; let j = i; while(j < L.length && /^\s*[-*]\s+/.test(L[j])){ bloco.push(L[j]); j++; }
+      if(bloco.some(x => /^\s+[-*]\s+(🔴|🟡|🟢|⚪)\s/.test(x))){      // sumário: capítulos em azul e uma linha colorida por assunto, com a faixa lateral do nível
+        const k = { '🔴': 1, '🟡': 2, '🟢': 3, '⚪': 4 };
+        out.push('<div class="aped-sum">' + bloco.map(x => { const t = x.replace(/^\s*[-*]\s+/, ''); const e = Array.from(t)[0]; return k[e] && /^\s+/.test(x) ? `<div class="aped-lin aped-n${k[e]}">${apedInline(t.slice(e.length).trim())}</div>` : `<div class="aped-capit">${apedInline(t)}</div>`; }).join('') + '</div>'); i = j; continue;
+      }
       const it = []; while(i < L.length && /^\s*[-*]\s+/.test(L[i])){ it.push(L[i].replace(/^\s*[-*]\s+/, '')); i++; }
       const ck = it.length && it.every(x => /^\[[ xX]\]\s/.test(x));      // checklist de fixação: caixas como no PDF
       out.push(`<ul${ck ? ' class="aped-ck"' : ''}>${it.map(x => `<li>${ck ? '<span class="aped-cx">☐</span> ' + apedInline(x.replace(/^\[[ xX]\]\s/, '')) : apedInline(x)}</li>`).join('')}</ul>`); continue;
@@ -100,8 +109,8 @@ function apedRestaurarSel(){ const c = document.getElementById('aped-corpo'); if
 /* modo leitura (depois de salvar): o texto salvo continua aberto, sem a barra de edição; "Editar texto" volta a editar */
 function apedLeitura(sim){
   const ed = document.querySelector('.aped'), c = apedCorpo(); if(!ed || !c) return;
-  const barra = ed.querySelector('.aped-barra'), leit = ed.querySelector('.aped-leit');
-  if(barra) barra.hidden = !!sim; if(leit) leit.hidden = !sim;
+  const barra = ed.querySelector('.aped-barra'), acoes = ed.querySelector('.aped-acoes'), leit = ed.querySelector('.aped-leit');
+  if(barra) barra.hidden = !!sim; if(acoes) acoes.hidden = !!sim; if(leit) leit.hidden = !sim;      // salvar fecha o menu de edição inteiro (barra + Salvar/Descartar/Restaurar)
   c.setAttribute('contenteditable', sim ? 'false' : 'true'); if(!sim) c.focus();
 }
 function apedCorpo(){ return document.getElementById('aped-corpo'); }
