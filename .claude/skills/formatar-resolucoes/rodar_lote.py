@@ -86,6 +86,23 @@ def balanceado(s):
     return s.count('==') % 2 == 0 and s.count('**') % 2 == 0 and s.count('~~') % 2 == 0
 
 
+def realinhar(ns, Q, a, b):
+    """O modelo às vezes numera E/X com a chave errada. Se o trecho de E não está no enunciado de n mas está, sem ambiguidade, em OUTRO item Errado do lote,
+    muda E e X dessa entrada para o n certo (o trecho é cópia literal, então a identificação é exata)."""
+    E, X = ns.get('E', {}), ns.get('X', {}); novo_E, novo_X = {}, {}; usados = set()
+    for n, v in sorted(E.items()):
+        tr = v[0] if isinstance(v, (tuple, list)) and v else ''
+        if 0 < n <= len(Q) and tr and tr in Q[n - 1]['enun']: novo_E[n] = v; usados.add(n); novo_X[n] = X.get(n)
+    for n, v in sorted(E.items()):
+        if n in usados: continue
+        tr = v[0] if isinstance(v, (tuple, list)) and v else ''
+        cand = [i + 1 for i in range(a, b) if (Q[i]['gab'] or '').strip() == 'Errado' and tr and tr in Q[i]['enun'] and (i + 1) not in usados]
+        if len(cand) == 1: novo_E[cand[0]] = v; novo_X[cand[0]] = X.get(n); usados.add(cand[0])
+        else: novo_E[n] = v; novo_X[n] = X.get(n)
+    ns['E'] = novo_E; ns['X'] = {k: x for k, x in novo_X.items() if x is not None}
+    for k, x in X.items(): ns['X'].setdefault(k, x)
+
+
 def validar(ns, Q, a, b):
     """lista de erros (vazia = ok) para o lote a..b (idx 0-based)."""
     erros = []
@@ -149,7 +166,7 @@ def refazer(a, Q, orig, ns_n):
             res, uso = chamar(prompt, a.modelo, a.esforco)
             novo = {}; exec(extrair(res), novo)
             for nome in ('R', 'E', 'C', 'X', 'GAB', 'EE'): ns.setdefault(nome, {}).update(novo.get(nome, {}))
-            erros = validar(ns, Q, i0, i1)
+            realinhar(ns, Q, i0, i1); erros = validar(ns, Q, i0, i1)
             print(f'lote {NN}: refeitas {[r + 1 for r in ruins]}; {uso["total"]} tokens; problemas: {erros[:5] if erros else "nenhum"}')
             if not erros: break
             prompt += '\n\nProblemas na sua resposta anterior: ' + '; '.join(erros[:10])
@@ -189,7 +206,7 @@ def main():
                 if tent == 0: ns = novo
                 else:      # reparo: só substitui o que foi reenviado para os idx com problema
                     for nome in ('R', 'E', 'C', 'X', 'GAB', 'EE'): ns.setdefault(nome, {}).update(novo.get(nome, {}))
-                erros = validar(ns, Q, i0, i1)
+                realinhar(ns, Q, i0, i1); erros = validar(ns, Q, i0, i1)
             except Exception as e:
                 erros = [f'o código não executou: {e}']; ns = ns if tent else {}
             if not erros: break
