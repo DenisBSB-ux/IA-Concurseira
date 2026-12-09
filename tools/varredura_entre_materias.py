@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Varredura entre matérias (regra de 09/12/2026): para cada item/subitem folha do edital em uso que tem MENOS de 10 questões na lista da própria matéria,
 procura questões prontas em OUTRAS listas do site cujo assunto cobre o mesmo tema, para copiar (resolução intacta) em vez de refazer. Só relatório.
-Uso: varredura_entre_materias.py <zip-ou-pasta-do-site> [id-do-concurso=seec-2019-afrdf-pre] [saida.md]"""
+Uso: varredura_entre_materias.py <zip-ou-pasta-do-site> [id-do-concurso=seec-2019-afrdf-pre] [saida.md] [pasta-de-saida]
+Com a 4ª opção (após aprovação do relatório) grava um .md por matéria de destino com as questões COPIADAS (resolução e gabarito intactos; só o Assunto vira o do item do edital)."""
 import re, sys, json, zipfile, os, glob, unicodedata, collections
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def norm(t): return re.sub(r'[^a-z0-9 ]', ' ', unicodedata.normalize('NFKD', t.lower()).encode('ascii', 'ignore').decode())
@@ -33,6 +34,7 @@ def main():
         mat = (re.search(r'(?m)^# (.*)$', ex) or [0, nome])[1].strip()
         for b in re.split(r'(?m)^(?=## QUESTÃO \d+\s*$)', ex)[1:]:
             a = re.search(r'\*\*Assunto:\*\*\s*(.*)', b); por[mat].append((a.group(1).strip() if a else '', b))
+    pasta = sys.argv[4] if len(sys.argv) > 4 else None; copiar = collections.defaultdict(dict)   # matéria destino -> {id: bloco}
     linhas = ['# Varredura entre matérias — itens abaixo de 10 questões com candidatas em outras listas', '', f'Edital: `{cid}`. Só relatório: nada foi copiado.', '']; tot = 0
     for mat, itens in ED.items():
         proprias = [m for m in por if norm(m).strip() == norm(mat).strip() or norm(m).strip() in PROPRIAS.get(norm(mat).strip(), [])]
@@ -55,10 +57,19 @@ def main():
                 if outra in proprias: continue
                 for a, b in qs:
                     ta = toks(re.sub(r'^\d+(?:\.\d+)*\.?\s*', '', a))
-                    if ta and len(tk & ta) / len(tk | ta) >= 0.6: achou[outra] += 1
+                    if ta and len(tk & ta) / len(tk | ta) >= 0.6:
+                        achou[outra] += 1
+                        idq = (re.search(r'\*\*ID:\*\*\s*(\S+)', b) or [0, b[:80]])[1]
+                        if idq not in copiar[mat]: copiar[mat][idq] = re.sub(r'(\*\*Assunto:\*\*).*', lambda m_: m_.group(1) + f' {n} {t}', b, count=1)
             if achou: rel.append(f'- **{n} {t}** (tem {propria}): ' + ', '.join(f'{k} ({v})' for k, v in achou.most_common())); tot += sum(achou.values())
         if rel: linhas += [f'## {mat}' + ('' if proprias else ' (sem lista própria no site)'), ''] + rel + ['']
     linhas.insert(3, f'Total de candidatas: **{tot}**.'); txt = '\n'.join(linhas)
     if saida: open(saida, 'w', encoding='utf-8').write(txt)
+    if pasta:
+        os.makedirs(pasta, exist_ok=True)
+        for mat, blocos in copiar.items():
+            out = [f'# {mat}', '']
+            for i, b in enumerate(blocos.values(), 1): out.append(re.sub(r'^## QUESTÃO \d+', f'## QUESTÃO {i}', b.rstrip(), count=1, flags=re.M) + '\n')
+            nome = os.path.join(pasta, f'Copiadas de outras listas - {mat} - 2026-12-09.md'); open(nome, 'w', encoding='utf-8').write('\n'.join(out)); print(len(blocos), nome)
     print(txt[:3000])
 main()
