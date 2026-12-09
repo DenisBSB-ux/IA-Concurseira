@@ -83,9 +83,9 @@ function apedBarra(){
     ${b('buscar', 'Próxima ocorrência', '🔍')}${b('copiar', 'Copiar todo o texto', '⧉ Copiar')}
   </div>
   <div class="aped-acoes">
-    ${b('salvar', 'Salvar alterações', '💾 Salvar alterações')}${b('descartar', 'Descartar alterações não salvas', '✖ Descartar')}${b('restaurar', 'Voltar ao texto original da apostila', '↺ Restaurar original')}
-    ${b('pdf', 'Gerar e baixar o arquivo PDF do texto editado', '📄 Baixar PDF')}${b('imprimir', 'Imprimir', '🖨 Imprimir')}${b('verpdf', 'Voltar ao PDF original', '📕 Ver PDF original')}
+    <span class="aped-grp">${b('salvar', 'Salvar alterações e sair do modo edição', '💾 Salvar alterações').replace('class="aped-bt"', 'class="aped-bt aped-prim"')}${b('descartar', 'Descartar alterações não salvas', '✖ Descartar')}${b('restaurar', 'Voltar ao texto original da apostila (apaga sua versão salva)', '↺ Restaurar original')}</span>
     <span id="aped-msg" class="aped-msg" role="status"></span>
+    <span class="aped-grp aped-dir">${b('pdf', 'Gerar e baixar o arquivo PDF do texto editado', '📄 PDF')}${b('imprimir', 'Imprimir', '🖨 Imprimir')}${b('verpdf', 'Voltar ao PDF original', '📕 PDF original')}</span>
   </div>`;
 }
 
@@ -98,7 +98,7 @@ async function apostilaEditorAbrir(i){
   const nuvem = apedLocal() == null ? await apedNuvem('ler') : null; if(nuvem){ try{ localStorage.setItem('tcdf-apostila-ed:' + APED.chave, nuvem); }catch(_){} }
   const salvo = apedLocal();
   const ajuda = cx.querySelector('.ap-pop-ajuda'); if(ajuda) ajuda.style.display = 'none';
-  const ed = document.createElement('div'); ed.className = 'aped'; ed.innerHTML = apedBarra() + `<div class="aped-leit" hidden><button type="button" class="aped-bt" data-aped="editar" title="Voltar a editar o texto">✏️ Editar texto</button><button type="button" class="aped-bt" data-aped="pdf" title="Baixar PDF">📄 Baixar PDF</button><button type="button" class="aped-bt" data-aped="imprimir" title="Imprimir">🖨 Imprimir</button><button type="button" class="aped-bt" data-aped="verpdf" title="Ver o PDF original">📕 Ver PDF original</button><span id="aped-msg-l" class="aped-msg"></span></div><div class="aped-corpo" id="aped-corpo" contenteditable="true" spellcheck="false">${salvo || APED.original}</div>`;
+  const ed = document.createElement('div'); ed.className = 'aped'; ed.innerHTML = apedBarra() + `<div class="aped-leit" hidden><span class="aped-grp"><button type="button" class="aped-bt aped-prim" data-aped="editar" title="Voltar a editar o texto">✏️ Editar texto</button></span><span id="aped-msg-l" class="aped-msg"></span><span class="aped-grp aped-dir"><button type="button" class="aped-bt" data-aped="pdf" title="Baixar o PDF do texto salvo">📄 PDF</button><button type="button" class="aped-bt" data-aped="imprimir" title="Imprimir">🖨 Imprimir</button><button type="button" class="aped-bt" data-aped="verpdf" title="Ver o PDF original">📕 PDF original</button></span></div><div class="aped-corpo" id="aped-corpo" contenteditable="true" spellcheck="false">${salvo || APED.original}</div>`;
   fr.replaceWith(ed); cx.classList.add('aped-on');
   APED.base = salvo || APED.original; APED.sujo = false;
   ed.querySelector('#aped-corpo').addEventListener('input', () => { APED.sujo = true; });
