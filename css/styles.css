@@ -3331,3 +3331,7 @@ body:not(.theme-light) .busca-geral-li:hover, body:not(.theme-light) .busca-gera
 .aped-acoes .aped-msg, .aped-leit .aped-msg{ margin-left:0; flex:1 1 120px; min-width:0; }
 .aped-bt.aped-prim{ background:#1f6f43; border-color:#2e9e5b; color:#fff; font-weight:600; } .aped-bt.aped-prim:hover{ background:#27885a; }
 .ap-pop-cx.aped-on [data-ap-editar]{ display:none; }
+
+/* sumário como no PDF: links em azul-escuro sem sublinhado; legenda ocupa a largura toda */
+.aped-corpo .aped-sum a, .aped-corpo .aped-capit a{ color:#1d3f6e; text-decoration:none; } .aped-corpo .aped-capit, .aped-corpo .aped-capit b{ font-size:15px; }
+.aped-corpo table.aped-leg{ table-layout:fixed; width:100%; margin:8px 0 12px; } .aped-corpo table.aped-leg th, .aped-corpo table.aped-leg td{ font-size:13px; word-break:normal; }

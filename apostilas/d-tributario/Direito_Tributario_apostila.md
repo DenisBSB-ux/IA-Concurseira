@@ -139,15 +139,24 @@ Receitas tributárias são as receitas derivadas de tributos, que só podem ser 
 
 **Art. 150 · CF**
 
-Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
-  - I - exigir ou aumentar tributo sem lei que o estabeleça;
-  - II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
-  - III - cobrar tributos:
-  - a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;
-  - b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou; (Vide Emenda Constitucional nº 3, de 1993)
-  - c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
-  - IV - utilizar tributo com efeito de confisco;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 150.** Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
+
+I - exigir ou aumentar tributo sem lei que o estabeleça;
+
+II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
+
+III - cobrar tributos:
+
+a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;
+
+b) no mesmo ==exercício financeiro== em que haja sido publicada a lei que os instituiu ou aumentou; (Vide Emenda Constitucional nº 3, de 1993)
+
+c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+IV - utilizar tributo com efeito de confisco;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** É permitido à União, aos Estados, ao Distrito Federal e aos Municípios cobrar imposto sobre o patrimônio e a renda com base em lei posterior à data inicial do exercício financeiro a que corresponda, desde que a lei tenha sido publicada antes do término desse exercício. **Gabarito:** Errado. **Justificativa:** Impostos sobre patrimônio e renda não podem ser cobrados com base em lei publicada após o início do exercício; a lei precisa ser anterior; e não publicada antes do fim do exercício.
 
@@ -155,14 +164,22 @@ Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é veda
 
 **Art. 145 · CF**
 
-Art. 145. A União, os Estados, o Distrito Federal e os Municípios poderão instituir os seguintes tributos:
-  - I - impostos;
-  - II - taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição;
-  - III - contribuição de melhoria, decorrente de obras públicas.
-  - § 1º Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte.
-  - § 2º As taxas não poderão ter base de cálculo própria de impostos.
-  - § 3º O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente. (Incluído pela Emenda Constitucional nº 132, de 2023)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 145.** A União, os Estados, o Distrito Federal e os Municípios poderão instituir os seguintes tributos:
+
+I - impostos;
+
+II - taxas, em razão do exercício do ==poder de polícia== ou pela utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição;
+
+III - contribuição de melhoria, decorrente de obras públicas.
+
+§ 1º Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte.
+
+§ 2º As taxas não poderão ter base de cálculo própria de impostos.
+
+§ 3º O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** A contribuição de melhoria pode ser instituída pela União, pelos Estados, pelo Distrito Federal e pelos Municípios em razão do exercício do poder de polícia, sendo cobrada do contribuinte que utilize serviço público divisível. **Gabarito:** Errado. **Justificativa:** Contribuição de melhoria decorre de obra pública que valorize imóvel, e não de poder de polícia ou serviço público divisível.
 
@@ -172,10 +189,14 @@ Art. 145. A União, os Estados, o Distrito Federal e os Municípios poderão ins
 
 **Art. 149 · CF**
 
-Art. 149. Compete exclusivamente à União instituir contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas, observado o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às contribuições a que alude o dispositivo.
-  - § 1º A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões.
-  - § 1º-A. Quando houver déficit atuarial, a contribuição ordinária dos aposentados e pensionistas poderá incidir sobre o valor dos proventos de aposentadoria e de pensões que supere o salário-mínimo.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 149.** Compete exclusivamente à União instituir ==contribuições sociais==, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas, observado o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às contribuições a que alude o dispositivo.
+
+§ 1º A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões.
+
+§ 1º-A. Quando houver déficit atuarial, a contribuição ordinária dos aposentados e pensionistas poderá incidir sobre o valor dos proventos de aposentadoria e de pensões que supere o salário-mínimo.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** As contribuições sociais e de intervenção no domínio econômico incidirão sobre as receitas decorrentes de exportação e não incidirão sobre a importação de produtos estrangeiros ou serviços. **Gabarito:** Errado. **Justificativa:** Tais contribuições não incidem sobre receitas de exportação e incidem sobre importação, ao contrário do afirmado: incidirão sobre exportação, não incidirão sobre importação.
 
@@ -185,28 +206,45 @@ Art. 149. Compete exclusivamente à União instituir contribuições sociais, de
 
 **Art. 97 · CTN**
 
-Art. 97. Sòmente a lei pode estabelecer:
-  - I - a instituição de tributos, ou a sua extinção;
-  - II - a majoração de tributos, ou sua redução, ressalvado o disposto nos arts. 21, 26, 39, 57 e 65;
-  - III - a definição do fato gerador da obrigação tributária principal, ressalvado o disposto no inciso I do § 3º do art. 52, e do seu sujeito passivo;
-  - IV - a fixação de alíquota do tributo e da sua base de cálculo, ressalvado o disposto nos arts. 21, 26, 39, 57 e 65;
-  - V - a cominação de penalidades para as ações ou omissões contrárias a seus dispositivos, ou para outras infrações nela definidas;
-  - VI - as hipóteses de exclusão, suspensão e extinção de créditos tributários, ou de dispensa ou redução de penalidades.
-  - § 1º Equipara-se à majoração do tributo a modificação da sua base de cálculo, que importe em torná-lo mais oneroso.
-  - § 2º Não constitui majoração de tributo, para os fins do disposto no inciso II dêste artigo, a atualização do valor monetário da respectiva base de cálculo.
+**Art. 97.** Sòmente a lei pode estabelecer:
+
+I - a instituição de tributos, ou a sua extinção;
+
+II - a majoração de tributos, ou sua redução, ressalvado o disposto nos arts. 21, 26, 39, 57 e 65;
+
+III - a definição do fato gerador da obrigação tributária principal, ressalvado o disposto no inciso I do § 3º do art. 52, e do seu sujeito passivo;
+
+IV - a fixação de alíquota do tributo e da sua base de cálculo, ressalvado o disposto nos arts. 21, 26, 39, 57 e 65;
+
+V - a cominação de penalidades para as ações ou omissões contrárias a seus dispositivos, ou para outras infrações nela definidas;
+
+VI - as hipóteses de exclusão, suspensão e extinção de créditos tributários, ou de dispensa ou redução de penalidades.
+
+§ 1º Equipara-se à majoração do tributo a modificação da sua base de cálculo, que importe em torná-lo mais oneroso.
+
+§ 2º Não constitui majoração de tributo, para os fins do disposto no inciso II dêste artigo, a atualização do valor monetário da respectiva base de cálculo.
+
 
 > **Como já foi cobrado (questão inédita):** É vedado aos entes federados instituir ou majorar tributo sem que lei o estabeleça, ressalvadas, quanto à majoração, as exceções expressamente previstas no Código Tributário Nacional. **Gabarito:** Certo. **Justificativa:** Veda-se instituir ou majorar tributo sem lei, ressalvadas as exceções previstas no CTN para a majoração.
 
 **Art. 9 · CTN**
 
-Art. 9º É vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
-  - I - instituir ou majorar tributo sem que a lei o estabeleça, ressalvado, quanto à majoração, o disposto nos arts. 21, 26 e 65;
-  - II - cobrar impôsto sôbre o patrimônio e a renda com base em lei posterior à data inicial do exercício financeiro a que corresponda;
-  - III - estabelecer limitações ao tráfego, no território nacional, de pessoas ou mercadorias, por meio de tributos interestaduais ou intermunicipais;
-  - IV - cobrar impostos e a contribuição de que trata o inciso V do art. 195 da Constituição Federal sobre: (Redação dada pela Lei Complementar nº 214, de 2025) Produção de efeitos
-  - a) o patrimônio, a renda ou os serviços uns dos outros;
-  - b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes; (Redação dada pela Lei Complementar nº 214, de 2025) Produção de efeitos
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 9º** É vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
+
+I - ==instituir ou majorar tributo== sem que a lei o estabeleça, ressalvado, quanto à majoração, o disposto nos arts. 21, 26 e 65;
+
+II - cobrar impôsto sôbre o patrimônio e a renda com base em ==lei posterior== à data inicial do ==exercício financeiro== a que corresponda;
+
+III - estabelecer limitações ao tráfego, no território nacional, de pessoas ou mercadorias, por meio de tributos interestaduais ou intermunicipais;
+
+IV - cobrar impostos e a contribuição de que trata o inciso V do art. 195 da Constituição Federal sobre: (Redação dada pela Lei Complementar nº 214, de 2025) Produção de efeitos
+
+a) o patrimônio, a renda ou os serviços uns dos outros;
+
+b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes; (Redação dada pela Lei Complementar nº 214, de 2025) Produção de efeitos
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** A imunidade tributária das entidades religiosas, dos templos de qualquer culto e das instituições de educação e de assistência social sem fins lucrativos impede que a lei lhes atribua a condição de responsáveis pelos tributos que lhes caiba reter na fonte. **Gabarito:** Errado. **Justificativa:** A imunidade não impede que a lei atribua a essas entidades a condição de responsáveis por tributos que lhes caiba reter na fonte; e não impede.
 
@@ -257,15 +295,24 @@ As limitações constitucionais ao poder de tributar protegem o contribuinte con
 
 **Art. 150 · CF**
 
-Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
-  - I - exigir ou aumentar tributo sem lei que o estabeleça;
-  - II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
-  - III - cobrar tributos:
-  - a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;
-  - b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou; (Vide Emenda Constitucional nº 3, de 1993)
-  - c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
-  - IV - utilizar tributo com efeito de confisco;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 150.** ==Sem prejuízo de outras== garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
+
+I - ==exigir ou aumentar tributo== ==sem lei que o estabeleça==;
+
+II - instituir ==tratamento desigual== entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
+
+III - cobrar tributos:
+
+a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;
+
+b) no ==mesmo exercício financeiro== em que haja sido publicada a lei que os instituiu ou aumentou; (Vide Emenda Constitucional nº 3, de 1993)
+
+c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+IV - utilizar tributo com efeito de confisco;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** A União, os Estados, o Distrito Federal e os Municípios não podem exigir ou aumentar tributo sem lei que o estabeleça, e essa vedação constitui garantia assegurada ao contribuinte sem prejuízo de outras. **Gabarito:** Certo. **Justificativa:** Lei é exigida para instituir ou aumentar tributo, e essa garantia do contribuinte não exclui outras.
 
@@ -273,10 +320,14 @@ Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é veda
 
 **Art. 151 · CF**
 
-Art. 151. É vedado à União:
-  - I - instituir tributo que não seja uniforme em todo o território nacional ou que implique distinção ou preferência em relação a Estado, ao Distrito Federal ou a Município, em detrimento de outro, admitida a concessão de incentivos fiscais destinados a promover o equilíbrio do desenvolvimento sócio-econômico entre as diferentes regiões do País;
-  - II - tributar a renda das obrigações da dívida pública dos Estados, do Distrito Federal e dos Municípios, bem como a remuneração e os proventos dos respectivos agentes públicos, em níveis superiores aos que fixar para suas obrigações e para seus agentes;
-  - III - instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios.
+**Art. 151.** É vedado à União:
+
+I - instituir tributo que não seja uniforme em todo o território nacional ou que implique distinção ou preferência em relação a Estado, ao Distrito Federal ou a Município, em detrimento de outro, admitida a concessão de incentivos fiscais destinados a promover o equilíbrio do desenvolvimento sócio-econômico entre as diferentes regiões do País;
+
+II - tributar a renda das obrigações da dívida pública dos Estados, do Distrito Federal e dos Municípios, bem como a remuneração e os proventos dos respectivos agentes públicos, em níveis superiores aos que fixar para suas obrigações e para seus agentes;
+
+III - instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios.
+
 
 > **Como já foi cobrado (questão inédita):** É vedado à União instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios, razão pela qual ela não pode, em hipótese alguma, instituir isenção de tributos estaduais e municipais, nem mesmo para os serviços públicos que conceder. **Gabarito:** Errado. **Justificativa:** A União não pode instituir isenção de tributo estadual ou municipal, salvo os casos de vedação absoluta: a exceção são os serviços públicos que conceder.
 
@@ -328,7 +379,8 @@ O sistema tributário nacional é regido por normas constitucionais, por leis co
 
 **Art. 2 · CTN**
 
-Art. 2º O sistema tributário nacional é regido pelo disposto na Emenda Constitucional n. 18, de 1º de dezembro de 1965, em leis complementares, em resoluções do Senado Federal e, nos limites das respectivas competências, em leis federais, nas Constituições e em leis estaduais, e em leis municipais.
+**Art. 2º** O ==sistema tributário nacional== é regido pelo disposto na ==Emenda Constitucional== n. 18, de 1º de dezembro de 1965, em leis complementares, em resoluções do Senado Federal e, nos limites das respectivas competências, em leis federais, nas Constituições e em leis estaduais, e em leis municipais.
+
 
 > **Como já foi cobrado (questão inédita):** O sistema tributário nacional é regido exclusivamente por leis complementares e por resoluções do Senado Federal, sendo vedado que leis estaduais e municipais integrem esse sistema, ainda que nos limites de suas competências. **Gabarito:** Errado. **Justificativa:** O sistema tributário nacional é regido pela Constituição, por leis complementares, resoluções do Senado e também por leis estaduais e municipais nos limites de suas competências.
 
@@ -336,7 +388,8 @@ Art. 2º O sistema tributário nacional é regido pelo disposto na Emenda Consti
 
 **Art. 3 · CTN**
 
-Art. 3º Tributo é toda prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada.
+**Art. 3º** Tributo é toda prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que não constitua ==sanção de ato ilícito==, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada.
+
 
 > **Como já foi cobrado (questão inédita):** Segundo o conceito legal de tributo, a prestação pecuniária compulsória pode constituir sanção de ato ilícito, desde que instituída em lei e cobrada mediante atividade administrativa plenamente vinculada. **Gabarito:** Errado. **Justificativa:** Tributo é prestação pecuniária compulsória que não constitui sanção de ato ilícito, instituída em lei e cobrada por atividade administrativa plenamente vinculada.
 
@@ -344,9 +397,12 @@ Art. 3º Tributo é toda prestação pecuniária compulsória, em moeda ou cujo 
 
 **Art. 4 · CTN**
 
-Art. 4º A natureza jurídica específica do tributo é determinada pelo fato gerador da respectiva obrigação, sendo irrelevantes para qualificá-la:
-  - I - a denominação e demais características formais adotadas pela lei;
-  - II - a destinação legal do produto da sua arrecadação.
+**Art. 4º** A natureza jurídica específica do tributo é determinada pelo ==fato gerador== da respectiva obrigação, sendo irrelevantes para qualificá-la:
+
+I - a denominação e demais características formais adotadas pela lei;
+
+II - a ==destinação legal== do produto da sua arrecadação.
+
 
 > **Como já foi cobrado (questão inédita):** Para determinar a natureza jurídica específica de um tributo, a destinação legal do produto de sua arrecadação é elemento relevante, ao lado do fato gerador da respectiva obrigação. **Gabarito:** Errado. **Justificativa:** A natureza específica do tributo é definida pelo fato gerador, sendo irrelevante a destinação legal do produto da arrecadação.
 
@@ -354,14 +410,17 @@ Art. 4º A natureza jurídica específica do tributo é determinada pelo fato ge
 
 **Art. 1 · CTN**
 
-Art. 1º Esta Lei regula, com fundamento na Emenda Constitucional n. 18, de 1º de dezembro de 1965, o sistema tributário nacional e estabelece, com fundamento no art. 5º, inciso XV, alínea b, da Constituição Federal as normas gerais de direito tributário aplicáveis à União, aos Estados, ao Distrito Federal e aos Municípios, sem prejuízo da respectiva legislação complementar, supletiva ou regulamentar.
+**Art. 1º** Esta Lei regula, com fundamento na ==Emenda Constitucional== n. 18, de 1º de dezembro de 1965, o ==sistema tributário nacional== e estabelece, com fundamento no art. 5º, inciso XV, alínea b, da Constituição Federal as ==normas gerais== de direito tributário aplicáveis à União, aos Estados, ao Distrito Federal e aos Municípios, sem prejuízo da respectiva ==legislação complementar==, supletiva ou ==regulamentar==.
+
 
 > **Como já foi cobrado (questão inédita):** O CTN regula o sistema tributário nacional e estabelece normas gerais de direito tributário aplicáveis à União, aos Estados, ao Distrito Federal e aos Municípios, sem prejuízo da respectiva legislação complementar, supletiva ou regulamentar. **Gabarito:** Certo. **Justificativa:** O CTN regula o sistema tributário nacional e traz normas gerais para todos os entes, sem prejuízo da legislação complementar, supletiva ou regulamentar.
 
 **Art. 6 · CTN**
 
-Art. 6º A atribuição constitucional de competência tributária compreende a competência legislativa plena, ressalvadas as limitações contidas na Constituição Federal, nas Constituições dos Estados e nas Leis Orgânicas do Distrito Federal e dos Municípios, e observado o disposto nesta Lei.
-  - Parágrafo único. Os tributos cuja receita seja distribuída, no todo ou em parte, a outras pessoas jurídicas de direito público pertencerá à competência legislativa daquela a que tenham sido atribuídos.
+**Art. 6º** A atribuição constitucional de competência tributária compreende a competência legislativa plena, ressalvadas as limitações contidas na Constituição Federal, nas Constituições dos Estados e nas Leis Orgânicas do Distrito Federal e dos Municípios, e observado o disposto nesta Lei.
+
+Parágrafo único. Os tributos cuja receita seja distribuída, no todo ou em parte, a outras pessoas jurídicas de direito público pertencerá à competência legislativa daquela a que tenham sido atribuídos.
+
 
 > **Como já foi cobrado (questão inédita):** A atribuição constitucional de competência tributária compreende a competência legislativa plena, ressalvadas as limitações constantes da Constituição Federal, das Constituições dos Estados e das Leis Orgânicas do Distrito Federal e dos Municípios. Quando a receita de um tributo é distribuída a outras pessoas jurídicas de direito público, a competência legislativa pertence àquela a que o tributo foi atribuído. **Gabarito:** Certo. **Justificativa:** A competência tributária inclui legislação plena, respeitadas as limitações constitucionais, e não se altera pela distribuição da receita a outros entes.
 
@@ -418,9 +477,12 @@ Segundo o CTN, que adota a classificação tripartida, os tributos são impostos
 
 **Art. 4 · CTN**
 
-Art. 4º A natureza jurídica específica do tributo é determinada pelo fato gerador da respectiva obrigação, sendo irrelevantes para qualificá-la:
-  - I - a denominação e demais características formais adotadas pela lei;
-  - II - a destinação legal do produto da sua arrecadação.
+**Art. 4º** A ==natureza jurídica== específica do tributo é determinada pelo ==fato gerador== da respectiva obrigação, sendo irrelevantes para qualificá-la:
+
+I - a ==denominação== e demais características formais adotadas pela lei;
+
+II - a ==destinação legal== do produto da sua ==arrecadação==.
+
 
 > **Como já foi cobrado (questão inédita):** Para determinar a natureza jurídica específica de um tributo, a destinação legal do produto da sua arrecadação é elemento relevante, devendo ser considerada em conjunto com o fato gerador da obrigação. **Gabarito:** Errado. **Justificativa:** A natureza do tributo depende do fato gerador; a destinação legal da arrecadação é irrelevante, não sendo considerada em conjunto.
 
@@ -428,27 +490,33 @@ Art. 4º A natureza jurídica específica do tributo é determinada pelo fato ge
 
 **Art. 5 · CTN**
 
-Art. 5º Os tributos são impostos, taxas e contribuições de melhoria.
+**Art. 5º** Os tributos são ==impostos==, ==taxas== e contribuições de melhoria.
+
 
 > **Como já foi cobrado (questão inédita):** Os tributos são impostos, taxas e contribuições de melhoria. **Gabarito:** Certo. **Justificativa:** Tributos são impostos, taxas e contribuições de melhoria, segundo o CTN, que adota a classificação tripartida.
 
 **Art. 16 · CTN**
 
-Art. 16. Imposto é o tributo cuja obrigação tem por fato gerador uma situação independente de qualquer atividade estatal específica, relativa ao contribuinte.
+**Art. 16.** Imposto é o tributo cuja obrigação tem por ==fato gerador== uma situação independente de qualquer atividade estatal específica, relativa ao contribuinte.
+
 
 > **Como já foi cobrado (questão inédita):** Imposto é o tributo cuja obrigação tem por fato gerador uma situação dependente de atividade estatal específica, relativa ao contribuinte. **Gabarito:** Errado. **Justificativa:** Imposto tem fato gerador independente de atividade estatal específica relativa ao contribuinte; dependente é característica da taxa.
 
 **Art. 17 · CTN**
 
-Art. 17. Os impostos componentes do sistema tributário nacional são exclusivamente os que constam dêste Título, com as competências e limitações nele previstas.
+**Art. 17.** Os ==impostos== componentes do sistema tributário nacional são exclusivamente os que constam dêste Título, com as competências e limitações nele previstas.
+
 
 > **Como já foi cobrado (questão inédita):** Os impostos que integram o sistema tributário nacional são exclusivamente aqueles previstos no respectivo título do Código, com as competências e limitações nele estabelecidas. **Gabarito:** Certo. **Justificativa:** Os impostos do sistema são exclusivamente os do título do CTN, com as competências e limitações nele previstas.
 
 **Art. 18 · CTN**
 
-Art. 18. Compete:
-  - I - à União, instituir, nos Territórios Federais, os impostos atribuídos aos Estados e, se aqueles não forem divididos em Municípios, cumulativamente, os atribuídos a êstes;
-  - II - ao Distrito Federal e aos Estados não divididos em Municípios, instituir, cumulativamente, os impostos atribuídos aos Estados e aos Municípios.
+**Art. 18.** Compete:
+
+I - à União, instituir, nos Territórios Federais, os ==impostos== atribuídos aos Estados e, se aqueles não forem divididos em Municípios, cumulativamente, os atribuídos a êstes;
+
+II - ao Distrito Federal e aos Estados não divididos em Municípios, instituir, cumulativamente, os ==impostos== atribuídos aos Estados e aos Municípios.
+
 
 > **Como já foi cobrado (questão inédita):** Nos Territórios Federais, compete à União instituir os impostos atribuídos aos Estados e, caso o Território não seja dividido em Municípios, cumulativamente também os atribuídos aos Municípios. **Gabarito:** Certo. **Justificativa:** Nos Territórios Federais, a União institui os impostos estaduais e, se não houver Municípios, também os municipais.
 
@@ -500,10 +568,14 @@ A competência tributária compreende a competência legislativa plena, ressalva
 
 **Art. 7 · CTN**
 
-Art. 7º A competência tributária é indelegável, salvo atribuição das funções de arrecadar ou fiscalizar tributos, ou de executar leis, serviços, atos ou decisões administrativas em matéria tributária, conferida por uma pessoa jurídica de direito público a outra, nos termos do § 3º do art. 18 da Constituição.
-  - § 1º A atribuição compreende as garantias e os privilégios processuais que competem à pessoa jurídica de direito público que a conferir.
-  - § 2º A atribuição pode ser revogada, a qualquer tempo, por ato unilateral da pessoa jurídica de direito público que a tenha conferido.
-  - § 3º Não constitui delegação de competência o cometimento, a pessoas de direito privado, do encargo ou da função de arrecadar tributos.
+**Art. 7º** A ==competência tributária== é indelegável, salvo atribuição das funções de arrecadar ou fiscalizar tributos, ou de executar leis, serviços, atos ou decisões administrativas em matéria tributária, conferida por uma ==pessoa jurídica de direito público== a outra, nos termos do § 3º do art. 18 da Constituição.
+
+§ 1º A atribuição compreende as garantias e os privilégios processuais que competem à ==pessoa jurídica de direito público== que a conferir.
+
+§ 2º A atribuição pode ser revogada, a qualquer tempo, por ato unilateral da ==pessoa jurídica de direito público== que a tenha conferido.
+
+§ 3º Não constitui delegação de competência o cometimento, a pessoas de direito privado, do encargo ou da função de arrecadar tributos.
+
 
 > **Como já foi cobrado (questão inédita):** O cometimento, a pessoas de direito privado, do encargo ou da função de arrecadar tributos não constitui delegação de competência tributária. **Gabarito:** Certo. **Justificativa:** Atribuir a pessoa de direito privado o encargo de arrecadar tributos não é delegação de competência tributária.
 
@@ -511,14 +583,22 @@ Art. 7º A competência tributária é indelegável, salvo atribuição das fun�
 
 **Art. 9 · CTN**
 
-Art. 9º É vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
-  - I - instituir ou majorar tributo sem que a lei o estabeleça, ressalvado, quanto à majoração, o disposto nos arts. 21, 26 e 65;
-  - II - cobrar impôsto sôbre o patrimônio e a renda com base em lei posterior à data inicial do exercício financeiro a que corresponda;
-  - III - estabelecer limitações ao tráfego, no território nacional, de pessoas ou mercadorias, por meio de tributos interestaduais ou intermunicipais;
-  - IV - cobrar impostos e a contribuição de que trata o inciso V do art. 195 da Constituição Federal sobre: (Redação dada pela Lei Complementar nº 214, de 2025) Produção de efeitos
-  - a) o patrimônio, a renda ou os serviços uns dos outros;
-  - b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes; (Redação dada pela Lei Complementar nº 214, de 2025) Produção de efeitos
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 9º** É vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
+
+I - instituir ou majorar tributo sem que a lei o estabeleça, ressalvado, quanto à majoração, o disposto nos arts. 21, 26 e 65;
+
+II - cobrar impôsto sôbre o patrimônio e a renda com base em lei posterior à data inicial do exercício financeiro a que corresponda;
+
+III - estabelecer ==limitações== ao tráfego, no território nacional, de pessoas ou mercadorias, por meio de tributos interestaduais ou intermunicipais;
+
+IV - cobrar impostos e a contribuição de que trata o inciso V do art. 195 da ==Constituição Federal== sobre: (Redação dada pela Lei Complementar nº 214, de 2025) Produção de efeitos
+
+a) o patrimônio, a renda ou os serviços uns dos outros;
+
+b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes; (Redação dada pela Lei Complementar nº 214, de 2025) Produção de efeitos
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** É vedado aos entes federativos cobrar imposto sobre o patrimônio e a renda com base em lei posterior à data inicial do exercício financeiro a que corresponda. **Gabarito:** Certo. **Justificativa:** É vedado cobrar imposto sobre patrimônio e renda com base em lei posterior ao início do exercício financeiro a que corresponda.
 
@@ -526,8 +606,10 @@ Art. 9º É vedado à União, aos Estados, ao Distrito Federal e aos Municípios
 
 **Art. 6 · CTN**
 
-Art. 6º A atribuição constitucional de competência tributária compreende a competência legislativa plena, ressalvadas as limitações contidas na Constituição Federal, nas Constituições dos Estados e nas Leis Orgânicas do Distrito Federal e dos Municípios, e observado o disposto nesta Lei.
-  - Parágrafo único. Os tributos cuja receita seja distribuída, no todo ou em parte, a outras pessoas jurídicas de direito público pertencerá à competência legislativa daquela a que tenham sido atribuídos.
+**Art. 6º** A atribuição constitucional de ==competência tributária== compreende a ==competência legislativa plena==, ressalvadas as ==limitações== contidas na ==Constituição Federal==, nas Constituições dos Estados e nas ==Leis Orgânicas== do Distrito Federal e dos Municípios, e observado o disposto nesta Lei.
+
+Parágrafo único. Os tributos cuja receita seja distribuída, no todo ou em parte, a outras pessoas jurídicas de direito público pertencerá à ==competência legislativa== daquela a que tenham sido atribuídos.
+
 
 > **Como já foi cobrado (questão inédita):** Os tributos cuja receita seja distribuída, no todo ou em parte, a outras pessoas jurídicas de direito público pertencem à competência legislativa da pessoa jurídica que receber a parcela da receita. **Gabarito:** Errado. **Justificativa:** A competência tributária não se altera pela distribuição da receita, que não a transfere à pessoa que recebe a parcela.
 
@@ -535,17 +617,23 @@ Art. 6º A atribuição constitucional de competência tributária compreende a 
 
 **Art. 8 · CTN**
 
-Art. 8º O não-exercício da competência tributária não a defere a pessoa jurídica de direito público diversa daquela a que a Constituição a tenha atribuído.
+**Art. 8º** O não-exercício da ==competência tributária== não a defere a ==pessoa jurídica de direito público== diversa daquela a que a Constituição a tenha atribuído.
+
 
 > **Como já foi cobrado (questão inédita):** Se um ente político deixar de exercer a competência tributária que a Constituição lhe atribuiu, essa competência passa a poder ser exercida por pessoa jurídica de direito público diversa, como a União. **Gabarito:** Errado. **Justificativa:** O não exercício da competência tributária não a transfere a outro ente; a competência é indelegável e passa à União só nos casos constitucionais.
 
 **Art. 15 · CTN**
 
-Art. 15. Somente a União, nos seguintes casos excepcionais, pode instituir empréstimos compulsórios:
-  - I - guerra externa, ou sua iminência;
-  - II - calamidade pública que exija auxílio federal impossível de atender com os recursos orçamentários disponíveis;
-  - III - conjuntura que exija a absorção temporária de poder aquisitivo.
-  - Parágrafo único. A lei fixará obrigatoriamente o prazo do empréstimo e as condições de seu resgate, observando, no que for aplicável, o disposto nesta lei.
+**Art. 15.** Somente a União, nos seguintes casos excepcionais, pode instituir empréstimos compulsórios:
+
+I - guerra externa, ou sua iminência;
+
+II - calamidade pública que exija auxílio federal impossível de atender com os recursos orçamentários disponíveis;
+
+III - conjuntura que exija a absorção temporária de poder aquisitivo.
+
+Parágrafo único. A lei fixará obrigatoriamente o prazo do empréstimo e as condições de seu resgate, observando, no que for aplicável, o disposto nesta lei.
+
 
 > **Como já foi cobrado (questão inédita):** Somente a União, em caso de guerra externa ou sua iminência, de calamidade pública que exija auxílio federal impossível de atender com os recursos orçamentários disponíveis ou de conjuntura que exija a absorção temporária de poder aquisitivo, pode instituir empréstimos compulsórios, devendo a lei fixar obrigatoriamente o prazo e as condições de resgate. **Gabarito:** Certo. **Justificativa:** Só a União, por lei complementar, institui empréstimo compulsório nos casos de guerra, calamidade ou conjuntura, com prazo e condições de resgate fixados.
 
@@ -596,7 +684,8 @@ Imposto é o tributo cujo fato gerador é uma situação independente de ativida
 
 **Art. 16 · CTN**
 
-Art. 16. Imposto é o tributo cuja obrigação tem por fato gerador uma situação independente de qualquer atividade estatal específica, relativa ao contribuinte.
+**Art. 16.** ==Imposto== é o tributo cuja obrigação tem por ==fato gerador== uma situação independente de qualquer ==atividade estatal específica==, relativa ao contribuinte.
+
 
 > **Como já foi cobrado (questão inédita):** Imposto é o tributo cuja obrigação tem por fato gerador uma situação independente de qualquer atividade estatal específica, relativa ao contribuinte. **Gabarito:** Certo. **Justificativa:** Imposto tem fato gerador independente de atividade estatal específica relativa ao contribuinte.
 
@@ -604,9 +693,12 @@ Art. 16. Imposto é o tributo cuja obrigação tem por fato gerador uma situaç�
 
 **Art. 18 · CTN**
 
-Art. 18. Compete:
-  - I - à União, instituir, nos Territórios Federais, os impostos atribuídos aos Estados e, se aqueles não forem divididos em Municípios, cumulativamente, os atribuídos a êstes;
-  - II - ao Distrito Federal e aos Estados não divididos em Municípios, instituir, cumulativamente, os impostos atribuídos aos Estados e aos Municípios.
+**Art. 18.** Compete:
+
+I - à União, instituir, nos Territórios Federais, os impostos atribuídos aos Estados e, se aqueles não forem divididos em Municípios, ==cumulativamente==, os atribuídos a êstes;
+
+II - ao Distrito Federal e aos Estados não divididos em Municípios, instituir, ==cumulativamente==, os impostos atribuídos aos Estados e aos Municípios.
+
 
 > **Como já foi cobrado (questão inédita):** Compete ao Distrito Federal e aos Estados não divididos em Municípios instituir, cumulativamente, os impostos atribuídos aos Estados e aos Municípios. **Gabarito:** Certo. **Justificativa:** DF e Estados sem Municípios instituem cumulativamente impostos estaduais e municipais.
 
@@ -614,10 +706,14 @@ Art. 18. Compete:
 
 **Art. 20 · CTN**
 
-Art. 20. A base de cálculo do impôsto é:
-  - I - quando a alíquota seja específica, a unidade de medida adotada pela lei tributária;
-  - II - quando a alíquota seja ad valorem, o preço normal que o produto, ou seu similar, alcançaria, ao tempo da importação, em uma venda em condições de livre concorrência, para entrega no porto ou lugar de entrada do produto no País;
-  - III - quando se trate de produto apreendido ou abandonado, levado a leilão, o preço da arrematação.
+**Art. 20.** A ==base de cálculo== do impôsto é:
+
+I - quando a alíquota seja específica, a unidade de medida adotada pela lei tributária;
+
+II - quando a alíquota seja ad valorem, o preço normal que o produto, ou seu similar, alcançaria, ao tempo da importação, em uma venda em condições de livre concorrência, para entrega no porto ou lugar de entrada do produto no País;
+
+III - quando se trate de produto apreendido ou abandonado, levado a leilão, o preço da arrematação.
+
 
 > **Como já foi cobrado (questão inédita):** Quando a alíquota do imposto de importação for ad valorem, a base de cálculo é a unidade de medida adotada pela lei tributária. **Gabarito:** Errado. **Justificativa:** Se a alíquota for ad valorem, a base de cálculo é o preço normal do produto; a unidade de medida é base para alíquota específica.
 
@@ -625,13 +721,15 @@ Art. 20. A base de cálculo do impôsto é:
 
 **Art. 17 · CTN**
 
-Art. 17. Os impostos componentes do sistema tributário nacional são exclusivamente os que constam dêste Título, com as competências e limitações nele previstas.
+**Art. 17.** Os ==impostos componentes== do ==sistema tributário nacional== são exclusivamente os que constam dêste Título, com as competências e limitações nele previstas.
+
 
 > **Como já foi cobrado (questão inédita):** Os impostos componentes do sistema tributário nacional são exclusivamente os que constam do título do código dedicado aos impostos, com as competências e limitações nele previstas. **Gabarito:** Certo. **Justificativa:** Os impostos do sistema tributário nacional são exclusivamente os do título dos impostos, com as competências e limitações nele previstas.
 
 **Art. 19 · CTN**
 
-Art. 19. O impôsto, de competência da União, sôbre a importação de produtos estrangeiros tem como fato gerador a entrada dêstes no território nacional.
+**Art. 19.** O impôsto, de competência da União, sôbre a importação de produtos estrangeiros tem como ==fato gerador== a entrada dêstes no território nacional.
+
 
 > **Como já foi cobrado (questão inédita):** O imposto de competência da União sobre a importação de produtos estrangeiros tem como fato gerador o registro da declaração de importação, e não a entrada dos produtos no território nacional. **Gabarito:** Errado. **Justificativa:** O fato gerador do imposto de importação é a entrada dos produtos estrangeiros no território nacional, e não o registro da declaração.
 
@@ -682,9 +780,12 @@ A União pode instituir impostos extraordinários na iminência ou no caso de gu
 
 **Art. 154 · CF**
 
-Art. 154. A União poderá instituir:
-  - I - mediante lei complementar, impostos não previstos no artigo anterior, desde que sejam não-cumulativos e não tenham fato gerador ou base de cálculo próprios dos discriminados nesta Constituição;
-  - II - na iminência ou no caso de guerra externa, impostos extraordinários, compreendidos ou não em sua competência tributária, os quais serão suprimidos, gradativamente, cessadas as causas de sua criação.
+**Art. 154.** A União poderá instituir:
+
+I - mediante ==lei complementar==, impostos não previstos no artigo anterior, desde que sejam não-cumulativos e não tenham fato gerador ou base de cálculo próprios dos discriminados nesta Constituição;
+
+II - na ==iminência== ou no caso de ==guerra externa==, ==impostos extraordinários==, compreendidos ou não em sua competência tributária, os quais serão ==suprimidos==, gradativamente, ==cessadas as causas== de sua criação.
+
 
 > **Como já foi cobrado (questão inédita):** Os impostos extraordinários de guerra externa devem ser suprimidos de imediato e de uma só vez, tão logo cessadas as causas de sua criação. **Gabarito:** Errado. **Justificativa:** Impostos extraordinários são suprimidos gradativamente, cessadas as causas, e não de imediato e de uma só vez.
 
@@ -692,10 +793,14 @@ Art. 154. A União poderá instituir:
 
 **Art. 148 · CF**
 
-Art. 148. A União, mediante lei complementar, poderá instituir empréstimos compulsórios:
-  - I - para atender a despesas extraordinárias, decorrentes de calamidade pública, de guerra externa ou sua iminência;
-  - II - no caso de investimento público de caráter urgente e de relevante interesse nacional, observado o disposto no art. 150, III, "b".
-  - Parágrafo único. A aplicação dos recursos provenientes de empréstimo compulsório será vinculada à despesa que fundamentou sua instituição.
+**Art. 148.** A União, mediante ==lei complementar==, poderá instituir empréstimos compulsórios:
+
+I - para atender a despesas extraordinárias, decorrentes de ==calamidade pública==, de ==guerra externa== ou sua ==iminência==;
+
+II - no caso de investimento público de caráter urgente e de relevante interesse nacional, observado o disposto no art. 150, III, "b".
+
+Parágrafo único. A aplicação dos recursos provenientes de ==empréstimo compulsório== será vinculada à despesa que fundamentou sua instituição.
+
 
 > **Como já foi cobrado (questão inédita):** Em caso de investimento público de caráter urgente e de relevante interesse nacional, a União pode instituir empréstimo compulsório, devendo observar o disposto quanto à anterioridade. **Gabarito:** Certo. **Justificativa:** No investimento público urgente e de relevante interesse nacional, o compulsório obedece à anterioridade.
 
@@ -703,17 +808,23 @@ Art. 148. A União, mediante lei complementar, poderá instituir empréstimos co
 
 **Art. 76 · CTN**
 
-Art. 76. Na iminência ou no caso de guerra externa, a União pode instituir, temporariamente, impostos extraordinários compreendidos ou não entre os referidos nesta Lei, suprimidos, gradativamente, no prazo máximo de cinco anos, contados da celebração da paz.
+**Art. 76.** Na ==iminência== ou no caso de ==guerra externa==, a União pode instituir, temporariamente, ==impostos extraordinários== compreendidos ou não entre os referidos nesta Lei, ==suprimidos==, gradativamente, no prazo máximo de cinco anos, contados da celebração da paz.
+
 
 > **Como já foi cobrado (questão inédita):** Segundo o CTN, os impostos extraordinários de guerra devem ser suprimidos gradativamente no prazo máximo de cinco anos, contados da celebração da paz. **Gabarito:** Certo. **Justificativa:** Supressão gradativa em cinco anos, contados da celebração da paz.
 
 **Art. 15 · CTN**
 
-Art. 15. Somente a União, nos seguintes casos excepcionais, pode instituir empréstimos compulsórios:
-  - I - guerra externa, ou sua iminência;
-  - II - calamidade pública que exija auxílio federal impossível de atender com os recursos orçamentários disponíveis;
-  - III - conjuntura que exija a absorção temporária de poder aquisitivo.
-  - Parágrafo único. A lei fixará obrigatoriamente o prazo do empréstimo e as condições de seu resgate, observando, no que for aplicável, o disposto nesta lei.
+**Art. 15.** Somente a União, nos seguintes casos excepcionais, pode instituir empréstimos compulsórios:
+
+I - ==guerra externa==, ou sua ==iminência==;
+
+II - ==calamidade pública== que exija auxílio federal impossível de atender com os recursos orçamentários disponíveis;
+
+III - conjuntura que exija a absorção temporária de poder aquisitivo.
+
+Parágrafo único. A lei fixará obrigatoriamente o prazo do empréstimo e as condições de seu resgate, observando, no que for aplicável, o disposto nesta lei.
+
 
 > **Como já foi cobrado (questão inédita):** De acordo com o CTN, a lei que instituir empréstimo compulsório deve fixar obrigatoriamente o prazo do empréstimo e as condições de seu resgate. **Gabarito:** Certo. **Justificativa:** A lei do compulsório fixa obrigatoriamente o prazo e as condições de resgate.
 
@@ -757,14 +868,22 @@ O Distrito Federal tem competência para impostos, taxas e contribuição de mel
 
 **Art. 125 · LODF**
 
-Art. 125. Compete ao Distrito Federal instituir os seguintes tributos:
-  - I - impostos de sua competência previstos na Constituição Federal;
-  - II - taxas em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos de sua atribuição, específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição;
-  - III - contribuição de melhoria, decorrente de obras públicas.
-  - IV – contribuição para o custeio do serviço de iluminação pública; (Inciso acrescido(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
-  - V – contribuição previdenciária, cobrada dos servidores públicos, dos aposentados e dos pensionistas para o custeio, em benefício deles, do regime próprio de previdência social. (Inciso acrescido(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
-  - § 1° A função social dos impostos incorpora o princípio de justiça fiscal e o critério de progressividade, a ser observados na legislação.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 125.** Compete ao ==Distrito Federal== instituir os seguintes tributos:
+
+I - impostos de sua competência previstos na Constituição Federal;
+
+II - ==taxas== em razão do exercício do ==poder de polícia== ou pela utilização, efetiva ou potencial, de serviços públicos de sua atribuição, específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição;
+
+III - ==contribuição de melhoria==, decorrente de obras públicas.
+
+IV – contribuição para o custeio do serviço de iluminação pública; (Inciso acrescido(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
+
+V – ==contribuição previdenciária==, cobrada dos servidores públicos, dos aposentados e dos pensionistas para o custeio, em benefício deles, do ==regime próprio== de previdência social. (Inciso acrescido(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
+
+§ 1° A função social dos impostos incorpora o princípio de justiça fiscal e o critério de progressividade, a ser observados na legislação.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** Nenhuma taxa, à exceção das decorrentes do exercício do poder de polícia, poderá ser aplicada em despesas estranhas aos serviços para os quais foi criada. **Gabarito:** Certo. **Justificativa:** Taxa só pode ser aplicada nos serviços para os quais foi criada, salvo as de poder de polícia.
 
@@ -772,15 +891,24 @@ Art. 125. Compete ao Distrito Federal instituir os seguintes tributos:
 
 **Art. 150 · CF**
 
-Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
-  - I - exigir ou aumentar tributo sem lei que o estabeleça;
-  - II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
-  - III - cobrar tributos:
-  - a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;
-  - b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou; (Vide Emenda Constitucional nº 3, de 1993)
-  - c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
-  - IV - utilizar tributo com efeito de confisco;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 150.** Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao ==Distrito Federal== e aos Municípios:
+
+I - exigir ou aumentar tributo sem lei que o estabeleça;
+
+II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
+
+III - cobrar tributos:
+
+a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;
+
+b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou; (Vide Emenda Constitucional nº 3, de 1993)
+
+c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+IV - utilizar tributo com efeito de confisco;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** A vedação de instituir impostos sobre patrimônio, renda ou serviços de templos de qualquer culto e de partidos políticos alcança qualquer patrimônio, renda e serviço dessas entidades, ainda que não relacionados com suas finalidades essenciais. **Gabarito:** Errado. **Justificativa:** A imunidade de templos e partidos alcança patrimônio, renda e serviços relacionados com as finalidades essenciais, e não qualquer um.
 
@@ -788,10 +916,14 @@ Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é veda
 
 **Art. 131 · LODF**
 
-Art. 131. As isenções, anistias, remissões, benefícios e incentivos fiscais que envolvam matéria tributária e previdenciária, inclusive as que sejam objeto de convênios celebrados entre o Distrito Federal e a União, Estados e Municípios, observarão o seguinte:
-  - I - só poderão ser concedidos ou revogados por meio de lei específica, aprovada por dois terços dos membros da Câmara Legislativa, obedecidos os limites de prazo e valor;
-  - II – não serão concedidos no último exercício de cada legislatura, salvo os benefícios fiscais relativos ao imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, deliberados na forma do inciso VII do § 5º do art. 135, e no caso de calamidade pública, nos termos da lei. (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 38 de 10/04/2002)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 131.** As ==isenções==, anistias, remissões, benefícios e incentivos fiscais que envolvam matéria tributária e previdenciária, inclusive as que sejam objeto de convênios celebrados entre o ==Distrito Federal== e a União, Estados e Municípios, observarão o seguinte:
+
+I - só poderão ser concedidos ou revogados por meio de lei específica, aprovada por dois terços dos membros da Câmara Legislativa, obedecidos os limites de prazo e valor;
+
+II – não serão concedidos no último exercício de cada legislatura, salvo os benefícios fiscais relativos ao imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, deliberados na forma do inciso VII do § 5º do art. 135, e no caso de calamidade pública, nos termos da lei. (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 38 de 10/04/2002)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** As isenções, anistias, remissões, benefícios e incentivos fiscais só poderão ser concedidos ou revogados por meio de lei específica aprovada pela maioria absoluta dos membros da Câmara Legislativa, obedecidos os limites de prazo e valor. **Gabarito:** Errado. **Justificativa:** Benefícios fiscais exigem lei específica, mas sem exigência de maioria absoluta nem limites de prazo e valor no texto apontado.
 
@@ -799,23 +931,35 @@ Art. 131. As isenções, anistias, remissões, benefícios e incentivos fiscais 
 
 **Art. 145 · CF**
 
-Art. 145. A União, os Estados, o Distrito Federal e os Municípios poderão instituir os seguintes tributos:
-  - I - impostos;
-  - II - taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição;
-  - III - contribuição de melhoria, decorrente de obras públicas.
-  - § 1º Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte.
-  - § 2º As taxas não poderão ter base de cálculo própria de impostos.
-  - § 3º O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente. (Incluído pela Emenda Constitucional nº 132, de 2023)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 145.** A União, os Estados, o ==Distrito Federal== e os Municípios poderão instituir os seguintes tributos:
+
+I - impostos;
+
+II - ==taxas==, em razão do exercício do ==poder de polícia== ou pela utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição;
+
+III - ==contribuição de melhoria==, decorrente de obras públicas.
+
+§ 1º Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte.
+
+§ 2º As ==taxas== não poderão ter base de cálculo própria de impostos.
+
+§ 3º O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** As taxas instituídas pelo Distrito Federal podem ter base de cálculo própria de impostos, desde que seus fatos geradores sejam específicos e divisíveis. **Gabarito:** Errado. **Justificativa:** Taxa não pode ter base de cálculo própria de impostos, e não admitida mesmo com fato gerador específico e divisível.
 
 **Art. 149 · CF**
 
-Art. 149. Compete exclusivamente à União instituir contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas, observado o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às contribuições a que alude o dispositivo.
-  - § 1º A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões.
-  - § 1º-A. Quando houver déficit atuarial, a contribuição ordinária dos aposentados e pensionistas poderá incidir sobre o valor dos proventos de aposentadoria e de pensões que supere o salário-mínimo.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 149.** Compete exclusivamente à União instituir contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas, observado o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às contribuições a que alude o dispositivo.
+
+§ 1º A União, os Estados, o ==Distrito Federal== e os Municípios instituirão, por meio de lei, contribuições para custeio de ==regime próprio== de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões.
+
+§ 1º-A. Quando houver déficit atuarial, a contribuição ordinária dos aposentados e pensionistas poderá incidir sobre o valor dos proventos de aposentadoria e de pensões que supere o salário-mínimo.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** A cobrança da contribuição para o custeio do serviço de iluminação pública na fatura de consumo de energia elétrica é obrigatória. **Gabarito:** Errado. **Justificativa:** A cobrança da contribuição de iluminação pública na fatura de energia é facultativa, e não obrigatória.
 
@@ -869,14 +1013,22 @@ A lei complementar é aprovada por maioria absoluta, e a lei ordinária, por mai
 
 **Art. 146 · CF**
 
-Art. 146. Cabe à lei complementar:
-  - I - dispor sobre conflitos de competência, em matéria tributária, entre a União, os Estados, o Distrito Federal e os Municípios;
-  - II - regular as limitações constitucionais ao poder de tributar;
-  - III - estabelecer normas gerais em matéria de legislação tributária, especialmente sobre:
-  - a) definição de tributos e de suas espécies, bem como, em relação aos impostos discriminados nesta Constituição, a dos respectivos fatos geradores, bases de cálculo e contribuintes;
-  - b) obrigação, lançamento, crédito, prescrição e decadência tributários;
-  - c) adequado tratamento tributário ao ato cooperativo praticado pelas sociedades cooperativas, inclusive em relação aos tributos previstos nos arts. 156-A e 195, V; (Redação dada pela Emenda Constitucional nº 132, de 2023)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 146.** Cabe à ==lei complementar==:
+
+I - dispor sobre ==conflitos de competência==, em matéria tributária, entre a União, os Estados, o Distrito Federal e os Municípios;
+
+II - regular as limitações constitucionais ao poder de tributar;
+
+III - estabelecer normas gerais em matéria de legislação tributária, especialmente sobre:
+
+a) definição de tributos e de suas espécies, bem como, em relação aos impostos discriminados nesta Constituição, a dos respectivos fatos geradores, bases de cálculo e contribuintes;
+
+b) obrigação, lançamento, crédito, prescrição e decadência tributários;
+
+c) adequado tratamento tributário ao ato cooperativo praticado pelas sociedades cooperativas, inclusive em relação aos tributos previstos nos arts. 156-A e 195, V; (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** Cabe à lei ordinária, e não à lei complementar, estabelecer normas gerais em matéria de legislação tributária, especialmente sobre obrigação, lançamento, crédito, prescrição e decadência tributários. **Gabarito:** Errado. **Justificativa:** Normas gerais em matéria tributária exigem lei complementar, e não lei ordinária.
 
@@ -884,15 +1036,24 @@ Art. 146. Cabe à lei complementar:
 
 **Art. 59 · CF**
 
-Art. 59. O processo legislativo compreende a elaboração de:
-  - I - emendas à Constituição;
-  - II - leis complementares;
-  - III - leis ordinárias;
-  - IV - leis delegadas;
-  - V - medidas provisórias;
-  - VI - decretos legislativos;
-  - VII - resoluções.
-  - Parágrafo único. Lei complementar disporá sobre a elaboração, redação, alteração e consolidação das leis.
+**Art. 59.** O ==processo legislativo== compreende a elaboração de:
+
+I - emendas à Constituição;
+
+II - leis complementares;
+
+III - leis ordinárias;
+
+IV - leis delegadas;
+
+V - medidas provisórias;
+
+VI - decretos legislativos;
+
+VII - resoluções.
+
+Parágrafo único. ==Lei complementar== disporá sobre a elaboração, redação, alteração e consolidação das leis.
+
 
 > **Como já foi cobrado (questão inédita):** A lei complementar disporá sobre a elaboração, redação, alteração e consolidação das leis, e as leis complementares são aprovadas por maioria absoluta. **Gabarito:** Certo. **Justificativa:** Lei complementar dispõe sobre elaboração e consolidação das leis e exige maioria absoluta.
 
@@ -902,10 +1063,14 @@ Art. 59. O processo legislativo compreende a elaboração de:
 
 **Art. 148 · CF**
 
-Art. 148. A União, mediante lei complementar, poderá instituir empréstimos compulsórios:
-  - I - para atender a despesas extraordinárias, decorrentes de calamidade pública, de guerra externa ou sua iminência;
-  - II - no caso de investimento público de caráter urgente e de relevante interesse nacional, observado o disposto no art. 150, III, "b".
-  - Parágrafo único. A aplicação dos recursos provenientes de empréstimo compulsório será vinculada à despesa que fundamentou sua instituição.
+**Art. 148.** A União, mediante ==lei complementar==, poderá instituir ==empréstimos compulsórios==:
+
+I - para atender a despesas extraordinárias, decorrentes de ==calamidade pública==, de ==guerra externa== ou sua iminência;
+
+II - no caso de investimento público de caráter urgente e de relevante interesse nacional, observado o disposto no art. 150, III, "b".
+
+Parágrafo único. A aplicação dos recursos provenientes de empréstimo compulsório será vinculada à despesa que fundamentou sua instituição.
+
 
 > **Como já foi cobrado (questão inédita):** A União poderá instituir empréstimos compulsórios mediante lei ordinária, para atender a despesas extraordinárias decorrentes de calamidade pública, de guerra externa ou sua iminência, sendo os recursos obtidos vinculados à despesa que fundamentou a instituição. **Gabarito:** Errado. **Justificativa:** Empréstimo compulsório exige lei complementar, e não lei ordinária; guerra externa ou sua iminência e calamidade são hipóteses válidas.
 
@@ -913,7 +1078,8 @@ Art. 148. A União, mediante lei complementar, poderá instituir empréstimos co
 
 **Art. 69 · CF**
 
-Art. 69. As leis complementares serão aprovadas por maioria absoluta.
+**Art. 69.** As leis complementares serão aprovadas por ==maioria absoluta==.
+
 
 > **Como já foi cobrado (questão inédita):** As leis complementares serão aprovadas por maioria absoluta. **Gabarito:** Certo. **Justificativa:** Lei complementar é aprovada por maioria absoluta, e a ordinária, por maioria simples.
 
@@ -966,15 +1132,24 @@ A lei ordinária é espécie do processo legislativo. A elaboração, redação,
 
 **Art. 150 · CF**
 
-Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
-  - I - exigir ou aumentar tributo sem lei que o estabeleça;
-  - II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
-  - III - cobrar tributos:
-  - a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;
-  - b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou; (Vide Emenda Constitucional nº 3, de 1993)
-  - c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
-  - IV - utilizar tributo com efeito de confisco;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 150.** Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
+
+I - exigir ou aumentar tributo sem lei que o estabeleça;
+
+II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
+
+III - cobrar tributos:
+
+a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;
+
+b) no ==mesmo exercício financeiro== em que haja sido publicada a lei que os instituiu ou aumentou; (Vide Emenda Constitucional nº 3, de 1993)
+
+c) antes de decorridos ==noventa dias== da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+IV - utilizar tributo com efeito de confisco;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** É vedado à União, aos Estados, ao Distrito Federal e aos Municípios exigir ou aumentar tributo sem lei que o estabeleça, o que consagra o princípio da legalidade tributária. **Gabarito:** Certo. **Justificativa:** Exigir ou aumentar tributo sem lei que o estabeleça é vedado, o que consagra a legalidade tributária.
 
@@ -984,14 +1159,22 @@ Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é veda
 
 **Art. 61 · CF**
 
-Art. 61. A iniciativa das leis complementares e ordinárias cabe a qualquer membro ou Comissão da Câmara dos Deputados, do Senado Federal ou do Congresso Nacional, ao Presidente da República, ao Supremo Tribunal Federal, aos Tribunais Superiores, ao Procurador-Geral da República e aos cidadãos, na forma e nos casos previstos nesta Constituição.
-  - § 1º São de iniciativa privativa do Presidente da República as leis que:
-  - I - fixem ou modifiquem os efetivos das Forças Armadas;
-  - II - disponham sobre:
-  - a) criação de cargos, funções ou empregos públicos na administração direta e autárquica ou aumento de sua remuneração;
-  - b) organização administrativa e judiciária, matéria tributária e orçamentária, serviços públicos e pessoal da administração dos Territórios;
-  - c) servidores públicos da União e Territórios, seu regime jurídico, provimento de cargos, estabilidade e aposentadoria; (Redação dada pela Emenda Constitucional nº 18, de 1998)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 61.** A iniciativa das leis complementares e ordinárias cabe a qualquer membro ou Comissão da Câmara dos Deputados, do Senado Federal ou do Congresso Nacional, ao ==Presidente da República==, ao Supremo Tribunal Federal, aos Tribunais Superiores, ao ==Procurador-Geral da República== e aos ==cidadãos==, na forma e nos casos previstos nesta Constituição.
+
+§ 1º São de iniciativa privativa do ==Presidente da República== as leis que:
+
+I - fixem ou modifiquem os efetivos das Forças Armadas;
+
+II - disponham sobre:
+
+a) criação de cargos, funções ou empregos públicos na administração direta e autárquica ou aumento de sua remuneração;
+
+b) organização administrativa e judiciária, matéria tributária e orçamentária, serviços públicos e pessoal da administração dos Territórios;
+
+c) servidores públicos da União e Territórios, seu regime jurídico, provimento de cargos, estabilidade e aposentadoria; (Redação dada pela Emenda Constitucional nº 18, de 1998)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** Lei ordinária que disponha sobre a criação de cargos, funções ou empregos públicos na administração direta e autárquica da União é de iniciativa privativa do Presidente da República. **Gabarito:** Certo. **Justificativa:** Criação de cargos, funções ou empregos na administração direta e autárquica da União é de iniciativa privativa do Presidente da República.
 
@@ -1001,15 +1184,24 @@ Art. 61. A iniciativa das leis complementares e ordinárias cabe a qualquer memb
 
 **Art. 59 · CF**
 
-Art. 59. O processo legislativo compreende a elaboração de:
-  - I - emendas à Constituição;
-  - II - leis complementares;
-  - III - leis ordinárias;
-  - IV - leis delegadas;
-  - V - medidas provisórias;
-  - VI - decretos legislativos;
-  - VII - resoluções.
-  - Parágrafo único. Lei complementar disporá sobre a elaboração, redação, alteração e consolidação das leis.
+**Art. 59.** O processo legislativo compreende a elaboração de:
+
+I - emendas à Constituição;
+
+II - leis complementares;
+
+III - leis ordinárias;
+
+IV - leis delegadas;
+
+V - medidas provisórias;
+
+VI - decretos legislativos;
+
+VII - resoluções.
+
+Parágrafo único. Lei complementar disporá sobre a elaboração, redação, alteração e consolidação das leis.
+
 
 > **Como já foi cobrado (questão inédita):** Cabe a lei ordinária, e não a lei complementar, dispor sobre a elaboração, redação, alteração e consolidação das leis. **Gabarito:** Errado. **Justificativa:** A elaboração, redação, alteração e consolidação das leis dependem de lei complementar, e não lei ordinária.
 
@@ -1069,13 +1261,20 @@ As leis delegadas integram o processo legislativo ao lado das emendas, leis comp
 
 **Art. 68 · CF**
 
-Art. 68. As leis delegadas serão elaboradas pelo Presidente da República, que deverá solicitar a delegação ao Congresso Nacional.
-  - § 1º Não serão objeto de delegação os atos de competência exclusiva do Congresso Nacional, os de competência privativa da Câmara dos Deputados ou do Senado Federal, a matéria reservada à lei complementar, nem a legislação sobre:
-  - I - organização do Poder Judiciário e do Ministério Público, a carreira e a garantia de seus membros;
-  - II - nacionalidade, cidadania, direitos individuais, políticos e eleitorais;
-  - III - planos plurianuais, diretrizes orçamentárias e orçamentos.
-  - § 2º A delegação ao Presidente da República terá a forma de resolução do Congresso Nacional, que especificará seu conteúdo e os termos de seu exercício.
-  - § 3º Se a resolução determinar a apreciação do projeto pelo Congresso Nacional, este a fará em votação única, vedada qualquer emenda.
+**Art. 68.** As ==leis delegadas== serão elaboradas pelo ==Presidente da República==, que deverá solicitar a delegação ao ==Congresso Nacional==.
+
+§ 1º Não serão objeto de delegação os atos de competência exclusiva do ==Congresso Nacional==, os de competência privativa da Câmara dos Deputados ou do Senado Federal, a matéria reservada à ==lei complementar==, nem a legislação sobre:
+
+I - organização do Poder Judiciário e do Ministério Público, a carreira e a garantia de seus membros;
+
+II - nacionalidade, cidadania, direitos individuais, políticos e eleitorais;
+
+III - planos plurianuais, diretrizes orçamentárias e orçamentos.
+
+§ 2º A delegação ao ==Presidente da República== terá a forma de resolução do ==Congresso Nacional==, que especificará seu conteúdo e os ==termos de seu exercício==.
+
+§ 3º Se a resolução determinar a apreciação do projeto pelo ==Congresso Nacional==, este a fará em ==votação única==, vedada qualquer emenda.
+
 
 > **Como já foi cobrado (questão inédita):** As leis delegadas são elaboradas pelo Presidente da República, que deve solicitar a delegação ao Congresso Nacional. **Gabarito:** Certo. **Justificativa:** A lei delegada é elaborada pelo Presidente da República, que deve solicitar a delegação ao Congresso Nacional.
 
@@ -1085,15 +1284,24 @@ Art. 68. As leis delegadas serão elaboradas pelo Presidente da República, que 
 
 **Art. 59 · CF**
 
-Art. 59. O processo legislativo compreende a elaboração de:
-  - I - emendas à Constituição;
-  - II - leis complementares;
-  - III - leis ordinárias;
-  - IV - leis delegadas;
-  - V - medidas provisórias;
-  - VI - decretos legislativos;
-  - VII - resoluções.
-  - Parágrafo único. Lei complementar disporá sobre a elaboração, redação, alteração e consolidação das leis.
+**Art. 59.** O processo legislativo compreende a elaboração de:
+
+I - emendas à Constituição;
+
+II - leis complementares;
+
+III - leis ordinárias;
+
+IV - ==leis delegadas==;
+
+V - medidas provisórias;
+
+VI - decretos legislativos;
+
+VII - resoluções.
+
+Parágrafo único. ==Lei complementar== disporá sobre a elaboração, redação, alteração e consolidação das leis.
+
 
 > **Como já foi cobrado (questão inédita):** As leis delegadas integram o rol de espécies normativas que compõem o processo legislativo, ao lado das emendas à Constituição, das leis complementares, das leis ordinárias, das medidas provisórias, dos decretos legislativos e das resoluções. **Gabarito:** Certo. **Justificativa:** As leis delegadas integram o processo legislativo ao lado de emendas, leis complementares, ordinárias, medidas provisórias, decretos legislativos e resoluções.
 
@@ -1153,14 +1361,22 @@ Em caso de relevância e urgência, o Presidente da República adota medidas pro
 
 **Art. 62 · CF**
 
-Art. 62. Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional. (Redação dada pela Emenda Constitucional nº 32, de 2001)
-  - § 1º É vedada a edição de medidas provisórias sobre matéria: (Incluído pela Emenda Constitucional nº 32, de 2001)
-  - I - relativa a: (Incluído pela Emenda Constitucional nº 32, de 2001)
-  - a) nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral; (Incluído pela Emenda Constitucional nº 32, de 2001)
-  - b) direito penal, processual penal e processual civil; (Incluído pela Emenda Constitucional nº 32, de 2001)
-  - c) organização do Poder Judiciário e do Ministério Público, a carreira e a garantia de seus membros; (Incluído pela Emenda Constitucional nº 32, de 2001)
-  - d) planos plurianuais, diretrizes orçamentárias, orçamento e créditos adicionais e suplementares, ressalvado o previsto no art. 167, § 3º; (Incluído pela Emenda Constitucional nº 32, de 2001)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 62.** Em caso de ==relevância e urgência==, o Presidente da República poderá adotar ==medidas provisórias==, com ==força de lei==, devendo submetê-las ==de imediato== ao Congresso Nacional. (Redação dada pela Emenda Constitucional nº 32, de 2001)
+
+§ 1º É vedada a edição de ==medidas provisórias== sobre matéria: (Incluído pela Emenda Constitucional nº 32, de 2001)
+
+I - relativa a: (Incluído pela Emenda Constitucional nº 32, de 2001)
+
+a) nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral; (Incluído pela Emenda Constitucional nº 32, de 2001)
+
+b) ==direito penal==, processual penal e processual civil; (Incluído pela Emenda Constitucional nº 32, de 2001)
+
+c) organização do Poder Judiciário e do Ministério Público, a carreira e a garantia de seus membros; (Incluído pela Emenda Constitucional nº 32, de 2001)
+
+d) planos plurianuais, diretrizes orçamentárias, orçamento e créditos adicionais e suplementares, ressalvado o previsto no art. 167, § 3º; (Incluído pela Emenda Constitucional nº 32, de 2001)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** O prazo de vigência da medida provisória conta-se da data de sua publicação e fica suspenso durante os períodos de recesso do Congresso Nacional. **Gabarito:** Certo. **Justificativa:** O prazo da MP conta-se da publicação e fica suspenso durante o recesso do Congresso Nacional.
 
@@ -1207,15 +1423,24 @@ Os tratados e convenções internacionais revogam ou modificam a legislação tr
 
 **Art. 5 · CF**
 
-Art. 5º Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos termos seguintes:
-  - I - homens e mulheres são iguais em direitos e obrigações, nos termos desta Constituição;
-  - II - ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei;
-  - III - ninguém será submetido a tortura nem a tratamento desumano ou degradante;
-  - IV - é livre a manifestação do pensamento, sendo vedado o anonimato;
-  - V - é assegurado o direito de resposta, proporcional ao agravo, além da indenização por dano material, moral ou à imagem;
-  - VI - é inviolável a liberdade de consciência e de crença, sendo assegurado o livre exercício dos cultos religiosos e garantida, na forma da lei, a proteção aos locais de culto e a suas liturgias;
-  - VII - é assegurada, nos termos da lei, a prestação de assistência religiosa nas entidades civis e militares de internação coletiva;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 5º** Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos termos seguintes:
+
+I - homens e mulheres são iguais em direitos e obrigações, nos termos desta Constituição;
+
+II - ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei;
+
+III - ninguém será submetido a tortura nem a tratamento desumano ou degradante;
+
+IV - é livre a manifestação do pensamento, sendo vedado o anonimato;
+
+V - é assegurado o direito de resposta, proporcional ao agravo, além da indenização por dano material, moral ou à imagem;
+
+VI - é inviolável a liberdade de consciência e de crença, sendo assegurado o livre exercício dos cultos religiosos e garantida, na forma da lei, a proteção aos locais de culto e a suas liturgias;
+
+VII - é assegurada, nos termos da lei, a prestação de assistência religiosa nas entidades civis e militares de internação coletiva;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** As normas definidoras dos direitos e garantias fundamentais dependem sempre de regulamentação posterior para ter aplicação. **Gabarito:** Errado. **Justificativa:** Normas definidoras de direitos e garantias fundamentais têm aplicação imediata e não dependem sempre de regulamentação posterior.
 
@@ -1225,7 +1450,8 @@ Art. 5º Todos são iguais perante a lei, sem distinção de qualquer natureza, 
 
 **Art. 98 · CTN**
 
-Art. 98. Os tratados e as convenções internacionais revogam ou modificam a legislação tributária interna, e serão observados pela que lhes sobrevenha.
+**Art. 98.** Os tratados e as convenções internacionais revogam ou modificam a ==legislação tributária interna==, e serão observados pela que lhes ==sobrevenha==.
+
 
 > **Como já foi cobrado (questão inédita):** A legislação tributária interna posterior à celebração de um tratado internacional pode afastar suas disposições, não estando obrigada a observá-lo. **Gabarito:** Errado. **Justificativa:** A legislação interna posterior deve observar o tratado, e não pode afastar suas disposições.
 
@@ -1280,19 +1506,32 @@ Expedir decretos e regulamentos para a fiel execução das leis, além de sancio
 
 **Art. 84 · CF**
 
-Art. 84. Compete privativamente ao Presidente da República:
-  - I - nomear e exonerar os Ministros de Estado;
-  - II - exercer, com o auxílio dos Ministros de Estado, a direção superior da administração federal;
-  - III - iniciar o processo legislativo, na forma e nos casos previstos nesta Constituição;
-  - IV - sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua fiel execução;
-  - V - vetar projetos de lei, total ou parcialmente;
-  - VI - dispor, mediante decreto, sobre: (Redação dada pela Emenda Constitucional nº 32, de 2001)
-  - a) organização e funcionamento da administração federal, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos; (Incluída pela Emenda Constitucional nº 32, de 2001)
-  - b) extinção de funções ou cargos públicos, quando vagos; (Incluída pela Emenda Constitucional nº 32, de 2001)
-  - VII - manter relações com Estados estrangeiros e acreditar seus representantes diplomáticos;
-  - VIII - celebrar tratados, convenções e atos internacionais, sujeitos a referendo do Congresso Nacional;
-  - IX - decretar o estado de defesa e o estado de sítio;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 84.** Compete privativamente ao Presidente da República:
+
+I - nomear e exonerar os ==Ministros de Estado==;
+
+II - exercer, com o auxílio dos ==Ministros de Estado==, a direção superior da administração federal;
+
+III - iniciar o processo legislativo, na forma e nos casos previstos nesta Constituição;
+
+IV - sancionar, promulgar e fazer publicar as leis, bem como expedir ==decretos== e regulamentos para sua fiel execução;
+
+V - vetar projetos de lei, total ou parcialmente;
+
+VI - dispor, mediante ==decreto==, sobre: (Redação dada pela Emenda Constitucional nº 32, de 2001)
+
+a) organização e funcionamento da administração federal, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos; (Incluída pela Emenda Constitucional nº 32, de 2001)
+
+b) extinção de funções ou cargos públicos, quando vagos; (Incluída pela Emenda Constitucional nº 32, de 2001)
+
+VII - manter relações com Estados estrangeiros e acreditar seus representantes diplomáticos;
+
+VIII - celebrar tratados, convenções e atos internacionais, sujeitos a referendo do Congresso Nacional;
+
+IX - decretar o estado de defesa e o estado de sítio;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** Mediante decreto, o Presidente da República pode dispor sobre a extinção de funções ou cargos públicos, quando vagos. **Gabarito:** Certo. **Justificativa:** O Presidente pode, por decreto, extinguir funções ou cargos públicos quando estiverem vagos.
 
@@ -1302,22 +1541,38 @@ Art. 84. Compete privativamente ao Presidente da República:
 
 **Art. 153 · CF**
 
-Art. 153. Compete à União instituir impostos sobre: (Texto atualizado em 26/10/2026, base Normas.leg.br)
-  - I - importação de produtos estrangeiros;
-  - II - exportação, para o exterior, de produtos nacionais ou nacionalizados;
-  - III - renda e proventos de qualquer natureza;
-  - IV - produtos industrializados;
-  - V - operações de crédito, câmbio e seguro, ou relativas a títulos ou valores mobiliários;
-  - VI - propriedade territorial rural;
-  - VII - grandes fortunas, nos termos de lei complementar.
-  - VIII - produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023)
-  - § 1º É facultado ao Poder Executivo, atendidas as condições e os limites estabelecidos em lei, alterar as alíquotas dos impostos enumerados nos incisos I, II, IV e V.
-  - § 2º O imposto previsto no inciso III:
-  - I - será informado pelos critérios da generalidade, da universalidade e da progressividade, na forma da lei;
-  - II - (Revogado)
-  - § 3º O imposto previsto no inciso IV:
-  - I - será seletivo, em função da essencialidade do produto;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 153.** Compete à União instituir impostos sobre: (Texto atualizado em 26/10/2026, base Normas.leg.br)
+
+I - importação de produtos estrangeiros;
+
+II - exportação, para o exterior, de produtos nacionais ou nacionalizados;
+
+III - renda e proventos de qualquer natureza;
+
+IV - produtos industrializados;
+
+V - operações de crédito, câmbio e seguro, ou relativas a títulos ou valores mobiliários;
+
+VI - propriedade territorial rural;
+
+VII - grandes fortunas, nos termos de lei complementar.
+
+VIII - produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 1º É facultado ao Poder Executivo, atendidas as condições e os limites estabelecidos em lei, ==alterar as alíquotas== dos impostos enumerados nos incisos I, II, IV e V.
+
+§ 2º O imposto previsto no inciso III:
+
+I - será informado pelos critérios da generalidade, da universalidade e da progressividade, na forma da lei;
+
+II - (Revogado)
+
+§ 3º O imposto previsto no inciso IV:
+
+I - será seletivo, em função da essencialidade do produto;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** É facultado ao Poder Executivo, independentemente de condições e limites fixados em lei, alterar as alíquotas do imposto sobre a renda e proventos de qualquer natureza. **Gabarito:** Errado. **Justificativa:** O imposto sobre a renda não integra o rol de alíquotas alteráveis pelo Executivo, e a alteração independe de lei não é admitida.
 
@@ -1370,11 +1625,16 @@ As resoluções tratadas aqui são atos de competência privativa do Senado Fede
 
 **Art. 52 · CF**
 
-Art. 52. Compete privativamente ao Senado Federal:
-  - I - processar e julgar o Presidente e o Vice-Presidente da República nos crimes de responsabilidade, bem como os Ministros de Estado e os Comandantes da Marinha, do Exército e da Aeronáutica nos crimes da mesma natureza conexos com aqueles; (Redação dada pela Emenda Constitucional nº 23, de 1999)
-  - II - processar e julgar os Ministros do Supremo Tribunal Federal, os membros do Conselho Nacional de Justiça e do Conselho Nacional do Ministério Público, o Procurador-Geral da República e o Advogado-Geral da União nos crimes de responsabilidade;
-  - II - processar e julgar os Ministros do Supremo Tribunal Federal, o Procurador-Geral da República e o Advogado-Geral da União nos crimes de responsabilidade; II processar e julgar os Ministros do Supremo Tribunal Federal, os membros do Conselho Nacional de Justiça e do Conselho Nacional do Ministério Público, o Procurador-Geral da República e o Advogado-Geral da União nos crimes de responsabilidade; (Redação dada pela Emenda Constitucional nº 45, de 2004)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 52.** Compete privativamente ao ==Senado Federal==:
+
+I - processar e julgar o Presidente e o Vice-Presidente da República nos ==crimes de responsabilidade==, bem como os Ministros de Estado e os ==Comandantes da Marinha==, do Exército e da Aeronáutica nos crimes da mesma natureza ==conexos== com aqueles; (Redação dada pela Emenda Constitucional nº 23, de 1999)
+
+II - processar e julgar os Ministros do ==Supremo Tribunal Federal==, os membros do ==Conselho Nacional de Justiça== e do Conselho Nacional do Ministério Público, o ==Procurador-Geral da República== e o Advogado-Geral da União nos ==crimes de responsabilidade==;
+
+II - processar e julgar os Ministros do ==Supremo Tribunal Federal==, o ==Procurador-Geral da República== e o Advogado-Geral da União nos ==crimes de responsabilidade==; II processar e julgar os Ministros do ==Supremo Tribunal Federal==, os membros do ==Conselho Nacional de Justiça== e do Conselho Nacional do Ministério Público, o ==Procurador-Geral da República== e o Advogado-Geral da União nos ==crimes de responsabilidade==; (Redação dada pela Emenda Constitucional nº 45, de 2004)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** A escolha do Presidente e dos diretores do banco central deve ser aprovada previamente pelo Senado Federal, por voto secreto, após arguição em sessão secreta. **Gabarito:** Errado. **Justificativa:** A escolha do presidente e dos diretores do banco central exige aprovação prévia do Senado por voto secreto, após arguição pública, e não sessão secreta.
 
@@ -1434,15 +1694,24 @@ O decreto legislativo é o instrumento pelo qual o Congresso Nacional exerce com
 
 **Art. 49 · CF**
 
-Art. 49. É da competência exclusiva do Congresso Nacional:
-  - I - resolver definitivamente sobre tratados, acordos ou atos internacionais que acarretem encargos ou compromissos gravosos ao patrimônio nacional;
-  - II - autorizar o Presidente da República a declarar guerra, a celebrar a paz, a permitir que forças estrangeiras transitem pelo território nacional ou nele permaneçam temporariamente, ressalvados os casos previstos em lei complementar;
-  - III - autorizar o Presidente e o Vice-Presidente da República a se ausentarem do País, quando a ausência exceder a quinze dias;
-  - IV - aprovar o estado de defesa e a intervenção federal, autorizar o estado de sítio, ou suspender qualquer uma dessas medidas;
-  - V - sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa;
-  - VI - mudar temporariamente sua sede;
-  - VII - fixar idêntico subsídio para os Deputados Federais e os Senadores, observado o que dispõem os arts. 37, XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I; (Redação dada pela Emenda Constitucional nº 19, de 1998)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 49.** É da competência exclusiva do ==Congresso Nacional==:
+
+I - resolver definitivamente sobre ==tratados==, acordos ou atos internacionais que acarretem ==encargos ou compromissos gravosos== ao ==patrimônio nacional==;
+
+II - autorizar o Presidente da República a declarar guerra, a celebrar a paz, a permitir que ==forças estrangeiras== ==transitem pelo território nacional== ou nele permaneçam temporariamente, ==ressalvados== os casos previstos em lei complementar;
+
+III - autorizar o Presidente e o Vice-Presidente da República a se ausentarem do País, quando a ausência exceder a quinze dias;
+
+IV - aprovar o estado de defesa e a intervenção federal, autorizar o estado de sítio, ou suspender qualquer uma dessas medidas;
+
+V - sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa;
+
+VI - mudar temporariamente sua sede;
+
+VII - fixar idêntico subsídio para os Deputados Federais e os Senadores, observado o que dispõem os arts. 37, XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I; (Redação dada pela Emenda Constitucional nº 19, de 1998)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** Cabe ao Congresso Nacional aprovar o estado de defesa e a intervenção federal, autorizar o estado de sítio e suspender qualquer uma dessas medidas. **Gabarito:** Certo. **Justificativa:** Cabe ao Congresso aprovar estado de defesa e intervenção federal, autorizar o estado de sítio e suspender essas medidas, por decreto legislativo.
 
@@ -1452,35 +1721,54 @@ Art. 49. É da competência exclusiva do Congresso Nacional:
 
 **Art. 83 · CF**
 
-Art. 83. O Presidente e o Vice-Presidente da República não poderão, sem licença do Congresso Nacional, ausentar-se do País por período superior a quinze dias, sob pena de perda do cargo.
+**Art. 83.** O Presidente e o Vice-Presidente da República não poderão, sem licença do ==Congresso Nacional==, ausentar-se do País por período superior a quinze dias, sob pena de perda do cargo.
+
 
 > **Como já foi cobrado (questão inédita):** A autorização do Congresso Nacional para que o Presidente e o Vice-Presidente da República se ausentem do País é exigida sempre que a ausência ocorrer, independentemente de sua duração. **Gabarito:** Errado. **Justificativa:** A autorização do Congresso para ausência do País do Presidente e do Vice só é exigida quando a ausência passar de quinze dias, independentemente da duração não.
 
 **Art. 73 · CF**
 
-Art. 73. O Tribunal de Contas da União, integrado por nove Ministros, tem sede no Distrito Federal, quadro próprio de pessoal e jurisdição em todo o território nacional, exercendo, no que couber, as atribuições previstas no art. 96.
-  - § 1º Os Ministros do Tribunal de Contas da União serão nomeados dentre brasileiros que satisfaçam os seguintes requisitos:
-  - I - mais de trinta e cinco e menos de setenta anos de idade; (Redação dada pela Emenda Constitucional nº 122, de 2022)
-  - II - idoneidade moral e reputação ilibada;
-  - III - notórios conhecimentos jurídicos, contábeis, econômicos e financeiros ou de administração pública;
-  - IV - mais de dez anos de exercício de função ou de efetiva atividade profissional que exija os conhecimentos mencionados no inciso anterior.
-  - § 2º Os Ministros do Tribunal de Contas da União serão escolhidos:
-  - I - um terço pelo Presidente da República, com aprovação do Senado Federal, sendo dois alternadamente dentre auditores e membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo Tribunal, segundo os critérios de antigüidade e merecimento;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 73.** O Tribunal de Contas da União, integrado por nove Ministros, tem sede no Distrito Federal, quadro próprio de pessoal e jurisdição em todo o território nacional, exercendo, no que couber, as atribuições previstas no art. 96.
+
+§ 1º Os Ministros do Tribunal de Contas da União serão nomeados dentre brasileiros que satisfaçam os seguintes requisitos:
+
+I - mais de trinta e cinco e menos de setenta anos de idade; (Redação dada pela Emenda Constitucional nº 122, de 2022)
+
+II - idoneidade moral e reputação ilibada;
+
+III - notórios conhecimentos jurídicos, contábeis, econômicos e financeiros ou de administração pública;
+
+IV - mais de dez anos de exercício de função ou de efetiva atividade profissional que exija os conhecimentos mencionados no inciso anterior.
+
+§ 2º Os Ministros do Tribunal de Contas da União serão escolhidos:
+
+I - um terço pelo Presidente da República, com aprovação do Senado Federal, sendo dois alternadamente dentre auditores e membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo Tribunal, segundo os critérios de antigüidade e merecimento;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** Compete ao Congresso Nacional escolher um terço dos membros do Tribunal de Contas da União. **Gabarito:** Errado. **Justificativa:** O Congresso Nacional escolhe dois terços dos membros do TCU, e não um terço; o outro terço é do Presidente, com aprovação do Senado.
 
 **Art. 59 · CF**
 
-Art. 59. O processo legislativo compreende a elaboração de:
-  - I - emendas à Constituição;
-  - II - leis complementares;
-  - III - leis ordinárias;
-  - IV - leis delegadas;
-  - V - medidas provisórias;
-  - VI - decretos legislativos;
-  - VII - resoluções.
-  - Parágrafo único. Lei complementar disporá sobre a elaboração, redação, alteração e consolidação das leis.
+**Art. 59.** O processo legislativo compreende a elaboração de:
+
+I - emendas à Constituição;
+
+II - leis complementares;
+
+III - leis ordinárias;
+
+IV - leis delegadas;
+
+V - medidas provisórias;
+
+VI - decretos legislativos;
+
+VII - resoluções.
+
+Parágrafo único. Lei complementar disporá sobre a elaboração, redação, alteração e consolidação das leis.
+
 
 > **Como já foi cobrado (questão inédita):** O processo legislativo compreende a elaboração de emendas à Constituição, leis complementares, leis ordinárias, leis delegadas, medidas provisórias, decretos legislativos e resoluções, cabendo a uma lei ordinária dispor sobre a elaboração, redação, alteração e consolidação das leis. **Gabarito:** Errado. **Justificativa:** A elaboração, redação, alteração e consolidação das leis é matéria de lei complementar, e não de lei ordinária.
 
@@ -1531,13 +1819,20 @@ Os convênios celebrados entre União, Estados, DF e Municípios são normas com
 
 **Art. 155 · CF**
 
-Art. 155. Compete aos Estados e ao Distrito Federal instituir impostos sobre: (Redação dada pela Emenda Constitucional nº 3, de 1993)
-  - I - transmissão causa mortis e doação, de quaisquer bens ou direitos; (Redação dada pela Emenda Constitucional nº 3, de 1993)
-  - II - operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior; (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
-  - III - propriedade de veículos automotores. (Redação dada pela Emenda Constitucional nº 3, de 1993)
-  - § 1º O imposto previsto no inciso I: (Redação dada pela Emenda Constitucional nº 3, de 1993)
-  - I - relativamente a bens imóveis e respectivos direitos, compete ao Estado da situação do bem, ou ao Distrito Federal;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 155.** Compete aos Estados e ao ==Distrito Federal== instituir impostos sobre: (Redação dada pela Emenda Constitucional nº 3, de 1993)
+
+I - transmissão causa mortis e doação, de quaisquer bens ou direitos; (Redação dada pela Emenda Constitucional nº 3, de 1993)
+
+II - operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior; (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+III - propriedade de veículos automotores. (Redação dada pela Emenda Constitucional nº 3, de 1993)
+
+§ 1º O imposto previsto no inciso I: (Redação dada pela Emenda Constitucional nº 3, de 1993)
+
+I - relativamente a bens imóveis e respectivos direitos, compete ao Estado da situação do bem, ou ao ==Distrito Federal==;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** Nas operações com lubrificantes e combustíveis derivados de petróleo, o imposto caberá ao Estado de origem da mercadoria, e não àquele onde ocorrer o consumo. **Gabarito:** Errado. **Justificativa:** Nas operações com lubrificantes e combustíveis derivados de petróleo, o imposto cabe ao Estado de consumo, e não ao Estado de origem.
 
@@ -1545,12 +1840,18 @@ Art. 155. Compete aos Estados e ao Distrito Federal instituir impostos sobre: (R
 
 **Art. 100 · CTN**
 
-Art. 100. São normas complementares das leis, dos tratados e das convenções internacionais e dos decretos:
-  - I - os atos normativos expedidos pelas autoridades administrativas;
-  - II - as decisões dos órgãos singulares ou coletivos de jurisdição administrativa, a que a lei atribua eficácia normativa;
-  - III - as práticas reiteradamente observadas pelas autoridades administrativas;
-  - IV - os convênios que entre si celebrem a União, os Estados, o Distrito Federal e os Municípios.
-  - Parágrafo único. A observância das normas referidas neste artigo exclui a imposição de penalidades, a cobrança de juros de mora e a atualização do valor monetário da base de cálculo do tributo.
+**Art. 100.** São ==normas complementares== das leis, dos tratados e das convenções internacionais e dos decretos:
+
+I - os atos normativos expedidos pelas autoridades administrativas;
+
+II - as decisões dos órgãos singulares ou coletivos de jurisdição administrativa, a que a lei atribua eficácia normativa;
+
+III - as práticas reiteradamente observadas pelas autoridades administrativas;
+
+IV - os ==convênios== que entre si celebrem a União, os Estados, o ==Distrito Federal== e os ==Municípios==.
+
+Parágrafo único. A observância das normas referidas neste artigo exclui a imposição de penalidades, a cobrança de juros de mora e a atualização do valor monetário da base de cálculo do tributo.
+
 
 > **Como já foi cobrado (questão inédita):** Os convênios que entre si celebrem a União, os Estados, o Distrito Federal e os Municípios são normas complementares das leis, dos tratados, das convenções internacionais e dos decretos. **Gabarito:** Certo. **Justificativa:** Convênios entre União, Estados, DF e Municípios são normas complementares das leis, tratados, convenções e decretos.
 
@@ -1605,12 +1906,18 @@ As normas complementares são: os atos normativos expedidos pelas autoridades ad
 
 **Art. 100 · CTN**
 
-Art. 100. São normas complementares das leis, dos tratados e das convenções internacionais e dos decretos:
-  - I - os atos normativos expedidos pelas autoridades administrativas;
-  - II - as decisões dos órgãos singulares ou coletivos de jurisdição administrativa, a que a lei atribua eficácia normativa;
-  - III - as práticas reiteradamente observadas pelas autoridades administrativas;
-  - IV - os convênios que entre si celebrem a União, os Estados, o Distrito Federal e os Municípios.
-  - Parágrafo único. A observância das normas referidas neste artigo exclui a imposição de penalidades, a cobrança de juros de mora e a atualização do valor monetário da base de cálculo do tributo.
+**Art. 100.** São ==normas complementares== das leis, dos tratados e das convenções internacionais e dos decretos:
+
+I - os ==atos normativos== expedidos pelas ==autoridades administrativas==;
+
+II - as ==decisões== dos órgãos singulares ou coletivos de ==jurisdição administrativa==, a que a lei atribua ==eficácia normativa==;
+
+III - as práticas reiteradamente observadas pelas ==autoridades administrativas==;
+
+IV - os convênios que entre si celebrem a União, os Estados, o Distrito Federal e os Municípios.
+
+Parágrafo único. A observância das normas referidas neste artigo exclui a imposição de ==penalidades==, a cobrança de ==juros de mora== e a atualização do valor monetário da base de cálculo do tributo.
+
 
 > **Como já foi cobrado (questão inédita):** Os atos normativos expedidos pelas autoridades administrativas constituem normas complementares das leis, dos tratados e das convenções internacionais e dos decretos. **Gabarito:** Certo. **Justificativa:** Atos normativos das autoridades administrativas são normas complementares das leis, tratados, convenções internacionais e decretos.
 
@@ -1672,12 +1979,18 @@ A vigência da legislação tributária define quando a norma passa a produzir e
 
 **Art. 106 · CTN**
 
-Art. 106. A lei aplica-se a ato ou fato pretérito:
-  - I - em qualquer caso, quando seja expressamente interpretativa, excluída a aplicação de penalidade à infração dos dispositivos interpretados;
-  - II - tratando-se de ato não definitivamente julgado:
-  - a) quando deixe de defini-lo como infração;
-  - b) quando deixe de tratá-lo como contrário a qualquer exigência de ação ou omissão, desde que não tenha sido fraudulento e não tenha implicado em falta de pagamento de tributo;
-  - c) quando lhe comine penalidade menos severa que a prevista na lei vigente ao tempo da sua prática.
+**Art. 106.** A lei aplica-se a ato ou fato pretérito:
+
+I - em qualquer caso, quando seja expressamente interpretativa, excluída a aplicação de penalidade à infração dos dispositivos interpretados;
+
+II - tratando-se de ato não definitivamente julgado:
+
+a) quando deixe de defini-lo como infração;
+
+b) quando deixe de tratá-lo como contrário a qualquer exigência de ação ou omissão, desde que não tenha sido fraudulento e não tenha implicado em falta de pagamento de tributo;
+
+c) quando lhe comine penalidade menos severa que a prevista na lei vigente ao tempo da sua prática.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Uma lei publicada em 2025 reduziu determinada multa por descumprimento de obrigação acessória. Diante da publicação e vigência da referida lei, determinado contribuinte, que havia sido autuado pelo descumprimento, em 2023, da mesma obrigação acessória, interpôs recurso administrativo tempestivo contra a autuação, a fim de buscar a extensão dos efeitos da benesse da nova lei à sua situação jurídica. Com base nessa situação hipotética, assinale a opção correta, a respeito da aplicação da nova lei ao processo administrativo em curso. - A) Somente se admitiria a retroação se a lei mais benéfica assim dispusesse, de forma expressa, no seu texto. - B) Aplica-se a lei de 2023, pois o fato gerador da multa ocorreu sob a vigência da lei anterior. - C) Em razão da superveniência da lei nova, seria possível a repetição de parte da multa, caso o contribuinte tivesse efetuado o pagamento. - D) Aplica **Gabarito:** D. **Justificativa:** Lei que reduz penalidade retroage a ato não definitivamente julgado, e não somente se expressa.
 
@@ -1687,10 +2000,14 @@ Art. 106. A lei aplica-se a ato ou fato pretérito:
 
 **Art. 103 · CTN**
 
-Art. 103. Salvo disposição em contrário, entram em vigor:
-  - I - os atos administrativos a que se refere o inciso I do art. 100, na data da sua publicação;
-  - II - as decisões a que se refere o inciso II do art. 100, quanto a seus efeitos normativos, 30 (trinta) dias após a data da sua publicação;
-  - III - os convênios a que se refere o inciso IV do art. 100, na data nêles prevista.
+**Art. 103.** Salvo disposição em contrário, entram em vigor:
+
+I - os atos administrativos a que se refere o inciso I do art. 100, na data da sua publicação;
+
+II - as decisões a que se refere o inciso II do art. 100, quanto a seus efeitos normativos, 30 (trinta) dias após a data da sua publicação;
+
+III - os convênios a que se refere o inciso IV do art. 100, na data nêles prevista.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Com relação à administração tributária e à vigência, aplicação, interpretação e integração da legislação tributária, julgue o seguinte item. Se não houver disposição legal em sentido contrário, um convênio em matéria tributária celebrado entre a União e o Distrito Federal entra em vigor na data nele prevista. **Gabarito:** Certo. **Justificativa:** Convênio entre entes entra em vigor na data nele prevista, salvo disposição em contrário.
 
@@ -1698,16 +2015,26 @@ Art. 103. Salvo disposição em contrário, entram em vigor:
 
 **Art. 156 · CF**
 
-Art. 156. Compete aos Municípios instituir impostos sobre:
-  - I - propriedade predial e territorial urbana;
-  - II - transmissão "inter vivos", a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos a sua aquisição;
-  - III - serviços de qualquer natureza, não compreendidos no art. 155, II, definidos em lei complementar. (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
-  - § 1º Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II, o imposto previsto no inciso I poderá:
-  - I - ser progressivo em razão do valor do imóvel; e
-  - II - ter alíquotas diferentes de acordo com a localização e o uso do imóvel;
-  - III - ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal.
-  - IV - serviços de qualquer natureza, não compreendidos no art. 155, I, b, definidos em lei complementar. (Revogado pela Emenda Constitucional nº 3, de 1993)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 156.** Compete aos Municípios instituir impostos sobre:
+
+I - propriedade predial e territorial urbana;
+
+II - transmissão "inter vivos", a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos a sua aquisição;
+
+III - serviços de qualquer natureza, não compreendidos no art. 155, II, definidos em lei complementar. (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+§ 1º Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II, o imposto previsto no inciso I poderá:
+
+I - ser progressivo em razão do valor do imóvel; e
+
+II - ter alíquotas diferentes de acordo com a localização e o uso do imóvel;
+
+III - ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal.
+
+IV - serviços de qualquer natureza, não compreendidos no art. 155, I, b, definidos em lei complementar. (Revogado pela Emenda Constitucional nº 3, de 1993)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Compete ao Comitê Gestor do IBS I editar regulamento único e uniformizar a interpretação e aplicação da legislação do imposto. II arrecadar o imposto, efetuar compensações e distribuir o produto da sua arrecadação entre estados, Distrito Federal e municípios. III decidir o contencioso administrativo e efetuar a representação judicial dos entes no contencioso judicial envolvendo a cobrança do IBS. Assinale a opção correta. - A) Apenas o item I está certo. - B) Apenas o item III está certo. - C) Apenas os itens I e II estão certos. - D) Apenas os itens II e III estão certos. - E) Todos os itens estão certos. **Gabarito:** C. **Justificativa:** Comitê Gestor edita regulamento único, uniformiza interpretação, arrecada, compensa e distribui o produto, mas não faz representação judicial dos entes.
 
@@ -1715,16 +2042,21 @@ Art. 156. Compete aos Municípios instituir impostos sobre:
 
 **Art. 102 · CTN**
 
-Art. 102. A legislação tributária dos Estados, do Distrito Federal e dos Municípios vigora, no País, fora dos respectivos territórios, nos limites em que lhe reconheçam extraterritorialidade os convênios de que participem, ou do que disponham esta ou outras leis de normas gerais expedidas pela União.
+**Art. 102.** A legislação tributária dos Estados, do ==Distrito Federal== e dos Municípios vigora, no País, fora dos respectivos territórios, nos limites em que lhe reconheçam extraterritorialidade os convênios de que participem, ou do que disponham esta ou outras leis de normas gerais expedidas pela ==União==.
+
 
 > **Como já foi cobrado (questão inédita):** A legislação tributária dos Estados, do Distrito Federal e dos Municípios pode vigorar fora dos respectivos territórios, desde que os convênios de que participem ou normas gerais expedidas pela União lhes reconheçam extraterritorialidade, nos limites dessas disposições. **Gabarito:** Certo. **Justificativa:** A legislação de Estados, DF e Municípios só tem extraterritorialidade se convênios ou normas gerais da União a reconhecerem, nos limites dessas disposições.
 
 **Art. 104 · CTN**
 
-Art. 104. Entram em vigor no primeiro dia do exercício seguinte àquele em que ocorra a sua publicação os dispositivos de lei, referentes a impostos sobre o patrimônio ou a renda:
-  - I - que instituem ou majoram tais impostos;
-  - II - que definem novas hipóteses de incidência;
-  - III - que extinguem ou reduzem isenções, salvo se a lei dispuser de maneira mais favorável ao contribuinte, e observado o disposto no artigo 178.
+**Art. 104.** Entram em vigor no primeiro dia do exercício seguinte àquele em que ocorra a sua publicação os dispositivos de lei, referentes a impostos sobre o patrimônio ou a renda:
+
+I - que instituem ou majoram tais impostos;
+
+II - que definem novas hipóteses de incidência;
+
+III - que extinguem ou reduzem isenções, salvo se a lei dispuser de maneira mais favorável ao contribuinte, e observado o disposto no artigo 178.
+
 
 > **Como já foi cobrado (questão inédita):** Os dispositivos de lei que instituem ou majoram impostos sobre o patrimônio ou a renda entram em vigor no primeiro dia do exercício seguinte àquele em que ocorra sua publicação. **Gabarito:** Certo. **Justificativa:** Impostos sobre patrimônio ou renda instituídos ou majorados entram em vigor no primeiro dia do exercício seguinte ao da publicação.
 
@@ -1777,12 +2109,18 @@ A legislação tributária aplica-se imediatamente aos fatos geradores futuros e
 
 **Art. 106 · CTN**
 
-Art. 106. A lei aplica-se a ato ou fato pretérito:
-  - I - em qualquer caso, quando seja expressamente interpretativa, excluída a aplicação de penalidade à infração dos dispositivos interpretados;
-  - II - tratando-se de ato não definitivamente julgado:
-  - a) quando deixe de defini-lo como infração;
-  - b) quando deixe de tratá-lo como contrário a qualquer exigência de ação ou omissão, desde que não tenha sido fraudulento e não tenha implicado em falta de pagamento de tributo;
-  - c) quando lhe comine penalidade menos severa que a prevista na lei vigente ao tempo da sua prática.
+**Art. 106.** A lei aplica-se a ato ou fato pretérito:
+
+I - em qualquer caso, quando seja expressamente interpretativa, excluída a aplicação de penalidade à infração dos dispositivos interpretados;
+
+II - tratando-se de ato ==não definitivamente julgado==:
+
+a) quando deixe de defini-lo como infração;
+
+b) quando deixe de tratá-lo como contrário a qualquer exigência de ação ou omissão, desde que não tenha sido ==fraudulento== e não tenha implicado em ==falta de pagamento de tributo==;
+
+c) quando lhe comine penalidade menos severa que a prevista na lei vigente ao tempo da sua prática.
+
 
 > **Como já foi cobrado (questão inédita):** A lei nova que deixe de definir determinado ato como infração aplica-se a ato pretérito, desde que este ainda não tenha sido definitivamente julgado. **Gabarito:** Certo. **Justificativa:** Lei que deixa de definir ato como infração retroage a ato não definitivamente julgado.
 
@@ -1790,7 +2128,8 @@ Art. 106. A lei aplica-se a ato ou fato pretérito:
 
 **Art. 105 · CTN**
 
-Art. 105. A legislação tributária aplica-se imediatamente aos fatos geradores futuros e aos pendentes, assim entendidos aquêles cuja ocorrência tenha tido início mas não esteja completa nos têrmos do artigo 116.
+**Art. 105.** A legislação tributária aplica-se ==imediatamente== aos ==fatos geradores futuros== e aos ==pendentes==, assim entendidos aquêles cuja ==ocorrência== tenha tido início mas não esteja completa nos têrmos do artigo 116.
+
 
 > **Como já foi cobrado (questão inédita):** Considera-se pendente o fato gerador cuja ocorrência já tenha sido iniciada, mas que ainda não esteja completa nos termos da definição legal de fato gerador. **Gabarito:** Certo. **Justificativa:** Fato gerador pendente é o iniciado, mas ainda não completo nos termos da definição legal.
 
@@ -1851,13 +2190,20 @@ Na ausência de disposição expressa, a autoridade competente usa sucessivament
 
 **Art. 108 · CTN**
 
-Art. 108. Na ausência de disposição expressa, a autoridade competente para aplicar a legislação tributária utilizará sucessivamente, na ordem indicada:
-  - I - a analogia;
-  - II - os princípios gerais de direito tributário;
-  - III - os princípios gerais de direito público;
-  - IV - a eqüidade.
-  - § 1º O emprêgo da analogia não poderá resultar na exigência de tributo não previsto em lei.
-  - § 2º O emprêgo da eqüidade não poderá resultar na dispensa do pagamento de tributo devido.
+**Art. 108.** Na ==ausência de disposição expressa==, a autoridade competente para aplicar a legislação tributária utilizará ==sucessivamente==, na ordem indicada:
+
+I - a ==analogia==;
+
+II - os princípios gerais de direito tributário;
+
+III - os princípios gerais de direito público;
+
+IV - a eqüidade.
+
+§ 1º O emprêgo da ==analogia== não poderá resultar na exigência de tributo não previsto em lei.
+
+§ 2º O emprêgo da eqüidade não poderá resultar na dispensa do pagamento de tributo devido.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Os critérios de interpretação da norma jurídica são, em regra, o gramatical, o histórico, o lógico, o lógico-sistemático e o teleológico. Entretanto, o Código Tributário Nacional (CTN) apresenta algumas particularidades na interpretação da norma tributária. Considerando essas particularidades, assinale a opção correta acerca da aplicação da legislação tributária brasileira. - A) O emprego da analogia poderá resultar na exigência de tributo sem previsão em lei. - B) A lei tributária definidora de infrações deve ser interpretada de forma mais favorável à aplicação da pena. - C) Na ausência de disposição expressa, a autoridade competente que aplica a legislação tributária deve utilizar primeiramente a analogia e, por último, a equidade. - D) A equidade pode resultar na dispensa de tributo devido. - E) Aplicam-se os princípios de direito público antes da aplicação dos princípios gerais de di **Gabarito:** C. **Justificativa:** A equidade pode ser aplicada, mas não pode resultar em dispensa de tributo devido; a ordem de integração começa pela analogia, e não pela equidade.
 
@@ -1867,11 +2213,16 @@ Art. 108. Na ausência de disposição expressa, a autoridade competente para ap
 
 **Art. 112 · CTN**
 
-Art. 112. A lei tributária que define infrações, ou lhe comina penalidades, interpreta-se da maneira mais favorável ao acusado, em caso de dúvida quanto:
-  - I - à capitulação legal do fato;
-  - II - à natureza ou às circunstâncias materiais do fato, ou à natureza ou extensão dos seus efeitos;
-  - III - à autoria, imputabilidade, ou punibilidade;
-  - IV - à natureza da penalidade aplicável, ou à sua graduação.
+**Art. 112.** A lei tributária que define infrações, ou lhe comina penalidades, interpreta-se da maneira mais favorável ao acusado, em caso de dúvida quanto:
+
+I - à capitulação legal do fato;
+
+II - à natureza ou às circunstâncias materiais do fato, ou à natureza ou extensão dos seus efeitos;
+
+III - à autoria, imputabilidade, ou punibilidade;
+
+IV - à natureza da penalidade aplicável, ou à sua graduação.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Com relação à administração tributária e à vigência, aplicação, interpretação e integração da legislação tributária, julgue o seguinte item. Na hipótese de dúvida sobre a capitulação legal de fato jurídico tributário, a interpretação da lei tributária que define infrações deve ser feita de modo mais benéfico à administração tributária. **Gabarito:** Errado. **Justificativa:** Na dúvida sobre a capitulação do fato, a lei que define infrações é interpretada de modo mais favorável ao acusado, e não benéfico à administração.
 
@@ -1881,10 +2232,14 @@ Art. 112. A lei tributária que define infrações, ou lhe comina penalidades, i
 
 **Art. 111 · CTN**
 
-Art. 111. Interpreta-se literalmente a legislação tributária que disponha sôbre:
-  - I - suspensão ou exclusão do crédito tributário;
-  - II - outorga de isenção;
-  - III - dispensa do cumprimento de obrigações tributárias acessórias.
+**Art. 111.** Interpreta-se ==literalmente== a legislação tributária que disponha sôbre:
+
+I - suspensão ou exclusão do crédito tributário;
+
+II - outorga de ==isenção==;
+
+III - dispensa do cumprimento de obrigações tributárias acessórias.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Segundo o Código Tributário Nacional (CTN), a legislação tributária que disponha sobre outorga de isenção é interpretada - A) pelo método histórico. - B) literalmente. - C) pelo método teleológico. - D) por analogia. - E) de forma sistemática. **Gabarito:** B. **Justificativa:** A lei que outorga isenção é interpretada literalmente, e não por analogia ou métodos extensivos.
 
@@ -1946,10 +2301,14 @@ A obrigação principal tem por objeto o pagamento de tributo ou penalidade pecu
 
 **Art. 113 · CTN**
 
-Art. 113. A obrigação tributária é principal ou acessória.
-  - § 1º A obrigação principal surge com a ocorrência do fato gerador, tem por objeto o pagamento de tributo ou penalidade pecuniária e extingue-se juntamente com o crédito dela decorrente.
-  - § 2º A obrigação acessória decorre da legislação tributária e tem por objeto as prestações, positivas ou negativas, nela previstas no interêsse da arrecadação ou da fiscalização dos tributos.
-  - § 3º A obrigação acessória, pelo simples fato da sua inobservância, converte-se em obrigação principal relativamente à penalidade pecuniária.
+**Art. 113.** A obrigação tributária é principal ou acessória.
+
+§ 1º A ==obrigação principal== surge com a ocorrência do ==fato gerador==, tem por objeto o pagamento de tributo ou ==penalidade pecuniária== e extingue-se juntamente com o crédito dela decorrente.
+
+§ 2º A ==obrigação acessória== decorre da legislação tributária e tem por objeto as prestações, positivas ou negativas, nela previstas no interêsse da arrecadação ou da fiscalização dos tributos.
+
+§ 3º A ==obrigação acessória==, pelo simples fato da sua inobservância, converte-se em ==obrigação principal== relativamente à ==penalidade pecuniária==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** A lei federal X determinou as seguintes obrigações tributárias: (i) retenção, pelo adquirente, de determinado tributo federal devido pelo vendedor de certo produto; e (ii) apresentação, pelo adquirente, de informações sobre a operação, por meio de sistema informatizado. Considerando a situação hipotética apresentada, assinale a opção correta. - A) A primeira obrigação tem natureza de obrigação tributária acessória, porque relaciona-se com ato de mercancia, situação tipicamente eleita como fato gerador pela legislação tributária. - B) A segunda obrigação tem natureza de obrigação acessória e, mesmo em caso de seu descumprimento, mantém tal natureza relativamente à penalidade pecuniária, uma vez que os tributos não constituem sanção por ato ilícito. - C) Ambas as obrigações constituem obrigações tributárias principais, pois estão diretamente relacionadas com o pagamento de tributo. - D) Am **Gabarito:** E. **Justificativa:** Retenção é obrigação principal; a informação é obrigação acessória, que quanto à penalidade pecuniária converte-se em principal, e não mantém natureza acessória.
 
@@ -1959,15 +2318,24 @@ Art. 113. A obrigação tributária é principal ou acessória.
 
 **Art. 150 · CF**
 
-Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
-  - I - exigir ou aumentar tributo sem lei que o estabeleça;
-  - II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
-  - III - cobrar tributos:
-  - a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;
-  - b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou; (Vide Emenda Constitucional nº 3, de 1993)
-  - c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
-  - IV - utilizar tributo com efeito de confisco;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 150.** Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
+
+I - exigir ou aumentar tributo sem lei que o estabeleça;
+
+II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
+
+III - cobrar tributos:
+
+a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;
+
+b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou; (Vide Emenda Constitucional nº 3, de 1993)
+
+c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+IV - utilizar tributo com efeito de confisco;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** O Sistema Tributário Nacional estrutura-se a partir de princípios constitucionais que limitam a atuação do Estado na instituição e cobrança de tributos. A respeito desses princípios, assinale a opção correta. - A) O princípio da anterioridade anual impede a cobrança de tributo no mesmo exercício financeiro em que haja sido publicada a lei que o instituiu ou aumentou, salvo exceções expressamente previstas na CF. - B) O princípio da vedação ao confisco impede exclusivamente a instituição de tributos com alíquotas fixas. - C) O princípio da capacidade contributiva aplica-se apenas aos impostos indiretos, em razão da repercussão econômica do tributo. - D) O princípio da isonomia tributária autoriza tratamento não uniforme entre contribuintes sempre que houver distinção econômica mínima. - E) O princípio da legalidade tributária admite exceções amplas sempre que houver interesse arrecadatóri **Gabarito:** A. **Justificativa:** A anterioridade anual impede cobrança no exercício da publicação da lei que instituiu ou aumentou o tributo, salvo exceções da CF, e não exceções amplas.
 
@@ -1977,14 +2345,22 @@ Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é veda
 
 **Art. 145 · CF**
 
-Art. 145. A União, os Estados, o Distrito Federal e os Municípios poderão instituir os seguintes tributos:
-  - I - impostos;
-  - II - taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição;
-  - III - contribuição de melhoria, decorrente de obras públicas.
-  - § 1º Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte.
-  - § 2º As taxas não poderão ter base de cálculo própria de impostos.
-  - § 3º O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente. (Incluído pela Emenda Constitucional nº 132, de 2023)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 145.** A União, os Estados, o Distrito Federal e os Municípios poderão instituir os seguintes tributos:
+
+I - ==impostos==;
+
+II - taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição;
+
+III - contribuição de melhoria, decorrente de obras públicas.
+
+§ 1º Sempre que possível, os ==impostos== terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte.
+
+§ 2º As taxas não poderão ter base de cálculo própria de ==impostos==.
+
+§ 3º O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** De acordo com os princípios constitucionais e as limitações ao poder de tributar, assinale a opção correta. - A) Ao dispor sobre a imunidade tributária recíproca, a Constituição Federal de 1988 (CF) veda a cobrança de qualquer tributo entre os entes federativos, incluindo taxas e contribuições sociais. - B) De acordo com o princípio da capacidade contributiva, sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte. - C) A vedação à utilização de tributo com efeito de confisco aplica-se exclusivamente aos tributos, não alcançando as multas tributárias de natureza sancionatória. - D) Em ate **Gabarito:** B. **Justificativa:** A capacidade contributiva exige impostos pessoais e graduados pela capacidade econômica, com identificação do patrimônio e rendimentos pela administração, e não imunidade a taxas.
 
@@ -1994,10 +2370,14 @@ Art. 145. A União, os Estados, o Distrito Federal e os Municípios poderão ins
 
 **Art. 151 · CF**
 
-Art. 151. É vedado à União:
-  - I - instituir tributo que não seja uniforme em todo o território nacional ou que implique distinção ou preferência em relação a Estado, ao Distrito Federal ou a Município, em detrimento de outro, admitida a concessão de incentivos fiscais destinados a promover o equilíbrio do desenvolvimento sócio-econômico entre as diferentes regiões do País;
-  - II - tributar a renda das obrigações da dívida pública dos Estados, do Distrito Federal e dos Municípios, bem como a remuneração e os proventos dos respectivos agentes públicos, em níveis superiores aos que fixar para suas obrigações e para seus agentes;
-  - III - instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios.
+**Art. 151.** É vedado à União:
+
+I - instituir tributo que não seja uniforme em todo o território nacional ou que implique distinção ou preferência em relação a Estado, ao Distrito Federal ou a Município, em detrimento de outro, admitida a concessão de incentivos fiscais destinados a promover o equilíbrio do desenvolvimento sócio-econômico entre as diferentes regiões do País;
+
+II - tributar a renda das obrigações da dívida pública dos Estados, do Distrito Federal e dos Municípios, bem como a remuneração e os proventos dos respectivos agentes públicos, em níveis superiores aos que fixar para suas obrigações e para seus agentes;
+
+III - instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** O princípio do direito tributário referente à proibição das isenções heterônomas está diretamente relacionado à - A) isonomia tributária. - B) uniformidade geográfica. - C) vedação à discriminação baseada em procedência ou destino. - D) capacidade contributiva. - E) competência tributária. **Gabarito:** E. **Justificativa:** A proibição de isenção heterônoma decorre da competência tributária: só o ente que institui o tributo pode isentá-lo, e não isonomia.
 
@@ -2007,9 +2387,12 @@ Art. 151. É vedado à União:
 
 **Art. 4 · CTN**
 
-Art. 4º A natureza jurídica específica do tributo é determinada pelo fato gerador da respectiva obrigação, sendo irrelevantes para qualificá-la:
-  - I - a denominação e demais características formais adotadas pela lei;
-  - II - a destinação legal do produto da sua arrecadação.
+**Art. 4º** A natureza jurídica específica do tributo é determinada pelo ==fato gerador== da respectiva obrigação, sendo irrelevantes para qualificá-la:
+
+I - a denominação e demais características formais adotadas pela lei;
+
+II - a destinação legal do produto da sua arrecadação.
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** Julgue o item que se seguem, a respeito dos tributos e das espécies tributárias. No Sistema Tributário Nacional, há tributos de espécies distintas com idêntico fato gerador. Nesse caso, utiliza-se como elemento de classificação a destinação do produto da arrecadação. **Gabarito:** Certo. **Justificativa:** Tributos de espécies distintas podem ter o mesmo fato gerador e se distinguem pela destinação da arrecadação.
 
@@ -2066,10 +2449,14 @@ O fato gerador da obrigação principal é a situação definida em lei como nec
 
 **Art. 116 · CTN**
 
-Art. 116. Salvo disposição de lei em contrário, considera-se ocorrido o fato gerador e existentes os seus efeitos:
-  - I - tratando-se de situação de fato, desde o momento em que o se verifiquem as circunstâncias materiais necessárias a que produza os efeitos que normalmente lhe são próprios;
-  - II - tratando-se de situação jurídica, desde o momento em que esteja definitivamente constituída, nos têrmos de direito aplicável.
-  - Parágrafo único. A autoridade administrativa poderá desconsiderar atos ou negócios jurídicos praticados com a finalidade de dissimular a ocorrência do fato gerador do tributo ou a natureza dos elementos constitutivos da obrigação tributária, observados os procedimentos a serem estabelecidos em lei ordinária. (Incluído pela Lcp nº 104, de 2001)
+**Art. 116.** Salvo disposição de lei em contrário, considera-se ocorrido o fato gerador e existentes os seus efeitos:
+
+I - tratando-se de situação de fato, desde o momento em que o se verifiquem as circunstâncias materiais necessárias a que produza os efeitos que normalmente lhe são próprios;
+
+II - tratando-se de situação jurídica, desde o momento em que esteja definitivamente constituída, nos têrmos de direito aplicável.
+
+Parágrafo único. A autoridade administrativa poderá desconsiderar atos ou negócios jurídicos praticados com a finalidade de dissimular a ocorrência do fato gerador do tributo ou a natureza dos elementos constitutivos da obrigação tributária, observados os procedimentos a serem estabelecidos em lei ordinária. (Incluído pela Lcp nº 104, de 2001)
+
 
 > **Como já foi cobrado (questão inédita):** Salvo disposição de lei em contrário, tratando-se de situação de fato, considera-se ocorrido o fato gerador desde o momento em que se verifiquem as circunstâncias materiais necessárias a que produza os efeitos que normalmente lhe são próprios. **Gabarito:** Certo. **Justificativa:** Em situação de fato, o fato gerador ocorre quando verificadas as circunstâncias materiais necessárias aos efeitos próprios.
 
@@ -2077,7 +2464,8 @@ Art. 116. Salvo disposição de lei em contrário, considera-se ocorrido o fato 
 
 **Art. 114 · CTN**
 
-Art. 114. Fato gerador da obrigação principal é a situação definida em lei como necessária e suficiente à sua ocorrência.
+**Art. 114.** ==Fato gerador da obrigação principal== é a situação ==definida em lei== como ==necessária e suficiente== à sua ocorrência.
+
 
 > **Como já foi cobrado (questão inédita):** O fato gerador da obrigação principal é a situação definida em lei como necessária e suficiente à sua ocorrência. **Gabarito:** Certo. **Justificativa:** Fato gerador da obrigação principal é a situação definida em lei como necessária e suficiente à sua ocorrência.
 
@@ -2085,7 +2473,8 @@ Art. 114. Fato gerador da obrigação principal é a situação definida em lei 
 
 **Art. 115 · CTN**
 
-Art. 115. Fato gerador da obrigação acessória é qualquer situação que, na forma da legislação aplicável, impõe a prática ou a abstenção de ato que não configure obrigação principal.
+**Art. 115.** Fato gerador da ==obrigação acessória== é qualquer situação que, na forma da legislação aplicável, impõe a prática ou a abstenção de ato que não configure obrigação principal.
+
 
 > **Como já foi cobrado (questão inédita):** Constitui fato gerador da obrigação acessória qualquer situação que, na forma da legislação aplicável, imponha a prática ou a abstenção de ato que não configure obrigação principal. **Gabarito:** Certo. **Justificativa:** Fato gerador da obrigação acessória é qualquer situação que imponha prática ou abstenção de ato que não seja obrigação principal.
 
@@ -2093,9 +2482,12 @@ Art. 115. Fato gerador da obrigação acessória é qualquer situação que, na 
 
 **Art. 117 · CTN**
 
-Art. 117. Para os efeitos do inciso II do artigo anterior e salvo disposição de lei em contrário, os atos ou negócios jurídicos condicionais reputam-se perfeitos e acabados:
-  - I - sendo suspensiva a condição, desde o momento de seu implemento;
-  - II - sendo resolutória a condição, desde o momento da prática do ato ou da celebração do negócio.
+**Art. 117.** Para os efeitos do inciso II do artigo anterior e salvo disposição de lei em contrário, os atos ou negócios jurídicos condicionais reputam-se perfeitos e acabados:
+
+I - sendo suspensiva a condição, desde o momento de seu implemento;
+
+II - sendo resolutória a condição, desde o momento da prática do ato ou da celebração do negócio.
+
 
 > **Como já foi cobrado (questão inédita):** Sendo suspensiva a condição a que se subordina o negócio jurídico, este se reputa perfeito e acabado, para fins tributários, desde o momento do implemento da condição, salvo disposição de lei em contrário. **Gabarito:** Certo. **Justificativa:** Condição suspensiva: negócio perfeito e acabado desde o implemento da condição.
 
@@ -2103,9 +2495,12 @@ Art. 117. Para os efeitos do inciso II do artigo anterior e salvo disposição d
 
 **Art. 118 · CTN**
 
-Art. 118. A definição legal do fato gerador é interpretada abstraindo-se:
-  - I - da validade jurídica dos atos efetivamente praticados pelos contribuintes, responsáveis, ou terceiros, bem como da natureza do seu objeto ou dos seus efeitos;
-  - II - dos efeitos dos fatos efetivamente ocorridos.
+**Art. 118.** A definição legal do fato gerador é interpretada abstraindo-se:
+
+I - da validade jurídica dos atos efetivamente praticados pelos contribuintes, responsáveis, ou terceiros, bem como da natureza do seu objeto ou dos seus efeitos;
+
+II - dos efeitos dos fatos efetivamente ocorridos.
+
 
 > **Como já foi cobrado (questão inédita):** A definição legal do fato gerador deve ser interpretada levando-se em conta a validade jurídica dos atos efetivamente praticados pelos contribuintes, de modo que atos inválidos não ensejam a ocorrência do fato gerador, assim como a natureza do seu objeto e os efeitos dos fatos ocorridos. **Gabarito:** Errado. **Justificativa:** A definição do fato gerador interpreta-se abstraindo-se da validade jurídica dos atos praticados, e da natureza do objeto e dos efeitos; atos inválidos não ensejam é errado.
 
@@ -2158,10 +2553,14 @@ São solidariamente obrigadas as pessoas que tenham interesse comum na situaçã
 
 **Art. 125 · CTN**
 
-Art. 125. Salvo disposição de lei em contrário, são os seguintes os efeitos da solidariedade:
-  - I - o pagamento efetuado por um dos obrigados aproveita aos demais;
-  - II - a isenção ou remissão de crédito exonera todos os obrigados, salvo se outorgada pessoalmente a um dêles, subsistindo, nesse caso, a solidariedade quanto aos demais pelo saldo;
-  - III - a interrupção da prescrição, em favor ou contra um dos obrigados, favorece ou prejudica aos demais.
+**Art. 125.** Salvo disposição de lei em contrário, são os seguintes os efeitos da solidariedade:
+
+I - o ==pagamento== efetuado por um dos obrigados aproveita aos demais;
+
+II - a ==isenção== ou remissão de crédito exonera todos os obrigados, salvo se outorgada ==pessoalmente== a um dêles, subsistindo, nesse caso, a solidariedade quanto aos demais pelo saldo;
+
+III - a ==interrupção da prescrição==, em favor ou contra um dos obrigados, favorece ou prejudica aos demais.
+
 
 > **Como já foi cobrado (questão inédita):** Salvo disposição de lei em contrário, o pagamento efetuado por um dos obrigados solidários aproveita aos demais. **Gabarito:** Certo. **Justificativa:** O pagamento por um dos solidários aproveita aos demais, salvo disposição de lei em contrário.
 
@@ -2169,10 +2568,14 @@ Art. 125. Salvo disposição de lei em contrário, são os seguintes os efeitos 
 
 **Art. 124 · CTN**
 
-Art. 124. São solidàriamente obrigadas:
-  - I - as pessoas que tenham interêsse comum na situação que constitua o fato gerador da obrigação principal;
-  - II - as pessoas expressamente designadas por lei.
-  - Parágrafo único. A solidariedade referida neste artigo não comporta benefício de ordem.
+**Art. 124.** São solidàriamente obrigadas:
+
+I - as pessoas que tenham interêsse comum na situação que constitua o fato gerador da obrigação principal;
+
+II - as pessoas expressamente designadas por lei.
+
+Parágrafo único. A solidariedade referida neste artigo não comporta benefício de ordem.
+
 
 > **Como já foi cobrado (questão inédita):** São solidariamente obrigadas as pessoas expressamente designadas por lei, ainda que não tenham interesse comum na situação que constitua o fato gerador. **Gabarito:** Certo. **Justificativa:** São solidárias as pessoas expressamente designadas por lei, mesmo sem interesse comum no fato gerador.
 
@@ -2231,10 +2634,14 @@ A capacidade tributária passiva é a aptidão para ser sujeito passivo da obrig
 
 **Art. 126 · CTN**
 
-Art. 126. A capacidade tributária passiva independe:
-  - I - da capacidade civil das pessoas naturais;
-  - II - de achar-se a pessoa natural sujeita a medidas que importem privação ou limitação do exercício de atividades civis, comerciais ou profissionais, ou da administração direta de seus bens ou negócios;
-  - III - de estar a pessoa jurídica regularmente constituída, bastando que configure uma unidade econômica ou profissional.
+**Art. 126.** A ==capacidade tributária passiva== independe:
+
+I - da ==capacidade civil== das pessoas naturais;
+
+II - de achar-se a pessoa natural sujeita a medidas que importem privação ou limitação do exercício de atividades civis, comerciais ou profissionais, ou da administração direta de seus bens ou negócios;
+
+III - de estar a pessoa jurídica regularmente constituída, bastando que configure uma ==unidade econômica ou profissional==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Uma criança de 10 anos de idade herdou imóveis de seu avô. O município, então, lançou o IPTU em nome do menor. Os pais contestam, alegando que a criança é civilmente incapaz. Considerando essa situação hipotética, assinale a opção correta. - A) Em razão do princípio da proteção da infância e da juventude, os bens do menor são imunes a impostos. - B) O lançamento é nulo, pois incapazes não podem figurar como sujeitos passivos de relações tributárias. - C) O imposto deve ser lançado em nome dos responsáveis legais pela criança. - D) O menor só terá capacidade tributária passiva se emancipado. - E) A capacidade tributária passiva independe da capacidade civil da pessoa natural. **Gabarito:** E. **Justificativa:** Capacidade tributária passiva independe da capacidade civil da pessoa natural, e não da emancipação.
 
@@ -2244,10 +2651,14 @@ Art. 126. A capacidade tributária passiva independe:
 
 **Art. 7 · CTN**
 
-Art. 7º A competência tributária é indelegável, salvo atribuição das funções de arrecadar ou fiscalizar tributos, ou de executar leis, serviços, atos ou decisões administrativas em matéria tributária, conferida por uma pessoa jurídica de direito público a outra, nos termos do § 3º do art. 18 da Constituição.
-  - § 1º A atribuição compreende as garantias e os privilégios processuais que competem à pessoa jurídica de direito público que a conferir.
-  - § 2º A atribuição pode ser revogada, a qualquer tempo, por ato unilateral da pessoa jurídica de direito público que a tenha conferido.
-  - § 3º Não constitui delegação de competência o cometimento, a pessoas de direito privado, do encargo ou da função de arrecadar tributos.
+**Art. 7º** A competência tributária é indelegável, salvo atribuição das funções de arrecadar ou fiscalizar tributos, ou de executar leis, serviços, atos ou decisões administrativas em matéria tributária, conferida por uma pessoa jurídica de direito público a outra, nos termos do § 3º do art. 18 da Constituição.
+
+§ 1º A atribuição compreende as garantias e os privilégios processuais que competem à pessoa jurídica de direito público que a conferir.
+
+§ 2º A atribuição pode ser revogada, a qualquer tempo, por ato unilateral da pessoa jurídica de direito público que a tenha conferido.
+
+§ 3º Não constitui delegação de competência o cometimento, a pessoas de direito privado, do encargo ou da função de arrecadar tributos.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Entende-se por capacidade tributária ativa a aptidão para - A) assumir a responsabilidade tributária. - B) arrecadar e fiscalizar tributos. - C) adquirir e exercer direitos e obrigações na seara tributária. - D) realizar o fato gerador de uma obrigação tributária. - E) figurar como contribuinte. **Gabarito:** B. **Justificativa:** Capacidade tributária ativa é a aptidão para arrecadar e fiscalizar tributos, e não realizar o fato gerador ou ser contribuinte.
 
@@ -2309,12 +2720,18 @@ A regra básica do domicílio tributário é a eleição pelo contribuinte. Resi
 
 **Art. 127 · CTN**
 
-Art. 127. Na falta de eleição, pelo contribuinte ou responsável, de domicílio tributário, na forma da legislação aplicável, considera- se como tal:
-  - I - quanto às pessoas naturais, a sua residência habitual, ou, sendo esta incerta ou desconhecida, o centro habitual de sua atividade;
-  - II - quanto às pessoas jurídicas de direito privado ou às firmas individuais, o lugar da sua sede, ou, em relação aos atos ou fatos que derem origem à obrigação, o de cada estabelecimento;
-  - III - quanto às pessoas jurídicas de direito público, qualquer de suas repartições no território da entidade tributante.
-  - § 1º Quando não couber a aplicação das regras fixadas em qualquer dos incisos dêste artigo, considerar-se-á como domicílio tributário do contribuinte ou responsável o lugar da situação dos bens ou da ocorrência dos atos ou fatos que deram origem à obrigação.
-  - § 2º A autoridade administrativa pode recusar o domicílio eleito, quando impossibilite ou dificulte a arrecadação ou a fiscalização do tributo, aplicando-se então a regra do parágrafo anterior.
+**Art. 127.** Na falta de eleição, pelo contribuinte ou responsável, de ==domicílio tributário==, na forma da legislação aplicável, considera- se como tal:
+
+I - quanto às pessoas naturais, a sua ==residência habitual==, ou, sendo esta incerta ou desconhecida, o ==centro habitual de sua atividade==;
+
+II - quanto às pessoas jurídicas de direito privado ou às ==firmas individuais==, o lugar da sua ==sede==, ou, em relação aos atos ou fatos que derem origem à obrigação, o de cada ==estabelecimento==;
+
+III - quanto às pessoas jurídicas de direito público, qualquer de suas repartições no território da entidade tributante.
+
+§ 1º Quando não couber a aplicação das regras fixadas em qualquer dos incisos dêste artigo, considerar-se-á como ==domicílio tributário== do contribuinte ou responsável o lugar da ==situação dos bens== ou da ocorrência dos atos ou fatos que deram origem à obrigação.
+
+§ 2º A autoridade administrativa pode recusar o domicílio eleito, quando impossibilite ou dificulte a arrecadação ou a fiscalização do tributo, aplicando-se então a regra do parágrafo anterior.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Assinale a opção correta no que diz respeito ao domicílio tributário, conforme previsão do CTN. - A) O domicílio tributário do estado de Sergipe é qualquer de suas repartições no território nacional. - B) A autoridade administrativa não pode recusar o domicílio eleito pelo contribuinte. - C) O domicílio das firmas individuais, na falta de eleição, será o da residência do seu representante legal. - D) Na falta de eleição do domicílio pelo contribuinte e sendo incerto o local de sua residência, considera-se domicílio da pessoa física o centro habitual de sua atividade. - E) Na falta de eleição pelo contribuinte, o domicílio da pessoa jurídica será o lugar definido pela autoridade fiscal, em regular procedimento administrativo, assegurados o contraditório e a ampla defesa. **Gabarito:** D. **Justificativa:** Sem eleição e com residência incerta, o domicílio da pessoa física é o centro habitual de sua atividade, e não repartição ou lugar definido pelo fisco.
 
@@ -2375,14 +2792,22 @@ A responsabilidade tributária atribui a terceiro, por imposição legal, o deve
 
 **Art. 133 · CTN**
 
-Art. 133. A pessoa natural ou jurídica de direito privado que adquirir de outra, por qualquer título, fundo de comércio ou estabelecimento comercial, industrial ou profissional, e continuar a respectiva exploração, sob a mesma ou outra razão social ou sob firma ou nome individual, responde pelos tributos, relativos ao fundo ou estabelecimento adquirido, devidos até à data do ato:
-  - I - integralmente, se o alienante cessar a exploração do comércio, indústria ou atividade;
-  - II - subsidiàriamente com o alienante, se êste prosseguir na exploração ou iniciar dentro de seis meses a contar da data da alienação, nova atividade no mesmo ou em outro ramo de comércio, indústria ou profissão.
-  - § 1o O disposto no caput deste artigo não se aplica na hipótese de alienação judicial: (Incluído pela Lcp nº 118, de 2005)
-  - I – em processo de falência; (Incluído pela Lcp nº 118, de 2005)
-  - II – de filial ou unidade produtiva isolada, em processo de recuperação judicial.(Incluído pela Lcp nº 118, de 2005)
-  - § 2o Não se aplica o disposto no § 1o deste artigo quando o adquirente for: (Incluído pela Lcp nº 118, de 2005)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 133.** A pessoa natural ou jurídica de direito privado que adquirir de outra, por qualquer título, ==fundo de comércio== ou estabelecimento comercial, industrial ou profissional, e continuar a respectiva exploração, sob a mesma ou outra razão social ou sob firma ou nome individual, responde pelos tributos, relativos ao fundo ou estabelecimento adquirido, devidos até à data do ato:
+
+I - integralmente, se o alienante cessar a exploração do comércio, indústria ou atividade;
+
+II - subsidiàriamente com o alienante, se êste prosseguir na exploração ou iniciar dentro de seis meses a contar da data da alienação, nova atividade no mesmo ou em outro ramo de comércio, indústria ou profissão.
+
+§ 1o O disposto no caput deste artigo não se aplica na hipótese de alienação judicial: (Incluído pela Lcp nº 118, de 2005)
+
+I – em processo de ==falência==; (Incluído pela Lcp nº 118, de 2005)
+
+II – de filial ou unidade produtiva isolada, em processo de recuperação judicial.(Incluído pela Lcp nº 118, de 2005)
+
+§ 2o Não se aplica o disposto no § 1o deste artigo quando o adquirente for: (Incluído pela Lcp nº 118, de 2005)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A empresa Alfa adquiriu o fundo de comércio da sociedade empresarial Beta, que encerrou suas atividades imediatamente após a referida operação de compra e venda. Considerando-se essa situação hipotética e a regra de responsabilidade tributária na sucessão empresarial, é correto afirmar que - A) a extensão da responsabilidade da empresa Alfa pelos tributos devidos por Beta até a data da compra e venda do fundo de comércio será subsidiária, devendo o ente competente priorizar a cobrança em relação à empresa Beta e de seus sócios. - B) a responsabilidade pelos tributos devidos por Beta até a data do ato de compra e venda do fundo de comércio será preservada integralmente em relação à empresa Beta, considerando que a aquisição de fundo de comércio, conhecido como trespasse, é negócio jurídico bilateral, formal e oneroso. - C) a responsabilidade pelos tributos devidos por Beta até a data do a **Gabarito:** D. **Justificativa:** Alfa responde integralmente pelos tributos de Beta, inclusive multas, se o alienante cessar a exploração; é subsidiária só se Beta continuar a atividade.
 
@@ -2392,8 +2817,10 @@ Art. 133. A pessoa natural ou jurídica de direito privado que adquirir de outra
 
 **Art. 138 · CTN**
 
-Art. 138. A responsabilidade é excluída, inclusive em relação à multa de mora, pela denúncia espontânea da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração. (Redação dada pela Lei Complementar nº 236, de 2026)
-  - Parágrafo único. Não se considera espontânea a denúncia apresentada após o início de qualquer procedimento administrativo ou medida de fiscalização, relacionados com a infração.
+**Art. 138.** A responsabilidade é excluída, inclusive em relação à multa de mora, pela ==denúncia espontânea== da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração. (Redação dada pela Lei Complementar nº 236, de 2026)
+
+Parágrafo único. Não se considera espontânea a denúncia apresentada após o início de qualquer procedimento administrativo ou medida de fiscalização, relacionados com a infração.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** À luz do CTN e da jurisprudência do STJ, assinale a opção correta a respeito da denúncia espontânea. - A) O benefício da denúncia espontânea aplica-se aos tributos sujeitos a lançamento por homologação declarados, mas não pagos. - B) A denúncia espontânea configura hipótese de exclusão do crédito tributário. - C) Não se considera espontânea a denúncia efetuada após o início do procedimento de fiscalização relacionado com a infração. - D) A denúncia espontânea é instrumento utilizado por terceiros para denunciar maus contribuintes em troca de recompensa. **Gabarito:** C. **Justificativa:** Denúncia espontânea não vale após o início de procedimento de fiscalização relacionado à infração, e não antes de qualquer ato fiscal.
 
@@ -2403,10 +2830,14 @@ Art. 138. A responsabilidade é excluída, inclusive em relação à multa de mo
 
 **Art. 135 · CTN**
 
-Art. 135. São pessoalmente responsáveis pelos créditos correspondentes a obrigações tributárias resultantes de atos praticados com excesso de podêres ou infração de lei, contrato social ou estatutos:
-  - I - as pessoas referidas no artigo anterior;
-  - II - os mandatários, prepostos e empregados;
-  - III - os diretores, gerentes ou representantes de pessoas jurídicas de direito privado.
+**Art. 135.** São pessoalmente responsáveis pelos créditos correspondentes a obrigações tributárias resultantes de atos praticados com excesso de podêres ou infração de lei, contrato social ou estatutos:
+
+I - as pessoas referidas no artigo anterior;
+
+II - os mandatários, prepostos e empregados;
+
+III - os diretores, gerentes ou representantes de pessoas jurídicas de direito privado.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Acerca do crédito tributário, da responsabilidade tributária, da prescrição e da decadência, julgue o item subsequente. Não é possível o redirecionamento da execução fiscal contra o sócio ou terceiro não sócio com poderes de administração na data da dissolução irregular da sociedade. **Gabarito:** Errado. **Justificativa:** É possível o redirecionamento da execução fiscal ao sócio ou administrador da época da dissolução irregular, e não impossível.
 
@@ -2416,7 +2847,8 @@ Art. 135. São pessoalmente responsáveis pelos créditos correspondentes a obri
 
 **Art. 128 · CTN**
 
-Art. 128. Sem prejuízo do disposto neste capítulo, a lei pode atribuir de modo expresso a responsabilidade pelo crédito tributário a terceira pessoa, vinculada ao fato gerador da respectiva obrigação, excluindo a responsabilidade do contribuinte ou atribuindo-a a êste em caráter supletivo do cumprimento total ou parcial da referida obrigação.
+**Art. 128.** Sem prejuízo do disposto neste capítulo, a lei pode atribuir de modo expresso a responsabilidade pelo crédito tributário a terceira pessoa, vinculada ao fato gerador da respectiva obrigação, excluindo a responsabilidade do contribuinte ou atribuindo-a a êste em caráter supletivo do cumprimento total ou parcial da referida obrigação.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A respeito da retenção e do recolhimento de tributos incidentes sobre bens e serviços, julgue o item a seguir. A retenção de tributos na fonte pela administração pública decorre de obrigação legal imposta ao ente público na qualidade de responsável tributário, ainda que ele não seja o contribuinte direto do tributo. **Gabarito:** Certo. **Justificativa:** O ente público que retém na fonte atua como responsável tributário por imposição legal, mesmo sem ser contribuinte direto.
 
@@ -2426,15 +2858,24 @@ Art. 128. Sem prejuízo do disposto neste capítulo, a lei pode atribuir de modo
 
 **Art. 134 · CTN**
 
-Art. 134. Nos casos de impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte, respondem solidàriamente com êste nos atos em que intervierem ou pelas omissões de que forem responsáveis:
-  - I - os pais, pelos tributos devidos por seus filhos menores;
-  - II - os tutores e curadores, pelos tributos devidos por seus tutelados ou curatelados;
-  - III - os administradores de bens de terceiros, pelos tributos devidos por êstes;
-  - IV - o inventariante, pelos tributos devidos pelo espólio;
-  - V - o síndico e o comissário, pelos tributos devidos pela massa falida ou pelo concordatário;
-  - VI - os tabeliães, escrivães e demais serventuários de ofício, pelos tributos devidos sôbre os atos praticados por êles, ou perante êles, em razão do seu ofício;
-  - VII - os sócios, no caso de liquidação de sociedade de pessoas.
-  - Parágrafo único. O disposto neste artigo só se aplica, em matéria de penalidades, às de caráter moratório.
+**Art. 134.** Nos casos de impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte, respondem solidàriamente com êste nos atos em que intervierem ou pelas omissões de que forem responsáveis:
+
+I - os pais, pelos tributos devidos por seus filhos menores;
+
+II - os tutores e curadores, pelos tributos devidos por seus tutelados ou curatelados;
+
+III - os administradores de bens de terceiros, pelos tributos devidos por êstes;
+
+IV - o inventariante, pelos tributos devidos pelo espólio;
+
+V - o síndico e o comissário, pelos tributos devidos pela massa falida ou pelo concordatário;
+
+VI - os tabeliães, escrivães e demais serventuários de ofício, pelos tributos devidos sôbre os atos praticados por êles, ou perante êles, em razão do seu ofício;
+
+VII - os sócios, no caso de liquidação de sociedade de pessoas.
+
+Parágrafo único. O disposto neste artigo só se aplica, em matéria de penalidades, às de caráter moratório.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** À luz do disposto no CTN, assinale a opção correta no que concerne à responsabilidade tributária. - A) A responsabilidade por infrações da legislação tributária deve ser mensurada a partir da intenção do agente da efetividade, bem como da natureza e da extensão dos efeitos do ato. - B) Os prepostos e empregados são pessoalmente responsáveis pelos tributos relacionados a atos por eles praticados. - C) A responsabilidade dos sócios, no caso de liquidação de sociedade de pessoas, não admite benefício de ordem. - D) Na arrematação de imóvel em hasta pública, independentemente do preço pago, os créditos relativos a tributos cujo fato gerador seja a propriedade sub-rogam-se integralmente na pessoa do adquirente. - E) A responsabilidade dos pais pelos tributos devidos por filhos menores é solidária, com benefício de ordem, mas, em relação às penalidades, restringe-se àquelas de caráter moratóri **Gabarito:** E. **Justificativa:** Pais respondem pelos tributos de filhos menores de forma subsidiária quanto às penalidades, só as moratórias, e não todas.
 
@@ -2498,8 +2939,10 @@ Na responsabilidade dos sucessores, o crédito acompanha o patrimônio transmiti
 
 **Art. 130 · CTN**
 
-Art. 130. Os créditos tributários relativos a impostos cujo fato gerador seja a propriedade, o domínio útil ou a posse de bens imóveis, e bem assim os relativos a taxas pela prestação de serviços referentes a tais bens, ou a contribuições de melhoria, sub- rogam-se na pessoa dos respectivos adquirentes, salvo quando conste do título a prova de sua quitação.
-  - Parágrafo único. No caso de arrematação em hasta pública, a sub-rogação ocorre sôbre o respectivo preço.
+**Art. 130.** Os créditos tributários relativos a impostos cujo fato gerador seja a propriedade, o domínio útil ou a posse de bens imóveis, e bem assim os relativos a taxas pela prestação de serviços referentes a tais bens, ou a ==contribuições de melhoria==, sub- rogam-se na pessoa dos respectivos ==adquirentes==, salvo quando conste do título a ==prova de sua quitação==.
+
+Parágrafo único. No caso de ==arrematação== em hasta pública, a sub-rogação ocorre sôbre o respectivo preço.
+
 
 > **Como já foi cobrado (questão inédita):** Na arrematação de bem imóvel em hasta pública, a sub-rogação dos créditos tributários relativos ao imóvel ocorre sobre o respectivo preço. **Gabarito:** Certo. **Justificativa:** Na arrematação em hasta pública, a sub-rogação recai sobre o preço, e não sobre o adquirente.
 
@@ -2507,10 +2950,14 @@ Art. 130. Os créditos tributários relativos a impostos cujo fato gerador seja 
 
 **Art. 131 · CTN**
 
-Art. 131. São pessoalmente responsáveis:
-  - I - o adquirente ou remitente, pelos tributos relativos aos bens adquiridos ou remidos; (Redação dada pelo Decreto Lei nº 28, de 1966)
-  - II - o sucessor a qualquer título e o cônjuge meeiro, pelos tributos devidos pelo de cujus até a data da partilha ou adjudicação, limitada esta responsabilidade ao montante do quinhão do legado ou da meação;
-  - III - o espólio, pelos tributos devidos pelo de cujus até a data da abertura da sucessão.
+**Art. 131.** São pessoalmente responsáveis:
+
+I - o ==adquirente== ou remitente, pelos tributos relativos aos bens adquiridos ou remidos; (Redação dada pelo Decreto Lei nº 28, de 1966)
+
+II - o sucessor a qualquer título e o cônjuge meeiro, pelos tributos devidos pelo ==de cujus== até a data da partilha ou adjudicação, limitada esta responsabilidade ao montante do quinhão do legado ou da meação;
+
+III - o espólio, pelos tributos devidos pelo ==de cujus== até a data da abertura da sucessão.
+
 
 > **Como já foi cobrado (questão inédita):** O adquirente ou remitente é pessoalmente responsável pelos tributos relativos aos bens adquiridos ou remidos. **Gabarito:** Certo. **Justificativa:** O adquirente ou remitente é pessoalmente responsável pelos tributos relativos aos bens adquiridos ou remidos.
 
@@ -2518,14 +2965,22 @@ Art. 131. São pessoalmente responsáveis:
 
 **Art. 133 · CTN**
 
-Art. 133. A pessoa natural ou jurídica de direito privado que adquirir de outra, por qualquer título, fundo de comércio ou estabelecimento comercial, industrial ou profissional, e continuar a respectiva exploração, sob a mesma ou outra razão social ou sob firma ou nome individual, responde pelos tributos, relativos ao fundo ou estabelecimento adquirido, devidos até à data do ato:
-  - I - integralmente, se o alienante cessar a exploração do comércio, indústria ou atividade;
-  - II - subsidiàriamente com o alienante, se êste prosseguir na exploração ou iniciar dentro de seis meses a contar da data da alienação, nova atividade no mesmo ou em outro ramo de comércio, indústria ou profissão.
-  - § 1o O disposto no caput deste artigo não se aplica na hipótese de alienação judicial: (Incluído pela Lcp nº 118, de 2005)
-  - I – em processo de falência; (Incluído pela Lcp nº 118, de 2005)
-  - II – de filial ou unidade produtiva isolada, em processo de recuperação judicial.(Incluído pela Lcp nº 118, de 2005)
-  - § 2o Não se aplica o disposto no § 1o deste artigo quando o adquirente for: (Incluído pela Lcp nº 118, de 2005)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 133.** A pessoa natural ou jurídica de direito privado que adquirir de outra, por qualquer título, fundo de comércio ou estabelecimento comercial, industrial ou profissional, e continuar a respectiva exploração, sob a mesma ou outra razão social ou sob firma ou nome individual, responde pelos tributos, relativos ao fundo ou estabelecimento adquirido, devidos até à data do ato:
+
+I - integralmente, se o alienante cessar a exploração do comércio, indústria ou atividade;
+
+II - subsidiàriamente com o alienante, se êste prosseguir na exploração ou iniciar dentro de seis meses a contar da data da alienação, nova atividade no mesmo ou em outro ramo de comércio, indústria ou profissão.
+
+§ 1o O disposto no caput deste artigo não se aplica na hipótese de alienação judicial: (Incluído pela Lcp nº 118, de 2005)
+
+I – em processo de falência; (Incluído pela Lcp nº 118, de 2005)
+
+II – de filial ou unidade produtiva isolada, em processo de recuperação judicial.(Incluído pela Lcp nº 118, de 2005)
+
+§ 2o Não se aplica o disposto no § 1o deste artigo quando o ==adquirente== for: (Incluído pela Lcp nº 118, de 2005)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** Quem adquire fundo de comércio ou estabelecimento e continua a exploração responde integralmente pelos tributos devidos até a data do ato, caso o alienante prossiga na exploração ou inicie nova atividade dentro de seis meses contados da alienação. **Gabarito:** Errado. **Justificativa:** Adquirente de fundo de comércio que continua a exploração responde subsidiariamente se o alienante prosseguir ou iniciar nova atividade em seis meses; integralmente só se o alienante cessar a exploração.
 
@@ -2533,8 +2988,10 @@ Art. 133. A pessoa natural ou jurídica de direito privado que adquirir de outra
 
 **Art. 132 · CTN**
 
-Art. 132. A pessoa jurídica de direito privado que resultar de fusão, transformação ou incorporação de outra ou em outra é responsável pelos tributos devidos até à data do ato pelas pessoas jurídicas de direito privado fusionadas, transformadas ou incorporadas.
-  - Parágrafo único. O disposto neste artigo aplica-se aos casos de extinção de pessoas jurídicas de direito privado, quando a exploração da respectiva atividade seja continuada por qualquer sócio remanescente, ou seu espólio, sob a mesma ou outra razão social, ou sob firma individual.
+**Art. 132.** A pessoa jurídica de direito privado que resultar de fusão, transformação ou incorporação de outra ou em outra é responsável pelos tributos devidos até à data do ato pelas pessoas jurídicas de direito privado fusionadas, transformadas ou incorporadas.
+
+Parágrafo único. O disposto neste artigo aplica-se aos casos de extinção de pessoas jurídicas de direito privado, quando a exploração da respectiva atividade seja continuada por qualquer sócio remanescente, ou seu espólio, sob a mesma ou outra razão social, ou sob firma individual.
+
 
 > **Como já foi cobrado (questão inédita):** A pessoa jurídica de direito privado resultante de fusão, transformação ou incorporação de outra responde pelos tributos devidos até a data do ato pelas pessoas jurídicas fusionadas, transformadas ou incorporadas. Essa regra também se aplica à extinção de pessoa jurídica cuja atividade seja continuada por sócio remanescente, ou seu espólio, sob a mesma ou outra razão social, ou sob firma individual. **Gabarito:** Certo. **Justificativa:** A pessoa jurídica resultante de fusão, transformação ou incorporação responde pelos tributos anteriores ao ato; vale também para a extinção com continuação por sócio remanescente.
 
@@ -2590,15 +3047,24 @@ Na responsabilidade de terceiros, certas pessoas respondem solidariamente pelo c
 
 **Art. 134 · CTN**
 
-Art. 134. Nos casos de impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte, respondem solidàriamente com êste nos atos em que intervierem ou pelas omissões de que forem responsáveis:
-  - I - os pais, pelos tributos devidos por seus filhos menores;
-  - II - os tutores e curadores, pelos tributos devidos por seus tutelados ou curatelados;
-  - III - os administradores de bens de terceiros, pelos tributos devidos por êstes;
-  - IV - o inventariante, pelos tributos devidos pelo espólio;
-  - V - o síndico e o comissário, pelos tributos devidos pela massa falida ou pelo concordatário;
-  - VI - os tabeliães, escrivães e demais serventuários de ofício, pelos tributos devidos sôbre os atos praticados por êles, ou perante êles, em razão do seu ofício;
-  - VII - os sócios, no caso de liquidação de sociedade de pessoas.
-  - Parágrafo único. O disposto neste artigo só se aplica, em matéria de penalidades, às de caráter moratório.
+**Art. 134.** Nos casos de impossibilidade de exigência do cumprimento da ==obrigação principal== pelo contribuinte, respondem solidàriamente com êste nos atos em que intervierem ou pelas omissões de que forem responsáveis:
+
+I - os ==pais==, pelos tributos devidos por seus filhos menores;
+
+II - os ==tutores e curadores==, pelos tributos devidos por seus tutelados ou curatelados;
+
+III - os administradores de bens de terceiros, pelos tributos devidos por êstes;
+
+IV - o inventariante, pelos tributos devidos pelo espólio;
+
+V - o síndico e o comissário, pelos tributos devidos pela massa falida ou pelo concordatário;
+
+VI - os tabeliães, escrivães e demais serventuários de ofício, pelos tributos devidos sôbre os atos praticados por êles, ou perante êles, em razão do seu ofício;
+
+VII - os sócios, no caso de liquidação de sociedade de pessoas.
+
+Parágrafo único. O disposto neste artigo só se aplica, em matéria de penalidades, às de caráter moratório.
+
 
 > **Como já foi cobrado (questão inédita):** Os administradores de bens de terceiros respondem solidariamente pelos tributos devidos por estes, desde que seja impossível exigir o cumprimento da obrigação principal pelo contribuinte. **Gabarito:** Certo. **Justificativa:** Os administradores de bens de terceiros respondem solidariamente se for impossível exigir do contribuinte a obrigação principal.
 
@@ -2608,10 +3074,14 @@ Art. 134. Nos casos de impossibilidade de exigência do cumprimento da obrigaç�
 
 **Art. 135 · CTN**
 
-Art. 135. São pessoalmente responsáveis pelos créditos correspondentes a obrigações tributárias resultantes de atos praticados com excesso de podêres ou infração de lei, contrato social ou estatutos:
-  - I - as pessoas referidas no artigo anterior;
-  - II - os mandatários, prepostos e empregados;
-  - III - os diretores, gerentes ou representantes de pessoas jurídicas de direito privado.
+**Art. 135.** São pessoalmente responsáveis pelos créditos correspondentes a obrigações tributárias resultantes de atos praticados com excesso de podêres ou infração de lei, contrato social ou estatutos:
+
+I - as pessoas referidas no artigo anterior;
+
+II - os mandatários, prepostos e empregados;
+
+III - os diretores, gerentes ou representantes de pessoas jurídicas de direito privado.
+
 
 > **Como já foi cobrado (questão inédita):** Os mandatários, prepostos e empregados são pessoalmente responsáveis pelos créditos correspondentes a obrigações tributárias resultantes de atos praticados com excesso de poderes ou infração de lei, contrato social ou estatutos. **Gabarito:** Certo. **Justificativa:** Mandatários, prepostos e empregados são pessoalmente responsáveis pelos créditos de atos praticados com excesso de poderes ou infração de lei, contrato social ou estatutos.
 
@@ -2668,13 +3138,20 @@ A responsabilidade por infrações tributárias é, em regra, objetiva: independ
 
 **Art. 137 · CTN**
 
-Art. 137. A responsabilidade é pessoal ao agente:
-  - I - quanto às infrações conceituadas por lei como crimes ou contravenções, salvo quando praticadas no exercício regular de administração, mandato, função, cargo ou emprego, ou no cumprimento de ordem expressa emitida por quem de direito;
-  - II - quanto às infrações em cuja definição o dolo específico do agente seja elementar;
-  - III - quanto às infrações que decorram direta e exclusivamente de dolo específico:
-  - a) das pessoas referidas no artigo 134, contra aquelas por quem respondem;
-  - b) dos mandatários, prepostos ou empregados, contra seus mandantes, preponentes ou empregadores;
-  - c) dos diretores, gerentes ou representantes de pessoas jurídicas de direito privado, contra estas.
+**Art. 137.** A responsabilidade é ==pessoal ao agente==:
+
+I - quanto às infrações conceituadas por lei como crimes ou contravenções, salvo quando praticadas no exercício regular de administração, mandato, função, cargo ou emprego, ou no cumprimento de ==ordem expressa== emitida por quem de direito;
+
+II - quanto às infrações em cuja definição o ==dolo específico== do agente seja elementar;
+
+III - quanto às infrações que decorram ==direta e exclusivamente== de ==dolo específico==:
+
+a) das pessoas referidas no artigo 134, contra aquelas por quem respondem;
+
+b) dos mandatários, prepostos ou empregados, contra seus mandantes, preponentes ou empregadores;
+
+c) dos diretores, gerentes ou representantes de pessoas jurídicas de direito privado, contra estas.
+
 
 > **Como já foi cobrado (questão inédita):** A responsabilidade é pessoal ao agente quanto às infrações em cuja definição o dolo específico seja elementar. **Gabarito:** Certo. **Justificativa:** A responsabilidade é pessoal ao agente nas infrações em cuja definição o dolo específico seja elementar.
 
@@ -2684,8 +3161,10 @@ Art. 137. A responsabilidade é pessoal ao agente:
 
 **Art. 138 · CTN**
 
-Art. 138. A responsabilidade é excluída, inclusive em relação à multa de mora, pela denúncia espontânea da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração. (Redação dada pela Lei Complementar nº 236, de 2026)
-  - Parágrafo único. Não se considera espontânea a denúncia apresentada após o início de qualquer procedimento administrativo ou medida de fiscalização, relacionados com a infração.
+**Art. 138.** A responsabilidade é excluída, inclusive em relação à multa de mora, pela ==denúncia espontânea== da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos ==juros de mora==, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração. (Redação dada pela Lei Complementar nº 236, de 2026)
+
+Parágrafo único. Não se considera espontânea a denúncia apresentada após o início de qualquer procedimento administrativo ou medida de fiscalização, relacionados com a infração.
+
 
 > **Como já foi cobrado (questão inédita):** Considera-se espontânea a denúncia apresentada após o início de medida de fiscalização relacionada com a infração, desde que o contribuinte pague o tributo devido e os juros de mora. **Gabarito:** Errado. **Justificativa:** Denúncia espontânea só existe se for anterior ao início de medida de fiscalização; depois disso considera-se espontânea não vale, ainda que haja pagamento do tributo e dos juros.
 
@@ -2695,7 +3174,8 @@ Art. 138. A responsabilidade é excluída, inclusive em relação à multa de mo
 
 **Art. 136 · CTN**
 
-Art. 136. Salvo disposição de lei em contrário, a responsabilidade por infrações da legislação tributária independe da intenção do agente ou do responsável e da efetividade, natureza e extensão dos efeitos do ato.
+**Art. 136.** Salvo disposição de lei em contrário, a ==responsabilidade por infrações== da legislação tributária ==independe da intenção== do agente ou do responsável e da efetividade, natureza e extensão dos efeitos do ato.
+
 
 > **Como já foi cobrado (questão inédita):** Salvo disposição de lei em contrário, a responsabilidade por infrações da legislação tributária independe da intenção do agente ou do responsável. **Gabarito:** Certo. **Justificativa:** A responsabilidade por infrações tributárias independe da intenção do agente ou do responsável, salvo lei em contrário.
 
@@ -2753,10 +3233,14 @@ O crédito tributário decorre da obrigação principal e tem a mesma natureza d
 
 **Art. 142 · CTN**
 
-Art. 142. Compete privativamente à autoridade administrativa constituir o crédito tributário pelo lançamento, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e, sendo caso, propor a aplicação da penalidade cabível.
-  - § 1º A atividade administrativa de lançamento é vinculada e obrigatória, sob pena de responsabilidade funcional. (Redação dada pela Lei Complementar nº 236, de 2026)
-  - § 2º No lançamento destinado a prevenir a decadência de crédito tributário cuja exigibilidade houver sido suspensa na forma dos incisos II, IV e V do caput do art. 151 desta Lei, não será cominada multa de ofício ou multa de mora a ele relativo. (Incluído pela Lei Complementar nº 236, de 2026)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 142.** Compete privativamente à autoridade administrativa constituir o ==crédito tributário== pelo ==lançamento==, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o ==sujeito passivo== e, sendo caso, propor a aplicação da penalidade cabível.
+
+§ 1º A atividade administrativa de ==lançamento== é vinculada e obrigatória, sob pena de ==responsabilidade funcional==. (Redação dada pela Lei Complementar nº 236, de 2026)
+
+§ 2º No ==lançamento== destinado a prevenir a decadência de ==crédito tributário== cuja ==exigibilidade== houver sido suspensa na forma dos incisos II, IV e V do caput do art. 151 desta Lei, não será cominada multa de ofício ou multa de mora a ele relativo. (Incluído pela Lei Complementar nº 236, de 2026)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** A atividade administrativa de lançamento é vinculada e obrigatória, sob pena de responsabilidade funcional. **Gabarito:** Certo. **Justificativa:** A atividade de lançamento é vinculada e obrigatória, sob pena de responsabilidade funcional.
 
@@ -2764,9 +3248,12 @@ Art. 142. Compete privativamente à autoridade administrativa constituir o créd
 
 **Art. 144 · CTN**
 
-Art. 144. O lançamento reporta-se à data da ocorrência do fato gerador da obrigação e rege-se pela lei então vigente, ainda que posteriormente modificada ou revogada.
-  - § 1º Aplica-se ao lançamento a legislação que, posteriormente à ocorrência do fato gerador da obrigação, tenha instituído novos critérios de apuração ou processos de fiscalização, ampliado os podêres de investigação das autoridades administrativas, ou outorgado ao crédito maiores garantias ou privilégios, exceto, neste último caso, para o efeito de atribuir responsabilidade tributária a terceiros.
-  - § 2º O disposto neste artigo não se aplica aos impostos lançados por períodos certos de tempo, desde que a respectiva lei fixe expressamente a data em que o fato gerador se considera ocorrido.
+**Art. 144.** O ==lançamento== reporta-se à data da ocorrência do fato gerador da obrigação e rege-se pela lei então vigente, ainda que posteriormente modificada ou revogada.
+
+§ 1º Aplica-se ao ==lançamento== a legislação que, posteriormente à ocorrência do fato gerador da obrigação, tenha instituído novos critérios de apuração ou processos de fiscalização, ampliado os podêres de investigação das autoridades administrativas, ou outorgado ao crédito maiores garantias ou privilégios, exceto, neste último caso, para o efeito de atribuir responsabilidade tributária a terceiros.
+
+§ 2º O disposto neste artigo não se aplica aos impostos lançados por períodos certos de tempo, desde que a respectiva lei fixe expressamente a data em que o fato gerador se considera ocorrido.
+
 
 > **Como já foi cobrado (questão inédita):** O lançamento reporta-se à data da ocorrência do fato gerador e rege-se pela lei então vigente, ainda que esta tenha sido posteriormente modificada ou revogada. **Gabarito:** Certo. **Justificativa:** O lançamento reporta-se à data do fato gerador e rege-se pela lei então vigente, ainda que posteriormente modificada ou revogada.
 
@@ -2776,19 +3263,22 @@ Art. 144. O lançamento reporta-se à data da ocorrência do fato gerador da obr
 
 **Art. 139 · CTN**
 
-Art. 139. O crédito tributário decorre da obrigação principal e tem a mesma natureza desta.
+**Art. 139.** O ==crédito tributário== decorre da ==obrigação principal== e tem a ==mesma natureza== desta.
+
 
 > **Como já foi cobrado (questão inédita):** O crédito tributário decorre da obrigação principal e possui a mesma natureza desta. **Gabarito:** Certo. **Justificativa:** O crédito tributário decorre da obrigação principal e tem a mesma natureza dela.
 
 **Art. 140 · CTN**
 
-Art. 140. As circunstâncias que modificam o crédito tributário, sua extensão ou seus efeitos, ou as garantias ou os privilégios a êle atribuídos, ou que excluem sua exigibilidade não afetam a obrigação tributária que lhe deu origem.
+**Art. 140.** As circunstâncias que modificam o ==crédito tributário==, sua extensão ou seus efeitos, ou as garantias ou os privilégios a êle atribuídos, ou que excluem sua ==exigibilidade== não afetam a obrigação tributária que lhe deu origem.
+
 
 > **Como já foi cobrado (questão inédita):** As circunstâncias que modificam o crédito tributário, sua extensão ou seus efeitos, ou que excluem sua exigibilidade, afetam a obrigação tributária que lhe deu origem, pois o crédito e a obrigação são indissociáveis. **Gabarito:** Errado. **Justificativa:** As circunstâncias que modificam o crédito ou excluem sua exigibilidade não afetam a obrigação que lhe deu origem, e não a afetam.
 
 **Art. 141 · CTN**
 
-Art. 141. O crédito tributário regularmente constituído sòmente se modifica ou extingue, ou tem sua exigibilidade suspensa ou excluída, nos casos previstos nesta lei, fora dos quais não podem ser dispensadas, sob pena de responsabilidade funcional na forma da lei, a sua efetivação ou as respectivas garantias.
+**Art. 141.** O ==crédito tributário== regularmente constituído sòmente se modifica ou extingue, ou tem sua ==exigibilidade== suspensa ou excluída, nos casos previstos nesta lei, fora dos quais não podem ser dispensadas, sob pena de ==responsabilidade funcional== na forma da lei, a sua efetivação ou as respectivas garantias.
+
 
 > **Como já foi cobrado (questão inédita):** O crédito tributário regularmente constituído somente pode ser modificado, extinto, ter a exigibilidade suspensa ou excluída nas hipóteses previstas na lei complementar tributária; fora delas, a dispensa de sua efetivação ou das respectivas garantias sujeita o responsável a sanção por responsabilidade funcional. **Gabarito:** Certo. **Justificativa:** O crédito regularmente constituído só se modifica, extingue ou suspende nas hipóteses previstas na lei; fora delas, dispensa gera responsabilidade funcional.
 
@@ -2834,7 +3324,8 @@ O crédito tributário decorre da obrigação principal e tem a mesma natureza d
 
 **Art. 139 · CTN**
 
-Art. 139. O crédito tributário decorre da obrigação principal e tem a mesma natureza desta.
+**Art. 139.** O ==crédito tributário== decorre da ==obrigação principal== e tem a ==mesma natureza== desta.
+
 
 > **Como já foi cobrado (questão inédita):** O crédito tributário decorre da obrigação principal e tem a mesma natureza desta. **Gabarito:** Certo. **Justificativa:** O crédito tributário decorre da obrigação principal e tem a mesma natureza desta.
 
@@ -2842,7 +3333,8 @@ Art. 139. O crédito tributário decorre da obrigação principal e tem a mesma 
 
 **Art. 140 · CTN**
 
-Art. 140. As circunstâncias que modificam o crédito tributário, sua extensão ou seus efeitos, ou as garantias ou os privilégios a êle atribuídos, ou que excluem sua exigibilidade não afetam a obrigação tributária que lhe deu origem.
+**Art. 140.** As circunstâncias que modificam o ==crédito tributário==, sua extensão ou seus efeitos, ou as garantias ou os privilégios a êle atribuídos, ou que ==excluem sua exigibilidade== não afetam a ==obrigação tributária== que lhe deu origem.
+
 
 > **Como já foi cobrado (questão inédita):** As circunstâncias que modificam o crédito tributário ou que excluem sua exigibilidade afetam a obrigação tributária que lhe deu origem, de modo que esta também se modifica ou deixa de existir. **Gabarito:** Errado. **Justificativa:** As circunstâncias que modificam o crédito ou excluem sua exigibilidade não afetam a obrigação, que também se modifica ou deixa de existir é falso.
 
@@ -2850,7 +3342,8 @@ Art. 140. As circunstâncias que modificam o crédito tributário, sua extensão
 
 **Art. 141 · CTN**
 
-Art. 141. O crédito tributário regularmente constituído sòmente se modifica ou extingue, ou tem sua exigibilidade suspensa ou excluída, nos casos previstos nesta lei, fora dos quais não podem ser dispensadas, sob pena de responsabilidade funcional na forma da lei, a sua efetivação ou as respectivas garantias.
+**Art. 141.** O ==crédito tributário== regularmente constituído sòmente se modifica ou extingue, ou tem sua exigibilidade suspensa ou excluída, nos casos previstos nesta lei, fora dos quais não podem ser dispensadas, sob pena de ==responsabilidade funcional== na forma da lei, a sua efetivação ou as respectivas garantias.
+
 
 > **Como já foi cobrado (questão inédita):** A autoridade administrativa pode, por conveniência e oportunidade, dispensar a efetivação do crédito tributário regularmente constituído ou de suas garantias em hipóteses não previstas na lei complementar tributária, sem que isso acarrete responsabilidade funcional. **Gabarito:** Errado. **Justificativa:** A dispensa da efetivação do crédito ou de garantias fora das hipóteses legais gera responsabilidade funcional; conveniência e oportunidade não autorizam.
 
@@ -2858,10 +3351,14 @@ Art. 141. O crédito tributário regularmente constituído sòmente se modifica 
 
 **Art. 142 · CTN**
 
-Art. 142. Compete privativamente à autoridade administrativa constituir o crédito tributário pelo lançamento, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e, sendo caso, propor a aplicação da penalidade cabível.
-  - § 1º A atividade administrativa de lançamento é vinculada e obrigatória, sob pena de responsabilidade funcional. (Redação dada pela Lei Complementar nº 236, de 2026)
-  - § 2º No lançamento destinado a prevenir a decadência de crédito tributário cuja exigibilidade houver sido suspensa na forma dos incisos II, IV e V do caput do art. 151 desta Lei, não será cominada multa de ofício ou multa de mora a ele relativo. (Incluído pela Lei Complementar nº 236, de 2026)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 142.** Compete privativamente à autoridade administrativa constituir o ==crédito tributário== pelo ==lançamento==, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e, sendo caso, propor a aplicação da penalidade cabível.
+
+§ 1º A atividade administrativa de ==lançamento== é vinculada e obrigatória, sob pena de ==responsabilidade funcional==. (Redação dada pela Lei Complementar nº 236, de 2026)
+
+§ 2º No ==lançamento== destinado a prevenir a decadência de ==crédito tributário== cuja exigibilidade houver sido suspensa na forma dos incisos II, IV e V do caput do art. 151 desta Lei, não será cominada multa de ofício ou multa de mora a ele relativo. (Incluído pela Lei Complementar nº 236, de 2026)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** Compete privativamente à autoridade administrativa constituir o crédito tributário pelo lançamento, procedimento que, entre outras finalidades, visa a verificar a ocorrência do fato gerador, determinar a matéria tributável, calcular o montante do tributo devido e identificar o sujeito passivo. **Gabarito:** Certo. **Justificativa:** Compete privativamente à autoridade administrativa constituir o crédito pelo lançamento, que verifica o fato gerador, a matéria tributável, o tributo devido e o sujeito passivo.
 
@@ -2869,7 +3366,8 @@ Art. 142. Compete privativamente à autoridade administrativa constituir o créd
 
 **Art. 143 · CTN**
 
-Art. 143. Salvo disposição de lei em contrário, quando o valor tributário esteja expresso em moeda estrangeira, no lançamento far- se-á sua conversão em moeda nacional ao câmbio do dia da ocorrência do fato gerador da obrigação.
+**Art. 143.** Salvo disposição de lei em contrário, quando o valor tributário esteja expresso em moeda estrangeira, no ==lançamento== far- se-á sua conversão em moeda nacional ao câmbio do dia da ocorrência do fato gerador da obrigação.
+
 
 > **Como já foi cobrado (questão inédita):** Salvo disposição de lei em contrário, quando o valor tributário estiver expresso em moeda estrangeira, o lançamento fará sua conversão em moeda nacional ao câmbio do dia do lançamento. **Gabarito:** Errado. **Justificativa:** Valor em moeda estrangeira converte-se em moeda nacional ao câmbio do dia da ocorrência do fato gerador, e não do dia do lançamento, salvo lei em contrário.
 
@@ -2925,14 +3423,22 @@ O lançamento reporta-se à data do fato gerador e rege-se pela lei então vigen
 
 **Art. 149 · CTN**
 
-Art. 149. O lançamento é efetuado e revisto de ofício pela autoridade administrativa nos seguintes casos:
-  - I - quando a lei assim o determine;
-  - II - quando a declaração não seja prestada, por quem de direito, no prazo e na forma da legislação tributária;
-  - III - quando a pessoa legalmente obrigada, embora tenha prestado declaração nos têrmos do inciso anterior, deixe de atender, no prazo e na forma da legislação tributária, a pedido de esclarecimento formulado pela autoridade administrativa, recuse-se a prestá-lo ou não o preste satisfatòriamente, a juízo daquela autoridade;
-  - IV - quando se comprove falsidade, êrro ou omissão quanto a qualquer elemento definido na legislação tributária como sendo de declaração obrigatória;
-  - V - quando se comprove omissão ou inexatidão, por parte da pessoa legalmente obrigada, no exercício da atividade a que se refere o artigo seguinte;
-  - VI - quando se comprove ação ou omissão do sujeito passivo, ou de terceiro legalmente obrigado, que dê lugar à aplicação de penalidade pecuniária;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 149.** O ==lançamento== é efetuado e revisto de ofício pela ==autoridade administrativa== nos seguintes casos:
+
+I - quando a lei assim o determine;
+
+II - quando a ==declaração== não seja prestada, por quem de direito, no prazo e na forma da legislação tributária;
+
+III - quando a pessoa legalmente obrigada, embora tenha prestado ==declaração== nos têrmos do inciso anterior, deixe de atender, no prazo e na forma da legislação tributária, a pedido de esclarecimento formulado pela ==autoridade administrativa==, recuse-se a prestá-lo ou não o preste satisfatòriamente, a juízo daquela autoridade;
+
+IV - quando se comprove falsidade, êrro ou omissão quanto a qualquer elemento definido na legislação tributária como sendo de ==declaração== obrigatória;
+
+V - quando se comprove omissão ou inexatidão, por parte da pessoa legalmente obrigada, no exercício da atividade a que se refere o artigo seguinte;
+
+VI - quando se comprove ação ou omissão do sujeito passivo, ou de terceiro legalmente obrigado, que dê lugar à aplicação de penalidade pecuniária;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Com base no Código Tributário Nacional (CTN) e na jurisprudência dos tribunais superiores, julgue o item seguinte, referente ao crédito tributário e à administração tributária. O lançamento tributário por homologação é passível de revisão de ofício pela autoridade administrativa, não influindo sobre a obrigação tributária os atos anteriores à homologação que tenham sido praticados pelo sujeito passivo com vistas à extinção total ou parcial do crédito. **Gabarito:** Certo. **Justificativa:** Lançamento por homologação é revisável de ofício, e atos do sujeito passivo anteriores à homologação não influem na obrigação tributária.
 
@@ -2942,9 +3448,12 @@ Art. 149. O lançamento é efetuado e revisto de ofício pela autoridade adminis
 
 **Art. 144 · CTN**
 
-Art. 144. O lançamento reporta-se à data da ocorrência do fato gerador da obrigação e rege-se pela lei então vigente, ainda que posteriormente modificada ou revogada.
-  - § 1º Aplica-se ao lançamento a legislação que, posteriormente à ocorrência do fato gerador da obrigação, tenha instituído novos critérios de apuração ou processos de fiscalização, ampliado os podêres de investigação das autoridades administrativas, ou outorgado ao crédito maiores garantias ou privilégios, exceto, neste último caso, para o efeito de atribuir responsabilidade tributária a terceiros.
-  - § 2º O disposto neste artigo não se aplica aos impostos lançados por períodos certos de tempo, desde que a respectiva lei fixe expressamente a data em que o fato gerador se considera ocorrido.
+**Art. 144.** O ==lançamento== reporta-se à data da ocorrência do ==fato gerador== da obrigação e rege-se pela lei então vigente, ainda que posteriormente modificada ou revogada.
+
+§ 1º Aplica-se ao ==lançamento== a legislação que, posteriormente à ocorrência do ==fato gerador== da obrigação, tenha instituído novos critérios de apuração ou processos de fiscalização, ampliado os podêres de investigação das autoridades administrativas, ou outorgado ao crédito maiores garantias ou privilégios, exceto, neste último caso, para o efeito de atribuir responsabilidade tributária a terceiros.
+
+§ 2º O disposto neste artigo não se aplica aos impostos lançados por períodos certos de tempo, desde que a respectiva lei fixe expressamente a data em que o ==fato gerador== se considera ocorrido.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Em relação à obrigação tributária, julgue o item a seguir, com base no Código Tributário Nacional. A revogação posterior de lei que tenha servido de fundamento para o lançamento tributário não compromete a validade deste último. **Gabarito:** Certo. **Justificativa:** Lançamento reporta-se à data do fato gerador e rege-se pela lei então vigente, ainda que depois revogada.
 
@@ -2954,11 +3463,16 @@ Art. 144. O lançamento reporta-se à data da ocorrência do fato gerador da obr
 
 **Art. 150 · CTN**
 
-Art. 150. O lançamento por homologação, que ocorre quanto aos tributos cuja legislação atribua ao sujeito passivo o dever de antecipar o pagamento sem prévio exame da autoridade administrativa, opera-se pelo ato em que a referida autoridade, tomando conhecimento da atividade assim exercida pelo obrigado, expressamente a homologa.
-  - § 1º O pagamento antecipado pelo obrigado nos têrmos dêste artigo extingue o crédito, sob condição resolutória da ulterior homologação do lançamento.
-  - § 2º Não influem sôbre a obrigação tributária quaisquer atos anteriores à homologação, praticados pelo sujeito passivo ou por terceiro, visando à extinção total ou parcial do crédito.
-  - § 3º Os atos a que se refere o parágrafo anterior serão, porém, considerados na apuração do saldo porventura devido e, sendo o caso, na imposição de penalidade, ou sua graduação.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 150.** O ==lançamento== por homologação, que ocorre quanto aos tributos cuja legislação atribua ao sujeito passivo o dever de antecipar o pagamento sem prévio exame da ==autoridade administrativa==, opera-se pelo ato em que a referida autoridade, tomando conhecimento da atividade assim exercida pelo obrigado, expressamente a homologa.
+
+§ 1º O pagamento antecipado pelo obrigado nos têrmos dêste artigo extingue o crédito, sob condição resolutória da ulterior homologação do ==lançamento==.
+
+§ 2º Não influem sôbre a obrigação tributária quaisquer atos anteriores à homologação, praticados pelo sujeito passivo ou por terceiro, visando à extinção total ou parcial do crédito.
+
+§ 3º Os atos a que se refere o parágrafo anterior serão, porém, considerados na apuração do saldo porventura devido e, sendo o caso, na imposição de penalidade, ou sua graduação.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Julgue o próximo item, relativo às receitas e às despesas públicas. O lançamento por homologação é aplicável aos casos em que a legislação determina a antecipação do pagamento do tributo devido pelo contribuinte, sem a exigência de prévio exame por parte da autoridade administrativa. **Gabarito:** Certo. **Justificativa:** Lançamento por homologação aplica-se a tributo com pagamento antecipado, sem prévio exame da autoridade administrativa.
 
@@ -2968,10 +3482,14 @@ Art. 150. O lançamento por homologação, que ocorre quanto aos tributos cuja l
 
 **Art. 142 · CTN**
 
-Art. 142. Compete privativamente à autoridade administrativa constituir o crédito tributário pelo lançamento, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e, sendo caso, propor a aplicação da penalidade cabível.
-  - § 1º A atividade administrativa de lançamento é vinculada e obrigatória, sob pena de responsabilidade funcional. (Redação dada pela Lei Complementar nº 236, de 2026)
-  - § 2º No lançamento destinado a prevenir a decadência de crédito tributário cuja exigibilidade houver sido suspensa na forma dos incisos II, IV e V do caput do art. 151 desta Lei, não será cominada multa de ofício ou multa de mora a ele relativo. (Incluído pela Lei Complementar nº 236, de 2026)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 142.** Compete privativamente à ==autoridade administrativa== constituir o ==crédito tributário== pelo ==lançamento==, assim entendido o procedimento administrativo tendente a verificar a ocorrência do ==fato gerador== da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e, sendo caso, propor a aplicação da penalidade cabível.
+
+§ 1º A atividade administrativa de ==lançamento== é vinculada e obrigatória, sob pena de responsabilidade funcional. (Redação dada pela Lei Complementar nº 236, de 2026)
+
+§ 2º No ==lançamento== destinado a prevenir a decadência de ==crédito tributário== cuja exigibilidade houver sido suspensa na forma dos incisos II, IV e V do caput do art. 151 desta Lei, não será cominada multa de ofício ou multa de mora a ele relativo. (Incluído pela Lei Complementar nº 236, de 2026)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Com relação à constituição do crédito tributário, à sua suspensão e à extinção da sua exigibilidade, julgue o próximo item, considerando o disposto no Código Tributário Nacional. A atividade administrativa de lançamento do crédito tributário é vinculada e obrigatória, independentemente do tributo em questão. **Gabarito:** Certo. **Justificativa:** O lançamento é atividade vinculada e obrigatória, sob pena de responsabilidade funcional, para qualquer tributo.
 
@@ -2981,7 +3499,8 @@ Art. 142. Compete privativamente à autoridade administrativa constituir o créd
 
 **Art. 143 · CTN**
 
-Art. 143. Salvo disposição de lei em contrário, quando o valor tributário esteja expresso em moeda estrangeira, no lançamento far- se-á sua conversão em moeda nacional ao câmbio do dia da ocorrência do fato gerador da obrigação.
+**Art. 143.** Salvo disposição de lei em contrário, quando o valor tributário esteja expresso em moeda estrangeira, no ==lançamento== far- se-á sua conversão em moeda nacional ao câmbio do dia da ocorrência do ==fato gerador== da obrigação.
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** Com relação ao crédito tributário, julgue o item subsequente. Nos casos em que o valor tributário estiver expresso em moeda estrangeira, no ato de constituição do crédito tributário, a sua conversão em moeda nacional deverá ser feita ao câmbio do dia do lançamento do fato gerador da obrigação. **Gabarito:** Errado. **Justificativa:** Valor em moeda estrangeira converte-se ao câmbio do dia da ocorrência do fato gerador, e não do dia do lançamento.
 
@@ -3039,10 +3558,14 @@ O lançamento já notificado só pode ser alterado por impugnação do sujeito p
 
 **Art. 145 · CTN**
 
-Art. 145. O lançamento regularmente notificado ao sujeito passivo só pode ser alterado em virtude de:
-  - I - impugnação do sujeito passivo;
-  - II - recurso de ofício;
-  - III - iniciativa de ofício da autoridade administrativa, nos casos previstos no artigo 149.
+**Art. 145.** O lançamento regularmente notificado ao sujeito passivo só pode ser alterado em virtude de:
+
+I - ==impugnação do sujeito passivo==;
+
+II - ==recurso de ofício==;
+
+III - ==iniciativa de ofício== da autoridade administrativa, nos casos previstos no artigo 149.
+
 
 > **Como já foi cobrado (questão inédita):** Depois de regularmente notificado o lançamento ao sujeito passivo, a alteração só pode decorrer de impugnação do sujeito passivo ou de recurso de ofício, sendo vedada a iniciativa de ofício da autoridade administrativa. **Gabarito:** Errado. **Justificativa:** Após a notificação, o lançamento pode ser alterado também por iniciativa de ofício da autoridade, nos casos de revisão, e não só por impugnação ou recurso.
 
@@ -3052,7 +3575,8 @@ Art. 145. O lançamento regularmente notificado ao sujeito passivo só pode ser 
 
 **Art. 146 · CTN**
 
-Art. 146. A modificação introduzida, de ofício ou em consequência de decisão administrativa ou judicial ou sentença arbitral proferida no âmbito da arbitragem especial tributária e aduaneira, nos critérios jurídicos adotados pela autoridade administrativa no exercício do lançamento, somente pode ser efetivada, em relação a um mesmo sujeito passivo, quanto a fato gerador ocorrido posteriormente à sua introdução. (Redação dada pela Lei Complementar nº 236, de 2026)
+**Art. 146.** A modificação introduzida, de ofício ou em consequência de decisão administrativa ou judicial ou sentença arbitral proferida no âmbito da arbitragem especial tributária e aduaneira, nos ==critérios jurídicos== adotados pela autoridade administrativa no exercício do lançamento, somente pode ser efetivada, em relação a um ==mesmo sujeito passivo==, quanto a ==fato gerador== ocorrido posteriormente à sua introdução. (Redação dada pela Lei Complementar nº 236, de 2026)
+
 
 > **Como já foi cobrado (questão inédita):** A modificação nos critérios jurídicos adotados pela autoridade administrativa no exercício do lançamento pode ser aplicada, em relação ao mesmo sujeito passivo, inclusive a fatos geradores ocorridos antes de sua introdução, desde que ainda não extinto o direito da Fazenda Pública. **Gabarito:** Errado. **Justificativa:** Mudança nos critérios jurídicos do lançamento aplica-se ao mesmo sujeito passivo só a fatos geradores posteriores, e não a fatos anteriores.
 
@@ -3062,9 +3586,12 @@ Art. 146. A modificação introduzida, de ofício ou em consequência de decisã
 
 **Art. 118 · CTN**
 
-Art. 118. A definição legal do fato gerador é interpretada abstraindo-se:
-  - I - da validade jurídica dos atos efetivamente praticados pelos contribuintes, responsáveis, ou terceiros, bem como da natureza do seu objeto ou dos seus efeitos;
-  - II - dos efeitos dos fatos efetivamente ocorridos.
+**Art. 118.** A definição legal do ==fato gerador== é interpretada abstraindo-se:
+
+I - da validade jurídica dos atos efetivamente praticados pelos contribuintes, responsáveis, ou terceiros, bem como da natureza do seu objeto ou dos seus efeitos;
+
+II - dos efeitos dos fatos efetivamente ocorridos.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Julgue os seguintes itens, relativos à obrigação tributária e ao lançamento tributário. I A definição legal do fato gerador deve ser interpretada abstraindo-se dos efeitos dos fatos efetivamente ocorridos. II O lançamento tributário tem como parâmetro a lei vigente à data da ocorrência do fato gerador da obrigação, exceto se posteriormente revogada, hipótese em que aquele ficará prejudicado. III No lançamento por declaração, o contribuinte só pode retificar as informações prestadas para reduzir ou excluir o tributo após a notificação do lançamento, desde que comprove o erro cometido no documento originalmente apresentado. Assinale a opção correta. - A) Apenas o item I está certo. - B) Apenas o item II está certo. - C) Apenas os itens I e III estão certos. - D) Apenas os itens II e III estão certos. - E) Todos os itens estão certos. **Gabarito:** A. **Justificativa:** Fato gerador se interpreta abstraindo os efeitos dos fatos efetivamente ocorridos; lei revogada depois não prejudica o lançamento, e a retificação ocorre antes da notificação.
 
@@ -3072,18 +3599,25 @@ Art. 118. A definição legal do fato gerador é interpretada abstraindo-se:
 
 **Art. 144 · CTN**
 
-Art. 144. O lançamento reporta-se à data da ocorrência do fato gerador da obrigação e rege-se pela lei então vigente, ainda que posteriormente modificada ou revogada.
-  - § 1º Aplica-se ao lançamento a legislação que, posteriormente à ocorrência do fato gerador da obrigação, tenha instituído novos critérios de apuração ou processos de fiscalização, ampliado os podêres de investigação das autoridades administrativas, ou outorgado ao crédito maiores garantias ou privilégios, exceto, neste último caso, para o efeito de atribuir responsabilidade tributária a terceiros.
-  - § 2º O disposto neste artigo não se aplica aos impostos lançados por períodos certos de tempo, desde que a respectiva lei fixe expressamente a data em que o fato gerador se considera ocorrido.
+**Art. 144.** O lançamento reporta-se à data da ocorrência do ==fato gerador== da obrigação e rege-se pela lei então vigente, ainda que posteriormente modificada ou revogada.
+
+§ 1º Aplica-se ao lançamento a legislação que, posteriormente à ocorrência do ==fato gerador== da obrigação, tenha instituído novos critérios de apuração ou processos de fiscalização, ampliado os podêres de investigação das autoridades administrativas, ou outorgado ao crédito maiores garantias ou privilégios, exceto, neste último caso, para o efeito de atribuir responsabilidade tributária a terceiros.
+
+§ 2º O disposto neste artigo não se aplica aos impostos lançados por períodos certos de tempo, desde que a respectiva lei fixe expressamente a data em que o ==fato gerador== se considera ocorrido.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** À luz do disposto pelo Código Tributário Nacional (CTN), julgue o item a seguir. O lançamento reporta-se à data da ocorrência do fato gerador da obrigação e rege-se pela lei então vigente, sendo vedada a aplicação retroativa de qualquer alteração ou revogação legislativa posterior. **Gabarito:** Errado. **Justificativa:** Lançamento rege-se pela lei da data do fato gerador, mas lei posterior sobre critérios de apuração, poderes de investigação ou garantias se aplica, e não vedada qualquer retroação.
 
 **Art. 173 · CTN**
 
-Art. 173. O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados:
-  - I - do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado;
-  - II - da data em que se tornar definitiva a decisão que houver anulado, por vício formal, o lançamento anteriormente efetuado.
-  - Parágrafo único. O direito a que se refere êste artigo extingue-se definitivamente com o decurso do prazo nêle previsto, contado da data em que tenha sido iniciada a constituição do crédito tributário pela notificação, ao sujeito passivo, de qualquer medida preparatória indispensável ao lançamento.
+**Art. 173.** O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados:
+
+I - do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado;
+
+II - da data em que se tornar definitiva a decisão que houver anulado, por vício formal, o lançamento anteriormente efetuado.
+
+Parágrafo único. O direito a que se refere êste artigo extingue-se definitivamente com o decurso do prazo nêle previsto, contado da data em que tenha sido iniciada a constituição do crédito tributário pela notificação, ao sujeito passivo, de qualquer medida preparatória indispensável ao lançamento.
+
 
 > **Como já foi cobrado — CEBRASPE / 2021:** Um contribuinte de ICMS efetuou o registro e a emissão dos devidos documentos fiscais relativos às operações realizadas em abril de 2020; em maio de 2020, efetuou o registro e a emissão dos devidos documentos fiscais apenas de parte das operações desse mês; em junho de 2020, não efetuou o registro nem a emissão dos documentos fiscais do imposto. A respeito dessa situação hipotética, assinale a opção correta. - A) Ainda que efetuados o registro e a emissão dos documentos fiscais do mês de abril, o ICMS não pode ser cobrado sem o lançamento pela administração tributária. - B) Para cobrar todos os períodos de ICMS, a administração tributária deve efetuar o lançamento de ofício de parte do mês de maio e da totalidade do mês de junho em até cinco anos, contados do primeiro dia do exercício de 2021. - C) O registro e a emissão de documentos feitos de modo parcial pelo contribuinte constituíram **Gabarito:** B. **Justificativa:** O contribuinte que registra e emite documentos fiscais declara o débito e constitui o crédito na parte declarada; a parte omitida exige lançamento de ofício.
 
@@ -3143,17 +3677,28 @@ A moratória, geral ou individual, é causa de suspensão da exigibilidade do cr
 
 **Art. 151 · CTN**
 
-Art. 151. Suspendem a exigibilidade do crédito tributário:
-  - I - moratória;
-  - II - o depósito do seu montante integral;
-  - III – as impugnações, os recursos e a manifestação de inconformidade, nos termos das leis reguladoras do processo tributário administrativo; (Redação dada pela Lei Complementar nº 236, de 2026)
-  - IV - a concessão de medida liminar em mandado de segurança.
-  - V – a concessão de medida liminar ou de tutela provisória, em outras espécies de ação judicial; (Redação dada pela Lei Complementar nº 236, de 2026)
-  - VI – o parcelamento. (Incluído pela Lcp nº 104, de 2001)
-  - VII – a instituição da arbitragem especial tributária e aduaneira, nos termos da legislação específica; (Incluído pela Lei Complementar nº 236, de 2026)
-  - VIII – a proposta de transação aceita pela administração, nos termos da legislação específica; (Incluído pela Lei Complementar nº 236, de 2026)
-  - IX – o acordo decorrente de mediação, até a sua eventual dissolução, nos termos da legislação específica; (Incluído pela Lei Complementar nº 236, de 2026)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 151.** Suspendem a exigibilidade do ==crédito tributário==:
+
+I - ==moratória==;
+
+II - o depósito do seu montante integral;
+
+III – as impugnações, os recursos e a manifestação de inconformidade, nos termos das leis reguladoras do processo tributário administrativo; (Redação dada pela Lei Complementar nº 236, de 2026)
+
+IV - a concessão de medida liminar em ==mandado de segurança==.
+
+V – a concessão de medida liminar ou de tutela provisória, em outras espécies de ação judicial; (Redação dada pela Lei Complementar nº 236, de 2026)
+
+VI – o ==parcelamento==. (Incluído pela Lcp nº 104, de 2001)
+
+VII – a instituição da arbitragem especial tributária e aduaneira, nos termos da legislação específica; (Incluído pela Lei Complementar nº 236, de 2026)
+
+VIII – a proposta de transação aceita pela administração, nos termos da legislação específica; (Incluído pela Lei Complementar nº 236, de 2026)
+
+IX – o acordo decorrente de mediação, até a sua eventual dissolução, nos termos da legislação específica; (Incluído pela Lei Complementar nº 236, de 2026)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Assinale a opção que corresponde a uma causa de suspensão da exigibilidade do crédito tributário, de acordo com o Código Tributário Nacional (CTN). - A) remissão - B) anistia - C) transação - D) moratória **Gabarito:** D. **Justificativa:** Causa de suspensão da exigibilidade é a moratória, e não remissão, anistia ou transação, que extinguem ou excluem o crédito.
 
@@ -3161,21 +3706,36 @@ Art. 151. Suspendem a exigibilidade do crédito tributário:
 
 **Art. 156 · CTN**
 
-Art. 156. Extinguem o crédito tributário:
-  - I - o pagamento;
-  - II - a compensação;
-  - III - a transação;
-  - IV - remissão;
-  - V - a prescrição e a decadência;
-  - VI - a conversão de depósito em renda;
-  - VII - o pagamento antecipado e a homologação do lançamento nos termos do disposto no artigo 150 e seus §§ 1º e 4º;
-  - VIII - a consignação em pagamento, nos termos do disposto no § 2º do artigo 164;
-  - IX - a decisão administrativa irreformável, assim entendida a definitiva na órbita administrativa, que não mais possa ser objeto de ação anulatória;
-  - X - a decisão judicial passada em julgado.
-  - XI – a dação em pagamento em bens imóveis, na forma e condições estabelecidas em lei. (Incluído pela Lcp nº 104, de 2001) (Vide Lei nº 13.259, de 2016)
-  - XII – a sentença arbitral, proferida no âmbito da arbitragem especial tributária e aduaneira, favorável ao sujeito passivo transitada em julgado; (Incluído pela Lei Complementar nº 236, de 2026)
-  - XIII – o cumprimento do acordo de mediação. (Incluído pela Lei Complementar nº 236, de 2026)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 156.** Extinguem o ==crédito tributário==:
+
+I - o pagamento;
+
+II - a compensação;
+
+III - a transação;
+
+IV - ==remissão==;
+
+V - a prescrição e a decadência;
+
+VI - a conversão de depósito em renda;
+
+VII - o pagamento antecipado e a homologação do lançamento nos termos do disposto no artigo 150 e seus §§ 1º e 4º;
+
+VIII - a consignação em pagamento, nos termos do disposto no § 2º do artigo 164;
+
+IX - a decisão administrativa irreformável, assim entendida a definitiva na órbita administrativa, que não mais possa ser objeto de ação anulatória;
+
+X - a decisão judicial passada em julgado.
+
+XI – a dação em pagamento em bens imóveis, na forma e condições estabelecidas em lei. (Incluído pela Lcp nº 104, de 2001) (Vide Lei nº 13.259, de 2016)
+
+XII – a sentença arbitral, proferida no âmbito da arbitragem especial tributária e aduaneira, favorável ao sujeito passivo transitada em julgado; (Incluído pela Lei Complementar nº 236, de 2026)
+
+XIII – o cumprimento do acordo de mediação. (Incluído pela Lei Complementar nº 236, de 2026)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** No que diz respeito às hipóteses de suspensão da exigibilidade, extinção e exclusão do crédito tributário, assinale a opção correta. - A) A fiança bancária equipara-se ao depósito integral para fins de suspensão da exigibilidade do crédito tributário. - B) A remissão é hipótese de extinção do crédito tributário. - C) A anistia é hipótese de suspensão da exigibilidade do crédito tributário. - D) A dação em pagamento de bens móveis é hipótese de extinção do crédito tributário. - E) A moratória é hipótese de extinção do crédito tributário. **Gabarito:** B. **Justificativa:** A remissão é causa de extinção do crédito tributário, e não exclusão ou suspensão.
 
@@ -3185,22 +3745,33 @@ Art. 156. Extinguem o crédito tributário:
 
 **Art. 92 · Lei 4.320**
 
-Art. 92. A dívida flutuante compreende:
-  - I - os restos a pagar, excluídos os serviços da dívida;
-  - II - os serviços da dívida a pagar;
-  - III - os depósitos;
-  - IV - os débitos de tesouraria.
-  - Parágrafo único. O registro dos restos a pagar far-se-á por exercício e por credor distinguindo-se as despesas processadas das não processadas.
+**Art. 92.** A dívida flutuante compreende:
+
+I - os restos a pagar, excluídos os serviços da dívida;
+
+II - os serviços da dívida a pagar;
+
+III - os depósitos;
+
+IV - os débitos de tesouraria.
+
+Parágrafo único. O registro dos restos a pagar far-se-á por exercício e por credor distinguindo-se as despesas processadas das não processadas.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Os saldos de depósitos de terceiros recebidos a título de cauções e garantias contratuais sob a custódia do ente público compõem a dívida flutuante da entidade. **Gabarito:** Certo. **Justificativa:** Depósitos de terceiros, como cauções e garantias, integram a dívida flutuante.
 
 **Art. 198 · CTN**
 
-Art. 198. Sem prejuízo do disposto na legislação criminal, é vedada a divulgação, por parte da Fazenda Pública ou de seus servidores, de informação obtida em razão do ofício sobre a situação econômica ou financeira do sujeito passivo ou de terceiros e sobre a natureza e o estado de seus negócios ou atividades. (Redação dada pela Lcp nº 104, de 2001)
-  - § 1o Excetuam-se do disposto neste artigo, além dos casos previstos no art. 199, os seguintes: (Redação dada pela Lcp nº 104, de 2001)
-  - I – requisição de autoridade judiciária no interesse da justiça; (Incluído pela Lcp nº 104, de 2001)
-  - II – solicitações de autoridade administrativa no interesse da Administração Pública, desde que seja comprovada a instauração regular de processo administrativo, no órgão ou na entidade respectiva, com o objetivo de investigar o sujeito passivo a que se refere a informação, por prática de infração administrativa. (Incluído pela Lcp nº 104, de 2001)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 198.** Sem prejuízo do disposto na legislação criminal, é vedada a divulgação, por parte da Fazenda Pública ou de seus servidores, de informação obtida em razão do ofício sobre a situação econômica ou financeira do sujeito passivo ou de terceiros e sobre a natureza e o estado de seus negócios ou atividades. (Redação dada pela Lcp nº 104, de 2001)
+
+§ 1o Excetuam-se do disposto neste artigo, além dos casos previstos no art. 199, os seguintes: (Redação dada pela Lcp nº 104, de 2001)
+
+I – requisição de autoridade judiciária no interesse da justiça; (Incluído pela Lcp nº 104, de 2001)
+
+II – solicitações de autoridade administrativa no interesse da Administração Pública, desde que seja comprovada a instauração regular de processo administrativo, no órgão ou na entidade respectiva, com o objetivo de investigar o sujeito passivo a que se refere a informação, por prática de infração administrativa. (Incluído pela Lcp nº 104, de 2001)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item subsequente, de acordo com a Constituição Federal de 1988 (CF) e com o Código Tributário Nacional. É permitida a divulgação pela fazenda pública de informações relativas a parcelamento e moratória. **Gabarito:** Certo. **Justificativa:** Sigilo fiscal tem exceções: a fazenda pública pode divulgar informações sobre parcelamento ou moratória, além de inscrições em dívida ativa e representações fiscais para fins penais.
 
@@ -3208,11 +3779,16 @@ Art. 198. Sem prejuízo do disposto na legislação criminal, é vedada a divulg
 
 **Art. 155 · CTN**
 
-Art. 155. A concessão da moratória em caráter individual não gera direito adquirido e será revogado de ofício, sempre que se apure que o beneficiado não satisfazia ou deixou de satisfazer as condições ou não cumprira ou deixou de cumprir os requisitos para a
-  - concessão do favor, cobrando-se o crédito acrescido de juros de mora:
-  - I - com imposição da penalidade cabível, nos casos de dolo ou simulação do beneficiado, ou de terceiro em benefício daquele;
-  - II - sem imposição de penalidade, nos demais casos.
-  - Parágrafo único. No caso do inciso I dêste artigo, o tempo decorrido entre a concessão da moratória e sua revogação não se computa para efeito da prescrição do direito à cobrança do crédito; no caso do inciso II dêste artigo, a revogação só pode ocorrer antes de prescrito o referido direito.
+**Art. 155.** A concessão da ==moratória== em caráter individual não gera direito adquirido e será revogado de ofício, sempre que se apure que o beneficiado não satisfazia ou deixou de satisfazer as condições ou não cumprira ou deixou de cumprir os requisitos para a
+
+concessão do favor, cobrando-se o crédito acrescido de juros de mora:
+
+I - com imposição da penalidade cabível, nos casos de dolo ou simulação do beneficiado, ou de terceiro em benefício daquele;
+
+II - sem imposição de penalidade, nos demais casos.
+
+Parágrafo único. No caso do inciso I dêste artigo, o tempo decorrido entre a concessão da ==moratória== e sua revogação não se computa para efeito da prescrição do direito à cobrança do crédito; no caso do inciso II dêste artigo, a revogação só pode ocorrer antes de prescrito o referido direito.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Acerca de denúncia espontânea, suspensão, extinção e exclusão do crédito tributário, julgue o item a seguir. No caso de um contribuinte em recuperação judicial requerer parcelamento de sua dívida tributária no ente da federação em que não houver regulamentação legal e específica, deverá ser aplicada a legislação geral, não podendo, nesse caso, ser o prazo de parcelamento inferior ao concedido pela lei federal específica. **Gabarito:** Certo. **Justificativa:** Sem lei específica de parcelamento para recuperação judicial, aplica-se a lei geral, com prazo não inferior ao da lei federal específica.
 
@@ -3270,10 +3846,14 @@ A isenção e a anistia são causas de exclusão do crédito tributário; não s
 
 **Art. 175 · CTN**
 
-Art. 175. Excluem o crédito tributário:
-  - I - a isenção;
-  - II - a anistia.
-  - Parágrafo único. a exclusão do crédito tributário não dispensa o cumprimento das obrigações acessórias dependentes da obrigação principal cujo crédito seja excluído, ou dela conseqüentes.
+**Art. 175.** Excluem o crédito tributário:
+
+I - a ==isenção==;
+
+II - a ==anistia==.
+
+Parágrafo único. a ==exclusão do crédito tributário== não dispensa o cumprimento das obrigações acessórias dependentes da obrigação principal cujo crédito seja excluído, ou dela conseqüentes.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** No direito tributário, a isenção é considerada uma hipótese de - A) exclusão do crédito tributário. - B) remissão do crédito tributário. - C) anistia do crédito tributário. - D) extinção do crédito tributário. - E) suspensão do crédito tributário. **Gabarito:** A. **Justificativa:** Isenção é causa de exclusão do crédito tributário, e não extinção nem suspensão.
 
@@ -3283,8 +3863,10 @@ Art. 175. Excluem o crédito tributário:
 
 **Art. 176 · CTN**
 
-Art. 176. A isenção, ainda quando prevista em contrato, é sempre decorrente de lei que especifique as condições e requisitos exigidos para a sua concessão, os tributos a que se aplica e, sendo caso, o prazo de sua duração.
-  - Parágrafo único. a isenção pode ser restrita a determinada região do território da entidade tributante, em função de condições a ela peculiares.
+**Art. 176.** A ==isenção==, ainda quando prevista em contrato, é sempre decorrente de lei que especifique as condições e requisitos exigidos para a sua concessão, os tributos a que se aplica e, sendo caso, o prazo de sua duração.
+
+Parágrafo único. a ==isenção== pode ser restrita a determinada região do território da entidade tributante, em função de condições a ela peculiares.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o próximo item, a respeito de imunidades e isenções tributárias aplicáveis às aquisições de bens e serviços. A isenção tributária é uma forma de exclusão do crédito tributário independente de lei que especifique condições e requisitos para sua concessão. **Gabarito:** Errado. **Justificativa:** Isenção exclui o crédito, mas depende de lei que fixe condições e requisitos, e não independe de lei.
 
@@ -3294,22 +3876,33 @@ Art. 176. A isenção, ainda quando prevista em contrato, é sempre decorrente d
 
 **Art. 151 · CF**
 
-Art. 151. É vedado à União:
-  - I - instituir tributo que não seja uniforme em todo o território nacional ou que implique distinção ou preferência em relação a Estado, ao Distrito Federal ou a Município, em detrimento de outro, admitida a concessão de incentivos fiscais destinados a promover o equilíbrio do desenvolvimento sócio-econômico entre as diferentes regiões do País;
-  - II - tributar a renda das obrigações da dívida pública dos Estados, do Distrito Federal e dos Municípios, bem como a remuneração e os proventos dos respectivos agentes públicos, em níveis superiores aos que fixar para suas obrigações e para seus agentes;
-  - III - instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios.
+**Art. 151.** É vedado à União:
+
+I - instituir tributo que não seja uniforme em todo o território nacional ou que implique distinção ou preferência em relação a Estado, ao Distrito Federal ou a Município, em detrimento de outro, admitida a concessão de incentivos fiscais destinados a promover o equilíbrio do desenvolvimento sócio-econômico entre as diferentes regiões do País;
+
+II - tributar a renda das obrigações da dívida pública dos Estados, do Distrito Federal e dos Municípios, bem como a remuneração e os proventos dos respectivos agentes públicos, em níveis superiores aos que fixar para suas obrigações e para seus agentes;
+
+III - instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Considere-se que, no âmbito da condução da política tributária dos Poderes Legislativo e Executivo federais, tenha sido cogitada a adoção das medidas seguintes: I isenção, por meio de lei federal, de IPTU em relação ao ITBI, no âmbito de território federal dividido em municípios. II assinatura, pelo presidente da República, de tratado internacional que dispõe sobre a isenção de ICMS de determinada mercadoria. III alteração, mediante nova lei complementar, da atual lei complementar que dispõe acerca das normas gerais do ISS, para excluir determinada atividade do rol de serviços tributáveis pelo referido imposto. Nessa situação hipotética, haverá ofensa ao princípio constitucional da proibição das isenções heterônomas caso ocorra a adoção - A) apenas da medida mencionada no item I. - B) apenas da medida prevista no item II. - C) da medida mencionada no item I ou da medida mencionada em III **Gabarito:** A. **Justificativa:** Isenção heterônoma é a concedida por ente diverso do competente; a lei federal isentando IPTU municipal ofende a vedação, e não tratado internacional ou lei complementar.
 
 **Art. 181 · CTN**
 
-Art. 181. A anistia pode ser concedida:
-  - I - em caráter geral;
-  - II - limitadamente:
-  - a) às infrações da legislação relativa a determinado tributo;
-  - b) às infrações punidas com penalidades pecuniárias até determinado montante, conjugadas ou não com penalidades de outra natureza;
-  - c) a determinada região do território da entidade tributante, em função de condições a ela peculiares;
-  - d) sob condição do pagamento de tributo no prazo fixado pela lei que a conceder, ou cuja fixação seja atribuída pela mesma lei à autoridade administrativa.
+**Art. 181.** A ==anistia== pode ser concedida:
+
+I - em caráter geral;
+
+II - limitadamente:
+
+a) às infrações da legislação relativa a determinado tributo;
+
+b) às infrações punidas com penalidades pecuniárias até determinado montante, conjugadas ou não com penalidades de outra natureza;
+
+c) a determinada região do território da entidade tributante, em função de condições a ela peculiares;
+
+d) sob condição do pagamento de tributo no prazo fixado pela lei que a conceder, ou cuja fixação seja atribuída pela mesma lei à autoridade administrativa.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Consoante o disposto no CTN, a anistia tributária - A) independe de lei específica do ente tributante competente, visto que sua concessão é imediata. - B) alcança infrações cometidas antes e depois da vigência da lei que a concede, desde que ainda não tenha sido constituído definitivamente o crédito tributário. - C) abrange, como regra, os atos qualificados em lei como crimes ou contravenções, desde que relacionados ao descumprimento de obrigação tributária acessória. - D) extingue o tributo devido, alcançando tanto a obrigação principal quanto as penalidades pecuniárias decorrentes da infração, inclusive quanto a fatos geradores futuros. - E) pode ser concedida em caráter geral ou limitadamente a determinada região do território da entidade tributante, em função de condições a ela peculiares. **Gabarito:** E. **Justificativa:** Anistia pode ser geral ou limitada a região do território, por condições peculiares, e não imediata sem lei.
 
@@ -3317,15 +3910,24 @@ Art. 181. A anistia pode ser concedida:
 
 **Art. 97 · CTN**
 
-Art. 97. Sòmente a lei pode estabelecer:
-  - I - a instituição de tributos, ou a sua extinção;
-  - II - a majoração de tributos, ou sua redução, ressalvado o disposto nos arts. 21, 26, 39, 57 e 65;
-  - III - a definição do fato gerador da obrigação tributária principal, ressalvado o disposto no inciso I do § 3º do art. 52, e do seu sujeito passivo;
-  - IV - a fixação de alíquota do tributo e da sua base de cálculo, ressalvado o disposto nos arts. 21, 26, 39, 57 e 65;
-  - V - a cominação de penalidades para as ações ou omissões contrárias a seus dispositivos, ou para outras infrações nela definidas;
-  - VI - as hipóteses de exclusão, suspensão e extinção de créditos tributários, ou de dispensa ou redução de penalidades.
-  - § 1º Equipara-se à majoração do tributo a modificação da sua base de cálculo, que importe em torná-lo mais oneroso.
-  - § 2º Não constitui majoração de tributo, para os fins do disposto no inciso II dêste artigo, a atualização do valor monetário da respectiva base de cálculo.
+**Art. 97.** Sòmente a lei pode estabelecer:
+
+I - a instituição de tributos, ou a sua extinção;
+
+II - a majoração de tributos, ou sua redução, ressalvado o disposto nos arts. 21, 26, 39, 57 e 65;
+
+III - a definição do fato gerador da obrigação tributária principal, ressalvado o disposto no inciso I do § 3º do art. 52, e do seu sujeito passivo;
+
+IV - a fixação de alíquota do tributo e da sua base de cálculo, ressalvado o disposto nos arts. 21, 26, 39, 57 e 65;
+
+V - a cominação de penalidades para as ações ou omissões contrárias a seus dispositivos, ou para outras infrações nela definidas;
+
+VI - as hipóteses de ==exclusão==, suspensão e extinção de créditos tributários, ou de dispensa ou redução de penalidades.
+
+§ 1º Equipara-se à majoração do tributo a modificação da sua base de cálculo, que importe em torná-lo mais oneroso.
+
+§ 2º Não constitui majoração de tributo, para os fins do disposto no inciso II dêste artigo, a atualização do valor monetário da respectiva base de cálculo.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** No que concerne à anistia tributária, assinale a opção correta à luz do disposto no CTN. - A) A anistia tributária pode ser concedida limitadamente a contribuintes com idade avançada. - B) A concessão da anistia tributária exige aprovação por meio de lei. - C) A concessão da anistia tributária alcança os atos que sejam praticados com simulação pelo sujeito passivo, desde que não configurem crime. - D) A anistia tributária pode abranger infrações cometidas antes ou após a vigência da norma que a concede. - E) A concessão da anistia tributária alcança os atos qualificados em lei como crimes ou contravenções, desde que de natureza tributária. **Gabarito:** B. **Justificativa:** A concessão de anistia exige lei, e não ato administrativo.
 
@@ -3397,21 +3999,36 @@ O crédito tributário se extingue, entre outras causas, por pagamento, compensa
 
 **Art. 156 · CTN**
 
-Art. 156. Extinguem o crédito tributário:
-  - I - o pagamento;
-  - II - a compensação;
-  - III - a transação;
-  - IV - remissão;
-  - V - a prescrição e a decadência;
-  - VI - a conversão de depósito em renda;
-  - VII - o pagamento antecipado e a homologação do lançamento nos termos do disposto no artigo 150 e seus §§ 1º e 4º;
-  - VIII - a consignação em pagamento, nos termos do disposto no § 2º do artigo 164;
-  - IX - a decisão administrativa irreformável, assim entendida a definitiva na órbita administrativa, que não mais possa ser objeto de ação anulatória;
-  - X - a decisão judicial passada em julgado.
-  - XI – a dação em pagamento em bens imóveis, na forma e condições estabelecidas em lei. (Incluído pela Lcp nº 104, de 2001) (Vide Lei nº 13.259, de 2016)
-  - XII – a sentença arbitral, proferida no âmbito da arbitragem especial tributária e aduaneira, favorável ao sujeito passivo transitada em julgado; (Incluído pela Lei Complementar nº 236, de 2026)
-  - XIII – o cumprimento do acordo de mediação. (Incluído pela Lei Complementar nº 236, de 2026)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 156.** Extinguem o ==crédito tributário==:
+
+I - o pagamento;
+
+II - a ==compensação==;
+
+III - a transação;
+
+IV - remissão;
+
+V - a ==prescrição== e a ==decadência==;
+
+VI - a conversão de depósito em renda;
+
+VII - o pagamento antecipado e a homologação do lançamento nos termos do disposto no artigo 150 e seus §§ 1º e 4º;
+
+VIII - a consignação em pagamento, nos termos do disposto no § 2º do artigo 164;
+
+IX - a decisão administrativa irreformável, assim entendida a definitiva na órbita administrativa, que não mais possa ser objeto de ação anulatória;
+
+X - a decisão judicial passada em julgado.
+
+XI – a dação em pagamento em bens imóveis, na forma e condições estabelecidas em lei. (Incluído pela Lcp nº 104, de 2001) (Vide Lei nº 13.259, de 2016)
+
+XII – a sentença arbitral, proferida no âmbito da arbitragem especial tributária e aduaneira, favorável ao sujeito passivo transitada em julgado; (Incluído pela Lei Complementar nº 236, de 2026)
+
+XIII – o cumprimento do acordo de mediação. (Incluído pela Lei Complementar nº 236, de 2026)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Assinale a opção em que é corretamente apresentada causa de extinção do crédito tributário, de acordo com o CTN. - A) depósito do montante integral - B) moratória - C) anistia - D) compensação - E) isenção **Gabarito:** D. **Justificativa:** A compensação extingue o crédito tributário, e não depósito, moratória, anistia ou isenção, que suspendem a exigibilidade ou excluem o crédito.
 
@@ -3419,10 +4036,14 @@ Art. 156. Extinguem o crédito tributário:
 
 **Art. 173 · CTN**
 
-Art. 173. O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados:
-  - I - do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado;
-  - II - da data em que se tornar definitiva a decisão que houver anulado, por vício formal, o lançamento anteriormente efetuado.
-  - Parágrafo único. O direito a que se refere êste artigo extingue-se definitivamente com o decurso do prazo nêle previsto, contado da data em que tenha sido iniciada a constituição do crédito tributário pela notificação, ao sujeito passivo, de qualquer medida preparatória indispensável ao lançamento.
+**Art. 173.** O direito de a Fazenda Pública constituir o ==crédito tributário== extingue-se após 5 (cinco) anos, contados:
+
+I - do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado;
+
+II - da data em que se tornar definitiva a decisão que houver anulado, por vício formal, o lançamento anteriormente efetuado.
+
+Parágrafo único. O direito a que se refere êste artigo extingue-se definitivamente com o decurso do prazo nêle previsto, contado da data em que tenha sido iniciada a constituição do ==crédito tributário== pela notificação, ao sujeito passivo, de qualquer medida preparatória indispensável ao lançamento.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** De acordo com o disposto no CTN, a decadência tributária - A) extingue apenas a exigibilidade do crédito tributário, sem extinguir o próprio crédito. - B) é instituto aplicável exclusivamente aos tributos sujeitos a lançamento por homologação. - C) ocorre quando o sujeito passivo perde o direito de impugnar administrativamente o lançamento tributário. - D) consiste na perda do direito de a fazenda pública constituir o crédito tributário pelo lançamento, em razão do decurso do prazo legal. - E) corresponde à perda do direito de a fazenda pública ajuizar execução fiscal para cobrança de crédito tributário já definitivamente constituído. **Gabarito:** D. **Justificativa:** Decadência é a perda do direito de a fazenda pública constituir o crédito pelo lançamento, pelo decurso do prazo, e não perda do direito de cobrar (prescrição).
 
@@ -3432,15 +4053,24 @@ Art. 173. O direito de a Fazenda Pública constituir o crédito tributário exti
 
 **Art. 174 · CTN**
 
-Art. 174. A ação para a cobrança do crédito tributário prescreve em cinco anos, contados da data da sua constituição definitiva.
-  - § 1º A prescrição se interrompe: (Renumerado pela Lei Complementar nº 236, de 2026)
-  - I – pelo despacho do juiz que ordenar a citação em execução fiscal; (Redação dada pela Lcp nº 118, de 2005)
-  - II – pelo protesto extrajudicial da certidão de dívida ativa ou pelo protesto judicial; (Redação dada pela Lei Complementar nº 236, de 2026)
-  - III - por qualquer ato judicial que constitua em mora o devedor;
-  - IV - por qualquer ato inequívoco ainda que extrajudicial, que importe em reconhecimento do débito pelo devedor.
-  - V – pela instauração do procedimento de mediação, nos termos da legislação específica; (Incluído pela Lei Complementar nº 236, de 2026)
-  - VI – pela instituição da arbitragem especial tributária e aduaneira, retroagindo à data do requerimento de submissão da controvérsia à arbitragem; (Incluído pela Lei Complementar nº 236, de 2026)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 174.** A ação para a cobrança do ==crédito tributário== prescreve em cinco anos, contados da data da sua constituição definitiva.
+
+§ 1º A ==prescrição== se interrompe: (Renumerado pela Lei Complementar nº 236, de 2026)
+
+I – pelo despacho do juiz que ordenar a citação em execução fiscal; (Redação dada pela Lcp nº 118, de 2005)
+
+II – pelo protesto extrajudicial da certidão de dívida ativa ou pelo protesto judicial; (Redação dada pela Lei Complementar nº 236, de 2026)
+
+III - por qualquer ato judicial que constitua em mora o devedor;
+
+IV - por qualquer ato inequívoco ainda que extrajudicial, que importe em reconhecimento do débito pelo devedor.
+
+V – pela instauração do procedimento de mediação, nos termos da legislação específica; (Incluído pela Lei Complementar nº 236, de 2026)
+
+VI – pela instituição da arbitragem especial tributária e aduaneira, retroagindo à data do requerimento de submissão da controvérsia à arbitragem; (Incluído pela Lei Complementar nº 236, de 2026)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Acerca do crédito tributário, da responsabilidade tributária, da prescrição e da decadência, julgue o item subsequente. O protesto interrompe a prescrição para a cobrança do crédito tributário. **Gabarito:** Certo. **Justificativa:** O protesto judicial interrompe a prescrição da cobrança do crédito tributário, ao lado do despacho que ordena a citação e do reconhecimento do débito.
 
@@ -3450,17 +4080,28 @@ Art. 174. A ação para a cobrança do crédito tributário prescreve em cinco a
 
 **Art. 151 · CTN**
 
-Art. 151. Suspendem a exigibilidade do crédito tributário:
-  - I - moratória;
-  - II - o depósito do seu montante integral;
-  - III – as impugnações, os recursos e a manifestação de inconformidade, nos termos das leis reguladoras do processo tributário administrativo; (Redação dada pela Lei Complementar nº 236, de 2026)
-  - IV - a concessão de medida liminar em mandado de segurança.
-  - V – a concessão de medida liminar ou de tutela provisória, em outras espécies de ação judicial; (Redação dada pela Lei Complementar nº 236, de 2026)
-  - VI – o parcelamento. (Incluído pela Lcp nº 104, de 2001)
-  - VII – a instituição da arbitragem especial tributária e aduaneira, nos termos da legislação específica; (Incluído pela Lei Complementar nº 236, de 2026)
-  - VIII – a proposta de transação aceita pela administração, nos termos da legislação específica; (Incluído pela Lei Complementar nº 236, de 2026)
-  - IX – o acordo decorrente de mediação, até a sua eventual dissolução, nos termos da legislação específica; (Incluído pela Lei Complementar nº 236, de 2026)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 151.** Suspendem a exigibilidade do ==crédito tributário==:
+
+I - ==moratória==;
+
+II - o depósito do seu montante integral;
+
+III – as impugnações, os recursos e a manifestação de inconformidade, nos termos das leis reguladoras do processo tributário administrativo; (Redação dada pela Lei Complementar nº 236, de 2026)
+
+IV - a concessão de medida liminar em mandado de segurança.
+
+V – a concessão de medida liminar ou de tutela provisória, em outras espécies de ação judicial; (Redação dada pela Lei Complementar nº 236, de 2026)
+
+VI – o parcelamento. (Incluído pela Lcp nº 104, de 2001)
+
+VII – a instituição da arbitragem especial tributária e aduaneira, nos termos da legislação específica; (Incluído pela Lei Complementar nº 236, de 2026)
+
+VIII – a proposta de transação aceita pela administração, nos termos da legislação específica; (Incluído pela Lei Complementar nº 236, de 2026)
+
+IX – o acordo decorrente de mediação, até a sua eventual dissolução, nos termos da legislação específica; (Incluído pela Lei Complementar nº 236, de 2026)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Acerca da suspensão e da extinção do crédito tributário, assinale a opção correta. - A) Um contribuinte que possua um débito fiscal não poderá obter a extinção da obrigação tributária com a mera dação em pagamento em bens imóveis, ainda que o valor dos bens seja suficiente para a satisfação do débito, dada a falta de liquidez imediata dos referidos bens. - B) Não se admite a compensação de crédito tributário como meio para a extinção de um crédito tributário, por ausência de previsão legal. - C) Suspendem a exigibilidade do crédito tributário, entre outras causas, a moratória, o depósito do seu montante integral, as reclamações e os recursos, nos termos das leis reguladoras do processo tributário administrativo, e o parcelamento. - D) A moratória não pode ser concedida em caráter geral, devendo sê-lo em caráter individual, por meio de despacho da autoridade administrativa. - E) Caso a le **Gabarito:** C. **Justificativa:** São causas de suspensão: moratória, depósito integral, reclamações e recursos administrativos e parcelamento, e não extinção.
 
@@ -3470,11 +4111,16 @@ Art. 151. Suspendem a exigibilidade do crédito tributário:
 
 **Art. 163 · CTN**
 
-Art. 163. Existindo simultaneamente dois ou mais débitos vencidos do mesmo sujeito passivo para com a mesma pessoa jurídica de direito público, relativos ao mesmo ou a diferentes tributos ou provenientes de penalidade pecuniária ou juros de mora, a autoridade administrativa competente para receber o pagamento determinará a respectiva imputação, obedecidas as seguintes regras, na ordem em que enumeradas:
-  - I - em primeiro lugar, aos débitos por obrigação própria, e em segundo lugar aos decorrentes de responsabilidade tributária;
-  - II - primeiramente, às contribuições de melhoria, depois às taxas e por fim aos impostos;
-  - III - na ordem crescente dos prazos de prescrição;
-  - IV - na ordem decrescente dos montantes.
+**Art. 163.** Existindo simultaneamente dois ou mais débitos vencidos do mesmo sujeito passivo para com a mesma pessoa jurídica de direito público, relativos ao mesmo ou a diferentes tributos ou provenientes de penalidade pecuniária ou juros de mora, a autoridade administrativa competente para receber o pagamento determinará a respectiva imputação, obedecidas as seguintes regras, na ordem em que enumeradas:
+
+I - em primeiro lugar, aos débitos por obrigação própria, e em segundo lugar aos decorrentes de responsabilidade tributária;
+
+II - primeiramente, às contribuições de melhoria, depois às taxas e por fim aos impostos;
+
+III - na ordem crescente dos prazos de ==prescrição==;
+
+IV - na ordem decrescente dos montantes.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item subsecutivo, acerca do sigilo fiscal, da responsabilidade tributária e de hipóteses de extinção e suspensão da exigibilidade do crédito tributário. Em matéria tributária, são critérios de imputação do pagamento a ordem crescente dos prazos de prescrição e a ordem decrescente dos montantes devidos. **Gabarito:** Certo. **Justificativa:** Na imputação do pagamento, vale a ordem crescente dos prazos de prescrição e, depois, a ordem decrescente dos montantes devidos.
 
@@ -3530,12 +4176,18 @@ O sujeito passivo tem direito à restituição total ou parcial do tributo indev
 
 **Art. 168 · CTN**
 
-Art. 168. O direito de pleitear a restituição extingue-se com o decurso do prazo de 5 (cinco) anos, contados:
-  - I - nas hipótese dos incisos I e II do art. 165, da data da extinção do crédito tributário; (Vide art 3 da LCp nº 118, de 2005)
-  - II - na hipótese do inciso III do art. 165, da data em que se tornar definitiva a decisão administrativa ou passar em julgado a decisão judicial que tenha reformado, anulado, revogado ou rescindido a decisão condenatória.
-  - § 1º (VETADO). (Incluído pela Lei Complementar nº 236, de 2026)
-  - § 2º O disposto no caput deste artigo aplica-se à habilitação do indébito perante a administração tributária. (Incluído pela Lei Complementar nº 236, de 2026)
-  - § 3º O prazo para habilitação prevista no § 2º deste artigo contar-se-á da certificação do trânsito em julgado. (Incluído pela Lei Complementar nº 236, de 2026)
+**Art. 168.** O direito de pleitear a ==restituição== extingue-se com o decurso do prazo de 5 (cinco) anos, contados:
+
+I - nas hipótese dos incisos I e II do art. 165, da data da ==extinção do crédito tributário==; (Vide art 3 da LCp nº 118, de 2005)
+
+II - na hipótese do inciso III do art. 165, da data em que se tornar definitiva a decisão administrativa ou passar em julgado a decisão judicial que tenha reformado, anulado, revogado ou rescindido a decisão condenatória.
+
+§ 1º (VETADO). (Incluído pela Lei Complementar nº 236, de 2026)
+
+§ 2º O disposto no caput deste artigo aplica-se à habilitação do indébito perante a administração tributária. (Incluído pela Lei Complementar nº 236, de 2026)
+
+§ 3º O prazo para habilitação prevista no § 2º deste artigo contar-se-á da certificação do ==trânsito em julgado==. (Incluído pela Lei Complementar nº 236, de 2026)
+
 
 > **Como já foi cobrado (questão inédita):** Quando a restituição decorre de reforma, anulação, revogação ou rescisão de decisão condenatória, o prazo de cinco anos para pleiteá-la conta-se sempre da data da extinção do crédito tributário. **Gabarito:** Errado. **Justificativa:** Na restituição por reforma, anulação, revogação ou rescisão de decisão condenatória, o prazo conta da data em que se tornar definitiva a decisão, e não sempre da extinção.
 
@@ -3543,10 +4195,14 @@ Art. 168. O direito de pleitear a restituição extingue-se com o decurso do pra
 
 **Art. 165 · CTN**
 
-Art. 165. O sujeito passivo tem direito, independentemente de prévio protesto, à restituição total ou parcial do tributo, seja qual fôr a modalidade do seu pagamento, ressalvado o disposto no § 4º do art. 162, nos seguintes casos:
-  - I - cobrança ou pagamento espontâneo de tributo indevido ou maior que o devido em face da legislação tributária aplicável, ou da natureza ou circunstâncias materiais do fato gerador efetivamente ocorrido;
-  - II - êrro na edificação do sujeito passivo, na determinação da alíquota aplicável, no cálculo do montante do débito ou na elaboração ou conferência de qualquer documento relativo ao pagamento;
-  - III - reforma, anulação, revogação ou rescisão de decisão condenatória.
+**Art. 165.** O sujeito passivo tem direito, independentemente de ==prévio protesto==, à ==restituição== total ou parcial do tributo, seja qual fôr a modalidade do seu pagamento, ressalvado o disposto no § 4º do art. 162, nos seguintes casos:
+
+I - cobrança ou pagamento espontâneo de tributo indevido ou maior que o devido em face da legislação tributária aplicável, ou da natureza ou circunstâncias materiais do fato gerador efetivamente ocorrido;
+
+II - êrro na edificação do sujeito passivo, na determinação da alíquota aplicável, no cálculo do montante do débito ou na elaboração ou conferência de qualquer documento relativo ao pagamento;
+
+III - reforma, anulação, revogação ou rescisão de decisão condenatória.
+
 
 > **Como já foi cobrado (questão inédita):** Quando o tributo é pago em valor maior que o devido, a restituição só pode ser pleiteada se o sujeito passivo tiver feito prévio protesto. **Gabarito:** Errado. **Justificativa:** A restituição do pagamento a maior independe de prévio protesto.
 
@@ -3554,7 +4210,8 @@ Art. 165. O sujeito passivo tem direito, independentemente de prévio protesto, 
 
 **Art. 166 · CTN**
 
-Art. 166. A restituição de tributos que comportem, por sua natureza, transferência do respectivo encargo financeiro sòmente será feita a quem prove haver assumido o referido encargo, ou, no caso de tê-lo transferido a terceiro, estar por êste expressamente autorizado a recebê-la.
+**Art. 166.** A ==restituição== de tributos que comportem, por sua natureza, transferência do respectivo encargo financeiro sòmente será feita a quem prove haver assumido o referido encargo, ou, no caso de tê-lo transferido a terceiro, estar por êste expressamente autorizado a recebê-la.
+
 
 > **Como já foi cobrado (questão inédita):** Nos tributos que comportem transferência do encargo financeiro, quem pagou ao Fisco pode receber a restituição sem provar que assumiu o encargo e sem autorização do terceiro que o suportou. **Gabarito:** Errado. **Justificativa:** Em tributo com transferência de encargo, a restituição exige prova de assunção do encargo ou autorização do terceiro; sem provar não se restitui.
 
@@ -3562,8 +4219,10 @@ Art. 166. A restituição de tributos que comportem, por sua natureza, transfer�
 
 **Art. 167 · CTN**
 
-Art. 167. A restituição total ou parcial do tributo dá lugar à restituição, na mesma proporção, dos juros de mora e das penalidades pecuniárias, salvo as referentes a infrações de caráter formal não prejudicadas pela causa da restituição.
-  - Parágrafo único. A restituição vence juros não capitalizáveis, a partir do trânsito em julgado da decisão definitiva que a determinar.
+**Art. 167.** A ==restituição== total ou parcial do tributo dá lugar à ==restituição==, na mesma proporção, dos juros de mora e das penalidades pecuniárias, salvo as referentes a infrações de caráter formal não prejudicadas pela causa da ==restituição==.
+
+Parágrafo único. A ==restituição== vence juros não capitalizáveis, a partir do ==trânsito em julgado== da decisão definitiva que a determinar.
+
 
 > **Como já foi cobrado (questão inédita):** A restituição de tributo vence juros capitalizáveis, contados a partir do trânsito em julgado da decisão definitiva que a determinar. **Gabarito:** Errado. **Justificativa:** Os juros na restituição são não capitalizáveis e contam do trânsito em julgado da decisão definitiva, e não capitalizáveis.
 
@@ -3571,8 +4230,10 @@ Art. 167. A restituição total ou parcial do tributo dá lugar à restituição
 
 **Art. 169 · CTN**
 
-Art. 169. Prescreve em dois anos a ação anulatória da decisão administrativa que denegar a restituição.
-  - Parágrafo único. O prazo de prescrição é interrompido pelo início da ação judicial, recomeçando o seu curso, por metade, a partir da data da intimação validamente feita ao representante judicial da Fazenda Pública interessada.
+**Art. 169.** Prescreve em dois anos a ação anulatória da decisão administrativa que denegar a ==restituição==.
+
+Parágrafo único. O prazo de prescrição é interrompido pelo início da ação judicial, recomeçando o seu curso, por metade, a partir da data da intimação validamente feita ao representante judicial da Fazenda Pública interessada.
+
 
 > **Como já foi cobrado (questão inédita):** A ação anulatória da decisão administrativa que denegar a restituição prescreve em dois anos. O início da ação judicial interrompe a prescrição, que recomeça seu curso por metade a partir da intimação validamente feita ao representante judicial da Fazenda Pública interessada. **Gabarito:** Certo. **Justificativa:** A ação anulatória da decisão administrativa que denegar a restituição prescreve em dois anos; a ação interrompe a prescrição, que recomeça por metade após intimação do representante da Fazenda.
 
@@ -3630,8 +4291,10 @@ As garantias do crédito tributário não variam conforme a natureza do tributo,
 
 **Art. 185 · CTN**
 
-Art. 185. Presume-se fraudulenta a alienação ou oneração de bens ou rendas, ou seu comêço, por sujeito passivo em débito para com a Fazenda Pública, por crédito tributário regularmente inscrito como dívida ativa.(Redação dada pela Lcp nº 118, de 2005)
-  - Parágrafo único. O disposto neste artigo não se aplica na hipótese de terem sido reservados, pelo devedor, bens ou rendas suficientes ao total pagamento da dívida inscrita. (Redação dada pela Lcp nº 118, de 2005)
+**Art. 185.** Presume-se ==fraudulenta== a ==alienação== ou oneração de bens ou rendas, ou seu comêço, por sujeito passivo em débito para com a Fazenda Pública, por crédito tributário regularmente inscrito como ==dívida ativa==.(Redação dada pela Lcp nº 118, de 2005)
+
+Parágrafo único. O disposto neste artigo não se aplica na hipótese de terem sido reservados, pelo devedor, bens ou rendas suficientes ao total pagamento da dívida inscrita. (Redação dada pela Lcp nº 118, de 2005)
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Com base nas disposições do Código Tributário Nacional referentes às garantias e aos privilégios do crédito tributário e às certidões, julgue o próximo item. Presume-se fraudulenta a alienação de bens após a inscrição em dívida ativa do crédito tributário. **Gabarito:** Certo. **Justificativa:** Presume-se fraudulenta a alienação após inscrição em dívida ativa, salvo reserva de bens suficientes.
 
@@ -3639,9 +4302,12 @@ Art. 185. Presume-se fraudulenta a alienação ou oneração de bens ou rendas, 
 
 **Art. 188 · CTN**
 
-Art. 188. São extraconcursais os créditos tributários decorrentes de fatos geradores ocorridos no curso do processo de falência. (Redação dada pela Lcp nº 118, de 2005)
-  - § 1º Contestado o crédito tributário, o juiz remeterá as partes ao processo competente, mandando reservar bens suficientes à extinção total do crédito e seus acrescidos, se a massa não puder efetuar a garantia da instância por outra forma, ouvido, quanto à natureza e valor dos bens reservados, o representante da Fazenda Pública interessada.
-  - § 2º O disposto neste artigo aplica-se aos processos de concordata.
+**Art. 188.** São ==extraconcursais== os créditos tributários decorrentes de ==fatos geradores== ocorridos no curso do processo de ==falência==. (Redação dada pela Lcp nº 118, de 2005)
+
+§ 1º Contestado o crédito tributário, o juiz remeterá as partes ao processo competente, mandando reservar bens suficientes à extinção total do crédito e seus acrescidos, se a massa não puder efetuar a garantia da instância por outra forma, ouvido, quanto à natureza e valor dos bens reservados, o representante da Fazenda Pública interessada.
+
+§ 2º O disposto neste artigo aplica-se aos processos de concordata.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Acerca das garantias e dos privilégios do crédito tributário, assinale a opção correta. - A) Os créditos tributários decorrentes de fatos geradores ocorridos no curso de processo de falência são extraconcursais. - B) O crédito tributário prefere a qualquer outro, seja qual for sua natureza ou o tempo de sua constituição. - C) No caso de falência, o crédito tributário prefere aos créditos extraconcursais ou às importâncias passíveis de restituição, podendo a lei estabelecer limites e condições para a preferência dos créditos decorrentes da legislação do trabalho. - D) Em qualquer hipótese, a administração pública da União, dos estados, do Distrito Federal, ou dos municípios não poderá celebrar contrato ou aceitar proposta em concorrência pública, caso o contratante ou proponente não faça prova da quitação de todos os tributos devidos à fazenda pública interessada, relativos à atividade em **Gabarito:** A. **Justificativa:** Créditos de fatos geradores ocorridos no curso da falência são extraconcursais, e não concursais.
 
@@ -3651,8 +4317,10 @@ Art. 188. São extraconcursais os créditos tributários decorrentes de fatos ge
 
 **Art. 183 · CTN**
 
-Art. 183. A enumeração das garantias atribuídas neste Capítulo ao crédito tributário não exclui outras que sejam expressamente previstas em lei, em função da natureza ou das características do tributo a que se refiram.
-  - Parágrafo único. A natureza das garantias atribuídas ao crédito tributário não altera a natureza dêste nem a da obrigação tributária a que corresponda.
+**Art. 183.** A enumeração das garantias atribuídas neste Capítulo ao crédito tributário não exclui outras que sejam expressamente previstas em lei, em função da natureza ou das características do tributo a que se refiram.
+
+Parágrafo único. A natureza das garantias atribuídas ao crédito tributário não altera a natureza dêste nem a da obrigação tributária a que corresponda.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Com base no Código Tributário Nacional (CTN) e na jurisprudência dos tribunais superiores, julgue o item seguinte, referente ao crédito tributário e à administração tributária. O CTN diferencia o nível das garantias do crédito tributário de acordo com a espécie de tributo envolvido, tendo as contribuições previdenciárias e sociais preferência em relação às demais. **Gabarito:** Errado. **Justificativa:** As garantias do crédito tributário não variam conforme a natureza do tributo; contribuições previdenciárias e sociais não têm preferência por esse critério.
 
@@ -3662,21 +4330,31 @@ Art. 183. A enumeração das garantias atribuídas neste Capítulo ao crédito t
 
 **Art. 186 · CTN**
 
-Art. 186. O crédito tributário prefere a qualquer outro, seja qual for sua natureza ou o tempo de sua constituição, ressalvados os créditos decorrentes da legislação do trabalho ou do acidente de trabalho. (Redação dada pela Lcp nº 118, de 2005)
-  - Parágrafo único. Na falência: (Incluído pela Lcp nº 118, de 2005)
-  - I – o crédito tributário não prefere aos créditos extraconcursais ou às importâncias passíveis de restituição, nos termos da lei falimentar, nem aos créditos com garantia real, no limite do valor do bem gravado; (Incluído pela Lcp nº 118, de 2005)
-  - II – a lei poderá estabelecer limites e condições para a preferência dos créditos decorrentes da legislação do trabalho; e (Incluído pela Lcp nº 118, de 2005)
-  - III – a multa tributária prefere apenas aos créditos subordinados. (Incluído pela Lcp nº 118, de 2005)
+**Art. 186.** O crédito tributário prefere a qualquer outro, seja qual for sua natureza ou o tempo de sua constituição, ressalvados os créditos decorrentes da legislação do trabalho ou do acidente de trabalho. (Redação dada pela Lcp nº 118, de 2005)
+
+Parágrafo único. Na ==falência==: (Incluído pela Lcp nº 118, de 2005)
+
+I – o crédito tributário não prefere aos créditos ==extraconcursais== ou às importâncias passíveis de restituição, nos termos da lei falimentar, nem aos créditos com garantia real, no limite do valor do bem gravado; (Incluído pela Lcp nº 118, de 2005)
+
+II – a lei poderá estabelecer limites e condições para a preferência dos créditos decorrentes da legislação do trabalho; e (Incluído pela Lcp nº 118, de 2005)
+
+III – a multa tributária prefere apenas aos créditos subordinados. (Incluído pela Lcp nº 118, de 2005)
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item seguinte, no que diz respeito a crédito e administração tributários. Na falência, o crédito tributário não prefere aos créditos extraconcursais ou às importâncias passíveis de restituição nem aos créditos com garantia real, no limite do valor do bem gravado. **Gabarito:** Certo. **Justificativa:** Na falência, o crédito tributário não prefere a extraconcursais, restituições nem a créditos com garantia real, no limite do bem gravado.
 
 **Art. 187 · CTN**
 
-Art. 187. A cobrança judicial do crédito tributário não é sujeita a concurso de credores ou habilitação em falência, recuperação judicial, concordata, inventário ou arrolamento. (Redação dada pela Lcp nº 118, de 2005) (Vide ADPF 357)
-  - Parágrafo único. O concurso de preferência sòmente se verifica entre pessoas jurídicas de direito público, na seguinte ordem: (Vide ADPF 357)
-  - I - União; (Vide ADPF 357)
-  - II - Estados, Distrito Federal e Territórios, conjuntamente e pró rata; (Vide ADPF 357)
-  - III - Municípios, conjuntamente e pró rata. (Vide ADPF 357)
+**Art. 187.** A cobrança judicial do crédito tributário não é sujeita a concurso de credores ou habilitação em ==falência==, recuperação judicial, concordata, inventário ou arrolamento. (Redação dada pela Lcp nº 118, de 2005) (Vide ADPF 357)
+
+Parágrafo único. O concurso de preferência sòmente se verifica entre pessoas jurídicas de direito público, na seguinte ordem: (Vide ADPF 357)
+
+I - União; (Vide ADPF 357)
+
+II - Estados, Distrito Federal e Territórios, conjuntamente e pró rata; (Vide ADPF 357)
+
+III - Municípios, conjuntamente e pró rata. (Vide ADPF 357)
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Julgue o item a seguir, relativo a garantias e privilégios do crédito tributário, com base na jurisprudência dos tribunais superiores. No concurso de preferências entre créditos de pessoas jurídicas de direito público, os créditos da União preferem aos dos estados, do Distrito Federal e dos territórios, e os créditos de todos estes preferem aos dos municípios. **Gabarito:** Errado. **Justificativa:** O STF afastou a preferência entre entes federados; a ordem União, estados e municípios no concurso não prevalece.
 
@@ -3736,11 +4414,16 @@ A fiscalização permite à administração tributária identificar o patrimôni
 
 **Art. 198 · CTN**
 
-Art. 198. Sem prejuízo do disposto na legislação criminal, é vedada a divulgação, por parte da Fazenda Pública ou de seus servidores, de informação obtida em razão do ofício sobre a situação econômica ou financeira do sujeito passivo ou de terceiros e sobre a natureza e o estado de seus negócios ou atividades. (Redação dada pela Lcp nº 104, de 2001)
-  - § 1o Excetuam-se do disposto neste artigo, além dos casos previstos no art. 199, os seguintes: (Redação dada pela Lcp nº 104, de 2001)
-  - I – requisição de autoridade judiciária no interesse da justiça; (Incluído pela Lcp nº 104, de 2001)
-  - II – solicitações de autoridade administrativa no interesse da Administração Pública, desde que seja comprovada a instauração regular de processo administrativo, no órgão ou na entidade respectiva, com o objetivo de investigar o sujeito passivo a que se refere a informação, por prática de infração administrativa. (Incluído pela Lcp nº 104, de 2001)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 198.** Sem prejuízo do disposto na legislação criminal, é vedada a ==divulgação==, por parte da Fazenda Pública ou de seus servidores, de informação obtida em razão do ofício sobre a ==situação econômica ou financeira== do sujeito passivo ou de terceiros e sobre a natureza e o estado de seus negócios ou atividades. (Redação dada pela Lcp nº 104, de 2001)
+
+§ 1o Excetuam-se do disposto neste artigo, além dos casos previstos no art. 199, os seguintes: (Redação dada pela Lcp nº 104, de 2001)
+
+I – requisição de autoridade judiciária no interesse da justiça; (Incluído pela Lcp nº 104, de 2001)
+
+II – solicitações de autoridade administrativa no interesse da Administração Pública, desde que seja comprovada a instauração regular de processo administrativo, no órgão ou na entidade respectiva, com o objetivo de investigar o sujeito passivo a que se refere a informação, por prática de infração administrativa. (Incluído pela Lcp nº 104, de 2001)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Acerca da administração tributária, assinale a opção correta. - A) Os inventariantes são obrigados a prestar à autoridade administrativa todas as informações de que disponham com relação aos bens, negócios ou atividades de terceiros, bastando haver intimação escrita da autoridade administrativa tributária. - B) É possível o intercâmbio de informação sigilosa no âmbito da administração pública, desde que seja realizado mediante processo regularmente instaurado para esse fim, e desde que a entrega seja feita pessoalmente à autoridade solicitante, mediante recibo capaz de formalizar a transferência e assegurar a preservação do sigilo. - C) Em observância aos princípios da soberania nacional, independência nacional e não-intervenção, a fazenda pública da União não poderá permutar informações com Estados estrangeiros no interesse da arrecadação e da fiscalização de tributos, salvo se houver a **Gabarito:** B. **Justificativa:** Intercâmbio de informação sigilosa na administração pública exige processo regularmente instaurado e entrega pessoal mediante recibo, e não simples intimação.
 
@@ -3750,8 +4433,10 @@ Art. 198. Sem prejuízo do disposto na legislação criminal, é vedada a divulg
 
 **Art. 199 · CTN**
 
-Art. 199. A Fazenda Pública da União e as dos Estados, do Distrito Federal e dos Municípios prestar-se-ão mutuamente assistência para a fiscalização dos tributos respectivos e permuta de informações, na forma estabelecida, em caráter geral ou específico, por lei ou convênio.
-  - Parágrafo único. A Fazenda Pública da União, na forma estabelecida em tratados, acordos ou convênios, poderá permutar informações com Estados estrangeiros no interesse da arrecadação e da fiscalização de tributos. (Incluído pela Lcp nº 104, de 2001)
+**Art. 199.** A Fazenda Pública da União e as dos Estados, do Distrito Federal e dos Municípios prestar-se-ão mutuamente assistência para a fiscalização dos tributos respectivos e permuta de informações, na forma estabelecida, em caráter geral ou específico, por lei ou convênio.
+
+Parágrafo único. A Fazenda Pública da União, na forma estabelecida em tratados, acordos ou convênios, poderá permutar informações com Estados estrangeiros no interesse da arrecadação e da fiscalização de tributos. (Incluído pela Lcp nº 104, de 2001)
+
 
 > **Como já foi cobrado — CEBRASPE / 2021:** Considerando as disposições do Código Tributário Nacional (CTN), julgue o seguinte item. Um tratado internacional pode prever que a fazenda nacional troque informações com estados estrangeiros, no interesse da arrecadação de tributos. **Gabarito:** Certo. **Justificativa:** A fazenda nacional pode trocar informações com estados estrangeiros por tratado, acordo ou convênio.
 
@@ -3761,15 +4446,24 @@ Art. 199. A Fazenda Pública da União e as dos Estados, do Distrito Federal e d
 
 **Art. 197 · CTN**
 
-Art. 197. Mediante intimação escrita, são obrigados a prestar à autoridade administrativa tôdas as informações de que disponham com relação aos bens, negócios ou atividades de terceiros:
-  - I - os tabeliães, escrivães e demais serventuários de ofício;
-  - II - os bancos, casas bancárias, Caixas Econômicas e demais instituições financeiras;
-  - III - as emprêsas de administração de bens;
-  - IV - os corretores, leiloeiros e despachantes oficiais;
-  - V - os inventariantes;
-  - VI - os síndicos, comissários e liquidatários;
-  - VII - quaisquer outras entidades ou pessoas que a lei designe, em razão de seu cargo, ofício, função, ministério, atividade ou profissão.
-  - Parágrafo único. A obrigação prevista neste artigo não abrange a prestação de informações quanto a fatos sobre os quais o informante esteja legalmente obrigado a observar segredo em razão de cargo, ofício, função, ministério, atividade ou profissão.
+**Art. 197.** Mediante intimação escrita, são obrigados a prestar à autoridade administrativa tôdas as informações de que disponham com relação aos bens, negócios ou atividades de terceiros:
+
+I - os tabeliães, escrivães e demais serventuários de ofício;
+
+II - os bancos, casas bancárias, Caixas Econômicas e demais instituições financeiras;
+
+III - as emprêsas de administração de bens;
+
+IV - os corretores, leiloeiros e despachantes oficiais;
+
+V - os inventariantes;
+
+VI - os síndicos, comissários e liquidatários;
+
+VII - quaisquer outras entidades ou pessoas que a lei designe, em razão de seu cargo, ofício, função, ministério, atividade ou profissão.
+
+Parágrafo único. A obrigação prevista neste artigo não abrange a prestação de informações quanto a fatos sobre os quais o informante esteja legalmente obrigado a observar segredo em razão de cargo, ofício, função, ministério, atividade ou profissão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2021:** Com relação à administração tributária, julgue o item seguinte, à luz do Código Tributário Nacional. Quando intimados por escrito, tanto os leiloeiros quanto os corretores são obrigados a prestar à autoridade administrativa todas as informações de que disponham com relação a bens, negócios ou atividades de terceiros, excetuadas aquelas protegidas por sigilo legal. **Gabarito:** Certo. **Justificativa:** Leiloeiros e corretores, quando intimados por escrito, devem prestar informações sobre terceiros, salvo as protegidas por sigilo legal.
 
@@ -3779,8 +4473,10 @@ Art. 197. Mediante intimação escrita, são obrigados a prestar à autoridade a
 
 **Art. 77 · CTN**
 
-Art. 77. As taxas cobradas pela União, pelos Estados, pelo Distrito Federal ou pelos Municípios, no âmbito de suas respectivas atribuições, têm como fato gerador o exercício regular do poder de polícia, ou a utilização, efetiva ou potencial, de serviço público específico e divisível, prestado ao contribuinte ou posto à sua disposição.
-  - Parágrafo único. A taxa não pode ter base de cálculo ou fato gerador idênticos aos que correspondam a impôsto nem ser calculada em função do capital das emprêsas. (Vide Ato Complementar nº 34, de 1967)
+**Art. 77.** As taxas cobradas pela União, pelos Estados, pelo Distrito Federal ou pelos Municípios, no âmbito de suas respectivas atribuições, têm como fato gerador o exercício regular do poder de polícia, ou a utilização, efetiva ou potencial, de serviço público específico e divisível, prestado ao contribuinte ou posto à sua disposição.
+
+Parágrafo único. A taxa não pode ter base de cálculo ou fato gerador idênticos aos que correspondam a impôsto nem ser calculada em função do capital das emprêsas. (Vide Ato Complementar nº 34, de 1967)
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** No que se refere à administração tributária, julgue o item a seguir. Um tributo recolhido com a finalidade de custear a prestação de um serviço público é uma taxa. **Gabarito:** Certo. **Justificativa:** Tributo cobrado para custear serviço público específico e divisível é taxa.
 
@@ -3788,14 +4484,22 @@ Art. 77. As taxas cobradas pela União, pelos Estados, pelo Distrito Federal ou 
 
 **Art. 145 · CF**
 
-Art. 145. A União, os Estados, o Distrito Federal e os Municípios poderão instituir os seguintes tributos:
-  - I - impostos;
-  - II - taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição;
-  - III - contribuição de melhoria, decorrente de obras públicas.
-  - § 1º Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte.
-  - § 2º As taxas não poderão ter base de cálculo própria de impostos.
-  - § 3º O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente. (Incluído pela Emenda Constitucional nº 132, de 2023)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 145.** A União, os Estados, o Distrito Federal e os Municípios poderão instituir os seguintes tributos:
+
+I - impostos;
+
+II - taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição;
+
+III - contribuição de melhoria, decorrente de obras públicas.
+
+§ 1º Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à ==administração tributária==, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte.
+
+§ 2º As taxas não poderão ter base de cálculo própria de impostos.
+
+§ 3º O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Com base no que dispõe a Constituição Federal de 1988 acerca de princípios do direito tributário e de espécies de tributo, julgue o seguinte item. Sempre que possível, os tributos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio e os rendimentos, mas não as atividades econômicas do contribuinte. **Gabarito:** Errado. **Justificativa:** A administração tributária pode identificar patrimônio, rendimentos e atividades econômicas do contribuinte; afirmar mas não as atividades econômicas é erro.
 
@@ -3837,7 +4541,8 @@ As normas de fiscalização aplicam-se a pessoas naturais ou jurídicas, contrib
 
 **Art. 200 · CTN**
 
-Art. 200. As autoridades administrativas federais poderão requisitar o auxílio da fôrça pública federal, estadual ou municipal, e recìprocamente, quando vítimas de embaraço ou desacato no exercício de suas funções, ou quando necessário à efetivação de medida prevista na legislação tributária, ainda que não se configure fato definido em lei como crime ou contravenção.
+**Art. 200.** As autoridades administrativas federais poderão requisitar o auxílio da fôrça pública federal, estadual ou municipal, e recìprocamente, quando vítimas de ==embaraço== ou ==desacato== no exercício de suas funções, ou quando necessário à efetivação de medida prevista na legislação tributária, ainda que não se configure fato definido em lei como ==crime ou contravenção==.
+
 
 > **Como já foi cobrado (questão inédita):** A requisição de auxílio da força pública pelas autoridades administrativas federais só é admitida quando o embaraço ou desacato sofrido pela autoridade configurar fato definido em lei como crime ou contravenção. **Gabarito:** Errado. **Justificativa:** A requisição de força pública é admitida quando há embaraço ou desacato, ou quando necessária à efetivação de medida prevista na legislação, ainda que não configure crime ou contravenção.
 
@@ -3845,10 +4550,14 @@ Art. 200. As autoridades administrativas federais poderão requisitar o auxílio
 
 **Art. 194 · CTN**
 
-Art. 194. A legislação tributária, observado o disposto nesta Lei, regulará, em caráter geral, ou especificamente em função da natureza do tributo de que se tratar, a competência e os poderes das autoridades administrativas em matéria de fiscalização da sua aplicação.
-  - § 1º A legislação a que se refere êste artigo aplica-se às pessoas naturais ou jurídicas, contribuintes ou não, inclusive às que gozem de imunidade tributária ou de isenção de caráter pessoal. (Redação dada pela Lei Complementar nº 236, de 2026)
-  - § 2º A administração tributária deverá priorizar e disponibilizar métodos preventivos para possibilitar ao sujeito passivo autorregularizar o pagamento dos tributos e das obrigações acessórias antes da lavratura do auto de infração, nos termos da legislação específica. (Incluído pela Lei Complementar nº 236, de 2026)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 194.** A legislação tributária, observado o disposto nesta Lei, regulará, em caráter geral, ou especificamente em função da natureza do tributo de que se tratar, a competência e os poderes das autoridades administrativas em matéria de ==fiscalização== da sua aplicação.
+
+§ 1º A legislação a que se refere êste artigo aplica-se às pessoas naturais ou jurídicas, ==contribuintes ou não==, inclusive às que gozem de ==imunidade tributária== ou de ==isenção de caráter pessoal==. (Redação dada pela Lei Complementar nº 236, de 2026)
+
+§ 2º A administração tributária deverá priorizar e disponibilizar métodos preventivos para possibilitar ao sujeito passivo autorregularizar o pagamento dos tributos e das obrigações acessórias antes da lavratura do auto de infração, nos termos da legislação específica. (Incluído pela Lei Complementar nº 236, de 2026)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** As normas de fiscalização tributária não se aplicam às pessoas que gozem de imunidade tributária, mas alcançam as que tenham isenção de caráter pessoal. **Gabarito:** Errado. **Justificativa:** A fiscalização alcança também quem tem imunidade, e não apenas quem tem isenção pessoal.
 
@@ -3856,8 +4565,10 @@ Art. 194. A legislação tributária, observado o disposto nesta Lei, regulará,
 
 **Art. 195 · CTN**
 
-Art. 195. Para os efeitos da legislação tributária, não têm aplicação quaisquer disposições legais excludentes ou limitativas do direito de examinar mercadorias, livros, arquivos, documentos, papéis e efeitos comerciais ou fiscais, dos comerciantes industriais ou produtores, ou da obrigação dêstes de exibi-los.
-  - Parágrafo único. Os livros obrigatórios de escrituração comercial e fiscal e os comprovantes dos lançamentos nêles efetuados serão conservados até que ocorra a prescrição dos créditos tributários decorrentes das operações a que se refiram.
+**Art. 195.** Para os efeitos da legislação tributária, não têm aplicação quaisquer disposições legais excludentes ou limitativas do direito de examinar mercadorias, livros, arquivos, documentos, papéis e efeitos comerciais ou fiscais, dos comerciantes industriais ou produtores, ou da obrigação dêstes de exibi-los.
+
+Parágrafo único. Os livros obrigatórios de escrituração comercial e fiscal e os comprovantes dos lançamentos nêles efetuados serão conservados até que ocorra a prescrição dos créditos tributários decorrentes das operações a que se refiram.
+
 
 > **Como já foi cobrado (questão inédita):** Disposições legais que excluam ou limitem o direito de examinar mercadorias, livros, arquivos, documentos, papéis e efeitos comerciais ou fiscais não têm aplicação para os efeitos da legislação tributária. **Gabarito:** Certo. **Justificativa:** Disposições legais que excluam ou limitem o direito de examinar mercadorias, livros e documentos não têm aplicação para efeitos da legislação tributária.
 
@@ -3865,11 +4576,16 @@ Art. 195. Para os efeitos da legislação tributária, não têm aplicação qua
 
 **Art. 196 · CTN**
 
-Art. 196. A autoridade administrativa que proceder ou presidir quaisquer diligências de fiscalização lavrará os termos necessários para que se documente o procedimento, na forma da legislação aplicável. (Redação dada pela Lei Complementar nº 236, de 2026)
-  - § 1º Os têrmos a que se refere êste artigo serão lavrados, sempre que possível, em um dos livros fiscais exibidos; quando lavrados em separado dêles se entregará, à pessoa sujeita à fiscalização, cópia autenticada pela autoridade a que se refere êste artigo. (Redação dada pela Lei Complementar nº 236, de 2026)
-  - § 2º O procedimento de fiscalização será precedido de emissão de documento que preveja o início da fiscalização, o qual deverá conter as seguintes informações: (Incluído pela Lei Complementar nº 236, de 2026)
-  - I – a identificação da autoridade responsável por sua emissão, das autoridades encarregadas pela fiscalização, do contribuinte e de seus estabelecimentos objeto da fiscalização; (Incluído pela Lei Complementar nº 236, de 2026)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 196.** A autoridade administrativa que proceder ou presidir quaisquer diligências de ==fiscalização== lavrará os termos necessários para que se documente o procedimento, na forma da legislação aplicável. (Redação dada pela Lei Complementar nº 236, de 2026)
+
+§ 1º Os têrmos a que se refere êste artigo serão lavrados, sempre que possível, em um dos livros fiscais exibidos; quando lavrados em separado dêles se entregará, à pessoa sujeita à ==fiscalização==, cópia autenticada pela autoridade a que se refere êste artigo. (Redação dada pela Lei Complementar nº 236, de 2026)
+
+§ 2º O procedimento de ==fiscalização== será precedido de emissão de documento que preveja o início da ==fiscalização==, o qual deverá conter as seguintes informações: (Incluído pela Lei Complementar nº 236, de 2026)
+
+I – a identificação da autoridade responsável por sua emissão, das autoridades encarregadas pela ==fiscalização==, do contribuinte e de seus estabelecimentos objeto da ==fiscalização==; (Incluído pela Lei Complementar nº 236, de 2026)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** Quando os termos de fiscalização forem lavrados em separado dos livros fiscais exibidos, será entregue à pessoa sujeita à fiscalização cópia autenticada pela autoridade responsável. **Gabarito:** Certo. **Justificativa:** Termos lavrados em separado dos livros exibidos geram cópia autenticada entregue à pessoa fiscalizada.
 
@@ -3877,15 +4593,24 @@ Art. 196. A autoridade administrativa que proceder ou presidir quaisquer diligê
 
 **Art. 197 · CTN**
 
-Art. 197. Mediante intimação escrita, são obrigados a prestar à autoridade administrativa tôdas as informações de que disponham com relação aos bens, negócios ou atividades de terceiros:
-  - I - os tabeliães, escrivães e demais serventuários de ofício;
-  - II - os bancos, casas bancárias, Caixas Econômicas e demais instituições financeiras;
-  - III - as emprêsas de administração de bens;
-  - IV - os corretores, leiloeiros e despachantes oficiais;
-  - V - os inventariantes;
-  - VI - os síndicos, comissários e liquidatários;
-  - VII - quaisquer outras entidades ou pessoas que a lei designe, em razão de seu cargo, ofício, função, ministério, atividade ou profissão.
-  - Parágrafo único. A obrigação prevista neste artigo não abrange a prestação de informações quanto a fatos sobre os quais o informante esteja legalmente obrigado a observar segredo em razão de cargo, ofício, função, ministério, atividade ou profissão.
+**Art. 197.** Mediante intimação escrita, são obrigados a prestar à autoridade administrativa tôdas as informações de que disponham com relação aos bens, negócios ou atividades de terceiros:
+
+I - os tabeliães, escrivães e demais serventuários de ofício;
+
+II - os bancos, casas bancárias, Caixas Econômicas e demais instituições financeiras;
+
+III - as emprêsas de administração de bens;
+
+IV - os corretores, leiloeiros e despachantes oficiais;
+
+V - os inventariantes;
+
+VI - os síndicos, comissários e liquidatários;
+
+VII - quaisquer outras entidades ou pessoas que a lei designe, em razão de seu cargo, ofício, função, ministério, atividade ou profissão.
+
+Parágrafo único. A obrigação prevista neste artigo não abrange a prestação de informações quanto a fatos sobre os quais o informante esteja legalmente obrigado a observar segredo em razão de cargo, ofício, função, ministério, atividade ou profissão.
+
 
 > **Como já foi cobrado (questão inédita):** Mediante intimação escrita, bancos e demais instituições financeiras são obrigados a prestar à autoridade administrativa todas as informações de que disponham sobre bens, negócios ou atividades de terceiros, inclusive quanto a fatos sobre os quais estejam legalmente obrigados a observar segredo em razão de sua atividade. **Gabarito:** Errado. **Justificativa:** Bancos e instituições financeiras não são obrigados a informar fatos sobre os quais devam guardar sigilo; a obrigação de informar não alcança fatos protegidos por segredo em razão da atividade.
 
@@ -3945,7 +4670,8 @@ A dívida ativa regularmente inscrita goza de presunção de certeza e liquidez 
 
 **Art. 203 · CTN**
 
-Art. 203. A omissão de quaisquer dos requisitos previstos no artigo anterior, ou o erro a eles relativo, são causas de nulidade da inscrição e do processo de cobrança dela decorrente, mas a nulidade poderá ser sanada até a decisão de primeira instância, mediante substituição da certidão nula, devolvido ao sujeito passivo, acusado ou interessado o prazo para defesa, que somente poderá versar sobre a parte modificada.
+**Art. 203.** A omissão de quaisquer dos requisitos previstos no artigo anterior, ou o erro a eles relativo, são causas de nulidade da inscrição e do processo de cobrança dela decorrente, mas a nulidade poderá ser sanada até a decisão de primeira instância, mediante ==substituição== da certidão nula, devolvido ao ==sujeito passivo==, acusado ou interessado o prazo para defesa, que somente poderá versar sobre a parte modificada.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Acerca de dívida ativa, assinale a opção correta de acordo com o Código Tributário Nacional (CTN) e a jurisprudência do STJ. - A) É vedada a substituição da certidão de dívida ativa para correção de erro que resulte na modificação do sujeito passivo da execução fiscal. - B) A dívida ativa regularmente inscrita goza de presunção absoluta de certeza e liquidez. - C) A quantia devida é requisito do termo de inscrição em dívida ativa, que dispensa a apresentação da maneira de cálculo dos juros de mora. - D) Erros ou omissões quanto aos requisitos das certidões de dívida ativa constituem nulidades insanáveis. - E) A certidão de dívida ativa pode ser substituída a qualquer tempo para sanar erro formal ou material. **Gabarito:** A. **Justificativa:** Substituição da CDA para corrigir erro é possível até a decisão de primeira instância, mas vedada se mudar o sujeito passivo, e não a qualquer momento.
 
@@ -3955,8 +4681,10 @@ Art. 203. A omissão de quaisquer dos requisitos previstos no artigo anterior, o
 
 **Art. 204 · CTN**
 
-Art. 204. A dívida regularmente inscrita goza da presunção de certeza e liquidez e tem o efeito de prova pré-constituída.
-  - Parágrafo único. A presunção a que se refere este artigo é relativa e pode ser ilidida por prova inequívoca, a cargo do sujeito passivo ou do terceiro a que aproveite.
+**Art. 204.** A dívida regularmente inscrita goza da presunção de certeza e liquidez e tem o efeito de ==prova pré-constituída==.
+
+Parágrafo único. A presunção a que se refere este artigo é relativa e pode ser ilidida por prova inequívoca, a cargo do ==sujeito passivo== ou do terceiro a que aproveite.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Julgue os itens subsequentes, em relação a administração tributária e dívida ativa. A dívida regularmente inscrita em dívida ativa não tem o efeito de prova pré-constituída, salvo quando resultar de débitos inscritos referentes a penalidades pecuniárias. **Gabarito:** Errado. **Justificativa:** Dívida regularmente inscrita tem efeito de prova pré-constituída sempre, e não salvo penalidades pecuniárias.
 
@@ -3964,7 +4692,8 @@ Art. 204. A dívida regularmente inscrita goza da presunção de certeza e liqui
 
 **Art. 206 · CTN**
 
-Art. 206. Tem os mesmos efeitos previstos no artigo anterior a certidão de que conste a existência de créditos não vencidos, em curso de cobrança executiva em que tenha sido efetivada a penhora, ou cuja exigibilidade esteja suspensa.
+**Art. 206.** Tem os mesmos efeitos previstos no artigo anterior a certidão de que conste a existência de créditos não vencidos, em curso de cobrança executiva em que tenha sido efetivada a penhora, ou cuja exigibilidade esteja suspensa.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Com base nas disposições do Código Tributário Nacional referentes às garantias e aos privilégios do crédito tributário e às certidões, julgue o próximo item. No caso de o débito ter sido parcelado, o contribuinte tem direito à certidão positiva com efeitos de negativa. **Gabarito:** Certo. **Justificativa:** Parcelamento suspende a exigibilidade e autoriza certidão positiva com efeitos de negativa.
 
@@ -3974,10 +4703,14 @@ Art. 206. Tem os mesmos efeitos previstos no artigo anterior a certidão de que 
 
 **Art. 201 · CTN**
 
-Art. 201. Constitui dívida ativa tributária a proveniente de crédito dessa natureza, regularmente inscrita na repartição administrativa competente, depois de esgotado o prazo fixado, para pagamento, pela lei ou por decisão final proferida em processo regular.
-  - § 1º A fluência de juros de mora não exclui, para os efeitos deste artigo, a liquidez do crédito. (Redação dada pela Lei Complementar nº 236, de 2026)
-  - § 2º O controle de legalidade da inscrição em dívida ativa consiste na análise, pela Fazenda Pública, dos requisitos de certeza, liquidez e exigibilidade, essenciais à formação do título executivo, e constitui direito do contribuinte e dever da Fazenda Pública credora, que poderá realizá-lo a qualquer tempo, de ofício ou a requerimento do interessado. (Incluído pela Lei Complementar nº 236, de 2026)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 201.** Constitui ==dívida ativa== tributária a proveniente de crédito dessa natureza, regularmente inscrita na repartição administrativa competente, depois de esgotado o prazo fixado, para pagamento, pela lei ou por decisão final proferida em processo regular.
+
+§ 1º A fluência de juros de mora não exclui, para os efeitos deste artigo, a liquidez do crédito. (Redação dada pela Lei Complementar nº 236, de 2026)
+
+§ 2º O controle de legalidade da inscrição em ==dívida ativa== consiste na análise, pela Fazenda Pública, dos requisitos de certeza, liquidez e exigibilidade, essenciais à formação do título executivo, e constitui direito do contribuinte e dever da Fazenda Pública credora, que poderá realizá-lo a qualquer tempo, de ofício ou a requerimento do interessado. (Incluído pela Lei Complementar nº 236, de 2026)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Julgue os itens subsequentes, em relação a administração tributária e dívida ativa. A fluência de juros de mora sobre crédito tributário inscrito em dívida ativa não acarreta a exclusão da liquidez do crédito. **Gabarito:** Certo. **Justificativa:** Juros de mora sobre crédito inscrito não excluem a liquidez do crédito.
 
@@ -3985,16 +4718,26 @@ Art. 201. Constitui dívida ativa tributária a proveniente de crédito dessa na
 
 **Art. 156 · CF**
 
-Art. 156. Compete aos Municípios instituir impostos sobre:
-  - I - propriedade predial e territorial urbana;
-  - II - transmissão "inter vivos", a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos a sua aquisição;
-  - III - serviços de qualquer natureza, não compreendidos no art. 155, II, definidos em lei complementar. (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
-  - § 1º Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II, o imposto previsto no inciso I poderá:
-  - I - ser progressivo em razão do valor do imóvel; e
-  - II - ter alíquotas diferentes de acordo com a localização e o uso do imóvel;
-  - III - ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal.
-  - IV - serviços de qualquer natureza, não compreendidos no art. 155, I, b, definidos em lei complementar. (Revogado pela Emenda Constitucional nº 3, de 1993)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 156.** Compete aos Municípios instituir impostos sobre:
+
+I - propriedade predial e territorial urbana;
+
+II - transmissão "inter vivos", a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos a sua aquisição;
+
+III - serviços de qualquer natureza, não compreendidos no art. 155, II, definidos em lei complementar. (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+§ 1º Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II, o imposto previsto no inciso I poderá:
+
+I - ser progressivo em razão do valor do imóvel; e
+
+II - ter alíquotas diferentes de acordo com a localização e o uso do imóvel;
+
+III - ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal.
+
+IV - serviços de qualquer natureza, não compreendidos no art. 155, I, b, definidos em lei complementar. (Revogado pela Emenda Constitucional nº 3, de 1993)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2021:** A Lei n.º 4.320/1964 é de suma importância para a administração pública, haja vista que versa sobre direito financeiro, tema que afeta o dia-dia das repartições públicas no que se refere ao ingresso e à saída de recursos. Considerando o disposto nessa lei, julgue o item que se segue. Os créditos da fazenda pública estadual provenientes de obrigação legal relativa ao ITBI exigíveis pelo transcurso do prazo regular para pagamento, devem ser inscritos, na forma da legislação própria, como dívida ativa tributária. **Gabarito:** Errado. **Justificativa:** Dívida ativa tributária abrange tributo exigível; o ITBI é imposto municipal, e não estadual.
 
@@ -4049,11 +4792,16 @@ Os terceiros têm o dever de prestar à autoridade administrativa, mediante inti
 
 **Art. 198 · CTN**
 
-Art. 198. Sem prejuízo do disposto na legislação criminal, é vedada a divulgação, por parte da Fazenda Pública ou de seus servidores, de informação obtida em razão do ofício sobre a situação econômica ou financeira do sujeito passivo ou de terceiros e sobre a natureza e o estado de seus negócios ou atividades. (Redação dada pela Lcp nº 104, de 2001)
-  - § 1o Excetuam-se do disposto neste artigo, além dos casos previstos no art. 199, os seguintes: (Redação dada pela Lcp nº 104, de 2001)
-  - I – requisição de autoridade judiciária no interesse da justiça; (Incluído pela Lcp nº 104, de 2001)
-  - II – solicitações de autoridade administrativa no interesse da Administração Pública, desde que seja comprovada a instauração regular de processo administrativo, no órgão ou na entidade respectiva, com o objetivo de investigar o sujeito passivo a que se refere a informação, por prática de infração administrativa. (Incluído pela Lcp nº 104, de 2001)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 198.** Sem prejuízo do disposto na legislação criminal, é vedada a divulgação, por parte da Fazenda Pública ou de seus servidores, de informação obtida em razão do ofício sobre a situação econômica ou financeira do sujeito passivo ou de ==terceiros== e sobre a natureza e o estado de seus negócios ou atividades. (Redação dada pela Lcp nº 104, de 2001)
+
+§ 1o Excetuam-se do disposto neste artigo, além dos casos previstos no art. 199, os seguintes: (Redação dada pela Lcp nº 104, de 2001)
+
+I – requisição de autoridade judiciária no interesse da justiça; (Incluído pela Lcp nº 104, de 2001)
+
+II – solicitações de autoridade administrativa no interesse da Administração Pública, desde que seja comprovada a instauração regular de processo administrativo, no órgão ou na entidade respectiva, com o objetivo de investigar o sujeito passivo a que se refere a informação, por prática de infração administrativa. (Incluído pela Lcp nº 104, de 2001)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** A requisição de autoridade judiciária no interesse da justiça constitui exceção à vedação de divulgação de informações sobre a situação econômica ou financeira do sujeito passivo obtidas pela Fazenda Pública em razão do ofício. **Gabarito:** Certo. **Justificativa:** Requisição de autoridade judiciária no interesse da justiça é exceção à vedação de divulgar informações fiscais.
 
@@ -4061,15 +4809,24 @@ Art. 198. Sem prejuízo do disposto na legislação criminal, é vedada a divulg
 
 **Art. 197 · CTN**
 
-Art. 197. Mediante intimação escrita, são obrigados a prestar à autoridade administrativa tôdas as informações de que disponham com relação aos bens, negócios ou atividades de terceiros:
-  - I - os tabeliães, escrivães e demais serventuários de ofício;
-  - II - os bancos, casas bancárias, Caixas Econômicas e demais instituições financeiras;
-  - III - as emprêsas de administração de bens;
-  - IV - os corretores, leiloeiros e despachantes oficiais;
-  - V - os inventariantes;
-  - VI - os síndicos, comissários e liquidatários;
-  - VII - quaisquer outras entidades ou pessoas que a lei designe, em razão de seu cargo, ofício, função, ministério, atividade ou profissão.
-  - Parágrafo único. A obrigação prevista neste artigo não abrange a prestação de informações quanto a fatos sobre os quais o informante esteja legalmente obrigado a observar segredo em razão de cargo, ofício, função, ministério, atividade ou profissão.
+**Art. 197.** Mediante ==intimação escrita==, são obrigados a prestar à autoridade administrativa tôdas as ==informações== de que disponham com relação aos bens, negócios ou atividades de ==terceiros==:
+
+I - os ==tabeliães==, ==escrivães== e demais ==serventuários de ofício==;
+
+II - os bancos, casas bancárias, Caixas Econômicas e demais instituições financeiras;
+
+III - as emprêsas de administração de bens;
+
+IV - os corretores, leiloeiros e despachantes oficiais;
+
+V - os inventariantes;
+
+VI - os síndicos, comissários e liquidatários;
+
+VII - quaisquer outras entidades ou pessoas que a lei designe, em razão de seu cargo, ofício, função, ministério, atividade ou profissão.
+
+Parágrafo único. A obrigação prevista neste artigo não abrange a prestação de ==informações== quanto a fatos sobre os quais o informante esteja legalmente obrigado a observar ==segredo== em razão de cargo, ofício, função, ministério, atividade ou profissão.
+
 
 > **Como já foi cobrado (questão inédita):** Mediante intimação escrita, tabeliães, escrivães e demais serventuários de ofício são obrigados a prestar à autoridade administrativa todas as informações de que disponham com relação aos bens, negócios ou atividades de terceiros. **Gabarito:** Certo. **Justificativa:** Tabeliães, escrivães e demais serventuários de ofício devem prestar informações sobre terceiros mediante intimação escrita.
 
@@ -4077,8 +4834,10 @@ Art. 197. Mediante intimação escrita, são obrigados a prestar à autoridade a
 
 **Art. 199 · CTN**
 
-Art. 199. A Fazenda Pública da União e as dos Estados, do Distrito Federal e dos Municípios prestar-se-ão mutuamente assistência para a fiscalização dos tributos respectivos e permuta de informações, na forma estabelecida, em caráter geral ou específico, por lei ou convênio.
-  - Parágrafo único. A Fazenda Pública da União, na forma estabelecida em tratados, acordos ou convênios, poderá permutar informações com Estados estrangeiros no interesse da arrecadação e da fiscalização de tributos. (Incluído pela Lcp nº 104, de 2001)
+**Art. 199.** A Fazenda Pública da União e as dos Estados, do Distrito Federal e dos Municípios prestar-se-ão mutuamente assistência para a fiscalização dos tributos respectivos e permuta de ==informações==, na forma estabelecida, em caráter geral ou específico, por lei ou convênio.
+
+Parágrafo único. A Fazenda Pública da União, na forma estabelecida em tratados, acordos ou convênios, poderá permutar ==informações== com Estados estrangeiros no interesse da arrecadação e da fiscalização de tributos. (Incluído pela Lcp nº 104, de 2001)
+
 
 > **Como já foi cobrado (questão inédita):** A Fazenda Pública da União poderá permutar informações com Estados estrangeiros no interesse da arrecadação e da fiscalização de tributos, desde que haja previsão em tratados, acordos ou convênios; já a permuta entre as Fazendas Públicas da União, dos Estados, do Distrito Federal e dos Municípios dependerá exclusivamente de convênio, vedada a previsão por lei. **Gabarito:** Errado. **Justificativa:** A permuta de informações entre as Fazendas Públicas da União, Estados, DF e Municípios pode ser prevista em lei ou convênio, e não exclusivamente convênio.
 

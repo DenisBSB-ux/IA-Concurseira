@@ -91,9 +91,12 @@ A RIDE (Região Integrada de Desenvolvimento do Distrito Federal e Entorno) é c
 
 **Art. 1 · LC 94**
 
-Art. 1º É o Poder Executivo autorizado a criar, para efeitos de articulação da ação administrativa da União, dos Estados de Goiás e Minas Gerais e do Distrito Federal, conforme previsto nos arts. 21, inciso IX, 43 e 48, inciso IV, da Constituição Federal, a Região Integrada de Desenvolvimento do Distrito Federal e Entorno - RIDE.
-  - § 1º A Região Administrativa de que trata este artigo é constituída pelo Distrito Federal, pelos Municípios de Abadiânia, Água Fria de Goiás, Águas Lindas de Goiás, Alexânia, Alto Paraíso de Goiás, Alvorada do Norte, Barro Alto, Cabeceiras, Cavalcante, Cidade Ocidental, Cocalzinho de Goiás, Corumbá de Goiás, Cristalina, Flores de Goiás, Formosa, Goianésia, Luziânia, Mimoso de Goiás, Niquelândia, Novo Gama, Padre Bernardo, Pirenópolis, Planaltina, Santo Antônio do Descoberto, São João d’Aliança, Simolândia, Valparaíso de Goiás, Vila Boa e Vila Propício, no Estado de Goiás, e de Arinos, Buritis, Cabeceira Grande e Unaí, no Estado de Minas Gerais. (Redação dada pela Lei Complementar nº 163, de 2018)
-  - § 2º Os Municípios que vierem a ser constituídos a partir de desmembramento de território de Município citado no § 1º deste artigo passarão a compor, automaticamente, a Região Integrada de Desenvolvimento do Distrito Federal e Entorno.
+**Art. 1º** É o Poder Executivo autorizado a criar, para efeitos de articulação da ação administrativa da União, dos Estados de Goiás e Minas Gerais e do Distrito Federal, conforme previsto nos arts. 21, inciso IX, 43 e 48, inciso IV, da Constituição Federal, a Região Integrada de Desenvolvimento do Distrito Federal e ==Entorno== - ==RIDE==.
+
+§ 1º A Região Administrativa de que trata este artigo é constituída pelo Distrito Federal, pelos Municípios de Abadiânia, Água Fria de Goiás, Águas Lindas de Goiás, Alexânia, Alto Paraíso de Goiás, Alvorada do Norte, Barro Alto, Cabeceiras, Cavalcante, Cidade Ocidental, Cocalzinho de Goiás, Corumbá de Goiás, Cristalina, Flores de Goiás, Formosa, Goianésia, Luziânia, Mimoso de Goiás, Niquelândia, Novo Gama, Padre Bernardo, Pirenópolis, Planaltina, Santo Antônio do ==Descoberto==, São João d’Aliança, Simolândia, Valparaíso de Goiás, Vila Boa e Vila Propício, no Estado de Goiás, e de Arinos, Buritis, Cabeceira Grande e Unaí, no Estado de Minas Gerais. (Redação dada pela Lei Complementar nº 163, de 2018)
+
+§ 2º Os Municípios que vierem a ser constituídos a partir de desmembramento de território de Município citado no § 1º deste artigo passarão a compor, automaticamente, a Região Integrada de Desenvolvimento do Distrito Federal e ==Entorno==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** No que diz respeito a questões ambientais do DF e à Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE-DF), julgue o item a seguir. Municípios criados por meio de desmembramento de municípios que fazem parte da RIDE-DF serão desligados automaticamente dessa região. **Gabarito:** Errado. **Justificativa:** Os municípios desmembrados passam a compor a RIDE automaticamente, e não são desligados dela.
 
@@ -101,7 +104,8 @@ Art. 1º É o Poder Executivo autorizado a criar, para efeitos de articulação 
 
 **Art. 3 · LC 94**
 
-Art. 3º Consideram-se de interesse da RIDE os serviços públicos comuns ao Distrito Federal e aos Municípios que a integram, especialmente aqueles relacionados às áreas de infra-estrutura e de geração de empregos.
+**Art. 3º** Consideram-se de interesse da ==RIDE== os ==serviços públicos comuns== ao Distrito Federal e aos Municípios que a integram, especialmente aqueles relacionados às áreas de infra-estrutura e de ==geração de empregos==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Acerca da Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE), julgue o item a seguir. Os serviços públicos específicos do Distrito Federal, como os de geração de empregos, são considerados de interesse dos integrantes da RIDE. **Gabarito:** Errado. **Justificativa:** O interesse da RIDE recai sobre serviços comuns ao DF e aos municípios, e não sobre serviços específicos do DF.
 
@@ -111,29 +115,52 @@ Art. 3º Consideram-se de interesse da RIDE os serviços públicos comuns ao Dis
 
 **Art. 3 · Decreto 7.469**
 
-Art. 3º Compete ao COARIDE:
-  - I - coordenar as ações dos entes federados que compõem a RIDE, visando ao desenvolvimento e à redução das desigualdades regionais;
-  - II - aprovar e supervisionar planos, programas e projetos para o desenvolvimento integrado da RIDE;
-  - III - programar a integração e a unificação dos serviços públicos que lhes são comuns;
-  - IV - indicar providências para compatibilizar as ações desenvolvidas na RIDE com as demais ações e instituições de desenvolvimento regional;
-  - V - harmonizar os programas e projetos de interesse da RIDE com os planos regionais de desenvolvimento;
-  - VI - coordenar a execução de programas e projetos de interesse da RIDE; e
-  - VII - aprovar seu regimento interno.
-  - Parágrafo único. Consideram-se de interesse da RIDE os serviços públicos comuns ao Distrito Federal, aos Estados de Goiás e de Minas Gerais e aos Municípios que a integram, relacionados com as seguintes áreas:
-  - I - infraestrutura;
-  - II - geração de empregos e capacitação profissional;
-  - III - saneamento básico, em especial o abastecimento de água, a coleta e o tratamento de esgoto e o serviço de limpeza pública;
-  - IV - uso, parcelamento e ocupação do solo;
-  - V - transportes e sistema viário;
-  - VI - proteção ao meio ambiente e controle da poluição ambiental;
-  - VII - aproveitamento de recursos hídricos e minerais;
-  - VIII - saúde e assistência social;
-  - IX - educação e cultura;
-  - X - produção agropecuária e abastecimento alimentar;
-  - XI - habitação popular;
-  - XII - serviços de telecomunicação;
-  - XIII - turismo; e
-  - XIV - segurança pública.
+**Art. 3º** Compete ao COARIDE:
+
+I - coordenar as ações dos entes federados que compõem a ==RIDE==, visando ao desenvolvimento e à redução das desigualdades regionais;
+
+II - aprovar e supervisionar planos, programas e projetos para o desenvolvimento integrado da ==RIDE==;
+
+III - programar a integração e a unificação dos serviços públicos que lhes são comuns;
+
+IV - indicar providências para compatibilizar as ações desenvolvidas na ==RIDE== com as demais ações e instituições de desenvolvimento regional;
+
+V - harmonizar os programas e projetos de interesse da ==RIDE== com os planos regionais de desenvolvimento;
+
+VI - coordenar a execução de programas e projetos de interesse da ==RIDE==; e
+
+VII - aprovar seu regimento interno.
+
+Parágrafo único. Consideram-se de interesse da ==RIDE== os ==serviços públicos comuns== ao Distrito Federal, aos Estados de Goiás e de Minas Gerais e aos Municípios que a integram, relacionados com as seguintes áreas:
+
+I - infraestrutura;
+
+II - ==geração de empregos== e capacitação profissional;
+
+III - saneamento básico, em especial o abastecimento de água, a coleta e o tratamento de esgoto e o serviço de limpeza pública;
+
+IV - uso, parcelamento e ocupação do solo;
+
+V - transportes e sistema viário;
+
+VI - proteção ao meio ambiente e controle da poluição ambiental;
+
+VII - aproveitamento de recursos hídricos e minerais;
+
+VIII - saúde e assistência social;
+
+IX - educação e cultura;
+
+X - produção agropecuária e abastecimento alimentar;
+
+XI - habitação popular;
+
+XII - serviços de telecomunicação;
+
+XIII - turismo; e
+
+XIV - segurança pública.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Compete ao conselho administrativo da RIDE-DF (COARIDE) a compatibilização de programas e projetos da RIDE-DF com os demais planos de desenvolvimento regionais do país. **Gabarito:** Certo. **Justificativa:** Cabe ao COARIDE harmonizar e compatibilizar os programas e projetos da RIDE com os planos regionais de desenvolvimento.
 
@@ -141,10 +168,14 @@ Art. 3º Compete ao COARIDE:
 
 **Art. 5 · LC 94**
 
-Art. 5º Os programas e projetos prioritários para a região, com especial ênfase para os relativos à infra-estrutura básica e geração de empregos, serão financiados com recursos:
-  - I - de natureza orçamentária, que lhe forem destinados pela União, na forma da lei;
-  - II - de natureza orçamentária que lhe forem destinados pelo Distrito Federal, pelos Estados de Goiás e de Minas Gerais, e pelos Municípios abrangidos pela Região Integrada de que trata esta Lei Complementar;
-  - III - de operações de crédito externas e internas.
+**Art. 5º** Os programas e projetos prioritários para a região, com especial ênfase para os relativos à infra-estrutura básica e ==geração de empregos==, serão financiados com recursos:
+
+I - de natureza orçamentária, que lhe forem destinados pela União, na forma da lei;
+
+II - de natureza orçamentária que lhe forem destinados pelo Distrito Federal, pelos Estados de Goiás e de Minas Gerais, e pelos Municípios abrangidos pela Região Integrada de que trata esta Lei Complementar;
+
+III - de operações de crédito externas e internas.
+
 
 > **Como já foi cobrado — IDECAN, CBM DF / 2025:** De acordo com a Lei Complementar nº 94/1998, os programas e projetos prioritários da Região Integrada de Desenvolvimento do Distrito Federal e Entorno (Ride) - especialmente voltados para infraestrutura básica e geração de empregos - contam com determinadas fontes de financiamento. Nesse sentido, a lei estabelece que tais recursos podem advir: a) de doações privadas e convênios internacionais sem necessidade da autorização legal. b) exclusivamente de dotações federais previstas no Orçamento da União. c) apenas de recursos vinculados ao Fundo Constitucional do Distrito Federal. d) de dotações orçamentárias da União, do Distrito Federal, de Goiás, de Minas Gerais, dos Municípios abrangidos e de operações de crédito internas e externas. - E) - especialmente voltados para infraestrutura básica e geração de empregos - contam com determinadas fontes de financiamento. Nesse sentido, a lei estab **Gabarito:** D. **Justificativa:** Recursos de todos os entes (União, DF, Goiás, Minas e municípios) e de crédito interno e externo; e não doações privadas ou fundo único.
 
@@ -154,11 +185,16 @@ Art. 5º Os programas e projetos prioritários para a região, com especial ênf
 
 **Art. 4 · LC 94**
 
-Art. 4º É o Poder Executivo autorizado a instituir o Programa Especial de Desenvolvimento do Entorno do Distrito Federal.
-  - Parágrafo único. O Programa Especial de Desenvolvimento do Entorno do Distrito Federal, ouvidos os órgãos competentes, estabelecerá, mediante convênio, normas e critérios para unificação de procedimentos relativos aos serviços públicos, abrangidos tanto os federais e aqueles de responsabilidade de entes federais, como aqueles de responsabilidade dos entes federados referidos no art. 1º, especialmente em relação a:
-  - I - tarifas, fretes e seguros, ouvido o Ministério da Fazenda;
-  - II - linhas de crédito especiais para atividades prioritárias;
-  - III - isenções e incentivos fiscais, em caráter temporário, de fomento a atividades produtivas em programas de geração de empregos e fixação de mão-de-obra.
+**Art. 4º** É o Poder Executivo autorizado a instituir o Programa Especial de Desenvolvimento do ==Entorno== do Distrito Federal.
+
+Parágrafo único. O Programa Especial de Desenvolvimento do ==Entorno== do Distrito Federal, ouvidos os órgãos competentes, estabelecerá, mediante convênio, normas e critérios para unificação de procedimentos relativos aos serviços públicos, abrangidos tanto os federais e aqueles de responsabilidade de entes federais, como aqueles de responsabilidade dos entes federados referidos no art. 1º, especialmente em relação a:
+
+I - tarifas, fretes e seguros, ouvido o Ministério da Fazenda;
+
+II - linhas de crédito especiais para atividades prioritárias;
+
+III - isenções e incentivos fiscais, em caráter temporário, de fomento a atividades produtivas em programas de ==geração de empregos== e fixação de mão-de-obra.
+
 
 > **Como já foi cobrado — Elaboração própria / 2023:** De acordo com o que explicita o Art. 4º da Lei Complementar n. 94, de 19 de fevereiro de 1998, preencha a lacuna e assinale a alternativa correta. É o ____________________________ autorizado a instituir o Programa Especial de Desenvolvimento do Entorno do Distrito Federal. - A) Ministério dos Direitos Humanos e Cidadania. - B) Núcleo de Desenvolvimento Econômico. - C) Ministério das Cidades. - D) Poder Legislativo. - E) Poder Executivo. **Gabarito:** E. **Justificativa:** A lei autoriza o Poder Executivo a criar a RIDE, o conselho e o programa; e não o Poder Legislativo.
 
@@ -166,18 +202,25 @@ Art. 4º É o Poder Executivo autorizado a instituir o Programa Especial de Dese
 
 **Art. 32 · CF**
 
-Art. 32. O Distrito Federal, vedada sua divisão em Municípios, reger- se-á por lei orgânica, votada em dois turnos com interstício mínimo de dez dias, e aprovada por dois terços da Câmara Legislativa, que a promulgará, atendidos os princípios estabelecidos nesta Constituição.
-  - § 1º Ao Distrito Federal são atribuídas as competências legislativas reservadas aos Estados e Municípios.
-  - § 2º A eleição do Governador e do Vice-Governador, observadas as regras do art. 77, e dos Deputados Distritais coincidirá com a dos Governadores e Deputados Estaduais, para mandato de igual duração.
-  - § 3º Aos Deputados Distritais e à Câmara Legislativa aplica-se o disposto no art. 27.
-  - § 4º Lei federal disporá sobre a utilização, pelo Governo do Distrito Federal, da polícia civil, da polícia penal, da polícia militar e do corpo de bombeiros militar. (Redação dada pela Emenda Constitucional nº 104, de 2019)
+**Art. 32.** O Distrito Federal, vedada sua divisão em Municípios, reger- se-á por lei orgânica, votada em dois turnos com interstício mínimo de dez dias, e aprovada por dois terços da Câmara Legislativa, que a promulgará, atendidos os princípios estabelecidos nesta Constituição.
+
+§ 1º Ao Distrito Federal são atribuídas as competências legislativas reservadas aos Estados e Municípios.
+
+§ 2º A eleição do Governador e do Vice-Governador, observadas as regras do art. 77, e dos Deputados Distritais coincidirá com a dos Governadores e Deputados Estaduais, para mandato de igual duração.
+
+§ 3º Aos Deputados Distritais e à Câmara Legislativa aplica-se o disposto no art. 27.
+
+§ 4º Lei federal disporá sobre a utilização, pelo Governo do Distrito Federal, da polícia civil, da polícia penal, da polícia militar e do corpo de bombeiros militar. (Redação dada pela Emenda Constitucional nº 104, de 2019)
+
 
 > **Como já foi cobrado — IADES, SEE / 2023:** A mancha urbana do DF é formada por Regiões Administrativas que têm status de município. **Gabarito:** Errado. **Justificativa:** As RAs são divisões administrativas do GDF, sem autonomia política, e não status de município: é vedada a divisão do DF em Municípios.
 
 **Art. 2 · LC 94**
 
-Art. 2º É o Poder Executivo autorizado a criar um Conselho Administrativo para coordenar as atividades a serem desenvolvidas na Região Integrada de Desenvolvimento do Distrito Federal e Entorno.
-  - Parágrafo único. As atribuições e a composição do Conselho de que trata este artigo serão definidas em regulamento, dele participando representantes dos Estados e Municípios abrangidos pela RIDE.
+**Art. 2º** É o Poder Executivo autorizado a criar um Conselho Administrativo para coordenar as atividades a serem desenvolvidas na Região Integrada de Desenvolvimento do Distrito Federal e ==Entorno==.
+
+Parágrafo único. As atribuições e a composição do Conselho de que trata este artigo serão definidas em regulamento, dele participando representantes dos Estados e Municípios abrangidos pela ==RIDE==.
+
 
 > **Como já foi cobrado — IADES, SEE / 2023:** A Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE-DF) foi instituída pela Lei Complementar nº 94/1998. A definição de sua área de abrangência compreende o Distrito Federal (DF), bem como municípios do estado de Goiás e do estado de Minas Gerais. A RIDE-DF terminou por englobar, em uma mesma região de planejamento, municípios que mantêm com o DF relações de natureza nitidamente metropolitana com outros que estabelecem relações de natureza regional. A respeito da RIDE-DF, julgue o item a seguir. A RIDE-DF envolve diversos entes federados: os estados, os municípios, o DF e a União, todos participantes da formulação de políticas públicas de uso desse recorte territorial. **Gabarito:** Certo. **Justificativa:** O conselho que coordena a RIDE tem representantes dos Estados e Municípios abrangidos, além da União e do DF: gestão federativa e compartilhada.
 
@@ -185,9 +228,12 @@ Art. 2º É o Poder Executivo autorizado a criar um Conselho Administrativo para
 
 **Art. 45 · CF**
 
-Art. 45. A Câmara dos Deputados compõe-se de representantes do povo, eleitos, pelo sistema proporcional, em cada Estado, em cada Território e no Distrito Federal.
-  - § 1º O número total de Deputados, bem como a representação por Estado e pelo Distrito Federal, será estabelecido por lei complementar, proporcionalmente à população, procedendo-se aos ajustes necessários, no ano anterior às eleições, para que nenhuma daquelas unidades da Federação tenha menos de oito ou mais de setenta Deputados. (Vide Lei Complementar nº 78, de 1993)
-  - § 2º Cada Território elegerá quatro Deputados.
+**Art. 45.** A Câmara dos Deputados compõe-se de representantes do povo, eleitos, pelo sistema proporcional, em cada Estado, em cada Território e no Distrito Federal.
+
+§ 1º O número total de Deputados, bem como a representação por Estado e pelo Distrito Federal, será estabelecido por lei complementar, proporcionalmente à população, procedendo-se aos ajustes necessários, no ano anterior às eleições, para que nenhuma daquelas unidades da Federação tenha menos de oito ou mais de setenta Deputados. (Vide Lei Complementar nº 78, de 1993)
+
+§ 2º Cada Território elegerá quatro Deputados.
+
 
 > **Como já foi cobrado — QUADRIX, SEE / 2022:** Quanto aos aspectos históricos, étnicos, políticos, sociais e culturais do Distrito Federal, julgue o item a seguir. O número de deputados federais eleito por cada unidade da Federação é proporcional à população de cada uma delas. O Distrito Federal, que possui um contingente populacional reduzido em relação ao total nacional, elege apenas onze deputados federais, de um total de 513, a cada quatro anos. **Gabarito:** Errado. **Justificativa:** O DF elege oito deputados federais, o piso assegurado a cada unidade da Federação, e não onze.
 

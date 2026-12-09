@@ -64,13 +64,20 @@ O DF integra a união indissolúvel da República Federativa do Brasil e tem com
 
 **Art. 2 · LODF**
 
-Art. 2º O Distrito Federal integra a união indissolúvel da República Federativa do Brasil e tem como valores fundamentais:
-  - I - a preservação de sua autonomia como unidade federativa;
-  - II - a plena cidadania;
-  - III - a dignidade da pessoa humana;
-  - IV - os valores sociais do trabalho e da livre iniciativa;
-  - V - o pluralismo político.
-  - Parágrafo único. Ninguém será discriminado ou prejudicado em razão de nascimento, idade, etnia, raça, cor, sexo, características genéticas, estado civil, trabalho rural ou urbano, religião, convicções políticas ou filosóficas, orientação sexual, deficiência física, imunológica, sensorial ou mental, por ter cumprido pena, nem por qualquer particularidade ou condição, observada a Constituição Federal. (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 65 de 30/08/2013)
+**Art. 2º** O Distrito Federal integra a união indissolúvel da República Federativa do Brasil e tem como ==valores fundamentais==:
+
+I - a preservação de sua ==autonomia como unidade federativa==;
+
+II - a ==plena cidadania==;
+
+III - a dignidade da pessoa humana;
+
+IV - os valores sociais do trabalho e da livre iniciativa;
+
+V - o ==pluralismo político==.
+
+Parágrafo único. Ninguém será discriminado ou prejudicado em razão de nascimento, idade, etnia, raça, cor, sexo, características genéticas, estado civil, trabalho rural ou urbano, religião, convicções políticas ou filosóficas, orientação sexual, deficiência física, imunológica, sensorial ou mental, por ter cumprido pena, nem por qualquer particularidade ou condição, observada a Constituição Federal. (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 65 de 30/08/2013)
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Julgue o item a respeito da Lei Orgânica do Distrito Federal (LODF), considerando, quando cabível, o entendimento do Supremo Tribunal Federal (STF). Em seu título inicial, a LODF reproduz os princípios fundamentais, com as devidas adaptações à posição federativa do Distrito Federal (DF), bem como a quase totalidade dos direitos e das garantias fundamentais previstos na Constituição Federal de 1988. **Gabarito:** Errado. **Justificativa:** O título inicial adapta os princípios fundamentais da Constituição, mas não reproduz a quase totalidade dos direitos e garantias.
 
@@ -80,18 +87,30 @@ Art. 2º O Distrito Federal integra a união indissolúvel da República Federat
 
 **Art. 3 · LODF**
 
-Art. 3º São objetivos prioritários do Distrito Federal:
-  - I - garantir e promover os direitos humanos assegurados na Constituição Federal e na Declaração Universal dos Direitos Humanos;
-  - II - assegurar ao cidadão o exercício dos direitos de iniciativa que lhe couberem, relativos ao controle da legalidade e legitimidade dos atos do Poder Público e da eficácia dos serviços públicos;
-  - III - preservar os interesses gerais e coletivos;
-  - IV - promover o bem de todos;
-  - V - proporcionar aos seus habitantes condições de vida compatíveis com a dignidade humana, a justiça social e o bem comum;
-  - VI - dar prioridade ao atendimento das demandas da sociedade nas áreas de educação, saúde, trabalho, transporte, segurança pública, moradia, saneamento básico, lazer e assistência social;
-  - VII - garantir a prestação de assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos;
-  - VIII - preservar sua identidade, adequando as exigências do desenvolvimento à preservação de sua memória, tradição e peculiaridades;
-  - IX - valorizar e desenvolver a cultura local, de modo a contribuir para a cultura brasileira.
-  - X - assegurar, por parte do poder público, a proteção individualizada à vida e à integridade física e psicológica das vítimas e das testemunhas de infrações penais e de seus respectivos familiares. (Inciso acrescido(a) pelo(a) Emenda à Lei Orgânica 6 de 14/10/1996)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 3º** São ==objetivos prioritários== do Distrito Federal:
+
+I - garantir e promover os direitos humanos assegurados na Constituição Federal e na Declaração Universal dos Direitos Humanos;
+
+II - assegurar ao cidadão o exercício dos direitos de iniciativa que lhe couberem, relativos ao controle da legalidade e legitimidade dos atos do Poder Público e da eficácia dos serviços públicos;
+
+III - preservar os interesses gerais e coletivos;
+
+IV - promover o bem de todos;
+
+V - proporcionar aos seus habitantes condições de vida compatíveis com a dignidade humana, a justiça social e o bem comum;
+
+VI - dar prioridade ao atendimento das demandas da sociedade nas áreas de educação, saúde, trabalho, transporte, segurança pública, moradia, saneamento básico, lazer e assistência social;
+
+VII - garantir a prestação de assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos;
+
+VIII - preservar sua identidade, adequando as exigências do desenvolvimento à preservação de sua memória, tradição e peculiaridades;
+
+IX - valorizar e desenvolver a cultura local, de modo a contribuir para a cultura brasileira.
+
+X - assegurar, por parte do poder público, a proteção individualizada à vida e à integridade física e psicológica das vítimas e das testemunhas de infrações penais e de seus respectivos familiares. (Inciso acrescido(a) pelo(a) Emenda à Lei Orgânica 6 de 14/10/1996)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Julgue o item a seguir, com base no que dispõe a Lei Orgânica do Distrito Federal (LODF) a respeito de Internet. A promoção do direito de acesso à Internet insere-se entre os objetivos prioritários do Distrito Federal. **Gabarito:** Certo. **Justificativa:** O direito de acesso à Internet é objetivo prioritário do DF, ao lado da inclusão digital.
 
@@ -99,7 +118,8 @@ Art. 3º São objetivos prioritários do Distrito Federal:
 
 **Art. 4 · LODF**
 
-Art. 4º É assegurado o exercício do direito de petição ou representação, independentemente de pagamento de taxas ou emolumentos, ou de garantia de instância.
+**Art. 4º** É assegurado o exercício do ==direito de petição== ou representação, independentemente de pagamento de taxas ou emolumentos, ou de garantia de instância.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** É assegurado o exercício do direito de petição ou representação, desde que tenha ocorrido o pagamento de taxas ou emolumentos, ou de garantia de instância. **Gabarito:** Errado. **Justificativa:** O direito de petição ou representação é assegurado independentemente de pagamento de taxas, emolumentos ou garantia de instância.
 
@@ -109,17 +129,23 @@ Art. 4º É assegurado o exercício do direito de petição ou representação, 
 
 **Art. 7 · LODF**
 
-Art. 7º São símbolos do Distrito Federal a bandeira, o hino e o brasão.
-  - Parágrafo único. A lei poderá estabelecer outros símbolos e dispor sobre seu uso no território do Distrito Federal.
+**Art. 7º** São símbolos do Distrito Federal a bandeira, o hino e o brasão.
+
+Parágrafo único. A lei poderá estabelecer outros símbolos e dispor sobre seu uso no território do Distrito Federal.
+
 
 > **Como já foi cobrado — Estratégia Concursos / 2026:** Nos termos da Lei Orgânica do Distrito Federal (LODF), a bandeira, o hino e o brasão constituem os símbolos oficiais do DF, sendo vedada a criação de novos símbolos por norma infraconstitucional local. **Gabarito:** Errado. **Justificativa:** Bandeira, hino e brasão são os símbolos, mas a lei pode estabelecer outros; não há vedada a criação de novos símbolos.
 
 **Art. 5 · LODF**
 
-Art. 5º A soberania popular será exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos e, nos termos da lei, mediante: (Artigo regulamentado(a) pelo(a) Lei 5608 de 07/01/2016)
-  - I - plebiscito; (Inciso regulamentado(a) pelo(a) Lei 1642 de 17/09/1997)
-  - II - referendo; (Inciso regulamentado(a) pelo(a) Lei 1642 de 17/09/1997)
-  - III - iniciativa popular.
+**Art. 5º** A soberania popular será exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos e, nos termos da lei, mediante: (Artigo regulamentado(a) pelo(a) Lei 5608 de 07/01/2016)
+
+I - plebiscito; (Inciso regulamentado(a) pelo(a) Lei 1642 de 17/09/1997)
+
+II - referendo; (Inciso regulamentado(a) pelo(a) Lei 1642 de 17/09/1997)
+
+III - iniciativa popular.
+
 
 > **Como já foi cobrado — IADES, Agente de Vigilância Sanitária / 2023:** Conforme o art. 5º da Lei Orgânica do Distrito Federal (LODF), assinale a alternativa correspondente à modalidade por meio da qual a soberania popular será exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos nos termos da lei. a) Iniciativa popular b) Orçamento participativo c) Reuniões participativas d) Sessão extraordinária e) Sessão ordinária - A) Iniciativa popular - B) Orçamento participativo - C) Reuniões participativas - D) Sessão extraordinária - E) Sessão ordinária **Gabarito:** A. **Justificativa:** A soberania popular se exerce por plebiscito, referendo e iniciativa popular; os demais institutos citados não integram esse rol.
 
@@ -210,8 +236,10 @@ O território do DF é o espaço físico-geográfico sob seu domínio e jurisdi�
 
 **Art. 13 · LODF**
 
-Art. 13. A criação ou extinção de Regiões Administrativas ocorrerá mediante lei aprovada pela-maioria absoluta dos Deputados Distritais.
-  - Parágrafo único. Com a criação de nova região administrativa, fica criado, automaticamente, conselho tutelar para a respectiva região. (Parágrafo acrescido(a) pelo(a) Emenda à Lei Orgânica 83 de 20/08/2014)
+**Art. 13.** A criação ou extinção de ==Regiões Administrativas== ocorrerá mediante lei aprovada pela-==maioria absoluta== dos ==Deputados Distritais==.
+
+Parágrafo único. Com a criação de nova região administrativa, fica criado, automaticamente, conselho tutelar para a respectiva região. (Parágrafo acrescido(a) pelo(a) Emenda à Lei Orgânica 83 de 20/08/2014)
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** A criação de regiões administrativas do Distrito Federal (DF) depende de lei aprovada pela a) maioria simples dos deputados distritais, assim como a extinção de regiões administrativas. b) maioria simples dos deputados distritais, ao passo que a extinção de regiões administrativas depende de lei aprovada pela maioria absoluta dos deputados distritais. c) maioria absoluta dos deputados distritais, assim como a extinção de regiões administrativas. d) maioria absoluta dos deputados distritais, ao passo que a extinção de regiões administrativas depende de lei aprovada pela maioria simples dos deputados distritais. - A) maioria simples dos deputados distritais, assim como a extinção de regiões administrativas. - B) maioria simples dos deputados distritais, ao passo que a extinção de regiões administrativas depende de lei aprovada pela maioria absoluta dos deputados distritais. - C) maioria ab **Gabarito:** C. **Justificativa:** Criação e extinção de região administrativa seguem o mesmo quórum de maioria absoluta dos deputados distritais, e não maioria simples.
 
@@ -221,13 +249,20 @@ Art. 13. A criação ou extinção de Regiões Administrativas ocorrerá mediant
 
 **Art. 19 · LODF**
 
-Art. 19. A Administração Pública direta e indireta de qualquer dos poderes do Distrito Federal obedece aos princípios de legalidade, impessoalidade, moralidade, publicidade, razoabilidade, motivação, participação popular, transparência, eficiência e interesse público, e também ao seguinte: (Artigo alterado(a) pelo(a) Emenda à Lei Orgânica 106 de 13/12/2017)
-  - I – os cargos, os empregos e as funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na forma da legislação; (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
-  - II – a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo ou emprego, na forma prevista em lei, ressalvadas as nomeações para cargo em comissão declarado, em lei, de livre nomeação e exoneração; (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
-  - III - o prazo de validade do concurso público será de até dois anos, prorrogável uma vez, por igual período;
-  - IV - durante o prazo improrrogável previsto no edital de convocação, o aprovado em concurso público de provas ou de provas e títulos será convocado com prioridade sobre novos concursados, para assumir cargo ou emprego na carreira; V (Expressão Declarado(a) Inconstitucional pelo(a) ADI 6585 de 17/05/2021)
-  - VII - a lei reservará percentual de cargos e empregos públicos para portadores de deficiência, garantindo as adaptações necessárias a sua participação em concursos públicos, bem como definirá critérios de sua admissão;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 19.** A Administração Pública direta e indireta de qualquer dos poderes do Distrito Federal obedece aos princípios de legalidade, impessoalidade, moralidade, publicidade, razoabilidade, motivação, participação popular, transparência, eficiência e interesse público, e também ao seguinte: (Artigo alterado(a) pelo(a) Emenda à Lei Orgânica 106 de 13/12/2017)
+
+I – os cargos, os empregos e as funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na forma da legislação; (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
+
+II – a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo ou emprego, na forma prevista em lei, ressalvadas as nomeações para cargo em comissão declarado, em lei, de livre nomeação e exoneração; (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
+
+III - o prazo de validade do concurso público será de até dois anos, prorrogável uma vez, por igual período;
+
+IV - durante o prazo improrrogável previsto no edital de convocação, o aprovado em concurso público de provas ou de provas e títulos será convocado com prioridade sobre novos concursados, para assumir cargo ou emprego na carreira; V (Expressão Declarado(a) Inconstitucional pelo(a) ADI 6585 de 17/05/2021)
+
+VII - a lei reservará percentual de cargos e empregos públicos para portadores de deficiência, garantindo as adaptações necessárias a sua participação em concursos públicos, bem como definirá critérios de sua admissão;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** A designação para função de confiança de pessoa condenada em decisão transitada em julgado ou proferida por órgão judicial colegiado é proibida desde a condenação até o transcurso do prazo de a) quatro anos após o cumprimento da pena. b) seis anos após o cumprimento da pena. c) oito anos após o cumprimento da pena. d) dez anos após o cumprimento da pena. - A) quatro anos após o cumprimento da pena. - B) seis anos após o cumprimento da pena. - C) oito anos após o cumprimento da pena. - D) dez anos após o cumprimento da pena. **Gabarito:** C. **Justificativa:** Quem foi condenado em decisão definitiva ou colegiada fica impedido de função de confiança até oito anos depois de cumprida a pena.
 
@@ -235,10 +270,14 @@ Art. 19. A Administração Pública direta e indireta de qualquer dos poderes do
 
 **Art. 10 · LODF**
 
-Art. 10. O Distrito Federal organiza-se em Regiões Administrativas, com vistas à descentralização administrativa, à utilização racional de recursos para o desenvolvimento sócio-econômico e à melhoria da qualidade de vida.
-  - § 1° A lei disporá sobre a participação popular no processo de escolha do Administrador Regional. (Parágrafo regulamentado(a) pelo(a) Lei 1799 de 16/10/1997)
-  - § 2° A remuneração dos Administradores Regionais não poderá ser superior à fixada para os Secretários de Estado do Distrito Federal. (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 44 de 29/11/2005)
-  - § 3° A proibição de que trata o art. 19, § 8°, aplica-se à nomeação de administrador regional. (Parágrafo acrescido(a) pelo(a) Emenda à Lei Orgânica 60 de 20/12/2011)
+**Art. 10.** O Distrito Federal organiza-se em ==Regiões Administrativas==, com vistas à ==descentralização administrativa==, à utilização racional de recursos para o desenvolvimento sócio-econômico e à melhoria da qualidade de vida.
+
+§ 1° A lei disporá sobre a participação popular no processo de escolha do Administrador Regional. (Parágrafo regulamentado(a) pelo(a) Lei 1799 de 16/10/1997)
+
+§ 2° A remuneração dos Administradores Regionais não poderá ser superior à fixada para os Secretários de Estado do Distrito Federal. (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 44 de 29/11/2005)
+
+§ 3° A proibição de que trata o art. 19, § 8°, aplica-se à nomeação de administrador regional. (Parágrafo acrescido(a) pelo(a) Emenda à Lei Orgânica 60 de 20/12/2011)
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** O Distrito Federal organiza-se em Regiões Administrativas, com vistas à centralização administrativa, à utilização racional de recursos para o desenvolvimento socioeconômico e à melhoria da qualidade de vida. **Gabarito:** Errado. **Justificativa:** As Regiões Administrativas visam à descentralização administrativa, e não à centralização.
 
@@ -248,11 +287,16 @@ Art. 10. O Distrito Federal organiza-se em Regiões Administrativas, com vistas 
 
 **Art. 18 · LODF**
 
-Art. 18. É vedado ao Distrito Federal:
-  - I - estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público;
-  - II - recusar fé aos documentos públicos;
-  - III - subvencionar ou auxiliar, de qualquer modo, com recursos públicos, quer pela imprensa, rádio, televisão, serviço de alto-falante ou qualquer outro meio de comunicação, propaganda político-partidária ou com fins estranhos à administração pública;
-  - IV - doar bens imóveis de seu patrimônio ou constituir sobre eles ónus real, bem como conceder isenções fiscais ou remissões de dívidas, sem expressa autorização da Câmara Legislativa, sob pena de nulidade do ato.
+**Art. 18.** É vedado ao Distrito Federal:
+
+I - estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público;
+
+II - recusar fé aos documentos públicos;
+
+III - subvencionar ou auxiliar, de qualquer modo, com recursos públicos, quer pela imprensa, rádio, televisão, serviço de alto-falante ou qualquer outro meio de comunicação, ==propaganda político-partidária== ou com fins estranhos à administração pública;
+
+IV - doar bens imóveis de seu patrimônio ou constituir sobre eles ónus real, bem como conceder isenções fiscais ou remissões de dívidas, sem expressa autorização da Câmara Legislativa, sob pena de nulidade do ato.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** É vedado ao DF subvencionar ou auxiliar, de qualquer modo, com recursos públicos, propaganda político-partidária via imprensa, rádio, televisão, serviço de alto-falante ou qualquer outro meio de comunicação. **Gabarito:** Certo. **Justificativa:** Subvencionar ou auxiliar com dinheiro público propaganda político-partidária em qualquer meio de comunicação é vedado ao DF.
 
@@ -262,14 +306,22 @@ Art. 18. É vedado ao Distrito Federal:
 
 **Art. 40 · LODF**
 
-Art. 40. São estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público. (Artigo alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
-  - § 1º O servidor público estável só perde o cargo: (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
-  - I – em virtude de sentença judicial transitada em julgado; (Inciso acrescido(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
-  - II – mediante processo administrativo em que lhe sejam assegurados o contraditório e a ampla defesa; (Inciso acrescido(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
-  - III – mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurado o contraditório e a ampla defesa. (Inciso acrescido(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
-  - § 2º Invalidada por sentença judicial a demissão do servidor estável, deve ele ser reintegrado, e o eventual ocupante da vaga, se estável, reconduzido ao cargo de origem, sem direito a indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço. (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
-  - § 3º Extinto o cargo ou declarada a sua desnecessidade, o servidor estável deve ficar em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo. (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 40.** São estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público. (Artigo alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
+
+§ 1º O servidor público estável só perde o cargo: (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
+
+I – em virtude de sentença judicial transitada em julgado; (Inciso acrescido(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
+
+II – mediante processo administrativo em que lhe sejam assegurados o contraditório e a ampla defesa; (Inciso acrescido(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
+
+III – mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurado o contraditório e a ampla defesa. (Inciso acrescido(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
+
+§ 2º Invalidada por sentença judicial a demissão do servidor estável, deve ele ser reintegrado, e o eventual ocupante da vaga, se estável, ==reconduzido ao cargo de origem==, sem direito a ==indenização==, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço. (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
+
+§ 3º Extinto o cargo ou declarada a sua desnecessidade, o servidor estável deve ficar em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo. (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — Estratégia Concursos / 2026:** Invalidada por sentença judicial a demissão de servidor público estável do Distrito Federal, este deverá ser reintegrado ao cargo, enquanto o eventual ocupante da vaga, caso seja estável, será reconduzido ao cargo de origem, com direito a indenização integral pelo tempo de afastamento. **Gabarito:** Errado. **Justificativa:** O ocupante da vaga estável é reconduzido ao cargo de origem sem direito a indenização, e não com indenização integral.
 
@@ -277,7 +329,8 @@ Art. 40. São estáveis após três anos de efetivo exercício os servidores nom
 
 **Art. 8 · LODF**
 
-Art. 8º O território do Distrito Federal compreende o espaço físico-geográfico que se encontra sob seu domínio e jurisdição.
+**Art. 8º** O território do Distrito Federal compreende o espaço físico-geográfico que se encontra sob seu ==domínio e jurisdição==.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** O território do Distrito Federal compreende o espaço físico-geográfico que se encontra sob seu domínio e jurisdição. **Gabarito:** Certo. **Justificativa:** O território é o espaço sob domínio e jurisdição do próprio DF, e não da União.
 
@@ -287,20 +340,34 @@ Art. 8º O território do Distrito Federal compreende o espaço físico-geográf
 
 **Art. 15 · LODF**
 
-Art. 15. Compete privativamente ao Distrito Federal:
-  - I - organizar seu Governo e Administração;
-  - II - criar, organizar ou extinguir Regiões Administrativas de acordo com a legislação vigente;
-  - III - instituir e arrecadar tributos, observada a competência cumulativa do Distrito Federal;
-  - IV - fixar, fiscalizar e cobrar tarifas e preços públicos de sua competência;
-  - V - dispor sobre a administração, utilização, aquisição e alienação dos bens públicos;
-  - VI - organizar e prestar, diretamente ou sob regime de concessão ou permissão, os serviços de interesse local, incluído o de transporte coletivo, que tem caráter essencial;
-  - VII - manter, com a cooperação técnica e financeira da União, programas de educação, prioritariamente de ensino fundamental e pré-escolar;
-  - VIII - celebrar e firmar ajustes, consórcios, convênios, acordos e decisões administrativas com a União, Estados e Municípios, para execução de suas leis e serviços;
-  - IX - elaborar e executar o plano plurianual, as diretrizes orçamentárias e o orçamento anual;
-  - X - elaborar e executar o Plano Diretor de Ordenamento Territorial, a Lei de Uso e Ocupação do Solo e Planos de Desenvolvimento Local, para promover adequado ordenamento territorial, integrado aos valores ambientais, mediante planejamento e controle do uso, parcelamento e ocupação do solo urbano; (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 49 de 28/09/2007)
-  - XI - autorizar, conceder ou permitir, bem como regular, licenciar e fiscalizar os serviços de veículos de aluguéis;
-  - XII - dispor sobre criação, transformação e extinção de cargos, empregos e funções públicas;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 15.** Compete privativamente ao Distrito Federal:
+
+I - organizar seu Governo e Administração;
+
+II - criar, organizar ou extinguir ==Regiões Administrativas== de acordo com a legislação vigente;
+
+III - instituir e arrecadar tributos, observada a competência cumulativa do Distrito Federal;
+
+IV - fixar, fiscalizar e cobrar tarifas e preços públicos de sua competência;
+
+V - dispor sobre a administração, utilização, aquisição e alienação dos bens públicos;
+
+VI - organizar e prestar, diretamente ou sob regime de concessão ou permissão, os serviços de interesse local, incluído o de transporte coletivo, que tem caráter essencial;
+
+VII - manter, com a cooperação técnica e financeira da União, programas de educação, prioritariamente de ensino fundamental e pré-escolar;
+
+VIII - celebrar e firmar ajustes, consórcios, convênios, acordos e decisões administrativas com a União, Estados e Municípios, para execução de suas leis e serviços;
+
+IX - elaborar e executar o plano plurianual, as diretrizes orçamentárias e o orçamento anual;
+
+X - elaborar e executar o Plano Diretor de Ordenamento Territorial, a Lei de Uso e Ocupação do Solo e Planos de Desenvolvimento Local, para promover adequado ordenamento territorial, integrado aos valores ambientais, mediante planejamento e controle do uso, parcelamento e ocupação do solo urbano; (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 49 de 28/09/2007)
+
+XI - autorizar, conceder ou permitir, bem como regular, licenciar e fiscalizar os serviços de veículos de aluguéis;
+
+XII - dispor sobre criação, transformação e extinção de cargos, empregos e funções públicas;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Compete privativamente ao Distrito Federal: a) preservar a fauna, a flora e o cerrado. b) fomentar a produção agropecuária e organizar o abastecimento alimentar. c) estabelecer e implantar política para a segurança do trânsito. d) autorizar, conceder ou permitir, bem como regular, licenciar e fiscalizar os serviços de veículos de aluguéis. - A) preservar a fauna, a flora e o cerrado. - B) fomentar a produção agropecuária e organizar o abastecimento alimentar. - C) estabelecer e implantar política para a segurança do trânsito. - D) autorizar, conceder ou permitir, bem como regular, licenciar e fiscalizar os serviços de veículos de aluguéis. **Gabarito:** D. **Justificativa:** Regular e fiscalizar veículos de aluguel cabe só ao DF, enquanto as demais hipóteses são tarefas de execução comum com a União.
 
@@ -308,26 +375,46 @@ Art. 15. Compete privativamente ao Distrito Federal:
 
 **Art. 17 · LODF**
 
-Art. 17. Compete ao Distrito Federal, concorrentemente com a União, legislar sobre:
-  - I - direito tributário, financeiro, penitenciário, econômico e urbanístico;
-  - II - orçamento;
-  - III - junta comercial;
-  - IV - custas de serviços forenses;
-  - V - produção e consumo;
-  - VI - cerrado, caça, pesca, fauna, conservação da natureza, defesa do solo e dos recursos naturais, proteção do meio ambiente e controle da poluição;
-  - VII - proteção do patrimônio histórico, cultural, artístico, paisagístico e turístico;
-  - VIII - responsabilidade por danos ao meio ambiente, ao consumidor e a bens e direitos de valor artístico, estético, histórico, espeleológico, turístico e paisagístico;
-  - IX - educação, cultura, ensino e desporto;
-  - X - previdência social, proteção e defesa da saúde;
-  - XI – defensoria pública e assistência jurídica nos termos da legislação em vigor; (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
-  - XII – proteção e integração social das pessoas com deficiência; (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
-  - XIII - proteção à infância e à juventude;
-  - XIV - manutenção da ordem e segurança internas;
-  - XV - procedimentos em matéria processual;
-  - XVI - organização, garantias, direitos e deveres da polícia civil. (Inciso regulamentado(a) pelo(a) Emenda à Lei Orgânica 90 de 16/09/2015)
-  - § 1° O Distrito Federal, no exercício de sua competência suplementar, observará as normas gerais estabelecidas pela União.
-  - § 2° Inexistindo lei federal sobre normas gerais, o Distrito Federal exercerá competência legislativa plena, para atender suas peculiaridades.
-  - § 3° A superveniência de lei federal sobre normas gerais suspende a eficácia de lei local, no que lhe for contrário.
+**Art. 17.** Compete ao Distrito Federal, concorrentemente com a União, legislar sobre:
+
+I - direito tributário, financeiro, penitenciário, econômico e urbanístico;
+
+II - orçamento;
+
+III - junta comercial;
+
+IV - custas de serviços forenses;
+
+V - produção e consumo;
+
+VI - cerrado, caça, pesca, fauna, conservação da natureza, defesa do solo e dos recursos naturais, proteção do meio ambiente e controle da poluição;
+
+VII - proteção do patrimônio histórico, cultural, artístico, paisagístico e turístico;
+
+VIII - responsabilidade por danos ao meio ambiente, ao consumidor e a bens e direitos de valor artístico, estético, histórico, espeleológico, turístico e paisagístico;
+
+IX - educação, cultura, ensino e desporto;
+
+X - previdência social, proteção e defesa da saúde;
+
+XI – defensoria pública e assistência jurídica nos termos da legislação em vigor; (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
+
+XII – proteção e integração social das pessoas com deficiência; (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
+
+XIII - proteção à infância e à juventude;
+
+XIV - manutenção da ordem e segurança internas;
+
+XV - procedimentos em matéria processual;
+
+XVI - organização, garantias, direitos e deveres da polícia civil. (Inciso regulamentado(a) pelo(a) Emenda à Lei Orgânica 90 de 16/09/2015)
+
+§ 1° O Distrito Federal, no exercício de sua competência suplementar, observará as normas gerais estabelecidas pela União.
+
+§ 2° Inexistindo lei federal sobre normas gerais, o Distrito Federal exercerá competência legislativa plena, para atender suas peculiaridades.
+
+§ 3° A superveniência de lei federal sobre normas gerais suspende a eficácia de lei local, no que lhe for contrário.
+
 
 > **Como já foi cobrado — QUADRIX, Administrador / 2024:** Compete ao Distrito Federal, concorrentemente com a União, legislar sobre o direito tributário e o direito urbanístico, bem como sobre o orçamento. **Gabarito:** Certo. **Justificativa:** Tributário, urbanístico e orçamento são matérias de legislação concorrente com a União.
 
@@ -424,19 +511,32 @@ Compete privativamente à Câmara Legislativa eleger a Mesa Diretora, dispor sob
 
 **Art. 60 · LODF**
 
-Art. 60. Compete, privativamente, à Câmara Legislativa do Distrito Federal:
-  - I - eleger os membros da Mesa Diretora e constituir suas comissões;
-  - II - dispor sobre seu regimento interno, polícia e serviços administrativos;
-  - III - estabelecer e mudar temporariamente sua sede, o local de suas reuniões, bem como o de suas comissões permanentes;
-  - IV - zelar pela preservação de sua competência legislativa;
-  - V – criar, transformar ou extinguir cargos de seus serviços, provê-los, e iniciar o processo legislativo para fixar ou modificar as respectivas remunerações ou subsídios; (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
-  - VI - sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar, configurando crime de responsabilidade sua reedição;
-  - VII – iniciar o processo legislativo para fixar, por lei, o subsídio do governador, do vice-governador, dos secretários de Estado e dos administradores regionais; (Inciso Alterado(a) pelo(a) Emenda à Lei Orgânica 131 de 23/05/2024)
-  - VIII – iniciar o processo legislativo para fixar, por lei, o subsídio dos deputados distritais. (Inciso Alterado(a) pelo(a) Emenda à Lei Orgânica 131 de 23/05/2024)
-  - IX - solicitar intervenção federal para garantir o livre exercício de suas atribuições, nos termos dos arts. 34, IV e 36, I da Constituição Federal;
-  - X - promover, periodicamente, a consolidação dos textos legislativos com a finalidade de tornar sua consulta acessível aos cidadãos;
-  - XI - dar posse ao Governador e Vice-Governador e conhecer da renúncia de qualquer deles; declarar vacância e promover as respectivas substituições ou sucessões, nos termos desta Lei Orgânica;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 60.** Compete, privativamente, à ==Câmara Legislativa== do Distrito Federal:
+
+I - eleger os membros da ==Mesa Diretora== e constituir suas comissões;
+
+II - dispor sobre seu regimento interno, polícia e serviços administrativos;
+
+III - estabelecer e mudar temporariamente sua sede, o local de suas reuniões, bem como o de suas comissões permanentes;
+
+IV - zelar pela preservação de sua competência legislativa;
+
+V – criar, transformar ou extinguir cargos de seus serviços, provê-los, e iniciar o processo legislativo para fixar ou modificar as respectivas remunerações ou subsídios; (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
+
+VI - sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar, configurando crime de responsabilidade sua reedição;
+
+VII – iniciar o processo legislativo para fixar, por lei, o subsídio do ==governador==, do vice-==governador==, dos ==secretários de Estado== e dos administradores regionais; (Inciso Alterado(a) pelo(a) Emenda à Lei Orgânica 131 de 23/05/2024)
+
+VIII – iniciar o processo legislativo para fixar, por lei, o subsídio dos deputados distritais. (Inciso Alterado(a) pelo(a) Emenda à Lei Orgânica 131 de 23/05/2024)
+
+IX - solicitar intervenção federal para garantir o livre exercício de suas atribuições, nos termos dos arts. 34, IV e 36, I da Constituição Federal;
+
+X - promover, periodicamente, a consolidação dos textos legislativos com a finalidade de tornar sua consulta acessível aos cidadãos;
+
+XI - dar posse ao ==Governador== e Vice-==Governador== e conhecer da renúncia de qualquer deles; declarar vacância e promover as respectivas substituições ou sucessões, nos termos desta Lei Orgânica;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Compete privativamente à Câmara Legislativa do Distrito Federal encaminhar, por intermédio de sua Mesa Diretora, requerimento de informação aos Secretários de Estado do Distrito Federal, configurando crime de responsabilidade a recusa ou o não atendimento no prazo de 30 dias, bem como o fornecimento de informações falsas. **Gabarito:** Certo. **Justificativa:** Pedir informação aos Secretários de Estado, por meio da Mesa Diretora, é competência privativa da Câmara; recusa, atraso além de 30 dias ou informação falsa é crime de responsabilidade.
 
@@ -446,14 +546,22 @@ Art. 60. Compete, privativamente, à Câmara Legislativa do Distrito Federal:
 
 **Art. 78 · LODF**
 
-Art. 78. O controle externo, a cargo da Câmara Legislativa, será exercido com auxílio do Tribunal de Contas do Distrito Federal, ao qual compete:
-  - I - apreciar as contas anuais do Governador, fazer sobre elas relatório analítico-e emitir parecer prévio no prazo de sessenta dias, contados do seu recebimento da Câmara Legislativa;
-  - II - julgar as contas:
-  - a) dos administradores e demais responsáveis por dinheiros, bens e valores da administração direta e indireta ou que estejam sob sua responsabilidade, incluídos os das fundações e sociedades instituídas ou mantidas pelo Poder Público do Distrito Federal, bem como daqueles que derem causa a perda, extravio ou outra irregularidade de que resulte prejuízo ao erário;
-  - b) dos dirigentes ou liquidantes de empresas incorporadas, extintas, liquidadas ou sob intervenção ou que, de qualquer modo, venham a integrar, provisória ou definitivamente, o patrimônio do Distrito Federal ou de outra entidade da administração indireta;
-  - c) daqueles que assumam obrigações de natureza pecuniária em nome do Distrito Federal ou de entidade da administração indireta;
-  - d) dos dirigentes de entidades dotadas de personalidade jurídica de direito privado que recebam contribuições, subvenções, auxílios e afins, até o limite do patrimônio transferido;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 78.** O controle externo, a cargo da ==Câmara Legislativa==, será exercido com auxílio do ==Tribunal de Contas== do Distrito Federal, ao qual compete:
+
+I - apreciar as contas anuais do ==Governador==, fazer sobre elas relatório analítico-e emitir ==parecer prévio== no prazo de sessenta dias, contados do seu recebimento da ==Câmara Legislativa==;
+
+II - julgar as contas:
+
+a) dos administradores e demais responsáveis por dinheiros, bens e valores da administração direta e indireta ou que estejam sob sua responsabilidade, incluídos os das fundações e sociedades instituídas ou mantidas pelo Poder Público do Distrito Federal, bem como daqueles que derem causa a perda, extravio ou outra irregularidade de que resulte prejuízo ao erário;
+
+b) dos dirigentes ou liquidantes de empresas incorporadas, extintas, liquidadas ou sob intervenção ou que, de qualquer modo, venham a integrar, provisória ou definitivamente, o patrimônio do Distrito Federal ou de outra entidade da administração indireta;
+
+c) daqueles que assumam obrigações de natureza pecuniária em nome do Distrito Federal ou de entidade da administração indireta;
+
+d) dos dirigentes de entidades dotadas de personalidade jurídica de direito privado que recebam contribuições, subvenções, auxílios e afins, até o limite do patrimônio transferido;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** De acordo com a Lei Orgânica do Distrito Federal, para a alienação de um bem imóvel do Distrito Federal, - A) Tribunal de Contas do Distrito Federal diretamente e de forma imediata. - B) Governador do Distrito Federal exclusivamente. - C) Câmara Legislativa do Distrito Federal, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis. - D) Poder Judiciário por meio do Tribunal de Justiça do Distrito Federal. - E) Procuradoria-Geral do Distrito Federal. **Gabarito:** Errado. **Justificativa:** Em contrato irregular, a sustação é adotada diretamente pela Câmara Legislativa, que solicita de imediato ao Executivo as medidas cabíveis; no ato ilegal quem susta é o Tribunal.
 
@@ -463,17 +571,28 @@ Art. 78. O controle externo, a cargo da Câmara Legislativa, será exercido com 
 
 **Art. 82 · LODF**
 
-Art. 82. O Tribunal de Contas do Distrito Federal, integrado por sete Conselheiros, tem sede na cidade de Brasília, quadro próprio de pessoal e jurisdição em todo o território do Distrito Federal, exercendo, no que couber, as atribuições previstas no art. 96 da Constituição Federal.
-  - § 1° Os Conselheiros do Tribunal serão nomeados entre brasileiros que satisfaçam os seguintes requisitos:
-  - I - mais de trinta e cinco e menos de sessenta e cinco anos de idade;
-  - II - idoneidade moral e reputação ilibada;
-  - III - notáveis conhecimentos jurídicos, contábeis, econômicos e financeiros ou de administração pública;
-  - IV - mais de dez anos de exercício de função ou de efetiva atividade profissional que exija os conhecimentos mencionados no item anterior.
-  - § 2° Os Conselheiros do Tribunal de Contas do Distrito Federal serão escolhidos:
-  - I – três pelo Governador do Distrito Federal, com a aprovação da Câmara Legislativa, sendo um de livre escolha, e dois alternadamente dentre auditores e membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo Tribunal, segundo os critérios de antigüidade e merecimento; (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 36 de 03/01/2002)
-  - II – quatro pela Câmara Legislativa. (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 36 de 03/01/2002)
-  - § 4º Os Conselheiros do Tribunal de Contas têm as mesmas garantias, prerrogativas, impedimentos e subsídio dos Desembargadores do Tribunal de Justiça do Distrito Federal e Territórios, aplicando-se-lhes, quanto a aposentadoria e pensão, as normas do art. 41. (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 82.** O ==Tribunal de Contas== do Distrito Federal, integrado por sete Conselheiros, tem sede na cidade de Brasília, quadro próprio de pessoal e jurisdição em todo o território do Distrito Federal, exercendo, no que couber, as atribuições previstas no art. 96 da Constituição Federal.
+
+§ 1° Os Conselheiros do Tribunal serão nomeados entre brasileiros que satisfaçam os seguintes requisitos:
+
+I - mais de trinta e cinco e menos de sessenta e cinco anos de idade;
+
+II - idoneidade moral e reputação ilibada;
+
+III - notáveis conhecimentos jurídicos, contábeis, econômicos e financeiros ou de administração pública;
+
+IV - mais de dez anos de exercício de função ou de efetiva atividade profissional que exija os conhecimentos mencionados no item anterior.
+
+§ 2° Os Conselheiros do ==Tribunal de Contas== do Distrito Federal serão escolhidos:
+
+I – três pelo ==Governador== do Distrito Federal, com a aprovação da ==Câmara Legislativa==, sendo um de livre escolha, e dois alternadamente dentre auditores e membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo Tribunal, segundo os critérios de antigüidade e merecimento; (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 36 de 03/01/2002)
+
+II – quatro pela ==Câmara Legislativa==. (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 36 de 03/01/2002)
+
+§ 4º Os Conselheiros do ==Tribunal de Contas== têm as mesmas garantias, prerrogativas, impedimentos e subsídio dos Desembargadores do Tribunal de Justiça do Distrito Federal e Territórios, aplicando-se-lhes, quanto a aposentadoria e pensão, as normas do art. 41. (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** O Tribunal de Contas do Distrito Federal, integrado por sete Conselheiros, tem sede na cidade de Brasília. No que se refere à escolha e indicação dos Conselheiros do TCDF, assinale a opção correta. a) Quatro Conselheiros serão escolhidos pelo Governador e três pela Câmara Legislativa. b) Todos os sete Conselheiros são indicados e escolhidos livremente pelo Governador, com aprovação da Câmara Legislativa. c) Quatro Conselheiros serão escolhidos pela Câmara Legislativa do Distrito Federal e três pelo Governador do Distrito Federal. d) Todos os sete Conselheiros são eleitos diretamente pela população do Distrito Federal no pleito distrital geral. e) Cinco Conselheiros são indicados pela Câmara e dois pelo Poder Judiciário. - A) Quatro Conselheiros serão escolhidos pelo Governador e três pela Câmara Legislativa. - B) Todos os sete Conselheiros são indicados e escolhidos livremente pelo Gover **Gabarito:** C. **Justificativa:** Dos sete Conselheiros, quatro são escolhidos pela Câmara Legislativa e três pelo Governador, com aprovação da Câmara.
 
@@ -483,7 +602,8 @@ Art. 82. O Tribunal de Contas do Distrito Federal, integrado por sete Conselheir
 
 **Art. 117 · LODF**
 
-Art. 117. (Artigo Declarado(a) Inconstitucional pelo(a) ADI 1182 de 19/12/1994) I (Inciso Declarado(a) Inconstitucional pelo(a) ADI 1182 de 19/12/1994) II (Inciso Declarado(a) Inconstitucional pelo(a) ADI 1182 de 19/12/1994) III (Inciso Declarado(a) Inconstitucional pelo(a) ADI 1182 de 19/12/1994) IV (Inciso Declarado(a) Inconstitucional pelo(a) ADI 1182 de 19/12/1994)
+**Art. 117.** (Artigo Declarado(a) Inconstitucional pelo(a) ADI 1182 de 19/12/1994) I (Inciso Declarado(a) Inconstitucional pelo(a) ADI 1182 de 19/12/1994) II (Inciso Declarado(a) Inconstitucional pelo(a) ADI 1182 de 19/12/1994) III (Inciso Declarado(a) Inconstitucional pelo(a) ADI 1182 de 19/12/1994) IV (Inciso Declarado(a) Inconstitucional pelo(a) ADI 1182 de 19/12/1994)
+
 
 > **Como já foi cobrado — CEBRASPE / 2021:** O Distrito Federal manterá, obrigatoriamente, conselhos de segurança pública comunitários em cada uma de suas regiões administrativas. **Gabarito:** Errado. **Justificativa:** A política de segurança pública enfatiza o policiamento comunitário, ligado a conselhos comunitários nas regiões administrativas.
 
@@ -493,15 +613,24 @@ Art. 117. (Artigo Declarado(a) Inconstitucional pelo(a) ADI 1182 de 19/12/1994) 
 
 **Art. 70 · LODF**
 
-Art. 70. A Lei Orgânica poderá ser emendada mediante proposta:
-  - I - de um terço, no mínimo, dos membros da Câmara Legislativa;
-  - II - do Governador do Distrito Federal;
-  - III - de cidadãos, mediante iniciativa popular assinada, no mínimo, por um por cento dos eleitores do Distrito Federal distribuídos em, pelo menos, três zonas eleitorais, com não menos de três décimos por cento do eleitorado de cada uma delas.
-  - § 1º A proposta submete-se a 2 turnos de discussão e votação, com interstício mínimo de 10 dias, e, para sua aprovação, depende do voto favorável de 3/5 dos deputados distritais. (Parágrafo Alterado(a) pelo(a) Emenda à Lei Orgânica 131 de 23/05/2024)
-  - § 2° A emenda à Lei Orgânica será promulgada pela Mesa Diretora da Câmara Legislativa, com o respectivo número de ordem.
-  - § 3° Não será objeto de deliberação a proposta de emenda que ferir princípios da Constituição Federal.
-  - § 4° A matéria constante de proposta de emenda rejeitada ou havida por prejudicada não pode ser objeto de nova proposta na mesma sessão legislativa.
-  - § 5° A Lei Orgânica não poderá ser emendada na vigência de intervenção federal, estado de defesa ou estado de sítio.
+**Art. 70.** A Lei Orgânica poderá ser emendada mediante proposta:
+
+I - de um terço, no mínimo, dos membros da ==Câmara Legislativa==;
+
+II - do ==Governador== do Distrito Federal;
+
+III - de cidadãos, mediante iniciativa popular assinada, no mínimo, por um por cento dos eleitores do Distrito Federal distribuídos em, pelo menos, três zonas eleitorais, com não menos de três décimos por cento do eleitorado de cada uma delas.
+
+§ 1º A proposta submete-se a 2 turnos de discussão e votação, com interstício mínimo de 10 dias, e, para sua aprovação, depende do voto favorável de 3/5 dos deputados distritais. (Parágrafo Alterado(a) pelo(a) Emenda à Lei Orgânica 131 de 23/05/2024)
+
+§ 2° A emenda à Lei Orgânica será promulgada pela ==Mesa Diretora== da ==Câmara Legislativa==, com o respectivo número de ordem.
+
+§ 3° Não será objeto de deliberação a proposta de emenda que ferir princípios da Constituição Federal.
+
+§ 4° A matéria constante de proposta de emenda rejeitada ou havida por prejudicada não pode ser objeto de nova proposta na mesma sessão legislativa.
+
+§ 5° A Lei Orgânica não poderá ser emendada na vigência de intervenção federal, estado de defesa ou ==estado de sítio==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** No que se refere ao processo legislativo previsto na Lei Orgânica do Distrito Federal (LODF), a proposta de emenda à Lei Orgânica será discutida e votada em dois turnos, considerando-se aprovada se obtiver, em ambos, o quórum de: a) maioria simples dos votos, com interstício mínimo de dez dias. b) maioria absoluta dos membros da Câmara Legislativa, com interstício mínimo de quinze dias úteis. c) três quintos dos membros da Câmara Legislativa, com interstício mínimo de dez dias. d) dois terços dos membros da Câmara Legislativa, com interstício mínimo de dez dias. e) três quintos dos membros da Câmara Legislativa, sem exigência de intervalo mínimo entre os turnos. - A) maioria simples dos votos, com interstício mínimo de dez dias. - B) maioria absoluta dos membros da Câmara Legislativa, com interstício mínimo de quinze dias úteis. - C) três quintos dos membros da Câmara Legislativa, com in **Gabarito:** C. **Justificativa:** Emenda à Lei Orgânica: dois turnos, três quintos dos deputados e interstício mínimo de dez dias, e não maioria absoluta.
 
@@ -511,15 +640,24 @@ Art. 70. A Lei Orgânica poderá ser emendada mediante proposta:
 
 **Art. 74 · LODF**
 
-Art. 74. Aprovado o projeto de lei, na forma regimental, será ele enviado ao Governador que, aquiescendo, o sancionará e promulgará.
-  - § 1º Se o Governador do Distrito Federal considerar o projeto de lei, no todo ou em parte, inconstitucional ou contrário ao interesse público, vetá-lo-á total ou parcialmente, no prazo de quinze dias úteis, contados da data do recebimento, e comunicará, dentro de quarenta e oito horas, os motivos do veto ao Presidente da Câmara Legislativa.
-  - § 2° O veto parcial somente abrangerá texto integral de artigo, parágrafo, inciso ou alínea.
-  - § 3° Decorrido o prazo de quinze dias, o silêncio do Governador importará sanção.
-  - § 4° Se o veto não for mantido, será o projeto enviado ao Governador para promulgação.
-  - § 5º Esgotado, sem deliberação, o prazo estabelecido no art. 66, § 4º, da Constituição Federal, o veto será incluído na ordem do dia da sessão imediata, sobrestadas as demais proposições até a sua votação final, só podendo ser rejeitado pelo voto da maioria absoluta dos Deputados, em votação ostensiva. (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 47 de 28/12/2006)
-  - § 6° Se a lei não for promulgada em quarenta e oito horas pelo Governador nos casos dos §§ 3° e 4°, o Presidente da Câmara Legislativa a promulgará e, se esta não o fizer em igual prazo, caberá ao Vice-Presidente fazê-lo.
-  - § 7° A matéria constante de projeto lei rejeitado somente poderá constituir objeto de novo projeto, na mesma sessão legislativa, mediante proposta da maioria absoluta dos membros da Câmara Legislativa.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 74.** Aprovado o projeto de lei, na forma regimental, será ele enviado ao ==Governador== que, aquiescendo, o sancionará e promulgará.
+
+§ 1º Se o ==Governador== do Distrito Federal considerar o projeto de lei, no todo ou em parte, inconstitucional ou contrário ao interesse público, vetá-lo-á total ou parcialmente, no prazo de quinze dias úteis, contados da data do recebimento, e comunicará, dentro de quarenta e oito horas, os motivos do veto ao Presidente da ==Câmara Legislativa==.
+
+§ 2° O veto parcial somente abrangerá texto integral de artigo, parágrafo, inciso ou alínea.
+
+§ 3° Decorrido o prazo de quinze dias, o silêncio do ==Governador== importará sanção.
+
+§ 4° Se o veto não for mantido, será o projeto enviado ao ==Governador== para promulgação.
+
+§ 5º Esgotado, sem deliberação, o prazo estabelecido no art. 66, § 4º, da Constituição Federal, o veto será incluído na ordem do dia da sessão imediata, sobrestadas as demais proposições até a sua votação final, só podendo ser rejeitado pelo voto da ==maioria absoluta== dos Deputados, em votação ostensiva. (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 47 de 28/12/2006)
+
+§ 6° Se a lei não for promulgada em quarenta e oito horas pelo ==Governador== nos casos dos §§ 3° e 4°, o Presidente da ==Câmara Legislativa== a promulgará e, se esta não o fizer em igual prazo, caberá ao Vice-Presidente fazê-lo.
+
+§ 7° A matéria constante de projeto lei rejeitado somente poderá constituir objeto de novo projeto, na mesma sessão legislativa, mediante proposta da ==maioria absoluta== dos membros da ==Câmara Legislativa==.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2021:** Acerca da apreciação e rejeição de vetos na CLDF, assinale a alternativa que indique corretamente o quórum e a modalidade de votação necessários para a rejeição do veto do Governador. - A) maioria simples dos Deputados Distritais, em votação secreta. - B) dois terços dos Deputados Distritais, em votação ostensiva. - C) maioria absoluta dos Deputados Distritais, em votação secreta. - D) maioria absoluta dos Deputados Distritais, em votação ostensiva. - E) três quintos dos Deputados Distritais, em votação ostensiva. **Gabarito:** D. **Justificativa:** O veto só é rejeitado pela maioria absoluta dos Deputados, em votação ostensiva, e não por dois terços ou voto secreto.
 
@@ -529,19 +667,32 @@ Art. 74. Aprovado o projeto de lei, na forma regimental, será ele enviado ao Go
 
 **Art. 100 · LODF**
 
-Art. 100. Compete privativamente ao Governador do Distrito Federal:
-  - I - representar o Distrito Federal perante o Governo da União e das Unidades da Federação, bem como em suas relações jurídicas, políticas, sociais e administrativas;
-  - II - nomear, observado o disposto no caput do art. 244 e em seu parágrafo único, os membros do Conselho de Educação do Distrito Federal;
-  - III - nomear e exonerar Secretários de Estado do Distrito Federal. (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 44 de 29/11/2005)
-  - IV - exercer, com auxílio dos Secretários de Estado do Distrito Federal, a direção superior da administração do Distrito Federal; (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 44 de 29/11/2005)
-  - V - exercer o comando superior da Polícia Militar e do Corpo de Bombeiros Militar do Distrito Federal, e promover seus oficiais;
-  - VI - iniciar o processo legislativo, na forma e nos casos previstos nesta Lei Orgânica;
-  - VII - sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua fiel execução;
-  - VIII - nomear, na forma da lei, os Comandantes-Gerais da Polícia Militar e do Corpo de Bombeiros Militar, bem como o Diretor da Polícia Civil; (Inciso revigorado(a) pelo(a) ADI 2017 00 2 0221743 de 07/11/2017)
-  - IX - vetar projetos de lei, total ou parcialmente;
-  - X - dispor sobre a organização e o funcionamento da administração do Distrito Federal, na forma desta Lei Orgânica;
-  - XI – remeter mensagem à Câmara Legislativa por ocasião da abertura da sessão legislativa, expondo a situação do Distrito Federal e indicando as providências que julgar necessárias; (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 58 de 24/12/2010)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 100.** Compete privativamente ao ==Governador== do Distrito Federal:
+
+I - representar o Distrito Federal perante o Governo da União e das Unidades da Federação, bem como em suas relações jurídicas, políticas, sociais e administrativas;
+
+II - nomear, observado o disposto no caput do art. 244 e em seu parágrafo único, os membros do Conselho de Educação do Distrito Federal;
+
+III - nomear e exonerar ==Secretários de Estado== do Distrito Federal. (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 44 de 29/11/2005)
+
+IV - exercer, com auxílio dos ==Secretários de Estado== do Distrito Federal, a direção superior da administração do Distrito Federal; (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 44 de 29/11/2005)
+
+V - exercer o comando superior da Polícia Militar e do Corpo de Bombeiros Militar do Distrito Federal, e promover seus oficiais;
+
+VI - iniciar o processo legislativo, na forma e nos casos previstos nesta Lei Orgânica;
+
+VII - sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua fiel execução;
+
+VIII - nomear, na forma da lei, os Comandantes-Gerais da Polícia Militar e do Corpo de Bombeiros Militar, bem como o Diretor da Polícia Civil; (Inciso revigorado(a) pelo(a) ADI 2017 00 2 0221743 de 07/11/2017)
+
+IX - vetar projetos de lei, total ou parcialmente;
+
+X - dispor sobre a organização e o funcionamento da administração do Distrito Federal, na forma desta Lei Orgânica;
+
+XI – remeter mensagem à ==Câmara Legislativa== por ocasião da abertura da sessão legislativa, expondo a situação do Distrito Federal e indicando as providências que julgar necessárias; (Inciso alterado(a) pelo(a) Emenda à Lei Orgânica 58 de 24/12/2010)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2021:** A respeito da Polícia Civil do Distrito Federal (PCDF), julgue o item a seguir. A escolha do Diretor-Geral da PCDF dar-se-á mediante a indicação em lista tríplice votada pelos integrantes da carreira de delegado de polícia. **Gabarito:** Errado. **Justificativa:** O Diretor da Polícia Civil é nomeado pelo Governador, na forma da lei, e não por lista tríplice votada pela carreira.
 
@@ -549,17 +700,28 @@ Art. 100. Compete privativamente ao Governador do Distrito Federal:
 
 **Art. 119 · LODF**
 
-Art. 119. À Polícia Civil, órgão permanente dirigido por delegado de polícia de carreira, incumbe, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.
-  - § 1º São princípios institucionais da Polícia Civil unidade, indivisibilidade, legalidade, moralidade, impessoalidade, hierarquia funcional, disciplina e unidade de doutrina e de procedimentos. (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
-  - § 4° (Parágrafo Declarado(a) Inconstitucional pelo(a) ADI 5579 de 25/08/2016)
-  - § 5° Os Institutos de Criminalística, de Medicina Legal e de Identificação compõem a estrutura administrativa da Polícia Civil, devendo seus dirigentes ser escolhidos entre os integrantes do quadro funcional do respectivo instituto.
-  - § 6° A função de policial civil é considerada de natureza técnica.
-  - § 7° (Expressão Declarado(a) Inconstitucional pelo(a) ADI 960 de 13/10/1993)
-  - § 7º O ingresso na carreira de policial civil do Distrito Federal é feito na forma da lei. (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
-  - § 8° As atividades desenvolvidas nos Institutos de Criminalística, de Medicina Legal e de Identificação são consideradas de natureza técnico-científica.
-  - § 9° (Parágrafo Declarado(a) Inconstitucional pelo(a) ADI 5579 de 25/08/2016)
-  - § 9° Aos integrantes das categorias de perito criminal, médico legista e perito papiloscopista é garantida a independência funcional na elaboração dos laudos periciais. (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 34 de 28/08/2001) (Parágrafo declarado(a) inconstitucional pelo(a) ADI 88213 de 11/11/2004)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 119.** À Polícia Civil, órgão permanente dirigido por delegado de polícia de carreira, incumbe, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.
+
+§ 1º São princípios institucionais da Polícia Civil unidade, indivisibilidade, legalidade, moralidade, impessoalidade, hierarquia funcional, disciplina e unidade de doutrina e de procedimentos. (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
+
+§ 4° (Parágrafo Declarado(a) Inconstitucional pelo(a) ADI 5579 de 25/08/2016)
+
+§ 5° Os Institutos de Criminalística, de Medicina Legal e de Identificação compõem a estrutura administrativa da Polícia Civil, devendo seus dirigentes ser escolhidos entre os integrantes do quadro funcional do respectivo instituto.
+
+§ 6° A função de policial civil é considerada de natureza técnica.
+
+§ 7° (Expressão Declarado(a) Inconstitucional pelo(a) ADI 960 de 13/10/1993)
+
+§ 7º O ingresso na carreira de policial civil do Distrito Federal é feito na forma da lei. (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 80 de 31/07/2014)
+
+§ 8° As atividades desenvolvidas nos Institutos de Criminalística, de Medicina Legal e de Identificação são consideradas de natureza técnico-científica.
+
+§ 9° (Parágrafo Declarado(a) Inconstitucional pelo(a) ADI 5579 de 25/08/2016)
+
+§ 9° Aos integrantes das categorias de perito criminal, médico legista e perito papiloscopista é garantida a independência funcional na elaboração dos laudos periciais. (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 34 de 28/08/2001) (Parágrafo declarado(a) inconstitucional pelo(a) ADI 88213 de 11/11/2004)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2021:** A PCDF possui autonomia administrativa e financeira, cabendo-lhe a gestão direta de seus recursos de custeio e investimento, sem vinculação ao orçamento geral do Distrito Federal. **Gabarito:** Errado. **Justificativa:** A PCDF é órgão subordinado ao Governador e submetido ao orçamento geral, sem autonomia administrativa nem financeira própria.
 

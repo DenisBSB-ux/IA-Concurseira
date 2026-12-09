@@ -152,19 +152,32 @@ A garantia contratual é facultativa: a autoridade decide, em cada caso, e ela p
 
 **Art. 137 · Lei 14.133**
 
-Art. 137. Constituirão motivos para extinção do contrato, a qual deverá ser formalmente motivada nos autos do processo, assegurados o contraditório e a ampla defesa, as seguintes situações:
-  - I - não cumprimento ou cumprimento irregular de normas editalícias ou de cláusulas contratuais, de especificações, de projetos ou de prazos;
-  - II - desatendimento das determinações regulares emitidas pela autoridade designada para acompanhar e fiscalizar sua execução ou por autoridade superior;
-  - III - alteração social ou modificação da finalidade ou da estrutura da empresa que restrinja sua capacidade de concluir o contrato;
-  - IV - decretação de falência ou de insolvência civil, dissolução da sociedade ou falecimento do contratado;
-  - V - caso fortuito ou força maior, regularmente comprovados, impeditivos da execução do contrato;
-  - VI - atraso na obtenção da licença ambiental, ou impossibilidade de obtê-la, ou alteração substancial do anteprojeto que dela resultar, ainda que obtida no prazo previsto;
-  - VII - atraso na liberação das áreas sujeitas a desapropriação, a desocupação ou a servidão administrativa, ou impossibilidade de liberação dessas áreas;
-  - VIII - razões de interesse público, justificadas pela autoridade máxima do órgão ou da entidade contratante;
-  - IX - não cumprimento das obrigações relativas à reserva de cargos prevista em lei, bem como em outras normas específicas, para pessoa com deficiência, para reabilitado da Previdência Social ou para aprendiz.
-  - § 1º Regulamento poderá especificar procedimentos e critérios para verificação da ocorrência dos motivos previstos no caput deste artigo.
-  - § 2º O contratado terá direito à extinção do contrato nas seguintes hipóteses:
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 137.** Constituirão motivos para ==extinção do contrato==, a qual deverá ser formalmente motivada nos autos do processo, assegurados o contraditório e a ampla defesa, as seguintes situações:
+
+I - não cumprimento ou cumprimento irregular de normas editalícias ou de cláusulas contratuais, de especificações, de projetos ou de prazos;
+
+II - desatendimento das determinações regulares emitidas pela autoridade designada para acompanhar e fiscalizar sua execução ou por autoridade superior;
+
+III - alteração social ou modificação da finalidade ou da estrutura da empresa que restrinja sua capacidade de concluir o contrato;
+
+IV - decretação de falência ou de insolvência civil, dissolução da sociedade ou falecimento do contratado;
+
+V - caso fortuito ou força maior, regularmente comprovados, impeditivos da execução do contrato;
+
+VI - atraso na obtenção da licença ambiental, ou impossibilidade de obtê-la, ou alteração substancial do anteprojeto que dela resultar, ainda que obtida no prazo previsto;
+
+VII - atraso na liberação das áreas sujeitas a desapropriação, a desocupação ou a servidão administrativa, ou impossibilidade de liberação dessas áreas;
+
+VIII - razões de interesse público, justificadas pela autoridade máxima do órgão ou da entidade contratante;
+
+IX - não cumprimento das obrigações relativas à reserva de cargos prevista em lei, bem como em outras normas específicas, para pessoa com deficiência, para reabilitado da Previdência Social ou para aprendiz.
+
+§ 1º Regulamento poderá especificar procedimentos e critérios para verificação da ocorrência dos motivos previstos no caput deste artigo.
+
+§ 2º O contratado terá direito à ==extinção do contrato== nas seguintes hipóteses:
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** O contratado tem direito à extinção do contrato na hipótese de a Administração suspender a execução das prestações por prazo superior a 2 meses, não assistindo ao particular, nesse caso, direito a indenizações ou ressarcimentos de prejuízos decorrentes do ato, sob pena de violação do princípio da supremacia do interesse público. **Gabarito:** Errado. **Justificativa:** O contratado tem direito à extinção se a suspensão por ordem escrita passar de três meses e, por culpa da Administração, é ressarcido dos prejuízos comprovados; não vale 2 meses.
 
@@ -172,14 +185,22 @@ Art. 137. Constituirão motivos para extinção do contrato, a qual deverá ser 
 
 **Art. 96 · Lei 14.133**
 
-Art. 96. A critério da autoridade competente, em cada caso, poderá ser exigida, mediante previsão no edital, prestação de garantia nas contratações de obras, serviços e fornecimentos.
-  - § 1º Caberá ao contratado optar por uma das seguintes modalidades de garantia:
-  - I - caução em dinheiro ou em títulos da dívida pública emitidos sob a forma escritural, mediante registro em sistema centralizado de liquidação e de custódia autorizado pelo Banco Central do Brasil, e avaliados por seus valores econômicos, conforme definido pelo Ministério da Economia;
-  - II - seguro-garantia;
-  - III - fiança bancária emitida por banco ou instituição financeira devidamente autorizada a operar no País pelo Banco Central do Brasil.
-  - IV - título de capitalização custeado por pagamento único, com resgate pelo valor total. (Incluído pela Lei nº 14.770, de 2023)
-  - § 2º Na hipótese de suspensão do contrato por ordem ou inadimplemento da Administração, o contratado ficará desobrigado de renovar a garantia ou de endossar a apólice de seguro até a ordem de reinício da execução ou o adimplemento pela Administração.
-  - § 3º O edital fixará prazo mínimo de 1 (um) mês, contado da data de homologação da licitação e anterior à assinatura do contrato, para a prestação da garantia pelo contratado quando optar pela modalidade prevista no inciso II do § 1º deste artigo.
+**Art. 96.** A critério da autoridade competente, em cada caso, poderá ser exigida, mediante previsão no edital, prestação de garantia nas contratações de obras, serviços e fornecimentos.
+
+§ 1º Caberá ao contratado optar por uma das seguintes modalidades de garantia:
+
+I - ==caução== em dinheiro ou em ==títulos da dívida pública== emitidos sob a forma ==escritural==, mediante registro em sistema centralizado de liquidação e de custódia autorizado pelo Banco Central do Brasil, e avaliados por seus valores econômicos, conforme definido pelo Ministério da Economia;
+
+II - seguro-garantia;
+
+III - fiança bancária emitida por banco ou instituição financeira devidamente autorizada a operar no País pelo Banco Central do Brasil.
+
+IV - título de capitalização custeado por pagamento único, com resgate pelo valor total. (Incluído pela Lei nº 14.770, de 2023)
+
+§ 2º Na hipótese de suspensão do contrato por ordem ou inadimplemento da Administração, o contratado ficará desobrigado de renovar a garantia ou de endossar a apólice de seguro até a ordem de reinício da execução ou o adimplemento pela Administração.
+
+§ 3º O edital fixará prazo mínimo de 1 (um) mês, contado da data de homologação da licitação e anterior à assinatura do contrato, para a prestação da garantia pelo contratado quando optar pela modalidade prevista no inciso II do § 1º deste artigo.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** No que concerne aos contratos administrativos, julgue o seguinte item, à luz das disposições da Lei n.º 14.133/2021. Admite-se como modalidade de garantia contratual a caução em títulos da dívida pública emitidos sob a forma escritural. **Gabarito:** Certo. **Justificativa:** A caução pode ser em dinheiro ou em títulos da dívida pública escriturais, à escolha do contratado.
 
@@ -187,15 +208,24 @@ Art. 96. A critério da autoridade competente, em cada caso, poderá ser exigida
 
 **Art. 138 · Lei 14.133**
 
-Art. 138. A extinção do contrato poderá ser:
-  - I - determinada por ato unilateral e escrito da Administração, exceto no caso de descumprimento decorrente de sua própria conduta;
-  - II - consensual, por acordo entre as partes, por conciliação, por mediação ou por comitê de resolução de disputas, desde que haja interesse da Administração;
-  - III - determinada por decisão arbitral, em decorrência de cláusula compromissória ou compromisso arbitral, ou por decisão judicial.
-  - § 1º A extinção determinada por ato unilateral da Administração e a extinção consensual deverão ser precedidas de autorização escrita e fundamentada da autoridade competente e reduzidas a termo no respectivo processo.
-  - § 2º Quando a extinção decorrer de culpa exclusiva da Administração, o contratado será ressarcido pelos prejuízos regularmente comprovados que houver sofrido e terá direito a:
-  - I - devolução da garantia;
-  - II - pagamentos devidos pela execução do contrato até a data de extinção;
-  - III - pagamento do custo da desmobilização.
+**Art. 138.** A ==extinção do contrato== poderá ser:
+
+I - determinada por ato unilateral e escrito da Administração, exceto no caso de descumprimento decorrente de sua própria conduta;
+
+II - consensual, por acordo entre as partes, por conciliação, por mediação ou por comitê de resolução de disputas, desde que haja interesse da Administração;
+
+III - determinada por decisão arbitral, em decorrência de cláusula compromissória ou compromisso arbitral, ou por decisão judicial.
+
+§ 1º A extinção determinada por ato unilateral da Administração e a extinção consensual deverão ser precedidas de autorização escrita e fundamentada da autoridade competente e reduzidas a termo no respectivo processo.
+
+§ 2º Quando a extinção decorrer de culpa exclusiva da Administração, o contratado será ressarcido pelos prejuízos regularmente comprovados que houver sofrido e terá direito a:
+
+I - devolução da garantia;
+
+II - pagamentos devidos pela execução do contrato até a data de extinção;
+
+III - pagamento do custo da desmobilização.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Quando a extinção decorrer de culpa exclusiva da Administração, o contratado será ressarcido pelos prejuízos regularmente comprovados, mas não terá direito à devolução da garantia, que permanece retida até decisão judicial. **Gabarito:** Errado. **Justificativa:** Na culpa exclusiva da Administração, o contratado é ressarcido e tem direito à devolução da garantia; ela não permanece retida até decisão judicial.
 
@@ -203,7 +233,8 @@ Art. 138. A extinção do contrato poderá ser:
 
 **Art. 100 · Lei 14.133**
 
-Art. 100. A garantia prestada pelo contratado será liberada ou restituída após a fiel execução do contrato ou após a sua extinção por culpa exclusiva da Administração e, quando em dinheiro, atualizada monetariamente.
+**Art. 100.** A garantia prestada pelo contratado será liberada ou restituída após a fiel execução do contrato ou após a sua extinção por culpa exclusiva da Administração e, quando em dinheiro, atualizada monetariamente.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** O prazo máximo para a restituição do valor dado em garantia em dinheiro à contratada, contado da data do recebimento definitivo do objeto ou da rescisão por culpa da administração pública, é de até 30 dias úteis. **Gabarito:** Errado. **Justificativa:** O prazo de devolução da garantia em dinheiro, após o recebimento definitivo, não é de 30 dias úteis.
 
@@ -213,8 +244,10 @@ Art. 100. A garantia prestada pelo contratado será liberada ou restituída apó
 
 **Art. 105 · Lei 14.133**
 
-Art. 105. A duração dos contratos regidos por esta Lei será a prevista em edital, e deverão ser observadas, no momento da contratação e a cada exercício financeiro, a disponibilidade de créditos orçamentários, bem como a previsão no plano plurianual, quando ultrapassar 1 (um) exercício financeiro.
-  - Parágrafo único. Não serão objeto de cancelamento automático os restos a pagar vinculados a contratos de duração plurianual, senão depois de encerrada a vigência destes, nem os vinculados a contratos rescindidos, nos casos dos §§ 8º e 9º do art. 90 desta Lei. (Incluído pela Lei nº 14.770, de 2023)
+**Art. 105.** A duração dos contratos regidos por esta Lei será a prevista em edital, e deverão ser observadas, no momento da contratação e a cada exercício financeiro, a disponibilidade de créditos orçamentários, bem como a previsão no plano plurianual, quando ultrapassar 1 (um) exercício financeiro.
+
+Parágrafo único. Não serão objeto de cancelamento automático os restos a pagar vinculados a contratos de duração plurianual, senão depois de encerrada a vigência destes, nem os vinculados a contratos rescindidos, nos casos dos §§ 8º e 9º do art. 90 desta Lei. (Incluído pela Lei nº 14.770, de 2023)
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** Acerca da duração dos contratos administrativos e de sua compatibilidade com o planejamento orçamentário, julgue o item a seguir. A previsão da duração contratual no edital não dispensa a Administração de verificar a disponibilidade de créditos orçamentários no momento da contratação e em cada exercício financeiro, sendo exigida, ainda, previsão no plano plurianual quando o contrato ultrapassar um exercício financeiro. **Gabarito:** Certo. **Justificativa:** A duração prevista no edital não dispensa verificar créditos orçamentários na contratação e a cada exercício, com previsão no plano plurianual se passar de um exercício.
 
@@ -222,32 +255,48 @@ Art. 105. A duração dos contratos regidos por esta Lei será a prevista em edi
 
 **Art. 110 · Lei 14.133**
 
-Art. 110. Na contratação que gere receita e no contrato de eficiência que gere economia para a Administração, os prazos serão de:
-  - I - até 10 (dez) anos, nos contratos sem investimento;
-  - II - até 35 (trinta e cinco) anos, nos contratos com investimento, assim considerados aqueles que impliquem a elaboração de benfeitorias permanentes, realizadas exclusivamente a expensas do contratado, que serão revertidas ao patrimônio da Administração Pública ao término do contrato.
+**Art. 110.** Na contratação que gere receita e no contrato de eficiência que gere economia para a Administração, os prazos serão de:
+
+I - até 10 (dez) anos, nos contratos sem investimento;
+
+II - até 35 (trinta e cinco) anos, nos contratos com investimento, assim considerados aqueles que impliquem a elaboração de benfeitorias permanentes, realizadas exclusivamente a expensas do contratado, que serão revertidas ao patrimônio da Administração Pública ao término do contrato.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** Nos contratos sem investimento, o prazo de dez anos previsto pela Lei n. 14.133/2021 corresponde à duração que deverá ser adotada pela Administração, não podendo o ajuste estabelecer período inferior. **Gabarito:** Errado. **Justificativa:** Em contrato sem investimento, até 10 anos é teto: o ajuste pode fixar período menor, sem deverá ser adotada a duração máxima.
 
 **Art. 139 · Lei 14.133**
 
-Art. 139. A extinção determinada por ato unilateral da Administração poderá acarretar, sem prejuízo das sanções previstas nesta Lei, as seguintes consequências:
-  - I - assunção imediata do objeto do contrato, no estado e local em que se encontrar, por ato próprio da Administração;
-  - II - ocupação e utilização do local, das instalações, dos equipamentos, do material e do pessoal empregados na execução do contrato e necessários à sua continuidade;
-  - III - execução da garantia contratual para:
-  - a) ressarcimento da Administração Pública por prejuízos decorrentes da não execução;
-  - b) pagamento de verbas trabalhistas, fundiárias e previdenciárias, quando cabível;
-  - c) pagamento das multas devidas à Administração Pública;
-  - d) exigência da assunção da execução e da conclusão do objeto do contrato pela seguradora, quando cabível;
-  - IV - retenção dos créditos decorrentes do contrato até o limite dos prejuízos causados à Administração Pública e das multas aplicadas.
-  - § 1º A aplicação das medidas previstas nos incisos I e II do caput deste artigo ficará a critério da Administração, que poderá dar continuidade à obra ou ao serviço por execução direta ou indireta.
-  - § 2º Na hipótese do inciso II do caput deste artigo, o ato deverá ser precedido de autorização expressa do ministro de Estado, do secretário estadual ou do secretário municipal competente, conforme o caso.
+**Art. 139.** A extinção determinada por ato unilateral da Administração poderá acarretar, sem prejuízo das sanções previstas nesta Lei, as seguintes consequências:
+
+I - assunção imediata do objeto do contrato, no estado e local em que se encontrar, por ato próprio da Administração;
+
+II - ocupação e utilização do local, das instalações, dos equipamentos, do material e do pessoal empregados na execução do contrato e necessários à sua continuidade;
+
+III - execução da ==garantia contratual== para:
+
+a) ressarcimento da Administração Pública por prejuízos decorrentes da não execução;
+
+b) pagamento de verbas trabalhistas, fundiárias e previdenciárias, quando cabível;
+
+c) pagamento das multas devidas à Administração Pública;
+
+d) exigência da assunção da execução e da conclusão do objeto do contrato pela seguradora, quando cabível;
+
+IV - retenção dos créditos decorrentes do contrato até o limite dos prejuízos causados à Administração Pública e das multas aplicadas.
+
+§ 1º A aplicação das medidas previstas nos incisos I e II do caput deste artigo ficará a critério da Administração, que poderá dar continuidade à obra ou ao serviço por execução direta ou indireta.
+
+§ 2º Na hipótese do inciso II do caput deste artigo, o ato deverá ser precedido de autorização expressa do ministro de Estado, do secretário estadual ou do secretário municipal competente, conforme o caso.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** A ocupação e a utilização, pela Administração, do local, das instalações, dos equipamentos, do material e do pessoal empregados na execução contratual, quando necessários à continuidade do objeto, submetem-se à avaliação administrativa quanto à sua adoção, sendo suficiente, para sua implementação, a decisão da autoridade responsável pela gestão do contrato. **Gabarito:** Errado. **Justificativa:** A ocupação e utilização de local, instalações, equipamentos e pessoal da contratada exigem autorização expressa do ministro de Estado ou do secretário competente; não basta decisão da autoridade de gestão.
 
 **Art. 98 · Lei 14.133**
 
-Art. 98. Nas contratações de obras, serviços e fornecimentos, a garantia poderá ser de até 5% (cinco por cento) do valor inicial do contrato, autorizada a majoração desse percentual para até 10% (dez por cento), desde que justificada mediante análise da complexidade técnica e dos riscos envolvidos.
-  - Parágrafo único. Nas contratações de serviços e fornecimentos contínuos com vigência superior a 1 (um) ano, assim como nas subsequentes prorrogações, será utilizado o valor anual do contrato para definição e aplicação dos percentuais previstos no caput deste artigo.
+**Art. 98.** Nas contratações de obras, serviços e fornecimentos, a garantia poderá ser de até 5% (cinco por cento) do valor inicial do contrato, autorizada a majoração desse percentual para até 10% (dez por cento), desde que justificada mediante análise da complexidade técnica e dos riscos envolvidos.
+
+Parágrafo único. Nas contratações de serviços e fornecimentos contínuos com vigência superior a 1 (um) ano, assim como nas subsequentes prorrogações, será utilizado o valor anual do contrato para definição e aplicação dos percentuais previstos no caput deste artigo.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** A elevação da garantia acima de 5% do valor inicial do contrato pode alcançar 10%, desde que a Administração fundamente a majoração em análise da complexidade técnica ou dos riscos envolvidos, sendo suficiente a presença de um desses elementos para justificar a adoção do percentual superior. **Gabarito:** Errado. **Justificativa:** Elevar a garantia de 5% para até 10% exige análise de complexidade técnica e riscos em conjunto; não basta um desses elementos.
 
@@ -315,11 +364,16 @@ Segundo a IN 5/2017, a gestão da execução coordena as fiscalizações técnic
 
 **Art. 40 · IN 5**
 
-Art. 40. O conjunto de atividades de que trata o artigo anterior compete ao gestor da execução dos contratos, auxiliado pela fiscalização técnica, administrativa, setorial e pelo público usuário, conforme o caso, de acordo com as seguintes disposições:
-  - I - Gestão da Execução do Contrato: é a coordenação das atividades relacionadas à fiscalização técnica, administrativa, setorial e pelo público usuário, bem como dos atos preparatórios à instrução processual e ao encaminhamento da documentação pertinente ao setor de contratos para formalização dos procedimentos quanto aos aspectos que envolvam a prorrogação, alteração, reequilíbrio, pagamento, eventual aplicação de sanções, extinção dos contratos, dentre outros;
-  - II - Fiscalização Técnica: é o acompanhamento com o objetivo de avaliar a execução do objeto nos moldes contratados e, se for o caso, aferir se a quantidade, qualidade, tempo e modo da prestação dos serviços estão compatíveis com os indicadores de níveis mínimos de desempenho estipulados no ato convocatório, para efeito de pagamento conforme o resultado, podendo ser auxiliado pela fiscalização de que trata o inciso V deste artigo;
-  - III - Fiscalização Administrativa: é o acompanhamento dos aspectos administrativos da execução dos serviços nos contratos com regime de dedicação exclusiva de mão de obra quanto às obrigações previdenciárias, fiscais e trabalhistas, bem como quanto às providências tempestivas nos casos de inadimplemento;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 40.** O conjunto de atividades de que trata o artigo anterior compete ao gestor da execução dos contratos, auxiliado pela ==fiscalização técnica==, administrativa, setorial e pelo público usuário, conforme o caso, de acordo com as seguintes disposições:
+
+I - Gestão da Execução do Contrato: é a coordenação das atividades relacionadas à ==fiscalização técnica==, administrativa, setorial e pelo público usuário, bem como dos atos preparatórios à instrução processual e ao encaminhamento da documentação pertinente ao setor de contratos para formalização dos procedimentos quanto aos aspectos que envolvam a prorrogação, alteração, reequilíbrio, pagamento, eventual aplicação de sanções, extinção dos contratos, dentre outros;
+
+II - ==Fiscalização Técnica==: é o acompanhamento com o objetivo de avaliar a execução do objeto nos moldes contratados e, se for o caso, aferir se a quantidade, qualidade, tempo e modo da prestação dos serviços estão compatíveis com os indicadores de níveis mínimos de desempenho estipulados no ato convocatório, para efeito de pagamento conforme o resultado, podendo ser auxiliado pela fiscalização de que trata o inciso V deste artigo;
+
+III - ==Fiscalização Administrativa==: é o acompanhamento dos aspectos administrativos da execução dos serviços nos contratos com regime de ==dedicação exclusiva de mão de obra== quanto às obrigações previdenciárias, fiscais e trabalhistas, bem como quanto às providências tempestivas nos casos de inadimplemento;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item subsecutivo, a respeito de gestão de contratos administrativos. A fiscalização setorial limita-se aos aspectos técnicos, o que garante maior eficiência nos contratos cuja execução seja descentralizada em diferentes unidades administrativas. **Gabarito:** Errado. **Justificativa:** A fiscalização setorial cobre aspectos técnicos ou administrativos quando a execução é descentralizada; ela não limita-se aos técnicos.
 
@@ -327,10 +381,14 @@ Art. 40. O conjunto de atividades de que trata o artigo anterior compete ao gest
 
 **Art. 41 · IN 5**
 
-Art. 41. A indicação do gestor, fiscal e seus substitutos caberá aos setores requisitantes dos serviços ou poderá ser estabelecida em normativo próprio de cada órgão ou entidade, de acordo com o funcionamento de seus processos de trabalho e sua estrutura organizacional.
-  - § 1º Para o exercício da função, o gestor e fiscais deverão ser cientificados, expressamente, da indicação e respectivas atribuições antes da formalização do ato de designação.
-  - § 2º Na indicação de servidor devem ser considerados a compatibilidade com as atribuições do cargo, a complexidade da fiscalização, o quantitativo de contratos por servidor e a sua capacidade para o desempenho das atividades.
-  - § 3º Nos casos de atraso ou falta de indicação, de desligamento ou afastamento extemporâneo e definitivo do gestor ou fiscais e seus substitutos, até que seja providenciada a indicação, a competência de suas atribuições caberá ao responsável pela indicação ou conforme previsto no normativo de que trata o caput.
+**Art. 41.** A indicação do gestor, fiscal e seus substitutos caberá aos setores requisitantes dos serviços ou poderá ser estabelecida em normativo próprio de cada órgão ou entidade, de acordo com o funcionamento de seus processos de trabalho e sua estrutura organizacional.
+
+§ 1º Para o exercício da função, o gestor e fiscais deverão ser cientificados, expressamente, da indicação e respectivas atribuições antes da formalização do ato de designação.
+
+§ 2º Na indicação de servidor devem ser considerados a compatibilidade com as atribuições do cargo, a complexidade da fiscalização, o quantitativo de contratos por servidor e a sua capacidade para o desempenho das atividades.
+
+§ 3º Nos casos de atraso ou falta de indicação, de desligamento ou afastamento extemporâneo e definitivo do gestor ou fiscais e seus substitutos, até que seja providenciada a indicação, a competência de suas atribuições caberá ao responsável pela indicação ou conforme previsto no normativo de que trata o caput.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** O gestor e os fiscais do contrato devem ser cientificados, expressamente, da indicação e das respectivas atribuições antes da formalização do ato de designação. **Gabarito:** Certo. **Justificativa:** Gestor e fiscais são cientificados expressamente da indicação e das atribuições antes da formalização do ato de designação.
 
@@ -338,11 +396,16 @@ Art. 41. A indicação do gestor, fiscal e seus substitutos caberá aos setores 
 
 **Art. 42 · IN 5**
 
-Art. 42. Após indicação de que trata o art. 41, a autoridade competente do setor de licitações deverá designar, por ato formal, o gestor, o fiscal e os substitutos.
-  - § 1º O fiscal substituto atuará como fiscal do contrato nas ausências e nos impedimentos eventuais e regulamentares do titular.
-  - § 2º Será facultada a contratação de terceiros para assistir ou subsidiar as atividades de fiscalização do representante da Administração, desde que justificada a necessidade de assistência especializada.
-  - § 3º O gestor ou fiscais e seus substitutos deverão elaborar relatório registrando as ocorrências sobre a prestação dos serviços referentes ao período de sua atuação quando do seu desligamento ou afastamento definitivo.
-  - § 4º Para o exercício da função, os fiscais deverão receber cópias dos documentos essenciais da contratação pelo setor de contratos, a exemplo dos Estudos Preliminares, do ato convocatório e seus anexos, do contrato, da proposta da contratada, da garantia, quando houver, e demais documentos indispensáveis à fiscalização.
+**Art. 42.** Após indicação de que trata o art. 41, a autoridade competente do setor de licitações deverá designar, por ato formal, o gestor, o fiscal e os substitutos.
+
+§ 1º O fiscal substituto atuará como fiscal do contrato nas ausências e nos impedimentos eventuais e regulamentares do titular.
+
+§ 2º Será facultada a contratação de terceiros para assistir ou subsidiar as atividades de fiscalização do representante da Administração, desde que justificada a necessidade de assistência especializada.
+
+§ 3º O gestor ou fiscais e seus substitutos deverão elaborar relatório registrando as ocorrências sobre a prestação dos serviços referentes ao período de sua atuação quando do seu desligamento ou afastamento definitivo.
+
+§ 4º Para o exercício da função, os fiscais deverão receber cópias dos documentos essenciais da contratação pelo setor de contratos, a exemplo dos Estudos Preliminares, do ato convocatório e seus anexos, do contrato, da proposta da contratada, da garantia, quando houver, e demais documentos indispensáveis à fiscalização.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** O fiscal substituto atuará como fiscal do contrato nas ausências e nos impedimentos eventuais e regulamentares do titular. **Gabarito:** Certo. **Justificativa:** O fiscal substituto atua nas ausências e impedimentos eventuais e regulamentares do titular.
 
@@ -350,18 +413,25 @@ Art. 42. Após indicação de que trata o art. 41, a autoridade competente do se
 
 **Art. 45 · IN 5**
 
-Art. 45. Após a assinatura do contrato, sempre que a natureza da prestação dos serviços exigir, o órgão ou entidade deverá promover reunião inicial para apresentação do plano de fiscalização, que conterá informações acerca das obrigações contratuais, dos mecanismos de fiscalização, das estratégias para execução do objeto, do plano complementar de execução da contratada, quando houver, do método de aferição dos resultados e das sanções aplicáveis, dentre outros.
-  - § 1º Os assuntos tratados na reunião inicial devem ser registrados em ata e, preferencialmente, estarem presentes o gestor, o fiscal ou equipe responsável pela fiscalização do contrato, o preposto da empresa e, se for o caso, o servidor ou a equipe de Planejamento da Contratação.
-  - § 2º O órgão ou entidade contratante deverá realizar reuniões periódicas com o preposto, de modo a garantir a qualidade da execução e os resultados previstos para a prestação dos serviços.
-  - § 3º Em caráter excepcional, devidamente justificado e mediante autorização da autoridade competente do setor de licitações, o prazo inicial da prestação de serviços ou das suas etapas poderão sofrer alterações, desde que requerido pela contratada antes da data prevista para o início dos serviços ou das respectivas etapas, cumpridas as formalidades exigidas pela legislação.
-  - § 4º Na análise do pedido de que trata o § 3º deste artigo, a Administração deverá observar se o seu acolhimento não viola as regras do ato convocatório, a isonomia, o interesse público ou qualidade da execução do objeto, devendo ficar registrado que os pagamentos serão realizados em conformidade com a efetiva prestação dos serviços.
+**Art. 45.** Após a assinatura do contrato, sempre que a natureza da prestação dos serviços exigir, o órgão ou entidade deverá promover reunião inicial para apresentação do plano de fiscalização, que conterá informações acerca das obrigações contratuais, dos mecanismos de fiscalização, das estratégias para execução do objeto, do plano complementar de execução da contratada, quando houver, do método de aferição dos resultados e das sanções aplicáveis, dentre outros.
+
+§ 1º Os assuntos tratados na reunião inicial devem ser registrados em ata e, preferencialmente, estarem presentes o gestor, o fiscal ou equipe responsável pela fiscalização do contrato, o preposto da empresa e, se for o caso, o servidor ou a equipe de Planejamento da Contratação.
+
+§ 2º O órgão ou entidade contratante deverá realizar reuniões periódicas com o preposto, de modo a garantir a qualidade da execução e os resultados previstos para a prestação dos serviços.
+
+§ 3º Em caráter excepcional, devidamente justificado e mediante autorização da autoridade competente do setor de licitações, o prazo inicial da prestação de serviços ou das suas etapas poderão sofrer alterações, desde que requerido pela contratada antes da data prevista para o início dos serviços ou das respectivas etapas, cumpridas as formalidades exigidas pela legislação.
+
+§ 4º Na análise do pedido de que trata o § 3º deste artigo, a Administração deverá observar se o seu acolhimento não viola as regras do ato convocatório, a isonomia, o interesse público ou qualidade da execução do objeto, devendo ficar registrado que os pagamentos serão realizados em conformidade com a efetiva prestação dos serviços.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Nos termos das disposições da Instrução Normativa nº 5/2017 aplicadas subsidiariamente, a promoção de reunião inicial com o preposto da contratada para apresentar o plano de fiscalização é ato discricionário do fiscal e do gestor, recomendável apenas em contratações de grande vulto ou obras complexas de engenharia. **Gabarito:** Errado. **Justificativa:** Após a assinatura, a reunião inicial para apresentar o plano de fiscalização deve ser promovida sempre que a natureza do serviço exigir; não é recomendável apenas em grandes contratações.
 
 **Art. 43 · IN 5**
 
-Art. 43. O encargo de gestor ou fiscal não pode ser recusado pelo servidor, por não se tratar de ordem ilegal, devendo expor ao superior hierárquico as deficiências e limitações técnicas que possam impedir o diligente cumprimento do exercício de suas atribuições, se for o caso.
-  - Parágrafo único. Ocorrendo a situação de que trata o caput, observado o § 2º do art. 42, a Administração deverá providenciar a qualificação do servidor para o desempenho das atribuições, conforme a natureza e complexidade do objeto, ou designar outro servidor com a qualificação requerida.
+**Art. 43.** O encargo de gestor ou fiscal não pode ser recusado pelo servidor, por não se tratar de ordem ilegal, devendo expor ao superior hierárquico as deficiências e limitações técnicas que possam impedir o diligente cumprimento do exercício de suas atribuições, se for o caso.
+
+Parágrafo único. Ocorrendo a situação de que trata o caput, observado o § 2º do art. 42, a Administração deverá providenciar a qualificação do servidor para o desempenho das atribuições, conforme a natureza e complexidade do objeto, ou designar outro servidor com a qualificação requerida.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** O encargo de gestor ou fiscal pode ser recusado pelo servidor quando entender não possuir qualificação técnica, por se tratar de ordem manifestamente ilegal. **Gabarito:** Errado. **Justificativa:** O encargo não pode ser recusado: o servidor expõe ao superior suas limitações e a Administração o qualifica ou designa outro; não é ordem manifestamente ilegal.
 
@@ -426,18 +496,30 @@ A Lei 14.133 estabelece normas gerais de licitação e contratação para as Adm
 
 **Art. 6 · Lei 14.133**
 
-Art. 6º Para os fins desta Lei, consideram-se:
-  - I - órgão: unidade de atuação integrante da estrutura da Administração Pública;
-  - II - entidade: unidade de atuação dotada de personalidade jurídica;
-  - III - Administração Pública: administração direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios, inclusive as entidades com personalidade jurídica de direito privado sob controle do poder público e as fundações por ele instituídas ou mantidas;
-  - IV - Administração: órgão ou entidade por meio do qual a Administração Pública atua;
-  - V - agente público: indivíduo que, em virtude de eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, exerce mandato, cargo, emprego ou função em pessoa jurídica integrante da Administração Pública;
-  - VI - autoridade: agente público dotado de poder de decisão;
-  - VII - contratante: pessoa jurídica integrante da Administração Pública responsável pela contratação;
-  - VIII - contratado: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, signatária de contrato com a Administração;
-  - IX - licitante: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, que participa ou manifesta a intenção de participar de processo licitatório, sendo-lhe equiparável, para os fins desta Lei, o fornecedor ou o prestador de serviço que, em atendimento à solicitação da Administração, oferece proposta;
-  - X - compra: aquisição remunerada de bens para fornecimento de uma só vez ou parceladamente, considerada imediata aquela com prazo de entrega de até 30 (trinta) dias da ordem de fornecimento;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 6º** Para os fins desta Lei, consideram-se:
+
+I - órgão: unidade de atuação integrante da estrutura da Administração Pública;
+
+II - entidade: unidade de atuação dotada de personalidade jurídica;
+
+III - Administração Pública: administração direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios, inclusive as entidades com personalidade jurídica de direito privado sob controle do poder público e as fundações por ele instituídas ou mantidas;
+
+IV - Administração: órgão ou entidade por meio do qual a Administração Pública atua;
+
+V - agente público: indivíduo que, em virtude de eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, exerce mandato, cargo, emprego ou função em pessoa jurídica integrante da Administração Pública;
+
+VI - autoridade: agente público dotado de poder de decisão;
+
+VII - contratante: pessoa jurídica integrante da Administração Pública responsável pela contratação;
+
+VIII - contratado: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, signatária de contrato com a Administração;
+
+IX - licitante: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, que participa ou manifesta a intenção de participar de processo licitatório, sendo-lhe equiparável, para os fins desta Lei, o fornecedor ou o prestador de serviço que, em atendimento à solicitação da Administração, oferece proposta;
+
+X - compra: aquisição remunerada de bens para fornecimento de uma só vez ou parceladamente, considerada imediata aquela com prazo de entrega de até 30 (trinta) dias da ordem de fornecimento;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** No que se refere à legislação aplicável à contratação de bens e serviços de TI, julgue o item seguinte. Estão entre os critérios de julgamento no modelo de licitação por concorrência: menor preço, melhor técnica, maior retorno econômico. **Gabarito:** Certo. **Justificativa:** Na concorrência os critérios de julgamento são menor preço, melhor técnica ou conteúdo artístico, técnica e preço, maior retorno econômico e maior desconto.
 
@@ -445,17 +527,28 @@ Art. 6º Para os fins desta Lei, consideram-se:
 
 **Art. 1 · Lei 14.133**
 
-Art. 1º Esta Lei estabelece normas gerais de licitação e contratação para as Administrações Públicas diretas, autárquicas e fundacionais da União, dos Estados, do Distrito Federal e dos Municípios, e abrange:
-  - I - os órgãos dos Poderes Legislativo e Judiciário da União, dos Estados e do Distrito Federal e os órgãos do Poder Legislativo dos Municípios, quando no desempenho de função administrativa;
-  - II - os fundos especiais e as demais entidades controladas direta ou indiretamente pela Administração Pública.
-  - § 1º Não são abrangidas por esta Lei as empresas públicas, as sociedades de economia mista e as suas subsidiárias, regidas pela Lei nº 13.303, de 30 de junho de 2016, ressalvado o disposto no art. 178 desta Lei.
-  - § 2º As contratações realizadas no âmbito das repartições públicas sediadas no exterior obedecerão às peculiaridades locais e aos princípios básicos estabelecidos nesta Lei, na forma de regulamentação específica a ser editada por ministro de Estado.
-  - § 3º Nas licitações e contratações que envolvam recursos provenientes de empréstimo ou doação oriundos de agência oficial de cooperação estrangeira ou de organismo financeiro de que o Brasil seja parte, podem ser admitidas:
-  - I - condições decorrentes de acordos internacionais aprovados pelo Congresso Nacional e ratificados pelo Presidente da República;
-  - II - condições peculiares à seleção e à contratação constantes de normas e procedimentos das agências ou dos organismos, desde que:
-  - a) sejam exigidas para a obtenção do empréstimo ou doação;
-  - b) não conflitem com os princípios constitucionais em vigor;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 1º** Esta Lei estabelece normas gerais de licitação e contratação para as Administrações Públicas diretas, autárquicas e fundacionais da União, dos Estados, do Distrito Federal e dos Municípios, e abrange:
+
+I - os órgãos dos Poderes Legislativo e Judiciário da União, dos Estados e do Distrito Federal e os órgãos do Poder Legislativo dos Municípios, quando no desempenho de função administrativa;
+
+II - os fundos especiais e as demais entidades controladas direta ou indiretamente pela Administração Pública.
+
+§ 1º Não são abrangidas por esta Lei as empresas públicas, as sociedades de economia mista e as suas subsidiárias, regidas pela Lei nº 13.303, de 30 de junho de 2016, ressalvado o disposto no art. 178 desta Lei.
+
+§ 2º As contratações realizadas no âmbito das repartições públicas sediadas no exterior obedecerão às peculiaridades locais e aos ==princípios== básicos estabelecidos nesta Lei, na forma de regulamentação específica a ser editada por ministro de Estado.
+
+§ 3º Nas licitações e contratações que envolvam recursos provenientes de empréstimo ou doação oriundos de agência oficial de ==cooperação estrangeira== ou de organismo financeiro de que o Brasil seja parte, podem ser admitidas:
+
+I - condições decorrentes de ==acordos internacionais== aprovados pelo Congresso Nacional e ratificados pelo Presidente da República;
+
+II - condições peculiares à seleção e à contratação constantes de normas e procedimentos das agências ou dos organismos, desde que:
+
+a) sejam exigidas para a obtenção do empréstimo ou doação;
+
+b) não conflitem com os ==princípios== constitucionais em vigor;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** No que se refere à legislação aplicável à contratação de bens e serviços de TI, julgue o item seguinte. Em contratações que envolvam recursos de cooperação estrangeira, serão admitidas condições decorrentes de acordos internacionais desde que aprovadas pelo presidente da República. **Gabarito:** Errado. **Justificativa:** Valem condições de acordos internacionais aprovados pelo Congresso Nacional e ratificados pelo Presidente, e não aprovadas pelo presidente sozinho.
 
@@ -463,11 +556,16 @@ Art. 1º Esta Lei estabelece normas gerais de licitação e contratação para a
 
 **Art. 8 · Lei 14.133**
 
-Art. 8º A licitação será conduzida por agente de contratação, pessoa designada pela autoridade competente, entre servidores efetivos ou empregados públicos dos quadros permanentes da Administração Pública, para tomar decisões, acompanhar o trâmite da licitação, dar impulso ao procedimento licitatório e executar quaisquer outras atividades necessárias ao bom andamento do certame até a homologação.
-  - § 1º O agente de contratação será auxiliado por equipe de apoio e responderá individualmente pelos atos que praticar, salvo quando induzido a erro pela atuação da equipe.
-  - § 2º Em licitação que envolva bens ou serviços especiais, desde que observados os requisitos estabelecidos no art. 7º desta Lei, o agente de contratação poderá ser substituído por comissão de contratação formada por, no mínimo, 3 (três) membros, que responderão solidariamente por todos os atos praticados pela comissão, ressalvado o membro que expressar posição individual divergente fundamentada e registrada em ata lavrada na reunião em que houver sido tomada a decisão.
-  - § 3º As regras relativas à atuação do agente de contratação e da equipe de apoio, ao funcionamento da comissão de contratação e à atuação de fiscais e gestores de contratos de que trata esta Lei serão estabelecidas em regulamento, e deverá ser prevista a possibilidade de eles contarem com o apoio dos órgãos de assessoramento jurídico e de controle interno para o desempenho das funções essenciais à execução do disposto nesta Lei. (Regulamento) Vigência
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 8º** A licitação será conduzida por ==agente de contratação==, pessoa designada pela autoridade competente, entre servidores efetivos ou empregados públicos dos quadros permanentes da Administração Pública, para tomar decisões, acompanhar o trâmite da licitação, dar impulso ao procedimento licitatório e executar quaisquer outras atividades necessárias ao bom andamento do certame até a homologação.
+
+§ 1º O ==agente de contratação== será auxiliado por ==equipe de apoio== e responderá individualmente pelos atos que praticar, salvo quando induzido a erro pela atuação da equipe.
+
+§ 2º Em licitação que envolva bens ou serviços especiais, desde que observados os requisitos estabelecidos no art. 7º desta Lei, o ==agente de contratação== poderá ser substituído por comissão de contratação formada por, no mínimo, 3 (três) membros, que responderão solidariamente por todos os atos praticados pela comissão, ressalvado o membro que expressar posição individual divergente fundamentada e registrada em ata lavrada na reunião em que houver sido tomada a decisão.
+
+§ 3º As regras relativas à atuação do ==agente de contratação== e da ==equipe de apoio==, ao funcionamento da comissão de contratação e à atuação de fiscais e gestores de contratos de que trata esta Lei serão estabelecidas em regulamento, e deverá ser prevista a possibilidade de eles contarem com o apoio dos órgãos de assessoramento jurídico e de controle interno para o desempenho das funções essenciais à execução do disposto nesta Lei. (Regulamento) Vigência
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** O agente de contratação responderá de forma solidária pelos atos ilícitos que praticar de boa-fé, salvo se tiver sido induzido a erro por parecer de assessoria jurídica ou relatório técnico de equipe de apoio. **Gabarito:** Errado. **Justificativa:** O agente de contratação responde individualmente pelos atos que praticar, salvo se induzido a erro pela equipe; não há responsabilidade solidária.
 
@@ -477,7 +575,8 @@ Art. 8º A licitação será conduzida por agente de contratação, pessoa desig
 
 **Art. 5 · Lei 14.133**
 
-Art. 5º Na aplicação desta Lei, serão observados os princípios da legalidade, da impessoalidade, da moralidade, da publicidade, da eficiência, do interesse público, da probidade administrativa, da igualdade, do planejamento, da transparência, da eficácia, da segregação de funções, da motivação, da vinculação ao edital, do julgamento objetivo, da segurança jurídica, da razoabilidade, da competitividade, da proporcionalidade, da celeridade, da economicidade e do desenvolvimento nacional sustentável, assim como as disposições do Decreto-Lei nº 4.657, de 4 de setembro de 1942 (Lei de Introdução às Normas do Direito Brasileiro).
+**Art. 5º** Na aplicação desta Lei, serão observados os ==princípios== da legalidade, da impessoalidade, da moralidade, da publicidade, da eficiência, do interesse público, da probidade administrativa, da igualdade, do planejamento, da transparência, da eficácia, da segregação de funções, da motivação, da vinculação ao edital, do julgamento objetivo, da segurança jurídica, da razoabilidade, da competitividade, da proporcionalidade, da celeridade, da economicidade e do desenvolvimento nacional sustentável, assim como as disposições do Decreto-Lei nº 4.657, de 4 de setembro de 1942 (Lei de Introdução às Normas do Direito Brasileiro).
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Acerca de licitação pública, julgue o item a seguir, com base nas disposições da Lei n.º 14.133/2021. O planejamento e a unificação das funções são princípios norteadores do procedimento licitatório. **Gabarito:** Errado. **Justificativa:** O princípio é a segregação de funções, que impede o mesmo agente em funções de maior risco; a unificação das funções é o oposto.
 
@@ -487,8 +586,10 @@ Art. 5º Na aplicação desta Lei, serão observados os princípios da legalidad
 
 **Art. 29 · Lei 14.133**
 
-Art. 29. A concorrência e o pregão seguem o rito procedimental comum a que se refere o art. 17 desta Lei, adotando-se o pregão sempre que o objeto possuir padrões de desempenho e qualidade que possam ser objetivamente definidos pelo edital, por meio de especificações usuais de mercado.
-  - Parágrafo único. O pregão não se aplica às contratações de serviços técnicos especializados de natureza predominantemente intelectual e de obras e serviços de engenharia, exceto os serviços de engenharia de que trata a alínea “a” do inciso XXI do caput do art. 6º desta Lei.
+**Art. 29.** A ==concorrência== e o ==pregão== seguem o rito procedimental comum a que se refere o art. 17 desta Lei, adotando-se o ==pregão== sempre que o objeto possuir padrões de desempenho e qualidade que possam ser objetivamente definidos pelo edital, por meio de especificações usuais de mercado.
+
+Parágrafo único. O ==pregão== não se aplica às contratações de serviços técnicos especializados de natureza predominantemente intelectual e de obras e serviços de engenharia, exceto os serviços de engenharia de que trata a alínea “a” do inciso XXI do caput do art. 6º desta Lei.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Assinale a opção que corresponde à modalidade licitatória para aquisição de bens e serviços comuns, em que se definem objetivamente padrões de desempenho e qualidade, com especificações usuais de mercado, independentemente do valor, o que impossibilita a sua utilização para serviços técnicos de natureza predominantemente intelectual. a) pregão b) concorrência c) diálogo competitivo d) concurso e) leilão - A) pregão - B) concorrência - C) diálogo competitivo - D) concurso - E) leilão **Gabarito:** A. **Justificativa:** Pregão é a modalidade dos bens e serviços comuns, com padrões de desempenho definidos por especificações usuais de mercado; não serve a serviço técnico intelectual.
 
@@ -498,33 +599,50 @@ Art. 29. A concorrência e o pregão seguem o rito procedimental comum a que se 
 
 **Art. 3 · Lei 14.133**
 
-Art. 3º Não se subordinam ao regime desta Lei:
-  - I - contratos que tenham por objeto operação de crédito, interno ou externo, e gestão de dívida pública, incluídas as contratações de agente financeiro e a concessão de garantia relacionadas a esses contratos;
-  - II - contratações sujeitas a normas previstas em legislação própria.
+**Art. 3º** Não se subordinam ao regime desta Lei:
+
+I - contratos que tenham por objeto operação de crédito, interno ou externo, e gestão de dívida pública, incluídas as contratações de agente financeiro e a concessão de garantia relacionadas a esses contratos;
+
+II - contratações sujeitas a normas previstas em legislação própria.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item a seguir, referente às normas gerais de licitação e contratação de serviços e obras públicas. Contratos que tenham por objeto operação de crédito e gestão de dívida pública não são subordinados ao regime da Lei n.º 14.133/2021. **Gabarito:** Certo. **Justificativa:** Operação de crédito e gestão de dívida pública ficam fora do regime da lei, assim como a contratação de agente financeiro e a garantia ligadas a esses contratos.
 
 **Art. 2 · Lei 14.133**
 
-Art. 2º Esta Lei aplica-se a:
-  - I - alienação e concessão de direito real de uso de bens;
-  - II - compra, inclusive por encomenda;
-  - III - locação;
-  - IV - concessão e permissão de uso de bens públicos;
-  - V - prestação de serviços, inclusive os técnico-profissionais especializados;
-  - VI - obras e serviços de arquitetura e engenharia;
-  - VII - contratações de tecnologia da informação e de comunicação.
+**Art. 2º** Esta Lei aplica-se a:
+
+I - alienação e concessão de direito real de uso de bens;
+
+II - compra, inclusive por encomenda;
+
+III - locação;
+
+IV - concessão e permissão de uso de bens públicos;
+
+V - prestação de serviços, inclusive os técnico-profissionais especializados;
+
+VI - obras e serviços de arquitetura e engenharia;
+
+VII - contratações de tecnologia da informação e de comunicação.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** À luz do disposto na Lei n.º 14.133/2021, julgue o item que se segue. Embora não se aplique à concessão e permissão de uso de bens públicos, a referida lei é aplicável à alienação e concessão de direito real de uso de bens. **Gabarito:** Errado. **Justificativa:** A lei se aplica também à concessão e permissão de uso de bens públicos, e não é certo que não se aplique a elas.
 
 **Art. 7 · Lei 14.133**
 
-Art. 7º Caberá à autoridade máxima do órgão ou da entidade, ou a quem as normas de organização administrativa indicarem, promover gestão por competências e designar agentes públicos para o desempenho das funções essenciais à execução desta Lei que preencham os seguintes requisitos:
-  - I - sejam, preferencialmente, servidor efetivo ou empregado público dos quadros permanentes da Administração Pública;
-  - II - tenham atribuições relacionadas a licitações e contratos ou possuam formação compatível ou qualificação atestada por certificação profissional emitida por escola de governo criada e mantida pelo poder público; e
-  - III - não sejam cônjuge ou companheiro de licitantes ou contratados habituais da Administração nem tenham com eles vínculo de parentesco, colateral ou por afinidade, até o terceiro grau, ou de natureza técnica, comercial, econômica, financeira, trabalhista e civil.
-  - § 1º A autoridade referida no caput deste artigo deverá observar o princípio da segregação de funções, vedada a designação do mesmo agente público para atuação simultânea em funções mais suscetíveis a riscos, de modo a reduzir a possibilidade de ocultação de erros e de ocorrência de fraudes na respectiva contratação.
-  - § 2º O disposto no caput e no § 1º deste artigo, inclusive os requisitos estabelecidos, também se aplica aos órgãos de assessoramento jurídico e de controle interno da Administração.
+**Art. 7º** Caberá à autoridade máxima do órgão ou da entidade, ou a quem as normas de organização administrativa indicarem, promover gestão por competências e designar agentes públicos para o desempenho das funções essenciais à execução desta Lei que preencham os seguintes requisitos:
+
+I - sejam, preferencialmente, servidor efetivo ou empregado público dos quadros permanentes da Administração Pública;
+
+II - tenham atribuições relacionadas a licitações e contratos ou possuam formação compatível ou qualificação atestada por certificação profissional emitida por escola de governo criada e mantida pelo poder público; e
+
+III - não sejam cônjuge ou companheiro de licitantes ou contratados habituais da Administração nem tenham com eles vínculo de parentesco, colateral ou por afinidade, até o terceiro grau, ou de natureza técnica, comercial, econômica, financeira, trabalhista e civil.
+
+§ 1º A autoridade referida no caput deste artigo deverá observar o princípio da segregação de funções, vedada a designação do mesmo agente público para atuação simultânea em funções mais suscetíveis a riscos, de modo a reduzir a possibilidade de ocultação de erros e de ocorrência de fraudes na respectiva contratação.
+
+§ 2º O disposto no caput e no § 1º deste artigo, inclusive os requisitos estabelecidos, também se aplica aos órgãos de assessoramento jurídico e de controle interno da Administração.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** De acordo com o disposto na Lei n.º 14.133/2021, julgue o item seguinte, acerca das compras e contratações públicas. O princípio da segregação de funções veda a designação do mesmo agente público para atuar simultaneamente em funções suscetíveis a riscos, tais como a preparação do edital e a fiscalização do contrato. **Gabarito:** Certo. **Justificativa:** É vedado designar o mesmo agente para funções de maior risco ao mesmo tempo, para reduzir a ocultação de erros e as fraudes na contratação.
 
@@ -603,21 +721,36 @@ A Lei 9.784/1999 determina que a Administração obedeça, entre outros, aos pri
 
 **Art. 2 · Lei 9.784**
 
-Art. 2º A Administração Pública obedecerá, dentre outros, aos princípios da legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência.
-  - Parágrafo único. Nos processos administrativos serão observados, entre outros, os critérios de:
-  - I - atuação conforme a lei e o Direito;
-  - II - atendimento a fins de interesse geral, vedada a renúncia total ou parcial de poderes ou competências, salvo autorização em lei;
-  - III - objetividade no atendimento do interesse público, vedada a promoção pessoal de agentes ou autoridades;
-  - IV - atuação segundo padrões éticos de probidade, decoro e boa-fé;
-  - V - divulgação oficial dos atos administrativos, ressalvadas as hipóteses de sigilo previstas na Constituição;
-  - VI - adequação entre meios e fins, vedada a imposição de obrigações, restrições e sanções em medida superior àquelas estritamente necessárias ao atendimento do interesse público;
-  - VII - indicação dos pressupostos de fato e de direito que determinarem a decisão;
-  - VIII – observância das formalidades essenciais à garantia dos direitos dos administrados;
-  - IX - adoção de formas simples, suficientes para propiciar adequado grau de certeza, segurança e respeito aos direitos dos administrados;
-  - X - garantia dos direitos à comunicação, à apresentação de alegações finais, à produção de provas e à interposição de recursos, nos processos de que possam resultar sanções e nas situações de litígio;
-  - XI - proibição de cobrança de despesas processuais, ressalvadas as previstas em lei;
-  - XII - impulsão, de ofício, do processo administrativo, sem prejuízo da atuação dos interessados;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 2º** A Administração Pública obedecerá, dentre outros, aos princípios da legalidade, finalidade, ==motivação==, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, ==interesse público== e eficiência.
+
+Parágrafo único. Nos processos administrativos serão observados, entre outros, os critérios de:
+
+I - atuação conforme a lei e o Direito;
+
+II - atendimento a fins de interesse geral, vedada a renúncia total ou parcial de poderes ou competências, salvo autorização em lei;
+
+III - objetividade no atendimento do ==interesse público==, vedada a promoção pessoal de agentes ou autoridades;
+
+IV - atuação segundo padrões éticos de probidade, decoro e boa-fé;
+
+V - divulgação oficial dos atos administrativos, ressalvadas as hipóteses de sigilo previstas na Constituição;
+
+VI - adequação entre meios e fins, vedada a imposição de obrigações, restrições e sanções em medida superior àquelas estritamente necessárias ao atendimento do ==interesse público==;
+
+VII - indicação dos pressupostos de fato e de direito que determinarem a decisão;
+
+VIII – observância das formalidades essenciais à garantia dos direitos dos administrados;
+
+IX - adoção de formas simples, suficientes para propiciar adequado grau de certeza, segurança e respeito aos direitos dos administrados;
+
+X - garantia dos direitos à comunicação, à apresentação de alegações finais, à produção de provas e à interposição de recursos, nos processos de que possam resultar sanções e nas situações de litígio;
+
+XI - proibição de cobrança de despesas processuais, ressalvadas as previstas em lei;
+
+XII - impulsão, de ofício, do processo administrativo, sem prejuízo da atuação dos interessados;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Nos contratos firmados pela INFRA S.A., é dever do gestor dos contratos realizar, motivadamente, as glosas que se fizerem necessárias, por meio do devido processo legal, oportunizando o contraditório e a ampla defesa à contratada. **Gabarito:** Certo. **Justificativa:** A glosa contratual exige devido processo legal e motivação, com contraditório e ampla defesa à contratada.
 
@@ -627,9 +760,12 @@ Art. 2º A Administração Pública obedecerá, dentre outros, aos princípios d
 
 **Art. 54 · Lei 9.784**
 
-Art. 54. O direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé.
-  - § 1o No caso de efeitos patrimoniais contínuos, o prazo de decadência contar-se-á da percepção do primeiro pagamento.
-  - § 2o Considera-se exercício do direito de anular qualquer medida de autoridade administrativa que importe impugnação à validade do ato.
+**Art. 54.** O direito da Administração de ==anular== os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em ==cinco anos==, contados da data em que foram praticados, salvo comprovada ==má-fé==.
+
+§ 1o No caso de ==efeitos patrimoniais contínuos==, o prazo de decadência contar-se-á da percepção do primeiro pagamento.
+
+§ 2o Considera-se exercício do direito de ==anular== qualquer medida de autoridade administrativa que importe impugnação à validade do ato.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Em relação à organização administrativa, bem como a atos e processos administrativos, julgue o item que se segue. O prazo decadencial de cinco anos para a administração anular os atos administrativos ilegais contar-se-á, no caso de efeitos patrimoniais contínuos, da percepção do primeiro pagamento ao beneficiário. **Gabarito:** Certo. **Justificativa:** Nos efeitos patrimoniais contínuos, a decadência conta-se do primeiro pagamento.
 
@@ -639,10 +775,14 @@ Art. 54. O direito da Administração de anular os atos administrativos de que d
 
 **Art. 13 · Lei 9.784**
 
-Art. 13. Não podem ser objeto de delegação:
-  - I - a edição de atos de caráter normativo;
-  - II - a decisão de recursos administrativos;
-  - III - as matérias de competência exclusiva do órgão ou autoridade.
+**Art. 13.** Não podem ser objeto de ==delegação==:
+
+I - a edição de atos de caráter normativo;
+
+II - a decisão de recursos administrativos;
+
+III - as matérias de competência exclusiva do órgão ou autoridade.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** No processo administrativo, a possibilidade de delegação dos atos normativos está restrita ao substituto direto. **Gabarito:** Errado. **Justificativa:** A delegação de atos normativos é vedada, e não restrita ao substituto direto.
 
@@ -650,18 +790,30 @@ Art. 13. Não podem ser objeto de delegação:
 
 **Art. 50 · Lei 9.784**
 
-Art. 50. Os atos administrativos deverão ser motivados, com indicação dos fatos e dos fundamentos jurídicos, quando:
-  - I - neguem, limitem ou afetem direitos ou interesses;
-  - II - imponham ou agravem deveres, encargos ou sanções;
-  - III - decidam processos administrativos de concurso ou seleção pública;
-  - IV - dispensem ou declarem a inexigibilidade de processo licitatório;
-  - V - decidam recursos administrativos;
-  - VI - decorram de reexame de ofício;
-  - VII - deixem de aplicar jurisprudência firmada sobre a questão ou discrepem de pareceres, laudos, propostas e relatórios oficiais;
-  - VIII - importem anulação, revogação, suspensão ou convalidação de ato administrativo.
-  - § 1o A motivação deve ser explícita, clara e congruente, podendo consistir em declaração de concordância com fundamentos de anteriores pareceres, informações, decisões ou propostas, que, neste caso, serão parte integrante do ato.
-  - § 2o Na solução de vários assuntos da mesma natureza, pode ser utilizado meio mecânico que reproduza os fundamentos das decisões, desde que não prejudique direito ou garantia dos interessados.
-  - § 3o A motivação das decisões de órgãos colegiados e comissões ou de decisões orais constará da respectiva ata ou de termo escrito.
+**Art. 50.** Os atos administrativos deverão ser motivados, com indicação dos fatos e dos fundamentos jurídicos, quando:
+
+I - neguem, limitem ou afetem direitos ou interesses;
+
+II - imponham ou agravem deveres, encargos ou sanções;
+
+III - decidam processos administrativos de concurso ou seleção pública;
+
+IV - dispensem ou declarem a inexigibilidade de processo licitatório;
+
+V - decidam recursos administrativos;
+
+VI - decorram de reexame de ofício;
+
+VII - deixem de aplicar jurisprudência firmada sobre a questão ou discrepem de pareceres, laudos, propostas e relatórios oficiais;
+
+VIII - importem anulação, revogação, suspensão ou convalidação de ato administrativo.
+
+§ 1o A ==motivação== deve ser explícita, clara e congruente, podendo consistir em declaração de concordância com fundamentos de anteriores pareceres, informações, decisões ou propostas, que, neste caso, serão parte integrante do ato.
+
+§ 2o Na solução de vários assuntos da mesma natureza, pode ser utilizado meio mecânico que reproduza os fundamentos das decisões, desde que não prejudique direito ou garantia dos interessados.
+
+§ 3o A ==motivação== das decisões de órgãos colegiados e comissões ou de decisões orais constará da respectiva ata ou de termo escrito.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Nos termos da Lei n.º 9.784/1999, a motivação do ato administrativo deve ser explícita, clara e congruente, razão pela qual é defeso à autoridade administrativa utilizar-se da fundamentação per relationem ou aliunde. **Gabarito:** Errado. **Justificativa:** A motivação pode ser per relationem: a lei admite declaração de concordância com fundamentos de pareceres e propostas anteriores, que passam a integrar o ato; não é defeso.
 
@@ -669,7 +821,8 @@ Art. 50. Os atos administrativos deverão ser motivados, com indicação dos fat
 
 **Art. 55 · Lei 9.784**
 
-Art. 55. Em decisão na qual se evidencie não acarretarem lesão ao interesse público nem prejuízo a terceiros, os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração.
+**Art. 55.** Em decisão na qual se evidencie não acarretarem lesão ao ==interesse público== nem prejuízo a terceiros, os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Convalidação do ato administrativo é o processo de correção de vícios sanáveis eventualmente ocorridos. Em regra, será inviável a convalidação de vícios relativos a a) competência e finalidade. b) forma e objeto. c) forma e motivo. d) finalidade e motivo. e) competência e objeto. - A) competência e finalidade. - B) forma e objeto. - C) forma e motivo. - D) finalidade e motivo. - E) competência e objeto. **Gabarito:** D. **Justificativa:** São inconvalidáveis os vícios de finalidade e motivo, e não competência ou forma, em regra sanáveis.
 
@@ -677,8 +830,10 @@ Art. 55. Em decisão na qual se evidencie não acarretarem lesão ao interesse p
 
 **Art. 12 · Lei 9.784**
 
-Art. 12. Um órgão administrativo e seu titular poderão, se não houver impedimento legal, delegar parte da sua competência a outros órgãos ou titulares, ainda que estes não lhe sejam hierarquicamente subordinados, quando for conveniente, em razão de circunstâncias de índole técnica, social, econômica, jurídica ou territorial.
-  - Parágrafo único. O disposto no caput deste artigo aplica-se à delegação de competência dos órgãos colegiados aos respectivos presidentes.
+**Art. 12.** Um órgão administrativo e seu titular poderão, se não houver impedimento legal, delegar parte da sua competência a outros órgãos ou titulares, ainda que estes não lhe sejam hierarquicamente subordinados, quando for conveniente, em razão de circunstâncias de índole técnica, social, econômica, jurídica ou territorial.
+
+Parágrafo único. O disposto no caput deste artigo aplica-se à ==delegação== de competência dos órgãos colegiados aos respectivos presidentes.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A legislação brasileira não admite a delegação nem a avocação de competências administrativas, salvo quando houver autorização judicial específica para o deslocamento do exercício da competência. **Gabarito:** Errado. **Justificativa:** A lei admite delegação e avocação de competência, sem autorização judicial, nos casos que ela prevê.
 
@@ -686,10 +841,14 @@ Art. 12. Um órgão administrativo e seu titular poderão, se não houver impedi
 
 **Art. 18 · Lei 9.784**
 
-Art. 18. É impedido de atuar em processo administrativo o servidor ou autoridade que:
-  - I - tenha interesse direto ou indireto na matéria;
-  - II - tenha participado ou venha a participar como perito, testemunha ou representante, ou se tais situações ocorrem quanto ao cônjuge, companheiro ou parente e afins até o terceiro grau;
-  - III - esteja litigando judicial ou administrativamente com o interessado ou respectivo cônjuge ou companheiro.
+**Art. 18.** É impedido de atuar em processo administrativo o servidor ou autoridade que:
+
+I - tenha interesse direto ou indireto na matéria;
+
+II - tenha participado ou venha a participar como perito, testemunha ou representante, ou se tais situações ocorrem quanto ao cônjuge, companheiro ou parente e afins até o terceiro grau;
+
+III - esteja litigando judicial ou administrativamente com o interessado ou respectivo cônjuge ou companheiro.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Ficam impedidos de atuar no processo administrativo o servidor público ou a autoridade que possuam apenas interesse indireto na questão em análise. **Gabarito:** Errado. **Justificativa:** Está impedido o servidor ou autoridade com interesse direto ou indireto na matéria, e não apenas direto ou apenas indireto.
 
@@ -697,11 +856,16 @@ Art. 18. É impedido de atuar em processo administrativo o servidor ou autoridad
 
 **Art. 22 · Lei 9.784**
 
-Art. 22. Os atos do processo administrativo não dependem de forma determinada senão quando a lei expressamente a exigir.
-  - § 1o Os atos do processo devem ser produzidos por escrito, em vernáculo, com a data e o local de sua realização e a assinatura da autoridade responsável.
-  - § 2o Salvo imposição legal, o reconhecimento de firma somente será exigido quando houver dúvida de autenticidade.
-  - § 3o A autenticação de documentos exigidos em cópia poderá ser feita pelo órgão administrativo.
-  - § 4o O processo deverá ter suas páginas numeradas seqüencialmente e rubricadas.
+**Art. 22.** Os atos do processo administrativo não dependem de forma determinada senão quando a lei expressamente a exigir.
+
+§ 1o Os atos do processo devem ser produzidos por escrito, em vernáculo, com a data e o local de sua realização e a assinatura da autoridade responsável.
+
+§ 2o Salvo imposição legal, o reconhecimento de firma somente será exigido quando houver dúvida de autenticidade.
+
+§ 3o A autenticação de documentos exigidos em cópia poderá ser feita pelo órgão administrativo.
+
+§ 4o O processo deverá ter suas páginas numeradas seqüencialmente e rubricadas.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A respeito do processo administrativo, julgue o item que se segue. Os atos do processo administrativo não dependem de forma determinada senão quando a lei expressamente a exigir. **Gabarito:** Certo. **Justificativa:** Vale o informalismo: os atos não dependem de forma determinada, salvo exigência legal.
 
@@ -751,8 +915,10 @@ A Lei Distrital 2.834/2001 manda aplicar, no que couber, a Lei federal 9.784/199
 
 **Art. 1 · Lei 2.834**
 
-Art. 1º Aplicam-se aos atos e aos processos administrativos no âmbito da Administração direta e indireta do Distrito Federal, no que couber, as disposições da Lei federal nº 9.784, de 29 de janeiro de 1999, com a redação conferida pela Lei federal nº 12.008, de 29 de julho de 2009. (Artigo alterado(a) pelo(a) Lei 6037 de 21/12/2017)
-  - Parágrafo único. Os processos administrativos em que figure como parte ou interessada a vítima de violência doméstica e familiar, nos termos da Lei federal nº 11.340, de 7 de agosto de 2006 – Lei Maria da Penha, têm prioridade na tramitação em qualquer órgão ou instância da administração direta ou indireta do Distrito Federal. (Acrescido(a) pelo(a) Lei 6811 de 02/02/2021)
+**Art. 1º** Aplicam-se aos atos e aos processos administrativos no âmbito da ==Administração direta e indireta== do Distrito Federal, ==no que couber==, as disposições da Lei federal nº 9.784, de 29 de janeiro de 1999, com a redação conferida pela Lei federal nº 12.008, de 29 de julho de 2009. (Artigo alterado(a) pelo(a) Lei 6037 de 21/12/2017)
+
+Parágrafo único. Os processos administrativos em que figure como parte ou interessada a vítima de ==violência doméstica e familiar==, nos termos da Lei federal nº 11.340, de 7 de agosto de 2006 – ==Lei Maria da Penha==, têm prioridade na tramitação em qualquer órgão ou instância da administração direta ou indireta do Distrito Federal. (Acrescido(a) pelo(a) Lei 6811 de 02/02/2021)
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de a Lei distrital nº 2.834/2001, julgue o item a seguir. A Lei distrital nº 2.834/2001 remete à Lei federal nº 9.784/1999 com a redação conferida pela Lei federal nº 12.008/2009. **Gabarito:** Certo. **Justificativa:** A lei distrital remete à Lei 9.784/1999 com a redação da Lei 12.008/2009, que trouxe a prioridade a pessoas em situações específicas.
 
@@ -760,7 +926,8 @@ Art. 1º Aplicam-se aos atos e aos processos administrativos no âmbito da Admin
 
 **Art. 2 · Lei 2.834**
 
-Art. 2º Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei ==entra em vigor== na data de sua publicação.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de a vigência da Lei distrital nº 2.834/2001, julgue o item a seguir. A Lei distrital nº 2.834/2001 entra em vigor na data de sua publicação. **Gabarito:** Certo. **Justificativa:** A lei distrital entra em vigor na data de sua publicação.
 
@@ -768,7 +935,8 @@ Art. 2º Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3 · Lei 2.834**
 
-Art. 3º Revogam-se as disposições em contrário.
+**Art. 3º** Revogam-se as disposições em contrário.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de a Lei distrital nº 2.834/2001, julgue o item a seguir. A Lei distrital nº 2.834/2001 revoga as disposições em contrário. **Gabarito:** Certo. **Justificativa:** A lei distrital traz cláusula de revogação das disposições em contrário.
 
@@ -839,11 +1007,16 @@ Os contratos da Lei 14.133/2021 regem-se por suas cláusulas e pelos preceitos d
 
 **Art. 95 · Lei 14.133**
 
-Art. 95. O instrumento de contrato é obrigatório, salvo nas seguintes hipóteses, em que a Administração poderá substituí-lo por outro instrumento hábil, como carta-contrato, nota de empenho de despesa, autorização de compra ou ordem de execução de serviço:
-  - I - dispensa de licitação em razão de valor;
-  - II - compras com entrega imediata e integral dos bens adquiridos e dos quais não resultem obrigações futuras, inclusive quanto a assistência técnica, independentemente de seu valor.
-  - § 1º Às hipóteses de substituição do instrumento de contrato, aplica-se, no que couber, o disposto no art. 92 desta Lei.
-  - § 2º É nulo e de nenhum efeito o contrato verbal com a Administração, salvo o de pequenas compras ou o de prestação de serviços de pronto pagamento, assim entendidos aqueles de valor não superior a R$ 10.000,00 (dez mil reais). (Vide Decreto nº 10.922, de 2021) (Vigência) (Vide Decreto nº 11.317, de 2022) Vigência (Vide Decreto nº 11.871, de 2023) Vigência (Vide Decreto nº 12.343, de 2024) Vigência (Vide Decreto nº 12.807, de 2025) Vigência
+**Art. 95.** O instrumento de contrato é obrigatório, salvo nas seguintes hipóteses, em que a Administração poderá substituí-lo por outro ==instrumento hábil==, como carta-contrato, nota de empenho de despesa, autorização de compra ou ordem de execução de serviço:
+
+I - dispensa de licitação em razão de valor;
+
+II - compras com ==entrega imediata e integral== dos bens adquiridos e dos quais não resultem obrigações futuras, inclusive quanto a assistência técnica, independentemente de seu valor.
+
+§ 1º Às hipóteses de substituição do instrumento de contrato, aplica-se, no que couber, o disposto no art. 92 desta Lei.
+
+§ 2º É nulo e de nenhum efeito o contrato verbal com a Administração, salvo o de pequenas compras ou o de prestação de serviços de pronto pagamento, assim entendidos aqueles de valor não superior a R$ 10.000,00 (dez mil reais). (Vide Decreto nº 10.922, de 2021) (Vigência) (Vide Decreto nº 11.317, de 2022) Vigência (Vide Decreto nº 11.871, de 2023) Vigência (Vide Decreto nº 12.343, de 2024) Vigência (Vide Decreto nº 12.807, de 2025) Vigência
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** Nas compras com entrega imediata e integral dos bens, das quais não resultem obrigações futuras, inclusive quanto à assistência técnica, a substituição do instrumento de contrato por outro instrumento hábil dependerá também de a contratação enquadrar-se em hipótese de dispensa de licitação em razão do valor. **Gabarito:** Errado. **Justificativa:** A substituição do contrato nas compras com entrega imediata e integral independe do valor e não exige enquadramento em dispensa por valor; as hipóteses dos incisos são independentes.
 
@@ -851,78 +1024,125 @@ Art. 95. O instrumento de contrato é obrigatório, salvo nas seguintes hipótes
 
 **Art. 110 · Lei 14.133**
 
-Art. 110. Na contratação que gere receita e no contrato de eficiência que gere economia para a Administração, os prazos serão de:
-  - I - até 10 (dez) anos, nos contratos sem investimento;
-  - II - até 35 (trinta e cinco) anos, nos contratos com investimento, assim considerados aqueles que impliquem a elaboração de benfeitorias permanentes, realizadas exclusivamente a expensas do contratado, que serão revertidas ao patrimônio da Administração Pública ao término do contrato.
+**Art. 110.** Na contratação que gere receita e no contrato de eficiência que gere economia para a Administração, os prazos serão de:
+
+I - até 10 (dez) anos, nos contratos sem investimento;
+
+II - até 35 (trinta e cinco) anos, nos contratos com investimento, assim considerados aqueles que impliquem a elaboração de ==benfeitorias permanentes==, realizadas exclusivamente a expensas do contratado, que serão revertidas ao patrimônio da Administração Pública ao término do contrato.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** As contratações que gerem receita e os contratos de eficiência que gerem economia para a Administração poderão ter prazo de até 10 anos quando não houver investimento e de até 35 anos quando houver investimento, assim considerado aquele que implique a elaboração de benfeitorias permanentes, realizadas exclusivamente a expensas do contratado e revertidas ao patrimônio da Administração ao término do contrato. **Gabarito:** Certo. **Justificativa:** Contrato que gera receita ou de eficiência: até 10 anos sem investimento e até 35 anos com investimento (benfeitorias permanentes a expensas do contratado).
 
 **Art. 89 · Lei 14.133**
 
-Art. 89. Os contratos de que trata esta Lei regular-se-ão pelas suas cláusulas e pelos preceitos de direito público, e a eles serão aplicados, supletivamente, os princípios da teoria geral dos contratos e as disposições de direito privado.
-  - § 1º Todo contrato deverá mencionar os nomes das partes e os de seus representantes, a finalidade, o ato que autorizou sua lavratura, o número do processo da licitação ou da contratação direta e a sujeição dos contratantes às normas desta Lei e às cláusulas contratuais.
-  - § 2º Os contratos deverão estabelecer com clareza e precisão as condições para sua execução, expressas em cláusulas que definam os direitos, as obrigações e as responsabilidades das partes, em conformidade com os termos do edital de licitação e os da proposta vencedora ou com os termos do ato que autorizou a contratação direta e os da respectiva proposta.
+**Art. 89.** Os contratos de que trata esta Lei regular-se-ão pelas suas cláusulas e pelos preceitos de direito público, e a eles serão aplicados, supletivamente, os princípios da teoria geral dos contratos e as disposições de direito privado.
+
+§ 1º Todo contrato deverá mencionar os nomes das partes e os de seus representantes, a finalidade, o ato que autorizou sua lavratura, o número do processo da licitação ou da contratação direta e a sujeição dos contratantes às normas desta Lei e às cláusulas contratuais.
+
+§ 2º Os contratos deverão estabelecer com clareza e precisão as condições para sua execução, expressas em cláusulas que definam os direitos, as obrigações e as responsabilidades das partes, em conformidade com os termos do edital de licitação e os da proposta vencedora ou com os termos do ato que autorizou a contratação direta e os da respectiva proposta.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** Acerca do regime jurídico aplicável aos contratos administrativos, julgue o item a seguir. Os contratos regidos pela Lei n. 14.133/2021 submetem-se às suas cláusulas e aos preceitos de direito público, admitindo-se a aplicação supletiva dos princípios da teoria geral dos contratos e das disposições de direito privado. **Gabarito:** Certo. **Justificativa:** Os contratos se regem pelas cláusulas e preceitos de direito público, com aplicação supletiva da teoria geral dos contratos e do direito privado.
 
 **Art. 104 · Lei 14.133**
 
-Art. 104. O regime jurídico dos contratos instituído por esta Lei confere à Administração, em relação a eles, as prerrogativas de:
-  - I - modificá-los, unilateralmente, para melhor adequação às finalidades de interesse público, respeitados os direitos do contratado;
-  - II - extingui-los, unilateralmente, nos casos especificados nesta Lei;
-  - III - fiscalizar sua execução;
-  - IV - aplicar sanções motivadas pela inexecução total ou parcial do ajuste;
-  - V - ocupar provisoriamente bens móveis e imóveis e utilizar pessoal e serviços vinculados ao objeto do contrato nas hipóteses de:
-  - a) risco à prestação de serviços essenciais;
-  - b) necessidade de acautelar apuração administrativa de faltas contratuais pelo contratado, inclusive após extinção do contrato.
-  - § 1º As cláusulas econômico-financeiras e monetárias dos contratos não poderão ser alteradas sem prévia concordância do contratado.
-  - § 2º Na hipótese prevista no inciso I do caput deste artigo, as cláusulas econômico-financeiras do contrato deverão ser revistas para que se mantenha o equilíbrio contratual.
+**Art. 104.** O regime jurídico dos contratos instituído por esta Lei confere à Administração, em relação a eles, as prerrogativas de:
+
+I - modificá-los, unilateralmente, para melhor adequação às finalidades de interesse público, respeitados os direitos do contratado;
+
+II - extingui-los, unilateralmente, nos casos especificados nesta Lei;
+
+III - fiscalizar sua execução;
+
+IV - aplicar sanções motivadas pela inexecução total ou parcial do ajuste;
+
+V - ocupar provisoriamente bens móveis e imóveis e utilizar pessoal e serviços vinculados ao objeto do contrato nas hipóteses de:
+
+a) risco à prestação de serviços essenciais;
+
+b) necessidade de acautelar apuração administrativa de faltas contratuais pelo contratado, inclusive após extinção do contrato.
+
+§ 1º As cláusulas econômico-financeiras e monetárias dos contratos não poderão ser alteradas sem prévia concordância do contratado.
+
+§ 2º Na hipótese prevista no inciso I do caput deste artigo, as cláusulas econômico-financeiras do contrato deverão ser revistas para que se mantenha o equilíbrio contratual.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** Além da possibilidade de modificar e extinguir unilateralmente o contrato nas hipóteses admitidas em lei, a Administração dispõe das prerrogativas de fiscalizar sua execução e aplicar sanções motivadas pela inexecução total ou parcial do ajuste. **Gabarito:** Certo. **Justificativa:** As prerrogativas incluem modificar e extinguir unilateralmente, fiscalizar a execução e aplicar sanções motivadas.
 
 **Art. 90 · Lei 14.133**
 
-Art. 90. A Administração convocará regularmente o licitante vencedor para assinar o termo de contrato ou para aceitar ou retirar o instrumento equivalente, dentro do prazo e nas condições estabelecidas no edital de licitação, sob pena de decair o direito à contratação, sem prejuízo das sanções previstas nesta Lei.
-  - § 1º O prazo de convocação poderá ser prorrogado 1 (uma) vez, por igual período, mediante solicitação da parte durante seu transcurso, devidamente justificada, e desde que o motivo apresentado seja aceito pela Administração.
-  - § 2º Será facultado à Administração, quando o convocado não assinar o termo de contrato ou não aceitar ou não retirar o instrumento equivalente no prazo e nas condições estabelecidas, convocar os licitantes remanescentes, na ordem de classificação, para a celebração do contrato nas condições propostas pelo licitante vencedor.
-  - § 3º Decorrido o prazo de validade da proposta indicado no edital sem convocação para a contratação, ficarão os licitantes liberados dos compromissos assumidos.
-  - § 4º Na hipótese de nenhum dos licitantes aceitar a contratação nos termos do § 2º deste artigo, a Administração, observados o valor estimado e sua eventual atualização nos termos do edital, poderá:
-  - I - convocar os licitantes remanescentes para negociação, na ordem de classificação, com vistas à obtenção de preço melhor, mesmo que acima do preço do adjudicatário;
-  - II - adjudicar e celebrar o contrato nas condições ofertadas pelos licitantes remanescentes, atendida a ordem classificatória, quando frustrada a negociação de melhor condição.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 90.** A Administração convocará regularmente o licitante vencedor para assinar o termo de contrato ou para aceitar ou retirar o instrumento equivalente, dentro do prazo e nas condições estabelecidas no edital de licitação, sob pena de decair o direito à contratação, sem prejuízo das sanções previstas nesta Lei.
+
+§ 1º O prazo de convocação poderá ser prorrogado 1 (uma) vez, por igual período, mediante solicitação da parte durante seu transcurso, devidamente justificada, e desde que o motivo apresentado seja aceito pela Administração.
+
+§ 2º Será facultado à Administração, quando o convocado não assinar o termo de contrato ou não aceitar ou não retirar o instrumento equivalente no prazo e nas condições estabelecidas, convocar os licitantes remanescentes, na ordem de classificação, para a celebração do contrato nas condições propostas pelo licitante vencedor.
+
+§ 3º Decorrido o prazo de validade da proposta indicado no edital sem convocação para a contratação, ficarão os licitantes liberados dos compromissos assumidos.
+
+§ 4º Na hipótese de nenhum dos licitantes aceitar a contratação nos termos do § 2º deste artigo, a Administração, observados o valor estimado e sua eventual atualização nos termos do edital, poderá:
+
+I - convocar os licitantes remanescentes para negociação, na ordem de classificação, com vistas à obtenção de preço melhor, mesmo que acima do preço do adjudicatário;
+
+II - adjudicar e celebrar o contrato nas condições ofertadas pelos licitantes remanescentes, atendida a ordem classificatória, quando frustrada a negociação de melhor condição.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** Determinado licitante vencedor foi regularmente convocado para assinar o termo de contrato, mas deixou transcorrer o prazo fixado no edital sem adotar a providência. Diante disso, a Administração decidiu convocar o segundo colocado, mantendo as condições constantes da proposta originalmente apresentada por esse licitante remanescente. A providência adotada está em conformidade com a lei, pois, frustrada a contratação do vencedor, o licitante remanescente passa a celebrar o ajuste segundo as condições econômicas constantes de sua própria proposta. **Gabarito:** Errado. **Justificativa:** O remanescente celebra o contrato nas condições da proposta do vencedor, e não nas condições de sua própria proposta.
 
 **Art. 6 · Lei 14.133**
 
-Art. 6º Para os fins desta Lei, consideram-se:
-  - I - órgão: unidade de atuação integrante da estrutura da Administração Pública;
-  - II - entidade: unidade de atuação dotada de personalidade jurídica;
-  - III - Administração Pública: administração direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios, inclusive as entidades com personalidade jurídica de direito privado sob controle do poder público e as fundações por ele instituídas ou mantidas;
-  - IV - Administração: órgão ou entidade por meio do qual a Administração Pública atua;
-  - V - agente público: indivíduo que, em virtude de eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, exerce mandato, cargo, emprego ou função em pessoa jurídica integrante da Administração Pública;
-  - VI - autoridade: agente público dotado de poder de decisão;
-  - VII - contratante: pessoa jurídica integrante da Administração Pública responsável pela contratação;
-  - VIII - contratado: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, signatária de contrato com a Administração;
-  - IX - licitante: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, que participa ou manifesta a intenção de participar de processo licitatório, sendo-lhe equiparável, para os fins desta Lei, o fornecedor ou o prestador de serviço que, em atendimento à solicitação da Administração, oferece proposta;
-  - X - compra: aquisição remunerada de bens para fornecimento de uma só vez ou parceladamente, considerada imediata aquela com prazo de entrega de até 30 (trinta) dias da ordem de fornecimento;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 6º** Para os fins desta Lei, consideram-se:
+
+I - órgão: unidade de atuação integrante da estrutura da Administração Pública;
+
+II - entidade: unidade de atuação dotada de personalidade jurídica;
+
+III - Administração Pública: administração direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios, inclusive as entidades com personalidade jurídica de direito privado sob controle do poder público e as fundações por ele instituídas ou mantidas;
+
+IV - Administração: órgão ou entidade por meio do qual a Administração Pública atua;
+
+V - agente público: indivíduo que, em virtude de eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, exerce mandato, cargo, emprego ou função em pessoa jurídica integrante da Administração Pública;
+
+VI - autoridade: agente público dotado de poder de decisão;
+
+VII - contratante: pessoa jurídica integrante da Administração Pública responsável pela contratação;
+
+VIII - contratado: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, signatária de contrato com a Administração;
+
+IX - licitante: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, que participa ou manifesta a intenção de participar de processo licitatório, sendo-lhe equiparável, para os fins desta Lei, o fornecedor ou o prestador de serviço que, em atendimento à solicitação da Administração, oferece proposta;
+
+X - compra: aquisição remunerada de bens para fornecimento de uma só vez ou parceladamente, considerada imediata aquela com prazo de entrega de até 30 (trinta) dias da ordem de fornecimento;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — Estratégia Concursos / 2023:** Tomando por base as disposições contidas na Lei 14.133/2021 e na Instrução Normativa nº 5/2017 da Secretaria de Gestão do Ministério do Planejamento, Desenvolvimento e Gestão, julgue os itens a seguir. Os serviços considerados continuados são aqueles que impõem aos contratados o dever de realizar a prestação de um serviço específico em um período predeterminado, podendo ser prorrogado, desde que justificadamente, pelo prazo necessário à conclusão do objeto. **Gabarito:** Errado. **Justificativa:** Serviço continuado atende necessidade permanente ou prolongada; serviço específico em período predeterminado é o contratado por escopo.
 
 **Art. 20 · IN 5**
 
-Art. 20. O Planejamento da Contratação, para cada serviço a ser contratado, consistirá nas seguintes etapas:
-  - I - Estudos Preliminares;
-  - II - Gerenciamento de Riscos; e
-  - III - Termo de Referência ou Projeto Básico.
-  - § 1º As situações que ensejam a dispensa ou inexigibilidade da licitação exigem o cumprimento das etapas do Planejamento da Contratação, no que couber.
-  - § 2º Salvo o Gerenciamento de Riscos relacionado à fase de Gestão do Contrato, as etapas I e II do caput ficam dispensadas quando se tratar de:
-  - a) contratações de serviços cujos valores se enquadram nos limites dos incisos I e II do art. 24 da Lei nº 8.666, de 1993; ou
-  - b) contratações previstas nos incisos IV e XI do art. 24 da Lei nº 8.666, de 1993.
-  - § 3º As contratações de serviços prestados de forma contínua, passíveis de prorrogações sucessivas, de que trata o art. 57 da Lei nº 8.666, de 1993, caso sejam objeto de renovação da vigência, ficam dispensadas das etapas I, II e III do caput, salvo o Gerenciamento de Riscos da fase de Gestão do Contrato.
-  - § 4º Os órgãos e entidades poderão simplificar, no que couber, a etapa de Estudos Preliminares, quando adotados os modelos de contratação estabelecidos nos Cadernos de Logística divulgados pela Secretaria de Gestão do Ministério do Planejamento, Desenvolvimento e Gestão.
-  - § 5º Podem ser elaborados Estudos Preliminares e Gerenciamento de Riscos comuns para serviços de mesma natureza, semelhança ou afinidade.
+**Art. 20.** O Planejamento da Contratação, para cada serviço a ser contratado, consistirá nas seguintes etapas:
+
+I - Estudos Preliminares;
+
+II - Gerenciamento de Riscos; e
+
+III - Termo de Referência ou Projeto Básico.
+
+§ 1º As situações que ensejam a dispensa ou inexigibilidade da licitação exigem o cumprimento das etapas do Planejamento da Contratação, no que couber.
+
+§ 2º Salvo o Gerenciamento de Riscos relacionado à fase de Gestão do Contrato, as etapas I e II do caput ficam dispensadas quando se tratar de:
+
+a) contratações de serviços cujos valores se enquadram nos limites dos incisos I e II do art. 24 da Lei nº 8.666, de 1993; ou
+
+b) contratações previstas nos incisos IV e XI do art. 24 da Lei nº 8.666, de 1993.
+
+§ 3º As contratações de serviços prestados de forma contínua, passíveis de prorrogações sucessivas, de que trata o art. 57 da Lei nº 8.666, de 1993, caso sejam objeto de renovação da vigência, ficam dispensadas das etapas I, II e III do caput, salvo o Gerenciamento de Riscos da fase de Gestão do Contrato.
+
+§ 4º Os órgãos e entidades poderão simplificar, no que couber, a etapa de Estudos Preliminares, quando adotados os modelos de contratação estabelecidos nos Cadernos de Logística divulgados pela Secretaria de Gestão do Ministério do Planejamento, Desenvolvimento e Gestão.
+
+§ 5º Podem ser elaborados Estudos Preliminares e Gerenciamento de Riscos comuns para serviços de mesma natureza, semelhança ou afinidade.
+
 
 > **Como já foi cobrado — DIRENS Aeronáutica / 2024:** De acordo com as diretrizes de governança instituídas pela IN nº 5/2017 para contratação de serviços continuados sob o regime de execução indireta, a etapa referente ao Planejamento da Contratação consiste, respectivamente, em: - A) Habilitação jurídica, qualificação técnica e análise fiscal da contratada. - B) Elaboração de estudos preliminares, elaboração do gerenciamento de riscos e elaboração do termo de referência ou projeto básico. - C) Adjudicação da licitação, assinatura de contrato e emissão da ordem de serviço técnico. - D) Publicação de edital, julgamento de impugnações e resposta a esclarecimentos de licitantes. - E) Indicação do preposto da empresa, designação da fiscalização setorial e recebimento provisório das obras. **Gabarito:** B. **Justificativa:** O planejamento da contratação reúne estudos preliminares, gerenciamento de riscos e termo de referência ou projeto básico; seleção do fornecedor e execução vêm depois.
 
@@ -930,13 +1150,20 @@ Art. 20. O Planejamento da Contratação, para cada serviço a ser contratado, c
 
 **Art. 26 · IN 5**
 
-Art. 26. O Gerenciamento de Riscos materializa-se no documento Mapa de Riscos.
-  - § 1º O Mapa de Riscos deve ser atualizado e juntado aos autos do processo de contratação, pelo menos:
-  - I - ao final da elaboração dos Estudos Preliminares;
-  - II - ao final da elaboração do Termo de Referência ou Projeto Básico;
-  - III - após a fase de Seleção do Fornecedor; e
-  - IV - após eventos relevantes, durante a gestão do contrato pelos servidores responsáveis pela fiscalização.
-  - § 2º Para elaboração do Mapa de Riscos poderá ser observado o modelo constante do Anexo IV.
+**Art. 26.** O Gerenciamento de Riscos materializa-se no documento Mapa de Riscos.
+
+§ 1º O Mapa de Riscos deve ser atualizado e juntado aos autos do processo de contratação, pelo menos:
+
+I - ao final da elaboração dos Estudos Preliminares;
+
+II - ao final da elaboração do Termo de Referência ou Projeto Básico;
+
+III - após a fase de Seleção do Fornecedor; e
+
+IV - após eventos relevantes, durante a gestão do contrato pelos servidores responsáveis pela fiscalização.
+
+§ 2º Para elaboração do Mapa de Riscos poderá ser observado o modelo constante do Anexo IV.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** No processo de planejamento e execução de contratos continuados de terceirização, o mapa de riscos deve ser considerado um documento estático, devendo ser elaborado e juntado aos autos do processo de contratação estritamente antes do início da fase de seleção do fornecedor, vedada sua modificação durante a gestão contratual. **Gabarito:** Errado. **Justificativa:** O mapa de riscos é atualizado após a seleção do fornecedor e após eventos relevantes na gestão; não é vedada sua modificação.
 
@@ -1008,14 +1235,22 @@ A IN nº 5/2017 veda à Administração a ingerência na administração da cont
 
 **Art. 5 · IN 5**
 
-Art. 5º É vedado à Administração ou aos seus servidores praticar atos de ingerência na administração da contratada, a exemplo de:
-  - I - possibilitar ou dar causa a atos de subordinação, vinculação hierárquica, prestação de contas, aplicação de sanção e supervisão direta sobre os empregados da contratada;
-  - II - exercer o poder de mando sobre os empregados da contratada, devendo reportar-se somente aos prepostos ou responsáveis por ela indicados, exceto quando o objeto da contratação previr a notificação direta para a execução das tarefas previamente descritas no contrato de prestação de serviços para a função específica, tais como nos serviços de recepção, apoio administrativo ou ao usuário;
-  - III - direcionar a contratação de pessoas para trabalhar nas empresas contratadas;
-  - IV - promover ou aceitar o desvio de funções dos trabalhadores da contratada, mediante a utilização destes em atividades distintas daquelas previstas no objeto da contratação e em relação à função específica para a qual o trabalhador foi contratado;
-  - V - considerar os trabalhadores da contratada como colaboradores eventuais do próprio órgão ou entidade responsável pela contratação, especialmente para efeito de concessão de diárias e passagens;
-  - VI - definir o valor da remuneração dos trabalhadores da empresa contratada para prestar os serviços, salvo nos casos abrangidos pelo Decreto nº 12.174, de 11 de setembro de 2024, e nos casos específicos em que se necessitam de profissionais com habilitação/experiência superior à daqueles que, no mercado, são remunerados pelo piso salarial da categoria, desde que justificadamente; e (Redação dada pela Instrução Normativa Seges/MGI Nº 176, de 2024)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 5º** É vedado à Administração ou aos seus servidores praticar atos de ==ingerência== na administração da contratada, a exemplo de:
+
+I - possibilitar ou dar causa a atos de subordinação, vinculação hierárquica, prestação de contas, aplicação de sanção e supervisão direta sobre os empregados da contratada;
+
+II - exercer o poder de mando sobre os empregados da contratada, devendo reportar-se somente aos prepostos ou responsáveis por ela indicados, exceto quando o objeto da contratação previr a ==notificação direta== para a execução das tarefas previamente descritas no contrato de prestação de serviços para a função específica, tais como nos serviços de recepção, ==apoio administrativo== ou ao usuário;
+
+III - direcionar a contratação de pessoas para trabalhar nas empresas contratadas;
+
+IV - promover ou aceitar o ==desvio de funções== dos trabalhadores da contratada, mediante a utilização destes em atividades distintas daquelas previstas no objeto da contratação e em relação à função específica para a qual o trabalhador foi contratado;
+
+V - considerar os trabalhadores da contratada como colaboradores eventuais do próprio órgão ou entidade responsável pela contratação, especialmente para efeito de concessão de diárias e passagens;
+
+VI - definir o valor da remuneração dos trabalhadores da empresa contratada para prestar os serviços, salvo nos casos abrangidos pelo Decreto nº 12.174, de 11 de setembro de 2024, e nos casos específicos em que se necessitam de profissionais com habilitação/experiência superior à daqueles que, no mercado, são remunerados pelo piso salarial da categoria, desde que justificadamente; e (Redação dada pela Instrução Normativa Seges/MGI Nº 176, de 2024)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** No que se refere à contratação de bens e serviços, julgue o item seguinte, de acordo com a Lei n.º 14.133/2021 e a IN n.º 5/2017 da Secretaria de Gestão do Ministério do Planejamento, Desenvolvimento e Gestão. Conforme as disposições contidas na IN n.º 5/2017, não configura ato de ingerência da administração pública exercer o poder de mando sobre os empregados da contratada quando o objeto da contratação previr a notificação direta para a execução de tarefas previamente descritas no contrato de prestação de serviços para determinada função específica, como recepção e apoio administrativo. **Gabarito:** Certo. **Justificativa:** Em funções como recepção e apoio administrativo, a notificação direta de tarefas previstas no contrato não é ingerência.
 
@@ -1023,10 +1258,14 @@ Art. 5º É vedado à Administração ou aos seus servidores praticar atos de in
 
 **Art. 65 · IN 5**
 
-Art. 65. Até que a contratada comprove o disposto no artigo anterior, o órgão ou entidade contratante deverá reter:
-  - I - a garantia contratual, conforme art. 56 da Lei nº 8.666, de 1993, prestada com cobertura para os casos de descumprimento das obrigações de natureza trabalhista e previdenciária pela contratada, que será executada para reembolso dos prejuízos sofridos pela Administração, nos termos da legislação que rege a matéria; e
-  - II - os valores das Notas fiscais ou Faturas correspondentes em valor proporcional ao inadimplemento, até que a situação seja regularizada.
-  - Parágrafo único. Na hipótese prevista no inciso II do caput, não havendo quitação das obrigações por parte da contratada no prazo de quinze dias, a contratante poderá efetuar o pagamento das obrigações diretamente aos empregados da contratada que tenham participado da execução dos serviços objeto do contrato.
+**Art. 65.** Até que a contratada comprove o disposto no artigo anterior, o órgão ou entidade contratante deverá reter:
+
+I - a garantia contratual, conforme art. 56 da Lei nº 8.666, de 1993, prestada com cobertura para os casos de descumprimento das obrigações de natureza trabalhista e previdenciária pela contratada, que será executada para reembolso dos prejuízos sofridos pela Administração, nos termos da legislação que rege a matéria; e
+
+II - os valores das Notas fiscais ou Faturas correspondentes em valor proporcional ao inadimplemento, até que a situação seja regularizada.
+
+Parágrafo único. Na hipótese prevista no inciso II do caput, não havendo quitação das obrigações por parte da contratada no prazo de quinze dias, a contratante poderá efetuar o pagamento das obrigações diretamente aos empregados da contratada que tenham participado da execução dos serviços objeto do contrato.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Até que a empresa contratada demonstre cabalmente a quitação de todas as obrigações e o pagamento de salários e benefícios trabalhistas do mês de execução, a Administração poderá reter de forma preventiva a totalidade da garantia contratual prestada. **Gabarito:** Errado. **Justificativa:** A garantia contratual é retida até a comprovação do pagamento das verbas rescisórias (arts. 64 e 65), e não de salários do mês.
 
@@ -1034,11 +1273,16 @@ Art. 65. Até que a contratada comprove o disposto no artigo anterior, o órgão
 
 **Art. 10 · IN 5**
 
-Art. 10. A contratação de sociedades cooperativas somente poderá ocorrer quando, pela sua natureza, o serviço a ser contratado evidenciar:
-  - I - a possibilidade de ser executado com autonomia pelos cooperados, de modo a não demandar relação de subordinação entre a cooperativa e os cooperados, nem entre a Administração e os cooperados; e
-  - II - que a gestão operacional do serviço seja executada de forma compartilhada ou em rodízio, em que as atividades de coordenação e supervisão da execução dos serviços e as de preposto, conforme determina o art. 68 da Lei nº 8.666, de 1993, sejam realizadas pelos cooperados de forma alternada ou aleatória, para que tantos quanto possíveis venham a assumir tal atribuição.
-  - § 1º Quando admitida a participação de cooperativas, estas deverão apresentar um modelo de gestão operacional que contemple as diretrizes estabelecidas neste artigo, o qual servirá como condição de aceitabilidade da proposta.
-  - § 2º O serviço contratado deverá ser executado obrigatoriamente pelos cooperados, vedada qualquer intermediação ou subcontratação.
+**Art. 10.** A contratação de sociedades cooperativas somente poderá ocorrer quando, pela sua natureza, o serviço a ser contratado evidenciar:
+
+I - a possibilidade de ser executado com autonomia pelos cooperados, de modo a não demandar relação de subordinação entre a cooperativa e os cooperados, nem entre a Administração e os cooperados; e
+
+II - que a gestão operacional do serviço seja executada de forma compartilhada ou em rodízio, em que as atividades de coordenação e supervisão da execução dos serviços e as de preposto, conforme determina o art. 68 da Lei nº 8.666, de 1993, sejam realizadas pelos cooperados de forma alternada ou aleatória, para que tantos quanto possíveis venham a assumir tal atribuição.
+
+§ 1º Quando admitida a participação de cooperativas, estas deverão apresentar um modelo de gestão operacional que contemple as diretrizes estabelecidas neste artigo, o qual servirá como condição de aceitabilidade da proposta.
+
+§ 2º O serviço contratado deverá ser executado obrigatoriamente pelos cooperados, vedada qualquer intermediação ou subcontratação.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Quando admitida a contratação de sociedade cooperativa, o serviço deve ser executado obrigatoriamente pelos cooperados, sendo vedadas qualquer intermediação ou subcontratação. **Gabarito:** Certo. **Justificativa:** Na cooperativa, o serviço é executado obrigatoriamente pelos cooperados, vedadas intermediação e subcontratação.
 
@@ -1046,9 +1290,12 @@ Art. 10. A contratação de sociedades cooperativas somente poderá ocorrer quan
 
 **Art. 7 · IN 5**
 
-Art. 7º Nos termos da legislação, serão objeto de execução indireta as atividades previstas em Decreto que regulamenta a matéria.
-  - § 1º A Administração poderá contratar, mediante terceirização, as atividades dos cargos extintos ou em extinção, tais como os elencados na Lei nº 9.632, de 7 de maio de 1998.
-  - § 2º As funções elencadas nas contratações de prestação de serviços deverão observar a nomenclatura estabelecida na Classificação Brasileira de Ocupações (CBO), do Ministério do Trabalho, ou outra que vier a substituí-la.
+**Art. 7º** Nos termos da legislação, serão objeto de execução indireta as atividades previstas em Decreto que regulamenta a matéria.
+
+§ 1º A Administração poderá contratar, mediante terceirização, as atividades dos cargos extintos ou em extinção, tais como os elencados na Lei nº 9.632, de 7 de maio de 1998.
+
+§ 2º As funções elencadas nas contratações de prestação de serviços deverão observar a nomenclatura estabelecida na Classificação Brasileira de Ocupações (CBO), do Ministério do Trabalho, ou outra que vier a substituí-la.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Conforme a Instrução Normativa n.º 5/2017 da Secretaria de Gestão, julgue o item seguinte. A administração pública poderá contratar, mediante terceirização, atividades de cargos extintos ou em extinção. **Gabarito:** Certo. **Justificativa:** Cargos extintos ou em extinção podem ter suas atividades terceirizadas.
 
@@ -1056,17 +1303,28 @@ Art. 7º Nos termos da legislação, serão objeto de execução indireta as ati
 
 **Art. 20 · IN 5**
 
-Art. 20. O Planejamento da Contratação, para cada serviço a ser contratado, consistirá nas seguintes etapas:
-  - I - Estudos Preliminares;
-  - II - Gerenciamento de Riscos; e
-  - III - Termo de Referência ou Projeto Básico.
-  - § 1º As situações que ensejam a dispensa ou inexigibilidade da licitação exigem o cumprimento das etapas do Planejamento da Contratação, no que couber.
-  - § 2º Salvo o Gerenciamento de Riscos relacionado à fase de Gestão do Contrato, as etapas I e II do caput ficam dispensadas quando se tratar de:
-  - a) contratações de serviços cujos valores se enquadram nos limites dos incisos I e II do art. 24 da Lei nº 8.666, de 1993; ou
-  - b) contratações previstas nos incisos IV e XI do art. 24 da Lei nº 8.666, de 1993.
-  - § 3º As contratações de serviços prestados de forma contínua, passíveis de prorrogações sucessivas, de que trata o art. 57 da Lei nº 8.666, de 1993, caso sejam objeto de renovação da vigência, ficam dispensadas das etapas I, II e III do caput, salvo o Gerenciamento de Riscos da fase de Gestão do Contrato.
-  - § 4º Os órgãos e entidades poderão simplificar, no que couber, a etapa de Estudos Preliminares, quando adotados os modelos de contratação estabelecidos nos Cadernos de Logística divulgados pela Secretaria de Gestão do Ministério do Planejamento, Desenvolvimento e Gestão.
-  - § 5º Podem ser elaborados Estudos Preliminares e Gerenciamento de Riscos comuns para serviços de mesma natureza, semelhança ou afinidade.
+**Art. 20.** O Planejamento da Contratação, para cada serviço a ser contratado, consistirá nas seguintes etapas:
+
+I - ==Estudos Preliminares==;
+
+II - Gerenciamento de Riscos; e
+
+III - ==Termo de Referência== ou Projeto Básico.
+
+§ 1º As situações que ensejam a dispensa ou inexigibilidade da licitação exigem o cumprimento das etapas do Planejamento da Contratação, no que couber.
+
+§ 2º Salvo o Gerenciamento de Riscos relacionado à fase de Gestão do Contrato, as etapas I e II do caput ficam dispensadas quando se tratar de:
+
+a) contratações de serviços cujos valores se enquadram nos limites dos incisos I e II do art. 24 da Lei nº 8.666, de 1993; ou
+
+b) contratações previstas nos incisos IV e XI do art. 24 da Lei nº 8.666, de 1993.
+
+§ 3º As contratações de serviços prestados de forma contínua, passíveis de prorrogações sucessivas, de que trata o art. 57 da Lei nº 8.666, de 1993, caso sejam objeto de renovação da vigência, ficam dispensadas das etapas I, II e III do caput, salvo o Gerenciamento de Riscos da fase de Gestão do Contrato.
+
+§ 4º Os órgãos e entidades poderão simplificar, no que couber, a etapa de ==Estudos Preliminares==, quando adotados os modelos de contratação estabelecidos nos Cadernos de Logística divulgados pela Secretaria de Gestão do Ministério do Planejamento, Desenvolvimento e Gestão.
+
+§ 5º Podem ser elaborados ==Estudos Preliminares== e Gerenciamento de Riscos comuns para serviços de mesma natureza, semelhança ou afinidade.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A Instrução Normativa MPOG nº 5/2017 estabelece regras e diretrizes para a contratação de serviços sob o regime de execução indireta no âmbito da Administração Pública federal direta, autárquica e fundacional, com ênfase no planejamento da contratação e na gestão contratual. Considerando as disposições da referida Instrução Normativa, assinale a afirmativa correta. a) A gestão contratual concentra-se na etapa de pagamento das faturas, após a execução integral do objeto contratado. b) A formalização da contratação ocorre mediante instrumento simplificado, independentemente da definição prévia de critérios de medição e resultados esperados. c) A contratação de serviços com dedicação exclusiva de mão de obra fundamenta-se na livre negociação entre gestor e empresa contratada, com definição posterior das condições de execução. d) O planejamento da contratação de serviços continuados envolve  **Gabarito:** D. **Justificativa:** O planejamento compõe-se de estudos preliminares, gerenciamento de riscos e termo de referência ou projeto básico; a gestão vai além do pagamento.
 
@@ -1076,8 +1334,10 @@ Art. 20. O Planejamento da Contratação, para cada serviço a ser contratado, c
 
 **Art. 6 · IN 5**
 
-Art. 6º A Administração não se vincula às disposições contidas em Acordos, Convenções ou Dissídios Coletivos de Trabalho que tratem de pagamento de participação dos trabalhadores nos lucros ou resultados da empresa contratada, de matéria não trabalhista, ou que estabeleçam direitos não previstos em lei, tais como valores ou índices obrigatórios de encargos sociais ou previdenciários, bem como de preços para os insumos relacionados ao exercício da atividade.
-  - Parágrafo único. É vedado ao órgão e entidade vincular-se às disposições previstas nos Acordos, Convenções ou Dissídios Coletivos de Trabalho que tratem de obrigações e direitos que somente se aplicam aos contratos com a Administração Pública.
+**Art. 6º** A Administração não se vincula às disposições contidas em Acordos, Convenções ou Dissídios Coletivos de Trabalho que tratem de pagamento de participação dos trabalhadores nos lucros ou resultados da empresa contratada, de matéria não trabalhista, ou que estabeleçam direitos não previstos em lei, tais como valores ou índices obrigatórios de encargos sociais ou previdenciários, bem como de preços para os insumos relacionados ao exercício da atividade.
+
+Parágrafo único. É vedado ao órgão e entidade vincular-se às disposições previstas nos Acordos, Convenções ou Dissídios Coletivos de Trabalho que tratem de obrigações e direitos que somente se aplicam aos contratos com a Administração Pública.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** De acordo com as normas federais e a IN/MPOG n.º 5/2017, julgue o item subsequente. Os órgãos e entidades devem-se vincular às disposições previstas nos acordos, convenções ou dissídios coletivos de trabalho que tratem de obrigações e direitos que somente se aplicam aos contratos com a administração pública. **Gabarito:** Errado. **Justificativa:** É vedado vincular-se a cláusulas coletivas que só valem para contratos públicos; os órgãos não devem-se vincular a elas.
 
@@ -1087,19 +1347,27 @@ Art. 6º A Administração não se vincula às disposições contidas em Acordos
 
 **Art. 3 · IN 5**
 
-Art. 3º O objeto da licitação será definido como prestação de serviços, sendo vedada a caracterização exclusiva do objeto como fornecimento de mão de obra.
+**Art. 3º** O objeto da licitação será definido como prestação de serviços, sendo vedada a caracterização exclusiva do objeto como fornecimento de mão de obra.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Considerando a execução de contratos de manutenção de sistemas e operação de TI na INFRA S.A., julgue o item que se segue. Em contratação por postos de trabalho para operação de TI na INFRA S.A., a definição de indicadores de nível de serviço vinculados a resultados é obrigatória para afastar a característica de mera locação de mão de obra e evitar a subordinação direta entre os fiscais e os funcionários terceirizados. **Gabarito:** Certo. **Justificativa:** O pagamento vinculado a indicadores de resultado afasta a mera locação de mão de obra, mesmo com postos de trabalho.
 
 **Art. 26 · IN 5**
 
-Art. 26. O Gerenciamento de Riscos materializa-se no documento Mapa de Riscos.
-  - § 1º O Mapa de Riscos deve ser atualizado e juntado aos autos do processo de contratação, pelo menos:
-  - I - ao final da elaboração dos Estudos Preliminares;
-  - II - ao final da elaboração do Termo de Referência ou Projeto Básico;
-  - III - após a fase de Seleção do Fornecedor; e
-  - IV - após eventos relevantes, durante a gestão do contrato pelos servidores responsáveis pela fiscalização.
-  - § 2º Para elaboração do Mapa de Riscos poderá ser observado o modelo constante do Anexo IV.
+**Art. 26.** O Gerenciamento de Riscos materializa-se no documento Mapa de Riscos.
+
+§ 1º O Mapa de Riscos deve ser atualizado e juntado aos autos do processo de contratação, pelo menos:
+
+I - ao final da elaboração dos ==Estudos Preliminares==;
+
+II - ao final da elaboração do ==Termo de Referência== ou Projeto Básico;
+
+III - após a fase de Seleção do Fornecedor; e
+
+IV - após eventos relevantes, durante a gestão do contrato pelos servidores responsáveis pela fiscalização.
+
+§ 2º Para elaboração do Mapa de Riscos poderá ser observado o modelo constante do Anexo IV.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Conforme o Decreto n.º 7.983/2013 e a IN/MPOG n.º 5/2017, julgue o item a seguir. O mapa de riscos deve, pelo menos ao final da elaboração dos estudos preliminares e ao final da elaboração do termo de referência da licitação, ser atualizado e juntado aos autos do processo de contratação. **Gabarito:** Certo. **Justificativa:** O mapa de riscos é atualizado e juntado aos autos ao menos ao final dos estudos preliminares e do termo de referência; a IN prevê ainda outras atualizações (após a seleção do fornecedor e eventos relevantes).
 
@@ -1172,17 +1440,28 @@ A repactuação é espécie de reajuste usada em serviços continuados com dedic
 
 **Art. 57 · IN 5**
 
-Art. 57. As repactuações serão precedidas de solicitação da contratada, acompanhada de demonstração analítica da alteração dos custos, por meio de apresentação da planilha de custos e formação de preços ou do novo Acordo, Convenção ou Dissídio Coletivo de Trabalho que fundamenta a repactuação, conforme for a variação de custos objeto da repactuação.
-  - § 1º É vedada a inclusão, por ocasião da repactuação, de benefícios não previstos na proposta inicial, exceto quando se tornarem obrigatórios por força de instrumento legal, Acordo, Convenção ou Dissídio Coletivo de Trabalho, observado o disposto no art. 6º desta Instrução Normativa.
-  - § 2º A variação de custos decorrente do mercado somente será concedida mediante a comprovação pelo contratado do aumento dos custos, considerando-se:
-  - I - os preços praticados no mercado ou em outros contratos da Administração;
-  - II - as particularidades do contrato em vigência;
-  - III - a nova planilha com variação dos custos apresentada;
-  - IV - indicadores setoriais, tabelas de fabricantes, valores oficiais de referência, tarifas públicas ou outros equivalentes; e
-  - V - a disponibilidade orçamentária do órgão ou entidade contratante.
-  - § 3º A decisão sobre o pedido de repactuação deve ser feita no prazo máximo de sessenta dias, contados a partir da solicitação e da entrega dos comprovantes de variação dos custos.
-  - § 4º As repactuações, como espécie de reajuste, serão formalizadas por meio de apostilamento, exceto quando coincidirem com a prorrogação contratual, em que deverão ser formalizadas por aditamento.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 57.** As repactuações serão precedidas de solicitação da contratada, acompanhada de demonstração analítica da alteração dos custos, por meio de apresentação da planilha de custos e formação de preços ou do novo Acordo, Convenção ou ==Dissídio Coletivo== de Trabalho que fundamenta a ==repactuação==, conforme for a variação de custos objeto da ==repactuação==.
+
+§ 1º É vedada a inclusão, por ocasião da ==repactuação==, de benefícios não previstos na proposta inicial, exceto quando se tornarem obrigatórios por força de instrumento legal, Acordo, Convenção ou ==Dissídio Coletivo== de Trabalho, observado o disposto no art. 6º desta Instrução Normativa.
+
+§ 2º A variação de custos decorrente do mercado somente será concedida mediante a comprovação pelo contratado do aumento dos custos, considerando-se:
+
+I - os preços praticados no mercado ou em outros contratos da Administração;
+
+II - as particularidades do contrato em vigência;
+
+III - a nova planilha com variação dos custos apresentada;
+
+IV - indicadores setoriais, tabelas de fabricantes, valores oficiais de referência, tarifas públicas ou outros equivalentes; e
+
+V - a disponibilidade orçamentária do órgão ou entidade contratante.
+
+§ 3º A decisão sobre o pedido de ==repactuação== deve ser feita no prazo máximo de sessenta dias, contados a partir da solicitação e da entrega dos comprovantes de variação dos custos.
+
+§ 4º As repactuações, como espécie de reajuste, serão formalizadas por meio de apostilamento, exceto quando coincidirem com a prorrogação contratual, em que deverão ser formalizadas por aditamento.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — Estratégia Concursos / 2026:** A repactuação de preços previstos no instrumento do contrato demanda celebração de termo aditivo, em respeito ao princípio do formalismo contratual. **Gabarito:** Errado. **Justificativa:** A repactuação prevista no contrato é registrada por apostilamento, sem termo aditivo.
 
@@ -1190,11 +1469,16 @@ Art. 57. As repactuações serão precedidas de solicitação da contratada, aco
 
 **Art. 54 · IN 5**
 
-Art. 54. A repactuação de preços, como espécie de reajuste contratual, deverá ser utilizada nas contratações de serviços continuados com regime de dedicação exclusiva de mão de obra, desde que seja observado o interregno mínimo de um ano das datas dos orçamentos aos quais a proposta se referir.
-  - § 1º A repactuação para fazer face à elevação dos custos da contratação, respeitada a anualidade disposta no caput, e que vier a ocorrer durante a vigência do contrato, é direito do contratado e não poderá alterar o equilíbrio econômico e financeiro dos contratos, conforme estabelece o inciso XXI do art. 37 da Constituição da República Federativa do Brasil, sendo assegurado ao prestador receber pagamento mantidas as condições efetivas da proposta.
-  - § 2º A repactuação poderá ser dividida em tantas parcelas quanto forem necessárias, em respeito ao princípio da anualidade do reajuste dos preços da contratação, podendo ser realizada em momentos distintos para discutir a variação de custos que tenham sua anualidade resultante em datas diferenciadas, tais como os custos decorrentes da mão de obra e os custos decorrentes dos insumos necessários à execução do serviço.
-  - § 3º Quando a contratação envolver mais de uma categoria profissional, com datas-bases diferenciadas, a repactuação deverá ser dividida em tantos quanto forem os Acordos, Convenções ou Dissídios Coletivos de Trabalho das categorias envolvidas na contratação.
-  - § 4º A repactuação para reajuste do contrato em razão de novo Acordo, Convenção ou Dissídio Coletivo de Trabalho deve repassar integralmente o aumento de custos da mão de obra decorrente desses instrumentos.
+**Art. 54.** A ==repactuação== de preços, como espécie de reajuste contratual, deverá ser utilizada nas contratações de ==serviços continuados== com regime de ==dedicação exclusiva== de mão de obra, desde que seja observado o ==interregno mínimo== de um ano das datas dos orçamentos aos quais a proposta se referir.
+
+§ 1º A ==repactuação== para fazer face à elevação dos custos da contratação, respeitada a anualidade disposta no caput, e que vier a ocorrer durante a vigência do contrato, é direito do contratado e não poderá alterar o equilíbrio econômico e financeiro dos contratos, conforme estabelece o inciso XXI do art. 37 da Constituição da República Federativa do Brasil, sendo assegurado ao prestador receber pagamento mantidas as condições efetivas da proposta.
+
+§ 2º A ==repactuação== poderá ser dividida em tantas parcelas quanto forem necessárias, em respeito ao princípio da anualidade do reajuste dos preços da contratação, podendo ser realizada em momentos distintos para discutir a variação de custos que tenham sua anualidade resultante em datas diferenciadas, tais como os custos decorrentes da mão de obra e os custos decorrentes dos insumos necessários à execução do serviço.
+
+§ 3º Quando a contratação envolver mais de uma categoria profissional, com datas-bases diferenciadas, a ==repactuação== deverá ser dividida em tantos quanto forem os Acordos, Convenções ou Dissídios Coletivos de Trabalho das categorias envolvidas na contratação.
+
+§ 4º A ==repactuação== para reajuste do contrato em razão de novo Acordo, Convenção ou ==Dissídio Coletivo== de Trabalho deve repassar ==integralmente== o aumento de custos da mão de obra decorrente desses instrumentos.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Conforme a Instrução Normativa n.º 5/2017, julgue o item seguinte. Nas contratações de serviços continuados com regime de dedicação exclusiva de mão de obra, a repactuação para reajuste do contrato em razão de novo acordo, convenção ou dissídio coletivo de trabalho deve repassar integralmente o aumento de custos da mão de obra decorrente desses instrumentos. **Gabarito:** Certo. **Justificativa:** Novo acordo, convenção ou dissídio gera repactuação com repasse integral do aumento de custo da mão de obra, sem diluição.
 
@@ -1202,11 +1486,16 @@ Art. 54. A repactuação de preços, como espécie de reajuste contratual, dever
 
 **Art. 58 · IN 5**
 
-Art. 58. Os novos valores contratuais decorrentes das repactuações terão suas vigências iniciadas da seguinte forma:
-  - I - a partir da ocorrência do fato gerador que deu causa à repactuação, como regra geral;
-  - II - em data futura, desde que acordada entre as partes, sem prejuízo da contagem de periodicidade e para concessão das próximas repactuações futuras; ou
-  - III - em data anterior à ocorrência do fato gerador, exclusivamente quando a repactuação envolver revisão do custo de mão de obra em que o próprio fato gerador, na forma de Acordo, Convenção ou Dissídio Coletivo de Trabalho, contemplar data de vigência retroativa, podendo esta ser considerada para efeito de compensação do pagamento devido, assim como para a contagem da anualidade em repactuações futuras.
-  - Parágrafo único. Os efeitos financeiros da repactuação deverão ocorrer exclusivamente para os itens que a motivaram e apenas em relação à diferença porventura existente.
+**Art. 58.** Os novos valores contratuais decorrentes das repactuações terão suas vigências iniciadas da seguinte forma:
+
+I - a partir da ocorrência do fato gerador que deu causa à ==repactuação==, como regra geral;
+
+II - em data futura, desde que acordada entre as partes, sem prejuízo da contagem de periodicidade e para concessão das próximas repactuações futuras; ou
+
+III - em data anterior à ocorrência do fato gerador, exclusivamente quando a ==repactuação== envolver revisão do custo de mão de obra em que o próprio fato gerador, na forma de Acordo, Convenção ou ==Dissídio Coletivo== de Trabalho, contemplar data de vigência retroativa, podendo esta ser considerada para efeito de compensação do pagamento devido, assim como para a contagem da anualidade em repactuações futuras.
+
+Parágrafo único. Os efeitos financeiros da ==repactuação== deverão ocorrer exclusivamente para os itens que a motivaram e apenas em relação à diferença porventura existente.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Os novos valores contratuais decorrentes da repactuação passam a vigorar, em qualquer hipótese, somente a partir da assinatura do apostilamento que os formaliza. **Gabarito:** Errado. **Justificativa:** Regra geral: o novo valor vale a partir do fato gerador da repactuação, e não somente da assinatura do apostilamento.
 
@@ -1214,27 +1503,38 @@ Art. 58. Os novos valores contratuais decorrentes das repactuações terão suas
 
 **Art. 56 · IN 5**
 
-Art. 56. Nas repactuações subsequentes à primeira, a anualidade será contada a partir da data do fato gerador que deu ensejo à última repactuação.
+**Art. 56.** Nas ==repactuações subsequentes== à primeira, a anualidade será contada a partir da data do fato gerador que deu ensejo à última ==repactuação==.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** Nas repactuações subsequentes à primeira, o interregno anual será contado a partir da data em que tiver sido formalizada a última repactuação entre a Administração e o contratado. **Gabarito:** Errado. **Justificativa:** A anualidade das repactuações seguintes conta-se do fato gerador da última, e não da data em que foi formalizada.
 
 **Art. 135 · Lei 14.133**
 
-Art. 135. Os preços dos contratos para serviços contínuos com regime de dedicação exclusiva de mão de obra ou com predominância de mão de obra serão repactuados para manutenção do equilíbrio econômico-financeiro, mediante demonstração analítica da variação dos custos contratuais, com data vinculada:
-  - I - à da apresentação da proposta, para custos decorrentes do mercado;
-  - II - ao acordo, à convenção coletiva ou ao dissídio coletivo ao qual a proposta esteja vinculada, para os custos de mão de obra.
-  - § 1º A Administração não se vinculará às disposições contidas em acordos, convenções ou dissídios coletivos de trabalho que tratem de matéria não trabalhista, de pagamento de participação dos trabalhadores nos lucros ou resultados do contratado, ou que estabeleçam direitos não previstos em lei, como valores ou índices obrigatórios de encargos sociais ou previdenciários, bem como de preços para os insumos relacionados ao exercício da atividade.
-  - § 2º É vedado a órgão ou entidade contratante vincular-se às disposições previstas nos acordos, convenções ou dissídios coletivos de trabalho que tratem de obrigações e direitos que somente se aplicam aos contratos com a Administração Pública.
-  - § 3º A repactuação deverá observar o interregno mínimo de 1 (um) ano, contado da data da apresentação da proposta ou da data da última repactuação.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 135.** Os preços dos contratos para serviços contínuos com regime de ==dedicação exclusiva== de mão de obra ou com predominância de mão de obra serão repactuados para manutenção do equilíbrio econômico-financeiro, mediante demonstração analítica da variação dos custos contratuais, com data vinculada:
+
+I - à da apresentação da proposta, para custos decorrentes do mercado;
+
+II - ao acordo, à convenção coletiva ou ao ==dissídio coletivo== ao qual a proposta esteja vinculada, para os custos de mão de obra.
+
+§ 1º A Administração não se vinculará às disposições contidas em acordos, convenções ou dissídios coletivos de trabalho que tratem de matéria não trabalhista, de pagamento de participação dos trabalhadores nos lucros ou resultados do contratado, ou que estabeleçam direitos não previstos em lei, como valores ou índices obrigatórios de encargos sociais ou previdenciários, bem como de preços para os insumos relacionados ao exercício da atividade.
+
+§ 2º É vedado a órgão ou entidade contratante vincular-se às disposições previstas nos acordos, convenções ou dissídios coletivos de trabalho que tratem de obrigações e direitos que somente se aplicam aos contratos com a Administração Pública.
+
+§ 3º A ==repactuação== deverá observar o ==interregno mínimo== de 1 (um) ano, contado da data da apresentação da proposta ou da data da última ==repactuação==.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — Estratégia Concursos / 2023:** A repactuação deverá observar o interregno mínimo de um ano, contado da data da apresentação da proposta ou da data da última repactuação, podendo ser dividida em tantas parcelas quantas forem necessárias e realizada em momentos distintos para discutir a variação de custos que tenham sua anualidade resultante em datas diferenciadas. **Gabarito:** Certo. **Justificativa:** A repactuação respeita o interregno mínimo de um ano (proposta ou última repactuação) e pode ser dividida em parcelas para anualidades diferentes.
 
 **Art. 55 · IN 5**
 
-Art. 55. O interregno mínimo de um ano para a primeira repactuação será contado a partir:
-  - I - da data limite para apresentação das propostas constante do ato convocatório, em relação aos custos com a execução do serviço decorrentes do mercado, tais como o custo dos materiais e equipamentos necessários à execução do serviço; ou
-  - II - da data do Acordo, Convenção, Dissídio Coletivo de Trabalho ou equivalente vigente à época da apresentação da proposta quando a variação dos custos for decorrente da mão de obra e estiver vinculada às datas-bases destes instrumentos.
+**Art. 55.** O ==interregno mínimo== de um ano para a primeira ==repactuação== será contado a partir:
+
+I - da data limite para apresentação das propostas constante do ato convocatório, em relação aos custos com a execução do serviço decorrentes do mercado, tais como o custo dos materiais e equipamentos necessários à execução do serviço; ou
+
+II - da data do Acordo, Convenção, ==Dissídio Coletivo== de Trabalho ou equivalente vigente à época da apresentação da proposta quando a variação dos custos for decorrente da mão de obra e estiver vinculada às datas-bases destes instrumentos.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Para fins de concessão da primeira repactuação de custos do contrato, o interregno mínimo de um ano para insumos e custos de mercado (não vinculados a mão de obra) deve ter como termo inicial de contagem a data-base indicada na respectiva Convenção Coletiva de Trabalho da categoria. **Gabarito:** Errado. **Justificativa:** Nos custos de mercado o prazo conta da data limite para apresentação das propostas, e não da data-base da convenção coletiva, que vale para a mão de obra.
 
@@ -1305,16 +1605,26 @@ A fase preparatória é caracterizada pelo planejamento e deve se compatibilizar
 
 **Art. 18 · Lei 14.133**
 
-Art. 18. A fase preparatória do processo licitatório é caracterizada pelo planejamento e deve compatibilizar-se com o plano de contratações anual de que trata o inciso VII do caput do art. 12 desta Lei, sempre que elaborado, e com as leis orçamentárias, bem como abordar todas as considerações técnicas, mercadológicas e de gestão que podem interferir na contratação, compreendidos:
-  - I - a descrição da necessidade da contratação fundamentada em estudo técnico preliminar que caracterize o interesse público envolvido;
-  - II - a definição do objeto para o atendimento da necessidade, por meio de termo de referência, anteprojeto, projeto básico ou projeto executivo, conforme o caso;
-  - III - a definição das condições de execução e pagamento, das garantias exigidas e ofertadas e das condições de recebimento;
-  - IV - o orçamento estimado, com as composições dos preços utilizados para sua formação;
-  - V - a elaboração do edital de licitação;
-  - VI - a elaboração de minuta de contrato, quando necessária, que constará obrigatoriamente como anexo do edital de licitação;
-  - VII - o regime de fornecimento de bens, de prestação de serviços ou de execução de obras e serviços de engenharia, observados os potenciais de economia de escala;
-  - VIII - a modalidade de licitação, o critério de julgamento, o modo de disputa e a adequação e eficiência da forma de combinação desses parâmetros, para os fins de seleção da proposta apta a gerar o resultado de contratação mais vantajoso para a Administração Pública, considerado todo o ciclo de vida do objeto;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 18.** A fase preparatória do processo licitatório é caracterizada pelo planejamento e deve compatibilizar-se com o plano de contratações anual de que trata o inciso VII do caput do art. 12 desta Lei, sempre que elaborado, e com as leis orçamentárias, bem como abordar todas as considerações técnicas, mercadológicas e de gestão que podem interferir na contratação, compreendidos:
+
+I - a descrição da necessidade da contratação fundamentada em ==estudo técnico preliminar== que caracterize o interesse público envolvido;
+
+II - a definição do objeto para o atendimento da necessidade, por meio de termo de referência, anteprojeto, projeto básico ou projeto executivo, conforme o caso;
+
+III - a definição das condições de execução e pagamento, das garantias exigidas e ofertadas e das condições de recebimento;
+
+IV - o orçamento estimado, com as composições dos preços utilizados para sua formação;
+
+V - a elaboração do edital de licitação;
+
+VI - a elaboração de minuta de contrato, quando necessária, que constará obrigatoriamente como anexo do edital de licitação;
+
+VII - o regime de fornecimento de bens, de prestação de serviços ou de execução de obras e serviços de engenharia, observados os potenciais de economia de escala;
+
+VIII - a modalidade de licitação, o critério de julgamento, o modo de disputa e a adequação e eficiência da forma de combinação desses parâmetros, para os fins de seleção da proposta apta a gerar o resultado de contratação mais vantajoso para a Administração Pública, considerado todo o ciclo de vida do objeto;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Segundo a Lei n.º 14.133/2021, durante a elaboração do estudo técnico preliminar (ETP), caso a organização pública opte por não realizar a separação do objeto em lotes, essa decisão deve ser tratada no ETP como: a) critério de julgamento de menor preço. b) cláusula de barreira no edital. c) condição de eficácia do contrato. d) justificativa técnica e econômica. e) requisito de habilitação técnica. - A) critério de julgamento de menor preço. - B) cláusula de barreira no edital. - C) condição de eficácia do contrato. - D) justificativa técnica e econômica. - E) requisito de habilitação técnica. **Gabarito:** D. **Justificativa:** A decisão de não parcelar consta do ETP como justificativa sobre o parcelamento ou não, e não como requisito de habilitação.
 
@@ -1324,20 +1634,34 @@ Art. 18. A fase preparatória do processo licitatório é caracterizada pelo pla
 
 **Art. 26 · Lei 14.133**
 
-Art. 26. No processo de licitação, poderá ser estabelecida margem de preferência para: (Regulamento)
-  - I - bens manufaturados e serviços nacionais que atendam a normas técnicas brasileiras;
-  - II - bens reciclados, recicláveis ou biodegradáveis, conforme regulamento.
-  - § 1º A margem de preferência de que trata o caput deste artigo:
-  - I - será definida em decisão fundamentada do Poder Executivo federal, no caso do inciso I do caput deste artigo;
-  - II - poderá ser de até 10% (dez por cento) sobre o preço dos bens e serviços que não se enquadrem no disposto nos incisos I ou II do caput deste artigo;
-  - III - poderá ser estendida a bens manufaturados e serviços originários de Estados Partes do Mercado Comum do Sul (Mercosul), desde que haja reciprocidade com o País prevista em acordo internacional aprovado pelo Congresso Nacional e ratificado pelo Presidente da República.
-  - § 2º Para os bens manufaturados nacionais e serviços nacionais resultantes de desenvolvimento e inovação tecnológica no País, definidos conforme regulamento do Poder Executivo federal, a margem de preferência a que se refere o caput deste artigo poderá ser de até 20% (vinte por cento).
-  - § 3º (VETADO).
-  - § 4º (VETADO).
-  - § 5º A margem de preferência não se aplica aos bens manufaturados nacionais e aos serviços nacionais se a capacidade de produção desses bens ou de prestação desses serviços no País for inferior:
-  - I - à quantidade a ser adquirida ou contratada; ou
-  - II - aos quantitativos fixados em razão do parcelamento do objeto, quando for o caso.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 26.** No processo de licitação, poderá ser estabelecida ==margem de preferência== para: (Regulamento)
+
+I - bens manufaturados e serviços nacionais que atendam a normas técnicas brasileiras;
+
+II - bens reciclados, recicláveis ou biodegradáveis, conforme regulamento.
+
+§ 1º A ==margem de preferência== de que trata o caput deste artigo:
+
+I - será definida em decisão fundamentada do Poder Executivo federal, no caso do inciso I do caput deste artigo;
+
+II - poderá ser de até 10% (dez por cento) sobre o preço dos bens e serviços que não se enquadrem no disposto nos incisos I ou II do caput deste artigo;
+
+III - poderá ser estendida a bens manufaturados e serviços originários de Estados Partes do Mercado Comum do Sul (Mercosul), desde que haja reciprocidade com o País prevista em acordo internacional aprovado pelo Congresso Nacional e ratificado pelo Presidente da República.
+
+§ 2º Para os bens manufaturados nacionais e serviços nacionais resultantes de desenvolvimento e inovação tecnológica no País, definidos conforme regulamento do Poder Executivo federal, a ==margem de preferência== a que se refere o caput deste artigo poderá ser de até 20% (vinte por cento).
+
+§ 3º (VETADO).
+
+§ 4º (VETADO).
+
+§ 5º A ==margem de preferência== não se aplica aos bens manufaturados nacionais e aos serviços nacionais se a capacidade de produção desses bens ou de prestação desses serviços no País for inferior:
+
+I - à quantidade a ser adquirida ou contratada; ou
+
+II - aos quantitativos fixados em razão do ==parcelamento== do objeto, quando for o caso.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** O edital de licitação poderá prever margem de preferência para bens manufaturados nacionais e serviços nacionais resultantes de empresas que comprovem o cumprimento de reserva de cargos prevista em lei para pessoa com deficiência ou reabilitada da Previdência Social. **Gabarito:** Errado. **Justificativa:** A margem de preferência vale para bens e serviços nacionais que atendem a normas técnicas e para bens reciclados, e não para empresas que cumprem reserva de cargos.
 
@@ -1345,20 +1669,34 @@ Art. 26. No processo de licitação, poderá ser estabelecida margem de preferê
 
 **Art. 17 · Lei 14.133**
 
-Art. 17. O processo de licitação observará as seguintes fases, em sequência:
-  - I - preparatória;
-  - II - de divulgação do edital de licitação;
-  - III - de apresentação de propostas e lances, quando for o caso;
-  - IV - de julgamento;
-  - V - de habilitação;
-  - VI - recursal;
-  - VII - de homologação.
-  - § 1º A fase referida no inciso V do caput deste artigo poderá, mediante ato motivado com explicitação dos benefícios decorrentes, anteceder as fases referidas nos incisos III e IV do caput deste artigo, desde que expressamente previsto no edital de licitação.
-  - § 2º As licitações serão realizadas preferencialmente sob a forma eletrônica, admitida a utilização da forma presencial, desde que motivada, devendo a sessão pública ser registrada em ata e gravada em áudio e vídeo.
-  - § 3º Desde que previsto no edital, na fase a que se refere o inciso IV do caput deste artigo, o órgão ou entidade licitante poderá, em relação ao licitante provisoriamente vencedor, realizar análise e avaliação da conformidade da proposta, mediante homologação de amostras, exame de conformidade e prova de conceito, entre outros testes de interesse da Administração, de modo a comprovar sua aderência às especificações definidas no termo de referência ou no projeto básico.
-  - § 4º Nos procedimentos realizados por meio eletrônico, a Administração poderá determinar, como condição de validade e eficácia, que os licitantes pratiquem seus atos em formato eletrônico.
-  - § 5º Na hipótese excepcional de licitação sob a forma presencial a que refere o § 2º deste artigo, a sessão pública de apresentação de propostas deverá ser gravada em áudio e vídeo, e a gravação será juntada aos autos do processo licitatório depois de seu encerramento.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 17.** O processo de licitação observará as seguintes fases, em sequência:
+
+I - preparatória;
+
+II - de divulgação do edital de licitação;
+
+III - de apresentação de propostas e lances, quando for o caso;
+
+IV - de julgamento;
+
+V - de ==habilitação==;
+
+VI - recursal;
+
+VII - de homologação.
+
+§ 1º A fase referida no inciso V do caput deste artigo poderá, mediante ato motivado com explicitação dos benefícios decorrentes, anteceder as fases referidas nos incisos III e IV do caput deste artigo, desde que expressamente previsto no edital de licitação.
+
+§ 2º As licitações serão realizadas preferencialmente sob a forma eletrônica, admitida a utilização da forma presencial, desde que motivada, devendo a sessão pública ser registrada em ata e gravada em áudio e vídeo.
+
+§ 3º Desde que previsto no edital, na fase a que se refere o inciso IV do caput deste artigo, o órgão ou entidade licitante poderá, em relação ao licitante provisoriamente vencedor, realizar análise e avaliação da conformidade da proposta, mediante homologação de amostras, exame de conformidade e prova de conceito, entre outros testes de interesse da Administração, de modo a comprovar sua aderência às especificações definidas no termo de referência ou no projeto básico.
+
+§ 4º Nos procedimentos realizados por meio eletrônico, a Administração poderá determinar, como condição de validade e eficácia, que os licitantes pratiquem seus atos em formato eletrônico.
+
+§ 5º Na hipótese excepcional de licitação sob a forma presencial a que refere o § 2º deste artigo, a sessão pública de apresentação de propostas deverá ser gravada em áudio e vídeo, e a gravação será juntada aos autos do processo licitatório depois de seu encerramento.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A fase preparatória das licitações eletrônicas sob o regime da Lei nº 14.133/2021 deve priorizar a realização de atos em ambiente presencial, sendo o meio eletrônico de uso subsidiário e motivado pela autoridade competente. **Gabarito:** Errado. **Justificativa:** A licitação é preferencialmente eletrônica; a forma presencial é excepcional, motivada e com sessão gravada, e não priorizada.
 
@@ -1368,14 +1706,22 @@ Art. 17. O processo de licitação observará as seguintes fases, em sequência:
 
 **Art. 23 · Lei 14.133**
 
-Art. 23. O valor previamente estimado da contratação deverá ser compatível com os valores praticados pelo mercado, considerados os preços constantes de bancos de dados públicos e as quantidades a serem contratadas, observadas a potencial economia de escala e as peculiaridades do local de execução do objeto.
-  - § 1º No processo licitatório para aquisição de bens e contratação de serviços em geral, conforme regulamento, o valor estimado será definido com base no melhor preço aferido por meio da utilização dos seguintes parâmetros, adotados de forma combinada ou não:
-  - I - composição de custos unitários menores ou iguais à mediana do item correspondente no painel para consulta de preços ou no banco de preços em saúde disponíveis no Portal Nacional de Contratações Públicas (PNCP);
-  - II - contratações similares feitas pela Administração Pública, em execução ou concluídas no período de 1 (um) ano anterior à data da pesquisa de preços, inclusive mediante sistema de registro de preços, observado o índice de atualização de preços correspondente;
-  - III - utilização de dados de pesquisa publicada em mídia especializada, de tabela de referência formalmente aprovada pelo Poder Executivo federal e de sítios eletrônicos especializados ou de domínio amplo, desde que contenham a data e hora de acesso;
-  - IV - pesquisa direta com no mínimo 3 (três) fornecedores, mediante solicitação formal de cotação, desde que seja apresentada justificativa da escolha desses fornecedores e que não tenham sido obtidos os orçamentos com mais de 6 (seis) meses de antecedência da data de divulgação do edital;
-  - V - pesquisa na base nacional de notas fiscais eletrônicas, na forma de regulamento.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 23.** O valor previamente estimado da contratação deverá ser compatível com os valores praticados pelo mercado, considerados os preços constantes de bancos de dados públicos e as quantidades a serem contratadas, observadas a potencial economia de escala e as peculiaridades do local de execução do objeto.
+
+§ 1º No processo licitatório para aquisição de bens e contratação de serviços em geral, conforme regulamento, o valor estimado será definido com base no melhor preço aferido por meio da utilização dos seguintes parâmetros, adotados de forma combinada ou não:
+
+I - composição de custos unitários menores ou iguais à ==mediana== do item correspondente no painel para consulta de preços ou no banco de preços em saúde disponíveis no ==Portal Nacional de Contratações Públicas== (PNCP);
+
+II - contratações similares feitas pela Administração Pública, em execução ou concluídas no período de 1 (um) ano anterior à data da pesquisa de preços, inclusive mediante sistema de registro de preços, observado o índice de atualização de preços correspondente;
+
+III - utilização de dados de pesquisa publicada em mídia especializada, de tabela de referência formalmente aprovada pelo Poder Executivo federal e de sítios eletrônicos especializados ou de domínio amplo, desde que contenham a data e hora de acesso;
+
+IV - pesquisa direta com no mínimo 3 (três) fornecedores, mediante solicitação formal de cotação, desde que seja apresentada justificativa da escolha desses fornecedores e que não tenham sido obtidos os orçamentos com mais de 6 (seis) meses de antecedência da data de divulgação do edital;
+
+V - pesquisa na base nacional de notas fiscais eletrônicas, na forma de regulamento.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Com base na Lei n.º 14.133/2021, julgue o item seguinte, sobre a coleta de preços visando às compras e contratações públicas. No processo licitatório para aquisição de bens e contratação de serviços em geral, o valor estimado pode ser definido com base na composição de custos unitários menores ou iguais à mediana do item correspondente no painel para consulta de preços no Portal Nacional de Contratações Públicas. **Gabarito:** Certo. **Justificativa:** Para bens e serviços em geral, o preço pode partir de custos unitários menores ou iguais à mediana no painel de preços do PNCP.
 
@@ -1385,10 +1731,14 @@ Art. 23. O valor previamente estimado da contratação deverá ser compatível c
 
 **Art. 20 · Lei 14.133**
 
-Art. 20. Os itens de consumo adquiridos para suprir as demandas das estruturas da Administração Pública deverão ser de qualidade comum, não superior à necessária para cumprir as finalidades às quais se destinam, vedada a aquisição de artigos de luxo. Regulamento (Vigência)
-  - § 1º Os Poderes Executivo, Legislativo e Judiciário definirão em regulamento os limites para o enquadramento dos bens de consumo nas categorias comum e luxo.
-  - § 2º A partir de 180 (cento e oitenta) dias contados da promulgação desta Lei, novas compras de bens de consumo só poderão ser efetivadas com a edição, pela autoridade competente, do regulamento a que se refere o § 1º deste artigo.
-  - § 3º (VETADO).
+**Art. 20.** Os itens de consumo adquiridos para suprir as demandas das estruturas da Administração Pública deverão ser de qualidade comum, não superior à necessária para cumprir as finalidades às quais se destinam, vedada a aquisição de artigos de luxo. Regulamento (Vigência)
+
+§ 1º Os Poderes Executivo, Legislativo e Judiciário definirão em regulamento os limites para o enquadramento dos bens de consumo nas categorias comum e luxo.
+
+§ 2º A partir de 180 (cento e oitenta) dias contados da promulgação desta Lei, novas compras de bens de consumo só poderão ser efetivadas com a edição, pela autoridade competente, do regulamento a que se refere o § 1º deste artigo.
+
+§ 3º (VETADO).
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Para fins de proibição de aquisições de bens de consumo pela Administração Pública, considera-se artigo de luxo o bem que se caracterize por apresentar qualidade superior à média dos produtos similares disponíveis no mercado local. **Gabarito:** Errado. **Justificativa:** Luxo é fronteira fixada em regulamento, e não critério de qualidade superior à média do mercado local.
 
@@ -1396,10 +1746,14 @@ Art. 20. Os itens de consumo adquiridos para suprir as demandas das estruturas d
 
 **Art. 24 · Lei 14.133**
 
-Art. 24. Desde que justificado, o orçamento estimado da contratação poderá ter caráter sigiloso, sem prejuízo da divulgação do detalhamento dos quantitativos e das demais informações necessárias para a elaboração das propostas, e, nesse caso:
-  - I - o sigilo não prevalecerá para os órgãos de controle interno e externo;
-  - II - (VETADO).
-  - Parágrafo único. Na hipótese de licitação em que for adotado o critério de julgamento por maior desconto, o preço estimado ou o máximo aceitável constará do edital da licitação.
+**Art. 24.** Desde que justificado, o orçamento estimado da contratação poderá ter caráter sigiloso, sem prejuízo da divulgação do detalhamento dos quantitativos e das demais informações necessárias para a elaboração das propostas, e, nesse caso:
+
+I - o sigilo não prevalecerá para os órgãos de controle interno e externo;
+
+II - (VETADO).
+
+Parágrafo único. Na hipótese de licitação em que for adotado o critério de julgamento por maior desconto, o preço estimado ou o máximo aceitável constará do edital da licitação.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Desde que devidamente justificado, o orçamento estimado da licitação poderá ter caráter sigiloso, sem prejuízo da divulgação do detalhamento dos quantitativos e das demais informações necessárias para a elaboração das propostas, hipótese em que o sigilo não prevalecerá para os órgãos de controle externo e interno. **Gabarito:** Certo. **Justificativa:** O orçamento estimado pode ser sigiloso se justificado, sem prejuízo da divulgação dos quantitativos; perante os órgãos de controle o sigilo não vale.
 
@@ -1409,8 +1763,10 @@ Art. 24. Desde que justificado, o orçamento estimado da contratação poderá t
 
 **Art. 21 · Lei 14.133**
 
-Art. 21. A Administração poderá convocar, com antecedência mínima de 8 (oito) dias úteis, audiência pública, presencial ou a distância, na forma eletrônica, sobre licitação que pretenda realizar, com disponibilização prévia de informações pertinentes, inclusive de estudo técnico preliminar e elementos do edital de licitação, e com possibilidade de manifestação de todos os interessados.
-  - Parágrafo único. A Administração também poderá submeter a licitação a prévia consulta pública, mediante a disponibilização de seus elementos a todos os interessados, que poderão formular sugestões no prazo fixado.
+**Art. 21.** A Administração poderá convocar, com antecedência mínima de 8 (oito) dias úteis, audiência pública, presencial ou a distância, na forma eletrônica, sobre licitação que pretenda realizar, com disponibilização prévia de informações pertinentes, inclusive de ==estudo técnico preliminar== e elementos do edital de licitação, e com possibilidade de manifestação de todos os interessados.
+
+Parágrafo único. A Administração também poderá submeter a licitação a prévia consulta pública, mediante a disponibilização de seus elementos a todos os interessados, que poderão formular sugestões no prazo fixado.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A realização de audiência pública é ato facultativo da autoridade competente em contratações públicas, independentemente do valor do objeto licitado. **Gabarito:** Certo. **Justificativa:** A audiência pública é mera faculdade da Administração, que poderá convocá-la; o texto carregado não a torna obrigatória pelo valor.
 
@@ -1420,12 +1776,18 @@ Art. 21. A Administração poderá convocar, com antecedência mínima de 8 (oit
 
 **Art. 11 · Lei 14.133**
 
-Art. 11. O processo licitatório tem por objetivos:
-  - I - assegurar a seleção da proposta apta a gerar o resultado de contratação mais vantajoso para a Administração Pública, inclusive no que se refere ao ciclo de vida do objeto;
-  - II - assegurar tratamento isonômico entre os licitantes, bem como a justa competição;
-  - III - evitar contratações com sobrepreço ou com preços manifestamente inexequíveis e superfaturamento na execução dos contratos;
-  - IV - incentivar a inovação e o desenvolvimento nacional sustentável.
-  - Parágrafo único. A alta administração do órgão ou entidade é responsável pela governança das contratações e deve implementar processos e estruturas, inclusive de gestão de riscos e controles internos, para avaliar, direcionar e monitorar os processos licitatórios e os respectivos contratos, com o intuito de alcançar os objetivos estabelecidos no caput deste artigo, promover um ambiente íntegro e confiável, assegurar o alinhamento das contratações ao planejamento estratégico e às leis orçamentárias e promover eficiência, efetividade e eficácia em suas contratações.
+**Art. 11.** O processo licitatório tem por objetivos:
+
+I - assegurar a seleção da proposta apta a gerar o resultado de contratação mais vantajoso para a Administração Pública, inclusive no que se refere ao ciclo de vida do objeto;
+
+II - assegurar tratamento isonômico entre os licitantes, bem como a justa competição;
+
+III - evitar contratações com sobrepreço ou com preços manifestamente inexequíveis e superfaturamento na execução dos contratos;
+
+IV - incentivar a inovação e o desenvolvimento nacional sustentável.
+
+Parágrafo único. A alta administração do órgão ou entidade é responsável pela governança das contratações e deve implementar processos e estruturas, inclusive de gestão de riscos e controles internos, para avaliar, direcionar e monitorar os processos licitatórios e os respectivos contratos, com o intuito de alcançar os objetivos estabelecidos no caput deste artigo, promover um ambiente íntegro e confiável, assegurar o alinhamento das contratações ao planejamento estratégico e às leis orçamentárias e promover eficiência, efetividade e eficácia em suas contratações.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Assegurar a seleção da proposta menos onerosa economicamente é objetivo preponderante de um processo licitatório, independentemente do ciclo de vida do objeto. **Gabarito:** Errado. **Justificativa:** A proposta mais vantajosa considera o ciclo de vida do objeto, e não só a menor onerosidade independentemente dele.
 
@@ -1490,11 +1852,16 @@ A IN 5/2017 organiza a contratação de serviços sob execução indireta em tr�
 
 **Art. 45 · IN 5**
 
-Art. 45. Após a assinatura do contrato, sempre que a natureza da prestação dos serviços exigir, o órgão ou entidade deverá promover reunião inicial para apresentação do plano de fiscalização, que conterá informações acerca das obrigações contratuais, dos mecanismos de fiscalização, das estratégias para execução do objeto, do plano complementar de execução da contratada, quando houver, do método de aferição dos resultados e das sanções aplicáveis, dentre outros.
-  - § 1º Os assuntos tratados na reunião inicial devem ser registrados em ata e, preferencialmente, estarem presentes o gestor, o fiscal ou equipe responsável pela fiscalização do contrato, o preposto da empresa e, se for o caso, o servidor ou a equipe de Planejamento da Contratação.
-  - § 2º O órgão ou entidade contratante deverá realizar reuniões periódicas com o preposto, de modo a garantir a qualidade da execução e os resultados previstos para a prestação dos serviços.
-  - § 3º Em caráter excepcional, devidamente justificado e mediante autorização da autoridade competente do setor de licitações, o prazo inicial da prestação de serviços ou das suas etapas poderão sofrer alterações, desde que requerido pela contratada antes da data prevista para o início dos serviços ou das respectivas etapas, cumpridas as formalidades exigidas pela legislação.
-  - § 4º Na análise do pedido de que trata o § 3º deste artigo, a Administração deverá observar se o seu acolhimento não viola as regras do ato convocatório, a isonomia, o interesse público ou qualidade da execução do objeto, devendo ficar registrado que os pagamentos serão realizados em conformidade com a efetiva prestação dos serviços.
+**Art. 45.** Após a assinatura do contrato, sempre que a natureza da prestação dos serviços exigir, o órgão ou entidade deverá promover ==reunião inicial== para apresentação do plano de fiscalização, que conterá informações acerca das obrigações contratuais, dos mecanismos de fiscalização, das estratégias para execução do objeto, do plano complementar de execução da contratada, quando houver, do método de aferição dos resultados e das sanções aplicáveis, dentre outros.
+
+§ 1º Os assuntos tratados na ==reunião inicial== devem ser registrados em ata e, preferencialmente, estarem presentes o gestor, o fiscal ou equipe responsável pela fiscalização do contrato, o ==preposto== da empresa e, se for o caso, o servidor ou a equipe de ==Planejamento da Contratação==.
+
+§ 2º O órgão ou entidade contratante deverá realizar reuniões periódicas com o ==preposto==, de modo a garantir a qualidade da execução e os resultados previstos para a prestação dos serviços.
+
+§ 3º Em caráter excepcional, devidamente justificado e mediante autorização da autoridade competente do setor de licitações, o prazo inicial da prestação de serviços ou das suas etapas poderão sofrer alterações, desde que requerido pela contratada antes da data prevista para o início dos serviços ou das respectivas etapas, cumpridas as formalidades exigidas pela legislação.
+
+§ 4º Na análise do pedido de que trata o § 3º deste artigo, a Administração deverá observar se o seu acolhimento não viola as regras do ato convocatório, a isonomia, o interesse público ou qualidade da execução do objeto, devendo ficar registrado que os pagamentos serão realizados em conformidade com a efetiva prestação dos serviços.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Realizada a reunião inicial, é vedado ao órgão ou entidade contratante convocar reuniões periódicas com o preposto, a fim de preservar a autonomia da contratada na execução dos serviços. **Gabarito:** Errado. **Justificativa:** O órgão deve realizar reuniões periódicas com o preposto para garantir qualidade e resultados, e não é vedado fazê-lo.
 
@@ -1502,64 +1869,92 @@ Art. 45. Após a assinatura do contrato, sempre que a natureza da prestação do
 
 **Art. 70 · IN 5**
 
-Art. 70. Os fiscais deverão elaborar relatório final acerca das ocorrências da fase de execução do contrato, após a conclusão da prestação do serviço, para ser utilizado como fonte de informações para as futuras contratações.
+**Art. 70.** Os ==fiscais== deverão elaborar ==relatório final== acerca das ocorrências da fase de execução do contrato, após a ==conclusão da prestação do serviço==, para ser utilizado como fonte de informações para as futuras contratações.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** O relatório final acerca das ocorrências da fase de execução deverá ser elaborado pelos fiscais logo antes da conclusão da prestação do serviço, de modo a subsidiar as atividades de transição contratual. **Gabarito:** Errado. **Justificativa:** O relatório final dos fiscais é feito após a conclusão do serviço, e não logo antes dela.
 
 **Art. 1 · IN 5**
 
-Art. 1º As contratações de serviços para a realização de tarefas executivas sob o regime de execução indireta, por órgãos ou entidades da Administração Pública federal direta, autárquica e fundacional, observarão, no que couber:
-  - I - as fases de Planejamento da Contratação, Seleção do Fornecedor e Gestão do Contrato;
-  - II - os critérios e práticas de sustentabilidade; e
-  - III - o alinhamento com o Planejamento Estratégico do órgão ou entidade, quando houver.
+**Art. 1º** As contratações de serviços para a realização de tarefas executivas sob o regime de execução indireta, por órgãos ou entidades da Administração Pública federal direta, autárquica e fundacional, observarão, no que couber:
+
+I - as fases de ==Planejamento da Contratação==, ==Seleção do Fornecedor== e ==Gestão do Contrato==;
+
+II - os critérios e práticas de sustentabilidade; e
+
+III - o alinhamento com o Planejamento Estratégico do órgão ou entidade, quando houver.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** A disciplina da IN n. 5/2017 estrutura essas contratações em fases de Planejamento da Contratação, Seleção do Fornecedor e Gestão do Contrato, devendo ainda ser considerados, no que couber, critérios e práticas de sustentabilidade e o alinhamento com o planejamento estratégico do órgão ou entidade. **Gabarito:** Certo. **Justificativa:** Planejamento, seleção do fornecedor e gestão do contrato formam as três fases, com sustentabilidade e planejamento estratégico, quando houver.
 
 **Art. 3 · IN 5**
 
-Art. 3º O objeto da licitação será definido como prestação de serviços, sendo vedada a caracterização exclusiva do objeto como fornecimento de mão de obra.
+**Art. 3º** O objeto da licitação será definido como prestação de serviços, sendo vedada a caracterização exclusiva do objeto como fornecimento de mão de obra.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** Nas contratações em que a execução do serviço dependa predominantemente da disponibilização de trabalhadores pela empresa contratada, admite-se que o objeto seja definido como fornecimento de mão de obra, desde que o edital identifique adequadamente as atividades a serem desempenhadas. **Gabarito:** Errado. **Justificativa:** O objeto é prestação de serviços, sendo vedado defini-lo como fornecimento de mão de obra, ainda que predominem os trabalhadores.
 
 **Art. 4 · IN 5**
 
-Art. 4º A prestação de serviços de que trata esta Instrução Normativa não gera vínculo empregatício entre os empregados da contratada e a Administração, vedando-se qualquer relação entre estes que caracterize pessoalidade e subordinação direta.
+**Art. 4º** A prestação de serviços de que trata esta Instrução Normativa não gera vínculo empregatício entre os empregados da contratada e a Administração, vedando-se qualquer relação entre estes que caracterize pessoalidade e subordinação direta.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** A inexistência de vínculo empregatício entre os empregados da contratada e a Administração não impede que agentes públicos dirijam diretamente a execução das atividades desses trabalhadores, desde que as determinações estejam relacionadas ao objeto contratado e não envolvam decisões sobre remuneração ou desligamento. **Gabarito:** Errado. **Justificativa:** A ausência de vínculo empregatício não permite que agentes dirijam diretamente os terceirizados: vedam-se pessoalidade e subordinação direta.
 
 **Art. 26 · IN 5**
 
-Art. 26. O Gerenciamento de Riscos materializa-se no documento Mapa de Riscos.
-  - § 1º O Mapa de Riscos deve ser atualizado e juntado aos autos do processo de contratação, pelo menos:
-  - I - ao final da elaboração dos Estudos Preliminares;
-  - II - ao final da elaboração do Termo de Referência ou Projeto Básico;
-  - III - após a fase de Seleção do Fornecedor; e
-  - IV - após eventos relevantes, durante a gestão do contrato pelos servidores responsáveis pela fiscalização.
-  - § 2º Para elaboração do Mapa de Riscos poderá ser observado o modelo constante do Anexo IV.
+**Art. 26.** O Gerenciamento de Riscos materializa-se no documento Mapa de Riscos.
+
+§ 1º O Mapa de Riscos deve ser atualizado e juntado aos autos do processo de contratação, pelo menos:
+
+I - ao final da elaboração dos Estudos Preliminares;
+
+II - ao final da elaboração do Termo de Referência ou Projeto Básico;
+
+III - após a fase de ==Seleção do Fornecedor==; e
+
+IV - após eventos relevantes, durante a ==gestão do contrato== pelos servidores responsáveis pela fiscalização.
+
+§ 2º Para elaboração do Mapa de Riscos poderá ser observado o modelo constante do Anexo IV.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** O Mapa de Riscos não se exaure na etapa de planejamento da contratação, devendo ser atualizado e juntado aos autos também após a Seleção do Fornecedor e diante da ocorrência de eventos relevantes durante a gestão contratual. **Gabarito:** Certo. **Justificativa:** O mapa de riscos é atualizado também após a seleção do fornecedor e após eventos relevantes na gestão do contrato.
 
 **Art. 40 · IN 5**
 
-Art. 40. O conjunto de atividades de que trata o artigo anterior compete ao gestor da execução dos contratos, auxiliado pela fiscalização técnica, administrativa, setorial e pelo público usuário, conforme o caso, de acordo com as seguintes disposições:
-  - I - Gestão da Execução do Contrato: é a coordenação das atividades relacionadas à fiscalização técnica, administrativa, setorial e pelo público usuário, bem como dos atos preparatórios à instrução processual e ao encaminhamento da documentação pertinente ao setor de contratos para formalização dos procedimentos quanto aos aspectos que envolvam a prorrogação, alteração, reequilíbrio, pagamento, eventual aplicação de sanções, extinção dos contratos, dentre outros;
-  - II - Fiscalização Técnica: é o acompanhamento com o objetivo de avaliar a execução do objeto nos moldes contratados e, se for o caso, aferir se a quantidade, qualidade, tempo e modo da prestação dos serviços estão compatíveis com os indicadores de níveis mínimos de desempenho estipulados no ato convocatório, para efeito de pagamento conforme o resultado, podendo ser auxiliado pela fiscalização de que trata o inciso V deste artigo;
-  - III - Fiscalização Administrativa: é o acompanhamento dos aspectos administrativos da execução dos serviços nos contratos com regime de dedicação exclusiva de mão de obra quanto às obrigações previdenciárias, fiscais e trabalhistas, bem como quanto às providências tempestivas nos casos de inadimplemento;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 40.** O conjunto de atividades de que trata o artigo anterior compete ao gestor da execução dos contratos, auxiliado pela fiscalização técnica, administrativa, setorial e pelo público usuário, conforme o caso, de acordo com as seguintes disposições:
+
+I - Gestão da Execução do Contrato: é a coordenação das atividades relacionadas à fiscalização técnica, administrativa, setorial e pelo público usuário, bem como dos atos preparatórios à instrução processual e ao encaminhamento da documentação pertinente ao setor de contratos para formalização dos procedimentos quanto aos aspectos que envolvam a prorrogação, alteração, reequilíbrio, pagamento, eventual aplicação de sanções, extinção dos contratos, dentre outros;
+
+II - Fiscalização Técnica: é o acompanhamento com o objetivo de avaliar a execução do objeto nos moldes contratados e, se for o caso, aferir se a quantidade, qualidade, tempo e modo da prestação dos serviços estão compatíveis com os indicadores de níveis mínimos de desempenho estipulados no ato convocatório, para efeito de pagamento conforme o resultado, podendo ser auxiliado pela fiscalização de que trata o inciso V deste artigo;
+
+III - Fiscalização Administrativa: é o acompanhamento dos aspectos administrativos da execução dos serviços nos contratos com regime de dedicação exclusiva de mão de obra quanto às obrigações previdenciárias, ==fiscais== e trabalhistas, bem como quanto às providências tempestivas nos casos de inadimplemento;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — Estratégia Concursos / 2026:** A gestão da execução do contrato limita-se à coordenação da fiscalização técnica, não abrangendo a fiscalização administrativa, a fiscalização setorial, a fiscalização pelo público usuário nem os atos relacionados à prorrogação, alteração e reequilíbrio do contrato. **Gabarito:** Errado. **Justificativa:** A gestão da execução coordena todas as fiscalizações e os atos de prorrogação, alteração e reequilíbrio; ela não limita-se à técnica.
 
 **Art. 47 · IN 5**
 
-Art. 47. A execução dos contratos deverá ser acompanhada e fiscalizada por meio de instrumentos de controle que compreendam a mensuração dos seguintes aspectos, quando for o caso:
-  - I - os resultados alcançados em relação ao contratado, com a verificação dos prazos de execução e da qualidade demandada;
-  - II - os recursos humanos empregados em função da quantidade e da formação profissional exigidas;
-  - III - a qualidade e quantidade dos recursos materiais utilizados;
-  - IV - a adequação dos serviços prestados à rotina de execução estabelecida;
-  - V - o cumprimento das demais obrigações decorrentes do contrato; e
-  - VI - a satisfação do público usuário.
-  - § 1º Deve ser estabelecido, desde o início da prestação dos serviços, mecanismo de controle da utilização dos materiais empregados nos contratos, para efeito de acompanhamento da execução do objeto bem como para subsidiar a estimativa para as futuras contratações.
-  - § 2º A conformidade do material a ser utilizado na execução dos serviços deverá ser verificada juntamente com o documento da contratada que contenha a relação detalhada destes, de acordo com o estabelecido no contrato, informando as respectivas quantidades e especificações técnicas, tais como marca, qualidade e forma de uso.
+**Art. 47.** A execução dos contratos deverá ser acompanhada e fiscalizada por meio de instrumentos de controle que compreendam a mensuração dos seguintes aspectos, quando for o caso:
+
+I - os resultados alcançados em relação ao contratado, com a verificação dos prazos de execução e da qualidade demandada;
+
+II - os recursos humanos empregados em função da quantidade e da formação profissional exigidas;
+
+III - a qualidade e quantidade dos recursos materiais utilizados;
+
+IV - a adequação dos serviços prestados à rotina de execução estabelecida;
+
+V - o cumprimento das demais obrigações decorrentes do contrato; e
+
+VI - a satisfação do público usuário.
+
+§ 1º Deve ser estabelecido, desde o início da prestação dos serviços, mecanismo de controle da utilização dos materiais empregados nos contratos, para efeito de acompanhamento da execução do objeto bem como para subsidiar a estimativa para as futuras contratações.
+
+§ 2º A conformidade do material a ser utilizado na execução dos serviços deverá ser verificada juntamente com o documento da contratada que contenha a relação detalhada destes, de acordo com o estabelecido no contrato, informando as respectivas quantidades e especificações técnicas, tais como marca, qualidade e forma de uso.
+
 
 > **Como já foi cobrado — Estratégia Concursos / 2026:** Quando for o caso, os instrumentos de controle utilizados no acompanhamento e na fiscalização da execução contratual deverão compreender, entre outros aspectos, a verificação dos resultados alcançados, dos recursos humanos empregados, da qualidade e quantidade dos recursos materiais utilizados e da satisfação do público usuário. **Gabarito:** Certo. **Justificativa:** Os instrumentos de controle medem resultados, recursos humanos, qualidade e quantidade dos materiais e a satisfação do público usuário.
 
@@ -1620,22 +2015,38 @@ O pregão é adotado sempre que o objeto tiver padrões de desempenho e qualidad
 
 **Art. 32 · Lei 14.133**
 
-Art. 32. A modalidade diálogo competitivo é restrita a contratações em que a Administração:
-  - I - vise a contratar objeto que envolva as seguintes condições:
-  - a) inovação tecnológica ou técnica;
-  - b) impossibilidade de o órgão ou entidade ter sua necessidade satisfeita sem a adaptação de soluções disponíveis no mercado; e
-  - c) impossibilidade de as especificações técnicas serem definidas com precisão suficiente pela Administração;
-  - II - verifique a necessidade de definir e identificar os meios e as alternativas que possam satisfazer suas necessidades, com destaque para os seguintes aspectos:
-  - a) a solução técnica mais adequada;
-  - b) os requisitos técnicos aptos a concretizar a solução já definida;
-  - c) a estrutura jurídica ou financeira do contrato;
-  - III - (VETADO).
-  - § 1º Na modalidade diálogo competitivo, serão observadas as seguintes disposições:
-  - I - a Administração apresentará, por ocasião da divulgação do edital em sítio eletrônico oficial, suas necessidades e as exigências já definidas e estabelecerá prazo mínimo de 25 (vinte e cinco) dias úteis para manifestação de interesse na participação da licitação;
-  - II - os critérios empregados para pré-seleção dos licitantes deverão ser previstos em edital, e serão admitidos todos os interessados que preencherem os requisitos objetivos estabelecidos;
-  - III - a divulgação de informações de modo discriminatório que possa implicar vantagem para algum licitante será vedada;
-  - IV - a Administração não poderá revelar a outros licitantes as soluções propostas ou as informações sigilosas comunicadas por um licitante sem o seu consentimento;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 32.** A modalidade ==diálogo competitivo== é restrita a contratações em que a Administração:
+
+I - vise a contratar objeto que envolva as seguintes condições:
+
+a) inovação tecnológica ou técnica;
+
+b) impossibilidade de o órgão ou entidade ter sua necessidade satisfeita sem a adaptação de soluções disponíveis no mercado; e
+
+c) impossibilidade de as especificações técnicas serem definidas com precisão suficiente pela Administração;
+
+II - verifique a necessidade de definir e identificar os meios e as alternativas que possam satisfazer suas necessidades, com destaque para os seguintes aspectos:
+
+a) a solução técnica mais adequada;
+
+b) os requisitos técnicos aptos a concretizar a solução já definida;
+
+c) a estrutura jurídica ou financeira do contrato;
+
+III - (VETADO).
+
+§ 1º Na modalidade ==diálogo competitivo==, serão observadas as seguintes disposições:
+
+I - a Administração apresentará, por ocasião da divulgação do edital em sítio eletrônico oficial, suas necessidades e as exigências já definidas e estabelecerá prazo mínimo de 25 (vinte e cinco) dias úteis para manifestação de interesse na participação da licitação;
+
+II - os critérios empregados para pré-seleção dos licitantes deverão ser previstos em edital, e serão admitidos todos os interessados que preencherem os requisitos objetivos estabelecidos;
+
+III - a divulgação de informações de modo discriminatório que possa implicar vantagem para algum licitante será vedada;
+
+IV - a Administração não poderá revelar a outros licitantes as soluções propostas ou as informações sigilosas comunicadas por um licitante sem o seu consentimento;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Durante a fase de diálogos, a administração pública não poderá revelar a outros licitantes as soluções propostas ou outras informações sigilosas comunicadas por um licitante sem o seu consentimento. **Gabarito:** Certo. **Justificativa:** No diálogo, as soluções e informações sigilosas de um licitante ficam protegidas dos demais, salvo consentimento de quem as comunicou.
 
@@ -1645,17 +2056,28 @@ Art. 32. A modalidade diálogo competitivo é restrita a contratações em que a
 
 **Art. 39 · Lei 14.133**
 
-Art. 39. O julgamento por maior retorno econômico, utilizado exclusivamente para a celebração de contrato de eficiência, considerará a maior economia para a Administração, e a remuneração deverá ser fixada em percentual que incidirá de forma proporcional à economia efetivamente obtida na execução do contrato.
-  - § 1º Nas licitações que adotarem o critério de julgamento de que trata o caput deste artigo, os licitantes apresentarão:
-  - I - proposta de trabalho, que deverá contemplar:
-  - a) as obras, os serviços ou os bens, com os respectivos prazos de realização ou fornecimento;
-  - b) a economia que se estima gerar, expressa em unidade de medida associada à obra, ao bem ou ao serviço e em unidade monetária;
-  - II - proposta de preço, que corresponderá a percentual sobre a economia que se estima gerar durante determinado período, expressa em unidade monetária.
-  - § 2º O edital de licitação deverá prever parâmetros objetivos de mensuração da economia gerada com a execução do contrato, que servirá de base de cálculo para a remuneração devida ao contratado.
-  - § 3º Para efeito de julgamento da proposta, o retorno econômico será o resultado da economia que se estima gerar com a execução da proposta de trabalho, deduzida a proposta de preço.
-  - § 4º Nos casos em que não for gerada a economia prevista no contrato de eficiência:
-  - I - a diferença entre a economia contratada e a efetivamente obtida será descontada da remuneração do contratado;
-  - II - se a diferença entre a economia contratada e a efetivamente obtida for superior ao limite máximo estabelecido no contrato, o contratado sujeitar-se-á, ainda, a outras sanções cabíveis. Seção IV Disposições Setoriais Subseção I Das Compras
+**Art. 39.** O julgamento por ==maior retorno econômico==, utilizado exclusivamente para a celebração de contrato de eficiência, considerará a maior economia para a Administração, e a remuneração deverá ser fixada em percentual que incidirá de forma proporcional à economia efetivamente obtida na execução do contrato.
+
+§ 1º Nas licitações que adotarem o critério de julgamento de que trata o caput deste artigo, os licitantes apresentarão:
+
+I - proposta de trabalho, que deverá contemplar:
+
+a) as obras, os serviços ou os bens, com os respectivos prazos de realização ou fornecimento;
+
+b) a economia que se estima gerar, expressa em unidade de medida associada à obra, ao bem ou ao serviço e em unidade monetária;
+
+II - proposta de preço, que corresponderá a percentual sobre a economia que se estima gerar durante determinado período, expressa em unidade monetária.
+
+§ 2º O edital de licitação deverá prever parâmetros objetivos de mensuração da economia gerada com a execução do contrato, que servirá de base de cálculo para a remuneração devida ao contratado.
+
+§ 3º Para efeito de julgamento da proposta, o retorno econômico será o resultado da economia que se estima gerar com a execução da proposta de trabalho, deduzida a proposta de preço.
+
+§ 4º Nos casos em que não for gerada a economia prevista no contrato de eficiência:
+
+I - a diferença entre a economia contratada e a efetivamente obtida será descontada da remuneração do contratado;
+
+II - se a diferença entre a economia contratada e a efetivamente obtida for superior ao limite máximo estabelecido no contrato, o contratado sujeitar-se-á, ainda, a outras sanções cabíveis. Seção IV Disposições Setoriais Subseção I Das Compras
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** No critério de julgamento por maior retorno econômico, aplicável aos contratos de eficiência, a remuneração do contratado será fixada em percentual que incidirá sobre a economia que efetivamente for gerada para a Administração Pública. **Gabarito:** Certo. **Justificativa:** No maior retorno econômico, a remuneração é percentual sobre a economia efetivamente obtida na execução do contrato de eficiência.
 
@@ -1665,8 +2087,10 @@ Art. 39. O julgamento por maior retorno econômico, utilizado exclusivamente par
 
 **Art. 29 · Lei 14.133**
 
-Art. 29. A concorrência e o pregão seguem o rito procedimental comum a que se refere o art. 17 desta Lei, adotando-se o pregão sempre que o objeto possuir padrões de desempenho e qualidade que possam ser objetivamente definidos pelo edital, por meio de especificações usuais de mercado.
-  - Parágrafo único. O pregão não se aplica às contratações de serviços técnicos especializados de natureza predominantemente intelectual e de obras e serviços de engenharia, exceto os serviços de engenharia de que trata a alínea “a” do inciso XXI do caput do art. 6º desta Lei.
+**Art. 29.** A concorrência e o ==pregão== seguem o rito procedimental comum a que se refere o art. 17 desta Lei, adotando-se o ==pregão== sempre que o objeto possuir padrões de desempenho e qualidade que possam ser objetivamente definidos pelo edital, por meio de especificações usuais de mercado.
+
+Parágrafo único. O ==pregão== não se aplica às contratações de serviços técnicos especializados de natureza predominantemente intelectual e de obras e serviços de engenharia, exceto os serviços de engenharia de que trata a alínea “a” do inciso XXI do caput do art. 6º desta Lei.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** O pregão é a modalidade de licitação obrigatória para a aquisição de bens e serviços comuns, cujo critério de julgamento poderá ser o menor preço ou o maior desconto, sendo vedada a sua aplicação para a contratação de serviços de engenharia, ainda que considerados comuns. **Gabarito:** Errado. **Justificativa:** O pregão alcança serviços comuns de engenharia; ficam fora obras, serviços especiais de engenharia e serviços intelectuais, logo a aplicação não é vedada.
 
@@ -1676,15 +2100,24 @@ Art. 29. A concorrência e o pregão seguem o rito procedimental comum a que se 
 
 **Art. 31 · Lei 14.133**
 
-Art. 31. O leilão poderá ser cometido a leiloeiro oficial ou a servidor designado pela autoridade competente da Administração, e regulamento deverá dispor sobre seus procedimentos operacionais.
-  - § 1º Se optar pela realização de leilão por intermédio de leiloeiro oficial, a Administração deverá selecioná-lo mediante credenciamento ou licitação na modalidade pregão e adotar o critério de julgamento de maior desconto para as comissões a serem cobradas, utilizados como parâmetro máximo os percentuais definidos na lei que regula a referida profissão e observados os valores dos bens a serem leiloados.
-  - § 2º O leilão será precedido da divulgação do edital em sítio eletrônico oficial, que conterá:
-  - I - a descrição do bem, com suas características, e, no caso de imóvel, sua situação e suas divisas, com remissão à matrícula e aos registros;
-  - II - o valor pelo qual o bem foi avaliado, o preço mínimo pelo qual poderá ser alienado, as condições de pagamento e, se for o caso, a comissão do leiloeiro designado;
-  - III - a indicação do lugar onde estiverem os móveis, os veículos e os semoventes;
-  - IV - o sítio da internet e o período em que ocorrerá o leilão, salvo se excepcionalmente for realizado sob a forma presencial por comprovada inviabilidade técnica ou desvantagem para a Administração, hipótese em que serão indicados o local, o dia e a hora de sua realização;
-  - V - a especificação de eventuais ônus, gravames ou pendências existentes sobre os bens a serem leiloados.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 31.** O leilão poderá ser cometido a leiloeiro oficial ou a servidor designado pela autoridade competente da Administração, e regulamento deverá dispor sobre seus procedimentos operacionais.
+
+§ 1º Se optar pela realização de leilão por intermédio de leiloeiro oficial, a Administração deverá selecioná-lo mediante credenciamento ou licitação na modalidade ==pregão== e adotar o critério de julgamento de ==maior desconto== para as comissões a serem cobradas, utilizados como parâmetro máximo os percentuais definidos na lei que regula a referida profissão e observados os valores dos bens a serem leiloados.
+
+§ 2º O leilão será precedido da divulgação do edital em sítio eletrônico oficial, que conterá:
+
+I - a descrição do bem, com suas características, e, no caso de imóvel, sua situação e suas divisas, com remissão à matrícula e aos registros;
+
+II - o valor pelo qual o bem foi avaliado, o preço mínimo pelo qual poderá ser alienado, as condições de pagamento e, se for o caso, a comissão do leiloeiro designado;
+
+III - a indicação do lugar onde estiverem os móveis, os veículos e os semoventes;
+
+IV - o sítio da internet e o período em que ocorrerá o leilão, salvo se excepcionalmente for realizado sob a forma presencial por comprovada inviabilidade técnica ou desvantagem para a Administração, hipótese em que serão indicados o local, o dia e a hora de sua realização;
+
+V - a especificação de eventuais ônus, gravames ou pendências existentes sobre os bens a serem leiloados.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A respeito das licitações, considerando o disposto na Lei nº 14.133/2021, julgue o item a seguir. Admite-se a utilização do pregão como modalidade licitatória voltada à seleção de leiloeiro oficial pela administração pública, devendo ser adotado o critério de julgamento de maior desconto para as comissões a serem cobradas. **Gabarito:** Certo. **Justificativa:** Para escolher leiloeiro oficial cabe licitação por pregão com o critério de maior desconto sobre as comissões.
 
@@ -1694,18 +2127,30 @@ Art. 31. O leilão poderá ser cometido a leiloeiro oficial ou a servidor design
 
 **Art. 6 · Lei 14.133**
 
-Art. 6º Para os fins desta Lei, consideram-se:
-  - I - órgão: unidade de atuação integrante da estrutura da Administração Pública;
-  - II - entidade: unidade de atuação dotada de personalidade jurídica;
-  - III - Administração Pública: administração direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios, inclusive as entidades com personalidade jurídica de direito privado sob controle do poder público e as fundações por ele instituídas ou mantidas;
-  - IV - Administração: órgão ou entidade por meio do qual a Administração Pública atua;
-  - V - agente público: indivíduo que, em virtude de eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, exerce mandato, cargo, emprego ou função em pessoa jurídica integrante da Administração Pública;
-  - VI - autoridade: agente público dotado de poder de decisão;
-  - VII - contratante: pessoa jurídica integrante da Administração Pública responsável pela contratação;
-  - VIII - contratado: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, signatária de contrato com a Administração;
-  - IX - licitante: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, que participa ou manifesta a intenção de participar de processo licitatório, sendo-lhe equiparável, para os fins desta Lei, o fornecedor ou o prestador de serviço que, em atendimento à solicitação da Administração, oferece proposta;
-  - X - compra: aquisição remunerada de bens para fornecimento de uma só vez ou parceladamente, considerada imediata aquela com prazo de entrega de até 30 (trinta) dias da ordem de fornecimento;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 6º** Para os fins desta Lei, consideram-se:
+
+I - órgão: unidade de atuação integrante da estrutura da Administração Pública;
+
+II - entidade: unidade de atuação dotada de personalidade jurídica;
+
+III - Administração Pública: administração direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios, inclusive as entidades com personalidade jurídica de direito privado sob controle do poder público e as fundações por ele instituídas ou mantidas;
+
+IV - Administração: órgão ou entidade por meio do qual a Administração Pública atua;
+
+V - agente público: indivíduo que, em virtude de eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, exerce mandato, cargo, emprego ou função em pessoa jurídica integrante da Administração Pública;
+
+VI - autoridade: agente público dotado de poder de decisão;
+
+VII - contratante: pessoa jurídica integrante da Administração Pública responsável pela contratação;
+
+VIII - contratado: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, signatária de contrato com a Administração;
+
+IX - licitante: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, que participa ou manifesta a intenção de participar de processo licitatório, sendo-lhe equiparável, para os fins desta Lei, o fornecedor ou o prestador de serviço que, em atendimento à solicitação da Administração, oferece proposta;
+
+X - compra: aquisição remunerada de bens para fornecimento de uma só vez ou parceladamente, considerada imediata aquela com prazo de entrega de até 30 (trinta) dias da ordem de fornecimento;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Nas licitações, é vedada a adoção do critério de maior retorno econômico para julgamento de propostas na modalidade licitatória concorrência. **Gabarito:** Errado. **Justificativa:** O maior retorno econômico é critério de julgamento admitido na concorrência (usado no contrato de eficiência), e não vedado.
 
@@ -1715,15 +2160,24 @@ Art. 6º Para os fins desta Lei, consideram-se:
 
 **Art. 36 · Lei 14.133**
 
-Art. 36. O julgamento por técnica e preço considerará a maior pontuação obtida a partir da ponderação, segundo fatores objetivos previstos no edital, das notas atribuídas aos aspectos de técnica e de preço da proposta.
-  - § 1º O critério de julgamento de que trata o caput deste artigo será escolhido quando estudo técnico preliminar demonstrar que a avaliação e a ponderação da qualidade técnica das propostas que superarem os requisitos mínimos estabelecidos no edital forem relevantes aos fins pretendidos pela Administração nas licitações para contratação de:
-  - I - serviços técnicos especializados de natureza predominantemente intelectual, caso em que o critério de julgamento de técnica e preço deverá ser preferencialmente empregado;
-  - II - serviços majoritariamente dependentes de tecnologia sofisticada e de domínio restrito, conforme atestado por autoridades técnicas de reconhecida qualificação;
-  - III - bens e serviços especiais de tecnologia da informação e de comunicação;
-  - IV - obras e serviços especiais de engenharia;
-  - V - objetos que admitam soluções específicas e alternativas e variações de execução, com repercussões significativas e concretamente mensuráveis sobre sua qualidade, produtividade, rendimento e durabilidade, quando essas soluções e variações puderem ser adotadas à livre escolha dos licitantes, conforme critérios objetivamente definidos no edital de licitação.
-  - § 2º No julgamento por técnica e preço, deverão ser avaliadas e ponderadas as propostas técnicas e, em seguida, as propostas de preço apresentadas pelos licitantes, na proporção máxima de 70% (setenta por cento) de valoração para a proposta técnica.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 36.** O julgamento por ==técnica e preço== considerará a maior pontuação obtida a partir da ponderação, segundo fatores objetivos previstos no edital, das notas atribuídas aos aspectos de técnica e de preço da proposta.
+
+§ 1º O critério de julgamento de que trata o caput deste artigo será escolhido quando estudo técnico preliminar demonstrar que a avaliação e a ponderação da qualidade técnica das propostas que superarem os requisitos mínimos estabelecidos no edital forem relevantes aos fins pretendidos pela Administração nas licitações para contratação de:
+
+I - serviços técnicos especializados de natureza predominantemente intelectual, caso em que o critério de julgamento de ==técnica e preço== deverá ser preferencialmente empregado;
+
+II - serviços majoritariamente dependentes de tecnologia sofisticada e de domínio restrito, conforme atestado por autoridades técnicas de reconhecida qualificação;
+
+III - bens e serviços especiais de tecnologia da informação e de comunicação;
+
+IV - obras e serviços especiais de engenharia;
+
+V - objetos que admitam soluções específicas e alternativas e variações de execução, com repercussões significativas e concretamente mensuráveis sobre sua qualidade, produtividade, rendimento e durabilidade, quando essas soluções e variações puderem ser adotadas à livre escolha dos licitantes, conforme critérios objetivamente definidos no edital de licitação.
+
+§ 2º No julgamento por ==técnica e preço==, deverão ser avaliadas e ponderadas as propostas técnicas e, em seguida, as propostas de preço apresentadas pelos licitantes, na proporção máxima de 70% (setenta por cento) de valoração para a proposta técnica.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** No que se refere a contratações e orçamento públicos, e à Lei n.º 14.133/2021, julgue o item a seguir. O julgamento por técnica e preço é compulsório em licitações que envolvam bens e serviços especiais de tecnologia da informação e comunicação. **Gabarito:** Errado. **Justificativa:** A técnica e preço é escolhida só se o ETP demonstrar a relevância da qualidade técnica; nunca é compulsória.
 
@@ -1731,26 +2185,41 @@ Art. 36. O julgamento por técnica e preço considerará a maior pontuação obt
 
 **Art. 28 · Lei 14.133**
 
-Art. 28. São modalidades de licitação:
-  - I - pregão;
-  - II - concorrência;
-  - III - concurso;
-  - IV - leilão;
-  - V - diálogo competitivo.
-  - § 1º Além das modalidades referidas no caput deste artigo, a Administração pode servir-se dos procedimentos auxiliares previstos no art. 78 desta Lei.
-  - § 2º É vedada a criação de outras modalidades de licitação ou, ainda, a combinação daquelas referidas no caput deste artigo.
+**Art. 28.** São modalidades de licitação:
+
+I - ==pregão==;
+
+II - concorrência;
+
+III - concurso;
+
+IV - leilão;
+
+V - ==diálogo competitivo==.
+
+§ 1º Além das modalidades referidas no caput deste artigo, a Administração pode servir-se dos procedimentos auxiliares previstos no art. 78 desta Lei.
+
+§ 2º É vedada a criação de outras modalidades de licitação ou, ainda, a combinação daquelas referidas no caput deste artigo.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** De acordo com a Lei n.º 14.133/2021, considera-se modalidade de licitação: I o pregão. II o credenciamento. III a concorrência. IV o diálogo competitivo. Estão certos apenas os itens: a) I e II. b) I e III. c) II e IV. d) I, III e IV. e) II, III e IV. - A) I e II. - B) I e III. - C) II e IV. - D) I, III e IV. - E) II, III e IV. **Gabarito:** D. **Justificativa:** São modalidades pregão, concorrência, concurso, leilão e diálogo competitivo; credenciamento é procedimento auxiliar, não modalidade.
 
 **Art. 33 · Lei 14.133**
 
-Art. 33. O julgamento das propostas será realizado de acordo com os seguintes critérios:
-  - I - menor preço;
-  - II - maior desconto;
-  - III - melhor técnica ou conteúdo artístico;
-  - IV - técnica e preço;
-  - V - maior lance, no caso de leilão;
-  - VI - maior retorno econômico.
+**Art. 33.** O julgamento das propostas será realizado de acordo com os seguintes critérios:
+
+I - menor preço;
+
+II - ==maior desconto==;
+
+III - melhor técnica ou conteúdo artístico;
+
+IV - ==técnica e preço==;
+
+V - ==maior lance==, no caso de leilão;
+
+VI - ==maior retorno econômico==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A respeito de processos licitatórios, julgue o item subsequente. Na modalidade leilão, destinada à alienação de bens públicos, o critério de julgamento utilizado para definir o vencedor é o de maior retorno econômico. **Gabarito:** Errado. **Justificativa:** No leilão vence o maior lance; o maior retorno econômico é critério do contrato de eficiência.
 
@@ -1805,10 +2274,14 @@ A IN 5/2017 permite ao órgão, em caso de multa devida pela contratada, reter a
 
 **Art. 66 · IN 5**
 
-Art. 66. O órgão ou entidade poderá ainda:
-  - I - nos casos de obrigação de pagamento de multa pela contratada, reter a garantia prestada a ser executada conforme legislação que rege a matéria; e
-  - II - nos casos em que houver necessidade de ressarcimento de prejuízos causados à Administração, nos termos do inciso IV do art. 80 da Lei n.º 8.666, de 1993, reter os eventuais créditos existentes em favor da contratada decorrentes do contrato.
-  - Parágrafo único. Se a multa for de valor superior ao valor da garantia prestada, além da perda desta, responderá a contratada pela sua diferença, a qual será descontada dos pagamentos eventualmente devidos pela Administração ou ainda, quando for o caso, cobrada judicialmente;
+**Art. 66.** O órgão ou entidade poderá ainda:
+
+I - nos casos de obrigação de pagamento de ==multa== pela contratada, reter a ==garantia prestada== a ser executada conforme legislação que rege a matéria; e
+
+II - nos casos em que houver necessidade de ressarcimento de prejuízos causados à Administração, nos termos do inciso IV do art. 80 da Lei n.º 8.666, de 1993, reter os eventuais créditos existentes em favor da contratada decorrentes do contrato.
+
+Parágrafo único. Se a ==multa== for de valor superior ao valor da ==garantia prestada==, além da perda desta, responderá a contratada pela sua ==diferença==, a qual será descontada dos pagamentos eventualmente devidos pela Administração ou ainda, quando for o caso, ==cobrada judicialmente==;
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Se a multa aplicada à contratada for de valor superior ao da garantia prestada, além da perda desta responderá a contratada pela diferença, que será descontada dos pagamentos eventualmente devidos pela Administração ou, quando for o caso, cobrada judicialmente. **Gabarito:** Certo. **Justificativa:** Multa maior que a garantia: perde a garantia e responde pela diferença, descontada dos pagamentos ou cobrada judicialmente.
 
@@ -1874,17 +2347,28 @@ Na fase de julgamento, serão desclassificadas as propostas com vícios insanáv
 
 **Art. 59 · Lei 14.133**
 
-Art. 59. Serão desclassificadas as propostas que:
-  - I - contiverem vícios insanáveis;
-  - II - não obedecerem às especificações técnicas pormenorizadas no edital;
-  - III - apresentarem preços inexequíveis ou permanecerem acima do orçamento estimado para a contratação;
-  - IV - não tiverem sua exequibilidade demonstrada, quando exigido pela Administração;
-  - V - apresentarem desconformidade com quaisquer outras exigências do edital, desde que insanável.
-  - § 1º A verificação da conformidade das propostas poderá ser feita exclusivamente em relação à proposta mais bem classificada.
-  - § 2º A Administração poderá realizar diligências para aferir a exequibilidade das propostas ou exigir dos licitantes que ela seja demonstrada, conforme disposto no inciso IV do caput deste artigo.
-  - § 3º No caso de obras e serviços de engenharia e arquitetura, para efeito de avaliação da exequibilidade e de sobrepreço, serão considerados o preço global, os quantitativos e os preços unitários tidos como relevantes, observado o critério de aceitabilidade de preços unitário e global a ser fixado no edital, conforme as especificidades do mercado correspondente.
-  - § 4º No caso de obras e serviços de engenharia, serão consideradas inexequíveis as propostas cujos valores forem inferiores a 75% (setenta e cinco por cento) do valor orçado pela Administração.
-  - § 5º Nas contratações de obras e serviços de engenharia, será exigida garantia adicional do licitante vencedor cuja proposta for inferior a 85% (oitenta e cinco por cento) do valor orçado pela Administração, equivalente à diferença entre este último e o valor da proposta, sem prejuízo das demais garantias exigíveis de acordo com esta Lei.
+**Art. 59.** Serão ==desclassificadas== as propostas que:
+
+I - contiverem vícios insanáveis;
+
+II - não obedecerem às especificações técnicas pormenorizadas no edital;
+
+III - apresentarem preços inexequíveis ou permanecerem acima do orçamento estimado para a contratação;
+
+IV - não tiverem sua exequibilidade demonstrada, quando exigido pela Administração;
+
+V - apresentarem desconformidade com quaisquer outras exigências do edital, desde que insanável.
+
+§ 1º A verificação da conformidade das propostas poderá ser feita exclusivamente em relação à proposta mais bem classificada.
+
+§ 2º A Administração poderá realizar diligências para aferir a exequibilidade das propostas ou exigir dos licitantes que ela seja demonstrada, conforme disposto no inciso IV do caput deste artigo.
+
+§ 3º No caso de obras e serviços de engenharia e arquitetura, para efeito de avaliação da exequibilidade e de sobrepreço, serão considerados o preço global, os quantitativos e os preços unitários tidos como relevantes, observado o critério de aceitabilidade de preços unitário e global a ser fixado no edital, conforme as especificidades do mercado correspondente.
+
+§ 4º No caso de obras e serviços de engenharia, serão consideradas inexequíveis as propostas cujos valores forem inferiores a 75% (setenta e cinco por cento) do valor orçado pela Administração.
+
+§ 5º Nas contratações de obras e serviços de engenharia, será exigida garantia adicional do licitante vencedor cuja proposta for inferior a 85% (oitenta e cinco por cento) do valor orçado pela Administração, equivalente à diferença entre este último e o valor da proposta, sem prejuízo das demais garantias exigíveis de acordo com esta Lei.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** No processo de julgamento de propostas de um certame licitatório regido pela Lei nº 14.133/2021, serão desclassificadas as propostas que: - A) apresentarem preços globais inferiores ao orçamento estimado pela administração. - B) contiverem vícios sanáveis que possam ser corrigidos no rito de saneamento. - C) apresentarem preços unitários superiores aos limites máximos fixados no edital da licitação. - D) forem enviadas com pequenos erros formais de digitação na planilha de custos. - E) ofertarem prazos de garantia técnica superiores ao mínimo exigido no convite. **Gabarito:** C. **Justificativa:** Desclassifica-se a proposta com preço inexequível ou acima do orçamento estimado; vício sanável ou falha formal não desclassifica.
 
@@ -1894,17 +2378,28 @@ Art. 59. Serão desclassificadas as propostas que:
 
 **Art. 60 · Lei 14.133**
 
-Art. 60. Em caso de empate entre duas ou mais propostas, serão utilizados os seguintes critérios de desempate, nesta ordem:
-  - I - disputa final, hipótese em que os licitantes empatados poderão apresentar nova proposta em ato contínuo à classificação;
-  - II - avaliação do desempenho contratual prévio dos licitantes, para a qual deverão preferencialmente ser utilizados registros cadastrais para efeito de atesto de cumprimento de obrigações previstos nesta Lei;
-  - III - desenvolvimento pelo licitante de ações de equidade entre homens e mulheres no ambiente de trabalho, conforme regulamento; (Vide Decreto nº 11.430, de 2023) Vigência
-  - IV - desenvolvimento pelo licitante de programa de integridade, conforme orientações dos órgãos de controle.
-  - § 1º Em igualdade de condições, se não houver desempate, será assegurada preferência, sucessivamente, aos bens e serviços produzidos ou prestados por:
-  - I - empresas estabelecidas no território do Estado ou do Distrito Federal do órgão ou entidade da Administração Pública estadual ou distrital licitante ou, no caso de licitação realizada por órgão ou entidade de Município, no território do Estado em que este se localize;
-  - II - empresas brasileiras;
-  - III - empresas que invistam em pesquisa e no desenvolvimento de tecnologia no País;
-  - IV - empresas que comprovem a prática de mitigação, nos termos da Lei nº 12.187, de 29 de dezembro de 2009.
-  - § 2º As regras previstas no caput deste artigo não prejudicarão a aplicação do disposto no art. 44 da Lei Complementar nº 123, de 14 de dezembro de 2006.
+**Art. 60.** Em caso de empate entre duas ou mais propostas, serão utilizados os seguintes critérios de ==desempate==, nesta ordem:
+
+I - disputa final, hipótese em que os licitantes empatados poderão apresentar nova proposta em ato contínuo à classificação;
+
+II - avaliação do desempenho contratual prévio dos licitantes, para a qual deverão preferencialmente ser utilizados registros cadastrais para efeito de atesto de cumprimento de obrigações previstos nesta Lei;
+
+III - desenvolvimento pelo licitante de ações de equidade entre homens e mulheres no ambiente de trabalho, conforme regulamento; (Vide Decreto nº 11.430, de 2023) Vigência
+
+IV - desenvolvimento pelo licitante de ==programa de integridade==, conforme orientações dos órgãos de controle.
+
+§ 1º Em igualdade de condições, se não houver ==desempate==, será assegurada preferência, sucessivamente, aos bens e serviços produzidos ou prestados por:
+
+I - empresas estabelecidas no território do Estado ou do Distrito Federal do órgão ou entidade da Administração Pública estadual ou distrital licitante ou, no caso de licitação realizada por órgão ou entidade de Município, no território do Estado em que este se localize;
+
+II - empresas brasileiras;
+
+III - empresas que invistam em pesquisa e no desenvolvimento de tecnologia no País;
+
+IV - empresas que comprovem a prática de mitigação, nos termos da Lei nº 12.187, de 29 de dezembro de 2009.
+
+§ 2º As regras previstas no caput deste artigo não prejudicarão a aplicação do disposto no art. 44 da Lei Complementar nº 123, de 14 de dezembro de 2006.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** No tocante ao rito de julgamento e regras de desempate estabelecidas pela Lei n.º 14.133/2021, assinale a opção correta. - A) Em caso de empate absoluto entre propostas, o desempate será resolvido obrigatoriamente por meio de sorteio público eletrônico imediato, sem critérios preferenciais. - B) O primeiro critério de desempate entre propostas válidas é a preferência para empresas que apresentem o menor quantitativo de acidentes de trabalho em sua história de execução. - C) Como critério de desempate de propostas, terá preferência a empresa que comprove o desenvolvimento de ações de equidade entre homens e mulheres no ambiente de trabalho. - D) As empresas sediadas em estados estrangeiros detêm preferência de desempate se o país de origem garantir o princípio de reciprocidade com o Brasil. - E) O investimento em pesquisa e desenvolvimento de tecnologia no país não é aceito como parâmetro **Gabarito:** C. **Justificativa:** Entre os critérios sucessivos de desempate está o desenvolvimento de ações de equidade entre homens e mulheres; não há sorteio nem acidentes de trabalho.
 
@@ -1914,19 +2409,32 @@ Art. 60. Em caso de empate entre duas ou mais propostas, serão utilizados os se
 
 **Art. 55 · Lei 14.133**
 
-Art. 55. Os prazos mínimos para apresentação de propostas e lances, contados a partir da data de divulgação do edital de licitação, são de:
-  - I - para aquisição de bens:
-  - a) 8 (oito) dias úteis, quando adotados os critérios de julgamento de menor preço ou de maior desconto;
-  - b) 15 (quinze) dias úteis, nas hipóteses não abrangidas pela alínea “a” deste inciso;
-  - II - no caso de serviços e obras:
-  - a) 10 (dez) dias úteis, quando adotados os critérios de julgamento de menor preço ou de maior desconto, no caso de serviços comuns e de obras e serviços comuns de engenharia;
-  - b) 25 (vinte e cinco) dias úteis, quando adotados os critérios de julgamento de menor preço ou de maior desconto, no caso de serviços especiais e de obras e serviços especiais de engenharia;
-  - c) 60 (sessenta) dias úteis, quando o regime de execução for de contratação integrada;
-  - d) 35 (trinta e cinco) dias úteis, quando o regime de execução for o de contratação semi-integrada ou nas hipóteses não abrangidas pelas alíneas “a”, “b” e “c” deste inciso;
-  - III - para licitação em que se adote o critério de julgamento de maior lance, 15 (quinze) dias úteis;
-  - IV - para licitação em que se adote o critério de julgamento de técnica e preço ou de melhor técnica ou conteúdo artístico, 35 (trinta e cinco) dias úteis. (Regulamento)
-  - § 1º Eventuais modificações no edital implicarão nova divulgação na mesma forma de sua divulgação inicial, além do cumprimento dos mesmos prazos dos atos e procedimentos originais, exceto quando a alteração não comprometer a formulação das propostas.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 55.** Os prazos mínimos para apresentação de propostas e lances, contados a partir da data de divulgação do edital de licitação, são de:
+
+I - para aquisição de bens:
+
+a) 8 (oito) dias úteis, quando adotados os critérios de julgamento de ==menor preço== ou de maior desconto;
+
+b) 15 (quinze) dias úteis, nas hipóteses não abrangidas pela alínea “a” deste inciso;
+
+II - no caso de serviços e obras:
+
+a) 10 (dez) dias úteis, quando adotados os critérios de julgamento de ==menor preço== ou de maior desconto, no caso de serviços comuns e de obras e serviços comuns de engenharia;
+
+b) 25 (vinte e cinco) dias úteis, quando adotados os critérios de julgamento de ==menor preço== ou de maior desconto, no caso de serviços especiais e de obras e serviços especiais de engenharia;
+
+c) 60 (sessenta) dias úteis, quando o regime de execução for de contratação integrada;
+
+d) 35 (trinta e cinco) dias úteis, quando o regime de execução for o de contratação semi-integrada ou nas hipóteses não abrangidas pelas alíneas “a”, “b” e “c” deste inciso;
+
+III - para licitação em que se adote o critério de julgamento de maior lance, 15 (quinze) dias úteis;
+
+IV - para licitação em que se adote o critério de julgamento de técnica e preço ou de melhor técnica ou conteúdo artístico, 35 (trinta e cinco) dias úteis. (Regulamento)
+
+§ 1º Eventuais modificações no edital implicarão nova divulgação na mesma forma de sua divulgação inicial, além do cumprimento dos mesmos prazos dos atos e procedimentos originais, exceto quando a alteração não comprometer a formulação das propostas.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Nas licitações que adotem a modalidade Pregão para aquisição de bens comuns, o prazo mínimo para apresentação de propostas é de 8 (oito) dias úteis, contados da publicação do edital. **Gabarito:** Certo. **Justificativa:** No pregão de bens comuns julgado por menor preço ou maior desconto, o prazo mínimo para propostas é de 8 dias úteis da divulgação do edital.
 
@@ -1936,15 +2444,24 @@ Art. 55. Os prazos mínimos para apresentação de propostas e lances, contados 
 
 **Art. 71 · Lei 14.133**
 
-Art. 71. Encerradas as fases de julgamento e habilitação, e exauridos os recursos administrativos, o processo licitatório será encaminhado à autoridade superior, que poderá:
-  - I - determinar o retorno dos autos para saneamento de irregularidades;
-  - II - revogar a licitação por motivo de conveniência e oportunidade;
-  - III - proceder à anulação da licitação, de ofício ou mediante provocação de terceiros, sempre que presente ilegalidade insanável;
-  - IV - adjudicar o objeto e homologar a licitação.
-  - § 1º Ao pronunciar a nulidade, a autoridade indicará expressamente os atos com vícios insanáveis, tornando sem efeito todos os subsequentes que deles dependam, e dará ensejo à apuração de responsabilidade de quem lhes tenha dado causa.
-  - § 2º O motivo determinante para a revogação do processo licitatório deverá ser resultante de fato superveniente devidamente comprovado.
-  - § 3º Nos casos de anulação e revogação, deverá ser assegurada a prévia manifestação dos interessados.
-  - § 4º O disposto neste artigo será aplicado, no que couber, à contratação direta e aos procedimentos auxiliares da licitação.
+**Art. 71.** Encerradas as fases de julgamento e habilitação, e exauridos os recursos administrativos, o processo licitatório será encaminhado à autoridade superior, que poderá:
+
+I - determinar o retorno dos autos para ==saneamento== de irregularidades;
+
+II - revogar a licitação por motivo de conveniência e oportunidade;
+
+III - proceder à anulação da licitação, de ofício ou mediante provocação de terceiros, sempre que presente ilegalidade insanável;
+
+IV - adjudicar o objeto e homologar a licitação.
+
+§ 1º Ao pronunciar a nulidade, a autoridade indicará expressamente os atos com vícios insanáveis, tornando sem efeito todos os subsequentes que deles dependam, e dará ensejo à apuração de responsabilidade de quem lhes tenha dado causa.
+
+§ 2º O motivo determinante para a revogação do processo licitatório deverá ser resultante de fato superveniente devidamente comprovado.
+
+§ 3º Nos casos de anulação e revogação, deverá ser assegurada a prévia manifestação dos interessados.
+
+§ 4º O disposto neste artigo será aplicado, no que couber, à contratação direta e aos procedimentos auxiliares da licitação.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Considerando as fases de encerramento do processo licitatório na Lei nº 14.133/2021, assinale a opção correta. - A) Encerradas as fases de julgamento e habilitação, e exauridos os recursos administrativos, o processo licitatório será encaminhado à autoridade superior, a qual deve, obrigatoriamente, homologar o certame. - B) A adjudicação do objeto ao licitante vencedor antecede e é ato juridicamente independente da homologação do certame pela autoridade competente. - C) Diante de irregularidade insanável identificada no certame, a autoridade superior deverá anular a licitação, operando a decisão efeitos retroativos. - D) A revogação do processo licitatório por motivo de conveniência e oportunidade dispensa a comprovação de fato superveniente, bastando a motivação discricionária da chefia do órgão. - E) O ato de homologação do certame transfere de forma imediata e automática todos os risc **Gabarito:** C. **Justificativa:** Presente ilegalidade insanável, a autoridade superior anula a licitação e torna sem efeito os atos dependentes; homologar é só uma das opções.
 
@@ -1954,15 +2471,24 @@ Art. 71. Encerradas as fases de julgamento e habilitação, e exauridos os recur
 
 **Art. 67 · Lei 14.133**
 
-Art. 67. A documentação relativa à qualificação técnico-profissional e técnico-operacional será restrita a:
-  - I - apresentação de profissional, devidamente registrado no conselho profissional competente, quando for o caso, detentor de atestado de responsabilidade técnica por execução de obra ou serviço de características semelhantes, para fins de contratação;
-  - II - certidões ou atestados, regularmente emitidos pelo conselho profissional competente, quando for o caso, que demonstrem capacidade operacional na execução de serviços similares de complexidade tecnológica e operacional equivalente ou superior, bem como documentos comprobatórios emitidos na forma do § 3º do art. 88 desta Lei;
-  - III - indicação do pessoal técnico, das instalações e do aparelhamento adequados e disponíveis para a realização do objeto da licitação, bem como da qualificação de cada membro da equipe técnica que se responsabilizará pelos trabalhos;
-  - IV - prova do atendimento de requisitos previstos em lei especial, quando for o caso;
-  - V - registro ou inscrição na entidade profissional competente, quando for o caso;
-  - VI - declaração de que o licitante tomou conhecimento de todas as informações e das condições locais para o cumprimento das obrigações objeto da licitação.
-  - § 1º A exigência de atestados será restrita às parcelas de maior relevância ou valor significativo do objeto da licitação, assim consideradas as que tenham valor individual igual ou superior a 4% (quatro por cento) do valor total estimado da contratação.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 67.** A documentação relativa à qualificação técnico-profissional e técnico-operacional será restrita a:
+
+I - apresentação de profissional, devidamente registrado no conselho profissional competente, quando for o caso, detentor de atestado de responsabilidade técnica por execução de obra ou serviço de características semelhantes, para fins de contratação;
+
+II - certidões ou ==atestados==, regularmente emitidos pelo conselho profissional competente, quando for o caso, que demonstrem capacidade operacional na execução de serviços similares de complexidade tecnológica e operacional equivalente ou superior, bem como documentos comprobatórios emitidos na forma do § 3º do art. 88 desta Lei;
+
+III - indicação do pessoal técnico, das instalações e do aparelhamento adequados e disponíveis para a realização do objeto da licitação, bem como da qualificação de cada membro da equipe técnica que se responsabilizará pelos trabalhos;
+
+IV - prova do atendimento de requisitos previstos em lei especial, quando for o caso;
+
+V - registro ou inscrição na entidade profissional competente, quando for o caso;
+
+VI - declaração de que o licitante tomou conhecimento de todas as informações e das condições locais para o cumprimento das obrigações objeto da licitação.
+
+§ 1º A exigência de ==atestados== será restrita às parcelas de maior relevância ou valor significativo do objeto da licitação, assim consideradas as que tenham valor individual igual ou superior a 4% (quatro por cento) do valor total estimado da contratação.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A exigência de atestados de capacidade técnico-profissional e técnico-operacional será restrita às parcelas de maior relevância técnica e de valor significativo do objeto da licitação, assim definidas no edital. **Gabarito:** Errado. **Justificativa:** A exigência de atestados fica restrita às parcelas de maior relevância ou valor significativo, e não às duas juntas.
 
@@ -1970,16 +2496,26 @@ Art. 67. A documentação relativa à qualificação técnico-profissional e té
 
 **Art. 56 · Lei 14.133**
 
-Art. 56. O modo de disputa poderá ser, isolada ou conjuntamente:
-  - I - aberto, hipótese em que os licitantes apresentarão suas propostas por meio de lances públicos e sucessivos, crescentes ou decrescentes;
-  - II - fechado, hipótese em que as propostas permanecerão em sigilo até a data e hora designadas para sua divulgação.
-  - § 1º A utilização isolada do modo de disputa fechado será vedada quando adotados os critérios de julgamento de menor preço ou de maior desconto.
-  - § 2º A utilização do modo de disputa aberto será vedada quando adotado o critério de julgamento de técnica e preço.
-  - § 3º Serão considerados intermediários os lances:
-  - I - iguais ou inferiores ao maior já ofertado, quando adotado o critério de julgamento de maior lance;
-  - II - iguais ou superiores ao menor já ofertado, quando adotados os demais critérios de julgamento.
-  - § 4º Após a definição da melhor proposta, se a diferença em relação à proposta classificada em segundo lugar for de pelo menos 5% (cinco por cento), a Administração poderá admitir o reinício da disputa aberta, nos termos estabelecidos no instrumento convocatório, para a definição das demais colocações.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 56.** O modo de disputa poderá ser, isolada ou conjuntamente:
+
+I - aberto, hipótese em que os licitantes apresentarão suas propostas por meio de lances públicos e sucessivos, crescentes ou decrescentes;
+
+II - fechado, hipótese em que as propostas permanecerão em sigilo até a data e hora designadas para sua divulgação.
+
+§ 1º A utilização isolada do ==modo de disputa fechado== será vedada quando adotados os critérios de julgamento de ==menor preço== ou de maior desconto.
+
+§ 2º A utilização do modo de disputa aberto será vedada quando adotado o critério de julgamento de técnica e preço.
+
+§ 3º Serão considerados intermediários os lances:
+
+I - iguais ou inferiores ao maior já ofertado, quando adotado o critério de julgamento de maior lance;
+
+II - iguais ou superiores ao menor já ofertado, quando adotados os demais critérios de julgamento.
+
+§ 4º Após a definição da melhor proposta, se a diferença em relação à proposta classificada em segundo lugar for de pelo menos 5% (cinco por cento), a Administração poderá admitir o reinício da disputa aberta, nos termos estabelecidos no instrumento convocatório, para a definição das demais colocações.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A Controladoria-Geral de um município instaurou auditoria sobre dois processos licitatórios conduzidos por determinada secretaria municipal. O primeiro processo foi realizado na modalidade pregão com critério de julgamento de menor preço, tendo sido adotado exclusivamente o modo de disputa fechado. O segundo processo foi realizado na modalidade concorrência com critério de julgamento de técnica e preço, tendo sido adotado o modo de disputa aberto. Em ambos os processos, os editais foram publicados apenas no Diário Oficial do município, sem divulgação no Portal Nacional de Contratações Públicas (PNCP), sob a alegação de que esta seria facultativa para os municípios. - A) O primeiro processo é irregular porque o modo de disputa fechado isolado é vedado quando o critério é o de menor preço; o segundo também é irregular porque o modo aberto é vedado quando o critério é o de técnica e preço;  **Gabarito:** A. **Justificativa:** O modo fechado isolado é vedado em menor preço, o aberto é vedado em técnica e preço e a divulgação no PNCP é obrigatória.
 
@@ -1989,11 +2525,16 @@ Art. 56. O modo de disputa poderá ser, isolada ou conjuntamente:
 
 **Art. 58 · Lei 14.133**
 
-Art. 58. Poderá ser exigida, no momento da apresentação da proposta, a comprovação do recolhimento de quantia a título de garantia de proposta, como requisito de pré-habilitação.
-  - § 1º A garantia de proposta não poderá ser superior a 1% (um por cento) do valor estimado para a contratação.
-  - § 2º A garantia de proposta será devolvida aos licitantes no prazo de 10 (dez) dias úteis, contado da assinatura do contrato ou da data em que for declarada fracassada a licitação.
-  - § 3º Implicará execução do valor integral da garantia de proposta a recusa em assinar o contrato ou a não apresentação dos documentos para a contratação.
-  - § 4º A garantia de proposta poderá ser prestada nas modalidades de que trata o § 1º do art. 96 desta Lei.
+**Art. 58.** Poderá ser exigida, no momento da apresentação da proposta, a comprovação do recolhimento de quantia a título de ==garantia de proposta==, como requisito de pré-habilitação.
+
+§ 1º A ==garantia de proposta== não poderá ser superior a 1% (um por cento) do valor estimado para a contratação.
+
+§ 2º A ==garantia de proposta== será devolvida aos licitantes no prazo de 10 (dez) dias úteis, contado da assinatura do contrato ou da data em que for declarada fracassada a licitação.
+
+§ 3º Implicará execução do valor integral da ==garantia de proposta== a recusa em assinar o contrato ou a não apresentação dos documentos para a contratação.
+
+§ 4º A ==garantia de proposta== poderá ser prestada nas modalidades de que trata o § 1º do art. 96 desta Lei.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Nas licitações em que for exigida garantia de proposta, este encargo deverá ser devolvido ou liberado aos licitantes desclassificados no prazo máximo de 10 (dez) dias úteis da homologação do certame. **Gabarito:** Errado. **Justificativa:** A garantia de proposta é devolvida em 10 dias úteis contados da assinatura do contrato ou da declaração de licitação fracassada, e não da homologação.
 
@@ -2003,11 +2544,16 @@ Art. 58. Poderá ser exigida, no momento da apresentação da proposta, a compro
 
 **Art. 64 · Lei 14.133**
 
-Art. 64. Após a entrega dos documentos para habilitação, não será permitida a substituição ou a apresentação de novos documentos, salvo em sede de diligência, para:
-  - I - complementação de informações acerca dos documentos já apresentados pelos licitantes e desde que necessária para apurar fatos existentes à época da abertura do certame;
-  - II - atualização de documentos cuja validade tenha expirado após a data de recebimento das propostas.
-  - § 1º Na análise dos documentos de habilitação, a comissão de licitação poderá sanar erros ou falhas que não alterem a substância dos documentos e sua validade jurídica, mediante despacho fundamentado registrado e acessível a todos, atribuindo- lhes eficácia para fins de habilitação e classificação.
-  - § 2º Quando a fase de habilitação anteceder a de julgamento e já tiver sido encerrada, não caberá exclusão de licitante por motivo relacionado à habilitação, salvo em razão de fatos supervenientes ou só conhecidos após o julgamento.
+**Art. 64.** Após a entrega dos documentos para habilitação, não será permitida a substituição ou a apresentação de novos documentos, salvo em sede de diligência, para:
+
+I - complementação de informações acerca dos documentos já apresentados pelos licitantes e desde que necessária para apurar fatos existentes à época da abertura do certame;
+
+II - atualização de documentos cuja validade tenha expirado após a data de recebimento das propostas.
+
+§ 1º Na análise dos documentos de habilitação, a comissão de licitação poderá sanar erros ou falhas que não alterem a substância dos documentos e sua validade jurídica, mediante despacho fundamentado registrado e acessível a todos, atribuindo- lhes eficácia para fins de habilitação e classificação.
+
+§ 2º Quando a fase de habilitação anteceder a de julgamento e já tiver sido encerrada, não caberá exclusão de licitante por motivo relacionado à habilitação, salvo em razão de fatos supervenientes ou só conhecidos após o julgamento.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** O agente de contratação poderá, de ofício ou mediante provocação, sanear erros formais que não alterem a substância da proposta ou da qualificação, sendo vedada a inclusão de documento que devesse constar originalmente do processo. **Gabarito:** Certo. **Justificativa:** O saneamento corrige falhas formais que não alteram a substância, mas não permite incluir documento que devesse constar originalmente do processo.
 
@@ -2081,14 +2627,22 @@ A contratação direta compreende a inexigibilidade e a dispensa e exige process
 
 **Art. 75 · Lei 14.133**
 
-Art. 75. É dispensável a licitação:
-  - I - para contratação que envolva valores inferiores a R$ 100.000,00 (cem mil reais), no caso de obras e serviços de engenharia ou de serviços de manutenção de veículos automotores; (Vide Decreto nº 10.922, de 2021) (Vigência) (Vide Decreto nº 11.317, de 2022) Vigência (Vide Decreto nº 11.871, de 2023) Vigência (Vide Decreto nº 12.343, de 2024) Vigência (Vide Decreto nº 12.807, de 2025) Vigência (Vide Decreto nº 12.807/2025 — ATUALIZAÇÃO: valor reajustado em 4,41% (IPCA-E) a partir de 1º/1/2026: R$ 130.984,20 para obras e serviços de engenharia ou de manutenção de veículos automotores. Fonte secundária, conferir no DOU.)
-  - II - para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras; (Vide Decreto nº 10.922, de 2021) (Vigência) (Vide Decreto nº 11.317, de 2022) Vigência (Vide Decreto nº 11.871, de 2023) Vigência (Vide Decreto nº 12.343, de 2024) Vigência (Vide Decreto nº 12.807, de 2025) Vigência (Vide Decreto nº 12.807/2025 — ATUALIZAÇÃO: valor reajustado em 4,41% (IPCA-E) a partir de 1º/1/2026: R$ 65.492,11 para compras e serviços em geral. Fonte secundária, conferir no DOU.)
-  - III - para contratação que mantenha todas as condições definidas em edital de licitação realizada há menos de 1 (um) ano, quando se verificar que naquela licitação:
-  - a) não surgiram licitantes interessados ou não foram apresentadas propostas válidas;
-  - b) as propostas apresentadas consignaram preços manifestamente superiores aos praticados no mercado ou incompatíveis com os fixados pelos órgãos oficiais competentes;
-  - IV - para contratação que tenha por objeto:
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 75.** É dispensável a licitação:
+
+I - para contratação que envolva valores inferiores a R$ 100.000,00 (cem mil reais), no caso de obras e serviços de engenharia ou de serviços de manutenção de veículos automotores; (Vide Decreto nº 10.922, de 2021) (Vigência) (Vide Decreto nº 11.317, de 2022) Vigência (Vide Decreto nº 11.871, de 2023) Vigência (Vide Decreto nº 12.343, de 2024) Vigência (Vide Decreto nº 12.807, de 2025) Vigência (Vide Decreto nº 12.807/2025 — ATUALIZAÇÃO: valor reajustado em 4,41% (IPCA-E) a partir de 1º/1/2026: R$ 130.984,20 para obras e serviços de engenharia ou de manutenção de veículos automotores. Fonte secundária, conferir no DOU.)
+
+II - para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras; (Vide Decreto nº 10.922, de 2021) (Vigência) (Vide Decreto nº 11.317, de 2022) Vigência (Vide Decreto nº 11.871, de 2023) Vigência (Vide Decreto nº 12.343, de 2024) Vigência (Vide Decreto nº 12.807, de 2025) Vigência (Vide Decreto nº 12.807/2025 — ATUALIZAÇÃO: valor reajustado em 4,41% (IPCA-E) a partir de 1º/1/2026: R$ 65.492,11 para compras e serviços em geral. Fonte secundária, conferir no DOU.)
+
+III - para contratação que mantenha todas as condições definidas em edital de licitação realizada há menos de 1 (um) ano, quando se verificar que naquela licitação:
+
+a) não surgiram licitantes interessados ou não foram apresentadas propostas válidas;
+
+b) as propostas apresentadas consignaram preços manifestamente superiores aos praticados no mercado ou incompatíveis com os fixados pelos órgãos oficiais competentes;
+
+IV - para contratação que tenha por objeto:
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Admite-se a contratação direta por dispensa de licitação para a aquisição de insumos de saúde em casos de emergência sanitária de interesse nacional declarada pela autoridade federal competente. **Gabarito:** Certo. **Justificativa:** A dispensa por emergência ou calamidade alcança os bens necessários ao atendimento da situação emergencial, pelo prazo máximo de um ano.
 
@@ -2098,21 +2652,36 @@ Art. 75. É dispensável a licitação:
 
 **Art. 74 · Lei 14.133**
 
-Art. 74. É inexigível a licitação quando inviável a competição, em especial nos casos de:
-  - I - aquisição de materiais, de equipamentos ou de gêneros ou contratação de serviços que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos;
-  - II - contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública;
-  - III - contratação dos seguintes serviços técnicos especializados de natureza predominantemente intelectual com profissionais ou empresas de notória especialização, vedada a inexigibilidade para serviços de publicidade e divulgação:
-  - a) estudos técnicos, planejamentos, projetos básicos ou projetos executivos;
-  - b) pareceres, perícias e avaliações em geral;
-  - c) assessorias ou consultorias técnicas e auditorias financeiras ou tributárias;
-  - d) fiscalização, supervisão ou gerenciamento de obras ou serviços;
-  - e) patrocínio ou defesa de causas judiciais ou administrativas;
-  - f) treinamento e aperfeiçoamento de pessoal;
-  - g) restauração de obras de arte e de bens de valor histórico;
-  - h) controles de qualidade e tecnológico, análises, testes e ensaios de campo e laboratoriais, instrumentação e monitoramento de parâmetros específicos de obras e do meio ambiente e demais serviços de engenharia que se enquadrem no disposto neste inciso;
-  - IV - objetos que devam ou possam ser contratados por meio de credenciamento;
-  - V - aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 74.** É inexigível a licitação quando inviável a competição, em especial nos casos de:
+
+I - aquisição de materiais, de equipamentos ou de gêneros ou contratação de serviços que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos;
+
+II - contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela ==crítica especializada== ou pela opinião pública;
+
+III - contratação dos seguintes serviços técnicos especializados de natureza predominantemente intelectual com profissionais ou empresas de ==notória especialização==, vedada a ==inexigibilidade== para serviços de ==publicidade e divulgação==:
+
+a) estudos técnicos, planejamentos, projetos básicos ou projetos executivos;
+
+b) pareceres, perícias e avaliações em geral;
+
+c) assessorias ou consultorias técnicas e auditorias financeiras ou tributárias;
+
+d) fiscalização, supervisão ou gerenciamento de obras ou serviços;
+
+e) patrocínio ou defesa de causas judiciais ou administrativas;
+
+f) treinamento e aperfeiçoamento de pessoal;
+
+g) restauração de obras de arte e de bens de valor histórico;
+
+h) controles de qualidade e tecnológico, análises, testes e ensaios de campo e laboratoriais, instrumentação e monitoramento de parâmetros específicos de obras e do meio ambiente e demais serviços de engenharia que se enquadrem no disposto neste inciso;
+
+IV - objetos que devam ou possam ser contratados por meio de credenciamento;
+
+V - aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** O credenciamento é hipótese em que a licitação é dispensável, devendo a Administração estabelecer tabelas de preços de forma uniforme, garantindo-se a livre escolha do prestador pelo usuário do serviço, quando for o caso. **Gabarito:** Errado. **Justificativa:** O credenciamento fundamenta contratação direta por inexigibilidade, e não por dispensa de licitação.
 
@@ -2120,14 +2689,22 @@ Art. 74. É inexigível a licitação quando inviável a competição, em especi
 
 **Art. 90 · Lei 14.133**
 
-Art. 90. A Administração convocará regularmente o licitante vencedor para assinar o termo de contrato ou para aceitar ou retirar o instrumento equivalente, dentro do prazo e nas condições estabelecidas no edital de licitação, sob pena de decair o direito à contratação, sem prejuízo das sanções previstas nesta Lei.
-  - § 1º O prazo de convocação poderá ser prorrogado 1 (uma) vez, por igual período, mediante solicitação da parte durante seu transcurso, devidamente justificada, e desde que o motivo apresentado seja aceito pela Administração.
-  - § 2º Será facultado à Administração, quando o convocado não assinar o termo de contrato ou não aceitar ou não retirar o instrumento equivalente no prazo e nas condições estabelecidas, convocar os licitantes remanescentes, na ordem de classificação, para a celebração do contrato nas condições propostas pelo licitante vencedor.
-  - § 3º Decorrido o prazo de validade da proposta indicado no edital sem convocação para a contratação, ficarão os licitantes liberados dos compromissos assumidos.
-  - § 4º Na hipótese de nenhum dos licitantes aceitar a contratação nos termos do § 2º deste artigo, a Administração, observados o valor estimado e sua eventual atualização nos termos do edital, poderá:
-  - I - convocar os licitantes remanescentes para negociação, na ordem de classificação, com vistas à obtenção de preço melhor, mesmo que acima do preço do adjudicatário;
-  - II - adjudicar e celebrar o contrato nas condições ofertadas pelos licitantes remanescentes, atendida a ordem classificatória, quando frustrada a negociação de melhor condição.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 90.** A Administração convocará regularmente o licitante vencedor para assinar o termo de contrato ou para aceitar ou retirar o instrumento equivalente, dentro do prazo e nas condições estabelecidas no edital de licitação, sob pena de decair o direito à contratação, sem prejuízo das sanções previstas nesta Lei.
+
+§ 1º O prazo de convocação poderá ser prorrogado 1 (uma) vez, por igual período, mediante solicitação da parte durante seu transcurso, devidamente justificada, e desde que o motivo apresentado seja aceito pela Administração.
+
+§ 2º Será facultado à Administração, quando o convocado não assinar o termo de contrato ou não aceitar ou não retirar o instrumento equivalente no prazo e nas condições estabelecidas, convocar os licitantes remanescentes, na ordem de classificação, para a celebração do contrato nas condições propostas pelo licitante vencedor.
+
+§ 3º Decorrido o prazo de validade da proposta indicado no edital sem convocação para a contratação, ficarão os licitantes liberados dos compromissos assumidos.
+
+§ 4º Na hipótese de nenhum dos licitantes aceitar a contratação nos termos do § 2º deste artigo, a Administração, observados o valor estimado e sua eventual atualização nos termos do edital, poderá:
+
+I - convocar os licitantes remanescentes para negociação, na ordem de classificação, com vistas à obtenção de preço melhor, mesmo que acima do preço do adjudicatário;
+
+II - adjudicar e celebrar o contrato nas condições ofertadas pelos licitantes remanescentes, atendida a ordem classificatória, quando frustrada a negociação de melhor condição.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Na contratação direta de remanescente de obra, serviço ou fornecimento em consequência de rescisão contratual, a Administração Pública é obrigada a contratar o licitante remanescente seguindo a ordem de classificação, desde que este aceite o contrato nas mesmas condições propostas pelo primeiro classificado, inclusive quanto aos preços. **Gabarito:** Errado. **Justificativa:** Convocar os licitantes remanescentes é faculdade da Administração, e não obrigação; segue a ordem de classificação, nas condições do vencedor.
 
@@ -2135,16 +2712,26 @@ Art. 90. A Administração convocará regularmente o licitante vencedor para ass
 
 **Art. 72 · Lei 14.133**
 
-Art. 72. O processo de contratação direta, que compreende os casos de inexigibilidade e de dispensa de licitação, deverá ser instruído com os seguintes documentos:
-  - I - documento de formalização de demanda e, se for o caso, estudo técnico preliminar, análise de riscos, termo de referência, projeto básico ou projeto executivo;
-  - II - estimativa de despesa, que deverá ser calculada na forma estabelecida no art. 23 desta Lei;
-  - III - parecer jurídico e pareceres técnicos, se for o caso, que demonstrem o atendimento dos requisitos exigidos;
-  - IV - demonstração da compatibilidade da previsão de recursos orçamentários com o compromisso a ser assumido;
-  - V - comprovação de que o contratado preenche os requisitos de habilitação e qualificação mínima necessária;
-  - VI - razão da escolha do contratado;
-  - VII - justificativa de preço;
-  - VIII - autorização da autoridade competente.
-  - Parágrafo único. O ato que autoriza a contratação direta ou o extrato decorrente do contrato deverá ser divulgado e mantido à disposição do público em sítio eletrônico oficial.
+**Art. 72.** O processo de contratação direta, que compreende os casos de ==inexigibilidade== e de ==dispensa de licitação==, deverá ser instruído com os seguintes documentos:
+
+I - documento de formalização de demanda e, se for o caso, estudo técnico preliminar, análise de riscos, termo de referência, projeto básico ou projeto executivo;
+
+II - estimativa de despesa, que deverá ser calculada na forma estabelecida no art. 23 desta Lei;
+
+III - parecer jurídico e pareceres técnicos, se for o caso, que demonstrem o atendimento dos requisitos exigidos;
+
+IV - demonstração da compatibilidade da previsão de recursos orçamentários com o compromisso a ser assumido;
+
+V - comprovação de que o contratado preenche os requisitos de habilitação e qualificação mínima necessária;
+
+VI - razão da escolha do contratado;
+
+VII - justificativa de preço;
+
+VIII - autorização da autoridade competente.
+
+Parágrafo único. O ato que autoriza a contratação direta ou o extrato decorrente do contrato deverá ser divulgado e mantido à disposição do público em sítio eletrônico oficial.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item a seguir, referente às contratações diretas por dispensa de licitação conforme a Nova Lei de Licitações. A dispensa de licitação em razão de emergência ou calamidade pública afasta a necessidade de instauração de processo administrativo de contratação direta, permitindo a contratação imediata e informal de prestadores por simples troca de e-mails de autorização. **Gabarito:** Errado. **Justificativa:** A emergência não afasta o processo de contratação direta, instruído com documentos como parecer jurídico e autorização da autoridade.
 
@@ -2213,19 +2800,32 @@ O contrato deve conter as cláusulas necessárias do art. 92, como objeto, vincu
 
 **Art. 165 · Lei 14.133**
 
-Art. 165. Dos atos da Administração decorrentes da aplicação desta Lei cabem:
-  - I - recurso, no prazo de 3 (três) dias úteis, contado da data de intimação ou de lavratura da ata, em face de:
-  - a) ato que defira ou indefira pedido de pré-qualificação de interessado ou de inscrição em registro cadastral, sua alteração ou cancelamento;
-  - b) julgamento das propostas;
-  - c) ato de habilitação ou inabilitação de licitante;
-  - d) anulação ou revogação da licitação;
-  - e) extinção do contrato, quando determinada por ato unilateral e escrito da Administração;
-  - II - pedido de reconsideração, no prazo de 3 (três) dias úteis, contado da data de intimação, relativamente a ato do qual não caiba recurso hierárquico.
-  - § 1º Quanto ao recurso apresentado em virtude do disposto nas alíneas “b” e “c” do inciso I do caput deste artigo, serão observadas as seguintes disposições:
-  - I - a intenção de recorrer deverá ser manifestada imediatamente, sob pena de preclusão, e o prazo para apresentação das razões recursais previsto no inciso I do caput deste artigo será iniciado na data de intimação ou de lavratura da ata de habilitação ou inabilitação ou, na hipótese de adoção da inversão de fases prevista no § 1º do art. 17 desta Lei, da ata de julgamento;
-  - II - a apreciação dar-se-á em fase única.
-  - § 2º O recurso de que trata o inciso I do caput deste artigo será dirigido à autoridade que tiver editado o ato ou proferido a decisão recorrida, que, se não reconsiderar o ato ou a decisão no prazo de 3 (três) dias úteis, encaminhará o recurso com a sua motivação à autoridade superior, a qual deverá proferir sua decisão no prazo máximo de 10 (dez) dias úteis, contado do recebimento dos autos.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 165.** Dos atos da Administração decorrentes da aplicação desta Lei cabem:
+
+I - recurso, no prazo de 3 (três) dias úteis, contado da data de intimação ou de lavratura da ata, em face de:
+
+a) ato que defira ou indefira pedido de pré-qualificação de interessado ou de inscrição em registro cadastral, sua alteração ou cancelamento;
+
+b) julgamento das propostas;
+
+c) ato de habilitação ou inabilitação de licitante;
+
+d) anulação ou revogação da licitação;
+
+e) extinção do contrato, quando determinada por ato unilateral e escrito da Administração;
+
+II - pedido de reconsideração, no prazo de 3 (três) dias úteis, contado da data de intimação, relativamente a ato do qual não caiba recurso hierárquico.
+
+§ 1º Quanto ao recurso apresentado em virtude do disposto nas alíneas “b” e “c” do inciso I do caput deste artigo, serão observadas as seguintes disposições:
+
+I - a intenção de recorrer deverá ser manifestada imediatamente, sob pena de preclusão, e o prazo para apresentação das razões recursais previsto no inciso I do caput deste artigo será iniciado na data de intimação ou de lavratura da ata de habilitação ou inabilitação ou, na hipótese de adoção da inversão de fases prevista no § 1º do art. 17 desta Lei, da ata de julgamento;
+
+II - a apreciação dar-se-á em fase única.
+
+§ 2º O recurso de que trata o inciso I do caput deste artigo será dirigido à autoridade que tiver editado o ato ou proferido a decisão recorrida, que, se não reconsiderar o ato ou a decisão no prazo de 3 (três) dias úteis, encaminhará o recurso com a sua motivação à autoridade superior, a qual deverá proferir sua decisão no prazo máximo de 10 (dez) dias úteis, contado do recebimento dos autos.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** No rito procedimental das licitações sob a Lei nº 14.133/2021, haverá uma fase recursal única ao final do julgamento e da habilitação, na qual os licitantes deverão manifestar imediatamente sua intenção de recorrer sob pena de preclusão. **Gabarito:** Certo. **Justificativa:** O recurso contra julgamento e habilitação é apreciado em fase única, e a intenção de recorrer deve ser manifestada imediatamente, sob pena de preclusão.
 
@@ -2235,8 +2835,10 @@ Art. 165. Dos atos da Administração decorrentes da aplicação desta Lei cabem
 
 **Art. 151 · Lei 14.133**
 
-Art. 151. Nas contratações regidas por esta Lei, poderão ser utilizados meios alternativos de prevenção e resolução de controvérsias, notadamente a conciliação, a mediação, o comitê de resolução de disputas e a arbitragem.
-  - Parágrafo único. Será aplicado o disposto no caput deste artigo às controvérsias relacionadas a direitos patrimoniais disponíveis, como as questões relacionadas ao restabelecimento do equilíbrio econômico-financeiro do contrato, ao inadimplemento de obrigações contratuais por quaisquer das partes e ao cálculo de indenizações.
+**Art. 151.** Nas contratações regidas por esta Lei, poderão ser utilizados ==meios alternativos== de prevenção e ==resolução de controvérsias==, notadamente a conciliação, a mediação, o comitê de resolução de disputas e a arbitragem.
+
+Parágrafo único. Será aplicado o disposto no caput deste artigo às controvérsias relacionadas a ==direitos patrimoniais disponíveis==, como as questões relacionadas ao restabelecimento do equilíbrio econômico-financeiro do contrato, ao inadimplemento de obrigações contratuais por quaisquer das partes e ao cálculo de indenizações.
+
 
 > **Como já foi cobrado — Estratégia Concursos / 2023:** Tomando por base as disposições contidas na Lei 14.133/2021 e na Instrução Normativa nº 5/2017 da Secretaria de Gestão do Ministério do Planejamento, Desenvolvimento e Gestão, julgue os itens a seguir. Poderão ser utilizados meios alternativos de prevenção e resolução de controvérsias relacionadas a direitos patrimoniais disponíveis. **Gabarito:** Certo. **Justificativa:** Cabem meios alternativos de prevenção e solução de controvérsias, como conciliação, mediação, comitê de disputas e arbitragem, nos direitos patrimoniais disponíveis.
 
@@ -2244,72 +2846,113 @@ Art. 151. Nas contratações regidas por esta Lei, poderão ser utilizados meios
 
 **Art. 92 · Lei 14.133**
 
-Art. 92. São necessárias em todo contrato cláusulas que estabeleçam:
-  - I - o objeto e seus elementos característicos;
-  - II - a vinculação ao edital de licitação e à proposta do licitante vencedor ou ao ato que tiver autorizado a contratação direta e à respectiva proposta;
-  - III - a legislação aplicável à execução do contrato, inclusive quanto aos casos omissos;
-  - IV - o regime de execução ou a forma de fornecimento;
-  - V - o preço e as condições de pagamento, os critérios, a data-base e a periodicidade do reajustamento de preços e os critérios de atualização monetária entre a data do adimplemento das obrigações e a do efetivo pagamento;
-  - VI - os critérios e a periodicidade da medição, quando for o caso, e o prazo para liquidação e para pagamento;
-  - VII - os prazos de início das etapas de execução, conclusão, entrega, observação e recebimento definitivo, quando for o caso;
-  - VIII - o crédito pelo qual correrá a despesa, com a indicação da classificação funcional programática e da categoria econômica;
-  - IX - a matriz de risco, quando for o caso;
-  - X - o prazo para resposta ao pedido de repactuação de preços, quando for o caso;
-  - XI - o prazo para resposta ao pedido de restabelecimento do equilíbrio econômico-financeiro, quando for o caso;
-  - XII - as garantias oferecidas para assegurar sua plena execução, quando exigidas, inclusive as que forem oferecidas pelo contratado no caso de antecipação de valores a título de pagamento;
-  - XIII - o prazo de garantia mínima do objeto, observados os prazos mínimos estabelecidos nesta Lei e nas normas técnicas aplicáveis, e as condições de manutenção e assistência técnica, quando for o caso;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 92.** São necessárias em todo contrato cláusulas que estabeleçam:
+
+I - o objeto e seus elementos característicos;
+
+II - a vinculação ao edital de licitação e à proposta do licitante vencedor ou ao ato que tiver autorizado a contratação direta e à respectiva proposta;
+
+III - a legislação aplicável à execução do contrato, inclusive quanto aos casos omissos;
+
+IV - o regime de execução ou a forma de fornecimento;
+
+V - o preço e as condições de pagamento, os critérios, a data-base e a periodicidade do reajustamento de preços e os critérios de atualização monetária entre a data do adimplemento das obrigações e a do efetivo pagamento;
+
+VI - os critérios e a periodicidade da medição, quando for o caso, e o prazo para liquidação e para pagamento;
+
+VII - os prazos de início das etapas de execução, conclusão, entrega, observação e recebimento definitivo, quando for o caso;
+
+VIII - o ==crédito== pelo qual correrá a despesa, com a indicação da ==classificação funcional programática== e da ==categoria econômica==;
+
+IX - a matriz de risco, quando for o caso;
+
+X - o prazo para resposta ao pedido de repactuação de preços, quando for o caso;
+
+XI - o prazo para resposta ao pedido de restabelecimento do equilíbrio econômico-financeiro, quando for o caso;
+
+XII - as garantias oferecidas para assegurar sua plena execução, quando exigidas, inclusive as que forem oferecidas pelo contratado no caso de antecipação de valores a título de pagamento;
+
+XIII - o prazo de garantia mínima do objeto, observados os prazos mínimos estabelecidos nesta Lei e nas normas técnicas aplicáveis, e as condições de manutenção e assistência técnica, quando for o caso;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — Estratégia Concursos / 2023:** São necessárias em todo contrato cláusulas que estabeleçam o modelo de gestão do contrato e o crédito pelo qual correrá a despesa, com a indicação da classificação funcional programática e da categoria econômica, entre outras. **Gabarito:** Certo. **Justificativa:** Todo contrato traz cláusulas sobre o modelo de gestão e sobre o crédito da despesa, com classificação funcional programática e categoria econômica.
 
 **Art. 95 · Lei 14.133**
 
-Art. 95. O instrumento de contrato é obrigatório, salvo nas seguintes hipóteses, em que a Administração poderá substituí-lo por outro instrumento hábil, como carta-contrato, nota de empenho de despesa, autorização de compra ou ordem de execução de serviço:
-  - I - dispensa de licitação em razão de valor;
-  - II - compras com entrega imediata e integral dos bens adquiridos e dos quais não resultem obrigações futuras, inclusive quanto a assistência técnica, independentemente de seu valor.
-  - § 1º Às hipóteses de substituição do instrumento de contrato, aplica-se, no que couber, o disposto no art. 92 desta Lei.
-  - § 2º É nulo e de nenhum efeito o contrato verbal com a Administração, salvo o de pequenas compras ou o de prestação de serviços de pronto pagamento, assim entendidos aqueles de valor não superior a R$ 10.000,00 (dez mil reais). (Vide Decreto nº 10.922, de 2021) (Vigência) (Vide Decreto nº 11.317, de 2022) Vigência (Vide Decreto nº 11.871, de 2023) Vigência (Vide Decreto nº 12.343, de 2024) Vigência (Vide Decreto nº 12.807, de 2025) Vigência
+**Art. 95.** O instrumento de contrato é obrigatório, salvo nas seguintes hipóteses, em que a Administração poderá substituí-lo por outro instrumento hábil, como carta-contrato, nota de empenho de despesa, autorização de compra ou ordem de execução de serviço:
+
+I - dispensa de licitação em razão de valor;
+
+II - compras com entrega imediata e integral dos bens adquiridos e dos quais não resultem obrigações futuras, inclusive quanto a assistência técnica, independentemente de seu valor.
+
+§ 1º Às hipóteses de substituição do instrumento de contrato, aplica-se, no que couber, o disposto no art. 92 desta Lei.
+
+§ 2º É nulo e de nenhum efeito o contrato verbal com a Administração, salvo o de pequenas compras ou o de prestação de serviços de pronto pagamento, assim entendidos aqueles de valor não superior a R$ 10.000,00 (dez mil reais). (Vide Decreto nº 10.922, de 2021) (Vigência) (Vide Decreto nº 11.317, de 2022) Vigência (Vide Decreto nº 11.871, de 2023) Vigência (Vide Decreto nº 12.343, de 2024) Vigência (Vide Decreto nº 12.807, de 2025) Vigência
+
 
 > **Como já foi cobrado — Estratégia Concursos / 2023:** O contrato administrativo verbal será admitido, excepcionalmente, nas pequenas compras ou serviços de pronto pagamento, limitadas a até R$ 10.000,00, valor este que será anualmente atualizado pelo Poder Executivo Federal, de acordo com os Índice Nacional de Preços ao Consumidor Amplo Especial (IPCA-E) ou por índice que venha a substituí-lo. **Gabarito:** Certo. **Justificativa:** O contrato verbal é exceção: só para pequenas compras ou serviços de pronto pagamento até o limite legal, atualizado anualmente pelo Poder Executivo federal pelo IPCA-E.
 
 **Art. 125 · Lei 14.133**
 
-Art. 125. Nas alterações unilaterais a que se refere o inciso I do caput do art. 124 desta Lei, o contratado será obrigado a aceitar, nas mesmas condições contratuais, acréscimos ou supressões de até 25% (vinte e cinco por cento) do valor inicial atualizado do contrato que se fizerem nas obras, nos serviços ou nas compras, e, no caso de reforma de edifício ou de equipamento, o limite para os acréscimos será de 50% (cinquenta por cento).
+**Art. 125.** Nas alterações unilaterais a que se refere o inciso I do caput do art. 124 desta Lei, o contratado será obrigado a aceitar, nas mesmas condições contratuais, acréscimos ou supressões de até 25% (vinte e cinco por cento) do valor inicial atualizado do contrato que se fizerem nas obras, nos serviços ou nas compras, e, no caso de reforma de edifício ou de equipamento, o limite para os acréscimos será de 50% (cinquenta por cento).
+
 
 > **Como já foi cobrado — Estratégia Concursos / 2023:** Admite-se alteração unilateral das quantidades contratadas de até 25% do valor inicial atualizado do contrato, apenas para os acréscimos. **Gabarito:** Errado. **Justificativa:** O contratado deve aceitar acréscimos ou supressões de até 25% do valor inicial atualizado, e não apenas acréscimos.
 
 **Art. 121 · Lei 14.133**
 
-Art. 121. Somente o contratado será responsável pelos encargos trabalhistas, previdenciários, fiscais e comerciais resultantes da execução do contrato.
-  - § 1º A inadimplência do contratado em relação aos encargos trabalhistas, fiscais e comerciais não transferirá à Administração a responsabilidade pelo seu pagamento e não poderá onerar o objeto do contrato nem restringir a regularização e o uso das obras e das edificações, inclusive perante o registro de imóveis, ressalvada a hipótese prevista no § 2º deste artigo.
-  - § 2º Exclusivamente nas contratações de serviços contínuos com regime de dedicação exclusiva de mão de obra, a Administração responderá solidariamente pelos encargos previdenciários e subsidiariamente pelos encargos trabalhistas se comprovada falha na fiscalização do cumprimento das obrigações do contratado.
-  - § 3º Nas contratações de serviços contínuos com regime de dedicação exclusiva de mão de obra, para assegurar o cumprimento de obrigações trabalhistas pelo contratado, a Administração, mediante disposição em edital ou em contrato, poderá, entre outras medidas:
-  - I - exigir caução, fiança bancária ou contratação de seguro-garantia com cobertura para verbas rescisórias inadimplidas;
-  - II - condicionar o pagamento à comprovação de quitação das obrigações trabalhistas vencidas relativas ao contrato;
-  - III - efetuar o depósito de valores em conta vinculada;
-  - IV - em caso de inadimplemento, efetuar diretamente o pagamento das verbas trabalhistas, que serão deduzidas do pagamento devido ao contratado;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 121.** Somente o contratado será responsável pelos encargos trabalhistas, previdenciários, fiscais e comerciais resultantes da execução do contrato.
+
+§ 1º A inadimplência do contratado em relação aos encargos trabalhistas, fiscais e comerciais não transferirá à Administração a responsabilidade pelo seu pagamento e não poderá onerar o objeto do contrato nem restringir a regularização e o uso das obras e das edificações, inclusive perante o registro de imóveis, ressalvada a hipótese prevista no § 2º deste artigo.
+
+§ 2º Exclusivamente nas contratações de serviços contínuos com regime de dedicação exclusiva de mão de obra, a Administração responderá solidariamente pelos encargos previdenciários e subsidiariamente pelos encargos trabalhistas se comprovada falha na fiscalização do cumprimento das obrigações do contratado.
+
+§ 3º Nas contratações de serviços contínuos com regime de dedicação exclusiva de mão de obra, para assegurar o cumprimento de obrigações trabalhistas pelo contratado, a Administração, mediante disposição em edital ou em contrato, poderá, entre outras medidas:
+
+I - exigir caução, fiança bancária ou contratação de seguro-garantia com cobertura para verbas rescisórias inadimplidas;
+
+II - condicionar o pagamento à comprovação de quitação das obrigações trabalhistas vencidas relativas ao contrato;
+
+III - efetuar o depósito de valores em conta vinculada;
+
+IV - em caso de inadimplemento, efetuar diretamente o pagamento das verbas trabalhistas, que serão deduzidas do pagamento devido ao contratado;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — Estratégia Concursos / 2023:** Exclusivamente nas contratações de serviços contínuos com regime de dedicação exclusiva de mão de obra, a Administração responderá solidariamente pelos encargos trabalhistas, como regra geral. **Gabarito:** Errado. **Justificativa:** Só em serviços contínuos com dedicação exclusiva de mão de obra a Administração responde, e subsidiariamente pelos trabalhistas, apenas se houver falha na fiscalização, não solidariamente como regra geral.
 
 **Art. 56 · Lei 14.133**
 
-Art. 56. O modo de disputa poderá ser, isolada ou conjuntamente:
-  - I - aberto, hipótese em que os licitantes apresentarão suas propostas por meio de lances públicos e sucessivos, crescentes ou decrescentes;
-  - II - fechado, hipótese em que as propostas permanecerão em sigilo até a data e hora designadas para sua divulgação.
-  - § 1º A utilização isolada do modo de disputa fechado será vedada quando adotados os critérios de julgamento de menor preço ou de maior desconto.
-  - § 2º A utilização do modo de disputa aberto será vedada quando adotado o critério de julgamento de técnica e preço.
-  - § 3º Serão considerados intermediários os lances:
-  - I - iguais ou inferiores ao maior já ofertado, quando adotado o critério de julgamento de maior lance;
-  - II - iguais ou superiores ao menor já ofertado, quando adotados os demais critérios de julgamento.
-  - § 4º Após a definição da melhor proposta, se a diferença em relação à proposta classificada em segundo lugar for de pelo menos 5% (cinco por cento), a Administração poderá admitir o reinício da disputa aberta, nos termos estabelecidos no instrumento convocatório, para a definição das demais colocações.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 56.** O modo de disputa poderá ser, isolada ou conjuntamente:
+
+I - aberto, hipótese em que os licitantes apresentarão suas propostas por meio de lances públicos e sucessivos, crescentes ou decrescentes;
+
+II - fechado, hipótese em que as propostas permanecerão em sigilo até a data e hora designadas para sua divulgação.
+
+§ 1º A utilização isolada do modo de disputa fechado será vedada quando adotados os critérios de julgamento de menor preço ou de maior desconto.
+
+§ 2º A utilização do modo de disputa aberto será vedada quando adotado o critério de julgamento de técnica e preço.
+
+§ 3º Serão considerados intermediários os lances:
+
+I - iguais ou inferiores ao maior já ofertado, quando adotado o critério de julgamento de maior lance;
+
+II - iguais ou superiores ao menor já ofertado, quando adotados os demais critérios de julgamento.
+
+§ 4º Após a definição da melhor proposta, se a diferença em relação à proposta classificada em segundo lugar for de pelo menos 5% (cinco por cento), a Administração poderá admitir o reinício da disputa aberta, nos termos estabelecidos no instrumento convocatório, para a definição das demais colocações.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** No modo de disputa aberto, a etapa de envio de lances durará 10 minutos e será prorrogada automaticamente pelo sistema eletrônico sempre que houver lance ofertado nos últimos 2 minutos do período de duração de cada etapa. **Gabarito:** Certo. **Justificativa:** Lance nos minutos finais da etapa aberta prorroga automaticamente a disputa; a regra detalhada vem do regulamento, não do texto da lei.
 
 **Art. 114 · Lei 14.133**
 
-Art. 114. O contrato que previr a operação continuada de sistemas estruturantes de tecnologia da informação poderá ter vigência máxima de 15 (quinze) anos.
+**Art. 114.** O contrato que previr a operação continuada de sistemas estruturantes de tecnologia da informação poderá ter vigência máxima de 15 (quinze) anos.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item a seguir, à luz do disposto na Nova Lei de Licitações e Contratos (Lei n.º 14.133/2021). Os contratos de prestação de serviços continuados de tecnologia da informação e comunicação que envolvam operação de sistemas estruturantes de dados podem ser celebrados com vigência máxima de quinze anos. **Gabarito:** Certo. **Justificativa:** Contrato de operação continuada de sistemas estruturantes de tecnologia da informação pode ter vigência máxima de 15 anos.
 
@@ -2387,13 +3030,20 @@ A execução do contrato é acompanhada e fiscalizada por um ou mais fiscais do 
 
 **Art. 117 · Lei 14.133**
 
-Art. 117. A execução do contrato deverá ser acompanhada e fiscalizada por 1 (um) ou mais fiscais do contrato, representantes da Administração especialmente designados conforme requisitos estabelecidos no art. 7º desta Lei, ou pelos respectivos substitutos, permitida a contratação de terceiros para assisti-los e subsidiá-los com informações pertinentes a essa atribuição.
-  - § 1º O fiscal do contrato anotará em registro próprio todas as ocorrências relacionadas à execução do contrato, determinando o que for necessário para a regularização das faltas ou dos defeitos observados.
-  - § 2º O fiscal do contrato informará a seus superiores, em tempo hábil para a adoção das medidas convenientes, a situação que demandar decisão ou providência que ultrapasse sua competência.
-  - § 3º O fiscal do contrato será auxiliado pelos órgãos de assessoramento jurídico e de controle interno da Administração, que deverão dirimir dúvidas e subsidiá-lo com informações relevantes para prevenir riscos na execução contratual.
-  - § 4º Na hipótese da contratação de terceiros prevista no caput deste artigo, deverão ser observadas as seguintes regras:
-  - I - a empresa ou o profissional contratado assumirá responsabilidade civil objetiva pela veracidade e pela precisão das informações prestadas, firmará termo de compromisso de confidencialidade e não poderá exercer atribuição própria e exclusiva de fiscal de contrato;
-  - II - a contratação de terceiros não eximirá de responsabilidade o fiscal do contrato, nos limites das informações recebidas do terceiro contratado.
+**Art. 117.** A execução do contrato deverá ser acompanhada e fiscalizada por 1 (um) ou mais fiscais do contrato, representantes da Administração especialmente designados conforme requisitos estabelecidos no art. 7º desta Lei, ou pelos respectivos substitutos, permitida a contratação de terceiros para assisti-los e subsidiá-los com informações pertinentes a essa atribuição.
+
+§ 1º O ==fiscal do contrato== anotará em registro próprio todas as ocorrências relacionadas à execução do contrato, determinando o que for necessário para a regularização das faltas ou dos defeitos observados.
+
+§ 2º O ==fiscal do contrato== informará a seus superiores, em tempo hábil para a adoção das medidas convenientes, a situação que demandar decisão ou providência que ultrapasse sua competência.
+
+§ 3º O ==fiscal do contrato== será auxiliado pelos órgãos de assessoramento jurídico e de controle interno da Administração, que deverão dirimir dúvidas e subsidiá-lo com informações relevantes para prevenir riscos na execução contratual.
+
+§ 4º Na hipótese da contratação de terceiros prevista no caput deste artigo, deverão ser observadas as seguintes regras:
+
+I - a empresa ou o profissional contratado assumirá ==responsabilidade civil objetiva== pela veracidade e pela precisão das informações prestadas, firmará termo de compromisso de confidencialidade e não poderá exercer atribuição própria e exclusiva de ==fiscal== de contrato;
+
+II - a contratação de terceiros não eximirá de responsabilidade o ==fiscal do contrato==, nos limites das informações recebidas do terceiro contratado.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** O fiscal do contrato responde administrativamente e civilmente perante os órgãos de controle interno e externo caso ateste a medição técnica e libere o pagamento de parcelas de obra pública sem que os serviços correspondentes tenham sido integralmente executados ou que apresentem vicios aparentes não anotados em registro de ocorrências. **Gabarito:** Certo. **Justificativa:** O fiscal que atesta serviços não executados ou com vícios aparentes não anotados responde administrativa e civilmente perante os órgãos de controle.
 
@@ -2401,17 +3051,28 @@ Art. 117. A execução do contrato deverá ser acompanhada e fiscalizada por 1 (
 
 **Art. 10 · Decreto 44.330**
 
-Art. 10. Os gestores e os fiscais de contratos e os respectivos substitutos serão representantes da administração designados pela autoridade máxima do órgão ou da entidade, ou por quem as normas de organização administrativa indicarem, para exercer as funções estabelecidas no art. 23 ao art. 26, observados os requisitos estabelecidos no art. 12.
-  - § 1º Para o exercício da função, o gestor e os fiscais de contratos deverão ser formalmente cientificados da indicação e das respectivas atribuições antes da formalização do ato de designação.
-  - § 2º Na designação de que trata o caput, serão considerados:
-  - I - a compatibilidade com as atribuições do cargo;
-  - II - a complexidade da fiscalização;
-  - III - o quantitativo de contratos por agente público; e
-  - IV - a capacidade para o desempenho das atividades.
-  - § 3º A eventual necessidade de desenvolvimento de competências de agentes públicos para fins de fiscalização e de gestão contratual deverá ser demonstrada no estudo técnico preliminar e deverá ser sanada, conforme o caso, previamente à celebração do contrato, conforme o disposto no inciso X do § 1º do art. 18 da Lei nº 14.133, de 2021.
-  - § 4º Excepcional e motivadamente, a gestão do contrato poderá ser exercida por setor do órgão ou da entidade designado pela autoridade de que trata o caput.
-  - § 5º Na hipótese prevista no § 4º, o titular do setor responderá pelas decisões e pelas ações tomadas no seu âmbito de atuação.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 10.** Os gestores e os fiscais de contratos e os respectivos substitutos serão representantes da administração designados pela autoridade máxima do órgão ou da entidade, ou por quem as normas de organização administrativa indicarem, para exercer as funções estabelecidas no art. 23 ao art. 26, observados os requisitos estabelecidos no art. 12.
+
+§ 1º Para o exercício da função, o gestor e os fiscais de contratos deverão ser formalmente cientificados da indicação e das respectivas atribuições antes da formalização do ato de designação.
+
+§ 2º Na designação de que trata o caput, serão considerados:
+
+I - a compatibilidade com as atribuições do cargo;
+
+II - a complexidade da fiscalização;
+
+III - o quantitativo de contratos por agente público; e
+
+IV - a capacidade para o desempenho das atividades.
+
+§ 3º A eventual necessidade de desenvolvimento de competências de agentes públicos para fins de fiscalização e de gestão contratual deverá ser demonstrada no estudo técnico preliminar e deverá ser sanada, conforme o caso, previamente à celebração do contrato, conforme o disposto no inciso X do § 1º do art. 18 da Lei nº 14.133, de 2021.
+
+§ 4º Excepcional e motivadamente, a gestão do contrato poderá ser exercida por setor do órgão ou da entidade designado pela autoridade de que trata o caput.
+
+§ 5º Na hipótese prevista no § 4º, o titular do setor responderá pelas decisões e pelas ações tomadas no seu âmbito de atuação.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Havendo atraso ou falta de designação do gestor ou dos fiscais do contrato, as atribuições de gestão e fiscalização ficam suspensas até que seja providenciada a designação. **Gabarito:** Errado. **Justificativa:** Até a designação, as atribuições cabem ao responsável pela designação, e não ficam suspensas.
 
@@ -2419,14 +3080,22 @@ Art. 10. Os gestores e os fiscais de contratos e os respectivos substitutos ser�
 
 **Art. 50 · IN 5**
 
-Art. 50. Exceto nos casos previstos no art. 74 da Lei n.º 8.666, de 1993, ao realizar o recebimento dos serviços, o órgão ou entidade deve observar o princípio da segregação das funções e orientar-se pelas seguintes diretrizes:
-  - I - o recebimento provisório será realizado pelo fiscal técnico, fiscal administrativo, fiscal setorial ou equipe de fiscalização, nos seguintes termos:
-  - a) elaborar relatório circunstanciado, em consonância com as suas atribuições, contendo o registro, a análise e a conclusão acerca das ocorrências na execução do contrato e demais documentos que julgarem necessários, devendo encaminhá-los ao gestor do contrato para recebimento definitivo; e
-  - b) quando a fiscalização for exercida por um único servidor, o relatório circunstanciado deverá conter o registro, a análise e a conclusão acerca das ocorrências na execução do contrato, em relação à fiscalização técnica e administrativa e demais documentos que julgar necessários, devendo encaminhá-los ao gestor do contrato para recebimento definitivo;
-  - II - o recebimento definitivo pelo gestor do contrato, ato que concretiza o ateste da execução dos serviços, obedecerá às seguintes diretrizes:
-  - a) realizar a análise dos relatórios e de toda a documentação apresentada pela fiscalização técnica e administrativa e, caso haja irregularidades que impeçam a liquidação e o pagamento da despesa, indicar as cláusulas contratuais pertinentes, solicitando à contratada, por escrito, as respectivas correções;
-  - b) emitir termo circunstanciado para efeito de recebimento definitivo dos serviços prestados, com base nos relatórios e documentação apresentados; e
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 50.** Exceto nos casos previstos no art. 74 da Lei n.º 8.666, de 1993, ao realizar o recebimento dos serviços, o órgão ou entidade deve observar o princípio da segregação das funções e orientar-se pelas seguintes diretrizes:
+
+I - o recebimento provisório será realizado pelo ==fiscal técnico==, ==fiscal== administrativo, ==fiscal== setorial ou equipe de fiscalização, nos seguintes termos:
+
+a) elaborar relatório circunstanciado, em consonância com as suas atribuições, contendo o registro, a análise e a conclusão acerca das ocorrências na execução do contrato e demais documentos que julgarem necessários, devendo encaminhá-los ao gestor do contrato para recebimento definitivo; e
+
+b) quando a fiscalização for exercida por um único servidor, o relatório circunstanciado deverá conter o registro, a análise e a conclusão acerca das ocorrências na execução do contrato, em relação à fiscalização técnica e administrativa e demais documentos que julgar necessários, devendo encaminhá-los ao gestor do contrato para recebimento definitivo;
+
+II - o recebimento definitivo pelo gestor do contrato, ato que concretiza o ==ateste== da execução dos serviços, obedecerá às seguintes diretrizes:
+
+a) realizar a análise dos relatórios e de toda a documentação apresentada pela fiscalização técnica e administrativa e, caso haja irregularidades que impeçam a liquidação e o pagamento da despesa, indicar as cláusulas contratuais pertinentes, solicitando à contratada, por escrito, as respectivas correções;
+
+b) emitir termo circunstanciado para efeito de recebimento definitivo dos serviços prestados, com base nos relatórios e documentação apresentados; e
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — FCC / 2018:** Com base no princípio da segregação de funções e nas diretrizes de recebimento do objeto e acompanhamento contratual disciplinados pelo Decreto Distrital nº 44.330/2023 e pela IN nº 5/2017, assinale a opção correta. - A) Compete exclusivamente aos fiscais técnicos, administrativos ou setoriais a realização do recebimento definitivo do objeto, restando ao gestor do contrato o recebimento provisório. - B) O recebimento definitivo dos serviços prestados constitui atribuição do gestor do contrato, ato que concretiza o ateste da execução dos serviços para fins de liquidação da despesa. - C) Caso a fiscalização seja exercida por um único servidor, este acumulará as atribuições de emitir o relatório circunstanciado para recebimento provisório e assinar de forma unilateral o termo de recebimento definitivo. - D) O recebimento provisório de obras públicas é atribuição exclusiva de comissão especi **Gabarito:** B. **Justificativa:** O recebimento definitivo é do gestor, que atesta a execução para liquidação; o provisório é dos fiscais, e não do gestor.
 
@@ -2434,18 +3103,25 @@ Art. 50. Exceto nos casos previstos no art. 74 da Lei n.º 8.666, de 1993, ao re
 
 **Art. 120 · Lei 14.133**
 
-Art. 120. O contratado será responsável pelos danos causados diretamente à Administração ou a terceiros em razão da execução do contrato, e não excluirá nem reduzirá essa responsabilidade a fiscalização ou o acompanhamento pelo contratante.
+**Art. 120.** O contratado será responsável pelos danos causados diretamente à Administração ou a terceiros em razão da execução do contrato, e não excluirá nem reduzirá essa responsabilidade a fiscalização ou o acompanhamento pelo contratante.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** A atuação contínua da fiscalização administrativa pode reduzir a responsabilidade do contratado perante terceiros quando ficar demonstrado que o dano poderia ter sido evitado mediante intervenção mais diligente do fiscal do contrato. **Gabarito:** Errado. **Justificativa:** A fiscalização não exclui nem reduz a responsabilidade do contratado perante terceiros, mesmo com falta de diligência do fiscal; não cabe reduzir.
 
 **Art. 7 · Lei 14.133**
 
-Art. 7º Caberá à autoridade máxima do órgão ou da entidade, ou a quem as normas de organização administrativa indicarem, promover gestão por competências e designar agentes públicos para o desempenho das funções essenciais à execução desta Lei que preencham os seguintes requisitos:
-  - I - sejam, preferencialmente, servidor efetivo ou empregado público dos quadros permanentes da Administração Pública;
-  - II - tenham atribuições relacionadas a licitações e contratos ou possuam formação compatível ou qualificação atestada por certificação profissional emitida por escola de governo criada e mantida pelo poder público; e
-  - III - não sejam cônjuge ou companheiro de licitantes ou contratados habituais da Administração nem tenham com eles vínculo de parentesco, colateral ou por afinidade, até o terceiro grau, ou de natureza técnica, comercial, econômica, financeira, trabalhista e civil.
-  - § 1º A autoridade referida no caput deste artigo deverá observar o princípio da segregação de funções, vedada a designação do mesmo agente público para atuação simultânea em funções mais suscetíveis a riscos, de modo a reduzir a possibilidade de ocultação de erros e de ocorrência de fraudes na respectiva contratação.
-  - § 2º O disposto no caput e no § 1º deste artigo, inclusive os requisitos estabelecidos, também se aplica aos órgãos de assessoramento jurídico e de controle interno da Administração.
+**Art. 7º** Caberá à autoridade máxima do órgão ou da entidade, ou a quem as normas de organização administrativa indicarem, promover gestão por competências e designar agentes públicos para o desempenho das funções essenciais à execução desta Lei que preencham os seguintes requisitos:
+
+I - sejam, preferencialmente, servidor efetivo ou empregado público dos quadros permanentes da Administração Pública;
+
+II - tenham atribuições relacionadas a licitações e contratos ou possuam formação compatível ou qualificação atestada por certificação profissional emitida por escola de governo criada e mantida pelo poder público; e
+
+III - não sejam cônjuge ou companheiro de licitantes ou contratados habituais da Administração nem tenham com eles vínculo de parentesco, colateral ou por afinidade, até o terceiro grau, ou de natureza técnica, comercial, econômica, financeira, trabalhista e civil.
+
+§ 1º A autoridade referida no caput deste artigo deverá observar o princípio da segregação de funções, vedada a designação do mesmo agente público para atuação simultânea em funções mais suscetíveis a riscos, de modo a reduzir a possibilidade de ocultação de erros e de ocorrência de fraudes na respectiva contratação.
+
+§ 2º O disposto no caput e no § 1º deste artigo, inclusive os requisitos estabelecidos, também se aplica aos órgãos de assessoramento jurídico e de controle interno da Administração.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** A autoridade competente designará gestores e fiscais de contratos de forma a observar o princípio da segregação de funções, sendo expressamente vedada a indicação de agentes públicos que sejam cônjuges, companheiros ou parentes em linha reta, colateral ou por afinidade, até o terceiro grau, de sócios ou administradores da empresa contratada. **Gabarito:** Certo. **Justificativa:** Gestores e fiscais são designados com segregação de funções, sendo vedada a indicação de cônjuge, companheiro ou parente até o terceiro grau de licitantes ou contratados habituais.
 
@@ -2453,11 +3129,16 @@ Art. 7º Caberá à autoridade máxima do órgão ou da entidade, ou a quem as n
 
 **Art. 40 · IN 5**
 
-Art. 40. O conjunto de atividades de que trata o artigo anterior compete ao gestor da execução dos contratos, auxiliado pela fiscalização técnica, administrativa, setorial e pelo público usuário, conforme o caso, de acordo com as seguintes disposições:
-  - I - Gestão da Execução do Contrato: é a coordenação das atividades relacionadas à fiscalização técnica, administrativa, setorial e pelo público usuário, bem como dos atos preparatórios à instrução processual e ao encaminhamento da documentação pertinente ao setor de contratos para formalização dos procedimentos quanto aos aspectos que envolvam a prorrogação, alteração, reequilíbrio, pagamento, eventual aplicação de sanções, extinção dos contratos, dentre outros;
-  - II - Fiscalização Técnica: é o acompanhamento com o objetivo de avaliar a execução do objeto nos moldes contratados e, se for o caso, aferir se a quantidade, qualidade, tempo e modo da prestação dos serviços estão compatíveis com os indicadores de níveis mínimos de desempenho estipulados no ato convocatório, para efeito de pagamento conforme o resultado, podendo ser auxiliado pela fiscalização de que trata o inciso V deste artigo;
-  - III - Fiscalização Administrativa: é o acompanhamento dos aspectos administrativos da execução dos serviços nos contratos com regime de dedicação exclusiva de mão de obra quanto às obrigações previdenciárias, fiscais e trabalhistas, bem como quanto às providências tempestivas nos casos de inadimplemento;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 40.** O conjunto de atividades de que trata o artigo anterior compete ao gestor da execução dos contratos, auxiliado pela fiscalização técnica, administrativa, setorial e pelo público usuário, conforme o caso, de acordo com as seguintes disposições:
+
+I - Gestão da Execução do Contrato: é a coordenação das atividades relacionadas à fiscalização técnica, administrativa, setorial e pelo público usuário, bem como dos atos preparatórios à instrução processual e ao encaminhamento da documentação pertinente ao setor de contratos para formalização dos procedimentos quanto aos aspectos que envolvam a prorrogação, alteração, reequilíbrio, pagamento, eventual aplicação de sanções, extinção dos contratos, dentre outros;
+
+II - Fiscalização Técnica: é o acompanhamento com o objetivo de avaliar a execução do objeto nos moldes contratados e, se for o caso, aferir se a quantidade, qualidade, tempo e modo da prestação dos serviços estão compatíveis com os indicadores de níveis mínimos de desempenho estipulados no ato convocatório, para efeito de pagamento conforme o resultado, podendo ser auxiliado pela fiscalização de que trata o inciso V deste artigo;
+
+III - Fiscalização Administrativa: é o acompanhamento dos aspectos administrativos da execução dos serviços nos contratos com regime de dedicação exclusiva de mão de obra quanto às obrigações previdenciárias, fiscais e trabalhistas, bem como quanto às providências tempestivas nos casos de inadimplemento;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** No âmbito da gestão contratual de terceirizações, assinale a opção correta quanto às atribuições do fiscalizador de contratos administrativos. - A) Compete ao fiscal administrativo o recebimento provisório do objeto técnico e a medição do nível de satisfação do usuário final do serviço. - B) O fiscal administrativo é o responsável pelo acompanhamento da execução fática do serviço prestado pelo terceirizado no local de trabalho. - C) Cabe ao fiscal administrativo a verificação do cumprimento das obrigações previdenciárias, trabalhistas e do FGTS pela contratada em relação aos empregados terceirizados dedicados ao serviço. - D) O fiscal técnico do contrato tem competência para autorizar a substituição imediata do preposto da contratada sem anuência prévia do gestor do contrato. - E) A fiscalização administrativa afasta a responsabilidade subsidiária da Administração Pública caso a empresa  **Gabarito:** C. **Justificativa:** A fiscalização administrativa acompanha os aspectos previdenciários, fiscais e trabalhistas da execução e as providências nos inadimplementos; o acompanhamento técnico e do usuário cabem a outros fiscais.
 
@@ -2465,13 +3146,15 @@ Art. 40. O conjunto de atividades de que trata o artigo anterior compete ao gest
 
 **Art. 29 · Decreto 44.330**
 
-Art. 29. O gestor do contrato e os fiscais técnico, administrativo e setorial serão auxiliados pelos órgãos de assessoramento jurídico e de controle interno vinculados ao órgão ou à entidade promotora da contratação, os quais deverão dirimir dúvidas e subsidiá-los com informações para prevenir riscos na execução do contrato, conforme o disposto no art. 17. Subseção XII Decisões sobre a execução dos contratos
+**Art. 29.** O gestor do contrato e os fiscais técnico, administrativo e setorial serão auxiliados pelos órgãos de assessoramento jurídico e de controle interno vinculados ao órgão ou à entidade promotora da contratação, os quais deverão dirimir dúvidas e subsidiá-los com informações para prevenir riscos na execução do contrato, conforme o disposto no art. 17. Subseção XII Decisões sobre a execução dos contratos
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** O fiscal de contrato, no exercício de suas atribuições, atua de forma isolada, sendo-lhe vedado recorrer a outros órgãos de assessoramento da Administração Pública para subsidiar suas análises técnicas de execução, sob pena de violação à autonomia funcional do encargo. **Gabarito:** Errado. **Justificativa:** O fiscal é auxiliado pelos órgãos de assessoramento jurídico e de controle interno, que o subsidiam; não lhe é vedado recorrer a eles.
 
 **Art. 26 · Decreto 44.330**
 
-Art. 26. Caberá ao fiscal setorial do contrato e, nos seus afastamentos e seus impedimentos legais, ao seu substituto exercer as atribuições de que tratam o art. 24 e o art. 25. Subseção IX Recebimento provisório e definitivo
+**Art. 26.** Caberá ao ==fiscal== setorial do contrato e, nos seus afastamentos e seus impedimentos legais, ao seu substituto exercer as atribuições de que tratam o art. 24 e o art. 25. Subseção IX Recebimento provisório e definitivo
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** O fiscal setorial do contrato limita-se a representar o público usuário, não exercendo as atribuições próprias dos fiscais técnico e administrativo. **Gabarito:** Errado. **Justificativa:** O fiscal setorial exerce as atribuições dos fiscais técnico e administrativo, e não limita-se a representar o público usuário.
 
@@ -2534,22 +3217,28 @@ Na contratação de instituição sem fins lucrativos, o serviço deve ser execu
 
 **Art. 12 · IN 5**
 
-Art. 12. Quando da contratação de instituição sem fins lucrativos, o serviço contratado deverá ser executado obrigatoriamente pelos profissionais pertencentes aos quadros funcionais da instituição.
-  - Parágrafo único. Considerando-se que as instituições sem fins lucrativos gozam de benefícios fiscais e previdenciários específicos, condição que reduz seus custos operacionais em relação às pessoas jurídicas ou físicas, legal e regularmente tributadas, não será permitida, em observância ao princípio da isonomia, a participação de instituições sem fins lucrativos em processos licitatórios destinados à contratação de empresário, de sociedade empresária ou de consórcio de empresa.
+**Art. 12.** Quando da contratação de ==instituição sem fins lucrativos==, o serviço contratado deverá ser executado obrigatoriamente pelos ==profissionais== pertencentes aos ==quadros funcionais== da instituição.
+
+Parágrafo único. Considerando-se que as instituições sem fins lucrativos gozam de benefícios fiscais e previdenciários específicos, condição que reduz seus custos operacionais em relação às pessoas jurídicas ou físicas, legal e regularmente tributadas, não será permitida, em observância ao princípio da isonomia, a participação de instituições sem fins lucrativos em processos licitatórios destinados à contratação de empresário, de sociedade empresária ou de consórcio de empresa.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Nos regimes de execução indireta, quando da contratação de instituição sem fins lucrativos, o serviço contratado pode ser executado por profissionais não pertencentes aos quadros funcionais da instituição. **Gabarito:** Errado. **Justificativa:** A instituição sem fins lucrativos executa o serviço obrigatoriamente com profissionais do próprio quadro; é vedado usar profissionais não pertencentes a ele.
 
 **Art. 62 · IN 5**
 
-Art. 62. O fiscal técnico, na fase da execução contratual, ao verificar que houve subdimensionamento da produtividade pactuada, sem perda da qualidade na execução do serviço, deverá comunicar à autoridade competente do setor de licitações para que esta promova a adequação contratual à produtividade efetivamente realizada, respeitando-se os limites de alteração dos valores contratuais previstos no § 1º do art. 65 da Lei nº 8.666, de 1993.
+**Art. 62.** O ==fiscal técnico==, na fase da execução contratual, ao verificar que houve subdimensionamento da produtividade pactuada, sem perda da qualidade na execução do serviço, deverá comunicar à autoridade competente do setor de licitações para que esta promova a adequação contratual à produtividade efetivamente realizada, respeitando-se os limites de alteração dos valores contratuais previstos no § 1º do art. 65 da Lei nº 8.666, de 1993.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** O fiscal técnico que verificar subdimensionamento da produtividade pactuada, sem perda da qualidade do serviço, deve promover diretamente a adequação do contrato à produtividade efetivamente realizada, dispensada a comunicação ao setor de licitações. **Gabarito:** Errado. **Justificativa:** O fiscal técnico comunica o setor de licitações, que promove a adequação; não a faz diretamente, nem é dispensada a comunicação.
 
 **Art. 63 · IN 5**
 
-Art. 63. A contratada deverá arcar com o ônus decorrente de eventual equívoco no dimensionamento dos quantitativos de sua proposta, devendo complementá-los caso o previsto inicialmente em sua proposta não seja satisfatório para o atendimento ao objeto da licitação, exceto quando ocorrer algum dos eventos arrolados nos incisos do § 1º do art. 57 da Lei nº 8.666, de 1993.
-  - § 1º O disposto no caput deve ser observado ainda para os custos variáveis decorrentes de fatores futuros e incertos, tais como os valores providos com o quantitativo de vale-transporte.
-  - § 2º Caso o eventual equívoco no dimensionamento dos quantitativos se revele superior às necessidades da contratante, a Administração deverá efetuar o pagamento seguindo estritamente as regras contratuais de faturamento dos serviços demandados e executados, concomitantemente com a realização, se necessário e cabível, de adequação contratual do quantitativo necessário, com base na alínea “b” do inciso I do art. 65 da Lei nº 8.666, de 1993.
+**Art. 63.** A contratada deverá arcar com o ônus decorrente de eventual equívoco no dimensionamento dos quantitativos de sua proposta, devendo complementá-los caso o previsto inicialmente em sua proposta não seja satisfatório para o atendimento ao objeto da licitação, exceto quando ocorrer algum dos eventos arrolados nos incisos do § 1º do art. 57 da Lei nº 8.666, de 1993.
+
+§ 1º O disposto no caput deve ser observado ainda para os custos variáveis decorrentes de fatores futuros e incertos, tais como os valores providos com o quantitativo de vale-transporte.
+
+§ 2º Caso o eventual equívoco no dimensionamento dos quantitativos se revele superior às necessidades da contratante, a Administração deverá efetuar o pagamento seguindo estritamente as regras contratuais de faturamento dos serviços demandados e executados, concomitantemente com a realização, se necessário e cabível, de adequação contratual do quantitativo necessário, com base na alínea “b” do inciso I do art. 65 da Lei nº 8.666, de 1993.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** O ônus decorrente de eventual equívoco no dimensionamento dos quantitativos da proposta da contratada deve ser suportado pela Administração, que complementa os quantitativos sempre que o previsto na proposta for insatisfatório. **Gabarito:** Errado. **Justificativa:** O erro de dimensionamento da proposta é ônus da contratada, que complementa os quantitativos, e não da Administração.
 
@@ -2612,21 +3301,36 @@ O art. 92 lista as cláusulas necessárias em todo contrato: objeto, vinculaçã
 
 **Art. 92 · Lei 14.133**
 
-Art. 92. São necessárias em todo contrato cláusulas que estabeleçam:
-  - I - o objeto e seus elementos característicos;
-  - II - a vinculação ao edital de licitação e à proposta do licitante vencedor ou ao ato que tiver autorizado a contratação direta e à respectiva proposta;
-  - III - a legislação aplicável à execução do contrato, inclusive quanto aos casos omissos;
-  - IV - o regime de execução ou a forma de fornecimento;
-  - V - o preço e as condições de pagamento, os critérios, a data-base e a periodicidade do reajustamento de preços e os critérios de atualização monetária entre a data do adimplemento das obrigações e a do efetivo pagamento;
-  - VI - os critérios e a periodicidade da medição, quando for o caso, e o prazo para liquidação e para pagamento;
-  - VII - os prazos de início das etapas de execução, conclusão, entrega, observação e recebimento definitivo, quando for o caso;
-  - VIII - o crédito pelo qual correrá a despesa, com a indicação da classificação funcional programática e da categoria econômica;
-  - IX - a matriz de risco, quando for o caso;
-  - X - o prazo para resposta ao pedido de repactuação de preços, quando for o caso;
-  - XI - o prazo para resposta ao pedido de restabelecimento do equilíbrio econômico-financeiro, quando for o caso;
-  - XII - as garantias oferecidas para assegurar sua plena execução, quando exigidas, inclusive as que forem oferecidas pelo contratado no caso de antecipação de valores a título de pagamento;
-  - XIII - o prazo de garantia mínima do objeto, observados os prazos mínimos estabelecidos nesta Lei e nas normas técnicas aplicáveis, e as condições de manutenção e assistência técnica, quando for o caso;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 92.** São necessárias em todo contrato cláusulas que estabeleçam:
+
+I - o objeto e seus elementos característicos;
+
+II - a vinculação ao ==edital== de licitação e à ==proposta== do licitante vencedor ou ao ato que tiver autorizado a ==contratação direta== e à respectiva ==proposta==;
+
+III - a legislação aplicável à execução do contrato, inclusive quanto aos casos omissos;
+
+IV - o regime de execução ou a forma de fornecimento;
+
+V - o preço e as condições de pagamento, os critérios, a data-base e a periodicidade do reajustamento de preços e os critérios de atualização monetária entre a data do adimplemento das obrigações e a do efetivo pagamento;
+
+VI - os critérios e a periodicidade da medição, quando for o caso, e o prazo para liquidação e para pagamento;
+
+VII - os prazos de início das etapas de execução, conclusão, entrega, observação e recebimento definitivo, quando for o caso;
+
+VIII - o crédito pelo qual correrá a despesa, com a indicação da classificação funcional programática e da categoria econômica;
+
+IX - a matriz de risco, quando for o caso;
+
+X - o prazo para resposta ao pedido de repactuação de preços, quando for o caso;
+
+XI - o prazo para resposta ao pedido de restabelecimento do equilíbrio econômico-financeiro, quando for o caso;
+
+XII - as garantias oferecidas para assegurar sua plena execução, quando exigidas, inclusive as que forem oferecidas pelo contratado no caso de antecipação de valores a título de pagamento;
+
+XIII - o prazo de garantia mínima do objeto, observados os prazos mínimos estabelecidos nesta Lei e nas normas técnicas aplicáveis, e as condições de manutenção e assistência técnica, quando for o caso;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** Nos contratos decorrentes de contratação direta, a Administração deverá estabelecer cláusula de vinculação ao edital e à proposta do licitante vencedor. **Gabarito:** Errado. **Justificativa:** Na contratação direta a vinculação é ao ato que a autorizou e à respectiva proposta, e não ao edital.
 
@@ -2685,19 +3389,27 @@ Nos contratos de serviços contínuos com dedicação exclusiva de mão de obra 
 
 **Art. 135 · Lei 14.133**
 
-Art. 135. Os preços dos contratos para serviços contínuos com regime de dedicação exclusiva de mão de obra ou com predominância de mão de obra serão repactuados para manutenção do equilíbrio econômico-financeiro, mediante demonstração analítica da variação dos custos contratuais, com data vinculada:
-  - I - à da apresentação da proposta, para custos decorrentes do mercado;
-  - II - ao acordo, à convenção coletiva ou ao dissídio coletivo ao qual a proposta esteja vinculada, para os custos de mão de obra.
-  - § 1º A Administração não se vinculará às disposições contidas em acordos, convenções ou dissídios coletivos de trabalho que tratem de matéria não trabalhista, de pagamento de participação dos trabalhadores nos lucros ou resultados do contratado, ou que estabeleçam direitos não previstos em lei, como valores ou índices obrigatórios de encargos sociais ou previdenciários, bem como de preços para os insumos relacionados ao exercício da atividade.
-  - § 2º É vedado a órgão ou entidade contratante vincular-se às disposições previstas nos acordos, convenções ou dissídios coletivos de trabalho que tratem de obrigações e direitos que somente se aplicam aos contratos com a Administração Pública.
-  - § 3º A repactuação deverá observar o interregno mínimo de 1 (um) ano, contado da data da apresentação da proposta ou da data da última repactuação.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 135.** Os preços dos contratos para serviços contínuos com regime de dedicação exclusiva de mão de obra ou com ==predominância de mão de obra== serão repactuados para manutenção do ==equilíbrio econômico-financeiro==, mediante demonstração analítica da variação dos custos contratuais, com data vinculada:
+
+I - à da apresentação da proposta, para custos decorrentes do mercado;
+
+II - ao acordo, à convenção coletiva ou ao dissídio coletivo ao qual a proposta esteja vinculada, para os custos de mão de obra.
+
+§ 1º A Administração não se vinculará às disposições contidas em acordos, convenções ou dissídios coletivos de trabalho que tratem de matéria não trabalhista, de pagamento de participação dos trabalhadores nos lucros ou resultados do contratado, ou que estabeleçam direitos não previstos em lei, como valores ou índices obrigatórios de encargos sociais ou previdenciários, bem como de preços para os insumos relacionados ao exercício da atividade.
+
+§ 2º É vedado a órgão ou entidade contratante vincular-se às disposições previstas nos acordos, convenções ou dissídios coletivos de trabalho que tratem de obrigações e direitos que somente se aplicam aos contratos com a Administração Pública.
+
+§ 3º A ==repactuação== deverá observar o interregno mínimo de 1 (um) ano, contado da data da apresentação da proposta ou da data da última ==repactuação==.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — Estratégia Concursos / 2023:** Para manter o equilíbrio econômico-financeiro dos contratos de serviços contínuos em regime de predominância de mão de obra deverá ser realizado o reajustamento em sentido estrito. **Gabarito:** Errado. **Justificativa:** Na dedicação exclusiva ou predominância de mão de obra o equilíbrio vem pela repactuação; o reajustamento em sentido estrito fica para os demais casos.
 
 **Art. 59 · IN 5**
 
-Art. 59. As repactuações não interferem no direito das partes de solicitar, a qualquer momento, a manutenção do equilíbrio econômico dos contratos com base no disposto no art. 65 da Lei nº 8.666, de 1993.
+**Art. 59.** As ==repactuações== não interferem no direito das partes de solicitar, ==a qualquer momento==, a manutenção do ==equilíbrio econômico== dos contratos com base no disposto no art. 65 da Lei nº 8.666, de 1993.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** As repactuações não interferem no direito das partes de solicitar, a qualquer momento, a manutenção do equilíbrio econômico dos contratos. **Gabarito:** Certo. **Justificativa:** A repactuação não impede pedir, a qualquer momento, a manutenção do equilíbrio econômico do contrato.
 
@@ -2743,21 +3455,36 @@ O reajustamento de preços e sua data-base e periodicidade são cláusula necess
 
 **Art. 92 · Lei 14.133**
 
-Art. 92. São necessárias em todo contrato cláusulas que estabeleçam:
-  - I - o objeto e seus elementos característicos;
-  - II - a vinculação ao edital de licitação e à proposta do licitante vencedor ou ao ato que tiver autorizado a contratação direta e à respectiva proposta;
-  - III - a legislação aplicável à execução do contrato, inclusive quanto aos casos omissos;
-  - IV - o regime de execução ou a forma de fornecimento;
-  - V - o preço e as condições de pagamento, os critérios, a data-base e a periodicidade do reajustamento de preços e os critérios de atualização monetária entre a data do adimplemento das obrigações e a do efetivo pagamento;
-  - VI - os critérios e a periodicidade da medição, quando for o caso, e o prazo para liquidação e para pagamento;
-  - VII - os prazos de início das etapas de execução, conclusão, entrega, observação e recebimento definitivo, quando for o caso;
-  - VIII - o crédito pelo qual correrá a despesa, com a indicação da classificação funcional programática e da categoria econômica;
-  - IX - a matriz de risco, quando for o caso;
-  - X - o prazo para resposta ao pedido de repactuação de preços, quando for o caso;
-  - XI - o prazo para resposta ao pedido de restabelecimento do equilíbrio econômico-financeiro, quando for o caso;
-  - XII - as garantias oferecidas para assegurar sua plena execução, quando exigidas, inclusive as que forem oferecidas pelo contratado no caso de antecipação de valores a título de pagamento;
-  - XIII - o prazo de garantia mínima do objeto, observados os prazos mínimos estabelecidos nesta Lei e nas normas técnicas aplicáveis, e as condições de manutenção e assistência técnica, quando for o caso;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 92.** São necessárias em todo contrato cláusulas que estabeleçam:
+
+I - o objeto e seus elementos característicos;
+
+II - a vinculação ao edital de licitação e à proposta do licitante vencedor ou ao ato que tiver autorizado a contratação direta e à respectiva proposta;
+
+III - a legislação aplicável à execução do contrato, inclusive quanto aos casos omissos;
+
+IV - o regime de execução ou a forma de fornecimento;
+
+V - o preço e as condições de pagamento, os critérios, a ==data-base== e a periodicidade do ==reajustamento== de preços e os critérios de atualização monetária entre a data do adimplemento das obrigações e a do efetivo pagamento;
+
+VI - os critérios e a periodicidade da medição, quando for o caso, e o prazo para liquidação e para pagamento;
+
+VII - os prazos de início das etapas de execução, conclusão, entrega, observação e recebimento definitivo, quando for o caso;
+
+VIII - o crédito pelo qual correrá a despesa, com a indicação da classificação funcional programática e da categoria econômica;
+
+IX - a matriz de risco, quando for o caso;
+
+X - o prazo para resposta ao pedido de repactuação de preços, quando for o caso;
+
+XI - o prazo para resposta ao pedido de restabelecimento do equilíbrio econômico-financeiro, quando for o caso;
+
+XII - as garantias oferecidas para assegurar sua plena execução, quando exigidas, inclusive as que forem oferecidas pelo contratado no caso de antecipação de valores a título de pagamento;
+
+XIII - o prazo de garantia mínima do objeto, observados os prazos mínimos estabelecidos nesta Lei e nas normas técnicas aplicáveis, e as condições de manutenção e assistência técnica, quando for o caso;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Considere que um órgão da Administração Pública assinou contrato administrativo com duração plurianual. De acordo com a jurisprudência consolidada do Tribunal de Contas da União (Súmula nº 277/TCU) e com as regras gerais aplicáveis, o interstício mínimo de um ano para a concessão do primeiro reajuste em sentido estrito deve ser contado a partir da data de assinatura do termo de contrato. **Gabarito:** Errado. **Justificativa:** O interstício de um ano conta da data da proposta ou do orçamento, e não da assinatura do contrato.
 
@@ -2767,17 +3494,23 @@ Art. 92. São necessárias em todo contrato cláusulas que estabeleçam:
 
 **Art. 61 · IN 5**
 
-Art. 61. O reajuste em sentido estrito, como espécie de reajuste contratual, consiste na aplicação de índice de correção monetária previsto no contrato, que deverá retratar a variação efetiva do custo de produção, admitida a adoção de índices específicos ou setoriais.
-  - § 1º É admitida estipulação de reajuste em sentido estrito nos contratos de prazo de duração igual ou superior a um ano, desde que não haja regime de dedicação exclusiva de mão de obra.
-  - § 2º O reajuste em sentido estrito terá periodicidade igual ou superior a um ano, sendo o termo inicial do período de correção monetária ou reajuste, a data prevista para apresentação da proposta ou do orçamento a que essa proposta se referir, ou, no caso de novo reajuste, a data a que o anterior tiver se referido.
-  - § 3º São nulos de pleno direito quaisquer expedientes que, na apuração do índice de reajuste, produzam efeitos financeiros equivalentes aos de reajuste de periodicidade inferior à anual.
-  - § 4º Nos casos em que o valor dos contratos de serviços continuados sejam preponderantemente formados pelos custos dos insumos, poderá ser adotado o reajuste de que trata este artigo.
+**Art. 61.** O reajuste em sentido estrito, como espécie de reajuste contratual, consiste na aplicação de ==índice== de correção monetária previsto no contrato, que deverá retratar a variação efetiva do custo de produção, admitida a adoção de índices específicos ou setoriais.
+
+§ 1º É admitida estipulação de reajuste em sentido estrito nos contratos de prazo de duração igual ou superior a um ano, desde que não haja regime de dedicação exclusiva de mão de obra.
+
+§ 2º O reajuste em sentido estrito terá periodicidade igual ou superior a um ano, sendo o termo inicial do período de correção monetária ou reajuste, a data prevista para apresentação da proposta ou do orçamento a que essa proposta se referir, ou, no caso de novo reajuste, a data a que o anterior tiver se referido.
+
+§ 3º São nulos de pleno direito quaisquer expedientes que, na apuração do ==índice== de reajuste, produzam efeitos financeiros equivalentes aos de reajuste de periodicidade inferior à anual.
+
+§ 4º Nos casos em que o valor dos contratos de serviços continuados sejam preponderantemente formados pelos custos dos insumos, poderá ser adotado o reajuste de que trata este artigo.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** São nulos de pleno direito quaisquer expedientes que, na apuração do índice de reajuste, produzam efeitos financeiros equivalentes aos de reajuste de periodicidade inferior à anual. **Gabarito:** Certo. **Justificativa:** É nulo de pleno direito o expediente que produza efeitos de reajuste com periodicidade inferior a um ano.
 
 **Art. 134 · Lei 14.133**
 
-Art. 134. Os preços contratados serão alterados, para mais ou para menos, conforme o caso, se houver, após a data da apresentação da proposta, criação, alteração ou extinção de quaisquer tributos ou encargos legais ou a superveniência de disposições legais, com comprovada repercussão sobre os preços contratados.
+**Art. 134.** Os preços contratados serão alterados, para mais ou para menos, conforme o caso, se houver, após a data da apresentação da proposta, criação, alteração ou extinção de quaisquer tributos ou encargos legais ou a superveniência de disposições legais, com comprovada repercussão sobre os preços contratados.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Os preços contratados serão alterados, para mais ou para menos, se houver, após a data da apresentação da proposta, criação, alteração ou extinção de quaisquer tributos ou encargos legais, ou superveniência de disposições legais, com comprovada repercussão sobre os preços contratados. **Gabarito:** Certo. **Justificativa:** Tributos ou encargos legais criados, alterados ou extintos após a proposta, com repercussão comprovada, alteram os preços para mais ou para menos.
 
@@ -2825,11 +3558,16 @@ O preposto é o representante da contratada na execução do contrato. Deve ser 
 
 **Art. 44 · IN 5**
 
-Art. 44. O preposto da empresa deve ser formalmente designado pela contratada antes do início da prestação dos serviços, em cujo instrumento deverá constar expressamente os poderes e deveres em relação à execução do objeto.
-  - § 1º A indicação ou a manutenção do preposto da empresa poderá ser recusada pelo órgão ou entidade, desde que devidamente justificada, devendo a empresa designar outro para o exercício da atividade.
-  - § 2º As comunicações entre o órgão ou entidade e a contratada devem ser realizadas por escrito sempre que o ato exigir tal formalidade, admitindo-se, excepcionalmente, o uso de mensagem eletrônica para esse fim.
-  - § 3º O órgão ou entidade poderá convocar o preposto para adoção de providências que devam ser cumpridas de imediato.
-  - § 4º A depender da natureza dos serviços, poderá ser exigida a manutenção do preposto da empresa no local da execução do objeto, bem como pode ser estabelecido sistema de escala semanal ou mensal.
+**Art. 44.** O ==preposto== da empresa deve ser formalmente ==designado== pela contratada antes do início da prestação dos serviços, em cujo instrumento deverá constar expressamente os ==poderes e deveres== em relação à execução do objeto.
+
+§ 1º A indicação ou a manutenção do ==preposto== da empresa poderá ser recusada pelo órgão ou entidade, desde que devidamente justificada, devendo a empresa designar outro para o exercício da atividade.
+
+§ 2º As comunicações entre o órgão ou entidade e a contratada devem ser realizadas por escrito sempre que o ato exigir tal formalidade, admitindo-se, excepcionalmente, o uso de mensagem eletrônica para esse fim.
+
+§ 3º O órgão ou entidade poderá convocar o ==preposto== para adoção de providências que devam ser cumpridas de imediato.
+
+§ 4º A depender da natureza dos serviços, poderá ser exigida a manutenção do ==preposto== da empresa no local da execução do objeto, bem como pode ser estabelecido sistema de escala semanal ou mensal.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** O preposto da empresa deve ser formalmente designado pela Administração antes do início da prestação dos serviços, em instrumento que contenha expressamente os poderes e deveres em relação à execução do objeto. **Gabarito:** Errado. **Justificativa:** O preposto é designado formalmente pela contratada, antes do início, e não pela Administração.
 
@@ -2879,7 +3617,8 @@ O preposto é o representante do contratado na execução do contrato. Conforme 
 
 **Art. 118 · Lei 14.133**
 
-Art. 118. O contratado deverá manter preposto aceito pela Administração no local da obra ou do serviço para representá-lo na execução do contrato.
+**Art. 118.** O contratado deverá manter ==preposto== aceito pela Administração no ==local da obra ou do serviço== para representá-lo na execução do contrato.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** A indicação de preposto pelo contratado depende da aceitação da Administração e sua manutenção deve ocorrer no local da obra ou do serviço, de modo a permitir a representação do particular durante a execução contratual. **Gabarito:** Certo. **Justificativa:** O preposto depende de aceitação da Administração e permanece no local da obra ou do serviço para representar o contratado.
 
@@ -2940,18 +3679,30 @@ O contrato deve ser executado fielmente pelas partes, e cada uma responde pelas 
 
 **Art. 140 · Lei 14.133**
 
-Art. 140. O objeto do contrato será recebido:
-  - I - em se tratando de obras e serviços:
-  - a) provisoriamente, pelo responsável por seu acompanhamento e fiscalização, mediante termo detalhado, quando verificado o cumprimento das exigências de caráter técnico;
-  - b) definitivamente, por servidor ou comissão designada pela autoridade competente, mediante termo detalhado que comprove o atendimento das exigências contratuais;
-  - II - em se tratando de compras:
-  - a) provisoriamente, de forma sumária, pelo responsável por seu acompanhamento e fiscalização, com verificação posterior da conformidade do material com as exigências contratuais;
-  - b) definitivamente, por servidor ou comissão designada pela autoridade competente, mediante termo detalhado que comprove o atendimento das exigências contratuais.
-  - § 1º O objeto do contrato poderá ser rejeitado, no todo ou em parte, quando estiver em desacordo com o contrato.
-  - § 2º O recebimento provisório ou definitivo não excluirá a responsabilidade civil pela solidez e pela segurança da obra ou serviço nem a responsabilidade ético-profissional pela perfeita execução do contrato, nos limites estabelecidos pela lei ou pelo contrato.
-  - § 3º Os prazos e os métodos para a realização dos recebimentos provisório e definitivo serão definidos em regulamento ou no contrato.
-  - § 4º Salvo disposição em contrário constante do edital ou de ato normativo, os ensaios, os testes e as demais provas para aferição da boa execução do objeto do contrato exigidos por normas técnicas oficiais correrão por conta do contratado.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 140.** O objeto do contrato será recebido:
+
+I - em se tratando de obras e serviços:
+
+a) provisoriamente, pelo responsável por seu acompanhamento e fiscalização, mediante termo detalhado, quando verificado o cumprimento das exigências de caráter técnico;
+
+b) definitivamente, por servidor ou comissão designada pela autoridade competente, mediante termo detalhado que comprove o atendimento das exigências contratuais;
+
+II - em se tratando de compras:
+
+a) provisoriamente, de forma sumária, pelo responsável por seu acompanhamento e fiscalização, com verificação posterior da conformidade do material com as exigências contratuais;
+
+b) definitivamente, por servidor ou comissão designada pela autoridade competente, mediante termo detalhado que comprove o atendimento das exigências contratuais.
+
+§ 1º O objeto do contrato poderá ser rejeitado, no todo ou em parte, quando estiver em desacordo com o contrato.
+
+§ 2º O recebimento provisório ou definitivo não excluirá a responsabilidade civil pela ==solidez== e pela segurança da obra ou serviço nem a responsabilidade ético-profissional pela perfeita execução do contrato, nos limites estabelecidos pela lei ou pelo contrato.
+
+§ 3º Os prazos e os métodos para a realização dos recebimentos provisório e definitivo serão definidos em regulamento ou no contrato.
+
+§ 4º Salvo disposição em contrário constante do edital ou de ato normativo, os ensaios, os testes e as demais provas para aferição da boa execução do objeto do contrato exigidos por normas técnicas oficiais correrão por conta do contratado.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** O recebimento provisório e o recebimento definitivo de obras e serviços de engenharia são realizados, respectivamente, pelo fiscal do contrato (ou comissão designada) e pelo gestor do contrato (ou servidor/comissão de recebimento definitivo). **Gabarito:** Certo. **Justificativa:** Em obras e serviços, o recebimento provisório cabe ao responsável pelo acompanhamento e fiscalização e o definitivo a servidor ou comissão designada, ou ao gestor.
 
@@ -2961,42 +3712,63 @@ Art. 140. O objeto do contrato será recebido:
 
 **Art. 115 · Lei 14.133**
 
-Art. 115. O contrato deverá ser executado fielmente pelas partes, de acordo com as cláusulas avençadas e as normas desta Lei, e cada parte responderá pelas consequências de sua inexecução total ou parcial.
-  - § 1º É proibido à Administração retardar imotivadamente a execução de obra ou serviço, ou de suas parcelas, inclusive na hipótese de posse do respectivo chefe do Poder Executivo ou de novo titular no órgão ou entidade contratante.
-  - § 2º (VETADO).
-  - § 3º (VETADO).
-  - § 4º Nas contratações de obras e serviços de engenharia, sempre que a responsabilidade pelo licenciamento ambiental for da Administração, a manifestação prévia ou licença prévia, quando cabíveis, deverão ser obtidas antes da divulgação do edital. (Promulgação partes vetadas)
-  - § 5º Em caso de impedimento, ordem de paralisação ou suspensão do contrato, o cronograma de execução será prorrogado automaticamente pelo tempo correspondente, anotadas tais circunstâncias mediante simples apostila.
-  - § 6º Nas contratações de obras, verificada a ocorrência do disposto no § 5º deste artigo por mais de 1 (um) mês, a Administração deverá divulgar, em sítio eletrônico oficial e em placa a ser afixada em local da obra de fácil visualização pelos cidadãos, aviso público de obra paralisada, com o motivo e o responsável pela inexecução temporária do objeto do contrato e a data prevista para o reinício da sua execução.
-  - § 7º Os textos com as informações de que trata o § 6º deste artigo deverão ser elaborados pela Administração.
+**Art. 115.** O contrato deverá ser executado fielmente pelas partes, de acordo com as cláusulas avençadas e as normas desta Lei, e cada parte responderá pelas consequências de sua inexecução total ou parcial.
+
+§ 1º É proibido à Administração retardar imotivadamente a execução de obra ou serviço, ou de suas parcelas, inclusive na hipótese de posse do respectivo chefe do Poder Executivo ou de novo titular no órgão ou entidade contratante.
+
+§ 2º (VETADO).
+
+§ 3º (VETADO).
+
+§ 4º Nas contratações de obras e serviços de engenharia, sempre que a responsabilidade pelo licenciamento ambiental for da Administração, a manifestação prévia ou licença prévia, quando cabíveis, deverão ser obtidas antes da divulgação do edital. (Promulgação partes vetadas)
+
+§ 5º Em caso de impedimento, ordem de paralisação ou suspensão do contrato, o cronograma de execução será prorrogado automaticamente pelo tempo correspondente, anotadas tais circunstâncias mediante simples apostila.
+
+§ 6º Nas contratações de obras, verificada a ocorrência do disposto no § 5º deste artigo por mais de 1 (um) mês, a Administração deverá divulgar, em sítio eletrônico oficial e em placa a ser afixada em local da obra de fácil visualização pelos cidadãos, aviso público de obra paralisada, com o motivo e o responsável pela inexecução temporária do objeto do contrato e a data prevista para o reinício da sua execução.
+
+§ 7º Os textos com as informações de que trata o § 6º deste artigo deverão ser elaborados pela Administração.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** A posse de novo chefe do Poder Executivo ou de novo titular no órgão ou entidade contratante não constitui, por si só, fundamento legítimo para retardar a execução da obra ou do serviço, sendo vedado o retardamento imotivado inclusive nessas hipóteses. **Gabarito:** Certo. **Justificativa:** Posse de novo chefe do Executivo ou de novo titular do órgão não justifica retardar a execução; o retardamento imotivado é vedado.
 
 **Art. 119 · Lei 14.133**
 
-Art. 119. O contratado será obrigado a reparar, corrigir, remover, reconstruir ou substituir, a suas expensas, no total ou em parte, o objeto do contrato em que se verificarem vícios, defeitos ou incorreções resultantes de sua execução ou de materiais nela empregados.
+**Art. 119.** O contratado será obrigado a reparar, corrigir, remover, reconstruir ou substituir, a suas expensas, no total ou em parte, o objeto do contrato em que se verificarem vícios, defeitos ou incorreções resultantes de sua execução ou de materiais nela empregados.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** Identificada incorreção decorrente dos materiais empregados na execução, a Administração poderá determinar sua correção ou substituição, cabendo-lhe suportar os custos quando não houver demonstração de culpa do contratado na escolha do material utilizado. **Gabarito:** Errado. **Justificativa:** O contratado corrige às suas expensas o objeto com vício nos materiais, com ou sem culpa; não se exige demonstração de culpa.
 
 **Art. 121 · Lei 14.133**
 
-Art. 121. Somente o contratado será responsável pelos encargos trabalhistas, previdenciários, fiscais e comerciais resultantes da execução do contrato.
-  - § 1º A inadimplência do contratado em relação aos encargos trabalhistas, fiscais e comerciais não transferirá à Administração a responsabilidade pelo seu pagamento e não poderá onerar o objeto do contrato nem restringir a regularização e o uso das obras e das edificações, inclusive perante o registro de imóveis, ressalvada a hipótese prevista no § 2º deste artigo.
-  - § 2º Exclusivamente nas contratações de serviços contínuos com regime de dedicação exclusiva de mão de obra, a Administração responderá solidariamente pelos encargos previdenciários e subsidiariamente pelos encargos trabalhistas se comprovada falha na fiscalização do cumprimento das obrigações do contratado.
-  - § 3º Nas contratações de serviços contínuos com regime de dedicação exclusiva de mão de obra, para assegurar o cumprimento de obrigações trabalhistas pelo contratado, a Administração, mediante disposição em edital ou em contrato, poderá, entre outras medidas:
-  - I - exigir caução, fiança bancária ou contratação de seguro-garantia com cobertura para verbas rescisórias inadimplidas;
-  - II - condicionar o pagamento à comprovação de quitação das obrigações trabalhistas vencidas relativas ao contrato;
-  - III - efetuar o depósito de valores em conta vinculada;
-  - IV - em caso de inadimplemento, efetuar diretamente o pagamento das verbas trabalhistas, que serão deduzidas do pagamento devido ao contratado;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 121.** Somente o contratado será responsável pelos encargos trabalhistas, previdenciários, fiscais e comerciais resultantes da execução do contrato.
+
+§ 1º A inadimplência do contratado em relação aos encargos trabalhistas, fiscais e comerciais não transferirá à Administração a responsabilidade pelo seu pagamento e não poderá onerar o objeto do contrato nem restringir a regularização e o uso das obras e das edificações, inclusive perante o registro de imóveis, ressalvada a hipótese prevista no § 2º deste artigo.
+
+§ 2º Exclusivamente nas contratações de serviços contínuos com regime de dedicação exclusiva de mão de obra, a Administração responderá solidariamente pelos encargos previdenciários e subsidiariamente pelos encargos trabalhistas se comprovada falha na fiscalização do cumprimento das obrigações do contratado.
+
+§ 3º Nas contratações de serviços contínuos com regime de dedicação exclusiva de mão de obra, para assegurar o cumprimento de obrigações trabalhistas pelo contratado, a Administração, mediante disposição em edital ou em contrato, poderá, entre outras medidas:
+
+I - exigir caução, fiança bancária ou contratação de seguro-garantia com cobertura para verbas rescisórias inadimplidas;
+
+II - condicionar o pagamento à comprovação de quitação das obrigações trabalhistas vencidas relativas ao contrato;
+
+III - efetuar o depósito de valores em conta vinculada;
+
+IV - em caso de inadimplemento, efetuar diretamente o pagamento das verbas trabalhistas, que serão deduzidas do pagamento devido ao contratado;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** A atribuição legal ao contratado da responsabilidade pelos encargos trabalhistas, previdenciários, fiscais e comerciais não se modifica em razão da fiscalização exercida pela Administração durante a execução, permanecendo tais obrigações vinculadas ao particular contratado. **Gabarito:** Certo. **Justificativa:** Somente o contratado responde pelos encargos trabalhistas, previdenciários, fiscais e comerciais; a fiscalização não muda essa atribuição.
 
 **Art. 30 · Decreto 44.330**
 
-Art. 30. As decisões sobre as solicitações e as reclamações relacionadas à execução dos contratos e os indeferimentos aos requerimentos manifestamente impertinentes, meramente protelatórios ou de nenhum interesse para a boa execução do contrato serão efetuados no prazo de um mês, contado da data do protocolo do requerimento, exceto se houver disposição legal ou cláusula contratual que estabeleça prazo específico.
-  - § 1º O prazo de que trata o caput poderá ser prorrogado uma vez, por igual período, desde que motivado.
-  - § 2º As decisões de que trata o caput serão tomadas pelo fiscal do contrato, pelo gestor do contrato ou pela autoridade superior, nos limites de suas competências. Subseção XIII Orientações gerais
+**Art. 30.** As decisões sobre as solicitações e as reclamações relacionadas à execução dos contratos e os indeferimentos aos requerimentos manifestamente impertinentes, meramente protelatórios ou de nenhum interesse para a boa execução do contrato serão efetuados no prazo de ==um mês==, contado da data do protocolo do requerimento, exceto se houver disposição legal ou cláusula contratual que estabeleça prazo específico.
+
+§ 1º O prazo de que trata o caput poderá ser prorrogado uma vez, por igual período, desde que motivado.
+
+§ 2º As decisões de que trata o caput serão tomadas pelo fiscal do contrato, pelo gestor do contrato ou pela autoridade superior, nos limites de suas competências. Subseção XIII Orientações gerais
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** No âmbito da Administração Pública direta, autárquica e fundacional do Distrito Federal, as decisões sobre as solicitações e as reclamações relacionadas à execução dos contratos deverão ser efetuadas, em regra, a contar da data do protocolo do requerimento, sob pena de violação ao Decreto Distrital nº 44.330/2023, no prazo de: - A) 15 (quinze) dias, vedada qualquer prorrogação. - B) 1 (um) mês, permitida a prorrogação uma vez por igual período, desde que motivada. - C) 60 (sessenta) dias, com prorrogação automática por mais 30 dias. - D) 5 (cinco) dias úteis, para fins de saneamento processual. - E) 30 (trinta) dias úteis, vedada a extensão do prazo na vigência contratual. **Gabarito:** B. **Justificativa:** Solicitações e reclamações sobre a execução são decididas em um mês do protocolo, prorrogável uma vez por igual período, se motivado, e não em 30 dias úteis.
 
@@ -3004,17 +3776,23 @@ Art. 30. As decisões sobre as solicitações e as reclamações relacionadas à
 
 **Art. 45 · IN 5**
 
-Art. 45. Após a assinatura do contrato, sempre que a natureza da prestação dos serviços exigir, o órgão ou entidade deverá promover reunião inicial para apresentação do plano de fiscalização, que conterá informações acerca das obrigações contratuais, dos mecanismos de fiscalização, das estratégias para execução do objeto, do plano complementar de execução da contratada, quando houver, do método de aferição dos resultados e das sanções aplicáveis, dentre outros.
-  - § 1º Os assuntos tratados na reunião inicial devem ser registrados em ata e, preferencialmente, estarem presentes o gestor, o fiscal ou equipe responsável pela fiscalização do contrato, o preposto da empresa e, se for o caso, o servidor ou a equipe de Planejamento da Contratação.
-  - § 2º O órgão ou entidade contratante deverá realizar reuniões periódicas com o preposto, de modo a garantir a qualidade da execução e os resultados previstos para a prestação dos serviços.
-  - § 3º Em caráter excepcional, devidamente justificado e mediante autorização da autoridade competente do setor de licitações, o prazo inicial da prestação de serviços ou das suas etapas poderão sofrer alterações, desde que requerido pela contratada antes da data prevista para o início dos serviços ou das respectivas etapas, cumpridas as formalidades exigidas pela legislação.
-  - § 4º Na análise do pedido de que trata o § 3º deste artigo, a Administração deverá observar se o seu acolhimento não viola as regras do ato convocatório, a isonomia, o interesse público ou qualidade da execução do objeto, devendo ficar registrado que os pagamentos serão realizados em conformidade com a efetiva prestação dos serviços.
+**Art. 45.** Após a assinatura do contrato, sempre que a natureza da prestação dos serviços exigir, o órgão ou entidade deverá promover reunião inicial para apresentação do plano de fiscalização, que conterá informações acerca das obrigações contratuais, dos mecanismos de fiscalização, das estratégias para execução do objeto, do plano complementar de execução da contratada, quando houver, do método de aferição dos resultados e das sanções aplicáveis, dentre outros.
+
+§ 1º Os assuntos tratados na reunião inicial devem ser registrados em ata e, preferencialmente, estarem presentes o gestor, o fiscal ou equipe responsável pela fiscalização do contrato, o preposto da empresa e, se for o caso, o servidor ou a equipe de Planejamento da Contratação.
+
+§ 2º O órgão ou entidade contratante deverá realizar reuniões periódicas com o preposto, de modo a garantir a qualidade da execução e os resultados previstos para a prestação dos serviços.
+
+§ 3º Em caráter excepcional, devidamente justificado e mediante autorização da autoridade competente do setor de licitações, o prazo inicial da prestação de serviços ou das suas etapas poderão sofrer alterações, desde que requerido pela contratada antes da data prevista para o início dos serviços ou das respectivas etapas, cumpridas as formalidades exigidas pela legislação.
+
+§ 4º Na análise do pedido de que trata o § 3º deste artigo, a Administração deverá observar se o seu acolhimento não viola as regras do ato convocatório, a isonomia, o interesse público ou qualidade da execução do objeto, devendo ficar registrado que os pagamentos serão realizados em conformidade com a efetiva prestação dos serviços.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** A reunião inicial para apresentação do plano de fiscalização constitui ato procedimental de realização compulsória e obrigatória para todos os contratos celebrados sob o regime de execução indireta, inclusive nas contratações simplificadas de pronto pagamento e entrega imediata de bens comuns. **Gabarito:** Errado. **Justificativa:** A reunião inicial é realizada quando a natureza da prestação exigir, e não compulsória e obrigatória em todos os contratos.
 
 **Art. 132 · Lei 14.133**
 
-Art. 132. A formalização do termo aditivo é condição para a execução, pelo contratado, das prestações determinadas pela Administração no curso da execução do contrato, salvo nos casos de justificada necessidade de antecipação de seus efeitos, hipótese em que a formalização deverá ocorrer no prazo máximo de 1 (um) mês.
+**Art. 132.** A formalização do termo aditivo é condição para a execução, pelo contratado, das prestações determinadas pela Administração no curso da execução do contrato, salvo nos casos de justificada necessidade de antecipação de seus efeitos, hipótese em que a formalização deverá ocorrer no prazo máximo de 1 (um) mês.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** A formalização do termo aditivo é condição para a execução, pelo contratado, das prestações determinadas pela Administração no curso do contrato, salvo justificada necessidade de antecipar seus efeitos, caso em que a formalização deve ocorrer em, no máximo, um mês. **Gabarito:** Certo. **Justificativa:** O termo aditivo condiciona a execução das prestações novas; na antecipação justificada, a formalização sai em até um mês.
 
@@ -3083,15 +3861,24 @@ Os procedimentos auxiliares incluem credenciamento, pré-qualificação, procedi
 
 **Art. 86 · Lei 14.133**
 
-Art. 86. O órgão ou entidade gerenciadora deverá, na fase preparatória do processo licitatório, para fins de registro de preços, realizar procedimento público de intenção de registro de preços para, nos termos de regulamento, possibilitar, pelo prazo mínimo de 8 (oito) dias úteis, a participação de outros órgãos ou entidades na respectiva ata e determinar a estimativa total de quantidades da contratação.
-  - § 1º O procedimento previsto no caput deste artigo será dispensável quando o órgão ou entidade gerenciadora for o único contratante.
-  - § 2º Se não participarem do procedimento previsto no caput deste artigo, os órgãos e entidades poderão aderir à ata de registro de preços na condição de não participantes, observados os seguintes requisitos:
-  - I - apresentação de justificativa da vantagem da adesão, inclusive em situações de provável desabastecimento ou descontinuidade de serviço público;
-  - II - demonstração de que os valores registrados estão compatíveis com os valores praticados pelo mercado na forma do art. 23 desta Lei;
-  - III - prévias consulta e aceitação do órgão ou entidade gerenciadora e do fornecedor.
-  - § 3º A faculdade de aderir à ata de registro de preços na condição de não participante poderá ser exercida: (Redação dada pela Lei nº 14.770, de 2023)
-  - I - por órgãos e entidades da Administração Pública federal, estadual, distrital e municipal, relativamente a ata de registro de preços de órgão ou entidade gerenciadora federal, estadual ou distrital; ou (Incluído pela Lei nº 14.770, de 2023)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 86.** O órgão ou entidade gerenciadora deverá, na fase preparatória do processo licitatório, para fins de registro de preços, realizar procedimento público de intenção de registro de preços para, nos termos de regulamento, possibilitar, pelo prazo mínimo de 8 (oito) dias úteis, a participação de outros órgãos ou entidades na respectiva ata e determinar a estimativa total de quantidades da contratação.
+
+§ 1º O procedimento previsto no caput deste artigo será dispensável quando o órgão ou entidade gerenciadora for o único contratante.
+
+§ 2º Se não participarem do procedimento previsto no caput deste artigo, os órgãos e entidades poderão aderir à ==ata de registro de preços== na condição de não participantes, observados os seguintes requisitos:
+
+I - apresentação de justificativa da vantagem da adesão, inclusive em situações de provável desabastecimento ou descontinuidade de serviço público;
+
+II - demonstração de que os valores registrados estão compatíveis com os valores praticados pelo mercado na forma do art. 23 desta Lei;
+
+III - prévias consulta e aceitação do órgão ou entidade gerenciadora e do fornecedor.
+
+§ 3º A faculdade de aderir à ==ata de registro de preços== na condição de não participante poderá ser exercida: (Redação dada pela Lei nº 14.770, de 2023)
+
+I - por órgãos e entidades da Administração Pública federal, estadual, distrital e municipal, relativamente a ==ata de registro de preços== de órgão ou entidade gerenciadora federal, estadual ou distrital; ou (Incluído pela Lei nº 14.770, de 2023)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A soma total de todas as adesões de órgãos não participantes (caronas) a uma Ata de Registro de Preços não poderá exceder ao quíntuplo do quantitativo de cada item registrado para o órgão gerenciador. **Gabarito:** Errado. **Justificativa:** O limite global das adesões de caronas é o dobro do quantitativo registrado de cada item, e não o quíntuplo.
 
@@ -3101,22 +3888,38 @@ Art. 86. O órgão ou entidade gerenciadora deverá, na fase preparatória do pr
 
 **Art. 80 · Lei 14.133**
 
-Art. 80. A pré-qualificação é o procedimento técnico-administrativo para selecionar previamente:
-  - I - licitantes que reúnam condições de habilitação para participar de futura licitação ou de licitação vinculada a programas de obras ou de serviços objetivamente definidos;
-  - II - bens que atendam às exigências técnicas ou de qualidade estabelecidas pela Administração.
-  - § 1º Na pré-qualificação observar-se-á o seguinte:
-  - I - quando aberta a licitantes, poderão ser dispensados os documentos que já constarem do registro cadastral;
-  - II - quando aberta a bens, poderá ser exigida a comprovação de qualidade.
-  - § 2º O procedimento de pré-qualificação ficará permanentemente aberto para a inscrição de interessados.
-  - § 3º Quanto ao procedimento de pré-qualificação, constarão do edital:
-  - I - as informações mínimas necessárias para definição do objeto;
-  - II - a modalidade, a forma da futura licitação e os critérios de julgamento.
-  - § 4º A apresentação de documentos far-se-á perante órgão ou comissão indicada pela Administração, que deverá examiná- los no prazo máximo de 10 (dez) dias úteis e determinar correção ou reapresentação de documentos, quando for o caso, com vistas à ampliação da competição.
-  - § 5º Os bens e os serviços pré-qualificados deverão integrar o catálogo de bens e serviços da Administração.
-  - § 6º A pré-qualificação poderá ser realizada em grupos ou segmentos, segundo as especialidades dos fornecedores.
-  - § 7º A pré-qualificação poderá ser parcial ou total, com alguns ou todos os requisitos técnicos ou de habilitação necessários à contratação, assegurada, em qualquer hipótese, a igualdade de condições entre os concorrentes.
-  - § 8º Quanto ao prazo, a pré-qualificação terá validade:
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 80.** A ==pré-qualificação== é o procedimento técnico-administrativo para selecionar previamente:
+
+I - licitantes que reúnam condições de habilitação para participar de futura licitação ou de licitação vinculada a programas de obras ou de serviços objetivamente definidos;
+
+II - ==bens== que atendam às exigências técnicas ou de qualidade estabelecidas pela Administração.
+
+§ 1º Na ==pré-qualificação== observar-se-á o seguinte:
+
+I - quando aberta a licitantes, poderão ser dispensados os documentos que já constarem do registro cadastral;
+
+II - quando aberta a ==bens==, poderá ser exigida a comprovação de qualidade.
+
+§ 2º O procedimento de ==pré-qualificação== ficará permanentemente aberto para a inscrição de interessados.
+
+§ 3º Quanto ao procedimento de ==pré-qualificação==, constarão do edital:
+
+I - as informações mínimas necessárias para definição do objeto;
+
+II - a modalidade, a forma da futura licitação e os critérios de julgamento.
+
+§ 4º A apresentação de documentos far-se-á perante órgão ou comissão indicada pela Administração, que deverá examiná- los no prazo máximo de 10 (dez) dias úteis e determinar correção ou reapresentação de documentos, quando for o caso, com vistas à ampliação da competição.
+
+§ 5º Os ==bens== e os serviços pré-qualificados deverão integrar o catálogo de ==bens== e serviços da Administração.
+
+§ 6º A ==pré-qualificação== poderá ser realizada em grupos ou segmentos, segundo as especialidades dos ==fornecedores==.
+
+§ 7º A ==pré-qualificação== poderá ser parcial ou total, com alguns ou todos os requisitos técnicos ou de habilitação necessários à contratação, assegurada, em qualquer hipótese, a igualdade de condições entre os concorrentes.
+
+§ 8º Quanto ao prazo, a ==pré-qualificação== terá validade:
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A pré-qualificação é procedimento seletivo prévio que serve estritamente para identificar fornecedores que reúnam condições de habilitação, sendo vedada a pré-qualificação de marcas ou modelos de bens de consumo. **Gabarito:** Errado. **Justificativa:** A pré-qualificação seleciona licitantes e também bens que atendam a exigências técnicas ou de qualidade; não é estritamente para fornecedores.
 
@@ -3124,17 +3927,28 @@ Art. 80. A pré-qualificação é o procedimento técnico-administrativo para se
 
 **Art. 79 · Lei 14.133**
 
-Art. 79. O credenciamento poderá ser usado nas seguintes hipóteses de contratação: Regulamento
-  - I - paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas;
-  - II - com seleção a critério de terceiros: caso em que a seleção do contratado está a cargo do beneficiário direto da prestação;
-  - III - em mercados fluidos: caso em que a flutuação constante do valor da prestação e das condições de contratação inviabiliza a seleção de agente por meio de processo de licitação.
-  - IV - comércio eletrônico: caso em que a Administração visa a contratar bens e serviços comuns padronizados ofertados no Sistema de Compras Expressas (Sicx). (Incluído pela Lei nº 15.266, de 2025) Regulamento Vigência
-  - Parágrafo único. Os procedimentos de credenciamento serão definidos em regulamento, observadas as seguintes regras:
-  - § 1º Os procedimentos de credenciamento serão definidos em regulamento, observadas as seguintes regras: (Redação dada pela Lei nº 15.266, de 2025)
-  - I - a Administração deverá divulgar e manter à disposição do público, em sítio eletrônico oficial, edital de chamamento de interessados, de modo a permitir o cadastramento permanente de novos interessados;
-  - II - na hipótese do inciso I do caput deste artigo, quando o objeto não permitir a contratação imediata e simultânea de todos os credenciados, deverão ser adotados critérios objetivos de distribuição da demanda;
-  - III - o edital de chamamento de interessados deverá prever as condições padronizadas de contratação e, nas hipóteses dos incisos I e II do caput deste artigo, deverá definir o valor da contratação;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 79.** O ==credenciamento== poderá ser usado nas seguintes hipóteses de contratação: Regulamento
+
+I - paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas;
+
+II - com seleção a critério de terceiros: caso em que a seleção do contratado está a cargo do beneficiário direto da prestação;
+
+III - em mercados fluidos: caso em que a flutuação constante do valor da prestação e das condições de contratação inviabiliza a seleção de agente por meio de processo de licitação.
+
+IV - comércio eletrônico: caso em que a Administração visa a contratar ==bens== e serviços comuns padronizados ofertados no Sistema de Compras Expressas (Sicx). (Incluído pela Lei nº 15.266, de 2025) Regulamento Vigência
+
+Parágrafo único. Os procedimentos de ==credenciamento== serão definidos em regulamento, observadas as seguintes regras:
+
+§ 1º Os procedimentos de ==credenciamento== serão definidos em regulamento, observadas as seguintes regras: (Redação dada pela Lei nº 15.266, de 2025)
+
+I - a Administração deverá divulgar e manter à disposição do público, em sítio eletrônico oficial, edital de chamamento de interessados, de modo a permitir o cadastramento permanente de novos interessados;
+
+II - na hipótese do inciso I do caput deste artigo, quando o objeto não permitir a contratação imediata e simultânea de todos os credenciados, deverão ser adotados critérios objetivos de distribuição da demanda;
+
+III - o edital de chamamento de interessados deverá prever as condições padronizadas de contratação e, nas hipóteses dos incisos I e II do caput deste artigo, deverá definir o valor da contratação;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** O credenciamento é procedimento auxiliar de licitação adequado para situações em que a administração pública busca contratar múltiplos prestadores de serviços em paralelo, aplicando-se tabela de preços unificada fixada pelo próprio órgão. **Gabarito:** Certo. **Justificativa:** O credenciamento atende contratações paralelas e não excludentes, com condições padronizadas e valor definido pela Administração no edital.
 
@@ -3142,7 +3956,8 @@ Art. 79. O credenciamento poderá ser usado nas seguintes hipóteses de contrata
 
 **Art. 83 · Lei 14.133**
 
-Art. 83. A existência de preços registrados implicará compromisso de fornecimento nas condições estabelecidas, mas não obrigará a Administração a contratar, facultada a realização de licitação específica para a aquisição pretendida, desde que devidamente motivada.
+**Art. 83.** A existência de preços registrados implicará compromisso de fornecimento nas condições estabelecidas, mas não obrigará a Administração a contratar, facultada a realização de licitação específica para a aquisição pretendida, desde que devidamente motivada.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A ata de registro de preços possui natureza jurídica de contrato de fornecimento imediato de bens, gerando para a administração pública o dever de adquirir os itens adjudicados. **Gabarito:** Errado. **Justificativa:** Preço registrado gera compromisso de fornecimento do beneficiário, mas não obriga a Administração a contratar; a ata não é contrato de fornecimento imediato.
 
@@ -3150,15 +3965,24 @@ Art. 83. A existência de preços registrados implicará compromisso de fornecim
 
 **Art. 81 · Lei 14.133**
 
-Art. 81. A Administração poderá solicitar à iniciativa privada, mediante procedimento aberto de manifestação de interesse a ser iniciado com a publicação de edital de chamamento público, a propositura e a realização de estudos, investigações, levantamentos e projetos de soluções inovadoras que contribuam com questões de relevância pública, na forma de regulamento.
-  - § 1º Os estudos, as investigações, os levantamentos e os projetos vinculados à contratação e de utilidade para a licitação, realizados pela Administração ou com a sua autorização, estarão à disposição dos interessados, e o vencedor da licitação deverá ressarcir os dispêndios correspondentes, conforme especificado no edital.
-  - § 2º A realização, pela iniciativa privada, de estudos, investigações, levantamentos e projetos em decorrência do procedimento de manifestação de interesse previsto no caput deste artigo:
-  - I - não atribuirá ao realizador direito de preferência no processo licitatório;
-  - II - não obrigará o poder público a realizar licitação;
-  - III - não implicará, por si só, direito a ressarcimento de valores envolvidos em sua elaboração;
-  - IV - será remunerada somente pelo vencedor da licitação, vedada, em qualquer hipótese, a cobrança de valores do poder público.
-  - § 3º Para aceitação dos produtos e serviços de que trata o caput deste artigo, a Administração deverá elaborar parecer fundamentado com a demonstração de que o produto ou serviço entregue é adequado e suficiente à compreensão do objeto, de que as premissas adotadas são compatíveis com as reais necessidades do órgão e de que a metodologia proposta é a que propicia maior economia e vantagem entre as demais possíveis.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 81.** A Administração poderá solicitar à iniciativa privada, mediante procedimento aberto de manifestação de interesse a ser iniciado com a publicação de edital de chamamento público, a propositura e a realização de estudos, investigações, levantamentos e projetos de soluções inovadoras que contribuam com questões de relevância pública, na forma de regulamento.
+
+§ 1º Os estudos, as investigações, os levantamentos e os projetos vinculados à contratação e de utilidade para a licitação, realizados pela Administração ou com a sua autorização, estarão à disposição dos interessados, e o vencedor da licitação deverá ressarcir os dispêndios correspondentes, conforme especificado no edital.
+
+§ 2º A realização, pela iniciativa privada, de estudos, investigações, levantamentos e projetos em decorrência do ==procedimento de manifestação de interesse== previsto no caput deste artigo:
+
+I - não atribuirá ao realizador direito de preferência no processo licitatório;
+
+II - não obrigará o poder público a realizar licitação;
+
+III - não implicará, por si só, direito a ressarcimento de valores envolvidos em sua elaboração;
+
+IV - será remunerada somente pelo vencedor da licitação, vedada, em qualquer hipótese, a cobrança de valores do poder público.
+
+§ 3º Para aceitação dos produtos e serviços de que trata o caput deste artigo, a Administração deverá elaborar parecer fundamentado com a demonstração de que o produto ou serviço entregue é adequado e suficiente à compreensão do objeto, de que as premissas adotadas são compatíveis com as reais necessidades do órgão e de que a metodologia proposta é a que propicia maior economia e vantagem entre as demais possíveis.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** O particular que participar de procedimento de manifestação de interesse (PMI), fornecendo estudos e projetos à administração pública, fica impedido de participar da licitação subsequente de execução das obras correspondentes. **Gabarito:** Errado. **Justificativa:** O PMI não atribui preferência ao autor dos estudos nem obriga a licitar; o item cria um impedimento não previsto para o procedimento.
 
@@ -3166,8 +3990,10 @@ Art. 81. A Administração poderá solicitar à iniciativa privada, mediante pro
 
 **Art. 84 · Lei 14.133**
 
-Art. 84. O prazo de vigência da ata de registro de preços será de 1 (um) ano e poderá ser prorrogado, por igual período, desde que comprovado o preço vantajoso.
-  - Parágrafo único. O contrato decorrente da ata de registro de preços terá sua vigência estabelecida em conformidade com as disposições nela contidas.
+**Art. 84.** O prazo de vigência da ==ata de registro de preços== será de 1 (um) ano e poderá ser prorrogado, por igual período, desde que comprovado o preço vantajoso.
+
+Parágrafo único. O contrato decorrente da ==ata de registro de preços== terá sua vigência estabelecida em conformidade com as disposições nela contidas.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** O prazo de vigência da ata de registro de preços será de 1 (um) ano e poderá ser prorrogado, por igual período, desde que comprovado que as condições e os preços registrados permanecem vantajosos. **Gabarito:** Certo. **Justificativa:** A ata de registro de preços vale um ano e é prorrogável por igual período, desde que o preço continue vantajoso.
 
@@ -3177,28 +4003,45 @@ Art. 84. O prazo de vigência da ata de registro de preços será de 1 (um) ano 
 
 **Art. 6 · Lei 14.133**
 
-Art. 6º Para os fins desta Lei, consideram-se:
-  - I - órgão: unidade de atuação integrante da estrutura da Administração Pública;
-  - II - entidade: unidade de atuação dotada de personalidade jurídica;
-  - III - Administração Pública: administração direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios, inclusive as entidades com personalidade jurídica de direito privado sob controle do poder público e as fundações por ele instituídas ou mantidas;
-  - IV - Administração: órgão ou entidade por meio do qual a Administração Pública atua;
-  - V - agente público: indivíduo que, em virtude de eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, exerce mandato, cargo, emprego ou função em pessoa jurídica integrante da Administração Pública;
-  - VI - autoridade: agente público dotado de poder de decisão;
-  - VII - contratante: pessoa jurídica integrante da Administração Pública responsável pela contratação;
-  - VIII - contratado: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, signatária de contrato com a Administração;
-  - IX - licitante: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, que participa ou manifesta a intenção de participar de processo licitatório, sendo-lhe equiparável, para os fins desta Lei, o fornecedor ou o prestador de serviço que, em atendimento à solicitação da Administração, oferece proposta;
-  - X - compra: aquisição remunerada de bens para fornecimento de uma só vez ou parceladamente, considerada imediata aquela com prazo de entrega de até 30 (trinta) dias da ordem de fornecimento;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 6º** Para os fins desta Lei, consideram-se:
+
+I - órgão: unidade de atuação integrante da estrutura da Administração Pública;
+
+II - entidade: unidade de atuação dotada de personalidade jurídica;
+
+III - Administração Pública: administração direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios, inclusive as entidades com personalidade jurídica de direito privado sob controle do poder público e as fundações por ele instituídas ou mantidas;
+
+IV - Administração: órgão ou entidade por meio do qual a Administração Pública atua;
+
+V - agente público: indivíduo que, em virtude de eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, exerce mandato, cargo, emprego ou função em pessoa jurídica integrante da Administração Pública;
+
+VI - autoridade: agente público dotado de poder de decisão;
+
+VII - contratante: pessoa jurídica integrante da Administração Pública responsável pela contratação;
+
+VIII - contratado: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, signatária de contrato com a Administração;
+
+IX - licitante: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, que participa ou manifesta a intenção de participar de processo licitatório, sendo-lhe equiparável, para os fins desta Lei, o fornecedor ou o prestador de serviço que, em atendimento à solicitação da Administração, oferece proposta;
+
+X - compra: aquisição remunerada de ==bens== para fornecimento de uma só vez ou parceladamente, considerada imediata aquela com prazo de entrega de até 30 (trinta) dias da ordem de fornecimento;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** De acordo com o disposto na Lei n.º 14.133/2021, julgue o item seguinte, acerca das compras e contratações públicas. O sistema de registro de preços deve ser obrigatoriamente precedido de licitação na modalidade pregão, não sendo admitido o uso da modalidade concorrência para essa finalidade. **Gabarito:** Errado. **Justificativa:** O registro de preços pode ser precedido de pregão ou concorrência (ou de contratação direta), e não obrigatoriamente de pregão.
 
 **Art. 87 · Lei 14.133**
 
-Art. 87. Para os fins desta Lei, os órgãos e entidades da Administração Pública deverão utilizar o sistema de registro cadastral unificado disponível no Portal Nacional de Contratações Públicas (PNCP), para efeito de cadastro unificado de licitantes e de contratados, na forma estabelecida em regulamento do Poder Executivo federal. (Incluído pela Lei nº 15.266, de 2025)
-  - § 1º O sistema de registro cadastral unificado será público e deverá ser amplamente divulgado e estar permanentemente aberto aos interessados, e será obrigatória a realização de chamamento público pela internet, no mínimo anualmente, para atualização dos registros existentes e para ingresso de novos interessados.
-  - § 2º É proibida a exigência, pelo órgão ou entidade licitante, de registro cadastral complementar para acesso a edital e anexos.
-  - § 3º A Administração poderá realizar licitação restrita a fornecedores cadastrados, atendidos os critérios, as condições e os limites estabelecidos em regulamento, bem como a ampla publicidade dos procedimentos para o cadastramento.
-  - § 4º Na hipótese a que se refere o § 3º deste artigo, será admitido fornecedor que realize seu cadastro dentro do prazo previsto no edital para apresentação de propostas.
+**Art. 87.** Para os fins desta Lei, os órgãos e entidades da Administração Pública deverão utilizar o sistema de registro cadastral unificado disponível no Portal Nacional de Contratações Públicas (PNCP), para efeito de cadastro unificado de licitantes e de contratados, na forma estabelecida em regulamento do Poder Executivo federal. (Incluído pela Lei nº 15.266, de 2025)
+
+§ 1º O sistema de registro cadastral unificado será público e deverá ser amplamente divulgado e estar permanentemente aberto aos interessados, e será obrigatória a realização de chamamento público pela internet, no mínimo anualmente, para atualização dos registros existentes e para ingresso de novos interessados.
+
+§ 2º É proibida a exigência, pelo órgão ou entidade licitante, de registro cadastral complementar para acesso a edital e anexos.
+
+§ 3º A Administração poderá realizar licitação restrita a ==fornecedores== cadastrados, atendidos os critérios, as condições e os limites estabelecidos em regulamento, bem como a ampla publicidade dos procedimentos para o cadastramento.
+
+§ 4º Na hipótese a que se refere o § 3º deste artigo, será admitido fornecedor que realize seu cadastro dentro do prazo previsto no edital para apresentação de propostas.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Para fins de habilitação dos licitantes, a administração pública de qualquer esfera federativa deve utilizar o registro cadastral unificado disponível no Portal Nacional de Contratações Públicas (PNCP). **Gabarito:** Certo. **Justificativa:** Os órgãos devem usar o registro cadastral unificado do PNCP para o cadastro de licitantes e de contratados.
 
@@ -3255,9 +4098,12 @@ As ocorrências da execução contratual devem ser registradas durante toda a vi
 
 **Art. 46 · IN 5**
 
-Art. 46. As ocorrências acerca da execução contratual deverão ser registradas durante toda a vigência da prestação dos serviços, cabendo ao gestor e fiscais, observadas suas atribuições, a adoção das providências necessárias ao fiel cumprimento das cláusulas contratuais, conforme o disposto nos §§ 1º e 2º do art. 67 da Lei nº 8.666, de 1993.
-  - § 1º O registro das ocorrências, as comunicações entre as partes e demais documentos relacionados à execução do objeto poderão ser organizados em processo de fiscalização, instruído com os documentos de que trata o § 4º do art. 42.
-  - § 2º As situações que exigirem decisões e providências que ultrapassem a competência do fiscal deverão ser registradas e encaminhadas ao gestor do contrato que as enviará ao superior em tempo hábil para a adoção de medidas saneadoras.
+**Art. 46.** As ==ocorrências== acerca da execução contratual deverão ser registradas durante ==toda a vigência== da prestação dos serviços, cabendo ao ==gestor== e fiscais, observadas suas atribuições, a adoção das providências necessárias ao ==fiel cumprimento== das cláusulas contratuais, conforme o disposto nos §§ 1º e 2º do art. 67 da Lei nº 8.666, de 1993.
+
+§ 1º O registro das ==ocorrências==, as comunicações entre as partes e demais documentos relacionados à execução do objeto poderão ser organizados em processo de fiscalização, instruído com os documentos de que trata o § 4º do art. 42.
+
+§ 2º As situações que exigirem decisões e providências que ultrapassem a ==competência== do fiscal deverão ser registradas e encaminhadas ao ==gestor== do contrato que as enviará ao superior em tempo hábil para a adoção de medidas saneadoras.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** O registro das ocorrências, as comunicações entre as partes e os demais documentos da execução devem obrigatoriamente ser organizados em processo de fiscalização autônomo, sob pena de nulidade dos atos praticados. **Gabarito:** Errado. **Justificativa:** Registros e comunicações poderão ser organizados em processo de fiscalização; é faculdade, sem obrigatoriamente nem nulidade.
 
@@ -3322,10 +4168,14 @@ Enquanto a contratada não comprova o cumprimento das obrigações trabalhistas 
 
 **Art. 65 · IN 5**
 
-Art. 65. Até que a contratada comprove o disposto no artigo anterior, o órgão ou entidade contratante deverá reter:
-  - I - a garantia contratual, conforme art. 56 da Lei nº 8.666, de 1993, prestada com cobertura para os casos de descumprimento das obrigações de natureza trabalhista e previdenciária pela contratada, que será executada para reembolso dos prejuízos sofridos pela Administração, nos termos da legislação que rege a matéria; e
-  - II - os valores das Notas fiscais ou Faturas correspondentes em valor proporcional ao inadimplemento, até que a situação seja regularizada.
-  - Parágrafo único. Na hipótese prevista no inciso II do caput, não havendo quitação das obrigações por parte da contratada no prazo de quinze dias, a contratante poderá efetuar o pagamento das obrigações diretamente aos empregados da contratada que tenham participado da execução dos serviços objeto do contrato.
+**Art. 65.** Até que a contratada comprove o disposto no artigo anterior, o órgão ou entidade contratante deverá reter:
+
+I - a garantia contratual, conforme art. 56 da Lei nº 8.666, de 1993, prestada com cobertura para os casos de descumprimento das obrigações de natureza trabalhista e previdenciária pela contratada, que será executada para reembolso dos prejuízos sofridos pela Administração, nos termos da legislação que rege a matéria; e
+
+II - os valores das Notas fiscais ou Faturas correspondentes em valor proporcional ao inadimplemento, até que a situação seja regularizada.
+
+Parágrafo único. Na hipótese prevista no inciso II do caput, não havendo quitação das obrigações por parte da contratada no prazo de quinze dias, a contratante poderá efetuar o pagamento das obrigações diretamente aos empregados da contratada que tenham participado da execução dos serviços objeto do contrato.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Se a empresa contratada deixar de comprovar o recolhimento das contribuições previdenciárias ou do FGTS dos trabalhadores alocados na execução do serviço, o fiscal administrativo do contrato deverá propor ao gestor a retenção cautelar do pagamento das faturas em valor proporcional à inadimplência trabalhista evidenciada. **Gabarito:** Certo. **Justificativa:** Faltando prova de recolhimento previdenciário ou de FGTS, o fiscal administrativo reporta ao gestor e a retenção das faturas, em valor proporcional à inadimplência, protege a Administração.
 
@@ -3335,38 +4185,60 @@ Art. 65. Até que a contratada comprove o disposto no artigo anterior, o órgão
 
 **Art. 7 · Lei 14.133**
 
-Art. 7º Caberá à autoridade máxima do órgão ou da entidade, ou a quem as normas de organização administrativa indicarem, promover gestão por competências e designar agentes públicos para o desempenho das funções essenciais à execução desta Lei que preencham os seguintes requisitos:
-  - I - sejam, preferencialmente, servidor efetivo ou empregado público dos quadros permanentes da Administração Pública;
-  - II - tenham atribuições relacionadas a licitações e contratos ou possuam formação compatível ou qualificação atestada por certificação profissional emitida por escola de governo criada e mantida pelo poder público; e
-  - III - não sejam cônjuge ou companheiro de licitantes ou contratados habituais da Administração nem tenham com eles vínculo de parentesco, colateral ou por afinidade, até o terceiro grau, ou de natureza técnica, comercial, econômica, financeira, trabalhista e civil.
-  - § 1º A autoridade referida no caput deste artigo deverá observar o princípio da segregação de funções, vedada a designação do mesmo agente público para atuação simultânea em funções mais suscetíveis a riscos, de modo a reduzir a possibilidade de ocultação de erros e de ocorrência de fraudes na respectiva contratação.
-  - § 2º O disposto no caput e no § 1º deste artigo, inclusive os requisitos estabelecidos, também se aplica aos órgãos de assessoramento jurídico e de controle interno da Administração.
+**Art. 7º** Caberá à autoridade máxima do órgão ou da entidade, ou a quem as normas de organização administrativa indicarem, promover gestão por competências e designar agentes públicos para o desempenho das funções essenciais à execução desta Lei que preencham os seguintes requisitos:
+
+I - sejam, preferencialmente, servidor efetivo ou empregado público dos quadros permanentes da Administração Pública;
+
+II - tenham atribuições relacionadas a licitações e contratos ou possuam formação compatível ou qualificação atestada por certificação profissional emitida por escola de governo criada e mantida pelo poder público; e
+
+III - não sejam cônjuge ou companheiro de licitantes ou contratados habituais da Administração nem tenham com eles vínculo de parentesco, colateral ou por afinidade, até o terceiro grau, ou de natureza técnica, comercial, econômica, financeira, trabalhista e civil.
+
+§ 1º A autoridade referida no caput deste artigo deverá observar o princípio da ==segregação== de funções, vedada a designação do mesmo agente público para atuação simultânea em funções mais suscetíveis a riscos, de modo a reduzir a possibilidade de ocultação de erros e de ocorrência de fraudes na respectiva contratação.
+
+§ 2º O disposto no caput e no § 1º deste artigo, inclusive os requisitos estabelecidos, também se aplica aos órgãos de assessoramento jurídico e de controle interno da Administração.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** O servidor público legalmente designado como fiscal técnico do contrato e responsável por relatar vícios de execução do objeto detém atribuição cumulativa para atuar de forma imparcial como condutor do processo de apuração de faltas (processo punitivo) e determinar a aplicação de multa de mora à contratada, com o escopo de conferir celeridade e eficiência à gestão pública. **Gabarito:** Errado. **Justificativa:** O fiscal registra as ocorrências e as informa; a condução do processo punitivo cabe a comissão, por segregação de funções, e não ao fiscal condutor do processo.
 
 **Art. 158 · Lei 14.133**
 
-Art. 158. A aplicação das sanções previstas nos incisos III e IV do caput do art. 156 desta Lei requererá a instauração de processo de responsabilização, a ser conduzido por comissão composta de 2 (dois) ou mais servidores estáveis, que avaliará fatos e circunstâncias conhecidos e intimará o licitante ou o contratado para, no prazo de 15 (quinze) dias úteis, contado da data de intimação, apresentar defesa escrita e especificar as provas que pretenda produzir.
-  - § 1º Em órgão ou entidade da Administração Pública cujo quadro funcional não seja formado de servidores estatutários, a comissão a que se refere o caput deste artigo será composta de 2 (dois) ou mais empregados públicos pertencentes aos seus quadros permanentes, preferencialmente com, no mínimo, 3 (três) anos de tempo de serviço no órgão ou entidade.
-  - § 2º Na hipótese de deferimento de pedido de produção de novas provas ou de juntada de provas julgadas indispensáveis pela comissão, o licitante ou o contratado poderá apresentar alegações finais no prazo de 15 (quinze) dias úteis, contado da data da intimação.
-  - § 3º Serão indeferidas pela comissão, mediante decisão fundamentada, provas ilícitas, impertinentes, desnecessárias, protelatórias ou intempestivas.
-  - § 4º A prescrição ocorrerá em 5 (cinco) anos, contados da ciência da infração pela Administração, e será:
-  - I - interrompida pela instauração do processo de responsabilização a que se refere o caput deste artigo;
-  - II - suspensa pela celebração de acordo de leniência previsto na Lei nº 12.846, de 1º de agosto de 2013;
-  - III - suspensa por decisão judicial que inviabilize a conclusão da apuração administrativa.
+**Art. 158.** A aplicação das sanções previstas nos incisos III e IV do caput do art. 156 desta Lei requererá a instauração de processo de responsabilização, a ser conduzido por comissão composta de 2 (dois) ou mais servidores estáveis, que avaliará fatos e circunstâncias conhecidos e intimará o licitante ou o contratado para, no prazo de 15 (quinze) dias úteis, contado da data de intimação, apresentar defesa escrita e especificar as provas que pretenda produzir.
+
+§ 1º Em órgão ou entidade da Administração Pública cujo quadro funcional não seja formado de servidores estatutários, a comissão a que se refere o caput deste artigo será composta de 2 (dois) ou mais empregados públicos pertencentes aos seus quadros permanentes, preferencialmente com, no mínimo, 3 (três) anos de tempo de serviço no órgão ou entidade.
+
+§ 2º Na hipótese de deferimento de pedido de produção de novas provas ou de juntada de provas julgadas indispensáveis pela comissão, o licitante ou o contratado poderá apresentar alegações finais no prazo de 15 (quinze) dias úteis, contado da data da intimação.
+
+§ 3º Serão indeferidas pela comissão, mediante decisão fundamentada, provas ilícitas, impertinentes, desnecessárias, protelatórias ou intempestivas.
+
+§ 4º A prescrição ocorrerá em 5 (cinco) anos, contados da ciência da infração pela Administração, e será:
+
+I - interrompida pela instauração do processo de responsabilização a que se refere o caput deste artigo;
+
+II - suspensa pela celebração de acordo de leniência previsto na Lei nº 12.846, de 1º de agosto de 2013;
+
+III - suspensa por decisão judicial que inviabilize a conclusão da apuração administrativa.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** O servidor público legalmente designado como fiscal técnico do contrato e responsável por relatar vícios de execução do objeto detém atribuição cumulativa para atuar de forma imparcial como condutor do processo de apuração de faltas (processo punitivo) e determinar a aplicação de multa de mora à contratada, com o escopo de conferir celeridade e eficiência à gestão pública. **Gabarito:** Errado. **Justificativa:** O fiscal registra as ocorrências e as informa; a condução do processo punitivo cabe a comissão, por segregação de funções, e não ao fiscal condutor do processo.
 
 **Art. 50 · IN 5**
 
-Art. 50. Exceto nos casos previstos no art. 74 da Lei n.º 8.666, de 1993, ao realizar o recebimento dos serviços, o órgão ou entidade deve observar o princípio da segregação das funções e orientar-se pelas seguintes diretrizes:
-  - I - o recebimento provisório será realizado pelo fiscal técnico, fiscal administrativo, fiscal setorial ou equipe de fiscalização, nos seguintes termos:
-  - a) elaborar relatório circunstanciado, em consonância com as suas atribuições, contendo o registro, a análise e a conclusão acerca das ocorrências na execução do contrato e demais documentos que julgarem necessários, devendo encaminhá-los ao gestor do contrato para recebimento definitivo; e
-  - b) quando a fiscalização for exercida por um único servidor, o relatório circunstanciado deverá conter o registro, a análise e a conclusão acerca das ocorrências na execução do contrato, em relação à fiscalização técnica e administrativa e demais documentos que julgar necessários, devendo encaminhá-los ao gestor do contrato para recebimento definitivo;
-  - II - o recebimento definitivo pelo gestor do contrato, ato que concretiza o ateste da execução dos serviços, obedecerá às seguintes diretrizes:
-  - a) realizar a análise dos relatórios e de toda a documentação apresentada pela fiscalização técnica e administrativa e, caso haja irregularidades que impeçam a liquidação e o pagamento da despesa, indicar as cláusulas contratuais pertinentes, solicitando à contratada, por escrito, as respectivas correções;
-  - b) emitir termo circunstanciado para efeito de recebimento definitivo dos serviços prestados, com base nos relatórios e documentação apresentados; e
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 50.** Exceto nos casos previstos no art. 74 da Lei n.º 8.666, de 1993, ao realizar o recebimento dos serviços, o órgão ou entidade deve observar o princípio da ==segregação== das funções e orientar-se pelas seguintes diretrizes:
+
+I - o recebimento provisório será realizado pelo ==fiscal técnico==, ==fiscal administrativo==, fiscal setorial ou equipe de fiscalização, nos seguintes termos:
+
+a) elaborar relatório circunstanciado, em consonância com as suas atribuições, contendo o registro, a análise e a conclusão acerca das ocorrências na execução do contrato e demais documentos que julgarem necessários, devendo encaminhá-los ao gestor do contrato para recebimento definitivo; e
+
+b) quando a fiscalização for exercida por um único servidor, o relatório circunstanciado deverá conter o registro, a análise e a conclusão acerca das ocorrências na execução do contrato, em relação à fiscalização técnica e administrativa e demais documentos que julgar necessários, devendo encaminhá-los ao gestor do contrato para recebimento definitivo;
+
+II - o recebimento definitivo pelo gestor do contrato, ato que concretiza o ateste da execução dos serviços, obedecerá às seguintes diretrizes:
+
+a) realizar a análise dos relatórios e de toda a documentação apresentada pela fiscalização técnica e administrativa e, caso haja irregularidades que impeçam a liquidação e o pagamento da despesa, indicar as cláusulas contratuais pertinentes, solicitando à contratada, por escrito, as respectivas correções;
+
+b) emitir termo circunstanciado para efeito de recebimento definitivo dos serviços prestados, com base nos relatórios e documentação apresentados; e
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Sob o regime de execução indireta de serviços continuados da IN nº 5/2017, caso ocorra a necessidade de aplicação de glosa parcial dos serviços prestados em determinado mês por descumprimento de indicadores do IMR, a conduta correta a ser adotada pelo fiscalizador administrativo é: - A) Reter 100% da fatura e exigir que a empresa reexecute todo o objeto sem ônus para o erário. - B) Comunicar previamente a empresa para que emita a nota fiscal ou fatura já com o valor exato líquido dimensionado, de modo a evitar efeitos tributários e bitributação sobre o montante glosado. - C) Solicitar o pagamento integral e aplicar multa em processo apartado para fins de compensação fiscal no exercício subsequente. - D) Dispensar a glosa nas primeiras três ocorrências mensais sob o Princípio da Autotutela Administrativa. - E) Determinar o cancelamento imediato da nota fiscal emitida e efetuar depósito em **Gabarito:** B. **Justificativa:** Na glosa parcial, a contratada é comunicada para emitir a nota fiscal ou fatura com o valor exato dimensionado, sem efeitos tributários sobre o valor glosado.
 
@@ -3438,21 +4310,36 @@ O rol de sanções do Art. 156 da Lei 14.133 tem quatro itens: advertência, mul
 
 **Art. 156 · Lei 14.133**
 
-Art. 156. Serão aplicadas ao responsável pelas infrações administrativas previstas nesta Lei as seguintes sanções:
-  - I - advertência;
-  - II - multa;
-  - III - impedimento de licitar e contratar;
-  - IV - declaração de inidoneidade para licitar ou contratar.
-  - § 1º Na aplicação das sanções serão considerados:
-  - I - a natureza e a gravidade da infração cometida;
-  - II - as peculiaridades do caso concreto;
-  - III - as circunstâncias agravantes ou atenuantes;
-  - IV - os danos que dela provierem para a Administração Pública;
-  - V - a implantação ou o aperfeiçoamento de programa de integridade, conforme normas e orientações dos órgãos de controle.
-  - § 2º A sanção prevista no inciso I do caput deste artigo será aplicada exclusivamente pela infração administrativa prevista no inciso I do caput do art. 155 desta Lei, quando não se justificar a imposição de penalidade mais grave.
-  - § 3º A sanção prevista no inciso II do caput deste artigo, calculada na forma do edital ou do contrato, não poderá ser inferior a 0,5% (cinco décimos por cento) nem superior a 30% (trinta por cento) do valor do contrato licitado ou celebrado com contratação direta e será aplicada ao responsável por qualquer das infrações administrativas previstas no art. 155 desta Lei.
-  - § 4º A sanção prevista no inciso III do caput deste artigo será aplicada ao responsável pelas infrações administrativas previstas nos incisos II, III, IV, V, VI e VII do caput do art. 155 desta Lei, quando não se justificar a imposição de penalidade mais grave, e impedirá o responsável de licitar ou contratar no âmbito da Administração Pública direta e indireta do ente federativo que tiver aplicado a sanção, pelo prazo máximo de 3 (três) anos.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 156.** Serão aplicadas ao responsável pelas infrações administrativas previstas nesta Lei as seguintes sanções:
+
+I - ==advertência==;
+
+II - ==multa==;
+
+III - ==impedimento de licitar e contratar==;
+
+IV - ==declaração de inidoneidade== para licitar ou contratar.
+
+§ 1º Na aplicação das sanções serão considerados:
+
+I - a natureza e a gravidade da infração cometida;
+
+II - as peculiaridades do caso concreto;
+
+III - as circunstâncias agravantes ou atenuantes;
+
+IV - os danos que dela provierem para a Administração Pública;
+
+V - a implantação ou o aperfeiçoamento de programa de integridade, conforme normas e orientações dos órgãos de controle.
+
+§ 2º A sanção prevista no inciso I do caput deste artigo será aplicada exclusivamente pela infração administrativa prevista no inciso I do caput do art. 155 desta Lei, quando não se justificar a imposição de penalidade mais grave.
+
+§ 3º A sanção prevista no inciso II do caput deste artigo, calculada na forma do edital ou do contrato, não poderá ser inferior a 0,5% (cinco décimos por cento) nem superior a 30% (trinta por cento) do valor do contrato licitado ou celebrado com contratação direta e será aplicada ao responsável por qualquer das infrações administrativas previstas no art. 155 desta Lei.
+
+§ 4º A sanção prevista no inciso III do caput deste artigo será aplicada ao responsável pelas infrações administrativas previstas nos incisos II, III, IV, V, VI e VII do caput do art. 155 desta Lei, quando não se justificar a imposição de penalidade mais grave, e impedirá o responsável de licitar ou contratar no âmbito da Administração Pública direta e indireta do ente federativo que tiver aplicado a sanção, pelo prazo máximo de 3 (três) anos.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** A sanção de advertência reveste-se de caráter vinculado, sendo de aplicação restrita à hipótese em que o licitante ou contratado: - A) Apresentar documentação falsa em certame licitatório. - B) Dar causa à inexecução parcial do contrato, quando não se justificar a imposição de penalidade mais grave. - C) Praticar ato lesivo à administração pública distrital definido na Lei Anticorrupção. - D) Ensejar o retardamento imotivado da execução de obra pública. - E) Cometer reincidência específica em atraso de entrega de insumos. **Gabarito:** B. **Justificativa:** A advertência é aplicada exclusivamente pela inexecução parcial do contrato, quando não se justificar penalidade mais grave.
 
@@ -3462,13 +4349,20 @@ Art. 156. Serão aplicadas ao responsável pelas infrações administrativas pre
 
 **Art. 163 · Lei 14.133**
 
-Art. 163. É admitida a reabilitação do licitante ou contratado perante a própria autoridade que aplicou a penalidade, exigidos, cumulativamente:
-  - I - reparação integral do dano causado à Administração Pública;
-  - II - pagamento da multa;
-  - III - transcurso do prazo mínimo de 1 (um) ano da aplicação da penalidade, no caso de impedimento de licitar e contratar, ou de 3 (três) anos da aplicação da penalidade, no caso de declaração de inidoneidade;
-  - IV - cumprimento das condições de reabilitação definidas no ato punitivo;
-  - V - análise jurídica prévia, com posicionamento conclusivo quanto ao cumprimento dos requisitos definidos neste artigo.
-  - Parágrafo único. A sanção pelas infrações previstas nos incisos VIII e XII do caput do art. 155 desta Lei exigirá, como condição de reabilitação do licitante ou contratado, a implantação ou aperfeiçoamento de programa de integridade pelo responsável. (Regulamento)
+**Art. 163.** É admitida a reabilitação do licitante ou contratado perante a própria autoridade que aplicou a penalidade, exigidos, cumulativamente:
+
+I - reparação integral do dano causado à Administração Pública;
+
+II - pagamento da ==multa==;
+
+III - transcurso do prazo mínimo de 1 (um) ano da aplicação da penalidade, no caso de ==impedimento de licitar e contratar==, ou de 3 (três) anos da aplicação da penalidade, no caso de ==declaração de inidoneidade==;
+
+IV - cumprimento das condições de reabilitação definidas no ato punitivo;
+
+V - análise jurídica prévia, com posicionamento conclusivo quanto ao cumprimento dos requisitos definidos neste artigo.
+
+Parágrafo único. A sanção pelas infrações previstas nos incisos VIII e XII do caput do art. 155 desta Lei exigirá, como condição de reabilitação do licitante ou contratado, a implantação ou aperfeiçoamento de programa de integridade pelo responsável. (Regulamento)
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** O contratado punido por apresentar declaração falsa ou praticar ato lesivo anticorrupção poderá ser reabilitado perante a Administração Pública mediante o mero pagamento das multas devidas e decurso de tempo, sendo-lhe facultativa a comprovação de implementação de programa de integridade (compliance). **Gabarito:** Errado. **Justificativa:** A reabilitação exige reparação do dano, multa, prazo mínimo e, nessas infrações, programa de integridade; não basta mero pagamento nem decurso de tempo.
 
@@ -3476,10 +4370,14 @@ Art. 163. É admitida a reabilitação do licitante ou contratado perante a pró
 
 **Art. 66 · IN 5**
 
-Art. 66. O órgão ou entidade poderá ainda:
-  - I - nos casos de obrigação de pagamento de multa pela contratada, reter a garantia prestada a ser executada conforme legislação que rege a matéria; e
-  - II - nos casos em que houver necessidade de ressarcimento de prejuízos causados à Administração, nos termos do inciso IV do art. 80 da Lei n.º 8.666, de 1993, reter os eventuais créditos existentes em favor da contratada decorrentes do contrato.
-  - Parágrafo único. Se a multa for de valor superior ao valor da garantia prestada, além da perda desta, responderá a contratada pela sua diferença, a qual será descontada dos pagamentos eventualmente devidos pela Administração ou ainda, quando for o caso, cobrada judicialmente;
+**Art. 66.** O órgão ou entidade poderá ainda:
+
+I - nos casos de obrigação de pagamento de ==multa== pela contratada, reter a garantia prestada a ser executada conforme legislação que rege a matéria; e
+
+II - nos casos em que houver necessidade de ressarcimento de prejuízos causados à Administração, nos termos do inciso IV do art. 80 da Lei n.º 8.666, de 1993, reter os eventuais créditos existentes em favor da contratada decorrentes do contrato.
+
+Parágrafo único. Se a ==multa== for de valor superior ao valor da garantia prestada, além da perda desta, responderá a contratada pela sua diferença, a qual será descontada dos pagamentos eventualmente devidos pela Administração ou ainda, quando for o caso, cobrada judicialmente;
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** A aplicação de multa contratual à contratada poderá ser precedida ou acompanhada da execução da garantia prestada, para fins de adimplemento da obrigação pecuniária junto à Administração Pública. **Gabarito:** Certo. **Justificativa:** A multa aplicada à contratada pode ser precedida ou acompanhada da execução da garantia prestada, para cobrir a obrigação pecuniária.
 
@@ -3487,7 +4385,8 @@ Art. 66. O órgão ou entidade poderá ainda:
 
 **Art. 160 · Lei 14.133**
 
-Art. 160. A personalidade jurídica poderá ser desconsiderada sempre que utilizada com abuso do direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos nesta Lei ou para provocar confusão patrimonial, e, nesse caso, todos os efeitos das sanções aplicadas à pessoa jurídica serão estendidos aos seus administradores e sócios com poderes de administração, a pessoa jurídica sucessora ou a empresa do mesmo ramo com relação de coligação ou controle, de fato ou de direito, com o sancionado, observados, em todos os casos, o contraditório, a ampla defesa e a obrigatoriedade de análise jurídica prévia.
+**Art. 160.** A personalidade jurídica poderá ser desconsiderada sempre que utilizada com abuso do direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos nesta Lei ou para provocar confusão patrimonial, e, nesse caso, todos os efeitos das sanções aplicadas à pessoa jurídica serão estendidos aos seus administradores e sócios com poderes de administração, a pessoa jurídica sucessora ou a empresa do mesmo ramo com relação de coligação ou controle, de fato ou de direito, com o sancionado, observados, em todos os casos, o contraditório, a ampla defesa e a obrigatoriedade de análise jurídica prévia.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A sanção de declaração de inidoneidade aplicada à empresa contratada poderá ser estendida às pessoas físicas dos sócios com poderes de administração, mediante o instituto da desconsideração da personalidade jurídica, se comprovada a fraude à execução do contrato administrativo. **Gabarito:** Certo. **Justificativa:** Havendo abuso de direito ou fraude, os efeitos da inidoneidade estendem-se aos sócios e administradores com poderes de administração, pela desconsideração da personalidade jurídica.
 
@@ -3495,14 +4394,22 @@ Art. 160. A personalidade jurídica poderá ser desconsiderada sempre que utiliz
 
 **Art. 158 · Lei 14.133**
 
-Art. 158. A aplicação das sanções previstas nos incisos III e IV do caput do art. 156 desta Lei requererá a instauração de processo de responsabilização, a ser conduzido por comissão composta de 2 (dois) ou mais servidores estáveis, que avaliará fatos e circunstâncias conhecidos e intimará o licitante ou o contratado para, no prazo de 15 (quinze) dias úteis, contado da data de intimação, apresentar defesa escrita e especificar as provas que pretenda produzir.
-  - § 1º Em órgão ou entidade da Administração Pública cujo quadro funcional não seja formado de servidores estatutários, a comissão a que se refere o caput deste artigo será composta de 2 (dois) ou mais empregados públicos pertencentes aos seus quadros permanentes, preferencialmente com, no mínimo, 3 (três) anos de tempo de serviço no órgão ou entidade.
-  - § 2º Na hipótese de deferimento de pedido de produção de novas provas ou de juntada de provas julgadas indispensáveis pela comissão, o licitante ou o contratado poderá apresentar alegações finais no prazo de 15 (quinze) dias úteis, contado da data da intimação.
-  - § 3º Serão indeferidas pela comissão, mediante decisão fundamentada, provas ilícitas, impertinentes, desnecessárias, protelatórias ou intempestivas.
-  - § 4º A prescrição ocorrerá em 5 (cinco) anos, contados da ciência da infração pela Administração, e será:
-  - I - interrompida pela instauração do processo de responsabilização a que se refere o caput deste artigo;
-  - II - suspensa pela celebração de acordo de leniência previsto na Lei nº 12.846, de 1º de agosto de 2013;
-  - III - suspensa por decisão judicial que inviabilize a conclusão da apuração administrativa.
+**Art. 158.** A aplicação das sanções previstas nos incisos III e IV do caput do art. 156 desta Lei requererá a instauração de processo de responsabilização, a ser conduzido por comissão composta de 2 (dois) ou mais servidores estáveis, que avaliará fatos e circunstâncias conhecidos e intimará o licitante ou o contratado para, no prazo de 15 (quinze) dias úteis, contado da data de intimação, apresentar defesa escrita e especificar as provas que pretenda produzir.
+
+§ 1º Em órgão ou entidade da Administração Pública cujo quadro funcional não seja formado de servidores estatutários, a comissão a que se refere o caput deste artigo será composta de 2 (dois) ou mais empregados públicos pertencentes aos seus quadros permanentes, preferencialmente com, no mínimo, 3 (três) anos de tempo de serviço no órgão ou entidade.
+
+§ 2º Na hipótese de deferimento de pedido de produção de novas provas ou de juntada de provas julgadas indispensáveis pela comissão, o licitante ou o contratado poderá apresentar alegações finais no prazo de 15 (quinze) dias úteis, contado da data da intimação.
+
+§ 3º Serão indeferidas pela comissão, mediante decisão fundamentada, provas ilícitas, impertinentes, desnecessárias, protelatórias ou intempestivas.
+
+§ 4º A prescrição ocorrerá em 5 (cinco) anos, contados da ciência da infração pela Administração, e será:
+
+I - interrompida pela instauração do processo de responsabilização a que se refere o caput deste artigo;
+
+II - suspensa pela celebração de acordo de leniência previsto na Lei nº 12.846, de 1º de agosto de 2013;
+
+III - suspensa por decisão judicial que inviabilize a conclusão da apuração administrativa.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Considerando as regras aplicáveis às infrações e sanções administrativas na Nova Lei de Licitações (Lei nº 14.133/21), assinale a opção correta. - A) A aplicação da sanção de impedimento de licitar e contratar prescinde da instauração de processo administrativo com contraditório e ampla defesa. - B) O prazo de defesa prévia da contratada em caso de apuração das infrações passíveis de declaração de inidoneidade para licitar ou contratar é de 15 dias úteis, contados da intimação. - C) A sanção de declaração de inidoneidade é de competência privativa do fiscal e do gestor do contrato, atuando de forma conjunta. - D) As sanções de advertência e multa admitem prazo de defesa prévia de 5 dias úteis, estendido automaticamente para 30 dias se o objeto for obra de engenharia. - E) O processo sancionatório para inidoneidade deve ser conduzido exclusivamente por agente de contratação individual, di **Gabarito:** B. **Justificativa:** Para impedimento e inidoneidade a defesa escrita é de 15 dias úteis contados da intimação, e não 5 dias.
 
@@ -3510,21 +4417,26 @@ Art. 158. A aplicação das sanções previstas nos incisos III e IV do caput do
 
 **Art. 157 · Lei 14.133**
 
-Art. 157. Na aplicação da sanção prevista no inciso II do caput do art. 156 desta Lei, será facultada a defesa do interessado no prazo de 15 (quinze) dias úteis, contado da data de sua intimação.
+**Art. 157.** Na aplicação da sanção prevista no inciso II do caput do art. 156 desta Lei, será facultada a defesa do interessado no prazo de 15 (quinze) dias úteis, contado da data de sua intimação.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Na aplicação da sanção de multa, será facultada a defesa do interessado no prazo de 15 dias úteis, contado da data de sua intimação. **Gabarito:** Certo. **Justificativa:** Na multa, a defesa do interessado é facultada em 15 dias úteis, contados da intimação.
 
 **Art. 162 · Lei 14.133**
 
-Art. 162. O atraso injustificado na execução do contrato sujeitará o contratado a multa de mora, na forma prevista em edital ou em contrato.
-  - Parágrafo único. A aplicação de multa de mora não impedirá que a Administração a converta em compensatória e promova a extinção unilateral do contrato com a aplicação cumulada de outras sanções previstas nesta Lei.
+**Art. 162.** O atraso injustificado na execução do contrato sujeitará o contratado a ==multa== de mora, na forma prevista em edital ou em contrato.
+
+Parágrafo único. A aplicação de ==multa== de mora não impedirá que a Administração a converta em compensatória e promova a extinção unilateral do contrato com a aplicação cumulada de outras sanções previstas nesta Lei.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** A aplicação da multa de mora por atraso injustificado impede que a Administração a converta em multa compensatória e promova a extinção unilateral do contrato. **Gabarito:** Errado. **Justificativa:** A multa de mora não impede que a Administração a converta: converte-se em compensatória e cabe extinção unilateral cumulada com outras sanções.
 
 **Art. 159 · Lei 14.133**
 
-Art. 159. Os atos previstos como infrações administrativas nesta Lei ou em outras leis de licitações e contratos da Administração Pública que também sejam tipificados como atos lesivos na Lei nº 12.846, de 1º de agosto de 2013, serão apurados e julgados conjuntamente, nos mesmos autos, observados o rito procedimental e a autoridade competente definidos na referida Lei.
-  - Parágrafo único. (VETADO).
+**Art. 159.** Os atos previstos como infrações administrativas nesta Lei ou em outras leis de licitações e contratos da Administração Pública que também sejam tipificados como atos lesivos na Lei nº 12.846, de 1º de agosto de 2013, serão apurados e julgados conjuntamente, nos mesmos autos, observados o rito procedimental e a autoridade competente definidos na referida Lei.
+
+Parágrafo único. (VETADO).
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** As infrações da Lei 14.133/2021 que também sejam tipificadas como atos lesivos na Lei Anticorrupção devem ser apuradas e julgadas em autos distintos, cada qual com seu rito e sua autoridade competente. **Gabarito:** Errado. **Justificativa:** Infração que também é ato lesivo da Lei Anticorrupção é apurada e julgada conjuntamente, nos mesmos autos, e não em autos distintos.
 
@@ -3595,17 +4507,28 @@ Os contratos podem ser alterados, com justificativa, unilateralmente pela Admini
 
 **Art. 124 · Lei 14.133**
 
-Art. 124. Os contratos regidos por esta Lei poderão ser alterados, com as devidas justificativas, nos seguintes casos:
-  - I - unilateralmente pela Administração:
-  - a) quando houver modificação do projeto ou das especificações, para melhor adequação técnica a seus objetivos;
-  - b) quando for necessária a modificação do valor contratual em decorrência de acréscimo ou diminuição quantitativa de seu objeto, nos limites permitidos por esta Lei;
-  - II - por acordo entre as partes:
-  - a) quando conveniente a substituição da garantia de execução;
-  - b) quando necessária a modificação do regime de execução da obra ou do serviço, bem como do modo de fornecimento, em face de verificação técnica da inaplicabilidade dos termos contratuais originários;
-  - c) quando necessária a modificação da forma de pagamento por imposição de circunstâncias supervenientes, mantido o valor inicial atualizado e vedada a antecipação do pagamento em relação ao cronograma financeiro fixado sem a correspondente contraprestação de fornecimento de bens ou execução de obra ou serviço;
-  - d) para restabelecer o equilíbrio econômico-financeiro inicial do contrato em caso de força maior, caso fortuito ou fato do príncipe ou em decorrência de fatos imprevisíveis ou previsíveis de consequências incalculáveis, que inviabilizem a execução do contrato tal como pactuado, respeitada, em qualquer caso, a repartição objetiva de risco estabelecida no contrato.
-  - § 1º Se forem decorrentes de falhas de projeto, as alterações de contratos de obras e serviços de engenharia ensejarão apuração de responsabilidade do responsável técnico e adoção das providências necessárias para o ressarcimento dos danos causados à Administração.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 124.** Os contratos regidos por esta Lei poderão ser alterados, com as devidas justificativas, nos seguintes casos:
+
+I - unilateralmente pela Administração:
+
+a) quando houver modificação do projeto ou das especificações, para melhor adequação técnica a seus objetivos;
+
+b) quando for necessária a modificação do valor contratual em decorrência de acréscimo ou diminuição quantitativa de seu objeto, nos limites permitidos por esta Lei;
+
+II - por ==acordo entre as partes==:
+
+a) quando conveniente a substituição da garantia de execução;
+
+b) quando necessária a modificação do regime de execução da obra ou do serviço, bem como do modo de fornecimento, em face de verificação técnica da inaplicabilidade dos termos contratuais originários;
+
+c) quando necessária a modificação da ==forma de pagamento== por imposição de circunstâncias supervenientes, mantido o ==valor inicial atualizado== e vedada a ==antecipação== do pagamento em relação ao cronograma financeiro fixado sem a correspondente contraprestação de fornecimento de bens ou execução de obra ou serviço;
+
+d) para restabelecer o ==equilíbrio econômico-financeiro== inicial do contrato em caso de força maior, caso fortuito ou fato do príncipe ou em decorrência de fatos imprevisíveis ou previsíveis de consequências incalculáveis, que inviabilizem a execução do contrato tal como pactuado, respeitada, em qualquer caso, a repartição objetiva de risco estabelecida no contrato.
+
+§ 1º Se forem decorrentes de falhas de projeto, as alterações de contratos de obras e serviços de engenharia ensejarão apuração de responsabilidade do responsável técnico e adoção das providências necessárias para o ressarcimento dos danos causados à Administração.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Determinada prefeitura possui contrato de fornecimento de computadores de mesa (desktops) para repartições de saúde. Diante da necessidade superveniente de informatização com mobilidade de agentes de campo, o gestor do contrato, com amparo nas prerrogativas de alteração unilateral de interesse público, determinou à contratada a substituição integral dos desktops pendentes de entrega por impressoras multifuncionais e aparelhos de fax. À luz da Lei nº 14.133/2021 e da Súmula nº 214 do TCU, o procedimento administrativo do gestor está correto, desde que respeitado o limite de acréscimo qualitativo de 25% do valor inicial atualizado do ajuste. **Gabarito:** Errado. **Justificativa:** A alteração unilateral não pode transfigurar o objeto contratado; trocar desktops por impressoras e fax é vedado, mesmo respeitado o limite.
 
@@ -3613,15 +4536,24 @@ Art. 124. Os contratos regidos por esta Lei poderão ser alterados, com as devid
 
 **Art. 103 · Lei 14.133**
 
-Art. 103. O contrato poderá identificar os riscos contratuais previstos e presumíveis e prever matriz de alocação de riscos, alocando-os entre contratante e contratado, mediante indicação daqueles a serem assumidos pelo setor público ou pelo setor privado ou daqueles a serem compartilhados.
-  - § 1º A alocação de riscos de que trata o caput deste artigo considerará, em compatibilidade com as obrigações e os encargos atribuídos às partes no contrato, a natureza do risco, o beneficiário das prestações a que se vincula e a capacidade de cada setor para melhor gerenciá-lo.
-  - § 2º Os riscos que tenham cobertura oferecida por seguradoras serão preferencialmente transferidos ao contratado.
-  - § 3º A alocação dos riscos contratuais será quantificada para fins de projeção dos reflexos de seus custos no valor estimado da contratação.
-  - § 4º A matriz de alocação de riscos definirá o equilíbrio econômico-financeiro inicial do contrato em relação a eventos supervenientes e deverá ser observada na solução de eventuais pleitos das partes.
-  - § 5º Sempre que atendidas as condições do contrato e da matriz de alocação de riscos, será considerado mantido o equilíbrio econômico-financeiro, renunciando as partes aos pedidos de restabelecimento do equilíbrio relacionados aos riscos assumidos, exceto no que se refere:
-  - I - às alterações unilaterais determinadas pela Administração, nas hipóteses do inciso I do caput do art. 124 desta Lei;
-  - II - ao aumento ou à redução, por legislação superveniente, dos tributos diretamente pagos pelo contratado em decorrência do contrato.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 103.** O contrato poderá identificar os riscos contratuais previstos e presumíveis e prever ==matriz de alocação de riscos==, alocando-os entre contratante e contratado, mediante indicação daqueles a serem assumidos pelo setor público ou pelo setor privado ou daqueles a serem compartilhados.
+
+§ 1º A alocação de riscos de que trata o caput deste artigo considerará, em compatibilidade com as obrigações e os encargos atribuídos às partes no contrato, a natureza do risco, o beneficiário das prestações a que se vincula e a capacidade de cada setor para melhor gerenciá-lo.
+
+§ 2º Os riscos que tenham cobertura oferecida por seguradoras serão preferencialmente transferidos ao contratado.
+
+§ 3º A alocação dos riscos contratuais será quantificada para fins de projeção dos reflexos de seus custos no valor estimado da contratação.
+
+§ 4º A ==matriz de alocação de riscos== definirá o ==equilíbrio econômico-financeiro== inicial do contrato em relação a eventos supervenientes e deverá ser observada na solução de eventuais pleitos das partes.
+
+§ 5º Sempre que atendidas as condições do contrato e da ==matriz de alocação de riscos==, será considerado mantido o ==equilíbrio econômico-financeiro==, renunciando as partes aos pedidos de restabelecimento do equilíbrio relacionados aos riscos assumidos, exceto no que se refere:
+
+I - às alterações unilaterais determinadas pela Administração, nas hipóteses do inciso I do caput do art. 124 desta Lei;
+
+II - ao aumento ou à redução, por legislação superveniente, dos tributos diretamente pagos pelo contratado em decorrência do contrato.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** Uma vez adotada matriz de alocação de riscos, os eventos contratuais nela contemplados deverão ser atribuídos integralmente ao contratante ou ao contratado, não o compartilhamento de determinado risco entre as partes. **Gabarito:** Errado. **Justificativa:** A matriz de riscos pode alocar o risco ao setor público, ao privado ou compartilhá-lo; não precisa atribuí-lo integralmente a um só.
 
@@ -3629,26 +4561,31 @@ Art. 103. O contrato poderá identificar os riscos contratuais previstos e presu
 
 **Art. 125 · Lei 14.133**
 
-Art. 125. Nas alterações unilaterais a que se refere o inciso I do caput do art. 124 desta Lei, o contratado será obrigado a aceitar, nas mesmas condições contratuais, acréscimos ou supressões de até 25% (vinte e cinco por cento) do valor inicial atualizado do contrato que se fizerem nas obras, nos serviços ou nas compras, e, no caso de reforma de edifício ou de equipamento, o limite para os acréscimos será de 50% (cinquenta por cento).
+**Art. 125.** Nas alterações unilaterais a que se refere o inciso I do caput do art. 124 desta Lei, o contratado será obrigado a aceitar, nas mesmas condições contratuais, acréscimos ou supressões de até 25% (vinte e cinco por cento) do ==valor inicial atualizado== do contrato que se fizerem nas obras, nos serviços ou nas compras, e, no caso de ==reforma de edifício== ou de equipamento, o limite para os acréscimos será de 50% (cinquenta por cento).
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** Nos contratos destinados à reforma de edifício ou de equipamento, tanto os acréscimos quanto as supressões determinadas unilateralmente pela Administração poderão alcançar 50% do valor inicial atualizado do contrato. **Gabarito:** Errado. **Justificativa:** Em reforma de edifício ou equipamento, os acréscimos podem chegar a 50%; as supressões continuam em 25%.
 
 **Art. 126 · Lei 14.133**
 
-Art. 126. As alterações unilaterais a que se refere o inciso I do caput do art. 124 desta Lei não poderão transfigurar o objeto da contratação.
+**Art. 126.** As alterações unilaterais a que se refere o inciso I do caput do art. 124 desta Lei não poderão transfigurar o objeto da contratação.
+
 
 > **Como já foi cobrado — Gran Cursos Online / 2026:** Ainda que respeitados os limites quantitativos previstos na Lei n. 14.133/2021, a alteração unilateral não poderá produzir a transfiguração do objeto originalmente contratado. **Gabarito:** Certo. **Justificativa:** Mesmo dentro dos limites de percentual, a alteração unilateral não pode transfigurar o objeto.
 
 **Art. 131 · Lei 14.133**
 
-Art. 131. A extinção do contrato não configurará óbice para o reconhecimento do desequilíbrio econômico-financeiro, hipótese em que será concedida indenização por meio de termo indenizatório.
-  - Parágrafo único. O pedido de restabelecimento do equilíbrio econômico-financeiro deverá ser formulado durante a vigência do contrato e antes de eventual prorrogação nos termos do art. 107 desta Lei.
+**Art. 131.** A extinção do contrato não configurará óbice para o reconhecimento do desequilíbrio econômico-financeiro, hipótese em que será concedida indenização por meio de termo indenizatório.
+
+Parágrafo único. O pedido de restabelecimento do ==equilíbrio econômico-financeiro== deverá ser formulado durante a vigência do contrato e antes de eventual prorrogação nos termos do art. 107 desta Lei.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** O pedido de restabelecimento do equilíbrio econômico-financeiro deve ser formulado durante a vigência do contrato e antes de eventual prorrogação. **Gabarito:** Certo. **Justificativa:** O pedido de reequilíbrio deve ser feito durante a vigência e antes da prorrogação.
 
 **Art. 130 · Lei 14.133**
 
-Art. 130. Caso haja alteração unilateral do contrato que aumente ou diminua os encargos do contratado, a Administração deverá restabelecer, no mesmo termo aditivo, o equilíbrio econômico-financeiro inicial.
+**Art. 130.** Caso haja ==alteração unilateral== do contrato que aumente ou diminua os encargos do contratado, a Administração deverá restabelecer, no mesmo termo aditivo, o ==equilíbrio econômico-financeiro== inicial.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Havendo alteração unilateral do contrato que aumente ou diminua os encargos do contratado, a Administração deverá restabelecer, no mesmo termo aditivo, o equilíbrio econômico-financeiro inicial. **Gabarito:** Certo. **Justificativa:** Na alteração unilateral que muda os encargos, o equilíbrio é restabelecido no mesmo termo aditivo.
 
@@ -3702,16 +4639,26 @@ Nas compras, o planejamento considera a expectativa de consumo anual e observa, 
 
 **Art. 41 · Lei 14.133**
 
-Art. 41. No caso de licitação que envolva o fornecimento de bens, a Administração poderá excepcionalmente:
-  - I - indicar uma ou mais marcas ou modelos, desde que formalmente justificado, nas seguintes hipóteses:
-  - a) em decorrência da necessidade de padronização do objeto;
-  - b) em decorrência da necessidade de manter a compatibilidade com plataformas e padrões já adotados pela Administração;
-  - c) quando determinada marca ou modelo comercializados por mais de um fornecedor forem os únicos capazes de atender às necessidades do contratante;
-  - d) quando a descrição do objeto a ser licitado puder ser mais bem compreendida pela identificação de determinada marca ou determinado modelo aptos a servir apenas como referência;
-  - II - exigir amostra ou prova de conceito do bem no procedimento de pré-qualificação permanente, na fase de julgamento das propostas ou de lances, ou no período de vigência do contrato ou da ata de registro de preços, desde que previsto no edital da licitação e justificada a necessidade de sua apresentação;
-  - III - vedar a contratação de marca ou produto, quando, mediante processo administrativo, restar comprovado que produtos adquiridos e utilizados anteriormente pela Administração não atendem a requisitos indispensáveis ao pleno adimplemento da obrigação contratual;
-  - IV - solicitar, motivadamente, carta de solidariedade emitida pelo fabricante, que assegure a execução do contrato, no caso de licitante revendedor ou distribuidor.
-  - Parágrafo único. A exigência prevista no inciso II do caput deste artigo restringir-se-á ao licitante provisoriamente vencedor quando realizada na fase de julgamento das propostas ou de lances.
+**Art. 41.** No caso de licitação que envolva o fornecimento de bens, a Administração poderá excepcionalmente:
+
+I - indicar uma ou mais ==marcas ou modelos==, desde que formalmente justificado, nas seguintes hipóteses:
+
+a) em decorrência da necessidade de ==padronização do objeto==;
+
+b) em decorrência da necessidade de manter a compatibilidade com plataformas e padrões já adotados pela Administração;
+
+c) quando determinada marca ou modelo comercializados por mais de um fornecedor forem os únicos capazes de atender às necessidades do contratante;
+
+d) quando a descrição do objeto a ser licitado puder ser mais bem compreendida pela identificação de determinada marca ou determinado modelo aptos a servir apenas como referência;
+
+II - exigir amostra ou prova de conceito do bem no procedimento de pré-qualificação permanente, na fase de julgamento das propostas ou de lances, ou no período de vigência do contrato ou da ata de registro de preços, desde que previsto no edital da licitação e justificada a necessidade de sua apresentação;
+
+III - vedar a contratação de marca ou produto, quando, mediante processo administrativo, restar comprovado que produtos adquiridos e utilizados anteriormente pela Administração não atendem a requisitos indispensáveis ao pleno adimplemento da obrigação contratual;
+
+IV - solicitar, motivadamente, carta de solidariedade emitida pelo fabricante, que assegure a execução do contrato, no caso de licitante revendedor ou distribuidor.
+
+Parágrafo único. A exigência prevista no inciso II do caput deste artigo restringir-se-á ao licitante provisoriamente vencedor quando realizada na fase de julgamento das propostas ou de lances.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Para aferição de conformidade das propostas, a administração pública pode exigir que todos os licitantes apresentem amostras de seus produtos simultaneamente antes do início da fase de lances, com o fim de assegurar a celeridade técnica. **Gabarito:** Errado. **Justificativa:** Amostra só se exige, na fase de julgamento, do licitante provisoriamente vencedor, e não de todos os licitantes antes dos lances.
 
@@ -3719,22 +4666,38 @@ Art. 41. No caso de licitação que envolva o fornecimento de bens, a Administra
 
 **Art. 40 · Lei 14.133**
 
-Art. 40. O planejamento de compras deverá considerar a expectativa de consumo anual e observar o seguinte:
-  - I - condições de aquisição e pagamento semelhantes às do setor privado;
-  - II - processamento por meio de sistema de registro de preços, quando pertinente;
-  - III - determinação de unidades e quantidades a serem adquiridas em função de consumo e utilização prováveis, cuja estimativa será obtida, sempre que possível, mediante adequadas técnicas quantitativas, admitido o fornecimento contínuo;
-  - IV - condições de guarda e armazenamento que não permitam a deterioração do material;
-  - V - atendimento aos princípios:
-  - a) da padronização, considerada a compatibilidade de especificações estéticas, técnicas ou de desempenho;
-  - b) do parcelamento, quando for tecnicamente viável e economicamente vantajoso;
-  - c) da responsabilidade fiscal, mediante a comparação da despesa estimada com a prevista no orçamento.
-  - § 1º O termo de referência deverá conter os elementos previstos no inciso XXIII do caput do art. 6º desta Lei, além das seguintes informações:
-  - I - especificação do produto, preferencialmente conforme catálogo eletrônico de padronização, observados os requisitos de qualidade, rendimento, compatibilidade, durabilidade e segurança;
-  - II - indicação dos locais de entrega dos produtos e das regras para recebimentos provisório e definitivo, quando for o caso;
-  - III - especificação da garantia exigida e das condições de manutenção e assistência técnica, quando for o caso.
-  - § 2º Na aplicação do princípio do parcelamento, referente às compras, deverão ser considerados:
-  - I - a viabilidade da divisão do objeto em lotes;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 40.** O planejamento de compras deverá considerar a expectativa de consumo anual e observar o seguinte:
+
+I - condições de aquisição e pagamento semelhantes às do setor privado;
+
+II - processamento por meio de sistema de registro de preços, quando pertinente;
+
+III - determinação de unidades e quantidades a serem adquiridas em função de consumo e utilização prováveis, cuja estimativa será obtida, sempre que possível, mediante adequadas técnicas quantitativas, admitido o fornecimento contínuo;
+
+IV - condições de guarda e armazenamento que não permitam a deterioração do material;
+
+V - atendimento aos princípios:
+
+a) da ==padronização==, considerada a compatibilidade de especificações estéticas, técnicas ou de desempenho;
+
+b) do parcelamento, quando for tecnicamente viável e economicamente vantajoso;
+
+c) da responsabilidade fiscal, mediante a comparação da despesa estimada com a prevista no orçamento.
+
+§ 1º O ==termo de referência== deverá conter os elementos previstos no inciso XXIII do caput do art. 6º desta Lei, além das seguintes informações:
+
+I - especificação do produto, preferencialmente conforme catálogo eletrônico de ==padronização==, observados os requisitos de qualidade, rendimento, compatibilidade, durabilidade e segurança;
+
+II - indicação dos locais de entrega dos produtos e das regras para recebimentos provisório e definitivo, quando for o caso;
+
+III - especificação da garantia exigida e das condições de manutenção e assistência técnica, quando for o caso.
+
+§ 2º Na aplicação do princípio do parcelamento, referente às compras, deverão ser considerados:
+
+I - a viabilidade da divisão do objeto em lotes;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Nas compras realizadas pela administração pública, é vedada a adoção do parcelamento quando o processo de padronização ou de escolha de marca levar a fornecedor exclusivo. **Gabarito:** Certo. **Justificativa:** O parcelamento não é adotado quando a padronização ou a escolha de marca leva a fornecedor exclusivo.
 
@@ -3742,29 +4705,42 @@ Art. 40. O planejamento de compras deverá considerar a expectativa de consumo a
 
 **Art. 48 · Lei 14.133**
 
-Art. 48. Poderão ser objeto de execução por terceiros as atividades materiais acessórias, instrumentais ou complementares aos assuntos que constituam área de competência legal do órgão ou da entidade, vedado à Administração ou a seus agentes, na contratação do serviço terceirizado:
-  - I - indicar pessoas expressamente nominadas para executar direta ou indiretamente o objeto contratado;
-  - II - fixar salário inferior ao definido em lei ou em ato normativo a ser pago pelo contratado;
-  - III - estabelecer vínculo de subordinação com funcionário de empresa prestadora de serviço terceirizado;
-  - IV - definir forma de pagamento mediante exclusivo reembolso dos salários pagos;
-  - V - demandar a funcionário de empresa prestadora de serviço terceirizado a execução de tarefas fora do escopo do objeto da contratação;
-  - VI - prever em edital exigências que constituam intervenção indevida da Administração na gestão interna do contratado.
-  - Parágrafo único. Durante a vigência do contrato, é vedado ao contratado contratar cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, de dirigente do órgão ou entidade contratante ou de agente público que desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato, devendo essa proibição constar expressamente do edital de licitação.
+**Art. 48.** Poderão ser objeto de execução por terceiros as atividades materiais acessórias, instrumentais ou complementares aos assuntos que constituam área de competência legal do órgão ou da entidade, vedado à Administração ou a seus agentes, na contratação do serviço terceirizado:
+
+I - indicar pessoas expressamente nominadas para executar direta ou indiretamente o objeto contratado;
+
+II - fixar salário inferior ao definido em lei ou em ato normativo a ser pago pelo contratado;
+
+III - estabelecer vínculo de subordinação com funcionário de empresa prestadora de serviço terceirizado;
+
+IV - definir forma de pagamento mediante exclusivo reembolso dos salários pagos;
+
+V - demandar a funcionário de empresa prestadora de serviço terceirizado a execução de tarefas fora do escopo do objeto da contratação;
+
+VI - prever em edital exigências que constituam intervenção indevida da Administração na gestão interna do contratado.
+
+Parágrafo único. Durante a vigência do contrato, é vedado ao contratado contratar cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, de dirigente do órgão ou entidade contratante ou de agente público que desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato, devendo essa proibição constar expressamente do edital de licitação.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Em 2026, um órgão da administração pública federal celebrou contrato com a empresa Y para a prestação contínua de serviços de vigilância patrimonial, com dedicação exclusiva de mão de obra, em suas instalações. Com base na Instrução Normativa n.º 5/2017 da Secretaria de Gestão do Ministério do Planejamento, Desenvolvimento e Gestão e na Lei n.º 14.133/2021, julgue o item seguinte, referente a aspectos relacionados à situação hipotética apresentada. Durante a execução contratual, o contratante poderá solicitar à contratada a substituição de um vigilante, direcionando a respectiva vaga para pessoa específica, sob o argumento de que a pessoa é mais qualificada. **Gabarito:** Errado. **Justificativa:** É vedado à Administração indicar pessoas nominadas para executar o contrato terceirizado, mesmo que a pessoa seja mais qualificada.
 
 **Art. 49 · Lei 14.133**
 
-Art. 49. A Administração poderá, mediante justificativa expressa, contratar mais de uma empresa ou instituição para executar o mesmo serviço, desde que essa contratação não implique perda de economia de escala, quando:
-  - I - o objeto da contratação puder ser executado de forma concorrente e simultânea por mais de um contratado; e
-  - II - a múltipla execução for conveniente para atender à Administração.
-  - Parágrafo único. Na hipótese prevista no caput deste artigo, a Administração deverá manter o controle individualizado da execução do objeto contratual relativamente a cada um dos contratados.
+**Art. 49.** A Administração poderá, mediante justificativa expressa, contratar mais de uma empresa ou instituição para executar o mesmo serviço, desde que essa contratação não implique perda de economia de escala, quando:
+
+I - o objeto da contratação puder ser executado de forma concorrente e simultânea por mais de um contratado; e
+
+II - a múltipla execução for conveniente para atender à Administração.
+
+Parágrafo único. Na hipótese prevista no caput deste artigo, a Administração deverá manter o controle individualizado da execução do objeto contratual relativamente a cada um dos contratados.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** A respeito do controle de contratos administrativos e de sanções aplicáveis em virtude de infrações contratuais, julgue o item seguinte. Na hipótese de contratar mais de uma empresa para executar o mesmo serviço, sem que isso implique perda de economia de escala, a organização contratante deve manter o controle individualizado da execução do objeto contratual relativamente a cada uma das contratadas. **Gabarito:** Certo. **Justificativa:** Contratadas várias empresas para o mesmo serviço, a Administração mantém controle individualizado da execução de cada uma.
 
 **Art. 44 · Lei 14.133**
 
-Art. 44. Quando houver a possibilidade de compra ou de locação de bens, o estudo técnico preliminar deverá considerar os custos e os benefícios de cada opção, com indicação da alternativa mais vantajosa.
+**Art. 44.** Quando houver a possibilidade de compra ou de locação de bens, o estudo técnico preliminar deverá considerar os custos e os benefícios de cada opção, com indicação da alternativa mais vantajosa.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Quando houver a possibilidade de compra ou de locação de bens, o Estudo Técnico Preliminar deverá considerar os custos e os benefícios de cada opção, com indicação da alternativa mais vantajosa. **Gabarito:** Certo. **Justificativa:** Se cabem compra ou locação, o ETP compara custos e benefícios de cada opção e indica a alternativa mais vantajosa.
 
@@ -3825,13 +4801,20 @@ Nos contratos de serviços contínuos com dedicação exclusiva de mão de obra 
 
 **Art. 135 · Lei 14.133**
 
-Art. 135. Os preços dos contratos para serviços contínuos com regime de dedicação exclusiva de mão de obra ou com predominância de mão de obra serão repactuados para manutenção do equilíbrio econômico-financeiro, mediante demonstração analítica da variação dos custos contratuais, com data vinculada:
-  - I - à da apresentação da proposta, para custos decorrentes do mercado;
-  - II - ao acordo, à convenção coletiva ou ao dissídio coletivo ao qual a proposta esteja vinculada, para os custos de mão de obra.
-  - § 1º A Administração não se vinculará às disposições contidas em acordos, convenções ou dissídios coletivos de trabalho que tratem de matéria não trabalhista, de pagamento de participação dos trabalhadores nos lucros ou resultados do contratado, ou que estabeleçam direitos não previstos em lei, como valores ou índices obrigatórios de encargos sociais ou previdenciários, bem como de preços para os insumos relacionados ao exercício da atividade.
-  - § 2º É vedado a órgão ou entidade contratante vincular-se às disposições previstas nos acordos, convenções ou dissídios coletivos de trabalho que tratem de obrigações e direitos que somente se aplicam aos contratos com a Administração Pública.
-  - § 3º A repactuação deverá observar o interregno mínimo de 1 (um) ano, contado da data da apresentação da proposta ou da data da última repactuação.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 135.** Os preços dos contratos para serviços contínuos com regime de dedicação exclusiva de mão de obra ou com predominância de mão de obra serão ==repactuados== para manutenção do equilíbrio econômico-financeiro, mediante demonstração analítica da variação dos custos contratuais, com data vinculada:
+
+I - à da apresentação da proposta, para custos decorrentes do mercado;
+
+II - ao acordo, à ==convenção coletiva== ou ao dissídio coletivo ao qual a proposta esteja vinculada, para os ==custos de mão de obra==.
+
+§ 1º A Administração não se vinculará às disposições contidas em acordos, convenções ou ==dissídios coletivos== de trabalho que tratem de matéria não trabalhista, de pagamento de participação dos trabalhadores nos lucros ou resultados do contratado, ou que estabeleçam direitos não previstos em lei, como valores ou índices obrigatórios de encargos sociais ou previdenciários, bem como de preços para os insumos relacionados ao exercício da atividade.
+
+§ 2º É vedado a órgão ou entidade contratante vincular-se às disposições previstas nos acordos, convenções ou ==dissídios coletivos== de trabalho que tratem de obrigações e direitos que somente se aplicam aos contratos com a Administração Pública.
+
+§ 3º A ==repactuação== deverá observar o ==interregno mínimo== de 1 (um) ano, contado da data da apresentação da proposta ou da data da última ==repactuação==.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** O prazo para a contagem do interregno mínimo de um ano para a primeira repactuação de custos de mão de obra conta-se da data da assinatura do contrato administrativo de prestação de serviços continuados. **Gabarito:** Errado. **Justificativa:** A primeira repactuação conta o ano da proposta (custos de mercado) ou da convenção coletiva (mão de obra), e não da assinatura do contrato.
 
@@ -3841,17 +4824,28 @@ Art. 135. Os preços dos contratos para serviços contínuos com regime de dedic
 
 **Art. 57 · IN 5**
 
-Art. 57. As repactuações serão precedidas de solicitação da contratada, acompanhada de demonstração analítica da alteração dos custos, por meio de apresentação da planilha de custos e formação de preços ou do novo Acordo, Convenção ou Dissídio Coletivo de Trabalho que fundamenta a repactuação, conforme for a variação de custos objeto da repactuação.
-  - § 1º É vedada a inclusão, por ocasião da repactuação, de benefícios não previstos na proposta inicial, exceto quando se tornarem obrigatórios por força de instrumento legal, Acordo, Convenção ou Dissídio Coletivo de Trabalho, observado o disposto no art. 6º desta Instrução Normativa.
-  - § 2º A variação de custos decorrente do mercado somente será concedida mediante a comprovação pelo contratado do aumento dos custos, considerando-se:
-  - I - os preços praticados no mercado ou em outros contratos da Administração;
-  - II - as particularidades do contrato em vigência;
-  - III - a nova planilha com variação dos custos apresentada;
-  - IV - indicadores setoriais, tabelas de fabricantes, valores oficiais de referência, tarifas públicas ou outros equivalentes; e
-  - V - a disponibilidade orçamentária do órgão ou entidade contratante.
-  - § 3º A decisão sobre o pedido de repactuação deve ser feita no prazo máximo de sessenta dias, contados a partir da solicitação e da entrega dos comprovantes de variação dos custos.
-  - § 4º As repactuações, como espécie de reajuste, serão formalizadas por meio de apostilamento, exceto quando coincidirem com a prorrogação contratual, em que deverão ser formalizadas por aditamento.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 57.** As repactuações serão precedidas de solicitação da contratada, acompanhada de demonstração analítica da alteração dos custos, por meio de apresentação da planilha de custos e formação de preços ou do novo Acordo, Convenção ou Dissídio Coletivo de Trabalho que fundamenta a ==repactuação==, conforme for a variação de custos objeto da ==repactuação==.
+
+§ 1º É vedada a inclusão, por ocasião da ==repactuação==, de benefícios não previstos na proposta inicial, exceto quando se tornarem obrigatórios por força de instrumento legal, Acordo, Convenção ou Dissídio Coletivo de Trabalho, observado o disposto no art. 6º desta Instrução Normativa.
+
+§ 2º A variação de custos decorrente do mercado somente será concedida mediante a comprovação pelo contratado do aumento dos custos, considerando-se:
+
+I - os preços praticados no mercado ou em outros contratos da Administração;
+
+II - as particularidades do contrato em vigência;
+
+III - a nova planilha com variação dos custos apresentada;
+
+IV - indicadores setoriais, tabelas de fabricantes, valores oficiais de referência, tarifas públicas ou outros equivalentes; e
+
+V - a disponibilidade orçamentária do órgão ou entidade contratante.
+
+§ 3º A decisão sobre o pedido de ==repactuação== deve ser feita no prazo máximo de sessenta dias, contados a partir da solicitação e da entrega dos comprovantes de variação dos custos.
+
+§ 4º As repactuações, como espécie de reajuste, serão formalizadas por meio de apostilamento, exceto quando coincidirem com a prorrogação contratual, em que deverão ser formalizadas por aditamento.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** O direito do contratado à repactuação de preços retroativos decorrente de convenção coletiva homologada preclui caso ele assine o termo aditivo de prorrogação contratual sem formular formalmente o pleito de reajuste ou sem registrar expressa ressalva no próprio instrumento de aditamento. **Gabarito:** Certo. **Justificativa:** Repactuação não solicitada na vigência preclui com a assinatura da prorrogação contratual ou o encerramento do contrato.
 
@@ -3913,16 +4907,26 @@ A alienação de bens da Administração Pública exige interesse público devid
 
 **Art. 76 · Lei 14.133**
 
-Art. 76. A alienação de bens da Administração Pública, subordinada à existência de interesse público devidamente justificado, será precedida de avaliação e obedecerá às seguintes normas:
-  - I - tratando-se de bens imóveis, inclusive os pertencentes às autarquias e às fundações, exigirá autorização legislativa e dependerá de licitação na modalidade leilão, dispensada a realização de licitação nos casos de:
-  - a) dação em pagamento;
-  - b) doação, permitida exclusivamente para outro órgão ou entidade da Administração Pública, de qualquer esfera de governo, ressalvado o disposto nas alíneas “f”, “g” e “h” deste inciso;
-  - c) permuta por outros imóveis que atendam aos requisitos relacionados às finalidades precípuas da Administração, desde que a diferença apurada não ultrapasse a metade do valor do imóvel que será ofertado pela União, segundo avaliação prévia, e ocorra a torna de valores, sempre que for o caso;
-  - d) investidura;
-  - e) venda a outro órgão ou entidade da Administração Pública de qualquer esfera de governo;
-  - f) alienação gratuita ou onerosa, aforamento, concessão de direito real de uso, locação e permissão de uso de bens imóveis residenciais construídos, destinados ou efetivamente usados em programas de habitação ou de regularização fundiária de interesse social desenvolvidos por órgão ou entidade da Administração Pública;
-  - g) alienação gratuita ou onerosa, aforamento, concessão de direito real de uso, locação e permissão de uso de bens imóveis comerciais de âmbito local, com área de até 250 m² (duzentos e cinquenta metros quadrados) e destinados a programas de regularização fundiária de interesse social desenvolvidos por órgão ou entidade da Administração Pública;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 76.** A alienação de bens da Administração Pública, subordinada à existência de interesse público devidamente justificado, será precedida de avaliação e obedecerá às seguintes normas:
+
+I - tratando-se de bens imóveis, inclusive os pertencentes às autarquias e às fundações, exigirá ==autorização legislativa== e dependerá de ==licitação== na modalidade leilão, dispensada a realização de ==licitação== nos casos de:
+
+a) dação em pagamento;
+
+b) ==doação==, permitida exclusivamente para outro órgão ou entidade da Administração Pública, de qualquer esfera de governo, ressalvado o disposto nas alíneas “f”, “g” e “h” deste inciso;
+
+c) permuta por outros imóveis que atendam aos requisitos relacionados às finalidades precípuas da Administração, desde que a diferença apurada não ultrapasse a metade do valor do imóvel que será ofertado pela União, segundo avaliação prévia, e ocorra a torna de valores, sempre que for o caso;
+
+d) investidura;
+
+e) venda a outro órgão ou entidade da Administração Pública de qualquer esfera de governo;
+
+f) alienação gratuita ou onerosa, aforamento, concessão de direito real de uso, locação e permissão de uso de bens imóveis residenciais construídos, destinados ou efetivamente usados em programas de habitação ou de regularização fundiária de interesse social desenvolvidos por órgão ou entidade da Administração Pública;
+
+g) alienação gratuita ou onerosa, aforamento, concessão de direito real de uso, locação e permissão de uso de bens imóveis comerciais de âmbito local, com área de até 250 m² (duzentos e cinquenta metros quadrados) e destinados a programas de regularização fundiária de interesse social desenvolvidos por órgão ou entidade da Administração Pública;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A alienação de bens imóveis da administração pública depende de autorização legislativa, avaliação prévia e licitação, a qual deverá ser realizada obrigatoriamente na modalidade concorrência. **Gabarito:** Errado. **Justificativa:** A alienação de bens exige licitação na modalidade leilão, e não concorrência.
 
@@ -3981,21 +4985,26 @@ Os prazos contratuais da Lei 14.133 não excluem nem revogam os prazos previstos
 
 **Art. 112 · Lei 14.133**
 
-Art. 112. Os prazos contratuais previstos nesta Lei não excluem nem revogam os prazos contratuais previstos em lei especial.
+**Art. 112.** Os ==prazos contratuais== previstos nesta Lei ==não excluem== nem revogam os ==prazos contratuais== previstos em ==lei especial==.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Os prazos contratuais previstos na Lei 14.133/2021 não excluem nem revogam os prazos contratuais previstos em lei especial. **Gabarito:** Certo. **Justificativa:** Os prazos da Lei 14.133 não excluem nem revogam os prazos de lei especial.
 
 **Art. 1 · Decreto 44.330**
 
-Art. 1º Fica regulamentada, no âmbito da Administração Pública, direta, autárquica e fundacional do Distrito Federal, a Lei Federal nº 14.133, de 1º de abril de 2021, que estabelece normas gerais de licitação e contratação para as Administrações Públicas diretas, autárquicas e fundacionais da União, dos Estados, do Distrito Federal e dos Municípios.
-  - Parágrafo único. Não estão abrangidos por este Decreto as empresas públicas distritais, as sociedades de economia mista e as suas subsidiárias, regidas pela Lei nº 13.303, de 30 de junho de 2016.
+**Art. 1º** Fica regulamentada, no âmbito da Administração Pública, direta, autárquica e fundacional do Distrito Federal, a Lei Federal nº 14.133, de 1º de abril de 2021, que estabelece normas gerais de licitação e contratação para as Administrações Públicas diretas, autárquicas e fundacionais da União, dos Estados, do Distrito Federal e dos Municípios.
+
+Parágrafo único. Não estão abrangidos por este Decreto as ==empresas públicas== distritais, as ==sociedades de economia mista== e as suas subsidiárias, regidas pela Lei nº 13.303, de 30 de junho de 2016.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** O Decreto Distrital 44.330/2023 não se aplica às empresas públicas distritais, às sociedades de economia mista e às suas subsidiárias, regidas pela Lei nº 13.303/2016. **Gabarito:** Certo. **Justificativa:** O decreto regulamenta a Lei 14.133 na administração direta, autárquica e fundacional do DF; não abrange estatais regidas pela Lei 13.303.
 
 **Art. 3 · Decreto 44.330**
 
-Art. 3º As licitações serão realizadas, preferencialmente, sob a forma eletrônica.
-  - Parágrafo único. As impugnações, os pedidos de esclarecimento e os recursos serão processados na forma prevista nos arts. 164 a 168 da Lei Federal nº 14.133/2021. (Parágrafo Alterado(a) pelo(a) Decreto 46308 de 25/09/2024)
+**Art. 3º** As licitações serão realizadas, preferencialmente, sob a ==forma eletrônica==.
+
+Parágrafo único. As impugnações, os pedidos de esclarecimento e os recursos serão processados na forma prevista nos arts. 164 a 168 da Lei Federal nº 14.133/2021. (Parágrafo Alterado(a) pelo(a) Decreto 46308 de 25/09/2024)
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** No âmbito da Administração Pública do Distrito Federal, as licitações devem ser realizadas exclusivamente na forma presencial, vedada a forma eletrônica. **Gabarito:** Errado. **Justificativa:** As licitações do DF são realizadas preferencialmente na forma eletrônica, e não exclusivamente presenciais.
 
@@ -4040,29 +5049,47 @@ A extinção do contrato deve ser formalmente motivada nos autos do processo, co
 
 **Art. 137 · Lei 14.133**
 
-Art. 137. Constituirão motivos para extinção do contrato, a qual deverá ser formalmente motivada nos autos do processo, assegurados o contraditório e a ampla defesa, as seguintes situações:
-  - I - não cumprimento ou cumprimento irregular de normas editalícias ou de cláusulas contratuais, de especificações, de projetos ou de prazos;
-  - II - desatendimento das determinações regulares emitidas pela autoridade designada para acompanhar e fiscalizar sua execução ou por autoridade superior;
-  - III - alteração social ou modificação da finalidade ou da estrutura da empresa que restrinja sua capacidade de concluir o contrato;
-  - IV - decretação de falência ou de insolvência civil, dissolução da sociedade ou falecimento do contratado;
-  - V - caso fortuito ou força maior, regularmente comprovados, impeditivos da execução do contrato;
-  - VI - atraso na obtenção da licença ambiental, ou impossibilidade de obtê-la, ou alteração substancial do anteprojeto que dela resultar, ainda que obtida no prazo previsto;
-  - VII - atraso na liberação das áreas sujeitas a desapropriação, a desocupação ou a servidão administrativa, ou impossibilidade de liberação dessas áreas;
-  - VIII - razões de interesse público, justificadas pela autoridade máxima do órgão ou da entidade contratante;
-  - IX - não cumprimento das obrigações relativas à reserva de cargos prevista em lei, bem como em outras normas específicas, para pessoa com deficiência, para reabilitado da Previdência Social ou para aprendiz.
-  - § 1º Regulamento poderá especificar procedimentos e critérios para verificação da ocorrência dos motivos previstos no caput deste artigo.
-  - § 2º O contratado terá direito à extinção do contrato nas seguintes hipóteses:
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 137.** Constituirão motivos para extinção do contrato, a qual deverá ser formalmente motivada nos autos do processo, assegurados o contraditório e a ampla defesa, as seguintes situações:
+
+I - não cumprimento ou cumprimento irregular de normas editalícias ou de cláusulas contratuais, de especificações, de projetos ou de prazos;
+
+II - desatendimento das determinações regulares emitidas pela autoridade designada para acompanhar e fiscalizar sua execução ou por autoridade superior;
+
+III - alteração social ou modificação da finalidade ou da estrutura da empresa que restrinja sua capacidade de concluir o contrato;
+
+IV - decretação de falência ou de insolvência civil, dissolução da sociedade ou falecimento do contratado;
+
+V - caso fortuito ou força maior, regularmente comprovados, impeditivos da execução do contrato;
+
+VI - atraso na obtenção da licença ambiental, ou impossibilidade de obtê-la, ou alteração substancial do anteprojeto que dela resultar, ainda que obtida no prazo previsto;
+
+VII - atraso na liberação das áreas sujeitas a desapropriação, a desocupação ou a servidão administrativa, ou impossibilidade de liberação dessas áreas;
+
+VIII - razões de interesse público, justificadas pela autoridade máxima do órgão ou da entidade contratante;
+
+IX - não cumprimento das obrigações relativas à reserva de cargos prevista em lei, bem como em outras normas específicas, para pessoa com deficiência, para reabilitado da Previdência Social ou para aprendiz.
+
+§ 1º Regulamento poderá especificar procedimentos e critérios para verificação da ocorrência dos motivos previstos no caput deste artigo.
+
+§ 2º O contratado terá direito à extinção do contrato nas seguintes hipóteses:
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** Os emitentes das garantias contratuais devem ser notificados pelo contratante quanto ao início de processo administrativo para apuração de descumprimento de cláusulas contratuais. **Gabarito:** Certo. **Justificativa:** O emitente da garantia (seguradora, banco) deve ser notificado do início do processo de apuração de descumprimento.
 
 **Art. 44 · IN 5**
 
-Art. 44. O preposto da empresa deve ser formalmente designado pela contratada antes do início da prestação dos serviços, em cujo instrumento deverá constar expressamente os poderes e deveres em relação à execução do objeto.
-  - § 1º A indicação ou a manutenção do preposto da empresa poderá ser recusada pelo órgão ou entidade, desde que devidamente justificada, devendo a empresa designar outro para o exercício da atividade.
-  - § 2º As comunicações entre o órgão ou entidade e a contratada devem ser realizadas por escrito sempre que o ato exigir tal formalidade, admitindo-se, excepcionalmente, o uso de mensagem eletrônica para esse fim.
-  - § 3º O órgão ou entidade poderá convocar o preposto para adoção de providências que devam ser cumpridas de imediato.
-  - § 4º A depender da natureza dos serviços, poderá ser exigida a manutenção do preposto da empresa no local da execução do objeto, bem como pode ser estabelecido sistema de escala semanal ou mensal.
+**Art. 44.** O preposto da empresa deve ser formalmente designado pela contratada antes do início da prestação dos serviços, em cujo instrumento deverá constar expressamente os poderes e deveres em relação à execução do objeto.
+
+§ 1º A indicação ou a manutenção do preposto da empresa poderá ser recusada pelo órgão ou entidade, desde que devidamente justificada, devendo a empresa designar outro para o exercício da atividade.
+
+§ 2º As comunicações entre o órgão ou entidade e a contratada devem ser realizadas ==por escrito== sempre que o ato exigir tal formalidade, admitindo-se, excepcionalmente, o uso de ==mensagem eletrônica== para esse fim.
+
+§ 3º O órgão ou entidade poderá convocar o preposto para adoção de providências que devam ser cumpridas de imediato.
+
+§ 4º A depender da natureza dos serviços, poderá ser exigida a manutenção do preposto da empresa no local da execução do objeto, bem como pode ser estabelecido sistema de escala semanal ou mensal.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** As comunicações entre o órgão ou entidade e a contratada, quando o ato exigir formalidade, devem ser realizadas por escrito, sendo vedado, em qualquer hipótese, o uso de mensagem eletrônica para esse fim. **Gabarito:** Errado. **Justificativa:** Comunicações formais são por escrito, mas se admite, excepcionalmente, mensagem eletrônica; não é vedado em qualquer hipótese.
 
@@ -4107,11 +5134,16 @@ O preposto é o representante da empresa contratada perante o órgão ou entidad
 
 **Art. 44 · IN 5**
 
-Art. 44. O preposto da empresa deve ser formalmente designado pela contratada antes do início da prestação dos serviços, em cujo instrumento deverá constar expressamente os poderes e deveres em relação à execução do objeto.
-  - § 1º A indicação ou a manutenção do preposto da empresa poderá ser recusada pelo órgão ou entidade, desde que devidamente justificada, devendo a empresa designar outro para o exercício da atividade.
-  - § 2º As comunicações entre o órgão ou entidade e a contratada devem ser realizadas por escrito sempre que o ato exigir tal formalidade, admitindo-se, excepcionalmente, o uso de mensagem eletrônica para esse fim.
-  - § 3º O órgão ou entidade poderá convocar o preposto para adoção de providências que devam ser cumpridas de imediato.
-  - § 4º A depender da natureza dos serviços, poderá ser exigida a manutenção do preposto da empresa no local da execução do objeto, bem como pode ser estabelecido sistema de escala semanal ou mensal.
+**Art. 44.** O ==preposto== da empresa deve ser formalmente designado pela contratada antes do início da prestação dos serviços, em cujo instrumento deverá constar expressamente os poderes e deveres em relação à execução do objeto.
+
+§ 1º A indicação ou a manutenção do ==preposto== da empresa poderá ser ==recusada== pelo órgão ou entidade, desde que ==devidamente justificada==, devendo a empresa designar outro para o exercício da atividade.
+
+§ 2º As comunicações entre o órgão ou entidade e a contratada devem ser realizadas por escrito sempre que o ato exigir tal formalidade, admitindo-se, excepcionalmente, o uso de mensagem eletrônica para esse fim.
+
+§ 3º O órgão ou entidade poderá convocar o ==preposto== para adoção de providências que devam ser cumpridas de imediato.
+
+§ 4º A depender da natureza dos serviços, poderá ser exigida a manutenção do ==preposto== da empresa no local da execução do objeto, bem como pode ser estabelecido sistema de escala semanal ou mensal.
+
 
 > **Como já foi cobrado — Elaboração própria / 2026:** A indicação ou a manutenção do preposto da empresa contratada poderá ser recusada pelo órgão ou entidade, desde que devidamente justificada, devendo a empresa designar outro para o exercício da atividade. **Gabarito:** Certo. **Justificativa:** O órgão pode recusar o preposto (indicação ou manutenção), com justificativa; a empresa designa outro.
 
