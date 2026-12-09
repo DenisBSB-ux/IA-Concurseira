@@ -73,44 +73,6 @@
 - **[122. Gestão e fiscalização de contratos — 2.3 Preposto](#122-gestão-e-fiscalização-de-contratos-23-preposto)**
   - 🟢 [122 Gestão e fiscalização de contratos — 2.3 Preposto](#122-gestão-e-fiscalização-de-contratos-23-preposto) · 1 · ▲1
 
-## Assuntos mais cobrados
-
-| Assunto | Qtd | ▲ 2024–26 | Banca: ano (quantidade) |
-|---|---|---|---|
-| 🔴 11 Lei Federal nº 9.784/1999 | 95 | 95 | CEBRASPE: 2025 (57), 2026 (30); Gran Cursos Online: 2026 (5); Estratégia Concursos: 2026 (2); +1 bancas |
-| 🟡 101 Lei 14.133/2021 — 1.1.2 Edital, propostas, julgamento, habilitação e encerramento (arts. 53 a 71) | 54 | 54 | CEBRASPE: 2026 (31), 2025 (21); Gran Cursos Online: 2026 (2) |
-| 🟡 97 Lei 14.133/2021 — 1.1.2 Processo licitatório e fase preparatória (arts. 11 a 27) | 36 | 36 | CEBRASPE: 2025 (20), 2026 (14); Gran Cursos Online: 2026 (1); Estratégia Concursos: 2026 (1) |
-| 🟡 112 Lei 14.133/2021 — 1.1.2 Procedimentos auxiliares (arts. 78 a 88) | 34 | 34 | CEBRASPE: 2026 (18), 2025 (16) |
-| 🟡 102 Lei 14.133/2021 — 1.1.2 Contratação direta (arts. 72 a 75) | 34 | 34 | CEBRASPE: 2025 (27), 2026 (5); Gran Cursos Online: 2026 (2) |
-| 🟢 99 Lei 14.133/2021 — 1.1.2 Modalidades e critérios de julgamento (arts. 28 a 39) | 27 | 27 | CEBRASPE: 2025 (14), 2026 (12); Gran Cursos Online: 2026 (1) |
-| 🟢 95 IN nº 5/2017 — 1.2 Instrução Normativa nº 5/2017 (demais dispositivos) | 42 | 41 | Elaboração própria: 2026 (29); CEBRASPE: 2025 (6), 2026 (4); Instituto Consulplan: 2026 (1), 2025 (1); +1 bancas |
-| 🟢 3 Lei 14.133/2021 — 1.1.1 Disposições preliminares (arts. 1º a 10) | 26 | 26 | CEBRASPE: 2025 (14), 2026 (11); Estratégia Concursos: 2026 (1) |
-| 🟢 1 Fora do edital — garantias, duração e extinção dos contratos | 31 | 28 | CEBRASPE: 2025 (8), 2026 (6); Gran Cursos Online: 2026 (8); Elaboração própria: 2026 (4); +2 bancas |
-| 🟢 104 Gestão e fiscalização de contratos — 2.2 Papel do fiscalizador do contrato | 33 | 30 | CEBRASPE: 2025 (7), 2026 (5); Elaboração própria: 2026 (9); Gran Cursos Online: 2026 (3); +6 bancas |
-| 🟢 115 Gestão e fiscalização de contratos — 2.6 Penalidades e sanções administrativas | 30 | 27 | CEBRASPE: 2026 (7), 2025 (2); Elaboração própria: 2026 (8); Estratégia Concursos: 2026 (5), 2023 (3); +2 bancas |
-| 🟢 116 Gestão e fiscalização de contratos — 2.7 Equação econômico-financeira | 20 | 20 | Gran Cursos Online: 2026 (8); CEBRASPE: 2025 (4), 2026 (2); Elaboração própria: 2026 (5); +1 bancas |
-| 🟢 111 Gestão e fiscalização de contratos — 2.4 Acompanhamento da execução contratual | 19 | 19 | Elaboração própria: 2026 (9); CEBRASPE: 2026 (2), 2025 (1), 2024 (1); Gran Cursos Online: 2026 (3); +2 bancas |
-| 🟢 2 IN nº 5/2017 — 2.2 Papel do fiscalizador do contrato | 16 | 16 | Elaboração própria: 2026 (10); CEBRASPE: 2025 (2); FGV: 2026 (1), 2025 (1); +2 bancas |
-| 🟢 94 Gestão e fiscalização de contratos — 1 Legislação aplicável à contratação de bens e serviços | 15 | 14 | Gran Cursos Online: 2026 (8); CEBRASPE: 2024 (1), 2026 (1), 2025 (1); Estratégia Concursos: 2026 (1), 2023 (1); +2 bancas |
-| 🟢 117 Lei 14.133/2021 — 1.1.2 Disposições setoriais (arts. 40 a 52) | 9 | 9 | CEBRASPE: 2025 (6), 2026 (3) |
-| 🟢 118 Gestão e fiscalização de contratos — 2.7.2 Repactuação | 13 | 13 | Elaboração própria: 2026 (5); CEBRASPE: 2026 (3), 2025 (2); Estratégia Concursos: 2026 (2); +1 bancas |
-| 🟢 114 Gestão e fiscalização de contratos — 2.5 Registro e notificação de irregularidades | 9 | 9 | CEBRASPE: 2025 (4), 2026 (2); Elaboração própria: 2026 (2); FGV: 2026 (1) |
-| 🟢 103 Fora do edital — contratos e demais dispositivos (art. 89 em diante) | 9 | 4 | Estratégia Concursos: 2023 (5); CEBRASPE: 2025 (2), 2026 (2) |
-| 🟢 105 IN nº 5/2017 — 2.1 Cláusulas e indicadores de nível de serviço | 11 | 11 | Elaboração própria: 2026 (9); CEBRASPE: 2025 (2) |
-| 🟢 106 Gestão e fiscalização de contratos — 2.1 Cláusulas e indicadores de nível de serviço | 10 | 10 | Elaboração própria: 2026 (5); Gran Cursos Online: 2026 (2); CEBRASPE: 2025 (1), 2026 (1); +1 bancas |
-| 🟢 108 Gestão e fiscalização de contratos — 2.7.1 Reajuste | 8 | 8 | CEBRASPE: 2026 (2), 2025 (2); Elaboração própria: 2026 (3); Gran Cursos Online: 2026 (1) |
-| 🟢 96 IN nº 5/2017 — 2.7.2 Repactuação | 10 | 9 | Elaboração própria: 2026 (5); Gran Cursos Online: 2026 (2); Estratégia Concursos: 2026 (1), 2023 (1); +1 bancas |
-| 🟢 98 IN nº 5/2017 — 2.4 Acompanhamento da execução contratual | 10 | 10 | Gran Cursos Online: 2026 (5); Elaboração própria: 2026 (3); Estratégia Concursos: 2026 (2) |
-| 🟢 110 Gestão e fiscalização de contratos — 2.3 Papel do preposto da contratada | 6 | 6 | CEBRASPE: 2025 (2), 2026 (1); AprovaLegis: 2026 (1); Gran Cursos Online: 2026 (1); +1 bancas |
-| 🟢 119 Lei 14.133/2021 — 1.1.2 Alienações (arts. 76 e 77) | 3 | 3 | CEBRASPE: 2025 (2), 2026 (1) |
-| 🟢 113 IN nº 5/2017 — 2.5 Registro e notificação de irregularidades | 4 | 4 | Elaboração própria: 2026 (4) |
-| 🟢 100 IN nº 5/2017 — 2.6 Penalidades e sanções administrativas | 2 | 2 | CEBRASPE: 2026 (1); Elaboração própria: 2026 (1) |
-| 🟢 109 IN nº 5/2017 — 2.3 Papel do preposto da contratada | 3 | 3 | Elaboração própria: 2026 (3) |
-| 🟢 120 Gestão e fiscalização de contratos — 1 Legislação aplicável à contratação | 3 | 3 | Elaboração própria: 2026 (3) |
-| 🟢 107 IN nº 5/2017 — 2.7 Equação econômico-financeira | 2 | 1 | Estratégia Concursos: 2023 (1); Elaboração própria: 2026 (1) |
-| 🟢 121 Gestão e fiscalização de contratos — 2.5 Registro e notificação de ocorrências | 2 | 2 | Elaboração própria: 2026 (2) |
-| 🟢 122 Gestão e fiscalização de contratos — 2.3 Preposto | 1 | 1 | Elaboração própria: 2026 (1) |
-
 ## 1. Fora do edital — garantias, duração e extinção dos contratos
 
 ### 1 Fora do edital — garantias, duração e extinção dos contratos

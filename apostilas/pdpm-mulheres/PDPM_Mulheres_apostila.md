@@ -16,20 +16,6 @@
   - 🟢 [3 Maria da Penha — Ministério Público e assistência jurídica (arts. 25 a 28)](#3-maria-da-penha-ministério-público-e-assistência-jurídica-arts-25-a-28) · 3 · ▲1
   - 🟢 [3 Maria da Penha — equipe multidisciplinar (arts. 29 a 32)](#3-maria-da-penha-equipe-multidisciplinar-arts-29-a-32) · 2
 
-## Assuntos mais cobrados
-
-| Assunto | Qtd | ▲ 2024–26 | Banca: ano (quantidade) |
-|---|---|---|---|
-| 🔴 3 Maria da Penha — violência doméstica e familiar (arts. 5º a 7º) | 42 | 15 | CEBRASPE: 2022 (12), 2025 (8), 2024 (4) +6; Elaboração própria: s/d (3), 2024 (1); AprovaLegis: 2026 (1) |
-| 🔴 2 PDP Mulheres (2020–2023) | 61 | 13 | Elaboração própria: s/d (28), 2021 (5); CEBRASPE: 2023 (4), 2025 (4), 2022 (4) +1; Gran Cursos Online: 2026 (7); +6 bancas |
-| 🔴 3 Maria da Penha — assistência à mulher (arts. 8 a 12-C) | 37 | 12 | CEBRASPE: 2022 (9), 2025 (7), 2021 (5) +7; Gran Cursos Online: 2026 (2); Elaboração própria: s/d (2) |
-| 🟡 3 Maria da Penha — medidas protetivas de urgência (arts. 18 a 24-A) | 28 | 11 | CEBRASPE: 2025 (5), 2022 (5), 2021 (3) +4; Elaboração própria: s/d (5), 2026 (2); AprovaLegis: 2026 (1); +1 bancas |
-| 🟢 3 Maria da Penha — procedimentos: disposições gerais (arts. 13 a 17) | 14 | 2 | CEBRASPE: 2022 (3), 2020 (2), 2019 (2) +2; Elaboração própria: s/d (3); AprovaLegis: 2026 (1) |
-| 🟢 3 Maria da Penha — disposições transitórias e finais (arts. 33 a 46) | 10 | — | CEBRASPE: 2022 (3), 2021 (2), 2020 (1); Elaboração própria: s/d (3); FUNDATEC, Farmacêutico: 2021 (1) |
-| 🟢 3 Maria da Penha — disposições preliminares (arts. 1º a 4º) | 3 | — | CEBRASPE: 2023 (1), 2022 (1); Elaboração própria: s/d (1) |
-| 🟢 3 Maria da Penha — Ministério Público e assistência jurídica (arts. 25 a 28) | 3 | 1 | CEBRASPE: 2023 (1), 2025 (1); Elaboração própria: s/d (1) |
-| 🟢 3 Maria da Penha — equipe multidisciplinar (arts. 29 a 32) | 2 | — | CEBRASPE: 2017 (1), 2016 (1) |
-
 ## 2. PDP Mulheres (2020–2023)
 
 ### 2 PDP Mulheres (2020–2023)

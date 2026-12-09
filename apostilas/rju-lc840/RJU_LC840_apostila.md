@@ -25,21 +25,6 @@
 - **[10. CF/88 arts. 37 a 41 (servidores públicos)](#10-cf88-arts-37-a-41-servidores-públicos)**
   - 🟢 [10 CF/88 arts. 37 a 41 (servidores públicos)](#10-cf88-arts-37-a-41-servidores-públicos) · 20
 
-## Assuntos mais cobrados
-
-| Assunto | Qtd | ▲ 2024–26 | Banca: ano (quantidade) |
-|---|---|---|---|
-| 🔴 5 Regime disciplinar (arts. 181 a 210) | 53 | 16 | CEBRASPE: 2023 (18), 2024 (8), 2019 (5) +7; Gran Cursos Online: 2026 (6); AprovaLegis: 2026 (1) |
-| 🔴 2 Cargos públicos e funções de confiança (arts. 4º a 54) | 57 | 15 | CEBRASPE: 2021 (8), 2017 (7), 2022 (6) +8; Gran Cursos Online: 2026 (6); Elaboração própria: s/d (6); +2 bancas |
-| 🔴 3 Direitos (arts. 66 a 179) | 43 | 11 | CEBRASPE: 2023 (15), 2021 (3), 2022 (3) +4; Estratégia Concursos: 2023 (5), 2026 (2); Gran Cursos Online: 2026 (6); +2 bancas |
-| 🟡 6 Processos de apuração de infração disciplinar (arts. 211 a 267) | 27 | 7 | CEBRASPE: 2019 (4), 2023 (3), 2009 (3) +4; Elaboração própria: s/d (6); Gran Cursos Online: 2026 (5) |
-| 🟢 7 Carreiras, regime e jornada de trabalho (arts. 55 a 65) | 12 | 2 | CEBRASPE: 2023 (7), 2024 (2), 2021 (2) +1 |
-| 🟢 10 CF/88 arts. 37 a 41 (servidores públicos) | 20 | — | Elaboração própria: s/d (20) |
-| 🟢 8 Seguridade social (arts. 268 a 277) | 12 | — | Elaboração própria: s/d (10); CEBRASPE: 2019 (1), 2009 (1) |
-| 🟢 9 Disposições finais e transitórias (arts. 278 a 295) | 10 | — | Elaboração própria: s/d (9); CEBRASPE: 2017 (1) |
-| 🟢 4 Deveres (art. 180) | 5 | 2 | CEBRASPE: 2022 (1), 2025 (1), 2023 (1) +1; Gran Cursos Online: 2026 (1) |
-| 🟢 1 Disposições preliminares (arts. 1º a 3º) | 2 | — | CEBRASPE: 2021 (1), 2014 (1) |
-
 ## 1. Disposições preliminares (arts. 1º a 3º)
 
 ### 1 Disposições preliminares (arts. 1º a 3º)

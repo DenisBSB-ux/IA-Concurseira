@@ -15,15 +15,6 @@
 - **[5. Crimes contra a administração pública](#5-crimes-contra-a-administração-pública)**
   - 🔴 [5.1 Crimes praticados por funcionário público e por particular contra a administração pública](#51-crimes-praticados-por-funcionário-público-e-por-particular-contra-a-administração-pública) · 62 · ▲43
 
-## Assuntos mais cobrados
-
-| Assunto | Qtd | ▲ 2024–26 | Ano (quantidade) |
-|---|---|---|---|
-| 🔴 5.1 Crimes praticados por funcionário público e por particular contra a administração pública | 62 | 43 | 2023 (19), 2025 (15), 2024 (15) +1 |
-| 🔴 1 Aplicação da lei penal | 57 | 37 | 2023 (20), 2025 (18), 2024 (10) +1 |
-| 🟢 4.1 Falsidade de títulos e outros papéis públicos; falsidade documental; fraudes em certames de interesse públ | 23 | 16 | 2025 (8), 2023 (7), 2024 (6) +1 |
-| 🟢 3 Dolo e culpa | 5 | 2 | 2023 (3), 2024 (2) |
-
 ## 1. Aplicação da lei penal
 
 ### 1 Aplicação da lei penal

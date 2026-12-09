@@ -9,14 +9,6 @@
   - 🟡 [5.2 Da Organização do Distrito Federal.](#52-da-organização-do-distrito-federal) · 67 · ▲18
   - 🔴 [5.3 Da Organização dos Poderes.](#53-da-organização-dos-poderes) · 86 · ▲20
 
-## Assuntos mais cobrados
-
-| Assunto | Qtd | ▲ 2024–26 | Banca: ano (quantidade) |
-|---|---|---|---|
-| 🔴 5.3 Da Organização dos Poderes. | 86 | 20 | CEBRASPE: 2023 (11), 2021 (11), 2024 (2) +1; IADES, Advogado: 2024 (6), 2022 (2), 2021 (1); FCC, Consultor Legislativo: 2018 (3), 2023 (2), 2025 (1); +24 bancas |
-| 🟡 5.2 Da Organização do Distrito Federal. | 67 | 18 | CEBRASPE: 2023 (6), 2022 (3), 2019 (1) +1; Gran Cursos Online: 2026 (10); Elaboração própria: s/d (5); +25 bancas |
-| 🟢 5.1 Fundamentos da Organização dos Poderes e do Distrito Federal (Poder Legislativo, Poder Executivo e Adminis | 23 | 3 | CEBRASPE: 2023 (2), 2022 (1); IADES, Administrador: 2023 (2); QUADRIX, Fiscal de Defesa do Consumidor: 2023 (2); +14 bancas |
-
 ## 5. Fundamentos da Organização dos Poderes e do Distrito Federal (Poder Legislativo, Poder Executivo e Administração Pública).
 
 ### 5.1 Fundamentos da Organização dos Poderes e do Distrito Federal (Poder Legislativo, Poder Executivo e Administração Pública).
