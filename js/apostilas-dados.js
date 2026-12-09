@@ -268,7 +268,7 @@ const APOSTILAS = [
   "m": "Direito Civil",
   "t": "Direito Civil — apostila completa (todos os itens do edital + anexo)",
   "id": "",
-  "kb": 967,
+  "kb": 4219,
   "url": "apostilas/direito-civil/Direito_Civil_apostila.pdf",
   "local": true
  },
