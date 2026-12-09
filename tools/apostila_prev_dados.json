@@ -1,0 +1,369 @@
+{
+ "1.1–1.2": {
+  "resumo": "A **seguridade social** (CF, art. 194) é um conjunto integrado de ações dos Poderes Públicos e da sociedade para assegurar os direitos à **saúde, previdência e assistência social**. Cabe ao Poder Público organizá-la, nos termos da lei, com base nos objetivos do parágrafo único do art. 194. Entre eles estão a **universalidade da cobertura e do atendimento**, a **seletividade e distributividade**, a irredutibilidade do valor dos benefícios, a **diversidade da base de financiamento** e a **gestão quadripartite** (trabalhadores, empregadores, aposentados e Governo). O financiamento é de toda a sociedade, de forma direta e indireta (art. 195), com recursos dos orçamentos dos entes federativos e das **contribuições sociais**. No âmbito federal, o orçamento da seguridade reúne receitas da União, das contribuições sociais e de outras fontes (Lei 8.212, art. 11). A previdência é **contributiva e de filiação obrigatória** (art. 201), ao contrário da saúde, cuja universalidade alcança quem precisa, mesmo sem vínculo previdenciário.",
+  "tabelas": [
+   {
+    "titulo": "Objetivos do art. 194 que costumam ser confundidos",
+    "cab": [
+     "Objetivo",
+     "Essência"
+    ],
+    "linhas": [
+     [
+      "Universalidade da cobertura e do atendimento",
+      "Alcança quem precisa de proteção social, inclusive autônomos e avulsos, mesmo sem vínculo previdenciário (como na saúde)"
+     ],
+     [
+      "Uniformidade e equivalência",
+      "Isonomia entre populações urbanas e rurais nos benefícios e serviços"
+     ],
+     [
+      "Seletividade",
+      "Escolhe os riscos sociais prioritários"
+     ],
+     [
+      "Distributividade",
+      "Dá maior proteção a quem mais precisa"
+     ],
+     [
+      "Irredutibilidade",
+      "Protege o valor dos benefícios; não se confunde com o reajuste periódico, que segue critérios legais"
+     ],
+     [
+      "Equidade na forma de participação no custeio",
+      "Cuida do custeio, não da isonomia entre urbanos e rurais"
+     ],
+     [
+      "Gestão quadripartite",
+      "Trabalhadores, empregadores, aposentados e Governo nos órgãos colegiados (não é tripartite)"
+     ]
+    ]
+   },
+   {
+    "titulo": "Contribuições sociais que compõem o orçamento da seguridade (Lei 8.212, art. 11, parágrafo único)",
+    "cab": [
+     "Contribuinte ou base",
+     "Incidência"
+    ],
+    "linhas": [
+     [
+      "Empresas",
+      "Remuneração paga ou creditada aos segurados a seu serviço"
+     ],
+     [
+      "Empregadores domésticos",
+      "Contribuição própria dos empregadores domésticos"
+     ],
+     [
+      "Trabalhadores",
+      "Salário de contribuição"
+     ],
+     [
+      "Empresas",
+      "Faturamento e lucro"
+     ],
+     [
+      "Concursos de prognósticos",
+      "Receita dos concursos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A seguridade social compreende saúde, previdência e assistência social.",
+   "A previdência social é contributiva e de filiação obrigatória; ninguém recebe benefício independentemente de contribuição.",
+   "A gestão é quadripartite: trabalhadores, empregadores, aposentados e Governo.",
+   "Seletividade escolhe os riscos prioritários; distributividade protege mais quem mais precisa.",
+   "A uniformidade e equivalência tratam da isonomia entre urbanos e rurais; a equidade trata do custeio.",
+   "A universalidade da cobertura alcança quem precisa de proteção, mesmo sem vínculo previdenciário, como na saúde.",
+   "A irredutibilidade protege o valor dos benefícios e não se confunde com o reajuste periódico.",
+   "Contribuição social só é exigível após noventa dias da publicação da lei que a instituiu ou modificou, afastada a regra do exercício seguinte."
+  ]
+ },
+ "1.3–1.4": {
+  "resumo": "O **RGPS** é de caráter contributivo e filiação obrigatória, com critérios que preservem o **equilíbrio financeiro e atuarial** (CF, art. 201). Cobre incapacidade temporária ou permanente, idade avançada, maternidade, desemprego involuntário, salário-família e auxílio-reclusão (segurados de baixa renda) e pensão por morte. São **segurados obrigatórios** os previstos no art. 11 da Lei 8.213, e o **facultativo** é o maior de 14 anos que se filia mediante contribuição sem ser segurado obrigatório. O servidor de RPPS que exerce atividade paralela do RGPS torna-se segurado obrigatório quanto a ela, como contribuinte individual. A **qualidade de segurado** é mantida durante os períodos de graça do art. 15, e a **carência** é dispensada em certas prestações (art. 26), como a pensão por morte, o salário-família e o auxílio-acidente.",
+  "tabelas": [
+   {
+    "titulo": "Manutenção da qualidade de segurado (Lei 8.213, art. 15)",
+    "cab": [
+     "Situação",
+     "Prazo de manutenção"
+    ],
+    "linhas": [
+     [
+      "Em gozo de benefício (exceto auxílio-acidente)",
+      "Sem limite de prazo"
+     ],
+     [
+      "Deixou de exercer atividade remunerada, ou suspenso ou licenciado sem remuneração",
+      "Até 12 meses após a cessação das contribuições"
+     ],
+     [
+      "Mais de 120 contribuições mensais sem interrupção que acarrete a perda da qualidade",
+      "Prorroga para até 24 meses"
+     ],
+     [
+      "Desempregado com comprovação no órgão próprio",
+      "Acrescenta 12 meses ao prazo do inciso II ou do § 1º (pode chegar a 36)"
+     ],
+     [
+      "Doença de segregação compulsória",
+      "Até 12 meses após cessar a segregação"
+     ],
+     [
+      "Retido ou recluso",
+      "Até 12 meses após o livramento"
+     ],
+     [
+      "Incorporado às Forças Armadas para serviço militar",
+      "Até 3 meses após o licenciamento"
+     ],
+     [
+      "Segurado facultativo",
+      "Até 6 meses após a cessação das contribuições"
+     ]
+    ]
+   },
+   {
+    "titulo": "Prestações independentes de carência (Lei 8.213, art. 26)",
+    "cab": [
+     "Prestação",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "Pensão por morte, salário-família e auxílio-acidente",
+      "Independem de carência"
+     ],
+     [
+      "Auxílio por incapacidade temporária e aposentadoria por incapacidade",
+      "Dispensa de carência em acidente de qualquer natureza, doença profissional ou do trabalho, e doença da lista oficial (atualizada a cada 3 anos)"
+     ],
+     [
+      "Serviço social e reabilitação profissional",
+      "Independem de carência"
+     ],
+     [
+      "Salário-maternidade",
+      "Sem carência para empregada, avulsa e empregada doméstica"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O servidor de RPPS que exerce atividade paralela do RGPS é segurado obrigatório quanto a ela, como contribuinte individual.",
+   "Quem exerce exclusivamente cargo em comissão vincula-se ao Regime Geral, e não ao Regime Próprio, reservado aos cargos efetivos.",
+   "Quem deixa de trabalhar mantém a qualidade de segurado por 12 meses, prorrogáveis para 24 com mais de 120 contribuições sem interrupção.",
+   "Doze meses de graça, mais 12 com mais de 120 contribuições e mais 12 para o desempregado com registro somam 36 meses.",
+   "O segurado facultativo é o maior de 14 anos que se filia mediante contribuição, sem se enquadrar como obrigatório.",
+   "O auxílio por incapacidade temporária exige carência de 12 contribuições, dispensada em acidente de qualquer natureza e em doença da lista oficial.",
+   "Doença anterior à filiação não dá direito à aposentadoria por incapacidade, salvo se a incapacidade vier de progressão ou agravamento.",
+   "A aposentadoria por incapacidade permanente comum paga 60% da média mais 2% por ano que exceder 20 anos de contribuição (15 para a mulher), e não 100% da média."
+  ]
+ },
+ "1.5": {
+  "resumo": "O **RPPS** dos servidores titulares de cargos efetivos tem caráter **contributivo e solidário**. É financiado pelo ente federativo, pelos servidores ativos, pelos aposentados e pelos pensionistas, com critérios que preservem o **equilíbrio financeiro e atuarial** (CF, art. 40). A Lei 9.717/1998 exige avaliação atuarial inicial e em cada balanço, e as contribuições e os recursos do fundo previdenciário só podem pagar benefícios previdenciários, salvo as despesas administrativas previstas. O servidor é aposentado por incapacidade permanente (quando insuscetível de readaptação, com avaliações periódicas na forma da lei do ente), compulsoriamente aos 70 ou 75 anos, ou voluntariamente, conforme o art. 40. Havendo **déficit atuarial**, a contribuição ordinária de aposentados e pensionistas pode incidir sobre o que superar o salário-mínimo e, se isso for insuficiente, é facultada a contribuição extraordinária no âmbito da União, com outras medidas e por prazo determinado (art. 149). O servidor de RPPS é excluído do RGPS, mas torna-se segurado obrigatório quanto a atividades concomitantes do RGPS (Lei 8.213, art. 12).",
+  "tabelas": [
+   {
+    "titulo": "Contribuições para o RPPS e déficit atuarial (CF, art. 149)",
+    "cab": [
+     "Dispositivo",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "§ 1º",
+      "Entes instituem por lei contribuições dos servidores ativos, aposentados e pensionistas, com possibilidade de alíquotas progressivas"
+     ],
+     [
+      "§ 1º-A",
+      "Com déficit atuarial, a contribuição ordinária de aposentados e pensionistas pode incidir sobre proventos acima do salário-mínimo"
+     ],
+     [
+      "§ 1º-B",
+      "Se o § 1º-A for insuficiente, é facultada a contribuição extraordinária, no âmbito da União, de ativos, aposentados e pensionistas"
+     ],
+     [
+      "§ 1º-C",
+      "A contribuição extraordinária é instituída com outras medidas de equacionamento e vigora por período determinado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Hipóteses de aposentadoria no RPPS (CF, art. 40, § 1º)",
+    "cab": [
+     "Modalidade",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Incapacidade permanente",
+      "No cargo em que estiver investido, quando insuscetível de readaptação; avaliações periódicas obrigatórias, na forma da lei do ente"
+     ],
+     [
+      "Compulsória",
+      "Proventos proporcionais ao tempo de contribuição, aos 70 anos ou aos 75 anos, na forma de lei complementar"
+     ],
+     [
+      "Voluntária (União)",
+      "62 anos, se mulher, e 65 anos, se homem, observado o tempo de contribuição"
+     ],
+     [
+      "Voluntária (Estados, DF e Municípios)",
+      "Idade mínima fixada por emenda às respectivas Constituições e Leis Orgânicas"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O RPPS é contributivo e solidário, financiado pelo ente, por servidores ativos, aposentados e pensionistas.",
+   "É vedado mais de um regime próprio e mais de um órgão ou entidade gestora em cada ente federativo, abrangidos todos os poderes, órgãos e entidades.",
+   "As avaliações periódicas da incapacidade seguem a lei do respectivo ente federativo, sem prazo de cinco anos fixado na Constituição.",
+   "Havendo déficit atuarial, a Constituição admite contribuição extraordinária, instituída com outras medidas de equacionamento.",
+   "A contagem recíproca entre os regimes exige compensação financeira entre eles.",
+   "O equilíbrio financeiro e atuarial pede planejamento de longo prazo, com fundos e reservas; não é vedada a formação de reservas.",
+   "O prazo de cinco anos do Tribunal de Contas conta-se da chegada do processo à Corte, e não da publicação do ato pelo órgão de origem.",
+   "O filho inválido deve sê-lo à época do óbito; invalidez posterior não gera pensão, e a Súmula 340 do STJ aplica a lei da data da morte."
+  ]
+ },
+ "2.1": {
+  "resumo": "O **RPPS/DF** foi reorganizado e unificado pela LC 769/2008 (art. 40 da CF). Filiam-se obrigatoriamente, como segurados, os servidores titulares de **cargos efetivos** ativos e inativos e os pensionistas do Executivo e do Legislativo, incluídos o **Tribunal de Contas**, as autarquias e as fundações, além dos dependentes. Não integram o regime os ocupantes exclusivamente de cargos em comissão de livre nomeação e exoneração, de outros cargos temporários ou de empregos públicos. Militares e policiais civis terão regulamentação em lei complementar específica. A gestão é do **Iprev/DF**, órgão gestor único, autarquia em regime especial com autonomia administrativa, financeira e patrimonial. A **aposentadoria por invalidez** é devida ao segurado incapaz de readaptação, paga a partir da publicação do ato enquanto durar a condição, com proventos proporcionais, salvo acidente em serviço, moléstia profissional ou doença grave, contagiosa ou incurável (integrais).",
+  "tabelas": [
+   {
+    "titulo": "Quem integra e quem não integra o RPPS/DF (art. 1º)",
+    "cab": [
+     "Situação",
+     "Integra o RPPS/DF?"
+    ],
+    "linhas": [
+     [
+      "Servidor titular de cargo efetivo, ativo ou inativo",
+      "Sim"
+     ],
+     [
+      "Pensionista",
+      "Sim"
+     ],
+     [
+      "Servidor do Tribunal de Contas do DF, autarquias e fundações",
+      "Sim"
+     ],
+     [
+      "Ocupante exclusivamente de cargo em comissão de livre nomeação e exoneração",
+      "Não"
+     ],
+     [
+      "Ocupante de cargo temporário ou emprego público",
+      "Não"
+     ],
+     [
+      "Militares e policiais civis do DF",
+      "Regulamentação em lei complementar específica"
+     ]
+    ]
+   },
+   {
+    "titulo": "Dependentes (art. 12)",
+    "cab": [
+     "Dependente",
+     "Dependência econômica"
+    ],
+    "linhas": [
+     [
+      "Cônjuge, companheira(o) e filho não emancipado menor de 21 anos ou inválido (inciso IV)",
+      "Presumida"
+     ],
+     [
+      "Pais e irmão não emancipado menor de 21 anos ou inválido (incisos II e III)",
+      "Deve ser comprovada"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O RPPS/DF abrange efetivos ativos e inativos e pensionistas do Executivo e do Legislativo, incluído o TCDF.",
+   "Cargo em comissão de livre nomeação e exoneração, cargo temporário e emprego público não integram o RPPS/DF.",
+   "O Iprev/DF é o órgão gestor único, autarquia em regime especial com autonomia administrativa, financeira e patrimonial.",
+   "A aposentadoria por invalidez é devida ao segurado incapaz de readaptação e paga a partir da publicação do ato, enquanto durar a condição.",
+   "Os proventos da invalidez são proporcionais ao tempo de contribuição, salvo acidente em serviço, moléstia profissional ou doença grave, contagiosa ou incurável, quando são integrais.",
+   "A dependência econômica do cônjuge e dos filhos é presumida; a dos pais e irmãos deve ser comprovada.",
+   "A existência de dependente do inciso IV (cônjuge, companheiro, filho) exclui os dos incisos I a III.",
+   "Na remuneração-de-contribuição não entram o abono de permanência, as parcelas de local de trabalho nem as de cargo em comissão ou função de confiança, salvo opção do segurado ativo prevista no art. 62, § 1º."
+  ]
+ },
+ "3.1–3.2": {
+  "resumo": "A previdência privada complementar é **facultativa**, autônoma em relação ao RGPS e baseada na constituição de reservas (LC 109, art. 1º). O custeio é responsabilidade do **patrocinador** e dos participantes, inclusive assistidos; a **contribuição normal** do patrocinador nunca excede a do participante, e ele não pode assumir encargos adicionais além do plano de custeio (LC 108, art. 6º). A contribuição facultativa do participante não tem contrapartida do patrocinador. Os planos devem prever benefício proporcional diferido, **portabilidade**, resgate e a faculdade de manter as contribuições em caso de perda de remuneração; a portabilidade não é admitida sem cessação do vínculo com o patrocinador. O superávit das entidades fechadas forma reserva de contingência (até 25% das reservas matemáticas) e, com o excedente, **reserva especial**; sua não utilização por três exercícios consecutivos obriga à revisão do plano. As **entidades abertas** são sociedades anônimas, com planos acessíveis a quaisquer pessoas físicas.",
+  "tabelas": [
+   {
+    "titulo": "Entidades fechadas x abertas",
+    "cab": [
+     "Aspecto",
+     "Fechadas",
+     "Abertas"
+    ],
+    "linhas": [
+     [
+      "Acesso",
+      "Empregados ou servidores dos patrocinadores e associados dos instituidores",
+      "Quaisquer pessoas físicas"
+     ],
+     [
+      "Forma",
+      "Conforme a lei (não exclusivamente S.A.)",
+      "Unicamente sociedades anônimas"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O regime de previdência privada é complementar, facultativo e autônomo em relação ao RGPS.",
+   "O custeio dos planos cabe ao patrocinador e aos participantes, inclusive assistidos.",
+   "A contribuição normal do patrocinador em hipótese alguma excede a do participante.",
+   "O patrocinador não pode assumir encargos adicionais além dos previstos no plano de custeio.",
+   "A contribuição facultativa do participante não tem contrapartida do patrocinador.",
+   "Não se admite portabilidade sem cessação do vínculo do participante com o patrocinador.",
+   "O superávit das entidades fechadas vai para a reserva de contingência, limitada a 25% das reservas matemáticas; o excedente forma a reserva especial.",
+   "As entidades abertas são S.A. e seus planos são acessíveis a quaisquer pessoas físicas, inclusive o empregado, que é segurado obrigatório do RGPS."
+  ]
+ },
+ "3.3": {
+  "resumo": "A LCDF 932/2017 instituiu o regime de **previdência complementar** para os servidores titulares de cargos efetivos da administração direta, autárquica e fundacional do DF, administrado pela **DF-PREVICOM**, fundação de natureza pública e personalidade jurídica de direito privado. Aplica-se automaticamente aos efetivos do Executivo e do Legislativo (incluindo o TCDF e a Defensoria) que entrarem em exercício após a aprovação dos instrumentos pelo órgão federal fiscalizador. O participante pode cancelar a inscrição a qualquer tempo; se pedir em até 90 dias da inscrição, tem restituição integral das contribuições em até 60 dias, corrigidas. Os planos são na modalidade de **contribuição definida**. A contribuição do patrocinador não excede a do participante e tem limite de **8,5%** sobre a base acima do teto do RGPS. Os servidores anteriores permanecem no regime próprio, podendo aderir até 31 de março de 2022, em opção irretratável e irrevogável.",
+  "tabelas": [
+   {
+    "titulo": "Servidor novo x servidor antigo",
+    "cab": [
+     "Aspecto",
+     "Ingresso após o funcionamento dos planos",
+     "Ingresso anterior ao funcionamento da DF-PREVICOM"
+    ],
+    "linhas": [
+     [
+      "Regime",
+      "Previdência complementar, aplicada automaticamente",
+      "Permanece no regime próprio"
+     ],
+     [
+      "Adesão",
+      "Automática, com direito de cancelar",
+      "Opção até 31/03/2022"
+     ],
+     [
+      "Retratação",
+      "Cancelamento possível a qualquer tempo",
+      "Opção irretratável e irrevogável"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A LCDF 932 alcança servidores de cargo efetivo da administração direta, autárquica e fundacional, nos Poderes Executivo e Legislativo.",
+   "A DF-PREVICOM é entidade fechada, de natureza pública, com personalidade jurídica de direito privado.",
+   "A DF-PREVICOM tem autonomia administrativa e financeira.",
+   "Os planos são oferecidos somente na modalidade de contribuição definida.",
+   "A contribuição do patrocinador não excede a do participante nem 8,5% sobre a base acima do teto do RGPS.",
+   "Cancelamento da inscrição em até 90 dias garante restituição integral das contribuições, paga em até 60 dias, corrigidas.",
+   "A opção do servidor antigo deve ser feita até 31/03/2022 e é irretratável e irrevogável.",
+   "A opção pelo regime complementar depende de prévia vinculação à previdência social básica."
+  ]
+ }
+}

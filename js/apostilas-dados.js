@@ -49,102 +49,6 @@ const APOSTILAS = [
   "local": true
  },
  {
-  "m": "LODF",
-  "t": "LODF — títulos I e II",
-  "id": "1d1ynvpN0kaItL6BD_2UUZpbKQkaoS4im",
-  "kb": 529,
-  "url": "apostilas/lodf-lodf-titulos-i-e-ii.pdf",
-  "local": true
- },
- {
-  "m": "LODF",
-  "t": "LODF — capítulo III",
-  "id": "1ceWY81e4tk3L4tyto6W9lGx6V-BDs8S2",
-  "kb": 409,
-  "url": "apostilas/lodf-lodf-capitulo-iii.pdf",
-  "local": true
- },
- {
-  "m": "LODF",
-  "t": "LODF — capítulos IV e V",
-  "id": "1YiFf9OsJBqHssF8m-q5L1mpDSs8joAgE",
-  "kb": 547,
-  "url": "apostilas/lodf-lodf-capitulos-iv-e-v.pdf",
-  "local": true
- },
- {
-  "m": "RJU LC840",
-  "t": "Comparativa LC 840 × Lei 8.112",
-  "id": "17nbZQBRWwA97bSJAwPE1tk-tp1XNpKKL",
-  "kb": 410,
-  "url": "apostilas/rju-lc840-comparativa-lc-840-lei-8-112.pdf",
-  "local": true
- },
- {
-  "m": "RJU LC840",
-  "t": "RJU LC 840 — capítulos I, II e III",
-  "id": "1IxtS-eRbeG59nMgwBwEV6E6bQRrd285e",
-  "kb": 589,
-  "url": "apostilas/rju-lc840-rju-lc-840-capitulos-i-ii-e-iii.pdf",
-  "local": true
- },
- {
-  "m": "RJU LC840",
-  "t": "RJU LC 840 — capítulo IV",
-  "id": "1u_liADu9-sPHqMFszeVfEfv-lZ6FkSUW",
-  "kb": 310,
-  "url": "apostilas/rju-lc840-rju-lc-840-capitulo-iv.pdf",
-  "local": true
- },
- {
-  "m": "RJU LC840",
-  "t": "RJU LC 840 — capítulos V a IX",
-  "id": "10F3CP05Tk94AKIFqfSjWFbyTaEafSCWx",
-  "kb": 443,
-  "url": "apostilas/rju-lc840-rju-lc-840-capitulos-v-a-ix.pdf",
-  "local": true
- },
- {
-  "m": "Previdenciário",
-  "t": "Seguridade Social, RGPS e RPPS",
-  "id": "1ZXmF1RAl7rQLS55mNjoTXywWJQHCqMHf",
-  "kb": 362,
-  "url": "apostilas/previdenciario-seguridade-social-rgps-e-rpps.pdf",
-  "local": true
- },
- {
-  "m": "Previdenciário",
-  "t": "RPPS/DF — LC 769",
-  "id": "1BgULJ7XLbKPlxqQ3Jr6WvC8ILkPL1C5O",
-  "kb": 759,
-  "url": "apostilas/previdenciario-rpps-df-lc-769.pdf",
-  "local": true
- },
- {
-  "m": "Previdenciário",
-  "t": "Previdência complementar — LC 108/2001",
-  "id": "1mZISZIfrgMLl1ztlFeWuEQVsrzHH2ffn",
-  "kb": 476,
-  "url": "apostilas/previdenciario-previdencia-complementar-lc-108-2001.pdf",
-  "local": true
- },
- {
-  "m": "Previdenciário",
-  "t": "Previdência complementar — LC 109/2001",
-  "id": "18e8wySemXHRwfX0kRnnGyFu8fagUE7V8",
-  "kb": 1133,
-  "url": "apostilas/previdenciario-previdencia-complementar-lc-109-2001.pdf",
-  "local": true
- },
- {
-  "m": "Previdenciário",
-  "t": "Previdência complementar — LC 932",
-  "id": "17gD4Dm6k-8NssD7ndTWOtUuJeBwxso1n",
-  "kb": 448,
-  "url": "apostilas/previdenciario-previdencia-complementar-lc-932.pdf",
-  "local": true
- },
- {
   "m": "Conhec. DF",
   "t": "Conhecimentos do DF e RIDE — parte 1",
   "id": "1VzYkFkTKQLnY2GoPM5V4SPgbqGMnMQg1",
@@ -226,17 +130,17 @@ const APOSTILAS = [
  },
  {
   "m": "Direito Empresarial",
-  "t": "Direito Empresarial — apostila por itens do edital (SEEC-DF)",
+  "t": "Direito Empresarial — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 101,
+  "kb": 444,
   "url": "apostilas/direito-empresarial/Direito_Empresarial_apostila.pdf",
   "local": true
  },
  {
   "m": "Direito Penal",
-  "t": "Direito Penal — apostila por itens do edital (SEEC-DF)",
+  "t": "Direito Penal — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 76,
+  "kb": 227,
   "url": "apostilas/direito-penal/Direito_Penal_apostila.pdf",
   "local": true
  },
@@ -270,6 +174,30 @@ const APOSTILAS = [
   "id": "",
   "kb": 4597,
   "url": "apostilas/direito-civil/Direito_Civil_apostila.pdf",
+  "local": true
+ },
+ {
+  "m": "Previdenciário",
+  "t": "Previdenciário — apostila por itens do edital + anexo",
+  "id": "",
+  "kb": 2785,
+  "url": "apostilas/previdenciario/Previdenciario_apostila.pdf",
+  "local": true
+ },
+ {
+  "m": "LODF",
+  "t": "Lei Orgânica do Distrito Federal — apostila por itens do edital + anexo",
+  "id": "",
+  "kb": 1825,
+  "url": "apostilas/lodf/LODF_apostila.pdf",
+  "local": true
+ },
+ {
+  "m": "RJU LC840",
+  "t": "RJU LC 840/2011 — apostila por itens do edital + anexo",
+  "id": "",
+  "kb": 1644,
+  "url": "apostilas/rju-lc840/RJU_LC840_apostila.pdf",
   "local": true
  },
 ];

@@ -1,0 +1,1032 @@
+{
+ "1.1": {
+  "resumo": "Considera-se **empresário** quem exerce **profissionalmente atividade econômica organizada** para a produção ou a **circulação de bens ou de serviços** (art. 966). Não é empresário quem exerce **profissão intelectual**, de natureza científica, literária ou artística, ainda com auxiliares ou colaboradores, salvo se o exercício da profissão constituir **elemento de empresa**. O empresário deve se **inscrever** no **Registro Público de Empresas Mercantis** da respectiva sede **antes de iniciar a atividade** (art. 967). A lei assegura tratamento **favorecido, diferenciado e simplificado** ao **empresário rural** e ao **pequeno empresário** quanto à inscrição e seus efeitos (art. 970). O empresário rural, cuja atividade rural seja sua principal profissão, **pode requerer** a inscrição (**facultativa**) e, uma vez inscrito, fica equiparado ao empresário sujeito a registro (art. 971).",
+  "tabelas": [
+   {
+    "titulo": "Inscrição no Registro Público de Empresas Mercantis",
+    "cab": [
+     "Sujeito",
+     "Regra de inscrição",
+     "Base"
+    ],
+    "linhas": [
+     [
+      "Empresário em geral",
+      "Inscrição obrigatória, na sede, antes de iniciar a atividade",
+      "Art. 967"
+     ],
+     [
+      "Empresário rural (atividade rural como principal profissão)",
+      "Pode requerer a inscrição; após inscrito, equipara-se ao empresário sujeito a registro",
+      "Art. 971"
+     ],
+     [
+      "Empresário rural e pequeno empresário",
+      "Tratamento favorecido, diferenciado e simplificado quanto à inscrição e seus efeitos",
+      "Art. 970"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Empresário é quem exerce profissionalmente atividade econômica organizada para produção ou circulação de bens ou serviços.",
+   "Profissão intelectual (científica, literária ou artística) não é empresário em regra, mesmo com auxiliares ou colaboradores.",
+   "A profissão intelectual passa a ser empresarial se seu exercício constituir elemento de empresa.",
+   "O empresário deve se inscrever no Registro Público de Empresas Mercantis da sede antes de iniciar a atividade.",
+   "A lei assegura tratamento favorecido, diferenciado e simplificado ao empresário rural e ao pequeno empresário quanto à inscrição.",
+   "A inscrição do empresário rural é facultativa: ele 'pode requerer'.",
+   "Depois de inscrito, o empresário rural fica equiparado, para todos os efeitos, ao empresário sujeito a registro.",
+   "A associação que desenvolva atividade futebolística de modo habitual e profissional, com a inscrição, é considerada empresária para todos os efeitos."
+  ]
+ },
+ "1.1.1": {
+  "resumo": "**Empresário** é quem exerce profissionalmente atividade econômica organizada para produção ou circulação de bens ou serviços, sem exigência de capital mínimo; a **profissão intelectual** só é empresarial se for **elemento de empresa** (art. 966). A **inscrição** no **Registro Público de Empresas Mercantis** da sede é obrigatória antes do início da atividade (art. 967); a **filial**, sucursal ou agência em área de outro registro deve ser inscrita ali, com prova da inscrição originária, e averbada no registro da sede (art. 969). A lei dá tratamento favorecido, diferenciado e simplificado ao **empresário rural** e ao **pequeno empresário** (art. 970). O **incapaz** pode **continuar a empresa** antes exercida por ele enquanto capaz, por seus pais ou pelo autor da herança, por meio de representante ou assistido, mediante **autorização judicial**, e os bens que já possuía, estranhos à empresa, não ficam sujeitos ao seu resultado (art. 974, §§ 1º e 2º). Pode também ser sócio, desde que cumpridos conjuntamente os requisitos do art. 974, § 3º.",
+  "tabelas": [
+   {
+    "titulo": "Requisitos para registro de sociedade com sócio incapaz (art. 974, § 3º)",
+    "cab": [
+     "Requisito",
+     "Conteúdo"
+    ],
+    "linhas": [
+     [
+      "Administração",
+      "O sócio incapaz não pode exercer a administração da sociedade"
+     ],
+     [
+      "Capital social",
+      "Deve estar totalmente integralizado"
+     ],
+     [
+      "Representação",
+      "Relativamente incapaz deve ser assistido; absolutamente incapaz deve ser representado por seus representantes legais"
+     ],
+     [
+      "Cumulatividade",
+      "Os pressupostos devem ser atendidos de forma conjunta"
+     ]
+    ]
+   },
+   {
+    "titulo": "Incapaz e continuação da empresa (art. 974)",
+    "cab": [
+     "Aspecto",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Quem pode continuar",
+      "Incapaz, por representante ou assistido, a empresa antes exercida por ele enquanto capaz, por seus pais ou pelo autor da herança"
+     ],
+     [
+      "Autorização",
+      "Precede autorização judicial, após exame das circunstâncias, dos riscos e da conveniência; pode ser revogada pelo juiz, sem prejuízo de direitos de terceiros"
+     ],
+     [
+      "Bens do incapaz",
+      "Os que já possuía ao tempo da sucessão ou interdição, estranhos ao acervo da empresa, não ficam sujeitos ao resultado dela; isso deve constar do alvará"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Empresário é quem exerce profissionalmente atividade econômica organizada para produção ou circulação de bens ou serviços.",
+   "A inscrição no Registro Público de Empresas Mercantis da sede é obrigatória antes do início da atividade.",
+   "O tratamento favorecido e diferenciado quanto à inscrição é do pequeno empresário e do empresário rural.",
+   "O incapaz pode continuar a empresa antes exercida por ele, por seus pais ou pelo autor da herança, por representante ou assistido.",
+   "A continuação da empresa pelo incapaz exige autorização judicial, que pode ser revogada pelo juiz, sem prejuízo dos direitos de terceiros.",
+   "Os bens que o incapaz já possuía, estranhos ao acervo da empresa, não ficam sujeitos ao resultado dela, e isso deve constar do alvará.",
+   "A filial em lugar sujeito a outro registro deve ser inscrita nele com prova da inscrição originária e averbada no registro da sede.",
+   "Sócio incapaz: não administra, capital totalmente integralizado e assistência ou representação, tudo em conjunto."
+  ]
+ },
+ "1.2": {
+  "resumo": "**Estabelecimento** é todo **complexo de bens organizado** para o **exercício da empresa**, por empresário ou **sociedade empresária**. Pode ser **objeto unitário de direitos** e de **negócios jurídicos**, **translativos ou constitutivos**, desde que compatíveis com sua natureza. O adquirente responde pelos débitos anteriores regularmente contabilizados, mas o devedor primitivo continua solidariamente responsável por um ano, não sendo exonerado de imediato. **Nome empresarial** é a firma ou a denominação adotada para o exercício da empresa. O nome empresarial não pode ser objeto de alienação; o adquirente do estabelecimento só pode usá-lo se o contrato permitir, precedido do seu próprio nome, com a qualificação de sucessor. (Os textos de lei fornecidos para este assunto trazem apenas o art. 1º do Código Civil: toda pessoa é capaz de direitos e deveres na ordem civil.)",
+  "tabelas": [],
+  "checklist": [
+   "Estabelecimento é todo complexo de bens organizado para o exercício da empresa, por empresário ou sociedade empresária.",
+   "O estabelecimento pode ser objeto unitário de direitos e de negócios jurídicos, translativos ou constitutivos, compatíveis com sua natureza.",
+   "O adquirente do estabelecimento responde pelos débitos anteriores regularmente contabilizados.",
+   "O devedor primitivo continua solidariamente responsável por um ano, e não é exonerado imediatamente.",
+   "Nome empresarial é a firma ou a denominação adotada para o exercício da empresa.",
+   "O nome empresarial não pode ser objeto de alienação.",
+   "O adquirente só pode usar o nome do alienante se o contrato permitir, precedido do seu próprio nome, com a qualificação de sucessor.",
+   "Art. 1º do Código Civil: toda pessoa é capaz de direitos e deveres na ordem civil."
+  ]
+ },
+ "1.2.1": {
+  "resumo": "O **nome empresarial** pode ser **firma** ou **denominação**. A **firma do empresário individual** é formada com o nome do próprio empresário, e pode acrescentar designação mais precisa da pessoa ou do **gênero de atividade**. Na **sociedade limitada**, admitem-se **firma** ou **denominação**. A denominação pode designar o **objeto da sociedade** e nela podem constar **nomes de sócios**. A **inscrição ou o arquivamento no registro** assegura o **uso exclusivo** do nome nos limites do respectivo estado. A **alienação do estabelecimento** só produz efeitos perante terceiros após **averbação no registro** e **publicação na imprensa oficial**. Sem autorização expressa, o alienante **não pode fazer concorrência** ao adquirente nos **cinco anos** seguintes à transferência.",
+  "tabelas": [
+   {
+    "titulo": "Nome empresarial: empresário individual x sociedade limitada",
+    "cab": [
+     "Aspecto",
+     "Empresário individual",
+     "Sociedade limitada"
+    ],
+    "linhas": [
+     [
+      "Espécie de nome",
+      "Firma",
+      "Firma ou denominação"
+     ],
+     [
+      "Composição",
+      "Nome do empresário, podendo acrescentar designação mais precisa da pessoa ou do gênero de atividade",
+      "A denominação pode designar o objeto da sociedade e nela podem constar nomes de sócios"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A firma do empresário individual é formada com o nome do próprio empresário.",
+   "A firma do empresário individual pode acrescentar designação mais precisa da pessoa ou do gênero de atividade.",
+   "A sociedade limitada pode adotar firma ou denominação.",
+   "A denominação da sociedade limitada pode designar o objeto da sociedade e conter nomes de sócios.",
+   "A alienação do estabelecimento só produz efeitos perante terceiros após averbação no registro e publicação na imprensa oficial.",
+   "Sem autorização expressa, o alienante não pode fazer concorrência ao adquirente nos cinco anos seguintes à transferência.",
+   "Afirmar que o alienante pode fazer concorrência nesse prazo, sem autorização expressa, é erro.",
+   "A inscrição ou o arquivamento no registro assegura o uso exclusivo do nome empresarial nos limites do respectivo estado."
+  ]
+ },
+ "1.2.2": {
+  "resumo": "Consideram-se **microempresas (ME)** ou **empresas de pequeno porte (EPP)** a sociedade empresária, a sociedade simples, a empresa individual de responsabilidade limitada e o **empresário** do art. 966 do Código Civil. Todos devem estar **registrados** no **Registro de Empresas Mercantis** ou no **Registro Civil de Pessoas Jurídicas**, conforme o caso. O enquadramento depende da **receita bruta anual**: a ME tem receita **igual ou inferior a R$ 360.000,00**. A EPP tem receita **superior a R$ 360.000,00 e igual ou inferior a R$ 4.800.000,00**. O tratamento é **diferenciado**, mas ME e EPP **não são dispensadas de registro**: há apenas simplificação. No **início de atividade** no ano, o limite é **proporcional aos meses de funcionamento**, desconsideradas as frações de meses. Sociedade com **pessoa jurídica no capital** não recebe o tratamento diferenciado.",
+  "tabelas": [
+   {
+    "titulo": "ME x EPP: receita bruta anual",
+    "cab": [
+     "Porte",
+     "Receita bruta em cada ano-calendário"
+    ],
+    "linhas": [
+     [
+      "Microempresa",
+      "Igual ou inferior a R$ 360.000,00"
+     ],
+     [
+      "Empresa de pequeno porte",
+      "Superior a R$ 360.000,00 e igual ou inferior a R$ 4.800.000,00"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O empresário individual pode ser enquadrado como ME ou EPP se a receita bruta anual respeitar os limites legais.",
+   "O registro pode ser no Registro de Empresas Mercantis ou no Registro Civil de Pessoas Jurídicas, conforme o caso.",
+   "A ME aufere receita bruta anual igual ou inferior a R$ 360.000,00.",
+   "A EPP aufere receita bruta superior a R$ 360.000,00 e igual ou inferior a R$ 4.800.000,00.",
+   "ME e EPP têm tratamento diferenciado, mas não são dispensadas de registro; há apenas simplificação.",
+   "No início de atividade no ano, o limite é proporcional aos meses de funcionamento, desconsideradas as frações de meses.",
+   "Sociedade com pessoa jurídica no capital não recebe o tratamento diferenciado de ME e EPP.",
+   "A receita bruta não inclui as vendas canceladas e os descontos incondicionais concedidos."
+  ]
+ },
+ "1.2.3": {
+  "resumo": "O **preposto** atua em nome do **preponente**, que é o empresário. O preposto **não pode se fazer substituir** sem **autorização escrita**. Se o fizer, **responde pessoalmente** pelos atos do substituto. Sem autorização do preponente, o preposto **não pode negociar por conta própria ou de terceiro**, mesmo que a operação **não seja do mesmo gênero**. O preponente **responde pelos atos de prepostos praticados no estabelecimento e relativos à atividade**, ainda que **sem autorização escrita**. Na falta de estipulação diversa, os poderes de dois ou mais gerentes são **solidários**. O **gerente** pode estar em juízo em nome do preponente pelas obrigações resultantes do exercício da sua função.",
+  "tabelas": [],
+  "checklist": [
+   "O preposto não pode se fazer substituir sem autorização escrita do preponente.",
+   "Se o preposto se faz substituir sem autorização escrita, responde pessoalmente pelos atos do substituto.",
+   "O preposto não pode negociar por conta própria ou de terceiro sem autorização do preponente.",
+   "A vedação de negociar por conta própria ou de terceiro vale mesmo que a operação não seja do mesmo gênero.",
+   "O preponente responde pelos atos de prepostos praticados no estabelecimento e relativos à atividade, ainda que sem autorização escrita.",
+   "Na falta de estipulação diversa, os poderes de dois ou mais gerentes são solidários, e não exercidos isoladamente.",
+   "O gerente pode estar em juízo em nome do preponente pelas obrigações resultantes do exercício da sua função."
+  ]
+ },
+ "1.2.4": {
+  "resumo": "O **empresário** e a **sociedade empresária** devem seguir um **sistema de contabilidade**, mecanizado ou não, com **escrituração uniforme** dos livros, em correspondência com a documentação respectiva. O **pequeno empresário** não está obrigado a esse sistema nem ao **balanço anual** (o **balanço patrimonial** e o **resultado econômico** são exigidos dos demais empresários). O **livro Diário** é indispensável e pode ser substituído por fichas, em escrituração mecanizada ou eletrônica. Os livros obrigatórios são autenticados no **Registro Público de Empresas Mercantis (Junta Comercial)**, e não no Registro Civil de Pessoas Naturais. A escrituração é feita em idioma e moeda nacionais, em ordem cronológica, sem intervalos em branco, entrelinhas, borrões, rasuras ou emendas.",
+  "tabelas": [],
+  "checklist": [
+   "Empresário e sociedade empresária seguem sistema de contabilidade com escrituração uniforme dos livros, em correspondência com a documentação.",
+   "O pequeno empresário não está obrigado ao sistema de contabilidade nem ao balanço anual.",
+   "A dispensa do sistema de contabilidade e do balanço anual vale para o pequeno empresário; os demais empresários continuam obrigados.",
+   "O Diário é livro indispensável.",
+   "O Diário pode ser substituído por fichas, em escrituração mecanizada ou eletrônica.",
+   "Os livros obrigatórios são autenticados no Registro Público de Empresas Mercantis (Junta Comercial).",
+   "Os livros obrigatórios não são autenticados no Registro Civil de Pessoas Naturais.",
+   "A escrituração é em idioma e moeda nacionais, em ordem cronológica, sem intervalos em branco, entrelinhas, borrões, rasuras ou emendas."
+  ]
+ },
+ "2.1": {
+  "resumo": "O **título de crédito** rege-se por princípios como a **cartularidade**, a **literalidade** e a **autonomia**. Pela cartularidade, o exercício do direito exige a **posse** legítima do título, e é ela que impõe a existência material do documento. Pela autonomia, não se opõem **exceções pessoais** a terceiro de boa-fé, sem discutir a **relação** originária. A **ação cambial** pode ser proposta contra qualquer **coobrigado**, em solidariedade, sem observar a ordem dos endossos. Conforme o art. 893, a transferência do título implica a de todos os direitos que lhe são inerentes. Conforme o art. 892, quem assina sem poderes ou excedendo-os fica pessoalmente obrigado e, pagando, tem os direitos do suposto representado. A legislação brasileira se vincula ora à teoria da criação, ora à da emissão, ora à da declaração unilateral de vontade.",
+  "tabelas": [
+   {
+    "titulo": "Princípios dos títulos de crédito",
+    "cab": [
+     "Princípio",
+     "Efeito"
+    ],
+    "linhas": [
+     [
+      "Cartularidade",
+      "Existência material do título; o exercício do direito exige a posse legítima do título"
+     ],
+     [
+      "Autonomia",
+      "Impede a oposição de exceções pessoais a terceiro de boa-fé, sem discutir a relação originária"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Pela autonomia, não se opõem exceções pessoais a terceiro de boa-fé.",
+   "Pela cartularidade, o exercício do direito exige a posse legítima do título.",
+   "A existência material do título decorre da cartularidade, e não da literalidade nem da autonomia.",
+   "A ação cambial pode ser proposta contra qualquer coobrigado, em solidariedade, sem ordem dos endossos.",
+   "A legislação brasileira se vincula ora à teoria da criação, ora à da emissão, ora à da declaração unilateral de vontade.",
+   "Pelo art. 892 do CC, quem assina título sem poderes ou excedendo-os fica pessoalmente obrigado.",
+   "Se esse representante pagar o título, tem os mesmos direitos que teria o suposto representado, e não renuncia a eles.",
+   "Pelo art. 893 do CC, a transferência do título implica a de todos os direitos que lhe são inerentes, e não só do crédito."
+  ]
+ },
+ "2.2": {
+  "resumo": "A **letra de câmbio** é uma ordem de pagamento: o **sacador** manda o sacado pagar quantia ao tomador ou à sua ordem. O **aceitante** é o obrigado principal e o sacador responde em regresso. Pelo art. 915 do CC, a **inoponibilidade de exceções** limita a defesa do devedor às exceções pessoais com o portador, aos defeitos de forma e de conteúdo literal, à falsidade da própria assinatura, ao defeito de capacidade ou de representação na subscrição e à falta de requisito necessário ao exercício da ação. O **avalista** se equipara ao avalizado e, pagando, tem **ação de regresso** contra o avalizado e os coobrigados anteriores (art. 899). O **endosso** é ato unilateral lançado no próprio título que o transfere à ordem, e completa-se com a tradição (art. 910).",
+  "tabelas": [
+   {
+    "titulo": "Avalista e endossante (CC)",
+    "cab": [
+     "Instituto",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Aval (art. 899)",
+      "Avalista equipara-se àquele cujo nome indicar; sem indicação, ao emitente ou devedor final"
+     ],
+     [
+      "Aval (art. 899, § 1º)",
+      "Pagando, tem ação de regresso contra o avalizado e os coobrigados anteriores"
+     ],
+     [
+      "Aval (art. 899, § 2º)",
+      "Subsiste a responsabilidade ainda que nula a obrigação do avalizado, salvo vício de forma"
+     ],
+     [
+      "Endosso (art. 910)",
+      "Lançado no verso ou anverso do título; no verso basta a simples assinatura; completa-se com a tradição; endosso cancelado considera-se não escrito"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A letra de câmbio é ordem de pagamento: o sacador manda o sacado pagar quantia ao tomador ou à sua ordem.",
+   "O aceitante é o obrigado principal; o sacador responde em regresso.",
+   "A defesa do réu limita-se a direito pessoal contra o autor, defeito de forma e falta de requisito para a ação, entre outras exceções do art. 915.",
+   "O avalista que paga tem ação de regresso contra o avalizado e os coobrigados anteriores.",
+   "O avalista equipara-se àquele cujo nome indicar; na falta de indicação, ao emitente ou devedor final.",
+   "A responsabilidade do avalista subsiste mesmo se nula a obrigação do avalizado, salvo se a nulidade decorrer de vício de forma.",
+   "O endosso é ato unilateral lançado no próprio título que o transfere à ordem, e não é aval nem cessão civil.",
+   "A transferência por endosso completa-se com a tradição do título, e o endosso cancelado considera-se não escrito."
+  ]
+ },
+ "2.3": {
+  "resumo": "A **nota promissória** é uma promessa de pagamento. O **emitente** se obriga diretamente perante o **beneficiário**. Não existe **sacado**: o emitente promete pagar e não dá ordem de pagamento a ninguém. A nota promissória sem data de vencimento é válida e vale como **à vista**. Nesse caso, o lugar de pagamento é o **domicílio do emitente**. A cambial emitida com omissões ou em branco pode ser completada pelo credor de boa-fé antes da cobrança ou do protesto. Se a nota promissória estiver vinculada a contrato de abertura de crédito, ela perde a autonomia, porque o contrato que a originou é ilíquido.",
+  "tabelas": [],
+  "checklist": [
+   "Nota promissória é promessa de pagamento, e não ordem de pagamento.",
+   "O emitente se obriga diretamente perante o beneficiário.",
+   "Na nota promissória não há sacado.",
+   "Nota promissória sem vencimento é válida e considerada à vista.",
+   "Sem indicação do lugar de pagamento, ele é o domicílio do emitente.",
+   "Cambial emitida em branco ou com omissões pode ser completada pelo credor de boa-fé antes da cobrança ou do protesto.",
+   "Nota promissória vinculada a contrato de abertura de crédito não goza de autonomia, pois o contrato de origem é ilíquido.",
+   "A falta de data de vencimento não invalida a nota promissória."
+  ]
+ },
+ "2.4": {
+  "resumo": "O **cheque** é **pagável à vista** (art. 32 da Lei 7.357). Qualquer menção em contrário considera-se **não escrita**. O cheque apresentado antes do dia indicado como **data de emissão** é pago no dia da **apresentação**. Ele é emitido contra **banco** ou instituição financeira equiparada, sob pena de não valer como cheque (art. 3º), e não contra qualquer pessoa. O prazo de apresentação, contado da emissão, é de **30 dias** quando o cheque é emitido no lugar do pagamento e de **60 dias** quando é emitido em outro lugar do País ou no exterior (art. 33). A ação do portador prescreve em **6 meses**, contados da expiração do prazo de apresentação (art. 59). A ação de regresso de um obrigado contra outro também prescreve em 6 meses, contados do dia em que pagou o cheque ou do dia em que foi demandado. A apresentação antecipada de cheque pré-datado gera dano moral, pois viola o pacto de data.",
+  "tabelas": [
+   {
+    "titulo": "Prazo de apresentação do cheque (art. 33)",
+    "cab": [
+     "Local de emissão",
+     "Prazo, contado da emissão"
+    ],
+    "linhas": [
+     [
+      "Mesmo lugar onde deve ser pago (mesma praça)",
+      "30 dias"
+     ],
+     [
+      "Outro lugar do País ou exterior (praça diversa)",
+      "60 dias"
+     ]
+    ]
+   },
+   {
+    "titulo": "Prescrição (art. 59)",
+    "cab": [
+     "Ação",
+     "Prazo",
+     "Termo inicial"
+    ],
+    "linhas": [
+     [
+      "Ação do portador (art. 47)",
+      "6 meses",
+      "Expiração do prazo de apresentação"
+     ],
+     [
+      "Ação de regresso entre obrigados",
+      "6 meses",
+      "Dia em que o obrigado pagou o cheque ou dia em que foi demandado"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O cheque é pagável à vista, e qualquer menção em contrário considera-se não escrita.",
+   "O cheque apresentado antes da data de emissão é pagável no dia da apresentação.",
+   "O cheque é emitido contra banco ou instituição financeira equiparada, sob pena de não valer como cheque.",
+   "Não se pode emitir cheque contra qualquer pessoa, física ou jurídica.",
+   "O prazo de apresentação é de 30 dias na mesma praça, contados da emissão.",
+   "O prazo de apresentação é de 60 dias quando o cheque é emitido em outro lugar do País ou no exterior.",
+   "A ação do portador prescreve em 6 meses, contados da expiração do prazo de apresentação.",
+   "A apresentação antecipada de cheque pré-datado gera dano moral, pois viola o pacto de data."
+  ]
+ },
+ "2.5": {
+  "resumo": "A **duplicata** é **título causal**. Só pode ser emitida para documentar **compra e venda mercantil** (ou prestação de serviços), e não é título abstrato. Na compra e venda mercantil com prazo não inferior a **30 dias**, contado da entrega ou despacho das mercadorias, o vendedor extrai a fatura (art. 1º da Lei 5.474). Dela pode ser extraída uma duplicata, e nenhuma outra espécie de título pode documentar o saque do vendedor (art. 2º). Uma duplicata não pode corresponder a mais de uma fatura. Na venda parcelada, admite-se duplicata única ou série de duplicatas. A duplicata é protestável por falta de aceite, de devolução ou de pagamento (art. 13). O portador que não protestar em 30 dias do vencimento perde o direito de regresso contra endossantes e avalistas. O comprador só pode recusar o aceite nas hipóteses do art. 8º: avaria ou não recebimento das mercadorias, vícios, defeitos e diferenças de qualidade ou quantidade devidamente comprovados, e divergência nos prazos ou preços ajustados. Na duplicata escritural, qualquer meio de pagamento do sistema brasileiro prova o pagamento total ou parcial, e não apenas o recibo.",
+  "tabelas": [
+   {
+    "titulo": "Protesto da duplicata (art. 13)",
+    "cab": [
+     "Hipótese",
+     "Como se tira o protesto"
+    ],
+    "linhas": [
+     [
+      "Falta de aceite, de devolução ou de pagamento",
+      "Mediante apresentação da duplicata, da triplicata ou, na falta de devolução, por simples indicações do portador"
+     ],
+     [
+      "Não protestar por falta de aceite ou de devolução",
+      "Não impede o protesto por falta de pagamento"
+     ],
+     [
+      "Lugar do protesto",
+      "Praça de pagamento constante do título"
+     ],
+     [
+      "Não protestar em 30 dias do vencimento",
+      "O portador perde o direito de regresso contra endossantes e avalistas"
+     ]
+    ]
+   },
+   {
+    "titulo": "Motivos para recusar o aceite (art. 8º)",
+    "cab": [
+     "Inciso",
+     "Motivo"
+    ],
+    "linhas": [
+     [
+      "I",
+      "Avaria ou não recebimento das mercadorias, quando não expedidas ou entregues por conta e risco do comprador"
+     ],
+     [
+      "II",
+      "Vícios, defeitos e diferenças na qualidade ou quantidade das mercadorias, devidamente comprovados"
+     ],
+     [
+      "III",
+      "Divergência nos prazos ou nos preços ajustados"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A duplicata é título causal, e não abstrato.",
+   "A duplicata documenta compra e venda mercantil ou prestação de serviços.",
+   "Do contrato de compra e venda com prazo não inferior a 30 dias o vendedor extrai a fatura.",
+   "Uma só duplicata não pode corresponder a mais de uma fatura.",
+   "Na venda parcelada admite-se duplicata única ou série de duplicatas.",
+   "A duplicata é protestável por falta de aceite, de devolução ou de pagamento.",
+   "O comprador só pode recusar o aceite nas hipóteses legais do art. 8º.",
+   "Na duplicata escritural, qualquer meio de pagamento do sistema brasileiro prova pagamento total ou parcial."
+  ]
+ },
+ "2.6": {
+  "resumo": "O **Tabelião de Protesto** examina apenas os **caracteres formais** dos títulos e documentos de dívida protocolizados, e não lhe cabe investigar **prescrição** ou **caducidade** (art. 9º). Qualquer irregularidade formal obsta o registro do protesto. Antes da lavratura, o apresentante pode retirar o título, pagos emolumentos e despesas (art. 16). Títulos em moeda estrangeira emitidos fora do Brasil podem ser protestados com tradução por **tradutor público juramentado**, e o pagamento se faz em moeda nacional (art. 10). O protesto é tirado por falta de pagamento, de aceite ou de devolução; o protesto por falta de aceite só ocorre antes do vencimento, e após o vencimento será sempre por falta de pagamento (art. 21). O cancelamento é solicitado no Tabelionato (art. 26), e o título com protesto sustado judicialmente fica à disposição do Juízo (art. 17).",
+  "tabelas": [
+   {
+    "titulo": "Espécies de protesto (art. 21)",
+    "cab": [
+     "Espécie",
+     "Momento / regra"
+    ],
+    "linhas": [
+     [
+      "Falta de aceite",
+      "Somente antes do vencimento e após o decurso do prazo legal para aceite ou devolução"
+     ],
+     [
+      "Falta de pagamento",
+      "Sempre após o vencimento; não se tira contra o sacado não aceitante de letra de câmbio"
+     ],
+     [
+      "Falta de devolução",
+      "Quando o sacado retira o título e não o devolve no prazo legal; pode basear-se na segunda via ou nas indicações da duplicata"
+     ]
+    ]
+   },
+   {
+    "titulo": "Cancelamento do protesto (art. 26)",
+    "cab": [
+     "Situação",
+     "Exigência"
+    ],
+    "linhas": [
+     [
+      "Regra geral",
+      "Pedido por qualquer interessado, com apresentação do documento protestado, cuja cópia fica arquivada"
+     ],
+     [
+      "Sem o original do título",
+      "Declaração de anuência do credor constante do registro, com identificação e firma reconhecida"
+     ],
+     [
+      "Apresentante por endosso-mandato",
+      "Basta a anuência do credor endossante"
+     ],
+     [
+      "Motivo diverso do pagamento",
+      "Determinação judicial, pagos os emolumentos"
+     ],
+     [
+      "Extinção da obrigação em processo judicial",
+      "Certidão do Juízo com menção do trânsito em julgado, que substitui o título"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O tabelião examina os caracteres formais do título e não investiga prescrição ou caducidade.",
+   "Irregularidade formal observada pelo tabelião obsta o registro do protesto.",
+   "Antes da lavratura, o apresentante pode retirar o título, pagos emolumentos e demais despesas.",
+   "Título em moeda estrangeira emitido fora do Brasil exige tradução por tradutor público juramentado.",
+   "O protesto por falta de aceite só pode ser feito antes do vencimento.",
+   "Após o vencimento, o protesto é sempre por falta de pagamento.",
+   "Com apresentante por endosso-mandato, basta a anuência do credor endossante para cancelar.",
+   "Revogada a sustação judicial, o protesto é lavrado sem nova intimação do devedor, até o primeiro dia útil seguinte ao recebimento da revogação."
+  ]
+ },
+ "3.1": {
+  "resumo": "A sociedade adquire **personalidade jurídica** com a inscrição de seus atos constitutivos no registro próprio (art. 985). Enquanto não inscritos, rege-se pelas normas da sociedade em comum e, subsidiariamente, pelas da sociedade simples (art. 986). Salvo exceções, é **empresária** a sociedade cujo objeto é atividade própria de empresário sujeito a registro, e **simples** as demais; a sociedade por ações é sempre empresária e a cooperativa é sempre simples (art. 982). Em caso de abuso da personalidade, caracterizado por **desvio de finalidade** ou **confusão patrimonial**, o juiz pode desconsiderá-la para atingir bens de sócios ou administradores beneficiados (art. 50), inclusive em sentido inverso (§ 3º). A mera existência de grupo econômico não autoriza a desconsideração (§ 4º). No **Simples Nacional**, é vedado o regime a ME/EPP com sócio domiciliado no exterior, com participação de entidade pública no capital ou com débitos exigíveis (art. 17 da LC 123).",
+  "tabelas": [],
+  "checklist": [
+   "A sociedade adquire personalidade jurídica com a inscrição dos atos constitutivos no registro próprio, e não com a assinatura do contrato.",
+   "Antes da inscrição, aplica-se o regime da sociedade em comum, com subsidiariedade das normas da sociedade simples.",
+   "A sociedade por ações é sempre empresária, qualquer que seja seu objeto.",
+   "A cooperativa é sempre sociedade simples.",
+   "Desvio de finalidade e confusão patrimonial caracterizam o abuso da personalidade jurídica.",
+   "Na desconsideração inversa, atinge-se o patrimônio da sociedade por dívida do sócio ou administrador.",
+   "A mera existência de grupo econômico, sem os requisitos do art. 50, não autoriza a desconsideração.",
+   "ME ou EPP com sócio domiciliado no exterior não pode recolher pelo Simples Nacional."
+  ]
+ },
+ "3.1.1": {
+  "resumo": "A **sociedade em comum** é não personificada: seus bens e dívidas formam **patrimônio especial**, de que os sócios são titulares em comum (art. 988). Todos os sócios respondem **solidária e ilimitadamente**, sendo excluído do **benefício de ordem** apenas aquele que contratou pela sociedade (art. 990). Enquanto não inscritos os atos constitutivos, aplica-se esse regime e, subsidiariamente, o da sociedade simples (art. 986). Na **sociedade em conta de participação**, a atividade é exercida unicamente pelo **sócio ostensivo**, em nome próprio e sob sua exclusiva responsabilidade, e os demais participam dos resultados (art. 991). Perante terceiros obriga-se só o ostensivo, e o participante obriga-se exclusivamente perante ele (art. 991, parágrafo único). O contrato produz efeito apenas entre os sócios, e sua inscrição não confere personalidade (art. 993); o participante que tomar parte nas relações com terceiros responde solidariamente (art. 993, parágrafo único).",
+  "tabelas": [
+   {
+    "titulo": "Sociedade em comum x Sociedade em conta de participação",
+    "cab": [
+     "Aspecto",
+     "Em comum (arts. 986-990)",
+     "Em conta de participação (arts. 991-993)"
+    ],
+    "linhas": [
+     [
+      "Personalidade",
+      "Não personificada",
+      "Não personificada; inscrição do contrato não confere personalidade"
+     ],
+     [
+      "Patrimônio",
+      "Especial, titularizado em comum pelos sócios",
+      "Atividade exercida unicamente pelo sócio ostensivo"
+     ],
+     [
+      "Responsabilidade perante terceiros",
+      "Todos, solidária e ilimitadamente; sem benefício de ordem apenas para quem contratou",
+      "Apenas o sócio ostensivo; o participante responde só perante ele"
+     ],
+     [
+      "Efeitos do contrato",
+      "Regido pelas normas da sociedade em comum, subsidiariamente as da simples",
+      "Somente entre os sócios"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A sociedade em comum é não personificada.",
+   "Na sociedade em comum, todos os sócios respondem solidária e ilimitadamente.",
+   "Na sociedade em comum, o benefício de ordem é excluído apenas de quem contratou pela sociedade.",
+   "Bens e dívidas sociais formam patrimônio especial, de que os sócios são titulares em comum.",
+   "Na conta de participação, a atividade é exercida unicamente pelo sócio ostensivo, em nome próprio e sob sua responsabilidade.",
+   "Perante terceiros obriga-se somente o sócio ostensivo.",
+   "O sócio participante que toma parte nas relações com terceiros responde solidariamente com o ostensivo.",
+   "A inscrição do contrato da conta de participação em qualquer registro não confere personalidade jurídica."
+  ]
+ },
+ "3.2": {
+  "resumo": "A **sociedade limitada** tem o capital dividido em **quotas**. Pode ser pluripessoal ou **unipessoal**, e não há capital mínimo. A responsabilidade de cada sócio é restrita ao valor de suas quotas, mas **todos os sócios respondem solidariamente pela integralização do capital social**. A regência supletiva é a da **sociedade simples**, e não a da anônima por padrão. A **firma** deve conter o nome de um ou mais sócios. Não se exigem dois sócios no mínimo. A **renúncia de administrador** produz efeitos perante a sociedade desde o conhecimento da comunicação escrita, sem depender de averbação. Quando o capital está totalmente integralizado, a designação de administrador não sócio não exige unanimidade, bastando o quórum legal menor. A aprovação das contas da administração se decide por maioria dos presentes, se o contrato não exigir mais. O **direito de preferência** no aumento de capital pode ser cedido a sócio ou a terceiro. Um documento paraestatutário assinado por todos os sócios pode complementar o contrato e suprir a previsão de exclusão, sem exigir arquivamento.",
+  "tabelas": [
+   {
+    "titulo": "Quórum e efeitos: o que a regra diz e o erro comum",
+    "cab": [
+     "Tema",
+     "Regra",
+     "Erro comum"
+    ],
+    "linhas": [
+     [
+      "Designação de administrador não sócio (capital integralizado)",
+      "Basta o quórum legal menor",
+      "Exigir unanimidade"
+     ],
+     [
+      "Aprovação das contas da administração",
+      "Maioria dos presentes, se o contrato não exigir mais",
+      "Quórum qualificado, como em fusão e alteração"
+     ],
+     [
+      "Renúncia de administrador",
+      "Efeitos perante a sociedade desde o conhecimento da comunicação escrita",
+      "Efeitos só após averbação"
+     ],
+     [
+      "Direito de preferência no aumento de capital",
+      "Pode ser cedido a sócio ou a terceiro",
+      "Dizer que é intransferível"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O capital da sociedade limitada é dividido em quotas.",
+   "Os sócios respondem solidariamente pela integralização do capital social, e não de forma subsidiária.",
+   "A responsabilidade é restrita ao valor das quotas, mas há solidariedade pela integralização.",
+   "A limitada admite pluralidade de sócios ou unipessoalidade, sem capital mínimo.",
+   "A regência supletiva é a da sociedade simples, e não a da anônima por padrão.",
+   "A firma deve conter o nome de um ou mais sócios, sem exigência de dois sócios no mínimo.",
+   "A renúncia de administrador vale perante a sociedade desde o conhecimento da comunicação escrita.",
+   "O direito de preferência no aumento de capital pode ser cedido a sócio ou a terceiro.",
+   "Documento paraestatutário assinado por todos os sócios pode complementar o contrato e suprir a previsão de exclusão, sem arquivamento."
+  ]
+ },
+ "3.3": {
+  "resumo": "Na **sociedade anônima** ou **companhia** (Art. 1º, Lei 6.404), o capital é dividido em **ações**. A responsabilidade do acionista se limita ao **preço de emissão** das ações que subscrever ou adquirir. A companhia é **aberta** ou **fechada** conforme seus valores mobiliários estejam ou não admitidos à negociação no mercado de valores mobiliários (Art. 4º). Só podem ser negociados os valores mobiliários de companhia registrada na **CVM**. Toda distribuição pública exige registro prévio na CVM. As ações ordinárias de companhia **fechada** podem ter classes diversas, por conversibilidade em preferenciais, exigência de nacionalidade brasileira, voto em separado para certos cargos ou voto plural (Art. 16). Compete privativamente à **assembleia geral** reformar o estatuto, eleger e destituir administradores e fiscais e tomar as contas anuais (Art. 122). As **partes beneficiárias** são estranhas ao capital social e dão direito de crédito eventual sobre os lucros. Sua participação não passa de 0,1 (um décimo) dos lucros, e é proibida mais de uma classe ou série (Art. 46). A **subsidiária integral** tem como único acionista uma sociedade brasileira. Na LRF, a suspensão de transferências voluntárias como sanção não atinge as ações de educação, saúde e assistência social (Art. 25, § 3º).",
+  "tabelas": [
+   {
+    "titulo": "Companhia aberta x fechada",
+    "cab": [
+     "Aspecto",
+     "Aberta",
+     "Fechada"
+    ],
+    "linhas": [
+     [
+      "Critério",
+      "Valores mobiliários admitidos à negociação no mercado",
+      "Valores mobiliários não admitidos à negociação no mercado"
+     ],
+     [
+      "Registro na CVM",
+      "Só os valores mobiliários de companhia registrada na CVM podem ser negociados",
+      "Não negocia valores mobiliários no mercado"
+     ],
+     [
+      "Classes de ações ordinárias",
+      "A lei não prevê esse rol de classes para ela",
+      "Podem ter classes diversas, nas hipóteses do Art. 16"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O capital da companhia é dividido em ações.",
+   "O acionista responde até o preço de emissão das ações que subscreveu ou adquiriu.",
+   "A classificação em aberta ou fechada depende da admissão dos valores mobiliários à negociação no mercado.",
+   "Só os valores mobiliários de companhia registrada na CVM podem ser negociados no mercado.",
+   "Toda distribuição pública de valores mobiliários exige registro prévio na CVM.",
+   "Ações ordinárias de companhia fechada podem ter classes por conversibilidade em preferenciais ou exigência de nacionalidade brasileira.",
+   "Partes beneficiárias são estranhas ao capital social, e é proibida mais de uma classe ou série.",
+   "A subsidiária integral tem como único acionista sociedade brasileira.",
+   "A suspensão de transferências voluntárias como sanção exclui as ações de educação, saúde e assistência social."
+  ]
+ },
+ "3.4": {
+  "resumo": "O **consórcio** (Arts. 278 e 279, Lei 6.404) pode ser constituído por companhias e quaisquer outras sociedades, sob o mesmo controle ou não, para executar determinado empreendimento. Ele **não tem personalidade jurídica**. As consorciadas se obrigam apenas nas condições do **contrato**, e cada uma responde por suas obrigações, **sem presunção de solidariedade**. A **falência de uma consorciada não se estende às demais**. O consórcio subsiste com as outras contratantes, e os créditos da falida são apurados na forma do contrato. O contrato é aprovado pelo órgão da sociedade competente para autorizar a alienação de bens do ativo não circulante. Ele e suas alterações são arquivados no registro do comércio do lugar da sede, e a certidão do arquivamento é publicada. Esse registro não confere personalidade jurídica. Na LRF (Art. 51), o descumprimento dos prazos de envio e consolidação das contas impede o recebimento de transferências voluntárias e a contratação de operações de crédito, exceto as destinadas ao pagamento da dívida mobiliária.",
+  "tabelas": [
+   {
+    "titulo": "Consórcio: regra x erro comum",
+    "cab": [
+     "Tema",
+     "Regra",
+     "Erro comum"
+    ],
+    "linhas": [
+     [
+      "Personalidade jurídica",
+      "O consórcio não tem; o arquivamento do contrato não a confere",
+      "Achar que o registro cria pessoa jurídica"
+     ],
+     [
+      "Responsabilidade",
+      "Cada consorciada responde por suas obrigações, sem presunção de solidariedade",
+      "Solidariedade entre as consorciadas"
+     ],
+     [
+      "Falência de consorciada",
+      "Não se estende às demais; o consórcio subsiste",
+      "Extinção do consórcio ou extensão da falência"
+     ],
+     [
+      "Quem pode constituir",
+      "Companhias e outras sociedades, sob o mesmo controle ou não",
+      "Só sociedades sob o mesmo controle"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O consórcio não tem personalidade jurídica.",
+   "O arquivamento do contrato de consórcio no registro do comércio não lhe confere personalidade jurídica.",
+   "As consorciadas se obrigam nas condições previstas no contrato.",
+   "Cada consorciada responde por suas obrigações, sem presunção de solidariedade.",
+   "A falência de uma consorciada não se estende às demais, e o consórcio subsiste com as outras.",
+   "Os créditos da consorciada falida são apurados e pagos na forma prevista no contrato de consórcio.",
+   "Companhias e outras sociedades, sob o mesmo controle ou não, podem constituir consórcio.",
+   "O contrato de consórcio e suas alterações são arquivados no registro do comércio do lugar da sede, e a certidão é publicada.",
+   "Descumprir o prazo de envio das contas para consolidação impede transferências voluntárias e operações de crédito, exceto as destinadas ao pagamento da dívida mobiliária."
+  ]
+ },
+ "3.5": {
+  "resumo": "A **fusão** (art. 228) une duas ou mais sociedades para formar **sociedade nova**, que lhes **sucederá** em todos os direitos e obrigações. As sociedades fundidas se extinguem. Na **incorporação** (art. 227), uma ou mais sociedades são **absorvidas** por outra, que lhes sucede em direitos e obrigações. Só a incorporada se extingue, e a incorporadora mantém a personalidade. Na **cisão**, a responsabilidade pelas obrigações anteriores é, em regra, solidária (art. 233). A **transformação** (art. 221) exige consentimento unânime, salvo previsão no estatuto ou no contrato social. Nesse caso, o dissidente pode retirar-se. Ela muda o tipo societário sem dissolução ou liquidação. Pelo art. 219, extingue-se a companhia por incorporação, fusão e cisão com versão de todo o patrimônio em outras sociedades.",
+  "tabelas": [
+   {
+    "titulo": "Fusão x Incorporação x Cisão x Transformação",
+    "cab": [
+     "Operação",
+     "O que ocorre",
+     "Efeito sobre as sociedades"
+    ],
+    "linhas": [
+     [
+      "Fusão (art. 228)",
+      "Duas ou mais sociedades se unem para formar sociedade nova, que as sucede em direitos e obrigações",
+      "As fundidas se extinguem e surge uma nova"
+     ],
+     [
+      "Incorporação (art. 227)",
+      "Uma ou mais sociedades são absorvidas por outra, que as sucede em direitos e obrigações",
+      "Extingue-se a incorporada; a incorporadora mantém a personalidade"
+     ],
+     [
+      "Cisão (arts. 219 e 233)",
+      "Versão de parcelas do patrimônio em outras sociedades",
+      "Se verter todo o patrimônio, a cindida se extingue; na cisão parcial, a cindida subsiste"
+     ],
+     [
+      "Transformação (art. 221)",
+      "Mudança do tipo societário",
+      "Ocorre sem dissolução ou liquidação; exige unanimidade, salvo previsão no estatuto ou no contrato social"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Fusão é a união de duas ou mais sociedades para formar sociedade nova, que lhes sucederá em todos os direitos e obrigações.",
+   "Na fusão, as sociedades originais se extinguem e não permanecem em atividade.",
+   "Incorporação é a absorção de uma ou mais sociedades por outra, que lhes sucede em direitos e obrigações, e não cria sociedade nova.",
+   "Na incorporação, só a incorporada se extingue, e a incorporadora mantém a personalidade jurídica.",
+   "Na fusão, os sócios ou acionistas não podem votar o laudo de avaliação do patrimônio líquido da sociedade de que fazem parte (art. 228, § 2º).",
+   "Na cisão com extinção da cindida, as sociedades que absorverem parcelas do patrimônio respondem solidariamente pelas obrigações da extinta.",
+   "Na cisão parcial, a cindida e as que absorvem parcelas respondem solidariamente pelas obrigações anteriores à cisão. O ato pode afastar a solidariedade, mas o credor anterior pode se opor, notificando a sociedade em 90 dias da publicação dos atos da cisão.",
+   "A transformação exige unanimidade, salvo previsão estatutária ou contratual, e ocorre sem dissolução ou liquidação."
+  ]
+ },
+ "3.6": {
+  "resumo": "A companhia dissolvida **conserva a personalidade jurídica** até a **extinção**, apenas para proceder à liquidação (art. 207). A dissolução não extingue a companhia. A extinção ocorre pelo encerramento da liquidação, pela incorporação ou fusão e pela cisão com versão de todo o patrimônio em outras sociedades (art. 219). Dissolve-se a companhia de pleno direito, por decisão judicial ou por decisão de autoridade administrativa (art. 206). A **desconsideração da personalidade jurídica** (art. 50) exige abuso, caracterizado por desvio de finalidade ou confusão patrimonial. Também se aplica, de forma inversa, à extensão das obrigações de sócios ou administradores à pessoa jurídica (§ 3º). A mera existência de grupo econômico não basta para desconsiderar.",
+  "tabelas": [
+   {
+    "titulo": "Causas de dissolução da companhia (art. 206)",
+    "cab": [
+     "Modalidade",
+     "Hipóteses"
+    ],
+    "linhas": [
+     [
+      "De pleno direito",
+      "Término do prazo de duração; casos previstos no estatuto; deliberação da assembleia geral; acionista único não recomposto até a assembleia ordinária do ano seguinte (ressalvado o art. 251); extinção da autorização para funcionar"
+     ],
+     [
+      "Decisão judicial",
+      "Constituição anulada, em ação de qualquer acionista; impossibilidade de preencher o fim, em ação de acionistas que representem 5% ou mais do capital social; falência"
+     ],
+     [
+      "Decisão administrativa",
+      "Autoridade administrativa competente, nos casos e na forma previstos em lei especial"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A companhia dissolvida conserva a personalidade jurídica até a extinção, com o fim de proceder à liquidação.",
+   "A dissolução não extingue a companhia; a extinção vem com o encerramento da liquidação.",
+   "Incorporação e fusão são formas de extinção da companhia, e a cisão também o é quando verte todo o patrimônio. Transformação e cisão parcial não extinguem.",
+   "A existência de um único acionista dissolve a companhia se o mínimo de dois não for reconstituído até a assembleia ordinária do ano seguinte, ressalvado o art. 251.",
+   "A dissolução judicial por impossibilidade de preencher o fim exige ação de acionistas que representem 5% ou mais do capital social.",
+   "A desconsideração da personalidade exige abuso, caracterizado por desvio de finalidade ou confusão patrimonial.",
+   "A desconsideração inversa alcança o patrimônio da sociedade para responder por obrigação pessoal do sócio, havendo abuso da personalidade.",
+   "A mera existência de grupo econômico, sem os requisitos do art. 50, não autoriza a desconsideração."
+  ]
+ },
+ "4.1": {
+  "resumo": "A liberdade contratual é exercida nos limites da **função social do contrato** (art. 421). Nas **relações contratuais privadas** prevalecem o princípio da **intervenção mínima** e a excepcionalidade da **revisão contratual**. Os contratantes devem guardar os princípios de probidade e **boa-fé** tanto na **conclusão** quanto na **execução** do contrato (art. 422). Em contratos civis e empresariais, presume-se paridade e simetria entre as partes, até que elementos concretos afastem a presunção. As partes de contrato empresarial podem estabelecer parâmetros objetivos de interpretação e de revisão ou resolução. Os contratos empresariais são, em regra, bilaterais e onerosos, regidos pela autonomia privada.",
+  "tabelas": [],
+  "checklist": [
+   "A liberdade contratual é exercida nos limites da função social do contrato.",
+   "Nas relações contratuais privadas prevalece a intervenção mínima do Estado.",
+   "A revisão contratual é excepcional nas relações privadas.",
+   "A boa-fé e a probidade valem na conclusão e na execução do contrato, e não apenas na execução.",
+   "Em contratos civis e empresariais presume-se paridade e simetria entre as partes, até que elementos concretos afastem a presunção.",
+   "As partes de contrato empresarial podem estabelecer parâmetros objetivos de interpretação e de revisão ou resolução.",
+   "Contratos empresariais são, em regra, bilaterais e onerosos.",
+   "Os contratos empresariais são regidos pela autonomia privada."
+  ]
+ },
+ "4.2": {
+  "resumo": "Pelo contrato de **compra e venda**, um contratante se obriga a transferir o **domínio** de certa coisa e o outro a pagar-lhe certo **preço em dinheiro** (art. 481). É **nulo** o contrato em que a fixação do preço fica ao **arbítrio exclusivo** de uma das partes (art. 489). Salvo cláusula em contrário, as despesas de escritura e registro correm por conta do comprador, e as da **tradição**, por conta do vendedor (art. 490). Até a tradição, os riscos da coisa correm por conta do vendedor e os do preço, por conta do comprador (art. 492); o comprador responde pelos casos fortuitos na contagem, marcação ou assinalação de coisas já postas à sua disposição (§ 1º) e pelos riscos se estiver em mora de recebê-las (§ 2º). Se o comprador cair em **insolvência** antes da tradição, o vendedor pode sobrestar a entrega até receber caução (art. 495). A liberdade contratual é exercida nos limites da **função social do contrato**, prevalecendo a intervenção mínima e a excepcionalidade da revisão contratual (art. 421). Na concessão mercantil, a exclusividade liga-se ao concessionário, que não comercializa bens concorrentes, e não proíbe o concedente de vender na área.",
+  "tabelas": [
+   {
+    "titulo": "Quem arca com quê na compra e venda (salvo cláusula em contrário)",
+    "cab": [
+     "Item",
+     "Responsável",
+     "Base"
+    ],
+    "linhas": [
+     [
+      "Despesas de escritura e registro",
+      "Comprador",
+      "Art. 490"
+     ],
+     [
+      "Despesas da tradição",
+      "Vendedor",
+      "Art. 490"
+     ],
+     [
+      "Riscos da coisa até a tradição",
+      "Vendedor",
+      "Art. 492"
+     ],
+     [
+      "Riscos do preço até a tradição",
+      "Comprador",
+      "Art. 492"
+     ],
+     [
+      "Caso fortuito ao contar, marcar ou assinalar coisas já postas à disposição do comprador",
+      "Comprador",
+      "Art. 492, § 1º"
+     ],
+     [
+      "Riscos de coisas postas à disposição no tempo, lugar e modo ajustados, se o comprador está em mora de recebê-las",
+      "Comprador",
+      "Art. 492, § 2º"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Na compra e venda, um contratante transfere o domínio de coisa e o outro paga preço em dinheiro.",
+   "É nula a compra e venda cujo preço fica ao arbítrio exclusivo de uma das partes.",
+   "Salvo cláusula contrária, escritura e registro correm por conta do comprador, e a tradição por conta do vendedor.",
+   "Até a tradição, os riscos da coisa correm por conta do vendedor e os do preço por conta do comprador; a inversão está errada.",
+   "Se o comprador cair em insolvência antes da tradição, o vendedor pode sobrestar a entrega até receber caução.",
+   "A liberdade de contratar é exercida nos limites da função social do contrato, inclusive nos contratos mercantis.",
+   "Na concessão mercantil, a exclusividade liga-se ao concessionário e não proíbe o concedente de vender na área.",
+   "Contratos civis e empresariais presumem-se paritários e simétricos, até que elementos concretos afastem a presunção."
+  ]
+ },
+ "4.3": {
+  "resumo": "A **franquia empresarial** é o sistema pelo qual o **franqueador** autoriza, por contrato, o franqueado a usar marcas e outros objetos de **propriedade intelectual**, associados ao direito de produção ou distribuição de produtos ou serviços e ao uso de métodos e sistemas de implantação e administração do negócio, mediante remuneração direta ou indireta (art. 1º, Lei 13.966). Não caracteriza **relação de consumo** nem **vínculo empregatício** em relação ao franqueado ou a seus empregados, ainda que durante o treinamento. O franqueador deve ser titular ou requerente dos direitos sobre as marcas, ou estar expressamente autorizado pelo titular (§ 1º). A franquia pode ser adotada por empresa privada, estatal ou entidade sem fins lucrativos, em qualquer segmento (§ 2º). Para a implantação, o franqueador deve fornecer a **Circular de Oferta de Franquia**, em português, de forma objetiva e acessível, com o conteúdo obrigatório do art. 2º (histórico do negócio, qualificação com CNPJ, balanços dos 2 últimos exercícios, ações judiciais, perfil do franqueado ideal, investimento inicial, taxas, entre outros). Segundo as regras fornecidas, a circular deve ser entregue com antecedência mínima de dez dias da assinatura ou de pagamento de taxa, e a omissão de informação exigida permite ao franqueado arguir anulabilidade e exigir a devolução de valores pagos.",
+  "tabelas": [],
+  "checklist": [
+   "Franquia é cessão de uso de marcas e propriedade intelectual com direito de distribuição ou produção, sem vínculo empregatício.",
+   "O contrato de franquia não caracteriza relação de consumo nem vínculo empregatício, mesmo durante o treinamento.",
+   "A circular de oferta de franquia deve ser entregue com antecedência mínima de dez dias da assinatura ou de pagamento de taxa.",
+   "A circular deve ser escrita em língua portuguesa, de forma objetiva e acessível.",
+   "A circular traz balanços e demonstrações financeiras do franqueador relativos aos 2 últimos exercícios.",
+   "O franqueador deve ser titular ou requerente dos direitos sobre as marcas, ou estar expressamente autorizado pelo titular.",
+   "A franquia pode ser adotada por empresa privada, estatal ou entidade sem fins lucrativos.",
+   "A validade do contrato não depende de registro no INPI; o registro só afeta a validade perante terceiros."
+  ]
+ },
+ "4.4": {
+  "resumo": "Contratos bancários impróprios são os que não envolvem intermediação do crédito, como a locação de cofres e os serviços de cobrança. A **propriedade fiduciária** é a propriedade **resolúvel** de coisa móvel **infungível** que o devedor transfere ao credor com **escopo de garantia**. Na **alienação fiduciária**, o credor tem propriedade resolúvel e posse indireta; paga a dívida, o devedor recupera o bem, e o credor não detém propriedade plena e definitiva. No **leasing**, o arrendatário, ao fim do contrato, pode comprar o bem pelo valor residual, renovar ou devolver. A **faturização (factoring)** é contrato atípico, sem disciplina específica no Código Civil, ao contrário do contrato de agência, que é típico. Os textos de lei fornecidos para este assunto limitam-se ao art. 1º do Código Civil (toda pessoa é capaz de direitos e deveres na ordem civil), sem dispositivos específicos sobre esses contratos.",
+  "tabelas": [
+   {
+    "titulo": "Opções do arrendatário ao fim do leasing",
+    "cab": [
+     "Opção",
+     "Descrição"
+    ],
+    "linhas": [
+     [
+      "Comprar",
+      "Adquirir o bem pelo valor residual"
+     ],
+     [
+      "Renovar",
+      "Renovar o contrato de arrendamento"
+     ],
+     [
+      "Devolver",
+      "Restituir o bem ao arrendador"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Propriedade fiduciária é a propriedade resolúvel de coisa móvel infungível transferida pelo devedor ao credor com escopo de garantia.",
+   "Na alienação fiduciária, o credor tem propriedade resolúvel e posse indireta.",
+   "Paga a dívida, o devedor recupera o bem; o credor não tem propriedade plena e definitiva.",
+   "No leasing, o arrendatário pode comprar o bem pelo valor residual, renovar ou devolver ao fim do contrato.",
+   "Faturização (factoring) é contrato atípico, sem disciplina específica no Código Civil.",
+   "O contrato de agência é típico, ao contrário da faturização.",
+   "Contratos bancários impróprios não envolvem intermediação do crédito.",
+   "Locação de cofres e serviços de cobrança são exemplos de contratos bancários impróprios."
+  ]
+ },
+ "4.4.1": {
+  "resumo": "Na **alienação fiduciária em garantia**, o devedor transfere ao credor a **propriedade resolúvel** e a **posse indireta** do bem. O devedor conserva a **posse direta**. No **arrendamento mercantil (leasing)**, o arrendatário pode, ao final do contrato, **comprar o bem pelo valor residual, renovar ou devolver**. Ele não é obrigado a adquirir o bem. O **leasing operacional** tem prazo mínimo de **90 dias**, e a soma dos pagamentos fica em até **90% do valor do bem**. Segundo súmula do STJ, a **cobrança antecipada do valor residual garantido** não descaracteriza o arrendamento mercantil. A **faturização (factoring)** não é atividade privativa de instituição financeira e não exige autorização do Banco Central.",
+  "tabelas": [],
+  "checklist": [
+   "Na alienação fiduciária, o credor fiduciário fica com a propriedade resolúvel e a posse indireta.",
+   "Na alienação fiduciária, o devedor fiduciante conserva a posse direta do bem.",
+   "No leasing, o arrendatário pode comprar o bem pelo valor residual, renovar ou devolver.",
+   "No leasing, o arrendatário não tem obrigação de adquirir o bem.",
+   "O leasing operacional tem prazo mínimo de 90 dias, e não de 6 meses.",
+   "No leasing operacional, a soma dos pagamentos chega a até 90% do valor do bem, e não a 100%.",
+   "Pela súmula do STJ, a cobrança antecipada do valor residual garantido não descaracteriza o arrendamento mercantil.",
+   "A faturização (factoring) não é privativa de instituição financeira e não exige autorização do Banco Central."
+  ]
+ },
+ "5.1": {
+  "resumo": "A **recuperação judicial** tem por objetivo viabilizar a superação da **crise econômico-financeira** do devedor. Com isso, busca manter a **fonte produtora**, o emprego dos trabalhadores e os interesses dos credores, preservando a empresa e sua **função social** (art. 47). A lei **não se aplica** a empresa pública, sociedade de economia mista, instituição financeira e outras entidades equiparadas listadas no art. 2º. Deferido o processamento da recuperação, ocorrem a suspensão da prescrição e das execuções e a proibição de constrição sobre os bens do devedor (art. 6º). Pela regra da questão, o *stay period* é de 180 dias, prorrogável uma só vez por igual período, se o devedor não concorreu para o atraso. O **plano** deve ser apresentado em **60 dias improrrogáveis** da publicação da decisão de processamento, sob pena de convolação em falência (art. 53). O plano não pode prever prazo superior a **1 ano** para os créditos trabalhistas e de acidente de trabalho vencidos até o pedido (art. 54).",
+  "tabelas": [
+   {
+    "titulo": "Prazos do plano de recuperação judicial",
+    "cab": [
+     "Tema",
+     "Regra",
+     "Artigo"
+    ],
+    "linhas": [
+     [
+      "Apresentação do plano",
+      "60 dias improrrogáveis da publicação da decisão que deferir o processamento; sob pena de convolação em falência",
+      "Art. 53"
+     ],
+     [
+      "Créditos trabalhistas e de acidente de trabalho vencidos até o pedido",
+      "Prazo máximo de 1 ano",
+      "Art. 54, caput"
+     ],
+     [
+      "Créditos estritamente salariais vencidos nos 3 meses anteriores ao pedido",
+      "Até 30 dias, no limite de 5 salários-mínimos por trabalhador",
+      "Art. 54, § 1º"
+     ],
+     [
+      "Extensão do prazo de 1 ano",
+      "Até 2 anos, se cumulativamente houver garantias suficientes, aprovação dos credores trabalhistas e garantia da integralidade do pagamento",
+      "Art. 54, § 2º"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A recuperação judicial visa superar a crise econômico-financeira e manter a fonte produtora, os empregos e os interesses dos credores.",
+   "A recuperação judicial promove a preservação da empresa, sua função social e o estímulo à atividade econômica.",
+   "A Lei 11.101 não se aplica a empresa pública nem a sociedade de economia mista.",
+   "A lei também não se aplica a instituição financeira, cooperativa de crédito, consórcio e seguradora, entre outras entidades do art. 2º.",
+   "Deferido o processamento da recuperação, ficam suspensas a prescrição e as execuções contra o devedor.",
+   "O stay period é de 180 dias, prorrogável uma só vez por igual período, se o devedor não concorreu para o atraso.",
+   "O plano deve ser apresentado em 60 dias improrrogáveis (e não 90), sob pena de convolação em falência.",
+   "O plano não pode prever prazo superior a 1 ano para pagar créditos trabalhistas e de acidente de trabalho vencidos até o pedido."
+  ]
+ },
+ "5.2": {
+  "resumo": "A Lei 11.101 disciplina a recuperação judicial, a recuperação extrajudicial e a **falência** do empresário e da sociedade empresária (art. 1º). A falência é uma **execução coletiva** sobre o patrimônio do **devedor empresário**. Os credores são pagos pela ordem legal e há **igualdade na mesma classe** (*par conditio creditorum*). O **profissional liberal** sem atividade empresária não se sujeita à falência, pois seu regime é o da insolvência civil. É competente para decretar a falência o **juízo do local do principal estabelecimento** do devedor ou da filial de empresa com sede fora do Brasil (art. 3º). A decretação da falência **vence antecipadamente** as dívidas do devedor e dos sócios ilimitada e solidariamente responsáveis, com abatimento proporcional dos juros (art. 77). Na classificação do art. 83, o crédito trabalhista é limitado a **150 salários-mínimos por credor**, e o excedente é tratado como quirografário.",
+  "tabelas": [
+   {
+    "titulo": "Início da ordem de classificação dos créditos na falência (art. 83)",
+    "cab": [
+     "Ordem",
+     "Crédito",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "I",
+      "Trabalhistas e de acidentes de trabalho",
+      "Trabalhistas limitados a 150 salários-mínimos por credor; o excedente vai para quirografários"
+     ],
+     [
+      "II",
+      "Com direito real de garantia",
+      "Até o limite do valor do bem gravado"
+     ],
+     [
+      "III",
+      "Tributários",
+      "Independentemente da natureza e do tempo de constituição, exceto os créditos extraconcursais e as multas tributárias"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A falência é uma execução coletiva sobre o patrimônio do devedor empresário.",
+   "Os credores são pagos pela ordem legal, com igualdade dentro da mesma classe (par conditio creditorum).",
+   "O profissional liberal sem atividade empresária não está sujeito à falência e se submete à insolvência civil.",
+   "É competente para decretar a falência o juízo do local do principal estabelecimento do devedor.",
+   "Para a filial de empresa com sede fora do Brasil, é competente o juízo do local da filial.",
+   "A decretação da falência vence antecipadamente as dívidas do devedor e dos sócios ilimitada e solidariamente responsáveis.",
+   "No vencimento antecipado, os juros são abatidos proporcionalmente, e os créditos em moeda estrangeira são convertidos pelo câmbio do dia da decisão.",
+   "Na falência, o crédito trabalhista preferente é limitado a 150 salários-mínimos por credor, e o excedente é quirografário, sem limite."
+  ]
+ },
+ "6": {
+  "resumo": "No comércio eletrônico, a contratação ocorre fora do estabelecimento comercial, o que atrai o **direito de arrependimento** do art. 49 do CDC. O consumidor pode desistir do contrato no prazo de **7 dias**, contados da assinatura ou do ato de **recebimento do produto** ou serviço, especialmente em contratações por telefone ou a domicílio, e, conforme as regras, também pela internet. Exercido o arrependimento, os valores pagos a qualquer título durante o prazo de reflexão são devolvidos **de imediato e monetariamente atualizados**. O consumidor exerce o direito pela mesma ferramenta da contratação, sem justificar a desistência, e os custos de devolução ficam com o fornecedor. O fornecedor deve divulgar em destaque **nome empresarial, CNPJ e endereço**, sem dispensa. O local da atividade empresarial pode ser **físico ou virtual** e não se confunde com o **estabelecimento empresarial**, que é o complexo de bens.",
+  "tabelas": [
+   {
+    "titulo": "Direito de arrependimento (art. 49 do CDC)",
+    "cab": [
+     "Aspecto",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Cabimento",
+      "Contratação fora do estabelecimento comercial, especialmente por telefone ou a domicílio, inclusive pela internet"
+     ],
+     [
+      "Prazo",
+      "7 dias"
+     ],
+     [
+      "Termo inicial",
+      "Assinatura do contrato ou recebimento do produto ou serviço"
+     ],
+     [
+      "Justificativa",
+      "Desnecessária"
+     ],
+     [
+      "Restituição dos valores",
+      "De imediato, monetariamente atualizados, abrangendo valores pagos a qualquer título"
+     ],
+     [
+      "Custos de devolução",
+      "Ficam com o fornecedor, e não com o consumidor"
+     ]
+    ]
+   },
+   {
+    "titulo": "Local da atividade x estabelecimento empresarial",
+    "cab": [
+     "Conceito",
+     "Características"
+    ],
+    "linhas": [
+     [
+      "Local da atividade empresarial",
+      "Pode ser físico ou virtual"
+     ],
+     [
+      "Estabelecimento empresarial",
+      "Complexo de bens; não se confunde com o local da atividade"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O prazo de arrependimento no CDC é de 7 dias.",
+   "O prazo conta da assinatura do contrato ou do recebimento do produto ou serviço.",
+   "O arrependimento se aplica à contratação fora do estabelecimento comercial, inclusive pela internet.",
+   "O consumidor não precisa justificar a desistência.",
+   "O arrependimento é exercido pela mesma ferramenta usada na contratação.",
+   "Os valores pagos a qualquer título são devolvidos de imediato e com atualização monetária.",
+   "Os custos de devolução ficam com o fornecedor.",
+   "O fornecedor deve divulgar em destaque nome empresarial, CNPJ e endereço, sem dispensa.",
+   "O local da atividade pode ser físico ou virtual e não se confunde com o estabelecimento, que é o complexo de bens."
+  ]
+ }
+}

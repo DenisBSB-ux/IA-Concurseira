@@ -1,0 +1,151 @@
+{
+ "5.1": {
+  "resumo": "O DF integra a união indissolúvel da República Federativa do Brasil e tem como **valores fundamentais** (Art. 2º): a preservação de sua **autonomia como unidade federativa**, a **plena cidadania**, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa e o **pluralismo político**. O rol de valores é fechado e não inclui soberania. Os **objetivos prioritários** (Art. 3º) são outro conjunto: direitos humanos, controle da legalidade pelo cidadão, interesses gerais e coletivos, bem de todos, vida digna, prioridade a educação, saúde, trabalho, transporte, segurança, moradia, saneamento, lazer e assistência social, assistência jurídica integral e gratuita, preservação da identidade, valorização da cultura local e proteção individualizada a vítimas e testemunhas. É assegurado o **direito de petição** ou representação sem pagamento de taxas ou emolumentos e sem garantia de instância (Art. 4º). A soberania popular é exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos, e mediante plebiscito, referendo e iniciativa popular (Art. 5º). São símbolos a bandeira, o hino e o brasão, e a lei pode estabelecer outros (Art. 7º).",
+  "tabelas": [
+   {
+    "titulo": "Valores fundamentais x objetivos prioritários",
+    "cab": [
+     "Aspecto",
+     "Valores fundamentais (Art. 2º)",
+     "Objetivos prioritários (Art. 3º)"
+    ],
+    "linhas": [
+     [
+      "Exemplos",
+      "Autonomia como unidade federativa; plena cidadania; pluralismo político",
+      "Promover o bem de todos; garantir os direitos humanos; preservar interesses gerais e coletivos"
+     ],
+     [
+      "Dignidade",
+      "Dignidade da pessoa humana é valor",
+      "Condições de vida compatíveis com a dignidade humana são objetivo"
+     ],
+     [
+      "Trabalho",
+      "Valores sociais do trabalho e da livre iniciativa",
+      "Prioridade ao atendimento das demandas de trabalho, entre outras áreas"
+     ],
+     [
+      "Vítimas e testemunhas",
+      "Não consta",
+      "Proteção individualizada à vida e à integridade física e psicológica (inciso X)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A preservação da **autonomia como unidade federativa** é valor fundamental do DF.",
+   "**Plena cidadania** e **pluralismo político** são valores fundamentais.",
+   "O rol dos valores fundamentais é fechado e não inclui soberania.",
+   "Promover o bem de todos, garantir direitos humanos e preservar interesses gerais e coletivos são **objetivos prioritários**, não valores.",
+   "O **direito de petição** ou representação independe de taxas, emolumentos ou garantia de instância.",
+   "A soberania popular se exerce por plebiscito, referendo e iniciativa popular.",
+   "Bandeira, hino e brasão são símbolos do DF, e a lei pode estabelecer outros.",
+   "A vedação à discriminação alcança a deficiência física, imunológica, sensorial ou mental, e quem tenha cumprido pena."
+  ]
+ },
+ "5.2": {
+  "resumo": "O território do DF é o espaço físico-geográfico sob seu **domínio e jurisdição** (Art. 8º). O DF se organiza em **Regiões Administrativas**, com vistas à **descentralização administrativa**, à utilização racional de recursos e à melhoria da qualidade de vida (Art. 10). A criação ou extinção de Regiões Administrativas depende de lei aprovada pela **maioria absoluta** dos Deputados Distritais, e a nova região cria automaticamente um conselho tutelar (Art. 13). A remuneração dos Administradores Regionais não pode superar a dos Secretários de Estado (Art. 10, § 2º). É vedado ao DF, entre outras coisas, subvencionar **propaganda político-partidária** ou com fins estranhos à administração pública, por qualquer meio de comunicação (Art. 18). A Administração obedece a princípios além dos clássicos, como razoabilidade, motivação, participação popular e transparência (Art. 19). O servidor nomeado por concurso se torna estável após três anos de efetivo exercício. Invalidada a demissão, ele é reintegrado e o ocupante da vaga, se estável, é **reconduzido ao cargo de origem**, **sem indenização** (Art. 40).",
+  "tabelas": [
+   {
+    "titulo": "Perda do cargo e destino do servidor estável (Art. 40)",
+    "cab": [
+     "Situação",
+     "Consequência"
+    ],
+    "linhas": [
+     [
+      "Sentença judicial transitada em julgado",
+      "Perda do cargo"
+     ],
+     [
+      "Processo administrativo com contraditório e ampla defesa",
+      "Perda do cargo"
+     ],
+     [
+      "Avaliação periódica de desempenho, na forma de lei complementar, com contraditório e ampla defesa",
+      "Perda do cargo"
+     ],
+     [
+      "Demissão invalidada por sentença",
+      "Reintegração do servidor; ocupante estável é reconduzido ao cargo de origem, sem indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço"
+     ],
+     [
+      "Cargo extinto ou declarado desnecessário",
+      "Disponibilidade com remuneração proporcional ao tempo de serviço, até aproveitamento em outro cargo"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O território do DF é o espaço sob **domínio e jurisdição** do próprio DF, não da União.",
+   "O DF se organiza em Regiões Administrativas para a **descentralização administrativa**, não para a centralização.",
+   "Criar ou extinguir Região Administrativa exige lei aprovada por **maioria absoluta** dos Deputados Distritais.",
+   "A criação de nova região administrativa cria automaticamente um conselho tutelar para ela.",
+   "A remuneração dos Administradores Regionais não pode superar a dos Secretários de Estado.",
+   "É vedado custear com recursos públicos **propaganda político-partidária** ou com fins estranhos à administração.",
+   "O prazo de validade do concurso é de até dois anos, prorrogável uma vez por igual período.",
+   "O servidor é estável após três anos, e o ocupante da vaga é **reconduzido ao cargo de origem sem indenização**."
+  ]
+ },
+ "5.3": {
+  "resumo": "Compete privativamente à **Câmara Legislativa** eleger a **Mesa Diretora**, dispor sobre seu regimento, sustar atos normativos do Executivo que exorbitem do poder regulamentar e iniciar o processo legislativo para fixar o subsídio do **governador**, do vice, dos **secretários de Estado**, dos administradores regionais e dos deputados distritais (Art. 60). A Lei Orgânica pode ser emendada por proposta de um terço dos membros da Câmara, do Governador ou de cidadãos (1% dos eleitores, em pelo menos três zonas eleitorais, com não menos de 0,3% do eleitorado de cada uma). A aprovação exige 2 turnos, interstício mínimo de 10 dias e 3/5 dos deputados distritais. A promulgação cabe à Mesa Diretora, e a emenda é vedada na vigência de intervenção federal, estado de defesa ou **estado de sítio** (Art. 70). Quanto ao processo legislativo, o Governador veta em 15 dias úteis e comunica os motivos em 48 horas. O silêncio após 15 dias importa sanção, e o veto só é rejeitado pela **maioria absoluta** dos Deputados, em votação ostensiva (Art. 74). O controle externo cabe à Câmara com auxílio do **Tribunal de Contas**, que emite **parecer prévio** sobre as contas do Governador em sessenta dias e julga as contas dos administradores (Art. 78). O Tribunal tem sete Conselheiros: três escolhidos pelo Governador, com aprovação da Câmara, e quatro pela Câmara (Art. 82).",
+  "tabelas": [
+   {
+    "titulo": "Escolha dos Conselheiros do TCDF (Art. 82, § 2º)",
+    "cab": [
+     "Escolhidos por",
+     "Quantidade",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "Governador, com aprovação da Câmara Legislativa",
+      "3",
+      "Um de livre escolha e dois alternadamente entre auditores e membros do Ministério Público junto ao Tribunal, em lista tríplice, por antiguidade e merecimento"
+     ],
+     [
+      "Câmara Legislativa",
+      "4",
+      "Escolha direta pela Câmara"
+     ]
+    ]
+   },
+   {
+    "titulo": "Emenda à Lei Orgânica x veto (Arts. 70 e 74)",
+    "cab": [
+     "Aspecto",
+     "Emenda (Art. 70)",
+     "Veto (Art. 74)"
+    ],
+    "linhas": [
+     [
+      "Quórum",
+      "Voto favorável de 3/5 dos deputados distritais, em 2 turnos",
+      "Rejeição por maioria absoluta dos Deputados, em votação ostensiva"
+     ],
+     [
+      "Prazo",
+      "Interstício mínimo de 10 dias entre os turnos",
+      "Governador tem 15 dias úteis; silêncio importa sanção"
+     ],
+     [
+      "Promulgação",
+      "Pela Mesa Diretora da Câmara",
+      "Pelo Governador em 48 horas; depois, pelo Presidente da Câmara e, se este não o fizer, pelo Vice-Presidente"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A emenda à Lei Orgânica é **vedada** na vigência de intervenção federal, estado de defesa ou estado de sítio.",
+   "A proposta de emenda exige 3/5 dos deputados distritais, em 2 turnos, com interstício mínimo de 10 dias.",
+   "A emenda é promulgada pela **Mesa Diretora** da Câmara Legislativa.",
+   "O Governador tem 15 dias úteis para vetar e comunica os motivos em 48 horas; o silêncio importa sanção.",
+   "O veto só é rejeitado pela **maioria absoluta** dos Deputados, em votação ostensiva.",
+   "O TCDF tem sete Conselheiros: quatro escolhidos pela Câmara e três pelo Governador, com aprovação da Câmara.",
+   "O Conselheiro deve ter mais de 35 e menos de 65 anos de idade.",
+   "O Tribunal de Contas emite **parecer prévio** sobre as contas anuais do Governador em sessenta dias e julga as contas dos administradores."
+  ]
+ }
+}
