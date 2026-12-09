@@ -25,14 +25,18 @@ function apedMdParaHtml(md){
     }
     if(/^\s*[-*]\s+/.test(l)){
       const it = []; while(i < L.length && /^\s*[-*]\s+/.test(L[i])){ it.push(L[i].replace(/^\s*[-*]\s+/, '')); i++; }
-      out.push(`<ul>${it.map(x => `<li>${apedInline(x)}</li>`).join('')}</ul>`); continue;
+      const ck = it.length && it.every(x => /^\[[ xX]\]\s/.test(x));      // checklist de fixação: caixas como no PDF
+      out.push(`<ul${ck ? ' class="aped-ck"' : ''}>${it.map(x => `<li>${ck ? '<span class="aped-cx">☐</span> ' + apedInline(x.replace(/^\[[ xX]\]\s/, '')) : apedInline(x)}</li>`).join('')}</ul>`); continue;
     }
     if(/^>\s?/.test(l)){
       const q = []; while(i < L.length && /^>\s?/.test(L[i])){ q.push(L[i].replace(/^>\s?/, '')); i++; }
-      out.push(`<blockquote>${apedInline(q.join(' '))}</blockquote>`); continue;
+      const qt = q.join(' '), cl = /^\*\*Pegadinha/i.test(qt) ? 'peg' : (/^\*\*Como já foi cobrado/i.test(qt) ? 'cob' : (/^Macete/i.test(qt) ? 'mac' : ''));
+      out.push(`<blockquote${cl ? ' class="aped-' + cl + '"' : ''}>${apedInline(qt)}</blockquote>`); continue;
     }
     const p = []; while(i < L.length && L[i].trim() && !/^(#{1,4}\s|\s*\||\s*[-*]\s|>)/.test(L[i])){ p.push(L[i]); i++; }
-    out.push(`<p>${apedInline(p.join(' '))}</p>`);
+    const pt = p.join(' ');
+    const cl = /^(🔴|🟡|🟢|⚪)\s\*\*/.test(pt) ? 'aped-niv aped-n' + ({ '🔴': 1, '🟡': 2, '🟢': 3, '⚪': 4 })[pt.slice(0, 2)] : (/^\*\*Palavras-chave:\*\*/.test(pt) ? 'aped-chv' : (/^\*\*[^*]+\*\*$/.test(pt) ? 'aped-sub' : ''));      // faixa de nível, caixa de palavras-chave e subtítulos (Resumo teórico, Tabela comparativa…) como no PDF
+    out.push(`<p${cl ? ' class="' + cl + '"' : ''}>${apedInline(pt)}</p>`);
   }
   return out.join('\n');
 }
