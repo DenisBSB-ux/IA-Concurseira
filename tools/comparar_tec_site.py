@@ -9,7 +9,11 @@ def key(t): n = norm(t); return (n[:80], n[-80:])
 def enun_tec(b):
     m = re.search(r'(?m)^\d+\)\s*\n(.*?)(?:\n\s*a\)|\n\s*Certo\s*\n\s*Errado|\Z)', b, re.S); return m.group(1) if m else b
 def listas(origem):
-    if os.path.isdir(origem): return {os.path.basename(f): open(f, encoding='utf-8').read() for f in glob.glob(origem + '/*.md')}
+    if ',' in origem:      # várias fontes (zip e/ou pastas) separadas por vírgula
+        d = {}
+        for o in origem.split(','): d.update(listas(o))
+        return d
+    if os.path.isdir(origem): return {os.path.basename(f): open(f, encoding='utf-8').read() for f in glob.glob(origem + '/**/*.md', recursive=True)}
     z = zipfile.ZipFile(origem); return {n: z.read(n).decode('utf-8') for n in z.namelist() if n.endswith('.md')}
 def main():
     tec, origem, alvo = sys.argv[1:4]; saida = sys.argv[4] if len(sys.argv) > 4 else None
