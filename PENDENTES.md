@@ -12,7 +12,7 @@
 - [x] **Varredura entre matérias:** entregar o relatório (destino, item, quantidade, origem) antes de copiar; só depois gerar os arquivos.
 - [x] **Sem teto na importação do TEC:** feito — D. Civil (263) e D. Tributário (90) entregues em **+ Nova matéria**; falta o usuário importar.
 - [x] **AFO (198):** classificada em Contabilidade Pública e entregue em **+ Nova matéria**.
-- [ ] **TEC da LODF:** enviar o arquivo para comparar com o zip de 09/12.
+- [x] **TEC da LODF:** cancelado pelo usuário (09/12/2026).
 
-- [ ] **Varredura entre matérias:** aprovar o relatório de 09/12 (201 candidatas, todas vindas de Contabilidade Pública para itens de Contabilidade Geral, COSIF e Auditoria Fiscal) antes de gerar os arquivos.
-- [ ] **Anexo/pop-up:** revisar os artigos-âncora das questões de doutrina de D. Civil (20) e D. Tributário (15) novas.
+- [x] **Varredura entre matérias:** aprovada em 09/12/2026; arquivos gerados por matéria de destino (Auditoria Fiscal 42, Contabilidade Geral e de Custos 84, COSIF 75) para **+ Nova matéria**. Sem pop-up de teoria nessas matérias (doutrina do MCASP só existe em Contabilidade Pública).
+- [x] **Artigos-âncora** das questões de doutrina novas (D. Civil 20, D. Tributário 15): aprovados em 09/12/2026.
