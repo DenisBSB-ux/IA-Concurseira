@@ -31,7 +31,7 @@ function apedMdParaHtml(md){
       const bloco = []; let j = i; while(j < L.length && /^\s*[-*]\s+/.test(L[j])){ bloco.push(L[j]); j++; }
       if(bloco.some(x => /^\s+[-*]\s+(🔴|🟡|🟢|⚪)\s/.test(x))){      // sumário: capítulos em azul e uma linha colorida por assunto, com a faixa lateral do nível
         const k = { '🔴': 1, '🟡': 2, '🟢': 3, '⚪': 4 };
-        out.push('<div class="aped-sum">' + bloco.map(x => { const t = x.replace(/^\s*[-*]\s+/, ''); const e = Array.from(t)[0]; return k[e] && /^\s+/.test(x) ? `<div class="aped-lin aped-n${k[e]}">${apedInline(t.slice(e.length).trim())}</div>` : `<div class="aped-capit">${apedInline(t)}</div>`; }).join('') + '</div>'); i = j; continue;
+        out.push('<div class="aped-sum">' + bloco.map(x => { const t = x.replace(/^\s*[-*]\s+/, ''); const e = Array.from(t)[0]; return k[e] && /^\s+/.test(x) ? `<div class="aped-lin aped-n${k[e]}">${apedInline(t.slice(e.length).trim().replace(/·\s*(\d+)\s*·\s*▲(\d+)/, '· $1 questões · ▲$2'))}</div>` : `<div class="aped-capit">${apedInline(t)}</div>`; }).join('') + '</div>'); i = j; continue;
       }
       const it = []; while(i < L.length && /^\s*[-*]\s+/.test(L[i])){ it.push(L[i].replace(/^\s*[-*]\s+/, '')); i++; }
       const ck = it.length && it.every(x => /^\[[ xX]\]\s/.test(x));      // checklist de fixação: caixas como no PDF
@@ -50,7 +50,7 @@ function apedMdParaHtml(md){
   return out.join('\n');
 }
 /* versão do formato do texto salvo: o que foi salvo por versões antigas do editor (sem a marca) não tem a formatação do PDF (sumário colorido, caixas, tabelas); é guardado à parte e o texto novo formatado é aberto */
-const APED_VER = '<!--aped3-->';
+const APED_VER = '<!--aped4-->';
 function apedTemSalvo(a){ try{ return !!(a && a.url && localStorage.getItem('tcdf-apostila-ed:' + a.url.replace(/\.pdf$/i, '.md'))); }catch(_){ return false; } }
 function apedLocal(){ try{ return localStorage.getItem('tcdf-apostila-ed:' + APED.chave); }catch(_){ return null; } }
 function apedMsg(t){ const els = ['aped-msg', 'aped-msg-l'].map(id => document.getElementById(id)).filter(Boolean); els.forEach(el => { el.textContent = t; }); clearTimeout(apedMsg._t); apedMsg._t = setTimeout(() => { els.forEach(el => { el.textContent = ''; }); }, 4000); }

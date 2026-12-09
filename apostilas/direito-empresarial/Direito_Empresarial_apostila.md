@@ -83,8 +83,10 @@ Considera-se empresário quem exerce profissionalmente atividade econômica orga
 
 **Art. 966 · Lei 10.406**
 
-Art. 966. Considera-se empresário quem exerce profissionalmente atividade econômica organizada para a produção ou a circulação de bens ou de serviços.
-  - Parágrafo único. Não se considera empresário quem exerce profissão intelectual, de natureza científica, literária ou artística, ainda com o concurso de auxiliares ou colaboradores, salvo se o exercício da profissão constituir elemento de empresa.
+**Art. 966.** Considera-se ==empresário== quem exerce ==profissionalmente== ==atividade econômica organizada== para a produção ou a ==circulação de bens ou de serviços==.
+
+Parágrafo único. Não se considera ==empresário== quem exerce ==profissão intelectual==, de natureza científica, literária ou artística, ainda com o concurso de auxiliares ou colaboradores, salvo se o exercício da profissão constituir ==elemento de empresa==.
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. Considera-se empresário quem exerce profissionalmente atividade econômica organizada para a produção ou a circulação de bens ou de serviços. **Gabarito:** Certo. **Justificativa:** É empresário quem exerce profissionalmente atividade econômica organizada para produção ou circulação de bens ou serviços.
 
@@ -92,20 +94,24 @@ Art. 966. Considera-se empresário quem exerce profissionalmente atividade econ�
 
 **Art. 967 · Lei 10.406**
 
-Art. 967. É obrigatória a inscrição do empresário no Registro Público de Empresas Mercantis da respectiva sede, antes do início de sua atividade.
+**Art. 967.** É obrigatória a ==inscrição== do ==empresário== no ==Registro Público de Empresas Mercantis== da respectiva sede, antes do início de sua atividade.
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. É obrigatória a inscrição do empresário no Registro Público de Empresas Mercantis da respectiva sede, antes do início de sua atividade. **Gabarito:** Certo. **Justificativa:** O empresário deve inscrever-se no Registro Público de Empresas Mercantis da sede antes de iniciar a atividade.
 
 **Art. 970 · Lei 10.406**
 
-Art. 970. A lei assegurará tratamento favorecido, diferenciado e simplificado ao empresário rural e ao pequeno empresário, quanto à inscrição e aos efeitos daí decorrentes.
+**Art. 970.** A lei assegurará tratamento favorecido, diferenciado e simplificado ao ==empresário== rural e ao pequeno ==empresário==, quanto à ==inscrição== e aos efeitos daí decorrentes.
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. A lei assegura tratamento favorecido, diferenciado e simplificado ao empresário rural e ao pequeno empresário, quanto à inscrição e aos efeitos daí decorrentes. **Gabarito:** Certo. **Justificativa:** A lei assegura tratamento favorecido, diferenciado e simplificado ao empresário rural e ao pequeno empresário quanto à inscrição e seus efeitos.
 
 **Art. 971 · Lei 10.406**
 
-Art. 971. O empresário, cuja atividade rural constitua sua principal profissão, pode, observadas as formalidades de que tratam o art. 968 e seus parágrafos, requerer inscrição no Registro Público de Empresas Mercantis da respectiva sede, caso em que, depois de inscrito, ficará equiparado, para todos os efeitos, ao empresário sujeito a registro.
-  - Parágrafo único. Aplica-se o disposto no caput deste artigo à associação que desenvolva atividade futebolística em caráter habitual e profissional, caso em que, com a inscrição, será considerada empresária, para todos os efeitos.
+**Art. 971.** O ==empresário==, cuja atividade rural constitua sua principal profissão, pode, observadas as formalidades de que tratam o art. 968 e seus parágrafos, requerer ==inscrição== no ==Registro Público de Empresas Mercantis== da respectiva sede, caso em que, depois de inscrito, ficará equiparado, para todos os efeitos, ao ==empresário== sujeito a registro.
+
+Parágrafo único. Aplica-se o disposto no caput deste artigo à associação que desenvolva atividade futebolística em caráter habitual e profissional, caso em que, com a ==inscrição==, será considerada empresária, para todos os efeitos.
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. A inscrição no Registro Público de Empresas Mercantis é obrigatória para o empresário cuja atividade rural constitua sua principal profissão, nos mesmos termos exigidos dos demais empresários. **Gabarito:** Errado. **Justificativa:** A inscrição do empresário rural no registro é facultativa (ele "pode requerer"), e não obrigatória nos mesmos termos dos demais empresários.
 
@@ -167,7 +173,8 @@ Empresário é quem exerce profissionalmente atividade econômica organizada par
 
 **Art. 967 · Lei 10.406**
 
-Art. 967. É obrigatória a inscrição do empresário no Registro Público de Empresas Mercantis da respectiva sede, antes do início de sua atividade.
+**Art. 967.** É obrigatória a ==inscrição== do empresário no ==Registro Público de Empresas Mercantis== da respectiva sede, antes do início de sua atividade.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** A respeito do regramento jurídico aplicável à atividade empresária, julgue os itens a seguir. I A inscrição no registro público de empresas mercantis é obrigatória para aqueles que desejam exercer atividade empresária, salvo o produtor rural. II São nulas as obrigações contraídas por pessoa legalmente impedida de exercer atividade empresarial. III O pequeno empresário possui tratamento diferenciado assegurado por lei no que se refere à inscrição no registro público de empresas mercantis e aos efeitos dela decorrentes. IV O exercício de profissão intelectual não caracteriza atividade empresarial, ainda que constitua elemento de empresa e se dê com o concurso de colaboradores. Estão certos apenas os itens - A) I e III. - B) II e IV. - C) III e IV. - D) I, II e III. - E) I, II e IV. **Gabarito:** A. **Justificativa:** Estão certos: inscrição obrigatória, salvo o produtor rural, e tratamento diferenciado do pequeno empresário; as obrigações do impedido são nulas é falso.
 
@@ -177,7 +184,8 @@ Art. 967. É obrigatória a inscrição do empresário no Registro Público de E
 
 **Art. 1 · Lei 10.406**
 
-Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
+**Art. 1º** Toda pessoa é capaz de direitos e deveres na ordem civil.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Conforme os regramentos sobre o exercício da atividade empresarial, é correto afirmar que estão aptos a atuar como administradores de sociedade empresária - A) empresários com falência decretada. - B) membros do Ministério Público. - C) oficiais militares da ativa. - D) investigados em ação penal de peculato. - E) servidores públicos federais. **Gabarito:** D. **Justificativa:** Estão aptos a administrar os investigados em ação penal, e não falidos, militares da ativa ou servidores federais.
 
@@ -187,13 +195,20 @@ Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
 
 **Art. 974 · Lei 10.406**
 
-Art. 974. Poderá o incapaz, por meio de representante ou devidamente assistido, continuar a empresa antes exercida por ele enquanto capaz, por seus pais ou pelo autor de herança.
-  - § 1º Nos casos deste artigo, precederá autorização judicial, após exame das circunstâncias e dos riscos da empresa, bem como da conveniência em continuá-la, podendo a autorização ser revogada pelo juiz, ouvidos os pais, tutores ou representantes legais do menor ou do interdito, sem prejuízo dos direitos adquiridos por terceiros.
-  - § 2º Não ficam sujeitos ao resultado da empresa os bens que o incapaz já possuía, ao tempo da sucessão ou da interdição, desde que estranhos ao acervo daquela, devendo tais fatos constar do alvará que conceder a autorização.
-  - § 3º O Registro Público de Empresas Mercantis a cargo das Juntas Comerciais deverá registrar contratos ou alterações contratuais de sociedade que envolva sócio incapaz, desde que atendidos, de forma conjunta, os seguintes pressupostos:
-  - I - o sócio incapaz não pode exercer a administração da sociedade;
-  - II - o capital social deve ser totalmente integralizado;
-  - III - o sócio relativamente incapaz deve ser assistido e o absolutamente incapaz deve ser representado por seus representantes legais.
+**Art. 974.** Poderá o ==incapaz==, por meio de representante ou devidamente assistido, ==continuar a empresa== antes exercida por ele enquanto capaz, por seus pais ou pelo autor de herança.
+
+§ 1º Nos casos deste artigo, precederá autorização judicial, após exame das circunstâncias e dos riscos da empresa, bem como da conveniência em continuá-la, podendo a autorização ser revogada pelo juiz, ouvidos os pais, tutores ou representantes legais do menor ou do interdito, sem prejuízo dos direitos adquiridos por terceiros.
+
+§ 2º Não ficam sujeitos ao resultado da empresa os bens que o ==incapaz== já possuía, ao tempo da sucessão ou da interdição, desde que estranhos ao acervo daquela, devendo tais fatos constar do alvará que conceder a autorização.
+
+§ 3º O ==Registro Público de Empresas Mercantis== a cargo das Juntas Comerciais deverá registrar contratos ou alterações contratuais de sociedade que envolva sócio ==incapaz==, desde que atendidos, de forma conjunta, os seguintes pressupostos:
+
+I - o sócio ==incapaz== não pode exercer a administração da sociedade;
+
+II - o capital social deve ser totalmente integralizado;
+
+III - o sócio relativamente ==incapaz== deve ser assistido e o absolutamente ==incapaz== deve ser representado por seus representantes legais.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Com base nas disposições aplicáveis aos tipos empresariais previstos no Código Civil e na Lei n.º 6.404/1976, julgue o item que se segue. O incapaz poderá continuar a empresa antes exercida por seus pais, desde que devidamente assistido ou representado. **Gabarito:** Certo. **Justificativa:** Incapaz pode continuar a empresa antes exercida por ele ou pelos pais, por meio de representante ou assistido, com autorização judicial.
 
@@ -203,7 +218,8 @@ Art. 974. Poderá o incapaz, por meio de representante ou devidamente assistido,
 
 **Art. 970 · Lei 10.406**
 
-Art. 970. A lei assegurará tratamento favorecido, diferenciado e simplificado ao empresário rural e ao pequeno empresário, quanto à inscrição e aos efeitos daí decorrentes.
+**Art. 970.** A lei assegurará tratamento favorecido, diferenciado e simplificado ao empresário rural e ao ==pequeno empresário==, quanto à ==inscrição== e aos efeitos daí decorrentes.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Em relação ao registro de empresas, gozam de tratamento especial e diferenciado, nos termos da legislação, - A) o pequeno empresário e o empresário rural. - B) a sociedade unipessoal e o pequeno empresário. - C) o empresário rural e o empresário individual. - D) a empresa de pequeno porte e a sociedade unipessoal. - E) o empresário individual e a sociedade unipessoal. **Gabarito:** A. **Justificativa:** Tratamento favorecido e diferenciado no registro: pequeno empresário e empresário rural, e não sociedade unipessoal.
 
@@ -213,8 +229,10 @@ Art. 970. A lei assegurará tratamento favorecido, diferenciado e simplificado a
 
 **Art. 966 · Lei 10.406**
 
-Art. 966. Considera-se empresário quem exerce profissionalmente atividade econômica organizada para a produção ou a circulação de bens ou de serviços.
-  - Parágrafo único. Não se considera empresário quem exerce profissão intelectual, de natureza científica, literária ou artística, ainda com o concurso de auxiliares ou colaboradores, salvo se o exercício da profissão constituir elemento de empresa.
+**Art. 966.** Considera-se empresário quem exerce profissionalmente atividade econômica organizada para a produção ou a circulação de bens ou de serviços.
+
+Parágrafo único. Não se considera empresário quem exerce profissão intelectual, de natureza científica, literária ou artística, ainda com o concurso de auxiliares ou colaboradores, salvo se o exercício da profissão constituir elemento de empresa.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Acerca da caracterização, inscrição e capacidade do empresário, assinale a opção correta. - A) Ao instituir filial em lugar sujeito à jurisdição de outro registro público de empresas mercantis, o empresário não estará obrigado a averbar essa constituição no registro público de empresas mercantis da respectiva sede. - B) A incapacidade adquirida impede o empresário de continuar a empresa antes exercida por ele enquanto capaz. - C) O registro público de empresas mercantis poderá registrar contratos de sociedades nas quais o sócio incapaz exerça a administração da sociedade, desde que o capital social esteja totalmente integralizado. - D) Considera-se empresário quem exerce profissionalmente atividade econômica organizada para a produção ou a circulação de bens ou de serviços. - E) É obrigatória a inscrição do empresário no registro público de empresas mercantis da respectiva sede no prazo  **Gabarito:** D. **Justificativa:** Empresário é quem exerce profissionalmente atividade econômica organizada para produção ou circulação de bens ou serviços, e não exige capital.
 
@@ -224,8 +242,10 @@ Art. 966. Considera-se empresário quem exerce profissionalmente atividade econ�
 
 **Art. 969 · Lei 10.406**
 
-Art. 969. O empresário que instituir sucursal, filial ou agência, em lugar sujeito à jurisdição de outro Registro Público de Empresas Mercantis, neste deverá também inscrevê-la, com a prova da inscrição originária.
-  - Parágrafo único. Em qualquer caso, a constituição do estabelecimento secundário deverá ser averbada no Registro Público de Empresas Mercantis da respectiva sede.
+**Art. 969.** O empresário que instituir sucursal, ==filial== ou agência, em lugar sujeito à jurisdição de outro ==Registro Público de Empresas Mercantis==, neste deverá também inscrevê-la, com a prova da ==inscrição== originária.
+
+Parágrafo único. Em qualquer caso, a constituição do estabelecimento secundário deverá ser averbada no ==Registro Público de Empresas Mercantis== da respectiva sede.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** No que se refere à teoria da empresa e ao empresário, assinale a opção correta, considerando o Código Civil e a jurisprudência dos tribunais superiores. - A) Quanto à inscrição no registro competente e aos efeitos dela decorrentes, a legislação assegura tratamento favorecido, diferenciado e simplificado ao empresário rural, ao pequeno empresário e à associação que desenvolva atividade futebolística em caráter habitual e profissional. - B) A adoção da teoria da empresa pelo Código Civil consolidou, no ordenamento jurídico nacional, o importante papel da empresa como sujeito de direitos. - C) Quem exerce profissão intelectual — de natureza científica, literária ou artística — visando à obtenção de lucro é necessariamente empresário, nos termos do Código Civil. - D) A inscrição do empresário no Registro Público de Empresas Mercantis é ato obrigatório e principal requisito para a constituiçã **Gabarito:** E. **Justificativa:** Estabelecimento secundário em outra jurisdição deve ser averbado no registro da sede, e não dispensado.
 
@@ -235,7 +255,8 @@ Art. 969. O empresário que instituir sucursal, filial ou agência, em lugar suj
 
 **Art. 978 · Lei 10.406**
 
-Art. 978. O empresário casado pode, sem necessidade de outorga conjugal, qualquer que seja o regime de bens, alienar os imóveis que integrem o patrimônio da empresa ou gravá-los de ônus real.
+**Art. 978.** O empresário casado pode, sem necessidade de ==outorga conjugal==, qualquer que seja o regime de bens, alienar os imóveis que integrem o patrimônio da empresa ou gravá-los de ônus real.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Com relação ao contrato de compra e venda, ao empresário e aos privilégios e preferências creditórios, julgue o item seguinte. Permite-se ao empresário casado, sem necessidade de outorga conjugal, alienar os bens imóveis que integrem o patrimônio de sua empresa, independentemente do regime de bens adotado. **Gabarito:** Certo. **Justificativa:** Empresário casado pode alienar imóveis da empresa sem outorga conjugal, qualquer que seja o regime de bens.
 
@@ -245,8 +266,10 @@ Art. 978. O empresário casado pode, sem necessidade de outorga conjugal, qualqu
 
 **Art. 971 · Lei 10.406**
 
-Art. 971. O empresário, cuja atividade rural constitua sua principal profissão, pode, observadas as formalidades de que tratam o art. 968 e seus parágrafos, requerer inscrição no Registro Público de Empresas Mercantis da respectiva sede, caso em que, depois de inscrito, ficará equiparado, para todos os efeitos, ao empresário sujeito a registro.
-  - Parágrafo único. Aplica-se o disposto no caput deste artigo à associação que desenvolva atividade futebolística em caráter habitual e profissional, caso em que, com a inscrição, será considerada empresária, para todos os efeitos.
+**Art. 971.** O empresário, cuja atividade rural constitua sua principal profissão, pode, observadas as formalidades de que tratam o art. 968 e seus parágrafos, requerer ==inscrição== no ==Registro Público de Empresas Mercantis== da respectiva sede, caso em que, depois de inscrito, ficará equiparado, para todos os efeitos, ao empresário sujeito a registro.
+
+Parágrafo único. Aplica-se o disposto no caput deste artigo à associação que desenvolva atividade futebolística em caráter habitual e profissional, caso em que, com a ==inscrição==, será considerada empresária, para todos os efeitos.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** No que diz respeito à inscrição do empresário no registro público de empresas mercantis, assinale a opção correta. - A) O empresário que exerça atividade rural como sua principal profissão pode requerer sua inscrição no registro público de empresas mercantis da respectiva sede. - B) A inscrição do empresário no registro público de empresas mercantis deve ser efetivada concomitantemente ao início de suas atividades empresariais, sob pena de caracterizar-se o exercício irregular da empresa. - C) A inscrição do empresário no registro público de empresas mercantis da respectiva sede é requisito para sua caracterização como empresário. - D) O empresário individual, ao solicitar sua inscrição no registro público de empresas mercantis, está dispensado de informar o capital social ainda pendente de integralização. - E) A inscrição do empresário no registro público de empresas mercantis de sua se **Gabarito:** A. **Justificativa:** O empresário rural pode requerer inscrição no registro de empresas, e não é obrigado a fazê-lo.
 
@@ -294,7 +317,8 @@ Estabelecimento é todo complexo de bens organizado para o exercício da empresa
 
 **Art. 1 · Lei 10.406**
 
-Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
+**Art. 1º** Toda pessoa é capaz de direitos e deveres na ordem civil.
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. Considera-se nome empresarial a firma ou a denominação adotada para o exercício de empresa. **Gabarito:** Certo. **Justificativa:** Nome empresarial é a firma ou a denominação adotada para o exercício da empresa.
 
@@ -342,7 +366,8 @@ O nome empresarial pode ser firma ou denominação. A firma do empresário indiv
 
 **Art. 1 · Lei 10.406**
 
-Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
+**Art. 1º** Toda pessoa é capaz de direitos e deveres na ordem civil.
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. A firma do empresário individual deve ser formada com o seu nome, ao qual pode ser aditada designação mais precisa da sua pessoa ou do gênero de atividade. **Gabarito:** Certo. **Justificativa:** Firma do empresário individual é formada com nome do empresário, podendo acrescentar designação mais precisa da pessoa ou do gênero de atividade.
 
@@ -390,12 +415,18 @@ Consideram-se microempresas (ME) ou empresas de pequeno porte (EPP) a sociedade 
 
 **Art. 3 · LC 123**
 
-Art. 3º Para os efeitos desta Lei Complementar, consideram-se microempresas ou empresas de pequeno porte a sociedade empresária, a sociedade simples, a empresa individual de responsabilidade limitada e o empresário a que se refere o art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), devidamente registrados no Registro de Empresas Mercantis ou no Registro Civil de Pessoas Jurídicas, conforme o caso, desde que:
-  - I - no caso da microempresa, aufira, em cada ano-calendário, receita bruta igual ou inferior a R$ 360.000,00 (trezentos e sessenta mil reais); e
-  - II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, receita bruta superior a R$ 360.000,00 (trezentos e sessenta mil reais) e igual ou inferior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais). (Inciso com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
-  - § 1º Considera-se receita bruta, para fins do disposto no caput, o produto da venda de bens e serviços nas operações de conta própria, o preço dos serviços prestados, o resultado nas operações em conta alheia e as demais receitas da atividade ou objeto principal das microempresas ou das empresas de pequeno porte, não incluídas as vendas canceladas e os descontos incondicionais concedidos. (Parágrafo com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
-  - § 1º-A (Vide Lei Complementar nº 214, de 16/1/2025)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 3º** Para os efeitos desta Lei Complementar, consideram-se microempresas ou empresas de pequeno porte a sociedade empresária, a sociedade simples, a empresa individual de responsabilidade limitada e o empresário a que se refere o art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), devidamente registrados no Registro de Empresas Mercantis ou no ==Registro Civil de Pessoas Jurídicas==, conforme o caso, desde que:
+
+I - no caso da ==microempresa==, aufira, em cada ano-calendário, ==receita bruta== igual ou inferior a R$ 360.000,00 (trezentos e sessenta mil reais); e
+
+II - no caso de ==empresa de pequeno porte==, aufira, em cada ano-calendário, ==receita bruta== superior a R$ 360.000,00 (trezentos e sessenta mil reais) e igual ou inferior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais). (Inciso com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 1º Considera-se ==receita bruta==, para fins do disposto no caput, o produto da venda de bens e serviços nas operações de conta própria, o preço dos serviços prestados, o resultado nas operações em conta alheia e as demais receitas da atividade ou objeto principal das microempresas ou das empresas de pequeno porte, não incluídas as vendas canceladas e os descontos incondicionais concedidos. (Parágrafo com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 1º-A (Vide Lei Complementar nº 214, de 16/1/2025)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei Complementar n.º 123/2006, julgue o item a seguir. Considera-se empresa de pequeno porte a sociedade que aufira, em cada ano-calendário, receita bruta igual ou inferior ao limite fixado para a microempresa. **Gabarito:** Errado. **Justificativa:** Empresa de pequeno porte aufere receita bruta superior ao limite da microempresa e igual ou inferior ao limite próprio da EPP, e não igual ou inferior ao da microempresa.
 
@@ -436,7 +467,8 @@ O preposto atua em nome do preponente, que é o empresário. O preposto não pod
 
 **Art. 1 · Lei 10.406**
 
-Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
+**Art. 1º** Toda pessoa é capaz de direitos e deveres na ordem civil.
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. O gerente pode estar em juízo em nome do preponente pelas obrigações resultantes do exercício da sua função. **Gabarito:** Certo. **Justificativa:** O gerente pode estar em juízo em nome do preponente pelas obrigações resultantes do exercício da sua função.
 
@@ -476,7 +508,8 @@ O empresário e a sociedade empresária devem seguir um sistema de contabilidade
 
 **Art. 1 · Lei 10.406**
 
-Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
+**Art. 1º** Toda pessoa é capaz de direitos e deveres na ordem civil.
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. Antes de postos em uso, os livros obrigatórios do empresário devem ser autenticados no Registro Civil de Pessoas Naturais do domicílio do empresário. **Gabarito:** Errado. **Justificativa:** Os livros obrigatórios são autenticados no Registro Público de Empresas Mercantis (Junta Comercial), e não no Registro Civil de Pessoas Naturais.
 
@@ -532,13 +565,15 @@ O título de crédito rege-se por princípios como a cartularidade, a literalida
 
 **Art. 892 · Lei 10.406**
 
-Art. 892. Aquele que, sem ter poderes, ou excedendo os que tem, lança a sua assinatura em título de crédito, como mandatário ou representante de outrem, fica pessoalmente obrigado, e, pagando o título, tem ele os mesmos direitos que teria o suposto mandante ou representado.
+**Art. 892.** Aquele que, sem ter poderes, ou excedendo os que tem, lança a sua assinatura em ==título de crédito==, como mandatário ou representante de outrem, fica pessoalmente obrigado, e, pagando o título, tem ele os mesmos direitos que teria o suposto mandante ou representado.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Considerando o regramento geral instituído para o direito de empresa no Brasil, julgue o item a seguir. O representante que lança sua assinatura em título de crédito, excedendo os poderes que lhe foram conferidos, fica pessoalmente obrigado ao pagamento com renúncia aos direitos do representado. **Gabarito:** Errado. **Justificativa:** O representante que excede os poderes fica pessoalmente obrigado e, pagando, tem os mesmos direitos do representado, e não renúncia a eles.
 
 **Art. 893 · Lei 10.406**
 
-Art. 893. A transferência do título de crédito implica a de todos os direitos que lhe são inerentes.
+**Art. 893.** A transferência do ==título de crédito== implica a de todos os direitos que lhe são inerentes.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Em relação aos títulos de crédito, assinale a opção correta. - A) O credor pode recusar o pagamento parcial do título de crédito no seu vencimento. - B) A omissão de qualquer requisito legal, caso tire ao escrito sua validade como título de crédito, implica a invalidade do negócio jurídico que lhe deu origem. - C) Após pagar o título de crédito, o avalista não tem a prerrogativa de ação de regresso contra o avalizado e demais coobrigados anteriores. - D) A transferência do título de crédito implica a de todos os direitos que lhe são inerentes. - E) O pagamento de título de crédito que contenha obrigação de pagar soma determinada pode ser garantido por aval parcial. **Gabarito:** D. **Justificativa:** A transferência do título de crédito implica a de todos os direitos que lhe são inerentes, e não só do crédito.
 
@@ -596,7 +631,8 @@ A letra de câmbio é uma ordem de pagamento: o sacador manda o sacado pagar qua
 
 **Art. 915 · Lei 10.406**
 
-Art. 915. O devedor, além das exceções fundadas nas relações pessoais que tiver com o portador, só poderá opor a este as exceções relativas à forma do título e ao seu conteúdo literal, à falsidade da própria assinatura, a defeito de capacidade ou de representação no momento da subscrição, e à falta de requisito necessário ao exercício da ação.
+**Art. 915.** O devedor, além das exceções fundadas nas relações pessoais que tiver com o portador, só poderá opor a este as exceções relativas à forma do título e ao seu conteúdo literal, à falsidade da própria assinatura, a defeito de capacidade ou de representação no momento da subscrição, e à falta de requisito necessário ao ==exercício da ação==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** No tocante a ação cambial, ação de regresso e inoponibilidade de exceções, julgue o item a seguir. A inoponibilidade de exceções assegura que somente é admissível defesa fundada no direito pessoal do réu contra o autor, em defeito de forma do título e na falta de requisito necessário ao exercício da ação. **Gabarito:** Certo. **Justificativa:** A inoponibilidade de exceções limita a defesa a direito pessoal do réu contra o autor, defeito de forma e falta de requisito para a ação.
 
@@ -604,9 +640,12 @@ Art. 915. O devedor, além das exceções fundadas nas relações pessoais que t
 
 **Art. 899 · Lei 10.406**
 
-Art. 899. O avalista equipara-se àquele cujo nome indicar; na falta de indicação, ao emitente ou devedor final.
-  - § 1º Pagando o título, tem o avalista ação de regresso contra o seu avalizado e demais coobrigados anteriores.
-  - § 2º Subsiste a responsabilidade do avalista, ainda que nula a obrigação daquele a quem se equipara, a menos que a nulidade decorra de vício de forma.
+**Art. 899.** O ==avalista== equipara-se àquele cujo nome indicar; na falta de indicação, ao emitente ou devedor final.
+
+§ 1º Pagando o título, tem o ==avalista== ==ação de regresso== contra o seu avalizado e demais coobrigados anteriores.
+
+§ 2º Subsiste a responsabilidade do ==avalista==, ainda que nula a obrigação daquele a quem se equipara, a menos que a nulidade decorra de vício de forma.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** No tocante a ação cambial, ação de regresso e inoponibilidade de exceções, julgue o item a seguir. O avalista do título de crédito, quitando a obrigação de pagar soma determinada, pode ingressar com ação de regresso contra o seu avalizado e demais coobrigados anteriores. **Gabarito:** Certo. **Justificativa:** O avalista que paga tem ação de regresso contra o avalizado e os coobrigados anteriores.
 
@@ -614,10 +653,14 @@ Art. 899. O avalista equipara-se àquele cujo nome indicar; na falta de indicaç
 
 **Art. 910 · Lei 10.406**
 
-Art. 910. O endosso deve ser lançado pelo endossante no verso ou anverso do próprio título.
-  - § 1º Pode o endossante designar o endossatário, e para validade do endosso, dado no verso do título, é suficiente a simples assinatura do endossante.
-  - § 2º A transferência por endosso completa-se com a tradição do título.
-  - § 3º Considera-se não escrito o endosso cancelado, total ou parcialmente.
+**Art. 910.** O endosso deve ser lançado pelo endossante no verso ou anverso do próprio título.
+
+§ 1º Pode o endossante designar o endossatário, e para validade do endosso, dado no verso do título, é suficiente a simples assinatura do endossante.
+
+§ 2º A transferência por endosso completa-se com a tradição do título.
+
+§ 3º Considera-se não escrito o endosso cancelado, total ou parcialmente.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** O ato unilateral que, realizado no próprio título, opera a transferência dos títulos à ordem é denominado - A) aceite. - B) fiança. - C) endosso. - D) cessão civil de crédito. - E) aval. **Gabarito:** C. **Justificativa:** O endosso é o ato unilateral lançado no próprio título que transfere o título à ordem, e não aval ou cessão civil.
 
@@ -709,28 +752,35 @@ O cheque é pagável à vista (art. 32 da Lei 7.357). Qualquer menção em contr
 
 **Art. 32 · Lei 7.357**
 
-Art. 32 O cheque é pagável à vista. Considera-se não-estrita qualquer menção em contrário.
-  - Parágrafo único - O cheque apresentado para pagamento antes do dia indicado como data de emissão é pagável no dia da apresentação.
+**Art. 32** O ==cheque== é ==pagável à vista==. Considera-se não-estrita qualquer menção em contrário.
+
+Parágrafo único - O ==cheque== apresentado para pagamento antes do dia indicado como ==data de emissão== é pagável no dia da ==apresentação==.
+
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei do Cheque, julgue o item a seguir. O cheque é pagável à vista, e se considera não escrita qualquer menção em contrário; o cheque apresentado antes do dia indicado como data de emissão é pagável no dia da apresentação. **Gabarito:** Certo. **Justificativa:** Cheque é pagável à vista, e qualquer menção em contrário considera-se não escrita; cheque apresentado antes da data é pago na apresentação.
 
 **Art. 3 · Lei 7.357**
 
-Art. 3º O cheque é emitido contra banco, ou instituição financeira que lhe seja equiparada, sob pena de não valer como cheque.
+**Art. 3º** O ==cheque== é emitido contra banco, ou instituição financeira que lhe seja equiparada, sob pena de não valer como ==cheque==.
+
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei do Cheque, julgue o item a seguir. O cheque pode ser emitido contra qualquer pessoa, física ou jurídica, desde que o emitente possua provisão de fundos em poder do sacado. **Gabarito:** Errado. **Justificativa:** O cheque só pode ser emitido contra instituição financeira com provisão de fundos, e não contra qualquer pessoa, física ou jurídica.
 
 **Art. 33 · Lei 7.357**
 
-Art. 33 O cheque deve ser apresentado para pagamento, a contar do dia da emissão, no prazo de 30 (trinta) dias, quando emitido no lugar onde houver de ser pago; e de 60 (sessenta) dias, quando emitido em outro lugar do País ou no exterior.
-  - Parágrafo único - Quando o cheque é emitido entre lugares com calendários diferentes, considera-se como de emissão o dia correspondente do calendário do lugar de pagamento.
+**Art. 33** O ==cheque== deve ser apresentado para pagamento, a contar do dia da emissão, no prazo de 30 (trinta) dias, quando emitido no lugar onde houver de ser pago; e de 60 (sessenta) dias, quando emitido em outro lugar do País ou no exterior.
+
+Parágrafo único - Quando o ==cheque== é emitido entre lugares com calendários diferentes, considera-se como de emissão o dia correspondente do calendário do lugar de pagamento.
+
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei do Cheque, julgue o item a seguir. O cheque deve ser apresentado para pagamento no prazo de trinta dias, contados da emissão, quando emitido no lugar onde houver de ser pago, e de sessenta dias quando emitido em outro lugar do País ou no exterior. **Gabarito:** Certo. **Justificativa:** O prazo de apresentação do cheque é de 30 dias na mesma praça e 60 dias em praça diversa, contados da emissão.
 
 **Art. 59 · Lei 7.357**
 
-Art. 59 Prescrevem em 6 (seis) meses, contados da expiração do prazo de apresentação, a ação que o art. 47 desta Lei assegura ao portador.
-  - Parágrafo único - A ação de regresso de um obrigado ao pagamento do cheque contra outro prescreve em 6 (seis) meses, contados do dia em que o obrigado pagou o cheque ou do dia em que foi demandado.
+**Art. 59** Prescrevem em 6 (seis) meses, contados da expiração do prazo de ==apresentação==, a ação que o art. 47 desta Lei assegura ao portador.
+
+Parágrafo único - A ação de regresso de um obrigado ao pagamento do ==cheque== contra outro prescreve em 6 (seis) meses, contados do dia em que o obrigado pagou o ==cheque== ou do dia em que foi demandado.
+
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei do Cheque, julgue o item a seguir. A ação de execução do portador contra o emitente do cheque prescreve em seis meses, contados da expiração do prazo de apresentação. **Gabarito:** Certo. **Justificativa:** A ação de execução do portador contra o emitente prescreve em seis meses, contados da expiração do prazo de apresentação.
 
@@ -792,46 +842,71 @@ A duplicata é título causal. Só pode ser emitida para documentar compra e ven
 
 **Art. 1 · Lei 5.474**
 
-Art. 1º Em todo o contrato de compra e venda mercantil entre partes domiciliadas no território brasileiro, com prazo não inferior a 30 (trinta) dias, contado da data da entrega ou despacho das mercadorias, o vendedor extrairá a respectiva fatura para apresentação ao comprador.
-  - § 1º A fatura discriminará as mercadorias vendidas ou, quando convier ao vendedor, indicará somente os números e valores das notas parciais expedidas por ocasião das vendas, despachos ou entregas das mercadorias.
-  - § 2º (Revogado pelo Decreto-Lei nº 436, de 27/1/1969)
+**Art. 1º** Em todo o contrato de ==compra e venda== mercantil entre partes domiciliadas no território brasileiro, com prazo não inferior a 30 (trinta) dias, contado da data da entrega ou despacho das mercadorias, o vendedor extrairá a respectiva fatura para apresentação ao comprador.
+
+§ 1º A fatura discriminará as mercadorias vendidas ou, quando convier ao vendedor, indicará somente os números e valores das notas parciais expedidas por ocasião das vendas, despachos ou entregas das mercadorias.
+
+§ 2º (Revogado pelo Decreto-Lei nº 436, de 27/1/1969)
+
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei das Duplicatas, julgue o item a seguir. A duplicata é título de crédito causal, emitido para documentar a compra e venda mercantil ou a prestação de serviços. **Gabarito:** Certo. **Justificativa:** Duplicata é título causal, emitido para documentar compra e venda mercantil ou prestação de serviços.
 
 **Art. 2 · Lei 5.474**
 
-Art. 2º No ato da emissão da fatura, dela poderá ser extraída uma duplicata para circulação como efeito comercial, não sendo admitida qualquer outra espécie de título de crédito para documentar o saque do vendedor pela importância faturada ao comprador.
-  - § 1º A duplicata conterá:
-  - I - a denominação "duplicata", a data de sua emissão e o número de ordem;
-  - II - o número da fatura;
-  - III - a data certa do vencimento ou a declaração de ser a duplicata à vista;
-  - IV - o nome e domicílio do vendedor e do comprador;
-  - V - a importância a pagar, em algarismos e por extenso;
-  - VI - a praça de pagamento;
-  - VII - a cláusula à ordem;
-  - VIII - a declaração do reconhecimento de sua exatidão e da obrigação de pagá-la, a ser assinada pelo comprador, como aceite, cambial;
-  - IX - a assinatura do emitente.
-  - § 2º Uma só duplicata não pode corresponder a mais de uma fatura.
-  - § 3º Nos casos de venda para pagamento em parcelas, poderá ser emitida duplicata única, em que se discriminarão todas as prestações e seus vencimentos, ou série de duplicatas, uma para cada prestação distinguindo-se a numeração a que se refere o item I do § 1º deste artigo, pelo acréscimo de letra do alfabeto, em seqüência.
+**Art. 2º** No ato da emissão da fatura, dela poderá ser extraída uma ==duplicata== para circulação como efeito comercial, não sendo admitida qualquer outra espécie de título de crédito para documentar o saque do vendedor pela importância faturada ao comprador.
+
+§ 1º A ==duplicata== conterá:
+
+I - a denominação "==duplicata==", a data de sua emissão e o número de ordem;
+
+II - o número da fatura;
+
+III - a data certa do vencimento ou a declaração de ser a ==duplicata== à vista;
+
+IV - o nome e domicílio do vendedor e do comprador;
+
+V - a importância a pagar, em algarismos e por extenso;
+
+VI - a praça de pagamento;
+
+VII - a cláusula à ordem;
+
+VIII - a declaração do reconhecimento de sua exatidão e da obrigação de pagá-la, a ser assinada pelo comprador, como aceite, cambial;
+
+IX - a assinatura do emitente.
+
+§ 2º Uma só ==duplicata== não pode corresponder a mais de uma fatura.
+
+§ 3º Nos casos de venda para pagamento em parcelas, poderá ser emitida ==duplicata== única, em que se discriminarão todas as prestações e seus vencimentos, ou série de duplicatas, uma para cada prestação distinguindo-se a numeração a que se refere o item I do § 1º deste artigo, pelo acréscimo de letra do alfabeto, em seqüência.
+
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei das Duplicatas, julgue o item a seguir. A duplicata é título abstrato, podendo ser emitida independentemente da existência de compra e venda ou de prestação de serviços. **Gabarito:** Errado. **Justificativa:** A duplicata é título causal, só emitida com compra e venda ou prestação de serviços, e não abstrato.
 
 **Art. 13 · Lei 5.474**
 
-Art. 13. A duplicata é protestável por falta de aceite, de devolução ou pagamento.
-  - § 1º Por falta de aceite, de devolução ou de pagamento, o protesto será tirado, conforme o caso, mediante apresentação da duplicata, da triplicata, ou, ainda, por simples indicações do portador, na falta de devolução do título.
-  - § 2º O fato de não ter sido exercida a faculdade de protestar o título, por falta de aceite ou de devolução, não elide a possibilidade de protesto por falta de pagamento.
-  - § 3º O protesto será tirado na praça de pagamento constante do título.
-  - § 4º O portador que não tirar o protesto da duplicata, em forma regular e dentro do prazo da 30 (trinta) dias, contado da data de seu vencimento, perderá o direito de regresso contra os endossantes e respectivos avalistas. (Artigo com redação dada pelo Decreto-Lei nº 436, de 27/1/1969)
+**Art. 13.** A ==duplicata== é protestável por falta de aceite, de devolução ou pagamento.
+
+§ 1º Por falta de aceite, de devolução ou de pagamento, o protesto será tirado, conforme o caso, mediante apresentação da ==duplicata==, da triplicata, ou, ainda, por simples indicações do portador, na falta de devolução do título.
+
+§ 2º O fato de não ter sido exercida a faculdade de protestar o título, por falta de aceite ou de devolução, não elide a possibilidade de protesto por falta de pagamento.
+
+§ 3º O protesto será tirado na praça de pagamento constante do título.
+
+§ 4º O portador que não tirar o protesto da ==duplicata==, em forma regular e dentro do prazo da 30 (trinta) dias, contado da data de seu vencimento, perderá o direito de regresso contra os endossantes e respectivos avalistas. (Artigo com redação dada pelo Decreto-Lei nº 436, de 27/1/1969)
+
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei das Duplicatas, julgue o item a seguir. A duplicata pode ser protestada por falta de aceite, por falta de devolução ou por falta de pagamento. **Gabarito:** Certo. **Justificativa:** A duplicata admite protesto por falta de aceite, de devolução ou de pagamento.
 
 **Art. 8 · Lei 5.474**
 
-Art. 8º O comprador só poderá deixar de aceitar a duplicata por motivo de:
-  - I - avaria ou não recebimento das mercadorias, quando não expedidas ou não entregues por sua conta e risco;
-  - II - vícios, defeitos e diferenças na qualidade ou na quantidade das mercadorias, devidamente comprovados;
-  - III - divergência nos prazos ou nos preços ajustados.
+**Art. 8º** O comprador só poderá deixar de aceitar a ==duplicata== por motivo de:
+
+I - avaria ou não recebimento das mercadorias, quando não expedidas ou não entregues por sua conta e risco;
+
+II - vícios, defeitos e diferenças na qualidade ou na quantidade das mercadorias, devidamente comprovados;
+
+III - divergência nos prazos ou nos preços ajustados.
+
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei das Duplicatas, julgue o item a seguir. O comprador pode recusar o aceite da duplicata por mera liberalidade, sem necessidade de qualquer justificativa legal. **Gabarito:** Errado. **Justificativa:** O comprador só pode recusar o aceite da duplicata nas hipóteses legais, e não por mera liberalidade.
 
@@ -894,14 +969,17 @@ O Tabelião de Protesto examina apenas os caracteres formais dos títulos e docu
 
 **Art. 9 · Lei 9.492**
 
-Art. 9º. Todos os títulos e documentos de dívida protocolizados serão examinados em seus caracteres formais e terão curso se não apresentarem vícios, não cabendo ao Tabelião de Protesto investigar a ocorrência de prescrição ou caducidade.
-  - Parágrafo único. Qualquer irregularidade formal observada pelo Tabelião obstará o registro do protesto.
+**Art. 9º.** Todos os títulos e documentos de dívida protocolizados serão examinados em seus caracteres formais e terão curso se não apresentarem vícios, não cabendo ao ==Tabelião de Protesto== investigar a ocorrência de ==prescrição== ou ==caducidade==.
+
+Parágrafo único. Qualquer irregularidade formal observada pelo Tabelião obstará o registro do protesto.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item a seguir, no que se refere aos registros públicos e protesto de títulos. Caberá ao tabelião de protesto, no momento da apresentação dos títulos e documentos de dívida protocolizados, investigar a ocorrência de vícios formais, bem como de prescrição ou caducidade. **Gabarito:** Errado. **Justificativa:** O tabelião examina os caracteres formais do título e não investiga prescrição ou caducidade.
 
 **Art. 16 · Lei 9.492**
 
-Art. 16. Antes da lavratura do protesto, poderá o apresentante retirar o titulo ou documento de dívida, pagos os emolumentos e demais despesas.
+**Art. 16.** Antes da lavratura do protesto, poderá o apresentante retirar o titulo ou documento de dívida, pagos os emolumentos e demais despesas.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Assinale a opção correta no que diz respeito ao protesto de títulos. - A) Caso a ordem de sustação do protesto seja revogada, o tabelião deverá promover nova intimação do devedor. - B) Revogada a ordem de sustação do protesto, dispensa-se a realização do registro do protesto. - C) Tornada definitiva a ordem de sustação, o título será imediatamente devolvido para o apresentante desde que não haja determinação expressa ao contrário. - D) Antes da lavratura do protesto, o apresentante poderá retirar o título ou documento de dívida, devendo realizar o pagamento dos emolumentos e demais despesas. - E) Se o protesto tiver sido sustado por ordem judicial, o tabelião deverá encaminhar o título ao juízo que determinou a sustação. **Gabarito:** D. **Justificativa:** Antes da lavratura, o apresentante pode retirar o título ou documento de dívida, mediante pagamento de emolumentos e despesas, e não sem custos.
 
@@ -909,10 +987,14 @@ Art. 16. Antes da lavratura do protesto, poderá o apresentante retirar o titulo
 
 **Art. 10 · Lei 9.492**
 
-Art. 10. Poderão ser protestados títulos e outros documentos de dívida em moeda estrangeira, emitidos fora do Brasil, desde que acompanhados de tradução efetuada por tradutor público juramentado.
-  - § 1º Constarão obrigatoriamente do registro do protesto a descrição do documento e sua tradução.
-  - § 2º Em caso de pagamento, este será efetuado em moeda corrente nacional, cumprindo ao apresentante a conversão na data de apresentação do documento para protesto.
-  - § 3º Tratando-se de títulos ou documentos de dívidas emitidos no Brasil, em moeda estrangeira, cuidará o Tabelião de observar as disposições do Decreto-lei nº 857, de 11 de setembro de 1969, e legislação complementar ou superveniente.
+**Art. 10.** Poderão ser protestados títulos e outros documentos de dívida em moeda estrangeira, emitidos fora do Brasil, desde que acompanhados de tradução efetuada por tradutor público juramentado.
+
+§ 1º Constarão obrigatoriamente do registro do protesto a descrição do documento e sua tradução.
+
+§ 2º Em caso de pagamento, este será efetuado em moeda corrente nacional, cumprindo ao apresentante a conversão na data de apresentação do documento para protesto.
+
+§ 3º Tratando-se de títulos ou documentos de dívidas emitidos no Brasil, em moeda estrangeira, cuidará o Tabelião de observar as disposições do Decreto-lei nº 857, de 11 de setembro de 1969, e legislação complementar ou superveniente.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Assinale a opção correta no que se refere aos títulos passíveis de apresentação para protesto. - A) Não se admite para protesto título em moeda estrangeira emitido no Brasil. - B) A existência de vício formal em um título não constitui óbice para o registro de seu protesto. - C) O pagamento de título emitido em moeda estrangeira, fora do Brasil, será efetuado em moeda corrente nacional, cumprindo ao tabelião sua conversão na data de apresentação do documento para protesto. - D) É admissível o protesto de títulos em moeda estrangeira emitidos fora do Brasil, desde que acompanhados de tradução efetuada por tradutor público juramentado. - E) Admite-se o protesto de título emitido em moeda estrangeira, fora do Brasil, desde que registrado em repartição consular. **Gabarito:** D. **Justificativa:** É admissível protestar título em moeda estrangeira emitido fora do Brasil se acompanhado de tradução por tradutor público juramentado, e não registro consular.
 
@@ -920,12 +1002,18 @@ Art. 10. Poderão ser protestados títulos e outros documentos de dívida em moe
 
 **Art. 21 · Lei 9.492**
 
-Art. 21. O protesto será tirado por falta de pagamento, de aceite ou de devolução.
-  - § 1º O protesto por falta de aceite somente poderá ser efetuado antes do vencimento da obrigação e após o decurso do prazo legal para o aceite ou a devolução.
-  - § 2º Após o vencimento, o protesto sempre será efetuado por falta de pagamento, vedada a recusa da lavratura e registro do protesto por motivo não previsto na lei cambial.
-  - § 3º Quando o sacado retirar a letra de câmbio ou a duplicata enviada para aceite e não proceder à devolução dentro do prazo legal, o protesto poderá ser baseado na segunda via da letra de câmbio ou nas indicações da duplicata, que se limitarão a conter os mesmos requisitos lançados pelo sacador ao tempo da emissão da duplicata, vedada a exigência de qualquer formalidade não prevista na Lei que regula a emissão das duplicatas.
-  - § 4º Os devedores, assim compreendidos os emitentes de notas promissórias e cheques, os sacados nas letras de câmbio e duplicatas bem como os indicados pelo apresentante ou credor como responsáveis pelo cumprimento da obrigação, não poderão deixar de figurar no termo lavratura e registro de protesto.
-  - § 5º Não se poderá tirar protesto por falta de pagamento de letra de câmbio contra o sacado não aceitante. (Parágrafo acrescido pela Lei nº 12.767, de 27/12/2012)
+**Art. 21.** O protesto será tirado por falta de pagamento, de aceite ou de devolução.
+
+§ 1º O protesto por falta de aceite somente poderá ser efetuado antes do vencimento da obrigação e após o decurso do prazo legal para o aceite ou a devolução.
+
+§ 2º Após o vencimento, o protesto sempre será efetuado por falta de pagamento, vedada a recusa da lavratura e registro do protesto por motivo não previsto na lei cambial.
+
+§ 3º Quando o sacado retirar a letra de câmbio ou a duplicata enviada para aceite e não proceder à devolução dentro do prazo legal, o protesto poderá ser baseado na segunda via da letra de câmbio ou nas indicações da duplicata, que se limitarão a conter os mesmos requisitos lançados pelo sacador ao tempo da emissão da duplicata, vedada a exigência de qualquer formalidade não prevista na Lei que regula a emissão das duplicatas.
+
+§ 4º Os devedores, assim compreendidos os emitentes de notas promissórias e cheques, os sacados nas letras de câmbio e duplicatas bem como os indicados pelo apresentante ou credor como responsáveis pelo cumprimento da obrigação, não poderão deixar de figurar no termo lavratura e registro de protesto.
+
+§ 5º Não se poderá tirar protesto por falta de pagamento de letra de câmbio contra o sacado não aceitante. (Parágrafo acrescido pela Lei nº 12.767, de 27/12/2012)
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Assinale a opção correta com base nas regras para registro do protesto. - A) Emitida e enviada para aceite uma duplicata, se o sacado a retiver e não a devolver dentro do prazo legal, o protesto não poderá ser baseado nas indicações da duplicata. - B) Apenas o sacado deverá ser apontado como devedor na lavratura do protesto de uma duplicata. - C) É possível a retirada do protesto por falta de pagamento de letra de câmbio contra o sacado não aceitante. - D) O protesto por falta de aceite somente poderá ser efetuado antes do vencimento da obrigação. - E) Admite-se o registro de protesto por falta de devolução de título vencido. **Gabarito:** D. **Justificativa:** O protesto por falta de aceite só pode ser feito antes do vencimento, e não depois dele.
 
@@ -933,13 +1021,20 @@ Art. 21. O protesto será tirado por falta de pagamento, de aceite ou de devolu�
 
 **Art. 26 · Lei 9.492**
 
-Art. 26. O cancelamento do registro do protesto será solicitado diretamente no Tabelionato de Protesto de Títulos, por qualquer interessado, mediante apresentação do documento protestado, cuja cópia ficará arquivada.
-  - § 1º Na impossibidade de apresentação do original do título ou documento de dívida protestado, será exigida a declaração de anuência, com identificação e firma reconhecida, daquele que figurou no registro de protesto como credor, originário ou por endosso translativo.
-  - § 2º Na hipótese de protesto em que tenha figurado apresentante por endosso-mandato, será suficiente a declaração de anuência passada pelo credor endossante.
-  - § 3º O cancelamento do registro do protesto, se fundado em outro motivo que não no pagamento do título ou documento de dívida, será efetivado por determinação judicial, pagos os emolumentos devidos ao Tabelião.
-  - § 4º Quando a extinção da obrigação decorrer de processo judicial, o cancelamento do registro do protesto poderá ser solicitado com a apresentação da certidão expedida pelo Juízo processante, com menção do trânsito em julgado, que substituirá o título ou o documento de dívida protestado.
-  - § 5º O cancelamento do registro do protesto será feito pelo Tabelião titular, por seus Substitutos ou por Escrevente autorizado.
-  - § 6º Quando o protesto lavrado for registrado sob forma de microfilme ou gravação eletrônica, o termo do cancelamento será lançado em documento apartado, que será arquivado juntamente com os documentos que instruíram o pedido, e anotado no índice respectivo.
+**Art. 26.** O cancelamento do registro do protesto será solicitado diretamente no Tabelionato de Protesto de Títulos, por qualquer interessado, mediante apresentação do documento protestado, cuja cópia ficará arquivada.
+
+§ 1º Na impossibidade de apresentação do original do título ou documento de dívida protestado, será exigida a declaração de anuência, com identificação e firma reconhecida, daquele que figurou no registro de protesto como credor, originário ou por endosso translativo.
+
+§ 2º Na hipótese de protesto em que tenha figurado apresentante por endosso-mandato, será suficiente a declaração de anuência passada pelo credor endossante.
+
+§ 3º O cancelamento do registro do protesto, se fundado em outro motivo que não no pagamento do título ou documento de dívida, será efetivado por determinação judicial, pagos os emolumentos devidos ao Tabelião.
+
+§ 4º Quando a extinção da obrigação decorrer de processo judicial, o cancelamento do registro do protesto poderá ser solicitado com a apresentação da certidão expedida pelo Juízo processante, com menção do trânsito em julgado, que substituirá o título ou o documento de dívida protestado.
+
+§ 5º O cancelamento do registro do protesto será feito pelo Tabelião titular, por seus Substitutos ou por Escrevente autorizado.
+
+§ 6º Quando o protesto lavrado for registrado sob forma de microfilme ou gravação eletrônica, o termo do cancelamento será lançado em documento apartado, que será arquivado juntamente com os documentos que instruíram o pedido, e anotado no índice respectivo.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** A respeito da disciplina atinente ao protesto de títulos e outros documentos de dívida, assinale a opção correta, em conformidade com a Lei n.º 9.492/1997. - A) A Lei n.º 9.492/1997 admite que se tire protesto por falta de pagamento de letra de câmbio contra o sacado não aceitante. - B) Títulos e documentos de dívida em moeda estrangeira, emitidos fora do Brasil, não podem ser protestados. - C) A sustação judicial do protesto de determinado título de dívida não impede que este último seja pago, independentemente de autorização judicial nesse sentido. - D) Para fins de cancelamento do registro, no caso de protesto em que tenha figurado apresentante por endosso-mandato, basta a declaração de anuência passada pelo credor endossante. - E) O cancelamento do registro do protesto somente pode ser realizado pelo tabelião titular ou por seus substitutos. **Gabarito:** D. **Justificativa:** Para cancelar protesto com apresentante por endosso-mandato, basta a anuência do credor endossante, e não do mandatário.
 
@@ -947,10 +1042,14 @@ Art. 26. O cancelamento do registro do protesto será solicitado diretamente no 
 
 **Art. 17 · Lei 9.492**
 
-Art. 17. Permanecerão no Tabelionato, à disposição do Juízo respectivo, os títulos ou documentos de dívida cujo protesto for judicialmente sustado.
-  - § 1º O título do documento de dívida cujo protesto tiver sido sustado judicialmente só poderá ser pago, protestado ou retirado com autorização judicial.
-  - § 2º Revogada a ordem de sustação, não há necessidade de se proceder a nova intimação do devedor, sendo a lavratura e o registro do protesto efetivados até o primeiro dia útil subseqüente ao do recebimento da revogação, salvo se a materialização do ato depender de consulta a ser formulada ao apresentante, caso em que o mesmo prazo será contado da data da resposta dada.
-  - § 3º Tomada definitiva a ordem de sustação, o título ou o documento de dívida será encaminhado ao Juízo respectivo, quando não constar determinação expressa a qual das partes o mesmo deverá ser entregue, ou se decorridos trinta dias sem que a parte autorizada tenha comparecido no Tabelionato para retirá-lo.
+**Art. 17.** Permanecerão no Tabelionato, à disposição do Juízo respectivo, os títulos ou documentos de dívida cujo protesto for judicialmente sustado.
+
+§ 1º O título do documento de dívida cujo protesto tiver sido sustado judicialmente só poderá ser pago, protestado ou retirado com autorização judicial.
+
+§ 2º Revogada a ordem de sustação, não há necessidade de se proceder a nova intimação do devedor, sendo a lavratura e o registro do protesto efetivados até o primeiro dia útil subseqüente ao do recebimento da revogação, salvo se a materialização do ato depender de consulta a ser formulada ao apresentante, caso em que o mesmo prazo será contado da data da resposta dada.
+
+§ 3º Tomada definitiva a ordem de sustação, o título ou o documento de dívida será encaminhado ao Juízo respectivo, quando não constar determinação expressa a qual das partes o mesmo deverá ser entregue, ou se decorridos trinta dias sem que a parte autorizada tenha comparecido no Tabelionato para retirá-lo.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Assinale a opção correta acerca da sustação do protesto em conformidade com o disposto na Lei n.º 9.492/1997. - A) A referida sustação pode decorrer de ato do apresentante ou do Poder Judiciário. - B) O título cujo protesto tiver sido sustado judicialmente poderá ser retirado pelo apresentante, independentemente de autorização judicial. - C) Promovida a sustação por decisão do juízo, o título será encaminhado pelo tabelião aos autos do processo em que ocorreu a sustação. - D) O título cujo protesto tiver sido sustado judicialmente poderá ser pago pelo apresentante, independentemente de autorização judicial. - E) Revogada a ordem judicial de sustação, não é necessário proceder a nova intimação do devedor. **Gabarito:** E. **Justificativa:** Revogada a ordem judicial de sustação, o protesto é lavrado sem nova intimação do devedor, e não com nova intimação.
 
@@ -1003,21 +1102,31 @@ A sociedade adquire personalidade jurídica com a inscrição de seus atos const
 
 **Art. 1 · Lei 10.406**
 
-Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
+**Art. 1º** Toda pessoa é capaz de direitos e deveres na ordem civil.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Considerando o regramento geral instituído para o direito de empresa no Brasil, julgue o item a seguir. As disposições do Código Civil relativas ao contrato social não se aplicam às sociedades constituídas por único sócio. **Gabarito:** Errado. **Justificativa:** As regras do contrato social aplicam-se à sociedade unipessoal, no que couber, e não não se aplicam.
 
 **Art. 50 · Lei 10.406**
 
-Art. 50. Em caso de abuso da personalidade jurídica, caracterizado pelo desvio de finalidade ou pela confusão patrimonial, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso.
-  - § 1º Para os fins do disposto neste artigo, desvio de finalidade é a utilização da pessoa jurídica com o propósito de lesar credores e para a prática de atos ilícitos de qualquer natureza.
-  - § 2º Entende-se por confusão patrimonial a ausência de separação de fato entre os patrimônios, caracterizada por:
-  - I - cumprimento repetitivo pela sociedade de obrigações do sócio ou do administrador ou vice-versa;
-  - II - transferência de ativos ou de passivos sem efetivas contraprestações, exceto os de valor proporcionalmente insignificante; e
-  - III - outros atos de descumprimento da autonomia patrimonial.
-  - § 3º O disposto no caput e nos §§ 1º e 2º deste artigo também se aplica à extensão das obrigações de sócios ou de administradores à pessoa jurídica.
-  - § 4º A mera existência de grupo econômico sem a presença dos requisitos de que trata o caput deste artigo não autoriza a desconsideração da personalidade da pessoa jurídica.
-  - § 5º Não constitui desvio de finalidade a mera expansão ou a alteração da finalidade original da atividade econômica específica da pessoa jurídica.
+**Art. 50.** Em caso de abuso da ==personalidade jurídica==, caracterizado pelo desvio de finalidade ou pela confusão patrimonial, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso.
+
+§ 1º Para os fins do disposto neste artigo, desvio de finalidade é a utilização da pessoa jurídica com o propósito de lesar credores e para a prática de atos ilícitos de qualquer natureza.
+
+§ 2º Entende-se por confusão patrimonial a ausência de separação de fato entre os patrimônios, caracterizada por:
+
+I - cumprimento repetitivo pela sociedade de obrigações do sócio ou do administrador ou vice-versa;
+
+II - transferência de ativos ou de passivos sem efetivas contraprestações, exceto os de valor proporcionalmente insignificante; e
+
+III - outros atos de descumprimento da autonomia patrimonial.
+
+§ 3º O disposto no caput e nos §§ 1º e 2º deste artigo também se aplica à extensão das obrigações de sócios ou de administradores à pessoa jurídica.
+
+§ 4º A mera existência de grupo econômico sem a presença dos requisitos de que trata o caput deste artigo não autoriza a desconsideração da personalidade da pessoa jurídica.
+
+§ 5º Não constitui desvio de finalidade a mera expansão ou a alteração da finalidade original da atividade econômica específica da pessoa jurídica.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A desconsideração inversa da personalidade jurídica é um incidente em que - A) ocorre a responsabilização do administrador por dívidas contraídas pelos sócios da empresa. - B) os membros do quadro societário buscam atingir o patrimônio de um dos sócios para satisfazer dívida da empresa. - C) ocorre a responsabilização dos sócios por dívidas contraídas pela empresa em favor de terceiro. - D) o credor busca atingir o patrimônio da empresa para satisfazer dívida contraída por sócio ou administrador. - E) um sócio busca atingir o patrimônio dos demais membros do quadro societário para satisfazer dívida da empresa. **Gabarito:** D. **Justificativa:** Na desconsideração inversa, o credor atinge o patrimônio da sociedade por dívida do sócio ou administrador, e não o patrimônio do sócio por dívida da empresa.
 
@@ -1025,13 +1134,20 @@ Art. 50. Em caso de abuso da personalidade jurídica, caracterizado pelo desvio 
 
 **Art. 17 · LC 123**
 
-Art. 17. Não poderão recolher os impostos e contribuições na forma do Simples Nacional a microempresa ou empresa de pequeno porte: (“Caput” do artigo com redação dada pela Lei Complementar nº 167, de 24/4/2019)
-  - I - que explore atividade de prestação cumulativa e contínua de serviços de assessoria creditícia, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, gerenciamento de ativos (asset management) ou compra de direitos creditórios resultantes de vendas mercantis a prazo ou de prestação de serviços (factoring) ou que execute operações de empréstimo, de financiamento e de desconto de títulos de crédito, exclusivamente com recursos próprios, tendo como contrapartes microempreendedores individuais, microempresas e empresas de pequeno porte, inclusive sob a forma de empresa simples de crédito; (Inciso com redação dada pela Lei Complementar nº 167, de 24/4/2019)
-  - II - cujo titular ou sócio seja domiciliado no exterior; (Inciso com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
-  - III - de cujo capital participe entidade da administração pública, direta ou indireta, federal, estadual ou municipal;
-  - IV - (REVOGADO)
-  - V - que possua débito com o Instituto Nacional do Seguro Social - INSS, ou com as Fazendas Públicas Federal, Estadual ou Municipal, cuja exigibilidade não esteja suspensa;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 17.** Não poderão recolher os impostos e contribuições na forma do ==Simples Nacional== a microempresa ou empresa de pequeno porte: (“Caput” do artigo com redação dada pela Lei Complementar nº 167, de 24/4/2019)
+
+I - que explore atividade de prestação cumulativa e contínua de serviços de assessoria creditícia, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, gerenciamento de ativos (asset management) ou compra de direitos creditórios resultantes de vendas mercantis a prazo ou de prestação de serviços (factoring) ou que execute operações de empréstimo, de financiamento e de desconto de títulos de crédito, exclusivamente com recursos próprios, tendo como contrapartes microempreendedores individuais, microempresas e empresas de pequeno porte, inclusive sob a forma de empresa simples de crédito; (Inciso com redação dada pela Lei Complementar nº 167, de 24/4/2019)
+
+II - cujo titular ou sócio seja domiciliado no exterior; (Inciso com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+III - de cujo capital participe entidade da administração pública, direta ou indireta, federal, estadual ou municipal;
+
+IV - (REVOGADO)
+
+V - que possua débito com o Instituto Nacional do Seguro Social - INSS, ou com as Fazendas Públicas Federal, Estadual ou Municipal, cuja exigibilidade não esteja suspensa;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** À luz do disposto na Lei Complementar n.º 123/2006 e em suas alterações, assinale a opção correta. - A) Para efeito de determinação da alíquota nominal para fins de cálculo do valor devido mensalmente pela microempresa ou empresa de pequeno porte optante pelo Simples Nacional, o sujeito passivo deve utilizar a receita bruta acumulada nos 24 meses anteriores ao do período de apuração. - B) Não poderá recolher os impostos e as contribuições na forma do Simples Nacional a empresa de pequeno porte que preste serviço de transporte intermunicipal e interestadual de passageiros, independentemente da modalidade do transporte. - C) Não poderá recolher os impostos e as contribuições na forma do Simples Nacional a microempresa ou a empresa de pequeno porte cujo titular ou sócio seja domiciliado no exterior. - D) Não poderá recolher os impostos e as contribuições na forma do Simples Nacional a micro **Gabarito:** C. **Justificativa:** Veda o Simples Nacional a ME ou EPP com sócio domiciliado no exterior, e não a que apura a alíquota pela receita de 24 meses.
 
@@ -1039,7 +1155,8 @@ Art. 17. Não poderão recolher os impostos e contribuições na forma do Simple
 
 **Art. 985 · Lei 10.406**
 
-Art. 985. A sociedade adquire personalidade jurídica com a inscrição, no registro próprio e na forma da lei, dos seus atos constitutivos (arts. 45 e 1.150).
+**Art. 985.** A sociedade adquire ==personalidade jurídica== com a inscrição, no registro próprio e na forma da lei, dos seus atos constitutivos (arts. 45 e 1.150).
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Com base nas disposições do Código Civil acerca das sociedades, assinale a opção correta. - A) A sociedade adquire personalidade jurídica com a inscrição, no registro próprio e na forma da lei, dos seus atos constitutivos. - B) Independentemente de seu objeto, a cooperativa é considerada sociedade empresária e a sociedade por ações, considerada simples. - C) Considera-se empresária a sociedade cujo objeto seja o exercício de atividade própria de empresário sujeito a registro, não podendo a atividade se restringir à realização de apenas um negócio determinado. - D) A sociedade cujo objeto seja o exercício de atividade própria de empresário rural, uma vez inscrita no registro público de empresas mercantis de sua sede, fica equiparada, para todos os efeitos, à sociedade simples. - E) Celebram contrato de sociedade as pessoas que reciprocamente se obrigam a contribuir exclusivamente com bens **Gabarito:** A. **Justificativa:** A sociedade adquire personalidade jurídica com a inscrição dos atos constitutivos no registro próprio, e não com a simples assinatura do contrato.
 
@@ -1047,8 +1164,10 @@ Art. 985. A sociedade adquire personalidade jurídica com a inscrição, no regi
 
 **Art. 982 · Lei 10.406**
 
-Art. 982. Salvo as exceções expressas, considera-se empresária a sociedade que tem por objeto o exercício de atividade própria de empresário sujeito a registro (art. 967); e, simples, as demais.
-  - Parágrafo único. Independentemente de seu objeto, considera-se empresária a sociedade por ações; e, simples, a cooperativa.
+**Art. 982.** Salvo as exceções expressas, considera-se empresária a sociedade que tem por objeto o exercício de atividade própria de empresário sujeito a registro (art. 967); e, simples, as demais.
+
+Parágrafo único. Independentemente de seu objeto, considera-se empresária a sociedade por ações; e, simples, a cooperativa.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Tendo por base o que dispõem o Código Civil e o Estatuto da Criança e do Adolescente, julgue o item a seguir. Independentemente de seu objeto, a sociedade por ações é considerada uma sociedade empresária. **Gabarito:** Certo. **Justificativa:** Sociedade por ações é sempre empresária, qualquer que seja o objeto.
 
@@ -1056,7 +1175,8 @@ Art. 982. Salvo as exceções expressas, considera-se empresária a sociedade qu
 
 **Art. 986 · Lei 10.406**
 
-Art. 986. Enquanto não inscritos os atos constitutivos, reger-se-á a sociedade, exceto por ações em organização, pelo disposto neste Capítulo, observadas, subsidiariamente e no que com ele forem compatíveis, as normas da sociedade simples.
+**Art. 986.** Enquanto não inscritos os atos constitutivos, reger-se-á a sociedade, exceto por ações em organização, pelo disposto neste Capítulo, observadas, subsidiariamente e no que com ele forem compatíveis, as normas da sociedade simples.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** No que concerne às sociedades personificadas e não personificadas, julgue os itens a seguir. As sociedades não personificadas são aquelas que não possuem personalidade jurídica em razão de não terem sido registradas em junta comercial ou cartório de registro de pessoas jurídicas, a exemplo da sociedade em conta de participação e da sociedade em nome coletivo. **Gabarito:** Errado. **Justificativa:** Sociedade em nome coletivo é personificada; as não personificadas são a em comum e a em conta de participação, e não a em nome coletivo.
 
@@ -1116,7 +1236,8 @@ A sociedade em comum é não personificada: seus bens e dívidas formam patrimô
 
 **Art. 1 · Lei 10.406**
 
-Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
+**Art. 1º** Toda pessoa é capaz de direitos e deveres na ordem civil.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** As sociedades em nome coletivo têm por característica - A) a constituição por meio de estatuto social. - B) a participação do sócio nos lucros e nas perdas da sociedade. - C) a limitação da responsabilidade dos sócios à integralização das cotas. - D) a participação de pessoas físicas ou jurídicas no quadro societário. - E) a ausência de responsabilidade do sócio por dívidas sociais contraídas anteriormente à sua admissão. **Gabarito:** B. **Justificativa:** Na sociedade em nome coletivo, o sócio participa dos lucros e das perdas da sociedade, com responsabilidade solidária e ilimitada, e não responsabilidade limitada às cotas.
 
@@ -1126,8 +1247,10 @@ Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
 
 **Art. 991 · Lei 10.406**
 
-Art. 991. Na sociedade em conta de participação, a atividade constitutiva do objeto social é exercida unicamente pelo sócio ostensivo, em seu nome individual e sob sua própria e exclusiva responsabilidade, participando os demais dos resultados correspondentes.
-  - Parágrafo único. Obriga-se perante terceiro tão-somente o sócio ostensivo; e, exclusivamente perante este, o sócio participante, nos termos do contrato social.
+**Art. 991.** Na sociedade em conta de participação, a atividade constitutiva do objeto social é exercida unicamente pelo ==sócio ostensivo==, em seu nome individual e sob sua própria e exclusiva responsabilidade, participando os demais dos resultados correspondentes.
+
+Parágrafo único. Obriga-se perante terceiro tão-somente o ==sócio ostensivo==; e, exclusivamente perante este, o sócio participante, nos termos do contrato social.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Considerando o que disciplina o Código Civil acerca das sociedades, julgue o item a seguir. No que diz respeito à reponsabilidade perante terceiros em sociedade em conta de participação, obriga-se tão somente o sócio ostensivo, e, exclusivamente perante este, o sócio participante, nos termos do contrato social. **Gabarito:** Certo. **Justificativa:** Perante terceiros obriga-se só o sócio ostensivo; o participante responde exclusivamente perante ele, nos termos do contrato.
 
@@ -1137,19 +1260,22 @@ Art. 991. Na sociedade em conta de participação, a atividade constitutiva do o
 
 **Art. 990 · Lei 10.406**
 
-Art. 990. Todos os sócios respondem solidária e ilimitadamente pelas obrigações sociais, excluído do benefício de ordem, previsto no art. 1.024, aquele que contratou pela sociedade.
+**Art. 990.** Todos os sócios respondem ==solidária e ilimitadamente== pelas obrigações sociais, excluído do ==benefício de ordem==, previsto no art. 1.024, aquele que contratou pela sociedade.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Os fundadores de determinada sociedade constituída por instrumento público, com objeto lícito e sócios capazes, retardaram deliberadamente a inscrição dos atos constitutivos por 120 dias, período durante o qual celebraram contratos em nome da sociedade. Após o registro, um dos credores contratantes pretende executar diretamente o patrimônio pessoal dos sócios que assinaram os contratos, alegando que o benefício de ordem não se aplica aos representantes da sociedade irregular. Tendo como referência esse caso hipotético, julgue o item, relativos ao regime jurídico das sociedades. Todos os sócios respondem ilimitadamente e solidariamente pelas obrigações contraídas no período de irregularidade, com exclusão do benefício de ordem. **Gabarito:** Errado. **Justificativa:** Na sociedade em comum todos respondem solidária e ilimitadamente, mas o benefício de ordem é excluído só de quem contratou pela sociedade, e não de todos os sócios.
 
 **Art. 986 · Lei 10.406**
 
-Art. 986. Enquanto não inscritos os atos constitutivos, reger-se-á a sociedade, exceto por ações em organização, pelo disposto neste Capítulo, observadas, subsidiariamente e no que com ele forem compatíveis, as normas da sociedade simples.
+**Art. 986.** Enquanto não inscritos os atos constitutivos, reger-se-á a sociedade, exceto por ações em organização, pelo disposto neste Capítulo, observadas, subsidiariamente e no que com ele forem compatíveis, as normas da sociedade simples.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Antenor e Januário decidiram iniciar um negócio juntos e, para tanto, formalizaram o ato constitutivo da empresa GAMA, tendo iniciado a atividade econômica de forma organizada, com o objetivo de lucro, mas não levaram o ato constitutivo a registro na junta comercial, embora a empresa esteja funcionando há mais de 10 anos. Com base na situação hipotética precedente, julgue o item seguinte. A empresa GAMA é uma sociedade em comum, dotada de personalidade jurídica, do tipo irregular, e os sócios respondem ilimitada e solidariamente pelas obrigações da sociedade, excluído do benefício de ordem aquele que contratou pela sociedade. **Gabarito:** Errado. **Justificativa:** Sociedade em comum é não personificada, e não dotada de personalidade jurídica; sócios respondem solidária e ilimitadamente.
 
 **Art. 988 · Lei 10.406**
 
-Art. 988. Os bens e dívidas sociais constituem patrimônio especial, do qual os sócios são titulares em comum.
+**Art. 988.** Os bens e dívidas sociais constituem patrimônio especial, do qual os sócios são titulares em comum.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Julgue o item a seguir, relativo às sociedades empresárias e à falência. Os bens de uma sociedade não personificada constituem patrimônio especial, do qual os sócios são titulares em comum. **Gabarito:** Certo. **Justificativa:** Bens e dívidas da sociedade não personificada formam patrimônio especial, de que os sócios são titulares em comum.
 
@@ -1157,17 +1283,23 @@ Art. 988. Os bens e dívidas sociais constituem patrimônio especial, do qual os
 
 **Art. 993 · Lei 10.406**
 
-Art. 993. O contrato social produz efeito somente entre os sócios, e a eventual inscrição de seu instrumento em qualquer registro não confere personalidade jurídica à sociedade.
-  - Parágrafo único. Sem prejuízo do direito de fiscalizar a gestão dos negócios sociais, o sócio participante não pode tomar parte nas relações do sócio ostensivo com terceiros, sob pena de responder solidariamente com este pelas obrigações em que intervier.
+**Art. 993.** O contrato social produz efeito somente entre os sócios, e a eventual inscrição de seu instrumento em qualquer registro não confere personalidade jurídica à sociedade.
+
+Parágrafo único. Sem prejuízo do direito de fiscalizar a gestão dos negócios sociais, o sócio participante não pode tomar parte nas relações do ==sócio ostensivo== com ==terceiros==, sob pena de responder solidariamente com este pelas obrigações em que intervier.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Com base nos institutos jurídicos que regem a atividade do empresário e das sociedades empresárias, julgue o item a seguir. O sócio oculto não poderá ser responsabilizado, inclusive perante terceiros, ainda que se beneficie das atividades da empresa, uma vez que não é formalmente registrado no ato constitutivo. **Gabarito:** Errado. **Justificativa:** Sócio oculto que participa das relações com terceiros responde solidariamente pelas obrigações, e não fica isento por não constar do registro.
 
 **Art. 994 · Lei 10.406**
 
-Art. 994. A contribuição do sócio participante constitui, com a do sócio ostensivo, patrimônio especial, objeto da conta de participação relativa aos negócios sociais.
-  - § 1º A especialização patrimonial somente produz efeitos em relação aos sócios.
-  - § 2º A falência do sócio ostensivo acarreta a dissolução da sociedade e a liquidação da respectiva conta, cujo saldo constituirá crédito quirografário.
-  - § 3º Falindo o sócio participante, o contrato social fica sujeito às normas que regulam os efeitos da falência nos contratos bilaterais do falido.
+**Art. 994.** A contribuição do sócio participante constitui, com a do ==sócio ostensivo==, patrimônio especial, objeto da conta de participação relativa aos negócios sociais.
+
+§ 1º A especialização patrimonial somente produz efeitos em relação aos sócios.
+
+§ 2º A falência do ==sócio ostensivo== acarreta a dissolução da sociedade e a liquidação da respectiva conta, cujo saldo constituirá crédito quirografário.
+
+§ 3º Falindo o sócio participante, o contrato social fica sujeito às normas que regulam os efeitos da falência nos contratos bilaterais do falido.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Assinale a opção correta em relação aos tipos societários. - A) Nas sociedades em comandita simples, os comanditados são responsáveis somente pelo valor de sua quota. - B) As sociedades simples são marcadas pelo menor formalismo, razão por que o sócio pode ser substituído no exercício das suas funções sem o consentimento dos demais sócios. - C) Em se tratando de sociedades em conta de participação, a falência do sócio ostensivo acarreta a dissolução da sociedade. - D) As sociedades em nome coletivo podem ser constituídas por pessoas físicas ou jurídicas. **Gabarito:** C. **Justificativa:** A falência do sócio ostensivo dissolve a sociedade em conta de participação, e não mera sujeição do contrato à falência.
 
@@ -1230,7 +1362,8 @@ A sociedade limitada tem o capital dividido em quotas. Pode ser pluripessoal ou 
 
 **Art. 1 · Lei 10.406**
 
-Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
+**Art. 1º** Toda pessoa é capaz de direitos e deveres na ordem civil.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A sociedade empresária cujo capital é dividido em quotas, de modo que os sócios respondem de forma restrita à fração de sua titularidade e solidariamente pela integralização do capital, denomina-se - A) sociedade em comandita por ações. - B) sociedade anônima. - C) sociedade limitada. - D) sociedade em nome coletivo. - E) sociedade cooperativa. **Gabarito:** C. **Justificativa:** Sociedade limitada tem capital dividido em quotas, e os sócios respondem solidariamente pela integralização do capital, e não só a sociedade anônima.
 
@@ -1296,11 +1429,16 @@ Na sociedade anônima ou companhia (Art. 1º, Lei 6.404), o capital é dividido 
 
 **Art. 4 · Lei 6.404**
 
-Art. 4º Para os efeitos desta Lei, a companhia é aberta ou fechada conforme os valores mobiliários de sua emissão estejam ou não admitidos à negociação no mercado de valores mobiliários. (“Caput” do artigo com redação dada pela Lei nº 10.303, de 31/10/2001)
-  - § 1º Somente os valores mobiliários de emissão de companhia registrada na Comissão de Valores Mobiliários podem ser negociados no mercado de valores mobiliários. (Parágrafo único transformado em § 1º e com nova redação dada pela Lei nº 10.303, de 31/10/2001)
-  - § 2º Nenhuma distribuição pública de valores mobiliários será efetivada no mercado sem prévio registro na Comissão de Valores Mobiliários. (Parágrafo acrescido pela Lei nº 10.303, de 31/10/2001)
-  - § 3º A Comissão de Valores Mobiliários poderá classificar as companhias abertas em categorias, segundo as espécies e classes dos valores mobiliários por ela emitidos negociados no mercado, e especificará as normas sobre companhias abertas aplicáveis a cada categoria. (Parágrafo acrescido pela Lei nº 10.303, de 31/10/2001)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 4º** Para os efeitos desta Lei, a ==companhia== é aberta ou fechada conforme os ==valores mobiliários== de sua emissão estejam ou não admitidos à negociação no mercado de ==valores mobiliários==. (“Caput” do artigo com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+§ 1º Somente os ==valores mobiliários== de emissão de ==companhia== registrada na Comissão de ==Valores Mobiliários== podem ser negociados no mercado de ==valores mobiliários==. (Parágrafo único transformado em § 1º e com nova redação dada pela Lei nº 10.303, de 31/10/2001)
+
+§ 2º Nenhuma distribuição pública de ==valores mobiliários== será efetivada no mercado sem prévio registro na Comissão de ==Valores Mobiliários==. (Parágrafo acrescido pela Lei nº 10.303, de 31/10/2001)
+
+§ 3º A Comissão de ==Valores Mobiliários== poderá classificar as companhias abertas em categorias, segundo as espécies e classes dos ==valores mobiliários== por ela emitidos negociados no mercado, e especificará as normas sobre companhias abertas aplicáveis a cada categoria. (Parágrafo acrescido pela Lei nº 10.303, de 31/10/2001)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Com base nas disposições aplicáveis aos tipos empresariais previstos no Código Civil e na Lei n.º 6.404/1976, julgue o item que se segue. A companhia é classificada como aberta ou fechada de acordo com as classes dos valores mobiliários por ela emitidos e negociados no mercado. **Gabarito:** Errado. **Justificativa:** A classificação em aberta ou fechada depende da admissão dos valores mobiliários à negociação no mercado, e não das classes de valores emitidos.
 
@@ -1310,17 +1448,28 @@ Art. 4º Para os efeitos desta Lei, a companhia é aberta ou fechada conforme os
 
 **Art. 122 · Lei 6.404**
 
-Art. 122. Compete privativamente à assembleia geral: (“Caput” do artigo com redação dada pela Lei nº 12.431, de 24/6/2011)
-  - I - reformar o estatuto social; (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
-  - II - eleger ou destituir, a qualquer tempo, os administradores e fiscais da companhia, ressalvado o disposto no número II do artigo 142; (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
-  - III - tomar, anualmente, as contas dos administradores, e deliberar sobre as demonstrações financeiras por eles apresentadas; (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
-  - IV - autorizar a emissão de debêntures, ressalvado o disposto nos §§ 1º, 2º e 4º do art. 59; (Inciso com redação dada pela Lei nº 12.431, de 24/6/2011)
-  - V - suspender o exercício dos direitos do acionista (artigo 120); (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
-  - VI - deliberar sobre a avaliação de bens com que o acionista concorrer para a formação do capital social; (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
-  - VII - autorizar a emissão de partes beneficiárias; (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
-  - VIII - deliberar sobre transformação, fusão, incorporação e cisão da companhia, sua dissolução e liquidação, eleger e destituir liquidantes e julgar as suas contas (Inciso com redação dada pela Medida Provisória nº 1.040, de 29/3/2021, convertida na Lei nº 14.195, de 26/8/2021)
-  - IX - autorizar os administradores a confessar falência e a pedir recuperação judicial; e (Inciso com redação dada pela Medida Provisória nº 1.040, de 29/3/2021, convertida na Lei nº 14.195, de 26/8/2021)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 122.** Compete privativamente à assembleia geral: (“Caput” do artigo com redação dada pela Lei nº 12.431, de 24/6/2011)
+
+I - reformar o estatuto social; (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+II - eleger ou destituir, a qualquer tempo, os administradores e fiscais da ==companhia==, ressalvado o disposto no número II do artigo 142; (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+III - tomar, anualmente, as contas dos administradores, e deliberar sobre as demonstrações financeiras por eles apresentadas; (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+IV - autorizar a emissão de debêntures, ressalvado o disposto nos §§ 1º, 2º e 4º do art. 59; (Inciso com redação dada pela Lei nº 12.431, de 24/6/2011)
+
+V - suspender o exercício dos direitos do acionista (artigo 120); (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+VI - deliberar sobre a avaliação de bens com que o acionista concorrer para a formação do ==capital social==; (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+VII - autorizar a emissão de partes beneficiárias; (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+VIII - deliberar sobre transformação, fusão, incorporação e cisão da ==companhia==, sua dissolução e liquidação, eleger e destituir liquidantes e julgar as suas contas (Inciso com redação dada pela Medida Provisória nº 1.040, de 29/3/2021, convertida na Lei nº 14.195, de 26/8/2021)
+
+IX - autorizar os administradores a confessar falência e a pedir recuperação judicial; e (Inciso com redação dada pela Medida Provisória nº 1.040, de 29/3/2021, convertida na Lei nº 14.195, de 26/8/2021)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** De acordo com a Lei n.º 6.404/1976 (Lei das Sociedades por Ações), julgue o item a seguir. A assembleia-geral é o órgão competente para decidir todos os negócios relativos ao objeto da companhia, bem como para eleger e destituir administradores, nos casos previstos em lei. **Gabarito:** Certo. **Justificativa:** A assembleia-geral decide os negócios relativos ao objeto da companhia e elege e destitui administradores.
 
@@ -1328,18 +1477,30 @@ Art. 122. Compete privativamente à assembleia geral: (“Caput” do artigo com
 
 **Art. 25 · LC 101**
 
-Art. 25. Para efeito desta Lei Complementar, entende-se por transferência voluntária a entrega de recursos correntes ou de capital a outro ente da Federação, a título de cooperação, auxílio ou assistência financeira, que não decorra de determinação constitucional, legal ou os destinados ao Sistema Único de Saúde.
-  - § 1º São exigências para a realização de transferência voluntária, além das estabelecidas na lei de diretrizes orçamentárias:
-  - I - existência de dotação específica;
-  - II - (VETADO)
-  - III - observância do disposto no inciso X do art. 167 da Constituição;
-  - IV - comprovação, por parte do beneficiário, de:
-  - a) que se acha em dia quanto ao pagamento de tributos, empréstimos e financiamentos devidos ao ente transferidor, bem como quanto à prestação de contas de recursos anteriormente dele recebidos;
-  - b) cumprimento dos limites constitucionais relativos à educação e à saúde;
-  - c) observância dos limites das dívidas consolidada e mobiliária, de operações de crédito, inclusive por antecipação de receita, de inscrição em Restos a Pagar e de despesa total com pessoal;
-  - d) previsão orçamentária de contrapartida.
-  - § 2º É vedada a utilização de recursos transferidos em finalidade diversa da pactuada.
-  - § 3º Para fins da aplicação das sanções de suspensão de transferências voluntárias constantes desta Lei Complementar, excetuam-se aquelas relativas a ações de educação, saúde e assistência social.
+**Art. 25.** Para efeito desta Lei Complementar, entende-se por transferência voluntária a entrega de recursos correntes ou de capital a outro ente da Federação, a título de cooperação, auxílio ou assistência financeira, que não decorra de determinação constitucional, legal ou os destinados ao Sistema Único de Saúde.
+
+§ 1º São exigências para a realização de transferência voluntária, além das estabelecidas na lei de diretrizes orçamentárias:
+
+I - existência de dotação específica;
+
+II - (VETADO)
+
+III - observância do disposto no inciso X do art. 167 da Constituição;
+
+IV - comprovação, por parte do beneficiário, de:
+
+a) que se acha em dia quanto ao pagamento de tributos, empréstimos e financiamentos devidos ao ente transferidor, bem como quanto à prestação de contas de recursos anteriormente dele recebidos;
+
+b) cumprimento dos limites constitucionais relativos à educação e à saúde;
+
+c) observância dos limites das dívidas consolidada e mobiliária, de operações de crédito, inclusive por antecipação de receita, de inscrição em Restos a Pagar e de despesa total com pessoal;
+
+d) previsão orçamentária de contrapartida.
+
+§ 2º É vedada a utilização de recursos transferidos em finalidade diversa da pactuada.
+
+§ 3º Para fins da aplicação das sanções de suspensão de transferências voluntárias constantes desta Lei Complementar, excetuam-se aquelas relativas a ==ações== de educação, saúde e assistência social.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A suspensão de transferências voluntárias da União para os Estados infratores de regras de limites fiscais não atinge os recursos destinados a ações de saúde, educação e assistência social. **Gabarito:** Certo. **Justificativa:** A suspensão de transferências voluntárias como sanção poupa saúde, educação e assistência social.
 
@@ -1349,7 +1510,8 @@ Art. 25. Para efeito desta Lei Complementar, entende-se por transferência volun
 
 **Art. 1 · Lei 6.404**
 
-Art. 1º A companhia ou sociedade anônima terá o capital dividido em ações, e a responsabilidade dos sócios ou acionistas será limitada ao preço de emissão das ações subscritas ou adquiridas.
+**Art. 1º** A ==companhia== ou ==sociedade anônima== terá o capital dividido em ==ações==, e a responsabilidade dos sócios ou acionistas será limitada ao ==preço de emissão== das ==ações== subscritas ou adquiridas.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Com base nas disposições da Lei n.º 6.404/1976, julgue o item a seguir. Para os fins da citada lei, entendem-se por sociedade anônima as companhias listadas na bolsa de valores brasileira, que integra a B3. **Gabarito:** Errado. **Justificativa:** Sociedade anônima é sinônimo de companhia, aberta ou fechada, e não apenas as listadas em bolsa.
 
@@ -1359,12 +1521,18 @@ Art. 1º A companhia ou sociedade anônima terá o capital dividido em ações, 
 
 **Art. 16 · Lei 6.404**
 
-Art. 16. As ações ordinárias de companhia fechada poderão ser de classes diversas, em função de:
-  - I - conversibilidade em ações preferenciais; (Inciso com redação dada pela Lei nº 9.457, de 5/5/1997)
-  - II - exigência de nacionalidade brasileira do acionista; ou (Inciso com redação dada pela Lei nº 9.457, de 5/5/1997)
-  - III - direito de voto em separado para o preenchimento de determinados cargos de órgãos administrativos. (Inciso com redação dada pela Lei nº 9.457, de 5/5/1997)
-  - IV - atribuição de voto plural a uma ou mais classes de ações, observados o limite e as condições dispostos no art. 110-A desta Lei. (Inciso acrescido pela Lei nº 14.195, de 26/8/2021)
-  - Parágrafo único. A alteração do estatuto na parte em que regula a diversidade de classes, se não for expressamente prevista e regulada, requererá a concordância de todos os titulares das ações atingidas. (Parágrafo único com redação dada pela Lei nº 14.195, de 26/8/2021)
+**Art. 16.** As ==ações== ordinárias de ==companhia== fechada poderão ser de classes diversas, em função de:
+
+I - conversibilidade em ==ações== preferenciais; (Inciso com redação dada pela Lei nº 9.457, de 5/5/1997)
+
+II - exigência de nacionalidade brasileira do acionista; ou (Inciso com redação dada pela Lei nº 9.457, de 5/5/1997)
+
+III - direito de voto em separado para o preenchimento de determinados cargos de órgãos administrativos. (Inciso com redação dada pela Lei nº 9.457, de 5/5/1997)
+
+IV - atribuição de voto plural a uma ou mais classes de ==ações==, observados o limite e as condições dispostos no art. 110-A desta Lei. (Inciso acrescido pela Lei nº 14.195, de 26/8/2021)
+
+Parágrafo único. A alteração do estatuto na parte em que regula a diversidade de classes, se não for expressamente prevista e regulada, requererá a concordância de todos os titulares das ==ações== atingidas. (Parágrafo único com redação dada pela Lei nº 14.195, de 26/8/2021)
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A respeito das espécies e classes de ações, de acordo com a Lei n.º 6.404/1976, é correto afirmar que - A) o estatuto poderá restringir o direito, em relação às ações preferenciais, de participação nos aumentos de capital decorrentes da capitalização de reservas. - B) estas se classificam em ordinárias, preferenciais ou nominativas, conforme a natureza dos direitos ou vantagens que confiram a seus titulares. - C) as ações ordinárias de companhia fechada poderão ser de classes diversas no caso de conversibilidade em ações preferenciais. - D) as vantagens de ações ordinárias podem consistir em prioridade na distribuição de dividendo, fixo ou mínimo. - E) a companhia aberta poderá manter mais de uma classe de ações ordinárias, ressalvada a adoção do voto plural. **Gabarito:** C. **Justificativa:** Ações ordinárias de companhia fechada podem ter classes diversas, como no caso de conversibilidade em preferenciais, e não na aberta sem ressalva.
 
@@ -1374,11 +1542,16 @@ Art. 16. As ações ordinárias de companhia fechada poderão ser de classes div
 
 **Art. 46 · Lei 6.404**
 
-Art. 46. A companhia pode criar, a qualquer tempo, títulos negociáveis, sem valor nominal e estranhos ao capital social, denominados "partes beneficiárias".
-  - § 1º As partes beneficiárias conferirão aos seus titulares direito de crédito eventual contra a companhia, consistente na participação nos lucros anuais (artigo 190).
-  - § 2º A participação atribuída às partes beneficiárias, inclusive para formação de reserva para resgate, se houver, não ultrapassará 0,1 (um décimo) dos lucros.
-  - § 3º É vedado conferir às partes beneficiárias qualquer direito privativo de acionista, salvo o de fiscalizar, nos termos desta Lei, os atos dos administradores.
-  - § 4º É proibida a criação de mais de uma classe ou série de partes beneficiárias.
+**Art. 46.** A ==companhia== pode criar, a qualquer tempo, títulos negociáveis, sem valor nominal e estranhos ao ==capital social==, denominados "partes beneficiárias".
+
+§ 1º As partes beneficiárias conferirão aos seus titulares direito de crédito eventual contra a ==companhia==, consistente na participação nos lucros anuais (artigo 190).
+
+§ 2º A participação atribuída às partes beneficiárias, inclusive para formação de reserva para resgate, se houver, não ultrapassará 0,1 (um décimo) dos lucros.
+
+§ 3º É vedado conferir às partes beneficiárias qualquer direito privativo de acionista, salvo o de fiscalizar, nos termos desta Lei, os atos dos administradores.
+
+§ 4º É proibida a criação de mais de uma classe ou série de partes beneficiárias.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** No que se refere à Lei n.º 6.404/1976 e legislação complementar, julgue o item a seguir. Partes beneficiárias são títulos, de classe ou série única, emitidos por uma companhia, sem valor nominal e estranhos a seu capital social. **Gabarito:** Certo. **Justificativa:** Partes beneficiárias são títulos negociáveis, sem valor nominal e estranhos ao capital social.
 
@@ -1386,14 +1559,22 @@ Art. 46. A companhia pode criar, a qualquer tempo, títulos negociáveis, sem va
 
 **Art. 17 · Lei 6.404**
 
-Art. 17. As preferências ou vantagens das ações preferenciais podem consistir: (“Caput” do artigo com redação dada pela Lei nº 10.303, de 31/10/2001)
-  - I - em prioridade na distribuição de dividendo, fixo ou mínimo; (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
-  - II - em prioridade no reembolso do capital, com prêmio ou sem ele; ou (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
-  - III - na acumulação das preferências e vantagens de que tratam os incisos I e II. (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
-  - § 1º Independentemente do direito de receber ou não o valor de reembolso do capital com prêmio ou sem ele, as ações preferenciais sem direito de voto ou com restrição ao exercício deste direito, somente serão admitidas à negociação no mercado de valores mobiliários se a elas for atribuída pelo menos uma das seguintes preferências ou vantagens: (“Caput” do parágrafo com redação dada pela Lei nº 10.303, de 31/10/2001)
-  - I - direito de participar do dividendo a ser distribuído, correspondente a, pelo menos, 25% (vinte e cinco por cento) do lucro líquido do exercício, calculado na forma do art. 202, de acordo com o seguinte critério: (“Caput” do inciso acrescido pela Lei nº 10.303, de 31/10/2001)
-  - a) prioridade no recebimento dos dividendos mencionados neste inciso correspondente a, no mínimo, 3% (três por cento) do valor do patrimônio líquido da ação; e (Alínea acrescida pela Lei nº 10.303, de 31/10/2001)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 17.** As preferências ou vantagens das ==ações== preferenciais podem consistir: (“Caput” do artigo com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+I - em prioridade na distribuição de dividendo, fixo ou mínimo; (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+II - em prioridade no reembolso do capital, com prêmio ou sem ele; ou (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+III - na acumulação das preferências e vantagens de que tratam os incisos I e II. (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+§ 1º Independentemente do direito de receber ou não o valor de reembolso do capital com prêmio ou sem ele, as ==ações== preferenciais sem direito de voto ou com restrição ao exercício deste direito, somente serão admitidas à negociação no mercado de ==valores mobiliários== se a elas for atribuída pelo menos uma das seguintes preferências ou vantagens: (“Caput” do parágrafo com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+I - direito de participar do dividendo a ser distribuído, correspondente a, pelo menos, 25% (vinte e cinco por cento) do lucro líquido do exercício, calculado na forma do art. 202, de acordo com o seguinte critério: (“Caput” do inciso acrescido pela Lei nº 10.303, de 31/10/2001)
+
+a) prioridade no recebimento dos dividendos mencionados neste inciso correspondente a, no mínimo, 3% (três por cento) do valor do patrimônio líquido da ação; e (Alínea acrescida pela Lei nº 10.303, de 31/10/2001)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** De acordo com a Lei n.º 6.404/1976 (Lei das Sociedades por Ações), julgue o item a seguir. As ações ordinárias conferem aos seus titulares prioridade no recebimento de dividendos em relação às ações preferenciais. **Gabarito:** Errado. **Justificativa:** A prioridade no recebimento de dividendos é vantagem das ações preferenciais, e não das ordinárias.
 
@@ -1401,12 +1582,18 @@ Art. 17. As preferências ou vantagens das ações preferenciais podem consistir
 
 **Art. 243 · Lei 6.404**
 
-Art. 243. O relatório anual da administração deve relacionar os investimentos da companhia em sociedades coligadas e controladas e mencionar as modificações ocorridas durante o exercício.
-  - § 1º São coligadas as sociedades nas quais a investidora tenha influência significativa. (Parágrafo com redação dada pela Lei nº 11.941, de 27/5/2009)
-  - § 2º Considera-se controlada a sociedade na qual a controladora, diretamente ou através de outras controladas, é titular de direitos de sócio que lhe assegurem, de modo permanente, preponderância nas deliberações sociais e o poder de eleger a maioria dos administradores.
-  - § 3º A companhia aberta divulgará as informações adicionais, sobre coligadas e controladas, que forem exigidas pela Comissão de Valores Mobiliários.
-  - § 4º Considera-se que há influência significativa quando a investidora detém ou exerce o poder de participar nas decisões das políticas financeira ou operacional da investida, sem controlá-la. (Parágrafo acrescido pela Medida Provisória nº 449, de 3/12/2008, convertida na Lei nº 11.941, de 27/5/2009)
-  - § 5º É presumida influência significativa quando a investidora for titular de 20% (vinte por cento) ou mais dos votos conferidos pelo capital da investida, sem controlá-la. (Parágrafo acrescido pela Medida Provisória nº 449, de 3/12/2008, convertida na Lei nº 11.941, de 27/5/2009, com redação dada pela Lei nº 14.195, de 26/8/2021)
+**Art. 243.** O relatório anual da administração deve relacionar os investimentos da ==companhia== em sociedades coligadas e controladas e mencionar as modificações ocorridas durante o exercício.
+
+§ 1º São coligadas as sociedades nas quais a investidora tenha influência significativa. (Parágrafo com redação dada pela Lei nº 11.941, de 27/5/2009)
+
+§ 2º Considera-se controlada a sociedade na qual a controladora, diretamente ou através de outras controladas, é titular de direitos de sócio que lhe assegurem, de modo permanente, preponderância nas deliberações sociais e o poder de eleger a maioria dos administradores.
+
+§ 3º A ==companhia== aberta divulgará as informações adicionais, sobre coligadas e controladas, que forem exigidas pela Comissão de ==Valores Mobiliários==.
+
+§ 4º Considera-se que há influência significativa quando a investidora detém ou exerce o poder de participar nas decisões das políticas financeira ou operacional da investida, sem controlá-la. (Parágrafo acrescido pela Medida Provisória nº 449, de 3/12/2008, convertida na Lei nº 11.941, de 27/5/2009)
+
+§ 5º É presumida influência significativa quando a investidora for titular de 20% (vinte por cento) ou mais dos votos conferidos pelo capital da investida, sem controlá-la. (Parágrafo acrescido pela Medida Provisória nº 449, de 3/12/2008, convertida na Lei nº 11.941, de 27/5/2009, com redação dada pela Lei nº 14.195, de 26/8/2021)
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Em relação às sociedades coligadas, considera-se que há influência significativa quando - A) a controladora for titular de mais de 20% dos votos conferidos pelo capital da controlada. - B) a investidora detém o poder de participar nas decisões da política operacional da investida, com controle majoritário. - C) a controladora, através de outras controladas, é titular de direitos de sócio que lhe assegurem o poder de eleger a maioria dos administradores. - D) a investidora é titular de direitos de sócio que lhe assegurem, de modo permanente, preponderância nas deliberações sociais. - E) a investidora exerce o poder de participar nas decisões da política financeira da investida, sem controlá-la. **Gabarito:** E. **Justificativa:** Há influência significativa quando a investidora participa das decisões das políticas financeira ou operacional da investida, sem controlá-la; e não controle.
 
@@ -1470,9 +1657,12 @@ O consórcio (Arts. 278 e 279, Lei 6.404) pode ser constituído por companhias e
 
 **Art. 278 · Lei 6.404**
 
-Art. 278. As companhias e quaisquer outras sociedades, sob o mesmo controle ou não, podem constituir consórcio para executar determinado empreendimento, observado o disposto neste Capítulo.
-  - § 1º O consórcio não tem personalidade jurídica e as consorciadas somente se obrigam nas condições previstas no respectivo contrato, respondendo cada uma por suas obrigações, sem presunção de solidariedade.
-  - § 2º A falência de uma consorciada não se estende às demais, subsistindo o consórcio com as outras contratantes; os créditos que porventura tiver a falida serão apurados e pagos na forma prevista no contrato de consórcio.
+**Art. 278.** As companhias e quaisquer outras sociedades, sob o mesmo controle ou não, podem constituir ==consórcio== para executar determinado empreendimento, observado o disposto neste Capítulo.
+
+§ 1º O ==consórcio== não tem ==personalidade jurídica== e as ==consorciadas== somente se obrigam nas condições previstas no respectivo ==contrato==, respondendo cada uma por suas obrigações, ==sem presunção de solidariedade==.
+
+§ 2º A ==falência de uma consorciada== não se estende às ==demais==, subsistindo o ==consórcio== com as outras contratantes; os créditos que porventura tiver a falida serão apurados e pagos na forma prevista no ==contrato== de ==consórcio==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Assinale a opção correta no que concerne ao consórcio de empresas. - A) Cada consorciada destina recursos para compor o patrimônio do consórcio, na medida de sua participação no empreendimento a ser executado. - B) As companhias e quaisquer outras sociedades, sob o mesmo controle ou não, podem constituir consórcio para a execução de determinado empreendimento. - C) O consórcio adquire personalidade jurídica no momento da publicação da certidão de arquivamento do contrato de constituição no registro do comércio do lugar da sua sede. - D) As empresas consorciadas respondem, solidariamente, pelas obrigações assumidas pelo consórcio. - E) A falência de uma consorciada estende-se às demais, extinguindo o consórcio. **Gabarito:** B. **Justificativa:** Companhias e outras sociedades, sob o mesmo controle ou não, podem constituir consórcio para determinado empreendimento, e não só sob o mesmo controle.
 
@@ -1482,16 +1672,26 @@ Art. 278. As companhias e quaisquer outras sociedades, sob o mesmo controle ou n
 
 **Art. 279 · Lei 6.404**
 
-Art. 279. O consórcio será constituído mediante contrato aprovado pelo órgão da sociedade competente para autorizar a alienação de bens do ativo não circulante, do qual constarão: ("Caput" do artigo com redação dada pela Lei nº 11.941, de 27/5/2009)
-  - I - a designação do consórcio se houver;
-  - II - o empreendimento que constitua o objeto do consórcio;
-  - III - a duração, endereço e foro;
-  - IV - a definição das obrigações e responsabilidade de cada sociedade consorciada, e das prestações específicas;
-  - V - normas sobre recebimento de receitas e partilha de resultados;
-  - VI - normas sobre administração do consórcio, contabilização, representação das sociedades consorciadas e taxa de administração, se houver;
-  - VII - forma de deliberação sobre assuntos de interesse comum, com o número de votos que cabe a cada consorciado;
-  - VIII - contribuição de cada consorciado para as despesas comuns, se houver.
-  - Parágrafo único. O contrato de consórcio e suas alterações serão arquivados no registro do comércio do lugar da sua sede, devendo a certidão do arquivamento ser publicada.
+**Art. 279.** O ==consórcio== será constituído mediante ==contrato== aprovado pelo órgão da sociedade competente para autorizar a alienação de bens do ativo não circulante, do qual constarão: ("Caput" do artigo com redação dada pela Lei nº 11.941, de 27/5/2009)
+
+I - a designação do ==consórcio== se houver;
+
+II - o empreendimento que constitua o objeto do ==consórcio==;
+
+III - a duração, endereço e foro;
+
+IV - a definição das obrigações e responsabilidade de cada sociedade consorciada, e das prestações específicas;
+
+V - normas sobre recebimento de receitas e partilha de resultados;
+
+VI - normas sobre administração do ==consórcio==, contabilização, representação das sociedades ==consorciadas== e taxa de administração, se houver;
+
+VII - forma de deliberação sobre assuntos de interesse comum, com o número de votos que cabe a cada consorciado;
+
+VIII - contribuição de cada consorciado para as despesas comuns, se houver.
+
+Parágrafo único. O ==contrato== de ==consórcio== e suas alterações serão arquivados no registro do comércio do lugar da sua sede, devendo a certidão do arquivamento ser publicada.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Acerca da constituição de consórcios de empresas, julgue o item seguinte. A falência de uma consorciada contamina as demais, o que resulta na dissolução do consórcio. **Gabarito:** Errado. **Justificativa:** A falência de uma consorciada não se estende às demais; o consórcio subsiste com as outras contratantes.
 
@@ -1499,9 +1699,12 @@ Art. 279. O consórcio será constituído mediante contrato aprovado pelo órgã
 
 **Art. 51 · LC 101**
 
-Art. 51. O Poder Executivo da União promoverá, até o dia trinta de junho, a consolidação, nacional e por esfera de governo, das contas dos entes da Federação relativas ao exercício anterior, e a sua divulgação, inclusive por meio eletrônico de acesso público.
-  - § 1º Os Estados e os Municípios encaminharão suas contas ao Poder Executivo da União até 30 de abril. (Redação dada pela Lei Complementar nº 178, de 2021) (Vigência)
-  - § 2º O descumprimento dos prazos previstos neste artigo impedirá, até que a situação seja regularizada, que o Poder ou órgão referido no art. 20 receba transferências voluntárias e contrate operações de crédito, exceto as destinadas ao pagamento da dívida mobiliária. (Redação dada pela Lei Complementar nº 178, de 2021) (Vigência) Seção III — Do Relatório Resumido da Execução Orçamentária
+**Art. 51.** O Poder Executivo da União promoverá, até o dia trinta de junho, a consolidação, nacional e por esfera de governo, das contas dos entes da Federação relativas ao exercício anterior, e a sua divulgação, inclusive por meio eletrônico de acesso público.
+
+§ 1º Os Estados e os Municípios encaminharão suas contas ao Poder Executivo da União até 30 de abril. (Redação dada pela Lei Complementar nº 178, de 2021) (Vigência)
+
+§ 2º O descumprimento dos prazos previstos neste artigo impedirá, até que a situação seja regularizada, que o Poder ou órgão referido no art. 20 receba transferências voluntárias e contrate operações de crédito, exceto as destinadas ao pagamento da dívida mobiliária. (Redação dada pela Lei Complementar nº 178, de 2021) (Vigência) Seção III — Do Relatório Resumido da Execução Orçamentária
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** À luz das disposições finais e transitórias constantes no Capítulo X da Lei de Responsabilidade Fiscal (LRF), assinale a opção correta. a) A constatação de infrações às normas da LRF somente pode ser apurada de ofício pelos tribunais de contas, vedada a provocação ou representação por parte de cidadãos ou associações, sob pena de violação ao sigilo administrativo. b) O descumprimento dos prazos de envio das contas anuais para fins de consolidação das contas públicas nacionais sujeita o ente inadimplente à suspensão das transferências voluntárias de recursos da União, exceto as destinadas a ações de educação, saúde e assistência social. c) Eventuais conflitos interpretativos ou omissões nas normas gerais de contabilidade e de consolidação nacional das contas públicas devem ser dirimidos privativamente por resolução do Senado Federal. d) As sanções de suspensão de transferências voluntária **Gabarito:** B. **Justificativa:** Descumprir o prazo de envio das contas para a consolidação impede receber transferências voluntárias e contratar crédito, com ressalva da dívida mobiliária; das voluntárias, a lei exclui ainda educação, saúde e assistência social.
 
@@ -1561,10 +1764,14 @@ A fusão (art. 228) une duas ou mais sociedades para formar sociedade nova, que 
 
 **Art. 228 · Lei 6.404**
 
-Art. 228. A fusão é a operação pela qual se unem duas ou mais sociedades para formar sociedade nova, que lhes sucederá em todos os direitos e obrigações.
-  - § 1º A assembléia-geral de cada companhia, se aprovar o protocolo de fusão, deverá nomear os peritos que avaliarão os patrimônios líquidos das demais sociedades.
-  - § 2º Apresentados os laudos, os administradores convocarão os sócios ou acionistas das sociedades para uma assembléia-geral, que deles tomará conhecimento e resolverá sobre a constituição definitiva da nova sociedade, vedado aos sócios ou acionistas votar o laudo de avaliação do patrimônio líquido da sociedade de que fazem parte.
-  - § 3º Constituída a nova companhia, incumbirá aos primeiros administradores promover o arquivamento e a publicação dos atos da fusão.
+**Art. 228.** A ==fusão== é a operação pela qual se unem duas ou mais sociedades para formar ==sociedade nova==, que lhes ==sucederá== em todos os direitos e obrigações.
+
+§ 1º A assembléia-geral de cada companhia, se aprovar o protocolo de ==fusão==, deverá nomear os peritos que avaliarão os patrimônios líquidos das demais sociedades.
+
+§ 2º Apresentados os laudos, os administradores convocarão os sócios ou acionistas das sociedades para uma assembléia-geral, que deles tomará conhecimento e resolverá sobre a constituição definitiva da nova sociedade, vedado aos sócios ou acionistas votar o laudo de avaliação do patrimônio líquido da sociedade de que fazem parte.
+
+§ 3º Constituída a nova companhia, incumbirá aos primeiros administradores promover o arquivamento e a publicação dos atos da ==fusão==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Acerca dos processos de transformação, incorporação, fusão e cisão de sociedades, assinale a opção correta. - A) Na cisão, uma das sociedades desaparece e a remanescente permanece ativa, absorvendo a estruturação patrimonial daquela. - B) Nas operações de incorporação, fusão e cisão entre companhias abertas, as sociedades que se sucederem serão abertas ou fechadas. - C) O ato de transformação acarreta a dissolução da sociedade transformada, surgindo em seu lugar uma nova sociedade. - D) Fusão é a operação pela qual se unem duas ou mais sociedades para a formação de sociedade nova, que lhes sucederá em todos os direitos e obrigações. - E) No processo de incorporação, desaparecem todas as sociedades e surge uma sociedade com estrutura decorrente da incorporação. **Gabarito:** D. **Justificativa:** Fusão une duas ou mais sociedades em sociedade nova, que sucede em direitos e obrigações; e não incorporação ou cisão.
 
@@ -1574,10 +1781,14 @@ Art. 228. A fusão é a operação pela qual se unem duas ou mais sociedades par
 
 **Art. 227 · Lei 6.404**
 
-Art. 227. A incorporação é a operação pela qual uma ou mais sociedades são absorvidas por outra, que lhes sucede em todos os direitos e obrigações.
-  - § 1º A assembléia-geral da companhia incorporadora, se aprovar o protocolo da operação, deverá autorizar o aumento de capital a ser subscrito e realizado pela incorporada mediante versão do seu patrimônio líquido, e nomear os peritos que o avaliarão.
-  - § 2º A sociedade que houver de ser incorporada, se aprovar o protocolo da operação, autorizará seus administradores a praticarem os atos necessários à incorporação, inclusive a subscrição do aumento de capital da incorporadora.
-  - § 3º Aprovados pela assembléia-geral da incorporadora o laudo de avaliação e a incorporação, extingue-se a incorporada, competindo à primeira promover o arquivamento e a publicação dos atos da incorporação.
+**Art. 227.** A ==incorporação== é a operação pela qual uma ou mais sociedades são ==absorvidas== por outra, que lhes sucede em todos os direitos e obrigações.
+
+§ 1º A assembléia-geral da companhia incorporadora, se aprovar o protocolo da operação, deverá autorizar o aumento de capital a ser subscrito e realizado pela incorporada mediante versão do seu patrimônio líquido, e nomear os peritos que o avaliarão.
+
+§ 2º A sociedade que houver de ser incorporada, se aprovar o protocolo da operação, autorizará seus administradores a praticarem os atos necessários à ==incorporação==, inclusive a subscrição do aumento de capital da incorporadora.
+
+§ 3º Aprovados pela assembléia-geral da incorporadora o laudo de avaliação e a ==incorporação==, extingue-se a incorporada, competindo à primeira promover o arquivamento e a publicação dos atos da ==incorporação==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Em relação às operações societárias, assinale a opção correta com base na Lei das Sociedades por Ações. - A) Na transformação, ocorre necessariamente a extinção da sociedade originária e a constituição de uma nova pessoa jurídica. - B) A cisão somente pode ocorrer quando houver dissolução total da sociedade cindida. - C) A transformação somente é admitida entre sociedades anônimas. - D) Na incorporação, uma ou mais sociedades são absorvidas por outra, que lhes sucede em direitos e obrigações. - E) A fusão consiste na absorção de uma sociedade por outra já existente. **Gabarito:** D. **Justificativa:** Na incorporação, uma ou mais sociedades são absorvidas por outra, que lhes sucede em direitos e obrigações, e não criam nova sociedade.
 
@@ -1587,15 +1798,19 @@ Art. 227. A incorporação é a operação pela qual uma ou mais sociedades são
 
 **Art. 233 · Lei 6.404**
 
-Art. 233. Na cisão com extinção da companhia cindida, as sociedades que absorverem parcelas do seu patrimônio responderão solidariamente pelas obrigações da companhia extinta. A companhia cindida que subsistir e as que absorverem parcelas do seu patrimônio responderão solidariamente pelas obrigações da primeira anteriores à cisão.
-  - Parágrafo único. O ato de cisão parcial poderá estipular que as sociedades que absorverem parcelas do patrimônio da companhia cindida serão responsáveis apenas pelas obrigações que lhes forem transferidas, sem solidariedade entre si ou com a companhia cindida, mas, nesse caso, qualquer credor anterior poderá se opor à estipulação, em relação ao seu crédito, desde que notifique a sociedade no prazo de 90 (noventa) dias a contar da data da publicação dos atos da cisão.
+**Art. 233.** Na ==cisão== com extinção da companhia ==cindida==, as sociedades que absorverem parcelas do seu patrimônio responderão solidariamente pelas obrigações da companhia extinta. A companhia ==cindida== que subsistir e as que absorverem parcelas do seu patrimônio responderão solidariamente pelas obrigações da primeira anteriores à ==cisão==.
+
+Parágrafo único. O ato de ==cisão== parcial poderá estipular que as sociedades que absorverem parcelas do patrimônio da companhia ==cindida== serão responsáveis apenas pelas obrigações que lhes forem transferidas, sem solidariedade entre si ou com a companhia ==cindida==, mas, nesse caso, qualquer credor anterior poderá se opor à estipulação, em relação ao seu crédito, desde que notifique a sociedade no prazo de 90 (noventa) dias a contar da data da publicação dos atos da ==cisão==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item a seguir, relativo à operações societárias de incorporação, fusão e cisão. No processo de cisão, a companhia cindida que subsistir e as que absorverem parcelas do seu patrimônio responderão solidariamente pelas obrigações da primeira anteriores à cisão. **Gabarito:** Certo. **Justificativa:** Na cisão parcial, a cindida e as que absorvem parcelas respondem solidariamente pelas obrigações anteriores à cisão.
 
 **Art. 221 · Lei 6.404**
 
-Art. 221. A transformação exige o consentimento unânime dos sócios ou acionistas, salvo se prevista no estatuto ou no contrato social, caso em que o sócio dissidente terá o direito de retirar-se da sociedade.
-  - Parágrafo único. Os sócios podem renunciar, no contrato social, ao direito de retirada no caso de transformação em companhia.
+**Art. 221.** A ==transformação== exige o consentimento unânime dos sócios ou acionistas, salvo se prevista no estatuto ou no contrato social, caso em que o sócio dissidente terá o direito de retirar-se da sociedade.
+
+Parágrafo único. Os sócios podem renunciar, no contrato social, ao direito de retirada no caso de ==transformação== em companhia.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Acerca das modalidades de dissolução, liquidação e extinção das sociedades, julgue os itens a seguir. I A transformação exige o consentimento unânime dos sócios ou acionistas, salvo se prevista no estatuto ou no contrato social. II A fusão ou cisão da companhia emissora de debêntures em circulação será realizada, em regra, sem a prévia aprovação dos debenturistas. III Nas operações de fusão, o valor do patrimônio líquido a ser vertido para a formação de capital social deve ser, ao menos, igual ao montante do capital a realizar. Assinale a opção correta. - A) Nenhum item está certo. - B) Apenas o item I está certo. - C) Apenas o item II está certo. - D) Apenas os itens I e III estão certos. - E) Apenas os itens II e III estão certos. **Gabarito:** D. **Justificativa:** Transformação exige unanimidade salvo previsão estatutária; fusão ou cisão com debêntures em circulação depende de prévia aprovação dos debenturistas.
 
@@ -1603,9 +1818,12 @@ Art. 221. A transformação exige o consentimento unânime dos sócios ou acioni
 
 **Art. 219 · Lei 6.404**
 
-Art. 219. Extingue-se a companhia:
-  - I - pelo encerramento da liquidação;
-  - II - pela incorporação ou fusão, e pela cisão com versão de todo o patrimônio em outras sociedades.
+**Art. 219.** Extingue-se a companhia:
+
+I - pelo encerramento da liquidação;
+
+II - pela ==incorporação== ou ==fusão==, e pela ==cisão== com versão de todo o patrimônio em outras sociedades.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** A respeito das operações societárias, da dissolução e liquidação das sociedades, assinale a opção correta. - A) Em caso de cisão, seja parcial, seja total, a sociedade cindida se extingue. - B) Em caso de falência, a dissolução de uma companhia ocorre, de pleno direito, por deliberação da assembleia geral. - C) Na liquidação judicial, o liquidante será nomeado pela assembleia geral caso o estatuto seja silente a respeito da competência de nomeação. - D) A incorporação e a fusão são formas de extinção de uma companhia. - E) O ato de transformação depende de dissolução ou liquidação da sociedade **Gabarito:** D. **Justificativa:** Incorporação e fusão extinguem a companhia; na cisão parcial a cindida subsiste, e a transformação ocorre sem dissolução.
 
@@ -1613,18 +1831,25 @@ Art. 219. Extingue-se a companhia:
 
 **Art. 1 · Lei 10.406**
 
-Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
+**Art. 1º** Toda pessoa é capaz de direitos e deveres na ordem civil.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** A respeito da transformação e da fusão de sociedades, julgue os itens subsecutivos. O ato de transformação acarreta a dissolução ou liquidação da sociedade transformada e deve obedecer aos preceitos reguladores da constituição própria do tipo de sociedade em que ela irá converter-se. **Gabarito:** Errado. **Justificativa:** A transformação muda o tipo societário sem dissolução ou liquidação, observados os preceitos do novo tipo.
 
 **Art. 229 · Lei 6.404**
 
-Art. 229. A cisão é a operação pela qual a companhia transfere parcelas do seu patrimônio para uma ou mais sociedades, constituídas para esse fim ou já existentes, extinguindo-se a companhia cindida, se houver versão de todo o seu patrimônio, ou dividindo-se o seu capital, se parcial a versão.
-  - § 1º Sem prejuízo do disposto no artigo 233, a sociedade que absorver parcela do patrimônio da companhia cindida sucede a esta nos direitos e obrigações relacionados no ato da cisão; no caso de cisão com extinção, as sociedades que absorverem parcelas do patrimônio da companhia cindida sucederão a esta, na proporção dos patrimônios líquidos transferidos, nos direitos e obrigações não relacionados.
-  - § 2º Na cisão com versão de parcela do patrimônio em sociedade nova, a operação será deliberada pela assembléia-geral da companhia à vista de justificação que incluirá as informações de que tratam os números do artigo 224; a assembléia, se a aprovar, nomeará os peritos que avaliarão a parcela do patrimônio a ser transferida, e funcionará como assembléia de constituição da nova companhia.
-  - § 3º A cisão com versão de parcela de patrimônio em sociedade já existente obedecerá às disposições sobre incorporação (artigo 227).
-  - § 4º Efetivada a cisão com extinção da companhia cindida, caberá aos administradores das sociedades que tiverem absorvido parcelas do seu patrimônio promover o arquivamento e publicação dos atos da operação; na cisão com versão parcial do patrimônio, esse dever caberá aos administradores da companhia cindida e da que absorver parcela do seu patrimônio.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 229.** A ==cisão== é a operação pela qual a companhia transfere parcelas do seu patrimônio para uma ou mais sociedades, constituídas para esse fim ou já existentes, extinguindo-se a companhia ==cindida==, se houver versão de todo o seu patrimônio, ou dividindo-se o seu capital, se parcial a versão.
+
+§ 1º Sem prejuízo do disposto no artigo 233, a sociedade que absorver parcela do patrimônio da companhia ==cindida== sucede a esta nos direitos e obrigações relacionados no ato da ==cisão==; no caso de ==cisão== com extinção, as sociedades que absorverem parcelas do patrimônio da companhia ==cindida== sucederão a esta, na proporção dos patrimônios líquidos transferidos, nos direitos e obrigações não relacionados.
+
+§ 2º Na ==cisão== com versão de parcela do patrimônio em ==sociedade nova==, a operação será deliberada pela assembléia-geral da companhia à vista de justificação que incluirá as informações de que tratam os números do artigo 224; a assembléia, se a aprovar, nomeará os peritos que avaliarão a parcela do patrimônio a ser transferida, e funcionará como assembléia de constituição da nova companhia.
+
+§ 3º A ==cisão== com versão de parcela de patrimônio em sociedade já existente obedecerá às disposições sobre ==incorporação== (artigo 227).
+
+§ 4º Efetivada a ==cisão== com extinção da companhia ==cindida==, caberá aos administradores das sociedades que tiverem absorvido parcelas do seu patrimônio promover o arquivamento e publicação dos atos da operação; na ==cisão== com versão parcial do patrimônio, esse dever caberá aos administradores da companhia ==cindida== e da que absorver parcela do seu patrimônio.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** No que se refere às transformações a que estão sujeitas as sociedades, julgue o item a seguir. O processo de cisão pode ser total ou parcial, de acordo com a parcela que se transfere do patrimônio da companhia cindida. **Gabarito:** Certo. **Justificativa:** A cisão pode ser total ou parcial, conforme a parcela do patrimônio transferida.
 
@@ -1684,7 +1909,8 @@ A companhia dissolvida conserva a personalidade jurídica até a extinção, ape
 
 **Art. 207 · Lei 6.404**
 
-Art. 207. A companhia dissolvida conserva a personalidade jurídica, até a extinção, com o fim de proceder à liquidação.
+**Art. 207.** A companhia dissolvida conserva a ==personalidade jurídica==, até a ==extinção==, com o fim de proceder à liquidação.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Conforme as disposições da Lei n.º 6.404/1976 e do Código Civil no que concerne aos efeitos da dissolução da companhia, é correto afirmar que a personalidade jurídica - A) conserva-se mesmo após a liquidação, para fins de registro. - B) extingue-se com a dissolução da companhia. - C) extingue-se pela decisão da autoridade administrativa competente. - D) extingue-se com a abertura da liquidação, procedendo-se à realização dos ativos. - E) subsiste até a extinção da companhia, com o fim de se proceder à liquidação. **Gabarito:** E. **Justificativa:** A companhia dissolvida conserva a personalidade jurídica até a extinção, só para proceder à liquidação, e não extingue-se com a dissolução.
 
@@ -1694,9 +1920,12 @@ Art. 207. A companhia dissolvida conserva a personalidade jurídica, até a exti
 
 **Art. 219 · Lei 6.404**
 
-Art. 219. Extingue-se a companhia:
-  - I - pelo encerramento da liquidação;
-  - II - pela incorporação ou fusão, e pela cisão com versão de todo o patrimônio em outras sociedades.
+**Art. 219.** Extingue-se a companhia:
+
+I - pelo encerramento da liquidação;
+
+II - pela ==incorporação== ou ==fusão==, e pela cisão com versão de todo o patrimônio em outras sociedades.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Acerca das operações de transformação e encerramento das sociedades, assinale a opção correta. - A) Em caso de cisão, seja ela parcial ou total, a sociedade cindida extingue-se. - B) O ato de transformação depende de dissolução ou liquidação da sociedade. - C) A dissolução de uma companhia, em caso de falência, ocorre por deliberação da assembleia geral. - D) Na liquidação judicial, o liquidante nomeado pela assembleia geral, caso o estatuto seja silente a esse respeito. - E) A incorporação e a fusão são formas de extinção de uma companhia. **Gabarito:** E. **Justificativa:** Incorporação e fusão são formas de extinção da companhia, e não transformação ou cisão parcial.
 
@@ -1706,15 +1935,24 @@ Art. 219. Extingue-se a companhia:
 
 **Art. 50 · Lei 10.406**
 
-Art. 50. Em caso de abuso da personalidade jurídica, caracterizado pelo desvio de finalidade ou pela confusão patrimonial, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso.
-  - § 1º Para os fins do disposto neste artigo, desvio de finalidade é a utilização da pessoa jurídica com o propósito de lesar credores e para a prática de atos ilícitos de qualquer natureza.
-  - § 2º Entende-se por confusão patrimonial a ausência de separação de fato entre os patrimônios, caracterizada por:
-  - I - cumprimento repetitivo pela sociedade de obrigações do sócio ou do administrador ou vice-versa;
-  - II - transferência de ativos ou de passivos sem efetivas contraprestações, exceto os de valor proporcionalmente insignificante; e
-  - III - outros atos de descumprimento da autonomia patrimonial.
-  - § 3º O disposto no caput e nos §§ 1º e 2º deste artigo também se aplica à extensão das obrigações de sócios ou de administradores à pessoa jurídica.
-  - § 4º A mera existência de grupo econômico sem a presença dos requisitos de que trata o caput deste artigo não autoriza a desconsideração da personalidade da pessoa jurídica.
-  - § 5º Não constitui desvio de finalidade a mera expansão ou a alteração da finalidade original da atividade econômica específica da pessoa jurídica.
+**Art. 50.** Em caso de abuso da ==personalidade jurídica==, caracterizado pelo desvio de finalidade ou pela confusão patrimonial, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso.
+
+§ 1º Para os fins do disposto neste artigo, desvio de finalidade é a utilização da pessoa jurídica com o propósito de lesar credores e para a prática de atos ilícitos de qualquer natureza.
+
+§ 2º Entende-se por confusão patrimonial a ausência de separação de fato entre os patrimônios, caracterizada por:
+
+I - cumprimento repetitivo pela sociedade de obrigações do sócio ou do administrador ou vice-versa;
+
+II - transferência de ativos ou de passivos sem efetivas contraprestações, exceto os de valor proporcionalmente insignificante; e
+
+III - outros atos de descumprimento da autonomia patrimonial.
+
+§ 3º O disposto no caput e nos §§ 1º e 2º deste artigo também se aplica à extensão das obrigações de sócios ou de administradores à pessoa jurídica.
+
+§ 4º A mera existência de grupo econômico sem a presença dos requisitos de que trata o caput deste artigo não autoriza a desconsideração da personalidade da pessoa jurídica.
+
+§ 5º Não constitui desvio de finalidade a mera expansão ou a alteração da finalidade original da atividade econômica específica da pessoa jurídica.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Com base na teoria da desconsideração da personalidade jurídica, assinale a opção correta conforme o ordenamento jurídico brasileiro. - A) A desconsideração da personalidade jurídica depende exclusivamente da dissolução irregular da sociedade empresária. - B) A desconsideração da personalidade jurídica extingue definitivamente a pessoa jurídica. - C) A mera existência de dívida tributária autoriza, por si só, a desconsideração da personalidade jurídica. - D) A desconsideração da personalidade jurídica somente pode ser requerida pelo Ministério Público. - E) A desconsideração inversa da personalidade jurídica permite que se alcance o patrimônio da sociedade para satisfação de obrigação pessoal do sócio, quando caracterizado abuso da personalidade jurídica. **Gabarito:** E. **Justificativa:** A desconsideração inversa alcança o patrimônio da sociedade para pagar obrigação pessoal do sócio, havendo abuso da personalidade, e não só dissolução irregular.
 
@@ -1722,7 +1960,8 @@ Art. 50. Em caso de abuso da personalidade jurídica, caracterizado pelo desvio 
 
 **Art. 133 · Lei 10.406**
 
-Art. 133. Nos testamentos, presume-se o prazo em favor do herdeiro, e, nos contratos, em proveito do devedor, salvo, quanto a esses, se do teor do instrumento, ou das circunstâncias, resultar que se estabeleceu a benefício do credor, ou de ambos os contratantes.
+**Art. 133.** Nos testamentos, presume-se o prazo em favor do herdeiro, e, nos contratos, em proveito do devedor, salvo, quanto a esses, se do teor do instrumento, ou das circunstâncias, resultar que se estabeleceu a benefício do credor, ou de ambos os contratantes.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Com base na teoria da desconsideração da personalidade jurídica, assinale a opção correta conforme o ordenamento jurídico brasileiro. - A) A desconsideração da personalidade jurídica depende exclusivamente da dissolução irregular da sociedade empresária. - B) A desconsideração da personalidade jurídica extingue definitivamente a pessoa jurídica. - C) A mera existência de dívida tributária autoriza, por si só, a desconsideração da personalidade jurídica. - D) A desconsideração da personalidade jurídica somente pode ser requerida pelo Ministério Público. - E) A desconsideração inversa da personalidade jurídica permite que se alcance o patrimônio da sociedade para satisfação de obrigação pessoal do sócio, quando caracterizado abuso da personalidade jurídica. **Gabarito:** E. **Justificativa:** A desconsideração inversa alcança o patrimônio da sociedade para pagar obrigação pessoal do sócio, havendo abuso da personalidade, e não só dissolução irregular.
 
@@ -1730,7 +1969,8 @@ Art. 133. Nos testamentos, presume-se o prazo em favor do herdeiro, e, nos contr
 
 **Art. 1 · Lei 10.406**
 
-Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
+**Art. 1º** Toda pessoa é capaz de direitos e deveres na ordem civil.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Segundo o Código Civil (CC), em sociedade empresária de prazo indeterminado, não havendo disposição contrária em lei especial ou no contrato social, a notificação prévia do sócio dissidente aos demais sócios, quanto ao seu interesse de desligar-se da sociedade, deve ocorrer com antecedência mínima de - A) 30 dias. - B) 90 dias. - C) 15 dias. - D) 60 dias - E) 45 dias. **Gabarito:** D. **Justificativa:** Em sociedade de prazo indeterminado, o sócio pode retirar-se mediante notificação aos demais com antecedência mínima de sessenta dias e não trinta ou noventa.
 
@@ -1738,18 +1978,30 @@ Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
 
 **Art. 206 · Lei 6.404**
 
-Art. 206. Dissolve-se a companhia:
-  - I - de pleno direito:
-  - a) pelo término do prazo de duração;
-  - b) nos casos previstos no estatuto;
-  - c) por deliberação da assembléia geral (art. 136, X); (Alínea com redação dada pela Lei nº 9.457, de 5/5/1997)
-  - d) pela existência de 1 (um) único acionista, verificada em assembléia-geral ordinária, se o mínimo de 2 (dois) não for reconstituído até à do ano seguinte, ressalvado o disposto no artigo 251;
-  - e) pela extinção, na forma da lei, da autorização para funcionar.
-  - II - por decisão judicial:
-  - a) quando anulada a sua constituição, em ação proposta por qualquer acionista;
-  - b) quando provado que não pode preencher o seu fim, em ação proposta por acionistas que representem 5% (cinco por cento) ou mais do capital social;
-  - c) em caso de falência, na forma prevista na respectiva lei;
-  - III - por decisão de autoridade administrativa competente, nos casos e na forma previstos em lei especial.
+**Art. 206.** Dissolve-se a companhia:
+
+I - de pleno direito:
+
+a) pelo término do prazo de duração;
+
+b) nos casos previstos no estatuto;
+
+c) por deliberação da assembléia geral (art. 136, X); (Alínea com redação dada pela Lei nº 9.457, de 5/5/1997)
+
+d) pela existência de 1 (um) único acionista, verificada em assembléia-geral ordinária, se o mínimo de 2 (dois) não for reconstituído até à do ano seguinte, ressalvado o disposto no artigo 251;
+
+e) pela ==extinção==, na forma da lei, da autorização para funcionar.
+
+II - por decisão judicial:
+
+a) quando anulada a sua constituição, em ação proposta por qualquer acionista;
+
+b) quando provado que não pode preencher o seu fim, em ação proposta por acionistas que representem 5% (cinco por cento) ou mais do capital social;
+
+c) em caso de falência, na forma prevista na respectiva lei;
+
+III - por decisão de autoridade administrativa competente, nos casos e na forma previstos em lei especial.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** No que se refere à Lei n.º 6.404/1976 e legislação complementar, julgue o item a seguir. Constitui motivo para a dissolução da companhia a existência de um único acionista, ressalvadas as disposições legais. **Gabarito:** Certo. **Justificativa:** Acionista único é causa de dissolução da companhia, salvo se o mínimo de dois não for reconstituído ou nas ressalvas legais, como a subsidiária integral.
 
@@ -1794,8 +2046,10 @@ A liberdade contratual é exercida nos limites da função social do contrato (a
 
 **Art. 421 · Lei 10.406**
 
-Art. 421. A liberdade contratual será exercida nos limites da função social do contrato.
-  - Parágrafo único. Nas relações contratuais privadas, prevalecerão o princípio da intervenção mínima e a excepcionalidade da revisão contratual.
+**Art. 421.** A liberdade contratual será exercida nos limites da função social do contrato.
+
+Parágrafo único. Nas ==relações contratuais privadas==, prevalecerão o princípio da ==intervenção mínima== e a excepcionalidade da ==revisão contratual==.
+
 
 > **Como já foi cobrado (questão inédita):** A respeito dos contratos mercantis, julgue o item a seguir. Nos contratos civis e empresariais, presume-se a paridade e a simetria entre as partes até que elementos concretos justifiquem o afastamento dessa presunção. **Gabarito:** Certo. **Justificativa:** Em contratos civis e empresariais presume-se paridade e simetria entre as partes, até que elementos concretos afastem a presunção.
 
@@ -1803,7 +2057,8 @@ Art. 421. A liberdade contratual será exercida nos limites da função social d
 
 **Art. 422 · Lei 10.406**
 
-Art. 422. Os contratantes são obrigados a guardar, assim na conclusão do contrato, como em sua execução, os princípios de probidade e boa-fé.
+**Art. 422.** Os contratantes são obrigados a guardar, assim na ==conclusão== do contrato, como em sua execução, os princípios de probidade e boa-fé.
+
 
 > **Como já foi cobrado (questão inédita):** A respeito dos contratos mercantis, julgue o item a seguir. A boa-fé objetiva deve ser observada pelos contratantes apenas na execução do contrato, não incidindo na fase de sua conclusão. **Gabarito:** Errado. **Justificativa:** A boa-fé objetiva incide na conclusão e na execução do contrato, e não apenas na execução.
 
@@ -1859,8 +2114,10 @@ Pelo contrato de compra e venda, um contratante se obriga a transferir o domíni
 
 **Art. 421 · Lei 10.406**
 
-Art. 421. A liberdade contratual será exercida nos limites da função social do contrato.
-  - Parágrafo único. Nas relações contratuais privadas, prevalecerão o princípio da intervenção mínima e a excepcionalidade da revisão contratual.
+**Art. 421.** A liberdade contratual será exercida nos limites da função social do contrato.
+
+Parágrafo único. Nas relações contratuais privadas, prevalecerão o princípio da intervenção mínima e a excepcionalidade da revisão contratual.
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. Nos contratos mercantis, a liberdade de contratar é exercida nos limites da função social do contrato. **Gabarito:** Certo. **Justificativa:** A liberdade de contratar é exercida nos limites da função social do contrato, inclusive nos contratos mercantis.
 
@@ -1868,46 +2125,56 @@ Art. 421. A liberdade contratual será exercida nos limites da função social d
 
 **Art. 481 · Lei 10.406**
 
-Art. 481. Pelo contrato de compra e venda, um dos contratantes se obriga a transferir o domínio de certa coisa, e o outro, a pagar-lhe certo preço em dinheiro.
+**Art. 481.** Pelo contrato de ==compra e venda==, um dos contratantes se obriga a transferir o ==domínio== de certa coisa, e o outro, a pagar-lhe certo ==preço em dinheiro==.
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. Na compra e venda, um dos contratantes se obriga a transferir o domínio de certa coisa, e o outro, a pagar-lhe certo preço em dinheiro. **Gabarito:** Certo. **Justificativa:** Na compra e venda, um contratante transfere o domínio de coisa e o outro paga preço em dinheiro.
 
 **Art. 489 · Lei 10.406**
 
-Art. 489. Nulo é o contrato de compra e venda, quando se deixa ao arbítrio exclusivo de uma das partes a fixação do preço.
+**Art. 489.** Nulo é o contrato de ==compra e venda==, quando se deixa ao arbítrio exclusivo de uma das partes a fixação do preço.
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. É válida a compra e venda cujo preço seja deixado ao arbítrio exclusivo de uma das partes. **Gabarito:** Errado. **Justificativa:** Compra e venda com preço deixado ao arbítrio exclusivo de uma das partes é nula, e não válida.
 
 **Art. 490 · Lei 10.406**
 
-Art. 490. Salvo cláusula em contrário, ficarão as despesas de escritura e registro a cargo do comprador, e a cargo do vendedor as da tradição.
+**Art. 490.** Salvo cláusula em contrário, ficarão as despesas de escritura e registro a cargo do comprador, e a cargo do vendedor as da ==tradição==.
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. Salvo cláusula em contrário, as despesas de escritura e registro ficam a cargo do comprador, e as da tradição, a cargo do vendedor. **Gabarito:** Certo. **Justificativa:** Salvo cláusula contrária, escritura e registro correm por conta do comprador, e a tradição por conta do vendedor.
 
 **Art. 492 · Lei 10.406**
 
-Art. 492. Até o momento da tradição, os riscos da coisa correm por conta do vendedor, e os do preço por conta do comprador.
-  - § 1º Todavia, os casos fortuitos, ocorrentes no ato de contar, marcar ou assinalar coisas, que comumente se recebem, contando, pesando, medindo ou assinalando, e que já tiverem sido postas à disposição do comprador, correrão por conta deste.
-  - § 2º Correrão também por conta do comprador os riscos das referidas coisas, se estiver em mora de as receber, quando postas à sua disposição no tempo, lugar e pelo modo ajustados.
+**Art. 492.** Até o momento da ==tradição==, os riscos da coisa correm por conta do vendedor, e os do preço por conta do comprador.
+
+§ 1º Todavia, os casos fortuitos, ocorrentes no ato de contar, marcar ou assinalar coisas, que comumente se recebem, contando, pesando, medindo ou assinalando, e que já tiverem sido postas à disposição do comprador, correrão por conta deste.
+
+§ 2º Correrão também por conta do comprador os riscos das referidas coisas, se estiver em mora de as receber, quando postas à sua disposição no tempo, lugar e pelo modo ajustados.
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. Até o momento da tradição, os riscos da coisa correm por conta do comprador, e os do preço, por conta do vendedor. **Gabarito:** Errado. **Justificativa:** Até a tradição, os riscos da coisa correm por conta do vendedor, e os do preço, por conta do comprador; a inversão está errada.
 
 **Art. 495 · Lei 10.406**
 
-Art. 495. Não obstante o prazo ajustado para o pagamento, se antes da tradição o comprador cair em insolvência, poderá o vendedor sobrestar na entrega da coisa, até que o comprador lhe dê caução de pagar no tempo ajustado.
+**Art. 495.** Não obstante o prazo ajustado para o pagamento, se antes da ==tradição== o comprador cair em insolvência, poderá o vendedor sobrestar na entrega da coisa, até que o comprador lhe dê caução de pagar no tempo ajustado.
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. Se, antes da tradição, o comprador cair em insolvência, o vendedor poderá sobrestar a entrega da coisa até que o comprador lhe dê caução de pagar no tempo ajustado. **Gabarito:** Certo. **Justificativa:** Se o comprador cair em insolvência antes da tradição, o vendedor pode sobrestar a entrega até receber caução.
 
 **Art. 425 · Lei 10.406**
 
-Art. 425. É lícito às partes estipular contratos atípicos, observadas as normas gerais fixadas neste Código.
+**Art. 425.** É lícito às partes estipular contratos atípicos, observadas as normas gerais fixadas neste Código.
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. É lícito às partes estipular contratos atípicos, observadas as normas gerais fixadas no Código Civil. **Gabarito:** Certo. **Justificativa:** As partes podem estipular contratos atípicos, observadas as normas gerais do Código Civil.
 
 **Art. 710 · Lei 10.406**
 
-Art. 710. Pelo contrato de agência, uma pessoa assume, em caráter não eventual e sem vínculos de dependência, a obrigação de promover, à conta de outra, mediante retribuição, a realização de certos negócios, em zona determinada, caracterizando-se a distribuição quando o agente tiver à sua disposição a coisa a ser negociada.
-  - Parágrafo único. O proponente pode conferir poderes ao agente para que este o represente na conclusão dos contratos.
+**Art. 710.** Pelo contrato de agência, uma pessoa assume, em caráter não eventual e sem vínculos de dependência, a obrigação de promover, à conta de outra, mediante retribuição, a realização de certos negócios, em zona determinada, caracterizando-se a distribuição quando o agente tiver à sua disposição a coisa a ser negociada.
+
+Parágrafo único. O proponente pode conferir poderes ao agente para que este o represente na conclusão dos contratos.
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Civil, julgue o item a seguir. No contrato de agência, o agente promove negócios por conta do proponente em caráter eventual e com vínculo de dependência em relação a este. **Gabarito:** Errado. **Justificativa:** Na agência, o agente promove negócios por conta do proponente em caráter não eventual e sem vínculo de dependência; não há eventualidade nem subordinação.
 
@@ -1951,9 +2218,12 @@ A franquia empresarial é o sistema pelo qual o franqueador autoriza, por contra
 
 **Art. 1 · Lei 13.966**
 
-Art. 1º Esta Lei disciplina o sistema de franquia empresarial, pelo qual um franqueador autoriza por meio de contrato um franqueado a usar marcas e outros objetos de propriedade intelectual, sempre associados ao direito de produção ou distribuição exclusiva ou não exclusiva de produtos ou serviços e também ao direito de uso de métodos e sistemas de implantação e administração de negócio ou sistema operacional desenvolvido ou detido pelo franqueador, mediante remuneração direta ou indireta, sem caracterizar relação de consumo ou vínculo empregatício em relação ao franqueado ou a seus empregados, ainda que durante o período de treinamento.
-  - § 1º Para os fins da autorização referida no caput, o franqueador deve ser titular ou requerente de direitos sobre as marcas e outros objetos de propriedade intelectual negociados no âmbito do contrato de franquia, ou estar expressamente autorizado pelo titular.
-  - § 2º A franquia pode ser adotada por empresa privada, empresa estatal ou entidade sem fins lucrativos, independentemente do segmento em que desenvolva as atividades.
+**Art. 1º** Esta Lei disciplina o sistema de ==franquia empresarial==, pelo qual um ==franqueador== autoriza por meio de contrato um franqueado a usar marcas e outros objetos de ==propriedade intelectual==, sempre associados ao direito de produção ou distribuição exclusiva ou não exclusiva de produtos ou serviços e também ao direito de uso de métodos e sistemas de implantação e administração de negócio ou sistema operacional desenvolvido ou detido pelo ==franqueador==, mediante remuneração direta ou indireta, sem caracterizar ==relação de consumo== ou ==vínculo empregatício== em relação ao franqueado ou a seus empregados, ainda que durante o período de treinamento.
+
+§ 1º Para os fins da autorização referida no caput, o ==franqueador== deve ser titular ou requerente de direitos sobre as marcas e outros objetos de ==propriedade intelectual== negociados no âmbito do ==contrato de franquia==, ou estar expressamente autorizado pelo titular.
+
+§ 2º A franquia pode ser adotada por empresa privada, empresa estatal ou entidade sem fins lucrativos, independentemente do segmento em que desenvolva as atividades.
+
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei de Franquia, julgue o item a seguir. O contrato de franquia caracteriza relação de consumo e vínculo empregatício entre o franqueador e o franqueado. **Gabarito:** Errado. **Justificativa:** O contrato de franquia não caracteriza relação de consumo nem vínculo empregatício entre franqueador e franqueado.
 
@@ -1961,19 +2231,32 @@ Art. 1º Esta Lei disciplina o sistema de franquia empresarial, pelo qual um fra
 
 **Art. 2 · Lei 13.966**
 
-Art. 2º Para a implantação da franquia, o franqueador deverá fornecer ao interessado Circular de Oferta de Franquia, escrita em língua portuguesa, de forma objetiva e acessível, contendo obrigatoriamente:
-  - I – histórico resumido do negócio franqueado;
-  - II – qualificação completa do franqueador e das empresas a que esteja ligado, identificando-as com os respectivos números de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ);
-  - III – balanços e demonstrações financeiras da empresa franqueadora, relativos aos 2 (dois) últimos exercícios;
-  - IV – indicação das ações judiciais relativas à franquia que questionem o sistema ou que possam comprometer a operação da franquia no País, nas quais sejam parte o franqueador, as empresas controladoras, o subfranqueador e os titulares de marcas e demais direitos de propriedade intelectual;
-  - V – descrição detalhada da franquia e descrição geral do negócio e das atividades que serão desempenhadas pelo franqueado;
-  - VI – perfil do franqueado ideal no que se refere a experiência anterior, escolaridade e outras características que deve ter, obrigatória ou preferencialmente;
-  - VII – requisitos quanto ao envolvimento direto do franqueado na operação e na administração do negócio;
-  - VIII – especificações quanto ao:
-  - a) total estimado do investimento inicial necessário à aquisição, à implantação e à entrada em operação da franquia;
-  - b) valor da taxa inicial de filiação ou taxa de franquia;
-  - c) valor estimado das instalações, dos equipamentos e do estoque inicial e suas condições de pagamento;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 2º** Para a implantação da franquia, o ==franqueador== deverá fornecer ao interessado ==Circular de Oferta de Franquia==, escrita em língua portuguesa, de forma objetiva e acessível, contendo obrigatoriamente:
+
+I – histórico resumido do negócio franqueado;
+
+II – qualificação completa do ==franqueador== e das empresas a que esteja ligado, identificando-as com os respectivos números de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ);
+
+III – balanços e demonstrações financeiras da empresa franqueadora, relativos aos 2 (dois) últimos exercícios;
+
+IV – indicação das ações judiciais relativas à franquia que questionem o sistema ou que possam comprometer a operação da franquia no País, nas quais sejam parte o ==franqueador==, as empresas controladoras, o subfranqueador e os titulares de marcas e demais direitos de ==propriedade intelectual==;
+
+V – descrição detalhada da franquia e descrição geral do negócio e das atividades que serão desempenhadas pelo franqueado;
+
+VI – perfil do franqueado ideal no que se refere a experiência anterior, escolaridade e outras características que deve ter, obrigatória ou preferencialmente;
+
+VII – requisitos quanto ao envolvimento direto do franqueado na operação e na administração do negócio;
+
+VIII – especificações quanto ao:
+
+a) total estimado do investimento inicial necessário à aquisição, à implantação e à entrada em operação da franquia;
+
+b) valor da taxa inicial de filiação ou taxa de franquia;
+
+c) valor estimado das instalações, dos equipamentos e do estoque inicial e suas condições de pagamento;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei de Franquia, julgue o item a seguir. A omissão de informação exigida na circular de oferta de franquia permite ao franqueado arguir a anulabilidade do contrato e exigir a devolução das quantias pagas. **Gabarito:** Certo. **Justificativa:** A omissão de informação exigida na circular permite ao franqueado arguir anulabilidade do contrato e exigir devolução de valores pagos.
 
@@ -2022,7 +2305,8 @@ Contratos bancários impróprios são os que não envolvem intermediação do cr
 
 **Art. 1 · Lei 10.406**
 
-Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
+**Art. 1º** Toda pessoa é capaz de direitos e deveres na ordem civil.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca dos contratos mercantis, julgue o item a seguir. Considera-se fiduciária a propriedade resolúvel de coisa móvel infungível que o devedor, com escopo de garantia, transfere ao credor. **Gabarito:** Certo. **Justificativa:** Propriedade fiduciária é a propriedade resolúvel de coisa móvel infungível que o devedor transfere ao credor com escopo de garantia.
 
@@ -2111,47 +2395,68 @@ A recuperação judicial tem por objetivo viabilizar a superação da crise econ
 
 **Art. 47 · Lei 11.101**
 
-Art. 47. A recuperação judicial tem por objetivo viabilizar a superação da situação de crise econômico-financeira do devedor, a fim de permitir a manutenção da fonte produtora, do emprego dos trabalhadores e dos interesses dos credores, promovendo, assim, a preservação da empresa, sua função social e o estímulo à atividade econômica.
+**Art. 47.** A ==recuperação judicial== tem por objetivo viabilizar a superação da situação de ==crise econômico-financeira== do devedor, a fim de permitir a manutenção da ==fonte produtora==, do emprego dos trabalhadores e dos interesses dos credores, promovendo, assim, a preservação da empresa, sua ==função social== e o estímulo à atividade econômica.
+
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei n.º 11.101/2005, julgue o item a seguir. A recuperação judicial tem por objetivo viabilizar a superação da situação de crise econômico-financeira do devedor, a fim de permitir a manutenção da fonte produtora, do emprego dos trabalhadores e dos interesses dos credores, promovendo a preservação da empresa e sua função social. **Gabarito:** Certo. **Justificativa:** A recuperação judicial busca superar a crise do devedor, mantendo a fonte produtora, os empregos e os interesses dos credores, com preservação da empresa e função social.
 
 **Art. 2 · Lei 11.101**
 
-Art. 2º Esta Lei não se aplica a:
-  - I - empresa pública e sociedade de economia mista;
-  - II - instituição financeira pública ou privada, cooperativa de crédito, consórcio, entidade de previdência complementar, sociedade operadora de plano de assistência à saúde, sociedade seguradora, sociedade de capitalização e outras entidades legalmente equiparadas às anteriores.
+**Art. 2º** Esta Lei não se aplica a:
+
+I - empresa pública e sociedade de economia mista;
+
+II - instituição financeira pública ou privada, cooperativa de crédito, consórcio, entidade de previdência complementar, sociedade operadora de plano de assistência à saúde, sociedade seguradora, sociedade de capitalização e outras entidades legalmente equiparadas às anteriores.
+
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei n.º 11.101/2005, julgue o item a seguir. A Lei n.º 11.101/2005 aplica-se às empresas públicas e às sociedades de economia mista, que se sujeitam, como as demais sociedades empresárias, à recuperação judicial e à falência. **Gabarito:** Errado. **Justificativa:** A lei não se aplica a empresas públicas e sociedades de economia mista, sujeitas à recuperação e à falência.
 
 **Art. 6 · Lei 11.101**
 
-Art. 6º A decretação da falência ou o deferimento do processamento da recuperação judicial implica: (“Caput” do artigo com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
-  - I - suspensão do curso da prescrição das obrigações do devedor sujeitas ao regime desta Lei; (Inciso acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
-  - II - suspensão das execuções ajuizadas contra o devedor, inclusive daquelas dos credores particulares do sócio solidário, relativas a créditos ou obrigações sujeitos à recuperação judicial ou à falência; (Inciso acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
-  - III - proibição de qualquer forma de retenção, arresto, penhora, sequestro, busca e apreensão e constrição judicial ou extrajudicial sobre os bens do devedor, oriunda de demandas judiciais ou extrajudiciais cujos créditos ou obrigações sujeitem-se à recuperação judicial ou à falência. (Inciso acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
-  - § 1º Terá prosseguimento no juízo no qual estiver se processando a ação que demandar quantia ilíquida.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 6º** A decretação da ==falência== ou o deferimento do processamento da ==recuperação judicial== implica: (“Caput” do artigo com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+I - suspensão do curso da prescrição das obrigações do devedor sujeitas ao regime desta Lei; (Inciso acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+II - suspensão das execuções ajuizadas contra o devedor, inclusive daquelas dos credores particulares do sócio solidário, relativas a créditos ou obrigações sujeitos à ==recuperação judicial== ou à ==falência==; (Inciso acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+III - proibição de qualquer forma de retenção, arresto, penhora, sequestro, busca e apreensão e constrição judicial ou extrajudicial sobre os bens do devedor, oriunda de demandas judiciais ou extrajudiciais cujos créditos ou obrigações sujeitem-se à ==recuperação judicial== ou à ==falência==. (Inciso acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+§ 1º Terá prosseguimento no juízo no qual estiver se processando a ação que demandar quantia ilíquida.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei n.º 11.101/2005, julgue o item a seguir. Deferido o processamento da recuperação judicial, ficam suspensas as ações e execuções contra o devedor por 180 dias, prazo que pode ser prorrogado uma única vez, por igual período, se o devedor não houver concorrido para a superação do lapso. **Gabarito:** Certo. **Justificativa:** Deferido o processamento, o stay period suspende ações e execuções por 180 dias, prorrogável uma só vez por igual período, se o devedor não concorreu para o atraso.
 
 **Art. 53 · Lei 11.101**
 
-Art. 53. O plano de recuperação será apresentado pelo devedor em juízo no prazo improrrogável de 60 (sessenta) dias da publicação da decisão que deferir o processamento da recuperação judicial, sob pena de convolação em falência, e deverá conter:
-  - I - discriminação pormenorizada dos meios de recuperação a ser empregados, conforme o art. 50 desta Lei, e seu resumo;
-  - II - demonstração de sua viabilidade econômica; e
-  - III - laudo econômico-financeiro e de avaliação dos bens e ativos do devedor, subscrito por profissional legalmente habilitado ou empresa especializada.
-  - Parágrafo único. O juiz ordenará a publicação de edital contendo aviso aos credores sobre o recebimento do plano de recuperação e fixando o prazo para a manifestação de eventuais objeções, observado o art. 55 desta Lei.
+**Art. 53.** O plano de recuperação será apresentado pelo devedor em juízo no prazo improrrogável de 60 (sessenta) dias da publicação da decisão que deferir o processamento da ==recuperação judicial==, sob pena de convolação em ==falência==, e deverá conter:
+
+I - discriminação pormenorizada dos meios de recuperação a ser empregados, conforme o art. 50 desta Lei, e seu resumo;
+
+II - demonstração de sua viabilidade econômica; e
+
+III - laudo econômico-financeiro e de avaliação dos bens e ativos do devedor, subscrito por profissional legalmente habilitado ou empresa especializada.
+
+Parágrafo único. O juiz ordenará a publicação de edital contendo aviso aos credores sobre o recebimento do plano de recuperação e fixando o prazo para a manifestação de eventuais objeções, observado o art. 55 desta Lei.
+
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei n.º 11.101/2005, julgue o item a seguir. O devedor deve apresentar o plano de recuperação judicial no prazo improrrogável de noventa dias, contados da publicação da decisão que deferir o processamento da recuperação. **Gabarito:** Errado. **Justificativa:** O plano de recuperação deve ser apresentado em sessenta dias improrrogáveis, e não noventa, contados da publicação da decisão de processamento.
 
 **Art. 54 · Lei 11.101**
 
-Art. 54. O plano de recuperação judicial não poderá prever prazo superior a 1 (um) ano para pagamento dos créditos derivados da legislação do trabalho ou decorrentes de acidentes de trabalho vencidos até a data do pedido de recuperação judicial.
-  - § 1º O plano não poderá, ainda, prever prazo superior a 30 (trinta) dias para o pagamento, até o limite de 5 (cinco) salários-mínimos por trabalhador, dos créditos de natureza estritamente salarial vencidos nos 3 (três) meses anteriores ao pedido de recuperação judicial. (Parágrafo único transformado em § 1º pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
-  - § 2º O prazo estabelecido no caput deste artigo poderá ser estendido em até 2 (dois) anos, se o plano de recuperação judicial atender aos seguintes requisitos, cumulativamente:
-  - I - apresentação de garantias julgadas suficientes pelo juiz;
-  - II - aprovação pelos credores titulares de créditos derivados da legislação trabalhista ou decorrentes de acidentes de trabalho, na forma do § 2º do art. 45 desta Lei; e
-  - III - garantia da integralidade do pagamento dos créditos trabalhistas. (Parágrafo acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+**Art. 54.** O plano de ==recuperação judicial== não poderá prever prazo superior a 1 (um) ano para pagamento dos créditos derivados da legislação do trabalho ou decorrentes de acidentes de trabalho vencidos até a data do pedido de ==recuperação judicial==.
+
+§ 1º O plano não poderá, ainda, prever prazo superior a 30 (trinta) dias para o pagamento, até o limite de 5 (cinco) salários-mínimos por trabalhador, dos créditos de natureza estritamente salarial vencidos nos 3 (três) meses anteriores ao pedido de ==recuperação judicial==. (Parágrafo único transformado em § 1º pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+§ 2º O prazo estabelecido no caput deste artigo poderá ser estendido em até 2 (dois) anos, se o plano de ==recuperação judicial== atender aos seguintes requisitos, cumulativamente:
+
+I - apresentação de garantias julgadas suficientes pelo juiz;
+
+II - aprovação pelos credores titulares de créditos derivados da legislação trabalhista ou decorrentes de acidentes de trabalho, na forma do § 2º do art. 45 desta Lei; e
+
+III - garantia da integralidade do pagamento dos créditos trabalhistas. (Parágrafo acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
 
 > **Como já foi cobrado (questão inédita):** Com base na Lei n.º 11.101/2005, julgue o item a seguir. O plano de recuperação judicial não pode prever prazo superior a um ano para o pagamento dos créditos derivados da legislação trabalhista ou decorrentes de acidentes de trabalho vencidos até a data do pedido de recuperação judicial. **Gabarito:** Certo. **Justificativa:** O plano não pode prever prazo superior a um ano para pagar créditos trabalhistas e de acidente de trabalho vencidos até o pedido.
 
@@ -2198,34 +2503,47 @@ A Lei 11.101 disciplina a recuperação judicial, a recuperação extrajudicial 
 
 **Art. 1 · Lei 11.101**
 
-Art. 1º Esta Lei disciplina a recuperação judicial, a recuperação extrajudicial e a falência do empresário e da sociedade empresária, doravante referidos simplesmente como devedor.
+**Art. 1º** Esta Lei disciplina a recuperação judicial, a recuperação extrajudicial e a ==falência== do empresário e da sociedade empresária, doravante referidos simplesmente como devedor.
+
 
 > **Como já foi cobrado (questão inédita):** A respeito da teoria geral do direito falimentar, julgue o item a seguir. O profissional liberal pessoa natural, que não exerce atividade empresária, está sujeito à decretação de falência. **Gabarito:** Errado. **Justificativa:** O profissional liberal sem atividade empresária não está sujeito à falência, sendo regime de insolvência civil.
 
 **Art. 3 · Lei 11.101**
 
-Art. 3º É competente para homologar o plano de recuperação extrajudicial, deferir a recuperação judicial ou decretar a falência o juízo do local do principal estabelecimento do devedor ou da filial de empresa que tenha sede fora do Brasil.
+**Art. 3º** É competente para homologar o plano de recuperação extrajudicial, deferir a recuperação judicial ou decretar a ==falência== o ==juízo== do local do principal estabelecimento do devedor ou da filial de empresa que tenha sede fora do Brasil.
+
 
 > **Como já foi cobrado (questão inédita):** A respeito da teoria geral do direito falimentar, julgue o item a seguir. É competente para decretar a falência o juízo do local do principal estabelecimento do devedor ou da filial de empresa que tenha sede fora do Brasil. **Gabarito:** Certo. **Justificativa:** Competente para decretar a falência é o juízo do principal estabelecimento do devedor ou da filial de empresa com sede fora do Brasil.
 
 **Art. 83 · Lei 11.101**
 
-Art. 83. A classificação dos créditos na falência obedece à seguinte ordem:
-  - I - os créditos derivados da legislação trabalhista, limitados a 150 (cento e cinquenta) salários-mínimos por credor, e aqueles decorrentes de acidentes de trabalho; (Inciso com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
-  - II - os créditos gravados com direito real de garantia até o limite do valor do bem gravado; (Inciso com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
-  - III - os créditos tributários, independentemente da sua natureza e do tempo de constituição, exceto os créditos extraconcursais e as multas tributárias; (Inciso com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
-  - IV - (Revogado pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
-  - a) (Revogada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
-  - b) (Revogada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
-  - c) (Revogada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
-  - d) (Alínea acrescida pela Lei Complementar nº 147, de 7/8/2014, e revogada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 83.** A classificação dos créditos na ==falência== obedece à seguinte ordem:
+
+I - os créditos derivados da legislação trabalhista, limitados a 150 (cento e cinquenta) salários-mínimos por credor, e aqueles decorrentes de acidentes de trabalho; (Inciso com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+II - os créditos gravados com direito real de garantia até o limite do valor do bem gravado; (Inciso com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+III - os créditos tributários, independentemente da sua natureza e do tempo de constituição, exceto os créditos extraconcursais e as multas tributárias; (Inciso com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+IV - (Revogado pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+a) (Revogada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+b) (Revogada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+c) (Revogada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+d) (Alínea acrescida pela Lei Complementar nº 147, de 7/8/2014, e revogada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado (questão inédita):** A respeito da teoria geral do direito falimentar, julgue o item a seguir. Na falência, os créditos trabalhistas, sem qualquer limite de valor, preferem sempre aos créditos com garantia real. **Gabarito:** Errado. **Justificativa:** Na falência, o crédito trabalhista preferente é limitado a 150 salários-mínimos por credor; o excedente vai para quirografários, sem limite.
 
 **Art. 77 · Lei 11.101**
 
-Art. 77. A decretação da falência determina o vencimento antecipado das dívidas do devedor e dos sócios ilimitada e solidariamente responsáveis, com o abatimento proporcional dos juros, e converte todos os créditos em moeda estrangeira para a moeda do País, pelo câmbio do dia da decisão judicial, para todos os efeitos desta Lei.
+**Art. 77.** A decretação da ==falência== determina o vencimento antecipado das dívidas do devedor e dos sócios ilimitada e solidariamente responsáveis, com o abatimento proporcional dos juros, e converte todos os créditos em moeda estrangeira para a moeda do País, pelo câmbio do dia da decisão judicial, para todos os efeitos desta Lei.
+
 
 > **Como já foi cobrado (questão inédita):** A respeito da teoria geral do direito falimentar, julgue o item a seguir. A decretação da falência determina o vencimento antecipado das dívidas do devedor e dos sócios ilimitada e solidariamente responsáveis, com o abatimento proporcional dos juros. **Gabarito:** Certo. **Justificativa:** A falência gera vencimento antecipado das dívidas do devedor e dos sócios ilimitada e solidariamente responsáveis, abatidos os juros proporcionalmente.
 
@@ -2284,8 +2602,10 @@ No comércio eletrônico, a contratação ocorre fora do estabelecimento comerci
 
 **Art. 49 · Lei 8.078**
 
-Art. 49. O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecimento de produtos e serviços ocorrer fora do estabelecimento comercial, especialmente por telefone ou a domicílio.
-  - Parágrafo único. Se o consumidor exercitar o direito de arrependimento previsto neste artigo, os valores eventualmente pagos, a qualquer título, durante o prazo de reflexão, serão devolvidos, de imediato, monetariamente atualizados.
+**Art. 49.** O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de ==recebimento do produto== ou serviço, sempre que a contratação de fornecimento de produtos e serviços ocorrer ==fora do estabelecimento comercial==, especialmente por telefone ou a domicílio.
+
+Parágrafo único. Se o consumidor exercitar o ==direito de arrependimento== previsto neste artigo, os valores eventualmente pagos, a qualquer título, durante o prazo de reflexão, serão devolvidos, de imediato, monetariamente atualizados.
+
 
 > **Como já foi cobrado (questão inédita):** A respeito do comércio eletrônico, julgue o item a seguir. Exercido o direito de arrependimento em compra pela internet, os custos de devolução do produto devem ser arcados pelo consumidor. **Gabarito:** Errado. **Justificativa:** Exercido o arrependimento, os custos de devolução ficam com o fornecedor, e não com o consumidor.
 

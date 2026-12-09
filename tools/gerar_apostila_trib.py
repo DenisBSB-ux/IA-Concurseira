@@ -171,6 +171,17 @@ def tabela_bancas(sec, unica=None):     # linhas da tabela: Banca | Anos (quanti
 # ---- renderização (mesmo padrão visual da apostila de Direito Penal) ----
 def plano(t):
     t = re.sub(r'==(.+?)==', r'\1', t); t = re.sub(r'\*\*(.+?)\*\*', r'\1', t); t = re.sub(r'~~(.+?)~~', r'\1', t); return t
+def pm(t):      # texto do .md: mantém ==destaque== e **negrito** (o editor os converte como o PDF)
+    return re.sub(r'~~(.+?)~~', r'\1', t)
+def lei_md(ls):      # texto da lei como no PDF: "Art. N." em negrito, um parágrafo por linha, incisos/alíneas (•) recuados em lista
+    out = []
+    for x in ls:
+        if x.startswith('•'):
+            out.append('  - ' + pm(x.lstrip('• ').strip()))
+        else:
+            if out and out[-1] != '': out.append('')
+            out.append(re.sub(r'^(Art\.\s*[\w\-º\.]+?\.?)(\s)', r'**\1**\2', pm(x), count=1))
+    return out + ['']
 def render(ap, pdf, md):
     lg_ = ap['leg']; un_ = lg_['unica']
     from reportlab.lib.pagesizes import A4
@@ -371,10 +382,11 @@ def render(ap, pdf, md):
         L += [f'## {c["n"]}. {c["t"]}', '']
         for s in [x for x in c['secs'] if not x.get('ext')]:
             L += [f'### {s["titulo"]}', '', f'{EM[s["lv"]]} **{s["nivel"]}**{"" if s["lv"] == 4 else " · " + str(s["reais"]) + " questões de prova real"}{" · ▲ " + str(s["recentes"]) + " de 2024–26" if s["recentes"] else ""} · {s["ined"]} inéditas · {treino(s, True)}', '']
+            if s.get('anexo'): L += [f'**Teoria completa nas apostilas originais:** Anexo, p. {PAG.get("pI%d" % s["anexo"], 0)}', '']
             if s['chaves']: L += ['**Palavras-chave:** ' + ' · '.join(s['chaves']), '']
             if s['bancas']: L += ['**Banca / ano / quantidade**', '', '| ' + ' | '.join(['Ano', 'Quantidade'] if un_ else ['Banca', 'Anos (quantidade)']) + ' |', '|---|---|'] + ['| ' + ' | '.join(l) + ' |' for l in tabela_bancas(s, un_)] + ['']
             for bq in s.get('blocos', []):
-                L += [f'**{plano(bq["titulo"])}**', ''] + ([f'⚠️ **Atualizado em {bq["atualizado"]}:** {plano(bq.get("motivo", ""))}', ''] if bq.get('atualizado') else []) + [f'- {plano(x)}' for x in bq['lei']] + ['']
+                L += [f'**{plano(bq["titulo"])}**', ''] + ([f'⚠️ **Atualizado em {bq["atualizado"]}:** {plano(bq.get("motivo", ""))}', ''] if bq.get('atualizado') else []) + [f'- {pm(x)}' for x in bq['lei']] + ['']
                 for tb_ in bq.get('tabelas', []): L += [f'**{plano(tb_["titulo"])}**', '', '| ' + ' | '.join(tb_['cab']) + ' |', '|' + '---|' * len(tb_['cab'])] + ['| ' + ' | '.join(plano(x) for x in l) + ' |' for l in tb_['linhas']] + ['']
                 if bq.get('macete'): L += [f'> Macete: {plano(bq["macete"])}', '']
                 if bq.get('peg'): L += [f'> Pegadinha: {plano(bq["peg"])}', '']
@@ -385,12 +397,12 @@ def render(ap, pdf, md):
                     except Exception: pass
                 if s.get('artigos'): L += ['**Análise artigo por artigo**', '']
                 for a_ in s.get('artigos', []):
-                    L += [f'**{a_["rot"]} · {a_["sg"]}**', ''] + [('  - ' + plano(x.lstrip('• ')) if i_ else plano(x)) + '' for i_, x in enumerate(a_['linhas'])] + ['']
+                    L += [f'**{a_["rot"]} · {a_["sg"]}**', ''] + lei_md(a_['linhas']) + ['']
                     for q_ in a_['cobradas']:
                         pe = re.sub(r'\s+', ' ', re.sub(r'\*\*|==|~~', '', q_['enun'])).strip() + ((' ' + ' '.join(q_['alts'])) if q_['alts'] else '')
                         L += [f'> **Como já foi cobrado' + (' (questão inédita)' if q_['ined'] else f' — {q_["banca"]} / {q_["ano"]}') + f':** {pe[:900]} **Gabarito:** {q_["gab"]}.' + (f' **Justificativa:** {plano(q_["just"])}' if q_['just'] else ''), '']
                     if a_.get('peg'): L += [f'> **Pegadinha provável:** {plano(a_["peg"])}', '']
-            elif s['lei']: L += ['**Texto da lei**', ''] + [('  - ' + plano(x[1:].strip()) if x.startswith('•') else '- ' + plano(x)) for x in s['lei']] + ['']
+            elif s['lei']: L += ['**Texto da lei**', ''] + lei_md(s['lei']) + ['']
             elif s.get('aviso'): L += [f'> Atenção: {plano(s["aviso"])}', '']
             if s['pontos']: L += ['**O que a banca cobra**', ''] + [f'- {plano(x)}' for x in s['pontos']] + ['']
             if s.get('macete'): L += [f'> Macete: {plano(s["macete"])}', '']

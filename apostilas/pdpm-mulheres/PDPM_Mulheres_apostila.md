@@ -68,7 +68,8 @@ O acompanhamento, a articulação, o monitoramento e a avaliação periódica do
 
 **Art. 8 · Decreto 42.590**
 
-Art. 8º O Comitê de Articulação e Monitoramento deliberará mediante resolução, por maioria simples dos presentes, tendo sua coordenadora o voto de qualidade no caso de empate.
+**Art. 8º** O Comitê de Articulação e Monitoramento deliberará mediante resolução, por maioria simples dos presentes, tendo sua coordenadora o voto de qualidade no caso de empate.
+
 
 > **Como já foi cobrado — Elaboração própria / 2021:** Em caso de empate nas votações ocorridas durante as reuniões ordinárias ou extraordinárias do Comitê de Articulação e Monitoramento (CAM), caberá à Coordenadora do Comitê, cargo ocupado pela Secretária de Estado da Mulher, o exercício do voto de qualidade. **Gabarito:** Certo. **Justificativa:** No empate, a Secretária de Estado da Mulher, coordenadora do CAM, tem o voto de qualidade.
 
@@ -78,13 +79,15 @@ Art. 8º O Comitê de Articulação e Monitoramento deliberará mediante resolu�
 
 **Art. 3 · Decreto 42.590**
 
-Art. 3º O acompanhamento, a articulação, o monitoramento e a avaliação periódica quanto ao cumprimento dos objetivos, metas e ações definidos no II PDPM, será implementado pelo Comitê de Articulação e Monitoramento do II PDPM, instituído nos termos deste Decreto e vinculado à Secretaria de Estado da Mulher do Distrito Federal.
+**Art. 3º** O acompanhamento, a articulação, o monitoramento e a avaliação periódica quanto ao cumprimento dos objetivos, metas e ações definidos no II PDPM, será implementado pelo Comitê de Articulação e Monitoramento do II PDPM, instituído nos termos deste Decreto e vinculado à Secretaria de Estado da Mulher do Distrito Federal.
+
 
 > **Como já foi cobrado — Elaboração própria / s/d:** O II Plano Distrital de Políticas para as Mulheres (II PDPM-DF) foi elaborado e coordenado administrativamente pelo Comitê de Articulação e Monitoramento (CAM), cabendo ao Conselho dos Direitos da Mulher do Distrito Federal (CDM) exercer de forma restrita o acompanhamento e a avaliação anual do cumprimento das metas. **Gabarito:** Errado. **Justificativa:** O CDM elaborou o plano; o CAM o acompanha, articula, monitora e avalia: o item inverte os papéis.
 
 **Art. 11 · Decreto 42.590**
 
-Art. 11. As atividades dos membros do Comitê de Articulação e Monitoramento e das câmaras técnicas são consideradas serviço público relevante, não remunerado.
+**Art. 11.** As atividades dos membros do Comitê de Articulação e Monitoramento e das câmaras técnicas são consideradas serviço público relevante, não remunerado.
+
 
 > **Como já foi cobrado — IADES, Auditor de Atividades Urbanas / 2023:** O Decreto Distrital n.º 42.590/2021 estabelece que as atividades exercidas pelos membros do Comitê de Articulação e Monitoramento (CAM) e das câmaras técnicas são de caráter voluntário e consideradas serviço público relevante, não remunerado. **Gabarito:** Certo. **Justificativa:** A atividade no CAM e nas câmaras técnicas é serviço público relevante, não remunerado.
 
@@ -92,35 +95,64 @@ Art. 11. As atividades dos membros do Comitê de Articulação e Monitoramento e
 
 **Art. 4 · Decreto 42.590**
 
-Art. 4º O Comitê de Articulação e Monitoramento do II PDPM de que trata o artigo anterior será integrado por:
-  - I - 4 (quatro) representantes do Conselho dos Direitos da Mulher do Distrito Federal, obrigatoriamente dentre as representações da sociedade civil; e
-  - II - 1 (uma) representante, titular e suplente, dos seguintes órgãos da Administração Pública do Distrito Federal:
-  - a) Secretaria de Estado de Economia;
-  - b) Secretaria de Estado de Saúde;
-  - c) Secretaria de Estado de Comunicação;
-  - d) Secretaria de Estado de Justiça e Cidadania;
-  - e) Secretaria de Estado da Agricultura, Abastecimento e Desenvolvimento Rural;
-  - f) Secretaria de Estado de Cultura e Economia Criativa;
-  - g) Secretaria de Estado de Transporte e Mobilidade;
-  - h) Secretaria de Estado de Esporte e Lazer;
-  - i) Secretaria de Estado de Desenvolvimento Social;
-  - j) Secretaria de Estado de Turismo;
-  - k) Secretaria de Estado de Educação;
-  - l) Secretaria de Estado de Empreendedorismo;
-  - m) Secretaria de Estado de Desenvolvimento Econômico;
-  - n) Secretaria de Estado de Trabalho;
-  - o) Secretaria de Estado de Governo;
-  - p) Secretaria de Estado de Juventude;
-  - q) Secretaria de Estado de Transporte e Mobilidade;
-  - r) Secretaria Extraordinária da Pessoa com Deficiência;
-  - s) Secretaria de Estado de Segurança Pública;
-  - t) Secretaria de Estado de Atendimento à Comunidade;
-  - u) Secretaria de Estado de Ciência, Tecnologia e Inovação;
-  - v) Secretaria de Estado Desenvolvimento Urbano e Habitação;
-  - w) Secretaria de Estado de Obras e Infraestrutura; e
-  - x) Secretaria Extraordinária da Família.
-  - §1º À Secretaria de Estado da Mulher competirá a coordenação do Comitê e indicará seus representantes nos termos do inciso II do art. 4º
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 4º** O Comitê de Articulação e Monitoramento do II PDPM de que trata o artigo anterior será integrado por:
+
+I - 4 (quatro) representantes do Conselho dos Direitos da Mulher do Distrito Federal, obrigatoriamente dentre as representações da sociedade civil; e
+
+II - 1 (uma) representante, titular e suplente, dos seguintes órgãos da Administração Pública do Distrito Federal:
+
+a) Secretaria de Estado de Economia;
+
+b) Secretaria de Estado de Saúde;
+
+c) Secretaria de Estado de Comunicação;
+
+d) Secretaria de Estado de Justiça e Cidadania;
+
+e) Secretaria de Estado da Agricultura, Abastecimento e Desenvolvimento Rural;
+
+f) Secretaria de Estado de Cultura e Economia Criativa;
+
+g) Secretaria de Estado de Transporte e Mobilidade;
+
+h) Secretaria de Estado de Esporte e Lazer;
+
+i) Secretaria de Estado de Desenvolvimento Social;
+
+j) Secretaria de Estado de Turismo;
+
+k) Secretaria de Estado de Educação;
+
+l) Secretaria de Estado de Empreendedorismo;
+
+m) Secretaria de Estado de Desenvolvimento Econômico;
+
+n) Secretaria de Estado de Trabalho;
+
+o) Secretaria de Estado de Governo;
+
+p) Secretaria de Estado de Juventude;
+
+q) Secretaria de Estado de Transporte e Mobilidade;
+
+r) Secretaria Extraordinária da Pessoa com Deficiência;
+
+s) Secretaria de Estado de Segurança Pública;
+
+t) Secretaria de Estado de Atendimento à Comunidade;
+
+u) Secretaria de Estado de Ciência, Tecnologia e Inovação;
+
+v) Secretaria de Estado Desenvolvimento Urbano e Habitação;
+
+w) Secretaria de Estado de Obras e Infraestrutura; e
+
+x) Secretaria Extraordinária da Família.
+
+§1º À Secretaria de Estado da Mulher competirá a coordenação do Comitê e indicará seus representantes nos termos do inciso II do art. 4º
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — Elaboração própria / 2021:** Nos termos das diretrizes de composição do Comitê de Articulação e Monitoramento (CAM), estabelecidas pelo Decreto nº 42.590/2021, o Conselho dos Direitos da Mulher do Distrito Federal (CDM) indicará 4 (quatro) representantes, os quais deverão ser recrutados obrigatoriamente dentre os representantes governamentais e não governamentais paritários do órgão. **Gabarito:** Errado. **Justificativa:** Os 4 representantes do CDM no CAM saem obrigatoriamente da sociedade civil, não de representantes governamentais.
 
@@ -175,9 +207,12 @@ O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, ori
 
 **Art. 3 · Lei 11.340**
 
-Art. 3º Serão asseguradas às mulheres as condições para o exercício efetivo dos direitos à vida, à segurança, à saúde, à alimentação, à educação, à cultura, à moradia, ao acesso à justiça, ao esporte, ao lazer, ao trabalho, à cidadania, à liberdade, à dignidade, ao respeito e à convivência familiar e comunitária.
-  - § 1º O poder público desenvolverá políticas que visem garantir os direitos humanos das mulheres no âmbito das relações domésticas e familiares no sentido de resguardá-las de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão.
-  - § 2º Cabe à família, à sociedade e ao poder público criar as condições necessárias para o efetivo exercício dos direitos enunciados no caput.
+**Art. 3º** Serão asseguradas às mulheres as condições para o exercício efetivo dos direitos à vida, à segurança, à saúde, à alimentação, à educação, à cultura, à moradia, ao acesso à justiça, ao esporte, ao lazer, ao trabalho, à cidadania, à liberdade, à dignidade, ao respeito e à convivência familiar e comunitária.
+
+§ 1º O ==poder público== desenvolverá políticas que visem garantir os ==direitos humanos das mulheres== no âmbito das ==relações domésticas e familiares== no sentido de resguardá-las de toda forma de negligência, discriminação, exploração, ==violência==, crueldade e opressão.
+
+§ 2º Cabe à família, à sociedade e ao ==poder público== criar as condições necessárias para o efetivo exercício dos direitos enunciados no caput.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Cabe ao poder público o desenvolvimento de políticas públicas voltadas à garantia dos direitos humanos da mulher no âmbito das relações domésticas e familiares, com o intuito de resguardá-la de todas as formas de violência, discriminação e opressão. **Gabarito:** Certo. **Justificativa:** O Poder Público desenvolve políticas para garantir os direitos humanos das mulheres nas relações domésticas e familiares, protegendo-as de toda forma de violência, discriminação e opressão.
 
@@ -187,7 +222,8 @@ Art. 3º Serão asseguradas às mulheres as condições para o exercício efetiv
 
 **Art. 2 · Lei 11.340**
 
-Art. 2º Toda mulher, independentemente de classe, raça, etnia, orientação sexual, renda, cultura, nível educacional, idade e religião, goza dos direitos fundamentais inerentes à pessoa humana, sendo-lhe asseguradas as oportunidades e facilidades para viver sem violência, preservar sua saúde física e mental e seu aperfeiçoamento moral, intelectual e social.
+**Art. 2º** ==Toda mulher==, independentemente de classe, raça, etnia, orientação sexual, renda, cultura, nível educacional, idade e religião, goza dos ==direitos fundamentais== inerentes à pessoa humana, sendo-lhe asseguradas as oportunidades e facilidades para viver sem ==violência==, preservar sua saúde física e mental e seu aperfeiçoamento moral, intelectual e social.
+
 
 > **Como já foi cobrado — Elaboração própria / s/d:** É assegurado à mulher em situação de violência doméstica e familiar o exercício efetivo dos direitos à vida, à segurança, à saúde e à dignidade, entre outros, desde que ela resida no âmbito da unidade doméstica com o agressor. **Gabarito:** Errado. **Justificativa:** Os direitos do art. 2º valem para toda mulher, sem condição de coabitar com o agressor.
 
@@ -231,12 +267,18 @@ O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, ori
 
 **Art. 7 · Lei 11.340**
 
-Art. 7º São formas de violência doméstica e familiar contra a mulher, entre outras:
-  - I - a violência física, entendida como qualquer conduta que ofenda sua integridade ou saúde corporal;
-  - II - a violência psicológica, entendida como qualquer conduta que lhe cause dano emocional e diminuição da autoestima ou que lhe prejudique e perturbe o pleno desenvolvimento ou que vise degradar ou controlar suas ações, comportamentos, crenças e decisões, mediante ameaça, constrangimento, humilhação, manipulação, isolamento, vigilância constante, perseguição contumaz, insulto, chantagem, violação de sua intimidade, ridicularização, exploração e limitação do direito de ir e vir ou qualquer outro meio que lhe cause prejuízo à saúde psicológica e à autodeterminação; (Redação dada pela Lei nº 13.772, de 2018)
-  - III - a violência sexual, entendida como qualquer conduta que a constranja a presenciar, a manter ou a participar de relação sexual não desejada, mediante intimidação, ameaça, coação ou uso da força; que a induza a comercializar ou a utilizar, de qualquer modo, a sua sexualidade, que a impeça de usar qualquer método contraceptivo ou que a force ao matrimônio, à gravidez, ao aborto ou à prostituição, mediante coação, chantagem, suborno ou manipulação; ou que limite ou anule o exercício de seus direitos sexuais e reprodutivos;
-  - IV - a violência patrimonial, entendida como qualquer conduta que configure retenção, subtração, destruição parcial ou total de seus objetos, instrumentos de trabalho, documentos pessoais, bens, valores e direitos ou recursos econômicos, incluindo os destinados a satisfazer suas necessidades;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 7º** São ==formas de violência== doméstica e familiar contra a mulher, entre outras:
+
+I - a violência física, entendida como qualquer conduta que ofenda sua integridade ou saúde corporal;
+
+II - a ==violência psicológica==, entendida como qualquer conduta que lhe cause dano emocional e diminuição da autoestima ou que lhe prejudique e perturbe o pleno desenvolvimento ou que vise degradar ou controlar suas ações, comportamentos, crenças e decisões, mediante ameaça, constrangimento, humilhação, manipulação, isolamento, vigilância constante, perseguição contumaz, insulto, chantagem, violação de sua intimidade, ridicularização, exploração e limitação do direito de ir e vir ou qualquer outro meio que lhe cause prejuízo à saúde psicológica e à autodeterminação; (Redação dada pela Lei nº 13.772, de 2018)
+
+III - a ==violência sexual==, entendida como qualquer conduta que a constranja a presenciar, a manter ou a participar de relação sexual não desejada, mediante intimidação, ameaça, coação ou uso da força; que a induza a comercializar ou a utilizar, de qualquer modo, a sua sexualidade, que a impeça de usar qualquer método contraceptivo ou que a force ao matrimônio, à gravidez, ao aborto ou à prostituição, mediante coação, chantagem, suborno ou manipulação; ou que limite ou anule o exercício de seus direitos sexuais e reprodutivos;
+
+IV - a ==violência patrimonial==, entendida como qualquer conduta que configure retenção, subtração, destruição parcial ou total de seus objetos, instrumentos de trabalho, documentos pessoais, bens, valores e direitos ou recursos econômicos, incluindo os destinados a satisfazer suas necessidades;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Em relação às formas de violência doméstica e familiar contra a mulher, julgue os itens seguintes, conforme a Lei Maria da Penha. I. Configura-se violência psicológica quando o agente pratica qualquer conduta que ofenda a dignidade da mulher por meio, por exemplo, da prática de injúria. II. De acordo com a Lei Maria da Penha, a violência doméstica e familiar contra a mulher constitui uma das formas de violação dos direitos humanos. III. A violência física é caracterizada pela prática de qualquer conduta que vise controlar as ações da mulher, mediante ameaça, vigilância constante, perseguição contumaz, exploração e limitação do seu direito de ir e vir. Assinale a opção correta. - A) Apenas o item I está certo. - B) Apenas o item II está certo. - C) Apenas os itens I e III estão certos. - D) Apenas os itens II e III estão certos. - E) Todos os itens estão certos. **Gabarito:** B. **Justificativa:** A violência doméstica é forma de violação dos direitos humanos (item II); injúria é violência moral (item I) e controle é violência psicológica (item III).
 
@@ -246,11 +288,16 @@ Art. 7º São formas de violência doméstica e familiar contra a mulher, entre 
 
 **Art. 5 · Lei 11.340**
 
-Art. 5º Para os efeitos desta Lei, configura violência doméstica e familiar contra a mulher qualquer ação ou omissão baseada no gênero que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial: (Vide Lei complementar nº 150, de 2015)
-  - I - no âmbito da unidade doméstica, compreendida como o espaço de convívio permanente de pessoas, com ou sem vínculo familiar, inclusive as esporadicamente agregadas;
-  - II - no âmbito da família, compreendida como a comunidade formada por indivíduos que são ou se consideram aparentados, unidos por laços naturais, por afinidade ou por vontade expressa;
-  - III - em qualquer relação íntima de afeto, na qual o agressor conviva ou tenha convivido com a ofendida, independentemente de coabitação.
-  - Parágrafo único. As relações pessoais enunciadas neste artigo independem de orientação sexual.
+**Art. 5º** Para os efeitos desta Lei, configura violência doméstica e familiar contra a mulher qualquer ação ou omissão baseada no gênero que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial: (Vide Lei complementar nº 150, de 2015)
+
+I - no âmbito da ==unidade doméstica==, compreendida como o espaço de convívio permanente de pessoas, com ou sem vínculo familiar, inclusive as esporadicamente agregadas;
+
+II - no âmbito da família, compreendida como a comunidade formada por indivíduos que são ou se consideram aparentados, unidos por laços naturais, por afinidade ou por vontade expressa;
+
+III - em qualquer ==relação íntima de afeto==, na qual o agressor conviva ou tenha convivido com a ofendida, independentemente de ==coabitação==.
+
+Parágrafo único. As relações pessoais enunciadas neste artigo independem de orientação sexual.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** A coabitação entre autor e vítima é prescindível para a configuração da violência doméstica e familiar. **Gabarito:** Certo. **Justificativa:** A coabitação é prescindível para a violência doméstica e familiar.
 
@@ -260,13 +307,15 @@ Art. 5º Para os efeitos desta Lei, configura violência doméstica e familiar c
 
 **Art. 2 · Lei 11.340**
 
-Art. 2º Toda mulher, independentemente de classe, raça, etnia, orientação sexual, renda, cultura, nível educacional, idade e religião, goza dos direitos fundamentais inerentes à pessoa humana, sendo-lhe asseguradas as oportunidades e facilidades para viver sem violência, preservar sua saúde física e mental e seu aperfeiçoamento moral, intelectual e social.
+**Art. 2º** Toda mulher, independentemente de classe, raça, etnia, orientação sexual, renda, cultura, nível educacional, idade e religião, goza dos direitos fundamentais inerentes à pessoa humana, sendo-lhe asseguradas as oportunidades e facilidades para viver sem violência, preservar sua saúde física e mental e seu aperfeiçoamento moral, intelectual e social.
+
 
 > **Como já foi cobrado — CEBRASPE / 2021:** A incidência da Lei Maria da Penha é restrita às mulheres de baixa renda ou que apresentem situação de vulnerabilidade financeira constatada no caso concreto. **Gabarito:** Errado. **Justificativa:** A lei protege toda mulher, independentemente de classe, raça, renda ou religião; não exige baixa renda.
 
 **Art. 6 · Lei 11.340**
 
-Art. 6º A violência doméstica e familiar contra a mulher constitui uma das formas de violação dos direitos humanos.
+**Art. 6º** A violência doméstica e familiar contra a mulher constitui uma das formas de violação dos direitos humanos.
+
 
 > **Como já foi cobrado — CEBRASPE / 2018:** Com relação aos instrumentos previstos na Lei Maria da Penha, assinale a opção correta. a) A agressão perpetrada contra a mulher no âmbito de união estável não é contemplada pela referida lei. b) As formas de violência de que trata a lei restringem-se à física, psicológica e moral, excluídas as demais esferas. c) A Lei Maria da Penha estabelece expressamente que a violência doméstica e familiar contra a mulher constitui uma das formas de violação dos direitos humanos. d) As medidas protetivas de urgência apenas podem ser concedidas mediante prévia instauração de inquérito policial. e) O princípio da insignificância é plenamente aplicável perante agressões corporais domésticas sem lesão grave. - A) A agressão perpetrada contra a mulher no âmbito de união estável não é contemplada pela referida lei. - B) As formas de violência de que trata a lei restringem-se à física, psicológica e moral, **Gabarito:** C. **Justificativa:** A lei diz que a violência doméstica e familiar é violação dos direitos humanos.
 
@@ -321,7 +370,8 @@ O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, ori
 
 **Art. 41 · Lei 11.340**
 
-Art. 41. Aos crimes praticados com violência doméstica e familiar contra a mulher, independentemente da pena prevista, não se aplica a Lei nº 9.099, de 26 de setembro de 1995.
+**Art. 41.** Aos crimes praticados com violência doméstica e familiar contra a mulher, independentemente da pena prevista, não se aplica a Lei nº 9.099, de 26 de setembro de 1995.
+
 
 > **Como já foi cobrado — CEBRASPE / 2021:** Ainda que ausente a materialidade de lesões corporais e tendo sido concluído pela existência da contravenção penal de vias de fato praticada em contexto de violência doméstica e familiar, é permitida a aplicação do instituto da transação penal. **Gabarito:** Errado. **Justificativa:** Transação penal não se aplica nem às contravenções praticadas com violência doméstica (art. 41; Súmula 536 do STJ).
 
@@ -329,11 +379,16 @@ Art. 41. Aos crimes praticados com violência doméstica e familiar contra a mul
 
 **Art. 5 · Lei 11.340**
 
-Art. 5º Para os efeitos desta Lei, configura violência doméstica e familiar contra a mulher qualquer ação ou omissão baseada no gênero que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial: (Vide Lei complementar nº 150, de 2015)
-  - I - no âmbito da unidade doméstica, compreendida como o espaço de convívio permanente de pessoas, com ou sem vínculo familiar, inclusive as esporadicamente agregadas;
-  - II - no âmbito da família, compreendida como a comunidade formada por indivíduos que são ou se consideram aparentados, unidos por laços naturais, por afinidade ou por vontade expressa;
-  - III - em qualquer relação íntima de afeto, na qual o agressor conviva ou tenha convivido com a ofendida, independentemente de coabitação.
-  - Parágrafo único. As relações pessoais enunciadas neste artigo independem de orientação sexual.
+**Art. 5º** Para os efeitos desta Lei, configura violência doméstica e familiar contra a mulher qualquer ação ou omissão baseada no gênero que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial: (Vide Lei complementar nº 150, de 2015)
+
+I - no âmbito da unidade doméstica, compreendida como o espaço de convívio permanente de pessoas, com ou sem vínculo familiar, inclusive as esporadicamente agregadas;
+
+II - no âmbito da família, compreendida como a comunidade formada por indivíduos que são ou se consideram aparentados, unidos por laços naturais, por afinidade ou por vontade expressa;
+
+III - em qualquer relação íntima de afeto, na qual o agressor conviva ou tenha convivido com a ofendida, independentemente de coabitação.
+
+Parágrafo único. As relações pessoais enunciadas neste artigo independem de orientação sexual.
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** No que se refere à posição dos tribunais superiores em relação à Lei n.º 11.340/2006 (Lei Maria da Penha), assinale a opção correta. - A) , assinale a opção correta. - B) Se preenchidos os requisitos da Lei n.º 9.099/1995, cabe transação penal aos crimes submetidos ao rito da Lei Maria da Penha. - C) Não se admite a substituição da pena privativa de liberdade por restritiva de direitos no caso de condenação pela contravenção de perturbação de tranquilidade. - D) Aplicam-se as disposições da Lei n.º 11.340/2003 às situações em que o agressor seja do sexo feminino, desde que comprovada a coabitação entre autor e vítima. - E) Não atrai a incidência dessa lei a hipótese em que um filho pratique violência física contra seu pai idoso. **Gabarito:** E. **Justificativa:** A lei protege a mulher; agressão do filho contra o pai idoso não atrai a Lei Maria da Penha.
 
@@ -341,8 +396,10 @@ Art. 5º Para os efeitos desta Lei, configura violência doméstica e familiar c
 
 **Art. 33 · Lei 11.340**
 
-Art. 33. Enquanto não estruturados os Juizados de Violência Doméstica e Familiar contra a Mulher, as varas criminais acumularão as competências cível e criminal para conhecer e julgar as causas decorrentes da prática de violência doméstica e familiar contra a mulher, observadas as previsões do Título IV desta Lei, subsidiada pela legislação processual pertinente.
-  - Parágrafo único. Será garantido o direito de preferência, nas varas criminais, para o processo e o julgamento das causas referidas no caput.
+**Art. 33.** Enquanto não estruturados os Juizados de Violência Doméstica e Familiar contra a Mulher, as ==varas criminais== acumularão as competências cível e criminal para conhecer e julgar as causas decorrentes da prática de violência doméstica e familiar contra a mulher, observadas as previsões do Título IV desta Lei, subsidiada pela legislação processual pertinente.
+
+Parágrafo único. Será garantido o direito de preferência, nas ==varas criminais==, para o processo e o julgamento das causas referidas no caput.
+
 
 > **Como já foi cobrado — Elaboração própria / s/d:** Enquanto não estruturados os Juizados de Violência Doméstica e Familiar contra a Mulher, as varas criminais comuns acumularão as competências cível e criminal para processar e julgar as causas decorrentes da referida violência, devendo o juiz observar o direito de preferência de tramitação de tais processos. **Gabarito:** Certo. **Justificativa:** Sem Juizado estruturado, as varas criminais acumulam as competências cível e criminal, com direito de preferência.
 
@@ -350,8 +407,10 @@ Art. 33. Enquanto não estruturados os Juizados de Violência Doméstica e Famil
 
 **Art. 39 · Lei 11.340**
 
-Art. 39. A União, os Estados, o Distrito Federal e os Municípios, no limite de suas competências e nos termos das respectivas leis de diretrizes orçamentárias, poderão estabelecer dotações orçamentárias específicas, em cada exercício financeiro, para a implementação das medidas estabelecidas nesta Lei.
-  - Parágrafo único. Na implementação das medidas estabelecidas nesta Lei, os entes federativos deverão observar, entre as prioridades de alocação de recursos, a aquisição e a manutenção de equipamentos de monitoração eletrônica para agressores e de dispositivos de segurança para as vítimas. (Incluído pela Lei nº 15.383, de 2026)
+**Art. 39.** A União, os Estados, o Distrito Federal e os Municípios, no limite de suas competências e nos termos das respectivas leis de diretrizes orçamentárias, poderão estabelecer dotações orçamentárias específicas, em cada exercício financeiro, para a implementação das medidas estabelecidas nesta Lei.
+
+Parágrafo único. Na implementação das medidas estabelecidas nesta Lei, os entes federativos deverão observar, entre as prioridades de alocação de recursos, a aquisição e a manutenção de equipamentos de monitoração eletrônica para agressores e de dispositivos de segurança para as vítimas. (Incluído pela Lei nº 15.383, de 2026)
+
 
 > **Como já foi cobrado — Elaboração própria / s/d:** Embora a criação de dotações orçamentárias específicas para a implementação de medidas contra a violência doméstica seja uma faculdade atribuída aos entes federativos, os entes que optarem por fixá-las deverão priorizar a aquisição e a manutenção de equipamentos de monitoração eletrônica para agressores e de dispositivos de segurança para as vítimas. **Gabarito:** Certo. **Justificativa:** Os entes poderão criar dotações específicas; ao implementar as medidas, devem priorizar equipamentos de monitoração e dispositivos de segurança.
 
@@ -359,8 +418,10 @@ Art. 39. A União, os Estados, o Distrito Federal e os Municípios, no limite de
 
 **Art. 38 · Lei 11.340**
 
-Art. 38. As estatísticas sobre a violência doméstica e familiar contra a mulher serão incluídas nas bases de dados dos órgãos oficiais do Sistema de Justiça e Segurança a fim de subsidiar o sistema nacional de dados e informações relativo às mulheres.
-  - Parágrafo único. As Secretarias de Segurança Pública dos Estados e do Distrito Federal poderão remeter suas informações criminais para a base de dados do Ministério da Justiça.
+**Art. 38.** As estatísticas sobre a violência doméstica e familiar contra a mulher serão incluídas nas bases de dados dos órgãos oficiais do Sistema de Justiça e Segurança a fim de subsidiar o sistema nacional de dados e informações relativo às mulheres.
+
+Parágrafo único. As Secretarias de Segurança Pública dos Estados e do Distrito Federal poderão remeter suas informações criminais para a base de dados do Ministério da Justiça.
+
 
 > **Como já foi cobrado — FUNDATEC, Farmacêutico / 2021:** As medidas protetivas de urgência serão registradas em banco de dados mantido e regulamentado pelo Conselho Nacional de Justiça, garantido o acesso do Ministério Público, da Defensoria Pública e dos órgãos de segurança pública e de assistência social, com vistas à fiscalização e à efetividade das medidas protetivas. **Gabarito:** Certo. **Justificativa:** As medidas protetivas são registradas em banco de dados do CNJ, com acesso instantâneo de MP, Defensoria, segurança pública e assistência social.
 
@@ -413,8 +474,10 @@ O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, ori
 
 **Art. 16 · Lei 11.340**
 
-Art. 16. Nas ações penais públicas condicionadas à representação da ofendida de que trata esta Lei, só será admitida a renúncia à representação perante o juiz, em audiência especialmente designada com tal finalidade, antes do recebimento da denúncia e ouvido o Ministério Público. (Vide ADI 7267)
-  - Parágrafo único. A audiência prevista no caput deste artigo tem por objetivo confirmar a retratação da vítima, não a representação, e somente será designada pelo juiz mediante manifestação expressa de seu desejo de se retratar, apresentada por escrito ou oralmente antes do recebimento da denúncia, devendo a retratação ser devidamente registrada nos autos. (Incluído pela Lei nº 15.380, de 2026)
+**Art. 16.** Nas ações penais públicas condicionadas à representação da ofendida de que trata esta Lei, só será admitida a ==renúncia à representação== perante o juiz, em ==audiência especialmente designada== com tal finalidade, antes do ==recebimento da denúncia== e ouvido o Ministério Público. (Vide ADI 7267)
+
+Parágrafo único. A audiência prevista no caput deste artigo tem por objetivo confirmar a ==retratação== da vítima, não a representação, e somente será designada pelo juiz mediante manifestação expressa de seu desejo de se retratar, apresentada por escrito ou oralmente antes do ==recebimento da denúncia==, devendo a ==retratação== ser devidamente registrada nos autos. (Incluído pela Lei nº 15.380, de 2026)
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** A audiência de que trata o artigo 16 da Lei Maria da Penha é de comparecimento obrigatório para a vítima que deseja prosseguir com a persecução penal. **Gabarito:** Errado. **Justificativa:** A audiência do art. 16 só ocorre se a vítima manifestar o desejo de se retratar; quem quer prosseguir não precisa comparecer.
 
@@ -422,8 +485,10 @@ Art. 16. Nas ações penais públicas condicionadas à representação da ofendi
 
 **Art. 14 · Lei 11.340**
 
-Art. 14. Os Juizados de Violência Doméstica e Familiar contra a Mulher, órgãos da Justiça Ordinária com competência cível e criminal, poderão ser criados pela União, no Distrito Federal e nos Territórios, e pelos Estados, para o processo, o julgamento e a execução das causas decorrentes da prática de violência doméstica e familiar contra a mulher.
-  - Parágrafo único. Os atos processuais poderão realizar-se em horário noturno, conforme dispuserem as normas de organização judiciária.
+**Art. 14.** Os Juizados de Violência Doméstica e Familiar contra a Mulher, órgãos da Justiça Ordinária com competência cível e criminal, poderão ser criados pela União, no Distrito Federal e nos Territórios, e pelos Estados, para o processo, o julgamento e a execução das causas decorrentes da prática de violência doméstica e familiar contra a mulher.
+
+Parágrafo único. Os atos processuais poderão realizar-se em horário noturno, conforme dispuserem as normas de organização judiciária.
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** A opção da ofendida pela propositura da ação de divórcio no Juizado de Violência Doméstica e Familiar contra a Mulher atrai para este órgão a competência para julgar a partilha dos bens comuns do casal. **Gabarito:** Errado. **Justificativa:** A partilha de bens fica fora da competência do Juizado, mesmo que o divórcio seja ali proposto.
 
@@ -433,7 +498,8 @@ Art. 14. Os Juizados de Violência Doméstica e Familiar contra a Mulher, órgã
 
 **Art. 17 · Lei 11.340**
 
-Art. 17. É vedada a aplicação, nos casos de violência doméstica e familiar contra a mulher, de penas de cesta básica ou outras de prestação pecuniária, bem como a substituição de pena que implique o pagamento isolado de multa.
+**Art. 17.** É vedada a aplicação, nos casos de violência doméstica e familiar contra a mulher, de penas de ==cesta básica== ou outras de ==prestação pecuniária==, bem como a substituição de pena que implique o pagamento isolado de multa.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Nos casos de violência doméstica e familiar contra a mulher, é vedada a aplicação de penas de cesta básica ou outras de prestação pecuniária, bem como a substituição de pena que implique o pagamento isolado de multa. **Gabarito:** Certo. **Justificativa:** Cesta básica e outras penas pecuniárias são vedadas, assim como a substituição que implique pagamento isolado de multa.
 
@@ -491,19 +557,32 @@ O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, ori
 
 **Art. 22 · Lei 11.340**
 
-Art. 22. Constatada a prática de violência doméstica e familiar contra a mulher, nos termos desta Lei, o juiz poderá aplicar, de imediato, ao agressor, em conjunto ou separadamente, as seguintes medidas protetivas de urgência, entre outras:
-  - I - suspensão da posse ou restrição do porte de armas, com comunicação ao órgão competente, nos termos da Lei nº 10.826, de 22 de dezembro de 2003 ;
-  - II - afastamento do lar, domicílio ou local de convivência com a ofendida;
-  - III - proibição de determinadas condutas, entre as quais:
-  - a) aproximação da ofendida, de seus familiares e das testemunhas, fixando o limite mínimo de distância entre estes e o agressor;
-  - b) contato com a ofendida, seus familiares e testemunhas por qualquer meio de comunicação;
-  - c) freqüentação de determinados lugares a fim de preservar a integridade física e psicológica da ofendida;
-  - IV - restrição ou suspensão de visitas aos dependentes menores, ouvida a equipe de atendimento multidisciplinar ou serviço similar;
-  - V - prestação de alimentos provisionais ou provisórios.
-  - VI – comparecimento do agressor a programas de recuperação e reeducação; e (Incluído pela Lei nº 13.984, de 2020)
-  - VII – acompanhamento psicossocial do agressor, por meio de atendimento individual e/ou em grupo de apoio. (Incluído pela Lei nº 13.984, de 2020)
-  - VIII – monitoração eletrônica, disponibilizando-se à vítima aplicação ou dispositivo de segurança que alerte sobre eventual aproximação do agressor. (Vide Decreto nº 13.084, de 2026) (Incluído pela Lei nº 15.383, de 2026)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 22.** Constatada a prática de violência doméstica e familiar contra a mulher, nos termos desta Lei, o juiz poderá aplicar, de imediato, ao agressor, em conjunto ou separadamente, as seguintes ==medidas protetivas de urgência==, entre outras:
+
+I - suspensão da posse ou restrição do porte de armas, com comunicação ao órgão competente, nos termos da Lei nº 10.826, de 22 de dezembro de 2003 ;
+
+II - ==afastamento do lar==, domicílio ou local de convivência com a ofendida;
+
+III - proibição de determinadas condutas, entre as quais:
+
+a) aproximação da ofendida, de seus familiares e das testemunhas, fixando o limite mínimo de distância entre estes e o agressor;
+
+b) contato com a ofendida, seus familiares e testemunhas por qualquer meio de comunicação;
+
+c) freqüentação de determinados lugares a fim de preservar a integridade física e psicológica da ofendida;
+
+IV - restrição ou suspensão de visitas aos dependentes menores, ouvida a equipe de atendimento multidisciplinar ou serviço similar;
+
+V - prestação de alimentos provisionais ou provisórios.
+
+VI – comparecimento do agressor a programas de recuperação e reeducação; e (Incluído pela Lei nº 13.984, de 2020)
+
+VII – acompanhamento psicossocial do agressor, por meio de atendimento individual e/ou em grupo de apoio. (Incluído pela Lei nº 13.984, de 2020)
+
+VIII – ==monitoração eletrônica==, disponibilizando-se à vítima aplicação ou dispositivo de segurança que alerte sobre eventual aproximação do agressor. (Vide Decreto nº 13.084, de 2026) (Incluído pela Lei nº 15.383, de 2026)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Após a constatação da prática de violência doméstica e familiar contra a mulher, o juiz pode, entre outras medidas protetivas de urgência, determinar que o agressor frequente programas de recuperação e reeducação e inicie acompanhamento psicossocial. **Gabarito:** Certo. **Justificativa:** O agressor pode ser obrigado a programas de recuperação e reeducação e a acompanhamento psicossocial.
 
@@ -513,12 +592,18 @@ Art. 22. Constatada a prática de violência doméstica e familiar contra a mulh
 
 **Art. 24 · Lei 11.340**
 
-Art. 24. Para a proteção patrimonial dos bens da sociedade conjugal ou daqueles de propriedade particular da mulher, o juiz poderá determinar, liminarmente, as seguintes medidas, entre outras:
-  - I - restituição de bens indevidamente subtraídos pelo agressor à ofendida;
-  - II - proibição temporária para a celebração de atos e contratos de compra, venda e locação de propriedade em comum, salvo expressa autorização judicial;
-  - III - suspensão das procurações conferidas pela ofendida ao agressor;
-  - IV - prestação de caução provisória, mediante depósito judicial, por perdas e danos materiais decorrentes da prática de violência doméstica e familiar contra a ofendida.
-  - Parágrafo único. Deverá o juiz oficiar ao cartório competente para os fins previstos nos incisos II e III deste artigo. Seção IV (Incluído pela Lei nº 13.641, de 2018) Do Crime de Descumprimento de Medidas Protetivas de Urgência Descumprimento de Medidas Protetivas de Urgência
+**Art. 24.** Para a proteção patrimonial dos bens da sociedade conjugal ou daqueles de propriedade particular da mulher, o juiz poderá determinar, liminarmente, as seguintes medidas, entre outras:
+
+I - restituição de bens indevidamente subtraídos pelo agressor à ofendida;
+
+II - proibição temporária para a celebração de atos e contratos de compra, venda e locação de propriedade em comum, salvo expressa autorização judicial;
+
+III - suspensão das procurações conferidas pela ofendida ao agressor;
+
+IV - prestação de caução provisória, mediante depósito judicial, por perdas e danos materiais decorrentes da prática de violência doméstica e familiar contra a ofendida.
+
+Parágrafo único. Deverá o juiz oficiar ao cartório competente para os fins previstos nos incisos II e III deste artigo. Seção IV (Incluído pela Lei nº 13.641, de 2018) Do Crime de Descumprimento de ==Medidas Protetivas de Urgência== Descumprimento de ==Medidas Protetivas de Urgência==
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** O descumprimento da decisão judicial que defere medidas protetivas de urgência configura crime e, na hipótese de prisão em flagrante do agente que o cometer, a fiança poderá ser concedida pela autoridade policial ou judicial. **Gabarito:** Errado. **Justificativa:** Descumprir medida protetiva é crime e, em flagrante, só o juiz concede fiança.
 
@@ -528,13 +613,20 @@ Art. 24. Para a proteção patrimonial dos bens da sociedade conjugal ou daquele
 
 **Art. 19 · Lei 11.340**
 
-Art. 19. As medidas protetivas de urgência poderão ser concedidas pelo juiz, a requerimento do Ministério Público ou a pedido da ofendida.
-  - § 1º As medidas protetivas de urgência poderão ser concedidas de imediato, independentemente de audiência das partes e de manifestação do Ministério Público, devendo este ser prontamente comunicado.
-  - § 2º As medidas protetivas de urgência serão aplicadas isolada ou cumulativamente, e poderão ser substituídas a qualquer tempo por outras de maior eficácia, sempre que os direitos reconhecidos nesta Lei forem ameaçados ou violados.
-  - § 3º Poderá o juiz, a requerimento do Ministério Público ou a pedido da ofendida, conceder novas medidas protetivas de urgência ou rever aquelas já concedidas, se entender necessário à proteção da ofendida, de seus familiares e de seu patrimônio, ouvido o Ministério Público.
-  - § 4º As medidas protetivas de urgência serão concedidas em juízo de cognição sumária a partir do depoimento da ofendida perante a autoridade policial ou da apresentação de suas alegações escritas e poderão ser indeferidas no caso de avaliação pela autoridade de inexistência de risco à integridade física, psicológica, sexual, patrimonial ou moral da ofendida ou de seus dependentes. (Incluído pela Lei nº 14.550, de 2023)
-  - § 5º As medidas protetivas de urgência serão concedidas independentemente da tipificação penal da violência, do ajuizamento de ação penal ou cível, da existência de inquérito policial ou do registro de boletim de ocorrência. (Incluído pela Lei nº 14.550, de 2023)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 19.** As ==medidas protetivas de urgência== poderão ser concedidas pelo juiz, a requerimento do Ministério Público ou a pedido da ofendida.
+
+§ 1º As ==medidas protetivas de urgência== poderão ser concedidas de imediato, independentemente de audiência das partes e de manifestação do Ministério Público, devendo este ser prontamente comunicado.
+
+§ 2º As ==medidas protetivas de urgência== serão aplicadas isolada ou cumulativamente, e poderão ser substituídas a qualquer tempo por outras de maior eficácia, sempre que os direitos reconhecidos nesta Lei forem ameaçados ou violados.
+
+§ 3º Poderá o juiz, a requerimento do Ministério Público ou a pedido da ofendida, conceder novas ==medidas protetivas de urgência== ou rever aquelas já concedidas, se entender necessário à proteção da ofendida, de seus familiares e de seu patrimônio, ouvido o Ministério Público.
+
+§ 4º As ==medidas protetivas de urgência== serão concedidas em juízo de cognição sumária a partir do depoimento da ofendida perante a autoridade policial ou da apresentação de suas alegações escritas e poderão ser indeferidas no caso de avaliação pela autoridade de inexistência de risco à integridade física, psicológica, sexual, patrimonial ou moral da ofendida ou de seus dependentes. (Incluído pela Lei nº 14.550, de 2023)
+
+§ 5º As ==medidas protetivas de urgência== serão concedidas independentemente da ==tipificação penal== da violência, do ajuizamento de ação penal ou cível, da existência de inquérito policial ou do registro de boletim de ocorrência. (Incluído pela Lei nº 14.550, de 2023)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Para a concessão das medidas protetivas de urgência, é preciso que haja, ao menos, o registro do boletim de ocorrência ou a instauração de inquérito policial. **Gabarito:** Errado. **Justificativa:** As medidas protetivas são concedidas sem exigir boletim de ocorrência ou inquérito.
 
@@ -544,13 +636,20 @@ Art. 19. As medidas protetivas de urgência poderão ser concedidas pelo juiz, a
 
 **Art. 23 · Lei 11.340**
 
-Art. 23. Poderá o juiz, quando necessário, sem prejuízo de outras medidas:
-  - I - encaminhar a ofendida e seus dependentes a programa oficial ou comunitário de proteção ou de atendimento;
-  - II - determinar a recondução da ofendida e a de seus dependentes ao respectivo domicílio, após afastamento do agressor;
-  - III - determinar o afastamento da ofendida do lar, sem prejuízo dos direitos relativos a bens, guarda dos filhos e alimentos;
-  - IV - determinar a separação de corpos.
-  - V - determinar a matrícula dos dependentes da ofendida em instituição de educação básica mais próxima do seu domicílio, ou a transferência deles para essa instituição, independentemente da existência de vaga. (Incluído pela Lei nº 13.882, de 2019)
-  - VI – conceder à ofendida auxílio-aluguel, com valor fixado em função de sua situação de vulnerabilidade social e econômica, por período não superior a 6 (seis) meses. (Incluído pela Lei nº 14.674, de 2023)
+**Art. 23.** Poderá o juiz, quando necessário, sem prejuízo de outras medidas:
+
+I - encaminhar a ofendida e seus dependentes a programa oficial ou comunitário de proteção ou de atendimento;
+
+II - determinar a recondução da ofendida e a de seus dependentes ao respectivo domicílio, após afastamento do agressor;
+
+III - determinar o afastamento da ofendida do lar, sem prejuízo dos direitos relativos a bens, guarda dos filhos e alimentos;
+
+IV - determinar a separação de corpos.
+
+V - determinar a matrícula dos dependentes da ofendida em instituição de educação básica mais próxima do seu domicílio, ou a transferência deles para essa instituição, independentemente da existência de vaga. (Incluído pela Lei nº 13.882, de 2019)
+
+VI – conceder à ofendida ==auxílio-aluguel==, com valor fixado em função de sua situação de vulnerabilidade social e econômica, por período não superior a 6 (seis) meses. (Incluído pela Lei nº 14.674, de 2023)
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Mesmo diante da constatação da vulnerabilidade social e econômica da mulher vítima de violência doméstica, a legislação vigente não autoriza o juiz a conceder auxílio-aluguel à vítima. **Gabarito:** Errado. **Justificativa:** O juiz pode conceder auxílio-aluguel por período não superior a 6 meses, conforme a vulnerabilidade social e econômica.
 
@@ -558,8 +657,10 @@ Art. 23. Poderá o juiz, quando necessário, sem prejuízo de outras medidas:
 
 **Art. 20 · Lei 11.340**
 
-Art. 20. Em qualquer fase do inquérito policial ou da instrução criminal, caberá a prisão preventiva do agressor, decretada pelo juiz, de ofício, a requerimento do Ministério Público ou mediante representação da autoridade policial.
-  - Parágrafo único. O juiz poderá revogar a prisão preventiva se, no curso do processo, verificar a falta de motivo para que subsista, bem como de novo decretá-la, se sobrevierem razões que a justifiquem.
+**Art. 20.** Em qualquer fase do inquérito policial ou da instrução criminal, caberá a prisão preventiva do agressor, decretada pelo juiz, de ofício, a requerimento do Ministério Público ou mediante representação da autoridade policial.
+
+Parágrafo único. O juiz poderá revogar a prisão preventiva se, no curso do processo, verificar a falta de motivo para que subsista, bem como de novo decretá-la, se sobrevierem razões que a justifiquem.
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** Em qualquer fase do inquérito policial ou da instrução criminal, caberá a prisão preventiva do agressor, decretada pelo juiz, de ofício, a requerimento do Ministério Público ou mediante representação da autoridade policial. **Gabarito:** Errado. **Justificativa:** O texto do art. 20 ainda fala em decretação "de ofício", mas o gabarito segue o CPP (Pacote Anticrime), que veda a preventiva de ofício.
 
@@ -567,29 +668,42 @@ Art. 20. Em qualquer fase do inquérito policial ou da instrução criminal, cab
 
 **Art. 9 · Lei 11.340**
 
-Art. 9º A assistência à mulher em situação de violência doméstica e familiar será prestada em caráter prioritário no Sistema Único de Saúde (SUS) e no Sistema Único de Segurança Pública (Susp), de forma articulada e conforme os princípios e as diretrizes previstos na Lei nº 8.742, de 7 de dezembro de 1993 (Lei Orgânica da Assistência Social), e em outras normas e políticas públicas de proteção, e emergencialmente, quando for o caso. (Redação dada pela Lei nº 14.887, de 2024)
-  - § 1º O juiz determinará, por prazo certo, a inclusão da mulher em situação de violência doméstica e familiar no cadastro de programas assistenciais do governo federal, estadual e municipal.
-  - § 2º O juiz assegurará à mulher em situação de violência doméstica e familiar, para preservar sua integridade física e psicológica:
-  - I - acesso prioritário à remoção quando servidora pública, integrante da administração direta ou indireta;
-  - II - manutenção do vínculo trabalhista, quando necessário o afastamento do local de trabalho, por até seis meses.
-  - III - encaminhamento à assistência judiciária, quando for o caso, inclusive para eventual ajuizamento da ação de separação judicial, de divórcio, de anulação de casamento ou de dissolução de união estável perante o juízo competente. (Incluído pela Lei nº 13.894, de 2019)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 9º** A assistência à mulher em situação de violência doméstica e familiar será prestada em caráter prioritário no Sistema Único de Saúde (SUS) e no Sistema Único de Segurança Pública (Susp), de forma articulada e conforme os princípios e as diretrizes previstos na Lei nº 8.742, de 7 de dezembro de 1993 (Lei Orgânica da Assistência Social), e em outras normas e políticas públicas de proteção, e emergencialmente, quando for o caso. (Redação dada pela Lei nº 14.887, de 2024)
+
+§ 1º O juiz determinará, por prazo certo, a inclusão da mulher em situação de violência doméstica e familiar no cadastro de programas assistenciais do governo federal, estadual e municipal.
+
+§ 2º O juiz assegurará à mulher em situação de violência doméstica e familiar, para preservar sua integridade física e psicológica:
+
+I - acesso prioritário à remoção quando servidora pública, integrante da administração direta ou indireta;
+
+II - manutenção do vínculo trabalhista, quando necessário o afastamento do local de trabalho, por até seis meses.
+
+III - encaminhamento à assistência judiciária, quando for o caso, inclusive para eventual ajuizamento da ação de separação judicial, de divórcio, de anulação de casamento ou de dissolução de união estável perante o juízo competente. (Incluído pela Lei nº 13.894, de 2019)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** A prática de violência física e sexual contra a mulher encontra sanções no âmbito do ordenamento jurídico nacional, mas a prática de violência patrimonial não encontra sanções no âmbito do ordenamento jurídico nacional. **Gabarito:** Errado. **Justificativa:** A violência patrimonial tem sanções: a lei obriga o agressor a ressarcir todos os danos e prevê medidas protetivas patrimoniais.
 
 **Art. 15 · Lei 11.340**
 
-Art. 15. É competente, por opção da ofendida, para os processos cíveis regidos por esta Lei, o Juizado:
-  - I - do seu domicílio ou de sua residência;
-  - II - do lugar do fato em que se baseou a demanda;
-  - III - do domicílio do agressor.
+**Art. 15.** É competente, por opção da ofendida, para os processos cíveis regidos por esta Lei, o Juizado:
+
+I - do seu domicílio ou de sua residência;
+
+II - do lugar do fato em que se baseou a demanda;
+
+III - do domicílio do agressor.
+
 
 > **Como já foi cobrado — CEBRASPE / 2020:** Conforme entendimento jurisprudencial do Superior Tribunal de Justiça (STJ), no caso de crime de ameaça perpetrado contra a mulher por meio de redes sociais na Internet no contexto doméstico, o juízo territorialmente competente para apreciar o pedido de medidas protetivas de urgência é aquele correspondente ao local onde a vítima tomou conhecimento das intimidações. **Gabarito:** Certo. **Justificativa:** Nas ameaças pela internet, o STJ fixa a competência para as medidas protetivas no foro do local em que a vítima tomou conhecimento.
 
 **Art. 21 · Lei 11.340**
 
-Art. 21. A ofendida deverá ser notificada dos atos processuais relativos ao agressor, especialmente dos pertinentes ao ingresso e à saída da prisão, sem prejuízo da intimação do advogado constituído ou do defensor público.
-  - Parágrafo único. A ofendida não poderá entregar intimação ou notificação ao agressor . Seção II Das Medidas Protetivas de Urgência que Obrigam o Agressor
+**Art. 21.** A ofendida deverá ser notificada dos atos processuais relativos ao agressor, especialmente dos pertinentes ao ingresso e à saída da prisão, sem prejuízo da intimação do advogado constituído ou do defensor público.
+
+Parágrafo único. A ofendida não poderá entregar intimação ou notificação ao agressor . Seção II Das ==Medidas Protetivas de Urgência== que Obrigam o Agressor
+
 
 > **Como já foi cobrado — Elaboração própria / s/d:** É vedado ao agressor entregar intimação ou notificação à ofendida referente aos atos do processo. **Gabarito:** Certo. **Justificativa:** É vedado entregar intimação ou notificação à ofendida por intermédio do agressor.
 
@@ -642,13 +756,20 @@ O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, ori
 
 **Art. 9 · Lei 11.340**
 
-Art. 9º A assistência à mulher em situação de violência doméstica e familiar será prestada em caráter prioritário no Sistema Único de Saúde (SUS) e no Sistema Único de Segurança Pública (Susp), de forma articulada e conforme os princípios e as diretrizes previstos na Lei nº 8.742, de 7 de dezembro de 1993 (Lei Orgânica da Assistência Social), e em outras normas e políticas públicas de proteção, e emergencialmente, quando for o caso. (Redação dada pela Lei nº 14.887, de 2024)
-  - § 1º O juiz determinará, por prazo certo, a inclusão da mulher em situação de violência doméstica e familiar no cadastro de programas assistenciais do governo federal, estadual e municipal.
-  - § 2º O juiz assegurará à mulher em situação de violência doméstica e familiar, para preservar sua integridade física e psicológica:
-  - I - acesso prioritário à remoção quando servidora pública, integrante da administração direta ou indireta;
-  - II - manutenção do vínculo trabalhista, quando necessário o afastamento do local de trabalho, por até seis meses.
-  - III - encaminhamento à assistência judiciária, quando for o caso, inclusive para eventual ajuizamento da ação de separação judicial, de divórcio, de anulação de casamento ou de dissolução de união estável perante o juízo competente. (Incluído pela Lei nº 13.894, de 2019)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 9º** A ==assistência à mulher== em situação de violência doméstica e familiar será prestada em caráter prioritário no Sistema Único de Saúde (SUS) e no Sistema Único de Segurança Pública (Susp), de forma articulada e conforme os princípios e as diretrizes previstos na Lei nº 8.742, de 7 de dezembro de 1993 (Lei Orgânica da Assistência Social), e em outras normas e políticas públicas de proteção, e emergencialmente, quando for o caso. (Redação dada pela Lei nº 14.887, de 2024)
+
+§ 1º O juiz determinará, por prazo certo, a inclusão da mulher em situação de violência doméstica e familiar no cadastro de programas assistenciais do governo federal, estadual e municipal.
+
+§ 2º O juiz assegurará à mulher em situação de violência doméstica e familiar, para preservar sua integridade física e psicológica:
+
+I - acesso prioritário à remoção quando servidora pública, integrante da administração direta ou indireta;
+
+II - manutenção do ==vínculo trabalhista==, quando necessário o afastamento do local de trabalho, por até ==seis meses==.
+
+III - encaminhamento à assistência judiciária, quando for o caso, inclusive para eventual ajuizamento da ação de separação judicial, de divórcio, de anulação de casamento ou de dissolução de união estável perante o juízo competente. (Incluído pela Lei nº 13.894, de 2019)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** A identificação de perigos iminentes para as vítimas de violência doméstica ou familiar amparadas por medidas protetivas pode ensejar o uso de dispositivos de segurança para o monitoramento delas, cujos custos deverão ser ressarcidos pelo agressor, não podendo haver ônus de qualquer espécie para o patrimônio da mulher ou de seus dependentes. **Gabarito:** Certo. **Justificativa:** Os dispositivos de segurança de monitoramento da vítima têm custo ressarcido pelo agressor, sem ônus ao patrimônio da mulher ou dos dependentes.
 
@@ -658,19 +779,32 @@ Art. 9º A assistência à mulher em situação de violência doméstica e famil
 
 **Art. 12 · Lei 11.340**
 
-Art. 12. Em todos os casos de violência doméstica e familiar contra a mulher, feito o registro da ocorrência, deverá a autoridade policial adotar, de imediato, os seguintes procedimentos, sem prejuízo daqueles previstos no Código de Processo Penal:
-  - I - ouvir a ofendida, lavrar o boletim de ocorrência e tomar a representação a termo, se apresentada;
-  - II - colher todas as provas que servirem para o esclarecimento do fato e de suas circunstâncias;
-  - III - remeter, no prazo de 48 (quarenta e oito) horas, expediente apartado ao juiz com o pedido da ofendida, para a concessão de medidas protetivas de urgência;
-  - IV - determinar que se proceda ao exame de corpo de delito da ofendida e requisitar outros exames periciais necessários;
-  - V - ouvir o agressor e as testemunhas;
-  - VI - ordenar a identificação do agressor e fazer juntar aos autos sua folha de antecedentes criminais, indicando a existência de mandado de prisão ou registro de outras ocorrências policiais contra ele; VI-A - verificar se o agressor possui registro de porte ou posse de arma de fogo e, na hipótese de existência, juntar aos autos essa informação, bem como notificar a ocorrência à instituição responsável pela concessão do registro ou da emissão do porte, nos termos da Lei nº 10.826, de 22 de dezembro de 2003 (Estatuto do Desarmamento); (Incluído pela Lei nº 13.880, de 2019)
-  - VII - remeter, no prazo legal, os autos do inquérito policial ao juiz e ao Ministério Público.
-  - § 1º O pedido da ofendida será tomado a termo pela autoridade policial e deverá conter:
-  - I - qualificação da ofendida e do agressor;
-  - II - nome e idade dos dependentes;
-  - III - descrição sucinta do fato e das medidas protetivas solicitadas pela ofendida.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 12.** Em todos os casos de violência doméstica e familiar contra a mulher, feito o registro da ocorrência, deverá a autoridade policial adotar, de imediato, os seguintes procedimentos, sem prejuízo daqueles previstos no Código de Processo Penal:
+
+I - ouvir a ofendida, lavrar o boletim de ocorrência e tomar a representação a termo, se apresentada;
+
+II - colher todas as provas que servirem para o esclarecimento do fato e de suas circunstâncias;
+
+III - remeter, no prazo de 48 (quarenta e oito) horas, expediente apartado ao juiz com o pedido da ofendida, para a concessão de medidas protetivas de urgência;
+
+IV - determinar que se proceda ao exame de corpo de delito da ofendida e requisitar outros exames periciais necessários;
+
+V - ouvir o agressor e as testemunhas;
+
+VI - ordenar a identificação do agressor e fazer juntar aos autos sua folha de antecedentes criminais, indicando a existência de mandado de prisão ou registro de outras ocorrências policiais contra ele; VI-A - verificar se o agressor possui registro de porte ou posse de arma de fogo e, na hipótese de existência, juntar aos autos essa informação, bem como notificar a ocorrência à instituição responsável pela concessão do registro ou da emissão do porte, nos termos da Lei nº 10.826, de 22 de dezembro de 2003 (Estatuto do Desarmamento); (Incluído pela Lei nº 13.880, de 2019)
+
+VII - remeter, no prazo legal, os autos do inquérito policial ao juiz e ao Ministério Público.
+
+§ 1º O pedido da ofendida será tomado a termo pela autoridade policial e deverá conter:
+
+I - qualificação da ofendida e do agressor;
+
+II - nome e idade dos dependentes;
+
+III - descrição sucinta do fato e das medidas protetivas solicitadas pela ofendida.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** De acordo com a Lei Maria da Penha, assinale a opção correta. - A) Feito o registro da ocorrência, a autoridade policial colherá de imediato todas as provas para o esclarecimento do fato e suas circunstâncias. - B) A autoridade policial adotará as providências legais cabíveis na hipótese de confirmação de ocorrência de violência doméstica e familiar contra a mulher. - C) A autoridade policial garantirá proteção policial, quando necessário, devendo comunicar ao Ministério Público e ao Juiz no prazo de até 24 horas. - D) Feito o registro da ocorrência, nos casos de violência física contra a mulher, a autoridade policial deverá remeter, no prazo de 24 horas, expediente apartado ao juiz com o pedido da ofendida para concessão de medidas protetivas de urgência. - E) Verificada a existência de risco à vida da mulher em situação de violência doméstica ou familiar, caberá ao policial, em qualque **Gabarito:** A. **Justificativa:** Feito o registro, a autoridade policial colhe de imediato todas as provas para esclarecer o fato e suas circunstâncias.
 
@@ -680,13 +814,20 @@ Art. 12. Em todos os casos de violência doméstica e familiar contra a mulher, 
 
 **Art. 11 · Lei 11.340**
 
-Art. 11. No atendimento à mulher em situação de violência doméstica e familiar, a autoridade policial deverá, entre outras providências:
-  - I - garantir proteção policial, quando necessário, comunicando de imediato ao Ministério Público e ao Poder Judiciário;
-  - II - encaminhar a ofendida ao hospital ou posto de saúde e ao Instituto Médico Legal;
-  - III - fornecer transporte para a ofendida e seus dependentes para abrigo ou local seguro, quando houver risco de vida;
-  - IV - se necessário, acompanhar a ofendida para assegurar a retirada de seus pertences do local da ocorrência ou do domicílio familiar;
-  - V - informar à ofendida os direitos a ela conferidos nesta Lei e os serviços disponíveis, inclusive os de assistência judiciária para o eventual ajuizamento perante o juízo competente da ação de separação judicial, de divórcio, de anulação de casamento ou de dissolução de união estável. (Redação dada pela Lei nº 13.894, de 2019)
-  - Parágrafo único. Verificados indícios de redução a condição análoga à de escravo ou outra forma de violência doméstica contra a trabalhadora doméstica, a autoridade policial que tomar conhecimento da ocorrência deverá comunicá-la, em até 48 (quarenta e oito) horas, à unidade regional do Ministério do Trabalho e Emprego e ao Ministério Público do Trabalho. (Incluído pela Lei nº 15.455, de 2026)
+**Art. 11.** No atendimento à mulher em situação de violência doméstica e familiar, a autoridade policial deverá, entre outras providências:
+
+I - garantir proteção policial, quando necessário, comunicando de imediato ao Ministério Público e ao Poder Judiciário;
+
+II - encaminhar a ofendida ao hospital ou posto de saúde e ao Instituto Médico Legal;
+
+III - fornecer transporte para a ofendida e seus dependentes para abrigo ou local seguro, quando houver risco de vida;
+
+IV - se necessário, acompanhar a ofendida para assegurar a retirada de seus pertences do local da ocorrência ou do domicílio familiar;
+
+V - informar à ofendida os direitos a ela conferidos nesta Lei e os serviços disponíveis, inclusive os de assistência judiciária para o eventual ajuizamento perante o juízo competente da ação de separação judicial, de divórcio, de anulação de casamento ou de dissolução de união estável. (Redação dada pela Lei nº 13.894, de 2019)
+
+Parágrafo único. Verificados indícios de redução a condição análoga à de escravo ou outra forma de violência doméstica contra a trabalhadora doméstica, a autoridade policial que tomar conhecimento da ocorrência deverá comunicá-la, em até 48 (quarenta e oito) horas, à unidade regional do Ministério do Trabalho e Emprego e ao Ministério Público do Trabalho. (Incluído pela Lei nº 15.455, de 2026)
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** É assegurada à mulher em situação de violência doméstica e familiar a retirada dos pertences do local da ocorrência ou do domicílio familiar somente após a concessão judicial das medidas protetivas de urgência. **Gabarito:** Errado. **Justificativa:** A retirada de pertences com acompanhamento da polícia é providência imediata, sem decisão judicial prévia.
 
@@ -694,8 +835,10 @@ Art. 11. No atendimento à mulher em situação de violência doméstica e famil
 
 **Art. 10 · Lei 11.340**
 
-Art. 10. Na hipótese da iminência ou da prática de violência doméstica e familiar contra a mulher, a autoridade policial que tomar conhecimento da ocorrência adotará, de imediato, as providências legais cabíveis.
-  - Parágrafo único. Aplica-se o disposto no caput deste artigo ao descumprimento de medida protetiva de urgência deferida.
+**Art. 10.** Na hipótese da iminência ou da prática de violência doméstica e familiar contra a mulher, a autoridade policial que tomar conhecimento da ocorrência adotará, de imediato, as providências legais cabíveis.
+
+Parágrafo único. Aplica-se o disposto no caput deste artigo ao descumprimento de medida protetiva de urgência deferida.
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** A Lei Maria da Penha estabelece que, no atendimento policial, as oitivas da mulher em situação de violência e das testemunhas deverão ser colhidas por meio de gravação audiovisual, e o arquivo digital gerado deve integrar o inquérito de forma sigilosa. **Gabarito:** Errado. **Justificativa:** O depoimento é registrado, preferencialmente, em meio eletrônico ou magnético, e a degravação e a mídia integram o inquérito; a lei não exige gravação audiovisual nem fala em sigilo.
 
@@ -705,13 +848,20 @@ Art. 10. Na hipótese da iminência ou da prática de violência doméstica e fa
 
 **Art. 8 · Lei 11.340**
 
-Art. 8º A política pública que visa coibir a violência doméstica e familiar contra a mulher far-se-á por meio de um conjunto articulado de ações da União, dos Estados, do Distrito Federal e dos Municípios e de ações não-governamentais, tendo por diretrizes:
-  - I - a integração operacional do Poder Judiciário, do Ministério Público e da Defensoria Pública com as áreas de segurança pública, assistência social, saúde, educação, trabalho e habitação;
-  - II - a promoção de estudos e pesquisas, estatísticas e outras informações relevantes, com a perspectiva de gênero e de raça ou etnia, concernentes às causas, às conseqüências e à freqüência da violência doméstica e familiar contra a mulher, para a sistematização de dados, a serem unificados nacionalmente, e a avaliação periódica dos resultados das medidas adotadas;
-  - III - o respeito, nos meios de comunicação social, dos valores éticos e sociais da pessoa e da família, de forma a coibir os papéis estereotipados que legitimem ou exacerbem a violência doméstica e familiar, de acordo com o estabelecido no inciso III do art. 1º , no inciso IV do art. 3º e no inciso IV do art. 221 da Constituição Federal ;
-  - IV - a implementação de atendimento policial especializado para as mulheres, em particular nas Delegacias de Atendimento à Mulher;
-  - V - a promoção e a realização de campanhas educativas de prevenção da violência doméstica e familiar contra a mulher, voltadas ao público escolar e à sociedade em geral, e a difusão desta Lei e dos instrumentos de proteção aos direitos humanos das mulheres;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 8º** A política pública que visa coibir a violência doméstica e familiar contra a mulher far-se-á por meio de um conjunto articulado de ações da União, dos Estados, do Distrito Federal e dos Municípios e de ações não-governamentais, tendo por diretrizes:
+
+I - a integração operacional do Poder Judiciário, do Ministério Público e da Defensoria Pública com as áreas de segurança pública, assistência social, saúde, educação, trabalho e habitação;
+
+II - a promoção de estudos e pesquisas, estatísticas e outras informações relevantes, com a perspectiva de gênero e de raça ou etnia, concernentes às causas, às conseqüências e à freqüência da violência doméstica e familiar contra a mulher, para a sistematização de dados, a serem unificados nacionalmente, e a avaliação periódica dos resultados das medidas adotadas;
+
+III - o respeito, nos meios de comunicação social, dos valores éticos e sociais da pessoa e da família, de forma a coibir os papéis estereotipados que legitimem ou exacerbem a violência doméstica e familiar, de acordo com o estabelecido no inciso III do art. 1º , no inciso IV do art. 3º e no inciso IV do art. 221 da Constituição Federal ;
+
+IV - a implementação de atendimento policial especializado para as mulheres, em particular nas Delegacias de Atendimento à Mulher;
+
+V - a promoção e a realização de campanhas educativas de prevenção da violência doméstica e familiar contra a mulher, voltadas ao público escolar e à sociedade em geral, e a difusão desta Lei e dos instrumentos de proteção aos direitos humanos das mulheres;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Para fins de assistência à mulher em situação de violência doméstica e familiar, a política pública voltada a coibir esse tipo de violência terá, entre outras diretrizes, a integração operacional do Poder Judiciário, do Ministério Público e das polícias civis com as áreas de assistência social, saúde, educação, trabalho e transporte. **Gabarito:** Errado. **Justificativa:** A diretriz integra Judiciário, MP e Defensoria com segurança pública, assistência social, saúde, educação, trabalho e habitação; o item troca a Defensoria por polícias civis e habitação por transporte.
 
@@ -721,13 +871,20 @@ Art. 8º A política pública que visa coibir a violência doméstica e familiar
 
 **Art. 19 · Lei 11.340**
 
-Art. 19. As medidas protetivas de urgência poderão ser concedidas pelo juiz, a requerimento do Ministério Público ou a pedido da ofendida.
-  - § 1º As medidas protetivas de urgência poderão ser concedidas de imediato, independentemente de audiência das partes e de manifestação do Ministério Público, devendo este ser prontamente comunicado.
-  - § 2º As medidas protetivas de urgência serão aplicadas isolada ou cumulativamente, e poderão ser substituídas a qualquer tempo por outras de maior eficácia, sempre que os direitos reconhecidos nesta Lei forem ameaçados ou violados.
-  - § 3º Poderá o juiz, a requerimento do Ministério Público ou a pedido da ofendida, conceder novas medidas protetivas de urgência ou rever aquelas já concedidas, se entender necessário à proteção da ofendida, de seus familiares e de seu patrimônio, ouvido o Ministério Público.
-  - § 4º As medidas protetivas de urgência serão concedidas em juízo de cognição sumária a partir do depoimento da ofendida perante a autoridade policial ou da apresentação de suas alegações escritas e poderão ser indeferidas no caso de avaliação pela autoridade de inexistência de risco à integridade física, psicológica, sexual, patrimonial ou moral da ofendida ou de seus dependentes. (Incluído pela Lei nº 14.550, de 2023)
-  - § 5º As medidas protetivas de urgência serão concedidas independentemente da tipificação penal da violência, do ajuizamento de ação penal ou cível, da existência de inquérito policial ou do registro de boletim de ocorrência. (Incluído pela Lei nº 14.550, de 2023)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 19.** As medidas protetivas de urgência poderão ser concedidas pelo juiz, a requerimento do Ministério Público ou a pedido da ofendida.
+
+§ 1º As medidas protetivas de urgência poderão ser concedidas de imediato, independentemente de audiência das partes e de manifestação do Ministério Público, devendo este ser prontamente comunicado.
+
+§ 2º As medidas protetivas de urgência serão aplicadas isolada ou cumulativamente, e poderão ser substituídas a qualquer tempo por outras de maior eficácia, sempre que os direitos reconhecidos nesta Lei forem ameaçados ou violados.
+
+§ 3º Poderá o juiz, a requerimento do Ministério Público ou a pedido da ofendida, conceder novas medidas protetivas de urgência ou rever aquelas já concedidas, se entender necessário à proteção da ofendida, de seus familiares e de seu patrimônio, ouvido o Ministério Público.
+
+§ 4º As medidas protetivas de urgência serão concedidas em juízo de cognição sumária a partir do depoimento da ofendida perante a autoridade policial ou da apresentação de suas alegações escritas e poderão ser indeferidas no caso de avaliação pela autoridade de inexistência de risco à integridade física, psicológica, sexual, patrimonial ou moral da ofendida ou de seus dependentes. (Incluído pela Lei nº 14.550, de 2023)
+
+§ 5º As medidas protetivas de urgência serão concedidas independentemente da tipificação penal da violência, do ajuizamento de ação penal ou cível, da existência de inquérito policial ou do registro de boletim de ocorrência. (Incluído pela Lei nº 14.550, de 2023)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** A prestação de assistência à mulher em situação de violência é condicionada à formalização de boletim de ocorrência policial e à representação criminal. **Gabarito:** Errado. **Justificativa:** A assistência à mulher não depende de boletim de ocorrência nem de representação criminal.
 
@@ -779,7 +936,8 @@ O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, ori
 
 **Art. 25 · Lei 11.340**
 
-Art. 25. O Ministério Público intervirá, quando não for parte, nas causas cíveis e criminais decorrentes da violência doméstica e familiar contra a mulher.
+**Art. 25.** O ==Ministério Público== intervirá, quando não for parte, nas ==causas cíveis e criminais== decorrentes da ==violência doméstica== e familiar contra a mulher.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** O Ministério Público intervirá, quando não for parte, nas causas cíveis e criminais decorrentes da prática de violência doméstica e familiar contra a mulher. **Gabarito:** Certo. **Justificativa:** O Ministério Público intervém, quando não for parte, nas causas cíveis e criminais decorrentes da violência doméstica.
 
@@ -787,10 +945,14 @@ Art. 25. O Ministério Público intervirá, quando não for parte, nas causas c�
 
 **Art. 26 · Lei 11.340**
 
-Art. 26. Caberá ao Ministério Público, sem prejuízo de outras atribuições, nos casos de violência doméstica e familiar contra a mulher, quando necessário:
-  - I - requisitar força policial e serviços públicos de saúde, de educação, de assistência social e de segurança, entre outros;
-  - II - fiscalizar os estabelecimentos públicos e particulares de atendimento à mulher em situação de violência doméstica e familiar, e adotar, de imediato, as medidas administrativas ou judiciais cabíveis no tocante a quaisquer irregularidades constatadas;
-  - III - cadastrar os casos de violência doméstica e familiar contra a mulher.
+**Art. 26.** Caberá ao ==Ministério Público==, sem prejuízo de outras atribuições, nos casos de ==violência doméstica== e familiar contra a mulher, quando necessário:
+
+I - requisitar força policial e serviços públicos de saúde, de educação, de assistência social e de segurança, entre outros;
+
+II - fiscalizar os estabelecimentos públicos e particulares de atendimento à mulher em situação de ==violência doméstica== e familiar, e adotar, de imediato, as ==medidas administrativas ou judiciais== cabíveis no tocante a quaisquer ==irregularidades== constatadas;
+
+III - cadastrar os casos de ==violência doméstica== e familiar contra a mulher.
+
 
 > **Como já foi cobrado — Elaboração própria / s/d:** No âmbito da Lei Maria da Penha, cabe ao Ministério Público fiscalizar os estabelecimentos públicos e particulares de atendimento à mulher em situação de violência doméstica e familiar e adotar, de imediato, as medidas administrativas ou judiciais cabíveis em relação a quaisquer irregularidades constatadas. **Gabarito:** Certo. **Justificativa:** Cabe ao MP fiscalizar estabelecimentos públicos e particulares de atendimento e adotar de imediato as medidas cabíveis.
 
@@ -798,7 +960,8 @@ Art. 26. Caberá ao Ministério Público, sem prejuízo de outras atribuições,
 
 **Art. 27 · Lei 11.340**
 
-Art. 27. Em todos os atos processuais, cíveis e criminais, a mulher em situação de violência doméstica e familiar deverá estar acompanhada de advogado, ressalvado o previsto no art. 19 desta Lei.
+**Art. 27.** Em todos os atos processuais, cíveis e criminais, a mulher em situação de ==violência doméstica== e familiar deverá estar acompanhada de advogado, ressalvado o previsto no art. 19 desta Lei.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** No atendimento judicial ou policial à mulher vítima de violência doméstica, a assistência por advogado ou defensor público é obrigatória para a formulação do pedido inicial de concessão de medidas protetivas de urgência. **Gabarito:** Errado. **Justificativa:** A mulher deve estar acompanhada de advogado em todos os atos processuais, ressalvado o art. 19: o pedido de medidas protetivas dispensa advogado.
 
@@ -840,7 +1003,8 @@ O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, ori
 
 **Art. 30 · Lei 11.340**
 
-Art. 30. Compete à equipe de atendimento multidisciplinar, entre outras atribuições que lhe forem reservadas pela legislação local, fornecer subsídios por escrito ao juiz, ao Ministério Público e à Defensoria Pública, mediante laudos ou verbalmente em audiência, e desenvolver trabalhos de orientação, encaminhamento, prevenção e outras medidas, voltados para a ofendida, o agressor e os familiares, com especial atenção às crianças e aos adolescentes.
+**Art. 30.** Compete à equipe de atendimento multidisciplinar, entre outras atribuições que lhe forem reservadas pela legislação local, fornecer subsídios por escrito ao juiz, ao Ministério Público e à ==Defensoria Pública==, mediante laudos ou verbalmente em audiência, e desenvolver trabalhos de orientação, encaminhamento, ==prevenção== e outras medidas, voltados para a ofendida, o agressor e os familiares, com especial atenção às crianças e aos adolescentes.
+
 
 > **Como já foi cobrado — CEBRASPE / 2017:** Com relação à violência doméstica e familiar contra a mulher, compete à equipe multiprofissional subsidiar o juiz, por meio de laudos ou verbalmente em audiência, e desenvolver trabalho de orientação à vítima, ao agressor e aos familiares. **Gabarito:** Certo. **Justificativa:** A equipe multidisciplinar fornece subsídios por escrito ou em audiência e desenvolve orientação, encaminhamento e prevenção para ofendida, agressor e familiares.
 

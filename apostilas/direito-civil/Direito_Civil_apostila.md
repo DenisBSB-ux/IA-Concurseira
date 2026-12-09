@@ -107,6 +107,8 @@
 
 🟢 **3º nível — cobrança baixa** · 24 questões de prova real · ▲ 20 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C1.1%20Vig%C3%AAncia%2C%20aplica%C3%A7%C3%A3o%2C%20obrigatoriedade%2C%20interpreta%C3%A7%C3%A3o%20e%20integra%C3%A7%C3%A3o%20das%20leis)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 271
+
 **Palavras-chave:** consequências práticas · valores jurídicos abstratos · costumes · direito adquirido · ato jurídico perfeito · coisa julgada · analogia · lei estrangeira
 
 **Banca / ano / quantidade**
@@ -121,35 +123,43 @@
 
 **Texto da lei**
 
-- Art. 2º · Decreto-lei 4.657 Não se destinando à vigência temporária, a lei terá vigor até que outra a modifique ou revogue.
+**Art. 2º** · Decreto-lei 4.657 Não se destinando à vigência temporária, a lei terá vigor até que outra a modifique ou revogue.
   - § 1º A lei posterior revoga a anterior quando expressamente o declare, quando seja com ela incompatível ou quando regule inteiramente a matéria de que tratava a lei anterior.
   - § 2º A lei nova, que estabeleça disposições gerais ou especiais a par das já existentes, não revoga nem modifica a lei anterior.
   - § 3º Salvo disposição em contrário, a lei revogada não se restaura por ter a lei revogadora perdido a vigência.
-- Art. 1º · Decreto-lei 4.657 Salvo disposição contrária, a lei começa a vigorar em todo o país quarenta e cinco dias depois de oficialmente publicada.
+
+**Art. 1º** · Decreto-lei 4.657 Salvo disposição contrária, a lei começa a vigorar em todo o país quarenta e cinco dias depois de oficialmente publicada.
   - § 1º Nos Estados estrangeiros, a obrigatoriedade da lei brasileira, quando admitida, se inicia três meses depois de oficialmente publicada. (Vide Lei nº 5.338, de 16/10/1967)
   - § 2º (Revogado pela Lei nº 12.036, de 1/10/2009)
   - § 3º Se, antes de entrar a lei em vigor, ocorrer nova publicação de seu texto, destinada a correção, o prazo deste artigo e dos parágrafos anteriores começará a correr da nova publicação.
   - § 4º As correções a texto de lei já em vigor consideram-se lei nova.
-- Art. 20. · Decreto-lei 4.657 Nas esferas administrativa, controladora e judicial, não se decidirá com base em valores jurídicos abstratos sem que sejam consideradas as consequências práticas da decisão.
+
+**Art. 20.** · Decreto-lei 4.657 Nas esferas administrativa, controladora e judicial, não se decidirá com base em ==valores jurídicos abstratos== sem que sejam consideradas as ==consequências práticas== da decisão.
   - Parágrafo único. A motivação demonstrará a necessidade e a adequação da medida imposta ou da invalidação de ato, contrato, ajuste, processo ou norma administrativa, inclusive em face das possíveis alternativas. (Artigo acrescido pela Lei nº 13.655, de 25/4/2018)
-- Art. 4º · Decreto-lei 4.657 Quando a lei for omissa, o juiz decidirá o caso de acordo com a analogia, os costumes e os princípios gerais de direito.
-- Art. 6º · Decreto-lei 4.657 A Lei em vigor terá efeito imediato e geral, respeitados o ato jurídico perfeito, o direito adquirido e a coisa julgada. (“Caput” do artigo com redação dada pela Lei nº 3.238, de 1/8/1957)
-  - § 1º Reputa-se ato jurídico perfeito o já consumado segundo a lei vigente ao tempo em que se efetuou. (Parágrafo acrescido pela Lei nº 3.238, de 1/8/1957)
+
+**Art. 4º** · Decreto-lei 4.657 Quando a lei for omissa, o juiz decidirá o caso de acordo com a ==analogia==, os ==costumes== e os princípios gerais de direito.
+
+**Art. 6º** · Decreto-lei 4.657 A Lei em vigor terá efeito imediato e geral, respeitados o ==ato jurídico perfeito==, o ==direito adquirido== e a ==coisa julgada==. (“Caput” do artigo com redação dada pela Lei nº 3.238, de 1/8/1957)
+  - § 1º Reputa-se ==ato jurídico perfeito== o já consumado segundo a lei vigente ao tempo em que se efetuou. (Parágrafo acrescido pela Lei nº 3.238, de 1/8/1957)
   - § 2º Consideram-se adquiridos assim os direitos que o seu titular, ou alguém por ele, possa exercer, como aqueles cujo começo do exercício tenha termo prefixo, ou condição preestabelecida inalterável, a arbítrio de outrem. (Parágrafo acrescido pela Lei nº 3.238, de 1/8/1957)
-  - § 3º Chama-se coisa julgada ou caso julgado a decisão judicial de que já não caiba recurso. (Parágrafo acrescido pela Lei nº 3.238, de 1/8/1957)
-- Art. 22. · Decreto-lei 4.657 Na interpretação de normas sobre gestão pública, serão considerados os obstáculos e as dificuldades reais do gestor e as exigências das políticas públicas a seu cargo, sem prejuízo dos direitos dos administrados.
+  - § 3º Chama-se ==coisa julgada== ou caso julgado a decisão judicial de que já não caiba recurso. (Parágrafo acrescido pela Lei nº 3.238, de 1/8/1957)
+
+**Art. 22.** · Decreto-lei 4.657 Na interpretação de normas sobre gestão pública, serão considerados os obstáculos e as dificuldades reais do gestor e as exigências das políticas públicas a seu cargo, sem prejuízo dos direitos dos administrados.
   - § 1º Em decisão sobre regularidade de conduta ou validade de ato, contrato, ajuste, processo ou norma administrativa, serão consideradas as circunstâncias práticas que houverem imposto, limitado ou condicionado a ação do agente.
   - § 2º Na aplicação de sanções, serão consideradas a natureza e a gravidade da infração cometida, os danos que dela provierem para a administração pública, as circunstâncias agravantes ou atenuantes e os antecedentes do agente.
   - § 3º As sanções aplicadas ao agente serão levadas em conta na dosimetria das demais sanções de mesma natureza e relativas ao mesmo fato. (Artigo acrescido pela Lei nº 13.655, de 25/4/2018)
-- Art. 23. · Decreto-lei 4.657 A decisão administrativa, controladora ou judicial que estabelecer interpretação ou orientação nova sobre norma de conteúdo indeterminado, impondo novo dever ou novo condicionamento de direito, deverá prever regime de transição quando indispensável para que o novo dever ou condicionamento de direito seja cumprido de modo proporcional, equânime e eficiente e sem prejuízo aos interesses gerais.
+
+**Art. 23.** · Decreto-lei 4.657 A decisão administrativa, controladora ou judicial que estabelecer interpretação ou orientação nova sobre norma de conteúdo indeterminado, impondo novo dever ou novo condicionamento de direito, deverá prever regime de transição quando indispensável para que o novo dever ou condicionamento de direito seja cumprido de modo proporcional, equânime e eficiente e sem prejuízo aos interesses gerais.
   - Parágrafo único. (VETADO). (Artigo acrescido pela Lei nº 13.655, de 25/4/2018)
-- Art. 7º · Decreto-lei 4.657 A lei do país em que for domiciliada a pessoa determina as regras sobre o começo e o fim da personalidade, o nome, a capacidade e os direitos de família.
+
+**Art. 7º** · Decreto-lei 4.657 A lei do país em que for domiciliada a pessoa determina as regras sobre o começo e o fim da personalidade, o nome, a capacidade e os direitos de família.
   - § 1º Realizando-se o casamento no Brasil, será aplicada a lei brasileira quanto aos impedimentos dirimentes e às formalidades da celebração.
   - § 2º O casamento de estrangeiros poderá celebrar-se perante autoridades diplomáticas ou consulares do país de ambos os nubentes. (Parágrafo com redação dada pela Lei nº 3.238, de 1/8/1957)
   - § 3º Tendo os nubentes domicílio diverso, regerá os casos de invalidade do matrimônio a lei do primeiro domicílio conjugal.
   - § 4º O regime de bens, legal ou convencional, obedece à lei do país em que tiverem os nubentes domicílio, e, se este for diverso, à do primeiro domicílio conjugal. (Parágrafo retificado no DOU de 17/6/1943)
   - § 5º O estrangeiro casado, que se naturalizar brasileiro, pode, mediante expressa anuência de seu cônjuge, requerer ao juiz, no ato de entrega do decreto de naturalização, se apostile ao mesmo a adoção do regime de comunhão parcial de bens, respeitados os direitos de terceiros e dada esta adoção ao competente registro. (Parágrafo com redação dada pela Lei nº 6.515, de 26/12/1977)
   - (…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 **O que a banca cobra**
 
@@ -174,14 +184,17 @@
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C1.2%20Conflito%20das%20leis%20no%20tempo)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 271
+
 **Palavras-chave:** ato jurídico perfeito · coisa julgada · direito adquirido · termo prefixo · arbítrio de outrem · lei vigente · efetuado · direitos adquiridos
 
 **Texto da lei**
 
-- Art. 6º · Decreto-lei 4.657 A Lei em vigor terá efeito imediato e geral, respeitados o ato jurídico perfeito, o direito adquirido e a coisa julgada. (“Caput” do artigo com redação dada pela Lei nº 3.238, de 1/8/1957)
-  - § 1º Reputa-se ato jurídico perfeito o já consumado segundo a lei vigente ao tempo em que se efetuou. (Parágrafo acrescido pela Lei nº 3.238, de 1/8/1957)
-  - § 2º Consideram-se adquiridos assim os direitos que o seu titular, ou alguém por ele, possa exercer, como aqueles cujo começo do exercício tenha termo prefixo, ou condição preestabelecida inalterável, a arbítrio de outrem. (Parágrafo acrescido pela Lei nº 3.238, de 1/8/1957)
-  - § 3º Chama-se coisa julgada ou caso julgado a decisão judicial de que já não caiba recurso. (Parágrafo acrescido pela Lei nº 3.238, de 1/8/1957)
+**Art. 6º** · Decreto-lei 4.657 A Lei em vigor terá efeito imediato e geral, respeitados o ==ato jurídico perfeito==, o ==direito adquirido== e a ==coisa julgada==. (“Caput” do artigo com redação dada pela Lei nº 3.238, de 1/8/1957)
+  - § 1º Reputa-se ==ato jurídico perfeito== o já consumado segundo a ==lei vigente== ao tempo em que se efetuou. (Parágrafo acrescido pela Lei nº 3.238, de 1/8/1957)
+  - § 2º Consideram-se adquiridos assim os direitos que o seu titular, ou alguém por ele, possa exercer, como aqueles cujo começo do exercício tenha ==termo prefixo==, ou condição preestabelecida inalterável, a ==arbítrio de outrem==. (Parágrafo acrescido pela Lei nº 3.238, de 1/8/1957)
+  - § 3º Chama-se ==coisa julgada== ou caso julgado a decisão judicial de que já não caiba recurso. (Parágrafo acrescido pela Lei nº 3.238, de 1/8/1957)
+
 
 **O que a banca cobra**
 
@@ -201,6 +214,8 @@
 
 🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C1.3%20Efic%C3%A1cia%20das%20leis%20no%20espa%C3%A7o)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 271
+
 **Palavras-chave:** lei do país · domiciliada · soberania nacional · ordem pública · bons costumes · personalidade · direitos de família · qualificar os bens
 
 **Banca / ano / quantidade**
@@ -211,23 +226,28 @@
 
 **Texto da lei**
 
-- Art. 7º · Decreto-lei 4.657 A lei do país em que for domiciliada a pessoa determina as regras sobre o começo e o fim da personalidade, o nome, a capacidade e os direitos de família.
+**Art. 7º** · Decreto-lei 4.657 A ==lei do país== em que for ==domiciliada== a pessoa determina as regras sobre o começo e o fim da ==personalidade==, o nome, a capacidade e os ==direitos de família==.
   - § 1º Realizando-se o casamento no Brasil, será aplicada a lei brasileira quanto aos impedimentos dirimentes e às formalidades da celebração.
   - § 2º O casamento de estrangeiros poderá celebrar-se perante autoridades diplomáticas ou consulares do país de ambos os nubentes. (Parágrafo com redação dada pela Lei nº 3.238, de 1/8/1957)
   - § 3º Tendo os nubentes domicílio diverso, regerá os casos de invalidade do matrimônio a lei do primeiro domicílio conjugal.
-  - § 4º O regime de bens, legal ou convencional, obedece à lei do país em que tiverem os nubentes domicílio, e, se este for diverso, à do primeiro domicílio conjugal. (Parágrafo retificado no DOU de 17/6/1943)
+  - § 4º O regime de bens, legal ou convencional, obedece à ==lei do país== em que tiverem os nubentes domicílio, e, se este for diverso, à do primeiro domicílio conjugal. (Parágrafo retificado no DOU de 17/6/1943)
   - § 5º O estrangeiro casado, que se naturalizar brasileiro, pode, mediante expressa anuência de seu cônjuge, requerer ao juiz, no ato de entrega do decreto de naturalização, se apostile ao mesmo a adoção do regime de comunhão parcial de bens, respeitados os direitos de terceiros e dada esta adoção ao competente registro. (Parágrafo com redação dada pela Lei nº 6.515, de 26/12/1977)
   - (…) trecho; veja o artigo completo no ⚖️ da questão.
-- Art. 10. · Decreto-lei 4.657 A sucessão por morte ou por ausência obedece à lei do país em que domiciliado o defunto ou o desaparecido, qualquer que seja a natureza e a situação dos bens.
+
+**Art. 10.** · Decreto-lei 4.657 A sucessão por morte ou por ausência obedece à ==lei do país== em que domiciliado o defunto ou o desaparecido, qualquer que seja a natureza e a situação dos bens.
   - § 1º A sucessão de bens de estrangeiros, situados no País, será regulada pela lei brasileira em benefício do cônjuge ou dos filhos brasileiros, ou de quem os represente, sempre que não lhes seja mais favorável a lei pessoal do de cujus. (Parágrafo com redação dada pela Lei nº 9.047, de 18/5/1995)
   - § 2º A lei do domicílio do herdeiro ou legatário regula a capacidade para suceder.
-- Art. 17. · Decreto-lei 4.657 As leis, atos e sentenças de outro país, bem como quaisquer declarações de vontade, não terão eficácia no Brasil, quando ofenderem a soberania nacional, a ordem pública e os bons costumes.
-- Art. 8º · Decreto-lei 4.657 Para qualificar os bens e regular as relações a eles concernentes, aplicar-se-á a lei do país em que estiverem situados.
-  - § 1º Aplicar-se-á a lei do país em que for domiciliado o proprietário, quanto aos bens moveis que ele trouxer ou se destinarem a transporte para outros lugares.
+
+**Art. 17.** · Decreto-lei 4.657 As leis, atos e sentenças de outro país, bem como quaisquer declarações de vontade, não terão eficácia no Brasil, quando ofenderem a ==soberania nacional==, a ==ordem pública== e os ==bons costumes==.
+
+**Art. 8º** · Decreto-lei 4.657 Para ==qualificar os bens== e regular as relações a eles concernentes, aplicar-se-á a ==lei do país== em que estiverem situados.
+  - § 1º Aplicar-se-á a ==lei do país== em que for domiciliado o proprietário, quanto aos bens moveis que ele trouxer ou se destinarem a transporte para outros lugares.
   - § 2º O penhor regula-se pela lei do domicílio que tiver a pessoa, em cuja posse se encontre a coisa apenhada.
-- Art. 9º · Decreto-lei 4.657 Para qualificar e reger as obrigações, aplicar-se-á a lei do país em que se constituírem.
+
+**Art. 9º** · Decreto-lei 4.657 Para qualificar e reger as obrigações, aplicar-se-á a ==lei do país== em que se constituírem.
   - § 1º Destinando-se a obrigação a ser executada no Brasil e dependendo de forma essencial, será esta observada, admitidas as peculiaridades da lei estrangeira quanto aos requisitos extrínsecos do ato.
   - § 2º A obrigação resultante do contrato reputa-se constituida no lugar em que residir o proponente.
+
 
 **O que a banca cobra**
 
@@ -252,6 +272,8 @@
 
 🟢 **3º nível — cobrança baixa** · 11 questões de prova real · ▲ 4 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C2.1%20Conceito)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 294
+
 **Palavras-chave:** direito ao esquecimento · constituição federal · passagem do tempo · intenção difamatória · desprezo público · emprego do nome · voz humana · direito à imagem
 
 **Banca / ano / quantidade**
@@ -263,22 +285,30 @@
 
 **Texto da lei**
 
-- Art. 20. · Lei 10.406 Salvo se autorizadas, ou se necessárias à administração da justiça ou à manutenção da ordem pública, a divulgação de escritos, a transmissão da palavra, ou a publicação, a exposição ou a utilização da imagem de uma pessoa poderão ser proibidas, a seu requerimento e sem prejuízo da indenização que couber, se lhe atingirem a honra, a boa fama ou a respeitabilidade, ou se se destinarem a fins comerciais.
+**Art. 20.** · Lei 10.406 Salvo se autorizadas, ou se necessárias à administração da justiça ou à manutenção da ordem pública, a divulgação de escritos, a transmissão da palavra, ou a publicação, a exposição ou a utilização da imagem de uma pessoa poderão ser proibidas, a seu requerimento e sem prejuízo da indenização que couber, se lhe atingirem a honra, a boa fama ou a respeitabilidade, ou se se destinarem a fins comerciais.
   - Parágrafo único. Em se tratando de morto ou de ausente, são partes legítimas para requerer essa proteção o cônjuge, os ascendentes ou os descendentes.
-- Art. 21. · Lei 10.406 A vida privada da pessoa natural é inviolável, e o juiz, a requerimento do interessado, adotará as providências necessárias para impedir ou fazer cessar ato contrário a esta norma.
-- Art. 17. · Lei 10.406 O nome da pessoa não pode ser empregado por outrem em publicações ou representações que a exponham ao desprezo público, ainda quando não haja intenção difamatória.
-- Art. 7º · Lei 10.406 Pode ser declarada a morte presumida, sem decretação de ausência:
+
+**Art. 21.** · Lei 10.406 A vida privada da pessoa natural é inviolável, e o juiz, a requerimento do interessado, adotará as providências necessárias para impedir ou fazer cessar ato contrário a esta norma.
+
+**Art. 17.** · Lei 10.406 O nome da pessoa não pode ser empregado por outrem em publicações ou representações que a exponham ao ==desprezo público==, ainda quando não haja ==intenção difamatória==.
+
+**Art. 7º** · Lei 10.406 Pode ser declarada a morte presumida, sem decretação de ausência:
   - I - se for extremamente provável a morte de quem estava em perigo de vida;
   - II - se alguém, desaparecido em campanha ou feito prisioneiro, não for encontrado até dois anos após o término da guerra.
   - Parágrafo único. A declaração da morte presumida, nesses casos, somente poderá ser requerida depois de esgotadas as buscas e averiguações, devendo a sentença fixar a data provável do falecimento.
-- Art. 30. · Lei 10.406 Os herdeiros, para se imitirem na posse dos bens do ausente, darão garantias da restituição deles, mediante penhores ou hipotecas equivalentes aos quinhões respectivos.
+
+**Art. 30.** · Lei 10.406 Os herdeiros, para se imitirem na posse dos bens do ausente, darão garantias da restituição deles, mediante penhores ou hipotecas equivalentes aos quinhões respectivos.
   - § 1º Aquele que tiver direito à posse provisória, mas não puder prestar a garantia exigida neste artigo, será excluído, mantendo-se os bens que lhe deviam caber sob a administração do curador, ou de outro herdeiro designado pelo juiz, e que preste essa garantia.
   - § 2º Os ascendentes, os descendentes e o cônjuge, uma vez provada a sua qualidade de herdeiros, poderão, independentemente de garantia, entrar na posse dos bens do ausente.
-- Art. 39. · Lei 10.406 Regressando o ausente nos dez anos seguintes à abertura da sucessão definitiva, ou algum de seus descendentes ou ascendentes, aquele ou estes haverão só os bens existentes no estado em que se acharem, os sub-rogados em seu lugar, ou o preço que os herdeiros e demais interessados houverem recebido pelos bens alienados depois daquele tempo.
+
+**Art. 39.** · Lei 10.406 Regressando o ausente nos dez anos seguintes à abertura da sucessão definitiva, ou algum de seus descendentes ou ascendentes, aquele ou estes haverão só os bens existentes no estado em que se acharem, os sub-rogados em seu lugar, ou o preço que os herdeiros e demais interessados houverem recebido pelos bens alienados depois daquele tempo.
   - Parágrafo único. Se, nos dez anos a que se refere este artigo, o ausente não regressar, e nenhum interessado promover a sucessão definitiva, os bens arrecadados passarão ao domínio do Município ou do Distrito Federal, se localizados nas respectivas circunscrições, incorporando-se ao domínio da União, quando situados em território federal.
-- Art. 8º · Lei 10.406 Se dois ou mais indivíduos falecerem na mesma ocasião, não se podendo averiguar se algum dos comorientes precedeu aos outros, presumir-se-ão simultaneamente mortos.
-- Art. 14. · Lei 10.406 É válida, com objetivo científico, ou altruístico, a disposição gratuita do próprio corpo, no todo ou em parte, para depois da morte.
+
+**Art. 8º** · Lei 10.406 Se dois ou mais indivíduos falecerem na mesma ocasião, não se podendo averiguar se algum dos comorientes precedeu aos outros, presumir-se-ão simultaneamente mortos.
+
+**Art. 14.** · Lei 10.406 É válida, com objetivo científico, ou altruístico, a disposição gratuita do próprio corpo, no todo ou em parte, para depois da morte.
   - Parágrafo único. O ato de disposição pode ser livremente revogado a qualquer tempo.
+
 
 **O que a banca cobra**
 
@@ -302,6 +332,8 @@
 
 🟢 **3º nível — cobrança baixa** · 5 questões de prova real · ▲ 5 de 2024–26 · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C2.2%20In%C3%ADcio%20da%20pessoa%20natural)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 294
+
 **Palavras-chave:** nascimento com vida · nascituro · concepção · teoria concepcionista · personalidade civil · teoria natalista · alimentos gravídicos · condição suspensiva
 
 **Banca / ano / quantidade**
@@ -313,20 +345,24 @@
 
 **Texto da lei**
 
-- Art. 2º · Lei 10.406 A personalidade civil da pessoa começa do nascimento com vida; mas a lei põe a salvo, desde a concepção, os direitos do nascituro.
-- Art. 5º · Lei 10.406 A menoridade cessa aos dezoito anos completos, quando a pessoa fica habilitada à prática de todos os atos da vida civil.
+**Art. 2º** · Lei 10.406 A ==personalidade civil== da pessoa começa do ==nascimento com vida==; mas a lei põe a salvo, desde a ==concepção==, os direitos do ==nascituro==.
+
+**Art. 5º** · Lei 10.406 A menoridade cessa aos dezoito anos completos, quando a pessoa fica habilitada à prática de todos os atos da vida civil.
   - Parágrafo único. Cessará, para os menores, a incapacidade:
   - I - pela concessão dos pais, ou de um deles na falta do outro, mediante instrumento público, independentemente de homologação judicial, ou por sentença do juiz, ouvido o tutor, se o menor tiver dezesseis anos completos;
   - II - pelo casamento;
   - III - pelo exercício de emprego público efetivo;
   - IV - pela colação de grau em curso de ensino superior;
   - V - pelo estabelecimento civil ou comercial, ou pela existência de relação de emprego, desde que, em função deles, o menor com dezesseis anos completos tenha economia própria.
-- Art. 9º · Lei 10.406 Serão registrados em registro público:
+
+**Art. 9º** · Lei 10.406 Serão registrados em registro público:
   - I - os nascimentos, casamentos e óbitos;
   - II - a emancipação por outorga dos pais ou por sentença do juiz;
   - III - a interdição por incapacidade absoluta ou relativa;
   - IV - a sentença declaratória de ausência e de morte presumida.
-- Art. 6º · Lei 10.406 A existência da pessoa natural termina com a morte; presume-se esta, quanto aos ausentes, nos casos em que a lei autoriza a abertura de sucessão definitiva.
+
+**Art. 6º** · Lei 10.406 A existência da pessoa natural termina com a morte; presume-se esta, quanto aos ausentes, nos casos em que a lei autoriza a abertura de sucessão definitiva.
+
 
 **O que a banca cobra**
 
@@ -348,6 +384,8 @@
 
 🟢 **3º nível — cobrança baixa** · 8 questões de prova real · ▲ 6 de 2024–26 · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C2.3%20Personalidade)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 294
+
 **Palavras-chave:** gênero neutro · absolutamente incapazes · legitimidade · cessação de lesão · colaterais · pessoa · capaz · direitos e deveres
 
 **Banca / ano / quantidade**
@@ -358,23 +396,31 @@
 
 **Texto da lei**
 
-- Art. 4º · Lei 10.406 São incapazes, relativamente a certos atos ou à maneira de os exercer:
+**Art. 4º** · Lei 10.406 São incapazes, relativamente a certos atos ou à maneira de os exercer:
   - I - os maiores de dezesseis e menores de dezoito anos;
   - II - os ébrios habituais e os viciados em tóxico;
   - III - aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade;
   - IV - os pródigos.
   - Parágrafo único. A capacidade dos indígenas será regulada por legislação especial.
-- Art. 12. · Lei 10.406 Pode-se exigir que cesse a ameaça, ou a lesão, a direito da personalidade, e reclamar perdas e danos, sem prejuízo de outras sanções previstas em lei.
+
+**Art. 12.** · Lei 10.406 Pode-se exigir que cesse a ameaça, ou a lesão, a direito da personalidade, e reclamar perdas e danos, sem prejuízo de outras sanções previstas em lei.
   - Parágrafo único. Em se tratando de morto, terá legitimação para requerer a medida prevista neste artigo o cônjuge sobrevivente, ou qualquer parente em linha reta, ou colateral até o quarto grau.
-- Art. 1º · Lei 10.406 Toda pessoa é capaz de direitos e deveres na ordem civil.
-- Art. 6º · Lei 10.406 A existência da pessoa natural termina com a morte; presume-se esta, quanto aos ausentes, nos casos em que a lei autoriza a abertura de sucessão definitiva.
-- Art. 4º · Decreto-lei 4.657 Quando a lei for omissa, o juiz decidirá o caso de acordo com a analogia, os costumes e os princípios gerais de direito.
-- Art. 7º · Lei 10.406 Pode ser declarada a morte presumida, sem decretação de ausência:
+
+**Art. 1º** · Lei 10.406 Toda ==pessoa== é ==capaz== de ==direitos e deveres== na ordem civil.
+
+**Art. 6º** · Lei 10.406 A existência da ==pessoa== natural termina com a morte; presume-se esta, quanto aos ausentes, nos casos em que a lei autoriza a abertura de sucessão definitiva.
+
+**Art. 4º** · Decreto-lei 4.657 Quando a lei for omissa, o juiz decidirá o caso de acordo com a analogia, os costumes e os princípios gerais de direito.
+
+**Art. 7º** · Lei 10.406 Pode ser declarada a morte presumida, sem decretação de ausência:
   - I - se for extremamente provável a morte de quem estava em perigo de vida;
   - II - se alguém, desaparecido em campanha ou feito prisioneiro, não for encontrado até dois anos após o término da guerra.
   - Parágrafo único. A declaração da morte presumida, nesses casos, somente poderá ser requerida depois de esgotadas as buscas e averiguações, devendo a sentença fixar a data provável do falecimento.
-- Art. 8º · Lei 10.406 Se dois ou mais indivíduos falecerem na mesma ocasião, não se podendo averiguar se algum dos comorientes precedeu aos outros, presumir-se-ão simultaneamente mortos.
-- Art. 11. · Lei 10.406 Com exceção dos casos previstos em lei, os direitos da personalidade são intransmissíveis e irrenunciáveis, não podendo o seu exercício sofrer limitação voluntária.
+
+**Art. 8º** · Lei 10.406 Se dois ou mais indivíduos falecerem na mesma ocasião, não se podendo averiguar se algum dos comorientes precedeu aos outros, presumir-se-ão simultaneamente mortos.
+
+**Art. 11.** · Lei 10.406 Com exceção dos casos previstos em lei, os direitos da personalidade são intransmissíveis e irrenunciáveis, não podendo o seu exercício sofrer limitação voluntária.
+
 
 **O que a banca cobra**
 
@@ -397,6 +443,8 @@
 
 🟢 **3º nível — cobrança baixa** · 32 questões de prova real · ▲ 21 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C2.4%20Capacidade)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 294
+
 **Palavras-chave:** absolutamente incapazes · exprimir sua vontade · emancipação · dezesseis anos · instrumento público · pródigos · capacidade · capacidade civil plena
 
 **Banca / ano / quantidade**
@@ -410,25 +458,30 @@
 
 **Texto da lei**
 
-- Art. 5º · Lei 10.406 A menoridade cessa aos dezoito anos completos, quando a pessoa fica habilitada à prática de todos os atos da vida civil.
+**Art. 5º** · Lei 10.406 A menoridade cessa aos dezoito anos completos, quando a pessoa fica habilitada à prática de todos os atos da vida civil.
   - Parágrafo único. Cessará, para os menores, a incapacidade:
-  - I - pela concessão dos pais, ou de um deles na falta do outro, mediante instrumento público, independentemente de homologação judicial, ou por sentença do juiz, ouvido o tutor, se o menor tiver dezesseis anos completos;
+  - I - pela concessão dos pais, ou de um deles na falta do outro, mediante ==instrumento público==, independentemente de homologação judicial, ou por sentença do juiz, ouvido o tutor, se o menor tiver ==dezesseis anos== completos;
   - II - pelo casamento;
   - III - pelo exercício de emprego público efetivo;
   - IV - pela colação de grau em curso de ensino superior;
-  - V - pelo estabelecimento civil ou comercial, ou pela existência de relação de emprego, desde que, em função deles, o menor com dezesseis anos completos tenha economia própria.
-- Art. 4º · Lei 10.406 São incapazes, relativamente a certos atos ou à maneira de os exercer:
+  - V - pelo estabelecimento civil ou comercial, ou pela existência de relação de emprego, desde que, em função deles, o menor com ==dezesseis anos== completos tenha economia própria.
+
+**Art. 4º** · Lei 10.406 São incapazes, relativamente a certos atos ou à maneira de os exercer:
   - I - os maiores de dezesseis e menores de dezoito anos;
   - II - os ébrios habituais e os viciados em tóxico;
-  - III - aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade;
-  - IV - os pródigos.
-  - Parágrafo único. A capacidade dos indígenas será regulada por legislação especial.
-- Art. 3º · Lei 10.406 São absolutamente incapazes de exercer pessoalmente os atos da vida civil os menores de 16 (dezesseis) anos.
+  - III - aqueles que, por causa transitória ou permanente, não puderem ==exprimir sua vontade==;
+  - IV - os ==pródigos==.
+  - Parágrafo único. A ==capacidade== dos indígenas será regulada por legislação especial.
+
+**Art. 3º** · Lei 10.406 São ==absolutamente incapazes== de exercer pessoalmente os atos da vida civil os menores de 16 (dezesseis) anos.
   - I - (Revogado)
   - II - (Revogado)
   - III - (Revogado)
-- Art. 1º · Lei 10.406 Toda pessoa é capaz de direitos e deveres na ordem civil.
-- Art. 666. · Lei 10.406 O maior de dezesseis e menor de dezoito anos não emancipado pode ser mandatário, mas o mandante não tem ação contra ele senão de conformidade com as regras gerais, aplicáveis às obrigações contraídas por menores.
+
+**Art. 1º** · Lei 10.406 Toda pessoa é capaz de direitos e deveres na ordem civil.
+
+**Art. 666.** · Lei 10.406 O maior de dezesseis e menor de dezoito anos não emancipado pode ser mandatário, mas o mandante não tem ação contra ele senão de conformidade com as regras gerais, aplicáveis às obrigações contraídas por menores.
+
 
 **O que a banca cobra**
 
@@ -453,6 +506,8 @@
 
 🟡 **2º nível — cobrança média** · 54 questões de prova real · ▲ 30 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C2.5%20Direitos%20da%20personalidade)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 294
+
 **Palavras-chave:** direitos da personalidade · nome civil · nascituro · imagem · direito da personalidade · nascimento com vida · concepção · pseudônimo
 
 **Banca / ano / quantidade**
@@ -463,16 +518,24 @@
 
 **Texto da lei**
 
-- Art. 16. · Lei 10.406 Toda pessoa tem direito ao nome, nele compreendidos o prenome e o sobrenome.
-- Art. 20. · Lei 10.406 Salvo se autorizadas, ou se necessárias à administração da justiça ou à manutenção da ordem pública, a divulgação de escritos, a transmissão da palavra, ou a publicação, a exposição ou a utilização da imagem de uma pessoa poderão ser proibidas, a seu requerimento e sem prejuízo da indenização que couber, se lhe atingirem a honra, a boa fama ou a respeitabilidade, ou se se destinarem a fins comerciais.
+**Art. 16.** · Lei 10.406 Toda pessoa tem direito ao nome, nele compreendidos o prenome e o sobrenome.
+
+**Art. 20.** · Lei 10.406 Salvo se autorizadas, ou se necessárias à administração da justiça ou à manutenção da ordem pública, a divulgação de escritos, a transmissão da palavra, ou a publicação, a exposição ou a utilização da ==imagem== de uma pessoa poderão ser proibidas, a seu requerimento e sem prejuízo da indenização que couber, se lhe atingirem a honra, a boa fama ou a respeitabilidade, ou se se destinarem a fins comerciais.
   - Parágrafo único. Em se tratando de morto ou de ausente, são partes legítimas para requerer essa proteção o cônjuge, os ascendentes ou os descendentes.
-- Art. 11. · Lei 10.406 Com exceção dos casos previstos em lei, os direitos da personalidade são intransmissíveis e irrenunciáveis, não podendo o seu exercício sofrer limitação voluntária.
-- Art. 12. · Lei 10.406 Pode-se exigir que cesse a ameaça, ou a lesão, a direito da personalidade, e reclamar perdas e danos, sem prejuízo de outras sanções previstas em lei.
+
+**Art. 11.** · Lei 10.406 Com exceção dos casos previstos em lei, os ==direitos da personalidade== são intransmissíveis e irrenunciáveis, não podendo o seu exercício sofrer limitação voluntária.
+
+**Art. 12.** · Lei 10.406 Pode-se exigir que cesse a ameaça, ou a lesão, a ==direito da personalidade==, e reclamar perdas e danos, sem prejuízo de outras sanções previstas em lei.
   - Parágrafo único. Em se tratando de morto, terá legitimação para requerer a medida prevista neste artigo o cônjuge sobrevivente, ou qualquer parente em linha reta, ou colateral até o quarto grau.
-- Art. 2º · Lei 10.406 A personalidade civil da pessoa começa do nascimento com vida; mas a lei põe a salvo, desde a concepção, os direitos do nascituro.
-- Art. 19. · Lei 10.406 O pseudônimo adotado para atividades lícitas goza da proteção que se dá ao nome.
-- Art. 15. · Lei 10.406 Ninguém pode ser constrangido a submeter-se, com risco de vida, a tratamento médico ou a intervenção cirúrgica.
-- Art. 21. · Lei 10.406 A vida privada da pessoa natural é inviolável, e o juiz, a requerimento do interessado, adotará as providências necessárias para impedir ou fazer cessar ato contrário a esta norma.
+
+**Art. 2º** · Lei 10.406 A personalidade civil da pessoa começa do ==nascimento com vida==; mas a lei põe a salvo, desde a ==concepção==, os direitos do ==nascituro==.
+
+**Art. 19.** · Lei 10.406 O ==pseudônimo== adotado para atividades lícitas goza da proteção que se dá ao nome.
+
+**Art. 15.** · Lei 10.406 Ninguém pode ser constrangido a submeter-se, com risco de vida, a tratamento médico ou a intervenção cirúrgica.
+
+**Art. 21.** · Lei 10.406 A vida privada da pessoa natural é inviolável, e o juiz, a requerimento do interessado, adotará as providências necessárias para impedir ou fazer cessar ato contrário a esta norma.
+
 
 **O que a banca cobra**
 
@@ -497,6 +560,8 @@
 
 🟢 **3º nível — cobrança baixa** · 29 questões de prova real · ▲ 27 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C2.6%20Domic%C3%ADlio)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 332
+
 **Palavras-chave:** domicílio necessário · domicílio · residência habitual · servidor público · permanentemente · sede · ânimo definitivo · domicílio profissional
 
 **Banca / ano / quantidade**
@@ -510,23 +575,31 @@
 
 **Texto da lei**
 
-- Art. 76. · Lei 10.406 Têm domicílio necessário o incapaz, o servidor público, o militar, o marítimo e o preso.
-  - Parágrafo único. O domicílio do incapaz é o do seu representante ou assistente; o do servidor público, o lugar em que exercer permanentemente suas funções; o do militar, onde servir, e, sendo da Marinha ou da Aeronáutica, a sede do comando a que se encontrar imediatamente subordinado; o do marítimo, onde o navio estiver matriculado; e o do preso, o lugar em que cumprir a sentença.
-- Art. 75. · Lei 10.406 Quanto às pessoas jurídicas, o domicílio é:
+**Art. 76.** · Lei 10.406 Têm ==domicílio necessário== o incapaz, o ==servidor público==, o militar, o marítimo e o preso.
+  - Parágrafo único. O ==domicílio== do incapaz é o do seu representante ou assistente; o do ==servidor público==, o lugar em que exercer ==permanentemente== suas funções; o do militar, onde servir, e, sendo da Marinha ou da Aeronáutica, a ==sede== do comando a que se encontrar imediatamente subordinado; o do marítimo, onde o navio estiver matriculado; e o do preso, o lugar em que cumprir a sentença.
+
+**Art. 75.** · Lei 10.406 Quanto às pessoas jurídicas, o ==domicílio== é:
   - I - da União, o Distrito Federal;
   - II - dos Estados e Territórios, as respectivas capitais;
   - III - do Município, o lugar onde funcione a administração municipal;
-  - IV - das demais pessoas jurídicas, o lugar onde funcionarem as respectivas diretorias e administrações, ou onde elegerem domicílio especial no seu estatuto ou atos constitutivos.
-  - § 1º Tendo a pessoa jurídica diversos estabelecimentos em lugares diferentes, cada um deles será considerado domicílio para os atos nele praticados.
-  - § 2º Se a administração, ou diretoria, tiver a sede no estrangeiro, haver-se-á por domicílio da pessoa jurídica, no tocante às obrigações contraídas por cada uma das suas agências, o lugar do estabelecimento, sito no Brasil, a que ela corresponder.
-- Art. 72. · Lei 10.406 É também domicílio da pessoa natural, quanto às relações concernentes à profissão, o lugar onde esta é exercida.
-  - Parágrafo único. Se a pessoa exercitar profissão em lugares diversos, cada um deles constituirá domicílio para as relações que lhe corresponderem.
-- Art. 71. · Lei 10.406 Se, porém, a pessoa natural tiver diversas residências, onde, alternadamente, viva, considerar-se-á domicílio seu qualquer delas.
-- Art. 70. · Lei 10.406 O domicílio da pessoa natural é o lugar onde ela estabelece a sua residência com ânimo definitivo.
-- Art. 73. · Lei 10.406 Ter-se-á por domicílio da pessoa natural, que não tenha residência habitual, o lugar onde for encontrada.
-- Art. 78. · Lei 10.406 Nos contratos escritos, poderão os contratantes especificar domicílio onde se exercitem e cumpram os direitos e obrigações deles resultantes.
-- Art. 74. · Lei 10.406 Muda-se o domicílio, transferindo a residência, com a intenção manifesta de o mudar.
+  - IV - das demais pessoas jurídicas, o lugar onde funcionarem as respectivas diretorias e administrações, ou onde elegerem ==domicílio== especial no seu estatuto ou atos constitutivos.
+  - § 1º Tendo a pessoa jurídica diversos estabelecimentos em lugares diferentes, cada um deles será considerado ==domicílio== para os atos nele praticados.
+  - § 2º Se a administração, ou diretoria, tiver a ==sede== no estrangeiro, haver-se-á por ==domicílio== da pessoa jurídica, no tocante às obrigações contraídas por cada uma das suas agências, o lugar do estabelecimento, sito no Brasil, a que ela corresponder.
+
+**Art. 72.** · Lei 10.406 É também ==domicílio== da pessoa natural, quanto às relações concernentes à profissão, o lugar onde esta é exercida.
+  - Parágrafo único. Se a pessoa exercitar profissão em lugares diversos, cada um deles constituirá ==domicílio== para as relações que lhe corresponderem.
+
+**Art. 71.** · Lei 10.406 Se, porém, a pessoa natural tiver diversas residências, onde, alternadamente, viva, considerar-se-á ==domicílio== seu qualquer delas.
+
+**Art. 70.** · Lei 10.406 O ==domicílio== da pessoa natural é o lugar onde ela estabelece a sua residência com ==ânimo definitivo==.
+
+**Art. 73.** · Lei 10.406 Ter-se-á por ==domicílio== da pessoa natural, que não tenha ==residência habitual==, o lugar onde for encontrada.
+
+**Art. 78.** · Lei 10.406 Nos contratos escritos, poderão os contratantes especificar ==domicílio== onde se exercitem e cumpram os direitos e obrigações deles resultantes.
+
+**Art. 74.** · Lei 10.406 Muda-se o ==domicílio==, transferindo a residência, com a intenção manifesta de o mudar.
   - Parágrafo único. A prova da intenção resultará do que declarar a pessoa às municipalidades dos lugares, que deixa, e para onde vai, ou, se tais declarações não fizer, da própria mudança, com as circunstâncias que a acompanharem.
+
 
 **O que a banca cobra**
 
@@ -553,6 +626,8 @@
 
 🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 8 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C3.1%20Disposi%C3%A7%C3%B5es%20Gerais)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 342
+
 **Palavras-chave:** abuso da personalidade jurídica · desvio de finalidade · desconsideração da personalidade jurídica · confusão patrimonial · desconsideração · tribunal de contas · fraude à licitação · teoria maior
 
 **Banca / ano / quantidade**
@@ -565,23 +640,28 @@
 
 **Texto da lei**
 
-- Art. 50. · Lei 10.406 Em caso de abuso da personalidade jurídica, caracterizado pelo desvio de finalidade ou pela confusão patrimonial, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso.
-  - § 1º Para os fins do disposto neste artigo, desvio de finalidade é a utilização da pessoa jurídica com o propósito de lesar credores e para a prática de atos ilícitos de qualquer natureza.
-  - § 2º Entende-se por confusão patrimonial a ausência de separação de fato entre os patrimônios, caracterizada por:
+**Art. 50.** · Lei 10.406 Em caso de ==abuso da personalidade jurídica==, caracterizado pelo ==desvio de finalidade== ou pela ==confusão patrimonial==, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso.
+  - § 1º Para os fins do disposto neste artigo, ==desvio de finalidade== é a utilização da pessoa jurídica com o propósito de lesar credores e para a prática de atos ilícitos de qualquer natureza.
+  - § 2º Entende-se por ==confusão patrimonial== a ausência de separação de fato entre os patrimônios, caracterizada por:
   - I - cumprimento repetitivo pela sociedade de obrigações do sócio ou do administrador ou vice-versa;
   - II - transferência de ativos ou de passivos sem efetivas contraprestações, exceto os de valor proporcionalmente insignificante; e
   - III - outros atos de descumprimento da autonomia patrimonial.
   - § 3º O disposto no caput e nos §§ 1º e 2º deste artigo também se aplica à extensão das obrigações de sócios ou de administradores à pessoa jurídica.
-  - § 4º A mera existência de grupo econômico sem a presença dos requisitos de que trata o caput deste artigo não autoriza a desconsideração da personalidade da pessoa jurídica.
-  - § 5º Não constitui desvio de finalidade a mera expansão ou a alteração da finalidade original da atividade econômica específica da pessoa jurídica.
-- Art. 45. · Lei 10.406 Começa a existência legal das pessoas jurídicas de direito privado com a inscrição do ato constitutivo no respectivo registro, precedida, quando necessário, de autorização ou aprovação do Poder Executivo, averbando-se no registro todas as alterações por que passar o ato constitutivo.
+  - § 4º A mera existência de grupo econômico sem a presença dos requisitos de que trata o caput deste artigo não autoriza a ==desconsideração== da personalidade da pessoa jurídica.
+  - § 5º Não constitui ==desvio de finalidade== a mera expansão ou a alteração da finalidade original da atividade econômica específica da pessoa jurídica.
+
+**Art. 45.** · Lei 10.406 Começa a existência legal das pessoas jurídicas de direito privado com a inscrição do ato constitutivo no respectivo registro, precedida, quando necessário, de autorização ou aprovação do Poder Executivo, averbando-se no registro todas as alterações por que passar o ato constitutivo.
   - Parágrafo único. Decai em três anos o direito de anular a constituição das pessoas jurídicas de direito privado, por defeito do ato respectivo, contado o prazo da publicação de sua inscrição no registro.
-- Art. 51. · Lei 10.406 Nos casos de dissolução da pessoa jurídica ou cassada a autorização para seu funcionamento, ela subsistirá para os fins de liquidação, até que esta se conclua.
+
+**Art. 51.** · Lei 10.406 Nos casos de dissolução da pessoa jurídica ou cassada a autorização para seu funcionamento, ela subsistirá para os fins de liquidação, até que esta se conclua.
   - § 1º Far-se-á, no registro onde a pessoa jurídica estiver inscrita, a averbação de sua dissolução.
   - § 2º As disposições para a liquidação das sociedades aplicam-se, no que couber, às demais pessoas jurídicas de direito privado.
   - § 3º Encerrada a liquidação, promover-se-á o cancelamento da inscrição da pessoa jurídica.
-- Art. 47. · Lei 10.406 Obrigam a pessoa jurídica os atos dos administradores, exercidos nos limites de seus poderes definidos no ato constitutivo.
-- Art. 52. · Lei 10.406 Aplica-se às pessoas jurídicas, no que couber, a proteção dos direitos da personalidade.
+
+**Art. 47.** · Lei 10.406 Obrigam a pessoa jurídica os atos dos administradores, exercidos nos limites de seus poderes definidos no ato constitutivo.
+
+**Art. 52.** · Lei 10.406 Aplica-se às pessoas jurídicas, no que couber, a proteção dos direitos da personalidade.
+
 
 **O que a banca cobra**
 
@@ -604,6 +684,8 @@
 
 🟢 **3º nível — cobrança baixa** · 14 questões de prova real · ▲ 8 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C3.2%20Constitui%C3%A7%C3%A3o)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 342
+
 **Palavras-chave:** registro · existência legal · inscrição · ato constitutivo · publicação de sua inscrição · anular a constituição · economia solidária · pessoas jurídicas de direito privado
 
 **Banca / ano / quantidade**
@@ -614,26 +696,33 @@
 
 **Texto da lei**
 
-- Art. 45. · Lei 10.406 Começa a existência legal das pessoas jurídicas de direito privado com a inscrição do ato constitutivo no respectivo registro, precedida, quando necessário, de autorização ou aprovação do Poder Executivo, averbando-se no registro todas as alterações por que passar o ato constitutivo.
-  - Parágrafo único. Decai em três anos o direito de anular a constituição das pessoas jurídicas de direito privado, por defeito do ato respectivo, contado o prazo da publicação de sua inscrição no registro.
-- Art. 48. · Lei 10.406 Se a pessoa jurídica tiver administração coletiva, as decisões se tomarão pela maioria de votos dos presentes, salvo se o ato constitutivo dispuser de modo diverso.
+**Art. 45.** · Lei 10.406 Começa a ==existência legal== das ==pessoas jurídicas de direito privado== com a ==inscrição== do ==ato constitutivo== no respectivo ==registro==, precedida, quando necessário, de autorização ou aprovação do Poder Executivo, averbando-se no ==registro== todas as alterações por que passar o ==ato constitutivo==.
+  - Parágrafo único. Decai em três anos o direito de ==anular a constituição== das ==pessoas jurídicas de direito privado==, por defeito do ato respectivo, contado o prazo da publicação de sua ==inscrição== no ==registro==.
+
+**Art. 48.** · Lei 10.406 Se a pessoa jurídica tiver administração coletiva, as decisões se tomarão pela maioria de votos dos presentes, salvo se o ==ato constitutivo== dispuser de modo diverso.
   - Parágrafo único. Decai em três anos o direito de anular as decisões a que se refere este artigo, quando violarem a lei ou estatuto, ou forem eivadas de erro, dolo, simulação ou fraude.
-- Art. 44. · Lei 10.406 São pessoas jurídicas de direito privado:
+
+**Art. 44.** · Lei 10.406 São ==pessoas jurídicas de direito privado==:
   - I - as associações;
   - II - as sociedades;
   - III - as fundações;
   - IV - (Revogado)
   - V - os partidos políticos.
   - VI - (Revogado)
-  - § 1º São livres a criação, a organização, a estruturação interna e o funcionamento das organizações religiosas, sendo vedado ao poder público negar-lhes reconhecimento ou registro dos atos constitutivos e necessários ao seu funcionamento.
+  - § 1º São livres a criação, a organização, a estruturação interna e o funcionamento das organizações religiosas, sendo vedado ao poder público negar-lhes reconhecimento ou ==registro== dos atos constitutivos e necessários ao seu funcionamento.
   - § 2º As disposições concernentes às associações aplicam-se subsidiariamente às sociedades que são objeto do Livro II da Parte Especial deste Código.
   - § 3º Os partidos políticos serão organizados e funcionarão conforme o disposto em lei específica.
-- Art. 990. · Lei 10.406 Todos os sócios respondem solidária e ilimitadamente pelas obrigações sociais, excluído do benefício de ordem, previsto no art. 1.024, aquele que contratou pela sociedade.
-- Art. 1150. · Lei 10.406 O empresário e a sociedade empresária vinculam-se ao Registro Público de Empresas Mercantis a cargo das Juntas Comerciais, e a sociedade simples ao Registro Civil das Pessoas Jurídicas, o qual deverá obedecer às normas fixadas para aquele registro, se a sociedade simples adotar um dos tipos de sociedade empresária.
-- Art. 52. · Lei 10.406 Aplica-se às pessoas jurídicas, no que couber, a proteção dos direitos da personalidade.
-- Art. 981. · Lei 10.406 Celebram contrato de sociedade as pessoas que reciprocamente se obrigam a contribuir, com bens ou serviços, para o exercício de atividade econômica e a partilha, entre si, dos resultados.
+
+**Art. 990.** · Lei 10.406 Todos os sócios respondem solidária e ilimitadamente pelas obrigações sociais, excluído do benefício de ordem, previsto no art. 1.024, aquele que contratou pela sociedade.
+
+**Art. 1150.** · Lei 10.406 O empresário e a sociedade empresária vinculam-se ao ==Registro== Público de Empresas Mercantis a cargo das Juntas Comerciais, e a sociedade simples ao ==Registro== Civil das Pessoas Jurídicas, o qual deverá obedecer às normas fixadas para aquele ==registro==, se a sociedade simples adotar um dos tipos de sociedade empresária.
+
+**Art. 52.** · Lei 10.406 Aplica-se às pessoas jurídicas, no que couber, a proteção dos direitos da personalidade.
+
+**Art. 981.** · Lei 10.406 Celebram contrato de sociedade as pessoas que reciprocamente se obrigam a contribuir, com bens ou serviços, para o exercício de atividade econômica e a partilha, entre si, dos resultados.
   - Parágrafo único. A atividade pode restringir-se à realização de um ou mais negócios determinados.
-- Art. 50. · Lei 10.406 Em caso de abuso da personalidade jurídica, caracterizado pelo desvio de finalidade ou pela confusão patrimonial, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso.
+
+**Art. 50.** · Lei 10.406 Em caso de abuso da personalidade jurídica, caracterizado pelo desvio de finalidade ou pela confusão patrimonial, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso.
   - § 1º Para os fins do disposto neste artigo, desvio de finalidade é a utilização da pessoa jurídica com o propósito de lesar credores e para a prática de atos ilícitos de qualquer natureza.
   - § 2º Entende-se por confusão patrimonial a ausência de separação de fato entre os patrimônios, caracterizada por:
   - I - cumprimento repetitivo pela sociedade de obrigações do sócio ou do administrador ou vice-versa;
@@ -642,6 +731,7 @@
   - § 3º O disposto no caput e nos §§ 1º e 2º deste artigo também se aplica à extensão das obrigações de sócios ou de administradores à pessoa jurídica.
   - § 4º A mera existência de grupo econômico sem a presença dos requisitos de que trata o caput deste artigo não autoriza a desconsideração da personalidade da pessoa jurídica.
   - § 5º Não constitui desvio de finalidade a mera expansão ou a alteração da finalidade original da atividade econômica específica da pessoa jurídica.
+
 
 **O que a banca cobra**
 
@@ -666,6 +756,8 @@
 
 🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 1 de 2024–26 · 8 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C3.3%20Extin%C3%A7%C3%A3o)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 342
+
 **Palavras-chave:** liquidação · pessoa jurídica · dissolvida · dissolução · cancelamento da inscrição · personalidade jurídica · cassada a autorização · averbada
 
 **Banca / ano / quantidade**
@@ -676,19 +768,22 @@
 
 **Texto da lei**
 
-- Art. 51. · Lei 10.406 Nos casos de dissolução da pessoa jurídica ou cassada a autorização para seu funcionamento, ela subsistirá para os fins de liquidação, até que esta se conclua.
-  - § 1º Far-se-á, no registro onde a pessoa jurídica estiver inscrita, a averbação de sua dissolução.
-  - § 2º As disposições para a liquidação das sociedades aplicam-se, no que couber, às demais pessoas jurídicas de direito privado.
-  - § 3º Encerrada a liquidação, promover-se-á o cancelamento da inscrição da pessoa jurídica.
-- Art. 54. · Lei 10.406 Sob pena de nulidade, o estatuto das associações conterá:
+**Art. 51.** · Lei 10.406 Nos casos de ==dissolução== da ==pessoa jurídica== ou ==cassada a autorização== para seu funcionamento, ela subsistirá para os fins de ==liquidação==, até que esta se conclua.
+  - § 1º Far-se-á, no registro onde a ==pessoa jurídica== estiver inscrita, a averbação de sua ==dissolução==.
+  - § 2º As disposições para a ==liquidação== das sociedades aplicam-se, no que couber, às demais pessoas jurídicas de direito privado.
+  - § 3º Encerrada a ==liquidação==, promover-se-á o ==cancelamento da inscrição== da ==pessoa jurídica==.
+
+**Art. 54.** · Lei 10.406 Sob pena de nulidade, o estatuto das associações conterá:
   - I - a denominação, os fins e a sede da associação;
   - II - os requisitos para a admissão, demissão e exclusão dos associados;
   - III - os direitos e deveres dos associados;
   - IV - as fontes de recursos para sua manutenção;
   - V - o modo de constituição e de funcionamento dos órgãos deliberativos;
-  - VI - as condições para a alteração das disposições estatutárias e para a dissolução.
+  - VI - as condições para a alteração das disposições estatutárias e para a ==dissolução==.
   - VII - a forma de gestão administrativa e de aprovação das respectivas contas.
-- Art. 55. · Lei 10.406 Os associados devem ter iguais direitos, mas o estatuto poderá instituir categorias com vantagens especiais.
+
+**Art. 55.** · Lei 10.406 Os associados devem ter iguais direitos, mas o estatuto poderá instituir categorias com vantagens especiais.
+
 
 **O que a banca cobra**
 
@@ -709,6 +804,8 @@
 
 🟢 **3º nível — cobrança baixa** · 4 questões de prova real · ▲ 4 de 2024–26 · 6 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C3.4%20Sociedades%20de%20fato)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 342
+
 **Palavras-chave:** confusão patrimonial · sociedade em comum · sociedade não inscrita · grupo econômico · desvio de finalidade · transferência de ativos · efetivas contraprestações · desconsideração inversa
 
 **Banca / ano / quantidade**
@@ -720,20 +817,26 @@
 
 **Texto da lei**
 
-- Art. 50. · Lei 10.406 Em caso de abuso da personalidade jurídica, caracterizado pelo desvio de finalidade ou pela confusão patrimonial, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso.
-  - § 1º Para os fins do disposto neste artigo, desvio de finalidade é a utilização da pessoa jurídica com o propósito de lesar credores e para a prática de atos ilícitos de qualquer natureza.
-  - § 2º Entende-se por confusão patrimonial a ausência de separação de fato entre os patrimônios, caracterizada por:
+**Art. 50.** · Lei 10.406 Em caso de abuso da personalidade jurídica, caracterizado pelo ==desvio de finalidade== ou pela ==confusão patrimonial==, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso.
+  - § 1º Para os fins do disposto neste artigo, ==desvio de finalidade== é a utilização da pessoa jurídica com o propósito de lesar credores e para a prática de atos ilícitos de qualquer natureza.
+  - § 2º Entende-se por ==confusão patrimonial== a ausência de separação de fato entre os patrimônios, caracterizada por:
   - I - cumprimento repetitivo pela sociedade de obrigações do sócio ou do administrador ou vice-versa;
-  - II - transferência de ativos ou de passivos sem efetivas contraprestações, exceto os de valor proporcionalmente insignificante; e
+  - II - ==transferência de ativos== ou de passivos sem ==efetivas contraprestações==, exceto os de valor proporcionalmente insignificante; e
   - III - outros atos de descumprimento da autonomia patrimonial.
   - § 3º O disposto no caput e nos §§ 1º e 2º deste artigo também se aplica à extensão das obrigações de sócios ou de administradores à pessoa jurídica.
-  - § 4º A mera existência de grupo econômico sem a presença dos requisitos de que trata o caput deste artigo não autoriza a desconsideração da personalidade da pessoa jurídica.
-  - § 5º Não constitui desvio de finalidade a mera expansão ou a alteração da finalidade original da atividade econômica específica da pessoa jurídica.
-- Art. 990. · Lei 10.406 Todos os sócios respondem solidária e ilimitadamente pelas obrigações sociais, excluído do benefício de ordem, previsto no art. 1.024, aquele que contratou pela sociedade.
-- Art. 986. · Lei 10.406 Enquanto não inscritos os atos constitutivos, reger-se-á a sociedade, exceto por ações em organização, pelo disposto neste Capítulo, observadas, subsidiariamente e no que com ele forem compatíveis, as normas da sociedade simples.
-- Art. 987. · Lei 10.406 Os sócios, nas relações entre si ou com terceiros, somente por escrito podem provar a existência da sociedade, mas os terceiros podem prová-la de qualquer modo.
-- Art. 988. · Lei 10.406 Os bens e dívidas sociais constituem patrimônio especial, do qual os sócios são titulares em comum.
-- Art. 989. · Lei 10.406 Os bens sociais respondem pelos atos de gestão praticados por qualquer dos sócios, salvo pacto expresso limitativo de poderes, que somente terá eficácia contra o terceiro que o conheça ou deva conhecer.
+  - § 4º A mera existência de ==grupo econômico== sem a presença dos requisitos de que trata o caput deste artigo não autoriza a desconsideração da personalidade da pessoa jurídica.
+  - § 5º Não constitui ==desvio de finalidade== a mera expansão ou a alteração da finalidade original da atividade econômica específica da pessoa jurídica.
+
+**Art. 990.** · Lei 10.406 Todos os sócios respondem solidária e ilimitadamente pelas obrigações sociais, excluído do benefício de ordem, previsto no art. 1.024, aquele que contratou pela sociedade.
+
+**Art. 986.** · Lei 10.406 Enquanto não inscritos os atos constitutivos, reger-se-á a sociedade, exceto por ações em organização, pelo disposto neste Capítulo, observadas, subsidiariamente e no que com ele forem compatíveis, as normas da sociedade simples.
+
+**Art. 987.** · Lei 10.406 Os sócios, nas relações entre si ou com terceiros, somente por escrito podem provar a existência da sociedade, mas os terceiros podem prová-la de qualquer modo.
+
+**Art. 988.** · Lei 10.406 Os bens e dívidas sociais constituem patrimônio especial, do qual os sócios são titulares em comum.
+
+**Art. 989.** · Lei 10.406 Os bens sociais respondem pelos atos de gestão praticados por qualquer dos sócios, salvo pacto expresso limitativo de poderes, que somente terá eficácia contra o terceiro que o conheça ou deva conhecer.
+
 
 **O que a banca cobra**
 
@@ -756,6 +859,8 @@
 
 🟢 **3º nível — cobrança baixa** · 20 questões de prova real · ▲ 12 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C3.5%20Associa%C3%A7%C3%B5es)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 342
+
 **Palavras-chave:** associações · estatuto · associação · exclusão de associados · associação civil · desvio de finalidade · confusão patrimonial · existência legal
 
 **Banca / ano / quantidade**
@@ -767,42 +872,50 @@
 
 **Texto da lei**
 
-- Art. 57. · Lei 10.406 A exclusão do associado só é admissível havendo justa causa, assim reconhecida em procedimento que assegure direito de defesa e de recurso, nos termos previstos no estatuto.
+**Art. 57.** · Lei 10.406 A exclusão do associado só é admissível havendo justa causa, assim reconhecida em procedimento que assegure direito de defesa e de recurso, nos termos previstos no ==estatuto==.
   - Parágrafo único. (Revogado)
-- Art. 53. · Lei 10.406 Constituem-se as associações pela união de pessoas que se organizem para fins não econômicos.
+
+**Art. 53.** · Lei 10.406 Constituem-se as ==associações== pela união de pessoas que se organizem para fins não econômicos.
   - Parágrafo único. Não há, entre os associados, direitos e obrigações recíprocos.
-- Art. 50. · Lei 10.406 Em caso de abuso da personalidade jurídica, caracterizado pelo desvio de finalidade ou pela confusão patrimonial, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso.
-  - § 1º Para os fins do disposto neste artigo, desvio de finalidade é a utilização da pessoa jurídica com o propósito de lesar credores e para a prática de atos ilícitos de qualquer natureza.
-  - § 2º Entende-se por confusão patrimonial a ausência de separação de fato entre os patrimônios, caracterizada por:
+
+**Art. 50.** · Lei 10.406 Em caso de abuso da personalidade jurídica, caracterizado pelo ==desvio de finalidade== ou pela ==confusão patrimonial==, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso.
+  - § 1º Para os fins do disposto neste artigo, ==desvio de finalidade== é a utilização da pessoa jurídica com o propósito de lesar credores e para a prática de atos ilícitos de qualquer natureza.
+  - § 2º Entende-se por ==confusão patrimonial== a ausência de separação de fato entre os patrimônios, caracterizada por:
   - I - cumprimento repetitivo pela sociedade de obrigações do sócio ou do administrador ou vice-versa;
   - II - transferência de ativos ou de passivos sem efetivas contraprestações, exceto os de valor proporcionalmente insignificante; e
   - III - outros atos de descumprimento da autonomia patrimonial.
   - § 3º O disposto no caput e nos §§ 1º e 2º deste artigo também se aplica à extensão das obrigações de sócios ou de administradores à pessoa jurídica.
   - § 4º A mera existência de grupo econômico sem a presença dos requisitos de que trata o caput deste artigo não autoriza a desconsideração da personalidade da pessoa jurídica.
-  - § 5º Não constitui desvio de finalidade a mera expansão ou a alteração da finalidade original da atividade econômica específica da pessoa jurídica.
-- Art. 55. · Lei 10.406 Os associados devem ter iguais direitos, mas o estatuto poderá instituir categorias com vantagens especiais.
-- Art. 54. · Lei 10.406 Sob pena de nulidade, o estatuto das associações conterá:
-  - I - a denominação, os fins e a sede da associação;
+  - § 5º Não constitui ==desvio de finalidade== a mera expansão ou a alteração da finalidade original da atividade econômica específica da pessoa jurídica.
+
+**Art. 55.** · Lei 10.406 Os associados devem ter iguais direitos, mas o ==estatuto== poderá instituir categorias com vantagens especiais.
+
+**Art. 54.** · Lei 10.406 Sob pena de nulidade, o ==estatuto== das ==associações== conterá:
+  - I - a denominação, os fins e a sede da ==associação==;
   - II - os requisitos para a admissão, demissão e exclusão dos associados;
   - III - os direitos e deveres dos associados;
   - IV - as fontes de recursos para sua manutenção;
   - V - o modo de constituição e de funcionamento dos órgãos deliberativos;
   - VI - as condições para a alteração das disposições estatutárias e para a dissolução.
   - VII - a forma de gestão administrativa e de aprovação das respectivas contas.
-- Art. 45. · Lei 10.406 Começa a existência legal das pessoas jurídicas de direito privado com a inscrição do ato constitutivo no respectivo registro, precedida, quando necessário, de autorização ou aprovação do Poder Executivo, averbando-se no registro todas as alterações por que passar o ato constitutivo.
+
+**Art. 45.** · Lei 10.406 Começa a ==existência legal== das pessoas jurídicas de direito privado com a inscrição do ato constitutivo no respectivo registro, precedida, quando necessário, de autorização ou aprovação do Poder Executivo, averbando-se no registro todas as alterações por que passar o ato constitutivo.
   - Parágrafo único. Decai em três anos o direito de anular a constituição das pessoas jurídicas de direito privado, por defeito do ato respectivo, contado o prazo da publicação de sua inscrição no registro.
-- Art. 44. · Lei 10.406 São pessoas jurídicas de direito privado:
-  - I - as associações;
+
+**Art. 44.** · Lei 10.406 São pessoas jurídicas de direito privado:
+  - I - as ==associações==;
   - II - as sociedades;
   - III - as fundações;
   - IV - (Revogado)
   - V - os partidos políticos.
   - VI - (Revogado)
   - § 1º São livres a criação, a organização, a estruturação interna e o funcionamento das organizações religiosas, sendo vedado ao poder público negar-lhes reconhecimento ou registro dos atos constitutivos e necessários ao seu funcionamento.
-  - § 2º As disposições concernentes às associações aplicam-se subsidiariamente às sociedades que são objeto do Livro II da Parte Especial deste Código.
+  - § 2º As disposições concernentes às ==associações== aplicam-se subsidiariamente às sociedades que são objeto do Livro II da Parte Especial deste Código.
   - § 3º Os partidos políticos serão organizados e funcionarão conforme o disposto em lei específica.
-- Art. 48. · Lei 10.406 Se a pessoa jurídica tiver administração coletiva, as decisões se tomarão pela maioria de votos dos presentes, salvo se o ato constitutivo dispuser de modo diverso.
-  - Parágrafo único. Decai em três anos o direito de anular as decisões a que se refere este artigo, quando violarem a lei ou estatuto, ou forem eivadas de erro, dolo, simulação ou fraude.
+
+**Art. 48.** · Lei 10.406 Se a pessoa jurídica tiver administração coletiva, as decisões se tomarão pela maioria de votos dos presentes, salvo se o ato constitutivo dispuser de modo diverso.
+  - Parágrafo único. Decai em três anos o direito de anular as decisões a que se refere este artigo, quando violarem a lei ou ==estatuto==, ou forem eivadas de erro, dolo, simulação ou fraude.
+
 
 **O que a banca cobra**
 
@@ -827,6 +940,8 @@
 
 🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 8 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C3.6%20Funda%C3%A7%C3%B5es)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 342
+
 **Palavras-chave:** fundação · estatuto · testamento · dotação especial de bens livres · dois terços · ministério público · quarenta e cinco dias · hipóteses taxativas
 
 **Banca / ano / quantidade**
@@ -839,8 +954,8 @@
 
 **Texto da lei**
 
-- Art. 62. · Lei 10.406 Para criar uma fundação, o seu instituidor fará, por escritura pública ou testamento, dotação especial de bens livres, especificando o fim a que se destina, e declarando, se quiser, a maneira de administrá-la.
-  - Parágrafo único. A fundação somente poderá constituir-se para fins de:
+**Art. 62.** · Lei 10.406 Para criar uma ==fundação==, o seu instituidor fará, por escritura pública ou ==testamento==, ==dotação especial de bens livres==, especificando o fim a que se destina, e declarando, se quiser, a maneira de administrá-la.
+  - Parágrafo único. A ==fundação== somente poderá constituir-se para fins de:
   - I - assistência social;
   - II - cultura, defesa e conservação do patrimônio histórico e artístico;
   - III - educação;
@@ -851,26 +966,34 @@
   - VIII - promoção da ética, da cidadania, da democracia e dos direitos humanos;
   - IX - atividades religiosas; e
   - X - (VETADO).
-- Art. 63. · Lei 10.406 Quando insuficientes para constituir a fundação, os bens a ela destinados serão, se de outro modo não dispuser o instituidor, incorporados em outra fundação que se proponha a fim igual ou semelhante.
-- Art. 67. · Lei 10.406 Para que se possa alterar o estatuto da fundação é mister que a reforma:
-  - I - seja deliberada por dois terços dos competentes para gerir e representar a fundação;
+
+**Art. 63.** · Lei 10.406 Quando insuficientes para constituir a ==fundação==, os bens a ela destinados serão, se de outro modo não dispuser o instituidor, incorporados em outra ==fundação== que se proponha a fim igual ou semelhante.
+
+**Art. 67.** · Lei 10.406 Para que se possa alterar o ==estatuto== da ==fundação== é mister que a reforma:
+  - I - seja deliberada por ==dois terços== dos competentes para gerir e representar a ==fundação==;
   - II - não contrarie ou desvirtue o fim desta;
-  - III - seja aprovada pelo órgão do Ministério Público no prazo máximo de 45 (quarenta e cinco) dias, findo o qual ou no caso de o Ministério Público a denegar, poderá o juiz supri-la, a requerimento do interessado.
-- Art. 66. · Lei 10.406 Velará pelas fundações o Ministério Público do Estado onde situadas.
-  - § 1º Se funcionarem no Distrito Federal ou em Território, caberá o encargo ao Ministério Público do Distrito Federal e Territórios.
-  - § 2º Se estenderem a atividade por mais de um Estado, caberá o encargo, em cada um deles, ao respectivo Ministério Público.
-- Art. 65. · Lei 10.406 Aqueles a quem o instituidor cometer a aplicação do patrimônio, em tendo ciência do encargo, formularão logo, de acordo com as suas bases (art. 62), o estatuto da fundação projetada, submetendo-o, em seguida, à aprovação da autoridade competente, com recurso ao juiz.
-  - Parágrafo único. Se o estatuto não for elaborado no prazo assinado pelo instituidor, ou, não havendo prazo, em cento e oitenta dias, a incumbência caberá ao Ministério Público.
-- Art. 41. · Lei 10.406 São pessoas jurídicas de direito público interno:
+  - III - seja aprovada pelo órgão do ==Ministério Público== no prazo máximo de 45 (quarenta e cinco) dias, findo o qual ou no caso de o ==Ministério Público== a denegar, poderá o juiz supri-la, a requerimento do interessado.
+
+**Art. 66.** · Lei 10.406 Velará pelas fundações o ==Ministério Público== do Estado onde situadas.
+  - § 1º Se funcionarem no Distrito Federal ou em Território, caberá o encargo ao ==Ministério Público== do Distrito Federal e Territórios.
+  - § 2º Se estenderem a atividade por mais de um Estado, caberá o encargo, em cada um deles, ao respectivo ==Ministério Público==.
+
+**Art. 65.** · Lei 10.406 Aqueles a quem o instituidor cometer a aplicação do patrimônio, em tendo ciência do encargo, formularão logo, de acordo com as suas bases (art. 62), o ==estatuto== da ==fundação== projetada, submetendo-o, em seguida, à aprovação da autoridade competente, com recurso ao juiz.
+  - Parágrafo único. Se o ==estatuto== não for elaborado no prazo assinado pelo instituidor, ou, não havendo prazo, em cento e oitenta dias, a incumbência caberá ao ==Ministério Público==.
+
+**Art. 41.** · Lei 10.406 São pessoas jurídicas de direito público interno:
   - I - a União;
   - II - os Estados, o Distrito Federal e os Territórios;
   - III - os Municípios;
   - IV - as autarquias, inclusive as associações públicas;
   - V - as demais entidades de caráter público criadas por lei.
   - Parágrafo único. Salvo disposição em contrário, as pessoas jurídicas de direito público, a que se tenha dado estrutura de direito privado, regem-se, no que couber, quanto ao seu funcionamento, pelas normas deste Código.
-- Art. 45. · Lei 10.406 Começa a existência legal das pessoas jurídicas de direito privado com a inscrição do ato constitutivo no respectivo registro, precedida, quando necessário, de autorização ou aprovação do Poder Executivo, averbando-se no registro todas as alterações por que passar o ato constitutivo.
+
+**Art. 45.** · Lei 10.406 Começa a existência legal das pessoas jurídicas de direito privado com a inscrição do ato constitutivo no respectivo registro, precedida, quando necessário, de autorização ou aprovação do Poder Executivo, averbando-se no registro todas as alterações por que passar o ato constitutivo.
   - Parágrafo único. Decai em três anos o direito de anular a constituição das pessoas jurídicas de direito privado, por defeito do ato respectivo, contado o prazo da publicação de sua inscrição no registro.
-- Art. 69. · Lei 10.406 Tornando-se ilícita, impossível ou inútil a finalidade a que visa a fundação, ou vencido o prazo de sua existência, o órgão do Ministério Público, ou qualquer interessado, lhe promoverá a extinção, incorporando-se o seu patrimônio, salvo disposição em contrário no ato constitutivo, ou no estatuto, em outra fundação, designada pelo juiz, que se proponha a fim igual ou semelhante.
+
+**Art. 69.** · Lei 10.406 Tornando-se ilícita, impossível ou inútil a finalidade a que visa a ==fundação==, ou vencido o prazo de sua existência, o órgão do ==Ministério Público==, ou qualquer interessado, lhe promoverá a extinção, incorporando-se o seu patrimônio, salvo disposição em contrário no ato constitutivo, ou no ==estatuto==, em outra ==fundação==, designada pelo juiz, que se proponha a fim igual ou semelhante.
+
 
 **O que a banca cobra**
 
@@ -897,6 +1020,8 @@
 
 🟢 **3º nível — cobrança baixa** · 35 questões de prova real · ▲ 30 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C4%20Bens%20im%C3%B3veis%2C%20m%C3%B3veis%20e%20p%C3%BAblicos)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 364
+
 **Palavras-chave:** dominicais · universalidade de fato · inalienáveis · usucapião · benfeitorias necessárias · fundação · bens imóveis · herança
 
 **Banca / ano / quantidade**
@@ -911,20 +1036,28 @@
 
 **Texto da lei**
 
-- Art. 96. · Lei 10.406 As benfeitorias podem ser voluptuárias, úteis ou necessárias.
+**Art. 96.** · Lei 10.406 As benfeitorias podem ser voluptuárias, úteis ou necessárias.
   - § 1º São voluptuárias as de mero deleite ou recreio, que não aumentam o uso habitual do bem, ainda que o tornem mais agradável ou sejam de elevado valor.
   - § 2º São úteis as que aumentam ou facilitam o uso do bem.
   - § 3º São necessárias as que têm por fim conservar o bem ou evitar que se deteriore.
-- Art. 100. · Lei 10.406 Os bens públicos de uso comum do povo e os de uso especial são inalienáveis, enquanto conservarem a sua qualificação, na forma que a lei determinar.
-- Art. 90. · Lei 10.406 Constitui universalidade de fato a pluralidade de bens singulares que, pertinentes à mesma pessoa, tenham destinação unitária.
+
+**Art. 100.** · Lei 10.406 Os bens públicos de uso comum do povo e os de uso especial são ==inalienáveis==, enquanto conservarem a sua qualificação, na forma que a lei determinar.
+
+**Art. 90.** · Lei 10.406 Constitui ==universalidade de fato== a pluralidade de bens singulares que, pertinentes à mesma pessoa, tenham destinação unitária.
   - Parágrafo único. Os bens que formam essa universalidade podem ser objeto de relações jurídicas próprias.
-- Art. 98. · Lei 10.406 São públicos os bens do domínio nacional pertencentes às pessoas jurídicas de direito público interno; todos os outros são particulares, seja qual for a pessoa a que pertencerem.
-- Art. 95. · Lei 10.406 Apesar de ainda não separados do bem principal, os frutos e produtos podem ser objeto de negócio jurídico.
-- Art. 86. · Lei 10.406 São consumíveis os bens móveis cujo uso importa destruição imediata da própria substância, sendo também considerados tais os destinados à alienação.
-- Art. 91. · Lei 10.406 Constitui universalidade de direito o complexo de relações jurídicas, de uma pessoa, dotadas de valor econômico.
-- Art. 10. · Decreto-lei 4.657 A sucessão por morte ou por ausência obedece à lei do país em que domiciliado o defunto ou o desaparecido, qualquer que seja a natureza e a situação dos bens.
+
+**Art. 98.** · Lei 10.406 São públicos os bens do domínio nacional pertencentes às pessoas jurídicas de direito público interno; todos os outros são particulares, seja qual for a pessoa a que pertencerem.
+
+**Art. 95.** · Lei 10.406 Apesar de ainda não separados do bem principal, os frutos e produtos podem ser objeto de negócio jurídico.
+
+**Art. 86.** · Lei 10.406 São consumíveis os bens móveis cujo uso importa destruição imediata da própria substância, sendo também considerados tais os destinados à alienação.
+
+**Art. 91.** · Lei 10.406 Constitui universalidade de direito o complexo de relações jurídicas, de uma pessoa, dotadas de valor econômico.
+
+**Art. 10.** · Decreto-lei 4.657 A sucessão por morte ou por ausência obedece à lei do país em que domiciliado o defunto ou o desaparecido, qualquer que seja a natureza e a situação dos bens.
   - § 1º A sucessão de bens de estrangeiros, situados no País, será regulada pela lei brasileira em benefício do cônjuge ou dos filhos brasileiros, ou de quem os represente, sempre que não lhes seja mais favorável a lei pessoal do de cujus. (Parágrafo com redação dada pela Lei nº 9.047, de 18/5/1995)
   - § 2º A lei do domicílio do herdeiro ou legatário regula a capacidade para suceder.
+
 
 **O que a banca cobra**
 
@@ -951,6 +1084,8 @@
 
 🟢 **3º nível — cobrança baixa** · 21 questões de prova real · ▲ 20 de 2024–26 · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C5%20Fato%20jur%C3%ADdico)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 375
+
 **Palavras-chave:** abuso de direito · boa-fé · ato ilícito · bons costumes · dolo · indenização · legítima defesa · exercício regular de um direito
 
 **Banca / ano / quantidade**
@@ -963,19 +1098,26 @@
 
 **Texto da lei**
 
-- Art. 188. · Lei 10.406 Não constituem atos ilícitos:
-  - I - os praticados em legítima defesa ou no exercício regular de um direito reconhecido;
+**Art. 188.** · Lei 10.406 Não constituem atos ilícitos:
+  - I - os praticados em ==legítima defesa== ou no ==exercício regular de um direito== reconhecido;
   - II - a deterioração ou destruição da coisa alheia, ou a lesão a pessoa, a fim de remover perigo iminente.
   - Parágrafo único. No caso do inciso II, o ato será legítimo somente quando as circunstâncias o tornarem absolutamente necessário, não excedendo os limites do indispensável para a remoção do perigo.
-- Art. 186. · Lei 10.406 Aquele que, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem, ainda que exclusivamente moral, comete ato ilícito.
-- Art. 187. · Lei 10.406 Também comete ato ilícito o titular de um direito que, ao exercê-lo, excede manifestamente os limites impostos pelo seu fim econômico ou social, pela boa-fé ou pelos bons costumes.
-- Art. 930. · Lei 10.406 No caso do inciso II do art. 188, se o perigo ocorrer por culpa de terceiro, contra este terá o autor do dano ação regressiva para haver a importância que tiver ressarcido ao lesado.
+
+**Art. 186.** · Lei 10.406 Aquele que, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem, ainda que exclusivamente moral, comete ==ato ilícito==.
+
+**Art. 187.** · Lei 10.406 Também comete ==ato ilícito== o titular de um direito que, ao exercê-lo, excede manifestamente os limites impostos pelo seu fim econômico ou social, pela ==boa-fé== ou pelos ==bons costumes==.
+
+**Art. 930.** · Lei 10.406 No caso do inciso II do art. 188, se o perigo ocorrer por culpa de terceiro, contra este terá o autor do dano ação regressiva para haver a importância que tiver ressarcido ao lesado.
   - Parágrafo único. A mesma ação competirá contra aquele em defesa de quem se causou o dano (art. 188, inciso I).
-- Art. 929. · Lei 10.406 Se a pessoa lesada, ou o dono da coisa, no caso do inciso II do art. 188, não forem culpados do perigo, assistir-lhes-á direito à indenização do prejuízo que sofreram.
-- Art. 928. · Lei 10.406 O incapaz responde pelos prejuízos que causar, se as pessoas por ele responsáveis não tiverem obrigação de fazê-lo ou não dispuserem de meios suficientes.
-  - Parágrafo único. A indenização prevista neste artigo, que deverá ser eqüitativa, não terá lugar se privar do necessário o incapaz ou as pessoas que dele dependem.
-- Art. 927. · Lei 10.406 Aquele que, por ato ilícito (arts. 186 e 187), causar dano a outrem, fica obrigado a repará-lo.
+
+**Art. 929.** · Lei 10.406 Se a pessoa lesada, ou o dono da coisa, no caso do inciso II do art. 188, não forem culpados do perigo, assistir-lhes-á direito à ==indenização== do prejuízo que sofreram.
+
+**Art. 928.** · Lei 10.406 O incapaz responde pelos prejuízos que causar, se as pessoas por ele responsáveis não tiverem obrigação de fazê-lo ou não dispuserem de meios suficientes.
+  - Parágrafo único. A ==indenização== prevista neste artigo, que deverá ser eqüitativa, não terá lugar se privar do necessário o incapaz ou as pessoas que dele dependem.
+
+**Art. 927.** · Lei 10.406 Aquele que, por ==ato ilícito== (arts. 186 e 187), causar dano a outrem, fica obrigado a repará-lo.
   - Parágrafo único. Haverá obrigação de reparar o dano, independentemente de culpa, nos casos especificados em lei, ou quando a atividade normalmente desenvolvida pelo autor do dano implicar, por sua natureza, risco para os direitos de outrem.
+
 
 **O que a banca cobra**
 
@@ -1002,6 +1144,8 @@
 
 🟡 **2º nível — cobrança média** · 40 questões de prova real · ▲ 26 de 2024–26 · 1 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C6.1%20Disposi%C3%A7%C3%B5es%20gerais)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 375
+
 **Palavras-chave:** coação · anulação · fraude contra credores · confirmação · negócio jurídico nulo · simulação · condição · erro
 
 **Banca / ano / quantidade**
@@ -1016,26 +1160,33 @@
 
 **Texto da lei**
 
-- Art. 150. · Lei 10.406 Se ambas as partes procederem com dolo, nenhuma pode alegá-lo para anular o negócio, ou reclamar indenização.
-- Art. 167. · Lei 10.406 É nulo o negócio jurídico simulado, mas subsistirá o que se dissimulou, se válido for na substância e na forma.
-  - § 1º Haverá simulação nos negócios jurídicos quando:
+**Art. 150.** · Lei 10.406 Se ambas as partes procederem com dolo, nenhuma pode alegá-lo para anular o negócio, ou reclamar indenização.
+
+**Art. 167.** · Lei 10.406 É nulo o negócio jurídico simulado, mas subsistirá o que se dissimulou, se válido for na substância e na forma.
+  - § 1º Haverá ==simulação== nos negócios jurídicos quando:
   - I - aparentarem conferir ou transmitir direitos a pessoas diversas daquelas às quais realmente se conferem, ou transmitem;
-  - II - contiverem declaração, confissão, condição ou cláusula não verdadeira;
+  - II - contiverem declaração, confissão, ==condição== ou cláusula não verdadeira;
   - III - os instrumentos particulares forem antedatados, ou pós-datados.
   - § 2º Ressalvam-se os direitos de terceiros de boa-fé em face dos contraentes do negócio jurídico simulado.
-- Art. 139. · Lei 10.406 O erro é substancial quando:
+
+**Art. 139.** · Lei 10.406 O ==erro== é substancial quando:
   - I - interessa à natureza do negócio, ao objeto principal da declaração, ou a alguma das qualidades a ele essenciais;
   - II - concerne à identidade ou à qualidade essencial da pessoa a quem se refira a declaração de vontade, desde que tenha influído nesta de modo relevante;
   - III - sendo de direito e não implicando recusa à aplicação da lei, for o motivo único ou principal do negócio jurídico.
-- Art. 169. · Lei 10.406 O negócio jurídico nulo não é suscetível de confirmação, nem convalesce pelo decurso do tempo.
-- Art. 156. · Lei 10.406 Configura-se o estado de perigo quando alguém, premido da necessidade de salvar-se, ou a pessoa de sua família, de grave dano conhecido pela outra parte, assume obrigação excessivamente onerosa.
+
+**Art. 169.** · Lei 10.406 O ==negócio jurídico nulo== não é suscetível de ==confirmação==, nem convalesce pelo decurso do tempo.
+
+**Art. 156.** · Lei 10.406 Configura-se o estado de perigo quando alguém, premido da necessidade de salvar-se, ou a pessoa de sua família, de grave dano conhecido pela outra parte, assume obrigação excessivamente onerosa.
   - Parágrafo único. Tratando-se de pessoa não pertencente à família do declarante, o juiz decidirá segundo as circunstâncias.
-- Art. 157. · Lei 10.406 Ocorre a lesão quando uma pessoa, sob premente necessidade, ou por inexperiência, se obriga a prestação manifestamente desproporcional ao valor da prestação oposta.
+
+**Art. 157.** · Lei 10.406 Ocorre a lesão quando uma pessoa, sob premente necessidade, ou por inexperiência, se obriga a prestação manifestamente desproporcional ao valor da prestação oposta.
   - § 1º Aprecia-se a desproporção das prestações segundo os valores vigentes ao tempo em que foi celebrado o negócio jurídico.
-  - § 2º Não se decretará a anulação do negócio, se for oferecido suplemento suficiente, ou se a parte favorecida concordar com a redução do proveito.
-- Art. 119. · Lei 10.406 É anulável o negócio concluído pelo representante em conflito de interesses com o representado, se tal fato era ou devia ser do conhecimento de quem com aquele tratou.
-  - Parágrafo único. É de cento e oitenta dias, a contar da conclusão do negócio ou da cessação da incapacidade, o prazo de decadência para pleitear-se a anulação prevista neste artigo.
-- Art. 113. · Lei 10.406 Os negócios jurídicos devem ser interpretados conforme a boa-fé e os usos do lugar de sua celebração.
+  - § 2º Não se decretará a ==anulação== do negócio, se for oferecido suplemento suficiente, ou se a parte favorecida concordar com a redução do proveito.
+
+**Art. 119.** · Lei 10.406 É anulável o negócio concluído pelo representante em conflito de interesses com o representado, se tal fato era ou devia ser do conhecimento de quem com aquele tratou.
+  - Parágrafo único. É de cento e oitenta dias, a contar da conclusão do negócio ou da cessação da incapacidade, o prazo de decadência para pleitear-se a ==anulação== prevista neste artigo.
+
+**Art. 113.** · Lei 10.406 Os negócios jurídicos devem ser interpretados conforme a boa-fé e os usos do lugar de sua celebração.
   - § 1º A interpretação do negócio jurídico deve lhe atribuir o sentido que:
   - I - for confirmado pelo comportamento das partes posterior à celebração do negócio;
   - II - corresponder aos usos, costumes e práticas do mercado relativas ao tipo de negócio;
@@ -1043,6 +1194,7 @@
   - IV - for mais benéfico à parte que não redigiu o dispositivo, se identificável; e
   - V - corresponder a qual seria a razoável negociação das partes sobre a questão discutida, inferida das demais disposições do negócio e da racionalidade econômica das partes, consideradas as informações disponíveis no momento de sua celebração.
   - § 2º As partes poderão livremente pactuar regras de interpretação, de preenchimento de lacunas e de integração dos negócios jurídicos diversas daquelas previstas em lei.
+
 
 **O que a banca cobra**
 
@@ -1067,6 +1219,8 @@
 
 🔴 **1º nível — cobrança alta** · 69 questões de prova real · ▲ 37 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C6.2%20Invalidade)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 375
+
 **Palavras-chave:** fraude contra credores · coação · nulo · simulação · dolo · insolvência · lesão · anulabilidade
 
 **Banca / ano / quantidade**
@@ -1077,35 +1231,43 @@
 
 **Texto da lei**
 
-- Art. 167. · Lei 10.406 É nulo o negócio jurídico simulado, mas subsistirá o que se dissimulou, se válido for na substância e na forma.
-  - § 1º Haverá simulação nos negócios jurídicos quando:
+**Art. 167.** · Lei 10.406 É ==nulo== o negócio jurídico simulado, mas subsistirá o que se dissimulou, se válido for na substância e na forma.
+  - § 1º Haverá ==simulação== nos negócios jurídicos quando:
   - I - aparentarem conferir ou transmitir direitos a pessoas diversas daquelas às quais realmente se conferem, ou transmitem;
   - II - contiverem declaração, confissão, condição ou cláusula não verdadeira;
   - III - os instrumentos particulares forem antedatados, ou pós-datados.
   - § 2º Ressalvam-se os direitos de terceiros de boa-fé em face dos contraentes do negócio jurídico simulado.
-- Art. 158. · Lei 10.406 Os negócios de transmissão gratuita de bens ou remissão de dívida, se os praticar o devedor já insolvente, ou por eles reduzido à insolvência, ainda quando o ignore, poderão ser anulados pelos credores quirografários, como lesivos dos seus direitos.
+
+**Art. 158.** · Lei 10.406 Os negócios de transmissão gratuita de bens ou remissão de dívida, se os praticar o devedor já insolvente, ou por eles reduzido à ==insolvência==, ainda quando o ignore, poderão ser anulados pelos credores quirografários, como lesivos dos seus direitos.
   - § 1º Igual direito assiste aos credores cuja garantia se tornar insuficiente.
   - § 2º Só os credores que já o eram ao tempo daqueles atos podem pleitear a anulação deles.
-- Art. 171. · Lei 10.406 Além dos casos expressamente declarados na lei, é anulável o negócio jurídico:
+
+**Art. 171.** · Lei 10.406 Além dos casos expressamente declarados na lei, é anulável o negócio jurídico:
   - I - por incapacidade relativa do agente;
-  - II - por vício resultante de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores.
-- Art. 166. · Lei 10.406 É nulo o negócio jurídico quando:
+  - II - por vício resultante de erro, ==dolo==, ==coação==, estado de perigo, ==lesão== ou ==fraude contra credores==.
+
+**Art. 166.** · Lei 10.406 É ==nulo== o negócio jurídico quando:
   - I - celebrado por pessoa absolutamente incapaz;
   - II - for ilícito, impossível ou indeterminável o seu objeto;
   - III - o motivo determinante, comum a ambas as partes, for ilícito;
   - IV - não revestir a forma prescrita em lei;
   - V - for preterida alguma solenidade que a lei considere essencial para a sua validade;
   - VI - tiver por objetivo fraudar lei imperativa;
-  - VII - a lei taxativamente o declarar nulo, ou proibir-lhe a prática, sem cominar sanção.
-- Art. 178. · Lei 10.406 É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado:
-  - I - no caso de coação, do dia em que ela cessar;
-  - II - no de erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia em que se realizou o negócio jurídico;
+  - VII - a lei taxativamente o declarar ==nulo==, ou proibir-lhe a prática, sem cominar sanção.
+
+**Art. 178.** · Lei 10.406 É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado:
+  - I - no caso de ==coação==, do dia em que ela cessar;
+  - II - no de erro, ==dolo==, ==fraude contra credores==, estado de perigo ou ==lesão==, do dia em que se realizou o negócio jurídico;
   - III - no de atos de incapazes, do dia em que cessar a incapacidade.
-- Art. 157. · Lei 10.406 Ocorre a lesão quando uma pessoa, sob premente necessidade, ou por inexperiência, se obriga a prestação manifestamente desproporcional ao valor da prestação oposta.
+
+**Art. 157.** · Lei 10.406 Ocorre a ==lesão== quando uma pessoa, sob premente necessidade, ou por inexperiência, se obriga a prestação manifestamente desproporcional ao valor da prestação oposta.
   - § 1º Aprecia-se a desproporção das prestações segundo os valores vigentes ao tempo em que foi celebrado o negócio jurídico.
   - § 2º Não se decretará a anulação do negócio, se for oferecido suplemento suficiente, ou se a parte favorecida concordar com a redução do proveito.
-- Art. 169. · Lei 10.406 O negócio jurídico nulo não é suscetível de confirmação, nem convalesce pelo decurso do tempo.
-- Art. 159. · Lei 10.406 Serão igualmente anuláveis os contratos onerosos do devedor insolvente, quando a insolvência for notória, ou houver motivo para ser conhecida do outro contratante.
+
+**Art. 169.** · Lei 10.406 O negócio jurídico ==nulo== não é suscetível de confirmação, nem convalesce pelo decurso do tempo.
+
+**Art. 159.** · Lei 10.406 Serão igualmente anuláveis os contratos onerosos do devedor insolvente, quando a ==insolvência== for notória, ou houver motivo para ser conhecida do outro contratante.
+
 
 **O que a banca cobra**
 
@@ -1132,6 +1294,8 @@
 
 🟢 **3º nível — cobrança baixa** · 16 questões de prova real · ▲ 14 de 2024–26 · 13 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C7.1%20Disposi%C3%A7%C3%B5es%20gerais)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 443
+
 **Palavras-chave:** prescrição · absolutamente incapazes · decadência · reparação civil · pretensão · poder familiar · juízo criminal · usucapião
 
 **Banca / ano / quantidade**
@@ -1146,43 +1310,51 @@
 
 **Texto da lei**
 
-- Art. 206. · Lei 10.406 Prescreve:
+**Art. 206.** · Lei 10.406 Prescreve:
   - § 1º Em um ano:
-  - I - a pretensão dos hospedeiros ou fornecedores de víveres destinados a consumo no próprio estabelecimento, para o pagamento da hospedagem ou dos alimentos;
-  - II - a pretensão do segurado contra o segurador, ou a deste contra aquele, contado o prazo:
+  - I - a ==pretensão== dos hospedeiros ou fornecedores de víveres destinados a consumo no próprio estabelecimento, para o pagamento da hospedagem ou dos alimentos;
+  - II - a ==pretensão== do segurado contra o segurador, ou a deste contra aquele, contado o prazo:
   - a) para o segurado, no caso de seguro de responsabilidade civil, da data em que é citado para responder à ação de indenização proposta pelo terceiro prejudicado, ou da data que a este indeniza, com a anuência do segurador;
-  - b) quanto aos demais seguros, da ciência do fato gerador da pretensão;
-  - III - a pretensão dos tabeliães, auxiliares da justiça, serventuários judiciais, árbitros e peritos, pela percepção de emolumentos, custas e honorários;
-  - IV - a pretensão contra os peritos, pela avaliação dos bens que entraram para a formação do capital de sociedade anônima, contado da publicação da ata da assembléia que aprovar o laudo;
-  - V - a pretensão dos credores não pagos contra os sócios ou acionistas e os liquidantes, contado o prazo da publicação da ata de encerramento da liquidação da sociedade.
-  - § 2º Em dois anos, a pretensão para haver prestações alimentares, a partir da data em que se vencerem.
+  - b) quanto aos demais seguros, da ciência do fato gerador da ==pretensão==;
+  - III - a ==pretensão== dos tabeliães, auxiliares da justiça, serventuários judiciais, árbitros e peritos, pela percepção de emolumentos, custas e honorários;
+  - IV - a ==pretensão== contra os peritos, pela avaliação dos bens que entraram para a formação do capital de sociedade anônima, contado da publicação da ata da assembléia que aprovar o laudo;
+  - V - a ==pretensão== dos credores não pagos contra os sócios ou acionistas e os liquidantes, contado o prazo da publicação da ata de encerramento da liquidação da sociedade.
+  - § 2º Em dois anos, a ==pretensão== para haver prestações alimentares, a partir da data em que se vencerem.
   - § 3º Em três anos:
-  - I - a pretensão relativa a aluguéis de prédios urbanos ou rústicos;
-  - II - a pretensão para receber prestações vencidas de rendas temporárias ou vitalícias;
-  - III - a pretensão para haver juros, dividendos ou quaisquer prestações acessórias, pagáveis, em períodos não maiores de um ano, com capitalização ou sem ela;
-  - IV - a pretensão de ressarcimento de enriquecimento sem causa;
-  - V - a pretensão de reparação civil;
+  - I - a ==pretensão== relativa a aluguéis de prédios urbanos ou rústicos;
+  - II - a ==pretensão== para receber prestações vencidas de rendas temporárias ou vitalícias;
+  - III - a ==pretensão== para haver juros, dividendos ou quaisquer prestações acessórias, pagáveis, em períodos não maiores de um ano, com capitalização ou sem ela;
+  - IV - a ==pretensão== de ressarcimento de enriquecimento sem causa;
+  - V - a ==pretensão== de ==reparação civil==;
   - (…) trecho; veja o artigo completo no ⚖️ da questão.
-- Art. 189. · Lei 10.406 Violado o direito, nasce para o titular a pretensão, a qual se extingue, pela prescrição, nos prazos a que aludem os arts. 205 e 206.
-- Art. 197. · Lei 10.406 Não corre a prescrição:
+
+**Art. 189.** · Lei 10.406 Violado o direito, nasce para o titular a ==pretensão==, a qual se extingue, pela ==prescrição==, nos prazos a que aludem os arts. 205 e 206.
+
+**Art. 197.** · Lei 10.406 Não corre a ==prescrição==:
   - I - entre os cônjuges, na constância da sociedade conjugal;
-  - II - entre ascendentes e descendentes, durante o poder familiar;
+  - II - entre ascendentes e descendentes, durante o ==poder familiar==;
   - III - entre tutelados ou curatelados e seus tutores ou curadores, durante a tutela ou curatela.
-- Art. 202. · Lei 10.406 A interrupção da prescrição, que somente poderá ocorrer uma vez, dar-se-á:
+
+**Art. 202.** · Lei 10.406 A interrupção da ==prescrição==, que somente poderá ocorrer uma vez, dar-se-á:
   - I - por despacho do juiz, mesmo incompetente, que ordenar a citação, se o interessado a promover no prazo e na forma da lei processual;
   - II - por protesto, nas condições do inciso antecedente;
   - III - por protesto cambial;
   - IV - pela apresentação do título de crédito em juízo de inventário ou em concurso de credores;
   - V - por qualquer ato judicial que constitua em mora o devedor;
   - VI - por qualquer ato inequívoco, ainda que extrajudicial, que importe reconhecimento do direito pelo devedor.
-  - Parágrafo único. A prescrição interrompida recomeça a correr da data do ato que a interrompeu, ou do último ato do processo para a interromper.
-- Art. 198. · Lei 10.406 Também não corre a prescrição:
+  - Parágrafo único. A ==prescrição== interrompida recomeça a correr da data do ato que a interrompeu, ou do último ato do processo para a interromper.
+
+**Art. 198.** · Lei 10.406 Também não corre a ==prescrição==:
   - I - contra os incapazes de que trata o art. 3º;
   - II - contra os ausentes do País em serviço público da União, dos Estados ou dos Municípios;
   - III - contra os que se acharem servindo nas Forças Armadas, em tempo de guerra.
-- Art. 102. · Lei 10.406 Os bens públicos não estão sujeitos a usucapião.
-- Art. 191. · Lei 10.406 A renúncia da prescrição pode ser expressa ou tácita, e só valerá, sendo feita, sem prejuízo de terceiro, depois que a prescrição se consumar; tácita é a renúncia quando se presume de fatos do interessado, incompatíveis com a prescrição.
-- Art. 209. · Lei 10.406 É nula a renúncia à decadência fixada em lei.
+
+**Art. 102.** · Lei 10.406 Os bens públicos não estão sujeitos a ==usucapião==.
+
+**Art. 191.** · Lei 10.406 A renúncia da ==prescrição== pode ser expressa ou tácita, e só valerá, sendo feita, sem prejuízo de terceiro, depois que a ==prescrição== se consumar; tácita é a renúncia quando se presume de fatos do interessado, incompatíveis com a ==prescrição==.
+
+**Art. 209.** · Lei 10.406 É nula a renúncia à ==decadência== fixada em lei.
+
 
 **O que a banca cobra**
 
@@ -1209,6 +1381,8 @@
 
 🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 9 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C8%20Decad%C3%AAncia)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 443
+
 **Palavras-chave:** decadência · de ofício · juiz · decadência convencional · prazo decadencial · renúncia · decadencial de quatro anos · qualquer grau de jurisdição
 
 **Banca / ano / quantidade**
@@ -1219,20 +1393,27 @@
 
 **Texto da lei**
 
-- Art. 211. · Lei 10.406 Se a decadência for convencional, a parte a quem aproveita pode alegá-la em qualquer grau de jurisdição, mas o juiz não pode suprir a alegação.
-- Art. 210. · Lei 10.406 Deve o juiz, de ofício, conhecer da decadência, quando estabelecida por lei.
-- Art. 178. · Lei 10.406 É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado:
+**Art. 211.** · Lei 10.406 Se a ==decadência== for convencional, a parte a quem aproveita pode alegá-la em ==qualquer grau de jurisdição==, mas o ==juiz== não pode suprir a alegação.
+
+**Art. 210.** · Lei 10.406 Deve o ==juiz==, ==de ofício==, conhecer da ==decadência==, quando estabelecida por lei.
+
+**Art. 178.** · Lei 10.406 É de quatro anos o prazo de ==decadência== para pleitear-se a anulação do negócio jurídico, contado:
   - I - no caso de coação, do dia em que ela cessar;
   - II - no de erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia em que se realizou o negócio jurídico;
   - III - no de atos de incapazes, do dia em que cessar a incapacidade.
-- Art. 207. · Lei 10.406 Salvo disposição legal em contrário, não se aplicam à decadência as normas que impedem, suspendem ou interrompem a prescrição.
-- Art. 1481. · Lei 10.406 Dentro em trinta dias, contados do registro do título aquisitivo, tem o adquirente do imóvel hipotecado o direito de remi-lo, citando os credores hipotecários e propondo importância não inferior ao preço por que o adquiriu.
+
+**Art. 207.** · Lei 10.406 Salvo disposição legal em contrário, não se aplicam à ==decadência== as normas que impedem, suspendem ou interrompem a prescrição.
+
+**Art. 1481.** · Lei 10.406 Dentro em trinta dias, contados do registro do título aquisitivo, tem o adquirente do imóvel hipotecado o direito de remi-lo, citando os credores hipotecários e propondo importância não inferior ao preço por que o adquiriu.
   - § 1º Se o credor impugnar o preço da aquisição ou a importância oferecida, realizar-se-á licitação, efetuando-se a venda judicial a quem oferecer maior preço, assegurada preferência ao adquirente do imóvel.
   - § 2º Não impugnado pelo credor, o preço da aquisição ou o preço proposto pelo adquirente, haver-se-á por definitivamente fixado para a remissão do imóvel, que ficará livre de hipoteca, uma vez pago ou depositado o preço.
   - § 3º Se o adquirente deixar de remir o imóvel, sujeitando-o a execução, ficará obrigado a ressarcir os credores hipotecários da desvalorização que, por sua culpa, o mesmo vier a sofrer, além das despesas judiciais da execução.
   - § 4º Disporá de ação regressiva contra o vendedor o adquirente que ficar privado do imóvel em conseqüência de licitação ou penhora, o que pagar a hipoteca, o que, por causa de adjudicação ou licitação, desembolsar com o pagamento da hipoteca importância excedente à da compra e o que suportar custas e despesas judiciais.
-- Art. 209. · Lei 10.406 É nula a renúncia à decadência fixada em lei.
-- Art. 189. · Lei 10.406 Violado o direito, nasce para o titular a pretensão, a qual se extingue, pela prescrição, nos prazos a que aludem os arts. 205 e 206.
+
+**Art. 209.** · Lei 10.406 É nula a ==renúncia== à ==decadência== fixada em lei.
+
+**Art. 189.** · Lei 10.406 Violado o direito, nasce para o titular a pretensão, a qual se extingue, pela prescrição, nos prazos a que aludem os arts. 205 e 206.
+
 
 **O que a banca cobra**
 
@@ -1276,21 +1457,36 @@ Os direitos reais estão listados no rol do art. 1.225 do Código Civil, que inc
 
 **Art. 1225 · Lei 10.406**
 
-Art. 1225. São direitos reais:
-  - I - a propriedade;
-  - II - a superfície;
-  - III - as servidões;
-  - IV - o usufruto;
-  - V - o uso;
-  - VI - a habitação;
-  - VII - o direito do promitente comprador do imóvel;
-  - VIII - o penhor;
-  - IX - a hipoteca;
-  - X - a anticrese;
-  - XI - a concessão de uso especial para fins de moradia;
-  - XII - a concessão de direito real de uso;
-  - XIII - a laje;
-  - XIV - os direitos oriundos da imissão provisória na posse, quando concedida à União, aos Estados, ao Distrito Federal, aos Municípios ou às suas entidades delegadas e a respectiva cessão e promessa de cessão.
+**Art. 1225.** São ==direitos reais==:
+
+I - a ==propriedade==;
+
+II - a ==superfície==;
+
+III - as servidões;
+
+IV - o usufruto;
+
+V - o uso;
+
+VI - a habitação;
+
+VII - o direito do promitente comprador do imóvel;
+
+VIII - o penhor;
+
+IX - a hipoteca;
+
+X - a anticrese;
+
+XI - a concessão de uso especial para fins de moradia;
+
+XII - a concessão de direito real de uso;
+
+XIII - a laje;
+
+XIV - os direitos oriundos da imissão provisória na posse, quando concedida à União, aos Estados, ao Distrito Federal, aos Municípios ou às suas entidades delegadas e a respectiva cessão e promessa de cessão.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Conceito no Direito Civil, julgue o item a seguir. O penhor, a hipoteca e a anticrese constam do rol legal de direitos reais. **Gabarito:** Certo. **Justificativa:** Penhor, hipoteca e anticrese constam do rol legal de direitos reais (garantia).
 
@@ -1298,7 +1494,8 @@ Art. 1225. São direitos reais:
 
 **Art. 1226 · Lei 10.406**
 
-Art. 1226. Os direitos reais sobre coisas móveis, quando constituídos, ou transmitidos por atos entre vivos, só se adquirem com a tradição.
+**Art. 1226.** Os ==direitos reais== sobre ==coisas móveis==, quando constituídos, ou transmitidos por ==atos entre vivos==, só se adquirem com a ==tradição==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Conceito no Direito Civil, julgue o item a seguir. Os direitos reais sobre coisas móveis, quando constituídos ou transmitidos por atos entre vivos, só se adquirem com a tradição. **Gabarito:** Certo. **Justificativa:** Direitos reais sobre coisas móveis, constituídos ou transmitidos por atos entre vivos, só se adquirem com a tradição.
 
@@ -1306,7 +1503,8 @@ Art. 1226. Os direitos reais sobre coisas móveis, quando constituídos, ou tran
 
 **Art. 1227 · Lei 10.406**
 
-Art. 1227. Os direitos reais sobre imóveis constituídos, ou transmitidos por atos entre vivos, só se adquirem com o registro no Cartório de Registro de Imóveis dos referidos títulos (arts. 1.245 a 1.247), salvo os casos expressos neste Código.
+**Art. 1227.** Os ==direitos reais== sobre ==imóveis== constituídos, ou transmitidos por ==atos entre vivos==, só se adquirem com o registro no Cartório de Registro de ==Imóveis== dos referidos títulos (arts. 1.245 a 1.247), salvo os casos expressos neste Código.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Conceito no Direito Civil, julgue o item a seguir. Os direitos reais sobre imóveis constituídos por atos entre vivos adquirem-se com a simples tradição do bem, sem necessidade de registro, em qualquer hipótese. **Gabarito:** Errado. **Justificativa:** Direitos reais sobre imóveis por atos entre vivos exigem registro do título, e não simples tradição, ressalvados os casos expressos.
 
@@ -1365,21 +1563,36 @@ O art. 1.225 do Código Civil traz o rol de direitos reais: propriedade, superf�
 
 **Art. 1225 · Lei 10.406**
 
-Art. 1225. São direitos reais:
-  - I - a propriedade;
-  - II - a superfície;
-  - III - as servidões;
-  - IV - o usufruto;
-  - V - o uso;
-  - VI - a habitação;
-  - VII - o direito do promitente comprador do imóvel;
-  - VIII - o penhor;
-  - IX - a hipoteca;
-  - X - a anticrese;
-  - XI - a concessão de uso especial para fins de moradia;
-  - XII - a concessão de direito real de uso;
-  - XIII - a laje;
-  - XIV - os direitos oriundos da imissão provisória na posse, quando concedida à União, aos Estados, ao Distrito Federal, aos Municípios ou às suas entidades delegadas e a respectiva cessão e promessa de cessão.
+**Art. 1225.** São ==direitos reais==:
+
+I - a propriedade;
+
+II - a superfície;
+
+III - as servidões;
+
+IV - o usufruto;
+
+V - o uso;
+
+VI - a ==habitação==;
+
+VII - o direito do ==promitente comprador== do imóvel;
+
+VIII - o penhor;
+
+IX - a hipoteca;
+
+X - a anticrese;
+
+XI - a concessão de uso especial para fins de moradia;
+
+XII - a concessão de ==direito real de uso==;
+
+XIII - a laje;
+
+XIV - os direitos oriundos da imissão provisória na posse, quando concedida à União, aos Estados, ao Distrito Federal, aos Municípios ou às suas entidades delegadas e a respectiva cessão e promessa de cessão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Silvana é titular de direito real de uso registrado sobre imóvel situado em loteamento de acesso controlado, regularmente inscrito no registro de imóveis. Embora resida no imóvel com sua família, Silvana não é associada à associação de moradores. A associação exige que Silvana se identifique a cada ingresso no loteamento, recusa-lhe o fornecimento de cartão de acesso e impede a entrada de prestadores de serviços por ela solicitados, sob o argumento de que esses benefícios são exclusivos dos associados e custeados por suas mensalidades. Silvana propõe ação, requerendo: (i) cadastro único com fornecimento de cartão de acesso; (ii) livre entrada de prestadores de serviços mediante identificação; e (iii) indenização por dano moral. Com base nessa situação hipotética, assinale a opção correta, no que diz respeito a direitos reais de uso e a parcelamento do solo urbano. - A) Os pedidos de Silv **Gabarito:** C. **Justificativa:** Titular de direito real de uso registrado é morador com posse própria; a associação não pode discriminar não associados nem barrar terceiros identificados, e o transtorno gera dano moral.
 
@@ -1389,7 +1602,8 @@ Art. 1225. São direitos reais:
 
 **Art. 1226 · Lei 10.406**
 
-Art. 1226. Os direitos reais sobre coisas móveis, quando constituídos, ou transmitidos por atos entre vivos, só se adquirem com a tradição.
+**Art. 1226.** Os ==direitos reais== sobre ==coisas móveis==, quando constituídos, ou transmitidos por atos entre vivos, só se adquirem com a tradição.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Noções gerais no Direito Civil, julgue o item a seguir. Os direitos reais sobre coisas móveis, quando constituídos ou transmitidos por atos entre vivos, somente se adquirem com a tradição. **Gabarito:** Certo. **Justificativa:** Direitos reais sobre coisas móveis por atos entre vivos só se adquirem com a tradição.
 
@@ -1397,15 +1611,19 @@ Art. 1226. Os direitos reais sobre coisas móveis, quando constituídos, ou tran
 
 **Art. 1245 · Lei 10.406**
 
-Art. 1245. Transfere-se entre vivos a propriedade mediante o registro do título translativo no Registro de Imóveis.
-  - § 1º Enquanto não se registrar o título translativo, o alienante continua a ser havido como dono do imóvel.
-  - § 2º Enquanto não se promover, por meio de ação própria, a decretação de invalidade do registro, e o respectivo cancelamento, o adquirente continua a ser havido como dono do imóvel.
+**Art. 1245.** Transfere-se entre vivos a propriedade mediante o registro do título translativo no Registro de Imóveis.
+
+§ 1º Enquanto não se registrar o título translativo, o alienante continua a ser havido como dono do imóvel.
+
+§ 2º Enquanto não se promover, por meio de ação própria, a decretação de invalidade do registro, e o respectivo cancelamento, o adquirente continua a ser havido como dono do imóvel.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item a seguir, relativo à posse, à propriedade, à responsabilidade civil e à prescrição, de acordo com o entendimento do STJ. Somente com o registro imobiliário é que se cria um direito oponível a terceiros em relação à transferência do domínio do bem imóvel. **Gabarito:** Errado. **Justificativa:** O registro imobiliário não é a única forma de criar direito oponível a terceiros: o STJ admite a oponibilidade da promessa de compra e venda sem registro, em certas situações, como a boa-fé.
 
 **Art. 1227 · Lei 10.406**
 
-Art. 1227. Os direitos reais sobre imóveis constituídos, ou transmitidos por atos entre vivos, só se adquirem com o registro no Cartório de Registro de Imóveis dos referidos títulos (arts. 1.245 a 1.247), salvo os casos expressos neste Código.
+**Art. 1227.** Os ==direitos reais== sobre imóveis constituídos, ou transmitidos por atos entre vivos, só se adquirem com o registro no Cartório de Registro de Imóveis dos referidos títulos (arts. 1.245 a 1.247), salvo os casos expressos neste Código.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Noções gerais no Direito Civil, julgue o item a seguir. Os direitos reais sobre imóveis constituídos ou transmitidos por atos entre vivos só se adquirem com o registro dos títulos no Cartório de Registro de Imóveis, salvo os casos expressos no Código Civil. **Gabarito:** Certo. **Justificativa:** Direitos reais sobre imóveis por atos entre vivos só se adquirem com registro no Cartório de Registro de Imóveis, salvo casos expressos.
 
@@ -1467,8 +1685,10 @@ O proprietário tem a faculdade de usar, gozar e dispor da coisa e o direito de 
 
 **Art. 1238 · Lei 10.406**
 
-Art. 1238. Aquele que, por quinze anos, sem interrupção, nem oposição, possuir como seu um imóvel, adquire-lhe a propriedade, independentemente de título e boa-fé; podendo requerer ao juiz que assim o declare por sentença, a qual servirá de título para o registro no Cartório de Registro de Imóveis.
-  - Parágrafo único. O prazo estabelecido neste artigo reduzir-se-á a dez anos se o possuidor houver estabelecido no imóvel a sua moradia habitual, ou nele realizado obras ou serviços de caráter produtivo.
+**Art. 1238.** Aquele que, por quinze anos, sem interrupção, nem oposição, possuir como seu um imóvel, adquire-lhe a propriedade, independentemente de título e ==boa-fé==; podendo requerer ao juiz que assim o declare por sentença, a qual servirá de título para o ==registro== no Cartório de ==Registro== de Imóveis.
+
+Parágrafo único. O prazo estabelecido neste artigo reduzir-se-á a dez anos se o possuidor houver estabelecido no imóvel a sua moradia habitual, ou nele realizado obras ou serviços de caráter produtivo.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** De acordo com o disposto no Código Civil e a jurisprudência do STJ, a aquisição da propriedade por usucapião possui natureza - A) originária, porém preserva a hipoteca regularmente registrada antes do início da posse ad usucapionem. - B) derivada e preserva os ônus reais e gravames anteriormente incidentes sobre o imóvel, independentemente de o possuidor ter conhecimento da existência de hipoteca. - C) derivada, embora acarrete a extinção da hipoteca anteriormente constituída quando demonstrada a boa-fé do possuidor. - D) originária e acarreta a extinção de ônus reais e gravames preexistentes sobre o imóvel, desde que o possuidor tenha conhecimento da existência da hipoteca. - E) originária e acarreta a extinção de ônus reais e gravames preexistentes sobre o imóvel, independentemente de o possuidor ter conhecimento da existência de hipoteca. **Gabarito:** E. **Justificativa:** A usucapião é forma originária e extingue ônus reais e gravames anteriores, como a hipoteca, mesmo que o possuidor soubesse deles, e não preserva a hipoteca.
 
@@ -1478,9 +1698,12 @@ Art. 1238. Aquele que, por quinze anos, sem interrupção, nem oposição, possu
 
 **Art. 1240-A · Lei 10.406**
 
-Art. 1240-A. Aquele que exercer, por 2 (dois) anos ininterruptamente e sem oposição, posse direta, com exclusividade, sobre imóvel urbano de até 250m² (duzentos e cinquenta metros quadrados) cuja propriedade divida com ex-cônjuge ou ex-companheiro que abandonou o lar, utilizando-o para sua moradia ou de sua família, adquirir-lhe-á o domínio integral, desde que não seja proprietário de outro imóvel urbano ou rural.
-  - § 1º O direito previsto no caput não será reconhecido ao mesmo possuidor mais de uma vez.
-  - § 2º (VETADO)
+**Art. 1240-A.** Aquele que exercer, por 2 (dois) anos ininterruptamente e ==sem oposição==, posse direta, com exclusividade, sobre imóvel urbano de até 250m² (duzentos e cinquenta metros quadrados) cuja propriedade divida com ex-cônjuge ou ex-companheiro que abandonou o lar, utilizando-o para sua moradia ou de sua família, adquirir-lhe-á o domínio integral, desde que não seja proprietário de outro imóvel urbano ou rural.
+
+§ 1º O direito previsto no caput não será reconhecido ao mesmo possuidor mais de uma vez.
+
+§ 2º (VETADO)
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** No que se refere à aquisição da propriedade conforme o disposto no Código Civil, assinale a opção correta. - A) Aquele que possuir coisa móvel como sua, continuamente e sem contestação, com justo título e boa-fé, por no mínimo dois anos, adquirir-lhe-á a propriedade por usucapião. - B) Adquire a propriedade do imóvel aquele que, continuamente e sem contestação, com justo título e boa-fé, o possuir por cinco anos, independentemente de qualquer outra condição. - C) Aquele que possuir como seu um imóvel, sem interrupção nem oposição, por dez anos, ainda que nele não tenha estabelecido sua moradia habitual nem realizado obras ou serviços de caráter produtivo, torna-se seu proprietário, independentemente de título e da boa-fé. - D) Aquele que possuir como sua área urbana de até 250 m2, ininterruptamente e sem oposição, por cinco anos, utilizando-a para sua moradia ou de sua família, adquirir- **Gabarito:** E. **Justificativa:** A usucapião familiar exige 2 anos de posse direta e exclusiva, imóvel urbano até 250 m² dividido com ex-cônjuge ou ex-companheiro que abandonou o lar, e não ter outro imóvel.
 
@@ -1490,12 +1713,18 @@ Art. 1240-A. Aquele que exercer, por 2 (dois) anos ininterruptamente e sem oposi
 
 **Art. 1228 · Lei 10.406**
 
-Art. 1228. O proprietário tem a faculdade de usar, gozar e dispor da coisa, e o direito de reavê-la do poder de quem quer que injustamente a possua ou detenha.
-  - § 1º O direito de propriedade deve ser exercido em consonância com as suas finalidades econômicas e sociais e de modo que sejam preservados, de conformidade com o estabelecido em lei especial, a flora, a fauna, as belezas naturais, o equilíbrio ecológico e o patrimônio histórico e artístico, bem como evitada a poluição do ar e das águas.
-  - § 2º São defesos os atos que não trazem ao proprietário qualquer comodidade, ou utilidade, e sejam animados pela intenção de prejudicar outrem.
-  - § 3º O proprietário pode ser privado da coisa, nos casos de desapropriação, por necessidade ou utilidade pública ou interesse social, bem como no de requisição, em caso de perigo público iminente.
-  - § 4º O proprietário também pode ser privado da coisa se o imóvel reivindicado consistir em extensa área, na posse ininterrupta e de boa-fé, por mais de cinco anos, de considerável número de pessoas, e estas nela houverem realizado, em conjunto ou separadamente, obras e serviços considerados pelo juiz de interesse social e econômico relevante.
-  - § 5º No caso do parágrafo antecedente, o juiz fixará a justa indenização devida ao proprietário; pago o preço, valerá a sentença como título para o registro do imóvel em nome dos possuidores.
+**Art. 1228.** O proprietário tem a faculdade de usar, gozar e dispor da coisa, e o direito de reavê-la do poder de quem quer que injustamente a possua ou detenha.
+
+§ 1º O direito de propriedade deve ser exercido em consonância com as suas finalidades econômicas e sociais e de modo que sejam preservados, de conformidade com o estabelecido em lei especial, a flora, a fauna, as belezas naturais, o equilíbrio ecológico e o patrimônio histórico e artístico, bem como evitada a poluição do ar e das águas.
+
+§ 2º São defesos os atos que não trazem ao proprietário qualquer comodidade, ou utilidade, e sejam animados pela intenção de prejudicar outrem.
+
+§ 3º O proprietário pode ser privado da coisa, nos casos de desapropriação, por necessidade ou utilidade pública ou interesse social, bem como no de requisição, em caso de perigo público iminente.
+
+§ 4º O proprietário também pode ser privado da coisa se o imóvel reivindicado consistir em extensa área, na posse ininterrupta e de ==boa-fé==, por mais de ==cinco anos==, de considerável número de pessoas, e estas nela houverem realizado, em conjunto ou separadamente, obras e serviços considerados pelo juiz de interesse social e econômico relevante.
+
+§ 5º No caso do parágrafo antecedente, o juiz fixará a justa indenização devida ao proprietário; pago o preço, valerá a sentença como título para o ==registro== do imóvel em nome dos possuidores.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** No que se refere ao direito de propriedade, o proprietário resolúvel pode I usar a coisa; II gozar da coisa; III dispor da coisa; IV reivindicar a coisa. Assinale a opção correta. - A) Apenas os itens I, II e III estão certos. - B) Apenas os itens I, II e IV estão certos. - C) Apenas os itens I, III e IV estão certos. - D) Apenas os itens II, III e IV estão certos. - E) Todos os itens estão certos. **Gabarito:** E. **Justificativa:** Proprietário resolúvel mantém todos os poderes (usar, gozar, dispor e reivindicar) enquanto não ocorre a condição resolutiva, e não apenas parte deles.
 
@@ -1505,8 +1734,10 @@ Art. 1228. O proprietário tem a faculdade de usar, gozar e dispor da coisa, e o
 
 **Art. 1242 · Lei 10.406**
 
-Art. 1242. Adquire também a propriedade do imóvel aquele que, contínua e incontestadamente, com justo título e boa-fé, o possuir por dez anos.
-  - Parágrafo único. Será de cinco anos o prazo previsto neste artigo se o imóvel houver sido adquirido, onerosamente, com base no registro constante do respectivo cartório, cancelada posteriormente, desde que os possuidores nele tiverem estabelecido a sua moradia, ou realizado investimentos de interesse social e econômico.
+**Art. 1242.** Adquire também a propriedade do imóvel aquele que, contínua e incontestadamente, com ==justo título== e ==boa-fé==, o possuir por dez anos.
+
+Parágrafo único. Será de ==cinco anos== o prazo previsto neste artigo se o imóvel houver sido adquirido, onerosamente, com base no ==registro== constante do respectivo cartório, cancelada posteriormente, desde que os possuidores nele tiverem estabelecido a sua moradia, ou realizado investimentos de interesse social e econômico.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Segundo o disposto no Código Civil e a jurisprudência do STJ, a usucapião originária constitui forma de aquisição originária da propriedade imóvel, condicionada ao preenchimento de requisitos específicos, que incluem, além do exercício da posse mansa e pacífica, - A) a existência de boa-fé, apenas. - B) a existência de boa-fé e de justo título, não podendo este ser comprovado apenas por meio de recibo de compra e venda do imóvel. - C) a existência de boa-fé e de justo título, podendo este ser comprovado por meio de recibo de compra e venda do imóvel. - D) o justo título, apenas, para cuja comprovação não basta, entretanto, recibo de compra e venda do imóvel. - E) o justo título, apenas, o qual pode ser comprovado por meio de recibo de compra e venda do imóvel. **Gabarito:** C. **Justificativa:** Usucapião ordinária exige justo título e boa-fé, e o STJ admite recibo de compra e venda como justo título, e não apenas boa-fé.
 
@@ -1516,8 +1747,10 @@ Art. 1242. Adquire também a propriedade do imóvel aquele que, contínua e inco
 
 **Art. 1255 · Lei 10.406**
 
-Art. 1255. Aquele que semeia, planta ou edifica em terreno alheio perde, em proveito do proprietário, as sementes, plantas e construções; se procedeu de boa-fé, terá direito a indenização.
-  - Parágrafo único. Se a construção ou a plantação exceder consideravelmente o valor do terreno, aquele que, de boa-fé, plantou ou edificou, adquirirá a propriedade do solo, mediante pagamento da indenização fixada judicialmente, se não houver acordo.
+**Art. 1255.** Aquele que semeia, planta ou edifica em terreno alheio perde, em proveito do proprietário, as sementes, plantas e construções; se procedeu de ==boa-fé==, terá direito a indenização.
+
+Parágrafo único. Se a construção ou a plantação exceder consideravelmente o valor do terreno, aquele que, de ==boa-fé==, plantou ou edificou, adquirirá a propriedade do solo, mediante pagamento da indenização fixada judicialmente, se não houver acordo.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Se a construção de edificação em terreno alheio exceder consideravelmente o valor do terreno, aquele que, de boa-fé, a tiver realizado adquirirá a propriedade do solo, mediante pagamento da indenização, por ser configurada, nesse caso, a - A) confusão. - B) acessão. - C) usucapião familiar. - D) ocupação. - E) usucapião extraordinária. **Gabarito:** B. **Justificativa:** Construção de boa-fé que excede muito o valor do terreno gera acessão invertida: o construtor adquire o solo mediante indenização, e não por usucapião.
 
@@ -1527,7 +1760,8 @@ Art. 1255. Aquele que semeia, planta ou edifica em terreno alheio perde, em prov
 
 **Art. 1260 · Lei 10.406**
 
-Art. 1260. Aquele que possuir coisa móvel como sua, contínua e incontestadamente durante três anos, com justo título e boa-fé, adquirir-lhe-á a propriedade.
+**Art. 1260.** Aquele que possuir coisa móvel como sua, contínua e incontestadamente durante três anos, com ==justo título== e ==boa-fé==, adquirir-lhe-á a propriedade.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** De acordo com as disposições do Código Civil, adquire a propriedade de coisa móvel aquele que a possuir como sua, contínua e incontestadamente, com justo título e boa-fé, durante - A) três anos. - B) vinte anos. - C) dez anos. - D) cinco anos. - E) quinze anos. **Gabarito:** A. **Justificativa:** Usucapião ordinária de coisa móvel: posse contínua e incontestada, com justo título e boa-fé, por 3 anos, e não 5 ou 10 anos.
 
@@ -1537,9 +1771,12 @@ Art. 1260. Aquele que possuir coisa móvel como sua, contínua e incontestadamen
 
 **Art. 1276 · Lei 10.406**
 
-Art. 1276. O imóvel urbano que o proprietário abandonar, com a intenção de não mais o conservar em seu patrimônio, e que se não encontrar na posse de outrem, poderá ser arrecadado, como bem vago, e passar, três anos depois, à propriedade do Município ou à do Distrito Federal, se se achar nas respectivas circunscrições.
-  - § 1º O imóvel situado na zona rural, abandonado nas mesmas circunstâncias, poderá ser arrecadado, como bem vago, e passar, três anos depois, à propriedade da União, onde quer que ele se localize.
-  - § 2º Presumir-se-á de modo absoluto a intenção a que se refere este artigo, quando, cessados os atos de posse, deixar o proprietário de satisfazer os ônus fiscais.
+**Art. 1276.** O imóvel urbano que o proprietário abandonar, com a intenção de não mais o conservar em seu patrimônio, e que se não encontrar na posse de outrem, poderá ser arrecadado, como bem vago, e passar, três anos depois, à propriedade do Município ou à do Distrito Federal, se se achar nas respectivas circunscrições.
+
+§ 1º O imóvel situado na zona rural, abandonado nas mesmas circunstâncias, poderá ser arrecadado, como bem vago, e passar, três anos depois, à propriedade da União, onde quer que ele se localize.
+
+§ 2º Presumir-se-á de modo absoluto a intenção a que se refere este artigo, quando, cessados os atos de posse, deixar o proprietário de satisfazer os ônus fiscais.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** A respeito da prescrição no direito civil, dos contratos, da hipoteca, da propriedade e do negócio jurídico, julgue o item subsequente. O imóvel rural que o proprietário abandonar, com a intenção de não mais o conservar em seu patrimônio, e que não se encontrar na posse de outrem poderá ser arrecadado como bem vago e passar, decorrido o prazo legal, à propriedade da União. **Gabarito:** Certo. **Justificativa:** Imóvel rural abandonado, sem posse de outrem, pode ser arrecadado como bem vago e passar à União após o prazo legal.
 
@@ -1549,8 +1786,10 @@ Art. 1276. O imóvel urbano que o proprietário abandonar, com a intenção de n
 
 **Art. 1277 · Lei 10.406**
 
-Art. 1277. O proprietário ou o possuidor de um prédio tem o direito de fazer cessar as interferências prejudiciais à segurança, ao sossego e à saúde dos que o habitam, provocadas pela utilização de propriedade vizinha.
-  - Parágrafo único. Proíbem-se as interferências considerando-se a natureza da utilização, a localização do prédio, atendidas as normas que distribuem as edificações em zonas, e os limites ordinários de tolerância dos moradores da vizinhança.
+**Art. 1277.** O proprietário ou o possuidor de um prédio tem o direito de fazer cessar as interferências prejudiciais à segurança, ao sossego e à saúde dos que o habitam, provocadas pela utilização de propriedade vizinha.
+
+Parágrafo único. Proíbem-se as interferências considerando-se a natureza da utilização, a localização do prédio, atendidas as normas que distribuem as edificações em zonas, e os limites ordinários de tolerância dos moradores da vizinhança.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** À luz do Código Civil e considerando, quando pertinente, a jurisprudência do STJ, julgue o item que se segue, relativo a direito de vizinhança, direito real de habitação, decadência, evicção e união estável. A pretensão de responsabilização por danos causados ao imóvel vizinho em razão do mau uso da propriedade deve ser dirigida ao ocupante do imóvel limítrofe, na qualidade de vizinho, independentemente de ser ele proprietário ou mero possuidor. **Gabarito:** Certo. **Justificativa:** Responde pelos danos ao vizinho quem usa o prédio, possuidor ou proprietário, pois o direito de vizinhança alcança ambos.
 
@@ -1627,8 +1866,10 @@ No condomínio comum, cada condômino pode usar a coisa conforme sua destinaçã
 
 **Art. 1315 · Lei 10.406**
 
-Art. 1315. O condômino é obrigado, na proporção de sua parte, a concorrer para as despesas de conservação ou divisão da coisa, e a suportar os ônus a que estiver sujeita.
-  - Parágrafo único. Presumem-se iguais as partes ideais dos condôminos.
+**Art. 1315.** O ==condômino== é obrigado, na proporção de sua parte, a concorrer para as despesas de conservação ou divisão da coisa, e a suportar os ônus a que estiver sujeita.
+
+Parágrafo único. Presumem-se iguais as partes ideais dos condôminos.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Acerca de prescrição, condomínio, desconsideração da personalidade jurídica e responsabilidade civil, julgue o item que se segue, à luz da jurisprudência dos tribunais superiores. O uso exclusivo de bem indiviso por um dos condôminos, sem convenção expressa entre as partes, não implica para tal condômino obrigação de pagamento integral do IPTU e da despesa de condomínio. **Gabarito:** Certo. **Justificativa:** Uso exclusivo de bem indiviso por um condômino não o obriga a pagar sozinho IPTU e despesas; cada condômino responde na proporção da sua parte.
 
@@ -1638,14 +1879,22 @@ Art. 1315. O condômino é obrigado, na proporção de sua parte, a concorrer pa
 
 **Art. 1334 · Lei 10.406**
 
-Art. 1334. Além das cláusulas referidas no art. 1.332 e das que os interessados houverem por bem estipular, a convenção determinará:
-  - I - a quota proporcional e o modo de pagamento das contribuições dos condôminos para atender às despesas ordinárias e extraordinárias do condomínio;
-  - II - sua forma de administração;
-  - III - a competência das assembléias, forma de sua convocação e quorum exigido para as deliberações;
-  - IV - as sanções a que estão sujeitos os condôminos, ou possuidores;
-  - V - o regimento interno.
-  - § 1º A convenção poderá ser feita por escritura pública ou por instrumento particular.
-  - § 2º São equiparados aos proprietários, para os fins deste artigo, salvo disposição em contrário, os promitentes compradores e os cessionários de direitos relativos às unidades autônomas.
+**Art. 1334.** Além das cláusulas referidas no art. 1.332 e das que os interessados houverem por bem estipular, a convenção determinará:
+
+I - a quota proporcional e o modo de pagamento das contribuições dos condôminos para atender às despesas ordinárias e extraordinárias do condomínio;
+
+II - sua forma de administração;
+
+III - a competência das assembléias, forma de sua convocação e quorum exigido para as deliberações;
+
+IV - as sanções a que estão sujeitos os condôminos, ou possuidores;
+
+V - o regimento interno.
+
+§ 1º A convenção poderá ser feita por escritura pública ou por instrumento particular.
+
+§ 2º São equiparados aos proprietários, para os fins deste artigo, salvo disposição em contrário, os promitentes compradores e os cessionários de direitos relativos às unidades autônomas.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Acerca do regime jurídico do condomínio edilício, assinale a opção correta. - A) O promissário comprador imitido na posse da unidade imobiliária cujo condomínio tenha sido cientificado da transação tem legitimidade para participar e votar nas assembleias condominiais, independentemente do registro ou da averbação do compromisso de compra e venda no cartório de imóveis. - B) É lícita a vedação, por norma condominial interna aprovada em assembleia, do uso das áreas comuns pelo condômino inadimplente, pois a restrição configura meio coercitivo proporcional ao inadimplemento das cotas condominiais e não viola a dignidade do morador. - C) O condômino que discordar da prestação de contas do síndico tem legitimidade para, individualmente, propor ação judicial de exigir contas em face deste, em razão do dever de transparência na gestão condominial. - D) A convenção condominial, por ter natureza  **Gabarito:** A. **Justificativa:** Promissário comprador imitido na posse, com ciência do condomínio, vota nas assembleias mesmo sem registro ou averbação do compromisso, e não só após averbação.
 
@@ -1653,9 +1902,12 @@ Art. 1334. Além das cláusulas referidas no art. 1.332 e das que os interessado
 
 **Art. 1316 · Lei 10.406**
 
-Art. 1316. Pode o condômino eximir-se do pagamento das despesas e dívidas, renunciando à parte ideal.
-  - § 1º Se os demais condôminos assumem as despesas e as dívidas, a renúncia lhes aproveita, adquirindo a parte ideal de quem renunciou, na proporção dos pagamentos que fizerem.
-  - § 2º Se não há condômino que faça os pagamentos, a coisa comum será dividida.
+**Art. 1316.** Pode o ==condômino== eximir-se do pagamento das despesas e dívidas, renunciando à ==parte ideal==.
+
+§ 1º Se os demais condôminos assumem as despesas e as dívidas, a renúncia lhes aproveita, adquirindo a ==parte ideal== de quem renunciou, na proporção dos pagamentos que fizerem.
+
+§ 2º Se não há ==condômino== que faça os pagamentos, a coisa comum será dividida.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Acerca do regime jurídico do condomínio geral, assinale a opção correta. - A) A pretensão do condômino ao reembolso das despesas necessárias realizadas com a manutenção da coisa comum sujeita-se ao prazo prescricional trienal, aplicável, por analogia, às obrigações de reparação civil, dado que o inadimplemento do dever de contribuir pelos demais condôminos configura ato ilícito que lhes é imputável. - B) O condômino que habitar o imóvel comum fica obrigado a pagar aluguel proporcional aos demais cotitulares que não o utilizem, pois a posse exclusiva de coisa indivisa implica privação do direito de fruição alheio e gera compensação pecuniária que é devida aos cotitulares. - C) No condomínio geral, as deliberações sobre a administração da coisa comum somente produzem efeitos se aprovadas por unanimidade dos cotitulares, sendo vedado que decisões obrigatórias resultem de mero concurso da ma **Gabarito:** E. **Justificativa:** Condômino se exonera das despesas e dívidas pela renúncia à parte ideal, em proveito dos demais na proporção dos pagamentos, e não por mera posse exclusiva.
 
@@ -1663,12 +1915,18 @@ Art. 1316. Pode o condômino eximir-se do pagamento das despesas e dívidas, ren
 
 **Art. 1331 · Lei 10.406**
 
-Art. 1331. Pode haver, em edificações, partes que são propriedade exclusiva, e partes que são propriedade comum dos condôminos.
-  - § 1º As partes suscetíveis de utilização independente, tais como apartamentos, escritórios, salas, lojas e sobrelojas, com as respectivas frações ideais no solo e nas outras partes comuns, sujeitam-se a propriedade exclusiva, podendo ser alienadas e gravadas livremente por seus proprietários, exceto os abrigos para veículos, que não poderão ser alienados ou alugados a pessoas estranhas ao condomínio, salvo autorização expressa na convenção de condomínio.
-  - § 2º O solo, a estrutura do prédio, o telhado, a rede geral de distribuição de água, esgoto, gás e eletricidade, a calefação e refrigeração centrais, e as demais partes comuns, inclusive o acesso ao logradouro público, são utilizados em comum pelos condôminos, não podendo ser alienados separadamente, ou divididos.
-  - § 3º A cada unidade imobiliária caberá, como parte inseparável, uma fração ideal no solo e nas outras partes comuns, que será identificada em forma decimal ou ordinária no instrumento de instituição do condomínio.
-  - § 4º Nenhuma unidade imobiliária pode ser privada do acesso ao logradouro público.
-  - § 5º O terraço de cobertura é parte comum, salvo disposição contrária da escritura de constituição do condomínio.
+**Art. 1331.** Pode haver, em edificações, partes que são propriedade exclusiva, e partes que são propriedade comum dos condôminos.
+
+§ 1º As partes suscetíveis de utilização independente, tais como apartamentos, escritórios, salas, lojas e sobrelojas, com as respectivas frações ideais no solo e nas outras partes comuns, sujeitam-se a propriedade exclusiva, podendo ser alienadas e gravadas livremente por seus proprietários, exceto os abrigos para veículos, que não poderão ser alienados ou alugados a pessoas estranhas ao condomínio, salvo autorização expressa na ==convenção de condomínio==.
+
+§ 2º O solo, a estrutura do prédio, o telhado, a rede geral de distribuição de água, esgoto, gás e eletricidade, a calefação e refrigeração centrais, e as demais partes comuns, inclusive o acesso ao logradouro público, são utilizados em comum pelos condôminos, não podendo ser alienados separadamente, ou divididos.
+
+§ 3º A cada unidade imobiliária caberá, como parte inseparável, uma fração ideal no solo e nas outras partes comuns, que será identificada em forma decimal ou ordinária no instrumento de instituição do condomínio.
+
+§ 4º Nenhuma unidade imobiliária pode ser privada do acesso ao logradouro público.
+
+§ 5º O terraço de cobertura é parte comum, salvo disposição contrária da escritura de constituição do condomínio.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Em assembleia condominial realizada no ano de 2010, foi autorizada a utilização exclusiva de determinada área comum por um condômino, área esta que, embora integrante de área de propriedade comum, era inacessível aos demais condôminos. Desde então, o condômino vem ocupando com exclusividade o espaço, com base na autorização concedida pela assembleia condominial. Além das intervenções de conservação originalmente autorizadas, o condômino realizou modificações estruturais na área, tendo instalado mobília e promovido amplo paisagismo. A partir dessa situação hipotética e da jurisprudência do STJ, é correto afirmar que a apropriação de área comum de condomínio edilício por condômino para uso privativo - A) sujeita-se à prescrição aquisitiva por usucapião ordinária. - B) não se sujeita à aquisição por usucapião, mas impõe ao condomínio o dever de respeitar a utilização da área comum nos limit **Gabarito:** B. **Justificativa:** Área comum não se usucape; condomínio respeita o uso nos limites da autorização assemblear, e reformas exigem nova deliberação, e não livre reforma.
 
@@ -1676,9 +1934,12 @@ Art. 1331. Pode haver, em edificações, partes que são propriedade exclusiva, 
 
 **Art. 1339 · Lei 10.406**
 
-Art. 1339. Os direitos de cada condômino às partes comuns são inseparáveis de sua propriedade exclusiva; são também inseparáveis das frações ideais correspondentes as unidades imobiliárias, com as suas partes acessórias.
-  - § 1º Nos casos deste artigo é proibido alienar ou gravar os bens em separado.
-  - § 2º É permitido ao condômino alienar parte acessória de sua unidade imobiliária a outro condômino, só podendo fazê-lo a terceiro se essa faculdade constar do ato constitutivo do condomínio, e se a ela não se opuser a respectiva assembléia geral.
+**Art. 1339.** Os direitos de cada ==condômino== às partes comuns são inseparáveis de sua propriedade exclusiva; são também inseparáveis das frações ideais correspondentes as unidades imobiliárias, com as suas partes acessórias.
+
+§ 1º Nos casos deste artigo é proibido alienar ou gravar os bens em separado.
+
+§ 2º É permitido ao ==condômino== alienar parte acessória de sua unidade imobiliária a outro ==condômino==, só podendo fazê-lo a terceiro se essa faculdade constar do ato constitutivo do condomínio, e se a ela não se opuser a respectiva assembléia geral.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Com base nas normas do Código Civil sobre o direito das coisas, julgue o item que se seguem. Em um condomínio edilício, o condômino proprietário de apartamento e de vaga na garagem somente poderá alienar a uma pessoa estranha a vaga a qual lhe cabe caso haja autorização expressa na convenção de condomínio. **Gabarito:** Certo. **Justificativa:** Parte acessória, como vaga de garagem, só pode ser alienada a estranho se a convenção autorizar expressamente e a assembleia não se opuser.
 
@@ -1686,17 +1947,23 @@ Art. 1339. Os direitos de cada condômino às partes comuns são inseparáveis d
 
 **Art. 1314 · Lei 10.406**
 
-Art. 1314. Cada condômino pode usar da coisa conforme sua destinação, sobre ela exercer todos os direitos compatíveis com a indivisão, reivindicá-la de terceiro, defender a sua posse e alhear a respectiva parte ideal, ou gravá-la.
-  - Parágrafo único. Nenhum dos condôminos pode alterar a destinação da coisa comum, nem dar posse, uso ou gozo dela a estranhos, sem o consenso dos outros.
+**Art. 1314.** Cada ==condômino== pode usar da coisa conforme sua destinação, sobre ela exercer todos os direitos compatíveis com a indivisão, reivindicá-la de terceiro, defender a sua posse e alhear a respectiva ==parte ideal==, ou gravá-la.
+
+Parágrafo único. Nenhum dos condôminos pode alterar a destinação da coisa comum, nem dar posse, uso ou gozo dela a estranhos, sem o consenso dos outros.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Com base nas normas do Código Civil sobre o direito das coisas, julgue o item que se seguem. Em regra, condôminos poderão usar da coisa, defender a sua posse e alhear a sua parte ideal, mas não poderão gravá-la. **Gabarito:** Errado. **Justificativa:** Condômino pode usar a coisa, defender a posse, alhear a parte ideal e também gravá-la; não há vedação de gravar.
 
 **Art. 1335 · Lei 10.406**
 
-Art. 1335. São direitos do condômino:
-  - I - usar, fruir e livremente dispor das suas unidades;
-  - II - usar das partes comuns, conforme a sua destinação, e contanto que não exclua a utilização dos demais compossuidores;
-  - III - votar nas deliberações da assembléia e delas participar, estando quite.
+**Art. 1335.** São direitos do ==condômino==:
+
+I - usar, fruir e livremente dispor das suas unidades;
+
+II - usar das partes comuns, conforme a sua destinação, e contanto que não exclua a utilização dos demais compossuidores;
+
+III - votar nas deliberações da assembléia e delas participar, estando quite.
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** Em agosto de 2019, Caio firmou com determinada construtora um contrato de promessa de compra e venda de um apartamento de 90 m² de área privativa e uma vaga de garagem no mesmo prédio. A promessa de compra e venda não foi levada a registro. Por outro lado, a convenção de condomínio foi registrada no cartório de registro de imóveis em outubro de 2019. Caio locou o apartamento a terceiro em novembro de 2019. A partir dessa situação hipotética, julgue o seguinte item. Em assembleia cuja pauta não inclua a discussão acerca de despesas extraordinárias do condomínio, não comparecendo Caio, o inquilino poderá comparecer e votar como representante da unidade que habita. **Gabarito:** Certo. **Justificativa:** Quando a pauta não envolve despesas extraordinárias e o condômino-locador não comparece, o locatário vota na assembleia.
 
@@ -1704,7 +1971,8 @@ Art. 1335. São direitos do condômino:
 
 **Art. 1338 · Lei 10.406**
 
-Art. 1338. Resolvendo o condômino alugar área no abrigo para veículos, preferir-se-á, em condições iguais, qualquer dos condôminos a estranhos, e, entre todos, os possuidores.
+**Art. 1338.** Resolvendo o ==condômino== alugar área no abrigo para veículos, preferir-se-á, em condições iguais, qualquer dos condôminos a estranhos, e, entre todos, os possuidores.
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** Em agosto de 2019, Caio firmou com determinada construtora um contrato de promessa de compra e venda de um apartamento de 90 m² de área privativa e uma vaga de garagem no mesmo prédio. A promessa de compra e venda não foi levada a registro. Por outro lado, a convenção de condomínio foi registrada no cartório de registro de imóveis em outubro de 2019. Caio locou o apartamento a terceiro em novembro de 2019. A partir dessa situação hipotética, julgue o seguinte item. Se Caio resolvesse alugar a citada vaga de garagem, os demais condôminos só teriam preferência sobre estranhos para efetuar a locação se assim autorizasse a convenção de condomínio. **Gabarito:** Errado. **Justificativa:** Na locação de vaga de garagem, os condôminos têm preferência sobre estranhos por previsão legal, e não se assim autorizasse a convenção.
 
@@ -1759,7 +2027,8 @@ Possuidor é todo aquele que tem de fato o exercício, pleno ou não, de algum d
 
 **Art. 1197 · Lei 10.406**
 
-Art. 1197. A posse direta, de pessoa que tem a coisa em seu poder, temporariamente, em virtude de direito pessoal, ou real, não anula a indireta, de quem aquela foi havida, podendo o possuidor direto defender a sua posse contra o indireto.
+**Art. 1197.** A ==posse direta==, de pessoa que tem a coisa em seu poder, ==temporariamente==, em virtude de direito pessoal, ou real, não anula a indireta, de quem aquela foi havida, podendo o ==possuidor direto== defender a sua posse contra o indireto.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Conceito no Direito Civil, julgue o item a seguir. O possuidor direto pode defender a sua posse inclusive contra o possuidor indireto, de quem havia recebido a coisa. **Gabarito:** Certo. **Justificativa:** O possuidor direto pode defender a posse até contra o possuidor indireto.
 
@@ -1767,7 +2036,8 @@ Art. 1197. A posse direta, de pessoa que tem a coisa em seu poder, temporariamen
 
 **Art. 1196 · Lei 10.406**
 
-Art. 1196. Considera-se possuidor todo aquele que tem de fato o exercício, pleno ou não, de algum dos poderes inerentes à propriedade.
+**Art. 1196.** Considera-se ==possuidor== todo aquele que tem de fato o exercício, ==pleno ou não==, de algum dos ==poderes inerentes à propriedade==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Conceito no Direito Civil, julgue o item a seguir. Só é possuidor quem exerce de fato, de modo pleno, todos os poderes inerentes à propriedade. O exercício de apenas algum desses poderes não configura posse. **Gabarito:** Errado. **Justificativa:** Basta exercer de fato algum dos poderes inerentes à propriedade para ser possuidor, sem exigir exercício pleno de todos.
 
@@ -1830,7 +2100,8 @@ Posse justa é a que não é violenta, clandestina ou precária (art. 1200). Os 
 
 **Art. 1200 · Lei 10.406**
 
-Art. 1200. É justa a posse que não for violenta, clandestina ou precária.
+**Art. 1200.** É justa a posse que não for ==violenta==, ==clandestina== ou ==precária==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Posse justa é aquela - A) em que o possuidor ignora o vício impeditivo da aquisição. - B) na qual o possuidor também é o proprietário. - C) que não é violenta, clandestina ou precária. - D) cultivada pelo possuidor para a subsistência da família. - E) em que o possuidor reside com a sua família. **Gabarito:** C. **Justificativa:** Posse justa é a que não é violenta, clandestina ou precária, e não a do proprietário.
 
@@ -1838,8 +2109,10 @@ Art. 1200. É justa a posse que não for violenta, clandestina ou precária.
 
 **Art. 1198 · Lei 10.406**
 
-Art. 1198. Considera-se detentor aquele que, achando-se em relação de dependência para com outro, conserva a posse em nome deste e em cumprimento de ordens ou instruções suas.
-  - Parágrafo único. Aquele que começou a comportar-se do modo como prescreve este artigo, em relação ao bem e à outra pessoa, presume-se detentor, até que prove o contrário.
+**Art. 1198.** Considera-se detentor aquele que, achando-se em relação de dependência para com outro, conserva a posse em nome deste e em cumprimento de ordens ou instruções suas.
+
+Parágrafo único. Aquele que começou a comportar-se do modo como prescreve este artigo, em relação ao bem e à outra pessoa, presume-se detentor, até que prove o contrário.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Francisco trabalhou como caseiro em uma chácara pertencente a Haroldo por oito anos, quando seu contrato de trabalho foi rescindido imotivadamente. Mesmo diante da rescisão contratual, Francisco e sua família continuaram residindo no imóvel, sem oposição de Haroldo. Passado mais de um ano, Haroldo exigiu a desocupação do imóvel para abrigar o novo caseiro, recém-contratado. Francisco ingressou na justiça com pedido de manutenção de posse, objetivando permanecer no imóvel. Nessa situação hipotética, Francisco - A) faz jus à proteção possessória, mas terá de retificar a ação proposta, já que a medida judicial adequada é a ação de interdito proibitório. - B) faz jus à proteção possessória e terá direito de obter liminar para suspender ameaças de turbação ou esbulho. - C) faz jus à proteção possessória, mas, se a qualquer tempo Haroldo fizer prova da sua propriedade mediante certidão expedid **Gabarito:** D. **Justificativa:** Caseiro é detentor por relação de dependência; encerrado o contrato, a mera tolerância não gera posse, e não proteção possessória.
 
@@ -1847,8 +2120,10 @@ Art. 1198. Considera-se detentor aquele que, achando-se em relação de dependê
 
 **Art. 1201 · Lei 10.406**
 
-Art. 1201. É de boa-fé a posse, se o possuidor ignora o vício, ou o obstáculo que impede a aquisição da coisa.
-  - Parágrafo único. O possuidor com justo título tem por si a presunção de boa-fé, salvo prova em contrário, ou quando a lei expressamente não admite esta presunção.
+**Art. 1201.** É de ==boa-fé== a posse, se o possuidor ignora o vício, ou o obstáculo que impede a aquisição da coisa.
+
+Parágrafo único. O possuidor com justo título tem por si a presunção de ==boa-fé==, salvo prova em contrário, ou quando a lei expressamente não admite esta presunção.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Classificação no Direito Civil, julgue o item a seguir. A posse é de boa-fé quando o possuidor ignora o vício ou o obstáculo que impede a aquisição da coisa. **Gabarito:** Certo. **Justificativa:** Posse de boa-fé é a do possuidor que ignora o vício ou obstáculo que impede a aquisição.
 
@@ -1856,19 +2131,22 @@ Art. 1201. É de boa-fé a posse, se o possuidor ignora o vício, ou o obstácul
 
 **Art. 1202 · Lei 10.406**
 
-Art. 1202. A posse de boa-fé só perde este caráter no caso e desde o momento em que as circunstâncias façam presumir que o possuidor não ignora que possui indevidamente.
+**Art. 1202.** A posse de ==boa-fé== só perde este caráter no caso e desde o momento em que as ==circunstâncias== façam presumir que o possuidor não ignora que possui indevidamente.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Classificação no Direito Civil, julgue o item a seguir. A posse de boa-fé perde esse caráter apenas no caso e desde o momento em que as circunstâncias façam presumir que o possuidor não ignora que possui indevidamente. **Gabarito:** Certo. **Justificativa:** A posse de boa-fé só perde o caráter no caso e desde o momento em que as circunstâncias façam presumir que o possuidor sabe da ilegitimidade.
 
 **Art. 1203 · Lei 10.406**
 
-Art. 1203. Salvo prova em contrário, entende-se manter a posse o mesmo caráter com que foi adquirida.
+**Art. 1203.** Salvo prova em contrário, entende-se manter a posse o mesmo caráter com que foi adquirida.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Classificação no Direito Civil, julgue o item a seguir. Salvo prova em contrário, presume-se que a posse mantém o mesmo caráter com que foi adquirida, de modo que a posse adquirida de má-fé se converte automaticamente em posse de boa-fé com o simples decurso do tempo. **Gabarito:** Errado. **Justificativa:** A posse mantém o caráter com que foi adquirida, salvo prova em contrário; má-fé não se converte em boa-fé automaticamente com o decurso do tempo.
 
 **Art. 1 · Lei 10.406**
 
-Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
+**Art. 1º** Toda pessoa é capaz de direitos e deveres na ordem civil.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Classificação no Direito Civil, julgue o item a seguir. Considera-se justa a posse que não for violenta, clandestina ou precária, e a posse de boa-fé perde esse caráter desde o momento em que o possuidor for citado em ação judicial, independentemente de as circunstâncias fazerem presumir que ele não ignora a ilegitimidade de sua posse. **Gabarito:** Errado. **Justificativa:** A boa-fé cessa quando as circunstâncias fazem presumir que o possuidor conhece a ilegitimidade, e não independentemente delas com a citação.
 
@@ -1932,7 +2210,8 @@ Adquire-se a posse desde o momento em que se torna possível o exercício, em no
 
 **Art. 1204 · Lei 10.406**
 
-Art. 1204. Adquire-se a posse desde o momento em que se torna possível o exercício, em nome próprio, de qualquer dos poderes inerentes à propriedade.
+**Art. 1204.** Adquire-se a posse desde o momento em que se torna possível o exercício, em nome próprio, de qualquer dos ==poderes inerentes à propriedade==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Julgue o item subsequente com base no disposto na LINDB e com base no que dispõe o Código Civil a respeito do domicílio, da prescrição, das obrigações e da posse. A aquisição da posse, por ser ato precário, independe do possível exercício, pelo adquirente, dos poderes inerentes à propriedade. **Gabarito:** Errado. **Justificativa:** A aquisição da posse ocorre quando se torna possível o exercício em nome próprio de qualquer dos poderes inerentes à propriedade, e não independe desse exercício.
 
@@ -1940,9 +2219,12 @@ Art. 1204. Adquire-se a posse desde o momento em que se torna possível o exerc�
 
 **Art. 1205 · Lei 10.406**
 
-Art. 1205. A posse pode ser adquirida:
-  - I - pela própria pessoa que a pretende ou por seu representante;
-  - II - por terceiro sem mandato, dependendo de ratificação.
+**Art. 1205.** A posse pode ser adquirida:
+
+I - pela própria pessoa que a pretende ou por seu representante;
+
+II - por terceiro sem mandato, dependendo de ==ratificação==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Aquisição no Direito Civil, julgue o item a seguir. A posse adquirida por terceiro sem mandato é plenamente eficaz desde o ato de apreensão, dispensando ratificação por parte daquele em cujo nome foi adquirida. **Gabarito:** Errado. **Justificativa:** A posse adquirida por terceiro sem mandato só se torna eficaz após ratificação de quem a adquiriu em nome; não é plenamente eficaz desde a apreensão.
 
@@ -1950,7 +2232,8 @@ Art. 1205. A posse pode ser adquirida:
 
 **Art. 1206 · Lei 10.406**
 
-Art. 1206. A posse transmite-se aos herdeiros ou legatários do possuidor com os mesmos caracteres.
+**Art. 1206.** A posse transmite-se aos ==herdeiros== ou ==legatários== do possuidor com os mesmos caracteres.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Aquisição no Direito Civil, julgue o item a seguir. A posse transmite-se aos herdeiros ou legatários do possuidor com os mesmos caracteres que apresentava em relação ao antecessor. **Gabarito:** Certo. **Justificativa:** A posse transmite-se a herdeiros e legatários com os mesmos caracteres que tinha.
 
@@ -1958,7 +2241,8 @@ Art. 1206. A posse transmite-se aos herdeiros ou legatários do possuidor com os
 
 **Art. 1207 · Lei 10.406**
 
-Art. 1207. O sucessor universal continua de direito a posse do seu antecessor; e ao sucessor singular é facultado unir sua posse à do antecessor, para os efeitos legais.
+**Art. 1207.** O ==sucessor universal== continua de direito a posse do seu antecessor; e ao ==sucessor singular== é facultado ==unir sua posse== à do antecessor, para os efeitos legais.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Aquisição no Direito Civil, julgue o item a seguir. O sucessor singular continua de direito a posse do seu antecessor, enquanto ao sucessor universal é facultado unir sua posse à do antecessor, para os efeitos legais. **Gabarito:** Errado. **Justificativa:** O sucessor universal continua de direito a posse do antecessor, e ao sucessor singular é facultado unir as posses; o item inverteu os papéis.
 
@@ -1966,13 +2250,15 @@ Art. 1207. O sucessor universal continua de direito a posse do seu antecessor; e
 
 **Art. 1208 · Lei 10.406**
 
-Art. 1208. Não induzem posse os atos de mera permissão ou tolerância assim como não autorizam a sua aquisição os atos violentos, ou clandestinos, senão depois de cessar a violência ou a clandestinidade.
+**Art. 1208.** Não induzem posse os atos de mera permissão ou tolerância assim como não autorizam a sua aquisição os atos violentos, ou clandestinos, senão depois de cessar a violência ou a clandestinidade.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Aquisição no Direito Civil, julgue o item a seguir. Os atos de mera permissão ou tolerância não induzem posse. Os atos violentos ou clandestinos só autorizam a aquisição da posse depois de cessar a violência ou a clandestinidade. **Gabarito:** Certo. **Justificativa:** Atos de mera permissão ou tolerância não induzem posse; violência ou clandestinidade só a permitem depois de cessarem.
 
 **Art. 1209 · Lei 10.406**
 
-Art. 1209. A posse do imóvel faz presumir, até prova contrária, a das coisas móveis que nele estiverem.
+**Art. 1209.** A posse do imóvel faz presumir, até prova contrária, a das coisas móveis que nele estiverem.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Aquisição no Direito Civil, julgue o item a seguir. A posse do imóvel faz presumir, de modo absoluto e sem admitir prova em contrário, a posse das coisas móveis que nele estiverem. **Gabarito:** Errado. **Justificativa:** A posse do imóvel faz presumir a das móveis nele existentes, mas a presunção é relativa, e não absoluta.
 
@@ -2023,7 +2309,8 @@ Perde-se a posse quando cessa, embora contra a vontade do possuidor, o poder sob
 
 **Art. 1224 · Lei 10.406**
 
-Art. 1224. Só se considera perdida a posse para quem não presenciou o esbulho, quando, tendo notícia dele, se abstém de retornar a coisa, ou, tentando recuperá-la, é violentamente repelido.
+**Art. 1224.** Só se considera perdida a posse para quem ==não presenciou o esbulho==, quando, tendo ==notícia== dele, se ==abstém de retornar== a coisa, ou, tentando recuperá-la, é ==violentamente repelido==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Perda no Direito Civil, julgue o item a seguir. O possuidor que não presenciou o esbulho e, ao tentar recuperar a coisa, é violentamente repelido tem a posse considerada perdida. **Gabarito:** Certo. **Justificativa:** Quem não presenciou o esbulho e, ao tentar recuperar a coisa, é violentamente repelido perde a posse.
 
@@ -2033,7 +2320,8 @@ Art. 1224. Só se considera perdida a posse para quem não presenciou o esbulho,
 
 **Art. 1223 · Lei 10.406**
 
-Art. 1223. Perde-se a posse quando cessa, embora contra a vontade do possuidor, o poder sobre o bem, ao qual se refere o art. 1.196.
+**Art. 1223.** ==Perde-se a posse== quando cessa, embora ==contra a vontade== do possuidor, o ==poder sobre o bem==, ao qual se refere o art. 1.196.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Perda no Direito Civil, julgue o item a seguir. Perde-se a posse quando cessa o poder sobre o bem, ainda que isso ocorra contra a vontade do possuidor. **Gabarito:** Certo. **Justificativa:** Perde-se a posse quando cessa o poder sobre o bem, mesmo contra a vontade do possuidor.
 
@@ -2092,7 +2380,8 @@ O possuidor tem direito a ser mantido na posse em caso de turbação, restituíd
 
 **Art. 1220 · Lei 10.406**
 
-Art. 1220. Ao possuidor de má-fé serão ressarcidas somente as benfeitorias necessárias; não lhe assiste o direito de retenção pela importância destas, nem o de levantar as voluptuárias.
+**Art. 1220.** Ao possuidor de ==má-fé== serão ressarcidas somente as ==benfeitorias necessárias==; não lhe assiste o direito de retenção pela importância destas, nem o de levantar as ==voluptuárias==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Pedro obteve a posse de uma casa mediante contrato de doação, estando ciente de que o imóvel não pertencia ao doador. Nessa situação hipotética, Pedro terá direito I à indenização das benfeitorias necessárias. II à indenização das benfeitorias úteis. III de levantar as benfeitorias voluptuárias, se não prejudicar a coisa. IV aos frutos percebidos. Assinale a opção correta. - A) Apenas o item I está certo. - B) Apenas os itens I e II estão certos. - C) Apenas os itens III e IV estão certos. - D) Apenas os itens II, III e IV estão certos. - E) Todos os itens estão certos. **Gabarito:** A. **Justificativa:** Possuidor de má-fé tem direito só às benfeitorias necessárias, sem retenção, e não úteis, voluptuárias ou frutos.
 
@@ -2102,9 +2391,12 @@ Art. 1220. Ao possuidor de má-fé serão ressarcidas somente as benfeitorias ne
 
 **Art. 1210 · Lei 10.406**
 
-Art. 1210. O possuidor tem direito a ser mantido na posse em caso de turbação, restituído no de esbulho, e segurado de violência iminente, se tiver justo receio de ser molestado.
-  - § 1º O possuidor turbado, ou esbulhado, poderá manter-se ou restituir-se por sua própria força, contanto que o faça logo; os atos de defesa, ou de desforço, não podem ir além do indispensável à manutenção, ou restituição da posse.
-  - § 2º Não obsta à manutenção ou reintegração na posse a alegação de propriedade, ou de outro direito sobre a coisa.
+**Art. 1210.** O possuidor tem direito a ser mantido na posse em caso de turbação, restituído no de esbulho, e segurado de violência iminente, se tiver justo receio de ser molestado.
+
+§ 1º O possuidor turbado, ou esbulhado, poderá manter-se ou restituir-se por sua própria força, contanto que o faça logo; os atos de defesa, ou de desforço, não podem ir além do indispensável à manutenção, ou restituição da posse.
+
+§ 2º Não obsta à manutenção ou reintegração na posse a alegação de propriedade, ou de outro direito sobre a coisa.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Efeitos da posse no Direito Civil, julgue o item a seguir. A alegação de propriedade ou de outro direito sobre a coisa por parte do demandado obsta a manutenção ou a reintegração na posse, devendo o pedido possessório ser julgado improcedente quando o réu demonstrar ser o titular do domínio. **Gabarito:** Errado. **Justificativa:** A alegação de propriedade não obsta a manutenção ou reintegração na posse; obsta é erro, pois a posse se discute separadamente do domínio.
 
@@ -2114,31 +2406,41 @@ Art. 1210. O possuidor tem direito a ser mantido na posse em caso de turbação,
 
 **Art. 1218 · Lei 10.406**
 
-Art. 1218. O possuidor de má-fé responde pela perda, ou deterioração da coisa, ainda que acidentais, salvo se provar que de igual modo se teriam dado, estando ela na posse do reivindicante.
+**Art. 1218.** O possuidor de ==má-fé== responde pela ==perda==, ou ==deterioração== da coisa, ainda que acidentais, salvo se provar que de igual modo se teriam dado, estando ela na posse do reivindicante.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** No que diz respeito às disposições do Código Civil em relação a prescrição e decadência, bem como a posse, julgue o item subsecutivo. O possuidor de má-fé responde pela perda ou deterioração da coisa, ainda que acidentais, salvo se provar que de igual modo teriam ocorrido se a coisa estivesse na posse do reivindicante. **Gabarito:** Certo. **Justificativa:** Possuidor de má-fé responde até pela perda acidental, salvo prova de que ocorreria igualmente com o reivindicante.
 
 **Art. 1336 · Lei 10.406**
 
-Art. 1336. São deveres do condômino:
-  - I - contribuir para as despesas do condomínio na proporção das suas frações ideais, salvo disposição em contrário na convenção;
-  - II - não realizar obras que comprometam a segurança da edificação;
-  - III - não alterar a forma e a cor da fachada, das partes e esquadrias externas;
-  - IV - dar às suas partes a mesma destinação que tem a edificação, e não as utilizar de maneira prejudicial ao sossego, salubridade e segurança dos possuidores, ou aos bons costumes.
-  - § 1º O condômino que não pagar a sua contribuição ficará sujeito à correção monetária e aos juros moratórios convencionados ou, não sendo previstos, aos juros estabelecidos no art. 406 deste Código, bem como à multa de até 2% (dois por cento) sobre o débito.
-  - § 2º O condômino, que não cumprir qualquer dos deveres estabelecidos nos incisos II a IV, pagará a multa prevista no ato constitutivo ou na convenção, não podendo ela ser superior a cinco vezes o valor de suas contribuições mensais, independentemente das perdas e danos que se apurarem; não havendo disposição expressa, caberá à assembléia geral, por dois terços no mínimo dos condôminos restantes, deliberar sobre a cobrança da multa.
+**Art. 1336.** São deveres do condômino:
+
+I - contribuir para as despesas do condomínio na proporção das suas frações ideais, salvo disposição em contrário na convenção;
+
+II - não realizar obras que comprometam a segurança da edificação;
+
+III - não alterar a forma e a cor da fachada, das partes e esquadrias externas;
+
+IV - dar às suas partes a mesma destinação que tem a edificação, e não as utilizar de maneira prejudicial ao sossego, salubridade e segurança dos possuidores, ou aos bons costumes.
+
+§ 1º O condômino que não pagar a sua contribuição ficará sujeito à correção monetária e aos juros moratórios convencionados ou, não sendo previstos, aos juros estabelecidos no art. 406 deste Código, bem como à multa de até 2% (dois por cento) sobre o débito.
+
+§ 2º O condômino, que não cumprir qualquer dos deveres estabelecidos nos incisos II a IV, pagará a multa prevista no ato constitutivo ou na convenção, não podendo ela ser superior a cinco vezes o valor de suas contribuições mensais, independentemente das perdas e danos que se apurarem; não havendo disposição expressa, caberá à assembléia geral, por dois terços no mínimo dos condôminos restantes, deliberar sobre a cobrança da multa.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Segundo o Código Civil e a jurisprudência do STJ, na hipótese em que a demora na entrega das chaves de imóvel adquirido decorre de entraves burocráticos relacionados ao pagamento por carta de consórcio, sendo esse atraso imputável ao vendedor, o adquirente passa a ser responsável pelo pagamento das taxas condominiais a partir - A) do registro do imóvel no cartório de registro de imóveis. - B) da expedição da carta de crédito pelo consórcio. - C) da celebração do negócio jurídico, ainda que não tenha ocorrido a entrega das chaves. - D) da imissão na posse, salvo culpa exclusiva do comprador. - E) da assinatura do contrato de compra e venda, independentemente da posse. **Gabarito:** D. **Justificativa:** Taxas condominiais passam ao adquirente com a imissão na posse, salvo culpa exclusiva do comprador na demora.
 
 **Art. 1219 · Lei 10.406**
 
-Art. 1219. O possuidor de boa-fé tem direito à indenização das benfeitorias necessárias e úteis, bem como, quanto às voluptuárias, se não lhe forem pagas, a levantá-las, quando o puder sem detrimento da coisa, e poderá exercer o direito de retenção pelo valor das benfeitorias necessárias e úteis.
+**Art. 1219.** O possuidor de ==boa-fé== tem direito à indenização das ==benfeitorias necessárias== e úteis, bem como, quanto às ==voluptuárias==, se não lhe forem pagas, a levantá-las, quando o puder sem detrimento da coisa, e poderá exercer o direito de retenção pelo valor das ==benfeitorias necessárias== e úteis.
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** Ao final do contrato, o comodatário, possuidor de boa-fé, que tiver realizado benfeitorias em bem imóvel - A) não será indenizado pelas referidas benfeitorias, sejam elas necessárias, úteis ou voluptuárias. - B) deverá ser indenizado pelas benfeitorias necessárias ou úteis, e terá direito de levantar as benfeitorias voluptuárias que não lhe forem pagas, desde que isso não gere prejuízo à coisa. - C) deverá ser indenizado apenas pelas benfeitorias necessárias, e terá direito de levantar apenas as benfeitorias úteis que não lhe forem pagas, desde que isso não gere prejuízo à coisa. - D) deverá, obrigatoriamente, ser indenizado pelas benfeitorias necessárias, úteis e voluptuárias. - E) deverá ser indenizado apenas pelas benfeitorias necessárias, e terá direito de levantar as benfeitorias úteis ou voluptuárias que não lhe forem pagas, desde que isso não gere prejuízo à coisa. **Gabarito:** B. **Justificativa:** Possuidor de boa-fé é indenizado pelas benfeitorias necessárias e úteis e pode levantar as voluptuárias não pagas, se não danificar a coisa, e não perder todas.
 
 **Art. 1211 · Lei 10.406**
 
-Art. 1211. Quando mais de uma pessoa se disser possuidora, manter-se-á provisoriamente a que tiver a coisa, se não estiver manifesto que a obteve de alguma das outras por modo vicioso.
+**Art. 1211.** Quando mais de uma pessoa se disser possuidora, manter-se-á provisoriamente a que tiver a coisa, se não estiver manifesto que a obteve de alguma das outras por modo vicioso.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Efeitos da posse no Direito Civil, julgue o item a seguir. Quando mais de uma pessoa se disser possuidora, manter-se-á provisoriamente na posse aquela que tiver a coisa, salvo se estiver manifesto que a obteve de alguma das outras por modo vicioso. **Gabarito:** Certo. **Justificativa:** Havendo mais de um que se diga possuidor, mantém-se provisoriamente quem tem a coisa, salvo posse obtida de outro por modo vicioso manifesto.
 
@@ -2146,14 +2448,17 @@ Art. 1211. Quando mais de uma pessoa se disser possuidora, manter-se-á provisor
 
 **Art. 1214 · Lei 10.406**
 
-Art. 1214. O possuidor de boa-fé tem direito, enquanto ela durar, aos frutos percebidos.
-  - Parágrafo único. Os frutos pendentes ao tempo em que cessar a boa-fé devem ser restituídos, depois de deduzidas as despesas da produção e custeio; devem ser também restituídos os frutos colhidos com antecipação.
+**Art. 1214.** O possuidor de ==boa-fé== tem direito, enquanto ela durar, aos ==frutos percebidos==.
+
+Parágrafo único. Os frutos pendentes ao tempo em que cessar a ==boa-fé== devem ser restituídos, depois de deduzidas as despesas da produção e custeio; devem ser também restituídos os frutos colhidos com antecipação.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Efeitos da posse no Direito Civil, julgue o item a seguir. O possuidor de boa-fé tem direito aos frutos percebidos enquanto durar a boa-fé; cessada esta, os frutos pendentes e os colhidos com antecipação devem ser restituídos, depois de deduzidas as despesas da produção e custeio. **Gabarito:** Certo. **Justificativa:** O possuidor de boa-fé tem direito aos frutos percebidos enquanto durar a boa-fé; pendentes e antecipados após cessá-la são restituídos, deduzidas despesas.
 
 **Art. 1216 · Lei 10.406**
 
-Art. 1216. O possuidor de má-fé responde por todos os frutos colhidos e percebidos, bem como pelos que, por culpa sua, deixou de perceber, desde o momento em que se constituiu de má-fé; tem direito às despesas da produção e custeio.
+**Art. 1216.** O possuidor de ==má-fé== responde por todos os frutos colhidos e percebidos, bem como pelos que, por culpa sua, deixou de perceber, desde o momento em que se constituiu de ==má-fé==; tem direito às despesas da produção e custeio.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Efeitos da posse no Direito Civil, julgue o item a seguir. O possuidor de má-fé responde apenas pelos frutos efetivamente colhidos e percebidos desde que se constituiu de má-fé, não sendo responsabilizado pelos frutos que, por culpa sua, deixou de perceber, e não tem direito às despesas da produção e custeio. **Gabarito:** Errado. **Justificativa:** O possuidor de má-fé responde também pelos frutos que deixou de perceber por culpa sua, e não tem direito às despesas, o que se admite.
 
@@ -2205,8 +2510,10 @@ Detentor é quem se encontra em relação de dependência para com outro e conse
 
 **Art. 1198 · Lei 10.406**
 
-Art. 1198. Considera-se detentor aquele que, achando-se em relação de dependência para com outro, conserva a posse em nome deste e em cumprimento de ordens ou instruções suas.
-  - Parágrafo único. Aquele que começou a comportar-se do modo como prescreve este artigo, em relação ao bem e à outra pessoa, presume-se detentor, até que prove o contrário.
+**Art. 1198.** Considera-se ==detentor== aquele que, achando-se em ==relação de dependência== para com outro, conserva a posse ==em nome deste== e em cumprimento de ==ordens ou instruções== suas.
+
+Parágrafo único. Aquele que começou a comportar-se do modo como prescreve este artigo, em relação ao bem e à outra pessoa, presume-se ==detentor==, até que prove o contrário.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Posse e detenção no Direito Civil, julgue o item a seguir. Aquele que começou a comportar-se como detentor, em relação ao bem e à outra pessoa, presume-se detentor até que prove o contrário. **Gabarito:** Certo. **Justificativa:** Quem começou a comportar-se como detentor presume-se detentor até prova em contrário, em relação ao bem e à outra pessoa.
 
@@ -2216,7 +2523,8 @@ Art. 1198. Considera-se detentor aquele que, achando-se em relação de dependê
 
 **Art. 1199 · Lei 10.406**
 
-Art. 1199. Se duas ou mais pessoas possuírem coisa indivisa, poderá cada uma exercer sobre ela atos possessórios, contanto que não excluam os dos outros compossuidores.
+**Art. 1199.** Se duas ou mais pessoas possuírem ==coisa indivisa==, poderá cada uma exercer sobre ela ==atos possessórios==, contanto que não excluam os dos outros compossuidores.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Posse e detenção no Direito Civil, julgue o item a seguir. Se duas ou mais pessoas possuírem coisa indivisa, cada uma poderá exercer atos possessórios sobre ela, desde que não excluam os atos dos demais compossuidores. **Gabarito:** Certo. **Justificativa:** Na composse de coisa indivisa, cada compossuidor exerce atos possessórios, desde que não exclua os dos demais.
 
@@ -2279,8 +2587,10 @@ O direito de superfície permite ao proprietário conceder a outrem o direito de
 
 **Art. 1369 · Lei 10.406**
 
-Art. 1369. O proprietário pode conceder a outrem o direito de construir ou de plantar em seu terreno, por tempo determinado, mediante escritura pública devidamente registrada no Cartório de Registro de Imóveis.
-  - Parágrafo único. O direito de superfície não autoriza obra no subsolo, salvo se for inerente ao objeto da concessão.
+**Art. 1369.** O proprietário pode conceder a outrem o ==direito de construir== ou de plantar em seu terreno, por tempo determinado, mediante escritura pública devidamente registrada no Cartório de ==Registro de Imóveis==.
+
+Parágrafo único. O direito de ==superfície== não autoriza obra no subsolo, salvo se for inerente ao objeto da concessão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** O instituto de superfície é definido como - A) direito real de fruição, que recai sobre bens imóveis, por meio do qual o proprietário concede a outrem, por tempo determinado ou indeterminado, necessariamente de forma onerosa, o direito de construir ou plantar em seu terreno. - B) direito obrigacional de gozo, que recai sobre bens imóveis, por meio do qual o proprietário concede a outrem, necessariamente por tempo determinado e de forma gratuita, o direito de construir ou plantar em seu terreno. - C) direito real de gozo, que recai sobre bens imóveis, por meio do qual o proprietário concede a outrem, necessariamente por tempo indeterminado, gratuita ou onerosamente, o direito de construir ou plantar em seu terreno. - D) direito real de gozo ou fruição, que recai sobre bens imóveis, por meio do qual o proprietário concede a outrem, por tempo determinado ou indeterminado, gratuita ou oneros **Gabarito:** D. **Justificativa:** Superfície é direito real de gozo sobre imóvel em que o proprietário concede a outrem construir ou plantar, gratuita ou onerosamente, e não direito obrigacional.
 
@@ -2290,7 +2600,8 @@ Art. 1369. O proprietário pode conceder a outrem o direito de construir ou de p
 
 **Art. 1390 · Lei 10.406**
 
-Art. 1390. O usufruto pode recair em um ou mais bens, móveis ou imóveis, em um patrimônio inteiro, ou parte deste, abrangendo-lhe, no todo ou em parte, os frutos e utilidades.
+**Art. 1390.** O ==usufruto== pode recair em um ou mais bens, móveis ou imóveis, em um patrimônio inteiro, ou parte deste, abrangendo-lhe, no todo ou em parte, os frutos e utilidades.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Considerando as disposições do Código Civil acerca do uso e do usufruto, julgue o item que se segue. O uso e o usufruto são direitos equivalentes que o sujeito tem de utilizar-se de bens alheios para adquirir seu sustento e o de sua família, diferenciando-se pelo fato de o primeiro restringir-se a bens móveis e o segundo, a bens imóveis. **Gabarito:** Errado. **Justificativa:** Uso e usufruto recaem em bens móveis ou imóveis; diferem na extensão da fruição, e não pela natureza do bem.
 
@@ -2300,7 +2611,8 @@ Art. 1390. O usufruto pode recair em um ou mais bens, móveis ou imóveis, em um
 
 **Art. 1417 · Lei 10.406**
 
-Art. 1417. Mediante promessa de compra e venda, em que se não pactuou arrependimento, celebrada por instrumento público ou particular, e registrada no Cartório de Registro de Imóveis, adquire o promitente comprador direito real à aquisição do imóvel.
+**Art. 1417.** Mediante promessa de compra e venda, em que se não pactuou arrependimento, celebrada por instrumento público ou particular, e registrada no Cartório de ==Registro de Imóveis==, adquire o promitente comprador ==direito real== à aquisição do imóvel.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Acerca do direito de habitação e de propriedade e da hipoteca, julgue o item a seguir, com base no Código Civil e no entendimento do STJ. Embora a promessa de compra e venda de imóvel vincule as partes contratantes, a falta do seu registro no cartório de imóveis torna o contrato inoponível perante terceiros de boa-fé, de modo que a hipoteca realizada em data posterior à celebração da promessa de compra e venda não registrada terá prevalência em relação ao promissário comprador. **Gabarito:** Certo. **Justificativa:** Promessa de compra e venda não registrada é inoponível a terceiros de boa-fé; hipoteca posterior prevalece sobre o promissário comprador.
 
@@ -2308,8 +2620,10 @@ Art. 1417. Mediante promessa de compra e venda, em que se não pactuou arrependi
 
 **Art. 1475 · Lei 10.406**
 
-Art. 1475. É nula a cláusula que proíbe ao proprietário alienar imóvel hipotecado.
-  - Parágrafo único. Pode convencionar-se que vencerá o crédito hipotecário, se o imóvel for alienado.
+**Art. 1475.** É nula a cláusula que proíbe ao proprietário alienar imóvel hipotecado.
+
+Parágrafo único. Pode convencionar-se que vencerá o crédito hipotecário, se o imóvel for alienado.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** João é proprietário de um apartamento e, em decorrência de contrato firmado com uma instituição financeira, deu o imóvel em garantia hipotecária, momento em que foi realizado o respectivo registro no cartório competente. No contrato ficou estipulado que o credor poderia ficar com o imóvel se a dívida não fosse paga no vencimento, bem como que o devedor não poderia alienar o imóvel enquanto não quitasse a dívida, e, caso isso acontecesse, ocorreria vencimento antecipado do crédito hipotecário. Considerando a situação hipotética apresentada, assinale a opção correta. - A) É anulável a cláusula que proíbe o credor de ficar com o imóvel se a dívida não for paga no vencimento, e nulas a que proíbe o devedor de alienar o imóvel enquanto não quitar a dívida e a que autoriza o vencimento antecipado do crédito hipotecário em caso de alienação do imóvel dado em garantia. - B) São válidas as cláusu **Gabarito:** D. **Justificativa:** Pacto comissório e proibição de alienar o imóvel hipotecado são nulos; vencimento antecipado na alienação é válido, e não nulo.
 
@@ -2319,8 +2633,10 @@ Art. 1475. É nula a cláusula que proíbe ao proprietário alienar imóvel hipo
 
 **Art. 1492 · Lei 10.406**
 
-Art. 1492. As hipotecas serão registradas no cartório do lugar do imóvel, ou no de cada um deles, se o título se referir a mais de um.
-  - Parágrafo único. Compete aos interessados, exibido o título, requerer o registro da hipoteca.
+**Art. 1492.** As hipotecas serão registradas no cartório do lugar do imóvel, ou no de cada um deles, se o título se referir a mais de um.
+
+Parágrafo único. Compete aos interessados, exibido o título, requerer o registro da ==hipoteca==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Assinale a opção correta quanto à hipoteca convencional. - A) Trata-se de direito real desde sua convenção, com eficácia erga omnes, ainda que posteriormente registrada no cartório de registro de imóveis, obrigatoriamente naquele do local em que foi pactuada. - B) Registra-se no cartório de registro de imóveis do local do imóvel, ou no de cada um deles, se o título se referir a mais de um bem, sob pena de produzir efeitos como simples instituto contratual, com eficácia inter partes. - C) Trata-se de direito real desde sua convenção, com eficácia erga omnes ainda que apenas posteriormente registrada no cartório de registro de imóveis do local do imóvel, ou no de cada um deles, se o título se referir a mais de um bem. - D) Trata-se de direito real desde sua convenção, com eficácia erga omnes, sendo desnecessário o registro no cartório de registro de imóveis. - E) Registra-se obrigatoriamen **Gabarito:** B. **Justificativa:** Hipoteca convencional se registra no cartório do local do imóvel, ou de cada um; sem registro, só efeito inter partes, e não direito real desde a convenção.
 
@@ -2330,20 +2646,34 @@ Art. 1492. As hipotecas serão registradas no cartório do lugar do imóvel, ou 
 
 **Art. 1473 · Lei 10.406**
 
-Art. 1473. Podem ser objeto de hipoteca:
-  - I - os imóveis e os acessórios dos imóveis conjuntamente com eles;
-  - II - o domínio direto;
-  - III - o domínio útil;
-  - IV - as estradas de ferro;
-  - V - os recursos naturais a que se refere o art. 1.230, independentemente do solo onde se acham;
-  - VI - os navios;
-  - VII - as aeronaves.
-  - VIII - o direito de uso especial para fins de moradia;
-  - IX - o direito real de uso;
-  - X - a propriedade superficiária;
-  - XI - os direitos oriundos da imissão provisória na posse, quando concedida à União, aos Estados, ao Distrito Federal, aos Municípios ou às suas entidades delegadas e a respectiva cessão e promessa de cessão.
-  - § 1º A hipoteca dos navios e das aeronaves reger-se-á pelo disposto em lei especial.
-  - § 2º Os direitos de garantia instituídos nas hipóteses dos incisos IX e X do caput deste artigo ficam limitados à duração da concessão ou direito de superfície, caso tenham sido transferidos por período determinado.
+**Art. 1473.** Podem ser objeto de ==hipoteca==:
+
+I - os imóveis e os acessórios dos imóveis conjuntamente com eles;
+
+II - o domínio direto;
+
+III - o domínio útil;
+
+IV - as estradas de ferro;
+
+V - os recursos naturais a que se refere o art. 1.230, independentemente do solo onde se acham;
+
+VI - os navios;
+
+VII - as aeronaves.
+
+VIII - o direito de uso especial para fins de moradia;
+
+IX - o ==direito real== de uso;
+
+X - a propriedade superficiária;
+
+XI - os direitos oriundos da imissão provisória na posse, quando concedida à União, aos Estados, ao Distrito Federal, aos Municípios ou às suas entidades delegadas e a respectiva cessão e promessa de cessão.
+
+§ 1º A ==hipoteca== dos navios e das aeronaves reger-se-á pelo disposto em lei especial.
+
+§ 2º Os direitos de garantia instituídos nas hipóteses dos incisos IX e X do caput deste artigo ficam limitados à duração da concessão ou direito de ==superfície==, caso tenham sido transferidos por período determinado.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** A respeito da prescrição no direito civil, dos contratos, da hipoteca, da propriedade e do negócio jurídico, julgue o item subsequente. É vedado hipotecar direitos oriundos da imissão provisória na posse concedida ao município. **Gabarito:** Errado. **Justificativa:** Direitos oriundos da imissão provisória na posse concedida a ente público podem ser hipotecados, e não vedado.
 
@@ -2351,16 +2681,21 @@ Art. 1473. Podem ser objeto de hipoteca:
 
 **Art. 1371 · Lei 10.406**
 
-Art. 1371. O superficiário responderá pelos encargos e tributos que incidirem sobre o imóvel.
+**Art. 1371.** O superficiário responderá pelos encargos e tributos que incidirem sobre o imóvel.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Julgue o item a seguir, com base no Código Civil. Na concessão a terceiro do direito de superfície, o superficiário responde pelos encargos e tributos que incidem sobre o imóvel concedido. **Gabarito:** Certo. **Justificativa:** Superficiário responde pelos encargos e tributos que incidem sobre o imóvel concedido.
 
 **Art. 1385 · Lei 10.406**
 
-Art. 1385. Restringir-se-á o exercício da servidão às necessidades do prédio dominante, evitando-se, quanto possível, agravar o encargo ao prédio serviente.
-  - § 1º Constituída para certo fim, a servidão não se pode ampliar a outro.
-  - § 2º Nas servidões de trânsito, a de maior inclui a de menor ônus, e a menor exclui a mais onerosa.
-  - § 3º Se as necessidades da cultura, ou da indústria, do prédio dominante impuserem à servidão maior largueza, o dono do serviente é obrigado a sofrê-la; mas tem direito a ser indenizado pelo excesso.
+**Art. 1385.** Restringir-se-á o exercício da servidão às necessidades do prédio dominante, evitando-se, quanto possível, agravar o encargo ao prédio serviente.
+
+§ 1º Constituída para certo fim, a servidão não se pode ampliar a outro.
+
+§ 2º Nas servidões de trânsito, a de maior inclui a de menor ônus, e a menor exclui a mais onerosa.
+
+§ 3º Se as necessidades da cultura, ou da indústria, do prédio dominante impuserem à servidão maior largueza, o dono do serviente é obrigado a sofrê-la; mas tem direito a ser indenizado pelo excesso.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item seguinte, referentes a servidões, responsabilidade civil, posse, parcelamento do solo urbano e proteção de dados pessoais. Caso necessidades da indústria imponham ao prédio dominante servidão mais ampliada, o dono do prédio serviente será obrigado a sofrê-la. **Gabarito:** Certo. **Justificativa:** Se a indústria do prédio dominante exigir servidão maior, o dono do prédio serviente é obrigado a sofrer o alargamento.
 
@@ -2421,21 +2756,36 @@ O art. 1.225 enumera os direitos reais: propriedade, superfície, servidões, us
 
 **Art. 1225 · Lei 10.406**
 
-Art. 1225. São direitos reais:
-  - I - a propriedade;
-  - II - a superfície;
-  - III - as servidões;
-  - IV - o usufruto;
-  - V - o uso;
-  - VI - a habitação;
-  - VII - o direito do promitente comprador do imóvel;
-  - VIII - o penhor;
-  - IX - a hipoteca;
-  - X - a anticrese;
-  - XI - a concessão de uso especial para fins de moradia;
-  - XII - a concessão de direito real de uso;
-  - XIII - a laje;
-  - XIV - os direitos oriundos da imissão provisória na posse, quando concedida à União, aos Estados, ao Distrito Federal, aos Municípios ou às suas entidades delegadas e a respectiva cessão e promessa de cessão.
+**Art. 1225.** São direitos reais:
+
+I - a propriedade;
+
+II - a superfície;
+
+III - as servidões;
+
+IV - o usufruto;
+
+V - o uso;
+
+VI - a habitação;
+
+VII - o direito do promitente comprador do imóvel;
+
+VIII - o penhor;
+
+IX - a hipoteca;
+
+X - a anticrese;
+
+XI - a concessão de uso especial para fins de moradia;
+
+XII - a concessão de direito real de uso;
+
+XIII - a laje;
+
+XIV - os direitos oriundos da imissão provisória na posse, quando concedida à União, aos Estados, ao Distrito Federal, aos Municípios ou às suas entidades delegadas e a respectiva cessão e promessa de cessão.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Direitos reais, direitos pessoais no Direito Civil, julgue o item a seguir. Integram o rol legal de direitos reais a superfície, as servidões, o usufruto, o uso e a habitação, além da propriedade. **Gabarito:** Certo. **Justificativa:** O rol legal de direitos reais inclui superfície, servidões, usufruto, uso, habitação e propriedade, entre outros previstos em lei.
 
@@ -2443,7 +2793,8 @@ Art. 1225. São direitos reais:
 
 **Art. 233 · Lei 10.406**
 
-Art. 233. A obrigação de dar coisa certa abrange os acessórios dela embora não mencionados, salvo se o contrário resultar do título ou das circunstâncias do caso.
+**Art. 233.** A obrigação de dar ==coisa certa== abrange os acessórios dela embora não mencionados, salvo se o contrário resultar do título ou das circunstâncias do caso.
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** Com relação aos elementos constitutivos das obrigações, assinale a opção correta. - A) O elemento subjetivo das obrigações diz respeito à prestação obrigacional propriamente dita. - B) Para a obrigação ser válida no âmbito jurídico, basta que apenas um dos elementos constitutivos da obrigação esteja configurado. - C) Os elementos constitutivos das obrigações são formados unicamente pelos sujeitos que se vinculam a elas. - D) O objeto imediato da obrigação pode ser uma prestação positiva ou negativa; a prestação negativa tem como objeto uma obrigação de fazer. - E) O elemento imaterial diz respeito ao elo que sujeita o devedor a determinada prestação em favor do credor, criando-se o vínculo legal que une esses sujeitos. **Gabarito:** E. **Justificativa:** O elemento imaterial é o vínculo jurídico que sujeita o devedor à prestação em favor do credor, e não o objeto ou os sujeitos.
 
@@ -2453,7 +2804,8 @@ Art. 233. A obrigação de dar coisa certa abrange os acessórios dela embora n�
 
 **Art. 234 · Lei 10.406**
 
-Art. 234. Se, no caso do artigo antecedente, a coisa se perder, sem culpa do devedor, antes da tradição, ou pendente a condição suspensiva, fica resolvida a obrigação para ambas as partes; se a perda resultar de culpa do devedor, responderá este pelo equivalente e mais perdas e danos.
+**Art. 234.** Se, no caso do artigo antecedente, a coisa se perder, ==sem culpa== do ==devedor==, antes da tradição, ou pendente a condição suspensiva, fica resolvida a obrigação para ambas as partes; se a perda resultar de ==culpa do devedor==, responderá este pelo ==equivalente== e mais ==perdas e danos==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Direitos reais, direitos pessoais no Direito Civil, julgue o item a seguir. Se, na obrigação de dar coisa certa, a coisa se perder sem culpa do devedor antes da tradição, a obrigação ficará resolvida para ambas as partes. **Gabarito:** Certo. **Justificativa:** Perda da coisa certa sem culpa do devedor antes da tradição resolve a obrigação para ambas as partes, voltando as coisas ao estado anterior.
 
@@ -2461,7 +2813,8 @@ Art. 234. Se, no caso do artigo antecedente, a coisa se perder, sem culpa do dev
 
 **Art. 236 · Lei 10.406**
 
-Art. 236. Sendo culpado o devedor, poderá o credor exigir o equivalente, ou aceitar a coisa no estado em que se acha, com direito a reclamar, em um ou em outro caso, indenização das perdas e danos.
+**Art. 236.** Sendo culpado o ==devedor==, poderá o credor exigir o ==equivalente==, ou aceitar a coisa no estado em que se acha, com direito a reclamar, em um ou em outro caso, indenização das ==perdas e danos==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Direitos reais, direitos pessoais no Direito Civil, julgue o item a seguir. Se a coisa se deteriorar por culpa do devedor, o credor somente poderá aceitá-la no estado em que se encontra, com abatimento do preço, não lhe sendo permitido exigir o equivalente. **Gabarito:** Errado. **Justificativa:** Deterioração da coisa por culpa do devedor: o credor pode exigir o equivalente ou aceitar a coisa com abatimento, mais perdas e danos, e não somente aceitá-la no estado.
 
@@ -2469,7 +2822,8 @@ Art. 236. Sendo culpado o devedor, poderá o credor exigir o equivalente, ou ace
 
 **Art. 235 · Lei 10.406**
 
-Art. 235. Deteriorada a coisa, não sendo o devedor culpado, poderá o credor resolver a obrigação, ou aceitar a coisa, abatido de seu preço o valor que perdeu.
+**Art. 235.** Deteriorada a coisa, não sendo o ==devedor== culpado, poderá o credor resolver a obrigação, ou aceitar a coisa, abatido de seu preço o valor que perdeu.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Direitos reais, direitos pessoais no Direito Civil, julgue o item a seguir. Deteriorada a coisa devida sem culpa do devedor, o credor poderá resolver a obrigação ou aceitar a coisa, abatido de seu preço o valor que perdeu. **Gabarito:** Certo. **Justificativa:** Deterioração sem culpa do devedor: o credor escolhe entre resolver a obrigação ou aceitar a coisa com abatimento do preço.
 
@@ -2529,8 +2883,10 @@ Na obrigação de dar coisa certa, os acessórios são abrangidos ainda que não
 
 **Art. 249 · Lei 10.406**
 
-Art. 249. Se o fato puder ser executado por terceiro, será livre ao credor mandá-lo executar à custa do devedor, havendo recusa ou mora deste, sem prejuízo da indenização cabível.
-  - Parágrafo único. Em caso de urgência, pode o credor, independentemente de autorização judicial, executar ou mandar executar o fato, sendo depois ressarcido.
+**Art. 249.** Se o fato puder ser executado por terceiro, será livre ao credor mandá-lo executar à custa do ==devedor==, havendo recusa ou mora deste, sem prejuízo da indenização cabível.
+
+Parágrafo único. Em caso de ==urgência==, pode o credor, independentemente de autorização judicial, executar ou mandar executar o fato, sendo depois ressarcido.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** No que se refere às obrigações no Código Civil brasileiro, assinale a opção correta. - A) Nas obrigações alternativas, a escolha cabe ao devedor, se outra coisa não se estipulou, sendo-lhe permitido ainda obrigar o credor a receber parte em uma prestação e parte em outra. - B) Considera-se ocorrida a renúncia à solidariedade por meio da propositura de ação pelo credor contra um ou alguns dos devedores solidários. - C) Qualquer interessado na extinção da dívida pode pagá-la, desde que o credor a tanto não se oponha. - D) Na obrigação de dar coisa certa, após a celebração do negócio jurídico, eventuais frutos percebidos e pendentes pertencem ao credor. - E) Na obrigação de fazer, se o fato puder ser executado por terceiro, será livre ao credor mandá-lo executar à custa do devedor, havendo recusa ou mora deste, sem prejuízo da indenização cabível. **Gabarito:** E. **Justificativa:** Na obrigação de fazer, havendo recusa ou mora do devedor, o credor pode mandar executar por terceiro à custa do devedor, sem prejuízo de indenização; e não parte em cada prestação.
 
@@ -2540,11 +2896,16 @@ Art. 249. Se o fato puder ser executado por terceiro, será livre ao credor mand
 
 **Art. 252 · Lei 10.406**
 
-Art. 252. Nas obrigações alternativas, a escolha cabe ao devedor, se outra coisa não se estipulou.
-  - § 1º Não pode o devedor obrigar o credor a receber parte em uma prestação e parte em outra.
-  - § 2º Quando a obrigação for de prestações periódicas, a faculdade de opção poderá ser exercida em cada período.
-  - § 3º No caso de pluralidade de optantes, não havendo acordo unânime entre eles, decidirá o juiz, findo o prazo por este assinado para a deliberação.
-  - § 4º Se o título deferir a opção a terceiro, e este não quiser, ou não puder exercê-la, caberá ao juiz a escolha se não houver acordo entre as partes.
+**Art. 252.** Nas ==obrigações alternativas==, a escolha cabe ao ==devedor==, se outra coisa não se estipulou.
+
+§ 1º Não pode o ==devedor== obrigar o credor a receber parte em uma prestação e parte em outra.
+
+§ 2º Quando a obrigação for de prestações periódicas, a faculdade de opção poderá ser exercida em cada período.
+
+§ 3º No caso de pluralidade de optantes, não havendo acordo unânime entre eles, decidirá o juiz, findo o prazo por este assinado para a deliberação.
+
+§ 4º Se o título deferir a opção a terceiro, e este não quiser, ou não puder exercê-la, caberá ao juiz a escolha se não houver acordo entre as partes.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Em se tratando de obrigações alternativas, a escolha cabe ao - A) credor, podendo o devedor impor ao credor a execução parcial de cada prestação. - B) devedor, salvo estipulação em contrário, não podendo o devedor obrigar o credor a receber parte em uma prestação e parte em outra. - C) devedor em todos os casos. - D) devedor, salvo estipulação em contrário, podendo o devedor obrigar o credor a receber parte em uma prestação e parte em outra. - E) credor, salvo estipulação em contrário, não podendo o credor receber parte em uma prestação e parte em outra. **Gabarito:** B. **Justificativa:** Nas obrigações alternativas a escolha cabe ao devedor, salvo estipulação contrária, e ele não pode obrigar o credor a receber parte em cada prestação.
 
@@ -2554,7 +2915,8 @@ Art. 252. Nas obrigações alternativas, a escolha cabe ao devedor, se outra coi
 
 **Art. 256 · Lei 10.406**
 
-Art. 256. Se todas as prestações se tornarem impossíveis sem culpa do devedor, extinguir-se-á a obrigação.
+**Art. 256.** Se todas as prestações se tornarem ==impossíveis== sem culpa do ==devedor==, extinguir-se-á a obrigação.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Dois fazendeiros formalizaram um contrato em que um deles se obrigou a cumprir obrigações alternativas, cabendo a escolha ao credor. Nesse caso, se o devedor não puder cumprir qualquer das obrigações pactuadas por motivos alheios à sua vontade, o credor - A) poderá optar pelo cumprimento de uma obrigação diversa das pactuadas, desde que o valor seja equivalente a qualquer das obrigações contratadas, sem direito a indenização por perdas e danos. - B) não poderá reclamar o valor da obrigação. - C) poderá reclamar o valor de qualquer das duas obrigações, além de indenização por perdas e danos. - D) poderá exigir o cumprimento de uma obrigação diversa das pactuadas, desde que o valor seja equivalente ao da obrigação de maior valor objeto do contrato, além de indenização por perdas e danos. - E) poderá reclamar o valor da maior obrigação, sem direito a indenização por perdas e danos. **Gabarito:** B. **Justificativa:** Se ambas as prestações se tornam impossíveis sem culpa do devedor, a obrigação extingue-se e o credor não pode reclamar o valor; e não perdas e danos.
 
@@ -2564,8 +2926,10 @@ Art. 256. Se todas as prestações se tornarem impossíveis sem culpa do devedor
 
 **Art. 237 · Lei 10.406**
 
-Art. 237. Até a tradição pertence ao devedor a coisa, com os seus melhoramentos e acrescidos, pelos quais poderá exigir aumento no preço; se o credor não anuir, poderá o devedor resolver a obrigação.
-  - Parágrafo único. Os frutos percebidos são do devedor, cabendo ao credor os pendentes.
+**Art. 237.** Até a tradição pertence ao ==devedor== a coisa, com os seus melhoramentos e acrescidos, pelos quais poderá exigir aumento no preço; se o credor não anuir, poderá o ==devedor== resolver a obrigação.
+
+Parágrafo único. Os frutos percebidos são do ==devedor==, cabendo ao credor os pendentes.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** José, proprietário de uma vaca, vendeu-a a Joaquim. O contrato de compra e venda foi celebrado em 2023 e José deveria receber de Joaquim a quantia de R$ 3.000,00 no momento da entrega do semovente, convencionada para dois meses após a celebração do contrato. No intervalo de tempo entre a celebração do contrato e a entrega do semovente, para surpresa de Joaquim, a vaca pariu dois bezerros. Nessa situação hipotética, de acordo com o Código Civil, - A) o contrato será considerado nulo. - B) os bezerros pertencem a José. - C) deverá ser feito um sorteio para definir quem ficará com os bezerros. - D) os bezerros pertencem a Joaquim. - E) um bezerro pertence a José e o outro, a Joaquim. **Gabarito:** B. **Justificativa:** Até a tradição, a coisa e seus acrescidos pertencem ao devedor, logo os bezerros são de José, e não de Joaquim.
 
@@ -2575,7 +2939,8 @@ Art. 237. Até a tradição pertence ao devedor a coisa, com os seus melhorament
 
 **Art. 245 · Lei 10.406**
 
-Art. 245. Cientificado da escolha o credor, vigorará o disposto na Seção antecedente.
+**Art. 245.** Cientificado da escolha o credor, vigorará o disposto na Seção antecedente.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Acerca das obrigações e da responsabilidade civil, julgue o item a seguir. Depois de realizada a concentração e cientificado o devedor, a obrigação de dar coisa incerta torna-se certa. **Gabarito:** Certo. **Justificativa:** Feita a concentração e cientificada a outra parte, a obrigação de dar coisa incerta passa a ser de coisa certa.
 
@@ -2583,13 +2948,15 @@ Art. 245. Cientificado da escolha o credor, vigorará o disposto na Seção ante
 
 **Art. 233 · Lei 10.406**
 
-Art. 233. A obrigação de dar coisa certa abrange os acessórios dela embora não mencionados, salvo se o contrário resultar do título ou das circunstâncias do caso.
+**Art. 233.** A obrigação de dar ==coisa certa== abrange os acessórios dela embora não mencionados, salvo se o contrário resultar do título ou das circunstâncias do caso.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Tendo por base o que dispõem o Código Civil e o Estatuto da Criança e do Adolescente, julgue o item a seguir. A obrigação de dar coisa certa abrange os acessórios, desde que mencionados no instrumento contratual. **Gabarito:** Errado. **Justificativa:** A obrigação de dar coisa certa abrange os acessórios ainda que não mencionados, salvo se o contrário resultar do título ou das circunstâncias.
 
 **Art. 235 · Lei 10.406**
 
-Art. 235. Deteriorada a coisa, não sendo o devedor culpado, poderá o credor resolver a obrigação, ou aceitar a coisa, abatido de seu preço o valor que perdeu.
+**Art. 235.** Deteriorada a coisa, não sendo o ==devedor== culpado, poderá o credor resolver a obrigação, ou aceitar a coisa, abatido de seu preço o valor que perdeu.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Em relação ao direito das obrigações, julgue o item a seguir, à luz do Código Civil. Deteriorada a coisa, independentemente da culpa do devedor, o credor poderá aceitá-la ou resolver a obrigação, desde que abatido de seu preço o valor perdido. **Gabarito:** Errado. **Justificativa:** Se a coisa se deteriora sem culpa do devedor, o credor resolve ou aceita com abatimento; havendo culpa, o regime difere, e não independe da culpa.
 
@@ -2625,6 +2992,8 @@ Art. 235. Deteriorada a coisa, não sendo o devedor culpado, poderá o credor re
 
 🔴 **1º nível — cobrança alta** · 98 questões de prova real · ▲ 65 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Civil%7C%7C12.3%20Obriga%C3%A7%C3%B5es%20decorrentes%20de%20atos%20il%C3%ADcitos)
 
+**Teoria completa nas apostilas originais:** Anexo, p. 418
+
 **Palavras-chave:** responsabilidade civil · culpa · abuso de direito · ato ilícito · estado de necessidade · responsabilidade objetiva · indenização · lucros cessantes
 
 **Banca / ano / quantidade**
@@ -2635,26 +3004,34 @@ Art. 235. Deteriorada a coisa, não sendo o devedor culpado, poderá o credor re
 
 **Texto da lei**
 
-- Art. 927. · Lei 10.406 Aquele que, por ato ilícito (arts. 186 e 187), causar dano a outrem, fica obrigado a repará-lo.
-  - Parágrafo único. Haverá obrigação de reparar o dano, independentemente de culpa, nos casos especificados em lei, ou quando a atividade normalmente desenvolvida pelo autor do dano implicar, por sua natureza, risco para os direitos de outrem.
-- Art. 188. · Lei 10.406 Não constituem atos ilícitos:
+**Art. 927.** · Lei 10.406 Aquele que, por ==ato ilícito== (arts. 186 e 187), causar dano a outrem, fica obrigado a repará-lo.
+  - Parágrafo único. Haverá obrigação de reparar o dano, independentemente de ==culpa==, nos casos especificados em lei, ou quando a atividade normalmente desenvolvida pelo autor do dano implicar, por sua natureza, risco para os direitos de outrem.
+
+**Art. 188.** · Lei 10.406 Não constituem atos ilícitos:
   - I - os praticados em legítima defesa ou no exercício regular de um direito reconhecido;
   - II - a deterioração ou destruição da coisa alheia, ou a lesão a pessoa, a fim de remover perigo iminente.
   - Parágrafo único. No caso do inciso II, o ato será legítimo somente quando as circunstâncias o tornarem absolutamente necessário, não excedendo os limites do indispensável para a remoção do perigo.
-- Art. 935. · Lei 10.406 A responsabilidade civil é independente da criminal, não se podendo questionar mais sobre a existência do fato, ou sobre quem seja o seu autor, quando estas questões se acharem decididas no juízo criminal.
-- Art. 932. · Lei 10.406 São também responsáveis pela reparação civil:
+
+**Art. 935.** · Lei 10.406 A ==responsabilidade civil== é independente da criminal, não se podendo questionar mais sobre a existência do fato, ou sobre quem seja o seu autor, quando estas questões se acharem decididas no juízo criminal.
+
+**Art. 932.** · Lei 10.406 São também responsáveis pela reparação civil:
   - I - os pais, pelos filhos menores que estiverem sob sua autoridade e em sua companhia;
   - II - o tutor e o curador, pelos pupilos e curatelados, que se acharem nas mesmas condições;
   - III - o empregador ou comitente, por seus empregados, serviçais e prepostos, no exercício do trabalho que lhes competir, ou em razão dele;
   - IV - os donos de hotéis, hospedarias, casas ou estabelecimentos onde se albergue por dinheiro, mesmo para fins de educação, pelos seus hóspedes, moradores e educandos;
   - V - os que gratuitamente houverem participado nos produtos do crime, até a concorrente quantia.
-- Art. 187. · Lei 10.406 Também comete ato ilícito o titular de um direito que, ao exercê-lo, excede manifestamente os limites impostos pelo seu fim econômico ou social, pela boa-fé ou pelos bons costumes.
-- Art. 186. · Lei 10.406 Aquele que, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem, ainda que exclusivamente moral, comete ato ilícito.
-- Art. 928. · Lei 10.406 O incapaz responde pelos prejuízos que causar, se as pessoas por ele responsáveis não tiverem obrigação de fazê-lo ou não dispuserem de meios suficientes.
-  - Parágrafo único. A indenização prevista neste artigo, que deverá ser eqüitativa, não terá lugar se privar do necessário o incapaz ou as pessoas que dele dependem.
-- Art. 948. · Lei 10.406 No caso de homicídio, a indenização consiste, sem excluir outras reparações:
+
+**Art. 187.** · Lei 10.406 Também comete ==ato ilícito== o titular de um direito que, ao exercê-lo, excede manifestamente os limites impostos pelo seu fim econômico ou social, pela boa-fé ou pelos bons costumes.
+
+**Art. 186.** · Lei 10.406 Aquele que, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem, ainda que exclusivamente moral, comete ==ato ilícito==.
+
+**Art. 928.** · Lei 10.406 O incapaz responde pelos prejuízos que causar, se as pessoas por ele responsáveis não tiverem obrigação de fazê-lo ou não dispuserem de meios suficientes.
+  - Parágrafo único. A ==indenização== prevista neste artigo, que deverá ser eqüitativa, não terá lugar se privar do necessário o incapaz ou as pessoas que dele dependem.
+
+**Art. 948.** · Lei 10.406 No caso de homicídio, a ==indenização== consiste, sem excluir outras reparações:
   - I - no pagamento das despesas com o tratamento da vítima, seu funeral e o luto da família;
   - II - na prestação de alimentos às pessoas a quem o morto os devia, levando-se em conta a duração provável da vida da vítima.
+
 
 **O que a banca cobra**
 
@@ -2712,7 +3089,8 @@ A solidariedade não se presume: resulta da lei ou da vontade das partes (art. 2
 
 **Art. 411 · Lei 10.406**
 
-Art. 411. Quando se estipular a cláusula penal para o caso de mora, ou em segurança especial de outra cláusula determinada, terá o credor o arbítrio de exigir a satisfação da pena cominada, juntamente com o desempenho da obrigação principal.
+**Art. 411.** Quando se estipular a ==cláusula penal== para o caso de mora, ou em segurança especial de outra cláusula determinada, terá o credor o arbítrio de exigir a satisfação da pena cominada, juntamente com o desempenho da ==obrigação principal==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A cláusula penal moratória - A) não compensa o inadimplemento nem substitui o adimplemento, não interferindo na responsabilidade civil correlata. - B) substitui o adimplemento da obrigação principal e exonera o devedor de seu cumprimento. - C) tem por finalidade substituir a indenização por perdas e danos nos casos de inadimplemento absoluto. - D) exclui a responsabilidade civil do devedor, uma vez que fixa previamente o montante da indenização da prestação - E) não pode ser exigida juntamente com os lucros cessantes e funciona como prefixação das perdas e danos. **Gabarito:** A. **Justificativa:** A cláusula penal moratória não compensa o inadimplemento nem substitui o adimplemento, e não exclui a responsabilidade civil correlata.
 
@@ -2722,10 +3100,14 @@ Art. 411. Quando se estipular a cláusula penal para o caso de mora, ou em segur
 
 **Art. 406 · Lei 10.406**
 
-Art. 406. Quando não forem convencionados, ou quando o forem sem taxa estipulada, ou quando provierem de determinação da lei, os juros serão fixados de acordo com a taxa legal.
-  - § 1º A taxa legal corresponderá à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic), deduzido o índice de atualização monetária de que trata o parágrafo único do art. 389 deste Código.
-  - § 2º A metodologia de cálculo da taxa legal e sua forma de aplicação serão definidas pelo Conselho Monetário Nacional e divulgadas pelo Banco Central do Brasil.
-  - § 3º Caso a taxa legal apresente resultado negativo, este será considerado igual a 0 (zero) para efeito de cálculo dos juros no período de referência.
+**Art. 406.** Quando não forem convencionados, ou quando o forem sem taxa estipulada, ou quando provierem de determinação da lei, os juros serão fixados de acordo com a taxa legal.
+
+§ 1º A taxa legal corresponderá à taxa referencial do Sistema Especial de Liquidação e de Custódia (==Selic==), deduzido o índice de atualização monetária de que trata o parágrafo único do art. 389 deste Código.
+
+§ 2º A metodologia de cálculo da taxa legal e sua forma de aplicação serão definidas pelo Conselho Monetário Nacional e divulgadas pelo Banco Central do Brasil.
+
+§ 3º Caso a taxa legal apresente resultado negativo, este será considerado igual a 0 (zero) para efeito de cálculo dos juros no período de referência.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** De acordo com o previsto no Código Civil, em contrato de compra e venda sem previsão da taxa de juros a ser cobrada, - A) os juros serão fixados de acordo com a taxa legal, que não poderá sofrer dedução do índice de atualização monetária. - B) não poderão incidir juros. - C) incidirá a taxa legal de juros, correspondente a 1% ao mês. - D) os juros serão fixados de acordo com a taxa legal, que corresponde à taxa SELIC, deduzido o índice de atualização monetária convencionado entre as partes, ou previsto em lei específica, ou, na ausência de ambos, o IPCA. - E) incidirá a taxa legal de juros, que não poderá ultrapassar 2% ao mês. **Gabarito:** D. **Justificativa:** Sem previsão de juros, aplica-se a taxa legal, que é a SELIC deduzido o índice de atualização monetária, ou o IPCA na ausência de ambos; e não 1% ao mês.
 
@@ -2735,8 +3117,10 @@ Art. 406. Quando não forem convencionados, ou quando o forem sem taxa estipulad
 
 **Art. 275 · Lei 10.406**
 
-Art. 275. O credor tem direito a exigir e receber de um ou de alguns dos devedores, parcial ou totalmente, a dívida comum; se o pagamento tiver sido parcial, todos os demais devedores continuam obrigados solidariamente pelo resto.
-  - Parágrafo único. Não importará renúncia da solidariedade a propositura de ação pelo credor contra um ou alguns dos devedores.
+**Art. 275.** O credor tem direito a exigir e receber de um ou de alguns dos devedores, parcial ou totalmente, a dívida comum; se o pagamento tiver sido parcial, todos os demais devedores continuam obrigados solidariamente pelo resto.
+
+Parágrafo único. Não importará renúncia da ==solidariedade== a propositura de ação pelo credor contra um ou alguns dos devedores.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Em cada um do item a seguir, é apresentada uma situação hipotética seguida de uma assertiva a ser julgada. Julgue-os considerando a prescrição, os contratos em geral e o direito das obrigações. Vera e sua irmã, Flávia, assumiram obrigação solidária e, transcorrido o prazo para o seu cumprimento, Vera cumpriu o equivalente a 50% da obrigação. Nesse caso, a responsabilidade pelo cumprimento da parte remanescente deve recair exclusivamente sobre Flávia. **Gabarito:** Errado. **Justificativa:** Na solidariedade passiva, o pagamento parcial por um devedor não o exonera do restante; o credor pode cobrar o saldo de qualquer devedor, e não só de Flávia.
 
@@ -2746,7 +3130,8 @@ Art. 275. O credor tem direito a exigir e receber de um ou de alguns dos devedor
 
 **Art. 475 · Lei 10.406**
 
-Art. 475. A parte lesada pelo inadimplemento pode pedir a resolução do contrato, se não preferir exigir-lhe o cumprimento, cabendo, em qualquer dos casos, indenização por perdas e danos.
+**Art. 475.** A parte lesada pelo inadimplemento pode pedir a resolução do contrato, se não preferir exigir-lhe o cumprimento, cabendo, em qualquer dos casos, indenização por ==perdas e danos==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Conforme as disposições do Código Civil e o entendimento do STJ, em se tratando de inadimplemento absoluto, é cabível a - A) exigência do equivalente pecuniário da prestação ou a resolução da relação contratual; no cumprimento pelo equivalente, o vínculo negocial é mantido e o credor, para receber o valor correspondente à prestação inadimplida, deverá cumprir a sua contraprestação. - B) exigência do cumprimento específico da prestação ou a resolução da relação contratual, cabendo ao credor escolher apenas uma das duas medidas, ainda que a prestação tenha perdido sua utilidade. - C) exigência do cumprimento específico da prestação ou do equivalente pecuniário, ficando afastada a resolução da relação contratual quando a prestação puder ser convertida em perdas e danos. - D) resolução da relação contratual, vedada a exigência do equivalente pecuniário da prestação, extinguindo-se, na resolu **Gabarito:** A. **Justificativa:** No inadimplemento absoluto o credor pode exigir o equivalente pecuniário ou resolver o contrato; no cumprimento pelo equivalente o vínculo se mantém e e não extingue.
 
@@ -2756,7 +3141,8 @@ Art. 475. A parte lesada pelo inadimplemento pode pedir a resolução do contrat
 
 **Art. 265 · Lei 10.406**
 
-Art. 265. A solidariedade não se presume; resulta da lei ou da vontade das partes.
+**Art. 265.** A ==solidariedade== não se presume; resulta da lei ou da vontade das partes.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Segundo o Código Civil, a solidariedade de natureza obrigacional relacionada à responsabilidade civil contratual - A) decorre automaticamente da existência de obrigação contratual com mais de um sujeito passivo. - B) apenas pode resultar da lei. - C) resulta da lei ou da vontade das partes. - D) apenas pode resultar da vontade das partes. - E) pode ser presumida quando houver pluralidade de devedores. **Gabarito:** C. **Justificativa:** A solidariedade resulta da lei ou da vontade das partes, não se presumindo; e não só da lei.
 
@@ -2766,7 +3152,8 @@ Art. 265. A solidariedade não se presume; resulta da lei ou da vontade das part
 
 **Art. 276 · Lei 10.406**
 
-Art. 276. Se um dos devedores solidários falecer deixando herdeiros, nenhum destes será obrigado a pagar senão a quota que corresponder ao seu quinhão hereditário, salvo se a obrigação for indivisível; mas todos reunidos serão considerados como um devedor solidário em relação aos demais devedores.
+**Art. 276.** Se um dos ==devedores solidários== falecer deixando herdeiros, nenhum destes será obrigado a pagar senão a quota que corresponder ao seu quinhão hereditário, salvo se a obrigação for indivisível; mas todos reunidos serão considerados como um devedor solidário em relação aos demais devedores.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Manuela, devedora solidária com Vítor em uma obrigação, faleceu, tendo deixado dois herdeiros. A partir dessa situação hipotética, assinale a opção correta. - A) Com o falecimento de Manuela, a solidariedade é automaticamente extinta, para todos os efeitos. - B) Se, antes do falecimento de Manuela, o credor tivesse ingressado com ação judicial apenas contra Vítor, considerar- se-ia extinta a solidariedade por renúncia tácita do credor. - C) O credor somente poderá renunciar à solidariedade se o fizer para todos os devedores. - D) Nenhum dos herdeiros de Manuela será obrigado a pagar senão a quota que corresponder ao seu quinhão hereditário, salvo se a obrigação for indivisível. - E) Se Vítor obtiver a remissão parcial da dívida, os herdeiros de Manuela aproveitarão a benesse. **Gabarito:** D. **Justificativa:** Falecido devedor solidário, nenhum herdeiro paga além da quota do quinhão hereditário, salvo obrigação indivisível; e não extinção da solidariedade.
 
@@ -2776,7 +3163,8 @@ Art. 276. Se um dos devedores solidários falecer deixando herdeiros, nenhum des
 
 **Art. 274 · Lei 10.406**
 
-Art. 274. O julgamento contrário a um dos credores solidários não atinge os demais, mas o julgamento favorável aproveita-lhes, sem prejuízo de exceção pessoal que o devedor tenha direito de invocar em relação a qualquer deles.
+**Art. 274.** O julgamento contrário a um dos credores solidários não atinge os demais, mas o julgamento favorável aproveita-lhes, sem prejuízo de exceção pessoal que o devedor tenha direito de invocar em relação a qualquer deles.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item a seguir, relativo a pessoa natural e jurídica, decadência, simulação e direito das obrigações no direito civil. Suponha que Mariana e Juliana sejam credoras solidárias de Fernanda e que, em determinada ação judicial movida apenas por Juliana contra Fernanda, para cobrança do referido crédito pecuniário, tenha sido prolatada sentença de improcedência. Nessa situação hipotética, mesmo não tendo participado do processo, Mariana também é atingida pelo julgamento desfavorável a Juliana. **Gabarito:** Errado. **Justificativa:** O julgamento contrário a um credor solidário não atinge os demais credores, que só se beneficiam da decisão favorável, e não são atingidos pela sentença desfavorável.
 
@@ -2786,7 +3174,8 @@ Art. 274. O julgamento contrário a um dos credores solidários não atinge os d
 
 **Art. 402 · Lei 10.406**
 
-Art. 402. Salvo as exceções expressamente previstas em lei, as perdas e danos devidas ao credor abrangem, além do que ele efetivamente perdeu, o que razoavelmente deixou de lucrar.
+**Art. 402.** Salvo as exceções expressamente previstas em lei, as ==perdas e danos== devidas ao credor abrangem, além do que ele efetivamente perdeu, o que razoavelmente deixou de lucrar.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Segundo o disposto no Código Civil e o entendimento do STJ, havendo conversão da obrigação de fazer em perdas e danos, pela impossibilidade de seu cumprimento, a indenização deve abranger - A) o valor em moeda correspondente à obrigação, além dos demais prejuízos decorrentes do inadimplemento, como os ganhos que razoavelmente o credor teria auferido se a obrigação tivesse sido cumprida no tempo e modo ajustados. - B) os prejuízos decorrentes do inadimplemento, sem inclusão do valor correspondente à obrigação de fazer, em virtude da impossibilidade de cumprimento da prestação originária. - C) o valor em moeda correspondente à obrigação e os prejuízos efetivamente suportados pelo credor, ficando os ganhos frustrados condicionados à existência de previsão contratual expressa. - D) o valor em moeda correspondente à obrigação inadimplida, ficando os demais prejuízos decorrentes do inadimpleme **Gabarito:** A. **Justificativa:** Na conversão em perdas e danos, a indenização abrange o valor da obrigação mais os demais prejuízos, incluindo lucros cessantes, e não só os prejuízos.
 
@@ -2850,8 +3239,10 @@ Na cessão de crédito, abrangem-se, salvo disposição em contrário, todos os 
 
 **Art. 299 · Lei 10.406**
 
-Art. 299. É facultado a terceiro assumir a obrigação do devedor, com o consentimento expresso do credor, ficando exonerado o devedor primitivo, salvo se aquele, ao tempo da assunção, era insolvente e o credor o ignorava.
-  - Parágrafo único. Qualquer das partes pode assinar prazo ao credor para que consinta na assunção da dívida, interpretando-se o seu silêncio como recusa.
+**Art. 299.** É facultado a terceiro assumir a obrigação do devedor, com o ==consentimento expresso do credor==, ficando exonerado o devedor primitivo, salvo se aquele, ao tempo da assunção, era insolvente e o credor o ignorava.
+
+Parágrafo único. Qualquer das partes pode assinar prazo ao credor para que consinta na assunção da dívida, interpretando-se o seu silêncio como recusa.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Gustavo deve oitenta mil reais a Luiz e é credor de Roberto, que deve a Gustavo a quantia de cem mil reais. Gustavo e Roberto pretendem formalizar um contrato segundo o qual Roberto pague, à vista, a Gustavo a quantia de vinte mil reais e assuma a obrigação de pagar a dívida que Gustavo tem para com Luiz. Em relação a essa situação hipotética, é correto afirmar que - A) é juridicamente admissível a assunção da dívida, seja por instrumento público ou particular, independentemente da anuência de Luiz. - B) é juridicamente admissível a assunção da dívida, desde que seja realizada por instrumento público, independentemente da anuência de Luiz. - C) é juridicamente admissível a assunção da dívida, desde que seja realizada por instrumento particular subscrito por Gustavo, por Roberto e por duas testemunhas, independentemente da anuência de Luiz. - D) é juridicamente admissível a assunção da dí **Gabarito:** D. **Justificativa:** Assunção de dívida exige consentimento expresso do credor, e não dispensa de sua anuência; a forma do instrumento é livre.
 
@@ -2861,19 +3252,22 @@ Art. 299. É facultado a terceiro assumir a obrigação do devedor, com o consen
 
 **Art. 291 · Lei 10.406**
 
-Art. 291. Ocorrendo várias cessões do mesmo crédito, prevalece a que se completar com a tradição do título do crédito cedido.
+**Art. 291.** Ocorrendo várias ==cessões== do ==mesmo crédito==, prevalece a que se completar com a ==tradição do título== do crédito cedido.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item subsequente, no que se refere às disposições obrigacionais e suas implicações. Quando houver múltiplas cessões relativas a um mesmo crédito, prevalecerá aquela em que ocorrer a tradição do título cedido. **Gabarito:** Certo. **Justificativa:** Em cessões sucessivas do mesmo crédito, prevalece a que se completar com a tradição do título cedido.
 
 **Art. 288 · Lei 10.406**
 
-Art. 288. É ineficaz, em relação a terceiros, a transmissão de um crédito, se não celebrar-se mediante instrumento público, ou instrumento particular revestido das solenidades do § 1º do art. 654.
+**Art. 288.** É ineficaz, em relação a ==terceiros==, a transmissão de um crédito, se não celebrar-se mediante instrumento público, ou instrumento particular revestido das solenidades do § 1º do art. 654.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Acerca da eficácia do instrumento de cessão de direitos ou de crédito perante terceiros, é correto afirmar, à luz da jurisprudência do STJ, que o instrumento de cessão de direitos ou de crédito - A) pode ser oponível a terceiros mesmo sem registro, desde que haja prova inequívoca da tradição do crédito e boa-fé do cessionário. - B) dispensa o registro em cartório, sendo suficiente a notificação do devedor para que produza efeitos perante terceiros. - C) terá eficácia perante terceiros se registrado no registro público competente. - D) só produz efeitos após a anuência expressa do devedor, não bastando a simples notificação. - E) depende de averbação junto ao título original, sob pena de nulidade absoluta, ainda que o cessionário tenha notificado o devedor. **Gabarito:** C. **Justificativa:** A cessão de crédito produz eficácia perante terceiros se o instrumento for registrado no registro público; e não só notificação.
 
 **Art. 189 · Lei 10.406**
 
-Art. 189. Violado o direito, nasce para o titular a pretensão, a qual se extingue, pela prescrição, nos prazos a que aludem os arts. 205 e 206.
+**Art. 189.** Violado o direito, nasce para o titular a pretensão, a qual se extingue, pela prescrição, nos prazos a que aludem os arts. 205 e 206.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** João propôs ação declaratória de inexigibilidade de débito, já prescrito, contra Beta Recuperação de Créditos Ltda., sob a alegação de que a dívida existente com a requerida fora adimplida por meio de cessão de crédito, não tendo havido, contudo, anuência de sua parte, o que ensejaria a invalidade do ato de cessão. Argumentou também que, mesmo prescrito, o débito continuava sendo cobrado extrajudicialmente pela requerida, mediante mensagens enviadas. Considerando a situação hipotética apresentada, o disposto no Código Civil e o entendimento jurisprudencial do STJ, assinale a opção correta. - A) Em decorrência da prescrição, houve a perda do direito de Beta Recuperação de Créditos Ltda. - B) É ineficaz, em relação a terceiros, a transmissão de crédito se esta não for celebrada mediante instrumento público, sendo vedada a transmissão do crédito via instrumento particular. - C) A perda da p **Gabarito:** C. **Justificativa:** A prescrição atinge a pretensão e não o direito; a cobrança extrajudicial de dívida prescrita, sem abuso, permanece possível, e não vedada; a cessão de crédito dispensa anuência do devedor.
 
@@ -2881,13 +3275,15 @@ Art. 189. Violado o direito, nasce para o titular a pretensão, a qual se exting
 
 **Art. 290 · Lei 10.406**
 
-Art. 290. A cessão do crédito não tem eficácia em relação ao devedor, senão quando a este notificada; mas por notificado se tem o devedor que, em escrito público ou particular, se declarou ciente da cessão feita.
+**Art. 290.** A cessão do crédito não tem eficácia em relação ao devedor, senão quando a este notificada; mas por notificado se tem o devedor que, em escrito público ou particular, se declarou ciente da cessão feita.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Situação I: Caio cedeu seu crédito a João, cujo devedor da obrigação é Paulo. Situação II: Maria assumiu a dívida de Ana, cuja credora é Marina. Acerca dessas situações hipotéticas, julgue o seguinte item à luz dos preceitos legais pertinentes à transmissão de obrigações. Na situação I, é requisito de validade do negócio jurídico de cessão de crédito o consentimento de Paulo. **Gabarito:** Errado. **Justificativa:** Cessão de crédito vale independentemente de consentimento do devedor; basta anuência de Paulo não ser exigida, sendo necessária apenas a notificação dele para a cessão lhe ser eficaz.
 
 **Art. 287 · Lei 10.406**
 
-Art. 287. Salvo disposição em contrário, na cessão de um crédito abrangem-se todos os seus acessórios.
+**Art. 287.** Salvo disposição em contrário, na cessão de um crédito abrangem-se todos os seus acessórios.
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** Acerca da transmissão das obrigações, prevista no Código Civil Brasileiro, assinale a opção correta. - A) A cessão de contrato, também chamada cessão de posição contratual, é vedada no direito brasileiro, mesmo se ambos os contratantes estiverem de acordo com a cessão. - B) Salvo disposição em contrário, na cessão de um crédito abrangem-se todos os seus acessórios. - C) Na cessão de crédito, salvo estipulação em contrário, o cedente responde pela solvência do devedor. - D) Na cessão de crédito pro solvendo, o cedente responde apenas pela existência e validade do crédito cedido. - E) Na assunção de dívida, o novo devedor pode opor ao credor todas as exceções pessoais que competiam ao devedor primitivo. **Gabarito:** B. **Justificativa:** Na cessão de crédito, abrangem-se, salvo disposição em contrário, todos os acessórios do crédito, e não a responsabilidade do cedente pela solvência.
 
@@ -2952,7 +3348,8 @@ O adimplemento extingue a obrigação pelo pagamento, que pode ser feito pelo de
 
 **Art. 309 · Lei 10.406**
 
-Art. 309. O pagamento feito de boa-fé ao credor putativo é válido, ainda provado depois que não era credor.
+**Art. 309.** O pagamento feito de boa-fé ao ==credor putativo== é válido, ainda provado depois que não era ==credor==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Acerca da invalidade do negócio jurídico, da prescrição, da decadência, dos atos ilícitos e do adimplemento das obrigações, julgue o item seguinte. O pagamento feito de boa-fé ao credor putativo é válido, ainda que depois se prove que ele não era credor; por outro lado, se o pagador, ao realizar pagamento ao credor putativo, agir com negligência, a consequência será realizar o pagamento duas vezes: uma ao credor putativo, e outra ao credor verdadeiro. **Gabarito:** Certo. **Justificativa:** Pagamento ao credor putativo feito de boa-fé é válido; com negligência do pagador, não vale contra o credor verdadeiro e ele paga duas vezes.
 
@@ -2962,7 +3359,8 @@ Art. 309. O pagamento feito de boa-fé ao credor putativo é válido, ainda prov
 
 **Art. 356 · Lei 10.406**
 
-Art. 356. O credor pode consentir em receber prestação diversa da que lhe é devida.
+**Art. 356.** O ==credor== pode consentir em receber ==prestação diversa== da que lhe é devida.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Em razão de contrato, Marco se obrigou a pagar a Fábio dez mil reais. No entanto, Marco não pôde cumprir a obrigação pactuada, e Fábio aceitou o cumprimento na forma de prestação de serviços. Nesse caso hipotético, configurou-se a - A) compensação. - B) sub-rogação convencional. - C) novação objetiva. - D) transação. - E) dação em pagamento. **Gabarito:** E. **Justificativa:** Credor aceita prestação diversa (serviços) no lugar do dinheiro: dação em pagamento, e não novação objetiva.
 
@@ -2972,7 +3370,8 @@ Art. 356. O credor pode consentir em receber prestação diversa da que lhe é d
 
 **Art. 306 · Lei 10.406**
 
-Art. 306. O pagamento feito por terceiro, com desconhecimento ou oposição do devedor, não obriga a reembolsar aquele que pagou, se o devedor tinha meios para ilidir a ação.
+**Art. 306.** O pagamento feito por terceiro, com desconhecimento ou oposição do devedor, não obriga a reembolsar aquele que pagou, se o devedor tinha meios para ilidir a ação.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Pedro tomou conhecimento de que seu desafeto Gustavo tinha uma dívida no valor de R$ 50 mil com Francisco. Antes do vencimento da dívida, Pedro pagou-a em seu próprio nome, sem o conhecimento de Gustavo. Nesse caso hipotético, Pedro - A) não poderá exigir de Gustavo o reembolso do valor pago a Francisco se aquele comprovar que tinha meios para ilidir a ação de pagamento. - B) tem direito de exigir de Gustavo o reembolso do valor pago a Francisco, antes mesmo do vencimento da obrigação, ainda que Gustavo comprove que tinha meios para ilidir a ação de pagamento. - C) tem direito de exigir de Gustavo o reembolso do valor pago a Francisco, somente após o seu vencimento, ainda que Gustavo comprove que tinha meios para ilidir a ação de pagamento. - D) fica sub-rogado nos direitos de Francisco e poderá exigir o pagamento do valor pago a este, antes mesmo do vencimento da obrigação. - E) fica su **Gabarito:** A. **Justificativa:** Terceiro não interessado que paga em nome próprio tem reembolso, mas não o recebe se o devedor tinha meios para ilidir a ação, e não sempre.
 
@@ -2982,9 +3381,12 @@ Art. 306. O pagamento feito por terceiro, com desconhecimento ou oposição do d
 
 **Art. 347 · Lei 10.406**
 
-Art. 347. A sub-rogação é convencional:
-  - I - quando o credor recebe o pagamento de terceiro e expressamente lhe transfere todos os seus direitos;
-  - II - quando terceira pessoa empresta ao devedor a quantia precisa para solver a dívida, sob a condição expressa de ficar o mutuante sub-rogado nos direitos do credor satisfeito.
+**Art. 347.** A ==sub-rogação== é convencional:
+
+I - quando o ==credor== recebe o pagamento de terceiro e expressamente lhe transfere todos os seus direitos;
+
+II - quando terceira pessoa empresta ao devedor a quantia precisa para solver a dívida, sob a condição expressa de ficar o mutuante sub-rogado nos direitos do ==credor== satisfeito.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Julgue o item subsequente com base no disposto na LINDB e com base no que dispõe o Código Civil a respeito do domicílio, da prescrição, das obrigações e da posse. O terceiro desinteressado que cumpre a obrigação pode ficar sub-rogado nos direitos do credor, desde que este expressamente os transfira àquele. **Gabarito:** Certo. **Justificativa:** O terceiro não interessado que paga pode se sub-rogar quando o credor expressamente lhe transfere os direitos, na sub-rogação convencional.
 
@@ -2994,7 +3396,8 @@ Art. 347. A sub-rogação é convencional:
 
 **Art. 352 · Lei 10.406**
 
-Art. 352. A pessoa obrigada por dois ou mais débitos da mesma natureza, a um só credor, tem o direito de indicar a qual deles oferece pagamento, se todos forem líquidos e vencidos.
+**Art. 352.** A pessoa obrigada por dois ou mais débitos da mesma natureza, a um só ==credor==, tem o direito de indicar a qual deles oferece pagamento, se todos forem líquidos e vencidos.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Bruno, pessoa obrigada a pagar dois débitos (A e B) da mesma natureza, líquidos e vencidos, ao credor Fábio, efetuou apenas um pagamento, indicando que este se referia ao débito B. Nessa situação hipotética, nos termos do Código Civil, houve - A) novação objetiva. - B) confusão. - C) compensação. - D) imputação do pagamento. - E) sub-rogação do pagamento. **Gabarito:** D. **Justificativa:** Devedor de várias dívidas líquidas, vencidas e da mesma natureza que indica qual quita faz imputação do pagamento, e não compensação.
 
@@ -3004,7 +3407,8 @@ Art. 352. A pessoa obrigada por dois ou mais débitos da mesma natureza, a um s�
 
 **Art. 413 · Lei 10.406**
 
-Art. 413. A penalidade deve ser reduzida eqüitativamente pelo juiz se a obrigação principal tiver sido cumprida em parte, ou se o montante da penalidade for manifestamente excessivo, tendo-se em vista a natureza e a finalidade do negócio.
+**Art. 413.** A penalidade deve ser reduzida eqüitativamente pelo juiz se a obrigação principal tiver sido cumprida em parte, ou se o montante da penalidade for manifestamente excessivo, tendo-se em vista a natureza e a finalidade do negócio.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Quanto a prescrição e decadência, contratos, obrigações e responsabilidade civil, julgue o item a seguir, de acordo com o Código Civil e o entendimento do STJ. A redução da cláusula penal é, no adimplemento parcial, realizada por avaliação equitativa do juiz, que adota como critério valorativo para a redução o grau de culpa do devedor independentemente de sua situação econômica. **Gabarito:** Errado. **Justificativa:** Redução da cláusula penal por equidade considera a proporção do cumprimento e a natureza e finalidade do negócio, e não o grau de culpa do devedor.
 
@@ -3012,7 +3416,8 @@ Art. 413. A penalidade deve ser reduzida eqüitativamente pelo juiz se a obriga�
 
 **Art. 313 · Lei 10.406**
 
-Art. 313. O credor não é obrigado a receber prestação diversa da que lhe é devida, ainda que mais valiosa.
+**Art. 313.** O ==credor== não é obrigado a receber ==prestação diversa== da que lhe é devida, ainda que mais valiosa.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Paulo vendeu por R$ 120.000 um veículo de sua propriedade a Clara, que se comprometeu a pagar o preço no prazo de seis meses após firmado o contrato. Cinco meses depois de decorrido o referido prazo, Clara procurou Paulo e lhe ofereceu em pagamento um veículo avaliado em R$ 145.000. Nessa situação hipotética, Paulo - A) poderá recusar a oferta de Clara, já que a legislação civil em vigor assegura a ele o direito de recusar prestação diversa da que lhe é devida. - B) não poderá recusar a oferta de Clara, já que a legislação civil em vigor admite a dação em pagamento como instrumento de quitação de dívida. - C) poderá recusar a oferta de Clara, salvo se esta renunciar expressamente o valor excedente à obrigação, caso em que a recusa passa a ser ilegítima. - D) poderá recusar a oferta de Clara exclusivamente em decorrência do fato de a proposta ter ocorrido cinco meses após o prazo do venci **Gabarito:** A. **Justificativa:** O credor não é obrigado a receber prestação diversa da devida, ainda que mais valiosa, e não obrigado a aceitar dação.
 
@@ -3020,7 +3425,8 @@ Art. 313. O credor não é obrigado a receber prestação diversa da que lhe é 
 
 **Art. 330 · Lei 10.406**
 
-Art. 330. O pagamento reiteradamente feito em outro local faz presumir renúncia do credor relativamente ao previsto no contrato.
+**Art. 330.** O pagamento reiteradamente feito em outro local faz presumir renúncia do ==credor== relativamente ao previsto no contrato.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Raimundo, residente e domiciliado em Caicó – RN, realizou contrato de compra e venda de um boi, no qual se comprometia a pagar a Baltazar, residente e domiciliado em Pau dos Ferros – RN, o valor de R$ 2.000,00, em vinte e quatro parcelas mensais. Inicialmente, foi acordado entre as partes que o pagamento seria efetuado no domicílio do devedor, ou seja, Caicó – RN. Contudo, Raimundo, que constantemente viajava a Pau dos Ferros – RN, passou a efetuar o pagamento no domicílio do credor. Após o pagamento da vigésima parcela, Raimundo decidiu voltar a pagar o valor em Caicó – RN, o que não foi aceito por Baltazar. Acerca da situação hipotética apresentada, assinale a opção correta com base no Código Civil e no entendimento doutrinário sobre o tema. - A) Na hipótese de Baltazar ser sujeito vulnerável nessa relação jurídica, ele possuiria o direito de escolher o lugar do pagamento. - B) Em rela **Gabarito:** E. **Justificativa:** Baltazar tem razão por força da supressio: o exercício reiterado em local diverso fez perder o direito de exigir o lugar originário, e não mitigação do prejuízo.
 
@@ -3076,8 +3482,10 @@ A liberdade contratual é exercida nos limites da função social do contrato (a
 
 **Art. 421 · Lei 10.406**
 
-Art. 421. A liberdade contratual será exercida nos limites da função social do contrato.
-  - Parágrafo único. Nas relações contratuais privadas, prevalecerão o princípio da intervenção mínima e a excepcionalidade da revisão contratual.
+**Art. 421.** A ==liberdade contratual== será exercida nos limites da ==função social== do contrato.
+
+Parágrafo único. Nas relações contratuais privadas, prevalecerão o princípio da intervenção mínima e a excepcionalidade da revisão contratual.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** A respeito da disciplina alusiva aos contratos, julgue o item a seguir. A liberdade contratual é condicionada pela função social do contrato. **Gabarito:** Certo. **Justificativa:** A função social do contrato limita a liberdade de contratar, que será exercida nos limites dela.
 
@@ -3085,31 +3493,36 @@ Art. 421. A liberdade contratual será exercida nos limites da função social d
 
 **Art. 422 · Lei 10.406**
 
-Art. 422. Os contratantes são obrigados a guardar, assim na conclusão do contrato, como em sua execução, os princípios de probidade e boa-fé.
+**Art. 422.** Os contratantes são obrigados a guardar, assim na conclusão do contrato, como em sua execução, os princípios de probidade e boa-fé.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Conceito no Direito Civil, julgue o item a seguir. Os contratantes devem observar os princípios de probidade e boa-fé apenas na execução do contrato, não sendo exigível tal conduta na fase de conclusão. **Gabarito:** Errado. **Justificativa:** Probidade e boa-fé são exigidas na conclusão e na execução do contrato, e não apenas na execução.
 
 **Art. 423 · Lei 10.406**
 
-Art. 423. Quando houver no contrato de adesão cláusulas ambíguas ou contraditórias, dever-se-á adotar a interpretação mais favorável ao aderente.
+**Art. 423.** Quando houver no contrato de adesão cláusulas ambíguas ou contraditórias, dever-se-á adotar a interpretação mais favorável ao ==aderente==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Conceito no Direito Civil, julgue o item a seguir. Havendo cláusulas ambíguas ou contraditórias em contrato de adesão, deve-se adotar a interpretação mais favorável ao aderente. **Gabarito:** Certo. **Justificativa:** Cláusulas ambíguas ou contraditórias no contrato de adesão são interpretadas de modo mais favorável ao aderente.
 
 **Art. 424 · Lei 10.406**
 
-Art. 424. Nos contratos de adesão, são nulas as cláusulas que estipulem a renúncia antecipada do aderente a direito resultante da natureza do negócio.
+**Art. 424.** Nos contratos de adesão, são nulas as cláusulas que estipulem a renúncia antecipada do ==aderente== a direito resultante da natureza do negócio.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Conceito no Direito Civil, julgue o item a seguir. Nos contratos de adesão, são anuláveis, e não nulas, as cláusulas que estipulem a renúncia antecipada do aderente a direito resultante da natureza do negócio. **Gabarito:** Errado. **Justificativa:** Nos contratos de adesão, cláusula de renúncia antecipada do aderente a direito resultante da natureza do negócio é nula, e não anulável.
 
 **Art. 425 · Lei 10.406**
 
-Art. 425. É lícito às partes estipular contratos atípicos, observadas as normas gerais fixadas neste Código.
+**Art. 425.** É lícito às ==partes== estipular contratos atípicos, observadas as normas gerais fixadas neste Código.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Conceito no Direito Civil, julgue o item a seguir. As partes podem estipular contratos atípicos, desde que observadas as normas gerais fixadas no Código Civil. **Gabarito:** Certo. **Justificativa:** São lícitos os contratos atípicos, desde que observadas as normas gerais do Código Civil.
 
 **Art. 426 · Lei 10.406**
 
-Art. 426. Não pode ser objeto de contrato a herança de pessoa viva.
+**Art. 426.** Não pode ser objeto de contrato a herança de pessoa viva.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Conceito no Direito Civil, julgue o item a seguir. A herança de pessoa viva pode ser objeto de contrato, desde que haja consentimento expresso do autor da herança. **Gabarito:** Errado. **Justificativa:** Herança de pessoa viva não pode ser objeto de contrato, nem com consentimento do autor da herança.
 
@@ -3174,7 +3587,8 @@ Na classificação dos contratos, o fato de os efeitos atingirem só as partes d
 
 **Art. 768 · Lei 10.406**
 
-Art. 768. O segurado perderá o direito à garantia se agravar intencionalmente o risco objeto do contrato.
+**Art. 768.** O segurado perderá o direito à garantia se agravar intencionalmente o risco objeto do contrato.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Acerca dos aspectos atinentes às espécies de contratos previstas no Código Civil, julgue o item a seguir, à luz da jurisprudência do Superior Tribunal de Justiça. No contrato de seguro de vida, a embriaguez do segurado exime a seguradora do pagamento da indenização contratualmente prevista. **Gabarito:** Errado. **Justificativa:** No seguro de vida, a embriaguez do segurado não exime a seguradora do pagamento, salvo agravamento intencional do risco comprovado, e não exime sempre.
 
@@ -3182,7 +3596,8 @@ Art. 768. O segurado perderá o direito à garantia se agravar intencionalmente 
 
 **Art. 772 · Lei 10.406**
 
-Art. 772. A mora do segurador em pagar o sinistro obriga à atualização monetária da indenização devida, sem prejuízo dos juros moratórios.
+**Art. 772.** A mora do segurador em pagar o ==sinistro== obriga à atualização monetária da ==indenização== devida, sem prejuízo dos juros moratórios.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item que se segue, relativo ao direito securitário, com base no disposto no Código Civil e na doutrina pertinente. Nas indenizações securitárias referentes a contratos regidos pelo Código Civil, a correção monetária do valor contratado incide apenas sobre o período compreendido entre a data da ocorrência do sinistro e o dia do efetivo pagamento do seguro. **Gabarito:** Errado. **Justificativa:** A correção monetária na indenização securitária incide desde a contratação (data do contrato) até o pagamento, e não apenas do sinistro ao pagamento.
 
@@ -3190,8 +3605,10 @@ Art. 772. A mora do segurador em pagar o sinistro obriga à atualização monet�
 
 **Art. 421 · Lei 10.406**
 
-Art. 421. A liberdade contratual será exercida nos limites da função social do contrato.
-  - Parágrafo único. Nas relações contratuais privadas, prevalecerão o princípio da intervenção mínima e a excepcionalidade da revisão contratual.
+**Art. 421.** A liberdade contratual será exercida nos limites da função social do contrato.
+
+Parágrafo único. Nas relações contratuais privadas, prevalecerão o princípio da intervenção mínima e a excepcionalidade da revisão contratual.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** A afirmação de que os efeitos dos contratos só se produzem em relação às partes está relacionada à aplicação do princípio - A) do consensualismo. - B) da autonomia de vontade. - C) da probidade. - D) da obrigatoriedade dos contratos. - E) da relatividade dos contratos. **Gabarito:** E. **Justificativa:** Efeitos só entre as partes decorrem da relatividade dos contratos, e não da obrigatoriedade.
 
@@ -3199,8 +3616,10 @@ Art. 421. A liberdade contratual será exercida nos limites da função social d
 
 **Art. 397 · Lei 10.406**
 
-Art. 397. O inadimplemento da obrigação, positiva e líquida, no seu termo, constitui de pleno direito em mora o devedor.
-  - Parágrafo único. Não havendo termo, a mora se constitui mediante interpelação judicial ou extrajudicial.
+**Art. 397.** O inadimplemento da obrigação, positiva e líquida, no seu termo, constitui de pleno direito em mora o devedor.
+
+Parágrafo único. Não havendo termo, a mora se constitui mediante interpelação judicial ou extrajudicial.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A empresa Veículos XYZ Ltda. celebrou com João Carlos contrato de financiamento com alienação fiduciária em garantia para a aquisição de um veículo SUV de luxo, no valor de R$ 280.000, a ser pago em 48 parcelas mensais. No contrato, João Carlos indicou como endereço para correspondências a Rua das Flores, n.º 500, Bairro Jardim, CEP: 0000-567, São Paulo – SP, e forneceu seu e-mail pessoal. Após o pagamento regular de 12 parcelas, João Carlos deixou de adimplir as prestações subsequente. Em razão do inadimplemento, a financeira pretende ajuizar ação de busca e apreensão do bem e consultar seu advogado sobre os requisitos para a comprovação da mora. Considerando a situação hipotética precedente, julgue o item a seguir, a respeito da comprovação da mora. A comprovação da mora pode ser feita a partir de notificação extrajudicial enviada pelo credor ao e-mail fornecido pelo devedor, desde que **Gabarito:** Certo. **Justificativa:** Mora do devedor fiduciante pode ser provada por notificação extrajudicial enviada ao e-mail indicado no contrato, com prova do recebimento.
 
@@ -3208,7 +3627,8 @@ Art. 397. O inadimplemento da obrigação, positiva e líquida, no seu termo, co
 
 **Art. 840 · Lei 10.406**
 
-Art. 840. É lícito aos interessados prevenirem ou terminarem o litígio mediante concessões mútuas.
+**Art. 840.** É lícito aos interessados prevenirem ou terminarem o litígio mediante concessões mútuas.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Suponha que o juízo tenha extinguido determinado processo civil sem resolução de mérito ao admitir que uma das partes desistisse unilateralmente do acordo antes de sua homologação judicial. Com base nessa situação hipotética, considerados o disposto no Código Civil e a jurisprudência do STJ, assinale a opção correta. - A) A validade da transação depende de homologação judicial, não produzindo efeitos sem essa formalidade, podendo ser anulada por dolo, coação ou erro essencial. - B) Uma vez concluída a transação, será possível o arrependimento unilateral por qualquer das partes até a homologação judicial do acordo. - C) Uma vez concluída a transação, será inviável a rescisão unilateral antes da homologação judicial do acordo. - D) A transação não terá eficácia jurídica até sua homologação judicial, somente produzindo efeitos obrigacionais entre as partes após essa formalidade. - E) A tran **Gabarito:** C. **Justificativa:** Concluída a transação, é inviável a retratação unilateral antes da homologação; a homologação não é condição de validade e e não depende dela para vincular as partes.
 
@@ -3216,15 +3636,19 @@ Art. 840. É lícito aos interessados prevenirem ou terminarem o litígio median
 
 **Art. 766 · Lei 10.406**
 
-Art. 766. Se o segurado, por si ou por seu representante, fizer declarações inexatas ou omitir circunstâncias que possam influir na aceitação da proposta ou na taxa do prêmio, perderá o direito à garantia, além de ficar obrigado ao prêmio vencido.
-  - Parágrafo único. Se a inexatidão ou omissão nas declarações não resultar de má-fé do segurado, o segurador terá direito a resolver o contrato, ou a cobrar, mesmo após o sinistro, a diferença do prêmio.
+**Art. 766.** Se o segurado, por si ou por seu representante, fizer declarações inexatas ou omitir circunstâncias que possam influir na aceitação da proposta ou na taxa do prêmio, perderá o direito à garantia, além de ficar obrigado ao prêmio vencido.
+
+Parágrafo único. Se a inexatidão ou omissão nas declarações não resultar de má-fé do segurado, o segurador terá direito a resolver o contrato, ou a cobrar, mesmo após o ==sinistro==, a diferença do prêmio.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** No que se refere aos contratos de penhor civil e de seguro, julgue o item que se seguem, à luz da jurisprudência do STJ. Nos contratos de seguro de saúde, a negativa de cobertura com base na alegação de doença preexistente é considerada ilícita se não tiverem sido exigidos exames médicos prévios à contratação ou não for comprovada má-fé do segurado. **Gabarito:** Certo. **Justificativa:** A negativa de cobertura por doença preexistente é ilícita sem exame prévio ou sem prova de má-fé do segurado.
 
 **Art. 798 · Lei 10.406**
 
-Art. 798. O beneficiário não tem direito ao capital estipulado quando o segurado se suicida nos primeiros dois anos de vigência inicial do contrato, ou da sua recondução depois de suspenso, observado o disposto no parágrafo único do artigo antecedente.
-  - Parágrafo único. Ressalvada a hipótese prevista neste artigo, é nula a cláusula contratual que exclui o pagamento do capital por suicídio do segurado.
+**Art. 798.** O beneficiário não tem direito ao capital estipulado quando o segurado se suicida nos primeiros dois anos de vigência inicial do contrato, ou da sua recondução depois de suspenso, observado o disposto no parágrafo único do artigo antecedente.
+
+Parágrafo único. Ressalvada a hipótese prevista neste artigo, é nula a cláusula contratual que exclui o pagamento do capital por suicídio do segurado.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** De acordo com o disposto no Código Civil e o entendimento jurisprudencial do STJ acerca dos contratos de seguro, assinale a opção correta. - A) No seguro de vida, é permitida a exclusão de cobertura na hipótese de sinistros ou acidentes decorrentes de atos praticados pelo segurado em estado de insanidade mental ou sob efeito de bebida alcoólica ou substâncias tóxicas. - B) Em regra, a embriaguez do segurado não pode eximir a seguradora do pagamento da indenização prevista em contrato de seguro de vida. - C) Como a legislação estabelece critério objetivo para regular os seguros de vida, o segurador está obrigado ao pagamento de indenização em caso de suicídio do segurado dentro dos dois primeiros anos do contrato. - D) No seguro de vida ou de acidentes pessoais para o caso de morte, o capital estipulado é considerado herança para todos os efeitos de direito e está sujeito às dívidas do se **Gabarito:** B. **Justificativa:** Em regra, a embriaguez do segurado não exime a seguradora no seguro de vida, e não permite exclusão de cobertura.
 
@@ -3232,8 +3656,10 @@ Art. 798. O beneficiário não tem direito ao capital estipulado quando o segura
 
 **Art. 501 · Lei 10.406**
 
-Art. 501. Decai do direito de propor as ações previstas no artigo antecedente o vendedor ou o comprador que não o fizer no prazo de um ano, a contar do registro do título.
-  - Parágrafo único. Se houver atraso na imissão de posse no imóvel, atribuível ao alienante, a partir dela fluirá o prazo de decadência.
+**Art. 501.** Decai do direito de propor as ações previstas no artigo antecedente o vendedor ou o comprador que não o fizer no prazo de um ano, a contar do registro do título.
+
+Parágrafo único. Se houver atraso na imissão de posse no imóvel, atribuível ao alienante, a partir dela fluirá o prazo de decadência.
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** Valéria comprou, no ano de 2017, um apartamento pronto de João, pelo valor de R$ 400 mil. João havia indicado que o imóvel tinha área de 168 m², tendo sido expresso no contrato que se tratava de venda ad mensuram. Ao realizar uma reforma, em 2021, decorridos quatro anos da data em que recebera o apartamento, Valéria percebeu que a metragem estava a menor. Depois de realizada a perícia, descobriu que, na verdade, o imóvel media 153 m². Considerando essa situação hipotética e a jurisprudência do Superior Tribunal de Justiça a respeito do tema, assinale a opção correta. - A) A entrega de bem imóvel em metragem diversa da contratada pode ser considerada vício oculto, razão pela qual o prazo decadencial iniciou-se apenas no momento em que Valéria tomou conhecimento do defeito. - B) Como se trata de vício aparente, o prazo decadencial para Valéria exigir o complemento da área, reclamar a resol **Gabarito:** B. **Justificativa:** Em venda ad mensuram o prazo decadencial de um ano a contar do registro vale para o vício aparente de metragem, e não vício oculto ou prazo de noventa dias.
 
@@ -3295,13 +3721,15 @@ Os contratantes devem guardar os princípios de probidade e boa-fé tanto na con
 
 **Art. 422 · Lei 10.406**
 
-Art. 422. Os contratantes são obrigados a guardar, assim na conclusão do contrato, como em sua execução, os princípios de probidade e boa-fé.
+**Art. 422.** Os contratantes são obrigados a guardar, assim na conclusão do contrato, como em sua execução, os princípios de probidade e boa-fé.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** A respeito dos contratos e da responsabilidade civil, julgue o item a seguir, de acordo com o entendimento dos tribunais superiores. A boa-fé objetiva deve ser observada pelas partes na fase de negociações preliminares e após a execução do contrato, quando tal exigência decorrer da natureza do contrato. **Gabarito:** Certo. **Justificativa:** A boa-fé objetiva vale nas fases pré-contratual, de execução e pós-contratual, conforme a natureza do contrato.
 
 **Art. 424 · Lei 10.406**
 
-Art. 424. Nos contratos de adesão, são nulas as cláusulas que estipulem a renúncia antecipada do aderente a direito resultante da natureza do negócio.
+**Art. 424.** Nos ==contratos de adesão==, são ==nulas== as cláusulas que estipulem a ==renúncia antecipada== do ==aderente== a direito resultante da natureza do negócio.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** O Código Civil dispõe que, nos contratos de adesão, as cláusulas que estipulem a renúncia antecipada do aderente a direito resultante da natureza do negócio são - A) conformes ao sentido que melhor preserve o equilíbrio econômico do contrato, ainda que desfavoráveis ao aderente. - B) nulas. - C) válidas quando houver concordância expressa do aderente. - D) anuláveis, dependendo de provocação da parte interessada. - E) eficazes, desde que redigidas com destaque. **Gabarito:** B. **Justificativa:** No contrato de adesão, cláusula de renúncia antecipada a direito do aderente resultante da natureza do negócio é nula, e não anulável.
 
@@ -3309,21 +3737,26 @@ Art. 424. Nos contratos de adesão, são nulas as cláusulas que estipulem a ren
 
 **Art. 436 · Lei 10.406**
 
-Art. 436. O que estipula em favor de terceiro pode exigir o cumprimento da obrigação.
-  - Parágrafo único. Ao terceiro, em favor de quem se estipulou a obrigação, também é permitido exigi-la, ficando, todavia, sujeito às condições e normas do contrato, se a ele anuir, e o estipulante não o inovar nos termos do art. 438.
+**Art. 436.** O que estipula em favor de terceiro pode exigir o cumprimento da obrigação.
+
+Parágrafo único. Ao terceiro, em favor de quem se estipulou a obrigação, também é permitido exigi-la, ficando, todavia, sujeito às condições e normas do contrato, se a ele anuir, e o estipulante não o inovar nos termos do art. 438.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Em cada um do item a seguir, é apresentada uma situação hipotética seguida de uma assertiva a ser julgada. Julgue-os considerando a prescrição, os contratos em geral e o direito das obrigações. Carlos firmou contrato com João, no qual indicou como beneficiário da obrigação Paulo, cunhado de Carlos. Nesse caso, se o devedor não cumprir a obrigação, Carlos poderá exigir o seu cumprimento. **Gabarito:** Certo. **Justificativa:** Na estipulação em favor de terceiro, o estipulante também pode exigir o cumprimento da obrigação.
 
 **Art. 429 · Lei 10.406**
 
-Art. 429. A oferta ao público equivale a proposta quando encerra os requisitos essenciais ao contrato, salvo se o contrário resultar das circunstâncias ou dos usos.
-  - Parágrafo único. Pode revogar-se a oferta pela mesma via de sua divulgação, desde que ressalvada esta faculdade na oferta realizada.
+**Art. 429.** A oferta ao público equivale a proposta quando encerra os requisitos essenciais ao contrato, salvo se o contrário resultar das circunstâncias ou dos usos.
+
+Parágrafo único. Pode revogar-se a oferta pela mesma via de sua divulgação, desde que ressalvada esta faculdade na oferta realizada.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** À luz do Código Civil, da doutrina civilista e da jurisprudência do STJ, julgue o item a seguir, relativo ao direito contratual. Nas relações contratuais meramente civis, a fase de propostas, dirigida ao público em geral, não vincula o proponente, por falta do caráter receptível, em razão da ausência de oblato. **Gabarito:** Errado. **Justificativa:** A oferta ao público vincula o proponente quando contiver os requisitos essenciais do contrato, e não não vincula por ausência de oblato.
 
 **Art. 457 · Lei 10.406**
 
-Art. 457. Não pode o adquirente demandar pela evicção, se sabia que a coisa era alheia ou litigiosa.
+**Art. 457.** Não pode o adquirente demandar pela evicção, se sabia que a coisa era alheia ou litigiosa.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Acerca de aspectos relativos aos contratos, julgue os itens a seguir. I Nas relações contratuais, é lícito aos contratantes instituir obrigações a serem cumpridas em favor de terceiros. II É válido o contrato que verse sobre bens que o contratante tem a receber a título de herança de seu pai, ainda que este, ao momento da pactuação, esteja vivo. III O adquirente que tiver ciência de que a coisa adquirida em contrato de compra e venda é litigiosa não poderá demandar o vendedor pela evicção. IV Em caso de vício oculto existente ao tempo da tradição, se a coisa perecer em poder do alienatário, o alienante será responsabilizado pelos danos suportados pelo alienatário, ainda que o perecimento seja decorrente de outra causa que não o referido vício. Estão certos apenas os itens - A) I e III. - B) I e IV. - C) II e IV. - D) I, II e III. - E) II, III e IV. **Gabarito:** A. **Justificativa:** São certos os itens sobre estipulação em favor de terceiro e a perda da evicção por ciência de coisa litigiosa; herança de vivo e perecimento não seguem o texto.
 
@@ -3331,13 +3764,15 @@ Art. 457. Não pode o adquirente demandar pela evicção, se sabia que a coisa e
 
 **Art. 423 · Lei 10.406**
 
-Art. 423. Quando houver no contrato de adesão cláusulas ambíguas ou contraditórias, dever-se-á adotar a interpretação mais favorável ao aderente.
+**Art. 423.** Quando houver no contrato de adesão cláusulas ambíguas ou contraditórias, dever-se-á adotar a interpretação mais favorável ao ==aderente==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** A respeito da disciplina alusiva aos contratos, julgue o item a seguir. As cláusulas inseridas em contratos de adesão que sejam marcadas por ambiguidade ou imprecisão devem ser interpretadas de modo mais favorável ao aderente. **Gabarito:** Certo. **Justificativa:** Cláusulas ambíguas ou contraditórias em contrato de adesão são interpretadas de modo mais favorável ao aderente.
 
 **Art. 478 · Lei 10.406**
 
-Art. 478. Nos contratos de execução continuada ou diferida, se a prestação de uma das partes se tornar excessivamente onerosa, com extrema vantagem para a outra, em virtude de acontecimentos extraordinários e imprevisíveis, poderá o devedor pedir a resolução do contrato. Os efeitos da sentença que a decretar retroagirão à data da citação.
+**Art. 478.** Nos contratos de execução continuada ou diferida, se a prestação de uma das partes se tornar excessivamente onerosa, com extrema vantagem para a outra, em virtude de acontecimentos extraordinários e imprevisíveis, poderá o devedor pedir a resolução do contrato. Os efeitos da sentença que a decretar retroagirão à data da citação.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** A respeito de inadimplemento das obrigações e de aspectos relativos aos contratos, assinale a opção correta de acordo com o Código Civil. - A) O inadimplemento da obrigação, positiva e líquida, no seu termo, constitui o devedor em mora apenas mediante interpelação judicial ou extrajudicial. - B) É vedado às partes estipular contratos atípicos, uma vez que a legislação estabelece um rol taxativo de contratos admitidos no direito civil. - C) Nos contratos de execução continuada, se a prestação de uma das partes se tornar excessivamente onerosa, com extrema vantagem para a outra, em virtude de acontecimentos extraordinários e imprevisíveis, o devedor poderá pedir a resolução do contrato. - D) A herança de pessoa viva pode ser objeto de contrato, devendo este ser feito por instrumento particular. - E) Na formação dos contratos, a proposta de contrato obriga o oblato, se o contrário não resul **Gabarito:** C. **Justificativa:** Na onerosidade excessiva em contrato de execução continuada ou diferida, o devedor pode pedir a resolução, e não revisão automática.
 
@@ -3345,11 +3780,16 @@ Art. 478. Nos contratos de execução continuada ou diferida, se a prestação d
 
 **Art. 428 · Lei 10.406**
 
-Art. 428. Deixa de ser obrigatória a proposta:
-  - I - se, feita sem prazo a pessoa presente, não foi imediatamente aceita. Considera-se também presente a pessoa que contrata por telefone ou por meio de comunicação semelhante;
-  - II - se, feita sem prazo a pessoa ausente, tiver decorrido tempo suficiente para chegar a resposta ao conhecimento do proponente;
-  - III - se, feita a pessoa ausente, não tiver sido expedida a resposta dentro do prazo dado;
-  - IV - se, antes dela, ou simultaneamente, chegar ao conhecimento da outra parte a retratação do proponente.
+**Art. 428.** Deixa de ser obrigatória a proposta:
+
+I - se, feita sem prazo a pessoa presente, não foi imediatamente aceita. Considera-se também presente a pessoa que contrata por telefone ou por meio de comunicação semelhante;
+
+II - se, feita sem prazo a pessoa ausente, tiver decorrido tempo suficiente para chegar a resposta ao conhecimento do proponente;
+
+III - se, feita a pessoa ausente, não tiver sido expedida a resposta dentro do prazo dado;
+
+IV - se, antes dela, ou simultaneamente, chegar ao conhecimento da outra parte a retratação do proponente.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Formação no Direito Civil, julgue o item a seguir. A proposta feita sem prazo a pessoa presente deixa de ser obrigatória se não for imediatamente aceita, considerando-se também presente a pessoa que contrata por telefone ou por meio de comunicação semelhante. **Gabarito:** Certo. **Justificativa:** Proposta sem prazo a pessoa presente deixa de ser obrigatória se não aceita imediatamente; telefone e meio semelhante equivalem a presente.
 
@@ -3416,11 +3856,16 @@ A coisa recebida em contrato comutativo pode ser enjeitada por vícios ou defeit
 
 **Art. 450 · Lei 10.406**
 
-Art. 450. Salvo estipulação em contrário, tem direito o evicto, além da restituição integral do preço ou das quantias que pagou:
-  - I - à indenização dos frutos que tiver sido obrigado a restituir;
-  - II - à indenização pelas despesas dos contratos e pelos prejuízos que diretamente resultarem da evicção;
-  - III - às custas judiciais e aos honorários do advogado por ele constituído.
-  - Parágrafo único. O preço, seja a evicção total ou parcial, será o do valor da coisa, na época em que se evenceu, e proporcional ao desfalque sofrido, no caso de evicção parcial.
+**Art. 450.** Salvo estipulação em contrário, tem direito o ==evicto==, além da restituição integral do preço ou das quantias que pagou:
+
+I - à indenização dos frutos que tiver sido obrigado a restituir;
+
+II - à indenização pelas despesas dos contratos e pelos prejuízos que diretamente resultarem da ==evicção==;
+
+III - às custas judiciais e aos ==honorários== do advogado por ele constituído.
+
+Parágrafo único. O preço, seja a ==evicção== total ou parcial, será o do valor da coisa, na época em que se evenceu, e proporcional ao desfalque sofrido, no caso de ==evicção== parcial.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** De acordo com o Código Civil, e considerando-se o entendimento do STJ, a indenização devida em razão da evicção deve observar o valor da coisa ao tempo - A) da citação na ação evictória, proporcional à extensão da evicção. - B) da celebração do contrato, independentemente de valorização ou desvalorização posterior. - C) do trânsito em julgado da decisão que reconhecera a evicção, acrescido de correção monetária. - D) da perda da posse, ainda que parcial, desconsideras variações de mercado. - E) em que se evenceu, proporcional ao desfalque sofrido. **Gabarito:** E. **Justificativa:** Indenização por evicção observa o valor da coisa ao tempo em que se evenceu, proporcional ao desfalque, e não ao tempo do contrato.
 
@@ -3430,8 +3875,10 @@ Art. 450. Salvo estipulação em contrário, tem direito o evicto, além da rest
 
 **Art. 441 · Lei 10.406**
 
-Art. 441. A coisa recebida em virtude de contrato comutativo pode ser enjeitada por vícios ou defeitos ocultos, que a tornem imprópria ao uso a que é destinada, ou lhe diminuam o valor.
-  - Parágrafo único. É aplicável a disposição deste artigo às doações onerosas.
+**Art. 441.** A coisa recebida em virtude de contrato comutativo pode ser enjeitada por vícios ou defeitos ocultos, que a tornem imprópria ao uso a que é destinada, ou lhe diminuam o valor.
+
+Parágrafo único. É aplicável a disposição deste artigo às doações onerosas.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** No que se refere a aspectos do direito civil e processo civil, julgue o item abaixo. Caso haja vício oculto — anterior à celebração de determinado contrato oneroso — que diminua o valor da coisa que tenha sido objeto de contrato, a parte adquirente terá o direito de extinguir o contrato ou solicitar a revisão de suas prestações com o abatimento do preço correspondente. **Gabarito:** Certo. **Justificativa:** Vício oculto que diminui o valor da coisa em contrato oneroso permite rejeitar a coisa ou pedir abatimento no preço.
 
@@ -3439,42 +3886,53 @@ Art. 441. A coisa recebida em virtude de contrato comutativo pode ser enjeitada 
 
 **Art. 418 · Lei 10.406**
 
-Art. 418. Na hipótese de inexecução do contrato, se esta se der:
-  - I - por parte de quem deu as arras, poderá a outra parte ter o contrato por desfeito, retendo-as;
-  - II - por parte de quem recebeu as arras, poderá quem as deu haver o contrato por desfeito e exigir a sua devolução mais o equivalente, com atualização monetária, juros e honorários de advogado.
+**Art. 418.** Na hipótese de ==inexecução== do contrato, se esta se der:
+
+I - por parte de quem deu as ==arras==, poderá a outra parte ter o contrato por desfeito, retendo-as;
+
+II - por parte de quem recebeu as ==arras==, poderá quem as deu haver o contrato por desfeito e exigir a sua devolução mais o ==equivalente==, com atualização monetária, juros e ==honorários== de advogado.
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** À luz do Código Civil e do Código de Processo Civil, e considerando a jurisprudência do STJ naquilo a que ela for pertinente, julgue o item que se seguem. Caso a inexecução contratual seja atribuída única e exclusivamente a quem recebeu as arras, estas deverão ser devolvidas acrescidas do equivalente, com atualização monetária, juros e honorários advocatícios. **Gabarito:** Certo. **Justificativa:** Se a inexecução for de quem recebeu as arras, devolve-as mais o equivalente, com atualização, juros e honorários.
 
 **Art. 417 · Lei 10.406**
 
-Art. 417. Se, por ocasião da conclusão do contrato, uma parte der à outra, a título de arras, dinheiro ou outro bem móvel, deverão as arras, em caso de execução, ser restituídas ou computadas na prestação devida, se do mesmo gênero da principal.
+**Art. 417.** Se, por ocasião da conclusão do contrato, uma parte der à outra, a título de ==arras==, dinheiro ou outro bem móvel, deverão as ==arras==, em caso de execução, ser restituídas ou computadas na prestação devida, se do mesmo gênero da principal.
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** O sinal dado em contrato bilateral translativo de domínio de bem imóvel possui natureza jurídica de - A) pacto acessório. - B) mora. - C) encargo. - D) condição. - E) cláusula penal. **Gabarito:** A. **Justificativa:** O sinal ou arras é pacto acessório ao contrato principal, e não mora, encargo, condição ou cláusula penal.
 
 **Art. 421 · Lei 10.406**
 
-Art. 421. A liberdade contratual será exercida nos limites da função social do contrato.
-  - Parágrafo único. Nas relações contratuais privadas, prevalecerão o princípio da intervenção mínima e a excepcionalidade da revisão contratual.
+**Art. 421.** A liberdade contratual será exercida nos limites da função social do contrato.
+
+Parágrafo único. Nas relações contratuais privadas, prevalecerão o princípio da intervenção mínima e a excepcionalidade da revisão contratual.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Determinada empresa tem dois contratos distintos com o cliente Alfa. O contrato 1 refere-se à compra e à venda de equipamentos de transmissão óptica, com cláusula de entrega em 60 dias, pagamento em 30 dias após o recebimento, garantia de 24 meses e previsão de multa por atraso. O contrato 2 é relativo à prestação de serviços de manutenção preventiva e corretiva dos equipamentos, com SLA de atendimento em até 6 horas, renovação anual automática, possibilidade de rescisão unilateral com aviso prévio de 60 dias e cláusula de confidencialidade. Durante a execução dos contratos, houve atraso na entrega dos equipamentos, divergência sobre a aplicação da multa prevista no contrato 1, questionamento sobre a validade da renovação automática do serviço prevista no contrato 2 e solicitação de provas documentais para comprovar a prestação dos serviços. Com base na situação hipotética apresentada e  **Gabarito:** Errado. **Justificativa:** Renovação automática por silêncio vale para o mesmo contrato, mas ampliar escopo e criar obrigações novas sem manifestação expressa exige consentimento do cliente.
 
 **Art. 426 · Lei 10.406**
 
-Art. 426. Não pode ser objeto de contrato a herança de pessoa viva.
+**Art. 426.** Não pode ser objeto de contrato a herança de pessoa viva.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Julgue o item seguinte, referentes às normas gerais do direito civil, aos contratos em geral e ao direito da pessoa natural. Suponha que Alberto, na iminência de receber herança de seu pai, firme um contrato por meio do qual se comprometa a entregar a Pedro um bem dessa herança. Nesse caso, a obrigação assumida por Alberto é nula de pleno direito. **Gabarito:** Certo. **Justificativa:** Contrato sobre herança de pessoa viva é nulo; herança de pessoa viva não pode ser objeto de contrato.
 
 **Art. 425 · Lei 10.406**
 
-Art. 425. É lícito às partes estipular contratos atípicos, observadas as normas gerais fixadas neste Código.
+**Art. 425.** É lícito às partes estipular contratos atípicos, observadas as normas gerais fixadas neste Código.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** A respeito da disciplina alusiva aos contratos, julgue o item a seguir. O Código Civil brasileiro veda a formalização de contratos atípicos, admitindo-se apenas aqueles taxativamente previstos na lei. **Gabarito:** Errado. **Justificativa:** O Código Civil permite contratos atípicos, desde que respeitadas as normas gerais e a lei, e não veda os não previstos em lei.
 
 **Art. 445 · Lei 10.406**
 
-Art. 445. O adquirente decai do direito de obter a redibição ou abatimento no preço no prazo de trinta dias se a coisa for móvel, e de um ano se for imóvel, contado da entrega efetiva; se já estava na posse, o prazo conta-se da alienação, reduzido à metade.
-  - § 1º Quando o vício, por sua natureza, só puder ser conhecido mais tarde, o prazo contar-se-á do momento em que dele tiver ciência, até o prazo máximo de cento e oitenta dias, em se tratando de bens móveis; e de um ano, para os imóveis.
-  - § 2º Tratando-se de venda de animais, os prazos de garantia por vícios ocultos serão os estabelecidos em lei especial, ou, na falta desta, pelos usos locais, aplicando-se o disposto no parágrafo antecedente se não houver regras disciplinando a matéria.
+**Art. 445.** O adquirente decai do direito de obter a redibição ou ==abatimento== no preço no prazo de trinta dias se a coisa for móvel, e de um ano se for imóvel, contado da entrega efetiva; se já estava na posse, o prazo conta-se da alienação, reduzido à metade.
+
+§ 1º Quando o vício, por sua natureza, só puder ser conhecido mais tarde, o prazo contar-se-á do momento em que dele tiver ciência, até o prazo máximo de cento e oitenta dias, em se tratando de bens móveis; e de um ano, para os imóveis.
+
+§ 2º Tratando-se de venda de animais, os prazos de garantia por vícios ocultos serão os estabelecidos em lei especial, ou, na falta desta, pelos usos locais, aplicando-se o disposto no parágrafo antecedente se não houver regras disciplinando a matéria.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Acerca de prescrição, decadência, responsabilidade civil, defeitos do negócio jurídico, inadimplemento de obrigações e gestão de negócios, julgue o item que se segue, à luz da jurisprudência do STJ. O prazo decadencial para a propositura da ação redibitória tem início na data em que o adquirente toma ciência do vício oculto. **Gabarito:** Certo. **Justificativa:** O prazo decadencial da ação redibitória conta da ciência do vício oculto, conforme a jurisprudência do STJ.
 
@@ -3535,7 +3993,8 @@ A liberdade contratual (autonomia da vontade, que faculta às partes se vincular
 
 **Art. 478 · Lei 10.406**
 
-Art. 478. Nos contratos de execução continuada ou diferida, se a prestação de uma das partes se tornar excessivamente onerosa, com extrema vantagem para a outra, em virtude de acontecimentos extraordinários e imprevisíveis, poderá o devedor pedir a resolução do contrato. Os efeitos da sentença que a decretar retroagirão à data da citação.
+**Art. 478.** Nos contratos de execução continuada ou diferida, se a prestação de uma das partes se tornar ==excessivamente onerosa==, com extrema vantagem para a outra, em virtude de acontecimentos extraordinários e imprevisíveis, poderá o devedor pedir a ==resolução== do contrato. Os efeitos da sentença que a decretar retroagirão à data da citação.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** De acordo com entendimento do STJ, aplica-se a teoria da imprevisão quando a onerosidade excessiva decorrer de - A) estiagem em contratos agrícolas. - B) pandemia, em relação à empresa de coworking, quando comprovada a drástica redução do faturamento durante o período pandêmico. - C) contratos derivativos quando presentes os riscos e o desequilíbrio econômico-financeiro. - D) aumento salarial dos empregados da contratada, em decorrência de dissídio coletivo, com vistas à recomposição do equilíbrio econômico-financeiro do contrato administrativo. - E) pragas em contratos agrícolas. **Gabarito:** B. **Justificativa:** Teoria da imprevisão aplica-se à pandemia para coworking com drástica queda de faturamento, e não a estiagem, pragas, derivativos ou dissídio coletivo.
 
@@ -3545,7 +4004,8 @@ Art. 478. Nos contratos de execução continuada ou diferida, se a prestação d
 
 **Art. 317 · Lei 10.406**
 
-Art. 317. Quando, por motivos imprevisíveis, sobrevier desproporção manifesta entre o valor da prestação devida e o do momento de sua execução, poderá o juiz corrigi-lo, a pedido da parte, de modo que assegure, quanto possível, o valor real da prestação.
+**Art. 317.** Quando, por motivos imprevisíveis, sobrevier desproporção manifesta entre o valor da prestação devida e o do momento de sua execução, poderá o juiz corrigi-lo, a pedido da parte, de modo que assegure, quanto possível, o valor real da prestação.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Determinada empresa com atuação na área recreativa obteve empréstimo bancário milionário com o objetivo de ampliar seu parque de diversão. Restou pactuada uma carência de doze meses a partir da qual a devedora pagaria prestações mensais por sessenta meses, até quitar a obrigação. Alguns meses após o recebimento do valor, ocorreu uma crise mundial na área da saúde pública, que inviabilizou a prestação dos serviços pela empresa contratante, a qual teve de suspender suas atividades por diversos meses. Nesse caso, constitui direito da empresa devedora - A) exigir a suspensão do pagamento das prestações até o restabelecimento das suas atividades econômicas. - B) exigir a prorrogação do tempo de carência, até o restabelecimento de suas atividades econômicas. - C) exigir a resolução do contrato e a suspensão das obrigações dele decorrentes, até o restabelecimento das suas atividades econômicas. **Gabarito:** E. **Justificativa:** Diante de fato superveniente imprevisível, a parte pode pedir resolução ou revisão das cláusulas, e não suspensão automática de prestações.
 
@@ -3553,8 +4013,10 @@ Art. 317. Quando, por motivos imprevisíveis, sobrevier desproporção manifesta
 
 **Art. 421 · Lei 10.406**
 
-Art. 421. A liberdade contratual será exercida nos limites da função social do contrato.
-  - Parágrafo único. Nas relações contratuais privadas, prevalecerão o princípio da intervenção mínima e a excepcionalidade da revisão contratual.
+**Art. 421.** A liberdade contratual será exercida nos limites da função social do contrato.
+
+Parágrafo único. Nas relações contratuais privadas, prevalecerão o princípio da intervenção mínima e a excepcionalidade da revisão contratual.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** O princípio contratual que faculta às partes se vincularem a um contrato, adquirindo direitos e obrigações, é denominado - A) princípio do equilíbrio contratual. - B) princípio da função social do contrato. - C) princípio da autonomia da vontade. - D) princípio da boa-fé. - E) princípio da onerosidade excessiva. **Gabarito:** C. **Justificativa:** O princípio que faculta às partes se vincularem é a autonomia da vontade, e não função social ou boa-fé.
 
@@ -3562,8 +4024,10 @@ Art. 421. A liberdade contratual será exercida nos limites da função social d
 
 **Art. 463 · Lei 10.406**
 
-Art. 463. Concluído o contrato preliminar, com observância do disposto no artigo antecedente, e desde que dele não conste cláusula de arrependimento, qualquer das partes terá o direito de exigir a celebração do definitivo, assinando prazo à outra para que o efetive.
-  - Parágrafo único. O contrato preliminar deverá ser levado ao registro competente.
+**Art. 463.** Concluído o contrato preliminar, com observância do disposto no artigo antecedente, e desde que dele não conste cláusula de arrependimento, qualquer das partes terá o direito de exigir a celebração do definitivo, assinando prazo à outra para que o efetive.
+
+Parágrafo único. O contrato preliminar deverá ser levado ao registro competente.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** ABC Alimentação S.A., por intermédio de seus sócios acionistas e diretores, realizou, por instrumento público, contrato preliminar de compra e venda com a empresa Fomento Mercantil Ltda. Entre as cláusulas do referido instrumento, havia a previsão de que a compradora — ABC Alimentação S.A. — assumiria todo o passivo tributário e trabalhista da empresa Fomento Mercantil Ltda. Posteriormente, ao celebrar o contrato definitivo, por instrumento particular, e com a anuência dos contratantes, a referida cláusula foi alterada em sentido diametralmente oposto, passando a prever expressamente que os débitos tributários e trabalhistas seriam de responsabilidade do alienante. Em relação à situação hipotética apresentada, julgue os itens a seguir, com base nas disposições do Código Civil e no entendimento jurisprudencial do STJ. I Concluído o contrato preliminar, qualquer contratante pode exigir o c **Gabarito:** C. **Justificativa:** O contrato definitivo posterior, firmado com anuência das partes, prevalece sobre o preliminar, e não o preliminar.
 
@@ -3571,7 +4035,8 @@ Art. 463. Concluído o contrato preliminar, com observância do disposto no arti
 
 **Art. 205 · Lei 10.406**
 
-Art. 205. A prescrição ocorre em dez anos, quando a lei não lhe haja fixado prazo menor.
+**Art. 205.** A prescrição ocorre em dez anos, quando a lei não lhe haja fixado prazo menor.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Durante a vigência de contrato em relação de trato sucessivo, foi proposta ação em que se pretende o reconhecimento da abusividade de cláusula contratual e, por consequência, a restituição dos valores indevidamente pagos. Não houve, por sua vez, a negativa do próprio direito de fundo. Em casos semelhantes ao da situação hipotética anterior, o STJ entende que a revisão da cláusula contratual - A) pode ser requerida durante a vigência do contrato, caso em que o prazo será decadencial, sendo imprescindível discutir-se na ação a validade do próprio negócio jurídico. - B) exige a conclusão do contrato, a partir de quando se inicia a contagem do prazo decadencial, sendo imprescindível discutir-se na ação a validade do próprio negócio jurídico. - C) pode ser requerida durante a vigência do contrato, caso em que o prazo será prescricional, sendo desnecessário discutir na ação a validade do própr **Gabarito:** C. **Justificativa:** Revisão de cláusula abusiva em contrato vigente sujeita-se a prazo prescricional e dispensa discutir a validade do negócio, e não prazo decadencial.
 
@@ -3638,7 +4103,8 @@ A extinção do contrato por inadimplemento pode ocorrer por resolução, com cl
 
 **Art. 476 · Lei 10.406**
 
-Art. 476. Nos contratos bilaterais, nenhum dos contratantes, antes de cumprida a sua obrigação, pode exigir o implemento da do outro.
+**Art. 476.** Nos contratos bilaterais, nenhum dos contratantes, antes de cumprida a sua obrigação, pode exigir o implemento da do outro.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** À luz da Lei de Introdução às Normas do Direito Brasileiro, do Código Civil e da jurisprudência dos tribunais superiores, julgue o item que se seguem. Em contrato bilateral, caso estipulada a cláusula solve et repete, não poderá o credor se utilizar da exceção do contrato não cumprido. **Gabarito:** Certo. **Justificativa:** Com a cláusula solve et repete o contratante renuncia à exceção do contrato não cumprido e deve pagar para depois reclamar.
 
@@ -3646,7 +4112,8 @@ Art. 476. Nos contratos bilaterais, nenhum dos contratantes, antes de cumprida a
 
 **Art. 474 · Lei 10.406**
 
-Art. 474. A cláusula resolutiva expressa opera de pleno direito; a tácita depende de interpelação judicial.
+**Art. 474.** A cláusula resolutiva expressa opera de ==pleno direito==; a ==tácita== depende de interpelação judicial.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item subsequente, no que se refere às disposições obrigacionais e suas implicações. Cláusulas resolutivas referentes ao termo do contrato operam de pleno direito quando previstas expressamente ou de forma tácita. **Gabarito:** Errado. **Justificativa:** Só a cláusula resolutiva expressa opera de pleno direito; a tácita depende de interpelação judicial e não opera de pleno direito.
 
@@ -3654,7 +4121,8 @@ Art. 474. A cláusula resolutiva expressa opera de pleno direito; a tácita depe
 
 **Art. 475 · Lei 10.406**
 
-Art. 475. A parte lesada pelo inadimplemento pode pedir a resolução do contrato, se não preferir exigir-lhe o cumprimento, cabendo, em qualquer dos casos, indenização por perdas e danos.
+**Art. 475.** A parte lesada pelo inadimplemento pode pedir a resolução do contrato, se não preferir exigir-lhe o cumprimento, cabendo, em qualquer dos casos, indenização por perdas e danos.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Com relação à cláusula resolutiva tácita prevista no Código Civil, o STJ entende que a parte lesada pode optar pelo - A) cumprimento forçado e pelo rompimento do contrato, podendo ambas as opções ser exercidas simultaneamente. - B) cumprimento forçado ou pelo rompimento do contrato, não podendo ambas as opções ser exercidas simultaneamente. Feita a escolha, a parte não pode variar entre elas. - C) cumprimento forçado ou pelo rompimento do contrato, não podendo ambas as opções ser exercidas simultaneamente. Feita a escolha, a parte pode variar entre elas, desde que antes da sentença. - D) cumprimento forçado do contrato, apenas. - E) rompimento do contrato, apenas. **Gabarito:** C. **Justificativa:** Na cláusula resolutiva tácita, a parte lesada escolhe cumprimento ou resolução, sem cumular, podendo variar a escolha antes da sentença.
 
@@ -3664,8 +4132,10 @@ Art. 475. A parte lesada pelo inadimplemento pode pedir a resolução do contrat
 
 **Art. 473 · Lei 10.406**
 
-Art. 473. A resilição unilateral, nos casos em que a lei expressa ou implicitamente o permita, opera mediante denúncia notificada à outra parte.
-  - Parágrafo único. Se, porém, dada a natureza do contrato, uma das partes houver feito investimentos consideráveis para a sua execução, a denúncia unilateral só produzirá efeito depois de transcorrido prazo compatível com a natureza e o vulto dos investimentos.
+**Art. 473.** A ==resilição unilateral==, nos casos em que a lei expressa ou implicitamente o permita, opera mediante ==denúncia== notificada à outra parte.
+
+Parágrafo único. Se, porém, dada a natureza do contrato, uma das partes houver feito investimentos consideráveis para a sua execução, a ==denúncia== unilateral só produzirá efeito depois de transcorrido prazo compatível com a natureza e o vulto dos investimentos.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** A resilição unilateral dos contratos - A) exige justa causa. - B) deriva de inadimplemento. - C) exige que a obrigação seja duradoura. - D) depende de pronunciamento judicial. - E) produz efeitos ex tunc. **Gabarito:** C. **Justificativa:** A resilição unilateral exige obrigação duradoura e denúncia, e não justa causa ou decisão judicial.
 
@@ -3675,13 +4145,15 @@ Art. 473. A resilição unilateral, nos casos em que a lei expressa ou implicita
 
 **Art. 477 · Lei 10.406**
 
-Art. 477. Se, depois de concluído o contrato, sobrevier a uma das partes contratantes diminuição em seu patrimônio capaz de comprometer ou tornar duvidosa a prestação pela qual se obrigou, pode a outra recusar-se à prestação que lhe incumbe, até que aquela satisfaça a que lhe compete ou dê garantia bastante de satisfazê-la.
+**Art. 477.** Se, depois de concluído o contrato, sobrevier a uma das partes contratantes diminuição em seu patrimônio capaz de comprometer ou tornar duvidosa a prestação pela qual se obrigou, pode a outra recusar-se à prestação que lhe incumbe, até que aquela satisfaça a que lhe compete ou dê garantia bastante de satisfazê-la.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Julgue os itens subsequentes, referentes à chamada exceção de inseguridade. I Não há previsão da exceção de inseguridade no direito brasileiro. II Também conhecida como exceção de contrato não cumprido, a exceção de inseguridade ocorre quando, em contrato bilateral, nenhuma das partes pode, antes de cumprida a sua obrigação, exigir o cumprimento da do outro. III A exceção de inseguridade pode ser oposta à parte cuja conduta ponha manifestamente em risco a execução do programa contratual. IV Revela hipótese de exceção de inseguridade o art. 495 do Código Civil, ao estabelecer que, não obstante o prazo ajustado para o pagamento, se antes da tradição o comprador cair em insolvência, poderá o vendedor sobrestar na entrega da coisa, até que o comprador lhe dê caução de pagar no tempo ajustado. Estão certos apenas os itens - A) I e II. - B) II e IV. - C) III e IV. - D) I, II e III. - E) I, III **Gabarito:** C. **Justificativa:** A exceção de inseguridade permite recusar a prestação quando a conduta da outra parte ou a insolvência ameaça o programa contratual, e a venda com comprador insolvente é exemplo; o contrato não cumprido é figura distinta, e não ausência de previsão.
 
 **Art. 495 · Lei 10.406**
 
-Art. 495. Não obstante o prazo ajustado para o pagamento, se antes da tradição o comprador cair em insolvência, poderá o vendedor sobrestar na entrega da coisa, até que o comprador lhe dê caução de pagar no tempo ajustado.
+**Art. 495.** Não obstante o prazo ajustado para o pagamento, se antes da tradição o comprador cair em insolvência, poderá o vendedor sobrestar na entrega da coisa, até que o comprador lhe dê caução de pagar no tempo ajustado.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Julgue os itens subsequentes, referentes à chamada exceção de inseguridade. I Não há previsão da exceção de inseguridade no direito brasileiro. II Também conhecida como exceção de contrato não cumprido, a exceção de inseguridade ocorre quando, em contrato bilateral, nenhuma das partes pode, antes de cumprida a sua obrigação, exigir o cumprimento da do outro. III A exceção de inseguridade pode ser oposta à parte cuja conduta ponha manifestamente em risco a execução do programa contratual. IV Revela hipótese de exceção de inseguridade o art. 495 do Código Civil, ao estabelecer que, não obstante o prazo ajustado para o pagamento, se antes da tradição o comprador cair em insolvência, poderá o vendedor sobrestar na entrega da coisa, até que o comprador lhe dê caução de pagar no tempo ajustado. Estão certos apenas os itens - A) I e II. - B) II e IV. - C) III e IV. - D) I, II e III. - E) I, III **Gabarito:** C. **Justificativa:** A exceção de inseguridade permite recusar a prestação quando a conduta da outra parte ou a insolvência ameaça o programa contratual, e a venda com comprador insolvente é exemplo; o contrato não cumprido é figura distinta, e não ausência de previsão.
 
@@ -3739,7 +4211,8 @@ O contrato preliminar deve conter todos os requisitos essenciais do contrato def
 
 **Art. 462 · Lei 10.406**
 
-Art. 462. O contrato preliminar, exceto quanto à forma, deve conter todos os requisitos essenciais ao contrato a ser celebrado.
+**Art. 462.** O ==contrato preliminar==, exceto quanto à ==forma==, deve conter todos os ==requisitos essenciais== ao contrato a ser celebrado.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Acerca de contratos, direitos reais e desconsideração da personalidade jurídica, julgue o item a seguir. O contrato preliminar rege-se pelo princípio da consensualidade, não havendo imposição quanto à forma de celebrá-lo. **Gabarito:** Certo. **Justificativa:** O contrato preliminar segue a consensualidade, sem exigência de forma especial para sua celebração.
 
@@ -3747,8 +4220,10 @@ Art. 462. O contrato preliminar, exceto quanto à forma, deve conter todos os re
 
 **Art. 463 · Lei 10.406**
 
-Art. 463. Concluído o contrato preliminar, com observância do disposto no artigo antecedente, e desde que dele não conste cláusula de arrependimento, qualquer das partes terá o direito de exigir a celebração do definitivo, assinando prazo à outra para que o efetive.
-  - Parágrafo único. O contrato preliminar deverá ser levado ao registro competente.
+**Art. 463.** Concluído o ==contrato preliminar==, com observância do disposto no artigo antecedente, e desde que dele não conste cláusula de arrependimento, qualquer das partes terá o direito de exigir a celebração do definitivo, assinando ==prazo== à outra para que o efetive.
+
+Parágrafo único. O ==contrato preliminar== deverá ser levado ao registro competente.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Contrato, pré-contrato e negociações preliminares no Direito Civil, julgue o item a seguir. Mesmo que do contrato preliminar conste cláusula de arrependimento, qualquer das partes terá o direito de exigir a celebração do contrato definitivo, assinando prazo à outra para que o efetue. **Gabarito:** Errado. **Justificativa:** Havendo cláusula de arrependimento, nenhuma das partes pode exigir a celebração do definitivo; a exigência só existe sem essa cláusula.
 
@@ -3756,7 +4231,8 @@ Art. 463. Concluído o contrato preliminar, com observância do disposto no arti
 
 **Art. 464 · Lei 10.406**
 
-Art. 464. Esgotado o prazo, poderá o juiz, a pedido do interessado, suprir a vontade da parte inadimplente, conferindo caráter definitivo ao contrato preliminar, salvo se a isto se opuser a natureza da obrigação.
+**Art. 464.** Esgotado o ==prazo==, poderá o juiz, a pedido do interessado, suprir a vontade da parte inadimplente, conferindo caráter definitivo ao ==contrato preliminar==, salvo se a isto se opuser a ==natureza da obrigação==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Contrato, pré-contrato e negociações preliminares no Direito Civil, julgue o item a seguir. Esgotado o prazo para a celebração do contrato definitivo, o juiz, de ofício, deverá suprir a vontade da parte inadimplente e conferir caráter definitivo ao contrato preliminar, ainda que a natureza da obrigação a isso se oponha. **Gabarito:** Errado. **Justificativa:** Esgotado o prazo, o juiz supre a vontade da parte a pedido do interessado, de ofício, e não quando a natureza da obrigação se opõe.
 
@@ -3764,7 +4240,8 @@ Art. 464. Esgotado o prazo, poderá o juiz, a pedido do interessado, suprir a vo
 
 **Art. 465 · Lei 10.406**
 
-Art. 465. Se o estipulante não der execução ao contrato preliminar, poderá a outra parte considerá-lo desfeito, e pedir perdas e danos.
+**Art. 465.** Se o ==estipulante== não der execução ao ==contrato preliminar==, poderá a outra parte considerá-lo desfeito, e pedir ==perdas e danos==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Contrato, pré-contrato e negociações preliminares no Direito Civil, julgue o item a seguir. Se o estipulante não der execução ao contrato preliminar, a outra parte poderá considerá-lo desfeito e pedir perdas e danos. **Gabarito:** Certo. **Justificativa:** Se o estipulante não executa o preliminar, a outra parte pode considerá-lo desfeito e pedir perdas e danos.
 
@@ -3772,7 +4249,8 @@ Art. 465. Se o estipulante não der execução ao contrato preliminar, poderá a
 
 **Art. 466 · Lei 10.406**
 
-Art. 466. Se a promessa de contrato for unilateral, o credor, sob pena de ficar a mesma sem efeito, deverá manifestar-se no prazo nela previsto, ou, inexistindo este, no que lhe for razoavelmente assinado pelo devedor.
+**Art. 466.** Se a promessa de contrato for unilateral, o credor, sob pena de ficar a mesma sem efeito, deverá manifestar-se no ==prazo== nela previsto, ou, inexistindo este, no que lhe for razoavelmente assinado pelo devedor.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Contrato, pré-contrato e negociações preliminares no Direito Civil, julgue o item a seguir. Na promessa de contrato unilateral, o credor deve manifestar-se no prazo nela previsto ou, se este não existir, no prazo razoavelmente assinado pelo devedor, sob pena de ficar a promessa sem efeito. **Gabarito:** Certo. **Justificativa:** Na promessa de contrato unilateral, o credor deve manifestar-se no prazo previsto ou, na falta, no prazo razoável assinado pelo devedor, sob pena de a promessa ficar sem efeito.
 
@@ -3828,7 +4306,8 @@ A compra e venda pode ter por objeto coisa atual ou futura. Sendo futura e não 
 
 **Art. 483 · Lei 10.406**
 
-Art. 483. A compra e venda pode ter por objeto coisa atual ou futura. Neste caso, ficará sem efeito o contrato se esta não vier a existir, salvo se a intenção das partes era de concluir contrato aleatório.
+**Art. 483.** A ==compra e venda== pode ter por objeto coisa atual ou futura. Neste caso, ficará sem efeito o contrato se esta não vier a existir, salvo se a intenção das partes era de concluir contrato aleatório.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Luiz celebrou contrato de consórcio para aquisição de um automóvel com prazo máximo de trinta e seis meses para o recebimento do bem. Dois meses após a formalização do instrumento, antes de ser contemplado, Luiz firmou com Cláudia um contrato de compra e venda do aludido veículo, com pagamento à vista e cláusula resolutiva, com previsão de restituição de valores em caso de não recebimento da coisa, qualquer que fosse o motivo. Nessa situação hipotética, nos termos do Código Civil, o contrato de compra e venda celebrado por Luiz e Cláudia é - A) nulo de pleno direito, visto que o veículo objeto da transação ainda não pertencia a Luiz. - B) nulo de pleno direito, mas poderá ser convalidado pelos contratantes no momento em que Luiz for contemplado no consórcio. - C) anulável na hipótese de Luiz não receber o veículo em decorrência de seu inadimplemento no consórcio. - D) legítimo, mas, caso **Gabarito:** E. **Justificativa:** Venda de coisa futura com cláusula resolutiva é válida; não recebido o bem, perde efeito e há restituição, e não nulidade.
 
@@ -3838,7 +4317,8 @@ Art. 483. A compra e venda pode ter por objeto coisa atual ou futura. Neste caso
 
 **Art. 499 · Lei 10.406**
 
-Art. 499. É lícita a compra e venda entre cônjuges, com relação a bens excluídos da comunhão.
+**Art. 499.** É lícita a ==compra e venda== entre ==cônjuges==, com relação a bens ==excluídos da comunhão==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Acerca do contrato de compra e venda regulamentado pelo Código Civil, assinale a opção correta. - A) Pelo contrato de compra e venda, um dos contratantes transfere o domínio de certa coisa mediante pagamento. - B) Assiste preferência legal ao condômino preterido na venda de bem divisível pelo outro proprietário, nas mesmas condições. - C) Na venda ad corpus, presume-se que a referência às dimensões foi simplesmente enunciativa, quando a diferença encontrada não exceder de um vigésimo da área total enunciada. - D) É nula a venda de ascendente a descendente, salvo se outros descendentes e o cônjuge do alienante expressamente houverem consentido. - E) É lícita a compra e venda entre cônjuges, com relação aos bens excluídos da comunhão. **Gabarito:** E. **Justificativa:** É lícita a compra e venda entre cônjuges quanto aos bens excluídos da comunhão, e não vedada em qualquer caso.
 
@@ -3846,20 +4326,24 @@ Art. 499. É lícita a compra e venda entre cônjuges, com relação a bens excl
 
 **Art. 505 · Lei 10.406**
 
-Art. 505. O vendedor de coisa imóvel pode reservar-se o direito de recobrá-la no prazo máximo de decadência de três anos, restituindo o preço recebido e reembolsando as despesas do comprador, inclusive as que, durante o período de resgate, se efetuaram com a sua autorização escrita, ou para a realização de benfeitorias necessárias.
+**Art. 505.** O vendedor de coisa imóvel pode reservar-se o direito de recobrá-la no prazo máximo de decadência de três anos, restituindo o preço recebido e reembolsando as despesas do ==comprador==, inclusive as que, durante o período de resgate, se efetuaram com a sua autorização escrita, ou para a realização de benfeitorias necessárias.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Mário vendeu um apartamento a Mauro, seu colega de trabalho. Além das cláusulas gerais dos contratos de venda e compra, ambos optaram por incluir, nos termos legais, a cláusula de retrovenda, que foi devidamente incluída na matrícula do imóvel. Após o falecimento de Mário, dois anos depois da venda regular, Victor, seu único filho e herdeiro, quer acionar imediatamente a cláusula para reaver o imóvel vendido. Nessa situação hipotética, de acordo com o disposto no Código Civil, Victor - A) poderá reaver o apartamento vendido por seu pai, desde que restitua o preço recebido à época da venda e reembolse as despesas do comprador, inclusive as que tenham sido efetuadas após autorização escrita ou para realizar benfeitorias necessárias. - B) poderá reaver o apartamento vendido por seu pai, desde que restitua o preço recebido à época da venda, sendo dispensado de ressarcir as despesas do compra **Gabarito:** A. **Justificativa:** O direito de retrato passa aos herdeiros e exige restituir o preço e reembolsar despesas, inclusive as autorizadas e benfeitorias necessárias.
 
 **Art. 501 · Lei 10.406**
 
-Art. 501. Decai do direito de propor as ações previstas no artigo antecedente o vendedor ou o comprador que não o fizer no prazo de um ano, a contar do registro do título.
-  - Parágrafo único. Se houver atraso na imissão de posse no imóvel, atribuível ao alienante, a partir dela fluirá o prazo de decadência.
+**Art. 501.** Decai do direito de propor as ações previstas no artigo antecedente o vendedor ou o ==comprador== que não o fizer no prazo de um ano, a contar do registro do título.
+
+Parágrafo único. Se houver atraso na imissão de posse no imóvel, atribuível ao alienante, a partir dela fluirá o prazo de decadência.
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** Em conformidade com a atual jurisprudência dominante do Superior Tribunal de Justiça, em contrato de compra e venda de imóvel em que ficar constatado que a área do bem é inferior àquela indicada no negócio, o prazo para a restituição do valor pago a mais - A) pode ser interrompido em razão de qualquer ato inequívoco extrajudicial que importe em reconhecimento do direito pelo devedor. - B) é decadencial de um ano. - C) é decadencial, e, na inexistência de prazo específico, aplica-se, por analogia, o prazo geral de decadência de cinco anos referido no Código Civil. - D) é prescricional de cinco anos. - E) é prescricional, e, na inexistência de prazo específico, aplica-se o prazo geral de prescrição de dez anos referido no Código Civil. **Gabarito:** B. **Justificativa:** Na venda por extensão, a pretensão de restituir o valor pago a mais tem prazo decadencial de um ano, e não prescricional.
 
 **Art. 1418 · Lei 10.406**
 
-Art. 1418. O promitente comprador, titular de direito real, pode exigir do promitente vendedor, ou de terceiros, a quem os direitos deste forem cedidos, a outorga da escritura definitiva de compra e venda, conforme o disposto no instrumento preliminar; e, se houver recusa, requerer ao juiz a adjudicação do imóvel.
+**Art. 1418.** O promitente ==comprador==, titular de direito real, pode exigir do promitente vendedor, ou de terceiros, a quem os direitos deste forem cedidos, a outorga da escritura definitiva de ==compra e venda==, conforme o disposto no instrumento preliminar; e, se houver recusa, requerer ao juiz a adjudicação do imóvel.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** De acordo com o STJ, após a celebração de compromisso de compra e venda de bem imóvel, caso o promitente vendedor deixe de outorgar a escritura definitiva, o promitente comprador poderá pleitear, em juízo, a - A) adjudicação compulsória, sendo desnecessária a quitação integral do valor avençado quando houver ocorrido a prescrição das parcelas que compõem o saldo devedor. - B) adjudicação compulsória, condicionada à quitação integral do valor avençado, ainda que tenha ocorrido a prescrição das parcelas que compõem o saldo devedor. - C) obrigação de fazer, condicionada à quitação integral do valor avençado, ainda que tenha ocorrido a prescrição das parcelas que compõem o saldo devedor. - D) resolução do contrato, com devolução das parcelas pagas, nos casos em que não tenha ocorrido a quitação integral do preço. - E) obrigação de fazer, consistente na outorga da escritura definitiva, sendo  **Gabarito:** B. **Justificativa:** A adjudicação compulsória exige quitação integral do preço, ainda que prescritas as parcelas do saldo devedor, e não dispensa a quitação.
 
@@ -3867,7 +4351,8 @@ Art. 1418. O promitente comprador, titular de direito real, pode exigir do promi
 
 **Art. 402 · Lei 10.406**
 
-Art. 402. Salvo as exceções expressamente previstas em lei, as perdas e danos devidas ao credor abrangem, além do que ele efetivamente perdeu, o que razoavelmente deixou de lucrar.
+**Art. 402.** Salvo as exceções expressamente previstas em lei, as perdas e danos devidas ao credor abrangem, além do que ele efetivamente perdeu, o que razoavelmente deixou de lucrar.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Conforme entendimento do STJ, no caso de inadimplemento contratual decorrente do atraso na entrega do imóvel, após o término do prazo de tolerância previsto no contrato, os lucros cessantes - A) devem ser provados e calculados com base no valor dos alugueres que o comprador deixou de pagar ou no valor médio dos alugueres que o imóvel poderia ter rendido caso tivesse sido entregue na data contratada. - B) são presumidos e calculados com base no valor dos alugueres que o comprador deixou de pagar ou no valor médio dos alugueres que o imóvel poderia ter rendido caso tivesse sido entregue na data contratada. - C) exigem comprovação concreta, cabendo ao comprador demonstrar a perda patrimonial sofrida. - D) são presumidos, devendo ser calculados em valor fixo previamente estipulado no contrato. - E) exigem comprovação, sendo necessária demonstração específica do prejuízo, ainda que decorrente **Gabarito:** B. **Justificativa:** Após o prazo de tolerância, os lucros cessantes pelo atraso na entrega do imóvel são presumidos, calculados pelo aluguel, e não dependem de prova.
 
@@ -3875,13 +4360,15 @@ Art. 402. Salvo as exceções expressamente previstas em lei, as perdas e danos 
 
 **Art. 1345 · Lei 10.406**
 
-Art. 1345. O adquirente de unidade responde pelos débitos do alienante, em relação ao condomínio, inclusive multas e juros moratórios.
+**Art. 1345.** O adquirente de unidade responde pelos débitos do alienante, em relação ao condomínio, inclusive multas e juros moratórios.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Com base na jurisprudência majoritária e atual do Superior Tribunal de Justiça (STJ), julgue o próximo item. Se o compromisso de compra e venda do imóvel situado em condomínio edilício não for levado a registro, as despesas de condomínio serão de responsabilidade exclusiva do promitente vendedor. **Gabarito:** Errado. **Justificativa:** Sem registro do compromisso de compra e venda, a responsabilidade pelas despesas condominiais não é exclusiva do promitente vendedor; depende de quem tem posse e ciência, e não exclusiva do vendedor.
 
 **Art. 490 · Lei 10.406**
 
-Art. 490. Salvo cláusula em contrário, ficarão as despesas de escritura e registro a cargo do comprador, e a cargo do vendedor as da tradição.
+**Art. 490.** Salvo cláusula em contrário, ficarão as despesas de escritura e registro a cargo do ==comprador==, e a cargo do vendedor as da tradição.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Compra e venda no Direito Civil, julgue o item a seguir. Salvo cláusula em contrário, ficam a cargo do vendedor as despesas de escritura e registro, e a cargo do comprador as despesas da tradição. **Gabarito:** Errado. **Justificativa:** Salvo cláusula em contrário, escritura e registro ficam a cargo do comprador e a tradição a cargo do vendedor; o item inverteu as partes.
 
@@ -3941,9 +4428,12 @@ Aplicam-se à troca (permuta) as disposições da compra e venda, com duas modif
 
 **Art. 533 · Lei 10.406**
 
-Art. 533. Aplicam-se à troca as disposições referentes à compra e venda, com as seguintes modificações:
-  - I - salvo disposição em contrário, cada um dos contratantes pagará por metade as despesas com o instrumento da troca;
-  - II - é anulável a troca de valores desiguais entre ascendentes e descendentes, sem consentimento dos outros descendentes e do cônjuge do alienante.
+**Art. 533.** Aplicam-se à ==troca== as disposições referentes à ==compra e venda==, com as seguintes modificações:
+
+I - salvo disposição em contrário, cada um dos contratantes pagará por ==metade== as ==despesas== com o instrumento da ==troca==;
+
+II - é anulável a ==troca== de valores desiguais entre ascendentes e descendentes, sem consentimento dos outros descendentes e do cônjuge do alienante.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Troca ou permuta no Direito Civil, julgue o item a seguir. É anulável a troca de valores desiguais entre ascendentes e descendentes quando realizada sem o consentimento dos outros descendentes e do cônjuge do alienante. **Gabarito:** Certo. **Justificativa:** A troca de valores desiguais entre ascendentes e descendentes sem consentimento dos demais descendentes e do cônjuge é anulável.
 
@@ -3951,39 +4441,47 @@ Art. 533. Aplicam-se à troca as disposições referentes à compra e venda, com
 
 **Art. 481 · Lei 10.406**
 
-Art. 481. Pelo contrato de compra e venda, um dos contratantes se obriga a transferir o domínio de certa coisa, e o outro, a pagar-lhe certo preço em dinheiro.
+**Art. 481.** Pelo contrato de ==compra e venda==, um dos contratantes se obriga a transferir o domínio de certa coisa, e o outro, a pagar-lhe certo ==preço== em dinheiro.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Troca ou permuta no Direito Civil, julgue o item a seguir. Na compra e venda, quando pura, o contrato é considerado obrigatório e perfeito desde que as partes concordem quanto ao objeto e ao preço, regra que se aplica à troca, observadas as modificações legais específicas. **Gabarito:** Certo. **Justificativa:** A compra e venda pura é obrigatória e perfeita quando há acordo sobre coisa e preço, regra aplicável à troca com as modificações legais.
 
 **Art. 483 · Lei 10.406**
 
-Art. 483. A compra e venda pode ter por objeto coisa atual ou futura. Neste caso, ficará sem efeito o contrato se esta não vier a existir, salvo se a intenção das partes era de concluir contrato aleatório.
+**Art. 483.** A ==compra e venda== pode ter por objeto coisa atual ou futura. Neste caso, ficará ==sem efeito== o contrato se esta não vier a existir, salvo se a intenção das partes era de concluir contrato aleatório.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Troca ou permuta no Direito Civil, julgue o item a seguir. A compra e venda pode ter por objeto coisa futura; nessa hipótese, se a coisa não vier a existir, o contrato ficará sem efeito, salvo se a intenção das partes era concluir contrato aleatório. **Gabarito:** Certo. **Justificativa:** A compra e venda pode ter coisa futura; se não existir, o contrato fica sem efeito, salvo intenção de contrato aleatório.
 
 **Art. 484 · Lei 10.406**
 
-Art. 484. Se a venda se realizar à vista de amostras, protótipos ou modelos, entender-se-á que o vendedor assegura ter a coisa as qualidades que a elas correspondem.
-  - Parágrafo único. Prevalece a amostra, o protótipo ou o modelo, se houver contradição ou diferença com a maneira pela qual se descreveu a coisa no contrato.
+**Art. 484.** Se a venda se realizar à vista de amostras, protótipos ou modelos, entender-se-á que o vendedor assegura ter a coisa as qualidades que a elas correspondem.
+
+Parágrafo único. Prevalece a amostra, o protótipo ou o modelo, se houver contradição ou diferença com a maneira pela qual se descreveu a coisa no contrato.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Troca ou permuta no Direito Civil, julgue o item a seguir. Se a venda se realizar à vista de amostras, protótipos ou modelos, havendo contradição entre estes e a descrição da coisa feita no contrato, prevalecerá a descrição contratual. **Gabarito:** Errado. **Justificativa:** Na venda à vista de amostras, protótipos ou modelos, havendo contradição com a descrição do contrato, prevalece a amostra, e não a descrição contratual.
 
 **Art. 485 · Lei 10.406**
 
-Art. 485. A fixação do preço pode ser deixada ao arbítrio de terceiro, que os contratantes logo designarem ou prometerem designar. Se o terceiro não aceitar a incumbência, ficará sem efeito o contrato, salvo quando acordarem os contratantes designar outra pessoa.
+**Art. 485.** A fixação do ==preço== pode ser deixada ao arbítrio de terceiro, que os contratantes logo designarem ou prometerem designar. Se o terceiro não aceitar a incumbência, ficará ==sem efeito== o contrato, salvo quando acordarem os contratantes designar outra pessoa.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Troca ou permuta no Direito Civil, julgue o item a seguir. A fixação do preço pode ser deixada ao arbítrio de terceiro designado pelos contratantes; se o terceiro não aceitar a incumbência, o contrato ficará sem efeito, salvo se os contratantes acordarem em designar outra pessoa. **Gabarito:** Certo. **Justificativa:** O preço pode ficar ao arbítrio de terceiro; se ele não aceitar, o contrato fica sem efeito, salvo acordo para designar outra pessoa.
 
 **Art. 488 · Lei 10.406**
 
-Art. 488. Convencionada a venda sem fixação de preço ou de critérios para a sua determinação, se não houver tabelamento oficial, entende-se que as partes se sujeitaram ao preço corrente nas vendas habituais do vendedor.
-  - Parágrafo único. Na falta de acordo, por ter havido diversidade de preço, prevalecerá o termo médio.
+**Art. 488.** Convencionada a venda sem fixação de ==preço== ou de critérios para a sua determinação, se não houver tabelamento oficial, entende-se que as partes se sujeitaram ao ==preço== corrente nas vendas habituais do vendedor.
+
+Parágrafo único. Na falta de acordo, por ter havido diversidade de ==preço==, prevalecerá o termo médio.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Troca ou permuta no Direito Civil, julgue o item a seguir. Convencionada a venda sem fixação de preço ou de critérios para sua determinação, e inexistindo tabelamento oficial, entende-se que as partes se sujeitaram ao preço corrente nas vendas habituais do vendedor; havendo diversidade de preço e falta de acordo, prevalecerá o maior preço praticado. **Gabarito:** Errado. **Justificativa:** Sem fixação de preço, aplica-se o preço corrente das vendas habituais do vendedor; havendo diversidade e falta de acordo, prevalece o termo médio, e não o maior preço.
 
 **Art. 489 · Lei 10.406**
 
-Art. 489. Nulo é o contrato de compra e venda, quando se deixa ao arbítrio exclusivo de uma das partes a fixação do preço.
+**Art. 489.** Nulo é o contrato de ==compra e venda==, quando se deixa ao arbítrio exclusivo de uma das partes a fixação do ==preço==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Troca ou permuta no Direito Civil, julgue o item a seguir. É nulo o contrato de compra e venda quando a fixação do preço é deixada ao arbítrio exclusivo de uma das partes. **Gabarito:** Certo. **Justificativa:** É nulo o contrato de compra e venda cujo preço fica ao arbítrio exclusivo de uma das partes.
 
@@ -4032,8 +4530,10 @@ A doação far-se-á por escritura pública ou instrumento particular, sendo con
 
 **Art. 541 · Lei 10.406**
 
-Art. 541. A doação far-se-á por escritura pública ou instrumento particular.
-  - Parágrafo único. A doação verbal será válida, se, versando sobre bens móveis e de pequeno valor, se lhe seguir incontinenti a tradição.
+**Art. 541.** A ==doação== far-se-á por escritura pública ou instrumento particular.
+
+Parágrafo único. A ==doação== verbal será válida, se, versando sobre ==bens móveis== e de pequeno valor, se lhe seguir incontinenti a ==tradição==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** De acordo com o disposto no Código Civil e com a jurisprudência do STJ, a doação - A) independe de aceitação do donatário para ter validade, bastando a manifestação unilateral do doador. - B) pode incluir todos os bens do doador, ainda que sem reserva de parte suficiente para sua subsistência. - C) é contrato solene, admitindo-se a forma verbal apenas quando se tratar de bens imóveis de pequeno valor, desde que haja imediato registro. - D) é contrato formal, não sendo admitida a forma verbal em nenhuma hipótese. - E) é contrato solene, admitindo-se a forma verbal apenas quando se tratar de bens móveis de pequeno valor e desde que haja imediata tradição. **Gabarito:** E. **Justificativa:** Doação é contrato solene; a forma verbal só vale para bens móveis de pequeno valor com tradição imediata.
 
@@ -4041,7 +4541,8 @@ Art. 541. A doação far-se-á por escritura pública ou instrumento particular.
 
 **Art. 544 · Lei 10.406**
 
-Art. 544. A doação de ascendentes a descendentes, ou de um cônjuge a outro, importa adiantamento do que lhes cabe por herança.
+**Art. 544.** A ==doação== de ascendentes a descendentes, ou de um cônjuge a outro, importa ==adiantamento== do que lhes cabe por herança.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Acerca de contrato de doação e seus efeitos, assinale a opção correta. - A) O contrato de doação deve sempre ser realizado de forma escrita. - B) É válida a doação de ascendente a descendente, ou de um cônjuge a outro, sendo que essa liberalidade implica em adiantamento do que lhes couber por herança. - C) Não se admite a doação ao nascituro, pois o início da personalidade jurídica da pessoa natural ocorre do nascimento com vida. - D) O doador pode estipular que os bens doados voltem ao seu patrimônio se sobreviver ao donatário, prevalecendo a cláusula de reversão perante terceiros. - E) A doação pura feita ao absolutamente incapaz necessita da aceitação do seu representante legal. **Gabarito:** B. **Justificativa:** A doação de ascendente a descendente ou entre cônjuges é válida e adiantamento da herança, e não proibida.
 
@@ -4049,7 +4550,8 @@ Art. 544. A doação de ascendentes a descendentes, ou de um cônjuge a outro, i
 
 **Art. 539 · Lei 10.406**
 
-Art. 539. O doador pode fixar prazo ao donatário, para declarar se aceita ou não a liberalidade. Desde que o donatário, ciente do prazo, não faça, dentro dele, a declaração, entender-se-á que aceitou, se a doação não for sujeita a encargo.
+**Art. 539.** O doador pode fixar ==prazo== ao donatário, para declarar se aceita ou não a liberalidade. Desde que o donatário, ciente do ==prazo==, não faça, dentro dele, a declaração, entender-se-á que aceitou, se a ==doação== não for sujeita a encargo.
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** Juliana devia a Paulo R$ 1 mil por serviços prestados. Para o pagamento da dívida, e como forma de gratificá-lo, Juliana doou-lhe um anel de ouro no valor de R$ 10 mil. No que se refere a essa situação hipotética, assinale a opção correta. - A) Juliana deverá efetivar a doação por escritura pública. - B) Se Paulo for absolutamente incapaz, dispensa-se a aceitação por seu representante legal. - C) Juliana poderá disciplinar que o anel será transferido a sua filha, em caso de morte de Paulo. - D) Caso Juliana assinale prazo para o aceite e não obtenha resposta, será presumido que Paulo aceitou a doação, se ciente do prazo estipulado. - E) Juliana poderá, no mesmo ato que se efetivar a doação, renunciar a seu direito de revogar a doação por ingratidão. **Gabarito:** D. **Justificativa:** Se o doador fixa prazo e o donatário ciente se cala, presume-se aceita a doação, e não recusada.
 
@@ -4057,25 +4559,29 @@ Art. 539. O doador pode fixar prazo ao donatário, para declarar se aceita ou n�
 
 **Art. 426 · Lei 10.406**
 
-Art. 426. Não pode ser objeto de contrato a herança de pessoa viva.
+**Art. 426.** Não pode ser objeto de contrato a herança de pessoa viva.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** No que se refere aos contratos, julgue os itens a seguir. I Nas relações contratuais é vedado aos contratantes disporem sobre a herança de pessoa viva. II Diz-se comutativo aquele contrato caracterizado pela incerteza e imprevisibilidade, em que as partes não são capazes de antever os seus efeitos e, por esse motivo, constitui um contrato de risco para as partes. III Nos contratos de compra e venda, se os contratantes não dispuserem de modo diverso, o comprador responde por todos os débitos que gravem sobre a coisa adquirida até o momento da tradição IV No contrato de doação, o doador pode estipular que os bens doados voltem ao seu patrimônio, se sobreviver ao donatário, mas não poderá estabelecer cláusula de reversão em favor de terceiro. Assinale a opção correta. - A) Apenas os itens I e II estão certos. - B) Apenas os itens I e IV estão certos. - C) Apenas os itens II e III estão cert **Gabarito:** B. **Justificativa:** Vedado pacto sobre herança de pessoa viva; na doação, reversão a terceiro é proibida, mas contrato comutativo não é de risco.
 
 **Art. 543 · Lei 10.406**
 
-Art. 543. Se o donatário for absolutamente incapaz, dispensa-se a aceitação, desde que se trate de doação pura.
+**Art. 543.** Se o donatário for absolutamente incapaz, dispensa-se a ==aceitação==, desde que se trate de ==doação== pura.
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** Joana e Mariano são pais de Rafael de 7 anos de idade. O menor está no início de sua vida escolar. Rodrigo, irmão de Joana, decidiu doar ao sobrinho uma quantia em dinheiro. Nessa situação hipotética, a doação - A) deve ser anuída por Rafael. - B) precisa contar com o consentimento de Rafael, expressado pelos pais. - C) é nula e não pode ser convalidada. - D) dispensa aceitação, porque se refere à doação pura e foi realizada em favor de absolutamente incapaz. - E) dispensa consentimento de Rafael, pois se refere a negócio jurídico unilateral. **Gabarito:** D. **Justificativa:** Doação pura a absolutamente incapaz dispensa aceitação, e não consentimento dos pais.
 
 **Art. 549 · Lei 10.406**
 
-Art. 549. Nula é também a doação quanto à parte que exceder à de que o doador, no momento da liberalidade, poderia dispor em testamento.
+**Art. 549.** Nula é também a ==doação== quanto à parte que exceder à de que o doador, no momento da liberalidade, poderia dispor em testamento.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Considerando o Código Civil e a jurisprudência dos tribunais superiores, julgue o item a seguir, relativo à doação, aos direitos reais e aos direitos das sucessões. O excesso configurador da doação inoficiosa deve ser verificado no momento da liberalidade, e não na data do falecimento do doador nem na data da abertura da sucessão. **Gabarito:** Certo. **Justificativa:** O excesso da doação inoficiosa é aferido no momento da liberalidade (data da doação), segundo o Código Civil.
 
 **Art. 550 · Lei 10.406**
 
-Art. 550. A doação do cônjuge adúltero ao seu cúmplice pode ser anulada pelo outro cônjuge, ou por seus herdeiros necessários, até dois anos depois de dissolvida a sociedade conjugal.
+**Art. 550.** A ==doação== do cônjuge adúltero ao seu cúmplice pode ser anulada pelo outro cônjuge, ou por seus herdeiros necessários, até dois anos depois de dissolvida a sociedade conjugal.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Doação no Direito Civil, julgue o item a seguir. A doação do cônjuge adúltero ao seu cúmplice pode ser anulada pelo outro cônjuge ou por seus herdeiros necessários, até cinco anos depois de dissolvida a sociedade conjugal. **Gabarito:** Errado. **Justificativa:** A doação do cônjuge adúltero ao cúmplice é anulável pelo outro cônjuge ou herdeiros necessários até dois anos após dissolvida a sociedade conjugal, e não cinco anos.
 
@@ -4132,7 +4638,8 @@ O comodato é o empréstimo gratuito de coisas não fungíveis e perfaz-se com a
 
 **Art. 581 · Lei 10.406**
 
-Art. 581. Se o comodato não tiver prazo convencional, presumir-se-lhe-á o necessário para o uso concedido; não podendo o comodante, salvo necessidade imprevista e urgente, reconhecida pelo juiz, suspender o uso e gozo da coisa emprestada, antes de findo o prazo convencional, ou o que se determine pelo uso outorgado.
+**Art. 581.** Se o ==comodato== não tiver prazo convencional, presumir-se-lhe-á o necessário para o uso concedido; não podendo o ==comodante==, salvo necessidade imprevista e urgente, reconhecida pelo juiz, suspender o uso e gozo da coisa emprestada, antes de findo o prazo convencional, ou o que se determine pelo uso outorgado.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Acerca de comodato e locação para terceiros, julgue o item a seguir. O contrato de comodato pode ser rescindido unilateralmente pelo comodante, a qualquer momento, sem necessidade de justificativa ou de aviso prévio ao comodatário. **Gabarito:** Errado. **Justificativa:** Comodato com prazo ou uso determinado só permite retomada antes do fim por necessidade urgente e imprevista reconhecida pelo juiz, e não a qualquer momento, sem justificativa.
 
@@ -4140,10 +4647,14 @@ Art. 581. Se o comodato não tiver prazo convencional, presumir-se-lhe-á o nece
 
 **Art. 592 · Lei 10.406**
 
-Art. 592. Não se tendo convencionado expressamente, o prazo do mútuo será:
-  - I - até a próxima colheita, se o mútuo for de produtos agrícolas, assim para o consumo, como para semeadura;
-  - II - de trinta dias, pelo menos, se for de dinheiro;
-  - III - do espaço de tempo que declarar o mutuante, se for de qualquer outra coisa fungível.
+**Art. 592.** Não se tendo convencionado expressamente, o prazo do ==mútuo== será:
+
+I - até a próxima colheita, se o ==mútuo== for de produtos agrícolas, assim para o consumo, como para semeadura;
+
+II - de trinta dias, pelo menos, se for de dinheiro;
+
+III - do espaço de tempo que declarar o mutuante, se for de qualquer outra coisa fungível.
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** Acerca das espécies de contratos regulados pelo Código Civil, julgue os itens seguintes. I O mútuo é o empréstimo de coisa fungível, enquanto o comodato é o empréstimo de coisas não fungíveis. II O contrato de mútuo feneratício é uma modalidade de contratação unilateral onerosa, cujo prazo deve ser de pelo menos trinta dias caso não tenha sido convencionado expressamente outro e o objeto for dinheiro. III O contrato de prestação de serviços não poderá ser convencionado por mais de dois anos e, caso o contratado não saiba ler e escrever, o instrumento poderá ser assinado a rogo e subscrito por três testemunhas. IV Caso o prestador de serviço seja despedido sem justa causa, a outra parte deverá lhe pagar por inteiro a retribuição que lhe tocaria de então até o termo legal do contrato. Estão certos apenas os itens - A) I e II. - B) I e III. - C) III e IV. - D) I, II e IV. - E) II, III e IV. **Gabarito:** A. **Justificativa:** Estão certos o conceito de mútuo e comodato e o prazo mínimo de trinta dias no mútuo de dinheiro; e não dois anos de prazo máximo nem pagamento integral na despedida.
 
@@ -4153,31 +4664,36 @@ Art. 592. Não se tendo convencionado expressamente, o prazo do mútuo será:
 
 **Art. 582 · Lei 10.406**
 
-Art. 582. O comodatário é obrigado a conservar, como se sua própria fora, a coisa emprestada, não podendo usá-la senão de acordo com o contrato ou a natureza dela, sob pena de responder por perdas e danos. O comodatário constituído em mora, além de por ela responder, pagará, até restituí-la, o aluguel da coisa que for arbitrado pelo comodante.
+**Art. 582.** O ==comodatário== é obrigado a conservar, como se sua própria fora, a coisa emprestada, não podendo usá-la senão de acordo com o contrato ou a natureza dela, sob pena de responder por perdas e danos. O ==comodatário== constituído em mora, além de por ela responder, pagará, até restituí-la, o ==aluguel== da coisa que for arbitrado pelo ==comodante==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Acerca da responsabilidade civil, dos contratos e da validade do negócio jurídico, julgue o item subsequente. Suponha que Carlos firme com Alfredo um contrato por meio do qual empreste a este, gratuitamente, um imóvel de sua propriedade, por um período de doze meses, e que, findo o prazo ajustado, Alfredo se recuse a devolver o imóvel a Carlos. Nesse caso, Carlos poderá exigir de Alfredo o pagamento de aluguel pelo imóvel, até que este lhe restitua o bem. **Gabarito:** Certo. **Justificativa:** Findo o prazo, o comodatário em mora deve aluguel arbitrado pelo comodante até restituir a coisa.
 
 **Art. 579 · Lei 10.406**
 
-Art. 579. O comodato é o empréstimo gratuito de coisas não fungíveis. Perfaz-se com a tradição do objeto.
+**Art. 579.** O ==comodato== é o empréstimo gratuito de coisas não fungíveis. Perfaz-se com a tradição do objeto.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Empréstimo no Direito Civil, julgue o item a seguir. O comodato é o empréstimo gratuito de coisas não fungíveis e se aperfeiçoa com a tradição do objeto, não bastando o simples acordo de vontades entre as partes. **Gabarito:** Certo. **Justificativa:** O comodato é empréstimo gratuito de coisa não fungível e é contrato real, só se aperfeiçoa com a tradição.
 
 **Art. 580 · Lei 10.406**
 
-Art. 580. Os tutores, curadores e em geral todos os administradores de bens alheios não poderão dar em comodato, sem autorização especial, os bens confiados à sua guarda.
+**Art. 580.** Os tutores, curadores e em geral todos os administradores de bens alheios não poderão dar em ==comodato==, sem autorização especial, os bens confiados à sua guarda.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Empréstimo no Direito Civil, julgue o item a seguir. Tutores, curadores e administradores de bens alheios podem dar em comodato os bens confiados à sua guarda, desde que o façam de forma gratuita, sendo dispensável autorização especial. **Gabarito:** Errado. **Justificativa:** Tutores, curadores e administradores de bens alheios não podem dar em comodato os bens sob sua guarda sem autorização especial; ser gratuito não dispensa a autorização.
 
 **Art. 583 · Lei 10.406**
 
-Art. 583. Se, correndo risco o objeto do comodato juntamente com outros do comodatário, antepuser este a salvação dos seus abandonando o do comodante, responderá pelo dano ocorrido, ainda que se possa atribuir a caso fortuito, ou força maior.
+**Art. 583.** Se, correndo risco o objeto do ==comodato== juntamente com outros do ==comodatário==, antepuser este a salvação dos seus abandonando o do ==comodante==, responderá pelo dano ocorrido, ainda que se possa atribuir a caso fortuito, ou força maior.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Empréstimo no Direito Civil, julgue o item a seguir. O comodatário que, havendo risco ao objeto emprestado juntamente com bens seus, antepõe a salvação dos próprios bens e abandona o do comodante, só responde pelo dano se este decorrer de culpa, ficando isento em caso fortuito ou força maior. **Gabarito:** Errado. **Justificativa:** Comodatário que prefere salvar os próprios bens e abandona o do comodante responde pelo dano, ainda que decorrente de caso fortuito ou força maior.
 
 **Art. 584 · Lei 10.406**
 
-Art. 584. O comodatário não poderá jamais recobrar do comodante as despesas feitas com o uso e gozo da coisa emprestada.
+**Art. 584.** O ==comodatário== não poderá jamais recobrar do ==comodante== as despesas feitas com o uso e gozo da coisa emprestada.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Empréstimo no Direito Civil, julgue o item a seguir. O comodatário não pode recobrar do comodante as despesas feitas com o uso e gozo da coisa emprestada, e, havendo vários comodatários simultâneos da mesma coisa, estes respondem solidariamente perante o comodante. **Gabarito:** Certo. **Justificativa:** Comodatário não recobra despesas de uso e gozo da coisa, e comodatários simultâneos respondem solidariamente perante o comodante.
 
@@ -4185,7 +4701,8 @@ Art. 584. O comodatário não poderá jamais recobrar do comodante as despesas f
 
 **Art. 588 · Lei 10.406**
 
-Art. 588. O mútuo feito a pessoa menor, sem prévia autorização daquele sob cuja guarda estiver, não pode ser reavido nem do mutuário, nem de seus fiadores.
+**Art. 588.** O ==mútuo== feito a pessoa menor, sem prévia autorização daquele sob cuja guarda estiver, não pode ser reavido nem do mutuário, nem de seus fiadores.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Empréstimo no Direito Civil, julgue o item a seguir. O mútuo feito a menor sem prévia autorização de quem detenha sua guarda não pode ser reavido do mutuário nem de seus fiadores, mas essa regra cessa se o empréstimo reverteu em benefício do menor ou se este o obteve maliciosamente. **Gabarito:** Certo. **Justificativa:** Mútuo a menor sem autorização do responsável não pode ser reavido, salvo se reverteu em benefício do menor ou se este o obteve maliciosamente.
 
@@ -4245,7 +4762,8 @@ A prestação de serviço que não esteja sujeita às leis trabalhistas nem a le
 
 **Art. 593 · Lei 10.406**
 
-Art. 593. A prestação de serviço, que não estiver sujeita às leis trabalhistas ou a lei especial, reger-se-á pelas disposições deste Capítulo.
+**Art. 593.** A ==prestação de serviço==, que não estiver sujeita às leis trabalhistas ou a lei especial, reger-se-á pelas disposições deste Capítulo.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** O contrato de prestação de serviços, previsto no Código Civil, deve ser identificado, de acordo com as diversas formas de classificação utilizadas pela doutrina, como - A) aleatório e informal. - B) aleatório e solene. - C) comutativo e informal. - D) comutativo e solene. **Gabarito:** C. **Justificativa:** Prestação de serviços é contrato comutativo e de forma livre, isto é, informal; e não aleatório nem solene.
 
@@ -4255,13 +4773,15 @@ Art. 593. A prestação de serviço, que não estiver sujeita às leis trabalhis
 
 **Art. 597 · Lei 10.406**
 
-Art. 597. A retribuição pagar-se-á depois de prestado o serviço, se, por convenção, ou costume, não houver de ser adiantada, ou paga em prestações.
+**Art. 597.** A ==retribuição== pagar-se-á depois de ==prestado== o ==serviço==, se, por convenção, ou costume, não houver de ser adiantada, ou paga em prestações.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Marcelo, como profissional liberal, prestou serviços a Fernanda por valor certo a ser pago ao final da prestação do serviço. Realizado o objeto do contrato, Fernanda não cumpriu a sua obrigação de adimplir o valor acordado. Considerando a situação hipotética precedente, julgue o item a seguir, à luz do Código Civil. Como regra, a retribuição pelo serviço deve ser paga antes de este ser prestado, de modo que é necessário estabelecer em contrato o pagamento apenas após a execução do serviço. **Gabarito:** Errado. **Justificativa:** Salvo convenção ou costume, a retribuição é paga depois de prestado o serviço, e não antes.
 
 **Art. 595 · Lei 10.406**
 
-Art. 595. No contrato de prestação de serviço, quando qualquer das partes não souber ler, nem escrever, o instrumento poderá ser assinado a rogo e subscrito por duas testemunhas.
+**Art. 595.** No contrato de ==prestação de serviço==, quando qualquer das partes não souber ler, nem escrever, o instrumento poderá ser assinado a rogo e subscrito por duas testemunhas.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Prestação de serviço no Direito Civil, julgue o item a seguir. No contrato de prestação de serviço, quando qualquer das partes não souber ler nem escrever, o instrumento poderá ser assinado a rogo e subscrito por duas testemunhas. **Gabarito:** Certo. **Justificativa:** Se a parte não souber ler nem escrever, o instrumento pode ser assinado a rogo e subscrito por duas testemunhas.
 
@@ -4269,13 +4789,15 @@ Art. 595. No contrato de prestação de serviço, quando qualquer das partes nã
 
 **Art. 596 · Lei 10.406**
 
-Art. 596. Não se tendo estipulado, nem chegado a acordo as partes, fixar-se-á por arbitramento a retribuição, segundo o costume do lugar, o tempo de serviço e sua qualidade.
+**Art. 596.** Não se tendo estipulado, nem chegado a acordo as partes, fixar-se-á por arbitramento a ==retribuição==, segundo o costume do lugar, o tempo de ==serviço== e sua qualidade.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Prestação de serviço no Direito Civil, julgue o item a seguir. Não tendo as partes estipulado a retribuição pela prestação de serviço, nem chegado a acordo, ela será fixada por arbitramento, segundo exclusivamente o tempo de serviço prestado, sendo irrelevantes o costume do lugar e a qualidade do serviço. **Gabarito:** Errado. **Justificativa:** Sem estipulação nem acordo, a retribuição é fixada por arbitramento, segundo o costume do lugar, o tempo e a qualidade, e não exclusivamente o tempo.
 
 **Art. 598 · Lei 10.406**
 
-Art. 598. A prestação de serviço não se poderá convencionar por mais de quatro anos, embora o contrato tenha por causa o pagamento de dívida de quem o presta, ou se destine à execução de certa e determinada obra. Neste caso, decorridos quatro anos, dar-se-á por findo o contrato, ainda que não concluída a obra.
+**Art. 598.** A ==prestação de serviço== não se poderá convencionar por mais de quatro anos, embora o contrato tenha por causa o pagamento de dívida de quem o presta, ou se destine à execução de certa e determinada obra. Neste caso, decorridos quatro anos, dar-se-á por findo o contrato, ainda que não concluída a obra.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Prestação de serviço no Direito Civil, julgue o item a seguir. A prestação de serviço não pode ser convencionada por mais de quatro anos, ainda que se destine à execução de certa e determinada obra. Decorrido esse prazo, o contrato se dá por findo, mesmo que a obra não tenha sido concluída. **Gabarito:** Certo. **Justificativa:** Prestação de serviço não passa de quatro anos, mesmo para obra certa; findo o prazo, o contrato termina ainda que a obra não esteja concluída.
 
@@ -4283,24 +4805,32 @@ Art. 598. A prestação de serviço não se poderá convencionar por mais de qua
 
 **Art. 599 · Lei 10.406**
 
-Art. 599. Não havendo prazo estipulado, nem se podendo inferir da natureza do contrato, ou do costume do lugar, qualquer das partes, a seu arbítrio, mediante prévio aviso, pode resolver o contrato.
-  - Parágrafo único. Dar-se-á o aviso:
-  - I - com antecedência de oito dias, se o salário se houver fixado por tempo de um mês, ou mais;
-  - II - com antecipação de quatro dias, se o salário se tiver ajustado por semana, ou quinzena;
-  - III - de véspera, quando se tenha contratado por menos de sete dias.
+**Art. 599.** Não havendo prazo estipulado, nem se podendo inferir da natureza do contrato, ou do costume do lugar, qualquer das partes, a seu arbítrio, mediante prévio aviso, pode resolver o contrato.
+
+Parágrafo único. Dar-se-á o aviso:
+
+I - com antecedência de oito dias, se o salário se houver fixado por tempo de um mês, ou mais;
+
+II - com antecipação de quatro dias, se o salário se tiver ajustado por semana, ou quinzena;
+
+III - de véspera, quando se tenha contratado por menos de sete dias.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Prestação de serviço no Direito Civil, julgue o item a seguir. Não havendo prazo estipulado nem sendo possível inferi-lo da natureza do contrato ou do costume do lugar, qualquer das partes pode resolver o contrato mediante prévio aviso. Se o salário foi fixado por tempo de um mês ou mais, o aviso deve ser dado com antecedência de quatro dias. **Gabarito:** Errado. **Justificativa:** Sem prazo, qualquer parte pode resolver mediante aviso prévio; se o salário é de um mês ou mais, o aviso é de oito dias, e não quatro dias.
 
 **Art. 602 · Lei 10.406**
 
-Art. 602. O prestador de serviço contratado por tempo certo, ou por obra determinada, não se pode ausentar, ou despedir, sem justa causa, antes de preenchido o tempo, ou concluída a obra.
-  - Parágrafo único. Se se despedir sem justa causa, terá direito à retribuição vencida, mas responderá por perdas e danos. O mesmo dar-se-á, se despedido por justa causa.
+**Art. 602.** O prestador de ==serviço== contratado por tempo certo, ou por obra determinada, não se pode ausentar, ou despedir, sem justa causa, antes de preenchido o tempo, ou concluída a obra.
+
+Parágrafo único. Se se despedir sem justa causa, terá direito à ==retribuição== vencida, mas responderá por perdas e danos. O mesmo dar-se-á, se despedido por justa causa.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Prestação de serviço no Direito Civil, julgue o item a seguir. O prestador de serviço contratado por tempo certo que se despedir sem justa causa antes de preenchido o prazo terá direito à retribuição vencida, mas responderá por perdas e danos. A mesma consequência se aplica se ele for despedido por justa causa. **Gabarito:** Certo. **Justificativa:** Prestador contratado por tempo certo que se despede sem justa causa recebe a retribuição vencida, mas responde por perdas e danos; o mesmo vale se for despedido por justa causa.
 
 **Art. 603 · Lei 10.406**
 
-Art. 603. Se o prestador de serviço for despedido sem justa causa, a outra parte será obrigada a pagar-lhe por inteiro a retribuição vencida, e por metade a que lhe tocaria de então ao termo legal do contrato.
+**Art. 603.** Se o prestador de ==serviço== for despedido sem justa causa, a outra parte será obrigada a pagar-lhe por inteiro a ==retribuição== vencida, e por metade a que lhe tocaria de então ao termo legal do contrato.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Prestação de serviço no Direito Civil, julgue o item a seguir. Se o prestador de serviço for despedido sem justa causa, a outra parte será obrigada a pagar-lhe por inteiro a retribuição vencida e, por inteiro também, a que lhe tocaria de então até o termo legal do contrato. **Gabarito:** Errado. **Justificativa:** Prestador despedido sem justa causa recebe a retribuição vencida e, por metade, a vincenda até o termo, e não por inteiro.
 
@@ -4358,9 +4888,12 @@ Na empreitada, o empreiteiro pode contribuir só com trabalho (mão de obra) ou 
 
 **Art. 610 · Lei 10.406**
 
-Art. 610. O empreiteiro de uma obra pode contribuir para ela só com seu trabalho ou com ele e os materiais.
-  - § 1º A obrigação de fornecer os materiais não se presume; resulta da lei ou da vontade das partes.
-  - § 2º O contrato para elaboração de um projeto não implica a obrigação de executá-lo, ou de fiscalizar-lhe a execução.
+**Art. 610.** O ==empreiteiro== de uma obra pode contribuir para ela só com seu ==trabalho== ou com ele e os ==materiais==.
+
+§ 1º A obrigação de fornecer os ==materiais== ==não se presume==; resulta da lei ou da vontade das partes.
+
+§ 2º O contrato para elaboração de um projeto não implica a obrigação de executá-lo, ou de fiscalizar-lhe a execução.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Empreitada no Direito Civil, julgue o item a seguir. O contrato para elaboração de um projeto implica, em regra, a obrigação de o projetista executar a obra e fiscalizar-lhe a execução. **Gabarito:** Errado. **Justificativa:** Contrato para elaborar projeto não implica, em regra, obrigação de executar a obra nem de fiscalizá-la.
 
@@ -4370,21 +4903,26 @@ Art. 610. O empreiteiro de uma obra pode contribuir para ela só com seu trabalh
 
 **Art. 612 · Lei 10.406**
 
-Art. 612. Se o empreiteiro só forneceu mão-de-obra, todos os riscos em que não tiver culpa correrão por conta do dono.
+**Art. 612.** Se o ==empreiteiro== só forneceu mão-de-obra, todos os ==riscos== em que não tiver ==culpa== correrão por conta do dono.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** A respeito da prescrição no direito civil, dos contratos, da hipoteca, da propriedade e do negócio jurídico, julgue o item subsequente. Nas empreitadas, caso o empreiteiro tenha fornecido apenas mão de obra, os riscos correrão, independentemente de culpa, por conta do dono da obra. **Gabarito:** Errado. **Justificativa:** Na empreitada só de mão de obra, o dono suporta os riscos em que o empreiteiro não tiver culpa, e não independentemente de culpa.
 
 **Art. 611 · Lei 10.406**
 
-Art. 611. Quando o empreiteiro fornece os materiais, correm por sua conta os riscos até o momento da entrega da obra, a contento de quem a encomendou, se este não estiver em mora de receber. Mas se estiver, por sua conta correrão os riscos.
+**Art. 611.** Quando o ==empreiteiro== fornece os ==materiais==, correm por sua conta os ==riscos== até o momento da ==entrega da obra==, a contento de quem a encomendou, se este não estiver em mora de receber. Mas se estiver, por sua conta correrão os ==riscos==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Empreitada no Direito Civil, julgue o item a seguir. Quando o empreiteiro fornece os materiais, os riscos correm por sua conta até o momento da entrega da obra a contento de quem a encomendou, mas, se o dono da obra estiver em mora de receber, os riscos passam a correr por conta deste. **Gabarito:** Certo. **Justificativa:** Se o empreiteiro fornece os materiais, os riscos correm por sua conta até a entrega, salvo mora do dono da obra em receber.
 
 **Art. 614 · Lei 10.406**
 
-Art. 614. Se a obra constar de partes distintas, ou for de natureza das que se determinam por medida, o empreiteiro terá direito a que também se verifique por medida, ou segundo as partes em que se dividir, podendo exigir o pagamento na proporção da obra executada.
-  - § 1º Tudo o que se pagou presume-se verificado.
-  - § 2º O que se mediu presume-se verificado se, em trinta dias, a contar da medição, não forem denunciados os vícios ou defeitos pelo dono da obra ou por quem estiver incumbido da sua fiscalização.
+**Art. 614.** Se a obra constar de partes distintas, ou for de natureza das que se determinam por medida, o ==empreiteiro== terá direito a que também se verifique por medida, ou segundo as partes em que se dividir, podendo exigir o pagamento na proporção da obra executada.
+
+§ 1º Tudo o que se pagou presume-se verificado.
+
+§ 2º O que se mediu presume-se verificado se, em trinta dias, a contar da medição, não forem denunciados os vícios ou defeitos pelo dono da obra ou por quem estiver incumbido da sua fiscalização.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Empreitada no Direito Civil, julgue o item a seguir. Se a obra constar de partes distintas ou for das que se determinam por medida, o empreiteiro tem direito a que a verificação se faça por medida ou segundo as partes em que se dividir, podendo exigir pagamento proporcional à obra executada. O que se mediu presume-se verificado se, em trinta dias da medição, não forem denunciados vícios ou defeitos pelo dono da obra ou por quem fiscalize a obra. **Gabarito:** Certo. **Justificativa:** Em obra de partes distintas ou por medida, o empreiteiro pode exigir pagamento proporcional; o que se mediu presume-se verificado se não houver denúncia de vícios em trinta dias.
 
@@ -4392,14 +4930,17 @@ Art. 614. Se a obra constar de partes distintas, ou for de natureza das que se d
 
 **Art. 615 · Lei 10.406**
 
-Art. 615. Concluída a obra de acordo com o ajuste, ou o costume do lugar, o dono é obrigado a recebê-la. Poderá, porém, rejeitá-la, se o empreiteiro se afastou das instruções recebidas e dos planos dados, ou das regras técnicas em trabalhos de tal natureza.
+**Art. 615.** Concluída a obra de acordo com o ajuste, ou o costume do lugar, o dono é obrigado a recebê-la. Poderá, porém, rejeitá-la, se o ==empreiteiro== se afastou das instruções recebidas e dos planos dados, ou das regras técnicas em trabalhos de tal natureza.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Empreitada no Direito Civil, julgue o item a seguir. Concluída a obra de acordo com o ajuste ou o costume do lugar, o dono é obrigado a recebê-la, não podendo rejeitá-la em nenhuma hipótese. Se o empreiteiro se afastou das instruções recebidas, o dono deve receber a obra sem qualquer abatimento no preço. **Gabarito:** Errado. **Justificativa:** Concluída a obra conforme o ajuste, o dono deve recebê-la, mas pode rejeitá-la se o empreiteiro se afastou das instruções; também pode recebê-la com abatimento, e não sem abatimento.
 
 **Art. 618 · Lei 10.406**
 
-Art. 618. Nos contratos de empreitada de edifícios ou outras construções consideráveis, o empreiteiro de materiais e execução responderá, durante o prazo irredutível de cinco anos, pela solidez e segurança do trabalho, assim em razão dos materiais, como do solo.
-  - Parágrafo único. Decairá do direito assegurado neste artigo o dono da obra que não propuser a ação contra o empreiteiro, nos cento e oitenta dias seguintes ao aparecimento do vício ou defeito.
+**Art. 618.** Nos contratos de empreitada de edifícios ou outras construções consideráveis, o ==empreiteiro== de ==materiais== e execução responderá, durante o prazo irredutível de cinco anos, pela solidez e segurança do ==trabalho==, assim em razão dos ==materiais==, como do solo.
+
+Parágrafo único. Decairá do direito assegurado neste artigo o dono da obra que não propuser a ação contra o ==empreiteiro==, nos cento e oitenta dias seguintes ao aparecimento do vício ou defeito.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Empreitada no Direito Civil, julgue o item a seguir. Nos contratos de empreitada de edifícios ou outras construções consideráveis, o empreiteiro de materiais e execução responde, durante o prazo irredutível de cinco anos, pela solidez e segurança do trabalho, em razão dos materiais e do solo. O dono da obra decai desse direito se não propuser ação contra o empreiteiro nos cento e oitenta dias seguintes ao aparecimento do vício ou defeito. **Gabarito:** Certo. **Justificativa:** Em edifícios ou construções consideráveis, o empreiteiro responde por cinco anos pela solidez e segurança, e o dono decai se não agir em cento e oitenta dias do vício.
 
@@ -4407,14 +4948,17 @@ Art. 618. Nos contratos de empreitada de edifícios ou outras construções cons
 
 **Art. 619 · Lei 10.406**
 
-Art. 619. Salvo estipulação em contrário, o empreiteiro que se incumbir de executar uma obra, segundo plano aceito por quem a encomendou, não terá direito a exigir acréscimo no preço, ainda que sejam introduzidas modificações no projeto, a não ser que estas resultem de instruções escritas do dono da obra.
-  - Parágrafo único. Ainda que não tenha havido autorização escrita, o dono da obra é obrigado a pagar ao empreiteiro os aumentos e acréscimos, segundo o que for arbitrado, se, sempre presente à obra, por continuadas visitas, não podia ignorar o que se estava passando, e nunca protestou.
+**Art. 619.** Salvo estipulação em contrário, o ==empreiteiro== que se incumbir de executar uma obra, segundo plano aceito por quem a encomendou, não terá direito a exigir acréscimo no preço, ainda que sejam introduzidas modificações no projeto, a não ser que estas resultem de instruções escritas do dono da obra.
+
+Parágrafo único. Ainda que não tenha havido autorização escrita, o dono da obra é obrigado a pagar ao ==empreiteiro== os aumentos e acréscimos, segundo o que for arbitrado, se, sempre presente à obra, por continuadas visitas, não podia ignorar o que se estava passando, e nunca protestou.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Empreitada no Direito Civil, julgue o item a seguir. Salvo estipulação em contrário, o empreiteiro que executa obra segundo plano aceito pelo dono não pode exigir acréscimo no preço por modificações no projeto, a menos que resultem de instruções escritas do dono. Havendo ausência de autorização escrita, o dono jamais será obrigado a pagar os acréscimos, ainda que visitasse continuamente a obra e nunca protestasse. **Gabarito:** Errado. **Justificativa:** Sem autorização escrita, o empreiteiro não cobra acréscimos, mas o dono é obrigado a pagá-los se visitava a obra e nunca protestou, e não jamais.
 
 **Art. 620 · Lei 10.406**
 
-Art. 620. Se ocorrer diminuição no preço do material ou da mão-de-obra superior a um décimo do preço global convencionado, poderá este ser revisto, a pedido do dono da obra, para que se lhe assegure a diferença apurada.
+**Art. 620.** Se ocorrer diminuição no preço do material ou da mão-de-obra superior a um décimo do preço global convencionado, poderá este ser revisto, a pedido do dono da obra, para que se lhe assegure a diferença apurada.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Empreitada no Direito Civil, julgue o item a seguir. Se ocorrer diminuição no preço do material ou da mão-de-obra superior a um quinto do preço global convencionado, este poderá ser revisto a pedido do dono da obra, para que se lhe assegure a diferença apurada. **Gabarito:** Errado. **Justificativa:** O preço global pode ser revisto a pedido do dono se a diminuição do material ou da mão de obra for superior a um décimo, e não um quinto.
 
@@ -4465,8 +5009,10 @@ O depósito é, em regra, gratuito. É oneroso se houver convenção, se resulta
 
 **Art. 628 · Lei 10.406**
 
-Art. 628. O contrato de depósito é gratuito, exceto se houver convenção em contrário, se resultante de atividade negocial ou se o depositário o praticar por profissão.
-  - Parágrafo único. Se o depósito for oneroso e a retribuição do depositário não constar de lei, nem resultar de ajuste, será determinada pelos usos do lugar, e, na falta destes, por arbitramento.
+**Art. 628.** O contrato de ==depósito== é ==gratuito==, exceto se houver convenção em contrário, se resultante de atividade negocial ou se o ==depositário== o praticar por profissão.
+
+Parágrafo único. Se o ==depósito== for oneroso e a retribuição do ==depositário== não constar de lei, nem resultar de ajuste, será determinada pelos usos do lugar, e, na falta destes, por arbitramento.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Depósito no Direito Civil, julgue o item a seguir. O contrato de depósito é, em regra, gratuito, mas será oneroso se houver convenção em contrário, se resultar de atividade negocial ou se o depositário o praticar por profissão. **Gabarito:** Certo. **Justificativa:** Depósito é em regra gratuito, mas é oneroso se convencionado, se resultar de atividade negocial ou se o depositário o pratica por profissão.
 
@@ -4476,14 +5022,17 @@ Art. 628. O contrato de depósito é gratuito, exceto se houver convenção em c
 
 **Art. 395 · Lei 10.406**
 
-Art. 395. Responde o devedor pelos prejuízos a que sua mora der causa, mais juros, atualização dos valores monetários e honorários de advogado.
-  - Parágrafo único. Se a prestação, devido à mora, se tornar inútil ao credor, este poderá enjeitá-la, e exigir a satisfação das perdas e danos.
+**Art. 395.** Responde o devedor pelos prejuízos a que sua mora der causa, mais juros, atualização dos valores monetários e honorários de advogado.
+
+Parágrafo único. Se a prestação, devido à mora, se tornar inútil ao credor, este poderá enjeitá-la, e exigir a satisfação das perdas e danos.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Em ação de inventário, o juízo de direito de determinada comarca deferiu pedido de expedição de alvará judicial por meio do qual autorizou o levantamento de certo valor depositado em conta de depósito judicial em uma instituição bancária. O banco depositário, no entanto, indevidamente recusou-se a proceder a imediata restituição em favor do titular do numerário ali depositado. Nessa situação hipotética, de acordo com o Código Civil e a jurisprudência do STJ, o banco depositário, ao restituir o capital ao titular, deverá fazê-lo acrescido de - A) atualização monetária, apenas. - B) atualização monetária e juros de mora, apenas. - C) atualização monetária, juros de mora e juros remuneratórios. - D) juros de mora e juros remuneratórios, apenas. - E) atualização monetária e juros remuneratórios, apenas. **Gabarito:** B. **Justificativa:** O banco depositário que recusa a restituição devida paga atualização monetária e juros de mora, e não juros remuneratórios.
 
 **Art. 630 · Lei 10.406**
 
-Art. 630. Se o depósito se entregou fechado, colado, selado, ou lacrado, nesse mesmo estado se manterá.
+**Art. 630.** Se o ==depósito== se entregou fechado, colado, selado, ou lacrado, nesse mesmo estado se manterá.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Depósito no Direito Civil, julgue o item a seguir. Quando o depósito é entregue fechado, colado, selado ou lacrado, o depositário deve mantê-lo nesse mesmo estado. **Gabarito:** Certo. **Justificativa:** Depósito entregue fechado, colado, selado ou lacrado deve ser mantido assim pelo depositário.
 
@@ -4491,32 +5040,38 @@ Art. 630. Se o depósito se entregou fechado, colado, selado, ou lacrado, nesse 
 
 **Art. 631 · Lei 10.406**
 
-Art. 631. Salvo disposição em contrário, a restituição da coisa deve dar-se no lugar em que tiver de ser guardada. As despesas de restituição correm por conta do depositante.
+**Art. 631.** Salvo disposição em contrário, a ==restituição== da coisa deve dar-se no lugar em que tiver de ser guardada. As despesas de ==restituição== correm por conta do depositante.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Depósito no Direito Civil, julgue o item a seguir. Salvo disposição em contrário, a restituição da coisa depositada deve ocorrer no lugar em que tiver de ser guardada, e as despesas de restituição correm por conta do depositário. **Gabarito:** Errado. **Justificativa:** Salvo disposição em contrário, a restituição se faz no lugar da guarda, e as despesas correm por conta do depositante, e não do depositário.
 
 **Art. 633 · Lei 10.406**
 
-Art. 633. Ainda que o contrato fixe prazo à restituição, o depositário entregará o depósito logo que se lhe exija, salvo se tiver o direito de retenção a que se refere o art. 644, se o objeto for judicialmente embargado, se sobre ele pender execução, notificada ao depositário, ou se houver motivo razoável de suspeitar que a coisa foi dolosamente obtida.
+**Art. 633.** Ainda que o contrato fixe prazo à ==restituição==, o ==depositário== entregará o ==depósito== logo que se lhe exija, salvo se tiver o direito de retenção a que se refere o art. 644, se o objeto for judicialmente embargado, se sobre ele pender execução, notificada ao ==depositário==, ou se houver motivo razoável de suspeitar que a coisa foi dolosamente obtida.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Depósito no Direito Civil, julgue o item a seguir. Ainda que o contrato fixe prazo para a restituição, o depositário deve entregar o depósito assim que lhe for exigido, ressalvados, entre outros casos, o direito de retenção, o embargo judicial do objeto e a execução pendente sobre ele, notificada ao depositário. **Gabarito:** Certo. **Justificativa:** Mesmo com prazo fixado, o depositário devolve o depósito quando exigido, salvo retenção, embargo judicial, execução pendente notificada ou dúvida plausível sobre o dono.
 
 **Art. 635 · Lei 10.406**
 
-Art. 635. Ao depositário será facultado, outrossim, requerer depósito judicial da coisa, quando, por motivo plausível, não a possa guardar, e o depositante não queira recebê-la.
+**Art. 635.** Ao ==depositário== será facultado, outrossim, requerer ==depósito judicial== da coisa, quando, por motivo plausível, não a possa guardar, e o depositante não queira recebê-la.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Depósito no Direito Civil, julgue o item a seguir. O depositário que, por motivo plausível, não possa guardar a coisa e cujo depositante não queira recebê-la pode requerer o depósito judicial da coisa. **Gabarito:** Certo. **Justificativa:** Havendo motivo plausível para não guardar a coisa e recusa do depositante em recebê-la, o depositário pode requerer o depósito judicial.
 
 **Art. 638 · Lei 10.406**
 
-Art. 638. Salvo os casos previstos nos arts. 633 e 634, não poderá o depositário furtar-se à restituição do depósito, alegando não pertencer a coisa ao depositante, ou opondo compensação, exceto se noutro depósito se fundar.
+**Art. 638.** Salvo os casos previstos nos arts. 633 e 634, não poderá o ==depositário== furtar-se à ==restituição== do ==depósito==, alegando não pertencer a coisa ao depositante, ou opondo compensação, exceto se noutro ==depósito== se fundar.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Depósito no Direito Civil, julgue o item a seguir. O depositário não pode recusar a restituição do depósito alegando que a coisa não pertence ao depositante, nem opondo compensação de qualquer natureza, inclusive a fundada em outro depósito, ressalvados os casos de suspeita de origem dolosa e de embargo ou execução. **Gabarito:** Errado. **Justificativa:** O depositário não pode recusar a restituição por a coisa não ser do depositante nem opor compensação, exceto a fundada em outro depósito, sem exceção para esta.
 
 **Art. 640 · Lei 10.406**
 
-Art. 640. Sob pena de responder por perdas e danos, não poderá o depositário, sem licença expressa do depositante, servir-se da coisa depositada, nem a dar em depósito a outrem.
-  - Parágrafo único. Se o depositário, devidamente autorizado, confiar a coisa em depósito a terceiro, será responsável se agiu com culpa na escolha deste.
+**Art. 640.** Sob pena de responder por perdas e danos, não poderá o ==depositário==, sem licença expressa do depositante, servir-se da coisa depositada, nem a dar em ==depósito== a outrem.
+
+Parágrafo único. Se o ==depositário==, devidamente autorizado, confiar a coisa em ==depósito== a terceiro, será responsável se agiu com culpa na escolha deste.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Depósito no Direito Civil, julgue o item a seguir. Sob pena de responder por perdas e danos, o depositário não pode, sem licença expressa do depositante, servir-se da coisa depositada nem dá-la em depósito a outrem. Se, devidamente autorizado, confiar a coisa a terceiro, será responsável caso tenha agido com culpa na escolha deste. **Gabarito:** Certo. **Justificativa:** Sem licença expressa, o depositário não usa a coisa nem a transfere a outrem; se autorizado a confiar a terceiro, responde pela culpa na escolha deste.
 
@@ -4575,9 +5130,12 @@ O mandato em termos gerais só confere poderes de administração. Para alienar,
 
 **Art. 661 · Lei 10.406**
 
-Art. 661. O mandato em termos gerais só confere poderes de administração.
-  - § 1º Para alienar, hipotecar, transigir, ou praticar outros quaisquer atos que exorbitem da administração ordinária, depende a procuração de poderes especiais e expressos.
-  - § 2º O poder de transigir não importa o de firmar compromisso.
+**Art. 661.** O ==mandato== em termos gerais só confere poderes de administração.
+
+§ 1º Para alienar, hipotecar, transigir, ou praticar outros quaisquer atos que exorbitem da administração ordinária, depende a ==procuração== de poderes especiais e expressos.
+
+§ 2º O poder de transigir não importa o de firmar compromisso.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Conforme o disposto no Código Civil e o entendimento do STJ, a validade de doação realizada por meio de procuração - A) está condicionada à expressa identificação do objeto e do donatário no instrumento de mandato. - B) exige apenas poderes gerais de administração, sendo indispensável apenas a identificação do donatário. - C) independe da identificação do donatário, mas exige a identificação do objeto no instrumento de mandato. - D) independe da identificação do objeto e do donatário no instrumento de mandato. - E) admite poderes gerais, desde que o valor do bem seja determinado posteriormente. **Gabarito:** A. **Justificativa:** Doação por procuração exige poderes especiais com identificação expressa do objeto e do donatário, e não poderes gerais de administração.
 
@@ -4587,7 +5145,8 @@ Art. 661. O mandato em termos gerais só confere poderes de administração.
 
 **Art. 688 · Lei 10.406**
 
-Art. 688. A renúncia do mandato será comunicada ao mandante, que, se for prejudicado pela sua inoportunidade, ou pela falta de tempo, a fim de prover à substituição do procurador, será indenizado pelo mandatário, salvo se este provar que não podia continuar no mandato sem prejuízo considerável, e que não lhe era dado substabelecer.
+**Art. 688.** A renúncia do ==mandato== será comunicada ao mandante, que, se for prejudicado pela sua inoportunidade, ou pela falta de tempo, a fim de prover à substituição do procurador, será indenizado pelo mandatário, salvo se este provar que não podia continuar no ==mandato== sem prejuízo considerável, e que não lhe era dado substabelecer.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** No que diz respeito ao conflito das leis no tempo, às pessoas naturais e jurídicas, bem como aos bens e aos contratos, julgue o item a seguir. No mandato, é lícito o estabelecimento de cláusula que obrigue o mandatário a não o renunciar. **Gabarito:** Errado. **Justificativa:** A renúncia é direito do mandatário, e não cláusula que a proíba; renunciar em momento inoportuno gera indenização ao mandante.
 
@@ -4597,14 +5156,17 @@ Art. 688. A renúncia do mandato será comunicada ao mandante, que, se for preju
 
 **Art. 683 · Lei 10.406**
 
-Art. 683. Quando o mandato contiver a cláusula de irrevogabilidade e o mandante o revogar, pagará perdas e danos.
+**Art. 683.** Quando o ==mandato== contiver a ==cláusula== de irrevogabilidade e o mandante o revogar, pagará perdas e danos.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** À luz do Código Civil, da doutrina civilista e da jurisprudência do STJ, julgue o item a seguir, relativo ao direito contratual. É nula de pleno direito a cláusula de irrevogabilidade presente em contrato de mandato. **Gabarito:** Errado. **Justificativa:** Cláusula de irrevogabilidade no mandato é válida, e sua violação gera perdas e danos; não é nula.
 
 **Art. 662 · Lei 10.406**
 
-Art. 662. Os atos praticados por quem não tenha mandato, ou o tenha sem poderes suficientes, são ineficazes em relação àquele em cujo nome foram praticados, salvo se este os ratificar.
-  - Parágrafo único. A ratificação há de ser expressa, ou resultar de ato inequívoco, e retroagirá à data do ato.
+**Art. 662.** Os atos praticados por quem não tenha ==mandato==, ou o tenha sem poderes suficientes, são ineficazes em relação àquele em cujo nome foram praticados, salvo se este os ratificar.
+
+Parágrafo único. A ratificação há de ser expressa, ou resultar de ato inequívoco, e retroagirá à data do ato.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** No ano de 2001, Gustavo recebeu procuração, em termos gerais, com poderes de mera gestão, para administrar o patrimônio de Antônio e Vera, constituído de dez imóveis situados na cidade de Fortaleza – CE. Em 2004, Gustavo vendeu esses imóveis, sem o conhecimento dos outorgantes, para a empresa Alfa, de titularidade de seus filhos, Denis e Joana, mediante escritura pública de compra e venda, lavrada em Juazeiro do Norte – CE, mas levada a registro, no cartório de Fortaleza, somente no ano de 2006, após o falecimento de Antônio, ocorrido em 2005. Em 2007, Gustavo passou a figurar no quadro societário da empresa Alfa, na condição de sócio majoritário. Considerando a situação hipotética precedente, julgue o próximo item. Considere que Antônio e Vera tenham descoberto a operação de compra e venda no mesmo ano em que tenha sido celebrada a escritura pública, sem terem ratificado o referido negó **Gabarito:** Certo. **Justificativa:** Atos de mandatário sem poderes suficientes são ineficazes perante o mandante, salvo ratificação.
 
@@ -4612,7 +5174,8 @@ Art. 662. Os atos praticados por quem não tenha mandato, ou o tenha sem poderes
 
 **Art. 674 · Lei 10.406**
 
-Art. 674. Embora ciente da morte, interdição ou mudança de estado do mandante, deve o mandatário concluir o negócio já começado, se houver perigo na demora.
+**Art. 674.** Embora ciente da morte, interdição ou mudança de estado do mandante, deve o mandatário concluir o negócio já começado, se houver perigo na demora.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Maria recebeu de Carla, mediante instrumento público, poderes para praticar, em seu nome, atos em nome de Carla. Em referência a essa situação hipotética, assinale a opção correta. - A) Por eventuais somas que deva entregar à Carla e não o fizer, Maria pagará juros, contabilizados desde o momento em que constatado o abuso. - B) Se Maria, utilizando crédito de Carla, comprar, em nome próprio, algo que deveria comprar para Carla, por assim ter sido expressamente designado no mandato, Carla poderá ajuizar ação para obrigá-la a ressarcir a quantia equivalente ao bem em pecúnia, uma vez que Maria não pode ser obrigada à entrega da coisa comprada. - C) É exigido instrumento público para substabelecimento. - D) Caso Carla faleça, Maria poderá, mesmo assim, concluir o negócio já começado. - E) Maria responderá pelos danos causados por eventual substabelecido, ainda que não tenha agido com culpa  **Gabarito:** D. **Justificativa:** Com a morte do mandante, o mandatário deve concluir o negócio já começado se houver perigo na demora, e não abandonar o ato.
 
@@ -4620,13 +5183,15 @@ Art. 674. Embora ciente da morte, interdição ou mudança de estado do mandante
 
 **Art. 657 · Lei 10.406**
 
-Art. 657. A outorga do mandato está sujeita à forma exigida por lei para o ato a ser praticado. Não se admite mandato verbal quando o ato deva ser celebrado por escrito.
+**Art. 657.** A outorga do ==mandato== está sujeita à forma exigida por lei para o ato a ser praticado. Não se admite ==mandato== verbal quando o ato deva ser celebrado por escrito.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Acerca de contratos, direitos reais e desconsideração da personalidade jurídica, julgue o item a seguir. Como não se exige forma para o mandato, ele poderá ser verbal, ainda que o contrato deva ser celebrado por escrito. **Gabarito:** Errado. **Justificativa:** Mandato segue a forma exigida para o ato a praticar; se o contrato deve ser escrito, não vale mandato verbal.
 
 **Art. 818 · Lei 10.406**
 
-Art. 818. Pelo contrato de fiança, uma pessoa garante satisfazer ao credor uma obrigação assumida pelo devedor, caso este não a cumpra.
+**Art. 818.** Pelo contrato de ==fiança==, uma pessoa garante satisfazer ao credor uma obrigação assumida pelo devedor, caso este não a cumpra.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Acerca da prestação de serviços financeiros e de inovações no setor bancário, julgue o item subsequente. A fiança bancária é um contrato de fiança, nos termos disciplinados pelo Código Civil, em que o fiador é uma instituição financeira autorizada a prestar garantias, tal qual um banco de desenvolvimento. **Gabarito:** Certo. **Justificativa:** Fiança bancária é fiança comum do Código Civil, tendo instituição financeira como fiador, inclusive banco de desenvolvimento.
 
@@ -4634,12 +5199,18 @@ Art. 818. Pelo contrato de fiança, uma pessoa garante satisfazer ao credor uma 
 
 **Art. 1647 · Lei 10.406**
 
-Art. 1647. Ressalvado o disposto no art. 1.648, nenhum dos cônjuges pode, sem autorização do outro, exceto no regime da separação absoluta:
-  - I - alienar ou gravar de ônus real os bens imóveis;
-  - II - pleitear, como autor ou réu, acerca desses bens ou direitos;
-  - III - prestar fiança ou aval;
-  - IV - fazer doação, não sendo remuneratória, de bens comuns, ou dos que possam integrar futura meação.
-  - Parágrafo único. São válidas as doações nupciais feitas aos filhos quando casarem ou estabelecerem economia separada.
+**Art. 1647.** Ressalvado o disposto no art. 1.648, nenhum dos cônjuges pode, sem autorização do outro, exceto no regime da separação absoluta:
+
+I - alienar ou gravar de ônus real os bens imóveis;
+
+II - pleitear, como autor ou réu, acerca desses bens ou direitos;
+
+III - prestar ==fiança== ou aval;
+
+IV - fazer ==doação==, não sendo remuneratória, de bens comuns, ou dos que possam integrar futura meação.
+
+Parágrafo único. São válidas as doações nupciais feitas aos filhos quando casarem ou estabelecerem economia separada.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Acerca dos aspectos atinentes às espécies de contratos previstas no Código Civil, julgue o item a seguir, à luz da jurisprudência do Superior Tribunal de Justiça. No contrato de fiança, caso esta seja prestada sem o assentimento de um dos cônjuges, haverá ineficácia total da garantia. **Gabarito:** Certo. **Justificativa:** Fiança sem anuência do cônjuge gera ineficácia total da garantia, e não ineficácia parcial restrita à meação.
 
@@ -4695,54 +5266,67 @@ Celebram contrato de sociedade as pessoas que reciprocamente se obrigam a contri
 
 **Art. 981 · Lei 10.406**
 
-Art. 981. Celebram contrato de sociedade as pessoas que reciprocamente se obrigam a contribuir, com bens ou serviços, para o exercício de atividade econômica e a partilha, entre si, dos resultados.
-  - Parágrafo único. A atividade pode restringir-se à realização de um ou mais negócios determinados.
+**Art. 981.** Celebram ==contrato de sociedade== as pessoas que reciprocamente se obrigam a contribuir, com bens ou serviços, para o exercício de ==atividade econômica== e a ==partilha==, entre si, dos resultados.
+
+Parágrafo único. A atividade pode restringir-se à realização de um ou mais ==negócios determinados==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Sociedade. Parceria rural no Direito Civil, julgue o item a seguir. Celebram contrato de sociedade as pessoas que reciprocamente se obrigam a contribuir, com bens ou serviços, para o exercício de atividade econômica e a partilha, entre si, dos resultados. A atividade pode restringir-se à realização de um ou mais negócios determinados. **Gabarito:** Certo. **Justificativa:** Contrato de sociedade exige contribuição recíproca com bens ou serviços para atividade econômica e partilha dos resultados; pode limitar-se a negócios determinados.
 
 **Art. 982 · Lei 10.406**
 
-Art. 982. Salvo as exceções expressas, considera-se empresária a sociedade que tem por objeto o exercício de atividade própria de empresário sujeito a registro (art. 967); e, simples, as demais.
-  - Parágrafo único. Independentemente de seu objeto, considera-se empresária a sociedade por ações; e, simples, a cooperativa.
+**Art. 982.** Salvo as exceções expressas, considera-se empresária a sociedade que tem por objeto o exercício de atividade própria de empresário sujeito a registro (art. 967); e, simples, as demais.
+
+Parágrafo único. Independentemente de seu objeto, considera-se empresária a sociedade por ações; e, simples, a cooperativa.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Sociedade. Parceria rural no Direito Civil, julgue o item a seguir. Independentemente de seu objeto, a sociedade por ações é considerada simples, ao passo que a cooperativa é considerada empresária. **Gabarito:** Errado. **Justificativa:** Sociedade por ações é sempre empresária e a cooperativa é sempre simples, independentemente do objeto em sentido invertido ao afirmado.
 
 **Art. 984 · Lei 10.406**
 
-Art. 984. A sociedade que tenha por objeto o exercício de atividade própria de empresário rural e seja constituída, ou transformada, de acordo com um dos tipos de sociedade empresária, pode, com as formalidades do art. 968, requerer inscrição no Registro Público de Empresas Mercantis da sua sede, caso em que, depois de inscrita, ficará equiparada, para todos os efeitos, à sociedade empresária.
-  - Parágrafo único. Embora já constituída a sociedade segundo um daqueles tipos, o pedido de inscrição se subordinará, no que for aplicável, às normas que regem a transformação.
+**Art. 984.** A sociedade que tenha por objeto o exercício de atividade própria de empresário rural e seja constituída, ou transformada, de acordo com um dos tipos de sociedade empresária, pode, com as formalidades do art. 968, requerer ==inscrição== no Registro Público de Empresas Mercantis da sua sede, caso em que, depois de inscrita, ficará equiparada, para todos os efeitos, à sociedade empresária.
+
+Parágrafo único. Embora já constituída a sociedade segundo um daqueles tipos, o pedido de ==inscrição== se subordinará, no que for aplicável, às normas que regem a transformação.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Sociedade. Parceria rural no Direito Civil, julgue o item a seguir. A sociedade que tenha por objeto o exercício de atividade própria de empresário rural e seja constituída segundo um dos tipos de sociedade empresária pode, observadas as formalidades legais, requerer inscrição no Registro Público de Empresas Mercantis da sua sede, ficando, depois de inscrita, equiparada para todos os efeitos à sociedade empresária. **Gabarito:** Certo. **Justificativa:** Sociedade de empresário rural constituída em tipo empresário pode inscrever-se no Registro de Empresas e, inscrita, equipara-se à sociedade empresária.
 
 **Art. 985 · Lei 10.406**
 
-Art. 985. A sociedade adquire personalidade jurídica com a inscrição, no registro próprio e na forma da lei, dos seus atos constitutivos (arts. 45 e 1.150).
+**Art. 985.** A sociedade adquire ==personalidade jurídica== com a ==inscrição==, no registro próprio e na forma da lei, dos seus atos constitutivos (arts. 45 e 1.150).
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Sociedade. Parceria rural no Direito Civil, julgue o item a seguir. A sociedade adquire personalidade jurídica com a celebração do contrato social entre os sócios, sendo a inscrição dos atos constitutivos no registro próprio dispensável para esse efeito. **Gabarito:** Errado. **Justificativa:** A personalidade jurídica surge com a inscrição dos atos constitutivos no registro próprio, não com o mero contrato, sendo a inscrição dispensável.
 
 **Art. 987 · Lei 10.406**
 
-Art. 987. Os sócios, nas relações entre si ou com terceiros, somente por escrito podem provar a existência da sociedade, mas os terceiros podem prová-la de qualquer modo.
+**Art. 987.** Os sócios, nas relações entre si ou com terceiros, somente por escrito podem provar a existência da sociedade, mas os terceiros podem prová-la de qualquer modo.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Sociedade. Parceria rural no Direito Civil, julgue o item a seguir. Os sócios, nas relações entre si ou com terceiros, somente por escrito podem provar a existência da sociedade não inscrita, mas os terceiros podem prová-la de qualquer modo. **Gabarito:** Certo. **Justificativa:** Entre sócios e com terceiros, a sociedade não inscrita só se prova por escrito; os terceiros podem prová-la por qualquer meio.
 
 **Art. 990 · Lei 10.406**
 
-Art. 990. Todos os sócios respondem solidária e ilimitadamente pelas obrigações sociais, excluído do benefício de ordem, previsto no art. 1.024, aquele que contratou pela sociedade.
+**Art. 990.** Todos os sócios respondem solidária e ilimitadamente pelas obrigações sociais, excluído do benefício de ordem, previsto no art. 1.024, aquele que contratou pela sociedade.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Sociedade. Parceria rural no Direito Civil, julgue o item a seguir. Na sociedade em comum, todos os sócios respondem solidária e ilimitadamente pelas obrigações sociais, e aquele que contratou pela sociedade goza do benefício de ordem em relação aos demais. **Gabarito:** Errado. **Justificativa:** Na sociedade em comum os sócios respondem solidária e ilimitadamente, mas quem contratou pela sociedade não goza de benefício de ordem, goza.
 
 **Art. 991 · Lei 10.406**
 
-Art. 991. Na sociedade em conta de participação, a atividade constitutiva do objeto social é exercida unicamente pelo sócio ostensivo, em seu nome individual e sob sua própria e exclusiva responsabilidade, participando os demais dos resultados correspondentes.
-  - Parágrafo único. Obriga-se perante terceiro tão-somente o sócio ostensivo; e, exclusivamente perante este, o sócio participante, nos termos do contrato social.
+**Art. 991.** Na sociedade em ==conta de participação==, a atividade constitutiva do objeto social é exercida unicamente pelo ==sócio ostensivo==, em seu nome individual e sob sua própria e exclusiva responsabilidade, participando os demais dos resultados correspondentes.
+
+Parágrafo único. Obriga-se perante terceiro tão-somente o ==sócio ostensivo==; e, exclusivamente perante este, o sócio participante, nos termos do contrato social.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Sociedade. Parceria rural no Direito Civil, julgue o item a seguir. Na sociedade em conta de participação, a atividade constitutiva do objeto social é exercida unicamente pelo sócio ostensivo, em seu nome individual e sob sua exclusiva responsabilidade, obrigando-se perante terceiros somente ele. **Gabarito:** Certo. **Justificativa:** Na conta de participação, só o sócio ostensivo exerce a atividade, em nome individual e sob sua responsabilidade, obrigando-se somente ele perante terceiros.
 
 **Art. 993 · Lei 10.406**
 
-Art. 993. O contrato social produz efeito somente entre os sócios, e a eventual inscrição de seu instrumento em qualquer registro não confere personalidade jurídica à sociedade.
-  - Parágrafo único. Sem prejuízo do direito de fiscalizar a gestão dos negócios sociais, o sócio participante não pode tomar parte nas relações do sócio ostensivo com terceiros, sob pena de responder solidariamente com este pelas obrigações em que intervier.
+**Art. 993.** O contrato social produz efeito somente entre os sócios, e a eventual ==inscrição== de seu instrumento em qualquer registro não confere ==personalidade jurídica== à sociedade.
+
+Parágrafo único. Sem prejuízo do direito de fiscalizar a gestão dos negócios sociais, o sócio participante não pode tomar parte nas relações do ==sócio ostensivo== com terceiros, sob pena de responder solidariamente com este pelas obrigações em que intervier.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Sociedade. Parceria rural no Direito Civil, julgue o item a seguir. A inscrição do instrumento do contrato da sociedade em conta de participação em qualquer registro confere personalidade jurídica à sociedade, passando o contrato a produzir efeitos perante terceiros. **Gabarito:** Errado. **Justificativa:** A inscrição do contrato em qualquer registro não confere personalidade jurídica à conta de participação, que produz efeito só entre os sócios.
 
@@ -4797,56 +5381,71 @@ O transportador responde pelos danos às pessoas transportadas e às suas bagage
 
 **Art. 734 · Lei 10.406**
 
-Art. 734. O transportador responde pelos danos causados às pessoas transportadas e suas bagagens, salvo motivo de força maior, sendo nula qualquer cláusula excludente da responsabilidade.
-  - Parágrafo único. É lícito ao transportador exigir a declaração do valor da bagagem a fim de fixar o limite da indenização.
+**Art. 734.** O ==transportador== responde pelos danos causados às pessoas transportadas e suas ==bagagens==, salvo motivo de ==força maior==, sendo nula qualquer ==cláusula== excludente da responsabilidade.
+
+Parágrafo único. É lícito ao ==transportador== exigir a declaração do valor da bagagem a fim de fixar o limite da indenização.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Transporte no Direito Civil, julgue o item a seguir. No contrato de transporte, o transportador responde pelos danos causados às pessoas transportadas e às suas bagagens, salvo motivo de força maior, sendo nula qualquer cláusula que exclua essa responsabilidade. **Gabarito:** Certo. **Justificativa:** O transportador responde pelos danos às pessoas e bagagens, salvo força maior, sendo nula cláusula que exclua essa responsabilidade.
 
 **Art. 735 · Lei 10.406**
 
-Art. 735. A responsabilidade contratual do transportador por acidente com o passageiro não é elidida por culpa de terceiro, contra o qual tem ação regressiva.
+**Art. 735.** A responsabilidade contratual do ==transportador== por ==acidente== com o passageiro não é elidida por ==culpa de terceiro==, contra o qual tem ==ação regressiva==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Transporte no Direito Civil, julgue o item a seguir. A responsabilidade contratual do transportador por acidente com o passageiro é elidida quando o dano decorrer de culpa de terceiro, contra o qual o transportador não dispõe de ação regressiva. **Gabarito:** Errado. **Justificativa:** A culpa de terceiro não elide a responsabilidade do transportador, que tem ação regressiva contra o terceiro, não dispondo dela.
 
 **Art. 736 · Lei 10.406**
 
-Art. 736. Não se subordina às normas do contrato de transporte o feito gratuitamente, por amizade ou cortesia.
-  - Parágrafo único. Não se considera gratuito o transporte quando, embora feito sem remuneração, o transportador auferir vantagens indiretas.
+**Art. 736.** Não se subordina às normas do contrato de transporte o feito gratuitamente, por amizade ou cortesia.
+
+Parágrafo único. Não se considera gratuito o transporte quando, embora feito sem remuneração, o ==transportador== auferir vantagens indiretas.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Transporte no Direito Civil, julgue o item a seguir. O transporte realizado gratuitamente, por amizade ou cortesia, não se subordina às normas do contrato de transporte, mas deixa de ser considerado gratuito se, embora sem remuneração, o transportador auferir vantagens indiretas. **Gabarito:** Certo. **Justificativa:** O transporte gratuito por amizade ou cortesia foge às normas do contrato, mas deixa de ser gratuito se o transportador obtém vantagens indiretas.
 
 **Art. 733 · Lei 10.406**
 
-Art. 733. Nos contratos de transporte cumulativo, cada transportador se obriga a cumprir o contrato relativamente ao respectivo percurso, respondendo pelos danos nele causados a pessoas e coisas.
-  - § 1º O dano, resultante do atraso ou da interrupção da viagem, será determinado em razão da totalidade do percurso.
-  - § 2º Se houver substituição de algum dos transportadores no decorrer do percurso, a responsabilidade solidária estender-se-á ao substituto.
+**Art. 733.** Nos contratos de transporte cumulativo, cada ==transportador== se obriga a cumprir o contrato relativamente ao respectivo percurso, respondendo pelos danos nele causados a pessoas e coisas.
+
+§ 1º O dano, resultante do atraso ou da interrupção da viagem, será determinado em razão da totalidade do percurso.
+
+§ 2º Se houver substituição de algum dos transportadores no decorrer do percurso, a responsabilidade solidária estender-se-á ao substituto.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Transporte no Direito Civil, julgue o item a seguir. Em contrato de transporte cumulativo, cada transportador responde apenas pelos danos causados no respectivo percurso, de modo que o dano resultante de atraso ou interrupção da viagem é determinado exclusivamente em razão do trecho sob responsabilidade do transportador em que o fato ocorreu. **Gabarito:** Errado. **Justificativa:** No transporte cumulativo cada transportador responde pelo seu percurso, mas o dano por atraso ou interrupção é apurado pela totalidade do percurso, exclusivamente pelo trecho.
 
 **Art. 740 · Lei 10.406**
 
-Art. 740. O passageiro tem direito a rescindir o contrato de transporte antes de iniciada a viagem, sendo-lhe devida a restituição do valor da passagem, desde que feita a comunicação ao transportador em tempo de ser renegociada.
-  - § 1º Ao passageiro é facultado desistir do transporte, mesmo depois de iniciada a viagem, sendo-lhe devida a restituição do valor correspondente ao trecho não utilizado, desde que provado que outra pessoa haja sido transportada em seu lugar.
-  - § 2º Não terá direito ao reembolso do valor da passagem o usuário que deixar de embarcar, salvo se provado que outra pessoa foi transportada em seu lugar, caso em que lhe será restituído o valor do bilhete não utilizado.
-  - § 3º Nas hipóteses previstas neste artigo, o transportador terá direito de reter até cinco por cento da importância a ser restituída ao passageiro, a título de multa compensatória.
+**Art. 740.** O passageiro tem direito a rescindir o contrato de transporte antes de iniciada a viagem, sendo-lhe devida a restituição do valor da ==passagem==, desde que feita a comunicação ao ==transportador== em tempo de ser renegociada.
+
+§ 1º Ao passageiro é facultado desistir do transporte, mesmo depois de iniciada a viagem, sendo-lhe devida a restituição do valor correspondente ao trecho não utilizado, desde que provado que outra pessoa haja sido transportada em seu lugar.
+
+§ 2º Não terá direito ao reembolso do valor da ==passagem== o usuário que deixar de embarcar, salvo se provado que outra pessoa foi transportada em seu lugar, caso em que lhe será restituído o valor do bilhete não utilizado.
+
+§ 3º Nas hipóteses previstas neste artigo, o ==transportador== terá direito de reter até cinco por cento da importância a ser restituída ao passageiro, a título de multa compensatória.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Transporte no Direito Civil, julgue o item a seguir. O passageiro que desistir do transporte antes de iniciada a viagem tem direito à restituição do valor da passagem, desde que comunique o transportador em tempo de a passagem ser renegociada, podendo o transportador reter até cinco por cento da importância a ser restituída, a título de multa compensatória. **Gabarito:** Certo. **Justificativa:** Quem desiste antes da viagem recebe a passagem de volta se avisar a tempo de ela ser renegociada, retendo o transportador até cinco por cento como multa.
 
 **Art. 741 · Lei 10.406**
 
-Art. 741. Interrompendo-se a viagem por qualquer motivo alheio à vontade do transportador, ainda que em conseqüência de evento imprevisível, fica ele obrigado a concluir o transporte contratado em outro veículo da mesma categoria, ou, com a anuência do passageiro, por modalidade diferente, à sua custa, correndo também por sua conta as despesas de estada e alimentação do usuário, durante a espera de novo transporte.
+**Art. 741.** Interrompendo-se a viagem por qualquer motivo alheio à vontade do ==transportador==, ainda que em conseqüência de evento imprevisível, fica ele obrigado a concluir o transporte contratado em outro veículo da mesma categoria, ou, com a anuência do passageiro, por modalidade diferente, à sua custa, correndo também por sua conta as despesas de estada e alimentação do usuário, durante a espera de novo transporte.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Transporte no Direito Civil, julgue o item a seguir. Interrompida a viagem por motivo alheio à vontade do transportador, em consequência de evento imprevisível, o transportador fica desobrigado de concluir o transporte contratado e de arcar com as despesas de estada e alimentação do usuário durante a espera. **Gabarito:** Errado. **Justificativa:** Interrompida a viagem por motivo alheio, ainda que imprevisível, o transportador continua obrigado a concluir o transporte, ficando desobrigado das despesas de espera.
 
 **Art. 742 · Lei 10.406**
 
-Art. 742. O transportador, uma vez executado o transporte, tem direito de retenção sobre a bagagem de passageiro e outros objetos pessoais deste, para garantir-se do pagamento do valor da passagem que não tiver sido feito no início ou durante o percurso.
+**Art. 742.** O ==transportador==, uma vez executado o transporte, tem direito de retenção sobre a bagagem de passageiro e outros objetos pessoais deste, para garantir-se do pagamento do valor da ==passagem== que não tiver sido feito no início ou durante o percurso.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Transporte no Direito Civil, julgue o item a seguir. Executado o transporte, o transportador tem direito de retenção sobre a bagagem do passageiro e sobre outros objetos pessoais deste, para garantir o pagamento do valor da passagem que não tiver sido feito no início ou durante o percurso. **Gabarito:** Certo. **Justificativa:** Executado o transporte, o transportador tem direito de retenção sobre bagagem e objetos pessoais do passageiro para garantir o pagamento da passagem não paga.
 
 **Art. 745 · Lei 10.406**
 
-Art. 745. Em caso de informação inexata ou falsa descrição no documento a que se refere o artigo antecedente, será o transportador indenizado pelo prejuízo que sofrer, devendo a ação respectiva ser ajuizada no prazo de cento e vinte dias, a contar daquele ato, sob pena de decadência.
+**Art. 745.** Em caso de informação inexata ou falsa descrição no documento a que se refere o artigo antecedente, será o ==transportador== indenizado pelo prejuízo que sofrer, devendo a ação respectiva ser ajuizada no prazo de cento e vinte dias, a contar daquele ato, sob pena de decadência.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Transporte no Direito Civil, julgue o item a seguir. Havendo informação inexata ou falsa descrição no conhecimento de transporte de coisas, o transportador será indenizado pelo prejuízo sofrido, devendo a ação ser ajuizada no prazo de cento e oitenta dias, contado daquele ato, sob pena de decadência. **Gabarito:** Errado. **Justificativa:** Em informação inexata no conhecimento de transporte, o transportador é indenizado, mas a ação decai em cento e vinte dias, cento e oitenta.
 
@@ -4908,10 +5507,14 @@ A propriedade fiduciária é a propriedade resolúvel de coisa móvel infungíve
 
 **Art. 1361 · Lei 10.406**
 
-Art. 1361. Considera-se fiduciária a propriedade resolúvel de coisa móvel infungível que o devedor, com escopo de garantia, transfere ao credor.
-  - § 1º Constitui-se a propriedade fiduciária com o registro do contrato, celebrado por instrumento público ou particular, que lhe serve de título, no Registro de Títulos e Documentos do domicílio do devedor, ou, em se tratando de veículos, na repartição competente para o licenciamento, fazendo-se a anotação no certificado de registro.
-  - § 2º Com a constituição da propriedade fiduciária, dá-se o desdobramento da posse, tornando-se o devedor possuidor direto da coisa.
-  - § 3º A propriedade superveniente, adquirida pelo devedor, torna eficaz, desde o arquivamento, a transferência da propriedade fiduciária.
+**Art. 1361.** Considera-se fiduciária a ==propriedade resolúvel== de coisa móvel infungível que o ==devedor==, com escopo de ==garantia==, transfere ao credor.
+
+§ 1º Constitui-se a ==propriedade fiduciária== com o registro do contrato, celebrado por instrumento público ou particular, que lhe serve de título, no Registro de Títulos e Documentos do domicílio do ==devedor==, ou, em se tratando de veículos, na repartição competente para o licenciamento, fazendo-se a anotação no certificado de registro.
+
+§ 2º Com a constituição da ==propriedade fiduciária==, dá-se o ==desdobramento da posse==, tornando-se o ==devedor== ==possuidor direto== da coisa.
+
+§ 3º A propriedade superveniente, adquirida pelo ==devedor==, torna eficaz, desde o arquivamento, a transferência da ==propriedade fiduciária==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** O Código Civil considera fiduciária a propriedade resolúvel de coisa - A) imóvel infungível, que o credor transfere ao devedor como garantia do cumprimento da obrigação. - B) móvel fungível ou infungível, que o devedor transfere ao credor como garantia do cumprimento da obrigação. - C) móvel infungível, que o devedor transfere ao credor como garantia do cumprimento da obrigação. - D) móvel fungível, que o devedor transfere ao credor como garantia do cumprimento da obrigação. - E) móvel ou imóvel infungível, que o devedor transfere ao credor como garantia do cumprimento da obrigação. **Gabarito:** C. **Justificativa:** Propriedade fiduciária do Código Civil recai sobre coisa móvel infungível transferida pelo devedor ao credor em garantia, e não sobre imóvel ou coisa fungível.
 
@@ -4921,8 +5524,10 @@ Art. 1361. Considera-se fiduciária a propriedade resolúvel de coisa móvel inf
 
 **Art. 1365 · Lei 10.406**
 
-Art. 1365. É nula a cláusula que autoriza o proprietário fiduciário a ficar com a coisa alienada em garantia, se a dívida não for paga no vencimento.
-  - Parágrafo único. O devedor pode, com a anuência do credor, dar seu direito eventual à coisa em pagamento da dívida, após o vencimento desta.
+**Art. 1365.** É nula a cláusula que autoriza o ==proprietário fiduciário== a ficar com a coisa alienada em ==garantia==, se a dívida não for paga no vencimento.
+
+Parágrafo único. O ==devedor== pode, com a anuência do credor, dar seu direito eventual à coisa em pagamento da dívida, após o vencimento desta.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca da propriedade fiduciária, julgue o item a seguir. É válida a cláusula que autoriza o proprietário fiduciário a ficar com a coisa alienada em garantia, se a dívida não for paga no vencimento. **Gabarito:** Errado. **Justificativa:** É nula a cláusula que autoriza o proprietário fiduciário a ficar com a coisa alienada em garantia se a dívida não for paga no vencimento, e não válida.
 
@@ -4930,7 +5535,8 @@ Art. 1365. É nula a cláusula que autoriza o proprietário fiduciário a ficar 
 
 **Art. 1364 · Lei 10.406**
 
-Art. 1364. Vencida a dívida, e não paga, fica o credor obrigado a vender, judicial ou extrajudicialmente, a coisa a terceiros, a aplicar o preço no pagamento de seu crédito e das despesas de cobrança, e a entregar o saldo, se houver, ao devedor.
+**Art. 1364.** Vencida a dívida, e não paga, fica o credor obrigado a vender, judicial ou extrajudicialmente, a coisa a terceiros, a aplicar o preço no pagamento de seu crédito e das despesas de cobrança, e a entregar o saldo, se houver, ao ==devedor==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Alienação fiduciária em garantia no Direito Civil, julgue o item a seguir. Vencida e não paga a dívida garantida por alienação fiduciária, o credor fica obrigado a vender a coisa a terceiros, judicial ou extrajudicialmente, aplicar o preço no pagamento de seu crédito e das despesas de cobrança e entregar o saldo, se houver, ao devedor. Se o produto da venda não bastar, o devedor continuará obrigado pelo restante. **Gabarito:** Certo. **Justificativa:** Vencida a dívida, o credor deve vender a coisa, aplicar o preço no crédito e despesas e devolver o saldo; se faltar, o devedor responde pelo restante.
 
@@ -4983,15 +5589,24 @@ A sociedade cooperativa reger-se-á pelo Capítulo do Código Civil que a discip
 
 **Art. 1094 · Lei 10.406**
 
-Art. 1094. São características da sociedade cooperativa:
-  - I - variabilidade, ou dispensa do capital social;
-  - II - concurso de sócios em número mínimo necessário a compor a administração da sociedade, sem limitação de número máximo;
-  - III - limitação do valor da soma de quotas do capital social que cada sócio poderá tomar;
-  - IV - intransferibilidade das quotas do capital a terceiros estranhos à sociedade, ainda que por herança;
-  - V - quorum, para a assembléia geral funcionar e deliberar, fundado no número de sócios presentes à reunião, e não no capital social representado;
-  - VI - direito de cada sócio a um só voto nas deliberações, tenha ou não capital a sociedade, e qualquer que seja o valor de sua participação;
-  - VII - distribuição dos resultados, proporcionalmente ao valor das operações efetuadas pelo sócio com a sociedade, podendo ser atribuído juro fixo ao capital realizado;
-  - VIII - indivisibilidade do fundo de reserva entre os sócios, ainda que em caso de dissolução da sociedade.
+**Art. 1094.** São características da ==sociedade cooperativa==:
+
+I - variabilidade, ou ==dispensa== do capital social;
+
+II - concurso de sócios em número mínimo necessário a compor a ==administração== da sociedade, sem limitação de ==número máximo==;
+
+III - limitação do valor da soma de quotas do capital social que cada sócio poderá tomar;
+
+IV - intransferibilidade das quotas do capital a terceiros estranhos à sociedade, ainda que por herança;
+
+V - quorum, para a assembléia geral funcionar e deliberar, fundado no número de sócios presentes à reunião, e não no capital social representado;
+
+VI - direito de cada sócio a um só voto nas deliberações, tenha ou não capital a sociedade, e qualquer que seja o valor de sua participação;
+
+VII - distribuição dos resultados, proporcionalmente ao valor das operações efetuadas pelo sócio com a sociedade, podendo ser atribuído juro fixo ao capital realizado;
+
+VIII - indivisibilidade do fundo de reserva entre os sócios, ainda que em caso de dissolução da sociedade.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Conceito no Direito Civil, julgue o item a seguir. Constitui característica da sociedade cooperativa a variabilidade do capital social ou a sua dispensa. **Gabarito:** Certo. **Justificativa:** Característica da cooperativa é a variabilidade do capital social ou sua dispensa.
 
@@ -4999,21 +5614,26 @@ Art. 1094. São características da sociedade cooperativa:
 
 **Art. 1093 · Lei 10.406**
 
-Art. 1093. A sociedade cooperativa reger-se-á pelo disposto no presente Capítulo, ressalvada a legislação especial.
+**Art. 1093.** A ==sociedade cooperativa== reger-se-á pelo disposto no presente Capítulo, ressalvada a ==legislação especial==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Conceito no Direito Civil, julgue o item a seguir. A sociedade cooperativa rege-se pelas disposições do Código Civil que tratam do tema, ressalvada a legislação especial. **Gabarito:** Certo. **Justificativa:** A sociedade cooperativa rege-se pelo Código Civil, ressalvada a legislação especial.
 
 **Art. 1095 · Lei 10.406**
 
-Art. 1095. Na sociedade cooperativa, a responsabilidade dos sócios pode ser limitada ou ilimitada.
-  - § 1º É limitada a responsabilidade na cooperativa em que o sócio responde somente pelo valor de suas quotas e pelo prejuízo verificado nas operações sociais, guardada a proporção de sua participação nas mesmas operações.
-  - § 2º É ilimitada a responsabilidade na cooperativa em que o sócio responde solidária e ilimitadamente pelas obrigações sociais.
+**Art. 1095.** Na ==sociedade cooperativa==, a responsabilidade dos sócios pode ser limitada ou ilimitada.
+
+§ 1º É limitada a responsabilidade na cooperativa em que o sócio responde somente pelo valor de suas quotas e pelo prejuízo verificado nas operações sociais, guardada a proporção de sua participação nas mesmas operações.
+
+§ 2º É ilimitada a responsabilidade na cooperativa em que o sócio responde solidária e ilimitadamente pelas obrigações sociais.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Conceito no Direito Civil, julgue o item a seguir. Na sociedade cooperativa, a responsabilidade é ilimitada quando o sócio responde somente pelo valor de suas quotas e pelo prejuízo verificado nas operações sociais, guardada a proporção de sua participação nelas. **Gabarito:** Errado. **Justificativa:** Na responsabilidade limitada o sócio responde só pelas quotas e pelo prejuízo das operações sociais; na ilimitada responde solidariamente pelas obrigações sociais.
 
 **Art. 1096 · Lei 10.406**
 
-Art. 1096. No que a lei for omissa, aplicam-se as disposições referentes à sociedade simples, resguardadas as características estabelecidas no art. 1.094.
+**Art. 1096.** No que a lei for omissa, aplicam-se as disposições referentes à sociedade simples, resguardadas as características estabelecidas no art. 1.094.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Conceito no Direito Civil, julgue o item a seguir. Havendo omissão da lei quanto à sociedade cooperativa, aplicam-se subsidiariamente as disposições da sociedade anônima, afastadas as características legais próprias da cooperativa. **Gabarito:** Errado. **Justificativa:** Na omissão da lei, aplicam-se à cooperativa as normas da sociedade simples, e não da sociedade anônima, resguardadas as características próprias.
 
@@ -5064,15 +5684,24 @@ A sociedade cooperativa reger-se-á pelo Capítulo próprio do Código Civil, re
 
 **Art. 1094 · Lei 10.406**
 
-Art. 1094. São características da sociedade cooperativa:
-  - I - variabilidade, ou dispensa do capital social;
-  - II - concurso de sócios em número mínimo necessário a compor a administração da sociedade, sem limitação de número máximo;
-  - III - limitação do valor da soma de quotas do capital social que cada sócio poderá tomar;
-  - IV - intransferibilidade das quotas do capital a terceiros estranhos à sociedade, ainda que por herança;
-  - V - quorum, para a assembléia geral funcionar e deliberar, fundado no número de sócios presentes à reunião, e não no capital social representado;
-  - VI - direito de cada sócio a um só voto nas deliberações, tenha ou não capital a sociedade, e qualquer que seja o valor de sua participação;
-  - VII - distribuição dos resultados, proporcionalmente ao valor das operações efetuadas pelo sócio com a sociedade, podendo ser atribuído juro fixo ao capital realizado;
-  - VIII - indivisibilidade do fundo de reserva entre os sócios, ainda que em caso de dissolução da sociedade.
+**Art. 1094.** São características da ==sociedade cooperativa==:
+
+I - variabilidade, ou ==dispensa== do capital social;
+
+II - concurso de sócios em número mínimo necessário a compor a ==administração da sociedade==, sem limitação de ==número máximo==;
+
+III - limitação do valor da soma de quotas do capital social que cada sócio poderá tomar;
+
+IV - intransferibilidade das quotas do capital a terceiros estranhos à sociedade, ainda que por herança;
+
+V - quorum, para a assembléia geral funcionar e deliberar, fundado no número de sócios presentes à reunião, e não no capital social representado;
+
+VI - direito de cada sócio a um só voto nas deliberações, tenha ou não capital a sociedade, e qualquer que seja o valor de sua participação;
+
+VII - distribuição dos resultados, proporcionalmente ao valor das operações efetuadas pelo sócio com a sociedade, podendo ser atribuído juro fixo ao capital realizado;
+
+VIII - indivisibilidade do fundo de reserva entre os sócios, ainda que em caso de dissolução da sociedade.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Natureza no Direito Civil, julgue o item a seguir. O fundo de reserva da sociedade cooperativa é indivisível entre os sócios, ainda que em caso de dissolução da sociedade. **Gabarito:** Certo. **Justificativa:** O fundo de reserva é indivisível entre os sócios, mesmo na dissolução.
 
@@ -5080,21 +5709,26 @@ Art. 1094. São características da sociedade cooperativa:
 
 **Art. 1093 · Lei 10.406**
 
-Art. 1093. A sociedade cooperativa reger-se-á pelo disposto no presente Capítulo, ressalvada a legislação especial.
+**Art. 1093.** A ==sociedade cooperativa== reger-se-á pelo disposto no presente ==Capítulo==, ressalvada a ==legislação especial==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Natureza no Direito Civil, julgue o item a seguir. A sociedade cooperativa rege-se pelas disposições do capítulo que a disciplina no Código Civil, ressalvada a legislação especial aplicável. **Gabarito:** Certo. **Justificativa:** A cooperativa rege-se pelo capítulo do Código Civil, ressalvada a legislação especial.
 
 **Art. 1095 · Lei 10.406**
 
-Art. 1095. Na sociedade cooperativa, a responsabilidade dos sócios pode ser limitada ou ilimitada.
-  - § 1º É limitada a responsabilidade na cooperativa em que o sócio responde somente pelo valor de suas quotas e pelo prejuízo verificado nas operações sociais, guardada a proporção de sua participação nas mesmas operações.
-  - § 2º É ilimitada a responsabilidade na cooperativa em que o sócio responde solidária e ilimitadamente pelas obrigações sociais.
+**Art. 1095.** Na ==sociedade cooperativa==, a responsabilidade dos sócios pode ser limitada ou ilimitada.
+
+§ 1º É limitada a responsabilidade na cooperativa em que o sócio responde somente pelo valor de suas quotas e pelo prejuízo verificado nas operações sociais, guardada a proporção de sua participação nas mesmas operações.
+
+§ 2º É ilimitada a responsabilidade na cooperativa em que o sócio responde solidária e ilimitadamente pelas obrigações sociais.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Natureza no Direito Civil, julgue o item a seguir. Na cooperativa de responsabilidade limitada, o sócio responde somente pelo valor de suas quotas e pelo prejuízo verificado nas operações sociais, guardada a proporção de sua participação nessas operações. Já na de responsabilidade ilimitada, responde solidária e ilimitadamente pelas obrigações sociais. **Gabarito:** Certo. **Justificativa:** Na cooperativa limitada o sócio responde por quotas e prejuízo nas operações proporcional; na ilimitada, solidária e ilimitadamente.
 
 **Art. 1096 · Lei 10.406**
 
-Art. 1096. No que a lei for omissa, aplicam-se as disposições referentes à sociedade simples, resguardadas as características estabelecidas no art. 1.094.
+**Art. 1096.** No que a lei for omissa, aplicam-se as disposições referentes à sociedade simples, resguardadas as características estabelecidas no art. 1.094.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Natureza no Direito Civil, julgue o item a seguir. Havendo omissão da lei quanto à sociedade cooperativa, aplicam-se subsidiariamente as disposições referentes à sociedade anônima, ainda que contrariem as características legais da cooperativa. **Gabarito:** Errado. **Justificativa:** Na omissão da lei, aplicam-se à cooperativa as normas da sociedade simples, e não da sociedade anônima, resguardadas as características legais próprias.
 
@@ -5145,15 +5779,24 @@ A sociedade cooperativa rege-se pelo capítulo próprio do Código Civil, ressal
 
 **Art. 1094 · Lei 10.406**
 
-Art. 1094. São características da sociedade cooperativa:
-  - I - variabilidade, ou dispensa do capital social;
-  - II - concurso de sócios em número mínimo necessário a compor a administração da sociedade, sem limitação de número máximo;
-  - III - limitação do valor da soma de quotas do capital social que cada sócio poderá tomar;
-  - IV - intransferibilidade das quotas do capital a terceiros estranhos à sociedade, ainda que por herança;
-  - V - quorum, para a assembléia geral funcionar e deliberar, fundado no número de sócios presentes à reunião, e não no capital social representado;
-  - VI - direito de cada sócio a um só voto nas deliberações, tenha ou não capital a sociedade, e qualquer que seja o valor de sua participação;
-  - VII - distribuição dos resultados, proporcionalmente ao valor das operações efetuadas pelo sócio com a sociedade, podendo ser atribuído juro fixo ao capital realizado;
-  - VIII - indivisibilidade do fundo de reserva entre os sócios, ainda que em caso de dissolução da sociedade.
+**Art. 1094.** São características da ==sociedade cooperativa==:
+
+I - ==variabilidade==, ou ==dispensa== do ==capital social==;
+
+II - concurso de sócios em número mínimo necessário a compor a administração da sociedade, sem limitação de ==número máximo==;
+
+III - limitação do valor da soma de ==quotas== do ==capital social== que cada sócio poderá tomar;
+
+IV - intransferibilidade das ==quotas== do capital a terceiros estranhos à sociedade, ainda que por herança;
+
+V - quorum, para a assembléia geral funcionar e deliberar, fundado no número de sócios presentes à reunião, e não no ==capital social== representado;
+
+VI - direito de cada sócio a um só voto nas deliberações, tenha ou não capital a sociedade, e qualquer que seja o valor de sua participação;
+
+VII - distribuição dos resultados, proporcionalmente ao valor das operações efetuadas pelo sócio com a sociedade, podendo ser atribuído juro fixo ao capital realizado;
+
+VIII - indivisibilidade do fundo de reserva entre os sócios, ainda que em caso de dissolução da sociedade.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Regime jurídico no Direito Civil, julgue o item a seguir. Constitui característica da sociedade cooperativa a variabilidade do capital social ou a sua dispensa. **Gabarito:** Certo. **Justificativa:** Cooperativa tem como característica variabilidade do capital social ou sua dispensa, o que a distingue das demais sociedades.
 
@@ -5163,21 +5806,26 @@ Art. 1094. São características da sociedade cooperativa:
 
 **Art. 1093 · Lei 10.406**
 
-Art. 1093. A sociedade cooperativa reger-se-á pelo disposto no presente Capítulo, ressalvada a legislação especial.
+**Art. 1093.** A ==sociedade cooperativa== reger-se-á pelo disposto no presente Capítulo, ressalvada a ==legislação especial==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Regime jurídico no Direito Civil, julgue o item a seguir. A sociedade cooperativa rege-se pelas disposições do capítulo do Código Civil que a disciplina, ressalvada a legislação especial. **Gabarito:** Certo. **Justificativa:** A cooperativa rege-se pelo capítulo do Código Civil, ressalvada a legislação especial.
 
 **Art. 1095 · Lei 10.406**
 
-Art. 1095. Na sociedade cooperativa, a responsabilidade dos sócios pode ser limitada ou ilimitada.
-  - § 1º É limitada a responsabilidade na cooperativa em que o sócio responde somente pelo valor de suas quotas e pelo prejuízo verificado nas operações sociais, guardada a proporção de sua participação nas mesmas operações.
-  - § 2º É ilimitada a responsabilidade na cooperativa em que o sócio responde solidária e ilimitadamente pelas obrigações sociais.
+**Art. 1095.** Na ==sociedade cooperativa==, a responsabilidade dos sócios pode ser limitada ou ilimitada.
+
+§ 1º É limitada a responsabilidade na cooperativa em que o sócio responde somente pelo valor de suas ==quotas== e pelo prejuízo verificado nas operações sociais, guardada a proporção de sua participação nas mesmas operações.
+
+§ 2º É ilimitada a responsabilidade na cooperativa em que o sócio responde solidária e ilimitadamente pelas obrigações sociais.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Regime jurídico no Direito Civil, julgue o item a seguir. É limitada a responsabilidade na cooperativa em que o sócio responde solidária e ilimitadamente pelas obrigações sociais, e ilimitada aquela em que responde somente pelo valor de suas quotas. **Gabarito:** Errado. **Justificativa:** Na responsabilidade limitada o sócio responde só pelo valor de suas quotas (e prejuízo das operações); na ilimitada, solidária e ilimitadamente (inverteu).
 
 **Art. 1096 · Lei 10.406**
 
-Art. 1096. No que a lei for omissa, aplicam-se as disposições referentes à sociedade simples, resguardadas as características estabelecidas no art. 1.094.
+**Art. 1096.** No que a lei for omissa, aplicam-se as disposições referentes à sociedade simples, resguardadas as características estabelecidas no art. 1.094.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Regime jurídico no Direito Civil, julgue o item a seguir. Quando a lei for omissa quanto à sociedade cooperativa, aplicam-se as disposições referentes à sociedade simples, resguardadas as características próprias da cooperativa estabelecidas no Código Civil. **Gabarito:** Certo. **Justificativa:** Na omissão da lei sobre cooperativa, aplicam-se as normas da sociedade simples, resguardadas suas características próprias.
 
@@ -5230,15 +5878,24 @@ A sociedade cooperativa é disciplinada pelo capítulo próprio do Código Civil
 
 **Art. 1094 · Lei 10.406**
 
-Art. 1094. São características da sociedade cooperativa:
-  - I - variabilidade, ou dispensa do capital social;
-  - II - concurso de sócios em número mínimo necessário a compor a administração da sociedade, sem limitação de número máximo;
-  - III - limitação do valor da soma de quotas do capital social que cada sócio poderá tomar;
-  - IV - intransferibilidade das quotas do capital a terceiros estranhos à sociedade, ainda que por herança;
-  - V - quorum, para a assembléia geral funcionar e deliberar, fundado no número de sócios presentes à reunião, e não no capital social representado;
-  - VI - direito de cada sócio a um só voto nas deliberações, tenha ou não capital a sociedade, e qualquer que seja o valor de sua participação;
-  - VII - distribuição dos resultados, proporcionalmente ao valor das operações efetuadas pelo sócio com a sociedade, podendo ser atribuído juro fixo ao capital realizado;
-  - VIII - indivisibilidade do fundo de reserva entre os sócios, ainda que em caso de dissolução da sociedade.
+**Art. 1094.** São características da ==sociedade cooperativa==:
+
+I - ==variabilidade==, ou dispensa do ==capital social==;
+
+II - concurso de ==sócios== em número mínimo necessário a compor a administração da sociedade, sem limitação de número máximo;
+
+III - limitação do valor da soma de quotas do ==capital social== que cada sócio poderá tomar;
+
+IV - intransferibilidade das quotas do capital a terceiros estranhos à sociedade, ainda que por herança;
+
+V - quorum, para a assembléia geral funcionar e deliberar, fundado no número de ==sócios== presentes à reunião, e não no ==capital social== representado;
+
+VI - direito de cada sócio a um só voto nas deliberações, tenha ou não capital a sociedade, e qualquer que seja o valor de sua participação;
+
+VII - distribuição dos resultados, proporcionalmente ao valor das operações efetuadas pelo sócio com a sociedade, podendo ser atribuído juro fixo ao capital realizado;
+
+VIII - indivisibilidade do fundo de reserva entre os ==sócios==, ainda que em caso de dissolução da sociedade.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Atos cooperativos, operações de mercado no Direito Civil, julgue o item a seguir. O fundo de reserva da cooperativa é indivisível entre os sócios, mesmo em caso de dissolução da sociedade. **Gabarito:** Certo. **Justificativa:** Fundo de reserva é indivisível entre os sócios, mesmo na dissolução.
 
@@ -5248,7 +5905,8 @@ Art. 1094. São características da sociedade cooperativa:
 
 **Art. 1093 · Lei 10.406**
 
-Art. 1093. A sociedade cooperativa reger-se-á pelo disposto no presente Capítulo, ressalvada a legislação especial.
+**Art. 1093.** A ==sociedade cooperativa== reger-se-á pelo disposto no presente ==Capítulo==, ressalvada a ==legislação especial==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Atos cooperativos, operações de mercado no Direito Civil, julgue o item a seguir. A sociedade cooperativa rege-se pelas disposições do capítulo do Código Civil que a disciplina, ressalvada a legislação especial. **Gabarito:** Certo. **Justificativa:** Cooperativa rege-se pelo capítulo do Código Civil que a disciplina, ressalvada a legislação especial.
 
@@ -5256,15 +5914,19 @@ Art. 1093. A sociedade cooperativa reger-se-á pelo disposto no presente Capítu
 
 **Art. 1095 · Lei 10.406**
 
-Art. 1095. Na sociedade cooperativa, a responsabilidade dos sócios pode ser limitada ou ilimitada.
-  - § 1º É limitada a responsabilidade na cooperativa em que o sócio responde somente pelo valor de suas quotas e pelo prejuízo verificado nas operações sociais, guardada a proporção de sua participação nas mesmas operações.
-  - § 2º É ilimitada a responsabilidade na cooperativa em que o sócio responde solidária e ilimitadamente pelas obrigações sociais.
+**Art. 1095.** Na ==sociedade cooperativa==, a responsabilidade dos ==sócios== pode ser limitada ou ilimitada.
+
+§ 1º É limitada a responsabilidade na ==cooperativa== em que o sócio responde somente pelo valor de suas quotas e pelo prejuízo verificado nas operações sociais, guardada a proporção de sua participação nas mesmas operações.
+
+§ 2º É ilimitada a responsabilidade na ==cooperativa== em que o sócio responde solidária e ilimitadamente pelas obrigações sociais.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Atos cooperativos, operações de mercado no Direito Civil, julgue o item a seguir. Na cooperativa de responsabilidade limitada, o sócio responde solidária e ilimitadamente pelas obrigações sociais, enquanto na de responsabilidade ilimitada responde somente pelo valor de suas quotas. **Gabarito:** Errado. **Justificativa:** Na responsabilidade limitada o sócio responde só pelo valor de suas quotas; solidária e ilimitada é a responsabilidade ilimitada (inverteu).
 
 **Art. 1096 · Lei 10.406**
 
-Art. 1096. No que a lei for omissa, aplicam-se as disposições referentes à sociedade simples, resguardadas as características estabelecidas no art. 1.094.
+**Art. 1096.** No que a lei for omissa, aplicam-se as ==disposições== referentes à sociedade simples, resguardadas as características estabelecidas no art. 1.094.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Atos cooperativos, operações de mercado no Direito Civil, julgue o item a seguir. Quando a lei for omissa quanto à sociedade cooperativa, aplicam-se as disposições referentes à sociedade simples, resguardadas as características próprias da cooperativa estabelecidas no Código Civil. **Gabarito:** Certo. **Justificativa:** Na omissão da lei, aplicam-se as regras da sociedade simples, resguardadas as características próprias da cooperativa.
 
@@ -5336,12 +5998,18 @@ Os nubentes podem estipular livremente, antes do casamento, o regime quanto aos 
 
 **Art. 1647 · Lei 10.406**
 
-Art. 1647. Ressalvado o disposto no art. 1.648, nenhum dos cônjuges pode, sem autorização do outro, exceto no regime da separação absoluta:
-  - I - alienar ou gravar de ônus real os bens imóveis;
-  - II - pleitear, como autor ou réu, acerca desses bens ou direitos;
-  - III - prestar fiança ou aval;
-  - IV - fazer doação, não sendo remuneratória, de bens comuns, ou dos que possam integrar futura meação.
-  - Parágrafo único. São válidas as doações nupciais feitas aos filhos quando casarem ou estabelecerem economia separada.
+**Art. 1647.** Ressalvado o disposto no art. 1.648, nenhum dos cônjuges pode, sem autorização do outro, exceto no regime da separação absoluta:
+
+I - alienar ou gravar de ônus real os bens imóveis;
+
+II - pleitear, como autor ou réu, acerca desses bens ou direitos;
+
+III - prestar fiança ou aval;
+
+IV - fazer ==doação==, não sendo remuneratória, de bens comuns, ou dos que possam integrar futura meação.
+
+Parágrafo único. São válidas as doações nupciais feitas aos filhos quando casarem ou estabelecerem economia separada.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Conforme o Código Civil e a jurisprudência do STJ, no regime de comunhão parcial de bens, a outorga uxória é - A) indispensável para a alienação, mas dispensável para a doação de bens imóveis integrantes tanto do patrimônio comum como dos patrimônios particulares do cônjuge alienante/doador. - B) dispensável para a alienação, mas indispensável para a doação de bens imóveis integrantes do patrimônio comum do casal. - C) indispensável para a alienação e para a doação de bens imóveis, sejam eles integrantes dos patrimônios comum ou particulares do cônjuge alienante/doador. - D) indispensável para a alienação e para a doação de bens imóveis integrantes do patrimônio comum do casal. - E) indispensável para a alienação, mas dispensável para a doação de bens imóveis integrantes do patrimônio comum do casal. **Gabarito:** D. **Justificativa:** Na comunhão parcial, a outorga uxória é indispensável para alienar e doar imóveis comuns do casal, e não particulares do alienante.
 
@@ -5351,10 +6019,14 @@ Art. 1647. Ressalvado o disposto no art. 1.648, nenhum dos cônjuges pode, sem a
 
 **Art. 1641 · Lei 10.406**
 
-Art. 1641. É obrigatório o regime da separação de bens no casamento:
-  - I - das pessoas que o contraírem com inobservância das causas suspensivas da celebração do casamento;
-  - II - da pessoa maior de 70 (setenta) anos;
-  - III - de todos os que dependerem, para casar, de suprimento judicial.
+**Art. 1641.** É obrigatório o regime da separação de bens no casamento:
+
+I - das pessoas que o contraírem com inobservância das causas suspensivas da celebração do casamento;
+
+II - da pessoa maior de 70 (setenta) anos;
+
+III - de todos os que dependerem, para casar, de suprimento judicial.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** No que se refere ao regime de bens adotado no casamento, julgue os itens a seguir. I Para o casamento em que um dos nubentes dependa de suprimento judicial para casar, será adotado o regime de separação de bens. II A definição do regime patrimonial adotado para o casamento será feita pelos nubentes no momento da habilitação para o casamento, quando, então, será reduzida a termo a escolha que melhor lhes aprouver. III No casamento cujo regime patrimonial seja o de comunhão parcial de bens, um dos cônjuges não pode prestar fiança sem o consentimento do outro, salvo se, em caso de recusa injusta, houver suprimento de outorga judicial. IV No regime de comunhão parcial, não integram o patrimônio comum do casal os bens que, embora adquiridos na constância do casamento, tenham sido objeto de sub-rogação de outros adquiridos por sucessão. Estão certos apenas os itens - A) I e II. - B) I e IV. -  **Gabarito:** D. **Justificativa:** Faltando suprimento judicial, a separação é obrigatória; na comunhão parcial a fiança exige outorga; sub-rogação de bens sucessórios fica fora do patrimônio comum.
 
@@ -5364,7 +6036,8 @@ Art. 1641. É obrigatório o regime da separação de bens no casamento:
 
 **Art. 1687 · Lei 10.406**
 
-Art. 1687. Estipulada a separação de bens, estes permanecerão sob a administração exclusiva de cada um dos cônjuges, que os poderá livremente alienar ou gravar de ônus real.
+**Art. 1687.** Estipulada a separação de bens, estes permanecerão sob a administração exclusiva de cada um dos cônjuges, que os poderá livremente alienar ou gravar de ônus real.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** De acordo com a jurisprudência do STJ, um bem adquirido onerosamente por apenas um dos cônjuges durante o casamento sob o regime de separação convencional de bens - A) será obrigatoriamente comunicável, em razão da presunção absoluta de esforço comum entre os cônjuges. - B) somente será comunicável se estiver registrado em nome de ambos os cônjuges. - C) não poderá ser objeto de partilha em ação de divórcio, ainda que comprovado o esforço comum para a aquisição. - D) não poderá ser objeto de partilha em ação de divórcio, pois não houve esforço comum para a aquisição. - E) poderá ser objeto de partilha em ação de divórcio, desde que comprovado que houve esforço comum para a aquisição. **Gabarito:** E. **Justificativa:** Na separação convencional, o bem adquirido onerosamente por um cônjuge só se partilha se provado o esforço comum, e não presunção absoluta ou registro em nome de ambos.
 
@@ -5372,7 +6045,8 @@ Art. 1687. Estipulada a separação de bens, estes permanecerão sob a administr
 
 **Art. 1650 · Lei 10.406**
 
-Art. 1650. A decretação de invalidade dos atos praticados sem outorga, sem consentimento, ou sem suprimento do juiz, só poderá ser demandada pelo cônjuge a quem cabia concedê-la, ou por seus herdeiros.
+**Art. 1650.** A decretação de invalidade dos atos praticados sem outorga, sem consentimento, ou sem suprimento do juiz, só poderá ser demandada pelo cônjuge a quem cabia concedê-la, ou por seus herdeiros.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** De acordo com o disposto no Código Civil e a jurisprudência do STJ, a ausência de outorga uxória pode ensejar a invalidação do negócio jurídico, sendo legitimado para pleitear sua nulidade - A) terceiro diretamente prejudicado pelo ato. - B) o cônjuge que não anuiu. - C) qualquer interessado, independentemente de vínculo com o cônjuge. - D) apenas o Ministério Público, em razão do interesse público envolvido. - E) apenas o cônjuge, por se tratar de ato personalíssimo. **Gabarito:** B. **Justificativa:** A invalidação por falta de outorga é pleiteada pelo cônjuge que não anuiu, e não por terceiro ou pelo Ministério Público.
 
@@ -5380,22 +6054,33 @@ Art. 1650. A decretação de invalidade dos atos praticados sem outorga, sem con
 
 **Art. 1659 · Lei 10.406**
 
-Art. 1659. Excluem-se da comunhão:
-  - I - os bens que cada cônjuge possuir ao casar, e os que lhe sobrevierem, na constância do casamento, por doação ou sucessão, e os sub-rogados em seu lugar;
-  - II - os bens adquiridos com valores exclusivamente pertencentes a um dos cônjuges em sub-rogação dos bens particulares;
-  - III - as obrigações anteriores ao casamento;
-  - IV - as obrigações provenientes de atos ilícitos, salvo reversão em proveito do casal;
-  - V - os bens de uso pessoal, os livros e instrumentos de profissão;
-  - VI - os proventos do trabalho pessoal de cada cônjuge;
-  - VII - as pensões, meios-soldos, montepios e outras rendas semelhantes.
+**Art. 1659.** Excluem-se da comunhão:
+
+I - os bens que cada cônjuge possuir ao casar, e os que lhe sobrevierem, na constância do casamento, por ==doação== ou sucessão, e os sub-rogados em seu lugar;
+
+II - os bens adquiridos com valores exclusivamente pertencentes a um dos cônjuges em sub-rogação dos bens particulares;
+
+III - as obrigações anteriores ao casamento;
+
+IV - as obrigações provenientes de atos ilícitos, salvo reversão em proveito do casal;
+
+V - os bens de uso pessoal, os livros e instrumentos de profissão;
+
+VI - os proventos do trabalho pessoal de cada cônjuge;
+
+VII - as pensões, meios-soldos, montepios e outras rendas semelhantes.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** À luz do Código Civil e considerando, quando pertinente, a jurisprudência do STJ, julgue o item que se segue, relativo a direito de vizinhança, direito real de habitação, decadência, evicção e união estável. A valorização patrimonial de cotas sociais adquiridas antes do início da união estável integra o patrimônio comum do casal, estando sujeita à partilha. **Gabarito:** Errado. **Justificativa:** A valorização de cotas sociais adquiridas antes da união estável é patrimônio comum e partilhável; ela permanece particular.
 
 **Art. 1639 · Lei 10.406**
 
-Art. 1639. É lícito aos nubentes, antes de celebrado o casamento, estipular, quanto aos seus bens, o que lhes aprouver.
-  - § 1º O regime de bens entre os cônjuges começa a vigorar desde a data do casamento.
-  - § 2º É admissível alteração do regime de bens, mediante autorização judicial em pedido motivado de ambos os cônjuges, apurada a procedência das razões invocadas e ressalvados os direitos de terceiros.
+**Art. 1639.** É lícito aos nubentes, antes de celebrado o casamento, estipular, quanto aos seus bens, o que lhes aprouver.
+
+§ 1º O ==regime de bens== entre os cônjuges começa a vigorar desde a data do casamento.
+
+§ 2º É admissível alteração do ==regime de bens==, mediante autorização judicial em pedido motivado de ambos os cônjuges, apurada a procedência das razões invocadas e ressalvados os direitos de terceiros.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Quando o regime de bens estabelecido na data de um casamento não atender mais aos interesses dos cônjuges, estes poderão fazer sua alteração para adequá-lo às suas necessidades. No caso da união estável, também é possível fazer a alteração desse regime. À luz da legislação civil vigente acerca desse assunto, é correto afirmar que a alteração do regime de bens - A) é possível, tanto no casamento quanto na união estável, mediante requerimento conjunto das partes, desde que observados os direitos de terceiros, sendo admitida, em ambos os casos, a formalização extrajudicial quando houver consenso e inexistirem impedimentos legais. - B) exige, no caso do casamento, que o pedido seja justificado e feito por ambos os cônjuges, preservados os direitos de terceiros, ao passo que, no caso da união estável, é suficiente a realização de pedido justificado por apenas um dos companheiros, ressalvando- **Gabarito:** D. **Justificativa:** O casamento exige alteração judicial do regime; a união estável admite alteração direta no registro civil.
 
@@ -5403,7 +6088,8 @@ Art. 1639. É lícito aos nubentes, antes de celebrado o casamento, estipular, q
 
 **Art. 1725 · Lei 10.406**
 
-Art. 1725. Na união estável, salvo contrato escrito entre os companheiros, aplica-se às relações patrimoniais, no que couber, o regime da comunhão parcial de bens.
+**Art. 1725.** Na ==união estável==, salvo contrato escrito entre os companheiros, aplica-se às relações patrimoniais, no que couber, o regime da ==comunhão parcial== de bens.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** De acordo com o STJ, na hipótese de o contrato escrito convivencial de união estável deixar de dispor sobre o regime de bens, aplica-se o regime da - A) comunhão parcial de bens. - B) separação obrigatória de bens. - C) separação convencional de bens. - D) participação final dos aquestos. - E) comunhão universal de bens. **Gabarito:** A. **Justificativa:** Sem previsão no contrato de convivência, aplica-se à união estável a comunhão parcial de bens.
 
@@ -5411,7 +6097,8 @@ Art. 1725. Na união estável, salvo contrato escrito entre os companheiros, apl
 
 **Art. 1656 · Lei 10.406**
 
-Art. 1656. No pacto antenupcial, que adotar o regime de participação final nos aqüestos, poder-se-á convencionar a livre disposição dos bens imóveis, desde que particulares.
+**Art. 1656.** No pacto antenupcial, que adotar o regime de participação final nos aqüestos, poder-se-á convencionar a livre disposição dos bens imóveis, desde que particulares.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** À luz do Código Civil, julgue o item a seguir, relativos ao casamento. Casal de nubentes que pretenda adotar o regime de participação final nos aquestos poderá, no pacto antenupcial, convencionar a livre disposição dos bens imóveis, desde que sejam particulares. **Gabarito:** Certo. **Justificativa:** Na participação final nos aquestos, o pacto antenupcial pode convencionar a livre disposição dos bens imóveis particulares.
 
@@ -5473,10 +6160,14 @@ A sociedade conjugal termina pela morte de um dos cônjuges, pela nulidade ou an
 
 **Art. 1572 · Lei 10.406**
 
-Art. 1572. Qualquer dos cônjuges poderá propor a ação de separação judicial, imputando ao outro qualquer ato que importe grave violação dos deveres do casamento e torne insuportável a vida em comum.
-  - § 1º A separação judicial pode também ser pedida se um dos cônjuges provar ruptura da vida em comum há mais de um ano e a impossibilidade de sua reconstituição.
-  - § 2º O cônjuge pode ainda pedir a separação judicial quando o outro estiver acometido de doença mental grave, manifestada após o casamento, que torne impossível a continuação da vida em comum, desde que, após uma duração de dois anos, a enfermidade tenha sido reconhecida de cura improvável.
-  - § 3º No caso do parágrafo 2º, reverterão ao cônjuge enfermo, que não houver pedido a separação judicial, os remanescentes dos bens que levou para o casamento, e se o regime dos bens adotado o permitir, a meação dos adquiridos na constância da sociedade conjugal.
+**Art. 1572.** Qualquer dos cônjuges poderá propor a ação de ==separação judicial==, imputando ao outro qualquer ato que importe grave violação dos deveres do casamento e torne insuportável a vida em comum.
+
+§ 1º A ==separação judicial== pode também ser pedida se um dos cônjuges provar ruptura da vida em comum há mais de um ano e a impossibilidade de sua reconstituição.
+
+§ 2º O cônjuge pode ainda pedir a ==separação judicial== quando o outro estiver acometido de ==doença mental grave==, manifestada após o casamento, que torne impossível a continuação da vida em comum, desde que, após uma duração de dois anos, a enfermidade tenha sido reconhecida de cura improvável.
+
+§ 3º No caso do parágrafo 2º, reverterão ao cônjuge enfermo, que não houver pedido a ==separação judicial==, os remanescentes dos bens que levou para o casamento, e se o regime dos bens adotado o permitir, a meação dos adquiridos na constância da ==sociedade conjugal==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Dissolução da sociedade conjugal no Direito Civil, julgue o item a seguir. A separação judicial pode ser pedida por um dos cônjuges que prove a ruptura da vida em comum há mais de um ano e a impossibilidade de sua reconstituição. **Gabarito:** Certo. **Justificativa:** Separação judicial pode ser pedida por cônjuge que prove ruptura da vida em comum há mais de um ano e impossibilidade de reconstituição.
 
@@ -5484,13 +6175,20 @@ Art. 1572. Qualquer dos cônjuges poderá propor a ação de separação judicia
 
 **Art. 1571 · Lei 10.406**
 
-Art. 1571. A sociedade conjugal termina:
-  - I - pela morte de um dos cônjuges;
-  - II - pela nulidade ou anulação do casamento;
-  - III - pela separação judicial;
-  - IV - pelo divórcio.
-  - § 1º O casamento válido só se dissolve pela morte de um dos cônjuges ou pelo divórcio, aplicando-se a presunção estabelecida neste Código quanto ao ausente.
-  - § 2º Dissolvido o casamento pelo divórcio direto ou por conversão, o cônjuge poderá manter o nome de casado; salvo, no segundo caso, dispondo em contrário a sentença de separação judicial.
+**Art. 1571.** A ==sociedade conjugal== termina:
+
+I - pela morte de um dos cônjuges;
+
+II - pela nulidade ou anulação do casamento;
+
+III - pela ==separação judicial==;
+
+IV - pelo ==divórcio==.
+
+§ 1º O ==casamento válido== só se dissolve pela morte de um dos cônjuges ou pelo ==divórcio==, aplicando-se a presunção estabelecida neste Código quanto ao ==ausente==.
+
+§ 2º Dissolvido o casamento pelo ==divórcio== direto ou por ==conversão==, o cônjuge poderá manter o ==nome de casado==; salvo, no segundo caso, dispondo em contrário a sentença de ==separação judicial==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Dissolução da sociedade conjugal no Direito Civil, julgue o item a seguir. A sociedade conjugal termina pela morte de um dos cônjuges, pela nulidade ou anulação do casamento, pela separação judicial e pelo divórcio. Já o casamento válido só se dissolve pela morte de um dos cônjuges ou pelo divórcio, aplicando-se, quanto ao ausente, a presunção estabelecida no Código. **Gabarito:** Certo. **Justificativa:** Sociedade conjugal termina por morte, nulidade ou anulação, separação judicial e divórcio; o casamento válido só se dissolve por morte ou divórcio, com presunção de morte do ausente.
 
@@ -5498,32 +6196,48 @@ Art. 1571. A sociedade conjugal termina:
 
 **Art. 1578 · Lei 10.406**
 
-Art. 1578. O cônjuge declarado culpado na ação de separação judicial perde o direito de usar o sobrenome do outro, desde que expressamente requerido pelo cônjuge inocente e se a alteração não acarretar:
-  - I - evidente prejuízo para a sua identificação;
-  - II - manifesta distinção entre o seu nome de família e o dos filhos havidos da união dissolvida;
-  - III - dano grave reconhecido na decisão judicial.
-  - § 1º O cônjuge inocente na ação de separação judicial poderá renunciar, a qualquer momento, ao direito de usar o sobrenome do outro.
-  - § 2º Nos demais casos caberá a opção pela conservação do nome de casado.
+**Art. 1578.** O cônjuge declarado culpado na ação de ==separação judicial== perde o direito de usar o sobrenome do outro, desde que expressamente requerido pelo cônjuge inocente e se a alteração não acarretar:
+
+I - evidente prejuízo para a sua identificação;
+
+II - manifesta distinção entre o seu nome de família e o dos filhos havidos da união dissolvida;
+
+III - dano grave reconhecido na decisão judicial.
+
+§ 1º O cônjuge inocente na ação de ==separação judicial== poderá renunciar, a qualquer momento, ao direito de usar o sobrenome do outro.
+
+§ 2º Nos demais casos caberá a opção pela conservação do ==nome de casado==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Dissolução da sociedade conjugal no Direito Civil, julgue o item a seguir. Dissolvido o casamento por divórcio direto ou por conversão, o cônjuge poderá manter o nome de casado. No caso de divórcio por conversão, essa possibilidade será afastada obrigatoriamente em qualquer hipótese, independentemente do que dispuser a sentença de separação judicial. **Gabarito:** Errado. **Justificativa:** Após divórcio direto ou por conversão, o cônjuge pode manter o nome de casado; na conversão, a perda do nome não é obrigatória em qualquer hipótese: depende da sentença de separação.
 
 **Art. 1573 · Lei 10.406**
 
-Art. 1573. Podem caracterizar a impossibilidade da comunhão de vida a ocorrência de algum dos seguintes motivos:
-  - I - adultério;
-  - II - tentativa de morte;
-  - III - sevícia ou injúria grave;
-  - IV - abandono voluntário do lar conjugal, durante um ano contínuo;
-  - V - condenação por crime infamante;
-  - VI - conduta desonrosa.
-  - Parágrafo único. O juiz poderá considerar outros fatos que tornem evidente a impossibilidade da vida em comum.
+**Art. 1573.** Podem caracterizar a impossibilidade da comunhão de vida a ocorrência de algum dos seguintes motivos:
+
+I - adultério;
+
+II - tentativa de morte;
+
+III - sevícia ou injúria grave;
+
+IV - abandono voluntário do lar conjugal, durante um ano contínuo;
+
+V - condenação por crime infamante;
+
+VI - conduta desonrosa.
+
+Parágrafo único. O juiz poderá considerar outros fatos que tornem evidente a impossibilidade da vida em comum.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Dissolução da sociedade conjugal no Direito Civil, julgue o item a seguir. O abandono voluntário do lar conjugal, durante dois anos contínuos, é motivo que pode caracterizar a impossibilidade da comunhão de vida. Além dos motivos legais enumerados, o juiz não poderá considerar outros fatos para esse fim. **Gabarito:** Errado. **Justificativa:** Abandono voluntário do lar por um ano contínuo caracteriza impossibilidade de comunhão; o juiz pode considerar outros fatos que tornem insuportável a vida em comum.
 
 **Art. 1574 · Lei 10.406**
 
-Art. 1574. Dar-se-á a separação judicial por mútuo consentimento dos cônjuges se forem casados por mais de um ano e o manifestarem perante o juiz, sendo por ele devidamente homologada a convenção.
-  - Parágrafo único. O juiz pode recusar a homologação e não decretar a separação judicial se apurar que a convenção não preserva suficientemente os interesses dos filhos ou de um dos cônjuges.
+**Art. 1574.** Dar-se-á a ==separação judicial== por mútuo consentimento dos cônjuges se forem casados por mais de um ano e o manifestarem perante o juiz, sendo por ele devidamente homologada a convenção.
+
+Parágrafo único. O juiz pode recusar a homologação e não decretar a ==separação judicial== se apurar que a convenção não preserva suficientemente os interesses dos filhos ou de um dos cônjuges.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Dissolução da sociedade conjugal no Direito Civil, julgue o item a seguir. A separação judicial por mútuo consentimento exige que os cônjuges sejam casados por mais de um ano e manifestem sua vontade perante o juiz, que homologa a convenção. O juiz pode recusar a homologação se apurar que a convenção não preserva suficientemente os interesses dos filhos ou de um dos cônjuges. **Gabarito:** Certo. **Justificativa:** Separação judicial consensual exige casamento há mais de um ano e homologação do juiz, que pode recusar se a convenção não preservar filhos ou cônjuge.
 
@@ -5531,7 +6245,8 @@ Art. 1574. Dar-se-á a separação judicial por mútuo consentimento dos cônjug
 
 **Art. 1 · Lei 10.406**
 
-Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
+**Art. 1º** Toda pessoa é capaz de direitos e deveres na ordem civil.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Dissolução da sociedade conjugal no Direito Civil, julgue o item a seguir. A separação judicial põe termo aos deveres de coabitação e fidelidade recíproca e ao regime de bens. A sentença que a decreta importa a separação de corpos e a partilha de bens, que poderá ser feita mediante proposta dos cônjuges e homologada pelo juiz ou por este decidida. **Gabarito:** Certo. **Justificativa:** A separação judicial encerra coabitação, fidelidade e regime de bens, mas não dissolve o vínculo; a sentença importa separação de corpos e partilha.
 
@@ -5539,8 +6254,10 @@ Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
 
 **Art. 1575 · Lei 10.406**
 
-Art. 1575. A sentença de separação judicial importa a separação de corpos e a partilha de bens.
-  - Parágrafo único. A partilha de bens poderá ser feita mediante proposta dos cônjuges e homologada pelo juiz ou por este decidida.
+**Art. 1575.** A sentença de ==separação judicial== importa a separação de corpos e a partilha de bens.
+
+Parágrafo único. A partilha de bens poderá ser feita mediante proposta dos cônjuges e homologada pelo juiz ou por este decidida.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Dissolução da sociedade conjugal no Direito Civil, julgue o item a seguir. A separação judicial põe termo aos deveres de coabitação e fidelidade recíproca e ao regime de bens. A sentença que a decreta importa a separação de corpos e a partilha de bens, que poderá ser feita mediante proposta dos cônjuges e homologada pelo juiz ou por este decidida. **Gabarito:** Certo. **Justificativa:** A separação judicial encerra coabitação, fidelidade e regime de bens, mas não dissolve o vínculo; a sentença importa separação de corpos e partilha.
 
@@ -5548,8 +6265,10 @@ Art. 1575. A sentença de separação judicial importa a separação de corpos e
 
 **Art. 1577 · Lei 10.406**
 
-Art. 1577. Seja qual for a causa da separação judicial e o modo como esta se faça, é lícito aos cônjuges restabelecer, a todo tempo, a sociedade conjugal, por ato regular em juízo.
-  - Parágrafo único. A reconciliação em nada prejudicará o direito de terceiros, adquirido antes e durante o estado de separado, seja qual for o regime de bens.
+**Art. 1577.** Seja qual for a causa da ==separação judicial== e o modo como esta se faça, é lícito aos cônjuges restabelecer, a todo tempo, a ==sociedade conjugal==, por ato regular em juízo.
+
+Parágrafo único. A reconciliação em nada prejudicará o direito de terceiros, adquirido antes e durante o estado de separado, seja qual for o regime de bens.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Dissolução da sociedade conjugal no Direito Civil, julgue o item a seguir. Seja qual for a causa da separação judicial e o modo como esta se faça, os cônjuges podem restabelecer a sociedade conjugal a qualquer tempo, por ato regular em juízo. A reconciliação prejudicará o direito de terceiros adquirido durante o estado de separado, mas não o adquirido antes dele. **Gabarito:** Errado. **Justificativa:** A reconciliação prejudicará direitos de terceiros adquiridos durante a separação; na verdade em nada prejudica os adquiridos antes e durante o estado de separado.
 
@@ -5611,38 +6330,50 @@ Têm legitimidade para suceder as pessoas nascidas ou já concebidas na abertura
 
 **Art. 1799 · Lei 10.406**
 
-Art. 1799. Na sucessão testamentária podem ainda ser chamados a suceder:
-  - I - os filhos, ainda não concebidos, de pessoas indicadas pelo testador, desde que vivas estas ao abrir-se a sucessão;
-  - II - as pessoas jurídicas;
-  - III - as pessoas jurídicas, cuja organização for determinada pelo testador sob a forma de fundação.
+**Art. 1799.** Na sucessão testamentária podem ainda ser chamados a suceder:
+
+I - os filhos, ainda não concebidos, de pessoas indicadas pelo testador, desde que vivas estas ao abrir-se a sucessão;
+
+II - as pessoas jurídicas;
+
+III - as pessoas jurídicas, cuja organização for determinada pelo testador sob a forma de fundação.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** João, nascido em Brasília – DF, viveu toda a sua vida em Penha – SC e morreu em Florianópolis – SC. Quando ele morreu, Ana, sua esposa, estava grávida. Considerando essa situação hipotética e o disposto no Código Civil sobre o direito das sucessões, julgue o item subsequente. Se João tivesse indicado, mediante testamento, a filha de um amigo à sucessão, o ato só seria válido se ela já tivesse nascido quando da lavratura do testamento. **Gabarito:** Errado. **Justificativa:** Pode ser contemplada por testamento a prole eventual de pessoa viva ao abrir a sucessão, mesmo não nascida na data do testamento.
 
 **Art. 1798 · Lei 10.406**
 
-Art. 1798. Legitimam-se a suceder as pessoas nascidas ou já concebidas no momento da abertura da sucessão.
+**Art. 1798.** Legitimam-se a suceder as pessoas nascidas ou já concebidas no momento da abertura da sucessão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** João, nascido em Brasília – DF, viveu toda a sua vida em Penha – SC e morreu em Florianópolis – SC. Quando ele morreu, Ana, sua esposa, estava grávida. Considerando essa situação hipotética e o disposto no Código Civil sobre o direito das sucessões, julgue o item subsequente. Nessa situação, como Ana estava grávida quando da morte de João, o nascituro tem legitimidade para suceder. **Gabarito:** Certo. **Justificativa:** O nascituro já concebido na abertura da sucessão tem legitimidade para suceder, desde que nasça com vida.
 
 **Art. 1838 · Lei 10.406**
 
-Art. 1838. Em falta de descendentes e ascendentes, será deferida a sucessão por inteiro ao cônjuge sobrevivente.
+**Art. 1838.** Em falta de descendentes e ==ascendentes==, será deferida a sucessão por inteiro ao cônjuge sobrevivente.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Mário, homem muito rico, casado pelo regime de separação de bens com Roberta, com quem convivia havia vinte e oito anos, faleceu sem deixar testamento nem descendentes ou ascendentes, mas deixou, vivos, três irmãos, um bilateral e dois unilaterais. Nesse caso hipotético, - A) será declarada a vacância da herança deixada por Mário, e os bens arrecadados passarão ao domínio do respectivo município. - B) apenas o irmão bilateral terá direito a suceder a herança deixada por Mário. - C) terão direito a suceder a herança deixada por Mário o irmão unilateral e os bilaterais, mas os unilaterais herdarão a metade do que o irmão bilateral herdar. - D) apenas a viúva, Roberta, terá direito a suceder a herança deixada por Mário. - E) terão direito a suceder a herança deixada por Mário todos os irmãos, o unilateral e os bilaterais, na mesma proporção um dos outros. **Gabarito:** D. **Justificativa:** Sem descendentes nem ascendentes, o cônjuge sobrevivente herda sozinho, qualquer que seja o regime, e não os irmãos.
 
 **Art. 1841 · Lei 10.406**
 
-Art. 1841. Concorrendo à herança do falecido irmãos bilaterais com irmãos unilaterais, cada um destes herdará metade do que cada um daqueles herdar.
+**Art. 1841.** Concorrendo à herança do falecido irmãos bilaterais com irmãos unilaterais, cada um destes herdará metade do que cada um daqueles herdar.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** À luz do disposto no Código Civil, assinale a opção correta acerca do direito das sucessões. - A) Na classe dos colaterais, os mais próximos excluem os mais remotos, independentemente de qualquer direito de representação. - B) Na falta de irmãos, herdarão os tios e, não os havendo, os sobrinhos do autor da herança. - C) A exclusão dos herdeiros facultativos deve ocorrer por meio da deserdação. - D) Não sobrevivendo cônjuge, companheiro ou parente sucessível, ou tendo eles renunciado à herança, esta será destinada ao município onde tiver ido a óbito o falecido. - E) Concorrendo à herança do falecido irmãos bilaterais com irmãos unilaterais, cada um destes herdará metade do que cada um daqueles herdar. **Gabarito:** E. **Justificativa:** Irmãos unilaterais herdam metade do quinhão de cada irmão bilateral, e não partes iguais.
 
 **Art. 1829 · Lei 10.406**
 
-Art. 1829. A sucessão legítima defere-se na ordem seguinte:
-  - I - aos descendentes, em concorrência com o cônjuge sobrevivente, salvo se casado este com o falecido no regime da comunhão universal, ou no da separação obrigatória de bens (art. 1.640, parágrafo único); ou se, no regime da comunhão parcial, o autor da herança não houver deixado bens particulares;
-  - II - aos ascendentes, em concorrência com o cônjuge;
-  - III - ao cônjuge sobrevivente;
-  - IV - aos colaterais.
+**Art. 1829.** A sucessão legítima defere-se na ordem seguinte:
+
+I - aos descendentes, em concorrência com o cônjuge sobrevivente, salvo se casado este com o falecido no regime da comunhão universal, ou no da separação obrigatória de bens (art. 1.640, parágrafo único); ou se, no regime da comunhão parcial, o autor da herança não houver deixado bens particulares;
+
+II - aos ==ascendentes==, em concorrência com o cônjuge;
+
+III - ao cônjuge sobrevivente;
+
+IV - aos colaterais.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Ordem de vocação hereditária no Direito Civil, julgue o item a seguir. Na sucessão legítima, os descendentes concorrem com o cônjuge sobrevivente, exceto se este era casado com o falecido no regime da comunhão universal ou da separação obrigatória de bens, ou, no regime da comunhão parcial, se o autor da herança não deixou bens particulares. **Gabarito:** Certo. **Justificativa:** Descendentes concorrem com o cônjuge, salvo comunhão universal, separação obrigatória ou comunhão parcial sem bens particulares.
 
@@ -5650,13 +6381,15 @@ Art. 1829. A sucessão legítima defere-se na ordem seguinte:
 
 **Art. 1830 · Lei 10.406**
 
-Art. 1830. Somente é reconhecido direito sucessório ao cônjuge sobrevivente se, ao tempo da morte do outro, não estavam separados judicialmente, nem separados de fato há mais de dois anos, salvo prova, neste caso, de que essa convivência se tornara impossível sem culpa do sobrevivente.
+**Art. 1830.** Somente é reconhecido direito sucessório ao cônjuge sobrevivente se, ao tempo da morte do outro, não estavam separados judicialmente, nem separados de fato há mais de dois anos, salvo prova, neste caso, de que essa convivência se tornara impossível sem culpa do sobrevivente.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Ordem de vocação hereditária no Direito Civil, julgue o item a seguir. O cônjuge sobrevivente tem direito sucessório mesmo que, ao tempo da morte do outro, estivesse separado de fato há mais de dois anos, desde que não tenha havido separação judicial, sendo irrelevante a prova sobre a impossibilidade da convivência. **Gabarito:** Errado. **Justificativa:** Separado de fato há mais de dois anos, o cônjuge só herda se provar que a convivência era impossível sem culpa sua; a prova não é irrelevante.
 
 **Art. 1831 · Lei 10.406**
 
-Art. 1831. Ao cônjuge sobrevivente, qualquer que seja o regime de bens, será assegurado, sem prejuízo da participação que lhe caiba na herança, o direito real de habitação relativamente ao imóvel destinado à residência da família, desde que seja o único daquela natureza a inventariar.
+**Art. 1831.** Ao cônjuge sobrevivente, qualquer que seja o regime de bens, será assegurado, sem prejuízo da participação que lhe caiba na herança, o direito real de habitação relativamente ao imóvel destinado à residência da família, desde que seja o único daquela natureza a inventariar.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Ordem de vocação hereditária no Direito Civil, julgue o item a seguir. Ao cônjuge sobrevivente, qualquer que seja o regime de bens, é assegurado o direito real de habitação sobre o imóvel destinado à residência da família, desde que seja o único daquela natureza a inventariar, sem prejuízo da participação que lhe caiba na herança. **Gabarito:** Certo. **Justificativa:** Cônjuge sobrevivente tem direito real de habitação sobre o único imóvel residencial a inventariar, em qualquer regime de bens, além da herança.
 
@@ -5664,7 +6397,8 @@ Art. 1831. Ao cônjuge sobrevivente, qualquer que seja o regime de bens, será a
 
 **Art. 1832 · Lei 10.406**
 
-Art. 1832. Em concorrência com os descendentes (art. 1.829, inciso I) caberá ao cônjuge quinhão igual ao dos que sucederem por cabeça, não podendo a sua quota ser inferior à quarta parte da herança, se for ascendente dos herdeiros com que concorrer.
+**Art. 1832.** Em concorrência com os descendentes (art. 1.829, inciso I) caberá ao cônjuge quinhão igual ao dos que sucederem por cabeça, não podendo a sua quota ser inferior à quarta parte da herança, se for ascendente dos herdeiros com que concorrer.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Ordem de vocação hereditária no Direito Civil, julgue o item a seguir. Em concorrência com descendentes, o cônjuge recebe quinhão igual ao dos que sucederem por cabeça, mas sua quota não poderá ser inferior à metade da herança se for ascendente dos herdeiros com os quais concorrer. **Gabarito:** Errado. **Justificativa:** Cônjuge ascendente dos herdeiros com quem concorre tem quota mínima de quarta parte da herança, e não metade.
 
@@ -5726,9 +6460,12 @@ São herdeiros necessários os descendentes, os ascendentes e o cônjuge. A eles
 
 **Art. 1848 · Lei 10.406**
 
-Art. 1848. Salvo se houver justa causa, declarada no testamento, não pode o testador estabelecer cláusula de inalienabilidade, impenhorabilidade, e de incomunicabilidade, sobre os bens da legítima.
-  - § 1º Não é permitido ao testador estabelecer a conversão dos bens da legítima em outros de espécie diversa.
-  - § 2º Mediante autorização judicial e havendo justa causa, podem ser alienados os bens gravados, convertendo-se o produto em outros bens, que ficarão sub-rogados nos ônus dos primeiros.
+**Art. 1848.** Salvo se houver ==justa causa==, declarada no testamento, não pode o testador estabelecer cláusula de inalienabilidade, impenhorabilidade, e de incomunicabilidade, sobre os bens da ==legítima==.
+
+§ 1º Não é permitido ao testador estabelecer a conversão dos bens da ==legítima== em outros de espécie diversa.
+
+§ 2º Mediante ==autorização judicial== e havendo ==justa causa==, podem ser alienados os bens gravados, convertendo-se o produto em outros bens, que ficarão sub-rogados nos ônus dos primeiros.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Herdeiros legítimos, necessários no Direito Civil, julgue o item a seguir. Havendo justa causa, o testador pode estabelecer no testamento a conversão dos bens da legítima em outros de espécie diversa, desde que haja autorização judicial. **Gabarito:** Errado. **Justificativa:** É vedado ao testador estabelecer conversão dos bens da legítima em outros de espécie diversa, ainda que haja justa causa.
 
@@ -5738,7 +6475,8 @@ Art. 1848. Salvo se houver justa causa, declarada no testamento, não pode o tes
 
 **Art. 1847 · Lei 10.406**
 
-Art. 1847. Calcula-se a legítima sobre o valor dos bens existentes na abertura da sucessão, abatidas as dívidas e as despesas do funeral, adicionando-se, em seguida, o valor dos bens sujeitos a colação.
+**Art. 1847.** Calcula-se a ==legítima== sobre o valor dos bens existentes na ==abertura da sucessão==, abatidas as dívidas e as ==despesas do funeral==, adicionando-se, em seguida, o valor dos bens sujeitos a colação.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Herdeiros legítimos, necessários no Direito Civil, julgue o item a seguir. A legítima é calculada sobre o valor dos bens existentes na abertura da sucessão, abatidas as dívidas e as despesas do funeral, adicionando-se, em seguida, o valor dos bens sujeitos a colação. **Gabarito:** Certo. **Justificativa:** A legítima se calcula sobre os bens existentes na abertura da sucessão, abatidas dívidas e despesas do funeral, somando-se depois os bens sujeitos a colação.
 
@@ -5748,19 +6486,22 @@ Art. 1847. Calcula-se a legítima sobre o valor dos bens existentes na abertura 
 
 **Art. 549 · Lei 10.406**
 
-Art. 549. Nula é também a doação quanto à parte que exceder à de que o doador, no momento da liberalidade, poderia dispor em testamento.
+**Art. 549.** Nula é também a doação quanto à parte que exceder à de que o doador, no momento da liberalidade, poderia dispor em testamento.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Acerca do planejamento sucessório, especialmente quanto à organização patrimonial, aos instrumentos jurídicos de transmissão de bens, à tributação incidente e aos limites impostos pelo direito sucessório brasileiro, julgue o item. A doação de quotas de holding familiar com reserva de usufruto torna a liberalidade imune a questionamentos sucessórios, ainda que, no momento da doação, o valor transferido exceda a parte de que o doador poderia dispor em testamento. **Gabarito:** Errado. **Justificativa:** Doação com reserva de usufruto não afasta a inoficiosidade; excedendo a parte disponível, a liberalidade é imune só em aparência e sujeita a questionamento.
 
 **Art. 1846 · Lei 10.406**
 
-Art. 1846. Pertence aos herdeiros necessários, de pleno direito, a metade dos bens da herança, constituindo a legítima.
+**Art. 1846.** Pertence aos herdeiros necessários, de pleno direito, a metade dos bens da herança, constituindo a ==legítima==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Considerando o direito das sucessões, julgue os itens a seguir. I Na chamada sucessão legitimária, pertence aos herdeiros, de pleno direito, a metade dos bens da herança. II Ocorre sucessão irregular quando, não sobrevivendo cônjuge, ou companheiro, nem parente algum sucessível, ou tendo eles renunciado à herança, esta se devolve ao município ou ao Distrito Federal, se localizada nas respectivas circunscrições, ou à União, quando situada em território federal. III Na linha descendente, os filhos sucedem por cabeça e os outros descendentes sempre sucedem por estirpe. IV Na classe dos colaterais, os mais próximos excluem os mais remotos, salvo o direito de representação concedido aos filhos de irmãos. Estão certos apenas os itens - A) I e III. - B) I e IV. - C) II e III. - D) I, II e IV. - E) II, III e IV. **Gabarito:** D. **Justificativa:** Estão certos os itens sobre legítima, sucessão irregular e colaterais; por cabeça não é regra única dos outros descendentes, que sucedem por cabeça ou estirpe.
 
 **Art. 1 · Lei 10.406**
 
-Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
+**Art. 1º** Toda pessoa é capaz de direitos e deveres na ordem civil.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Herdeiros legítimos, necessários no Direito Civil, julgue o item a seguir. São herdeiros necessários os descendentes, os ascendentes e o cônjuge, a quem pertence, de pleno direito, a metade dos bens da herança, o que constitui a legítima. **Gabarito:** Certo. **Justificativa:** Herdeiros necessários são descendentes, ascendentes e cônjuge, a quem pertence a metade dos bens, a legítima.
 
@@ -5768,7 +6509,8 @@ Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
 
 **Art. 1845 · Lei 10.406**
 
-Art. 1845. São herdeiros necessários os descendentes, os ascendentes e o cônjuge.
+**Art. 1845.** São herdeiros necessários os descendentes, os ascendentes e o cônjuge.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Herdeiros legítimos, necessários no Direito Civil, julgue o item a seguir. São herdeiros necessários os descendentes, os ascendentes e o cônjuge, a quem pertence, de pleno direito, a metade dos bens da herança, o que constitui a legítima. **Gabarito:** Certo. **Justificativa:** Herdeiros necessários são descendentes, ascendentes e cônjuge, a quem pertence a metade dos bens, a legítima.
 
@@ -5776,13 +6518,15 @@ Art. 1845. São herdeiros necessários os descendentes, os ascendentes e o cônj
 
 **Art. 1849 · Lei 10.406**
 
-Art. 1849. O herdeiro necessário, a quem o testador deixar a sua parte disponível, ou algum legado, não perderá o direito à legítima.
+**Art. 1849.** O herdeiro necessário, a quem o testador deixar a sua ==parte disponível==, ou algum legado, não perderá o direito à ==legítima==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Herdeiros legítimos, necessários no Direito Civil, julgue o item a seguir. O herdeiro necessário a quem o testador deixar a sua parte disponível ou algum legado perde o direito à legítima, pois a liberalidade recebida é considerada antecipação do que lhe cabe. **Gabarito:** Errado. **Justificativa:** Herdeiro necessário contemplado com a parte disponível ou legado mantém a legítima e não perde o direito a ela.
 
 **Art. 1850 · Lei 10.406**
 
-Art. 1850. Para excluir da sucessão os herdeiros colaterais, basta que o testador disponha de seu patrimônio sem os contemplar.
+**Art. 1850.** Para excluir da sucessão os herdeiros colaterais, basta que o testador disponha de seu patrimônio sem os contemplar.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Herdeiros legítimos, necessários no Direito Civil, julgue o item a seguir. Para excluir da sucessão os herdeiros colaterais, basta que o testador disponha de seu patrimônio sem os contemplar, não sendo necessária qualquer justificativa adicional. **Gabarito:** Certo. **Justificativa:** Para excluir colaterais basta dispor do patrimônio sem contemplá-los, pois não são herdeiros necessários.
 
@@ -5844,7 +6588,8 @@ Dá-se o direito de representação quando a lei chama certos parentes do faleci
 
 **Art. 1851 · Lei 10.406**
 
-Art. 1851. Dá-se o direito de representação, quando a lei chama certos parentes do falecido a suceder em todos os direitos, em que ele sucederia, se vivo fosse.
+**Art. 1851.** Dá-se o ==direito de representação==, quando a lei chama certos parentes do falecido a suceder em todos os direitos, em que ele sucederia, ==se vivo fosse==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** João faleceu e deixou patrimônio no valor de um milhão de reais. Ao tempo do seu óbito, em janeiro de 2024, estavam vivos os seguintes descendentes de João: seus filhos Pedro e Marcos; sua neta, Cleide; e seus bisnetos, Marcelo e Milena. Cleide é filha de Antônio, falecido em 2020, e Marcelo e Milena são filhos de Priscila, morta em 2022, que, por sua vez, era filha de Antônio. Nessa situação hipotética, em conformidade com o Código Civil, serão contemplados na sucessão de João - A) Pedro, Marcos, Cleide, Marcelo e Milena, cabendo a cada um dos dois primeiros um terço da herança, à terceira um sexto da herança e às duas últimas um doze avos da herança. - B) Pedro, Marcos, Cleide e Priscila, cabendo a cada um dos dois primeiros um terço da herança e a cada uma das duas últimas um sexto da herança. - C) apenas Pedro e Marcos, cabendo a cada um deles metade da herança. - D) apenas Pedro, Ma **Gabarito:** A. **Justificativa:** Pedro e Marcos herdam um terço cada; Cleide, um sexto, por representação de Antônio; Marcelo e Milena, um doze avos cada, por Priscila.
 
@@ -5854,7 +6599,8 @@ Art. 1851. Dá-se o direito de representação, quando a lei chama certos parent
 
 **Art. 1852 · Lei 10.406**
 
-Art. 1852. O direito de representação dá-se na linha reta descendente, mas nunca na ascendente.
+**Art. 1852.** O ==direito de representação== dá-se na linha reta descendente, mas nunca na ascendente.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Direito de representação no Direito Civil, julgue o item a seguir. Na linha reta, o direito de representação se dá somente na linha descendente, não havendo representação na linha ascendente. **Gabarito:** Certo. **Justificativa:** Na linha reta a representação ocorre somente na descendente; na ascendente não há.
 
@@ -5864,7 +6610,8 @@ Art. 1852. O direito de representação dá-se na linha reta descendente, mas nu
 
 **Art. 1853 · Lei 10.406**
 
-Art. 1853. Na linha transversal, somente se dá o direito de representação em favor dos filhos de irmãos do falecido, quando com irmãos deste concorrerem.
+**Art. 1853.** Na ==linha transversal==, somente se dá o ==direito de representação== em favor dos filhos de irmãos do falecido, quando com irmãos deste concorrerem.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Direito de representação no Direito Civil, julgue o item a seguir. Na linha transversal, o direito de representação se dá em favor dos filhos de irmãos do falecido, mas apenas quando estes concorrerem com irmãos do falecido. **Gabarito:** Certo. **Justificativa:** Na linha transversal, só filhos de irmãos do falecido representam, e apenas se concorrerem com irmãos do falecido.
 
@@ -5874,7 +6621,8 @@ Art. 1853. Na linha transversal, somente se dá o direito de representação em 
 
 **Art. 1854 · Lei 10.406**
 
-Art. 1854. Os representantes só podem herdar, como tais, o que herdaria o representado, se vivo fosse.
+**Art. 1854.** Os ==representantes== só podem herdar, como tais, o que herdaria o representado, ==se vivo fosse==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Direito de representação no Direito Civil, julgue o item a seguir. Os representantes só podem herdar, como tais, o que herdaria o representado se vivo fosse, de modo que não recebem quinhão superior ao que a ele caberia. **Gabarito:** Certo. **Justificativa:** Representantes herdam só o que o representado herdaria se vivo, sem quinhão superior ao dele.
 
@@ -5882,19 +6630,22 @@ Art. 1854. Os representantes só podem herdar, como tais, o que herdaria o repre
 
 **Art. 1855 · Lei 10.406**
 
-Art. 1855. O quinhão do representado partir-se-á por igual entre os representantes.
+**Art. 1855.** O quinhão do representado partir-se-á por igual entre os ==representantes==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Direito de representação no Direito Civil, julgue o item a seguir. O quinhão do representado partir-se-á entre os representantes de forma proporcional às necessidades de cada um, e não por igual. **Gabarito:** Errado. **Justificativa:** O quinhão do representado divide-se por igual entre os representantes, e não proporcional às necessidades.
 
 **Art. 1811 · Lei 10.406**
 
-Art. 1811. Ninguém pode suceder, representando herdeiro renunciante. Se, porém, ele for o único legítimo da sua classe, ou se todos os outros da mesma classe renunciarem a herança, poderão os filhos vir à sucessão, por direito próprio, e por cabeça.
+**Art. 1811.** Ninguém pode suceder, representando herdeiro renunciante. Se, porém, ele for o único legítimo da sua classe, ou se todos os outros da mesma classe renunciarem a herança, poderão os filhos vir à sucessão, por direito próprio, e por cabeça.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Direito de representação no Direito Civil, julgue o item a seguir. Quem renunciou à herança de uma pessoa poderá representá-la na sucessão de outra. **Gabarito:** Certo. **Justificativa:** Quem renunciou à herança de uma pessoa pode representá-la na sucessão de outra, pois a renúncia vale só para aquela herança.
 
 **Art. 1856 · Lei 10.406**
 
-Art. 1856. O renunciante à herança de uma pessoa poderá representá-la na sucessão de outra.
+**Art. 1856.** O renunciante à herança de uma pessoa poderá ==representá-la== na sucessão de outra.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Direito de representação no Direito Civil, julgue o item a seguir. O renunciante à herança de uma pessoa fica impedido de representá-la na sucessão de qualquer outra pessoa, em razão do ato de renúncia. **Gabarito:** Errado. **Justificativa:** O renunciante à herança de uma pessoa pode representá-la na sucessão de outra; o impedimento vale só quanto à herança renunciada, não qualquer outra pessoa.
 
@@ -5947,7 +6698,8 @@ Toda pessoa capaz pode dispor por testamento da totalidade ou de parte dos seus 
 
 **Art. 1863 · Lei 10.406**
 
-Art. 1863. É proibido o testamento conjuntivo, seja simultâneo, recíproco ou correspectivo.
+**Art. 1863.** É proibido o ==testamento== conjuntivo, seja simultâneo, recíproco ou correspectivo.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Elisa e Mário, cônjuges, elaboraram, em um único documento, testamento no qual estabeleceram que, ocorrendo o falecimento de um deles, a totalidade da parte disponível dos bens passará automaticamente ao cônjuge sobrevivente. Em relação a essa situação hipotética, assinale a opção correta. - A) É requisito de validade para o referido testamento que ele seja escrito por tabelião ou por seu substituto legal, em seu livro de notas. - B) É válido o testamento, pois a lei civil proíbe apenas o testamento correspectivo. - C) Se o testamento tiver sido escrito de próprio punho, é essencial à sua validade que ele seja lido e assinado pelo cônjuge que o escreveu, na presença de pelo menos três testemunhas, que devem subscrevê-lo. - D) O tipo de testamento elaborado é expressamente proibido pelo Código Civil. - E) O direito brasileiro apenas admite tal disposição testamentária se os cônjuges forem **Gabarito:** D. **Justificativa:** O testamento feito por dois cônjuges no mesmo ato é conjuntivo e proibido, e não válido por ser só correspectivo.
 
@@ -5955,14 +6707,17 @@ Art. 1863. É proibido o testamento conjuntivo, seja simultâneo, recíproco ou 
 
 **Art. 1802 · Lei 10.406**
 
-Art. 1802. São nulas as disposições testamentárias em favor de pessoas não legitimadas a suceder, ainda quando simuladas sob a forma de contrato oneroso, ou feitas mediante interposta pessoa.
-  - Parágrafo único. Presumem-se pessoas interpostas os ascendentes, os descendentes, os irmãos e o cônjuge ou companheiro do não legitimado a suceder.
+**Art. 1802.** São nulas as disposições testamentárias em favor de pessoas não legitimadas a suceder, ainda quando simuladas sob a forma de contrato oneroso, ou feitas mediante interposta pessoa.
+
+Parágrafo único. Presumem-se pessoas interpostas os ascendentes, os descendentes, os irmãos e o cônjuge ou companheiro do não legitimado a suceder.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Conforme previsto no Código Civil, disposição testamentária em favor de pessoa não legitimada a suceder será considerada - A) inexistente. - B) anulável. - C) nula. - D) válida, se não ultrapassar cinquenta por cento do monte. - E) ineficaz. **Gabarito:** C. **Justificativa:** Disposição testamentária em favor de pessoa não legitimada é nula, e não anulável nem inexistente.
 
 **Art. 1926 · Lei 10.406**
 
-Art. 1926. Se o legado consistir em renda vitalícia ou pensão periódica, esta ou aquela correrá da morte do testador.
+**Art. 1926.** Se o legado consistir em renda vitalícia ou pensão periódica, esta ou aquela correrá da morte do testador.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** O testador pode dispor de seus bens sob a forma de legado, existindo espécies variadas desse instituto. Considerando o disposto no Código Civil e o entendimento do STJ a respeito do legado de renda vitalícia, assinale a opção correta. - A) O termo inicial do pagamento do legado está previsto em lei, não cabendo ao testador estipular data diversa para o início da obrigação. - B) Aplica-se ao legado de renda vitalícia a mesma regra dos demais legados, pela qual se transferem a propriedade e a posse do objeto legado no momento da abertura da sucessão. - C) Somente após a conclusão do inventário, é possível exigir dos herdeiros instituídos pelo testador o pagamento do valor do legado de renda vitalícia, cujo direito tem origem na abertura da sucessão. - D) O legado de renda vitalícia é uma inovação do Código Civil de 2002, não tendo existido legado similar antes do advento desse diploma lega **Gabarito:** E. **Justificativa:** O legado de renda vitalícia tem natureza assistencial, semelhante ao legado de alimentos, e é exigível proporcionalmente ao quinhão dos herdeiros, e não só após o inventário.
 
@@ -5970,9 +6725,12 @@ Art. 1926. Se o legado consistir em renda vitalícia ou pensão periódica, esta
 
 **Art. 1848 · Lei 10.406**
 
-Art. 1848. Salvo se houver justa causa, declarada no testamento, não pode o testador estabelecer cláusula de inalienabilidade, impenhorabilidade, e de incomunicabilidade, sobre os bens da legítima.
-  - § 1º Não é permitido ao testador estabelecer a conversão dos bens da legítima em outros de espécie diversa.
-  - § 2º Mediante autorização judicial e havendo justa causa, podem ser alienados os bens gravados, convertendo-se o produto em outros bens, que ficarão sub-rogados nos ônus dos primeiros.
+**Art. 1848.** Salvo se houver justa causa, declarada no ==testamento==, não pode o testador estabelecer cláusula de inalienabilidade, impenhorabilidade, e de incomunicabilidade, sobre os bens da ==legítima==.
+
+§ 1º Não é permitido ao testador estabelecer a conversão dos bens da ==legítima== em outros de espécie diversa.
+
+§ 2º Mediante autorização judicial e havendo justa causa, podem ser alienados os bens gravados, convertendo-se o produto em outros bens, que ficarão sub-rogados nos ônus dos primeiros.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** De acordo com a jurisprudência do STJ, a legítima - A) poderá ser incluída no testamento desde que não resulte em privação ou em redução dessa parcela aos herdeiros necessários. - B) não poderá ser incluída no testamento por expressa vedação legal. - C) poderá ser incluída no testamento desde que não resulte em privação ou em redução dessa parcela aos herdeiros legítimos. - D) não poderá ser incluída no testamento por não ser hipótese de interpretação analógica. - E) poderá ser incluída no testamento mesmo que resulte em privação ou em redução dessa parcela aos herdeiros legítimos. **Gabarito:** A. **Justificativa:** A legítima pode ser tratada no testamento se não houver privação ou redução da parte dos herdeiros necessários, e não vedação absoluta.
 
@@ -5980,32 +6738,43 @@ Art. 1848. Salvo se houver justa causa, declarada no testamento, não pode o tes
 
 **Art. 1857 · Lei 10.406**
 
-Art. 1857. Toda pessoa capaz pode dispor, por testamento, da totalidade dos seus bens, ou de parte deles, para depois de sua morte.
-  - § 1º A legítima dos herdeiros necessários não poderá ser incluída no testamento.
-  - § 2º São válidas as disposições testamentárias de caráter não patrimonial, ainda que o testador somente a elas se tenha limitado.
+**Art. 1857.** Toda pessoa capaz pode dispor, por ==testamento==, da totalidade dos seus bens, ou de parte deles, para depois de sua morte.
+
+§ 1º A ==legítima== dos ==herdeiros necessários== não poderá ser incluída no ==testamento==.
+
+§ 2º São válidas as disposições testamentárias de caráter não patrimonial, ainda que o testador somente a elas se tenha limitado.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Noções no Direito Civil, julgue o item a seguir. Toda pessoa capaz pode dispor, por testamento, da totalidade de seus bens ou de parte deles, para depois de sua morte, mas a legítima dos herdeiros necessários não poderá ser incluída no testamento. **Gabarito:** Certo. **Justificativa:** Toda pessoa capaz pode dispor por testamento de todos os bens ou parte deles, mas a legítima dos herdeiros necessários não pode ser incluída.
 
 **Art. 1858 · Lei 10.406**
 
-Art. 1858. O testamento é ato personalíssimo, podendo ser mudado a qualquer tempo.
+**Art. 1858.** O ==testamento== é ato personalíssimo, podendo ser mudado a qualquer tempo.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Noções no Direito Civil, julgue o item a seguir. O testamento é ato personalíssimo e, uma vez lavrado e registrado, não pode mais ser mudado pelo testador, salvo mediante autorização judicial. **Gabarito:** Errado. **Justificativa:** O testamento é ato personalíssimo e revogável a qualquer tempo pelo testador, sem autorização judicial.
 
 **Art. 1899 · Lei 10.406**
 
-Art. 1899. Quando a cláusula testamentária for suscetível de interpretações diferentes, prevalecerá a que melhor assegure a observância da vontade do testador.
+**Art. 1899.** Quando a cláusula testamentária for suscetível de interpretações diferentes, prevalecerá a que melhor assegure a observância da vontade do testador.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Noções no Direito Civil, julgue o item a seguir. Quando a cláusula testamentária for suscetível de interpretações diferentes, prevalecerá a que melhor assegure a observância da vontade do testador. **Gabarito:** Certo. **Justificativa:** Cláusula testamentária com interpretações diversas: prevalece a que melhor assegure a vontade do testador.
 
 **Art. 1900 · Lei 10.406**
 
-Art. 1900. É nula a disposição:
-  - I - que institua herdeiro ou legatário sob a condição captatória de que este disponha, também por testamento, em benefício do testador, ou de terceiro;
-  - II - que se refira a pessoa incerta, cuja identidade não se possa averiguar;
-  - III - que favoreça a pessoa incerta, cometendo a determinação de sua identidade a terceiro;
-  - IV - que deixe a arbítrio do herdeiro, ou de outrem, fixar o valor do legado;
-  - V - que favoreça as pessoas a que se referem os arts. 1.801 e 1.802.
+**Art. 1900.** É nula a disposição:
+
+I - que institua herdeiro ou legatário sob a condição captatória de que este disponha, também por ==testamento==, em benefício do testador, ou de terceiro;
+
+II - que se refira a pessoa incerta, cuja identidade não se possa averiguar;
+
+III - que favoreça a pessoa incerta, cometendo a determinação de sua identidade a terceiro;
+
+IV - que deixe a arbítrio do herdeiro, ou de outrem, fixar o valor do legado;
+
+V - que favoreça as pessoas a que se referem os arts. 1.801 e 1.802.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Noções no Direito Civil, julgue o item a seguir. É válida a disposição testamentária que deixe ao arbítrio do herdeiro ou de outrem fixar o valor do legado, desde que o legado seja de natureza patrimonial e tenha sido instituído a título gratuito. **Gabarito:** Errado. **Justificativa:** É nula a disposição que deixa ao arbítrio de herdeiro ou de outrem fixar o valor do legado, mesmo gratuito e patrimonial.
 
@@ -6059,11 +6828,16 @@ São testamentos ordinários o público, o cerrado e o particular (art. 1862). O
 
 **Art. 1864 · Lei 10.406**
 
-Art. 1864. São requisitos essenciais do testamento público:
-  - I - ser escrito por tabelião ou por seu substituto legal em seu livro de notas, de acordo com as declarações do testador, podendo este servir-se de minuta, notas ou apontamentos;
-  - II - lavrado o instrumento, ser lido em voz alta pelo tabelião ao testador e a duas testemunhas, a um só tempo; ou pelo testador, se o quiser, na presença destas e do oficial;
-  - III - ser o instrumento, em seguida à leitura, assinado pelo testador, pelas testemunhas e pelo tabelião.
-  - Parágrafo único. O testamento público pode ser escrito manualmente ou mecanicamente, bem como ser feito pela inserção da declaração de vontade em partes impressas de livro de notas, desde que rubricadas todas as páginas pelo testador, se mais de uma.
+**Art. 1864.** São requisitos essenciais do ==testamento público==:
+
+I - ser escrito por ==tabelião== ou por seu substituto legal em seu ==livro de notas==, de acordo com as declarações do ==testador==, podendo este servir-se de minuta, notas ou apontamentos;
+
+II - lavrado o instrumento, ser lido em voz alta pelo ==tabelião== ao ==testador== e a duas ==testemunhas==, a um só tempo; ou pelo ==testador==, se o quiser, na presença destas e do oficial;
+
+III - ser o instrumento, em seguida à leitura, assinado pelo ==testador==, pelas ==testemunhas== e pelo ==tabelião==.
+
+Parágrafo único. O ==testamento público== pode ser escrito manualmente ou mecanicamente, bem como ser feito pela inserção da declaração de vontade em ==partes impressas== de ==livro de notas==, desde que rubricadas todas as páginas pelo ==testador==, se mais de uma.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Testamento público no Direito Civil, julgue o item a seguir. Após a leitura, o instrumento do testamento público deve ser assinado pelo testador, pelas testemunhas e pelo tabelião. **Gabarito:** Certo. **Justificativa:** Após a leitura, o testamento público é assinado pelo testador, pelas testemunhas e pelo tabelião.
 
@@ -6071,16 +6845,21 @@ Art. 1864. São requisitos essenciais do testamento público:
 
 **Art. 1862 · Lei 10.406**
 
-Art. 1862. São testamentos ordinários:
-  - I - o público;
-  - II - o cerrado;
-  - III - o particular.
+**Art. 1862.** São testamentos ordinários:
+
+I - o público;
+
+II - o ==cerrado==;
+
+III - o ==particular==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Testamento público no Direito Civil, julgue o item a seguir. O testamento público, o cerrado e o particular são classificados como testamentos ordinários. **Gabarito:** Certo. **Justificativa:** Testamento público, cerrado e particular são os testamentos ordinários; os especiais são marítimo, aeronáutico e militar.
 
 **Art. 1863 · Lei 10.406**
 
-Art. 1863. É proibido o testamento conjuntivo, seja simultâneo, recíproco ou correspectivo.
+**Art. 1863.** É proibido o testamento conjuntivo, seja simultâneo, recíproco ou correspectivo.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Testamento público no Direito Civil, julgue o item a seguir. O ordenamento jurídico admite o testamento conjuntivo quando ele é recíproco, sendo vedadas apenas as modalidades simultânea e correspectiva. **Gabarito:** Errado. **Justificativa:** O testamento conjuntivo é vedado em todas as modalidades, inclusive a recíproca.
 
@@ -6140,9 +6919,12 @@ O testamento particular pode ser escrito de próprio punho ou por processo mecâ
 
 **Art. 1876 · Lei 10.406**
 
-Art. 1876. O testamento particular pode ser escrito de próprio punho ou mediante processo mecânico.
-  - § 1º Se escrito de próprio punho, são requisitos essenciais à sua validade seja lido e assinado por quem o escreveu, na presença de pelo menos três testemunhas, que o devem subscrever.
-  - § 2º Se elaborado por processo mecânico, não pode conter rasuras ou espaços em branco, devendo ser assinado pelo testador, depois de o ter lido na presença de pelo menos três testemunhas, que o subscreverão.
+**Art. 1876.** O ==testamento particular== pode ser escrito de ==próprio punho== ou mediante ==processo mecânico==.
+
+§ 1º Se escrito de ==próprio punho==, são requisitos essenciais à sua validade seja lido e assinado por quem o escreveu, na presença de pelo menos três ==testemunhas==, que o devem subscrever.
+
+§ 2º Se elaborado por ==processo mecânico==, não pode conter ==rasuras== ou espaços em branco, devendo ser assinado pelo testador, depois de o ter lido na presença de pelo menos três ==testemunhas==, que o subscreverão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Maria escreveu e assinou testamento particular em momentos e locais distintos das suas testemunhas. Após o falecimento de Maria, em ação de abertura, registro e cumprimento do testamento particular, as testemunhas afirmaram não existir qualquer dúvida quanto à capacidade mental da testadora e à espontaneidade da manifestação de vontade, bem como confirmaram que as assinaturas eram delas e da testadora. Nessa situação hipotética, de acordo com o entendimento do STJ, o testamento é - A) válido e eficaz, pois as formalidades previstas em lei não devem ser interpretadas de maneira excessivamente rigorosa a ponto de afrontar a vontade da pessoa testadora e inviabilizar o cumprimento de sua última vontade. - B) inexistente, por ausência de requisito essencial à formação do ato jurídico. - C) anulável e ineficaz, em razão do descumprimento das formalidades legais essenciais à validade do testam **Gabarito:** A. **Justificativa:** O STJ flexibiliza formalidades do testamento particular quando a vontade da testadora é confirmada, e não exige rigor formal absoluto.
 
@@ -6152,8 +6934,10 @@ Art. 1876. O testamento particular pode ser escrito de próprio punho ou mediant
 
 **Art. 1878 · Lei 10.406**
 
-Art. 1878. Se as testemunhas forem contestes sobre o fato da disposição, ou, ao menos, sobre a sua leitura perante elas, e se reconhecerem as próprias assinaturas, assim como a do testador, o testamento será confirmado.
-  - Parágrafo único. Se faltarem testemunhas, por morte ou ausência, e se pelo menos uma delas o reconhecer, o testamento poderá ser confirmado, se, a critério do juiz, houver prova suficiente de sua veracidade.
+**Art. 1878.** Se as ==testemunhas== forem contestes sobre o fato da disposição, ou, ao menos, sobre a sua leitura perante elas, e se reconhecerem as próprias assinaturas, assim como a do testador, o testamento será confirmado.
+
+Parágrafo único. Se faltarem ==testemunhas==, por morte ou ausência, e se pelo menos uma delas o reconhecer, o testamento poderá ser confirmado, se, a critério do juiz, houver prova suficiente de sua veracidade.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Particular no Direito Civil, julgue o item a seguir. Faltando testemunhas, por morte ou ausência, o testamento particular somente poderá ser confirmado se todas as testemunhas ausentes forem substituídas por outras indicadas pelo juiz. **Gabarito:** Errado. **Justificativa:** Faltando testemunhas, o testamento particular pode ser confirmado se ao menos uma o reconhecer e o juiz vir prova suficiente, sem substituição de todas.
 
@@ -6161,13 +6945,15 @@ Art. 1878. Se as testemunhas forem contestes sobre o fato da disposição, ou, a
 
 **Art. 1877 · Lei 10.406**
 
-Art. 1877. Morto o testador, publicar-se-á em juízo o testamento, com citação dos herdeiros legítimos.
+**Art. 1877.** Morto o testador, publicar-se-á em juízo o testamento, com citação dos herdeiros legítimos.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Particular no Direito Civil, julgue o item a seguir. Morto o testador, o testamento particular será publicado em juízo, com citação dos herdeiros legítimos. **Gabarito:** Certo. **Justificativa:** Morto o testador, o testamento particular é publicado em juízo com citação dos herdeiros legítimos.
 
 **Art. 1880 · Lei 10.406**
 
-Art. 1880. O testamento particular pode ser escrito em língua estrangeira, contanto que as testemunhas a compreendam.
+**Art. 1880.** O ==testamento particular== pode ser escrito em língua estrangeira, contanto que as ==testemunhas== a compreendam.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Particular no Direito Civil, julgue o item a seguir. O testamento particular pode ser escrito em língua estrangeira, contanto que o testador a domine, sendo dispensável que as testemunhas a compreendam. **Gabarito:** Errado. **Justificativa:** Testamento particular pode ser em língua estrangeira, desde que as testemunhas a compreendam, e não dispensável a compreensão delas.
 
@@ -6218,8 +7004,10 @@ Não podem testar os incapazes nem quem, no ato de fazê-lo, não tiver pleno di
 
 **Art. 1860 · Lei 10.406**
 
-Art. 1860. Além dos incapazes, não podem testar os que, no ato de fazê-lo, não tiverem pleno discernimento.
-  - Parágrafo único. Podem testar os maiores de dezesseis anos.
+**Art. 1860.** Além dos ==incapazes==, não podem ==testar== os que, no ato de fazê-lo, não tiverem ==pleno discernimento==.
+
+Parágrafo único. Podem ==testar== os maiores de dezesseis anos.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Ivone, idosa de 75 anos de idade com histórico de episódios esporádicos de confusão mental registrados em prontuário médico, elaborou testamento cerrado em 31/8/2005, na presença de duas testemunhas e perante Luciana, servidora do cartório que se apresentava na condição de tabeliã substituta e assinava todos os atos notariais com carimbo funcional. A tabeliã titular estava fisicamente presente no cartório durante o ato, mas permaneceu em silêncio. Em 2009, Ivone faleceu. Sobrinhos e irmãs da testadora ajuizaram ação anulatória do testamento, tendo eles alegado: (i) incapacidade cognitiva de Ivone no momento da lavratura, comprovada pelos prontuários médicos que registravam os referidos episódios de confusão; e (ii) vício formal insanável, uma vez que Luciana não estava formalmente investida no cargo de tabeliã substituta na data da lavratura. O juízo de primeiro grau julgou improcedente  **Gabarito:** B. **Justificativa:** A capacidade para testar é presumida e aferida no ato; episódios esporádicos de confusão não bastam sem prova robusta, e não prova suficiente.
 
@@ -6229,7 +7017,8 @@ Art. 1860. Além dos incapazes, não podem testar os que, no ato de fazê-lo, n�
 
 **Art. 1861 · Lei 10.406**
 
-Art. 1861. A incapacidade superveniente do testador não invalida o testamento, nem o testamento do incapaz se valida com a superveniência da capacidade.
+**Art. 1861.** A ==incapacidade superveniente== do testador não invalida o ==testamento==, nem o ==testamento== do ==incapaz== se valida com a superveniência da capacidade.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Capacidade para testar no Direito Civil, julgue o item a seguir. O testamento feito por pessoa incapaz não se valida pelo fato de ela, posteriormente, adquirir capacidade. **Gabarito:** Certo. **Justificativa:** O testamento de incapaz não se valida pela capacidade adquirida depois; o ato nasce nulo.
 
@@ -6283,7 +7072,8 @@ O usufruto não pode ser transferido por alienação, mas o seu exercício pode 
 
 **Art. 1393 · Lei 10.406**
 
-Art. 1393. Não se pode transferir o usufruto por alienação; mas o seu exercício pode ceder-se por título gratuito ou oneroso.
+**Art. 1393.** Não se pode transferir o ==usufruto== por alienação; mas o seu ==exercício== pode ceder-se por título gratuito ou oneroso.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Usufruto no Direito Civil, julgue o item a seguir. O usufrutuário pode transferir o próprio direito de usufruto por alienação onerosa a terceiro, mas não pode ceder o seu exercício a título gratuito. **Gabarito:** Errado. **Justificativa:** O usufrutuário não pode alienar o usufruto, mas pode ceder o seu exercício, a título gratuito ou oneroso.
 
@@ -6293,7 +7083,8 @@ Art. 1393. Não se pode transferir o usufruto por alienação; mas o seu exercí
 
 **Art. 1921 · Lei 10.406**
 
-Art. 1921. O legado de usufruto, sem fixação de tempo, entende-se deixado ao legatário por toda a sua vida.
+**Art. 1921.** O legado de ==usufruto==, sem fixação de tempo, entende-se deixado ao legatário por ==toda a sua vida==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Usufruto no Direito Civil, julgue o item a seguir. O legado de usufruto em que não se fixou o tempo de duração entende-se deixado ao legatário por toda a sua vida. **Gabarito:** Certo. **Justificativa:** Legado de usufruto sem prazo fixado entende-se deixado ao legatário por toda a vida.
 
@@ -6301,14 +7092,17 @@ Art. 1921. O legado de usufruto, sem fixação de tempo, entende-se deixado ao l
 
 **Art. 1391 · Lei 10.406**
 
-Art. 1391. O usufruto de imóveis, quando não resulte de usucapião, constituir-se-á mediante registro no Cartório de Registro de Imóveis.
+**Art. 1391.** O ==usufruto== de imóveis, quando não resulte de usucapião, constituir-se-á mediante registro no Cartório de Registro de Imóveis.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Usufruto no Direito Civil, julgue o item a seguir. O usufruto de bens imóveis, ainda que não resulte de usucapião, constitui-se pela simples manifestação de vontade das partes, sendo dispensável o registro no Cartório de Registro de Imóveis. **Gabarito:** Errado. **Justificativa:** Usufruto de imóvel não decorrente de usucapião exige registro no Cartório de Registro de Imóveis, sendo indispensável, e não dispensável.
 
 **Art. 1396 · Lei 10.406**
 
-Art. 1396. Salvo direito adquirido por outrem, o usufrutuário faz seus os frutos naturais, pendentes ao começar o usufruto, sem encargo de pagar as despesas de produção.
-  - Parágrafo único. Os frutos naturais, pendentes ao tempo em que cessa o usufruto, pertencem ao dono, também sem compensação das despesas.
+**Art. 1396.** Salvo direito adquirido por outrem, o ==usufrutuário== faz seus os frutos naturais, pendentes ao começar o ==usufruto==, sem encargo de pagar as despesas de produção.
+
+Parágrafo único. Os frutos naturais, pendentes ao tempo em que cessa o ==usufruto==, pertencem ao dono, também sem compensação das despesas.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Usufruto no Direito Civil, julgue o item a seguir. Salvo direito adquirido por outrem, o usufrutuário faz seus os frutos naturais pendentes ao começar o usufruto, sem o encargo de pagar as despesas de produção. Já os frutos naturais pendentes ao tempo em que cessa o usufruto pertencem ao dono, também sem compensação das despesas. **Gabarito:** Certo. **Justificativa:** O usufrutuário faz seus os frutos naturais pendentes no início, sem pagar despesas; os pendentes no fim pertencem ao dono, sem compensação.
 
@@ -6316,13 +7110,15 @@ Art. 1396. Salvo direito adquirido por outrem, o usufrutuário faz seus os fruto
 
 **Art. 1398 · Lei 10.406**
 
-Art. 1398. Os frutos civis, vencidos na data inicial do usufruto, pertencem ao proprietário, e ao usufrutuário os vencidos na data em que cessa o usufruto.
+**Art. 1398.** Os frutos civis, vencidos na data inicial do ==usufruto==, pertencem ao ==proprietário==, e ao ==usufrutuário== os vencidos na data em que cessa o ==usufruto==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Usufruto no Direito Civil, julgue o item a seguir. Os frutos civis vencidos na data inicial do usufruto pertencem ao usufrutuário, ao passo que os vencidos na data em que cessa o usufruto pertencem ao proprietário. **Gabarito:** Errado. **Justificativa:** Frutos civis vencidos ao começar o usufruto pertencem ao proprietário; os vencidos ao findar pertencem ao usufrutuário, e não o inverso.
 
 **Art. 1399 · Lei 10.406**
 
-Art. 1399. O usufrutuário pode usufruir em pessoa, ou mediante arrendamento, o prédio, mas não mudar-lhe a destinação econômica, sem expressa autorização do proprietário.
+**Art. 1399.** O ==usufrutuário== pode usufruir em pessoa, ou mediante arrendamento, o prédio, mas não mudar-lhe a destinação econômica, sem expressa autorização do ==proprietário==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Usufruto no Direito Civil, julgue o item a seguir. O usufrutuário pode usufruir do prédio pessoalmente ou mediante arrendamento, mas não pode mudar-lhe a destinação econômica sem expressa autorização do proprietário. **Gabarito:** Certo. **Justificativa:** O usufrutuário pode usar o prédio pessoalmente ou arrendá-lo, mas não mudar a destinação econômica sem autorização do proprietário.
 
@@ -6330,8 +7126,10 @@ Art. 1399. O usufrutuário pode usufruir em pessoa, ou mediante arrendamento, o 
 
 **Art. 1400 · Lei 10.406**
 
-Art. 1400. O usufrutuário, antes de assumir o usufruto, inventariará, à sua custa, os bens que receber, determinando o estado em que se acham, e dará caução, fidejussória ou real, se lha exigir o dono, de velar-lhes pela conservação, e entregá-los findo o usufruto.
-  - Parágrafo único. Não é obrigado à caução o doador que se reservar o usufruto da coisa doada.
+**Art. 1400.** O ==usufrutuário==, antes de assumir o ==usufruto==, inventariará, à sua custa, os bens que receber, determinando o estado em que se acham, e dará caução, fidejussória ou real, se lha exigir o dono, de velar-lhes pela conservação, e entregá-los findo o ==usufruto==.
+
+Parágrafo único. Não é obrigado à caução o doador que se reservar o ==usufruto== da coisa doada.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Usufruto no Direito Civil, julgue o item a seguir. Não é obrigado a prestar caução o doador que se reservar o usufruto da coisa doada. **Gabarito:** Certo. **Justificativa:** O doador que se reserva o usufruto da coisa doada não presta caução.
 
@@ -6339,7 +7137,8 @@ Art. 1400. O usufrutuário, antes de assumir o usufruto, inventariará, à sua c
 
 **Art. 1401 · Lei 10.406**
 
-Art. 1401. O usufrutuário que não quiser ou não puder dar caução suficiente perderá o direito de administrar o usufruto; e, neste caso, os bens serão administrados pelo proprietário, que ficará obrigado, mediante caução, a entregar ao usufrutuário o rendimento deles, deduzidas as despesas de administração, entre as quais se incluirá a quantia fixada pelo juiz como remuneração do administrador.
+**Art. 1401.** O ==usufrutuário== que não quiser ou não puder dar caução suficiente perderá o direito de administrar o ==usufruto==; e, neste caso, os bens serão administrados pelo ==proprietário==, que ficará obrigado, mediante caução, a entregar ao ==usufrutuário== o rendimento deles, deduzidas as despesas de administração, entre as quais se incluirá a quantia fixada pelo juiz como remuneração do administrador.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Usufruto no Direito Civil, julgue o item a seguir. O usufrutuário que não quiser ou não puder dar caução suficiente perde o direito de usufruir dos bens, os quais passam a ser administrados pelo proprietário, que não terá o dever de lhe entregar o rendimento. **Gabarito:** Errado. **Justificativa:** Sem caução suficiente, o proprietário administra os bens, mas deve entregar o rendimento ao usufrutuário, deduzidas as despesas, e não perde-se o direito de usufruir.
 
@@ -6391,8 +7190,10 @@ O testamento pode ser revogado pelo mesmo modo e forma como pode ser feito (art.
 
 **Art. 1970 · Lei 10.406**
 
-Art. 1970. A revogação do testamento pode ser total ou parcial.
-  - Parágrafo único. Se parcial, ou se o testamento posterior não contiver cláusula revogatória expressa, o anterior subsiste em tudo que não for contrário ao posterior.
+**Art. 1970.** A ==revogação== do testamento pode ser ==total ou parcial==.
+
+Parágrafo único. Se parcial, ou se o ==testamento posterior== não contiver cláusula revogatória expressa, o anterior subsiste em tudo que não for contrário ao posterior.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Revogação dos testamentos no Direito Civil, julgue o item a seguir. Quando a revogação do testamento é parcial, o testamento anterior subsiste em tudo que não for contrário ao posterior. **Gabarito:** Certo. **Justificativa:** Na revogação parcial, o testamento anterior subsiste em tudo que não contrarie o posterior.
 
@@ -6402,7 +7203,8 @@ Art. 1970. A revogação do testamento pode ser total ou parcial.
 
 **Art. 1971 · Lei 10.406**
 
-Art. 1971. A revogação produzirá seus efeitos, ainda quando o testamento, que a encerra, vier a caducar por exclusão, incapacidade ou renúncia do herdeiro nele nomeado; não valerá, se o testamento revogatório for anulado por omissão ou infração de solenidades essenciais ou por vícios intrínsecos.
+**Art. 1971.** A ==revogação== produzirá seus efeitos, ainda quando o testamento, que a encerra, vier a caducar por exclusão, incapacidade ou renúncia do herdeiro nele nomeado; não valerá, se o testamento revogatório for anulado por omissão ou infração de solenidades essenciais ou por vícios intrínsecos.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Revogação dos testamentos no Direito Civil, julgue o item a seguir. A revogação produz seus efeitos ainda que o testamento que a contém caduque por exclusão, incapacidade ou renúncia do herdeiro nele nomeado. **Gabarito:** Certo. **Justificativa:** A revogação vale mesmo se o testamento que a contém caducar por exclusão, incapacidade ou renúncia do herdeiro nomeado.
 
@@ -6412,7 +7214,8 @@ Art. 1971. A revogação produzirá seus efeitos, ainda quando o testamento, que
 
 **Art. 1969 · Lei 10.406**
 
-Art. 1969. O testamento pode ser revogado pelo mesmo modo e forma como pode ser feito.
+**Art. 1969.** O testamento pode ser ==revogado== pelo ==mesmo modo e forma== como pode ser feito.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Revogação dos testamentos no Direito Civil, julgue o item a seguir. O testamento pode ser revogado pelo mesmo modo e forma como pode ser feito, e a revogação pode ser total ou parcial. **Gabarito:** Certo. **Justificativa:** O testamento pode ser revogado pelo mesmo modo e forma como pode ser feito, total ou parcialmente.
 
@@ -6422,7 +7225,8 @@ Art. 1969. O testamento pode ser revogado pelo mesmo modo e forma como pode ser 
 
 **Art. 1972 · Lei 10.406**
 
-Art. 1972. O testamento cerrado que o testador abrir ou dilacerar, ou for aberto ou dilacerado com seu consentimento, haver-se-á como revogado.
+**Art. 1972.** O ==testamento cerrado== que o testador abrir ou dilacerar, ou for aberto ou dilacerado com seu consentimento, haver-se-á como ==revogado==.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Revogação dos testamentos no Direito Civil, julgue o item a seguir. O testamento cerrado que o testador abrir ou dilacerar, ou que for aberto ou dilacerado com seu consentimento, haver-se-á como revogado. **Gabarito:** Certo. **Justificativa:** Testamento cerrado aberto ou dilacerado pelo testador, ou com seu consentimento, presume-se revogado.
 
@@ -6493,7 +7297,8 @@ Aberta a sucessão, a herança transmite-se desde logo aos herdeiros legítimos 
 
 **Art. 1784 · Lei 10.406**
 
-Art. 1784. Aberta a sucessão, a herança transmite-se, desde logo, aos herdeiros legítimos e testamentários.
+**Art. 1784.** Aberta a ==sucessão==, a herança transmite-se, desde logo, aos herdeiros legítimos e testamentários.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Acerca dos direitos reais, julgue o item a seguir à luz do Código Civil. Os direitos reais sobre imóveis constituídos só se adquirem com o registro no cartório de registro de imóveis dos referidos títulos, como no caso da transmissão da propriedade imobiliária causa mortis. **Gabarito:** Errado. **Justificativa:** Na sucessão causa mortis, a propriedade transmite-se com a abertura da sucessão, sem exigir registro, e não com o registro do título.
 
@@ -6503,7 +7308,8 @@ Art. 1784. Aberta a sucessão, a herança transmite-se, desde logo, aos herdeiro
 
 **Art. 205 · Lei 10.406**
 
-Art. 205. A prescrição ocorre em dez anos, quando a lei não lhe haja fixado prazo menor.
+**Art. 205.** A prescrição ocorre em dez anos, quando a lei não lhe haja fixado prazo menor.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Conforme entendimento do STJ, a ação de petição de herança submete-se a prazo - A) prescricional, cuja contagem se inicia com a abertura da sucessão, correndo independentemente do trânsito em julgado de ação de reconhecimento de filiação. - B) decadencial de quatro anos, contado da prática do ato que tenha excluído o herdeiro da sucessão. - C) prescricional, cuja contagem se inicia com o trânsito em julgado de ação de reconhecimento de filiação. - D) decadencial de dez anos, contado da abertura da sucessão. - E) prescricional de dez anos, contado do momento em que o herdeiro adquire ciência inequívoca da violação do seu direito. **Gabarito:** A. **Justificativa:** A petição de herança sujeita-se a prazo prescricional contado da abertura da sucessão, sem esperar a ação de filiação, e não do trânsito em julgado.
 
@@ -6511,10 +7317,14 @@ Art. 205. A prescrição ocorre em dez anos, quando a lei não lhe haja fixado p
 
 **Art. 1793 · Lei 10.406**
 
-Art. 1793. O direito à sucessão aberta, bem como o quinhão de que disponha o co-herdeiro, pode ser objeto de cessão por escritura pública.
-  - § 1º Os direitos, conferidos ao herdeiro em conseqüência de substituição ou de direito de acrescer, presumem-se não abrangidos pela cessão feita anteriormente.
-  - § 2º É ineficaz a cessão, pelo co-herdeiro, de seu direito hereditário sobre qualquer bem da herança considerado singularmente.
-  - § 3º Ineficaz é a disposição, sem prévia autorização do juiz da sucessão, por qualquer herdeiro, de bem componente do acervo hereditário, pendente a indivisibilidade.
+**Art. 1793.** O direito à ==sucessão== aberta, bem como o quinhão de que disponha o co-herdeiro, pode ser objeto de cessão por ==escritura pública==.
+
+§ 1º Os direitos, conferidos ao herdeiro em conseqüência de substituição ou de direito de acrescer, presumem-se não abrangidos pela cessão feita anteriormente.
+
+§ 2º É ineficaz a cessão, pelo co-herdeiro, de seu direito hereditário sobre qualquer bem da herança considerado singularmente.
+
+§ 3º Ineficaz é a disposição, sem prévia autorização do juiz da ==sucessão==, por qualquer herdeiro, de bem componente do acervo hereditário, pendente a indivisibilidade.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** De acordo com a jurisprudência do STJ, a formalização da cessão de direitos hereditários - A) pode ser formalizada por instrumento público ou particular, desde que celebrada após a abertura da sucessão e submetida à homologação judicial. - B) deve ser realizada por escritura pública para que seja válida. - C) pode ser formalizada por instrumento particular, desde que posteriormente homologada judicialmente. - D) pode ser formalizada por instrumento particular, desde que celebrada após a abertura da sucessão e com a anuência dos demais herdeiros. - E) pode ser realizada por instrumento público ou particular, não havendo exigência de forma específica para sua validade. **Gabarito:** B. **Justificativa:** A cessão de direitos hereditários exige escritura pública para ser válida, e não instrumento particular.
 
@@ -6522,7 +7332,8 @@ Art. 1793. O direito à sucessão aberta, bem como o quinhão de que disponha o 
 
 **Art. 8 · Lei 10.406**
 
-Art. 8º Se dois ou mais indivíduos falecerem na mesma ocasião, não se podendo averiguar se algum dos comorientes precedeu aos outros, presumir-se-ão simultaneamente mortos.
+**Art. 8º** Se dois ou mais indivíduos falecerem na mesma ocasião, não se podendo averiguar se algum dos comorientes precedeu aos outros, presumir-se-ão simultaneamente mortos.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** De acordo com o Código Civil, configura-se comoriência quando dois ou mais indivíduos, - A) independentemente de serem sucessores entre si, falecerem no mesmo local, vindo todos eles a óbito concomitantemente. - B) que são sucessores entre si, falecerem no mesmo local, vindo todos eles a óbito concomitantemente. - C) independentemente de serem sucessores entre si, falecerem na mesma ocasião, não sendo possível averiguar se a morte de algum deles precedeu à dos outros. - D) que são sucessores entre si, falecerem na mesma ocasião, não sendo possível averiguar se a morte de algum deles precedeu à dos outros. - E) independentemente de serem sucessores entre si, falecerem no mesmo local, sendo impossível averiguar se a morte de algum deles precedeu à dos outros. **Gabarito:** D. **Justificativa:** Comoriência ocorre quando sucessores entre si morrem na mesma ocasião sem possibilidade de saber quem morreu primeiro.
 
@@ -6530,8 +7341,10 @@ Art. 8º Se dois ou mais indivíduos falecerem na mesma ocasião, não se podend
 
 **Art. 12 · Lei 10.406**
 
-Art. 12. Pode-se exigir que cesse a ameaça, ou a lesão, a direito da personalidade, e reclamar perdas e danos, sem prejuízo de outras sanções previstas em lei.
-  - Parágrafo único. Em se tratando de morto, terá legitimação para requerer a medida prevista neste artigo o cônjuge sobrevivente, ou qualquer parente em linha reta, ou colateral até o quarto grau.
+**Art. 12.** Pode-se exigir que cesse a ameaça, ou a lesão, a direito da personalidade, e reclamar perdas e danos, sem prejuízo de outras sanções previstas em lei.
+
+Parágrafo único. Em se tratando de morto, terá legitimação para requerer a medida prevista neste artigo o cônjuge sobrevivente, ou qualquer parente em linha reta, ou colateral até o quarto grau.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** De acordo com o STJ e o Código Civil, se ocorrer a contratação de cartão de crédito, mediante fraude, após a morte do usuário, e daí resultar a inscrição do nome do de cujus nos cadastros de devedores inadimplentes, a propositura de ação judicial para pleitear que cesse a lesão ou ameaça dos direitos da personalidade - A) caberá a qualquer interessado. - B) caberá ao cônjuge sobrevivente ou a qualquer dos parentes em linha reta, ou colateral até o quarto grau. - C) atenta contra o ordenamento jurídico brasileiro, dada a falta de previsão legal para conferir legitimidade aos sucessores. - D) caberá ao espólio. - E) não será possível, por se tratar de direito intransmissível. **Gabarito:** B. **Justificativa:** Na lesão a direitos da personalidade do morto, tem legitimidade o cônjuge sobrevivente ou parente em linha reta ou colateral até o quarto grau.
 
@@ -6539,11 +7352,16 @@ Art. 12. Pode-se exigir que cesse a ameaça, ou a lesão, a direito da personali
 
 **Art. 1829 · Lei 10.406**
 
-Art. 1829. A sucessão legítima defere-se na ordem seguinte:
-  - I - aos descendentes, em concorrência com o cônjuge sobrevivente, salvo se casado este com o falecido no regime da comunhão universal, ou no da separação obrigatória de bens (art. 1.640, parágrafo único); ou se, no regime da comunhão parcial, o autor da herança não houver deixado bens particulares;
-  - II - aos ascendentes, em concorrência com o cônjuge;
-  - III - ao cônjuge sobrevivente;
-  - IV - aos colaterais.
+**Art. 1829.** A ==sucessão== legítima defere-se na ordem seguinte:
+
+I - aos descendentes, em concorrência com o cônjuge sobrevivente, salvo se casado este com o falecido no regime da comunhão universal, ou no da separação obrigatória de bens (art. 1.640, parágrafo único); ou se, no regime da comunhão parcial, o autor da herança não houver deixado bens particulares;
+
+II - aos ascendentes, em concorrência com o cônjuge;
+
+III - ao cônjuge sobrevivente;
+
+IV - aos colaterais.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** De acordo com o entendimento do STJ, o regime de separação total de bens entre os cônjuges, contratado por meio do pacto antenupcial, - A) não se extingue com a morte de um dos contratantes, produzindo efeitos após a morte de qualquer dos cônjuges com a exclusão do supérstite da condição de herdeiro quando houver qualquer parente sucessível. - B) não se extingue com a morte de um dos contratantes, produzindo efeitos após a morte de qualquer dos cônjuges com a exclusão do supérstite da condição de herdeiro desde que o de cujus tenha deixado descendentes. - C) extingue-se com a morte de um dos contratantes, não podendo produzir efeitos após esse momento por haver vedação expressa no ordenamento pátrio quanto à concessão de ultratividade do regime patrimonial capaz de emprestar eficácia póstuma ao regime matrimonial. - D) extingue-se com a morte de um dos contratantes, não podendo produzir  **Gabarito:** D. **Justificativa:** O regime de separação total extingue-se com a morte, sem ultratividade, e não produz efeitos para excluir o cônjuge da herança.
 
@@ -6551,13 +7369,15 @@ Art. 1829. A sucessão legítima defere-se na ordem seguinte:
 
 **Art. 1789 · Lei 10.406**
 
-Art. 1789. Havendo herdeiros necessários, o testador só poderá dispor da metade da herança.
+**Art. 1789.** Havendo herdeiros necessários, o testador só poderá dispor da metade da herança.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Acerca do planejamento sucessório, especialmente quanto à organização patrimonial, aos instrumentos jurídicos de transmissão de bens, à tributação incidente e aos limites impostos pelo direito sucessório brasileiro, julgue o item. Havendo herdeiros necessários, o testador somente poderá dispor livremente de metade da herança, pois o planejamento sucessório deverá observar a legítima. **Gabarito:** Certo. **Justificativa:** Havendo herdeiros necessários, o testador dispõe livremente de metade da herança, respeitada a legítima.
 
 **Art. 1785 · Lei 10.406**
 
-Art. 1785. A sucessão abre-se no lugar do último domicílio do falecido.
+**Art. 1785.** A ==sucessão== abre-se no lugar do último domicílio do falecido.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** João, nascido em Brasília – DF, viveu toda a sua vida em Penha – SC e morreu em Florianópolis – SC. Quando ele morreu, Ana, sua esposa, estava grávida. Considerando essa situação hipotética e o disposto no Código Civil sobre o direito das sucessões, julgue o item subsequente. Como João morreu em um hospital localizado em Florianópolis – SC, este deverá ser o lugar da abertura de sua sucessão. **Gabarito:** Errado. **Justificativa:** A sucessão abre-se no último domicílio do falecido, e não no local do óbito.
 
@@ -6622,9 +7442,12 @@ Aceita a herança, a transmissão torna-se definitiva desde a abertura da sucess
 
 **Art. 1805 · Lei 10.406**
 
-Art. 1805. A aceitação da herança, quando expressa, faz-se por declaração escrita; quando tácita, há de resultar tão-somente de atos próprios da qualidade de herdeiro.
-  - § 1º Não exprimem aceitação de herança os atos oficiosos, como o funeral do finado, os meramente conservatórios, ou os de administração e guarda provisória.
-  - § 2º Não importa igualmente aceitação a cessão gratuita, pura e simples, da herança, aos demais co-herdeiros.
+**Art. 1805.** A aceitação da herança, quando expressa, faz-se por declaração escrita; quando tácita, há de resultar tão-somente de atos próprios da qualidade de herdeiro.
+
+§ 1º Não exprimem aceitação de herança os ==atos oficiosos==, como o ==funeral== do finado, os meramente ==conservatórios==, ou os de administração e guarda provisória.
+
+§ 2º Não importa igualmente aceitação a cessão gratuita, pura e simples, da herança, aos demais co-herdeiros.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Aceitação no Direito Civil, julgue o item a seguir. A cessão gratuita, pura e simples, da herança aos demais coerdeiros importa aceitação tácita, pois configura ato próprio da qualidade de herdeiro. **Gabarito:** Errado. **Justificativa:** A cessão gratuita, pura e simples, da herança aos demais coerdeiros não importa aceitação, por ser ato oficioso, e não aceitação tácita.
 
@@ -6632,9 +7455,12 @@ Art. 1805. A aceitação da herança, quando expressa, faz-se por declaração e
 
 **Art. 1808 · Lei 10.406**
 
-Art. 1808. Não se pode aceitar ou renunciar a herança em parte, sob condição ou a termo.
-  - § 1º O herdeiro, a quem se testarem legados, pode aceitá-los, renunciando a herança; ou, aceitando-a, repudiá-los.
-  - § 2º O herdeiro, chamado, na mesma sucessão, a mais de um quinhão hereditário, sob títulos sucessórios diversos, pode livremente deliberar quanto aos quinhões que aceita e aos que renuncia.
+**Art. 1808.** Não se pode aceitar ou ==renunciar== a herança em parte, sob condição ou a termo.
+
+§ 1º O herdeiro, a quem se testarem legados, pode aceitá-los, renunciando a herança; ou, aceitando-a, repudiá-los.
+
+§ 2º O herdeiro, chamado, na mesma sucessão, a mais de um quinhão hereditário, sob títulos sucessórios diversos, pode livremente deliberar quanto aos quinhões que aceita e aos que renuncia.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Aceitação no Direito Civil, julgue o item a seguir. Não se pode aceitar ou renunciar a herança em parte, sob condição ou a termo. Contudo, o herdeiro a quem se testarem legados pode aceitá-los renunciando a herança ou, aceitando-a, repudiá-los. **Gabarito:** Certo. **Justificativa:** Não se aceita nem renuncia em parte, sob condição ou a termo; legados podem ser aceitos renunciando à herança, ou repudiados aceitando-a.
 
@@ -6642,41 +7468,51 @@ Art. 1808. Não se pode aceitar ou renunciar a herança em parte, sob condição
 
 **Art. 1804 · Lei 10.406**
 
-Art. 1804. Aceita a herança, torna-se definitiva a sua transmissão ao herdeiro, desde a abertura da sucessão.
-  - Parágrafo único. A transmissão tem-se por não verificada quando o herdeiro renuncia à herança.
+**Art. 1804.** ==Aceita a herança==, torna-se definitiva a sua ==transmissão== ao herdeiro, desde a ==abertura da sucessão==.
+
+Parágrafo único. A ==transmissão== tem-se por não verificada quando o herdeiro renuncia à herança.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Aceitação no Direito Civil, julgue o item a seguir. Aceita a herança, a transmissão ao herdeiro torna-se definitiva e produz efeitos desde a abertura da sucessão. Se o herdeiro renunciar, a transmissão tem-se por não verificada. **Gabarito:** Certo. **Justificativa:** Aceita a herança, a transmissão é definitiva e retroage à abertura da sucessão; se houver renúncia, tem-se por não verificada.
 
 **Art. 1806 · Lei 10.406**
 
-Art. 1806. A renúncia da herança deve constar expressamente de instrumento público ou termo judicial.
+**Art. 1806.** A renúncia da herança deve constar expressamente de instrumento público ou termo judicial.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Aceitação no Direito Civil, julgue o item a seguir. A renúncia da herança deve constar expressamente de instrumento público ou termo judicial. **Gabarito:** Certo. **Justificativa:** A renúncia exige forma expressa: instrumento público ou termo judicial.
 
 **Art. 1807 · Lei 10.406**
 
-Art. 1807. O interessado em que o herdeiro declare se aceita, ou não, a herança, poderá, vinte dias após aberta a sucessão, requerer ao juiz prazo razoável, não maior de trinta dias, para, nele, se pronunciar o herdeiro, sob pena de se haver a herança por aceita.
+**Art. 1807.** O interessado em que o herdeiro declare se aceita, ou não, a herança, poderá, vinte dias após aberta a sucessão, requerer ao juiz prazo razoável, não maior de trinta dias, para, nele, se pronunciar o herdeiro, sob pena de se haver a herança por aceita.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Aceitação no Direito Civil, julgue o item a seguir. O interessado em que o herdeiro declare se aceita a herança pode, vinte dias após aberta a sucessão, requerer ao juiz prazo não maior de trinta dias para que o herdeiro se pronuncie, sob pena de se haver a herança por renunciada. **Gabarito:** Errado. **Justificativa:** Vencido o prazo judicial para o herdeiro declarar-se, presume-se a herança aceita e não renunciada.
 
 **Art. 1809 · Lei 10.406**
 
-Art. 1809. Falecendo o herdeiro antes de declarar se aceita a herança, o poder de aceitar passa-lhe aos herdeiros, a menos que se trate de vocação adstrita a uma condição suspensiva, ainda não verificada.
-  - Parágrafo único. Os chamados à sucessão do herdeiro falecido antes da aceitação, desde que concordem em receber a segunda herança, poderão aceitar ou renunciar a primeira.
+**Art. 1809.** Falecendo o herdeiro antes de declarar se ==aceita a herança==, o poder de aceitar passa-lhe aos herdeiros, a menos que se trate de vocação adstrita a uma condição suspensiva, ainda não verificada.
+
+Parágrafo único. Os chamados à sucessão do herdeiro falecido antes da aceitação, desde que concordem em receber a segunda herança, poderão aceitar ou ==renunciar== a primeira.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Aceitação no Direito Civil, julgue o item a seguir. Falecendo o herdeiro antes de declarar se aceita a herança, o poder de aceitar passa aos seus herdeiros, salvo se a vocação estiver adstrita a condição suspensiva ainda não verificada. **Gabarito:** Certo. **Justificativa:** Morrendo o herdeiro sem declarar, o poder de aceitar passa aos herdeiros, salvo condição suspensiva pendente.
 
 **Art. 1810 · Lei 10.406**
 
-Art. 1810. Na sucessão legítima, a parte do renunciante acresce à dos outros herdeiros da mesma classe e, sendo ele o único desta, devolve-se aos da subseqüente.
+**Art. 1810.** Na sucessão legítima, a parte do renunciante acresce à dos outros herdeiros da mesma classe e, sendo ele o único desta, devolve-se aos da subseqüente.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Aceitação no Direito Civil, julgue o item a seguir. Na sucessão legítima, a parte do renunciante acresce à dos outros herdeiros da mesma classe e, sendo ele o único dessa classe, devolve-se aos da subsequente. Ninguém pode suceder representando herdeiro renunciante, mas os filhos virão à sucessão por direito próprio e por cabeça se ele for o único da classe ou se todos os da mesma classe renunciarem. **Gabarito:** Certo. **Justificativa:** Na legítima, a parte do renunciante acresce aos da mesma classe; não há representação de renunciante, mas filhos vêm por direito próprio.
 
 **Art. 1813 · Lei 10.406**
 
-Art. 1813. Quando o herdeiro prejudicar os seus credores, renunciando à herança, poderão eles, com autorização do juiz, aceitá-la em nome do renunciante.
-  - § 1º A habilitação dos credores se fará no prazo de trinta dias seguintes ao conhecimento do fato.
-  - § 2º Pagas as dívidas do renunciante, prevalece a renúncia quanto ao remanescente, que será devolvido aos demais herdeiros.
+**Art. 1813.** Quando o herdeiro prejudicar os seus credores, renunciando à herança, poderão eles, com autorização do juiz, aceitá-la em nome do renunciante.
+
+§ 1º A habilitação dos credores se fará no prazo de trinta dias seguintes ao conhecimento do fato.
+
+§ 2º Pagas as dívidas do renunciante, prevalece a renúncia quanto ao remanescente, que será devolvido aos demais herdeiros.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Aceitação no Direito Civil, julgue o item a seguir. Quando o herdeiro prejudicar seus credores renunciando à herança, estes poderão aceitá-la em nome do renunciante independentemente de autorização judicial, devendo habilitar-se em sessenta dias contados do conhecimento do fato. **Gabarito:** Errado. **Justificativa:** Os credores aceitam a herança em nome do renunciante com autorização do juiz, habilitando-se em sessenta dias, e não sem autorização.
 
@@ -6726,7 +7562,8 @@ A renúncia à herança é ato solene e expresso. Só vale por instrumento públ
 
 **Art. 1806 · Lei 10.406**
 
-Art. 1806. A renúncia da herança deve constar expressamente de instrumento público ou termo judicial.
+**Art. 1806.** A renúncia da herança deve constar expressamente de ==instrumento público== ou ==termo judicial==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** De acordo com o Código Civil e com o entendimento jurisprudencial do STJ, a renúncia à herança - A) é um ato solene, que deve ser realizado de forma expressa, por instrumento público ou por termo judicial, sob pena de nulidade. - B) é um ato solene, que deve ser realizado de forma expressa, por instrumento público ou por escrito particular, exceto se feito por procurador, caso em que deve ocorrer por instrumento público. - C) é um ato solene, que deve ser realizado de forma expressa, por instrumento público ou por termo judicial, sob pena de anulabilidade. - D) não exige forma especial, desde que manifestada por pessoa capaz e com pleno discernimento. - E) não exige forma especial e pode ser realizada tanto pelo sucessor do herdeiro quanto por terceiro que o represente. **Gabarito:** A. **Justificativa:** A renúncia à herança é ato solene e expresso, por escritura pública ou termo judicial, e não por escrito particular nem sem forma.
 
@@ -6736,9 +7573,12 @@ Art. 1806. A renúncia da herança deve constar expressamente de instrumento pú
 
 **Art. 1808 · Lei 10.406**
 
-Art. 1808. Não se pode aceitar ou renunciar a herança em parte, sob condição ou a termo.
-  - § 1º O herdeiro, a quem se testarem legados, pode aceitá-los, renunciando a herança; ou, aceitando-a, repudiá-los.
-  - § 2º O herdeiro, chamado, na mesma sucessão, a mais de um quinhão hereditário, sob títulos sucessórios diversos, pode livremente deliberar quanto aos quinhões que aceita e aos que renuncia.
+**Art. 1808.** Não se pode aceitar ou renunciar a herança em parte, sob condição ou a termo.
+
+§ 1º O herdeiro, a quem se testarem legados, pode aceitá-los, renunciando a herança; ou, aceitando-a, repudiá-los.
+
+§ 2º O herdeiro, chamado, na mesma sucessão, a mais de um quinhão hereditário, sob títulos sucessórios diversos, pode livremente deliberar quanto aos quinhões que aceita e aos que renuncia.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Desistência no Direito Civil, julgue o item a seguir. O herdeiro a quem forem testados legados pode aceitá-los renunciando à herança ou, aceitando a herança, repudiar os legados. **Gabarito:** Certo. **Justificativa:** O herdeiro com legados pode aceitá-los renunciando à herança ou, aceitando-a, repudiar os legados.
 
@@ -6746,40 +7586,49 @@ Art. 1808. Não se pode aceitar ou renunciar a herança em parte, sob condição
 
 **Art. 426 · Lei 10.406**
 
-Art. 426. Não pode ser objeto de contrato a herança de pessoa viva.
+**Art. 426.** Não pode ser objeto de contrato a herança de pessoa viva.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Após o reconhecimento da paternidade, o pai propôs ao filho reconhecido pagar-lhe uma indenização desde que este aceitasse ser excluído da condição de herdeiro, de modo a não participar da futura sucessão do ascendente quando esta for aberta. O negócio deveria ser formalizado por meio de uma renúncia antecipada quanto ao quinhão hereditário que o filho reconhecido teria direito na sucessão futura. Aceita a proposta, houve a homologação judicial da transação formalizada pelas partes. Nessa situação hipotética, de acordo com entendimento do STJ, a referida transação é - A) válida, pois, ainda que diga respeito a direito indisponível, a homologação judicial impede o reconhecimento do vício. - B) ineficaz, pois herança de pessoa viva não pode ser objeto de contrato. - C) válida, pois diz respeito a direito disponível. - D) nula, pois herança de pessoa viva não pode ser objeto de contrato. -  **Gabarito:** D. **Justificativa:** Contrato sobre herança de pessoa viva é nulo, mesmo com anuência do herdeiro e homologação judicial, e não válido.
 
 **Art. 1807 · Lei 10.406**
 
-Art. 1807. O interessado em que o herdeiro declare se aceita, ou não, a herança, poderá, vinte dias após aberta a sucessão, requerer ao juiz prazo razoável, não maior de trinta dias, para, nele, se pronunciar o herdeiro, sob pena de se haver a herança por aceita.
+**Art. 1807.** O interessado em que o herdeiro declare se aceita, ou não, a herança, poderá, vinte dias após aberta a sucessão, requerer ao juiz prazo razoável, não maior de trinta dias, para, nele, se pronunciar o herdeiro, sob pena de se haver a herança por aceita.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Desistência no Direito Civil, julgue o item a seguir. O interessado em que o herdeiro declare se aceita ou não a herança pode, vinte dias após aberta a sucessão, requerer ao juiz prazo não maior de trinta dias para o pronunciamento do herdeiro, sob pena de se haver a herança por aceita. **Gabarito:** Certo. **Justificativa:** Decorridos vinte dias da abertura, o interessado pede ao juiz prazo de até trinta dias; o silêncio importa herança aceita.
 
 **Art. 1809 · Lei 10.406**
 
-Art. 1809. Falecendo o herdeiro antes de declarar se aceita a herança, o poder de aceitar passa-lhe aos herdeiros, a menos que se trate de vocação adstrita a uma condição suspensiva, ainda não verificada.
-  - Parágrafo único. Os chamados à sucessão do herdeiro falecido antes da aceitação, desde que concordem em receber a segunda herança, poderão aceitar ou renunciar a primeira.
+**Art. 1809.** Falecendo o herdeiro antes de declarar se aceita a herança, o poder de aceitar passa-lhe aos herdeiros, a menos que se trate de vocação adstrita a uma condição suspensiva, ainda não verificada.
+
+Parágrafo único. Os chamados à sucessão do herdeiro falecido antes da aceitação, desde que concordem em receber a segunda herança, poderão aceitar ou renunciar a primeira.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Desistência no Direito Civil, julgue o item a seguir. Falecendo o herdeiro antes de declarar se aceita a herança, o poder de aceitar passa aos seus herdeiros, inclusive quando se tratar de vocação adstrita a condição suspensiva ainda não verificada. **Gabarito:** Errado. **Justificativa:** Falecendo o herdeiro sem declarar-se, o poder de aceitar passa aos herdeiros, salvo vocação adstrita a condição suspensiva ainda não verificada, inclusive nela.
 
 **Art. 1 · Lei 10.406**
 
-Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
+**Art. 1º** Toda pessoa é capaz de direitos e deveres na ordem civil.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Desistência no Direito Civil, julgue o item a seguir. Na sucessão legítima, a parte do renunciante acresce à dos outros herdeiros da mesma classe e, sendo ele o único dessa classe, devolve-se aos da subsequente. Ademais, ninguém pode suceder representando herdeiro renunciante, mas os filhos deste podem vir à sucessão por direito próprio e por cabeça se ele for o único legítimo da sua classe ou se todos os demais da mesma classe renunciarem. **Gabarito:** Certo. **Justificativa:** Na legítima, a parte do renunciante acresce aos da mesma classe; não há representação de renunciante, mas os filhos vêm por direito próprio e por cabeça.
 
 **Art. 1810 · Lei 10.406**
 
-Art. 1810. Na sucessão legítima, a parte do renunciante acresce à dos outros herdeiros da mesma classe e, sendo ele o único desta, devolve-se aos da subseqüente.
+**Art. 1810.** Na sucessão legítima, a parte do renunciante acresce à dos outros herdeiros da mesma classe e, sendo ele o único desta, devolve-se aos da subseqüente.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Desistência no Direito Civil, julgue o item a seguir. Na sucessão legítima, a parte do renunciante acresce à dos outros herdeiros da mesma classe e, sendo ele o único dessa classe, devolve-se aos da subsequente. Ademais, ninguém pode suceder representando herdeiro renunciante, mas os filhos deste podem vir à sucessão por direito próprio e por cabeça se ele for o único legítimo da sua classe ou se todos os demais da mesma classe renunciarem. **Gabarito:** Certo. **Justificativa:** Na legítima, a parte do renunciante acresce aos da mesma classe; não há representação de renunciante, mas os filhos vêm por direito próprio e por cabeça.
 
 **Art. 1813 · Lei 10.406**
 
-Art. 1813. Quando o herdeiro prejudicar os seus credores, renunciando à herança, poderão eles, com autorização do juiz, aceitá-la em nome do renunciante.
-  - § 1º A habilitação dos credores se fará no prazo de trinta dias seguintes ao conhecimento do fato.
-  - § 2º Pagas as dívidas do renunciante, prevalece a renúncia quanto ao remanescente, que será devolvido aos demais herdeiros.
+**Art. 1813.** Quando o herdeiro prejudicar os seus credores, ==renunciando à herança==, poderão eles, com autorização do juiz, aceitá-la em nome do renunciante.
+
+§ 1º A habilitação dos credores se fará no prazo de trinta dias seguintes ao conhecimento do fato.
+
+§ 2º Pagas as dívidas do renunciante, prevalece a renúncia quanto ao remanescente, que será devolvido aos demais herdeiros.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Desistência no Direito Civil, julgue o item a seguir. Quando o herdeiro prejudicar seus credores renunciando à herança, estes poderão aceitá-la em nome do renunciante independentemente de autorização judicial, devendo habilitar-se em sessenta dias contados do conhecimento do fato. **Gabarito:** Errado. **Justificativa:** Os credores aceitam a herança em nome do renunciante com autorização do juiz, habilitando-se em sessenta dias, e não sem autorização.
 
@@ -6837,10 +7686,14 @@ São excluídos da sucessão por indignidade os herdeiros ou legatários que: fo
 
 **Art. 1814 · Lei 10.406**
 
-Art. 1814. São excluídos da sucessão os herdeiros ou legatários:
-  - I - que houverem sido autores, co-autores ou partícipes de homicídio doloso, ou tentativa deste, contra a pessoa de cuja sucessão se tratar, seu cônjuge, companheiro, ascendente ou descendente;
-  - II - que houverem acusado caluniosamente em juízo o autor da herança ou incorrerem em crime contra a sua honra, ou de seu cônjuge ou companheiro;
-  - III - que, por violência ou meios fraudulentos, inibirem ou obstarem o autor da herança de dispor livremente de seus bens por ato de última vontade.
+**Art. 1814.** São ==excluídos da sucessão== os herdeiros ou legatários:
+
+I - que houverem sido autores, co-autores ou partícipes de ==homicídio doloso==, ou tentativa deste, contra a pessoa de cuja sucessão se tratar, seu cônjuge, ==companheiro==, ascendente ou descendente;
+
+II - que houverem ==acusado caluniosamente== em juízo o autor da herança ou incorrerem em crime contra a sua honra, ou de seu cônjuge ou ==companheiro==;
+
+III - que, por violência ou meios fraudulentos, inibirem ou obstarem o autor da herança de dispor livremente de seus bens por ato de ==última vontade==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** De acordo com o Código Civil, são excluídos da sucessão os herdeiros ou legatários que I tiverem sido autores, coautores ou partícipes de homicídio doloso, ou tentativa deste, contra a pessoa de cuja sucessão se tratar seu cônjuge, companheiro, ascendente ou descendente. II tiverem acusado caluniosamente em juízo o autor da herança ou incorrerem em crime contra a sua honra, ou de seu cônjuge ou de seu companheiro. III por violência ou meios fraudulentos, inibirem ou obstarem o autor da herança de dispor livremente de seus bens por ato de última vontade. Assinale a opção correta. - A) Apenas o item II está certo. - B) Apenas o item III está certo. - C) Apenas os itens I e II estão certos. - D) Apenas os itens I e III estão certos. - E) Todos os itens estão certos. **Gabarito:** E. **Justificativa:** As três hipóteses descrevem indignidade e levam à exclusão do herdeiro ou legatário da sucessão.
 
@@ -6850,9 +7703,12 @@ Art. 1814. São excluídos da sucessão os herdeiros ou legatários:
 
 **Art. 1815 · Lei 10.406**
 
-Art. 1815. A exclusão do herdeiro ou legatário, em qualquer desses casos de indignidade, será declarada por sentença.
-  - § 1º O direito de demandar a exclusão do herdeiro ou legatário extingue-se em quatro anos, contados da abertura da sucessão.
-  - § 2º Na hipótese do inciso I do art. 1.814, o Ministério Público tem legitimidade para demandar a exclusão do herdeiro ou legatário.
+**Art. 1815.** A exclusão do herdeiro ou legatário, em qualquer desses casos de ==indignidade==, será declarada por sentença.
+
+§ 1º O direito de demandar a exclusão do herdeiro ou legatário extingue-se em quatro anos, contados da abertura da sucessão.
+
+§ 2º Na hipótese do inciso I do art. 1.814, o Ministério Público tem legitimidade para demandar a exclusão do herdeiro ou legatário.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Exclusão no Direito Civil, julgue o item a seguir. A exclusão do herdeiro ou legatário por indignidade opera de pleno direito, com a simples ocorrência do fato que a motiva, sendo desnecessária sentença que a declare. **Gabarito:** Errado. **Justificativa:** A exclusão por indignidade depende de sentença que a declare, em ação própria; opera de pleno direito não se aplica.
 
@@ -6860,7 +7716,8 @@ Art. 1815. A exclusão do herdeiro ou legatário, em qualquer desses casos de in
 
 **Art. 1961 · Lei 10.406**
 
-Art. 1961. Os herdeiros necessários podem ser privados de sua legítima, ou deserdados, em todos os casos em que podem ser excluídos da sucessão.
+**Art. 1961.** Os ==herdeiros necessários== podem ser privados de sua legítima, ou deserdados, em todos os casos em que podem ser ==excluídos da sucessão==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Com relação aos excluídos da sucessão nos moldes da legislação civil em vigor, assinale a opção correta, referente à deserdação e à indignidade. - A) A deserdação foi abolida pelo legislador no atual Código Civil, que trata apenas da exclusão por indignidade. - B) A deserdação diz respeito a qualquer tipo de sucessão, enquanto a exclusão por indignidade atinge apenas os herdeiros necessários. - C) A deserdação diz respeito apenas aos herdeiros necessários, enquanto a exclusão por indignidade se refere a qualquer tipo de sucessão. - D) Tanto a deserdação quanto a exclusão por indignidade se referem exclusivamente aos herdeiros necessários. - E) Tanto a deserdação quanto a exclusão por indignidade se referem a qualquer tipo de sucessão. **Gabarito:** C. **Justificativa:** A deserdação alcança só herdeiros necessários e depende de testamento; a indignidade vale para qualquer sucessão, e não só necessários.
 
@@ -6868,32 +7725,43 @@ Art. 1961. Os herdeiros necessários podem ser privados de sua legítima, ou des
 
 **Art. 1962 · Lei 10.406**
 
-Art. 1962. Além das causas mencionadas no art. 1.814, autorizam a deserdação dos descendentes por seus ascendentes:
-  - I - ofensa física;
-  - II - injúria grave;
-  - III - relações ilícitas com a madrasta ou com o padrasto;
-  - IV - desamparo do ascendente em alienação mental ou grave enfermidade.
+**Art. 1962.** Além das causas mencionadas no art. 1.814, autorizam a ==deserdação== dos descendentes por seus ascendentes:
+
+I - ofensa física;
+
+II - injúria grave;
+
+III - relações ilícitas com a madrasta ou com o padrasto;
+
+IV - desamparo do ascendente em alienação mental ou grave enfermidade.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** De acordo com a jurisprudência do STJ, caracteriza-se como hipótese em que o autor da herança está autorizado a deserdar o herdeiro necessário - A) a prática de denunciação caluniosa, em juízo cível ou criminal, em desfavor do autor da herança. - B) o ajuizamento de ação de curatela em face do autor da herança em que fique demonstrado ter o proponente incorrido em abuso de direito quanto à demanda proposta. - C) a prática de tentativa de homicídio culposo contra o autor da herança. - D) a prática de atitudes desrespeitosas para com o autor da herança. - E) o exercício do direito de ação, por meio da instauração de incidente que objetive remover o autor da herança do cargo de inventariante de sucessão que já tenha sido aberta. **Gabarito:** B. **Justificativa:** Ação de curatela com abuso de direito contra o autor da herança pode ensejar deserdação, e não homicídio culposo ou mero desrespeito.
 
 **Art. 1816 · Lei 10.406**
 
-Art. 1816. São pessoais os efeitos da exclusão; os descendentes do herdeiro excluído sucedem, como se ele morto fosse antes da abertura da sucessão.
-  - Parágrafo único. O excluído da sucessão não terá direito ao usufruto ou à administração dos bens que a seus sucessores couberem na herança, nem à sucessão eventual desses bens.
+**Art. 1816.** São pessoais os efeitos da exclusão; os descendentes do herdeiro excluído sucedem, como se ele morto fosse antes da abertura da sucessão.
+
+Parágrafo único. O excluído da sucessão não terá direito ao usufruto ou à administração dos bens que a seus sucessores couberem na herança, nem à sucessão eventual desses bens.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Exclusão no Direito Civil, julgue o item a seguir. Os efeitos da exclusão são pessoais, de modo que os descendentes do herdeiro excluído sucedem como se ele morto fosse antes da abertura da sucessão. Contudo, o excluído conserva o direito ao usufruto e à administração dos bens que couberem a seus sucessores na herança. **Gabarito:** Errado. **Justificativa:** Os efeitos da exclusão são pessoais, mas o excluído não tem usufruto nem administração dos bens que couberem a seus sucessores; conserva o direito é erro.
 
 **Art. 1817 · Lei 10.406**
 
-Art. 1817. São válidas as alienações onerosas de bens hereditários a terceiros de boa-fé, e os atos de administração legalmente praticados pelo herdeiro, antes da sentença de exclusão; mas aos herdeiros subsiste, quando prejudicados, o direito de demandar-lhe perdas e danos.
-  - Parágrafo único. O excluído da sucessão é obrigado a restituir os frutos e rendimentos que dos bens da herança houver percebido, mas tem direito a ser indenizado das despesas com a conservação deles.
+**Art. 1817.** São válidas as alienações onerosas de bens hereditários a terceiros de boa-fé, e os atos de administração legalmente praticados pelo herdeiro, antes da sentença de exclusão; mas aos herdeiros subsiste, quando prejudicados, o direito de demandar-lhe perdas e danos.
+
+Parágrafo único. O excluído da sucessão é obrigado a restituir os frutos e rendimentos que dos bens da herança houver percebido, mas tem direito a ser indenizado das despesas com a conservação deles.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Exclusão no Direito Civil, julgue o item a seguir. Antes da sentença de exclusão, são válidas as alienações onerosas de bens hereditários a terceiros de boa-fé e os atos de administração legalmente praticados pelo herdeiro excluído, subsistindo aos demais herdeiros prejudicados o direito de demandar-lhe perdas e danos. **Gabarito:** Certo. **Justificativa:** São válidas as alienações onerosas a terceiros de boa-fé e os atos de administração praticados antes da sentença, cabendo aos herdeiros perdas e danos.
 
 **Art. 1818 · Lei 10.406**
 
-Art. 1818. Aquele que incorreu em atos que determinem a exclusão da herança será admitido a suceder, se o ofendido o tiver expressamente reabilitado em testamento, ou em outro ato autêntico.
-  - Parágrafo único. Não havendo reabilitação expressa, o indigno, contemplado em testamento do ofendido, quando o testador, ao testar, já conhecia a causa da indignidade, pode suceder no limite da disposição testamentária.
+**Art. 1818.** Aquele que incorreu em atos que determinem a exclusão da herança será admitido a suceder, se o ofendido o tiver expressamente reabilitado em testamento, ou em outro ato autêntico.
+
+Parágrafo único. Não havendo reabilitação expressa, o indigno, contemplado em testamento do ofendido, quando o testador, ao testar, já conhecia a causa da ==indignidade==, pode suceder no limite da disposição testamentária.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Exclusão no Direito Civil, julgue o item a seguir. O indigno contemplado em testamento do ofendido, quando o testador, ao testar, já conhecia a causa da indignidade, não pode suceder em hipótese alguma, ainda que não tenha havido reabilitação expressa, pois somente esta autoriza a sucessão. **Gabarito:** Errado. **Justificativa:** Sem reabilitação expressa, o indigno contemplado em testamento, se o testador conhecia a causa ao testar, pode suceder nos limites da disposição; em hipótese alguma é erro.
 
@@ -6952,9 +7820,12 @@ A herança responde pelas dívidas do falecido. Feita a partilha, só respondem 
 
 **Art. 1997 · Lei 10.406**
 
-Art. 1997. A herança responde pelo pagamento das dívidas do falecido; mas, feita a partilha, só respondem os herdeiros, cada qual em proporção da parte que na herança lhe coube.
-  - § 1º Quando, antes da partilha, for requerido no inventário o pagamento de dívidas constantes de documentos, revestidos de formalidades legais, constituindo prova bastante da obrigação, e houver impugnação, que não se funde na alegação de pagamento, acompanhada de prova valiosa, o juiz mandará reservar, em poder do inventariante, bens suficientes para solução do débito, sobre os quais venha a recair oportunamente a execução.
-  - § 2º No caso previsto no parágrafo antecedente, o credor será obrigado a iniciar a ação de cobrança no prazo de trinta dias, sob pena de se tornar de nenhum efeito a providência indicada.
+**Art. 1997.** A herança responde pelo pagamento das ==dívidas do falecido==; mas, feita a ==partilha==, só respondem os ==herdeiros==, cada qual em proporção da parte que na herança lhe coube.
+
+§ 1º Quando, antes da ==partilha==, for requerido no ==inventário== o pagamento de dívidas constantes de documentos, revestidos de formalidades legais, constituindo prova bastante da obrigação, e houver impugnação, que não se funde na alegação de pagamento, acompanhada de prova valiosa, o juiz mandará reservar, em poder do inventariante, bens suficientes para solução do débito, sobre os quais venha a recair oportunamente a execução.
+
+§ 2º No caso previsto no parágrafo antecedente, o credor será obrigado a iniciar a ação de cobrança no prazo de trinta dias, sob pena de se tornar de nenhum efeito a providência indicada.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** De acordo com o Código Civil, Código de Processo Civil e o entendimento do STJ, enquanto não aberto o inventário e realizada a partilha, - A) os herdeiros respondem pelas dívidas do falecido, de modo que o espólio não possui legitimidade para figurar no polo passivo. - B) o espólio e o falecido respondem pelas dívidas que este houver deixado, de modo que os herdeiros não possuem legitimidade para figurar no polo passivo. - C) o falecido responde pelas dívidas que este houver deixado, de modo que os herdeiros e o espólio não possuem legitimidade para figurar no polo passivo. - D) o espólio e os herdeiros respondem pelas dívidas do falecido, de modo que ambos possuem legitimidade para figurar no polo passivo. - E) o espólio responde pelas dívidas do falecido, de modo que os herdeiros não possuem legitimidade para figurar no polo passivo. **Gabarito:** E. **Justificativa:** Antes da partilha, o espólio responde pelas dívidas do falecido e os herdeiros não têm legitimidade passiva, e não ambos.
 
@@ -6962,8 +7833,10 @@ Art. 1997. A herança responde pelo pagamento das dívidas do falecido; mas, fei
 
 **Art. 1238 · Lei 10.406**
 
-Art. 1238. Aquele que, por quinze anos, sem interrupção, nem oposição, possuir como seu um imóvel, adquire-lhe a propriedade, independentemente de título e boa-fé; podendo requerer ao juiz que assim o declare por sentença, a qual servirá de título para o registro no Cartório de Registro de Imóveis.
-  - Parágrafo único. O prazo estabelecido neste artigo reduzir-se-á a dez anos se o possuidor houver estabelecido no imóvel a sua moradia habitual, ou nele realizado obras ou serviços de caráter produtivo.
+**Art. 1238.** Aquele que, por ==quinze anos==, sem interrupção, nem oposição, possuir como seu um imóvel, adquire-lhe a propriedade, independentemente de título e boa-fé; podendo requerer ao juiz que assim o declare por sentença, a qual servirá de título para o registro no Cartório de Registro de Imóveis.
+
+Parágrafo único. O prazo estabelecido neste artigo reduzir-se-á a dez anos se o possuidor houver estabelecido no imóvel a sua moradia habitual, ou nele realizado obras ou serviços de caráter produtivo.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Considerada a hipótese de um dos herdeiros propor ação de usucapião objetivando usucapir imóvel objeto de herança, assinale a opção correta com base na jurisprudência do STJ. - A) É viável o pedido de usucapião em desfavor dos demais herdeiros desde que o proponente exerça a posse do bem de modo exclusivo, de forma ininterrupta e sem oposição pelo prazo de quinze anos. - B) É viável o pedido de usucapião em desfavor dos demais herdeiros desde que o proponente exerça a posse do bem, de modo exclusivo o u não, mas d e forma ininterrupta e s em oposição pelo prazo de quinze anos. - C) É inviável o pedido de usucapião em desfavor dos demais herdeiros pois, a partir da abertura da sucessão, cria-se um condomínio pro indiviso sobre o acervo hereditário que perdura até a partilha da herança. - D) É viável o pedido de usucapião em desfavor dos demais herdeiros desde que o proponente exerça a pos **Gabarito:** A. **Justificativa:** O herdeiro pode usucapir imóvel da herança se tiver posse exclusiva, contínua e sem oposição por quinze anos, e não posse compartilhada.
 
@@ -6971,15 +7844,19 @@ Art. 1238. Aquele que, por quinze anos, sem interrupção, nem oposição, possu
 
 **Art. 1992 · Lei 10.406**
 
-Art. 1992. O herdeiro que sonegar bens da herança, não os descrevendo no inventário quando estejam em seu poder, ou, com o seu conhecimento, no de outrem, ou que os omitir na colação, a que os deva levar, ou que deixar de restituí-los, perderá o direito que sobre eles lhe cabia.
+**Art. 1992.** O ==herdeiro== que sonegar bens da herança, não os descrevendo no ==inventário== quando estejam em seu poder, ou, com o seu conhecimento, no de outrem, ou que os omitir na colação, a que os deva levar, ou que deixar de restituí-los, perderá o direito que sobre eles lhe cabia.
+
 
 > **Como já foi cobrado — CEBRASPE / 2022:** O herdeiro que não descrever no inventário bens do falecido que estejam em seu poder - A) será considerado indigno. - B) pagará multa a ser arbitrada pelo juiz. - C) perderá a posse dos bens. - D) perderá o direito que lhe cabia sobre os referidos bens. - E) pagará multa no percentual legal aos demais herdeiros. **Gabarito:** D. **Justificativa:** O herdeiro que sonega bens em seu poder perde o direito que tinha sobre eles, e não paga multa nem vira indigno.
 
 **Art. 2004 · Lei 10.406**
 
-Art. 2004. O valor de colação dos bens doados será aquele, certo ou estimativo, que lhes atribuir o ato de liberalidade.
-  - § 1º Se do ato de doação não constar valor certo, nem houver estimação feita naquela época, os bens serão conferidos na partilha pelo que então se calcular valessem ao tempo da liberalidade.
-  - § 2º Só o valor dos bens doados entrará em colação; não assim o das benfeitorias acrescidas, as quais pertencerão ao herdeiro donatário, correndo também à conta deste os rendimentos ou lucros, assim como os danos e perdas que eles sofrerem.
+**Art. 2004.** O valor de colação dos bens doados será aquele, certo ou estimativo, que lhes atribuir o ato de liberalidade.
+
+§ 1º Se do ato de doação não constar valor certo, nem houver estimação feita naquela época, os bens serão conferidos na ==partilha== pelo que então se calcular valessem ao tempo da liberalidade.
+
+§ 2º Só o valor dos bens doados entrará em colação; não assim o das benfeitorias acrescidas, as quais pertencerão ao ==herdeiro== donatário, correndo também à conta deste os rendimentos ou lucros, assim como os danos e perdas que eles sofrerem.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** De acordo com o entendimento jurisprudencial do Superior Tribunal de Justiça (STJ), caso determinada sucessão tenha sido aberta durante a vigência do Código Civil de 2002 e antes da entrada em vigor do Código de Processo Civil de 2015, o valor do bem, certo ou estimado, a ser levado à colação deve corresponder àquele atribuído na data - A) da abertura do inventário, não estando o valor sujeito a correção monetária. - B) do ato de liberalidade, devendo o valor ser corrigido monetariamente até a data da abertura da sucessão. - C) do ato de liberalidade, não estando o valor sujeito a correção monetária. - D) da abertura do inventário, devendo o valor ser corrigido monetariamente até a data da abertura da sucessão. - E) da abertura da sucessão, não estando o valor sujeito a correção monetária. **Gabarito:** B. **Justificativa:** A colação considera o valor do bem na data da liberalidade, corrigido monetariamente até a abertura da sucessão, e não sem correção nem data do inventário.
 
@@ -6987,8 +7864,10 @@ Art. 2004. O valor de colação dos bens doados será aquele, certo ou estimativ
 
 **Art. 541 · Lei 10.406**
 
-Art. 541. A doação far-se-á por escritura pública ou instrumento particular.
-  - Parágrafo único. A doação verbal será válida, se, versando sobre bens móveis e de pequeno valor, se lhe seguir incontinenti a tradição.
+**Art. 541.** A doação far-se-á por escritura pública ou instrumento particular.
+
+Parágrafo único. A doação verbal será válida, se, versando sobre bens móveis e de pequeno valor, se lhe seguir incontinenti a tradição.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Segundo o STJ, o ato de disposição da meação da viúva em favor dos herdeiros deve ser feito por meio de - A) instrumento público ou termo judicial, por consistir em verdadeira doação. - B) instrumento público, apenas, por se configurar como verdadeira doação. - C) instrumento público ou termo judicial, por consistir em renúncia à herança. - D) instrumento público ou particular, por se configurar como verdadeira doação. - E) instrumento público ou particular, por se configurar como renúncia à herança. **Gabarito:** B. **Justificativa:** A disposição da meação da viúva em favor dos herdeiros é doação, exige instrumento público e não termo judicial ou particular.
 
@@ -6996,13 +7875,15 @@ Art. 541. A doação far-se-á por escritura pública ou instrumento particular.
 
 **Art. 1725 · Lei 10.406**
 
-Art. 1725. Na união estável, salvo contrato escrito entre os companheiros, aplica-se às relações patrimoniais, no que couber, o regime da comunhão parcial de bens.
+**Art. 1725.** Na união estável, salvo contrato escrito entre os companheiros, aplica-se às relações patrimoniais, no que couber, o regime da comunhão parcial de bens.
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Segundo o STJ, na hipótese de dissolução da união estável, os valores do FGTS - A) não devem ser partilhados por se tratar de bem particular do empregado em favor do qual foi depositado. - B) devem ser partilhados ainda que auferidos antes da constância da união estável e o saque desses valores não seja realizado imediatamente à separação do casal. - C) devem ser partilhados desde que auferidos durante a constância da união estável, ainda que o saque desses valores não seja realizado imediatamente à separação do casal. - D) devem ser partilhados desde que auferidos durante a constância da união estável e se o saque desses valores seja realizado imediatamente à separação do casal. - E) devem ser partilhados ainda que auferidos antes da constância da união estável, mas desde que o saque desses valores seja realizado imediatamente à separação do casal. **Gabarito:** C. **Justificativa:** O FGTS auferido durante a união estável integra a partilha, ainda que o saque não ocorra logo após a separação, e não só com saque imediato.
 
 **Art. 2015 · Lei 10.406**
 
-Art. 2015. Se os herdeiros forem capazes, poderão fazer partilha amigável, por escritura pública, termo nos autos do inventário, ou escrito particular, homologado pelo juiz.
+**Art. 2015.** Se os ==herdeiros== forem capazes, poderão fazer ==partilha== amigável, por escritura pública, termo nos autos do ==inventário==, ou escrito particular, homologado pelo juiz.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** A respeito da partilha dos bens deixados por pessoa falecida, assinale a opção correta. - A) Por meio de instrumento público, o testador poderá proibir o herdeiro de requerer a partilha. - B) É vedado ao testador indicar os bens e os valores que devem compor os quinhões hereditários. - C) Sendo capazes os herdeiros, a partilha amigável pode ser efetuada por escrito particular. - D) É nula a partilha feita por ascendente por ato de última vontade. - E) Se os bens forem insuscetíveis de divisão cômoda, a alienação deverá ser realizada mediante autorização judicial. **Gabarito:** C. **Justificativa:** Sendo capazes todos os herdeiros, a partilha amigável pode ser feita por escrito particular, e não apenas por escritura pública.
 
@@ -7010,7 +7891,8 @@ Art. 2015. Se os herdeiros forem capazes, poderão fazer partilha amigável, por
 
 **Art. 2017 · Lei 10.406**
 
-Art. 2017. No partilhar os bens, observar-se-á, quanto ao seu valor, natureza e qualidade, a maior igualdade possível.
+**Art. 2017.** No partilhar os bens, observar-se-á, quanto ao seu valor, natureza e qualidade, a maior igualdade possível.
+
 
 > **Como já foi cobrado (questão inédita):** Acerca de Inventário e partilha no Direito Civil, julgue o item a seguir. Na partilha dos bens, deve-se observar a maior igualdade possível quanto ao valor, sendo irrelevantes, para a formação de cada quinhão, a comodidade dos coerdeiros e a natureza e a qualidade dos bens. **Gabarito:** Errado. **Justificativa:** Na partilha, observa-se a maior igualdade possível quanto ao valor, natureza e qualidade dos bens, e esses critérios não são irrelevantes.
 

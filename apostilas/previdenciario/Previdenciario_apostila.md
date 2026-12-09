@@ -72,15 +72,24 @@ A seguridade social (CF, art. 194) é um conjunto integrado de ações dos Poder
 
 **Art. 194 · CF**
 
-Art. 194. A seguridade social compreende um conjunto integrado de ações de iniciativa dos Poderes Públicos e da sociedade, destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social.
-  - Parágrafo único. Compete ao Poder Público, nos termos da lei, organizar a seguridade social, com base nos seguintes objetivos:
-  - I - universalidade da cobertura e do atendimento;
-  - II - uniformidade e equivalência dos benefícios e serviços às populações urbanas e rurais;
-  - III - seletividade e distributividade na prestação dos benefícios e serviços;
-  - IV - irredutibilidade do valor dos benefícios;
-  - V - eqüidade na forma de participação no custeio;
-  - VI - diversidade da base de financiamento, identificando-se, em rubricas contábeis específicas para cada área, as receitas e as despesas vinculadas a ações de saúde, previdência e assistência social, preservado o caráter contributivo da previdência social; (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - VII - caráter democrático e descentralizado da administração, mediante gestão quadripartite, com participação dos trabalhadores, dos empregadores, dos aposentados e do Governo nos órgãos colegiados. (Redação dada pela Emenda Constitucional nº 20, de 1998)
+**Art. 194.** A seguridade social compreende um conjunto integrado de ações de iniciativa dos Poderes Públicos e da sociedade, destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social.
+
+Parágrafo único. Compete ao Poder Público, nos termos da lei, organizar a seguridade social, com base nos seguintes objetivos:
+
+I - ==universalidade da cobertura e do atendimento==;
+
+II - uniformidade e equivalência dos benefícios e serviços às populações urbanas e rurais;
+
+III - ==seletividade== e ==distributividade== na prestação dos benefícios e serviços;
+
+IV - irredutibilidade do valor dos benefícios;
+
+V - eqüidade na forma de participação no custeio;
+
+VI - ==diversidade da base de financiamento==, identificando-se, em rubricas contábeis específicas para cada área, as receitas e as despesas vinculadas a ações de saúde, previdência e assistência social, preservado o caráter contributivo da previdência social; (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+VII - caráter democrático e descentralizado da administração, mediante gestão quadripartite, com participação dos trabalhadores, dos empregadores, dos aposentados e do Governo nos órgãos colegiados. (Redação dada pela Emenda Constitucional nº 20, de 1998)
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Com base nos conceitos constitucionais e nos princípios fundamentais da seguridade social, julgue o item a seguir. A diversidade da base de financiamento é princípio constitucional da seguridade social e tem por finalidade reduzir a vulnerabilidade do sistema ao distribuir as fontes de custeio entre empregadores, trabalhadores, concursos de prognósticos e demais fontes definidas em lei. **Gabarito:** Certo. **Justificativa:** A diversidade da base de financiamento reduz a vulnerabilidade do sistema ao repartir o custeio entre empregadores, trabalhadores, concursos de prognósticos e outras fontes.
 
@@ -90,17 +99,28 @@ Art. 194. A seguridade social compreende um conjunto integrado de ações de ini
 
 **Art. 195 · CF**
 
-Art. 195. A seguridade social será financiada por toda a sociedade, de forma direta e indireta, nos termos da lei, mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das seguintes contribuições sociais: (Vide Emenda Constitucional nº 20, de 1998)
-  - I - do empregador, da empresa e da entidade a ela equiparada na forma da lei, incidentes sobre: (Redação dada pela Emenda Constitucional nº 20, de 1998)
-  - a) a folha de salários e demais rendimentos do trabalho pagos ou creditados, a qualquer título, à pessoa física que lhe preste serviço, mesmo sem vínculo empregatício; (Incluído pela Emenda Constitucional nº 20, de 1998)
-  - b) a receita ou o faturamento;
-  - b) a receita ou o faturamento; (Incluído pela Emenda Constitucional nº 20, de 1998) (Vide Emenda Constitucional nº 132, de 2023) Vigência
-  - c) o lucro; (Incluído pela Emenda Constitucional nº 20, de 1998)
-  - II - do trabalhador e dos demais segurados da previdência social, podendo ser adotadas alíquotas progressivas de acordo com o valor do salário de contribuição, não incidindo contribuição sobre aposentadoria e pensão concedidas pelo Regime Geral de Previdência Social; (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - III - sobre a receita de concursos de prognósticos.
-  - IV - do importador de bens ou serviços do exterior, ou de quem a lei a ele equiparar. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023) Vigência
-  - V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023) (Vide Lei Complementar nº 214, de 2026)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 195.** A seguridade social será financiada por toda a sociedade, de forma direta e indireta, nos termos da lei, mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das seguintes ==contribuições sociais==: (Vide Emenda Constitucional nº 20, de 1998)
+
+I - do empregador, da empresa e da entidade a ela equiparada na forma da lei, incidentes sobre: (Redação dada pela Emenda Constitucional nº 20, de 1998)
+
+a) a folha de salários e demais rendimentos do trabalho pagos ou creditados, a qualquer título, à pessoa física que lhe preste serviço, mesmo sem vínculo empregatício; (Incluído pela Emenda Constitucional nº 20, de 1998)
+
+b) a receita ou o faturamento;
+
+b) a receita ou o faturamento; (Incluído pela Emenda Constitucional nº 20, de 1998) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+c) o lucro; (Incluído pela Emenda Constitucional nº 20, de 1998)
+
+II - do trabalhador e dos demais segurados da previdência social, podendo ser adotadas alíquotas progressivas de acordo com o valor do salário de contribuição, não incidindo contribuição sobre aposentadoria e pensão concedidas pelo Regime Geral de Previdência Social; (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+III - sobre a receita de concursos de prognósticos.
+
+IV - do importador de bens ou serviços do exterior, ou de quem a lei a ele equiparar. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023) (Vide Lei Complementar nº 214, de 2026)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Em relação ao Regime Geral de Previdência Social (RGPS) e aos regimes próprio e de previdência complementar dos servidores públicos, julgue o item a seguir. É vedada a criação, majoração ou extensão de benefício ou serviço da previdência social sem a correspondente fonte de custeio total, exceto nos casos dos benefícios destinados aos segurados considerados de baixa renda, nos termos da lei. **Gabarito:** Errado. **Justificativa:** A exigência de fonte de custeio total é absoluta para criar, majorar ou estender benefício; não há ressalva para baixa renda.
 
@@ -110,15 +130,24 @@ Art. 195. A seguridade social será financiada por toda a sociedade, de forma di
 
 **Art. 201 · CF**
 
-Art. 201. A previdência social será organizada sob a forma do Regime Geral de Previdência Social, de caráter contributivo e de filiação obrigatória, observados critérios que preservem o equilíbrio financeiro e atuarial, e atenderá, na forma da lei, a: (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - I - cobertura dos eventos de incapacidade temporária ou permanente para o trabalho e idade avançada; (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - II - proteção à maternidade, especialmente à gestante; (Redação dada pela Emenda Constitucional nº 20, de 1998)
-  - III - proteção ao trabalhador em situação de desemprego involuntário; (Redação dada pela Emenda Constitucional nº 20, de 1998)
-  - IV - salário-família e auxílio-reclusão para os dependentes dos segurados de baixa renda; (Redação dada pela Emenda Constitucional nº 20, de 1998)
-  - V - pensão por morte do segurado, homem ou mulher, ao cônjuge ou companheiro e dependentes, observado o disposto no § 2º. (Redação dada pela Emenda Constitucional nº 20, de 1998)
-  - § 1º É vedada a adoção de requisitos ou critérios diferenciados para concessão de benefícios, ressalvada, nos termos de lei complementar, a possibilidade de previsão de idade e tempo de contribuição distintos da regra geral para concessão de aposentadoria exclusivamente em favor dos segurados: (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - I - com deficiência, previamente submetidos a avaliação biopsicossocial realizada por equipe multiprofissional e interdisciplinar; (Incluído pela Emenda Constitucional nº 103, de 2019)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 201.** A previdência social será organizada sob a forma do Regime Geral de Previdência Social, de caráter contributivo e de filiação obrigatória, observados critérios que preservem o equilíbrio financeiro e atuarial, e atenderá, na forma da lei, a: (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+I - cobertura dos eventos de incapacidade temporária ou permanente para o trabalho e idade avançada; (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+II - proteção à maternidade, especialmente à gestante; (Redação dada pela Emenda Constitucional nº 20, de 1998)
+
+III - proteção ao trabalhador em situação de desemprego involuntário; (Redação dada pela Emenda Constitucional nº 20, de 1998)
+
+IV - salário-família e auxílio-reclusão para os dependentes dos segurados de baixa renda; (Redação dada pela Emenda Constitucional nº 20, de 1998)
+
+V - pensão por morte do segurado, homem ou mulher, ao cônjuge ou companheiro e dependentes, observado o disposto no § 2º. (Redação dada pela Emenda Constitucional nº 20, de 1998)
+
+§ 1º É vedada a adoção de requisitos ou critérios diferenciados para concessão de benefícios, ressalvada, nos termos de lei complementar, a possibilidade de previsão de idade e tempo de contribuição distintos da regra geral para concessão de aposentadoria exclusivamente em favor dos segurados: (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+I - com deficiência, previamente submetidos a avaliação biopsicossocial realizada por equipe multiprofissional e interdisciplinar; (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Com base nos conceitos constitucionais e nos princípios fundamentais da seguridade social, julgue o item a seguir. O princípio da universalidade da cobertura e do atendimento, aplicável à seguridade social, impede que lei estabeleça requisitos e condições para o acesso às prestações previdenciárias, dado que todo cidadão faz jus ao benefício, independentemente de contribuição. **Gabarito:** Errado. **Justificativa:** A previdência social é contributiva e de filiação obrigatória; ninguém recebe benefício independentemente de contribuição.
 
@@ -128,14 +157,22 @@ Art. 201. A previdência social será organizada sob a forma do Regime Geral de 
 
 **Art. 28 · Lei 8.212**
 
-Art. 28. Entende-se por salário-de-contribuição:
-  - I - para o empregado e trabalhador avulso: a remuneração auferida em uma ou mais empresas, assim entendida a totalidade dos rendimentos pagos, devidos ou creditados a qualquer título, durante o mês, destinados a retribuir o trabalho, qualquer que seja a sua forma, inclusive as gorjetas, os ganhos habituais sob a forma de utilidades e os adiantamentos decorrentes de reajuste salarial, quer pelos serviços efetivamente prestados, quer pelo tempo à disposição do empregador ou tomador de serviços nos termos da lei ou do contrato ou, ainda, de convenção ou acordo coletivo de trabalho ou sentença normativa; (Inciso com redação dada pela Lei nº 9.528, de 10/12/1997)
-  - II - para o empregado doméstico: a remuneração registrada na Carteira de Trabalho e Previdência Social, observadas as normas a serem estabelecidas em regulamento para comprovação do vínculo empregatício e do valor da remuneração;
-  - III - para o contribuinte individual: a remuneração auferida em uma ou mais empresas ou pelo exercício de sua atividade por conta própria, durante o mês, observado o limite máximo a que se refere o § 5º. (Inciso com redação dada pela Lei nº 9.876, de 26/11/1999)
-  - IV - para o segurado facultativo: o valor por ele declarado, observado o limite máximo a que se refere o § 5º. (Inciso acrescido pela Lei nº 9.876, de 26/11/1999)
-  - § 1º Quando a admissão, a dispensa, o afastamento ou a falta do empregado ocorrer no curso do mês, o salário-de-contribuição será proporcional ao número de dias de trabalho efetivo, na forma estabelecida em regulamento.
-  - § 2º O salário-maternidade é considerado salário-de-contribuição.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 28.** Entende-se por salário-de-contribuição:
+
+I - para o empregado e trabalhador avulso: a remuneração auferida em uma ou mais empresas, assim entendida a totalidade dos rendimentos pagos, devidos ou creditados a qualquer título, durante o mês, destinados a retribuir o trabalho, qualquer que seja a sua forma, inclusive as gorjetas, os ganhos habituais sob a forma de utilidades e os adiantamentos decorrentes de reajuste salarial, quer pelos serviços efetivamente prestados, quer pelo tempo à disposição do empregador ou tomador de serviços nos termos da lei ou do contrato ou, ainda, de convenção ou acordo coletivo de trabalho ou sentença normativa; (Inciso com redação dada pela Lei nº 9.528, de 10/12/1997)
+
+II - para o empregado doméstico: a remuneração registrada na Carteira de Trabalho e Previdência Social, observadas as normas a serem estabelecidas em regulamento para comprovação do vínculo empregatício e do valor da remuneração;
+
+III - para o contribuinte individual: a remuneração auferida em uma ou mais empresas ou pelo exercício de sua atividade por conta própria, durante o mês, observado o limite máximo a que se refere o § 5º. (Inciso com redação dada pela Lei nº 9.876, de 26/11/1999)
+
+IV - para o segurado facultativo: o valor por ele declarado, observado o limite máximo a que se refere o § 5º. (Inciso acrescido pela Lei nº 9.876, de 26/11/1999)
+
+§ 1º Quando a admissão, a dispensa, o afastamento ou a falta do empregado ocorrer no curso do mês, o salário-de-contribuição será proporcional ao número de dias de trabalho efetivo, na forma estabelecida em regulamento.
+
+§ 2º O salário-maternidade é considerado salário-de-contribuição.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** A base de cálculo sobre a qual incidirá a contribuição previdenciária das diversas espécies de segurados do RGPS, normalmente formado por parcelas remuneratórias do trabalho, ou, no caso do segurado facultativo, o valor por ele declarado, observados os limites máximos e mínimos legais, corresponde à definição de a) piso salarial da categoria. b) salário de benefício. c) renda mensal do benefício. d) salário-base. e) salário de contribuição. - A) piso salarial da categoria. - B) salário de benefício. - C) renda mensal do benefício. - D) salário-base. - E) salário de contribuição. **Gabarito:** E. **Justificativa:** Salário de contribuição é a base de incidência da contribuição previdenciária, com limites mínimo e máximo, e não salário de benefício.
 
@@ -145,44 +182,72 @@ Art. 28. Entende-se por salário-de-contribuição:
 
 **Art. 3 · Lei 8.212**
 
-Art. 3º A Previdência Social tem por fim assegurar aos seus beneficiários meios indispensáveis de manutenção, por motivo de incapacidade, idade avançada, tempo de serviço, desemprego involuntário, encargos de família e reclusão ou morte daqueles de quem dependiam economicamente.
-  - Parágrafo único. A organização da Previdência Social obedecerá aos seguintes princípios e diretrizes:
-  - a) universalidade de participação nos planos previdenciários, mediante contribuição;
-  - b) valor da renda mensal dos benefícios, substitutos do salário-de-contribuição ou do rendimento do trabalho do segurado, não inferior ao do salário mínimo;
-  - c) cálculo dos benefícios considerando-se os salários-de-contribuição, corrigidos monetariamente;
-  - d) preservação do valor real dos benefícios;
-  - e) previdência complementar facultativa, custeada por contribuição adicional.
+**Art. 3º** A Previdência Social tem por fim assegurar aos seus beneficiários meios indispensáveis de manutenção, por motivo de incapacidade, idade avançada, tempo de serviço, desemprego involuntário, encargos de família e reclusão ou morte daqueles de quem dependiam economicamente.
+
+Parágrafo único. A organização da Previdência Social obedecerá aos seguintes princípios e diretrizes:
+
+a) universalidade de participação nos planos previdenciários, mediante contribuição;
+
+b) valor da renda mensal dos benefícios, substitutos do salário-de-contribuição ou do rendimento do trabalho do segurado, não inferior ao do salário mínimo;
+
+c) cálculo dos benefícios considerando-se os salários-de-contribuição, corrigidos monetariamente;
+
+d) preservação do valor real dos benefícios;
+
+e) previdência complementar facultativa, custeada por contribuição adicional.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o seguinte item, com base na Lei n.º 8.742/1993, que dispõe sobre a organização da assistência social, na Lei n.º 8.080/1990 (Lei Orgânica da Saúde) e na Lei n.º 8.212/1991, que trata da organização da seguridade social. Segundo a Lei n.º 8.212/1991, a previdência social tem como finalidade assegurar aos seus beneficiários meios imprescindíveis de manutenção, sendo o desemprego involuntário e os encargos de família alguns dos motivos elencados em rol taxativo da citada lei. **Gabarito:** Certo. **Justificativa:** A previdência assegura meios indispensáveis de manutenção por incapacidade, idade avançada, desemprego involuntário, encargos de família, reclusão ou morte.
 
 **Art. 11 · Lei 8.212**
 
-Art. 11. No âmbito federal, o orçamento da Seguridade Social é composto das seguintes receitas:
-  - I - receitas da União;
-  - II - receitas das contribuições sociais;
-  - III - receitas de outras fontes.
-  - Parágrafo único. Constituem contribuições sociais:
-  - a) as das empresas, incidentes sobre a remuneração paga ou creditada aos segurados a seu serviço;
-  - b) as dos empregadores domésticos;
-  - c) as dos trabalhadores, incidentes sobre o seu salário-de-contribuição;
-  - d) as das empresas, incidentes sobre faturamento e lucro;
-  - e) as incidentes sobre a receita de concursos de prognósticos.
-  - Dos Segurados
+**Art. 11.** No âmbito federal, o orçamento da Seguridade Social é composto das seguintes receitas:
+
+I - receitas da União;
+
+II - receitas das ==contribuições sociais==;
+
+III - receitas de outras fontes.
+
+Parágrafo único. Constituem ==contribuições sociais==:
+
+a) as das empresas, incidentes sobre a remuneração paga ou creditada aos segurados a seu serviço;
+
+b) as dos empregadores domésticos;
+
+c) as dos trabalhadores, incidentes sobre o seu salário-de-contribuição;
+
+d) as das empresas, incidentes sobre faturamento e lucro;
+
+e) as incidentes sobre a receita de concursos de prognósticos.
+
+Dos Segurados
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Acerca da seguridade social, julgue o item que se segue. As contribuições sociais dos trabalhadores domésticos estão excluídas das receitas do orçamento da seguridade social. **Gabarito:** Errado. **Justificativa:** As contribuições dos trabalhadores e dos empregadores domésticos integram as receitas do orçamento da seguridade, e não ficam excluídas.
 
 **Art. 27 · Lei 8.212**
 
-Art. 27. Constituem outras receitas da Seguridade Social:
-  - I - as multas, a atualização monetária e os juros moratórios;
-  - II - a remuneração recebida por serviços de arrecadação, fiscalização e cobrança prestados a terceiros;
-  - III - as receitas provenientes de prestação de outros serviços e de fornecimento ou arrendamento de bens;
-  - IV - as demais receitas patrimoniais, industriais e financeiras;
-  - V - as doações, legados, subvenções e outras receitas eventuais;
-  - VI - 50% (cinqüenta por cento) dos valores obtidos e aplicados na forma do parágrafo único do art. 243 da Constituição Federal;
-  - VII - 40% (quarenta por cento) do resultado dos leilões dos bens apreendidos pelo Departamento da Receita Federal;
-  - VIII - outras receitas previstas em legislação específica.
-  - Parágrafo único. O agente operador do Seguro Obrigatório para Proteção de Vítimas de Acidentes de Trânsito (SPVAT) poderá repassar à Seguridade Social percentual, a ser estabelecido em decreto do Presidente da República, de até 40% (quarenta por cento) do valor total do prêmio recolhido e destinado ao Sistema Único de Saúde (SUS), para custeio da assistência médico-hospitalar dos segurados vitimados em acidentes de trânsito. (Parágrafo único com redação dada pela Lei Complementar nº 207, de 16/5/2024)
+**Art. 27.** Constituem outras receitas da Seguridade Social:
+
+I - as multas, a atualização monetária e os juros moratórios;
+
+II - a remuneração recebida por serviços de arrecadação, fiscalização e cobrança prestados a terceiros;
+
+III - as receitas provenientes de prestação de outros serviços e de fornecimento ou arrendamento de bens;
+
+IV - as demais receitas patrimoniais, industriais e financeiras;
+
+V - as doações, legados, subvenções e outras receitas eventuais;
+
+VI - 50% (cinqüenta por cento) dos valores obtidos e aplicados na forma do parágrafo único do art. 243 da Constituição Federal;
+
+VII - 40% (quarenta por cento) do resultado dos leilões dos bens apreendidos pelo Departamento da Receita Federal;
+
+VIII - outras receitas previstas em legislação específica.
+
+Parágrafo único. O agente operador do Seguro Obrigatório para Proteção de Vítimas de Acidentes de Trânsito (SPVAT) poderá repassar à Seguridade Social percentual, a ser estabelecido em decreto do Presidente da República, de até 40% (quarenta por cento) do valor total do prêmio recolhido e destinado ao Sistema Único de Saúde (SUS), para custeio da assistência médico-hospitalar dos segurados vitimados em acidentes de trânsito. (Parágrafo único com redação dada pela Lei Complementar nº 207, de 16/5/2024)
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** No que se refere ao Regime Geral de Previdência Social (RGPS) e às receitas da seguridade social, julgue o item seguinte. De acordo com a legislação previdenciária, 40% do resultado dos leilões dos bens apreendidos pelo Departamento da Receita Federal constitui receita da seguridade social. **Gabarito:** Certo. **Justificativa:** Os leilões de bens apreendidos pela Receita Federal destinam 40% do resultado à seguridade social.
 
@@ -190,14 +255,22 @@ Art. 27. Constituem outras receitas da Seguridade Social:
 
 **Art. 59 · Lei 8.213**
 
-Art. 59. O auxílio-doença será devido ao segurado que, havendo cumprido, quando for o caso, o período de carência exigido nesta Lei, ficar incapacitado para o seu trabalho ou para a sua atividade habitual por mais de 15 (quinze) dias consecutivos.
-  - Parágrafo único. (Revogado pela Medida Provisória nº 871, de 18/1/2019, convertida na Lei nº 13.846, de 18/6/2019)
-  - § 1º Não será devido o auxílio-doença ao segurado que se filiar ao Regime Geral de Previdência Social já portador da doença ou da lesão invocada como causa para o benefício, exceto quando a incapacidade sobrevier por motivo de progressão ou agravamento da doença ou da lesão. (Parágrafo acrescido pela Medida Provisória nº 871, de 18/1/2019, convertida na Lei nº 13.846, de 18/6/2019)
-  - § 2º Não será devido o auxílio-doença para o segurado recluso em regime fechado. (Parágrafo acrescido pela Medida Provisória nº 871, de 18/1/2019, convertida na Lei nº 13.846, de 18/6/2019)
-  - § 3º O segurado em gozo de auxílio-doença na data do recolhimento à prisão terá o benefício suspenso. (Parágrafo acrescido pela Medida Provisória nº 871, de 18/1/2019, convertida na Lei nº 13.846, de 18/6/2019)
-  - § 4º A suspensão prevista no § 3º deste artigo será de até 60 (sessenta) dias, contados da data do recolhimento à prisão, cessado o benefício após o referido prazo. (Parágrafo acrescido pela Medida Provisória nº 871, de 18/1/2019, convertida na Lei nº 13.846, de 18/6/2019)
-  - § 5º Na hipótese de o segurado ser colocado em liberdade antes do prazo previsto no § 4º deste artigo, o benefício será restabelecido a partir da data da soltura. (Parágrafo acrescido pela Medida Provisória nº 871, de 18/1/2019, convertida na Lei nº 13.846, de 18/6/2019)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 59.** O auxílio-doença será devido ao segurado que, havendo cumprido, quando for o caso, o período de carência exigido nesta Lei, ficar incapacitado para o seu trabalho ou para a sua atividade habitual por mais de 15 (quinze) dias consecutivos.
+
+Parágrafo único. (Revogado pela Medida Provisória nº 871, de 18/1/2019, convertida na Lei nº 13.846, de 18/6/2019)
+
+§ 1º Não será devido o auxílio-doença ao segurado que se filiar ao Regime Geral de Previdência Social já portador da doença ou da lesão invocada como causa para o benefício, exceto quando a incapacidade sobrevier por motivo de progressão ou agravamento da doença ou da lesão. (Parágrafo acrescido pela Medida Provisória nº 871, de 18/1/2019, convertida na Lei nº 13.846, de 18/6/2019)
+
+§ 2º Não será devido o auxílio-doença para o segurado recluso em regime fechado. (Parágrafo acrescido pela Medida Provisória nº 871, de 18/1/2019, convertida na Lei nº 13.846, de 18/6/2019)
+
+§ 3º O segurado em gozo de auxílio-doença na data do recolhimento à prisão terá o benefício suspenso. (Parágrafo acrescido pela Medida Provisória nº 871, de 18/1/2019, convertida na Lei nº 13.846, de 18/6/2019)
+
+§ 4º A suspensão prevista no § 3º deste artigo será de até 60 (sessenta) dias, contados da data do recolhimento à prisão, cessado o benefício após o referido prazo. (Parágrafo acrescido pela Medida Provisória nº 871, de 18/1/2019, convertida na Lei nº 13.846, de 18/6/2019)
+
+§ 5º Na hipótese de o segurado ser colocado em liberdade antes do prazo previsto no § 4º deste artigo, o benefício será restabelecido a partir da data da soltura. (Parágrafo acrescido pela Medida Provisória nº 871, de 18/1/2019, convertida na Lei nº 13.846, de 18/6/2019)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Acerca da seguridade social, assinale a opção correta. a) Não será devido o auxílio-doença ao segurado que se filiar ao regime geral de previdência social, já portador da doença ou da lesão invocada como causa para o benefício, exceto quando a incapacidade sobrevier por motivo de progressão ou agravamento da doença ou da lesão. b) No âmbito federal, o orçamento da seguridade social é composto apenas por receitas da União e de outras fontes. c) O segurado facultativo é a pessoa que, não estando em nenhuma situação que a lei considera como segurado obrigatório, desejar contribuir, desde que seja maior de 18 anos e que exerça uma atividade remunerada. d) Tanto o segurado quanto seus dependentes são beneficiários diretos das prestações da seguridade social. e) O dependente do segurado não pode ter recursos próprios, pois tal situação prejudica a sua condição de dependente, para fins da segur **Gabarito:** A. **Justificativa:** Quem se filia já doente não recebe auxílio-doença, salvo se a incapacidade vier por progressão ou agravamento.
 
@@ -276,15 +349,24 @@ O RGPS é de caráter contributivo e filiação obrigatória, com critérios que
 
 **Art. 201 · CF**
 
-Art. 201. A previdência social será organizada sob a forma do Regime Geral de Previdência Social, de caráter contributivo e de filiação obrigatória, observados critérios que preservem o equilíbrio financeiro e atuarial, e atenderá, na forma da lei, a: (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - I - cobertura dos eventos de incapacidade temporária ou permanente para o trabalho e idade avançada; (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - II - proteção à maternidade, especialmente à gestante; (Redação dada pela Emenda Constitucional nº 20, de 1998)
-  - III - proteção ao trabalhador em situação de desemprego involuntário; (Redação dada pela Emenda Constitucional nº 20, de 1998)
-  - IV - salário-família e auxílio-reclusão para os dependentes dos segurados de baixa renda; (Redação dada pela Emenda Constitucional nº 20, de 1998)
-  - V - pensão por morte do segurado, homem ou mulher, ao cônjuge ou companheiro e dependentes, observado o disposto no § 2º. (Redação dada pela Emenda Constitucional nº 20, de 1998)
-  - § 1º É vedada a adoção de requisitos ou critérios diferenciados para concessão de benefícios, ressalvada, nos termos de lei complementar, a possibilidade de previsão de idade e tempo de contribuição distintos da regra geral para concessão de aposentadoria exclusivamente em favor dos segurados: (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - I - com deficiência, previamente submetidos a avaliação biopsicossocial realizada por equipe multiprofissional e interdisciplinar; (Incluído pela Emenda Constitucional nº 103, de 2019)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 201.** A previdência social será organizada sob a forma do Regime Geral de Previdência Social, de caráter contributivo e de filiação obrigatória, observados critérios que preservem o equilíbrio financeiro e atuarial, e atenderá, na forma da lei, a: (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+I - cobertura dos eventos de incapacidade temporária ou permanente para o trabalho e idade avançada; (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+II - proteção à maternidade, especialmente à gestante; (Redação dada pela Emenda Constitucional nº 20, de 1998)
+
+III - proteção ao trabalhador em situação de desemprego involuntário; (Redação dada pela Emenda Constitucional nº 20, de 1998)
+
+IV - salário-família e auxílio-reclusão para os dependentes dos segurados de baixa renda; (Redação dada pela Emenda Constitucional nº 20, de 1998)
+
+V - pensão por morte do segurado, homem ou mulher, ao cônjuge ou companheiro e dependentes, observado o disposto no § 2º. (Redação dada pela Emenda Constitucional nº 20, de 1998)
+
+§ 1º É vedada a adoção de requisitos ou critérios diferenciados para concessão de benefícios, ressalvada, nos termos de lei complementar, a possibilidade de previsão de idade e tempo de contribuição distintos da regra geral para concessão de ==aposentadoria== exclusivamente em favor dos segurados: (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+I - com deficiência, previamente submetidos a avaliação biopsicossocial realizada por equipe multiprofissional e interdisciplinar; (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** É permitido que lei complementar discipline a cobertura de benefícios não programados, inclusive os decorrentes de acidente do trabalho, devendo tal cobertura ser atendida concorrentemente pelo RGPS e pelo setor privado. **Gabarito:** Certo. **Justificativa:** Lei complementar pode disciplinar benefícios não programados, inclusive de acidente do trabalho, com cobertura concorrente entre o RGPS e o setor privado.
 
@@ -292,13 +374,20 @@ Art. 201. A previdência social será organizada sob a forma do Regime Geral de 
 
 **Art. 26 · Lei 8.213**
 
-Art. 26. Independe de carência a concessão das seguintes prestações:
-  - I - pensão por morte, salário-família e auxílio-acidente; (Inciso com redação dada pela Medida Provisória nº 871, de 18/1/2019, convertida na Lei nº 13.846, de 18/6/2019)
-  - II - auxílio-doença e aposentadoria por invalidez nos casos de acidente de qualquer natureza ou causa e de doença profissional ou do trabalho, bem como nos casos de segurado que, após filiar-se ao RGPS, for acometido de alguma das doenças e afecções especificadas em lista elaborada pelos Ministérios da Saúde e da Previdência Social, atualizada a cada 3 (três) anos, de acordo com os critérios de estigma, deformação, mutilação, deficiência ou outro fator que lhe confira especificidade e gravidade que mereçam tratamento particularizado; (Inciso com redação dada pela Lei nº 13.135, de 17/6/2015)
-  - III - os benefícios concedidos na forma do inciso I do art. 39, aos segurados especiais referidos no inciso VII do art. 11 desta Lei;
-  - IV - serviço social;
-  - V - reabilitação profissional.
-  - VI - salário-maternidade para as seguradas empregada, trabalhadora avulsa e empregada doméstica. (Inciso acrescido pela Lei nº 9.876, de 26/11/1999)
+**Art. 26.** Independe de ==carência== a concessão das seguintes prestações:
+
+I - pensão por morte, salário-família e ==auxílio-acidente==; (Inciso com redação dada pela Medida Provisória nº 871, de 18/1/2019, convertida na Lei nº 13.846, de 18/6/2019)
+
+II - auxílio-doença e ==aposentadoria== por invalidez nos casos de ==acidente== de qualquer natureza ou causa e de doença profissional ou do trabalho, bem como nos casos de segurado que, após filiar-se ao RGPS, for acometido de alguma das doenças e afecções especificadas em lista elaborada pelos Ministérios da Saúde e da Previdência Social, atualizada a cada 3 (três) anos, de acordo com os critérios de estigma, deformação, mutilação, deficiência ou outro fator que lhe confira especificidade e gravidade que mereçam tratamento particularizado; (Inciso com redação dada pela Lei nº 13.135, de 17/6/2015)
+
+III - os benefícios concedidos na forma do inciso I do art. 39, aos segurados especiais referidos no inciso VII do art. 11 desta Lei;
+
+IV - serviço social;
+
+V - reabilitação profissional.
+
+VI - salário-maternidade para as seguradas empregada, trabalhadora avulsa e empregada doméstica. (Inciso acrescido pela Lei nº 9.876, de 26/11/1999)
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** No que se refere aos benefícios decorrentes de acidentes de trabalho e ao perfil profissiográfico previdenciário, julgue o item a seguir. O auxílio-doença acidentário exige carência mínima. **Gabarito:** Errado. **Justificativa:** Em acidente ou doença do trabalho o auxílio-doença independe de carência, e não exige carência mínima.
 
@@ -306,18 +395,30 @@ Art. 26. Independe de carência a concessão das seguintes prestações:
 
 **Art. 15 · Lei 8.213**
 
-Art. 15. Mantém a qualidade de segurado, independentemente de contribuições:
-  - I - sem limite de prazo, quem está em gozo de benefício, exceto do auxílio-acidente; (Inciso com redação dada pela Lei nº 13.846, de 18/6/2019)
-  - II - até 12 (doze) meses após a cessação das contribuições, o segurado que deixar de exercer atividade remunerada abrangida pela Previdência Social ou estiver suspenso ou licenciado sem remuneração;
-  - III - até 12 (doze) meses após cessar a segregação, o segurado acometido de doença de segregação compulsória;
-  - IV - até 12 (doze) meses após o livramento, o segurado retido ou recluso;
-  - V - até 3 (três) meses após o licenciamento, o segurado incorporado às Forças Armadas para prestar serviço militar;
-  - VI - até 6 (seis) meses após a cessação das contribuições, o segurado facultativo.
-  - § 1º O prazo do inciso II será prorrogado para até 24 (vinte e quatro) meses se o segurado já tiver pago mais de 120 (cento e vinte) contribuições mensais sem interrupção que acarrete a perda da qualidade de segurado.
-  - § 2º Os prazos do inciso II ou do § 1° serão acrescidos de 12 (doze) meses para o segurado desempregado, desde que comprovada essa situação pelo registro no órgão próprio do Ministério do Trabalho e da Previdência Social.
-  - § 3º Durante os prazos deste artigo, o segurado conserva todos os seus direitos perante a Previdência Social.
-  - § 4º A perda da qualidade de segurado ocorrerá no dia seguinte ao do término do prazo fixado no Plano de Custeio da Seguridade Social para recolhimento da contribuição referente ao mês imediatamente posterior ao do final dos prazos fixados neste artigo e seus parágrafos.
-  - Dos Dependentes
+**Art. 15.** Mantém a ==qualidade de segurado==, independentemente de contribuições:
+
+I - sem limite de prazo, quem está em gozo de benefício, exceto do ==auxílio-acidente==; (Inciso com redação dada pela Lei nº 13.846, de 18/6/2019)
+
+II - até 12 (doze) meses após a cessação das contribuições, o segurado que deixar de exercer atividade remunerada abrangida pela Previdência Social ou estiver suspenso ou licenciado sem remuneração;
+
+III - até 12 (doze) meses após cessar a segregação, o segurado acometido de doença de segregação compulsória;
+
+IV - até 12 (doze) meses após o livramento, o segurado retido ou recluso;
+
+V - até 3 (três) meses após o licenciamento, o segurado incorporado às Forças Armadas para prestar serviço militar;
+
+VI - até 6 (seis) meses após a cessação das contribuições, o segurado facultativo.
+
+§ 1º O prazo do inciso II será prorrogado para até 24 (vinte e quatro) meses se o segurado já tiver pago mais de 120 (cento e vinte) contribuições mensais sem interrupção que acarrete a perda da ==qualidade de segurado==.
+
+§ 2º Os prazos do inciso II ou do § 1° serão acrescidos de 12 (doze) meses para o segurado desempregado, desde que comprovada essa situação pelo registro no órgão próprio do Ministério do Trabalho e da Previdência Social.
+
+§ 3º Durante os prazos deste artigo, o segurado conserva todos os seus direitos perante a Previdência Social.
+
+§ 4º A perda da ==qualidade de segurado== ocorrerá no dia seguinte ao do término do prazo fixado no Plano de Custeio da Seguridade Social para recolhimento da contribuição referente ao mês imediatamente posterior ao do final dos prazos fixados neste artigo e seus parágrafos.
+
+Dos Dependentes
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** No que se refere à legislação previdenciária, julgue o item que se segue. Mantém a qualidade de segurado do Regime Geral de Previdência Social, independentemente de contribuições e sem limite de prazo, aquele que esteja em gozo de benefício por incapacidade temporária ou de benefício de prestação continuada (BPC/LOAS). **Gabarito:** Errado. **Justificativa:** Mantém a qualidade sem limite de prazo quem está em gozo de benefício previdenciário, exceto auxílio-acidente; o BPC/LOAS é assistencial.
 
@@ -327,13 +428,20 @@ Art. 15. Mantém a qualidade de segurado, independentemente de contribuições:
 
 **Art. 86 · Lei 8.213**
 
-Art. 86. O auxílio-acidente será concedido, como indenização, ao segurado quando, após consolidação das lesões decorrentes de acidente de qualquer natureza, resultarem seqüelas que impliquem redução da capacidade para o trabalho que habitualmente exercia. (“Caput” do artigo com redação dada pela Lei n° 9.528, de 10/12/1997)
-  - § 1º O auxílio-acidente mensal corresponderá a cinquenta por cento do salário-de-benefício e será devido, observado o disposto no § 5º, até a véspera do início de qualquer aposentadoria ou até a data do óbito do segurado. (Parágrafo com redação dada pela Lei nº 9.528, de 10/12/1997)
-  - § 2º O auxílio-acidente será devido a partir do dia seguinte ao da cessação do auxílio-doença, independentemente de qualquer remuneração ou rendimento auferido pelo acidentado, vedada sua acumulação com qualquer aposentadoria. (Parágrafo com redação dada pela Lei nº 9.528, de 10/12/1997)
-  - § 3º O recebimento de salário ou concessão de outro benefício, exceto de aposentadoria, observado o disposto no § 5º, não prejudicará a continuidade do recebimento do auxílio-acidente. (Parágrafo com redação dada pela Lei nº 9.528, de 10/12/1997)
-  - § 4º A perda da audição, em qualquer grau, somente proporcionará a concessão do auxílio-acidente, quando, além do reconhecimento de causalidade entre o trabalho e a doença, resultar, comprovadamente, na redução ou perda da capacidade para o trabalho que habitualmente exercia. (Parágrafo restabelecido e com nova redação dada pela Lei nº 9.528, de 10/12/1997)
-  - § 5º (VETADO na Lei nº 9.528, de 10/12/1997)
-  - Do Abono de Permanência em Serviço
+**Art. 86.** O ==auxílio-acidente== será concedido, como indenização, ao segurado quando, após consolidação das lesões decorrentes de ==acidente== de qualquer natureza, resultarem seqüelas que impliquem redução da capacidade para o trabalho que habitualmente exercia. (“Caput” do artigo com redação dada pela Lei n° 9.528, de 10/12/1997)
+
+§ 1º O ==auxílio-acidente== mensal corresponderá a cinquenta por cento do salário-de-benefício e será devido, observado o disposto no § 5º, até a véspera do início de qualquer ==aposentadoria== ou até a data do óbito do segurado. (Parágrafo com redação dada pela Lei nº 9.528, de 10/12/1997)
+
+§ 2º O ==auxílio-acidente== será devido a partir do dia seguinte ao da cessação do auxílio-doença, independentemente de qualquer remuneração ou rendimento auferido pelo acidentado, vedada sua acumulação com qualquer ==aposentadoria==. (Parágrafo com redação dada pela Lei nº 9.528, de 10/12/1997)
+
+§ 3º O recebimento de salário ou concessão de outro benefício, exceto de ==aposentadoria==, observado o disposto no § 5º, não prejudicará a continuidade do recebimento do ==auxílio-acidente==. (Parágrafo com redação dada pela Lei nº 9.528, de 10/12/1997)
+
+§ 4º A perda da audição, em qualquer grau, somente proporcionará a concessão do ==auxílio-acidente==, quando, além do reconhecimento de causalidade entre o trabalho e a doença, resultar, comprovadamente, na redução ou perda da capacidade para o trabalho que habitualmente exercia. (Parágrafo restabelecido e com nova redação dada pela Lei nº 9.528, de 10/12/1997)
+
+§ 5º (VETADO na Lei nº 9.528, de 10/12/1997)
+
+Do Abono de Permanência em Serviço
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** O pagamento do auxílio-acidente cessará... - A) com a concessão da aposentadoria. - B) se o segurado retornar à função que ocupava quando da concessão do benefício. - C) após perícia anual obrigatória. - D) após o retorno ao trabalho em outra atividade para a qual o segurado teve de se adaptar. - E) com apresentação de laudo médico contrário. **Gabarito:** A. **Justificativa:** O auxílio-acidente vai até a véspera de qualquer aposentadoria ou o óbito, e não cessa com o retorno ao trabalho ou laudo posterior.
 
@@ -341,15 +449,24 @@ Art. 86. O auxílio-acidente será concedido, como indenização, ao segurado qu
 
 **Art. 11 · Lei 8.213**
 
-Art. 11. São segurados obrigatórios da Previdência Social as seguintes pessoas físicas: (“Caput” do artigo com redação dada pela Lei n° 8.647, de 13/4/1993)
-  - I - como empregado: (“Caput” do inciso com redação dada pela Lei n° 8.647, de 13/4/1993)
-  - a) aquele que presta serviço de natureza urbana ou rural à empresa, em caráter não eventual, sob sua subordinação e mediante remuneração, inclusive como diretor empregado;
-  - b) aquele que, contratado por empresa de trabalho temporário, definida em legislação específica, presta serviço para atender a necessidade transitória de substituição de pessoal regular e permanente ou a acréscimo extraordinário de serviços de outras empresas;
-  - c) o brasileiro ou o estrangeiro domiciliado e contratado no Brasil para trabalhar como empregado em sucursal ou agência de empresa nacional no exterior;
-  - d) aquele que presta serviço no Brasil a missão diplomática ou a repartição consular de carreira estrangeira e a órgãos a elas subordinados, ou a membros dessas missões e repartições, excluídos o não-brasileiro sem residência permanente no Brasil e o brasileiro amparado pela legislação previdenciária do país da respectiva missão diplomática ou repartição consular;
-  - e) o brasileiro civil que trabalha para a União, no exterior, em organismos oficiais brasileiros eu internacionais dos quais o Brasil seja membro efetivo, ainda que lá domiciliado e contratado, salvo se segurado na forma da legislação vigente do país do domicílio;
-  - f) o brasileiro ou estrangeiro domiciliado e contratado no Brasil para trabalhar como empregado em empresa domiciliada no exterior, cuja maioria do capital votante pertença a empresa brasileira de capital nacional;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 11.** São segurados obrigatórios da Previdência Social as seguintes pessoas físicas: (“Caput” do artigo com redação dada pela Lei n° 8.647, de 13/4/1993)
+
+I - como empregado: (“Caput” do inciso com redação dada pela Lei n° 8.647, de 13/4/1993)
+
+a) aquele que presta serviço de natureza urbana ou rural à empresa, em caráter não eventual, sob sua subordinação e mediante remuneração, inclusive como diretor empregado;
+
+b) aquele que, contratado por empresa de trabalho temporário, definida em legislação específica, presta serviço para atender a necessidade transitória de substituição de pessoal regular e permanente ou a acréscimo extraordinário de serviços de outras empresas;
+
+c) o brasileiro ou o estrangeiro domiciliado e contratado no Brasil para trabalhar como empregado em sucursal ou agência de empresa nacional no exterior;
+
+d) aquele que presta serviço no Brasil a missão diplomática ou a repartição consular de carreira estrangeira e a órgãos a elas subordinados, ou a membros dessas missões e repartições, excluídos o não-brasileiro sem residência permanente no Brasil e o brasileiro amparado pela legislação previdenciária do país da respectiva missão diplomática ou repartição consular;
+
+e) o brasileiro civil que trabalha para a União, no exterior, em organismos oficiais brasileiros eu internacionais dos quais o Brasil seja membro efetivo, ainda que lá domiciliado e contratado, salvo se segurado na forma da legislação vigente do país do domicílio;
+
+f) o brasileiro ou estrangeiro domiciliado e contratado no Brasil para trabalhar como empregado em empresa domiciliada no exterior, cuja maioria do capital votante pertença a empresa brasileira de capital nacional;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Em relação aos segurados do RGPS, julgue os itens a seguir. I Um padre da Igreja Católica é obrigatoriamente filiado ao RGPS na condição de segurado contribuinte individual. II Um sargento da ativa da Polícia Militar do estado de Minas Gerais pode filiar-se ao RGPS na condição de segurado facultativo. III Um vereador que não seja vinculado a regime próprio de previdência social é obrigatoriamente filiado ao RGPS na condição de segurado empregado. Assinale a opção correta. - A) Apenas o item II está certo. - B) Apenas o item III está certo. - C) Apenas os itens I e II estão certos. - D) Apenas os itens I e III estão certos. - E) Todos os itens estão certos. **Gabarito:** D. **Justificativa:** O ministro de confissão religiosa é contribuinte individual (I) e o vereador sem RPPS é segurado empregado (III); o militar da ativa tem regime próprio e não pode ser facultativo no RGPS (II).
 
@@ -359,28 +476,50 @@ Art. 11. São segurados obrigatórios da Previdência Social as seguintes pessoa
 
 **Art. 18 · Lei 8.213**
 
-Art. 18. O Regime Geral de Previdência Social compreende as seguintes prestações devidas inclusive em razão de eventos decorrentes de acidente do trabalho, expressas em benefícios e serviços:
-  - I - quanto ao segurado:
-  - a) aposentadoria por invalidez;
-  - b) aposentadoria por idade;
-  - c) aposentadoria por tempo de contribuição; (Alínea com redação dada pela Lei Complementar nº 123, de 14/12/2006)
-  - d) aposentadoria especial;
-  - e) auxílio-doença;
-  - f) salário-família;
-  - g) salário-maternidade;
-  - h) auxílio-acidente;
-  - i) (Revogada pela Lei n° 8.870, de 15/4/1994)
-  - II - quanto ao dependente:
-  - a) pensão por morte;
-  - b) auxílio-reclusão;
-  - III - quanto ao segurado e dependente:
-  - a) (Revogada pela Lei n° 9.032, de 28/4/1995)
-  - b) serviço social;
-  - c) reabilitação profissional.
-  - § 1º Somente poderão beneficiar-se do auxílio-acidente os segurados incluídos nos incisos I, II, VI e VII do art. 11 desta Lei. (Parágrafo com redação dada pela Lei Complementar nº 150, de 1/6/2015)
-  - § 2º O aposentado pelo Regime Geral de Previdência Social - RGPS que permanecer em atividade sujeita a este Regime, ou a ele retornar, não fará jus a prestação alguma da Previdência Social em decorrência do exercício dessa atividade, exceto ao salário-família e à reabilitação profissional, quando empregado. (Parágrafo com redação dada pela Lei n° 9.528, de 10/12/1997)
-  - § 2º-A. (VETADO na Lei nº 13.183, de 4/11/2015)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 18.** O Regime Geral de Previdência Social compreende as seguintes prestações devidas inclusive em razão de eventos decorrentes de ==acidente== do trabalho, expressas em benefícios e serviços:
+
+I - quanto ao segurado:
+
+a) ==aposentadoria== por invalidez;
+
+b) ==aposentadoria== por idade;
+
+c) ==aposentadoria== por tempo de contribuição; (Alínea com redação dada pela Lei Complementar nº 123, de 14/12/2006)
+
+d) ==aposentadoria== especial;
+
+e) auxílio-doença;
+
+f) salário-família;
+
+g) salário-maternidade;
+
+h) ==auxílio-acidente==;
+
+i) (Revogada pela Lei n° 8.870, de 15/4/1994)
+
+II - quanto ao dependente:
+
+a) pensão por morte;
+
+b) auxílio-reclusão;
+
+III - quanto ao segurado e dependente:
+
+a) (Revogada pela Lei n° 9.032, de 28/4/1995)
+
+b) serviço social;
+
+c) reabilitação profissional.
+
+§ 1º Somente poderão beneficiar-se do ==auxílio-acidente== os segurados incluídos nos incisos I, II, VI e VII do art. 11 desta Lei. (Parágrafo com redação dada pela Lei Complementar nº 150, de 1/6/2015)
+
+§ 2º O aposentado pelo Regime Geral de Previdência Social - RGPS que permanecer em atividade sujeita a este Regime, ou a ele retornar, não fará jus a prestação alguma da Previdência Social em decorrência do exercício dessa atividade, exceto ao salário-família e à reabilitação profissional, quando empregado. (Parágrafo com redação dada pela Lei n° 9.528, de 10/12/1997)
+
+§ 2º-A. (VETADO na Lei nº 13.183, de 4/11/2015)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** No que se refere ao Regime Geral de Previdência Social (RGPS) e às receitas da seguridade social, julgue o item seguinte. O segurado contribuinte individual não faz jus ao auxílio-acidente. **Gabarito:** Certo. **Justificativa:** O contribuinte individual não está entre os que recebem auxílio-acidente: só empregado, doméstico, avulso e especial.
 
@@ -390,21 +529,36 @@ Art. 18. O Regime Geral de Previdência Social compreende as seguintes prestaç�
 
 **Art. 21 · Lei 8.213**
 
-Art. 21. Equiparam-se também ao acidente do trabalho, para efeitos desta Lei:
-  - I - o acidente ligado ao trabalho que, embora não tenha sido a causa única, haja contribuído diretamente para a morte do segurado, para redução ou perda da sua capacidade para o trabalho, ou produzido lesão que exija atenção médica para a sua recuperação;
-  - II - o acidente sofrido pelo segurado no local e no horário do trabalho, em consequência de:
-  - a) ato de agressão, sabotagem ou terrorismo praticado por terceiro ou companheiro de trabalho;
-  - b) ofensa física intencional, inclusive de terceiro, por motivo de disputa relacionada ao trabalho;
-  - c) ato de imprudência, de negligência ou de imperícia de terceiro ou de companheiro de trabalho;
-  - d) ato de pessoa privada do uso da razão;
-  - e) desabamento, inundação, incêndio e outros casos fortuitos ou decorrentes de força maior;
-  - III - a doença proveniente de contaminação acidental do empregado no exercício de sua atividade;
-  - IV - o acidente sofrido pelo segurado ainda que fora do local e horário de trabalho:
-  - a) na execução de ordem ou na realização de serviço sob a autoridade da empresa;
-  - b) na prestação espontânea de qualquer serviço à empresa para lhe evitar prejuízo ou proporcionar proveito;
-  - c) em viagem a serviço da empresa, inclusive para estudo quando financiada por esta dentro de seus planos para melhor capacitação da mão-de-obra, independentemente do meio de locomoção utilizado, inclusive veículo de propriedade do segurado;
-  - d) no percurso da residência para o local de trabalho ou deste para aquela, qualquer que seja o meio de locomoção, inclusive veículo de propriedade do segurado.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 21.** Equiparam-se também ao ==acidente== do trabalho, para efeitos desta Lei:
+
+I - o ==acidente== ligado ao trabalho que, embora não tenha sido a causa única, haja contribuído diretamente para a morte do segurado, para redução ou perda da sua capacidade para o trabalho, ou produzido lesão que exija atenção médica para a sua recuperação;
+
+II - o ==acidente== sofrido pelo segurado no local e no horário do trabalho, em consequência de:
+
+a) ato de agressão, sabotagem ou terrorismo praticado por terceiro ou companheiro de trabalho;
+
+b) ofensa física intencional, inclusive de terceiro, por motivo de disputa relacionada ao trabalho;
+
+c) ato de imprudência, de negligência ou de imperícia de terceiro ou de companheiro de trabalho;
+
+d) ato de pessoa privada do uso da razão;
+
+e) desabamento, inundação, incêndio e outros casos fortuitos ou decorrentes de força maior;
+
+III - a doença proveniente de contaminação acidental do empregado no exercício de sua atividade;
+
+IV - o ==acidente== sofrido pelo segurado ainda que fora do local e horário de trabalho:
+
+a) na execução de ordem ou na realização de serviço sob a autoridade da empresa;
+
+b) na prestação espontânea de qualquer serviço à empresa para lhe evitar prejuízo ou proporcionar proveito;
+
+c) em viagem a serviço da empresa, inclusive para estudo quando financiada por esta dentro de seus planos para melhor capacitação da mão-de-obra, independentemente do meio de locomoção utilizado, inclusive veículo de propriedade do segurado;
+
+d) no percurso da residência para o local de trabalho ou deste para aquela, qualquer que seja o meio de locomoção, inclusive veículo de propriedade do segurado.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A lesão sofrida pelo trabalhador em decorrência de um incêndio em um tanque de combustível ocasionado por um raio não é considerada acidente de trabalho. **Gabarito:** Errado. **Justificativa:** Caso fortuito ou força maior, como incêndio por raio, equipara-se a acidente do trabalho; negá-lo (não é considerada) é erro.
 
@@ -412,12 +566,18 @@ Art. 21. Equiparam-se também ao acidente do trabalho, para efeitos desta Lei:
 
 **Art. 40 · CF**
 
-Art. 40. O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial. (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - § 1º O servidor abrangido por regime próprio de previdência social será aposentado: (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - I - por incapacidade permanente para o trabalho, no cargo em que estiver investido, quando insuscetível de readaptação, hipótese em que será obrigatória a realização de avaliações periódicas para verificação da continuidade das condições que ensejaram a concessão da aposentadoria, na forma de lei do respectivo ente federativo; (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - II - compulsoriamente, com proventos proporcionais ao tempo de contribuição, aos 70 (setenta) anos de idade, ou aos 75 (setenta e cinco) anos de idade, na forma de lei complementar; (Redação dada pela Emenda Constitucional nº 88, de 2015) (Vide Lei Complementar nº 152, de 2015)
-  - III - no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e aos 65 (sessenta e cinco) anos de idade, se homem, e, no âmbito dos Estados, do Distrito Federal e dos Municípios, na idade mínima estabelecida mediante emenda às respectivas Constituições e Leis Orgânicas, observados o tempo de contribuição e os demais requisitos estabelecidos em lei complementar do respectivo ente federativo. (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 40.** O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+§ 1º O servidor abrangido por regime próprio de previdência social será aposentado: (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+I - por incapacidade permanente para o trabalho, no cargo em que estiver investido, quando insuscetível de readaptação, hipótese em que será obrigatória a realização de avaliações periódicas para verificação da continuidade das condições que ensejaram a concessão da ==aposentadoria==, na forma de lei do respectivo ente federativo; (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+II - compulsoriamente, com proventos proporcionais ao tempo de contribuição, aos 70 (setenta) anos de idade, ou aos 75 (setenta e cinco) anos de idade, na forma de lei complementar; (Redação dada pela Emenda Constitucional nº 88, de 2015) (Vide Lei Complementar nº 152, de 2015)
+
+III - no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e aos 65 (sessenta e cinco) anos de idade, se homem, e, no âmbito dos Estados, do Distrito Federal e dos Municípios, na idade mínima estabelecida mediante emenda às respectivas Constituições e Leis Orgânicas, observados o tempo de contribuição e os demais requisitos estabelecidos em lei complementar do respectivo ente federativo. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item a seguir, referentes à conduta pericial em medicina do trabalho e previdenciária. Suponha que uma servidora pública submetida a tireoidectomia total devido a neoplasia maligna da glândula tireoide tenha ficado afastada de suas atividades laborais por 90 dias. Nessa situação hipotética, o tipo de intervenção cirúrgica a que a servidora foi submetida e o tempo de afastamento do serviço justificam a concessão de aposentadoria por invalidez com proventos integrais. **Gabarito:** Errado. **Justificativa:** A aposentadoria por incapacidade permanente exige incapacidade insuscetível de readaptação comprovada em perícia; a cirurgia e o tempo de afastamento não bastam.
 
@@ -492,12 +652,18 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter contributivo e s
 
 **Art. 40 · CF**
 
-Art. 40. O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial. (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - § 1º O servidor abrangido por regime próprio de previdência social será aposentado: (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - I - por incapacidade permanente para o trabalho, no cargo em que estiver investido, quando insuscetível de readaptação, hipótese em que será obrigatória a realização de avaliações periódicas para verificação da continuidade das condições que ensejaram a concessão da aposentadoria, na forma de lei do respectivo ente federativo; (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - II - compulsoriamente, com proventos proporcionais ao tempo de contribuição, aos 70 (setenta) anos de idade, ou aos 75 (setenta e cinco) anos de idade, na forma de lei complementar; (Redação dada pela Emenda Constitucional nº 88, de 2015) (Vide Lei Complementar nº 152, de 2015)
-  - III - no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e aos 65 (sessenta e cinco) anos de idade, se homem, e, no âmbito dos Estados, do Distrito Federal e dos Municípios, na idade mínima estabelecida mediante emenda às respectivas Constituições e Leis Orgânicas, observados o tempo de contribuição e os demais requisitos estabelecidos em lei complementar do respectivo ente federativo. (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 40.** O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o ==equilíbrio financeiro e atuarial==. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+§ 1º O servidor abrangido por regime próprio de previdência social será aposentado: (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+I - por incapacidade permanente para o trabalho, no cargo em que estiver investido, quando insuscetível de readaptação, hipótese em que será obrigatória a realização de avaliações periódicas para verificação da continuidade das condições que ensejaram a concessão da ==aposentadoria==, na forma de lei do respectivo ente federativo; (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+II - compulsoriamente, com proventos proporcionais ao tempo de contribuição, aos 70 (setenta) anos de idade, ou aos 75 (setenta e cinco) anos de idade, na forma de lei complementar; (Redação dada pela Emenda Constitucional nº 88, de 2015) (Vide Lei Complementar nº 152, de 2015)
+
+III - no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e aos 65 (sessenta e cinco) anos de idade, se homem, e, no âmbito dos Estados, do Distrito Federal e dos Municípios, na idade mínima estabelecida mediante emenda às respectivas Constituições e Leis Orgânicas, observados o tempo de contribuição e os demais requisitos estabelecidos em lei complementar do respectivo ente federativo. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Ao servidor abrangido por RPPS é assegurado o reajustamento dos benefícios para preservar-lhes, em caráter permanente, o valor real. **Gabarito:** Certo. **Justificativa:** É assegurado o reajustamento dos benefícios para preservar o valor real, conforme critérios definidos em lei.
 
@@ -507,12 +673,18 @@ Art. 40. O regime próprio de previdência social dos servidores titulares de ca
 
 **Art. 1 · Lei 9.717**
 
-Art. 1º Os regimes próprios de previdência social dos servidores públicos da União, dos Estados, do Distrito Federal e dos Municípios, dos militares dos Estados e do Distrito Federal deverão ser organizados, baseados em normas gerais de contabilidade e atuária, de modo a garantir o seu equilíbrio financeiro e atuarial, observados os seguintes critérios:
-  - I - realização de avaliação atuarial inicial e em cada balanço utilizando-se parâmetros gerais, para a organização e revisão do plano de custeio e benefícios; (Inciso com redação dada pela Medida Provisória nº 2.187-13, de 24/8/2001)
-  - II - financiamento mediante recursos provenientes da União, dos Estados, do Distrito Federal e dos Municípios e das contribuições do pessoal civil e militar, ativo, inativo e dos pensionistas, para os seus respectivos regimes;
-  - III - as contribuições e os recursos vinculados ao Fundo Previdenciário da União, dos Estados, do Distrito Federal e dos Municípios e as contribuições do pessoal civil e militar, ativo, inativo, e dos pensionistas, somente poderão ser utilizadas para pagamento de benefícios previdenciários dos respectivos regimes, ressalvadas as despesas administrativas estabelecidas no art. 6º, inciso VIII, desta Lei, observado os limites de gastos estabelecidos em parâmetros gerais; (Inciso com redação dada pela Medida Provisória nº 2.187-13, de 24/8/2001)
-  - IV - cobertura de um número mínimo de segurados, de modo que os regimes possam garantir diretamente a totalidade dos riscos cobertos no plano de benefícios, preservando o equilíbrio atuarial sem necessidade de resseguro, conforme parâmetros gerais;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 1º** Os regimes próprios de previdência social dos servidores públicos da União, dos Estados, do Distrito Federal e dos Municípios, dos militares dos Estados e do Distrito Federal deverão ser organizados, baseados em normas gerais de contabilidade e atuária, de modo a garantir o seu ==equilíbrio financeiro e atuarial==, observados os seguintes critérios:
+
+I - realização de avaliação atuarial inicial e em cada balanço utilizando-se parâmetros gerais, para a organização e revisão do plano de custeio e benefícios; (Inciso com redação dada pela Medida Provisória nº 2.187-13, de 24/8/2001)
+
+II - financiamento mediante recursos provenientes da União, dos Estados, do Distrito Federal e dos Municípios e das contribuições do pessoal civil e militar, ativo, inativo e dos pensionistas, para os seus respectivos regimes;
+
+III - as contribuições e os recursos vinculados ao Fundo Previdenciário da União, dos Estados, do Distrito Federal e dos Municípios e as contribuições do pessoal civil e militar, ativo, inativo, e dos pensionistas, somente poderão ser utilizadas para pagamento de benefícios previdenciários dos respectivos regimes, ressalvadas as despesas administrativas estabelecidas no art. 6º, inciso VIII, desta Lei, observado os limites de gastos estabelecidos em parâmetros gerais; (Inciso com redação dada pela Medida Provisória nº 2.187-13, de 24/8/2001)
+
+IV - cobertura de um número mínimo de segurados, de modo que os regimes possam garantir diretamente a totalidade dos riscos cobertos no plano de benefícios, preservando o equilíbrio atuarial sem necessidade de resseguro, conforme parâmetros gerais;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Todos os RPPS instituídos pelas unidades federativas do Brasil podem definir as pessoas físicas que serão por eles seguradas. **Gabarito:** Errado. **Justificativa:** O regime próprio cobre exclusivamente servidores efetivos e militares, definidos em norma geral; o ente não pode definir livremente os segurados.
 
@@ -520,13 +692,20 @@ Art. 1º Os regimes próprios de previdência social dos servidores públicos da
 
 **Art. 149 · CF**
 
-Art. 149. Compete exclusivamente à União instituir contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas, observado o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às contribuições a que alude o dispositivo.
-  - § 1º A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões.
-  - § 1º-A. Quando houver déficit atuarial, a contribuição ordinária dos aposentados e pensionistas poderá incidir sobre o valor dos proventos de aposentadoria e de pensões que supere o salário-mínimo.
-  - § 1º-B. Demonstrada a insuficiência da medida prevista no § 1º-A para equacionar o déficit atuarial, é facultada a instituição de contribuição extraordinária, no âmbito da União, dos servidores públicos ativos, dos aposentados e dos pensionistas.
-  - § 1º-C. A contribuição extraordinária de que trata o § 1º-B deverá ser instituída simultaneamente com outras medidas para equacionamento do deficit e vigorará por período determinado, contado da data de sua instituição. (Incluído pela Emenda Constitucional nº 103, de 2019) (Vigência)
-  - § 2º As contribuições sociais e de intervenção no domínio econômico de que trata o caput deste artigo: (Incluído pela Emenda Constitucional nº 33, de 2001)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 149.** Compete exclusivamente à União instituir contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas, observado o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às contribuições a que alude o dispositivo.
+
+§ 1º A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de ==aposentadoria== e de pensões.
+
+§ 1º-A. Quando houver ==déficit atuarial==, a contribuição ordinária dos aposentados e pensionistas poderá incidir sobre o valor dos proventos de ==aposentadoria== e de pensões que supere o salário-mínimo.
+
+§ 1º-B. Demonstrada a insuficiência da medida prevista no § 1º-A para equacionar o ==déficit atuarial==, é facultada a instituição de contribuição extraordinária, no âmbito da União, dos servidores públicos ativos, dos aposentados e dos pensionistas.
+
+§ 1º-C. A contribuição extraordinária de que trata o § 1º-B deverá ser instituída simultaneamente com outras medidas para equacionamento do deficit e vigorará por período determinado, contado da data de sua instituição. (Incluído pela Emenda Constitucional nº 103, de 2019) (Vigência)
+
+§ 2º As contribuições sociais e de intervenção no domínio econômico de que trata o caput deste artigo: (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A EC n.º 103/2019 permitiu a instituição de contribuição extraordinária apenas para servidores ativos, sendo essa contribuição destinada exclusivamente a recompor déficit atuarial do RPPS. **Gabarito:** Errado. **Justificativa:** A contribuição extraordinária para equacionar déficit atinge também aposentados e pensionistas, e não apenas servidores ativos.
 
@@ -536,9 +715,12 @@ Art. 149. Compete exclusivamente à União instituir contribuições sociais, de
 
 **Art. 12 · Lei 8.213**
 
-Art. 12. O servidor civil ocupante de cargo efetivo ou o militar da União, dos Estados, do Distrito Federal ou dos Municípios, bem como o das respectivas autarquias e fundações, são excluídos do Regime Geral de Previdência Social consubstanciado nesta Lei, desde que amparados por regime próprio de previdência social. (“Caput” do artigo com redação dada pela Lei nº 9.876, de 26/11/1999)
-  - § 1º Caso o servidor ou o militar venham a exercer, concomitantemente, uma ou mais atividades abrangidas pelo Regime Geral de Previdência Social, tornar-se-ão segurados obrigatórios em relação a essas atividades. (Parágrafo único transformado em § 1º e com nova redação dada pela Lei nº 9.876, de 26/11/1999)
-  - § 2º Caso o servidor ou o militar, amparados por regime próprio de previdência social, sejam requisitados para outro órgão ou entidade cujo regime previdenciário não permita a filiação, nessa condição, permanecerão vinculados ao regime de origem, obedecidas as regras que cada ente estabeleça acerca de sua contribuição. (Parágrafo acrescido pela Lei nº 9.876, de 26/11/1999)
+**Art. 12.** O servidor civil ocupante de cargo efetivo ou o militar da União, dos Estados, do Distrito Federal ou dos Municípios, bem como o das respectivas autarquias e fundações, são excluídos do Regime Geral de Previdência Social consubstanciado nesta Lei, desde que amparados por regime próprio de previdência social. (“Caput” do artigo com redação dada pela Lei nº 9.876, de 26/11/1999)
+
+§ 1º Caso o servidor ou o militar venham a exercer, concomitantemente, uma ou mais atividades abrangidas pelo Regime Geral de Previdência Social, tornar-se-ão segurados obrigatórios em relação a essas atividades. (Parágrafo único transformado em § 1º e com nova redação dada pela Lei nº 9.876, de 26/11/1999)
+
+§ 2º Caso o servidor ou o militar, amparados por regime próprio de previdência social, sejam requisitados para outro órgão ou entidade cujo regime previdenciário não permita a filiação, nessa condição, permanecerão vinculados ao regime de origem, obedecidas as regras que cada ente estabeleça acerca de sua contribuição. (Parágrafo acrescido pela Lei nº 9.876, de 26/11/1999)
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Servidor público efetivo vinculado ao RPPS pode optar por permanecer no regime geral de previdência social (RGPS), desde que manifeste vontade expressa e que haja previsão em lei estadual específica. **Gabarito:** Errado. **Justificativa:** A filiação do servidor efetivo ao regime próprio é obrigatória; não há como optar pelo regime geral.
 
@@ -548,57 +730,93 @@ Art. 12. O servidor civil ocupante de cargo efetivo ou o militar da União, dos 
 
 **Art. 16 · Lei 8.213**
 
-Art. 16. São beneficiários do Regime Geral de Previdência Social, na condição de dependentes do segurado:
-  - I - o cônjuge, a companheira, o companheiro e o filho não emancipado, de qualquer condição, menor de 21 (vinte e um) anos ou inválido ou que tenha deficiência intelectual ou mental ou deficiência grave; (Inciso com redação dada pela Lei nº 13.146, de 6/7/2015, publicada no DOU de 7/7/2015, em vigor 180 dias após sua publicação)
-  - II - os pais;
-  - III - o irmão não emancipado, de qualquer condição, menor de 21 (vinte e um) anos ou inválido ou que tenha deficiência intelectual ou mental ou deficiência grave; (Inciso com redação dada pela Lei nº 13.146, de 6/7/2015, publicada no DOU de 7/7/2015, em vigor 180 dias após sua publicação)
-  - IV - (Revogado pela Lei n° 9.032, de 28/4/1995)
-  - V - (VETADO na Lei nº 13.183, de 4/11/2015)
-  - VI - (VETADO na Lei nº 13.183, de 4/11/2015)
-  - VII - (VETADO na Lei nº 13.183, de 4/11/2015)
-  - § 1º A existência de dependente de qualquer das classes deste artigo exclui do direito às prestações os das classes seguintes.
-  - § 2º O enteado, o menor sob tutela e o menor sob guarda judicial equiparam-se a filho, mediante declaração do segurado e desde que não possuam condições suficientes para o próprio sustento e educação. (Parágrafo com redação dada pela Lei nº 15.108, de 13/3/2025) (Vide ADIs nºs 4.878/2012 e 5.083/2014)
-  - § 3º Considera-se companheira ou companheiro a pessoa que, sem ser casada, mantém união estável com o segurado ou com a segurada, de acordo com o § 3° do art. 226 da Constituição Federal.
-  - § 4º A dependência econômica das pessoas indicadas no inciso I é presumida e a das demais deve ser comprovada.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 16.** São beneficiários do Regime Geral de Previdência Social, na condição de dependentes do segurado:
+
+I - o cônjuge, a companheira, o companheiro e o filho não emancipado, de qualquer condição, menor de 21 (vinte e um) anos ou inválido ou que tenha deficiência intelectual ou mental ou deficiência grave; (Inciso com redação dada pela Lei nº 13.146, de 6/7/2015, publicada no DOU de 7/7/2015, em vigor 180 dias após sua publicação)
+
+II - os pais;
+
+III - o irmão não emancipado, de qualquer condição, menor de 21 (vinte e um) anos ou inválido ou que tenha deficiência intelectual ou mental ou deficiência grave; (Inciso com redação dada pela Lei nº 13.146, de 6/7/2015, publicada no DOU de 7/7/2015, em vigor 180 dias após sua publicação)
+
+IV - (Revogado pela Lei n° 9.032, de 28/4/1995)
+
+V - (VETADO na Lei nº 13.183, de 4/11/2015)
+
+VI - (VETADO na Lei nº 13.183, de 4/11/2015)
+
+VII - (VETADO na Lei nº 13.183, de 4/11/2015)
+
+§ 1º A existência de dependente de qualquer das classes deste artigo exclui do direito às prestações os das classes seguintes.
+
+§ 2º O enteado, o menor sob tutela e o menor sob guarda judicial equiparam-se a filho, mediante declaração do segurado e desde que não possuam condições suficientes para o próprio sustento e educação. (Parágrafo com redação dada pela Lei nº 15.108, de 13/3/2025) (Vide ADIs nºs 4.878/2012 e 5.083/2014)
+
+§ 3º Considera-se companheira ou companheiro a pessoa que, sem ser casada, mantém união estável com o segurado ou com a segurada, de acordo com o § 3° do art. 226 da Constituição Federal.
+
+§ 4º A dependência econômica das pessoas indicadas no inciso I é presumida e a das demais deve ser comprovada.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — AprovaLegis / 2026:** Conforme entendimento sumulado do STJ, a pensão por morte de servidor público federal pode ser concedida ao filho inválido de qualquer idade, ainda que a invalidez seja posterior ao óbito do instituidor, desde que comprovada a dependência econômica do beneficiário à época do falecimento. **Gabarito:** Errado. **Justificativa:** O filho inválido deve sê-lo à época do óbito; invalidez posterior não gera pensão, e a Súmula 340 do STJ aplica a lei da data da morte.
 
 **Art. 71 · CF**
 
-Art. 71. O controle externo, a cargo do Congresso Nacional, será exercido com o auxílio do Tribunal de Contas da União, ao qual compete:
-  - I - apreciar as contas prestadas anualmente pelo Presidente da República, mediante parecer prévio que deverá ser elaborado em sessenta dias a contar de seu recebimento;
-  - II - julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos da administração direta e indireta, incluídas as fundações e sociedades instituídas e mantidas pelo Poder Público federal, e as contas daqueles que derem causa a perda, extravio ou outra irregularidade de que resulte prejuízo ao erário público;
-  - III - apreciar, para fins de registro, a legalidade dos atos de admissão de pessoal, a qualquer título, na administração direta e indireta, incluídas as fundações instituídas e mantidas pelo Poder Público, excetuadas as nomeações para cargo de provimento em comissão, bem como a das concessões de aposentadorias, reformas e pensões, ressalvadas as melhorias posteriores que não alterem o fundamento legal do ato concessório;
-  - IV - realizar, por iniciativa própria, da Câmara dos Deputados, do Senado Federal, de Comissão técnica ou de inquérito, inspeções e auditorias de natureza contábil, financeira, orçamentária, operacional e patrimonial, nas unidades administrativas dos Poderes Legislativo, Executivo e Judiciário, e demais entidades referidas no inciso II;
-  - V - fiscalizar as contas nacionais das empresas supranacionais de cujo capital social a União participe, de forma direta ou indireta, nos termos do tratado constitutivo;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 71.** O controle externo, a cargo do Congresso Nacional, será exercido com o auxílio do Tribunal de Contas da União, ao qual compete:
+
+I - apreciar as contas prestadas anualmente pelo Presidente da República, mediante parecer prévio que deverá ser elaborado em sessenta dias a contar de seu recebimento;
+
+II - julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos da administração direta e indireta, incluídas as fundações e sociedades instituídas e mantidas pelo Poder Público federal, e as contas daqueles que derem causa a perda, extravio ou outra irregularidade de que resulte prejuízo ao erário público;
+
+III - apreciar, para fins de registro, a legalidade dos atos de admissão de pessoal, a qualquer título, na administração direta e indireta, incluídas as fundações instituídas e mantidas pelo Poder Público, excetuadas as nomeações para cargo de provimento em comissão, bem como a das concessões de aposentadorias, reformas e pensões, ressalvadas as melhorias posteriores que não alterem o fundamento legal do ato concessório;
+
+IV - realizar, por iniciativa própria, da Câmara dos Deputados, do Senado Federal, de Comissão técnica ou de inquérito, inspeções e auditorias de natureza contábil, financeira, orçamentária, operacional e patrimonial, nas unidades administrativas dos Poderes Legislativo, Executivo e Judiciário, e demais entidades referidas no inciso II;
+
+V - fiscalizar as contas nacionais das empresas supranacionais de cujo capital social a União participe, de forma direta ou indireta, nos termos do tratado constitutivo;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — AprovaLegis / 2026:** O prazo decadencial de cinco anos para que o Tribunal de Contas julgue a legalidade do ato de concessão de aposentadoria conta-se da publicação do ato concessório pelo órgão de origem, findo o qual o ato considera-se definitivamente registrado, vedado seu cancelamento sem contraditório. **Gabarito:** Errado. **Justificativa:** O prazo de cinco anos do Tribunal de Contas conta-se da chegada do processo à Corte, e não da publicação do ato pelo órgão de origem.
 
 **Art. 94 · Lei 8.213**
 
-Art. 94. Para efeito dos benefícios previstos no Regime Geral de Previdência Social ou no serviço público é assegurada a contagem recíproca do tempo de contribuição na atividade privada, rural e urbana, e do tempo de contribuição ou de serviço na administração pública, hipótese em que os diferentes sistemas de previdência social se compensarão financeiramente. (“Caput” do artigo com redação dada pela Lei nº 9.711, de 20/11/1998)
-  - § 1º A compensação financeira será feita ao sistema a que o interessado estiver vinculado ao requerer o benefício pelos demais sistemas, em relação aos respectivos tempos de contribuição ou de serviço, conforme dispuser o Regulamento. (Parágrafo único transformado em § 1º pela Lei Complementar nº 123, de 14/12/2006)
-  - § 2º Não será computado como tempo de contribuição, para efeito dos benefícios previstos em regimes próprios de previdência social, o período em que o segurado contribuinte individual ou facultativo tiver contribuído na forma do § 2º do art. 21 da Lei nº 8.212, de 24 de julho de 1991, salvo se complementadas as contribuições na forma do § 3º do mesmo artigo. (Parágrafo acrescido pela Lei Complementar nº 123, de 14/12/2006)
+**Art. 94.** Para efeito dos benefícios previstos no Regime Geral de Previdência Social ou no serviço público é assegurada a ==contagem recíproca== do tempo de contribuição na atividade privada, rural e urbana, e do tempo de contribuição ou de serviço na administração pública, hipótese em que os diferentes sistemas de previdência social se compensarão financeiramente. (“Caput” do artigo com redação dada pela Lei nº 9.711, de 20/11/1998)
+
+§ 1º A compensação financeira será feita ao sistema a que o interessado estiver vinculado ao requerer o benefício pelos demais sistemas, em relação aos respectivos tempos de contribuição ou de serviço, conforme dispuser o Regulamento. (Parágrafo único transformado em § 1º pela Lei Complementar nº 123, de 14/12/2006)
+
+§ 2º Não será computado como tempo de contribuição, para efeito dos benefícios previstos em regimes próprios de previdência social, o período em que o segurado contribuinte individual ou facultativo tiver contribuído na forma do § 2º do art. 21 da Lei nº 8.212, de 24 de julho de 1991, salvo se complementadas as contribuições na forma do § 3º do mesmo artigo. (Parágrafo acrescido pela Lei Complementar nº 123, de 14/12/2006)
+
 
 > **Como já foi cobrado — Estratégia Concursos / 2023:** Nos termos do que dispõe a Constituição Federal de 1988, a contagem recíproca de tempo de contribuição prescinde de compensação financeira entre os regimes de previdência. **Gabarito:** Errado. **Justificativa:** A contagem recíproca entre os regimes exige compensação financeira entre eles; não se prescinde dela.
 
 **Art. 6 · Lei 9.717**
 
-Art. 6º Fica facultada à União, aos Estados, ao Distrito Federal e aos Municípios, a constituição de fundos integrados de bens, direitos e ativos, com finalidade previdenciária, desde que observados os critérios de que trata o art. 1º e, adicionalmente, os seguintes preceitos:
-  - I - (Revogado pela Medida Provisória nº 2.187-13, de 24/8/2001)
-  - II - existência de conta do fundo distinta da conta do Tesouro da unidade federativa;
-  - III - (Revogado pela Medida Provisória nº 2.187-13, de 24/8/2001)
-  - IV - aplicação de recursos, conforme estabelecido pelo Conselho Monetário Nacional;
-  - V - vedação da utilização de recursos do fundo de bens, direitos e ativos para empréstimos de qualquer natureza, inclusive à União, aos Estados, ao Distrito Federal e aos Municípios, a entidades da administração indireta e aos respectivos segurados;
-  - VI - vedação à aplicação de recursos em títulos públicos, com exceção de títulos do Governo Federal;
-  - VII - avaliação de bens, direitos e ativos de qualquer natureza integrados ao fundo, em conformidade com a Lei 4.320, de 17 de março de 1964 e alterações subseqüentes;
-  - VIII - estabelecimento de limites para a taxa de administração, conforme parâmetros gerais;
-  - IX - constituição e extinção do fundo mediante lei.
-  - Parágrafo único. No estabelecimento das condições e dos limites para aplicação dos recursos dos regimes próprios de previdência social, na forma do inciso IV do caput deste artigo, o Conselho Monetário Nacional deverá considerar, entre outros requisitos:
-  - I - a natureza pública das unidades gestoras desses regimes e dos recursos aplicados, exigindo a observância dos princípios de segurança, proteção e prudência financeira;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 6º** Fica facultada à União, aos Estados, ao Distrito Federal e aos Municípios, a constituição de fundos integrados de bens, direitos e ativos, com finalidade previdenciária, desde que observados os critérios de que trata o art. 1º e, adicionalmente, os seguintes preceitos:
+
+I - (Revogado pela Medida Provisória nº 2.187-13, de 24/8/2001)
+
+II - existência de conta do fundo distinta da conta do Tesouro da unidade federativa;
+
+III - (Revogado pela Medida Provisória nº 2.187-13, de 24/8/2001)
+
+IV - aplicação de recursos, conforme estabelecido pelo Conselho Monetário Nacional;
+
+V - vedação da utilização de recursos do fundo de bens, direitos e ativos para empréstimos de qualquer natureza, inclusive à União, aos Estados, ao Distrito Federal e aos Municípios, a entidades da administração indireta e aos respectivos segurados;
+
+VI - vedação à aplicação de recursos em títulos públicos, com exceção de títulos do Governo Federal;
+
+VII - avaliação de bens, direitos e ativos de qualquer natureza integrados ao fundo, em conformidade com a Lei 4.320, de 17 de março de 1964 e alterações subseqüentes;
+
+VIII - estabelecimento de limites para a taxa de administração, conforme parâmetros gerais;
+
+IX - constituição e extinção do fundo mediante lei.
+
+Parágrafo único. No estabelecimento das condições e dos limites para aplicação dos recursos dos regimes próprios de previdência social, na forma do inciso IV do caput deste artigo, o Conselho Monetário Nacional deverá considerar, entre outros requisitos:
+
+I - a natureza pública das unidades gestoras desses regimes e dos recursos aplicados, exigindo a observância dos princípios de segurança, proteção e prudência financeira;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** O princípio do equilíbrio financeiro e atuarial no RPPS determina que as despesas com benefícios sejam cobertas pelas receitas de contribuições correntes no mesmo exercício financeiro, sendo vedada a formação de reservas ou fundos previdenciários. **Gabarito:** Errado. **Justificativa:** O equilíbrio financeiro e atuarial pede planejamento de longo prazo, com fundos e reservas; não é mesmo exercício nem vedada a formação de reservas.
 
@@ -675,10 +893,14 @@ O RPPS/DF foi reorganizado e unificado pela LC 769/2008 (art. 40 da CF). Filiam-
 
 **Art. 1 · LC 769**
 
-Art. 1º O Regime Próprio de Previdência Social do Distrito Federal – RPPS/DF, de que trata o art. 40 da Constituição Federal, fica reorganizado e unificado nos termos desta Lei Complementar, sendo obrigatoriamente filiados todos os servidores titulares de cargos efetivos ativos e inativos e os pensionistas, do Poder Executivo e do Poder Legislativo do Distrito Federal, incluídos o Tribunal de Contas do Distrito Federal, as autarquias e as fundações, na qualidade de segurados, bem como seus respectivos dependentes.
-  - § 1º Não integram o RPPS/DF os servidores ocupantes, exclusivamente, de cargos em comissão, declarados em lei de livre nomeação e exoneração, bem como de outros cargos temporários ou de empregos públicos.
-  - § 2º Os militares e os policiais civis do Distrito Federal, pelas peculiaridades dispostas na Constituição Federal e na Lei Federal nº 10.633, de 27 de dezembro de 2002, que institui o Fundo Constitucional do Distrito Federal, terão regulamentação no Regime Próprio de Previdência Social do Distrito Federal definida em lei complementar específica. (Declarado(a) Constitucional pelo(a) ADI 5801 de 20/10/2017) (Regulamentado(a) pelo(a) Lei Complementar 1067 de 28/04/2026)
-  - § 3º Aplicam-se subsidiariamente às disposições desta Lei Complementar as normas do regime jurídico dos servidores públicos civis do Distrito Federal. (Parágrafo acrescido(a) pelo(a) Lei Complementar 840 de 23/12/2011)
+**Art. 1º** O Regime Próprio de Previdência Social do Distrito Federal – ==RPPS/DF==, de que trata o art. 40 da Constituição Federal, fica reorganizado e unificado nos termos desta Lei Complementar, sendo obrigatoriamente filiados todos os servidores titulares de cargos efetivos ativos e inativos e os pensionistas, do Poder Executivo e do Poder Legislativo do Distrito Federal, incluídos o Tribunal de Contas do Distrito Federal, as autarquias e as fundações, na qualidade de segurados, bem como seus respectivos dependentes.
+
+§ 1º Não integram o ==RPPS/DF== os servidores ocupantes, exclusivamente, de cargos em comissão, declarados em lei de livre nomeação e exoneração, bem como de outros cargos temporários ou de empregos públicos.
+
+§ 2º Os militares e os policiais civis do Distrito Federal, pelas peculiaridades dispostas na Constituição Federal e na Lei Federal nº 10.633, de 27 de dezembro de 2002, que institui o Fundo Constitucional do Distrito Federal, terão regulamentação no Regime Próprio de Previdência Social do Distrito Federal definida em lei complementar específica. (Declarado(a) Constitucional pelo(a) ADI 5801 de 20/10/2017) (Regulamentado(a) pelo(a) Lei Complementar 1067 de 28/04/2026)
+
+§ 3º Aplicam-se subsidiariamente às disposições desta Lei Complementar as normas do regime jurídico dos servidores públicos civis do Distrito Federal. (Parágrafo acrescido(a) pelo(a) Lei Complementar 840 de 23/12/2011)
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Considere-se que um empresário que sempre pagou suas contribuições previdenciárias regularmente tenha sido empossado como secretário de turismo do Distrito Federal. Nesse caso, a partir da investidura no cargo, o novo secretário se filiou ao RPPS/DF. **Gabarito:** Errado. **Justificativa:** Cargo em comissão de livre nomeação e exoneração não integra o RPPS; o ocupante vai ao regime geral (RPPS/DF).
 
@@ -686,16 +908,26 @@ Art. 1º O Regime Próprio de Previdência Social do Distrito Federal – RPPS/D
 
 **Art. 18 · LC 769**
 
-Art. 18. A aposentadoria por invalidez é devida ao segurado que for considerado incapaz de readaptação para o exercício das atribuições do cargo, de forma compatível com a limitação que tenha sofrido, e deve ser paga, com base na legislação vigente, a partir da data da publicação do respectivo ato e enquanto o servidor permanecer nessa condição. (Artigo alterado(a) pelo(a) Lei Complementar 922 de 29/12/2016)
-  - § 1º Os proventos da aposentadoria por invalidez serão proporcionais ao tempo de contribuição, exceto se decorrentes de acidente em serviço, moléstia profissional ou doença grave, contagiosa ou incurável, hipóteses em que os proventos serão integrais, observado, quanto ao seu cálculo, o disposto no art. 46.
-  - § 2º Acidente em serviço é aquele ocorrido no exercício do cargo, que se relacione, direta ou indiretamente, com as atribuições deste, provocando lesão corporal ou perturbação funcional que cause a perda ou redução, permanente ou temporária, da capacidade para o trabalho.
-  - § 3º Equiparam-se ao acidente em serviço, para os efeitos desta Lei Complementar:
-  - I – o acidente ligado ao serviço que, embora não tenha sido a causa única, haja contribuído diretamente para a redução ou perda da sua capacidade para o trabalho, ou produzido lesão que exija atenção médica para a sua recuperação;
-  - II – o acidente sofrido pelo segurado no local e no horário do trabalho, em conseqüência de:
-  - a) ato de agressão, sabotagem ou terrorismo praticado por terceiro ou companheiro de serviço;
-  - b) ofensa física intencional, inclusive de terceiro, por motivo de disputa relacionada ao serviço;
-  - c) ato de imprudência, de negligência ou de imperícia de terceiro ou de companheiro de serviço;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 18.** A ==aposentadoria por invalidez== é devida ao segurado que for considerado incapaz de readaptação para o exercício das atribuições do cargo, de forma compatível com a limitação que tenha sofrido, e deve ser paga, com base na legislação vigente, a partir da data da publicação do respectivo ato e enquanto o servidor permanecer nessa condição. (Artigo alterado(a) pelo(a) Lei Complementar 922 de 29/12/2016)
+
+§ 1º Os proventos da ==aposentadoria por invalidez== serão proporcionais ao tempo de contribuição, exceto se decorrentes de acidente em serviço, moléstia profissional ou doença grave, contagiosa ou incurável, hipóteses em que os proventos serão integrais, observado, quanto ao seu cálculo, o disposto no art. 46.
+
+§ 2º Acidente em serviço é aquele ocorrido no exercício do cargo, que se relacione, direta ou indiretamente, com as atribuições deste, provocando lesão corporal ou perturbação funcional que cause a perda ou redução, permanente ou temporária, da capacidade para o trabalho.
+
+§ 3º Equiparam-se ao acidente em serviço, para os efeitos desta Lei Complementar:
+
+I – o acidente ligado ao serviço que, embora não tenha sido a causa única, haja contribuído diretamente para a redução ou perda da sua capacidade para o trabalho, ou produzido lesão que exija atenção médica para a sua recuperação;
+
+II – o acidente sofrido pelo segurado no local e no horário do trabalho, em conseqüência de:
+
+a) ato de agressão, sabotagem ou terrorismo praticado por terceiro ou companheiro de serviço;
+
+b) ofensa física intencional, inclusive de terceiro, por motivo de disputa relacionada ao serviço;
+
+c) ato de imprudência, de negligência ou de imperícia de terceiro ou de companheiro de serviço;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** No âmbito do (RPPS/DF), o pagamento do benefício de aposentadoria por invalidez decorrente de doença mental é feito somente ao curador do segurado, condicionado à apresentação do termo de curatela, ainda que provisório. **Gabarito:** Errado. **Justificativa:** Doença mental não condiciona o pagamento a curador nem a termo de curatela; a regra que previa isso caiu por inconstitucionalidade.
 
@@ -705,16 +937,26 @@ Art. 18. A aposentadoria por invalidez é devida ao segurado que for considerado
 
 **Art. 12 · LC 769**
 
-Art. 12. São beneficiários do RPPS/DF, na condição de dependente do segurado:
-  - I – (VETADO);
-  - II – os pais;
-  - III – o irmão não-emancipado, de qualquer condição, menor de vinte e um anos ou inválido.
-  - IV – o cônjuge, a companheira, o companheiro e o filho não emancipado, de qualquer condição, menor de vinte e um anos ou inválido; (Inciso acrescido(a) pelo(a) Lei Complementar 818 de 17/11/2009)
-  - § 1º A dependência econômica do cônjuge e dos filhos indicados no inciso IV é presumida, e a das pessoas indicadas nos incisos I a III deve ser comprovada. (Parágrafo alterado(a) pelo(a) Lei Complementar 840 de 23/12/2011)
-  - § 2º A existência de dependente indicado no inciso IV exclui do direito ao benefício os indicados nos incisos I a III. (Parágrafo alterado(a) pelo(a) Lei Complementar 840 de 23/12/2011)
-  - § 3º Considera-se companheira ou companheiro a pessoa que, sem ser casada, comprove união estável com o segurado ou segurada.
-  - § 4º Equiparam-se à condição de companheira ou companheiro de que trata o inciso I deste artigo, os parceiros homoafetivos, que mantenham relacionamento civil permanente, desde que devidamente comprovado, aplicando-se para configuração deste, no que couber, os preceitos legais incidentes sobre a união estável entre parceiros de sexos diferentes. (Parágrafo acrescido(a) pelo(a) Lei Complementar 818 de 17/11/2009)
-  - § 5º Aos servidores públicos do Distrito Federal, titulares de cargo efetivo, fica assegurado o direito de averbação junto à autoridade competente, para fins previdenciários, da condição de parceiros homoafetivos. (Parágrafo acrescido(a) pelo(a) Lei Complementar 818 de 17/11/2009)
+**Art. 12.** São beneficiários do ==RPPS/DF==, na condição de dependente do segurado:
+
+I – (VETADO);
+
+II – os pais;
+
+III – o irmão não-emancipado, de qualquer condição, menor de vinte e um anos ou inválido.
+
+IV – o cônjuge, a companheira, o companheiro e o filho não emancipado, de qualquer condição, menor de vinte e um anos ou inválido; (Inciso acrescido(a) pelo(a) Lei Complementar 818 de 17/11/2009)
+
+§ 1º A ==dependência econômica== do cônjuge e dos filhos indicados no inciso IV é presumida, e a das pessoas indicadas nos incisos I a III deve ser comprovada. (Parágrafo alterado(a) pelo(a) Lei Complementar 840 de 23/12/2011)
+
+§ 2º A existência de dependente indicado no inciso IV exclui do direito ao benefício os indicados nos incisos I a III. (Parágrafo alterado(a) pelo(a) Lei Complementar 840 de 23/12/2011)
+
+§ 3º Considera-se companheira ou companheiro a pessoa que, sem ser casada, comprove união estável com o segurado ou segurada.
+
+§ 4º Equiparam-se à condição de companheira ou companheiro de que trata o inciso I deste artigo, os parceiros homoafetivos, que mantenham relacionamento civil permanente, desde que devidamente comprovado, aplicando-se para configuração deste, no que couber, os preceitos legais incidentes sobre a união estável entre parceiros de sexos diferentes. (Parágrafo acrescido(a) pelo(a) Lei Complementar 818 de 17/11/2009)
+
+§ 5º Aos servidores públicos do Distrito Federal, titulares de cargo efetivo, fica assegurado o direito de averbação junto à autoridade competente, para fins previdenciários, da condição de parceiros homoafetivos. (Parágrafo acrescido(a) pelo(a) Lei Complementar 818 de 17/11/2009)
+
 
 > **Como já foi cobrado — FCC, Ana Leg / 2018:** Carolina e Pedro são pais de João de 16 anos de idade, que não é emancipado, e de Ivan de 30 anos de idade. Ivan casou-se com Aritana e dessa união adveio o filho Arthur de 5 anos de idade. Ivan é funcionário público em Brasília e beneficiário do RPPS. Em conformidade com a LCl nº 769/2008, que reorganiza e unifica o RPPS-DF, são beneficiários do referido Regime, na condição de dependentes de Ivan, - A) Carolina, Pedro, João, Aritana e Arthur. - B) Carolina, Pedro, Aritana e Arthur, apenas. - C) Aritana e Arthur, apenas. - D) Carolina, Pedro e Arthur, apenas. - E) Arthur, apenas. **Gabarito:** C. **Justificativa:** Havendo cônjuge ou filho menor de 21 anos, eles excluem do benefício pais e irmãos.
 
@@ -724,7 +966,8 @@ Art. 12. São beneficiários do RPPS/DF, na condição de dependente do segurado
 
 **Art. 3 · LC 769**
 
-Art. 3º Fica instituído o órgão gestor único do Regime Próprio de Previdência Social do Distrito Federal, sob a denominação de Instituto de Previdência dos Servidores do Distrito Federal – Iprev/DF, autarquia em regime especial, com personalidade jurídica de direito público, dotada de autonomia administrativa, financeira e patrimonial, vinculada à Secretaria de Estado de Planejamento e Gestão do Distrito Federal, em substituição ao Instituto de Previdência e Assistência dos Servidores do Distrito Federal, denominado Ipasfe, nos termos da Lei nº 260, de 5 de maio de 1992, e do art. 17 do Ato das Disposições Transitórias da Lei Orgânica do Distrito Federal. (Legislação correlata - Decreto 38649 de 27/11/2017)
+**Art. 3º** Fica instituído o órgão gestor único do Regime Próprio de Previdência Social do Distrito Federal, sob a denominação de Instituto de Previdência dos Servidores do Distrito Federal – ==Iprev/DF==, autarquia em regime especial, com personalidade jurídica de direito público, dotada de autonomia administrativa, financeira e patrimonial, vinculada à Secretaria de Estado de Planejamento e Gestão do Distrito Federal, em substituição ao Instituto de Previdência e Assistência dos Servidores do Distrito Federal, denominado Ipasfe, nos termos da Lei nº 260, de 5 de maio de 1992, e do art. 17 do Ato das Disposições Transitórias da Lei Orgânica do Distrito Federal. (Legislação correlata - Decreto 38649 de 27/11/2017)
+
 
 > **Como já foi cobrado — CEBRASPE / 2014:** O RPPS do DF é gerido pelo Instituto de Previdência dos Servidores do DF - Iprev/DF. **Gabarito:** Certo. **Justificativa:** A gestão do RPPS/DF cabe ao Iprev/DF, autarquia em regime especial com personalidade de direito público.
 
@@ -732,21 +975,36 @@ Art. 3º Fica instituído o órgão gestor único do Regime Próprio de Previdê
 
 **Art. 62 · LC 769**
 
-Art. 62. Entende-se como remuneração-de-contribuição o valor constituído pelo vencimento do cargo efetivo, acrescido das vantagens pecuniárias permanentes estabelecidas em lei, dos adicionais de caráter individual ou outras vantagens, excluídas:
-  - I – as diárias para viagens;
-  - II – a ajuda de custo em razão de mudança de sede;
-  - III – a indenização de transporte;
-  - IV – o salário-família;
-  - V – o auxílio-alimentação;
-  - VI – o auxílio-creche;
-  - VII – as parcelas remuneratórias pagas em decorrência de local de trabalho;
-  - VIII – a parcela percebida em decorrência do exercício de cargo em comissão ou de função de confiança;
-  - IX – o abono de permanência de que trata o art. 45 desta Lei Complementar;
-  - X – o adicional de férias;
-  - XI – outras parcelas cujo caráter indenizatório esteja definido em lei.
-  - § 1º O segurado ativo poderá optar pela inclusão na remuneração-de-contribuição de parcelas remuneratórias percebidas em decorrência de local de trabalho, do exercício de cargo em comissão ou de função de confiança, para efeito de cálculo do benefício a ser concedido com fundamento nos arts. 18, 19, 20, 21, 22 e 42, respeitada, em qualquer hipótese, a limitação estabelecida no art. 46, § 5º.
-  - § 2º É vedada a inclusão nos benefícios de aposentadoria e pensão, para efeito de percepção deles, de parcelas remuneratórias pagas em decorrência de local de trabalho, de função de confiança, de cargo em comissão ou do abono de permanência de que trata o art. 45.
-  - § 3º O salário de contribuição dos servidores vinculados ao regime de previdência complementar fica limitado ao teto fixado para o Regime Geral de Previdência Social. (Parágrafo acrescido(a) pelo(a) Lei Complementar 932 de 03/10/2017)
+**Art. 62.** Entende-se como remuneração-de-contribuição o valor constituído pelo vencimento do cargo efetivo, acrescido das vantagens pecuniárias permanentes estabelecidas em lei, dos adicionais de caráter individual ou outras vantagens, excluídas:
+
+I – as diárias para viagens;
+
+II – a ajuda de custo em razão de mudança de sede;
+
+III – a indenização de transporte;
+
+IV – o salário-família;
+
+V – o auxílio-alimentação;
+
+VI – o auxílio-creche;
+
+VII – as parcelas remuneratórias pagas em decorrência de local de trabalho;
+
+VIII – a parcela percebida em decorrência do exercício de cargo em comissão ou de função de confiança;
+
+IX – o ==abono de permanência== de que trata o art. 45 desta Lei Complementar;
+
+X – o adicional de férias;
+
+XI – outras parcelas cujo caráter indenizatório esteja definido em lei.
+
+§ 1º O segurado ativo poderá optar pela inclusão na remuneração-de-contribuição de parcelas remuneratórias percebidas em decorrência de local de trabalho, do exercício de cargo em comissão ou de função de confiança, para efeito de cálculo do benefício a ser concedido com fundamento nos arts. 18, 19, 20, 21, 22 e 42, respeitada, em qualquer hipótese, a limitação estabelecida no art. 46, § 5º.
+
+§ 2º É vedada a inclusão nos benefícios de aposentadoria e pensão, para efeito de percepção deles, de parcelas remuneratórias pagas em decorrência de local de trabalho, de função de confiança, de cargo em comissão ou do ==abono de permanência== de que trata o art. 45.
+
+§ 3º O salário de contribuição dos servidores vinculados ao regime de previdência complementar fica limitado ao teto fixado para o Regime Geral de Previdência Social. (Parágrafo acrescido(a) pelo(a) Lei Complementar 932 de 03/10/2017)
+
 
 > **Como já foi cobrado — Elaboração própria / s/d:** Com fundamento nas disposições de custeio previstas na Lei Complementar Distrital nº 769/2008, assinale a alternativa que indica uma parcela que integra o conceito de remuneração de contribuição e sobre a qual incidirá a cota previdenciária ordinária do servidor efetivo do Distrito Federal: - A) as diárias para viagens a serviço. - B) o abono de permanência em serviço. - C) o subsídio ou vencimento padrão fixado em lei para o respectivo cargo efetivo. - D) o salário-família distrital recebido em razão de dependente de baixa renda. - E) a indenização de transporte ou vale-transporte do servidor. **Gabarito:** C. **Justificativa:** A base da contribuição é o vencimento do cargo efetivo com as vantagens permanentes; diárias, abono, salário-família e indenização de transporte ficam de fora.
 
@@ -756,9 +1014,12 @@ Art. 62. Entende-se como remuneração-de-contribuição o valor constituído pe
 
 **Art. 69 · LC 769**
 
-Art. 69. O servidor afastado ou licenciado temporariamente do exercício do cargo efetivo sem recebimento de remuneração do ente federativo, inclusive os afastados para o exercício de mandato eletivo em outro ente federativo, somente contará o respectivo tempo de afastamento ou licenciamento, para fins de aposentadoria, mediante o recolhimento mensal das contribuições previdenciárias, relativas à parte patronal e à parte do segurado.
-  - § 1º O segurado em atividade que se encontre em gozo de licença sem vencimentos, sem ônus à administração pública do Distrito Federal, para fins de assegurar o custeio de seu benefício futuro deverá efetuar o recolhimento mensal, a ser calculado com base na sua remuneração, bem como demais vantagens de fins previdenciários, diretamente ao Iprev/DF ou mediante depósito bancário.
-  - § 2º A inobservância por 3 (três) meses consecutivos do recolhimento previdenciário ocasionará a suspensão dos direitos previdenciários do segurado e seus dependentes, só reavendo eles o direito aos benefícios após quitação do total do débito das contribuições previdenciárias, que pode ser feita por meio de parcelamento conforme critério disposto pela Diretoria Executiva do Iprev/DF, mediante descontos incidentes sobre os proventos de aposentadoria ou benefícios de pensão por morte.
+**Art. 69.** O servidor afastado ou licenciado temporariamente do exercício do cargo efetivo sem recebimento de remuneração do ente federativo, inclusive os afastados para o exercício de mandato eletivo em outro ente federativo, somente contará o respectivo tempo de afastamento ou licenciamento, para fins de aposentadoria, mediante o recolhimento mensal das contribuições previdenciárias, relativas à parte patronal e à parte do segurado.
+
+§ 1º O segurado em atividade que se encontre em gozo de licença sem vencimentos, sem ônus à administração pública do Distrito Federal, para fins de assegurar o custeio de seu benefício futuro deverá efetuar o recolhimento mensal, a ser calculado com base na sua remuneração, bem como demais vantagens de fins previdenciários, diretamente ao ==Iprev/DF== ou mediante depósito bancário.
+
+§ 2º A inobservância por 3 (três) meses consecutivos do recolhimento previdenciário ocasionará a suspensão dos direitos previdenciários do segurado e seus dependentes, só reavendo eles o direito aos benefícios após quitação do total do débito das contribuições previdenciárias, que pode ser feita por meio de parcelamento conforme critério disposto pela Diretoria Executiva do ==Iprev/DF==, mediante descontos incidentes sobre os proventos de aposentadoria ou benefícios de ==pensão por morte==.
+
 
 > **Como já foi cobrado — Elaboração própria / s/d:** O servidor público ativo do Distrito Federal que for licenciado sem remuneração manterá o seu vínculo previdenciário e a sua qualidade de segurado perante o RPPS/DF, desde que recolha mensalmente as suas contribuições previdenciárias ordinárias individuais, ficando o Distrito Federal desobrigado de recolher a respectiva parcela patronal durante esse intervalo. **Gabarito:** Errado. **Justificativa:** Na licença sem remuneração o servidor recolhe as duas cotas, a sua e a patronal; não há desobrigação da parte patronal.
 
@@ -768,20 +1029,34 @@ Art. 69. O servidor afastado ou licenciado temporariamente do exercício do carg
 
 **Art. 17 · LC 769**
 
-Art. 17. O RPPS/DF, gerido pelo Iprev/DF, assegura aos beneficiários que preencham os requisitos legais os seguintes benefícios: (Legislação Correlata - Lei Complementar 970 de 08/07/2020)
-  - I – quanto ao segurado:
-  - a) aposentadoria compulsória por invalidez permanente;
-  - b) aposentadoria compulsória por idade;
-  - c) aposentadoria voluntária por idade e tempo de contribuição;
-  - d) aposentadoria voluntária por idade;
-  - e) aposentadoria especial do professor;
-  - f) aposentadoria especial nos casos previstos em lei complementar federal, nos termos do art. 40, § 4º, da Constituição Federal;
-  - h) (Alínea Revogado(a) pelo(a) Lei Complementar 1013 de 21/07/2022)
-  - i) (Alínea Revogado(a) pelo(a) Lei Complementar 1013 de 21/07/2022)
-  - II – quanto aos dependentes dos segurados:
-  - a) pensão por morte;
-  - b) (Alínea Revogado(a) pelo(a) Lei Complementar 1013 de 21/07/2022)
-  - Parágrafo único. O segurado pode renunciar a qualquer dos benefícios previstos neste artigo. (Parágrafo acrescido(a) pelo(a) Lei Complementar 818 de 17/11/2009)
+**Art. 17.** O ==RPPS/DF==, gerido pelo ==Iprev/DF==, assegura aos beneficiários que preencham os requisitos legais os seguintes benefícios: (Legislação Correlata - Lei Complementar 970 de 08/07/2020)
+
+I – quanto ao segurado:
+
+a) aposentadoria compulsória por invalidez permanente;
+
+b) aposentadoria compulsória por idade;
+
+c) aposentadoria voluntária por idade e tempo de contribuição;
+
+d) aposentadoria voluntária por idade;
+
+e) aposentadoria especial do professor;
+
+f) aposentadoria especial nos casos previstos em lei complementar federal, nos termos do art. 40, § 4º, da Constituição Federal;
+
+h) (Alínea Revogado(a) pelo(a) Lei Complementar 1013 de 21/07/2022)
+
+i) (Alínea Revogado(a) pelo(a) Lei Complementar 1013 de 21/07/2022)
+
+II – quanto aos dependentes dos segurados:
+
+a) ==pensão por morte==;
+
+b) (Alínea Revogado(a) pelo(a) Lei Complementar 1013 de 21/07/2022)
+
+Parágrafo único. O segurado pode renunciar a qualquer dos benefícios previstos neste artigo. (Parágrafo acrescido(a) pelo(a) Lei Complementar 818 de 17/11/2009)
+
 
 > **Como já foi cobrado — Elaboração própria / s/d:** Após as reformas previdenciárias nacionais e distritais, o RPPS do DF passou a conceder e financiar unicamente os benefícios de aposentadoria e de pensão por morte, restando os benefícios de curto prazo, tais como o salário-maternidade e o auxílio-reclusão, sob responsabilidade financeira direta e exclusiva do tesouro distrital. **Gabarito:** Certo. **Justificativa:** O regime próprio garante só aposentadorias e pensão por morte; os demais benefícios não compõem o rol.
 
@@ -789,7 +1064,8 @@ Art. 17. O RPPS/DF, gerido pelo Iprev/DF, assegura aos beneficiários que preenc
 
 **Art. 41 · LC 769**
 
-Art. 41. Concedida a aposentadoria ou a pensão, será o ato publicado e encaminhado pelo Iprev/ DF ao Tribunal de Contas do Distrito Federal para homologação.
+**Art. 41.** Concedida a aposentadoria ou a pensão, será o ato publicado e encaminhado pelo Iprev/ DF ao Tribunal de Contas do Distrito Federal para homologação.
+
 
 > **Como já foi cobrado — Elaboração própria / s/d:** O Tribunal de Contas do Distrito Federal (TCDF) possui competência constitucional e legal para apreciar a legalidade dos atos de concessão de aposentadorias e pensões no âmbito do Distrito Federal. De acordo com a Lei Complementar Distrital nº 769/2008, o registro e a homologação dessas concessões pelo TCDF: - A) constituem atos de natureza meramente declaratória, não afetando o direito ao recebimento dos benefícios. - B) são requisitos indispensáveis para a fixação definitiva do benefício e a perfeita consolidação do ato administrativo de concessão, que possui natureza jurídica de ato complexo. - C) devem ocorrer de forma prévia à publicação do ato administrativo de concessão de aposentadoria pelo órgão de recursos humanos de origem do servidor. - D) são de atribuição exclusiva e indelegável do órgão central de recursos humanos do Poder Executivo, cabendo ao TCDF apenas a fiscalização c **Gabarito:** B. **Justificativa:** Aposentadoria e pensão são atos complexos: só se consolidam com a homologação do TCDF, que vem depois da concessão, e não antes.
 
@@ -859,17 +1135,28 @@ A previdência privada complementar é facultativa, autônoma em relação ao RG
 
 **Art. 14 · LC 109**
 
-Art. 14. Os planos de benefícios deverão prever os seguintes institutos, observadas as normas estabelecidas pelo órgão regulador e fiscalizador:
-  - I - benefício proporcional diferido, em razão da cessação do vínculo empregatício com o patrocinador ou associativo com o instituidor antes da aquisição do direito ao benefício pleno, a ser concedido quando cumpridos os requisitos de elegibilidade;
-  - II - portabilidade do direito acumulado pelo participante para outro plano;
-  - III - resgate da totalidade das contribuições vertidas ao plano pelo participante, descontadas as parcelas do custeio administrativo, na forma regulamentada; e
-  - IV - faculdade de o participante manter o valor de sua contribuição e a do patrocinador, no caso de perda parcial ou total da remuneração recebida, para assegurar a percepção dos benefícios nos níveis correspondentes àquela remuneração ou em outros definidos em normas regulamentares.
-  - § 1o Não será admitida a portabilidade na inexistência de cessação do vínculo empregatício do participante com o patrocinador.
-  - § 2o O órgão regulador e fiscalizador estabelecerá período de carência para o instituto de que trata o inciso II deste artigo.
-  - § 3o Na regulamentação do instituto previsto no inciso II do caput deste artigo, o órgão regulador e fiscalizador observará, entre outros requisitos específicos, os seguintes:
-  - I - se o plano de benefícios foi instituído antes ou depois da publicação desta Lei Complementar;
-  - II - a modalidade do plano de benefícios.
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 14.** Os planos de benefícios deverão prever os seguintes institutos, observadas as normas estabelecidas pelo órgão regulador e fiscalizador:
+
+I - benefício proporcional diferido, em razão da cessação do vínculo empregatício com o ==patrocinador== ou associativo com o instituidor antes da aquisição do direito ao benefício pleno, a ser concedido quando cumpridos os requisitos de elegibilidade;
+
+II - ==portabilidade== do direito acumulado pelo participante para outro plano;
+
+III - resgate da totalidade das contribuições vertidas ao plano pelo participante, descontadas as parcelas do custeio administrativo, na forma regulamentada; e
+
+IV - faculdade de o participante manter o valor de sua contribuição e a do ==patrocinador==, no caso de perda parcial ou total da remuneração recebida, para assegurar a percepção dos benefícios nos níveis correspondentes àquela remuneração ou em outros definidos em normas regulamentares.
+
+§ 1o Não será admitida a ==portabilidade== na inexistência de cessação do vínculo empregatício do participante com o ==patrocinador==.
+
+§ 2o O órgão regulador e fiscalizador estabelecerá período de carência para o instituto de que trata o inciso II deste artigo.
+
+§ 3o Na regulamentação do instituto previsto no inciso II do caput deste artigo, o órgão regulador e fiscalizador observará, entre outros requisitos específicos, os seguintes:
+
+I - se o plano de benefícios foi instituído antes ou depois da publicação desta Lei Complementar;
+
+II - a modalidade do plano de benefícios.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Nos planos de benefícios de entidades fechadas, a portabilidade do direito acumulado pode ocorrer mesmo sem a cessação do vínculo empregatício do participante com o patrocinador, e os recursos financeiros portados podem transitar diretamente pela conta bancária do participante. **Gabarito:** Errado. **Justificativa:** Portabilidade exige cessação do vínculo com o patrocinador, e o dinheiro passa de plano a plano, nunca pelo participante nem por conta bancária.
 
@@ -877,10 +1164,14 @@ Art. 14. Os planos de benefícios deverão prever os seguintes institutos, obser
 
 **Art. 6 · LC 108**
 
-Art. 6º O custeio dos planos de benefícios será responsabilidade do patrocinador e dos participantes, inclusive assistidos.
-  - § 1º A contribuição normal do patrocinador para plano de benefícios, em hipótese alguma, excederá a do participante, observado o disposto no art. 5º da Emenda Constitucional nº 20, de 15 de dezembro de 1998, e as regras específicas emanadas do órgão regulador e fiscalizador.
-  - § 2º Além das contribuições normais, os planos poderão prever o aporte de recursos pelos participantes, a título de contribuição facultativa, sem contrapartida do patrocinador.
-  - § 3º É vedado ao patrocinador assumir encargos adicionais para o financiamento dos planos de benefícios, além daqueles previstos nos respectivos planos de custeio.
+**Art. 6º** O custeio dos planos de benefícios será responsabilidade do ==patrocinador== e dos participantes, inclusive assistidos.
+
+§ 1º A ==contribuição normal== do ==patrocinador== para plano de benefícios, em hipótese alguma, excederá a do participante, observado o disposto no art. 5º da Emenda Constitucional nº 20, de 15 de dezembro de 1998, e as regras específicas emanadas do órgão regulador e fiscalizador.
+
+§ 2º Além das contribuições normais, os planos poderão prever o aporte de recursos pelos participantes, a título de contribuição facultativa, sem contrapartida do ==patrocinador==.
+
+§ 3º É vedado ao ==patrocinador== assumir encargos adicionais para o financiamento dos planos de benefícios, além daqueles previstos nos respectivos planos de custeio.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Os planos de benefícios das EFPC poderão prever o aporte de recursos pelos participantes, a título de contribuição facultativa, porém, in relação a esses valores, não será devida a contrapartida do patrocinador. **Gabarito:** Certo. **Justificativa:** A contribuição facultativa do participante, além da normal, não tem contrapartida do patrocinador.
 
@@ -890,12 +1181,18 @@ Art. 6º O custeio dos planos de benefícios será responsabilidade do patrocina
 
 **Art. 40 · CF**
 
-Art. 40. O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial. (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - § 1º O servidor abrangido por regime próprio de previdência social será aposentado: (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - I - por incapacidade permanente para o trabalho, no cargo em que estiver investido, quando insuscetível de readaptação, hipótese em que será obrigatória a realização de avaliações periódicas para verificação da continuidade das condições que ensejaram a concessão da aposentadoria, na forma de lei do respectivo ente federativo; (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - II - compulsoriamente, com proventos proporcionais ao tempo de contribuição, aos 70 (setenta) anos de idade, ou aos 75 (setenta e cinco) anos de idade, na forma de lei complementar; (Redação dada pela Emenda Constitucional nº 88, de 2015) (Vide Lei Complementar nº 152, de 2015)
-  - III - no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e aos 65 (sessenta e cinco) anos de idade, se homem, e, no âmbito dos Estados, do Distrito Federal e dos Municípios, na idade mínima estabelecida mediante emenda às respectivas Constituições e Leis Orgânicas, observados o tempo de contribuição e os demais requisitos estabelecidos em lei complementar do respectivo ente federativo. (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 40.** O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+§ 1º O servidor abrangido por regime próprio de previdência social será aposentado: (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+I - por incapacidade permanente para o trabalho, no cargo em que estiver investido, quando insuscetível de readaptação, hipótese em que será obrigatória a realização de avaliações periódicas para verificação da continuidade das condições que ensejaram a concessão da aposentadoria, na forma de lei do respectivo ente federativo; (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+II - compulsoriamente, com proventos proporcionais ao tempo de contribuição, aos 70 (setenta) anos de idade, ou aos 75 (setenta e cinco) anos de idade, na forma de lei complementar; (Redação dada pela Emenda Constitucional nº 88, de 2015) (Vide Lei Complementar nº 152, de 2015)
+
+III - no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e aos 65 (sessenta e cinco) anos de idade, se homem, e, no âmbito dos Estados, do Distrito Federal e dos Municípios, na idade mínima estabelecida mediante emenda às respectivas Constituições e Leis Orgânicas, observados o tempo de contribuição e os demais requisitos estabelecidos em lei complementar do respectivo ente federativo. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** O município de Aracaju poderá ser patrocinador de plano de benefícios estruturado na modalidade de contribuição definida ou variável, nos termos do regulamento a ser editado pelo chefe do Poder Executivo municipal. **Gabarito:** Errado. **Justificativa:** O plano dos servidores efetivos só pode ser na modalidade contribuição definida, e não variável.
 
@@ -903,10 +1200,14 @@ Art. 40. O regime próprio de previdência social dos servidores titulares de ca
 
 **Art. 20 · LC 109**
 
-Art. 20. O resultado superavitário dos planos de benefícios das entidades fechadas, ao final do exercício, satisfeitas as exigências regulamentares relativas aos mencionados planos, será destinado à constituição de reserva de contingência, para garantia de benefícios, até o limite de vinte e cinco por cento do valor das reservas matemáticas.
-  - § 1o Constituída a reserva de contingência, com os valores excedentes será constituída reserva especial para revisão do plano de benefícios.
-  - § 2o A não utilização da reserva especial por três exercícios consecutivos determinará a revisão obrigatória do plano de benefícios da entidade.
-  - § 3o Se a revisão do plano de benefícios implicar redução de contribuições, deverá ser levada em consideração a proporção existente entre as contribuições dos patrocinadores e dos participantes, inclusive dos assistidos.
+**Art. 20.** O resultado superavitário dos planos de benefícios das entidades fechadas, ao final do exercício, satisfeitas as exigências regulamentares relativas aos mencionados planos, será destinado à constituição de reserva de contingência, para garantia de benefícios, até o limite de vinte e cinco por cento do valor das reservas matemáticas.
+
+§ 1o Constituída a reserva de contingência, com os valores excedentes será constituída ==reserva especial== para revisão do plano de benefícios.
+
+§ 2o A não utilização da ==reserva especial== por três exercícios consecutivos determinará a revisão obrigatória do plano de benefícios da entidade.
+
+§ 3o Se a revisão do plano de benefícios implicar redução de contribuições, deverá ser levada em consideração a proporção existente entre as contribuições dos patrocinadores e dos participantes, inclusive dos assistidos.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Eventual resultado superavitário dos planos de benefícios das EFPC será destinado à constituição de reserva especial, para garantia de benefícios, bem como à constituição de reserva de contingência, para revisão do plano de benefícios. **Gabarito:** Errado. **Justificativa:** Superávit forma reserva de contingência para garantir benefícios; o excedente forma a reserva especial, para revisão, e não reserva especial para garantia.
 
@@ -914,8 +1215,10 @@ Art. 20. O resultado superavitário dos planos de benefícios das entidades fech
 
 **Art. 36 · LC 109**
 
-Art. 36. As entidades abertas são constituídas unicamente sob a forma de sociedades anônimas e têm por objetivo instituir e operar planos de benefícios de caráter previdenciário concedidos em forma de renda continuada ou pagamento único, acessíveis a quaisquer pessoas físicas.
-  - Parágrafo único. As sociedades seguradoras autorizadas a operar exclusivamente no ramo vida poderão ser autorizadas a operar os planos de benefícios a que se refere o caput, a elas se aplicando as disposições desta Lei Complementar.
+**Art. 36.** As ==entidades abertas== são constituídas unicamente sob a forma de sociedades anônimas e têm por objetivo instituir e operar planos de benefícios de caráter previdenciário concedidos em forma de renda continuada ou pagamento único, acessíveis a quaisquer pessoas físicas.
+
+Parágrafo único. As sociedades seguradoras autorizadas a operar exclusivamente no ramo vida poderão ser autorizadas a operar os planos de benefícios a que se refere o caput, a elas se aplicando as disposições desta Lei Complementar.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** No que diz respeito às entidades abertas e fechadas de previdência complementar, assinale a opção correta conforme a Lei Complementar n.º 109/2001. - A) As entidades abertas de previdência complementar são constituídas unicamente sob a forma de sociedades anônimas. - B) Cabe ao Estado a fiscalização das entidades fechadas de previdência complementar, sendo, por isso, indevida a supervisão sistemática das atividades dessas entidades pelos respectivos patrocinadores e instituidores. - C) Nos planos de benefícios de entidades fechadas de previdência complementar, a portabilidade do direito acumulado pelo participante para outro plano caracteriza o resgate do referido direito acumulado. - D) As entidades abertas de previdência complementar podem oferecer apenas planos coletivos. - E) De acordo com os planos que administram, as entidades fechadas de previdência complementar podem ser qualific **Gabarito:** A. **Justificativa:** Entidade aberta só pode ser sociedade anônima; a fechada é fundação ou sociedade civil sem fins lucrativos.
 
@@ -925,7 +1228,8 @@ Art. 36. As entidades abertas são constituídas unicamente sob a forma de socie
 
 **Art. 1 · LC 109**
 
-Art. 1º O regime de previdência privada, de caráter complementar e organizado de forma autônoma em relação ao regime geral de previdência social, é facultativo, baseado na constituição de reservas que garantam o benefício, nos termos do caput do art. 202 da Constituição Federal, observado o disposto nesta Lei Complementar.
+**Art. 1º** O regime de previdência privada, de caráter complementar e organizado de forma autônoma em relação ao regime geral de previdência social, é facultativo, baseado na constituição de reservas que garantam o benefício, nos termos do caput do art. 202 da Constituição Federal, observado o disposto nesta Lei Complementar.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Os servidores públicos federais titulares de cargos efetivos do Poder Executivo são segurados obrigatórios do RPC administrado pela FUNPRESP-EXE. **Gabarito:** Errado. **Justificativa:** A previdência complementar é facultativa; ninguém é segurado obrigatório dela.
 
@@ -933,7 +1237,8 @@ Art. 1º O regime de previdência privada, de caráter complementar e organizado
 
 **Art. 5 · LC 108**
 
-Art. 5º É vedado à União, aos Estados, ao Distrito Federal e aos Municípios, suas autarquias, fundações, empresas públicas, sociedades de economia mista e outras entidades públicas o aporte de recursos a entidades de previdência privada de caráter complementar, salvo na condição de patrocinador.
+**Art. 5º** É vedado à União, aos Estados, ao Distrito Federal e aos Municípios, suas autarquias, fundações, empresas públicas, sociedades de economia mista e outras entidades públicas o aporte de recursos a entidades de previdência privada de caráter complementar, salvo na condição de ==patrocinador==.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** É vedado à União realizar aporte de recursos à entidade de previdência privada de caráter complementar, salvo na condição de patrocinador. **Gabarito:** Certo. **Justificativa:** Os entes públicos e suas entidades não podem aportar recursos a entidade de previdência privada, salvo como patrocinadores.
 
@@ -943,15 +1248,24 @@ Art. 5º É vedado à União, aos Estados, ao Distrito Federal e aos Municípios
 
 **Art. 26 · LC 109**
 
-Art. 26. Os planos de benefícios instituídos por entidades abertas poderão ser:
-  - I - individuais, quando acessíveis a quaisquer pessoas físicas; ou
-  - II - coletivos, quando tenham por objetivo garantir benefícios previdenciários a pessoas físicas vinculadas, direta ou indiretamente, a uma pessoa jurídica contratante.
-  - § 1o O plano coletivo poderá ser contratado por uma ou várias pessoas jurídicas.
-  - § 2o O vínculo indireto de que trata o inciso II deste artigo refere-se aos casos em que uma entidade representativa de pessoas jurídicas contrate plano previdenciário coletivo para grupos de pessoas físicas vinculadas a suas filiadas.
-  - § 3o Os grupos de pessoas de que trata o parágrafo anterior poderão ser constituídos por uma ou mais categorias específicas de empregados de um mesmo empregador, podendo abranger empresas coligadas, controladas ou subsidiárias, e por membros de associações legalmente constituídas, de caráter profissional ou classista, e seus cônjuges ou companheiros e dependentes econômicos.
-  - § 4o Para efeito do disposto no parágrafo anterior, são equiparáveis aos empregados e associados os diretores, conselheiros ocupantes de cargos eletivos e outros dirigentes ou gerentes da pessoa jurídica contratante.
-  - § 5o A implantação de um plano coletivo será celebrada mediante contrato, na forma, nos critérios, nas condições e nos requisitos mínimos a serem estabelecidos pelo órgão regulador.
-  - § 6o É vedada à entidade aberta a contratação de plano coletivo com pessoa jurídica cujo objetivo principal seja estipular, em nome de terceiros, planos de benefícios coletivos.
+**Art. 26.** Os planos de benefícios instituídos por ==entidades abertas== poderão ser:
+
+I - individuais, quando acessíveis a quaisquer pessoas físicas; ou
+
+II - coletivos, quando tenham por objetivo garantir benefícios previdenciários a pessoas físicas vinculadas, direta ou indiretamente, a uma pessoa jurídica contratante.
+
+§ 1o O plano coletivo poderá ser contratado por uma ou várias pessoas jurídicas.
+
+§ 2o O vínculo indireto de que trata o inciso II deste artigo refere-se aos casos em que uma entidade representativa de pessoas jurídicas contrate plano previdenciário coletivo para grupos de pessoas físicas vinculadas a suas filiadas.
+
+§ 3o Os grupos de pessoas de que trata o parágrafo anterior poderão ser constituídos por uma ou mais categorias específicas de empregados de um mesmo empregador, podendo abranger empresas coligadas, controladas ou subsidiárias, e por membros de associações legalmente constituídas, de caráter profissional ou classista, e seus cônjuges ou companheiros e dependentes econômicos.
+
+§ 4o Para efeito do disposto no parágrafo anterior, são equiparáveis aos empregados e associados os diretores, conselheiros ocupantes de cargos eletivos e outros dirigentes ou gerentes da pessoa jurídica contratante.
+
+§ 5o A implantação de um plano coletivo será celebrada mediante contrato, na forma, nos critérios, nas condições e nos requisitos mínimos a serem estabelecidos pelo órgão regulador.
+
+§ 6o É vedada à entidade aberta a contratação de plano coletivo com pessoa jurídica cujo objetivo principal seja estipular, em nome de terceiros, planos de benefícios coletivos.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item subsequente, que apresentam, cada um, uma situação hipotética acerca de previdência complementar, na forma definida pelo ordenamento jurídico brasileiro, seguida de uma assertiva a ser julgada. Carlos é empregado de uma empresa privada, onde recebe salário de R$ 25.000,00 mensais. Nesse caso, Carlos é considerado segurado obrigatório do regime geral de previdência social e poderá se filiar a um regime de previdência complementar aberto. **Gabarito:** Certo. **Justificativa:** O empregado é segurado obrigatório do RGPS e pode aderir a plano de previdência complementar aberto, acessível a quaisquer pessoas físicas.
 
@@ -1014,9 +1328,12 @@ A LCDF 932/2017 instituiu o regime de previdência complementar para os servidor
 
 **Art. 11 · LC 932**
 
-Art. 11. A contribuição do patrocinador não pode exceder:
-  - I – ao valor da contribuição do participante;
-  - II – a 8,5% base de cálculo - exceda ao teto do salário de contribuição do RGPS.
+**Art. 11.** A contribuição do ==patrocinador== não pode exceder:
+
+I – ao valor da contribuição do participante;
+
+II – a ==8,5%== base de cálculo - exceda ao teto do salário de contribuição do RGPS.
+
 
 > **Como já foi cobrado — Estratégia Concursos / 2023:** O regime de previdência complementar do Distrito Federal (RPC/DF) é administrado pela Fundação de Previdência Complementar dos Servidores do Distrito Federal - DF-PREVICOM. É correto afirmar que a contribuição do patrocinador não pode exceder ao valor da contribuição do participante e a 8,5% sobre a base de cálculo da contribuição normal do participante. **Gabarito:** Certo. **Justificativa:** O patrocinador contribui no máximo em paridade com o participante e até 8,5% sobre a parcela da base de cálculo acima do teto do RGPS.
 
@@ -1026,12 +1343,18 @@ Art. 11. A contribuição do patrocinador não pode exceder:
 
 **Art. 1 · LC 932**
 
-Art. 1º Fica instituído o regime de previdência complementar para os servidores públicos do Distrito Federal titulares de cargos efetivos da administração direta, autárquica e fundacional, que é administrado pela Fundação de Previdência Complementar dos Servidores do Distrito Federal – DF-PREVICOM, pessoa jurídica de direito privado, com natureza pública, a ser criada por Decreto do Governador do Distrito Federal.
-  - § 1º O regime de previdência complementar previsto nesta Lei Complementar aplica-se automaticamente aos servidores efetivos do Poder Executivo e do Poder Legislativo, incluindo o Tribunal de Contas e a Defensoria Pública do Distrito Federal, que entrarem em exercício no serviço público a partir da data de aprovação, pelo órgão federal fiscalizador do regime de previdência complementar fechado, dos instrumentos jurídicos necessários ao funcionamento dos respectivos planos de benefícios.
-  - § 2º Fica assegurado ao participante o direito de requerer, a qualquer tempo, o cancelamento (não constitui resgate) de sua inscrição, nos termos do regulamento do plano de benefícios.
-  - § 3º Na hipótese de o cancelamento ser requerido no prazo de até 90 dias da data da inscrição, fica assegurado o direito à restituição integral das contribuições vertidas, a ser paga em até 60 dias do pedido de cancelamento, corrigidas monetariamente.
-  - § 5º A contribuição aportada pelo patrocinador é devolvida à respectiva fonte pagadora no mesmo prazo (até 60 dias) da devolução da contribuição aportada pelo participante.
-  - § 6º Para efeitos de escolha do regime de tributação do participante, considera-se como data de ingresso consolidada o 91º dia após a adesão automática.
+**Art. 1º** Fica instituído o regime de ==previdência complementar== para os servidores públicos do Distrito Federal titulares de cargos efetivos da administração direta, autárquica e fundacional, que é administrado pela Fundação de ==Previdência Complementar== dos Servidores do Distrito Federal – ==DF-PREVICOM==, pessoa jurídica de direito privado, com natureza pública, a ser criada por Decreto do Governador do Distrito Federal.
+
+§ 1º O regime de ==previdência complementar== previsto nesta Lei Complementar aplica-se automaticamente aos servidores efetivos do Poder Executivo e do Poder Legislativo, incluindo o Tribunal de Contas e a Defensoria Pública do Distrito Federal, que entrarem em exercício no serviço público a partir da data de aprovação, pelo órgão federal fiscalizador do regime de ==previdência complementar== fechado, dos instrumentos jurídicos necessários ao funcionamento dos respectivos planos de benefícios.
+
+§ 2º Fica assegurado ao participante o direito de requerer, a qualquer tempo, o cancelamento (não constitui resgate) de sua inscrição, nos termos do regulamento do plano de benefícios.
+
+§ 3º Na hipótese de o cancelamento ser requerido no prazo de até 90 dias da data da inscrição, fica assegurado o direito à restituição integral das contribuições vertidas, a ser paga em até 60 dias do pedido de cancelamento, corrigidas monetariamente.
+
+§ 5º A contribuição aportada pelo ==patrocinador== é devolvida à respectiva fonte pagadora no mesmo prazo (até 60 dias) da devolução da contribuição aportada pelo participante.
+
+§ 6º Para efeitos de escolha do regime de tributação do participante, considera-se como data de ingresso consolidada o 91º dia após a adesão automática.
+
 
 > **Como já foi cobrado — Elaboração própria / s/d:** A Lei Complementar Distrital nº 932/2017 instituiu o regime de previdência complementar distrital aplicável aos servidores públicos titulares de cargos efetivos dos Poderes Executivo e Legislativo, bem como das autarquias e fundações do Distrito Federal. **Gabarito:** Certo. **Justificativa:** O regime complementar do DF alcança os servidores de cargo efetivo da administração direta, autárquica e fundacional, nos Poderes Executivo e Legislativo.
 
@@ -1041,16 +1364,26 @@ Art. 1º Fica instituído o regime de previdência complementar para os servidor
 
 **Art. 22 · LC 932**
 
-Art. 22. Fica o Poder Executivo autorizado a instituir a Fundação de Previdência Complementar do Distrito Federal – DF-PREVICOM para administrar e executar o plano de benefícios de caráter previdenciário complementar de que trata esta Lei Complementar.
-  - § 1º A DF-PREVICOM é entidade fechada de previdência complementar, de natureza pública e com personalidade jurídica de direito privado.
-  - § 2º A DF-PREVICOM tem sede e foro no Distrito Federal e goza de autonomia administrativa e financeira.
-  - § 3º A natureza pública da DF-PREVICOM compreende:
-  - I – observância dos princípios que regem a administração pública;
-  - II – sujeição às normas de direito público que decorram de sua instituição pelo Distrito Federal como fundação de direito privado;
-  - III – submissão à legislação sobre licitação e contratos administrativos, com exceção das atividades relacionadas à área de investimentos e benefícios, a qual permanece submetida à regulamentação estabelecida pelo CMN e pelo Conselho Nacional de Previdência Complementar, conforme legislação federal em vigor;
-  - IV – sujeição à legislação federal de caráter geral sobre previdência complementar, em especial as Leis Complementares federais nº 108 e nº 109, ambas de 29 de maio de 2001, e as normas editadas pelos órgãos reguladores e fiscalizadores federais;
-  - V – realização de concurso público para contratação de pessoal, no caso de empregos permanentes, ou de processo seletivo, no caso de contrato temporário, na forma da legislação distrital sobre a matéria;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 22.** Fica o Poder Executivo autorizado a instituir a Fundação de ==Previdência Complementar== do Distrito Federal – ==DF-PREVICOM== para administrar e executar o plano de benefícios de caráter previdenciário complementar de que trata esta Lei Complementar.
+
+§ 1º A ==DF-PREVICOM== é entidade fechada de ==previdência complementar==, de natureza pública e com personalidade jurídica de direito privado.
+
+§ 2º A ==DF-PREVICOM== tem sede e foro no Distrito Federal e goza de autonomia administrativa e financeira.
+
+§ 3º A natureza pública da ==DF-PREVICOM== compreende:
+
+I – observância dos princípios que regem a administração pública;
+
+II – sujeição às normas de direito público que decorram de sua instituição pelo Distrito Federal como fundação de direito privado;
+
+III – submissão à legislação sobre licitação e contratos administrativos, com exceção das atividades relacionadas à área de investimentos e benefícios, a qual permanece submetida à regulamentação estabelecida pelo CMN e pelo Conselho Nacional de ==Previdência Complementar==, conforme legislação federal em vigor;
+
+IV – sujeição à legislação federal de caráter geral sobre ==previdência complementar==, em especial as Leis Complementares federais nº 108 e nº 109, ambas de 29 de maio de 2001, e as normas editadas pelos órgãos reguladores e fiscalizadores federais;
+
+V – realização de concurso público para contratação de pessoal, no caso de empregos permanentes, ou de processo seletivo, no caso de contrato temporário, na forma da legislação distrital sobre a matéria;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — Elaboração própria / s/d:** A fiscalização, controle e regulação das atividades previdenciárias complementares exercidas pela fundação distrital DF-PREVICOM, no tocante às regras tributárias, operacionais e de solidez das reservas técnicas, cabem: - A) à Superintendência Nacional de Previdência Complementar (PREVIC) e ao Tribunal de Contas do Distrito Federal (TCDF). - B) exclusivamente à Assembleia Legislativa do Distrito Federal (CLDF). - C) de forma privativa e indelegável ao Iprev/DF. - D) exclusivamente à Secretaria de Fazenda do Distrito Federal. - E) unicamente ao Conselho Monetário Nacional (CMN). **Gabarito:** A. **Justificativa:** A entidade é supervisionada e fiscalizada pelo órgão federal (PREVIC) e pelo patrocinador, além do controle externo do TCDF.
 
@@ -1060,13 +1393,20 @@ Art. 22. Fica o Poder Executivo autorizado a instituir a Fundação de Previdên
 
 **Art. 38 · LC 932**
 
-Art. 38. Ao titular de cargo efetivo ou vitalício que tenha ingressado na administração direta, autárquica e fundacional do Distrito Federal em data anterior ao do início de funcionamento da DF-PREVICOM é assegurada a permanência no Regime Próprio de Previdência Social do Distrito Federal com os direitos e as obrigações estabelecidas na legislação vigente à época da concessão dos benefícios daquele regime.
-  - § 1º O titular de cargo efetivo de que trata este artigo pode aderir ao regime de previdência complementar instituído por esta Lei Complementar.
-  - § 2º À opção de que trata o § 1º aplica-se o seguinte:
-  - I – deve ser feita até o dia 31 de março de 2022;
-  - II – é irretratável e irrevogável.
-  - § 3º A opção pelo regime de previdência complementar depende da prévia vinculação do servidor à previdência social básica.
-  - § 4º O exercício da opção a que se refere o caput é irrevogável e irretratável, não sendo devida pelos patrocinadores qualquer contrapartida referente ao valor dos descontos já efetuados sobre a base de contribuição acima do limite previsto nesta Lei Complementar.
+**Art. 38.** Ao titular de cargo efetivo ou vitalício que tenha ingressado na administração direta, autárquica e fundacional do Distrito Federal em data anterior ao do início de funcionamento da ==DF-PREVICOM== é assegurada a permanência no ==Regime Próprio== de Previdência Social do Distrito Federal com os direitos e as obrigações estabelecidas na legislação vigente à época da concessão dos benefícios daquele regime.
+
+§ 1º O titular de cargo efetivo de que trata este artigo pode aderir ao regime de ==previdência complementar== instituído por esta Lei Complementar.
+
+§ 2º À opção de que trata o § 1º aplica-se o seguinte:
+
+I – deve ser feita até o dia 31 de março de 2022;
+
+II – é irretratável e irrevogável.
+
+§ 3º A opção pelo regime de ==previdência complementar== depende da prévia vinculação do servidor à previdência social básica.
+
+§ 4º O exercício da opção a que se refere o caput é irrevogável e irretratável, não sendo devida pelos patrocinadores qualquer contrapartida referente ao valor dos descontos já efetuados sobre a base de contribuição acima do limite previsto nesta Lei Complementar.
+
 
 > **Como já foi cobrado — Elaboração própria / s/d:** A manifestação expressa do servidor público distrital estável pela migração do regime previdenciário tradicional para o regime de previdência complementar distrital é ato de natureza revogável e retratável a qualquer momento anterior à concessão de sua aposentadoria pelo Iprev/DF. **Gabarito:** Errado. **Justificativa:** A opção pela migração de regime é irrevogável e irretratável, e não revogável e retratável.
 
@@ -1074,7 +1414,8 @@ Art. 38. Ao titular de cargo efetivo ou vitalício que tenha ingressado na admin
 
 **Art. 18 · LC 932**
 
-Art. 18. Os planos de benefícios complementares são oferecidos na modalidade de contribuição definida.
+**Art. 18.** Os planos de benefícios complementares são oferecidos na modalidade de ==contribuição definida==.
+
 
 > **Como já foi cobrado — Elaboração própria / s/d:** Os planos de benefícios previstos no âmbito da previdência complementar dos servidores públicos do Distrito Federal devem ser estruturados obrigatoriamente e exclusivamente na modalidade de Contribuição Definida (CD). **Gabarito:** Certo. **Justificativa:** Os planos do DF-PREVICOM são ofertados só na modalidade de contribuição definida, e não em benefício definido.
 
@@ -1084,24 +1425,37 @@ Art. 18. Os planos de benefícios complementares são oferecidos na modalidade d
 
 **Art. 201 · CF**
 
-Art. 201. A previdência social será organizada sob a forma do Regime Geral de Previdência Social, de caráter contributivo e de filiação obrigatória, observados critérios que preservem o equilíbrio financeiro e atuarial, e atenderá, na forma da lei, a: (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - I - cobertura dos eventos de incapacidade temporária ou permanente para o trabalho e idade avançada; (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - II - proteção à maternidade, especialmente à gestante; (Redação dada pela Emenda Constitucional nº 20, de 1998)
-  - III - proteção ao trabalhador em situação de desemprego involuntário; (Redação dada pela Emenda Constitucional nº 20, de 1998)
-  - IV - salário-família e auxílio-reclusão para os dependentes dos segurados de baixa renda; (Redação dada pela Emenda Constitucional nº 20, de 1998)
-  - V - pensão por morte do segurado, homem ou mulher, ao cônjuge ou companheiro e dependentes, observado o disposto no § 2º. (Redação dada pela Emenda Constitucional nº 20, de 1998)
-  - § 1º É vedada a adoção de requisitos ou critérios diferenciados para concessão de benefícios, ressalvada, nos termos de lei complementar, a possibilidade de previsão de idade e tempo de contribuição distintos da regra geral para concessão de aposentadoria exclusivamente em favor dos segurados: (Redação dada pela Emenda Constitucional nº 103, de 2019)
-  - I - com deficiência, previamente submetidos a avaliação biopsicossocial realizada por equipe multiprofissional e interdisciplinar; (Incluído pela Emenda Constitucional nº 103, de 2019)
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 201.** A previdência social será organizada sob a forma do Regime Geral de Previdência Social, de caráter contributivo e de filiação obrigatória, observados critérios que preservem o equilíbrio financeiro e atuarial, e atenderá, na forma da lei, a: (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+I - cobertura dos eventos de incapacidade temporária ou permanente para o trabalho e idade avançada; (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+II - proteção à maternidade, especialmente à gestante; (Redação dada pela Emenda Constitucional nº 20, de 1998)
+
+III - proteção ao trabalhador em situação de desemprego involuntário; (Redação dada pela Emenda Constitucional nº 20, de 1998)
+
+IV - salário-família e auxílio-reclusão para os dependentes dos segurados de baixa renda; (Redação dada pela Emenda Constitucional nº 20, de 1998)
+
+V - pensão por morte do segurado, homem ou mulher, ao cônjuge ou companheiro e dependentes, observado o disposto no § 2º. (Redação dada pela Emenda Constitucional nº 20, de 1998)
+
+§ 1º É vedada a adoção de requisitos ou critérios diferenciados para concessão de benefícios, ressalvada, nos termos de lei complementar, a possibilidade de previsão de idade e tempo de contribuição distintos da regra geral para concessão de aposentadoria exclusivamente em favor dos segurados: (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+I - com deficiência, previamente submetidos a avaliação biopsicossocial realizada por equipe multiprofissional e interdisciplinar; (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — Estratégia Concursos / 2023:** João acaba de ingressar no serviço público do Distrito Federal para ocupar cargo efetivo. Antes, era contribuinte individual, inscrito no RGPS. Considerando que já fora instituído o regime de previdência complementar de servidores públicos do Distrito Federal, pode-se afirmar que João será segurado do RPPS/Distrito Federal, mas poderá também optar por contribuir para aquele fundo complementar ou para o Regime Geral de Previdência Social, na condição de segurado facultativo. **Gabarito:** Errado. **Justificativa:** Quem participa de regime próprio não pode ser segurado facultativo do RGPS; resta-lhe a previdência complementar.
 
 **Art. 12 · LC 932**
 
-Art. 12. No caso de autopatrocínio, o participante deve arcar com a integralidade do valor de sua contribuição e da contribuição do patrocinador.
-  - Na hipótese de autopatrocínio parcial, o participante deve arcar com:
-  - I – a totalidade do valor de sua contribuição, antes da redução decorrente do valor de sua remuneração ou subsídio;
-  - II – a parcela de contribuição do patrocinador que foi reduzida.
+**Art. 12.** No caso de autopatrocínio, o participante deve arcar com a integralidade do valor de sua contribuição e da contribuição do ==patrocinador==.
+
+Na hipótese de autopatrocínio parcial, o participante deve arcar com:
+
+I – a totalidade do valor de sua contribuição, antes da redução decorrente do valor de sua remuneração ou subsídio;
+
+II – a parcela de contribuição do ==patrocinador== que foi reduzida.
+
 
 > **Como já foi cobrado — Elaboração própria / s/d:** Conforme a Lei Complementar Distrital nº 932/2017, o participante do regime complementar do DF que sofrer perda da sua remuneração decorrente de afastamento temporário sem remuneração poderá optar por manter o seu plano de previdência complementar mediante o instituto do autopatrocínio, responsabilizando-se pelo pagamento integral de suas contribuições ordinárias mensais mais a parcela devida pelo patrocinador estatal distrital. **Gabarito:** Certo. **Justificativa:** Afastado sem remuneração, o participante mantém o plano pelo autopatrocínio, pagando a sua cota e a do patrocinador.
 
@@ -1109,9 +1463,12 @@ Art. 12. No caso de autopatrocínio, o participante deve arcar com a integralida
 
 **Art. 3 · LC 932**
 
-Art. 3º A implementação da previdência complementar do servidor público efetivo do Distrito Federal importa:
-  - I – na limitação do valor das aposentadorias e pensões a serem concedidas pelo regime próprio de previdência social ao limite máximo estabelecido para os benefícios do regime geral de previdência social; e
-  - II – na limitação do valor da base de cálculo para o custeio do regime próprio de previdência social até o limite máximo estabelecido para os benefícios do regime geral de previdência social.
+**Art. 3º** A implementação da ==previdência complementar== do servidor público efetivo do Distrito Federal importa:
+
+I – na limitação do valor das aposentadorias e pensões a serem concedidas pelo ==regime próprio== de previdência social ao limite máximo estabelecido para os benefícios do regime geral de previdência social; e
+
+II – na limitação do valor da base de cálculo para o custeio do ==regime próprio== de previdência social até o limite máximo estabelecido para os benefícios do regime geral de previdência social.
+
 
 > **Como já foi cobrado — Elaboração própria / s/d:** A Lei Complementar Distrital nº 932/2017 estabelece o teto dos benefícios do RGPS (INSS) como o limite máximo absoluto para a fixação do valor das aposentadorias e pensões por morte concedidas pelo RPPS/DF para os novos servidores públicos efetivos distritais. Sobre a aplicabilidade desse regramento constitucional e legal, assinale a opção correta. - A) A limitação dos proventos ao teto do RGPS atinge de forma retroativa e imediata todos os servidores ativos distritais empossados antes de 2017, independentemente de sua concordância. - B) Os servidores públicos distritais empossados antes da instituição do DF-PREVICOM em hipótese alguma poderão migrar ou ter seus proventos limitados ao teto do RGPS. - C) A limitação aplica-se de forma compulsória e automática aos servidores que ingressarem no serviço público distrital em cargo efetivo a partir da instituição e início de vigência do plano  **Gabarito:** C. **Justificativa:** A limitação ao teto do RGPS vale de forma automática para o servidor novo; o antigo só entra se optar.
 

@@ -84,7 +84,7 @@ const APOSTILAS = [
   "m": "Contabilidade Pública",
   "t": "Contabilidade Pública — apostila por itens do edital (SEEC-DF)",
   "id": "",
-  "kb": 374,
+  "kb": 371,
   "url": "apostilas/contabilidade-publica/Contabilidade_Publica_apostila.pdf",
   "local": true
  },
@@ -92,7 +92,7 @@ const APOSTILAS = [
   "m": "D.Tributário",
   "t": "Direito Tributário — apostila completa (04/09 + itens complementares)",
   "id": "",
-  "kb": 1165,
+  "kb": 1161,
   "url": "apostilas/d-tributario/Direito_Tributario_apostila.pdf",
   "local": true
  },
@@ -100,7 +100,7 @@ const APOSTILAS = [
   "m": "D.Tributário",
   "t": "Legislação Tributária do DF — apostila por itens do edital",
   "id": "",
-  "kb": 617,
+  "kb": 615,
   "url": "apostilas/legislacao-tributaria/Legislacao_Tributaria_apostila.pdf",
   "local": true
  },
@@ -108,7 +108,7 @@ const APOSTILAS = [
   "m": "Direito Civil",
   "t": "Direito Civil — apostila completa (todos os itens do edital + anexo)",
   "id": "",
-  "kb": 4597,
+  "kb": 4592,
   "url": "apostilas/direito-civil/Direito_Civil_apostila.pdf",
   "local": true
  },
@@ -175,7 +175,7 @@ const APOSTILAS = [
   "kb": 1143,
   "url": "apostilas/conhec-df/Conhecimentos_DF_apostila.pdf",
   "local": true
- }
+ },
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
 const APOSTILA_ALIAS = { 'auditoria tributaria df': 'Lei Distrital nº 4.717/2011 (reestrutura a Carreira de Auditoria Tributária do Distrito Federal)', 'redes': 'Redes de Computadores', 'direito constitucional': 'Constitucional', 'lingua portuguesa': 'Português', 'portugues': 'Português' };

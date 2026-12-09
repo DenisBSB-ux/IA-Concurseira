@@ -66,26 +66,46 @@ A lei penal brasileira aplica-se ao crime cometido no território nacional (Art.
 
 **Art. 7 · Decreto-lei 2.848**
 
-Art. 7º Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro:
-  - I - os crimes:
-  - a) contra a vida ou a liberdade do Presidente da República;
-  - b) contra o patrimônio ou a fé pública da União, do Distrito Federal, de Estado, de Território, de Município, de empresa pública, sociedade de economia mista, autarquia ou fundação instituída pelo Poder Público;
-  - c) contra a administração pública, por quem está a seu serviço;
-  - d) de genocídio, quando o agente for brasileiro ou domiciliado no Brasil;
-  - II - os crimes:
-  - a) que, por tratado ou convenção, o Brasil se obrigou a reprimir;
-  - b) praticados por brasileiro;
-  - c) praticados em aeronaves ou embarcações brasileiras, mercantes ou de propriedade privada, quando em território estrangeiro e aí não sejam julgados.
-  - § 1º Nos casos do inciso I, o agente é punido segundo a lei brasileira, ainda que absolvido ou condenado no estrangeiro.
-  - § 2º Nos casos do inciso II, a aplicação da lei brasileira depende do concurso das seguintes condições:
-  - a) entrar o agente no território nacional;
-  - b) ser o fato punível também no país em que foi praticado;
-  - c) estar o crime incluído entre aqueles pelos quais a lei brasileira autoriza a extradição;
-  - d) não ter sido o agente absolvido no estrangeiro ou não ter aí cumprido a pena;
-  - e) não ter sido o agente perdoado no estrangeiro ou, por outro motivo, não estar extinta a punibilidade, segundo a lei mais favorável.
-  - § 3º A lei brasileira aplica-se também ao crime cometido por estrangeiro contra brasileiro fora do Brasil, se, reunidas as condições previstas no parágrafo anterior:
-  - a) não foi pedida ou foi negada a extradição;
-  - b) houve requisição do Ministro da Justiça. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+**Art. 7º** Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro:
+
+I - os crimes:
+
+a) contra a vida ou a liberdade do Presidente da República;
+
+b) contra o patrimônio ou a fé pública da União, do Distrito Federal, de Estado, de Território, de Município, de empresa pública, sociedade de economia mista, autarquia ou fundação instituída pelo Poder Público;
+
+c) contra a administração pública, por quem está a seu serviço;
+
+d) de ==genocídio==, quando o agente for brasileiro ou domiciliado no Brasil;
+
+II - os crimes:
+
+a) que, por tratado ou convenção, o Brasil se obrigou a reprimir;
+
+b) praticados por brasileiro;
+
+c) praticados em aeronaves ou embarcações brasileiras, mercantes ou de propriedade privada, quando em território estrangeiro e aí não sejam julgados.
+
+§ 1º Nos casos do inciso I, o agente é punido segundo a lei brasileira, ainda que absolvido ou condenado no estrangeiro.
+
+§ 2º Nos casos do inciso II, a aplicação da lei brasileira depende do concurso das seguintes condições:
+
+a) entrar o agente no território nacional;
+
+b) ser o fato punível também no país em que foi praticado;
+
+c) estar o crime incluído entre aqueles pelos quais a lei brasileira autoriza a extradição;
+
+d) não ter sido o agente absolvido no estrangeiro ou não ter aí cumprido a pena;
+
+e) não ter sido o agente perdoado no estrangeiro ou, por outro motivo, não estar extinta a punibilidade, segundo a lei mais favorável.
+
+§ 3º A lei brasileira aplica-se também ao crime cometido por estrangeiro contra brasileiro fora do Brasil, se, reunidas as condições previstas no parágrafo anterior:
+
+a) não foi pedida ou foi negada a extradição;
+
+b) houve requisição do Ministro da Justiça. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Considerando as regras estabelecidas no Código Penal sobre a aplicação da lei penal, assinale a opção correta. - A) A pena cumprida no estrangeiro pelo agente sempre atenuará a pena que vier a ser imposta no Brasil pelo mesmo crime, seja essa pena de natureza idêntica ou diversa daquela cumprida fora do país. - B) A mesma regra é adotada para a definição do tempo e a do lugar do crime: considera-se praticado o delito no momento e no lugar da ação ou omissão, sendo irrelevantes o momento ou o local em que se produziu ou deveria produzir-se o resultado. - C) A lei excepcional ou temporária não se aplicará ao fato praticado durante o seu período de vigência se uma lei posterior deixar de considerar o fato como crime ou for de qualquer modo mais favorável ao agente, em estrita observância ao princípio da retroatividade da lei penal mais benéfica. - D) Fica sujeito à lei brasileira, de forma  **Gabarito:** E. **Justificativa:** Crime por estrangeiro contra brasileiro no exterior é extraterritorialidade condicionada e exige requisição do Ministro da Justiça, e não aplicação automática.
 
@@ -95,8 +115,10 @@ Art. 7º Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro:
 
 **Art. 2 · Decreto-lei 2.848**
 
-Art. 2º Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória.
-  - Parágrafo único. A lei posterior, que de qualquer modo favorecer o agente, aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+**Art. 2º** Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória.
+
+Parágrafo único. A lei posterior, que de qualquer modo favorecer o agente, aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A respeito da lei penal no tempo, da aplicação da lei penal no espaço e das imunidades, julgue o seguinte item. Na hipótese de sucessão de leis penais no tempo, é permitido ao juiz aplicar parte de uma lei anterior e parte de uma lei posterior, desde que o resultado seja mais favorável ao réu. **Gabarito:** Errado. **Justificativa:** Na sucessão de leis penais, combinação de leis é permitida: o juiz aplica uma lei inteira, a anterior ou a posterior, a que for mais favorável.
 
@@ -104,7 +126,8 @@ Art. 2º Ninguém pode ser punido por fato que lei posterior deixa de considerar
 
 **Art. 4 · Decreto-lei 2.848**
 
-Art. 4º Considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+**Art. 4º** Considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Em relação ao tempo e ao lugar do crime, julgue o seguinte item. Nos termos do Código Penal, considera-se praticado o crime no momento da ação ou da omissão, ainda que outro seja o momento da produção do resultado. **Gabarito:** Certo. **Justificativa:** Considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o do resultado.
 
@@ -112,7 +135,8 @@ Art. 4º Considera-se praticado o crime no momento da ação ou omissão, ainda 
 
 **Art. 3 · Decreto-lei 2.848**
 
-Art. 3º A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+**Art. 3º** A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Em 1.º de março de 2026, durante situação excepcional de calamidade pública, entrou em vigor lei penal que, expressamente, determinou sua vigência até 30 de junho de 2026, tendo criminalizado determinada conduta relacionada ao desvio de medicamentos destinados ao atendimento emergencial da população. Em 20 de junho de 2026, André, brasileiro, praticou a referida conduta no território brasileiro. Em 10 de julho de 2026, quando já cessada a vigência da lei, foi descoberto o fato e instaurada investigação contra André. Também em 20 de junho de 2026, Bruno, brasileiro, praticou conduta idêntica a bordo de uma embarcação privada brasileira que se encontrava em alto-mar. E Cristiano, brasileiro, praticou, no mesmo dia, a mesma conduta em território estrangeiro, tendo retornado posteriormente ao Brasil. No país estrangeiro, a conduta não era considerada criminosa. Em relação a essa situação hip **Gabarito:** E. **Justificativa:** A lei temporária tem ultratividade para André; Bruno responde pela territorialidade em embarcação brasileira; Cristiano não se enquadra na extraterritorialidade.
 
@@ -122,7 +146,8 @@ Art. 3º A lei excepcional ou temporária, embora decorrido o período de sua du
 
 **Art. 6 · Decreto-lei 2.848**
 
-Art. 6º Considera-se praticado o crime no lugar em que ocorreu a ação ou omissão, no todo ou em parte, bem como onde se produziu ou deveria produzir-se o resultado. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+**Art. 6º** Considera-se praticado o crime no lugar em que ocorreu a ação ou omissão, no todo ou em parte, bem como onde se produziu ou deveria produzir-se o resultado. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** A respeito dos princípios fundamentais do direito penal e da aplicação da lei penal, julgue o próximo item, considerando o entendimento do STF. Considere que, em auditoria externa realizada por tribunal de contas estadual, tenha sido constatado que uma empresa estrangeira sediada fora do Brasil havia pagado vantagem indevida a servidor público estadual para obter contrato administrativo. Nesse caso hipotético, por se tratar de crime praticado parcialmente no exterior e parcialmente no Brasil, a lei penal brasileira aplica-se apenas ao servidor público, não alcançando o empresário estrangeiro. **Gabarito:** Errado. **Justificativa:** Pela ubiquidade, crime em parte no Brasil alcança todos os envolvidos, inclusive o empresário estrangeiro, e não apenas o servidor.
 
@@ -130,9 +155,12 @@ Art. 6º Considera-se praticado o crime no lugar em que ocorreu a ação ou omis
 
 **Art. 5 · Decreto-lei 2.848**
 
-Art. 5º Aplica-se a lei brasileira, sem prejuízo de convenções, tratados e regras de direito internacional, ao crime cometido no território nacional.
-  - § 1º Para os efeitos penais, consideram-se como extensão do território nacional as embarcações e aeronaves brasileiras, de natureza pública ou a serviço do governo brasileiro, onde quer que se encontrem, bem como as aeronaves e as embarcações brasileiras, mercantes ou de propriedade privada, que se achem, respectivamente, no espaço aéreo correspondente ou em alto-mar.
-  - § 2º É também aplicável a lei brasileira aos crimes praticados a bordo de aeronaves ou embarcações estrangeiras de propriedade privada, achando-se aquelas em pouso no território nacional ou em vôo no espaço aéreo correspondente, e estas em porto ou mar territorial do Brasil. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+**Art. 5º** Aplica-se a lei brasileira, sem prejuízo de convenções, tratados e regras de direito internacional, ao crime cometido no território nacional.
+
+§ 1º Para os efeitos penais, consideram-se como extensão do território nacional as embarcações e aeronaves brasileiras, de natureza pública ou a serviço do governo brasileiro, onde quer que se encontrem, bem como as aeronaves e as embarcações brasileiras, mercantes ou de propriedade privada, que se achem, respectivamente, no espaço aéreo correspondente ou em ==alto-mar==.
+
+§ 2º É também aplicável a lei brasileira aos crimes praticados a bordo de aeronaves ou embarcações estrangeiras de propriedade privada, achando-se aquelas em pouso no território nacional ou em vôo no espaço aéreo correspondente, e estas em porto ou mar territorial do Brasil. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Durante operação de fiscalização em águas internacionais (alto-mar), uma embarcação brasileira de propriedade privada foi flagrada transportando substâncias entorpecentes. As autoridades estrangeiras permitiram que o Brasil conduzisse a investigação e eventual processo criminal, já que a embarcação estava registrada no Brasil. Com base na situação hipotética precedente e no disposto no CP, julgue o item abaixo. Como o crime ocorreu fora do território brasileiro, em alto-mar, e não envolveu embarcação pública, a lei penal brasileira não pode ser aplicada ao caso. **Gabarito:** Errado. **Justificativa:** Embarcação privada brasileira em alto-mar é território por extensão e a lei brasileira se aplica, e não não pode ser aplicada.
 
@@ -140,7 +168,8 @@ Art. 5º Aplica-se a lei brasileira, sem prejuízo de convenções, tratados e r
 
 **Art. 10 · Decreto-lei 2.848**
 
-Art. 10. O dia do começo inclui-se no cômputo do prazo. Contam-se os dias, os meses e os anos pelo calendário comum. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+**Art. 10.** O dia do começo inclui-se no cômputo do prazo. Contam-se os dias, os meses e os anos pelo calendário comum. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Acerca da aplicação da lei penal, julgue o item que se seguem. De acordo com a teoria que determina o tempo do crime, para efeitos penais, não se computa no prazo o dia em que este se inicia, incluindo-se, porém, o dia de seu vencimento. **Gabarito:** Errado. **Justificativa:** No prazo penal inclui-se o dia do começo e exclui-se o dia do vencimento.
 
@@ -150,18 +179,30 @@ Art. 10. O dia do começo inclui-se no cômputo do prazo. Contam-se os dias, os 
 
 **Art. 5 · CF**
 
-Art. 5º Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos termos seguintes:
-  - I - homens e mulheres são iguais em direitos e obrigações, nos termos desta Constituição;
-  - II - ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei;
-  - III - ninguém será submetido a tortura nem a tratamento desumano ou degradante;
-  - IV - é livre a manifestação do pensamento, sendo vedado o anonimato;
-  - V - é assegurado o direito de resposta, proporcional ao agravo, além da indenização por dano material, moral ou à imagem;
-  - VI - é inviolável a liberdade de consciência e de crença, sendo assegurado o livre exercício dos cultos religiosos e garantida, na forma da lei, a proteção aos locais de culto e a suas liturgias;
-  - VII - é assegurada, nos termos da lei, a prestação de assistência religiosa nas entidades civis e militares de internação coletiva;
-  - VIII - ninguém será privado de direitos por motivo de crença religiosa ou de convicção filosófica ou política, salvo se as invocar para eximir-se de obrigação legal a todos imposta e recusar-se a cumprir prestação alternativa, fixada em lei;
-  - IX - é livre a expressão da atividade intelectual, artística, científica e de comunicação, independentemente de censura ou licença;
-  - X - são invioláveis a intimidade, a vida privada, a honra e a imagem das pessoas, assegurado o direito a indenização pelo dano material ou moral decorrente de sua violação;
-  - (…) trecho; veja o artigo completo no ⚖️ da questão.
+**Art. 5º** Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos termos seguintes:
+
+I - homens e mulheres são iguais em direitos e obrigações, nos termos desta Constituição;
+
+II - ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei;
+
+III - ninguém será submetido a tortura nem a tratamento desumano ou degradante;
+
+IV - é livre a manifestação do pensamento, sendo vedado o anonimato;
+
+V - é assegurado o direito de resposta, proporcional ao agravo, além da indenização por dano material, moral ou à imagem;
+
+VI - é inviolável a liberdade de consciência e de crença, sendo assegurado o livre exercício dos cultos religiosos e garantida, na forma da lei, a proteção aos locais de culto e a suas liturgias;
+
+VII - é assegurada, nos termos da lei, a prestação de assistência religiosa nas entidades civis e militares de internação coletiva;
+
+VIII - ninguém será privado de direitos por motivo de crença religiosa ou de convicção filosófica ou política, salvo se as invocar para eximir-se de obrigação legal a todos imposta e recusar-se a cumprir prestação alternativa, fixada em lei;
+
+IX - é livre a expressão da atividade intelectual, artística, científica e de comunicação, independentemente de censura ou licença;
+
+X - são invioláveis a intimidade, a vida privada, a honra e a imagem das pessoas, assegurado o direito a indenização pelo dano material ou moral decorrente de sua violação;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Em relação à aplicação da lei penal no tempo, à eficácia de sentença estrangeira em âmbito penal e aos crimes contra apessoa, julgue o item a seguir. Considere que um agente tenha praticado um crime na vigência da Lei A, mais favorável ao agente, e que, posteriormente, essa lei tenha sido revogada pela Lei B, mais prejudicial a ele. Nessa situação, mesmo que tenha sido revogada, a Lei A ainda produzirá efeitos e será aplicável aos fatos praticados sob sua vigência, em razão do fenômeno da ultratividade da lei penal mais benéfica. **Gabarito:** Certo. **Justificativa:** A lei mais favorável revogada por lei mais gravosa continua aplicável aos fatos praticados sob sua vigência, por ultratividade.
 
@@ -228,48 +269,70 @@ O resultado, de que depende a existência do crime, só é imputável a quem lhe
 
 **Art. 13 · Decreto-lei 2.848**
 
-Art. 13. O resultado, de que depende a existência do crime, somente é imputável a quem lhe deu causa. Considera-se causa a ação ou omissão sem a qual o resultado não teria ocorrido.
-  - § 1º A superveniência de causa relativamente independente exclui a imputação quando, por si só, produziu o resultado; os fatos anteriores, entretanto, imputam-se a quem os praticou.
-  - § 2º A omissão é penalmente relevante quando o omitente devia e podia agir para evitar o resultado. O dever de agir incumbe a quem:
-  - a) tenha por lei obrigação de cuidado, proteção ou vigilância;
-  - b) de outra forma, assumiu a responsabilidade de impedir o resultado;
-  - c) com seu comportamento anterior, criou o risco da ocorrência do resultado. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+**Art. 13.** O ==resultado==, de que depende a existência do crime, somente é ==imputável== a quem lhe deu ==causa==. Considera-se ==causa== a ==ação ou omissão== sem a qual o ==resultado== não teria ocorrido.
+
+§ 1º A superveniência de ==causa== relativamente independente exclui a imputação quando, por si só, produziu o ==resultado==; os fatos anteriores, entretanto, imputam-se a quem os praticou.
+
+§ 2º A omissão é penalmente relevante quando o omitente devia e podia agir para evitar o ==resultado==. O dever de agir incumbe a quem:
+
+a) tenha por lei obrigação de cuidado, proteção ou vigilância;
+
+b) de outra forma, assumiu a responsabilidade de impedir o ==resultado==;
+
+c) com seu comportamento anterior, criou o risco da ocorrência do ==resultado==. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Penal, julgue o item a seguir. O resultado de que depende a existência do crime somente é imputável a quem lhe deu causa, considerando-se causa a ação ou omissão sem a qual o resultado não teria ocorrido. **Gabarito:** Certo. **Justificativa:** O resultado só é imputável a quem lhe deu causa, entendida como a ação ou omissão sem a qual o resultado não teria ocorrido.
 
 **Art. 14 · Decreto-lei 2.848**
 
-Art. 14. Diz-se o crime:
-  - I - consumado, quando nele se reúnem todos os elementos de sua definição legal;
-  - II - tentado, quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente.
-  - Pena da tentativa
-  - Parágrafo único. Salvo disposição em contrário, pune-se a tentativa com a pena correspondente ao crime consumado, diminuída de um a dois terços. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+**Art. 14.** Diz-se o crime:
+
+I - consumado, quando nele se reúnem todos os elementos de sua definição legal;
+
+II - tentado, quando, ==iniciada a execução==, não se consuma por circunstâncias alheias à vontade do agente.
+
+Pena da ==tentativa==
+
+Parágrafo único. Salvo disposição em contrário, pune-se a ==tentativa== com a pena correspondente ao crime consumado, diminuída de um a dois terços. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Penal, julgue o item a seguir. Haverá tentativa quando o agente, iniciada a execução, deixar de consumar o crime por sua própria vontade. **Gabarito:** Errado. **Justificativa:** Tentativa exige que a consumação não ocorra por circunstâncias alheias à vontade do agente; se ele desiste por própria vontade, há desistência voluntária.
 
 **Art. 23 · Decreto-lei 2.848**
 
-Art. 23. Não há crime quando o agente pratica o fato:
-  - I - em estado de necessidade;
-  - II - em legítima defesa; (Vide ADPF nº 779/2021)
-  - III - em estrito cumprimento de dever legal ou no exercício regular de direito.
-  - Parágrafo único. O agente, em qualquer das hipóteses deste artigo, responderá pelo excesso doloso ou culposo. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+**Art. 23.** Não há crime quando o agente pratica o fato:
+
+I - em estado de necessidade;
+
+II - em legítima defesa; (Vide ADPF nº 779/2021)
+
+III - em estrito cumprimento de dever legal ou no exercício regular de direito.
+
+Parágrafo único. O agente, em qualquer das hipóteses deste artigo, responderá pelo excesso doloso ou culposo. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Penal, julgue o item a seguir. Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito. **Gabarito:** Certo. **Justificativa:** O estado de necessidade, a legítima defesa, o estrito cumprimento de dever legal e o exercício regular de direito são causas de exclusão da ilicitude.
 
 **Art. 20 · Decreto-lei 2.848**
 
-Art. 20. O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.
-  - § 1º É isento de pena quem, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que, se existisse, tornaria a ação legítima. Não há isenção de pena quando o erro deriva de culpa e o fato é punível como crime culposo.
-  - § 2º Responde pelo crime o terceiro que determina o erro.
-  - § 3º O erro quanto à pessoa contra a qual o crime é praticado não isenta de pena. Não se consideram, neste caso, as condições ou qualidades da vítima, senão as da pessoa contra quem o agente queria praticar o crime. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+**Art. 20.** O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.
+
+§ 1º É isento de pena quem, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que, se existisse, tornaria a ação legítima. Não há isenção de pena quando o erro deriva de culpa e o fato é punível como crime culposo.
+
+§ 2º Responde pelo crime o terceiro que determina o erro.
+
+§ 3º O erro quanto à pessoa contra a qual o crime é praticado não isenta de pena. Não se consideram, neste caso, as condições ou qualidades da vítima, senão as da pessoa contra quem o agente queria praticar o crime. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Penal, julgue o item a seguir. O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas permite a punição por crime culposo, se previsto em lei. **Gabarito:** Certo. **Justificativa:** O erro sobre elemento constitutivo do tipo exclui o dolo, mas permite punir por crime culposo, se previsto em lei.
 
 **Art. 21 · Decreto-lei 2.848**
 
-Art. 21. O desconhecimento da lei é inescusável. O erro sobre a ilicitude do fato, se inevitável, isenta de pena; se evitável, poderá diminuí-la de um sexto a um terço.
-  - Parágrafo único. Considera-se evitável o erro se o agente atua ou se omite sem a consciência da ilicitude do fato, quando lhe era possível, nas circunstâncias, ter ou atingir essa consciência. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+**Art. 21.** O desconhecimento da lei é inescusável. O erro sobre a ilicitude do fato, se inevitável, isenta de pena; se evitável, poderá diminuí-la de um sexto a um terço.
+
+Parágrafo único. Considera-se evitável o erro se o agente atua ou se omite sem a consciência da ilicitude do fato, quando lhe era possível, nas circunstâncias, ter ou atingir essa consciência. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+
 
 > **Como já foi cobrado (questão inédita):** Com base no Código Penal, julgue o item a seguir. O desconhecimento da lei isenta o agente de pena, ainda que o erro sobre a ilicitude do fato seja evitável. **Gabarito:** Errado. **Justificativa:** O desconhecimento da lei é inescusável; só o erro sobre a ilicitude inevitável isenta, e o evitável apenas reduz a pena, não isenta.
 
@@ -325,10 +388,14 @@ Segundo o Art. 18, o crime é doloso quando o agente quis o resultado ou assumiu
 
 **Art. 18 · Decreto-lei 2.848**
 
-Art. 18. Diz-se o crime:
-  - I - doloso, quando o agente quis o resultado ou assumiu o risco de produzi-lo;
-  - II - culposo, quando o agente deu causa ao resultado por imprudência, negligência ou imperícia.
-  - Parágrafo único. Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+**Art. 18.** Diz-se o crime:
+
+I - doloso, quando o agente quis o ==resultado== ou assumiu o risco de produzi-lo;
+
+II - culposo, quando o agente deu causa ao ==resultado== por imprudência, ==negligência== ou imperícia.
+
+Parágrafo único. Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** Hodiernamente, no que concerne aos elementos do crime, o dolo e a culpa são integrantes - A) da punibilidade. - B) da culpabilidade. - C) do fato típico. - D) da potencial consciência da ilicitude. - E) da antijuridicidade. **Gabarito:** C. **Justificativa:** Dolo e culpa integram o fato típico, na conduta, e não a culpabilidade.
 
@@ -398,9 +465,12 @@ Os crimes de falsidade protegem a fé pública, e o sujeito passivo é a coletiv
 
 **Art. 299 · Decreto-lei 2.848**
 
-Art. 299. Omitir, em documento público ou particular, declaração que dele devia constar, ou nele inserir ou fazer inserir declaração falsa ou diversa da que devia ser escrita, com o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante:
-  - Pena - reclusão, de um a cinco anos, e multa, se o documento é público, e reclusão, de um a três anos, e multa, se o documento é particular.
-  - Parágrafo único. Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, ou se a falsificação ou alteração é de assentamento de registo civil, aumenta-se a pena de sexta parte.
+**Art. 299.** Omitir, em ==documento público== ou particular, declaração que dele devia constar, ou nele inserir ou fazer inserir ==declaração falsa== ou diversa da que devia ser escrita, com o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante:
+
+Pena - reclusão, de um a cinco anos, e multa, se o documento é público, e reclusão, de um a três anos, e multa, se o documento é particular.
+
+Parágrafo único. Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, ou se a falsificação ou alteração é de assentamento de registo civil, aumenta-se a pena de sexta parte.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item que se segue, em relação aos crimes em espécie, de acordo com o disposto no Código Penal e o entendimento do STJ. A inserção de declaração falsa em documento de inscrição definitiva da Ordem dos Advogados do Brasil caracteriza, para fins penais, falsidade ideológica de documento particular. **Gabarito:** Certo. **Justificativa:** Declaração falsa em documento de inscrição na OAB é falsidade ideológica de documento particular, segundo o STJ.
 
@@ -410,15 +480,24 @@ Art. 299. Omitir, em documento público ou particular, declaração que dele dev
 
 **Art. 297 · Decreto-lei 2.848**
 
-Art. 297. Falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro:
-  - Pena - reclusão, de dois a seis anos, e multa.
-  - § 1º Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.
-  - § 2º Para os efeitos penais, equiparam-se a documento público o emanado de entidade paraestatal, o título ao portador ou transmissível por endosso, as ações de sociedade comercial, os livros mercantis e o testamento particular.
-  - § 3º Nas mesmas penas incorre quem insere ou faz inserir:
-  - I - na folha de pagamento ou em documento de informações que seja destinado a fazer prova perante a previdência social, pessoa que não possua a qualidade de segurado obrigatório;
-  - II - na Carteira de Trabalho e Previdência Social do empregado ou em documento que deva produzir efeito perante a previdência social, declaração falsa ou diversa da que deveria ter sido escrita;
-  - III - em documento contábil ou em qualquer outro documento relacionado com as obrigações da empresa perante a previdência social, declaração falsa ou diversa da que deveria ter constado. (Parágrafo acrescido pela Lei nº 9.983, de 14/7/2000, publicada no DOU de 17/7/2000, em vigor 90 dias após a publicação)
-  - § 4º Nas mesmas penas incorre quem omite, nos documentos mencionados no § 3º, nome do segurado e seus dados pessoais, a remuneração, a vigência do contrato de trabalho ou de prestação de serviços. (Parágrafo acrescido pela Lei nº 9.983, de 14/7/2000, publicada no DOU de 17/7/2000, em vigor 90 dias após a publicação)
+**Art. 297.** Falsificar, no todo ou em parte, ==documento público==, ou alterar ==documento público== verdadeiro:
+
+Pena - reclusão, de dois a seis anos, e multa.
+
+§ 1º Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.
+
+§ 2º Para os efeitos penais, equiparam-se a ==documento público== o emanado de entidade paraestatal, o título ao portador ou transmissível por endosso, as ações de sociedade comercial, os livros mercantis e o testamento particular.
+
+§ 3º Nas mesmas penas incorre quem insere ou faz inserir:
+
+I - na folha de pagamento ou em documento de informações que seja destinado a fazer prova perante a previdência social, pessoa que não possua a qualidade de segurado obrigatório;
+
+II - na Carteira de Trabalho e Previdência Social do empregado ou em documento que deva produzir efeito perante a previdência social, ==declaração falsa== ou diversa da que deveria ter sido escrita;
+
+III - em documento contábil ou em qualquer outro documento relacionado com as obrigações da empresa perante a previdência social, ==declaração falsa== ou diversa da que deveria ter constado. (Parágrafo acrescido pela Lei nº 9.983, de 14/7/2000, publicada no DOU de 17/7/2000, em vigor 90 dias após a publicação)
+
+§ 4º Nas mesmas penas incorre quem omite, nos documentos mencionados no § 3º, nome do segurado e seus dados pessoais, a remuneração, a vigência do contrato de trabalho ou de prestação de serviços. (Parágrafo acrescido pela Lei nº 9.983, de 14/7/2000, publicada no DOU de 17/7/2000, em vigor 90 dias após a publicação)
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Ainda de acordo com as disposições do Código Penal e das leis penais especiais, julgue o item subsequente. Configura crime de falsificação de documento público a alteração material de testamento particular, de livros mercantis e dos títulos ao portador ou transmissíveis por endosso. **Gabarito:** Certo. **Justificativa:** Testamento particular, livros mercantis e títulos ao portador ou transmissíveis por endosso equiparam-se a documento público; sua alteração é falsificação de documento público.
 
@@ -428,14 +507,22 @@ Art. 297. Falsificar, no todo ou em parte, documento público, ou alterar docume
 
 **Art. 289 · Decreto-lei 2.848**
 
-Art. 289. Falsificar, fabricando-a ou alterando-a, moeda metálica ou papel-moeda de curso legal no país ou no estrangeiro:
-  - Pena - reclusão, de três a doze anos, e multa.
-  - § 1º Nas mesmas penas incorre quem, por conta própria ou alheia, importa ou exporta, adquire, vende, troca, cede, empresta, guarda ou introduz na circulação moeda falsa.
-  - § 2º Quem, tendo recebido de boa fé, como verdadeira, moeda falsa ou alterada, a restitui à circulação, depois de conhecer a falsidade, é punido com detenção, de seis meses a dois anos, e multa.
-  - § 3º É punido com reclusão, de três a quinze anos, e multa, o funcionário público ou diretor, gerente, ou fiscal de banco de emissão que fabrica, emite ou autoriza a fabricação ou emissão:
-  - I - de moeda com título ou peso inferior ao determinado em lei;
-  - II - de papel-moeda em quantidade superior à autorizada.
-  - § 4º Nas mesmas penas incorre quem desvia e faz circular moeda, cuja circulação não estava ainda autorizada.
+**Art. 289.** Falsificar, fabricando-a ou alterando-a, moeda metálica ou papel-moeda de curso legal no país ou no estrangeiro:
+
+Pena - reclusão, de três a doze anos, e multa.
+
+§ 1º Nas mesmas penas incorre quem, por conta própria ou alheia, importa ou exporta, adquire, vende, troca, cede, empresta, guarda ou introduz na circulação ==moeda falsa==.
+
+§ 2º Quem, tendo recebido de boa fé, como verdadeira, ==moeda falsa== ou alterada, a restitui à circulação, depois de conhecer a falsidade, é punido com detenção, de seis meses a dois anos, e multa.
+
+§ 3º É punido com reclusão, de três a quinze anos, e multa, o funcionário público ou diretor, gerente, ou fiscal de banco de emissão que fabrica, emite ou autoriza a fabricação ou emissão:
+
+I - de moeda com título ou peso inferior ao determinado em lei;
+
+II - de papel-moeda em quantidade superior à autorizada.
+
+§ 4º Nas mesmas penas incorre quem desvia e faz circular moeda, cuja circulação não estava ainda autorizada.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Em relação à ação penal e à competência para seu processamento e julgamento, julgue o item a seguir de acordo com a jurisprudência dos tribunais superiores. Considere que Carlos tenha sido preso ao tentar comprar produtos eletrônicos, utilizando cédulas grosseiramente falsificadas, em uma loja de departamentos localizada dentro de um shopping. Nesse caso, Carlos cometeu o crime de moeda falsa e deverá ser julgado pela justiça federal. **Gabarito:** Errado. **Justificativa:** Cédula falsificada de forma grosseira afasta moeda falsa; o fato pode ser estelionato, de competência estadual.
 
@@ -445,8 +532,10 @@ Art. 289. Falsificar, fabricando-a ou alterando-a, moeda metálica ou papel-moed
 
 **Art. 307 · Decreto-lei 2.848**
 
-Art. 307. Atribuir-se ou atribuir a terceiro falsa identidade para obter vantagem, em proveito próprio ou alheio, ou para causar dano a outrem:
-  - Pena - detenção, de três meses a um ano, ou multa, se o fato não constitui elementos de crime mais grave.
+**Art. 307.** Atribuir-se ou atribuir a terceiro ==falsa identidade== para obter vantagem, em proveito próprio ou alheio, ou para causar dano a outrem:
+
+Pena - detenção, de três meses a um ano, ou multa, se o fato não constitui elementos de crime mais grave.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Em relação aos crimes contra a pessoa e contra a fé pública, julgue o item a seguir. A conduta de atribuir-se falsa identidade perante autoridade policial é atípica quando ocorre em evidente exercício de autodefesa. **Gabarito:** Errado. **Justificativa:** Atribuir-se falsa identidade perante autoridade policial é típico, ainda que em autodefesa, e não atípico.
 
@@ -456,43 +545,65 @@ Art. 307. Atribuir-se ou atribuir a terceiro falsa identidade para obter vantage
 
 **Art. 296 · Decreto-lei 2.848**
 
-Art. 296. Falsificar, fabricando-os ou alterando-os:
-  - I - selo público destinado a autenticar atos oficiais da União, de Estado ou de Município;
-  - II - selo ou sinal atribuído por lei a entidade de direito público, ou a autoridade, ou sinal público de tabelião:
-  - Pena - reclusão, de dois a seis anos, e multa.
-  - § 1º Incorre nas mesmas penas:
-  - I - quem faz uso do selo ou sinal falsificado;
-  - II - quem utiliza indevidamente o selo ou sinal verdadeiro em prejuízo de outrem ou em proveito próprio ou alheio;
-  - III - quem altera, falsifica ou faz uso indevido de marcas, logotipos, siglas ou quaisquer outros símbolos utilizados ou identificadores de órgãos ou entidades da Administração Pública. (Inciso acrescido pela Lei nº 9.983, de 14/7/2000, publicada no DOU de 17/7/2000, em vigor 90 dias após a publicação)
-  - § 2º Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.
+**Art. 296.** Falsificar, fabricando-os ou alterando-os:
+
+I - selo público destinado a autenticar atos oficiais da União, de Estado ou de Município;
+
+II - selo ou sinal atribuído por lei a entidade de direito público, ou a autoridade, ou sinal público de tabelião:
+
+Pena - reclusão, de dois a seis anos, e multa.
+
+§ 1º Incorre nas mesmas penas:
+
+I - quem faz uso do selo ou sinal falsificado;
+
+II - quem utiliza indevidamente o selo ou sinal verdadeiro em prejuízo de outrem ou em proveito próprio ou alheio;
+
+III - quem altera, falsifica ou faz uso indevido de marcas, logotipos, siglas ou quaisquer outros símbolos utilizados ou identificadores de órgãos ou entidades da Administração Pública. (Inciso acrescido pela Lei nº 9.983, de 14/7/2000, publicada no DOU de 17/7/2000, em vigor 90 dias após a publicação)
+
+§ 2º Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Agindo com consciência e vontade de criar documento como se verdadeiro fosse, Silvio falsificou sinal público de tabelião, fabricando-o, a fim de subscrever, como se tabelião substituto fosse, ato notarial de reconhecimento das firmas de Natalia e de Ana apostas em instrumento particular de cessão de direitos que tinha por objeto a gleba de terras. Assinale a opção que apresenta o tipo penal praticado por Silvio na situação hipotética precedente. - A) falsificação de documento público - B) falsificação de sinal público de tabelião - C) falso reconhecimento de firma ou letra - D) falsificação de papéis públicos - E) uso de sinal público de tabelião falsificado **Gabarito:** B. **Justificativa:** Falsificar, fabricando-o, sinal público de tabelião é crime autônomo de falsificação de sinal, e não falsificação de documento público.
 
 **Art. 298 · Decreto-lei 2.848**
 
-Art. 298. Falsificar, no todo ou em parte, documento particular ou alterar documento particular verdadeiro:
-  - Pena - reclusão, de um a cinco anos, e multa.
-  - Parágrafo único. Para fins do disposto no caput, equipara-se a documento particular o cartão de crédito ou débito. (Parágrafo único acrescido pela Lei nº 12.737, de 30/11/2012, publicada no DOU de 3/12/2012, em vigor 120 dias após a publicação)
+**Art. 298.** Falsificar, no todo ou em parte, documento particular ou alterar documento particular verdadeiro:
+
+Pena - reclusão, de um a cinco anos, e multa.
+
+Parágrafo único. Para fins do disposto no caput, equipara-se a documento particular o cartão de crédito ou débito. (Parágrafo único acrescido pela Lei nº 12.737, de 30/11/2012, publicada no DOU de 3/12/2012, em vigor 120 dias após a publicação)
+
 
 > **Como já foi cobrado — CEBRASPE / 2024:** No que se refere aos crimes em espécie previstos no Código Penal, julgue os itens a seguir, considerando, quando couber, o entendimento dos tribunais superiores. A prática da clonagem de cartão de crédito constitui o crime de falsidade ideológica. **Gabarito:** Errado. **Justificativa:** Clonagem de cartão de crédito é falsificação de documento particular por equiparação, e não falsidade ideológica.
 
 **Art. 1 · Lei 8.137**
 
-Art. 1º Constitui crime contra a ordem tributária suprimir ou reduzir tributo, ou contribuição social e qualquer acessório, mediante as seguintes condutas:
-  - I - omitir informação, ou prestar declaração falsa às autoridades fazendárias;
-  - II - fraudar a fiscalização tributária, inserindo elementos inexatos, ou omitindo operação de qualquer natureza, em documento ou livro exigido pela lei fiscal;
-  - III - falsificar ou alterar nota fiscal, fatura, duplicata, nota de venda, ou qualquer outro documento relativo à operação tributável;
-  - IV - elaborar, distribuir, fornecer, emitir ou utilizar documento que saiba ou deva saber falso ou inexato;
-  - V - negar ou deixar de fornecer, quando obrigatório, nota fiscal ou documento equivalente, relativa a venda de mercadoria ou prestação de serviço, efetivamente realizada, ou fornecê-la em desacordo com a legislação.
-  - Pena - reclusão de 2 (dois) a 5 (cinco) anos, e multa.
-  - Parágrafo único. A falta de atendimento da exigência da autoridade, no prazo de 10 (dez) dias, que poderá ser convertido em horas em razão da maior ou menor complexidade da matéria ou da dificuldade quanto ao atendimento da exigência, caracteriza a infração prevista no inciso V.
+**Art. 1º** Constitui crime contra a ordem tributária suprimir ou reduzir tributo, ou contribuição social e qualquer acessório, mediante as seguintes condutas:
+
+I - omitir informação, ou prestar ==declaração falsa== às autoridades fazendárias;
+
+II - fraudar a fiscalização tributária, inserindo elementos inexatos, ou omitindo operação de qualquer natureza, em documento ou livro exigido pela lei fiscal;
+
+III - falsificar ou alterar nota fiscal, fatura, duplicata, nota de venda, ou qualquer outro documento relativo à operação tributável;
+
+IV - elaborar, distribuir, fornecer, emitir ou utilizar documento que saiba ou deva saber falso ou inexato;
+
+V - negar ou deixar de fornecer, quando obrigatório, nota fiscal ou documento equivalente, relativa a venda de mercadoria ou prestação de serviço, efetivamente realizada, ou fornecê-la em desacordo com a legislação.
+
+Pena - reclusão de 2 (dois) a 5 (cinco) anos, e multa.
+
+Parágrafo único. A falta de atendimento da exigência da autoridade, no prazo de 10 (dez) dias, que poderá ser convertido em horas em razão da maior ou menor complexidade da matéria ou da dificuldade quanto ao atendimento da exigência, caracteriza a infração prevista no inciso V.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Em relação às condutas típicas previstas no Código Penal brasileiro e em leis específicas, julgue o item a seguir. Configura o crime de falsidade ideológica fazer declaração falsa ou omitir declaração sobre rendas, bens ou fatos, para eximir-se, total ou parcialmente, do pagamento do imposto sobre a renda das pessoas físicas (IRPF). **Gabarito:** Errado. **Justificativa:** Declaração falsa ou omissão sobre rendas para fugir do imposto de renda é crime contra a ordem tributária, e não falsidade ideológica.
 
 **Art. 300 · Decreto-lei 2.848**
 
-Art. 300. Reconhecer, como verdadeira, no exercício de função pública, firma ou letra que o não seja:
-  - Pena - reclusão, de um a cinco anos, e multa, se o documento é público; e de um a três anos, e multa, se o documento é particular.
+**Art. 300.** Reconhecer, como verdadeira, no exercício de função pública, firma ou letra que o não seja:
+
+Pena - reclusão, de um a cinco anos, e multa, se o documento é público; e de um a três anos, e multa, se o documento é particular.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Paulo, tabelião, no exercício da sua função pública, reconheceu como verdadeira uma falsa assinatura, por extenso, aposta em um documento, embora tivesse conhecimento de sua falsidade. Assinale a opção correta acerca do delito praticado por Paulo nessa situação hipotética. - A) O delito em questão pressupõe um comportamento comissivo do agente, não podendo, assim, ser caracterizado quando a conduta for praticada via omissão imprópria. - B) Paulo cometeu crime comum com relação ao sujeito ativo. - C) Há previsão legal da modalidade de natureza culposa do delito praticado por Paulo. - D) O sujeito passivo do delito praticado por Paulo é o Estado, além das pessoas que, de alguma forma, tenham sido prejudicadas em razão do comportamento praticado por ele. - E) Inadmite-se a tentativa no delito em questão, pois ele se consuma quando o agente, efetivamente, mesmo tendo conhecimento de que a as **Gabarito:** D. **Justificativa:** Tabelião que reconhece como verdadeira firma que sabe falsa pratica falso reconhecimento de firma; o Estado e os prejudicados são sujeitos passivos, e não crime comum nem culposo.
 
@@ -568,12 +679,18 @@ Para os efeitos penais, funcionário público é quem exerce cargo, emprego ou f
 
 **Art. 312 · Decreto-lei 2.848**
 
-Art. 312. Apropriar-se o funcionário público de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou desviá-lo, em proveito próprio ou alheio:
-  - Pena - reclusão, de dois a doze anos, e multa.
-  - § 1º Aplica-se a mesma pena, se o funcionário público, embora não tendo a posse do dinheiro, valor ou bem, o subtrai, ou concorre para que seja subtraído, em proveito próprio ou alheio, valendo-se de facilidade que lhe proporciona a qualidade de funcionário.
-  - § 2º Se o funcionário concorre culposamente para o crime de outrem:
-  - Pena - detenção, de três meses a um ano.
-  - § 3º No caso do parágrafo anterior, a reparação do dano, se precede a sentença irrecorrível, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta.
+**Art. 312.** Apropriar-se o ==funcionário público== de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou desviá-lo, em proveito próprio ou alheio:
+
+Pena - reclusão, de dois a doze anos, e multa.
+
+§ 1º Aplica-se a mesma pena, se o ==funcionário público==, embora não tendo a posse do dinheiro, valor ou bem, o subtrai, ou concorre para que seja subtraído, em proveito próprio ou alheio, valendo-se de facilidade que lhe proporciona a qualidade de funcionário.
+
+§ 2º Se o funcionário concorre culposamente para o crime de outrem:
+
+Pena - detenção, de três meses a um ano.
+
+§ 3º No caso do parágrafo anterior, a reparação do dano, se precede a sentença irrecorrível, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Em relação aos delitos em espécie da parte especial do Código Penal, bem como aos previstos em leis penais especiais, julgue o item seguinte. No peculato culposo, a reparação do dano após a sentença condenatória transitada em julgado é causa de extinção da punibilidade do agente. **Gabarito:** Errado. **Justificativa:** No peculato culposo, a reparação após o trânsito em julgado reduz pela metade a pena imposta, e não extingue a punibilidade.
 
@@ -583,11 +700,16 @@ Art. 312. Apropriar-se o funcionário público de dinheiro, valor ou qualquer ou
 
 **Art. 317 · Decreto-lei 2.848**
 
-Art. 317. Solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida, ou aceitar promessa de tal vantagem:
-  - Pena - reclusão, de 2 (dois) a 12 (doze) anos, e multa. (Pena com redação dada pela Lei nº 10.763, de 12/11/2003)
-  - § 1º A pena é aumentada de um terço, se, em conseqüência da vantagem ou promessa, o funcionário retarda ou deixa de praticar qualquer ato de ofício ou o pratica infringindo dever funcional.
-  - § 2º Se o funcionário pratica, deixa de praticar ou retarda ato de ofício, com infração de dever funcional, cedendo a pedido ou influência de outrem:
-  - Pena - detenção, de três meses a um ano, ou multa.
+**Art. 317.** Solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, ==vantagem indevida==, ou aceitar promessa de tal vantagem:
+
+Pena - reclusão, de 2 (dois) a 12 (doze) anos, e multa. (Pena com redação dada pela Lei nº 10.763, de 12/11/2003)
+
+§ 1º A pena é aumentada de um terço, se, em conseqüência da vantagem ou promessa, o funcionário retarda ou deixa de praticar qualquer ==ato de ofício== ou o pratica infringindo dever funcional.
+
+§ 2º Se o funcionário pratica, deixa de praticar ou retarda ==ato de ofício==, com infração de dever funcional, cedendo a pedido ou influência de outrem:
+
+Pena - detenção, de três meses a um ano, ou multa.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Em relação aos crimes contra a administração pública e contra as finanças públicas previstos no Código Penal, assinale a opção correta. - A) O servidor público que, influenciado por pedido de terceiro, retarda ou deixa de praticar ato de ofício, com infração de dever funcional, pratica corrupção passiva privilegiada, ainda que não receba qualquer vantagem econômica. - B) O funcionário público que retarda propositalmente ato de ofício para atender interesse pessoal pratica o crime de advocacia administrativa, previsto no Código Penal. - C) A conduta do agente que determina a realização de despesa sem respaldo legal enquadra-se como peculato, pois implica desvio ou malversação de recursos públicos em razão da função exercida. - D) O funcionário público que exige vantagem indevida em razão de sua função pratica o crime de corrupção passiva, ainda que não obtenha a vantagem. - E) Ordenar aum **Gabarito:** A. **Justificativa:** Ceder a pedido ou influência de terceiro para retardar ou omitir ato de ofício é corrupção passiva privilegiada, sem vantagem econômica, e não advocacia administrativa.
 
@@ -597,12 +719,18 @@ Art. 317. Solicitar ou receber, para si ou para outrem, direta ou indiretamente,
 
 **Art. 316 · Decreto-lei 2.848**
 
-Art. 316. Exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida:
-  - Pena - reclusão, de 2 (dois) a 12 (doze) anos, e multa. (Pena com redação dada pela Lei nº 13.964, de 24/12/2019, publicada na Edição Extra do DOU de 24/12/2019, em vigor 30 dias após a publicação)
-  - § 1º Se o funcionário exige tributo ou contribuição social que sabe ou deveria saber indevido, ou, quando devido, emprega na cobrança meio vexatório ou gravoso, que a lei não autoriza:
-  - Pena - reclusão, de 3 (três) a 8 (oito) anos, e multa. (Parágrafo com redação dada pela Lei nº 8.137, de 27/12/1990)
-  - § 2º Se o funcionário desvia, em proveito próprio ou de outrem, o que recebeu indevidamente para recolher aos cofres públicos:
-  - Pena - reclusão, de dois a doze anos, e multa.
+**Art. 316.** Exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, ==vantagem indevida==:
+
+Pena - reclusão, de 2 (dois) a 12 (doze) anos, e multa. (Pena com redação dada pela Lei nº 13.964, de 24/12/2019, publicada na Edição Extra do DOU de 24/12/2019, em vigor 30 dias após a publicação)
+
+§ 1º Se o funcionário exige tributo ou contribuição social que sabe ou deveria saber indevido, ou, quando devido, emprega na cobrança meio vexatório ou gravoso, que a lei não autoriza:
+
+Pena - reclusão, de 3 (três) a 8 (oito) anos, e multa. (Parágrafo com redação dada pela Lei nº 8.137, de 27/12/1990)
+
+§ 2º Se o funcionário desvia, em proveito próprio ou de outrem, o que recebeu indevidamente para recolher aos cofres públicos:
+
+Pena - reclusão, de dois a doze anos, e multa.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Durante fiscalização realizada em uma empresa, um servidor da área fiscal da receita municipal exigiu da responsável pelo estabelecimento o pagamento de determinada quantia como condição para deixar de lavrar auto de infração relativo à irregularidade tributária efetivamente existente. Temendo represálias no procedimento fiscal, a contribuinte realizou o pagamento. Nessa situação hipotética, considerados os crimes contra a administração pública, a conduta do servidor configura - A) concussão, consumada com a exigência da vantagem indevida em razão da função, sendo o pagamento posterior mero exaurimento do delito. - B) peculato-apropriação, pois ele passou a dispor, como própria, de quantia recebida em razão de suas atribuições funcionais. - C) corrupção passiva, consumada com o recebimento da quantia, porque o pagamento realizado pela contribuinte afasta o constrangimento próprio da conc **Gabarito:** A. **Justificativa:** Exigir vantagem em razão da função é concussão, consumada com a exigência, e não corrupção passiva; o pagamento é exaurimento.
 
@@ -612,9 +740,12 @@ Art. 316. Exigir, para si ou para outrem, direta ou indiretamente, ainda que for
 
 **Art. 327 · Decreto-lei 2.848**
 
-Art. 327. Considera-se funcionário público, para os efeitos penais, quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública.
-  - § 1º Equipara-se a funcionário público quem exerce cargo, emprego ou função em entidade paraestatal, e quem trabalha para empresa prestadora de serviço contratada ou conveniada para a execução de atividade típica da Administração Pública. (Parágrafo único transformado em § 1º pela Lei nº 6.799, de 23/6/1980, e com nova redação dada pela Lei nº 9.983, de 14/7/2000, publicada no DOU de 17/7/2000, em vigor 90 dias após a publicação)
-  - § 2º A pena será aumentada da terça parte quando os autores dos crimes previstos neste capítulo forem ocupantes de cargos em comissão ou de função de direção ou assessoramento de órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público. (Parágrafo acrescido pela Lei nº 6.799, de 23/6/1980)
+**Art. 327.** Considera-se ==funcionário público==, para os efeitos penais, quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública.
+
+§ 1º Equipara-se a ==funcionário público== quem exerce cargo, emprego ou função em entidade paraestatal, e quem trabalha para empresa prestadora de serviço contratada ou conveniada para a execução de atividade típica da Administração Pública. (Parágrafo único transformado em § 1º pela Lei nº 6.799, de 23/6/1980, e com nova redação dada pela Lei nº 9.983, de 14/7/2000, publicada no DOU de 17/7/2000, em vigor 90 dias após a publicação)
+
+§ 2º A pena será aumentada da terça parte quando os autores dos crimes previstos neste capítulo forem ocupantes de cargos em comissão ou de função de direção ou assessoramento de órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público. (Parágrafo acrescido pela Lei nº 6.799, de 23/6/1980)
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Luciana, ocupante de cargo em comissão de direção no setor financeiro de um órgão público, autorizou o acesso de um subordinado ao sistema interno sem as cautelas exigidas. Em razão dessa falha, o subordinado desviou valores públicos para conta própria. Em decorrência do ocorrido, Luciana foi denunciada e, antes de sentença irrecorrível, promoveu a reparação integral do dano causado ao erário. Em outra ocasião, no exercício do cargo, Luciana recebeu, indevidamente, em sua conta pessoal, um depósito de valores públicos decorrente de erro de processamento. Ciente do equívoco, ela decidiu não comunicar o fato e permaneceu com a quantia depositada. Considerando a situação hipotética apresentada e os dispositivos do Código Penal relativos aos crimes contra a administração pública, bem como as consequências jurídicas da reparação do dano e da devolução do produto do ilícito, julgue o item segu **Gabarito:** Certo. **Justificativa:** Reter valor depositado por erro configura peculato mediante erro de outrem, com aumento de um terço pelo cargo em comissão de direção.
 
@@ -624,8 +755,10 @@ Art. 327. Considera-se funcionário público, para os efeitos penais, quem, embo
 
 **Art. 313 · Decreto-lei 2.848**
 
-Art. 313. Apropriar-se de dinheiro ou qualquer utilidade que, no exercício do cargo, recebeu por erro de outrem:
-  - Pena - reclusão, de um a quatro anos, e multa.
+**Art. 313.** Apropriar-se de dinheiro ou qualquer utilidade que, no exercício do cargo, recebeu por erro de outrem:
+
+Pena - reclusão, de um a quatro anos, e multa.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Servidor lotado na tesouraria de determinado órgão municipal, recebeu de contribuintes, em três oportunidades, no mesmo mês e nas mesmas condições de lugar e modo de execução, por erro dos próprios contribuintes, valores superiores aos devidos a título de taxa. Em cada uma das vezes, percebido o excesso ainda no balcão, o servidor nada esclareceu e, ao encerrar o expediente, levou o numerário consigo, tendo passado a dispor dele como próprio. Com base no disposto no Código Penal, assinale a opção correta a respeito da conduta do servidor na situação hipotética precedente. - A) A conduta permanece em fase de tentativa enquanto o servidor não transferir os valores a terceiro. - B) Por se pressupor a posse anterior dos valores em razão do cargo, trata-se de peculato-apropriação. - C) Há crime praticado em continuidade delitiva, consumando-se cada apropriação com a inversão do ânimo da posse **Gabarito:** C. **Justificativa:** Receber valor a maior por erro do contribuinte e retê-lo gera peculato mediante erro de outrem, em continuidade delitiva, e não concurso material.
 
@@ -635,8 +768,10 @@ Art. 313. Apropriar-se de dinheiro ou qualquer utilidade que, no exercício do c
 
 **Art. 319 · Decreto-lei 2.848**
 
-Art. 319. Retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal:
-  - Pena - detenção, de três meses a um ano, e multa.
+**Art. 319.** Retardar ou deixar de praticar, indevidamente, ==ato de ofício==, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal:
+
+Pena - detenção, de três meses a um ano, e multa.
+
 
 > **Como já foi cobrado — CEBRASPE / 2026:** Em ação de fiscalização, um auditor fiscal da receita de certo município constatou que um estabelecimento prestador de serviços deixara de recolher o imposto devido. Por amizade de longa data com o proprietário, o auditor, por iniciativa própria e sem solicitar ou receber qualquer vantagem, deixou de lavrar o auto de infração a que estava obrigado. Com base no Código Penal, assinale a opção em que é corretamente indicado o crime praticado pelo auditor na situação hipotética em questão. - A) condescendência criminosa - B) corrupção passiva - C) concussão - D) prevaricação - E) advocacia administrativa **Gabarito:** D. **Justificativa:** Omitir ato de ofício para satisfazer interesse ou sentimento pessoal, como amizade, é prevaricação, e não corrupção passiva.
 
@@ -644,9 +779,12 @@ Art. 319. Retardar ou deixar de praticar, indevidamente, ato de ofício, ou prat
 
 **Art. 333 · Decreto-lei 2.848**
 
-Art. 333. Oferecer ou prometer vantagem indevida a funcionário público, para determiná-lo a praticar, omitir ou retardar ato de ofício:
-  - Pena - reclusão, de 2 (dois) a 12 (doze) anos, e multa. (Pena com redação dada pela Lei nº 10.763, de 12/11/2003)
-  - Parágrafo único. A pena é aumentada de um terço, se, em razão da vantagem ou promessa, o funcionário retarda ou omite ato de ofício, ou o pratica infringindo dever funcional.
+**Art. 333.** Oferecer ou prometer ==vantagem indevida== a ==funcionário público==, para determiná-lo a praticar, omitir ou retardar ==ato de ofício==:
+
+Pena - reclusão, de 2 (dois) a 12 (doze) anos, e multa. (Pena com redação dada pela Lei nº 10.763, de 12/11/2003)
+
+Parágrafo único. A pena é aumentada de um terço, se, em razão da vantagem ou promessa, o funcionário retarda ou omite ==ato de ofício==, ou o pratica infringindo dever funcional.
+
 
 > **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item a seguir, referentes aos crimes contra a administração pública, contra o patrimônio e contra a fé pública. A bilateralidade é indispensável para a configuração do crime de corrupção ativa, ocorrendo, simultaneamente, com a prática de corrupção passiva. **Gabarito:** Errado. **Justificativa:** Corrupção ativa e passiva são crimes autônomos, sem bilateralidade necessária: um se consuma sem o outro.
 
@@ -654,8 +792,10 @@ Art. 333. Oferecer ou prometer vantagem indevida a funcionário público, para d
 
 **Art. 320 · Decreto-lei 2.848**
 
-Art. 320. Deixar o funcionário, por indulgência, de responsabilizar subordinado que cometeu infração no exercício do cargo ou, quando lhe falte competência, não levar o fato ao conhecimento da autoridade competente:
-  - Pena - detenção, de quinze dias a um mês, ou multa.
+**Art. 320.** Deixar o funcionário, por indulgência, de responsabilizar subordinado que cometeu infração no exercício do cargo ou, quando lhe falte competência, não levar o fato ao conhecimento da autoridade competente:
+
+Pena - detenção, de quinze dias a um mês, ou multa.
+
 
 > **Como já foi cobrado — CEBRASPE / 2023:** Considerando os crimes contra a administração pública, julgue o item a seguir. O crime de condescendência criminosa é classificado como omissivo próprio, unissubsistente, portanto não se admite modalidade culposa nem tentativa para esse crime. **Gabarito:** Certo. **Justificativa:** Condescendência criminosa é crime omissivo próprio e unissubsistente, sem tentativa nem forma culposa.
 
