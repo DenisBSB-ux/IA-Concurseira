@@ -1,0 +1,1840 @@
+{
+ "1": {
+  "resumo": "A **Contabilidade Aplicada ao Setor Público (CASP)** é um **ramo da ciência contábil**, não uma ciência autônoma. Seu **objeto é o patrimônio público**: o conjunto de direitos, bens e obrigações da entidade. Fornece informação **útil à tomada de decisão** e à **prestação de contas** (accountability), registrando e evidenciando os aspectos **orçamentário, financeiro e patrimonial**. O **MCASP** padroniza procedimentos e demonstrações contábeis, mas não regula licitações nem fixa metas fiscais. Aplica-se **obrigatoriamente** a todas as entidades do setor público (administração **direta e indireta**, nos **três Poderes** e **níveis de governo**), incluindo as **empresas estatais dependentes**. OSCIP, organização social e outras entidades privadas que apenas recebem recursos ficam de fora.",
+  "tabelas": [
+   {
+    "titulo": "Quem integra o campo de aplicação da CASP",
+    "cab": [
+     "Entidade",
+     "Integra o campo?"
+    ],
+    "linhas": [
+     [
+      "Administração direta (três Poderes e níveis de governo)",
+      "Sim"
+     ],
+     [
+      "Autarquias, fundações públicas e fundos (administração indireta)",
+      "Sim"
+     ],
+     [
+      "Empresa estatal dependente (recebe recursos do ente para pessoal ou custeio)",
+      "Sim"
+     ],
+     [
+      "Demais empresas estatais",
+      "Não"
+     ],
+     [
+      "OSCIP, organização social e outras entidades privadas que apenas recebem recursos",
+      "Não"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A CASP é um **ramo da ciência contábil**, e não uma ciência autônoma.",
+   "O **objeto** da CASP é o **patrimônio público**, e não o orçamento nem o plano de contas.",
+   "A CASP registra e evidencia os aspectos **orçamentário, financeiro e patrimonial**.",
+   "A informação contábil serve à **tomada de decisão** e à **prestação de contas** (accountability).",
+   "As **características qualitativas** são: relevância, representação fidedigna, compreensibilidade, tempestividade, comparabilidade e verificabilidade.",
+   "A **materialidade** é restrição da informação, avaliada pela natureza e pelo montante, conforme cada entidade.",
+   "A **representação fidedigna** exige completude, neutralidade e ausência de erro material, retratando a substância sobre a forma.",
+   "A **capacidade de negar acesso** é apenas indicador de controle, não prova determinante e conclusiva."
+  ]
+ },
+ "2": {
+  "resumo": "Os **princípios de contabilidade** (Resolução CFC 750/1993, atualizada) são seis: **entidade, continuidade, oportunidade, registro pelo valor original, competência e prudência**. As **NBC T 16** (NBCASP) e as **NBC TSP** (alinhadas às IPSAS) são as normas do CFC para o setor público, e o **MCASP** (STN) padroniza procedimentos e demonstrações. A **Estrutura Conceitual** (NBC TSP EC) fixa objetivos, usuários, características qualitativas, elementos e reconhecimento. O **objetivo** da informação é ser **útil aos usuários** dos RCPG, para **prestação de contas (accountability)** e **tomada de decisão**, e não gerar lucro. As **seis características qualitativas** são relevância, representação fidedigna, compreensibilidade, tempestividade, comparabilidade e verificabilidade; na contabilização, a **essência econômica prevalece sobre a forma jurídica**.",
+  "tabelas": [
+   {
+    "titulo": "Princípios de contabilidade (Res. CFC 750/1993)",
+    "cab": [
+     "Princípio",
+     "Ideia central"
+    ],
+    "linhas": [
+     [
+      "Entidade",
+      "Patrimônio como objeto; **autonomia patrimonial** (não se confunde com o de agentes ou de outras entidades)"
+     ],
+     [
+      "Continuidade",
+      "Entidade em operação por **prazo indeterminado**; extinção é exceção"
+     ],
+     [
+      "Oportunidade",
+      "Registro **imediato** e com a **extensão correta**, independentemente das causas"
+     ],
+     [
+      "Registro pelo valor original",
+      "Valores originais das transações, em **moeda nacional**; admite atualização posterior"
+     ],
+     [
+      "Competência",
+      "Receitas e despesas no período a que se referem, **sem relação com recebimento ou pagamento**"
+     ],
+     [
+      "Prudência",
+      "Menor valor para o ativo e maior para o passivo, entre alternativas igualmente válidas, quando alterar o PL"
+     ]
+    ]
+   },
+   {
+    "titulo": "Características qualitativas da informação",
+    "cab": [
+     "Característica",
+     "Essência"
+    ],
+    "linhas": [
+     [
+      "Relevância",
+      "Influencia o cumprimento dos objetivos; valor **confirmatório**, **preditivo** ou ambos"
+     ],
+     [
+      "Representação fidedigna",
+      "**Completa, neutra e livre de erro material**; retrata a substância"
+     ],
+     [
+      "Compreensibilidade",
+      "Maior clareza possível; relevante não se exclui por ser complexa"
+     ],
+     [
+      "Tempestividade",
+      "Disponível a tempo de ser usada na decisão"
+     ],
+     [
+      "Comparabilidade",
+      "Uso **consistente** das políticas contábeis; uniformidade excessiva a reduz"
+     ],
+     [
+      "Verificabilidade",
+      "Observadores independentes chegam a valores semelhantes; admite intervalo de valores"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "São **seis** os princípios de contabilidade: entidade, continuidade, oportunidade, registro pelo valor original, competência e prudência.",
+   "Pela **autonomia patrimonial**, o patrimônio da entidade não se confunde com o de seus agentes nem com o de outras entidades.",
+   "Pela **continuidade**, a entidade é presumida em operação por prazo indeterminado, e a mensuração não é apenas por valor de liquidação.",
+   "Pela **competência**, receitas e despesas são reconhecidas quando ocorre o fato gerador, e não no recebimento ou pagamento.",
+   "Pela **prudência**, adota-se o menor valor para o ativo e o maior para o passivo, quando a escolha alterar o patrimônio líquido.",
+   "Em caso de conflito, a **essência econômica prevalece sobre a forma jurídica**.",
+   "O acesso à informação enquanto ainda é útil decorre da **tempestividade**, e não da relevância.",
+   "O **objetivo** dos RCPG é a prestação de contas e a tomada de decisão, e não maximizar resultado nem gerar lucro.",
+   "As entidades do setor público **devem obrigatoriamente** seguir a Estrutura Conceitual e as demais NBC TSP ao elaborar os RCPG."
+  ]
+ },
+ "3.1": {
+  "resumo": "**Ativo** é recurso **presente**, **controlado** pela entidade, resultante de **evento passado**, com **potencial de serviços ou benefícios econômicos**. No setor público, o motivo principal de manter ativos é o **potencial de serviços**, não a geração de caixa. Para ser ativo basta o **controle**: a propriedade legal não é indispensável, e a forma física também não (há intangíveis e direitos). A capacidade de negar ou restringir o acesso de terceiros é **indicador** de controle, não prova determinante e conclusiva. No balanço patrimonial, o ativo divide-se em **circulante** (até 12 meses) e **não circulante**; pela **Lei 4.320/1964 (art. 105)**, distingue-se ainda o **ativo financeiro** do **permanente**.",
+  "tabelas": [
+   {
+    "titulo": "Classificações do ativo",
+    "cab": [
+     "Critério",
+     "Categoria",
+     "Conteúdo"
+    ],
+    "linhas": [
+     [
+      "Prazo (balanço patrimonial)",
+      "Circulante",
+      "Disponível ou realizável **até 12 meses** da data das demonstrações"
+     ],
+     [
+      "Prazo (balanço patrimonial)",
+      "Não circulante",
+      "Realizável a longo prazo, investimentos, imobilizado e intangível"
+     ],
+     [
+      "Lei 4.320/1964, art. 105",
+      "Financeiro",
+      "Créditos e valores realizáveis **independentemente de autorização orçamentária**, mais os valores numerários"
+     ],
+     [
+      "Lei 4.320/1964, art. 105",
+      "Permanente",
+      "Bens, créditos e valores cuja **mobilização ou alienação dependa de autorização legislativa**"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Ativo é **recurso controlado** pela entidade, resultante de **evento passado**, com potencial de serviços ou benefícios econômicos.",
+   "Para ser ativo basta o **controle**; a **propriedade legal** não é indispensável.",
+   "A caracterização do ativo envolve presente (controle), passado (evento) e futuro (benefícios ou serviços esperados).",
+   "No setor público, o motivo principal de manter ativos é o **potencial de serviços**, não a geração de caixa.",
+   "Recurso controlado que confere potencial de serviços é ativo, ainda que não gere benefícios econômicos.",
+   "A **forma física** não é necessária para definir ativo: há ativos intangíveis e direitos.",
+   "O acesso ao recurso e a capacidade de negar ou restringir o acesso de terceiros são **indicadores** de controle, e não prova conclusiva.",
+   "**Ativo circulante** é o disponível ou realizável até 12 meses da data das demonstrações.",
+   "Pelo art. 105 da Lei 4.320/1964, o **ativo financeiro** independe de autorização orçamentária, e o **permanente** depende de autorização legislativa para mobilização ou alienação."
+  ]
+ },
+ "3.2": {
+  "resumo": "**Ativo** é recurso **presente**, **controlado** pela entidade, resultante de **evento passado**, com **potencial de serviços ou benefícios econômicos**. No setor público, o motivo principal de manter ativos é o **potencial de serviços**, não a geração de caixa. **Passivo** é **obrigação presente** decorrente de **evento passado**, cuja liquidação deve resultar em **saída de recursos**. É reconhecido mesmo **sem previsão ou empenho** orçamentário, como salários a pagar e fornecedores por competência. O **passivo circulante** reúne obrigações **exigíveis até 12 meses** e o **não circulante**, as de prazo maior. Sem direito incondicional de diferir a liquidação por doze meses após o balanço, o passivo é circulante, mesmo com potencial de refinanciamento. Provisões e obrigações com incerteza de prazo ou valor seguem a NBC TSP 03.",
+  "tabelas": [
+   {
+    "titulo": "Passivo financeiro x passivo permanente (Lei 4.320)",
+    "cab": [
+     "Aspecto",
+     "Passivo financeiro",
+     "Passivo permanente"
+    ],
+    "linhas": [
+     [
+      "Artigo",
+      "Art. 92",
+      "Art. 98"
+     ],
+     [
+      "Dívida",
+      "Flutuante",
+      "Fundada"
+     ],
+     [
+      "Exemplos/características",
+      "Restos a pagar (exceto serviço da dívida), serviço da dívida a pagar, depósitos e débitos de tesouraria",
+      "Compromissos de exigibilidade superior a 12 meses, contraídos para atender a desequilíbrio orçamentário ou financiar obras e serviços públicos"
+     ]
+    ]
+   },
+   {
+    "titulo": "Passivo circulante x não circulante",
+    "cab": [
+     "Classificação",
+     "Critério"
+    ],
+    "linhas": [
+     [
+      "Circulante",
+      "Obrigações exigíveis até 12 meses"
+     ],
+     [
+      "Não circulante",
+      "Obrigações de prazo maior, desde que haja direito incondicional de diferir a liquidação por doze meses após o balanço"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Passivo é obrigação presente decorrente de evento passado, cuja liquidação deve resultar em saída de recursos.",
+   "Não basta obrigação presente de evento passado: a saída de recursos também deve ser esperada.",
+   "O passivo é registrado mesmo sem previsão ou empenho orçamentário.",
+   "Passivo pode surgir de transações sem contraprestação, como obrigações legais.",
+   "Sem direito incondicional de diferir a liquidação por doze meses, o passivo é circulante, mesmo com potencial de refinanciamento.",
+   "Se o valor não puder ser estimado com confiabilidade, a provisão não é reconhecida e trata-se de passivo contingente.",
+   "Passivo financeiro corresponde à dívida flutuante (art. 92) e passivo permanente, à dívida fundada (art. 98).",
+   "Situação patrimonial líquida é ativos menos passivos.",
+   "A capacidade de negar ou restringir o acesso de terceiros ao recurso não é prova conclusiva de controle, mas um indicador a ser avaliado."
+  ]
+ },
+ "3.3": {
+  "resumo": "O **saldo patrimonial** (Lei 4.320, art. 105) é a diferença entre **ativo** e **passivo**, ou seja, o **patrimônio líquido**, valor residual dos ativos após deduzir todos os passivos. Quando o passivo supera o ativo, há **passivo a descoberto**. O **resultado patrimonial** do exercício (VPA − VPD), apurado na DVP, é a variação do período e é transferido ao patrimônio líquido, integrando o saldo patrimonial. Não se confunde com saldo patrimonial nem com a diferença entre receitas e despesas orçamentárias. O **superávit financeiro** (art. 43, § 2º) é a diferença entre **ativo financeiro** e **passivo financeiro**, apurada no balanço patrimonial, e é fonte para abertura de **créditos adicionais**, por fonte de recursos.",
+  "tabelas": [
+   {
+    "titulo": "Saldo patrimonial x resultado patrimonial x superávit financeiro",
+    "cab": [
+     "Conceito",
+     "Cálculo",
+     "Onde é apurado"
+    ],
+    "linhas": [
+     [
+      "Saldo patrimonial / patrimônio líquido",
+      "Ativo − passivo",
+      "Balanço patrimonial"
+     ],
+     [
+      "Resultado patrimonial",
+      "VPA − VPD",
+      "DVP"
+     ],
+     [
+      "Superávit financeiro",
+      "Ativo financeiro − passivo financeiro",
+      "Balanço patrimonial"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Patrimônio líquido é ativos menos passivos, e não passivos menos ativos.",
+   "Saldo patrimonial é a diferença entre ativo e passivo (Lei 4.320, art. 105).",
+   "Passivo a descoberto ocorre quando o passivo supera o ativo.",
+   "Resultado patrimonial é a variação do período (VPA − VPD) e não equivale ao saldo patrimonial.",
+   "O resultado patrimonial não decorre da diferença entre receitas e despesas orçamentárias.",
+   "Superávit financeiro é ativo financeiro menos passivo financeiro, e não ativo e passivo permanentes.",
+   "O superávit financeiro do exercício anterior é fonte para abertura de créditos adicionais (art. 43, § 2º).",
+   "O balanço patrimonial evidencia ativos e passivos financeiros e permanentes, o saldo patrimonial e as contas de compensação.",
+   "O passivo compreende obrigações presentes e provisões reconhecidas, e não bens e direitos."
+  ]
+ },
+ "4.1": {
+  "resumo": "As variações patrimoniais podem ser **qualitativas** (permutativas), que **não alteram o patrimônio líquido** e apenas trocam elementos, ou **quantitativas**, que **alteram** o patrimônio líquido (**VPA** ou **VPD**). Ambas podem ser efetivas ou potenciais. São qualitativas a compra à vista, a operação de crédito, a arrecadação de crédito já reconhecido, o pagamento de obrigação já reconhecida, a inscrição em dívida ativa e a reclassificação de longo para curto prazo. São quantitativas aumentativas o lançamento de impostos, a doação sem encargos, os juros auferidos e a reversão de provisão. São quantitativas diminutivas a depreciação, o consumo de material, os salários por competência e as provisões. A distribuição de recursos aos proprietários reduz diretamente o patrimônio líquido e **não é VPD**.",
+  "tabelas": [
+   {
+    "titulo": "Variações qualitativas x quantitativas",
+    "cab": [
+     "Aspecto",
+     "Qualitativas (permutativas)",
+     "Quantitativas"
+    ],
+    "linhas": [
+     [
+      "Efeito no patrimônio líquido",
+      "Não alteram",
+      "Alteram (aumentam ou diminuem)"
+     ],
+     [
+      "Exemplos",
+      "Compra à vista, operação de crédito, arrecadação de crédito já reconhecido, pagamento de obrigação reconhecida, inscrição em dívida ativa, reclassificação de longo para curto prazo",
+      "VPA: impostos lançados, doação sem encargos, juros, reversão de provisão. VPD: depreciação, consumo de material, salários por competência, provisão"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Variações qualitativas são permutativas e não alteram o patrimônio líquido.",
+   "A compra à vista apenas troca um ativo por outro.",
+   "Só as variações quantitativas aumentam ou reduzem o patrimônio líquido (VPA e VPD).",
+   "As transações abrangem alterações qualitativas ou quantitativas, efetivas ou potenciais.",
+   "A reclassificação de obrigações de longo para curto prazo é variação qualitativa.",
+   "A arrecadação de crédito já reconhecido é fato permutativo e não gera nova VPA.",
+   "Doação sem encargos gera VPA, com ativo e receita reconhecidos por competência, e não ingresso orçamentário.",
+   "Prescrição, juros e doação são variações quantitativas, e não qualitativas.",
+   "A distribuição de recursos aos proprietários reduz diretamente o patrimônio líquido e não é VPD."
+  ]
+ },
+ "4.2": {
+  "resumo": "As variações patrimoniais podem ser **qualitativas** (permutativas: não alteram o patrimônio líquido, apenas trocam elementos) ou **quantitativas** (**alteram** o patrimônio líquido). As quantitativas se dividem em **aumentativas (VPA)**, que o aumentam, e **diminutivas (VPD)**, que o reduzem. Podem decorrer da execução orçamentária (ex.: receita tributária arrecadada) ou ser independentes dela (doação recebida, depreciação). A aquisição de bem por empenho, liquidação e pagamento é variação qualitativa (ativo troca ativo) e **não é VPD**. A distribuição de recursos aos proprietários reduz diretamente o patrimônio líquido e **não é VPD**.",
+  "tabelas": [
+   {
+    "titulo": "Variações qualitativas x quantitativas",
+    "cab": [
+     "Aspecto",
+     "Qualitativas (permutativas)",
+     "Quantitativas"
+    ],
+    "linhas": [
+     [
+      "Efeito no patrimônio líquido",
+      "Não alteram",
+      "Alteram (VPA aumenta; VPD reduz)"
+     ],
+     [
+      "Exemplos de VPA",
+      "—",
+      "Lançamento de impostos (IPTU, ITR), doação sem encargos, geração natural de ativo (semovente), dividendos, juros auferidos, reversão de provisão, passivo que deixa de ser exigível sem sacrifício de recursos"
+     ],
+     [
+      "Exemplos de VPD",
+      "—",
+      "Depreciação, consumo de material, salários por competência, perda por redução ao valor recuperável, perda na alienação, provisão"
+     ],
+     [
+      "Outros exemplos",
+      "Compra à vista, operação de crédito, arrecadação de crédito já reconhecido, pagamento de obrigação já reconhecida, inscrição em dívida ativa, reclassificação de longo para curto prazo, recebimento antecipado por serviço futuro",
+      "—"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Variações qualitativas (permutativas) não alteram o patrimônio líquido.",
+   "Variações quantitativas alteram o patrimônio líquido: VPA aumenta e VPD reduz.",
+   "Depreciação e lançamento de crédito tributário alteram o PL.",
+   "Recebimento ou pagamento de itens já reconhecidos (ex.: restos a pagar, crédito já registrado) é permutativo.",
+   "A aquisição de bem (empenho, liquidação e pagamento) é variação qualitativa, não VPD.",
+   "Passivo que deixa de ser exigível sem sacrifício de recursos gera VPA, não VPD.",
+   "O ITR é registrado na conta de impostos sobre o patrimônio e a renda.",
+   "Distribuição de recursos aos proprietários reduz o PL diretamente e não é VPD."
+  ]
+ },
+ "4.3": {
+  "resumo": "VPA e VPD seguem o **regime de competência**: reconhecem-se na **ocorrência do fato gerador**, ainda que sem movimentação financeira. Não dependem de entrada ou saída de caixa, nem de ato administrativo, empenho ou liquidação. A **VPA** ocorre quando o fato gerador altera o patrimônio, com pagamento ou **compromisso firme** de contribuintes ou terceiros (ex.: IPTU em janeiro, com ativo a receber e VPA); receita arrecadada antes do fato gerador gera passivo. A **VPD** ocorre no **consumo ou na entrega**, podendo vir antes, durante ou depois do empenho e da liquidação. No aspecto orçamentário, a receita é reconhecida na **arrecadação** e a despesa no **empenho**, então o mesmo fato pode ter efeitos patrimonial e orçamentário em momentos diferentes.",
+  "tabelas": [
+   {
+    "titulo": "Aspecto patrimonial x orçamentário",
+    "cab": [
+     "Item",
+     "Patrimonial",
+     "Orçamentário"
+    ],
+    "linhas": [
+     [
+      "Regime / critério",
+      "Competência (fato gerador)",
+      "Receita na arrecadação; despesa no empenho"
+     ],
+     [
+      "Receita",
+      "VPA no fato gerador (ex.: IPTU em janeiro)",
+      "Reconhecida quando arrecadada"
+     ],
+     [
+      "Despesa",
+      "VPD no consumo ou na entrega do serviço",
+      "Reconhecida no empenho"
+     ],
+     [
+      "Exemplo",
+      "Serviço prestado em 2025 gera VPD e passivo em 2025",
+      "Empenho pode ser de 2026"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "VPA e VPD são reconhecidas no fato gerador, pelo regime de competência.",
+   "Entrada ou saída de caixa não é condição para reconhecer VPA ou VPD.",
+   "Empenho é fase orçamentária e por si só não gera VPD.",
+   "A VPD pode vir antes, durante ou depois do empenho e da liquidação.",
+   "Receita arrecadada antes do fato gerador gera passivo, não VPA.",
+   "Depreciação é VPD sem execução orçamentária, empenho ou pagamento.",
+   "Arrecadar crédito já reconhecido é receita orçamentária sem nova VPA, pois só baixa o ativo.",
+   "Tributos retidos na fonte geram passivo (obrigação a recolher)."
+  ]
+ },
+ "4.4": {
+  "resumo": "A **DVP** evidencia as alterações no patrimônio (qualitativas e quantitativas), resultantes ou independentes da execução orçamentária, e indica o **resultado patrimonial do exercício**. O **resultado patrimonial = VPA − VPD**. Será **superávit** se VPA > VPD e **déficit** se VPA < VPD. Não depende de fluxos financeiros ou orçamentários. O resultado apurado integra o saldo patrimonial do exercício no balanço patrimonial, e a DVP não evidencia o saldo patrimonial (função do BP). Não é indicador de desempenho no setor público, pois o foco é a prestação de serviços e não o lucro.",
+  "tabelas": [
+   {
+    "titulo": "Resultado patrimonial",
+    "cab": [
+     "Situação",
+     "Resultado patrimonial"
+    ],
+    "linhas": [
+     [
+      "VPA > VPD",
+      "Superávit (aumenta o patrimônio líquido do período)"
+     ],
+     [
+      "VPA < VPD",
+      "Déficit"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Resultado patrimonial = VPA − VPD do período.",
+   "O resultado patrimonial é evidenciado na DVP.",
+   "Se as VPD superam as VPA, o resultado é deficitário.",
+   "Resultado positivo (VPA > VPD) aumenta o PL do período.",
+   "O resultado patrimonial não coincide necessariamente com o resultado orçamentário.",
+   "A depreciação é VPD que reduz o resultado patrimonial, mesmo sem saída de caixa.",
+   "Doação de equipamentos sem encargos é VPA.",
+   "A VPD ocorre com o fato gerador (entrega do serviço), não com o empenho."
+  ]
+ },
+ "5": {
+  "resumo": "Sob o **enfoque patrimonial**, a **receita** é a **VPA** e a **despesa** é a **VPD**, reconhecidas pelo **regime de competência** (fato gerador). Sob o **enfoque orçamentário**, a receita é reconhecida na **arrecadação** (Lei 4.320, art. 35) e a despesa no **empenho**. Por isso os conceitos não coincidem: há receita orçamentária que não é VPA e VPA sem receita orçamentária; há despesa orçamentária que não é VPD e VPD sem despesa orçamentária. No caso do crédito tributário (ex.: IPTU), o **lançamento** gera **VPA e ativo** no fato gerador; a **arrecadação** gera a **receita orçamentária** e a baixa do crédito, **sem nova VPA**. A previsão da receita é mera estimativa e não reconhece receita.",
+  "tabelas": [
+   {
+    "titulo": "Enfoque orçamentário x enfoque patrimonial",
+    "cab": [
+     "Aspecto",
+     "Orçamentário",
+     "Patrimonial"
+    ],
+    "linhas": [
+     [
+      "Receita",
+      "Receita orçamentária, reconhecida na arrecadação",
+      "VPA, reconhecida no fato gerador (competência)"
+     ],
+     [
+      "Despesa",
+      "Despesa orçamentária, reconhecida no empenho",
+      "VPD, reconhecida no fato gerador (ex.: liquidação)"
+     ],
+     [
+      "Crédito tributário lançado",
+      "Sem receita orçamentária até a arrecadação",
+      "VPA e ativo no lançamento"
+     ],
+     [
+      "Arrecadação do crédito",
+      "Receita orçamentária",
+      "Baixa do crédito, sem nova VPA"
+     ]
+    ]
+   },
+   {
+    "titulo": "Hipóteses em que os enfoques não coincidem",
+    "cab": [
+     "Situação",
+     "Exemplos"
+    ],
+    "linhas": [
+     [
+      "Receita orçamentária que não é VPA",
+      "Operação de crédito (caixa com passivo); alienação de bem (troca de ativo); amortização de empréstimo concedido"
+     ],
+     [
+      "VPA sem receita orçamentária",
+      "Doações de bens; valorização do ativo; reversão de provisão"
+     ],
+     [
+      "Despesa orçamentária que não é VPD",
+      "Aquisição de bem permanente; amortização da dívida; concessão de empréstimos"
+     ],
+     [
+      "VPD sem despesa orçamentária",
+      "Depreciação; perdas; provisões"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Sob o enfoque patrimonial, receita é VPA e despesa é VPD.",
+   "O regime de competência (fato gerador) rege o reconhecimento patrimonial.",
+   "A receita orçamentária é reconhecida na arrecadação, e não na previsão nem no recolhimento ao Tesouro.",
+   "No regime orçamentário, pertence ao exercício a despesa nele empenhada, e não a liquidada.",
+   "O reconhecimento patrimonial da despesa ocorre no fato gerador (liquidação), e não no pagamento.",
+   "Operação de crédito e alienação de bem são receitas orçamentárias que não são VPA.",
+   "Depreciação, perdas e provisões são VPD sem despesa orçamentária.",
+   "No IPTU, a VPA ocorre no lançamento e a receita orçamentária na arrecadação, sem nova VPA."
+  ]
+ },
+ "6.1": {
+  "resumo": "**Ativo imobilizado** é item tangível mantido para uso na produção ou fornecimento de bens e serviços, aluguel a terceiros ou fins administrativos, com expectativa de uso por mais de um período; inclui bens de uso comum do povo (infraestrutura) que atendam ao reconhecimento. Reconhece-se quando é provável o fluxo de **benefícios econômicos ou potencial de serviços** e o custo ou valor justo é mensurável com confiabilidade. A **mensuração inicial é pelo custo** (preço de compra, impostos de importação e não recuperáveis, menos descontos, mais custos diretamente atribuíveis); o ativo recebido sem contraprestação é medido pelo **valor justo**. Gastos posteriores que ampliam vida útil, capacidade ou qualidade são capitalizados; a manutenção é VPD. O **custo histórico** é valor de entrada, específico da entidade, e pode ser alocado como despesa por depreciação ou amortização; pode não refletir o custo no momento do consumo. Na baixa, ganho ou perda é a diferença entre o valor líquido da alienação e o valor contábil.",
+  "tabelas": [
+   {
+    "titulo": "Gastos posteriores no imobilizado",
+    "cab": [
+     "Tipo de gasto",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Amplia vida útil, capacidade ou qualidade",
+      "Capitalizado ao ativo"
+     ],
+     [
+      "Manutenção",
+      "Despesa (VPD) do período"
+     ]
+    ]
+   },
+   {
+    "titulo": "Mensuração inicial do imobilizado",
+    "cab": [
+     "Forma de aquisição",
+     "Base"
+    ],
+    "linhas": [
+     [
+      "Aquisição onerosa",
+      "Custo (compra + impostos não recuperáveis + custos atribuíveis − descontos)"
+     ],
+     [
+      "Sem contraprestação (doação, transferência)",
+      "Valor justo na data de aquisição"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Imobilizado é tangível, usado por mais de um período na produção, fornecimento, aluguel ou fins administrativos.",
+   "Bens de uso comum do povo (infraestrutura) podem ser imobilizado se atenderem ao reconhecimento.",
+   "A mensuração inicial é pelo custo, com descontos deduzidos e custos diretamente atribuídos somados.",
+   "Ativo recebido sem contraprestação é mensurado pelo valor justo.",
+   "Gastos que ampliam vida útil, capacidade ou qualidade são capitalizados; manutenção é VPD.",
+   "Custo histórico e custo de reposição são valores de entrada, e não de saída.",
+   "O custo histórico pode ser alocado como despesa por depreciação ou amortização.",
+   "O MCASP manda avaliar a valor justo as aplicações financeiras de liquidez imediata."
+  ]
+ },
+ "6.2": {
+  "resumo": "**Intangível** é ativo **não monetário, identificável e sem substância física**; é identificável quando separável ou decorrente de direitos legais ou contratuais (ex.: softwares, licenças, direitos de uso, marcas e patentes adquiridas). Reconhece-se se for provável o fluxo de benefícios econômicos ou potencial de serviços e o custo for mensurável com confiabilidade, com **mensuração inicial pelo custo** (valor justo apenas em transação sem contraprestação). **Ágio** e itens gerados internamente (marcas, listas de clientes, títulos de publicações) não são reconhecidos; **pesquisa** é despesa e **desenvolvimento** pode ser ativo se atendidos todos os requisitos. Com **vida útil definida**, amortiza-se de forma sistemática (linear, na falta de método melhor), em regra com valor residual zero; com **vida útil indefinida**, não se amortiza, mas há teste de **recuperabilidade** anual e sempre que houver indicativo de perda. Na reavaliação, permitida só com valor justo apurado em mercado ativo, o aumento vai à reserva de reavaliação, salvo reversão de decréscimo anterior da mesma classe reconhecido no resultado, quando é receita.",
+  "tabelas": [
+   {
+    "titulo": "Vida útil definida x indefinida",
+    "cab": [
+     "Aspecto",
+     "Vida útil definida",
+     "Vida útil indefinida"
+    ],
+    "linhas": [
+     [
+      "Amortização",
+      "Sim, sistemática (linear se não houver método melhor)",
+      "Não se amortiza"
+     ],
+     [
+      "Valor residual",
+      "Em regra zero",
+      "Não se aplica"
+     ],
+     [
+      "Recuperabilidade",
+      "Quando houver indicativo de perda",
+      "Teste anual e sempre que houver indicativo de perda"
+     ]
+    ]
+   },
+   {
+    "titulo": "Pesquisa x desenvolvimento",
+    "cab": [
+     "Fase",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Pesquisa",
+      "Despesa no período"
+     ],
+     [
+      "Desenvolvimento",
+      "Ativo, se atendidos todos os requisitos (viabilidade técnica, intenção e capacidade de concluir e usar, mensuração confiável dos gastos)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Intangível é ativo não monetário, identificável e sem substância física.",
+   "É identificável se separável ou decorrente de direitos legais ou contratuais.",
+   "A mensuração inicial é pelo custo, e não pelo valor justo, salvo transação sem contraprestação.",
+   "Ágio e marcas, listas de clientes e títulos de publicações gerados internamente não são reconhecidos.",
+   "Gastos com pesquisa são despesa; desenvolvimento pode ser ativo se cumpridos todos os requisitos.",
+   "Vida útil definida: amortiza-se de forma sistemática, em regra com valor residual zero.",
+   "Vida útil indefinida não se amortiza, mas passa por teste de recuperabilidade anual e diante de indícios de perda.",
+   "A reavaliação só é permitida se o valor justo puder ser apurado em mercado ativo."
+  ]
+ },
+ "6.3": {
+  "resumo": "No **modelo de reavaliação**, o ativo é mantido pelo **valor justo na data da reavaliação**, menos depreciação e perdas acumuladas; as reavaliações devem ser **regulares** e abranger **toda a classe** de ativos. O **aumento** vai ao **patrimônio líquido** (ajuste de avaliação patrimonial/superávit de reavaliação), salvo se **reverter decréscimo** antes reconhecido no resultado. O **decréscimo** vai ao **resultado**, mas o saldo de reavaliação do mesmo ativo o absorve primeiro. Há **perda por redução ao valor recuperável** quando o **valor contábil excede o valor recuperável**, avaliada a cada data de balanço (no intangível de vida indefinida, teste **anual**). No **ativo gerador de caixa**, o valor recuperável é o **maior** entre **valor justo líquido de despesas de venda** e **valor em uso**; no **não gerador de caixa** (típico do setor público, mantido pelo **potencial de serviços**), usa-se o **valor de serviço recuperável**, com valor em uso pelo custo de reposição depreciado, de reabilitação ou unidades de serviço. A **reversão** é admitida (exceto de ágio), limitada ao valor que o ativo teria sem a perda.",
+  "tabelas": [
+   {
+    "titulo": "Ativo gerador × não gerador de caixa",
+    "cab": [
+     "Aspecto",
+     "Gerador de caixa",
+     "Não gerador de caixa"
+    ],
+    "linhas": [
+     [
+      "Finalidade",
+      "Gerar fluxos de caixa (ex.: usina com tarifas e excedentes)",
+      "Potencial de serviços (ex.: museu gratuito)"
+     ],
+     [
+      "Valor recuperável",
+      "Maior entre valor justo líquido de despesas de venda e valor em uso",
+      "Valor de serviço recuperável, com a mesma lógica"
+     ],
+     [
+      "Valor em uso",
+      "Valor em uso do ativo",
+      "Valor em uso do serviço: custo de reposição depreciado, de reabilitação ou unidades de serviço"
+     ]
+    ]
+   },
+   {
+    "titulo": "Tratamento da reavaliação",
+    "cab": [
+     "Situação",
+     "Contrapartida"
+    ],
+    "linhas": [
+     [
+      "Aumento",
+      "Patrimônio líquido (superávit de reavaliação), salvo reversão de decréscimo antes reconhecido no resultado"
+     ],
+     [
+      "Decréscimo",
+      "Resultado (VPD), salvo saldo de reavaliação do mesmo ativo, que absorve primeiro"
+     ],
+     [
+      "Perda por redução ao valor recuperável",
+      "Resultado (VPD) ou redução do saldo de reavaliação"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O valor recuperável do ativo gerador de caixa é o **maior** entre valor justo líquido de despesas de venda e valor em uso.",
+   "Há perda por redução ao valor recuperável quando o valor contábil excede o valor recuperável.",
+   "Sem caixa identificável, prioriza-se o valor em uso pelo custo de reposição depreciado, e não fluxos de caixa descontados.",
+   "Museu gratuito é ativo não gerador de caixa; usina com tarifas e excedentes é gerador de caixa.",
+   "Reavaliação aplica-se a bens do ativo, a valor de mercado ou consenso entre as partes, e não ao passivo.",
+   "O aumento de reavaliação vai ao patrimônio líquido, exceto se reverter decréscimo reconhecido antes no resultado.",
+   "A depreciação continua sobre o valor reavaliado, pela vida útil remanescente; reavaliação não é depreciação.",
+   "A reversão da perda é admitida, exceto de ágio, limitada ao valor que o ativo teria sem a perda."
+  ]
+ },
+ "6.4": {
+  "resumo": "**Depreciação** é a alocação sistemática do **valor depreciável** (custo − valor residual) ao longo da **vida útil** do imobilizado tangível; **amortização** é o mesmo para o intangível de vida definida; **exaustão** é a redução de recursos naturais esgotáveis. A depreciação **começa** quando o ativo está **disponível para uso** e **cessa** na baixa ou na classificação como mantido para venda; **continua** com o ativo ocioso. **Terrenos não se depreciam**, mas as construções sobre eles sim, e componentes relevantes com vidas úteis distintas são depreciados separadamente. Os métodos são **linear** (cotas constantes), **saldos decrescentes** e **unidades produzidas**, refletindo o padrão de consumo do potencial de serviços. Vida útil, valor residual e método são revistos ao menos ao fim de cada exercício, e a mudança é **mudança de estimativa**, prospectiva. A depreciação é **VPD**, sem despesa orçamentária, e a depreciação acumulada é **conta redutora** do ativo.",
+  "tabelas": [
+   {
+    "titulo": "Depreciação, amortização e exaustão",
+    "cab": [
+     "Conceito",
+     "Aplica-se a"
+    ],
+    "linhas": [
+     [
+      "Depreciação",
+      "Ativo imobilizado tangível"
+     ],
+     [
+      "Amortização",
+      "Intangível de vida definida"
+     ],
+     [
+      "Exaustão",
+      "Recursos naturais esgotáveis (minerais, florestais)"
+     ]
+    ]
+   },
+   {
+    "titulo": "Métodos de depreciação",
+    "cab": [
+     "Método",
+     "Característica"
+    ],
+    "linhas": [
+     [
+      "Linear",
+      "Cotas constantes"
+     ],
+     [
+      "Saldos decrescentes",
+      "Reflete padrão de consumo do potencial de serviços"
+     ],
+     [
+      "Unidades produzidas",
+      "Reflete padrão de consumo do potencial de serviços"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Valor depreciável é o custo menos o valor residual.",
+   "A depreciação começa quando o bem está disponível para uso, e não no uso efetivo.",
+   "A depreciação continua com o ativo ocioso e cessa na baixa ou na classificação como mantido para venda.",
+   "Terrenos não se depreciam, mas as construções sobre eles sim.",
+   "Ativo com componentes relevantes de vidas úteis distintas é depreciado por componentes, cada um pela sua vida útil.",
+   "Base depreciável de R$ 90 mil por 60 meses dá R$ 1,5 mil ao mês; em 40 meses, R$ 60 mil depreciados e saldo de R$ 40 mil.",
+   "Mudança de vida útil, valor residual ou método é mudança de estimativa, tratada prospectivamente.",
+   "Depreciação é VPD, sem despesa orçamentária, e a depreciação acumulada é conta redutora do ativo."
+  ]
+ },
+ "7.1": {
+  "resumo": "**Provisão** é o **passivo de prazo ou valor incertos**. Reconhece-se quando há **obrigação presente** (legal ou não formalizada) resultante de **evento passado**, é **provável** a saída de recursos e o **valor** pode ser estimado com **confiabilidade**; os requisitos são cumulativos. A mensuração é a **melhor estimativa** do gasto para liquidar a obrigação na data das demonstrações; se o efeito for material, usa-se o **valor presente**, e a atualização do desconto é **despesa financeira** (VPD). A provisão é revista a cada data de balanço e revertida se a saída deixar de ser provável. Não se provisionam **perdas operacionais futuras**. São exemplos ações judiciais prováveis, férias e 13º a pagar, garantias e reestruturação. O passivo por competência tem prazo e valor certos; a provisão tem incerteza.",
+  "tabelas": [
+   {
+    "titulo": "Provisão × passivo por competência",
+    "cab": [
+     "Aspecto",
+     "Provisão",
+     "Passivo por competência"
+    ],
+    "linhas": [
+     [
+      "Prazo e valor",
+      "Incertos",
+      "Certos"
+     ],
+     [
+      "Exemplos",
+      "Ações judiciais prováveis, garantias, reestruturação, férias e 13º",
+      "Fornecedor, salário a pagar"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Provisão é passivo de prazo ou valor incertos.",
+   "Os três requisitos são cumulativos: obrigação presente de evento passado, saída provável de recursos e estimativa confiável.",
+   "Faltando qualquer requisito, a provisão não se reconhece.",
+   "A mensuração é pela melhor estimativa; sendo material, a valor presente.",
+   "A atualização do valor presente pelo transcurso do tempo é VPD financeira (despesa de juros).",
+   "Perdas operacionais futuras não se provisionam.",
+   "A provisão é revertida se a saída de recursos deixar de ser provável.",
+   "Ajustes para perdas com créditos e dívida ativa são redutoras do ativo, não provisões."
+  ]
+ },
+ "7.2": {
+  "resumo": "**Passivo contingente** é (a) **obrigação possível**, cuja existência depende de **evento futuro incerto** fora do controle da entidade, ou (b) **obrigação presente não reconhecida** porque a saída **não é provável** ou o valor **não é mensurável com confiabilidade**. Não é reconhecido no balanço; é **divulgado em nota explicativa**, salvo se a saída for remota. Se a probabilidade passar a **provável**, reconhece-se a **provisão**. **Ativo contingente** é possível ativo dependente de evento incerto e **nunca é reconhecido**; divulga-se quando a entrada de benefícios é **provável**. Se a realização é **praticamente certa**, o ativo não é contingente e se reconhece. A melhor estimativa do desembolso para liquidar a obrigação presente é o custo de cumprimento.",
+  "tabelas": [
+   {
+    "titulo": "Tratamento contábil conforme a probabilidade",
+    "cab": [
+     "Situação",
+     "Probabilidade",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Passivo: obrigação presente, saída provável e valor mensurável",
+      "Provável",
+      "Reconhece **provisão**"
+     ],
+     [
+      "Passivo contingente",
+      "Possível (não provável ou não mensurável)",
+      "Não reconhece; **divulga em nota explicativa**"
+     ],
+     [
+      "Passivo contingente",
+      "Remota",
+      "Não reconhece e não divulga"
+     ],
+     [
+      "Ativo contingente",
+      "Entrada provável",
+      "Não reconhece; **divulga** em notas"
+     ],
+     [
+      "Ativo com realização praticamente certa",
+      "Praticamente certa",
+      "Não é contingente; **reconhece**"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Passivo contingente não é reconhecido no balanço; é divulgado em nota explicativa, salvo se a saída for remota.",
+   "Perda provável e mensurável gera provisão; perda apenas possível gera passivo contingente, e não provisão.",
+   "Provisão exige saída de recursos provável e estimativa confiável.",
+   "Se a probabilidade de saída mudar para provável, reconhece-se a provisão.",
+   "Ativo contingente nunca é reconhecido nas demonstrações.",
+   "Ativo contingente é divulgado em notas quando a entrada de benefícios é provável, com natureza e, se aplicável, estimativa do efeito financeiro.",
+   "Se a realização do ativo é praticamente certa, ele não é contingente e se reconhece.",
+   "Provisão e passivo contingente do mesmo fato exigem divulgar a relação entre eles.",
+   "A melhor estimativa do desembolso para liquidar obrigação presente é o custo de cumprimento, e não valor de mercado ou valor em uso."
+  ]
+ },
+ "8": {
+  "resumo": "**Tributos** compreendem **impostos**, **taxas** e **contribuições de melhoria**, além das contribuições sociais e empréstimos compulsórios. **Imposto** é o tributo cujo fato gerador independe de atividade estatal específica relativa ao contribuinte (CTN, art. 16). **Taxa** decorre de serviço público específico e divisível ou poder de polícia; **contribuição de melhoria**, de valorização de imóvel por obra pública. Impostos e contribuições são **transações sem contraprestação** (NBC TSP 01). Patrimonialmente, o **ativo (crédito tributário)** e a **receita (VPA)** são reconhecidos na **ocorrência do fato gerador**, com controle, provável fluxo de recursos e mensuração confiável. Orçamentariamente, a receita é reconhecida na **arrecadação** (Lei 4.320, art. 35). Créditos vencidos e não pagos, inscritos, são reclassificados para **dívida ativa**, com **ajuste para perdas estimadas**.",
+  "tabelas": [
+   {
+    "titulo": "Espécies de tributos e fato gerador",
+    "cab": [
+     "Tributo",
+     "Fato gerador / característica"
+    ],
+    "linhas": [
+     [
+      "Imposto",
+      "Independe de atividade estatal específica relativa ao contribuinte"
+     ],
+     [
+      "Taxa",
+      "Serviço público específico e divisível ou poder de polícia"
+     ],
+     [
+      "Contribuição de melhoria",
+      "Valorização de imóvel decorrente de obra pública"
+     ]
+    ]
+   },
+   {
+    "titulo": "Ótica patrimonial x orçamentária",
+    "cab": [
+     "Aspecto",
+     "Marco de reconhecimento da receita"
+    ],
+    "linhas": [
+     [
+      "Patrimonial (VPA)",
+      "Ocorrência do **fato gerador** (competência)"
+     ],
+     [
+      "Orçamentário",
+      "**Arrecadação** (Lei 4.320, art. 35)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Imposto é o tributo cujo fato gerador independe de atividade estatal específica relativa ao contribuinte.",
+   "Impostos são transações sem contraprestação: o ente recebe recursos sem entregar valor equivalente direto.",
+   "Patrimonialmente, a receita de imposto é reconhecida no fato gerador, e não somente na arrecadação em caixa.",
+   "O fato gerador é o evento passado que origina o ativo (crédito tributário a receber).",
+   "Crédito tributário lançado e não arrecadado é ativo do ente, e não passivo.",
+   "Orçamentariamente, a receita é reconhecida na arrecadação (Lei 4.320, art. 35).",
+   "A arrecadação de crédito já lançado baixa o crédito, sem nova VPA.",
+   "Crédito vencido e não pago, após inscrição, passa a dívida ativa tributária, com ajuste para perdas estimadas.",
+   "Serviço específico e divisível caracteriza taxa; valorização imobiliária por obra pública, contribuição de melhoria."
+  ]
+ },
+ "9.1": {
+  "resumo": "**Custo direto** é apropriado direta e objetivamente ao objeto de custo; o **indireto** é **alocado** por **direcionadores de custos** ou, em última instância, por **bases de rateio** razoáveis e consistentes. **Custo fixo** mantém-se constante em intervalo relevante; **variável** oscila proporcionalmente ao volume. Os **métodos de custeio** (NBC TSP 34) são: direto, variável, absorção parcial e absorção integral (pleno). O **ABC** é técnica de rastreamento dos indiretos, encorajada, mas não obrigatória; em estágios iniciais recomenda-se o custeio direto. Os sistemas de acumulação são **por ordem** (especificações predeterminadas, duração limitada) e **contínuo**. Custos também se classificam em finalísticos x suporte e controláveis x não controláveis.",
+  "tabelas": [
+   {
+    "titulo": "Classificações de custos",
+    "cab": [
+     "Critério",
+     "Categoria",
+     "Característica"
+    ],
+    "linhas": [
+     [
+      "Apropriação",
+      "Direto",
+      "Identificado direta e objetivamente ao objeto de custo"
+     ],
+     [
+      "Apropriação",
+      "Indireto",
+      "Alocado por direcionadores ou bases de rateio"
+     ],
+     [
+      "Volume",
+      "Fixo",
+      "Constante em intervalo relevante"
+     ],
+     [
+      "Volume",
+      "Variável",
+      "Varia proporcionalmente ao volume"
+     ],
+     [
+      "Finalidade",
+      "Finalístico",
+      "Ligado à missão institucional"
+     ],
+     [
+      "Finalidade",
+      "Suporte",
+      "Apoia as atividades finalísticas"
+     ],
+     [
+      "Gestão",
+      "Controlável",
+      "Gestor influencia o consumo"
+     ],
+     [
+      "Gestão",
+      "Não controlável",
+      "Não atribuível a gestor do nível"
+     ]
+    ]
+   },
+   {
+    "titulo": "Sistemas de acumulação",
+    "cab": [
+     "Sistema",
+     "Característica"
+    ],
+    "linhas": [
+     [
+      "Por ordem de serviço ou produção",
+      "Especificações predeterminadas, duração limitada; obras e projetos"
+     ],
+     [
+      "Contínuo",
+      "Demandas continuadas, período a período"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Custo é apurado pelo regime de competência, independentemente do momento da execução orçamentária.",
+   "Custo é o consumo de recursos para gerar bens ou serviços.",
+   "Custos indiretos são alocados por direcionadores de custos ou, em última instância, por bases de rateio razoáveis e consistentes.",
+   "A diferença entre absorção integral e parcial está em alocar ou não os custos de suporte aos objetos de custos: integral aloca, parcial não.",
+   "O ABC é encorajado pela norma, mas não obrigatório.",
+   "O sistema de custos é gerencial, apoia a decisão e a transparência, e não substitui as demonstrações contábeis.",
+   "A comparabilidade exige modelo padronizado de gerenciamento de custos entre entidades ou unidades.",
+   "Perda é o consumo anormal e imprevisível, sem contribuir para a geração de bens e serviços.",
+   "Matéria-prima comprada para uso futuro é estoque (investimento); só vira custo quando consumida no processo."
+  ]
+ },
+ "9.2": {
+  "resumo": "A exigência de **sistema de custos** na Administração Pública tem base legal em várias normas. A **LRF (art. 50, § 3º)** manda manter sistema de custos que permita a **avaliação e o acompanhamento da gestão orçamentária, financeira e patrimonial**; não é facultativo. A **LDO** (LRF, art. 4º, I, \"e\") traz normas de **controle de custos e avaliação de resultados** dos programas financiados com o orçamento. O **DL 200/1967 (art. 79)** determina que a contabilidade **apure custos dos serviços**, evidenciando os resultados da gestão. A **Lei 4.320/1964** tratou de custos apenas dos **serviços industriais** (arts. 85 e 99), e não de todos os projetos e atividades. A **NBC TSP 34** (aprovada em 18/11/2021; aplicável a partir de 1º/1/2024) **revogou a NBC T 16.11** e trata o sistema de custos como instrumento de **governança pública**, de uso **gerencial**.",
+  "tabelas": [
+   {
+    "titulo": "Base legal do sistema de custos",
+    "cab": [
+     "Norma",
+     "Dispositivo",
+     "O que estabelece"
+    ],
+    "linhas": [
+     [
+      "LRF",
+      "art. 50, § 3º",
+      "Sistema de custos que permita avaliar e acompanhar a gestão orçamentária, financeira e patrimonial"
+     ],
+     [
+      "LRF (LDO)",
+      "art. 4º, I, \"e\"",
+      "Normas de controle de custos e avaliação de resultados dos programas"
+     ],
+     [
+      "DL 200/1967",
+      "art. 79",
+      "Contabilidade apura custos dos serviços, evidenciando resultados da gestão"
+     ],
+     [
+      "Lei 4.320/1964",
+      "art. 85",
+      "Contabilidade organizada para determinar custos dos serviços industriais"
+     ],
+     [
+      "Lei 4.320/1964",
+      "art. 99",
+      "Contabilidade especial para os serviços públicos industriais"
+     ],
+     [
+      "NBC TSP 34",
+      "—",
+      "Custos no Setor Público; aplicável a partir de 1º/1/2024; revogou a NBC T 16.11"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A LRF (art. 50, § 3º) exige sistema de custos; não é facultativo.",
+   "O sistema de custos da LRF deve permitir avaliar e acompanhar a gestão orçamentária, financeira e patrimonial.",
+   "A LDO deve trazer normas de controle de custos e avaliação de resultados dos programas (LRF, art. 4º, I, \"e\").",
+   "O DL 200/1967 (art. 79) determina que a contabilidade apure os custos dos serviços.",
+   "A Lei 4.320/1964 tratou de custos dos serviços industriais (arts. 85 e 99), não de todos os projetos e atividades.",
+   "A NBC TSP 34 revogou a NBC T 16.11 e vale a partir de 1º/1/2024.",
+   "O sistema de custos é instrumento de governança pública e de uso gerencial, não contábil nem orçamentário.",
+   "Na informação de custos prevalece o regime de competência, e não o de caixa."
+  ]
+ },
+ "9.3": {
+  "resumo": "O **sistema de custos** compreende o **modelo de gerenciamento de custos**, o **sistema de informação de custos** e a definição de **funções e responsabilidades**, como instrumento de **governança pública**. O modelo reúne diretrizes, escopo, **objetos de custo** (finais ou intermediários), **sistema de acumulação**, **método de custeio** e **bases de mensuração**. O custo do período é apurado pelo **regime de competência**, independentemente da execução orçamentária; o que determina o custo é o **momento do consumo**. A **alta administração** define os **centros de responsabilidade**, com a **estrutura organizacional** como fator predominante. O **direcionador de custo** estabelece **causa e efeito** na alocação dos custos indiretos. O sistema de informação deve **integrar bases de dados** (folha, patrimônio) e pode usar planilhas, com **conformidade e rastreabilidade**; o **porte** da entidade não justifica ausência de modelo. A geração da informação cabe ao **profissional da contabilidade**.",
+  "tabelas": [
+   {
+    "titulo": "Componentes do modelo de gerenciamento de custos",
+    "cab": [
+     "Componente",
+     "Ideia central"
+    ],
+    "linhas": [
+     [
+      "Diretrizes e escopo",
+      "Orientam o que e como se apura"
+     ],
+     [
+      "Objetos de custo",
+      "Finais (bens e serviços entregues à sociedade) ou intermediários"
+     ],
+     [
+      "Sistema de acumulação",
+      "Forma de acumular os custos"
+     ],
+     [
+      "Método de custeio",
+      "Critério de atribuição dos custos aos objetos"
+     ],
+     [
+      "Bases de mensuração",
+      "Critérios de mensuração dos custos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O sistema de custos compreende modelo de gerenciamento, sistema de informação e definição de funções e responsabilidades.",
+   "O custo do período segue o regime de competência, independentemente da execução orçamentária.",
+   "O que determina o custo é o momento do consumo.",
+   "Objetos de custo podem ser finais (entregues à sociedade) ou intermediários.",
+   "A alta administração define os centros de responsabilidade, tendo como fator predominante a estrutura organizacional.",
+   "O direcionador de custo estabelece a relação de causa e efeito na alocação dos custos indiretos.",
+   "O sistema de informação integra bases de dados (como folha e patrimônio) e pode usar planilhas, desde que haja conformidade e rastreabilidade.",
+   "O porte da entidade não justifica a ausência de modelo de custos; a geração da informação cabe ao profissional da contabilidade."
+  ]
+ },
+ "9.4": {
+  "resumo": "As **características qualitativas** da informação de custos são as da Estrutura Conceitual: **relevância, representação fidedigna, compreensibilidade, tempestividade, comparabilidade e verificabilidade**. As **restrições** são **materialidade, custo-benefício** e **equilíbrio** entre as características. A **comparabilidade** exige uso **consistente** do modelo e do método de custeio no tempo e entre entidades, com mudanças **documentadas e explicadas**. A informação deve ser **rastreável** até a fonte. Recomenda-se **relatório de custos em base regular**, com periodicidade **mínima anual**, acompanhado de **notas explicativas** sobre o modelo, uso de base não contábil e mudanças de critérios. **Perdas** não são atribuídas aos objetos de custo, e a alocação de indiretos deve ser **dispensada** quando **arbitrária**.",
+  "tabelas": [
+   {
+    "titulo": "Características qualitativas e restrições",
+    "cab": [
+     "Tipo",
+     "Itens"
+    ],
+    "linhas": [
+     [
+      "Características qualitativas",
+      "Relevância, representação fidedigna, compreensibilidade, tempestividade, comparabilidade, verificabilidade"
+     ],
+     [
+      "Restrições",
+      "Materialidade, custo-benefício, equilíbrio entre as características"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "As características qualitativas da informação de custos são as da Estrutura Conceitual.",
+   "Relevância é a capacidade de a informação influenciar as decisões dos usuários.",
+   "Tempestividade exige a informação disponível antes de perder a utilidade.",
+   "Comparabilidade exige uso consistente do modelo e do método de custeio; mudanças devem ser documentadas e explicadas.",
+   "O reconhecimento imediato de bens de baixo valor como custo decorre da relevância, combinada com materialidade e custo-benefício.",
+   "O custo variável guarda relação direta com o volume de atividades, geralmente medido pela quantidade produzida.",
+   "Perdas não compõem o custo dos objetos e devem ser segregadas dos custos.",
+   "O relatório de custos tem periodicidade mínima anual e vem com notas explicativas; alocação arbitrária de indiretos deve ser dispensada."
+  ]
+ },
+ "9.5": {
+  "resumo": "A terminologia de custos distingue **gasto** (dispêndio de um ativo ou criação de um passivo, esteja ou não relacionado à obtenção de bem ou serviço) de **desembolso** (o **pagamento** resultante do gasto, ou seja, a saída financeira). **Investimento** são bens ou direitos reconhecidos no ativo pelos benefícios futuros esperados. **Custo** é o consumo de recursos para gerar bens ou serviços; já a **perda** é o consumo **anormal e imprevisível**, que não contribui para a geração de bens e serviços. Os custos diretos são apropriados ao objeto de custo sem rateio; os indiretos são alocados mediante **rateio**, em **base regular** (critérios uniformes, contínuos, comparáveis e consistentes). Recursos consumidos sem desembolso (doações, servidores ou prédios cedidos) são atribuídos ao objeto de custo.",
+  "tabelas": [
+   {
+    "titulo": "Conceitos centrais da terminologia de custos",
+    "cab": [
+     "Termo",
+     "Essência"
+    ],
+    "linhas": [
+     [
+      "Gasto",
+      "Dispêndio de ativo ou criação de passivo, esteja ou não relacionado à obtenção de bem ou serviço"
+     ],
+     [
+      "Desembolso",
+      "Pagamento resultante do gasto (saída financeira); pode ocorrer antes, durante ou depois da entrada do bem"
+     ],
+     [
+      "Investimento",
+      "Bens ou direitos reconhecidos no ativo pelos benefícios futuros esperados"
+     ],
+     [
+      "Custo",
+      "Consumo ou utilização de recursos para a geração de bens ou serviços"
+     ],
+     [
+      "Perda",
+      "Consumo anormal e imprevisível de recursos, que não contribui para gerar bens e serviços"
+     ]
+    ]
+   },
+   {
+    "titulo": "Custos diretos x indiretos e fixos x variáveis",
+    "cab": [
+     "Classificação",
+     "Característica"
+    ],
+    "linhas": [
+     [
+      "Custo direto",
+      "Apropriado ao objeto de custo sem rateio"
+     ],
+     [
+      "Custo indireto",
+      "Alocado ao objeto de custo mediante rateio"
+     ],
+     [
+      "Custo fixo",
+      "Valor total estável, dentro de certa faixa de atividade, independentemente do volume produzido ou de serviços prestados"
+     ],
+     [
+      "Custo variável",
+      "Valor total varia conforme o volume de produção"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Gasto é o dispêndio de ativo ou a criação de passivo, esteja ou não relacionado à obtenção de bem ou serviço.",
+   "Desembolso é o pagamento resultante do gasto, isto é, a saída financeira, e não o consumo nem o registro do gasto.",
+   "Desembolso pode ocorrer antes, durante ou depois da entrada do bem.",
+   "Gastos com bens ou serviços usados para produzir outros bens ou serviços são custos, e não investimentos.",
+   "Perda é o consumo anormal e imprevisível de recursos (ex.: pneus roubados), sem contribuir para gerar bens ou serviços.",
+   "Custos diretos são apropriados sem rateio; custos indiretos exigem rateio (alocação).",
+   "Custo fixo permanece estável no total dentro de certa faixa de atividade; o custo variável é que varia com o volume de produção.",
+   "Recursos consumidos sem desembolso (doações, servidores ou prédios cedidos) são atribuídos ao objeto de custo."
+  ]
+ },
+ "10": {
+  "resumo": "O **PCASP** é o plano de contas **padronizado**, aplicável a todos os entes (União, estados, DF e municípios) e a todos os Poderes, com a mesma estrutura de contas para permitir a **consolidação nacional**; cada ente detalha seus níveis inferiores. Possui **oito classes**, que se agrupam por natureza da informação: patrimonial (1 a 4), orçamentária (5 e 6) e de controle (7 e 8). Cada conta tem **natureza do saldo** (devedora ou credora) e, quando aplicável, **atributo F/P** (financeiro/permanente). A estrutura vai de classe, grupo, subgrupo, título, subtítulo e item até subitem. O PCASP não substitui o orçamento: a natureza da receita e da despesa segue a classificação orçamentária, com contas próprias nas classes 5 e 6.",
+  "tabelas": [
+   {
+    "titulo": "Classes do PCASP e natureza da informação",
+    "cab": [
+     "Classe",
+     "Denominação",
+     "Natureza da informação"
+    ],
+    "linhas": [
+     [
+      "1",
+      "Ativo",
+      "Patrimonial"
+     ],
+     [
+      "2",
+      "Passivo e Patrimônio Líquido",
+      "Patrimonial"
+     ],
+     [
+      "3",
+      "Variações Patrimoniais Diminutivas",
+      "Patrimonial"
+     ],
+     [
+      "4",
+      "Variações Patrimoniais Aumentativas",
+      "Patrimonial"
+     ],
+     [
+      "5",
+      "Controles da Aprovação do Planejamento e Orçamento",
+      "Orçamentária"
+     ],
+     [
+      "6",
+      "Controles da Execução do Planejamento e Orçamento",
+      "Orçamentária"
+     ],
+     [
+      "7",
+      "Controles Devedores",
+      "Controle"
+     ],
+     [
+      "8",
+      "Controles Credores",
+      "Controle"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O PCASP é padronizado e aplicável a todos os entes e Poderes, com a mesma estrutura de contas, permitindo comparabilidade e consolidação.",
+   "O PCASP tem oito classes, de 1 a 8.",
+   "Classes 1 a 4 formam a informação patrimonial; 5 e 6, a orçamentária; 7 e 8, o controle.",
+   "Lançamentos de natureza patrimonial movimentam apenas as classes 1, 2, 3 e 4.",
+   "Na arrecadação, a natureza orçamentária usa as classes 5 e 6; a classe 7 é de controle e não compõe esse lançamento.",
+   "Execução do orçamento é classe 6; apuração de custos é classe 8 (controles credores); juros a pagar são classe 3 (VPD).",
+   "Responsabilidades por contratos são controle; empenho é orçamentário; depreciação é patrimonial.",
+   "Um atributo das contas é a classificação em financeiro e permanente (F/P) para ativo e passivo."
+  ]
+ },
+ "11.1": {
+  "resumo": "O **balanço orçamentário** (Lei 4.320, art. 102) demonstra as **receitas e despesas previstas em confronto com as realizadas**, sendo o demonstrativo do aspecto orçamentário. Na receita traz previsão inicial, previsão atualizada, receita realizada e saldo (a realizar ou excesso). Na despesa traz dotação inicial, dotação atualizada (com os créditos adicionais), despesas empenhadas, liquidadas e pagas e saldo da dotação. O **resultado orçamentário** é receita realizada menos despesa empenhada: superávit se positivo, déficit se negativo. O BO tem quadro principal e quadros de restos a pagar (processados e não processados). Não evidencia o patrimônio nem o fluxo de caixa.",
+  "tabelas": [
+   {
+    "titulo": "Estrutura do balanço orçamentário",
+    "cab": [
+     "Componente",
+     "Colunas/Informações"
+    ],
+    "linhas": [
+     [
+      "Receitas",
+      "Previsão inicial, previsão atualizada, receita realizada (arrecadada) e saldo (a realizar ou excesso); por categoria econômica e origem"
+     ],
+     [
+      "Despesas",
+      "Dotação inicial, dotação atualizada (com créditos adicionais), empenhadas, liquidadas, pagas e saldo da dotação; por categoria econômica e grupo de natureza"
+     ],
+     [
+      "Restos a pagar",
+      "Quadros de restos a pagar processados e não processados"
+     ]
+    ]
+   },
+   {
+    "titulo": "Resultado orçamentário",
+    "cab": [
+     "Situação",
+     "Resultado"
+    ],
+    "linhas": [
+     [
+      "Receita realizada > despesa empenhada",
+      "Superávit (ex.: 90 − 80 = superávit de 10 mil)"
+     ],
+     [
+      "Receita realizada < despesa empenhada",
+      "Déficit (ex.: 80 − 100 = déficit de 20)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O balanço orçamentário confronta receitas e despesas previstas com as realizadas (Lei 4.320, art. 102).",
+   "Resultado orçamentário = receita realizada − despesa empenhada.",
+   "Resultado positivo é superávit; negativo, déficit.",
+   "A dotação atualizada inclui os créditos adicionais.",
+   "Na receita, o saldo pode ser a realizar ou excesso.",
+   "O BO tem quadro principal e quadros de restos a pagar processados e não processados, e não um único quadro.",
+   "Operações de crédito arrecadadas compõem a receita realizada: receita 220 (80 + 140) menos despesa empenhada 300 gera déficit de 80 mil.",
+   "Valores extraorçamentários (como caução) e doação de imóvel (variação patrimonial) não entram no resultado orçamentário; o BO não evidencia patrimônio nem fluxo de caixa."
+  ]
+ },
+ "11.2": {
+  "resumo": "O **Balanço Financeiro** (Lei 4.320, art. 103) demonstra a **receita e a despesa orçamentárias**, os **recebimentos e pagamentos extraorçamentários** e os **saldos de caixa** do exercício anterior e do seguinte. Mostra o **aspecto financeiro** (caixa). **Total de ingressos = total de dispêndios.** A despesa orçamentária é a **empenhada**. Os **restos a pagar** inscritos entram como **recebimento extraorçamentário**, porque não foram pagos. O pagamento posterior é **dispêndio extraorçamentário**. O BF apura o **resultado financeiro** do exercício. O **superávit financeiro** que lastreia créditos adicionais é apurado no **balanço patrimonial** do exercício anterior e só serve se não estiver comprometido. O BF não substitui a **DFC**, que classifica os fluxos em operacionais, de investimento e de financiamento.",
+  "tabelas": [
+   {
+    "titulo": "Estrutura do Balanço Financeiro",
+    "cab": [
+     "Ingressos",
+     "Dispêndios"
+    ],
+    "linhas": [
+     [
+      "Receita orçamentária",
+      "Despesa orçamentária (empenhada)"
+     ],
+     [
+      "Transferências financeiras recebidas",
+      "Transferências financeiras concedidas"
+     ],
+     [
+      "Recebimentos extraorçamentários (inscrição de restos a pagar, depósitos, retenções)",
+      "Pagamentos extraorçamentários (inclui pagamento de restos a pagar)"
+     ],
+     [
+      "Saldo em espécie do exercício anterior",
+      "Saldo em espécie para o exercício seguinte"
+     ]
+    ]
+   },
+   {
+    "titulo": "Resultado financeiro (BF) x Superávit financeiro (BP)",
+    "cab": [
+     "Aspecto",
+     "Balanço Financeiro",
+     "Balanço Patrimonial"
+    ],
+    "linhas": [
+     [
+      "O que apura",
+      "Resultado financeiro do exercício",
+      "Superávit ou déficit financeiro"
+     ],
+     [
+      "Uso para créditos adicionais",
+      "Não é a base",
+      "Superávit do exercício anterior é fonte, se não comprometido"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O BF demonstra receita e despesa orçamentárias, recebimentos e pagamentos extraorçamentários e os saldos de caixa.",
+   "Total de ingressos é igual ao total de dispêndios.",
+   "A despesa orçamentária no BF é a executada (empenhada).",
+   "A inscrição de restos a pagar é recebimento extraorçamentário; o pagamento posterior é dispêndio extraorçamentário.",
+   "O BF apura o resultado financeiro; o superávit ou déficit financeiro é apurado no balanço patrimonial.",
+   "O superávit financeiro apurado no balanço patrimonial do exercício anterior é recurso para créditos suplementares e especiais, se não comprometido.",
+   "O BF evidencia ingressos e dispêndios extraorçamentários, e não apenas os orçamentários.",
+   "O BF mostra o aspecto financeiro e não substitui a DFC."
+  ]
+ },
+ "11.3": {
+  "resumo": "A **DVP** evidencia as alterações qualitativas e quantitativas no patrimônio, **resultantes ou independentes da execução orçamentária**, e indica o **resultado patrimonial do exercício**. Não evidencia o saldo patrimonial, que pertence ao balanço patrimonial. **Resultado patrimonial = VPA − VPD**: é superávit se VPA > VPD e déficit se VPA < VPD. Ele não depende de fluxos financeiros ou orçamentários e **não é indicador de desempenho** no setor público. A DVP usa os grupos 3 (VPD) e 4 (VPA) do PCASP, e as VPD são detalhadas pelo **método da natureza**. Quem classifica a despesa por função continua obrigado a divulgar informação adicional sobre a natureza. Na DVP consolidada as contas intraorçamentárias são excluídas. VPA e VPD não se compensam, salvo norma específica. Atos potenciais não integram a DVP.",
+  "tabelas": [
+   {
+    "titulo": "Exemplos de variações patrimoniais",
+    "cab": [
+     "Tipo",
+     "Exemplos"
+    ],
+    "linhas": [
+     [
+      "VPA financeiras",
+      "Juros auferidos, descontos obtidos, prêmio de resgate de títulos"
+     ],
+     [
+      "VPD financeiras",
+      "Juros incorridos, descontos concedidos, comissões e correções"
+     ],
+     [
+      "Outras VPA",
+      "Resultado positivo de equivalência patrimonial, dividendos"
+     ],
+     [
+      "VPD",
+      "Depreciação, perdas com alienação, perdas involuntárias, desincorporação de ativos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A DVP indica o resultado patrimonial e evidencia as alterações no patrimônio, e não no caixa.",
+   "Resultado patrimonial = VPA − VPD; por exemplo, 460.000 − 390.000 = 70.000 (superávit).",
+   "O resultado patrimonial não decorre de fluxos financeiros ou orçamentários.",
+   "O resultado patrimonial não é indicador de desempenho nem equivale a lucro líquido.",
+   "Depreciação é VPD e reduz o resultado; reversão de provisão é VPA e o aumenta.",
+   "A VPD é detalhada pelo método da natureza; quem usa função deve divulgar informação adicional sobre a natureza.",
+   "A inscrição em dívida ativa é fato permutativo, sem VPD.",
+   "Na DVP consolidada as contas intraorçamentárias são excluídas, e VPA e VPD não se compensam."
+  ]
+ },
+ "11.4": {
+  "resumo": "O **Balanço Patrimonial** (Lei 4.320, art. 105) demonstra o **ativo financeiro e permanente**, o **passivo financeiro e permanente**, o **saldo patrimonial** e as **contas de compensação**. Mostra a posição patrimonial em **data certa**. O **quadro principal** traz ativo e passivo em **circulante e não circulante** (critério dos 12 meses) e o **patrimônio líquido**. O **quadro dos ativos e passivos financeiros e permanentes** apresenta o **superávit ou déficit financeiro** (ativo financeiro − passivo financeiro). Esse quadro integra o balanço e abriga os passivos financeiros sem passivo patrimonial associado. O **superávit financeiro** do exercício anterior é fonte para **créditos adicionais** (art. 43, § 1º, I). O **saldo patrimonial** (patrimônio líquido) equivale a **ativo − passivo**. As contas de compensação (atos potenciais) não integram o patrimônio.",
+  "tabelas": [
+   {
+    "titulo": "Quadros do Balanço Patrimonial",
+    "cab": [
+     "Quadro",
+     "Conteúdo"
+    ],
+    "linhas": [
+     [
+      "Principal",
+      "Ativo e passivo (circulante e não circulante) e patrimônio líquido"
+     ],
+     [
+      "Ativos e passivos financeiros e permanentes",
+      "Superávit ou déficit financeiro (ativo financeiro − passivo financeiro)"
+     ],
+     [
+      "Contas de compensação",
+      "Atos potenciais, que não integram o patrimônio"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O BP demonstra ativo e passivo financeiros e permanentes, o saldo patrimonial e as contas de compensação.",
+   "O quadro principal segrega ativos e passivos em circulante e não circulante, pelo critério dos 12 meses.",
+   "Financeiro e permanente é a divisão do quadro próprio, e não do quadro principal.",
+   "Passivos financeiros sem passivo patrimonial associado ficam no quadro de ativos e passivos financeiros e permanentes, que integra o BP.",
+   "Superávit financeiro = ativo financeiro − passivo financeiro, e é fonte de créditos adicionais.",
+   "O superávit financeiro não entra na receita realizada nem no resultado orçamentário.",
+   "Saldo patrimonial = ativo − passivo; por exemplo, 1.800.000 − 600.000 = 1.200.000.",
+   "Passivo financeiro corresponde às obrigações exigíveis cujo pagamento independe de autorização orçamentária."
+  ]
+ },
+ "11.5": {
+  "resumo": "A **DFC** evidencia as alterações no **caixa e equivalentes de caixa** no período, por três fluxos: **operacionais**, de **investimento** e de **financiamento**. O **MCASP (11ª ed.)** manda elaborar pelo **método direto** (ingressos e pagamentos brutos), obrigatório para todos os entes; a **NBC TSP 12** admite direto ou indireto. **Equivalentes de caixa** são investimentos de curto prazo, alta liquidez, prontamente conversíveis em valor conhecido e com insignificante risco de mudança de valor. O saldo inicial de caixa e equivalentes mais a variação do período iguala o saldo final. Itens que não envolvem caixa (depreciação, doação de bens, provisões, reavaliação) ficam fora, assim como a aquisição de ativo por financiamento direto do fornecedor.",
+  "tabelas": [
+   {
+    "titulo": "Fluxos da DFC",
+    "cab": [
+     "Fluxo",
+     "O que compreende",
+     "Exemplos"
+    ],
+    "linhas": [
+     [
+      "Operacionais",
+      "Atividades que determinam o resultado",
+      "Receitas (impostos recebidos, venda de energia), transferências, pessoal, custeio, juros"
+     ],
+     [
+      "Investimento",
+      "Aquisição e alienação de ativos não circulantes",
+      "Compra de ativo imobilizado e de equipamentos; dividendos de coligada"
+     ],
+     [
+      "Financiamento",
+      "Captação e amortização de empréstimos e financiamentos, com impacto no passivo e no PL",
+      "Ingressos de operações de crédito; juros de empréstimo"
+     ]
+    ]
+   },
+   {
+    "titulo": "Métodos de elaboração da DFC",
+    "cab": [
+     "Norma",
+     "Método admitido"
+    ],
+    "linhas": [
+     [
+      "MCASP (11ª ed.)",
+      "Método direto, obrigatório para todos os entes"
+     ],
+     [
+      "NBC TSP 12",
+      "Direto ou indireto"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A DFC evidencia alterações em caixa e equivalentes de caixa nos fluxos operacionais, de investimento e de financiamento.",
+   "O MCASP (11ª ed.) manda usar o método direto, obrigatório para todos os entes.",
+   "A NBC TSP 12 admite o método direto ou o indireto.",
+   "Ingressos de operações de crédito são fluxo de financiamento, e não operacional.",
+   "Desembolsos para aquisição de ativo imobilizado compõem o fluxo de investimento.",
+   "Impostos recebidos são fluxo operacional; compra de equipamentos é investimento, e não financiamento.",
+   "Equivalente de caixa é aplicação de curto prazo (até três meses), alta liquidez e risco insignificante de mudança de valor, e não bloqueio, restrição judicial ou prazo longo.",
+   "Depreciação, doação de bens, provisões e reavaliação não envolvem caixa e ficam fora da DFC."
+  ]
+ },
+ "11.6": {
+  "resumo": "A **DMPL** evidencia a movimentação das contas do **patrimônio líquido** no período: saldo inicial, ajustes, resultado do período, aumentos e reduções, saldo final, em colunas (capital social, reservas, ajustes de avaliação, resultados acumulados etc.). Conecta a **DVP** (resultado do período) ao **BP** (saldo do PL) e mostra **ajustes de exercícios anteriores** e **mudanças de políticas contábeis**. No **MCASP**, é **obrigatória** para as **empresas estatais dependentes constituídas sob a forma de sociedades anônimas** e **facultativa** para os demais órgãos e entidades. O resultado patrimonial é **VPA − VPD**, e bens recebidos em doação são VPA, enquanto equipamentos adquiridos são ativo, sem VPD.",
+  "tabelas": [
+   {
+    "titulo": "Obrigatoriedade da DMPL no MCASP",
+    "cab": [
+     "Entidade",
+     "Situação"
+    ],
+    "linhas": [
+     [
+      "Empresas estatais dependentes constituídas sob a forma de S.A.",
+      "Obrigatória"
+     ],
+     [
+      "Demais órgãos e entidades dos entes da Federação",
+      "Facultativa"
+     ]
+    ]
+   },
+   {
+    "titulo": "Exemplos de resultado patrimonial (VPA − VPD)",
+    "cab": [
+     "VPA",
+     "VPD",
+     "Resultado"
+    ],
+    "linhas": [
+     [
+      "200 (impostos lançados)",
+      "120 (pessoal)",
+      "Superávit de 80 mil"
+     ],
+     [
+      "900 (impostos 600 + doação 300)",
+      "400 (pessoal)",
+      "Superávit de 500"
+     ],
+     [
+      "270 (impostos 100 + transferências 70 + doação 100)",
+      "60 (pessoal)",
+      "Superávit de 210 mil"
+     ],
+     [
+      "1.000 (impostos 600 + doação 400)",
+      "500 (despesas 300 + serviços 200)",
+      "Superávit de 500"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A DMPL evidencia a movimentação das contas do patrimônio líquido no período.",
+   "A DMPL conecta o resultado da DVP ao saldo do PL no BP.",
+   "A DMPL mostra ajustes de exercícios anteriores e mudanças de políticas contábeis.",
+   "No MCASP, a DMPL é obrigatória para empresas estatais dependentes constituídas como sociedades anônimas.",
+   "Para os demais órgãos e entidades dos entes, a DMPL é facultativa.",
+   "Resultado patrimonial = VPA − VPD.",
+   "Bem recebido em doação e impostos lançados são VPA; folha de pessoal é VPD.",
+   "Aquisição de equipamentos é ativo, sem VPD."
+  ]
+ },
+ "11.7": {
+  "resumo": "As **notas explicativas** são **parte integrante** das demonstrações contábeis, e não facultativas nem substituídas pelo relatório de gestão. Informam a **base de elaboração**, as **políticas contábeis**, a informação exigida por norma e a informação adicional relevante, em ordem sistemática e com **referência cruzada** aos itens das demonstrações. Divulgam, entre outros, **passivos e ativos contingentes**, **partes relacionadas**, **bases de mensuração**, **julgamentos e estimativas** relevantes, informação **orçamentária** e **restos a pagar**. A nota **não corrige** reconhecimento ou mensuração inadequados: item que atende ao reconhecimento deve estar nas demonstrações. Reconhece-se o item que atende à definição de elemento e permite mensuração relevante e fidedigna; a **incerteza** não impede o reconhecimento, pois **estimativas** usam a melhor informação disponível.",
+  "tabelas": [
+   {
+    "titulo": "Reconhecimento x mensuração",
+    "cab": [
+     "Conceito",
+     "Significado"
+    ],
+    "linhas": [
+     [
+      "Reconhecimento",
+      "Inclusão do item nas demonstrações, se atender à definição de elemento e permitir mensuração relevante e fidedigna"
+     ],
+     [
+      "Mensuração",
+      "Atribuição de valor monetário ao item"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "As notas explicativas são parte integrante das demonstrações contábeis.",
+   "Nota explicativa não supre falha de reconhecimento de item que satisfaz a definição de elemento.",
+   "Reconhecimento não é o mesmo que mensuração.",
+   "A incerteza, por si, não impede o reconhecimento; estimativas usam a melhor informação disponível, sem exigir laudo prévio.",
+   "Ganho ou perda na baixa do imobilizado entra no resultado do período quando o item é desreconhecido.",
+   "Perda de valor de imóveis de investimento reduz esse grupo do ativo e o resultado, e não imobilizado nem passivo.",
+   "Notas podem apresentar, mesmo sem relevância de valor, baixas de imobilizado e de investimento e constituição ou reversão de provisões.",
+   "Quando orçamento e demonstrações usam bases diferentes, as notas divulgam a conciliação dos valores realizados."
+  ]
+ },
+ "11.8": {
+  "resumo": "As demonstrações consolidadas apresentam o conjunto de entidades (controladora e controladas) **como se fossem uma só**: somam-se os saldos e **excluem-se** os saldos e as transações entre as entidades do conjunto (intragovernamentais), para não duplicar ativos, passivos, receitas e despesas. A **LRF (art. 50, III)** exige que as demonstrações compreendam, isolada e conjuntamente, as operações de cada órgão, fundo ou entidade da administração direta, autárquica e fundacional, inclusive empresa estatal dependente; a consolidação abrange os três Poderes e o Ministério Público. A consolidação exige **uniformidade** (mesmo plano de contas, mesmas políticas, mesma data-base) e **reciprocidade** (o saldo de uma entidade bate com o da contraparte). As transferências financeiras entre unidades do mesmo ente são eliminadas. Na DVP consolidada, as contas intraorçamentárias são excluídas, e VPA e VPD não se compensam, salvo norma que exija ou permita. O **controle** é o critério central para definir quais entidades entram na consolidação.",
+  "tabelas": [
+   {
+    "titulo": "O que se elimina e o que não se elimina na consolidação",
+    "cab": [
+     "Elimina-se",
+     "Não se elimina"
+    ],
+    "linhas": [
+     [
+      "Saldos e transações recíprocas entre entidades do conjunto",
+      "Alterações patrimoniais dentro de uma mesma entidade (ex.: depreciação)"
+     ],
+     [
+      "Transferências financeiras entre unidades do mesmo ente",
+      "Operações com entidades fora do conjunto consolidado"
+     ],
+     [
+      "Contas intraorçamentárias na DVP consolidada",
+      "Demonstrações individuais, que não são dispensadas"
+     ],
+     [
+      "Participações societárias em empresas estatais dependentes",
+      "VPA e VPD, que não se compensam, salvo norma que exija ou permita"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Na consolidação eliminam-se saldos e transações recíprocas e aplicam-se critérios uniformes de políticas contábeis.",
+   "A consolidação não dispensa as eliminações nem as demonstrações individuais.",
+   "O controle é o critério central para definir quais entidades entram na consolidação.",
+   "As participações societárias em empresas estatais dependentes são excluídas na consolidação dos demonstrativos do ente.",
+   "Ao perder o controle, a controladora deixa de reconhecer os ativos e passivos da ex-controlada no balanço consolidado.",
+   "Demonstrações separadas são as da entidade que possui investimentos em controlada, coligada ou joint venture.",
+   "A depreciação, por ser alteração patrimonial dentro de uma mesma entidade, não é eliminada na consolidação.",
+   "A consolidação das contas públicas nacionais é competência da Secretaria do Tesouro Nacional, e não do BCB, da CGU ou do TCU."
+  ]
+ },
+ "12": {
+  "resumo": "Nas transações **sem contraprestação**, a entidade recebe valor sem entregar valor aproximadamente igual, ou entrega valor sem receber valor aproximadamente igual: impostos, transferências, doações, multas e penalidades, perdão de dívida. Nas **com contraprestação** há troca de valores aproximadamente iguais: venda de bens, prestação de serviços, juros, royalties, dividendos. Sem contraprestação, reconhece-se o **ativo** quando a entidade controla o recurso, o fluxo de benefícios ou potencial de serviços é provável e o valor é mensurável. A **receita** é reconhecida na medida em que não há passivo: a transferência com **condição** gera passivo até seu cumprimento, enquanto a **restrição** de uso não gera passivo. Com contraprestação, serviços são reconhecidos conforme o estágio de execução, e bens quando riscos e benefícios significativos são transferidos e a entidade não retém controle efetivo. Tudo ocorre pelo regime de competência, e não de caixa; a doação de bem é mensurada pelo valor justo.",
+  "tabelas": [
+   {
+    "titulo": "Transações sem contraprestação x com contraprestação",
+    "cab": [
+     "Aspecto",
+     "Sem contraprestação",
+     "Com contraprestação"
+    ],
+    "linhas": [
+     [
+      "Conceito",
+      "Recebe ou entrega valor sem receber ou dar valor aproximadamente igual",
+      "Troca de valores aproximadamente iguais"
+     ],
+     [
+      "Exemplos",
+      "Impostos, transferências, doações, multas e penalidades, perdão de dívida",
+      "Venda de bens, prestação de serviços, juros, royalties, dividendos"
+     ],
+     [
+      "Reconhecimento",
+      "Ativo: controle do recurso, fluxo provável e valor mensurável; receita na medida em que não há passivo",
+      "Serviços: estágio de execução na data das demonstrações; bens: transferência de riscos e benefícios significativos"
+     ],
+     [
+      "Regime",
+      "Competência",
+      "Competência"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Transação sem contraprestação ocorre quando a entidade recebe ou entrega valor sem receber ou dar valor aproximadamente igual.",
+   "Impostos são transações sem contraprestação, pois o contribuinte não recebe contrapartida direta.",
+   "Transferências e doações recebidas são transações sem contraprestação.",
+   "Perdão de dívida e multas são transações sem contraprestação.",
+   "A transferência com condição gera passivo até o cumprimento da condição; a restrição de uso não gera passivo.",
+   "Em transações com contraprestação, a receita é reconhecida pelo regime de competência, e não pelo de caixa.",
+   "A definição de instrumento financeiro inclui contas a receber e a pagar de natureza não contratual com efeito similar.",
+   "Na contabilidade de hedge, a documentação formal no início da operação é exigida, e não facultada."
+  ]
+ },
+ "13.1": {
+  "resumo": "A **receita orçamentária** divide-se em **correntes** (tributária, de contribuições, patrimonial, agropecuária, industrial, de serviços, transferências correntes e outras) e **de capital** (operações de crédito, alienação de bens, amortização de empréstimos concedidos, transferências de capital e outras). Seus estágios são **previsão, lançamento, arrecadação e recolhimento**, e ela é reconhecida no orçamento pela arrecadação (art. 35, I). Ingressos extraorçamentários (depósitos, cauções, retenções) não são receita. A despesa classifica-se em **correntes** e **de capital**, com seis grupos de natureza: pessoal, juros, outras despesas correntes, investimentos, inversões financeiras e amortização da dívida. Seus estágios são **empenho** (art. 58), **liquidação** (art. 63, verificação do direito adquirido pelo credor) e **pagamento** (art. 64). Restos a pagar (art. 36) são despesas empenhadas e não pagas até 31 de dezembro, processados ou não processados; a despesa pertence ao exercício em que foi empenhada (art. 35, II).",
+  "tabelas": [
+   {
+    "titulo": "Grupos de natureza da despesa",
+    "cab": [
+     "Código",
+     "Grupo",
+     "Categoria econômica"
+    ],
+    "linhas": [
+     [
+      "1",
+      "Pessoal e encargos sociais",
+      "Corrente"
+     ],
+     [
+      "2",
+      "Juros e encargos da dívida",
+      "Corrente"
+     ],
+     [
+      "3",
+      "Outras despesas correntes",
+      "Corrente"
+     ],
+     [
+      "4",
+      "Investimentos",
+      "Capital"
+     ],
+     [
+      "5",
+      "Inversões financeiras",
+      "Capital"
+     ],
+     [
+      "6",
+      "Amortização da dívida",
+      "Capital"
+     ]
+    ]
+   },
+   {
+    "titulo": "Estágios da receita x estágios da despesa",
+    "cab": [
+     "Receita",
+     "Conceito",
+     "Despesa",
+     "Conceito"
+    ],
+    "linhas": [
+     [
+      "Previsão",
+      "Estimativa na lei orçamentária",
+      "Empenho",
+      "Ato que cria a obrigação de pagamento, pendente ou não de implemento de condição (art. 58)"
+     ],
+     [
+      "Lançamento",
+      "Identifica o contribuinte e o valor",
+      "Liquidação",
+      "Verificação do direito adquirido pelo credor, com base nos títulos e documentos (art. 63)"
+     ],
+     [
+      "Arrecadação",
+      "Pagamento ao agente arrecadador",
+      "Pagamento",
+      "Art. 64"
+     ],
+     [
+      "Recolhimento",
+      "Entrada nos cofres do Tesouro",
+      "—",
+      "—"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A receita é reconhecida no orçamento pela arrecadação (art. 35, I).",
+   "Ingressos extraorçamentários (depósitos, cauções, retenções) não são receita.",
+   "Os estágios da receita são previsão, lançamento, arrecadação e recolhimento.",
+   "Liquidação é a verificação do direito adquirido pelo credor, com base nos títulos e documentos (art. 63).",
+   "O empenho pode ser ordinário, estimativo ou global (art. 60).",
+   "Restos a pagar são despesas empenhadas e não pagas até 31 de dezembro, processados (liquidados) ou não processados.",
+   "Comprar imóvel já construído e em uso é inversão financeira, e não investimento.",
+   "A vinculação formal ao planejamento é do orçamento-programa; o orçamento de desempenho carece desse vínculo."
+  ]
+ },
+ "14": {
+  "resumo": "A **execução orçamentária e financeira** começa com a **programação financeira e o cronograma de execução mensal de desembolso**, que devem ser estabelecidos até **30 dias após a publicação dos orçamentos** (LRF, art. 8º). Se a **realização da receita** não comportar o cumprimento das metas, aplica-se a **limitação de empenho e movimentação financeira** (LRF, art. 9º). Os **créditos adicionais** (Lei 4.320, art. 41) são **suplementares**, **especiais** e **extraordinários**, e todos exigem **recursos** indicados. As fontes estão no art. 43: **superávit financeiro**, **excesso de arrecadação**, **anulação de dotações** e **operações de crédito** autorizadas. A **descentralização de créditos** é **interna** (**provisão**, dentro do mesmo órgão) ou **externa** (**destaque**, fora dele). A externa entre órgãos e entidades do OFSS federal se formaliza por **Termo de Execução Descentralizada (TED)**, sem convênio. O **repasse** financeiro (**cota, repasse e sub-repasse**) segue a **programação financeira**, e a **execução financeira** segue a orçamentária (empenho, liquidação e pagamento).",
+  "tabelas": [
+   {
+    "titulo": "Créditos adicionais",
+    "cab": [
+     "Espécie",
+     "Finalidade",
+     "Autorização/abertura"
+    ],
+    "linhas": [
+     [
+      "Suplementar",
+      "Reforço de dotação já existente",
+      "Autorização legislativa; abertura por decreto do Executivo nos termos da autorização"
+     ],
+     [
+      "Especial",
+      "Despesas sem dotação específica",
+      "Autorização legislativa; abertura por decreto do Executivo nos termos da autorização"
+     ],
+     [
+      "Extraordinário",
+      "Despesas urgentes e imprevisíveis (guerra, comoção interna ou calamidade)",
+      "Decreto ou medida provisória (CF, art. 167, § 3º)"
+     ]
+    ]
+   },
+   {
+    "titulo": "Descentralização de crédito: provisão x destaque",
+    "cab": [
+     "Aspecto",
+     "Provisão",
+     "Destaque"
+    ],
+    "linhas": [
+     [
+      "Critério",
+      "Dentro do mesmo órgão (estrutura administrativa)",
+      "Fora do órgão"
+     ],
+     [
+      "Natureza",
+      "Descentralização interna; pode ser vertical (de cima para baixo) ou horizontal, sempre no mesmo órgão orçamentário",
+      "Descentralização externa"
+     ],
+     [
+      "Formalização",
+      "Sem TED",
+      "TED entre órgãos e entidades do OFSS da administração federal, sem convênio"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A programação financeira e o cronograma de execução mensal de desembolso são estabelecidos até 30 dias após a publicação dos orçamentos (LRF, art. 8º).",
+   "Se a realização da receita não comportar o cumprimento das metas, aplica-se a limitação de empenho e movimentação financeira (LRF, art. 9º).",
+   "Os créditos adicionais são suplementares, especiais e extraordinários, e todos exigem indicação de recursos.",
+   "Os créditos suplementares e especiais dependem de autorização legislativa; os extraordinários são abertos por decreto ou medida provisória.",
+   "As fontes de créditos adicionais são superávit financeiro do exercício anterior, excesso de arrecadação, anulação de dotações e operações de crédito autorizadas.",
+   "Dentro do mesmo órgão a descentralização é provisão; fora dele é destaque.",
+   "A descentralização externa entre órgãos federais se formaliza por TED, sem convênio. O Decreto permite custos indiretos, inclusive taxa de administração, até 20% do valor pactuado, com previsão no plano de trabalho.",
+   "O repasse sai do órgão central e chega ao setorial; do setorial às unidades gestoras é o sub-repasse.",
+   "O RREO é bimestral, abrange todos os Poderes e o MP e é publicado em até 30 dias do fim do período; o RGF é quadrimestral, emitido por cada Poder e órgão, e publicado em até 30 dias."
+  ]
+ },
+ "15": {
+  "resumo": "**Suprimento de fundos** é o **regime de adiantamento**: entrega de **numerário a servidor**, **sempre precedida de empenho** na dotação própria, para **despesas que não possam subordinar-se ao processo normal de aplicação**. Só é cabível nos **casos expressamente definidos em lei** (art. 68), e por isso é **excepcional**, não regra para quaisquer gastos. Pelo art. 69, **não se faz adiantamento a servidor em alcance** nem a **responsável por dois adiantamentos**. Quem não prestou contas do anterior não recebe novo, e urgência ou pequeno valor não afastam a vedação. O servidor presta **contas** no prazo estabelecido pela norma do regime de adiantamento, não pela LRF; sem aprovação, o adiantamento permanece como **crédito contra o responsável**. O numerário vai ao servidor antes da entrega do bem ou serviço, então o **pagamento antecede a liquidação**. O valor entregue é **ativo** (adiantamentos concedidos) até a **baixa**, e a **despesa** é reconhecida na aplicação e na prestação de contas.",
+  "tabelas": [
+   {
+    "titulo": "Regra ordinária x suprimento de fundos",
+    "cab": [
+     "Aspecto",
+     "Processo normal",
+     "Suprimento de fundos"
+    ],
+    "linhas": [
+     [
+      "Sequência",
+      "Empenho, liquidação e pagamento",
+      "Empenho, entrega do numerário ao servidor e depois prestação de contas; o pagamento antecede a liquidação"
+     ],
+     [
+      "Cabimento",
+      "Regra geral",
+      "Exceção: despesas que não podem seguir o processo normal, nos casos definidos em lei"
+     ],
+     [
+      "Responsabilidade",
+      "Fluxo regular de despesa",
+      "Individual: o servidor responde pessoalmente pelo valor"
+     ],
+     [
+      "Reconhecimento",
+      "Conforme o estágio da despesa",
+      "Ativo (adiantamentos concedidos) até a baixa; despesa na aplicação e prestação de contas"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Suprimento de fundos é o regime de adiantamento: entrega de numerário a servidor, sempre precedida de empenho.",
+   "Destina-se a despesas que não possam subordinar-se ao processo normal de aplicação e só é cabível nos casos expressamente definidos em lei (art. 68).",
+   "O suprimento é excepcional; não é regra ordinária para quaisquer gastos.",
+   "É vedado adiantamento a servidor em alcance e a responsável por dois adiantamentos (art. 69).",
+   "Quem não prestou contas de suprimento anterior não recebe novo; urgência e pequeno valor não afastam a vedação.",
+   "A LRF não fixa prazo de 30 dias para a prestação de contas do suprimento; o prazo vem da norma do regime de adiantamento.",
+   "Sem aprovação das contas, o adiantamento permanece como crédito contra o responsável.",
+   "No suprimento o numerário vai ao servidor antes da entrega do bem ou serviço: o pagamento antecede a liquidação.",
+   "O numerário entregue é ativo (adiantamentos concedidos) até a baixa, e a despesa é reconhecida na aplicação e na prestação de contas."
+  ]
+ }
+}

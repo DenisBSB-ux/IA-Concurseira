@@ -3314,3 +3314,5 @@ body:not(.theme-light) .busca-geral-li:hover, body:not(.theme-light) .busca-gera
 .aped-corpo blockquote.aped-cob{ background:#e9f1fb; border-left-color:#3b78c2; } .aped-corpo blockquote.aped-peg{ background:#fdeceb; border-left-color:#d9534f; } .aped-corpo blockquote.aped-mac{ background:#e8f5ee; border-left-color:#2e9b57; }
 .aped-corpo ul.aped-ck{ list-style:none; padding-left:6px; } .aped-corpo ul.aped-ck .aped-cx{ margin-right:6px; }
 .aped-corpo th{ background:#dfe8f5; }
+
+.aped-leit{ display:flex; flex-wrap:wrap; gap:6px; padding:8px 12px; border-bottom:1px solid rgba(128,128,128,.35); } .aped-leit[hidden], .aped-barra[hidden]{ display:none; }

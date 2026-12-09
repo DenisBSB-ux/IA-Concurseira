@@ -1,0 +1,1758 @@
+{
+ "2.1": {
+  "resumo": "Receitas tributárias são as receitas derivadas de **tributos**, que só podem ser instituídos ou majorados por **lei**, com as exceções de majoração previstas no CTN. Para impostos sobre **patrimônio e renda**, a lei precisa ser publicada **antes do início do exercício financeiro** em que o imposto será cobrado. A **imunidade recíproca** protege os serviços do ente e, nas autarquias, o patrimônio, a renda e os serviços ligados às **finalidades essenciais**. Essa imunidade não impede que a lei atribua a essas entidades a condição de **responsáveis** por tributos que devam reter na fonte. A **taxa** nasce do **poder de polícia** ou de **serviço público específico e divisível**, efetivo ou potencial. A **contribuição de melhoria** nasce de **obra pública** que valorize o imóvel.",
+  "tabelas": [
+   {
+    "titulo": "Taxa x contribuição de melhoria",
+    "cab": [
+     "Aspecto",
+     "Taxa",
+     "Contribuição de melhoria"
+    ],
+    "linhas": [
+     [
+      "Origem",
+      "Poder de polícia ou serviço público específico e divisível, efetivo ou potencial",
+      "Obra pública que valorize imóvel"
+     ],
+     [
+      "Limite",
+      "Não pode ter base de cálculo própria de imposto",
+      "Não decorre de poder de polícia nem de serviço público divisível"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "É vedado instituir ou majorar tributo sem lei, ressalvadas as exceções de majoração previstas no CTN.",
+   "A lei que institui ou majora imposto sobre patrimônio e renda deve ser publicada antes do início do exercício em que será cobrado.",
+   "A imunidade recíproca alcança os serviços próprios do ente.",
+   "Nas autarquias, a imunidade alcança patrimônio, renda e serviços ligados às finalidades essenciais.",
+   "A imunidade não impede a lei de atribuir a essas entidades a condição de responsáveis por tributos que lhes caiba reter na fonte.",
+   "A União não pode instituir tributo que implique preferência a Estado ou Município, mas pode conceder incentivos ao desenvolvimento regional sem preferência.",
+   "Os entes não podem estabelecer diferença tributária entre bens em razão de sua procedência ou destino.",
+   "A taxa não pode ter base de cálculo de imposto, e a contribuição de melhoria exige obra pública que valorize o imóvel."
+  ]
+ },
+ "3.5": {
+  "resumo": "As limitações constitucionais ao poder de tributar protegem o contribuinte contra o exercício abusivo da competência. É vedado **exigir ou aumentar tributo sem lei** que o estabeleça, e essa garantia **não exclui outras**. Também é vedado o **tratamento desigual** entre contribuintes em situação equivalente, sendo proibida a distinção por ocupação profissional ou função exercida, **independentemente da denominação jurídica dos rendimentos**. A cobrança exige **noventa dias** da publicação da lei e também o respeito ao **exercício financeiro seguinte**, que são vedações **cumulativas**, com exceções constitucionais, como os impostos de importação e de exportação. A **imunidade recíproca** e a imunidade de templos, partidos, educação e assistência social têm alcance limitado às **finalidades essenciais**.",
+  "tabelas": [
+   {
+    "titulo": "Alcance das imunidades",
+    "cab": [
+     "Imunidade",
+     "Alcance",
+     "Não alcança"
+    ],
+    "linhas": [
+     [
+      "Recíproca (autarquias e fundações públicas)",
+      "Patrimônio, renda e serviços ligados às finalidades essenciais",
+      "Atividades econômicas privadas ou com contraprestação ou tarifa paga pelo usuário"
+     ],
+     [
+      "Templos, partidos, educação e assistência social",
+      "Somente patrimônio, renda e serviços ligados às finalidades essenciais",
+      "Patrimônio, renda e serviços sem relação com as finalidades essenciais"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "É vedado exigir ou aumentar tributo sem lei que o estabeleça.",
+   "A garantia da legalidade é dada sem prejuízo de outras garantias asseguradas ao contribuinte.",
+   "É vedado tratamento desigual entre contribuintes em situação equivalente.",
+   "É proibida a distinção em razão de ocupação profissional ou função exercida, independentemente da denominação jurídica dos rendimentos.",
+   "A cobrança exige o prazo de noventa dias da publicação da lei e também o respeito ao exercício financeiro seguinte, e as duas vedações são cumulativas.",
+   "A vedação de cobrança no mesmo exercício da publicação da lei admite exceções constitucionais, como os impostos de importação e de exportação.",
+   "Tributos interestaduais ou intermunicipais não podem limitar o tráfego de pessoas ou bens, ressalvado o pedágio em vias conservadas pelo Poder Público.",
+   "A imunidade recíproca não se aplica a atividades econômicas privadas nem a atividades com contraprestação ou tarifa paga pelo usuário."
+  ]
+ },
+ "4.1": {
+  "resumo": "O **sistema tributário nacional** é regido por normas constitucionais, por **leis complementares**, por **resoluções do Senado** e, nos limites de suas competências, por **leis federais, estaduais e municipais**. A redação original do CTN o indicava como regido pela **EC 18/1965**, hoje substituída pela referência à Constituição. **Tributo** é prestação pecuniária compulsória que **não constitui sanção de ato ilícito**, é instituída em **lei** e cobrada mediante atividade **plenamente vinculada**. A **natureza específica** do tributo é definida pelo **fato gerador**, sendo irrelevantes a denominação e a **destinação legal** da arrecadação. A **competência tributária** é indelegável e compreende a legislação plena, respeitadas as limitações constitucionais. Ela não se altera pela distribuição da receita a outros entes, mas as funções de **arrecadar e fiscalizar** podem ser atribuídas a outro ente e **revogadas a qualquer tempo** por ato unilateral.",
+  "tabelas": [
+   {
+    "titulo": "Competência x funções de arrecadar e fiscalizar",
+    "cab": [
+     "Aspecto",
+     "Competência tributária",
+     "Funções de arrecadar e fiscalizar"
+    ],
+    "linhas": [
+     [
+      "Delegação",
+      "Indelegável",
+      "Podem ser atribuídas a outro ente"
+     ],
+     [
+      "Revogação",
+      "Não se aplica",
+      "Podem ser revogadas a qualquer tempo, por ato unilateral"
+     ],
+     [
+      "Efeito da distribuição da receita",
+      "Não se altera",
+      "Não se aplica"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O sistema tributário nacional é regido por normas constitucionais, leis complementares, resoluções do Senado e, nos limites de suas competências, leis federais, estaduais e municipais.",
+   "A redação original do CTN citava a EC 18/1965 como parte do regime do sistema tributário.",
+   "Tributo é prestação pecuniária compulsória que não constitui sanção de ato ilícito.",
+   "Tributo é instituído em lei e cobrado mediante atividade administrativa plenamente vinculada.",
+   "O CTN regula o sistema tributário nacional e traz normas gerais para todos os entes, sem prejuízo da legislação complementar, supletiva ou regulamentar.",
+   "A natureza específica do tributo é definida pelo fato gerador.",
+   "A denominação e a destinação legal do produto da arrecadação são irrelevantes para definir a natureza do tributo.",
+   "A competência tributária é indelegável, e a distribuição da receita a outros entes não a altera.",
+   "As funções de arrecadar e fiscalizar podem ser atribuídas a outro ente e revogadas a qualquer tempo por ato unilateral."
+  ]
+ },
+ "4.4": {
+  "resumo": "Segundo o CTN, que adota a classificação tripartida, os tributos são **impostos**, **taxas** e **contribuições de melhoria**. A **natureza jurídica específica** do tributo é definida pelo **fato gerador** da obrigação. A denominação adotada pela lei e a **destinação legal da arrecadação** são irrelevantes, e a destinação não é considerada em conjunto com o fato gerador. O **imposto** tem fato gerador independente de atividade estatal específica relativa ao contribuinte, enquanto a dependência dessa atividade é característica da **taxa**. Os impostos do sistema são exclusivamente os do título próprio do CTN, com as competências e limitações nele previstas. Nos Territórios Federais, a União institui os impostos estaduais e, se não houver Municípios, também os municipais. O DF e os Estados não divididos em Municípios podem instituir cumulativamente os impostos estaduais e os municipais. A taxa não pode ter base de cálculo própria de imposto.",
+  "tabelas": [
+   {
+    "titulo": "Quem institui os impostos estaduais e municipais",
+    "cab": [
+     "Ente",
+     "Impostos que pode instituir"
+    ],
+    "linhas": [
+     [
+      "União, nos Territórios Federais",
+      "Os estaduais e, se o Território não for dividido em Municípios, também os municipais"
+     ],
+     [
+      "DF e Estados não divididos em Municípios",
+      "Os estaduais e os municipais, cumulativamente"
+     ]
+    ]
+   },
+   {
+    "titulo": "Imposto x taxa quanto à atividade estatal",
+    "cab": [
+     "Espécie",
+     "Relação do fato gerador com a atividade estatal"
+    ],
+    "linhas": [
+     [
+      "Imposto",
+      "Fato gerador independente de atividade estatal específica relativa ao contribuinte"
+     ],
+     [
+      "Taxa",
+      "Fato gerador dependente de atividade estatal específica relativa ao contribuinte"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A natureza jurídica específica do tributo é determinada pelo fato gerador da obrigação.",
+   "A denominação e as demais características formais adotadas pela lei são irrelevantes para definir a natureza do tributo.",
+   "A destinação legal da arrecadação é irrelevante para a natureza do tributo e não é considerada em conjunto com o fato gerador.",
+   "O CTN adota a classificação tripartida: impostos, taxas e contribuições de melhoria.",
+   "Imposto tem fato gerador independente de atividade estatal específica relativa ao contribuinte.",
+   "Fato gerador dependente de atividade estatal específica é característica da taxa.",
+   "Nos Territórios Federais, a União institui os impostos estaduais e, se não houver Municípios, também os municipais.",
+   "O DF e os Estados não divididos em Municípios podem instituir cumulativamente os impostos estaduais e os municipais.",
+   "A taxa não pode ter base de cálculo própria de imposto, e a vedação alcança a base idêntica, não só o capital das empresas."
+  ]
+ },
+ "4.5": {
+  "resumo": "A **competência tributária** compreende a **competência legislativa plena**, ressalvadas as limitações da Constituição Federal, das Constituições estaduais e das leis orgânicas. Ela é **indelegável**, salvo a atribuição das funções de arrecadar ou fiscalizar tributos e de executar leis, serviços, atos ou decisões administrativas. Essa atribuição não é delegação de competência: é revogável a qualquer tempo, por ato unilateral, e pode recair sobre pessoa de direito privado, no encargo de arrecadar. O **não exercício** da competência não a transfere a outro ente. A **distribuição da receita** não altera a competência nem a transfere a quem recebe a parcela. É vedado cobrar imposto sobre patrimônio e renda com base em lei posterior ao início do exercício financeiro a que corresponda. A **imunidade recíproca** vale só para os serviços próprios e inerentes aos objetivos do ente, e não para serviços concedidos.",
+  "tabelas": [
+   {
+    "titulo": "Delegação de competência x atribuição de funções",
+    "cab": [
+     "Aspecto",
+     "Competência tributária",
+     "Atribuição de funções de arrecadar ou fiscalizar"
+    ],
+    "linhas": [
+     [
+      "Delegável?",
+      "Não, é indelegável",
+      "Sim, é admitida"
+     ],
+     [
+      "Revogabilidade",
+      "Não se aplica",
+      "Revogável a qualquer tempo, por ato unilateral"
+     ],
+     [
+      "Natureza",
+      "Competência legislativa plena",
+      "Não é delegação de competência"
+     ],
+     [
+      "Pessoa de direito privado",
+      "Não recebe a competência",
+      "Pode receber o encargo de arrecadar"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A competência tributária compreende a competência legislativa plena, ressalvadas as limitações da Constituição Federal, das Constituições estaduais e das leis orgânicas.",
+   "A competência tributária é indelegável.",
+   "É admitida a atribuição das funções de arrecadar ou fiscalizar tributos e de executar leis e atos administrativos.",
+   "A atribuição de funções de arrecadar ou fiscalizar é revogável a qualquer tempo, por ato unilateral.",
+   "Atribuir a pessoa de direito privado o encargo de arrecadar tributos não é delegação de competência tributária.",
+   "O não exercício da competência tributária não a transfere a outro ente.",
+   "A distribuição da receita não altera a competência tributária nem a transfere a quem recebe a parcela.",
+   "É vedado cobrar imposto sobre patrimônio e renda com base em lei posterior ao início do exercício financeiro a que corresponda.",
+   "A imunidade recíproca vale só para os serviços próprios e inerentes aos objetivos do ente, e não para serviços concedidos."
+  ]
+ },
+ "4.6.1": {
+  "resumo": "**Imposto** é o tributo cujo fato gerador é uma situação independente de **atividade estatal específica** relativa ao contribuinte. Descrever fato gerador ligado a serviço público divisível ou a atividade estatal específica é descrever taxa, e não imposto. Os impostos do **sistema tributário nacional** são exclusivamente os do título dos impostos, com as competências e limitações nele previstas. A União institui nos Territórios os impostos estaduais e, se não houver Municípios, também os municipais. O DF e os Estados sem Municípios instituem cumulativamente os impostos estaduais e municipais. No imposto de importação, o fato gerador é a entrada dos produtos estrangeiros no território nacional, e não o registro da declaração. Com alíquota **ad valorem**, a base de cálculo é o preço normal do produto, e a unidade de medida é base para alíquota específica. No leilão de produto apreendido ou abandonado, a base é o preço da arrematação.",
+  "tabelas": [
+   {
+    "titulo": "Base de cálculo do imposto de importação",
+    "cab": [
+     "Situação",
+     "Base de cálculo"
+    ],
+    "linhas": [
+     [
+      "Alíquota ad valorem",
+      "Preço normal do produto"
+     ],
+     [
+      "Alíquota específica",
+      "Unidade de medida adotada"
+     ],
+     [
+      "Leilão de produto apreendido ou abandonado",
+      "Preço da arrematação"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Imposto é o tributo cujo fato gerador é situação independente de atividade estatal específica relativa ao contribuinte.",
+   "Fato gerador ligado a atividade estatal específica relativa ao contribuinte descreve taxa, e não imposto.",
+   "Os impostos do sistema tributário nacional são exclusivamente os do título dos impostos, com as competências e limitações nele previstas.",
+   "A União institui nos Territórios os impostos estaduais e, se não houver Municípios, também os municipais.",
+   "O DF e os Estados sem Municípios instituem cumulativamente os impostos estaduais e municipais.",
+   "O fato gerador do imposto de importação é a entrada dos produtos estrangeiros no território nacional, e não o registro da declaração.",
+   "Se a alíquota for ad valorem, a base de cálculo do imposto de importação é o preço normal do produto.",
+   "A unidade de medida é a base de cálculo quando a alíquota é específica.",
+   "No leilão de produto apreendido ou abandonado, a base de cálculo do imposto de importação é o preço da arrematação."
+  ]
+ },
+ "4.7": {
+  "resumo": "A **União** pode instituir **impostos extraordinários** na **iminência** ou no caso de **guerra externa**, mesmo fora de sua competência ordinária. Basta a iminência, não é preciso que a guerra já tenha sido deflagrada. Quando **cessadas as causas**, esses impostos são **suprimidos gradativamente**, e não de imediato e de uma só vez. A supressão gradativa ocorre em cinco anos, contados da celebração da paz. Não confunda com o **empréstimo compulsório**. Para calamidade pública, guerra externa ou sua iminência, ele exige **lei complementar**. No investimento público urgente e de relevante interesse nacional, também exige lei complementar e obedece à **anterioridade**.",
+  "tabelas": [
+   {
+    "titulo": "Empréstimo compulsório: hipóteses e regras",
+    "cab": [
+     "Hipótese",
+     "Instrumento",
+     "Anterioridade"
+    ],
+    "linhas": [
+     [
+      "Calamidade pública",
+      "Lei complementar (não lei ordinária)",
+      "Não é exigida, segundo as regras fornecidas"
+     ],
+     [
+      "Guerra externa ou sua iminência",
+      "Lei complementar",
+      "Não é exigida, segundo as regras fornecidas"
+     ],
+     [
+      "Investimento público urgente e de relevante interesse nacional",
+      "Lei complementar",
+      "Obedece à anterioridade"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A União pode instituir impostos extraordinários na iminência ou no caso de guerra externa.",
+   "Os impostos extraordinários podem ser instituídos mesmo fora da competência ordinária da União.",
+   "A iminência de guerra basta; não é preciso guerra deflagrada.",
+   "Cessadas as causas, os impostos extraordinários são suprimidos gradativamente.",
+   "A supressão não é imediata nem de uma só vez.",
+   "A supressão gradativa ocorre em cinco anos, contados da celebração da paz.",
+   "O empréstimo compulsório para calamidade pública, guerra externa ou sua iminência exige lei complementar, e não lei ordinária.",
+   "No empréstimo compulsório para investimento público urgente e de relevante interesse nacional, aplica-se a anterioridade."
+  ]
+ },
+ "6.1": {
+  "resumo": "O **Distrito Federal** tem competência para **impostos, taxas e contribuição de melhoria**, nos moldes constitucionais. Cumula os impostos estaduais e municipais e não pode dar tratamento desigual a contribuintes equivalentes. A **taxa** não pode ter base de cálculo própria de impostos, mesmo com fato gerador específico e divisível. Ela só pode ser aplicada nos serviços para os quais foi criada, salvo as de **poder de polícia**. A **contribuição previdenciária** do servidor no **regime próprio** não pode ter alíquota inferior à dos servidores federais. Para ela vale apenas a **noventena**, sem anterioridade do exercício. A cobrança da contribuição de iluminação pública na fatura de energia é facultativa. A **imunidade** de templos e partidos alcança patrimônio, renda e serviços relacionados com as finalidades essenciais.",
+  "tabelas": [],
+  "checklist": [
+   "O DF tem competência para impostos, taxas e contribuição de melhoria, nos moldes constitucionais.",
+   "O DF cumula os impostos estaduais e municipais.",
+   "O DF não pode dar tratamento desigual a contribuintes em situação equivalente.",
+   "A taxa não pode ter base de cálculo própria de impostos, nem mesmo com fato gerador específico e divisível.",
+   "A taxa só pode ser aplicada nos serviços para os quais foi criada, salvo as de poder de polícia.",
+   "A contribuição previdenciária do servidor no regime próprio não pode ter alíquota inferior à dos servidores federais.",
+   "A contribuição previdenciária do regime próprio se submete só à noventena, não à anterioridade do exercício.",
+   "A cobrança da contribuição de iluminação pública na fatura de energia é facultativa.",
+   "A imunidade de templos e partidos cobre patrimônio, renda e serviços relacionados com as finalidades essenciais, e não qualquer um."
+  ]
+ },
+ "7.1": {
+  "resumo": "A **lei complementar** é aprovada por **maioria absoluta**, e a **lei ordinária**, por maioria simples. O processo legislativo abrange emendas, leis complementares, ordinárias, delegadas, medidas provisórias, decretos legislativos e resoluções. Em matéria tributária, cabe à lei complementar dispor sobre **conflitos de competência** e regular as **limitações ao poder de tributar**. Também exigem lei complementar as **normas gerais** em matéria tributária e o **empréstimo compulsório**, mesmo para calamidade ou guerra externa. A lei complementar dispõe ainda sobre elaboração e consolidação das leis. O **regime único de arrecadação** não é obrigatório para micro e pequenas empresas, pois a lei complementar o prevê como opcional. Enquanto ele for mantido, o optante não se apropria de créditos de IBS e CBS. O adquirente não optante pode se apropriar do valor cobrado no regime.",
+  "tabelas": [
+   {
+    "titulo": "Lei complementar x lei ordinária",
+    "cab": [
+     "Aspecto",
+     "Lei complementar",
+     "Lei ordinária"
+    ],
+    "linhas": [
+     [
+      "Quórum de aprovação",
+      "Maioria absoluta",
+      "Maioria simples"
+     ],
+     [
+      "Normas gerais em matéria tributária",
+      "Exigida",
+      "Não basta"
+     ],
+     [
+      "Empréstimo compulsório",
+      "Exigida, mesmo para calamidade ou guerra externa",
+      "Não basta"
+     ],
+     [
+      "Conflitos de competência e limitações ao poder de tributar",
+      "Dispõe e regula",
+      "Não é o instrumento"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A lei complementar é aprovada por maioria absoluta.",
+   "A lei ordinária é aprovada por maioria simples.",
+   "O processo legislativo abrange emendas, leis complementares, ordinárias, delegadas, medidas provisórias, decretos legislativos e resoluções.",
+   "O empréstimo compulsório exige lei complementar, e não lei ordinária, mesmo para calamidade ou guerra externa.",
+   "Normas gerais em matéria tributária exigem lei complementar.",
+   "A lei complementar dispõe sobre conflitos de competência tributária e regula as limitações ao poder de tributar.",
+   "A lei complementar dispõe sobre elaboração e consolidação das leis e exige maioria absoluta.",
+   "O regime único de arrecadação é opcional para micro e pequenas empresas.",
+   "Enquanto o regime único for mantido, o optante não se apropria de créditos de IBS e CBS, mas o adquirente não optante pode se apropriar do valor cobrado no regime."
+  ]
+ },
+ "7.2": {
+  "resumo": "A **lei ordinária** é espécie do processo legislativo. A elaboração, redação, alteração e consolidação das leis dependem de **lei complementar**, e não de lei ordinária. A iniciativa cabe também ao STF, aos Tribunais Superiores, ao **Procurador-Geral da República** e aos **cidadãos**, na forma da Constituição. A criação de cargos, funções ou empregos na administração direta e autárquica da União é de iniciativa privativa do **Presidente da República**. A **iniciativa popular** exige **um por cento** do eleitorado nacional, distribuído em **cinco Estados**, com ao menos **três décimos por cento** em cada um. Em matéria tributária, exigir ou aumentar tributo depende de lei que o estabeleça (**legalidade tributária**). Há dupla vedação de cobrança: no mesmo exercício financeiro da lei e antes de **noventa dias** de sua publicação. A anterioridade tem exceções, como os impostos de importação e de exportação. Subsídio, isenção, anistia, remissão e demais benefícios dependem de **lei específica** sobre a matéria ou o tributo correspondente.",
+  "tabelas": [
+   {
+    "titulo": "Iniciativa popular: requisito correto e erro comum",
+    "cab": [
+     "Elemento",
+     "Correto",
+     "Erro de prova"
+    ],
+    "linhas": [
+     [
+      "Percentual do eleitorado nacional",
+      "Um por cento",
+      "Três por cento"
+     ],
+     [
+      "Distribuição territorial",
+      "Cinco Estados",
+      "Número diferente de Estados"
+     ],
+     [
+      "Mínimo em cada Estado",
+      "Três décimos por cento",
+      "Sem mínimo por Estado"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A elaboração, redação, alteração e consolidação das leis dependem de lei complementar, e não de lei ordinária.",
+   "A iniciativa de leis ordinárias cabe também ao STF, aos Tribunais Superiores, ao PGR e aos cidadãos, na forma da Constituição.",
+   "A criação de cargos, funções ou empregos na administração direta e autárquica da União é de iniciativa privativa do Presidente da República.",
+   "A iniciativa popular exige um por cento do eleitorado nacional, em cinco Estados, com ao menos três décimos por cento em cada um.",
+   "Exigir ou aumentar tributo sem lei que o estabeleça é vedado, o que consagra a legalidade tributária.",
+   "A cobrança é vedada no mesmo exercício financeiro da lei e antes de noventa dias, observada a anterioridade anual.",
+   "A anterioridade tem exceções, como o imposto de importação e o de exportação, e não vale sem exceções para todos os tributos.",
+   "Subsídio, isenção, anistia, remissão e demais benefícios só podem ser concedidos por lei específica sobre a matéria ou o tributo correspondente."
+  ]
+ },
+ "7.3": {
+  "resumo": "As **leis delegadas** integram o processo legislativo ao lado das emendas, leis complementares, leis ordinárias, medidas provisórias, decretos legislativos e resoluções. Elas são elaboradas pelo **Presidente da República**, que deve **solicitar a delegação** ao Congresso Nacional. O Congresso não age por iniciativa própria nesse caso. A delegação é feita por **resolução do Congresso Nacional**, e não por lei complementar. A resolução especifica o **conteúdo** da delegação e os **termos de seu exercício**. Há matérias indelegáveis: os atos de competência exclusiva do Congresso e os de competência privativa da Câmara ou do Senado. Também são indelegáveis a matéria reservada à lei complementar, mesmo que a resolução autorize, e as matérias sobre nacionalidade, cidadania, direitos individuais, políticos e eleitorais, PPA, LDO e orçamentos.",
+  "tabelas": [
+   {
+    "titulo": "Quem faz o quê na lei delegada",
+    "cab": [
+     "Elemento",
+     "Regra",
+     "Erro de prova"
+    ],
+    "linhas": [
+     [
+      "Quem elabora a lei",
+      "Presidente da República",
+      "Congresso Nacional por iniciativa própria"
+     ],
+     [
+      "Quem solicita a delegação",
+      "Presidente da República",
+      "Congresso Nacional"
+     ],
+     [
+      "Instrumento da delegação",
+      "Resolução do Congresso Nacional",
+      "Lei complementar"
+     ]
+    ]
+   },
+   {
+    "titulo": "Matérias indelegáveis",
+    "cab": [
+     "Matéria",
+     "Delegável?"
+    ],
+    "linhas": [
+     [
+      "Atos de competência exclusiva do Congresso",
+      "Não"
+     ],
+     [
+      "Atos de competência privativa da Câmara ou do Senado",
+      "Não"
+     ],
+     [
+      "Matéria reservada à lei complementar",
+      "Não, mesmo com autorização expressa na resolução"
+     ],
+     [
+      "Nacionalidade, cidadania, direitos individuais, políticos e eleitorais",
+      "Não"
+     ],
+     [
+      "PPA, LDO e orçamentos",
+      "Não"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "As leis delegadas integram o processo legislativo ao lado de emendas, leis complementares, ordinárias, medidas provisórias, decretos legislativos e resoluções.",
+   "A lei delegada é elaborada pelo Presidente da República.",
+   "O Presidente deve solicitar a delegação ao Congresso Nacional; o Congresso não delega por iniciativa própria.",
+   "A delegação ao Presidente é feita por resolução do Congresso Nacional, e não por lei complementar.",
+   "A resolução especifica o conteúdo da delegação e os termos de seu exercício.",
+   "São indelegáveis os atos de competência exclusiva do Congresso e os de competência privativa da Câmara ou do Senado.",
+   "Matéria reservada à lei complementar é indelegável, e a autorização expressa na resolução não é exceção.",
+   "É vedada a delegação sobre nacionalidade, cidadania, direitos individuais, políticos e eleitorais, e sobre PPA, LDO e orçamentos."
+  ]
+ },
+ "7.4": {
+  "resumo": "Em caso de **relevância e urgência**, o Presidente da República adota **medidas provisórias** com **força de lei** e as submete **de imediato** ao Congresso Nacional. A MP vale por **sessenta dias**, prorrogável **uma vez** por igual período. O prazo conta-se da publicação e fica **suspenso durante o recesso** do Congresso. Passados **quarenta e cinco dias** da publicação sem apreciação, a MP entra em **regime de urgência** e tranca a pauta da Casa onde estiver. A votação começa na **Câmara dos Deputados**, após parecer de comissão mista. Há vedações de MP sobre direito penal, processual penal e processual civil, nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral. Também é vedada MP sobre organização do Judiciário e do Ministério Público e sobre a carreira e as garantias de seus membros, sem ressalva. A MP que institua ou majore impostos só produz efeitos no exercício seguinte se for convertida em lei até o último dia do exercício em que foi editada, salvo exceções como o II e o IE.",
+  "tabelas": [
+   {
+    "titulo": "Prazos e fases da medida provisória",
+    "cab": [
+     "Aspecto",
+     "Regra",
+     "Erro de prova"
+    ],
+    "linhas": [
+     [
+      "Vigência inicial",
+      "Sessenta dias",
+      "Outro prazo"
+     ],
+     [
+      "Prorrogação",
+      "Uma vez, por igual período",
+      "Duas vezes"
+     ],
+     [
+      "Contagem do prazo",
+      "Da publicação; suspenso no recesso do Congresso",
+      "Contado durante o recesso"
+     ],
+     [
+      "Urgência",
+      "Após quarenta e cinco dias da publicação, tranca a pauta da Casa onde estiver",
+      "Sem trancamento da pauta"
+     ],
+     [
+      "Início da votação",
+      "Câmara dos Deputados, após parecer de comissão mista",
+      "Senado Federal"
+     ]
+    ]
+   },
+   {
+    "titulo": "Matérias vedadas à medida provisória",
+    "cab": [
+     "Grupo",
+     "Matérias"
+    ],
+    "linhas": [
+     [
+      "Direito",
+      "Direito penal, processual penal e processual civil"
+     ],
+     [
+      "Política",
+      "Nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral"
+     ],
+     [
+      "Justiça",
+      "Organização do Judiciário e do Ministério Público, e carreira e garantias de seus membros, sem qualquer ressalva"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Em caso de relevância e urgência, o Presidente adota medidas provisórias com força de lei e as submete de imediato ao Congresso.",
+   "É vedada MP sobre direito penal, processual penal e processual civil.",
+   "É vedada MP sobre nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral.",
+   "MP não pode tratar de organização do Judiciário e do Ministério Público, nem de carreira e garantias de seus membros; a ressalva \"desde que não alcance\" é inexistente.",
+   "MP que institua ou majore impostos só produz efeitos no exercício seguinte se convertida em lei até o último dia do exercício da edição, salvo exceções como o II e o IE.",
+   "A MP vale por sessenta dias, prorrogável uma vez por igual período, e não por duas vezes.",
+   "O prazo da MP conta-se da publicação e fica suspenso durante o recesso do Congresso Nacional.",
+   "Após quarenta e cinco dias da publicação sem apreciação, a MP entra em regime de urgência e tranca a pauta da Casa onde estiver.",
+   "A votação da MP começa na Câmara dos Deputados, e não no Senado Federal, após parecer de comissão mista."
+  ]
+ },
+ "7.5": {
+  "resumo": "Os **tratados e convenções internacionais** revogam ou modificam a **legislação tributária interna**. A legislação superveniente deve observá-los e não pode afastar suas disposições. Os direitos e garantias da Constituição não excluem outros decorrentes do regime e dos princípios adotados, nem os de tratados de que o Brasil seja parte. O **tratado de direitos humanos** equivale a emenda constitucional se aprovado em **dois turnos, por três quintos** dos membros de cada Casa, e não por maioria absoluta. A inviolabilidade dos direitos à vida, liberdade, igualdade, segurança e propriedade vale para brasileiros e para estrangeiros residentes no País. Ninguém é obrigado a fazer ou deixar de fazer algo senão em virtude de **lei**, o que vale também para obrigações tributárias. As normas definidoras de direitos e garantias fundamentais têm **aplicação imediata**.",
+  "tabelas": [],
+  "checklist": [
+   "Os tratados internacionais revogam ou modificam a legislação tributária interna.",
+   "A legislação tributária superveniente deve observar o tratado e não pode afastar suas disposições.",
+   "Os tratados não servem apenas de orientação ao legislador.",
+   "Tratado de direitos humanos equivale a emenda se aprovado em dois turnos, por três quintos dos membros de cada Casa.",
+   "Maioria absoluta não basta para que um tratado de direitos humanos equivalha a emenda.",
+   "Os direitos e garantias da Constituição não excluem outros decorrentes de tratados internacionais de que o Brasil seja parte.",
+   "A inviolabilidade dos direitos fundamentais é garantida a brasileiros e a estrangeiros residentes no País.",
+   "Obrigação de fazer ou deixar de fazer exige lei, e não regulamento administrativo.",
+   "Normas definidoras de direitos e garantias fundamentais têm aplicação imediata."
+  ]
+ },
+ "7.6": {
+  "resumo": "Expedir **decretos e regulamentos** para a fiel execução das leis, além de sancionar, promulgar e publicar leis, é atribuição **privativa do Presidente da República**. O **decreto regulamentar** não pode inovar nem ir além da lei: fica restrito ao seu **conteúdo e alcance** e observa as regras de interpretação da lei de regência. O **decreto autônomo** sobre a organização da administração federal só vale se não houver aumento de despesa nem criação ou extinção de órgãos públicos. Por decreto, o Presidente também pode extinguir funções ou cargos públicos, mas só quando **vagos**. Cargo ocupado exige lei. O Presidente pode delegar a Ministros, ao Procurador-Geral da República e ao Advogado-Geral da União os decretos de organização e de extinção de cargos vagos, nos limites da delegação. Nomear e exonerar Ministros de Estado é indelegável.",
+  "tabelas": [
+   {
+    "titulo": "Decreto regulamentar x decreto autônomo",
+    "cab": [
+     "Aspecto",
+     "Decreto regulamentar",
+     "Decreto autônomo"
+    ],
+    "linhas": [
+     [
+      "Finalidade",
+      "Fiel execução da lei",
+      "Organização e funcionamento da administração federal"
+     ],
+     [
+      "Limite",
+      "Conteúdo e alcance da lei regulamentada; não inova",
+      "Sem aumento de despesa e sem criação ou extinção de órgãos públicos"
+     ],
+     [
+      "Extinção de cargos ou funções",
+      "Não se aplica",
+      "Só quando vagos; cargo ocupado exige lei"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Expedir decretos e regulamentos para fiel execução das leis é atribuição privativa do Presidente da República.",
+   "O decreto regulamentar não pode inovar nem ir além da lei.",
+   "O decreto regulamentar fica restrito ao conteúdo e alcance da lei e observa as regras de interpretação da lei de regência.",
+   "O decreto autônomo sobre organização da administração não pode aumentar despesa.",
+   "O decreto autônomo não pode criar nem extinguir órgãos públicos.",
+   "Por decreto, o Presidente só extingue funções ou cargos públicos quando vagos.",
+   "O Presidente pode delegar a Ministros, ao Procurador-Geral da República e ao Advogado-Geral da União os decretos de organização e de extinção de cargos vagos, nos limites da delegação.",
+   "Nomear e exonerar Ministros de Estado é atribuição indelegável do Presidente."
+  ]
+ },
+ "7.7": {
+  "resumo": "As **resoluções** tratadas aqui são atos de competência privativa do **Senado Federal**. O Senado processa e julga o Presidente e o Vice nos crimes de responsabilidade, e os Ministros de Estado e Comandantes militares nos crimes conexos. Julga também, nos crimes de responsabilidade, os Ministros do STF, os membros do CNJ e do CNMP, o Procurador-Geral da República e o Advogado-Geral da União. Aprova previamente, por **voto secreto**, a escolha de chefes de missão diplomática permanente (após arguição secreta) e do presidente e diretores do banco central (após arguição pública). Fixa limites globais da dívida consolidada por proposta do Presidente da República, e não da Câmara. Suspende a execução de lei declarada inconstitucional por decisão definitiva do STF. Aprova a exoneração de ofício do Procurador-Geral antes do fim do mandato, por maioria absoluta e voto secreto. Elabora seu regimento interno e dispõe sobre organização, funcionamento, polícia e serviços.",
+  "tabelas": [
+   {
+    "titulo": "Aprovação prévia pelo Senado: voto e arguição",
+    "cab": [
+     "Autoridade",
+     "Voto",
+     "Arguição"
+    ],
+    "linhas": [
+     [
+      "Chefes de missão diplomática de caráter permanente",
+      "Secreto",
+      "Secreta"
+     ],
+     [
+      "Presidente e diretores do banco central",
+      "Secreto",
+      "Pública"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O Senado processa e julga o Presidente e o Vice nos crimes de responsabilidade.",
+   "Ministros de Estado e Comandantes militares são julgados pelo Senado nos crimes de responsabilidade conexos com os do Presidente.",
+   "O Senado julga Ministros do STF, membros do CNJ e do CNMP, o Procurador-Geral da República e o Advogado-Geral da União nos crimes de responsabilidade.",
+   "A escolha do presidente e dos diretores do banco central exige aprovação prévia do Senado por voto secreto, após arguição pública.",
+   "Chefes de missão diplomática permanente dependem de aprovação do Senado por voto secreto, após arguição secreta.",
+   "Os limites globais da dívida consolidada são fixados pelo Senado por proposta do Presidente da República.",
+   "Compete privativamente ao Senado suspender a execução de lei declarada inconstitucional por decisão definitiva do STF.",
+   "A exoneração de ofício do Procurador-Geral antes do fim do mandato exige maioria absoluta do Senado e voto secreto.",
+   "O Senado elabora seu regimento interno e dispõe sobre sua organização, funcionamento, polícia e serviços."
+  ]
+ },
+ "7.8": {
+  "resumo": "O **decreto legislativo** é o instrumento pelo qual o **Congresso Nacional** exerce competências **exclusivas**, sem sanção presidencial. Cabe a ele resolver definitivamente sobre **tratados** que acarretem encargos ou compromissos gravosos ao **patrimônio nacional**. Também autoriza a passagem ou permanência temporária de **forças estrangeiras**, ressalvados os casos de lei complementar. Aprova o estado de defesa e a intervenção federal, autoriza o estado de sítio e pode suspender essas medidas. Pode **sustar atos normativos do Executivo** que exorbitem do poder regulamentar ou dos limites de delegação legislativa, e fixa os **subsídios** de Deputados e Senadores em idêntico valor. Julga anualmente as contas do Presidente e escolhe **dois terços** dos membros do TCU.",
+  "tabelas": [
+   {
+    "titulo": "Competências exclusivas do Congresso (decreto legislativo)",
+    "cab": [
+     "Matéria",
+     "Ponto de atenção"
+    ],
+    "linhas": [
+     [
+      "Tratados com encargos ou compromissos gravosos ao patrimônio nacional",
+      "Resolve definitivamente"
+     ],
+     [
+      "Forças estrangeiras",
+      "Autoriza passagem ou permanência temporária, ressalvados os casos de lei complementar"
+     ],
+     [
+      "Ausência do País do Presidente e do Vice",
+      "Autorização só é exigida quando a ausência passar de quinze dias"
+     ],
+     [
+      "Estado de defesa, intervenção federal e estado de sítio",
+      "Aprova o estado de defesa e a intervenção, autoriza o sítio e pode suspender essas medidas"
+     ],
+     [
+      "Atos normativos do Executivo",
+      "Susta os que exorbitem do poder regulamentar ou dos limites de delegação legislativa"
+     ],
+     [
+      "Subsídios de Deputados e Senadores",
+      "Fixados em idêntico valor, e não distintos por Casa"
+     ],
+     [
+      "Contas do Presidente e planos de governo",
+      "Julga anualmente as contas e aprecia os relatórios sobre a execução dos planos"
+     ],
+     [
+      "TCU",
+      "Congresso escolhe dois terços dos membros; o outro terço é do Presidente, com aprovação do Senado"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Tratados que acarretem encargos ou compromissos gravosos ao patrimônio nacional são resolvidos definitivamente pelo Congresso, com exclusividade.",
+   "A passagem ou permanência temporária de forças estrangeiras é autorizada pelo Congresso, ressalvados os casos de lei complementar.",
+   "A autorização para a ausência do País do Presidente e do Vice só é exigida quando a ausência passar de quinze dias.",
+   "O Congresso aprova o estado de defesa e a intervenção federal, autoriza o estado de sítio e pode suspender essas medidas por decreto legislativo.",
+   "O Congresso pode sustar atos normativos do Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa.",
+   "Os subsídios de Deputados Federais e Senadores são fixados por decreto legislativo em idêntico valor, sem distinção por Casa.",
+   "Julgar anualmente as contas do Presidente e apreciar os relatórios sobre a execução dos planos de governo é competência exclusiva do Congresso.",
+   "O Congresso Nacional escolhe dois terços dos membros do TCU, e não um terço."
+  ]
+ },
+ "7.9": {
+  "resumo": "Os **convênios** celebrados entre União, Estados, DF e Municípios são **normas complementares** das leis, tratados, convenções e decretos. Sua observância exclui **penalidades, juros de mora e atualização monetária** da base de cálculo. No **ICMS**, a lei complementar regula como, mediante **deliberação dos Estados e do DF**, as isenções, incentivos e benefícios fiscais são concedidos e revogados. Salvo deliberação em contrário dos Estados e do DF, as alíquotas internas não podem ser inferiores às interestaduais. As alíquotas do imposto monofásico sobre **combustíveis** são definidas por deliberação dos Estados e do DF e são uniformes em todo o território nacional. As regras da incidência única sobre combustíveis, inclusive apuração e destinação, também dependem dessa deliberação. Os convênios são apenas uma das espécies de normas complementares.",
+  "tabelas": [
+   {
+    "titulo": "Matérias do ICMS dependentes de deliberação dos Estados e do DF",
+    "cab": [
+     "Matéria",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Isenções, incentivos e benefícios fiscais",
+      "Concedidos e revogados mediante deliberação dos Estados e do DF, nos termos regulados por lei complementar; não dependem de resolução isolada do Senado"
+     ],
+     [
+      "Alíquotas internas",
+      "Não podem ser inferiores às interestaduais, salvo deliberação em contrário dos Estados e do DF"
+     ],
+     [
+      "Alíquotas do imposto monofásico sobre combustíveis",
+      "Definidas por deliberação dos Estados e do DF e uniformes em todo o território nacional, e não fixadas livremente por cada Estado"
+     ],
+     [
+      "Regras da incidência única sobre combustíveis",
+      "Apuração e destinação do imposto fixadas por deliberação dos Estados e do DF"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Convênios entre União, Estados, DF e Municípios são normas complementares das leis, tratados, convenções e decretos.",
+   "A observância dos convênios exclui penalidades, juros de mora e atualização monetária da base de cálculo, e não só penalidades e juros.",
+   "Cabe à lei complementar regular como, mediante deliberação dos Estados e do DF, os benefícios fiscais de ICMS são concedidos e revogados.",
+   "Benefícios fiscais de ICMS dependem de deliberação dos Estados e do DF (convênio), e não de resolução isolada do Senado.",
+   "Salvo deliberação em contrário dos Estados e do DF, as alíquotas internas do ICMS não podem ser inferiores às interestaduais.",
+   "As alíquotas do imposto monofásico sobre combustíveis são uniformes em todo o território nacional e definidas por deliberação dos Estados e do DF.",
+   "As regras da incidência única sobre combustíveis, inclusive apuração e destinação do imposto, são fixadas por deliberação dos Estados e do DF.",
+   "Os convênios não são as únicas normas complementares: também o são os atos normativos das autoridades administrativas, as decisões com eficácia normativa e as práticas reiteradas."
+  ]
+ },
+ "7.10": {
+  "resumo": "As **normas complementares** são: os **atos normativos** expedidos pelas autoridades administrativas, as **decisões** dos órgãos de jurisdição administrativa a que a lei atribua **eficácia normativa**, as **práticas reiteradamente observadas** pelas autoridades administrativas e os **convênios** entre União, Estados, DF e Municípios. Elas complementam as leis, os tratados, as convenções internacionais e os decretos. As decisões administrativas só entram nesse rol quando a lei lhes dá eficácia normativa, e não sempre. Os convênios são os celebrados entre entes federativos, e não com particulares. A observância das normas complementares exclui **penalidades, juros de mora e atualização do valor monetário da base de cálculo**.",
+  "tabelas": [
+   {
+    "titulo": "Espécies de normas complementares",
+    "cab": [
+     "Espécie",
+     "Condição ou característica"
+    ],
+    "linhas": [
+     [
+      "Atos normativos das autoridades administrativas",
+      "São normas complementares das leis, tratados, convenções internacionais e decretos"
+     ],
+     [
+      "Decisões de órgãos de jurisdição administrativa",
+      "Só quando a lei lhes atribui eficácia normativa"
+     ],
+     [
+      "Práticas reiteradamente observadas pelas autoridades administrativas",
+      "São normas complementares e produzem os efeitos de exclusão"
+     ],
+     [
+      "Convênios",
+      "Celebrados entre União, Estados, DF e Municípios, e não com particulares"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Atos normativos das autoridades administrativas são normas complementares das leis, tratados, convenções internacionais e decretos.",
+   "Decisões administrativas só são normas complementares quando a lei lhes atribui eficácia normativa.",
+   "Convênios entre União, Estados, DF e Municípios são normas complementares; os celebrados com particulares não se enquadram.",
+   "Práticas reiteradamente observadas pelas autoridades administrativas são normas complementares.",
+   "A observância das normas complementares exclui penalidades, juros de mora e atualização do valor monetário da base de cálculo.",
+   "A exclusão não alcança só as penalidades: abrange também juros de mora e atualização monetária da base de cálculo.",
+   "Decisões de órgãos de jurisdição administrativa integram as normas complementares quando a lei lhes atribua eficácia normativa.",
+   "A observância das práticas reiteradas produz exclusão de penalidades, juros de mora e atualização da base de cálculo."
+  ]
+ },
+ "8": {
+  "resumo": "A **vigência** da legislação tributária define quando a norma passa a produzir efeitos. Lei que **reduz penalidade** (comina multa menos severa) **retroage** a ato **não definitivamente julgado**, mesmo que a lei não o diga expressamente e mesmo antes da autuação; assim, num caso de multa mais branda trazida por lei nova, aplica-se a multa menor (ex.: 50%) e não a da época do fato. O fato gerador, em regra, é regido pela lei da época, mas a retroação benigna é a exceção. **Lei expressamente interpretativa** retroage, sem aplicar penalidade, e não serve para tipificar infração. **Convênio** entre entes entra em vigor na data nele prevista, salvo disposição em contrário. No regime do **Comitê Gestor**, ele edita regulamento único, uniformiza a interpretação, arrecada, compensa e distribui o produto, mas **não** faz a representação judicial dos entes. A legislação de Estados, DF e Municípios só tem **extraterritorialidade** se convênios ou normas gerais da União a reconhecerem, nos limites dessas disposições.",
+  "tabelas": [
+   {
+    "titulo": "Retroatividade: o que retroage e o que não retroage",
+    "cab": [
+     "Situação",
+     "Efeito"
+    ],
+    "linhas": [
+     [
+      "Lei que reduz penalidade (multa menos severa)",
+      "Retroage a ato não definitivamente julgado, mesmo sem previsão expressa e mesmo antes da autuação"
+     ],
+     [
+      "Lei expressamente interpretativa",
+      "Retroage, mas sem aplicação de penalidade; não tipifica infração"
+     ],
+     [
+      "Fato gerador em geral",
+      "Regido pela lei da época, ressalvada a retroação benigna"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Lei que reduz penalidade retroage a ato não definitivamente julgado, ainda que não diga expressamente.",
+   "A retroação da lei mais benigna alcança ato não definitivamente julgado mesmo antes da autuação.",
+   "Convênio entre entes entra em vigor na data nele prevista, salvo disposição em contrário.",
+   "Lei expressamente interpretativa retroage, mas sem aplicação de penalidade.",
+   "Lei interpretativa não serve para tipificar infração nem para analogia vedada ou interpretação ampliativa de isenção.",
+   "Fato gerador é regido pela lei da época, mas lei nova com penalidade menos severa retroage (multa de 50% em vez da da época).",
+   "O Comitê Gestor edita regulamento único, uniformiza interpretação, arrecada, compensa e distribui o produto, mas não faz a representação judicial dos entes.",
+   "A legislação de Estados, DF e Municípios só tem extraterritorialidade se convênios ou normas gerais da União a reconhecerem, nos limites dessas disposições."
+  ]
+ },
+ "9": {
+  "resumo": "A legislação tributária aplica-se **imediatamente** aos fatos geradores **futuros** e aos **pendentes**; dizer que se aplica apenas aos futuros está errado. Fato gerador **pendente** é o iniciado, mas ainda não completo nos termos da definição legal. A lei **expressamente interpretativa** retroage, mas fica excluída a aplicação de penalidade pela infração dos dispositivos interpretados, em qualquer caso. Há retroação benigna para **ato não definitivamente julgado** quando a lei deixa de defini-lo como infração ou de tratá-lo como contrário a exigência, desde que o ato **não seja fraudulento** e **não tenha implicado falta de pagamento de tributo**. Se o ato for fraudulento, a retroação não se aplica.",
+  "tabelas": [
+   {
+    "titulo": "Aplicação da lei no tempo",
+    "cab": [
+     "Hipótese",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Fatos geradores futuros",
+      "Aplicação imediata da lei nova"
+     ],
+     [
+      "Fatos geradores pendentes (iniciados e não completos)",
+      "Aplicação imediata da lei nova"
+     ],
+     [
+      "Lei expressamente interpretativa",
+      "Retroage, sem penalidade pela infração dos dispositivos interpretados"
+     ],
+     [
+      "Ato pretérito não definitivamente julgado, que a lei deixa de definir como infração ou contrário a exigência",
+      "Retroage, se não fraudulento e sem falta de pagamento de tributo"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A lei tributária aplica-se imediatamente aos fatos geradores futuros e aos pendentes.",
+   "Afirmar que a lei nova se aplica apenas aos fatos geradores futuros está errado.",
+   "Fato gerador pendente é o iniciado, mas ainda não completo nos termos da definição legal.",
+   "Lei expressamente interpretativa retroage, mas sem aplicar penalidade pela infração dos dispositivos interpretados.",
+   "Lei que deixa de definir ato como infração retroage a ato não definitivamente julgado.",
+   "A retroação benigna exige ato não definitivamente julgado.",
+   "A retroação benigna exige que o ato não seja fraudulento e não tenha implicado falta de pagamento de tributo.",
+   "Ato fraudulento não se beneficia da retroação, ainda que não definitivamente julgado."
+  ]
+ },
+ "10": {
+  "resumo": "Na **ausência de disposição expressa**, a autoridade competente usa sucessivamente, na ordem: **analogia**, **princípios gerais de direito tributário**, **princípios gerais de direito público** e **equidade**. A analogia vem primeiro e antes dos princípios gerais de direito público; a equidade vem por último, nunca no início. O emprego da equidade **não pode resultar na dispensa do pagamento de tributo devido**, de modo que a cobrança segue regularmente e não há isenção por equidade. Quanto às infrações, na **dúvida** sobre a capitulação do fato, a natureza ou extensão dos efeitos e a penalidade aplicável, a lei que define infrações ou comina penalidades é interpretada da maneira **mais favorável ao acusado**, o que vale para a multa e não para o tributo.",
+  "tabelas": [
+   {
+    "titulo": "Ordem sucessiva de integração na falta de disposição expressa",
+    "cab": [
+     "Ordem",
+     "Instrumento"
+    ],
+    "linhas": [
+     [
+      "1º",
+      "Analogia"
+     ],
+     [
+      "2º",
+      "Princípios gerais de direito tributário"
+     ],
+     [
+      "3º",
+      "Princípios gerais de direito público"
+     ],
+     [
+      "4º",
+      "Equidade"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Na falta de disposição expressa, a primeira ferramenta de integração é a analogia.",
+   "A ordem é analogia, princípios gerais de direito tributário, princípios gerais de direito público e equidade.",
+   "A analogia é empregada antes dos princípios gerais de direito público.",
+   "A equidade é meio de integração, mas nunca vem antes da analogia.",
+   "O emprego da equidade não pode resultar na dispensa do pagamento de tributo devido.",
+   "A equidade não gera isenção nem desobriga a obrigação principal; a execução segue regularmente.",
+   "Na dúvida sobre a capitulação do fato, a lei que define infrações é interpretada de modo mais favorável ao acusado, e não à administração.",
+   "A interpretação mais favorável ao acusado em caso de dúvida refere-se à penalidade (multa) e não ao tributo."
+  ]
+ },
+ "11": {
+  "resumo": "A **obrigação principal** tem por objeto o pagamento de tributo ou penalidade pecuniária. A **obrigação acessória** consiste em prestações positivas ou negativas de fazer ou não fazer, e não em pagar tributo. O descumprimento da acessória gera **penalidade pecuniária**, que se **converte em obrigação principal** quanto a essa penalidade. O descumprimento também não fica livre de sanções. Quanto às espécies, o CTN distingue **impostos, taxas e contribuições de melhoria pelo fato gerador**. A **contribuição de melhoria** decorre de obra pública com valorização imobiliária. O **empréstimo compulsório** tem hipóteses excepcionais. A contribuição especial não é imposto. Tributos de espécies distintas podem ter o mesmo fato gerador e se distinguem pela destinação da arrecadação.",
+  "tabelas": [
+   {
+    "titulo": "Obrigação principal x obrigação acessória",
+    "cab": [
+     "Aspecto",
+     "Principal",
+     "Acessória"
+    ],
+    "linhas": [
+     [
+      "Natureza",
+      "Obrigação de pagar (tributo ou penalidade pecuniária)",
+      "Prestação de fazer ou não fazer; não é pagamento de tributo"
+     ],
+     [
+      "Se descumprida",
+      "Cobrança do crédito",
+      "Gera penalidade pecuniária, que se converte em obrigação principal quanto à penalidade"
+     ],
+     [
+      "Sanções",
+      "Aplicáveis",
+      "O descumprimento não é isento de sanções"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O descumprimento de obrigação acessória gera penalidade pecuniária.",
+   "A penalidade pecuniária por descumprimento de acessória converte-se em obrigação principal.",
+   "A conversão em principal atinge a penalidade, não a obrigação acessória em si.",
+   "Obrigação acessória não tem por objeto o pagamento de tributo.",
+   "Descumprir obrigação acessória não é isento de sanções.",
+   "O CTN distingue impostos, taxas e contribuições de melhoria pelo fato gerador.",
+   "Contribuição de melhoria decorre de obra pública com valorização imobiliária.",
+   "Tributos de espécies distintas podem ter o mesmo fato gerador e se distinguem pela destinação da arrecadação."
+  ]
+ },
+ "12": {
+  "resumo": "O **fato gerador da obrigação principal** é a situação definida em **lei** como **necessária e suficiente** à sua ocorrência. O **fato gerador da obrigação acessória** é qualquer situação que imponha a prática ou a abstenção de ato que não configure obrigação principal. Em **situação de fato**, ele ocorre quando verificadas as circunstâncias materiais necessárias aos efeitos próprios. Em **situação jurídica**, ocorre desde o momento em que ela esteja definitivamente constituída, nos termos do direito aplicável. Na **condição suspensiva**, o negócio é perfeito e acabado desde o implemento da condição. Na **condição resolutória**, é perfeito e acabado desde a prática do ato. A autoridade pode desconsiderar atos que dissimulem o fato gerador, observados os procedimentos de lei ordinária. A definição do fato gerador abstrai da validade jurídica dos atos praticados e da natureza do objeto e dos efeitos.",
+  "tabelas": [
+   {
+    "titulo": "Momento de ocorrência do fato gerador",
+    "cab": [
+     "Situação",
+     "Quando se considera ocorrido"
+    ],
+    "linhas": [
+     [
+      "Situação de fato",
+      "Quando verificadas as circunstâncias materiais necessárias aos efeitos próprios"
+     ],
+     [
+      "Situação jurídica",
+      "Desde o momento em que definitivamente constituída, nos termos do direito aplicável"
+     ],
+     [
+      "Condição suspensiva",
+      "Negócio perfeito e acabado desde o implemento da condição"
+     ],
+     [
+      "Condição resolutória",
+      "Ato perfeito e acabado desde a prática do ato"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Fato gerador da obrigação principal é a situação definida em lei como necessária e suficiente à sua ocorrência.",
+   "Fato gerador da obrigação acessória é qualquer situação que imponha prática ou abstenção de ato que não seja obrigação principal.",
+   "Em situação de fato, o fato gerador ocorre com as circunstâncias materiais necessárias aos efeitos próprios.",
+   "Em situação jurídica, ocorre desde que definitivamente constituída, nos termos do direito aplicável.",
+   "Condição suspensiva: negócio perfeito e acabado desde o implemento da condição.",
+   "Condição resolutória: ato perfeito e acabado desde a prática do ato.",
+   "A autoridade pode desconsiderar atos que dissimulem o fato gerador, observados os procedimentos de lei ordinária.",
+   "A interpretação do fato gerador abstrai da validade jurídica dos atos e da natureza do objeto e dos efeitos."
+  ]
+ },
+ "13.1": {
+  "resumo": "São **solidariamente obrigadas** as pessoas que tenham **interesse comum** na situação que constitui o fato gerador. Também o são as pessoas **expressamente designadas por lei**, mesmo sem interesse comum. Na solidariedade tributária **não há benefício de ordem**: o fisco pode cobrar de qualquer dos coobrigados, sem ordem. O **pagamento** por um dos solidários **aproveita aos demais**, salvo disposição de lei em contrário. A **isenção ou remissão** exonera todos os obrigados, salvo se outorgada **pessoalmente** a um deles. Nesse caso, os demais respondem pelo saldo, excluída apenas a parte do beneficiado. A **interrupção da prescrição** a favor ou contra um dos obrigados favorece ou prejudica os demais.",
+  "tabelas": [
+   {
+    "titulo": "Efeitos da solidariedade",
+    "cab": [
+     "Evento",
+     "Efeito"
+    ],
+    "linhas": [
+     [
+      "Pagamento por um solidário",
+      "Aproveita aos demais, salvo disposição de lei em contrário"
+     ],
+     [
+      "Isenção ou remissão",
+      "Exonera todos, salvo se outorgada pessoalmente a um; os demais respondem pelo saldo, sem a parte do beneficiado"
+     ],
+     [
+      "Interrupção da prescrição",
+      "A favor ou contra um favorece ou prejudica os demais"
+     ],
+     [
+      "Ordem de cobrança",
+      "Sem benefício de ordem entre os coobrigados"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Quem tem interesse comum na situação que constitui o fato gerador responde solidariamente.",
+   "São solidárias as pessoas expressamente designadas por lei, mesmo sem interesse comum.",
+   "Na solidariedade tributária não há benefício de ordem.",
+   "O pagamento por um dos solidários aproveita aos demais, salvo disposição de lei em contrário.",
+   "Isenção ou remissão exonera todos os obrigados, salvo se outorgada pessoalmente a um deles.",
+   "Isenção pessoal não exonera os demais, que respondem pelo saldo, excluída a parte do beneficiado.",
+   "A interrupção da prescrição a favor ou contra um solidário favorece ou prejudica os demais.",
+   "A interrupção da prescrição não atinge somente o obrigado a quem se refere."
+  ]
+ },
+ "13.2": {
+  "resumo": "A **capacidade tributária passiva** é a aptidão para ser sujeito passivo da obrigação tributária. Ela **independe da capacidade civil** da pessoa natural, ou seja, não depende de idade nem de emancipação. Também independe de regularidade: basta a pessoa configurar **unidade econômica ou profissional**, mesmo que a loja ou empresa seja informal, sem inscrição, CNPJ ou registro em junta comercial. Medidas que limitem atividades comerciais ou profissionais, ou a administração de bens, não afetam a capacidade tributária da pessoa física. A **capacidade tributária ativa** é a aptidão para arrecadar e fiscalizar tributos, e não a de realizar o fato gerador ou ser contribuinte. Na **parafiscalidade**, a capacidade ativa pode recair sobre entidades privadas, como as do sistema S. A **competência** tributária, porém, é **indelegável**.",
+  "tabelas": [
+   {
+    "titulo": "Capacidade tributária ativa x passiva",
+    "cab": [
+     "Aspecto",
+     "Capacidade tributária ativa",
+     "Capacidade tributária passiva"
+    ],
+    "linhas": [
+     [
+      "Conceito",
+      "Aptidão para arrecadar e fiscalizar tributos",
+      "Aptidão para figurar como sujeito passivo (realizar o fato gerador, ser contribuinte)"
+     ],
+     [
+      "Depende de capacidade civil?",
+      "Não se trata de capacidade civil",
+      "Não, independe da capacidade civil da pessoa natural"
+     ],
+     [
+      "Relação com a parafiscalidade",
+      "Pode ser exercida por entidades privadas (sistema S)",
+      "Não se aplica"
+     ],
+     [
+      "Delegação",
+      "Pode ser atribuída, como na parafiscalidade",
+      "Não se aplica"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A capacidade tributária passiva independe da capacidade civil da pessoa natural.",
+   "Idade e emancipação são irrelevantes para a capacidade tributária da pessoa física.",
+   "Basta configurar unidade econômica ou profissional para ter capacidade tributária passiva.",
+   "Empresa informal tem capacidade tributária passiva porque configura unidade econômica, e não por registro, CNPJ ou junta comercial.",
+   "Loja irregular não perde a capacidade tributária passiva.",
+   "Medidas que limitem atividades comerciais ou profissionais não afetam a capacidade tributária passiva.",
+   "Medidas que limitem a administração de bens não afetam a capacidade tributária da pessoa física, que permanece plena.",
+   "Capacidade tributária ativa é a aptidão para arrecadar e fiscalizar tributos; a competência é indelegável, e a parafiscalidade admite contribuições a entidades privadas (sistema S)."
+  ]
+ },
+ "14": {
+  "resumo": "A regra básica do **domicílio tributário** é a **eleição** pelo contribuinte. Residência, centro de atividade e lugar da situação dos bens ou dos fatos só valem como critérios subsidiários, na falta de eleição. Sem eleição, a **pessoa natural** tem domicílio na **residência habitual**. Se esta for incerta ou desconhecida, o domicílio é o **centro habitual de sua atividade**, e não repartição ou lugar definido pelo fisco. A **pessoa jurídica de direito privado** e a **firma individual** têm domicílio na **sede** e, quanto aos atos ou fatos que geraram a obrigação, no local de cada **estabelecimento**. A **pessoa jurídica de direito público** tem como domicílio qualquer repartição sua situada no território da entidade tributante.",
+  "tabelas": [
+   {
+    "titulo": "Domicílio tributário na falta de eleição",
+    "cab": [
+     "Sujeito",
+     "Domicílio"
+    ],
+    "linhas": [
+     [
+      "Pessoa natural",
+      "Residência habitual; se incerta ou desconhecida, o centro habitual de sua atividade"
+     ],
+     [
+      "Pessoa jurídica de direito privado e firma individual",
+      "A sede; quanto aos atos que geraram a obrigação, o local de cada estabelecimento"
+     ],
+     [
+      "Pessoa jurídica de direito público",
+      "Qualquer repartição sua no território da entidade tributante"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A regra básica é a eleição do domicílio pelo contribuinte.",
+   "O contribuinte pode indicar outro domicílio, diferente da residência habitual.",
+   "A pessoa natural só tem domicílio na residência habitual na falta de eleição.",
+   "Sem eleição e com residência incerta ou desconhecida, o domicílio da pessoa natural é o centro habitual de sua atividade.",
+   "O centro habitual de atividade não é repartição nem lugar definido pelo fisco.",
+   "A pessoa jurídica de direito privado e a firma individual têm domicílio na sede e, quanto aos atos, no local de cada estabelecimento.",
+   "A pessoa jurídica de direito privado nem sempre tem a sede como domicílio: quanto aos atos que geraram a obrigação, vale o estabelecimento de origem.",
+   "A pessoa jurídica de direito público tem como domicílio qualquer repartição sua no território da entidade tributante; a situação dos bens ou dos fatos é só critério subsidiário."
+  ]
+ },
+ "15": {
+  "resumo": "A **responsabilidade tributária** atribui a terceiro, por imposição legal, o dever de pagar o tributo. Um exemplo é o ente público que **retém na fonte** sem ser contribuinte direto. Essa retenção é obrigação legal e não é dispensada pela regularidade fiscal do contratado. Em regra, a responsabilidade por **infrações** independe da efetividade, natureza e extensão dos efeitos do ato, e não da intenção do agente. Na **sucessão empresarial**, se o alienante cessar a exploração, o adquirente responde integralmente, inclusive pelas multas. Se o alienante continuar a atividade, a responsabilidade do adquirente é subsidiária. Na **falência**, o produto da alienação fica em conta de depósito por um ano e só paga créditos extraconcursais ou que preferem ao tributário. É possível o **redirecionamento** da execução fiscal ao sócio ou administrador da época da **dissolução irregular**. A **denúncia espontânea** exige o pagamento integral do tributo e dos juros, e o parcelamento não exclui a multa. Os pais respondem pelos tributos dos filhos menores e, quanto às penalidades, de forma subsidiária e só pelas moratórias.",
+  "tabelas": [
+   {
+    "titulo": "Responsabilidade do adquirente do fundo de comércio (Alfa e Beta)",
+    "cab": [
+     "Situação do alienante (Beta)",
+     "Responsabilidade do adquirente (Alfa)"
+    ],
+    "linhas": [
+     [
+      "Cessa a exploração da atividade",
+      "Integral, pelos tributos, inclusive multas"
+     ],
+     [
+      "Continua a atividade",
+      "Subsidiária"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Na falência, o produto da alienação fica em conta de depósito por um ano.",
+   "Na falência, esse produto só paga créditos extraconcursais ou que preferem ao tributário, e não qualquer credor.",
+   "A responsabilidade por infrações tributárias, em regra, independe da efetividade, natureza e extensão dos efeitos do ato, e não da intenção.",
+   "Se o alienante cessar a exploração, o adquirente responde integralmente pelos tributos, inclusive multas; se o alienante continuar, a responsabilidade é subsidiária.",
+   "É possível redirecionar a execução fiscal ao sócio ou administrador da época da dissolução irregular.",
+   "A denúncia espontânea exige pagamento integral do tributo e dos juros; o parcelamento não exclui a multa.",
+   "A retenção pela administração pública é obrigação legal e não é dispensada pela regularidade fiscal do contratado.",
+   "O ente público que retém na fonte atua como responsável tributário por imposição legal, mesmo sem ser contribuinte direto; os pais respondem subsidiariamente quanto às penalidades, só as moratórias."
+  ]
+ },
+ "16": {
+  "resumo": "Na **responsabilidade dos sucessores**, o crédito acompanha o patrimônio transmitido. Os créditos relativos a impostos sobre a propriedade de imóveis (e também contribuições de melhoria) **sub-rogam-se na pessoa do adquirente**, salvo se constar do título a **prova de quitação**; a sub-rogação não é absoluta. Na **arrematação em hasta pública**, a sub-rogação recai sobre o **preço**, e não sobre o adquirente. O adquirente ou remitente é pessoalmente responsável pelos tributos relativos aos bens adquiridos ou remidos. Sucessor a qualquer título e cônjuge meeiro respondem pelos tributos do **de cujus** até a partilha, limitados ao **montante do quinhão, legado ou meação**, e o **espólio** responde pelos tributos até a data da abertura da sucessão. A pessoa jurídica resultante de **fusão, transformação ou incorporação** responde pelos tributos anteriores ao ato, o que vale também para a extinção com continuação por sócio remanescente. O adquirente de **fundo de comércio** que continua a exploração responde **integralmente** se o alienante cessar a exploração e **subsidiariamente** se o alienante prosseguir ou iniciar nova atividade em seis meses.",
+  "tabelas": [
+   {
+    "titulo": "Responsabilidade do adquirente de fundo de comércio",
+    "cab": [
+     "Situação do alienante",
+     "Responsabilidade do adquirente (que continua a exploração)"
+    ],
+    "linhas": [
+     [
+      "Cessa a exploração",
+      "Integral"
+     ],
+     [
+      "Prossegue na exploração ou inicia nova atividade em seis meses",
+      "Subsidiária"
+     ]
+    ]
+   },
+   {
+    "titulo": "Quem responde e até onde",
+    "cab": [
+     "Sujeito",
+     "Alcance"
+    ],
+    "linhas": [
+     [
+      "Espólio",
+      "Tributos do de cujus até a data da abertura da sucessão"
+     ],
+     [
+      "Sucessor a qualquer título e cônjuge meeiro",
+      "Tributos do de cujus até a partilha, limitados ao quinhão, legado ou meação"
+     ],
+     [
+      "Adquirente ou remitente",
+      "Pessoalmente, pelos tributos relativos aos bens adquiridos ou remidos"
+     ],
+     [
+      "Pessoa jurídica resultante de fusão, transformação ou incorporação",
+      "Tributos anteriores ao ato"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Créditos de impostos sobre imóveis sub-rogam-se na pessoa do adquirente, salvo prova de quitação constante do título.",
+   "A sub-rogação no adquirente do imóvel não é absoluta: a prova de quitação no título a afasta.",
+   "Na arrematação em hasta pública, a sub-rogação recai sobre o preço, e não sobre o adquirente.",
+   "O adquirente ou remitente responde pessoalmente pelos tributos relativos aos bens adquiridos ou remidos.",
+   "Sucessor e cônjuge meeiro respondem pelos tributos do de cujus até a partilha, limitados ao quinhão, legado ou meação, e não sem limitação.",
+   "O espólio responde pelos tributos do de cujus até a data da abertura da sucessão.",
+   "A pessoa jurídica resultante de fusão, transformação ou incorporação responde pelos tributos anteriores ao ato.",
+   "O adquirente de fundo de comércio responde integralmente só se o alienante cessar a exploração; subsidiariamente se este prosseguir ou iniciar nova atividade em seis meses."
+  ]
+ },
+ "17": {
+  "resumo": "Na **responsabilidade de terceiros**, certas pessoas respondem **solidariamente** pelo crédito quando é **impossível exigir do contribuinte** o cumprimento da obrigação principal, nos atos em que intervierem ou pelas omissões de que forem responsáveis. É o caso dos pais (tributos do filho menor), tutores e curadores, administradores de bens de terceiros, inventariante (espólio), síndico e comissário (massa falida ou concordatário) e tabeliães e escrivães (atos praticados por eles ou perante eles, em razão do ofício). A responsabilidade não é independente da impossibilidade de exigir do contribuinte. Nessas hipóteses, a penalidade alcança só as de caráter **moratório**, e não as punitivas. Já mandatários, prepostos e empregados são **pessoalmente** responsáveis pelos créditos de atos praticados com **excesso de poderes** ou infração de lei, contrato social ou estatutos.",
+  "tabelas": [
+   {
+    "titulo": "Responsabilidade de terceiros",
+    "cab": [
+     "Responsável",
+     "Pelos tributos de",
+     "Condição"
+    ],
+    "linhas": [
+     [
+      "Pais",
+      "Filho menor",
+      "Impossível exigir do contribuinte; atos em que intervierem"
+     ],
+     [
+      "Tutores e curadores",
+      "Tutelados e curatelados",
+      "Impossível exigir do contribuinte"
+     ],
+     [
+      "Administradores de bens de terceiros",
+      "Terceiros administrados",
+      "Impossível exigir do contribuinte"
+     ],
+     [
+      "Inventariante",
+      "Espólio",
+      "Impossível exigir do contribuinte; atos em que intervier"
+     ],
+     [
+      "Síndico e comissário",
+      "Massa falida ou concordatário",
+      "Impossível exigir do contribuinte; atos em que intervierem ou omissões"
+     ],
+     [
+      "Tabeliães e escrivães",
+      "Atos praticados por eles ou perante eles, em razão do ofício",
+      "Impossível exigir do contribuinte"
+     ],
+     [
+      "Mandatários, prepostos e empregados",
+      "Atos com excesso de poderes ou infração de lei, contrato social ou estatutos",
+      "Responsabilidade pessoal"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Os pais respondem solidariamente pelos tributos do filho menor, nos atos em que intervierem, se impossível exigir do contribuinte.",
+   "Tutores e curadores respondem apenas quando impossível exigir o cumprimento da obrigação principal do contribuinte.",
+   "Administradores de bens de terceiros respondem solidariamente se impossível exigir do contribuinte.",
+   "O inventariante responde solidariamente pelos tributos do espólio, nos atos em que intervier, se impossível exigir do contribuinte.",
+   "Tabeliães e escrivães respondem por atos praticados por eles ou perante eles, em razão do ofício, e não apenas por eles.",
+   "Nas hipóteses de impossibilidade de exigência, a penalidade alcança só as de caráter moratório, e não as punitivas.",
+   "Síndico e comissário respondem solidariamente pelos tributos da massa falida ou do concordatário, nos atos em que intervierem ou pelas omissões.",
+   "Mandatários, prepostos e empregados respondem pessoalmente por atos com excesso de poderes ou infração de lei, contrato social ou estatutos."
+  ]
+ },
+ "18": {
+  "resumo": "A **responsabilidade por infrações** tributárias é, em regra, **objetiva**: independe da **intenção** do agente ou do responsável e da efetividade, natureza e extensão dos efeitos do ato, salvo lei em contrário. A responsabilidade é **pessoal ao agente** nas infrações que a lei define como **crime ou contravenção**, salvo no exercício regular de administração, mandato, função, cargo ou emprego, ou por **ordem expressa** de quem de direito. Também é pessoal nas infrações em cuja definição o **dolo específico** seja elementar. Diretor, gerente ou representante de pessoa jurídica responde pessoalmente pela infração decorrente **direta e exclusivamente** de dolo específico contra a própria pessoa jurídica, e a responsabilidade pessoal exige dolo específico, e não genérico, contra mandantes, preponentes ou empregadores. A **denúncia espontânea** exclui a responsabilidade por infrações, com pagamento do tributo e juros de mora, se for o caso, inclusive quanto à multa de mora.",
+  "tabelas": [
+   {
+    "titulo": "Regra geral e responsabilidade pessoal",
+    "cab": [
+     "Situação",
+     "Responsabilidade"
+    ],
+    "linhas": [
+     [
+      "Regra geral",
+      "Independe da intenção do agente e da efetividade, natureza e extensão dos efeitos do ato, salvo lei em contrário"
+     ],
+     [
+      "Infração definida como crime ou contravenção",
+      "Pessoal ao agente, salvo exercício regular de administração, mandato, função, cargo ou emprego, ou ordem expressa de quem de direito"
+     ],
+     [
+      "Dolo específico como elementar da infração",
+      "Pessoal ao agente"
+     ],
+     [
+      "Dolo específico, direto e exclusivo, contra a própria pessoa jurídica, mandantes, preponentes ou empregadores",
+      "Pessoal de diretor, gerente ou representante, ou do mandatário, preposto ou empregado"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A responsabilidade por infrações independe da intenção do agente ou do responsável, salvo lei em contrário.",
+   "Ela também independe da efetividade, natureza e extensão dos efeitos do ato, salvo lei em contrário.",
+   "Nas infrações que são crime ou contravenção, a responsabilidade é pessoal ao agente, salvo exercício regular de administração, mandato, função, cargo ou emprego, ou ordem expressa de quem de direito.",
+   "A responsabilidade é pessoal ao agente quando o dolo específico é elementar na definição da infração.",
+   "Diretor, gerente ou representante responde pessoalmente por infração decorrente direta e exclusivamente de dolo específico contra a própria pessoa jurídica.",
+   "A responsabilidade pessoal exige dolo específico, direto e exclusivo, e não dolo genérico.",
+   "Cumprir ordem expressa de quem de direito afasta a responsabilidade pessoal nas infrações que são crime ou contravenção.",
+   "A denúncia espontânea exclui a responsabilidade por infrações, com pagamento do tributo e juros de mora, se for o caso, inclusive a multa de mora."
+  ]
+ },
+ "19.1": {
+  "resumo": "O **crédito tributário** decorre da **obrigação principal** e tem a **mesma natureza** dela. As circunstâncias que modificam o crédito ou excluem sua exigibilidade não afetam a obrigação que lhe deu origem. O crédito regularmente constituído só se modifica, extingue ou suspende nas hipóteses previstas em lei. Dispensar fora dessas hipóteses gera **responsabilidade funcional**. Compete **privativamente à autoridade administrativa** constituir o crédito pelo **lançamento**, procedimento vinculado e obrigatório. O lançamento reporta-se à data do fato gerador e rege-se pela lei então vigente. O valor em moeda estrangeira converte-se pelo câmbio do dia do fato gerador, salvo lei em contrário.",
+  "tabelas": [
+   {
+    "titulo": "Lançamento: o que é e o que não é",
+    "cab": [
+     "Aspecto",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Competência",
+      "Privativa da autoridade administrativa, não concorrente com o sujeito passivo"
+     ],
+     [
+      "Natureza da atividade",
+      "Vinculada e obrigatória, sob pena de responsabilidade funcional"
+     ],
+     [
+      "Conteúdo do procedimento",
+      "Verifica o fato gerador, determina a matéria tributável, calcula o tributo, identifica o sujeito passivo e, se for o caso, propõe a penalidade"
+     ],
+     [
+      "Lei aplicável",
+      "A vigente na data do fato gerador, ainda que depois modificada ou revogada"
+     ],
+     [
+      "Moeda estrangeira",
+      "Câmbio do dia do fato gerador, não do dia do lançamento, salvo lei em contrário"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O crédito tributário decorre da obrigação principal e tem a mesma natureza dela.",
+   "Modificação do crédito ou exclusão de sua exigibilidade não afeta a obrigação que lhe deu origem.",
+   "O crédito regularmente constituído só se modifica, extingue ou suspende nas hipóteses previstas em lei.",
+   "Dispensa do crédito fora das hipóteses legais gera responsabilidade funcional.",
+   "A competência para constituir o crédito pelo lançamento é privativa da autoridade administrativa.",
+   "O lançamento é atividade vinculada e obrigatória.",
+   "O lançamento propõe a penalidade, sendo caso, e identifica o sujeito passivo.",
+   "O lançamento rege-se pela lei vigente na data do fato gerador, e o câmbio usado é o dessa data, salvo lei em contrário."
+  ]
+ },
+ "20.1": {
+  "resumo": "O **crédito tributário** decorre da **obrigação principal** e tem a mesma natureza dela. As circunstâncias que o modificam ou excluem sua exigibilidade **não afetam a obrigação tributária** que lhe deu origem. Afirmar que a obrigação também se modifica ou deixa de existir é falso. O crédito regularmente constituído só se modifica, extingue, suspende ou exclui nos casos previstos no CTN. Dispensa de efetivação do crédito ou de garantias fora dessas hipóteses gera **responsabilidade funcional**, e conveniência e oportunidade não a autorizam. Compete privativamente à autoridade administrativa constituir o crédito pelo **lançamento**. No lançamento preventivo com exigibilidade suspensa não há multa de ofício ou de mora, salvo se a suspensão ocorrer após o início de procedimento de ofício.",
+  "tabelas": [],
+  "checklist": [
+   "O crédito tributário tem a mesma natureza da obrigação principal da qual decorre.",
+   "As circunstâncias que modificam o crédito ou excluem sua exigibilidade não afetam a obrigação tributária.",
+   "É falso dizer que a obrigação também se modifica ou deixa de existir por essas circunstâncias.",
+   "O crédito só se modifica, extingue, suspende ou exclui nos casos previstos no CTN.",
+   "Dispensa de efetivação do crédito ou de garantias fora das hipóteses legais gera responsabilidade funcional.",
+   "Conveniência e oportunidade não autorizam a dispensa do crédito.",
+   "No lançamento preventivo com exigibilidade suspensa não há multa de ofício ou de mora.",
+   "Essa regra não se aplica se a suspensão ocorrer após o início de procedimento de ofício; a conversão em moeda nacional usa o câmbio do dia do fato gerador, salvo lei em contrário."
+  ]
+ },
+ "20.2": {
+  "resumo": "O lançamento reporta-se à data do **fato gerador** e rege-se pela lei então vigente, ainda que depois revogada. No **lançamento por homologação**, o pagamento antecipado não impede o **lançamento de ofício** quando há inexatidão, e a diferença pode ser cobrada. O lançamento é revisável de ofício, e os atos do sujeito passivo anteriores à homologação não influem na obrigação tributária. Cabe revisão de ofício quando se comprova erro em elemento de declaração obrigatória. Cabe lançamento de ofício também se o sujeito passivo, mesmo declarando, não atende ao pedido de esclarecimento ou o presta de modo insatisfatório. A entrega da declaração do débito pelo contribuinte já constitui o crédito, sem necessária verificação pelo fisco. A lei que amplia os poderes de investigação aplica-se a fatos geradores pretéritos. A mudança de critério jurídico só vale para fatos geradores posteriores à sua introdução.",
+  "tabelas": [
+   {
+    "titulo": "Aplicação da norma nova no tempo",
+    "cab": [
+     "Situação",
+     "Alcance"
+    ],
+    "linhas": [
+     [
+      "Lei que amplia poderes de investigação da autoridade",
+      "Aplica-se também a fatos geradores pretéritos"
+     ],
+     [
+      "Mudança de critério jurídico pelo fisco",
+      "Só vale para fatos geradores posteriores à sua introdução"
+     ],
+     [
+      "Lei vigente na data do fato gerador",
+      "Rege o lançamento, ainda que depois modificada ou revogada"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O lançamento reporta-se à data do fato gerador e rege-se pela lei então vigente, ainda que depois revogada.",
+   "O lançamento por homologação é revisável de ofício.",
+   "Atos do sujeito passivo anteriores à homologação não influem na obrigação tributária.",
+   "Inexatidão no pagamento antecipado não impede o lançamento de ofício nem a cobrança da diferença.",
+   "O lançamento pode ser revisto de ofício quando se comprova erro em elemento de declaração obrigatória.",
+   "A entrega da declaração do débito pelo contribuinte já constitui o crédito, sem necessária verificação pelo fisco.",
+   "Cabe lançamento de ofício se o sujeito passivo, mesmo declarando, não atende ao pedido de esclarecimento ou o presta de modo insatisfatório.",
+   "Lei que amplia poderes de investigação aplica-se a fatos pretéritos, mas a mudança de critério jurídico só vale para fatos posteriores."
+  ]
+ },
+ "20.3": {
+  "resumo": "O lançamento já notificado só pode ser alterado por **impugnação do sujeito passivo**, **recurso de ofício** ou **iniciativa de ofício** da autoridade administrativa, nos casos legalmente previstos. A mudança nos **critérios jurídicos** adotados no lançamento só vale, para o **mesmo sujeito passivo**, para **fatos geradores posteriores** à sua introdução. O lançamento rege-se pela lei da data do fato gerador, mas lei posterior que trate de critérios de apuração, poderes de investigação ou garantias se aplica, sem que qualquer retroação seja vedada. O contribuinte que registra e emite documentos fiscais declara o débito e constitui o crédito na parte declarada; a parte omitida exige **lançamento de ofício**. A declaração, portanto, não dispensa o lançamento de ofício quanto ao que não foi declarado.",
+  "tabelas": [
+   {
+    "titulo": "Alteração do lançamento após a notificação",
+    "cab": [
+     "Forma de alteração",
+     "Característica"
+    ],
+    "linhas": [
+     [
+      "Impugnação do sujeito passivo",
+      "Provocada pelo contribuinte"
+     ],
+     [
+      "Recurso de ofício",
+      "Decorre de decisão a ser reexaminada"
+     ],
+     [
+      "Iniciativa de ofício da autoridade",
+      "Ocorre nos casos legais de revisão"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Mudança de critérios jurídicos vale para o mesmo sujeito passivo só para fatos geradores posteriores à sua introdução.",
+   "Critério jurídico novo não alcança fatos geradores anteriores em relação ao mesmo sujeito passivo.",
+   "O lançamento notificado só se altera por impugnação, recurso de ofício ou iniciativa de ofício, nos casos previstos em lei.",
+   "Após a notificação, a autoridade pode alterar o lançamento de ofício nos casos de revisão.",
+   "A retificação do lançamento ocorre antes da notificação.",
+   "Lei revogada depois do fato gerador não prejudica o lançamento.",
+   "O contribuinte que registra e emite documentos fiscais declara o débito e constitui o crédito na parte declarada.",
+   "A parte omitida da declaração exige lançamento de ofício."
+  ]
+ },
+ "21": {
+  "resumo": "A **moratória**, geral ou individual, é causa de **suspensão da exigibilidade** do crédito tributário; ela não o exclui nem o extingue. O **depósito do montante integral** também suspende a exigibilidade. Já a **remissão** é causa de **extinção** do crédito, e a **anistia** é causa de **exclusão**; nenhuma das duas é suspensão. Depósitos de terceiros, como cauções e garantias, integram a dívida flutuante, e não se confundem com o depósito suspensivo do crédito.",
+  "tabelas": [
+   {
+    "titulo": "Moratória, remissão e anistia",
+    "cab": [
+     "Instituto",
+     "Efeito sobre o crédito tributário"
+    ],
+    "linhas": [
+     [
+      "Moratória",
+      "Suspende a exigibilidade"
+     ],
+     [
+      "Remissão",
+      "Extingue o crédito"
+     ],
+     [
+      "Anistia",
+      "Exclui o crédito"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A moratória suspende a exigibilidade do crédito tributário.",
+   "A moratória pode ser geral ou individual e suspende a exigibilidade em ambos os casos.",
+   "A moratória não exclui o crédito tributário.",
+   "A remissão extingue o crédito tributário.",
+   "A remissão não é causa de suspensão da exigibilidade.",
+   "A anistia exclui o crédito tributário.",
+   "O depósito do montante integral suspende a exigibilidade do crédito.",
+   "Depósitos de terceiros, como cauções e garantias, integram a dívida flutuante."
+  ]
+ },
+ "22": {
+  "resumo": "A **isenção** e a **anistia** são causas de **exclusão** do crédito tributário; não são extinção nem suspensão. Pagamento, moratória e prescrição não excluem o crédito. A isenção depende de **lei** do ente competente que fixe condições e requisitos, e não pode ser concedida por decreto. A **isenção heterônoma** é a concedida por ente diverso do competente, o que é vedado: lei federal isentando IPTU municipal a ofende. A **anistia** também exige lei, pode ser geral ou limitada a região do território por condições peculiares, e não é concedida por ato administrativo.",
+  "tabelas": [
+   {
+    "titulo": "Exclusão do crédito: isenção e anistia",
+    "cab": [
+     "Aspecto",
+     "Isenção",
+     "Anistia"
+    ],
+    "linhas": [
+     [
+      "Efeito",
+      "Exclui o crédito",
+      "Exclui o crédito"
+     ],
+     [
+      "Instrumento",
+      "Lei do ente competente, com condições e requisitos",
+      "Lei, e não ato administrativo"
+     ],
+     [
+      "Alcance",
+      "Conforme a lei que a institui",
+      "Geral ou limitada a região do território por condições peculiares"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Isenção é causa de exclusão do crédito tributário, e não de extinção ou suspensão.",
+   "Isenção exclui o crédito, mas não extingue a obrigação.",
+   "A isenção depende de lei que fixe condições e requisitos.",
+   "A isenção só nasce de lei do ente competente, e não de decreto.",
+   "Isenção heterônoma é a concedida por ente diverso do competente e é vedada.",
+   "Lei federal que isente IPTU municipal ofende a vedação às isenções heterônomas.",
+   "A anistia exige lei, e não ato administrativo.",
+   "Excluem o crédito a anistia e a isenção, e não pagamento, moratória ou prescrição."
+  ]
+ },
+ "23": {
+  "resumo": "O crédito tributário se extingue, entre outras causas, por **pagamento**, **compensação**, **prescrição** e **decadência**, além da **dação em pagamento de bens imóveis**, na forma e condições da lei (bens móveis não estão previstos). A **decadência** conta do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado, e não do primeiro dia útil nem da data do fato gerador. Isso vale também quando não há declaração nem pagamento antecipado. A **repetição de indébito** de tributo por homologação prescreve em 5 anos contados do pagamento indevido, e não da homologação nem do fato gerador. A **moratória** apenas suspende a exigibilidade do crédito e não o extingue. Na compensação de despesas com pessoal e encargos, só é possível no último trimestre e mediante projeto de lei à CLDF, e não por ato do ordenador nos dois últimos quadrimestres.",
+  "tabelas": [
+   {
+    "titulo": "Extinção x suspensão da exigibilidade",
+    "cab": [
+     "Instituto",
+     "Efeito sobre o crédito tributário"
+    ],
+    "linhas": [
+     [
+      "Pagamento",
+      "Extingue"
+     ],
+     [
+      "Compensação",
+      "Extingue"
+     ],
+     [
+      "Prescrição",
+      "Extingue"
+     ],
+     [
+      "Decadência",
+      "Extingue"
+     ],
+     [
+      "Dação em pagamento de bem imóvel",
+      "Extingue, na forma e condições da lei"
+     ],
+     [
+      "Moratória",
+      "Apenas suspende a exigibilidade; não extingue"
+     ]
+    ]
+   },
+   {
+    "titulo": "Termo inicial dos prazos",
+    "cab": [
+     "Situação",
+     "Termo inicial"
+    ],
+    "linhas": [
+     [
+      "Decadência",
+      "Primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado"
+     ],
+     [
+      "Decadência sem declaração nem pagamento antecipado",
+      "Primeiro dia do exercício seguinte ao em que o lançamento poderia ter sido feito (não a data do fato gerador)"
+     ],
+     [
+      "Repetição de indébito de tributo por homologação (5 anos)",
+      "Pagamento indevido (não a homologação nem o fato gerador)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Pagamento e compensação são modalidades de extinção do crédito tributário.",
+   "Prescrição e decadência são causas de extinção do crédito tributário.",
+   "A moratória suspende a exigibilidade, mas não extingue o crédito.",
+   "A decadência conta do primeiro dia do exercício seguinte, e não do primeiro dia útil.",
+   "Sem declaração nem pagamento antecipado, a decadência não conta da data do fato gerador.",
+   "Só a dação de bens imóveis, na forma da lei, extingue o crédito; bens móveis não estão previstos.",
+   "A repetição de indébito de tributo por homologação prescreve em 5 anos do pagamento indevido.",
+   "Pessoal e encargos só compensam outra despesa no último trimestre e por projeto de lei à CLDF."
+  ]
+ },
+ "24.1": {
+  "resumo": "O sujeito passivo tem direito à **restituição** total ou parcial do tributo indevido, independentemente de **prévio protesto** e da modalidade de pagamento. Isso inclui o pagamento a maior. Em tributo com **transferência do encargo financeiro**, a restituição só é feita a quem prove ter assumido o encargo ou, se transferido a terceiro, esteja por ele expressamente autorizado. A restituição do tributo gera restituição proporcional de juros de mora e penalidades pecuniárias, salvo as penalidades formais não prejudicadas pela causa da restituição. Os juros na restituição são **não capitalizáveis** e contam do trânsito em julgado da decisão definitiva. O direito de pleitear a restituição extingue-se em **cinco anos**, contados da extinção do crédito no pagamento espontâneo indevido ou a maior e no erro de cálculo, e da data em que se tornar definitiva a decisão nos casos de reforma, anulação, revogação ou rescisão de decisão condenatória.",
+  "tabelas": [
+   {
+    "titulo": "Termo inicial do prazo de 5 anos para pleitear a restituição",
+    "cab": [
+     "Hipótese",
+     "Termo inicial"
+    ],
+    "linhas": [
+     [
+      "Pagamento espontâneo indevido ou a maior",
+      "Data da extinção do crédito"
+     ],
+     [
+      "Erro de cálculo",
+      "Data da extinção do crédito"
+     ],
+     [
+      "Reforma, anulação, revogação ou rescisão de decisão condenatória",
+      "Data em que se tornar definitiva a decisão"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A restituição independe de prévio protesto.",
+   "A restituição independe da modalidade de pagamento.",
+   "O pagamento a maior também dá direito à restituição, sem prévio protesto.",
+   "Em tributo com transferência do encargo, restitui-se a quem provar ter assumido o encargo ou tiver autorização expressa do terceiro.",
+   "Sem prova da assunção do encargo ou autorização do terceiro, não se restitui.",
+   "A restituição do tributo gera restituição proporcional de juros de mora e penalidades pecuniárias, salvo penalidades formais não prejudicadas.",
+   "Os juros na restituição são não capitalizáveis e contam do trânsito em julgado da decisão definitiva.",
+   "O direito de pleitear a restituição extingue-se em cinco anos, com termo inicial variável conforme a hipótese."
+  ]
+ },
+ "25": {
+  "resumo": "As **garantias do crédito tributário** não variam conforme a natureza do tributo, de modo que contribuições previdenciárias e sociais não têm preferência por esse critério. Presume-se **fraudulenta** a alienação ou oneração de bens ou rendas após a **inscrição em dívida ativa**, salvo se o devedor reservar bens ou rendas suficientes ao pagamento da dívida; sem inscrição, não há presunção. Se o devedor, citado, não pagar nem apresentar bens penhoráveis, o juiz determina a **indisponibilidade** de bens até o valor exigível e libera o excesso. Na **falência**, os créditos de fatos geradores ocorridos no curso do processo são **extraconcursais**, e não concursais. O crédito tributário não prefere aos créditos extraconcursais, às restituições nem aos créditos com garantia real, no limite do bem gravado.",
+  "tabelas": [
+   {
+    "titulo": "Presunção de fraude na alienação",
+    "cab": [
+     "Situação",
+     "Há presunção de fraude?"
+    ],
+    "linhas": [
+     [
+      "Alienação após inscrição em dívida ativa, sem reserva de bens",
+      "Sim"
+     ],
+     [
+      "Alienação após inscrição, com reserva de bens ou rendas suficientes",
+      "Não"
+     ],
+     [
+      "Alienação sem inscrição do débito em dívida ativa",
+      "Não"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "As garantias do crédito tributário não variam conforme a natureza do tributo.",
+   "Contribuições previdenciárias e sociais não têm preferência por esse critério.",
+   "Presume-se fraudulenta a alienação após inscrição em dívida ativa, salvo reserva de bens ou rendas suficientes.",
+   "Sem inscrição em dívida ativa, não há presunção de fraude.",
+   "Créditos de fatos geradores ocorridos no curso da falência são extraconcursais.",
+   "Na falência, o crédito tributário não prefere a extraconcursais, restituições nem a créditos com garantia real, no limite do bem gravado.",
+   "Citado o devedor sem pagamento nem bens penhoráveis, o juiz determina a indisponibilidade de bens até o valor exigível.",
+   "O excesso de bens indisponibilizados é liberado pelo juiz."
+  ]
+ },
+ "26.1": {
+  "resumo": "A **fiscalização** permite à **administração tributária** identificar o **patrimônio, os rendimentos e as atividades econômicas** do contribuinte. Afirmar que ela alcança o patrimônio e os rendimentos, mas não as atividades econômicas, é erro. O **sigilo fiscal** protege a **situação econômica ou financeira** do contribuinte. Informações como **parcelamento ou moratória**, **representações fiscais para fins penais** e dados sobre **incentivo, renúncia, benefício ou imunidade** de pessoa jurídica podem ser divulgados. A **quebra de sigilo pelo juiz** é excepcional e exige imprescindibilidade comprovada. O **intercâmbio de informação sigilosa** na administração pública exige **processo regularmente instaurado** e **entrega pessoal mediante recibo**, não simples intimação. Os entes da administração indireta compartilham bases cadastrais e patrimoniais com a administração tributária independentemente de requisição.",
+  "tabelas": [
+   {
+    "titulo": "Sigilo fiscal: o que pode ou não ser divulgado",
+    "cab": [
+     "Situação",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Situação econômica ou financeira do contribuinte",
+      "Protegida pelo sigilo fiscal"
+     ],
+     [
+      "Parcelamento ou moratória",
+      "Podem ser divulgados"
+     ],
+     [
+      "Representações fiscais para fins penais",
+      "Não são sigilosas"
+     ],
+     [
+      "Incentivo, renúncia, benefício ou imunidade de pessoa jurídica",
+      "Divulgar não ofende o sigilo fiscal"
+     ],
+     [
+      "Quebra de sigilo pelo juiz",
+      "Medida excepcional, com imprescindibilidade comprovada"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A administração tributária pode identificar patrimônio, rendimentos e atividades econômicas do contribuinte.",
+   "Excluir as atividades econômicas dessa lista torna a afirmação errada.",
+   "O sigilo fiscal protege a situação econômica ou financeira do contribuinte.",
+   "Parcelamento ou moratória podem ser divulgados.",
+   "Representações fiscais para fins penais não são sigilosas.",
+   "Divulgar informação sobre incentivo, renúncia, benefício ou imunidade de pessoa jurídica não ofende o sigilo fiscal.",
+   "A quebra de sigilo fiscal pelo juiz é excepcional e exige imprescindibilidade comprovada.",
+   "O intercâmbio de informação sigilosa exige processo regularmente instaurado e entrega pessoal mediante recibo, não simples intimação."
+  ]
+ },
+ "26.2": {
+  "resumo": "As normas de **fiscalização** aplicam-se a **pessoas naturais ou jurídicas, contribuintes ou não**, inclusive às que tenham **imunidade** ou **isenção de caráter pessoal**. Disposições legais que **excluam ou limitem o direito de examinar mercadorias, livros e documentos** não se aplicam para efeitos da legislação tributária. Os **livros obrigatórios e comprovantes** devem ser conservados **até a prescrição** dos créditos tributários. O procedimento de fiscalização é precedido de **documento de início** com objeto, período, rol de documentos e prazo de duração. Se os termos forem lavrados em separado dos livros exibidos, entrega-se **cópia autenticada** à pessoa fiscalizada. A **força policial** depende de **justo receio de resistência**, reduzido a termo e incluído no documento entregue ao fiscalizado. **Bancos e instituições financeiras** não precisam informar fatos protegidos por sigilo ou segredo em razão da atividade.",
+  "tabelas": [],
+  "checklist": [
+   "A fiscalização alcança pessoas naturais ou jurídicas, contribuintes ou não.",
+   "Ela alcança também quem tem imunidade, e não apenas quem tem isenção de caráter pessoal.",
+   "Disposições legais que excluam ou limitem o direito de examinar mercadorias, livros e documentos não se aplicam para efeitos da legislação tributária.",
+   "Livros obrigatórios e comprovantes são conservados até a prescrição dos créditos tributários, e não por cinco anos do lançamento.",
+   "O procedimento de fiscalização é precedido de documento de início com objeto, período, rol de documentos e prazo de duração.",
+   "Termos lavrados em separado dos livros exibidos geram cópia autenticada entregue à pessoa fiscalizada.",
+   "Força policial exige justo receio de resistência, reduzido a termo e constante do documento entregue ao fiscalizado.",
+   "A obrigação de bancos e instituições financeiras informarem não alcança fatos protegidos por sigilo ou segredo em razão da atividade."
+  ]
+ },
+ "27.1": {
+  "resumo": "A **dívida ativa regularmente inscrita** goza de **presunção de certeza e liquidez** e tem **efeito de prova pré-constituída**, sempre, sem ressalva para penalidades pecuniárias. Os **juros de mora** sobre o crédito inscrito não excluem sua liquidez. A **CDA** pode ser **substituída para corrigir erro até a decisão de primeira instância**, mas é vedada a mudança do **sujeito passivo**. A omissão de requisito da CDA gera **nulidade sanável** até essa decisão, e não nulidade insanável. A dívida ativa tributária abrange o tributo exigível. O ITBI, por exemplo, é imposto municipal. O **parcelamento** suspende a exigibilidade do crédito e autoriza a **certidão positiva com efeitos de negativa**. A dispensa de prova de quitação para evitar caducidade independe de disposição legal.",
+  "tabelas": [
+   {
+    "titulo": "CDA: o que se pode e o que não se pode",
+    "cab": [
+     "Tema",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Substituição da CDA para corrigir erro",
+      "Possível até a decisão de primeira instância"
+     ],
+     [
+      "Substituição que mude o sujeito passivo",
+      "Vedada"
+     ],
+     [
+      "Omissão de requisito da CDA",
+      "Nulidade sanável até a decisão de primeira instância"
+     ],
+     [
+      "Presunção da dívida inscrita",
+      "Certeza e liquidez, e não só certeza"
+     ],
+     [
+      "Juros de mora sobre crédito inscrito",
+      "Não excluem a liquidez"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A substituição da CDA para corrigir erro é possível até a decisão de primeira instância, e não a qualquer momento.",
+   "A substituição da CDA não pode mudar o sujeito passivo.",
+   "A dívida regularmente inscrita tem efeito de prova pré-constituída sempre, e não salvo penalidades pecuniárias.",
+   "A dívida inscrita goza de presunção de certeza e liquidez, e não só de certeza.",
+   "Juros de mora sobre crédito inscrito não excluem a liquidez do crédito.",
+   "A omissão de requisito da CDA gera nulidade sanável até a decisão de primeira instância.",
+   "O parcelamento suspende a exigibilidade e autoriza certidão positiva com efeitos de negativa.",
+   "A dispensa de prova de quitação para evitar caducidade independe de disposição legal."
+  ]
+ },
+ "28": {
+  "resumo": "Os terceiros têm o dever de prestar à autoridade administrativa, **mediante intimação escrita**, as informações de que disponham sobre bens, negócios ou atividades de outras pessoas. Estão obrigados, entre outros, os **tabeliães, escrivães e demais serventuários de ofício**, bem como **bancos e instituições financeiras, inventariantes, síndicos, comissários e liquidatários**. Esse dever **não alcança fatos sobre os quais o informante deva guardar segredo em razão de ofício ou profissão**. Como contrapartida, é **vedada a divulgação** de informação obtida em razão do ofício sobre a situação econômica ou financeira dos sujeitos passivos ou de terceiros e sobre a natureza e o estado de seus negócios ou atividades, **sem prejuízo da legislação criminal**. São exceções à vedação a **requisição de autoridade judiciária no interesse da justiça** e o intercâmbio de informação sigilosa, que exige **processo regularmente instaurado** e **entrega pessoal mediante recibo**. A administração tributária também pode requisitar informações cadastrais e patrimoniais a órgãos que mantêm cadastros, sem prejuízo da intimação escrita.",
+  "tabelas": [
+   {
+    "titulo": "Dever de informar x sigilo fiscal",
+    "cab": [
+     "Aspecto",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Dever de prestar informações sobre terceiros",
+      "Exige intimação escrita; alcança tabeliães, escrivães, serventuários de ofício, bancos, instituições financeiras, inventariantes, síndicos, comissários e liquidatários"
+     ],
+     [
+      "Limite ao dever de informar",
+      "Não alcança fatos sobre os quais o informante deva guardar segredo em razão de ofício ou profissão"
+     ],
+     [
+      "Vedação de divulgar informação obtida em razão do ofício",
+      "Vale sem prejuízo da legislação criminal"
+     ],
+     [
+      "Exceção à vedação",
+      "Requisição de autoridade judiciária no interesse da justiça"
+     ],
+     [
+      "Intercâmbio de informação sigilosa",
+      "Exige processo regularmente instaurado e entrega pessoal mediante recibo"
+     ],
+     [
+      "Informações cadastrais e patrimoniais",
+      "Requisitadas a órgãos que mantêm cadastros, sem prejuízo da intimação escrita"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Tabeliães, escrivães e demais serventuários de ofício prestam informações sobre terceiros mediante intimação escrita.",
+   "Bancos e instituições financeiras, inventariantes, síndicos, comissários e liquidatários informam sobre terceiros mediante intimação escrita.",
+   "O dever de prestar informações sobre terceiros não alcança fatos protegidos por segredo em razão de ofício ou profissão.",
+   "A vedação de divulgar informação obtida em razão do ofício vale sem prejuízo da legislação criminal.",
+   "A requisição de autoridade judiciária no interesse da justiça é exceção à vedação de divulgar informações fiscais.",
+   "O intercâmbio de informação sigilosa exige processo regularmente instaurado e entrega pessoal mediante recibo.",
+   "A informação sigilosa só é requisitada mediante processo administrativo instaurado e comprovação de que a solicitação é indispensável; requerimento fundamentado isoladamente não basta.",
+   "A administração tributária requisita informações cadastrais e patrimoniais a órgãos que mantêm cadastros, sem prejuízo da intimação escrita."
+  ]
+ }
+}

@@ -279,7 +279,12 @@ def render(ap, pdf, md):
                     for x in s['pontos']: E.append(Paragraph('•&nbsp; ' + rich(x), ParagraphStyle('li2', parent=st['txt'], leftIndent=10, firstLineIndent=-8)))
                 if s.get('macete'): E += [Spacer(1, 3), caixa('Macete.', s['macete'], colors.HexColor('#e8f5ee'))]
                 if s.get('peg') and not s.get('merge'): E += [Spacer(1, 3), caixa('Pegadinha.', s['peg'], PEG)]
-                if s.get('merge') and s.get('checklist'): E += [Paragraph('Checklist de fixação', st['h3'])] + [Paragraph('☐&nbsp; ' + rich(str(x)), ParagraphStyle('ck', parent=st['txt'], leftIndent=10, firstLineIndent=-10)) for x in s['checklist']]
+                if s.get('merge_cp') and s.get('cob2'):
+                    E.append(Paragraph('Como já foi cobrado', st['h3']))
+                    for q_ in s['cob2']:
+                        pergunta = limpa_q(q_['enun']) + ((' ' + ' '.join(q_['alts'])) if q_['alts'] else '')
+                        E += [caixa('Questão' + (' inédita.' if q_['ined'] else f' — {q_["banca"]} / {q_["ano"]}.'), f'{pergunta[:900]} **Gabarito:** {q_["gab"]}. ' + (f'**Justificativa:** {q_["just"]}' if q_['just'] else ''), FUNDO), Spacer(1, 2)]
+                if (s.get('merge') or s.get('merge_cp')) and s.get('checklist'): E += [Paragraph('Checklist de fixação', st['h3'])] + [Paragraph('☐&nbsp; ' + rich(str(x)), ParagraphStyle('ck', parent=st['txt'], leftIndent=10, firstLineIndent=-10)) for x in s['checklist']]
             E.append(PageBreak())
         # revisão final: só os assuntos do 1º nível, com palavras-chave e os pontos ★
         E += [Paragraph('<a name="revisao"/>Revisão final — assuntos do 1º nível', st['h1']), Paragraph('Para a véspera da prova: palavras-chave e os pontos mais repetidos dos assuntos de cobrança alta.', st['sel'])]
@@ -364,7 +369,12 @@ def render(ap, pdf, md):
             if s['pontos']: L += ['**O que a banca cobra**', ''] + [f'- {plano(x)}' for x in s['pontos']] + ['']
             if s.get('macete'): L += [f'> Macete: {plano(s["macete"])}', '']
             if s.get('peg') and not s.get('merge'): L += [f'> Pegadinha: {plano(s["peg"])}', '']
-            if s.get('merge') and s.get('checklist'): L += ['**Checklist de fixação**', ''] + [f'- [ ] {plano(str(x))}' for x in s['checklist']] + ['']
+            if s.get('merge_cp') and s.get('cob2'):
+                L += ['**Como já foi cobrado**', '']
+                for q_ in s['cob2']:
+                    pe = re.sub(r'\s+', ' ', re.sub(r'\*\*|==|~~', '', q_['enun'])).strip() + ((' ' + ' '.join(q_['alts'])) if q_['alts'] else '')
+                    L += ['> **Questão' + (' inédita' if q_['ined'] else f' — {q_["banca"]} / {q_["ano"]}') + f':** {pe[:900]} **Gabarito:** {q_["gab"]}.' + (f' **Justificativa:** {plano(q_["just"])}' if q_['just'] else ''), '']
+            if (s.get('merge') or s.get('merge_cp')) and s.get('checklist'): L += ['**Checklist de fixação**', ''] + [f'- [ ] {plano(str(x))}' for x in s['checklist']] + ['']
     open(md, 'w', encoding='utf-8').write('\n'.join(L))
 FONTES_BASE = ['Textos das leis consolidados e carregados na plataforma (Planalto, Senado e SINJ-DF); o dispositivo citado em cada tópico vem desse texto.',
                'Resoluções das questões da lista de D.Tributário (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete).']
@@ -378,6 +388,8 @@ def construir_cp():       # Contabilidade Pública: conteúdo autoral de tools/a
         if not qs: continue
         rot = f'{n_} {t_}'; cn = int(n_.split('.')[0]); ct = t_.split(':')[0] if ('.' in n_ and ':' in t_) else t_
         sec = secao(rot, qs, 0, {}, 0, 8); sec['nivel'] = None; sec['sem_texto'] = False; sec['blocos'] = []
+        cand = sorted(qs, key=lambda q: (q['ined'], not q['banca'].upper().startswith(BANCA_ALVO.upper()), -(int(q['ano']) if q['ano'].isdigit() else 0), len(q['enun'])))[:2]      # estrutura mesclada: 2 questões "como já foi cobrado" + checklist de fixação
+        sec['merge_cp'] = True; sec['cob2'] = [dict(banca=q['banca'], ano=q['ano'], ined=q['ined'], enun=q['enun'], alts=q['alts'], gab=q['gab'], just=q['just']) for q in cand]; sec['checklist'] = DADOS['cp'].get(n_, {}).get('checklist', [])
         for f in fs:
             k, _, sj = f.partition(':'); sel = [int(x) for x in sj.split(',')] if sj else None
             for j, b in enumerate(d.F[k]['secs']):
@@ -398,19 +410,20 @@ def construir_cp():       # Contabilidade Pública: conteúdo autoral de tools/a
               'ATENÇÃO: em março de 2026 o CFC publicou 30 normas NBC TSP revisadas (R1, alinhadas ao Ipsasb), entre elas as NBC TSP 3, 4, 5, 6 e 8 a 33, além da NBC TSP 37 (ativo imobilizado). A página do CFC não informa a data de vigência nem o que mudou: o conteúdo desta apostila segue as versões anteriores e **deve ser conferido** nos textos R1 (cfc.org.br) antes da prova.',
               f'Resoluções das {len(Q)} questões da lista de Contabilidade Pública (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete). Conferência das normas em {HJ}; confira sempre a edição vigente antes da prova.']
     return dict(nome='Contabilidade Pública', materia='Contabilidade Pública', site='Contabilidade Pública', sub='MCASP, NBC TSP, Lei 4.320/1964 e LRF, pelos itens do edital', intro=intro, rank=rank, leg=leg, caps=[caps[k] for k in sorted(caps)], fontes=fontes), 'contabilidade-publica', 'Contabilidade_Publica_apostila'
-DADOS_CIV_ARQ = os.path.join(RAIZ, 'tools', 'apostila_civ_dados.json')
-DADOS_CIV = json.load(open(DADOS_CIV_ARQ, encoding='utf-8')) if os.path.exists(DADOS_CIV_ARQ) else {}      # resumo, tabelas e checklist por assunto (redigidos pelo modo civdados)
-def gerar_dados_civ():      # redige, em lote (sonnet, sem ferramentas), resumo + tabelas comparativas + checklist de cada assunto dos itens 9–20, só a partir do texto da lei carregado e das resoluções
+DADOS_ARQ = lambda cod: os.path.join(RAIZ, 'tools', f'apostila_{cod}_dados.json')
+DADOS = {c_: (json.load(open(DADOS_ARQ(c_), encoding='utf-8')) if os.path.exists(DADOS_ARQ(c_)) else {}) for c_ in ('civ', 'dt', 'lt', 'cp')}      # resumo, tabelas e checklist por assunto (redigidos pelo modo <cod>dados)
+NOME_MAT = {'civ': 'Direito Civil', 'dt': 'Direito Tributário', 'lt': 'Legislação Tributária do DF', 'cp': 'Contabilidade Pública'}      # resumo, tabelas e checklist por assunto (redigidos pelo modo civdados)
+def gerar_dados(cod):      # redige, em lote (sonnet, sem ferramentas), resumo + tabelas comparativas + checklist de cada assunto dos itens 9–20, só a partir do texto da lei carregado e das resoluções
     import tempfile, concurrent.futures as cf
-    ap = construir('civ')[0]; secs = [x for c in ap['caps'] for x in c['secs'] if x.get('merge') and num(x['titulo']) not in DADOS_CIV]
-    SIS = ('Você redige material de estudo de Direito Civil para concurso (TCDF/SEEC-DF), ESTRITAMENTE a partir dos textos de lei e das regras fornecidos. '
+    DADOS_CIV = DADOS[cod]; ap = construir(cod)[0]; secs = [x for c in ap['caps'] for x in c['secs'] if (x.get('merge') or x.get('merge_cp')) and num(x['titulo']) not in DADOS_CIV]
+    SIS = (f'Você redige material de estudo de {NOME_MAT[cod]} para concurso (TCDF/SEEC-DF), ESTRITAMENTE a partir dos textos de lei e das regras fornecidos. '
            'É PROIBIDO inventar número, prazo, valor, artigo ou jurisprudência que não esteja nos textos fornecidos; cite só artigos fornecidos. Português do Brasil, conciso, sem markdown além de **negrito** em termos-chave. '
            'Para cada assunto devolva: "resumo" (3 a 6 frases com a essência do assunto), "tabelas" (0 a 2 tabelas comparativas úteis, cada uma {"titulo","cab":[colunas],"linhas":[[células]]}, só se houver comparação real nos textos; senão []) e '
            '"checklist" (6 a 8 itens curtos de fixação, cada um uma afirmação verdadeira e objetiva que o aluno deve saber). Responda SÓ com um JSON {"<número do assunto>": {"resumo":..., "tabelas":[...], "checklist":[...]}, ...}.')
     def prompt(lote):
         out = []
         for x in lote:
-            arts = '\n'.join(f'{a["rot"]} · {a["sg"]}: ' + ' '.join(a['linhas'])[:1500] for a in x['artigos'][:6])
+            arts = '\n'.join(f'{a["rot"]} · {a["sg"]}: ' + ' '.join(a['linhas'])[:1500] for a in x['artigos'][:6]) or '\n'.join(' '.join(b_['lei'])[:1500] for b_ in x.get('blocos', [])[:4])
             out.append(f'=== ASSUNTO {num(x["titulo"])} — {x["titulo"]}\nARTIGOS:\n{arts or "(texto da norma não carregado)"}\nREGRAS DAS QUESTÕES:\n' + '\n'.join('- ' + re.sub(r'==|~~|\*\*', '', y) for y in x['pontos'][:12]) + '\nPALAVRAS-CHAVE: ' + ', '.join(x['chaves']))
         return '\n\n'.join(out)
     def rodar(lote):
@@ -424,7 +437,7 @@ def gerar_dados_civ():      # redige, em lote (sonnet, sem ferramentas), resumo 
     with cf.ThreadPoolExecutor(4) as ex:
         for res in ex.map(rodar, lotes):
             DADOS_CIV.update({k: v for k, v in res.items() if isinstance(v, dict) and v.get('resumo')})
-            json.dump(DADOS_CIV, open(DADOS_CIV_ARQ, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); print('gravados', len(DADOS_CIV))
+            json.dump(DADOS_CIV, open(DADOS_ARQ(cod), 'w', encoding='utf-8'), ensure_ascii=False, indent=1); print('gravados', len(DADOS_CIV))
 def construir(cod):
     global ORIGS, ORIG_N, BLOCO_PAG, PI_TIT, PI_NOTA, PII_SUB, PI_MD
     if cod == 'cp': return construir_cp()
@@ -460,8 +473,8 @@ def construir(cod):
         sec['nivel'] = None
         COB_ = COB_BLOCO if cod == 'dt' else {}
         if cod == 'civ' and num(rot) in COB_CIV: sec['anexo'] = COB_CIV[num(rot)]
-        elif cod == 'civ':      # itens 9 a 20: estrutura mesclada (resumo, tabelas comparativas, artigo por artigo com 2 questões, checklist) + padrão atual
-            sec['merge'] = True; dd = DADOS_CIV.get(num(rot), {}); sec['resumo'] = dd.get('resumo', ''); sec['tab_g'] = dd.get('tabelas', []); sec['checklist'] = dd.get('checklist', [])
+        elif cod in ('civ', 'dt', 'lt') and num(rot) not in COB_:      # estrutura mesclada (resumo, tabelas comparativas, artigo por artigo com 2 questões, checklist) + padrão atual; Parte I (dt) e Anexo (civ) ficam como estão
+            sec['merge'] = True; dd = DADOS[cod].get(num(rot), {}); sec['resumo'] = dd.get('resumo', ''); sec['tab_g'] = dd.get('tabelas', []); sec['checklist'] = dd.get('checklist', [])
         if num(rot) in COB_:      # conteúdo já está na Parte I (apostila de 04/09): aqui só estatística, nível e link
             sec.update(ext=COB_[num(rot)], lei=[], pontos=[], chaves=[], sem_texto=False); sec.pop('peg', None); sec.pop('macete', None)
         if sec['sem_texto'] and not sec.get('ext'): sec['aviso'] = 'Texto da norma não carregado na plataforma: o conteúdo abaixo vem das resoluções das questões. Confira o dispositivo na fonte oficial.'
@@ -493,7 +506,7 @@ def publicar(slug, arq, nome, titulo_botao, materia='D.Tributário'):
     else: a = re.sub(r',?\s*\n\];\n', lambda _m: ',\n' + bloco + '\n];\n', a, count=1)
     open(ap, 'w', encoding='utf-8').write(a); return kb
 ANTIGOS = ['apostilas/d-tributario/Direito_Tributario_itens_complementares.pdf', 'apostilas/d-tributario/Direito_e_Legislacao_Tributaria_apostila.pdf', 'apostilas/d-tributario-direito-tributario-04-09.pdf']      # botões que esta geração substitui
-if QUAL == 'civdados': gerar_dados_civ(); sys.exit(0)
+if QUAL in ('civdados', 'dtdados', 'ltdados', 'cpdados'): gerar_dados(QUAL[:-5]); sys.exit(0)
 for cod in (['dt', 'lt'] if QUAL in ('todas', 'uni') else [QUAL]):
     ap, slug, arq = construir(cod)
     if cod == 'civ': ANTIGOS += ['apostilas/' + a + '.pdf' for a, _ in CIV_PDFS]
