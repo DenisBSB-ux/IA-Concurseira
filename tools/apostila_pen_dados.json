@@ -1,0 +1,297 @@
+{
+ "1": {
+  "resumo": "A lei penal brasileira aplica-se ao crime cometido no **território nacional** (Art. 5º), que inclui por extensão embarcações e aeronaves brasileiras públicas ou a serviço do governo onde quer que estejam, e as mercantes ou privadas no espaço aéreo correspondente ou em **alto-mar**. Também se aplica a bordo de aeronaves e embarcações estrangeiras privadas em pouso, voo ou porto/mar territorial do Brasil. O crime considera-se praticado no momento da ação ou omissão (**teoria da atividade**, Art. 4º) e no lugar da ação/omissão, no todo ou em parte, ou do resultado (Art. 6º). A **abolitio criminis** (Art. 2º) faz cessar execução e efeitos penais da condenação, e a lei posterior que favoreça o agente retroage, mesmo após o trânsito em julgado. A lei excepcional ou temporária tem **ultratividade**: aplica-se ao fato praticado durante sua vigência, mesmo após cessada (Art. 3º). Na **extraterritorialidade** (Art. 7º), os casos do inciso I (como genocídio por brasileiro ou domiciliado no Brasil) são incondicionados e o agente é punido ainda que absolvido ou condenado no exterior; os do inciso II dependem das condições do § 2º.",
+  "tabelas": [
+   {
+    "titulo": "Extraterritorialidade: incondicionada x condicionada (Art. 7º)",
+    "cab": [
+     "Aspecto",
+     "Incondicionada (inciso I)",
+     "Condicionada (inciso II, § 2º)"
+    ],
+    "linhas": [
+     [
+      "Exemplos",
+      "Crimes contra a vida ou a liberdade do Presidente da República; contra o patrimônio ou a fé pública de entes públicos; contra a administração pública por quem está a seu serviço; genocídio por brasileiro ou domiciliado no Brasil",
+      "Crimes que o Brasil se obrigou a reprimir por tratado ou convenção; praticados por brasileiro; praticados em aeronaves ou embarcações brasileiras mercantes ou privadas em território estrangeiro, sem julgamento lá"
+     ],
+     [
+      "Condições",
+      "Nenhuma: punido pela lei brasileira ainda que absolvido ou condenado no estrangeiro (§ 1º)",
+      "Concurso das condições do § 2º: entrada no território nacional; fato punível também no país de prática; crime que autoriza extradição; não absolvição ou cumprimento da pena no exterior; não perdão no exterior nem extinção da punibilidade"
+     ]
+    ]
+   },
+   {
+    "titulo": "Tempo, lugar e sucessão de leis",
+    "cab": [
+     "Tema",
+     "Regra",
+     "Artigo"
+    ],
+    "linhas": [
+     [
+      "Tempo do crime",
+      "Momento da ação ou omissão, ainda que outro seja o do resultado",
+      "Art. 4º"
+     ],
+     [
+      "Lugar do crime",
+      "Onde ocorreu a ação ou omissão, no todo ou em parte, e onde se produziu ou deveria produzir-se o resultado",
+      "Art. 6º"
+     ],
+     [
+      "Abolitio criminis",
+      "Ninguém é punido por fato que lei posterior deixa de considerar crime; cessam execução e efeitos penais",
+      "Art. 2º"
+     ],
+     [
+      "Lei posterior mais favorável",
+      "Aplica-se aos fatos anteriores, ainda que com sentença transitada em julgado",
+      "Art. 2º, parágrafo único"
+     ],
+     [
+      "Lei excepcional ou temporária",
+      "Aplica-se ao fato praticado durante sua vigência, mesmo após cessada",
+      "Art. 3º"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Genocídio no exterior por brasileiro ou domiciliado no Brasil sujeita-se à lei brasileira de forma incondicionada.",
+   "Nos casos do inciso I do Art. 7º, o agente é punido pela lei brasileira ainda que absolvido ou condenado no estrangeiro.",
+   "Embarcações e aeronaves brasileiras mercantes ou privadas são extensão do território nacional no espaço aéreo correspondente ou em alto-mar.",
+   "Tempo do crime é o da ação ou omissão, e não o do resultado (teoria da atividade).",
+   "A lei excepcional ou temporária aplica-se ao fato praticado em sua vigência, mesmo após cessar, sem perder efeitos.",
+   "A abolitio criminis cessa a execução e os efeitos penais da condenação.",
+   "A lei posterior que favorece o agente retroage, mesmo diante de sentença transitada em julgado.",
+   "A consunção resolve conflito aparente de normas penais, não de leis no tempo, e não tem previsão expressa na parte geral."
+  ]
+ },
+ "2": {
+  "resumo": "O **resultado**, de que depende a existência do crime, só é imputável a quem lhe deu **causa**, entendida como a ação ou omissão sem a qual o resultado não teria ocorrido (Art. 13). A superveniência de causa relativamente independente que, por si só, produz o resultado exclui a imputação, mas os fatos anteriores são imputados a quem os praticou. A omissão é penalmente relevante quando o omitente devia e podia agir, sendo o dever de agir de quem tem obrigação legal, assumiu a responsabilidade ou criou o risco com comportamento anterior. O crime é **consumado** quando reúne todos os elementos da definição legal e **tentado** quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente (Art. 14). Estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito excluem o crime, mas há responsabilidade pelo excesso doloso ou culposo (Art. 23). O erro sobre elemento do tipo exclui o dolo (Art. 20), e o erro sobre a ilicitude inevitável isenta de pena (Art. 21).",
+  "tabelas": [
+   {
+    "titulo": "Erro de tipo x erro de proibição",
+    "cab": [
+     "Aspecto",
+     "Erro sobre elemento do tipo (Art. 20)",
+     "Erro sobre a ilicitude do fato (Art. 21)"
+    ],
+    "linhas": [
+     [
+      "Efeito principal",
+      "Exclui o dolo",
+      "Se inevitável, isenta de pena"
+     ],
+     [
+      "Possibilidade de punição",
+      "Permite punir por crime culposo, se previsto em lei",
+      "Se evitável, poderá diminuir a pena de um sexto a um terço"
+     ],
+     [
+      "Observação",
+      "Erro sobre a pessoa não isenta de pena (§ 3º); responde o terceiro que determina o erro (§ 2º)",
+      "O desconhecimento da lei é inescusável"
+     ]
+    ]
+   },
+   {
+    "titulo": "Consumação x tentativa (Art. 14)",
+    "cab": [
+     "Modalidade",
+     "Conceito",
+     "Pena"
+    ],
+    "linhas": [
+     [
+      "Consumado",
+      "Reúnem-se todos os elementos da definição legal",
+      "Pena do crime"
+     ],
+     [
+      "Tentado",
+      "Iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente",
+      "Salvo disposição em contrário, pena do crime consumado diminuída de um a dois terços"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O resultado só é imputável a quem lhe deu causa, isto é, a ação ou omissão sem a qual ele não teria ocorrido.",
+   "A causa superveniente relativamente independente que por si só produz o resultado exclui a imputação, mas os fatos anteriores são imputados a quem os praticou.",
+   "A omissão é relevante quando o omitente devia e podia agir para evitar o resultado.",
+   "Na tentativa, a consumação não ocorre por circunstâncias alheias à vontade do agente.",
+   "A tentativa é punida, salvo disposição em contrário, com a pena do crime consumado diminuída de um a dois terços.",
+   "Estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito excluem a ilicitude.",
+   "O agente responde pelo excesso doloso ou culposo em qualquer dessas hipóteses.",
+   "O erro sobre elemento do tipo exclui o dolo, mas permite punição por crime culposo, se previsto em lei."
+  ]
+ },
+ "3": {
+  "resumo": "Segundo o Art. 18, o crime é **doloso** quando o agente quis o resultado ou assumiu o risco de produzi-lo, e **culposo** quando deu causa ao resultado por imprudência, **negligência** ou imperícia. Dolo e culpa integram o **fato típico**, na conduta, e não a culpabilidade. Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime senão quando o pratica dolosamente, de modo que a punição culposa exige previsão legal expressa. O crime culposo pressupõe conduta inicial voluntária com violação do dever de cuidado, e não conduta involuntária. Nos exemplos das questões, o dolo de primeiro grau recai sobre o alvo visado, enquanto as mortes de outras pessoas, consequência necessária do meio escolhido, configuram dolo direto de segundo grau, e não dolo eventual.",
+  "tabelas": [
+   {
+    "titulo": "Crime doloso x crime culposo (Art. 18)",
+    "cab": [
+     "Aspecto",
+     "Doloso",
+     "Culposo"
+    ],
+    "linhas": [
+     [
+      "Conceito legal",
+      "O agente quis o resultado ou assumiu o risco de produzi-lo",
+      "O agente deu causa ao resultado por imprudência, negligência ou imperícia"
+     ],
+     [
+      "Punição",
+      "Regra geral",
+      "Somente nos casos expressos em lei"
+     ],
+     [
+      "Localização",
+      "Fato típico, na conduta",
+      "Fato típico, na conduta"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Dolo e culpa integram o fato típico, na conduta, e não a culpabilidade.",
+   "É doloso o crime em que o agente quis o resultado ou assumiu o risco de produzi-lo.",
+   "É culposo o crime em que o agente deu causa ao resultado por imprudência, negligência ou imperícia.",
+   "Salvo os casos expressos em lei, só se pune o fato previsto como crime quando praticado dolosamente.",
+   "Resultado não desejado causado por negligência é culpa, punível só com previsão legal expressa.",
+   "O crime culposo exige conduta inicial voluntária com violação do dever de cuidado.",
+   "A morte de pessoas que são consequência necessária do meio escolhido caracteriza dolo direto de segundo grau.",
+   "O dolo de primeiro grau recai apenas sobre a pessoa visada pelo agente."
+  ]
+ },
+ "4.1": {
+  "resumo": "Os crimes de falsidade protegem a **fé pública**, e o sujeito passivo é a coletividade (o Estado), sendo dispensável vítima específica. O **art. 297** pune a falsificação, total ou parcial, ou a alteração de **documento público** (reclusão de 2 a 6 anos e multa), com aumento da sexta parte se o agente é funcionário público e se prevalece do cargo. Equiparam-se a documento público o documento de entidade paraestatal, o título ao portador ou transmissível por endosso, as ações de sociedade comercial, os livros mercantis e o testamento particular. O § 3º do art. 297 pune quem insere ou faz inserir declaração falsa em CTPS, em folha de pagamento ou em documento contábil com efeitos perante a previdência social. O **art. 298** trata do documento particular, e o cartão de crédito ou débito se equipara a ele. O **art. 299** (falsidade ideológica) pune a omissão ou a inserção de declaração falsa ou diversa da que devia constar, com o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante. A pena é de 1 a 5 anos se o documento é público e de 1 a 3 anos se é particular. O **art. 296** pune a falsificação de selos e sinais públicos, inclusive o sinal público de tabelião, como crime autônomo. O **art. 307** pune a falsa identidade, de forma subsidiária: só se aplica se o fato não constitui crime mais grave.",
+  "tabelas": [
+   {
+    "titulo": "Falsidade material x falsidade ideológica",
+    "cab": [
+     "Aspecto",
+     "Art. 297 / 298 (material)",
+     "Art. 299 (ideológica)"
+    ],
+    "linhas": [
+     [
+      "Conduta",
+      "Falsificar, no todo ou em parte, ou alterar documento verdadeiro",
+      "Omitir declaração que devia constar, ou inserir ou fazer inserir declaração falsa ou diversa da que devia ser escrita"
+     ],
+     [
+      "Pena (documento público)",
+      "Reclusão de 2 a 6 anos e multa (art. 297)",
+      "Reclusão de 1 a 5 anos e multa"
+     ],
+     [
+      "Pena (documento particular)",
+      "Reclusão de 1 a 5 anos e multa (art. 298)",
+      "Reclusão de 1 a 3 anos e multa"
+     ],
+     [
+      "Aumento por funcionário público",
+      "Sexta parte, se prevalece do cargo (art. 297, § 1º)",
+      "Sexta parte, se prevalece do cargo ou se a falsificação ou alteração é de assentamento de registro civil (parágrafo único)"
+     ]
+    ]
+   },
+   {
+    "titulo": "Equiparações do art. 297, § 2º, e do art. 298, parágrafo único",
+    "cab": [
+     "Equipara-se a",
+     "Documento"
+    ],
+    "linhas": [
+     [
+      "Documento público",
+      "Documento emanado de entidade paraestatal; título ao portador ou transmissível por endosso; ações de sociedade comercial; livros mercantis; testamento particular"
+     ],
+     [
+      "Documento particular",
+      "Cartão de crédito ou débito"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Nos crimes contra a fé pública o sujeito passivo é a coletividade, sendo dispensável vítima específica.",
+   "Falsificar, fabricando-o, sinal público de tabelião é crime autônomo de falsificação de sinal (art. 296), e não falsificação de documento público.",
+   "Testamento particular, livros mercantis e títulos ao portador ou transmissíveis por endosso equiparam-se a documento público, e sua alteração é falsificação de documento público.",
+   "Alterar materialmente documento público verdadeiro é falsificação de documento público (art. 297), e não uso nem falsidade ideológica.",
+   "Título ao portador ou transmissível por endosso, como o cheque, equipara-se a documento público, e não a documento particular.",
+   "Inserir declaração falsa em documento contábil com efeitos perante a previdência social é falsificação de documento público em forma especial (art. 297, § 3º), e não falsidade ideológica.",
+   "A clonagem de cartão de crédito é falsificação de documento particular por equiparação, e não falsidade ideológica.",
+   "A falsidade ideológica tem pena diferente conforme o documento seja público ou particular, e é crime formal: consuma-se sem dano efetivo, bastando a potencialidade de dano.",
+   "Servidor que insere declaração falsa em documento oficial pratica falsidade ideológica em documento público, com aumento da sexta parte por prevalecer-se do cargo."
+  ]
+ },
+ "5.1": {
+  "resumo": "Para os efeitos penais, **funcionário público** é quem exerce cargo, emprego ou função pública, ainda que transitoriamente ou sem remuneração (art. 327). Equiparam-se a ele quem atua em entidade paraestatal e quem trabalha para empresa contratada ou conveniada para executar atividade típica da Administração. A pena aumenta de um terço para ocupantes de cargos em comissão ou de função de direção ou assessoramento (art. 327, § 2º). O **peculato** (art. 312) é apropriar-se ou desviar bem de que tem a posse em razão do cargo, ou subtraí-lo valendo-se da facilidade do cargo. No peculato culposo, a reparação do dano antes da sentença irrecorrível extingue a punibilidade, e a reparação posterior reduz a pena de metade. Na **concussão** (art. 316) o agente **exige** vantagem indevida, ainda que fora da função ou antes de assumi-la, mas em razão dela, e o crime se consuma com a exigência. Na **corrupção passiva** (art. 317) o agente **solicita, recebe ou aceita promessa** de vantagem indevida. Há forma privilegiada se ele cede a pedido ou influência de outrem, sem vantagem. A **prevaricação** (art. 319) exige o fim de satisfazer interesse ou sentimento pessoal, sem vantagem indevida.",
+  "tabelas": [
+   {
+    "titulo": "Concussão x corrupção passiva x prevaricação",
+    "cab": [
+     "Crime",
+     "Verbo / elemento",
+     "Pena"
+    ],
+    "linhas": [
+     [
+      "Concussão (art. 316)",
+      "Exigir vantagem indevida, para si ou para outrem, em razão da função",
+      "Reclusão de 2 a 12 anos e multa"
+     ],
+     [
+      "Corrupção passiva (art. 317)",
+      "Solicitar ou receber vantagem indevida, ou aceitar promessa dela, em razão da função",
+      "Reclusão de 2 a 12 anos e multa; aumento de um terço se retarda, deixa de praticar ou infringe dever funcional (§ 1º)"
+     ],
+     [
+      "Corrupção passiva privilegiada (art. 317, § 2º)",
+      "Praticar, deixar de praticar ou retardar ato de ofício, com infração de dever funcional, cedendo a pedido ou influência de outrem",
+      "Detenção de 3 meses a 1 ano, ou multa"
+     ],
+     [
+      "Prevaricação (art. 319)",
+      "Retardar ou deixar de praticar ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal",
+      "Detenção de 3 meses a 1 ano e multa"
+     ]
+    ]
+   },
+   {
+    "titulo": "Peculato culposo: reparação do dano (art. 312, §§ 2º e 3º)",
+    "cab": [
+     "Momento da reparação",
+     "Efeito"
+    ],
+    "linhas": [
+     [
+      "Antes da sentença irrecorrível",
+      "Extingue a punibilidade"
+     ],
+     [
+      "Depois da sentença irrecorrível",
+      "Reduz de metade a pena imposta"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Exigir vantagem indevida em razão da função, ainda que fora dela, é concussão, e não corrupção passiva, que se configura por solicitar ou receber.",
+   "A concussão se consuma com a exigência, e o eventual pagamento é mero exaurimento.",
+   "No peculato culposo, a reparação do dano antes da sentença irrecorrível extingue a punibilidade.",
+   "No peculato culposo, a reparação depois da sentença irrecorrível reduz de metade a pena imposta.",
+   "Ceder a pedido ou influência de outrem, sem vantagem, e deixar de praticar ato de ofício é corrupção passiva privilegiada (art. 317, § 2º), e não prevaricação.",
+   "Servidor que solicita vantagem indevida para omitir ou retardar ato de ofício comete corrupção passiva, e não corrupção ativa nem prevaricação.",
+   "A prevaricação exige o fim de satisfazer interesse ou sentimento pessoal, sem vantagem indevida.",
+   "Quem exerce função pública, ainda que transitoriamente ou sem remuneração, é funcionário público para fins penais, e a pena aumenta de um terço para ocupantes de cargo em comissão ou função de direção ou assessoramento."
+  ]
+ }
+}

@@ -7,7 +7,7 @@ Uso: python3 tools/gerar_apostila_trib.py <lista_final.md> [dt|lt|todas|cp]   (c
 import re, os, sys, math, json, datetime, unicodedata, subprocess, collections
 from urllib.parse import quote
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); HOJE = datetime.date.today()
-LISTA = sys.argv[1]; QUAL = sys.argv[2] if len(sys.argv) > 2 else 'todas'
+LISTA = sys.argv[1]; QUAL = sys.argv[2] if len(sys.argv) > 2 else 'todas'; TCDF_CHAVE = None
 BANCA_ALVO = os.environ.get('BANCA_ALVO', 'CEBRASPE')      # banca da prova: peso 1; as demais valem 0,5 na pontuação do nível
 MATERIA_SITE = 'D.Tributário'
 
@@ -23,7 +23,7 @@ def edital(mat):
     return out
 # ---- textos de lei carregados ----
 def textos(pedidos):          # {(sigla, n)} -> [linhas]
-    js = "const {carrega}=require(%r);const P=%s;const o={};P.forEach(([s,n])=>{try{o[s+'|'+n]=(carrega(s)[n]||null)}catch(e){o[s+'|'+n]=null}});console.log(JSON.stringify(o))" % (
+    js = "const {carrega}=require(%r);const _ex=process.exit;process.exit=()=>{throw new Error('norma nao carregada')};const _er=console.error;console.error=()=>{};const P=%s;const o={};P.forEach(([s,n])=>{try{o[s+'|'+n]=(carrega(s)[n]||null)}catch(e){o[s+'|'+n]=null}});console.log(JSON.stringify(o))" % (
         os.path.join(RAIZ, '.claude/skills/formatar-resolucoes/lei.js'), json.dumps(sorted(pedidos)))
     r = subprocess.run(['node', '-e', js], capture_output=True, text=True); return json.loads(r.stdout)
 def sigla(n):
@@ -74,7 +74,33 @@ COB_CIV = {'1.1': 1, '1.2': 1, '1.3': 1, '2.1': 2, '2.2': 2, '2.3': 2, '2.4': 2,
 def num(s): return s.split(' ')[0]
 def juntar(textos_, k):       # artigo: linhas -> parágrafos curtos
     return textos_.get(k)
+def _paginas(slug_):
+    from pypdf import PdfReader
+    return len(PdfReader(os.path.join(RAIZ, 'apostilas', slug_ + '.pdf')).pages)
+def itens_tcdf(mat, chave):      # edital do TCDF (js/edital.js): os assuntos da lista JÁ são os itens; a ordem vem de 'itens' do edital.js e o resto, da 1ª aparição
+    src = open(os.path.join(RAIZ, 'js', 'edital.js'), encoding='utf-8').read(); ord_ = []
+    m_ = re.search(r"\n  '%s': \{\s*itens: \[(.*?)\]" % re.escape(chave), src, re.S)
+    if m_: ord_ = [a or b for a, b in re.findall(r"'((?:[^'\\]|\\.)*)'|\"([^\"]*)\"", m_.group(1))]
+    vistos = []
+    for q in Q:
+        if q['ass'] not in vistos: vistos.append(q['ass'])
+    por_n = {norm(x): x for x in vistos}; labels = []
+    for o in ord_:
+        if norm(o) in por_n and por_n[norm(o)] not in labels: labels.append(por_n[norm(o)])
+    labels += [v for v in vistos if v not in labels]
+    itens, mp, grp, idx = [], {}, {}, 0
+    for lb in labels:
+        mm = re.match(r'^(\d+)[\d.\u2013\-]*\s', lb)
+        if mm:
+            n = int(mm.group(1)); rot = lb
+            if n not in grp: grp[n] = [re.sub(r'^[\d.\u2013\-]+\s*', '', lb), []]; itens.append((n, grp[n][0], grp[n][1]))
+            grp[n][1].append(lb)
+        else:
+            idx += 1; n = idx + (90 if grp else 0); rot = f'{n} {lb}'; itens.append((n, lb, []))
+        mp[norm(lb)] = (n, lb, rot)
+    return itens, mp
 def montar(mat, cobertas):
+    if TCDF_CHAVE: itens, mp = itens_tcdf(mat, TCDF_CHAVE); por = collections.OrderedDict(); [por.setdefault(mp[norm(q['ass'])][2], []).append(q) for q in Q if norm(q['ass']) in mp and num(mp[norm(q['ass'])][2]) not in cobertas]; return itens, mp, por
     itens = edital(mat); mp = rotula(mat, itens); por = collections.OrderedDict()
     for q in Q:
         r = mp.get(norm(q['ass']))
@@ -177,7 +203,7 @@ def render(ap, pdf, md):
     def rodape(c, d):
         i0 = PAG.get('pIstart')
         if i0 and i0 <= c.getPageNumber() < i0 + ORIG_N: return
-        c.saveState(); c.setFont('DJ', 8); c.setFillColor(CZ); c.drawCentredString(A4[0] / 2, 12 * mm, f'{ap["nome"]} — edital SEEC-DF · página {c.getPageNumber()} de {TOT[0] or "?"}'); c.restoreState()
+        c.saveState(); c.setFont('DJ', 8); c.setFillColor(CZ); c.drawCentredString(A4[0] / 2, 12 * mm, f'{ap["nome"]} · página {c.getPageNumber()} de {TOT[0] or "?"}'); c.restoreState()
     def tabela_cp(tb):
         n = len(tb['cab']); pesos = {3: [0.9, 1.1, 1.1], 2: [1, 1.6]}.get(n, [1.0] * n); cw = [170 * mm * p_ / sum(pesos) for p_ in pesos]
         stc = ParagraphStyle('cel', parent=st['box'], fontSize=8.6, leading=12); stb = ParagraphStyle('celb', parent=stc, fontName='DJ-B', textColor=colors.white)
@@ -195,7 +221,7 @@ def render(ap, pdf, md):
         def afterFlowable(self, f):
             a = getattr(f, 'anc', None)
             if a: PAG[a] = self.page
-    doc = Doc(pdf, pagesize=A4, leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=20 * mm, title=f'{ap["nome"]} — Apostila do edital SEEC-DF', author='IAC')
+    doc = Doc(pdf, pagesize=A4, leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=20 * mm, title=f'{ap["nome"]} — Apostila do edital', author='IAC')
     doc.addPageTemplates([PageTemplate(id='p', frames=[Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id='f')], onPage=rodape)])
     def treino(x, md=False):       # link para o app (relativo ao PDF/.md): inicia só as questões do assunto
         u = '../../index.html?treinar=' + quote(ap.get('site', MATERIA_SITE) + '||' + x['tema'], safe='')
@@ -203,7 +229,7 @@ def render(ap, pdf, md):
     def pg(id_): return f'p. {PAG.get(id_, 0):>2}'
     def construir_E():
         E = [Spacer(1, 30 * mm), Paragraph('M A T E R I A L &nbsp; D E &nbsp; E S T U D O', st['kick']), Paragraph(ap['nome'], st['capa']), Paragraph(ap['sub'], st['sub']),
-             Paragraph(f'Organizada pelos itens do edital de {ap["materia"]} (SEEC-DF 2019, Auditor Fiscal da Receita do DF). Conferido em {HOJE.strftime("%d/%m/%Y")}.', st['meta']), Spacer(1, 8 * mm)]
+             Paragraph(f'Organizada pelos itens do edital de {ap["materia"]} ({ap.get("edital", "SEEC-DF 2019, Auditor Fiscal da Receita do DF")}). Conferido em {HOJE.strftime("%d/%m/%Y")}.', st['meta']), Spacer(1, 8 * mm)]
         for p_ in ap['intro']: E.append(Paragraph(rich(p_), st['txt']))
         E += [PageBreak(), Paragraph('<a name="sumario"/>Sumário — itens do edital (clique para ir ao assunto)', st['h1']), Spacer(1, 4)]
         ft = faixas_txt(lg)
@@ -304,10 +330,10 @@ def render(ap, pdf, md):
                 E += ([anc('pIstart')] if k == 1 else []) + [Paragraph(''.join(f'<a name="pI{b}"/>' for b in bl) + '&nbsp;', st['txt'])] + [anc(f'pI{b}') for b in bl] + ([PageBreak()] if k < ORIG_N else [])
         return E
     doc.build(construir_E()); TOT[0] = doc.page      # 1ª passagem: descobre a página de cada assunto e o total
-    doc = Doc(pdf, pagesize=A4, leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=20 * mm, title=f'{ap["nome"]} — Apostila do edital SEEC-DF', author='IAC')
+    doc = Doc(pdf, pagesize=A4, leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=20 * mm, title=f'{ap["nome"]} — Apostila do edital', author='IAC')
     doc.addPageTemplates([PageTemplate(id='p', frames=[Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id='f')], onPage=rodape)])
     for _k in range(3):      # 2ª passagem em diante: sumário e ranking com o nº da página; repete se o total de páginas mudar
-        doc = Doc(pdf, pagesize=A4, leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=20 * mm, title=f'{ap["nome"]} — Apostila do edital SEEC-DF', author='IAC')
+        doc = Doc(pdf, pagesize=A4, leftMargin=20 * mm, rightMargin=20 * mm, topMargin=18 * mm, bottomMargin=20 * mm, title=f'{ap["nome"]} — Apostila do edital', author='IAC')
         doc.addPageTemplates([PageTemplate(id='p', frames=[Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id='f')], onPage=rodape)])
         ant = TOT[0]; doc.build(construir_E()); TOT[0] = doc.page
         if TOT[0] == ant: break
@@ -410,9 +436,25 @@ def construir_cp():       # Contabilidade Pública: conteúdo autoral de tools/a
               'ATENÇÃO: em março de 2026 o CFC publicou 30 normas NBC TSP revisadas (R1, alinhadas ao Ipsasb), entre elas as NBC TSP 3, 4, 5, 6 e 8 a 33, além da NBC TSP 37 (ativo imobilizado). A página do CFC não informa a data de vigência nem o que mudou: o conteúdo desta apostila segue as versões anteriores e **deve ser conferido** nos textos R1 (cfc.org.br) antes da prova.',
               f'Resoluções das {len(Q)} questões da lista de Contabilidade Pública (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete). Conferência das normas em {HJ}; confira sempre a edição vigente antes da prova.']
     return dict(nome='Contabilidade Pública', materia='Contabilidade Pública', site='Contabilidade Pública', sub='MCASP, NBC TSP, Lei 4.320/1964 e LRF, pelos itens do edital', intro=intro, rank=rank, leg=leg, caps=[caps[k] for k in sorted(caps)], fontes=fontes), 'contabilidade-publica', 'Contabilidade_Publica_apostila'
+# Modo genérico (padrão mesclado em qualquer matéria com lista): g = código curto; a apostila anterior (PDF) entra sem alteração no Anexo
+GERAL = {
+    'pen': dict(mat='Direito Penal', nome='Direito Penal', slug='direito-penal', arq='Direito_Penal_apostila', pdfs=[('direito-penal-anterior', 14)],
+                fonte='Código Penal (Decreto-Lei 2.848/1940) e Constituição Federal, texto consolidado (Planalto).'),
+    'prev': dict(mat='Previdenciário', nome='Previdenciário', slug='previdenciario', arq='Previdenciario_apostila', tcdf='Previdenciário',
+                 pdfs=[('previdenciario-seguridade-social-rgps-e-rpps', None), ('previdenciario-rpps-df-lc-769', None), ('previdenciario-previdencia-complementar-lc-108-2001', None), ('previdenciario-previdencia-complementar-lc-109-2001', None), ('previdenciario-previdencia-complementar-lc-932', None)],
+                 fonte='Constituição Federal (arts. 40 e 201), Leis 8.212/1991, 8.213/1991 e 9.717/1998, LC 108/2001, LC 109/2001 e LC distrital 769/2008 e 932/2017, texto consolidado.'),
+    'lodf': dict(mat='LODF', nome='Lei Orgânica do Distrito Federal', slug='lodf', arq='LODF_apostila', tcdf='LODF',
+                 pdfs=[('lodf-lodf-titulos-i-e-ii', None), ('lodf-lodf-capitulo-iii', None), ('lodf-lodf-capitulos-iv-e-v', None)],
+                 fonte='Lei Orgânica do Distrito Federal, texto consolidado (SINJ-DF).'),
+    'rju': dict(mat='RJU LC840', nome='RJU LC 840/2011', slug='rju-lc840', arq='RJU_LC840_apostila', tcdf='RJU LC840',
+                pdfs=[('rju-lc840-rju-lc-840-capitulos-i-ii-e-iii', None), ('rju-lc840-rju-lc-840-capitulo-iv', None), ('rju-lc840-rju-lc-840-capitulos-v-a-ix', None), ('rju-lc840-comparativa-lc-840-lei-8-112', None)],
+                fonte='Lei Complementar distrital 840/2011 (Regime Jurídico dos Servidores do DF), texto consolidado (SINJ-DF), e Lei 8.112/1990 na comparação.'),
+    'emp': dict(mat='Direito Empresarial', nome='Direito Empresarial', slug='direito-empresarial', arq='Direito_Empresarial_apostila', pdfs=[('direito-empresarial-anterior', 22)],
+                fonte='Código Civil (Lei 10.406/2002), Lei 6.404/1976, Lei 11.101/2005 e demais normas do edital, texto consolidado (Planalto).'),
+}
 DADOS_ARQ = lambda cod: os.path.join(RAIZ, 'tools', f'apostila_{cod}_dados.json')
-DADOS = {c_: (json.load(open(DADOS_ARQ(c_), encoding='utf-8')) if os.path.exists(DADOS_ARQ(c_)) else {}) for c_ in ('civ', 'dt', 'lt', 'cp')}      # resumo, tabelas e checklist por assunto (redigidos pelo modo <cod>dados)
-NOME_MAT = {'civ': 'Direito Civil', 'dt': 'Direito Tributário', 'lt': 'Legislação Tributária do DF', 'cp': 'Contabilidade Pública'}      # resumo, tabelas e checklist por assunto (redigidos pelo modo civdados)
+DADOS = {c_: (json.load(open(DADOS_ARQ(c_), encoding='utf-8')) if os.path.exists(DADOS_ARQ(c_)) else {}) for c_ in ('civ', 'dt', 'lt', 'cp') + tuple(GERAL)}      # resumo, tabelas e checklist por assunto (redigidos pelo modo <cod>dados)
+NOME_MAT = {**{k_: v_['nome'] for k_, v_ in GERAL.items()}, 'civ': 'Direito Civil', 'dt': 'Direito Tributário', 'lt': 'Legislação Tributária do DF', 'cp': 'Contabilidade Pública'}      # resumo, tabelas e checklist por assunto (redigidos pelo modo civdados)
 def gerar_dados(cod):      # redige, em lote (sonnet, sem ferramentas), resumo + tabelas comparativas + checklist de cada assunto dos itens 9–20, só a partir do texto da lei carregado e das resoluções
     import tempfile, concurrent.futures as cf
     DADOS_CIV = DADOS[cod]; ap = construir(cod)[0]; secs = [x for c in ap['caps'] for x in c['secs'] if (x.get('merge') or x.get('merge_cp')) and num(x['titulo']) not in DADOS_CIV]
@@ -439,8 +481,15 @@ def gerar_dados(cod):      # redige, em lote (sonnet, sem ferramentas), resumo +
             DADOS_CIV.update({k: v for k, v in res.items() if isinstance(v, dict) and v.get('resumo')})
             json.dump(DADOS_CIV, open(DADOS_ARQ(cod), 'w', encoding='utf-8'), ensure_ascii=False, indent=1); print('gravados', len(DADOS_CIV))
 def construir(cod):
-    global ORIGS, ORIG_N, BLOCO_PAG, PI_TIT, PI_NOTA, PII_SUB, PI_MD
+    global ORIGS, ORIG_N, BLOCO_PAG, PI_TIT, PI_NOTA, PII_SUB, PI_MD, TCDF_CHAVE
+    TCDF_CHAVE = GERAL.get(cod, {}).get('tcdf')
+    if cod in GERAL: GERAL[cod]['pdfs'] = [(a, n_ or _paginas(a)) for a, n_ in GERAL[cod]['pdfs']]
     if cod == 'cp': return construir_cp()
+    if cod in GERAL:      # Anexo = apostila anterior da matéria (PDF original, sem alteração); todos os assuntos seguem o padrão mesclado
+        g_ = GERAL[cod]; ORIGS = [(os.path.join(RAIZ, 'apostilas', a + '.pdf'), n_) for a, n_ in g_['pdfs']]; ORIG_N = sum(n_ for _, n_ in g_['pdfs'])
+        BLOCO_PAG = {}; pos = 1
+        for i, (_, n_) in enumerate(g_['pdfs'], 1): BLOCO_PAG[i] = pos; pos += n_
+        PI_TIT = 'Anexo — apostila anterior'; PI_NOTA = ''; PII_SUB = f'Apostila anterior de {g_["nome"]}, incluída sem alteração (páginas originais em PDF).'
     if cod == 'civ':      # Parte I = os 8 PDFs de Direito Civil já existentes (sem alteração); Parte II = itens do edital que eles não cobrem
         ORIGS = [(os.path.join(RAIZ, 'apostilas', a + '.pdf'), n_) for a, n_ in CIV_PDFS]; ORIG_N = sum(n_ for _, n_ in CIV_PDFS)
         BLOCO_PAG = {}; pos = 1
@@ -453,6 +502,12 @@ def construir(cod):
         intro = ['Reúne em **uma só apostila** o Direito Tributário. A **Parte I** é a apostila de estudo ativo de 04/09, incluída **sem alteração** (itens 1, 3.1 a 3.4, 4.2, 4.3, 4.6.2 e 5). A **Parte II** traz os demais itens do edital, sem repetir o conteúdo da Parte I.',
                  'Na Parte II, cada assunto traz o **texto literal** dos artigos mais cobrados, as **palavras-chave**, as **regras** que a banca explora (★ = mais repetidas), a **pegadinha** e o **macete**, o **nível de cobrança** (vermelho = alta, amarelo = média, verde = baixa), a tabela **Banca / ano / quantidade**, o selo **▲ recente** (2024 a 2026) e o botão **➤ Treinar este assunto**. O sumário e o ranking cobrem os dois blocos, com link para a página.']
         kart, cap, npts = 5, 1100, 8
+    elif cod in GERAL:
+        g_ = GERAL[cod]; mat, cob = g_['mat'], set(); nome = g_['nome']; slug = g_['slug']; arq = g_['arq']
+        sub = f'Apostila pelos itens do edital de {nome}, com a apostila anterior em anexo'
+        intro = [f'Organizada pelos itens do edital de **{nome}**. **Todos os assuntos seguem o mesmo padrão**: **nível de cobrança** (vermelho = alta, amarelo = média, verde = baixa; **cinza = só questões inéditas**, que não contam), quantidade de questões, **Banca / ano / quantidade** só de prova real, resumo teórico, tabelas comparativas, análise **artigo por artigo** com 2 questões reais e a pegadinha provável, **palavras-chave**, pontos ★ e **checklist de fixação**.',
+                 f'A apostila anterior de {nome} segue **sem alteração no Anexo**, no fim do PDF (páginas originais).']
+        kart, cap, npts = 8, 1700, 12
     elif cod == 'civ':
         mat, cob = 'Direito Civil', set(); nome = 'Direito Civil'; slug = 'direito-civil'; arq = 'Direito_Civil_apostila'
         sub = 'Apostila completa pelos 20 itens do edital, com as 8 apostilas originais em anexo: LINDB, pessoas, bens, negócio jurídico, obrigações, contratos, direitos reais, posse, família e sucessões'
@@ -473,7 +528,7 @@ def construir(cod):
         sec['nivel'] = None
         COB_ = COB_BLOCO if cod == 'dt' else {}
         if cod == 'civ' and num(rot) in COB_CIV: sec['anexo'] = COB_CIV[num(rot)]
-        elif cod in ('civ', 'dt', 'lt') and num(rot) not in COB_:      # estrutura mesclada (resumo, tabelas comparativas, artigo por artigo com 2 questões, checklist) + padrão atual; Parte I (dt) e Anexo (civ) ficam como estão
+        elif (cod in GERAL or cod in ('civ', 'dt', 'lt')) and num(rot) not in COB_:      # estrutura mesclada (resumo, tabelas comparativas, artigo por artigo com 2 questões, checklist) + padrão atual; Parte I (dt) e Anexo (civ) ficam como estão
             sec['merge'] = True; dd = DADOS[cod].get(num(rot), {}); sec['resumo'] = dd.get('resumo', ''); sec['tab_g'] = dd.get('tabelas', []); sec['checklist'] = dd.get('checklist', [])
         if num(rot) in COB_:      # conteúdo já está na Parte I (apostila de 04/09): aqui só estatística, nível e link
             sec.update(ext=COB_[num(rot)], lei=[], pontos=[], chaves=[], sem_texto=False); sec.pop('peg', None); sec.pop('macete', None)
@@ -485,7 +540,7 @@ def construir(cod):
     for k, x in enumerate(todas): x['id'] = f's{cod}{k}'
     for c in caps.values(): c['id'] = f'c{cod}{c["n"]}'
     rank = [] if cod == 'civ' else sorted([x for x in todas if x['reais']], key=lambda x: -x['score'])      # Direito Civil: sem páginas de ranking (usuário, 09/12/2026)
-    return dict(anexo=(cod == 'civ'), site=('Direito Civil' if cod == 'civ' else MATERIA_SITE), nome=nome, materia=mat, sub=sub, intro=intro, rank=rank, leg=leg, caps=[caps[k] for k in sorted(caps)], fontes=FONTES_BASE[:1] + ['Resoluções das questões da lista de D.Tributário classificadas nos itens da Legislação Tributária do edital (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete).'] * (cod == 'lt') + ([f'Resoluções das questões da lista de Direito Civil (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete). Conferência em {HOJE.strftime("%d/%m/%Y")}: o texto do Código Civil carregado é o consolidado vigente (Normas.leg.br, Senado); a reforma do Código Civil (PL 4/2025) segue em tramitação no Senado e **não está em vigor**; não encontrei alteração recente da LINDB. Confira sempre o texto vigente no Planalto antes da prova.'] if cod == 'civ' else FONTES_BASE[1:] * (cod != 'lt')) + (['Texto consolidado dos tributos distritais: SINJ-DF (sinj.df.gov.br), sem as redações revogadas.'] if cod == 'lt' else ['Código Civil (Lei 10.406/2002), LINDB (Decreto-Lei 4.657/1942) e demais normas do edital, texto consolidado (Planalto e Senado).'] if cod == 'civ' else ['Código Tributário Nacional (Lei 5.172/1966) e Constituição Federal, texto consolidado (Planalto e Senado).'])), slug, arq
+    return dict(anexo=(cod == 'civ' or cod in GERAL), site=('Direito Civil' if cod == 'civ' else MATERIA_SITE), nome=nome, materia=mat, sub=sub, intro=intro, rank=rank, leg=leg, caps=[caps[k] for k in sorted(caps)], fontes=FONTES_BASE[:1] + ['Resoluções das questões da lista de D.Tributário classificadas nos itens da Legislação Tributária do edital (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete).'] * (cod == 'lt') + ([f'Resoluções das questões da lista de Direito Civil (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete). Conferência em {HOJE.strftime("%d/%m/%Y")}: o texto do Código Civil carregado é o consolidado vigente (Normas.leg.br, Senado); a reforma do Código Civil (PL 4/2025) segue em tramitação no Senado e **não está em vigor**; não encontrei alteração recente da LINDB. Confira sempre o texto vigente no Planalto antes da prova.'] if cod == 'civ' else FONTES_BASE[1:] * (cod != 'lt')) + (['Texto consolidado dos tributos distritais: SINJ-DF (sinj.df.gov.br), sem as redações revogadas.'] if cod == 'lt' else ['Código Civil (Lei 10.406/2002), LINDB (Decreto-Lei 4.657/1942) e demais normas do edital, texto consolidado (Planalto e Senado).'] if cod == 'civ' else ['Código Tributário Nacional (Lei 5.172/1966) e Constituição Federal, texto consolidado (Planalto e Senado).'])), slug, arq
 def niveis(todas):         # nível 1/2/3 pela amplitude (mín–máx) da pontuação, em 3 faixas iguais (banca-alvo = 1 ponto; demais = 0,5)
     com = [x for x in todas if x['reais'] > 0]      # inéditas não contam: item só com inéditas fica cinza e fora da amplitude
     lo = min(x['score'] for x in com); hi = max(x['score'] for x in com); t = (hi - lo) / 3; c1, c2 = hi - t, lo + t
@@ -506,13 +561,16 @@ def publicar(slug, arq, nome, titulo_botao, materia='D.Tributário'):
     else: a = re.sub(r',?\s*\n\];\n', lambda _m: ',\n' + bloco + '\n];\n', a, count=1)
     open(ap, 'w', encoding='utf-8').write(a); return kb
 ANTIGOS = ['apostilas/d-tributario/Direito_Tributario_itens_complementares.pdf', 'apostilas/d-tributario/Direito_e_Legislacao_Tributaria_apostila.pdf', 'apostilas/d-tributario-direito-tributario-04-09.pdf']      # botões que esta geração substitui
-if QUAL in ('civdados', 'dtdados', 'ltdados', 'cpdados'): gerar_dados(QUAL[:-5]); sys.exit(0)
+if QUAL.endswith('dados') and QUAL[:-5] in ('civ', 'dt', 'lt', 'cp') + tuple(GERAL): gerar_dados(QUAL[:-5]); sys.exit(0)
 for cod in (['dt', 'lt'] if QUAL in ('todas', 'uni') else [QUAL]):
     ap, slug, arq = construir(cod)
+    if cod in GERAL and GERAL[cod].get('tcdf'): ap['edital'] = 'TCDF 2026'
+    if cod in GERAL: ap['fontes'] = [FONTES_BASE[0], f'Resoluções das questões da lista de {ap["nome"]} (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete). Conferência em {HOJE.strftime("%d/%m/%Y")}: textos de lei carregados na plataforma (consolidados); confira sempre o texto vigente no Planalto antes da prova.', GERAL[cod]['fonte']]
     if cod == 'civ': ANTIGOS += ['apostilas/' + a + '.pdf' for a, _ in CIV_PDFS]
+    if cod in GERAL: ANTIGOS += ['apostilas/' + a + '.pdf' for a, _ in GERAL[cod]['pdfs']]      # botões das apostilas anteriores: elas agora estão no Anexo
     os.makedirs(os.path.join(RAIZ, 'apostilas', slug), exist_ok=True)
     pdf = os.path.join(RAIZ, 'apostilas', slug, arq + '.pdf'); render(ap, pdf, pdf[:-4] + '.md')
-    kb = publicar(slug, arq, ap['nome'], ap['nome'] + (' — apostila completa (04/09 + itens complementares)' if cod == 'dt' else ' — apostila completa (todos os itens do edital + anexo)' if cod == 'civ' else ' — apostila por itens do edital (SEEC-DF)' if cod == 'cp' else ' — apostila por itens do edital'), ap['materia'] if cod in ('cp', 'civ') else 'D.Tributário')
+    kb = publicar(slug, arq, ap['nome'], ap['nome'] + (' — apostila completa (04/09 + itens complementares)' if cod == 'dt' else ' — apostila completa (todos os itens do edital + anexo)' if cod == 'civ' else ' — apostila por itens do edital (SEEC-DF)' if cod == 'cp' else ' — apostila por itens do edital + anexo' if cod in GERAL else ' — apostila por itens do edital'), ap['materia'] if cod in ('cp', 'civ') or cod in GERAL else 'D.Tributário')
     print(cod, '| capítulos', len(ap['caps']), '| seções', sum(len(c['secs']) for c in ap['caps']), '| PDF', kb, 'KB')
 for velho in ['apostilas/d-tributario/Direito_Tributario_itens_complementares', 'apostilas/d-tributario/Direito_e_Legislacao_Tributaria_apostila']:      # arquivos das versões anteriores, substituídos
     for ext in ('.pdf', '.md'):

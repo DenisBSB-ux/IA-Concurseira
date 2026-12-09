@@ -1,0 +1,469 @@
+{
+ "1": {
+  "resumo": "O **cargo público** é o conjunto de atribuições e responsabilidades previstas na estrutura organizacional e cometidas a um servidor público (art. 3º). Os cargos são criados **por lei**, com denominação própria e subsídio ou vencimentos pagos pelos cofres públicos. O provimento pode ser em caráter **efetivo** ou **em comissão**. A LC 840/2011 vale para quem ocupa cargo público, seja efetivo ou em comissão. Nenhum dos dois tipos de cargo pode ser criado por decreto do chefe do Executivo.",
+  "tabelas": [],
+  "checklist": [
+   "Cargo público é o conjunto de atribuições e responsabilidades previstas na estrutura organizacional e cometidas a um servidor público.",
+   "Os cargos públicos são criados por lei.",
+   "Todo cargo público tem denominação própria.",
+   "O cargo tem subsídio ou vencimentos pagos pelos cofres públicos.",
+   "O provimento do cargo pode ser em caráter efetivo ou em comissão.",
+   "A LC 840/2011 se aplica aos ocupantes de cargo efetivo e de cargo em comissão.",
+   "Cargo em comissão também só se cria por lei, e não por decreto do chefe do Executivo."
+  ]
+ },
+ "2": {
+  "resumo": "**Posse** e **exercício** têm prazos distintos. A posse ocorre em trinta dias da publicação da nomeação. Depois da posse, o servidor tem **cinco dias úteis** para entrar em exercício (art. 19, § 2º). Quem toma posse e não entra em exercício no prazo deve ser **exonerado** (art. 19, § 5º). É vedado editar atos de nomeação, posse ou exercício com **efeito retroativo** (art. 9º). O servidor não pode entrar em exercício se houver cumulação inacumulável sem comprovação de exoneração ou vacância, ou se não houver compatibilidade de horários nos cargos acumuláveis. O **estágio probatório** dura três anos. A **reintegração** (art. 36) e a **recondução** (art. 37) tratam de retorno ao cargo, e a **reversão** (art. 35) se faz no mesmo cargo ou no cargo resultante de sua transformação. O substituto de cargo ou função de direção ou chefia assume automaticamente nas ausências e na vacância, e recebe proporcionalmente aos dias de substituição (art. 44).",
+  "tabelas": [
+   {
+    "titulo": "Reintegração x Recondução",
+    "cab": [
+     "Aspecto",
+     "Reintegração (art. 36)",
+     "Recondução (art. 37)"
+    ],
+    "linhas": [
+     [
+      "Conceito",
+      "Reinvestidura no cargo anteriormente ocupado ou no cargo resultante de sua transformação",
+      "Retorno do servidor estável ao cargo anteriormente ocupado"
+     ],
+     [
+      "Causa",
+      "Invalidação da demissão por decisão administrativa ou judicial",
+      "Reprovação em estágio probatório; desistência de estágio probatório; reintegração do anterior ocupante; invalidação da posse em cargo público decorrente de decisão judicial"
+     ],
+     [
+      "Cargo provido por outro",
+      "O ocupante é reconduzido ao cargo de origem, sem indenização, ou aproveitado em outro cargo, ou posto em disponibilidade",
+      "O servidor tem de ser aproveitado em outro cargo, observado o art. 39"
+     ],
+     [
+      "Cargo extinto",
+      "O servidor fica em disponibilidade (arts. 38, 39 e 40)",
+      "Não consta nos artigos fornecidos"
+     ],
+     [
+      "Prazo para retornar ao exercício",
+      "Cinco dias úteis da ciência do ato",
+      "Até o dia seguinte ao da ciência do ato"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A posse ocorre em trinta dias da publicação da nomeação.",
+   "Depois da posse, o servidor tem cinco dias úteis para entrar em exercício.",
+   "O empossado que não entra em exercício no prazo deve ser exonerado.",
+   "É vedado editar atos de nomeação, posse ou exercício com efeito retroativo.",
+   "O estágio probatório dura três anos.",
+   "Reintegração é a reinvestidura do servidor cuja demissão foi invalidada, com restabelecimento dos direitos que deixou de auferir.",
+   "Na reintegração, o ocupante do cargo é reconduzido sem indenização, aproveitado em outro cargo ou posto em disponibilidade.",
+   "A recondução ocorre, entre outras hipóteses, por reprovação ou desistência de estágio probatório.",
+   "O prazo para retornar após a recondução é até o dia seguinte ao da ciência do ato.",
+   "A reversão se faz no mesmo cargo ou no cargo resultante de sua transformação."
+  ]
+ },
+ "3": {
+  "resumo": "Este assunto reúne direitos do servidor com prazos e limites próprios. As **férias** são de trinta dias a cada doze meses de exercício. Podem ser acumuladas por até dois períodos, por necessidade do serviço, e parceladas em até três períodos, nenhum inferior a dez dias (art. 125). Os adicionais de **insalubridade** e **periculosidade** não se acumulam, e o servidor deve optar por um deles (art. 79). Quem recebe **diária ou passagem** e não se afasta do DF devolve tudo em **setenta e duas horas** da data em que deveria ter viajado (art. 105). A **gratificação por encargo de curso ou concurso** é devida ao servidor estável, em caráter eventual (art. 100). Há licenças distintas: a licença por doença em pessoa da família (art. 134) é remunerada até o limite legal, e a licença para tratar de assuntos particulares (art. 144) é concedida ao servidor estável, sem remuneração.",
+  "tabelas": [
+   {
+    "titulo": "Licença por doença em pessoa da família x Licença para assuntos particulares",
+    "cab": [
+     "Aspecto",
+     "Doença em pessoa da família (art. 134)",
+     "Assuntos particulares (art. 144)"
+    ],
+    "linhas": [
+     [
+      "Beneficiário",
+      "Servidor, com doença do cônjuge, companheiro, padrasto, madrasta, ascendente, descendente, enteado ou colateral até o 2º grau civil",
+      "Servidor estável"
+     ],
+     [
+      "Concessão",
+      "Mediante comprovação por junta médica oficial; só se a assistência direta for indispensável e não puder ser simultânea ao exercício do cargo",
+      "A critério da administração pública, sem débito com o erário relacionado à situação funcional e sem processo disciplinar em curso"
+     ],
+     [
+      "Remuneração",
+      "Sem prejuízo da remuneração ou subsídio do cargo efetivo; acima de cento e oitenta dias, sem remuneração",
+      "Sem remuneração"
+     ],
+     [
+      "Prazo",
+      "Cada período até trinta dias; somatório até cento e oitenta dias por ano",
+      "Até três anos consecutivos, prorrogável por igual período, uma única vez"
+     ],
+     [
+      "Interrupção",
+      "Não consta nos artigos fornecidos",
+      "A qualquer tempo, a pedido do servidor ou a critério da administração"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Quem recebe diária ou passagem e não se afasta do DF, por qualquer motivo, devolve tudo em setenta e duas horas da data em que deveria ter viajado.",
+   "Quem retorna antes do previsto devolve, no mesmo prazo, as diárias recebidas em excesso.",
+   "Quem faz jus a insalubridade e periculosidade deve optar por um dos adicionais.",
+   "O adicional de insalubridade ou periculosidade cessa com a eliminação das condições ou dos riscos que o motivaram.",
+   "As férias são de trinta dias a cada período de doze meses de exercício.",
+   "As férias podem ser parceladas em até três períodos, nenhum inferior a dez dias, a requerimento do servidor e no interesse da administração.",
+   "É vedado levar à conta de férias qualquer falta ao serviço.",
+   "A gratificação por encargo de curso ou concurso é devida ao servidor estável que atua em caráter eventual.",
+   "A licença por doença em pessoa da família é concedida sem prejuízo da remuneração do cargo efetivo, nos limites do art. 134.",
+   "A licença para tratar de assuntos particulares é concedida ao servidor estável, sem remuneração, por até três anos consecutivos."
+  ]
+ },
+ "4": {
+  "resumo": "O **art. 180** da LC 840 lista os **deveres do servidor**. Eles abrangem o zelo e a dedicação, a atualização de conhecimentos, a perícia, a prudência e a diligência, a observância das normas e o cumprimento das ordens superiores. Cumprir ordem superior é dever, **exceto quando manifestamente ilegal**. O servidor deve levar ao conhecimento da autoridade superior as falhas, vulnerabilidades e irregularidades de que tiver ciência, e **representar contra ilegalidade, omissão ou abuso de poder**. Também deve **zelar pela economia do material e pela conservação do patrimônio público**, guardar **sigilo** sobre assunto da repartição, ser leal às instituições, assíduo e pontual, e manter conduta compatível com a moralidade administrativa. Deve ainda declarar-se suspeito ou impedido nas hipóteses legais e tratar as pessoas com civilidade. O dever de **atender com presteza** alcança o público em geral (ressalvadas as informações sigilosas), as certidões para defesa de direito ou esclarecimento de situação de interesse pessoal e as requisições para a defesa da administração pública.",
+  "tabelas": [
+   {
+    "titulo": "Atender com presteza (art. 180, XVI)",
+    "cab": [
+     "Alínea",
+     "Destinatário / objeto",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "a",
+      "Público em geral, prestando as informações requeridas",
+      "Ressalvadas as informações protegidas por sigilo"
+     ],
+     [
+      "b",
+      "Requerimentos de expedição de certidões",
+      "Para defesa de direito ou esclarecimento de situações de interesse pessoal"
+     ],
+     [
+      "c",
+      "Requisições",
+      "Para a defesa da administração pública"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Zelar pela **economia do material** e pela conservação do **patrimônio público** é dever do servidor.",
+   "O servidor deve cumprir as ordens superiores, **exceto quando manifestamente ilegais**.",
+   "Se a ordem é manifestamente ilegal, o seu não cumprimento é regular.",
+   "O dever de atender com **presteza** inclui as certidões requeridas para defesa de direito ou esclarecimento de situação de interesse pessoal.",
+   "O dever de presteza abrange também as requisições para a defesa da administração pública.",
+   "Ao atender o público, o servidor presta as informações requeridas, ressalvadas as protegidas por **sigilo**.",
+   "É dever do servidor representar contra ilegalidade, omissão ou abuso de poder.",
+   "O servidor deve declarar-se suspeito ou impedido nas hipóteses previstas em lei ou regulamento."
+  ]
+ },
+ "5": {
+  "resumo": "O servidor responde **penal, civil e administrativamente** pelo exercício irregular de suas atribuições. As sanções podem **cumular-se e são independentes entre si**. A responsabilidade administrativa só é afastada pela **absolvição penal que negue a existência do fato ou a autoria**, com decisão transitada em julgado. A absolvição por falta ou insuficiência de provas não basta. A responsabilidade administrativa também não exclui a competência do Tribunal de Contas. As infrações são classificadas em **leves** (art. 190), **médias do grupo I** (art. 191) e **graves do grupo I** (art. 193). A **ação disciplinar prescreve** em cinco anos (demissão, destituição de cargo em comissão, cassação de aposentadoria ou disponibilidade), **dois anos** (suspensão) e um ano (advertência). O prazo conta da primeira data em que o fato se tornou conhecido pela chefia ou pela autoridade competente. A instauração do processo **interrompe a prescrição uma única vez**, e a contagem recomeça depois de esgotados os prazos do processo, incluídas as prorrogações. A **advertência** e a **suspensão** têm o registro cancelado após **três e cinco anos** de efetivo exercício, respectivamente, sem nova infração. O cancelamento não retroage e a sanção cancelada não conta para **reincidência**.",
+  "tabelas": [
+   {
+    "titulo": "Prescrição da ação disciplinar (art. 208)",
+    "cab": [
+     "Sanção",
+     "Prazo de prescrição"
+    ],
+    "linhas": [
+     [
+      "Demissão, destituição de cargo em comissão, cassação de aposentadoria ou disponibilidade",
+      "Cinco anos"
+     ],
+     [
+      "Suspensão",
+      "Dois anos"
+     ],
+     [
+      "Advertência",
+      "Um ano"
+     ]
+    ]
+   },
+   {
+    "titulo": "Cancelamento do registro da sanção (art. 201)",
+    "cab": [
+     "Sanção",
+     "Prazo de efetivo exercício sem nova infração"
+    ],
+    "linhas": [
+     [
+      "Advertência",
+      "Três anos"
+     ],
+     [
+      "Suspensão",
+      "Cinco anos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "As sanções civis, penais e administrativas podem cumular-se e são **independentes entre si**.",
+   "Só a absolvição penal que negue a **existência do fato ou a autoria**, com trânsito em julgado, afasta a responsabilidade administrativa.",
+   "Absolvição por insuficiência de provas **não** afasta a responsabilidade administrativa.",
+   "A responsabilidade administrativa não exclui a competência do **Tribunal de Contas** prevista na LODF.",
+   "**Recusar fé a documento público** é infração **leve** (art. 190, VI), não média.",
+   "Ausentar-se do serviço **com frequência** durante o expediente, sem autorização da chefia, é infração média; uma saída isolada não basta.",
+   "A ação disciplinar prescreve em **dois anos** quanto à suspensão e em um ano quanto à advertência.",
+   "A instauração do processo disciplinar interrompe a prescrição **uma única vez**.",
+   "O registro da suspensão é cancelado após **cinco anos** de efetivo exercício sem nova infração; o da advertência, após três.",
+   "A sanção cancelada não pode ser considerada para efeitos de **reincidência**."
+  ]
+ },
+ "6": {
+  "resumo": "A infração disciplinar é apurada mediante **sindicância** ou **processo disciplinar** (art. 212). A representação deve ser escrita e identificar o denunciante, mas a denúncia anônima permite à administração iniciar reservadamente investigações para coletar provas. Havendo indícios suficientes de autoria e materialidade, pode-se instaurar direto o processo disciplinar, dispensada a sindicância. Da sindicância podem resultar arquivamento, processo disciplinar ou advertência ou suspensão de até trinta dias. A **sindicância patrimonial** é procedimento sigiloso, **exclusivamente investigativo**, conduzido por comissão de **três servidores estáveis**. Seu prazo é de trinta dias, prorrogável por igual período, e ela termina em relatório que conclui pelo arquivamento ou pela instauração de processo disciplinar. Da instauração do processo até o fim do prazo da defesa escrita, é vedado deferir ao acusado férias, licença ou afastamento voluntários, exoneração a pedido e aposentadoria voluntária, salvo autorização da autoridade instauradora. Como cautelar, o **afastamento preventivo** é de até **sessenta dias**, sem prejuízo da remuneração, prorrogável por igual prazo. A **comissão processante** é composta de três servidores estáveis, de escolaridade igual ou superior à do acusado e, em carreira hierarquizada, de cargo efetivo superior ou do mesmo nível.",
+  "tabelas": [
+   {
+    "titulo": "Sindicância x sindicância patrimonial",
+    "cab": [
+     "Aspecto",
+     "Sindicância (arts. 212 e 215)",
+     "Sindicância patrimonial (art. 216)"
+    ],
+    "linhas": [
+     [
+      "Finalidade",
+      "Apurar infração disciplinar",
+      "Apurar fundados indícios de enriquecimento ilícito ou evolução patrimonial incompatível com a remuneração"
+     ],
+     [
+      "Resultado possível",
+      "Arquivamento, processo disciplinar ou advertência/suspensão de até trinta dias",
+      "Relatório concluindo pelo arquivamento ou pela instauração de processo disciplinar"
+     ],
+     [
+      "Caráter",
+      "Pode aplicar sanção",
+      "Sigiloso e exclusivamente investigativo"
+     ],
+     [
+      "Prazo",
+      "Até trinta dias, prorrogável por igual período",
+      "Trinta dias, prorrogável por igual período"
+     ],
+     [
+      "Condução",
+      "Comissão processante de três servidores estáveis",
+      "Comissão de três servidores estáveis"
+     ]
+    ]
+   },
+   {
+    "titulo": "Medidas durante o processo disciplinar (arts. 221 e 222)",
+    "cab": [
+     "Medida",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Vedações ao acusado (férias, licença ou afastamento voluntários, exoneração a pedido, aposentadoria voluntária)",
+      "Da instauração até a conclusão do prazo da defesa escrita, salvo autorização da autoridade instauradora"
+     ],
+     [
+      "Afastamento preventivo",
+      "Até sessenta dias, sem prejuízo da remuneração, prorrogável por igual prazo; findo o prazo cessam os efeitos, ainda que o processo não esteja concluído"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A infração disciplinar é apurada mediante **sindicância** ou **processo disciplinar**.",
+   "A denúncia anônima não é descartada: a administração pode iniciar **reservadamente** investigações para colher provas.",
+   "Havendo indícios suficientes de autoria e materialidade, o processo disciplinar pode ser instaurado imediatamente, sem sindicância.",
+   "A sindicância pode resultar em arquivamento, processo disciplinar ou advertência ou suspensão de até **trinta dias**.",
+   "A **sindicância patrimonial** é sigilosa e exclusivamente investigativa; não aplica pena.",
+   "A sindicância patrimonial é conduzida por **três servidores estáveis** e tem prazo de trinta dias, prorrogável por igual período.",
+   "Pode determinar a sindicância patrimonial o Presidente do Tribunal de Contas, no respectivo órgão.",
+   "Até o fim do prazo da defesa escrita, exoneração a pedido e aposentadoria voluntária do acusado só com autorização da autoridade instauradora.",
+   "O afastamento preventivo é de até **sessenta dias**, sem prejuízo da remuneração, e prorrogável por igual prazo.",
+   "Em carreira hierarquizada, os membros da comissão ocupam cargo efetivo **superior ou do mesmo nível** do acusado, nunca inferior."
+  ]
+ },
+ "7": {
+  "resumo": "Os cargos de **provimento efetivo** são organizados em carreira **criada por lei** (art. 55), que fixa denominação, quantitativo, atribuições, requisitos, estrutura, capacitação, regime e **jornada de trabalho**. A **promoção** leva do último padrão de uma classe ao primeiro da classe superior, ocorre por merecimento ou antiguidade e não interrompe o tempo de exercício (art. 56). A regra é de **30 horas semanais**. A ampliação para 40 horas exige interesse da administração, **anuência do servidor** e proporcionalidade salarial, e é vedada interpretação por analogia, extensão ou semelhança de atribuições (art. 57). O **horário especial** (art. 61) e as ausências sem prejuízo da remuneração (art. 62) têm regras próprias. As faltas injustificadas configuram **abandono do cargo** (mais de 30 dias consecutivos) ou **inassiduidade habitual** (mais de 60 dias interpolados em 12 meses), conforme o art. 64.",
+  "tabelas": [
+   {
+    "titulo": "Abandono do cargo x inassiduidade habitual (art. 64)",
+    "cab": [
+     "Infração",
+     "Forma das faltas injustificadas",
+     "Prazo"
+    ],
+    "linhas": [
+     [
+      "Abandono do cargo",
+      "Consecutivas",
+      "Mais de trinta dias"
+     ],
+     [
+      "Inassiduidade habitual",
+      "Interpoladas",
+      "Mais de sessenta dias no período de doze meses"
+     ]
+    ]
+   },
+   {
+    "titulo": "Horário especial (art. 61)",
+    "cab": [
+     "Hipótese",
+     "Condição",
+     "Compensação"
+    ],
+    "linhas": [
+     [
+      "Servidor com deficiência ou doença falciforme (inc. I)",
+      "Redução de até 50% da jornada, atestada por junta médica oficial",
+      "Não exigida no § 1º"
+     ],
+     [
+      "Servidor com cônjuge ou dependente com deficiência ou doença falciforme (inc. II)",
+      "Redução de até 50% da jornada, atestada por junta médica oficial; dependência comprovada no setor de gestão de pessoas do órgão de lotação",
+      "Não exigida no § 1º"
+     ],
+     [
+      "Servidor estudante, educação básica ou superior (inc. III)",
+      "Incompatibilidade comprovada entre horário escolar e o da unidade; frequência comprovada mensalmente",
+      "Exigida, para cumprir integralmente o regime semanal"
+     ],
+     [
+      "Hipótese do art. 100, § 2º (inc. IV)",
+      "Conforme esse dispositivo",
+      "Exigida, para cumprir integralmente o regime semanal"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Carreira e cargos efetivos são criados por lei, e não por decreto.",
+   "A regra para o servidor efetivo é de trinta horas semanais, salvo disposição legal em contrário.",
+   "Ampliar para quarenta horas exige interesse da administração, anuência do servidor e proporcionalidade salarial.",
+   "No regime de trabalho é vedada a interpretação por analogia, extensão ou semelhança de atribuições.",
+   "A promoção ocorre por merecimento ou antiguidade e não interrompe o tempo de exercício no cargo.",
+   "Abandono do cargo exige faltas injustificadas por mais de trinta dias consecutivos.",
+   "Faltas interpoladas por mais de sessenta dias em doze meses configuram inassiduidade habitual, e não abandono.",
+   "O horário especial por deficiência, própria ou de cônjuge ou dependente, é de até 50% da jornada, atestado por junta médica oficial.",
+   "O horário especial do estudante alcança educação básica e superior e exige compensação integral da jornada.",
+   "Casamento dá oito dias consecutivos, incluído o dia da ocorrência, mediante comunicação prévia à chefia imediata."
+  ]
+ },
+ "8": {
+  "resumo": "A **previdência social** destina-se exclusivamente aos servidores ocupantes de cargo de **provimento efetivo**, na forma da Constituição Federal e de lei complementar específica (art. 269). A **assistência à saúde** do servidor ativo ou inativo, cônjuge, companheiro, dependentes e pensionista é prestada pelo SUS, pelo serviço de saúde do órgão, pela rede privada credenciada, por auxílio com ressarcimento parcial de planos privados e por planos de autogestão (art. 271). O servidor **acidentado em serviço** que precise de **tratamento especializado** pode ser tratado em **instituição privada** às expensas do DF, como medida de exceção, somente se faltarem meios adequados na rede pública (art. 276). A **readaptação** dá ao servidor efetivo com capacidade laboral reduzida, comprovada em inspeção médica, atividades compatíveis com a limitação e com a habilitação exigida no concurso, sem prejuízo da remuneração (art. 277). Os atestados seguem o art. 274.",
+  "tabelas": [
+   {
+    "titulo": "Readaptação x reintegração",
+    "cab": [
+     "Instituto",
+     "Situação",
+     "Efeito"
+    ],
+    "linhas": [
+     [
+      "Readaptação (art. 277)",
+      "Servidor efetivo com redução da capacidade laboral, comprovada em inspeção médica",
+      "Atividades compatíveis com a limitação, respeitada a habilitação do concurso, sem prejuízo da remuneração ou subsídio"
+     ],
+     [
+      "Reintegração",
+      "Demissão invalidada",
+      "Reinvestidura do demitido"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A previdência social destina-se exclusivamente aos ocupantes de cargo de provimento efetivo.",
+   "A previdência não alcança todos os servidores ativos, nem quem ocupa apenas cargo em comissão.",
+   "A assistência à saúde não se restringe ao SUS: inclui serviço do órgão, rede privada credenciada, auxílio com ressarcimento e autogestão.",
+   "O acidentado em serviço pode ser tratado em instituição privada às expensas do DF.",
+   "O tratamento em instituição privada é medida de exceção, admitida só se faltarem meios e recursos adequados na rede pública.",
+   "A readaptação exige redução da capacidade laboral comprovada em inspeção médica e respeita a habilitação exigida no concurso.",
+   "O servidor readaptado não sofre prejuízo em sua remuneração ou subsídio.",
+   "Retorno de servidor com capacidade reduzida é readaptação, e não reintegração, que é a reinvestidura do demitido com demissão invalidada.",
+   "Atestado médico de até três dias no bimestre do ano civil pode ser recebido pela chefia imediata, sem homologação do serviço de saúde.",
+   "Atestado de médico particular só produz efeitos após homologação pelo setor de assistência à saúde."
+  ]
+ },
+ "9": {
+  "resumo": "As disposições finais tratam de temas variados. O **dia do servidor público** é comemorado em **vinte e oito de outubro** (art. 278). Podem ser instituídos **incentivos funcionais**: prêmio por **ideias, inventos ou trabalhos** que aumentem a produtividade e reduzam custos, e concessão de medalha, diploma de honra ao mérito, condecoração e **elogio** (art. 279). Ao servidor civil é assegurada a **livre associação sindical**, com representação pelo sindicato, inclusive como **substituto processual**, e desconto em folha das mensalidades e contribuições sem ônus para a entidade (art. 282). Consideram-se da **família** do servidor o cônjuge ou companheiro, os filhos e os dependentes econômicos, na forma da legislação do imposto de renda (art. 283). As remissões à Lei federal nº 8.112/1990 ou a leis revogadas valem como feitas às disposições correspondentes da LC 840 (art. 290).",
+  "tabelas": [],
+  "checklist": [
+   "O dia do servidor público é comemorado em vinte e oito de outubro.",
+   "Os incentivos funcionais incluem prêmio por ideias, inventos ou trabalhos e a concessão de elogio, medalha, diploma de honra ao mérito e condecoração.",
+   "Ao servidor civil é assegurada a livre associação sindical.",
+   "O sindicato pode representar o servidor, inclusive como substituto processual.",
+   "O desconto em folha das mensalidades sindicais é feito sem ônus para a entidade sindical.",
+   "Família do servidor: cônjuge ou companheiro, filhos e, pela legislação do imposto de renda, os dependentes econômicos.",
+   "A dependência econômica deve ser comprovada no pedido e renovada anualmente, na forma do regulamento.",
+   "Parceiros homoafetivos com relacionamento civil permanente comprovado equiparam-se a companheiros.",
+   "Remissões da legislação distrital à Lei nº 8.112/1990 consideram-se feitas às disposições correspondentes da LC 840."
+  ]
+ },
+ "10": {
+  "resumo": "A administração pública direta e indireta de todos os Poderes e entes obedece aos princípios de **legalidade, impessoalidade, moralidade, publicidade e eficiência** (art. 37). Os cargos, empregos e funções são acessíveis aos brasileiros que preencham os **requisitos estabelecidos em lei** e também aos **estrangeiros**, na forma da lei. A investidura em cargo ou emprego depende de **concurso público de provas ou de provas e títulos**, ressalvado o **cargo em comissão** de **livre nomeação e exoneração**. O concurso vale por **até dois anos**, prorrogável uma vez por igual período. Dentro do prazo improrrogável do edital, o aprovado tem prioridade sobre os novos concursados. O art. 38 trata do servidor em mandato eletivo, e o **Vereador** com **compatibilidade de horários** acumula as vantagens do cargo com a remuneração do mandato. O art. 41 garante estabilidade após **três anos** de efetivo exercício, e a perda do cargo só ocorre nas hipóteses previstas na Constituição. O art. 40 estabelece o regime próprio de previdência, de caráter **contributivo e solidário**.",
+  "tabelas": [
+   {
+    "titulo": "Servidor da administração direta, autárquica e fundacional em mandato eletivo (art. 38)",
+    "cab": [
+     "Mandato",
+     "Situação do servidor",
+     "Remuneração"
+    ],
+    "linhas": [
+     [
+      "Federal, estadual ou distrital",
+      "Fica afastado do cargo, emprego ou função",
+      "Não há opção prevista no texto fornecido"
+     ],
+     [
+      "Prefeito",
+      "É afastado do cargo, emprego ou função",
+      "Pode optar pela sua remuneração"
+     ],
+     [
+      "Vereador com compatibilidade de horários",
+      "Exerce o cargo e o mandato",
+      "Recebe as vantagens do cargo, sem prejuízo da remuneração do cargo eletivo"
+     ],
+     [
+      "Vereador sem compatibilidade de horários",
+      "Aplica-se a norma do Prefeito",
+      "Pode optar pela sua remuneração"
+     ]
+    ]
+   },
+   {
+    "titulo": "Perda do cargo pelo servidor estável (art. 41, § 1º)",
+    "cab": [
+     "Hipótese",
+     "Exigência"
+    ],
+    "linhas": [
+     [
+      "Sentença judicial",
+      "Trânsito em julgado"
+     ],
+     [
+      "Processo administrativo",
+      "Ampla defesa assegurada"
+     ],
+     [
+      "Avaliação periódica de desempenho",
+      "Na forma de lei complementar, com ampla defesa assegurada"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei e também aos estrangeiros, na forma da lei; o acesso de estrangeiros não é terminantemente vedado.",
+   "A investidura em cargo ou emprego depende de aprovação prévia em concurso público de provas ou de provas e títulos, ressalvado o cargo em comissão de livre nomeação e exoneração.",
+   "O concurso público vale por até dois anos, prorrogável uma vez por igual período; não há prorrogação automática e sucessiva.",
+   "Dentro do prazo improrrogável do edital, o aprovado em concurso é convocado com prioridade sobre novos concursados para assumir cargo na carreira.",
+   "As funções de confiança são exercidas exclusivamente por servidores ocupantes de cargo efetivo.",
+   "A contratação temporária depende de lei que estabeleça os casos, e não da criação de cargos temporários.",
+   "O direito de greve é exercido nos termos de lei específica, e não de lei complementar.",
+   "O servidor investido no mandato de Vereador, havendo compatibilidade de horários, recebe as vantagens do cargo sem prejuízo da remuneração do cargo eletivo.",
+   "São estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público."
+  ]
+ }
+}
