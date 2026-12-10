@@ -119,14 +119,19 @@ function apedLeitura(sim){
   c.setAttribute('contenteditable', sim ? 'false' : 'true'); if(!sim) c.focus();
 }
 function apedCorpo(){ return document.getElementById('aped-corpo'); }
-function apedImprimir(){
+/* página própria com o texto editado, formatada como na janela (mesmo CSS do site); usada em "↗ Abrir" e "Imprimir" */
+function apedJanela(imprimir){
   const c = apedCorpo(); if(!c) return;
-  const w = window.open('', '_blank'); if(!w){ alert('Libere as janelas pop-up para imprimir.'); return; }
-  w.document.write(`<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>${apedEsc(((APOSTILAS[APED.i] || {}).t) || 'Apostila')}</title><style>
-    body{font:14px/1.55 system-ui,sans-serif;color:#111;max-width:780px;margin:20px auto;padding:0 14px} h1,h2,h3,h4{color:#1d3f6e} table{border-collapse:collapse;width:100%;margin:8px 0} th,td{border:1px solid #999;padding:4px 7px;text-align:left}
-    th{background:#e8eef6} blockquote{margin:8px 0;padding:6px 10px;border-left:4px solid #c9a227;background:#faf5e3} mark{background:#fff3b0} @media print{h2{page-break-after:avoid} table,blockquote{page-break-inside:avoid}}</style></head><body>${c.innerHTML}</body></html>`);
-  w.document.close(); w.focus(); setTimeout(() => { w.print(); }, 300);
+  const w = window.open('', '_blank'); if(!w){ alert('Libere as janelas pop-up para abrir.'); return; }
+  const css = [...document.querySelectorAll('link[rel="stylesheet"]')].map(l => `<link rel="stylesheet" href="${l.href}">`).join('');
+  const tema = document.body.className || '';
+  w.document.write(`<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>${apedEsc(((APOSTILAS[APED.i] || {}).t) || 'Apostila')}</title>${css}<style>
+    html,body{background:#fff !important;margin:0} body{color:#111} .aped-corpo{max-width:900px;margin:0 auto;padding:18px 16px;height:auto !important;overflow:visible !important;border:0 !important}
+    @media print{ *{-webkit-print-color-adjust:exact;print-color-adjust:exact} h1,h2,h3,h4{page-break-after:avoid} table,blockquote{page-break-inside:avoid} }</style></head>
+    <body class="${apedEsc(tema)}"><div class="aped"><div class="aped-corpo">${c.innerHTML}</div></div></body></html>`);
+  w.document.close(); w.focus(); if(imprimir) setTimeout(() => { w.print(); }, 600);
 }
+function apedImprimir(){ apedJanela(true); }
 async function apedAcao(el){
   const a = el.dataset.aped; const c = apedCorpo(); if(!c && a !== 'verpdf') return;
   const cmd = (x, v) => { c.focus(); document.execCommand(x, false, v); APED.sujo = true; };
@@ -157,6 +162,8 @@ async function apedAcao(el){
 }
 document.addEventListener('click', e => {
   const t = e.target; if(!t || !t.closest) return;
+  const ab = t.closest('[data-ap-abrir]'); if(ab && apedCorpo()){ e.preventDefault(); e.stopPropagation(); apedJanela(false); return; }      // com o editor aberto, "Abrir" mostra o texto editado (não o PDF original)
+  const bx = t.closest('[data-ap-baixar]'); if(bx && apedCorpo()){ e.preventDefault(); e.stopPropagation(); apedBaixarPdf(); return; }
   const ed = t.closest('[data-ap-editar]'); if(ed){ e.preventDefault(); e.stopPropagation(); apostilaEditorAbrir(+ed.dataset.apEditar); return; }
   const mx = t.closest('[data-ap-max]'); if(mx){ e.preventDefault(); e.stopPropagation(); const cx = document.querySelector('#ap-pop .ap-pop-cx'); if(cx){ cx.classList.toggle('ap-max'); mx.textContent = cx.classList.contains('ap-max') ? '❐ Restaurar' : '⛶ Maximizar'; } return; }
   const lk = t.closest('a[data-aped-a]'); if(lk){      // links do sumário e do "Treinar" dentro do texto editável
