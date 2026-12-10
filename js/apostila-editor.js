@@ -50,7 +50,7 @@ function apedMdParaHtml(md){
   return out.join('\n');
 }
 /* versão do formato do texto salvo: o que foi salvo por versões antigas do editor (sem a marca) não tem a formatação do PDF (sumário colorido, caixas, tabelas); é guardado à parte e o texto novo formatado é aberto */
-const APED_VER = '<!--aped4-->';
+const APED_VER = '<!--aped5-->';
 function apedTemSalvo(a){ try{ return !!(a && a.url && localStorage.getItem('tcdf-apostila-ed:' + a.url.replace(/\.pdf$/i, '.md'))); }catch(_){ return false; } }
 function apedLocal(){ try{ return localStorage.getItem('tcdf-apostila-ed:' + APED.chave); }catch(_){ return null; } }
 function apedMsg(t){ const els = ['aped-msg', 'aped-msg-l'].map(id => document.getElementById(id)).filter(Boolean); els.forEach(el => { el.textContent = t; }); clearTimeout(apedMsg._t); apedMsg._t = setTimeout(() => { els.forEach(el => { el.textContent = ''; }); }, 4000); }
@@ -102,7 +102,7 @@ async function apostilaEditorAbrir(i){
   if(salvo && !salvo.startsWith(APED_VER)){ antigo = true; try{ if(!localStorage.getItem('tcdf-apostila-ed-antigo:' + APED.chave)) localStorage.setItem('tcdf-apostila-ed-antigo:' + APED.chave, salvo); localStorage.removeItem('tcdf-apostila-ed:' + APED.chave); }catch(_){} salvo = null; }
   else if(salvo) salvo = salvo.slice(APED_VER.length);
   const ajuda = cx.querySelector('.ap-pop-ajuda'); if(ajuda) ajuda.style.display = 'none';
-  const ed = document.createElement('div'); ed.className = 'aped'; ed.innerHTML = apedBarra() + `<div class="aped-leit" hidden><span class="aped-grp"><button type="button" class="aped-bt aped-prim" data-aped="editar" title="Voltar a editar o texto">✏️ Editar texto</button></span><span id="aped-msg-l" class="aped-msg"></span><span class="aped-grp aped-dir"><button type="button" class="aped-bt" data-aped="pdf" title="Baixar o PDF do texto salvo">📄 PDF</button><button type="button" class="aped-bt" data-aped="imprimir" title="Imprimir">🖨 Imprimir</button><button type="button" class="aped-bt" data-aped="verpdf" title="Ver o PDF original">📕 PDF original</button></span></div><div class="aped-corpo" id="aped-corpo" contenteditable="true" spellcheck="false">${salvo || APED.original}</div>`;
+  const ed = document.createElement('div'); ed.className = 'aped'; ed.innerHTML = apedBarra() + `<div class="aped-leit" hidden><span class="aped-grp"><button type="button" class="aped-bt aped-prim" data-aped="editar" title="Voltar a editar o texto">✏️ Editar texto</button><button type="button" class="aped-bt" data-aped="restaurar" title="Descartar o texto salvo e voltar ao texto original formatado">↺ Texto original</button></span><span id="aped-msg-l" class="aped-msg"></span><span class="aped-grp aped-dir"><button type="button" class="aped-bt" data-aped="pdf" title="Baixar o PDF do texto salvo">📄 PDF</button><button type="button" class="aped-bt" data-aped="imprimir" title="Imprimir">🖨 Imprimir</button><button type="button" class="aped-bt" data-aped="verpdf" title="Ver o PDF original">📕 PDF original</button></span></div><div class="aped-corpo" id="aped-corpo" contenteditable="true" spellcheck="false">${salvo || APED.original}</div>`;
   fr.replaceWith(ed); cx.classList.add('aped-on');
   APED.base = salvo || APED.original; APED.sujo = false;
   if(antigo) apedMsg('A versão salva anterior (sem a formatação do PDF) foi trocada pelo texto novo formatado; a cópia antiga ficou guardada neste aparelho.');
