@@ -44,7 +44,7 @@ const APOSTILAS = [
   "m": "Direito Empresarial",
   "t": "Direito Empresarial — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 437,
+  "kb": 435,
   "url": "apostilas/direito-empresarial/Direito_Empresarial_apostila.pdf",
   "local": true
  },
@@ -52,7 +52,7 @@ const APOSTILAS = [
   "m": "Direito Penal",
   "t": "Direito Penal — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 223,
+  "kb": 222,
   "url": "apostilas/direito-penal/Direito_Penal_apostila.pdf",
   "local": true
  },
@@ -68,7 +68,7 @@ const APOSTILAS = [
   "m": "D.Tributário",
   "t": "Direito Tributário — apostila completa (04/09 + itens complementares)",
   "id": "",
-  "kb": 1150,
+  "kb": 1148,
   "url": "apostilas/d-tributario/Direito_Tributario_apostila.pdf",
   "local": true
  },
@@ -76,7 +76,7 @@ const APOSTILAS = [
   "m": "D.Tributário",
   "t": "Legislação Tributária do DF — apostila por itens do edital",
   "id": "",
-  "kb": 606,
+  "kb": 603,
   "url": "apostilas/legislacao-tributaria/Legislacao_Tributaria_apostila.pdf",
   "local": true
  },
@@ -84,7 +84,7 @@ const APOSTILAS = [
   "m": "Direito Civil",
   "t": "Direito Civil — apostila completa (todos os itens do edital + anexo)",
   "id": "",
-  "kb": 4592,
+  "kb": 4591,
   "url": "apostilas/direito-civil/Direito_Civil_apostila.pdf",
   "local": true
  },
@@ -100,7 +100,7 @@ const APOSTILAS = [
   "m": "LODF",
   "t": "Lei Orgânica do Distrito Federal — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 1822,
+  "kb": 1823,
   "url": "apostilas/lodf/LODF_apostila.pdf",
   "local": true
  },
@@ -108,7 +108,7 @@ const APOSTILAS = [
   "m": "RJU LC840",
   "t": "RJU LC 840/2011 — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 1638,
+  "kb": 1637,
   "url": "apostilas/rju-lc840/RJU_LC840_apostila.pdf",
   "local": true
  },
@@ -116,7 +116,7 @@ const APOSTILAS = [
   "m": "Lei Orgânica do TCDF",
   "t": "Lei Orgânica do TCDF — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 1337,
+  "kb": 1336,
   "url": "apostilas/lei-organica-tcdf/Lei_Organica_TCDF_apostila.pdf",
   "local": true
  },
@@ -124,7 +124,7 @@ const APOSTILAS = [
   "m": "Reg. Interno",
   "t": "Regimento Interno do TCDF — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 942,
+  "kb": 941,
   "url": "apostilas/regimento-interno-tcdf/Regimento_Interno_TCDF_apostila.pdf",
   "local": true
  },
@@ -132,7 +132,7 @@ const APOSTILAS = [
   "m": "Lei 14.133 220",
   "t": "Lei 14.133/2021 (Licitações e Contratos) — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 2760,
+  "kb": 2756,
   "url": "apostilas/lei-14-133/Lei_14133_apostila.pdf",
   "local": true
  },
@@ -140,7 +140,7 @@ const APOSTILAS = [
   "m": "PDPM Mulheres",
   "t": "PDPM Mulheres (Lei Maria da Penha e PDPM-II DF) — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 2066,
+  "kb": 2065,
   "url": "apostilas/pdpm-mulheres/PDPM_Mulheres_apostila.pdf",
   "local": true
  },
@@ -156,10 +156,10 @@ const APOSTILAS = [
   "m": "Direito Financeiro",
   "t": "Direito Financeiro — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 3102,
+  "kb": 3097,
   "url": "apostilas/direito-financeiro/Direito_Financeiro_apostila.pdf",
   "local": true
- }
+ },
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
 const APOSTILA_ALIAS = { 'auditoria tributaria df': 'Lei Distrital nº 4.717/2011 (reestrutura a Carreira de Auditoria Tributária do Distrito Federal)', 'redes': 'Redes de Computadores', 'direito constitucional': 'Constitucional', 'lingua portuguesa': 'Português', 'portugues': 'Português' };

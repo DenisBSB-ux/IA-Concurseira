@@ -296,7 +296,7 @@ def render(ap, pdf, md):
                     if s.get('artigos'): E.append(Paragraph('Análise artigo por artigo', st['h3']))
                     for a_ in s.get('artigos', []):
                         E.append(Paragraph(f'<b>{a_["rot"]} · {a_["sg"]}</b>', ParagraphStyle('ah', parent=st['txt'], textColor=AZ, spaceBefore=4)))
-                        for jj, l_ in enumerate(a_['linhas']): E.append(Paragraph(rich(re.sub(r'^Art\.\s*[\w\-º\.]+?\.?\s', '', l_) if jj == 0 else '•&nbsp; ' + l_.lstrip('• ')), ParagraphStyle('al', parent=st['txt'], leftIndent=0 if jj == 0 else 8)))
+                        for jj, l_ in enumerate(a_['linhas']): E.append(Paragraph(rich(re.sub(r'^Art\.\s*[\w\-º\.]+?\.?\s', '', l_)) if jj == 0 else '•&nbsp; ' + rich(l_.lstrip('• ')), ParagraphStyle('al', parent=st['txt'], leftIndent=0 if jj == 0 else 8)))
                         for q_ in a_['cobradas']:
                             pergunta = limpa_q(q_['enun']) + ((' ' + ' '.join(q_['alts'])) if q_['alts'] else '')
                             E += [caixa('Como já foi cobrado' + (' (questão inédita).' if q_['ined'] else f' — {q_["banca"]} / {q_["ano"]}.'), f'{pergunta[:900]} **Gabarito:** {q_["gab"]}. ' + (f'**Justificativa:** {q_["just"]}' if q_['just'] else ''), FUNDO), Spacer(1, 2)]
