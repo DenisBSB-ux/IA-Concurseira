@@ -25,30 +25,6 @@ const APOSTILAS = [
   "local": true
  },
  {
-  "m": "AFO",
-  "t": "Lei 4.320/1964",
-  "id": "1tfXzHtCPjM3j-Y6WNlLo6RKpO76WaKuu",
-  "kb": 1868,
-  "url": "apostilas/afo-lei-4-320-1964.pdf",
-  "local": true
- },
- {
-  "m": "AFO",
-  "t": "Lei de Responsabilidade Fiscal (LC 101/2000)",
-  "id": "1XF32kIJVshJHco5XgF8sXkCxv5qTvOdt",
-  "kb": 422,
-  "url": "apostilas/afo-lei-de-responsabilidade-fiscal-lc-101-2000.pdf",
-  "local": true
- },
- {
-  "m": "AFO",
-  "t": "Decreto Distrital 32.598/2010",
-  "id": "1akYf8--jVEc5N8jby6yqxThGdGIJ2kxP",
-  "kb": 389,
-  "url": "apostilas/afo-decreto-distrital-32-598-2010.pdf",
-  "local": true
- },
- {
   "m": "Lei Distrital nº 4.717/2011 (reestrutura a Carreira de Auditoria Tributária do Distrito Federal)",
   "t": "Lei 4.717/2011 — Auditoria Tributária do DF (apostila por capítulos)",
   "id": "",
@@ -176,6 +152,14 @@ const APOSTILAS = [
   "url": "apostilas/conhec-df/Conhecimentos_DF_apostila.pdf",
   "local": true
  },
+ {
+  "m": "Direito Financeiro",
+  "t": "Direito Financeiro — apostila por itens do edital + anexo",
+  "id": "",
+  "kb": 3102,
+  "url": "apostilas/direito-financeiro/Direito_Financeiro_apostila.pdf",
+  "local": true
+ }
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
 const APOSTILA_ALIAS = { 'auditoria tributaria df': 'Lei Distrital nº 4.717/2011 (reestrutura a Carreira de Auditoria Tributária do Distrito Federal)', 'redes': 'Redes de Computadores', 'direito constitucional': 'Constitucional', 'lingua portuguesa': 'Português', 'portugues': 'Português' };

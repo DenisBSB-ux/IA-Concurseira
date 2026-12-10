@@ -461,6 +461,9 @@ GERAL = {
     'rju': dict(mat='RJU LC840', nome='RJU LC 840/2011', slug='rju-lc840', arq='RJU_LC840_apostila', tcdf='RJU LC840',
                 pdfs=[('rju-lc840-rju-lc-840-capitulos-i-ii-e-iii', None), ('rju-lc840-rju-lc-840-capitulo-iv', None), ('rju-lc840-rju-lc-840-capitulos-v-a-ix', None), ('rju-lc840-comparativa-lc-840-lei-8-112', None)],
                 fonte='Lei Complementar distrital 840/2011 (Regime Jurídico dos Servidores do DF), texto consolidado (SINJ-DF), e Lei 8.112/1990 na comparação.'),
+    'fin': dict(mat='Direito Financeiro', nome='Direito Financeiro', slug='direito-financeiro', arq='Direito_Financeiro_apostila',
+                pdfs=[('afo-lei-4-320-1964', None), ('afo-lei-de-responsabilidade-fiscal-lc-101-2000', None), ('afo-decreto-distrital-32-598-2010', None)],
+                fonte='Constituição Federal (arts. 163 a 169), Lei 4.320/1964, Lei Complementar 101/2000 (LRF) e Decreto distrital 32.598/2010, texto consolidado.'),
     'lotcdf': dict(mat='Lei Orgânica do TCDF', nome='Lei Orgânica do TCDF', slug='lei-organica-tcdf', arq='Lei_Organica_TCDF_apostila', tcdf='Lei Orgânica do TCDF',
                    pdfs=[('lei-organica-do-tcdf-lei-organica-do-tcdf-lc-1-1994', None)], fonte='Lei Orgânica do TCDF (LC distrital 1/1994), texto consolidado (SINJ-DF).'),
     'ri': dict(mat='Reg. Interno', nome='Regimento Interno do TCDF', slug='regimento-interno-tcdf', arq='Regimento_Interno_TCDF_apostila', tcdf='Reg. Interno',
@@ -579,7 +582,7 @@ def faixas_txt(lg):       # texto das 3 faixas de pontuação
 def publicar(slug, arq, nome, titulo_botao, materia='D.Tributário'):
     pdf = f'apostilas/{slug}/{arq}.pdf'; kb = round(os.path.getsize(os.path.join(RAIZ, pdf)) / 1024)
     ap = os.path.join(RAIZ, 'js', 'apostilas-dados.js'); a = open(ap, encoding='utf-8').read()
-    for velho in ANTIGOS: a = re.sub(r' \{\s*"m": "%s",\s*"t": "[^"]*",\s*"id": "[^"]*",\s*"kb": \d+,\s*"url": "%s",\s*"local": true\s*\},?\n' % (re.escape(materia), re.escape(velho)), '', a)
+    for velho in ANTIGOS: a = re.sub(r' \{\s*"m": "[^"]*",\s*"t": "[^"]*",\s*"id": "[^"]*",\s*"kb": \d+,\s*"url": "%s",\s*"local": true\s*\},?\n' % re.escape(velho), '', a)      # qualquer matéria (ex.: botões antigos de "AFO")
     reg = {"m": materia, "t": titulo_botao, "id": "", "kb": kb, "url": pdf, "local": True}
     bloco = ' ' + json.dumps(reg, ensure_ascii=False, indent=1).replace('\n', '\n ')
     if pdf in a: a = re.sub(r' \{\s*"m": "%s",\s*"t": "[^"]*",\s*"id": "",\s*"kb": \d+,\s*"url": "%s",\s*"local": true\s*\},?\n' % (re.escape(materia), re.escape(pdf)), lambda _m: bloco + ',\n', a, count=1)
