@@ -3358,3 +3358,9 @@ body:not(.theme-light) .busca-geral-li:hover, body:not(.theme-light) .busca-gera
 .pdfa[data-f="er"] .pdfa-top,.pdfa[data-f="er"] .pdfa-hl{ pointer-events:auto; } .pdfa[data-f="er"] [data-id]{ cursor:pointer; outline:1px dashed #c62828; }
 .pdfa-sv{ position:absolute; inset:0; width:100%; height:100%; pointer-events:none; overflow:visible; } .pdfa[data-f="er"] .pdfa-sv polyline{ pointer-events:stroke; cursor:pointer; }
 .pdfa-tx{ position:absolute; white-space:pre-wrap; line-height:1.15; font-family:Helvetica,Arial,sans-serif; pointer-events:auto; } .pdfa-tx-ed{ outline:1px dashed #1d3f6e; min-width:30px; background:rgba(255,255,255,.7); }
+/* tela "Entrando na sua conta…": barra de progresso que avança até ~90% enquanto a nuvem vincula a conta */
+.entrando-conta{ padding:60px 24px; text-align:center; font-family:var(--font-mono); font-size:13px; color:#7f8fa8; }
+.entrando-conta-txt{ margin-bottom:14px; }
+.entrando-conta-barra{ width:min(320px,80%); height:8px; margin:0 auto; border-radius:6px; background:rgba(127,143,168,.28); overflow:hidden; }
+.entrando-conta-barra span{ display:block; height:100%; width:0; border-radius:6px; background:#4f8fd6; animation:entrandoContaAvanca 9s cubic-bezier(.1,.6,.2,1) forwards; }
+@keyframes entrandoContaAvanca{ from{ width:4%; } to{ width:92%; } }

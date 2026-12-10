@@ -1,0 +1,1209 @@
+{
+ "1.1": {
+  "resumo": "O **direito financeiro** tem por objeto a **atividade financeira do Estado**: obter recursos (receitas), geri-los e aplicá-los (despesas) nas necessidades coletivas, incluindo o **crédito público**. Não se limita ao orçamento. O **Direito Tributário** cuida da instituição do tributo, enquanto o Direito Financeiro trata do orçamento e da destinação das receitas. A Lei 4.320/64 estatui **normas gerais de direito financeiro** para elaboração e controle de orçamentos e balanços de União, Estados, Municípios e DF. A CF (arts. 24, 163 e 165) é a base: a competência para legislar sobre direito financeiro e orçamento é **concorrente**, e a **lei complementar** disciplina finanças públicas. A receita divide-se em **correntes** e **de capital** (art. 11 da Lei 4.320).",
+  "tabelas": [
+   {
+    "titulo": "Direito Financeiro x Direito Tributário",
+    "cab": [
+     "Aspecto",
+     "Direito Financeiro",
+     "Direito Tributário"
+    ],
+    "linhas": [
+     [
+      "Objeto",
+      "Atividade financeira: receitas, despesas e créditos públicos",
+      "Instituição e cobrança do tributo"
+     ],
+     [
+      "Foco",
+      "Orçamento público e destinação das receitas",
+      "Tributo"
+     ],
+     [
+      "Competência legislativa (art. 24 CF)",
+      "Concorrente (inciso I)",
+      "Concorrente (inciso I)"
+     ]
+    ]
+   },
+   {
+    "titulo": "Categorias econômicas da receita (art. 11, Lei 4.320)",
+    "cab": [
+     "Categoria",
+     "Exemplos/características"
+    ],
+    "linhas": [
+     [
+      "Receitas Correntes",
+      "Tributária, de contribuições, patrimonial, agropecuária, industrial, de serviços e outras; transferências destinadas a despesas correntes"
+     ],
+     [
+      "Receitas de Capital",
+      "Constituição de dívidas; conversão em espécie de bens e direitos; transferências destinadas a despesas de capital; superavit do Orçamento Corrente"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O direito financeiro tem por objeto a atividade financeira do Estado, não só o orçamento.",
+   "A atividade financeira abrange receitas, despesas e créditos públicos.",
+   "O Direito Tributário trata do tributo; o Direito Financeiro, do orçamento e da destinação das receitas.",
+   "A competência para legislar sobre direito financeiro e orçamento é concorrente (art. 24, I e II, CF), e não privativa da União.",
+   "A Lei 4.320/64 estatui normas gerais de direito financeiro para União, Estados, Municípios e DF.",
+   "A gestão financeira se desenvolve em orçamento, tesouraria, crédito público e contabilidade.",
+   "A constitucionalização marcou a passagem do Estado patrimonial ao Estado fiscal, com orçamento político e jurídico ligado a direitos fundamentais.",
+   "Receitas classificam-se em correntes e de capital; o superavit do Orçamento Corrente é receita de capital, mas não item de receita orçamentária (art. 11, §3º)."
+  ]
+ },
+ "1.2": {
+  "resumo": "A CF/88 estrutura o direito financeiro: o art. 163 reserva à **lei complementar** a disciplina de finanças públicas, dívida pública, garantias, emissão e resgate de títulos, fiscalização financeira, câmbio e **sustentabilidade da dívida** (EC 109/2021). O art. 24 prevê competência **concorrente** da União, Estados e DF sobre direito financeiro e orçamento; à União cabem **normas gerais**, sem excluir a competência suplementar dos Estados. O art. 164 atribui a emissão de moeda exclusivamente ao **banco central**, vedando-lhe empréstimos ao Tesouro Nacional e a órgão que não seja instituição financeira. O art. 165 traz PPA, LDO e LOA, de iniciativa do Executivo, e o art. 167 traz as vedações orçamentárias. O art. 169 submete a despesa com pessoal a limites de lei complementar.",
+  "tabelas": [
+   {
+    "titulo": "Dispositivos constitucionais centrais",
+    "cab": [
+     "Artigo",
+     "Conteúdo"
+    ],
+    "linhas": [
+     [
+      "Art. 24",
+      "Competência concorrente: direito financeiro e orçamento; União limita-se a normas gerais"
+     ],
+     [
+      "Art. 163",
+      "Lei complementar: finanças públicas, dívida, garantias, títulos, fiscalização, câmbio, sustentabilidade da dívida"
+     ],
+     [
+      "Art. 164",
+      "Emissão de moeda pelo banco central; vedação de empréstimos ao Tesouro; disponibilidades de caixa"
+     ],
+     [
+      "Art. 165",
+      "PPA, LDO e LOA por leis de iniciativa do Executivo"
+     ],
+     [
+      "Art. 167",
+      "Vedações orçamentárias (ex.: despesas que excedam créditos, créditos ilimitados)"
+     ],
+     [
+      "Art. 169",
+      "Despesa com pessoal limitada por lei complementar"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Finanças públicas são tratadas por lei complementar, e não por lei ordinária ou medida provisória.",
+   "Lei complementar dispõe sobre dívida pública, garantias e emissão e resgate de títulos (art. 163).",
+   "A competência sobre direito financeiro é concorrente; à União cabem normas gerais (art. 24, §1º).",
+   "A competência da União para normas gerais não exclui a competência suplementar dos Estados (art. 24, §2º).",
+   "O Banco Central não pode conceder, direta ou indiretamente, empréstimos ao Tesouro Nacional nem a órgão ou entidade que não seja instituição financeira (art. 164, §1º).",
+   "A sustentabilidade da dívida tem status constitucional (art. 163, VIII) e a LDO deve estar em consonância com trajetória sustentável da dívida (art. 165, §2º).",
+   "As disponibilidades de caixa da União ficam no banco central; as dos demais entes, em instituições financeiras oficiais, salvo casos previstos em lei (art. 164, §3º).",
+   "Despesa com pessoal ativo, inativo e pensionistas não pode exceder os limites de lei complementar (art. 169)."
+  ]
+ },
+ "1.2.1": {
+  "resumo": "A competência para legislar sobre **direito financeiro** e **orçamento** é **concorrente** da União, dos Estados e do DF (art. 24, I e II, CF). No âmbito concorrente, a União se limita a estabelecer **normas gerais** (§1º), o que não exclui a competência **suplementar** dos Estados (§2º). Os Municípios, por sua vez, **suplementam** a legislação federal e estadual no que couber (art. 30, II). As matérias de finanças públicas, dívida pública, garantias e fiscalização financeira são reservadas à **lei complementar** (art. 163). Assim, lei municipal não pode redefinir normas gerais de finanças da União.",
+  "tabelas": [
+   {
+    "titulo": "Competência legislativa em direito financeiro e orçamento",
+    "cab": [
+     "Ente",
+     "Papel",
+     "Fundamento"
+    ],
+    "linhas": [
+     [
+      "União",
+      "Estabelece normas gerais",
+      "Art. 24, I, II e §1º, CF"
+     ],
+     [
+      "Estados e DF",
+      "Competência concorrente e suplementar",
+      "Art. 24, I, II e §2º, CF"
+     ],
+     [
+      "Municípios",
+      "Suplementam a legislação federal e estadual no que couber",
+      "Art. 30, II, CF"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Direito financeiro e orçamento são de competência concorrente da União, dos Estados e do DF (art. 24, I e II).",
+   "A competência da União limita-se a normas gerais (art. 24, §1º).",
+   "A competência da União para normas gerais não exclui a competência suplementar dos Estados (art. 24, §2º).",
+   "A competência concorrente não é privativa nem exclusiva da União.",
+   "O Município suplementa a legislação federal e estadual no que couber (art. 30, II).",
+   "Lei complementar dispõe sobre finanças públicas e sobre dívida pública externa e interna, incluída a de autarquias, fundações e demais entidades controladas (art. 163, I e II).",
+   "Lei complementar dispõe também sobre concessão de garantias pelas entidades públicas (art. 163, III).",
+   "Lei municipal não pode redefinir normas gerais da União sobre finanças públicas."
+  ]
+ },
+ "2.1": {
+  "resumo": "A Lei 4.320 (art. 12) classifica a **despesa** em categorias econômicas. **Despesas de custeio** são as dotações para manutenção de serviços já criados, inclusive obras de conservação e adaptação de imóveis. **Transferências correntes** são as despesas sem contraprestação direta em bens ou serviços, como contribuições e subvenções. **Investimentos** são o planejamento e a execução de obras, a aquisição de imóveis necessários a elas, a aquisição de equipamentos e material permanente e programas especiais de trabalho. Na classificação funcional, a **função** é o maior nível de agregação e a **subfunção** é uma partição dela. A subfunção pode combinar-se com função diversa da de origem (**matricialidade**). A estrutura programática gira em torno de **programas**, que se desdobram em **ações**: projetos, atividades e operações especiais. Pelo art. 11, o recurso de convênio é receita corrente quando destinado a despesa corrente.",
+  "tabelas": [
+   {
+    "titulo": "Subvenções (art. 12, § 3º, Lei 4.320)",
+    "cab": [
+     "Espécie",
+     "Destinatário"
+    ],
+    "linhas": [
+     [
+      "Subvenção social",
+      "Instituições públicas ou privadas de caráter assistencial ou cultural, sem finalidade lucrativa"
+     ],
+     [
+      "Subvenção econômica",
+      "Empresas públicas ou privadas de caráter industrial, comercial, agrícola ou pastoril"
+     ]
+    ]
+   },
+   {
+    "titulo": "Ações do programa",
+    "cab": [
+     "Ação",
+     "Característica"
+    ],
+    "linhas": [
+     [
+      "Projeto",
+      "Operações limitadas no tempo, que geram produto que expande ou aperfeiçoa a ação de governo"
+     ],
+     [
+      "Atividade",
+      "Caráter contínuo e permanente"
+     ],
+     [
+      "Operação especial",
+      "Despesas que não geram produto nem contraprestação direta, como amortização da dívida e transferências"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Despesa de custeio é a dotação para manutenção de serviços anteriormente criados; serviço de limpeza é despesa de custeio, ou seja, corrente.",
+   "Transferências correntes são despesas sem contraprestação direta em bens ou serviços, inclusive contribuições e subvenções.",
+   "Subvenções sociais vão a entidades assistenciais ou culturais sem fins lucrativos; subvenções econômicas vão a empresas de caráter industrial, comercial, agrícola ou pastoril.",
+   "Cadeiras são material permanente: despesa de capital (investimento), mesmo na reposição.",
+   "Imóvel pronto, já em utilização, é inversão financeira (despesa de capital); imóvel para obra é investimento.",
+   "Recurso de convênio destinado a despesa corrente é transferência corrente, logo receita corrente.",
+   "A função é o maior nível de agregação da despesa, e a subfunção é uma partição dela. A subfunção pode combinar-se com função diversa da de origem (matricialidade).",
+   "A atividade é contínua e permanente, o projeto tem duração limitada, e a operação especial não gera produto nem contraprestação direta."
+  ]
+ },
+ "2.2": {
+  "resumo": "Pelo art. 100 da CF, os pagamentos devidos pelas Fazendas Públicas em virtude de sentença judiciária fazem-se **exclusivamente na ordem cronológica de apresentação dos precatórios**. É proibida a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos adicionais abertos para esse fim. Os débitos de natureza alimentícia têm preferência sobre os demais. Entre eles, os de titulares com 60 anos, portadores de doença grave ou pessoas com deficiência têm preferência até o limite fixado em lei. Os precatórios apresentados até **1º de julho** têm inclusão obrigatória no orçamento e são pagos até o final do exercício seguinte, com atualização monetária. Os débitos de **pequeno valor** são pagos sem precatório. Enquanto os entes não editarem lei própria, o art. 87 do ADCT fixa 40 salários-mínimos (Estados e DF) e 30 (Municípios). A cessão de precatório independe de anuência do devedor e só produz efeitos após comunicação ao tribunal de origem e ao ente devedor. Os atos do presidente do tribunal sobre processamento e pagamento têm natureza administrativa.",
+  "tabelas": [
+   {
+    "titulo": "Pequeno valor até lei própria do ente (art. 87 ADCT)",
+    "cab": [
+     "Devedor",
+     "Valor igual ou inferior a"
+    ],
+    "linhas": [
+     [
+      "Fazenda dos Estados e do Distrito Federal",
+      "40 salários-mínimos"
+     ],
+     [
+      "Fazenda dos Municípios",
+      "30 salários-mínimos"
+     ]
+    ]
+   },
+   {
+    "titulo": "Juros de mora no precatório",
+    "cab": [
+     "Período",
+     "Juros de mora"
+    ],
+    "linhas": [
+     [
+      "Entre a data dos cálculos e a expedição do precatório",
+      "Incidem"
+     ],
+     [
+      "Entre a expedição e o pagamento, no prazo constitucional",
+      "Não incidem"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Os pagamentos por sentença judiciária seguem a ordem cronológica de apresentação dos precatórios.",
+   "É proibida a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos adicionais abertos para pagamento de precatórios.",
+   "Os débitos alimentícios são pagos com preferência sobre os demais, e os de titulares idosos (60 anos), com doença grave ou com deficiência têm preferência até o limite previsto em lei.",
+   "É obrigatória a inclusão no orçamento de verba para precatórios apresentados até 1º de julho, pagos até o final do exercício seguinte com atualização monetária.",
+   "Se o valor da execução ultrapassar o limite de pequeno valor, o pagamento é sempre por precatório. O exequente pode renunciar ao excedente para receber sem precatório.",
+   "A cessão de precatório independe de anuência do devedor e só produz efeitos após comunicação, por petição, ao tribunal de origem e à entidade devedora.",
+   "Os atos do presidente do tribunal sobre processamento e pagamento de precatório têm natureza administrativa, não jurisdicional.",
+   "Precatórios não pagos no orçamento em que foram incluídos integram a dívida consolidada, para fins de limites."
+  ]
+ },
+ "3.1": {
+  "resumo": "**Receita pública** é o ingresso definitivo que aumenta as disponibilidades do tesouro, diferente do crédito público, que gera obrigação. Todo recurso que entra nos cofres é **ingresso**. A receita orçamentária é espécie de ingresso, e os ingressos extraorçamentários são entradas provisórias. Pelo art. 11 da Lei 4.320, a receita classifica-se em **correntes** e **de capital**. O art. 9º define **tributo** como receita derivada instituída pelas entidades de direito público. Quanto aos estágios, o **lançamento** incide sobre impostos diretos e rendas com vencimento determinado (art. 52), então nem todas as modalidades passam pelos quatro estágios. No lançamento por homologação (art. 150 do CTN), o contribuinte antecipa o pagamento e o Fisco depois confere. O **recolhimento** é o último estágio. Segue a **unidade de tesouraria** (art. 56), vedada a fragmentação para criação de caixas especiais, e no âmbito da União vai à conta do Tesouro Nacional (art. 2º do Decreto 93.872).",
+  "tabelas": [
+   {
+    "titulo": "Categorias econômicas da receita (art. 11, Lei 4.320)",
+    "cab": [
+     "Categoria",
+     "Exemplos e características"
+    ],
+    "linhas": [
+     [
+      "Receitas Correntes",
+      "Tributária, de contribuições, patrimonial, agropecuária, industrial, de serviços e outras; recursos de outras pessoas de direito público ou privado destinados a despesas correntes"
+     ],
+     [
+      "Receitas de Capital",
+      "Constituição de dívidas; conversão em espécie de bens e direitos; recursos de outras pessoas destinados a despesas de capital; superavit do Orçamento Corrente (que não constitui item de receita orçamentária, § 3º)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Receita pública é o ingresso definitivo que aumenta as disponibilidades do tesouro; crédito público gera obrigação.",
+   "Ingresso é todo recurso que entra nos cofres; receita orçamentária é espécie, e os ingressos extraorçamentários são entradas provisórias.",
+   "Tributo é a receita derivada instituída pelas entidades de direito público: impostos, taxas e contribuições.",
+   "O recolhimento é o último estágio da receita: os valores arrecadados vão ao Tesouro, em unidade de tesouraria, vedada a criação de caixas especiais.",
+   "São objeto de lançamento os impostos diretos e quaisquer outras rendas com vencimento determinado em lei, regulamento ou contrato.",
+   "No lançamento por homologação, o contribuinte antecipa o pagamento sem prévio exame da autoridade, que depois o homologa. O pagamento extingue o crédito sob condição resolutória.",
+   "Receita da União é todo ingresso, originário ou derivado, orçamentário ou extraorçamentário, e a apuração e classificação da receita arrecadada cabe ao Ministério da Fazenda.",
+   "A GRU é o documento de arrecadação de receitas da União, usado em recolhimentos espontâneos e em devoluções ao erário."
+  ]
+ },
+ "3.2": {
+  "resumo": "A receita se classifica em categorias econômicas: **Receitas Correntes** (tributária, de contribuições, patrimonial, agropecuária, industrial, de serviços e outras) e **Receitas de Capital** (constituição de dívidas, conversão em espécie de bens e direitos e superavit do Orçamento Corrente). Transferências recebidas de outras pessoas de direito público ou privado são classificadas pelo **destino**: se financiam despesa corrente, são correntes; se financiam despesa de capital, são de capital. O superavit do Orçamento Corrente é apurado na demonstração do Anexo nº 1 e não constitui item de receita orçamentária. Pertencem ao exercício financeiro as receitas nele **arrecadadas**, de modo que tributo lançado num ano e pago no seguinte entra no orçamento do seguinte. O **lançamento** é ato da repartição competente, que verifica a procedência do crédito fiscal e o devedor e inscreve o débito. Objeto de lançamento são os impostos diretos e outras rendas com vencimento determinado em lei, regulamento ou contrato. O **recolhimento** de todas as receitas observa a unidade de tesouraria, vedada a fragmentação para criação de caixas especiais.",
+  "tabelas": [
+   {
+    "titulo": "Receitas correntes x receitas de capital",
+    "cab": [
+     "Aspecto",
+     "Receitas Correntes",
+     "Receitas de Capital"
+    ],
+    "linhas": [
+     [
+      "Exemplos de origem",
+      "Tributária, contribuições, patrimonial, agropecuária, industrial, serviços e outras",
+      "Constituição de dívidas; conversão em espécie de bens e direitos (alienação de bens, amortização de empréstimos concedidos)"
+     ],
+     [
+      "Transferências de outros entes",
+      "Quando destinadas a despesas correntes",
+      "Quando destinadas a despesas de capital"
+     ],
+     [
+      "Critério decisivo na transferência",
+      "Destino da despesa a financiar",
+      "Destino da despesa a financiar"
+     ],
+     [
+      "Superavit do Orçamento Corrente",
+      "Não é item de receita orçamentária (Anexo nº 1)",
+      "Art. 11, § 2º, o inclui entre as receitas de capital, mas o § 3º afasta como item de receita orçamentária"
+     ]
+    ]
+   },
+   {
+    "titulo": "Lançamento x recolhimento",
+    "cab": [
+     "Conceito",
+     "Conteúdo"
+    ],
+    "linhas": [
+     [
+      "Lançamento",
+      "Ato da repartição competente que verifica o crédito fiscal e o devedor e inscreve o débito; vale para impostos diretos e rendas com vencimento determinado"
+     ],
+     [
+      "Recolhimento",
+      "Repasse das receitas ao Tesouro, em observância à unidade de tesouraria"
+     ],
+     [
+      "Arrecadação",
+      "Recebimento dos valores pagos pelos contribuintes (entrega ao banco)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A receita do exercício é a arrecadada nele; tributo lançado num ano e pago no seguinte entra no orçamento do seguinte.",
+   "Alienação de bens e amortização de empréstimos concedidos são receitas de capital; a dívida ativa tributária é receita corrente.",
+   "O lançamento é ato da repartição competente, que verifica o crédito e o devedor e inscreve o débito.",
+   "Recolhimento é o repasse ao Tesouro; arrecadação é o recebimento dos contribuintes.",
+   "O lançamento não vale para todas as espécies de receita: doações e outras entram direto na arrecadação.",
+   "Rendas de aplicações financeiras são receita patrimonial, logo corrente.",
+   "A transferência recebida de outro ente é classificada pelo destino: despesa de capital gera receita de capital.",
+   "O superavit do orçamento corrente não é item de receita orçamentária; é apurado na demonstração do Anexo 1.",
+   "A presunção de certeza e liquidez da dívida ativa é relativa e cede a prova inequívoca."
+  ]
+ },
+ "4.1": {
+  "resumo": "A CF, art. 165, prevê leis de iniciativa do Poder Executivo para o **plano plurianual**, as diretrizes orçamentárias e os orçamentos anuais. O PPA estabelece, de forma regionalizada, diretrizes, **objetivos e metas** para despesas de capital e outras delas decorrentes e para programas de duração continuada. O **orçamento-programa** vincula recursos a objetivos e metas, liga-os a programas e ações e permite avaliar eficiência e efetividade; o orçamento tradicional apenas aloca por objeto de gasto (o que o governo compra). O orçamento brasileiro é do tipo misto: o Executivo elabora e o Legislativo altera e aprova, e a participação popular, incentivada pela LRF, não afasta a competência do Legislativo. A Lei do Orçamento deve evidenciar a política econômico-financeira e o programa de trabalho do Governo, obedecidos os princípios de unidade, universalidade e anualidade. A CF veda o início de programas ou projetos não incluídos na LOA e a abertura de crédito suplementar ou especial sem prévia autorização legislativa e sem indicação dos recursos.",
+  "tabelas": [
+   {
+    "titulo": "Orçamento tradicional x orçamento-programa",
+    "cab": [
+     "Aspecto",
+     "Tradicional",
+     "Programa"
+    ],
+    "linhas": [
+     [
+      "Foco",
+      "O que o governo compra (objeto de gasto)",
+      "Resultados, objetivos e metas"
+     ],
+     [
+      "Recursos",
+      "Alocados por objeto de gasto",
+      "Vinculados a objetivos e metas, programas e ações"
+     ],
+     [
+      "Avaliação",
+      "Sem elo com o planejamento",
+      "Permite avaliar eficiência e efetividade"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Vincular recursos a objetivos e metas é traço do orçamento-programa; o tradicional só aloca por objeto de gasto.",
+   "Focar o que o governo compra é traço do orçamento tradicional.",
+   "O orçamento participativo abre à sociedade o debate sobre a aplicação dos recursos, e a LRF incentiva a participação popular na elaboração.",
+   "O orçamento participativo não afasta a competência do Legislativo de apreciar e votar a peça orçamentária.",
+   "O orçamento brasileiro é do tipo misto: o Executivo elabora e o Legislativo altera e aprova.",
+   "O que distingue o orçamento-programa é o elo com o planejamento; a expressão monetária está em qualquer orçamento.",
+   "A mudança do PPA se faz por lei; a LOA não abre investimento plurianual fora do PPA, salvo lei que autorize a inclusão.",
+   "Só os créditos suplementares e especiais exigem indicação dos recursos; o extraordinário dispensa."
+  ]
+ },
+ "4.2": {
+  "resumo": "O orçamento moderno é instrumento de **planejamento, gestão e controle**, e não apenas de contenção de gastos; seu conceito evolui historicamente. Embora seja lei formal, não institui nem majora tributo, o que exige lei específica. A CF, art. 166, § 3º, só admite **emendas** ao projeto da LOA compatíveis com o PPA e a LDO e que indiquem recursos provenientes de **anulação de despesa**, excluídas dotações para pessoal e encargos, serviço da dívida e transferências tributárias constitucionais, ou relacionadas a correção de erros ou omissões. O art. 167, IV, consagra a **não afetação**: veda vincular receita de impostos a órgão, fundo ou despesa, com exceções expressas como saúde, ensino e administração tributária. A LOA aceita autorização de créditos suplementares e de operações de crédito (inclusive ARO), mas não de créditos especiais; matéria estranha, como reestruturação de carreira, viola a **exclusividade**. A transparência exige ampla divulgação dos planos, orçamentos e LDO.",
+  "tabelas": [
+   {
+    "titulo": "Não afetação de receitas",
+    "cab": [
+     "Receita",
+     "Vinculação a órgão, fundo ou despesa"
+    ],
+    "linhas": [
+     [
+      "Impostos",
+      "Vedada, salvo exceções expressas (repartição, saúde, ensino, administração tributária, garantias a ARO)"
+     ],
+     [
+      "Taxas e contribuições com destinação específica",
+      "Não alcançadas pela vedação"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O orçamento é instrumento de planejamento, gestão e controle; a execução orçamentária se submete a controle.",
+   "O orçamento é lei formal, mas não institui nem majora tributo: isso exige lei específica.",
+   "Sem proposta no prazo da LDO, o Executivo consolida os valores da LOA vigente, ajustados pelos limites.",
+   "Emendas ao projeto da LOA devem ser compatíveis com o PPA e a LDO e indicar recursos de anulação de despesa.",
+   "A não afetação veda vincular receita de impostos, com exceções expressas, como saúde e ensino.",
+   "Taxas e contribuições com destinação específica não são alcançadas pela não afetação.",
+   "A LOA aceita autorização de créditos suplementares e de operações de crédito, mas não de créditos especiais.",
+   "Dispor sobre reestruturação de carreira na LOA é matéria estranha à receita e à despesa e viola a exclusividade."
+  ]
+ },
+ "4.3": {
+  "resumo": "A CF criou o **plano plurianual (PPA)**, a **lei de diretrizes orçamentárias (LDO)** e a **lei orçamentária anual (LOA)** como modelo de planejamento e orçamento (art. 165). O PPA estabelece, de forma regionalizada, diretrizes, objetivos e metas para despesas de capital e outras delas decorrentes e para os programas de duração continuada. A LDO compreende metas e prioridades, fixa diretrizes de política fiscal e metas, orienta a elaboração da LOA, dispõe sobre alterações na legislação tributária e estabelece a política das agências financeiras oficiais de fomento. Exercício financeiro, vigência, prazos, elaboração e organização do PPA, da LDO e da LOA são matéria de **lei complementar**, assim como as normas de gestão financeira e patrimonial da administração direta e indireta. A LOA registra receitas e despesas pelos totais, em valor bruto, vedadas deduções (art. 6º da Lei 4.320). O relatório resumido da execução orçamentária é publicado pelo **Poder Executivo** até trinta dias após cada bimestre, e os planos e programas nacionais, regionais e setoriais são elaborados em consonância com o PPA e apreciados pelo Congresso Nacional.",
+  "tabelas": [
+   {
+    "titulo": "PPA x LDO x LOA",
+    "cab": [
+     "Lei",
+     "Conteúdo essencial",
+     "Fundamento"
+    ],
+    "linhas": [
+     [
+      "Plano plurianual",
+      "Diretrizes, objetivos e metas, de forma regionalizada, para despesas de capital e outras delas decorrentes e programas de duração continuada",
+      "CF, art. 165, § 1º"
+     ],
+     [
+      "Lei de diretrizes orçamentárias",
+      "Metas e prioridades, diretrizes de política fiscal e metas, orientação da LOA, alterações na legislação tributária e política das agências oficiais de fomento",
+      "CF, art. 165, § 2º"
+     ],
+     [
+      "Lei orçamentária anual",
+      "Orçamento fiscal dos Poderes, fundos, órgãos e entidades da administração direta e indireta; receitas e despesas pelos totais",
+      "CF, art. 165, § 5º, e Lei 4.320, art. 6º"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "PPA, LDO e LOA são os produtos do processo de planejamento e orçamento criados pela CF.",
+   "Exercício financeiro, vigência, prazos, elaboração e organização de PPA, LDO e LOA são matéria de lei complementar, e não de lei ordinária nem de decreto.",
+   "As normas de gestão financeira e patrimonial da administração direta e indireta cabem à lei complementar.",
+   "A LOA registra receitas e despesas pelo valor total e bruto, vedadas deduções.",
+   "O relatório resumido da execução orçamentária é publicado exclusivamente pelo Poder Executivo, até trinta dias após cada bimestre.",
+   "A compatibilidade dos planos regionais com o PPA é apreciada pelo Congresso Nacional.",
+   "Os limites do Judiciário e do MP e os parâmetros de remuneração do Legislativo constam da LDO, e não do PPA.",
+   "O PPA estabelece diretrizes, objetivos e metas de forma regionalizada."
+  ]
+ },
+ "4.3.1": {
+  "resumo": "PPA, LDO e LOA são leis de **iniciativa** do **Poder Executivo** (art. 165). O Legislativo apenas aprecia e vota os projetos: as duas Casas do Congresso os apreciam na forma do regimento comum, e uma Comissão mista permanente examina e emite parecer (art. 166). As emendas ao projeto da LOA são apresentadas na Comissão mista e só podem ser aprovadas se forem compatíveis com o PPA e a LDO e indicarem os recursos necessários, admitidos apenas os provenientes de anulação de despesa (com exceções), ou se se relacionarem à correção de erros ou omissões. O PPA abrange despesas de capital e as correntes delas decorrentes, além dos programas de duração continuada. Em caso de receita insuficiente para as metas de resultado primário ou nominal, aplica-se a **limitação de empenho** e movimentação financeira (LC 101, art. 9º). A LC 101 considera despesa obrigatória de caráter continuado a derivada de lei, medida provisória ou ato administrativo normativo, por período superior a dois exercícios (art. 17).",
+  "tabelas": [],
+  "checklist": [
+   "A iniciativa de PPA, LDO e LOA é privativa do Poder Executivo, e não do Legislativo.",
+   "O Legislativo apenas aprecia e vota os projetos orçamentários.",
+   "O PPA fixa, de forma regionalizada, diretrizes, objetivos e metas para despesas de capital e as correntes delas decorrentes e para programas de duração continuada.",
+   "A emenda ao projeto da LOA deve ser compatível com o PPA e com a LDO e indicar os recursos necessários.",
+   "Despesa obrigatória de caráter continuado é a despesa corrente que dura período superior a dois exercícios.",
+   "Se a receita não comportar as metas de resultado primário ou nominal, os Poderes e o MP promovem limitação de empenho e movimentação financeira.",
+   "Pela universalidade, o orçamento compreende todas as receitas e despesas.",
+   "O princípio da exclusividade admite exceções, como a autorização na LOA para abertura de créditos suplementares e contratação de operações de crédito."
+  ]
+ },
+ "4.4": {
+  "resumo": "A **Lei 4.320/1964** estatui **normas gerais de direito financeiro** para elaboração e controle dos **orçamentos e balanços** da União, dos Estados, dos Municípios e do Distrito Federal (art. 1º). Foi recepcionada como lei complementar. A Lei do Orçamento evidencia a política econômico-financeira e o programa de trabalho do Governo, com observância dos princípios de unidade, universalidade e anualidade (art. 2º). Os **créditos adicionais** são suplementares (reforço de dotação), especiais (despesa sem dotação específica) e extraordinários (despesas urgentes e imprevistas, em caso de guerra, comoção intestina ou calamidade pública) (art. 41). A CF veda a abertura de crédito suplementar ou especial sem prévia autorização legislativa e sem indicação dos recursos correspondentes (art. 167, V). Os pagamentos por sentença judiciária seguem a ordem de apresentação dos precatórios, sendo proibida a designação de casos ou pessoas nas dotações (art. 67).",
+  "tabelas": [
+   {
+    "titulo": "Créditos adicionais (art. 41)",
+    "cab": [
+     "Espécie",
+     "Destinação"
+    ],
+    "linhas": [
+     [
+      "Suplementar",
+      "Reforço de dotação orçamentária já existente"
+     ],
+     [
+      "Especial",
+      "Despesa para a qual não haja dotação orçamentária específica"
+     ],
+     [
+      "Extraordinário",
+      "Despesa urgente e imprevista, em caso de guerra, comoção intestina ou calamidade pública"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A Lei 4.320/1964 estatui normas gerais de direito financeiro para elaboração e controle de orçamentos e balanços, e não a LRF.",
+   "A Lei 4.320/1964 alcança União, Estados, Municípios e Distrito Federal.",
+   "A Lei 4.320/1964 foi recepcionada como lei complementar.",
+   "Crédito suplementar reforça dotação existente; crédito especial atende despesa sem dotação específica.",
+   "Crédito extraordinário atende despesa urgente e imprevisível, como guerra, comoção intestina ou calamidade pública.",
+   "Só os créditos especiais e extraordinários podem ser reabertos no exercício seguinte; os suplementares não.",
+   "A CF veda a abertura de crédito suplementar ou especial sem prévia autorização legislativa e sem indicação dos recursos.",
+   "A Lei do Orçamento observa os princípios de unidade, universalidade e anualidade."
+  ]
+ },
+ "4.5": {
+  "resumo": "O **orçamento** é lei de iniciativa do Poder Executivo (CF, art. 165): PPA, **LDO** e LOA não são instituídos por decreto. Expressa, para um período determinado (o **exercício financeiro**, que coincide com o ano civil, Lei 4.320, art. 34), a programação de receitas e despesas. A LDO orienta a elaboração da LOA e traz o **Anexo de Metas Fiscais**, com **metas anuais** para o exercício e os dois seguintes (LC 101, art. 4º, §1º). Por determinação da LRF, a LDO também dispõe sobre equilíbrio entre receitas e despesas, limitação de empenho, controle de custos e avaliação de resultados. A LOA traz, em anexo, o demonstrativo de **compatibilidade** com o Anexo de Metas Fiscais (art. 5º, I). Se a receita não comportar as metas de resultado primário ou nominal, Poderes e MP limitam empenho por ato próprio em trinta dias (art. 9º). O Executivo publica o relatório resumido da **execução orçamentária** até trinta dias após cada bimestre (CF, art. 165, §3º).",
+  "tabelas": [
+   {
+    "titulo": "Instrumentos de planejamento e orçamento (CF, art. 165)",
+    "cab": [
+     "Instrumento",
+     "Conteúdo/função",
+     "Iniciativa"
+    ],
+    "linhas": [
+     [
+      "Plano plurianual",
+      "Diretrizes, objetivos e metas para despesas de capital e programas de duração continuada",
+      "Poder Executivo"
+     ],
+     [
+      "Lei de diretrizes orçamentárias",
+      "Metas e prioridades, diretrizes de política fiscal, orienta a LOA, dispõe sobre alterações na legislação tributária",
+      "Poder Executivo"
+     ],
+     [
+      "Lei orçamentária anual",
+      "Orçamento fiscal e demais orçamentos; compatível com PPA e LDO",
+      "Poder Executivo"
+     ]
+    ]
+   },
+   {
+    "titulo": "Limitação de empenho (LC 101, art. 9º)",
+    "cab": [
+     "Aspecto",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Gatilho",
+      "Ao final de bimestre, receita pode não comportar as metas de resultado primário ou nominal do Anexo de Metas Fiscais"
+     ],
+     [
+      "Quem promove",
+      "Os Poderes e o Ministério Público, por ato próprio"
+     ],
+     [
+      "Prazo",
+      "Trinta dias subsequentes"
+     ],
+     [
+      "Critérios",
+      "Fixados pela LDO"
+     ],
+     [
+      "Se Legislativo, Judiciário ou MP não limitarem",
+      "O Poder Executivo fica autorizado a limitar os valores financeiros (§3º)"
+     ],
+     [
+      "Não são limitadas",
+      "Obrigações constitucionais e legais, serviço da dívida e as ressalvadas pela LDO (§2º)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O orçamento é lei de iniciativa do Poder Executivo e nunca é instituído por decreto, nem em urgência fiscal.",
+   "O exercício financeiro coincide com o ano civil.",
+   "A LDO não pode excluir despesas primárias da apuração da meta de resultado primário.",
+   "O Anexo de Metas Fiscais integra a LDO e fixa metas anuais para o exercício e os dois seguintes.",
+   "A LDO orienta a elaboração da LOA, que deve ser compatível com o PPA.",
+   "O demonstrativo de compatibilidade da LOA se refere ao Anexo de Metas Fiscais.",
+   "A limitação de empenho é feita por Poderes e MP, por ato próprio, em trinta dias, e não em quinze.",
+   "A LDO dispõe, por determinação da LRF, sobre controle de custos e avaliação de resultados dos programas.",
+   "O ciclo orçamentário (elaboração, aprovação, execução e controle) é contínuo e não coincide com um único exercício."
+  ]
+ },
+ "5.1": {
+  "resumo": "Para a LRF, a gestão fiscal responsável pressupõe **ação planejada e transparente**, que previne riscos e corrige desvios (LC 101, art. 1º, §1º). Planejamento, equilíbrio fiscal e transparência são pressupostos da LRF, e não da LDO ou da LOA. A **LDO** orienta a LOA e dispõe sobre equilíbrio entre receitas e despesas e critérios de **limitação de empenho** (art. 4º). Seu **Anexo de Metas Fiscais** estabelece metas anuais para o exercício e os dois seguintes e traz a avaliação do cumprimento das metas do ano anterior. A LOA traz demonstrativo de compatibilidade com essas metas, além de reserva de contingência para **passivos contingentes** e outros riscos (art. 5º). Os recursos vinculados a finalidade específica atendem exclusivamente ao objeto da vinculação, ainda que em exercício diverso do ingresso (art. 8º, parágrafo único).",
+  "tabelas": [
+   {
+    "titulo": "Anexo de Metas Fiscais x Anexo de Riscos Fiscais",
+    "cab": [
+     "Anexo de Metas Fiscais",
+     "Anexo de Riscos Fiscais"
+    ],
+    "linhas": [
+     [
+      "Metas anuais para o exercício e os dois seguintes",
+      "Avalia passivos contingentes (e não ativos contingentes)"
+     ],
+     [
+      "Avaliação do cumprimento das metas do ano anterior",
+      "Trata de riscos e eventos fiscais imprevistos"
+     ],
+     [
+      "Demonstrativo do cálculo da meta de resultado primário, comparado com o exercício em curso e os dois anteriores",
+      "Não traz limites e parâmetros orçamentários dos Poderes, que constam da LDO"
+     ],
+     [
+      "Estimativa e compensação da renúncia e margem de expansão",
+      "Não contém renúncia nem margem de expansão"
+     ],
+     [
+      "Situação dos regimes de previdência",
+      "Não contém a situação dos regimes de previdência"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Planejamento, equilíbrio fiscal e transparência são pressupostos da LRF, e não da LDO ou da LOA.",
+   "O Anexo de Metas Fiscais integra a LDO e estabelece metas anuais para o exercício e os dois seguintes.",
+   "O Anexo de Metas Fiscais contém a avaliação do cumprimento das metas do ano anterior e a situação dos regimes de previdência.",
+   "O demonstrativo da renúncia e da margem de expansão integra o Anexo de Metas Fiscais, e não o de Riscos Fiscais.",
+   "O Anexo de Riscos Fiscais avalia passivos contingentes, e não ativos contingentes.",
+   "Os limites e parâmetros orçamentários dos Poderes constam da LDO, e não do Anexo de Riscos Fiscais.",
+   "Recursos vinculados atendem ao objeto da vinculação ainda que em exercício diverso do ingresso, e não apenas no mesmo exercício.",
+   "A LDO orienta a LOA e dispõe sobre o equilíbrio entre receitas e despesas."
+  ]
+ },
+ "5.2": {
+  "resumo": "A LRF exige, como requisito essencial de responsabilidade fiscal, a **instituição, previsão e efetiva arrecadação** de todos os tributos da competência do ente; em caso de descumprimento quanto aos impostos, ficam vedadas as **transferências voluntárias** (art. 11). A **renúncia de receita** exige estimativa do impacto orçamentário-financeiro no exercício de início da vigência e nos dois seguintes, além de atender à LDO e a ao menos uma condição: previsão na estimativa de receita sem afetar as metas, ou **medidas de compensação** (art. 14). Pela Lei 4.320 (art. 11), a receita se classifica em correntes (tributária, de contribuições, patrimonial etc.) e de capital (operações de crédito, conversão de bens e direitos). Receber valores antecipados de empresa controlada equivale a operação de crédito vedada, salvo lucros e dividendos (LC 101, art. 37, II). A **receita corrente líquida** parte das receitas correntes, com deduções como as transferências constitucionais aos Municípios, no caso dos Estados (art. 2º, IV).",
+  "tabelas": [
+   {
+    "titulo": "Receitas correntes x receitas de capital",
+    "cab": [
+     "Receitas correntes",
+     "Receitas de capital"
+    ],
+    "linhas": [
+     [
+      "Tributária, de contribuições, patrimonial, agropecuária, industrial, de serviços e outras",
+      "Provenientes de constituição de dívidas (operações de crédito)"
+     ],
+     [
+      "Recursos de outras pessoas de direito público ou privado destinados a despesas correntes",
+      "Conversão, em espécie, de bens e direitos (alienação de bens)"
+     ],
+     [
+      "Contribuições sociais e econômicas são correntes",
+      "Recursos de outras pessoas destinados a despesas de capital"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Instituição, previsão e efetiva arrecadação de todos os tributos da competência do ente são requisitos essenciais da responsabilidade fiscal.",
+   "A receita tributária integra as receitas correntes.",
+   "O produto de operações de crédito é receita de capital, e não corrente.",
+   "A alienação de bens gera receita de capital.",
+   "Contribuições sociais e econômicas são receitas correntes.",
+   "A renúncia de receita exige estimativa do impacto orçamentário-financeiro no exercício inicial e nos dois seguintes, e lei específica, não decreto.",
+   "Receber valores antecipados de empresa controlada é operação de crédito vedada, salvo lucros e dividendos.",
+   "Nos Estados, as transferências constitucionais aos Municípios são deduzidas da receita corrente líquida."
+  ]
+ },
+ "5.3": {
+  "resumo": "A **despesa obrigatória de caráter continuado** é a **despesa corrente** derivada de lei, medida provisória ou ato administrativo normativo que fixe a obrigação legal de execução por período **superior a dois exercícios** (art. 17). Os atos que a criarem ou aumentarem exigem estimativa de impacto, origem dos recursos e comprovação de que não afetam as metas fiscais, com compensação por **aumento permanente de receita** (elevação de alíquotas, ampliação da base de cálculo, majoração ou criação de tributo ou contribuição) ou redução permanente de despesa. A **despesa total com pessoal** soma ativos, inativos e pensionistas, é apurada pelo **regime de competência**, somando o mês de referência e os 11 anteriores, independentemente de empenho (art. 18). Terceirização que substitui servidores conta como \"Outras Despesas de Pessoal\". Os limites sobre a **receita corrente líquida** são: União 50%, Estados 60% e Municípios 60% (art. 19), verificados ao final de cada quadrimestre (art. 22). Acima de 95% do limite, vedam-se concessão de vantagem, criação de cargo, alteração de carreira com aumento de despesa, provimento e hora extra, ressalvada a revisão geral anual do art. 37, X, da CF. Excedido o limite, o excedente deve ser eliminado nos dois quadrimestres seguintes, com pelo menos um terço no primeiro (art. 23).",
+  "tabelas": [
+   {
+    "titulo": "Limites da despesa total com pessoal e consequências (RCL)",
+    "cab": [
+     "Situação",
+     "Regra",
+     "Base"
+    ],
+    "linhas": [
+     [
+      "União",
+      "50% da RCL",
+      "Art. 19, I"
+     ],
+     [
+      "Estados",
+      "60% da RCL",
+      "Art. 19, II"
+     ],
+     [
+      "Municípios",
+      "60% da RCL",
+      "Art. 19, III"
+     ],
+     [
+      "Acima de 95% do limite (prudencial)",
+      "Vedadas vantagem, criação de cargo, alteração de carreira com aumento, provimento e hora extra, com ressalvas",
+      "Art. 22, parágrafo único"
+     ],
+     [
+      "Acima do limite",
+      "Eliminar o excedente em 2 quadrimestres, ao menos 1/3 no primeiro",
+      "Art. 23"
+     ],
+     [
+      "Prazo não cumprido",
+      "Sem transferências voluntárias, sem garantia de outro ente e sem operações de crédito, salvo exceções",
+      "Art. 23, § 3º"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Despesa obrigatória de caráter continuado é despesa **corrente**, derivada de lei, MP ou ato administrativo normativo, por período superior a dois exercícios.",
+   "Contrato de obra é despesa de capital e não se enquadra como despesa obrigatória de caráter continuado.",
+   "A compensação da despesa continuada se dá por aumento permanente de receita ou redução permanente de despesa.",
+   "A despesa com pessoal é apurada pelo regime de competência: mês de referência mais 11 anteriores, independentemente de empenho.",
+   "Terceirização que substitui servidores é contabilizada como Outras Despesas de Pessoal.",
+   "Os limites com pessoal são 50% da RCL para a União e 60% para Estados e Municípios.",
+   "Acima de 95% do limite, vedam-se reajuste, criação de cargo, alteração de carreira com aumento e provimento, mas a revisão geral anual do art. 37, X, da CF é ressalvada.",
+   "Excedido o limite, o percentual excedente deve ser eliminado nos dois quadrimestres seguintes, com pelo menos um terço no primeiro."
+  ]
+ },
+ "5.4": {
+  "resumo": "**Transferência voluntária** é a entrega de **recursos correntes ou de capital** a outro ente, a título de cooperação, auxílio ou assistência financeira, que **não decorra de determinação constitucional ou legal** nem seja destinada ao **SUS** (art. 25). Exige-se dotação específica, observância do art. 167, X, da CF e comprovação pelo beneficiário de: regularidade com tributos, empréstimos e prestação de contas ao ente transferidor, limites de educação e saúde, limites de dívida, operações de crédito, restos a pagar e pessoal, e previsão orçamentária de **contrapartida**. É vedado usar os recursos em finalidade diversa da pactuada. A efetiva arrecadação de todos os impostos da competência do ente é requisito de responsabilidade fiscal; sem ela, as transferências voluntárias são vedadas (art. 11). A **suspensão** de transferências voluntárias como sanção da LRF não atinge ações de educação, saúde e assistência social. O descumprimento do prazo do RREO sujeita o ente às sanções do art. 51, § 2º (art. 52).",
+  "tabelas": [
+   {
+    "titulo": "Transferência voluntária: o que é e o que não é",
+    "cab": [
+     "Elemento",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Conceito",
+      "Entrega de recursos correntes ou de capital a outro ente, por cooperação, auxílio ou assistência financeira"
+     ],
+     [
+      "Exclusões",
+      "Determinação constitucional ou legal e recursos destinados ao SUS"
+     ],
+     [
+      "Exigência orçamentária",
+      "Dotação específica"
+     ],
+     [
+      "Beneficiário",
+      "Comprova regularidade, limites constitucionais e legais e contrapartida"
+     ],
+     [
+      "Sanção de suspensão",
+      "Não atinge educação, saúde e assistência social"
+     ],
+     [
+      "Desvio de finalidade",
+      "Vedado usar recursos em finalidade diversa da pactuada"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Transferência voluntária não decorre de determinação constitucional ou legal e não se destina ao SUS.",
+   "Recursos transferidos podem ser correntes ou de capital.",
+   "A transferência voluntária exige dotação específica.",
+   "O beneficiário deve comprovar que tem previsão orçamentária de contrapartida.",
+   "É vedado usar os recursos transferidos em finalidade diversa da pactuada.",
+   "A suspensão de transferências voluntárias como sanção exclui educação, saúde e assistência social.",
+   "Sem efetiva arrecadação dos impostos de sua competência, o ente fica impedido de receber transferências voluntárias.",
+   "Não publicar o RREO no prazo impede o ente de receber transferências voluntárias e de contratar operações de crédito."
+  ]
+ },
+ "5.5": {
+  "resumo": "A destinação de recursos para, direta ou indiretamente, cobrir necessidades de **pessoas físicas** ou **déficits de pessoas jurídicas** exige **lei específica**, atendimento às condições da **lei de diretrizes orçamentárias** e previsão no orçamento ou em créditos adicionais (art. 26). A regra alcança toda a administração indireta, inclusive fundações e empresas estatais, exceto, nas atribuições precípuas, as instituições financeiras e o Banco Central. Inclui empréstimos, financiamentos e refinanciamentos (com prorrogações e composição de dívidas), subvenções e participação em constituição ou aumento de capital. Não basta a previsão na LDO nem apenas dotação orçamentária. Os Estados e Municípios devem enviar suas contas à União até 30 de abril, e a União consolida até 30 de junho. O descumprimento dos prazos impede o Poder ou órgão de receber transferências voluntárias e contratar operações de crédito, exceto as destinadas ao pagamento da dívida mobiliária (art. 51).",
+  "tabelas": [
+   {
+    "titulo": "Art. 26: requisitos cumulativos para destinar recursos ao setor privado",
+    "cab": [
+     "Requisito",
+     "Conteúdo"
+    ],
+    "linhas": [
+     [
+      "Lei específica",
+      "Autorização em lei própria"
+     ],
+     [
+      "LDO",
+      "Atender às condições nela estabelecidas"
+     ],
+     [
+      "Orçamento",
+      "Previsão na LOA ou em créditos adicionais"
+     ],
+     [
+      "Abrangência",
+      "Administração indireta, exceto instituições financeiras e Banco Central em suas atribuições precípuas"
+     ],
+     [
+      "Modalidades",
+      "Empréstimos, financiamentos, refinanciamentos, subvenções e participação em capital"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Cobrir necessidades de pessoas físicas ou déficits de pessoas jurídicas exige lei específica.",
+   "Além da lei específica, exigem-se condições da LDO e previsão no orçamento ou em créditos adicionais.",
+   "Não basta previsão na LDO para cobrir déficits de pessoas jurídicas.",
+   "A regra alcança a administração indireta, inclusive fundações públicas e empresas estatais.",
+   "Instituições financeiras e Banco Central, em suas atribuições precípuas, são exceção.",
+   "Empréstimos, financiamentos, refinanciamentos, subvenções e participação em capital estão incluídos.",
+   "Estados e Municípios encaminham suas contas à União até 30 de abril, e a consolidação nacional ocorre até 30 de junho.",
+   "O descumprimento dos prazos de envio das contas impede transferências voluntárias e operações de crédito, exceto as destinadas ao pagamento da dívida mobiliária."
+  ]
+ },
+ "5.6": {
+  "resumo": "A **dívida pública consolidada ou fundada** é o montante total, apurado sem duplicidade, das obrigações financeiras do ente assumidas em virtude de leis, contratos, convênios ou tratados e da realização de **operações de crédito**, para amortização em prazo superior a **doze meses**. A **dívida mobiliária** é a representada por títulos emitidos pela União (inclusive os do Banco Central), Estados e Municípios. Equipara-se a operação de crédito a assunção, o reconhecimento ou a confissão de dívidas pelo ente, sem prejuízo dos arts. 15 e 16. Os limites globais da dívida consolidada de União, Estados e Municípios são propostos pelo Presidente da República ao **Senado Federal**; o limite da dívida mobiliária federal é fixado por projeto de lei apreciado pelo Congresso Nacional. A **ARO** (operação por antecipação de receita) atende insuficiência de caixa no exercício e deve ser liquidada, com juros e encargos, até **10 de dezembro**. Segundo as regras do estudo, operações de crédito com prazo inferior a doze meses cuja receita conste do orçamento integram a dívida consolidada, e não a flutuante.",
+  "tabelas": [
+   {
+    "titulo": "Quem fixa os limites da dívida",
+    "cab": [
+     "Dívida",
+     "Órgão/instrumento",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "Consolidada de União, Estados, DF e Municípios",
+      "Senado Federal, por resolução",
+      "Por proposta do Presidente da República (art. 30, I)"
+     ],
+     [
+      "Mobiliária federal",
+      "Congresso Nacional, por lei",
+      "Projeto de lei do Presidente da República (art. 30, II)"
+     ],
+     [
+      "Mobiliária de Estados, DF e Municípios",
+      "Senado Federal, por resolução",
+      "Não por lei estadual nem pela Câmara"
+     ]
+    ]
+   },
+   {
+    "titulo": "Requisitos da ARO (art. 38)",
+    "cab": [
+     "Aspecto",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Finalidade",
+      "Atender insuficiência de caixa durante o exercício"
+     ],
+     [
+      "Início",
+      "Somente a partir do décimo dia do início do exercício"
+     ],
+     [
+      "Liquidação",
+      "Com juros e encargos, até 10 de dezembro de cada ano"
+     ],
+     [
+      "Encargos",
+      "Só a taxa de juros, prefixada ou indexada à taxa básica financeira"
+     ],
+     [
+      "Proibição",
+      "Enquanto houver operação anterior não resgatada; e no último ano de mandato"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Dívida consolidada abrange obrigações com amortização em prazo superior a doze meses.",
+   "Operação de crédito de prazo inferior a doze meses com receita no orçamento integra a dívida consolidada, e não a flutuante.",
+   "Dívida mobiliária é a representada por títulos emitidos pela União, Estados e Municípios.",
+   "Assunção, reconhecimento ou confissão de dívida equipara-se a operação de crédito.",
+   "O Senado Federal fixa, por resolução, os limites globais da dívida consolidada de todos os entes.",
+   "O limite da dívida mobiliária da União depende de lei do Congresso; o dos Estados, de resolução do Senado.",
+   "A ARO deve ser liquidada, com juros e encargos, até 10 de dezembro.",
+   "A ARO é proibida no último ano de mandato e enquanto houver ARO anterior não resgatada."
+  ]
+ },
+ "5.7": {
+  "resumo": "A LRF veda aplicar a **receita de capital** derivada da **alienação de bens** e direitos do patrimônio público em **despesa corrente**. A exceção é a destinação por lei aos regimes de **previdência social**, geral e próprio dos servidores. As **disponibilidades de caixa** dos regimes de previdência ficam em conta separada das demais disponibilidades do ente e são aplicadas nas condições de mercado, com observância dos limites de proteção e prudência financeira. É vedado aplicá-las em títulos da dívida estadual e municipal, em ações e papéis de empresas controladas pelo ente e em empréstimos aos segurados e ao Poder Público. A lei orçamentária só inclui novos projetos após atender os em andamento e contemplar a conservação do patrimônio, e o Executivo encaminha ao Legislativo relatório a respeito até o envio do projeto da LDO.",
+  "tabelas": [],
+  "checklist": [
+   "A receita de capital da alienação de bens não financia despesa corrente, em regra.",
+   "A exceção é a destinação por lei aos regimes de previdência, geral e próprio dos servidores.",
+   "A receita da alienação pode custear despesa corrente do regime próprio se a lei assim destinar.",
+   "As disponibilidades do regime de previdência ficam em conta separada das demais do ente.",
+   "É vedado aplicar as disponibilidades previdenciárias em títulos da dívida estadual e municipal.",
+   "É vedado conceder empréstimos aos segurados e ao Poder Público com recursos previdenciários.",
+   "Novos projetos só entram na lei orçamentária após atendidos os em andamento e a conservação do patrimônio.",
+   "O relatório sobre projetos em andamento e conservação é enviado pelo Poder Executivo ao Legislativo."
+  ]
+ },
+ "5.8": {
+  "resumo": "São instrumentos de **transparência** da gestão fiscal, com ampla divulgação inclusive em **meios eletrônicos**: planos, orçamentos e LDOs, prestações de contas e parecer prévio, o RREO e o **Relatório de Gestão Fiscal** (RGF), além de suas versões simplificadas. A transparência exige participação popular e audiências públicas, informações pormenorizadas da execução orçamentária e financeira em tempo real e sistema integrado de administração financeira e controle. O RREO abrange todos os Poderes e o Ministério Público e é publicado até **30 dias** após cada bimestre. O RGF é emitido ao final de cada **quadrimestre** pelos titulares dos Poderes e órgãos e traz o comparativo com os limites (pessoal, dívidas, garantias e operações de crédito). Legislativo, Tribunais de Contas e controle interno fiscalizam a LRF. Os **Tribunais de Contas** alertam os Poderes quando a despesa com pessoal, as dívidas, as operações de crédito ou as garantias superam 90% dos limites.",
+  "tabelas": [
+   {
+    "titulo": "RREO x RGF",
+    "cab": [
+     "Aspecto",
+     "RREO",
+     "RGF"
+    ],
+    "linhas": [
+     [
+      "Periodicidade",
+      "Bimestral",
+      "Quadrimestral"
+     ],
+     [
+      "Prazo de publicação",
+      "Até 30 dias após o bimestre",
+      "Até 30 dias após o período"
+     ],
+     [
+      "Abrangência",
+      "Todos os Poderes e o Ministério Público",
+      "Emitido pelos titulares dos Poderes e órgãos do art. 20"
+     ],
+     [
+      "Conteúdo",
+      "Balanço orçamentário e demonstrativos de receitas e despesas",
+      "Comparativo com limites (pessoal, dívidas, garantias, operações de crédito) e medidas corretivas"
+     ]
+    ]
+   },
+   {
+    "titulo": "Leis e temas",
+    "cab": [
+     "Lei",
+     "Tema"
+    ],
+    "linhas": [
+     [
+      "Lei 8.429/1992",
+      "Improbidade"
+     ],
+     [
+      "LC 131/2009",
+      "Transparência"
+     ],
+     [
+      "LC 101/2000",
+      "Responsabilidade Fiscal"
+     ],
+     [
+      "Lei 12.527/2011",
+      "Acesso à Informação"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O RREO é publicado até 30 dias após o encerramento de cada bimestre.",
+   "O RGF tem periodicidade quadrimestral.",
+   "A despesa com pessoal é comparada com o limite no RGF.",
+   "Os Tribunais de Contas alertam os Poderes quando dívidas, operações de crédito e garantias passam de 90% dos limites.",
+   "A execução orçamentária e financeira deve ser divulgada em meios eletrônicos de acesso público, em tempo real.",
+   "É vedada operação de crédito entre entes da Federação, também por fundo, autarquia, fundação ou empresa estatal dependente.",
+   "As normas de controle de custos e avaliação de resultados dos programas ficam na LDO.",
+   "LC 131 é Transparência, LC 101 é Responsabilidade Fiscal e Lei 8.429 é Improbidade."
+  ]
+ },
+ "5.9": {
+  "resumo": "A **LRF** (LC 101) estabelece normas de finanças públicas voltadas à **responsabilidade na gestão fiscal**, com amparo no Capítulo II do Título VI da Constituição. Essa responsabilidade pressupõe **ação planejada e transparente**, que previne riscos e corrige desvios capazes de afetar o **equilíbrio das contas públicas**. Exige cumprir metas de resultados entre receitas e despesas e obedecer a limites e condições sobre renúncia de receita, despesas com pessoal, seguridade social, dívidas consolidada e mobiliária, operações de crédito, garantias e Restos a Pagar. A lei obriga União, Estados, DF e Municípios, abrangendo Executivo, Legislativo (com Tribunais de Contas), Judiciário e Ministério Público, além de administração direta, fundos, autarquias, fundações e **empresas estatais dependentes**. A **empresa estatal dependente** é a controlada que recebe do ente controlador recursos para despesas com pessoal, custeio em geral ou capital, excluídos, no último caso, os provenientes de aumento de participação acionária. A **receita corrente líquida (RCL)** soma as receitas correntes (tributárias, de contribuições, patrimoniais, industriais, agropecuárias, de serviços, transferências correntes e outras), com as deduções legais. A RCL é a base dos limites de despesa com pessoal (art. 19). As infrações são punidas conforme o Código Penal, a Lei 1.079/1950, o DL 201/1967, a Lei 8.429/1992 e demais normas. Em calamidade pública reconhecida, suspendem-se prazos e dispensam-se resultados fiscais e limitação de empenho.",
+  "tabelas": [
+   {
+    "titulo": "Limites de despesa total com pessoal (art. 19)",
+    "cab": [
+     "Ente",
+     "Limite sobre a RCL"
+    ],
+    "linhas": [
+     [
+      "União",
+      "50%"
+     ],
+     [
+      "Estados",
+      "60%"
+     ],
+     [
+      "Municípios",
+      "60%"
+     ]
+    ]
+   },
+   {
+    "titulo": "Conceitos do art. 2º",
+    "cab": [
+     "Conceito",
+     "Definição"
+    ],
+    "linhas": [
+     [
+      "Empresa controlada",
+      "Sociedade cuja maioria do capital social com direito a voto pertença, direta ou indiretamente, a ente da Federação"
+     ],
+     [
+      "Empresa estatal dependente",
+      "Controlada que recebe do controlador recursos para pessoal, custeio em geral ou capital, exceto os de aumento de participação acionária"
+     ],
+     [
+      "Receita corrente líquida",
+      "Soma das receitas correntes, deduzidos os valores legais (ex.: na União, transferências a Estados, DF e Municípios; contribuição do servidor para a previdência)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A LRF estabelece normas de finanças públicas voltadas à responsabilidade na gestão fiscal.",
+   "A gestão fiscal responsável pressupõe ação planejada e transparente, com prevenção de riscos e correção de desvios.",
+   "A LRF abrange renúncia de receita, garantias, dívida consolidada e mobiliária, operações de crédito e Restos a Pagar.",
+   "Os Tribunais de Contas estão incluídos no conceito de Poder Legislativo para a LRF.",
+   "Empresa estatal dependente é a controlada que recebe recursos para pessoal, custeio ou capital, excluídos os de aumento de participação acionária.",
+   "A RCL soma receitas correntes, entre elas as agropecuárias, com as deduções previstas em lei.",
+   "A contribuição do servidor para o sistema de previdência é deduzida no cálculo da RCL.",
+   "A despesa com pessoal não compõe a RCL, mas é medida em percentual dela."
+  ]
+ },
+ "6.1": {
+  "resumo": "O **crédito público** é meio de obtenção de recursos pelo Estado por endividamento, ao lado da receita tributária e patrimonial. A CF (art. 163) reserva à lei complementar dispor sobre finanças públicas, dívida pública externa e interna, concessão de garantias, emissão e resgate de títulos e sustentabilidade da dívida. A LRF define **dívida pública consolidada ou fundada** como o montante total, sem duplicidade, das obrigações para amortização em prazo superior a **doze meses**. **Operação de crédito** abrange mútuo, abertura de crédito, emissão e aceite de título, aquisição financiada de bens, arrendamento mercantil e assemelhadas. A Lei 4.320 distingue a **dívida flutuante** (restos a pagar, serviços da dívida a pagar, depósitos e débitos de tesouraria) da **dívida fundada** (exigibilidade superior a doze meses). Os créditos suplementares e especiais podem usar como recurso o **superávit financeiro**, a diferença positiva entre ativo e passivo financeiros, somados os saldos de créditos adicionais transferidos e as operações de crédito vinculadas.",
+  "tabelas": [
+   {
+    "titulo": "Dívida flutuante x dívida fundada",
+    "cab": [
+     "Aspecto",
+     "Flutuante",
+     "Fundada (consolidada)"
+    ],
+    "linhas": [
+     [
+      "Base legal",
+      "Lei 4.320, art. 92",
+      "Lei 4.320, art. 98; LC 101, art. 29, I"
+     ],
+     [
+      "Prazo",
+      "Curto prazo, até doze meses",
+      "Exigibilidade superior a doze meses"
+     ],
+     [
+      "Composição",
+      "Restos a pagar (sem serviços da dívida), serviços da dívida a pagar, depósitos, débitos de tesouraria",
+      "Compromissos para atender desequilíbrio orçamentário ou financeiro de obras e serviços públicos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O crédito público é meio de obtenção de receita pelo Estado, por endividamento.",
+   "Dívida fundada ou consolidada é a de prazo superior a doze meses.",
+   "Dívida flutuante é a de curto prazo, até doze meses.",
+   "A dívida flutuante inclui restos a pagar, serviços da dívida a pagar, depósitos e débitos de tesouraria.",
+   "Operação de crédito abrange mútuo, abertura de crédito, emissão e aceite de título, aquisição financiada e arrendamento mercantil.",
+   "Superávit financeiro é a diferença positiva entre ativo e passivo financeiros, somados os créditos adicionais transferidos e as operações de crédito vinculadas.",
+   "O produto de operações de crédito autorizadas é recurso para abrir créditos suplementares e especiais.",
+   "A dívida fundada será escriturada com individuação que permita verificar empréstimos, amortização e juros."
+  ]
+ },
+ "6.2": {
+  "resumo": "A **dívida pública consolidada ou fundada** é o montante total, apurado **sem duplicidade**, das obrigações financeiras do ente assumidas por leis, contratos, convênios, tratados e operações de crédito, para amortização em prazo superior a **doze meses**. A **dívida mobiliária** é a representada por títulos emitidos pela União (inclusive do **Banco Central**), Estados e Municípios. A **concessão de garantia** é o compromisso de adimplência de obrigação financeira ou contratual assumida por ente ou entidade a ele vinculada. A assunção, o reconhecimento ou a confissão de dívidas equiparam-se a **operação de crédito**. A dívida de títulos do Banco Central integra a dívida consolidada da União. Cabe ao Congresso Nacional, com sanção, dispor sobre operações de crédito e dívida pública (CF, art. 48, II), e ao **Senado Federal** receber a proposta de limites globais da dívida consolidada, fixados em percentual da RCL.",
+  "tabelas": [
+   {
+    "titulo": "Conceitos do art. 29 da LC 101",
+    "cab": [
+     "Conceito",
+     "Definição"
+    ],
+    "linhas": [
+     [
+      "Dívida consolidada ou fundada",
+      "Obrigações, sem duplicidade, para amortização em prazo superior a doze meses"
+     ],
+     [
+      "Dívida mobiliária",
+      "Representada por títulos da União (incl. Banco Central), Estados e Municípios"
+     ],
+     [
+      "Operação de crédito",
+      "Mútuo, abertura de crédito, emissão e aceite de título, aquisição financiada, arrendamento mercantil e assemelhadas, inclusive derivativos"
+     ],
+     [
+      "Concessão de garantia",
+      "Compromisso de adimplência de obrigação financeira ou contratual de ente ou entidade vinculada"
+     ],
+     [
+      "Refinanciamento da dívida mobiliária",
+      "Emissão de títulos para pagamento do principal acrescido da atualização monetária"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A dívida consolidada é apurada sem duplicidade e tem amortização em prazo superior a doze meses.",
+   "A dívida mobiliária é representada por títulos da União, inclusive do Banco Central, Estados e Municípios.",
+   "Assunção, reconhecimento ou confissão de dívidas equiparam-se a operação de crédito.",
+   "A concessão de garantia é compromisso de adimplência de obrigação financeira ou contratual de ente ou entidade a ele vinculada.",
+   "Refinanciamento da dívida mobiliária é a emissão de títulos para pagar o principal atualizado monetariamente.",
+   "A dívida de títulos do Banco Central integra a dívida consolidada da União.",
+   "Cabe ao Congresso Nacional, com sanção, dispor sobre operações de crédito e dívida pública.",
+   "Os limites globais da dívida consolidada são propostos ao Senado Federal e fixados em percentual da RCL."
+  ]
+ },
+ "6.3": {
+  "resumo": "Compete **privativamente ao Senado Federal** (e não ao Congresso Nacional) fixar limites globais da **dívida consolidada** de todos os entes e autorizar operações externas de natureza financeira. Se a dívida consolidada ultrapassar o limite ao final de um quadrimestre, o ente deve reconduzi-la até o término dos **três quadrimestres seguintes**, reduzindo o excedente em pelo menos **25%** no primeiro. Enquanto houver excesso, fica proibido de realizar **operação de crédito**, ressalvadas as para pagamento de dívidas mobiliárias, e deve obter resultado primário, com limitação de empenho. Vencido o prazo, fica impedido também de receber transferências voluntárias da União ou do Estado. A operação de crédito feita com infração à LRF é **nula**, cancelada com devolução do principal, sem juros e encargos. O crédito externo exige, além da autorização na lei, **autorização específica do Senado**, e o Ministério da Fazenda verifica os limites e condições.",
+  "tabelas": [
+   {
+    "titulo": "Consequências do excesso da dívida consolidada (art. 31, LC 101)",
+    "cab": [
+     "Situação",
+     "Consequência"
+    ],
+    "linhas": [
+     [
+      "Excesso ao final de um quadrimestre",
+      "Recondução ao limite nos 3 quadrimestres seguintes, com redução de pelo menos 25% no primeiro"
+     ],
+     [
+      "Enquanto perdurar o excesso",
+      "Proibição de operação de crédito (ressalvadas as para pagamento de dívidas mobiliárias) e obtenção de resultado primário, com limitação de empenho"
+     ],
+     [
+      "Vencido o prazo sem recondução",
+      "Também fica impedido de receber transferências voluntárias da União ou do Estado"
+     ],
+     [
+      "Excesso no 1º quadrimestre do último ano do mandato",
+      "As restrições do § 1º aplicam-se imediatamente, sem prazo de recondução"
+     ]
+    ]
+   },
+   {
+    "titulo": "Condições para operação de crédito (art. 32, § 1º, LC 101)",
+    "cab": [
+     "Condição",
+     "Conteúdo"
+    ],
+    "linhas": [
+     [
+      "Autorização prévia e expressa",
+      "No texto da lei orçamentária, em créditos adicionais ou em lei específica"
+     ],
+     [
+      "Orçamento",
+      "Inclusão dos recursos da operação no orçamento ou em créditos adicionais, exceto em operação por antecipação de receita"
+     ],
+     [
+      "Limites e condições do Senado",
+      "Observância dos limites e condições fixados pelo Senado Federal"
+     ],
+     [
+      "Crédito externo",
+      "Autorização específica do Senado Federal"
+     ],
+     [
+      "Regra de ouro",
+      "Atendimento do inciso III do art. 167 da Constituição"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Compete privativamente ao Senado Federal fixar limites globais da dívida consolidada de todos os entes, e não ao Congresso Nacional.",
+   "Operações externas de natureza financeira de todos os entes dependem de autorização privativa do Senado Federal.",
+   "Excedido o limite ao final de um quadrimestre, a recondução ocorre nos três quadrimestres seguintes, com redução de ao menos 25% no primeiro.",
+   "Enquanto perdurar o excesso, o ente é proibido de realizar operação de crédito, mas a vedação não é absoluta, pois há ressalva para pagamento de dívidas mobiliárias.",
+   "Se o excesso ocorrer no primeiro quadrimestre do último ano do mandato, as restrições aplicam-se imediatamente.",
+   "Vencido o prazo de recondução, o ente fica impedido de receber transferências voluntárias da União ou do Estado.",
+   "Operação de crédito externo exige autorização específica do Senado Federal, além da autorização na lei, e o Ministério da Fazenda verifica os limites e condições.",
+   "Operação de crédito realizada com infração à LRF é nula e cancelada com devolução do principal, sem juros e demais encargos."
+  ]
+ },
+ "7.1": {
+  "resumo": "Os créditos da Fazenda Pública, tributários ou não, são escriturados como **receita do exercício em que forem arrecadados**, e não na inscrição. Os créditos exigíveis pelo transcurso do prazo para pagamento são inscritos como **Dívida Ativa**, em registro próprio, após apurada sua **liquidez e certeza**. A **Dívida Ativa Tributária** vem de tributos, adicionais e multas tributárias. A **Dívida Ativa não Tributária** reúne os demais créditos, como multas de qualquer origem (exceto as tributárias), foros, laudêmios, aluguéis, indenizações, reposições, restituições e alcances dos responsáveis definitivamente julgados. A inscrição apenas reclassifica o crédito e não representa ingresso efetivo de recursos, e a receita orçamentária surge na arrecadação.",
+  "tabelas": [
+   {
+    "titulo": "Dívida Ativa Tributária x não Tributária (art. 39, § 2º, Lei 4.320)",
+    "cab": [
+     "Aspecto",
+     "Tributária",
+     "Não Tributária"
+    ],
+    "linhas": [
+     [
+      "Origem",
+      "Obrigação legal relativa a tributos e respectivos adicionais e multas",
+      "Demais créditos da Fazenda Pública"
+     ],
+     [
+      "Exemplos",
+      "Tributos, adicionais e multas tributárias",
+      "Multas de qualquer origem (exceto tributárias), foros, laudêmios, aluguéis ou taxas de ocupação, custas processuais, indenizações, reposições, restituições, alcances dos responsáveis definitivamente julgados"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Os créditos da Fazenda Pública são escriturados como receita do exercício em que forem arrecadados, e não no momento da inscrição.",
+   "A dívida ativa abrange créditos tributários e não tributários.",
+   "A inscrição em dívida ativa exige apuração prévia de liquidez e certeza do crédito, em registro próprio.",
+   "A inscrição em dívida ativa não é receita orçamentária, pois não representa ingresso efetivo de recursos.",
+   "O recebimento do crédito inscrito gera receita orçamentária no momento da arrecadação.",
+   "A dívida ativa tributária decorre de tributos, adicionais e multas tributárias.",
+   "Multas administrativas e indenizações integram a dívida ativa não tributária.",
+   "A dívida ativa da União é apurada e inscrita na Procuradoria da Fazenda Nacional, e não na Receita Federal nem na Secretaria do Tesouro Nacional."
+  ]
+ }
+}

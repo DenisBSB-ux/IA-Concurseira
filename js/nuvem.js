@@ -142,7 +142,7 @@ try{
           // mostra algo NA HORA (a vinculação com a nuvem pode levar segundos): tela de escolha do concurso, ou aviso de carregamento
           try{
             if(APP_INICIADO) render();
-            else if(root) root.innerHTML = '<div style="padding:60px;text-align:center;color:#a9b6cc;font-family:var(--font-mono);font-size:13px;">Entrando na sua conta…</div>';
+            else if(root) root.innerHTML = '<div class="entrando-conta"><div class="entrando-conta-txt">Entrando na sua conta…</div><div class="entrando-conta-barra" role="progressbar" aria-label="Entrando na sua conta"><span></span></div></div>';      // a barra avança sozinha (~90%) até o app renderizar
           }catch(_){}
         }
         else if(!usuario && uidAntes && !SAINDO_DA_CONTA){
