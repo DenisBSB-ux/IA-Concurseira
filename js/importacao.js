@@ -1395,6 +1395,17 @@ function sobreposicao(a, b){
 // Pares de matérias JÁ existentes com o mesmo conteúdo sob nomes diferentes —
 // a checagem da importação só impede duplicatas novas; estas são as que já
 // estão na base. A sugestão é sempre mesclar a menor na maior.
+// true se os dois nomes são matérias diferentes de um mesmo concurso (edital): o conteúdo em comum é
+// intencional (questão copiada para o item do edital), então não se sugere mesclar
+function materiasDistintasDoMesmoEdital(a, b){
+  try{
+    if(typeof concursosTodos !== 'function') return false;
+    return concursosTodos().some(c => {
+      const nomes = new Set((c.comuns || []).concat(...(c.cargos || []).map(g => g.materias || [])));
+      return nomes.has(a) && nomes.has(b);
+    });
+  }catch(_){ return false; }
+}
 let CACHE_MATERIAS_DUPLICADAS = { assinatura: null, pares: [] };
 function detectarMateriasDuplicadas(){
   const assinatura = ALL_QUESTIONS.length + '|' + materiasDisponiveis().join('|');
@@ -1406,6 +1417,8 @@ function detectarMateriasDuplicadas(){
     for(let j=i+1;j<nomes.length;j++){
       const r = sobreposicao(mapa[nomes[i]], mapa[nomes[j]]);
       if(r.pct<LIMIAR_MATERIA_SEMELHANTE) continue;
+      // duas matérias distintas do MESMO edital (ex.: cópias da varredura entre matérias) não são duplicata
+      if(materiasDistintasDoMesmoEdital(nomes[i], nomes[j])) continue;
       // empate de tamanho: fica o nome mais descritivo (mais longo)
       const a = nomes[i], b = nomes[j];
       const aVira = mapa[a].size!==mapa[b].size ? mapa[a].size<mapa[b].size : a.length<b.length;
