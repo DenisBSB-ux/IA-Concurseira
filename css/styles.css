@@ -3335,3 +3335,26 @@ body:not(.theme-light) .busca-geral-li:hover, body:not(.theme-light) .busca-gera
 /* sumário como no PDF: links em azul-escuro sem sublinhado; legenda ocupa a largura toda */
 .aped-corpo .aped-sum a, .aped-corpo .aped-capit a{ color:#1d3f6e; text-decoration:none; } .aped-corpo .aped-capit, .aped-corpo .aped-capit b{ font-size:15px; }
 .aped-corpo table.aped-leg{ table-layout:fixed; width:100%; margin:8px 0 12px; } .aped-corpo table.aped-leg th, .aped-corpo table.aped-leg td{ font-size:13px; word-break:normal; }
+
+/* apostila em PDF com anotações (pdf.js): barra, páginas e camadas de marcas */
+.ap-pop-cx.pdfa-on{ display:flex; flex-direction:column; }
+.pdfa{ flex:1; min-height:0; display:flex; flex-direction:column; background:#3a3f47; }
+.pdfa-bar{ display:flex; flex-wrap:wrap; align-items:center; gap:6px; padding:6px 8px; background:#f1f3f6; border-bottom:1px solid #cfd5dd; font-size:13px; color:#1d2633; }
+.pdfa-grp{ display:inline-flex; align-items:center; gap:4px; flex-wrap:wrap; } .pdfa-dir{ margin-left:auto; }
+.pdfa-bt{ font:inherit; font-size:13px; padding:5px 9px; border:1px solid #b9c1cc; border-radius:6px; background:#fff; color:#1d2633; cursor:pointer; }
+.pdfa-bt.on{ background:#1d3f6e; color:#fff; border-color:#1d3f6e; } .pdfa-bt[hidden]{ display:none !important; }
+.pdfa-cor{ width:20px; height:20px; border-radius:50%; border:2px solid #fff; box-shadow:0 0 0 1px #8a94a3; cursor:pointer; padding:0; } .pdfa-cor.on{ box-shadow:0 0 0 2px #1d3f6e; }
+.pdfa-z{ font-size:12px; min-width:34px; text-align:center; } .pdfa-pg-in{ width:54px; font-size:13px; padding:3px 4px; }
+.pdfa-msg{ flex-basis:100%; font-size:12px; color:#4a5565; min-height:14px; }
+.pdfa-rol{ flex:1; min-height:0; overflow:auto; padding:10px 0; -webkit-overflow-scrolling:touch; }
+.pdfa-fl{ display:flex; flex-direction:column; align-items:center; gap:10px; min-width:min-content; }
+.pdfa-pg{ position:relative; background:#fff; box-shadow:0 1px 6px rgba(0,0,0,.45); flex:0 0 auto; }
+.pdfa-cv,.pdfa-hl,.pdfa-txt,.pdfa-top{ position:absolute; inset:0; }
+.pdfa-hl{ pointer-events:none; } .pdfa-m{ position:absolute; mix-blend-mode:multiply; opacity:.6; }
+.pdfa-txt{ line-height:1; overflow:hidden; } .pdfa-txt span,.pdfa-txt br{ color:transparent !important; position:absolute; white-space:pre; transform-origin:0 0; cursor:text; }
+.pdfa-txt ::selection{ background:rgba(30,100,220,.35); }
+.pdfa-top{ pointer-events:none; } .pdfa[data-f="pen"] .pdfa-top,.pdfa[data-f="tx"] .pdfa-top{ pointer-events:auto; cursor:crosshair; touch-action:none; }
+.pdfa[data-f="pen"] .pdfa-txt,.pdfa[data-f="tx"] .pdfa-txt{ pointer-events:none; }
+.pdfa[data-f="er"] .pdfa-top,.pdfa[data-f="er"] .pdfa-hl{ pointer-events:auto; } .pdfa[data-f="er"] [data-id]{ cursor:pointer; outline:1px dashed #c62828; }
+.pdfa-sv{ position:absolute; inset:0; width:100%; height:100%; pointer-events:none; overflow:visible; } .pdfa[data-f="er"] .pdfa-sv polyline{ pointer-events:stroke; cursor:pointer; }
+.pdfa-tx{ position:absolute; white-space:pre-wrap; line-height:1.15; font-family:Helvetica,Arial,sans-serif; pointer-events:auto; } .pdfa-tx-ed{ outline:1px dashed #1d3f6e; min-width:30px; background:rgba(255,255,255,.7); }
