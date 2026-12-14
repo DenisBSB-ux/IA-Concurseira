@@ -50,6 +50,7 @@ for b in bl:
     mE = re.search(r'### Enunciado\s*\n(.*?)(?=\n### |\n\*\*Gabarito)', b, re.S); mA = re.search(r'### Alternativas\s*\n(.*?)(?=\n\*\*Gabarito|\n### )', b, re.S); mG = re.search(r'\*\*Gabarito:\*\*\s*(.+)', b)
     limpo = lambda t: re.sub(r'\*\*|==|~~', '', t).strip()
     Q.append(dict(enun=(mE.group(1).strip() if mE else ''), alts=([re.sub(r'\*\*', '', x).strip() for x in mA.group(1).strip().split('\n') if x.strip()] if mA else []), gab=(mG.group(1).strip() if mG else ''), just=limpo((lin('📌') or [''])[0]),
+                  res=[l.strip() for l in res.split('### Resumo Flash')[0].split('\n')[1:] if l.strip() and l.strip() != '---'],
                   ass=a, chaves=[k for k in chaves if k], arts=arts, pt=[x for x in lin('📌') if x], peg=[x for x in lin('🪤') if x], mac=[x for x in lin('💡') if x], **banca_ano(b)))
 def rotula(m, itens):         # assunto -> (item, folha)
     d = {}
@@ -145,7 +146,7 @@ def secao(rot, qs, kart, tx, cap=1100, npts=8):
         esc = [q for q in cand if id(q) not in usadas][:2] or cand[:2]
         if len(esc) < 2: esc += [q for q in cand if q not in esc][:2 - len(esc)]
         usadas |= {id(q) for q in esc}
-        artigos.append(dict(rot=f'Art. {n}', sg=sg, linhas=[destacar(l, chaves) for l in ls], cobradas=[dict(banca=q['banca'], ano=q['ano'], ined=q['ined'], enun=q['enun'], alts=q['alts'], gab=q['gab'], just=q['just']) for q in esc], peg=(dedup([x for q in esc for x in q['peg']], 1, 220) or [''])[0]))
+        artigos.append(dict(rot=f'Art. {n}', sg=sg, linhas=[destacar(l, chaves) for l in ls], cobradas=[dict(banca=q['banca'], ano=q['ano'], ined=q['ined'], enun=q['enun'], alts=q['alts'], gab=q['gab'], just=q['just'], res=q['res']) for q in esc], peg=(dedup([x for q in esc for x in q['peg']], 1, 220) or [''])[0]))
     pontos = dedup(mais_repetidos([x for q in qs for x in q['pt']]), npts)
     pontos = [('★ ' if i < 3 else '') + x for i, x in enumerate(pontos)]
     reais = [q for q in qs if not q['ined']]; cb = collections.Counter((q['banca'], q['ano']) for q in reais)
@@ -169,6 +170,12 @@ def tabela_bancas(sec, unica=None):     # linhas da tabela: Banca | Anos (quanti
     if unica: return [[a, str(n)] for a, n in gs[0][2]]
     return [[b, ', '.join(f'{a} ({n})' for a, n in v) + f' — total {t}'] for b, t, v in gs]
 # ---- renderização (mesmo padrão visual da apostila de Direito Penal) ----
+def qmd(rot, q_):      # questão no formato das listas (.md): enunciado, alternativas, gabarito e resolução, uma linha por bloco
+    L_ = [f'> **{rot}**', '>', '> ' + re.sub(r'\s+', ' ', q_['enun']).strip(), '>']
+    for a_ in q_['alts']: L_ += ['> ' + a_, '>']
+    L_ += [f'> **Gabarito:** {q_["gab"]}', '>', '> **Resolução**', '>']
+    for l_ in q_['res']: L_ += ['> ' + l_, '>']
+    return L_ + ['']
 def plano(t):
     t = re.sub(r'==(.+?)==', r'\1', t); t = re.sub(r'\*\*(.+?)\*\*', r'\1', t); t = re.sub(r'~~(.+?)~~', r'\1', t); return t
 def pm(t):      # texto do .md: mantém ==destaque== e **negrito** (o editor os converte como o PDF)
@@ -223,6 +230,16 @@ def render(ap, pdf, md):
     def caixa(rot, texto, cor):
         t = Table([[Paragraph(f'<b>{rot}</b> {rich(texto)}', st['box'])]], colWidths=[170 * mm])
         t.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, -1), cor), ('BOX', (0, 0), (-1, -1), 0.5, BORDA), ('LEFTPADDING', (0, 0), (-1, -1), 8), ('RIGHTPADDING', (0, 0), (-1, -1), 8), ('TOPPADDING', (0, 0), (-1, -1), 5), ('BOTTOMPADDING', (0, 0), (-1, -1), 5)])); return t
+    def rot_res(l_):      # a fonte do PDF não tem os emojis da resolução: troca o símbolo inicial por um rótulo em negrito
+        m = re.match(r'^(⚖️?|📌|🔑|⚠️?|🪤|💡)\s*(.*)$', l_)
+        if not m: return rich(l_)
+        return {'⚖': '⚖', '📌': '<b>Regra:</b>', '🔑': '<b>Palavras-chave:</b>', '⚠': '<b>Atenção:</b>', '🪤': '<b>Armadilha:</b>', '💡': '<b>Macete:</b>'}[m.group(1)[0]] + ' ' + rich(m.group(2))
+    def caixa_q(rot, q_):      # questão no formato das listas: enunciado, alternativas (uma por linha), gabarito e resolução (⚖️ 📌 🔑 ⚠️ 🪤 💡)
+        sty = ParagraphStyle('qb', parent=st['box'], spaceAfter=2)
+        cel = [Paragraph(f'<b>{rot}</b>', sty), Paragraph(rich(re.sub(r'\s+', ' ', q_['enun']).strip()), sty)] + [Paragraph(rich(a_), ParagraphStyle('qa', parent=sty, leftIndent=8)) for a_ in q_['alts']]
+        cel += [Paragraph(f'<b>Gabarito:</b> {rich(q_["gab"])}', sty), Paragraph('<b>Resolução</b>', ParagraphStyle('qr', parent=sty, spaceBefore=3))] + [Paragraph(rot_res(l_), sty) for l_ in q_['res']]
+        t = Table([[c_] for c_ in cel], colWidths=[170 * mm], splitByRow=1)      # uma linha por bloco: a caixa pode quebrar entre páginas
+        t.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, -1), FUNDO), ('BOX', (0, 0), (-1, -1), 0.5, BORDA), ('LEFTPADDING', (0, 0), (-1, -1), 8), ('RIGHTPADDING', (0, 0), (-1, -1), 8), ('TOPPADDING', (0, 0), (-1, -1), 1), ('BOTTOMPADDING', (0, 0), (-1, -1), 1), ('TOPPADDING', (0, 0), (-1, 0), 5), ('BOTTOMPADDING', (0, -1), (-1, -1), 5)])); return t
     PAG = {}
     ANX = bool(ap.get('anexo'))      # apostilas originais em anexo no fim (Direito Civil): os assuntos seguem o padrão novo e linkam a teoria do anexo
     EXT = any(x.get('ext') for c in ap['caps'] for x in c['secs'])      # há Parte I (PDF de 04/09 incorporado)?
@@ -276,7 +293,8 @@ def render(ap, pdf, md):
             if not c['secs']: continue
             h = Paragraph(f'<a name="{c["id"]}"/>{c["n"]}. {c["t"]}', st['h1'])
             E += [anc(c['id']), h, Paragraph(f'Assunto {c["n"]} do edital · {link("sumario", "↑ sumário")}', st['sel'])]
-            for s in c['secs']:
+            for si_, s in enumerate(c['secs']):
+                if si_: E.append(PageBreak())      # cada item começa em página nova
                 kt = KeepTogether([anc(s['id']), faixa(s['lv'], [Paragraph(f'<a name="{s["id"]}"/>{rich(s["titulo"])}', ParagraphStyle('h2c', parent=st['h2'], spaceBefore=0, spaceAfter=1)), Paragraph(f'<b>{s["nivel"]}</b>{"" if s["lv"] == 4 else " · " + str(s["reais"]) + " questões de prova real"}{" · <b>▲ " + str(s["recentes"]) + " de 2024–26</b>" if s["recentes"] else ""} · {s["ined"]} inéditas · {link("sumario", "↑ sumário")} · {treino(s)}', st['sel'])])]); E.append(kt)
                 if s.get('anexo'): E.append(Paragraph(f'<b>Teoria completa nas apostilas originais:</b> {link("pI%d" % s["anexo"], "Anexo, p. " + str(PAG.get("pI%d" % s["anexo"], 0)))}', st['txt']))
                 for bq in s.get('blocos', []):      # conteúdo autoral por subtópico (Contabilidade Pública): texto, tabelas, macete e pegadinha
@@ -298,19 +316,13 @@ def render(ap, pdf, md):
                         E.append(Paragraph(f'<b>{a_["rot"]} · {a_["sg"]}</b>', ParagraphStyle('ah', parent=st['txt'], textColor=AZ, spaceBefore=4)))
                         for jj, l_ in enumerate(a_['linhas']): E.append(Paragraph(rich(re.sub(r'^Art\.\s*[\w\-º\.]+?\.?\s', '', l_)) if jj == 0 else '•&nbsp; ' + rich(l_.lstrip('• ')), ParagraphStyle('al', parent=st['txt'], leftIndent=0 if jj == 0 else 8)))
                         for q_ in a_['cobradas']:
-                            pergunta = limpa_q(q_['enun']) + ((' ' + ' '.join(q_['alts'])) if q_['alts'] else '')
-                            E += [caixa('Como já foi cobrado' + (' (questão inédita).' if q_['ined'] else f' — {q_["banca"]} / {q_["ano"]}.'), f'{pergunta[:900]} **Gabarito:** {q_["gab"]}. ' + (f'**Justificativa:** {q_["just"]}' if q_['just'] else ''), FUNDO), Spacer(1, 2)]
+                            E += [caixa_q('Como já foi cobrado' + (' (questão inédita).' if q_['ined'] else f' — {q_["banca"]} / {q_["ano"]}.'), q_), Spacer(1, 4)]
                         if a_.get('peg'): E += [caixa('Pegadinha provável.', a_['peg'], PEG), Spacer(1, 3)]
                 elif s['lei']:
                     E.append(Paragraph('Texto da lei', st['h3']))
                     for x in s['lei']: E.append(Paragraph(rich(x), ParagraphStyle('li', parent=st['txt'], leftIndent=8 if x.startswith('•') else 0)))
                 elif s.get('aviso'): E.append(caixa('Atenção.', s['aviso'], PEG))
                 if s['chaves']: E += [Spacer(1, 2), caixa('Palavras-chave.', ' · '.join('==' + k + '==' for k in s['chaves']), colors.HexColor('#fffbe6'))]
-                if s['bancas']:
-                    E.append(Paragraph('Banca / ano / quantidade', st['h3']))
-                    cab = ['Ano', 'Quantidade'] if UN else ['Banca', 'Anos (quantidade)']
-                    tb = Table([[Paragraph(f'<b>{c_}</b>', st['box']) for c_ in cab]] + [[Paragraph(c_, st['box']) for c_ in l] for l in tabela_bancas(s, UN)], colWidths=[40 * mm, 60 * mm] if UN else [35 * mm, 135 * mm], hAlign='LEFT')
-                    tb.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, 0), colors.HexColor('#dfe8f5')), ('GRID', (0, 0), (-1, -1), 0.4, BORDA)])); E.append(tb)
                 if s['pontos']:
                     E.append(Paragraph('O que a banca cobra <font size=8 color="#5b6577">(★ = pontos mais repetidos nas questões)</font>', st['h3']))
                     for x in s['pontos']: E.append(Paragraph('•&nbsp; ' + rich(x), ParagraphStyle('li2', parent=st['txt'], leftIndent=10, firstLineIndent=-8)))
@@ -319,8 +331,7 @@ def render(ap, pdf, md):
                 if s.get('merge_cp') and s.get('cob2'):
                     E.append(Paragraph('Como já foi cobrado', st['h3']))
                     for q_ in s['cob2']:
-                        pergunta = limpa_q(q_['enun']) + ((' ' + ' '.join(q_['alts'])) if q_['alts'] else '')
-                        E += [caixa('Questão' + (' inédita.' if q_['ined'] else f' — {q_["banca"]} / {q_["ano"]}.'), f'{pergunta[:900]} **Gabarito:** {q_["gab"]}. ' + (f'**Justificativa:** {q_["just"]}' if q_['just'] else ''), FUNDO), Spacer(1, 2)]
+                        E += [caixa_q('Questão' + (' inédita.' if q_['ined'] else f' — {q_["banca"]} / {q_["ano"]}.'), q_), Spacer(1, 4)]
                 if (s.get('merge') or s.get('merge_cp')) and s.get('checklist'): E += [Paragraph('Checklist de fixação', st['h3'])] + [Paragraph('☐&nbsp; ' + rich(str(x)), ParagraphStyle('ck', parent=st['txt'], leftIndent=10, firstLineIndent=-10)) for x in s['checklist']]
             E.append(PageBreak())
         # revisão final: só os assuntos do 1º nível, com palavras-chave e os pontos ★
@@ -397,21 +408,18 @@ def render(ap, pdf, md):
                 for a_ in s.get('artigos', []):
                     L += [f'**{a_["rot"]} · {a_["sg"]}**', ''] + lei_md(a_['linhas']) + ['']
                     for q_ in a_['cobradas']:
-                        pe = re.sub(r'\s+', ' ', re.sub(r'\*\*|==|~~', '', q_['enun'])).strip() + ((' ' + ' '.join(q_['alts'])) if q_['alts'] else '')
-                        L += [f'> **Como já foi cobrado' + (' (questão inédita)' if q_['ined'] else f' — {q_["banca"]} / {q_["ano"]}') + f':** {pe[:900]} **Gabarito:** {q_["gab"]}.' + (f' **Justificativa:** {plano(q_["just"])}' if q_['just'] else ''), '']
+                        L += qmd('Como já foi cobrado' + (' (questão inédita)' if q_['ined'] else f' — {q_["banca"]} / {q_["ano"]}'), q_)
                     if a_.get('peg'): L += [f'> **Pegadinha provável:** {plano(a_["peg"])}', '']
             elif s['lei']: L += ['**Texto da lei**', ''] + lei_md(s['lei']) + ['']
             elif s.get('aviso'): L += [f'> Atenção: {plano(s["aviso"])}', '']
             if s['chaves']: L += ['**Palavras-chave:** ' + ' · '.join(s['chaves']), '']
-            if s['bancas']: L += ['**Banca / ano / quantidade**', '', '| ' + ' | '.join(['Ano', 'Quantidade'] if un_ else ['Banca', 'Anos (quantidade)']) + ' |', '|---|---|'] + ['| ' + ' | '.join(l) + ' |' for l in tabela_bancas(s, un_)] + ['']
             if s['pontos']: L += ['**O que a banca cobra**', ''] + [f'- {plano(x)}' for x in s['pontos']] + ['']
             if s.get('macete'): L += [f'> Macete: {plano(s["macete"])}', '']
             if s.get('peg') and not s.get('merge'): L += [f'> Pegadinha: {plano(s["peg"])}', '']
             if s.get('merge_cp') and s.get('cob2'):
                 L += ['**Como já foi cobrado**', '']
                 for q_ in s['cob2']:
-                    pe = re.sub(r'\s+', ' ', re.sub(r'\*\*|==|~~', '', q_['enun'])).strip() + ((' ' + ' '.join(q_['alts'])) if q_['alts'] else '')
-                    L += ['> **Questão' + (' inédita' if q_['ined'] else f' — {q_["banca"]} / {q_["ano"]}') + f':** {pe[:900]} **Gabarito:** {q_["gab"]}.' + (f' **Justificativa:** {plano(q_["just"])}' if q_['just'] else ''), '']
+                    L += qmd('Questão' + (' inédita' if q_['ined'] else f' — {q_["banca"]} / {q_["ano"]}'), q_)
             if (s.get('merge') or s.get('merge_cp')) and s.get('checklist'): L += ['**Checklist de fixação**', ''] + [f'- [ ] {plano(str(x))}' for x in s['checklist']] + ['']
     open(md, 'w', encoding='utf-8').write('\n'.join(L))
 FONTES_BASE = ['Textos das leis consolidados e carregados na plataforma (Planalto, Senado e SINJ-DF); o dispositivo citado em cada tópico vem desse texto.',
@@ -427,7 +435,7 @@ def construir_cp():       # Contabilidade Pública: conteúdo autoral de tools/a
         rot = f'{n_} {t_}'; cn = int(n_.split('.')[0]); ct = t_.split(':')[0] if ('.' in n_ and ':' in t_) else t_
         sec = secao(rot, qs, 0, {}, 0, 8); sec['nivel'] = None; sec['sem_texto'] = False; sec['blocos'] = []
         cand = sorted(qs, key=lambda q: (q['ined'], not q['banca'].upper().startswith(BANCA_ALVO.upper()), -(int(q['ano']) if q['ano'].isdigit() else 0), len(q['enun'])))[:2]      # estrutura mesclada: 2 questões "como já foi cobrado" + checklist de fixação
-        sec['merge_cp'] = True; sec['cob2'] = [dict(banca=q['banca'], ano=q['ano'], ined=q['ined'], enun=q['enun'], alts=q['alts'], gab=q['gab'], just=q['just']) for q in cand]; sec['checklist'] = DADOS['cp'].get(n_, {}).get('checklist', [])
+        sec['merge_cp'] = True; sec['cob2'] = [dict(banca=q['banca'], ano=q['ano'], ined=q['ined'], enun=q['enun'], alts=q['alts'], gab=q['gab'], just=q['just'], res=q['res']) for q in cand]; sec['checklist'] = DADOS['cp'].get(n_, {}).get('checklist', [])
         for f in fs:
             k, _, sj = f.partition(':'); sel = [int(x) for x in sj.split(',')] if sj else None
             for j, b in enumerate(d.F[k]['secs']):
@@ -442,7 +450,7 @@ def construir_cp():       # Contabilidade Pública: conteúdo autoral de tools/a
     for k, x in enumerate(todas): x['id'] = f'scp{k}'
     for c in caps.values(): c['id'] = f'ccp{c["n"]}'
     rank = []      # sem páginas de ranking "Assuntos mais cobrados" em nenhuma apostila (usuário, 09/12/2026)
-    intro = ['Organizada pelos itens e subitens do edital de **Contabilidade Pública** (SEEC-DF 2019). Cada assunto traz o **resumo** da norma, tabelas de consulta, **palavras-chave**, os **pontos mais cobrados (★)**, a **pegadinha**, o **macete** e a estatística **Banca / ano / quantidade** das questões de prova real.']
+    intro = ['Organizada pelos itens e subitens do edital de **Contabilidade Pública** (SEEC-DF 2019). Cada assunto traz o **resumo** da norma, tabelas de consulta, **palavras-chave**, os **pontos mais cobrados (★)**, a **pegadinha**, o **macete** e **como já foi cobrado** (questões de prova real).']
     fontes = ['MCASP (Manual de Contabilidade Aplicada ao Setor Público), STN/Tesouro Transparente; NBC TSP (Estrutura Conceitual, 01, 03, 07, 08, 11, 12 e demais), CFC; Lei 4.320/1964 e LRF (LC 101/2000), Planalto.',
               f'Conferência em {HJ}: MCASP 11ª edição (Portaria Conjunta STN/SOF 26/2024, Parte I aplicada desde 1/1/2025) confirmada em fonte oficial; não foi possível confirmar se há edição mais nova. NBC TSP 34 (custos, em vigor desde 1/1/2024), conforme CFC.',
               'ATENÇÃO: em março de 2026 o CFC publicou 30 normas NBC TSP revisadas (R1, alinhadas ao Ipsasb), entre elas as NBC TSP 3, 4, 5, 6 e 8 a 33, além da NBC TSP 37 (ativo imobilizado). A página do CFC não informa a data de vigência nem o que mudou: o conteúdo desta apostila segue as versões anteriores e **deve ser conferido** nos textos R1 (cfc.org.br) antes da prova.',
@@ -528,18 +536,18 @@ def construir(cod):
         mat, cob = 'Direito Tributário', set(); nome = 'Direito Tributário'; slug = 'd-tributario'; arq = 'Direito_Tributario_apostila'
         sub = 'Apostila completa: a apostila de estudo ativo de 04/09 (Parte I, sem alteração) e os itens do edital que ela não cobre (Parte II): CTN, fontes, crédito tributário, lançamento, garantias, administração e dívida ativa'
         intro = ['Reúne em **uma só apostila** o Direito Tributário. A **Parte I** é a apostila de estudo ativo de 04/09, incluída **sem alteração** (itens 1, 3.1 a 3.4, 4.2, 4.3, 4.6.2 e 5). A **Parte II** traz os demais itens do edital, sem repetir o conteúdo da Parte I.',
-                 'Na Parte II, cada assunto traz o **texto literal** dos artigos mais cobrados, as **palavras-chave**, as **regras** que a banca explora (★ = mais repetidas), a **pegadinha** e o **macete**, o **nível de cobrança** (vermelho = alta, amarelo = média, verde = baixa), a tabela **Banca / ano / quantidade**, o selo **▲ recente** (2024 a 2026) e o botão **➤ Treinar este assunto**. O sumário e o ranking cobrem os dois blocos, com link para a página.']
+                 'Na Parte II, cada assunto traz o **texto literal** dos artigos mais cobrados, as **palavras-chave**, as **regras** que a banca explora (★ = mais repetidas), a **pegadinha** e o **macete**, o **nível de cobrança** (vermelho = alta, amarelo = média, verde = baixa), o selo **▲ recente** (2024 a 2026) e o botão **➤ Treinar este assunto**. O sumário e o ranking cobrem os dois blocos, com link para a página.']
         kart, cap, npts = 5, 1100, 8
     elif cod in GERAL:
         g_ = GERAL[cod]; mat, cob = g_['mat'], set(); nome = g_['nome']; slug = g_['slug']; arq = g_['arq']
         sub = f'Apostila pelos itens do edital de {nome}, com a apostila anterior em anexo'
-        intro = [f'Organizada pelos itens do edital de **{nome}**. **Todos os assuntos seguem o mesmo padrão**: **nível de cobrança** (vermelho = alta, amarelo = média, verde = baixa; **cinza = só questões inéditas**, que não contam), quantidade de questões, **Banca / ano / quantidade** só de prova real, resumo teórico, tabelas comparativas, análise **artigo por artigo** com 2 questões reais e a pegadinha provável, **palavras-chave**, pontos ★ e **checklist de fixação**.',
+        intro = [f'Organizada pelos itens do edital de **{nome}**. **Todos os assuntos seguem o mesmo padrão**: **nível de cobrança** (vermelho = alta, amarelo = média, verde = baixa; **cinza = só questões inéditas**, que não contam), quantidade de questões de prova real, resumo teórico, tabelas comparativas, análise **artigo por artigo** com 2 questões reais e a pegadinha provável, **palavras-chave**, pontos ★ e **checklist de fixação**.',
                  f'A apostila anterior de {nome} segue **sem alteração no Anexo**, no fim do PDF (páginas originais).']
         kart, cap, npts = 8, 1700, 12
     elif cod == 'civ':
         mat, cob = 'Direito Civil', set(); nome = 'Direito Civil'; slug = 'direito-civil'; arq = 'Direito_Civil_apostila'
         sub = 'Apostila completa pelos 20 itens do edital, com as 8 apostilas originais em anexo: LINDB, pessoas, bens, negócio jurídico, obrigações, contratos, direitos reais, posse, família e sucessões'
-        intro = ['Reúne em **uma só apostila** o Direito Civil, organizada pelos 20 itens do edital. **Todos os assuntos seguem o mesmo padrão**: **nível de cobrança** (vermelho = alta, amarelo = média, verde = baixa; **cinza = só questões inéditas**, que não contam), quantidade de questões de prova real e **Banca / ano / quantidade**, **texto literal** dos artigos mais cobrados, **palavras-chave**, **regras** que a banca explora (★ = mais repetidas), **pegadinha**, **macete** e botão ➤ Treinar.',
+        intro = ['Reúne em **uma só apostila** o Direito Civil, organizada pelos 20 itens do edital. **Todos os assuntos seguem o mesmo padrão**: **nível de cobrança** (vermelho = alta, amarelo = média, verde = baixa; **cinza = só questões inéditas**, que não contam), quantidade de questões de prova real, **texto literal** dos artigos mais cobrados, **palavras-chave**, **regras** que a banca explora (★ = mais repetidas), **pegadinha**, **macete** e botão ➤ Treinar.',
                  'As 8 apostilas de Direito Civil que já existiam (LINDB, pessoas naturais, domicílio, pessoas jurídicas, bens, negócio jurídico, atos ilícitos e responsabilidade civil, prescrição e decadência) seguem **sem alteração no Anexo**, no fim do PDF; cada assunto coberto por elas traz o link “Teoria completa” para a teoria completa.']
         kart, cap, npts = 8, 1700, 12
     else:

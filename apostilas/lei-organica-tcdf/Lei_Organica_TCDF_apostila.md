@@ -65,9 +65,37 @@ d) dos dirigentes de entidades dotadas de personalidade jurídica de direito pri
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024:** 4) Em relação à natureza, competência e jurisdição do TCDF, segundo a sua lei orgânica, julgue o item seguinte. Compete ao TCDF julgar as contas do governador do DF e dos demais administradores de valores públicos. **Gabarito:** Errado. **Justificativa:** As contas do governador são apreciadas por parecer prévio, e não julgadas pelo Tribunal; o julgamento é da Câmara Legislativa.
+> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024**
+>
+> 4) Em relação à natureza, competência e jurisdição do TCDF, segundo a sua lei orgânica, julgue o item seguinte. Compete ao TCDF julgar as contas do governador do DF e dos demais administradores de valores públicos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** ▸ **I** · LC 1/1994
+>
+> 📌 As contas do governador são ==apreciadas== por parecer prévio, e não ~~julgadas~~ pelo Tribunal; o julgamento é da Câmara Legislativa.
+>
+> 🔑 contas do governador · julgar · administradores de valores públicos
+>
+> 💡 Governador: parecer prévio. Demais responsáveis: julgamento.
+>
 
-> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024:** 3) Em relação à natureza, competência e jurisdição do TCDF, segundo a sua lei orgânica, julgue o item seguinte. O TCDF pode fiscalizar de ofício irregularidade na aplicação de recurso público distrital, independentemente da iniciativa de qualquer órgão ou autoridade. **Gabarito:** Certo. **Justificativa:** O Tribunal age de ofício diante de indício de irregularidade em despesa pública, sem depender de provocação.
+> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024**
+>
+> 3) Em relação à natureza, competência e jurisdição do TCDF, segundo a sua lei orgânica, julgue o item seguinte. O TCDF pode fiscalizar de ofício irregularidade na aplicação de recurso público distrital, independentemente da iniciativa de qualquer órgão ou autoridade.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** ▸ **§ 3º** · LC 1/1994
+>
+> 📌 O Tribunal age ==de ofício== diante de indício de irregularidade em despesa pública, sem depender de provocação.
+>
+> 🔑 fiscalizar de ofício · irregularidade · independentemente da iniciativa
+>
 
 **Art. 6 · LC 1**
 
@@ -90,9 +118,39 @@ VII – os sucessores dos administradores e responsáveis a que se refere este a
 VIII – os representantes do Distrito Federal ou do Poder Público na Assembléia Geral das empresas estatais e sociedades anônimas de cujo capital o Distrito Federal ou o Poder Público participem, solidariamente, com os membros dos Conselhos Fiscal e de Administração, pela prática de atos de gestão ruinosa ou liberalidade à custa das respectivas sociedades.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** A competência do TCDF pode alcançar pessoas físicas e pessoas jurídicas da iniciativa privada. **Gabarito:** Certo. **Justificativa:** A jurisdição abrange pessoas jurídicas de direito privado que recebam contribuições e prestem serviço de interesse público ou social.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> A competência do TCDF pode alcançar pessoas físicas e pessoas jurídicas da iniciativa privada.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6** ▸ **IV** · LC 1/1994
+>
+> 📌 A jurisdição abrange ==pessoas jurídicas de direito privado== que recebam contribuições e prestem serviço de interesse público ou social.
+>
+> 🔑 pessoas físicas · pessoas jurídicas · iniciativa privada · competência do TCDF
+>
 
-> **Como já foi cobrado — AprovaLegis / 2026:** Nos termos da Lei Orgânica do TCDF, a jurisdição do Tribunal abrange qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos do Distrito Federal ou pelos quais este responda, ou que, em nome deste, assuma obrigações de natureza pecuniária, alcançando também os herdeiros dos responsáveis, até o limite do valor do patrimônio transferido. **Gabarito:** Certo. **Justificativa:** A jurisdição do Tribunal alcança quem utilize, arrecade, guarde ou administre dinheiros públicos e os sucessores dos responsáveis, até o limite do patrimônio transferido.
+> **Como já foi cobrado — AprovaLegis / 2026**
+>
+> Nos termos da Lei Orgânica do TCDF, a jurisdição do Tribunal abrange qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos do Distrito Federal ou pelos quais este responda, ou que, em nome deste, assuma obrigações de natureza pecuniária, alcançando também os herdeiros dos responsáveis, até o limite do valor do patrimônio transferido.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6º** ▸ **I e VII** · LC 1/1994
+>
+> 📌 A jurisdição do Tribunal alcança quem utilize, arrecade, guarde ou administre dinheiros públicos e os sucessores dos responsáveis, até o limite do patrimônio transferido.
+>
+> 🔑 jurisdição do Tribunal · sucessores dos responsáveis · limite do patrimônio transferido · pessoa física ou jurídica
+>
+> ⚠️ Retirar o limite do patrimônio ou excluir os herdeiros da jurisdição.
+>
+> 💡 Herdeiro responde até o que recebeu.
+>
 
 **Art. 45 · LC 1**
 
@@ -111,9 +169,39 @@ III – aplicará ao responsável a multa prevista no inciso II do art. 57 desta
 § 3º Se a ==Câmara Legislativa== ou o Poder Executivo, no prazo de noventa dias, não efetivar as medidas previstas no parágrafo anterior, o Tribunal decidirá a respeito da sustação do contrato.
 
 
-> **Como já foi cobrado — CEBRASPE / 2002:** Caso identifique irregularidade grave em determinado contrato celebrado pelo DF, e desde que tenha assegurado à empresa contratada o direito ao contraditório e à ampla defesa, o TCDF possui competência para determinar que o DF anule o contrato. **Gabarito:** Certo. **Justificativa:** Verificada a ilegalidade, o Tribunal assina prazo para o responsável adotar as providências; sustar contrato é ato da Câmara Legislativa.
+> **Como já foi cobrado — CEBRASPE / 2002**
+>
+> Caso identifique irregularidade grave em determinado contrato celebrado pelo DF, e desde que tenha assegurado à empresa contratada o direito ao contraditório e à ampla defesa, o TCDF possui competência para determinar que o DF anule o contrato.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 45** ▸ **§ 3º** · LC 1/1994
+>
+> 📌 Verificada a ilegalidade, o Tribunal ==assina prazo== para o responsável adotar as providências; sustar contrato é ato da Câmara Legislativa.
+>
+> 🔑 determinar · contrato · contraditório
+>
+> ⚠️ Anular contrato não é sustá-lo: a sustação cabe à Câmara Legislativa; o Tribunal determina as providências para o exato cumprimento da lei.
+>
 
-> **Como já foi cobrado — AprovaLegis / 2026:** No exercício do controle externo, o TCDF, ao constatar ilegalidade em contrato administrativo celebrado por órgão do Distrito Federal, deve assinar prazo para a adoção das providências necessárias e, não atendido, sustar diretamente a execução do contrato, comunicando a decisão à Câmara Legislativa do Distrito Federal. **Gabarito:** Errado. **Justificativa:** Verificada ilegalidade: TCDF assina prazo de 90 dias; se não for atendido, comunica à Câmara Legislativa, a quem cabe sustar o contrato.
+> **Como já foi cobrado — AprovaLegis / 2026**
+>
+> No exercício do controle externo, o TCDF, ao constatar ilegalidade em contrato administrativo celebrado por órgão do Distrito Federal, deve assinar prazo para a adoção das providências necessárias e, não atendido, sustar diretamente a execução do contrato, comunicando a decisão à Câmara Legislativa do Distrito Federal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 45** ▸ **§ 2º** · LC 1/1994
+>
+> 📌 Verificada ilegalidade: TCDF assina prazo de 90 dias; se não for atendido, comunica à Câmara Legislativa, a quem cabe sustar o contrato.
+>
+> 🔑 sustação de contrato · Câmara Legislativa · prazo para providências · ato administrativo × contrato
+>
+> 💡 Contrato: quem susta é a Câmara.
+>
 
 **Art. 17 · LC 1**
 
@@ -144,18 +232,74 @@ b) do terceiro que, como contratante ou parte interessada na prática do mesmo a
 § 3º Verificada a ocorrência prevista no parágrafo anterior deste artigo, o Tribunal providenciará a imediata remessa de cópia da documentação pertinente ao órgão competente, para ajuizamento das ações civis e penais cabíveis. Subseção I Contas Regulares
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** Julgue o item a seguir, à luz da Lei Orgânica do Tribunal de Contas do Distrito Federal. As contas serão julgadas irregulares quando evidenciarem impropriedade ou falta de natureza formal, ainda que dessa irregularidade não resulte dano ao erário. **Gabarito:** Errado. **Justificativa:** Impropriedade ou falta formal sem dano gera contas regulares com ressalva, e não irregulares.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> Julgue o item a seguir, à luz da Lei Orgânica do Tribunal de Contas do Distrito Federal. As contas serão julgadas irregulares quando evidenciarem impropriedade ou falta de natureza formal, ainda que dessa irregularidade não resulte dano ao erário.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 17** ▸ **II** · LC 1/1994
+>
+> 📌 Impropriedade ou falta formal sem dano gera contas ==regulares com ressalva==, e não ~~irregulares~~.
+>
+> 🔑 falta de natureza formal · dano ao erário · irregulares
+>
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** De acordo com a Lei Orgânica do TCDF, no julgamento de contas, a identificação de impropriedade de natureza formal da qual não resulte dano ao erário conduz necessariamente ao julgamento pela irregularidade das contas, embora dispense a imputação de débito ao responsável. **Gabarito:** Errado. **Justificativa:** Impropriedade formal sem dano leva a contas regulares com ressalva, e não a contas irregulares.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> De acordo com a Lei Orgânica do TCDF, no julgamento de contas, a identificação de impropriedade de natureza formal da qual não resulte dano ao erário conduz necessariamente ao julgamento pela irregularidade das contas, embora dispense a imputação de débito ao responsável.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 17** ▸ **II** · LC 1/1994
+>
+> 📌 Impropriedade formal sem dano leva a contas ==regulares com ressalva==, e não a contas ~~irregulares~~.
+>
+> 🔑 impropriedade de natureza formal · dano ao erário · irregularidade das contas
+>
 
 **Art. 3 · LC 1**
 
 **Art. 3º** Ao Tribunal de Contas, no âmbito de sua competência e jurisdição, assiste o poder de normatizar, podendo, em conseqüência, expedir atos e instruções sobre matéria de suas atribuições e sobre a organização dos processos que lhe devam ser submetidos, obrigando ao seu cumprimento, sob pena de responsabilidade.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** A Lei Orgânica do TCDF, bem como seu Regimento Interno, confere poder normativo ao TCDF sobre matéria de suas atribuições e sobre a organização dos processos que lhe devam ser submetidos, entretanto, segundo o STF, essa atribuição normativa dos tribunais de contas inova a ordem jurídica e viola o princípio da legalidade. **Gabarito:** Errado. **Justificativa:** O poder normativo dos tribunais de contas é regulamentar interno, voltado a seus processos; não inova a ordem jurídica nem viola a legalidade.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> A Lei Orgânica do TCDF, bem como seu Regimento Interno, confere poder normativo ao TCDF sobre matéria de suas atribuições e sobre a organização dos processos que lhe devam ser submetidos, entretanto, segundo o STF, essa atribuição normativa dos tribunais de contas inova a ordem jurídica e viola o princípio da legalidade.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · LC 1/1994
+>
+> 📌 O poder normativo dos tribunais de contas é ==regulamentar interno==, voltado a seus processos; não ~~inova~~ a ordem jurídica nem ~~viola~~ a legalidade.
+>
+> 🔑 poder normativo · ordem jurídica · legalidade
+>
+> ⚠️ Tese de jurisprudência do STF; a lei apenas reconhece o poder de normatizar no âmbito da competência do Tribunal.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Conforme a Lei Orgânica do Tribunal de Contas do Distrito Federal, esse tribunal tem a competência de expedir atos e instruções a respeito de matéria de suas atribuições e da organização dos processos que lhe devam ser submetidos. Assim, o Tribunal de Contas do Distrito Federal pode estabelecer rito próprio para o julgamento de suas próprias contas, estabelecendo, por exemplo, quórum qualificado para a sua aprovação. **Gabarito:** Errado. **Justificativa:** Normatizar processos não autoriza rito próprio para o julgamento das próprias contas do Tribunal.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Conforme a Lei Orgânica do Tribunal de Contas do Distrito Federal, esse tribunal tem a competência de expedir atos e instruções a respeito de matéria de suas atribuições e da organização dos processos que lhe devam ser submetidos. Assim, o Tribunal de Contas do Distrito Federal pode estabelecer rito próprio para o julgamento de suas próprias contas, estabelecendo, por exemplo, quórum qualificado para a sua aprovação.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · LC 1/1994
+>
+> 📌 Normatizar processos não autoriza ~~rito próprio~~ para o julgamento das ==próprias contas== do Tribunal.
+>
+> 🔑 expedir atos e instruções · organização dos processos · rito próprio · próprias contas
+>
+> ⚠️ Gabarito conferido no Regimento Interno atualizado e na Lei Orgânica. O texto carregado não trata do julgamento das contas do próprio Tribunal.
+>
 
 **Art. 39 · LC 1**
 
@@ -168,18 +312,70 @@ II – concessão inicial de aposentadorias, reformas e pensões, bem como de me
 Parágrafo único. Os atos a que se refere este artigo serão apreciados pelo Tribunal, na forma estabelecida no Regimento Interno.
 
 
-> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024:** 13) Em relação às competências do Tribunal de Contas do Distrito Federal (TCDF), julgue o item a seguir, de acordo com a Lei Orgânica do TCDF. Compete ao TCDF apreciar, para fins de registro, a legalidade dos atos de admissão dos empregados públicos das empresas estatais do Distrito Federal, bem como a legalidade das respectivas aposentadorias. **Gabarito:** Errado. **Justificativa:** O Tribunal registra a admissão de pessoal estatal, mas as aposentadorias de empregados públicos são do regime geral e ficam fora do registro.
+> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024**
+>
+> 13) Em relação às competências do Tribunal de Contas do Distrito Federal (TCDF), julgue o item a seguir, de acordo com a Lei Orgânica do TCDF. Compete ao TCDF apreciar, para fins de registro, a legalidade dos atos de admissão dos empregados públicos das empresas estatais do Distrito Federal, bem como a legalidade das respectivas aposentadorias.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 39** ▸ **II** · LC 1/1994
+>
+> 📌 O Tribunal registra a ==admissão== de pessoal estatal, mas as ~~aposentadorias~~ de empregados públicos são do regime geral e ficam fora do registro.
+>
+> 🔑 empregados públicos · empresas estatais · admissão · aposentadorias
+>
 
-> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024:** 5) Em relação à natureza, competência e jurisdição do TCDF, segundo a sua lei orgânica, julgue o item seguinte. Diferentemente do que ocorre com os atos de concessão de aposentadoria por tempo de contribuição, os atos de concessão de aposentadoria por invalidez não são registrados pelo TCDF, uma vez que seguem o rito próprio conduzido pela junta médica oficial do órgão. **Gabarito:** Errado. **Justificativa:** Toda concessão inicial de aposentadoria passa por registro, inclusive a por invalidez; a lei não cria a exceção de atos não registrados.
+> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024**
+>
+> 5) Em relação à natureza, competência e jurisdição do TCDF, segundo a sua lei orgânica, julgue o item seguinte. Diferentemente do que ocorre com os atos de concessão de aposentadoria por tempo de contribuição, os atos de concessão de aposentadoria por invalidez não são registrados pelo TCDF, uma vez que seguem o rito próprio conduzido pela junta médica oficial do órgão.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 39** ▸ **II** · LC 1/1994
+>
+> 📌 Toda concessão inicial de aposentadoria passa por ==registro==, inclusive a por invalidez; a lei não cria a exceção de atos ~~não registrados~~.
+>
+> 🔑 aposentadoria por invalidez · registrados · concessão de aposentadoria
+>
 
 **Art. 21 · LC 1**
 
 **Art. 21.** As contas serão consideradas ==iliquidáveis== quando caso fortuito ou de força maior, comprovadamente alheio à vontade do responsável, tornar materialmente impossível o julgamento de mérito a que se refere o art. 17 desta Lei Complementar.
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** As contas serão consideradas iliquidáveis quando caso fortuito ou de força maior, ainda que relacionado à atuação do responsável, tornar materialmente impossível o julgamento de mérito das contas. **Gabarito:** Errado. **Justificativa:** Contas iliquidáveis exigem caso fortuito ou força maior comprovadamente alheio à vontade do responsável, e não relacionado à atuação dele.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> As contas serão consideradas iliquidáveis quando caso fortuito ou de força maior, ainda que relacionado à atuação do responsável, tornar materialmente impossível o julgamento de mérito das contas.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 21** · LC 1/1994
+>
+> 📌 Contas iliquidáveis exigem caso fortuito ou força maior ==comprovadamente alheio à vontade== do responsável, e não ~~relacionado à atuação~~ dele.
+>
+> 🔑 iliquidáveis · caso fortuito · força maior · julgamento de mérito
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O TCDF poderá considerar as contas de um ordenador de despesas como iliquidáveis se este demonstrar que os livros contábeis foram destruídos por incêndio fortuito, mesmo que seja provada a existência de cópias digitais de segurança em poder do órgão de controle interno. **Gabarito:** Errado. **Justificativa:** Contas só são iliquidáveis quando caso fortuito ou força maior torna materialmente impossível o julgamento de mérito; havendo cópias digitais que permitam julgar, não há impossibilidade.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O TCDF poderá considerar as contas de um ordenador de despesas como iliquidáveis se este demonstrar que os livros contábeis foram destruídos por incêndio fortuito, mesmo que seja provada a existência de cópias digitais de segurança em poder do órgão de controle interno.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 21** · LC 1/1994
+>
+> 📌 Contas só são ==iliquidáveis== quando caso fortuito ou força maior torna ==materialmente impossível== o julgamento de mérito; havendo ~~cópias digitais~~ que permitam julgar, não há impossibilidade.
+>
+> 🔑 iliquidáveis · incêndio fortuito · cópias digitais de segurança
+>
 
 **Art. 9 · LC 1**
 
@@ -192,24 +388,41 @@ Parágrafo único. Os atos a que se refere este artigo serão apreciados pelo Tr
 § 3º Se o dano for de valor inferior à quantia referida no parágrafo anterior, a ==tomada de contas especial== será anexada ao processo da respectiva tomada ou prestação de contas anual do administrador ou ordenador de despesa, para julgamento em conjunto.
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** Diante da ocorrência de dano ao Erário que enseje tomada de contas especial, o valor do prejuízo influencia a forma de encaminhamento do processo ao TCDF, pois, sendo o dano inferior ao limite anualmente fixado pelo Tribunal, a tomada de contas especial será anexada à respectiva tomada ou prestação de contas anual para julgamento em conjunto. **Gabarito:** Certo. **Justificativa:** Dano abaixo do limite fixado pelo Tribunal faz a tomada de contas especial ser anexada às contas anuais, para julgamento conjunto.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> Diante da ocorrência de dano ao Erário que enseje tomada de contas especial, o valor do prejuízo influencia a forma de encaminhamento do processo ao TCDF, pois, sendo o dano inferior ao limite anualmente fixado pelo Tribunal, a tomada de contas especial será anexada à respectiva tomada ou prestação de contas anual para julgamento em conjunto.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 9** ▸ **§ 3º** · LC 1/1994
+>
+> 📌 Dano abaixo do limite fixado pelo Tribunal faz a tomada de contas especial ser ==anexada== às contas anuais, para julgamento conjunto.
+>
+> 🔑 tomada de contas especial · limite · anexada · julgamento em conjunto
+>
+> 💡 Dano alto: vai direto ao Tribunal. Dano baixo: anexa às contas anuais.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Caso a autoridade administrativa verifique a ocorrência de desvio de bens públicos distritais em valor inferior ao limite mínimo de alçada fixado anualmente pelo TCDF, a instauração da tomada de contas especial fica dispensada, devendo o débito ser considerado quitado por razões de economia processual. **Gabarito:** Errado. **Justificativa:** Dano abaixo do limite de alçada não é dispensado nem quitado: a tomada de contas especial é anexada às contas anuais do administrador, para julgamento em conjunto.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Caso a autoridade administrativa verifique a ocorrência de desvio de bens públicos distritais em valor inferior ao limite mínimo de alçada fixado anualmente pelo TCDF, a instauração da tomada de contas especial fica dispensada, devendo o débito ser considerado quitado por razões de economia processual.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 9º** ▸ **§ 3º** · LC 1/1994
+>
+> 📌 Dano abaixo do limite de alçada não é ~~dispensado~~ nem ~~quitado~~: a tomada de contas especial é ==anexada== às contas anuais do administrador, para julgamento em conjunto.
+>
+> 🔑 tomada de contas especial · limite mínimo de alçada · débito
+>
+> 💡 Dano pequeno: anexa, não perdoa.
+>
 
 **Palavras-chave:** câmara legislativa · parecer prévio · tomada de contas especial · cinco anos · iliquidáveis · consulta · iniciativa própria · recursos federais
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (35), 1994 (14) — total 49 |
-| CEBRASPE | 2021 (8), 2002 (6), 2023 (3), 2022 (1), 2017 (1), 2006 (1) — total 20 |
-| Gran Cursos Online | 2026 (12) — total 12 |
-| AprovaLegis | 2026 (6) — total 6 |
-| CEBRASPE, Auditor de Controle Externo | 2024 (5), 2023 (1) — total 6 |
-| Estratégia Concursos | 2026 (2), 2023 (1) — total 3 |
-| CEBRASPE, Procurador do Ministério Público de Contas | 2024 (1) — total 1 |
-| CEBRASPE, Analista | 2023 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -268,18 +481,70 @@ O Tribunal de Contas compõe-se de sete Conselheiros (art. 62). Os Auditores nã
 § 3º O ==Auditor==, quando em substituição a Conselheiro, terá as mesmas garantias, prerrogativas e impedimentos do titular e, no exercício das demais atribuições da judicatura, as de ==Juiz de Direito== da Justiça do Distrito Federal e Territórios.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Os auditores podem ser convocados para substituir conselheiro na ausência e impedimentos deste, para completar quórum dos colegiados, bem como em caso de vacância do cargo do conselheiro. **Gabarito:** Certo. **Justificativa:** O Auditor é convocado nas ausências e impedimentos, para completar quórum e na vacância do cargo de Conselheiro.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Os auditores podem ser convocados para substituir conselheiro na ausência e impedimentos deste, para completar quórum dos colegiados, bem como em caso de vacância do cargo do conselheiro.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 63** · LC 1/1994
+>
+> 📌 O Auditor é convocado nas ausências e impedimentos, para ==completar quórum== e na vacância do cargo de Conselheiro.
+>
+> 🔑 completar quórum · vacância · ausência e impedimentos
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Os conselheiros, em suas ausências ou impedimentos por motivo de licença, férias ou outro afastamento legal, desde que por prazo superior a trinta e cinco dias, poderão ser substituídos pelos auditores, observada a ordem de antiguidade no cargo. **Gabarito:** Errado. **Justificativa:** A substituição por Auditor exige afastamento por prazo superior a trinta dias, e não trinta e cinco dias.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Os conselheiros, em suas ausências ou impedimentos por motivo de licença, férias ou outro afastamento legal, desde que por prazo superior a trinta e cinco dias, poderão ser substituídos pelos auditores, observada a ordem de antiguidade no cargo.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 63** · LC 1/1994
+>
+> 📌 A substituição por Auditor exige afastamento por prazo ==superior a trinta dias==, e não ~~trinta e cinco~~ dias.
+>
+> 🔑 trinta e cinco dias · auditores · antiguidade
+>
 
 **Art. 62 · LC 1**
 
 **Art. 62.** O Tribunal de Contas compõe-se de ==sete Conselheiros==.
 
 
-> **Como já foi cobrado — CEBRASPE / 2002:** O TCDF é integrado por sete conselheiros e três auditores. **Gabarito:** Errado. **Justificativa:** O Tribunal compõe-se de sete Conselheiros, sem auditores na composição; estes são três e apenas os substituem.
+> **Como já foi cobrado — CEBRASPE / 2002**
+>
+> O TCDF é integrado por sete conselheiros e três auditores.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 62** · LC 1/1994
+>
+> 📌 O Tribunal compõe-se de ==sete Conselheiros==, sem ~~auditores~~ na composição; estes são três e apenas os substituem.
+>
+> 🔑 sete conselheiros · três auditores · integrado
+>
 
-> **Como já foi cobrado — Elaboração própria / 1994:** O TCDF é composto por sete Conselheiros, aos quais se somam três Auditores (Conselheiros-Substitutos), estes últimos não integrando numericamente a composição orgânica principal do Tribunal. **Gabarito:** Certo. **Justificativa:** O Tribunal compõe-se de sete Conselheiros; os Auditores não entram nessa composição numérica.
+> **Como já foi cobrado — Elaboração própria / 1994**
+>
+> O TCDF é composto por sete Conselheiros, aos quais se somam três Auditores (Conselheiros-Substitutos), estes últimos não integrando numericamente a composição orgânica principal do Tribunal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 62** · LC 1/1994
+>
+> 📌 O Tribunal compõe-se de ==sete== Conselheiros; os Auditores não entram nessa composição numérica.
+>
+> 🔑 sete Conselheiros · Auditores · composição
+>
 
 **Art. 121 · RI TCDF**
 
@@ -288,7 +553,22 @@ O Tribunal de Contas compõe-se de sete Conselheiros (art. 62). Os Auditores nã
 Parágrafo único. Se o Conselheiro escolhido se declarar impedido ou em suspeição ou se vier a entrar em licença para tratamento de saúde, será designado substituto, obedecido o mesmo critério, sem prejuízo da designação daquele no exercício seguinte.
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Cabe ao TCDF apreciar, por meio de parecer prévio, as contas anualmente prestadas pelo governador do Distrito Federal, devendo o relator das contas ser definido por meio de rodízio entre os conselheiros efetivos e substitutos, aplicando-se o critério da ordem decrescente de antiguidade. **Gabarito:** Errado. **Justificativa:** O rodízio da relatoria das contas do governador é entre conselheiros efetivos, por antiguidade decrescente, sem substitutos.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Cabe ao TCDF apreciar, por meio de parecer prévio, as contas anualmente prestadas pelo governador do Distrito Federal, devendo o relator das contas ser definido por meio de rodízio entre os conselheiros efetivos e substitutos, aplicando-se o critério da ordem decrescente de antiguidade.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 121** · RI TCDF
+>
+> 📌 O rodízio da relatoria das contas do governador é entre ==conselheiros efetivos==, por antiguidade decrescente, sem ~~substitutos~~.
+>
+> 🔑 rodízio · relator das contas · antiguidade · conselheiros efetivos
+>
+> ⚠️ Gabarito conferido no Regimento Interno atualizado e na Lei Orgânica. O texto carregado fixa rodízio por antiguidade e só prevê substituto em caso de impedimento, sem tratar da exclusão dos substitutos.
+>
 
 **Art. 30 · RI TCDF**
 
@@ -297,7 +577,20 @@ Parágrafo único. Se o Conselheiro escolhido se declarar impedido ou em suspei�
 Parágrafo único. O cargo de Conselheiro, no caso de ==vacância==, será exercido, até seu provimento, por ==Auditor==, mediante convocação do Presidente, observado o disposto neste artigo.
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** Nas ausências ou impedimentos dos Conselheiros do TCDF, a convocação dos Auditores para substituí-los deverá observar a ordem de antiguidade no cargo, utilizando-se, sucessivamente, como critérios de desempate, o maior tempo de serviço público e a maior idade. **Gabarito:** Errado. **Justificativa:** Desempate: antiguidade no cargo, depois maior idade e, só afinal, maior tempo de serviço público.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> Nas ausências ou impedimentos dos Conselheiros do TCDF, a convocação dos Auditores para substituí-los deverá observar a ordem de antiguidade no cargo, utilizando-se, sucessivamente, como critérios de desempate, o maior tempo de serviço público e a maior idade.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 30** · RI TCDF
+>
+> 📌 Desempate: antiguidade no cargo, depois ==maior idade== e, só afinal, ~~maior tempo de serviço público~~.
+>
+> 🔑 convocação dos Auditores · ordem de antiguidade · critérios de desempate · maior idade
+>
 
 **Art. 60 · LODF**
 
@@ -328,7 +621,22 @@ XI - dar posse ao Governador e Vice-Governador e conhecer da renúncia de qualqu
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Estratégia Concursos / 2023:** Acerca da organização do TCDF, nos termos da Lei Orgânica do Tribunal e da Lei Orgânica do Distrito Federal, julgue os itens a seguir. Compete à Câmara Legislativa do Distrito Federal escolher quatro entre os sete membros do Tribunal de Contas do Distrito Federal e aprovar, em votação ostensiva, após arguição em sessão pública, a escolha dos titulares do cargo de conselheiros da Corte de Contas indicados pelo Governador. **Gabarito:** Certo. **Justificativa:** Cabe à Câmara Legislativa escolher quatro dos sete conselheiros e aprovar, em votação ostensiva, após arguição pública, os indicados pelo Governador.
+> **Como já foi cobrado — Estratégia Concursos / 2023**
+>
+> Acerca da organização do TCDF, nos termos da Lei Orgânica do Tribunal e da Lei Orgânica do Distrito Federal, julgue os itens a seguir. Compete à Câmara Legislativa do Distrito Federal escolher quatro entre os sete membros do Tribunal de Contas do Distrito Federal e aprovar, em votação ostensiva, após arguição em sessão pública, a escolha dos titulares do cargo de conselheiros da Corte de Contas indicados pelo Governador.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 60** ▸ **XVIII** · LODF
+>
+> 📌 Cabe à Câmara Legislativa escolher quatro dos sete conselheiros e aprovar, em ==votação ostensiva==, após arguição pública, os indicados pelo Governador.
+>
+> 🔑 votação ostensiva · quatro entre os sete · arguição em sessão pública
+>
+> ⚠️ Gabarito ajustado ao texto do dispositivo carregado. Constava Errado. **Gabarito resolvido por IA**, sem gabarito oficial (confiança média): **conferir** na norma.
+>
 
 **Art. 237 · RI TCDF**
 
@@ -339,7 +647,22 @@ XI - dar posse ao Governador e Vice-Governador e conhecer da renúncia de qualqu
 § 2º Os levantamentos e inspeções serão realizados por autorização ou determinação do Plenário, do relator ou, na hipótese do art. 16, inciso XIV, deste Regimento, do Presidente, independentemente de programação, observada a disponibilidade dos recursos humanos e materiais necessários.
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Os relatores possuem competência para autorizar diretamente, independentemente de deliberação do Plenário do TCDF, levantamentos e inspeções. **Gabarito:** Certo. **Justificativa:** Levantamentos e inspeções podem ser autorizados diretamente pelo relator, sem prévia deliberação do Plenário.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Os relatores possuem competência para autorizar diretamente, independentemente de deliberação do Plenário do TCDF, levantamentos e inspeções.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 237** ▸ **§ 2º** · RI TCDF
+>
+> 📌 Levantamentos e inspeções podem ser autorizados diretamente pelo ==relator==, sem prévia deliberação do ==Plenário==.
+>
+> 🔑 relatores · levantamentos · inspeções · Plenário
+>
+> ⚠️ Gabarito conferido no Regimento Interno atualizado e na Lei Orgânica. Levantamentos e inspeções são autorizados pelo Plenário, pelo relator ou, em hipótese prevista, pelo Presidente.
+>
 
 **Art. 4 · LC 1**
 
@@ -366,7 +689,20 @@ VII – elaborar e propor à Câmara Legislativa outros projetos de lei de seu i
 § 3º Mediante representação fundamentada de Conselheiro efetivo, poderá ocorrer substituição de ocupantes dos cargos de que trata o parágrafo anterior.
 
 
-> **Como já foi cobrado — CEBRASPE / 2014:** Compete exclusivamente ao TCDF conceder a conselheiro e auditor licença para tratamento de saúde, que, se for superior ao prazo de seis meses, dependerá de inspeção por junta médica. **Gabarito:** Certo. **Justificativa:** A licença para tratamento de saúde de conselheiro e auditor é de competência exclusiva do Tribunal, com junta médica acima de seis meses.
+> **Como já foi cobrado — CEBRASPE / 2014**
+>
+> Compete exclusivamente ao TCDF conceder a conselheiro e auditor licença para tratamento de saúde, que, se for superior ao prazo de seis meses, dependerá de inspeção por junta médica.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4º** ▸ **VI** · LC 1/1994
+>
+> 📌 A licença para tratamento de saúde de conselheiro e auditor é de ==competência exclusiva== do Tribunal, com junta médica acima de ==seis meses==.
+>
+> 🔑 exclusivamente · licença para tratamento de saúde · junta médica · seis meses
+>
 
 **Art. 67 · LC 1**
 
@@ -389,20 +725,22 @@ VII – elaborar e propor à Câmara Legislativa outros projetos de lei de seu i
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024:** 73) A respeito da composição do TCDF, do seu Plenário, das suas câmaras e das competências do seu presidente, julgue o item que se seguem. O auditor, ao substituir um conselheiro, terá as mesmas garantias e prerrogativas do titular, não podendo, entretanto, tomar parte nas eleições para presidente do TCDF. **Gabarito:** Certo. **Justificativa:** O auditor substituto tem as garantias do titular, mas só conselheiros titulares votam na eleição do presidente.
+> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024**
+>
+> 73) A respeito da composição do TCDF, do seu Plenário, das suas câmaras e das competências do seu presidente, julgue o item que se seguem. O auditor, ao substituir um conselheiro, terá as mesmas garantias e prerrogativas do titular, não podendo, entretanto, tomar parte nas eleições para presidente do TCDF.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 67** ▸ **§ 8º** · LC 1/1994
+>
+> 📌 O auditor substituto tem as garantias do titular, mas ==só conselheiros titulares== votam na eleição do presidente.
+>
+> 🔑 auditor · mesmas garantias · eleições para presidente
+>
 
 **Palavras-chave:** auditor · rodízio · antiguidade · sete conselheiros · auditores · juiz de direito · completar quórum · vacância
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2002 (3), 2021 (2), 2014 (2), 2023 (2) — total 9 |
-| Elaboração própria | 1994 (2), 2026 (2), s/d (1) — total 5 |
-| Gran Cursos Online | 2026 (1) — total 1 |
-| Estratégia Concursos | 2023 (1) — total 1 |
-| CEBRASPE, Auditor de Controle Externo | 2024 (1) — total 1 |
-| CEBRASPE, Procurador do Ministério Público de Contas | 2024 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -457,9 +795,35 @@ O Tribunal pode dividir-se em Câmaras por deliberação da maioria absoluta de 
 Parágrafo único. A competência, o número, a composição, a presidência e o funcionamento das ==Câmaras== serão regulados no Regimento Interno.
 
 
-> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024:** 77) A respeito da composição do TCDF, do seu Plenário, das suas câmaras e das competências do seu presidente, julgue o item que se seguem. É facultado ao TCDF dividir-se em câmaras e, caso não opte por essa divisão, a corte funcionará com apenas um órgão colegiado deliberativo, o Plenário, sem que isso ocasione qualquer prejuízo à regularidade da atuação do tribunal. **Gabarito:** Certo. **Justificativa:** A divisão em câmaras é facultativa: sem ela, o Plenário delibera sozinho.
+> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024**
+>
+> 77) A respeito da composição do TCDF, do seu Plenário, das suas câmaras e das competências do seu presidente, julgue o item que se seguem. É facultado ao TCDF dividir-se em câmaras e, caso não opte por essa divisão, a corte funcionará com apenas um órgão colegiado deliberativo, o Plenário, sem que isso ocasione qualquer prejuízo à regularidade da atuação do tribunal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 66** · LC 1/1994
+>
+> 📌 A divisão em câmaras é ==facultativa==: sem ela, o Plenário delibera sozinho.
+>
+> 🔑 câmaras · Plenário · facultado
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** O TCDF poderá dividir-se em câmaras, desde que haja a deliberação favorável de, pelo menos, 4 conselheiros titulares. **Gabarito:** Certo. **Justificativa:** A divisão em câmaras exige deliberação da maioria absoluta dos titulares; entre sete, são quatro.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> O TCDF poderá dividir-se em câmaras, desde que haja a deliberação favorável de, pelo menos, 4 conselheiros titulares.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 66** · LC 1/1994
+>
+> 📌 A divisão em câmaras exige deliberação da ==maioria absoluta== dos titulares; entre sete, são quatro.
+>
+> 🔑 câmaras · 4 conselheiros titulares · deliberação favorável
+>
 
 **Art. 13 · RI TCDF**
 
@@ -498,7 +862,20 @@ n) matéria regimental ou de caráter normativo que lhe seja submetida pelo ==Pr
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do Ministério Público de Contas / 2024:** 6) Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. A representação formulada pelo membro do MP junto ao TCDF é ordinariamente apreciada pelas câmaras, ressalvando-se a competência do Plenário quando se tratar de representação contra os chefes dos Poderes Executivo e Legislativo ou contra secretário do Distrito Federal. **Gabarito:** Errado. **Justificativa:** A representação do Ministério Público de Contas é matéria privativa do Plenário, e não regra das câmaras.
+> **Como já foi cobrado — CEBRASPE, Procurador do Ministério Público de Contas / 2024**
+>
+> 6) Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. A representação formulada pelo membro do MP junto ao TCDF é ordinariamente apreciada pelas câmaras, ressalvando-se a competência do Plenário quando se tratar de representação contra os chefes dos Poderes Executivo e Legislativo ou contra secretário do Distrito Federal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 13** ▸ **I** ▸ **"h"** · RI TCDF
+>
+> 📌 A representação do Ministério Público de Contas é matéria ==privativa do Plenário==, e não regra das ~~câmaras~~.
+>
+> 🔑 representação · membro do MP · câmaras · Plenário
+>
 
 **Art. 1 · LC 1**
 
@@ -519,7 +896,20 @@ d) dos dirigentes de entidades dotadas de personalidade jurídica de direito pri
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024:** 62) Julgue o próximo item, acerca da jurisdição e da Lei Orgânica do TCDF. De acordo com a Lei Orgânica do TCDF, é de competência desse tribunal julgar as contas do governador do DF e elaborar relatório sintético a esse respeito, emitindo parecer definitivo, no qual o conselheiro relator - antes de se pronunciar sobre o mérito das contas - ordena a citação dos responsáveis. **Gabarito:** Errado. **Justificativa:** O Tribunal aprecia as contas do Governador, com relatório analítico e parecer prévio, e não julgar, sintético nem definitivo.
+> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024**
+>
+> 62) Julgue o próximo item, acerca da jurisdição e da Lei Orgânica do TCDF. De acordo com a Lei Orgânica do TCDF, é de competência desse tribunal julgar as contas do governador do DF e elaborar relatório sintético a esse respeito, emitindo parecer definitivo, no qual o conselheiro relator - antes de se pronunciar sobre o mérito das contas - ordena a citação dos responsáveis.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1º** ▸ **I** · LC 1/1994
+>
+> 📌 O Tribunal ==aprecia== as contas do Governador, com relatório analítico e parecer prévio, e não ~~julgar~~, ~~sintético~~ nem ~~definitivo~~.
+>
+> 🔑 julgar as contas do governador · parecer definitivo · relatório sintético
+>
 
 **Art. 11 · LC 1**
 
@@ -532,18 +922,22 @@ d) dos dirigentes de entidades dotadas de personalidade jurídica de direito pri
 § 3º Terminativa é a decisão pela qual o Tribunal ordena o trancamento das contas que forem consideradas iliquidáveis, nos termos dos arts. 21 e 22 desta Lei Complementar.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** A decisão preliminar do Conselheiro Relator que resolve ordenar a citação do responsável para apresentar defesa obsta, temporariamente, que o Plenário ou a Câmara do TCDF profiram julgamento sobre o mérito das contas. **Gabarito:** Certo. **Justificativa:** A decisão preliminar antecede o mérito: sobrestar o julgamento, ordenar citação ou audiência dos responsáveis e determinar diligências.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> A decisão preliminar do Conselheiro Relator que resolve ordenar a citação do responsável para apresentar defesa obsta, temporariamente, que o Plenário ou a Câmara do TCDF profiram julgamento sobre o mérito das contas.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** ▸ **§ 1º** · LC 1/1994
+>
+> 📌 A decisão ==preliminar== antecede o mérito: sobrestar o julgamento, ordenar citação ou audiência dos responsáveis e determinar diligências.
+>
+> 🔑 decisão preliminar · citação · mérito das contas
+>
 
 **Palavras-chave:** câmaras · plenário · maioria absoluta · representação · membro do mp · presidente · resolução · 4 conselheiros titulares
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (2), 2014 (1) — total 3 |
-| CEBRASPE, Auditor de Controle Externo | 2024 (2) — total 2 |
-| CEBRASPE, Procurador do Ministério Público de Contas | 2024 (1) — total 1 |
-| Elaboração própria | s/d (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -599,9 +993,39 @@ Os Conselheiros elegem, entre si, o Presidente, o Vice-Presidente, o Corregedor,
 Parágrafo único. O Tribunal poderá prestar o apoio administrativo necessário ao desempenho das funções específicas do Ministério Público.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** O procurador-geral, o procurador -corregedor e o procurador- ouvidor do Ministério Público junto ao TCDF são indicados em lista tríplice pelo colégio de procuradores e nomeados pelo governador do Distrito Federal. **Gabarito:** Errado. **Justificativa:** Apenas o Procurador-Geral é nomeado pelo Governador; corregedor e ouvidor não são nomeados por ele.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> O procurador-geral, o procurador -corregedor e o procurador- ouvidor do Ministério Público junto ao TCDF são indicados em lista tríplice pelo colégio de procuradores e nomeados pelo governador do Distrito Federal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 76-A** · LC 1/1994
+>
+> 📌 Apenas o ==Procurador-Geral== é nomeado pelo Governador; corregedor e ouvidor não são ~~nomeados~~ por ele.
+>
+> 🔑 procurador-geral · lista tríplice · colégio de procuradores
+>
+> ⚠️ Gabarito conferido no Regimento Interno atualizado e na Lei Orgânica. O texto carregado da Lei Orgânica só prevê a nomeação do Procurador-Geral pelo Chefe do Executivo; o regime do corregedor e do ouvidor não consta nele.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2002:** É obrigatória a manifestação do MP/TCDF em todos os processos em tramitação no TCDF. **Gabarito:** Errado. **Justificativa:** A manifestação do MP é exigida só nos casos previstos, e não em todos os processos.
+> **Como já foi cobrado — CEBRASPE / 2002**
+>
+> É obrigatória a manifestação do MP/TCDF em todos os processos em tramitação no TCDF.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 76** · LC 1/1994
+>
+> 📌 A manifestação do MP é ==exigida só nos casos previstos==, e não em ~~todos os processos~~.
+>
+> 🔑 manifestação · MP/TCDF · todos os processos
+>
+> ⚠️ Gabarito conferido. O texto carregado não lista os processos com manifestação obrigatória.
+>
 
 **Art. 67 · LC 1**
 
@@ -624,9 +1048,35 @@ Parágrafo único. O Tribunal poderá prestar o apoio administrativo necessário
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do Ministério Público de Contas / 2024:** 80) A respeito do funcionamento do TCDF e das súmulas de jurisprudência no âmbito desse tribunal, julgue o item seguintes. As atribuições do vice-presidente do TCDF incluem a de suceder o presidente caso ocorra a vacância do cargo nos noventa dias anteriores ao término do mandato. **Gabarito:** Errado. **Justificativa:** O vice-presidente substitui o presidente, e não suceder; o prazo final sem nova eleição é de sessenta dias, e não noventa.
+> **Como já foi cobrado — CEBRASPE, Procurador do Ministério Público de Contas / 2024**
+>
+> 80) A respeito do funcionamento do TCDF e das súmulas de jurisprudência no âmbito desse tribunal, julgue o item seguintes. As atribuições do vice-presidente do TCDF incluem a de suceder o presidente caso ocorra a vacância do cargo nos noventa dias anteriores ao término do mandato.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 67** ▸ **§ 5º** · LC 1/1994
+>
+> 📌 O vice-presidente ==substitui== o presidente, e não ~~suceder~~; o prazo final sem nova eleição é de sessenta dias, e não ~~noventa~~.
+>
+> 🔑 vice-presidente · suceder · vacância · noventa dias
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** A Lei Orgânica do TCDF estabelece apenas uma competência para o vice-presidente do tribunal, qual seja, a substituição do presidente em suas ausências e impedimentos. **Gabarito:** Certo. **Justificativa:** A única competência legal do Vice-Presidente é substituir o Presidente em suas ausências e impedimentos.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> A Lei Orgânica do TCDF estabelece apenas uma competência para o vice-presidente do tribunal, qual seja, a substituição do presidente em suas ausências e impedimentos.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 67** ▸ **§ 2º** · LC 1/1994
+>
+> 📌 A única competência legal do Vice-Presidente é ==substituir o Presidente== em suas ausências e impedimentos.
+>
+> 🔑 vice-presidente · substituição do presidente · ausências e impedimentos
+>
 
 **Art. 75 · LC 1**
 
@@ -635,9 +1085,35 @@ Parágrafo único. O Tribunal poderá prestar o apoio administrativo necessário
 Parágrafo único. Aplicam-se ao ==Auditor== as vedações e restrições previstas nos arts. 72 e 73 desta Lei Complementar, bem como as exigências do seu art. 69, itens I a IV.
 
 
-> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024:** 74) A respeito dos conselheiros, dos auditores e do Ministério Público, julgue o item seguinte, de acordo com a Lei Orgânica do TCDF. Os conselheiros e os auditores do TCDF adquirem a vitaliciedade com a posse nos respectivos cargos. **Gabarito:** Errado. **Justificativa:** O auditor só adquire a vitaliciedade após dois anos de exercício, e não com a posse.
+> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024**
+>
+> 74) A respeito dos conselheiros, dos auditores e do Ministério Público, julgue o item seguinte, de acordo com a Lei Orgânica do TCDF. Os conselheiros e os auditores do TCDF adquirem a vitaliciedade com a posse nos respectivos cargos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 75** · LC 1/1994
+>
+> 📌 O auditor só adquire a vitaliciedade após ==dois anos== de exercício, e não ~~com a posse~~.
+>
+> 🔑 vitaliciedade · auditores · posse
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Quando os auditores estão em substituição, a eles se aplicam as mesmas vedações aplicadas aos conselheiros, as quais cessam com o término da substituição. **Gabarito:** Errado. **Justificativa:** As vedações do Conselheiro valem para o Auditor de forma permanente, e não cessam com o término da substituição.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Quando os auditores estão em substituição, a eles se aplicam as mesmas vedações aplicadas aos conselheiros, as quais cessam com o término da substituição.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 75** ▸ **Parágrafo único** · LC 1/1994
+>
+> 📌 As vedações do Conselheiro valem para o Auditor ==de forma permanente==, e não ~~cessam~~ com o término da substituição.
+>
+> 🔑 vedações · auditores · substituição
+>
 
 **Art. 70 · LC 1**
 
@@ -656,9 +1132,37 @@ II – cinco pela Câmara Legislativa.
 § 4º Os Conselheiros do Tribunal de Contas são regidos pela Lei Orgânica da Magistratura, com aplicação subsidiária, a juízo do seu Plenário, das normas legais compatíveis, do Regime Jurídico Único, vigorantes para os servidores desse órgão. (Expressão declarado(a) inconstitucional pela ADI 3417/STF)
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Conselheiro do TCDF que cometer crime comum deverá ser processado e julgado originariamente pelo Tribunal de Justiça do Distrito Federal e dos Territórios; se o crime for de responsabilidade, o órgão julgador originário será o Superior Tribunal de Justiça. **Gabarito:** Errado. **Justificativa:** Conselheiros respondem originariamente no Superior Tribunal de Justiça por crime comum e de responsabilidade, e não no Tribunal de Justiça do DF.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Conselheiro do TCDF que cometer crime comum deverá ser processado e julgado originariamente pelo Tribunal de Justiça do Distrito Federal e dos Territórios; se o crime for de responsabilidade, o órgão julgador originário será o Superior Tribunal de Justiça.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 70** ▸ **§ 3º** · LC 1/1994
+>
+> 📌 Conselheiros respondem originariamente no ==Superior Tribunal de Justiça== por crime comum e de responsabilidade, e não no ~~Tribunal de Justiça~~ do DF.
+>
+> 🔑 crime comum · responsabilidade · Superior Tribunal de Justiça
+>
 
-> **Como já foi cobrado — CEBRASPE / 2014:** Os conselheiros do TCDF serão processados e julgados, em caso de cometimento de crime comum, pelo Tribunal de Justiça do Distrito Federal e dos Territórios e, em caso de crime de responsabilidade, pela CLDF. **Gabarito:** Errado. **Justificativa:** Conselheiros são julgados originariamente pelo STJ, em crime comum e de responsabilidade, e não pelo Tribunal de Justiça nem pela CLDF.
+> **Como já foi cobrado — CEBRASPE / 2014**
+>
+> Os conselheiros do TCDF serão processados e julgados, em caso de cometimento de crime comum, pelo Tribunal de Justiça do Distrito Federal e dos Territórios e, em caso de crime de responsabilidade, pela CLDF.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 70** ▸ **§ 3º** · LC 1/1994
+>
+> 📌 Conselheiros são julgados originariamente pelo ==STJ==, em crime comum e de responsabilidade, e não pelo ~~Tribunal de Justiça~~ nem pela ~~CLDF~~.
+>
+> 🔑 conselheiros · crime comum · crime de responsabilidade
+>
+> 💡 Conselheiro: foro único, o STJ.
+>
 
 **Art. 74 · LC 1**
 
@@ -669,9 +1173,35 @@ II – cinco pela Câmara Legislativa.
 § 2º A comprovação do efetivo exercício por mais de dez anos de cargo da carreira de Controle Externo do Quadro de Pessoal dos Serviços Auxiliares do Tribunal constitui título computável para efeito do concurso a que se refere este artigo.
 
 
-> **Como já foi cobrado — CEBRASPE / 2014:** Segundo o Regimento Interno do TCDF, o auditor terá as garantias, os vencimentos e os impedimentos do conselheiro, e, quando o substituir, terá as mesmas garantias, vencimentos e impedimentos de desembargador do TJDFT. **Gabarito:** Errado. **Justificativa:** O Auditor só recebe vencimentos e vantagens do titular se convocado por mais de trinta dias, e não quando o substituir a qualquer título.
+> **Como já foi cobrado — CEBRASPE / 2014**
+>
+> Segundo o Regimento Interno do TCDF, o auditor terá as garantias, os vencimentos e os impedimentos do conselheiro, e, quando o substituir, terá as mesmas garantias, vencimentos e impedimentos de desembargador do TJDFT.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 74** ▸ **§ 1º** · LC 1/1994
+>
+> 📌 O Auditor só recebe vencimentos e vantagens do titular se convocado por ==mais de trinta dias==, e não ~~quando o substituir~~ a qualquer título.
+>
+> 🔑 auditor · conselheiro · desembargador do TJDFT · substituir
+>
 
-> **Como já foi cobrado — Elaboração própria / 2026:** O número de Auditores (Conselheiros Substitutos) que integram os quadros do TCDF é fixado em 3 (três) integrantes, nomeados pelo governador do Distrito Federal. **Gabarito:** Certo. **Justificativa:** O corpo de Auditores é fixo (três) e a nomeação cabe ao Chefe do Executivo distrital, após concurso de provas e títulos.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> O número de Auditores (Conselheiros Substitutos) que integram os quadros do TCDF é fixado em 3 (três) integrantes, nomeados pelo governador do Distrito Federal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 74** · LC 1/1994
+>
+> 📌 O corpo de ==Auditores== é fixo (três) e a nomeação cabe ao Chefe do Executivo distrital, após concurso de provas e títulos.
+>
+> 🔑 auditores · três · governador · quadros
+>
 
 **Art. 71 · LC 1**
 
@@ -688,9 +1218,35 @@ III – irredutibilidade de vencimentos, observado, quanto à remuneração, o d
 IV - aposentadoria, com proventos integrais, compulsoriamente aos setenta e cinco anos de idade ou por invalidez comprovada, e facultativa após trinta anos de serviço, contados na forma da lei, observada a ressalva prevista neste artigo. (Inciso alterado pelo(a) Lei Complementar 910 de 22/02/2016)
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Primos podem ocupar simultaneamente cargo de conselheiro do TCDF, e eventual perda de cargo somente pode ocorrer por decisão judicial transitada em julgado. **Gabarito:** Certo. **Justificativa:** Primos estão fora do segundo grau vedado, e o Conselheiro só perde o cargo por sentença judicial transitada em julgado.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Primos podem ocupar simultaneamente cargo de conselheiro do TCDF, e eventual perda de cargo somente pode ocorrer por decisão judicial transitada em julgado.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 71** ▸ **Parágrafo único** ▸ **I** · LC 1/1994
+>
+> 📌 Primos estão fora do segundo grau vedado, e o Conselheiro ==só perde o cargo== por sentença judicial transitada em julgado.
+>
+> 🔑 primos · decisão judicial transitada em julgado · perda de cargo
+>
 
-> **Como já foi cobrado — Elaboração própria / 2026:** Os conselheiros do TCDF gozam de vitaliciedade, inamovibilidade e irredutibilidade de subsídios, aplicando-se-lhes, no que couber, as disposições constitucionais relativas à magistratura. **Gabarito:** Certo. **Justificativa:** Os Conselheiros têm vitaliciedade, inamovibilidade e irredutibilidade de vencimentos, como os Desembargadores do TJDFT.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> Os conselheiros do TCDF gozam de vitaliciedade, inamovibilidade e irredutibilidade de subsídios, aplicando-se-lhes, no que couber, as disposições constitucionais relativas à magistratura.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 71** ▸ **Parágrafo único** · LC 1/1994
+>
+> 📌 Os Conselheiros têm ==vitaliciedade==, inamovibilidade e irredutibilidade de vencimentos, como os Desembargadores do TJDFT.
+>
+> 🔑 vitaliciedade · inamovibilidade · irredutibilidade · magistratura
+>
 
 **Art. 68 · LC 1**
 
@@ -709,9 +1265,35 @@ V – promover assistência médica e hospitalar aos membros do Plenário, autor
 Parágrafo único. Os atos referidos nos incisos III, IV e V poderão ser delegados, inadmitida a subdelegação.
 
 
-> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024:** 72) A respeito da composição do TCDF, do seu Plenário, das suas câmaras e das competências do seu presidente, julgue o item que se seguem. Cabe ao presidente dirigir o TCDF, devendo aquele solicitar autorização do Plenário do tribunal para movimentar as dotações e os créditos orçamentários do órgão. **Gabarito:** Errado. **Justificativa:** O Presidente movimenta dotações e créditos do Tribunal sem depender de autorização do Plenário.
+> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024**
+>
+> 72) A respeito da composição do TCDF, do seu Plenário, das suas câmaras e das competências do seu presidente, julgue o item que se seguem. Cabe ao presidente dirigir o TCDF, devendo aquele solicitar autorização do Plenário do tribunal para movimentar as dotações e os créditos orçamentários do órgão.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 68** ▸ **IV** · LC 1/1994
+>
+> 📌 O Presidente ==movimenta dotações e créditos== do Tribunal sem depender de ~~autorização do Plenário~~.
+>
+> 🔑 presidente · dotações · créditos orçamentários · Plenário
+>
 
-> **Como já foi cobrado — CEBRASPE / 2014:** A movimentação de crédito orçamentário destinado ao funcionamento do TCDF compete ao seu presidente, que poderá delegar esse ato, inadmitida a subdelegação. **Gabarito:** Certo. **Justificativa:** O Presidente movimenta os créditos orçamentários e pode delegar o ato, mas é inadmitida a subdelegação.
+> **Como já foi cobrado — CEBRASPE / 2014**
+>
+> A movimentação de crédito orçamentário destinado ao funcionamento do TCDF compete ao seu presidente, que poderá delegar esse ato, inadmitida a subdelegação.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 68** ▸ **Parágrafo único** · LC 1/1994
+>
+> 📌 O Presidente movimenta os créditos orçamentários e pode delegar o ato, mas é ==inadmitida a subdelegação==.
+>
+> 🔑 movimentação de crédito · delegar · subdelegação
+>
 
 **Art. 72 · LC 1**
 
@@ -732,21 +1314,39 @@ VI – receber, a qualquer título ou pretexto, participação nos processos;
 VII – dedicar-se à atividade político-partidária.
 
 
-> **Como já foi cobrado — Elaboração própria / 2026:** É vedado aos conselheiros do TCDF exercer o comércio ou participar de sociedade comercial, sem ressalva ou exceção, sob pena de perda do cargo. **Gabarito:** Errado. **Justificativa:** Comércio e sociedade comercial são vedados, exceto como acionista ou cotista sem poder de controle, direção ou administração; a vedação não é sem exceção.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> É vedado aos conselheiros do TCDF exercer o comércio ou participar de sociedade comercial, sem ressalva ou exceção, sob pena de perda do cargo.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 72** ▸ **IV** · LC 1/1994
+>
+> 📌 Comércio e sociedade comercial são vedados, ==exceto como acionista ou cotista== sem poder de controle, direção ou administração; a vedação não é ~~sem exceção~~.
+>
+> 🔑 comércio · sociedade comercial · ressalva ou exceção · perda do cargo
+>
+> 💡 Sócio sem mando pode; dono ou gestor, não.
+>
 
-> **Como já foi cobrado — Elaboração própria / 2026:** É expressamente vedado aos conselheiros do TCDF receber, a qualquer título ou pretexto, custas ou participação em processos submetidos ao seu crivo de fiscalização técnica. **Gabarito:** Certo. **Justificativa:** Receber participação nos processos é uma das vedações impostas ao Conselheiro.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> É expressamente vedado aos conselheiros do TCDF receber, a qualquer título ou pretexto, custas ou participação em processos submetidos ao seu crivo de fiscalização técnica.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 72** ▸ **VI** · LC 1/1994
+>
+> 📌 Receber participação nos processos é uma das ==vedações== impostas ao Conselheiro.
+>
+> 🔑 vedado · custas ou participação · qualquer título ou pretexto · processos
+>
 
 **Palavras-chave:** auditores · procurador-geral · vitaliciedade · conselheiro · lista tríplice · auditor · presidente · recondução
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 2026 (37), 1994 (12), s/d (4) — total 53 |
-| CEBRASPE | 2002 (11), 2014 (6), 2021 (4), 2023 (3) — total 24 |
-| CEBRASPE, Auditor de Controle Externo | 2024 (3) — total 3 |
-| CEBRASPE, Procurador do Ministério Público de Contas | 2024 (2) — total 2 |
-| Estratégia Concursos | 2023 (2) — total 2 |
 
 **O que a banca cobra**
 
@@ -793,9 +1393,35 @@ Os cargos efetivos dos Serviços Auxiliares são providos por concurso público;
 Parágrafo único. Excluem-se do teto de remuneração de que trata o caput deste artigo as vantagens previstas nos incisos II a VII do art. 61 da Lei Federal nº 8.112, de 11 de dezembro de 1990, bem assim as ==vantagens de caráter pessoal== de qualquer natureza.
 
 
-> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024:** 78) Em relação aos serviços auxiliares do TCDF, julgue o item a seguir. Os servidores integrantes dos serviços auxiliares do TCDF fazem jus a assistência médica e hospitalar, e as suas remunerações mensais não podem ultrapassar o valor da remuneração total recebida por conselheiro desse tribunal. **Gabarito:** Certo. **Justificativa:** Os servidores dos serviços auxiliares têm assistência médica e hospitalar e remuneração limitada à de conselheiro.
+> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024**
+>
+> 78) Em relação aos serviços auxiliares do TCDF, julgue o item a seguir. Os servidores integrantes dos serviços auxiliares do TCDF fazem jus a assistência médica e hospitalar, e as suas remunerações mensais não podem ultrapassar o valor da remuneração total recebida por conselheiro desse tribunal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 81** · LC 1/1994
+>
+> 📌 Os servidores dos serviços auxiliares têm ==assistência médica e hospitalar== e remuneração limitada à de conselheiro.
+>
+> 🔑 assistência médica e hospitalar · serviços auxiliares · conselheiro
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Em uma interpretação sistemática da Lei Orgânica do TCDF, é possível concluir, por via oblíqua, que o teto remuneratório dos servidores dos serviços auxiliares do TCDF é o vencimento dos desembargadores do Tribunal de Justiça do Distrito Federal e Territórios. **Gabarito:** Certo. **Justificativa:** O teto dos servidores é a remuneração do Conselheiro, que tem os mesmos vencimentos do Desembargador; logo, por via oblíqua, o teto é o do Desembargador.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Em uma interpretação sistemática da Lei Orgânica do TCDF, é possível concluir, por via oblíqua, que o teto remuneratório dos servidores dos serviços auxiliares do TCDF é o vencimento dos desembargadores do Tribunal de Justiça do Distrito Federal e Territórios.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 81** · LC 1/1994
+>
+> 📌 O teto dos servidores é a remuneração do Conselheiro, que tem os mesmos vencimentos do Desembargador; logo, ==por via oblíqua==, o teto é o do Desembargador.
+>
+> 🔑 teto remuneratório · desembargadores · via oblíqua
+>
 
 **Art. 79 · LC 1**
 
@@ -810,9 +1436,35 @@ III – competência para requerer, nos termos do Regimento Interno, aos respons
 Parágrafo único. O servidor do Tribunal, no desempenho das funções previstas neste artigo, deve manter rigoroso sigilo, quanto aos elementos e informações que tiver, em razão do cargo.
 
 
-> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024:** 76) Em relação aos serviços auxiliares do TCDF, julgue o item a seguir. Ao servidor responsável pela execução dos serviços administrativos no TCDF é assegurada a prerrogativa de livre ingresso em órgãos e entidades sujeitos à jurisdição desse tribunal de contas. **Gabarito:** Errado. **Justificativa:** O livre ingresso é do servidor de controle externo credenciado, e não do servidor dos serviços administrativos.
+> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2024**
+>
+> 76) Em relação aos serviços auxiliares do TCDF, julgue o item a seguir. Ao servidor responsável pela execução dos serviços administrativos no TCDF é assegurada a prerrogativa de livre ingresso em órgãos e entidades sujeitos à jurisdição desse tribunal de contas.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 79** ▸ **I** · LC 1/1994
+>
+> 📌 O livre ingresso é do servidor de ==controle externo== credenciado, e não do servidor dos ~~serviços administrativos~~.
+>
+> 🔑 livre ingresso · serviços administrativos · jurisdição
+>
 
-> **Como já foi cobrado — Elaboração própria / 2026:** A prerrogativa de livre ingresso em repartições públicas distritais sujeitas ao controle do TCDF assiste apenas ao servidor devidamente credenciado que exerça funções específicas de controle externo. **Gabarito:** Certo. **Justificativa:** O livre ingresso em órgãos e entidades jurisdicionados é prerrogativa do servidor de controle externo credenciado para auditorias, inspeções e diligências.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> A prerrogativa de livre ingresso em repartições públicas distritais sujeitas ao controle do TCDF assiste apenas ao servidor devidamente credenciado que exerça funções específicas de controle externo.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 79** ▸ **I** · LC 1/1994
+>
+> 📌 O ==livre ingresso== em órgãos e entidades jurisdicionados é prerrogativa do servidor de controle externo credenciado para auditorias, inspeções e diligências.
+>
+> 🔑 livre ingresso · servidor devidamente credenciado · controle externo · repartições públicas
+>
 
 **Art. 1 · LC 1**
 
@@ -833,9 +1485,37 @@ d) dos dirigentes de entidades dotadas de personalidade jurídica de direito pri
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2014:** A concessão de pensão por morte de servidor do governo do DF e os reajustes de seu valor, ainda que não alterem o fundamento legal do ato concessório, deverão ser apreciados pelo TCDF. **Gabarito:** Errado. **Justificativa:** Reajustes que não alteram o fundamento legal do ato ficam ressalvados do registro; a banca inseriu ainda que para incluí-los.
+> **Como já foi cobrado — CEBRASPE / 2014**
+>
+> A concessão de pensão por morte de servidor do governo do DF e os reajustes de seu valor, ainda que não alterem o fundamento legal do ato concessório, deverão ser apreciados pelo TCDF.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1º** ▸ **III** · LC 1/1994
+>
+> 📌 Reajustes que ==não alteram o fundamento legal== do ato ficam ressalvados do registro; a banca inseriu ~~ainda que~~ para incluí-los.
+>
+> 🔑 pensão por morte · reajustes · fundamento legal
+>
+> 💡 Registro é só da concessão inicial; melhoria posterior sem novo fundamento fica de fora.
+>
 
-> **Como já foi cobrado — Elaboração própria / 1994:** As melhorias posteriores concedidas a aposentadorias ou pensões que não alterem o fundamento legal do ato concessório originário dispensam nova apreciação para fins de registro pelo TCDF. **Gabarito:** Certo. **Justificativa:** Melhorias posteriores que não alterem o fundamento legal do ato concessório dispensam novo registro.
+> **Como já foi cobrado — Elaboração própria / 1994**
+>
+> As melhorias posteriores concedidas a aposentadorias ou pensões que não alterem o fundamento legal do ato concessório originário dispensam nova apreciação para fins de registro pelo TCDF.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1º** ▸ **III** · LC 1/1994
+>
+> 📌 ==Melhorias posteriores== que não alterem o fundamento legal do ato concessório dispensam novo registro.
+>
+> 🔑 melhorias posteriores · fundamento legal · ato concessório
+>
 
 **Art. 62 · RI TCDF**
 
@@ -844,9 +1524,37 @@ d) dos dirigentes de entidades dotadas de personalidade jurídica de direito pri
 Parágrafo único. As funções de confiança, exercidas exclusivamente por servidores ocupantes de cargo efetivo, e os cargos em comissão, a serem preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei, destinam-se às atribuições de direção, chefia e assessoramento.
 
 
-> **Como já foi cobrado — Elaboração própria / 2026:** O TCDF dispõe de quadro próprio de pessoal para seus serviços auxiliares, sendo as nomeações para cargos efetivos condicionadas a prévia aprovação em concurso público de provas ou de provas e títulos. **Gabarito:** Certo. **Justificativa:** Os cargos efetivos dos Serviços Auxiliares, do quadro próprio do Tribunal, são providos por concurso público.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> O TCDF dispõe de quadro próprio de pessoal para seus serviços auxiliares, sendo as nomeações para cargos efetivos condicionadas a prévia aprovação em concurso público de provas ou de provas e títulos.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 62** · RI TCDF
+>
+> 📌 Os cargos efetivos dos Serviços Auxiliares, do ==quadro próprio== do Tribunal, são providos por concurso público.
+>
+> 🔑 quadro próprio de pessoal · serviços auxiliares · concurso público · provas e títulos
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Os cargos dos serviços auxiliares do TCDF são de livre nomeação e exoneração pelo Presidente do Tribunal, não havendo necessidade de concurso público para o ingresso nesses cargos. **Gabarito:** Errado. **Justificativa:** Só os cargos em comissão são de livre nomeação e exoneração; os efetivos exigem concurso, e não livre nomeação para todos.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Os cargos dos serviços auxiliares do TCDF são de livre nomeação e exoneração pelo Presidente do Tribunal, não havendo necessidade de concurso público para o ingresso nesses cargos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 62** · RI TCDF
+>
+> 📌 Só os cargos em comissão são de ==livre nomeação e exoneração==; os efetivos exigem concurso, e não ~~livre nomeação~~ para todos.
+>
+> 🔑 livre nomeação e exoneração · concurso público · serviços auxiliares · cargos
+>
+> 💡 Efetivo entra por prova; comissionado, por confiança.
+>
 
 **Art. 78 · LC 1**
 
@@ -861,7 +1569,22 @@ III – propor a aplicação de multas, nos casos previstos no Regimento Interno
 IV – guardar sigilo sobre dados e informações obtidos em decorrência do exercício de suas funções e pertinentes aos assuntos sob sua fiscalização, utilizandoos, exclusivamente, para a elaboração de pareceres e relatórios destinados à chefia imediata.
 
 
-> **Como já foi cobrado — CEBRASPE / 2014:** O auditor do TCDF, ao ser designado para fiscalizar determinada entidade do DF, deve se declarar impedido se o responsável pela auditoria dessa entidade tiver sido seu sócio em negócio privado que mantiveram antes do ingresso de ambos no setor público. **Gabarito:** Certo. **Justificativa:** O servidor de controle externo deve manter independência, serenidade e imparcialidade; vínculo societário anterior com o auditado compromete a isenção.
+> **Como já foi cobrado — CEBRASPE / 2014**
+>
+> O auditor do TCDF, ao ser designado para fiscalizar determinada entidade do DF, deve se declarar impedido se o responsável pela auditoria dessa entidade tiver sido seu sócio em negócio privado que mantiveram antes do ingresso de ambos no setor público.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 78** ▸ **I** · LC 1/1994
+>
+> 📌 O servidor de controle externo deve manter ==independência, serenidade e imparcialidade==; vínculo societário anterior com o auditado compromete a isenção.
+>
+> 🔑 impedido · sócio · auditoria
+>
+> ⚠️ O texto carregado exige independência e imparcialidade; o impedimento por vínculo societário anterior decorre de interpretação sistemática.
+>
 
 **Art. 39 · LC 1**
 
@@ -874,7 +1597,20 @@ II – concessão inicial de aposentadorias, reformas e pensões, bem como de me
 Parágrafo único. Os atos a que se refere este artigo serão apreciados pelo Tribunal, na forma estabelecida no Regimento Interno.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** As melhorias posteriores em aposentadorias ou pensões de servidores civis do Distrito Federal que alterem o fundamento legal do benefício originário submetem-se à nova apreciação e registro por parte do TCDF. **Gabarito:** Certo. **Justificativa:** Só escapa de nova apreciação a melhoria posterior que não altera o fundamento legal do ato concessório; se altera, volta ao registro.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> As melhorias posteriores em aposentadorias ou pensões de servidores civis do Distrito Federal que alterem o fundamento legal do benefício originário submetem-se à nova apreciação e registro por parte do TCDF.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 39** ▸ **II** · LC 1/1994
+>
+> 📌 Só escapa de nova apreciação a melhoria posterior que ==não altera o fundamento legal== do ato concessório; se altera, volta ao registro.
+>
+> 🔑 melhorias posteriores · fundamento legal · registro
+>
 
 **Art. 33 · LODF**
 
@@ -895,17 +1631,24 @@ II – os requisitos para a investidura. (Inciso acrescido(a) pelo(a) Emenda à 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Os servidores dos serviços auxiliares do TCDF são regidos pelo regime jurídico próprio dos servidores públicos do Distrito Federal, aplicando-se-lhes, no que for compatível, as disposições da Lei Orgânica do TCDF. **Gabarito:** Certo. **Justificativa:** O pessoal dos Serviços Auxiliares segue o regime jurídico único dos servidores do Distrito Federal.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Os servidores dos serviços auxiliares do TCDF são regidos pelo regime jurídico próprio dos servidores públicos do Distrito Federal, aplicando-se-lhes, no que for compatível, as disposições da Lei Orgânica do TCDF.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 33** · LODF
+>
+> 📌 O pessoal dos Serviços Auxiliares segue o ==regime jurídico único== dos servidores do Distrito Federal.
+>
+> 🔑 regime jurídico próprio · servidores públicos do Distrito Federal · serviços auxiliares
+>
+> ⚠️ O texto carregado fixa o regime jurídico único do Distrito Federal; a aplicação ao quadro do Tribunal é leitura por simetria, sem dispositivo expresso na Lei Orgânica do TCDF.
+>
 
 **Palavras-chave:** teto remuneratório · serviços auxiliares · fundamento legal · conselheiro · livre ingresso · vantagem de caráter pessoal · jurisdição · vantagens de caráter pessoal
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | 1994 (4), s/d (3), 2026 (3) — total 10 |
-| CEBRASPE | 2014 (4), 2023 (1), 2021 (1) — total 6 |
-| CEBRASPE, Auditor de Controle Externo | 2024 (2) — total 2 |
 
 **O que a banca cobra**
 

@@ -41,9 +41,43 @@ O acompanhamento, a articulação, o monitoramento e a avaliação periódica do
 **Art. 8º** O Comitê de Articulação e Monitoramento deliberará mediante resolução, por maioria simples dos presentes, tendo sua coordenadora o voto de qualidade no caso de empate.
 
 
-> **Como já foi cobrado — Elaboração própria / 2021:** Em caso de empate nas votações ocorridas durante as reuniões ordinárias ou extraordinárias do Comitê de Articulação e Monitoramento (CAM), caberá à Coordenadora do Comitê, cargo ocupado pela Secretária de Estado da Mulher, o exercício do voto de qualidade. **Gabarito:** Certo. **Justificativa:** No empate, a Secretária de Estado da Mulher, coordenadora do CAM, tem o voto de qualidade.
+> **Como já foi cobrado — Elaboração própria / 2021**
+>
+> Em caso de empate nas votações ocorridas durante as reuniões ordinárias ou extraordinárias do Comitê de Articulação e Monitoramento (CAM), caberá à Coordenadora do Comitê, cargo ocupado pela Secretária de Estado da Mulher, o exercício do voto de qualidade.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8º** · Decreto 42.590/2021
+>
+> 📌 No **empate**, a ==Secretária de Estado da Mulher==, coordenadora do CAM, tem o voto de qualidade.
+>
+> 🔑 CAM · voto de qualidade · Secretária da Mulher
+>
+> 🪤 O item ficaria errado se dissesse que o empate invalida a votação.
+>
+> 💡 *Empate: voto de qualidade.*
+>
 
-> **Como já foi cobrado — Elaboração própria / 2021:** No âmbito das deliberações do Comitê de Articulação e Monitoramento (CAM) do II PDPM, na ocorrência de empate nas votações das resoluções, o desempate dar-se-á por meio do voto de qualidade exercido pela Secretária de Estado da Mulher, na condição de Presidente do colegiado. **Gabarito:** Certo. **Justificativa:** Em caso de empate no CAM, a Secretária de Estado da Mulher tem voto de qualidade.
+> **Como já foi cobrado — Elaboração própria / 2021**
+>
+> No âmbito das deliberações do Comitê de Articulação e Monitoramento (CAM) do II PDPM, na ocorrência de empate nas votações das resoluções, o desempate dar-se-á por meio do voto de qualidade exercido pela Secretária de Estado da Mulher, na condição de Presidente do colegiado.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8º** · Decreto 42.590/2021
+>
+> 📌 Em caso de empate no ==CAM==, a **Secretária de Estado da Mulher** tem voto de qualidade.
+>
+> 🔑 CAM · voto de qualidade · Secretária da Mulher · empate
+>
+> 🪤 O item ficaria errado se atribuísse o desempate a sorteio ou ao CDM.
+>
+> 💡 *Empate: voto de qualidade da Secretária.*
+>
 
 > **Pegadinha provável:** O item ficaria errado se dissesse que o empate invalida a votação.
 
@@ -52,14 +86,46 @@ O acompanhamento, a articulação, o monitoramento e a avaliação periódica do
 **Art. 3º** O acompanhamento, a articulação, o monitoramento e a avaliação periódica quanto ao cumprimento dos objetivos, metas e ações definidos no II PDPM, será implementado pelo Comitê de Articulação e Monitoramento do II PDPM, instituído nos termos deste Decreto e vinculado à Secretaria de Estado da Mulher do Distrito Federal.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O II Plano Distrital de Políticas para as Mulheres (II PDPM-DF) foi elaborado e coordenado administrativamente pelo Comitê de Articulação e Monitoramento (CAM), cabendo ao Conselho dos Direitos da Mulher do Distrito Federal (CDM) exercer de forma restrita o acompanhamento e a avaliação anual do cumprimento das metas. **Gabarito:** Errado. **Justificativa:** O CDM elaborou o plano; o CAM o acompanha, articula, monitora e avalia: o item inverte os papéis.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O II Plano Distrital de Políticas para as Mulheres (II PDPM-DF) foi elaborado e coordenado administrativamente pelo Comitê de Articulação e Monitoramento (CAM), cabendo ao Conselho dos Direitos da Mulher do Distrito Federal (CDM) exercer de forma restrita o acompanhamento e a avaliação anual do cumprimento das metas.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3º** · Decreto 42.590/2021
+>
+> 📌 O ==CDM== elaborou o plano; o **CAM** o acompanha, articula, monitora e avalia: o item inverte os papéis.
+>
+> 🔑 Conselho dos Direitos da Mulher · Comitê de Articulação e Monitoramento · elaboração do plano · monitoramento
+>
+> 💡 *CDM elabora; CAM monitora.*
+>
 
 **Art. 11 · Decreto 42.590**
 
 **Art. 11.** As atividades dos membros do Comitê de Articulação e Monitoramento e das câmaras técnicas são consideradas serviço público relevante, não remunerado.
 
 
-> **Como já foi cobrado — IADES, Auditor de Atividades Urbanas / 2023:** O Decreto Distrital n.º 42.590/2021 estabelece que as atividades exercidas pelos membros do Comitê de Articulação e Monitoramento (CAM) e das câmaras técnicas são de caráter voluntário e consideradas serviço público relevante, não remunerado. **Gabarito:** Certo. **Justificativa:** A atividade no CAM e nas câmaras técnicas é serviço público relevante, não remunerado.
+> **Como já foi cobrado — IADES, Auditor de Atividades Urbanas / 2023**
+>
+> O Decreto Distrital n.º 42.590/2021 estabelece que as atividades exercidas pelos membros do Comitê de Articulação e Monitoramento (CAM) e das câmaras técnicas são de caráter voluntário e consideradas serviço público relevante, não remunerado.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** · Decreto 42.590/2021
+>
+> 📌 A atividade no ==CAM== e nas câmaras técnicas é **serviço público relevante, não remunerado**.
+>
+> 🔑 Comitê de Articulação e Monitoramento · serviço público relevante · não remunerado · câmaras técnicas
+>
+> 🪤 O item ficaria errado se falasse em jeton ou gratificação.
+>
+> 💡 *CAM: honorífico.*
+>
 
 > **Pegadinha provável:** O item ficaria errado se falasse em jeton ou gratificação.
 
@@ -124,23 +190,24 @@ x) Secretaria Extraordinária da Família.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Elaboração própria / 2021:** Nos termos das diretrizes de composição do Comitê de Articulação e Monitoramento (CAM), estabelecidas pelo Decreto nº 42.590/2021, o Conselho dos Direitos da Mulher do Distrito Federal (CDM) indicará 4 (quatro) representantes, os quais deverão ser recrutados obrigatoriamente dentre os representantes governamentais e não governamentais paritários do órgão. **Gabarito:** Errado. **Justificativa:** Os 4 representantes do CDM no CAM saem obrigatoriamente da sociedade civil, não de representantes governamentais.
+> **Como já foi cobrado — Elaboração própria / 2021**
+>
+> Nos termos das diretrizes de composição do Comitê de Articulação e Monitoramento (CAM), estabelecidas pelo Decreto nº 42.590/2021, o Conselho dos Direitos da Mulher do Distrito Federal (CDM) indicará 4 (quatro) representantes, os quais deverão ser recrutados obrigatoriamente dentre os representantes governamentais e não governamentais paritários do órgão.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4º** ▸ **I** · Decreto 42.590/2021
+>
+> 📌 Os ==4 representantes do CDM== no CAM saem **obrigatoriamente da sociedade civil**, não de representantes governamentais.
+>
+> 🔑 Comitê de Articulação e Monitoramento · 4 representantes do CDM · sociedade civil · composição
+>
+> 💡 *Quota do CDM: sociedade civil.*
+>
 
 **Palavras-chave:** meta · eixo 9 · eixo 5 · eixo 2 · eixo 8 · eixo 3 · eixo 6 · eixo 7
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (28), 2021 (5) — total 33 |
-| CEBRASPE | 2023 (4), 2025 (4), 2022 (4), 2021 (1) — total 13 |
-| Gran Cursos Online | 2026 (7) — total 7 |
-| Estratégia Concursos | 2023 (2), 2026 (1) — total 3 |
-| IBFC, Enfermeiro | 2022 (1) — total 1 |
-| IBFC, Médico | 2022 (1) — total 1 |
-| IADES, Auditor de Atividades Urbanas | 2023 (1) — total 1 |
-| IADES, Escriturário | 2022 (1) — total 1 |
-| QUADRIX, Administrador | 2024 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -191,9 +258,43 @@ O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, ori
 § 2º Cabe à família, à sociedade e ao ==poder público== criar as condições necessárias para o efetivo exercício dos direitos enunciados no caput.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Cabe ao poder público o desenvolvimento de políticas públicas voltadas à garantia dos direitos humanos da mulher no âmbito das relações domésticas e familiares, com o intuito de resguardá-la de todas as formas de violência, discriminação e opressão. **Gabarito:** Certo. **Justificativa:** O Poder Público desenvolve políticas para garantir os direitos humanos das mulheres nas relações domésticas e familiares, protegendo-as de toda forma de violência, discriminação e opressão.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Cabe ao poder público o desenvolvimento de políticas públicas voltadas à garantia dos direitos humanos da mulher no âmbito das relações domésticas e familiares, com o intuito de resguardá-la de todas as formas de violência, discriminação e opressão.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3º** ▸ **§ 1º** · Lei 11.340/2006
+>
+> 📌 O ==Poder Público== desenvolve políticas para garantir os **direitos humanos das mulheres** nas relações domésticas e familiares, protegendo-as de toda forma de violência, discriminação e opressão.
+>
+> 🔑 políticas públicas · direitos humanos das mulheres · relações domésticas e familiares · poder público
+>
+> 🪤 O item ficaria errado se atribuísse esse dever só à família ou à sociedade.
+>
+> 💡 *Poder público garante, família e sociedade ajudam.*
+>
 
-> **Como já foi cobrado — CEBRASPE / 2022:** O desenvolvimento de políticas públicas que garantam a proteção aos direitos humanos das mulheres tem como objetivo o combate a formas de discriminação, exploração, violência e opressão. **Gabarito:** Certo. **Justificativa:** As políticas públicas de proteção aos direitos humanos das mulheres combatem a discriminação, a exploração, a violência e a opressão.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> O desenvolvimento de políticas públicas que garantam a proteção aos direitos humanos das mulheres tem como objetivo o combate a formas de discriminação, exploração, violência e opressão.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3º** ▸ **§ 1º** · Lei 11.340/2006
+>
+> 📌 As ==políticas públicas== de proteção aos direitos humanos das mulheres combatem a **discriminação, a exploração, a violência e a opressão**.
+>
+> 🔑 direitos humanos das mulheres · discriminação e opressão · violência · poder público
+>
+> 🪤 O item ficaria errado se dissesse que as políticas combatem só a violência física.
+>
+> 💡 *Políticas protegem de toda forma de violência.*
+>
 
 > **Pegadinha provável:** O item ficaria errado se atribuísse esse dever só à família ou à sociedade.
 
@@ -202,16 +303,24 @@ O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, ori
 **Art. 2º** ==Toda mulher==, independentemente de classe, raça, etnia, orientação sexual, renda, cultura, nível educacional, idade e religião, goza dos ==direitos fundamentais== inerentes à pessoa humana, sendo-lhe asseguradas as oportunidades e facilidades para viver sem ==violência==, preservar sua saúde física e mental e seu aperfeiçoamento moral, intelectual e social.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** É assegurado à mulher em situação de violência doméstica e familiar o exercício efetivo dos direitos à vida, à segurança, à saúde e à dignidade, entre outros, desde que ela resida no âmbito da unidade doméstica com o agressor. **Gabarito:** Errado. **Justificativa:** Os direitos do art. 2º valem para toda mulher, sem condição de coabitar com o agressor.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> É assegurado à mulher em situação de violência doméstica e familiar o exercício efetivo dos direitos à vida, à segurança, à saúde e à dignidade, entre outros, desde que ela resida no âmbito da unidade doméstica com o agressor.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** · Lei 11.340/2006
+>
+> 📌 Os direitos do **art. 2º** valem para ==toda mulher==, sem condição de coabitar com o agressor.
+>
+> 🔑 direitos fundamentais · toda mulher · sem coabitação
+>
+> 💡 *Direito vale sem coabitação.*
+>
 
 **Palavras-chave:** direitos humanos das mulheres · poder público · políticas públicas · relações domésticas e familiares · discriminação e opressão · violência · direitos fundamentais · toda mulher
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (1), 2022 (1) — total 2 |
-| Elaboração própria | s/d (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -256,9 +365,85 @@ IV - a ==violência patrimonial==, entendida como qualquer conduta que configure
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Em relação às formas de violência doméstica e familiar contra a mulher, julgue os itens seguintes, conforme a Lei Maria da Penha. I. Configura-se violência psicológica quando o agente pratica qualquer conduta que ofenda a dignidade da mulher por meio, por exemplo, da prática de injúria. II. De acordo com a Lei Maria da Penha, a violência doméstica e familiar contra a mulher constitui uma das formas de violação dos direitos humanos. III. A violência física é caracterizada pela prática de qualquer conduta que vise controlar as ações da mulher, mediante ameaça, vigilância constante, perseguição contumaz, exploração e limitação do seu direito de ir e vir. Assinale a opção correta. - A) Apenas o item I está certo. - B) Apenas o item II está certo. - C) Apenas os itens I e III estão certos. - D) Apenas os itens II e III estão certos. - E) Todos os itens estão certos. **Gabarito:** B. **Justificativa:** A violência doméstica é forma de violação dos direitos humanos (item II); injúria é violência moral (item I) e controle é violência psicológica (item III).
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Em relação às formas de violência doméstica e familiar contra a mulher, julgue os itens seguintes, conforme a Lei Maria da Penha. I. Configura-se violência psicológica quando o agente pratica qualquer conduta que ofenda a dignidade da mulher por meio, por exemplo, da prática de injúria. II. De acordo com a Lei Maria da Penha, a violência doméstica e familiar contra a mulher constitui uma das formas de violação dos direitos humanos. III. A violência física é caracterizada pela prática de qualquer conduta que vise controlar as ações da mulher, mediante ameaça, vigilância constante, perseguição contumaz, exploração e limitação do seu direito de ir e vir. Assinale a opção correta.
+>
+> - A) Apenas o item I está certo.
+>
+> - B) Apenas o item II está certo.
+>
+> - C) Apenas os itens I e III estão certos.
+>
+> - D) Apenas os itens II e III estão certos.
+>
+> - E) Todos os itens estão certos.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 7º** ▸ **II e V** · Lei 11.340/2006
+>
+> 📌 A ==violência doméstica== é forma de violação dos direitos humanos (item II); **injúria** é violência moral (item I) e controle é violência psicológica (item III).
+>
+> 🔑 violação dos direitos humanos · violência psicológica · violência moral · injúria
+>
+> ⚠️ O art. 6º traz a violação de direitos humanos.
+>
+> 🪤 A banca pode oferecer combinações que tratem injúria como violência psicológica.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o item I é falso (injúria é violência moral) e o item II, verdadeiro, ficou de fora.
+>
+> - Letra C: Errada; os itens I e III são falsos: injúria é violência moral, e a conduta descrita no III é violência psicológica.
+>
+> - Letra D: Errada; o item III é falso, pois a conduta de controlar a mulher descreve violência psicológica, não física.
+>
+> - Letra E: Errada; os itens I e III são falsos, então não estão todos certos.
+>
+> 💡 *Injúria é moral.*
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** A Lei Maria da Penha (Lei n.º 11.340/2006) considera como formas de violência doméstica e familiar contra a mulher - A) a violência física, psicológica, sexual, patrimonial e moral, de maneira exemplificativa. - B) a violência física, psicológica e moral, apenas. - C) a violência física, psicológica, sexual e moral, de maneira taxativa. - D) a violência física (...) e psicológica (...), de maneira taxativa. - E) a violência física, psicológica e sexual, apenas. **Gabarito:** A. **Justificativa:** O art. 7º traz um rol exemplificativo ("entre outras"): física, psicológica, sexual, patrimonial e moral.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> A Lei Maria da Penha (Lei n.º 11.340/2006) considera como formas de violência doméstica e familiar contra a mulher
+>
+> - A) a violência física, psicológica, sexual, patrimonial e moral, de maneira exemplificativa.
+>
+> - B) a violência física, psicológica e moral, apenas.
+>
+> - C) a violência física, psicológica, sexual e moral, de maneira taxativa.
+>
+> - D) a violência física (...) e psicológica (...), de maneira taxativa.
+>
+> - E) a violência física, psicológica e sexual, apenas.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 7º** ▸ **caput** · Lei 11.340/2006
+>
+> 📌 O art. 7º traz um rol ==exemplificativo== ("entre outras"): física, psicológica, sexual, patrimonial e moral.
+>
+> 🔑 formas de violência · rol exemplificativo · entre outras · art. 7º
+>
+> 🪤 A banca pode oferecer alternativas que tratem o rol como taxativo ou omitam formas de violência.
+>
+> ⚠️ ERROS
+>
+> - Letra B: o rol inclui a sexual e a patrimonial, ~~só física, psicológica e moral~~ (art. 7º, III e IV).
+>
+> - Letra C: o rol é exemplificativo, ~~taxativo~~, e inclui a patrimonial (art. 7º, "entre outras").
+>
+> - Letra D: o rol é exemplificativo, ~~taxativo~~ (art. 7º, "entre outras").
+>
+> - Letra E: o rol inclui a patrimonial e a moral e é exemplificativo, ~~só física, psicológica e sexual~~.
+>
+> 💡 *"Entre outras": rol aberto.*
+>
 
 > **Pegadinha provável:** A banca pode oferecer combinações que tratem injúria como violência psicológica.
 
@@ -275,9 +460,45 @@ III - em qualquer ==relação íntima de afeto==, na qual o agressor conviva ou 
 Parágrafo único. As relações pessoais enunciadas neste artigo independem de orientação sexual.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** A coabitação entre autor e vítima é prescindível para a configuração da violência doméstica e familiar. **Gabarito:** Certo. **Justificativa:** A coabitação é prescindível para a violência doméstica e familiar.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> A coabitação entre autor e vítima é prescindível para a configuração da violência doméstica e familiar.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5º** ▸ **III** · Lei 11.340/2006
+>
+> 📌 A ==coabitação== é **prescindível** para a violência doméstica e familiar.
+>
+> 🔑 coabitação · relação íntima de afeto · Súmula 600 do STJ · violência doméstica
+>
+> ⚠️ A Súmula 600 do STJ reforça a regra.
+>
+> 🪤 O item ficaria errado se exigisse coabitação atual ou passada.
+>
+> 💡 *Sem coabitação, ainda é Maria da Penha.*
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** A configuração de violência doméstica e familiar contra a mulher no contexto de uma relação íntima de afeto entre agressor e ofendida independe de coabitação ou mesmo da época de ocorrência da convivência. **Gabarito:** Certo. **Justificativa:** Em relação íntima de afeto basta que o agressor conviva ou tenha convivido com a ofendida, sem coabitação e sem prazo.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> A configuração de violência doméstica e familiar contra a mulher no contexto de uma relação íntima de afeto entre agressor e ofendida independe de coabitação ou mesmo da época de ocorrência da convivência.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5º** ▸ **III** · Lei 11.340/2006
+>
+> 📌 Em relação ==íntima de afeto== basta que o agressor **conviva ou tenha convivido** com a ofendida, sem coabitação e sem prazo.
+>
+> 🔑 relação íntima de afeto · tenha convivido · coabitação · época da convivência
+>
+> 🪤 O item ficaria errado se exigisse convivência atual ou coabitação.
+>
+> 💡 *Convive ou conviveu; coabitar não precisa.*
+>
 
 > **Pegadinha provável:** O item ficaria errado se exigisse coabitação atual ou passada.
 
@@ -286,26 +507,70 @@ Parágrafo único. As relações pessoais enunciadas neste artigo independem de 
 **Art. 2º** Toda mulher, independentemente de classe, raça, etnia, orientação sexual, renda, cultura, nível educacional, idade e religião, goza dos direitos fundamentais inerentes à pessoa humana, sendo-lhe asseguradas as oportunidades e facilidades para viver sem violência, preservar sua saúde física e mental e seu aperfeiçoamento moral, intelectual e social.
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** A incidência da Lei Maria da Penha é restrita às mulheres de baixa renda ou que apresentem situação de vulnerabilidade financeira constatada no caso concreto. **Gabarito:** Errado. **Justificativa:** A lei protege toda mulher, independentemente de classe, raça, renda ou religião; não exige baixa renda.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> A incidência da Lei Maria da Penha é restrita às mulheres de baixa renda ou que apresentem situação de vulnerabilidade financeira constatada no caso concreto.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** · Lei 11.340/2006
+>
+> 📌 A lei protege ==toda mulher==, independentemente de classe, raça, renda ou religião; não exige baixa renda.
+>
+> 🔑 toda mulher · independentemente de renda · vulnerabilidade · art. 2º
+>
+> 💡 *Toda mulher, de qualquer renda.*
+>
 
 **Art. 6 · Lei 11.340**
 
 **Art. 6º** A violência doméstica e familiar contra a mulher constitui uma das formas de violação dos direitos humanos.
 
 
-> **Como já foi cobrado — CEBRASPE / 2018:** Com relação aos instrumentos previstos na Lei Maria da Penha, assinale a opção correta. a) A agressão perpetrada contra a mulher no âmbito de união estável não é contemplada pela referida lei. b) As formas de violência de que trata a lei restringem-se à física, psicológica e moral, excluídas as demais esferas. c) A Lei Maria da Penha estabelece expressamente que a violência doméstica e familiar contra a mulher constitui uma das formas de violação dos direitos humanos. d) As medidas protetivas de urgência apenas podem ser concedidas mediante prévia instauração de inquérito policial. e) O princípio da insignificância é plenamente aplicável perante agressões corporais domésticas sem lesão grave. - A) A agressão perpetrada contra a mulher no âmbito de união estável não é contemplada pela referida lei. - B) As formas de violência de que trata a lei restringem-se à física, psicológica e moral, **Gabarito:** C. **Justificativa:** A lei diz que a violência doméstica e familiar é violação dos direitos humanos.
+> **Como já foi cobrado — CEBRASPE / 2018**
+>
+> Com relação aos instrumentos previstos na Lei Maria da Penha, assinale a opção correta. a) A agressão perpetrada contra a mulher no âmbito de união estável não é contemplada pela referida lei. b) As formas de violência de que trata a lei restringem-se à física, psicológica e moral, excluídas as demais esferas. c) A Lei Maria da Penha estabelece expressamente que a violência doméstica e familiar contra a mulher constitui uma das formas de violação dos direitos humanos. d) As medidas protetivas de urgência apenas podem ser concedidas mediante prévia instauração de inquérito policial. e) O princípio da insignificância é plenamente aplicável perante agressões corporais domésticas sem lesão grave.
+>
+> - A) A agressão perpetrada contra a mulher no âmbito de união estável não é contemplada pela referida lei.
+>
+> - B) As formas de violência de que trata a lei restringem-se à física, psicológica e moral, excluídas as demais esferas.
+>
+> - C) A Lei Maria da Penha estabelece expressamente que a violência doméstica e familiar contra a mulher constitui uma das formas de violação dos direitos humanos.
+>
+> - D) As medidas protetivas de urgência apenas podem ser concedidas mediante prévia instauração de inquérito policial.
+>
+> - E) O princípio da insignificância é plenamente aplicável perante agressões corporais domésticas sem lesão grave.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6º** · Lei 11.340/2006
+>
+> 📌 A lei diz que a violência doméstica e familiar é ==violação dos direitos humanos==.
+>
+> 🔑 violação dos direitos humanos · art. 6º · união estável · princípio da insignificância
+>
+> 🪤 A banca pode oferecer alternativas que excluam a união estável, restrinjam as formas de violência ou exijam inquérito.
+>
+> ⚠️ ERROS
+>
+> - Letra A: a união estável é relação íntima de afeto e entra na lei, ~~não contemplada~~ (art. 5º, III).
+>
+> - Letra B: o rol do art. 7º é exemplificativo e inclui a sexual e a patrimonial, ~~só física, psicológica e moral~~.
+>
+> - Letra D: as medidas protetivas independem de inquérito, ~~prévia instauração~~ (art. 19, § 5º).
+>
+> - Letra E: a insignificância ~~é aplicável~~: não se aplica à violência doméstica (Súmula 589).
+>
+> 💡 *Art. 6º: direitos humanos.*
+>
 
 > **Pegadinha provável:** A banca pode oferecer alternativas que excluam a união estável, restrinjam as formas de violência ou exijam inquérito.
 
 **Palavras-chave:** relação íntima de afeto · violência psicológica · coabitação · violência patrimonial · violência moral · violência sexual · formas de violência · unidade doméstica
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2022 (12), 2025 (8), 2024 (4), 2021 (4), 2016 (3), 2020 (2), 2018 (2), 2026 (1), 2023 (1) — total 37 |
-| Elaboração própria | s/d (3), 2024 (1) — total 4 |
-| AprovaLegis | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -349,9 +614,39 @@ O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, ori
 **Art. 41.** Aos crimes praticados com violência doméstica e familiar contra a mulher, independentemente da pena prevista, não se aplica a Lei nº 9.099, de 26 de setembro de 1995.
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Ainda que ausente a materialidade de lesões corporais e tendo sido concluído pela existência da contravenção penal de vias de fato praticada em contexto de violência doméstica e familiar, é permitida a aplicação do instituto da transação penal. **Gabarito:** Errado. **Justificativa:** Transação penal não se aplica nem às contravenções praticadas com violência doméstica (art. 41; Súmula 536 do STJ).
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Ainda que ausente a materialidade de lesões corporais e tendo sido concluído pela existência da contravenção penal de vias de fato praticada em contexto de violência doméstica e familiar, é permitida a aplicação do instituto da transação penal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 41** · Lei 11.340/2006
+>
+> 📌 ==Transação penal== não se aplica nem às contravenções praticadas com violência doméstica (art. 41; Súmula 536 do STJ).
+>
+> 🔑 transação penal · vias de fato · Lei 9.099/1995 · art. 41
+>
+> 💡 *Nem contravenção tem transação.*
+>
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Considere que a autoridade policial tenha instaurado procedimento de investigação em virtude de crime de lesões corporais leves cometidos contra mulher no âmbito familiar. Nessa situação hipotética, por se tratar de crime de menor potencial ofensivo, o delegado de polícia deveria ter lavrado termo circunstanciado de ocorrência (TCO) em substituição ao inquérito policial. **Gabarito:** Errado. **Justificativa:** A Lei 9.099/1995 não se aplica aos crimes com violência doméstica: não cabe termo circunstanciado no lugar do inquérito.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Considere que a autoridade policial tenha instaurado procedimento de investigação em virtude de crime de lesões corporais leves cometidos contra mulher no âmbito familiar. Nessa situação hipotética, por se tratar de crime de menor potencial ofensivo, o delegado de polícia deveria ter lavrado termo circunstanciado de ocorrência (TCO) em substituição ao inquérito policial.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 41** · Lei 11.340/2006
+>
+> 📌 A ==Lei 9.099/1995 não se aplica== aos crimes com violência doméstica: não cabe **termo circunstanciado** no lugar do inquérito.
+>
+> 🔑 Lei 9.099/1995 · termo circunstanciado · inquérito policial · lesão corporal leve
+>
+> 💡 *Sem Juizado Especial: inquérito.*
+>
 
 **Art. 5 · Lei 11.340**
 
@@ -366,7 +661,46 @@ III - em qualquer relação íntima de afeto, na qual o agressor conviva ou tenh
 Parágrafo único. As relações pessoais enunciadas neste artigo independem de orientação sexual.
 
 
-> **Como já foi cobrado — CEBRASPE / 2022:** No que se refere à posição dos tribunais superiores em relação à Lei n.º 11.340/2006 (Lei Maria da Penha), assinale a opção correta. - A) , assinale a opção correta. - B) Se preenchidos os requisitos da Lei n.º 9.099/1995, cabe transação penal aos crimes submetidos ao rito da Lei Maria da Penha. - C) Não se admite a substituição da pena privativa de liberdade por restritiva de direitos no caso de condenação pela contravenção de perturbação de tranquilidade. - D) Aplicam-se as disposições da Lei n.º 11.340/2003 às situações em que o agressor seja do sexo feminino, desde que comprovada a coabitação entre autor e vítima. - E) Não atrai a incidência dessa lei a hipótese em que um filho pratique violência física contra seu pai idoso. **Gabarito:** E. **Justificativa:** A lei protege a mulher; agressão do filho contra o pai idoso não atrai a Lei Maria da Penha.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> No que se refere à posição dos tribunais superiores em relação à Lei n.º 11.340/2006 (Lei Maria da Penha), assinale a opção correta.
+>
+> - A) , assinale a opção correta.
+>
+> - B) Se preenchidos os requisitos da Lei n.º 9.099/1995, cabe transação penal aos crimes submetidos ao rito da Lei Maria da Penha.
+>
+> - C) Não se admite a substituição da pena privativa de liberdade por restritiva de direitos no caso de condenação pela contravenção de perturbação de tranquilidade.
+>
+> - D) Aplicam-se as disposições da Lei n.º 11.340/2003 às situações em que o agressor seja do sexo feminino, desde que comprovada a coabitação entre autor e vítima.
+>
+> - E) Não atrai a incidência dessa lei a hipótese em que um filho pratique violência física contra seu pai idoso.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5º** ▸ **caput** · Lei 11.340/2006
+>
+> 📌 A lei protege a ==mulher==; agressão do **filho contra o pai idoso** não atrai a Lei Maria da Penha.
+>
+> 🔑 sujeito passivo mulher · violência contra idoso · Lei Maria da Penha · Súmulas do STJ
+>
+> ⚠️ A alternativa A veio sem texto no arquivo (defeito da fonte).
+>
+> 🪤 A banca pode oferecer alternativas que afirmem a transação penal ou a coabitação como requisito.
+>
+> ⚠️ ERROS
+>
+> - Letra A: sem texto no arquivo (defeito da fonte).
+>
+> - Letra B: ~~cabe transação penal~~: não cabe nos crimes da lei (art. 41; Súmula 536).
+>
+> - Letra C: sem violência ou grave ameaça (perturbação da tranquilidade) ~~não se admite substituição~~: admite (Súmula 588).
+>
+> - Letra D: a lei independe de coabitação, ~~desde que comprovada a coabitação~~ (Súmula 600; art. 5º, parágrafo único).
+>
+> 💡 *Vítima é mulher.*
+>
 
 > **Pegadinha provável:** A banca pode oferecer alternativas que afirmem a transação penal ou a coabitação como requisito.
 
@@ -377,7 +711,24 @@ Parágrafo único. As relações pessoais enunciadas neste artigo independem de 
 Parágrafo único. Será garantido o direito de preferência, nas ==varas criminais==, para o processo e o julgamento das causas referidas no caput.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Enquanto não estruturados os Juizados de Violência Doméstica e Familiar contra a Mulher, as varas criminais comuns acumularão as competências cível e criminal para processar e julgar as causas decorrentes da referida violência, devendo o juiz observar o direito de preferência de tramitação de tais processos. **Gabarito:** Certo. **Justificativa:** Sem Juizado estruturado, as varas criminais acumulam as competências cível e criminal, com direito de preferência.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Enquanto não estruturados os Juizados de Violência Doméstica e Familiar contra a Mulher, as varas criminais comuns acumularão as competências cível e criminal para processar e julgar as causas decorrentes da referida violência, devendo o juiz observar o direito de preferência de tramitação de tais processos.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 33** · Lei 11.340/2006
+>
+> 📌 Sem Juizado estruturado, as ==varas criminais== acumulam as competências cível e criminal, com **direito de preferência**.
+>
+> 🔑 varas criminais · competência cível e criminal · direito de preferência · Juizados de Violência Doméstica
+>
+> 🪤 O item ficaria errado se mandasse os casos para o juizado especial criminal.
+>
+> 💡 *Sem Juizado, vara criminal com preferência.*
+>
 
 > **Pegadinha provável:** O item ficaria errado se mandasse os casos para o juizado especial criminal.
 
@@ -388,7 +739,24 @@ Parágrafo único. Será garantido o direito de preferência, nas ==varas crimin
 Parágrafo único. Na implementação das medidas estabelecidas nesta Lei, os entes federativos deverão observar, entre as prioridades de alocação de recursos, a aquisição e a manutenção de equipamentos de monitoração eletrônica para agressores e de dispositivos de segurança para as vítimas. (Incluído pela Lei nº 15.383, de 2026)
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Embora a criação de dotações orçamentárias específicas para a implementação de medidas contra a violência doméstica seja uma faculdade atribuída aos entes federativos, os entes que optarem por fixá-las deverão priorizar a aquisição e a manutenção de equipamentos de monitoração eletrônica para agressores e de dispositivos de segurança para as vítimas. **Gabarito:** Certo. **Justificativa:** Os entes poderão criar dotações específicas; ao implementar as medidas, devem priorizar equipamentos de monitoração e dispositivos de segurança.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Embora a criação de dotações orçamentárias específicas para a implementação de medidas contra a violência doméstica seja uma faculdade atribuída aos entes federativos, os entes que optarem por fixá-las deverão priorizar a aquisição e a manutenção de equipamentos de monitoração eletrônica para agressores e de dispositivos de segurança para as vítimas.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 39** ▸ **parágrafo único** · Lei 11.340/2006
+>
+> 📌 Os entes ==poderão== criar dotações específicas; ao implementar as medidas, devem **priorizar** equipamentos de monitoração e dispositivos de segurança.
+>
+> 🔑 dotações orçamentárias específicas · monitoração eletrônica · dispositivos de segurança · prioridade de alocação
+>
+> 🪤 O item ficaria errado se tornasse obrigatória a dotação específica.
+>
+> 💡 *Dotação é opção; prioridade é monitoração.*
+>
 
 > **Pegadinha provável:** O item ficaria errado se tornasse obrigatória a dotação específica.
 
@@ -399,19 +767,28 @@ Parágrafo único. Na implementação das medidas estabelecidas nesta Lei, os en
 Parágrafo único. As Secretarias de Segurança Pública dos Estados e do Distrito Federal poderão remeter suas informações criminais para a base de dados do Ministério da Justiça.
 
 
-> **Como já foi cobrado — FUNDATEC, Farmacêutico / 2021:** As medidas protetivas de urgência serão registradas em banco de dados mantido e regulamentado pelo Conselho Nacional de Justiça, garantido o acesso do Ministério Público, da Defensoria Pública e dos órgãos de segurança pública e de assistência social, com vistas à fiscalização e à efetividade das medidas protetivas. **Gabarito:** Certo. **Justificativa:** As medidas protetivas são registradas em banco de dados do CNJ, com acesso instantâneo de MP, Defensoria, segurança pública e assistência social.
+> **Como já foi cobrado — FUNDATEC, Farmacêutico / 2021**
+>
+> As medidas protetivas de urgência serão registradas em banco de dados mantido e regulamentado pelo Conselho Nacional de Justiça, garantido o acesso do Ministério Público, da Defensoria Pública e dos órgãos de segurança pública e de assistência social, com vistas à fiscalização e à efetividade das medidas protetivas.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 38-A** ▸ **parágrafo único** · Lei 11.340/2006
+>
+> 📌 As ==medidas protetivas== são registradas em banco de dados do **CNJ**, com acesso instantâneo de MP, Defensoria, segurança pública e assistência social.
+>
+> 🔑 banco de dados do CNJ · medidas protetivas · acesso instantâneo · art. 38-A
+>
+> 🪤 O item ficaria errado se atribuísse o banco de dados ao Ministério da Justiça.
+>
+> 💡 *CNJ guarda as medidas.*
+>
 
 > **Pegadinha provável:** O item ficaria errado se atribuísse o banco de dados ao Ministério da Justiça.
 
 **Palavras-chave:** lei 9.099/1995 · inquérito policial · sujeito passivo mulher · violência contra idoso · lei maria da penha · súmulas do stj · varas criminais · competência cível e criminal
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2022 (3), 2021 (2), 2020 (1) — total 6 |
-| Elaboração própria | s/d (3) — total 3 |
-| FUNDATEC, Farmacêutico | 2021 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -455,9 +832,39 @@ O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, ori
 Parágrafo único. A audiência prevista no caput deste artigo tem por objetivo confirmar a ==retratação== da vítima, não a representação, e somente será designada pelo juiz mediante manifestação expressa de seu desejo de se retratar, apresentada por escrito ou oralmente antes do ==recebimento da denúncia==, devendo a ==retratação== ser devidamente registrada nos autos. (Incluído pela Lei nº 15.380, de 2026)
 
 
-> **Como já foi cobrado — CEBRASPE / 2022:** A audiência de que trata o artigo 16 da Lei Maria da Penha é de comparecimento obrigatório para a vítima que deseja prosseguir com a persecução penal. **Gabarito:** Errado. **Justificativa:** A audiência do art. 16 só ocorre se a vítima manifestar o desejo de se retratar; quem quer prosseguir não precisa comparecer.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> A audiência de que trata o artigo 16 da Lei Maria da Penha é de comparecimento obrigatório para a vítima que deseja prosseguir com a persecução penal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 16** ▸ **parágrafo único** · Lei 11.340/2006
+>
+> 📌 A ==audiência do art. 16== só ocorre se a vítima **manifestar o desejo de se retratar**; quem quer prosseguir não precisa comparecer.
+>
+> 🔑 audiência do art. 16 · retratação · manifestação expressa da vítima · prosseguir com a ação
+>
+> 💡 *Audiência só se a vítima quiser se retratar.*
+>
 
-> **Como já foi cobrado — CEBRASPE / 2022:** De acordo com a Lei n.º 11.340/2006 (Lei Maria da Penha), a renúncia à representação da ofendida poderá ser formalizada na própria delegacia de polícia, mediante termo assinado perante a autoridade policial e duas testemunhas, até o recebimento da denúncia. **Gabarito:** Errado. **Justificativa:** A renúncia não se formaliza na delegacia: só perante o juiz, em audiência, antes do recebimento da denúncia.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> De acordo com a Lei n.º 11.340/2006 (Lei Maria da Penha), a renúncia à representação da ofendida poderá ser formalizada na própria delegacia de polícia, mediante termo assinado perante a autoridade policial e duas testemunhas, até o recebimento da denúncia.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 16** ▸ **caput** · Lei 11.340/2006
+>
+> 📌 A ==renúncia== **não** se formaliza na delegacia: só perante o juiz, em audiência, antes do recebimento da denúncia.
+>
+> 🔑 renúncia à representação · delegacia de polícia · audiência perante o juiz · recebimento da denúncia
+>
+> 💡 *Delegacia não colhe renúncia.*
+>
 
 **Art. 14 · Lei 11.340**
 
@@ -466,9 +873,41 @@ Parágrafo único. A audiência prevista no caput deste artigo tem por objetivo 
 Parágrafo único. Os atos processuais poderão realizar-se em horário noturno, conforme dispuserem as normas de organização judiciária.
 
 
-> **Como já foi cobrado — CEBRASPE / 2022:** A opção da ofendida pela propositura da ação de divórcio no Juizado de Violência Doméstica e Familiar contra a Mulher atrai para este órgão a competência para julgar a partilha dos bens comuns do casal. **Gabarito:** Errado. **Justificativa:** A partilha de bens fica fora da competência do Juizado, mesmo que o divórcio seja ali proposto.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> A opção da ofendida pela propositura da ação de divórcio no Juizado de Violência Doméstica e Familiar contra a Mulher atrai para este órgão a competência para julgar a partilha dos bens comuns do casal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 14-A** ▸ **§ 1º** · Lei 11.340/2006
+>
+> 📌 A ==partilha de bens== fica **fora** da competência do Juizado, mesmo que o divórcio seja ali proposto.
+>
+> 🔑 ação de divórcio · partilha de bens · Juizado de Violência Doméstica · competência
+>
+> 💡 *Divórcio no Juizado; partilha, não.*
+>
 
-> **Como já foi cobrado — CEBRASPE / 2020:** A competência dos Juizados de Violência Doméstica e Familiar contra a Mulher é cumulativa, abrangendo tanto a esfera cível quanto a esfera criminal, para o processo, o julgamento e a execução das causas decorrentes da prática de violência doméstica contra a mulher. **Gabarito:** Certo. **Justificativa:** Os Juizados têm competência cível e criminal cumulativa para processar, julgar e executar as causas.
+> **Como já foi cobrado — CEBRASPE / 2020**
+>
+> A competência dos Juizados de Violência Doméstica e Familiar contra a Mulher é cumulativa, abrangendo tanto a esfera cível quanto a esfera criminal, para o processo, o julgamento e a execução das causas decorrentes da prática de violência doméstica contra a mulher.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 14** ▸ **caput** · Lei 11.340/2006
+>
+> 📌 Os ==Juizados== têm competência **cível e criminal** cumulativa para processar, julgar e executar as causas.
+>
+> 🔑 Juizados de Violência Doméstica · competência cível e criminal · processo, julgamento e execução · art. 14
+>
+> 🪤 O item ficaria errado se limitasse o Juizado à esfera criminal.
+>
+> 💡 *Juizado: cível e criminal.*
+>
 
 > **Pegadinha provável:** O item ficaria errado se limitasse o Juizado à esfera criminal.
 
@@ -477,21 +916,47 @@ Parágrafo único. Os atos processuais poderão realizar-se em horário noturno,
 **Art. 17.** É vedada a aplicação, nos casos de violência doméstica e familiar contra a mulher, de penas de ==cesta básica== ou outras de ==prestação pecuniária==, bem como a substituição de pena que implique o pagamento isolado de multa.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Nos casos de violência doméstica e familiar contra a mulher, é vedada a aplicação de penas de cesta básica ou outras de prestação pecuniária, bem como a substituição de pena que implique o pagamento isolado de multa. **Gabarito:** Certo. **Justificativa:** Cesta básica e outras penas pecuniárias são vedadas, assim como a substituição que implique pagamento isolado de multa.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Nos casos de violência doméstica e familiar contra a mulher, é vedada a aplicação de penas de cesta básica ou outras de prestação pecuniária, bem como a substituição de pena que implique o pagamento isolado de multa.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 17** · Lei 11.340/2006
+>
+> 📌 ==Cesta básica== e outras penas pecuniárias são **vedadas**, assim como a substituição que implique pagamento isolado de multa.
+>
+> 🔑 cesta básica · prestação pecuniária · multa isolada · art. 17
+>
+> ⚠️ A resolução antiga citava a Súmula 588 do STJ; o texto da vedação está no art. 17 da lei.
+>
+> 🪤 O item ficaria errado se admitisse pena de cesta básica.
+>
+> 💡 *Violência doméstica: nada de cesta básica.*
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Nos casos de violência doméstica e familiar contra a mulher, é permitido ao juiz substituir a pena privativa de liberdade por pena de cesta básica ou outras de prestação pecuniária, isoladamente. **Gabarito:** Errado. **Justificativa:** É vedada a pena de cesta básica ou outra de prestação pecuniária isolada e a substituição por multa.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Nos casos de violência doméstica e familiar contra a mulher, é permitido ao juiz substituir a pena privativa de liberdade por pena de cesta básica ou outras de prestação pecuniária, isoladamente.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 17** · Lei 11.340/2006
+>
+> 📌 É ==vedada== a pena de **cesta básica** ou outra de prestação pecuniária isolada e a substituição por multa.
+>
+> 🔑 cesta básica · prestação pecuniária · pena vedada
+>
+> 💡 *Cesta básica: proibida.*
+>
 
 > **Pegadinha provável:** O item ficaria errado se admitisse pena de cesta básica.
 
 **Palavras-chave:** renúncia à representação · adi 4424 · cesta básica · prestação pecuniária · súmula 588 · audiência especialmente designada · recebimento da denúncia · retratação
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2022 (3), 2020 (2), 2019 (2), 2021 (2), 2024 (1) — total 10 |
-| Elaboração própria | s/d (3) — total 3 |
-| AprovaLegis | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -559,9 +1024,41 @@ VIII – ==monitoração eletrônica==, disponibilizando-se à vítima aplicaç�
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Após a constatação da prática de violência doméstica e familiar contra a mulher, o juiz pode, entre outras medidas protetivas de urgência, determinar que o agressor frequente programas de recuperação e reeducação e inicie acompanhamento psicossocial. **Gabarito:** Certo. **Justificativa:** O agressor pode ser obrigado a programas de recuperação e reeducação e a acompanhamento psicossocial.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Após a constatação da prática de violência doméstica e familiar contra a mulher, o juiz pode, entre outras medidas protetivas de urgência, determinar que o agressor frequente programas de recuperação e reeducação e inicie acompanhamento psicossocial.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 22** ▸ **VI e VII** · Lei 11.340/2006
+>
+> 📌 O agressor pode ser obrigado a ==programas de recuperação e reeducação== e a **acompanhamento psicossocial**.
+>
+> 🔑 programas de reeducação · acompanhamento psicossocial · medidas protetivas ao agressor · art. 22
+>
+> 💡 *Reeducação e psicossocial: medidas ao agressor.*
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** A restrição ou a suspensão do direito de visitas do agressor aos dependentes menores podem ser determinadas como medidas protetivas de urgência, independentemente do ajuizamento de ação própria na vara de família ou da infância, nos casos em que for evidenciado risco à integridade física ou psicológica da ofendida ou de seus dependentes. **Gabarito:** Certo. **Justificativa:** O juiz pode suspender ou restringir as visitas do agressor aos filhos menores como medida protetiva, ouvida a equipe multidisciplinar.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> A restrição ou a suspensão do direito de visitas do agressor aos dependentes menores podem ser determinadas como medidas protetivas de urgência, independentemente do ajuizamento de ação própria na vara de família ou da infância, nos casos em que for evidenciado risco à integridade física ou psicológica da ofendida ou de seus dependentes.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 22** ▸ **IV** · Lei 11.340/2006
+>
+> 📌 O juiz pode ==suspender ou restringir as visitas== do agressor aos filhos menores como medida protetiva, ouvida a equipe multidisciplinar.
+>
+> 🔑 restrição de visitas · dependentes menores · medida protetiva · equipe multidisciplinar
+>
+> 🪤 O item ficaria errado se exigisse ação prévia na vara de família.
+>
+> 💡 *Visita pode ser suspensa.*
+>
 
 > **Pegadinha provável:** O item ficaria errado se exigisse ação prévia na vara de família.
 
@@ -580,9 +1077,41 @@ IV - prestação de caução provisória, mediante depósito judicial, por perda
 Parágrafo único. Deverá o juiz oficiar ao cartório competente para os fins previstos nos incisos II e III deste artigo. Seção IV (Incluído pela Lei nº 13.641, de 2018) Do Crime de Descumprimento de ==Medidas Protetivas de Urgência== Descumprimento de ==Medidas Protetivas de Urgência==
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** O descumprimento da decisão judicial que defere medidas protetivas de urgência configura crime e, na hipótese de prisão em flagrante do agente que o cometer, a fiança poderá ser concedida pela autoridade policial ou judicial. **Gabarito:** Errado. **Justificativa:** Descumprir medida protetiva é crime e, em flagrante, só o juiz concede fiança.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> O descumprimento da decisão judicial que defere medidas protetivas de urgência configura crime e, na hipótese de prisão em flagrante do agente que o cometer, a fiança poderá ser concedida pela autoridade policial ou judicial.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 24-A** ▸ **§ 2º** · Lei 11.340/2006
+>
+> 📌 Descumprir medida protetiva é crime e, em flagrante, ==só o juiz== concede **fiança**.
+>
+> 🔑 crime de descumprimento · prisão em flagrante · fiança só pela autoridade judicial · art. 24-A § 2º
+>
+> 💡 *Fiança: só o juiz.*
+>
 
-> **Como já foi cobrado — CEBRASPE / 2024:** O descumprimento de decisão judicial que tenha deferido medida protetiva de urgência à mulher vítima de violência doméstica sujeita o infrator à pena de reclusão. **Gabarito:** Certo. **Justificativa:** Descumprir decisão que defere medida protetiva é crime punido com reclusão de 2 a 5 anos e multa.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> O descumprimento de decisão judicial que tenha deferido medida protetiva de urgência à mulher vítima de violência doméstica sujeita o infrator à pena de reclusão.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 24-A** ▸ **caput** · Lei 11.340/2006
+>
+> 📌 Descumprir decisão que defere medida protetiva é crime punido com ==reclusão de 2 a 5 anos== e multa.
+>
+> 🔑 descumprimento de medida protetiva · reclusão · dois a cinco anos · art. 24-A
+>
+> 🪤 O item ficaria errado se fixasse pena de detenção.
+>
+> 💡 *Descumpriu medida: reclusão.*
+>
 
 > **Pegadinha provável:** O item ficaria errado se fixasse pena de detenção.
 
@@ -603,9 +1132,65 @@ Parágrafo único. Deverá o juiz oficiar ao cartório competente para os fins p
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Para a concessão das medidas protetivas de urgência, é preciso que haja, ao menos, o registro do boletim de ocorrência ou a instauração de inquérito policial. **Gabarito:** Errado. **Justificativa:** As medidas protetivas são concedidas sem exigir boletim de ocorrência ou inquérito.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Para a concessão das medidas protetivas de urgência, é preciso que haja, ao menos, o registro do boletim de ocorrência ou a instauração de inquérito policial.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 19** ▸ **§ 5º** · Lei 11.340/2006
+>
+> 📌 As ==medidas protetivas== são concedidas **sem** exigir boletim de ocorrência ou inquérito.
+>
+> 🔑 medidas protetivas de urgência · boletim de ocorrência · inquérito policial · tipificação penal
+>
+> ⚠️ O § 5º foi incluído pela Lei 14.550/2023.
+>
+> 💡 *Medida sem BO.*
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Acerca da notificação da ofendida e das medidas protetivas de urgência aplicáveis no âmbito da Lei Maria da Penha (Lei n.º 11.340/2006), julgue os itens a seguir. I A implementação das medidas protetivas de urgência deve ser antecedida por manifestação do Ministério Público, prescindindo-se de audiência das partes. II A concessão das medidas protetivas de urgência independe da tipificação penal da violência sofrida pela ofendida. III A ofendida deve ser notificada dos atos processuais relativos ao ingresso e à saída do agressor da prisão, sem prejuízo da intimação do advogado constituído ou do defensor público. Assinale a opção correta. - A) Apenas o item I está certo. - B) Apenas o item II está certo. - C) Apenas os itens I e III estão certos. - D) Apenas os itens II e III estão certos. - E) Todos os itens estão certos. **Gabarito:** D. **Justificativa:** A medida protetiva independe da tipificação penal (art. 19, § 5º), e a ofendida é notificada dos atos de ingresso e saída da prisão (art. 21); o MP não precisa se manifestar antes.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Acerca da notificação da ofendida e das medidas protetivas de urgência aplicáveis no âmbito da Lei Maria da Penha (Lei n.º 11.340/2006), julgue os itens a seguir. I A implementação das medidas protetivas de urgência deve ser antecedida por manifestação do Ministério Público, prescindindo-se de audiência das partes. II A concessão das medidas protetivas de urgência independe da tipificação penal da violência sofrida pela ofendida. III A ofendida deve ser notificada dos atos processuais relativos ao ingresso e à saída do agressor da prisão, sem prejuízo da intimação do advogado constituído ou do defensor público. Assinale a opção correta.
+>
+> - A) Apenas o item I está certo.
+>
+> - B) Apenas o item II está certo.
+>
+> - C) Apenas os itens I e III estão certos.
+>
+> - D) Apenas os itens II e III estão certos.
+>
+> - E) Todos os itens estão certos.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 19** ▸ **§§ 1º e 5º** · Lei 11.340/2006
+>
+> 📌 A ==medida protetiva== independe da tipificação penal (art. 19, § 5º), e a **ofendida é notificada** dos atos de ingresso e saída da prisão (art. 21); o MP não precisa se manifestar antes.
+>
+> 🔑 medidas protetivas de urgência · tipificação penal · notificação da ofendida · manifestação do MP
+>
+> ⚠️ A notificação está no art. 21.
+>
+> 🪤 A banca pode oferecer a manifestação prévia do MP como requisito das medidas.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o item I é falso, porque o Ministério Público é apenas comunicado, sem manifestação prévia obrigatória.
+>
+> - Letra B: Errada; o item III também está certo (a ofendida é notificada da entrada e da saída do agressor da prisão), e não só o II.
+>
+> - Letra C: Errada; inclui o item I, que é falso, e deixa de fora o item II, que é verdadeiro.
+>
+> - Letra E: Errada; o item I é falso, então nem todos estão certos.
+>
+> 💡 *Medida sem MP prévio e sem tipo penal.*
+>
 
 > **Pegadinha provável:** A banca pode oferecer a manifestação prévia do MP como requisito das medidas.
 
@@ -626,9 +1211,41 @@ V - determinar a matrícula dos dependentes da ofendida em instituição de educ
 VI – conceder à ofendida ==auxílio-aluguel==, com valor fixado em função de sua situação de vulnerabilidade social e econômica, por período não superior a 6 (seis) meses. (Incluído pela Lei nº 14.674, de 2023)
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Mesmo diante da constatação da vulnerabilidade social e econômica da mulher vítima de violência doméstica, a legislação vigente não autoriza o juiz a conceder auxílio-aluguel à vítima. **Gabarito:** Errado. **Justificativa:** O juiz pode conceder auxílio-aluguel por período não superior a 6 meses, conforme a vulnerabilidade social e econômica.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Mesmo diante da constatação da vulnerabilidade social e econômica da mulher vítima de violência doméstica, a legislação vigente não autoriza o juiz a conceder auxílio-aluguel à vítima.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 23** ▸ **VI** · Lei 11.340/2006
+>
+> 📌 O juiz ==pode conceder auxílio-aluguel== por período não superior a **6 meses**, conforme a vulnerabilidade social e econômica.
+>
+> 🔑 auxílio-aluguel · seis meses · vulnerabilidade social e econômica · medidas protetivas
+>
+> ⚠️ O inciso foi incluído pela Lei 14.674/2023.
+>
+> 💡 *Aluguel: até seis meses.*
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O auxílio-aluguel concedido pelo juiz como medida de proteção à ofendida em situação de extrema vulnerabilidade social e econômica possui caráter vitalício ou por tempo indeterminado até a cessação de qualquer risco, vedada a sua revogação antecipada. **Gabarito:** Errado. **Justificativa:** O auxílio-aluguel dura no máximo 6 meses, não é vitalício.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O auxílio-aluguel concedido pelo juiz como medida de proteção à ofendida em situação de extrema vulnerabilidade social e econômica possui caráter vitalício ou por tempo indeterminado até a cessação de qualquer risco, vedada a sua revogação antecipada.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 23** ▸ **VI** · Lei 11.340/2006
+>
+> 📌 O ==auxílio-aluguel== dura **no máximo 6 meses**, não é vitalício.
+>
+> 🔑 auxílio-aluguel · seis meses · vulnerabilidade social e econômica · medida protetiva
+>
+> 💡 *Aluguel: até seis meses.*
+>
 
 **Art. 20 · Lei 11.340**
 
@@ -637,9 +1254,43 @@ VI – conceder à ofendida ==auxílio-aluguel==, com valor fixado em função d
 Parágrafo único. O juiz poderá revogar a prisão preventiva se, no curso do processo, verificar a falta de motivo para que subsista, bem como de novo decretá-la, se sobrevierem razões que a justifiquem.
 
 
-> **Como já foi cobrado — CEBRASPE / 2022:** Em qualquer fase do inquérito policial ou da instrução criminal, caberá a prisão preventiva do agressor, decretada pelo juiz, de ofício, a requerimento do Ministério Público ou mediante representação da autoridade policial. **Gabarito:** Errado. **Justificativa:** O texto do art. 20 ainda fala em decretação "de ofício", mas o gabarito segue o CPP (Pacote Anticrime), que veda a preventiva de ofício.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> Em qualquer fase do inquérito policial ou da instrução criminal, caberá a prisão preventiva do agressor, decretada pelo juiz, de ofício, a requerimento do Ministério Público ou mediante representação da autoridade policial.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 20** ▸ **caput** · Lei 11.340/2006
+>
+> 📌 O texto do ==art. 20== ainda fala em decretação "de ofício", mas o gabarito segue o **CPP** (Pacote Anticrime), que veda a preventiva de ofício.
+>
+> 🔑 prisão preventiva · de ofício · requerimento do MP · art. 20
+>
+> ⚠️ O art. 20 da Lei 11.340 mantém "de ofício"; o art. 311 do CPP (Lei 13.964/2019) exige requerimento ou representação, e a resolução anterior cita jurisprudência do STJ (texto do CPP e acórdão não conferidos). Gabarito mantido.
+>
+> 💡 *Preventiva: sem iniciativa do juiz.*
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** A prisão preventiva do agressor, nos casos regidos pela Lei Maria da Penha, somente pode ser decretada mediante representação do Ministério Público, sendo vedado ao juiz decretá-la de ofício. **Gabarito:** Errado. **Justificativa:** O art. 20 permite a preventiva por iniciativa do juiz, do MP ou da autoridade policial; o item erra ao restringir ao MP.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> A prisão preventiva do agressor, nos casos regidos pela Lei Maria da Penha, somente pode ser decretada mediante representação do Ministério Público, sendo vedado ao juiz decretá-la de ofício.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 20** ▸ **caput** · Lei 11.340/2006
+>
+> 📌 O **art. 20** permite a preventiva por iniciativa do juiz, do ==MP== ou da autoridade policial; o item erra ao restringir ao MP.
+>
+> 🔑 prisão preventiva · requerimento do MP · representação da autoridade policial
+>
+> ⚠️ O art. 20 mantém a decretação "de ofício"; o art. 311 do CPP (Lei 13.964/2019) exige requerimento ou representação (texto do CPP não conferido). Em qualquer leitura o item erra ao excluir a autoridade policial. Veja a questão com o texto do art. 20.
+>
+> 💡 *Preventiva: MP ou delegado.*
+>
 
 **Art. 9 · Lei 11.340**
 
@@ -658,7 +1309,24 @@ III - encaminhamento à assistência judiciária, quando for o caso, inclusive p
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** A prática de violência física e sexual contra a mulher encontra sanções no âmbito do ordenamento jurídico nacional, mas a prática de violência patrimonial não encontra sanções no âmbito do ordenamento jurídico nacional. **Gabarito:** Errado. **Justificativa:** A violência patrimonial tem sanções: a lei obriga o agressor a ressarcir todos os danos e prevê medidas protetivas patrimoniais.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> A prática de violência física e sexual contra a mulher encontra sanções no âmbito do ordenamento jurídico nacional, mas a prática de violência patrimonial não encontra sanções no âmbito do ordenamento jurídico nacional.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 9º** ▸ **§ 4º** · Lei 11.340/2006
+>
+> 📌 A ==violência patrimonial== tem sanções: a lei obriga o agressor a **ressarcir todos os danos** e prevê medidas protetivas patrimoniais.
+>
+> 🔑 violência patrimonial · ressarcimento de danos · medidas de proteção patrimonial · sanção
+>
+> ⚠️ As medidas patrimoniais estão no art. 24; os crimes patrimoniais do Código Penal têm regra própria.
+>
+> 💡 *Patrimonial também tem sanção.*
+>
 
 **Art. 15 · Lei 11.340**
 
@@ -671,7 +1339,24 @@ II - do lugar do fato em que se baseou a demanda;
 III - do domicílio do agressor.
 
 
-> **Como já foi cobrado — CEBRASPE / 2020:** Conforme entendimento jurisprudencial do Superior Tribunal de Justiça (STJ), no caso de crime de ameaça perpetrado contra a mulher por meio de redes sociais na Internet no contexto doméstico, o juízo territorialmente competente para apreciar o pedido de medidas protetivas de urgência é aquele correspondente ao local onde a vítima tomou conhecimento das intimidações. **Gabarito:** Certo. **Justificativa:** Nas ameaças pela internet, o STJ fixa a competência para as medidas protetivas no foro do local em que a vítima tomou conhecimento.
+> **Como já foi cobrado — CEBRASPE / 2020**
+>
+> Conforme entendimento jurisprudencial do Superior Tribunal de Justiça (STJ), no caso de crime de ameaça perpetrado contra a mulher por meio de redes sociais na Internet no contexto doméstico, o juízo territorialmente competente para apreciar o pedido de medidas protetivas de urgência é aquele correspondente ao local onde a vítima tomou conhecimento das intimidações.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 15** · Lei 11.340/2006
+>
+> 📌 Nas ameaças pela ==internet==, o STJ fixa a competência para as medidas protetivas no foro do local em que a **vítima tomou conhecimento**.
+>
+> 🔑 crime virtual · medida protetiva · competência territorial · local do conhecimento da vítima
+>
+> ⚠️ O art. 15 trata da competência cível por opção da ofendida; a tese sobre o crime virtual é jurisprudência do STJ.
+>
+> 💡 *Ameaça online: foro da vítima.*
+>
 
 **Art. 21 · Lei 11.340**
 
@@ -680,18 +1365,24 @@ III - do domicílio do agressor.
 Parágrafo único. A ofendida não poderá entregar intimação ou notificação ao agressor . Seção II Das ==Medidas Protetivas de Urgência== que Obrigam o Agressor
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** É vedado ao agressor entregar intimação ou notificação à ofendida referente aos atos do processo. **Gabarito:** Certo. **Justificativa:** É vedado entregar intimação ou notificação à ofendida por intermédio do agressor.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> É vedado ao agressor entregar intimação ou notificação à ofendida referente aos atos do processo.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 21** ▸ **parágrafo único** · Lei 11.340/2006
+>
+> 📌 É ==vedado== entregar intimação ou notificação à ofendida **por intermédio do agressor**.
+>
+> 🔑 intimação da ofendida · agressor · vedação
+>
+> 💡 *Agressor não leva intimação.*
+>
 
 **Palavras-chave:** medidas protetivas de urgência · descumprimento de medida protetiva · medida protetiva · tipificação penal · medidas protetivas ao agressor · afastamento do lar · monitoração eletrônica · auxílio-aluguel
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (5), 2022 (5), 2021 (3), 2023 (2), 2024 (2), 2020 (1), 2019 (1) — total 19 |
-| Elaboração própria | s/d (5), 2026 (2) — total 7 |
-| AprovaLegis | 2026 (1) — total 1 |
-| Gran Cursos Online | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -747,9 +1438,41 @@ III - encaminhamento à assistência judiciária, quando for o caso, inclusive p
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** A identificação de perigos iminentes para as vítimas de violência doméstica ou familiar amparadas por medidas protetivas pode ensejar o uso de dispositivos de segurança para o monitoramento delas, cujos custos deverão ser ressarcidos pelo agressor, não podendo haver ônus de qualquer espécie para o patrimônio da mulher ou de seus dependentes. **Gabarito:** Certo. **Justificativa:** Os dispositivos de segurança de monitoramento da vítima têm custo ressarcido pelo agressor, sem ônus ao patrimônio da mulher ou dos dependentes.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> A identificação de perigos iminentes para as vítimas de violência doméstica ou familiar amparadas por medidas protetivas pode ensejar o uso de dispositivos de segurança para o monitoramento delas, cujos custos deverão ser ressarcidos pelo agressor, não podendo haver ônus de qualquer espécie para o patrimônio da mulher ou de seus dependentes.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 9º** ▸ **§§ 5º e 6º** · Lei 11.340/2006
+>
+> 📌 Os ==dispositivos de segurança== de monitoramento da vítima têm custo **ressarcido pelo agressor**, sem ônus ao patrimônio da mulher ou dos dependentes.
+>
+> 🔑 dispositivos de segurança · ressarcimento pelo agressor · monitoramento · ônus à vítima
+>
+> 🪤 O item ficaria errado se dissesse que o custo recai sobre a mulher.
+>
+> 💡 *Quem agride, paga.*
+>
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Quando observar a inevitabilidade de afastamento do local laboral, o juiz deve assegurar a manutenção, por até 1 ano, do vínculo trabalhista da mulher em situação de violência doméstica e familiar, para preservar sua integridade física e psicológica. **Gabarito:** Errado. **Justificativa:** O vínculo trabalhista é mantido por até seis meses, não por um ano.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Quando observar a inevitabilidade de afastamento do local laboral, o juiz deve assegurar a manutenção, por até 1 ano, do vínculo trabalhista da mulher em situação de violência doméstica e familiar, para preservar sua integridade física e psicológica.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 9º** ▸ **§ 2º** ▸ **II** · Lei 11.340/2006
+>
+> 📌 O vínculo trabalhista é mantido por ==até seis meses==, não por um ano.
+>
+> 🔑 vínculo trabalhista · afastamento do trabalho · seis meses · integridade física e psicológica
+>
+> 💡 *Seis meses, não um ano.*
+>
 
 > **Pegadinha provável:** O item ficaria errado se dissesse que o custo recai sobre a mulher.
 
@@ -782,9 +1505,63 @@ III - descrição sucinta do fato e das medidas protetivas solicitadas pela ofen
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** De acordo com a Lei Maria da Penha, assinale a opção correta. - A) Feito o registro da ocorrência, a autoridade policial colherá de imediato todas as provas para o esclarecimento do fato e suas circunstâncias. - B) A autoridade policial adotará as providências legais cabíveis na hipótese de confirmação de ocorrência de violência doméstica e familiar contra a mulher. - C) A autoridade policial garantirá proteção policial, quando necessário, devendo comunicar ao Ministério Público e ao Juiz no prazo de até 24 horas. - D) Feito o registro da ocorrência, nos casos de violência física contra a mulher, a autoridade policial deverá remeter, no prazo de 24 horas, expediente apartado ao juiz com o pedido da ofendida para concessão de medidas protetivas de urgência. - E) Verificada a existência de risco à vida da mulher em situação de violência doméstica ou familiar, caberá ao policial, em qualque **Gabarito:** A. **Justificativa:** Feito o registro, a autoridade policial colhe de imediato todas as provas para esclarecer o fato e suas circunstâncias.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> De acordo com a Lei Maria da Penha, assinale a opção correta.
+>
+> - A) Feito o registro da ocorrência, a autoridade policial colherá de imediato todas as provas para o esclarecimento do fato e suas circunstâncias.
+>
+> - B) A autoridade policial adotará as providências legais cabíveis na hipótese de confirmação de ocorrência de violência doméstica e familiar contra a mulher.
+>
+> - C) A autoridade policial garantirá proteção policial, quando necessário, devendo comunicar ao Ministério Público e ao Juiz no prazo de até 24 horas.
+>
+> - D) Feito o registro da ocorrência, nos casos de violência física contra a mulher, a autoridade policial deverá remeter, no prazo de 24 horas, expediente apartado ao juiz com o pedido da ofendida para concessão de medidas protetivas de urgência.
+>
+> - E) Verificada a existência de risco à vida da mulher em situação de violência doméstica ou familiar, caberá ao policial, em qualquer hipótese, afastar imediatamente o agressor do lar de convivência com a ofendida.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 12** ▸ **II** · Lei 11.340/2006
+>
+> 📌 Feito o registro, a autoridade policial ==colhe de imediato todas as provas== para esclarecer o fato e suas circunstâncias.
+>
+> 🔑 providências da autoridade policial · colher provas · prazo de 48 horas · registro da ocorrência
+>
+> 🪤 A banca pode oferecer prazo de 24 horas ou condicionar a ação policial à confirmação da violência.
+>
+> ⚠️ ERROS
+>
+> - Letra B: as providências cabem diante da iminência ou da prática, ~~só após a confirmação~~ (art. 10).
+>
+> - Letra C: a comunicação ao MP e ao juiz é imediata, ~~até 24 horas~~ (art. 11, I).
+>
+> - Letra D: o prazo para remeter o pedido de medidas é de 48 horas, ~~24 horas~~, em todos os casos (art. 12, III).
+>
+> - Letra E: o policial só afasta o agressor se o município não é sede de comarca e não há delegado, ~~em qualquer hipótese~~ (art. 12-C, III).
+>
+> 💡 *Registrou, colhe a prova.*
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Em todos os casos de violência doméstica e familiar contra a mulher, feito o registro da ocorrência, deve a autoridade policial proceder, de imediato, à oitiva do agressor e das eventuais testemunhas. **Gabarito:** Certo. **Justificativa:** Em todos os casos, a autoridade policial ouve o agressor e as testemunhas de imediato.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Em todos os casos de violência doméstica e familiar contra a mulher, feito o registro da ocorrência, deve a autoridade policial proceder, de imediato, à oitiva do agressor e das eventuais testemunhas.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 12** ▸ **V** · Lei 11.340/2006
+>
+> 📌 Em todos os casos, a autoridade policial ==ouve o agressor e as testemunhas== de imediato.
+>
+> 🔑 autoridade policial · ouvir o agressor e as testemunhas · providências imediatas · art. 12
+>
+> 🪤 O item ficaria errado se tornasse a oitiva facultativa.
+>
+> 💡 *Oitiva do agressor: dever.*
+>
 
 > **Pegadinha provável:** A banca pode oferecer prazo de 24 horas ou condicionar a ação policial à confirmação da violência.
 
@@ -805,9 +1582,41 @@ V - informar à ofendida os direitos a ela conferidos nesta Lei e os serviços d
 Parágrafo único. Verificados indícios de redução a condição análoga à de escravo ou outra forma de violência doméstica contra a trabalhadora doméstica, a autoridade policial que tomar conhecimento da ocorrência deverá comunicá-la, em até 48 (quarenta e oito) horas, à unidade regional do Ministério do Trabalho e Emprego e ao Ministério Público do Trabalho. (Incluído pela Lei nº 15.455, de 2026)
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** É assegurada à mulher em situação de violência doméstica e familiar a retirada dos pertences do local da ocorrência ou do domicílio familiar somente após a concessão judicial das medidas protetivas de urgência. **Gabarito:** Errado. **Justificativa:** A retirada de pertences com acompanhamento da polícia é providência imediata, sem decisão judicial prévia.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> É assegurada à mulher em situação de violência doméstica e familiar a retirada dos pertences do local da ocorrência ou do domicílio familiar somente após a concessão judicial das medidas protetivas de urgência.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** ▸ **IV** · Lei 11.340/2006
+>
+> 📌 A ==retirada de pertences== com acompanhamento da polícia é **providência imediata**, sem decisão judicial prévia.
+>
+> 🔑 retirada de pertences · acompanhamento policial · atendimento policial · domicílio familiar
+>
+> 💡 *Pertences: polícia acompanha, sem juiz.*
+>
 
-> **Como já foi cobrado — CEBRASPE / 2019:** Em caso de violência doméstica e familiar contra a mulher, feito o registro do boletim de ocorrência, a autoridade policial deverá encaminhar, imediatamente, a ofendida ao competente órgão de assistência judiciária. **Gabarito:** Errado. **Justificativa:** A autoridade policial informa à ofendida os direitos e os serviços de assistência judiciária; quem encaminha é o juiz.
+> **Como já foi cobrado — CEBRASPE / 2019**
+>
+> Em caso de violência doméstica e familiar contra a mulher, feito o registro do boletim de ocorrência, a autoridade policial deverá encaminhar, imediatamente, a ofendida ao competente órgão de assistência judiciária.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** ▸ **V** · Lei 11.340/2006
+>
+> 📌 A autoridade policial ==informa== à ofendida os direitos e os serviços de assistência judiciária; quem **encaminha** é o juiz.
+>
+> 🔑 atendimento policial · informar os direitos · assistência judiciária · art. 11
+>
+> ⚠️ O encaminhamento à assistência judiciária está no art. 18, II (juiz).
+>
+> 💡 *Polícia informa; juiz encaminha.*
+>
 
 **Art. 10 · Lei 11.340**
 
@@ -816,9 +1625,61 @@ Parágrafo único. Verificados indícios de redução a condição análoga à d
 Parágrafo único. Aplica-se o disposto no caput deste artigo ao descumprimento de medida protetiva de urgência deferida.
 
 
-> **Como já foi cobrado — CEBRASPE / 2022:** A Lei Maria da Penha estabelece que, no atendimento policial, as oitivas da mulher em situação de violência e das testemunhas deverão ser colhidas por meio de gravação audiovisual, e o arquivo digital gerado deve integrar o inquérito de forma sigilosa. **Gabarito:** Errado. **Justificativa:** O depoimento é registrado, preferencialmente, em meio eletrônico ou magnético, e a degravação e a mídia integram o inquérito; a lei não exige gravação audiovisual nem fala em sigilo.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> A Lei Maria da Penha estabelece que, no atendimento policial, as oitivas da mulher em situação de violência e das testemunhas deverão ser colhidas por meio de gravação audiovisual, e o arquivo digital gerado deve integrar o inquérito de forma sigilosa.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 10-A** ▸ **§ 2º** ▸ **III** · Lei 11.340/2006
+>
+> 📌 O depoimento é registrado, ==preferencialmente==, em **meio eletrônico ou magnético**, e a degravação e a mídia integram o inquérito; a lei não exige gravação audiovisual nem fala em sigilo.
+>
+> 🔑 inquirição da mulher · registro eletrônico ou magnético · degravação e mídia · inquérito
+>
+> 💡 *Preferencialmente; sem "audiovisual" nem sigilo.*
+>
 
-> **Como já foi cobrado — CEBRASPE / 2022:** De acordo com a Lei Maria da Penha, é direito da mulher em situação de violência a) inquirições sobre o mesmo fato em diferentes espaços, nas esferas civil, criminal e administrativa. b) atendimento policial e pericial especializado, ininterrupto e prestado por servidores, preferencialmente do sexo feminino, previamente capacitados. c) atendimento especializado somente depois de inquirido o suposto agressor. d) registro das informações por meio eletrônico, apesar de ser necessária a presença do agressor. e) atendimento em espaço já existente, não havendo a necessidade de adequações específicas. - A) inquirições sobre o mesmo fato em diferentes espaços, nas esferas civil, criminal e administrativa. - B) atendimento policial e pericial especializado, ininterrupto e prestado por servidores, preferencialmente do sexo feminino, previamente capacitados. - C) atendimento especializado somente d **Gabarito:** B. **Justificativa:** A mulher tem direito a atendimento policial e pericial especializado, ininterrupto, por servidores preferencialmente do sexo feminino e capacitados.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> De acordo com a Lei Maria da Penha, é direito da mulher em situação de violência a) inquirições sobre o mesmo fato em diferentes espaços, nas esferas civil, criminal e administrativa. b) atendimento policial e pericial especializado, ininterrupto e prestado por servidores, preferencialmente do sexo feminino, previamente capacitados. c) atendimento especializado somente depois de inquirido o suposto agressor. d) registro das informações por meio eletrônico, apesar de ser necessária a presença do agressor. e) atendimento em espaço já existente, não havendo a necessidade de adequações específicas.
+>
+> - A) inquirições sobre o mesmo fato em diferentes espaços, nas esferas civil, criminal e administrativa.
+>
+> - B) atendimento policial e pericial especializado, ininterrupto e prestado por servidores, preferencialmente do sexo feminino, previamente capacitados.
+>
+> - C) atendimento especializado somente depois de inquirido o suposto agressor.
+>
+> - D) registro das informações por meio eletrônico, apesar de ser necessária a presença do agressor.
+>
+> - E) atendimento em espaço já existente, não havendo a necessidade de adequações específicas.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 10-A** ▸ **caput** · Lei 11.340/2006
+>
+> 📌 A mulher tem direito a atendimento ==policial e pericial especializado, ininterrupto==, por servidores preferencialmente do sexo feminino e capacitados.
+>
+> 🔑 atendimento especializado · ininterrupto · servidores capacitados · não revitimização
+>
+> 🪤 A banca pode oferecer inquirições repetidas, contato com o agressor ou espaço sem adaptação.
+>
+> ⚠️ ERROS
+>
+> - Letra A: a lei evita sucessivas inquirições, ~~inquirições em vários espaços~~ (art. 10-A, § 1º, III).
+>
+> - Letra C: o atendimento não depende de ouvir antes o agressor, ~~só depois~~ (art. 10-A, § 1º).
+>
+> - Letra D: a lei veda o contato com o agressor, ~~presença do agressor~~ (art. 10-A, § 1º, II).
+>
+> - Letra E: a inquirição ocorre, preferencialmente, em recinto projetado, ~~sem adequações~~ (art. 10-A, § 2º, I).
+>
+> 💡 *Atendimento: especializado e ininterrupto.*
+>
 
 > **Pegadinha provável:** A banca pode oferecer inquirições repetidas, contato com o agressor ou espaço sem adaptação.
 
@@ -839,9 +1700,43 @@ V - a promoção e a realização de campanhas educativas de prevenção da viol
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Para fins de assistência à mulher em situação de violência doméstica e familiar, a política pública voltada a coibir esse tipo de violência terá, entre outras diretrizes, a integração operacional do Poder Judiciário, do Ministério Público e das polícias civis com as áreas de assistência social, saúde, educação, trabalho e transporte. **Gabarito:** Errado. **Justificativa:** A diretriz integra Judiciário, MP e Defensoria com segurança pública, assistência social, saúde, educação, trabalho e habitação; o item troca a Defensoria por polícias civis e habitação por transporte.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Para fins de assistência à mulher em situação de violência doméstica e familiar, a política pública voltada a coibir esse tipo de violência terá, entre outras diretrizes, a integração operacional do Poder Judiciário, do Ministério Público e das polícias civis com as áreas de assistência social, saúde, educação, trabalho e transporte.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8º** ▸ **I** · Lei 11.340/2006
+>
+> 📌 A diretriz integra Judiciário, MP e Defensoria com segurança pública, assistência social, saúde, educação, trabalho e habitação; o item troca a Defensoria por polícias civis e habitação por transporte.
+>
+> 🔑 integração operacional · Defensoria Pública · segurança pública · habitação
+>
+> 💡 Defensoria entra; habitação, não transporte.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2021:** A Política Nacional de Combate à Violência contra a Mulher visa à qualificação dos profissionais que lidam com violência doméstica, à criação de estruturas de atendimento e apoio, bem como à coordenação da recuperação dos agressores. **Gabarito:** Certo. **Justificativa:** A política pública prevê capacitação permanente dos profissionais, estruturas de atendimento e centros de educação e reabilitação dos agressores.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> A Política Nacional de Combate à Violência contra a Mulher visa à qualificação dos profissionais que lidam com violência doméstica, à criação de estruturas de atendimento e apoio, bem como à coordenação da recuperação dos agressores.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8º** ▸ **VII** · Lei 11.340/2006
+>
+> 📌 A política pública prevê ==capacitação permanente== dos profissionais, **estruturas de atendimento** e centros de educação e reabilitação dos agressores.
+>
+> 🔑 capacitação dos profissionais · estruturas de atendimento · reabilitação de agressores · política pública
+>
+> ⚠️ Os centros de atendimento e de reabilitação de agressores estão no art. 35, I e V.
+>
+> 🪤 O item ficaria errado se excluísse o trabalho com os agressores.
+>
+> 💡 *Capacitar, estruturar e reabilitar.*
+>
 
 > **Pegadinha provável:** O item ficaria errado se excluísse o trabalho com os agressores.
 
@@ -862,17 +1757,26 @@ V - a promoção e a realização de campanhas educativas de prevenção da viol
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** A prestação de assistência à mulher em situação de violência é condicionada à formalização de boletim de ocorrência policial e à representação criminal. **Gabarito:** Errado. **Justificativa:** A assistência à mulher não depende de boletim de ocorrência nem de representação criminal.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> A prestação de assistência à mulher em situação de violência é condicionada à formalização de boletim de ocorrência policial e à representação criminal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 19** ▸ **§ 5º** · Lei 11.340/2006
+>
+> 📌 A ==assistência== à mulher **não** depende de boletim de ocorrência nem de representação criminal.
+>
+> 🔑 assistência à mulher · boletim de ocorrência · representação criminal · condição
+>
+> ⚠️ As medidas protetivas independem de BO (art. 19, § 5º); a assistência do art. 9º também não é condicionada a formalidades.
+>
+> 💡 *Assistência não pede papel.*
+>
 
 **Palavras-chave:** assistência à mulher · vínculo trabalhista · delegado de polícia · seis meses · município não sede de comarca · ressarcimento pelo agressor · art. 9º § 2º · contracepção de emergência
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2022 (9), 2025 (7), 2021 (5), 2019 (3), 2024 (2), 2023 (2), 2020 (2), 2026 (1), 2018 (1), 2016 (1) — total 33 |
-| Gran Cursos Online | 2026 (2) — total 2 |
-| Elaboração própria | s/d (2) — total 2 |
 
 **O que a banca cobra**
 
@@ -916,7 +1820,24 @@ O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, ori
 **Art. 25.** O ==Ministério Público== intervirá, quando não for parte, nas ==causas cíveis e criminais== decorrentes da ==violência doméstica== e familiar contra a mulher.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** O Ministério Público intervirá, quando não for parte, nas causas cíveis e criminais decorrentes da prática de violência doméstica e familiar contra a mulher. **Gabarito:** Certo. **Justificativa:** O Ministério Público intervém, quando não for parte, nas causas cíveis e criminais decorrentes da violência doméstica.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> O Ministério Público intervirá, quando não for parte, nas causas cíveis e criminais decorrentes da prática de violência doméstica e familiar contra a mulher.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 25** · Lei 11.340/2006
+>
+> 📌 O ==Ministério Público== intervém, quando não for parte, nas causas cíveis e criminais decorrentes da violência doméstica.
+>
+> 🔑 Ministério Público · intervenção obrigatória · causas cíveis e criminais · violência doméstica
+>
+> 🪤 O item ficaria errado se limitasse a atuação do MP às causas criminais.
+>
+> 💡 *MP: parte ou fiscal.*
+>
 
 > **Pegadinha provável:** O item ficaria errado se limitasse a atuação do MP às causas criminais.
 
@@ -931,7 +1852,24 @@ II - fiscalizar os estabelecimentos públicos e particulares de atendimento à m
 III - cadastrar os casos de ==violência doméstica== e familiar contra a mulher.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** No âmbito da Lei Maria da Penha, cabe ao Ministério Público fiscalizar os estabelecimentos públicos e particulares de atendimento à mulher em situação de violência doméstica e familiar e adotar, de imediato, as medidas administrativas ou judiciais cabíveis em relação a quaisquer irregularidades constatadas. **Gabarito:** Certo. **Justificativa:** Cabe ao MP fiscalizar estabelecimentos públicos e particulares de atendimento e adotar de imediato as medidas cabíveis.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> No âmbito da Lei Maria da Penha, cabe ao Ministério Público fiscalizar os estabelecimentos públicos e particulares de atendimento à mulher em situação de violência doméstica e familiar e adotar, de imediato, as medidas administrativas ou judiciais cabíveis em relação a quaisquer irregularidades constatadas.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 26** ▸ **II** · Lei 11.340/2006
+>
+> 📌 Cabe ao ==MP fiscalizar== estabelecimentos públicos e particulares de atendimento e adotar de imediato as medidas cabíveis.
+>
+> 🔑 Ministério Público · fiscalizar estabelecimentos · medidas administrativas ou judiciais · irregularidades
+>
+> 🪤 O item ficaria errado se restringisse a fiscalização aos estabelecimentos públicos.
+>
+> 💡 *MP fiscaliza a rede.*
+>
 
 > **Pegadinha provável:** O item ficaria errado se restringisse a fiscalização aos estabelecimentos públicos.
 
@@ -940,16 +1878,24 @@ III - cadastrar os casos de ==violência doméstica== e familiar contra a mulher
 **Art. 27.** Em todos os atos processuais, cíveis e criminais, a mulher em situação de ==violência doméstica== e familiar deverá estar acompanhada de advogado, ressalvado o previsto no art. 19 desta Lei.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** No atendimento judicial ou policial à mulher vítima de violência doméstica, a assistência por advogado ou defensor público é obrigatória para a formulação do pedido inicial de concessão de medidas protetivas de urgência. **Gabarito:** Errado. **Justificativa:** A mulher deve estar acompanhada de advogado em todos os atos processuais, ressalvado o art. 19: o pedido de medidas protetivas dispensa advogado.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> No atendimento judicial ou policial à mulher vítima de violência doméstica, a assistência por advogado ou defensor público é obrigatória para a formulação do pedido inicial de concessão de medidas protetivas de urgência.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 27** · Lei 11.340/2006
+>
+> 📌 A ==mulher== deve estar acompanhada de advogado em todos os atos processuais, **ressalvado o art. 19**: o pedido de medidas protetivas dispensa advogado.
+>
+> 🔑 acompanhamento por advogado · atos processuais · medidas protetivas · art. 27
+>
+> 💡 *Advogado sim; para pedir medida, não.*
+>
 
 **Palavras-chave:** ministério público · intervenção obrigatória · causas cíveis e criminais · violência doméstica · fiscalizar estabelecimentos · medidas administrativas ou judiciais · irregularidades · acompanhamento por advogado
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (1), 2025 (1) — total 2 |
-| Elaboração própria | s/d (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -984,19 +1930,47 @@ O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, ori
 **Art. 30.** Compete à equipe de atendimento multidisciplinar, entre outras atribuições que lhe forem reservadas pela legislação local, fornecer subsídios por escrito ao juiz, ao Ministério Público e à ==Defensoria Pública==, mediante laudos ou verbalmente em audiência, e desenvolver trabalhos de orientação, encaminhamento, ==prevenção== e outras medidas, voltados para a ofendida, o agressor e os familiares, com especial atenção às crianças e aos adolescentes.
 
 
-> **Como já foi cobrado — CEBRASPE / 2017:** Com relação à violência doméstica e familiar contra a mulher, compete à equipe multiprofissional subsidiar o juiz, por meio de laudos ou verbalmente em audiência, e desenvolver trabalho de orientação à vítima, ao agressor e aos familiares. **Gabarito:** Certo. **Justificativa:** A equipe multidisciplinar fornece subsídios por escrito ou em audiência e desenvolve orientação, encaminhamento e prevenção para ofendida, agressor e familiares.
+> **Como já foi cobrado — CEBRASPE / 2017**
+>
+> Com relação à violência doméstica e familiar contra a mulher, compete à equipe multiprofissional subsidiar o juiz, por meio de laudos ou verbalmente em audiência, e desenvolver trabalho de orientação à vítima, ao agressor e aos familiares.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 30** · Lei 11.340/2006
+>
+> 📌 A ==equipe multidisciplinar== fornece subsídios por escrito ou em audiência e desenvolve **orientação, encaminhamento e prevenção** para ofendida, agressor e familiares.
+>
+> 🔑 equipe multidisciplinar · subsídios ao juiz · orientação e encaminhamento · ofendida, agressor e familiares
+>
+> 🪤 O item ficaria errado se limitasse a equipe à ofendida.
+>
+> 💡 *Equipe subsidia e orienta.*
+>
 
-> **Como já foi cobrado — CEBRASPE / 2016:** O atendimento multidisciplinar realizado no âmbito da Defensoria Pública, voltado para a ofendida, para o agressor e para os familiares, inclui a elaboração de laudos ou subsídios verbais em audiência, além de trabalhos de orientação, encaminhamento e prevenção. **Gabarito:** Certo. **Justificativa:** A equipe multidisciplinar subsidia o juiz, o MP e a Defensoria Pública e trabalha com ofendida, agressor e familiares.
+> **Como já foi cobrado — CEBRASPE / 2016**
+>
+> O atendimento multidisciplinar realizado no âmbito da Defensoria Pública, voltado para a ofendida, para o agressor e para os familiares, inclui a elaboração de laudos ou subsídios verbais em audiência, além de trabalhos de orientação, encaminhamento e prevenção.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 30** · Lei 11.340/2006
+>
+> 📌 A equipe multidisciplinar subsidia o juiz, o MP e a ==Defensoria Pública== e trabalha com ofendida, agressor e familiares.
+>
+> 🔑 equipe multidisciplinar · Defensoria Pública · laudos ou audiência · prevenção
+>
+> 🪤 O item ficaria errado se excluísse a Defensoria dos destinatários dos subsídios.
+>
+> 💡 *Equipe serve também à Defensoria.*
+>
 
 > **Pegadinha provável:** O item ficaria errado se limitasse a equipe à ofendida.
 
 **Palavras-chave:** equipe multidisciplinar · subsídios ao juiz · orientação e encaminhamento · ofendida, agressor e familiares · defensoria pública · laudos ou audiência · prevenção
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2017 (1), 2016 (1) — total 2 |
 
 **O que a banca cobra**
 

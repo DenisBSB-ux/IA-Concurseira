@@ -113,9 +113,35 @@ b) entidades religiosas e templos de qualquer culto, inclusive suas organizaçõ
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** A vedação de cobrar tributo antes de decorridos noventa dias da publicação da lei que o instituiu ou aumentou aplica-se também à fixação da base de cálculo do imposto sobre propriedade de veículos automotores e do imposto sobre propriedade predial e territorial urbana. **Gabarito:** Errado. **Justificativa:** A vedação dos noventa dias não se aplica à fixação da base de cálculo de IPVA e IPTU, e não se aplica também.
+> **Como já foi cobrado (questão inédita)**
+>
+> A vedação de cobrar tributo antes de decorridos noventa dias da publicação da lei que o instituiu ou aumentou aplica-se também à fixação da base de cálculo do imposto sobre propriedade de veículos automotores e do imposto sobre propriedade predial e territorial urbana.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 150** ▸ **§ 1º** · CF/1988
+>
+> 📌 A vedação dos noventa dias ==não se aplica== à fixação da base de cálculo de IPVA e IPTU, e não ~~se aplica também~~.
+>
+> 🔑 noventa dias · base de cálculo · propriedade de veículos automotores · predial e territorial urbana
+>
 
-> **Como já foi cobrado (questão inédita):** A lei pode atribuir a sujeito passivo de obrigação tributária a condição de responsável pelo pagamento de imposto cujo fato gerador deva ocorrer posteriormente, assegurada a imediata e preferencial restituição da quantia paga caso o fato gerador presumido não se realize. **Gabarito:** Certo. **Justificativa:** A lei pode atribuir a sujeito passivo a condição de responsável por imposto de fato gerador futuro, com restituição imediata e preferencial se o fato presumido não ocorrer.
+> **Como já foi cobrado (questão inédita)**
+>
+> A lei pode atribuir a sujeito passivo de obrigação tributária a condição de responsável pelo pagamento de imposto cujo fato gerador deva ocorrer posteriormente, assegurada a imediata e preferencial restituição da quantia paga caso o fato gerador presumido não se realize.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 150** ▸ **§ 7º** · CF/1988
+>
+> 📌 A lei pode atribuir a sujeito passivo a condição de ==responsável== por imposto de fato gerador futuro, com ==restituição imediata e preferencial== se o fato presumido não ocorrer.
+>
+> 🔑 responsável · fato gerador deva ocorrer posteriormente · imediata e preferencial restituição · fato gerador presumido
+>
 
 **Art. 149 · CF**
 
@@ -134,9 +160,37 @@ b) entidades religiosas e templos de qualquer culto, inclusive suas organizaçõ
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** Compete ao Distrito Federal instituir contribuição para o custeio do serviço de iluminação pública, sendo facultada a sua cobrança na fatura de consumo de energia elétrica. **Gabarito:** Certo. **Justificativa:** Compete ao DF instituir contribuição de iluminação pública, podendo cobrá-la na fatura de energia elétrica.
+> **Como já foi cobrado (questão inédita)**
+>
+> Compete ao Distrito Federal instituir contribuição para o custeio do serviço de iluminação pública, sendo facultada a sua cobrança na fatura de consumo de energia elétrica.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 149-A** · CF/1988
+>
+> 📌 Compete ao DF instituir ==contribuição de iluminação pública==, podendo cobrá-la na ==fatura de energia elétrica==.
+>
+> 🔑 contribuição · iluminação pública · fatura de consumo de energia elétrica
+>
 
-> **Como já foi cobrado (questão inédita):** A contribuição previdenciária cobrada dos servidores públicos, dos aposentados e dos pensionistas do Distrito Federal não pode ter alíquota inferior à da contribuição dos servidores públicos efetivos da União. **Gabarito:** Certo. **Justificativa:** A contribuição previdenciária dos servidores do DF não pode ter alíquota inferior à cobrada dos servidores efetivos da União.
+> **Como já foi cobrado (questão inédita)**
+>
+> A contribuição previdenciária cobrada dos servidores públicos, dos aposentados e dos pensionistas do Distrito Federal não pode ter alíquota inferior à da contribuição dos servidores públicos efetivos da União.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 149** ▸ **§ 1º** · CF/1988
+>
+> 📌 A contribuição previdenciária dos servidores do DF ==não pode ter alíquota inferior== à cobrada dos servidores ==efetivos da União==.
+>
+> 🔑 contribuição previdenciária · alíquota inferior · servidores públicos efetivos da União
+>
+> ⚠️ Conferir a alíquota vigente da União.
+>
 
 **Art. 131 · LODF**
 
@@ -151,9 +205,37 @@ III - não serão concedidos às empresas que utilizem em seu processo produtivo
 Parágrafo único. Os convênios celebrados pelo Distrito Federal na forma prescrita no art. 155, § 2º, XII, g, da Constituição Federal, deverão observar o que dispõe o texto constitucional e legislação complementar pertinente. (Parágrafo acrescido(a) pelo(a) Emenda à Lei Orgânica 1 de 10/01/1994)
 
 
-> **Como já foi cobrado (questão inédita):** As isenções e os benefícios fiscais não serão concedidos às empresas que utilizem em seu processo produtivo mão de obra baseada no trabalho de crianças e de adolescentes em desacordo com o disposto na Constituição Federal. **Gabarito:** Certo. **Justificativa:** Isenção e benefício fiscal não são concedidos a empresa que use trabalho de crianças e adolescentes em desacordo com a Constituição.
+> **Como já foi cobrado (questão inédita)**
+>
+> As isenções e os benefícios fiscais não serão concedidos às empresas que utilizem em seu processo produtivo mão de obra baseada no trabalho de crianças e de adolescentes em desacordo com o disposto na Constituição Federal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 131** ▸ **III** · LODF
+>
+> 📌 Isenção e benefício fiscal ==não são concedidos== a empresa que use ==trabalho de crianças e adolescentes== em desacordo com a Constituição.
+>
+> 🔑 isenções · benefícios fiscais · trabalho de crianças e de adolescentes
+>
 
-> **Como já foi cobrado (questão inédita):** As isenções, anistias, remissões, benefícios e incentivos fiscais em matéria tributária e previdenciária só podem ser concedidos ou revogados por lei específica aprovada pela maioria absoluta dos membros da Câmara Legislativa. **Gabarito:** Errado. **Justificativa:** Isenções, anistias e benefícios fiscais exigem lei específica, sem o quórum de maioria absoluta citado.
+> **Como já foi cobrado (questão inédita)**
+>
+> As isenções, anistias, remissões, benefícios e incentivos fiscais em matéria tributária e previdenciária só podem ser concedidos ou revogados por lei específica aprovada pela maioria absoluta dos membros da Câmara Legislativa.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 131** ▸ **I** · LODF
+>
+> 📌 Isenções, anistias e benefícios fiscais exigem ==lei específica==, sem o quórum de ~~maioria absoluta~~ citado.
+>
+> 🔑 lei específica · maioria absoluta · isenções, anistias, remissões
+>
+> ⚠️ Conferir o texto da LODF quanto ao quórum.
+>
 
 **Art. 145 · CF**
 
@@ -174,7 +256,20 @@ III - ==contribuição== de melhoria, decorrente de obras públicas.
 § 4º As alterações na legislação tributária buscarão atenuar efeitos regressivos. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 
-> **Como já foi cobrado (questão inédita):** As taxas instituídas pelo Distrito Federal podem ter base de cálculo própria de impostos, desde que sejam específicas e divisíveis os serviços públicos a que se referem. **Gabarito:** Errado. **Justificativa:** Taxa não pode ter base de cálculo própria de imposto, ainda que o serviço seja específico e divisível, e não pode tê-la.
+> **Como já foi cobrado (questão inédita)**
+>
+> As taxas instituídas pelo Distrito Federal podem ter base de cálculo própria de impostos, desde que sejam específicas e divisíveis os serviços públicos a que se referem.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 145** ▸ **§ 2º** · CF/1988
+>
+> 📌 Taxa ==não pode== ter base de cálculo própria de imposto, ainda que o serviço seja específico e divisível, e não ~~pode tê-la~~.
+>
+> 🔑 taxas · base de cálculo própria de impostos · específicos e divisíveis
+>
 
 **Art. 155 · CF**
 
@@ -207,7 +302,20 @@ IV - terá suas alíquotas máximas fixadas pelo Senado Federal;
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** Quando a isenção ou a não incidência do imposto sobre operações relativas à circulação de mercadorias e prestações de serviços de transporte interestadual e intermunicipal e de comunicação não houver determinação em contrário da legislação, ela implicará crédito para compensação com o montante devido nas operações seguintes e preservará o crédito das operações anteriores. **Gabarito:** Errado. **Justificativa:** Salvo determinação em contrário, isenção ou não incidência do ICMS não gera crédito para as operações seguintes e anula o crédito das anteriores, e não preserva o crédito.
+> **Como já foi cobrado (questão inédita)**
+>
+> Quando a isenção ou a não incidência do imposto sobre operações relativas à circulação de mercadorias e prestações de serviços de transporte interestadual e intermunicipal e de comunicação não houver determinação em contrário da legislação, ela implicará crédito para compensação com o montante devido nas operações seguintes e preservará o crédito das operações anteriores.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 155** ▸ **§ 2º** · CF/1988
+>
+> 📌 Salvo determinação em contrário, isenção ou não incidência do ICMS ==não gera crédito== para as operações seguintes e ==anula o crédito== das anteriores, e não ~~preserva o crédito~~.
+>
+> 🔑 isenção · não incidência · crédito para compensação · operações anteriores
+>
 
 **Palavras-chave:** contribuição previdenciária · noventa dias · contribuição · iluminação pública · fatura de consumo de energia elétrica · taxas · base de cálculo própria de impostos · específicos e divisíveis
 
@@ -272,9 +380,41 @@ O Decreto-Lei nº 82/1966 regula o Sistema Tributário do DF, que compreende imp
 § 4º A inobservância da ==obrigação acessória== converte-a em ==obrigação principal== relativamente à ==penalidade pecuniária==.
 
 
-> **Como já foi cobrado (questão inédita):** A inobservância de obrigação acessória a converte em obrigação principal relativamente à penalidade pecuniária. **Gabarito:** Certo. **Justificativa:** A inobservância de obrigação acessória converte-a em obrigação principal quanto à penalidade pecuniária.
+> **Como já foi cobrado (questão inédita)**
+>
+> A inobservância de obrigação acessória a converte em obrigação principal relativamente à penalidade pecuniária.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 136** ▸ **§ 4º** · Decreto-Lei 82/1966
+>
+> 📌 A inobservância de obrigação acessória ==converte-a em obrigação principal== quanto à penalidade pecuniária.
+>
+> 🔑 inobservância · obrigação acessória · obrigação principal · penalidade pecuniária
+>
+> 🪤 A conversão vale só para a penalidade pecuniária, não para o dever acessório em si.
+>
+> 💡 Descumpriu o acessório: a multa vira principal.
+>
 
-> **Como já foi cobrado (questão inédita):** A ilicitude do fato gerador, como a prática de ato simulado, nulo ou anulável, exime o sujeito passivo do pagamento do tributo, subsistindo apenas a penalidade cabível. **Gabarito:** Errado. **Justificativa:** A ilicitude do fato gerador não exime o sujeito passivo do tributo, que é devido além da penalidade, e não apenas a penalidade.
+> **Como já foi cobrado (questão inédita)**
+>
+> A ilicitude do fato gerador, como a prática de ato simulado, nulo ou anulável, exime o sujeito passivo do pagamento do tributo, subsistindo apenas a penalidade cabível.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 136** ▸ **§ 3º** · Decreto-Lei 82/1966
+>
+> 📌 A ilicitude do fato gerador ==não exime== o sujeito passivo do tributo, que é devido além da penalidade, e não ~~apenas a penalidade~~.
+>
+> 🔑 ilicitude · fato gerador · ato simulado · penalidade
+>
+> 💡 Tributo não tem natureza de sanção; a ilicitude é irrelevante para devê-lo.
+>
 
 > **Pegadinha provável:** A conversão vale só para a penalidade pecuniária, não para o dever acessório em si.
 
@@ -319,9 +459,35 @@ SEÇÃO I
 Incidência e Contribuintes
 
 
-> **Como já foi cobrado (questão inédita):** A Taxa de Cemitérios, a Taxa de Fiscalização de Obras e a Taxa de Expediente figuram entre as taxas que integram o Sistema Tributário do Distrito Federal, o qual compreende ainda a Contribuição de Melhoria. **Gabarito:** Certo. **Justificativa:** O Sistema Tributário do DF compreende taxas, como cemitérios, fiscalização de obras e expediente, e ainda a contribuição de melhoria.
+> **Como já foi cobrado (questão inédita)**
+>
+> A Taxa de Cemitérios, a Taxa de Fiscalização de Obras e a Taxa de Expediente figuram entre as taxas que integram o Sistema Tributário do Distrito Federal, o qual compreende ainda a Contribuição de Melhoria.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · Decreto-Lei 82/1966
+>
+> 📌 O Sistema Tributário do DF compreende taxas, como cemitérios, fiscalização de obras e expediente, e ainda a ==contribuição de melhoria==.
+>
+> 🔑 Taxa de Cemitérios · Taxa de Fiscalização de Obras · Taxa de Expediente · Contribuição de Melhoria
+>
 
-> **Como já foi cobrado (questão inédita):** Integram o Sistema Tributário do Distrito Federal, entre os impostos, o Imposto Predial e Territorial Urbano, o Imposto de Transmissão, o Imposto sobre a Circulação de Mercadorias e o Imposto sobre Serviços. **Gabarito:** Certo. **Justificativa:** O Sistema Tributário do DF inclui, entre os impostos, IPTU, imposto de transmissão, ICM e ISS.
+> **Como já foi cobrado (questão inédita)**
+>
+> Integram o Sistema Tributário do Distrito Federal, entre os impostos, o Imposto Predial e Territorial Urbano, o Imposto de Transmissão, o Imposto sobre a Circulação de Mercadorias e o Imposto sobre Serviços.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · Decreto-Lei 82/1966
+>
+> 📌 O Sistema Tributário do DF inclui, entre os impostos, ==IPTU==, imposto de transmissão, ==ICM== e ISS.
+>
+> 🔑 Sistema Tributário do Distrito Federal · Imposto Predial e Territorial Urbano · Imposto sobre Serviços
+>
 
 **Art. 113 · CTN**
 
@@ -334,7 +500,20 @@ Incidência e Contribuintes
 § 3º A ==obrigação acessória==, pelo simples fato da sua inobservância, converte-se em ==obrigação principal== relativamente à ==penalidade pecuniária==.
 
 
-> **Como já foi cobrado (questão inédita):** A obrigação principal surge com a ocorrência do fato gerador, tem por objeto o pagamento do tributo ou de penalidade pecuniária e se extingue independentemente do crédito dela decorrente. **Gabarito:** Errado. **Justificativa:** A obrigação principal nasce com o fato gerador, tem por objeto tributo ou penalidade pecuniária e se extingue juntamente com o crédito, e não independentemente dele.
+> **Como já foi cobrado (questão inédita)**
+>
+> A obrigação principal surge com a ocorrência do fato gerador, tem por objeto o pagamento do tributo ou de penalidade pecuniária e se extingue independentemente do crédito dela decorrente.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 113** ▸ **§ 1º** · CTN
+>
+> 📌 A obrigação principal nasce com o fato gerador, tem por objeto tributo ou penalidade pecuniária e se extingue ==juntamente com o crédito==, e não ~~independentemente dele~~.
+>
+> 🔑 obrigação principal · fato gerador · penalidade pecuniária · crédito dela decorrente
+>
 
 **Art. 137 · Decreto-lei 82**
 
@@ -351,7 +530,22 @@ CAPÍTULO II
 Do ==Fato Gerador== e da Aplicação da Lei Tributária
 
 
-> **Como já foi cobrado (questão inédita):** O contribuinte beneficiado por isenção fica dispensado de apresentar guias e declarações e de conservar livros e documentos relativos a operações que possam constituir fato gerador de obrigação tributária. **Gabarito:** Errado. **Justificativa:** A isenção não dispensa o cumprimento de obrigações acessórias, e não dispensa de guias, declarações e livros.
+> **Como já foi cobrado (questão inédita)**
+>
+> O contribuinte beneficiado por isenção fica dispensado de apresentar guias e declarações e de conservar livros e documentos relativos a operações que possam constituir fato gerador de obrigação tributária.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 137** · Decreto-Lei 82/1966
+>
+> 📌 A isenção ==não dispensa== o cumprimento de obrigações acessórias, e não ~~dispensa de guias, declarações e livros~~.
+>
+> 🔑 isenção · guias e declarações · livros e documentos · obrigação tributária
+>
+> 💡 Isenção dispensa o pagamento, não os deveres acessórios.
+>
 
 **Art. 140 · Decreto-lei 82**
 
@@ -372,7 +566,24 @@ CAPÍTULO III
 Da ==Consulta== e dos Atos Normativos
 
 
-> **Como já foi cobrado (questão inédita):** A lei tributária do Distrito Federal aplica-se a ato pretérito, em qualquer caso, quando expressamente interpretativa, ficando excluída a aplicação de penalidade à infração dos dispositivos interpretados. **Gabarito:** Certo. **Justificativa:** Lei expressamente interpretativa aplica-se a ato pretérito, excluída a penalidade pela infração dos dispositivos interpretados.
+> **Como já foi cobrado (questão inédita)**
+>
+> A lei tributária do Distrito Federal aplica-se a ato pretérito, em qualquer caso, quando expressamente interpretativa, ficando excluída a aplicação de penalidade à infração dos dispositivos interpretados.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 140** ▸ **I** · Decreto-Lei 82/1966
+>
+> 📌 Lei expressamente ==interpretativa== aplica-se a ato pretérito, excluída a penalidade pela infração dos dispositivos interpretados.
+>
+> 🔑 ato pretérito · expressamente interpretativa · penalidade · dispositivos interpretados
+>
+> 🪤 Retroatividade da lei interpretativa não alcança a aplicação de penalidade.
+>
+> 💡 Interpretativa retroage, mas sem multa.
+>
 
 > **Pegadinha provável:** Retroatividade da lei interpretativa não alcança a aplicação de penalidade.
 
@@ -383,14 +594,46 @@ Da ==Consulta== e dos Atos Normativos
 Parágrafo único. A ==consulta== será formulada com objetividade e clareza e sòmente focalizará dúvidas ou circunstâncias atinentes à situação do contribuinte.
 
 
-> **Como já foi cobrado (questão inédita):** Qualquer interessado pode dirigir consulta às repartições competentes sobre a interpretação e a aplicação das leis tributárias, devendo a consulta ser objetiva e clara e focalizar apenas dúvidas ou circunstâncias ligadas à situação do contribuinte. **Gabarito:** Certo. **Justificativa:** Qualquer interessado pode formular consulta sobre interpretação e aplicação da lei tributária, de forma objetiva e clara, focando só dúvidas ligadas à sua situação.
+> **Como já foi cobrado (questão inédita)**
+>
+> Qualquer interessado pode dirigir consulta às repartições competentes sobre a interpretação e a aplicação das leis tributárias, devendo a consulta ser objetiva e clara e focalizar apenas dúvidas ou circunstâncias ligadas à situação do contribuinte.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 141** · Decreto-Lei 82/1966
+>
+> 📌 Qualquer interessado pode formular ==consulta== sobre interpretação e aplicação da lei tributária, de forma objetiva e clara, focando só dúvidas ligadas à sua situação.
+>
+> 🔑 consulta · interessado · objetiva e clara · situação do contribuinte
+>
+> 💡 Consulta: objetiva, clara e restrita ao caso do consulente.
+>
 
 **Art. 144 · Decreto-lei 82**
 
 **Art. 144.** Nenhum contribuinte poderá ser compelido a cumprir obrigação tributária principal ou acessória, enquanto a matéria de natureza controvertida estiver dependendo de solução de ==consulta==.
 
 
-> **Como já foi cobrado (questão inédita):** Enquanto a matéria controvertida estiver pendente de solução de consulta, o contribuinte não pode ser compelido a cumprir obrigação tributária principal ou acessória; contudo, a resposta desfavorável o obriga ao recolhimento do tributo, se for o caso, apenas após o julgamento do recurso administrativo cabível. **Gabarito:** Errado. **Justificativa:** Pendente a consulta, o contribuinte não é compelido a cumprir a obrigação; a resposta desfavorável o obriga ao recolhimento após o julgamento do recurso.
+> **Como já foi cobrado (questão inédita)**
+>
+> Enquanto a matéria controvertida estiver pendente de solução de consulta, o contribuinte não pode ser compelido a cumprir obrigação tributária principal ou acessória; contudo, a resposta desfavorável o obriga ao recolhimento do tributo, se for o caso, apenas após o julgamento do recurso administrativo cabível.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 144** · Decreto-Lei 82/1966
+>
+> 📌 Pendente a consulta, o contribuinte não é compelido a cumprir a obrigação; a resposta desfavorável o obriga ao ==recolhimento== ~~após o julgamento do recurso~~.
+>
+> 🔑 consulta · obrigação tributária principal ou acessória · resposta desfavorável · recurso administrativo
+>
+> ⚠️ Conferir o prazo de recolhimento após a resposta na norma vigente.
+>
+> 💡 Resposta desfavorável: paga-se, sem esperar recurso.
+>
 
 **Palavras-chave:** obrigação principal · fato gerador · penalidade pecuniária · obrigação acessória · penalidade · consulta · sistema tributário do distrito federal · imposto predial e territorial urbano
 
@@ -462,37 +705,125 @@ CAPÍTULO IV
 DOS IMPEDIMENTOS E DA ==SUSPEIÇÃO==
 
 
-> **Como já foi cobrado (questão inédita):** A intimação feita por via postal com aviso de recebimento considera-se efetuada na data da ciência registrada no aviso; se essa data for omitida, considera-se feita 15 dias após a entrega da intimação nos correios. **Gabarito:** Certo. **Justificativa:** Intimação postal vale na data da ciência no aviso; se omitida, 15 dias após a entrega nos correios.
+> **Como já foi cobrado (questão inédita)**
+>
+> A intimação feita por via postal com aviso de recebimento considera-se efetuada na data da ciência registrada no aviso; se essa data for omitida, considera-se feita 15 dias após a entrega da intimação nos correios.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 12** · Lei 4.567/2011
+>
+> 📌 Intimação postal vale na ==data da ciência== no aviso; se omitida, ==15 dias== após a entrega nos correios.
+>
+> 🔑 via postal · aviso de recebimento · 15 dias
+>
 
-> **Como já foi cobrado (questão inédita):** A intimação por publicação no DODF considera-se feita na data da publicação em todas as hipóteses, inclusive quando se tratar de intimação dos atos e decisões dos órgãos julgadores de primeira e segunda instâncias. **Gabarito:** Errado. **Justificativa:** A intimação por publicação no DODF considera-se feita na data da publicação, exceto na intimação dos atos dos órgãos julgadores, em que a regra é outra distinta.
+> **Como já foi cobrado (questão inédita)**
+>
+> A intimação por publicação no DODF considera-se feita na data da publicação em todas as hipóteses, inclusive quando se tratar de intimação dos atos e decisões dos órgãos julgadores de primeira e segunda instâncias.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 12** · Lei 4.567/2011
+>
+> 📌 A intimação por publicação no DODF considera-se feita na data da publicação, ==exceto== na intimação dos atos dos órgãos julgadores, em que a regra é ~~outra~~ distinta.
+>
+> 🔑 intimação · DODF · data da publicação · órgãos julgadores
+>
+> ⚠️ Confira o texto vigente da Lei 4.567/2011.
+>
 
 **Art. 1 · Lei 4.567**
 
 **Art. 1º** Esta Lei disciplina o Processo Administrativo Fiscal – PAF, de ==jurisdição contenciosa== ou ==voluntária==, no âmbito do Distrito Federal.
 
 
-> **Como já foi cobrado (questão inédita):** O Processo Administrativo Fiscal no Distrito Federal pode ter jurisdição contenciosa ou voluntária, e a Administração Fazendária deve obedecer, entre outros, aos princípios da motivação, da duração razoável do processo e do devido processo legal. **Gabarito:** Certo. **Justificativa:** PAF no DF tem jurisdição contenciosa ou voluntária e segue motivação, duração razoável e devido processo legal.
+> **Como já foi cobrado (questão inédita)**
+>
+> O Processo Administrativo Fiscal no Distrito Federal pode ter jurisdição contenciosa ou voluntária, e a Administração Fazendária deve obedecer, entre outros, aos princípios da motivação, da duração razoável do processo e do devido processo legal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · Lei 4.567/2011
+>
+> 📌 PAF no DF tem jurisdição ==contenciosa ou voluntária== e segue motivação, duração razoável e ==devido processo legal==.
+>
+> 🔑 jurisdição contenciosa · voluntária · motivação · devido processo legal
+>
+> ⚠️ Conferir o texto vigente da lei.
+>
 
 **Art. 3 · Lei 4.567**
 
 **Art. 3º** Os atos serão ==públicos==, exceto quando o ==sigilo== se impuser por motivo de ordem pública, caso em que será assegurada a participação do sujeito passivo.
 
 
-> **Como já foi cobrado (questão inédita):** Os atos do processo administrativo fiscal são sempre públicos, não se admitindo sigilo em nenhuma hipótese, em razão do princípio da publicidade. **Gabarito:** Errado. **Justificativa:** Os atos do processo administrativo fiscal são em regra públicos, mas admite-se sigilo nas hipóteses legais, como proteção do sigilo fiscal, e não em nenhuma hipótese.
+> **Como já foi cobrado (questão inédita)**
+>
+> Os atos do processo administrativo fiscal são sempre públicos, não se admitindo sigilo em nenhuma hipótese, em razão do princípio da publicidade.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · Lei 4.567/2011
+>
+> 📌 Os atos do processo administrativo fiscal são em regra públicos, mas ==admite-se sigilo== nas hipóteses legais, como proteção do sigilo fiscal, e não ~~em nenhuma hipótese~~.
+>
+> 🔑 públicos · sigilo · publicidade · processo administrativo fiscal
+>
+> ⚠️ Conferir a redação vigente da Lei 4.567/2011 sobre as hipóteses de sigilo.
+>
+> 💡 Publicidade é regra, não absoluta.
+>
 
 **Art. 7 · Lei 4.567**
 
 **Art. 7º** Os atos serão praticados no prazo de 30 (trinta) dias, salvo disposição em contrário.
 
 
-> **Como já foi cobrado (questão inédita):** Salvo disposição em contrário, os atos serão praticados no prazo de 30 dias, e, na contagem de prazo em dias fixado na lei, computam-se somente os dias úteis, excluindo-se o dia de início e incluindo-se o do vencimento. **Gabarito:** Certo. **Justificativa:** Atos praticados no prazo padrão, contando-se dias úteis, excluído o dia de início e incluído o do vencimento.
+> **Como já foi cobrado (questão inédita)**
+>
+> Salvo disposição em contrário, os atos serão praticados no prazo de 30 dias, e, na contagem de prazo em dias fixado na lei, computam-se somente os dias úteis, excluindo-se o dia de início e incluindo-se o do vencimento.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 7** · Lei 4.567/2011
+>
+> 📌 Atos praticados no prazo padrão, contando-se ==dias úteis==, excluído o dia de início e incluído o do vencimento.
+>
+> 🔑 prazo de 30 dias · dias úteis · dia de início
+>
+> ⚠️ Conferir o prazo padrão no texto vigente.
+>
 
 **Art. 8 · Lei 4.567**
 
 **Art. 8º** Os prazos para a prática de atos não correm contra o Fisco na pendência do cumprimento de diligências ou intimações expedidas pela autoridade fiscal.
 
 
-> **Como já foi cobrado (questão inédita):** Os prazos para a prática de atos não correm contra o Fisco na pendência do cumprimento de diligências ou intimações expedidas pela autoridade fiscal. **Gabarito:** Certo. **Justificativa:** Prazos não correm contra o Fisco durante diligências ou intimações pendentes expedidas pela autoridade fiscal.
+> **Como já foi cobrado (questão inédita)**
+>
+> Os prazos para a prática de atos não correm contra o Fisco na pendência do cumprimento de diligências ou intimações expedidas pela autoridade fiscal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8** · Lei 4.567/2011
+>
+> 📌 Prazos ==não correm contra o Fisco== durante diligências ou intimações pendentes expedidas pela autoridade fiscal.
+>
+> 🔑 prazos · contra o Fisco · diligências · intimações
+>
 
 **Art. 10 · Lei 4.567**
 
@@ -503,7 +834,24 @@ CAPÍTULO III
 DA INTIMAÇÃO
 
 
-> **Como já foi cobrado (questão inédita):** O documento remetido pelo sujeito passivo por via postal é considerado entregue, para efeito de contagem de prazo, na data da postagem nos correios. **Gabarito:** Errado. **Justificativa:** O documento enviado por via postal considera-se entregue na data do recebimento pelo órgão, e não na data da postagem.
+> **Como já foi cobrado (questão inédita)**
+>
+> O documento remetido pelo sujeito passivo por via postal é considerado entregue, para efeito de contagem de prazo, na data da postagem nos correios.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 10** · Lei 4.567/2011
+>
+> 📌 O documento enviado por via postal considera-se entregue na ==data do recebimento== pelo órgão, e não ~~na data da postagem~~.
+>
+> 🔑 via postal · postagem · prazo · sujeito passivo
+>
+> ⚠️ Conferir a redação vigente do Decreto 33.269/2011 sobre a contagem de prazos.
+>
+> 💡 Prazo conta do recebimento, não da postagem.
+>
 
 **Art. 9 · Lei 4.567**
 
@@ -512,7 +860,22 @@ DA INTIMAÇÃO
 Parágrafo único. Os prazos só se iniciam ou vencem em dia de expediente normal no órgão em que tramite o processo ou em que deva ser praticado o ato.
 
 
-> **Como já foi cobrado (questão inédita):** Os processos em trâmite no Tribunal Administrativo de Recursos Fiscais têm o curso do prazo processual suspenso entre os dias 20 de dezembro e 10 de janeiro, inclusive. **Gabarito:** Certo. **Justificativa:** Prazo processual no TARF fica suspenso de 20 de dezembro a 10 de janeiro, inclusive.
+> **Como já foi cobrado (questão inédita)**
+>
+> Os processos em trâmite no Tribunal Administrativo de Recursos Fiscais têm o curso do prazo processual suspenso entre os dias 20 de dezembro e 10 de janeiro, inclusive.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 9-A** · Lei 4.567/2011
+>
+> 📌 Prazo processual no TARF fica ==suspenso== de 20 de dezembro a 10 de janeiro, inclusive.
+>
+> 🔑 Tribunal Administrativo de Recursos Fiscais · 20 de dezembro · 10 de janeiro · suspenso
+>
+> ⚠️ Conferir as datas no texto vigente.
+>
 
 **Art. 15 · Lei 4.567**
 
@@ -533,7 +896,22 @@ I – concordando, designará outro servidor ou autoridade;
 II – discordando, determinará a atuação do servidor ou autoridade.
 
 
-> **Como já foi cobrado (questão inédita):** O servidor ou autoridade que incorrer em impedimento ou suspeição deve declarar o fato e as razões no prazo de 2 dias contados da designação para atuar no procedimento ou do recebimento dos autos para relatório, voto, parecer, decisão ou julgamento. **Gabarito:** Certo. **Justificativa:** Impedimento ou suspeição deve ser declarado pelo servidor no prazo de 2 dias da designação ou do recebimento dos autos.
+> **Como já foi cobrado (questão inédita)**
+>
+> O servidor ou autoridade que incorrer em impedimento ou suspeição deve declarar o fato e as razões no prazo de 2 dias contados da designação para atuar no procedimento ou do recebimento dos autos para relatório, voto, parecer, decisão ou julgamento.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 15** · Lei 4.567/2011
+>
+> 📌 Impedimento ou suspeição deve ser ==declarado== pelo servidor no prazo de 2 dias da designação ou do recebimento dos autos.
+>
+> 🔑 impedimento · suspeição · 2 dias · declarar
+>
+> ⚠️ Conferir o prazo no texto vigente.
+>
 
 **Palavras-chave:** via postal · suspeição · jurisdição contenciosa · voluntária · motivação · devido processo legal · públicos · sigilo
 
@@ -621,9 +999,61 @@ IV - terá suas alíquotas máximas fixadas pelo Senado Federal;
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Com relação aos tributos em espécie, julgue o item a seguir. Incide ICMS sobre as operações interestaduais que envolvam lubrificantes e combustíveis líquidos e gasosos derivados de petróleo, quando destinados à industrialização ou à comercialização, devendo o referido imposto ser recolhido ao estado destinatário desses produtos. **Gabarito:** Errado. **Justificativa:** O ICMS não incide sobre operações interestaduais com petróleo, lubrificantes e combustíveis derivados, e não incide com recolhimento ao destino.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Com relação aos tributos em espécie, julgue o item a seguir. Incide ICMS sobre as operações interestaduais que envolvam lubrificantes e combustíveis líquidos e gasosos derivados de petróleo, quando destinados à industrialização ou à comercialização, devendo o referido imposto ser recolhido ao estado destinatário desses produtos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 155** ▸ **§ 2º** · CF/1988
+>
+> 📌 O ICMS ==não incide== sobre operações interestaduais com petróleo, lubrificantes e combustíveis derivados, e não ~~incide com recolhimento ao destino~~.
+>
+> 🔑 ICMS · operações interestaduais · lubrificantes · combustíveis líquidos e gasosos
+>
+> ⚠️ O imposto é cobrado no estado do consumo (ICMS monofásico); conferir as regras de transição para o IBS.
+>
+> 💡 Interestadual de combustível: sem ICMS na origem.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2024:** De acordo com a Constituição Federal de 1988, o recolhimento do imposto correspondente à diferença entre a alíquota interna e a interestadual de ICMS cabe - A) tanto ao destinatário quanto ao remetente, sendo glosado pela metade no caso em que ambos forem contribuintes. - B) ao responsável previsto na legislação tributária do ente de residência do destinatário. - C) ao remetente, quando o destinatário não for contribuinte do imposto. - D) ao remetente, quando nenhuma das partes for contribuinte. - E) ao destinatário, quando nenhuma das partes for contribuinte. **Gabarito:** C. **Justificativa:** A diferença de alíquota fica a cargo do remetente quando o destinatário não é contribuinte, e não de ambos.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> De acordo com a Constituição Federal de 1988, o recolhimento do imposto correspondente à diferença entre a alíquota interna e a interestadual de ICMS cabe
+>
+> - A) tanto ao destinatário quanto ao remetente, sendo glosado pela metade no caso em que ambos forem contribuintes.
+>
+> - B) ao responsável previsto na legislação tributária do ente de residência do destinatário.
+>
+> - C) ao remetente, quando o destinatário não for contribuinte do imposto.
+>
+> - D) ao remetente, quando nenhuma das partes for contribuinte.
+>
+> - E) ao destinatário, quando nenhuma das partes for contribuinte.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 155** ▸ **§ 2º** ▸ **VIII** · CF/1988
+>
+> 📌 A diferença de alíquota fica a cargo do ==remetente== quando o destinatário não é contribuinte, e não ~~de ambos~~.
+>
+> 🔑 diferença entre a alíquota interna · remetente · destinatário · contribuinte do imposto
+>
+> 🪤 Achar que o responsável é sempre o remetente ou que a responsabilidade se divide.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a responsabilidade é atribuída a um só sujeito, sem divisão ou glosa pela metade.
+>
+> - Letra B: Errada; a CF define o responsável, e não a legislação do ente do destinatário.
+>
+> - Letra D: Errada; sem contribuinte envolvido a hipótese não se enquadra na regra de responsabilidade do remetente.
+>
+> - Letra E: Errada; o destinatário responde quando for contribuinte, e não quando nenhuma das partes o for.
+>
 
 > **Pegadinha provável:** Achar que o responsável é sempre o remetente ou que a responsabilidade se divide.
 
@@ -656,9 +1086,59 @@ b) entidades religiosas e templos de qualquer culto, inclusive suas organizaçõ
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Julgue os itens a seguir, acerca do imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação (ICMS). I É supletiva a competência dos municípios para fixar alíquotas de ICMS, salvo quanto às operações iniciadas no exterior. II O direito de o contribuinte utilizar crédito de ICMS é imprescritível. III Não há incidência de ICMS em operações com livros, jornais, periódicos e o papel destinado a sua impressão. Assinale a opção correta. - A) Nenhum item está certo. - B) Apenas o item II está certo. - C) Apenas o item III está certo. - D) Apenas os itens I e II estão certos. - E) Apenas os itens I e III estão certos. **Gabarito:** C. **Justificativa:** Livros, jornais, periódicos e papel de impressão gozam de imunidade de ICMS, e não crédito imprescritível nem competência municipal.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Julgue os itens a seguir, acerca do imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação (ICMS). I É supletiva a competência dos municípios para fixar alíquotas de ICMS, salvo quanto às operações iniciadas no exterior. II O direito de o contribuinte utilizar crédito de ICMS é imprescritível. III Não há incidência de ICMS em operações com livros, jornais, periódicos e o papel destinado a sua impressão. Assinale a opção correta.
+>
+> - A) Nenhum item está certo.
+>
+> - B) Apenas o item II está certo.
+>
+> - C) Apenas o item III está certo.
+>
+> - D) Apenas os itens I e II estão certos.
+>
+> - E) Apenas os itens I e III estão certos.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 150** ▸ **VI, d** · CF/1988
+>
+> 📌 Livros, jornais, periódicos e papel de impressão gozam de ==imunidade== de ICMS, e não ~~crédito imprescritível~~ nem competência municipal.
+>
+> 🔑 livros, jornais, periódicos · competência dos municípios · crédito de ICMS · imprescritível
+>
+> 🪤 Competência para fixar alíquota de ICMS é de Estados e DF, e o direito ao crédito se sujeita a prazo.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o item III é certo, pois livros, jornais, periódicos e papel têm imunidade.
+>
+> - Letra B: Errada; o direito ao crédito se sujeita a prazo e não é imprescritível.
+>
+> - Letra D: Errada; os itens I e II são falsos.
+>
+> - Letra E: Errada; o item I é falso, pois a competência para alíquotas de ICMS é de Estados e DF.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Em fiscalização de rotina pelas ruas do Distrito Federal, determinado auditor tributário constatou que um caminhão evitou os postos fiscais por estradas vicinais e efetuou a descarga da mercadoria em um pequeno mercado situado na região administrativa do Gama. Realizada a inspeção no local, foram encontradas diversas notas fiscais, algumas de produtos sujeitos à substituição tributária sem a retenção do ICMS, e papéis com anotações de operações comerciais realizadas e que não haviam sido lançadas nos livros fiscais e comunicadas ao fisco. Foi verificado, também, que no local havia prestação de serviço de armazenamento, com notas emitidas pela filial, localizada em Luziânia, onde o ISS, calculado pela alíquota de 2%, excluía da base de cálculo os seguintes tributos federais: imposto de renda de pessoa jurídica; contribuição social sobre o lucro líquido; PIS/PASEP; COFINS. O mercado foi au **Gabarito:** Certo. **Justificativa:** Na substituição para frente, o ICMS é cobrado do substituto tributário, que retém o imposto na origem sobre fato gerador presumido.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Em fiscalização de rotina pelas ruas do Distrito Federal, determinado auditor tributário constatou que um caminhão evitou os postos fiscais por estradas vicinais e efetuou a descarga da mercadoria em um pequeno mercado situado na região administrativa do Gama. Realizada a inspeção no local, foram encontradas diversas notas fiscais, algumas de produtos sujeitos à substituição tributária sem a retenção do ICMS, e papéis com anotações de operações comerciais realizadas e que não haviam sido lançadas nos livros fiscais e comunicadas ao fisco. Foi verificado, também, que no local havia prestação de serviço de armazenamento, com notas emitidas pela filial, localizada em Luziânia, onde o ISS, calculado pela alíquota de 2%, excluía da base de cálculo os seguintes tributos federais: imposto de renda de pessoa jurídica; contribuição social sobre o lucro líquido; PIS/PASEP; COFINS. O mercado foi autuado por sonegação de ICMS e ISS, tendo o valor sido inscrito em dívida ativa. Judicialmente, o sócio-gerente da empresa autuada alegou que tinha adquirido o fundo de comércio do mercado havia dois anos e pediu a exclusão da responsabilidade fiscal pelos fatos ocorridos anteriormente. A partir dessa situação hipotética, julgue o item a seguir. O ICMS por substituição tributária para frente deve ser cobrado do substituto tributário, responsável pela retenção do tributo na origem.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 150** ▸ **§ 7º** · CF/1988
+>
+> 📌 Na substituição para frente, o ICMS é cobrado do ==substituto tributário==, que retém o imposto na origem sobre fato gerador presumido.
+>
+> 🔑 substituição tributária · substituto tributário · retenção · ICMS
+>
+> 🪤 Não confundir com a substituição para trás, em que o imposto é recolhido depois, em diferimento.
+>
 
 > **Pegadinha provável:** Competência para fixar alíquota de ICMS é de Estados e DF, e o direito ao crédito se sujeita a prazo.
 
@@ -683,7 +1163,20 @@ IV – adquira ==lubrificantes== e combustíveis líquidos e gasosos derivados d
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Em relação aos tributos indiretos, julgue o item a seguir. Contribuinte do ICMS é qualquer pessoa, física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior do país. **Gabarito:** Certo. **Justificativa:** Contribuinte do ICMS é quem realiza, com habitualidade ou em volume que caracterize intuito comercial, circulação de mercadoria ou transporte interestadual, intermunicipal e comunicação, mesmo iniciados no exterior.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Em relação aos tributos indiretos, julgue o item a seguir. Contribuinte do ICMS é qualquer pessoa, física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior do país.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4º** · LC 87/1996
+>
+> 📌 ==Contribuinte== do ICMS é quem realiza, com habitualidade ou em volume que caracterize intuito comercial, circulação de mercadoria ou transporte interestadual, intermunicipal e comunicação, mesmo iniciados no exterior.
+>
+> 🔑 Contribuinte do ICMS · habitualidade · intuito comercial · exterior do país
+>
 
 **Art. 20 · LC 87**
 
@@ -704,7 +1197,46 @@ II - para comercialização ou prestação de serviço, quando a saída ou a pre
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Em auditoria do CIAP de indústria, o auditor avalia a apropriação mensal de 1/48 do crédito de ICMS sobre um imobilizado de R$ 2.400.000, com alíquota efetiva de 18%. Nessa situação hipotética, como o crédito total é de R$ 432.000, a apropriação mensal - A) é livre dentro dos 48 meses seguintes à aquisição, podendo alternar entre meses conforme fluxo de caixa. - B) é de R$ 18.000 por 24 meses, reduzindo-se o prazo pela metade se o bem for novo. - C) de 1/48 (R$ 9.000) ocorre no primeiro mês se, e somente se, o ativo for produtivo imediatamente. - D) é de R$ 4.500 por 96 meses, diluindo-se a volatilidade de produção quando o ativo não for utilizado nos primeiros seis meses. - E) é de R$ 9.000 ao longo de 48 meses, observados a proporção de uso e ajustes por saídas isentas. **Gabarito:** E. **Justificativa:** Crédito de CIAP de R$ 432.000 é apropriado à razão de 1/48 ao mês, ou seja, R$ 9.000, e não livremente nem em 24 ou 96 meses.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Em auditoria do CIAP de indústria, o auditor avalia a apropriação mensal de 1/48 do crédito de ICMS sobre um imobilizado de R$ 2.400.000, com alíquota efetiva de 18%. Nessa situação hipotética, como o crédito total é de R$ 432.000, a apropriação mensal
+>
+> - A) é livre dentro dos 48 meses seguintes à aquisição, podendo alternar entre meses conforme fluxo de caixa.
+>
+> - B) é de R$ 18.000 por 24 meses, reduzindo-se o prazo pela metade se o bem for novo.
+>
+> - C) de 1/48 (R$ 9.000) ocorre no primeiro mês se, e somente se, o ativo for produtivo imediatamente.
+>
+> - D) é de R$ 4.500 por 96 meses, diluindo-se a volatilidade de produção quando o ativo não for utilizado nos primeiros seis meses.
+>
+> - E) é de R$ 9.000 ao longo de 48 meses, observados a proporção de uso e ajustes por saídas isentas.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 20** ▸ **§ 5º** · LC 87/1996
+>
+> 📌 Crédito de CIAP de R$ 432.000 é apropriado à razão de ==1/48== ao mês, ou seja, R$ 9.000, e não ~~livremente~~ nem em 24 ou 96 meses.
+>
+> 🔑 1/48 · R$ 432.000 · 48 meses · R$ 9.000
+>
+> ⚠️ O valor mensal sofre ajuste pela proporção entre saídas tributadas e totais; conferir a regra vigente.
+>
+> 🪤 As alternativas que mudam o prazo para 24 ou 96 meses ou liberam a apropriação ignoram a fração fixa de 1/48.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a apropriação não é livre, pois ocorre em frações mensais fixas de 1/48.
+>
+> - Letra B: Errada; o prazo é de 48 meses, e bem novo não o reduz a 24.
+>
+> - Letra C: Errada; a fração mensal não depende de o ativo ser produtivo desde o primeiro mês.
+>
+> - Letra D: Errada; R$ 4.500 por 96 meses não corresponde a 1/48, e o não uso inicial não amplia o prazo.
+>
+> 💡 432.000 ÷ 48 = 9.000.
+>
 
 > **Pegadinha provável:** As alternativas que mudam o prazo para 24 ou 96 meses ou liberam a apropriação ignoram a fração fixa de 1/48.
 
@@ -737,7 +1269,20 @@ III - ocorrer qualquer saída ou evento que impossibilite a ocorrência do fato 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** A respeito do ISS e do ICMS, julgue o item a seguir. No cômputo da base de cálculo do ICMS, para fins de substituição tributária, em relação às operações ou prestações subsequentes, deve ser excluído o montante dos valores de seguro, de frete e de outros encargos cobrados ou transferíveis aos adquirentes ou tomadores de serviço. **Gabarito:** Errado. **Justificativa:** Na substituição tributária, a base de cálculo inclui seguro, frete e outros encargos, e não exclui.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> A respeito do ISS e do ICMS, julgue o item a seguir. No cômputo da base de cálculo do ICMS, para fins de substituição tributária, em relação às operações ou prestações subsequentes, deve ser excluído o montante dos valores de seguro, de frete e de outros encargos cobrados ou transferíveis aos adquirentes ou tomadores de serviço.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8** ▸ **II** · LC 87/1996 (Lei Kandir)
+>
+> 📌 Na substituição tributária, a base de cálculo ==inclui== seguro, frete e outros encargos, e não ~~exclui~~.
+>
+> 🔑 base de cálculo · substituição tributária · seguro · frete
+>
 
 **Art. 2 · LC 87**
 
@@ -762,22 +1307,48 @@ III - sobre a entrada, no território do Estado destinatário, de petróleo, inc
 § 2º A caracterização do fato gerador independe da natureza jurídica da operação que o constitua.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Pode haver incidência de ICMS - A) na transmissão do domínio do credor para o devedor decorrente da extinção da alienação fiduciária em garantia. - B) na transferência de bens móveis salvados de sinistro para companhias seguradoras. - C) em operações interestaduais de energia elétrica destinada à comercialização. - D) no fornecimento de alimentação e bebidas em bares, restaurantes e estabelecimentos similares. - E) em operações com ouro como ativo financeiro. **Gabarito:** D. **Justificativa:** Há incidência de ICMS no fornecimento de alimentação e bebidas em bares e restaurantes, e não no ouro financeiro nem nos salvados.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Pode haver incidência de ICMS
+>
+> - A) na transmissão do domínio do credor para o devedor decorrente da extinção da alienação fiduciária em garantia.
+>
+> - B) na transferência de bens móveis salvados de sinistro para companhias seguradoras.
+>
+> - C) em operações interestaduais de energia elétrica destinada à comercialização.
+>
+> - D) no fornecimento de alimentação e bebidas em bares, restaurantes e estabelecimentos similares.
+>
+> - E) em operações com ouro como ativo financeiro.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** ▸ **I** · LC 87/1996
+>
+> 📌 Há incidência de ICMS no fornecimento de ==alimentação e bebidas== em bares e restaurantes, e não ~~no ouro financeiro~~ nem ~~nos salvados~~.
+>
+> 🔑 ICMS · alimentação e bebidas · bares, restaurantes · ouro como ativo financeiro
+>
+> 🪤 Tomar como fato gerador hipóteses de não incidência, como alienação fiduciária, salvados e ouro financeiro.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a transmissão decorrente de alienação fiduciária em garantia é hipótese de não incidência.
+>
+> - Letra B: Errada; a transferência de salvados de sinistro para seguradoras não sofre ICMS.
+>
+> - Letra C: Errada; há imunidade nas operações interestaduais com energia elétrica, tributada no destino.
+>
+> - Letra E: Errada; o ouro como ativo financeiro sujeita-se apenas ao IOF.
+>
+> 💡 Bar e restaurante: ICMS.
+>
 
 > **Pegadinha provável:** Tomar como fato gerador hipóteses de não incidência, como alienação fiduciária, salvados e ouro financeiro.
 
 **Palavras-chave:** icms · lubrificantes · alíquota interestadual · base de cálculo · substituição tributária · consumidor final · alíquota interna · pessoa física
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2022 | 8 |
-| 2021 | 8 |
-| 2024 | 5 |
-| 2023 | 3 |
-| 2025 | 2 |
-| 2026 | 2 |
 
 **O que a banca cobra**
 
@@ -850,9 +1421,63 @@ IX - operações de qualquer natureza de que decorra a transferência de bens m�
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Julgue os itens seguintes, a respeito da Lei Kandir (Lei Complementar n.º 87/1996), que dispõe acerca do imposto sobre a circulação de mercadorias e serviços (ICMS) I O ICMS não incide sobre operações relativas a livros, jornais e periódicos. II Somente é considerado contribuinte de ICMS a pessoa física ou jurídica que realize atividade comercial com habitualidade. III No caso de importação de mercadoria realizada por empresa que possua mais de um estabelecimento, o local da operação, para fins de cobrança do ICMS, será o estado em que estiver situado o estabelecimento no qual ocorreu a entrada física da mercadoria. Assinale a opção correta. - A) Apenas o item I está certo. - B) Apenas o item II está certo. - C) Apenas os itens I e III estão certos. - D) Apenas os itens II e III estão certos. - E) Todos os itens estão certos. **Gabarito:** C. **Justificativa:** Itens I e III certos: ICMS não incide sobre livros, jornais e periódicos, e na importação o local é onde ocorre a entrada física; contribuinte não exige só habitualidade.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Julgue os itens seguintes, a respeito da Lei Kandir (Lei Complementar n.º 87/1996), que dispõe acerca do imposto sobre a circulação de mercadorias e serviços (ICMS) I O ICMS não incide sobre operações relativas a livros, jornais e periódicos. II Somente é considerado contribuinte de ICMS a pessoa física ou jurídica que realize atividade comercial com habitualidade. III No caso de importação de mercadoria realizada por empresa que possua mais de um estabelecimento, o local da operação, para fins de cobrança do ICMS, será o estado em que estiver situado o estabelecimento no qual ocorreu a entrada física da mercadoria. Assinale a opção correta.
+>
+> - A) Apenas o item I está certo.
+>
+> - B) Apenas o item II está certo.
+>
+> - C) Apenas os itens I e III estão certos.
+>
+> - D) Apenas os itens II e III estão certos.
+>
+> - E) Todos os itens estão certos.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3º** ▸ **I** · **Art. 4º** · **Art. 11** ▸ **I** · LC 87/1996
+>
+> 📌 Itens I e III certos: ICMS não incide sobre livros, jornais e periódicos, e na importação o local é onde ocorre a ==entrada física==; contribuinte não exige ~~só habitualidade~~.
+>
+> 🔑 livros, jornais e periódicos · habitualidade · importação de mercadoria · entrada física
+>
+> ⚠️ A literalidade da lei complementar adota a entrada física, mas a jurisprudência do STF privilegia o destinatário jurídico; seguir o gabarito do arquivo.
+>
+> 🪤 O item II soa correto, mas esquece o volume que caracteriza intuito comercial e o importador sem habitualidade.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o item III também está certo.
+>
+> - Letra B: Errada; o item II é falso, pois contribuinte também é quem opera em volume com intuito comercial e o importador.
+>
+> - Letra D: Errada; o item II é falso, ainda que o III seja certo.
+>
+> - Letra E: Errada; o item II é falso, pois a habitualidade não é requisito exclusivo.
+>
+> 💡 I e III certos; II só com habitualidade é falso.
+>
 
-> **Como já foi cobrado (questão inédita):** Não incide o imposto sobre operações de arrendamento mercantil, inclusive sobre a venda do bem arrendado ao arrendatário, por se tratar de operação de natureza financeira. **Gabarito:** Errado. **Justificativa:** O ICMS não incide sobre arrendamento mercantil, mas incide sobre a venda do bem arrendado ao arrendatário; não é operação financeira isenta.
+> **Como já foi cobrado (questão inédita)**
+>
+> Não incide o imposto sobre operações de arrendamento mercantil, inclusive sobre a venda do bem arrendado ao arrendatário, por se tratar de operação de natureza financeira.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3º** · LC 87/1996
+>
+> 📌 O ICMS não incide sobre arrendamento mercantil, mas ==incide sobre a venda do bem arrendado== ao arrendatário; não é ~~operação financeira~~ isenta.
+>
+> 🔑 arrendamento mercantil · venda do bem arrendado · arrendatário · natureza financeira
+>
+> 💡 Arrendamento fica fora; a venda final ao arrendatário entra.
+>
 
 > **Pegadinha provável:** O item II soa correto, mas esquece o volume que caracteriza intuito comercial e o importador sem habitualidade.
 
@@ -877,9 +1502,41 @@ IV – adquira lubrificantes e combustíveis líquidos e gasosos derivados de pe
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** Nas operações que destinem mercadorias a consumidor final domiciliado em outro Estado, quanto à diferença entre a alíquota interna do Estado de destino e a alíquota interestadual, é contribuinte o remetente da mercadoria quando o destinatário for contribuinte do imposto, e o próprio destinatário quando este não for contribuinte. **Gabarito:** Errado. **Justificativa:** No diferencial de alíquota para consumidor final de outro Estado, é contribuinte o destinatário se for contribuinte e o remetente se não for, e não o inverso.
+> **Como já foi cobrado (questão inédita)**
+>
+> Nas operações que destinem mercadorias a consumidor final domiciliado em outro Estado, quanto à diferença entre a alíquota interna do Estado de destino e a alíquota interestadual, é contribuinte o remetente da mercadoria quando o destinatário for contribuinte do imposto, e o próprio destinatário quando este não for contribuinte.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** ▸ **§ 2º** · LC 87/1996
+>
+> 📌 No ==diferencial de alíquota== para consumidor final de outro Estado, é contribuinte o ==destinatário== se for contribuinte e o remetente se não for, e não ~~o inverso~~.
+>
+> 🔑 diferença entre a alíquota interna · consumidor final · destinatário · remetente
+>
+> ⚠️ Conferir a redação vigente após a LC 190/2022 e a regra de responsabilidade.
+>
 
-> **Como já foi cobrado (questão inédita):** Contribuinte do imposto é qualquer pessoa, física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações de serviços de transporte interestadual e intermunicipal e de comunicação. Também é contribuinte, mesmo sem habitualidade ou intuito comercial, quem importe mercadorias ou bens do exterior, qualquer que seja a sua finalidade. **Gabarito:** Certo. **Justificativa:** É contribuinte quem pratica operações com habitualidade ou intuito comercial; o importador também o é, mesmo sem habitualidade.
+> **Como já foi cobrado (questão inédita)**
+>
+> Contribuinte do imposto é qualquer pessoa, física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações de serviços de transporte interestadual e intermunicipal e de comunicação. Também é contribuinte, mesmo sem habitualidade ou intuito comercial, quem importe mercadorias ou bens do exterior, qualquer que seja a sua finalidade.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4º** · LC 87/1996
+>
+> 📌 É ==contribuinte== quem pratica operações com habitualidade ou intuito comercial; o ==importador== também o é, mesmo sem habitualidade.
+>
+> 🔑 habitualidade · intuito comercial · importe mercadorias · qualquer que seja a sua finalidade
+>
+> 🪤 A habitualidade é exigida do contribuinte comum, mas dispensada para o importador.
+>
+> 💡 Importador: contribuinte sempre.
+>
 
 > **Pegadinha provável:** A habitualidade é exigida do contribuinte comum, mas dispensada para o importador.
 
@@ -888,9 +1545,61 @@ IV – adquira lubrificantes e combustíveis líquidos e gasosos derivados de pe
 **Art. 1º** Compete aos Estados e ao Distrito Federal instituir o imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** De acordo com a Lei Kandir (Lei Complementar n.º 87/1996), a institucionalização do imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação (ICMS) é de competência - A) da União. - B) dos Estados e do Distrito Federal (DF). - C) dos Municípios. - D) dos contribuintes sujeitos à incidência do ICMS. - E) das empresas sujeitas à incidência do ICMS. **Gabarito:** B. **Justificativa:** A instituição do ICMS compete aos Estados e ao Distrito Federal, e não à União nem aos Municípios.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> De acordo com a Lei Kandir (Lei Complementar n.º 87/1996), a institucionalização do imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação (ICMS) é de competência
+>
+> - A) da União.
+>
+> - B) dos Estados e do Distrito Federal (DF).
+>
+> - C) dos Municípios.
+>
+> - D) dos contribuintes sujeitos à incidência do ICMS.
+>
+> - E) das empresas sujeitas à incidência do ICMS.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1º** · LC 87/1996
+>
+> 📌 A instituição do ICMS compete aos ==Estados== e ao Distrito Federal, e não ~~à União~~ nem aos Municípios.
+>
+> 🔑 ICMS · Estados e do Distrito Federal · Lei Kandir · competência
+>
+> 🪤 Contribuintes e empresas apenas figuram no polo passivo; não detêm competência para instituir o imposto.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a União não detém competência para instituir o ICMS.
+>
+> - Letra C: Errada; os Municípios não instituem ICMS, pois sua competência é sobre outros tributos.
+>
+> - Letra D: Errada; o contribuinte é sujeito passivo e não tem competência tributária.
+>
+> - Letra E: Errada; empresas são contribuintes e não detêm competência para instituir o imposto.
+>
 
-> **Como já foi cobrado (questão inédita):** Compete aos Estados e ao Distrito Federal instituir o imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior. **Gabarito:** Certo. **Justificativa:** O ICMS é de competência dos Estados e do DF, mesmo que a operação ou prestação se inicie no exterior.
+> **Como já foi cobrado (questão inédita)**
+>
+> Compete aos Estados e ao Distrito Federal instituir o imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1º** · LC 87/1996
+>
+> 📌 O ==ICMS== é de competência dos Estados e do DF, mesmo que a operação ou prestação ==se inicie no exterior==.
+>
+> 🔑 Estados e ao Distrito Federal · circulação de mercadorias · se iniciem no exterior
+>
+> 🪤 A competência vale ainda que a operação comece fora do país.
+>
+> 💡 ICMS = mercadorias + transporte interestadual/intermunicipal + comunicação.
+>
 
 > **Pegadinha provável:** Contribuintes e empresas apenas figuram no polo passivo; não detêm competência para instituir o imposto.
 
@@ -917,9 +1626,39 @@ III - sobre a entrada, no território do Estado destinatário, de petróleo, inc
 § 2º A caracterização do fato gerador independe da natureza jurídica da operação que o constitua.
 
 
-> **Como já foi cobrado (questão inédita):** O imposto incide sobre a entrada de mercadoria ou bem importados do exterior, por pessoa física ou jurídica, desde que seja contribuinte habitual do imposto, qualquer que seja a sua finalidade. **Gabarito:** Errado. **Justificativa:** Na importação, o ICMS incide ainda que o importador não seja contribuinte habitual, qualquer que seja a finalidade, e não desde que seja habitual.
+> **Como já foi cobrado (questão inédita)**
+>
+> O imposto incide sobre a entrada de mercadoria ou bem importados do exterior, por pessoa física ou jurídica, desde que seja contribuinte habitual do imposto, qualquer que seja a sua finalidade.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** ▸ **§ 1º** · LC 87/1996
+>
+> 📌 Na importação, o ICMS incide ==ainda que o importador não seja contribuinte habitual==, qualquer que seja a finalidade, e não ~~desde que seja habitual~~.
+>
+> 🔑 entrada de mercadoria · importados do exterior · contribuinte habitual · finalidade
+>
+> 💡 Importador: habitualidade é irrelevante.
+>
 
-> **Como já foi cobrado (questão inédita):** A incidência do imposto abrange o fornecimento de alimentação e bebidas em bares, restaurantes e estabelecimentos similares, bem como o fornecimento de mercadorias com prestação de serviços não compreendidos na competência tributária dos Municípios. **Gabarito:** Certo. **Justificativa:** O ICMS abrange o fornecimento de alimentação e bebidas em bares e restaurantes e de mercadorias com serviços não sujeitos ao ISS municipal.
+> **Como já foi cobrado (questão inédita)**
+>
+> A incidência do imposto abrange o fornecimento de alimentação e bebidas em bares, restaurantes e estabelecimentos similares, bem como o fornecimento de mercadorias com prestação de serviços não compreendidos na competência tributária dos Municípios.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** · LC 87/1996
+>
+> 📌 O ICMS ==abrange== o fornecimento de ==alimentação e bebidas== em bares e restaurantes e de mercadorias com serviços não sujeitos ao ISS municipal.
+>
+> 🔑 alimentação e bebidas · bares, restaurantes · competência tributária dos Municípios
+>
+> 🪤 Cuidado para não achar que serviço de restaurante é só ISS: a lei inclui o fornecimento de alimentação no ICMS.
+>
 
 > **Pegadinha provável:** Cuidado para não achar que serviço de restaurante é só ISS: a lei inclui o fornecimento de alimentação no ICMS.
 
@@ -956,18 +1695,50 @@ b) onde se encontre o transportador, quando em situação irregular pela falta d
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Julgue os itens seguintes, a respeito da Lei Kandir (Lei Complementar n.º 87/1996), que dispõe acerca do imposto sobre a circulação de mercadorias e serviços (ICMS) I O ICMS não incide sobre operações relativas a livros, jornais e periódicos. II Somente é considerado contribuinte de ICMS a pessoa física ou jurídica que realize atividade comercial com habitualidade. III No caso de importação de mercadoria realizada por empresa que possua mais de um estabelecimento, o local da operação, para fins de cobrança do ICMS, será o estado em que estiver situado o estabelecimento no qual ocorreu a entrada física da mercadoria. Assinale a opção correta. - A) Apenas o item I está certo. - B) Apenas o item II está certo. - C) Apenas os itens I e III estão certos. - D) Apenas os itens II e III estão certos. - E) Todos os itens estão certos. **Gabarito:** C. **Justificativa:** Itens I e III certos: ICMS não incide sobre livros, jornais e periódicos, e na importação o local é onde ocorre a entrada física; contribuinte não exige só habitualidade.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Julgue os itens seguintes, a respeito da Lei Kandir (Lei Complementar n.º 87/1996), que dispõe acerca do imposto sobre a circulação de mercadorias e serviços (ICMS) I O ICMS não incide sobre operações relativas a livros, jornais e periódicos. II Somente é considerado contribuinte de ICMS a pessoa física ou jurídica que realize atividade comercial com habitualidade. III No caso de importação de mercadoria realizada por empresa que possua mais de um estabelecimento, o local da operação, para fins de cobrança do ICMS, será o estado em que estiver situado o estabelecimento no qual ocorreu a entrada física da mercadoria. Assinale a opção correta.
+>
+> - A) Apenas o item I está certo.
+>
+> - B) Apenas o item II está certo.
+>
+> - C) Apenas os itens I e III estão certos.
+>
+> - D) Apenas os itens II e III estão certos.
+>
+> - E) Todos os itens estão certos.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3º** ▸ **I** · **Art. 4º** · **Art. 11** ▸ **I** · LC 87/1996
+>
+> 📌 Itens I e III certos: ICMS não incide sobre livros, jornais e periódicos, e na importação o local é onde ocorre a ==entrada física==; contribuinte não exige ~~só habitualidade~~.
+>
+> 🔑 livros, jornais e periódicos · habitualidade · importação de mercadoria · entrada física
+>
+> ⚠️ A literalidade da lei complementar adota a entrada física, mas a jurisprudência do STF privilegia o destinatário jurídico; seguir o gabarito do arquivo.
+>
+> 🪤 O item II soa correto, mas esquece o volume que caracteriza intuito comercial e o importador sem habitualidade.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o item III também está certo.
+>
+> - Letra B: Errada; o item II é falso, pois contribuinte também é quem opera em volume com intuito comercial e o importador.
+>
+> - Letra D: Errada; o item II é falso, ainda que o III seja certo.
+>
+> - Letra E: Errada; o item II é falso, pois a habitualidade não é requisito exclusivo.
+>
+> 💡 I e III certos; II só com habitualidade é falso.
+>
 
 > **Pegadinha provável:** O item II soa correto, mas esquece o volume que caracteriza intuito comercial e o importador sem habitualidade.
 
 **Palavras-chave:** habitualidade · icms · estados e do distrito federal · lei kandir · competência · livros, jornais e periódicos · importação de mercadoria · entrada física
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2023 | 1 |
-| 2024 | 1 |
 
 **O que a banca cobra**
 
@@ -1023,9 +1794,61 @@ As regras fornecidas para este assunto tratam de contribuições, e não do regi
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Com base na Emenda Constitucional (EC) n.º 132/2023 (Reforma Tributária), julgue o item seguinte. A referida EC ampliou as hipóteses de destinação da contribuição para o custeio do serviço de iluminação pública: além desse serviço, ela poderá custear os sistemas de monitoramento para segurança de logradouros públicos. **Gabarito:** Certo. **Justificativa:** A reforma tributária ampliou a contribuição de iluminação pública para custear também sistemas de monitoramento para segurança e preservação de logradouros.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Com base na Emenda Constitucional (EC) n.º 132/2023 (Reforma Tributária), julgue o item seguinte. A referida EC ampliou as hipóteses de destinação da contribuição para o custeio do serviço de iluminação pública: além desse serviço, ela poderá custear os sistemas de monitoramento para segurança de logradouros públicos.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 149-A** · CF/1988
+>
+> 📌 A reforma tributária ampliou a ==contribuição de iluminação pública== para custear também sistemas de monitoramento para segurança e preservação de logradouros.
+>
+> 🔑 EC n.º 132/2023 · iluminação pública · sistemas de monitoramento · logradouros públicos
+>
+> 💡 CIP agora: luz e monitoramento.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** De acordo com as disposições introduzidas pela EC n.º 132/2023, a contribuição de iluminação pública (CIP) pode I ser utilizada para custear somente o serviço de iluminação pública. II ser utilizada para o custeio, a expansão e a melhoria do serviço de iluminação pública. III custear sistemas de monitoramento para segurança e preservação de logradouros públicos. Assinale a opção correta. - A) Apenas o item I está certo. - B) Apenas o item II está certo. - C) Apenas os itens I e III estão certos. - D) Apenas os itens II e III estão certos. - E) Todos os itens estão certos. **Gabarito:** D. **Justificativa:** A contribuição de iluminação pública custeia, expande e melhora a iluminação e também monitoramento de logradouros, e não somente iluminação.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> De acordo com as disposições introduzidas pela EC n.º 132/2023, a contribuição de iluminação pública (CIP) pode I ser utilizada para custear somente o serviço de iluminação pública. II ser utilizada para o custeio, a expansão e a melhoria do serviço de iluminação pública. III custear sistemas de monitoramento para segurança e preservação de logradouros públicos. Assinale a opção correta.
+>
+> - A) Apenas o item I está certo.
+>
+> - B) Apenas o item II está certo.
+>
+> - C) Apenas os itens I e III estão certos.
+>
+> - D) Apenas os itens II e III estão certos.
+>
+> - E) Todos os itens estão certos.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 149-A** · CF/1988
+>
+> 📌 A contribuição de iluminação pública custeia, expande e melhora a iluminação e também ==monitoramento== de logradouros, e não ~~somente iluminação~~.
+>
+> 🔑 contribuição de iluminação pública · monitoramento · custeio, a expansão e a melhoria
+>
+> 🪤 Itens que limitam a contribuição só à iluminação ignoram a ampliação da EC 132/2023.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a contribuição não custeia somente a iluminação, pois a EC 132/2023 ampliou o alcance.
+>
+> - Letra B: Errada; omite o custeio de sistemas de monitoramento previsto na emenda.
+>
+> - Letra C: Errada; o item I é incorreto, pois o alcance foi ampliado.
+>
+> - Letra E: Errada; o item I é incorreto, pois o alcance foi ampliado.
+>
+> 💡 II e III juntos.
+>
 
 > **Pegadinha provável:** Itens que limitam a contribuição só à iluminação ignoram a ampliação da EC 132/2023.
 
@@ -1044,7 +1867,22 @@ III - no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Em relação ao Sistema Tributário Nacional, julgue o item a seguir, observando, no que couber, a jurisprudência dos tribunais superiores. É vedado à União cobrar contribuições previdenciárias sobre remunerações pagas a servidor — incluído aquele ocupante exclusivamente de cargo em comissão — e a empregado público estaduais, quando previsto regime próprio de previdência em âmbito local. **Gabarito:** Errado. **Justificativa:** A União pode cobrar contribuição previdenciária de comissionado exclusivo e empregado público, que estão no regime geral, e não é vedado.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Em relação ao Sistema Tributário Nacional, julgue o item a seguir, observando, no que couber, a jurisprudência dos tribunais superiores. É vedado à União cobrar contribuições previdenciárias sobre remunerações pagas a servidor — incluído aquele ocupante exclusivamente de cargo em comissão — e a empregado público estaduais, quando previsto regime próprio de previdência em âmbito local.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 40** ▸ **§ 13** · CF/1988
+>
+> 📌 A União ==pode== cobrar contribuição previdenciária de comissionado exclusivo e empregado público, que estão no regime geral, e não ~~é vedado~~.
+>
+> 🔑 regime próprio de previdência · cargo em comissão · empregado público
+>
+> 💡 Comissionado puro e empregado público = RGPS.
+>
 
 **Art. 167 · CF**
 
@@ -1067,7 +1905,22 @@ VII - a concessão ou utilização de créditos ilimitados;
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Julgue o seguinte item, conforme as normas constitucionais sobre orçamento, princípios orçamentários, despesa pública e fiscalização e controle. Os recursos provenientes das contribuições sociais incidentes sobre a folha de pagamento do empregador e descontadas dos empregados destinam-se ao custeio das despesas da seguridade social, ou seja, despesas com saúde, assistência e previdência. **Gabarito:** Errado. **Justificativa:** As contribuições do empregador sobre a folha e do trabalhador financiam benefícios do regime geral, e não saúde e assistência.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Julgue o seguinte item, conforme as normas constitucionais sobre orçamento, princípios orçamentários, despesa pública e fiscalização e controle. Os recursos provenientes das contribuições sociais incidentes sobre a folha de pagamento do empregador e descontadas dos empregados destinam-se ao custeio das despesas da seguridade social, ou seja, despesas com saúde, assistência e previdência.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 167** ▸ **XI** · CF/1988
+>
+> 📌 As contribuições do empregador sobre a folha e do trabalhador financiam ==benefícios do regime geral==, e não ~~saúde e assistência~~.
+>
+> 🔑 contribuições sociais · folha de pagamento · seguridade social
+>
+> 💡 Folha e empregado: só RGPS.
+>
 
 **Art. 20 · CF**
 
@@ -1098,14 +1951,66 @@ XI - as terras tradicionalmente ocupadas pelos índios.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Acerca do Sistema Tributário Nacional, julgue o item que se segue. A contribuição financeira devida pela exploração de recursos minerais é receita pública originária dos entes públicos e não está submetida ao regime jurídico tributário. **Gabarito:** Certo. **Justificativa:** A compensação financeira pela exploração de recursos minerais é receita originária (patrimonial), sem natureza tributária, logo fora do regime jurídico tributário.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Acerca do Sistema Tributário Nacional, julgue o item que se segue. A contribuição financeira devida pela exploração de recursos minerais é receita pública originária dos entes públicos e não está submetida ao regime jurídico tributário.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 20** ▸ **§ 1º** · CF/1988
+>
+> 📌 A compensação financeira pela exploração de recursos minerais é ==receita originária== (patrimonial), ==sem natureza tributária==, logo fora do regime jurídico tributário.
+>
+> 🔑 contribuição financeira · recursos minerais · receita pública originária · regime jurídico tributário
+>
+> 💡 Royalties e CFEM: receita patrimonial, não tributo.
+>
 
 **Art. 152 · CF**
 
 **Art. 152.** É vedado aos Estados, ao Distrito Federal e aos Municípios estabelecer diferença tributária entre bens e serviços, de qualquer natureza, em razão de sua procedência ou destino.
 
 
-> **Como já foi cobrado — CEBRASPE / 2022:** Em um estado federado da região Norte, pretende-se criar uma alíquota progressiva de ICMS para vendas que tenham origem ou destino em estados que não sejam da região Norte ou da região Nordeste. Nessa situação hipotética, à luz da Constituição Federal de 1988 (CF), se for criado, o tributo será - A) constitucional, pois a CF não veda a diferenciação de tributação por região geográfica, notadamente quando se trata de incentivo ao desenvolvimento regional. - B) constitucional, pois a CF criou uma exceção expressa para a proteção da Zona Franca de Manaus, permitindo que se institua esse tipo de barreira tributária. - C) constitucional, pois cada estado possui autonomia federativa para instituir o ICMS e fixar as suas alíquotas, desde que tal medida seja feita por lei. - D) inconstitucional, pois é vedado que a União institua tributo que não seja uniforme em todo o território nacional ou que **Gabarito:** E. **Justificativa:** A CF veda que os estados estabeleçam diferença tributária em razão da procedência ou do destino de bens e serviços, e não permite incentivo regional.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> Em um estado federado da região Norte, pretende-se criar uma alíquota progressiva de ICMS para vendas que tenham origem ou destino em estados que não sejam da região Norte ou da região Nordeste. Nessa situação hipotética, à luz da Constituição Federal de 1988 (CF), se for criado, o tributo será
+>
+> - A) constitucional, pois a CF não veda a diferenciação de tributação por região geográfica, notadamente quando se trata de incentivo ao desenvolvimento regional.
+>
+> - B) constitucional, pois a CF criou uma exceção expressa para a proteção da Zona Franca de Manaus, permitindo que se institua esse tipo de barreira tributária.
+>
+> - C) constitucional, pois cada estado possui autonomia federativa para instituir o ICMS e fixar as suas alíquotas, desde que tal medida seja feita por lei.
+>
+> - D) inconstitucional, pois é vedado que a União institua tributo que não seja uniforme em todo o território nacional ou que implique distinção ou preferência em relação a determinado estado.
+>
+> - E) inconstitucional, pois a CF veda expressamente que os estados estabeleçam diferença tributária em razão da procedência ou do destino de bens e serviços.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 152** · CF/1988
+>
+> 📌 A CF veda que os estados estabeleçam ==diferença tributária== em razão da procedência ou do destino de bens e serviços, e não ~~permite~~ incentivo regional.
+>
+> 🔑 ICMS · procedência · destino · diferença tributária
+>
+> 🪤 A vedação é aos estados; a uniformidade geográfica é dirigida à União.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a CF veda a diferenciação por procedência ou destino.
+>
+> - Letra B: Errada; a exceção da ZFM não permite essa barreira.
+>
+> - Letra C: Errada; a autonomia estadual tem limites.
+>
+> - Letra D: Errada; o fundamento aponta União, mas a vedação alcança os estados.
+>
+> 💡 Procedência/destino: proibido.
+>
 
 > **Pegadinha provável:** A vedação é aos estados; a uniformidade geográfica é dirigida à União.
 
@@ -1134,7 +2039,46 @@ V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emen
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2022:** A Lei Complementar n.º 192/2022 define os combustíveis sobre os quais incidirá uma única vez o ICMS. A seguir, estão reproduzidos o art. 9.º e respectivo parágrafo único desse diploma legal. Art. 9.º. As alíquotas da Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (Contribuição para o PIS/Pasep) e da Contribuição para o Financiamento da Seguridade Social (Cofins) de que tratam os incisos II e III do caput do art. 4.º da Lei n.º 9.718, de 27 de novembro de 1998, o art. 2.º da Lei n.º 10.560, de 13 de novembro de 2002, os incisos II, III e IV do caput do art. 23 da Lei n.º 10.865, de 30 de abril de 2004, e os arts. 3.º e 4.º da Lei n.º 11.116, de 18 de maio de 2005, ficam reduzidas a 0 (zero) até 31 de dezembro de 2022, garantida às pessoas jurídicas da cadeia, incluído o adquirente final, a manutenção dos créditos vinculados. Parágrafo ú **Gabarito:** E. **Justificativa:** Redução de alíquota a zero beneficia o contribuinte e não é majoração, então vale de imediato, e não sujeita à anterioridade.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> A Lei Complementar n.º 192/2022 define os combustíveis sobre os quais incidirá uma única vez o ICMS. A seguir, estão reproduzidos o art. 9.º e respectivo parágrafo único desse diploma legal. Art. 9.º. As alíquotas da Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (Contribuição para o PIS/Pasep) e da Contribuição para o Financiamento da Seguridade Social (Cofins) de que tratam os incisos II e III do caput do art. 4.º da Lei n.º 9.718, de 27 de novembro de 1998, o art. 2.º da Lei n.º 10.560, de 13 de novembro de 2002, os incisos II, III e IV do caput do art. 23 da Lei n.º 10.865, de 30 de abril de 2004, e os arts. 3.º e 4.º da Lei n.º 11.116, de 18 de maio de 2005, ficam reduzidas a 0 (zero) até 31 de dezembro de 2022, garantida às pessoas jurídicas da cadeia, incluído o adquirente final, a manutenção dos créditos vinculados. Parágrafo único. As alíquotas da Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público incidente na Importação de Produtos Estrangeiros ou Serviços (Contribuição para o PIS/Pasep- Importação) e da Contribuição Social para o Financiamento da Seguridade Social devida pelo Importador de Bens Estrangeiros ou Serviços do Exterior (Cofins-Importação) incidentes na importação de óleo diesel e suas correntes, de biodiesel e de gás liquefeito de petróleo, derivado de petróleo e de gás natural, e de querosene de aviação de que tratam o § 8.º do art. 8.º da Lei n.º 10.865, de 30 de abril de 2004, e o art. 7.º da Lei n.º 11.116, de 18 de maio de 2005, ficam reduzidas a 0 (zero) no prazo estabelecido no caput deste artigo. Tendo como referência o princípio da anterioridade, assinale a opção correta, referente ao dispositivo legal apresentado, que impõe aplicação imediata à regra que reduz a zero as alíquotas de contribuições sociais.
+>
+> - A) A norma não se aplica imediatamente, porque deve observar a anterioridade contributiva estabelecida no § 6.º do art. 195 da Constituição Federal de 1988.
+>
+> - B) A norma se aplica imediatamente, porque está de acordo com a noventena do § 1.º do art. 150 da Constituição Federal de 1988.
+>
+> - C) A norma não se aplica imediatamente, porque deve observar a anterioridade plena estabelecida na alínea “b” do inciso III do art. 150 da Constituição Federal de 1988.
+>
+> - D) A norma não se aplica imediatamente, porque deve observar a anterioridade nonagesimal estabelecida no § 1.º do art. 150 da Constituição Federal de 1988, que exclui a anterioridade anual do ICMS-combustível.
+>
+> - E) A norma se aplica imediatamente, porque sobre ela não incide a anterioridade, visto que se trata de norma que beneficia o contribuinte.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 195** ▸ **§ 6º** · CF/1988
+>
+> 📌 Redução de alíquota a zero ==beneficia== o contribuinte e não é majoração, então vale de imediato, e não ~~sujeita à anterioridade~~.
+>
+> 🔑 anterioridade · alíquotas · contribuições sociais · aplicação imediata
+>
+> ⚠️ O restabelecimento ou a majoração posterior da alíquota sujeita-se à noventena.
+>
+> 🪤 Aplicar a noventena a uma redução de tributo, quando ela protege só contra aumento.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a anterioridade das contribuições protege contra instituição ou majoração, e a redução de alíquota a zero não a atrai.
+>
+> - Letra B: Errada; a noventena não fundamenta a aplicação imediata, pois só se aplica a aumento de tributo.
+>
+> - Letra C: Errada; contribuições sociais não seguem anterioridade plena, e a redução de alíquota não exige anterioridade.
+>
+> - Letra D: Errada; a exceção do ICMS-combustível é à anterioridade anual, e a norma trata de PIS e Cofins, cuja redução vale de imediato.
+>
+> 💡 Anterioridade protege contra aumento, nunca contra redução.
+>
 
 > **Pegadinha provável:** Aplicar a noventena a uma redução de tributo, quando ela protege só contra aumento.
 
@@ -1181,22 +2125,26 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo cont
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Em relação às fontes do direito tributário, ao crédito tributário e à legislação e às obrigações tributárias, julgue o item a seguir. O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, não se sujeita à cobrança do imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação (ICMS), pois, nesse caso, sobre ele incide exclusivamente o IOF. **Gabarito:** Certo. **Justificativa:** Ouro definido em lei como ativo financeiro ou instrumento cambial sofre só IOF, sem ICMS.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Em relação às fontes do direito tributário, ao crédito tributário e à legislação e às obrigações tributárias, julgue o item a seguir. O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, não se sujeita à cobrança do imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação (ICMS), pois, nesse caso, sobre ele incide exclusivamente o IOF.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 153** ▸ **§ 5º** · CF/1988
+>
+> 📌 Ouro definido em lei como ==ativo financeiro== ou instrumento cambial sofre ==só IOF==, sem ICMS.
+>
+> 🔑 ouro · ativo financeiro · instrumento cambial · IOF
+>
+> 🪤 Estender a regra a todo ouro: só o ouro financeiro ou cambial é exclusivo do IOF.
+>
 
 > **Pegadinha provável:** Estender a regra a todo ouro: só o ouro financeiro ou cambial é exclusivo do IOF.
 
 **Palavras-chave:** icms · iluminação pública · contribuições sociais · cofins · contribuição de intervenção no domínio econômico · fatura de consumo de energia elétrica · sistemas de monitoramento · contribuição de iluminação pública
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2022 | 10 |
-| 2024 | 5 |
-| 2023 | 5 |
-| 2025 | 4 |
-| 2021 | 4 |
-| 2026 | 1 |
 
 **O que a banca cobra**
 
@@ -1279,9 +2227,37 @@ X – a saída de mercadoria com destino a armazém geral ou para depósito fech
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** Não incide ICMS sobre operação de contrato de arrendamento mercantil, inclusive sobre a venda do bem ao arrendatário, ao término do contrato, pelo valor residual. **Gabarito:** Errado. **Justificativa:** Operação de arrendamento mercantil, inclusive a venda do bem ao arrendatário pelo valor residual, não é hipótese de não incidência; há incidência.
+> **Como já foi cobrado (questão inédita)**
+>
+> Não incide ICMS sobre operação de contrato de arrendamento mercantil, inclusive sobre a venda do bem ao arrendatário, ao término do contrato, pelo valor residual.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** ▸ **VIII** · Lei 1.254/1996
+>
+> 📌 Operação de ==arrendamento mercantil==, inclusive a venda do bem ao arrendatário pelo valor residual, ~~não~~ é hipótese de não incidência; há incidência.
+>
+> 🔑 arrendamento mercantil · arrendatário · valor residual · incide
+>
+> 💡 Leasing e venda pelo residual: tributados.
+>
 
-> **Como já foi cobrado (questão inédita):** Não incide o imposto sobre a operação decorrente de alienação fiduciária em garantia, nem sobre aquela efetuada pelo credor em decorrência do inadimplemento do devedor. **Gabarito:** Certo. **Justificativa:** Não incide o imposto na alienação fiduciária em garantia, nem na operação do credor em razão de inadimplemento do devedor.
+> **Como já foi cobrado (questão inédita)**
+>
+> Não incide o imposto sobre a operação decorrente de alienação fiduciária em garantia, nem sobre aquela efetuada pelo credor em decorrência do inadimplemento do devedor.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** ▸ **VII** · Lei 1.254/1996
+>
+> 📌 Não incide o imposto na ==alienação fiduciária== em garantia, nem na operação do credor em razão de inadimplemento do devedor.
+>
+> 🔑 alienação fiduciária · credor · inadimplemento · não incide
+>
 
 **Art. 2 · Lei 1.254**
 
@@ -1316,9 +2292,39 @@ c) ==energia elétrica== e ==petróleo==, inclusive lubrificantes e combustívei
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** O imposto incide sobre a entrada de mercadoria ou bem importados do exterior somente quando o importador, pessoa física ou jurídica, for contribuinte habitual do imposto. **Gabarito:** Errado. **Justificativa:** O ICMS incide sobre importação feita por qualquer pessoa, física ou jurídica, contribuinte habitual ou não do imposto.
+> **Como já foi cobrado (questão inédita)**
+>
+> O imposto incide sobre a entrada de mercadoria ou bem importados do exterior somente quando o importador, pessoa física ou jurídica, for contribuinte habitual do imposto.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** ▸ **parágrafo único** ▸ **I** · Lei 1.254/1996
+>
+> 📌 O ICMS incide sobre importação feita por ==qualquer pessoa==, física ou jurídica, ~~contribuinte habitual ou não~~ do imposto.
+>
+> 🔑 importados do exterior · importador · contribuinte habitual · entrada de mercadoria
+>
+> 💡 Importação: habitualidade é irrelevante.
+>
 
-> **Como já foi cobrado (questão inédita):** O ICMS incide sobre o fornecimento de alimentação e bebidas em qualquer estabelecimento, incluídos os serviços prestados, por constituir operação relativa à circulação de mercadorias. **Gabarito:** Certo. **Justificativa:** ICMS incide sobre fornecimento de alimentação e bebidas em qualquer estabelecimento, incluídos os serviços prestados, por ser operação com mercadoria.
+> **Como já foi cobrado (questão inédita)**
+>
+> O ICMS incide sobre o fornecimento de alimentação e bebidas em qualquer estabelecimento, incluídos os serviços prestados, por constituir operação relativa à circulação de mercadorias.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** ▸ **I** · Lei 1.254/1996
+>
+> 📌 ICMS incide sobre ==fornecimento de alimentação e bebidas== em qualquer estabelecimento, incluídos os serviços prestados, por ser operação com mercadoria.
+>
+> 🔑 alimentação e bebidas · ICMS · estabelecimento · circulação de mercadorias
+>
+> 💡 Bar e restaurante: ICMS, com o serviço incluído.
+>
 
 **Art. 5 · Lei 1.254**
 
@@ -1353,9 +2359,35 @@ XI – da entrada no território do Distrito Federal, procedente de outra unidad
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** Considera-se ocorrido o fato gerador do ICMS no início da prestação de serviços de transporte interestadual e intermunicipal, por qualquer via, de pessoas, bens, mercadorias ou valores. **Gabarito:** Certo. **Justificativa:** Fato gerador do ICMS no transporte interestadual e intermunicipal ocorre no início da prestação.
+> **Como já foi cobrado (questão inédita)**
+>
+> Considera-se ocorrido o fato gerador do ICMS no início da prestação de serviços de transporte interestadual e intermunicipal, por qualquer via, de pessoas, bens, mercadorias ou valores.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5** ▸ **VIII** · Lei 1.254/1996
+>
+> 📌 Fato gerador do ICMS no transporte interestadual e intermunicipal ocorre no ==início da prestação==.
+>
+> 🔑 início da prestação · transporte interestadual · intermunicipal · fato gerador
+>
 
-> **Como já foi cobrado (questão inédita):** Quando a mercadoria for fornecida ou o serviço prestado mediante bilhete, ficha, cartão ou assemelhado, considera-se ocorrido o fato gerador no momento da efetiva utilização do instrumento pelo usuário. **Gabarito:** Errado. **Justificativa:** Em bilhete, ficha ou cartão, o fato gerador ocorre no fornecimento do instrumento, não na efetiva utilização.
+> **Como já foi cobrado (questão inédita)**
+>
+> Quando a mercadoria for fornecida ou o serviço prestado mediante bilhete, ficha, cartão ou assemelhado, considera-se ocorrido o fato gerador no momento da efetiva utilização do instrumento pelo usuário.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5** ▸ **§ 5º** · Lei 1.254/1996
+>
+> 📌 Em bilhete, ficha ou cartão, o fato gerador ocorre no ==fornecimento== do instrumento, ~~não na efetiva utilização~~.
+>
+> 🔑 bilhete, ficha, cartão · fato gerador · efetiva utilização · momento
+>
 
 **Palavras-chave:** fato gerador · energia elétrica · petróleo · não incide · alimentação e bebidas · icms · estabelecimento · circulação de mercadorias
 
@@ -1428,9 +2460,63 @@ VIII – da execução da decoração e jardinagem, do corte e poda de árvores,
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Para efeitos da cobrança do ISSQN, no caso dos serviços de administração de consórcios, o tomador de serviço é - A) o grupo de consórcio. - B) o consorciado. - C) o preposto com função de gestão na administradora de consórcio. - D) a instituição financeira credenciada. - E) a administradora do consórcio. **Gabarito:** B. **Justificativa:** No ISSQN, em administração de consórcios, o tomador é o consorciado, e não a administradora nem o grupo.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Para efeitos da cobrança do ISSQN, no caso dos serviços de administração de consórcios, o tomador de serviço é
+>
+> - A) o grupo de consórcio.
+>
+> - B) o consorciado.
+>
+> - C) o preposto com função de gestão na administradora de consórcio.
+>
+> - D) a instituição financeira credenciada.
+>
+> - E) a administradora do consórcio.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3º** · LC 116/2003
+>
+> 📌 No ISSQN, em administração de consórcios, o tomador é o ==consorciado==, e não ~~a administradora~~ nem o grupo.
+>
+> 🔑 administração de consórcios · tomador de serviço · consorciado · ISSQN
+>
+> 🪤 A administradora é a prestadora do serviço, e não a tomadora.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o grupo de consórcio não é o tomador definido pela lei.
+>
+> - Letra C: Errada; o preposto da administradora não é tomador do serviço.
+>
+> - Letra D: Errada; a instituição financeira credenciada não é o tomador definido pela lei.
+>
+> - Letra E: Errada; a administradora presta o serviço, e não o toma.
+>
+> 💡 Consórcio: o tomador é quem participa.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** A respeito do ISS e do ICMS, julgue o item a seguir. A competência para a cobrança do ISS é do município no qual o serviço foi efetivamente prestado. **Gabarito:** Errado. **Justificativa:** Em regra, o ISS é devido ao município do estabelecimento prestador; o local da prestação vale só nas exceções legais, não como regra geral.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> A respeito do ISS e do ICMS, julgue o item a seguir. A competência para a cobrança do ISS é do município no qual o serviço foi efetivamente prestado.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3º** · LC 116/2003
+>
+> 📌 Em regra, o ISS é devido ao município do ==estabelecimento prestador==; o local da prestação vale só nas exceções legais, não ~~como regra geral~~.
+>
+> 🔑 ISS · município · efetivamente prestado · estabelecimento prestador
+>
+> ⚠️ Leis complementares recentes ampliaram exceções com destino ao tomador em certos serviços.
+>
+> 💡 Regra: sede; exceção: local.
+>
 
 > **Pegadinha provável:** A administradora é a prestadora do serviço, e não a tomadora.
 
@@ -1447,9 +2533,61 @@ III – o valor intermediado no mercado de títulos e valores mobiliários, o va
 Parágrafo único. Não se enquadram no disposto no inciso I os serviços desenvolvidos no Brasil, cujo resultado aqui se verifique, ainda que o pagamento seja feito por residente no exterior.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Com base na Lei Complementar n.º 116/2003, julgue o item a seguir, observando, no que couber, a jurisprudência do STF. O ISS não incide sobre a locação de bens móveis, assim como não incide sobre o principal, os juros e os acréscimos moratórios relativos a operações de crédito realizadas por instituições financeiras. **Gabarito:** Certo. **Justificativa:** O ISS não incide sobre locação de bens móveis nem sobre principal, juros e acréscimos moratórios de operações de crédito de instituições financeiras.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Com base na Lei Complementar n.º 116/2003, julgue o item a seguir, observando, no que couber, a jurisprudência do STF. O ISS não incide sobre a locação de bens móveis, assim como não incide sobre o principal, os juros e os acréscimos moratórios relativos a operações de crédito realizadas por instituições financeiras.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** ▸ **III** · LC 116/2003
+>
+> 📌 O ISS ==não incide== sobre locação de bens móveis nem sobre principal, juros e acréscimos moratórios de operações de crédito de instituições financeiras.
+>
+> 🔑 locação de bens móveis · operações de crédito · instituições financeiras · ISS
+>
+> 🪤 A locação de bens móveis já constou da lista, mas foi afastada pelo STF por não ser obrigação de fazer.
+>
+> 💡 Locação e crédito bancário: sem ISS.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Em conformidade com a Lei Complementar n.º 116, o ISSQN incide - A) sobre serviços desenvolvidos no Brasil, cujo resultado aqui se verifique, ainda que o pagamento seja feito por residente no exterior. - B) o valor intermediado no mercado de títulos e valores mobiliários. - C) as exportações de serviços para outros países. - D) a prestação de serviços em relação de emprego, dos trabalhadores avulsos. - E) a prestação de serviços em relação de emprego, dos diretores de sociedades. **Gabarito:** A. **Justificativa:** ISS incide sobre serviço desenvolvido no Brasil, com resultado aqui verificado, ainda que pago do exterior, e não sobre exportação nem trabalhador avulso.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Em conformidade com a Lei Complementar n.º 116, o ISSQN incide
+>
+> - A) sobre serviços desenvolvidos no Brasil, cujo resultado aqui se verifique, ainda que o pagamento seja feito por residente no exterior.
+>
+> - B) o valor intermediado no mercado de títulos e valores mobiliários.
+>
+> - C) as exportações de serviços para outros países.
+>
+> - D) a prestação de serviços em relação de emprego, dos trabalhadores avulsos.
+>
+> - E) a prestação de serviços em relação de emprego, dos diretores de sociedades.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** ▸ **Parágrafo único** · LC 116/2003
+>
+> 📌 ISS incide sobre serviço desenvolvido no ==Brasil==, com resultado aqui verificado, ainda que pago do exterior, e não ~~sobre exportação~~ nem trabalhador avulso.
+>
+> 🔑 resultado aqui se verifique · residente no exterior · exportações de serviços · trabalhadores avulsos
+>
+> 🪤 As demais alternativas trocam as hipóteses de incidência por casos de não incidência.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; o valor intermediado no mercado de títulos e valores mobiliários está fora da incidência.
+>
+> - Letra C: Errada; exportação de serviços não sofre incidência.
+>
+> - Letra D: Errada; trabalhadores avulsos estão fora da incidência.
+>
+> - Letra E: Errada; diretores de sociedades estão fora da incidência.
+>
 
 > **Pegadinha provável:** A locação de bens móveis já constou da lista, mas foi afastada pelo STF por não ser obrigação de fazer.
 
@@ -1468,9 +2606,43 @@ II – a pessoa jurídica, ainda que imune ou isenta, tomadora ou intermediária
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item que se seguem, relativos às normas tributárias gerais e ao tratamento contábil aplicável aos impostos e contribuições. Os órgãos da administração pública direta federal devem reter o ISS — um tributo de competência dos municípios e do Distrito Federal — quando contratarem serviços de vigilância, segurança ou monitoramento. **Gabarito:** Certo. **Justificativa:** Órgãos federais, ao tomar vigilância, segurança ou monitoramento, retêm o ISS como responsáveis, ainda que imunes.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Julgue o item que se seguem, relativos às normas tributárias gerais e ao tratamento contábil aplicável aos impostos e contribuições. Os órgãos da administração pública direta federal devem reter o ISS — um tributo de competência dos municípios e do Distrito Federal — quando contratarem serviços de vigilância, segurança ou monitoramento.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6º** ▸ **§ 2º** · LC 116/2003
+>
+> 📌 Órgãos federais, ao tomar vigilância, segurança ou monitoramento, ==retêm== o ISS como responsáveis, ainda que imunes.
+>
+> 🔑 administração pública direta federal · reter o ISS · vigilância, segurança ou monitoramento · municípios e do Distrito Federal
+>
+> 🪤 A competência do ISS é municipal e distrital, mas a retenção cabe ao tomador responsável.
+>
+> 💡 Vigilância contratada: tomador retém.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Com base na Lei Complementar n.º 116/2003, julgue o item a seguir, observando, no que couber, a jurisprudência do STF. Considere que determinada legislação distrital tenha atribuído a responsabilidade pelo recolhimento do ISS a terceira pessoa, vinculada ao fato gerador da respectiva obrigação, excluindo a responsabilidade do contribuinte. Nesse caso, a terceira pessoa deverá recolher não só o imposto devido, mas também eventuais multas e acréscimos legais. **Gabarito:** Certo. **Justificativa:** Quando a lei atribui a responsabilidade a terceiro, ele responde pelo imposto, multa e acréscimos legais, e não só pelo tributo.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Com base na Lei Complementar n.º 116/2003, julgue o item a seguir, observando, no que couber, a jurisprudência do STF. Considere que determinada legislação distrital tenha atribuído a responsabilidade pelo recolhimento do ISS a terceira pessoa, vinculada ao fato gerador da respectiva obrigação, excluindo a responsabilidade do contribuinte. Nesse caso, a terceira pessoa deverá recolher não só o imposto devido, mas também eventuais multas e acréscimos legais.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6º** ▸ **§ 1º** · LC 116/2003
+>
+> 📌 Quando a lei atribui a responsabilidade a terceiro, ele responde pelo imposto, ==multa== e acréscimos legais, e não ~~só pelo tributo~~.
+>
+> 🔑 terceira pessoa · vinculada ao fato gerador · multas e acréscimos legais · ISS
+>
+> 🪤 Excluir a responsabilidade do contribuinte não afasta a cobrança de multa e acréscimos do responsável.
+>
+> 💡 Responsável paga tudo: imposto, multa e acréscimos.
+>
 
 > **Pegadinha provável:** A competência do ISS é municipal e distrital, mas a retenção cabe ao tomador responsável.
 
@@ -1487,7 +2659,44 @@ II – a pessoa jurídica, ainda que imune ou isenta, tomadora ou intermediária
 § 4o A incidência do imposto não depende da denominação dada ao serviço prestado.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** A respeito do ISSQN, assinale a opção correta, com base na Lei Complementar n.º 116/2003. - A) Esse imposto não incide sobre os serviços prestados mediante a utilização de bens e serviços públicos explorados economicamente mediante autorização, permissão ou concessão, com o pagamento de tarifa, preço ou pedágio pelo usuário final do serviço, em razão da imunidade recíproca decorrente da prestação de serviços públicos pelas autorizadoras, permissionárias e concessionárias. - B) O referido imposto incide sobre a prestação de serviços dos trabalhadores avulsos. - C) O serviço proveniente do exterior do país ou cuja prestação se tenha iniciado no exterior não será objeto de incidência do ISSQN, em respeito à regra que prevê a vedação de bitributação. - D) No que diz respeito ao imposto em tela, os municípios, os estados e o Distrito Federal, mediante lei, poderão atribuir, de modo expresso,  **Gabarito:** E. **Justificativa:** ISS tem como fato gerador a prestação de serviços da lista anexa, ainda que não seja atividade preponderante do prestador, e não só a principal.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> A respeito do ISSQN, assinale a opção correta, com base na Lei Complementar n.º 116/2003.
+>
+> - A) Esse imposto não incide sobre os serviços prestados mediante a utilização de bens e serviços públicos explorados economicamente mediante autorização, permissão ou concessão, com o pagamento de tarifa, preço ou pedágio pelo usuário final do serviço, em razão da imunidade recíproca decorrente da prestação de serviços públicos pelas autorizadoras, permissionárias e concessionárias.
+>
+> - B) O referido imposto incide sobre a prestação de serviços dos trabalhadores avulsos.
+>
+> - C) O serviço proveniente do exterior do país ou cuja prestação se tenha iniciado no exterior não será objeto de incidência do ISSQN, em respeito à regra que prevê a vedação de bitributação.
+>
+> - D) No que diz respeito ao imposto em tela, os municípios, os estados e o Distrito Federal, mediante lei, poderão atribuir, de modo expresso, a responsabilidade pelo crédito tributário a terceira pessoa, vinculada ao fato gerador da respectiva obrigação, excluindo a responsabilidade do contribuinte ou atribuindo-a a este em caráter supletivo do cumprimento total ou parcial da referida obrigação, exceto no que se refere à multa e aos acréscimos legais.
+>
+> - E) Esse imposto tem como fato gerador a prestação de serviços constantes na lista anexa à lei complementar, ainda que esses serviços não constituam atividade preponderante do prestador.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1º** · LC 116/2003
+>
+> 📌 ISS tem como fato gerador a prestação de serviços da ==lista anexa==, ainda que não seja atividade preponderante do prestador, e não ~~só a principal~~.
+>
+> 🔑 lista anexa · atividade preponderante · trabalhadores avulsos · tarifa, preço ou pedágio
+>
+> 🪤 Imunidade recíproca e bitributação soam plausíveis, mas serviço público concedido com tarifa e serviço vindo do exterior são tributados.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o serviço público explorado por concessão, com tarifa paga pelo usuário final, sofre incidência, sem imunidade recíproca.
+>
+> - Letra B: Errada; serviços de trabalhadores avulsos estão fora da incidência.
+>
+> - Letra C: Errada; serviço vindo do exterior ou iniciado fora é tributado.
+>
+> - Letra D: Errada; o responsável responde também por multa e acréscimos legais, sem a exceção citada.
+>
+> 💡 Lista anexa manda; preponderância não importa.
+>
 
 > **Pegadinha provável:** Imunidade recíproca e bitributação soam plausíveis, mas serviço público concedido com tarifa e serviço vindo do exterior são tributados.
 
@@ -1506,7 +2715,22 @@ II - (VETADO)
 § 3o (VETADO)
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Com base na Lei Complementar n.º 116/2003, julgue o item a seguir. Na base de cálculo do ISSQN devido no caso de serviços de reparação, conservação e reforma de edifícios, inclui-se o valor dos materiais fornecidos pelo prestador dos serviços previstos. **Gabarito:** Errado. **Justificativa:** Na reparação, conservação e reforma de edifícios, o valor dos materiais fornecidos pelo prestador é deduzido da base, e não incluído nela.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Com base na Lei Complementar n.º 116/2003, julgue o item a seguir. Na base de cálculo do ISSQN devido no caso de serviços de reparação, conservação e reforma de edifícios, inclui-se o valor dos materiais fornecidos pelo prestador dos serviços previstos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 7** ▸ **§ 2º** ▸ **I** · LC 116/2003
+>
+> 📌 Na reparação, conservação e reforma de edifícios, o valor dos ==materiais== fornecidos pelo prestador é deduzido da base, e ~~não incluído~~ nela.
+>
+> 🔑 base de cálculo · ISSQN · materiais fornecidos · reforma de edifícios
+>
+> 💡 Obra e reforma: material do prestador sai da base.
+>
 
 **Art. 8 · LC 116**
 
@@ -1523,18 +2747,24 @@ II – demais serviços, 5% (cinco por cento). Art. 8o-A. A alíquota mínima do
 § 3º O disposto no § 2º não se aplica, caso os benefícios ou os incentivos fiscais ou financeiros relativos ao imposto já tenham sido reduzidos proporcionalmente por força da redução das alíquotas nos termos do caput deste artigo. (Incluído pela Lei Complementar nº 214, de 2025) Produção de efeitos
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Com base na Lei Complementar n.º 116/2003, julgue o item a seguir, observando, no que couber, a jurisprudência do STF. A base de cálculo do ISS é o valor do serviço e, atualmente, a legislação estabelece apenas o patamar da alíquota máxima, que, no caso, corresponde a 5%, não havendo patamar mínimo do imposto. **Gabarito:** Errado. **Justificativa:** ISS tem alíquota máxima de 5% e também alíquota mínima de 2%; dizer que não há mínimo está errado.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Com base na Lei Complementar n.º 116/2003, julgue o item a seguir, observando, no que couber, a jurisprudência do STF. A base de cálculo do ISS é o valor do serviço e, atualmente, a legislação estabelece apenas o patamar da alíquota máxima, que, no caso, corresponde a 5%, não havendo patamar mínimo do imposto.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8** ▸ **II** · LC 116/2003
+>
+> 📌 ISS tem alíquota máxima de 5% e também ==alíquota mínima== de 2%; dizer que ~~não há mínimo~~ está errado.
+>
+> 🔑 alíquota máxima · patamar mínimo · base de cálculo · ISS
+>
+> 💡 ISS: teto 5%, piso 2%.
+>
 
 **Palavras-chave:** issqn · município · trabalhadores avulsos · exportações de serviços · execução de obra · estabelecimento do prestador · sede · base de cálculo
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2025 | 8 |
-| 2026 | 3 |
-| 2023 | 3 |
-| 2024 | 3 |
 
 **O que a banca cobra**
 
@@ -1669,9 +2899,39 @@ XXIV - (VETADO);
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** Nos serviços descritos nos subitens 10.04 e 15.09 da lista anexa, o ISS é devido ao Município declarado como domicílio tributário da pessoa jurídica ou física tomadora do serviço, conforme informação prestada por esta. **Gabarito:** Certo. **Justificativa:** Nos subitens 10.04 e 15.09, o ISS é devido ao Município do domicílio tributário do tomador, conforme informação prestada por este.
+> **Como já foi cobrado (questão inédita)**
+>
+> Nos serviços descritos nos subitens 10.04 e 15.09 da lista anexa, o ISS é devido ao Município declarado como domicílio tributário da pessoa jurídica ou física tomadora do serviço, conforme informação prestada por esta.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · LC 157/2016
+>
+> 📌 Nos subitens 10.04 e 15.09, o ISS é devido ao ==Município do domicílio tributário do tomador==, conforme informação prestada por este.
+>
+> 🔑 10.04 · 15.09 · domicílio tributário · tomador do serviço
+>
+> 🪤 A definição do local depende da informação prestada pelo tomador sobre seu domicílio tributário.
+>
 
-> **Como já foi cobrado (questão inédita):** Nos serviços das administradoras de cartão de crédito e débito, os terminais eletrônicos ou as máquinas das operações efetivadas devem ser registrados no local do estabelecimento da administradora, e o ISS é devido a esse Município. **Gabarito:** Errado. **Justificativa:** Nos serviços de cartão, terminais e máquinas são registrados no domicílio do tomador, e não no estabelecimento da administradora.
+> **Como já foi cobrado (questão inédita)**
+>
+> Nos serviços das administradoras de cartão de crédito e débito, os terminais eletrônicos ou as máquinas das operações efetivadas devem ser registrados no local do estabelecimento da administradora, e o ISS é devido a esse Município.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · LC 157/2016
+>
+> 📌 Nos serviços de cartão, terminais e máquinas são registrados no ==domicílio do tomador==, e não ~~no estabelecimento da administradora~~.
+>
+> 🔑 terminais eletrônicos · administradoras de cartão de crédito · estabelecimento da administradora
+>
+> 💡 Máquina registrada onde está o tomador.
+>
 
 > **Pegadinha provável:** A definição do local depende da informação prestada pelo tomador sobre seu domicílio tributário.
 
@@ -1732,9 +2992,43 @@ do valor efetivamente pago do Imposto sobre Serviços de Qualquer
 Natureza calculado sob a égide da lei nula.”
 
 
-> **Como já foi cobrado (questão inédita):** Reconhecida a nulidade da lei ou do ato municipal que desrespeite a alíquota mínima, o prestador do serviço tem direito, perante o Município que não observou a regra, à restituição do valor efetivamente pago de ISS calculado sob a égide da lei nula. **Gabarito:** Certo. **Justificativa:** Reconhecida a nulidade da lei ou ato, o prestador tem direito à restituição do ISS efetivamente pago perante o Município que desrespeitou a regra.
+> **Como já foi cobrado (questão inédita)**
+>
+> Reconhecida a nulidade da lei ou do ato municipal que desrespeite a alíquota mínima, o prestador do serviço tem direito, perante o Município que não observou a regra, à restituição do valor efetivamente pago de ISS calculado sob a égide da lei nula.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · LC 157/2016
+>
+> 📌 Reconhecida a nulidade da lei ou ato, o prestador tem direito à ==restituição== do ISS efetivamente pago perante o Município que desrespeitou a regra.
+>
+> 🔑 nulidade da lei · alíquota mínima · restituição · efetivamente pago
+>
+> 🪤 A restituição é do valor efetivamente pago sob a lei nula, e é devida pelo Município que não observou a regra.
+>
+> 💡 Lei nula gera restituição.
+>
 
-> **Como já foi cobrado (questão inédita):** A alíquota mínima do Imposto sobre Serviços de Qualquer Natureza é de 2%, e o imposto não pode ser objeto de isenções, incentivos ou benefícios que resultem, direta ou indiretamente, em carga tributária menor que a decorrente dessa alíquota mínima, ressalvados os serviços de construção civil previstos nos subitens 7.02 e 7.05 e os de transporte coletivo municipal do subitem 16.01 da lista anexa. **Gabarito:** Certo. **Justificativa:** Alíquota mínima do ISS é 2%, vedados benefícios que reduzam a carga abaixo disso, ressalvados os subitens 7.02, 7.05 e 16.01.
+> **Como já foi cobrado (questão inédita)**
+>
+> A alíquota mínima do Imposto sobre Serviços de Qualquer Natureza é de 2%, e o imposto não pode ser objeto de isenções, incentivos ou benefícios que resultem, direta ou indiretamente, em carga tributária menor que a decorrente dessa alíquota mínima, ressalvados os serviços de construção civil previstos nos subitens 7.02 e 7.05 e os de transporte coletivo municipal do subitem 16.01 da lista anexa.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · LC 157/2016
+>
+> 📌 Alíquota mínima do ISS é ==2%==, vedados benefícios que reduzam a carga abaixo disso, ressalvados os subitens 7.02, 7.05 e 16.01.
+>
+> 🔑 alíquota mínima · 2% · 7.02 e 7.05 · 16.01
+>
+> 🪤 A vedação de benefícios tem ressalvas expressas: construção civil e transporte coletivo municipal.
+>
+> 💡 Mínimo 2%; exceções 7.02, 7.05 e 16.01.
+>
 
 > **Pegadinha provável:** A restituição é do valor efetivamente pago sob a lei nula, e é devida pelo Município que não observou a regra.
 
@@ -1753,7 +3047,24 @@ caput e no
 de julho de 2003.
 
 
-> **Como já foi cobrado (questão inédita):** Os entes federados dispunham do prazo de 1 ano, contado da publicação da lei complementar, para revogar os dispositivos que contrariassem a alíquota mínima e a vedação de benefícios. Os dispositivos sobre alíquota mínima e sobre improbidade só produzem efeitos após o decurso desse prazo. **Gabarito:** Certo. **Justificativa:** Os entes tinham 1 ano da publicação para revogar normas contrárias; alíquota mínima e improbidade só produzem efeitos após esse prazo.
+> **Como já foi cobrado (questão inédita)**
+>
+> Os entes federados dispunham do prazo de 1 ano, contado da publicação da lei complementar, para revogar os dispositivos que contrariassem a alíquota mínima e a vedação de benefícios. Os dispositivos sobre alíquota mínima e sobre improbidade só produzem efeitos após o decurso desse prazo.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6** · LC 157/2016
+>
+> 📌 Os entes tinham ==1 ano== da publicação para revogar normas contrárias; alíquota mínima e improbidade só produzem efeitos ==após esse prazo==.
+>
+> 🔑 prazo de 1 ano · revogar os dispositivos · alíquota mínima · improbidade
+>
+> 🪤 A eficácia dos dispositivos de alíquota mínima e improbidade fica diferida até o fim do prazo.
+>
+> 💡 Prazo de 1 ano de adaptação.
+>
 
 > **Pegadinha provável:** A eficácia dos dispositivos de alíquota mínima e improbidade fica diferida até o fim do prazo.
 
@@ -1806,9 +3117,41 @@ II - definição de fato gerador, sujeição passiva, base de cálculo e suas de
 III - fixação de alíquota máxima.
 
 
-> **Como já foi cobrado (questão inédita):** A aplicação, no Distrito Federal, das disposições da lei complementar federal sobre o ISS limita-se à instituição de novas hipóteses de incidência, não alcançando a definição de local da prestação nem de estabelecimento prestador. **Gabarito:** Errado. **Justificativa:** A aplicação da norma federal no DF não se limita a novas hipóteses de incidência, alcançando também local da prestação e estabelecimento prestador.
+> **Como já foi cobrado (questão inédita)**
+>
+> A aplicação, no Distrito Federal, das disposições da lei complementar federal sobre o ISS limita-se à instituição de novas hipóteses de incidência, não alcançando a definição de local da prestação nem de estabelecimento prestador.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · LC 687/2003
+>
+> 📌 A aplicação da norma federal no DF ==não se limita== a novas hipóteses de incidência, alcançando também ~~local da prestação~~ e estabelecimento prestador.
+>
+> 🔑 novas hipóteses de incidência · local da prestação · estabelecimento prestador
+>
+> 💡 Alcance amplo, não restrito à incidência.
+>
 
-> **Como já foi cobrado (questão inédita):** Entre as matérias em que a norma federal sobre o ISS é aplicada no Distrito Federal estão a definição de fato gerador, sujeição passiva, base de cálculo e suas deduções, local da prestação e estabelecimento prestador, bem como a fixação de alíquota máxima. **Gabarito:** Certo. **Justificativa:** A norma federal sobre ISS se aplica no DF em fato gerador, sujeição passiva, base de cálculo, local da prestação, estabelecimento prestador e alíquota máxima.
+> **Como já foi cobrado (questão inédita)**
+>
+> Entre as matérias em que a norma federal sobre o ISS é aplicada no Distrito Federal estão a definição de fato gerador, sujeição passiva, base de cálculo e suas deduções, local da prestação e estabelecimento prestador, bem como a fixação de alíquota máxima.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · LC 687/2003
+>
+> 📌 A norma federal sobre ISS se aplica no DF em fato gerador, sujeição passiva, base de cálculo, ==local da prestação==, estabelecimento prestador e alíquota máxima.
+>
+> 🔑 fato gerador · sujeição passiva · local da prestação · alíquota máxima
+>
+> 🪤 A lista inclui também a alíquota máxima e o estabelecimento prestador.
+>
+> 💡 Lista ampla: fato gerador a alíquota máxima.
+>
 
 > **Pegadinha provável:** A lista inclui também a alíquota máxima e o estabelecimento prestador.
 
@@ -1823,9 +3166,41 @@ II - das hipóteses de incidência de ==saneamento ambiental== e de ==locação 
 III - a dedução de base de cálculo prevista no art. 1º da Lei nº 746, de 18 de agosto de 1994.
 
 
-> **Como já foi cobrado (questão inédita):** Estão suspensas, no Distrito Federal, as hipóteses de incidência de saneamento ambiental e de locação de bens móveis (na parte inicial do respectivo item) previstas na lista de serviços da legislação distrital anterior. **Gabarito:** Certo. **Justificativa:** Estão suspensas no DF as hipóteses de incidência de saneamento ambiental e de locação de bens móveis (parte inicial) da lista distrital anterior.
+> **Como já foi cobrado (questão inédita)**
+>
+> Estão suspensas, no Distrito Federal, as hipóteses de incidência de saneamento ambiental e de locação de bens móveis (na parte inicial do respectivo item) previstas na lista de serviços da legislação distrital anterior.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · LC 687/2003
+>
+> 📌 Estão ==suspensas== no DF as hipóteses de incidência de ==saneamento ambiental== e de locação de bens móveis (parte inicial) da lista distrital anterior.
+>
+> 🔑 saneamento ambiental · locação de bens móveis · hipóteses de incidência · suspensas
+>
+> 🪤 A suspensão da locação de bens móveis atinge apenas a parte inicial do respectivo item.
+>
 
-> **Como já foi cobrado (questão inédita):** A suspensão da eficácia determinada pela norma distrital alcança as hipóteses de incidência de saneamento ambiental e de locação de bens móveis, mas preserva a dedução de base de cálculo prevista em lei distrital de 1994. **Gabarito:** Errado. **Justificativa:** A suspensão alcança incidência de saneamento ambiental e locação de bens móveis e também a dedução de base de cálculo prevista na lei distrital de 1994, e não a preserva.
+> **Como já foi cobrado (questão inédita)**
+>
+> A suspensão da eficácia determinada pela norma distrital alcança as hipóteses de incidência de saneamento ambiental e de locação de bens móveis, mas preserva a dedução de base de cálculo prevista em lei distrital de 1994.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · LC 687/2003
+>
+> 📌 A suspensão alcança incidência de saneamento ambiental e locação de bens móveis e ==também a dedução== de base de cálculo prevista na lei distrital de 1994, e não ~~a preserva~~.
+>
+> 🔑 saneamento ambiental · locação de bens móveis · dedução de base de cálculo · lei distrital de 1994
+>
+> ⚠️ Conferir o texto da norma distrital sobre a dedução suspensa.
+>
+> 💡 Suspensão também cobre a dedução.
+>
 
 > **Pegadinha provável:** A suspensão da locação de bens móveis atinge apenas a parte inicial do respectivo item.
 
@@ -1862,16 +3237,57 @@ Item 100
 Subitem 22.01
 
 
-> **Como já foi cobrado (questão inédita):** Segundo as correlações estabelecidas, o item 100 da lista de serviços da legislação distrital anterior corresponde ao subitem 10.09 da lista anexa à lei complementar federal. **Gabarito:** Errado. **Justificativa:** O item 100 da lista distrital anterior não corresponde ao subitem 10.09 da lista federal; a correlação segue a tabela da lei.
+> **Como já foi cobrado (questão inédita)**
+>
+> Segundo as correlações estabelecidas, o item 100 da lista de serviços da legislação distrital anterior corresponde ao subitem 10.09 da lista anexa à lei complementar federal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · LC 687/2003
+>
+> 📌 O item 100 da lista distrital anterior ==não corresponde== ao subitem ~~10.09~~ da lista federal; a correlação segue a tabela da lei.
+>
+> 🔑 item 100 · subitem 10.09 · legislação distrital anterior · lista anexa
+>
 
-> **Como já foi cobrado (questão inédita):** Para efeito de aplicação da legislação tributária, os itens 94 e 95 da lista de serviços da legislação distrital anterior correspondem ao item 15 e respectivos subitens da lista anexa à lei complementar federal. **Gabarito:** Certo. **Justificativa:** Os itens 94 e 95 da lista distrital anterior correspondem ao item 15 e subitens da lista federal, para aplicação da legislação tributária.
+> **Como já foi cobrado (questão inédita)**
+>
+> Para efeito de aplicação da legislação tributária, os itens 94 e 95 da lista de serviços da legislação distrital anterior correspondem ao item 15 e respectivos subitens da lista anexa à lei complementar federal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · LC 687/2003
+>
+> 📌 Os itens 94 e 95 da lista distrital anterior correspondem ao ==item 15== e subitens da lista federal, para aplicação da legislação tributária.
+>
+> 🔑 itens 94 e 95 · item 15 · lista anexa · lei complementar federal
+>
+> 💡 Serviços bancários e financeiros: item 15.
+>
 
 **Art. 5 · LC 687**
 
 **Art. 5º** Fica mantido o tratamento tributário dispensado aos profissionais autônomos e às sociedades uniprofissionais de que tratam o §1º e o § 3º do art. 90 e o art. 94 do Decreto-Lei nº 82, de 26 de dezembro de 1966.
 
 
-> **Como já foi cobrado (questão inédita):** Fica mantido o tratamento tributário dispensado aos profissionais autônomos e às sociedades uniprofissionais previsto na legislação distrital anterior, não sendo ele afetado pela aplicação da lei complementar federal. **Gabarito:** Certo. **Justificativa:** Fica mantido o tratamento tributário dos autônomos e sociedades uniprofissionais da legislação distrital anterior, sem afetação pela lei federal.
+> **Como já foi cobrado (questão inédita)**
+>
+> Fica mantido o tratamento tributário dispensado aos profissionais autônomos e às sociedades uniprofissionais previsto na legislação distrital anterior, não sendo ele afetado pela aplicação da lei complementar federal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5** · LC 687/2003
+>
+> 📌 Fica ==mantido== o tratamento tributário dos autônomos e sociedades uniprofissionais da legislação distrital anterior, ==sem afetação== pela lei federal.
+>
+> 🔑 profissionais autônomos · sociedades uniprofissionais · legislação distrital anterior · lei complementar federal
+>
 
 **Art. 6 · LC 687**
 
@@ -1886,7 +3302,22 @@ b) 1º de janeiro de 2004, relativamente à instituição das ==novas hipóteses
 II - imediatos, quanto aos demais dispositivos.
 
 
-> **Como já foi cobrado (questão inédita):** A norma distrital produz efeitos, quanto à instituição das novas hipóteses de incidência e à majoração de alíquotas, a partir de 1º de agosto de 2003, mesma data fixada para a definição dos locais da prestação que elejam o Distrito Federal como sujeito ativo. **Gabarito:** Errado. **Justificativa:** A produção de efeitos da instituição de novas hipóteses e majoração de alíquotas não coincide com a data do local da prestação; mesma data está errado.
+> **Como já foi cobrado (questão inédita)**
+>
+> A norma distrital produz efeitos, quanto à instituição das novas hipóteses de incidência e à majoração de alíquotas, a partir de 1º de agosto de 2003, mesma data fixada para a definição dos locais da prestação que elejam o Distrito Federal como sujeito ativo.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6** · LC 687/2003
+>
+> 📌 A produção de efeitos da instituição de novas hipóteses e majoração de alíquotas ==não coincide== com a data do local da prestação; ~~mesma data~~ está errado.
+>
+> 🔑 1º de agosto de 2003 · majoração de alíquotas · novas hipóteses de incidência · local da prestação
+>
+> ⚠️ Conferir as datas de vigência na lei distrital.
+>
 
 **Palavras-chave:** lei complementar federal · novas hipóteses de incidência · local da prestação · legislação distrital anterior · saneamento ambiental · locação de bens móveis · lista anexa · legislação tributária do iss
 
@@ -1948,9 +3379,39 @@ A lista de serviços do ISS no DF passou a ser anexo único da lei distrital, in
 § 4º Fica estabelecida a alíquota de 2% incidente sobre o subitem 11.05 da ==lista de serviços== do ==Anexo Único==. (Acrescido(a) pelo(a) Lei Complementar 1014 de 25/07/2022)
 
 
-> **Como já foi cobrado (questão inédita):** No Distrito Federal, a alíquota mínima do ISS é de 3%. **Gabarito:** Errado. **Justificativa:** A alíquota mínima do ISS é de 2%, e não 3%.
+> **Como já foi cobrado (questão inédita)**
+>
+> No Distrito Federal, a alíquota mínima do ISS é de 3%.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · LC 937/2017
+>
+> 📌 A alíquota mínima do ISS é de ==2%==, e não ~~3%~~.
+>
+> 🔑 alíquota mínima · ISS · 3% · Distrito Federal
+>
+> ⚠️ Conferir o vigente.
+>
+> 💡 Mínimo 2%, máximo 5%.
+>
 
-> **Como já foi cobrado (questão inédita):** A vedação a benefícios que resultem em carga tributária inferior à da alíquota mínima do ISS não admite nenhuma exceção quanto aos serviços constantes da lista do Anexo Único. **Gabarito:** Errado. **Justificativa:** A vedação a benefícios abaixo da alíquota mínima admite exceções nos subitens 7.02, 7.05 e 16.01, e não nenhuma exceção.
+> **Como já foi cobrado (questão inédita)**
+>
+> A vedação a benefícios que resultem em carga tributária inferior à da alíquota mínima do ISS não admite nenhuma exceção quanto aos serviços constantes da lista do Anexo Único.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** ▸ **§ 1º** · LC 937/2017
+>
+> 📌 A vedação a benefícios abaixo da alíquota mínima ==admite exceções== nos subitens 7.02, 7.05 e 16.01, e não ~~nenhuma exceção~~.
+>
+> 🔑 alíquota mínima · nenhuma exceção · carga tributária inferior · Anexo Único
+>
 
 **Art. 4 · LC 937**
 
@@ -1975,16 +3436,55 @@ VIII - da execução de decoração e jardinagem, do corte e poda de árvores, n
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** No caso dos serviços de diversão, lazer e entretenimento descritos no item 12 da lista, o imposto é devido, em regra, no local da execução do serviço, com exceção do subitem 12.13. **Gabarito:** Certo. **Justificativa:** Nos serviços do item 12 (diversão, lazer), o ISS é devido no local da execução, exceto o subitem 12.13.
+> **Como já foi cobrado (questão inédita)**
+>
+> No caso dos serviços de diversão, lazer e entretenimento descritos no item 12 da lista, o imposto é devido, em regra, no local da execução do serviço, com exceção do subitem 12.13.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** ▸ **XVI** · LC 937/2017
+>
+> 📌 Nos serviços do item 12 (diversão, lazer), o ISS é devido no ==local da execução==, exceto o subitem 12.13.
+>
+> 🔑 item 12 · local da execução · subitem 12.13 · diversão, lazer e entretenimento
+>
 
-> **Como já foi cobrado (questão inédita):** Nos serviços de planos de medicina de grupo ou individual e convênios para prestação de assistência médica, hospitalar e odontológica, o imposto é devido no local do estabelecimento prestador. **Gabarito:** Errado. **Justificativa:** Em planos de medicina de grupo e convênios, o imposto é devido no domicílio do tomador, e não no estabelecimento prestador.
+> **Como já foi cobrado (questão inédita)**
+>
+> Nos serviços de planos de medicina de grupo ou individual e convênios para prestação de assistência médica, hospitalar e odontológica, o imposto é devido no local do estabelecimento prestador.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** ▸ **XXI** · LC 937/2017
+>
+> 📌 Em planos de medicina de grupo e convênios, o imposto é devido no ==domicílio do tomador==, e não ~~no estabelecimento prestador~~.
+>
+> 🔑 planos de medicina de grupo · convênios · estabelecimento prestador · local
+>
 
 **Art. 2 · LC 937**
 
 **Art. 2º** A ==lista de serviços== sujeitos à incidência do ISS, no ==Distrito Federal==, passa a vigorar na forma do ==Anexo Único== a esta Lei Complementar.
 
 
-> **Como já foi cobrado (questão inédita):** A lista de serviços sujeitos à incidência do ISS no Distrito Federal passou a vigorar na forma de anexo único à lei complementar distrital que incorporou as alterações promovidas pela Lei Complementar federal nº 157/2016 à Lei Complementar federal nº 116/2003. **Gabarito:** Certo. **Justificativa:** A lista de serviços do ISS no DF passou a anexo único da lei distrital, incorporando as alterações da LC 157/2016 à LC 116/2003.
+> **Como já foi cobrado (questão inédita)**
+>
+> A lista de serviços sujeitos à incidência do ISS no Distrito Federal passou a vigorar na forma de anexo único à lei complementar distrital que incorporou as alterações promovidas pela Lei Complementar federal nº 157/2016 à Lei Complementar federal nº 116/2003.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · LC 937/2017
+>
+> 📌 A lista de serviços do ISS no DF passou a ==anexo único== da lei distrital, incorporando as alterações da LC 157/2016 à LC 116/2003.
+>
+> 🔑 anexo único · lista de serviços · Lei Complementar federal nº 157/2016 · ISS
+>
 
 **Palavras-chave:** alíquota mínima · anexo único · estabelecimento prestador · restituição · local · lista de serviços · lei complementar federal nº 157/2016 · distrito federal
 
@@ -2042,9 +3542,41 @@ O Imposto sobre Serviços tem fato gerador na prestação, por empresa ou profis
 § 3° As informações individualizadas sobre serviços prestados a terceiros, necessárias à comprovação dos fatos geradores citados nos itens 94 e 95, serão prestadas pelas instituições financeiras na forma prescrita pelo inciso II do art. 197 da Lei n° 5.172, de 25 de outubro de 1966 - Código Tributário Nacional. (Incluído pelo Decreto Lei nº 2.393, de 1987)
 
 
-> **Como já foi cobrado (questão inédita):** Os serviços incluídos na lista anexa ficam sujeitos apenas ao Imposto sobre Serviços, ainda que sua prestação envolva fornecimento de mercadorias. **Gabarito:** Certo. **Justificativa:** Serviço da lista anexa sujeita-se só ao ISS, mesmo que envolva fornecimento de mercadorias.
+> **Como já foi cobrado (questão inédita)**
+>
+> Os serviços incluídos na lista anexa ficam sujeitos apenas ao Imposto sobre Serviços, ainda que sua prestação envolva fornecimento de mercadorias.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 89** ▸ **§ 1º** · Decreto-Lei 82/1966
+>
+> 📌 Serviço da lista anexa sujeita-se ==só ao ISS==, mesmo que envolva fornecimento de mercadorias.
+>
+> 🔑 lista anexa · Imposto sobre Serviços · fornecimento de mercadorias
+>
+> 🪤 Não se soma imposto sobre mercadorias ao serviço listado.
+>
+> 💡 Serviço listado atrai o ISS e afasta o imposto de mercadorias.
+>
 
-> **Como já foi cobrado (questão inédita):** O Imposto sobre Serviços tem como fato gerador a prestação, por empresa ou profissional autônomo, com ou sem estabelecimento fixo, de serviço constante da lista anexa. **Gabarito:** Certo. **Justificativa:** O Imposto sobre Serviços tem fato gerador na prestação, por empresa ou profissional autônomo, com ou sem estabelecimento fixo, de serviço da lista anexa.
+> **Como já foi cobrado (questão inédita)**
+>
+> O Imposto sobre Serviços tem como fato gerador a prestação, por empresa ou profissional autônomo, com ou sem estabelecimento fixo, de serviço constante da lista anexa.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 89** · Decreto-Lei 82/1966
+>
+> 📌 O ==Imposto sobre Serviços== tem fato gerador na prestação, por empresa ou profissional autônomo, com ou sem estabelecimento fixo, de serviço da lista anexa.
+>
+> 🔑 Imposto sobre Serviços · profissional autônomo · estabelecimento fixo · lista anexa
+>
+> 🪤 Só serviço constante da lista anexa gera o imposto.
+>
 
 > **Pegadinha provável:** Não se soma imposto sobre mercadorias ao serviço listado.
 
@@ -2063,9 +3595,41 @@ b) ao valor das subempreitadas já tributadas pelo imposto. (Redação dada pelo
 § 3° Quando os serviços a que se referem os itens 1, 4, 7, 24, 51, 87, 88, 89, 90 e 91 da ==lista anexa== forem prestados por sociedades, estas ficarão sujeitas ao imposto na forma do § 1°, calculado em relação a cada profissional habilitado, sócio, empregado ou não, que preste serviço em nome da sociedade, embora assumindo responsabilidade pessoal, nos termos da lei aplicável. (Redação dada pelo Decreto Lei nº 2.393, de 1987)
 
 
-> **Como já foi cobrado (questão inédita):** Na prestação de serviços de construção civil previstos na lista, o imposto é calculado sobre o preço, deduzidos o valor dos materiais fornecidos pelo prestador e o das subempreitadas já tributadas pelo imposto. **Gabarito:** Certo. **Justificativa:** Na construção civil, o imposto incide sobre o preço, deduzidos materiais fornecidos pelo prestador e subempreitadas já tributadas.
+> **Como já foi cobrado (questão inédita)**
+>
+> Na prestação de serviços de construção civil previstos na lista, o imposto é calculado sobre o preço, deduzidos o valor dos materiais fornecidos pelo prestador e o das subempreitadas já tributadas pelo imposto.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 90** ▸ **§ 2º** · Decreto-Lei 82/1966
+>
+> 📌 Na construção civil, o imposto incide sobre o preço, ==deduzidos== materiais fornecidos pelo prestador e subempreitadas já tributadas.
+>
+> 🔑 construção civil · materiais fornecidos · subempreitadas · deduzidos
+>
+> 🪤 As deduções valem só para subempreitadas já tributadas pelo imposto.
+>
+> 💡 Construção civil: preço menos material e subempreitada tributada.
+>
 
-> **Como já foi cobrado (questão inédita):** Quando o serviço é prestado sob a forma de trabalho pessoal do próprio contribuinte, o imposto é calculado por alíquotas fixas ou variáveis, e nos fatores considerados se inclui a importância paga a título de remuneração do próprio trabalho. **Gabarito:** Errado. **Justificativa:** No trabalho pessoal do contribuinte, o imposto usa alíquotas fixas ou variáveis, e a remuneração do próprio trabalho não se inclui nos fatores, e não se inclui.
+> **Como já foi cobrado (questão inédita)**
+>
+> Quando o serviço é prestado sob a forma de trabalho pessoal do próprio contribuinte, o imposto é calculado por alíquotas fixas ou variáveis, e nos fatores considerados se inclui a importância paga a título de remuneração do próprio trabalho.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 90** ▸ **§ 1º** · Decreto-Lei 82/1966
+>
+> 📌 No trabalho pessoal do contribuinte, o imposto usa alíquotas fixas ou variáveis, e a remuneração do próprio trabalho ==não se inclui== nos fatores, e não ~~se inclui~~.
+>
+> 🔑 trabalho pessoal · alíquotas fixas ou variáveis · remuneração do próprio trabalho
+>
+> 💡 Trabalho pessoal: fora do cálculo a remuneração do próprio trabalho.
+>
 
 > **Pegadinha provável:** As deduções valem só para subempreitadas já tributadas pelo imposto.
 
@@ -2086,16 +3650,61 @@ V - demais serviços: 5% (cinco por cento). (Incluído pelo Decreto-lei nº 2.31
 Parágrafo único. Para efeito do disposto no inciso IV deste artigo, transporte coletivo é o que serve à coletividade mediante concessão e fiscalização do poder público. (Incluído pelo Decreto-lei nº 2.316, de 1986)
 
 
-> **Como já foi cobrado (questão inédita):** A alíquota do Imposto sobre Serviços aplicável ao cinema é de 10%, a mesma incidente sobre jogos e diversões públicas. **Gabarito:** Errado. **Justificativa:** A alíquota do ISS para cinema difere da de jogos e diversões públicas, e não a mesma.
+> **Como já foi cobrado (questão inédita)**
+>
+> A alíquota do Imposto sobre Serviços aplicável ao cinema é de 10%, a mesma incidente sobre jogos e diversões públicas.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 93** ▸ **III** · Decreto-Lei 82/1966
+>
+> 📌 A alíquota do ISS para cinema ==difere== da de jogos e diversões públicas, e não ~~a mesma~~.
+>
+> 🔑 alíquota · cinema · jogos e diversões públicas
+>
+> ⚠️ Alíquotas mudam por norma; conferir o vigente.
+>
 
-> **Como já foi cobrado (questão inédita):** Para fins de alíquota de 1% do transporte coletivo, considera-se como tal o que serve à coletividade mediante concessão e fiscalização do poder público. **Gabarito:** Certo. **Justificativa:** Para a alíquota de 1%, transporte coletivo é o que serve à coletividade mediante concessão e fiscalização do poder público.
+> **Como já foi cobrado (questão inédita)**
+>
+> Para fins de alíquota de 1% do transporte coletivo, considera-se como tal o que serve à coletividade mediante concessão e fiscalização do poder público.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 93** ▸ **parágrafo único** · Decreto-Lei 82/1966
+>
+> 📌 Para a alíquota de 1%, ==transporte coletivo== é o que serve à coletividade mediante concessão e fiscalização do poder público.
+>
+> 🔑 alíquota de 1% · transporte coletivo · concessão · fiscalização do poder público
+>
+> ⚠️ Alíquotas mudam por norma; conferir o vigente.
+>
 
 **Art. 152 · CF**
 
 **Art. 152.** É vedado aos Estados, ao Distrito Federal e aos Municípios estabelecer diferença tributária entre bens e serviços, de qualquer natureza, em razão de sua ==procedência== ou destino.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Julgue o item que se segue, relacionado ao direito tributário, considerada sua aplicação em âmbito municipal. Como forma de incentivo à economia regional, município pode estabelecer alíquota diferenciada de ISS a incidir sobre serviços cuja procedência seja de município vizinho. **Gabarito:** Errado. **Justificativa:** É vedado ao município estabelecer diferença tributária em razão de procedência ou destino dos serviços; alíquota maior para serviço de outro município é inválida.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Julgue o item que se segue, relacionado ao direito tributário, considerada sua aplicação em âmbito municipal. Como forma de incentivo à economia regional, município pode estabelecer alíquota diferenciada de ISS a incidir sobre serviços cuja procedência seja de município vizinho.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 152** · CF/1988
+>
+> 📌 É ~~vedado~~ ao município estabelecer ==diferença tributária== em razão de procedência ou destino dos serviços; alíquota maior para serviço de outro município é inválida.
+>
+> 🔑 alíquota diferenciada · ISS · procedência · município vizinho
+>
+> 💡 Procedência ou destino não distinguem.
+>
 
 **Art. 91 · Decreto-lei 82**
 
@@ -2108,7 +3717,22 @@ SEÇÃO II
 Das isenções
 
 
-> **Como já foi cobrado (questão inédita):** Não são contribuintes do Imposto sobre Serviços os que prestam serviços em relação de emprego, os trabalhadores avulsos e os diretores e membros de conselhos consultivo ou fiscal de sociedades. **Gabarito:** Certo. **Justificativa:** Não são contribuintes do ISS quem presta serviço em relação de emprego, trabalhadores avulsos e diretores ou membros de conselhos consultivo ou fiscal.
+> **Como já foi cobrado (questão inédita)**
+>
+> Não são contribuintes do Imposto sobre Serviços os que prestam serviços em relação de emprego, os trabalhadores avulsos e os diretores e membros de conselhos consultivo ou fiscal de sociedades.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 91** ▸ **parágrafo único** · Decreto-Lei 82/1966
+>
+> 📌 ==Não são contribuintes== do ISS quem presta serviço em relação de emprego, trabalhadores avulsos e diretores ou membros de conselhos consultivo ou fiscal.
+>
+> 🔑 relação de emprego · trabalhadores avulsos · conselhos consultivo ou fiscal · contribuintes
+>
+> 💡 Empregado, avulso e conselheiro ficam fora.
+>
 
 **Art. 92 · Decreto-lei 82**
 
@@ -2149,15 +3773,26 @@ XV - a execução, por administração, empreitada e subempreitada, de obras hid
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** Estão isentos do imposto os estabelecimentos de ensino de nível elementar, médio e superior, bem como as federações e clubes desportivos com sede no Distrito Federal pelas competições desportivas que realizarem. **Gabarito:** Certo. **Justificativa:** Estão isentos estabelecimentos de ensino elementar, médio e superior e federações e clubes desportivos sediados no DF pelas competições que realizarem.
+> **Como já foi cobrado (questão inédita)**
+>
+> Estão isentos do imposto os estabelecimentos de ensino de nível elementar, médio e superior, bem como as federações e clubes desportivos com sede no Distrito Federal pelas competições desportivas que realizarem.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 92** · Decreto-Lei 82/1966
+>
+> 📌 Estão ==isentos== estabelecimentos de ensino elementar, médio e superior e federações e clubes desportivos sediados no DF pelas competições que realizarem.
+>
+> 🔑 isentos · estabelecimentos de ensino · clubes desportivos · competições desportivas
+>
+> ⚠️ Conferir a legislação vigente sobre isenções.
+>
+> 💡 Ensino e competição desportiva: isenção.
+>
 
 **Palavras-chave:** imposto sobre serviços · lista anexa · fornecimento de mercadorias · alíquota diferenciada · procedência · município vizinho · profissional autônomo · estabelecimento fixo
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2024 | 1 |
 
 **O que a banca cobra**
 
@@ -2230,9 +3865,83 @@ IV - serviços de qualquer natureza, não compreendidos no art. 155, I, b, defin
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** De acordo com a CF, é característica do imposto sobre serviços de qualquer natureza - A) a progressividade em relação à ocupação profissional ou função do contribuinte. - B) a possibilidade de incidir sobre fato gerador do imposto sobre operações relativas a imposto sobre circulação de mercadorias. - C) a fixação de alíquotas mínimas e máximas por resolução do Senado Federal. - D) a competência exclusiva do município para legislar sobre normas gerais relacionadas a esse tributo. - E) a fixação de alíquotas máximas e mínimas por lei complementar. **Gabarito:** E. **Justificativa:** Alíquotas máximas e mínimas do ISS são fixadas por lei complementar, e não resolução do Senado.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> De acordo com a CF, é característica do imposto sobre serviços de qualquer natureza
+>
+> - A) a progressividade em relação à ocupação profissional ou função do contribuinte.
+>
+> - B) a possibilidade de incidir sobre fato gerador do imposto sobre operações relativas a imposto sobre circulação de mercadorias.
+>
+> - C) a fixação de alíquotas mínimas e máximas por resolução do Senado Federal.
+>
+> - D) a competência exclusiva do município para legislar sobre normas gerais relacionadas a esse tributo.
+>
+> - E) a fixação de alíquotas máximas e mínimas por lei complementar.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 156** ▸ **§ 3º, I** · CF/1988
+>
+> 📌 Alíquotas máximas e mínimas do ISS são fixadas por ==lei complementar==, e não ~~resolução do Senado~~.
+>
+> 🔑 alíquotas máximas e mínimas · lei complementar · ISS
+>
+> 🪤 Resolução do Senado fixa alíquotas de ICMS, IPVA e ITCMD, não do ISS.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; não existe progressividade em razão da ocupação profissional.
+>
+> - Letra B: Errada; ISS e ICMS têm fatos geradores distintos e excludentes.
+>
+> - Letra C: Errada; os limites do ISS são fixados por lei complementar.
+>
+> - Letra D: Errada; normas gerais cabem à lei complementar federal, não ao município.
+>
+> 💡 ISS: lei complementar. ICMS, IPVA, ITCMD: Senado.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Assinale a opção que corresponde a um serviço sobre o qual incide o imposto sobre serviços de qualquer natureza (ISSQN). - A) transporte intermunicipal de cargas - B) transporte interestadual de pessoas - C) transporte intermunicipal de pessoas - D) transporte interestadual de cargas - E) transporte intramunicipal de pessoas **Gabarito:** E. **Justificativa:** O ISSQN incide sobre transporte intramunicipal de pessoas; o transporte intermunicipal e interestadual é de ICMS e não ISS.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Assinale a opção que corresponde a um serviço sobre o qual incide o imposto sobre serviços de qualquer natureza (ISSQN).
+>
+> - A) transporte intermunicipal de cargas
+>
+> - B) transporte interestadual de pessoas
+>
+> - C) transporte intermunicipal de pessoas
+>
+> - D) transporte interestadual de cargas
+>
+> - E) transporte intramunicipal de pessoas
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 156** ▸ **III** · CF/1988
+>
+> 📌 O ISSQN incide sobre transporte ==intramunicipal== de pessoas; o transporte intermunicipal e interestadual é de ICMS e não ~~ISS~~.
+>
+> 🔑 transporte intramunicipal · pessoas · ISSQN
+>
+> 🪤 Transporte de cargas entre municípios é ICMS, não ISS.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; transporte intermunicipal de cargas é ICMS.
+>
+> - Letra B: Errada; transporte interestadual de pessoas é ICMS.
+>
+> - Letra C: Errada; transporte intermunicipal de pessoas é ICMS.
+>
+> - Letra D: Errada; transporte interestadual de cargas é ICMS.
+>
+> 💡 Dentro do município: ISS. Cruzou a divisa: ICMS.
+>
 
 > **Pegadinha provável:** Resolução do Senado fixa alíquotas de ICMS, IPVA e ITCMD, não do ISS.
 
@@ -2249,7 +3958,22 @@ IV - serviços de qualquer natureza, não compreendidos no art. 155, I, b, defin
 § 4o A incidência do imposto não depende da denominação dada ao serviço prestado.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Em relação aos tributos indiretos, julgue o item a seguir. O ISS incide sobre o serviço proveniente do exterior do Brasil ou cuja prestação se tenha iniciado no exterior do Brasil. **Gabarito:** Certo. **Justificativa:** O ISS incide sobre serviço proveniente do exterior ou iniciado fora do País, e não sobre a exportação.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Em relação aos tributos indiretos, julgue o item a seguir. O ISS incide sobre o serviço proveniente do exterior do Brasil ou cuja prestação se tenha iniciado no exterior do Brasil.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** ▸ **§ 1º** · LC 116/2003
+>
+> 📌 O ISS incide sobre serviço ==proveniente do exterior== ou iniciado fora do País, e não sobre a exportação.
+>
+> 🔑 ISS · serviço proveniente do exterior · prestação
+>
+> 💡 Importação de serviço: tributa. Exportação: não.
+>
 
 **Art. 8 · LC 116**
 
@@ -2266,7 +3990,24 @@ II – demais serviços, 5% (cinco por cento). Art. 8o-A. A alíquota mínima do
 § 3º O disposto no § 2º não se aplica, caso os benefícios ou os incentivos fiscais ou financeiros relativos ao imposto já tenham sido reduzidos proporcionalmente por força da redução das alíquotas nos termos do caput deste artigo. (Incluído pela ==Lei Complementar== nº 214, de 2025) Produção de efeitos
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Considerando o regime fiscal brasileiro, julgue o item seguinte. O contribuinte do ISS recolhe, no máximo, 5% sobre o preço do serviço. **Gabarito:** Certo. **Justificativa:** O teto de 5% sobre o preço do serviço é o máximo da alíquota do ISS fixado em lei complementar.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Considerando o regime fiscal brasileiro, julgue o item seguinte. O contribuinte do ISS recolhe, no máximo, 5% sobre o preço do serviço.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8º** ▸ **II** · LC 116/2003
+>
+> 📌 O teto de ==5%== sobre o preço do serviço é o máximo da alíquota do ISS fixado em lei complementar.
+>
+> 🔑 ISS · no máximo · 5% · preço do serviço
+>
+> ⚠️ Alíquota mínima é 2%; conferir a legislação vigente.
+>
+> 💡 ISS: 2% a 5%.
+>
 
 **Art. 2 · LC 116**
 
@@ -2281,20 +4022,48 @@ III – o valor intermediado no mercado de títulos e valores mobiliários, o va
 Parágrafo único. Não se enquadram no disposto no inciso I os serviços desenvolvidos no Brasil, cujo resultado aqui se verifique, ainda que o pagamento seja feito por residente no exterior.
 
 
-> **Como já foi cobrado — CEBRASPE / 2022:** O imposto sobre serviços de qualquer natureza incide sobre - A) os valores intermediados no mercado de títulos e valores mobiliários. - B) os serviços provenientes do exterior ou cuja prestação se tenha iniciado no exterior. - C) as exportações de serviços para o exterior. - D) as prestações de serviços em relação de emprego dos trabalhadores avulsos. - E) as prestações de serviços em relação de emprego, dos diretores e membros de conselho fiscal das fundações. **Gabarito:** B. **Justificativa:** O ISS incide sobre serviços provenientes do exterior ou iniciados fora do País, e não sobre exportações nem relação de emprego.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> O imposto sobre serviços de qualquer natureza incide sobre
+>
+> - A) os valores intermediados no mercado de títulos e valores mobiliários.
+>
+> - B) os serviços provenientes do exterior ou cuja prestação se tenha iniciado no exterior.
+>
+> - C) as exportações de serviços para o exterior.
+>
+> - D) as prestações de serviços em relação de emprego dos trabalhadores avulsos.
+>
+> - E) as prestações de serviços em relação de emprego, dos diretores e membros de conselho fiscal das fundações.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** · LC 116/2003
+>
+> 📌 O ISS incide sobre ==serviços provenientes do exterior== ou iniciados fora do País, e não sobre ~~exportações~~ nem relação de emprego.
+>
+> 🔑 serviços provenientes do exterior · exportações de serviços · relação de emprego
+>
+> 🪤 Exportação de serviços e emprego estão fora da incidência.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; operações com títulos e valores mobiliários são do IOF, não do ISS.
+>
+> - Letra C: Errada; exportação de serviços está fora da incidência.
+>
+> - Letra D: Errada; a relação de emprego do trabalhador avulso não gera ISS.
+>
+> - Letra E: Errada; relação de emprego de diretores e membros de conselho fiscal não gera ISS.
+>
+> 💡 Importou serviço: ISS. Exportou: imune ao ISS.
+>
 
 > **Pegadinha provável:** Exportação de serviços e emprego estão fora da incidência.
 
 **Palavras-chave:** lei complementar · issqn · exportações de serviços · transporte intramunicipal · pessoas · alíquotas máximas e mínimas · serviço proveniente do exterior · prestação
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2024 | 4 |
-| 2023 | 3 |
-| 2021 | 2 |
-| 2022 | 1 |
 
 **O que a banca cobra**
 
@@ -2369,9 +4138,57 @@ IV - serviços de qualquer natureza, não compreendidos no art. 155, I, b, defin
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Assinale a opção que indica corretamente modificação no regramento constitucional do IPTU introduzida pela EC n.º 132/2023. - A) possibilidade de o imposto ter alíquotas diferentes de acordo com a localização do imóvel - B) possibilidade de o imposto ter alíquotas diferentes de acordo com o uso do imóvel - C) possibilidade de atualização da base de cálculo do imposto pelo Poder Executivo, conforme critérios previstos em lei municipal - D) imunidade tributária para os templos de qualquer culto, ainda que as entidades abrangidas pela imunidade religiosa sejam apenas locatárias do imóvel - E) possibilidade de o imposto ser progressivo em razão do valor do imóvel **Gabarito:** C. **Justificativa:** A EC 132 permitiu atualizar a base de cálculo do IPTU por ato do Executivo, conforme critérios de lei municipal, e não alíquotas por localização ou uso, já previstas.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Assinale a opção que indica corretamente modificação no regramento constitucional do IPTU introduzida pela EC n.º 132/2023.
+>
+> - A) possibilidade de o imposto ter alíquotas diferentes de acordo com a localização do imóvel
+>
+> - B) possibilidade de o imposto ter alíquotas diferentes de acordo com o uso do imóvel
+>
+> - C) possibilidade de atualização da base de cálculo do imposto pelo Poder Executivo, conforme critérios previstos em lei municipal
+>
+> - D) imunidade tributária para os templos de qualquer culto, ainda que as entidades abrangidas pela imunidade religiosa sejam apenas locatárias do imóvel
+>
+> - E) possibilidade de o imposto ser progressivo em razão do valor do imóvel
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 156** ▸ **§ 1º, III** · CF/1988
+>
+> 📌 A EC 132 permitiu ==atualizar a base de cálculo== do IPTU por ato do Executivo, conforme critérios de lei municipal, e não ~~alíquotas por localização~~ ou uso, já previstas.
+>
+> 🔑 EC n.º 132/2023 · IPTU · base de cálculo · Poder Executivo
+>
+> 🪤 Alíquotas por localização e uso e progressividade já existiam antes da EC 132.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; alíquotas por localização já constavam do texto.
+>
+> - Letra B: Errada; alíquotas por uso já constavam do texto.
+>
+> - Letra D: Errada; a imunidade religiosa não alcança o locatário sem destinação das atividades essenciais, e não é novidade da EC 132.
+>
+> - Letra E: Errada; a progressividade pelo valor já constava do texto.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Acerca dos impostos dos estados e dos municípios, julgue o item que se segue. É permitido aos municípios estabelecer diferentes alíquotas do IPTU em razão do uso a que se destinam os imóveis. **Gabarito:** Certo. **Justificativa:** O município pode ter alíquotas diferentes do IPTU conforme localização e uso do imóvel, além de progressividade.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Acerca dos impostos dos estados e dos municípios, julgue o item que se segue. É permitido aos municípios estabelecer diferentes alíquotas do IPTU em razão do uso a que se destinam os imóveis.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 156** ▸ **§ 1º, II** · CF/1988
+>
+> 📌 O município pode ter ==alíquotas diferentes== do IPTU conforme localização e uso do imóvel, além de progressividade.
+>
+> 🔑 alíquotas do IPTU · uso · imóveis
+>
 
 > **Pegadinha provável:** Alíquotas por localização e uso e progressividade já existiam antes da EC 132.
 
@@ -2418,9 +4235,83 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo cont
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2022:** De acordo com a Constituição Federal de 1988 e com o CTN, o imposto sobre a propriedade territorial rural - A) tem como base de cálculo o valor venal da propriedade. - B) é instituído pelos municípios. - C) é não cumulativo. - D) é obrigatoriamente fiscalizado pelos municípios. - E) incide sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que possua outro imóvel. **Gabarito:** E. **Justificativa:** O ITR incide sobre pequena gleba rural explorada por proprietário que tem outro imóvel, e não sobre o valor venal ou é municipal.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> De acordo com a Constituição Federal de 1988 e com o CTN, o imposto sobre a propriedade territorial rural
+>
+> - A) tem como base de cálculo o valor venal da propriedade.
+>
+> - B) é instituído pelos municípios.
+>
+> - C) é não cumulativo.
+>
+> - D) é obrigatoriamente fiscalizado pelos municípios.
+>
+> - E) incide sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que possua outro imóvel.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 153** ▸ **§ 4º** · CF/1988
+>
+> 📌 O ITR ==incide== sobre pequena gleba rural explorada por proprietário que tem outro imóvel, e não ~~sobre o valor venal~~ ou ~~é municipal~~.
+>
+> 🔑 imposto sobre a propriedade territorial rural · pequenas glebas rurais · valor venal · não cumulativo
+>
+> 🪤 Esquecer que a não incidência em pequenas glebas exige que o proprietário não possua outro imóvel.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a base de cálculo é o valor da terra nua tributável, e não o valor venal da propriedade.
+>
+> - Letra B: Errada; o ITR é instituído pela União, e o município só pode optar por fiscalizar e cobrar.
+>
+> - Letra C: Errada; a não cumulatividade não é característica do ITR.
+>
+> - Letra D: Errada; a fiscalização pelo município é facultativa, por opção, e não obrigatória.
+>
+> 💡 Pequena gleba só escapa se o dono não tem outro imóvel.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2022:** No que se refere à capacidade tributária ativa e à destinação do produto da arrecadação do imposto sobre propriedade territorial rural, a competência é - A) exclusiva da União, devendo esta, por opção de qualquer município, transferir a ele a fiscalização e a cobrança do imposto, nos termos da lei. - B) originária da União, podendo ser transferida aos municípios, desde que por determinação do Congresso Nacional. - C) comum entre a União e municípios, podendo estes optar pela fiscalização e pela cobrança do referido imposto. - D) exclusiva da União, podendo esta, por opção de qualquer município, transferir a ele a fiscalização do imposto, nos termos da lei, mantida a cobrança pela União. - E) concorrente entre a União e os municípios, devendo esta, por opção de qualquer município, transferir a ele a fiscalização do imposto, nos termos da lei, mantida a cobrança pela União. **Gabarito:** A. **Justificativa:** A competência do ITR é exclusiva da União; o município pode optar por fiscalizar e cobrar, e não ser competência comum ou concorrente.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> No que se refere à capacidade tributária ativa e à destinação do produto da arrecadação do imposto sobre propriedade territorial rural, a competência é
+>
+> - A) exclusiva da União, devendo esta, por opção de qualquer município, transferir a ele a fiscalização e a cobrança do imposto, nos termos da lei.
+>
+> - B) originária da União, podendo ser transferida aos municípios, desde que por determinação do Congresso Nacional.
+>
+> - C) comum entre a União e municípios, podendo estes optar pela fiscalização e pela cobrança do referido imposto.
+>
+> - D) exclusiva da União, podendo esta, por opção de qualquer município, transferir a ele a fiscalização do imposto, nos termos da lei, mantida a cobrança pela União.
+>
+> - E) concorrente entre a União e os municípios, devendo esta, por opção de qualquer município, transferir a ele a fiscalização do imposto, nos termos da lei, mantida a cobrança pela União.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 153** ▸ **§ 4º** ▸ **III** · CF/1988
+>
+> 📌 A competência do ITR é ==exclusiva da União==; o município pode optar por fiscalizar e cobrar, e não ~~ser competência comum ou concorrente~~.
+>
+> 🔑 capacidade tributária ativa · exclusiva da União · fiscalização · cobrança
+>
+> 🪤 Confundir a opção municipal, que abrange fiscalização e cobrança, com delegação por ato do Congresso.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; não há transferência por determinação do Congresso, e sim opção do município na forma da lei.
+>
+> - Letra C: Errada; a competência é privativa da União, e não comum.
+>
+> - Letra D: Errada; a opção do município abrange fiscalização e cobrança, e não só fiscalização.
+>
+> - Letra E: Errada; a competência não é concorrente e a cobrança também passa ao município que optar.
+>
+> 💡 Opção do município: fiscaliza e cobra.
+>
 
 > **Pegadinha provável:** Esquecer que a não incidência em pequenas glebas exige que o proprietário não possua outro imóvel.
 
@@ -2453,9 +4344,61 @@ b) entidades religiosas e templos de qualquer culto, inclusive suas organizaçõ
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Determinado município editou lei, em 15 de dezembro de 2024, aumentando a alíquota do imposto sobre propriedade predial e territorial urbana (IPTU) para o ano seguinte e majorando a base de cálculo do tributo. Acerca da cobrança do imposto nessa situação hipotética, a partir de 1.º de janeiro de 2025, com fundamento na nova lei, assinale a opção correta, conforme a CF. - A) Nenhuma das alterações poderia ter sido exigida em janeiro de 2025, pois o IPTU deve observar a anterioridade nonagesimal. - B) A alteração da alíquota só poderia ser exigida após a noventena constitucional, não estando a modificação na base de cálculo sujeita à anterioridade anual. - C) A majoração só seria possível se realizada por meio de lei complementar. - D) Estando o IPTU excepcionado da anterioridade anual e da anterioridade nonagesimal, a majoração da alíquota exigida em 1º de janeiro de 2025 foi legal. - E)  **Gabarito:** E. **Justificativa:** Lei de dezembro de 2024 que aumenta alíquota e base do IPTU respeita a noventena (exceção), mas não escapa da anterioridade anual; cobrança em janeiro de 2025 é indevida.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Determinado município editou lei, em 15 de dezembro de 2024, aumentando a alíquota do imposto sobre propriedade predial e territorial urbana (IPTU) para o ano seguinte e majorando a base de cálculo do tributo. Acerca da cobrança do imposto nessa situação hipotética, a partir de 1.º de janeiro de 2025, com fundamento na nova lei, assinale a opção correta, conforme a CF.
+>
+> - A) Nenhuma das alterações poderia ter sido exigida em janeiro de 2025, pois o IPTU deve observar a anterioridade nonagesimal.
+>
+> - B) A alteração da alíquota só poderia ser exigida após a noventena constitucional, não estando a modificação na base de cálculo sujeita à anterioridade anual.
+>
+> - C) A majoração só seria possível se realizada por meio de lei complementar.
+>
+> - D) Estando o IPTU excepcionado da anterioridade anual e da anterioridade nonagesimal, a majoração da alíquota exigida em 1º de janeiro de 2025 foi legal.
+>
+> - E) O aumento decorrente da majoração da base de cálculo é exceção à anterioridade nonagesimal, devendo respeitar a anterioridade anual.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 150** ▸ **§ 1º** · CF/1988
+>
+> 📌 Lei de dezembro de 2024 que aumenta alíquota e base do IPTU ==respeita a noventena== (exceção), mas ==não escapa da anterioridade anual==; cobrança em janeiro de 2025 é indevida.
+>
+> 🔑 IPTU · anterioridade nonagesimal · base de cálculo · anterioridade anual
+>
+> ⚠️ Atualização de base de cálculo do IPTU por índice oficial não é majoração e dispensa lei, segundo o CTN.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o IPTU é exceção à noventena, mas sujeito à anual.
+>
+> - Letra B: Errada; a alíquota também está sujeita à anual, e a base de cálculo igualmente.
+>
+> - Letra C: Errada; o IPTU é instituído e majorado por lei ordinária municipal.
+>
+> - Letra D: Errada; o IPTU não está excepcionado da anterioridade anual.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2022:** Moradores de determinado município brasileiro sofriam com a falta de asfaltamento das vias públicas, bem como com o estado de penúria do único posto de saúde local. O prefeito, logo após ter assumido o mandato, resolveu encaminhar projeto de lei ao Poder Legislativo local, determinando o aumento da alíquota do imposto predial e territorial urbano (IPTU) de 1% para 2%, com o objetivo de aumentar a arrecadação municipal e minimizar os problemas apontados. Seguindo regularmente os trâmites legislativos, a Câmara Municipal aprovou o projeto, que foi devidamente sancionado e publicado em 12 de fevereiro de 2017. A cobrança do imposto com a devida majoração começou a ser realizada em março do mesmo ano. Com base nessa situação hipotética e considerando os princípios constitucionais do direito tributário, julgue o item seguinte. Devido à carência de recursos municipais e dada a urgência da reso **Gabarito:** Errado. **Justificativa:** Majoração de alíquota de IPTU exige anterioridade anual e nonagesimal; urgência de caixa não dispensa, e cobrança em março do mesmo ano está em conformidade com os princípios é erro.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> Moradores de determinado município brasileiro sofriam com a falta de asfaltamento das vias públicas, bem como com o estado de penúria do único posto de saúde local. O prefeito, logo após ter assumido o mandato, resolveu encaminhar projeto de lei ao Poder Legislativo local, determinando o aumento da alíquota do imposto predial e territorial urbano (IPTU) de 1% para 2%, com o objetivo de aumentar a arrecadação municipal e minimizar os problemas apontados. Seguindo regularmente os trâmites legislativos, a Câmara Municipal aprovou o projeto, que foi devidamente sancionado e publicado em 12 de fevereiro de 2017. A cobrança do imposto com a devida majoração começou a ser realizada em março do mesmo ano. Com base nessa situação hipotética e considerando os princípios constitucionais do direito tributário, julgue o item seguinte. Devido à carência de recursos municipais e dada a urgência da resolução dos problemas enfrentados pela população do município, a cobrança do tributo majorado, instituída por lei, está em conformidade com os princípios constitucionais do direito tributário.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 150** ▸ **III** · CF/1988
+>
+> 📌 Majoração de alíquota de IPTU exige ==anterioridade== anual e nonagesimal; urgência de caixa não dispensa, e cobrança em março do mesmo ano ~~está em conformidade~~ com os princípios é erro.
+>
+> 🔑 IPTU · alíquota · princípios constitucionais · aumento
+>
+> ⚠️ No IPTU, a noventena só é afastada para a base de cálculo, não para a alíquota.
+>
+> 💡 Carência de recursos não afasta limitação ao poder de tributar.
+>
 
 **Art. 32 · CTN**
 
@@ -2476,9 +4419,41 @@ V - escola primária ou pôsto de saúde a uma distância máxima de 3 (três) q
 § 2º A ==lei municipal== pode considerar urbanas as áreas urbanizáveis, ou de expansão urbana, constantes de loteamentos aprovados pelos órgãos competentes, destinados à habitação, à indústria ou ao comércio, mesmo que localizados fora das zonas definidas nos têrmos do parágrafo anterior.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Acerca de impostos municipais, julgue o item seguinte com base no disposto no CTN e na CF, incluídas as alterações promovidas pela Emenda Constitucional n.º 132/2023 (Reforma Tributária). De acordo com regra geral prevista no CTN, a definição da zona urbana para fins de incidência do IPTU independe da efetiva existência de melhoramentos urbanos. **Gabarito:** Errado. **Justificativa:** A zona urbana para o IPTU exige melhoramentos urbanos mínimos previstos em lei, e não independe deles.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Acerca de impostos municipais, julgue o item seguinte com base no disposto no CTN e na CF, incluídas as alterações promovidas pela Emenda Constitucional n.º 132/2023 (Reforma Tributária). De acordo com regra geral prevista no CTN, a definição da zona urbana para fins de incidência do IPTU independe da efetiva existência de melhoramentos urbanos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 32** ▸ **§ 1º** · CTN
+>
+> 📌 A zona urbana para o IPTU exige ==melhoramentos== urbanos mínimos previstos em lei, e não ~~independe~~ deles.
+>
+> 🔑 zona urbana · IPTU · melhoramentos urbanos · efetiva existência
+>
+> ⚠️ A lei municipal também pode considerar urbanas áreas de expansão urbana ou loteamentos aprovados, ainda que fora da zona definida pela regra geral.
+>
+> 💡 Zona urbana = lei municipal + melhoramentos mínimos (listados no CTN).
+>
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Acerca de impostos municipais, julgue o item seguinte com base no disposto no CTN e na CF, incluídas as alterações promovidas pela Emenda Constitucional n.º 132/2023 (Reforma Tributária). O IPTU tem como fato gerador a propriedade, o domínio útil ou a posse de bem imóvel por natureza ou por acessão física, como definido na lei civil, localizado na zona urbana do município. **Gabarito:** Certo. **Justificativa:** O IPTU tem como fato gerador propriedade, domínio útil ou posse de bem imóvel por natureza ou acessão física na zona urbana.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Acerca de impostos municipais, julgue o item seguinte com base no disposto no CTN e na CF, incluídas as alterações promovidas pela Emenda Constitucional n.º 132/2023 (Reforma Tributária). O IPTU tem como fato gerador a propriedade, o domínio útil ou a posse de bem imóvel por natureza ou por acessão física, como definido na lei civil, localizado na zona urbana do município.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 32** · CTN
+>
+> 📌 O IPTU tem como fato gerador ==propriedade, domínio útil ou posse== de bem imóvel por natureza ou acessão física na zona urbana.
+>
+> 🔑 IPTU · fato gerador · posse · zona urbana
+>
+> 💡 IPTU: bem imóvel urbano.
+>
 
 **Art. 145 · CF**
 
@@ -2499,20 +4474,48 @@ III - contribuição de melhoria, decorrente de obras públicas.
 § 4º As alterações na legislação tributária buscarão atenuar efeitos regressivos. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 
-> **Como já foi cobrado — CEBRASPE / 2022:** Relativamente ao Sistema Tributário Nacional, conforme previsto na Constituição Federal de 1988, julgue os itens que se seguem. I Sempre que possível, os impostos terão caráter pessoal, sendo graduados de acordo com a capacidade econômica do contribuinte. II Qualquer ente da Federação poderá estabelecer diferença tributária entre bens e serviços, de qualquer natureza, em razão de sua procedência ou destino. III O imposto municipal sobre propriedade predial e territorial urbana poderá ter alíquotas diferenciadas em função da localização do imóvel. Assinale a opção correta. - A) Apenas o item II está certo. - B) Apenas o item III está certo. - C) Apenas os itens I e III estão certos. - D) Apenas os itens I e II estão certos. - E) Todos os itens estão certos. **Gabarito:** C. **Justificativa:** Itens I e III certos: capacidade econômica com caráter pessoal e IPTU com alíquotas por localização; item II é errado, pois a CF veda diferença por procedência ou destino.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> Relativamente ao Sistema Tributário Nacional, conforme previsto na Constituição Federal de 1988, julgue os itens que se seguem. I Sempre que possível, os impostos terão caráter pessoal, sendo graduados de acordo com a capacidade econômica do contribuinte. II Qualquer ente da Federação poderá estabelecer diferença tributária entre bens e serviços, de qualquer natureza, em razão de sua procedência ou destino. III O imposto municipal sobre propriedade predial e territorial urbana poderá ter alíquotas diferenciadas em função da localização do imóvel. Assinale a opção correta.
+>
+> - A) Apenas o item II está certo.
+>
+> - B) Apenas o item III está certo.
+>
+> - C) Apenas os itens I e III estão certos.
+>
+> - D) Apenas os itens I e II estão certos.
+>
+> - E) Todos os itens estão certos.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 145** ▸ **§ 1º** · CF/1988
+>
+> 📌 Itens I e III certos: ==capacidade econômica== com caráter pessoal e IPTU com alíquotas por localização; item II é ~~errado~~, pois a CF veda diferença por procedência ou destino.
+>
+> 🔑 caráter pessoal · capacidade econômica · procedência ou destino · localização do imóvel
+>
+> 🪤 Aceitar que qualquer ente discrimine bens e serviços pela origem ou destino.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o item II é falso, pois a CF veda a diferença por procedência ou destino, e os itens I e III estão certos.
+>
+> - Letra B: Errada; o item III está certo, mas o item I também está.
+>
+> - Letra D: Errada; o item II é falso, pois a CF veda a distinção tributária por procedência ou destino.
+>
+> - Letra E: Errada; o item II é falso e a CF proíbe o tratamento tributário diferente em razão da procedência ou destino.
+>
+> 💡 Origem ou destino: vedado distinguir.
+>
 
 > **Pegadinha provável:** Aceitar que qualquer ente discrimine bens e serviços pela origem ou destino.
 
 **Palavras-chave:** iptu · base de cálculo · não cumulativo · fiscalização · cobrança · poder executivo · zona urbana · lei municipal
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2022 | 7 |
-| 2024 | 5 |
-| 2021 | 3 |
-| 2026 | 2 |
 
 **O que a banca cobra**
 
@@ -2568,9 +4571,39 @@ O IPVA no DF é devido anualmente pelos proprietários de veículos registrados 
 § 4º - Em razão do ano de fabricação, o Governador do Distrito Federal poderá excluir determinados veículos da incidência do ==imposto==.
 
 
-> **Como já foi cobrado (questão inédita):** Em caso de alienação do veículo, o imposto permanece vinculado ao veículo, e o comprovante do pagamento é transferido ao novo proprietário para efeito de registro ou averbação no órgão de trânsito. **Gabarito:** Certo. **Justificativa:** Na alienação, o imposto permanece vinculado ao veículo e o comprovante de pagamento passa ao novo proprietário para registro ou averbação.
+> **Como já foi cobrado (questão inédita)**
+>
+> Em caso de alienação do veículo, o imposto permanece vinculado ao veículo, e o comprovante do pagamento é transferido ao novo proprietário para efeito de registro ou averbação no órgão de trânsito.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** ▸ **§ 2º** · Lei 7.431/1985
+>
+> 📌 Na alienação, o imposto ==permanece vinculado ao veículo== e o comprovante de pagamento passa ao novo proprietário para registro ou averbação.
+>
+> 🔑 alienação · vinculado ao veículo · novo proprietário · órgão de trânsito
+>
+> 💡 O IPVA acompanha o veículo.
+>
 
-> **Como já foi cobrado (questão inédita):** Na transferência para o Distrito Federal de veículo regularizado em outra Unidade da Federação, exige-se novo pagamento integral do imposto, independentemente do prazo de validade do recolhimento anterior. **Gabarito:** Errado. **Justificativa:** Na transferência de veículo regularizado em outra UF para o DF, aproveita-se o pagamento anterior no prazo de validade, e não novo pagamento integral.
+> **Como já foi cobrado (questão inédita)**
+>
+> Na transferência para o Distrito Federal de veículo regularizado em outra Unidade da Federação, exige-se novo pagamento integral do imposto, independentemente do prazo de validade do recolhimento anterior.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** ▸ **§ 3º** · Lei 7.431/1985
+>
+> 📌 Na transferência de veículo regularizado em outra UF para o DF, ==aproveita-se o pagamento anterior== no prazo de validade, e não ~~novo pagamento integral~~.
+>
+> 🔑 transferência · outra Unidade da Federação · novo pagamento integral · prazo de validade
+>
+> 💡 Pagamento anterior válido é aproveitado.
+>
 
 **Art. 155 · CF**
 
@@ -2603,9 +4636,79 @@ IV - terá suas alíquotas máximas fixadas pelo Senado Federal;
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Assinale a opção correta em relação ao IPVA, considerando as alterações implementadas pela Emenda Constitucional (EC) n.º 132/2023. - A) O imposto incide sobre tratores e máquinas agrícolas. - B) O imposto incide sobre embarcações utilizadas para pesca industrial. - C) O imposto incide sobre embarcações de pessoa jurídica que detenha outorga para prestar serviço de transporte aquaviário. - D) O impacto ambiental do veículo é irrelevante para a fixação da alíquota do IPVA. - E) O imposto não incide sobre a propriedade de aeronaves agrícolas. **Gabarito:** E. **Justificativa:** IPVA não incide sobre aeronaves agrícolas, e não sobre embarcações de pesca industrial, tratores ou máquinas agrícolas.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Assinale a opção correta em relação ao IPVA, considerando as alterações implementadas pela Emenda Constitucional (EC) n.º 132/2023.
+>
+> - A) O imposto incide sobre tratores e máquinas agrícolas.
+>
+> - B) O imposto incide sobre embarcações utilizadas para pesca industrial.
+>
+> - C) O imposto incide sobre embarcações de pessoa jurídica que detenha outorga para prestar serviço de transporte aquaviário.
+>
+> - D) O impacto ambiental do veículo é irrelevante para a fixação da alíquota do IPVA.
+>
+> - E) O imposto não incide sobre a propriedade de aeronaves agrícolas.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 155** ▸ **§ 6º** ▸ **III** · CF/1988
+>
+> 📌 IPVA ==não incide== sobre aeronaves agrícolas, e não ~~sobre embarcações de pesca industrial~~, tratores ou máquinas agrícolas.
+>
+> 🔑 aeronaves agrícolas · IPVA · embarcações · tratores e máquinas agrícolas
+>
+> 🪤 A EC 132 ampliou a incidência a aeronaves e embarcações, mas manteve exceções, e elas não incidem.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; tratores e máquinas agrícolas ficam fora da incidência do IPVA.
+>
+> - Letra B: Errada; embarcações de pesca industrial ficam fora da incidência do IPVA.
+>
+> - Letra C: Errada; embarcações de pessoa jurídica com outorga de transporte aquaviário ficam fora da incidência.
+>
+> - Letra D: Errada; o impacto ambiental passou a poder diferenciar as alíquotas.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** De acordo com a EC n.º 132/2023, o IPVA - A) incide sobre tratores e máquinas agrícolas. - B) incide sobre a propriedade de aeronaves agrícolas. - C) incide sobre embarcações de pesca industrial. - D) poderá ter alíquotas diferenciadas em função do impacto ambiental do veículo. - E) incide sobre todo e qualquer veículo automotor terrestre, aquático e aéreo. **Gabarito:** D. **Justificativa:** IPVA poderá ter alíquotas diferenciadas por tipo, valor, utilização e impacto ambiental, e não incidir sobre todo veículo.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> De acordo com a EC n.º 132/2023, o IPVA
+>
+> - A) incide sobre tratores e máquinas agrícolas.
+>
+> - B) incide sobre a propriedade de aeronaves agrícolas.
+>
+> - C) incide sobre embarcações de pesca industrial.
+>
+> - D) poderá ter alíquotas diferenciadas em função do impacto ambiental do veículo.
+>
+> - E) incide sobre todo e qualquer veículo automotor terrestre, aquático e aéreo.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 155** ▸ **§ 6º** ▸ **II** · CF/1988
+>
+> 📌 IPVA ==poderá ter alíquotas diferenciadas== por tipo, valor, utilização e impacto ambiental, e não ~~incidir sobre todo veículo~~.
+>
+> 🔑 IPVA · alíquotas diferenciadas · impacto ambiental · EC n.º 132/2023
+>
+> 🪤 A EC 132 estendeu o IPVA a aeronaves e embarcações, mas com exceções expressas.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; tratores e máquinas agrícolas ficam fora da incidência do IPVA.
+>
+> - Letra B: Errada; aeronaves agrícolas ficam fora da incidência do IPVA.
+>
+> - Letra C: Errada; embarcações de pesca industrial ficam fora da incidência do IPVA.
+>
+> - Letra E: Errada; a incidência tem exceções expressas, e não alcança todo veículo.
+>
 
 > **Pegadinha provável:** A EC 132 ampliou a incidência a aeronaves e embarcações, mas manteve exceções, e elas não incidem.
 
@@ -2622,7 +4725,20 @@ IV - terá suas alíquotas máximas fixadas pelo Senado Federal;
 § 4º - O Governador do Distrito Federal poderá reduzir a base de cálculo do ==imposto== quando a situação de ordem tecnológica, estratégica ou política assim recomendar.
 
 
-> **Como já foi cobrado (questão inédita):** A tabela que contém a base de cálculo do imposto, corrigida trimestralmente, deve ser publicada antes do trimestre da ocorrência do fato gerador; para veículo novo, o valor venal será o preço comercial tabelado pelos órgãos competentes ou, na sua falta, o preço à vista constante do documento fiscal. **Gabarito:** Certo. **Justificativa:** A tabela da base de cálculo, corrigida trimestralmente, é publicada antes do trimestre do fato gerador; veículo novo usa preço tabelado ou preço à vista do documento fiscal.
+> **Como já foi cobrado (questão inédita)**
+>
+> A tabela que contém a base de cálculo do imposto, corrigida trimestralmente, deve ser publicada antes do trimestre da ocorrência do fato gerador; para veículo novo, o valor venal será o preço comercial tabelado pelos órgãos competentes ou, na sua falta, o preço à vista constante do documento fiscal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** ▸ **§ 3º** · Lei 7.431/1985
+>
+> 📌 A tabela da base de cálculo, corrigida ==trimestralmente==, é publicada antes do trimestre do fato gerador; veículo novo usa preço tabelado ou preço à vista do documento fiscal.
+>
+> 🔑 base de cálculo · corrigida trimestralmente · veículo novo · documento fiscal
+>
 
 **Art. 3 · Lei 7.431**
 
@@ -2635,7 +4751,24 @@ II - 3% (três por cento) para os veículos mencionados no item I, detentores de
 III - 2% (dois por cento) para os demais veículos, inclusive motocicletas e ciclomotores.
 
 
-> **Como já foi cobrado (questão inédita):** As alíquotas máximas do imposto são de 7% para carros de passeio, camionetas de uso misto e veículos utilitários, de 3% para esses mesmos veículos quando detentores de permissão para transporte público de passageiros, e de 4% para os demais veículos, inclusive motocicletas e ciclomotores. **Gabarito:** Errado. **Justificativa:** As alíquotas máximas do imposto têm outros percentuais na lei, e não 7% para carros de passeio.
+> **Como já foi cobrado (questão inédita)**
+>
+> As alíquotas máximas do imposto são de 7% para carros de passeio, camionetas de uso misto e veículos utilitários, de 3% para esses mesmos veículos quando detentores de permissão para transporte público de passageiros, e de 4% para os demais veículos, inclusive motocicletas e ciclomotores.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · Lei 7.431/1985
+>
+> 📌 As alíquotas máximas do imposto ==têm outros percentuais== na lei, e não ~~7% para carros de passeio~~.
+>
+> 🔑 alíquotas máximas · carros de passeio · transporte público de passageiros · motocicletas
+>
+> ⚠️ Alíquotas mudam por norma; conferir o vigente.
+>
+> 💡 Conferir os percentuais máximos na lei.
+>
 
 **Art. 4 · Lei 7.431**
 
@@ -2652,7 +4785,24 @@ IV - as máquinas agrícolas e de terraplenagem, desde que não circulem em vias
 Parágrafo único - O regulamento disporá sobre a forma do requerimento e reconhecimento da isenção.
 
 
-> **Como já foi cobrado (questão inédita):** São isentas do pagamento do imposto as máquinas agrícolas e de terraplenagem, desde que não circulem em vias públicas abertas à circulação, cabendo ao regulamento dispor sobre a forma do requerimento e reconhecimento da isenção. **Gabarito:** Certo. **Justificativa:** Máquinas agrícolas e de terraplenagem são isentas se não circularem em vias públicas abertas à circulação; regulamento dispõe sobre o requerimento.
+> **Como já foi cobrado (questão inédita)**
+>
+> São isentas do pagamento do imposto as máquinas agrícolas e de terraplenagem, desde que não circulem em vias públicas abertas à circulação, cabendo ao regulamento dispor sobre a forma do requerimento e reconhecimento da isenção.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** ▸ **IV** · Lei 7.431/1985
+>
+> 📌 Máquinas agrícolas e de terraplenagem são ==isentas== se não circularem em vias públicas abertas à circulação; regulamento dispõe sobre o requerimento.
+>
+> 🔑 máquinas agrícolas · terraplenagem · vias públicas · isenção
+>
+> 🪤 A isenção depende de a máquina não circular em via pública.
+>
+> 💡 Isenção só para máquina fora da via pública.
+>
 
 > **Pegadinha provável:** A isenção depende de a máquina não circular em via pública.
 
@@ -2663,17 +4813,24 @@ Parágrafo único - O regulamento disporá sobre a forma do requerimento e recon
 Parágrafo único - O disposto neste artigo não se aplica às multas ou sanções previstas no Regulamento do Código Nacional de Trânsito.
 
 
-> **Como já foi cobrado (questão inédita):** O pagamento do imposto sobre a propriedade de veículos automotores exclui a incidência de taxa ou imposto que grave a utilização do veículo, inclusive das multas ou sanções previstas no Regulamento do Código Nacional de Trânsito. **Gabarito:** Errado. **Justificativa:** O pagamento do imposto não exclui taxa ou imposto sobre a utilização do veículo, nem as multas previstas no regulamento de trânsito.
+> **Como já foi cobrado (questão inédita)**
+>
+> O pagamento do imposto sobre a propriedade de veículos automotores exclui a incidência de taxa ou imposto que grave a utilização do veículo, inclusive das multas ou sanções previstas no Regulamento do Código Nacional de Trânsito.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 7** · Lei 7.431/1985
+>
+> 📌 O pagamento do imposto ==não exclui== taxa ou imposto sobre a utilização do veículo, nem ~~as multas~~ previstas no regulamento de trânsito.
+>
+> 🔑 pagamento do imposto · utilização do veículo · multas · Código Nacional de Trânsito
+>
+> 💡 IPVA não quita multa nem taxa de uso.
+>
 
 **Palavras-chave:** ipva · aeronaves agrícolas · embarcações · tratores e máquinas agrícolas · alíquotas diferenciadas · impacto ambiental · ec n.º 132/2023 · imposto
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2026 | 1 |
-| 2025 | 1 |
-| 2023 | 1 |
 
 **O que a banca cobra**
 
@@ -2748,9 +4905,39 @@ I - com base nas informações constantes do Cadastro de Veículos do Departamen
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** O IPVA não incide sobre a propriedade de veículo automotor integrante do patrimônio dos templos, unicamente quando vinculado às suas finalidades essenciais. **Gabarito:** Certo. **Justificativa:** O IPVA não incide sobre veículos dos templos, desde que vinculados às finalidades essenciais.
+> **Como já foi cobrado (questão inédita)**
+>
+> O IPVA não incide sobre a propriedade de veículo automotor integrante do patrimônio dos templos, unicamente quando vinculado às suas finalidades essenciais.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5** ▸ **I** ▸ **"b"** · Decreto 34.024/2012
+>
+> 📌 O IPVA não incide sobre veículos dos ==templos==, desde que vinculados às finalidades essenciais.
+>
+> 🔑 templos · finalidades essenciais · não incide · patrimônio
+>
+> 💡 Imunidade de templos: patrimônio vinculado às finalidades.
+>
 
-> **Como já foi cobrado (questão inédita):** Declarada a não incidência do imposto, os beneficiários ficam obrigados a comunicar ao órgão que administra o tributo qualquer alteração que implique a cessação do benefício, no prazo de 60 dias, contados da data em que ocorrer a alteração. **Gabarito:** Errado. **Justificativa:** Os beneficiários devem comunicar a cessação do benefício em prazo diverso do indicado; o prazo de 60 dias está errado.
+> **Como já foi cobrado (questão inédita)**
+>
+> Declarada a não incidência do imposto, os beneficiários ficam obrigados a comunicar ao órgão que administra o tributo qualquer alteração que implique a cessação do benefício, no prazo de 60 dias, contados da data em que ocorrer a alteração.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5** · Decreto 34.024/2012
+>
+> 📌 Os beneficiários devem comunicar a cessação do benefício em ==prazo diverso== do indicado; o prazo de ~~60 dias~~ está errado.
+>
+> 🔑 não incidência · comunicar · cessação do benefício · 60 dias
+>
+> ⚠️ Conferir o prazo no decreto.
+>
 
 **Art. 3 · Decreto 34.024**
 
@@ -2763,9 +4950,37 @@ I - com base nas informações constantes do Cadastro de Veículos do Departamen
 § 3º É irrelevante, para fins do disposto neste artigo, que o motor seja acoplável ou concebido originariamente na construção do ==veículo automotor==.
 
 
-> **Como já foi cobrado (questão inédita):** O fato gerador do IPVA é a propriedade, o domínio útil ou a posse legítima de veículo automotor registrado e licenciado, inscrito ou matriculado no Distrito Federal, perante as autoridades de trânsito nas vias terrestres, aquáticas ou aéreas. **Gabarito:** Certo. **Justificativa:** O fato gerador do IPVA é a propriedade, domínio útil ou posse legítima de veículo registrado e licenciado no DF.
+> **Como já foi cobrado (questão inédita)**
+>
+> O fato gerador do IPVA é a propriedade, o domínio útil ou a posse legítima de veículo automotor registrado e licenciado, inscrito ou matriculado no Distrito Federal, perante as autoridades de trânsito nas vias terrestres, aquáticas ou aéreas.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · Decreto 34.024/2012
+>
+> 📌 O fato gerador do IPVA é a ==propriedade==, domínio útil ou posse legítima de veículo registrado e licenciado no DF.
+>
+> 🔑 fato gerador · veículo automotor · registrado e licenciado · autoridades de trânsito
+>
 
-> **Como já foi cobrado (questão inédita):** Para fins de incidência do IPVA, somente se considera veículo automotor aquele cujo motor tenha sido concebido originariamente na construção do veículo, sendo irrelevante a existência de motor acoplável apenas para fins de aeronaves e embarcações. **Gabarito:** Errado. **Justificativa:** O conceito de veículo automotor não se restringe ao motor concebido originariamente na construção; o decreto traz regra própria sobre motor acoplável.
+> **Como já foi cobrado (questão inédita)**
+>
+> Para fins de incidência do IPVA, somente se considera veículo automotor aquele cujo motor tenha sido concebido originariamente na construção do veículo, sendo irrelevante a existência de motor acoplável apenas para fins de aeronaves e embarcações.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · Decreto 34.024/2012
+>
+> 📌 O conceito de veículo automotor ==não se restringe== ao motor ~~concebido originariamente~~ na construção; o decreto traz regra própria sobre motor acoplável.
+>
+> 🔑 veículo automotor · motor · acoplável · aeronaves e embarcações
+>
+> ⚠️ Conferir a definição no decreto.
+>
 
 **Art. 4 · Decreto 34.024**
 
@@ -2810,9 +5025,35 @@ Seção I
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** Em se tratando de veículo usado já licenciado no Distrito Federal, o fato gerador do IPVA ocorre no último dia do mês de dezembro de cada ano. **Gabarito:** Errado. **Justificativa:** Em veículo usado já licenciado no DF, o fato gerador ocorre em 1º de janeiro de cada ano, e não no último dia de dezembro.
+> **Como já foi cobrado (questão inédita)**
+>
+> Em se tratando de veículo usado já licenciado no Distrito Federal, o fato gerador do IPVA ocorre no último dia do mês de dezembro de cada ano.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · Decreto 34.024/2012
+>
+> 📌 Em veículo usado já licenciado no DF, o fato gerador ocorre em ==1º de janeiro== de cada ano, e não ~~no último dia de dezembro~~.
+>
+> 🔑 veículo usado · fato gerador · último dia do mês de dezembro · cada ano
+>
 
-> **Como já foi cobrado (questão inédita):** Tratando-se de veículo importado do exterior por consumidor final, diretamente ou por meio de terceiros, o fato gerador do imposto ocorre na data do desembaraço aduaneiro. **Gabarito:** Certo. **Justificativa:** Em veículo importado por consumidor final, o fato gerador ocorre no desembaraço aduaneiro.
+> **Como já foi cobrado (questão inédita)**
+>
+> Tratando-se de veículo importado do exterior por consumidor final, diretamente ou por meio de terceiros, o fato gerador do imposto ocorre na data do desembaraço aduaneiro.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · Decreto 34.024/2012
+>
+> 📌 Em veículo importado por consumidor final, o fato gerador ocorre no ==desembaraço aduaneiro==.
+>
+> 🔑 veículo importado · consumidor final · desembaraço aduaneiro · fato gerador
+>
 
 **Art. 6 · Decreto 34.024**
 
@@ -2833,16 +5074,57 @@ a) para os efeitos deste Decreto, é considerada pessoa portadora de:
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** Os veículos destinados ao transporte público de pessoas registrados na categoria de aluguel (táxis) são isentos do IPVA, desde que pertencentes a profissionais autônomos ou cooperativas de motoristas. **Gabarito:** Certo. **Justificativa:** Táxis de autônomos ou cooperativas de motoristas gozam de isenção do IPVA.
+> **Como já foi cobrado (questão inédita)**
+>
+> Os veículos destinados ao transporte público de pessoas registrados na categoria de aluguel (táxis) são isentos do IPVA, desde que pertencentes a profissionais autônomos ou cooperativas de motoristas.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6** ▸ **IV** · Decreto 34.024/2012
+>
+> 📌 Táxis de ==autônomos ou cooperativas== de motoristas gozam de isenção do IPVA.
+>
+> 🔑 táxis · categoria de aluguel · profissionais autônomos · isentos
+>
+> ⚠️ Conferir condições no decreto.
+>
 
-> **Como já foi cobrado (questão inédita):** Os ônibus e microônibus novos destinados ao transporte público coletivo urbano, prestado mediante concessão ou permissão e fiscalização do Poder Público, gozam de isenção do IPVA em todos os exercícios subsequentes à aquisição, e não apenas no primeiro exercício. **Gabarito:** Errado. **Justificativa:** A isenção de ônibus e microônibus novos vale só no primeiro exercício, e não em todos os exercícios subsequentes.
+> **Como já foi cobrado (questão inédita)**
+>
+> Os ônibus e microônibus novos destinados ao transporte público coletivo urbano, prestado mediante concessão ou permissão e fiscalização do Poder Público, gozam de isenção do IPVA em todos os exercícios subsequentes à aquisição, e não apenas no primeiro exercício.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6** ▸ **VI** · Decreto 34.024/2012
+>
+> 📌 A isenção de ônibus e microônibus novos vale ==só no primeiro exercício==, e não ~~em todos os exercícios subsequentes~~.
+>
+> 🔑 ônibus e microônibus · transporte público coletivo · isenção · primeiro exercício
+>
 
 **Art. 2 · Decreto 34.024**
 
 **Art. 2º** O ==IPVA== é o tributo incidente sobre a propriedade, o domínio útil ou a ==posse legítima== de ==veículo automotor==, que se caracteriza por prestação pecuniária independente de atividade estatal específica que não constitui ==contraprestação== de serviços públicos específicos e divisíveis relativos ao contribuinte.
 
 
-> **Como já foi cobrado (questão inédita):** O IPVA incide sobre a propriedade, o domínio útil ou a posse legítima de veículo automotor, sendo tributo caracterizado por prestação pecuniária independente de atividade estatal específica, que não constitui contraprestação de serviços públicos específicos e divisíveis relativos ao contribuinte. **Gabarito:** Certo. **Justificativa:** O IPVA incide sobre propriedade, domínio útil ou posse legítima de veículo automotor e é tributo não vinculado a atividade estatal.
+> **Como já foi cobrado (questão inédita)**
+>
+> O IPVA incide sobre a propriedade, o domínio útil ou a posse legítima de veículo automotor, sendo tributo caracterizado por prestação pecuniária independente de atividade estatal específica, que não constitui contraprestação de serviços públicos específicos e divisíveis relativos ao contribuinte.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · Decreto 34.024/2012
+>
+> 📌 O IPVA incide sobre propriedade, domínio útil ou posse legítima de veículo automotor e é ==tributo não vinculado== a atividade estatal.
+>
+> 🔑 IPVA · posse legítima · veículo automotor · contraprestação
+>
 
 **Palavras-chave:** veículo automotor · fato gerador · não incidência · ipva · posse legítima · contraprestação · registrado e licenciado · autoridades de trânsito
 
@@ -2915,9 +5197,59 @@ IV - terá suas alíquotas máximas fixadas pelo ==Senado Federal==;
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** No que se refere ao imposto sobre transmissão causa mortis e doação de quaisquer bens ou direitos (ITCMD), ao PIS/PASEP, à COFINS e às participações governamentais, julgue o item subsequente. A CF definiu o ITCMD como um imposto municipal, sendo devido por toda pessoa física ou jurídica que receber bens ou direitos como herança ou como doação. **Gabarito:** Errado. **Justificativa:** ITCMD é imposto estadual e distrital, e não municipal.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> No que se refere ao imposto sobre transmissão causa mortis e doação de quaisquer bens ou direitos (ITCMD), ao PIS/PASEP, à COFINS e às participações governamentais, julgue o item subsequente. A CF definiu o ITCMD como um imposto municipal, sendo devido por toda pessoa física ou jurídica que receber bens ou direitos como herança ou como doação.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 155** ▸ **I** · CF/1988
+>
+> 📌 ITCMD é imposto ==estadual e distrital==, e não ~~municipal~~.
+>
+> 🔑 ITCMD · imposto municipal · herança · doação
+>
+> 💡 ITCMD: Estado e DF. ITBI: Município.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Assinale a opção correta no que concerne ao ITCMD, de acordo com as alterações introduzidas pela Emenda Constitucional (EC) n.º 132/2023. - A) O ITCMD será progressivo em razão do valor do quinhão, do legado ou da doação. - B) Relativamente aos bens móveis, a competência para a cobrança do ITCMD é do estado onde se processar o inventário ou arrolamento ou onde o doador tiver domicílio. - C) Relativamente aos bens imóveis, a competência para a cobrança do ITCMD é do estado onde era domiciliado o de cujus ou onde o doador tiver domicílio. - D) A alíquota do ITCMD independe do valor do quinhão, do legado ou da doação. - E) As alíquotas máximas do ITCMD serão fixadas pelos estados e pelo Distrito Federal. **Gabarito:** A. **Justificativa:** ITCMD é progressivo em razão do valor do quinhão, legado ou doação, e não de alíquota única; alíquotas máximas são do Senado.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Assinale a opção correta no que concerne ao ITCMD, de acordo com as alterações introduzidas pela Emenda Constitucional (EC) n.º 132/2023.
+>
+> - A) O ITCMD será progressivo em razão do valor do quinhão, do legado ou da doação.
+>
+> - B) Relativamente aos bens móveis, a competência para a cobrança do ITCMD é do estado onde se processar o inventário ou arrolamento ou onde o doador tiver domicílio.
+>
+> - C) Relativamente aos bens imóveis, a competência para a cobrança do ITCMD é do estado onde era domiciliado o de cujus ou onde o doador tiver domicílio.
+>
+> - D) A alíquota do ITCMD independe do valor do quinhão, do legado ou da doação.
+>
+> - E) As alíquotas máximas do ITCMD serão fixadas pelos estados e pelo Distrito Federal.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 155** ▸ **§ 1º** ▸ **VI** · CF/1988
+>
+> 📌 ITCMD é ==progressivo== em razão do valor do quinhão, legado ou doação, e não ~~de alíquota única~~; alíquotas máximas são do Senado.
+>
+> 🔑 ITCMD · progressivo · quinhão · EC n.º 132/2023
+>
+> 🪤 A competência por domicílio do de cujus também veio da EC 132, o que atrai erros nas alternativas de competência.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; após a EC 132 a competência sobre bens móveis é do estado onde era domiciliado o de cujus, e não do local do inventário.
+>
+> - Letra C: Errada; para imóveis a competência é do estado da situação do bem.
+>
+> - Letra D: Errada; a alíquota varia conforme o valor do quinhão, do legado ou da doação.
+>
+> - Letra E: Errada; as alíquotas máximas são fixadas pelo Senado Federal, e não pelos estados.
+>
 
 > **Pegadinha provável:** A competência por domicílio do de cujus também veio da EC 132, o que atrai erros nas alternativas de competência.
 
@@ -2934,22 +5266,46 @@ b) morte do fiduciário, na substituição do fideicomisso;
 II - nas transmissões por ==doação==, na data em que ocorrer o fato ou formalização do ato ou negócio jurídico.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Assinale a opção correta acerca do ITCMD. - A) De acordo com a legislação federal, o ITCMD deve ser recolhido após a abertura da sucessão e antes do início do inventário. - B) Se decorrente de óbito, o fato gerador do ITCMD ocorre com a abertura da sucessão. - C) O ITCMD incide sobre transmissão onerosa inter vivos de imóveis. - D) O ITCMD só pode ter alíquota fixa, vedada a progressividade. - E) O ITCMD é um imposto federal. **Gabarito:** B. **Justificativa:** Em causa mortis, o fato gerador do ITCMD ocorre com a abertura da sucessão, e não no início do inventário.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Assinale a opção correta acerca do ITCMD.
+>
+> - A) De acordo com a legislação federal, o ITCMD deve ser recolhido após a abertura da sucessão e antes do início do inventário.
+>
+> - B) Se decorrente de óbito, o fato gerador do ITCMD ocorre com a abertura da sucessão.
+>
+> - C) O ITCMD incide sobre transmissão onerosa inter vivos de imóveis.
+>
+> - D) O ITCMD só pode ter alíquota fixa, vedada a progressividade.
+>
+> - E) O ITCMD é um imposto federal.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** ▸ **I** · Lei 3.804/2006
+>
+> 📌 Em causa mortis, o fato gerador do ITCMD ocorre com a ==abertura da sucessão==, e não ~~no início do inventário~~.
+>
+> 🔑 ITCMD · abertura da sucessão · fato gerador · inventário
+>
+> 🪤 O recolhimento depende da legislação estadual; o fato gerador é a morte, não o inventário.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a lei federal não impõe recolhimento antes do início do inventário.
+>
+> - Letra C: Errada; a transmissão onerosa inter vivos de imóveis é do ITBI, e não do ITCMD.
+>
+> - Letra D: Errada; a progressividade é admitida e agora expressa na CF.
+>
+> - Letra E: Errada; o ITCMD é estadual e distrital.
+>
 
 > **Pegadinha provável:** O recolhimento depende da legislação estadual; o fato gerador é a morte, não o inventário.
 
 **Palavras-chave:** itcmd · doação · progressivo · quinhão · causa mortis · senado federal · imposto municipal · herança
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2025 | 3 |
-| 2021 | 3 |
-| 2026 | 2 |
-| 2022 | 2 |
-| 2024 | 1 |
-| 2023 | 1 |
 
 **O que a banca cobra**
 
@@ -3026,9 +5382,39 @@ b) de bens móveis, direitos, títulos e créditos, inclusive os que se encontre
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** Na sucessão provisória, caso o ausente apareça, fica assegurada a restituição do imposto recolhido. **Gabarito:** Certo. **Justificativa:** Na sucessão provisória, se o ausente aparecer, o imposto recolhido será restituído.
+> **Como já foi cobrado (questão inédita)**
+>
+> Na sucessão provisória, caso o ausente apareça, fica assegurada a restituição do imposto recolhido.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** ▸ **§ 3º** · Decreto 34.982/2013
+>
+> 📌 Na sucessão provisória, se o ausente aparecer, o imposto recolhido ==será restituído==.
+>
+> 🔑 sucessão provisória · ausente · restituição · imposto recolhido
+>
+> ⚠️ Conferir o texto do decreto distrital sobre as condições da restituição.
+>
 
-> **Como já foi cobrado (questão inédita):** Na doação de bem imóvel situado no Distrito Federal, o imposto só incide se o doador ou o donatário tiver domicílio ou residência no Distrito Federal. **Gabarito:** Errado. **Justificativa:** Bem imóvel situado no DF: o imposto incide pela situação do imóvel, independe do domicílio das partes, e não só se doador ou donatário residir no DF.
+> **Como já foi cobrado (questão inédita)**
+>
+> Na doação de bem imóvel situado no Distrito Federal, o imposto só incide se o doador ou o donatário tiver domicílio ou residência no Distrito Federal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** ▸ **§ 4º** ▸ **II** ▸ **"a"** · Decreto 34.982/2013
+>
+> 📌 Bem imóvel situado no DF: o imposto incide pela ==situação do imóvel==, ==independe== do domicílio das partes, e não ~~só se doador ou donatário residir no DF~~.
+>
+> 🔑 doação · bem imóvel · domicílio ou residência · Distrito Federal
+>
+> 💡 Imóvel: vale o lugar do bem.
+>
 
 **Art. 4 · Decreto 34.982**
 
@@ -3069,9 +5455,39 @@ III – quanto às entidades relacionadas na alínea “e”, condiciona-se à c
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** O ITCD não incide sobre o capital segurado pago aos beneficiários em seguro de vida ou de acidentes pessoais para o caso de morte, mas incide quando se tratar de seguro prestamista. **Gabarito:** Errado. **Justificativa:** O ITCD não incide sobre capital segurado de seguro de vida ou acidentes pessoais por morte, inclusive o prestamista, e não incide no prestamista.
+> **Como já foi cobrado (questão inédita)**
+>
+> O ITCD não incide sobre o capital segurado pago aos beneficiários em seguro de vida ou de acidentes pessoais para o caso de morte, mas incide quando se tratar de seguro prestamista.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · Decreto 34.982/2013
+>
+> 📌 O ITCD ==não incide== sobre capital segurado de seguro de vida ou acidentes pessoais por morte, ==inclusive== o prestamista, e não ~~incide no prestamista~~.
+>
+> 🔑 capital segurado · seguro de vida · seguro prestamista · beneficiários
+>
+> ⚠️ Conferir no decreto vigente o alcance da não incidência sobre seguros.
+>
 
-> **Como já foi cobrado (questão inédita):** A não incidência relativa a templos de qualquer culto, partidos políticos, entidades sindicais de trabalhadores e instituições de educação e assistência social refere-se exclusivamente aos bens vinculados às finalidades essenciais dessas entidades. **Gabarito:** Certo. **Justificativa:** A não incidência para templos, partidos, sindicatos de trabalhadores e instituições de educação e assistência social alcança exclusivamente bens vinculados às finalidades essenciais.
+> **Como já foi cobrado (questão inédita)**
+>
+> A não incidência relativa a templos de qualquer culto, partidos políticos, entidades sindicais de trabalhadores e instituições de educação e assistência social refere-se exclusivamente aos bens vinculados às finalidades essenciais dessas entidades.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · Decreto 34.982/2013
+>
+> 📌 A não incidência para templos, partidos, sindicatos de trabalhadores e instituições de educação e assistência social alcança ==exclusivamente== bens vinculados às finalidades essenciais.
+>
+> 🔑 templos de qualquer culto · partidos políticos · finalidades essenciais
+>
+> 💡 Imunidade só para finalidade essencial.
+>
 
 **Art. 11 · Decreto 34.982**
 
@@ -3110,9 +5526,39 @@ II - da propriedade nua será de 30% (trinta por cento) do valor venal do bem.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** Nas transmissões causa mortis, a base de cálculo do imposto é o valor do patrimônio transmitido, correspondente à soma do valor dos títulos, dos créditos e do valor venal dos bens móveis, imóveis e direitos a eles relativos, sem dedução das dívidas contraídas pelo de cujus. **Gabarito:** Errado. **Justificativa:** Na transmissão causa mortis a base de cálculo é o patrimônio transmitido líquido, com dedução das dívidas do de cujus, e não sem dedução.
+> **Como já foi cobrado (questão inédita)**
+>
+> Nas transmissões causa mortis, a base de cálculo do imposto é o valor do patrimônio transmitido, correspondente à soma do valor dos títulos, dos créditos e do valor venal dos bens móveis, imóveis e direitos a eles relativos, sem dedução das dívidas contraídas pelo de cujus.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** · Decreto 34.982/2013
+>
+> 📌 Na transmissão causa mortis a base de cálculo é o patrimônio transmitido ==líquido==, ==com dedução== das dívidas do de cujus, e não ~~sem dedução~~.
+>
+> 🔑 causa mortis · base de cálculo · dívidas · de cujus
+>
+> 💡 Herança: primeiro paga dívida, depois tributa.
+>
 
-> **Como já foi cobrado (questão inédita):** Para efeito de cálculo do imposto, prevalecerá o valor declarado pelo sujeito passivo quando este for superior ao valor da avaliação determinada pela Administração Tributária; no desmembramento da propriedade, o valor venal da propriedade nua corresponde a 30% do valor venal do bem. **Gabarito:** Certo. **Justificativa:** Prevalece o valor declarado se superior à avaliação da Administração; na nua-propriedade, o valor venal é 30% do valor do bem.
+> **Como já foi cobrado (questão inédita)**
+>
+> Para efeito de cálculo do imposto, prevalecerá o valor declarado pelo sujeito passivo quando este for superior ao valor da avaliação determinada pela Administração Tributária; no desmembramento da propriedade, o valor venal da propriedade nua corresponde a 30% do valor venal do bem.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** · Decreto 34.982/2013
+>
+> 📌 Prevalece o valor ==declarado== se superior à avaliação da Administração; na nua-propriedade, o valor venal é ==30%== do valor do bem.
+>
+> 🔑 valor declarado · avaliação · propriedade nua · 30%
+>
+> ⚠️ Percentuais podem mudar: conferir o vigente.
+>
 
 **Art. 3 · Decreto 34.982**
 
@@ -3131,7 +5577,20 @@ CAPÍTULO III
 Da Não-Incidência
 
 
-> **Como já foi cobrado (questão inédita):** Nas transmissões por doação, considera-se ocorrido o fato gerador na data em que ocorrer o fato ou a formalização do ato ou negócio jurídico que caracterize a doação. **Gabarito:** Certo. **Justificativa:** Na doação, o fato gerador ocorre na data do fato ou da formalização do ato ou negócio jurídico que caracterize a doação.
+> **Como já foi cobrado (questão inédita)**
+>
+> Nas transmissões por doação, considera-se ocorrido o fato gerador na data em que ocorrer o fato ou a formalização do ato ou negócio jurídico que caracterize a doação.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · Decreto 34.982/2013
+>
+> 📌 Na doação, o fato gerador ocorre na ==data do fato ou da formalização== do ato ou negócio jurídico que caracterize a doação.
+>
+> 🔑 doação · fato gerador · formalização · negócio jurídico
+>
 
 **Palavras-chave:** doação · causa mortis · itcd · sucessão legítima ou testamentária · morte presumida · transferência onerosa · excesso não oneroso · patrimônio comum
 
@@ -3212,9 +5671,83 @@ IV - serviços de qualquer natureza, não compreendidos no art. 155, I, b, defin
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Acerca da disciplina constitucional relativa aos tributos em espécie, assinale a opção correta, observada a jurisprudência dos tribunais superiores. - A) A instituição e a cobrança do ITBI não podem ser realizadas por meio de alíquotas progressivas com base no valor venal do imóvel. - B) O IBS, cuja competência é compartilhada entre estados e municípios, integrará sua própria base de cálculo. - C) Segundo entendimento do STF, as alíquotas diferenciadas de IPTU para imóveis edificados e não edificados, residenciais e não residenciais somente são legítimas em relação ao período posterior à alteração implementada na CF pela Emenda Constitucional n.º 29/2000. - D) A competência para tributar serviços é exclusiva dos municípios, considerada a prerrogativa para instituir e cobrar o ISS. - E) A base de cálculo do IPTU, por expressa previsão constitucional, pode ser atualizada por ato do Poder E **Gabarito:** A. **Justificativa:** ITBI não admite alíquotas progressivas pelo valor venal do imóvel, conforme o STF, e não o contrário.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Acerca da disciplina constitucional relativa aos tributos em espécie, assinale a opção correta, observada a jurisprudência dos tribunais superiores.
+>
+> - A) A instituição e a cobrança do ITBI não podem ser realizadas por meio de alíquotas progressivas com base no valor venal do imóvel.
+>
+> - B) O IBS, cuja competência é compartilhada entre estados e municípios, integrará sua própria base de cálculo.
+>
+> - C) Segundo entendimento do STF, as alíquotas diferenciadas de IPTU para imóveis edificados e não edificados, residenciais e não residenciais somente são legítimas em relação ao período posterior à alteração implementada na CF pela Emenda Constitucional n.º 29/2000.
+>
+> - D) A competência para tributar serviços é exclusiva dos municípios, considerada a prerrogativa para instituir e cobrar o ISS.
+>
+> - E) A base de cálculo do IPTU, por expressa previsão constitucional, pode ser atualizada por ato do Poder Executivo, desde que observados os limites definidos em lei complementar.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 156** ▸ **II** · CF/1988
+>
+> 📌 ITBI não admite ==alíquotas progressivas== pelo valor venal do imóvel, conforme o STF, e não ~~o contrário~~.
+>
+> 🔑 ITBI · alíquotas progressivas · valor venal
+>
+> 🪤 O IBS é de competência compartilhada, mas não integra a própria base; o ISS não é exclusivo de municípios, pois o IBS será compartilhado.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; o IBS não integra a própria base de cálculo, só a regra do cálculo por dentro.
+>
+> - Letra C: Errada; o STF admitiu diferenciar mesmo no período anterior à EC 29.
+>
+> - Letra D: Errada; o IBS é compartilhado e a competência sobre serviços não é só municipal.
+>
+> - Letra E: Errada; a CF exige critérios em lei municipal, não limites de lei complementar.
+>
+> 💡 ITBI: alíquota proporcional, Súmula 656 do STF.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2024:** O imposto de transmissão inter vivos, a qualquer título, por ato oneroso, de bem imóvel competirá ao município - A) onde se processar o inventário ou arrolamento. - B) onde for registrada a cessão de direitos. - C) de situação do bem. - D) onde tiver domicílio o comprador. - E) onde tiver domicílio o transmitente. **Gabarito:** C. **Justificativa:** ITBI compete ao município da situação do bem imóvel, e não ao domicílio das partes nem ao local do inventário ou do registro.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> O imposto de transmissão inter vivos, a qualquer título, por ato oneroso, de bem imóvel competirá ao município
+>
+> - A) onde se processar o inventário ou arrolamento.
+>
+> - B) onde for registrada a cessão de direitos.
+>
+> - C) de situação do bem.
+>
+> - D) onde tiver domicílio o comprador.
+>
+> - E) onde tiver domicílio o transmitente.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 156** ▸ **§ 2º, II** · CF/1988
+>
+> 📌 ITBI compete ao município da ==situação do bem== imóvel, e não ~~ao domicílio~~ das partes nem ao local do inventário ou do registro.
+>
+> 🔑 ITBI · município · situação do bem · domicílio
+>
+> 🪤 Domicílio das partes e local do inventário atraem quem confunde ITBI com outros impostos de transmissão.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o local do inventário não define a competência do ITBI, que segue a situação do imóvel.
+>
+> - Letra B: Errada; o local do registro da cessão de direitos não fixa o município competente.
+>
+> - Letra D: Errada; o domicílio do comprador é irrelevante para definir o município competente.
+>
+> - Letra E: Errada; o domicílio do transmitente também não define a competência do ITBI.
+>
+> 💡 Imóvel: quem manda é o chão, ou seja, o município da situação.
+>
 
 > **Pegadinha provável:** O IBS é de competência compartilhada, mas não integra a própria base; o ISS não é exclusivo de municípios, pois o IBS será compartilhado.
 
@@ -3247,7 +5780,22 @@ b) entidades religiosas e templos de qualquer culto, inclusive suas organizaçõ
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Julgue o item que se segue, relacionado ao direito tributário, considerada sua aplicação em âmbito municipal. É legítimo ao município de Maceió instituir isenções de ITBI. **Gabarito:** Certo. **Justificativa:** Município pode, por lei própria específica, conceder isenção de ITBI, pois quem tem competência para instituir o tributo pode isentá-lo.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Julgue o item que se segue, relacionado ao direito tributário, considerada sua aplicação em âmbito municipal. É legítimo ao município de Maceió instituir isenções de ITBI.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 150** ▸ **§ 6º** · CF/1988
+>
+> 📌 Município pode, por lei própria específica, conceder ==isenção== de ITBI, pois quem tem competência para instituir o tributo pode isentá-lo.
+>
+> 🔑 Maceió · isenções · ITBI · município
+>
+> 🪤 Achar que isenção de imposto municipal depende da União ou do estado.
+>
 
 > **Pegadinha provável:** Achar que isenção de imposto municipal depende da União ou do estado.
 
@@ -3256,7 +5804,46 @@ b) entidades religiosas e templos de qualquer culto, inclusive suas organizaçõ
 **Art. 148.** Quando o cálculo do tributo tenha por base, ou tome em consideração, o valor ou o preço de bens, direitos, serviços ou atos jurídicos, a autoridade lançadora, mediante processo regular, arbitrará aquele valor ou preço, sempre que sejam omissos ou não mereçam fé as declarações ou os esclarecimentos prestados, ou os documentos expedidos pelo sujeito passivo ou pelo terceiro legalmente obrigado, ressalvada, em caso de contestação, avaliação contraditória, administrativa ou judicial.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** À luz do disposto na Constituição Federal de 1988 (CF) e no CTN, assinale a opção correta a respeito do ITBI, considerando, no que couber, a jurisprudência dos tribunais superiores. - A) É legítimo ao município arbitrar previamente a base de cálculo do ITBI com respaldo em valor de referência por ele estabelecido de forma unilateral. - B) O ITBI incide sobre a transmissão de direito real sobre bem imóvel, a exemplo da hipoteca. - C) Segundo a jurisprudência do Supremo Tribunal Federal (STF), é compatível com o texto constitucional lei que estabelece alíquotas progressivas para o ITBI com base no valor venal do imóvel. - D) De acordo com a jurisprudência dominante do Superior Tribunal de Justiça (STJ), o valor da transação declarado pelo contribuinte, para fins de cálculo do valor do ITBI, goza da presunção de compatibilidade com o valor de mercado, que somente poderá ser afastada pelo fi **Gabarito:** D. **Justificativa:** O valor da transação declarado goza de presunção de compatibilidade com o mercado, afastável só por processo administrativo próprio, e não por valor de referência unilateral do fisco.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> À luz do disposto na Constituição Federal de 1988 (CF) e no CTN, assinale a opção correta a respeito do ITBI, considerando, no que couber, a jurisprudência dos tribunais superiores.
+>
+> - A) É legítimo ao município arbitrar previamente a base de cálculo do ITBI com respaldo em valor de referência por ele estabelecido de forma unilateral.
+>
+> - B) O ITBI incide sobre a transmissão de direito real sobre bem imóvel, a exemplo da hipoteca.
+>
+> - C) Segundo a jurisprudência do Supremo Tribunal Federal (STF), é compatível com o texto constitucional lei que estabelece alíquotas progressivas para o ITBI com base no valor venal do imóvel.
+>
+> - D) De acordo com a jurisprudência dominante do Superior Tribunal de Justiça (STJ), o valor da transação declarado pelo contribuinte, para fins de cálculo do valor do ITBI, goza da presunção de compatibilidade com o valor de mercado, que somente poderá ser afastada pelo fisco mediante a regular instauração de processo administrativo próprio.
+>
+> - E) O ITBI compartilha da mesma base de cálculo do imposto sobre a propriedade predial e territorial urbana (IPTU), no caso, o valor venal, de forma que o valor deste último tributo pode ser utilizado como piso de tributação daquele primeiro.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 148** · CTN
+>
+> 📌 O valor da transação declarado goza de ==presunção== de compatibilidade com o mercado, afastável só por processo administrativo próprio, e não ~~por valor de referência unilateral~~ do fisco.
+>
+> 🔑 valor da transação · presunção · processo administrativo · ITBI
+>
+> ⚠️ Tema 1.113 do STJ trata da base de cálculo do ITBI e veda o arbitramento prévio.
+>
+> 🪤 Valor de referência fixado pelo município parece legítimo, mas o STJ não admite arbitramento prévio unilateral.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o STJ veda o arbitramento prévio com base em valor de referência unilateral do município.
+>
+> - Letra B: Errada; direitos reais de garantia, como hipoteca, estão fora da incidência do ITBI.
+>
+> - Letra C: Errada; o STF entende inconstitucional a progressividade de alíquotas do ITBI com base no valor venal.
+>
+> - Letra E: Errada; o valor do IPTU não serve de piso do ITBI, cuja base acompanha o valor da transação.
+>
+> 💡 Declarou, presumiu; só processo próprio derruba.
+>
 
 > **Pegadinha provável:** Valor de referência fixado pelo município parece legítimo, mas o STJ não admite arbitramento prévio unilateral.
 
@@ -3265,20 +5852,48 @@ b) entidades religiosas e templos de qualquer culto, inclusive suas organizaçõ
 **Art. 42.** Contribuinte do impôsto é qualquer das partes na operação tributada, como dispuser a lei.
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** O imposto sobre a transmissão de bens imóveis e de direitos a eles relativos (ITBI) - A) pode ter como sujeito passivo o adquirente ou o transmitente. - B) pode incidir no caso de usucapião. - C) possui alíquotas progressivas, por se tratar de tributo pessoal. - D) tem como base de cálculo o valor da escritura do bem imóvel. - E) pode incidir sobre ato gratuito de transmissão de propriedade. **Gabarito:** A. **Justificativa:** O ITBI pode ter como sujeito passivo qualquer das partes da operação, adquirente ou transmitente, conforme a lei, e não só o adquirente.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> O imposto sobre a transmissão de bens imóveis e de direitos a eles relativos (ITBI)
+>
+> - A) pode ter como sujeito passivo o adquirente ou o transmitente.
+>
+> - B) pode incidir no caso de usucapião.
+>
+> - C) possui alíquotas progressivas, por se tratar de tributo pessoal.
+>
+> - D) tem como base de cálculo o valor da escritura do bem imóvel.
+>
+> - E) pode incidir sobre ato gratuito de transmissão de propriedade.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 42** · CTN
+>
+> 📌 O ITBI pode ter como ==sujeito passivo== qualquer das partes da operação, adquirente ou transmitente, conforme a lei, e não ~~só o adquirente~~.
+>
+> 🔑 sujeito passivo · adquirente · transmitente · usucapião
+>
+> 🪤 ITBI é imposto real, com alíquota proporcional (Súmula 656 do STF), e não incide em ato gratuito.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; usucapião é aquisição originária, sem transmissão, e por isso não há ITBI.
+>
+> - Letra C: Errada; o ITBI é imposto real, com alíquota proporcional, e a progressividade contraria a Súmula 656 do STF.
+>
+> - Letra D: Errada; a base legal é o valor venal do imóvel, e o valor declarado na escritura só tem presunção relativa.
+>
+> - Letra E: Errada; ato gratuito é fato gerador do ITCMD, e o ITBI alcança só o ato oneroso.
+>
+> 💡 Contribuinte: qualquer das partes, como a lei fixar.
+>
 
 > **Pegadinha provável:** ITBI é imposto real, com alíquota proporcional (Súmula 656 do STF), e não incide em ato gratuito.
 
 **Palavras-chave:** itbi · município · fato gerador · imóvel · alíquotas progressivas · valor venal · situação do bem · domicílio
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2024 | 5 |
-| 2021 | 4 |
-| 2022 | 3 |
-| 2026 | 1 |
 
 **O que a banca cobra**
 
@@ -3373,9 +5988,37 @@ XI – qualquer ato judicial ou extrajudicial “==inter vivos==” que importe 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** A cessão onerosa de direitos à sucessão e a instituição de direito real de uso e de superfície estão compreendidas na incidência do ITBI. **Gabarito:** Certo. **Justificativa:** Cessão onerosa de direitos à sucessão e instituição de direito real de uso e superfície estão na incidência do ITBI.
+> **Como já foi cobrado (questão inédita)**
+>
+> A cessão onerosa de direitos à sucessão e a instituição de direito real de uso e de superfície estão compreendidas na incidência do ITBI.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · Decreto 27.576/2006
+>
+> 📌 Cessão onerosa de direitos à sucessão e instituição de direito real de ==uso e superfície== estão na incidência do ITBI.
+>
+> 🔑 cessão onerosa · direitos à sucessão · direito real de uso · superfície
+>
 
-> **Como já foi cobrado (questão inédita):** Incide o ITBI sobre a transmissão onerosa de direitos reais sobre imóveis, inclusive os de garantia, desde que o imóvel esteja situado no território do Distrito Federal. **Gabarito:** Errado. **Justificativa:** O ITBI incide sobre transmissão onerosa de direitos reais sobre imóveis, exceto os de garantia, e não inclusive os de garantia.
+> **Como já foi cobrado (questão inédita)**
+>
+> Incide o ITBI sobre a transmissão onerosa de direitos reais sobre imóveis, inclusive os de garantia, desde que o imóvel esteja situado no território do Distrito Federal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · Decreto 27.576/2006
+>
+> 📌 O ITBI incide sobre transmissão onerosa de direitos reais sobre imóveis, ==exceto== os de ==garantia==, e não ~~inclusive os de garantia~~.
+>
+> 🔑 ITBI · direitos reais · garantia · imóveis
+>
+> 💡 Hipoteca e penhor não pagam ITBI.
+>
 
 **Art. 2 · Decreto 27.576**
 
@@ -3408,9 +6051,39 @@ e) de autarquias, fundações instituídas e mantidas pelo Poder Público.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** O ITBI não incide sobre a aquisição de bens e direitos por usucapião nem sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital nela subscrito. **Gabarito:** Certo. **Justificativa:** Não incide ITBI na usucapião nem na integralização de capital em pessoa jurídica.
+> **Como já foi cobrado (questão inédita)**
+>
+> O ITBI não incide sobre a aquisição de bens e direitos por usucapião nem sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital nela subscrito.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** ▸ **I** e **IV** · Decreto 27.576/2006
+>
+> 📌 Não incide ITBI na ==usucapião== nem na integralização de capital em pessoa jurídica.
+>
+> 🔑 usucapião · realização de capital · pessoa jurídica · não incide
+>
+> ⚠️ A não incidência na integralização tem ressalva para atividade imobiliária preponderante.
+>
 
-> **Como já foi cobrado (questão inédita):** Se a pessoa jurídica adquirente iniciar suas atividades após a aquisição, ou menos de 24 meses antes dela, a preponderância da atividade será apurada considerando-se os 24 primeiros meses seguintes à data da aquisição. **Gabarito:** Errado. **Justificativa:** Se a adquirente iniciar atividades após a aquisição ou menos de 24 meses antes, a preponderância é apurada nos 36 primeiros meses seguintes, e não 24.
+> **Como já foi cobrado (questão inédita)**
+>
+> Se a pessoa jurídica adquirente iniciar suas atividades após a aquisição, ou menos de 24 meses antes dela, a preponderância da atividade será apurada considerando-se os 24 primeiros meses seguintes à data da aquisição.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · Decreto 27.576/2006
+>
+> 📌 Se a adquirente iniciar atividades após a aquisição ou menos de 24 meses antes, a preponderância é apurada nos ==36 primeiros meses== seguintes, e não ~~24~~.
+>
+> 🔑 pessoa jurídica adquirente · 24 meses · preponderância · data da aquisição
+>
+> ⚠️ Conferir no decreto vigente o prazo de apuração.
+>
 
 **Art. 12 · Decreto 27.576**
 
@@ -3441,7 +6114,22 @@ V – antes do registro do ato no ofício competente, na transmissão que se for
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** A não incidência do ITBI na transmissão de bens ao patrimônio de pessoa jurídica em realização de capital, em fusão, incorporação, cisão ou extinção aplica-se mesmo quando a adquirente tiver como atividade preponderante a compra e venda de imóveis, a locação de imóveis ou o arrendamento mercantil. **Gabarito:** Errado. **Justificativa:** A não incidência na integralização de capital, fusão, incorporação, cisão ou extinção não se aplica quando a adquirente tem atividade preponderante imobiliária, e não aplica-se mesmo nesse caso.
+> **Como já foi cobrado (questão inédita)**
+>
+> A não incidência do ITBI na transmissão de bens ao patrimônio de pessoa jurídica em realização de capital, em fusão, incorporação, cisão ou extinção aplica-se mesmo quando a adquirente tiver como atividade preponderante a compra e venda de imóveis, a locação de imóveis ou o arrendamento mercantil.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 12** · Decreto 27.576/2006
+>
+> 📌 A não incidência na integralização de capital, fusão, incorporação, cisão ou extinção ==não se aplica== quando a adquirente tem atividade ==preponderante== imobiliária, e não ~~aplica-se mesmo~~ nesse caso.
+>
+> 🔑 realização de capital · atividade preponderante · compra e venda de imóveis · arrendamento mercantil
+>
+> 💡 Imobiliária perde a imunidade da integralização.
+>
 
 **Art. 5 · Decreto 27.576**
 
@@ -3458,7 +6146,22 @@ II – o valor da propriedade nua corresponde a 30% (trinta por cento) do valor 
 § 3º A base de cálculo do imposto, no caso de aquisição em hasta pública, é o valor da arrematação. (Parágrafo acrescido pelo(a) Decreto 37151 de 04/03/2016)
 
 
-> **Como já foi cobrado (questão inédita):** Para fins de base de cálculo do ITBI, o valor venal dos direitos reais corresponde a 70% do valor venal do imóvel, e o valor da propriedade nua corresponde a 30% desse valor. Eventuais dívidas que onerem o imóvel transmitido não são dedutíveis do valor venal. **Gabarito:** Certo. **Justificativa:** Na base de cálculo do ITBI, direitos reais valem 70% do valor venal e a nua-propriedade 30%, sem dedução de dívidas.
+> **Como já foi cobrado (questão inédita)**
+>
+> Para fins de base de cálculo do ITBI, o valor venal dos direitos reais corresponde a 70% do valor venal do imóvel, e o valor da propriedade nua corresponde a 30% desse valor. Eventuais dívidas que onerem o imóvel transmitido não são dedutíveis do valor venal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5** · Decreto 27.576/2006
+>
+> 📌 Na base de cálculo do ITBI, direitos reais valem ==70%== do valor venal e a nua-propriedade 30%, ==sem== dedução de dívidas.
+>
+> 🔑 direitos reais · 70% · propriedade nua · dívidas
+>
+> ⚠️ Percentuais podem mudar: conferir o vigente.
+>
 
 **Palavras-chave:** direitos reais · itbi · garantia · realização de capital · atividade preponderante · 24 meses · inter vivos · imóveis
 
@@ -3531,9 +6234,35 @@ c) a destinação
 sanitária dada ao ==lixo coletado==, na forma das alíneas anteriores.
 
 
-> **Como já foi cobrado (questão inédita):** A Taxa de Limpeza Pública tem como fato gerador a utilização, efetiva ou potencial, dos serviços de limpeza pública prestados ao contribuinte ou postos à sua disposição. **Gabarito:** Certo. **Justificativa:** O fato gerador da taxa é a utilização efetiva ou potencial de serviços de limpeza pública prestados ou postos à disposição.
+> **Como já foi cobrado (questão inédita)**
+>
+> A Taxa de Limpeza Pública tem como fato gerador a utilização, efetiva ou potencial, dos serviços de limpeza pública prestados ao contribuinte ou postos à sua disposição.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · Lei 6.945/1981
+>
+> 📌 O fato gerador da taxa é a ==utilização== efetiva ou potencial de serviços de limpeza pública prestados ou postos à disposição.
+>
+> 🔑 Taxa de Limpeza Pública · fato gerador · efetiva ou potencial · posto à disposição
+>
 
-> **Como já foi cobrado (questão inédita):** Para fins de cobrança da taxa, a retirada periódica de lixo abrange apenas imóveis de natureza residencial, ficando excluídos os imóveis de destinação comercial ou industrial. **Gabarito:** Errado. **Justificativa:** A retirada periódica de lixo abrange imóveis residenciais, comerciais e industriais, e não apenas residenciais.
+> **Como já foi cobrado (questão inédita)**
+>
+> Para fins de cobrança da taxa, a retirada periódica de lixo abrange apenas imóveis de natureza residencial, ficando excluídos os imóveis de destinação comercial ou industrial.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · Lei 6.945/1981
+>
+> 📌 A retirada periódica de lixo abrange imóveis ==residenciais, comerciais e industriais==, e não ~~apenas residenciais~~.
+>
+> 🔑 retirada periódica de lixo · imóveis · residencial · comercial ou industrial
+>
 
 **Art. 3 · Lei 6.945**
 
@@ -3554,9 +6283,37 @@ salvo se constando de escritura certidão negativa de débitos referentes ao
 tributo.
 
 
-> **Como já foi cobrado (questão inédita):** A taxa de limpeza pública tem periodicidade mensal e, na forma da lei civil, transmite-se aos adquirentes do imóvel, salvo se constar da escritura certidão negativa de débitos referentes ao tributo. **Gabarito:** Errado. **Justificativa:** A taxa de limpeza pública tem periodicidade anual, e não mensal, e acompanha o imóvel nas transmissões.
+> **Como já foi cobrado (questão inédita)**
+>
+> A taxa de limpeza pública tem periodicidade mensal e, na forma da lei civil, transmite-se aos adquirentes do imóvel, salvo se constar da escritura certidão negativa de débitos referentes ao tributo.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · Lei 6.945/1981
+>
+> 📌 A taxa de limpeza pública tem periodicidade ==anual==, e não ~~mensal~~, e acompanha o imóvel nas transmissões.
+>
+> 🔑 taxa de limpeza pública · periodicidade mensal · adquirentes do imóvel · certidão negativa
+>
+> ⚠️ Conferir no decreto e na lei vigentes a periodicidade e a regra de transmissão.
+>
 
-> **Como já foi cobrado (questão inédita):** É contribuinte da taxa o proprietário, o titular do domínio útil ou o possuidor, a qualquer título, do imóvel situado em logradouro ou via em que os serviços de limpeza pública sejam prestados ou postos à sua disposição. **Gabarito:** Certo. **Justificativa:** Contribuinte é o proprietário, titular do domínio útil ou possuidor a qualquer título de imóvel em via com serviço prestado ou à disposição.
+> **Como já foi cobrado (questão inédita)**
+>
+> É contribuinte da taxa o proprietário, o titular do domínio útil ou o possuidor, a qualquer título, do imóvel situado em logradouro ou via em que os serviços de limpeza pública sejam prestados ou postos à sua disposição.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · Lei 6.945/1981
+>
+> 📌 Contribuinte é o ==proprietário==, titular do domínio útil ou possuidor a qualquer título de imóvel em via com serviço prestado ou à disposição.
+>
+> 🔑 contribuinte · domínio útil · possuidor · logradouro
+>
 
 **Art. 4 · Lei 6.945**
 
@@ -3575,7 +6332,22 @@ II, III e IV. (Redação dada pela Lei nº 7.640.de
 1987)
 
 
-> **Como já foi cobrado (questão inédita):** A taxa é calculada em função da área do imóvel, mediante a aplicação de coeficientes ao valor da Unidade Padrão do Distrito Federal, na forma dos anexos da lei. **Gabarito:** Certo. **Justificativa:** A taxa é calculada pela área do imóvel, aplicando coeficientes ao valor da Unidade Padrão do DF, conforme anexos.
+> **Como já foi cobrado (questão inédita)**
+>
+> A taxa é calculada em função da área do imóvel, mediante a aplicação de coeficientes ao valor da Unidade Padrão do Distrito Federal, na forma dos anexos da lei.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · Lei 6.945/1981
+>
+> 📌 A taxa é calculada pela ==área== do imóvel, aplicando coeficientes ao valor da Unidade Padrão do DF, conforme anexos.
+>
+> 🔑 área do imóvel · coeficientes · Unidade Padrão · anexos
+>
+> ⚠️ Valores mudam por norma: conferir o vigente.
+>
 
 **Art. 6 · Lei 6.945**
 
@@ -3600,7 +6372,26 @@ c) de 20% (vinte
 por cento) quando o pagamento se verificar após 60 (sessenta) dias.
 
 
-> **Como já foi cobrado (questão inédita):** O recolhimento da taxa fora do prazo sujeita o contribuinte a multa de 5% se o pagamento ocorrer nos 30 dias subsequentes ao término do prazo, de 10% até 60 dias e de 20% após 60 dias. **Gabarito:** Certo. **Justificativa:** Pagamento em atraso gera multa escalonada de 5%, 10% e 20% conforme o tempo de atraso.
+> **Como já foi cobrado (questão inédita)**
+>
+> O recolhimento da taxa fora do prazo sujeita o contribuinte a multa de 5% se o pagamento ocorrer nos 30 dias subsequentes ao término do prazo, de 10% até 60 dias e de 20% após 60 dias.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6** · Lei 6.945/1981
+>
+> 📌 Pagamento em atraso gera ==multa escalonada== de 5%, 10% e ==20%== conforme o tempo de atraso.
+>
+> 🔑 multa · 5% · 10% · 20%
+>
+> ⚠️ Conferir os percentuais vigentes na norma.
+>
+> 🪤 Trocar a ordem dos percentuais ou dos prazos de 30 e 60 dias.
+>
+> 💡 Quanto mais atraso, maior a multa: 5, 10, 20.
+>
 
 > **Pegadinha provável:** Trocar a ordem dos percentuais ou dos prazos de 30 e 60 dias.
 
@@ -3631,7 +6422,22 @@ de quaisquer normas e exigências relativas à coleta de lixo ou a execução e
 conservação da limpeza das vias e ==logradouros== públicos.
 
 
-> **Como já foi cobrado (questão inédita):** O pagamento da taxa de limpeza pública e das penalidades a ela referentes exclui o pagamento de preços por serviços especiais contratados com o órgão de limpeza pública e das penalidades decorrentes da fiscalização de posturas. **Gabarito:** Errado. **Justificativa:** Pagamento da taxa e das penalidades não exclui preços de serviços especiais nem penalidades de posturas; o item diz que exclui.
+> **Como já foi cobrado (questão inédita)**
+>
+> O pagamento da taxa de limpeza pública e das penalidades a ela referentes exclui o pagamento de preços por serviços especiais contratados com o órgão de limpeza pública e das penalidades decorrentes da fiscalização de posturas.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 7** · Lei 6.945/1981
+>
+> 📌 Pagamento da taxa e das penalidades ==não exclui== preços de serviços especiais nem penalidades de posturas; o item diz que ~~exclui~~.
+>
+> 🔑 taxa de limpeza pública · exclui · serviços especiais · posturas
+>
+> 💡 Taxa paga não afasta preço nem posturas.
+>
 
 **Palavras-chave:** taxa de limpeza pública · fato gerador · efetiva ou potencial · posto à disposição · destinação sanitária · lixo coletado · limpeza de vias · logradouros
 
@@ -3700,9 +6506,39 @@ II - despesas com administração, operações, manutenção, eficientização e
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** O valor do rateio da CIP será pago em 12 parcelas mensais, fixadas em ato do Poder Executivo. **Gabarito:** Certo. **Justificativa:** O rateio da CIP é pago em 12 parcelas mensais fixadas em ato do Poder Executivo.
+> **Como já foi cobrado (questão inédita)**
+>
+> O valor do rateio da CIP será pago em 12 parcelas mensais, fixadas em ato do Poder Executivo.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · LC 673/2002
+>
+> 📌 O rateio da CIP é pago em ==12 parcelas== mensais fixadas em ato do ==Poder Executivo==.
+>
+> 🔑 rateio · 12 parcelas mensais · Poder Executivo · ato
+>
+> ⚠️ Conferir o ato vigente que fixa os valores.
+>
+> 🪤 Achar que as parcelas ou valores são fixados em lei a cada ano.
+>
 
-> **Como já foi cobrado (questão inédita):** A base de cálculo da CIP é o valor do consumo de energia elétrica de cada unidade imobiliária, apurado mensalmente na fatura emitida pela concessionária. **Gabarito:** Errado. **Justificativa:** A base de cálculo da CIP é o rateio do custo do serviço, e não o valor do consumo de energia elétrica.
+> **Como já foi cobrado (questão inédita)**
+>
+> A base de cálculo da CIP é o valor do consumo de energia elétrica de cada unidade imobiliária, apurado mensalmente na fatura emitida pela concessionária.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · LC 673/2002
+>
+> 📌 A base de cálculo da CIP é o ==rateio do custo== do serviço, e não ~~o valor do consumo~~ de energia elétrica.
+>
+> 🔑 base de cálculo · consumo de energia elétrica · fatura · concessionária
+>
 
 > **Pegadinha provável:** Achar que as parcelas ou valores são fixados em lei a cada ano.
 
@@ -3750,18 +6586,74 @@ O Decreto nº 23.499/2002 regulamenta a CIP, instituída por lei complementar di
 **Art. 3º** A contribuição é anual, e para todos os efeitos legais, considera-se ocorrido o ==fato gerador== da CIP em 1º de janeiro de cada ano, observado, quanto ao recolhimento, o disposto no art. 8º deste Decreto.
 
 
-> **Como já foi cobrado (questão inédita):** A CIP é contribuição de periodicidade mensal, considerando-se ocorrido o fato gerador no primeiro dia de cada mês. **Gabarito:** Errado. **Justificativa:** A CIP é anual, com fato gerador em 1º de janeiro, não mensal.
+> **Como já foi cobrado (questão inédita)**
+>
+> A CIP é contribuição de periodicidade mensal, considerando-se ocorrido o fato gerador no primeiro dia de cada mês.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · Decreto 23.499/2002
+>
+> 📌 A CIP é ==anual==, com fato gerador em 1º de janeiro, ~~não mensal~~.
+>
+> 🔑 periodicidade mensal · fato gerador · primeiro dia de cada mês · CIP
+>
 
-> **Como já foi cobrado (questão inédita):** Para todos os efeitos legais, considera-se ocorrido o fato gerador da CIP em 1º de janeiro de cada ano, sendo a contribuição anual, observadas as regras de recolhimento previstas no próprio decreto. **Gabarito:** Certo. **Justificativa:** O fato gerador da CIP ocorre em 1º de janeiro de cada ano, sendo anual a contribuição, com regras de recolhimento no decreto.
+> **Como já foi cobrado (questão inédita)**
+>
+> Para todos os efeitos legais, considera-se ocorrido o fato gerador da CIP em 1º de janeiro de cada ano, sendo a contribuição anual, observadas as regras de recolhimento previstas no próprio decreto.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · Decreto 23.499/2002
+>
+> 📌 O fato gerador da CIP ocorre em ==1º de janeiro== de cada ano, sendo anual a contribuição, com regras de recolhimento no decreto.
+>
+> 🔑 1º de janeiro · fato gerador · anual · recolhimento
+>
+> 💡 Anual, mas paga em parcelas mensais.
+>
 
 **Art. 2 · Decreto 23.499**
 
 **Art. 2º** Consideram-se serviços de iluminação pública, para efeito de cobrança da contribuição de que trata este Regulamento, as atividades de manutenção, expansão, operação, administração, ==eficientização==, mo-dernização e gestão da iluminação pública, realizadas, no âmbito do território do ==Distrito Federal==.
 
 
-> **Como já foi cobrado (questão inédita):** Para efeito de cobrança da CIP, consideram-se serviços de iluminação pública apenas as atividades de manutenção e de operação da rede, ficando excluídas a expansão, a eficientização e a modernização. **Gabarito:** Errado. **Justificativa:** Serviços de iluminação pública incluem expansão, eficientização e modernização, além de manutenção e operação; não apenas manutenção e operação.
+> **Como já foi cobrado (questão inédita)**
+>
+> Para efeito de cobrança da CIP, consideram-se serviços de iluminação pública apenas as atividades de manutenção e de operação da rede, ficando excluídas a expansão, a eficientização e a modernização.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · Decreto 23.499/2002
+>
+> 📌 Serviços de iluminação pública incluem ==expansão, eficientização e modernização==, além de manutenção e operação; não ~~apenas manutenção e operação~~.
+>
+> 🔑 manutenção e de operação · expansão · eficientização · modernização
+>
+> 💡 Conceito amplo: inclui expansão e modernização.
+>
 
-> **Como já foi cobrado (questão inédita):** As atividades de administração, eficientização, modernização e gestão da iluminação pública, realizadas no âmbito do território do Distrito Federal, estão incluídas no conceito de serviços de iluminação pública para fins de cobrança da contribuição. **Gabarito:** Certo. **Justificativa:** Administração, eficientização, modernização e gestão da iluminação pública integram o conceito de serviços para fins de cobrança da contribuição.
+> **Como já foi cobrado (questão inédita)**
+>
+> As atividades de administração, eficientização, modernização e gestão da iluminação pública, realizadas no âmbito do território do Distrito Federal, estão incluídas no conceito de serviços de iluminação pública para fins de cobrança da contribuição.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · Decreto 23.499/2002
+>
+> 📌 Administração, eficientização, modernização e ==gestão== da iluminação pública integram o conceito de serviços para fins de cobrança da contribuição.
+>
+> 🔑 administração · eficientização · gestão · iluminação pública
+>
 
 **Art. 1 · LC 673**
 
@@ -3788,16 +6680,57 @@ II - despesas com administração, operações, manutenção, ==eficientização
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** O valor do rateio da CIP será pago em doze parcelas mensais, fixadas em ato do Poder Executivo. **Gabarito:** Certo. **Justificativa:** O rateio da CIP é pago em doze parcelas mensais fixadas em ato do Poder Executivo.
+> **Como já foi cobrado (questão inédita)**
+>
+> O valor do rateio da CIP será pago em doze parcelas mensais, fixadas em ato do Poder Executivo.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · LC 673/2002
+>
+> 📌 O rateio da CIP é pago em ==doze parcelas mensais== fixadas em ato do Poder Executivo.
+>
+> 🔑 rateio · doze parcelas mensais · Poder Executivo · CIP
+>
 
-> **Como já foi cobrado (questão inédita):** A cobrança da CIP é efetuada por boleto emitido diretamente pela Secretaria de Fazenda do Distrito Federal, sendo vedada a sua inclusão na fatura de energia elétrica da concessionária. **Gabarito:** Errado. **Justificativa:** A CIP é cobrada na fatura de energia elétrica da concessionária, sem vedação a essa inclusão e sem boleto direto da Secretaria.
+> **Como já foi cobrado (questão inédita)**
+>
+> A cobrança da CIP é efetuada por boleto emitido diretamente pela Secretaria de Fazenda do Distrito Federal, sendo vedada a sua inclusão na fatura de energia elétrica da concessionária.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · LC 673/2002
+>
+> 📌 A CIP é cobrada na ==fatura de energia elétrica== da concessionária, ~~sem vedação~~ a essa inclusão e sem boleto direto da Secretaria.
+>
+> 🔑 boleto · Secretaria de Fazenda · fatura de energia elétrica · concessionária
+>
+> 💡 A concessionária recolhe a CIP junto com a conta de luz.
+>
 
 **Art. 1 · Decreto 23.499**
 
 **Art. 1º** A ==Contribuição de Iluminação Pública==  CIP -, prevista no art. 149-A da Constituição da República e instituída pela Lei Complementar n.º 673, de 27 de dezembro de 2002, incidirá sobre a prestação do serviço de iluminação pública, prestado aos contribuintes nas ==vias e logradouros== públicos do ==Distrito Federal==.
 
 
-> **Como já foi cobrado (questão inédita):** A Contribuição de Iluminação Pública, prevista na Constituição da República e instituída por lei complementar distrital, incide sobre a prestação do serviço de iluminação pública prestado aos contribuintes nas vias e logradouros públicos do Distrito Federal. **Gabarito:** Certo. **Justificativa:** A CIP, instituída por lei complementar distrital, incide sobre o serviço de iluminação pública prestado aos contribuintes em vias e logradouros do DF.
+> **Como já foi cobrado (questão inédita)**
+>
+> A Contribuição de Iluminação Pública, prevista na Constituição da República e instituída por lei complementar distrital, incide sobre a prestação do serviço de iluminação pública prestado aos contribuintes nas vias e logradouros públicos do Distrito Federal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · Decreto 23.499/2002
+>
+> 📌 A ==CIP==, instituída por lei complementar distrital, incide sobre o serviço de iluminação pública prestado aos contribuintes em vias e logradouros do DF.
+>
+> 🔑 Contribuição de Iluminação Pública · lei complementar distrital · vias e logradouros · Distrito Federal
+>
 
 **Palavras-chave:** estados estrangeiros · eficientização · fato gerador · isenção · contribuição de iluminação pública · lei complementar distrital · vias e logradouros · distrito federal
 
@@ -3871,9 +6804,39 @@ II - Fixar o prazo não inferior a 30 (trinta) dias para impugnação, pelos int
 § 3º Caberá ao contribuinte o ônus da prova quando impugnar quaisquer dos elementos a que se refere o inciso I dêste artigo.
 
 
-> **Como já foi cobrado (questão inédita):** O prazo fixado para que os interessados impugnem os elementos publicados previamente à cobrança da contribuição de melhoria não pode ser inferior a 60 dias. **Gabarito:** Errado. **Justificativa:** O prazo de impugnação não pode ser inferior a 30 dias, e não 60 dias.
+> **Como já foi cobrado (questão inédita)**
+>
+> O prazo fixado para que os interessados impugnem os elementos publicados previamente à cobrança da contribuição de melhoria não pode ser inferior a 60 dias.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 127** · Decreto-Lei 82/1966
+>
+> 📌 O prazo de impugnação não pode ser inferior a ==30 dias==, e não ~~60 dias~~.
+>
+> 🔑 prazo · impugnem · 60 dias · contribuição de melhoria
+>
+> 💡 30 dias mínimos.
+>
 
-> **Como já foi cobrado (questão inédita):** Quando o contribuinte impugnar qualquer dos elementos publicados previamente à cobrança da contribuição de melhoria, caberá à administração o ônus da prova. **Gabarito:** Errado. **Justificativa:** Ao impugnar os elementos publicados, o ônus da prova cabe ao impugnante, e não à administração.
+> **Como já foi cobrado (questão inédita)**
+>
+> Quando o contribuinte impugnar qualquer dos elementos publicados previamente à cobrança da contribuição de melhoria, caberá à administração o ônus da prova.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 127** · Decreto-Lei 82/1966
+>
+> 📌 Ao impugnar os elementos publicados, o ==ônus da prova== cabe ao ==impugnante==, e não ~~à administração~~.
+>
+> 🔑 impugnar · ônus da prova · administração · contribuinte
+>
+> 💡 Quem impugna, prova.
+>
 
 **Art. 129 · Decreto-lei 82**
 
@@ -3884,9 +6847,39 @@ I - Ordinário, quando referente a obras preferenciais e de iniciativa da própr
 II - Extraordinário, quando referente a obra de menor interêsse geral, solicitada por pelo menos 2/3 (dois têrços) dos ==proprietários== interessados.
 
 
-> **Como já foi cobrado (questão inédita):** No programa extraordinário, a obra de menor interesse geral pode ser solicitada por qualquer proprietário interessado, sendo dispensado percentual mínimo de adesão. **Gabarito:** Errado. **Justificativa:** No programa extraordinário, a obra exige pedido de 2/3 dos proprietários interessados, e não qualquer proprietário sem percentual mínimo.
+> **Como já foi cobrado (questão inédita)**
+>
+> No programa extraordinário, a obra de menor interesse geral pode ser solicitada por qualquer proprietário interessado, sendo dispensado percentual mínimo de adesão.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 129** · Decreto-Lei 82/1966
+>
+> 📌 No programa extraordinário, a obra exige pedido de ==2/3== dos proprietários interessados, e não ~~qualquer proprietário~~ sem percentual mínimo.
+>
+> 🔑 programa extraordinário · menor interesse geral · percentual mínimo · 2/3
+>
+> 💡 Extraordinário: 2/3 pedem.
+>
 
-> **Como já foi cobrado (questão inédita):** As obras que justificam a cobrança da contribuição de melhoria enquadram-se em programa ordinário, quando se trata de obras preferenciais e de iniciativa da própria administração, e em programa extraordinário, quando se trata de obra de menor interesse geral solicitada por pelo menos 2/3 dos proprietários interessados. **Gabarito:** Certo. **Justificativa:** Programa ordinário: obras preferenciais por iniciativa da administração. Programa extraordinário: obra de menor interesse geral pedida por 2/3 dos proprietários.
+> **Como já foi cobrado (questão inédita)**
+>
+> As obras que justificam a cobrança da contribuição de melhoria enquadram-se em programa ordinário, quando se trata de obras preferenciais e de iniciativa da própria administração, e em programa extraordinário, quando se trata de obra de menor interesse geral solicitada por pelo menos 2/3 dos proprietários interessados.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 129** · Decreto-Lei 82/1966
+>
+> 📌 Programa ==ordinário==: obras preferenciais por iniciativa da administração. Programa ==extraordinário==: obra de menor interesse geral pedida por 2/3 dos proprietários.
+>
+> 🔑 programa ordinário · programa extraordinário · 2/3 · menor interesse geral
+>
+> 🪤 Inverter os conceitos de programa ordinário e extraordinário.
+>
 
 > **Pegadinha provável:** Inverter os conceitos de programa ordinário e extraordinário.
 
@@ -3915,7 +6908,24 @@ VIII - Serviços gerais de urbanização e ajardinamento;
 IX - Quaisquer outras ==obras públicas== de que decorra valorização imobialiária.
 
 
-> **Como já foi cobrado (questão inédita):** A contribuição de melhoria será arrecadada dos proprietários de imóveis beneficiados por obras públicas, tendo como limite total a despesa realizada. **Gabarito:** Certo. **Justificativa:** A contribuição de melhoria é cobrada dos proprietários de imóveis beneficiados por obra pública, tendo como limite total a despesa realizada.
+> **Como já foi cobrado (questão inédita)**
+>
+> A contribuição de melhoria será arrecadada dos proprietários de imóveis beneficiados por obras públicas, tendo como limite total a despesa realizada.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 126** · Decreto-Lei 82/1966
+>
+> 📌 A contribuição de melhoria é cobrada dos ==proprietários== de imóveis beneficiados por obra pública, tendo como limite total a ==despesa realizada==.
+>
+> 🔑 contribuição de melhoria · proprietários · obras públicas · despesa realizada
+>
+> 🪤 Esquecer que o limite total é o custo da obra, além do limite individual da valorização.
+>
+> 💡 Teto: custo da obra.
+>
 
 > **Pegadinha provável:** Esquecer que o limite total é o custo da obra, além do limite individual da valorização.
 
@@ -3924,7 +6934,22 @@ IX - Quaisquer outras ==obras públicas== de que decorra valorização imobiali�
 **Art. 128.** Responde pelo pagamento da ==contribuição de melhoria== o proprietário do imóvel ao tempo do respectivo lançamento, transmitindo-se a responsabilidade aos adquirentes ou sucessores, a qualquer título.
 
 
-> **Como já foi cobrado (questão inédita):** Responde pelo pagamento da contribuição de melhoria o proprietário do imóvel ao tempo do lançamento, e a responsabilidade se transmite aos adquirentes ou sucessores, a qualquer título. **Gabarito:** Certo. **Justificativa:** Responde o proprietário ao tempo do lançamento, e a responsabilidade se transmite aos adquirentes ou sucessores a qualquer título.
+> **Como já foi cobrado (questão inédita)**
+>
+> Responde pelo pagamento da contribuição de melhoria o proprietário do imóvel ao tempo do lançamento, e a responsabilidade se transmite aos adquirentes ou sucessores, a qualquer título.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 128** · Decreto-Lei 82/1966
+>
+> 📌 Responde o ==proprietário ao tempo do lançamento==, e a responsabilidade se transmite aos adquirentes ou ==sucessores== a qualquer título.
+>
+> 🔑 proprietário · tempo do lançamento · adquirentes · sucessores
+>
+> 🪤 Imaginar que a venda do imóvel extingue a responsabilidade.
+>
 
 > **Pegadinha provável:** Imaginar que a venda do imóvel extingue a responsabilidade.
 
@@ -3933,7 +6958,22 @@ IX - Quaisquer outras ==obras públicas== de que decorra valorização imobiali�
 **Art. 130.** No custo das obras não serão computadas as despesas de estudo e administração, desapropriação e operações de financiamento, inclusive juros.
 
 
-> **Como já foi cobrado (questão inédita):** No custo das obras sujeitas à contribuição de melhoria computam-se as despesas de estudo e administração, desapropriação e operações de financiamento, inclusive juros. **Gabarito:** Errado. **Justificativa:** No custo das obras não são computadas as despesas de estudo e administração, desapropriação e operações de financiamento, inclusive juros.
+> **Como já foi cobrado (questão inédita)**
+>
+> No custo das obras sujeitas à contribuição de melhoria computam-se as despesas de estudo e administração, desapropriação e operações de financiamento, inclusive juros.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 130** · Decreto-Lei 82/1966
+>
+> 📌 No custo das obras ==não== são computadas as despesas de ==estudo e administração, desapropriação e operações de financiamento==, inclusive juros.
+>
+> 🔑 custo das obras · estudo e administração · desapropriação · financiamento
+>
+> ⚠️ O item inverte a regra: a norma manda não computar essas despesas no custo.
+>
 
 **Palavras-chave:** contribuição de melhoria · zona beneficiada · programa extraordinário · menor interesse geral · proprietários · obras públicas · despesa realizada · memorial descritivo
 
@@ -3999,9 +7039,43 @@ A LC 833/2011 permite parcelar créditos do DF, de natureza tributária e não t
 Parágrafo único. Poderão ser incluídos no parcelamento os ==créditos== tributários oriundos de ==ação fiscal==, exceto nos casos de ocorrência de ==sonegação, fraude ou conluio==.
 
 
-> **Como já foi cobrado (questão inédita):** Os créditos tributários oriundos de ação fiscal podem ser incluídos no parcelamento, inclusive quando houver sonegação, fraude ou conluio, desde que haja pagamento da parcela inicial mínima. **Gabarito:** Errado. **Justificativa:** Crédito de ação fiscal com sonegação, fraude ou conluio pode ser incluído no parcelamento, mesmo com parcela inicial.
+> **Como já foi cobrado (questão inédita)**
+>
+> Os créditos tributários oriundos de ação fiscal podem ser incluídos no parcelamento, inclusive quando houver sonegação, fraude ou conluio, desde que haja pagamento da parcela inicial mínima.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · LC 833/2011
+>
+> 📌 Crédito de ação fiscal com ==sonegação==, fraude ou conluio ~~pode ser incluído~~ no parcelamento, mesmo com parcela inicial.
+>
+> 🔑 ação fiscal · sonegação, fraude ou conluio · parcela inicial mínima
+>
+> ⚠️ Conferir a redação vigente da lei sobre as vedações ao parcelamento.
+>
+> 💡 Fraude, sonegação e conluio: porta fechada.
+>
 
-> **Como já foi cobrado (questão inédita):** A concessão do parcelamento ao empresário em recuperação judicial não implica a liberação dos bens e direitos do devedor ou de seus responsáveis que tenham sido constituídos em garantia dos respectivos débitos. **Gabarito:** Certo. **Justificativa:** A concessão do parcelamento não libera os bens e direitos dados em garantia dos débitos, nem os do devedor nem os dos responsáveis.
+> **Como já foi cobrado (questão inédita)**
+>
+> A concessão do parcelamento ao empresário em recuperação judicial não implica a liberação dos bens e direitos do devedor ou de seus responsáveis que tenham sido constituídos em garantia dos respectivos débitos.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1-A** · LC 833/2011
+>
+> 📌 A concessão do parcelamento ==não libera== os bens e direitos dados em garantia dos débitos, nem os do devedor nem os dos responsáveis.
+>
+> 🔑 recuperação judicial · liberação dos bens e direitos · garantia
+>
+> 🪤 Supor que o parcelamento libera as garantias automaticamente.
+>
+> 💡 Parcelou, mas a garantia fica.
+>
 
 > **Pegadinha provável:** Supor que o parcelamento libera as garantias automaticamente.
 
@@ -4020,9 +7094,41 @@ Parágrafo único. Poderão ser incluídos no parcelamento os ==créditos== trib
 § 6º A multa de mora prevista no § 5º será de 5% (cinco por cento), quando efetuado o pagamento até trinta dias após a data do respectivo vencimento.
 
 
-> **Como já foi cobrado (questão inédita):** A parcela não paga até o dia do vencimento sofre multa de 10%, que será reduzida para 5% se o pagamento ocorrer até sessenta dias após o vencimento. **Gabarito:** Errado. **Justificativa:** Parcela não paga no vencimento sofre multa de mora, reduzida se paga em prazo curto, de trinta dias, e não sessenta dias.
+> **Como já foi cobrado (questão inédita)**
+>
+> A parcela não paga até o dia do vencimento sofre multa de 10%, que será reduzida para 5% se o pagamento ocorrer até sessenta dias após o vencimento.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6** · LC 833/2011
+>
+> 📌 Parcela não paga no vencimento sofre multa de mora, reduzida se paga em prazo curto, de ==trinta dias==, e ~~não sessenta~~ dias.
+>
+> 🔑 parcela não paga · multa de 10% · 5% · sessenta dias
+>
+> ⚠️ Conferir prazo e percentuais na lei vigente.
+>
 
-> **Como já foi cobrado (questão inédita):** O valor de cada parcela não poderá ser inferior a R$ 100,00, mas, no caso dos tributos diretos devidos por pessoa física, pode ser reduzido para R$ 30,00. **Gabarito:** Certo. **Justificativa:** A parcela mínima é de R$ 100,00, podendo cair para R$ 30,00 nos tributos diretos devidos por pessoa física.
+> **Como já foi cobrado (questão inédita)**
+>
+> O valor de cada parcela não poderá ser inferior a R$ 100,00, mas, no caso dos tributos diretos devidos por pessoa física, pode ser reduzido para R$ 30,00.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6** · LC 833/2011
+>
+> 📌 A parcela mínima é de ==R$ 100,00==, podendo cair para ==R$ 30,00== nos tributos diretos devidos por pessoa física.
+>
+> 🔑 R$ 100,00 · R$ 30,00 · tributos diretos · pessoa física
+>
+> ⚠️ Valores mudam por norma; conferir o vigente.
+>
+> 🪤 Aplicar o piso reduzido a pessoa jurídica ou a tributo indireto.
+>
 
 > **Pegadinha provável:** Aplicar o piso reduzido a pessoa jurídica ou a tributo indireto.
 
@@ -4035,7 +7141,24 @@ Parágrafo único. Poderão ser incluídos no parcelamento os ==créditos== trib
 § 2º A consolidação do crédito não exclui a possibilidade de posterior verificação de sua exatidão e a cobrança ou devolução de eventuais diferenças.
 
 
-> **Como já foi cobrado (questão inédita):** A concessão do parcelamento fica condicionada ao pagamento de, no mínimo, 10% do valor total do crédito consolidado, percentual que se mantém também nos reparcelamentos. **Gabarito:** Errado. **Justificativa:** A concessão do parcelamento exige pagamento inicial mínimo do crédito consolidado, e o percentual não se mantém nos reparcelamentos, que têm percentuais próprios.
+> **Como já foi cobrado (questão inédita)**
+>
+> A concessão do parcelamento fica condicionada ao pagamento de, no mínimo, 10% do valor total do crédito consolidado, percentual que se mantém também nos reparcelamentos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · LC 833/2011
+>
+> 📌 A concessão do parcelamento exige pagamento inicial mínimo do crédito consolidado, e o percentual ~~não se mantém~~ nos ==reparcelamentos==, que têm percentuais próprios.
+>
+> 🔑 10% do valor total · crédito consolidado · reparcelamentos
+>
+> ⚠️ Conferir os percentuais vigentes.
+>
+> 💡 Reparcelou, subiu a entrada.
+>
 
 **Art. 7 · LC 833**
 
@@ -4044,7 +7167,22 @@ Parágrafo único. Poderão ser incluídos no parcelamento os ==créditos== trib
 Parágrafo único. O saldo devedor remanescente será objeto de prosseguimento de cobrança judicial, de ajuizamento ou de inscrição em ==dívida ativa==, conforme o caso.
 
 
-> **Como já foi cobrado (questão inédita):** A falta de pagamento de três parcelas, consecutivas ou não, ou de qualquer parcela por mais de noventa dias, acarreta o cancelamento do parcelamento, e o saldo devedor remanescente será objeto de prosseguimento de cobrança judicial, de ajuizamento ou de inscrição em dívida ativa, conforme o caso. **Gabarito:** Certo. **Justificativa:** Três parcelas, consecutivas ou não, ou qualquer parcela com mais de noventa dias de atraso cancelam o parcelamento, e o saldo segue para cobrança ou inscrição em dívida ativa.
+> **Como já foi cobrado (questão inédita)**
+>
+> A falta de pagamento de três parcelas, consecutivas ou não, ou de qualquer parcela por mais de noventa dias, acarreta o cancelamento do parcelamento, e o saldo devedor remanescente será objeto de prosseguimento de cobrança judicial, de ajuizamento ou de inscrição em dívida ativa, conforme o caso.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 7** · LC 833/2011
+>
+> 📌 Três parcelas, ==consecutivas ou não==, ou qualquer parcela com mais de noventa dias de atraso cancelam o parcelamento, e o saldo segue para cobrança ou inscrição em dívida ativa.
+>
+> 🔑 três parcelas · noventa dias · cancelamento do parcelamento · dívida ativa
+>
+> 🪤 Pensar que só parcelas consecutivas geram o cancelamento.
+>
 
 > **Pegadinha provável:** Pensar que só parcelas consecutivas geram o cancelamento.
 
@@ -4059,7 +7197,24 @@ II – quando se tratar de segundo reparcelamento, o pagamento a que se refere o
 Parágrafo único. O saldo devedor remanescente poderá ser objeto de reparcelamento por período nunca superior ao previsto no caput do art. 1º, deste deduzidos os meses correspondentes ao número de prestações efetivamente pagas nos parcelamentos anteriores.
 
 
-> **Como já foi cobrado (questão inédita):** Ao crédito objeto de parcelamento cancelado é facultada a concessão de até dois reparcelamentos, exigindo-se pagamento inicial mínimo de 10% no primeiro e de 25% no segundo. **Gabarito:** Certo. **Justificativa:** Parcelamento cancelado admite até dois reparcelamentos, com entrada mínima de 10% no primeiro e 25% no segundo.
+> **Como já foi cobrado (questão inédita)**
+>
+> Ao crédito objeto de parcelamento cancelado é facultada a concessão de até dois reparcelamentos, exigindo-se pagamento inicial mínimo de 10% no primeiro e de 25% no segundo.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8** · LC 833/2011
+>
+> 📌 Parcelamento cancelado admite até ==dois reparcelamentos==, com entrada mínima de 10% no primeiro e ==25%== no segundo.
+>
+> 🔑 dois reparcelamentos · 10% · 25% · parcelamento cancelado
+>
+> ⚠️ Conferir os percentuais vigentes.
+>
+> 🪤 Trocar a ordem dos percentuais entre o primeiro e o segundo reparcelamento.
+>
 
 > **Pegadinha provável:** Trocar a ordem dos percentuais entre o primeiro e o segundo reparcelamento.
 
@@ -4127,9 +7282,39 @@ Art. 1° Os valores expressos em moeda corrente nacional na legislação do Dist
 § 5° Excepcionalmente, no dia 1° do mês de janeiro de 2002, a atualização de valores prevista neste artigo deverá ser calculada considerando a variação acumulada do ==INPC== no período que compreende o mês de setembro de 2000 até o mês de ==novembro== de 2001.
 
 
-> **Como já foi cobrado (questão inédita):** A atualização anual dos valores previstos na legislação distrital considera a variação acumulada do INPC nos doze meses contados até o mês de novembro, inclusive, do ano anterior. **Gabarito:** Certo. **Justificativa:** A atualização anual usa a variação acumulada do INPC nos doze meses até novembro, inclusive, do ano anterior.
+> **Como já foi cobrado (questão inédita)**
+>
+> A atualização anual dos valores previstos na legislação distrital considera a variação acumulada do INPC nos doze meses contados até o mês de novembro, inclusive, do ano anterior.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · LC 435/2001
+>
+> 📌 A atualização anual usa a variação acumulada do ==INPC== nos doze meses até ==novembro==, inclusive, do ano anterior.
+>
+> 🔑 INPC · doze meses · novembro · ano anterior
+>
+> 🪤 Contar até dezembro em vez de novembro.
+>
 
-> **Como já foi cobrado (questão inédita):** Na ausência do INPC, a atualização dos valores fica suspensa até que o índice volte a ser calculado, não podendo o Secretário de Fazenda e Planejamento substituí-lo por outro índice. **Gabarito:** Errado. **Justificativa:** Sem o INPC, o Secretário de Fazenda e Planejamento pode substituí-lo por outro índice, e a atualização não fica suspensa.
+> **Como já foi cobrado (questão inédita)**
+>
+> Na ausência do INPC, a atualização dos valores fica suspensa até que o índice volte a ser calculado, não podendo o Secretário de Fazenda e Planejamento substituí-lo por outro índice.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · LC 435/2001
+>
+> 📌 Sem o INPC, o Secretário de Fazenda e Planejamento ==pode substituí-lo== por outro índice, e a atualização ~~não fica suspensa~~.
+>
+> 🔑 ausência do INPC · suspensa · Secretário de Fazenda e Planejamento · outro índice
+>
+> 💡 Faltou o INPC: o Secretário indica outro.
+>
 
 > **Pegadinha provável:** Contar até dezembro em vez de novembro.
 
@@ -4146,9 +7331,41 @@ Art. 1° Os valores expressos em moeda corrente nacional na legislação do Dist
 § 4º Na hipótese de restituição de tributos em moeda corrente ou mediante compensação, nas modalidades de estorno contábil ou compensação financeira, aplicam-se juros equivalentes à ==taxa SELIC==, acumulada mensalmente, a partir do primeiro dia do mês subsequente ao do recolhimento indevido ou a maior, e juros de 1% no mês em que ocorra a restituição ou a compensação. (Parágrafo alterado(a) pelo(a) Lei Complementar 943 de 16/04/2018)
 
 
-> **Como já foi cobrado (questão inédita):** Quando o prazo de 30 dias para pagamento com multa de mora reduzida termina em dia não útil, a multa de 5% é aplicada somente até o último dia útil anterior ao término do prazo. **Gabarito:** Errado. **Justificativa:** Se o prazo de 30 dias termina em dia não útil, a multa de 5% vale até o primeiro dia útil seguinte, não o anterior.
+> **Como já foi cobrado (questão inédita)**
+>
+> Quando o prazo de 30 dias para pagamento com multa de mora reduzida termina em dia não útil, a multa de 5% é aplicada somente até o último dia útil anterior ao término do prazo.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · LC 435/2001
+>
+> 📌 Se o prazo de 30 dias termina em dia não útil, a multa de 5% vale até o ==primeiro dia útil seguinte==, ~~não o anterior~~.
+>
+> 🔑 30 dias · dia não útil · multa de 5% · último dia útil anterior
+>
+> 💡 Prorroga para frente, nunca para trás.
+>
 
-> **Como já foi cobrado (questão inédita):** Sobre os tributos de competência do Distrito Federal vencidos incide multa de mora de 10%, reduzida para 5% quando o pagamento for efetuado até 30 dias corridos após a data do respectivo vencimento. **Gabarito:** Certo. **Justificativa:** Tributo distrital vencido sofre multa de mora de 10%, reduzida para 5% se pago até 30 dias corridos após o vencimento.
+> **Como já foi cobrado (questão inédita)**
+>
+> Sobre os tributos de competência do Distrito Federal vencidos incide multa de mora de 10%, reduzida para 5% quando o pagamento for efetuado até 30 dias corridos após a data do respectivo vencimento.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · LC 435/2001
+>
+> 📌 Tributo distrital vencido sofre multa de mora de ==10%==, reduzida para ==5%== se pago até 30 dias corridos após o vencimento.
+>
+> 🔑 multa de mora de 10% · 5% · 30 dias corridos
+>
+> ⚠️ Conferir percentuais e prazo na lei vigente.
+>
+> 🪤 Contar o prazo de 30 dias em dias úteis.
+>
 
 > **Pegadinha provável:** Contar o prazo de 30 dias em dias úteis.
 
@@ -4157,7 +7374,20 @@ Art. 1° Os valores expressos em moeda corrente nacional na legislação do Dist
 **Art. 3º** Aplicam-se aos créditos vencidos de natureza não tributária do Distrito Federal as regras de multa moratória e juros moratórios previstas no art. 2º, caput e § 2º. (Artigo alterado(a) pelo(a) Lei Complementar 943 de 16/04/2018)
 
 
-> **Como já foi cobrado (questão inédita):** Aos créditos vencidos de natureza não tributária do Distrito Federal não se aplicam as regras de multa moratória e de juros moratórios previstas para os tributos distritais, devendo ser fixadas em cada contrato ou ato administrativo. **Gabarito:** Errado. **Justificativa:** Aos créditos vencidos de natureza não tributária aplicam-se as mesmas regras de multa e juros de mora dos tributos distritais, não valendo fixação contratual.
+> **Como já foi cobrado (questão inédita)**
+>
+> Aos créditos vencidos de natureza não tributária do Distrito Federal não se aplicam as regras de multa moratória e de juros moratórios previstas para os tributos distritais, devendo ser fixadas em cada contrato ou ato administrativo.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · LC 435/2001
+>
+> 📌 Aos créditos vencidos de natureza ==não tributária== aplicam-se as mesmas regras de multa e juros de mora dos tributos distritais, ~~não valendo fixação contratual~~.
+>
+> 🔑 natureza não tributária · multa moratória · juros moratórios · contrato ou ato administrativo
+>
 
 **Palavras-chave:** inpc · secretário de fazenda e planejamento · taxa selic · ibge · 1° de janeiro · atualizados anualmente · doze meses · novembro
 
@@ -4241,9 +7471,61 @@ representantes presentes.
 nela adotada será publicada no ==Diário Oficial da União==.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** A respeito dos convênios formalizados no âmbito do Conselho Nacional de Política Fazendária (CONFAZ) e da concessão de benefícios fiscais de ICMS, assinale a opção correta à luz da jurisprudência do STF. - A) A antecipação do ICMS com substituição tributária prescinde de lei estadual em sentido estrito, podendo ser veiculada por meio de convênio, desde que esteja de acordo com a lei complementar federal. - B) Para a revogação dos benefícios de ICMS no âmbito do CONFAZ, não se exige unanimidade de votos dos estados representados. - C) A formalização de convênio no âmbito do CONFAZ é impositiva para os estados aderentes e constitui condição suficiente para que benefício fiscal de ICMS passe a valer no âmbito desses entes federados. - D) Enquanto não editada lei complementar federal que estabeleça normas gerais do ICMS, é possível a atuação supletiva dos estados por meio de convênio no âmbi **Gabarito:** B. **Justificativa:** Revogação de benefício de ICMS no CONFAZ não exige unanimidade, bastando maioria qualificada, e não unanimidade como na concessão.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> A respeito dos convênios formalizados no âmbito do Conselho Nacional de Política Fazendária (CONFAZ) e da concessão de benefícios fiscais de ICMS, assinale a opção correta à luz da jurisprudência do STF.
+>
+> - A) A antecipação do ICMS com substituição tributária prescinde de lei estadual em sentido estrito, podendo ser veiculada por meio de convênio, desde que esteja de acordo com a lei complementar federal.
+>
+> - B) Para a revogação dos benefícios de ICMS no âmbito do CONFAZ, não se exige unanimidade de votos dos estados representados.
+>
+> - C) A formalização de convênio no âmbito do CONFAZ é impositiva para os estados aderentes e constitui condição suficiente para que benefício fiscal de ICMS passe a valer no âmbito desses entes federados.
+>
+> - D) Enquanto não editada lei complementar federal que estabeleça normas gerais do ICMS, é possível a atuação supletiva dos estados por meio de convênio no âmbito do CONFAZ.
+>
+> - E) Previsão legal que exija unanimidade entre os entes federados representados no CONFAZ para a celebração de convênio concessivo de benefício fiscal conflita com os princípios federativo e democrático.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** ▸ **§ 2º** · LC 24/1975
+>
+> 📌 Revogação de benefício de ICMS no CONFAZ ==não exige unanimidade==, bastando maioria qualificada, e não ~~unanimidade~~ como na concessão.
+>
+> 🔑 revogação · unanimidade · CONFAZ · benefícios de ICMS
+>
+> 🪤 Unanimidade vale para conceder o benefício; para revogar basta maioria qualificada.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a antecipação com substituição tributária exige lei estadual em sentido estrito, e convênio não a substitui.
+>
+> - Letra C: Errada; o convênio não basta, pois depende de internalização pelo estado para valer.
+>
+> - Letra D: Errada; a lei complementar federal de normas gerais do ICMS já existe, afastando atuação supletiva por convênio.
+>
+> - Letra E: Errada; a exigência de unanimidade para concessão consta da lei complementar e não foi tida por conflitante com os princípios federativo e democrático.
+>
+> 💡 Conceder: unânime. Revogar: quatro quintos.
+>
 
-> **Como já foi cobrado (questão inédita):** A concessão de benefícios fiscais por convênio do ICMS depende de aprovação de quatro quintos dos representantes dos Estados presentes à reunião, exigindo-se decisão unânime apenas para a revogação total ou parcial. **Gabarito:** Errado. **Justificativa:** Benefício fiscal exige decisão unânime dos Estados presentes e a revogação exige quatro quintos; os quóruns estão invertidos no item.
+> **Como já foi cobrado (questão inédita)**
+>
+> A concessão de benefícios fiscais por convênio do ICMS depende de aprovação de quatro quintos dos representantes dos Estados presentes à reunião, exigindo-se decisão unânime apenas para a revogação total ou parcial.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** ▸ **§ 2º** · LC 24/1975
+>
+> 📌 Benefício fiscal exige decisão ==unânime== dos Estados presentes e a revogação exige ==quatro quintos==; ~~os quóruns estão invertidos~~ no item.
+>
+> 🔑 quatro quintos · decisão unânime · revogação total ou parcial
+>
+> 💡 Conceder: todos; revogar: 4/5.
+>
 
 > **Pegadinha provável:** Unanimidade vale para conceder o benefício; para revogar basta maioria qualificada.
 
@@ -4284,9 +7566,59 @@ que se refere o art. 2º, § 2º, desta Lei, pelo Poder Executivo de, no mínimo
 quintos das Unidades da Federação.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Acerca da internalização dos convênios do Conselho Nacional de Política Fazendária (CONFAZ) na ordem jurídica dos estados, à luz do entendimento do STF, é correto afirmar que os convênios firmados no âmbito do CONFAZ que autorizem os estados a isentarem do ICMS determinadas operações passam a ter força normativa - A) imediata, a partir da competente comunicação do seu teor à assembleia legislativa. - B) somente depois de expressamente ratificados pelo ente estadual, por meio de lei ordinária aprovada por 3/5 dos membros da casa legislativa, mesmo que já exista previsão legal no ordenamento jurídico estadual nesse sentido, a fim de ser respeitado o princípio da separação dos Poderes. - C) somente depois de expressamente ratificados pelo ente estadual, por meio de decreto legislativo, não cabendo ratificação tácita. - D) somente depois de expressamente ratificados pelo ente estadual, por m **Gabarito:** E. **Justificativa:** Convênio CONFAZ que autoriza isenção de ICMS só vale após ratificação por decreto legislativo, admitida a tácita se houver previsão legal estadual, e não vigência imediata.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Acerca da internalização dos convênios do Conselho Nacional de Política Fazendária (CONFAZ) na ordem jurídica dos estados, à luz do entendimento do STF, é correto afirmar que os convênios firmados no âmbito do CONFAZ que autorizem os estados a isentarem do ICMS determinadas operações passam a ter força normativa
+>
+> - A) imediata, a partir da competente comunicação do seu teor à assembleia legislativa.
+>
+> - B) somente depois de expressamente ratificados pelo ente estadual, por meio de lei ordinária aprovada por 3/5 dos membros da casa legislativa, mesmo que já exista previsão legal no ordenamento jurídico estadual nesse sentido, a fim de ser respeitado o princípio da separação dos Poderes.
+>
+> - C) somente depois de expressamente ratificados pelo ente estadual, por meio de decreto legislativo, não cabendo ratificação tácita.
+>
+> - D) somente depois de expressamente ratificados pelo ente estadual, por meio de lei complementar aprovada pela maioria absoluta dos membros da casa legislativa, podendo haver ratificação tácita, caso a assembleia legislativa não ratifique o convênio no prazo legal, a fim de se preservar o equilíbrio fiscal entre os entes signatários.
+>
+> - E) somente depois de expressamente ratificados pelo ente estadual, por meio de decreto legislativo, podendo haver ratificação tácita, caso exista previsão legal no ordenamento jurídico estadual nesse sentido, restando à administração pública aplicá-la por força do princípio da legalidade.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · LC 24/1975
+>
+> 📌 Convênio CONFAZ que autoriza isenção de ICMS só vale após ratificação por ==decreto legislativo==, admitida a tácita se houver previsão legal estadual, e não ~~vigência imediata~~.
+>
+> 🔑 convênios · CONFAZ · decreto legislativo · ratificação tácita
+>
+> 🪤 Comunicar o convênio à assembleia ou exigir lei com quórum especial parece seguro, mas o STF trata de decreto legislativo.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; mera comunicação à assembleia não dá força normativa ao convênio, que exige ratificação.
+>
+> - Letra B: Errada; a ratificação não exige lei ordinária por três quintos, e o STF admite decreto legislativo.
+>
+> - Letra C: Errada; o STF admite ratificação tácita quando há previsão legal estadual.
+>
+> - Letra D: Errada; a ratificação não se faz por lei complementar de maioria absoluta nem decorre do mero decurso do prazo.
+>
 
-> **Como já foi cobrado (questão inédita):** Considera-se rejeitado o convênio que não for expressa ou tacitamente ratificado pelo Poder Executivo de pelo menos a maioria das Unidades da Federação, inclusive nos casos de revogação de benefícios. **Gabarito:** Errado. **Justificativa:** Convênio não ratificado por todas as Unidades da Federação é rejeitado, e na revogação exigem-se pelo menos quatro quintos, não a maioria.
+> **Como já foi cobrado (questão inédita)**
+>
+> Considera-se rejeitado o convênio que não for expressa ou tacitamente ratificado pelo Poder Executivo de pelo menos a maioria das Unidades da Federação, inclusive nos casos de revogação de benefícios.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4º** · LC 24/1975
+>
+> 📌 Convênio não ratificado por ==todas== as Unidades da Federação é rejeitado, e na revogação exigem-se pelo menos quatro quintos, ~~não a maioria~~.
+>
+> 🔑 rejeitado · ratificado · maioria das Unidades da Federação · revogação de benefícios
+>
+> ⚠️ Conferir se a LC 160/2017 alterou o quórum de ratificação.
+>
 
 > **Pegadinha provável:** Comunicar o convênio à assembleia ou exigir lei com quórum especial parece seguro, mas o STF trata de decreto legislativo.
 
@@ -4337,7 +7669,22 @@ V - às
 prorrogações e às extensões das isenções vigentes nesta data.
 
 
-> **Como já foi cobrado (questão inédita):** As isenções do imposto sobre operações relativas à circulação de mercadorias serão concedidas ou revogadas nos termos de convênios celebrados e ratificados pelos Estados e pelo Distrito Federal. Essa regra também se aplica à redução da base de cálculo e à concessão de créditos presumidos. **Gabarito:** Certo. **Justificativa:** A concessão e a revogação de isenções do imposto sobre circulação de mercadorias dependem de convênios, o que vale também para redução de base de cálculo e crédito presumido.
+> **Como já foi cobrado (questão inédita)**
+>
+> As isenções do imposto sobre operações relativas à circulação de mercadorias serão concedidas ou revogadas nos termos de convênios celebrados e ratificados pelos Estados e pelo Distrito Federal. Essa regra também se aplica à redução da base de cálculo e à concessão de créditos presumidos.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1º** · LC 24/1975
+>
+> 📌 A concessão e a revogação de ==isenções== do imposto sobre circulação de mercadorias dependem de convênios, o que vale também para redução de base de cálculo e ==crédito presumido==.
+>
+> 🔑 isenções · convênios · redução da base de cálculo · créditos presumidos
+>
+> 🪤 Achar que a regra vale só para isenção e não para outros benefícios.
+>
 
 > **Pegadinha provável:** Achar que a regra vale só para isenção e não para outros benefícios.
 
@@ -4356,7 +7703,22 @@ nº 214, de 2025)
 Produção de efeitos
 
 
-> **Como já foi cobrado (questão inédita):** Salvo disposição em contrário, os convênios entram em vigor no trigésimo dia após a publicação relativa à ratificação ou à rejeição no Diário Oficial da União, e os convênios ratificados obrigam inclusive as Unidades da Federação que, regularmente convocadas, não se tenham feito representar na reunião. **Gabarito:** Certo. **Justificativa:** Convênios entram em vigor, salvo disposição em contrário, no trigésimo dia após a publicação da ratificação ou rejeição, e ratificados obrigam também quem, convocado, não compareceu.
+> **Como já foi cobrado (questão inédita)**
+>
+> Salvo disposição em contrário, os convênios entram em vigor no trigésimo dia após a publicação relativa à ratificação ou à rejeição no Diário Oficial da União, e os convênios ratificados obrigam inclusive as Unidades da Federação que, regularmente convocadas, não se tenham feito representar na reunião.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 7** · LC 24/1975
+>
+> 📌 Convênios entram em vigor, salvo disposição em contrário, no ==trigésimo dia== após a publicação da ratificação ou rejeição, e ratificados ==obrigam== também quem, convocado, não compareceu.
+>
+> 🔑 trigésimo dia · ratificação · convocadas · Diário Oficial da União
+>
+> 💡 Ratificado obriga até o ausente.
+>
 
 **Art. 8 · LC 24**
 
@@ -4397,15 +7759,24 @@ IX do art. 21 da
 Constituição federal.
 
 
-> **Como já foi cobrado (questão inédita):** A inobservância das regras da lei complementar sobre convênios do ICMS acarreta, alternativamente, a nulidade do ato ou a exigibilidade do imposto não pago ou devolvido, a critério da autoridade fiscal. **Gabarito:** Errado. **Justificativa:** Descumprir as regras sobre convênios gera cumulativamente nulidade do ato e exigibilidade do imposto, e não alternativamente, nem a critério da autoridade fiscal.
+> **Como já foi cobrado (questão inédita)**
+>
+> A inobservância das regras da lei complementar sobre convênios do ICMS acarreta, alternativamente, a nulidade do ato ou a exigibilidade do imposto não pago ou devolvido, a critério da autoridade fiscal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8** · LC 24/1975
+>
+> 📌 Descumprir as regras sobre convênios gera ==cumulativamente== nulidade do ato e exigibilidade do imposto, e não ~~alternativamente~~, nem ~~a critério da autoridade fiscal~~.
+>
+> 🔑 inobservância · nulidade do ato · exigibilidade · alternativamente
+>
+> 💡 Sanções somam-se, não se escolhem.
+>
 
 **Palavras-chave:** convênios · confaz · ratificação tácita · decisão unânime · revogação total ou parcial · quatro quintos · maioria das unidades da federação · diário oficial da união
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2024 | 2 |
 
 **O que a banca cobra**
 
@@ -4521,9 +7892,37 @@ autorizada a concedê-los e a prorrogá-los, nos termos do ato vigente na data d
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** As unidades federadas poderão aderir a benefícios fiscais de ICMS concedidos ou prorrogados por outra unidade federada de qualquer região do País, enquanto vigentes. **Gabarito:** Errado. **Justificativa:** A adesão a benefícios de outra unidade federada só vale para a mesma região, e não de qualquer região do País.
+> **Como já foi cobrado (questão inédita)**
+>
+> As unidades federadas poderão aderir a benefícios fiscais de ICMS concedidos ou prorrogados por outra unidade federada de qualquer região do País, enquanto vigentes.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · LC 160/2017
+>
+> 📌 A adesão a benefícios de outra unidade federada só vale para a ==mesma região==, e não de ~~qualquer região do País~~.
+>
+> 🔑 aderir · outra unidade federada · qualquer região · enquanto vigentes
+>
+> 💡 Adesão: só vizinhos de região.
+>
 
-> **Como já foi cobrado (questão inédita):** A unidade federada que não tenha atendido às exigências de publicação, registro e depósito relativas a atos concessivos de benefícios fiscais de ICMS não é alcançada pela convalidação, devendo revogar os respectivos atos concessivos. **Gabarito:** Certo. **Justificativa:** Quem não cumpriu publicação, registro e depósito não é alcançado pela convalidação e deve revogar os atos concessivos.
+> **Como já foi cobrado (questão inédita)**
+>
+> A unidade federada que não tenha atendido às exigências de publicação, registro e depósito relativas a atos concessivos de benefícios fiscais de ICMS não é alcançada pela convalidação, devendo revogar os respectivos atos concessivos.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · LC 160/2017
+>
+> 📌 Quem não cumpriu publicação, registro e depósito ==não é alcançado== pela convalidação e deve revogar os atos concessivos.
+>
+> 🔑 publicação, registro e depósito · convalidação · atos concessivos · benefícios fiscais
+>
 
 **Art. 1 · LC 160**
 
@@ -4562,9 +7961,39 @@ financeiro-fiscais referidos no inciso I deste artigo que ainda se encontrem em
 vigor.
 
 
-> **Como já foi cobrado (questão inédita):** Para a aprovação e a ratificação do convênio previsto na LC 160/2017, exige-se o voto favorável de, no mínimo, 3/4 das unidades federadas, além de 1/3 das unidades de cada uma das cinco regiões do País. **Gabarito:** Errado. **Justificativa:** Aprovação do convênio exige 2/3 das unidades federadas e 1/3 de cada região, e não 3/4.
+> **Como já foi cobrado (questão inédita)**
+>
+> Para a aprovação e a ratificação do convênio previsto na LC 160/2017, exige-se o voto favorável de, no mínimo, 3/4 das unidades federadas, além de 1/3 das unidades de cada uma das cinco regiões do País.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · LC 160/2017
+>
+> 📌 Aprovação do convênio exige ==2/3== das unidades federadas e 1/3 de cada região, e não ~~3/4~~.
+>
+> 🔑 3/4 · unidades federadas · cinco regiões · ratificação
+>
+> 💡 Quórum é 2/3, não 3/4.
+>
 
-> **Como já foi cobrado (questão inédita):** O convênio que trata da remissão e da reinstituição de benefícios fiscais de ICMS poderá ser aprovado e ratificado com o voto favorável de, no mínimo, 2/3 das unidades federadas e 1/3 das unidades federadas integrantes de cada uma das cinco regiões do País. **Gabarito:** Certo. **Justificativa:** Convênio de remissão e reinstituição exige voto de 2/3 das unidades federadas e 1/3 das de cada uma das cinco regiões.
+> **Como já foi cobrado (questão inédita)**
+>
+> O convênio que trata da remissão e da reinstituição de benefícios fiscais de ICMS poderá ser aprovado e ratificado com o voto favorável de, no mínimo, 2/3 das unidades federadas e 1/3 das unidades federadas integrantes de cada uma das cinco regiões do País.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · LC 160/2017
+>
+> 📌 Convênio de remissão e reinstituição exige voto de ==2/3== das unidades federadas e 1/3 das de cada uma das cinco regiões.
+>
+> 🔑 2/3 · 1/3 · cinco regiões · remissão e da reinstituição
+>
+> 💡 Dois terços no total, um terço por região.
+>
 
 **Art. 5 · LC 160**
 
@@ -4585,9 +8014,61 @@ compensação de tributo e a apropriação de ==crédito extemporâneo== por suj
 passivo.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Determinada lei estadual que previa isenção de ICMS foi declarada inconstitucional pelo STF, pelo fato de a isenção não ter sido aprovada por convênio entre os estados. Essa declaração de inconstitucionalidade não previu nenhuma modulação dos efeitos no tempo. Posteriormente, a isenção foi devidamente convalidada pelos estados, tendo a nova lei previsto a remissão retroativa dos créditos de ICMS decorrentes da isenção declarada inconstitucional. No caso hipotético em apreço, conforme a Lei Complementar n.º 160/2017, as sanções decorrentes do não pagamento do tributo durante o período abrangido pela remissão serão afastadas - A) a partir da data da convalidação da isenção, admitidas apenas a restituição e a compensação de tributo. - B) a partir da data da entrada em vigor da nova lei, permitidas a restituição e a compensação e vedada a apropriação de crédito extemporâneo. - C) retroativam **Gabarito:** D. **Justificativa:** Convalidação com remissão afasta as sanções retroativamente à concessão original, vedadas restituição, compensação e crédito extemporâneo, e não só a partir da convalidação.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Determinada lei estadual que previa isenção de ICMS foi declarada inconstitucional pelo STF, pelo fato de a isenção não ter sido aprovada por convênio entre os estados. Essa declaração de inconstitucionalidade não previu nenhuma modulação dos efeitos no tempo. Posteriormente, a isenção foi devidamente convalidada pelos estados, tendo a nova lei previsto a remissão retroativa dos créditos de ICMS decorrentes da isenção declarada inconstitucional. No caso hipotético em apreço, conforme a Lei Complementar n.º 160/2017, as sanções decorrentes do não pagamento do tributo durante o período abrangido pela remissão serão afastadas
+>
+> - A) a partir da data da convalidação da isenção, admitidas apenas a restituição e a compensação de tributo.
+>
+> - B) a partir da data da entrada em vigor da nova lei, permitidas a restituição e a compensação e vedada a apropriação de crédito extemporâneo.
+>
+> - C) retroativamente à data original de concessão da isenção, permitindo-se a restituição, a compensação de tributo e a apropriação de crédito extemporâneo.
+>
+> - D) retroativamente à data original de concessão da isenção, vedadas a restituição, a compensação de tributo e a apropriação de crédito extemporâneo.
+>
+> - E) a partir da data da convalidação da isenção, vedadas a restituição, a compensação de tributo e a apropriação de crédito extemporâneo.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5** · LC 160/2017
+>
+> 📌 Convalidação com remissão afasta as sanções ==retroativamente== à concessão original, vedadas restituição, compensação e crédito extemporâneo, e não ~~só a partir da convalidação~~.
+>
+> 🔑 remissão · convalidada · restituição · crédito extemporâneo
+>
+> 🪤 Retroagir não basta: a lei veda restituição, compensação e apropriação de crédito extemporâneo.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o afastamento das sanções retroage, e restituição e compensação são vedadas.
+>
+> - Letra B: Errada; o termo inicial não é a vigência da nova lei, e restituição e compensação são vedadas.
+>
+> - Letra C: Errada; retroage, mas restituição, compensação e crédito extemporâneo não são permitidos.
+>
+> - Letra E: Errada; o afastamento retroage à concessão original, e não apenas à convalidação.
+>
+> 💡 Remissão retroativa, sem devolução nem crédito.
+>
 
-> **Como já foi cobrado (questão inédita):** A remissão ou a não constituição de créditos concedidas por lei da unidade federada de origem afastam as sanções da LC 24/1975 retroativamente à data original de concessão do benefício, sendo permitidas a restituição de tributo já pago e a apropriação de crédito extemporâneo pelo sujeito passivo. **Gabarito:** Errado. **Justificativa:** Remissão e não constituição afastam sanções, mas vedam restituição de tributo pago e crédito extemporâneo, e não sendo permitidas essas medidas.
+> **Como já foi cobrado (questão inédita)**
+>
+> A remissão ou a não constituição de créditos concedidas por lei da unidade federada de origem afastam as sanções da LC 24/1975 retroativamente à data original de concessão do benefício, sendo permitidas a restituição de tributo já pago e a apropriação de crédito extemporâneo pelo sujeito passivo.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5** · LC 160/2017
+>
+> 📌 Remissão e não constituição afastam sanções, mas ==vedam== restituição de tributo pago e crédito extemporâneo, e não ~~sendo permitidas~~ essas medidas.
+>
+> 🔑 remissão · restituição de tributo · crédito extemporâneo · sanções
+>
+> 💡 Perdão vale daqui para frente, sem devolução.
+>
 
 > **Pegadinha provável:** Retroagir não basta: a lei veda restituição, compensação e apropriação de crédito extemporâneo.
 
@@ -4646,15 +8127,22 @@ Compete ao Tribunal de Contas da União verificar a aplicação, pela União, da
 sanção prevista no caput deste artigo.
 
 
-> **Como já foi cobrado (questão inédita):** A aplicação à unidade federada dos impedimentos previstos na Lei de Responsabilidade Fiscal, em razão de concessão ou manutenção de benefícios em desacordo com a LC 24/1975, depende do acolhimento, pelo Ministro de Estado da Fazenda, de representação apresentada por Governador de Estado ou do Distrito Federal. **Gabarito:** Certo. **Justificativa:** Impedimentos da Lei de Responsabilidade Fiscal só se aplicam após acolhimento pelo Ministro da Fazenda de representação de Governador de Estado ou do DF.
+> **Como já foi cobrado (questão inédita)**
+>
+> A aplicação à unidade federada dos impedimentos previstos na Lei de Responsabilidade Fiscal, em razão de concessão ou manutenção de benefícios em desacordo com a LC 24/1975, depende do acolhimento, pelo Ministro de Estado da Fazenda, de representação apresentada por Governador de Estado ou do Distrito Federal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6** · LC 160/2017
+>
+> 📌 Impedimentos da Lei de Responsabilidade Fiscal só se aplicam após ==acolhimento== pelo Ministro da Fazenda de representação de Governador de Estado ou do DF.
+>
+> 🔑 Lei de Responsabilidade Fiscal · Ministro de Estado da Fazenda · representação · Governador
+>
 
 **Palavras-chave:** remissão · crédito extemporâneo · benefícios fiscais · cinco regiões · publicação, registro e depósito · convalidada · restituição · créditos tributários
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2025 | 1 |
 
 **O que a banca cobra**
 
@@ -4714,23 +8202,83 @@ I – nos casos das infrações previstas no art. 62, §§ 1º e 2º, da Lei Com
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** A remissão prevista na lei distrital exige a desistência de impugnações, defesas e recursos apresentados no âmbito administrativo e dispensa a desistência, pelo advogado do sujeito passivo, de eventuais honorários de sucumbência do Distrito Federal. **Gabarito:** Errado. **Justificativa:** A remissão exige desistir de impugnações, defesas e recursos administrativos e também a renúncia do advogado aos honorários de sucumbência do DF, e não dispensa disso.
+> **Como já foi cobrado (questão inédita)**
+>
+> A remissão prevista na lei distrital exige a desistência de impugnações, defesas e recursos apresentados no âmbito administrativo e dispensa a desistência, pelo advogado do sujeito passivo, de eventuais honorários de sucumbência do Distrito Federal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · Lei 6.225/2018
+>
+> 📌 A remissão exige desistir de impugnações, defesas e recursos administrativos e ==também== a renúncia do advogado aos honorários de sucumbência do DF, e não ~~dispensa~~ disso.
+>
+> 🔑 impugnações · honorários de sucumbência · advogado · desistência
+>
+> 💡 Honorários também entram na renúncia.
+>
 
-> **Como já foi cobrado (questão inédita):** A remissão dos créditos tributários do ICMS fica condicionada à desistência de ações ou embargos à execução fiscal relacionados aos créditos, com renúncia ao direito sobre o qual se fundam, e à quitação integral das custas e demais despesas processuais pelo sujeito passivo. **Gabarito:** Certo. **Justificativa:** A remissão exige desistência de ações e embargos, com renúncia ao direito, e quitação das custas e despesas processuais pelo sujeito passivo.
+> **Como já foi cobrado (questão inédita)**
+>
+> A remissão dos créditos tributários do ICMS fica condicionada à desistência de ações ou embargos à execução fiscal relacionados aos créditos, com renúncia ao direito sobre o qual se fundam, e à quitação integral das custas e demais despesas processuais pelo sujeito passivo.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · Lei 6.225/2018
+>
+> 📌 A remissão exige ==desistência== de ações e embargos, com renúncia ao direito, e quitação das custas e despesas processuais pelo sujeito passivo.
+>
+> 🔑 desistência · embargos à execução fiscal · renúncia · custas
+>
+> 💡 Perdão em troca de fim do litígio.
+>
 
 **Art. 1 · Lei 6.225**
 
 **Art. 1º** Esta Lei dispõe sobre a ==remissão== dos créditos tributários, ==constituídos ou não==, decorrentes das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais, relativos ao Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, instituídos pela legislação tributária do Distrito Federal publicada até ==8 de agosto de 2017== em desacordo com o disposto no art. 155, § 2º, XII, g, da Constituição Federal, bem como sobre a reinstituição dessas isenções, incentivos e benefícios fiscais ou financeiro-fiscais, observado o contido na Lei Complementar federal nº 160, de 7 de agosto de 2017, e no Convênio ICMS 190, de 15 de dezembro de 2017.
 
 
-> **Como já foi cobrado (questão inédita):** A remissão de créditos tributários do ICMS, constituídos ou não, alcança os decorrentes de isenções, incentivos e benefícios fiscais ou financeiro-fiscais instituídos pela legislação distrital publicada até 8 de agosto de 2017 em desacordo com a exigência constitucional de prévio convênio entre os entes federados. **Gabarito:** Certo. **Justificativa:** A remissão do ICMS alcança créditos, constituídos ou não, de benefícios instituídos por legislação distrital publicada até 8 de agosto de 2017 sem convênio prévio.
+> **Como já foi cobrado (questão inédita)**
+>
+> A remissão de créditos tributários do ICMS, constituídos ou não, alcança os decorrentes de isenções, incentivos e benefícios fiscais ou financeiro-fiscais instituídos pela legislação distrital publicada até 8 de agosto de 2017 em desacordo com a exigência constitucional de prévio convênio entre os entes federados.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · Lei 6.225/2018
+>
+> 📌 A ==remissão== do ICMS alcança créditos, constituídos ou não, de benefícios instituídos por legislação distrital publicada até 8 de agosto de 2017 sem convênio prévio.
+>
+> 🔑 remissão · 8 de agosto de 2017 · constituídos ou não · prévio convênio
+>
+> 💡 Data-limite: 8/8/2017.
+>
 
 **Art. 7 · Lei 6.225**
 
 **Art. 7º** A ==remissão== ou a não constituição de créditos tributários concedidas por esta Lei afastam as sanções previstas no art. 8º da Lei Complementar federal nº 24, de 7 de janeiro de 1975, retroativamente à data original de concessão dos benefícios fiscais de que trata o art. 1º, vedadas a restituição e a compensação de tributo e a apropriação de crédito extemporâneo por sujeito passivo. (Artigo regulamentado(a) pelo(a) Decreto 40837 de 27/05/2020)
 
 
-> **Como já foi cobrado (questão inédita):** A remissão implica a restituição, ao contribuinte, dos valores já recolhidos a título de juros ou emolumentos relativos aos créditos remitidos. **Gabarito:** Errado. **Justificativa:** A remissão não implica restituição de juros ou emolumentos já recolhidos, e não a restituição ao contribuinte.
+> **Como já foi cobrado (questão inédita)**
+>
+> A remissão implica a restituição, ao contribuinte, dos valores já recolhidos a título de juros ou emolumentos relativos aos créditos remitidos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 7** · Lei 6.225/2018
+>
+> 📌 A remissão ==não== implica restituição de juros ou emolumentos já recolhidos, e não ~~a restituição~~ ao contribuinte.
+>
+> 🔑 restituição · juros · emolumentos · créditos remitidos
+>
+> 💡 Remissão não gera devolução.
+>
 
 **Art. 3 · Lei 6.225**
 
@@ -4739,21 +8287,66 @@ I – nos casos das infrações previstas no art. 62, §§ 1º e 2º, da Lei Com
 Parágrafo único. Na hipótese de haver ato concessivo das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais de que trata o caput, cujos termos finais de fruição ultrapassem os prazos-limites previstos no art. 3º, § 2º, da Lei Complementar federal nº 160, de 2017, os prazos de fruição devem ser ajustados aos correspondentes prazos-limites previstos naquele artigo.
 
 
-> **Como já foi cobrado (questão inédita):** Ficam reinstituídos todos os benefícios relacionados no anexo de atos normativos vigentes em 8 de agosto de 2017, sem exceção, observados os prazos de fruição previstos na lei complementar federal. Quando o ato concessivo tiver termo final de fruição que ultrapasse o prazo-limite, o prazo deve ser ajustado a esse limite. **Gabarito:** Errado. **Justificativa:** Os benefícios do anexo vigentes em 8 de agosto de 2017 são reinstituídos com ressalvas, e não todos, sem exceção; prazos que excedam o limite são ajustados a ele.
+> **Como já foi cobrado (questão inédita)**
+>
+> Ficam reinstituídos todos os benefícios relacionados no anexo de atos normativos vigentes em 8 de agosto de 2017, sem exceção, observados os prazos de fruição previstos na lei complementar federal. Quando o ato concessivo tiver termo final de fruição que ultrapasse o prazo-limite, o prazo deve ser ajustado a esse limite.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · Lei 6.225/2018
+>
+> 📌 Os benefícios do anexo vigentes em 8 de agosto de 2017 são reinstituídos ==com ressalvas==, e não ~~todos, sem exceção~~; prazos que excedam o limite são ajustados a ele.
+>
+> 🔑 reinstituídos · sem exceção · prazo-limite · termo final de fruição
+>
+> 💡 Reinstituição tem exceções.
+>
 
 **Art. 4 · Lei 6.225**
 
 **Art. 4º** A ==remissão== e a reinstituição de que tratam os arts. 2º e 3º, respectivamente, ficam condicionadas ao atendimento pelo Distrito Federal das exigências previstas no art. 3º, I e II, da Lei Complementar federal nº 160, de 2017.
 
 
-> **Como já foi cobrado (questão inédita):** A remissão e a reinstituição ficam condicionadas ao atendimento, pelo Distrito Federal, das exigências previstas na lei complementar federal que trata da convalidação dos benefícios. **Gabarito:** Certo. **Justificativa:** Remissão e reinstituição dependem de o DF cumprir as exigências da lei complementar federal sobre convalidação dos benefícios.
+> **Como já foi cobrado (questão inédita)**
+>
+> A remissão e a reinstituição ficam condicionadas ao atendimento, pelo Distrito Federal, das exigências previstas na lei complementar federal que trata da convalidação dos benefícios.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · Lei 6.225/2018
+>
+> 📌 Remissão e reinstituição dependem de o DF cumprir as exigências da lei complementar federal sobre ==convalidação== dos benefícios.
+>
+> 🔑 remissão e a reinstituição · convalidação · Distrito Federal · lei complementar federal
+>
+> 💡 Sem cumprir a LC 160, não vale.
+>
 
 **Art. 5 · Lei 6.225**
 
 **Art. 5º** A reinstituição das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais de que trata o art. 3º, bem como quaisquer de suas alterações, devem ser informadas à Secretaria Executiva do Conselho Nacional de Política Fazendária - Confaz até o último dia útil do mês subsequente ao da publicação do ato normativo que os reinstituiu, alterou ou revogou.
 
 
-> **Como já foi cobrado (questão inédita):** A reinstituição de benefícios fiscais, bem como suas alterações, deve ser informada à Secretaria Executiva do Confaz até o último dia útil do mês subsequente ao da publicação do ato normativo que os reinstituiu, alterou ou revogou. **Gabarito:** Certo. **Justificativa:** Reinstituição e alterações devem ser informadas à Secretaria Executiva do Confaz até o último dia útil do mês seguinte à publicação do ato.
+> **Como já foi cobrado (questão inédita)**
+>
+> A reinstituição de benefícios fiscais, bem como suas alterações, deve ser informada à Secretaria Executiva do Confaz até o último dia útil do mês subsequente ao da publicação do ato normativo que os reinstituiu, alterou ou revogou.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5** · Lei 6.225/2018
+>
+> 📌 Reinstituição e alterações devem ser informadas à Secretaria Executiva do ==Confaz== até o último dia útil do mês seguinte à publicação do ato.
+>
+> 🔑 Secretaria Executiva do Confaz · último dia útil · mês subsequente · reinstituiu
+>
+> 💡 Comunicar ao Confaz até o fim do mês seguinte.
+>
 
 **Art. 6 · Lei 6.225**
 
@@ -4768,7 +8361,22 @@ Parágrafo único. Na hipótese de haver ato concessivo das isenções, dos ince
 § 4º Da adesão não pode resultar relocalização de estabelecimento do contribuinte de uma unidade federada para outra unidade.
 
 
-> **Como já foi cobrado (questão inédita):** O Poder Executivo pode aderir a benefícios fiscais reinstituídos por outra unidade federada da região Centro-Oeste. O ato de adesão não pode reduzir o alcance ou o montante dos benefícios, e dele pode resultar a relocalização de estabelecimento do contribuinte de uma unidade federada para outra. **Gabarito:** Errado. **Justificativa:** O Executivo pode aderir a benefícios de unidade federada da mesma região sem reduzir seu alcance, mas dele não pode resultar relocalização de estabelecimento, e não pode resultar.
+> **Como já foi cobrado (questão inédita)**
+>
+> O Poder Executivo pode aderir a benefícios fiscais reinstituídos por outra unidade federada da região Centro-Oeste. O ato de adesão não pode reduzir o alcance ou o montante dos benefícios, e dele pode resultar a relocalização de estabelecimento do contribuinte de uma unidade federada para outra.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6** · Lei 6.225/2018
+>
+> 📌 O Executivo pode aderir a benefícios de unidade federada da mesma região sem reduzir seu alcance, mas dele ==não pode== resultar relocalização de estabelecimento, e não ~~pode resultar~~.
+>
+> 🔑 aderir · Centro-Oeste · relocalização de estabelecimento · reduzir o alcance
+>
+> 💡 Adesão não pode migrar empresa.
+>
 
 **Palavras-chave:** desistência · remissão · 8 de agosto de 2017 · constituídos ou não · prévio convênio · embargos à execução fiscal · renúncia · custas
 
@@ -4832,9 +8440,41 @@ O Decreto 39.753/2019 formaliza a adesão do DF a benefício fiscal de Goiás, c
 § 3º A adesão não abrange a parcela adicional do imposto destinada ao Fundo de Combate e Erradicação da Pobreza de que trata a Lei nº 4.220, de 9 de outubro de 2008.
 
 
-> **Como já foi cobrado (questão inédita):** É permitida a ampliação dos benefícios fiscais aos quais o Distrito Federal aderiu, sendo vedada apenas a respectiva redução. **Gabarito:** Errado. **Justificativa:** Os benefícios aderidos não podem ser ampliados nem reduzidos, e não é permitida a ampliação, vedada só a redução.
+> **Como já foi cobrado (questão inédita)**
+>
+> É permitida a ampliação dos benefícios fiscais aos quais o Distrito Federal aderiu, sendo vedada apenas a respectiva redução.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · Decreto 39.753/2019
+>
+> 📌 Os benefícios aderidos ==não podem== ser ampliados nem reduzidos, e não ~~é permitida a ampliação~~, vedada só a redução.
+>
+> 🔑 ampliação · benefícios fiscais · vedada apenas · redução
+>
+> ⚠️ Conferir o texto vigente do decreto.
+>
+> 💡 Adesão veda ampliar e reduzir.
+>
 
-> **Como já foi cobrado (questão inédita):** A adesão ao benefício fiscal de Goiás não abrange a parcela adicional do imposto destinada ao Fundo de Combate e Erradicação da Pobreza. **Gabarito:** Certo. **Justificativa:** A adesão ao benefício de Goiás não abrange o adicional de imposto destinado ao Fundo de Combate e Erradicação da Pobreza.
+> **Como já foi cobrado (questão inédita)**
+>
+> A adesão ao benefício fiscal de Goiás não abrange a parcela adicional do imposto destinada ao Fundo de Combate e Erradicação da Pobreza.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · Decreto 39.753/2019
+>
+> 📌 A adesão ao benefício de Goiás ==não abrange== o adicional de imposto destinado ao Fundo de Combate e Erradicação da Pobreza.
+>
+> 🔑 adesão · parcela adicional · Fundo de Combate e Erradicação da Pobreza · Goiás
+>
+> 💡 FECP fica fora da adesão.
+>
 
 **Art. 2 · Decreto 39.753**
 
@@ -4855,9 +8495,39 @@ III - em nenhuma hipótese poderá resultar em acúmulo de crédito do imposto p
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** O benefício do crédito outorgado aplica-se normalmente às operações com petróleo, combustível, lubrificante e energia elétrica, exigindo-se ato do Secretário de Fazenda apenas para outras mercadorias. **Gabarito:** Errado. **Justificativa:** Crédito outorgado não alcança petróleo, combustível, lubrificante e energia elétrica; não é aplicação normal com ato do Secretário só para as demais mercadorias.
+> **Como já foi cobrado (questão inédita)**
+>
+> O benefício do crédito outorgado aplica-se normalmente às operações com petróleo, combustível, lubrificante e energia elétrica, exigindo-se ato do Secretário de Fazenda apenas para outras mercadorias.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · Decreto 39.753/2019
+>
+> 📌 Crédito outorgado ==não alcança== petróleo, combustível, lubrificante e energia elétrica; não é ~~aplicação normal~~ com ato do Secretário só para as demais mercadorias.
+>
+> 🔑 crédito outorgado · petróleo · energia elétrica · Secretário de Fazenda
+>
+> ⚠️ Conferir o texto vigente do decreto, pois benefícios e exceções mudam por norma.
+>
+> 💡 Energia e combustíveis: exceção, não regra.
+>
 
-> **Como já foi cobrado (questão inédita):** O benefício do crédito outorgado não é cumulativo com o EMPREGA-DF, com o Financiamento Especial para o Desenvolvimento nem com o IDEAS, sendo facultada ao contribuinte a opção pelo benefício mais favorável. **Gabarito:** Certo. **Justificativa:** Crédito outorgado não cumulativo com EMPREGA-DF, Financiamento Especial e IDEAS, com opção pelo benefício mais favorável.
+> **Como já foi cobrado (questão inédita)**
+>
+> O benefício do crédito outorgado não é cumulativo com o EMPREGA-DF, com o Financiamento Especial para o Desenvolvimento nem com o IDEAS, sendo facultada ao contribuinte a opção pelo benefício mais favorável.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · Decreto 39.753/2019
+>
+> 📌 Crédito outorgado ==não cumulativo== com EMPREGA-DF, Financiamento Especial e IDEAS, com ==opção== pelo benefício mais favorável.
+>
+> 🔑 crédito outorgado · EMPREGA-DF · IDEAS · opção
+>
 
 **Art. 3 · Decreto 39.753**
 
@@ -4888,9 +8558,37 @@ V - atender outras condições que forem fixadas em ato da Secretaria de Estado 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** Aprovado o pedido, o ato declaratório será publicado no sítio da Secretaria de Fazenda na internet e terá efeitos a partir da data da própria publicação. **Gabarito:** Errado. **Justificativa:** O ato declaratório é publicado no sítio da Secretaria, mas seus efeitos seguem o termo fixado no decreto e não a data da própria publicação.
+> **Como já foi cobrado (questão inédita)**
+>
+> Aprovado o pedido, o ato declaratório será publicado no sítio da Secretaria de Fazenda na internet e terá efeitos a partir da data da própria publicação.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · Decreto 39.753/2019
+>
+> 📌 O ato declaratório é publicado no sítio da Secretaria, mas seus ==efeitos== seguem o termo fixado no decreto e não ~~a data da própria publicação~~.
+>
+> 🔑 ato declaratório · sítio da Secretaria de Fazenda · efeitos · publicação
+>
+> ⚠️ Conferir o termo inicial dos efeitos no texto vigente do decreto.
+>
 
-> **Como já foi cobrado (questão inédita):** O pedido de concessão do benefício é dirigido à Subsecretaria da Receita por meio do sítio eletrônico da Secretaria de Fazenda, com utilização de certificado digital, e o interessado deve estar estabelecido no território do Distrito Federal. **Gabarito:** Certo. **Justificativa:** Pedido de concessão vai à Subsecretaria da Receita pelo sítio da Secretaria de Fazenda, com certificado digital, e o interessado deve estar estabelecido no DF.
+> **Como já foi cobrado (questão inédita)**
+>
+> O pedido de concessão do benefício é dirigido à Subsecretaria da Receita por meio do sítio eletrônico da Secretaria de Fazenda, com utilização de certificado digital, e o interessado deve estar estabelecido no território do Distrito Federal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · Decreto 39.753/2019
+>
+> 📌 Pedido de concessão vai à ==Subsecretaria da Receita== pelo sítio da Secretaria de Fazenda, com ==certificado digital==, e o interessado deve estar estabelecido no DF.
+>
+> 🔑 Subsecretaria da Receita · certificado digital · estabelecido no Distrito Federal
+>
 
 **Art. 4 · Decreto 39.753**
 
@@ -4913,9 +8611,37 @@ I - na hipótese do inciso I do caput, caso ocorra o atendimento integral da not
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** O contribuinte que perder o benefício poderá apresentar novo pedido de concessão imediatamente, bastando que tenha sanado as irregularidades que motivaram a perda. **Gabarito:** Errado. **Justificativa:** Perdido o benefício, o novo pedido só é possível depois de prazo de espera previsto no decreto, além de sanadas as irregularidades; não imediatamente.
+> **Como já foi cobrado (questão inédita)**
+>
+> O contribuinte que perder o benefício poderá apresentar novo pedido de concessão imediatamente, bastando que tenha sanado as irregularidades que motivaram a perda.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · Decreto 39.753/2019
+>
+> 📌 Perdido o benefício, o novo pedido só é possível depois de ==prazo de espera== previsto no decreto, além de sanadas as irregularidades; não ~~imediatamente~~.
+>
+> 🔑 perder o benefício · novo pedido · imediatamente · irregularidades
+>
+> ⚠️ Conferir o prazo de espera no texto vigente do decreto.
+>
 
-> **Como já foi cobrado (questão inédita):** O estabelecimento irregular com a obrigação tributária principal lançada em livros e documentos fiscais será notificado para sanear a irregularidade no prazo improrrogável de 30 dias; se a regularizar integralmente antes da publicação do termo de cassação, não perderá o benefício. **Gabarito:** Certo. **Justificativa:** Estabelecimento irregular é notificado para sanear em 30 dias improrrogáveis; regularizando antes do termo de cassação, mantém o benefício.
+> **Como já foi cobrado (questão inédita)**
+>
+> O estabelecimento irregular com a obrigação tributária principal lançada em livros e documentos fiscais será notificado para sanear a irregularidade no prazo improrrogável de 30 dias; se a regularizar integralmente antes da publicação do termo de cassação, não perderá o benefício.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · Decreto 39.753/2019
+>
+> 📌 Estabelecimento irregular é notificado para sanear em ==30 dias== improrrogáveis; regularizando antes do termo de cassação, ==mantém== o benefício.
+>
+> 🔑 30 dias · termo de cassação · improrrogável · irregularidade
+>
 
 **Palavras-chave:** goiás · crédito outorgado · distrito federal · convênio icms 190/2017 · lei complementar federal · ampliação · benefícios fiscais · vedada apenas
 
@@ -4979,9 +8705,37 @@ O Decreto 39.803/2019 trata do EMPREGA-DF, programa que visa ampliar ou manter p
 § 3º Na hipótese de admissão da ==carta de intenções==, o requerente deverá apresentar à Secretaria de Estado de Desenvolvimento Econômico (SDE-DF), no prazo de até 30 dias, os documentos complementares de instrução disciplinados no ==ato conjunto== de que trata o caput. (Acrescido(a) pelo(a) ==Decreto== 42513 de 16/09/2021)
 
 
-> **Como já foi cobrado (questão inédita):** Admitida a carta de intenções, o requerente deverá apresentar os documentos complementares de instrução à Secretaria de Estado de Desenvolvimento Econômico no prazo de até 60 dias. **Gabarito:** Errado. **Justificativa:** Admitida a carta de intenções, os documentos complementares são entregues à Secretaria de Desenvolvimento Econômico no prazo do decreto, que não é 60 dias.
+> **Como já foi cobrado (questão inédita)**
+>
+> Admitida a carta de intenções, o requerente deverá apresentar os documentos complementares de instrução à Secretaria de Estado de Desenvolvimento Econômico no prazo de até 60 dias.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · Decreto 39.803/2019
+>
+> 📌 Admitida a carta de intenções, os documentos complementares são entregues à Secretaria de Desenvolvimento Econômico no ==prazo== do decreto, que não é ~~60 dias~~.
+>
+> 🔑 carta de intenções · documentos complementares · Desenvolvimento Econômico · 60 dias
+>
+> ⚠️ Conferir o prazo no texto vigente do decreto.
+>
 
-> **Como já foi cobrado (questão inédita):** O interessado nos benefícios do decreto deve apresentar carta de intenções do empreendimento à Secretaria Executiva da Fazenda da Secretaria de Estado de Economia do DF, a quem compete o juízo de admissibilidade. **Gabarito:** Certo. **Justificativa:** Carta de intenções vai à Secretaria Executiva da Fazenda, a quem cabe o juízo de admissibilidade.
+> **Como já foi cobrado (questão inédita)**
+>
+> O interessado nos benefícios do decreto deve apresentar carta de intenções do empreendimento à Secretaria Executiva da Fazenda da Secretaria de Estado de Economia do DF, a quem compete o juízo de admissibilidade.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · Decreto 39.803/2019
+>
+> 📌 Carta de intenções vai à ==Secretaria Executiva da Fazenda==, a quem cabe o ==juízo de admissibilidade==.
+>
+> 🔑 carta de intenções · Secretaria Executiva da Fazenda · juízo de admissibilidade
+>
 
 **Art. 4 · Decreto 39.803**
 
@@ -5008,9 +8762,35 @@ IV - projeto de implantação de empreendimento econômico produtivo: aquele ref
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** No caso de empreendimento já incentivado que seja objeto de arrendamento ou locação, o prazo de fruição do benefício pela empresa arrendatária ou locatária fica limitado ao restante do prazo concedido à empresa arrendante ou locadora. **Gabarito:** Certo. **Justificativa:** Arrendatária ou locatária fruirá o benefício só pelo restante do prazo da arrendante ou locadora.
+> **Como já foi cobrado (questão inédita)**
+>
+> No caso de empreendimento já incentivado que seja objeto de arrendamento ou locação, o prazo de fruição do benefício pela empresa arrendatária ou locatária fica limitado ao restante do prazo concedido à empresa arrendante ou locadora.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · Decreto 39.803/2019
+>
+> 📌 Arrendatária ou locatária fruirá o benefício ==só pelo restante do prazo== da arrendante ou locadora.
+>
+> 🔑 arrendamento · locação · prazo de fruição · restante do prazo
+>
 
-> **Como já foi cobrado (questão inédita):** Projeto de reativação de unidade industrial paralisada é aquele que visa restabelecer o funcionamento de unidade em parte ou totalmente desativada, desde que comprovada a suspensão dos fatores determinantes da paralisação por laudo técnico previamente elaborado por técnicos credenciados pela autoridade administrativa competente. **Gabarito:** Certo. **Justificativa:** Reativação de unidade paralisada exige laudo técnico prévio de técnicos credenciados comprovando a suspensão dos fatores da paralisação.
+> **Como já foi cobrado (questão inédita)**
+>
+> Projeto de reativação de unidade industrial paralisada é aquele que visa restabelecer o funcionamento de unidade em parte ou totalmente desativada, desde que comprovada a suspensão dos fatores determinantes da paralisação por laudo técnico previamente elaborado por técnicos credenciados pela autoridade administrativa competente.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · Decreto 39.803/2019
+>
+> 📌 Reativação de unidade paralisada exige ==laudo técnico== prévio de técnicos credenciados comprovando a ==suspensão== dos fatores da paralisação.
+>
+> 🔑 reativação · unidade industrial paralisada · laudo técnico · técnicos credenciados
+>
 
 **Art. 1 · Decreto 39.803**
 
@@ -5027,7 +8807,20 @@ CAPÍTULO I
 DISPOSIÇÕES PRELIMINARES E GERAIS
 
 
-> **Como já foi cobrado (questão inédita):** O Distrito Federal aderiu aos benefícios fiscais previstos em duas leis do Estado de Mato Grosso do Sul: uma lei complementar de 2001 e uma lei ordinária de 2011. Para disciplinar o tratamento fiscal das importações do exterior desembaraçadas localmente por empreendimentos enquadrados no decreto, o DF aderiu também a decreto editado pelo próprio Estado de Mato Grosso do Sul. **Gabarito:** Certo. **Justificativa:** DF aderiu a benefícios de Mato Grosso do Sul (lei complementar de 2001 e lei de 2011) e também a decreto do próprio Estado, para importações do exterior.
+> **Como já foi cobrado (questão inédita)**
+>
+> O Distrito Federal aderiu aos benefícios fiscais previstos em duas leis do Estado de Mato Grosso do Sul: uma lei complementar de 2001 e uma lei ordinária de 2011. Para disciplinar o tratamento fiscal das importações do exterior desembaraçadas localmente por empreendimentos enquadrados no decreto, o DF aderiu também a decreto editado pelo próprio Estado de Mato Grosso do Sul.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · Decreto 39.803/2019
+>
+> 📌 DF aderiu a benefícios de Mato Grosso do Sul (lei complementar de 2001 e lei de 2011) e ==também a decreto== do próprio Estado, para importações do exterior.
+>
+> 🔑 Mato Grosso do Sul · importações do exterior · decreto
+>
 
 **Art. 3 · Decreto 39.803**
 
@@ -5048,7 +8841,20 @@ VI - o estímulo à parceria ou à troca de informações entre empresas e unive
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** Entre os objetivos governamentais do EMPREGA-DF estão a ampliação ou, no mínimo, a manutenção dos postos de trabalho e o estímulo à parceria ou à troca de informações entre empresas e universidades nas áreas de pesquisa, desenvolvimento e difusão de novas tecnologias. **Gabarito:** Certo. **Justificativa:** EMPREGA-DF visa ampliar ou manter postos de trabalho e estimular parceria entre empresas e universidades em pesquisa e tecnologia.
+> **Como já foi cobrado (questão inédita)**
+>
+> Entre os objetivos governamentais do EMPREGA-DF estão a ampliação ou, no mínimo, a manutenção dos postos de trabalho e o estímulo à parceria ou à troca de informações entre empresas e universidades nas áreas de pesquisa, desenvolvimento e difusão de novas tecnologias.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · Decreto 39.803/2019
+>
+> 📌 EMPREGA-DF visa ==ampliar ou manter postos de trabalho== e estimular parceria entre empresas e universidades em pesquisa e tecnologia.
+>
+> 🔑 EMPREGA-DF · postos de trabalho · universidades · pesquisa
+>
 
 **Art. 14 · Decreto 39.803**
 
@@ -5065,7 +8871,22 @@ IV - a que importe alterar a apresentação do produto, pela colocação de emba
 V - a que, exercida sobre produto usado ou partes remanescentes de produto deteriorado ou inutilizado, o renove ou restaure para utilização (renovação ou recondicionamento).
 
 
-> **Como já foi cobrado (questão inédita):** Considera-se industrialização, para fins do decreto, a operação que coloca embalagem no produto alterando sua apresentação, inclusive quando a embalagem se destine apenas ao transporte da mercadoria. **Gabarito:** Errado. **Justificativa:** Embalagem que apenas transporta a mercadoria não é industrialização; só a que altera a apresentação do produto conta, e não a embalagem para transporte.
+> **Como já foi cobrado (questão inédita)**
+>
+> Considera-se industrialização, para fins do decreto, a operação que coloca embalagem no produto alterando sua apresentação, inclusive quando a embalagem se destine apenas ao transporte da mercadoria.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 14** · Decreto 39.803/2019
+>
+> 📌 Embalagem que apenas ==transporta== a mercadoria não é industrialização; só a que altera a apresentação do produto conta, e não ~~a embalagem para transporte~~.
+>
+> 🔑 industrialização · embalagem · apresentação · transporte da mercadoria
+>
+> 💡 Embalagem de transporte não industrializa.
+>
 
 **Art. 5 · Decreto 39.803**
 
@@ -5088,7 +8909,22 @@ c) processo industrial complexo destinado à reciclagem de materiais, especialme
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** Um dos casos em que o empreendimento industrial é qualificado como de interesse prioritário é aquele que utilize mão de obra local representando, no mínimo, 50% do total da folha de pagamento do empreendimento beneficiário, entendida como local também a mão de obra deslocada para o DF com ânimo de permanência. **Gabarito:** Errado. **Justificativa:** A qualificação como interesse prioritário exige mão de obra local em percentual da folha superior a 50%, conforme o decreto.
+> **Como já foi cobrado (questão inédita)**
+>
+> Um dos casos em que o empreendimento industrial é qualificado como de interesse prioritário é aquele que utilize mão de obra local representando, no mínimo, 50% do total da folha de pagamento do empreendimento beneficiário, entendida como local também a mão de obra deslocada para o DF com ânimo de permanência.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5** · Decreto 39.803/2019
+>
+> 📌 A qualificação como interesse prioritário exige ==mão de obra local== em percentual da folha superior a ~~50%~~, conforme o decreto.
+>
+> 🔑 interesse prioritário · mão de obra local · 50% · folha de pagamento
+>
+> ⚠️ Conferir o percentual exigido no texto vigente do decreto.
+>
 
 **Palavras-chave:** emprega-df · carta de intenções · mato grosso do sul · importações do exterior · decreto · proimp-df · ato conjunto · secretários de estado
 
@@ -5158,9 +8994,35 @@ V - operações internas e interestaduais relativas à comercialização e indus
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** A isenção aplica-se às sucessivas saídas internas do animal vivo efetuadas entre estabelecimentos devidamente autorizados a criá-lo ou a realizar alguma etapa de seu ciclo biológico. **Gabarito:** Certo. **Justificativa:** Isenção vale para sucessivas saídas internas entre estabelecimentos autorizados a criar o animal ou a realizar etapa de seu ciclo biológico.
+> **Como já foi cobrado (questão inédita)**
+>
+> A isenção aplica-se às sucessivas saídas internas do animal vivo efetuadas entre estabelecimentos devidamente autorizados a criá-lo ou a realizar alguma etapa de seu ciclo biológico.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · Decreto 39.828/2019
+>
+> 📌 Isenção vale para ==sucessivas saídas internas== entre estabelecimentos autorizados a criar o animal ou a realizar etapa de seu ciclo biológico.
+>
+> 🔑 sucessivas saídas internas · animal vivo · ciclo biológico · estabelecimentos autorizados
+>
 
-> **Como já foi cobrado (questão inédita):** É isenta de ICMS a saída de bertalha, de flores utilizadas na alimentação humana e de frutas frescas, exceto as importadas, em estado natural e desde que não destinadas à industrialização. **Gabarito:** Certo. **Justificativa:** Isenção na saída de bertalha, flores comestíveis e frutas frescas exceto importadas, em estado natural e sem industrialização.
+> **Como já foi cobrado (questão inédita)**
+>
+> É isenta de ICMS a saída de bertalha, de flores utilizadas na alimentação humana e de frutas frescas, exceto as importadas, em estado natural e desde que não destinadas à industrialização.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · Decreto 39.828/2019
+>
+> 📌 Isenção na saída de bertalha, flores comestíveis e frutas frescas ==exceto importadas==, em estado natural e ==sem industrialização==.
+>
+> 🔑 bertalha · flores · frutas frescas · exceto as importadas
+>
 
 **Art. 1 · Decreto 39.828**
 
@@ -5171,16 +9033,57 @@ V - operações internas e interestaduais relativas à comercialização e indus
 § 2º Fica vedada a ==ampliação== dos ==benefícios fiscais== ao qual se adere, admitida a respectiva ==redução==, nos termos do § 2º da cláusula décima terceira do ==Convênio ICMS 190/2017==.
 
 
-> **Como já foi cobrado (questão inédita):** Quanto aos benefícios fiscais aos quais o Distrito Federal aderiu, é permitida a ampliação deles, vedada apenas a sua redução, nos termos do Convênio ICMS 190/2017. **Gabarito:** Errado. **Justificativa:** O Convênio ICMS 190/2017 veda a ampliação dos benefícios aderidos e permite a redução, e não permite ampliar e veda reduzir.
+> **Como já foi cobrado (questão inédita)**
+>
+> Quanto aos benefícios fiscais aos quais o Distrito Federal aderiu, é permitida a ampliação deles, vedada apenas a sua redução, nos termos do Convênio ICMS 190/2017.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · Decreto 39.828/2019
+>
+> 📌 O Convênio ICMS 190/2017 veda a ==ampliação== dos benefícios aderidos e permite a redução, e não ~~permite ampliar e veda reduzir~~.
+>
+> 🔑 benefícios fiscais · ampliação · redução · Convênio ICMS 190/2017
+>
+> 💡 Ampliar: proibido; reduzir: permitido.
+>
 
-> **Como já foi cobrado (questão inédita):** Decreto distrital dispõe sobre a adesão do Distrito Federal a benefícios fiscais previstos na legislação dos Estados de Goiás e do Mato Grosso, o que atende ao disposto na Lei Complementar federal nº 160/2017 e na cláusula décima terceira do Convênio ICMS 190/2017. **Gabarito:** Certo. **Justificativa:** Decreto trata da adesão do DF a benefícios de Goiás e Mato Grosso, em atendimento à LC 160/2017 e ao Convênio ICMS 190/2017.
+> **Como já foi cobrado (questão inédita)**
+>
+> Decreto distrital dispõe sobre a adesão do Distrito Federal a benefícios fiscais previstos na legislação dos Estados de Goiás e do Mato Grosso, o que atende ao disposto na Lei Complementar federal nº 160/2017 e na cláusula décima terceira do Convênio ICMS 190/2017.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · Decreto 39.828/2019
+>
+> 📌 Decreto trata da adesão do DF a benefícios de ==Goiás e Mato Grosso==, em atendimento à LC 160/2017 e ao ==Convênio ICMS 190/2017==.
+>
+> 🔑 Goiás · Mato Grosso · LC 160/2017 · Convênio ICMS 190/2017
+>
 
 **Art. 3 · Decreto 39.828**
 
 **Art. 3º** A vigência dos benefícios previstos neste Decreto é condicionada temporalmente ao disposto no art. 3º, § 2º, da Lei Complementar federal nº 160, de 7 de agosto de 2017.
 
 
-> **Como já foi cobrado (questão inédita):** A vigência dos benefícios previstos no decreto é condicionada temporalmente ao disposto na Lei Complementar federal nº 160/2017, e o decreto passou a produzir efeitos apenas após o decurso de prazo posterior à sua publicação. **Gabarito:** Errado. **Justificativa:** Benefícios do decreto vinculam-se à LC 160/2017, mas o decreto produz efeitos desde a publicação, e não após decurso de prazo posterior.
+> **Como já foi cobrado (questão inédita)**
+>
+> A vigência dos benefícios previstos no decreto é condicionada temporalmente ao disposto na Lei Complementar federal nº 160/2017, e o decreto passou a produzir efeitos apenas após o decurso de prazo posterior à sua publicação.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · Decreto 39.828/2019
+>
+> 📌 Benefícios do decreto vinculam-se à ==LC 160/2017==, mas o decreto produz efeitos ==desde a publicação==, e não ~~após decurso de prazo posterior~~.
+>
+> 🔑 benefícios · Lei Complementar federal nº 160/2017 · publicação · efeitos
+>
 
 **Palavras-chave:** convênio icms 190/2017 · goiás · mato grosso · lc 160/2017 · benefícios fiscais · ampliação · redução · bertalha
 
@@ -5255,9 +9158,79 @@ II - no caso de ==empresa de pequeno porte==, aufira, em cada ano-calendário, =
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** À luz das disposições da Lei Complementar n.⁰ 123/2006, acerca das microempresas (ME) e empresas de pequeno porte (EPP), assinale a opção correta. - A) Representante, no Brasil, de pessoa jurídica com sede no exterior não poderá beneficiar-se do tratamento jurídico diferenciado previsto na referida lei, mesmo que cumpridas as exigências previstas para tanto. - B) Pessoa jurídica constituída sob a forma de cooperativa de crédito poderá beneficiar-se do tratamento jurídico diferenciado previsto na referida lei. - C) O cumprimento de obrigações trabalhistas e previdenciárias acessórias não é objeto das normas gerais relativas ao tratamento diferenciado e favorecido previsto na referida lei. - D) Por não serem consideradas ME nem EPP, as sociedades simples não se beneficiam do tratamento diferenciado e favorecido concedido àquelas empresas pela referida lei. - E) Para se beneficiarem do trat **Gabarito:** A. **Justificativa:** Vedado o tratamento diferenciado ao representante no Brasil de pessoa jurídica com sede no exterior, mesmo cumpridas as demais exigências, e não lucro líquido como critério.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> À luz das disposições da Lei Complementar n.⁰ 123/2006, acerca das microempresas (ME) e empresas de pequeno porte (EPP), assinale a opção correta.
+>
+> - A) Representante, no Brasil, de pessoa jurídica com sede no exterior não poderá beneficiar-se do tratamento jurídico diferenciado previsto na referida lei, mesmo que cumpridas as exigências previstas para tanto.
+>
+> - B) Pessoa jurídica constituída sob a forma de cooperativa de crédito poderá beneficiar-se do tratamento jurídico diferenciado previsto na referida lei.
+>
+> - C) O cumprimento de obrigações trabalhistas e previdenciárias acessórias não é objeto das normas gerais relativas ao tratamento diferenciado e favorecido previsto na referida lei.
+>
+> - D) Por não serem consideradas ME nem EPP, as sociedades simples não se beneficiam do tratamento diferenciado e favorecido concedido àquelas empresas pela referida lei.
+>
+> - E) Para se beneficiarem do tratamento diferenciado e favorecido previsto na referida lei, as empresas de pequeno porte devem auferir, em cada ano-calendário, lucro líquido superior a R$ 360.000,00 e igual ou inferior a R$ 4.800.000,00.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** ▸ **§ 4º** · LC 123/2006
+>
+> 📌 Vedado o tratamento diferenciado ao ==representante== no Brasil de pessoa jurídica com sede no exterior, mesmo cumpridas as demais exigências, e não ~~lucro líquido~~ como critério.
+>
+> 🔑 representante · pessoa jurídica com sede no exterior · tratamento jurídico diferenciado · cooperativa de crédito
+>
+> 🪤 Cooperativa de crédito parece permitida, mas a forma de cooperativa, salvo as de consumo, é vedada.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; a forma de cooperativa, salvo as de consumo, é vedada ao regime.
+>
+> - Letra C: Errada; obrigações trabalhistas e previdenciárias acessórias estão entre as normas gerais da lei.
+>
+> - Letra D: Errada; sociedades simples são abrangidas e podem ser ME ou EPP.
+>
+> - Letra E: Errada; o critério é a receita bruta, e não o lucro líquido, e os valores citados não correspondem ao limite da EPP.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** O titular de determinada microempresa foi notificado quanto à sua exclusão do regime do Simples Nacional sob a justificativa de que havia sido constatada a existência de cotas de capital associados ao referido CNPJ em uma cooperativa de crédito. Na situação hipotética precedente, a exclusão da microempresa do regime do Simples Nacional é - A) ilegal, pois o titular pode participar com até 10% do capital de outra empresa. - B) ilegal, pois é lícita a participação de microempresas em cooperativas de crédito. - C) legal, pois é ilícita a participação de microempresas no capital de outra pessoa jurídica. - D) legal, pois a participação em cooperativas de crédito é lícita ao titular, embora não à empresa. - E) legal, pois cooperativas de crédito são pessoas jurídicas com natureza de sociedade. **Gabarito:** B. **Justificativa:** Participação da microempresa em cooperativa de crédito é lícita e não gera exclusão do Simples, e não ilicitude por haver pessoa jurídica no capital.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> O titular de determinada microempresa foi notificado quanto à sua exclusão do regime do Simples Nacional sob a justificativa de que havia sido constatada a existência de cotas de capital associados ao referido CNPJ em uma cooperativa de crédito. Na situação hipotética precedente, a exclusão da microempresa do regime do Simples Nacional é
+>
+> - A) ilegal, pois o titular pode participar com até 10% do capital de outra empresa.
+>
+> - B) ilegal, pois é lícita a participação de microempresas em cooperativas de crédito.
+>
+> - C) legal, pois é ilícita a participação de microempresas no capital de outra pessoa jurídica.
+>
+> - D) legal, pois a participação em cooperativas de crédito é lícita ao titular, embora não à empresa.
+>
+> - E) legal, pois cooperativas de crédito são pessoas jurídicas com natureza de sociedade.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** ▸ **§ 4º** · LC 123/2006
+>
+> 📌 Participação da microempresa em ==cooperativa de crédito== é lícita e não gera exclusão do Simples, e não ~~ilicitude~~ por haver pessoa jurídica no capital.
+>
+> 🔑 cooperativa de crédito · exclusão · Simples Nacional · microempresa
+>
+> 🪤 Cotas em cooperativa de crédito não configuram a vedação de participação de pessoa jurídica no capital; a lei ressalva.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o limite de 10% trata de outra regra, a participação do titular em outra empresa, e não da cooperativa de crédito.
+>
+> - Letra C: Errada; a participação em outra pessoa jurídica não é ilícita de forma absoluta, pois a lei ressalva casos como a cooperativa de crédito.
+>
+> - Letra D: Errada; a licitude da participação alcança a própria microempresa, e não só o titular.
+>
+> - Letra E: Errada; ser pessoa jurídica de natureza societária não basta para excluir, pois a lei ressalva a cooperativa de crédito.
+>
 
 > **Pegadinha provável:** Cooperativa de crédito parece permitida, mas a forma de cooperativa, salvo as de consumo, é vedada.
 
@@ -5288,9 +9261,61 @@ X - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Com base nos princípios contábeis e na legislação vigente sobre contribuições previdenciárias patronais, julgue o item a seguir. Nem todas as empresas optantes pelo Simples Nacional estão dispensadas do recolhimento do INSS patronal sobre a folha de pagamento. **Gabarito:** Certo. **Justificativa:** Optantes do Simples sujeitas ao Anexo IV, como vigilância e construção, recolhem a contribuição patronal fora do DAS, logo nem todas estão dispensadas.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Com base nos princípios contábeis e na legislação vigente sobre contribuições previdenciárias patronais, julgue o item a seguir. Nem todas as empresas optantes pelo Simples Nacional estão dispensadas do recolhimento do INSS patronal sobre a folha de pagamento.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 13** ▸ **§ 3º** · LC 123/2006
+>
+> 📌 Optantes do Simples sujeitas ao Anexo IV, como vigilância e construção, ==recolhem== a contribuição patronal fora do DAS, logo nem todas estão dispensadas.
+>
+> 🔑 Simples Nacional · INSS patronal · folha de pagamento · optantes
+>
+> 🪤 A regra é a dispensa, mas atividades do Anexo IV recolhem a patronal à parte.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Suponha que determinado empresário tenha constituído uma empresa de pequeno porte e que tenha optado pelo regime do Simples Nacional, com base na Lei Complementar n.º 123/2006. Nesse caso, a empresa terá tratamento diferenciado e favorecido no que se refere ao recolhimento - A) de taxas estaduais, mas não de impostos municipais. - B) de taxas federais, mas não de taxas estaduais. - C) de contribuições federais, mas não de impostos municipais. - D) de impostos federais, mas não de contribuições federais. - E) de impostos estaduais, mas não de taxas federais. **Gabarito:** E. **Justificativa:** Simples dá tratamento favorecido a impostos estaduais, como o ICMS, e não a taxas federais, que ficam fora do recolhimento unificado.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Suponha que determinado empresário tenha constituído uma empresa de pequeno porte e que tenha optado pelo regime do Simples Nacional, com base na Lei Complementar n.º 123/2006. Nesse caso, a empresa terá tratamento diferenciado e favorecido no que se refere ao recolhimento
+>
+> - A) de taxas estaduais, mas não de impostos municipais.
+>
+> - B) de taxas federais, mas não de taxas estaduais.
+>
+> - C) de contribuições federais, mas não de impostos municipais.
+>
+> - D) de impostos federais, mas não de contribuições federais.
+>
+> - E) de impostos estaduais, mas não de taxas federais.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 13** · LC 123/2006
+>
+> 📌 Simples dá tratamento favorecido a ==impostos== estaduais, como o ICMS, e não a ~~taxas~~ federais, que ficam fora do recolhimento unificado.
+>
+> 🔑 Simples Nacional · impostos estaduais · taxas federais · empresa de pequeno porte
+>
+> 🪤 Abrange impostos e contribuições, mas nunca taxas.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; taxas não integram o recolhimento unificado, e o ISS municipal é abrangido.
+>
+> - Letra B: Errada; taxas, federais ou estaduais, ficam fora do regime.
+>
+> - Letra C: Errada; o ISS, imposto municipal, também é abrangido pelo regime.
+>
+> - Letra D: Errada; as contribuições federais também são abrangidas pelo recolhimento unificado.
+>
+> 💡 DAS: tributos sim, taxas não.
+>
 
 > **Pegadinha provável:** A regra é a dispensa, mas atividades do Anexo IV recolhem a patronal à parte.
 
@@ -5313,9 +9338,61 @@ III - PD: parcela a deduzir constante dos Anexos I a V desta Lei Complementar, (
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** A respeito das consequências tributárias dos contratos de prestação de serviços de vigilância armada com cessão de mão de obra, julgue o item a seguir. As microempresas e as empresas de pequeno porte que prestam serviço de vigilância mediante cessão de mão de obra não podem recolher impostos e contribuições pelo regime do Simples Nacional. **Gabarito:** Errado. **Justificativa:** ME e EPP de vigilância com cessão de mão de obra podem optar pelo Simples; não podem recolher é erro, pois a contribuição patronal é recolhida fora do DAS.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> A respeito das consequências tributárias dos contratos de prestação de serviços de vigilância armada com cessão de mão de obra, julgue o item a seguir. As microempresas e as empresas de pequeno porte que prestam serviço de vigilância mediante cessão de mão de obra não podem recolher impostos e contribuições pelo regime do Simples Nacional.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 18** ▸ **§ 5º-C** · LC 123/2006
+>
+> 📌 ME e EPP de vigilância com cessão de mão de obra ==podem optar== pelo Simples; ~~não podem recolher~~ é erro, pois a contribuição patronal é recolhida fora do DAS.
+>
+> 🔑 vigilância · cessão de mão de obra · Simples Nacional · impostos e contribuições
+>
+> ⚠️ A cessão de mão de obra em geral é vedada; a ressalva alcança construção, vigilância, limpeza, conservação e advocacia.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Para se enquadrar como microempreendedor individual (MEI), o empresário individual ou empreendedor deve atender alguns requisitos acumuladamente, sendo-lhe permitido - A) contratar no máximo um único empregado, que só pode ser remunerado com um salário-mínimo previsto em lei ou com o piso salarial da categoria profissional. - B) ser constituído na forma de startup. - C) ser optante pelo lucro presumido e seguir os requisitos da modalidade escolhida. - D) auferir receita bruta acumulada nos anos- calendários e em curso de até R$ 180 mil. - E) possuir dois ou mais estabelecimentos. **Gabarito:** A. **Justificativa:** MEI pode ter no máximo um empregado, que receba salário mínimo ou piso da categoria, e não lucro presumido nem vários estabelecimentos.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Para se enquadrar como microempreendedor individual (MEI), o empresário individual ou empreendedor deve atender alguns requisitos acumuladamente, sendo-lhe permitido
+>
+> - A) contratar no máximo um único empregado, que só pode ser remunerado com um salário-mínimo previsto em lei ou com o piso salarial da categoria profissional.
+>
+> - B) ser constituído na forma de startup.
+>
+> - C) ser optante pelo lucro presumido e seguir os requisitos da modalidade escolhida.
+>
+> - D) auferir receita bruta acumulada nos anos- calendários e em curso de até R$ 180 mil.
+>
+> - E) possuir dois ou mais estabelecimentos.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 18-C** · LC 123/2006
+>
+> 📌 MEI pode ter no máximo ==um empregado==, que receba salário mínimo ou piso da categoria, e não ~~lucro presumido~~ nem vários estabelecimentos.
+>
+> 🔑 microempreendedor individual · empregado · salário-mínimo · piso salarial
+>
+> ⚠️ Limite de receita do MEI e regras mudam por norma; conferir o vigente.
+>
+> 🪤 O empregado do MEI recebe salário mínimo ou piso; não é livre qualquer salário.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; startup não é requisito nem forma de constituição do MEI.
+>
+> - Letra C: Errada; o MEI é optante do Simples, e não do lucro presumido.
+>
+> - Letra D: Errada; o limite anual do MEI é de R$ 81 mil, sem prejuízo de conferir o vigente.
+>
+> - Letra E: Errada; o MEI não pode ter mais de um estabelecimento.
+>
 
 > **Pegadinha provável:** O empregado do MEI recebe salário mínimo ou piso; não é livre qualquer salário.
 
@@ -5336,9 +9413,59 @@ II - prova de quitação, regularidade ou inexistência de débito referente a t
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Os sócios de determinada sociedade empresária, devidamente registrada na entidade competente, e que desde sua criação aufere receita bruta anual abaixo de R$ 200.000,00, decidem pôr fim à sociedade. Considerando a situação hipotética precedente e as disposições da Lei Complementar (LC) n.º 123/2006, assinale a opção correta. - A) É facultado ao órgão estadual envolvido no fechamento da empresa exercer seu poder regulamentar e de polícia para instituir exigência documental condicionante para o ato de baixa, ainda que exceda os limites da essência da baixa. - B) Uma vez que a sociedade em questão é enquadrada como empresa de pequeno porte, o procedimento de baixa deverá ter trâmite especial e simplificado, preferencialmente eletrônico. - C) Ainda que a sociedade empresária tenha sido constituída sob a forma de sociedade por ações, ela poderá se beneficiar do tratamento diferenciado que lhe **Gabarito:** D. **Justificativa:** Na baixa, o órgão não pode exigir comprovação de regularidade dos prepostos com órgãos de classe, e não exigência documental adicional.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Os sócios de determinada sociedade empresária, devidamente registrada na entidade competente, e que desde sua criação aufere receita bruta anual abaixo de R$ 200.000,00, decidem pôr fim à sociedade. Considerando a situação hipotética precedente e as disposições da Lei Complementar (LC) n.º 123/2006, assinale a opção correta.
+>
+> - A) É facultado ao órgão estadual envolvido no fechamento da empresa exercer seu poder regulamentar e de polícia para instituir exigência documental condicionante para o ato de baixa, ainda que exceda os limites da essência da baixa.
+>
+> - B) Uma vez que a sociedade em questão é enquadrada como empresa de pequeno porte, o procedimento de baixa deverá ter trâmite especial e simplificado, preferencialmente eletrônico.
+>
+> - C) Ainda que a sociedade empresária tenha sido constituída sob a forma de sociedade por ações, ela poderá se beneficiar do tratamento diferenciado que lhe confere a LC n.º 123/2006.
+>
+> - D) O órgão estadual envolvido no fechamento da empresa não poderá exigir comprovação de regularidade dos prepostos dos empresários ou pessoas jurídicas com seus órgãos de classe como requisito para o deferimento do ato de baixa da empresa.
+>
+> - E) Por tratar-se de microempresa, os custos do procedimento de encerramento serão reduzidos em 80%, excluídas as contribuições relativas aos órgãos de registro.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 9** · LC 123/2006
+>
+> 📌 Na baixa, o órgão ==não pode exigir== comprovação de regularidade dos prepostos com órgãos de classe, e não ~~exigência documental adicional~~.
+>
+> 🔑 baixa · prepostos · órgãos de classe · receita bruta
+>
+> ⚠️ A vedação a sociedades por ações foi alterada por norma posterior; conferir o vigente.
+>
+> 🪤 Com receita abaixo de 360 mil o porte é microempresa, e não empresa de pequeno porte.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o órgão não pode criar exigência documental que exceda a essência da baixa.
+>
+> - Letra B: Errada; com receita abaixo de 360 mil o porte é microempresa, e não empresa de pequeno porte.
+>
+> - Letra C: Errada; a forma de sociedade por ações era vedada conforme a lei vigente à época da prova.
+>
+> - Letra E: Errada; a lei não prevê esse percentual de redução de custos para microempresa.
+>
 
-> **Como já foi cobrado (questão inédita):** Com base na Lei Complementar n.º 123/2006, julgue o item a seguir. A microempresa e a empresa de pequeno porte são dispensadas de registro no Registro Público de Empresas Mercantis ou no Registro Civil de Pessoas Jurídicas, por receberem tratamento jurídico diferenciado. **Gabarito:** Errado. **Justificativa:** ME e EPP têm tratamento diferenciado, mas não são dispensadas de registro; apenas há simplificação, e não dispensa.
+> **Como já foi cobrado (questão inédita)**
+>
+> Com base na Lei Complementar n.º 123/2006, julgue o item a seguir. A microempresa e a empresa de pequeno porte são dispensadas de registro no Registro Público de Empresas Mercantis ou no Registro Civil de Pessoas Jurídicas, por receberem tratamento jurídico diferenciado.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 9** ▸ **§ 1º** · LC 123/2006
+>
+> 📌 ME e EPP têm tratamento diferenciado, mas ==não são dispensadas== de ==registro==; apenas há simplificação, e não ~~dispensa~~.
+>
+> 🔑 microempresa · empresa de pequeno porte · Registro Público de Empresas Mercantis · Registro Civil de Pessoas Jurídicas
+>
 
 > **Pegadinha provável:** Com receita abaixo de 360 mil o porte é microempresa, e não empresa de pequeno porte.
 
@@ -5359,7 +9486,44 @@ V - que possua débito com o Instituto Nacional do Seguro Social - INSS, ou com 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** À luz do disposto na Lei Complementar n.º 123/2006 e em suas alterações, assinale a opção correta. - A) Para efeito de determinação da alíquota nominal para fins de cálculo do valor devido mensalmente pela microempresa ou empresa de pequeno porte optante pelo Simples Nacional, o sujeito passivo deve utilizar a receita bruta acumulada nos 24 meses anteriores ao do período de apuração. - B) Não poderá recolher os impostos e as contribuições na forma do Simples Nacional a empresa de pequeno porte que preste serviço de transporte intermunicipal e interestadual de passageiros, independentemente da modalidade do transporte. - C) Não poderá recolher os impostos e as contribuições na forma do Simples Nacional a microempresa ou a empresa de pequeno porte cujo titular ou sócio seja domiciliado no exterior. - D) Não poderá recolher os impostos e as contribuições na forma do Simples Nacional a micro **Gabarito:** C. **Justificativa:** Veda o Simples Nacional a ME ou EPP com sócio domiciliado no exterior, e não a que apura a alíquota pela receita de 24 meses.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> À luz do disposto na Lei Complementar n.º 123/2006 e em suas alterações, assinale a opção correta.
+>
+> - A) Para efeito de determinação da alíquota nominal para fins de cálculo do valor devido mensalmente pela microempresa ou empresa de pequeno porte optante pelo Simples Nacional, o sujeito passivo deve utilizar a receita bruta acumulada nos 24 meses anteriores ao do período de apuração.
+>
+> - B) Não poderá recolher os impostos e as contribuições na forma do Simples Nacional a empresa de pequeno porte que preste serviço de transporte intermunicipal e interestadual de passageiros, independentemente da modalidade do transporte.
+>
+> - C) Não poderá recolher os impostos e as contribuições na forma do Simples Nacional a microempresa ou a empresa de pequeno porte cujo titular ou sócio seja domiciliado no exterior.
+>
+> - D) Não poderá recolher os impostos e as contribuições na forma do Simples Nacional a microempresa que exerça atividade de produção ou venda no atacado de bebidas alcoólicas, ainda que produzidas por micro ou pequena empresa.
+>
+> - E) Poderá recolher os impostos e as contribuições na forma do Simples Nacional a microempresa ou empresa de pequeno porte que seja geradora ou comercializadora de energia elétrica.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 17** ▸ **II** · LC 123/2006
+>
+> 📌 Veda o Simples Nacional a ME ou EPP com ==sócio domiciliado no exterior==, e não ~~a que apura a alíquota pela receita de 24 meses~~.
+>
+> 🔑 domiciliado no exterior · Simples Nacional · energia elétrica · bebidas alcoólicas
+>
+> ⚠️ A lista de vedações tem exceções, como bebidas de micro e pequenos produtores e certos transportes.
+>
+> 🪤 A alíquota usa a receita dos 12 meses anteriores, e o transporte intermunicipal tem exceções.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a receita considerada é a dos 12 meses anteriores ao período de apuração, não 24.
+>
+> - Letra B: Errada; a vedação ao transporte intermunicipal e interestadual de passageiros tem exceções, logo não vale para qualquer modalidade.
+>
+> - Letra D: Errada; a vedação às bebidas alcoólicas exclui as produzidas ou vendidas no atacado por micro e pequenas empresas do setor.
+>
+> - Letra E: Errada; geração e comercialização de energia elétrica são vedadas, com exceção da micro e minigeração distribuída.
+>
 
 > **Pegadinha provável:** A alíquota usa a receita dos 12 meses anteriores, e o transporte intermunicipal tem exceções.
 
@@ -5390,7 +9554,22 @@ b) a partir de 1º de janeiro do ano-calendário subsequente, na hipótese de n�
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Com base nas disposições do Código Civil e da Lei Complementar (LC) n.º 123/2006, julgue o item que se segue. O fato de uma sociedade empresária classificada como empresa de pequeno porte e optante do tratamento jurídico diferenciado previsto na mencionada LC passar a ter como sócia pessoa jurídica distinta é causa de exclusão do respectivo regime diferenciado, a partir do mês seguinte ao da ocorrência da respectiva situação impeditiva. **Gabarito:** Certo. **Justificativa:** Sócia pessoa jurídica em EPP gera exclusão do regime a partir do mês seguinte ao da ocorrência da situação impeditiva.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Com base nas disposições do Código Civil e da Lei Complementar (LC) n.º 123/2006, julgue o item que se segue. O fato de uma sociedade empresária classificada como empresa de pequeno porte e optante do tratamento jurídico diferenciado previsto na mencionada LC passar a ter como sócia pessoa jurídica distinta é causa de exclusão do respectivo regime diferenciado, a partir do mês seguinte ao da ocorrência da respectiva situação impeditiva.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 31** · LC 123/2006
+>
+> 📌 Sócia pessoa jurídica em EPP gera ==exclusão== do regime a partir do mês seguinte ao da ocorrência da situação impeditiva.
+>
+> 🔑 pessoa jurídica · exclusão · mês seguinte · situação impeditiva
+>
+> 🪤 O efeito conta do mês seguinte à situação impeditiva, e não do ano seguinte.
+>
 
 > **Pegadinha provável:** O efeito conta do mês seguinte à situação impeditiva, e não do ano seguinte.
 
@@ -5405,7 +9584,42 @@ I - instaladas em área ou edificação desprovidas de regulação fundiária e 
 II - em residência do microempreendedor individual ou do titular ou sócio da ==microempresa== ou ==empresa de pequeno porte==, na hipótese em que a atividade não gere grande circulação de pessoas.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Com vistas a facilitar a instalação de microempresas, a Lei Complementar n.º 123/2004 permite ao município conceder alvará de funcionamento provisório, desde que - A) o imóvel seja de propriedade de qualquer dos sócios. - B) a edificação seja provida de regulação fundiária e imobiliária. - C) a microempresa não seja instalada em residência de sócio. - D) o grau de risco da atividade não seja alto. - E) a edificação possua habite-se. **Gabarito:** D. **Justificativa:** Alvará de funcionamento provisório exige que o grau de risco da atividade não seja alto, e não propriedade do imóvel ou habite-se.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Com vistas a facilitar a instalação de microempresas, a Lei Complementar n.º 123/2004 permite ao município conceder alvará de funcionamento provisório, desde que
+>
+> - A) o imóvel seja de propriedade de qualquer dos sócios.
+>
+> - B) a edificação seja provida de regulação fundiária e imobiliária.
+>
+> - C) a microempresa não seja instalada em residência de sócio.
+>
+> - D) o grau de risco da atividade não seja alto.
+>
+> - E) a edificação possua habite-se.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 7** · LC 123/2006
+>
+> 📌 Alvará de funcionamento provisório exige que o ==grau de risco== da atividade não seja alto, e não ~~propriedade do imóvel~~ ou habite-se.
+>
+> 🔑 alvará de funcionamento provisório · grau de risco · habite-se · microempresas
+>
+> 🪤 Habite-se e regularização fundiária não são requisitos; vale o risco da atividade.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a propriedade do imóvel por sócio não é requisito do alvará provisório.
+>
+> - Letra B: Errada; regularização fundiária e imobiliária não é requisito do alvará provisório.
+>
+> - Letra C: Errada; instalação em residência de sócio não impede o alvará provisório.
+>
+> - Letra E: Errada; o habite-se não é exigido para o alvará provisório.
+>
 
 > **Pegadinha provável:** Habite-se e regularização fundiária não são requisitos; vale o risco da atividade.
 
@@ -5424,18 +9638,42 @@ II - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Tendo como base as disposições da Lei Complementar n.º 123/2006, assinale a opção correta. - A) As empresas de pequeno porte que participem de licitações públicas estão dispensadas da apresentação da documentação relativa à regularidade fiscal e trabalhista. - B) A pessoa jurídica de cujo capital participe outra pessoa jurídica poderá beneficiar-se do Simples Nacional. - C) Processo de abertura, registro, alteração e baixa da empresa de pequeno porte, bem como qualquer exigência para o início de seu funcionamento, deverão ter trâmite especial e simplificado, preferencialmente eletrônico, opcional para o empreendedor. - D) Em relação ao parâmetro financeiro, considera-se empresa de pequeno porte aquela que aufira, em cada ano-calendário, receita bruta igual ou inferior a R$ 360.000. - E) O enquadramento/desenquadramento da sociedade empresária como empresa de pequeno porte implicará alter **Gabarito:** C. **Justificativa:** Abertura, registro, alteração e baixa têm trâmite especial e simplificado, preferencialmente eletrônico, opcional ao empreendedor, e não obrigatório.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Tendo como base as disposições da Lei Complementar n.º 123/2006, assinale a opção correta.
+>
+> - A) As empresas de pequeno porte que participem de licitações públicas estão dispensadas da apresentação da documentação relativa à regularidade fiscal e trabalhista.
+>
+> - B) A pessoa jurídica de cujo capital participe outra pessoa jurídica poderá beneficiar-se do Simples Nacional.
+>
+> - C) Processo de abertura, registro, alteração e baixa da empresa de pequeno porte, bem como qualquer exigência para o início de seu funcionamento, deverão ter trâmite especial e simplificado, preferencialmente eletrônico, opcional para o empreendedor.
+>
+> - D) Em relação ao parâmetro financeiro, considera-se empresa de pequeno porte aquela que aufira, em cada ano-calendário, receita bruta igual ou inferior a R$ 360.000.
+>
+> - E) O enquadramento/desenquadramento da sociedade empresária como empresa de pequeno porte implicará alteração em relação a contratos por ela anteriormente firmados.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · LC 123/2006
+>
+> 📌 Abertura, registro, alteração e baixa têm ==trâmite especial e simplificado==, preferencialmente eletrônico, opcional ao empreendedor, e não ~~obrigatório~~.
+>
+> 🔑 trâmite especial e simplificado · preferencialmente eletrônico · opcional · baixa
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a documentação de regularidade fiscal e trabalhista deve ser apresentada, com prazo para regularizar eventual restrição.
+>
+> - Letra B: Errada; pessoa jurídica com outra pessoa jurídica no capital é vedada ao Simples.
+>
+> - Letra D: Errada; R$ 360.000 é o limite da microempresa, e a EPP vai acima disso até o teto legal.
+>
+> - Letra E: Errada; o enquadramento ou desenquadramento não altera contratos anteriores.
+>
 
 **Palavras-chave:** simples nacional · microempresa · empresa de pequeno porte · receita bruta · microempresas · pessoa jurídica · capital · empresário individual
-
-**Banca / ano / quantidade**
-
-| Ano | Quantidade |
-|---|---|
-| 2024 | 16 |
-| 2023 | 11 |
-| 2025 | 7 |
-| 2026 | 3 |
 
 **O que a banca cobra**
 
@@ -5500,9 +9738,43 @@ II - tenham o uso autorizado pela Secretaria de Fazenda e Planejamento.
 § 3° O prazo para o aproveitamento do ==crédito presumido do ICMS== ou da compensação com o ISS devido será de, no máximo, vinte e quatro meses a contar do mês subsequente ao da efetiva utilização do equipamento autorizado.
 
 
-> **Como já foi cobrado (questão inédita):** Aos contribuintes exclusivos de ISS, o benefício do PróECF é estendido sob a forma de compensação com o imposto devido, em até 82% do valor de aquisição dos equipamentos. **Gabarito:** Certo. **Justificativa:** Contribuinte exclusivo de ISS recebe o benefício como compensação com o imposto devido, em até 82% da aquisição.
+> **Como já foi cobrado (questão inédita)**
+>
+> Aos contribuintes exclusivos de ISS, o benefício do PróECF é estendido sob a forma de compensação com o imposto devido, em até 82% do valor de aquisição dos equipamentos.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** ▸ **§ 2º** · LC 53/1997
+>
+> 📌 Contribuinte exclusivo de ==ISS== recebe o benefício como ==compensação== com o imposto devido, em até 82% da aquisição.
+>
+> 🔑 exclusivos de ISS · PróECF · compensação · 82%
+>
+> ⚠️ Conferir o percentual vigente.
+>
+> 🪤 Item Certo: o ISS usa compensação, e não crédito presumido de ICMS.
+>
 
-> **Como já foi cobrado (questão inédita):** O prazo para o aproveitamento do crédito presumido do ICMS ou da compensação com o ISS devido será de, no máximo, vinte e quatro meses, contados do mês subsequente ao da efetiva utilização do equipamento autorizado. **Gabarito:** Certo. **Justificativa:** Aproveitamento do crédito ou da compensação em até vinte e quatro meses, do mês seguinte ao da utilização do equipamento.
+> **Como já foi cobrado (questão inédita)**
+>
+> O prazo para o aproveitamento do crédito presumido do ICMS ou da compensação com o ISS devido será de, no máximo, vinte e quatro meses, contados do mês subsequente ao da efetiva utilização do equipamento autorizado.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · LC 53/1997
+>
+> 📌 Aproveitamento do crédito ou da compensação em ==até vinte e quatro meses==, do mês seguinte ao da utilização do equipamento.
+>
+> 🔑 crédito presumido do ICMS · compensação com o ISS · vinte e quatro meses
+>
+> ⚠️ Conferir o prazo vigente.
+>
+> 🪤 Item Certo: o prazo conta do mês subsequente à efetiva utilização.
+>
 
 > **Pegadinha provável:** Item Certo: o ISS usa compensação, e não crédito presumido de ICMS.
 
@@ -5517,9 +9789,37 @@ Art. 2° - Qualquer outro ==meio de emissão== de documento fiscal, inclusive o 
 § 3° Nos casos de roubo ou de furto do equipamento emissor de cupom fiscal - ECF, fica assegurado ao contribuinte o beneficio de que trata o art. 3° para a aquisição de novo equipamento.
 
 
-> **Como já foi cobrado (questão inédita):** A utilização de meio de emissão de documento fiscal diverso do ECF, inclusive o manual, somente é admitida mediante expressa autorização da Secretaria de Fazenda e Planejamento. **Gabarito:** Certo. **Justificativa:** Outro meio de emissão, inclusive o manual, só com autorização expressa da Secretaria de Fazenda.
+> **Como já foi cobrado (questão inédita)**
+>
+> A utilização de meio de emissão de documento fiscal diverso do ECF, inclusive o manual, somente é admitida mediante expressa autorização da Secretaria de Fazenda e Planejamento.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · LC 53/1997
+>
+> 📌 Outro meio de emissão, inclusive o ==manual==, só com ==autorização expressa== da Secretaria de Fazenda.
+>
+> 🔑 meio de emissão · manual · expressa autorização
+>
+> 🪤 Item Certo: até o meio manual exige autorização expressa, não é livre.
+>
 
-> **Como já foi cobrado (questão inédita):** Os equipamentos não autorizados que possibilitem o registro ou o processamento de dados relativos a operações com mercadorias serão sempre apreendidos pela fiscalização tributária, mesmo que a vistoria in loco não aponte indícios de fraude ou sonegação fiscal. **Gabarito:** Errado. **Justificativa:** Equipamento não autorizado é apreendido sempre, mesmo sem indício de fraude; a vistoria sem indícios afasta a apreensão.
+> **Como já foi cobrado (questão inédita)**
+>
+> Os equipamentos não autorizados que possibilitem o registro ou o processamento de dados relativos a operações com mercadorias serão sempre apreendidos pela fiscalização tributária, mesmo que a vistoria in loco não aponte indícios de fraude ou sonegação fiscal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · LC 53/1997
+>
+> 📌 Equipamento não autorizado é apreendido ~~sempre~~, mesmo sem indício de fraude; a ==vistoria== sem indícios afasta a apreensão.
+>
+> 🔑 equipamentos não autorizados · apreendidos · vistoria in loco · sonegação fiscal
+>
 
 > **Pegadinha provável:** Item Certo: até o meio manual exige autorização expressa, não é livre.
 
@@ -5542,9 +9842,37 @@ II - fusão, cisão, incorporação ou venda do estabelecimento ou fundo de com�
 III - baixa de inscrição no Cadastro Fiscal do Distrito Federal, situação em que o aproveitamento ou a compensação será equivalente a 1/24 (um vinte e quatro avos) do beneficio auferido por mês de efetiva utilização do equipamento.
 
 
-> **Como já foi cobrado (questão inédita):** Em caso de roubo ou furto do ECF, o contribuinte mantém assegurado o benefício do PróECF para a aquisição de novo equipamento. **Gabarito:** Certo. **Justificativa:** No roubo ou furto do ECF, o contribuinte mantém o benefício do PróECF para novo equipamento.
+> **Como já foi cobrado (questão inédita)**
+>
+> Em caso de roubo ou furto do ECF, o contribuinte mantém assegurado o benefício do PróECF para a aquisição de novo equipamento.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · LC 53/1997
+>
+> 📌 No ==roubo ou furto== do ECF, o contribuinte ==mantém== o benefício do PróECF para novo equipamento.
+>
+> 🔑 roubo ou furto · PróECF · novo equipamento
+>
+> 🪤 Item Certo: o furto ou roubo não faz perder o benefício.
+>
 
-> **Como já foi cobrado (questão inédita):** Se o contribuinte beneficiário alienar o equipamento incentivado em prazo inferior a dois anos da data da autorização de seu uso, deverá estornar integralmente os créditos fiscais de ICMS no período de apuração em que ocorrer o fato, sendo vedada a atualização monetária desse estorno. **Gabarito:** Errado. **Justificativa:** Alienação do equipamento em menos de dois anos gera estorno dos créditos, e não vedada a atualização monetária.
+> **Como já foi cobrado (questão inédita)**
+>
+> Se o contribuinte beneficiário alienar o equipamento incentivado em prazo inferior a dois anos da data da autorização de seu uso, deverá estornar integralmente os créditos fiscais de ICMS no período de apuração em que ocorrer o fato, sendo vedada a atualização monetária desse estorno.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · LC 53/1997
+>
+> 📌 Alienação do equipamento em menos de dois anos gera ==estorno== dos créditos, e não ~~vedada a atualização monetária~~.
+>
+> 🔑 alienar o equipamento · dois anos · estornar · atualização monetária
+>
 
 > **Pegadinha provável:** Item Certo: o furto ou roubo não faz perder o benefício.
 
@@ -5555,7 +9883,24 @@ Art. 1° - As empresas que exercem a atividade de ==venda ou revenda de bens a v
 Parágrafo único. O disposto neste artigo observará convénio a ser celebrado no âmbito do Conselho de Política Fazendária - CONFAZ, a ser implementado por ato do Secretário de Fazenda e Planejamento, cujas regras se estenderão ao Imposto sobre Serviços - ISS.
 
 
-> **Como já foi cobrado (questão inédita):** As empresas que exercem a atividade de venda ou revenda de bens a varejo, bem como as empresas prestadoras de serviços, estão obrigadas ao uso de equipamento emissor de cupom fiscal (ECF). **Gabarito:** Certo. **Justificativa:** Varejistas e prestadores de serviços estão obrigados ao uso de ECF.
+> **Como já foi cobrado (questão inédita)**
+>
+> As empresas que exercem a atividade de venda ou revenda de bens a varejo, bem como as empresas prestadoras de serviços, estão obrigadas ao uso de equipamento emissor de cupom fiscal (ECF).
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · LC 53/1997
+>
+> 📌 Varejistas e ==prestadores de serviços== estão obrigados ao uso de ==ECF==.
+>
+> 🔑 venda ou revenda de bens a varejo · prestadoras de serviços · ECF
+>
+> 🪤 Item Certo: a obrigação abrange também prestadores de serviços, não só o comércio varejista.
+>
+> 💡 Varejo e serviço: os dois usam ECF.
+>
 
 > **Pegadinha provável:** Item Certo: a obrigação abrange também prestadores de serviços, não só o comércio varejista.
 
@@ -5572,7 +9917,22 @@ III - deixar de recolher ou recolher a menor o imposto devido.
 Parágrafo único. O contribuinte que tiver cassado o beneficio do ==PróECF== deverá recolher o valor do benefício atualizado monetariamente na forma da legislação específica, sem prejuízo da sanção cabível.
 
 
-> **Como já foi cobrado (questão inédita):** Perderá o benefício do PróECF o contribuinte que utilizar o equipamento com lacre rompido ou violado, deixar de emitir e entregar ao consumidor o cupom fiscal ou deixar de recolher, ou recolher a menor, o imposto devido. **Gabarito:** Certo. **Justificativa:** Perde o PróECF quem usa ECF com lacre rompido, não emite cupom ou recolhe imposto a menor.
+> **Como já foi cobrado (questão inédita)**
+>
+> Perderá o benefício do PróECF o contribuinte que utilizar o equipamento com lacre rompido ou violado, deixar de emitir e entregar ao consumidor o cupom fiscal ou deixar de recolher, ou recolher a menor, o imposto devido.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5** · LC 53/1997
+>
+> 📌 Perde o PróECF quem usa ECF com ==lacre rompido==, não emite cupom ou recolhe imposto a menor.
+>
+> 🔑 lacre rompido · cupom fiscal · recolher a menor · PróECF
+>
+> 🪤 Item Certo: qualquer das três condutas basta para perder o benefício.
+>
 
 > **Pegadinha provável:** Item Certo: qualquer das três condutas basta para perder o benefício.
 
@@ -5583,7 +9943,20 @@ Art. 7° - Os efeitos do ==PróECF== cessarão decorridos cento e oitenta dias d
 Parágrafo único. O prazo de que trata este artigo poderá ser prorrogado por ato do Secretário de Fazenda e Planejamento.
 
 
-> **Como já foi cobrado (questão inédita):** Os efeitos do PróECF cessarão decorridos cento e vinte dias da implementação da obrigatoriedade da utilização do equipamento, prazo que não admite prorrogação. **Gabarito:** Errado. **Justificativa:** Efeitos do PróECF cessam em cento e vinte dias, mas o prazo admite prorrogação, e não não admite.
+> **Como já foi cobrado (questão inédita)**
+>
+> Os efeitos do PróECF cessarão decorridos cento e vinte dias da implementação da obrigatoriedade da utilização do equipamento, prazo que não admite prorrogação.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 7** · LC 53/1997
+>
+> 📌 Efeitos do PróECF cessam em cento e vinte dias, mas o prazo ==admite prorrogação==, e não ~~não admite~~.
+>
+> 🔑 PróECF · cento e vinte dias · prorrogação
+>
 
 **Palavras-chave:** próecf · crédito presumido do icms · venda ou revenda de bens a varejo · prestadoras de serviços · meio de emissão · manual · expressa autorização · equipamentos não autorizados
 
@@ -5745,9 +10118,37 @@ II - ==entidade== - a unidade de atuação dotada de ==personalidade jurídica==
 III - ==autoridade== - o servidor ou agente público dotado de ==poder de decisão==.
 
 
-> **Como já foi cobrado (questão inédita):** As normas do processo administrativo federal aplicam-se também aos órgãos dos Poderes Legislativo e Judiciário da União, quando estes estiverem no desempenho de função administrativa. **Gabarito:** Certo. **Justificativa:** A lei do processo administrativo federal alcança Legislativo e Judiciário da União quando exercem função administrativa.
+> **Como já foi cobrado (questão inédita)**
+>
+> As normas do processo administrativo federal aplicam-se também aos órgãos dos Poderes Legislativo e Judiciário da União, quando estes estiverem no desempenho de função administrativa.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** ▸ **§ 1º** · Lei 9.784/1999
+>
+> 📌 A lei do processo administrativo federal alcança ==Legislativo e Judiciário== da União quando exercem ==função administrativa==.
+>
+> 🔑 Poderes Legislativo e Judiciário · função administrativa · processo administrativo federal
+>
+> 🪤 Item Certo: o critério é a função administrativa, não o Poder.
+>
 
-> **Como já foi cobrado (questão inédita):** Para fins da lei do processo administrativo, autoridade é a unidade de atuação dotada de personalidade jurídica, ao passo que entidade é o servidor ou agente público dotado de poder de decisão. **Gabarito:** Errado. **Justificativa:** Autoridade é o servidor ou agente com poder de decisão, e entidade é a unidade com personalidade jurídica; o item inverteu os conceitos.
+> **Como já foi cobrado (questão inédita)**
+>
+> Para fins da lei do processo administrativo, autoridade é a unidade de atuação dotada de personalidade jurídica, ao passo que entidade é o servidor ou agente público dotado de poder de decisão.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** ▸ **§ 2º** · Lei 9.784/1999
+>
+> 📌 ==Autoridade== é o servidor ou agente com poder de decisão, e ~~entidade~~ é a unidade com personalidade jurídica; o item inverteu os conceitos.
+>
+> 🔑 autoridade · entidade · personalidade jurídica · poder de decisão
+>
 
 > **Pegadinha provável:** Item Certo: o critério é a função administrativa, não o Poder.
 
@@ -5784,9 +10185,37 @@ XII - impulsão, de ofício, do processo administrativo, sem prejuízo da atuaç
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** Nos processos administrativos, deve-se observar o critério de atendimento a fins de interesse geral, sendo vedada a renúncia total ou parcial de poderes ou competências, salvo autorização em lei. **Gabarito:** Certo. **Justificativa:** Exige-se atendimento a fins de interesse geral, vedada a renúncia de poderes ou competências, salvo autorização em lei.
+> **Como já foi cobrado (questão inédita)**
+>
+> Nos processos administrativos, deve-se observar o critério de atendimento a fins de interesse geral, sendo vedada a renúncia total ou parcial de poderes ou competências, salvo autorização em lei.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** ▸ **parágrafo único** · Lei 9.784/1999
+>
+> 📌 Exige-se atendimento a fins de ==interesse geral==, vedada a ==renúncia== de poderes ou competências, salvo autorização em lei.
+>
+> 🔑 interesse geral · renúncia total ou parcial · autorização em lei
+>
+> 🪤 Item Certo: a renúncia de competência só é possível se a lei autorizar.
+>
 
-> **Como já foi cobrado (questão inédita):** A interpretação da norma administrativa deve buscar a forma que melhor garanta o atendimento do fim público, sendo admitida a aplicação retroativa de nova interpretação quando esta for mais benéfica à Administração. **Gabarito:** Errado. **Justificativa:** Nova interpretação da norma administrativa não retroage, e não admite aplicação retroativa nem em benefício da Administração.
+> **Como já foi cobrado (questão inédita)**
+>
+> A interpretação da norma administrativa deve buscar a forma que melhor garanta o atendimento do fim público, sendo admitida a aplicação retroativa de nova interpretação quando esta for mais benéfica à Administração.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** ▸ **parágrafo único** · Lei 9.784/1999
+>
+> 📌 Nova interpretação da norma administrativa ==não retroage==, e não ~~admite aplicação retroativa~~ nem em benefício da Administração.
+>
+> 🔑 interpretação da norma administrativa · fim público · aplicação retroativa
+>
 
 > **Pegadinha provável:** Item Certo: a renúncia de competência só é possível se a lei autorizar.
 
@@ -5807,9 +10236,35 @@ V - data e assinatura do requerente ou de seu representante.
 Parágrafo único. É vedada à Administração a recusa imotivada de recebimento de documentos, devendo o servidor orientar o interessado quanto ao suprimento de eventuais falhas.
 
 
-> **Como já foi cobrado (questão inédita):** É vedada à Administração a recusa imotivada de recebimento de documentos, devendo o servidor orientar o interessado quanto ao suprimento de eventuais falhas. **Gabarito:** Certo. **Justificativa:** É vedada a recusa imotivada de recebimento de documentos, e o servidor deve orientar o interessado sobre o suprimento de falhas.
+> **Como já foi cobrado (questão inédita)**
+>
+> É vedada à Administração a recusa imotivada de recebimento de documentos, devendo o servidor orientar o interessado quanto ao suprimento de eventuais falhas.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6º** ▸ **Parágrafo único** · Lei 9.784/1999
+>
+> 📌 É vedada a ==recusa imotivada== de recebimento de documentos, e o servidor deve ==orientar== o interessado sobre o suprimento de falhas.
+>
+> 🔑 recusa imotivada · recebimento de documentos · suprimento de eventuais falhas
+>
 
-> **Como já foi cobrado (questão inédita):** O requerimento inicial do interessado deve sempre ser formulado por escrito, sem exceção, sendo vedada a admissão de solicitação oral no processo administrativo. **Gabarito:** Errado. **Justificativa:** O requerimento inicial é, em regra, escrito, mas solicitação oral é admitida nos casos em que a norma permitir; não é sempre escrito, sem exceção.
+> **Como já foi cobrado (questão inédita)**
+>
+> O requerimento inicial do interessado deve sempre ser formulado por escrito, sem exceção, sendo vedada a admissão de solicitação oral no processo administrativo.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6º** · Lei 9.784/1999
+>
+> 📌 O requerimento inicial é, em regra, escrito, mas ==solicitação oral== é admitida nos casos em que a norma permitir; não é ~~sempre escrito, sem exceção~~.
+>
+> 🔑 requerimento inicial · por escrito · solicitação oral · sem exceção
+>
 
 **Art. 3 · Lei 9.784**
 
@@ -5824,7 +10279,22 @@ III - formular alegações e apresentar documentos antes da decisão, os quais s
 IV - fazer-se assistir, facultativamente, por advogado, salvo quando obrigatória a representação, por força de lei.
 
 
-> **Como já foi cobrado (questão inédita):** O administrado tem o direito de fazer-se assistir por advogado de forma facultativa, salvo quando a representação for obrigatória por força de lei. **Gabarito:** Certo. **Justificativa:** O administrado pode fazer-se assistir por advogado de forma facultativa, salvo quando a lei tornar obrigatória a representação.
+> **Como já foi cobrado (questão inédita)**
+>
+> O administrado tem o direito de fazer-se assistir por advogado de forma facultativa, salvo quando a representação for obrigatória por força de lei.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3º** ▸ **IV** · Lei 9.784/1999
+>
+> 📌 O administrado pode fazer-se assistir por ==advogado== de forma ==facultativa==, salvo quando a lei tornar obrigatória a representação.
+>
+> 🔑 assistir por advogado · facultativa · representação for obrigatória
+>
+> 💡 Advogado é facultativo; só é obrigatório se a lei exigir.
+>
 
 **Art. 4 · Lei 9.784**
 
@@ -5839,7 +10309,20 @@ III - não agir de modo temerário;
 IV - prestar as informações que lhe forem solicitadas e colaborar para o esclarecimento dos fatos.
 
 
-> **Como já foi cobrado (questão inédita):** Constitui dever do administrado perante a Administração expor os fatos conforme a verdade, proceder com lealdade, urbanidade e boa-fé, não agir de modo temerário e prestar as informações solicitadas, colaborando para o esclarecimento dos fatos. **Gabarito:** Certo. **Justificativa:** Os deveres do administrado incluem verdade, lealdade, urbanidade, boa-fé, não agir de modo temerário e colaborar com o esclarecimento dos fatos.
+> **Como já foi cobrado (questão inédita)**
+>
+> Constitui dever do administrado perante a Administração expor os fatos conforme a verdade, proceder com lealdade, urbanidade e boa-fé, não agir de modo temerário e prestar as informações solicitadas, colaborando para o esclarecimento dos fatos.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4º** · Lei 9.784/1999
+>
+> 📌 Os ==deveres== do administrado incluem verdade, lealdade, urbanidade, boa-fé, não agir de modo ==temerário== e colaborar com o esclarecimento dos fatos.
+>
+> 🔑 expor os fatos conforme a verdade · boa-fé · temerário · colaborando
+>
 
 **Art. 13 · Lei 9.784**
 
@@ -5852,7 +10335,22 @@ II - a decisão de recursos administrativos;
 III - as matérias de competência exclusiva do órgão ou ==autoridade==.
 
 
-> **Como já foi cobrado (questão inédita):** A decisão de recursos administrativos pode ser objeto de delegação de competência, desde que o ato de delegação seja publicado no meio oficial e especifique os limites da atuação do delegado. **Gabarito:** Errado. **Justificativa:** A decisão de recursos administrativos não pode ser objeto de delegação, ainda que o ato seja publicado e fixe limites; a delegação é permitida só para outras matérias.
+> **Como já foi cobrado (questão inédita)**
+>
+> A decisão de recursos administrativos pode ser objeto de delegação de competência, desde que o ato de delegação seja publicado no meio oficial e especifique os limites da atuação do delegado.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 13** ▸ **II** · Lei 9.784/1999
+>
+> 📌 A decisão de ==recursos administrativos== não pode ser objeto de delegação, ainda que o ato seja publicado e fixe limites; a delegação é ~~permitida~~ só para outras matérias.
+>
+> 🔑 decisão de recursos administrativos · delegação de competência · meio oficial
+>
+> 💡 Indelegáveis: atos normativos, recursos e competência exclusiva.
+>
 
 **Art. 14 · Lei 9.784**
 
@@ -5865,7 +10363,22 @@ III - as matérias de competência exclusiva do órgão ou ==autoridade==.
 § 3o As decisões adotadas por delegação devem mencionar explicitamente esta qualidade e considerar-se-ão editadas pelo delegado.
 
 
-> **Como já foi cobrado (questão inédita):** As decisões adotadas por delegação devem mencionar explicitamente essa qualidade e consideram-se editadas pelo delegante, que permanece como autor do ato. **Gabarito:** Errado. **Justificativa:** A decisão por delegação deve mencionar essa qualidade e considera-se editada pelo delegado, não pelo delegante.
+> **Como já foi cobrado (questão inédita)**
+>
+> As decisões adotadas por delegação devem mencionar explicitamente essa qualidade e consideram-se editadas pelo delegante, que permanece como autor do ato.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 14** ▸ **§ 3º** · Lei 9.784/1999
+>
+> 📌 A decisão por delegação deve mencionar essa qualidade e considera-se editada pelo ==delegado==, não pelo ~~delegante~~.
+>
+> 🔑 decisões adotadas por delegação · mencionar explicitamente · editadas pelo delegante
+>
+> 💡 Delegou, o delegado responde pelo ato.
+>
 
 **Palavras-chave:** poderes legislativo e judiciário · função administrativa · processo administrativo federal · autoridade · entidade · personalidade jurídica · poder de decisão · interesse geral
 

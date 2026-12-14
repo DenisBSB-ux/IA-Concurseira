@@ -47,9 +47,57 @@ V - o ==pluralismo político==.
 Parágrafo único. Ninguém será discriminado ou prejudicado em razão de nascimento, idade, etnia, raça, cor, sexo, características genéticas, estado civil, trabalho rural ou urbano, religião, convicções políticas ou filosóficas, orientação sexual, deficiência física, imunológica, sensorial ou mental, por ter cumprido pena, nem por qualquer particularidade ou condição, observada a Constituição Federal. (Parágrafo alterado(a) pelo(a) Emenda à Lei Orgânica 65 de 30/08/2013)
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Julgue o item a respeito da Lei Orgânica do Distrito Federal (LODF), considerando, quando cabível, o entendimento do Supremo Tribunal Federal (STF). Em seu título inicial, a LODF reproduz os princípios fundamentais, com as devidas adaptações à posição federativa do Distrito Federal (DF), bem como a quase totalidade dos direitos e das garantias fundamentais previstos na Constituição Federal de 1988. **Gabarito:** Errado. **Justificativa:** O título inicial adapta os princípios fundamentais da Constituição, mas não reproduz a quase totalidade dos direitos e garantias.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Julgue o item a respeito da Lei Orgânica do Distrito Federal (LODF), considerando, quando cabível, o entendimento do Supremo Tribunal Federal (STF). Em seu título inicial, a LODF reproduz os princípios fundamentais, com as devidas adaptações à posição federativa do Distrito Federal (DF), bem como a quase totalidade dos direitos e das garantias fundamentais previstos na Constituição Federal de 1988.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** · LODF
+>
+> 📌 O título inicial adapta os ==princípios fundamentais== da Constituição, mas não reproduz a ~~quase totalidade~~ dos direitos e garantias.
+>
+> 🔑 título inicial · princípios fundamentais · direitos e das garantias fundamentais
+>
+> ⚠️ Conferir o gabarito. O tema depende do entendimento do STF sobre normas de reprodução, e o texto carregado não o resolve.
+>
 
-> **Como já foi cobrado — IDECAN, Oficial Bombeiro Militar / 2025:** Em se tratando das disposições presentes na Lei Orgânica do Distrito Federal, de 8 de junho de 1993, assinale a alternativa que indique corretamente um dos valores fundamentais do Distrito Federal. a) a preservação de sua autonomia como unidade federativa. b) garantir e promover os direitos humanos assegurados na Constituição Federal e na Declaração Universal dos Direitos Humanos dos cidadãos. c) assegurar ao cidadão o exercício dos direitos de iniciativa que lhe couberem, relativos ao controle da legalidade e legitimidade dos atos do Poder Público e da eficácia dos serviços públicos internos. d) preservar os interesses gerais e coletivos metaindividuais. - A) a preservação de sua autonomia como unidade federativa. - B) garantir e promover os direitos humanos assegurados na Constituição Federal e na Declaração Universal dos Direitos Humanos dos cidadãos. - C) assegurar ao cidadão o exerc **Gabarito:** A. **Justificativa:** Entre os valores fundamentais está a preservação da autonomia federativa; as demais opções são objetivos prioritários redigidos como valores, e não valores.
+> **Como já foi cobrado — IDECAN, Oficial Bombeiro Militar / 2025**
+>
+> Em se tratando das disposições presentes na Lei Orgânica do Distrito Federal, de 8 de junho de 1993, assinale a alternativa que indique corretamente um dos valores fundamentais do Distrito Federal. a) a preservação de sua autonomia como unidade federativa. b) garantir e promover os direitos humanos assegurados na Constituição Federal e na Declaração Universal dos Direitos Humanos dos cidadãos. c) assegurar ao cidadão o exercício dos direitos de iniciativa que lhe couberem, relativos ao controle da legalidade e legitimidade dos atos do Poder Público e da eficácia dos serviços públicos internos. d) preservar os interesses gerais e coletivos metaindividuais.
+>
+> - A) a preservação de sua autonomia como unidade federativa.
+>
+> - B) garantir e promover os direitos humanos assegurados na Constituição Federal e na Declaração Universal dos Direitos Humanos dos cidadãos.
+>
+> - C) assegurar ao cidadão o exercício dos direitos de iniciativa que lhe couberem, relativos ao controle da legalidade e legitimidade dos atos do Poder Público e da eficácia dos serviços públicos internos.
+>
+> - D) preservar os interesses gerais e coletivos metaindividuais.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** ▸ **I** · LODF
+>
+> 📌 Entre os valores fundamentais está a ==preservação da autonomia== federativa; as demais opções são ==objetivos prioritários== redigidos como valores, e não ~~valores~~.
+>
+> 🔑 valores fundamentais · autonomia como unidade federativa · objetivos prioritários
+>
+> 🪤 Direitos humanos, controle de legalidade e interesse coletivo vêm com ar de valor, mas são objetivos.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; direitos humanos da Constituição e da Declaração Universal são o primeiro dos objetivos do DF.
+>
+> - Letra C: Errada; o controle de legalidade pelo cidadão é objetivo, e o adjetivo “internos” nem consta do texto.
+>
+> - Letra D: Errada; interesses gerais e coletivos são objetivo, e “metaindividuais” não consta do texto.
+>
+> 💡 Cinco valores: autonomia, cidadania, dignidade, trabalho e livre iniciativa, pluralismo político.
+>
 
 > **Pegadinha provável:** Direitos humanos, controle de legalidade e interesse coletivo vêm com ar de valor, mas são objetivos.
 
@@ -80,18 +128,90 @@ X - assegurar, por parte do poder público, a proteção individualizada à vida
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Julgue o item a seguir, com base no que dispõe a Lei Orgânica do Distrito Federal (LODF) a respeito de Internet. A promoção do direito de acesso à Internet insere-se entre os objetivos prioritários do Distrito Federal. **Gabarito:** Certo. **Justificativa:** O direito de acesso à Internet é objetivo prioritário do DF, ao lado da inclusão digital.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Julgue o item a seguir, com base no que dispõe a Lei Orgânica do Distrito Federal (LODF) a respeito de Internet. A promoção do direito de acesso à Internet insere-se entre os objetivos prioritários do Distrito Federal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3º** ▸ **XIV** · LODF
+>
+> 📌 O ==direito de acesso à Internet== é objetivo prioritário do DF, ao lado da inclusão digital.
+>
+> 🔑 acesso à Internet · objetivos prioritários
+>
 
-> **Como já foi cobrado — CEBRASPE / 2022:** Acerca dos fundamentos da organização dos Poderes e do Distrito Federal, julgue o seguinte item. Cabe ao poder público proteger, de forma individualizada, a vida e a integridade física e psicológica das vítimas e testemunhas de infrações penais, bem como de seus respectivos familiares. **Gabarito:** Certo. **Justificativa:** Cabe ao poder público a proteção individualizada à vida e à integridade de vítimas, testemunhas e seus familiares.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> Acerca dos fundamentos da organização dos Poderes e do Distrito Federal, julgue o seguinte item. Cabe ao poder público proteger, de forma individualizada, a vida e a integridade física e psicológica das vítimas e testemunhas de infrações penais, bem como de seus respectivos familiares.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3º** ▸ **X** · LODF
+>
+> 📌 Cabe ao poder público a proteção ==individualizada== à vida e à integridade de vítimas, testemunhas e seus familiares.
+>
+> 🔑 vítimas e testemunhas · individualizada · familiares
+>
 
 **Art. 4 · LODF**
 
 **Art. 4º** É assegurado o exercício do ==direito de petição== ou representação, independentemente de pagamento de taxas ou emolumentos, ou de garantia de instância.
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** É assegurado o exercício do direito de petição ou representação, desde que tenha ocorrido o pagamento de taxas ou emolumentos, ou de garantia de instância. **Gabarito:** Errado. **Justificativa:** O direito de petição ou representação é assegurado independentemente de pagamento de taxas, emolumentos ou garantia de instância.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> É assegurado o exercício do direito de petição ou representação, desde que tenha ocorrido o pagamento de taxas ou emolumentos, ou de garantia de instância.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4º** · LODF
+>
+> 📌 O direito de petição ou representação é assegurado independentemente de pagamento de taxas, emolumentos ou garantia de instância.
+>
+> 🔑 direito de petição · taxas e emolumentos · garantia de instância
+>
+> 💡 Petição é de graça.
+>
 
-> **Como já foi cobrado — IBFC, Assistente de Atividades de Trânsito / 2022:** Com relação aos Fundamentos da Organização dos Poderes e do Distrito Federal previstos na Lei Orgânica do DF, analise as afirmativas a seguir e dê valores de Verdadeiro (V) ou Falso (F). ( ) A soberania popular será exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos e, nos termos da lei, mediante plebiscito, referendo e iniciativa popular. ( ) Ninguém será discriminado ou prejudicado em razão de nascimento, idade, etnia, raça, cor, sexo, características genéticas, estado civil, trabalho rural ou urbano, religião, convicções políticas ou filosóficas, orientação sexual, deficiência física, imunológica, sensorial ou mental, por ter cumprido pena, nem por qualquer particularidade ou condição, observada a Constituição Federal. ( ) É assegurado o exercício do direito de petição ou representação, caso haja o pagamento das taxas ou emolumentos. Assinale a a **Gabarito:** D. **Justificativa:** O direito de petição é assegurado independentemente de taxas ou emolumentos, e não mediante pagamento; as duas primeiras assertivas reproduzem o texto.
+> **Como já foi cobrado — IBFC, Assistente de Atividades de Trânsito / 2022**
+>
+> Com relação aos Fundamentos da Organização dos Poderes e do Distrito Federal previstos na Lei Orgânica do DF, analise as afirmativas a seguir e dê valores de Verdadeiro (V) ou Falso (F). ( ) A soberania popular será exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos e, nos termos da lei, mediante plebiscito, referendo e iniciativa popular. ( ) Ninguém será discriminado ou prejudicado em razão de nascimento, idade, etnia, raça, cor, sexo, características genéticas, estado civil, trabalho rural ou urbano, religião, convicções políticas ou filosóficas, orientação sexual, deficiência física, imunológica, sensorial ou mental, por ter cumprido pena, nem por qualquer particularidade ou condição, observada a Constituição Federal. ( ) É assegurado o exercício do direito de petição ou representação, caso haja o pagamento das taxas ou emolumentos. Assinale a alternativa que apresenta a sequência correta de cima para baixo. a) V - V - V b) V - F - V c) F - F - V d) V - V - F
+>
+> - A) V - V - V
+>
+> - B) V - F - V
+>
+> - C) F - F - V
+>
+> - D) V - V - F
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4º** · LODF
+>
+> 📌 O direito de petição é assegurado ==independentemente de taxas== ou emolumentos, e não ~~mediante pagamento~~; as duas primeiras assertivas reproduzem o texto.
+>
+> 🔑 direito de petição · taxas ou emolumentos · soberania popular
+>
+> 🪤 A assertiva sobre petição troca “independentemente” por “caso haja pagamento”.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; vê como verdadeira a terceira assertiva, mas o exercício da petição não depende de pagamento.
+>
+> - Letra B: Errada; julga falsa a segunda assertiva, que reproduz o texto sobre a vedação à discriminação.
+>
+> - Letra C: Errada; erra a primeira e a segunda, ambas fiéis ao texto, e aceita a terceira.
+>
 
 > **Pegadinha provável:** A assertiva sobre petição troca “independentemente” por “caso haja pagamento”.
 
@@ -102,7 +222,22 @@ X - assegurar, por parte do poder público, a proteção individualizada à vida
 Parágrafo único. A lei poderá estabelecer outros símbolos e dispor sobre seu uso no território do Distrito Federal.
 
 
-> **Como já foi cobrado — Estratégia Concursos / 2026:** Nos termos da Lei Orgânica do Distrito Federal (LODF), a bandeira, o hino e o brasão constituem os símbolos oficiais do DF, sendo vedada a criação de novos símbolos por norma infraconstitucional local. **Gabarito:** Errado. **Justificativa:** Bandeira, hino e brasão são os símbolos, mas a lei pode estabelecer outros; não há vedada a criação de novos símbolos.
+> **Como já foi cobrado — Estratégia Concursos / 2026**
+>
+> Nos termos da Lei Orgânica do Distrito Federal (LODF), a bandeira, o hino e o brasão constituem os símbolos oficiais do DF, sendo vedada a criação de novos símbolos por norma infraconstitucional local.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 7º** ▸ **parágrafo único** · LODF
+>
+> 📌 Bandeira, hino e brasão são os símbolos, mas a lei ==pode estabelecer outros==; não há ~~vedada~~ a criação de novos símbolos.
+>
+> 🔑 bandeira, o hino e o brasão · símbolos oficiais · novos símbolos
+>
+> ⚠️ **Gabarito resolvido por IA**, sem gabarito oficial (confiança média): **conferir** na norma.
+>
 
 **Art. 5 · LODF**
 
@@ -115,33 +250,46 @@ II - referendo; (Inciso regulamentado(a) pelo(a) Lei 1642 de 17/09/1997)
 III - iniciativa popular.
 
 
-> **Como já foi cobrado — IADES, Agente de Vigilância Sanitária / 2023:** Conforme o art. 5º da Lei Orgânica do Distrito Federal (LODF), assinale a alternativa correspondente à modalidade por meio da qual a soberania popular será exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos nos termos da lei. a) Iniciativa popular b) Orçamento participativo c) Reuniões participativas d) Sessão extraordinária e) Sessão ordinária - A) Iniciativa popular - B) Orçamento participativo - C) Reuniões participativas - D) Sessão extraordinária - E) Sessão ordinária **Gabarito:** A. **Justificativa:** A soberania popular se exerce por plebiscito, referendo e iniciativa popular; os demais institutos citados não integram esse rol.
+> **Como já foi cobrado — IADES, Agente de Vigilância Sanitária / 2023**
+>
+> Conforme o art. 5º da Lei Orgânica do Distrito Federal (LODF), assinale a alternativa correspondente à modalidade por meio da qual a soberania popular será exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos nos termos da lei. a) Iniciativa popular b) Orçamento participativo c) Reuniões participativas d) Sessão extraordinária e) Sessão ordinária
+>
+> - A) Iniciativa popular
+>
+> - B) Orçamento participativo
+>
+> - C) Reuniões participativas
+>
+> - D) Sessão extraordinária
+>
+> - E) Sessão ordinária
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5º** ▸ **III** · LODF
+>
+> 📌 A soberania popular se exerce por plebiscito, referendo e ==iniciativa popular==; os demais institutos citados não integram esse rol.
+>
+> 🔑 soberania popular · iniciativa popular · plebiscito
+>
+> 🪤 Termos como sessão e orçamento participativo soam a participação, mas não são modalidades de soberania.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; instrumento de gestão do orçamento, sem lugar entre as modalidades de soberania popular.
+>
+> - Letra C: Errada; reuniões de participação não constam do rol de modalidades.
+>
+> - Letra D: Errada; designa tipo de sessão legislativa extraordinária, e não consulta ao povo.
+>
+> - Letra E: Errada; designa a sessão legislativa comum, assunto distinto da soberania popular.
+>
 
 > **Pegadinha provável:** Termos como sessão e orçamento participativo soam a participação, mas não são modalidades de soberania.
 
 **Palavras-chave:** objetivos prioritários · valores fundamentais · pluralismo político · valor fundamental · plena cidadania · objetivo prioritário · autonomia como unidade federativa · direito de petição
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (2), 2022 (1) — total 3 |
-| IADES, Administrador | 2023 (2) — total 2 |
-| QUADRIX, Fiscal de Defesa do Consumidor | 2023 (2) — total 2 |
-| IADES, Agente de Vigilância Sanitária | 2023 (2) — total 2 |
-| IBFC, Médico | 2022 (2) — total 2 |
-| IDECAN, Oficial Bombeiro Militar | 2025 (1) — total 1 |
-| Gran Cursos Online | 2026 (1) — total 1 |
-| Estratégia Concursos | 2026 (1) — total 1 |
-| IADES, Gestor Governamental | 2023 (1) — total 1 |
-| QUADRIX, Administrador | 2023 (1) — total 1 |
-| FUNATEC, Técnico em Enfermagem | 2023 (1) — total 1 |
-| FUNATEC, Agente de Vigilância Ambiental em Saúde | 2023 (1) — total 1 |
-| IADES, Tecnólogo | 2022 (1) — total 1 |
-| IBFC, Técnico de Atividades de Trânsito | 2022 (1) — total 1 |
-| IBFC, Assistente de Atividades de Trânsito | 2022 (1) — total 1 |
-| IADES, Professor | 2022 (1) — total 1 |
-| Elaboração própria | s/d (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -198,9 +346,55 @@ O território do DF é o espaço físico-geográfico sob seu domínio e jurisdi�
 Parágrafo único. Com a criação de nova região administrativa, fica criado, automaticamente, conselho tutelar para a respectiva região. (Parágrafo acrescido(a) pelo(a) Emenda à Lei Orgânica 83 de 20/08/2014)
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** A criação de regiões administrativas do Distrito Federal (DF) depende de lei aprovada pela a) maioria simples dos deputados distritais, assim como a extinção de regiões administrativas. b) maioria simples dos deputados distritais, ao passo que a extinção de regiões administrativas depende de lei aprovada pela maioria absoluta dos deputados distritais. c) maioria absoluta dos deputados distritais, assim como a extinção de regiões administrativas. d) maioria absoluta dos deputados distritais, ao passo que a extinção de regiões administrativas depende de lei aprovada pela maioria simples dos deputados distritais. - A) maioria simples dos deputados distritais, assim como a extinção de regiões administrativas. - B) maioria simples dos deputados distritais, ao passo que a extinção de regiões administrativas depende de lei aprovada pela maioria absoluta dos deputados distritais. - C) maioria ab **Gabarito:** C. **Justificativa:** Criação e extinção de região administrativa seguem o mesmo quórum de maioria absoluta dos deputados distritais, e não maioria simples.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> A criação de regiões administrativas do Distrito Federal (DF) depende de lei aprovada pela a) maioria simples dos deputados distritais, assim como a extinção de regiões administrativas. b) maioria simples dos deputados distritais, ao passo que a extinção de regiões administrativas depende de lei aprovada pela maioria absoluta dos deputados distritais. c) maioria absoluta dos deputados distritais, assim como a extinção de regiões administrativas. d) maioria absoluta dos deputados distritais, ao passo que a extinção de regiões administrativas depende de lei aprovada pela maioria simples dos deputados distritais.
+>
+> - A) maioria simples dos deputados distritais, assim como a extinção de regiões administrativas.
+>
+> - B) maioria simples dos deputados distritais, ao passo que a extinção de regiões administrativas depende de lei aprovada pela maioria absoluta dos deputados distritais.
+>
+> - C) maioria absoluta dos deputados distritais, assim como a extinção de regiões administrativas.
+>
+> - D) maioria absoluta dos deputados distritais, ao passo que a extinção de regiões administrativas depende de lei aprovada pela maioria simples dos deputados distritais.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 13** · LODF
+>
+> 📌 Criação e extinção de região administrativa seguem o mesmo quórum de ==maioria absoluta== dos deputados distritais, e não ~~maioria simples~~.
+>
+> 🔑 maioria absoluta · extinção de regiões administrativas · deputados distritais
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; adota quórum simples para os dois atos, insuficiente.
+>
+> - Letra B: Errada; só a extinção exigiria a maioria mais forte.
+>
+> - Letra D: Errada; só a criação exigiria a maioria mais forte.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2022:** A respeito da organização administrativa do Distrito Federal, julgue o item a seguir. A criação de regiões administrativas no Distrito Federal se dá por meio de lei aprovada pela maioria absoluta da Câmara Legislativa do Distrito Federal e implica a criação automática de conselho tutelar para cada região instituída. **Gabarito:** Certo. **Justificativa:** Lei de maioria absoluta cria a região, e junto nasce automaticamente o conselho tutelar dela.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> A respeito da organização administrativa do Distrito Federal, julgue o item a seguir. A criação de regiões administrativas no Distrito Federal se dá por meio de lei aprovada pela maioria absoluta da Câmara Legislativa do Distrito Federal e implica a criação automática de conselho tutelar para cada região instituída.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 13** · LODF
+>
+> 📌 Lei de ==maioria absoluta== cria a região, e junto nasce automaticamente o ==conselho tutelar== dela.
+>
+> 🔑 maioria absoluta · conselho tutelar · criação automática
+>
+> 🪤 A banca troca conselho tutelar por conselho de representantes comunitários, ou maioria absoluta por simples.
+>
+> 💡 Região nova, conselho tutelar novo.
+>
 
 > **Pegadinha provável:** A banca troca conselho tutelar por conselho de representantes comunitários, ou maioria absoluta por simples.
 
@@ -221,9 +415,51 @@ VII - a lei reservará percentual de cargos e empregos públicos para portadores
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** A designação para função de confiança de pessoa condenada em decisão transitada em julgado ou proferida por órgão judicial colegiado é proibida desde a condenação até o transcurso do prazo de a) quatro anos após o cumprimento da pena. b) seis anos após o cumprimento da pena. c) oito anos após o cumprimento da pena. d) dez anos após o cumprimento da pena. - A) quatro anos após o cumprimento da pena. - B) seis anos após o cumprimento da pena. - C) oito anos após o cumprimento da pena. - D) dez anos após o cumprimento da pena. **Gabarito:** C. **Justificativa:** Quem foi condenado em decisão definitiva ou colegiada fica impedido de função de confiança até oito anos depois de cumprida a pena.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> A designação para função de confiança de pessoa condenada em decisão transitada em julgado ou proferida por órgão judicial colegiado é proibida desde a condenação até o transcurso do prazo de a) quatro anos após o cumprimento da pena. b) seis anos após o cumprimento da pena. c) oito anos após o cumprimento da pena. d) dez anos após o cumprimento da pena.
+>
+> - A) quatro anos após o cumprimento da pena.
+>
+> - B) seis anos após o cumprimento da pena.
+>
+> - C) oito anos após o cumprimento da pena.
+>
+> - D) dez anos após o cumprimento da pena.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 19** ▸ **§ 8º** · LODF
+>
+> 📌 Quem foi condenado em decisão definitiva ou colegiada fica impedido de função de confiança até ==oito anos== depois de cumprida a pena.
+>
+> 🔑 função de confiança · decisão transitada em julgado · oito anos
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; é metade do prazo previsto.
+>
+> - Letra B: Errada; fica dois anos abaixo do previsto.
+>
+> - Letra D: Errada; ultrapassa em dois anos o previsto.
+>
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** Conforme disposição expressa na LODF, são obrigados a fazer declaração pública anual de seus bens os auditores do Tribunal de Contas do Distrito Federal. **Gabarito:** Errado. **Justificativa:** A declaração pública anual de bens alcança os Conselheiros do TCDF, e não os auditores.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> Conforme disposição expressa na LODF, são obrigados a fazer declaração pública anual de seus bens os auditores do Tribunal de Contas do Distrito Federal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 19** ▸ **§ 3º** ▸ **VII** · LODF
+>
+> 📌 A declaração pública anual de bens alcança os ==Conselheiros== do TCDF, e não os ~~auditores~~.
+>
+> 🔑 declaração pública anual · seus bens · Tribunal de Contas do Distrito Federal
+>
 
 **Art. 10 · LODF**
 
@@ -236,9 +472,39 @@ VII - a lei reservará percentual de cargos e empregos públicos para portadores
 § 3° A proibição de que trata o art. 19, § 8°, aplica-se à nomeação de administrador regional. (Parágrafo acrescido(a) pelo(a) Emenda à Lei Orgânica 60 de 20/12/2011)
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** O Distrito Federal organiza-se em Regiões Administrativas, com vistas à centralização administrativa, à utilização racional de recursos para o desenvolvimento socioeconômico e à melhoria da qualidade de vida. **Gabarito:** Errado. **Justificativa:** As Regiões Administrativas visam à descentralização administrativa, e não à centralização.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> O Distrito Federal organiza-se em Regiões Administrativas, com vistas à centralização administrativa, à utilização racional de recursos para o desenvolvimento socioeconômico e à melhoria da qualidade de vida.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 10** · LODF
+>
+> 📌 As Regiões Administrativas visam à descentralização administrativa, e não à centralização.
+>
+> 🔑 Regiões Administrativas · descentralização administrativa · art. 10
+>
+> 💡 RA descentraliza.
+>
 
-> **Como já foi cobrado — QUADRIX, Agente Administrativo / 2023:** À luz da Lei Orgânica do Distrito Federal, julgue o item. O Distrito Federal organiza‑se em regiões administrativas, com vistas à descentralização administrativa, à utilização racional de recursos para o desenvolvimento socioeconômico e à melhoria da qualidade de vida. **Gabarito:** Certo. **Justificativa:** O DF se organiza em regiões administrativas para descentralizar, usar melhor os recursos e elevar a qualidade de vida.
+> **Como já foi cobrado — QUADRIX, Agente Administrativo / 2023**
+>
+> À luz da Lei Orgânica do Distrito Federal, julgue o item. O Distrito Federal organiza‑se em regiões administrativas, com vistas à descentralização administrativa, à utilização racional de recursos para o desenvolvimento socioeconômico e à melhoria da qualidade de vida.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 10** · LODF
+>
+> 📌 O DF se organiza em ==regiões administrativas== para descentralizar, usar melhor os recursos e elevar a qualidade de vida.
+>
+> 🔑 regiões administrativas · descentralização administrativa · qualidade de vida
+>
+> 🪤 A banca pode trocar regiões administrativas por municípios ou a finalidade por autonomia política.
+>
 
 > **Pegadinha provável:** A banca pode trocar regiões administrativas por municípios ou a finalidade por autonomia política.
 
@@ -255,9 +521,39 @@ III - subvencionar ou auxiliar, de qualquer modo, com recursos públicos, quer p
 IV - doar bens imóveis de seu patrimônio ou constituir sobre eles ónus real, bem como conceder isenções fiscais ou remissões de dívidas, sem expressa autorização da Câmara Legislativa, sob pena de nulidade do ato.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** É vedado ao DF subvencionar ou auxiliar, de qualquer modo, com recursos públicos, propaganda político-partidária via imprensa, rádio, televisão, serviço de alto-falante ou qualquer outro meio de comunicação. **Gabarito:** Certo. **Justificativa:** Subvencionar ou auxiliar com dinheiro público propaganda político-partidária em qualquer meio de comunicação é vedado ao DF.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> É vedado ao DF subvencionar ou auxiliar, de qualquer modo, com recursos públicos, propaganda político-partidária via imprensa, rádio, televisão, serviço de alto-falante ou qualquer outro meio de comunicação.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 18** ▸ **III** · LODF
+>
+> 📌 Subvencionar ou auxiliar com dinheiro público ==propaganda político-partidária== em qualquer meio de comunicação é vedado ao DF.
+>
+> 🔑 subvencionar ou auxiliar · propaganda político-partidária · recursos públicos
+>
+> 🪤 Dizer que seria permitido quando houver interesse público.
+>
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** É vedado ao Distrito Federal subvencionar ou auxiliar, de qualquer modo, com recursos públicos, quer pela imprensa, rádio, televisão, serviço de alto-falante ou qualquer outro meio de comunicação, propaganda político-partidária ou com fins estranhos à administração pública. **Gabarito:** Certo. **Justificativa:** É vedado custear com recursos públicos propaganda político-partidária ou com fins estranhos à administração, por qualquer meio de comunicação.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> É vedado ao Distrito Federal subvencionar ou auxiliar, de qualquer modo, com recursos públicos, quer pela imprensa, rádio, televisão, serviço de alto-falante ou qualquer outro meio de comunicação, propaganda político-partidária ou com fins estranhos à administração pública.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 18** ▸ **III** · LODF
+>
+> 📌 É vedado custear com recursos públicos ==propaganda político-partidária== ou com fins estranhos à administração, por qualquer meio de comunicação.
+>
+> 🔑 propaganda político-partidária · subvencionar · fins estranhos
+>
+> 💡 Dinheiro público não paga propaganda partidária.
+>
 
 > **Pegadinha provável:** Dizer que seria permitido quando houver interesse público.
 
@@ -280,18 +576,74 @@ III – mediante procedimento de avaliação periódica de desempenho, na forma 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Estratégia Concursos / 2026:** Invalidada por sentença judicial a demissão de servidor público estável do Distrito Federal, este deverá ser reintegrado ao cargo, enquanto o eventual ocupante da vaga, caso seja estável, será reconduzido ao cargo de origem, com direito a indenização integral pelo tempo de afastamento. **Gabarito:** Errado. **Justificativa:** O ocupante da vaga estável é reconduzido ao cargo de origem sem direito a indenização, e não com indenização integral.
+> **Como já foi cobrado — Estratégia Concursos / 2026**
+>
+> Invalidada por sentença judicial a demissão de servidor público estável do Distrito Federal, este deverá ser reintegrado ao cargo, enquanto o eventual ocupante da vaga, caso seja estável, será reconduzido ao cargo de origem, com direito a indenização integral pelo tempo de afastamento.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 40** ▸ **§ 2º** · LODF
+>
+> 📌 O ocupante da vaga estável é reconduzido ao cargo de origem ==sem direito a indenização==, e não com ~~indenização integral~~.
+>
+> 🔑 reintegrado ao cargo · reconduzido ao cargo de origem · indenização
+>
+> 💡 Reintegrado entra, ocupante estável sai sem indenização.
+>
 
-> **Como já foi cobrado — QUADRIX, Agente Administrativo / 2021:** Julgue o item subsequente à luz da Lei Orgânica do Distrito Federal. Como efeito da reintegração do servidor estável por invalidação de sua demissão em sentença judicial, o eventual ocupante da vaga, se estável, será reconduzido ao cargo de origem, com direito a indenização integral paga pelo Distrito Federal. **Gabarito:** Errado. **Justificativa:** Reintegrado o servidor, o ocupante estável volta ao cargo de origem sem direito a indenização, e não com indenização integral.
+> **Como já foi cobrado — QUADRIX, Agente Administrativo / 2021**
+>
+> Julgue o item subsequente à luz da Lei Orgânica do Distrito Federal. Como efeito da reintegração do servidor estável por invalidação de sua demissão em sentença judicial, o eventual ocupante da vaga, se estável, será reconduzido ao cargo de origem, com direito a indenização integral paga pelo Distrito Federal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 40** ▸ **§ 2º** · LODF
+>
+> 📌 Reintegrado o servidor, o ocupante estável volta ao cargo de origem ==sem direito a indenização==, e não com ~~indenização integral~~.
+>
+> 🔑 reconduzido ao cargo de origem · indenização · reintegração
+>
 
 **Art. 8 · LODF**
 
 **Art. 8º** O território do Distrito Federal compreende o espaço físico-geográfico que se encontra sob seu ==domínio e jurisdição==.
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** O território do Distrito Federal compreende o espaço físico-geográfico que se encontra sob seu domínio e jurisdição. **Gabarito:** Certo. **Justificativa:** O território é o espaço sob domínio e jurisdição do próprio DF, e não da União.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> O território do Distrito Federal compreende o espaço físico-geográfico que se encontra sob seu domínio e jurisdição.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8º** · LODF
+>
+> 📌 O território é o espaço sob ==domínio e jurisdição== do próprio DF, e não da União.
+>
+> 🔑 território · domínio e jurisdição · espaço físico-geográfico
+>
+> 🪤 A banca poderia trocar “seu domínio” por “domínio da União”.
+>
 
-> **Como já foi cobrado — QUADRIX, Agente Administrativo / 2023:** À luz da Lei Orgânica do Distrito Federal, julgue o item. O território do Distrito Federal compreende o espaço físico‑geográfico que se encontra sob o domínio e a jurisdição da União. **Gabarito:** Errado. **Justificativa:** O território compreende o espaço sob domínio e jurisdição do próprio DF, e não da União.
+> **Como já foi cobrado — QUADRIX, Agente Administrativo / 2023**
+>
+> À luz da Lei Orgânica do Distrito Federal, julgue o item. O território do Distrito Federal compreende o espaço físico‑geográfico que se encontra sob o domínio e a jurisdição da União.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8º** · LODF
+>
+> 📌 O território compreende o espaço sob domínio e jurisdição do ==próprio DF==, e não da ~~União~~.
+>
+> 🔑 território do Distrito Federal · domínio e a jurisdição
+>
 
 > **Pegadinha provável:** A banca poderia trocar “seu domínio” por “domínio da União”.
 
@@ -326,9 +678,51 @@ XII - dispor sobre criação, transformação e extinção de cargos, empregos e
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Compete privativamente ao Distrito Federal: a) preservar a fauna, a flora e o cerrado. b) fomentar a produção agropecuária e organizar o abastecimento alimentar. c) estabelecer e implantar política para a segurança do trânsito. d) autorizar, conceder ou permitir, bem como regular, licenciar e fiscalizar os serviços de veículos de aluguéis. - A) preservar a fauna, a flora e o cerrado. - B) fomentar a produção agropecuária e organizar o abastecimento alimentar. - C) estabelecer e implantar política para a segurança do trânsito. - D) autorizar, conceder ou permitir, bem como regular, licenciar e fiscalizar os serviços de veículos de aluguéis. **Gabarito:** D. **Justificativa:** Regular e fiscalizar veículos de aluguel cabe só ao DF, enquanto as demais hipóteses são tarefas de execução comum com a União.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Compete privativamente ao Distrito Federal: a) preservar a fauna, a flora e o cerrado. b) fomentar a produção agropecuária e organizar o abastecimento alimentar. c) estabelecer e implantar política para a segurança do trânsito. d) autorizar, conceder ou permitir, bem como regular, licenciar e fiscalizar os serviços de veículos de aluguéis.
+>
+> - A) preservar a fauna, a flora e o cerrado.
+>
+> - B) fomentar a produção agropecuária e organizar o abastecimento alimentar.
+>
+> - C) estabelecer e implantar política para a segurança do trânsito.
+>
+> - D) autorizar, conceder ou permitir, bem como regular, licenciar e fiscalizar os serviços de veículos de aluguéis.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 15** ▸ **XI** · LODF
+>
+> 📌 Regular e fiscalizar ==veículos de aluguel== cabe só ao DF, enquanto as demais hipóteses são tarefas de execução comum com a União.
+>
+> 🔑 veículos de aluguéis · privativamente · segurança do trânsito
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; preservar fauna, flora e cerrado é execução comum com a União.
+>
+> - Letra B: Errada; fomento agropecuário e abastecimento alimentar também são tarefa comum.
+>
+> - Letra C: Errada; a política de educação para segurança do trânsito é compartilhada com a União.
+>
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** Compete privativamente ao Distrito Federal elaborar e executar o plano plurianual, as diretrizes orçamentárias e o orçamento anual, bem como fixar, fiscalizar e cobrar tarifas e preços públicos de sua competência. **Gabarito:** Certo. **Justificativa:** Elaborar e executar plano plurianual, diretrizes e orçamento e fixar tarifas e preços públicos são competências privativas do DF.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> Compete privativamente ao Distrito Federal elaborar e executar o plano plurianual, as diretrizes orçamentárias e o orçamento anual, bem como fixar, fiscalizar e cobrar tarifas e preços públicos de sua competência.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 15** ▸ **IV** e **IX** · LODF
+>
+> 📌 Elaborar e executar ==plano plurianual, diretrizes e orçamento== e fixar tarifas e preços públicos são competências ==privativas== do DF.
+>
+> 🔑 Compete privativamente · plano plurianual · tarifas e preços públicos
+>
 
 **Art. 17 · LODF**
 
@@ -373,46 +767,45 @@ XVI - organização, garantias, direitos e deveres da polícia civil. (Inciso re
 § 3° A superveniência de lei federal sobre normas gerais suspende a eficácia de lei local, no que lhe for contrário.
 
 
-> **Como já foi cobrado — QUADRIX, Administrador / 2024:** Compete ao Distrito Federal, concorrentemente com a União, legislar sobre o direito tributário e o direito urbanístico, bem como sobre o orçamento. **Gabarito:** Certo. **Justificativa:** Tributário, urbanístico e orçamento são matérias de legislação concorrente com a União.
+> **Como já foi cobrado — QUADRIX, Administrador / 2024**
+>
+> Compete ao Distrito Federal, concorrentemente com a União, legislar sobre o direito tributário e o direito urbanístico, bem como sobre o orçamento.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 17** ▸ **I** · LODF
+>
+> 📌 Tributário, urbanístico e orçamento são matérias de legislação ==concorrente== com a União.
+>
+> 🔑 concorrentemente · direito tributário · direito urbanístico · orçamento
+>
+> 🪤 Trocar concorrentemente por privativamente ou excluir o orçamento da lista.
+>
+> 💡 O DF legisla de forma suplementar às normas gerais.
+>
 
-> **Como já foi cobrado — QUADRIX, Professor / 2021:** Compete ao Distrito Federal, em concorrência com a União, legislar sobre educação, cultura, ensino e desporto. **Gabarito:** Certo. **Justificativa:** Educação, cultura, ensino e desporto são matérias de legislação concorrente do DF com a União.
+> **Como já foi cobrado — QUADRIX, Professor / 2021**
+>
+> Compete ao Distrito Federal, em concorrência com a União, legislar sobre educação, cultura, ensino e desporto.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 17** ▸ **IX** · LODF
+>
+> 📌 Educação, cultura, ensino e desporto são matérias de legislação ==concorrente== do DF com a União.
+>
+> 🔑 educação, cultura, ensino e desporto · concorrência · legislar
+>
+> 🪤 Dizer que a competência é privativa do DF ou exclusiva da União.
+>
 
 > **Pegadinha provável:** Trocar concorrentemente por privativamente ou excluir o orçamento da lista.
 
 **Palavras-chave:** regiões administrativas · maioria absoluta · descentralização administrativa · deputados distritais · domínio e jurisdição · propaganda político-partidária · reconduzido ao cargo de origem · indenização
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (6), 2022 (3), 2019 (1), 2024 (1) — total 11 |
-| Gran Cursos Online | 2026 (10) — total 10 |
-| Elaboração própria | s/d (5) — total 5 |
-| QUADRIX, Agente Administrativo | 2023 (4), 2021 (1) — total 5 |
-| IADES, Administrador | 2023 (3), 2018 (1) — total 4 |
-| FUNATEC, Agente de Vigilância Ambiental em Saúde | 2023 (3) — total 3 |
-| FCC, Analista Legislativo | 2018 (3) — total 3 |
-| QUADRIX, Administrador | 2024 (3) — total 3 |
-| FUNATEC, Técnico em Enfermagem | 2023 (2) — total 2 |
-| FCC, Consultor Legislativo | 2018 (2) — total 2 |
-| IADES, Especialista em Saúde | 2023 (1), 2018 (1) — total 2 |
-| AprovaLegis | 2026 (1) — total 1 |
-| Estratégia Concursos | 2026 (1) — total 1 |
-| IADES, Técnico de Desenvolvimento Fiscal e Agropecuário | 2023 (1) — total 1 |
-| IBFC, Médico | 2022 (1) — total 1 |
-| IDECAN, Cadete Bombeiro Militar | 2025 (1) — total 1 |
-| QUADRIX, Técnico Administrativo | 2024 (1) — total 1 |
-| IADES, Gestor Governamental | 2023 (1) — total 1 |
-| QUADRIX, Fiscal de Defesa do Consumidor | 2023 (1) — total 1 |
-| QUADRIX, Professor | 2021 (1) — total 1 |
-| Instituto AOCP, Médico | 2018 (1) — total 1 |
-| IADES, Assistente em Serviços de Saúde | 2018 (1) — total 1 |
-| QUADRIX, Analista | 2023 (1) — total 1 |
-| IADES, Soldado | 2018 (1) — total 1 |
-| IADES, Médico | 2018 (1) — total 1 |
-| FUNATEC, Enfermeiro | 2023 (1) — total 1 |
-| FCC, Consultor Técnico Legislativo | 2018 (1) — total 1 |
-| IADES, Técnico | 2022 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -496,9 +889,41 @@ XI - dar posse ao ==Governador== e Vice-==Governador== e conhecer da renúncia d
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Compete privativamente à Câmara Legislativa do Distrito Federal encaminhar, por intermédio de sua Mesa Diretora, requerimento de informação aos Secretários de Estado do Distrito Federal, configurando crime de responsabilidade a recusa ou o não atendimento no prazo de 30 dias, bem como o fornecimento de informações falsas. **Gabarito:** Certo. **Justificativa:** Pedir informação aos Secretários de Estado, por meio da Mesa Diretora, é competência privativa da Câmara; recusa, atraso além de 30 dias ou informação falsa é crime de responsabilidade.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Compete privativamente à Câmara Legislativa do Distrito Federal encaminhar, por intermédio de sua Mesa Diretora, requerimento de informação aos Secretários de Estado do Distrito Federal, configurando crime de responsabilidade a recusa ou o não atendimento no prazo de 30 dias, bem como o fornecimento de informações falsas.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 60** ▸ **XXXIII** · LODF
+>
+> 📌 Pedir informação aos Secretários de Estado, por meio da ==Mesa Diretora==, é competência privativa da Câmara; recusa, atraso além de 30 dias ou informação falsa é ==crime de responsabilidade==.
+>
+> 🔑 requerimento de informação · Secretários de Estado · crime de responsabilidade · 30 dias
+>
+> 🪤 A banca troca o prazo (15 ou 60 dias), o encaminhador (Governador, comissão) ou o destinatário.
+>
+> 💡 Pediu, não respondeu em 30 dias: crime.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** O Governador do Distrito Federal, caso venha a cometer crime de responsabilidade, será processado e julgado perante a Câmara Legislativa do Distrito Federal, dependendo a admissão da denúncia da aprovação da maioria absoluta dos Deputados Distritais. **Gabarito:** Errado. **Justificativa:** A admissão da denúncia por crime de responsabilidade do Governador exige dois terços dos Deputados Distritais, e não maioria absoluta.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> O Governador do Distrito Federal, caso venha a cometer crime de responsabilidade, será processado e julgado perante a Câmara Legislativa do Distrito Federal, dependendo a admissão da denúncia da aprovação da maioria absoluta dos Deputados Distritais.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 60** ▸ **XXIV** · LODF
+>
+> 📌 A admissão da denúncia por crime de responsabilidade do Governador exige ==dois terços== dos Deputados Distritais, e não ~~maioria absoluta~~.
+>
+> 🔑 crime de responsabilidade · Câmara Legislativa · admissão da denúncia
+>
+> ⚠️ Gabarito ajustado ao texto do dispositivo carregado. Constava Certo. O quórum de maioria absoluta que a Lei Orgânica previa foi declarado inconstitucional, e vale a regra federal de dois terços.
+>
 
 > **Pegadinha provável:** A banca troca o prazo (15 ou 60 dias), o encaminhador (Governador, comissão) ou o destinatário.
 
@@ -521,9 +946,81 @@ d) dos dirigentes de entidades dotadas de personalidade jurídica de direito pri
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** De acordo com a Lei Orgânica do Distrito Federal, para a alienação de um bem imóvel do Distrito Federal, - A) Tribunal de Contas do Distrito Federal diretamente e de forma imediata. - B) Governador do Distrito Federal exclusivamente. - C) Câmara Legislativa do Distrito Federal, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis. - D) Poder Judiciário por meio do Tribunal de Justiça do Distrito Federal. - E) Procuradoria-Geral do Distrito Federal. **Gabarito:** Errado. **Justificativa:** Em contrato irregular, a sustação é adotada diretamente pela Câmara Legislativa, que solicita de imediato ao Executivo as medidas cabíveis; no ato ilegal quem susta é o Tribunal.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> De acordo com a Lei Orgânica do Distrito Federal, para a alienação de um bem imóvel do Distrito Federal,
+>
+> - A) Tribunal de Contas do Distrito Federal diretamente e de forma imediata.
+>
+> - B) Governador do Distrito Federal exclusivamente.
+>
+> - C) Câmara Legislativa do Distrito Federal, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis.
+>
+> - D) Poder Judiciário por meio do Tribunal de Justiça do Distrito Federal.
+>
+> - E) Procuradoria-Geral do Distrito Federal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 78** ▸ **§ 1º** · LODF
+>
+> 📌 Em contrato irregular, a sustação é adotada diretamente pela ==Câmara Legislativa==, que solicita de imediato ao Executivo as medidas cabíveis; no ato ilegal quem susta é o ==Tribunal==.
+>
+> 🔑 contrato · sustação · Câmara Legislativa · Poder Executivo
+>
+> ⚠️ Se a Câmara ou o Executivo não adotarem a medida em noventa dias, o Tribunal decide a questão.
+>
+> 🪤 A banca atribui a sustação do contrato ao Tribunal, ao Governador, ao Judiciário ou à Procuradoria.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o Tribunal só decide sobre o contrato se a Câmara e o Executivo ficarem inertes por noventa dias.
+>
+> - Letra B: Errada; o Governador não susta sozinho, pois cabe à Câmara adotar o ato.
+>
+> - Letra D: Errada; o Tribunal de Justiça não participa da sustação administrativa.
+>
+> - Letra E: Errada; a Procuradoria-Geral não figura entre os que decidem sustar contrato.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Distrito Federal e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pela: - A) Tribunal de Contas do Distrito Federal de forma isolada e soberana. - B) Controladoria-Geral do Distrito Federal como órgão central de controle externo. - C) Câmara Legislativa do Distrito Federal, mediante controle externo, com o auxílio do Tribunal de Contas do Distrito Federal. - D) Procuradoria-Geral do Distrito Federal junto ao Tribunal de Contas. - E) comissões temáticas permanentes da Câmara Legislativa exclusivamente. **Gabarito:** C. **Justificativa:** A fiscalização é exercida pela Câmara Legislativa, por meio de controle externo, com o auxílio do Tribunal de Contas, e não pelo Tribunal isoladamente.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Distrito Federal e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pela:
+>
+> - A) Tribunal de Contas do Distrito Federal de forma isolada e soberana.
+>
+> - B) Controladoria-Geral do Distrito Federal como órgão central de controle externo.
+>
+> - C) Câmara Legislativa do Distrito Federal, mediante controle externo, com o auxílio do Tribunal de Contas do Distrito Federal.
+>
+> - D) Procuradoria-Geral do Distrito Federal junto ao Tribunal de Contas.
+>
+> - E) comissões temáticas permanentes da Câmara Legislativa exclusivamente.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 78** · LODF
+>
+> 📌 A fiscalização é exercida pela ==Câmara Legislativa==, por meio de controle externo, com o ==auxílio== do Tribunal de Contas, e não ~~pelo Tribunal isoladamente~~.
+>
+> 🔑 controle externo · Câmara Legislativa · auxílio do Tribunal de Contas
+>
+> 🪤 A banca atribui o controle externo ao Tribunal de Contas isoladamente, à Controladoria ou à Procuradoria.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; soberana e isolada não existe: o Tribunal atua como auxiliar do Legislativo.
+>
+> - Letra B: Errada; o controle interno é o sistema mantido pelos Poderes, que apenas apoia o controle externo.
+>
+> - Letra D: Errada; a Procuradoria-Geral não figura como titular da fiscalização contábil e financeira.
+>
+> - Letra E: Errada; comissões podem fiscalizar atos de gasto, mas a titularidade do controle externo é da Casa, e não exclusiva delas.
+>
 
 > **Pegadinha provável:** A banca atribui a sustação do contrato ao Tribunal, ao Governador, ao Judiciário ou à Procuradoria.
 
@@ -552,9 +1049,79 @@ II – quatro pela ==Câmara Legislativa==. (Inciso alterado(a) pelo(a) Emenda �
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** O Tribunal de Contas do Distrito Federal, integrado por sete Conselheiros, tem sede na cidade de Brasília. No que se refere à escolha e indicação dos Conselheiros do TCDF, assinale a opção correta. a) Quatro Conselheiros serão escolhidos pelo Governador e três pela Câmara Legislativa. b) Todos os sete Conselheiros são indicados e escolhidos livremente pelo Governador, com aprovação da Câmara Legislativa. c) Quatro Conselheiros serão escolhidos pela Câmara Legislativa do Distrito Federal e três pelo Governador do Distrito Federal. d) Todos os sete Conselheiros são eleitos diretamente pela população do Distrito Federal no pleito distrital geral. e) Cinco Conselheiros são indicados pela Câmara e dois pelo Poder Judiciário. - A) Quatro Conselheiros serão escolhidos pelo Governador e três pela Câmara Legislativa. - B) Todos os sete Conselheiros são indicados e escolhidos livremente pelo Gover **Gabarito:** C. **Justificativa:** Dos sete Conselheiros, quatro são escolhidos pela Câmara Legislativa e três pelo Governador, com aprovação da Câmara.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> O Tribunal de Contas do Distrito Federal, integrado por sete Conselheiros, tem sede na cidade de Brasília. No que se refere à escolha e indicação dos Conselheiros do TCDF, assinale a opção correta. a) Quatro Conselheiros serão escolhidos pelo Governador e três pela Câmara Legislativa. b) Todos os sete Conselheiros são indicados e escolhidos livremente pelo Governador, com aprovação da Câmara Legislativa. c) Quatro Conselheiros serão escolhidos pela Câmara Legislativa do Distrito Federal e três pelo Governador do Distrito Federal. d) Todos os sete Conselheiros são eleitos diretamente pela população do Distrito Federal no pleito distrital geral. e) Cinco Conselheiros são indicados pela Câmara e dois pelo Poder Judiciário.
+>
+> - A) Quatro Conselheiros serão escolhidos pelo Governador e três pela Câmara Legislativa.
+>
+> - B) Todos os sete Conselheiros são indicados e escolhidos livremente pelo Governador, com aprovação da Câmara Legislativa.
+>
+> - C) Quatro Conselheiros serão escolhidos pela Câmara Legislativa do Distrito Federal e três pelo Governador do Distrito Federal.
+>
+> - D) Todos os sete Conselheiros são eleitos diretamente pela população do Distrito Federal no pleito distrital geral.
+>
+> - E) Cinco Conselheiros são indicados pela Câmara e dois pelo Poder Judiciário.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 82** ▸ **§ 2º** · LODF
+>
+> 📌 Dos sete Conselheiros, ==quatro== são escolhidos pela ==Câmara Legislativa== e três pelo Governador, com aprovação da Câmara.
+>
+> 🔑 Conselheiros · Câmara Legislativa · Governador · quatro
+>
+> 🪤 A banca inverte a proporção ou fala em eleição popular ou indicação do Judiciário.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; inverte a proporção, atribuindo a maioria das vagas ao Governador.
+>
+> - Letra B: Errada; não há escolha livre de todos pelo Governador, pois a Câmara escolhe parte das vagas.
+>
+> - Letra D: Errada; não há eleição popular para Conselheiro.
+>
+> - Letra E: Errada; o Judiciário não indica Conselheiros do Tribunal de Contas.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** A respeito dos Conselheiros do Tribunal de Contas do Distrito Federal indicados pelo Governador do Distrito Federal, a Lei Orgânica do Distrito Federal estabelece uma repartição de vagas obrigatória. Assim, das três vagas cabíveis ao Chefe do Executivo: a) as três são de livre escolha do Governador, bastando aprovação da CLDF. b) duas serão de livre escolha e uma necessariamente preenchida por Auditor do TCDF. c) uma será de livre escolha e duas preenchidas alternadamente por Auditores e Membros do Ministério Público junto ao Tribunal de Contas. d) duas serão preenchidas alternadamente por Auditores e Membros do Ministério Público junto ao Tribunal de Contas, e uma de livre escolha, dentre cidadãos que reúnam os requisitos legais. e) as três serão preenchidas por integrantes do plano de carreira técnica do próprio Tribunal de Contas. - A) as três são de livre escolha do Governador, basta **Gabarito:** D. **Justificativa:** Das três vagas do Governador, duas são de carreira (alternadas entre Auditores e membros do Ministério Público de Contas) e uma é de livre escolha.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> A respeito dos Conselheiros do Tribunal de Contas do Distrito Federal indicados pelo Governador do Distrito Federal, a Lei Orgânica do Distrito Federal estabelece uma repartição de vagas obrigatória. Assim, das três vagas cabíveis ao Chefe do Executivo: a) as três são de livre escolha do Governador, bastando aprovação da CLDF. b) duas serão de livre escolha e uma necessariamente preenchida por Auditor do TCDF. c) uma será de livre escolha e duas preenchidas alternadamente por Auditores e Membros do Ministério Público junto ao Tribunal de Contas. d) duas serão preenchidas alternadamente por Auditores e Membros do Ministério Público junto ao Tribunal de Contas, e uma de livre escolha, dentre cidadãos que reúnam os requisitos legais. e) as três serão preenchidas por integrantes do plano de carreira técnica do próprio Tribunal de Contas.
+>
+> - A) as três são de livre escolha do Governador, bastando aprovação da CLDF.
+>
+> - B) duas serão de livre escolha e uma necessariamente preenchida por Auditor do TCDF.
+>
+> - C) uma será de livre escolha e duas preenchidas alternadamente por Auditores e Membros do Ministério Público junto ao Tribunal de Contas.
+>
+> - D) duas serão preenchidas alternadamente por Auditores e Membros do Ministério Público junto ao Tribunal de Contas, e uma de livre escolha, dentre cidadãos que reúnam os requisitos legais.
+>
+> - E) as três serão preenchidas por integrantes do plano de carreira técnica do próprio Tribunal de Contas.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 82** ▸ **§ 2º** ▸ **I** · LODF
+>
+> 📌 Das três vagas do Governador, ==duas== são de carreira (alternadas entre Auditores e membros do Ministério Público de Contas) e ==uma== é de livre escolha.
+>
+> 🔑 Auditores · Ministério Público · livre escolha · alternadamente
+>
+> 🪤 A banca diz que as três são de livre escolha ou inverte a proporção (duas livres, uma de carreira).
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; livre escolha em todas as vagas ignora a reserva às carreiras do Tribunal.
+>
+> - Letra B: Errada; a vaga de Auditor não é única: a reserva é de duas, alternada com o Ministério Público.
+>
+> - Letra C: Errada; inverte a proporção entre livre escolha e carreira.
+>
+> - Letra E: Errada; a lei não manda preencher as três com o quadro técnico do Tribunal.
+>
 
 > **Pegadinha provável:** A banca inverte a proporção ou fala em eleição popular ou indicação do Judiciário.
 
@@ -563,9 +1130,57 @@ II – quatro pela ==Câmara Legislativa==. (Inciso alterado(a) pelo(a) Emenda �
 **Art. 117.** (Artigo Declarado(a) Inconstitucional pelo(a) ADI 1182 de 19/12/1994) I (Inciso Declarado(a) Inconstitucional pelo(a) ADI 1182 de 19/12/1994) II (Inciso Declarado(a) Inconstitucional pelo(a) ADI 1182 de 19/12/1994) III (Inciso Declarado(a) Inconstitucional pelo(a) ADI 1182 de 19/12/1994) IV (Inciso Declarado(a) Inconstitucional pelo(a) ADI 1182 de 19/12/1994)
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** O Distrito Federal manterá, obrigatoriamente, conselhos de segurança pública comunitários em cada uma de suas regiões administrativas. **Gabarito:** Errado. **Justificativa:** A política de segurança pública enfatiza o policiamento comunitário, ligado a conselhos comunitários nas regiões administrativas.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> O Distrito Federal manterá, obrigatoriamente, conselhos de segurança pública comunitários em cada uma de suas regiões administrativas.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 117-A** ▸ **IV** · LODF
+>
+> 📌 A política de segurança pública enfatiza o ==policiamento comunitário==, ligado a conselhos comunitários nas regiões administrativas.
+>
+> 🔑 conselhos de segurança pública comunitários · regiões administrativas · obrigatoriamente
+>
+> ⚠️ Gabarito mantido. O art. 117-A, IV, só prevê ênfase no policiamento comunitário, sem criar conselhos obrigatórios em cada região administrativa.
+>
+> 🪤 A banca pode trocar obrigatoriamente por facultativamente, desfigurando a regra.
+>
 
-> **Como já foi cobrado — IDECAN, Oficial Bombeiro Militar / 2025:** O Corpo de Bombeiros Militar do Distrito Federal, instituição permanente, fundamentado nos princípios da hierarquia e da disciplina, subordinado ao Governador do Distrito Federal, tem atribuições expressas na LODF. Assinale a alternativa que indique uma dessas atribuições. - A) a apuração de contravenções penais e infrações administrativas de trânsito. - B) a execução de atividades de defesa civil. - C) a polícia preventiva das divisas territoriais do Distrito Federal. - D) a segurança ostensiva dos palácios governamentais do Distrito Federal. **Gabarito:** B. **Justificativa:** Ao Corpo de Bombeiros cabe a defesa civil, com prevenção e combate a incêndios, e não a polícia ostensiva.
+> **Como já foi cobrado — IDECAN, Oficial Bombeiro Militar / 2025**
+>
+> O Corpo de Bombeiros Militar do Distrito Federal, instituição permanente, fundamentado nos princípios da hierarquia e da disciplina, subordinado ao Governador do Distrito Federal, tem atribuições expressas na LODF. Assinale a alternativa que indique uma dessas atribuições.
+>
+> - A) a apuração de contravenções penais e infrações administrativas de trânsito.
+>
+> - B) a execução de atividades de defesa civil.
+>
+> - C) a polícia preventiva das divisas territoriais do Distrito Federal.
+>
+> - D) a segurança ostensiva dos palácios governamentais do Distrito Federal.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 117-A** ▸ **§ 1º** ▸ **III** · LODF
+>
+> 📌 Ao Corpo de Bombeiros cabe a ==defesa civil==, com prevenção e combate a incêndios, e não a ~~polícia ostensiva~~.
+>
+> 🔑 defesa civil · Corpo de Bombeiros Militar · atribuições
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; apurar contravenções e infrações de trânsito é atividade de polícia, e não de bombeiros.
+>
+> - Letra C: Errada; policiar divisas é função policial, sem relação com combate a incêndios e salvamentos.
+>
+> - Letra D: Errada; segurança de palácios é policiamento ostensivo, e não atribuição dos bombeiros.
+>
+> 💡 Bombeiro: defesa civil.
+>
 
 > **Pegadinha provável:** A banca pode trocar obrigatoriamente por facultativamente, desfigurando a regra.
 
@@ -590,9 +1205,57 @@ III - de cidadãos, mediante iniciativa popular assinada, no mínimo, por um por
 § 5° A Lei Orgânica não poderá ser emendada na vigência de intervenção federal, estado de defesa ou ==estado de sítio==.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** No que se refere ao processo legislativo previsto na Lei Orgânica do Distrito Federal (LODF), a proposta de emenda à Lei Orgânica será discutida e votada em dois turnos, considerando-se aprovada se obtiver, em ambos, o quórum de: a) maioria simples dos votos, com interstício mínimo de dez dias. b) maioria absoluta dos membros da Câmara Legislativa, com interstício mínimo de quinze dias úteis. c) três quintos dos membros da Câmara Legislativa, com interstício mínimo de dez dias. d) dois terços dos membros da Câmara Legislativa, com interstício mínimo de dez dias. e) três quintos dos membros da Câmara Legislativa, sem exigência de intervalo mínimo entre os turnos. - A) maioria simples dos votos, com interstício mínimo de dez dias. - B) maioria absoluta dos membros da Câmara Legislativa, com interstício mínimo de quinze dias úteis. - C) três quintos dos membros da Câmara Legislativa, com in **Gabarito:** C. **Justificativa:** Emenda à Lei Orgânica: dois turnos, três quintos dos deputados e interstício mínimo de dez dias, e não maioria absoluta.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> No que se refere ao processo legislativo previsto na Lei Orgânica do Distrito Federal (LODF), a proposta de emenda à Lei Orgânica será discutida e votada em dois turnos, considerando-se aprovada se obtiver, em ambos, o quórum de: a) maioria simples dos votos, com interstício mínimo de dez dias. b) maioria absoluta dos membros da Câmara Legislativa, com interstício mínimo de quinze dias úteis. c) três quintos dos membros da Câmara Legislativa, com interstício mínimo de dez dias. d) dois terços dos membros da Câmara Legislativa, com interstício mínimo de dez dias. e) três quintos dos membros da Câmara Legislativa, sem exigência de intervalo mínimo entre os turnos.
+>
+> - A) maioria simples dos votos, com interstício mínimo de dez dias.
+>
+> - B) maioria absoluta dos membros da Câmara Legislativa, com interstício mínimo de quinze dias úteis.
+>
+> - C) três quintos dos membros da Câmara Legislativa, com interstício mínimo de dez dias.
+>
+> - D) dois terços dos membros da Câmara Legislativa, com interstício mínimo de dez dias.
+>
+> - E) três quintos dos membros da Câmara Legislativa, sem exigência de intervalo mínimo entre os turnos.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 70** ▸ **§ 1º** · LODF
+>
+> 📌 Emenda à Lei Orgânica: dois turnos, ==três quintos== dos deputados e interstício mínimo de ==dez dias==, e não ~~maioria absoluta~~.
+>
+> 🔑 dois turnos · três quintos · interstício mínimo de dez dias
+>
+> 🪤 A banca troca o quórum (maioria absoluta, dois terços) ou suprime o interstício.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; maioria simples dos votos é quórum baixo demais para reformar a Lei Orgânica.
+>
+> - Letra B: Errada; maioria absoluta é o quórum das leis complementares, e o interstício indicado também diverge.
+>
+> - Letra D: Errada; dois terços é o quórum da Constituição Federal para emenda, mas aqui a Lei Orgânica exige quórum menor.
+>
+> - Letra E: Errada; o quórum de três quintos está certo, mas há interstício obrigatório entre os turnos.
+>
 
-> **Como já foi cobrado — AprovaLegis / 2026:** A Lei Orgânica do Distrito Federal pode ser emendada mediante proposta de um terço, no mínimo, dos membros da Câmara Legislativa, do Governador ou de cidadãos, por iniciativa popular, devendo a proposta ser discutida e votada em dois turnos, com interstício mínimo de dez dias, e aprovada pelo voto favorável de três quintos dos Deputados Distritais, admitindo-se a emenda na vigência de estado de defesa, mas não na de estado de sítio. **Gabarito:** Errado. **Justificativa:** A emenda à Lei Orgânica fica vedada na vigência de intervenção federal, estado de defesa ou estado de sítio; não é admitida em nenhum deles.
+> **Como já foi cobrado — AprovaLegis / 2026**
+>
+> A Lei Orgânica do Distrito Federal pode ser emendada mediante proposta de um terço, no mínimo, dos membros da Câmara Legislativa, do Governador ou de cidadãos, por iniciativa popular, devendo a proposta ser discutida e votada em dois turnos, com interstício mínimo de dez dias, e aprovada pelo voto favorável de três quintos dos Deputados Distritais, admitindo-se a emenda na vigência de estado de defesa, mas não na de estado de sítio.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 70** ▸ **§ 5º** · LODF
+>
+> 📌 A emenda à Lei Orgânica fica ==vedada== na vigência de intervenção federal, estado de defesa ou estado de sítio; não é ~~admitida~~ em nenhum deles.
+>
+> 🔑 estado de defesa · estado de sítio · emendada
+>
 
 > **Pegadinha provável:** A banca troca o quórum (maioria absoluta, dois terços) ou suprime o interstício.
 
@@ -617,9 +1280,63 @@ III - de cidadãos, mediante iniciativa popular assinada, no mínimo, por um por
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Acerca da apreciação e rejeição de vetos na CLDF, assinale a alternativa que indique corretamente o quórum e a modalidade de votação necessários para a rejeição do veto do Governador. - A) maioria simples dos Deputados Distritais, em votação secreta. - B) dois terços dos Deputados Distritais, em votação ostensiva. - C) maioria absoluta dos Deputados Distritais, em votação secreta. - D) maioria absoluta dos Deputados Distritais, em votação ostensiva. - E) três quintos dos Deputados Distritais, em votação ostensiva. **Gabarito:** D. **Justificativa:** O veto só é rejeitado pela maioria absoluta dos Deputados, em votação ostensiva, e não por dois terços ou voto secreto.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Acerca da apreciação e rejeição de vetos na CLDF, assinale a alternativa que indique corretamente o quórum e a modalidade de votação necessários para a rejeição do veto do Governador.
+>
+> - A) maioria simples dos Deputados Distritais, em votação secreta.
+>
+> - B) dois terços dos Deputados Distritais, em votação ostensiva.
+>
+> - C) maioria absoluta dos Deputados Distritais, em votação secreta.
+>
+> - D) maioria absoluta dos Deputados Distritais, em votação ostensiva.
+>
+> - E) três quintos dos Deputados Distritais, em votação ostensiva.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 74** ▸ **§ 5º** · LODF
+>
+> 📌 O veto só é rejeitado pela ==maioria absoluta== dos Deputados, em votação ==ostensiva==, e não por ~~dois terços~~ ou voto ~~secreto~~.
+>
+> 🔑 rejeição do veto · maioria absoluta · votação ostensiva
+>
+> ⚠️ Esgotado o prazo sem deliberação, o veto vai para a ordem do dia e tranca a pauta até a votação final.
+>
+> 🪤 A banca troca o quórum (dois terços, três quintos, maioria simples) ou a modalidade (secreta).
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; maioria simples e voto secreto não atendem a nenhum dos dois requisitos.
+>
+> - Letra B: Errada; o quórum de dois terços é mais rigoroso que o previsto.
+>
+> - Letra C: Errada; o quórum está certo, mas o sigilo da votação é incompatível com a votação aberta exigida.
+>
+> - Letra E: Errada; três quintos é quórum de emenda à Lei Orgânica, e não de rejeição de veto.
+>
+> 💡 Derruba veto: maioria absoluta, voto aberto.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Julgue o item a seguir, referente às disposições da Lei Orgânica do Distrito Federal. O veto parcial aposto pelo Governador do Distrito Federal a projeto de lei aprovado pela Câmara Legislativa pode abranger palavras isoladas de um artigo, desde que isso não altere substancialmente o sentido do texto aprovado. **Gabarito:** Errado. **Justificativa:** O veto parcial alcança apenas texto integral de dispositivo, nunca palavras isoladas, ainda que o sentido se preserve.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Julgue o item a seguir, referente às disposições da Lei Orgânica do Distrito Federal. O veto parcial aposto pelo Governador do Distrito Federal a projeto de lei aprovado pela Câmara Legislativa pode abranger palavras isoladas de um artigo, desde que isso não altere substancialmente o sentido do texto aprovado.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 74** ▸ **§ 2º** · LODF
+>
+> 📌 O veto parcial alcança apenas ==texto integral== de dispositivo, nunca ~~palavras isoladas~~, ainda que o sentido se preserve.
+>
+> 🔑 veto parcial · palavras isoladas · texto integral
+>
+> 💡 Veto corta o dispositivo inteiro, nunca a palavra.
+>
 
 > **Pegadinha provável:** A banca troca o quórum (dois terços, três quintos, maioria simples) ou a modalidade (secreta).
 
@@ -652,9 +1369,39 @@ XI – remeter mensagem à ==Câmara Legislativa== por ocasião da abertura da s
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** A respeito da Polícia Civil do Distrito Federal (PCDF), julgue o item a seguir. A escolha do Diretor-Geral da PCDF dar-se-á mediante a indicação em lista tríplice votada pelos integrantes da carreira de delegado de polícia. **Gabarito:** Errado. **Justificativa:** O Diretor da Polícia Civil é nomeado pelo Governador, na forma da lei, e não por lista tríplice votada pela carreira.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> A respeito da Polícia Civil do Distrito Federal (PCDF), julgue o item a seguir. A escolha do Diretor-Geral da PCDF dar-se-á mediante a indicação em lista tríplice votada pelos integrantes da carreira de delegado de polícia.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 100** ▸ **VIII** · LODF
+>
+> 📌 O Diretor da Polícia Civil é ==nomeado pelo Governador==, na forma da lei, e não por ~~lista tríplice~~ votada pela carreira.
+>
+> 🔑 Diretor-Geral · lista tríplice · delegado de polícia
+>
 
-> **Como já foi cobrado — QUADRIX, Agente Administrativo / 2023:** O Defensor Público-Geral do Distrito Federal será nomeado pelo Governador, após aprovação do nome pela maioria absoluta dos Deputados Distritais. **Gabarito:** Errado. **Justificativa:** O Defensor Público-Geral é nomeado pelo Governador, na forma da lei, e a Câmara Legislativa participa também da sua destituição (MAB).
+> **Como já foi cobrado — QUADRIX, Agente Administrativo / 2023**
+>
+> O Defensor Público-Geral do Distrito Federal será nomeado pelo Governador, após aprovação do nome pela maioria absoluta dos Deputados Distritais.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 100** ▸ **XXVIII** · LODF
+>
+> 📌 O Defensor Público-Geral é nomeado pelo Governador, na forma da lei, e a Câmara Legislativa participa também da sua destituição (MAB).
+>
+> 🔑 Defensor Público-Geral · nomeado pelo Governador ·
+>
+> ⚠️ “O Defensor Público-Geral do Distrito Federal só pode ser destituído, nos termos da lei, por iniciativa do Governador e prévia deliberação (MAB) da CLDF.”
+>
+> ⚠️ O Art. 134, § 2º da Constituição Federal determina expressamente que a destituição do Defensor Público-Geral Federal exige o voto da maioria absoluta do Senado. No âmbito do Distrito Federal, esse papel de controle político e administrativo é exercido pelos deputados distritais, mantendo-se a exigência do mesmo quórum qualificado (voto de pelo menos 13 dos 24 parlamentares da CLDF).
+>
 
 **Art. 119 · LODF**
 
@@ -681,45 +1428,43 @@ XI – remeter mensagem à ==Câmara Legislativa== por ocasião da abertura da s
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** A PCDF possui autonomia administrativa e financeira, cabendo-lhe a gestão direta de seus recursos de custeio e investimento, sem vinculação ao orçamento geral do Distrito Federal. **Gabarito:** Errado. **Justificativa:** A PCDF é órgão subordinado ao Governador e submetido ao orçamento geral, sem autonomia administrativa nem financeira própria.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> A PCDF possui autonomia administrativa e financeira, cabendo-lhe a gestão direta de seus recursos de custeio e investimento, sem vinculação ao orçamento geral do Distrito Federal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 119** · LODF
+>
+> 📌 A PCDF é ==órgão subordinado== ao Governador e submetido ao orçamento geral, sem ~~autonomia administrativa~~ nem ~~financeira~~ própria.
+>
+> 🔑 autonomia administrativa e financeira · orçamento geral · PCDF
+>
+> ⚠️ Gabarito mantido. O art. 119 não confere autonomia administrativa e financeira à PCDF; o § 4º, que dava independência funcional, foi declarado inconstitucional na ADI 5579.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2021:** A respeito das disposições sobre a Polícia Civil na LODF, julgue o item. A função de policial civil é considerada técnica, exigindo do candidato aprovação em concurso público de provas ou de provas e títulos. **Gabarito:** Certo. **Justificativa:** A função de policial civil é de natureza técnica, e o ingresso na carreira exige concurso público, na forma da lei.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> A respeito das disposições sobre a Polícia Civil na LODF, julgue o item. A função de policial civil é considerada técnica, exigindo do candidato aprovação em concurso público de provas ou de provas e títulos.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 119** ▸ **§ 6º** · LODF
+>
+> 📌 A função de ==policial civil== é de natureza técnica, e o ingresso na carreira exige concurso público, na forma da lei.
+>
+> 🔑 policial civil · técnica · concurso público
+>
+> 🪤 A banca pode trocar técnica por jurídica ou administrativa para falsear a natureza da função.
+>
 
 > **Pegadinha provável:** A banca pode trocar técnica por jurídica ou administrativa para falsear a natureza da função.
 
 **Palavras-chave:** câmara legislativa · governador · maioria absoluta · tribunal de contas · secretários de estado · estado de sítio · mesa diretora · parecer prévio
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (11), 2021 (11), 2024 (2), 2019 (1) — total 25 |
-| IADES, Advogado | 2024 (6), 2022 (2), 2021 (1) — total 9 |
-| FCC, Consultor Legislativo | 2018 (3), 2023 (2), 2025 (1) — total 6 |
-| IADES, Soldado | 2018 (4), 2023 (1) — total 5 |
-| FCC, Técnico Legislativo | 2018 (4) — total 4 |
-| IADES, Especialista em Saúde | 2018 (4) — total 4 |
-| FCC, Analista Legislativo | 2021 (3), 2018 (1) — total 4 |
-| Estratégia Concursos | 2026 (2), 2023 (1) — total 3 |
-| AprovaLegis | 2026 (2) — total 2 |
-| Elaboração própria | s/d (2) — total 2 |
-| IADES, Gestor Governamental | 2023 (2) — total 2 |
-| QUADRIX, Técnico Administrativo | 2024 (2) — total 2 |
-| IDECAN, Cadete Bombeiro Militar | 2025 (2) — total 2 |
-| Instituto AOCP, Médico Intensivista | 2018 (2) — total 2 |
-| QUADRIX, Agente Administrativo | 2023 (2) — total 2 |
-| Gran Cursos Online | 2026 (1) — total 1 |
-| FCC, Consultor Técnico Legislativo | 2018 (1) — total 1 |
-| IADES, Gestor | 2024 (1) — total 1 |
-| QUADRIX, Advogado | 2023 (1) — total 1 |
-| FUNATEC, Técnico Administrativo | 2023 (1) — total 1 |
-| FCC, Agente de Polícia Legislativa | 2018 (1) — total 1 |
-| Instituto AOCP, 2º Tenente de Administração | 2023 (1) — total 1 |
-| QUADRIX, Agente de Trânsito | 2022 (1) — total 1 |
-| IADES, Professor | 2022 (1) — total 1 |
-| IDECAN, Oficial Bombeiro Militar | 2025 (1) — total 1 |
-| FUNATEC, Técnico em Enfermagem | 2023 (1) — total 1 |
-| QUADRIX, Fiscal de Defesa do Consumidor | 2023 (1) — total 1 |
 
 **O que a banca cobra**
 
