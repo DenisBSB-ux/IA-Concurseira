@@ -160,6 +160,14 @@ const APOSTILAS = [
   "url": "apostilas/direito-financeiro/Direito_Financeiro_apostila.pdf",
   "local": true
  },
+ {
+  "m": "Auditoria Fiscal do ICMS e do ISS",
+  "t": "Auditoria Fiscal do ICMS e do ISS — apostila por itens do edital + anexo",
+  "id": "",
+  "kb": 778,
+  "url": "apostilas/auditoria-icms-iss/Auditoria_ICMS_ISS_apostila.pdf",
+  "local": true
+ },
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
 const APOSTILA_ALIAS = { 'auditoria tributaria df': 'Lei Distrital nº 4.717/2011 (reestrutura a Carreira de Auditoria Tributária do Distrito Federal)', 'redes': 'Redes de Computadores', 'direito constitucional': 'Constitucional', 'lingua portuguesa': 'Português', 'portugues': 'Português' };
