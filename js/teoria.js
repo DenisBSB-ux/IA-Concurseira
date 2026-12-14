@@ -335,6 +335,17 @@ const LEI_FONTES = {
   'Lei 8.742':{ arquivo:'js/l8742-texto.js', global:'L8742_TEXTO', titulo:'Lei 8.742/1993 · LOAS, Benefício de Prestação Continuada (compilação da Câmara dos Deputados, via Normas.leg.br)', max:42 },
   'Lei 10.666':{ arquivo:'js/l10666-texto.js', global:'L10666_TEXTO', titulo:'Lei 10.666/2003 · Aposentadoria especial, FAP e outras regras do RGPS (compilação da Câmara dos Deputados, via Normas.leg.br)', max:15 },
   'Lei 10.887':{ arquivo:'js/l10887-texto.js', global:'L10887_TEXTO', titulo:'Lei 10.887/2004 · Regime próprio: contribuições e cálculo de proventos (compilação da Câmara dos Deputados, via Normas.leg.br)', max:18 },
+  'NBC TA 240':{ arquivo:'js/nbcta240-texto.js', global:'NBCTA240_TEXTO', titulo:'NBC TA 240 · Responsabilidades do auditor em relação a fraude (CFC; texto do PDF oficial, conferir revisão vigente)', max:68 },
+  'NBC TA 315':{ arquivo:'js/nbcta315-texto.js', global:'NBCTA315_TEXTO', titulo:'NBC TA 315 · Identificação e avaliação dos riscos de distorção relevante (CFC; texto do PDF oficial, conferir revisão vigente)', max:38 },
+  'NBC TA 330':{ arquivo:'js/nbcta330-texto.js', global:'NBCTA330_TEXTO', titulo:'NBC TA 330 · Respostas do auditor aos riscos avaliados (CFC; texto do PDF oficial, conferir revisão vigente)', max:30 },
+  'NBC TA 500':{ arquivo:'js/nbcta500-texto.js', global:'NBCTA500_TEXTO', titulo:'NBC TA 500 · Evidência de auditoria (CFC; texto do PDF oficial, conferir revisão vigente)', max:11 },
+  'NBC TA 501':{ arquivo:'js/nbcta501-texto.js', global:'NBCTA501_TEXTO', titulo:'NBC TA 501 · Evidência de auditoria: considerações específicas para itens selecionados (CFC; texto do PDF oficial, conferir revisão vigente)', max:13 },
+  'NBC TA 505':{ arquivo:'js/nbcta505-texto.js', global:'NBCTA505_TEXTO', titulo:'NBC TA 505 · Confirmações externas (CFC; texto do PDF oficial, conferir revisão vigente)', max:16 },
+  'NBC TA 540':{ arquivo:'js/nbcta540-texto.js', global:'NBCTA540_TEXTO', titulo:'NBC TA 540 · Auditoria de estimativas contábeis e divulgações relacionadas (CFC; texto do PDF oficial, conferir revisão vigente)', max:39 },
+  'NBC TA 550':{ arquivo:'js/nbcta550-texto.js', global:'NBCTA550_TEXTO', titulo:'NBC TA 550 · Partes relacionadas (CFC; texto do PDF oficial, conferir revisão vigente)', max:28 },
+  'NBC TA 560':{ arquivo:'js/nbcta560-texto.js', global:'NBCTA560_TEXTO', titulo:'NBC TA 560 · Eventos subsequentes (CFC; texto do PDF oficial, conferir revisão vigente)', max:17 },
+  'NBC TA 570':{ arquivo:'js/nbcta570-texto.js', global:'NBCTA570_TEXTO', titulo:'NBC TA 570 · Continuidade operacional (CFC; texto do PDF oficial, conferir revisão vigente)', max:44 },
+  'NBC TA 580':{ arquivo:'js/nbcta580-texto.js', global:'NBCTA580_TEXTO', titulo:'NBC TA 580 · Representações formais (CFC; texto do PDF oficial, conferir revisão vigente)', max:20 },
 };
 function teoriaLeisDaQuestao(q){
   if(!q) return [];
@@ -347,6 +358,7 @@ function teoriaLeisDaQuestao(q){
   if((mm = linha.match(/Eixo\s+(\d)[^·]*·\s*Decreto 42\.590/i))) refs = refs.concat([{ norma:'Decreto 42.590', n:'ANEXO '+['I','II','III','IV','V','VI','VII','VIII','IX'][+mm[1]-1], txt:true }]);
   if((mm = linha.match(/Art\.?\s*(\d+)[^·]*·\s*EC 132/))) refs = refs.concat([{ norma:'EC 132', n:+mm[1] }]);
   if((mm = linha.match(/S[úu]mula\s*(\d+)\s*·\s*TCU/i))) refs = refs.concat([{ norma:'SUM TCU', n:mm[1], txt:true }]);
+  if((mm = linha.match(/Item\s+(A?\d+)[^·]*·\s*NBC TA\s*(\d+)/i)) && LEI_FONTES['NBC TA '+mm[2]]) refs = refs.concat([{ norma:'NBC TA '+mm[2], n:mm[1].toUpperCase(), txt:true }]);
   if((mm = linha.match(/S[úu]mula Vinculante\s*(\d+)/i))) refs = refs.concat([{ norma:'SUM', n:'SV '+mm[1], txt:true }]);
   else if((mm = linha.match(/S[úu]mula\s*(\d+)\s*·\s*STF/i))) refs = refs.concat([{ norma:'SUM', n:'S '+mm[1], txt:true }]);
   if((mm = linha.match(/Art\.?\s*(\d+-[A-Z])\b[^·]*·\s*([^·(]+?)\s*$/))){ const nn = normalizarNorma(mm[2].replace(/\/\d{4}$/,'').trim()); if(LEI_FONTES[nn]) refs = [{ norma:nn, n:mm[1], txt:true }].concat(refs.filter(r=> !(r.norma===nn && String(r.n)===mm[1].split('-')[0]))); }
