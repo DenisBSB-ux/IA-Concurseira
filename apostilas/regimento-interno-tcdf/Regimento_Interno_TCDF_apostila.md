@@ -71,9 +71,35 @@ O Auditor, quando substitui Conselheiro, tem as mesmas garantias e impedimentos 
 Parágrafo único. Quando no exercício regular das demais atribuições de seu cargo, o ==Auditor== terá as mesmas garantias e impedimentos de ==Juiz de Direito== do Tribunal de Justiça do Distrito Federal e dos Territórios.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Quando em substituição a conselheiro, o auditor pode votar e ser votado nas eleições para os cargos de presidente, vice-presidente e corregedor do TCDF. **Gabarito:** Errado. **Justificativa:** Mesmo em substituição a conselheiro, o auditor não vota nem é votado nas eleições para presidente, vice-presidente e corregedor, e não pode votar.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Quando em substituição a conselheiro, o auditor pode votar e ser votado nas eleições para os cargos de presidente, vice-presidente e corregedor do TCDF.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 43** · RI TCDF
+>
+> 📌 Mesmo em substituição a conselheiro, o auditor ==não vota nem é votado== nas eleições para presidente, vice-presidente e corregedor, e não ~~pode votar~~.
+>
+> 🔑 votar · ser votado · eleições
+>
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Quando no exercício regular das demais atribuições de seu cargo, o auditor do TCDF tem as mesmas garantias e impedimentos de desembargador do Tribunal de Justiça do Distrito Federal e dos Territórios. **Gabarito:** Errado. **Justificativa:** Nas demais atribuições, o auditor tem as garantias de juiz de direito do TJDFT, e não de desembargador, que só vale na substituição de conselheiro.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Quando no exercício regular das demais atribuições de seu cargo, o auditor do TCDF tem as mesmas garantias e impedimentos de desembargador do Tribunal de Justiça do Distrito Federal e dos Territórios.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 43** ▸ **parágrafo único** · RI TCDF
+>
+> 📌 Nas demais atribuições, o auditor tem as garantias de ==juiz de direito== do TJDFT, e não de ~~desembargador~~, que só vale na substituição de conselheiro.
+>
+> 🔑 juiz de direito · desembargador · demais atribuições
+>
 
 **Art. 28 · RI TCDF**
 
@@ -88,9 +114,37 @@ II - depois da posse, contra o que lhe deu causa;
 III - se a ambos imputável, contra o que tiver menos tempo de exercício no Tribunal.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Não podem ocupar, simultaneamente, o cargo de conselheiro do TCDF parentes consanguíneos ou afins, na linha reta ou colateral, até o terceiro grau. Ocorrendo a nomeação de parentes em datas distintas, a incompatibilidade resolve-se contra o mais moço. **Gabarito:** Errado. **Justificativa:** O parentesco veda conselheiros até o segundo grau, e não terceiro; a incompatibilidade recai contra o último nomeado, e não o mais moço.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Não podem ocupar, simultaneamente, o cargo de conselheiro do TCDF parentes consanguíneos ou afins, na linha reta ou colateral, até o terceiro grau. Ocorrendo a nomeação de parentes em datas distintas, a incompatibilidade resolve-se contra o mais moço.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 28** ▸ **parágrafo único** ▸ **I** · RI TCDF
+>
+> 📌 O parentesco veda conselheiros até o ==segundo grau==, e não ~~terceiro~~; a incompatibilidade recai contra o ==último nomeado==, e não o ~~mais moço~~.
+>
+> 🔑 segundo grau · último nomeado · parentes
+>
 
-> **Como já foi cobrado — Elaboração própria / 2026:** Se dois parentes consanguíneos em grau vedado forem nomeados para o cargo de Conselheiro na mesma data, a incompatibilidade antes da posse resolver-se-á contra o de menor tempo de serviço público anterior. **Gabarito:** Errado. **Justificativa:** Nomeados na mesma data, a incompatibilidade resolve-se contra o mais moço, e não contra o de menor tempo de serviço público.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> Se dois parentes consanguíneos em grau vedado forem nomeados para o cargo de Conselheiro na mesma data, a incompatibilidade antes da posse resolver-se-á contra o de menor tempo de serviço público anterior.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 28** ▸ **parágrafo único** ▸ **I** · RI TCDF
+>
+> 📌 Nomeados na mesma data, a incompatibilidade resolve-se contra o ==mais moço==, e não contra o de ~~menor tempo de serviço público~~.
+>
+> 🔑 mesma data · incompatibilidade · parentes consanguíneos
+>
+> 💡 Mesma data de nomeação: perde o mais jovem.
+>
 
 **Art. 44 · RI TCDF**
 
@@ -103,9 +157,37 @@ III - se a ambos imputável, contra o que tiver menos tempo de exercício no Tri
 § 3º Tendo processo para relatar, decorrente de pedido de vista, e ocorrendo, antes da votação, o retorno do Conselheiro substituído, o ==Auditor== convocado votará, mesmo que cessada a convocação.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Nas ausências de conselheiro por uma única sessão, é obrigatória a convocação de auditor para substituí-lo. **Gabarito:** Errado. **Justificativa:** A convocação de auditor ocorre em ausência superior a duas sessões consecutivas, e não por uma única sessão.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Nas ausências de conselheiro por uma única sessão, é obrigatória a convocação de auditor para substituí-lo.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 44** · RI TCDF
+>
+> 📌 A convocação de auditor ocorre em ausência ==superior a duas sessões consecutivas==, e não por ~~uma única sessão~~.
+>
+> 🔑 convocação de auditor · duas sessões consecutivas · única sessão
+>
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. A convocação de auditor para substituir conselheiro cessa imediatamente se o auditor convocado entrar em gozo de férias. **Gabarito:** Certo. **Justificativa:** Entrando em gozo de férias, o auditor convocado tem a convocação cessada de imediato.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. A convocação de auditor para substituir conselheiro cessa imediatamente se o auditor convocado entrar em gozo de férias.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 44** ▸ **§ 2º** · RI TCDF
+>
+> 📌 Entrando em ==gozo de férias==, o auditor convocado tem a convocação ==cessada== de imediato.
+>
+> 🔑 cessa · férias · auditor
+>
+> 🪤 A banca diria que a convocação permanece durante as férias do auditor.
+>
 
 > **Pegadinha provável:** A banca diria que a convocação permanece durante as férias do auditor.
 
@@ -120,9 +202,39 @@ III - se a ambos imputável, contra o que tiver menos tempo de exercício no Tri
 § 3º Do compromisso de posse será lavrado termo, assinado pelo Presidente e pelo Conselheiro empossado.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Os conselheiros do TCDF tomarão posse em sessão especial, contudo, nos períodos de recesso ou de férias coletivas, poderão tomar posse perante o presidente do tribunal. **Gabarito:** Certo. **Justificativa:** Conselheiros tomam posse em sessão especial, mas no recesso ou nas férias coletivas podem tomar posse perante o Presidente.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Os conselheiros do TCDF tomarão posse em sessão especial, contudo, nos períodos de recesso ou de férias coletivas, poderão tomar posse perante o presidente do tribunal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 25** · RI TCDF
+>
+> 📌 Conselheiros tomam posse em ==sessão especial==, mas no recesso ou nas férias coletivas podem tomar posse perante o ==Presidente==.
+>
+> 🔑 sessão especial · recesso · férias coletivas
+>
+> 🪤 A banca diria que a posse é sempre perante o Presidente ou que ocorre em sessão ordinária.
+>
 
-> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021:** Julgue o item a seguir, com base nas regras do Regimento Interno do TCDF a respeito dos membros do tribunal. O conselheiro nomeado tem o prazo de trinta dias, a partir da publicação do ato de nomeação no Diário Oficial do DF, para tomar posse e entrar em exercício no cargo, prazo que pode ser prorrogado, no máximo, por trinta dias. **Gabarito:** Errado. **Justificativa:** O prazo de trinta dias para posse e exercício é prorrogável por até sessenta dias, mediante solicitação escrita, e não por trinta.
+> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021**
+>
+> Julgue o item a seguir, com base nas regras do Regimento Interno do TCDF a respeito dos membros do tribunal. O conselheiro nomeado tem o prazo de trinta dias, a partir da publicação do ato de nomeação no Diário Oficial do DF, para tomar posse e entrar em exercício no cargo, prazo que pode ser prorrogado, no máximo, por trinta dias.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 25** ▸ **§ 1º** · RI TCDF
+>
+> 📌 O prazo de trinta dias para posse e exercício é prorrogável por até ==sessenta dias==, mediante solicitação escrita, e não por ~~trinta~~.
+>
+> 🔑 trinta dias · posse e exercício · prorrogado
+>
+> 💡 30 + 60.
+>
 
 > **Pegadinha provável:** A banca diria que a posse é sempre perante o Presidente ou que ocorre em sessão ordinária.
 
@@ -141,9 +253,37 @@ III - é vedada a acumulação de mais de dois períodos de férias.
 § 2º Aprovada a escala, qualquer modificação dependerá de deliberação do ==Plenário==.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Os conselheiros do TCDF têm direito a trinta dias de férias por ano, sendo-lhes vedada a acumulação de mais de dois períodos de férias. Na escala de férias, não podem coincidir, no todo ou em parte, as férias de mais de dois conselheiros. **Gabarito:** Errado. **Justificativa:** As férias são de sessenta dias por ano, e não trinta; não podem coincidir as de mais de três conselheiros, e não de dois.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Os conselheiros do TCDF têm direito a trinta dias de férias por ano, sendo-lhes vedada a acumulação de mais de dois períodos de férias. Na escala de férias, não podem coincidir, no todo ou em parte, as férias de mais de dois conselheiros.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 31**, **Art. 32** ▸ **§ 1º** ▸ **I** · RI TCDF
+>
+> 📌 As férias são de ==sessenta dias== por ano, e não ~~trinta~~; não podem coincidir as de ==mais de três== conselheiros, e não de ~~dois~~.
+>
+> 🔑 sessenta dias · férias · mais de três
+>
 
-> **Como já foi cobrado — Elaboração própria / 2026:** Na escala de férias do TCDF, organizada anualmente pelo Presidente, admite-se a coincidência de férias de 4X conselheiros titulares de forma simultânea. **Gabarito:** Errado. **Justificativa:** Na escala de férias não podem coincidir as férias de mais de três conselheiros; o item admite quatro.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> Na escala de férias do TCDF, organizada anualmente pelo Presidente, admite-se a coincidência de férias de 4X conselheiros titulares de forma simultânea.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 32** ▸ **§ 1º** ▸ **I** · RI TCDF
+>
+> 📌 Na escala de férias não podem coincidir as férias de ==mais de três== conselheiros; o item admite ~~quatro~~.
+>
+> 🔑 escala de férias · coincidência de férias · conselheiros titulares
+>
+> 💡 Férias simultâneas: no máximo três conselheiros.
+>
 
 **Art. 45 · RI TCDF**
 
@@ -164,9 +304,39 @@ III - relatar, preferencialmente, os processos de tomada e prestação de contas
 Parágrafo único. A preferência dos ==Auditores== será determinada, sucessivamente, pela antiguidade no cargo ou, se idêntica, a idade maior e, ao final, o maior tempo de serviço público.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Havendo necessidade de substituição de conselheiro do TCDF, a preferência entre os auditores será determinada, sucessivamente, pela antiguidade no cargo, pela maior idade e pelo maior tempo de serviço público. **Gabarito:** Certo. **Justificativa:** A preferência entre auditores segue a antiguidade no cargo, depois a maior idade e o maior tempo de serviço público.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Havendo necessidade de substituição de conselheiro do TCDF, a preferência entre os auditores será determinada, sucessivamente, pela antiguidade no cargo, pela maior idade e pelo maior tempo de serviço público.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 30**, **Art. 45** ▸ **parágrafo único** · RI TCDF
+>
+> 📌 A preferência entre auditores segue a ==antiguidade no cargo==, depois a maior idade e o ==maior tempo de serviço público==.
+>
+> 🔑 antiguidade no cargo · maior idade · tempo de serviço público
+>
+> 🪤 A banca inverteria a ordem, pondo a idade ou o tempo de serviço antes da antiguidade.
+>
 
-> **Como já foi cobrado — Elaboração própria / 2026:** A convocação de Auditor para substituir Conselheiro, com a finalidade exclusiva de completar quórum de deliberação, depende de prévia aprovação da maioria absoluta do Plenário do TCDF. **Gabarito:** Errado. **Justificativa:** A convocação de Auditor para completar quórum é ato do Presidente, que dispensa aprovação do Plenário.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> A convocação de Auditor para substituir Conselheiro, com a finalidade exclusiva de completar quórum de deliberação, depende de prévia aprovação da maioria absoluta do Plenário do TCDF.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 45** ▸ **I** ▸ **"c"** · RI TCDF
+>
+> 📌 A convocação de Auditor para completar quórum é ato do ==Presidente==, que dispensa aprovação do Plenário.
+>
+> 🔑 convocação de Auditor · completar quórum · Plenário
+>
+> 💡 Faltou quórum? O Presidente convoca o Auditor, sem votar no Plenário.
+>
 
 > **Pegadinha provável:** A banca inverteria a ordem, pondo a idade ou o tempo de serviço antes da antiguidade.
 
@@ -175,9 +345,39 @@ Parágrafo único. A preferência dos ==Auditores== será determinada, sucessiva
 **Art. 46.** Os ==Auditores== não poderão exercer funções ou comissões nas Secretarias do Tribunal.
 
 
-> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2021:** É vedado aos auditores do TCDF o exercício de funções ou comissões nas secretarias desse tribunal. **Gabarito:** Certo. **Justificativa:** É vedado aos Auditores exercer funções ou comissões nas Secretarias do Tribunal.
+> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2021**
+>
+> É vedado aos auditores do TCDF o exercício de funções ou comissões nas secretarias desse tribunal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 46** · RI TCDF
+>
+> 📌 É vedado aos ==Auditores== exercer funções ou comissões nas Secretarias do Tribunal.
+>
+> 🔑 vedado · auditores · funções ou comissões · secretarias
+>
+> 🪤 A banca diria que a vedação admite exceção ou a estenderia a outros órgãos.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** QUESTÃO 159 🟥🟨 INÉDITA 🟨🟥 Como medida de otimização administrativa, o Regimento Interno do TCDF faculta aos Auditores (Conselheiros-Substitutos), desde que autorizados pelo Plenário, o exercício de cargos de assessoria ou direção técnica de caráter temporário junto às Secretarias do Tribunal. **Gabarito:** Errado. **Justificativa:** Os Auditores não podem exercer funções ou comissões nas Secretarias do Tribunal; não há exceção por autorização do Plenário.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> QUESTÃO 159 🟥🟨 INÉDITA 🟨🟥 Como medida de otimização administrativa, o Regimento Interno do TCDF faculta aos Auditores (Conselheiros-Substitutos), desde que autorizados pelo Plenário, o exercício de cargos de assessoria ou direção técnica de caráter temporário junto às Secretarias do Tribunal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 46** · RI TCDF
+>
+> 📌 Os ==Auditores== não podem exercer funções ou comissões nas Secretarias do Tribunal; não há exceção por ~~autorização do Plenário~~.
+>
+> 🔑 Auditores · Secretarias do Tribunal · autorizados pelo Plenário
+>
+> 💡 Auditor fora das Secretarias.
+>
 
 > **Pegadinha provável:** A banca diria que a vedação admite exceção ou a estenderia a outros órgãos.
 
@@ -186,22 +386,41 @@ Parágrafo único. A preferência dos ==Auditores== será determinada, sucessiva
 **Art. 42.** O ==Auditor==, após dois anos de exercício, só perderá o cargo por sentença judicial transitada em julgado.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. A garantia da vitaliciedade ao auditor do TCDF será adquirida após dois anos de efetivo exercício no cargo. **Gabarito:** Certo. **Justificativa:** O auditor adquire a vitaliciedade após dois anos de exercício; depois disso só perde o cargo por sentença judicial transitada em julgado.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. A garantia da vitaliciedade ao auditor do TCDF será adquirida após dois anos de efetivo exercício no cargo.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 42** · RI TCDF
+>
+> 📌 O auditor adquire a ==vitaliciedade== após ==dois anos== de exercício; depois disso só perde o cargo por sentença judicial transitada em julgado.
+>
+> 🔑 vitaliciedade · dois anos · efetivo exercício
+>
+> 🪤 A banca trocaria dois anos por outro prazo.
+>
 
-> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021:** Julgue o item a seguir, com base nas regras do Regimento Interno do TCDF a respeito dos membros do tribunal. Considere que um auditor do TCDF tenha praticado falta grave no exercício das funções. Nessa situação, como a vitaliciedade só é adquirida após três anos de efetivo exercício, se a sanção de demissão for aplicada antes do referido prazo, esta independerá de sentença judicial transitada em julgado. **Gabarito:** Errado. **Justificativa:** O Auditor só perde o cargo por sentença judicial transitada em julgado após dois anos de exercício, e não três.
+> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021**
+>
+> Julgue o item a seguir, com base nas regras do Regimento Interno do TCDF a respeito dos membros do tribunal. Considere que um auditor do TCDF tenha praticado falta grave no exercício das funções. Nessa situação, como a vitaliciedade só é adquirida após três anos de efetivo exercício, se a sanção de demissão for aplicada antes do referido prazo, esta independerá de sentença judicial transitada em julgado.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 42** · RI TCDF
+>
+> 📌 O Auditor só perde o cargo por sentença judicial transitada em julgado após ==dois anos== de exercício, e não ~~três~~.
+>
+> 🔑 vitaliciedade · três anos · sentença judicial transitada em julgado · demissão
+>
 
 > **Pegadinha provável:** A banca trocaria dois anos por outro prazo.
 
 **Palavras-chave:** auditor · auditores · vitaliciedade · juiz de direito · plenário · trinta dias · acionista ou cotista · sociedade comercial
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (14), 2026 (4) — total 18 |
-| CEBRASPE, Procurador do MP de Contas | 2024 (15) — total 15 |
-| CEBRASPE, Conselheiro | 2021 (10) — total 10 |
-| CEBRASPE, Auditor de Controle Externo | 2021 (2), 2014 (1) — total 3 |
 
 **O que a banca cobra**
 
@@ -276,9 +495,37 @@ VIII - os representantes do Distrito Federal ou do Poder Público na ==assemblei
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Em relação às sanções e às medidas cautelares aplicáveis pelo TCDF A jurisdição do TCDF abrange a prática de quaisquer atos de gestão dos representantes do Distrito Federal na assembleia geral das sociedades anônimas de cujo capital o Distrito Federal participe. **Gabarito:** Errado. **Justificativa:** A jurisdição alcança os representantes do DF em assembleia de S.A. só pelo ato de gestão ruinosa ou liberalidade, e não por quaisquer atos de gestão.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Em relação às sanções e às medidas cautelares aplicáveis pelo TCDF A jurisdição do TCDF abrange a prática de quaisquer atos de gestão dos representantes do Distrito Federal na assembleia geral das sociedades anônimas de cujo capital o Distrito Federal participe.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6º** ▸ **VIII** · RI TCDF
+>
+> 📌 A jurisdição alcança os representantes do DF em assembleia de S.A. só pelo ato de ==gestão ruinosa ou liberalidade==, e não por ~~quaisquer atos~~ de gestão.
+>
+> 🔑 quaisquer atos de gestão · representantes do Distrito Federal · assembleia geral · sociedades anônimas
+>
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Em relação às sanções e às medidas cautelares aplicáveis pelo TCDF, bem como à sua competência e jurisdição, julgue os itens seguintes, à luz do Regimento Interno do TCDF (Resolução n.º 296/2016) e da Lei Orgânica do TCDF (Lei Complementar distrital n.º 1/1994). A jurisdição do TCDF abrange os sucessores dos administradores e responsáveis por dinheiros, bens e valores públicos, até o limite do valor do patrimônio transferido. **Gabarito:** Certo. **Justificativa:** A jurisdição abrange os sucessores dos administradores e responsáveis, até o limite do valor do patrimônio transferido.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Em relação às sanções e às medidas cautelares aplicáveis pelo TCDF, bem como à sua competência e jurisdição, julgue os itens seguintes, à luz do Regimento Interno do TCDF (Resolução n.º 296/2016) e da Lei Orgânica do TCDF (Lei Complementar distrital n.º 1/1994). A jurisdição do TCDF abrange os sucessores dos administradores e responsáveis por dinheiros, bens e valores públicos, até o limite do valor do patrimônio transferido.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6º** ▸ **IX** · RI TCDF
+>
+> 📌 A jurisdição abrange os ==sucessores== dos administradores e responsáveis, até o limite do ==valor do patrimônio transferido==.
+>
+> 🔑 sucessores · administradores e responsáveis · patrimônio transferido
+>
+> 🪤 A banca retiraria o limite do patrimônio transferido, tornando o sucessor responsável por todo o débito.
+>
 
 > **Pegadinha provável:** A banca retiraria o limite do patrimônio transferido, tornando o sucessor responsável por todo o débito.
 
@@ -307,9 +554,39 @@ a) dos atos de admissão de pessoal, a qualquer título, na administração dire
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Compete ao TCDF julgar as contas anuais do governador do Distrito Federal. **Gabarito:** Errado. **Justificativa:** O Tribunal apenas aprecia as contas anuais do Governador e emite parecer prévio; não as julga.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Compete ao TCDF julgar as contas anuais do governador do Distrito Federal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1º** ▸ **I** · RI TCDF
+>
+> 📌 O Tribunal ==apenas aprecia== as contas anuais do Governador e emite ==parecer prévio==; não as ~~julga~~.
+>
+> 🔑 contas anuais · governador · parecer prévio
+>
+> 💡 Contas de governo: parecer prévio do Tribunal, julgamento da Câmara Legislativa.
+>
 
-> **Como já foi cobrado — Elaboração própria / 2026:** Compete ao TCDF emitir, no prazo de 30 dias, contados do recebimento da solicitação, pronunciamento conclusivo sobre matéria submetida à sua apreciação pela Câmara Legislativa do Distrito Federal ou por comissão competente desse Poder. **Gabarito:** Certo. **Justificativa:** O pronunciamento conclusivo pedido pela Câmara Legislativa ou por comissão é emitido em trinta dias, contados do recebimento da solicitação.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> Compete ao TCDF emitir, no prazo de 30 dias, contados do recebimento da solicitação, pronunciamento conclusivo sobre matéria submetida à sua apreciação pela Câmara Legislativa do Distrito Federal ou por comissão competente desse Poder.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1º** ▸ **VII** · RI TCDF
+>
+> 📌 O pronunciamento conclusivo pedido pela Câmara Legislativa ou por comissão é emitido em ==trinta dias==, contados do recebimento da solicitação.
+>
+> 🔑 30 dias · pronunciamento conclusivo · Câmara Legislativa
+>
+> 🪤 A banca alteraria o prazo de 30 dias ou o termo inicial da contagem.
+>
 
 > **Pegadinha provável:** A banca alteraria o prazo de 30 dias ou o termo inicial da contagem.
 
@@ -326,9 +603,39 @@ III - deliberar sobre propostas de determinações de caráter normativo, de est
 Parágrafo único. É permanente a ==Comissão de Regimento e de Jurisprudência==. [ER 10/2024]
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** Conforme o Regimento Interno do TCDF, a Comissão de Regimento e de Jurisprudência do TCDF é composta por três membros efetivos, escolhidos exclusivamente entre Conselheiros, cabendo ao Presidente do Tribunal designá-los independentemente de indicação do Conselheiro-Presidente da Comissão. **Gabarito:** Errado. **Justificativa:** A Comissão de Regimento e de Jurisprudência tem dois membros efetivos, indicados pelo Conselheiro-Presidente da Comissão e nomeados pelo Presidente do Tribunal, com pelo menos um Auditor.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> Conforme o Regimento Interno do TCDF, a Comissão de Regimento e de Jurisprudência do TCDF é composta por três membros efetivos, escolhidos exclusivamente entre Conselheiros, cabendo ao Presidente do Tribunal designá-los independentemente de indicação do Conselheiro-Presidente da Comissão.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 14-A** · RI TCDF
+>
+> 📌 A Comissão de Regimento e de Jurisprudência tem dois membros efetivos, indicados pelo Conselheiro-Presidente da Comissão e nomeados pelo Presidente do Tribunal, com pelo menos um Auditor.
+>
+> 🔑 Comissão de Regimento e de Jurisprudência · dois membros · pelo menos um Auditor · indicação
+>
+> 💡 Dois membros, um deles Auditor.
+>
 
-> **Como já foi cobrado — Estratégia Concursos / 2026:** Julgue o item a seguir, a respeito da organização e do funcionamento do Tribunal de Contas do Distrito Federal, com base na Lei Orgânica (LC nº 1/1994) e no Regimento Interno (Resolução nº 296/2016) do TCDF. Compete ao Plenário do TCDF criar comissões permanentes ou temporárias, sendo permanente a Comissão de Regimento e de Jurisprudência. **Gabarito:** Certo. **Justificativa:** Compete ao Plenário criar comissões permanentes ou temporárias; a Comissão de Regimento e de Jurisprudência é permanente.
+> **Como já foi cobrado — Estratégia Concursos / 2026**
+>
+> Julgue o item a seguir, a respeito da organização e do funcionamento do Tribunal de Contas do Distrito Federal, com base na Lei Orgânica (LC nº 1/1994) e no Regimento Interno (Resolução nº 296/2016) do TCDF. Compete ao Plenário do TCDF criar comissões permanentes ou temporárias, sendo permanente a Comissão de Regimento e de Jurisprudência.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 14** ▸ **I**, **parágrafo único** · RI TCDF
+>
+> 📌 Compete ao ==Plenário== criar comissões permanentes ou temporárias; a ==Comissão de Regimento e de Jurisprudência== é permanente.
+>
+> 🔑 Plenário · comissões permanentes ou temporárias · Comissão de Regimento e de Jurisprudência
+>
+> 🪤 A banca diria que a comissão é temporária ou atribuiria sua criação ao Presidente.
+>
 
 > **Pegadinha provável:** A banca diria que a comissão é temporária ou atribuiria sua criação ao Presidente.
 
@@ -355,9 +662,39 @@ I - determinará ao responsável que, no prazo de até quinze dias, adote as med
 II - comunicará o decidido à ==Câmara Legislativa== e ao Poder Executivo.
 
 
-> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021:** No caso de contrato administrativo, a sustação do ato impugnado é adotada diretamente pela Câmara Legislativa do DF, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis, sendo do TCDF a competência para a sustação do contrato caso a Câmara Legislativa ou o Poder Executivo não efetivem a medida no prazo de 90 dias. **Gabarito:** Certo. **Justificativa:** Em contrato, a Câmara Legislativa adota a sustação e pede ao Executivo as medidas cabíveis; se nenhum agir em noventa dias, o Tribunal decide sobre a sustação.
+> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021**
+>
+> No caso de contrato administrativo, a sustação do ato impugnado é adotada diretamente pela Câmara Legislativa do DF, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis, sendo do TCDF a competência para a sustação do contrato caso a Câmara Legislativa ou o Poder Executivo não efetivem a medida no prazo de 90 dias.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 249** ▸ **§ 2º**, **§ 3º** · RI TCDF
+>
+> 📌 Em contrato, a ==Câmara Legislativa== adota a sustação e pede ao Executivo as medidas cabíveis; se nenhum agir em ==noventa dias==, o Tribunal decide sobre a sustação.
+>
+> 🔑 Câmara Legislativa · sustação · 90 dias
+>
+> ⚠️ Conferir a redação vigente: o dispositivo consta do texto original de 2016.
+>
+> 🪤 A banca atribuiria a sustação do contrato diretamente ao TCDF ou trocaria o prazo de 90 dias.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O TCDF possui competência regimental direta para sustar atos administrativos ilegais praticados no âmbito do DF, contudo, em se tratando de contrato administrativo de prestação de serviços continuados, a sustação cabe privativamente à Câmara Legislativa do Distrito Federal. **Gabarito:** Errado. **Justificativa:** No contrato, a Câmara adota a sustação, mas, se ela ou o Executivo não agirem em noventa dias, o Tribunal decide: a competência não é privativa.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O TCDF possui competência regimental direta para sustar atos administrativos ilegais praticados no âmbito do DF, contudo, em se tratando de contrato administrativo de prestação de serviços continuados, a sustação cabe privativamente à Câmara Legislativa do Distrito Federal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1º** ▸ **XVI, Art. 249** ▸ **§ 2º** · RI TCDF
+>
+> 📌 No contrato, a Câmara adota a sustação, mas, se ela ou o Executivo não agirem em ==noventa dias==, o Tribunal decide: a competência não é ~~privativa~~.
+>
+> 🔑 sustar atos administrativos ilegais · contrato administrativo · Câmara Legislativa · privativamente
+>
 
 > **Pegadinha provável:** A banca atribuiria a sustação do contrato diretamente ao TCDF ou trocaria o prazo de 90 dias.
 
@@ -366,16 +703,61 @@ II - comunicará o decidido à ==Câmara Legislativa== e ao Poder Executivo.
 **Art. 4º** No exercício de sua competência, o Tribunal terá irrestrito acesso a todas as fontes de informações disponíveis em órgãos e entidades jurisdicionados, inclusive às armazenadas em meio eletrônico, bem como àquelas que tratem de despesas de caráter sigiloso, cujo acesso não dependa de prévia autorização judicial.
 
 
-> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021:** A obtenção, pelo TCDF, do acesso a informações disponíveis em órgãos do DF que tratem de despesas de caráter sigiloso depende do prévio encaminhamento de autorização expedida por autoridade judicial competente. **Gabarito:** Errado. **Justificativa:** O Tribunal tem irrestrito acesso às informações dos jurisdicionados, inclusive a despesas sigilosas, e o acesso não depende de autorização judicial.
+> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021**
+>
+> A obtenção, pelo TCDF, do acesso a informações disponíveis em órgãos do DF que tratem de despesas de caráter sigiloso depende do prévio encaminhamento de autorização expedida por autoridade judicial competente.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4º** · RI TCDF
+>
+> 📌 O Tribunal tem ==irrestrito acesso== às informações dos jurisdicionados, inclusive a despesas sigilosas, e o acesso não ~~depende~~ de autorização judicial.
+>
+> 🔑 despesas de caráter sigiloso · autoridade judicial · acesso
+>
+> 💡 Sigilo de despesa não exige ordem judicial.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O TCDF possui irrestrito acesso a todas as fontes de informações dos órgãos jurisdicionados, incluindo dados armazenados em meio eletrônico e despesas de caráter sigiloso. Todavia, em respeito à cláusula de reserva de jurisdição, o acesso a despesas sob segredo de justiça ou de caráter altamente sigiloso depende de prévia autorização judicial. **Gabarito:** Errado. **Justificativa:** O Tribunal tem acesso irrestrito às informações, inclusive despesas sigilosas, sem prévia autorização judicial, e não dependendo dela.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O TCDF possui irrestrito acesso a todas as fontes de informações dos órgãos jurisdicionados, incluindo dados armazenados em meio eletrônico e despesas de caráter sigiloso. Todavia, em respeito à cláusula de reserva de jurisdição, o acesso a despesas sob segredo de justiça ou de caráter altamente sigiloso depende de prévia autorização judicial.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4º** · RI TCDF
+>
+> 📌 O Tribunal tem acesso irrestrito às informações, inclusive despesas sigilosas, ==sem prévia autorização judicial==, e não ~~dependendo~~ dela.
+>
+> 🔑 irrestrito acesso · despesas · autorização judicial
+>
+> 💡 Despesa sigilosa também se acessa sem ordem judicial.
+>
 
 **Art. 5 · RI TCDF**
 
 **Art. 5º** O Tribunal de Contas do Distrito Federal tem jurisdição própria e privativa sobre as pessoas e matérias sujeitas à sua competência, exercendo, no que couber, as atribuições previstas no art. 96 da Constituição Federal.
 
 
-> **Como já foi cobrado — AprovaLegis / 2026:** Acerca da Lei Orgânica do Tribunal de Contas do Distrito Federal (TCDF), de seu Regimento Interno e de aspectos correlatos, julgue os itens a seguir. De acordo com o Regimento Interno do TCDF, o Tribunal tem jurisdição própria e privativa sobre as pessoas e matérias sujeitas à sua competência, e o seu Plenário é dirigido pelo Presidente, a quem compete, entre outras atribuições, dirigir o Tribunal e seus serviços auxiliares. **Gabarito:** Certo. **Justificativa:** O Tribunal tem jurisdição própria e privativa e seu Plenário é dirigido pelo Presidente, que dirige o Tribunal e os Serviços Auxiliares.
+> **Como já foi cobrado — AprovaLegis / 2026**
+>
+> Acerca da Lei Orgânica do Tribunal de Contas do Distrito Federal (TCDF), de seu Regimento Interno e de aspectos correlatos, julgue os itens a seguir. De acordo com o Regimento Interno do TCDF, o Tribunal tem jurisdição própria e privativa sobre as pessoas e matérias sujeitas à sua competência, e o seu Plenário é dirigido pelo Presidente, a quem compete, entre outras atribuições, dirigir o Tribunal e seus serviços auxiliares.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5º**, **Art. 8º**, **Art. 16** ▸ **I** · RI TCDF
+>
+> 📌 O Tribunal tem ==jurisdição própria e privativa== e seu Plenário é dirigido pelo Presidente, que dirige o ==Tribunal e os Serviços Auxiliares==.
+>
+> 🔑 jurisdição própria e privativa · Plenário · Presidente
+>
+> 🪤 A banca atribuiria a direção do Plenário a outro Conselheiro ou tornaria a jurisdição compartilhada.
+>
 
 > **Pegadinha provável:** A banca atribuiria a direção do Plenário a outro Conselheiro ou tornaria a jurisdição compartilhada.
 
@@ -388,7 +770,22 @@ II - comunicará o decidido à ==Câmara Legislativa== e ao Poder Executivo.
 § 2º Emenda Regimental disporá sobre a organização e funcionamento das Câmaras.
 
 
-> **Como já foi cobrado — AprovaLegis / 2026:** Acerca da Lei Orgânica do Tribunal de Contas do Distrito Federal (TCDF), de seu Regimento Interno e de aspectos correlatos, julgue os itens a seguir. De acordo com o Regimento Interno do TCDF, o Tribunal tem jurisdição própria e privativa sobre as pessoas e matérias sujeitas à sua competência, e o seu Plenário é dirigido pelo Presidente, a quem compete, entre outras atribuições, dirigir o Tribunal e seus serviços auxiliares. **Gabarito:** Certo. **Justificativa:** O Tribunal tem jurisdição própria e privativa e seu Plenário é dirigido pelo Presidente, que dirige o Tribunal e os Serviços Auxiliares.
+> **Como já foi cobrado — AprovaLegis / 2026**
+>
+> Acerca da Lei Orgânica do Tribunal de Contas do Distrito Federal (TCDF), de seu Regimento Interno e de aspectos correlatos, julgue os itens a seguir. De acordo com o Regimento Interno do TCDF, o Tribunal tem jurisdição própria e privativa sobre as pessoas e matérias sujeitas à sua competência, e o seu Plenário é dirigido pelo Presidente, a quem compete, entre outras atribuições, dirigir o Tribunal e seus serviços auxiliares.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5º**, **Art. 8º**, **Art. 16** ▸ **I** · RI TCDF
+>
+> 📌 O Tribunal tem ==jurisdição própria e privativa== e seu Plenário é dirigido pelo Presidente, que dirige o ==Tribunal e os Serviços Auxiliares==.
+>
+> 🔑 jurisdição própria e privativa · Plenário · Presidente
+>
+> 🪤 A banca atribuiria a direção do Plenário a outro Conselheiro ou tornaria a jurisdição compartilhada.
+>
 
 > **Pegadinha provável:** A banca atribuiria a direção do Plenário a outro Conselheiro ou tornaria a jurisdição compartilhada.
 
@@ -431,23 +828,26 @@ XI - decidir as questões administrativas ou, quando considerá-las relevantes, 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — AprovaLegis / 2026:** Acerca da Lei Orgânica do Tribunal de Contas do Distrito Federal (TCDF), de seu Regimento Interno e de aspectos correlatos, julgue os itens a seguir. De acordo com o Regimento Interno do TCDF, o Tribunal tem jurisdição própria e privativa sobre as pessoas e matérias sujeitas à sua competência, e o seu Plenário é dirigido pelo Presidente, a quem compete, entre outras atribuições, dirigir o Tribunal e seus serviços auxiliares. **Gabarito:** Certo. **Justificativa:** O Tribunal tem jurisdição própria e privativa e seu Plenário é dirigido pelo Presidente, que dirige o Tribunal e os Serviços Auxiliares.
+> **Como já foi cobrado — AprovaLegis / 2026**
+>
+> Acerca da Lei Orgânica do Tribunal de Contas do Distrito Federal (TCDF), de seu Regimento Interno e de aspectos correlatos, julgue os itens a seguir. De acordo com o Regimento Interno do TCDF, o Tribunal tem jurisdição própria e privativa sobre as pessoas e matérias sujeitas à sua competência, e o seu Plenário é dirigido pelo Presidente, a quem compete, entre outras atribuições, dirigir o Tribunal e seus serviços auxiliares.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5º**, **Art. 8º**, **Art. 16** ▸ **I** · RI TCDF
+>
+> 📌 O Tribunal tem ==jurisdição própria e privativa== e seu Plenário é dirigido pelo Presidente, que dirige o ==Tribunal e os Serviços Auxiliares==.
+>
+> 🔑 jurisdição própria e privativa · Plenário · Presidente
+>
+> 🪤 A banca atribuiria a direção do Plenário a outro Conselheiro ou tornaria a jurisdição compartilhada.
+>
 
 > **Pegadinha provável:** A banca atribuiria a direção do Plenário a outro Conselheiro ou tornaria a jurisdição compartilhada.
 
 **Palavras-chave:** câmara legislativa · sucessores · plenário · comissão de regimento e de jurisprudência · reparar o débito · quaisquer atos de gestão · assembleia geral · sociedades anônimas
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (8), 2026 (2) — total 10 |
-| CEBRASPE, Conselheiro | 2021 (5) — total 5 |
-| CEBRASPE, Auditor de Controle Externo | 2021 (3), 2023 (1), 2002 (1) — total 5 |
-| Gran Cursos Online | 2026 (3) — total 3 |
-| CEBRASPE, Procurador do MP de Contas | 2024 (3) — total 3 |
-| AprovaLegis | 2026 (1) — total 1 |
-| Estratégia Concursos | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -504,9 +904,41 @@ IV - interpor os recursos permitidos em lei;
 V - apresentar relatório anual ao Plenário até 1º de março subsequente, com o andamento da execução dos Acórdãos e a resenha das atividades específicas do Ministério Público, no exercício encerrado.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** O MP junto ao TCDF tem legitimidade para interpor todos os recursos cabíveis nos processos no âmbito dessa corte de contas. **Gabarito:** Certo. **Justificativa:** O MP tem legitimidade para interpor os recursos permitidos em lei nos processos da corte.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> O MP junto ao TCDF tem legitimidade para interpor todos os recursos cabíveis nos processos no âmbito dessa corte de contas.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 54** ▸ **IV** · RI TCDF
+>
+> 📌 O MP tem legitimidade para ==interpor== os recursos permitidos em lei nos processos da corte.
+>
+> 🔑 legitimidade · interpor · recursos cabíveis
+>
+> ⚠️ Item absoluto ("todos"); o dispositivo fala em recursos permitidos em lei.
+>
+> 🪤 A banca limitaria a legitimidade do MP a alguns tipos de recurso.
+>
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** A manifestação do MP junto ao TCDF é obrigatória nos processos de tomada ou prestação de contas, assim como na apreciação dos atos de admissão de pessoal e nas concessões de aposentadorias, reformas e pensões. **Gabarito:** Certo. **Justificativa:** A audiência do MP é obrigatória nos processos de tomada ou prestação de contas e na apreciação de admissões, aposentadorias, reformas e pensões.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> A manifestação do MP junto ao TCDF é obrigatória nos processos de tomada ou prestação de contas, assim como na apreciação dos atos de admissão de pessoal e nas concessões de aposentadorias, reformas e pensões.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 54** ▸ **II** · RI TCDF
+>
+> 📌 A audiência do MP é ==obrigatória== nos processos de tomada ou prestação de contas e na apreciação de ==admissões==, aposentadorias, reformas e pensões.
+>
+> 🔑 obrigatória · tomada ou prestação de contas · admissão de pessoal
+>
+> 🪤 A banca tornaria a manifestação facultativa ou a limitaria às contas, excluindo admissões e aposentadorias.
+>
 
 > **Pegadinha provável:** A banca limitaria a legitimidade do MP a alguns tipos de recurso.
 
@@ -517,9 +949,39 @@ V - apresentar relatório anual ao Plenário até 1º de março subsequente, com
 Parágrafo único. À falta de ==designação expressa==, a substituição recairá no Procurador mais antigo.
 
 
-> **Como já foi cobrado — Elaboração própria / 2026:** Nas ausências e impedimentos do Procurador-Geral do Ministério Público junto ao TCDF, caso não haja designação expressa de substituto, a chefia do órgão recairá automaticamente no Procurador mais idoso. **Gabarito:** Errado. **Justificativa:** Sem designação expressa, o Procurador-Geral é substituído pelo Procurador mais antigo, e não pelo mais idoso.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> Nas ausências e impedimentos do Procurador-Geral do Ministério Público junto ao TCDF, caso não haja designação expressa de substituto, a chefia do órgão recairá automaticamente no Procurador mais idoso.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 55** ▸ **parágrafo único** · RI TCDF
+>
+> 📌 Sem designação expressa, o Procurador-Geral é substituído pelo Procurador ==mais antigo==, e não pelo ~~mais idoso~~.
+>
+> 🔑 Procurador-Geral · designação expressa · Procurador mais idoso
+>
+> 💡 No Ministério Público de Contas vale a antiguidade, não a idade.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Em suas ausências, impedimentos e licenças, o Procurador-Geral do Ministério Público de Contas junto ao TCDF será substituído pelo Procurador de Contas mais moço na carreira, privilegiando-se a oxigenação administrativa e a alternância do exercício de cargos diretivos. **Gabarito:** Errado. **Justificativa:** Sem designação do Procurador-Geral, a substituição recai no Procurador mais antigo, e não no mais moço.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Em suas ausências, impedimentos e licenças, o Procurador-Geral do Ministério Público de Contas junto ao TCDF será substituído pelo Procurador de Contas mais moço na carreira, privilegiando-se a oxigenação administrativa e a alternância do exercício de cargos diretivos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 55** ▸ **parágrafo único** · RI TCDF
+>
+> 📌 Sem designação do Procurador-Geral, a substituição recai no Procurador ==mais antigo==, e não no ~~mais moço~~.
+>
+> 🔑 Procurador-Geral · mais moço · ausências
+>
+> 💡 Substitui o mais antigo da carreira.
+>
 
 **Art. 146 · RI TCDF**
 
@@ -528,9 +990,41 @@ Parágrafo único. À falta de ==designação expressa==, a substituição recai
 Parágrafo único. A manifestação posterior do Ministério Público sana a nulidade do processo, se ocorrer antes da decisão definitiva de mérito do Tribunal, nas hipóteses em que expressamente anuir aos atos praticados anteriormente ao seu pronunciamento.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** A nulidade processual por falta de manifestação do MP junto ao TCDF, nos processos em que seja necessária a sua intervenção, é sanada, de maneira implícita, quando, posteriormente, o seu representante se manifesta nos autos e não argui o vício. **Gabarito:** Errado. **Justificativa:** A falta de manifestação do MP gera nulidade, sanada só se ele anuir expressamente aos atos anteriores, e não de maneira implícita.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> A nulidade processual por falta de manifestação do MP junto ao TCDF, nos processos em que seja necessária a sua intervenção, é sanada, de maneira implícita, quando, posteriormente, o seu representante se manifesta nos autos e não argui o vício.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 146** ▸ **parágrafo único** · RI TCDF
+>
+> 📌 A falta de manifestação do MP gera nulidade, sanada só se ele ==anuir expressamente== aos atos anteriores, e não de maneira ~~implícita~~.
+>
+> 🔑 nulidade · anuir expressamente · implícita
+>
+> ⚠️ Conferir a redação vigente, pois o texto carregado é o original de 2016.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Em virtude da gravidade da ausência de manifestação obrigatória do Ministério Público de Contas nos processos de contas sujeitos ao seu crivo, o ato posterior de oitiva de seu representante, ainda que ocorra de forma expressa em anuição integral com as etapas anteriores, é incapaz de sanar o vício de nulidade absoluta gerado nos autos. **Gabarito:** Errado. **Justificativa:** A manifestação posterior do MP sana a nulidade, se anterior à decisão de mérito e com anuência expressa aos atos anteriores; não é incapaz de sanar.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Em virtude da gravidade da ausência de manifestação obrigatória do Ministério Público de Contas nos processos de contas sujeitos ao seu crivo, o ato posterior de oitiva de seu representante, ainda que ocorra de forma expressa em anuição integral com as etapas anteriores, é incapaz de sanar o vício de nulidade absoluta gerado nos autos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 146** ▸ **parágrafo único** · RI TCDF
+>
+> 📌 A ==manifestação posterior do MP== ==sana== a nulidade, se anterior à decisão de mérito e com anuência expressa aos atos anteriores; não é ~~incapaz~~ de sanar.
+>
+> 🔑 manifestação · nulidade absoluta · anuição integral · decisão de mérito
+>
+> ⚠️ Redação de 2016, sem emendas posteriores: conferir a redação vigente.
+>
+> 💡 MP fala depois e concorda: sana.
+>
 
 **Art. 288 · RI TCDF**
 
@@ -543,17 +1037,24 @@ II - falsidade ou ineficácia de documentos em que se tenha fundamentado o acór
 III - superveniência de documento novo com eficácia sobre a prova produzida.
 
 
-> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2014:** Com a finalidade de assegurar a devida isenção no julgamento, o Ministério Público pode recorrer de decisão do TCDF in processo de tomada de contas, interpondo pedido de revisão, com efeito suspensivo, que será distribuído a outro relator. **Gabarito:** Errado. **Justificativa:** O pedido de revisão é interposto sem efeito suspensivo; o item lhe dá efeito suspensivo.
+> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2014**
+>
+> Com a finalidade de assegurar a devida isenção no julgamento, o Ministério Público pode recorrer de decisão do TCDF in processo de tomada de contas, interpondo pedido de revisão, com efeito suspensivo, que será distribuído a outro relator.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 288** · RI TCDF
+>
+> 📌 O pedido de revisão é interposto ==sem efeito suspensivo==; o item lhe dá ~~efeito suspensivo~~.
+>
+> 🔑 pedido de revisão · efeito suspensivo · Ministério Público
+>
+> 💡 Revisão não suspende a execução; reconsideração em contas suspende.
+>
 
 **Palavras-chave:** legitimidade · mandado de segurança · própria corte · procurador-geral · designação expressa · legitimidade ativa · obrigatória · tomada ou prestação de contas
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE, Procurador do MP de Contas | 2024 (7) — total 7 |
-| Elaboração própria | s/d (4), 2026 (2) — total 6 |
-| CEBRASPE, Auditor de Controle Externo | 2014 (1), 2023 (1) — total 2 |
 
 **O que a banca cobra**
 
@@ -625,9 +1126,45 @@ IV - estar acompanhada de indício concernente à irregularidade ou ilegalidade 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** No processamento de denúncia, o Plenário do TCDF, ao deliberar pelo levantamento do sigilo das apurações efetuadas nos autos, poderá determinar a manutenção de forma confidencial da identidade do denunciante. **Gabarito:** Certo. **Justificativa:** Ao levantar o sigilo dos autos, o Plenário pode determinar a manutenção do sigilo do denunciante.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> No processamento de denúncia, o Plenário do TCDF, ao deliberar pelo levantamento do sigilo das apurações efetuadas nos autos, poderá determinar a manutenção de forma confidencial da identidade do denunciante.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 229** ▸ **§ 9º** · RI TCDF
+>
+> 📌 Ao ==levantar o sigilo== dos autos, o Plenário pode determinar a ==manutenção do sigilo do denunciante==.
+>
+> 🔑 levantamento do sigilo · identidade do denunciante · Plenário
+>
+> ⚠️ Redação de 2016, sem emendas posteriores: conferir a redação vigente.
+>
+> 🪤 A banca diria que o levantamento do sigilo revela sempre o denunciante.
+>
+> 💡 Sigilo do processo cai; o nome pode ficar.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Constitui pressuposto essencial de admissibilidade para o conhecimento de denúncia apresentada por cidadão perante o TCDF que o denunciante realize a devida comprovação de sua condição eleitoral mediante a apresentação do título de eleitor. **Gabarito:** Certo. **Justificativa:** Na denúncia de cidadão, é requisito de admissibilidade comprovar a condição por meio do título de eleitor.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Constitui pressuposto essencial de admissibilidade para o conhecimento de denúncia apresentada por cidadão perante o TCDF que o denunciante realize a devida comprovação de sua condição eleitoral mediante a apresentação do título de eleitor.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 229** ▸ **§ 2º** ▸ **I** · RI TCDF
+>
+> 📌 Na ==denúncia de cidadão==, é requisito de admissibilidade comprovar a condição por meio do ==título de eleitor==.
+>
+> 🔑 denúncia · cidadão · título de eleitor · admissibilidade
+>
+> ⚠️ Redação de 2016, sem emendas posteriores: conferir a redação vigente.
+>
+> 🪤 A banca exigiria outra comprovação ou dispensaria a comprovação.
+>
 
 > **Pegadinha provável:** A banca diria que o levantamento do sigilo revela sempre o denunciante.
 
@@ -638,9 +1175,45 @@ IV - estar acompanhada de indício concernente à irregularidade ou ilegalidade 
 Parágrafo único. Até a última sessão ordinária do mês de setembro, o ==Plenário== designará, entre os Conselheiros efetivos, o relator das contas a serem prestadas pelo Governador, relativas ao exercício subsequente.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** No processamento da apreciação das contas do Governador do Distrito Federal, a concessão de prazos de cinco dias úteis para a oitiva prévia do Ministério Público de Contas e para a prestação de esclarecimentos pelo Governador acarreta a suspensão do curso do prazo geral de sessenta dias concedido ao TCDF para a emissão do Parecer Prévio. **Gabarito:** Certo. **Justificativa:** Os prazos de cinco dias úteis para o MP e para os esclarecimentos do Governador suspendem o prazo de sessenta dias do parecer prévio.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> No processamento da apreciação das contas do Governador do Distrito Federal, a concessão de prazos de cinco dias úteis para a oitiva prévia do Ministério Público de Contas e para a prestação de esclarecimentos pelo Governador acarreta a suspensão do curso do prazo geral de sessenta dias concedido ao TCDF para a emissão do Parecer Prévio.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 221** ▸ **§ 1º**, **Art. 220** · RI TCDF
+>
+> 📌 Os prazos de ==cinco dias úteis== para o MP e para os esclarecimentos do Governador ==suspendem== o prazo de sessenta dias do parecer prévio.
+>
+> 🔑 contas do Governador · sessenta dias · suspensão · cinco dias úteis
+>
+> ⚠️ Redação de 2016, sem emendas posteriores: conferir a redação vigente.
+>
+> 🪤 A banca diria que a concessão desses prazos não suspende os sessenta dias.
+>
+> 💡 Esclarecimentos param o relógio dos sessenta dias.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** QUESTÃO 177 🟥🟨 INÉDITA 🟨🟥 Com fulcro no Regimento Interno do TCDF (Resolução nº 296/2016), julgue o item subsequente. Com vistas a garantir o planejamento institucional e o princípio do juiz natural, incumbe ao Plenário do TCDF designar, entre os Conselheiros efetivos, o relator das contas anuais a serem prestadas pelo Governador do Distrito Federal relativas ao exercício subsequente até a última sessão ordinária do mês de setembro do ano em curso. **Gabarito:** Certo. **Justificativa:** O Plenário designa, entre os Conselheiros efetivos, o relator das contas do Governador do exercício seguinte, até a última sessão ordinária de setembro.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> QUESTÃO 177 🟥🟨 INÉDITA 🟨🟥 Com fulcro no Regimento Interno do TCDF (Resolução nº 296/2016), julgue o item subsequente. Com vistas a garantir o planejamento institucional e o princípio do juiz natural, incumbe ao Plenário do TCDF designar, entre os Conselheiros efetivos, o relator das contas anuais a serem prestadas pelo Governador do Distrito Federal relativas ao exercício subsequente até a última sessão ordinária do mês de setembro do ano em curso.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 220** ▸ **parágrafo único** · RI TCDF
+>
+> 📌 O ==Plenário== designa, entre os Conselheiros efetivos, o ==relator das contas== do Governador do exercício seguinte, até a última sessão ordinária de setembro.
+>
+> 🔑 Plenário · relator das contas · Conselheiros efetivos · setembro
+>
+> ⚠️ Redação de 2016, sem emendas posteriores: conferir a redação vigente.
+>
+> 🪤 A banca trocaria o mês de setembro ou o designante, pondo o Presidente no lugar do Plenário.
+>
 
 > **Pegadinha provável:** A banca diria que a concessão desses prazos não suspende os sessenta dias.
 
@@ -655,7 +1228,24 @@ Parágrafo único. Até a última sessão ordinária do mês de setembro, o ==Pl
 § 3º Transcorrido o prazo referido no parágrafo anterior sem que tenha havido nova decisão, as contas serão consideradas encerradas, com baixa na responsabilidade do administrador.
 
 
-> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2014:** Considere que, em determinado processo de prestação de contas, o TCDF tenha adotado em decisão terminativa, o trancamento das contas, cujo julgamento de mérito se tornou inviável em razão de sinistro que inutilizou a documentação da entidade auditada, e a baixa da responsabilidade do administrador após 5 anos de publicação da referida decisão terminativa, sem fatos novos.Nesse caso, a decisão do TCDF foi adequada. **Gabarito:** Certo. **Justificativa:** Contas iliquidáveis por sinistro levam ao trancamento; passados cinco anos da publicação da decisão terminativa sem fatos novos, há baixa na responsabilidade.
+> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2014**
+>
+> Considere que, em determinado processo de prestação de contas, o TCDF tenha adotado em decisão terminativa, o trancamento das contas, cujo julgamento de mérito se tornou inviável em razão de sinistro que inutilizou a documentação da entidade auditada, e a baixa da responsabilidade do administrador após 5 anos de publicação da referida decisão terminativa, sem fatos novos.Nesse caso, a decisão do TCDF foi adequada.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 206** ▸ **§ 1º**, **§ 3º** · RI TCDF
+>
+> 📌 Contas ==iliquidáveis== por sinistro levam ao ==trancamento==; passados cinco anos da publicação da decisão terminativa sem fatos novos, há baixa na responsabilidade.
+>
+> 🔑 trancamento das contas · sinistro · 5 anos
+>
+> ⚠️ Conferir a redação vigente, pois o texto carregado é o original de 2016.
+>
+> 🪤 A banca trocaria o prazo de cinco anos ou exigiria julgamento de mérito apesar da impossibilidade.
+>
 
 > **Pegadinha provável:** A banca trocaria o prazo de cinco anos ou exigiria julgamento de mérito apesar da impossibilidade.
 
@@ -668,21 +1258,66 @@ I - examinar, ao longo de um período predeterminado, a legalidade e a legitimid
 II - avaliar, ao longo de um período predeterminado, o desempenho dos órgãos e entidades jurisdicionadas, assim como dos sistemas, programas, projetos e atividades governamentais, quanto aos aspectos de economicidade, eficiência e eficácia dos atos praticados.
 
 
-> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021:** Acompanhamento é o instrumento de fiscalização utilizado pelo TCDF para verificar o cumprimento de suas deliberações e os resultados delas advindos. **Gabarito:** Errado. **Justificativa:** Monitoramento é o instrumento que verifica o cumprimento das deliberações e seus resultados, e não o acompanhamento.
+> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021**
+>
+> Acompanhamento é o instrumento de fiscalização utilizado pelo TCDF para verificar o cumprimento de suas deliberações e os resultados delas advindos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 234**, **Art. 236** · RI TCDF
+>
+> 📌 ==Monitoramento== é o instrumento que verifica o cumprimento das deliberações e seus resultados, e não o ~~acompanhamento~~.
+>
+> 🔑 monitoramento · cumprimento de suas deliberações · acompanhamento
+>
+> 💡 Monitora o que decidiu; acompanha a gestão.
+>
 
 **Art. 236 · RI TCDF**
 
 **Art. 236.** ==Monitoramento== é o instrumento de fiscalização utilizado pelo Tribunal para verificar o ==cumprimento de suas deliberações== e os resultados delas advindos.
 
 
-> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021:** Acompanhamento é o instrumento de fiscalização utilizado pelo TCDF para verificar o cumprimento de suas deliberações e os resultados delas advindos. **Gabarito:** Errado. **Justificativa:** Monitoramento é o instrumento que verifica o cumprimento das deliberações e seus resultados, e não o acompanhamento.
+> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021**
+>
+> Acompanhamento é o instrumento de fiscalização utilizado pelo TCDF para verificar o cumprimento de suas deliberações e os resultados delas advindos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 234**, **Art. 236** · RI TCDF
+>
+> 📌 ==Monitoramento== é o instrumento que verifica o cumprimento das deliberações e seus resultados, e não o ~~acompanhamento~~.
+>
+> 🔑 monitoramento · cumprimento de suas deliberações · acompanhamento
+>
+> 💡 Monitora o que decidiu; acompanha a gestão.
+>
 
 **Art. 56 · LC 1**
 
 **Art. 56.** Quando o responsável for julgado em débito, poderá ainda o Tribunal aplicar-lhe multa de até cem por cento do valor atualizado do dano causado ao Erário.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Em decorrência de ato de gestão ilegítimo ou antieconômico de que resulte injustificado dano ao erário, o TCDF pode impor ao responsável multa proporcional ao valor do dano ou multa de valor fixo aplicável em razão da prática do referido ato. **Gabarito:** Certo. **Justificativa:** O TCDF pode aplicar multa proporcional ao dano ou multa de valor fixo por ato de gestão ilegítimo ou antieconômico com dano injustificado ao erário.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Em decorrência de ato de gestão ilegítimo ou antieconômico de que resulte injustificado dano ao erário, o TCDF pode impor ao responsável multa proporcional ao valor do dano ou multa de valor fixo aplicável em razão da prática do referido ato.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 56**, **Art. 57** ▸ **III** · LC 1/1994
+>
+> 📌 O TCDF pode aplicar ==multa proporcional== ao dano ou ==multa de valor fixo== por ato de gestão ilegítimo ou antieconômico com dano injustificado ao erário.
+>
+> 🔑 ato de gestão ilegítimo ou antieconômico · multa proporcional · dano ao erário
+>
+> 🪤 A banca limitaria a sanção a uma só modalidade de multa, proporcional ou fixa.
+>
 
 > **Pegadinha provável:** A banca limitaria a sanção a uma só modalidade de multa, proporcional ou fixa.
 
@@ -709,7 +1344,22 @@ VII – reincidência no descumprimento de determinação do Tribunal.
 § 2º O Regimento Interno disporá sobre a gradação da multa prevista neste artigo, em função da gravidade da infração.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Em decorrência de ato de gestão ilegítimo ou antieconômico de que resulte injustificado dano ao erário, o TCDF pode impor ao responsável multa proporcional ao valor do dano ou multa de valor fixo aplicável em razão da prática do referido ato. **Gabarito:** Certo. **Justificativa:** O TCDF pode aplicar multa proporcional ao dano ou multa de valor fixo por ato de gestão ilegítimo ou antieconômico com dano injustificado ao erário.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Em decorrência de ato de gestão ilegítimo ou antieconômico de que resulte injustificado dano ao erário, o TCDF pode impor ao responsável multa proporcional ao valor do dano ou multa de valor fixo aplicável em razão da prática do referido ato.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 56**, **Art. 57** ▸ **III** · LC 1/1994
+>
+> 📌 O TCDF pode aplicar ==multa proporcional== ao dano ou ==multa de valor fixo== por ato de gestão ilegítimo ou antieconômico com dano injustificado ao erário.
+>
+> 🔑 ato de gestão ilegítimo ou antieconômico · multa proporcional · dano ao erário
+>
+> 🪤 A banca limitaria a sanção a uma só modalidade de multa, proporcional ou fixa.
+>
 
 > **Pegadinha provável:** A banca limitaria a sanção a uma só modalidade de multa, proporcional ou fixa.
 
@@ -726,18 +1376,24 @@ VII – reincidência no descumprimento de determinação do Tribunal.
 § 4º O Tribunal manterá cadastro específico da sanção aplicada com fundamento no caput deste artigo.
 
 
-> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021:** O Regimento Interno do TCDF prevê as sanções de multa, inabilitação para o exercício de cargo em comissão ou função de confiança no âmbito da administração pública do Distrito Federal, desde que haja concordância da maioria absoluta do Plenário do tribunal, e declaração de inidoneidade de licitante fraudador para participar de licitação na administração pública do Distrito Federal. **Gabarito:** Errado. **Justificativa:** O Regimento prevê multa e inabilitação por maioria absoluta, mas não a inidoneidade de licitante fraudador.
+> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021**
+>
+> O Regimento Interno do TCDF prevê as sanções de multa, inabilitação para o exercício de cargo em comissão ou função de confiança no âmbito da administração pública do Distrito Federal, desde que haja concordância da maioria absoluta do Plenário do tribunal, e declaração de inidoneidade de licitante fraudador para participar de licitação na administração pública do Distrito Federal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 273** · RI TCDF
+>
+> 📌 O Regimento prevê ==multa== e ==inabilitação== por maioria absoluta, mas não a ~~inidoneidade~~ de licitante fraudador.
+>
+> 🔑 inabilitação · maioria absoluta · inidoneidade
+>
+> ⚠️ O texto carregado traz maioria absoluta para a inabilitação, e não dois terços, e não traz a declaração de inidoneidade.
+>
 
 **Palavras-chave:** plenário · medidas cautelares urgentes · trancamento das contas · sinistro · 5 anos · monitoramento · cumprimento de suas deliberações · acompanhamento
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (10) — total 10 |
-| CEBRASPE, Conselheiro | 2021 (3) — total 3 |
-| CEBRASPE, Procurador do MP de Contas | 2024 (2) — total 2 |
-| CEBRASPE, Auditor de Controle Externo | 2014 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -808,18 +1464,84 @@ II - o Conselheiro ausente poderá enviar à Presidência seu voto, em sobrecart
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** No âmbito do TCDF, Presidente, Vice-Presidente, Corregedor, Conselheiro-Ouvidor e Regente da Escola de Contas Públicas constituem a totalidade dos cargos preenchidos mediante eleição pelos Conselheiros efetivos para mandato de 2 anos. **Gabarito:** Errado. **Justificativa:** Os cargos eleitos pelos Conselheiros efetivos, com mandato de dois anos, incluem também o Conselheiro de Relações Institucionais e o Conselheiro-Presidente da Comissão de Regimento e de Jurisprudência; o rol do item é incompleto.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> No âmbito do TCDF, Presidente, Vice-Presidente, Corregedor, Conselheiro-Ouvidor e Regente da Escola de Contas Públicas constituem a totalidade dos cargos preenchidos mediante eleição pelos Conselheiros efetivos para mandato de 2 anos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 15** · RI TCDF
+>
+> 📌 Os cargos eleitos pelos Conselheiros efetivos, com mandato de dois anos, incluem também o Conselheiro de Relações Institucionais e o Conselheiro-Presidente da Comissão de Regimento e de Jurisprudência; o rol do item é incompleto.
+>
+> 🔑 eleição · mandato de dois anos · Conselheiro de Relações Institucionais · Comissão de Regimento e de Jurisprudência
+>
+> 💡 Sete cargos eleitos, não cinco.
+>
 
-> **Como já foi cobrado — Estratégia Concursos / 2026:** Os conselheiros e os conselheiros-substitutos convocados elegem o Presidente, o Vice-Presidente, o Corregedor, o Ouvidor, o Regente da Escola de Contas Públicas, o Conselheiro de Relações Institucionais e o Conselheiro-Presidente da Comissão de Regimento e de Jurisprudência, para mandato de dois anos. **Gabarito:** Errado. **Justificativa:** Os Conselheiros efetivos elegem os cargos de direção para mandato de dois anos.
+> **Como já foi cobrado — Estratégia Concursos / 2026**
+>
+> Os conselheiros e os conselheiros-substitutos convocados elegem o Presidente, o Vice-Presidente, o Corregedor, o Ouvidor, o Regente da Escola de Contas Públicas, o Conselheiro de Relações Institucionais e o Conselheiro-Presidente da Comissão de Regimento e de Jurisprudência, para mandato de dois anos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 15 e Art. 43** · RI TCDF
+>
+> 📌 Os Conselheiros efetivos elegem os cargos de direção para mandato de dois anos.
+>
+> O item cita também Auditores convocados, mas só os Conselheiros efetivos votam; o Auditor não vota nem é votado.
+>
+> 🔑 eleição · Conselheiros efetivos · Auditor convocado · mandato de dois anos
+>
+> ⚠️ art. 43 diz que o Auditor, quando substitui Conselheiro, não vota nem é votado nessas eleições.
+>
+> 💡 Eleição: só Conselheiro efetivo vota.
+>
 
 **Art. 7 · RI TCDF**
 
 **Art. 7º** O Tribunal de Contas do Distrito Federal tem sede em Brasília e compõe-se de ==sete Conselheiros==, que terão o título de Desembargador do Tribunal de Contas do Distrito Federal, escolhidos três pelo Governador do Distrito Federal, com aprovação da ==Câmara Legislativa==, sendo um de livre escolha e dois alternadamente dentre auditores e membros do Ministério Público junto ao Tribunal, segundo critérios de ==antiguidade e merecimento==, e quatro pela ==Câmara Legislativa==. [ER 11/2024]
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** À luz do Regimento Interno do Tribunal de Contas do Distrito Federal (RITCDF), julgue o item a seguir. O TCDF compõe-se de sete Conselheiros, sendo três escolhidos pelo Governador do Distrito Federal, com aprovação da Câmara Legislativa, dos quais um é de livre escolha e dois são escolhidos alternadamente dentre Auditores e membros do Ministério Público junto ao Tribunal, e quatro escolhidos pela Câmara Legislativa. **Gabarito:** Certo. **Justificativa:** O TCDF tem sete Conselheiros: três escolhidos pelo Governador (um livre e dois alternadamente entre Auditores e MP), com aprovação da Câmara Legislativa, e quatro pela Câmara.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> À luz do Regimento Interno do Tribunal de Contas do Distrito Federal (RITCDF), julgue o item a seguir. O TCDF compõe-se de sete Conselheiros, sendo três escolhidos pelo Governador do Distrito Federal, com aprovação da Câmara Legislativa, dos quais um é de livre escolha e dois são escolhidos alternadamente dentre Auditores e membros do Ministério Público junto ao Tribunal, e quatro escolhidos pela Câmara Legislativa.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 7º** · RI TCDF
+>
+> 📌 O TCDF tem ==sete Conselheiros==: três escolhidos pelo Governador (um livre e dois alternadamente entre Auditores e MP), com aprovação da Câmara Legislativa, e ==quatro== pela Câmara.
+>
+> 🔑 compõe-se · sete Conselheiros · Governador · Câmara Legislativa
+>
+> 🪤 A banca trocaria os números (três e quatro) entre as autoridades ou retiraria a aprovação da Câmara do que o Governador escolhe.
+>
+> 💡 3 + 4 = 7.
+>
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** Julgue o item a seguir, de acordo com o Regimento Interno do Tribunal de Contas do Distrito Federal. O TCDF é composto por sete Conselheiros, dos quais três são escolhidos pelo governador do Distrito Federal, com aprovação da Câmara Legislativa, sendo um de livre escolha e dois, alternadamente, dentre auditores e membros do Ministério Público junto ao Tribunal, segundo critérios de antiguidade e merecimento; os quatro Conselheiros restantes são escolhidos pela Câmara Legislativa. **Gabarito:** Certo. **Justificativa:** O TCDF tem sete Conselheiros: três escolhidos pelo Governador, com aprovação da Câmara Legislativa (um livre e dois alternadamente entre Auditores e MP), e quatro pela Câmara.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> Julgue o item a seguir, de acordo com o Regimento Interno do Tribunal de Contas do Distrito Federal. O TCDF é composto por sete Conselheiros, dos quais três são escolhidos pelo governador do Distrito Federal, com aprovação da Câmara Legislativa, sendo um de livre escolha e dois, alternadamente, dentre auditores e membros do Ministério Público junto ao Tribunal, segundo critérios de antiguidade e merecimento; os quatro Conselheiros restantes são escolhidos pela Câmara Legislativa.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 7º** · RI TCDF
+>
+> 📌 O TCDF tem ==sete Conselheiros==: três escolhidos pelo Governador, com aprovação da Câmara Legislativa (um livre e dois alternadamente entre Auditores e MP), e ==quatro== pela Câmara.
+>
+> 🔑 sete Conselheiros · Câmara Legislativa · antiguidade e merecimento
+>
+> 🪤 A banca trocaria os números (quatro pelo Governador, três pela Câmara) ou retiraria a aprovação da Câmara Legislativa.
+>
 
 > **Pegadinha provável:** A banca trocaria os números (três e quatro) entre as autoridades ou retiraria a aprovação da Câmara do que o Governador escolhe.
 
@@ -844,7 +1566,24 @@ f) relatar e presidir a instrução dos processos administrativos, referentes a 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** Compete ao Corregedor exercer os encargos de correição e inspeção gerais e permanentes no Tribunal, bem como realizar correições e inspeções ordinárias, conforme plano anual aprovado pelo Plenário, e extraordinárias, quando houver fatos passíveis de constituir irregularidades. **Gabarito:** Certo. **Justificativa:** O Corregedor exerce a correição e inspeção gerais e permanentes, faz as ordinárias conforme plano anual aprovado pelo Plenário e as extraordinárias em razão de fatos que possam constituir irregularidades.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> Compete ao Corregedor exercer os encargos de correição e inspeção gerais e permanentes no Tribunal, bem como realizar correições e inspeções ordinárias, conforme plano anual aprovado pelo Plenário, e extraordinárias, quando houver fatos passíveis de constituir irregularidades.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 20** ▸ **I** ▸ **"a"** · RI TCDF
+>
+> 📌 O ==Corregedor== exerce a correição e inspeção gerais e permanentes, faz as ==ordinárias== conforme plano anual aprovado pelo Plenário e as extraordinárias em razão de fatos que possam constituir irregularidades.
+>
+> 🔑 Corregedor · correição e inspeção · plano anual · extraordinárias
+>
+> 🪤 A banca atribuiria a correição ao Presidente ou dispensaria o plano anual aprovado pelo Plenário.
+>
+> 💡 Ordinária: plano anual. Extraordinária: fato irregular.
+>
 
 > **Pegadinha provável:** A banca atribuiria a correição ao Presidente ou dispensaria o plano anual aprovado pelo Plenário.
 
@@ -855,16 +1594,28 @@ f) relatar e presidir a instrução dos processos administrativos, referentes a 
 Parágrafo único. Quando no exercício regular das demais atribuições de seu cargo, o Auditor terá as mesmas garantias e impedimentos de Juiz de Direito do Tribunal de Justiça do Distrito Federal e dos Territórios.
 
 
-> **Como já foi cobrado — Estratégia Concursos / 2026:** Os conselheiros e os conselheiros-substitutos convocados elegem o Presidente, o Vice-Presidente, o Corregedor, o Ouvidor, o Regente da Escola de Contas Públicas, o Conselheiro de Relações Institucionais e o Conselheiro-Presidente da Comissão de Regimento e de Jurisprudência, para mandato de dois anos. **Gabarito:** Errado. **Justificativa:** Os Conselheiros efetivos elegem os cargos de direção para mandato de dois anos.
+> **Como já foi cobrado — Estratégia Concursos / 2026**
+>
+> Os conselheiros e os conselheiros-substitutos convocados elegem o Presidente, o Vice-Presidente, o Corregedor, o Ouvidor, o Regente da Escola de Contas Públicas, o Conselheiro de Relações Institucionais e o Conselheiro-Presidente da Comissão de Regimento e de Jurisprudência, para mandato de dois anos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 15 e Art. 43** · RI TCDF
+>
+> 📌 Os Conselheiros efetivos elegem os cargos de direção para mandato de dois anos.
+>
+> O item cita também Auditores convocados, mas só os Conselheiros efetivos votam; o Auditor não vota nem é votado.
+>
+> 🔑 eleição · Conselheiros efetivos · Auditor convocado · mandato de dois anos
+>
+> ⚠️ art. 43 diz que o Auditor, quando substitui Conselheiro, não vota nem é votado nessas eleições.
+>
+> 💡 Eleição: só Conselheiro efetivo vota.
+>
 
 **Palavras-chave:** eleição · sete conselheiros · câmara legislativa · conselheiros efetivos · mandato de dois anos · antiguidade e merecimento · escrutínio secreto · quórum de cinco
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Gran Cursos Online | 2026 (5) — total 5 |
-| Estratégia Concursos | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -941,9 +1692,41 @@ VII - acórdão, nos termos do art. 24 da Lei Complementar nº 1/94.
 Parágrafo único. As deliberações previstas neste artigo serão formalizadas nos termos estabelecidos em ato normativo.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Instrução normativa é a forma de deliberação adotada pelo TCDF para regulamentar matéria que envolva pessoas, órgãos ou entidades sujeitas à sua jurisdição. **Gabarito:** Certo. **Justificativa:** A instrução normativa é a forma de deliberação para regulamentar matéria que envolva pessoas, órgãos ou entidades sujeitas à jurisdição do tribunal.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Instrução normativa é a forma de deliberação adotada pelo TCDF para regulamentar matéria que envolva pessoas, órgãos ou entidades sujeitas à sua jurisdição.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 63** ▸ **III** · RI TCDF
+>
+> 📌 A ==instrução normativa== é a forma de deliberação para regulamentar matéria que envolva pessoas, órgãos ou entidades sujeitas à ==jurisdição== do tribunal.
+>
+> 🔑 instrução normativa · regulamentar matéria · jurisdição
+>
+> 🪤 A banca trocaria por resolução, própria da matéria administrativa interna.
+>
+> 💡 IN regula quem se sujeita ao TCDF; resolução cuida da casa.
+>
 
-> **Como já foi cobrado — Elaboração própria / 2026:** Para a regulamentação de matéria administrativa de caráter estritamente interno e organizacional dos serviços auxiliares do TCDF, a deliberação do colegiado deve revestir-se da forma de Instrução Normativa. **Gabarito:** Errado. **Justificativa:** A matéria administrativa interna assume a forma de resolução, e não de instrução normativa, reservada a quem está sujeito à jurisdição.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> Para a regulamentação de matéria administrativa de caráter estritamente interno e organizacional dos serviços auxiliares do TCDF, a deliberação do colegiado deve revestir-se da forma de Instrução Normativa.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 63** ▸ **II** · RI TCDF
+>
+> 📌 A matéria administrativa interna assume a forma de ==resolução==, e não de ~~instrução normativa~~, reservada a quem está sujeito à jurisdição.
+>
+> 🔑 matéria administrativa · serviços auxiliares · Instrução Normativa
+>
+> 💡 Interno: resolução. Externo: instrução normativa.
+>
 
 > **Pegadinha provável:** A banca trocaria por resolução, própria da matéria administrativa interna.
 
@@ -968,9 +1751,35 @@ VII - os Gabinetes da Presidência, dos Conselheiros, da Corregedoria, dos Audit
 Parágrafo único. Os cargos de direção e assessoramento vinculados à ==área fim== do Tribunal, inclusive o de Secretário-Geral de ==Controle Externo==, serão ocupados por servidores da carreira de ==Controle Externo==.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Os cargos de direção e assessoramento vinculados à área fim do TCDF, inclusive o de Secretário-Geral de Controle Externo, são de livre provimento, podendo ser ocupados por pessoas sem vínculo efetivo com a administração pública. **Gabarito:** Errado. **Justificativa:** Os cargos de direção e assessoramento da área fim são ocupados por servidores da carreira de Controle Externo, e não de livre provimento.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Os cargos de direção e assessoramento vinculados à área fim do TCDF, inclusive o de Secretário-Geral de Controle Externo, são de livre provimento, podendo ser ocupados por pessoas sem vínculo efetivo com a administração pública.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 61** ▸ **parágrafo único** · RI TCDF
+>
+> 📌 Os cargos de direção e assessoramento da área fim são ocupados por ==servidores da carreira de Controle Externo==, e não de ~~livre provimento~~.
+>
+> 🔑 área fim · Controle Externo · livre provimento
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** QUESTÃO 161 🟥🟨 INÉDITA 🟨🟥 O cargo de provimento em comissão de Secretário-Geral de Controle Externo do TCDF, por estar vinculado à área fim da Corte, deve ser preenchido preferencialmente por servidores da carreira de Controle Externo, admitindo-se o provimento por técnicos externos de notório saber jurídico ou contábil. **Gabarito:** Errado. **Justificativa:** Os cargos de direção e assessoramento da área fim, como o de Secretário-Geral de Controle Externo, são ocupados por servidores da carreira, e não preferencialmente com técnicos externos.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> QUESTÃO 161 🟥🟨 INÉDITA 🟨🟥 O cargo de provimento em comissão de Secretário-Geral de Controle Externo do TCDF, por estar vinculado à área fim da Corte, deve ser preenchido preferencialmente por servidores da carreira de Controle Externo, admitindo-se o provimento por técnicos externos de notório saber jurídico ou contábil.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 61** ▸ **parágrafo único** · RI TCDF
+>
+> 📌 Os cargos de direção e assessoramento da ==área fim==, como o de Secretário-Geral de Controle Externo, são ocupados ==por servidores da carreira==, e não ~~preferencialmente~~ com técnicos externos.
+>
+> 🔑 área fim · Secretário-Geral de Controle Externo · técnicos externos · carreira de Controle Externo
+>
 
 **Art. 68 · RI TCDF**
 
@@ -979,16 +1788,59 @@ Parágrafo único. Os cargos de direção e assessoramento vinculados à ==área
 Parágrafo único. Vencido o relator, no todo ou em parte, a redação do Acórdão caberá ao Conselheiro que tenha proferido o ==voto vencedor==.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Nos processos julgados pelo TCDF, caso o relator seja vencido, a redação do acórdão caberá ao Presidente do tribunal, ainda que ele não tenha proferido o voto vencedor. **Gabarito:** Errado. **Justificativa:** Vencido o relator, a redação do acórdão cabe ao conselheiro do voto vencedor, e não ao Presidente.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Nos processos julgados pelo TCDF, caso o relator seja vencido, a redação do acórdão caberá ao Presidente do tribunal, ainda que ele não tenha proferido o voto vencedor.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 68** ▸ **parágrafo único** · RI TCDF
+>
+> 📌 Vencido o relator, a redação do acórdão cabe ao conselheiro do ==voto vencedor==, e não ao ~~Presidente~~.
+>
+> 🔑 redação do acórdão · relator seja vencido · voto vencedor
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Se o voto do Relator original for integralmente vencido no Plenário, a redação e lavratura do acórdão definitivo caberá ao Presidente da sessão, independentemente de qual tenha sido o voto vencedor. **Gabarito:** Errado. **Justificativa:** Vencido o relator, a redação do acórdão cabe ao Conselheiro do voto vencedor, e não ao Presidente da sessão.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Se o voto do Relator original for integralmente vencido no Plenário, a redação e lavratura do acórdão definitivo caberá ao Presidente da sessão, independentemente de qual tenha sido o voto vencedor.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 68** ▸ **parágrafo único** · RI TCDF
+>
+> 📌 Vencido o relator, a redação do ==acórdão== cabe ao ==Conselheiro do voto vencedor==, e não ao ~~Presidente da sessão~~.
+>
+> 🔑 relator · acórdão · voto vencedor · Presidente da sessão
+>
+> 💡 Quem venceu, escreve.
+>
 
 **Art. 67 · RI TCDF**
 
 **Art. 67.** O parecer prévio sobre as contas prestadas pelo Governador será redigido pelo relator e assinado por todos os Conselheiros, Auditores e representante do Ministério Público presentes.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** O parecer prévio emitido pelo TCDF sobre as contas anuais do Governador do Distrito Federal deve ser assinado por todos os conselheiros, auditores e representantes do MP junto ao TCDF presentes na sessão. **Gabarito:** Certo. **Justificativa:** O parecer prévio sobre as contas do Governador é redigido pelo relator e assinado por todos os conselheiros, auditores e representante do MP presentes.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> O parecer prévio emitido pelo TCDF sobre as contas anuais do Governador do Distrito Federal deve ser assinado por todos os conselheiros, auditores e representantes do MP junto ao TCDF presentes na sessão.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 67** · RI TCDF
+>
+> 📌 O parecer prévio sobre as contas do Governador é redigido pelo relator e ==assinado por todos== os conselheiros, auditores e representante do MP presentes.
+>
+> 🔑 parecer prévio · assinado · todos os conselheiros
+>
+> 🪤 A banca diria que só o relator e o presidente assinam, ou excluiria auditores e o MP.
+>
 
 > **Pegadinha provável:** A banca diria que só o relator e o presidente assinam, ou excluiria auditores e o MP.
 
@@ -1005,7 +1857,22 @@ III – propor a aplicação de multas, nos casos previstos no Regimento Interno
 IV – guardar sigilo sobre dados e informações obtidos em decorrência do exercício de suas funções e pertinentes aos assuntos sob sua fiscalização, utilizandoos, exclusivamente, para a elaboração de pareceres e relatórios destinados à chefia imediata.
 
 
-> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2023:** O servidor do TCDF que exerce função específica de controle externo tem a obrigação de propor a aplicação de multa, quando cabível. **Gabarito:** Certo. **Justificativa:** O servidor de controle externo tem a obrigação de propor a aplicação de multa nos casos previstos no Regimento.
+> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2023**
+>
+> O servidor do TCDF que exerce função específica de controle externo tem a obrigação de propor a aplicação de multa, quando cabível.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 78** ▸ **III** · LC 1/1994
+>
+> 📌 O servidor de controle externo tem a ==obrigação== de propor a aplicação de multa nos casos previstos no Regimento.
+>
+> 🔑 controle externo · propor a aplicação de multa · obrigação
+>
+> 🪤 A banca tornaria a proposta mera faculdade ou a atribuiria só ao relator.
+>
 
 > **Pegadinha provável:** A banca tornaria a proposta mera faculdade ou a atribuiria só ao relator.
 
@@ -1014,24 +1881,48 @@ IV – guardar sigilo sobre dados e informações obtidos em decorrência do exe
 **Art. 66.** As instruções normativas, resoluções e decisões normativas serão redigidas pelo relator ou pelo autor da proposta, assinadas pelo Presidente e terão sequências numéricas e séries distintas, acrescidas da referência do ano de sua aprovação.
 
 
-> **Como já foi cobrado — Elaboração própria / 2026:** As resoluções e instruções normativas aprovadas pelo TCDF serão redigidas pelo relator ou pelo autor da proposta e assinadas pelo Presidente e por todos os Conselheiros titulares presentes na sessão de aprovação. **Gabarito:** Errado. **Justificativa:** Resoluções e instruções normativas são assinadas só pelo Presidente, e não por todos os Conselheiros presentes.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> As resoluções e instruções normativas aprovadas pelo TCDF serão redigidas pelo relator ou pelo autor da proposta e assinadas pelo Presidente e por todos os Conselheiros titulares presentes na sessão de aprovação.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 66** · RI TCDF
+>
+> 📌 Resoluções e instruções normativas são assinadas ==só pelo Presidente==, e não por ~~todos os Conselheiros~~ presentes.
+>
+> 🔑 resoluções · instruções normativas · assinadas pelo Presidente
+>
+> 💡 Parecer prévio: todos assinam. Resolução e instrução normativa: só o Presidente.
+>
 
 **Art. 59 · RI TCDF**
 
 **Art. 59.** Aos ==Serviços Auxiliares== incumbe a prestação de apoio técnico e a execução dos serviços administrativos do Tribunal.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** As unidades de instrução técnica integrantes dos Serviços Auxiliares do TCDF submetem-se ao poder hierárquico e diretivo de mérito dos órgãos de cúpula e dos gabinetes de relatores, os quais detêm poderes de alteração ou veto sobre os relatórios técnicos elaborados pelas auditorias antes do envio dos autos ao Plenário. **Gabarito:** Errado. **Justificativa:** Os Serviços Auxiliares prestam apoio técnico e executam serviços administrativos; o Regimento não dá à cúpula poder de alteração ou veto sobre relatórios técnicos.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> As unidades de instrução técnica integrantes dos Serviços Auxiliares do TCDF submetem-se ao poder hierárquico e diretivo de mérito dos órgãos de cúpula e dos gabinetes de relatores, os quais detêm poderes de alteração ou veto sobre os relatórios técnicos elaborados pelas auditorias antes do envio dos autos ao Plenário.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 59** · RI TCDF
+>
+> 📌 Os ==Serviços Auxiliares== prestam ==apoio técnico== e executam serviços administrativos; o Regimento não dá à cúpula poder de ~~alteração ou veto~~ sobre relatórios técnicos.
+>
+> 🔑 Serviços Auxiliares · relatórios técnicos · alteração ou veto · poder hierárquico
+>
+> ⚠️ Conferir o fundamento: o texto carregado só diz que os Serviços Auxiliares prestam apoio técnico e administrativo; não trata de independência técnica.
+>
+> 💡 Serviços Auxiliares apoiam; não decidem mérito.
+>
 
 **Palavras-chave:** instrução normativa · serviços auxiliares · área fim · controle externo · jurisdição · voto vencedor · livre provimento · regulamentar matéria
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (4), 2026 (2) — total 6 |
-| CEBRASPE, Procurador do MP de Contas | 2024 (5) — total 5 |
-| CEBRASPE, Auditor de Controle Externo | 2021 (1), 2023 (1) — total 2 |
 
 **O que a banca cobra**
 
@@ -1109,9 +2000,41 @@ VII - manifestar, por qualquer meio de comunicação, opinião sobre processos p
 VIII - dedicar-se à atividade político-partidária.
 
 
-> **Como já foi cobrado — Estratégia Concursos / 2026:** É vedado ao Conselheiro do TCDF exercer cargo técnico ou de direção de sociedade civil, associação ou fundação, de qualquer natureza ou finalidade, ainda que em associação de classe e sem remuneração. **Gabarito:** Errado. **Justificativa:** A vedação de cargo técnico ou de direção em associação admite a exceção da associação de classe, sem remuneração; negar a exceção torna o item falso.
+> **Como já foi cobrado — Estratégia Concursos / 2026**
+>
+> É vedado ao Conselheiro do TCDF exercer cargo técnico ou de direção de sociedade civil, associação ou fundação, de qualquer natureza ou finalidade, ainda que em associação de classe e sem remuneração.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 27** ▸ **II** · RI TCDF
+>
+> 📌 A vedação de cargo técnico ou de direção em associação admite a exceção da associação de classe, sem remuneração; negar a exceção torna o item falso.
+>
+> 🔑 vedações do Conselheiro · associação de classe · exceção · sem remuneração
+>
+> 💡 Exceção: classe e sem remuneração.
+>
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** É vedado ao Conselheiro do TCDF exercer cargo técnico ou de direção em sociedade civil, associação ou fundação, independentemente de sua natureza ou finalidade, admitindo-se, contudo, o exercício de cargo em associação de classe, desde que não haja remuneração. **Gabarito:** Certo. **Justificativa:** É vedado ao Conselheiro exercer cargo técnico ou de direção em sociedade civil, associação ou fundação, salvo em associação de classe, sem remuneração.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> É vedado ao Conselheiro do TCDF exercer cargo técnico ou de direção em sociedade civil, associação ou fundação, independentemente de sua natureza ou finalidade, admitindo-se, contudo, o exercício de cargo em associação de classe, desde que não haja remuneração.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 27** ▸ **II** · RI TCDF
+>
+> 📌 É vedado ao Conselheiro exercer cargo técnico ou de direção em sociedade civil, associação ou fundação, salvo em associação de classe, sem remuneração.
+>
+> 🔑 vedações do Conselheiro · cargo de direção · associação de classe · sem remuneração
+>
+> ⚠️ Tornar a vedação absoluta (sem a exceção) ou aceitar a remuneração na associação de classe.
+>
+> 💡 Só associação de classe, e sem salário.
+>
 
 **Art. 30 · RI TCDF**
 
@@ -1120,16 +2043,26 @@ VIII - dedicar-se à atividade político-partidária.
 Parágrafo único. O cargo de Conselheiro, no caso de vacância, será exercido, até seu provimento, por ==Auditor==, mediante convocação do Presidente, observado o disposto neste artigo.
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** Nas ausências ou impedimentos dos Conselheiros, sua substituição pelos Auditores, mediante convocação do Presidente, observará inicialmente a antiguidade no cargo; havendo idêntica antiguidade, prevalecerá a maior idade e, persistindo a igualdade, o maior tempo de serviço público. **Gabarito:** Certo. **Justificativa:** Na substituição de Conselheiro por Auditor, vale a antiguidade no cargo; se idêntica, a idade maior e, por fim, o maior tempo de serviço público.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> Nas ausências ou impedimentos dos Conselheiros, sua substituição pelos Auditores, mediante convocação do Presidente, observará inicialmente a antiguidade no cargo; havendo idêntica antiguidade, prevalecerá a maior idade e, persistindo a igualdade, o maior tempo de serviço público.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 30** · RI TCDF
+>
+> 📌 Na substituição de Conselheiro por Auditor, vale a antiguidade no cargo; se idêntica, a idade maior e, por fim, o maior tempo de serviço público.
+>
+> 🔑 substituição de Conselheiro · Auditor · ordem de antiguidade · tempo de serviço público
+>
+> ⚠️ Trocar a ordem dos critérios ou omitir o tempo de serviço público.
+>
+> 💡 1.Antiguidade, 2. idade, 3. tempo de serviço.
+>
 
 **Palavras-chave:** vedações do conselheiro · associação de classe · sem remuneração · cargo de direção · substituição de conselheiro · auditor · ordem de antiguidade · tempo de serviço público
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Gran Cursos Online | 2026 (2) — total 2 |
-| Estratégia Concursos | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -1187,15 +2120,26 @@ II – consideram-se realizadas as notificações pela publicação no Diário O
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** As comunicações processuais no âmbito do TCDF devem ser realizadas prioritariamente por correspondência registrada com aviso de recebimento, admitindo-se a utilização de aplicativos de mensagens ou correio eletrônico apenas subsidiariamente, quando frustrada a comunicação postal. **Gabarito:** Errado. **Justificativa:** A comunicação processual pode ser feita por meio eletrônico, carta registrada com aviso de recebimento ou edital; o item torna a via postal a regra e a eletrônica subsidiária.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> As comunicações processuais no âmbito do TCDF devem ser realizadas prioritariamente por correspondência registrada com aviso de recebimento, admitindo-se a utilização de aplicativos de mensagens ou correio eletrônico apenas subsidiariamente, quando frustrada a comunicação postal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** · RI TCDF
+>
+> 📌 A comunicação processual pode ser feita por meio eletrônico, carta registrada com aviso de recebimento ou edital; o item torna a via postal a regra e a eletrônica subsidiária.
+>
+> 🔑 comunicações processuais · meio eletrônico · carta registrada · edital
+>
+> ⚠️ O texto de 2016 lista o meio eletrônico em primeiro lugar, sem criar ordem de preferência expressa; segundo o arquivo, a preferência pelo meio eletrônico vem de emenda regimental posterior. Conferir a redação vigente.
+>
+> 💡 Eletrônico primeiro; edital por último.
+>
 
 **Palavras-chave:** comunicações processuais · meio eletrônico · carta registrada · edital
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Gran Cursos Online | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -1242,9 +2186,39 @@ A alteração do Regimento se dá por emenda regimental, aprovada por maioria ab
 Parágrafo único. A proposta apontará expressamente os dispositivos regimentais a serem modificados, suprimidos ou acrescidos.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** As alterações do Regimento Interno do TCDF dependem de aprovação pela maioria absoluta dos conselheiros efetivos do tribunal. **Gabarito:** Certo. **Justificativa:** A alteração do Regimento se faz por emenda regimental, aprovada pela maioria absoluta dos conselheiros efetivos.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> As alterações do Regimento Interno do TCDF dependem de aprovação pela maioria absoluta dos conselheiros efetivos do tribunal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 69** · RI TCDF
+>
+> 📌 A alteração do Regimento se faz por emenda regimental, aprovada pela ==maioria absoluta== dos conselheiros ==efetivos==.
+>
+> 🔑 maioria absoluta · conselheiros efetivos · alterações do Regimento Interno
+>
+> 🪤 A banca exigiria maioria simples ou dois terços, ou contaria também os auditores.
+>
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Podem propor alterações ao Regimento Interno do TCDF o Presidente, qualquer conselheiro, a Comissão de Regimento e Jurisprudência, qualquer auditor e o procurador-geral do MP junto ao TCDF. **Gabarito:** Certo. **Justificativa:** Podem propor emenda ao Regimento o Presidente, qualquer conselheiro, a Comissão de Regimento e Jurisprudência, qualquer auditor e o procurador-geral do MP.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Podem propor alterações ao Regimento Interno do TCDF o Presidente, qualquer conselheiro, a Comissão de Regimento e Jurisprudência, qualquer auditor e o procurador-geral do MP junto ao TCDF.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 69** · RI TCDF
+>
+> 📌 Podem propor emenda ao Regimento o ==Presidente==, qualquer conselheiro, a Comissão de Regimento e Jurisprudência, qualquer auditor e o ==procurador-geral== do MP.
+>
+> 🔑 Comissão de Regimento e Jurisprudência · qualquer auditor · procurador-geral
+>
+> 🪤 A banca excluiria o auditor ou o procurador-geral, ou incluiria servidores em geral.
+>
 
 > **Pegadinha provável:** A banca exigiria maioria simples ou dois terços, ou contaria também os auditores.
 
@@ -1261,9 +2235,39 @@ Parágrafo único. A proposta apontará expressamente os dispositivos regimentai
 § 4º As sugestões serão encaminhadas diretamente ao relator da matéria.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** A apresentação de projeto de súmula de jurisprudência do TCDF é de iniciativa exclusiva do Presidente do tribunal, dos conselheiros e da Comissão de Regimento e Jurisprudência, facultando-se aos auditores e aos membros do MP junto ao TCDF apenas sugerir a elaboração do projeto. **Gabarito:** Certo. **Justificativa:** A iniciativa de projeto de súmula é do Presidente, dos conselheiros e da Comissão de Regimento e Jurisprudência; auditores e MP só podem sugerir.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> A apresentação de projeto de súmula de jurisprudência do TCDF é de iniciativa exclusiva do Presidente do tribunal, dos conselheiros e da Comissão de Regimento e Jurisprudência, facultando-se aos auditores e aos membros do MP junto ao TCDF apenas sugerir a elaboração do projeto.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 72** · RI TCDF
+>
+> 📌 A iniciativa de projeto de súmula é do ==Presidente==, dos conselheiros e da Comissão de Regimento e Jurisprudência; auditores e MP só podem ==sugerir==.
+>
+> 🔑 iniciativa exclusiva · apenas sugerir · Comissão de Regimento e Jurisprudência
+>
+> 🪤 A banca estenderia a iniciativa a auditores e ao MP, ou a retiraria dos conselheiros.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** A proposta de edição, alteração ou revogação de enunciado de Súmula da jurisprudência dominante do TCDF pode ser formalizada pelo Presidente do Tribunal, por qualquer Conselheiro titular ou pelo Procurador-Geral do Ministério Público de Contas, sendo vedada tal iniciativa aos Auditores, ainda que estejam no regular exercício da substituição de Conselheiro. **Gabarito:** Errado. **Justificativa:** A súmula pode ser proposta por Presidente, Conselheiros e Comissão, e sugerida por Auditor ou Ministério Público de Contas; o item veda o Auditor.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> A proposta de edição, alteração ou revogação de enunciado de Súmula da jurisprudência dominante do TCDF pode ser formalizada pelo Presidente do Tribunal, por qualquer Conselheiro titular ou pelo Procurador-Geral do Ministério Público de Contas, sendo vedada tal iniciativa aos Auditores, ainda que estejam no regular exercício da substituição de Conselheiro.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 72**, **Art. 76** · RI TCDF
+>
+> 📌 A súmula pode ser proposta por Presidente, Conselheiros e Comissão, e sugerida por ==Auditor== ou Ministério Público de Contas; o item ~~veda~~ o Auditor.
+>
+> 🔑 Súmula · Auditores · Procurador-Geral
+>
+> 💡 Súmula: o Auditor também sugere.
+>
 
 > **Pegadinha provável:** A banca estenderia a iniciativa a auditores e ao MP, ou a retiraria dos conselheiros.
 
@@ -1274,16 +2278,59 @@ Parágrafo único. A proposta apontará expressamente os dispositivos regimentai
 Parágrafo único. Ficarão vagos, com nota de cancelamento, os números dos enunciados que o Tribunal revogar; os que forem apenas modificados conservarão o mesmo número, com a ressalva correspondente.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Os enunciados de Súmula da jurisprudência predominante do TCDF somente podem ser alterados ou cancelados mediante deliberação por quórum qualificado de dois terços dos conselheiros titulares da Corte. **Gabarito:** Errado. **Justificativa:** Alteração ou cancelamento de súmula exige aprovação do Plenário por maioria absoluta, e não por dois terços.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Os enunciados de Súmula da jurisprudência predominante do TCDF somente podem ser alterados ou cancelados mediante deliberação por quórum qualificado de dois terços dos conselheiros titulares da Corte.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 76** · RI TCDF
+>
+> 📌 Alteração ou cancelamento de súmula exige aprovação do Plenário por ==maioria absoluta==, e não por ~~dois terços~~.
+>
+> 🔑 súmula · alterados ou cancelados · maioria absoluta · dois terços
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** A proposta de edição, alteração ou revogação de enunciado de Súmula da jurisprudência dominante do TCDF pode ser formalizada pelo Presidente do Tribunal, por qualquer Conselheiro titular ou pelo Procurador-Geral do Ministério Público de Contas, sendo vedada tal iniciativa aos Auditores, ainda que estejam no regular exercício da substituição de Conselheiro. **Gabarito:** Errado. **Justificativa:** A súmula pode ser proposta por Presidente, Conselheiros e Comissão, e sugerida por Auditor ou Ministério Público de Contas; o item veda o Auditor.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> A proposta de edição, alteração ou revogação de enunciado de Súmula da jurisprudência dominante do TCDF pode ser formalizada pelo Presidente do Tribunal, por qualquer Conselheiro titular ou pelo Procurador-Geral do Ministério Público de Contas, sendo vedada tal iniciativa aos Auditores, ainda que estejam no regular exercício da substituição de Conselheiro.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 72**, **Art. 76** · RI TCDF
+>
+> 📌 A súmula pode ser proposta por Presidente, Conselheiros e Comissão, e sugerida por ==Auditor== ou Ministério Público de Contas; o item ~~veda~~ o Auditor.
+>
+> 🔑 Súmula · Auditores · Procurador-Geral
+>
+> 💡 Súmula: o Auditor também sugere.
+>
 
 **Art. 78 · RI TCDF**
 
 **Art. 78.** A citação da ==súmula== será feita pelo número correspondente ao seu Enunciado e dispensará, perante o Tribunal, a indicação de julgados no mesmo sentido.
 
 
-> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021:** A citação do número do enunciado da súmula de jurisprudência aprovado pelo TCDF dispensa a indicação de julgados no mesmo sentido para a fundamentação de manifestação das partes nos processos em curso no tribunal. **Gabarito:** Certo. **Justificativa:** A citação da súmula pelo número do enunciado dispensa, perante o Tribunal, a indicação de julgados no mesmo sentido.
+> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021**
+>
+> A citação do número do enunciado da súmula de jurisprudência aprovado pelo TCDF dispensa a indicação de julgados no mesmo sentido para a fundamentação de manifestação das partes nos processos em curso no tribunal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 78** · RI TCDF
+>
+> 📌 A citação da súmula pelo ==número do enunciado== dispensa, perante o Tribunal, a indicação de julgados no mesmo sentido.
+>
+> 🔑 número do enunciado · súmula · dispensa · julgados no mesmo sentido
+>
+> 🪤 A banca exigiria, além do número do enunciado, a indicação de julgados no mesmo sentido.
+>
 
 > **Pegadinha provável:** A banca exigiria, além do número do enunciado, a indicação de julgados no mesmo sentido.
 
@@ -1296,7 +2343,20 @@ Parágrafo único. Ficarão vagos, com nota de cancelamento, os números dos enu
 § 2º Vencido o prazo, o mérito da proposta de emenda regimental e das sugestões apresentadas irão à discussão e votação em sessão administrativa.
 
 
-> **Como já foi cobrado — Elaboração própria / 2026:** O projeto de Emenda para alteração do RI TCDF será apresentado em Plenário, cabendo à Comissão de Regimento e Jurisprudência manifestar-se preliminarmente sobre a conveniência e oportunidade da proposta antes que esta seja submetida à votação plenária. **Gabarito:** Errado. **Justificativa:** Na emenda regimental, o Presidente coloca em discussão e votação a preliminar de conveniência e oportunidade, e não a Comissão de Regimento.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> O projeto de Emenda para alteração do RI TCDF será apresentado em Plenário, cabendo à Comissão de Regimento e Jurisprudência manifestar-se preliminarmente sobre a conveniência e oportunidade da proposta antes que esta seja submetida à votação plenária.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 70** · RI TCDF
+>
+> 📌 Na emenda regimental, o ==Presidente== coloca em discussão e votação a preliminar de conveniência e oportunidade, e não a ~~Comissão de Regimento~~.
+>
+> 🔑 Emenda · preliminar · conveniência e oportunidade · Comissão de Regimento
+>
 
 **Art. 264 · RI TCDF**
 
@@ -1311,17 +2371,24 @@ Parágrafo único. Ficarão vagos, com nota de cancelamento, os números dos enu
 § 4º Admitida a consulta, serão os autos remetidos à Comissão de Regimento e de Jurisprudência para promover a juntada de informação sobre a existência de prejulgado ou de decisão reiterada sobre o tema com a subsequente remessa à unidade técnica competente para a instrução. [ER 10/2024]
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O TCDF possui competência para responder a consultas formuladas por dirigentes de entidades sindicais de servidores públicos distritais, sendo que os prejulgados de tese adotados pelo Plenário possuem natureza meramente consultiva e não vinculante para a atuação da Administração Direta. **Gabarito:** Errado. **Justificativa:** A resposta à consulta tem caráter normativo e prejulga a tese, não é meramente consultiva; dirigentes sindicais não consultam.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O TCDF possui competência para responder a consultas formuladas por dirigentes de entidades sindicais de servidores públicos distritais, sendo que os prejulgados de tese adotados pelo Plenário possuem natureza meramente consultiva e não vinculante para a atuação da Administração Direta.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 264** · RI TCDF
+>
+> 📌 A resposta à consulta tem caráter ==normativo== e prejulga a tese, não é ~~meramente consultiva~~; dirigentes ~~sindicais~~ não consultam.
+>
+> 🔑 consultas · dirigentes de entidades sindicais · prejulgados · não vinculante
+>
+> ⚠️ Texto carregado de 2016. Conferir a redação vigente.
+>
 
 **Palavras-chave:** súmula · procurador-geral · maioria absoluta · comissão de regimento e jurisprudência · emenda ao regimento interno · dois terços · número do enunciado · dispensa
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (5), 2026 (1) — total 6 |
-| CEBRASPE, Procurador do MP de Contas | 2024 (3) — total 3 |
-| CEBRASPE, Conselheiro | 2021 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -1393,9 +2460,37 @@ II - o Conselheiro ausente poderá enviar à Presidência seu voto, em sobrecart
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021:** Na eleição para o cargo de presidente do TCDF, exige-se a presença de pelo menos metade dos conselheiros titulares. **Gabarito:** Errado. **Justificativa:** A eleição exige a presença de pelo menos cinco Conselheiros titulares, e não metade deles.
+> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021**
+>
+> Na eleição para o cargo de presidente do TCDF, exige-se a presença de pelo menos metade dos conselheiros titulares.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 15** ▸ **§ 1º** · RI TCDF
+>
+> 📌 A eleição exige a presença de pelo menos ==cinco Conselheiros titulares==, e não ~~metade~~ deles.
+>
+> 🔑 eleição · presidente do TCDF · conselheiros titulares
+>
 
-> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021:** Caso haja empate em eleição para o cargo de presidente do TCDF, o desempate dar-se-á em favor do conselheiro com maior idade. **Gabarito:** Errado. **Justificativa:** No empate, elege-se o mais antigo no cargo; só se a antiguidade for igual vale o mais idoso, e não a maior idade.
+> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021**
+>
+> Caso haja empate em eleição para o cargo de presidente do TCDF, o desempate dar-se-á em favor do conselheiro com maior idade.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 15** ▸ **§ 5º** ▸ **VI** · RI TCDF
+>
+> 📌 No empate, elege-se o ==mais antigo no cargo==; só se a antiguidade for igual vale o mais idoso, e não a ~~maior idade~~.
+>
+> 🔑 empate · maior idade · presidente do TCDF
+>
+> 💡 Antiguidade primeiro, idade depois.
+>
 
 **Art. 19 · RI TCDF**
 
@@ -1420,9 +2515,39 @@ d) decidir ad referendum do Conselho Deliberativo, sobre questões omissas e urg
 Parágrafo único. Na ausência ou impedimento do ==Vice-Presidente==, o Presidente será substituído pelo Conselheiro mais antigo, em efetivo exercício do cargo.
 
 
-> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021:** Entre as atribuições do vice-presidente do TCDF inclui-se a de suceder ao presidente no caso de vacância do cargo, se esta ocorrer nos sessenta dias anteriores ao término do mandato. **Gabarito:** Certo. **Justificativa:** O Vice-Presidente sucede o Presidente em caso de vacância nos sessenta dias finais do mandato, quando não há nova eleição.
+> **Como já foi cobrado — CEBRASPE, Conselheiro / 2021**
+>
+> Entre as atribuições do vice-presidente do TCDF inclui-se a de suceder ao presidente no caso de vacância do cargo, se esta ocorrer nos sessenta dias anteriores ao término do mandato.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 19** ▸ **I**, **Art. 15** ▸ **§ 8º** · RI TCDF
+>
+> 📌 O ==Vice-Presidente== sucede o Presidente em caso de vacância nos sessenta dias finais do mandato, quando não há nova eleição.
+>
+> 🔑 vice-presidente · suceder ao presidente · vacância · sessenta dias
+>
+> 🪤 A banca diria que, nessa vacância, há nova eleição ou que o Vice-Presidente apenas substitui, sem suceder.
+>
 
-> **Como já foi cobrado — Elaboração própria / 2026:** Ocorrendo a vacância do cargo de Presidente nos 90 dias anteriores ao término do mandato, o Vice-Presidente sucederá em definitivo ao Presidente, dispensando-se nova eleição. **Gabarito:** Errado. **Justificativa:** Vaga do Presidente nos 60 dias finais do mandato não gera nova eleição, e o Vice-Presidente sucede em definitivo; o item fala em 90 dias.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> Ocorrendo a vacância do cargo de Presidente nos 90 dias anteriores ao término do mandato, o Vice-Presidente sucederá em definitivo ao Presidente, dispensando-se nova eleição.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 15** ▸ **§ 8º**, **Art. 19** ▸ **I** · RI TCDF
+>
+> 📌 Vaga do Presidente nos ==60 dias== finais do mandato não gera nova eleição, e o Vice-Presidente sucede em definitivo; o item fala em ~~90 dias~~.
+>
+> 🔑 Vice-Presidente · vacância · término do mandato
+>
+> 💡 Últimos sessenta dias: sem nova eleição.
+>
 
 > **Pegadinha provável:** A banca diria que, nessa vacância, há nova eleição ou que o Vice-Presidente apenas substitui, sem suceder.
 
@@ -1433,18 +2558,76 @@ Parágrafo único. Na ausência ou impedimento do ==Vice-Presidente==, o Preside
 Parágrafo único. Na sessão destinada à ==eleição== do Presidente, do ==Vice-Presidente==, do Corregedor, do Conselheiro-Ouvidor, do Regente da Escola de Contas Públicas, do Conselheiro de Relações Institucionais e do Conselheiro-Presidente da Comissão de Regimento e de Jurisprudência, será exigida a presença de, pelo menos, cinco ==Conselheiros titulares==, inclusive o que presidir o ato. [ER 10/2024]
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** As sessões ordinárias, extraordinárias, especiais e reservadas do Plenário do TCDF só podem ser realizadas com o quórum de quatro conselheiros, efetivos ou substitutos, inclusive o presidente, sendo facultativa a presença do representante do MP junto ao TCDF nas sessões reservadas. **Gabarito:** Errado. **Justificativa:** Todas essas sessões, inclusive as reservadas, exigem também a presença do MP, e não facultativa.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> As sessões ordinárias, extraordinárias, especiais e reservadas do Plenário do TCDF só podem ser realizadas com o quórum de quatro conselheiros, efetivos ou substitutos, inclusive o presidente, sendo facultativa a presença do representante do MP junto ao TCDF nas sessões reservadas.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 81** · RI TCDF
+>
+> 📌 Todas essas sessões, inclusive as reservadas, exigem também a ==presença do MP==, e não ~~facultativa~~.
+>
+> 🔑 quórum de quatro conselheiros · representante do MP · reservadas
+>
 
-> **Como já foi cobrado — Elaboração própria / 2026:** As sessões reservadas do Plenário do TCDF prescindem de quórum mínimo de Conselheiros, podendo ser iniciadas com a presença de qualquer número de membros titulares desde que compareça o Procurador-Geral do Ministério Público de Contas. **Gabarito:** Errado. **Justificativa:** As sessões reservadas exigem quórum de quatro titulares, e não prescindem dele, pouco importando a presença do Procurador-Geral.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> As sessões reservadas do Plenário do TCDF prescindem de quórum mínimo de Conselheiros, podendo ser iniciadas com a presença de qualquer número de membros titulares desde que compareça o Procurador-Geral do Ministério Público de Contas.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 86**, **Art. 81** · RI TCDF
+>
+> 📌 As sessões reservadas ==exigem quórum== de quatro titulares, e não ~~prescindem~~ dele, pouco importando a presença do Procurador-Geral.
+>
+> 🔑 sessões reservadas · quórum mínimo · Procurador-Geral
+>
+> 💡 Reservada: quatro titulares. Administrativa: cinco.
+>
 
 **Art. 84 · RI TCDF**
 
 **Art. 84.** As sessões extraordinárias serão convocadas pelo Presidente, com antecedência mínima de vinte e quatro horas, salvo por motivo relevante ou urgente, devidamente justificado.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** O presidente do TCDF pode convocar sessão extraordinária do Plenário do tribunal sem a observância do prazo mínimo de antecedência de 24 horas se houver motivo relevante ou urgente. **Gabarito:** Certo. **Justificativa:** O Presidente convoca sessão extraordinária com 24 horas de antecedência, dispensável por motivo relevante ou urgente justificado.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> O presidente do TCDF pode convocar sessão extraordinária do Plenário do tribunal sem a observância do prazo mínimo de antecedência de 24 horas se houver motivo relevante ou urgente.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 84** · RI TCDF
+>
+> 📌 O Presidente convoca sessão extraordinária com ==24 horas== de antecedência, dispensável por motivo ==relevante ou urgente== justificado.
+>
+> 🔑 24 horas · motivo relevante ou urgente · sessão extraordinária
+>
+> 🪤 A banca trocaria 24 horas por outro prazo ou tornaria o prazo inderrogável.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** A convocação de sessões extraordinárias do Plenário do TCDF exige antecedência mínima regimental de 24 (vinte e quatro horas), independentemente de se tratar de matéria de caráter urgente ou de segurança pública distrital. **Gabarito:** Errado. **Justificativa:** A sessão extraordinária exige 24 horas de antecedência, salvo motivo relevante ou urgente justificado; não vale independentemente de urgência.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> A convocação de sessões extraordinárias do Plenário do TCDF exige antecedência mínima regimental de 24 (vinte e quatro horas), independentemente de se tratar de matéria de caráter urgente ou de segurança pública distrital.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 84** · RI TCDF
+>
+> 📌 A sessão extraordinária exige ==24 horas== de antecedência, ==salvo== motivo relevante ou urgente justificado; não vale ~~independentemente~~ de urgência.
+>
+> 🔑 sessões extraordinárias · vinte e quatro horas · urgente
+>
+> 💡 Vinte e quatro horas, com ressalva da urgência.
+>
 
 > **Pegadinha provável:** A banca trocaria 24 horas por outro prazo ou tornaria o prazo inderrogável.
 
@@ -1453,9 +2636,39 @@ Parágrafo único. Na sessão destinada à ==eleição== do Presidente, do ==Vic
 **Art. 87.** As sessões administrativas serão realizadas às quartas-feiras, após o encerramento da sessão ordinária, quando incluídos em pauta assuntos de natureza administrativa do Tribunal, mediante convocação do Presidente e sempre com a presença de, pelo menos, cinco de seus membros titulares, inclusive o que presidir o ato. [ER 12/2025]
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** As sessões administrativas do Plenário do TCDF exigem a presença de, pelo menos, 5xmembros titulares do tribunal, inclusive o que presidir o ato. **Gabarito:** Certo. **Justificativa:** As sessões administrativas exigem ao menos cinco membros titulares, inclusive quem preside.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> As sessões administrativas do Plenário do TCDF exigem a presença de, pelo menos, 5xmembros titulares do tribunal, inclusive o que presidir o ato.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 87** · RI TCDF
+>
+> 📌 As sessões administrativas exigem ao menos ==cinco== membros titulares, inclusive quem preside.
+>
+> 🔑 sessões administrativas · membros titulares · cinco
+>
+> 🪤 A banca trocaria cinco por quatro, quórum das demais sessões.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Para a realização de sessão extraordinária de caráter administrativo do Plenário do TCDF, exige-se a presença mínima de quatro membros deliberativos, incluindo o Presidente do Tribunal, aplicando-se integralmente o quórum ordinário de funcionamento das sessões de controle externo. **Gabarito:** Errado. **Justificativa:** A sessão administrativa exige a presença de cinco titulares, incluindo o Presidente, e não quatro.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Para a realização de sessão extraordinária de caráter administrativo do Plenário do TCDF, exige-se a presença mínima de quatro membros deliberativos, incluindo o Presidente do Tribunal, aplicando-se integralmente o quórum ordinário de funcionamento das sessões de controle externo.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 87** · RI TCDF
+>
+> 📌 A sessão administrativa exige a presença de ==cinco== titulares, incluindo o Presidente, e não ~~quatro~~.
+>
+> 🔑 sessão · administrativo · quatro membros · Presidente
+>
+> 💡 Administrativa: cinco. Ordinária, extraordinária, especial e reservada: quatro.
+>
 
 > **Pegadinha provável:** A banca trocaria cinco por quatro, quórum das demais sessões.
 
@@ -1470,7 +2683,22 @@ II - solenidade de posse de Conselheiro, do ==Procurador-Geral== ou de Auditor;
 III - outras solenidades, a critério do Plenário.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Sessões especiais do Plenário do TCDF são convocadas para a apreciação das contas prestadas pelo Governador do Distrito Federal, bem como para a posse de conselheiro, do procurador-geral ou de auditor. **Gabarito:** Certo. **Justificativa:** As sessões especiais são convocadas para apreciar as contas do Governador e para a posse de conselheiro, do procurador-geral ou de auditor.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Sessões especiais do Plenário do TCDF são convocadas para a apreciação das contas prestadas pelo Governador do Distrito Federal, bem como para a posse de conselheiro, do procurador-geral ou de auditor.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 85** ▸ **I**, **II** · RI TCDF
+>
+> 📌 As sessões especiais são convocadas para apreciar as ==contas do Governador== e para a posse de conselheiro, do procurador-geral ou de ==auditor==.
+>
+> 🔑 sessões especiais · contas prestadas pelo Governador · posse
+>
+> 🪤 A banca incluiria a posse de servidores ou trocaria por sessão reservada.
+>
 
 > **Pegadinha provável:** A banca incluiria a posse de servidores ou trocaria por sessão reservada.
 
@@ -1481,7 +2709,22 @@ III - outras solenidades, a critério do Plenário.
 Parágrafo único. Nas sessões reservadas serão julgados processos cuja preservação do sigilo seja imprescindível à segurança da sociedade e do Estado ou essencial à defesa da intimidade das partes.
 
 
-> **Como já foi cobrado — Elaboração própria / 2026:** As sessões reservadas do Plenário do TCDF prescindem de quórum mínimo de Conselheiros, podendo ser iniciadas com a presença de qualquer número de membros titulares desde que compareça o Procurador-Geral do Ministério Público de Contas. **Gabarito:** Errado. **Justificativa:** As sessões reservadas exigem quórum de quatro titulares, e não prescindem dele, pouco importando a presença do Procurador-Geral.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> As sessões reservadas do Plenário do TCDF prescindem de quórum mínimo de Conselheiros, podendo ser iniciadas com a presença de qualquer número de membros titulares desde que compareça o Procurador-Geral do Ministério Público de Contas.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 86**, **Art. 81** · RI TCDF
+>
+> 📌 As sessões reservadas ==exigem quórum== de quatro titulares, e não ~~prescindem~~ dele, pouco importando a presença do Procurador-Geral.
+>
+> 🔑 sessões reservadas · quórum mínimo · Procurador-Geral
+>
+> 💡 Reservada: quatro titulares. Administrativa: cinco.
+>
 
 **Art. 8 · RI TCDF**
 
@@ -1492,17 +2735,24 @@ Parágrafo único. Nas sessões reservadas serão julgados processos cuja preser
 § 2º Emenda Regimental disporá sobre a organização e funcionamento das Câmaras.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O TCDF possui duas Câmaras em sua estrutura organizacional, sendo cada uma delas constituída por três Conselheiros titulares, cabendo ao Vice-Presidente do Tribunal presidir a Primeira Câmara e ao Conselheiro mais antigo dentre os integrantes presidir a Segunda Câmara. **Gabarito:** Errado. **Justificativa:** As Câmaras são uma possibilidade de organização regulada por emenda regimental; o item descreve presidência e composição sem respaldo no texto.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O TCDF possui duas Câmaras em sua estrutura organizacional, sendo cada uma delas constituída por três Conselheiros titulares, cabendo ao Vice-Presidente do Tribunal presidir a Primeira Câmara e ao Conselheiro mais antigo dentre os integrantes presidir a Segunda Câmara.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8º** ▸ **§ 1º**, **Art. 8º** ▸ **§ 2º** · RI TCDF
+>
+> 📌 As Câmaras são uma ==possibilidade== de organização regulada por emenda regimental; o item descreve presidência e composição ~~sem respaldo~~ no texto.
+>
+> 🔑 Câmaras · Vice-Presidente · Conselheiros titulares
+>
+> ⚠️ Conferir o fundamento. O texto carregado só prevê a divisão em Câmaras e remete a organização a emenda regimental.
+>
 
 **Palavras-chave:** conselheiros titulares · vice-presidente · eleição · presidente do tcdf · empate · vacância · procurador-geral · maior idade
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (6), 2026 (3) — total 9 |
-| CEBRASPE, Procurador do MP de Contas | 2024 (4) — total 4 |
-| CEBRASPE, Conselheiro | 2021 (3) — total 3 |
 
 **O que a banca cobra**
 
@@ -1576,9 +2826,37 @@ f) relatar e presidir a instrução dos processos administrativos, referentes a 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Cabe ao regente da Escola de Contas Públicas do TCDF aprovar o Plano Bianual de Capacitação do tribunal. **Gabarito:** Errado. **Justificativa:** O regente coordena e propõe o Plano Bianual de Capacitação; a aprovação final é do Plenário, e não do regente (aprovar).
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Com base na Lei Orgânica do TCDF e no Regimento Interno do TCDF, julgue o item que se seguem. Cabe ao regente da Escola de Contas Públicas do TCDF aprovar o Plano Bianual de Capacitação do tribunal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 20** ▸ **III** ▸ **"b"**, **"c"** · RI TCDF
+>
+> 📌 O regente ==coordena e propõe== o Plano Bianual de Capacitação; a aprovação final é do ==Plenário==, e não do regente (~~aprovar~~).
+>
+> 🔑 Plano Bianual de Capacitação · regente · aprovar
+>
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Incumbe ao corregedor do TCDF relatar e presidir a instrução dos processos administrativos referentes a deveres e infrações disciplinares praticadas por conselheiro do TCDF, assegurado ao feito o devido sigilo, se assim recomendarem as circunstâncias. **Gabarito:** Certo. **Justificativa:** O corregedor relata e preside a instrução dos processos administrativos sobre deveres e infrações de conselheiros, com sigilo quando recomendado.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Incumbe ao corregedor do TCDF relatar e presidir a instrução dos processos administrativos referentes a deveres e infrações disciplinares praticadas por conselheiro do TCDF, assegurado ao feito o devido sigilo, se assim recomendarem as circunstâncias.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 20** ▸ **I** ▸ **"f"** · RI TCDF
+>
+> 📌 O ==corregedor== relata e preside a instrução dos processos administrativos sobre deveres e infrações de conselheiros, com ==sigilo== quando recomendado.
+>
+> 🔑 corregedor · processos administrativos · sigilo
+>
+> 🪤 A banca atribuiria a relatoria ao presidente ou ao ouvidor, ou exigiria sempre o sigilo.
+>
 
 > **Pegadinha provável:** A banca atribuiria a relatoria ao presidente ou ao ouvidor, ou exigiria sempre o sigilo.
 
@@ -1621,9 +2899,41 @@ XI - decidir as questões administrativas ou, quando considerá-las relevantes, 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Nos períodos de recesso do TCDF, os processos e documentos urgentes devem ser despachados pelo presidente do tribunal, que poderá determinar a realização de fiscalização na hipótese de afastamento do relator. **Gabarito:** Certo. **Justificativa:** No recesso, o Presidente despacha os processos e documentos urgentes e pode determinar fiscalização se o relator estiver afastado.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Nos períodos de recesso do TCDF, os processos e documentos urgentes devem ser despachados pelo presidente do tribunal, que poderá determinar a realização de fiscalização na hipótese de afastamento do relator.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 16** ▸ **XIV** · RI TCDF
+>
+> 📌 No recesso, o ==Presidente== despacha os processos e documentos urgentes e pode determinar ==fiscalização== se o relator estiver afastado.
+>
+> 🔑 recesso · processos e documentos urgentes · presidente
+>
+> 🪤 A banca atribuiria o despacho no recesso ao vice-presidente ou ao corregedor.
+>
+> 💡 Recesso: urgência é com o Presidente.
+>
 
-> **Como já foi cobrado — Elaboração própria / 2026:** Compete ao Presidente redistribuir processos por motivo de afastamento legal de relator, independentemente de haver urgência ou não na apreciação da matéria. **Gabarito:** Errado. **Justificativa:** O Presidente redistribui processos por afastamento legal de relator somente em caso de urgência, e não independentemente dela.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> Compete ao Presidente redistribuir processos por motivo de afastamento legal de relator, independentemente de haver urgência ou não na apreciação da matéria.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 16** ▸ **XXVI** · RI TCDF
+>
+> 📌 O Presidente redistribui processos por afastamento legal de relator ==somente em caso de urgência==, e não ~~independentemente~~ dela.
+>
+> 🔑 redistribuir processos · afastamento legal de relator · urgência
+>
+> 💡 Afastou o relator? Só redistribui o Presidente se for urgente.
+>
 
 > **Pegadinha provável:** A banca atribuiria o despacho no recesso ao vice-presidente ou ao corregedor.
 
@@ -1664,9 +2974,37 @@ n) matéria regimental ou de caráter normativo que lhe seja submetida pelo ==Pr
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** A Corregedoria do TCDF possui competência regimental exclusiva e discricionária para aplicar sanções disciplinares graves diretas de demissão ou cassação de aposentadoria a servidores estáveis da Secretaria do Tribunal que incorram em infrações funcionais. **Gabarito:** Errado. **Justificativa:** A Corregedoria instaura e instrui os processos disciplinares; demissão e cassação são deliberadas pelo Plenário, por proposta do Presidente, e não exclusiva e discricionária dela.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> A Corregedoria do TCDF possui competência regimental exclusiva e discricionária para aplicar sanções disciplinares graves diretas de demissão ou cassação de aposentadoria a servidores estáveis da Secretaria do Tribunal que incorram em infrações funcionais.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 20** ▸ **I** ▸ **"d"** ▸ **"f"**, **Art. 16** ▸ **XXXV**, **Art. 13** ▸ **XI** · RI TCDF
+>
+> 📌 A ==Corregedoria== instaura e instrui os processos disciplinares; ==demissão e cassação== são deliberadas pelo Plenário, por proposta do Presidente, e não ~~exclusiva e discricionária~~ dela.
+>
+> 🔑 Corregedoria · sanções disciplinares · demissão ou cassação de aposentadoria · exclusiva e discricionária
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** À luz das disposições do Regimento Interno do TCDF (Resolução nº 296/2016), julgue o item a seguir. Compete privativamente ao Conselheiro-Corregedor do TCDF julgar os processos administrativos disciplinares instaurados e aplicar monocraticamente as sanções graves de suspensão por prazo superior a trinta dias, bem como a de demissão, de servidores efetivos integrantes dos Serviços Auxiliares da Corte. **Gabarito:** Errado. **Justificativa:** O Corregedor relata e preside a instrução dos processos administrativos disciplinares; ele não julga sozinho nem aplica demissão.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> À luz das disposições do Regimento Interno do TCDF (Resolução nº 296/2016), julgue o item a seguir. Compete privativamente ao Conselheiro-Corregedor do TCDF julgar os processos administrativos disciplinares instaurados e aplicar monocraticamente as sanções graves de suspensão por prazo superior a trinta dias, bem como a de demissão, de servidores efetivos integrantes dos Serviços Auxiliares da Corte.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 20** ▸ **I** ▸ **"f"**, **Art. 13** ▸ **XI** · RI TCDF
+>
+> 📌 O Corregedor ==relata e preside a instrução== dos processos administrativos disciplinares; ele não ~~julga~~ sozinho nem aplica demissão.
+>
+> 🔑 Corregedor · processos administrativos disciplinares · demissão
+>
+> 💡 Corregedor instrui; demissão passa pelo Plenário.
+>
 
 **Art. 277 · RI TCDF**
 
@@ -1683,7 +3021,24 @@ n) matéria regimental ou de caráter normativo que lhe seja submetida pelo ==Pr
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** As medidas cautelares de afastamento temporário do responsável por danos ao erário e de decretação da indisponibilidade de seus bens podem ser adotadas, de ofício, pelo Plenário do TCDF, estando prevista a possibilidade de o interessado recorrer das decisões proferidas em sede de medida cautelar, mediante a interposição de recurso inominado, o qual é desprovido de efeito suspensivo. **Gabarito:** Certo. **Justificativa:** O Plenário pode adotar cautelar de ofício; da decisão cabe recurso inominado, sem efeito suspensivo.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> As medidas cautelares de afastamento temporário do responsável por danos ao erário e de decretação da indisponibilidade de seus bens podem ser adotadas, de ofício, pelo Plenário do TCDF, estando prevista a possibilidade de o interessado recorrer das decisões proferidas em sede de medida cautelar, mediante a interposição de recurso inominado, o qual é desprovido de efeito suspensivo.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 277** ▸ **§ 8º** · RI TCDF
+>
+> 📌 O Plenário pode adotar cautelar de ofício; da decisão cabe ==recurso inominado==, sem ==efeito suspensivo==.
+>
+> 🔑 recurso inominado · efeito suspensivo · indisponibilidade de seus bens
+>
+> ⚠️ Conferir a redação vigente, pois o texto carregado é o original de 2016.
+>
+> 🪤 A banca daria efeito suspensivo ao recurso inominado.
+>
 
 > **Pegadinha provável:** A banca daria efeito suspensivo ao recurso inominado.
 
@@ -1692,7 +3047,20 @@ n) matéria regimental ou de caráter normativo que lhe seja submetida pelo ==Pr
 **Art. 17.** Em caráter excepcional e havendo ==urgência==, o ==Presidente== poderá decidir sobre matéria da competência do Tribunal, submetendo o ato à homologação do ==Plenário== na próxima sessão ordinária.
 
 
-> **Como já foi cobrado — Elaboração própria / 2026:** Em caráter excepcional e havendo urgência, o Presidente do TCDF poderá decidir sobre matéria de competência da Corte, submetendo o ato à homologação do Plenário no prazo improrrogável de 30 dias, ainda que não haja sessão ordinária convocada. **Gabarito:** Errado. **Justificativa:** Na decisão excepcional e urgente do Presidente, o ato vai à homologação do Plenário na próxima sessão ordinária, e não em prazo improrrogável de 30 dias.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> Em caráter excepcional e havendo urgência, o Presidente do TCDF poderá decidir sobre matéria de competência da Corte, submetendo o ato à homologação do Plenário no prazo improrrogável de 30 dias, ainda que não haja sessão ordinária convocada.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 17** · RI TCDF
+>
+> 📌 Na decisão excepcional e urgente do Presidente, o ato vai à homologação do Plenário na ==próxima sessão ordinária==, e não em ~~prazo improrrogável de 30 dias~~.
+>
+> 🔑 homologação do Plenário · prazo improrrogável · urgência
+>
 
 **Art. 121 · RI TCDF**
 
@@ -1701,18 +3069,24 @@ n) matéria regimental ou de caráter normativo que lhe seja submetida pelo ==Pr
 Parágrafo único. Se o ==Conselheiro== escolhido se declarar impedido ou em suspeição ou se vier a entrar em licença para tratamento de saúde, será designado substituto, obedecido o mesmo critério, sem prejuízo da designação daquele no exercício seguinte.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Ao Vice-Presidente do TCDF incumbe, de forma ordinária e cumulativamente com as suas atribuições ordinárias de cúpula administrativa, atuar como Relator permanente e impositivo do parecer prévio das contas de governo apresentadas pelo Governador do Distrito Federal. **Gabarito:** Errado. **Justificativa:** O relator das contas do Governador é definido em rodízio por antiguidade entre os Conselheiros, e não atribuído ao Vice-Presidente.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Ao Vice-Presidente do TCDF incumbe, de forma ordinária e cumulativamente com as suas atribuições ordinárias de cúpula administrativa, atuar como Relator permanente e impositivo do parecer prévio das contas de governo apresentadas pelo Governador do Distrito Federal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 121** · RI TCDF
+>
+> 📌 O relator das contas do Governador é definido em ==rodízio por antiguidade== entre os Conselheiros, e não ~~atribuído~~ ao Vice-Presidente.
+>
+> 🔑 Vice-Presidente · Relator permanente · parecer prévio
+>
+> ⚠️ Texto carregado de 2016. Conferir a redação vigente.
+>
 
 **Palavras-chave:** corregedor · presidente · plano bianual de capacitação · regente · urgência · plenário · infrações disciplinares · conselheiro
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE, Procurador do MP de Contas | 2024 (10) — total 10 |
-| Elaboração própria | s/d (8), 2026 (2) — total 10 |
-| CEBRASPE, Conselheiro | 2021 (3) — total 3 |
-| CEBRASPE, Auditor de Controle Externo | 2014 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -1781,9 +3155,43 @@ Iniciada a fase de julgamento, os processos são relatados primeiro pelos Consel
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Na sustentação oral perante o Plenário do TCDF, após o pronunciamento do Ministério Público junto ao Tribunal, se houver, a parte ou seu procurador falará por até vinte minutos, prorrogáveis por mais dez minutos por decisão do Presidente do Tribunal. **Gabarito:** Errado. **Justificativa:** A parte fala por até quinze minutos, prorrogáveis por igual tempo a juízo do Presidente, e não vinte minutos mais dez.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Na sustentação oral perante o Plenário do TCDF, após o pronunciamento do Ministério Público junto ao Tribunal, se houver, a parte ou seu procurador falará por até vinte minutos, prorrogáveis por mais dez minutos por decisão do Presidente do Tribunal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 136** ▸ **§ 4º** · RI TCDF
+>
+> 📌 A parte fala por ==até quinze minutos==, prorrogáveis por igual tempo a juízo do Presidente, e não ~~vinte minutos~~ mais ~~dez~~.
+>
+> 🔑 sustentação oral · vinte minutos · prorrogáveis · Presidente
+>
+> ⚠️ Redação de 2016, sem emendas posteriores: conferir a redação vigente.
+>
+> 💡 Quinze e mais quinze, nunca vinte e dez.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Havendo pluralidade de responsáveis com diferentes procuradores que não representem o mesmo interessado, o tempo regulamentar de quinze minutos para sustentação oral será concedido de forma individual a cada um deles em Plenário, com vistas a resguardar a plenitude da ampla defesa. **Gabarito:** Errado. **Justificativa:** Com pluralidade de responsáveis sem o mesmo procurador, o prazo é contado em dobro e dividido igualmente, e não concedido de forma individual a cada um.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Havendo pluralidade de responsáveis com diferentes procuradores que não representem o mesmo interessado, o tempo regulamentar de quinze minutos para sustentação oral será concedido de forma individual a cada um deles em Plenário, com vistas a resguardar a plenitude da ampla defesa.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 136** ▸ **§ 5º** · RI TCDF
+>
+> 📌 Com ==pluralidade de responsáveis== sem o mesmo procurador, o prazo é ==contado em dobro e dividido igualmente==, e não concedido ~~de forma individual~~ a cada um.
+>
+> 🔑 pluralidade de responsáveis · quinze minutos · sustentação oral · individual
+>
+> ⚠️ Redação de 2016, sem emendas posteriores: conferir a redação vigente.
+>
+> 💡 Vários responsáveis: dobra e divide.
+>
 
 **Art. 98 · RI TCDF**
 
@@ -1810,9 +3218,39 @@ Iniciada a fase de julgamento, os processos são relatados primeiro pelos Consel
 § 10. Na hipótese de o relator deixar de ser membro do Tribunal durante o prazo do pedido de vista, o revisor submeterá o processo à deliberação do colegiado.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** É vedado a quem pediu vista de processo no TCDF determinar diligência ou juntada de documentos, providências que dependem de aprovação do Plenário, ouvido o relator. **Gabarito:** Certo. **Justificativa:** Quem pediu vista não pode determinar diligência ou juntada de documentos; isso depende de aprovação do Plenário, ouvido o relator.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> É vedado a quem pediu vista de processo no TCDF determinar diligência ou juntada de documentos, providências que dependem de aprovação do Plenário, ouvido o relator.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 98** ▸ **§ 3º** · RI TCDF
+>
+> 📌 Quem pediu vista ==não pode== determinar diligência ou juntada de documentos; isso depende de aprovação do ==Plenário==, ouvido o relator.
+>
+> 🔑 pediu vista · diligência · juntada de documentos
+>
+> 🪤 A banca permitiria ao autor da vista determinar a diligência sozinho.
+>
 
-> **Como já foi cobrado — Elaboração própria / 2026:** O Conselheiro que pedir vista de processo na fase de votação poderá, de forma monocrática, determinar a realização de diligência saneadora ou ordenar diretamente a juntada de novos documentos que julgue indispensáveis. **Gabarito:** Errado. **Justificativa:** Quem pediu vista não pode determinar diligência ou juntada de documentos sozinho; isso depende de aprovação do Plenário, ouvido o relator.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> O Conselheiro que pedir vista de processo na fase de votação poderá, de forma monocrática, determinar a realização de diligência saneadora ou ordenar diretamente a juntada de novos documentos que julgue indispensáveis.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 98** ▸ **§ 3º** · RI TCDF
+>
+> 📌 Quem pediu vista ==não pode== determinar diligência ou juntada de documentos sozinho; isso depende de aprovação do Plenário, ouvido o relator.
+>
+> 🔑 pedir vista · monocrática · diligência saneadora · juntada de novos documentos
+>
+> 💡 Vista não dá poder de instruir: só o Plenário autoriza.
+>
 
 > **Pegadinha provável:** A banca permitiria ao autor da vista determinar a diligência sozinho.
 
@@ -1821,14 +3259,40 @@ Iniciada a fase de julgamento, os processos são relatados primeiro pelos Consel
 **Art. 92.** Iniciada a fase de apreciação e julgamento, os processos serão relatados pelos Conselheiros e, em seguida, pelos Auditores, observada, em ambos os casos, a ordem decrescente de ==antiguidade==, salvo ==pedido de preferência== deferido pelo Plenário.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** A apreciação dos processos em sessão ordinária do Plenário do TCDF obedece à ordem alfabética do nome do relator, salvo pedido de preferência deferido pelo Plenário. **Gabarito:** Errado. **Justificativa:** Os processos são relatados na ordem decrescente de antiguidade dos conselheiros e auditores, e não em ordem alfabética.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> A apreciação dos processos em sessão ordinária do Plenário do TCDF obedece à ordem alfabética do nome do relator, salvo pedido de preferência deferido pelo Plenário.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 92** · RI TCDF
+>
+> 📌 Os processos são relatados na ordem decrescente de ==antiguidade== dos conselheiros e auditores, e não em ordem ~~alfabética~~.
+>
+> 🔑 ordem alfabética · antiguidade · pedido de preferência
+>
 
 **Art. 93 · RI TCDF**
 
 **Art. 93.** Terão ==preferência== para apreciação ou julgamento os ==processos urgentes== e na sequência aquele incluído em pauta no qual deva ser produzida ==sustentação oral==.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Em sessão ordinária do Plenário do TCDF, o processo no qual deva ser produzida sustentação oral tem preferência sobre os processos urgentes. **Gabarito:** Errado. **Justificativa:** Processos urgentes precedem os de sustentação oral, e não o contrário.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Em sessão ordinária do Plenário do TCDF, o processo no qual deva ser produzida sustentação oral tem preferência sobre os processos urgentes.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 93** · RI TCDF
+>
+> 📌 Processos ==urgentes== precedem os de ~~sustentação oral~~, e não o contrário.
+>
+> 🔑 sustentação oral · processos urgentes · preferência
+>
 
 **Art. 102 · RI TCDF**
 
@@ -1841,16 +3305,22 @@ Iniciada a fase de julgamento, os processos são relatados primeiro pelos Consel
 § 3º Rejeitada a preliminar ou prejudicial, proceder-se-á à discussão e votação do mérito, delas participando, inclusive, os Conselheiros vencidos nas preliminares e prejudiciais.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** O conselheiro do TCDF vencido em questão preliminar fica impedido de participar da discussão e votação do mérito do processo. **Gabarito:** Errado. **Justificativa:** O conselheiro vencido em preliminar participa normalmente da discussão e votação do mérito, e não fica impedido.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> O conselheiro do TCDF vencido em questão preliminar fica impedido de participar da discussão e votação do mérito do processo.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 102** ▸ **§ 3º** · RI TCDF
+>
+> 📌 O conselheiro vencido em preliminar ==participa== normalmente da discussão e votação do mérito, e não fica ~~impedido~~.
+>
+> 🔑 vencido · questão preliminar · mérito
+>
 
 **Palavras-chave:** sustentação oral · presidente · ordem alfabética · antiguidade · pedido de preferência · processos urgentes · preferência · pediu vista
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (5), 2026 (1) — total 6 |
-| CEBRASPE, Procurador do MP de Contas | 2024 (4) — total 4 |
 
 **O que a banca cobra**
 
@@ -1922,9 +3392,37 @@ II - que determinem ==medida cautelar urgente==, justificadoras de sua adoção 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** A inclusão em pauta de processo em que se determine medida cautelar urgente prescinde de publicação em órgão oficial. **Gabarito:** Certo. **Justificativa:** A pauta com medida cautelar urgente dispensa publicação em órgão oficial, porque a cautelar é adotada sem contraditório prévio.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> A inclusão em pauta de processo em que se determine medida cautelar urgente prescinde de publicação em órgão oficial.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 116** ▸ **§ 5º** ▸ **II** · RI TCDF
+>
+> 📌 A pauta com ==medida cautelar urgente== dispensa publicação em órgão oficial, porque a cautelar é adotada sem contraditório prévio.
+>
+> 🔑 medida cautelar urgente · prescinde · publicação em órgão oficial
+>
+> 🪤 A banca trocaria "prescinde" por "exige" publicação prévia.
+>
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Os processos relativos a embargos de declaração e agravo exigem publicação prévia em pauta para que possam ser submetidos a julgamento pelo Plenário do TCDF. **Gabarito:** Errado. **Justificativa:** Embargos de declaração e agravo dispensam publicação prévia em pauta, e não exigem essa publicação.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Os processos relativos a embargos de declaração e agravo exigem publicação prévia em pauta para que possam ser submetidos a julgamento pelo Plenário do TCDF.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 116** ▸ **§ 5º** ▸ **IV** · RI TCDF
+>
+> 📌 Embargos de declaração e agravo ==dispensam== publicação prévia em pauta, e não ~~exigem~~ essa publicação.
+>
+> 🔑 embargos de declaração · agravo · publicação prévia em pauta
+>
 
 > **Pegadinha provável:** A banca trocaria "prescinde" por "exige" publicação prévia.
 
@@ -1933,14 +3431,42 @@ II - que determinem ==medida cautelar urgente==, justificadoras de sua adoção 
 **Art. 106.** Caberá ao ==Presidente== ou ao Conselheiro que estiver na Presidência do Plenário proferir ==voto de desempate==.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Em caso de empate em votação no Plenário do TCDF, o voto de desempate cabe ao relator do processo. **Gabarito:** Errado. **Justificativa:** O voto de desempate cabe ao presidente (ou a quem presidir o Plenário), e não ao relator.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Em caso de empate em votação no Plenário do TCDF, o voto de desempate cabe ao relator do processo.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 106** · RI TCDF
+>
+> 📌 O voto de desempate cabe ao ==presidente== (ou a quem presidir o Plenário), e não ao ~~relator~~.
+>
+> 🔑 empate · voto de desempate · presidente
+>
 
 **Art. 109 · RI TCDF**
 
 **Art. 109.** O Conselheiro poderá ==modificar seu voto== antes de ==proclamado== pelo ==Presidente== o resultado da votação.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** O conselheiro do TCDF pode modificar seu voto antes de proclamado o resultado da votação pelo Presidente do tribunal. **Gabarito:** Certo. **Justificativa:** O conselheiro pode modificar o voto até o presidente proclamar o resultado da votação.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> O conselheiro do TCDF pode modificar seu voto antes de proclamado o resultado da votação pelo Presidente do tribunal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 109** · RI TCDF
+>
+> 📌 O conselheiro pode ==modificar o voto== até o presidente proclamar o resultado da votação.
+>
+> 🔑 modificar seu voto · proclamado · resultado da votação
+>
+> 🪤 A banca anteciparia o limite: só até o início da votação ou só com autorização do Plenário.
+>
 
 > **Pegadinha provável:** A banca anteciparia o limite: só até o início da votação ou só com autorização do Plenário.
 
@@ -1953,7 +3479,22 @@ II - que determinem ==medida cautelar urgente==, justificadoras de sua adoção 
 § 2º O Conselheiro que apresentar voto divergente, acolhido pela maioria, deverá elaborar declaração de voto na forma fixada no caput, salvo quando a motivação do voto acolhido tenha por fundamento a instrução da unidade técnica e/ou o parecer do Ministério Público. [ER 5/2022]
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** O conselheiro do TCDF pode fazer declaração de voto, devendo protestar para que conste em ata e apresentá-la por escrito no prazo de vinte e quatro horas. **Gabarito:** Certo. **Justificativa:** A declaração de voto exige protesto para constar da ata e entrega por escrito em vinte e quatro horas.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> O conselheiro do TCDF pode fazer declaração de voto, devendo protestar para que conste em ata e apresentá-la por escrito no prazo de vinte e quatro horas.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 111** · RI TCDF
+>
+> 📌 A declaração de voto exige ==protesto== para constar da ata e entrega por escrito em ==vinte e quatro horas==.
+>
+> 🔑 declaração de voto · protestar · vinte e quatro horas
+>
+> 🪤 A banca trocaria o prazo de vinte e quatro horas ou dispensaria o protesto.
+>
 
 > **Pegadinha provável:** A banca trocaria o prazo de vinte e quatro horas ou dispensaria o protesto.
 
@@ -1976,7 +3517,24 @@ V - agravo.
 § 2º De decisão do Plenário proferida em sede de medida de natureza cautelar caberá recurso inominado, na forma prevista no § 8º do art. 277 deste Regimento Interno.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Os recursos de reconsideração e de revisão, o pedido de reexame, os embargos de declaração, o agravo e o recurso inominado são cabíveis nos processos no âmbito do TCDF. **Gabarito:** Certo. **Justificativa:** Cabem reconsideração, revisão, pedido de reexame, embargos de declaração, agravo e, contra cautelar do Plenário, recurso inominado.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Os recursos de reconsideração e de revisão, o pedido de reexame, os embargos de declaração, o agravo e o recurso inominado são cabíveis nos processos no âmbito do TCDF.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 278** · RI TCDF
+>
+> 📌 Cabem reconsideração, revisão, pedido de reexame, embargos de declaração, agravo e, contra cautelar do Plenário, ==recurso inominado==.
+>
+> 🔑 pedido de reexame · embargos de declaração · recurso inominado
+>
+> ⚠️ Conferir a redação vigente, pois o texto carregado é o original de 2016.
+>
+> 🪤 A banca incluiria recurso inexistente, como apelação, ou retiraria o recurso inominado.
+>
 
 > **Pegadinha provável:** A banca incluiria recurso inexistente, como apelação, ou retiraria o recurso inominado.
 
@@ -1999,7 +3557,22 @@ V - agravo.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2021:** Em um processo em trâmite no TCDF, se uma das partes interpuser embargos de declaração, ela poderá, quando da apreciação dos embargos em juízo, realizar sustentação oral, mas sem acréscimos nas razões ou apresentação de documentos novos, sendo permitido o oferecimento de memoriais. **Gabarito:** Errado. **Justificativa:** No julgamento de embargos de declaração não se admite sustentação oral, e não poderá realizá-la.
+> **Como já foi cobrado — CEBRASPE, Auditor de Controle Externo / 2021**
+>
+> Em um processo em trâmite no TCDF, se uma das partes interpuser embargos de declaração, ela poderá, quando da apreciação dos embargos em juízo, realizar sustentação oral, mas sem acréscimos nas razões ou apresentação de documentos novos, sendo permitido o oferecimento de memoriais.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 136** ▸ **§ 7º** · RI TCDF
+>
+> 📌 No julgamento de embargos de declaração ==não se admite== sustentação oral, e não ~~poderá~~ realizá-la.
+>
+> 🔑 embargos de declaração · sustentação oral · não se admite
+>
+> ⚠️ Conferir a redação vigente, pois o texto carregado é o original de 2016.
+>
 
 **Art. 118 · RI TCDF**
 
@@ -2014,7 +3587,22 @@ V - agravo.
 § 4º Poderá a parte indicar o procurador em cujo nome serão feitas as notificações, observado o § 1º do art. 165 deste Regimento.
 
 
-> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024:** Nos processos no âmbito do TCDF, as partes podem praticar os atos processuais diretamente ou por intermédio de procurador regularmente constituído, ainda que este não seja advogado. **Gabarito:** Certo. **Justificativa:** As partes praticam os atos processuais diretamente ou por procurador regularmente constituído, ainda que não seja advogado.
+> **Como já foi cobrado — CEBRASPE, Procurador do MP de Contas / 2024**
+>
+> Nos processos no âmbito do TCDF, as partes podem praticar os atos processuais diretamente ou por intermédio de procurador regularmente constituído, ainda que este não seja advogado.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 118** · RI TCDF
+>
+> 📌 As partes praticam os atos processuais diretamente ou por ==procurador regularmente constituído==, ainda que ==não seja advogado==.
+>
+> 🔑 procurador regularmente constituído · não seja advogado · diretamente
+>
+> 🪤 A banca exigiria que o procurador fosse advogado inscrito na OAB.
+>
 
 > **Pegadinha provável:** A banca exigiria que o procurador fosse advogado inscrito na OAB.
 
@@ -2029,17 +3617,22 @@ V - agravo.
 § 3º Rejeitada a preliminar ou prejudicial, proceder-se-á à discussão e votação do mérito, delas participando, inclusive, os Conselheiros vencidos nas preliminares e prejudiciais.
 
 
-> **Como já foi cobrado — Elaboração própria / 2026:** O Conselheiro do TCDF vencido em questão preliminar fica impedido de proferir voto ou participar da discussão e votação do mérito do processo principal correspondente. **Gabarito:** Errado. **Justificativa:** O Conselheiro vencido na preliminar vota no mérito, e não fica impedido de participar da discussão e votação.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> O Conselheiro do TCDF vencido em questão preliminar fica impedido de proferir voto ou participar da discussão e votação do mérito do processo principal correspondente.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 102** ▸ **§ 3º** · RI TCDF
+>
+> 📌 O Conselheiro vencido na preliminar ==vota no mérito==, e não fica ~~impedido~~ de participar da discussão e votação.
+>
+> 🔑 vencido em questão preliminar · mérito · proferir voto
+>
 
 **Palavras-chave:** embargos de declaração · medida cautelar urgente · nova publicação · empate · voto de desempate · presidente · modificar seu voto · proclamado
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE, Procurador do MP de Contas | 2024 (9) — total 9 |
-| Elaboração própria | 2026 (3) — total 3 |
-| CEBRASPE, Auditor de Controle Externo | 2021 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -2110,9 +3703,43 @@ Os embargos de declaração cabem por obscuridade, omissão ou contradição, no
 § 7º A nova decisão limitar-se-á à declaração pleiteada pelo embargante.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O prazo regimental ordinário para a interposição de recurso de Embargos de Declaração contra acórdão ou decisão colegiada proferida pelas Câmaras ou pelo Plenário do TCDF é de dez dias, contados da publicação oficial da decisão de controle externo. **Gabarito:** Certo. **Justificativa:** Os embargos de declaração são opostos em dez dias, contados na forma regimental.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O prazo regimental ordinário para a interposição de recurso de Embargos de Declaração contra acórdão ou decisão colegiada proferida pelas Câmaras ou pelo Plenário do TCDF é de dez dias, contados da publicação oficial da decisão de controle externo.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 287** ▸ **§ 1º** · RI TCDF
+>
+> 📌 Os embargos de declaração são opostos em ==dez dias==, contados na forma regimental.
+>
+> 🔑 embargos de declaração · dez dias · acórdão
+>
+> 🪤 A banca trocaria "dez dias" por cinco dias (prazo do processo civil).
+>
+> 💡 Embargos no Tribunal: dez dias.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** A oposição de embargos de declaração pelas partes interrompe ou suspende os prazos para cumprimento da decisão embargada e para interposição de outros recursos, de forma absoluta, inclusive nas hipóteses em que o relator do processo os repute como manifestamente protelatórios. **Gabarito:** Errado. **Justificativa:** Os embargos de declaração suspendem os prazos, salvo os meramente protelatórios, recebidos como petição; o efeito não é absoluto.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> A oposição de embargos de declaração pelas partes interrompe ou suspende os prazos para cumprimento da decisão embargada e para interposição de outros recursos, de forma absoluta, inclusive nas hipóteses em que o relator do processo os repute como manifestamente protelatórios.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 287** ▸ **§ 3º** e **§ 5º** · RI TCDF
+>
+> 📌 Os ==embargos de declaração== suspendem os prazos, ==salvo== os meramente protelatórios, recebidos como petição; o efeito não é ~~absoluto~~.
+>
+> 🔑 embargos de declaração · suspende · protelatórios · forma absoluta
+>
+> ⚠️ Redação de 2016, sem emendas posteriores: conferir a redação vigente.
+>
+> 💡 Embargo protelatório não suspende.
+>
 
 > **Pegadinha provável:** A banca trocaria "dez dias" por cinco dias (prazo do processo civil).
 
@@ -2131,9 +3758,45 @@ Os embargos de declaração cabem por obscuridade, omissão ou contradição, no
 § 5º Interposto ==agravo== contra despacho proferido em processo relatado por Auditor convocado, este permanece vinculado ao respectivo processo para apreciação do ==agravo==.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Cabe agravo, a ser interposto por escrito no prazo de cinco dias, contra decisões monocráticas do Presidente do Tribunal ou de Conselheiro Relator que se configurem desfavoráveis à parte, bem como contra a decretação de medidas cautelares urgentes adotadas de forma singular. **Gabarito:** Certo. **Justificativa:** Cabe agravo em cinco dias contra decisão monocrática do Presidente ou do relator desfavorável à parte e contra a medida cautelar adotada singularmente.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Cabe agravo, a ser interposto por escrito no prazo de cinco dias, contra decisões monocráticas do Presidente do Tribunal ou de Conselheiro Relator que se configurem desfavoráveis à parte, bem como contra a decretação de medidas cautelares urgentes adotadas de forma singular.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 290** ▸ **caput** · RI TCDF
+>
+> 📌 Cabe ==agravo== em ==cinco dias== contra decisão monocrática do Presidente ou do relator desfavorável à parte e contra a medida cautelar adotada singularmente.
+>
+> 🔑 agravo · cinco dias · decisões monocráticas · medidas cautelares
+>
+> ⚠️ Redação de 2016, sem emendas posteriores: conferir a redação vigente.
+>
+> 🪤 A banca trocaria o prazo de cinco dias ou excluiria a cautelar adotada singularmente.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Uma vez interposto o recurso de agravo, abre-se à autoridade prolatora do despacho singular agravado o juízo de retratação, dispondo do prazo de cinco dias para reconsiderar o ato; persistindo a decisão, a autoridade deverá submetê-la obrigatoriamente a Plenário para julgamento colegiado até a terceira sessão ordinária seguinte. **Gabarito:** Certo. **Justificativa:** Interposto o agravo, o prolator pode reconsiderar ou, em cinco dias, levar o feito ao Plenário até a terceira sessão seguinte.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Uma vez interposto o recurso de agravo, abre-se à autoridade prolatora do despacho singular agravado o juízo de retratação, dispondo do prazo de cinco dias para reconsiderar o ato; persistindo a decisão, a autoridade deverá submetê-la obrigatoriamente a Plenário para julgamento colegiado até a terceira sessão ordinária seguinte.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 290** ▸ **§ 1º** · RI TCDF
+>
+> 📌 Interposto o ==agravo==, o prolator pode ==reconsiderar== ou, em cinco dias, levar o feito ao Plenário até a terceira sessão seguinte.
+>
+> 🔑 agravo · juízo de retratação · cinco dias · terceira sessão
+>
+> ⚠️ Redação de 2016, sem emendas posteriores: conferir a redação vigente.
+>
+> 🪤 A banca trocaria o prazo de cinco dias ou o número da sessão.
+>
+> 💡 Retrata em cinco dias ou leva ao Plenário.
+>
 
 > **Pegadinha provável:** A banca trocaria o prazo de cinco dias ou excluiria a cautelar adotada singularmente.
 
@@ -2148,7 +3811,22 @@ II - falsidade ou ineficácia de documentos em que se tenha fundamentado o acór
 III - superveniência de documento novo com eficácia sobre a prova produzida.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O recurso de revisão (ou pedido de revisão) interposto contra decisão definitiva do TCDF em processo de prestação ou tomada de contas possui efeito suspensivo automático, obstaculizando de imediato a execução do acórdão sancionatório e a respectiva inscrição do gestor nos cadastros de inadimplentes da administração pública. **Gabarito:** Errado. **Justificativa:** O pedido de revisão corre sem efeito suspensivo; o item lhe atribui efeito suspensivo automático.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O recurso de revisão (ou pedido de revisão) interposto contra decisão definitiva do TCDF em processo de prestação ou tomada de contas possui efeito suspensivo automático, obstaculizando de imediato a execução do acórdão sancionatório e a respectiva inscrição do gestor nos cadastros de inadimplentes da administração pública.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 288** · RI TCDF
+>
+> 📌 O pedido de revisão corre ==sem efeito suspensivo==; o item lhe atribui ~~efeito suspensivo automático~~.
+>
+> 🔑 recurso de revisão · efeito suspensivo · execução do acórdão
+>
+> 💡 Revisão não suspende o acórdão.
+>
 
 **Art. 116 · RI TCDF**
 
@@ -2171,7 +3849,20 @@ II - que determinem medida cautelar urgente, justificadoras de sua adoção sem 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Os processos de controle externo constantes de pauta regularmente publicada que não tiverem seus julgamentos realizados na sessão originalmente designada deverão, obrigatoriamente, ser objeto de nova e completa publicação de pauta no Diário Oficial do DF, sob pena de nulidade insanável da deliberação realizada na sessão seguinte. **Gabarito:** Errado. **Justificativa:** Processo não julgado permanece em pauta sem nova publicação; o item cria publicação obrigatória e nulidade insanável.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Os processos de controle externo constantes de pauta regularmente publicada que não tiverem seus julgamentos realizados na sessão originalmente designada deverão, obrigatoriamente, ser objeto de nova e completa publicação de pauta no Diário Oficial do DF, sob pena de nulidade insanável da deliberação realizada na sessão seguinte.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 116** ▸ **§ 7º** · RI TCDF
+>
+> 📌 Processo não julgado ==permanece em pauta== sem nova publicação; o item cria ~~publicação obrigatória~~ e ~~nulidade insanável~~.
+>
+> 🔑 pauta regularmente publicada · nova e completa publicação · nulidade insanável
+>
 
 **Art. 277 · RI TCDF**
 
@@ -2188,7 +3879,22 @@ II - que determinem medida cautelar urgente, justificadoras de sua adoção sem 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** A concessão de tutela de urgência (medida cautelar) pelo Conselheiro Relator para a imediata suspensão de certame licitatório eivado de indícios de prejuízo ao erário exige, sob pena de nulidade processual absoluta, a oitiva prévia do Ministério Público de Contas e manifestação em até vinte e quatro horas da Procuradoria-Geral do Distrito Federal. **Gabarito:** Errado. **Justificativa:** A cautelar pode ser adotada com ou sem prévia oitiva; o item exige oitiva prévia do Ministério Público, sob pena de nulidade.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> A concessão de tutela de urgência (medida cautelar) pelo Conselheiro Relator para a imediata suspensão de certame licitatório eivado de indícios de prejuízo ao erário exige, sob pena de nulidade processual absoluta, a oitiva prévia do Ministério Público de Contas e manifestação em até vinte e quatro horas da Procuradoria-Geral do Distrito Federal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 277** · RI TCDF
+>
+> 📌 A cautelar pode ser adotada ==com ou sem prévia oitiva==; o item exige ~~oitiva prévia~~ do Ministério Público, ~~sob pena de nulidade~~.
+>
+> 🔑 medida cautelar · oitiva prévia · nulidade processual absoluta
+>
+> ⚠️ Texto carregado de 2016. Conferir a redação vigente.
+>
 
 **Art. 285 · RI TCDF**
 
@@ -2197,15 +3903,26 @@ II - que determinem medida cautelar urgente, justificadoras de sua adoção sem 
 Parágrafo único. Não se conhecerá de recurso de reconsideração quando intempestivo, salvo em razão de superveniência de fatos novos, caso em que não terá ==efeito suspensivo==.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** QUESTÃO 173 🟥🟨 INÉDITA 🟨🟥 Com fulcro no Regimento Interno do TCDF (Resolução nº 296/2016), julgue o item subsequente. A intempestividade do recurso de reconsideração em face de decisões definitivas em processo de tomada ou prestação de contas constitui vício absoluto que impede o seu conhecimento pelo Tribunal de Contas, ainda que o recorrente apresente fatos novos supervenientes na sua peça. **Gabarito:** Errado. **Justificativa:** O recurso de reconsideração intempestivo não é conhecido, salvo com fatos novos supervenientes, e não ainda que haja fatos novos; nesse caso, sem efeito suspensivo.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> QUESTÃO 173 🟥🟨 INÉDITA 🟨🟥 Com fulcro no Regimento Interno do TCDF (Resolução nº 296/2016), julgue o item subsequente. A intempestividade do recurso de reconsideração em face de decisões definitivas em processo de tomada ou prestação de contas constitui vício absoluto que impede o seu conhecimento pelo Tribunal de Contas, ainda que o recorrente apresente fatos novos supervenientes na sua peça.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 285** ▸ **parágrafo único** · RI TCDF
+>
+> 📌 O recurso de ==reconsideração intempestivo== não é conhecido, ==salvo== com fatos novos supervenientes, e não ~~ainda que~~ haja fatos novos; nesse caso, sem efeito suspensivo.
+>
+> 🔑 reconsideração · intempestividade · fatos novos supervenientes · vício absoluto
+>
+> ⚠️ Redação de 2016, sem emendas posteriores: conferir a redação vigente.
+>
+> 💡 Fora do prazo, só com fato novo.
+>
 
 **Palavras-chave:** embargos de declaração · agravo · cinco dias · recurso de revisão · efeito suspensivo · execução do acórdão · pauta regularmente publicada · nova e completa publicação
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (8) — total 8 |
 
 **O que a banca cobra**
 
@@ -2273,7 +3990,22 @@ II - depois da posse, contra o que lhe deu causa;
 III - se a ambos imputável, contra o que tiver menos tempo de exercício no Tribunal.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O impedimento para que Conselheiro do TCDF atue em processo no qual seu cônjuge, companheiro ou parente consanguíneo ou afim esteja postulando como advogado estende-se apenas até o segundo grau, em exata simetria com a barreira de parentesco imposta pelo regimento para o assento simultâneo de membros no Plenário. **Gabarito:** Errado. **Justificativa:** Quando o parente atua como advogado, o impedimento do Conselheiro vai até o terceiro grau, e não ao segundo grau (limite só para parentes no cargo de Conselheiro).
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O impedimento para que Conselheiro do TCDF atue em processo no qual seu cônjuge, companheiro ou parente consanguíneo ou afim esteja postulando como advogado estende-se apenas até o segundo grau, em exata simetria com a barreira de parentesco imposta pelo regimento para o assento simultâneo de membros no Plenário.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 152** ▸ **III, Art. 28** · RI TCDF
+>
+> 📌 Quando o parente atua como advogado, o impedimento do Conselheiro vai até o terceiro grau, e não ao segundo grau (limite só para parentes no cargo de Conselheiro).
+>
+> 🔑 impedimento · advogado · segundo grau · terceiro grau
+>
+> ⚠️ Redação de 2016, sem emendas posteriores: conferir a redação vigente.
+>
 
 **Art. 152 · RI TCDF**
 
@@ -2306,7 +4038,22 @@ X - cuja matéria examinada seja objeto de Representação de sua autoria.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O impedimento para que Conselheiro do TCDF atue em processo no qual seu cônjuge, companheiro ou parente consanguíneo ou afim esteja postulando como advogado estende-se apenas até o segundo grau, em exata simetria com a barreira de parentesco imposta pelo regimento para o assento simultâneo de membros no Plenário. **Gabarito:** Errado. **Justificativa:** Quando o parente atua como advogado, o impedimento do Conselheiro vai até o terceiro grau, e não ao segundo grau (limite só para parentes no cargo de Conselheiro).
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O impedimento para que Conselheiro do TCDF atue em processo no qual seu cônjuge, companheiro ou parente consanguíneo ou afim esteja postulando como advogado estende-se apenas até o segundo grau, em exata simetria com a barreira de parentesco imposta pelo regimento para o assento simultâneo de membros no Plenário.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 152** ▸ **III, Art. 28** · RI TCDF
+>
+> 📌 Quando o parente atua como advogado, o impedimento do Conselheiro vai até o terceiro grau, e não ao segundo grau (limite só para parentes no cargo de Conselheiro).
+>
+> 🔑 impedimento · advogado · segundo grau · terceiro grau
+>
+> ⚠️ Redação de 2016, sem emendas posteriores: conferir a redação vigente.
+>
 
 **Art. 153 · RI TCDF**
 
@@ -2331,15 +4078,24 @@ II - a parte que a alega houver praticado ato que signifique manifesta aceitaç�
 § 3º A ==exceção de suspeição== deverá ser oferecida na primeira oportunidade em que couber à parte manifestar-se nos autos ou no prazo de ==quinze dias==, contado da data em que tomar ciência do fato que ocasionou a suspeição.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** A exceção de suspeição de membro da comissão processante ou de Conselheiro relatante deve ser oferecida pela parte no prazo improrrogável de cinco dias úteis, contados da data de publicação da portaria de instauração do feito. **Gabarito:** Errado. **Justificativa:** A exceção de suspeição é oferecida na primeira oportunidade ou em quinze dias da ciência do fato, e não em cinco dias úteis da portaria.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> A exceção de suspeição de membro da comissão processante ou de Conselheiro relatante deve ser oferecida pela parte no prazo improrrogável de cinco dias úteis, contados da data de publicação da portaria de instauração do feito.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 153** ▸ **§ 3º** · RI TCDF
+>
+> 📌 A exceção de suspeição é oferecida na primeira oportunidade ou em quinze dias da ciência do fato, e não em cinco dias úteis da portaria.
+>
+> 🔑 exceção de suspeição · cinco dias úteis · portaria de instauração · quinze dias
+>
+> ⚠️ Redação de 2016, sem emendas posteriores: conferir a redação vigente.
+>
 
 **Palavras-chave:** impedimento · advogado · segundo grau · terceiro grau · exceção de suspeição · cinco dias úteis · portaria de instauração · quinze dias
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (2) — total 2 |
 
 **O que a banca cobra**
 
@@ -2406,9 +4162,43 @@ II - representações de unidade técnica do Tribunal, informando o descumprimen
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** A prorrogação do prazo para a interposição de recursos pode ser concedida por despacho monocrático do Conselheiro Relator por até duas vezes consecutivas, exigindo-se que um eventual terceiro pedido de prorrogação seja submetido e apreciado pelo Plenário do Tribunal. **Gabarito:** Errado. **Justificativa:** A prorrogação do prazo recursal por despacho singular vale uma única vez, e não duas vezes consecutivas; o segundo pedido vai ao Plenário.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> A prorrogação do prazo para a interposição de recursos pode ser concedida por despacho monocrático do Conselheiro Relator por até duas vezes consecutivas, exigindo-se que um eventual terceiro pedido de prorrogação seja submetido e apreciado pelo Plenário do Tribunal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 172** ▸ **§ 5º** · RI TCDF
+>
+> 📌 A prorrogação do prazo recursal por despacho singular vale uma única vez, e não duas vezes consecutivas; o segundo pedido vai ao Plenário.
+>
+> 🔑 prazo para a interposição de recursos · despacho monocrático · duas vezes · Plenário
+>
+> ⚠️ Redação de 2016, sem emendas posteriores: conferir a redação vigente.
+>
+> 💡 Uma no singular; a segunda, no Plenário.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Os pedidos de prorrogação de prazo formulados por autarquias, fundações e órgãos do Complexo Administrativo do Distrito Federal podem ser legitimamente subscritos por quaisquer servidores ocupantes de cargos em comissão de assessoria jurídica ou chefia administrativa do órgão interessado. **Gabarito:** Errado. **Justificativa:** Os pedidos de prorrogação de órgãos do Complexo Administrativo são subscritos pelos dirigentes máximos ou seus substitutos legais, e não por quaisquer servidores comissionados.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Os pedidos de prorrogação de prazo formulados por autarquias, fundações e órgãos do Complexo Administrativo do Distrito Federal podem ser legitimamente subscritos por quaisquer servidores ocupantes de cargos em comissão de assessoria jurídica ou chefia administrativa do órgão interessado.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 172** ▸ **§ 2º** · RI TCDF
+>
+> 📌 Os pedidos de prorrogação de órgãos do Complexo Administrativo são subscritos pelos ==dirigentes máximos== ou seus substitutos legais, e não por ~~quaisquer servidores~~ comissionados.
+>
+> 🔑 pedidos de prorrogação · Complexo Administrativo · quaisquer servidores · dirigentes máximos
+>
+> ⚠️ Redação de 2016, sem emendas posteriores: conferir a redação vigente.
+>
+> 💡 Prorrogação: assina o dirigente máximo.
+>
 
 **Art. 174 · RI TCDF**
 
@@ -2419,15 +4209,24 @@ II - representações de unidade técnica do Tribunal, informando o descumprimen
 § 2º Decorrido o prazo fixado para a prática do ato, extingue-se, independentemente de declaração, o direito do jurisdicionado de praticá-lo ou alterá-lo, se já praticado, salvo comprovado justo motivo.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Na hipótese de o ato que ordenar diligência de saneamento processual ser omisso a respeito do limite temporal para o seu cumprimento, o responsável terá o prazo geral de quinze dias para prestar as informações. **Gabarito:** Errado. **Justificativa:** Se o ato da diligência for omisso, o prazo é de trinta dias, e não quinze dias, salvo disposição especial.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Na hipótese de o ato que ordenar diligência de saneamento processual ser omisso a respeito do limite temporal para o seu cumprimento, o responsável terá o prazo geral de quinze dias para prestar as informações.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 174** ▸ **§ 1º** · RI TCDF
+>
+> 📌 Se o ato da diligência for omisso, o prazo é de trinta dias, e não quinze dias, salvo disposição especial.
+>
+> 🔑 diligência · omisso · quinze dias · trinta dias
+>
+> ⚠️ Redação de 2016, sem emendas posteriores: conferir a redação vigente.
+>
 
 **Palavras-chave:** diligência · omisso · quinze dias · trinta dias · pedidos de prorrogação · complexo administrativo · quaisquer servidores · dirigentes máximos
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (4) — total 4 |
 
 **O que a banca cobra**
 

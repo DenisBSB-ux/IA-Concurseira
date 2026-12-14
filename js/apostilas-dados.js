@@ -44,7 +44,7 @@ const APOSTILAS = [
   "m": "Direito Empresarial",
   "t": "Direito Empresarial — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 435,
+  "kb": 505,
   "url": "apostilas/direito-empresarial/Direito_Empresarial_apostila.pdf",
   "local": true
  },
@@ -52,7 +52,7 @@ const APOSTILAS = [
   "m": "Direito Penal",
   "t": "Direito Penal — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 222,
+  "kb": 252,
   "url": "apostilas/direito-penal/Direito_Penal_apostila.pdf",
   "local": true
  },
@@ -60,7 +60,7 @@ const APOSTILAS = [
   "m": "Contabilidade Pública",
   "t": "Contabilidade Pública — apostila por itens do edital (SEEC-DF)",
   "id": "",
-  "kb": 352,
+  "kb": 391,
   "url": "apostilas/contabilidade-publica/Contabilidade_Publica_apostila.pdf",
   "local": true
  },
@@ -68,7 +68,7 @@ const APOSTILAS = [
   "m": "D.Tributário",
   "t": "Direito Tributário — apostila completa (04/09 + itens complementares)",
   "id": "",
-  "kb": 1148,
+  "kb": 1270,
   "url": "apostilas/d-tributario/Direito_Tributario_apostila.pdf",
   "local": true
  },
@@ -76,7 +76,7 @@ const APOSTILAS = [
   "m": "D.Tributário",
   "t": "Legislação Tributária do DF — apostila por itens do edital",
   "id": "",
-  "kb": 603,
+  "kb": 713,
   "url": "apostilas/legislacao-tributaria/Legislacao_Tributaria_apostila.pdf",
   "local": true
  },
@@ -84,7 +84,7 @@ const APOSTILAS = [
   "m": "Direito Civil",
   "t": "Direito Civil — apostila completa (todos os itens do edital + anexo)",
   "id": "",
-  "kb": 4591,
+  "kb": 4807,
   "url": "apostilas/direito-civil/Direito_Civil_apostila.pdf",
   "local": true
  },
@@ -92,7 +92,7 @@ const APOSTILAS = [
   "m": "Previdenciário",
   "t": "Previdenciário — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 2781,
+  "kb": 2823,
   "url": "apostilas/previdenciario/Previdenciario_apostila.pdf",
   "local": true
  },
@@ -100,7 +100,7 @@ const APOSTILAS = [
   "m": "LODF",
   "t": "Lei Orgânica do Distrito Federal — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 1823,
+  "kb": 1837,
   "url": "apostilas/lodf/LODF_apostila.pdf",
   "local": true
  },
@@ -108,7 +108,7 @@ const APOSTILAS = [
   "m": "RJU LC840",
   "t": "RJU LC 840/2011 — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 1637,
+  "kb": 1672,
   "url": "apostilas/rju-lc840/RJU_LC840_apostila.pdf",
   "local": true
  },
@@ -116,7 +116,7 @@ const APOSTILAS = [
   "m": "Lei Orgânica do TCDF",
   "t": "Lei Orgânica do TCDF — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 1336,
+  "kb": 1352,
   "url": "apostilas/lei-organica-tcdf/Lei_Organica_TCDF_apostila.pdf",
   "local": true
  },
@@ -124,7 +124,7 @@ const APOSTILAS = [
   "m": "Reg. Interno",
   "t": "Regimento Interno do TCDF — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 941,
+  "kb": 975,
   "url": "apostilas/regimento-interno-tcdf/Regimento_Interno_TCDF_apostila.pdf",
   "local": true
  },
@@ -132,7 +132,7 @@ const APOSTILAS = [
   "m": "Lei 14.133 220",
   "t": "Lei 14.133/2021 (Licitações e Contratos) — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 2756,
+  "kb": 2847,
   "url": "apostilas/lei-14-133/Lei_14133_apostila.pdf",
   "local": true
  },
@@ -140,7 +140,7 @@ const APOSTILAS = [
   "m": "PDPM Mulheres",
   "t": "PDPM Mulheres (Lei Maria da Penha e PDPM-II DF) — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 2065,
+  "kb": 2092,
   "url": "apostilas/pdpm-mulheres/PDPM_Mulheres_apostila.pdf",
   "local": true
  },
@@ -148,7 +148,7 @@ const APOSTILAS = [
   "m": "Conhec. DF",
   "t": "Conhecimentos do Distrito Federal — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 1141,
+  "kb": 1144,
   "url": "apostilas/conhec-df/Conhecimentos_DF_apostila.pdf",
   "local": true
  },
@@ -156,7 +156,7 @@ const APOSTILAS = [
   "m": "Direito Financeiro",
   "t": "Direito Financeiro — apostila por itens do edital + anexo",
   "id": "",
-  "kb": 3097,
+  "kb": 3264,
   "url": "apostilas/direito-financeiro/Direito_Financeiro_apostila.pdf",
   "local": true
  },

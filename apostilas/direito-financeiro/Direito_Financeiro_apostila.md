@@ -100,9 +100,81 @@ IX - condições e limites para concessão, ampliação ou prorrogação de ince
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2009:** O direito financeiro cuida - A) da despesa feita pela administração pública, sendo que a receita arrecadada fica a cargo do direito tributário. - B) da receita, da despesa e do orçamento público e privado. - C) de regulamentar a instituição de tributos. - D) do orçamento, do crédito, da receita e da despesa no âmbito da administração pública. - E) tão-somente da receita e da despesa públicas. **Gabarito:** D. **Justificativa:** O direito financeiro cuida do orçamento, crédito, receita e despesa públicos, e não só despesa ou receita.
+> **Como já foi cobrado — CEBRASPE / 2009**
+>
+> O direito financeiro cuida
+>
+> - A) da despesa feita pela administração pública, sendo que a receita arrecadada fica a cargo do direito tributário.
+>
+> - B) da receita, da despesa e do orçamento público e privado.
+>
+> - C) de regulamentar a instituição de tributos.
+>
+> - D) do orçamento, do crédito, da receita e da despesa no âmbito da administração pública.
+>
+> - E) tão-somente da receita e da despesa públicas.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 163** · CF/88
+>
+> 📌 O direito financeiro cuida do ==orçamento==, crédito, receita e despesa públicos, e não ~~só~~ despesa ou receita.
+>
+> 🔑 direito financeiro · orçamento · crédito · receita · despesa
+>
+> 🪤 Mencionar orçamento privado ou apenas receita e despesa restringe o objeto.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; receita também é objeto do direito financeiro.
+>
+> - Letra B: Errada; o orçamento é só público.
+>
+> - Letra C: Errada; instituição de tributos é direito tributário.
+>
+> - Letra E: Errada; inclui orçamento e crédito.
+>
 
-> **Como já foi cobrado — AVANÇASP / 2026:** No que concerne ao conceito e objeto do Direito Financeiro, bem como à disciplina jurídica da atividade financeira do Estado, assinale a alternativa correta: - A) A atividade financeira do Estado é o conjunto de ações voltadas à obtenção de recursos para o sustento da máquina pública e execução de necessidades coletivas, tendo como marcos normativos fundamentais a Lei Federal n.º 4.320/64, a Lei Complementar nº 101/2000 e os artigos 163 a 169 da Constituição Federal. - B) As empresas públicas e sociedades de economia mista que exploram atividade econômica em sentido estrito submetem-se, em regra, ao princípio da racionalização das receitas e despesas próprio da atividade financeira estatal. - C) O Direito Financeiro possui objeto restrito à arrecadação de receitas tributárias, de modo que a gestão do endividamento público e a fiscalização de gastos são matérias de competência do Direito  **Gabarito:** A. **Justificativa:** A atividade financeira do Estado obtém recursos e os aplica nas necessidades coletivas, com base na Lei 4.320/64, na LRF e na CF, e não só tributos.
+> **Como já foi cobrado — AVANÇASP / 2026**
+>
+> No que concerne ao conceito e objeto do Direito Financeiro, bem como à disciplina jurídica da atividade financeira do Estado, assinale a alternativa correta:
+>
+> - A) A atividade financeira do Estado é o conjunto de ações voltadas à obtenção de recursos para o sustento da máquina pública e execução de necessidades coletivas, tendo como marcos normativos fundamentais a Lei Federal n.º 4.320/64, a Lei Complementar nº 101/2000 e os artigos 163 a 169 da Constituição Federal.
+>
+> - B) As empresas públicas e sociedades de economia mista que exploram atividade econômica em sentido estrito submetem-se, em regra, ao princípio da racionalização das receitas e despesas próprio da atividade financeira estatal.
+>
+> - C) O Direito Financeiro possui objeto restrito à arrecadação de receitas tributárias, de modo que a gestão do endividamento público e a fiscalização de gastos são matérias de competência do Direito Administrativo.
+>
+> - D) De acordo com a sistemática constitucional, o controle externo exercido pelo Tribunal de Contas não alcança as entidades da administração indireta que possuam personalidade jurídica de direito privado, em observância à autonomia de gestão dessas entidades.
+>
+> - E) O Direito Financeiro tem por objeto o Orçamento Público (LOA), não abrangendo em seu escopo as receitas extraorçamentárias, como as Operações de Crédito por Antecipação de Receita Orçamentária (ARO).
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 163** · CF/88
+>
+> 📌 A ==atividade financeira== do Estado obtém recursos e os aplica nas necessidades coletivas, com base na Lei 4.320/64, na LRF e na CF, e não ~~só tributos~~.
+>
+> 🔑 atividade financeira · Lei Federal n.º 4.320/64 · Lei Complementar nº 101/2000
+>
+> 🪤 Dizer que o Direito Financeiro cuida só de tributos ou só do orçamento restringe o objeto indevidamente.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; estatais em atividade econômica seguem o regime das empresas privadas.
+>
+> - Letra C: Errada; o objeto abrange receita, despesa, crédito e fiscalização, não só tributos.
+>
+> - Letra D: Errada; o controle externo alcança entes da administração indireta que gerem dinheiro público.
+>
+> - Letra E: Errada; o objeto abrange receitas extraorçamentárias, como a ARO.
+>
+> 💡 Tripé: 4.320/64, LRF e CF.
+>
 
 > **Pegadinha provável:** Mencionar orçamento privado ou apenas receita e despesa restringe o objeto.
 
@@ -151,9 +223,37 @@ XVI - organização, garantias, direitos e deveres das polícias civis.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Com relação a aspectos constitucionais, legais, doutrinários e jurisprudenciais do direito financeiro, julgue o item subsequente. O direito financeiro compreende a despesa, a dívida e o orçamento públicos, mas não a receita pública, que é objeto do direito tributário. **Gabarito:** Errado. **Justificativa:** O direito financeiro compreende receita, despesa, orçamento e dívida públicos; a receita não é excluída, e o direito tributário trata só da receita tributária.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Com relação a aspectos constitucionais, legais, doutrinários e jurisprudenciais do direito financeiro, julgue o item subsequente. O direito financeiro compreende a despesa, a dívida e o orçamento públicos, mas não a receita pública, que é objeto do direito tributário.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 24** · CF/88
+>
+> 📌 O direito financeiro compreende ==receita==, despesa, orçamento e dívida públicos; a receita ~~não é~~ excluída, e o direito tributário trata só da receita tributária.
+>
+> 🔑 direito financeiro · receita pública · despesa · direito tributário
+>
+> ⚠️ O direito tributário cuida só da receita tributária, uma espécie da receita pública.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2017:** Com referência ao direito financeiro, julgue o item seguinte. Além de disciplinar o Sistema Financeiro Nacional, o direito financeiro regulamenta a atividade financeira do Estado no que diz respeito a orçamento público, receita pública, despesa pública, crédito público, responsabilidade fiscal e controle da execução orçamentária. **Gabarito:** Errado. **Justificativa:** O direito financeiro regula a atividade financeira do Estado, e não o Sistema Financeiro Nacional, que é matéria de outro ramo.
+> **Como já foi cobrado — CEBRASPE / 2017**
+>
+> Com referência ao direito financeiro, julgue o item seguinte. Além de disciplinar o Sistema Financeiro Nacional, o direito financeiro regulamenta a atividade financeira do Estado no que diz respeito a orçamento público, receita pública, despesa pública, crédito público, responsabilidade fiscal e controle da execução orçamentária.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 24** · CF/88
+>
+> 📌 O direito financeiro regula a ==atividade financeira== do Estado, e não o ~~Sistema Financeiro Nacional~~, que é matéria de outro ramo.
+>
+> 🔑 Sistema Financeiro Nacional · direito financeiro · crédito público · responsabilidade fiscal
+>
 
 **Art. 165 · CF**
 
@@ -182,9 +282,79 @@ II - o ==orçamento== de investimento das empresas em que a União, direta ou in
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2014:** Assinale a opção correta, com base nos aspectos relacionados à administração do orçamento público. - A) O plano orçamentário consiste no segmento do plano plurianual a ser executado no exercício financeiro seguinte. - B) A definição de macrodiretrizes para o orçamento é uma atribuição restrita aos órgãos da Presidência da República e ao Ministério do Planejamento. - C) Depois de enviada ao Congresso Nacional, a proposta orçamentária recebe os acréscimos do programa de trabalho correspondente ao Poder Legislativo. - D) O direito financeiro tem por objeto a disciplina jurídica da atividade financeira do Estado e abrange receitas, despesas e créditos públicos. - E) A relação das naturezas de despesas deve sempre ter como último nível de detalhamento o elemento de despesa. **Gabarito:** D. **Justificativa:** O direito financeiro tem por objeto a atividade financeira do Estado, abrangendo receitas, despesas e créditos públicos, e não só o orçamento.
+> **Como já foi cobrado — CEBRASPE / 2014**
+>
+> Assinale a opção correta, com base nos aspectos relacionados à administração do orçamento público.
+>
+> - A) O plano orçamentário consiste no segmento do plano plurianual a ser executado no exercício financeiro seguinte.
+>
+> - B) A definição de macrodiretrizes para o orçamento é uma atribuição restrita aos órgãos da Presidência da República e ao Ministério do Planejamento.
+>
+> - C) Depois de enviada ao Congresso Nacional, a proposta orçamentária recebe os acréscimos do programa de trabalho correspondente ao Poder Legislativo.
+>
+> - D) O direito financeiro tem por objeto a disciplina jurídica da atividade financeira do Estado e abrange receitas, despesas e créditos públicos.
+>
+> - E) A relação das naturezas de despesas deve sempre ter como último nível de detalhamento o elemento de despesa.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** · CF/88
+>
+> 📌 O direito financeiro tem por objeto a ==atividade financeira== do Estado, abrangendo receitas, despesas e créditos públicos, e não ~~só o orçamento~~.
+>
+> 🔑 direito financeiro · atividade financeira do Estado · receitas, despesas e créditos públicos · orçamento público
+>
+> 🪤 Plano orçamentário e naturezas de despesa trazem detalhes técnicos que confundem.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; descreve o PPA de forma incorreta, pois o plano orçamentário detalha a LOA.
+>
+> - Letra B: Errada; macrodiretrizes não são restritas à Presidência.
+>
+> - Letra C: Errada; o Legislativo envia sua proposta antes da consolidação.
+>
+> - Letra E: Errada; o detalhamento pode ir além do elemento, como o item.
+>
 
-> **Como já foi cobrado — IBADE / 2022:** Considere o texto abaixo: “Enquanto o Direito Y tem por objeto os planos do nascimento, existência e extinção dos tributos, o Direito Z, ao dispor sobre o orçamento público, regula a destinação das receitas tributárias para o provimento dos cofres públicos por meio da lei orçamentária”. Assim, é correto dizer que os Direitos Y e Z correspondem, respectivamente, aos Direitos: - A) Constitucional e Trabalhista. - B) Constitucional e Penal. - C) Processual e Financeiro. - D) Tributário e Financeiro. - E) Tributário e Penal. **Gabarito:** D. **Justificativa:** O Direito Tributário trata da instituição de tributos, e o Direito Financeiro cuida do orçamento público e da destinação das receitas.
+> **Como já foi cobrado — IBADE / 2022**
+>
+> Considere o texto abaixo: “Enquanto o Direito Y tem por objeto os planos do nascimento, existência e extinção dos tributos, o Direito Z, ao dispor sobre o orçamento público, regula a destinação das receitas tributárias para o provimento dos cofres públicos por meio da lei orçamentária”. Assim, é correto dizer que os Direitos Y e Z correspondem, respectivamente, aos Direitos:
+>
+> - A) Constitucional e Trabalhista.
+>
+> - B) Constitucional e Penal.
+>
+> - C) Processual e Financeiro.
+>
+> - D) Tributário e Financeiro.
+>
+> - E) Tributário e Penal.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** · CF/88
+>
+> 📌 O Direito ==Tributário== trata da instituição de tributos, e o Direito ==Financeiro== cuida do orçamento público e da destinação das receitas.
+>
+> 🔑 Direito Tributário · Direito Financeiro · orçamento público · receitas tributárias
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; Trabalhista não trata de orçamento.
+>
+> - Letra B: Errada; Penal não trata de tributos.
+>
+> - Letra C: Errada; Processual não trata de tributos.
+>
+> - Letra E: Errada; Penal não trata de orçamento.
+>
+> 💡 Tributário = nascimento do tributo; Financeiro = destino do dinheiro.
+>
 
 > **Pegadinha provável:** Plano orçamentário e naturezas de despesa trazem detalhes técnicos que confundem.
 
@@ -201,9 +371,81 @@ III - erradicar a pobreza e a marginalização e reduzir as desigualdades sociai
 IV - promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.
 
 
-> **Como já foi cobrado — AVANÇASP / 2020:** No que se refere à atividade financeira do Estado, analise os itens a seguir e, ao final, assinale a alternativa correta: I – O estudo do Direito Financeiro perpassa pela análise do fenômeno financeiro, tomado esse no sentido de observar gradativamente a razão da obtenção de ingresso de recursos nos cofres públicos. II – A finalidade principal do Estado é a realização do bem individual. III – O Estado visa à satisfação das necessidades públicas. - A) Apenas o item I é verdadeiro. - B) Apenas o item II é verdadeiro. - C) Apenas o item III é verdadeiro. - D) Apenas os itens I e III são verdadeiros. - E) Todos os itens são verdadeiros. **Gabarito:** D. **Justificativa:** O Direito Financeiro estuda o ingresso de recursos e o Estado visa às necessidades públicas, e não ao bem individual.
+> **Como já foi cobrado — AVANÇASP / 2020**
+>
+> No que se refere à atividade financeira do Estado, analise os itens a seguir e, ao final, assinale a alternativa correta: I – O estudo do Direito Financeiro perpassa pela análise do fenômeno financeiro, tomado esse no sentido de observar gradativamente a razão da obtenção de ingresso de recursos nos cofres públicos. II – A finalidade principal do Estado é a realização do bem individual. III – O Estado visa à satisfação das necessidades públicas.
+>
+> - A) Apenas o item I é verdadeiro.
+>
+> - B) Apenas o item II é verdadeiro.
+>
+> - C) Apenas o item III é verdadeiro.
+>
+> - D) Apenas os itens I e III são verdadeiros.
+>
+> - E) Todos os itens são verdadeiros.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · CF/88
+>
+> 📌 O Direito Financeiro estuda o ==ingresso== de recursos e o Estado visa às ==necessidades públicas==, e não ao ~~bem individual~~.
+>
+> 🔑 fenômeno financeiro · necessidades públicas · bem individual
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o item III também é verdadeiro.
+>
+> - Letra B: Errada; a finalidade é o bem coletivo.
+>
+> - Letra C: Errada; o item I também é verdadeiro.
+>
+> - Letra E: Errada; o item II é falso.
+>
+> 💡 Finalidade do Estado: bem coletivo.
+>
 
-> **Como já foi cobrado — FCC / 2018:** A respeito da finalidade da atividade financeira do Estado, a doutrina ensina que - A) o objetivo fundamental da atividade financeira do Estado é proporcionar recursos econômicos para o custeio de sua manutenção e funcionamento, sendo que esta atividade está intimamente vinculada ao próprio fim do Estado, ou seja, o bem comum da população. - B) a atividade financeira do Estado é puramente instrumental, porque obter recursos e realizar gastos é um fim em si mesmo; além disso, o Estado tem por objetivo único o aumento de seu patrimônio (superávit). - C) há idêntica conduta entre o Estado e o particular, porque este também procura obter, despender e criar condições para sua mantença e de sua família; mas uma conduta difere da outra porque a atividade financeira do Estado é facultativa e a do particular é obrigatória. - D) a exploração direta de atividade econômica pelo Estado brasileiro é r **Gabarito:** A. **Justificativa:** O objetivo da atividade financeira é proporcionar recursos para manter o Estado e atingir o bem comum, e não fim em si mesma.
+> **Como já foi cobrado — FCC / 2018**
+>
+> A respeito da finalidade da atividade financeira do Estado, a doutrina ensina que
+>
+> - A) o objetivo fundamental da atividade financeira do Estado é proporcionar recursos econômicos para o custeio de sua manutenção e funcionamento, sendo que esta atividade está intimamente vinculada ao próprio fim do Estado, ou seja, o bem comum da população.
+>
+> - B) a atividade financeira do Estado é puramente instrumental, porque obter recursos e realizar gastos é um fim em si mesmo; além disso, o Estado tem por objetivo único o aumento de seu patrimônio (superávit).
+>
+> - C) há idêntica conduta entre o Estado e o particular, porque este também procura obter, despender e criar condições para sua mantença e de sua família; mas uma conduta difere da outra porque a atividade financeira do Estado é facultativa e a do particular é obrigatória.
+>
+> - D) a exploração direta de atividade econômica pelo Estado brasileiro é regra, permitindo, de forma excepcional, aos particulares, a livre iniciativa e a livre concorrência, de acordo com o que estabelece a Constituição Federal.
+>
+> - E) todas as empresas públicas e as sociedades de economia mista, por expressa disposição constitucional, têm a finalidade de exercerem atividades financeiras em prol do bem comum e, por isso, todas gozam de privilégios fiscais, extensivos ou não às demais empresas do setor privado.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · CF/88
+>
+> 📌 O objetivo da atividade financeira é ==proporcionar recursos== para manter o Estado e atingir o bem comum, e não ~~fim em si mesma~~.
+>
+> 🔑 atividade financeira do Estado · bem comum · recursos econômicos
+>
+> 🪤 A atividade financeira é instrumental: serve ao bem comum, não ao lucro ou ao patrimônio.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; a atividade é meio, não fim.
+>
+> - Letra C: Errada; o Estado não tem atividade facultativa.
+>
+> - Letra D: Errada; a exploração direta é exceção.
+>
+> - Letra E: Errada; nem todas gozam de privilégios.
+>
+> 💡 Meio, não fim.
+>
 
 > **Pegadinha provável:** A atividade financeira é instrumental: serve ao bem comum, não ao lucro ou ao patrimônio.
 
@@ -220,9 +462,77 @@ IV - promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idad
 § 4º - A classificação da receita obedecerá ao seguinte esquema: (Redação dada pelo Decreto Lei nº 1.939, de 1982)
 
 
-> **Como já foi cobrado — Instituto Verbena / 2019:** A política fiscal do Estado, que se materializa na captação de recursos para atendimento das funções da administração pública, é chamada de - A) política pública. - B) política tributária. - C) política orçamentária. - D) política social. **Gabarito:** B. **Justificativa:** A captação de recursos para as funções da administração pública é a política tributária, e não orçamentária.
+> **Como já foi cobrado — Instituto Verbena / 2019**
+>
+> A política fiscal do Estado, que se materializa na captação de recursos para atendimento das funções da administração pública, é chamada de
+>
+> - A) política pública.
+>
+> - B) política tributária.
+>
+> - C) política orçamentária.
+>
+> - D) política social.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** · Lei 4.320/1964
+>
+> 📌 A captação de recursos para as funções da administração pública é a ==política tributária==, e não ~~orçamentária~~.
+>
+> 🔑 política fiscal · captação de recursos · política tributária · política orçamentária
+>
+> 🪤 A política orçamentária trata do gasto e planejamento, não da captação.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; política pública é conceito amplo, não específico da captação.
+>
+> - Letra C: Errada; a orçamentária trata de planejamento e gasto.
+>
+> - Letra D: Errada; política social trata da atuação em áreas sociais.
+>
+> 💡 Captar = tributar; gastar = orçar.
+>
 
-> **Como já foi cobrado — INCAB / 2013:** Em uma das alternativas disponibilizadas a seguir, encontra-se uma das fontes secundárias da Administração Financeira e Orçamentária Federal. Identifique-a. - A) Leis Complementares. - B) Medidas Provisórias. - C) Decisões Judiciais. - D) Resoluções do Senado Federal. - E) Leis Delegadas. **Gabarito:** C. **Justificativa:** Fonte secundária do direito financeiro: decisões judiciais (jurisprudência), e não leis ou normas primárias.
+> **Como já foi cobrado — INCAB / 2013**
+>
+> Em uma das alternativas disponibilizadas a seguir, encontra-se uma das fontes secundárias da Administração Financeira e Orçamentária Federal. Identifique-a.
+>
+> - A) Leis Complementares.
+>
+> - B) Medidas Provisórias.
+>
+> - C) Decisões Judiciais.
+>
+> - D) Resoluções do Senado Federal.
+>
+> - E) Leis Delegadas.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** · Lei 4.320/1964
+>
+> 📌 Fonte secundária do direito financeiro: ==decisões judiciais== (jurisprudência), e não ~~leis~~ ou normas primárias.
+>
+> 🔑 fontes secundárias · Decisões Judiciais · Administração Financeira
+>
+> 🪤 A banca trata normas legais e atos normativos como fontes primárias.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; leis complementares são fonte primária.
+>
+> - Letra B: Errada; medidas provisórias são fonte primária.
+>
+> - Letra D: Errada; resoluções do Senado são normas primárias.
+>
+> - Letra E: Errada; leis delegadas são fonte primária.
+>
 
 > **Pegadinha provável:** A política orçamentária trata do gasto e planejamento, não da captação.
 
@@ -231,9 +541,81 @@ IV - promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idad
 **Art. 1º** Esta lei estatui normas gerais de ==direito financeiro== para elaboração e contrôle dos orçamentos e balanços da União, dos Estados, dos Municípios e do Distrito Federal, de acôrdo com o disposto no art. 5º, inciso XV, letra b, da Constituição Federal.
 
 
-> **Como já foi cobrado — VUNESP / 2017:** As leis no Brasil que normatizam o Direito Financeiro e a Contabilidade Pública são: - A) Lei Federal nº 6.404/76 e a Lei Federal nº 4.320/64. - B) Lei Federal nº 4.320/64 e a Lei Complementar nº 101/2000. - C) Código Tributário Nacional e a Lei Federal nº 4.320/64. - D) Legislação do Imposto de Renda e a Lei Federal nº 6.404/76. - E) Lei de licitação (nº 8.666/93) e a Lei Complementar nº 101/2000. **Gabarito:** B. **Justificativa:** Direito Financeiro e contabilidade pública são normatizados pela Lei 4.320/64 e pela LC 101/2000, e não Lei 6.404/76 ou CTN.
+> **Como já foi cobrado — VUNESP / 2017**
+>
+> As leis no Brasil que normatizam o Direito Financeiro e a Contabilidade Pública são:
+>
+> - A) Lei Federal nº 6.404/76 e a Lei Federal nº 4.320/64.
+>
+> - B) Lei Federal nº 4.320/64 e a Lei Complementar nº 101/2000.
+>
+> - C) Código Tributário Nacional e a Lei Federal nº 4.320/64.
+>
+> - D) Legislação do Imposto de Renda e a Lei Federal nº 6.404/76.
+>
+> - E) Lei de licitação (nº 8.666/93) e a Lei Complementar nº 101/2000.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · Lei 4.320/1964
+>
+> 📌 Direito Financeiro e contabilidade pública são normatizados pela Lei ==4.320/64== e pela LC 101/2000, e não ~~Lei 6.404/76~~ ou CTN.
+>
+> 🔑 Lei Federal nº 4.320/64 · Lei Complementar nº 101/2000 · Direito Financeiro
+>
+> 🪤 A Lei 6.404/76 trata das sociedades por ações.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a Lei 6.404/76 trata de sociedades por ações.
+>
+> - Letra C: Errada; o CTN regula matéria tributária, e não a contabilidade pública.
+>
+> - Letra D: Errada; legislação do imposto de renda e a Lei 6.404/76 não normatizam o direito financeiro.
+>
+> - Letra E: Errada; a lei de licitação trata de contratos, e não de direito financeiro.
+>
 
-> **Como já foi cobrado — AOCP / 2012:** Preencha a lacuna e assinale a alternativa correta. O direito ________ tem por objeto a disciplina jurídica de toda a atividade financeira do Estado e abrange receitas, despesas e créditos públicos. - A) Tributário - B) Fiscal - C) Financeiro - D) Público - E) Orçamentário **Gabarito:** C. **Justificativa:** O direito financeiro disciplina a atividade financeira do Estado: receitas, despesas e créditos públicos, e não tributário.
+> **Como já foi cobrado — AOCP / 2012**
+>
+> Preencha a lacuna e assinale a alternativa correta. O direito ________ tem por objeto a disciplina jurídica de toda a atividade financeira do Estado e abrange receitas, despesas e créditos públicos.
+>
+> - A) Tributário
+>
+> - B) Fiscal
+>
+> - C) Financeiro
+>
+> - D) Público
+>
+> - E) Orçamentário
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · Lei 4.320/1964
+>
+> 📌 O direito ==financeiro== disciplina a atividade financeira do Estado: receitas, despesas e créditos públicos, e não ~~tributário~~.
+>
+> 🔑 direito · atividade financeira · receitas, despesas e créditos
+>
+> 🪤 O direito tributário trata só das receitas tributárias.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o direito tributário trata de tributos.
+>
+> - Letra B: Errada; fiscal não designa o ramo.
+>
+> - Letra D: Errada; direito público é gênero amplo.
+>
+> - Letra E: Errada; orçamentário é apenas parte do direito financeiro.
+>
+> 💡 Financeiro = receita, despesa, crédito.
+>
 
 > **Pegadinha provável:** A Lei 6.404/76 trata das sociedades por ações.
 
@@ -244,7 +626,38 @@ IV - promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idad
 Parágrafo único. Não se consideram para os fins deste artigo as operações de crédito por antecipação da receita, as emissões de papel-moeda e outras entradas compensatórias, no ativo e passivo financeiros . (Veto rejeitado no DOU, de 5.5.1964)
 
 
-> **Como já foi cobrado — IGEDUC / 2025:** A atividade financeira do Estado compreende tanto o ingresso quanto a aplicação dos recursos necessários à realização das políticas públicas. Sobre esse tema, assinale a alternativa CORRETA: - A) A receita pública corresponde apenas às arrecadações tributárias, excluindo outras formas de ingresso. - B) O princípio da economicidade permite ao gestor aplicar recursos em qualquer finalidade que considere conveniente, ainda que não prevista no orçamento. - C) A receita pública representa o ingresso de recursos destinados ao custeio e investimento do Estado, enquanto a despesa pública consiste na aplicação desses valores segundo autorização orçamentária e finalidade pública. - D) A despesa pública pode ser executada independentemente de previsão orçamentária, desde que haja disponibilidade financeira. **Gabarito:** C. **Justificativa:** Receita é o ingresso de recursos e despesa é a aplicação conforme autorização orçamentária e finalidade pública, e não apenas tributos.
+> **Como já foi cobrado — IGEDUC / 2025**
+>
+> A atividade financeira do Estado compreende tanto o ingresso quanto a aplicação dos recursos necessários à realização das políticas públicas. Sobre esse tema, assinale a alternativa CORRETA:
+>
+> - A) A receita pública corresponde apenas às arrecadações tributárias, excluindo outras formas de ingresso.
+>
+> - B) O princípio da economicidade permite ao gestor aplicar recursos em qualquer finalidade que considere conveniente, ainda que não prevista no orçamento.
+>
+> - C) A receita pública representa o ingresso de recursos destinados ao custeio e investimento do Estado, enquanto a despesa pública consiste na aplicação desses valores segundo autorização orçamentária e finalidade pública.
+>
+> - D) A despesa pública pode ser executada independentemente de previsão orçamentária, desde que haja disponibilidade financeira.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · Lei 4.320/1964
+>
+> 📌 Receita é o ==ingresso== de recursos e despesa é a aplicação conforme ==autorização orçamentária== e finalidade pública, e não ~~apenas tributos~~.
+>
+> 🔑 receita pública · despesa pública · autorização orçamentária · finalidade pública
+>
+> 🪤 Dizer que a despesa independe de previsão orçamentária viola a legalidade.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; receita inclui outras fontes além dos tributos.
+>
+> - Letra B: Errada; economicidade não autoriza gasto sem previsão.
+>
+> - Letra D: Errada; a despesa exige previsão orçamentária.
+>
 
 > **Pegadinha provável:** Dizer que a despesa independe de previsão orçamentária viola a legalidade.
 
@@ -259,36 +672,48 @@ II - a fidelidade funcional dos agentes da administração, responsáveis por be
 III - o cumprimento do programa de trabalho expresso em têrmos monetários e em têrmos de realização de obras e prestação de serviços.
 
 
-> **Como já foi cobrado — Marinha / 2013:** As unidades administrativas gestoras dos recursos são responsáveis pela programação e avaliação do orçamento e devem estar inter- relacionadas com os responsáveis pela administração do sistema tributário, assim como realizar a gestão das operações de crédito, regular a execução dos gastos e ingressos e, ainda, administrar o Tesouro Público e contabilizar, com todos os níveis de detalhe, as transações relativas à captação e à aplicação dos recursos públicos. Sendo assim, o exame de gestão e administração financeira de qualquer ente público evidenciará que a unidade administrativa gestora dos recursos se desenvolve fundamentalmente nos seguintes campos, EXCETO: - A) no patrimônio público. - B) no orçamento. - C) na administração financeira ou tesouraria. - D) no crédito público. - E) na contabilidade. **Gabarito:** A. **Justificativa:** A gestão financeira se desenvolve em orçamento, tesouraria, crédito público e contabilidade; patrimônio público não é campo fundamental, e não patrimônio.
+> **Como já foi cobrado — Marinha / 2013**
+>
+> As unidades administrativas gestoras dos recursos são responsáveis pela programação e avaliação do orçamento e devem estar inter- relacionadas com os responsáveis pela administração do sistema tributário, assim como realizar a gestão das operações de crédito, regular a execução dos gastos e ingressos e, ainda, administrar o Tesouro Público e contabilizar, com todos os níveis de detalhe, as transações relativas à captação e à aplicação dos recursos públicos. Sendo assim, o exame de gestão e administração financeira de qualquer ente público evidenciará que a unidade administrativa gestora dos recursos se desenvolve fundamentalmente nos seguintes campos, EXCETO:
+>
+> - A) no patrimônio público.
+>
+> - B) no orçamento.
+>
+> - C) na administração financeira ou tesouraria.
+>
+> - D) no crédito público.
+>
+> - E) na contabilidade.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 75** · Lei 4.320/1964
+>
+> 📌 A gestão financeira se desenvolve em orçamento, tesouraria, crédito público e contabilidade; ==patrimônio público== não é campo fundamental, e não ~~patrimônio~~.
+>
+> 🔑 unidade administrativa gestora · orçamento · tesouraria · crédito público
+>
+> 🪤 O patrimônio parece compor a gestão financeira, mas a lista clássica traz orçamento, tesouraria, crédito e contabilidade.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; orçamento é campo da gestão financeira.
+>
+> - Letra C: Errada; tesouraria é campo da gestão financeira.
+>
+> - Letra D: Errada; crédito público é campo da gestão financeira.
+>
+> - Letra E: Errada; contabilidade é campo da gestão financeira.
+>
+> 💡 Quatro campos: orçamento, tesouraria, crédito, contabilidade.
+>
 
 > **Pegadinha provável:** O patrimônio parece compor a gestão financeira, mas a lista clássica traz orçamento, tesouraria, crédito e contabilidade.
 
 **Palavras-chave:** direito financeiro · orçamento · atividade financeira do estado · direito tributário · atividade financeira · crédito público · orçamento público · lei complementar nº 101/2000
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| FCC | 2018 (4), 2017 (1) — total 5 |
-| CEBRASPE | 2021 (1), 2017 (1), 2014 (1), 2009 (1), 2004 (1) — total 5 |
-| AVANÇASP | 2020 (2), 2026 (1), 2024 (1) — total 4 |
-| IGEDUC | 2025 (2) — total 2 |
-| MÉTODO | 2019 (2) — total 2 |
-| IDECAN | 2014 (2) — total 2 |
-| IBADE | 2023 (1), 2022 (1) — total 2 |
-| VUNESP | 2019 (1), 2017 (1) — total 2 |
-| AOCP | 2012 (1), 2009 (1) — total 2 |
-| FGV | 2025 (1) — total 1 |
-| Instituto Verbena | 2019 (1) — total 1 |
-| INSTITUTO ÁGUIA | 2018 (1) — total 1 |
-| FAFIPA | 2016 (1) — total 1 |
-| IAUPE | 2014 (1) — total 1 |
-| Com. Exam. | 2013 (1) — total 1 |
-| Marinha | 2013 (1) — total 1 |
-| INCAB | 2013 (1) — total 1 |
-| FUNDEPES COPEVE | 2011 (1) — total 1 |
-| CESGRANRIO | 2008 (1) — total 1 |
-| ESAF | 2001 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -374,9 +799,61 @@ IX - condições e limites para concessão, ampliação ou prorrogação de ince
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** O direito financeiro brasileiro goza, em determinadas matérias, da característica de sistema normativo de votação qualificada, pois se exige, frequentemente, sua regulação por meio de leis complementares. Assinale a opção que apresenta matéria do direito financeiro cujas normas gerais exigem lei complementar. - A) compatibilização das funções das instituições oficiais de crédito dos estados e do Distrito Federal - B) fiscalização financeira da administração pública direta, ao passo que a fiscalização indireta demanda apenas lei ordinária - C) operações de câmbio realizadas pelos entes públicos, à exceção da União, que é regulamentada por atos normativos do Banco Central do Brasil - D) organização dos tribunais de contas - E) condições e limites para concessão, ampliação ou prorrogação de incentivo ou benefício de natureza tributária **Gabarito:** E. **Justificativa:** Normas gerais sobre incentivo ou benefício tributário (condições e limites) exigem lei complementar, e não compatibilização de instituições de crédito estaduais ou organização dos tribunais de contas.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> O direito financeiro brasileiro goza, em determinadas matérias, da característica de sistema normativo de votação qualificada, pois se exige, frequentemente, sua regulação por meio de leis complementares. Assinale a opção que apresenta matéria do direito financeiro cujas normas gerais exigem lei complementar.
+>
+> - A) compatibilização das funções das instituições oficiais de crédito dos estados e do Distrito Federal
+>
+> - B) fiscalização financeira da administração pública direta, ao passo que a fiscalização indireta demanda apenas lei ordinária
+>
+> - C) operações de câmbio realizadas pelos entes públicos, à exceção da União, que é regulamentada por atos normativos do Banco Central do Brasil
+>
+> - D) organização dos tribunais de contas
+>
+> - E) condições e limites para concessão, ampliação ou prorrogação de incentivo ou benefício de natureza tributária
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 163** · CF/88
+>
+> 📌 Normas gerais sobre ==incentivo ou benefício tributário== (condições e limites) exigem ==lei complementar==, e não ~~compatibilização de instituições de crédito estaduais~~ ou ~~organização dos tribunais de contas~~.
+>
+> 🔑 lei complementar · incentivo ou benefício · natureza tributária · normas gerais
+>
+> ⚠️ Conferir a literalidade do rol de matérias que a Constituição reserva à lei complementar em finanças públicas.
+>
+> 🪤 A alternativa A troca a esfera: a compatibilização das instituições oficiais de crédito é da União, não de estados e DF.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a compatibilização das funções das instituições oficiais de crédito é matéria da União, e não de estados e DF.
+>
+> - Letra B: Errada; a fiscalização financeira não se divide entre direta e indireta para fins de lei ordinária.
+>
+> - Letra C: Errada; operações de câmbio dos entes têm regulação em lei complementar, sem exceção da União.
+>
+> - Letra D: Errada; a organização dos tribunais de contas não é matéria de norma geral de direito financeiro em lei complementar.
+>
+> 💡 Benefício fiscal: LC fixa condições e limites.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2022:** Em referência à disciplina de direito financeiro e tributário, julgue o item que se segue. A denominada Constituição Financeira abrange, entre outras normas constitucionais, as que tratam de orçamentos públicos e da exploração direta de atividade econômica pelo Estado. **Gabarito:** Errado. **Justificativa:** A Constituição Financeira trata de orçamentos, receitas, despesas e dívida; a exploração direta de atividade econômica pelo Estado é da Constituição Financeira (é Econômica).
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> Em referência à disciplina de direito financeiro e tributário, julgue o item que se segue. A denominada Constituição Financeira abrange, entre outras normas constitucionais, as que tratam de orçamentos públicos e da exploração direta de atividade econômica pelo Estado.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 163** · CF/88
+>
+> 📌 A Constituição ==Financeira== trata de orçamentos, receitas, despesas e dívida; a exploração direta de atividade econômica pelo Estado é da ~~Constituição Financeira~~ (é Econômica).
+>
+> 🔑 Constituição Financeira · orçamentos públicos · exploração direta · atividade econômica
+>
 
 > **Pegadinha provável:** A alternativa A troca a esfera: a compatibilização das instituições oficiais de crédito é da União, não de estados e DF.
 
@@ -425,9 +902,81 @@ XVI - organização, garantias, direitos e deveres das polícias civis.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Considerando o entendimento jurisprudencial do STF a respeito do direito financeiro na Constituição Federal de 1988, assinale a opção correta. - A) As disponibilidades de caixa dos estados-membros, dos órgãos ou das entidades que os integram e das empresas por eles controladas deverão ser depositadas em instituições financeiras oficiais, ressalvadas as autorizações veiculadas nas legislações estaduais. - B) Os dados contábeis, orçamentários e fiscais dos entes federados revelam informações estratégicas que somente podem ser tornadas públicas após o fim da respectiva execução orçamentária. - C) É vedado aos estados legislar a respeito de direito financeiro, porquanto o texto constitucional atribui à União a competência privativa para legislar sobre a matéria. - D) As normas gerais relativas a finanças públicas, emissão e resgate de títulos da dívida pública, fiscalização financeira da adm **Gabarito:** E. **Justificativa:** A sustentabilidade da dívida pública tem status constitucional e deve orientar todos os entes, e não só a União.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Considerando o entendimento jurisprudencial do STF a respeito do direito financeiro na Constituição Federal de 1988, assinale a opção correta.
+>
+> - A) As disponibilidades de caixa dos estados-membros, dos órgãos ou das entidades que os integram e das empresas por eles controladas deverão ser depositadas em instituições financeiras oficiais, ressalvadas as autorizações veiculadas nas legislações estaduais.
+>
+> - B) Os dados contábeis, orçamentários e fiscais dos entes federados revelam informações estratégicas que somente podem ser tornadas públicas após o fim da respectiva execução orçamentária.
+>
+> - C) É vedado aos estados legislar a respeito de direito financeiro, porquanto o texto constitucional atribui à União a competência privativa para legislar sobre a matéria.
+>
+> - D) As normas gerais relativas a finanças públicas, emissão e resgate de títulos da dívida pública, fiscalização financeira da administração pública e concessão de garantia pelas entidades públicas devem ser veiculadas em uma única lei complementar de caráter nacional.
+>
+> - E) A sustentabilidade da dívida pública, que ganhou expresso status constitucional recentemente, deve ser tomada como parâmetro por todos os entes federados na condução da política fiscal.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 24** · CF/88
+>
+> 📌 A ==sustentabilidade da dívida pública== tem status constitucional e deve orientar todos os entes, e não ~~só a União~~.
+>
+> 🔑 sustentabilidade da dívida pública · entes federados · política fiscal
+>
+> 🪤 A alternativa C é falsa: a competência é concorrente, e não privativa da União.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a regra de depósito em instituições oficiais não admite ressalva por lei estadual.
+>
+> - Letra B: Errada; dados fiscais são públicos e sujeitos à transparência.
+>
+> - Letra C: Errada; a competência é concorrente, e não privativa da União.
+>
+> - Letra D: Errada; as normas gerais não precisam estar numa única lei.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2024:** No que se refere ao conceito, ao objeto e às normas constitucionais de direito financeiro, assinale a opção correta, considerando, quando couber, o entendimento do Supremo Tribunal Federal (STF). - A) Um vereador pode apresentar projeto lei que crie despesa pública para o Poder Executivo municipal. - B) É concorrente entre União, estados e Distrito Federal a competência legislativa para formular normas gerais de direito financeiro, ainda que existente lei federal sobre tais normas. - C) O direito financeiro tem por objeto a atividade financeira do Estado, na qual se insere a receita pública, objeto de estudo em que o direito financeiro e o tributário estão em perfeita identidade. - D) A disciplina da sustentabilidade da dívida pública deve se dar por lei da União aprovada pela maioria simples de ambas as casas do Congresso Nacional. - E) É da iniciativa privativa do chefe do Poder Execut **Gabarito:** A. **Justificativa:** O vereador pode propor projeto que crie despesa, pois a iniciativa em matéria financeira geral não é reservada ao Executivo, e não privativa do chefe.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> No que se refere ao conceito, ao objeto e às normas constitucionais de direito financeiro, assinale a opção correta, considerando, quando couber, o entendimento do Supremo Tribunal Federal (STF).
+>
+> - A) Um vereador pode apresentar projeto lei que crie despesa pública para o Poder Executivo municipal.
+>
+> - B) É concorrente entre União, estados e Distrito Federal a competência legislativa para formular normas gerais de direito financeiro, ainda que existente lei federal sobre tais normas.
+>
+> - C) O direito financeiro tem por objeto a atividade financeira do Estado, na qual se insere a receita pública, objeto de estudo em que o direito financeiro e o tributário estão em perfeita identidade.
+>
+> - D) A disciplina da sustentabilidade da dívida pública deve se dar por lei da União aprovada pela maioria simples de ambas as casas do Congresso Nacional.
+>
+> - E) É da iniciativa privativa do chefe do Poder Executivo o projeto de lei que versa sobre normas de direito financeiro.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 24** · CF/88
+>
+> 📌 O vereador ==pode== propor projeto que crie despesa, pois a iniciativa em matéria financeira geral não é reservada ao Executivo, e não ~~privativa do chefe~~.
+>
+> 🔑 vereador · despesa pública · iniciativa privativa · normas gerais
+>
+> ⚠️ A iniciativa privativa vale para leis orçamentárias, mas não para toda matéria financeira.
+>
+> 🪤 A alternativa E generaliza a iniciativa privativa para qualquer norma de direito financeiro.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; havendo lei federal de normas gerais, a competência estadual passa a ser suplementar.
+>
+> - Letra C: Errada; direito financeiro e tributário não são idênticos quanto à receita.
+>
+> - Letra D: Errada; a matéria exige lei complementar, e não maioria simples.
+>
+> - Letra E: Errada; a iniciativa privativa vale só para matérias específicas como as leis orçamentárias.
+>
 
 > **Pegadinha provável:** A alternativa C é falsa: a competência é concorrente, e não privativa da União.
 
@@ -442,9 +991,37 @@ XVI - organização, garantias, direitos e deveres das polícias civis.
 § 3º As ==disponibilidades de caixa== da ==União== serão depositadas no ==banco central==; as dos Estados, do Distrito Federal, dos Municípios e dos órgãos ou entidades do Poder Público e das empresas por ele controladas, em instituições financeiras oficiais, ressalvados os casos previstos em lei.
 
 
-> **Como já foi cobrado — CEBRASPE / 2009:** Com relação a finanças públicas e orçamento público, julgue o item a seguir. As disponibilidades de caixa da União, dos estados, do DF, dos municípios e dos órgãos ou entidades do poder público serão depositadas no BACEN. **Gabarito:** Errado. **Justificativa:** As disponibilidades de caixa da União ficam depositadas no Banco Central; as dos demais entes e órgãos ficam em BACEN só se a lei não dispuser diferente: em instituições financeiras oficiais.
+> **Como já foi cobrado — CEBRASPE / 2009**
+>
+> Com relação a finanças públicas e orçamento público, julgue o item a seguir. As disponibilidades de caixa da União, dos estados, do DF, dos municípios e dos órgãos ou entidades do poder público serão depositadas no BACEN.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 164** ▸ **§ 3º** · CF/88
+>
+> 📌 As disponibilidades de caixa da União ficam depositadas no ==Banco Central==; as dos demais entes e órgãos ficam em ~~BACEN~~ só se a lei não dispuser diferente: em instituições financeiras oficiais.
+>
+> 🔑 disponibilidades de caixa · BACEN · municípios · estados
+>
 
-> **Como já foi cobrado — CEBRASPE / 2009:** A respeito das finanças públicas e do orçamento público, julgue os itens subsequentes. Veda-se ao Banco Central conceder, direta ou indiretamente, empréstimos ao Tesouro Nacional e a qualquer órgão ou entidade que não seja instituição financeira. **Gabarito:** Certo. **Justificativa:** O Banco Central não pode conceder empréstimos ao Tesouro nem a órgão que não seja instituição financeira, direta ou indiretamente.
+> **Como já foi cobrado — CEBRASPE / 2009**
+>
+> A respeito das finanças públicas e do orçamento público, julgue os itens subsequentes. Veda-se ao Banco Central conceder, direta ou indiretamente, empréstimos ao Tesouro Nacional e a qualquer órgão ou entidade que não seja instituição financeira.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 164** ▸ **§ 1º** · CF/1988
+>
+> 📌 O Banco Central ==não pode== conceder empréstimos ao Tesouro nem a órgão que não seja instituição financeira, direta ou indiretamente.
+>
+> 🔑 Banco Central · empréstimos · Tesouro Nacional · instituição financeira
+>
+> 💡 BC não financia o Tesouro.
+>
 
 **Art. 165 · CF**
 
@@ -473,9 +1050,79 @@ II - o orçamento de investimento das empresas em que a ==União==, direta ou in
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2011:** A respeito do que dispõe a CF sobre finanças públicas, assinale a opção correta. - A) O orçamento da seguridade social, que abrange todas as entidades e órgãos a ela vinculados, da administração direta ou indireta, está compreendido na lei orçamentária anual. - B) Cabe a lei ordinária federal dispor sobre a fiscalização financeira da administração pública direta e indireta, bem como sobre operações de câmbio realizadas por órgãos e entidades da União, dos estados, do DF e dos municípios. - C) São vedadas ao BACEN a compra e a venda de títulos de emissão do Tesouro Nacional. - D) Relatório resumido da execução orçamentária deve ser publicado pelo Poder Executivo federal no prazo máximo de sessenta dias após o encerramento de cada trimestre. - E) O exame e a emissão de parecer sobre projeto de lei relativo às diretrizes orçamentárias competem a uma comissão permanente de senadores da Repúb **Gabarito:** A. **Justificativa:** O orçamento da seguridade social está compreendido na lei orçamentária anual, e não fora dela.
+> **Como já foi cobrado — CEBRASPE / 2011**
+>
+> A respeito do que dispõe a CF sobre finanças públicas, assinale a opção correta.
+>
+> - A) O orçamento da seguridade social, que abrange todas as entidades e órgãos a ela vinculados, da administração direta ou indireta, está compreendido na lei orçamentária anual.
+>
+> - B) Cabe a lei ordinária federal dispor sobre a fiscalização financeira da administração pública direta e indireta, bem como sobre operações de câmbio realizadas por órgãos e entidades da União, dos estados, do DF e dos municípios.
+>
+> - C) São vedadas ao BACEN a compra e a venda de títulos de emissão do Tesouro Nacional.
+>
+> - D) Relatório resumido da execução orçamentária deve ser publicado pelo Poder Executivo federal no prazo máximo de sessenta dias após o encerramento de cada trimestre.
+>
+> - E) O exame e a emissão de parecer sobre projeto de lei relativo às diretrizes orçamentárias competem a uma comissão permanente de senadores da República.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** ▸ **§ 5º** · CF/1988
+>
+> 📌 O orçamento da ==seguridade social== está compreendido na lei orçamentária anual, e não ~~fora dela~~.
+>
+> 🔑 seguridade social · lei orçamentária anual · finanças públicas
+>
+> 🪤 Confunde-se com orçamento próprio; ele integra a LOA.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; exige lei complementar.
+>
+> - Letra C: Errada; é permitida a compra e venda de títulos.
+>
+> - Letra D: Errada; o prazo é de trinta dias.
+>
+> - Letra E: Errada; a análise cabe à comissão mista.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2009:** A respeito dos institutos de direito financeiro, assinale a opção correta. - A) É possível a edição de medidas provisórias para a abertura de créditos destinados a prover despesas correntes. - B) Receita originária é caracterizada pelo constrangimento legal para sua arrecadação, tais como os tributos. - C) Receita derivada é aquela que advém da exploração, pelo Estado, da atividade econômica. - D) São iniciativa privativa do chefe do Poder Executivo as leis que disponham sobre matéria orçamentária. - E) Segundo a Lei n.º 4.320/1964, o exercício financeiro não coincidirá necessariamente com o ano civil. **Gabarito:** D. **Justificativa:** Leis que dispõem sobre matéria orçamentária são de iniciativa privativa do chefe do Poder Executivo, e não parlamentar.
+> **Como já foi cobrado — CEBRASPE / 2009**
+>
+> A respeito dos institutos de direito financeiro, assinale a opção correta.
+>
+> - A) É possível a edição de medidas provisórias para a abertura de créditos destinados a prover despesas correntes.
+>
+> - B) Receita originária é caracterizada pelo constrangimento legal para sua arrecadação, tais como os tributos.
+>
+> - C) Receita derivada é aquela que advém da exploração, pelo Estado, da atividade econômica.
+>
+> - D) São iniciativa privativa do chefe do Poder Executivo as leis que disponham sobre matéria orçamentária.
+>
+> - E) Segundo a Lei n.º 4.320/1964, o exercício financeiro não coincidirá necessariamente com o ano civil.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** · CF/1988
+>
+> 📌 Leis que dispõem sobre matéria orçamentária são de iniciativa ==privativa== do chefe do Poder Executivo, e não ~~parlamentar~~.
+>
+> 🔑 iniciativa privativa · chefe do Poder Executivo · matéria orçamentária
+>
+> 🪤 Receita originária decorre de exploração do patrimônio; derivada é a coercitiva.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; MP não abre crédito para despesa corrente.
+>
+> - Letra B: Errada; a descrição é da receita derivada.
+>
+> - Letra C: Errada; a descrição é da receita originária.
+>
+> - Letra E: Errada; o exercício financeiro coincide com o ano civil.
+>
 
 > **Pegadinha provável:** Confunde-se com orçamento próprio; ele integra a LOA.
 
@@ -500,9 +1147,77 @@ VII - a concessão ou utilização de créditos ilimitados;
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2018:** Considerando o disposto na Constituição Federal de 1988 a respeito da competência legislativa em matéria de finanças públicas, assinale a opção em que a espécie normativa é adequada à finalidade proposta. - A) definir valor adicionado objetivando cálculo do repasse de ICMS dos estados aos municípios: lei ordinária - B) estabelecer normas sobre a entrega de recursos do imposto sobre a renda da União ao fundo de participação dos municípios: lei ordinária - C) dispor sobre finanças públicas: medida provisória - D) fixar o orçamento anual: lei delegada - E) abrir crédito extraordinário: medida provisória **Gabarito:** E. **Justificativa:** A abertura de crédito extraordinário se faz por medida provisória, e não por lei ordinária ou delegada em matérias reservadas.
+> **Como já foi cobrado — CEBRASPE / 2018**
+>
+> Considerando o disposto na Constituição Federal de 1988 a respeito da competência legislativa em matéria de finanças públicas, assinale a opção em que a espécie normativa é adequada à finalidade proposta.
+>
+> - A) definir valor adicionado objetivando cálculo do repasse de ICMS dos estados aos municípios: lei ordinária
+>
+> - B) estabelecer normas sobre a entrega de recursos do imposto sobre a renda da União ao fundo de participação dos municípios: lei ordinária
+>
+> - C) dispor sobre finanças públicas: medida provisória
+>
+> - D) fixar o orçamento anual: lei delegada
+>
+> - E) abrir crédito extraordinário: medida provisória
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 167** ▸ **§ 3º** · CF/88
+>
+> 📌 A abertura de ==crédito extraordinário== se faz por medida provisória, e não ~~por lei ordinária~~ ou delegada em matérias reservadas.
+>
+> 🔑 crédito extraordinário · medida provisória · lei ordinária · lei delegada
+>
+> 🪤 Repartição de receitas e finanças públicas exigem lei complementar; orçamento não pode ser por lei delegada.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; exige lei complementar.
+>
+> - Letra B: Errada; exige lei complementar.
+>
+> - Letra C: Errada; finanças públicas exigem lei complementar.
+>
+> - Letra D: Errada; o orçamento anual é lei de iniciativa do Executivo, não delegada.
+>
+> 💡 Extraordinário = urgência = MP.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2017:** Assinale a opção correta de acordo com as normas de direito financeiro constantes na CF. - A) O descumprimento do limite de despesas com pessoal impõe como medida derradeira a demissão de servidores estáveis, com a consequente extinção dos seus respectivos cargos públicos, cuja recriação poderá ocorrer imediatamente após a recondução da despesa ao limite. - B) A LDO estabelecerá, de forma regionalizada, as diretrizes, os objetivos e as metas da administração pública federal para as despesas de capital e de outras delas decorrentes e para as relativas aos programas de duração continuada. - C) O controle externo é atividade precípua do tribunal de contas, não lhe incumbindo, todavia, as atividades de controle interno, que são exclusivas dos Poderes Executivo, Legislativo e Judiciário. - D) A abertura de crédito extraordinário somente será admitida para atender a despesas imprevisíveis e ur **Gabarito:** D. **Justificativa:** Crédito extraordinário só para despesas imprevisíveis e urgentes; e não LDO regionalizada de despesas de capital.
+> **Como já foi cobrado — CEBRASPE / 2017**
+>
+> Assinale a opção correta de acordo com as normas de direito financeiro constantes na CF.
+>
+> - A) O descumprimento do limite de despesas com pessoal impõe como medida derradeira a demissão de servidores estáveis, com a consequente extinção dos seus respectivos cargos públicos, cuja recriação poderá ocorrer imediatamente após a recondução da despesa ao limite.
+>
+> - B) A LDO estabelecerá, de forma regionalizada, as diretrizes, os objetivos e as metas da administração pública federal para as despesas de capital e de outras delas decorrentes e para as relativas aos programas de duração continuada.
+>
+> - C) O controle externo é atividade precípua do tribunal de contas, não lhe incumbindo, todavia, as atividades de controle interno, que são exclusivas dos Poderes Executivo, Legislativo e Judiciário.
+>
+> - D) A abertura de crédito extraordinário somente será admitida para atender a despesas imprevisíveis e urgentes.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 167** ▸ **§ 3º** · CF/88
+>
+> 📌 Crédito ==extraordinário== só para despesas imprevisíveis e urgentes; e não ~~LDO regionalizada~~ de despesas de capital.
+>
+> 🔑 crédito extraordinário · imprevisíveis e urgentes · LDO · controle externo
+>
+> 🪤 A regionalização de despesas de capital cabe ao PPA, não à LDO.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a demissão de estáveis só ocorre após outras medidas, e a recriação do cargo é vedada por prazo.
+>
+> - Letra B: Errada; a regionalização das despesas de capital cabe ao PPA, não à LDO.
+>
+> - Letra C: Errada; o próprio tribunal de contas também exerce controle interno sobre seus atos.
+>
 
 > **Pegadinha provável:** Repartição de receitas e finanças públicas exigem lei complementar; orçamento não pode ser por lei delegada.
 
@@ -521,9 +1236,57 @@ II - se houver autorização específica na lei de diretrizes orçamentárias, r
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2013:** Acerca de orçamento público, julgue o item seguinte. A inovação trazida pela Constituição Federal de 1988 ao orçamento foi limitar a despesa pública com pessoal ativo e inativo. **Gabarito:** Errado. **Justificativa:** A inovação da CF/88 foi integrar planejamento e orçamento com PPA, LDO e LOA, e não limitar despesa com pessoal.
+> **Como já foi cobrado — CEBRASPE / 2013**
+>
+> Acerca de orçamento público, julgue o item seguinte. A inovação trazida pela Constituição Federal de 1988 ao orçamento foi limitar a despesa pública com pessoal ativo e inativo.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 169** · CF/88
+>
+> 📌 A inovação da CF/88 foi integrar planejamento e orçamento com ==PPA, LDO e LOA==, e não ~~limitar despesa com pessoal~~.
+>
+> 🔑 Constituição Federal de 1988 · orçamento · despesa pública com pessoal
+>
 
-> **Como já foi cobrado — CEPERJ / 2011:** Segundo a Constituição Federal, a despesa com pessoal ativo e inativo da União, dos Estados, do Distrito Federal e dos Municípios não poderá exceder os limites estabelecidos em: - A) Lei Delegada - B) Lei Ordinária - C) Lei Complementar - D) Decreto Legislativo - E) Decreto-Lei **Gabarito:** C. **Justificativa:** Os limites da despesa com pessoal ativo e inativo são fixados em lei complementar, e não lei ordinária.
+> **Como já foi cobrado — CEPERJ / 2011**
+>
+> Segundo a Constituição Federal, a despesa com pessoal ativo e inativo da União, dos Estados, do Distrito Federal e dos Municípios não poderá exceder os limites estabelecidos em:
+>
+> - A) Lei Delegada
+>
+> - B) Lei Ordinária
+>
+> - C) Lei Complementar
+>
+> - D) Decreto Legislativo
+>
+> - E) Decreto-Lei
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 169** · CF/1988
+>
+> 📌 Os limites da despesa com pessoal ativo e inativo são fixados em ==lei complementar==, e não ~~lei ordinária~~.
+>
+> 🔑 despesa com pessoal · ativo e inativo · lei complementar
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; lei delegada não fixa tais limites.
+>
+> - Letra B: Errada; exige lei complementar.
+>
+> - Letra D: Errada; decreto legislativo não serve.
+>
+> - Letra E: Errada; decreto-lei não existe nesse papel.
+>
+> 💡 Pessoal = LC 101/2000.
+>
 
 **Art. 207 · CF**
 
@@ -534,9 +1297,59 @@ II - se houver autorização específica na lei de diretrizes orçamentárias, r
 § 2º O disposto neste artigo aplica-se às instituições de pesquisa científica e tecnológica. (Incluído pela Emenda Constitucional nº 11, de 1996)
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Ainda acerca de aspectos do direito financeiro, julgue o próximo item. Em razão do princípio da autonomia, as universidades públicas não estão submetidas às normas orçamentárias previstas na Constituição Federal de 1988. **Gabarito:** Errado. **Justificativa:** A autonomia universitária não afasta as universidades públicas das normas orçamentárias da Constituição.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Ainda acerca de aspectos do direito financeiro, julgue o próximo item. Em razão do princípio da autonomia, as universidades públicas não estão submetidas às normas orçamentárias previstas na Constituição Federal de 1988.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 207** · CF/88
+>
+> 📌 A ==autonomia== universitária não afasta as universidades públicas das normas ~~orçamentárias~~ da Constituição.
+>
+> 🔑 autonomia · universidades públicas · normas orçamentárias
+>
+> 💡 Autonomia é didática, administrativa e financeira, mas dentro da lei.
+>
 
-> **Como já foi cobrado — IAUPE / 2019:** No tocante às possibilidades de gestão financeira da Universidade de Pernambuco - UPE, assinale a alternativa CORRETA. - A) A UPE está subordinada aos preceitos gerais do direito financeiro, entre outros casos, no tocante à realização de despesas. - B) A UPE não está subordinada aos preceitos gerais do direito financeiro, por ser uma pessoa jurídica de direito privado. - C) A UPE não pode sofrer a fiscalização do Tribunal de Contas do Estado de Pernambuco, por ter receita própria e não estar dependente das ações político-financeiras do Governo do Estado de Pernambuco. - D) A UPE não precisa formalizar notas de empenho, para formalizar pagamentos, ou mesmo se obriga à prestação de contas aos órgãos de fiscalização e controle. - E) A UPE é livre para contratar professores efetivos e demais servidores, sem a necessidade de respeito ao limite prudencial de gastos com a folha de pagamento, ta **Gabarito:** A. **Justificativa:** A UPE, como autarquia ou fundação pública estadual, submete-se às normas gerais de direito financeiro, inclusive para despesas.
+> **Como já foi cobrado — IAUPE / 2019**
+>
+> No tocante às possibilidades de gestão financeira da Universidade de Pernambuco - UPE, assinale a alternativa CORRETA.
+>
+> - A) A UPE está subordinada aos preceitos gerais do direito financeiro, entre outros casos, no tocante à realização de despesas.
+>
+> - B) A UPE não está subordinada aos preceitos gerais do direito financeiro, por ser uma pessoa jurídica de direito privado.
+>
+> - C) A UPE não pode sofrer a fiscalização do Tribunal de Contas do Estado de Pernambuco, por ter receita própria e não estar dependente das ações político-financeiras do Governo do Estado de Pernambuco.
+>
+> - D) A UPE não precisa formalizar notas de empenho, para formalizar pagamentos, ou mesmo se obriga à prestação de contas aos órgãos de fiscalização e controle.
+>
+> - E) A UPE é livre para contratar professores efetivos e demais servidores, sem a necessidade de respeito ao limite prudencial de gastos com a folha de pagamento, tal como disposto na Lei de Responsabilidade Fiscal, desde que seja mediante concurso público.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 207** · CF/88
+>
+> 📌 A UPE, como ==autarquia== ou fundação pública estadual, submete-se às normas gerais de direito financeiro, inclusive para despesas.
+>
+> 🔑 UPE · direito financeiro · despesas
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; a UPE não é pessoa de direito privado.
+>
+> - Letra C: Errada; ela se sujeita à fiscalização do Tribunal de Contas.
+>
+> - Letra D: Errada; ela deve empenhar e prestar contas.
+>
+> - Letra E: Errada; os limites da LRF valem para ela.
+>
+> 💡 Autonomia não afasta o direito financeiro.
+>
 
 **Art. 166 · CF**
 
@@ -573,36 +1386,83 @@ b) com os dispositivos do texto do projeto de lei.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — IBFC / 2018:** Em relação às normas de finanças públicas previstas na Constituição, assinale a alternativa correta: - A) a competência da União para emitir moeda será exercida exclusivamente pelo Banco Central e pela Secretaria do Tesouro Nacional. - B) faculta-se ao Poder Executivo fazer acompanhar o projeto de lei orçamentária de demonstrativo regionalizado do efeito, sobre as receitas e despesas, decorrente de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia. - C) após o envio ao Congresso Nacional de projeto de lei orçamentária, o Presidente da República não poderá mais propor qualquer alteração. - D) é possível a transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra ou de um órgão para outro, desde que com prévia autorização por ato do chefe do Poder Executivo, com exceção daqueles relacionados à **Gabarito:** E. **Justificativa:** As emendas individuais limitam-se a 1,2% da RCL, com metade para saúde, e não limite diferente.
+> **Como já foi cobrado — IBFC / 2018**
+>
+> Em relação às normas de finanças públicas previstas na Constituição, assinale a alternativa correta:
+>
+> - A) a competência da União para emitir moeda será exercida exclusivamente pelo Banco Central e pela Secretaria do Tesouro Nacional.
+>
+> - B) faculta-se ao Poder Executivo fazer acompanhar o projeto de lei orçamentária de demonstrativo regionalizado do efeito, sobre as receitas e despesas, decorrente de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia.
+>
+> - C) após o envio ao Congresso Nacional de projeto de lei orçamentária, o Presidente da República não poderá mais propor qualquer alteração.
+>
+> - D) é possível a transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra ou de um órgão para outro, desde que com prévia autorização por ato do chefe do Poder Executivo, com exceção daqueles relacionados às atividades de ciência, tecnologia e inovação, os quais necessitam de prévia autorização legislativa.
+>
+> - E) as emendas individuais ao projeto de lei orçamentária serão aprovadas no limite de 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida prevista no projeto encaminhado pelo Poder Executivo, sendo que a metade deste percentual será destinada a ações e serviços públicos de saúde.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 166** ▸ **§ 9º** · CF/88
+>
+> 📌 As emendas individuais limitam-se a ==1,2% da RCL==, com metade para saúde, e não ~~limite diferente~~.
+>
+> 🔑 emendas individuais · 1,2% · receita corrente líquida · saúde
+>
+> 🪤 As demais alternativas distorcem faculdade, prazo de alteração e autorização para transposição de recursos.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; só o Banco Central emite moeda.
+>
+> - Letra B: Errada; o Executivo deve, e não apenas pode, acompanhar o projeto.
+>
+> - Letra C: Errada; pode alterar enquanto não iniciada a votação.
+>
+> - Letra D: Errada; exige prévia autorização legislativa.
+>
 
-> **Como já foi cobrado — ESAF / 2007:** A respeito do tratamento constitucional das Finanças Públicas, assinale a opção correta. - A) Caberá a uma Comissão mista permanente de senadores e deputados examinar e emitir parecer sobre as contas apresentadas anualmente pelo Presidente da República. - B) Na omissão do Poder Executivo, compete ao Congresso Nacional iniciar o processo legislativo das matérias pertinentes ao Plano Plurianual, às Diretrizes Orçamentárias e aos Orçamentos Anuais. - C) Os recursos que, em decorrência de veto, emenda ou rejeição do projeto de lei orçamentária anual, ficarem sem despesas correspondentes poderão ser utilizados, conforme o caso, mediante créditos especiais ou suplementares, com prévia e específica autorização na lei complementar a que se refere o art. 165, § 9º, da Constituição de 1988. - D) Se o Presidente da República pretender alterar, após iniciada a votação, na Comissão mista, os projetos **Gabarito:** A. **Justificativa:** Comissão mista permanente de senadores e deputados examina e emite parecer sobre as contas anuais do Presidente da República.
+> **Como já foi cobrado — ESAF / 2007**
+>
+> A respeito do tratamento constitucional das Finanças Públicas, assinale a opção correta.
+>
+> - A) Caberá a uma Comissão mista permanente de senadores e deputados examinar e emitir parecer sobre as contas apresentadas anualmente pelo Presidente da República.
+>
+> - B) Na omissão do Poder Executivo, compete ao Congresso Nacional iniciar o processo legislativo das matérias pertinentes ao Plano Plurianual, às Diretrizes Orçamentárias e aos Orçamentos Anuais.
+>
+> - C) Os recursos que, em decorrência de veto, emenda ou rejeição do projeto de lei orçamentária anual, ficarem sem despesas correspondentes poderão ser utilizados, conforme o caso, mediante créditos especiais ou suplementares, com prévia e específica autorização na lei complementar a que se refere o art. 165, § 9º, da Constituição de 1988.
+>
+> - D) Se o Presidente da República pretender alterar, após iniciada a votação, na Comissão mista, os projetos de lei relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento anual e aos créditos adicionais, deverá enviar mensagem ao Congresso Nacional com a proposta de modificação.
+>
+> - E) Lei ordinária de iniciativa do Poder Executivo disporá sobre dívida pública externa e interna, incluída a das autarquias, fundações e demais entidades controladas pelo Poder Público.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 166** ▸ **§ 1º** · CF/88
+>
+> 📌 Comissão mista permanente de senadores e deputados examina e emite ==parecer== sobre as contas anuais do Presidente da República.
+>
+> 🔑 Comissão mista permanente · contas · Presidente da República · créditos especiais
+>
+> 🪤 Nas demais, trocam a competência legislativa e a iniciativa.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; a iniciativa das leis orçamentárias é do Presidente da República, e o Congresso não a assume por omissão.
+>
+> - Letra C: Errada; os recursos sem despesa por veto, emenda ou rejeição dependem de autorização legislativa na própria lei, sem exigir lei complementar.
+>
+> - Letra D: Errada; a mensagem de modificação só é possível enquanto não iniciada a votação na Comissão mista.
+>
+> - Letra E: Errada; dívida pública é matéria de lei complementar, não de lei ordinária.
+>
 
 > **Pegadinha provável:** As demais alternativas distorcem faculdade, prazo de alteração e autorização para transposição de recursos.
 
 **Palavras-chave:** lei complementar · direito financeiro · finanças públicas · normas gerais · dívida pública · banco central · união · disponibilidades de caixa
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2009 (5), 2024 (2), 2022 (2), 2017 (2), 2016 (2), 2004 (2), 2026 (1), 2021 (1), 2018 (1), 2013 (1), 2012 (1), 2011 (1), 2007 (1), 2006 (1), 2003 (1), 2002 (1) — total 25 |
-| FCC | 2002 (2), 2018 (1), 2015 (1), 2014 (1), 2009 (1), 2005 (1) — total 7 |
-| FGV | 2008 (4), 2022 (1), 2016 (1) — total 6 |
-| FAFIPA | 2023 (1), 2014 (1) — total 2 |
-| Instituto AOCP | 2023 (1), 2022 (1) — total 2 |
-| VUNESP | 2017 (1), 2011 (1) — total 2 |
-| ESAF | 2012 (1), 2007 (1) — total 2 |
-| Legalle | 2026 (1) — total 1 |
-| COGEPS UNIOESTE | 2026 (1) — total 1 |
-| AVANÇASP | 2023 (1) — total 1 |
-| EDUCA PB | 2020 (1) — total 1 |
-| IAUPE | 2019 (1) — total 1 |
-| IBFC | 2018 (1) — total 1 |
-| FUNDATEC | 2015 (1) — total 1 |
-| CEPERJ | 2011 (1) — total 1 |
-| FUNRIO | 2009 (1) — total 1 |
-| Com. Exam. | 2006 (1) — total 1 |
-| CEFOR | 1998 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -695,9 +1555,39 @@ XVI - organização, garantias, direitos e deveres das polícias civis.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2022:** A respeito do direito financeiro, observada a Constituição Federal de 1988 (CF), a Lei n.º 4.320/1964 e a jurisprudência do STF, julgue o item a seguir. Será constitucional lei estadual que discipline a transferência dos depósitos judiciais em dinheiro referentes a processos judiciais tributários, em trâmite perante o tribunal de justiça do respectivo ente federado, para conta única do Poder Executivo, com a finalidade de custeio de precatórios, considerada a competência constitucional concorrente do referido ente para legislar sobre direito financeiro. **Gabarito:** Errado. **Justificativa:** Lei estadual que transfere depósitos judiciais tributários ao Poder Executivo para custear precatórios é constitucional; o STF a considera inconstitucional.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> A respeito do direito financeiro, observada a Constituição Federal de 1988 (CF), a Lei n.º 4.320/1964 e a jurisprudência do STF, julgue o item a seguir. Será constitucional lei estadual que discipline a transferência dos depósitos judiciais em dinheiro referentes a processos judiciais tributários, em trâmite perante o tribunal de justiça do respectivo ente federado, para conta única do Poder Executivo, com a finalidade de custeio de precatórios, considerada a competência constitucional concorrente do referido ente para legislar sobre direito financeiro.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 24** · CF/88
+>
+> 📌 Lei estadual que transfere depósitos judiciais tributários ao ==Poder Executivo== para custear precatórios é ~~constitucional~~; o STF a considera inconstitucional.
+>
+> 🔑 depósitos judiciais · precatórios · lei estadual · conta única
+>
+> ⚠️ Depósitos de processos tributários envolvem normas gerais e processo, matérias da União.
+>
+> 💡 Depósito judicial não é receita do Estado.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2017:** Com referência ao direito financeiro, julgue o item seguinte. Os estados-membros e o Distrito Federal estão impedidos de editar normas gerais acerca da elaboração dos seus orçamentos, porque a CF atribui tal competência legislativa à União. **Gabarito:** Errado. **Justificativa:** Há competência concorrente: a União edita normas gerais e Estados e DF legislam sobre seus orçamentos, e não estão impedidos de normatizar.
+> **Como já foi cobrado — CEBRASPE / 2017**
+>
+> Com referência ao direito financeiro, julgue o item seguinte. Os estados-membros e o Distrito Federal estão impedidos de editar normas gerais acerca da elaboração dos seus orçamentos, porque a CF atribui tal competência legislativa à União.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 24** ▸ **II** · CF/88
+>
+> 📌 Há competência ==concorrente==: a União edita normas gerais e Estados e DF legislam sobre seus orçamentos, e não ~~estão impedidos~~ de normatizar.
+>
+> 🔑 normas gerais · elaboração dos seus orçamentos · Distrito Federal
+>
 
 **Art. 163 · CF**
 
@@ -734,9 +1624,57 @@ IX - condições e limites para concessão, ampliação ou prorrogação de ince
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2014:** A respeito do direito financeiro brasileiro, assinale a opção correta. - A) A CF atribui competência privativa à União para legislar sobre direito financeiro e fixa a competência concorrente da União, dos estados e do DF para legislar sobre orçamento. - B) Ao tratar da competência concorrente para legislar sobre orçamento, a CF não se referiu aos municípios, estando a doutrina majoritária posicionada no sentido de que o constituinte silenciou-se, razão pela qual os municípios não podem reivindicar tal competência. - C) Se um tribunal de justiça ou o MP não encaminharem as respectivas propostas orçamentárias dentro do prazo estabelecido na LDO, o Poder Executivo considerará, para fins de consolidação da proposta orçamentária anual, a média dos valores aprovados nas últimas duas leis orçamentárias, ajustados de acordo com os limites estipulados pela LDO vigente. - D) A Lei n.º 4.320/1964,  **Gabarito:** D. **Justificativa:** A Lei 4.320/1964 é lei ordinária recepcionada com status de lei complementar, só alterável por lei complementar e não por lei ordinária.
+> **Como já foi cobrado — CEBRASPE / 2014**
+>
+> A respeito do direito financeiro brasileiro, assinale a opção correta.
+>
+> - A) A CF atribui competência privativa à União para legislar sobre direito financeiro e fixa a competência concorrente da União, dos estados e do DF para legislar sobre orçamento.
+>
+> - B) Ao tratar da competência concorrente para legislar sobre orçamento, a CF não se referiu aos municípios, estando a doutrina majoritária posicionada no sentido de que o constituinte silenciou-se, razão pela qual os municípios não podem reivindicar tal competência.
+>
+> - C) Se um tribunal de justiça ou o MP não encaminharem as respectivas propostas orçamentárias dentro do prazo estabelecido na LDO, o Poder Executivo considerará, para fins de consolidação da proposta orçamentária anual, a média dos valores aprovados nas últimas duas leis orçamentárias, ajustados de acordo com os limites estipulados pela LDO vigente.
+>
+> - D) A Lei n.º 4.320/1964, apesar de ser lei ordinária, foi recepcionada pela CF com status de lei complementar, só podendo, hoje, ser alterada por lei dessa estatura.
+>
+> - E) A LRF dispõe, entre outras matérias, sobre finanças públicas, concessão de garantias pelas entidades públicas, operações de câmbio realizadas pelos entes federados e fiscalização das instituições financeiras estatais.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 163** · CF/88
+>
+> 📌 A Lei 4.320/1964 é lei ordinária ==recepcionada== com status de lei complementar, só alterável por lei complementar e não ~~por lei ordinária~~.
+>
+> 🔑 Lei n.º 4.320/1964 · recepcionada · lei complementar · direito financeiro
+>
+> 🪤 A competência sobre direito financeiro é concorrente, não privativa da União.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a competência sobre direito financeiro é concorrente.
+>
+> - Letra B: Errada; os Municípios legislam de forma suplementar no interesse local.
+>
+> - Letra C: Errada; a LDO e a LRF não fixam essa média.
+>
+> - Letra E: Errada; a LRF não regula fiscalização de instituições financeiras estatais.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2014:** No que se refere ao direito financeiro, julgue o próximo item. O instrumento legislativo exigido pela CF, na esfera federal, para dispor sobre normas de finanças públicas é sempre a lei complementar. **Gabarito:** Certo. **Justificativa:** Normas de finanças públicas na esfera federal são sempre veiculadas por lei complementar.
+> **Como já foi cobrado — CEBRASPE / 2014**
+>
+> No que se refere ao direito financeiro, julgue o próximo item. O instrumento legislativo exigido pela CF, na esfera federal, para dispor sobre normas de finanças públicas é sempre a lei complementar.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 163** · CF/1988
+>
+> 📌 Normas de ==finanças públicas== na esfera federal são sempre veiculadas por ==lei complementar==.
+>
+> 🔑 lei complementar · finanças públicas · esfera federal · CF
+>
 
 > **Pegadinha provável:** A competência sobre direito financeiro é concorrente, não privativa da União.
 
@@ -767,9 +1705,81 @@ II - o ==orçamento== de investimento das empresas em que a União, direta ou in
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2013:** À luz da CF, das normas gerais de direito financeiro e da jurisprudência do STF sobre a matéria, assinale a opção correta. - A) A prerrogativa da autonomia financeira dos poderes visa impedir o Poder Executivo de causar, em desfavor do Poder Judiciário, do Poder Legislativo e do MP, um estado de subordinação financeira capaz de comprometer, pela gestão arbitrária do orçamento, a independência político-jurídica dessas instituições. - B) Compete ao Congresso Nacional estabelecer os limites globais e as condições para o montante da dívida mobiliária dos estados, do DF e dos municípios. - C) As despesas empenhadas, não liquidadas e não pagas até 31 de dezembro são consideradas restos a pagar processados. - D) Caso não receba a proposta orçamentária no prazo fixado pela CF, o Poder Legislativo não poderá considerar como proposta a lei do orçamento vigente. - E) A CF não possui vedação express **Gabarito:** A. **Justificativa:** A autonomia financeira dos poderes impede o Executivo de subordinar Judiciário, Legislativo e MP pela gestão arbitrária do orçamento, e não dívida fixada pelo Congresso.
+> **Como já foi cobrado — CEBRASPE / 2013**
+>
+> À luz da CF, das normas gerais de direito financeiro e da jurisprudência do STF sobre a matéria, assinale a opção correta.
+>
+> - A) A prerrogativa da autonomia financeira dos poderes visa impedir o Poder Executivo de causar, em desfavor do Poder Judiciário, do Poder Legislativo e do MP, um estado de subordinação financeira capaz de comprometer, pela gestão arbitrária do orçamento, a independência político-jurídica dessas instituições.
+>
+> - B) Compete ao Congresso Nacional estabelecer os limites globais e as condições para o montante da dívida mobiliária dos estados, do DF e dos municípios.
+>
+> - C) As despesas empenhadas, não liquidadas e não pagas até 31 de dezembro são consideradas restos a pagar processados.
+>
+> - D) Caso não receba a proposta orçamentária no prazo fixado pela CF, o Poder Legislativo não poderá considerar como proposta a lei do orçamento vigente.
+>
+> - E) A CF não possui vedação expressa às chamadas caudas orçamentárias.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** · CF/88
+>
+> 📌 A ==autonomia financeira== dos poderes impede o Executivo de subordinar Judiciário, Legislativo e MP pela gestão arbitrária do orçamento, e não ~~dívida fixada pelo Congresso~~.
+>
+> 🔑 autonomia financeira · Poder Executivo · restos a pagar processados · caudas orçamentárias
+>
+> 🪤 Limites da dívida dos entes subnacionais são do Senado, e não do Congresso; restos processados já foram liquidados.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; limites da dívida dos entes subnacionais são do Senado.
+>
+> - Letra C: Errada; não liquidadas são restos a pagar não processados.
+>
+> - Letra D: Errada; o Legislativo pode considerar a lei vigente como proposta.
+>
+> - Letra E: Errada; a CF veda dispositivo estranho ao orçamento, as caudas.
+>
 
-> **Como já foi cobrado — VUNESP / 2018:** Além da Constituição Federal, são fundamentais para o subsistema jurídico de direito financeiro no Brasil a chamada Lei Geral de Orçamentos (LGO), de 1964, e a Lei de Responsabilidade Fiscal (LRF), de 2000. A respeito destas leis e de sua eficácia normativa, é correto afirmar que - A) ambas as leis foram editadas como leis complementares, apenas podendo ser modificadas por lei complementar posterior, em linha com o previsto na Constituição. - B) apenas a LGO foi editada como lei complementar, sendo a LRF decorrência da conversão em lei de Medida Provisória editada em 1999. - C) a LGO foi editada como Decreto-Lei, dada a sua origem e tramitação durante regime de exceção no Brasil. Não obstante, esta lei foi recepcionada pela Constituição de 1988 como lei ordinária, ou seja, como lei da mesma espécie da LRF. - D) a LGO foi editada como lei ordinária, sendo, porém, recepcionada pela Constit **Gabarito:** D. **Justificativa:** A LGO nasceu como lei ordinária e foi recepcionada como lei complementar; a LRF já nasceu complementar, e não decreto-lei.
+> **Como já foi cobrado — VUNESP / 2018**
+>
+> Além da Constituição Federal, são fundamentais para o subsistema jurídico de direito financeiro no Brasil a chamada Lei Geral de Orçamentos (LGO), de 1964, e a Lei de Responsabilidade Fiscal (LRF), de 2000. A respeito destas leis e de sua eficácia normativa, é correto afirmar que
+>
+> - A) ambas as leis foram editadas como leis complementares, apenas podendo ser modificadas por lei complementar posterior, em linha com o previsto na Constituição.
+>
+> - B) apenas a LGO foi editada como lei complementar, sendo a LRF decorrência da conversão em lei de Medida Provisória editada em 1999.
+>
+> - C) a LGO foi editada como Decreto-Lei, dada a sua origem e tramitação durante regime de exceção no Brasil. Não obstante, esta lei foi recepcionada pela Constituição de 1988 como lei ordinária, ou seja, como lei da mesma espécie da LRF.
+>
+> - D) a LGO foi editada como lei ordinária, sendo, porém, recepcionada pela Constituição de 1988 como lei complementar, em razão da matéria. A LRF, por sua vez, já foi editada como lei complementar.
+>
+> - E) os dispositivos previstos na LGO e na LRF são de cunho obrigatório apenas para a União Federal, servindo apenas de referência para os estados e municípios, os quais não se obrigam aos seus termos, em razão da autonomia federativa constitucional de que gozam.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** ▸ **§ 9º** · CF/88
+>
+> 📌 A LGO nasceu como ==lei ordinária== e foi recepcionada como lei complementar; a LRF já nasceu complementar, e não ~~decreto-lei~~.
+>
+> 🔑 Lei Geral de Orçamentos · Lei de Responsabilidade Fiscal · lei complementar · lei ordinária
+>
+> 🪤 A Lei 4.320 é de 1964 e não é lei complementar de origem; ela foi recepcionada com esse status.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a LGO foi editada como lei ordinária.
+>
+> - Letra B: Errada; a LRF é lei complementar, não conversão de MP.
+>
+> - Letra C: Errada; a LGO não é decreto-lei.
+>
+> - Letra E: Errada; as leis obrigam todos os entes.
+>
+> 💡 4.320: ordinária de origem, complementar por recepção.
+>
 
 > **Pegadinha provável:** Limites da dívida dos entes subnacionais são do Senado, e não do Congresso; restos processados já foram liquidados.
 
@@ -794,9 +1804,83 @@ VII - a concessão ou utilização de créditos ilimitados;
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2016:** Considerando o entendimento do Supremo Tribunal Federal sobre as normas gerais de direito financeiro e orçamento público, assinale a opção correta. - A) Não se admite o controle de constitucionalidade de medida provisória que autoriza a abertura de crédito extraordinário, pois os requisitos de relevância e urgência sujeitam-se à ampla discricionariedade do presidente da República. - B) Desde a edição da Emenda Constitucional n.º 62/2009, é inconstitucional a aplicação dos índices de remuneração da caderneta de poupança em correção monetária no regime de precatórios. - C) A vedação constitucional à vinculação da receita de impostos não se estende às taxas e contribuições instituídas por estados e municípios. - D) É constitucional norma estadual que atribui à assembleia legislativa a competência para aprovar acordos, convênios ou contratos que importem ônus não previsto na lei orçamentária **Gabarito:** C. **Justificativa:** A vedação constitucional de vincular receita é restrita a impostos; e não a taxas e contribuições, que podem ser vinculadas.
+> **Como já foi cobrado — CEBRASPE / 2016**
+>
+> Considerando o entendimento do Supremo Tribunal Federal sobre as normas gerais de direito financeiro e orçamento público, assinale a opção correta.
+>
+> - A) Não se admite o controle de constitucionalidade de medida provisória que autoriza a abertura de crédito extraordinário, pois os requisitos de relevância e urgência sujeitam-se à ampla discricionariedade do presidente da República.
+>
+> - B) Desde a edição da Emenda Constitucional n.º 62/2009, é inconstitucional a aplicação dos índices de remuneração da caderneta de poupança em correção monetária no regime de precatórios.
+>
+> - C) A vedação constitucional à vinculação da receita de impostos não se estende às taxas e contribuições instituídas por estados e municípios.
+>
+> - D) É constitucional norma estadual que atribui à assembleia legislativa a competência para aprovar acordos, convênios ou contratos que importem ônus não previsto na lei orçamentária.
+>
+> - E) A LDO disporá sobre as alterações na legislação tributária, excluídos os decretos e as resoluções que tratem de isenções, anistias ou remissões.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 167** ▸ **IV** · CF/1988
+>
+> 📌 A vedação constitucional de vincular receita é restrita a ==impostos==; e não ~~a taxas e contribuições~~, que podem ser vinculadas.
+>
+> 🔑 vinculação da receita de impostos · taxas · contribuições
+>
+> 🪤 Medida provisória de crédito extraordinário se sujeita a controle de constitucionalidade, e o tema de precatórios foi reformulado após a EC 62.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; crédito extraordinário por medida provisória se submete a controle de constitucionalidade.
+>
+> - Letra B: Errada; o STF afastou o índice da poupança por inconstitucionalidade parcial da regra.
+>
+> - Letra D: Errada; a norma estadual viola a separação de Poderes e a iniciativa do Executivo.
+>
+> - Letra E: Errada; a LDO dispõe sobre alterações na legislação tributária sem tal exclusão.
+>
+> 💡 Vinculação proibida: só imposto.
+>
 
-> **Como já foi cobrado — FGV / 2026:** O Estado de Alfa editou lei autorizando o Poder Executivo a utilizar percentual dos valores depositados judicial e extrajudicialmente em processos nos quais o ente estadual não figura como parte. Segundo a lei, os recursos seriam transferidos para conta centralizada, com destinação ao custeio de programas públicos e ao pagamento de obrigações estatais, assegurada a recomposição futura dos valores quando determinado o levantamento judicial. Nessa situação, é correto afirmar que: - A) os depósitos judiciais, enquanto vinculados a processos em curso, podem ser temporariamente utilizados pelo ente federado responsável pela organização do Poder Judiciário; - B) a lei estadual será válida se previr fundo de reserva, remuneração dos valores depositados e recomposição dos montantes quando houver ordem judicial de levantamento; - C) a utilização transitória dos depósitos não altera sua titularida **Gabarito:** E. **Justificativa:** A lei estadual invade competência privativa da União para legislar sobre direito civil e processual e usa compulsoriamente valores privados, e não técnica de gestão.
+> **Como já foi cobrado — FGV / 2026**
+>
+> O Estado de Alfa editou lei autorizando o Poder Executivo a utilizar percentual dos valores depositados judicial e extrajudicialmente em processos nos quais o ente estadual não figura como parte. Segundo a lei, os recursos seriam transferidos para conta centralizada, com destinação ao custeio de programas públicos e ao pagamento de obrigações estatais, assegurada a recomposição futura dos valores quando determinado o levantamento judicial. Nessa situação, é correto afirmar que:
+>
+> - A) os depósitos judiciais, enquanto vinculados a processos em curso, podem ser temporariamente utilizados pelo ente federado responsável pela organização do Poder Judiciário;
+>
+> - B) a lei estadual será válida se previr fundo de reserva, remuneração dos valores depositados e recomposição dos montantes quando houver ordem judicial de levantamento;
+>
+> - C) a utilização transitória dos depósitos não altera sua titularidade e constitui técnica de gestão financeira sujeita à competência suplementar dos estados;
+>
+> - D) a lei estadual somente será válida se a transferência dos depósitos para conta centralizada ocorrer mediante controle contábil do Tribunal de Justiça;
+>
+> - E) a lei estadual invade competência legislativa da União e implica uso compulsório de valores privados para custeio estatal.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 167** · CF/88
+>
+> 📌 A lei estadual ==invade competência== privativa da União para legislar sobre direito civil e processual e usa compulsoriamente valores privados, e não ~~técnica de gestão~~.
+>
+> 🔑 depósitos judiciais · competência legislativa da União · lei estadual · valores privados
+>
+> 🪤 Recomposição futura não torna a lei válida.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; depósitos de terceiros não são do ente.
+>
+> - Letra B: Errada; recomposição não valida a lei.
+>
+> - Letra C: Errada; a matéria é de competência da União.
+>
+> - Letra D: Errada; o controle do TJ não supre o vício.
+>
+> 💡 Depósito judicial não é receita estadual.
+>
 
 > **Pegadinha provável:** Medida provisória de crédito extraordinário se sujeita a controle de constitucionalidade, e o tema de precatórios foi reformulado após a EC 62.
 
@@ -823,9 +1907,63 @@ VIII - promover, no que couber, adequado ordenamento territorial, mediante plane
 IX - promover a proteção do patrimônio histórico-cultural local, observada a legislação e a ação fiscalizadora federal e estadual.
 
 
-> **Como já foi cobrado — CEBRASPE / 2016:** Considerando as disposições constitucionais pertinentes a finanças e orçamento, julgue o seguinte item. A competência legislativa municipal suplementar não se estende ao direito financeiro, uma vez que o constituinte, ao tratar da competência concorrente para legislar sobre tal matéria, não contemplou os municípios. **Gabarito:** Errado. **Justificativa:** Municípios podem legislar suplementarmente sobre direito financeiro, no que couber, apesar de não constarem na lista da competência concorrente: não se estende aos municípios é falso.
+> **Como já foi cobrado — CEBRASPE / 2016**
+>
+> Considerando as disposições constitucionais pertinentes a finanças e orçamento, julgue o seguinte item. A competência legislativa municipal suplementar não se estende ao direito financeiro, uma vez que o constituinte, ao tratar da competência concorrente para legislar sobre tal matéria, não contemplou os municípios.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 30** ▸ **II** · CF/88
+>
+> 📌 Municípios ==podem== legislar suplementarmente sobre direito financeiro, no que couber, apesar de não constarem na lista da competência concorrente: ~~não se estende~~ aos municípios é falso.
+>
+> 🔑 competência legislativa municipal suplementar · direito financeiro · competência concorrente · municípios
+>
+> ⚠️ A competência concorrente é de União, Estados e DF, mas o município suplementa a legislação federal e estadual no que couber, por causa do interesse local.
+>
+> 💡 Município não está na lista concorrente, mas suplementa no que couber.
+>
 
-> **Como já foi cobrado — FUNIVERSA / 2010:** O Poder Executivo de um município de um estado brasileiro encaminhou ao Legislativo local projeto de lei dispondo acerca de finanças públicas. A respeito disso, assinale a alternativa correta. - A) O município não tem competência para legislar sobre finanças públicas, pois é ela privativa do Congresso Nacional. - B) Havendo legislação federal, os estados e os municípios podem regular, de maneira suplementar, matéria de direito financeiro, de acordo com a Constituição Federal de 1988. - C) Cabe à União legislar sobre normas gerais de finanças públicas, não podendo as outras unidades da federação regular a matéria, mesmo na ausência de regulamentação pela União. - D) A edição pela União de norma geral que dispõe a respeito de finanças públicas deve ser feita por meio de lei ordinária. - E) Em se tratando de normas gerais de finanças púbicas, caso sobrevenha legislação federal sobre matéria **Gabarito:** B. **Justificativa:** Havendo lei federal de normas gerais, Estados e Municípios suplementam a matéria financeira, e não ficam impedidos de legislar.
+> **Como já foi cobrado — FUNIVERSA / 2010**
+>
+> O Poder Executivo de um município de um estado brasileiro encaminhou ao Legislativo local projeto de lei dispondo acerca de finanças públicas. A respeito disso, assinale a alternativa correta.
+>
+> - A) O município não tem competência para legislar sobre finanças públicas, pois é ela privativa do Congresso Nacional.
+>
+> - B) Havendo legislação federal, os estados e os municípios podem regular, de maneira suplementar, matéria de direito financeiro, de acordo com a Constituição Federal de 1988.
+>
+> - C) Cabe à União legislar sobre normas gerais de finanças públicas, não podendo as outras unidades da federação regular a matéria, mesmo na ausência de regulamentação pela União.
+>
+> - D) A edição pela União de norma geral que dispõe a respeito de finanças públicas deve ser feita por meio de lei ordinária.
+>
+> - E) Em se tratando de normas gerais de finanças púbicas, caso sobrevenha legislação federal sobre matéria que a lei municipal regulava, a lei municipal estará revogada.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 24** ▸ **I** e **Art. 30** ▸ **II** · CF/1988
+>
+> 📌 Havendo lei federal de normas gerais, Estados e Municípios ==suplementam== a matéria financeira, e não ~~ficam impedidos~~ de legislar.
+>
+> 🔑 legislação federal · suplementar · direito financeiro · normas gerais
+>
+> 🪤 Distrair com ideia de revogação da lei local, quando só há suspensão no que contrariar.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o Município pode legislar suplementarmente.
+>
+> - Letra C: Errada; sem lei federal, os demais entes podem legislar.
+>
+> - Letra D: Errada; normas gerais exigem lei complementar.
+>
+> - Letra E: Errada; a lei municipal não é revogada automaticamente.
+>
+> 💡 Município suplementa a lei federal e estadual.
+>
 
 > **Pegadinha provável:** Distrair com ideia de revogação da lei local, quando só há suspensão no que contrariar.
 
@@ -840,37 +1978,79 @@ IX - promover a proteção do patrimônio histórico-cultural local, observada a
 § 3º As disponibilidades de caixa da União serão depositadas no banco central; as dos Estados, do ==Distrito Federal==, dos Municípios e dos órgãos ou entidades do Poder Público e das empresas por ele controladas, em instituições financeiras oficiais, ressalvados os casos previstos em lei.
 
 
-> **Como já foi cobrado — IMA / 2016:** Sobre as finanças públicas na Constituição Federal, julgue os itens a seguir. ( ) Lei complementar disporá sobre dívida pública externa e interna, incluída a das autarquias, fundações e demais entidades controladas pelo Poder Público. ( ) A competência da União para emitir moeda será exercida exclusivamente pelo banco central. ( ) Decreto do governo federal disporá sobre emissão e resgate de títulos da dívida pública. Assinale a alternativa correta. - A) V,V,F - B) F,V,F - C) F,F,V - D) V,V,V **Gabarito:** A. **Justificativa:** Lei complementar dispõe sobre dívida pública; a emissão de moeda é do Banco Central; e título público não é por decreto.
+> **Como já foi cobrado — IMA / 2016**
+>
+> Sobre as finanças públicas na Constituição Federal, julgue os itens a seguir. ( ) Lei complementar disporá sobre dívida pública externa e interna, incluída a das autarquias, fundações e demais entidades controladas pelo Poder Público. ( ) A competência da União para emitir moeda será exercida exclusivamente pelo banco central. ( ) Decreto do governo federal disporá sobre emissão e resgate de títulos da dívida pública. Assinale a alternativa correta.
+>
+> - A) V,V,F
+>
+> - B) F,V,F
+>
+> - C) F,F,V
+>
+> - D) V,V,V
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 163** · **Art. 164** · CF/1988
+>
+> 📌 Lei complementar dispõe sobre dívida pública; a emissão de moeda é do ==Banco Central==; e título público não é por ~~decreto~~.
+>
+> 🔑 lei complementar · dívida pública externa e interna · banco central · decreto
+>
+> 🪤 Dar a decreto a disciplina da emissão e do resgate de títulos é erro.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; a primeira afirmativa é verdadeira.
+>
+> - Letra C: Errada; a primeira é verdadeira e a terceira é falsa.
+>
+> - Letra D: Errada; a terceira é falsa porque a emissão de títulos exige lei complementar.
+>
 
-> **Como já foi cobrado — FCC / 2014:** Com relação às Normas Gerais sobre Finanças Públicas em face da Constituição Federal de 1988, considere as seguintes afirmações: I. Lei ordinária federal disporá sobre concessão de garantias pelas entidades públicas e emissão e resgate de títulos da dívida pública. II. A competência da União para emitir moeda será exercida exclusivamente pelo banco central, sendo permitida a concessão indireta de empréstimos ao Tesouro Nacional e a qualquer órgão ou entidade que não seja instituição financeira. III. O banco central poderá comprar e vender títulos de emissão do Tesouro Nacional, com o objetivo de regular a oferta de moeda ou a taxa de juros. Está correto o que se afirma APENAS em - A) II e III. - B) I e III. - C) III. - D) II. - E) I. **Gabarito:** C. **Justificativa:** O banco central pode comprar e vender títulos do Tesouro Nacional para regular moeda ou juros, e não lei ordinária ou empréstimo ao Tesouro.
+> **Como já foi cobrado — FCC / 2014**
+>
+> Com relação às Normas Gerais sobre Finanças Públicas em face da Constituição Federal de 1988, considere as seguintes afirmações: I. Lei ordinária federal disporá sobre concessão de garantias pelas entidades públicas e emissão e resgate de títulos da dívida pública. II. A competência da União para emitir moeda será exercida exclusivamente pelo banco central, sendo permitida a concessão indireta de empréstimos ao Tesouro Nacional e a qualquer órgão ou entidade que não seja instituição financeira. III. O banco central poderá comprar e vender títulos de emissão do Tesouro Nacional, com o objetivo de regular a oferta de moeda ou a taxa de juros. Está correto o que se afirma APENAS em
+>
+> - A) II e III.
+>
+> - B) I e III.
+>
+> - C) III.
+>
+> - D) II.
+>
+> - E) I.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 164** · CF/1988
+>
+> 📌 O banco central pode ==comprar e vender títulos== do Tesouro Nacional para regular moeda ou juros, e não ~~lei ordinária~~ ou empréstimo ao Tesouro.
+>
+> 🔑 banco central · títulos de emissão do Tesouro Nacional · taxa de juros · emitir moeda
+>
+> 🪤 O item II é vedado: o banco central não pode conceder empréstimos ao Tesouro; o item I exige lei complementar.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o item II é falso, o banco central não empresta ao Tesouro.
+>
+> - Letra B: Errada; o item I exige lei complementar, não ordinária.
+>
+> - Letra D: Errada; o item II é falso.
+>
+> - Letra E: Errada; o item I é falso.
+>
 
 > **Pegadinha provável:** Dar a decreto a disciplina da emissão e do resgate de títulos é erro.
 
 **Palavras-chave:** lei complementar · normas gerais · direito financeiro · finanças públicas · competência concorrente · distrito federal · orçamento · competência legislativa plena
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2014 (4), 2013 (4), 2016 (3), 2009 (2), 2022 (1), 2017 (1), 2012 (1), 2011 (1), 2010 (1), 2007 (1), 2006 (1) — total 20 |
-| FCC | 2015 (2), 2014 (2), 2016 (1), 2012 (1), 2011 (1), 2007 (1), 2002 (1) — total 9 |
-| VUNESP | 2013 (2), 2018 (1), 2014 (1) — total 4 |
-| ESAF | 2010 (1), 2004 (1), 1998 (1) — total 3 |
-| QUADRIX | 2023 (2) — total 2 |
-| IBADE | 2023 (1), 2018 (1) — total 2 |
-| CPCV UERR | 2022 (1), 2016 (1) — total 2 |
-| FEPESE | 2014 (1), 2005 (1) — total 2 |
-| FGV | 2014 (1), 2026 (1) — total 2 |
-| Instituto Consulplan | 2023 (1) — total 1 |
-| IGEDUC | 2023 (1) — total 1 |
-| OBJETIVA CONCURSOS | 2021 (1) — total 1 |
-| NOSSO RUMO | 2021 (1) — total 1 |
-| IMA | 2016 (1) — total 1 |
-| DECEx | 2016 (1) — total 1 |
-| PUC PR | 2013 (1) — total 1 |
-| CC PGE | 2011 (1) — total 1 |
-| FUNIVERSA | 2010 (1) — total 1 |
-| SMA | 2003 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -950,9 +2130,43 @@ I - aquisição de imóveis, ou de bens de capital já em utilização;
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** A aquisição de um imóvel pronto para instalação de uma nova agência regional da Telebras classifica-se como despesa de capital na categoria de inversões financeiras. **Gabarito:** Certo. **Justificativa:** Imóvel pronto (já em utilização) é inversão financeira, despesa de capital; imóvel para obra é investimento.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> A aquisição de um imóvel pronto para instalação de uma nova agência regional da Telebras classifica-se como despesa de capital na categoria de inversões financeiras.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 12** ▸ **§ 5º** ▸ **I** · Lei 4.320/1964
+>
+> 📌 Imóvel pronto (já em utilização) é inversão financeira, despesa de capital; imóvel para obra é investimento.
+>
+> 🔑 inversões financeiras · imóvel pronto · despesa de capital
+>
+> ⚠️ A banca pode classificar o imóvel pronto como investimento.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Ao elaborar o termo de referência para a contratação de serviços de limpeza, um analista administrativo deve classificar a despesa como despesa corrente, no grupo “outras despesas correntes”, elemento “serviços de terceiros – pessoa jurídica”. **Gabarito:** Certo. **Justificativa:** Serviço de limpeza é manutenção de serviço, ou seja, despesa de custeio, logo corrente e não de capital.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Ao elaborar o termo de referência para a contratação de serviços de limpeza, um analista administrativo deve classificar a despesa como despesa corrente, no grupo “outras despesas correntes”, elemento “serviços de terceiros – pessoa jurídica”.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 12** ▸ **§ 1º** · Lei 4.320/1964
+>
+> 📌 ==Serviço de limpeza== é manutenção de serviço, ou seja, despesa ==de custeio==, logo ==corrente== e não de capital.
+>
+> 🔑 despesa corrente · outras despesas correntes · serviços de limpeza · serviços de terceiros
+>
+> ⚠️ O texto carregado confirma só a categoria corrente (custeio); o grupo "outras despesas correntes" e o elemento "serviços de terceiros" vêm da classificação por natureza da despesa, norma não carregada; conferir.
+>
+> 🪤 A banca pode classificar o serviço de limpeza como despesa de capital.
+>
+> 💡 Serviço contratado: corrente.
+>
 
 > **Pegadinha provável:** A banca pode classificar o serviço de limpeza como despesa de capital.
 
@@ -969,7 +2183,26 @@ I - aquisição de imóveis, ou de bens de capital já em utilização;
 § 4º - A classificação da receita obedecerá ao seguinte esquema: (Redação dada pelo Decreto Lei nº 1.939, de 1982)
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Considerando as classificações orçamentárias e a estrutura da receita e da despesa pública, julgue o próximo item, com base no disposto no Manual de Contabilidade Aplicada ao Setor Público (MCASP) bem como na Lei n.º 4.320/1964, no que couber. Recursos de convênio internacional para o financiamento de programa de intercâmbio de servidores, com custeio de passagens, diárias e hospedagem, devem ser classificados como “receita corrente”, na categoria “transferências correntes”, pois financiarão despesas correntes. **Gabarito:** Certo. **Justificativa:** Recurso de convênio destinado a despesa corrente é transferência corrente, logo receita corrente.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Considerando as classificações orçamentárias e a estrutura da receita e da despesa pública, julgue o próximo item, com base no disposto no Manual de Contabilidade Aplicada ao Setor Público (MCASP) bem como na Lei n.º 4.320/1964, no que couber. Recursos de convênio internacional para o financiamento de programa de intercâmbio de servidores, com custeio de passagens, diárias e hospedagem, devem ser classificados como “receita corrente”, na categoria “transferências correntes”, pois financiarão despesas correntes.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** ▸ **§ 1º** · Lei 4.320/1964
+>
+> 📌 Recurso de ==convênio== destinado a despesa corrente é ==transferência corrente==, logo receita corrente.
+>
+> 🔑 receita corrente · transferências correntes · despesas correntes · convênio internacional
+>
+> ⚠️ Se o convênio custeasse despesa de capital, a receita seria de capital.
+>
+> 🪤 A banca pode dizer que, por vir do exterior, a receita é de capital.
+>
+> 💡 Destino corrente, receita corrente.
+>
 
 > **Pegadinha provável:** A banca pode dizer que, por vir do exterior, a receita é de capital.
 
@@ -1000,7 +2233,20 @@ II - o orçamento de investimento das empresas em que a União, direta ou indire
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** Acerca de classificações orçamentárias, julgue o item a seguir. A esfera orçamentária identifica se a despesa pertence ao orçamento fiscal, ao da seguridade social ou ao de investimento das empresas estatais. **Gabarito:** Certo. **Justificativa:** A esfera orçamentária informa se a despesa integra o orçamento fiscal, da seguridade social ou de investimento das estatais.
+> **Como já foi cobrado (questão inédita)**
+>
+> Acerca de classificações orçamentárias, julgue o item a seguir. A esfera orçamentária identifica se a despesa pertence ao orçamento fiscal, ao da seguridade social ou ao de investimento das empresas estatais.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** ▸ **§ 5º** · CF/1988
+>
+> 📌 A ==esfera== orçamentária informa se a despesa integra o orçamento ==fiscal==, da seguridade social ou de investimento das estatais.
+>
+> 🔑 esfera orçamentária · orçamento fiscal · seguridade social · investimento
+>
 
 **Art. 2 · Lei 4.320**
 
@@ -1025,7 +2271,38 @@ II - Quadros demonstrativos da despesa, na forma dos Anexos nºs 6 a 9;
 III - Quadro demonstrativo do programa anual de trabalho do Govêrno, em têrmos de realização de obras e de prestação de serviços.
 
 
-> **Como já foi cobrado — FAPEU / 2005:** Analise as afirmativas abaixo sobre orçamento público no Brasil. I - Tecnicamente os chamados “cortes lineares” tomam na devida conta a finalidade da classificação funcional-programática da despesa, embora prejudiquem as propostas orçamentárias realistas. II - A nova classificação funcional estabelecida em 1999 não preservou, na sua lógica de aplicação, a matricialidade da classificação funcional-programática anterior, ou seja, as subfunções não podem ser combinadas com funções diferentes daquelas a que estejam vinculadas. III - A aquisição de um imóvel pronto é classificada como “inversão financeira”; já a construção de um prédio para abrigar serviços administrativos é classificada como um “investimento”. Assinale a alternativa CORRETA. - A) Apenas a afirmativa III é verdadeira. - B) Apenas as afirmativas II e III são verdadeiras. - C) Apenas a afirmativa I é verdadeira. - D) Todas as a **Gabarito:** A. **Justificativa:** Imóvel pronto é inversão financeira; construção de prédio é investimento.
+> **Como já foi cobrado — FAPEU / 2005**
+>
+> Analise as afirmativas abaixo sobre orçamento público no Brasil. I - Tecnicamente os chamados “cortes lineares” tomam na devida conta a finalidade da classificação funcional-programática da despesa, embora prejudiquem as propostas orçamentárias realistas. II - A nova classificação funcional estabelecida em 1999 não preservou, na sua lógica de aplicação, a matricialidade da classificação funcional-programática anterior, ou seja, as subfunções não podem ser combinadas com funções diferentes daquelas a que estejam vinculadas. III - A aquisição de um imóvel pronto é classificada como “inversão financeira”; já a construção de um prédio para abrigar serviços administrativos é classificada como um “investimento”. Assinale a alternativa CORRETA.
+>
+> - A) Apenas a afirmativa III é verdadeira.
+>
+> - B) Apenas as afirmativas II e III são verdadeiras.
+>
+> - C) Apenas a afirmativa I é verdadeira.
+>
+> - D) Todas as afirmativas são verdadeiras.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · Lei 4.320/1964
+>
+> 📌 Imóvel pronto é ==inversão financeira==; construção de prédio é investimento.
+>
+> 🔑 inversão financeira · investimento · classificação funcional · cortes lineares
+>
+> 🪤 Cortes lineares ignoram a classificação funcional-programática.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; o item II é falso, pois a classificação de 1999 permite combinar subfunções com funções diversas.
+>
+> - Letra C: Errada; cortes lineares desprezam a finalidade da classificação funcional-programática, e o item I é falso.
+>
+> - Letra D: Errada; os itens I e II são falsos.
+>
 
 > **Pegadinha provável:** Cortes lineares ignoram a classificação funcional-programática.
 
@@ -1034,21 +2311,48 @@ III - Quadro demonstrativo do programa anual de trabalho do Govêrno, em têrmos
 **Art. 15.** Serão consideradas não autorizadas, irregulares e lesivas ao patrimônio público a geração de despesa ou assunção de obrigação que não atendam o disposto nos arts. 16 e 17.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Assinale a opção correta em relação à despesa pública. - A) O empenho deve ser realizado posteriormente à efetivação da despesa, uma vez que ele é o instrumento de programação e controle dos gastos públicos. - B) As subvenções sociais e as subvenções econômicas são classificadas, respectivamente, como despesa corrente e despesa de capital. - C) A despesa de capital pode ser considerada despesa obrigatória de caráter continuado. - D) É considerada não autorizada, irregular e lesiva ao patrimônio público a geração de despesas que não atendam aos requisitos da Lei de Responsabilidade Fiscal. - E) A despesa reconhecida e identificada pela administração pública após o encerramento do exercício financeiro deverá ser inscrita em restos a pagar. **Gabarito:** D. **Justificativa:** Despesa que não cumpre os requisitos da LRF é não autorizada, irregular e lesiva ao patrimônio público, e não mera falha formal.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Assinale a opção correta em relação à despesa pública.
+>
+> - A) O empenho deve ser realizado posteriormente à efetivação da despesa, uma vez que ele é o instrumento de programação e controle dos gastos públicos.
+>
+> - B) As subvenções sociais e as subvenções econômicas são classificadas, respectivamente, como despesa corrente e despesa de capital.
+>
+> - C) A despesa de capital pode ser considerada despesa obrigatória de caráter continuado.
+>
+> - D) É considerada não autorizada, irregular e lesiva ao patrimônio público a geração de despesas que não atendam aos requisitos da Lei de Responsabilidade Fiscal.
+>
+> - E) A despesa reconhecida e identificada pela administração pública após o encerramento do exercício financeiro deverá ser inscrita em restos a pagar.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 15** · LC 101/2000
+>
+> 📌 Despesa que não cumpre os requisitos da LRF é ==não autorizada, irregular e lesiva== ao patrimônio público, e não ~~mera falha formal~~.
+>
+> 🔑 empenho · despesa obrigatória de caráter continuado · restos a pagar · subvenções sociais
+>
+> 🪤 Empenho é prévio, subvenções são despesas correntes e despesa de exercício encerrado não vira restos a pagar.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o empenho é prévio à realização da despesa.
+>
+> - Letra B: Errada; ambas as subvenções são despesas correntes, na categoria de transferências correntes.
+>
+> - Letra C: Errada; a despesa obrigatória de caráter continuado é espécie de despesa corrente.
+>
+> - Letra E: Errada; a despesa reconhecida após o encerramento é despesa de exercícios anteriores, e não restos a pagar.
+>
+> 💡 Sem requisito da LRF = despesa lesiva.
+>
 
 > **Pegadinha provável:** Empenho é prévio, subvenções são despesas correntes e despesa de exercício encerrado não vira restos a pagar.
 
 **Palavras-chave:** classificação funcional · despesa pública · despesa corrente · despesa de capital · função · programas · subfunção · projeto
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (6), 2007 (1), 2024 (1) — total 8 |
-| Elaboração própria | 2026 (6) — total 6 |
-| NOSSO RUMO | 2021 (1) — total 1 |
-| SSOA UFBA | 2008 (1) — total 1 |
-| FAPEU | 2005 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -1113,9 +2417,63 @@ Pelo art. 100 da CF, os pagamentos devidos pelas Fazendas Públicas em virtude d
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Cada uma das opções a seguir apresenta uma situação hipotética seguida de uma assertiva a ser julgada em relação a precatórios. Assinale a opção cuja assertiva é correta, consoante a jurisprudência do STF. - A) Um credor solicitou a expedição de um precatório complementar depois de ter identificado um erro material de cálculo no precatório já expedido e pago pelo estado. Nessa situação, é vedada a expedição de precatório complementar para fins de correçã{o} do erro material no cálculo original, devendo o credor ajuizar nova ação de cobrança. - B) Por decisão judicial, foram bloqueadas, para pagamento de verbas trabalhistas, as contas de uma sociedade de economia mista de saneamento que fornece água encanada em regime de exclusividade e possui previsão estatutária de distribuição de dividendos aos acionistas minoritários. Nesse caso, a empresa, apesar de estatal, não faz jus ao regime de  **Gabarito:** B. **Justificativa:** Sociedade de economia mista que atua com finalidade lucrativa e distribui dividendos não goza do regime de precatórios, segundo o STF.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Cada uma das opções a seguir apresenta uma situação hipotética seguida de uma assertiva a ser julgada em relação a precatórios. Assinale a opção cuja assertiva é correta, consoante a jurisprudência do STF.
+>
+> - A) Um credor solicitou a expedição de um precatório complementar depois de ter identificado um erro material de cálculo no precatório já expedido e pago pelo estado. Nessa situação, é vedada a expedição de precatório complementar para fins de correçã{o} do erro material no cálculo original, devendo o credor ajuizar nova ação de cobrança.
+>
+> - B) Por decisão judicial, foram bloqueadas, para pagamento de verbas trabalhistas, as contas de uma sociedade de economia mista de saneamento que fornece água encanada em regime de exclusividade e possui previsão estatutária de distribuição de dividendos aos acionistas minoritários. Nesse caso, a empresa, apesar de estatal, não faz jus ao regime de precatórios, uma vez que a finalidade primária de distribuição de lucros afasta a aplicação do art. 100 da Constituição Federal de 1988.
+>
+> - C) O estado X, que enfrenta grave crise fiscal e está com o pagamento de precatórios em atraso há três anos, realizou a desapropriação de um imóvel particular para construir uma escola, contudo o proprietário do imóvel questionou, em juízo, o valor já indenizado, e o juiz fixou uma complementação da indenização. Na desapropriação mencionada, o pagamento da complementação da indenização deve-se submeter ao sistema de precatórios, independentemente do atraso no pagamento de precatórios pelo ente federativo.
+>
+> - D) Um credor de um contrato administrativo de fornecimento de merenda escolar obteve liminar que determinou o arresto imediato de verbas do tesouro estadual, sob o argumento de que a verba seria necessária para manter o serviço alimentar essencial. Nesse caso, o valor deve ser imediatamente transferido para o fornecedor, de modo que não haja interrupção no fornecimento das merendas.
+>
+> - E) Tribunal de justiça estadual aplicou a taxa SELIC para fins de recomposição durante o chamado período de graça, entre a expedição e o final do exercício seguinte de um precatório expedido em 2024. É legítima a aplicação da taxa SELIC durante o período de graça constitucional para a correção integral do valor devido ao credor do precatório, ante da demora estatal.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 100** · CF/88
+>
+> 📌 Sociedade de economia mista que atua com ==finalidade lucrativa== e distribui dividendos não goza do regime de precatórios, segundo o STF.
+>
+> 🔑 sociedade de economia mista · distribuição de dividendos · precatórios · STF
+>
+> ⚠️ O STF admite precatórios para estatais prestadoras de serviço público essencial, sem fins lucrativos e em regime não concorrencial.
+>
+> 🪤 Achar que toda estatal de serviço essencial tem precatório, esquecendo o critério do lucro.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o erro material pode ser corrigido por precatório complementar, sem nova ação.
+>
+> - Letra C: Errada; a complementação de indenização por desapropriação tem de ser quitada em precatório, sem o ponto sobre o atraso do ente que a alternativa sustenta.
+>
+> - Letra D: Errada; verba pública não pode ser sequestrada fora das hipóteses constitucionais.
+>
+> - Letra E: Errada; no período de graça não incide a SELIC para correção integral, apenas a regra constitucional vigente.
+>
+> 💡 Lucro afasta precatório.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** A respeito das normas gerais de direito financeiro, considerada a Lei n.º 4.320/1964, e da disciplina constitucional dos precatórios, em atenção ao entendimento do STF, julgue o item a seguir. É legítimo o sequestro de verba pública para o pagamento de precatórios quando verificada a preterição no direito de precedência do credor. **Gabarito:** Certo. **Justificativa:** Havendo preterição do direito de precedência do credor, é legítimo o sequestro da quantia necessária ao pagamento.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> A respeito das normas gerais de direito financeiro, considerada a Lei n.º 4.320/1964, e da disciplina constitucional dos precatórios, em atenção ao entendimento do STF, julgue o item a seguir. É legítimo o sequestro de verba pública para o pagamento de precatórios quando verificada a preterição no direito de precedência do credor.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 100** ▸ **§ 6º** · CF/88
+>
+> 📌 Havendo ==preterição== do direito de precedência do credor, é legítimo o sequestro da quantia necessária ao pagamento.
+>
+> 🔑 sequestro · precatórios · preterição · precedência
+>
+> 💡 Preterição gera sequestro.
+>
 
 > **Pegadinha provável:** Achar que toda estatal de serviço essencial tem precatório, esquecendo o critério do lucro.
 
@@ -1144,9 +2502,81 @@ IV - metodologia de apuração dos resultados primário e nominal.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — IDHTEC / 2023:** Acerca dos precatórios judiciais, não se pode afirmar: - A) O precatório judicial consiste na comunicação de uma decisão judicial enviada pelo juiz da comarca ao presidente do Tribunal de Justiça. Isso ocorre para que o presidente solicite o pagamento de uma quantia certa. - B) Os precatórios judiciais podem ser expedidos em face da condenação de entes da administração direta, de autarquias e fundações regidas pelo direito público. - C) Os precatórios judiciais não pagos durante a execução do orçamento em que houverem sido incluídos integram a dívida pública mobiliária, para todos os fins. - D) É obrigatória a inclusão no orçamento das entidades de direito público de verba necessária ao pagamento de seus débitos oriundos de sentenças transitadas em julgado constantes de precatórios judiciários apresentados até 2 de abril, fazendo-se o pagamento até o final do exercício seguinte, quando t **Gabarito:** C. **Justificativa:** Precatórios não pagos no orçamento em que foram incluídos integram a dívida consolidada, para fins de limites, e não dívida mobiliária.
+> **Como já foi cobrado — IDHTEC / 2023**
+>
+> Acerca dos precatórios judiciais, não se pode afirmar:
+>
+> - A) O precatório judicial consiste na comunicação de uma decisão judicial enviada pelo juiz da comarca ao presidente do Tribunal de Justiça. Isso ocorre para que o presidente solicite o pagamento de uma quantia certa.
+>
+> - B) Os precatórios judiciais podem ser expedidos em face da condenação de entes da administração direta, de autarquias e fundações regidas pelo direito público.
+>
+> - C) Os precatórios judiciais não pagos durante a execução do orçamento em que houverem sido incluídos integram a dívida pública mobiliária, para todos os fins.
+>
+> - D) É obrigatória a inclusão no orçamento das entidades de direito público de verba necessária ao pagamento de seus débitos oriundos de sentenças transitadas em julgado constantes de precatórios judiciários apresentados até 2 de abril, fazendo-se o pagamento até o final do exercício seguinte, quando terão seus valores atualizados monetariamente.
+>
+> - E) O credor poderá ceder, total ou parcialmente, seus créditos em precatórios a terceiros, independentemente da concordância do devedor.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 30** ▸ **§ 7º** · LC 101/2000
+>
+> 📌 Precatórios não pagos no orçamento em que foram incluídos integram a ==dívida consolidada==, para fins de limites, e não ~~dívida mobiliária~~.
+>
+> 🔑 precatórios judiciais · dívida mobiliária · dívida pública
+>
+> 🪤 A questão pede a alternativa que NÃO se pode afirmar; a C troca dívida consolidada por mobiliária.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a descrição do precatório como comunicação ao presidente do tribunal está correta.
+>
+> - Letra B: Errada; a afirmação sobre administração direta, autarquias e fundações públicas está correta.
+>
+> - Letra D: Errada; a regra de inclusão no orçamento com prazo de pagamento está correta.
+>
+> - Letra E: Errada; a cessão independe de concordância do devedor, portanto o enunciado é correto.
+>
 
-> **Como já foi cobrado — VUNESP / 2022:** Com base na legislação financeira nacional, é correto afirmar sobre o tratamento dispensado aos precatórios judiciais: - A) são tratados como despesas de capital, independentemente da natureza da controvérsia judicial que tenha provocado a geração do precatório. - B) têm a mesma força executória das chamadas “despesas de exercícios anteriores – DEA”. - C) são considerados como dívida pública para todos os fins jurídicos, inclusive em relação à possibilidade de apresentação de emendas parlamentares ao projeto de lei orçamentária visando a redução do montante proposto para seu pagamento. - D) é permitido o seu pagamento mediante sistema de leilão reverso junto aos credores, desde que respeitado o deságio máximo equivalente a 60% do valor de face atualizado do precatório. - E) os precatórios não pagos durante a execução do orçamento em que houverem sido incluídos integram a dívida consolida **Gabarito:** E. **Justificativa:** Precatórios não pagos no orçamento em que foram incluídos integram a dívida consolidada para fins de limites ao endividamento, e não dívida mobiliária.
+> **Como já foi cobrado — VUNESP / 2022**
+>
+> Com base na legislação financeira nacional, é correto afirmar sobre o tratamento dispensado aos precatórios judiciais:
+>
+> - A) são tratados como despesas de capital, independentemente da natureza da controvérsia judicial que tenha provocado a geração do precatório.
+>
+> - B) têm a mesma força executória das chamadas “despesas de exercícios anteriores – DEA”.
+>
+> - C) são considerados como dívida pública para todos os fins jurídicos, inclusive em relação à possibilidade de apresentação de emendas parlamentares ao projeto de lei orçamentária visando a redução do montante proposto para seu pagamento.
+>
+> - D) é permitido o seu pagamento mediante sistema de leilão reverso junto aos credores, desde que respeitado o deságio máximo equivalente a 60% do valor de face atualizado do precatório.
+>
+> - E) os precatórios não pagos durante a execução do orçamento em que houverem sido incluídos integram a dívida consolidada, para fins de aplicação dos limites ao endividamento público.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 30** ▸ **§ 7º** · LC 101/2000
+>
+> 📌 Precatórios não pagos no orçamento em que foram incluídos integram a ==dívida consolidada== para fins de limites ao endividamento, e não ~~dívida mobiliária~~.
+>
+> 🔑 precatórios não pagos · dívida consolidada · limites ao endividamento · execução do orçamento
+>
+> 🪤 Precatório não é dívida pública para todos os fins; só entra na consolidada para os limites.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a classificação depende da natureza da despesa que originou o precatório.
+>
+> - Letra B: Errada; precatório e despesa de exercícios anteriores têm tratamentos distintos.
+>
+> - Letra C: Errada; a equiparação à dívida vale para os limites, não para todos os fins, e emenda para reduzir a dotação é inadmissível.
+>
+> - Letra D: Errada; o leilão com deságio foi afastado pelo STF.
+>
+> 💡 Precatório vencido soma na dívida consolidada.
+>
 
 > **Pegadinha provável:** A questão pede a alternativa que NÃO se pode afirmar; a C troca dívida consolidada por mobiliária.
 
@@ -1161,9 +2591,77 @@ II - trinta salários-mínimos, perante a Fazenda dos Municípios. (Incluído pe
 Parágrafo único. Se o valor da execução ultrapassar o estabelecido neste artigo, o pagamento far-se-á, sempre, por meio de ==precatório==, sendo facultada à parte exeqüente a renúncia ao crédito do valor excedente, para que possa optar pelo pagamento do saldo sem o ==precatório==, da forma prevista no § 3º do art. 100. (Incluído pela Emenda Constitucional nº 37, de 2002)
 
 
-> **Como já foi cobrado — FAUEL / 2019:** Sobre o tema da execução contra a Fazenda Pública, especialmente a respeito dos precatórios, assinale a alternativa INCORRETA. - A) Os Estados-membros e os Municípios não podem editar leis reduzindo a quantia considerada como de pequeno valor, para fins de requisição de pequeno valor, contrariando os patamares previstos expressamente nos Atos das Disposições Constitucionais Transitórias da Constituição Federal. - B) Os pagamentos devidos pelas Fazendas Públicas Federal, Estaduais, Distrital e Municipais, em virtude de sentença judiciária, far-se-ão exclusivamente na ordem cronológica de apresentação dos precatórios e à conta dos créditos respectivos, proibida a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos adicionais abertos para este fim. - C) Conforme a Constituição da República, são considerados de pequeno valor, para fins de submissão ou não ao regime de **Gabarito:** A. **Justificativa:** Estados e municípios podem editar leis fixando valor de pequeno valor menor, com piso do maior benefício do regime geral, e não ficam presos aos patamares do ADCT.
+> **Como já foi cobrado — FAUEL / 2019**
+>
+> Sobre o tema da execução contra a Fazenda Pública, especialmente a respeito dos precatórios, assinale a alternativa INCORRETA.
+>
+> - A) Os Estados-membros e os Municípios não podem editar leis reduzindo a quantia considerada como de pequeno valor, para fins de requisição de pequeno valor, contrariando os patamares previstos expressamente nos Atos das Disposições Constitucionais Transitórias da Constituição Federal.
+>
+> - B) Os pagamentos devidos pelas Fazendas Públicas Federal, Estaduais, Distrital e Municipais, em virtude de sentença judiciária, far-se-ão exclusivamente na ordem cronológica de apresentação dos precatórios e à conta dos créditos respectivos, proibida a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos adicionais abertos para este fim.
+>
+> - C) Conforme a Constituição da República, são considerados de pequeno valor, para fins de submissão ou não ao regime de precatório os débitos que tenham valor igual ou inferior a quarenta salários-mínimos, perante a Fazenda dos Estados e do Distrito Federal.
+>
+> - D) Conforme a Constituição da República, são considerados de pequeno valor, para fins de submissão ou não ao regime de precatório os débitos que tenham valor igual ou inferior a trinta salários-mínimos, perante a Fazenda dos Municípios.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 87** · ADCT
+>
+> 📌 Estados e municípios ==podem editar leis== fixando valor de pequeno valor menor, com piso do maior benefício do regime geral, e não ~~ficam presos~~ aos patamares do ADCT.
+>
+> 🔑 pequeno valor · Estados-membros · Municípios · salários-mínimos
+>
+> ⚠️ Os patamares do ADCT valem apenas enquanto não houver lei própria do ente.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; a afirmação reproduz a regra constitucional, logo não é a incorreta.
+>
+> - Letra C: Errada; a afirmação é correta, pois o ADCT fixa 40 salários mínimos para estados e DF.
+>
+> - Letra D: Errada; a afirmação é correta, pois o ADCT fixa 30 salários mínimos para municípios.
+>
 
-> **Como já foi cobrado — FCC / 2005:** Na execução de crédito de pequeno valor contra a Fazenda Pública, assim definido com base no art. 87 do ADCT, é procedimento juridicamente correto - A) ingressar com ação de execução contra a Fazenda Pública. - B) como não cabe ação de execução, ingressar com ação de cobrança, pelo rito ordinário. - C) pedir expedição de ofício do juiz ou formular requerimento à Fazenda Pública para liberar o montante da execução. - D) solicitar expedição de precatório. - E) solicitar precatório alimentar. **Gabarito:** C. **Justificativa:** Crédito de pequeno valor dispensa precatório: basta requisição direta de pagamento por ofício do juiz, e não precatório.
+> **Como já foi cobrado — FCC / 2005**
+>
+> Na execução de crédito de pequeno valor contra a Fazenda Pública, assim definido com base no art. 87 do ADCT, é procedimento juridicamente correto
+>
+> - A) ingressar com ação de execução contra a Fazenda Pública.
+>
+> - B) como não cabe ação de execução, ingressar com ação de cobrança, pelo rito ordinário.
+>
+> - C) pedir expedição de ofício do juiz ou formular requerimento à Fazenda Pública para liberar o montante da execução.
+>
+> - D) solicitar expedição de precatório.
+>
+> - E) solicitar precatório alimentar.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 87** · ADCT
+>
+> 📌 Crédito de pequeno valor dispensa precatório: basta ==requisição direta== de pagamento por ofício do juiz, e não ~~precatório~~.
+>
+> 🔑 pequeno valor · art. 87 do ADCT · Fazenda Pública · expedição de ofício
+>
+> 🪤 Dispensa de precatório não elimina a execução; muda só a forma de pagamento.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; no pequeno valor a execução segue sem precatório, com requisição direta do pagamento.
+>
+> - Letra B: Errada; cabe execução contra a Fazenda, e o pequeno valor não exige ação de cobrança.
+>
+> - Letra D: Errada; pequeno valor dispensa precatório.
+>
+> - Letra E: Errada; o pequeno valor dispensa precatório, inclusive alimentar.
+>
+> 💡 Pequeno valor = RPV, sem fila.
+>
 
 > **Pegadinha provável:** Dispensa de precatório não elimina a execução; muda só a forma de pagamento.
 
@@ -1184,7 +2682,44 @@ IV - divulgação no Portal de Transparência, em formato aberto e padronizado, 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Julgue os próximos itens, referentes à execução orçamentária e financeira. I A Lei de Responsabilidade Fiscal estabelece que a execução orçamentária e financeira identificará os beneficiários de pagamento de sentenças judiciais. II Cabe ao devedor do precatório o registro de um ativo junto ao tribunal de justiça, até que este efetue o devido pagamento ao credor em seu nome. III A unidade gestora somente poderá utilizar os recursos para pagamento dos precatórios em nome do devedor, não podendo deles livremente dispor. Assinale a opção correta. - A) Apenas o item I está certo. - B) Apenas o item III está certo. - C) Apenas os itens I e II estão certos. - D) Apenas os itens II e III estão certos. - E) Todos os itens estão certos. **Gabarito:** E. **Justificativa:** Os três itens estão certos: a execução identifica os beneficiários de sentenças judiciais, o devedor registra o ativo vinculado e a unidade gestora não dispõe livremente dos recursos, e não só alguns itens.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Julgue os próximos itens, referentes à execução orçamentária e financeira. I A Lei de Responsabilidade Fiscal estabelece que a execução orçamentária e financeira identificará os beneficiários de pagamento de sentenças judiciais. II Cabe ao devedor do precatório o registro de um ativo junto ao tribunal de justiça, até que este efetue o devido pagamento ao credor em seu nome. III A unidade gestora somente poderá utilizar os recursos para pagamento dos precatórios em nome do devedor, não podendo deles livremente dispor. Assinale a opção correta.
+>
+> - A) Apenas o item I está certo.
+>
+> - B) Apenas o item III está certo.
+>
+> - C) Apenas os itens I e II estão certos.
+>
+> - D) Apenas os itens II e III estão certos.
+>
+> - E) Todos os itens estão certos.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 48** · LC 101/2000
+>
+> 📌 Os três itens estão certos: a execução identifica os ==beneficiários== de sentenças judiciais, o devedor registra o ativo vinculado e a unidade gestora ==não dispõe livremente== dos recursos, e não ~~só alguns itens~~.
+>
+> 🔑 sentenças judiciais · unidade gestora · precatórios · livremente dispor
+>
+> 🪤 Achar que o registro de ativo ou a restrição de uso dos recursos seriam falsos leva a marcar só parte dos itens.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; os itens II e III também estão certos, então não só o item I.
+>
+> - Letra B: Errada; os itens I e II também estão certos, então não só o item III.
+>
+> - Letra C: Errada; o item III também está certo, pois a unidade gestora não dispõe livremente dos recursos.
+>
+> - Letra D: Errada; o item I também está certo, pois a execução identifica os beneficiários de sentenças judiciais.
+>
+> 💡 Beneficiário identificado, ativo registrado, recurso vinculado: tudo certo.
+>
 
 > **Pegadinha provável:** Achar que o registro de ativo ou a restrição de uso dos recursos seriam falsos leva a marcar só parte dos itens.
 
@@ -1215,7 +2750,38 @@ II - o orçamento de investimento das empresas em que a União, direta ou indire
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Legalle / 2026:** Um Município foi condenado judicialmente ao pagamento de uma vultosa quantia a um servidor público aposentado, decorrente de revisão de proventos. A sentença transitou em julgado e o precatório foi apresentado ao tribunal até o dia 2 de abril de 2026. Paralelamente, a Câmara Municipal analisa o projeto de Lei de Diretrizes Orçamentárias (LDO). Com base nas normas constitucionais de Direito Financeiro, assinale a alternativa CORRETA. - A) O precatório apresentado até 2 de abril deverá ser incluído no orçamento do exercício seguinte, sendo o pagamento realizado, obrigatoriamente, até o final do exercício em que foi incluído, com valores atualizados. - B) Os débitos de natureza alimentícia cujos titulares tenham 60 (sessenta) anos de idade serão pagos com preferência sobre todos os demais débitos, até o valor equivalente ao quíntuplo fixado em lei para as obrigações de pequeno valor (RPV).  **Gabarito:** C. **Justificativa:** A LDO compreende metas e prioridades da Administração, inclusive despesas de capital, e dispõe sobre alterações na legislação tributária, e não pagamento obrigatório no mesmo exercício.
+> **Como já foi cobrado — Legalle / 2026**
+>
+> Um Município foi condenado judicialmente ao pagamento de uma vultosa quantia a um servidor público aposentado, decorrente de revisão de proventos. A sentença transitou em julgado e o precatório foi apresentado ao tribunal até o dia 2 de abril de 2026. Paralelamente, a Câmara Municipal analisa o projeto de Lei de Diretrizes Orçamentárias (LDO). Com base nas normas constitucionais de Direito Financeiro, assinale a alternativa CORRETA.
+>
+> - A) O precatório apresentado até 2 de abril deverá ser incluído no orçamento do exercício seguinte, sendo o pagamento realizado, obrigatoriamente, até o final do exercício em que foi incluído, com valores atualizados.
+>
+> - B) Os débitos de natureza alimentícia cujos titulares tenham 60 (sessenta) anos de idade serão pagos com preferência sobre todos os demais débitos, até o valor equivalente ao quíntuplo fixado em lei para as obrigações de pequeno valor (RPV).
+>
+> - C) A Lei de Diretrizes Orçamentárias (LDO) compreenderá as metas e prioridades da Administração Pública, incluindo as despesas de capital para o exercício financeiro subsequente, além de dispor sobre alterações na legislação tributária.
+>
+> - D) É permitida a utilização de recursos dos regimes próprios de previdência social, inclusive os bens e direitos a eles vinculados, para o pagamento de precatórios e de débitos de qualquer natureza do ente federativo com seus servidores ativos e inativos.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** ▸ **§ 2º** · CF/88
+>
+> 📌 A LDO compreende ==metas e prioridades== da Administração, inclusive despesas de capital, e dispõe sobre alterações na legislação tributária, e não ~~pagamento obrigatório no mesmo exercício~~.
+>
+> 🔑 Lei de Diretrizes Orçamentárias · metas e prioridades · despesas de capital · legislação tributária
+>
+> 🪤 Precatório apresentado até 2 de julho entra no orçamento seguinte; a data de 2 de abril induz ao erro.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o corte é 2 de julho, não 2 de abril.
+>
+> - Letra B: Errada; a idade é 60 anos e o limite é o triplo da RPV.
+>
+> - Letra D: Errada; é vedada a utilização de recursos previdenciários para esse fim.
+>
 
 > **Pegadinha provável:** Precatório apresentado até 2 de julho entra no orçamento seguinte; a data de 2 de abril induz ao erro.
 
@@ -1226,7 +2792,42 @@ II - o orçamento de investimento das empresas em que a União, direta ou indire
 Parágrafo único. Poderão as entidades devedoras, para o cumprimento do disposto neste artigo, emitir, em cada ano, no exato montante do dispêndio, títulos de dívida pública não computáveis para efeito do limite global de endividamento.
 
 
-> **Como já foi cobrado — VUNESP / 2026:** De acordo com o art. 33 do Ato das Disposições Constitucionais Transitórias (ADCT), que permitiu ao Poder Público parcelar o pagamento de precatórios judiciais, ressalvados os créditos de natureza alimentar, o valor dos precatórios judiciais pendentes de pagamento na data da promulgação da Constituição, incluído o remanescente de juros e correção monetária, poderia, a partir de 1º de julho de 1989, por decisão editada pelo Poder Executivo em até cento e oitenta dias da promulgação da Constituição Federal de 1988, ser pago em moeda corrente, com atualização, em prestações anuais, iguais e sucessivas, no prazo máximo de - A) oito anos. - B) vinte anos. - C) dez anos. - D) cinco anos. - E) quinze anos. **Gabarito:** A. **Justificativa:** O ADCT permitiu parcelar os precatórios pendentes em prestações anuais, iguais e sucessivas, no prazo máximo de oito anos, e não dez anos.
+> **Como já foi cobrado — VUNESP / 2026**
+>
+> De acordo com o art. 33 do Ato das Disposições Constitucionais Transitórias (ADCT), que permitiu ao Poder Público parcelar o pagamento de precatórios judiciais, ressalvados os créditos de natureza alimentar, o valor dos precatórios judiciais pendentes de pagamento na data da promulgação da Constituição, incluído o remanescente de juros e correção monetária, poderia, a partir de 1º de julho de 1989, por decisão editada pelo Poder Executivo em até cento e oitenta dias da promulgação da Constituição Federal de 1988, ser pago em moeda corrente, com atualização, em prestações anuais, iguais e sucessivas, no prazo máximo de
+>
+> - A) oito anos.
+>
+> - B) vinte anos.
+>
+> - C) dez anos.
+>
+> - D) cinco anos.
+>
+> - E) quinze anos.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 33** · ADCT
+>
+> 📌 O ADCT permitiu parcelar os precatórios pendentes em prestações anuais, iguais e sucessivas, no prazo máximo de ==oito anos==, e não ~~dez anos~~.
+>
+> 🔑 art. 33 do ADCT · precatórios judiciais · prestações anuais · oito anos
+>
+> 🪤 Confundir com prazos de emendas posteriores (dez, quinze ou vinte anos).
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; prazo de vinte anos não está no ADCT 33.
+>
+> - Letra C: Errada; o prazo é menor que dez anos.
+>
+> - Letra D: Errada; cinco anos é prazo insuficiente.
+>
+> - Letra E: Errada; quinze anos não é o prazo.
+>
 
 > **Pegadinha provável:** Confundir com prazos de emendas posteriores (dez, quinze ou vinte anos).
 
@@ -1245,7 +2846,46 @@ III - apresentar ao Presidente da República relatório anual de sua gestão no 
 IV - praticar os atos pertinentes às atribuições que lhe forem outorgadas ou delegadas pelo Presidente da República.
 
 
-> **Como já foi cobrado — FGV / 2024:** O Município Alfa, em séria dificuldade financeira e com apenas 30 mil habitantes, resolveu estabelecer, por projeto de lei municipal de iniciativa do Prefeito, que as obrigações de pequeno valor a serem pagas pela Fazenda Municipal, em virtude de sentença judicial transitada em julgado, se limitariam ao valor de R$ 15.000,00. Já os pagamentos em virtude de sentença judiciária superiores a esse montante deveriam ser pagos pelo regime dos precatórios. Diante desse cenário, assinale a afirmativa correta. - A) Tal valor de R$ 15.000,00 estabelecido por lei municipal para as obrigações de pequeno valor a serem pagas pela Fazenda Municipal, em virtude de sentença judicial, é constitucional. - B) A Constituição Federal prevê que as obrigações de pequeno valor a serem pagas pela Fazenda Municipal, em virtude de sentença judicial, são fixadas em 40 salários mínimos, não podendo estar abaixo desse **Gabarito:** A. **Justificativa:** Lei do próprio ente pode fixar o valor de pequeno valor, desde que respeite o mínimo constitucional, e não exigir lei complementar nacional.
+> **Como já foi cobrado — FGV / 2024**
+>
+> O Município Alfa, em séria dificuldade financeira e com apenas 30 mil habitantes, resolveu estabelecer, por projeto de lei municipal de iniciativa do Prefeito, que as obrigações de pequeno valor a serem pagas pela Fazenda Municipal, em virtude de sentença judicial transitada em julgado, se limitariam ao valor de R$ 15.000,00. Já os pagamentos em virtude de sentença judiciária superiores a esse montante deveriam ser pagos pelo regime dos precatórios. Diante desse cenário, assinale a afirmativa correta.
+>
+> - A) Tal valor de R$ 15.000,00 estabelecido por lei municipal para as obrigações de pequeno valor a serem pagas pela Fazenda Municipal, em virtude de sentença judicial, é constitucional.
+>
+> - B) A Constituição Federal prevê que as obrigações de pequeno valor a serem pagas pela Fazenda Municipal, em virtude de sentença judicial, são fixadas em 40 salários mínimos, não podendo estar abaixo desse patamar.
+>
+> - C) A Constituição Federal prevê que as obrigações de pequeno valor a serem pagas pela Fazenda Municipal, em virtude de sentença judicial, são fixadas em 30 salários mínimos, não podendo estar abaixo desse patamar.
+>
+> - D) Somente lei complementar de caráter nacional poderia alterar o valor das obrigações de pequeno valor a serem pagas pela Fazenda Municipal, em virtude de sentença judicial.
+>
+> - E) A iniciativa de tal projeto de lei é de competência privativa dos Tribunais de Justiça locais, pois são os competentes para a gestão de precatórios e requisições de pequeno valor de Estados e Municípios.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 100** ▸ **§ 4º** · CF/88; **Art. 87** ▸ ADCT
+>
+> 📌 Lei do próprio ente ==pode fixar== o valor de pequeno valor, desde que ==respeite o mínimo constitucional==, e não ~~exigir lei complementar nacional~~.
+>
+> 🔑 obrigações de pequeno valor · Fazenda Municipal · lei municipal · R$ 15.000,00
+>
+> ⚠️ O piso para Municípios é 30 salários mínimos, e a lei pode fixar valor menor, mas nunca inferior ao maior benefício do regime geral de previdência social.
+>
+> 🪤 A alternativa C parece correta, mas trata o patamar de 30 salários mínimos como valor fixo, quando é apenas o valor supletivo.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; o piso não é 40 salários mínimos para Municípios.
+>
+> - Letra C: Errada; os 30 salários mínimos são valor supletivo, e a lei pode fixar outro.
+>
+> - Letra D: Errada; não se exige lei complementar nacional, e sim lei do próprio ente.
+>
+> - Letra E: Errada; a iniciativa da lei do Município é do Prefeito, e não dos tribunais.
+>
+> 💡 Pequeno valor: o ente fixa em lei, respeitado o piso.
+>
 
 > **Pegadinha provável:** A alternativa C parece correta, mas trata o patamar de 30 salários mínimos como valor fixo, quando é apenas o valor supletivo.
 
@@ -1270,64 +2910,26 @@ VII - a concessão ou utilização de créditos ilimitados;
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2012:** Acerca da programação e execução orçamentária e financeira, julgue o item a seguir. Se a Lei Orçamentária Anual for aprovada sem a previsão de despesas relacionadas a precatórios judiciais regularmente inscritos nos termos da legislação vigente, então o Poder Executivo não poderá abrir crédito extraordinário com o objetivo de pagar tais precatórios. **Gabarito:** Certo. **Justificativa:** Crédito extraordinário só serve a despesa imprevisível e urgente; precatório regularmente inscrito é previsível, logo não cabe abri-lo para pagá-lo.
+> **Como já foi cobrado — CEBRASPE / 2012**
+>
+> Acerca da programação e execução orçamentária e financeira, julgue o item a seguir. Se a Lei Orçamentária Anual for aprovada sem a previsão de despesas relacionadas a precatórios judiciais regularmente inscritos nos termos da legislação vigente, então o Poder Executivo não poderá abrir crédito extraordinário com o objetivo de pagar tais precatórios.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 167** ▸ **§ 3º** · CF/88
+>
+> 📌 Crédito extraordinário só serve a despesa ==imprevisível e urgente==; precatório regularmente inscrito é previsível, logo não cabe abri-lo para pagá-lo.
+>
+> 🔑 crédito extraordinário · precatórios judiciais · Lei Orçamentária Anual · Poder Executivo
+>
+> 🪤 Falta de previsão na lei orçamentária não torna a despesa imprevisível.
+>
 
 > **Pegadinha provável:** Falta de previsão na lei orçamentária não torna a despesa imprevisível.
 
 **Palavras-chave:** precatórios · precatório · ordem cronológica · presidente do tribunal · pequeno valor · exercício seguinte · precatórios judiciais · sequestro
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (11), 2022 (8), 2012 (7), 2024 (6), 2023 (4), 2021 (4), 2019 (4), 2018 (4), 2002 (4), 2026 (3), 2017 (3), 2016 (3), 2015 (3), 2013 (3), 2008 (2), 2007 (2), 2014 (1), 2011 (1), 2009 (1), 2004 (1), 2003 (1) — total 76 |
-| VUNESP | 2024 (5), 2019 (4), 2026 (3), 2022 (3), 2020 (3), 2013 (3), 2018 (2), 2025 (1), 2023 (1), 2021 (1), 2017 (1), 2016 (1), 2014 (1), 2008 (1) — total 30 |
-| FCC | 2010 (3), 2005 (3), 2022 (2), 2014 (2), 2025 (1), 2015 (1), 2012 (1), 2008 (1), 2007 (1), 2006 (1) — total 16 |
-| FGV | 2024 (3), 2025 (2), 2023 (2), 2022 (2), 2026 (1), 2021 (1), 2014 (1) — total 12 |
-| Instituto Consulplan | 2024 (6), 2025 (2), 2026 (1), 2021 (1) — total 10 |
-| AVANÇASP | 2024 (3), 2025 (1) — total 4 |
-| FUNDATEC | 2019 (2), 2023 (1), 2022 (1) — total 4 |
-| MÉTODO | 2019 (2), 2018 (1) — total 3 |
-| OBJETIVA CONCURSOS | 2025 (1), 2023 (1), 2019 (1) — total 3 |
-| IBFC | 2018 (1), 2017 (1), 2016 (1) — total 3 |
-| ESAF | 2004 (1), 2003 (1), 1998 (1) — total 3 |
-| FUNDEPES COPEVE | 2022 (2) — total 2 |
-| CAIPIMES | 2014 (2) — total 2 |
-| PUC PR | 2013 (2) — total 2 |
-| AOCP | 2012 (2) — total 2 |
-| Legalle | 2026 (1), 2021 (1) — total 2 |
-| Instituto AOCP | 2025 (1), 2017 (1) — total 2 |
-| Instituto CONSULPAM | 2023 (1), 2020 (1) — total 2 |
-| QUADRIX | 2019 (1), 2013 (1) — total 2 |
-| FAUEL | 2019 (1), 2018 (1) — total 2 |
-| COSEAC UFF | 2018 (1), 2017 (1) — total 2 |
-| FMP | 2017 (1), 2015 (1) — total 2 |
-| COPS UEL | 2017 (1), 2007 (1) — total 2 |
-| IGEDUC | 2024 (1) — total 1 |
-| IDCAP | 2024 (1) — total 1 |
-| IDHTEC | 2023 (1) — total 1 |
-| FAFIPA | 2023 (1) — total 1 |
-| ACEP | 2019 (1) — total 1 |
-| Instituto Imagine | 2019 (1) — total 1 |
-| ITAME | 2019 (1) — total 1 |
-| FACET | 2019 (1) — total 1 |
-| UFMT | 2019 (1) — total 1 |
-| UNIFIMES | 2019 (1) — total 1 |
-| IDECAN | 2018 (1) — total 1 |
-| CONSESP | 2018 (1) — total 1 |
-| SETA | 2018 (1) — total 1 |
-| SEPLAG PMMC | 2016 (1) — total 1 |
-| ADM&TEC | 2015 (1) — total 1 |
-| FUNIVERSA | 2014 (1) — total 1 |
-| IAUPE | 2014 (1) — total 1 |
-| CETRO | 2012 (1) — total 1 |
-| ASTEC | 2012 (1) — total 1 |
-| FAPERP | 2012 (1) — total 1 |
-| FEMPERJ | 2011 (1) — total 1 |
-| Com. Exam. | 2010 (1) — total 1 |
-| FUNRIO | 2007 (1) — total 1 |
-| FEPESE | 2006 (1) — total 1 |
-| UEG | 2006 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -1389,9 +2991,57 @@ Receita pública é o ingresso definitivo que aumenta as disponibilidades do tes
 § 4º - A classificação da receita obedecerá ao seguinte esquema: (Redação dada pelo Decreto Lei nº 1.939, de 1982)
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Acerca das receitas públicas, julgue o item a seguir. A receita pública é constituída pelos ingressos que, além de integrarem o patrimônio público de forma definitiva, não resultam de operações de crédito, sendo destinada ao custeio das despesas públicas e à realização de investimentos **Gabarito:** Errado. **Justificativa:** Receita pública é ingresso de caráter definitivo ao patrimônio, sem obrigação de devolução; o item erra ao dizer que não resulta de operações de crédito, pois estas também ingressam como receita orçamentária.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Acerca das receitas públicas, julgue o item a seguir. A receita pública é constituída pelos ingressos que, além de integrarem o patrimônio público de forma definitiva, não resultam de operações de crédito, sendo destinada ao custeio das despesas públicas e à realização de investimentos
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** · Lei 4.320/1964
+>
+> 📌 Receita pública é ingresso de caráter ==definitivo== ao patrimônio, sem obrigação de devolução; o item erra ao dizer que ~~não resulta de operações de crédito~~, pois estas também ingressam como receita orçamentária.
+>
+> 🔑 receita pública · patrimônio público · operações de crédito · investimentos
+>
+> ⚠️ Receita orçamentária inclui as operações de crédito, que geram passivo; já o ingresso extraorçamentário não é receita.
+>
 
-> **Como já foi cobrado — Instituto Verbena / 2024:** A atividade financeira do Estado diz respeito ao desempenho das atividades políticas, sociais, econômicas, administrativas, dentre outras, que constituem sua finalidade precípua. O ingresso definitivo de recursos ao patrimônio público, sem qualquer compromisso ou obrigatoriedade, aumentando as disponibilidades do tesouro, é - A) o orçamento público. - B) o crédito público. - C) o financiamento privado. - D) a receita pública. **Gabarito:** D. **Justificativa:** Receita pública é o ingresso definitivo que aumenta as disponibilidades do tesouro, e não crédito público, que gera obrigação.
+> **Como já foi cobrado — Instituto Verbena / 2024**
+>
+> A atividade financeira do Estado diz respeito ao desempenho das atividades políticas, sociais, econômicas, administrativas, dentre outras, que constituem sua finalidade precípua. O ingresso definitivo de recursos ao patrimônio público, sem qualquer compromisso ou obrigatoriedade, aumentando as disponibilidades do tesouro, é
+>
+> - A) o orçamento público.
+>
+> - B) o crédito público.
+>
+> - C) o financiamento privado.
+>
+> - D) a receita pública.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** · Lei 4.320/1964
+>
+> 📌 ==Receita pública== é o ingresso definitivo que aumenta as disponibilidades do tesouro, e não ~~crédito público~~, que gera obrigação.
+>
+> 🔑 ingresso definitivo · receita pública · disponibilidades do tesouro
+>
+> 🪤 O crédito público é ingresso provisório, com dever de devolução.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; orçamento é o instrumento de planejamento.
+>
+> - Letra B: Errada; crédito público gera obrigação de devolução.
+>
+> - Letra C: Errada; financiamento privado não é receita pública.
+>
+> 💡 Definitivo = receita; provisório = entrada.
+>
 
 > **Pegadinha provável:** O crédito público é ingresso provisório, com dever de devolução.
 
@@ -1400,9 +3050,39 @@ Receita pública é o ingresso definitivo que aumenta as disponibilidades do tes
 **Art. 56.** O ==recolhimento== de tôdas as receitas far-se-á em estrita observância ao princípio de ==unidade de tesouraria==, vedada qualquer fragmentação para criação de caixas especiais.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** O recolhimento é a etapa final da receita orçamentária e consiste na transferência dos valores arrecadados ao Tesouro Nacional, devendo ser feito em estrita observância ao princípio da unidade de tesouraria. **Gabarito:** Certo. **Justificativa:** O recolhimento é o último estágio: os valores arrecadados vão ao Tesouro, em unidade de tesouraria.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> O recolhimento é a etapa final da receita orçamentária e consiste na transferência dos valores arrecadados ao Tesouro Nacional, devendo ser feito em estrita observância ao princípio da unidade de tesouraria.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 56** · Lei 4.320/1964
+>
+> 📌 O ==recolhimento== é o último estágio: os valores arrecadados vão ao ==Tesouro==, em unidade de tesouraria.
+>
+> 🔑 recolhimento · unidade de tesouraria · Tesouro Nacional · etapa final
+>
+> 🪤 O item ficaria errado se dissesse que o recolhimento precede a arrecadação.
+>
+> 💡 Recolhe ao Tesouro; unidade de caixa.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2008:** Com respeito à receita e à despesa públicas, julgue o item seguinte. Os contribuintes, por não terem acesso direto ao Tesouro Público, quitam seus débitos tributários mediante pagamento aos agentes arrecadadores, em geral instituições financeiras autorizadas; elas próprias e as demais pessoas jurídicas, por outro lado, atuam como depositários, ora descontando e retendo tributos sobre rendimento pagos, ora cobrando de seus clientes e consumidores tributos sobre bens e serviços fornecidos. **Gabarito:** Certo. **Justificativa:** Contribuintes pagam por agentes arrecadadores, e as pessoas jurídicas atuam como depositárias ao reter ou cobrar tributos.
+> **Como já foi cobrado — CEBRASPE / 2008**
+>
+> Com respeito à receita e à despesa públicas, julgue o item seguinte. Os contribuintes, por não terem acesso direto ao Tesouro Público, quitam seus débitos tributários mediante pagamento aos agentes arrecadadores, em geral instituições financeiras autorizadas; elas próprias e as demais pessoas jurídicas, por outro lado, atuam como depositários, ora descontando e retendo tributos sobre rendimento pagos, ora cobrando de seus clientes e consumidores tributos sobre bens e serviços fornecidos.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 56** · Lei 4.320/1964
+>
+> 📌 Contribuintes pagam por ==agentes arrecadadores==, e as pessoas jurídicas atuam como depositárias ao reter ou cobrar tributos.
+>
+> 🔑 agentes arrecadadores · depositários · Tesouro Público · tributos
+>
 
 > **Pegadinha provável:** O item ficaria errado se dissesse que o recolhimento precede a arrecadação.
 
@@ -1411,7 +3091,24 @@ Receita pública é o ingresso definitivo que aumenta as disponibilidades do tes
 **Art. 52.** São objeto de ==lançamento== os impostos diretos e quaisquer outras rendas com vencimento determinado em lei, regulamento ou contrato.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Os estágios da receita pública correspondem a quatro fases distintas e sucessivas — previsão, lançamento, arrecadação e recolhimento — que se aplicam a todas as modalidades de receitas orçamentárias e garantem o correto registro, a cobrança e o ingresso dos recursos nos cofres públicos. **Gabarito:** Errado. **Justificativa:** O lançamento só incide sobre impostos diretos e rendas com vencimento determinado, então os quatro estágios não valem para todas as modalidades.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Os estágios da receita pública correspondem a quatro fases distintas e sucessivas — previsão, lançamento, arrecadação e recolhimento — que se aplicam a todas as modalidades de receitas orçamentárias e garantem o correto registro, a cobrança e o ingresso dos recursos nos cofres públicos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 52** · Lei 4.320/1964
+>
+> 📌 O ==lançamento== só incide sobre impostos diretos e rendas com vencimento determinado, então os quatro estágios não valem para ~~todas as modalidades~~.
+>
+> 🔑 estágios da receita · lançamento · receitas orçamentárias · arrecadação
+>
+> ⚠️ Os quatro estágios são doutrina do manual técnico; a lei só delimita o objeto do lançamento.
+>
+> 💡 Todo estágio, toda receita: não.
+>
 
 **Art. 150 · CTN**
 
@@ -1430,7 +3127,22 @@ Receita pública é o ingresso definitivo que aumenta as disponibilidades do tes
 § 6º No caso de pagamento parcial do tributo sujeito a ==lançamento== por homologação, o prazo decadencial é contado da ocorrência do fato gerador. (Incluído pela Lei Complementar nº 236, de 2026)
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** No caso de receitas arrecadadas sob o regime de lançamento por homologação, como o ICMS, a entrega do recurso pelo contribuinte no banco precede qualquer ato formal de lançamento administrativo por parte da autoridade fiscal. **Gabarito:** Certo. **Justificativa:** No lançamento por homologação o contribuinte paga antes de qualquer ato do Fisco, que depois confere.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> No caso de receitas arrecadadas sob o regime de lançamento por homologação, como o ICMS, a entrega do recurso pelo contribuinte no banco precede qualquer ato formal de lançamento administrativo por parte da autoridade fiscal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 150** ▸ **caput** · CTN
+>
+> 📌 No lançamento ==por homologação== o contribuinte ==paga antes== de qualquer ato do Fisco, que depois confere.
+>
+> 🔑 lançamento por homologação · ICMS · paga antes · autoridade fiscal
+>
+> 🪤 O item ficaria errado se dissesse que o Fisco lança o ICMS antes do pagamento.
+>
 
 > **Pegadinha provável:** O item ficaria errado se dissesse que o Fisco lança o ICMS antes do pagamento.
 
@@ -1445,7 +3157,26 @@ Receita pública é o ingresso definitivo que aumenta as disponibilidades do tes
 § 3º A posição líquida dos recursos do ==Tesouro Nacional== no Banco do Brasil S.A. será depositada no Banco Central do Brasil, à ordem do ==Tesouro Nacional==.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** A guia de recolhimento da União (GRU), no âmbito do Sistema Integrado de Administração Financeira do Governo Federal (SIAFI), é documento hábil para registro da arrecadação de receitas da União, podendo ser utilizada tanto para recolhimentos espontâneos quanto para devoluções de valores ao erário. **Gabarito:** Certo. **Justificativa:** A GRU é o documento de arrecadação de receitas da União, usado em recolhimentos espontâneos e em devoluções ao erário.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> A guia de recolhimento da União (GRU), no âmbito do Sistema Integrado de Administração Financeira do Governo Federal (SIAFI), é documento hábil para registro da arrecadação de receitas da União, podendo ser utilizada tanto para recolhimentos espontâneos quanto para devoluções de valores ao erário.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** · Decreto 93.872/1986
+>
+> 📌 A ==GRU== é o documento de arrecadação de receitas da União, usado em recolhimentos espontâneos e em ==devoluções== ao erário.
+>
+> 🔑 GRU · guia de recolhimento da União · SIAFI · devoluções de valores ao erário
+>
+> ⚠️ Conceito do manual do SIAFI; o dispositivo do pop-up só trata da arrecadação das receitas da União na forma disciplinada pelo Ministério da Fazenda.
+>
+> 🪤 O item ficaria errado se dissesse que a GRU só serve para recolhimentos espontâneos.
+>
+> 💡 GRU: entrada e devolução.
+>
 
 > **Pegadinha provável:** O item ficaria errado se dissesse que a GRU só serve para recolhimentos espontâneos.
 
@@ -1454,7 +3185,42 @@ Receita pública é o ingresso definitivo que aumenta as disponibilidades do tes
 **Art. 9º** Tributo é a receita derivada instituída pelas entidades de direito público, compreendendo os impostos, as taxas e contribuições nos têrmos da Constituição e das leis vigentes em matéria financeira, destinando-se o seu produto ao custeio de atividades gerais ou específicas exercidas por essas entidades (Veto rejeitado no DOU, de 5.5.1964)
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** À luz da disciplina legal das receitas públicas e da atividade financeira do Estado, assinale a opção correta. - A) A distinção entre entradas e receitas públicas se dá no âmbito do princípio da unidade de tesouraria. - B) Os depósitos judiciais e extrajudiciais de valores referentes a tributos administrados pela PGFN serão repassados para a Conta Única do Tesouro Nacional, independentemente de qualquer formalidade, no mesmo prazo fixado para o recolhimento dos tributos. - C) O superávit do orçamento corrente é considerado receita de capital e poderá integrar o patrimônio de fundos especiais, independentemente de autorização legislativa. - D) O lucro advindo da exploração de atividade econômica pelo Estado será classificado contabilmente como receita originária, industrial e de capital. - E) De acordo com a EC n.º 102/2019, as receitas decorrentes de royalties de petróleo têm natureza tr **Gabarito:** B. **Justificativa:** Depósitos judiciais de tributos da PGFN vão à Conta Única do Tesouro no mesmo prazo do recolhimento, e não dependem de formalidade especial.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> À luz da disciplina legal das receitas públicas e da atividade financeira do Estado, assinale a opção correta.
+>
+> - A) A distinção entre entradas e receitas públicas se dá no âmbito do princípio da unidade de tesouraria.
+>
+> - B) Os depósitos judiciais e extrajudiciais de valores referentes a tributos administrados pela PGFN serão repassados para a Conta Única do Tesouro Nacional, independentemente de qualquer formalidade, no mesmo prazo fixado para o recolhimento dos tributos.
+>
+> - C) O superávit do orçamento corrente é considerado receita de capital e poderá integrar o patrimônio de fundos especiais, independentemente de autorização legislativa.
+>
+> - D) O lucro advindo da exploração de atividade econômica pelo Estado será classificado contabilmente como receita originária, industrial e de capital.
+>
+> - E) De acordo com a EC n.º 102/2019, as receitas decorrentes de royalties de petróleo têm natureza tributária.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 9** · Lei 4.320/1964
+>
+> 📌 Depósitos judiciais de tributos da PGFN vão à ==Conta Única== do Tesouro no mesmo prazo do recolhimento, e não ~~dependem de formalidade~~ especial.
+>
+> 🔑 depósitos judiciais · PGFN · Conta Única do Tesouro Nacional
+>
+> 🪤 Royalties de petróleo não têm natureza tributária, e o lucro estatal não é receita industrial e de capital.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a distinção entre entradas e receitas decorre do caráter definitivo do ingresso.
+>
+> - Letra C: Errada; o superávit corrente exige autorização legislativa para integrar fundos.
+>
+> - Letra D: Errada; o lucro estatal é receita originária, mas a classificação como de capital não procede.
+>
+> - Letra E: Errada; royalties são receita patrimonial, não tributária.
+>
 
 > **Pegadinha provável:** Royalties de petróleo não têm natureza tributária, e o lucro estatal não é receita industrial e de capital.
 
@@ -1465,7 +3231,40 @@ Receita pública é o ingresso definitivo que aumenta as disponibilidades do tes
 Parágrafo único. Não se consideram para os fins deste artigo as operações de crédito por antecipação da receita, as emissões de papel-moeda e outras entradas compensatórias, no ativo e passivo financeiros . (Veto rejeitado no DOU, de 5.5.1964)
 
 
-> **Como já foi cobrado — Unifil / 2023:** A atividade financeira do Estado pressupõe o ingresso e o dispêndio de recursos para consecução de sua finalidade precípua: fornecer o bem-estar social. A respeito do tema, assinale a alternativa incorreta. - A) Denominam-se receitas públicas originárias aquelas provenientes do exercício da competência tributária dos entes públicos. - B) Não constituem despesas públicas os valores entregues aos contratantes com o Poder Público a título de devolução de cauções anteriormente recebidas. - C) De acordo com a legislação pátria, os empréstimos obtidos pelo Poder Público classificam-se como receitas de capital, em que pese a necessidade de reembolso futuro. - D) No Brasil, o orçamento público é elaborado em base anual, e sua vigência coincide com o ano civil. **Gabarito:** A. **Justificativa:** A receita derivada vem do poder de império, como tributos, e não originária; por isso o enunciado errado é o item A.
+> **Como já foi cobrado — Unifil / 2023**
+>
+> A atividade financeira do Estado pressupõe o ingresso e o dispêndio de recursos para consecução de sua finalidade precípua: fornecer o bem-estar social. A respeito do tema, assinale a alternativa incorreta.
+>
+> - A) Denominam-se receitas públicas originárias aquelas provenientes do exercício da competência tributária dos entes públicos.
+>
+> - B) Não constituem despesas públicas os valores entregues aos contratantes com o Poder Público a título de devolução de cauções anteriormente recebidas.
+>
+> - C) De acordo com a legislação pátria, os empréstimos obtidos pelo Poder Público classificam-se como receitas de capital, em que pese a necessidade de reembolso futuro.
+>
+> - D) No Brasil, o orçamento público é elaborado em base anual, e sua vigência coincide com o ano civil.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · Lei 4.320/1964
+>
+> 📌 A receita ==derivada== vem do poder de império, como tributos, e não ~~originária~~; por isso o enunciado errado é o item A.
+>
+> 🔑 receitas públicas originárias · competência tributária · receitas de capital · orçamento público
+>
+> 🪤 A inversão entre originária e derivada é a pegadinha clássica.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; a devolução de cauções é entrada e saída de caráter financeiro, sem ser despesa.
+>
+> - Letra C: Errada; empréstimos são receita de capital segundo a legislação.
+>
+> - Letra D: Errada; o orçamento é anual e coincide com o ano civil.
+>
+> 💡 Derivada = tributo.
+>
 
 > **Pegadinha provável:** A inversão entre originária e derivada é a pegadinha clássica.
 
@@ -1478,21 +3277,46 @@ I - as receitas nêle arrecadadas;
 II - as despesas nêle legalmente empenhadas.
 
 
-> **Como já foi cobrado — FGV / 2015:** De acordo com o Decreto Federal nº 93.872/1986, a apuração e a classificação da receita arrecadada, com vistas à sua destinação constitucional, cabe ao - A) Tesouro Nacional. - B) Tribunal de Contas da União. - C) Ministério da Fazenda. - D) Banco do Brasil. - E) Banco Central do Brasil. **Gabarito:** C. **Justificativa:** Apuração e classificação da receita arrecadada, para destinação constitucional, cabe ao Ministério da Fazenda e não Tesouro Nacional.
+> **Como já foi cobrado — FGV / 2015**
+>
+> De acordo com o Decreto Federal nº 93.872/1986, a apuração e a classificação da receita arrecadada, com vistas à sua destinação constitucional, cabe ao
+>
+> - A) Tesouro Nacional.
+>
+> - B) Tribunal de Contas da União.
+>
+> - C) Ministério da Fazenda.
+>
+> - D) Banco do Brasil.
+>
+> - E) Banco Central do Brasil.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 35** · Lei 4.320/1964
+>
+> 📌 Apuração e classificação da receita arrecadada, para destinação constitucional, cabe ao ==Ministério da Fazenda== e não ~~Tesouro Nacional~~.
+>
+> 🔑 receita arrecadada · destinação constitucional · Decreto 93.872/1986 · Ministério da Fazenda
+>
+> 🪤 Tesouro Nacional parece natural por cuidar do caixa, mas a apuração e classificação são do Ministério.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o Tesouro Nacional gere o caixa, mas não apura a receita para destinação.
+>
+> - Letra B: Errada; o TCU fiscaliza, sem apurar nem classificar receita.
+>
+> - Letra D: Errada; o Banco do Brasil é agente arrecadador, não classificador.
+>
+> - Letra E: Errada; o Banco Central não apura a receita para destinação.
+>
 
 > **Pegadinha provável:** Tesouro Nacional parece natural por cuidar do caixa, mas a apuração e classificação são do Ministério.
 
 **Palavras-chave:** receita pública · recolhimento · unidade de tesouraria · tesouro nacional · etapa final · estágios da receita · lançamento · receitas orçamentárias
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (3), 2025 (2), 2023 (1), 2011 (1), 2008 (1) — total 8 |
-| Instituto Verbena | 2024 (1) — total 1 |
-| Unifil | 2023 (1) — total 1 |
-| IADES | 2023 (1) — total 1 |
-| FGV | 2015 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -1562,18 +3386,88 @@ A receita se classifica em categorias econômicas: Receitas Correntes (tributár
 § 4º - A classificação da receita obedecerá ao seguinte esquema: (Redação dada pelo Decreto Lei nº 1.939, de 1982)
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** A arrecadação decorrente de rendas de aplicações financeiras de fundos públicos constitui uma receita de capital, classificada na categoria de alienação de bens. **Gabarito:** Errado. **Justificativa:** Rendas de aplicações financeiras são receita patrimonial, logo corrente; não são receita de capital nem alienação de bens.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> A arrecadação decorrente de rendas de aplicações financeiras de fundos públicos constitui uma receita de capital, classificada na categoria de alienação de bens.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** ▸ **§ 1º** · Lei 4.320/1964
+>
+> 📌 Rendas de aplicações financeiras são receita patrimonial, logo corrente; não são receita de capital nem alienação de bens.
+>
+> Receita Patrimonial (Corrente): É o ingresso proveniente do rendimento do próprio patrimônio do Estado, o que inclui os juros e rendimentos de aplicações financeiras.
+>
+> 🔑 rendas de aplicações financeiras · receita de capital · alienação de bens
+>
+> 💡 Juros: patrimonial corrente.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** A receita arrecadada pelo uso de rodovias mediante concessão onerosa de pedágios ou taxas de uso de infraestrutura pública é classificada como Receita Corrente Patrimonial. **Gabarito:** Errado. **Justificativa:** Pedágio e taxas de uso de infraestrutura não são receita patrimonial; o preço pelo uso do serviço é receita de serviços (ou tributária, se taxa).
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> A receita arrecadada pelo uso de rodovias mediante concessão onerosa de pedágios ou taxas de uso de infraestrutura pública é classificada como Receita Corrente Patrimonial.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** ▸ **§ 1º** · Lei 4.320/1964
+>
+> 📌 Pedágio e taxas de uso de infraestrutura não são receita patrimonial; o preço pelo uso do serviço é receita de serviços (ou tributária, se taxa).
+>
+> 🔑 receita patrimonial · pedágio · receita de serviços · taxas
+>
+> ⚠️ A outorga paga pelo concessionário ao poder concedente é patrimonial; conferir no MCASP (texto não carregado). Gabarito mantido.
+>
+> 💡 Pedágio não é patrimonial.
+>
 
 **Art. 56 · Lei 4.320**
 
 **Art. 56.** O ==recolhimento== de tôdas as receitas far-se-á em estrita observância ao princípio de unidade de tesouraria, vedada qualquer fragmentação para criação de caixas especiais.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item subsequente, relativo aos estágios de arrecadação de receitas públicas. Diferencia-se o estágio da arrecadação do de recolhimento pois o primeiro consiste no recebimento dos tributos pelos agentes bancários credenciados, enquanto o segundo consiste na efetiva transferência dos saldos à conta única do tesouro do respectivo ente. **Gabarito:** Certo. **Justificativa:** O agente da arrecadação recebe a importância e dá recibo; o recolhimento leva as receitas à tesouraria única, sem caixas especiais.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Julgue o item subsequente, relativo aos estágios de arrecadação de receitas públicas. Diferencia-se o estágio da arrecadação do de recolhimento pois o primeiro consiste no recebimento dos tributos pelos agentes bancários credenciados, enquanto o segundo consiste na efetiva transferência dos saldos à conta única do tesouro do respectivo ente.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 56** · Lei 4.320/1964
+>
+> 📌 O ==agente da arrecadação== recebe a importância e dá recibo; o ==recolhimento== leva as receitas à tesouraria única, sem caixas especiais.
+>
+> 🔑 arrecadação · recolhimento · agentes bancários · conta única
+>
+> ⚠️ O texto carregado não fala em "agentes bancários" nem em "conta única"; a distinção entre arrecadação e recolhimento vem do manual de contabilidade, sem texto carregado.
+>
+> 🪤 O item ficaria errado se invertesse os dois estágios.
+>
+> 💡 Banco arrecada; Tesouro recebe.
+>
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** O recolhimento é o estágio da receita pública em que os contribuintes ou devedores entregam os recursos devidos às agências bancárias arrecadadoras devidamente credenciadas. **Gabarito:** Errado. **Justificativa:** Entregar o dinheiro ao banco é arrecadação; recolhimento é o repasse ao Tesouro.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> O recolhimento é o estágio da receita pública em que os contribuintes ou devedores entregam os recursos devidos às agências bancárias arrecadadoras devidamente credenciadas.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 56** · Lei 4.320/1964
+>
+> 📌 Entregar o dinheiro ao banco é ==arrecadação==; ~~recolhimento~~ é o repasse ao Tesouro.
+>
+> 🔑 recolhimento · contribuintes · agências bancárias arrecadadoras · arrecadação
+>
+> ⚠️ O recolhimento segue a unidade de tesouraria, sem caixas especiais.
+>
+> 💡 Arrecada o banco; recolhe ao Tesouro.
+>
 
 > **Pegadinha provável:** O item ficaria errado se invertesse os dois estágios.
 
@@ -1586,9 +3480,43 @@ I - as receitas nêle arrecadadas;
 II - as despesas nêle legalmente empenhadas.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** No Brasil, a receita pública orçamentária pode ser utilizada para pagamento de despesas antes de passar pelos estágios de lançamento e arrecadação, desde que haja autorização específica na lei orçamentária anual (LOA). **Gabarito:** Errado. **Justificativa:** A receita só compõe o exercício quando arrecadada; a autorização específica na LOA não permite gastá-la antes.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> No Brasil, a receita pública orçamentária pode ser utilizada para pagamento de despesas antes de passar pelos estágios de lançamento e arrecadação, desde que haja autorização específica na lei orçamentária anual (LOA).
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 35** ▸ **I** · Lei 4.320/1964
+>
+> 📌 A receita só compõe o exercício ==quando arrecadada==; a ~~autorização específica~~ na LOA não permite gastá-la antes.
+>
+> 🔑 receita pública orçamentária · lançamento e arrecadação · lei orçamentária anual · autorização específica
+>
+> 💡 Sem arrecadação, sem receita.
+>
 
-> **Como já foi cobrado — AprovaLegis / 2026:** Nos termos da Lei nº 4.320/1964, pertencem ao exercício financeiro as receitas nele arrecadadas e as despesas nele legalmente empenhadas, de modo que tributo lançado em determinado exercício, mas recolhido apenas no exercício seguinte, integra a receita orçamentária deste último. **Gabarito:** Certo. **Justificativa:** Receita do exercício é a arrecadada nele; tributo lançado num ano e pago no seguinte entra no orçamento do seguinte.
+> **Como já foi cobrado — AprovaLegis / 2026**
+>
+> Nos termos da Lei nº 4.320/1964, pertencem ao exercício financeiro as receitas nele arrecadadas e as despesas nele legalmente empenhadas, de modo que tributo lançado em determinado exercício, mas recolhido apenas no exercício seguinte, integra a receita orçamentária deste último.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 35** ▸ **I** · Lei 4.320/1964
+>
+> 📌 ==Receita== do exercício é a ==arrecadada== nele; tributo lançado num ano e pago no seguinte entra no orçamento do seguinte.
+>
+> 🔑 receitas nele arrecadadas · exercício financeiro · tributo lançado · despesas nele legalmente empenhadas
+>
+> ⚠️ Para a despesa vale o empenho, e não o pagamento.
+>
+> 🪤 A banca trocaria 'arrecadadas' por 'lançadas', fazendo a receita pertencer ao exercício do lançamento.
+>
+> 💡 Receita: caixa. Despesa: empenho.
+>
 
 > **Pegadinha provável:** A banca trocaria 'arrecadadas' por 'lançadas', fazendo a receita pertencer ao exercício do lançamento.
 
@@ -1597,9 +3525,41 @@ II - as despesas nêle legalmente empenhadas.
 **Art. 53.** O ==lançamento== da receita é ato da repartição competente, que verifica a procedência do crédito fiscal e a pessoa que lhe é devedora e inscreve o débito desta.
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** O lançamento da receita pública é o ato da repartição competente, que verifica a procedência do crédito fiscal e a pessoa que lhe é devedora e inscreve o débito desta. **Gabarito:** Certo. **Justificativa:** O lançamento é ato da repartição competente, que verifica o crédito e o devedor e inscreve o débito.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> O lançamento da receita pública é o ato da repartição competente, que verifica a procedência do crédito fiscal e a pessoa que lhe é devedora e inscreve o débito desta.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 53** · Lei 4.320/1964
+>
+> 📌 O ==lançamento== é ato da ==repartição competente==, que verifica o crédito e o devedor e inscreve o débito.
+>
+> 🔑 lançamento · repartição competente · crédito fiscal · devedor
+>
+> 🪤 A banca trocaria 'repartição competente' por 'agente arrecadador'.
+>
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** O lançamento é o estágio da receita pública em que se verifica a ocorrência do fato gerador, identifica-se o devedor, determina-se a matéria tributável e calcula-se o montante do tributo devido, sendo aplicável a todas as espécies de receitas orçamentárias. **Gabarito:** Errado. **Justificativa:** O lançamento não vale para todas as espécies de receita: doações e outras entram direto na arrecadação.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> O lançamento é o estágio da receita pública em que se verifica a ocorrência do fato gerador, identifica-se o devedor, determina-se a matéria tributável e calcula-se o montante do tributo devido, sendo aplicável a todas as espécies de receitas orçamentárias.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 53** · Lei 4.320/1964
+>
+> 📌 O ==lançamento== não vale para ~~todas as espécies~~ de receita: doações e outras entram direto na arrecadação.
+>
+> 🔑 lançamento · fato gerador · receitas orçamentárias · arrecadação
+>
+> ⚠️ A definição do item está correta; o erro é estendê-la a todas as receitas.
+>
+> 💡 Lançamento: só onde há crédito a constituir.
+>
 
 > **Pegadinha provável:** A banca trocaria 'repartição competente' por 'agente arrecadador'.
 
@@ -1608,9 +3568,41 @@ II - as despesas nêle legalmente empenhadas.
 **Art. 52.** São objeto de ==lançamento== os impostos diretos e quaisquer outras rendas com vencimento determinado em lei, regulamento ou contrato.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** O estágio do lançamento é obrigatório para todas as receitas públicas, sendo o ato que atesta a ocorrência do fato gerador e liquida a obrigação tributária do contribuinte frente ao fisco. **Gabarito:** Errado. **Justificativa:** O lançamento só alcança impostos diretos e rendas com vencimento determinado; é ato que inscreve o débito, e não liquida a obrigação do contribuinte.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> O estágio do lançamento é obrigatório para todas as receitas públicas, sendo o ato que atesta a ocorrência do fato gerador e liquida a obrigação tributária do contribuinte frente ao fisco.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 52** · Lei 4.320/1964
+>
+> 📌 O ==lançamento== só alcança impostos diretos e rendas com vencimento determinado; é ato que ==inscreve o débito==, e não ~~liquida~~ a obrigação do contribuinte.
+>
+> 🔑 lançamento · receitas públicas · impostos diretos · fato gerador
+>
+> ⚠️ O conceito do ato, que verifica o crédito e inscreve o débito, vem em dispositivo seguinte da mesma lei.
+>
+> 💡 Lançamento: só onde há crédito a constituir.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Acerca das receitas e das despesas públicas, julgue o item que se segue. O lançamento é uma etapa obrigatória para receitas tributárias cujo montante depende de um ato administrativo que identifica o contribuinte e o valor devido, como ocorre no caso de impostos sobre patrimônio, não se aplicando tal etapa a receitas de transferências voluntárias ou patrimoniais, que não requerem apuração fiscal. **Gabarito:** Errado. **Justificativa:** O lançamento alcança impostos diretos e rendas de vencimento determinado em lei, regulamento ou contrato; o erro é excluir as patrimoniais com vencimento contratual.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Acerca das receitas e das despesas públicas, julgue o item que se segue. O lançamento é uma etapa obrigatória para receitas tributárias cujo montante depende de um ato administrativo que identifica o contribuinte e o valor devido, como ocorre no caso de impostos sobre patrimônio, não se aplicando tal etapa a receitas de transferências voluntárias ou patrimoniais, que não requerem apuração fiscal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 52** · Lei 4.320/1964
+>
+> 📌 O ==lançamento== alcança impostos diretos e rendas de ==vencimento determinado== em lei, regulamento ou contrato; o erro é excluir as ~~patrimoniais~~ com vencimento contratual.
+>
+> 🔑 lançamento · impostos sobre patrimônio · transferências voluntárias · patrimoniais
+>
+> ⚠️ Gabarito corrigido em 20/10/2026 (era Certo): a lei submete a lançamento quaisquer outras rendas com vencimento determinado em lei, regulamento ou contrato.
+>
 
 **Art. 36 · LC 101**
 
@@ -1619,9 +3611,45 @@ II - as despesas nêle legalmente empenhadas.
 Parágrafo único. O disposto no caput não proíbe instituição financeira controlada de adquirir, no mercado, títulos da dívida pública para atender investimento de seus clientes, ou títulos da dívida de emissão da União para aplicação de recursos próprios.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Estados e municípios, assim como instituições financeiras estatais, podem adquirir títulos da dívida de emissão da União para aplicação de recursos próprios. **Gabarito:** Certo. **Justificativa:** Estados, Municípios e instituições financeiras estatais podem comprar títulos da dívida da União.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Estados e municípios, assim como instituições financeiras estatais, podem adquirir títulos da dívida de emissão da União para aplicação de recursos próprios.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 36** ▸ **parágrafo único** · LC 101/2000
+>
+> 📌 Estados, Municípios e instituições financeiras estatais podem comprar títulos da dívida da União.
+>
+> 🔑 títulos da dívida da União · instituição financeira estatal · aplicação de recursos próprios · disponibilidades
+>
+> ⚠️ Estados e Municípios compram títulos da União como aplicação das disponibilidades.
+>
+> ⚠️ O item ficaria errado se dissesse que a LRF veda a compra de títulos da União por entes subnacionais.
+>
+> 💡 Comprar título da União: pode.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** É permitido a um banco público controlado por um estado da Federação conceder empréstimos ou adiantamentos ao próprio estado controlador para fins de financiamento de obras de infraestrutura, desde que tais recursos constem do orçamento de investimento. **Gabarito:** Errado. **Justificativa:** A operação entre banco estatal e o ente que o controla, como beneficiário, é proibida, mesmo que conste do orçamento de investimento.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> É permitido a um banco público controlado por um estado da Federação conceder empréstimos ou adiantamentos ao próprio estado controlador para fins de financiamento de obras de infraestrutura, desde que tais recursos constem do orçamento de investimento.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 36** · LC 101/2000
+>
+> 📌 A operação entre ==banco estatal== e o ente que o controla, como beneficiário, é ==proibida==, mesmo que conste do ~~orçamento de investimento~~.
+>
+> 🔑 banco público controlado · empréstimos · próprio estado controlador
+>
+> ⚠️ A instituição controlada pode comprar títulos públicos no mercado, o que não é empréstimo ao ente.
+>
+> 💡 Banco do Estado não empresta ao Estado.
+>
 
 **Art. 37 · LC 101**
 
@@ -1636,9 +3664,59 @@ III - assunção direta de compromisso, confissão de dívida ou operação asse
 IV - assunção de obrigação, sem autorização orçamentária, com fornecedores para pagamento a posteriori de bens e serviços. Subseção III — Das Operações de Crédito por Antecipação de Receita Orçamentária
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Para cobrir insuficiência de caixa durante o exercício financeiro, os entes federados podem captar recursos a título de antecipação de receita de tributo ou contribuição cujo fato gerador ainda não tenha ocorrido, desde que não seja o último ano de mandato do chefe do respectivo Poder Executivo. **Gabarito:** Errado. **Justificativa:** Antecipar receita de tributo cujo fato gerador não ocorreu é vedado sempre, não só no último ano de mandato.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Para cobrir insuficiência de caixa durante o exercício financeiro, os entes federados podem captar recursos a título de antecipação de receita de tributo ou contribuição cujo fato gerador ainda não tenha ocorrido, desde que não seja o último ano de mandato do chefe do respectivo Poder Executivo.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 37** ▸ **I** · LC 101/2000
+>
+> 📌 Antecipar receita de tributo cujo fato gerador não ocorreu é vedado sempre, não só no último ano de mandato.
+>
+> 🔑 antecipação de receita de tributo · fato gerador · vedação · operação de crédito
+>
+> 💡 Fato gerador futuro: nunca.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** No último ano de mandato, determinado prefeito, diante de insuficiência temporária de caixa, adotou as seguintes medidas: I recebeu antecipadamente valores de empresa estatal controlada pelo município, que detém diretamente a maioria do capital social com direito a voto, a título de futura prestação de serviços; II assumiu compromisso de pagamento a fornecedores mediante obrigação direta sem prévia autorização orçamentária; e III buscou contratar operação de crédito junto a instituição financeira estatal sob seu controle, com previsão de liquidação integral ainda no mesmo exercício financeiro. Considerando essa situação hipotética e o regime jurídico das operações de crédito públicas, assinale a opção correta. a) A vedação à contratação de operação de crédito por antecipação de receita no último ano de mandato restringe-se às operações realizadas com instituições financeiras privadas, nã **Gabarito:** B. **Justificativa:** Receber antecipado da estatal controlada e assumir obrigação sem autorização orçamentária equiparam-se a operação de crédito vedada.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> No último ano de mandato, determinado prefeito, diante de insuficiência temporária de caixa, adotou as seguintes medidas: I recebeu antecipadamente valores de empresa estatal controlada pelo município, que detém diretamente a maioria do capital social com direito a voto, a título de futura prestação de serviços; II assumiu compromisso de pagamento a fornecedores mediante obrigação direta sem prévia autorização orçamentária; e III buscou contratar operação de crédito junto a instituição financeira estatal sob seu controle, com previsão de liquidação integral ainda no mesmo exercício financeiro. Considerando essa situação hipotética e o regime jurídico das operações de crédito públicas, assinale a opção correta. a) A vedação à contratação de operação de crédito por antecipação de receita no último ano de mandato restringe-se às operações realizadas com instituições financeiras privadas, não se aplicando às instituições financeiras estatais. b) O recebimento antecipado de valores da empresa estatal controlada pelo município, bem como a assunção direta de compromissos com fornecedores sem autorização orçamentária, equiparam-se a operações de crédito vedadas pela Lei de Responsabilidade Fiscal. c) A contratação de operação de crédito por antecipação de receita no último ano de mandato do chefe do Poder Executivo é considerada anulável, admitindo-se, contudo, convalidação posterior pelo Poder Legislativo do ente. d) As medidas adotadas são válidas, pois visam suprir insuficiência de caixa, não configurando operação de crédito por antecipação de receita, desde que liquidadas dentro do mesmo exercício financeiro. e) A contratação de operação de crédito junto a instituição financeira estatal controlada pelo próprio município é admitida pela Lei de Responsabilidade Fiscal quando destinada a atender insuficiência de caixa, desde que observadas as regras aplicáveis às operações de crédito por antecipação de receita orçamentária.
+>
+> - A) A vedação à contratação de operação de crédito por antecipação de receita no último ano de mandato restringe-se às operações realizadas com instituições financeiras privadas, não se aplicando às instituições financeiras estatais.
+>
+> - B) O recebimento antecipado de valores da empresa estatal controlada pelo município, bem como a assunção direta de compromissos com fornecedores sem autorização orçamentária, equiparam-se a operações de crédito vedadas pela Lei de Responsabilidade Fiscal.
+>
+> - C) A contratação de operação de crédito por antecipação de receita no último ano de mandato do chefe do Poder Executivo é considerada anulável, admitindo-se, contudo, convalidação posterior pelo Poder Legislativo do ente.
+>
+> - D) As medidas adotadas são válidas, pois visam suprir insuficiência de caixa, não configurando operação de crédito por antecipação de receita, desde que liquidadas dentro do mesmo exercício financeiro.
+>
+> - E) A contratação de operação de crédito junto a instituição financeira estatal controlada pelo próprio município é admitida pela Lei de Responsabilidade Fiscal quando destinada a atender insuficiência de caixa, desde que observadas as regras aplicáveis às operações de crédito por antecipação de receita orçamentária.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 37** ▸ **II** e **IV** · LC 101/2000
+>
+> 📌 ==Receber antecipado== da estatal controlada e ==assumir obrigação sem autorização orçamentária== equiparam-se a operação de crédito vedada.
+>
+> 🔑 recebimento antecipado · empresa estatal controlada · sem autorização orçamentária · equiparam-se a operações de crédito
+>
+> 🪤 A banca pode oferecer opção que trate as medidas como válidas só por suprirem a insuficiência de caixa.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a proibição da ARO no fim do mandato alcança qualquer instituição, inclusive estatal.
+>
+> - Letra C: Errada; a operação feita com infração à lei é nula, sem convalidação posterior pelo Legislativo.
+>
+> - Letra D: Errada; liquidar dentro do exercício não regulariza as medidas I e II.
+>
+> - Letra E: Errada; o empréstimo do banco estatal ao ente controlador é proibido, qualquer que seja a finalidade.
+>
 
 > **Pegadinha provável:** A banca pode oferecer opção que trate as medidas como válidas só por suprirem a insuficiência de caixa.
 
@@ -1649,21 +3727,24 @@ IV - assunção de obrigação, sem autorização orçamentária, com fornecedor
 Parágrafo único. A presunção a que se refere este artigo é relativa e pode ser ilidida por prova inequívoca, a cargo do sujeito passivo ou do terceiro a que aproveite.
 
 
-> **Como já foi cobrado — Estratégia Concursos / 2026:** Acerca da receita pública, julgue o item a seguir. A dívida ativa compreende os créditos da Fazenda Pública, de natureza tributária ou não tributária, regularmente inscritos após esgotado o prazo fixado para pagamento, gozando a respectiva certidão de inscrição de presunção absoluta de certeza e liquidez, a qual não pode ser ilidida por prova em contrário. **Gabarito:** Errado. **Justificativa:** A presunção de certeza e liquidez da dívida ativa é relativa e cede a prova inequívoca, e não absoluta.
+> **Como já foi cobrado — Estratégia Concursos / 2026**
+>
+> Acerca da receita pública, julgue o item a seguir. A dívida ativa compreende os créditos da Fazenda Pública, de natureza tributária ou não tributária, regularmente inscritos após esgotado o prazo fixado para pagamento, gozando a respectiva certidão de inscrição de presunção absoluta de certeza e liquidez, a qual não pode ser ilidida por prova em contrário.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 204** ▸ **parágrafo único** · CTN
+>
+> 📌 A presunção de certeza e liquidez da ==dívida ativa== é ==relativa== e cede a prova inequívoca, e não ~~absoluta~~.
+>
+> 🔑 dívida ativa · certeza e liquidez · presunção absoluta · prova em contrário
+>
+> ⚠️ A dívida ativa abrange créditos tributários e não tributários.
+>
 
 **Palavras-chave:** lançamento · arrecadação · recolhimento · fato gerador · receitas de capital · alienação de bens · transferência voluntária · lei orçamentária anual
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (14), 2025 (3) — total 17 |
-| Gran Cursos Online | 2026 (3) — total 3 |
-| AprovaLegis | 2026 (2) — total 2 |
-| Estratégia Concursos | 2026 (2) — total 2 |
-| CETRO | 2014 (2) — total 2 |
-| Unifil | 2026 (1) — total 1 |
-| COSEAC UFF | 2018 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -1741,9 +3822,41 @@ II - o orçamento de investimento das empresas em que a União, direta ou indire
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Devido à natureza jurídica de direito privado de uma empresa estatal dependente, seus programas e suas ações não podem ser incluídos diretamente no PPA da União, devendo eles constar apenas do planejamento estratégico interno da empresa. **Gabarito:** Errado. **Justificativa:** A estatal dependente integra o orçamento fiscal, então seus programas entram no PPA; dizer que não podem ser incluídos é falso.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Devido à natureza jurídica de direito privado de uma empresa estatal dependente, seus programas e suas ações não podem ser incluídos diretamente no PPA da União, devendo eles constar apenas do planejamento estratégico interno da empresa.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** ▸ **§ 5º** ▸ **I** · CF
+>
+> 📌 A estatal dependente integra o ==orçamento fiscal==, então seus programas ==entram no PPA==; dizer que ~~não podem~~ ser incluídos é falso.
+>
+> 🔑 empresa estatal dependente · PPA · orçamento fiscal · programas
+>
+> ⚠️ A dependente recebe do controlador recursos para pessoal, custeio ou capital, o que a liga ao orçamento fiscal.
+>
+> 💡 Dependente: dentro do PPA.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Quanto ao conceito de orçamento público, julgue o item a seguir. O orçamento-programa caracteriza-se pela vinculação entre os recursos alocados e os objetivos e metas a serem atingidos, permitindo a avaliação da eficiência e da efetividade das políticas públicas. **Gabarito:** Certo. **Justificativa:** O orçamento-programa vincula recursos a objetivos e metas e permite avaliar eficiência e efetividade.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Quanto ao conceito de orçamento público, julgue o item a seguir. O orçamento-programa caracteriza-se pela vinculação entre os recursos alocados e os objetivos e metas a serem atingidos, permitindo a avaliação da eficiência e da efetividade das políticas públicas.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** ▸ **§ 1º** · CF
+>
+> 📌 O ==orçamento-programa== vincula recursos a ==objetivos e metas== e permite avaliar eficiência e efetividade.
+>
+> 🔑 orçamento-programa · objetivos e metas · eficiência
+>
+> 💡 Programa liga recurso a meta.
+>
 
 **Art. 2 · Lei 4.320**
 
@@ -1768,9 +3881,41 @@ II - Quadros demonstrativos da despesa, na forma dos Anexos nºs 6 a 9;
 III - Quadro demonstrativo do programa anual de trabalho do Govêrno, em têrmos de realização de obras e de prestação de serviços.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** A expressão monetária dos recursos alocados é uma característica que distingue o orçamento-programa de outras técnicas orçamentárias. **Gabarito:** Errado. **Justificativa:** A expressão monetária está em qualquer orçamento; o que distingue o orçamento-programa é o elo com o planejamento.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> A expressão monetária dos recursos alocados é uma característica que distingue o orçamento-programa de outras técnicas orçamentárias.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** · Lei 4.320/1964
+>
+> 📌 A ==expressão monetária== está em qualquer orçamento; o que ~~distingue~~ o orçamento-programa é o elo com o ==planejamento==.
+>
+> 🔑 expressão monetária · orçamento-programa · planejamento
+>
+> 💡 Dinheiro todo orçamento tem.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** O orçamento base-zero (OBZ), técnica orçamentária dominante no Brasil, utiliza como referência os gastos realizados no exercício anterior, ajustados pela inflação, para definir as despesas futuras. **Gabarito:** Errado. **Justificativa:** O base-zero reavalia as despesas do zero e não é a técnica dominante; partir do gasto anterior ajustado é o incremental.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> O orçamento base-zero (OBZ), técnica orçamentária dominante no Brasil, utiliza como referência os gastos realizados no exercício anterior, ajustados pela inflação, para definir as despesas futuras.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** · Lei 4.320/1964
+>
+> 📌 O ==base-zero== reavalia as despesas do zero e não é a técnica ~~dominante~~; partir do gasto anterior ajustado é o incremental.
+>
+> 🔑 base-zero · técnica orçamentária dominante · gastos realizados no exercício anterior
+>
+> ⚠️ As técnicas orçamentárias são doutrinárias; a lei apenas pede evidenciar o programa de trabalho.
+>
+> 💡 Base-zero recomeça; incremental reajusta.
+>
 
 **Art. 166 · CF**
 
@@ -1807,9 +3952,39 @@ b) com os dispositivos do texto do projeto de lei.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** O orçamento participativo constitui mecanismo de democracia direta que permite à população intervir nas decisões sobre a alocação de parte dos recursos públicos, não afastando, contudo, a prerrogativa constitucional de apreciação e votação da peça orçamentária pelo Poder Legislativo. **Gabarito:** Certo. **Justificativa:** O orçamento participativo não afasta a competência do Legislativo de apreciar e votar a peça orçamentária.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> O orçamento participativo constitui mecanismo de democracia direta que permite à população intervir nas decisões sobre a alocação de parte dos recursos públicos, não afastando, contudo, a prerrogativa constitucional de apreciação e votação da peça orçamentária pelo Poder Legislativo.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 166** ▸ **caput** · CF
+>
+> 📌 O orçamento participativo ==não afasta== a competência do ==Legislativo== de apreciar e votar a peça orçamentária.
+>
+> 🔑 orçamento participativo · Poder Legislativo · votação
+>
+> ⚠️ A participação popular ocorre no âmbito do Executivo, que elabora o projeto; a votação segue para o Legislativo.
+>
 
-> **Como já foi cobrado — QUADRIX / 2025:** No Brasil, o orçamento público pode ser classificado como misto, uma vez que há participação ativa dos Poderes Executivo e Legislativo nas decisões de alocação de recursos. **Gabarito:** Certo. **Justificativa:** O orçamento brasileiro é do tipo misto: o Executivo elabora e o Legislativo altera e aprova.
+> **Como já foi cobrado — QUADRIX / 2025**
+>
+> No Brasil, o orçamento público pode ser classificado como misto, uma vez que há participação ativa dos Poderes Executivo e Legislativo nas decisões de alocação de recursos.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 166** ▸ **caput** · CF
+>
+> 📌 O orçamento brasileiro é do tipo ==misto==: o Executivo elabora e o ==Legislativo== altera e aprova.
+>
+> 🔑 misto · Poderes Executivo e Legislativo
+>
+> ⚠️ Classificação doutrinária (legislativo, executivo ou misto).
+>
 
 **Art. 167 · CF**
 
@@ -1832,9 +4007,39 @@ VII - a concessão ou utilização de créditos ilimitados;
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** A alteração ou inclusão de novos programas e ações no Plano Plurianual (PPA) exige lei específica de revisão, sendo vedado que a LOA contemple programa não previsto no PPA ou em lei que autorize a sua inclusão prévia. **Gabarito:** Certo. **Justificativa:** A LOA não abre investimento plurianual fora do PPA, salvo lei que autorize a inclusão; a mudança do PPA se faz por lei.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> A alteração ou inclusão de novos programas e ações no Plano Plurianual (PPA) exige lei específica de revisão, sendo vedado que a LOA contemple programa não previsto no PPA ou em lei que autorize a sua inclusão prévia.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 167** ▸ **§ 1º** · CF
+>
+> 📌 A LOA não abre ==investimento plurianual== fora do PPA, salvo ==lei que autorize a inclusão==; a mudança do PPA se faz por lei.
+>
+> 🔑 Plano Plurianual · lei específica · programa não previsto
+>
+> ⚠️ Conferir o gabarito. A vedação do texto é para investimento que ultrapassa um exercício; a exigência de lei específica de revisão do PPA vem do processo legislativo.
+>
 
-> **Como já foi cobrado — AprovaLegis / 2026:** Considere que o Governo do Distrito Federal pretenda iniciar obra viária cuja execução se estenderá por três exercícios financeiros, sem que o empreendimento conste do plano plurianual vigente. Nessa situação, a obra somente poderá ser iniciada após revisão do plano, sendo insuficiente, para esse fim, lei específica que apenas autorize a inclusão. **Gabarito:** Errado. **Justificativa:** Basta lei que autorize a inclusão no PPA; a revisão do plano não é a única via para iniciar o investimento.
+> **Como já foi cobrado — AprovaLegis / 2026**
+>
+> Considere que o Governo do Distrito Federal pretenda iniciar obra viária cuja execução se estenderá por três exercícios financeiros, sem que o empreendimento conste do plano plurianual vigente. Nessa situação, a obra somente poderá ser iniciada após revisão do plano, sendo insuficiente, para esse fim, lei específica que apenas autorize a inclusão.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 167** ▸ **§ 1º** · CF
+>
+> 📌 Basta ==lei que autorize a inclusão== no PPA; a ~~revisão do plano~~ não é a única via para iniciar o investimento.
+>
+> 🔑 plano plurianual · lei específica · revisão do plano
+>
+> ⚠️ Sem inclusão no plano nem lei autorizadora, há crime de responsabilidade.
+>
 
 **Art. 48 · LC 101**
 
@@ -1853,7 +4058,22 @@ IV - divulgação no Portal de Transparência, em formato aberto e padronizado, 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** O orçamento participativo pressupõe a colaboração da sociedade civil para dispor sobre a aplicação dos recursos consignados no orçamento público. **Gabarito:** Certo. **Justificativa:** O orçamento participativo abre à sociedade o debate sobre a aplicação dos recursos; a LRF incentiva a participação popular na elaboração.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> O orçamento participativo pressupõe a colaboração da sociedade civil para dispor sobre a aplicação dos recursos consignados no orçamento público.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 48** ▸ **§ 1º** ▸ **I** · LC 101/2000
+>
+> 📌 O orçamento ==participativo== abre à ==sociedade== o debate sobre a aplicação dos recursos; a LRF incentiva a participação popular na elaboração.
+>
+> 🔑 orçamento participativo · sociedade civil · recursos
+>
+> ⚠️ A decisão final continua com o Legislativo.
+>
 
 **Art. 15 · Lei 4.320**
 
@@ -1864,7 +4084,20 @@ IV - divulgação no Portal de Transparência, em formato aberto e padronizado, 
 § 2º Para efeito de classificação da despesa, considera-se material permanente o de duração superior a dois anos. Seção I — Das Despesas Correntes Subseção única — Das Transferências Correntes I) Das Subvenções Sociais
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** O orçamento-programa foca precipuamente o que o “governo compra”, priorizando a alocação de recursos por objeto de gasto em detrimento dos resultados, objetivos e metas finalísticas da ação governamental. **Gabarito:** Errado. **Justificativa:** Focar o que o governo compra é traço do orçamento tradicional; o orçamento-programa prioriza resultados, objetivos e metas.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> O orçamento-programa foca precipuamente o que o “governo compra”, priorizando a alocação de recursos por objeto de gasto em detrimento dos resultados, objetivos e metas finalísticas da ação governamental.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 15** · Lei 4.320/1964
+>
+> 📌 Focar o que o governo ==compra== é traço do orçamento ==tradicional==; o ~~orçamento-programa~~ prioriza resultados, objetivos e metas.
+>
+> 🔑 governo compra · objeto de gasto · resultados
+>
 
 **Art. 43 · Lei 4.320**
 
@@ -1887,7 +4120,20 @@ IV - o produto de operações de crédito autorizadas, em forma que jurìdicamen
 § 4° Para o fim de apurar os ==recursos== utilizáveis, provenientes de excesso de arrecadação, deduzir-se-á a importância dos créditos extraordinários abertos no exercício. (Veto rejeitado no DOU, de 5.5.1964)
 
 
-> **Como já foi cobrado — Estratégia Concursos / 2026:** Com relação ao orçamento público no Brasil, ao plano plurianual e aos créditos ordinários e adicionais, julgue o item subsequente. Os créditos extraordinários, destinados a atender despesas imprevisíveis e urgentes, a despeito de prescindirem de autorização legal, dependem, à semelhança dos créditos suplementares e especiais, de indicação dos recursos correspondentes. **Gabarito:** Errado. **Justificativa:** Só os suplementares e especiais exigem indicação dos recursos; o extraordinário dispensa.
+> **Como já foi cobrado — Estratégia Concursos / 2026**
+>
+> Com relação ao orçamento público no Brasil, ao plano plurianual e aos créditos ordinários e adicionais, julgue o item subsequente. Os créditos extraordinários, destinados a atender despesas imprevisíveis e urgentes, a despeito de prescindirem de autorização legal, dependem, à semelhança dos créditos suplementares e especiais, de indicação dos recursos correspondentes.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 43** ▸ **caput** · Lei 4.320/1964
+>
+> 📌 Só os ==suplementares e especiais== exigem ~~indicação dos recursos~~; o ==extraordinário== dispensa.
+>
+> 🔑 créditos extraordinários · indicação dos recursos · suplementares e especiais
+>
 
 **Art. 1 · Decreto 10.426**
 
@@ -1896,24 +4142,24 @@ IV - o produto de operações de crédito autorizadas, em forma que jurìdicamen
 Parágrafo único. A descentralização de créditos de que trata este Decreto configura delegação de competência para a unidade descentralizada promover a execução de programas, projetos ou atividades previstos no orçamento da unidade descentralizadora. Seção II Das definições
 
 
-> **Como já foi cobrado — AprovaLegis / 2026:** Conforme sistematiza Paludo, a descentralização de créditos denominada provisão ocorre entre unidades gestoras de um mesmo órgão, e o destaque, entre unidades de órgãos ou entidades distintos; em ambos os casos, não se altera a classificação funcional, programática e por natureza da despesa fixada na lei orçamentária. **Gabarito:** Certo. **Justificativa:** A provisão é a descentralização interna (mesmo órgão); o destaque é a externa; a classificação da despesa não muda.
+> **Como já foi cobrado — AprovaLegis / 2026**
+>
+> Conforme sistematiza Paludo, a descentralização de créditos denominada provisão ocorre entre unidades gestoras de um mesmo órgão, e o destaque, entre unidades de órgãos ou entidades distintos; em ambos os casos, não se altera a classificação funcional, programática e por natureza da despesa fixada na lei orçamentária.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1º** · Decreto 10.426/2020
+>
+> 📌 A ==provisão== é a descentralização ==interna== (mesmo órgão); o destaque é a externa; a classificação da despesa não muda.
+>
+> 🔑 provisão · destaque · classificação funcional
+>
+> ⚠️ Conferir o gabarito. Conceito doutrinário (MCASP e Paludo); o decreto trata só de TED e não usa os termos provisão e destaque.
+>
 
 **Palavras-chave:** orçamento-programa · objetivos e metas · eficiência · orçamento participativo · recursos · resultados · plano plurianual · lei específica
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (3), 2026 (2), 2012 (2) — total 7 |
-| Gran Cursos Online | 2026 (5) — total 5 |
-| AprovaLegis | 2026 (2) — total 2 |
-| QUADRIX | 2025 (1) — total 1 |
-| Estratégia Concursos | 2026 (1) — total 1 |
-| FUNRIO | 2018 (1) — total 1 |
-| IBFC | 2017 (1) — total 1 |
-| CPCV UERR | 2017 (1) — total 1 |
-| VUNESP | 2012 (1) — total 1 |
-| UFMT | 2007 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -1987,9 +4233,41 @@ II - o orçamento de investimento das empresas em que a União, direta ou indire
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Suponha que, para justificar a criação de um programa de saúde mental, um analista de recursos humanos vincule a ação à melhoria do indicador de absenteísmo e ao objetivo estratégico de “promoção da qualidade de vida no trabalho”, previsto no plano plurianual. Nessa situação hipotética, a abordagem empregada, que foca nos resultados e no alinhamento estratégico, é uma aplicação direta da técnica do orçamento-programa. **Gabarito:** Certo. **Justificativa:** Ligar a ação a resultados e ao objetivo do PPA é aplicação do orçamento-programa.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Suponha que, para justificar a criação de um programa de saúde mental, um analista de recursos humanos vincule a ação à melhoria do indicador de absenteísmo e ao objetivo estratégico de “promoção da qualidade de vida no trabalho”, previsto no plano plurianual. Nessa situação hipotética, a abordagem empregada, que foca nos resultados e no alinhamento estratégico, é uma aplicação direta da técnica do orçamento-programa.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** ▸ **§ 1º** · CF
+>
+> 📌 Ligar a ação a ==resultados== e ao objetivo do ==PPA== é aplicação do orçamento-programa.
+>
+> 🔑 orçamento-programa · resultados · plano plurianual
+>
+> 💡 Meta + resultado = programa.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Com base nas normas vigentes e na teoria acerca do orçamento público no Brasil, dos princípios orçamentários e do plano plurianual (PPA), julgue o item que se segue. Suponha que, ao planejar a implementação de um programa nacional de desenvolvimento sustentável com duração prevista de 10 anos, o governo federal tenha determinado que as ações do programa sejam elaboradas em consonância com o PPA vigente. Nesse caso, a decisão do governo atende ao que dispõe a Constituição Federal de 1988 (CF) acerca dos planos e programas nacionais. **Gabarito:** Certo. **Justificativa:** Planos e programas nacionais, regionais e setoriais seguem o PPA e são apreciados pelo Congresso.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Com base nas normas vigentes e na teoria acerca do orçamento público no Brasil, dos princípios orçamentários e do plano plurianual (PPA), julgue o item que se segue. Suponha que, ao planejar a implementação de um programa nacional de desenvolvimento sustentável com duração prevista de 10 anos, o governo federal tenha determinado que as ações do programa sejam elaboradas em consonância com o PPA vigente. Nesse caso, a decisão do governo atende ao que dispõe a Constituição Federal de 1988 (CF) acerca dos planos e programas nacionais.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** ▸ **§ 4º** · CF
+>
+> 📌 ==Planos e programas== nacionais, regionais e setoriais seguem o ==PPA== e são apreciados pelo Congresso.
+>
+> 🔑 planos e programas nacionais · consonância com o PPA · programa nacional
+>
+> 🪤 A banca pode dizer que esses planos independem do PPA.
+>
+> 💡 Plano nacional segue o PPA.
+>
 
 > **Pegadinha provável:** A banca pode dizer que esses planos independem do PPA.
 
@@ -2014,9 +4292,45 @@ VII - a concessão ou utilização de créditos ilimitados;
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Em atenção ao princípio da anualidade orçamentária, o orçamento de uma empresa estatal deve ser elaborado para um período de 12 meses, podendo, entretanto, a lei orçamentária anual (LOA) conter autorização para despesas que ultrapassem o exercício financeiro, desde que previstas no plano plurianual (PPA). **Gabarito:** Certo. **Justificativa:** Anualidade: orçamento de 12 meses, mas a LOA pode autorizar despesa que ultrapasse o exercício se o investimento constar do PPA.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Em atenção ao princípio da anualidade orçamentária, o orçamento de uma empresa estatal deve ser elaborado para um período de 12 meses, podendo, entretanto, a lei orçamentária anual (LOA) conter autorização para despesas que ultrapassem o exercício financeiro, desde que previstas no plano plurianual (PPA).
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 167** ▸ **§ 1º** · CF
+>
+> 📌 ==Anualidade==: orçamento de 12 meses, mas a LOA pode autorizar despesa que ultrapasse o exercício se o ==investimento== constar do PPA.
+>
+> 🔑 anualidade · 12 meses · plano plurianual · exercício financeiro
+>
+> ⚠️ A autorização além do exercício vale para investimentos plurianuais.
+>
+> 🪤 A banca trocaria 'previstas no PPA' por 'sem qualquer previsão'.
+>
+> 💡 Investimento longo: tem de estar no PPA.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Com base nas normas vigentes e na teoria acerca do orçamento público no Brasil, dos princípios orçamentários e do plano plurianual (PPA), julgue o item que se segue. Se o governo federal incluir no PPA um plano de investimento para a construção de uma ferrovia interestadual com duração prevista de seis anos, tal inclusão estará de acordo com o exigência constitucional. **Gabarito:** Certo. **Justificativa:** Obra de seis anos ultrapassa um exercício: precisa constar do PPA, ou de lei que autorize a inclusão, antes de começar.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Com base nas normas vigentes e na teoria acerca do orçamento público no Brasil, dos princípios orçamentários e do plano plurianual (PPA), julgue o item que se segue. Se o governo federal incluir no PPA um plano de investimento para a construção de uma ferrovia interestadual com duração prevista de seis anos, tal inclusão estará de acordo com o exigência constitucional.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 167** ▸ **§ 1º** · CF
+>
+> 📌 ==Obra de seis anos== ultrapassa um exercício: precisa constar do ==PPA==, ou de lei que autorize a inclusão, antes de começar.
+>
+> 🔑 ferrovia interestadual · PPA · seis anos
+>
+> 🪤 A banca pode inventar um limite de quatro anos para o PPA.
+>
+> 💡 Obra longa entra no PPA.
+>
 
 > **Pegadinha provável:** A banca trocaria 'previstas no PPA' por 'sem qualquer previsão'.
 
@@ -2055,9 +4369,41 @@ b) com os dispositivos do texto do projeto de lei.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** No que se refere à lei orçamentaria anual (LOA), julgue o item subsequente. Durante a tramitação da LOA, o Congresso Nacional pode, mediante emendas, modificar os valores das dotações e incluir novas despesas, independentemente da manutenção do equilíbrio entre receitas e despesas, atribuindo ao Poder Executivo a indicação de recursos compensatórios. **Gabarito:** Errado. **Justificativa:** A emenda precisa indicar os recursos por anulação de despesa; essa indicação não cabe ao Poder Executivo.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> No que se refere à lei orçamentaria anual (LOA), julgue o item subsequente. Durante a tramitação da LOA, o Congresso Nacional pode, mediante emendas, modificar os valores das dotações e incluir novas despesas, independentemente da manutenção do equilíbrio entre receitas e despesas, atribuindo ao Poder Executivo a indicação de recursos compensatórios.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 166** ▸ **§ 3º** ▸ **II** · CF
+>
+> 📌 A emenda precisa ==indicar os recursos== por anulação de despesa; essa indicação não cabe ao ~~Poder Executivo~~.
+>
+> 🔑 emendas · indicar os recursos · anulação de despesa · Poder Executivo
+>
+> 💡 Emenda traz a fonte.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Suponha que, durante a tramitação do projeto de LOA, um deputado tenha proposto emenda para realocar recursos do orçamento originalmente destinados ao pagamento de pessoal ativo do Poder Executivo federal para o custeio de emendas parlamentares individuais em obras locais; suponha, ainda, que a comissão mista de orçamento tenha rejeitado a proposta, sob o fundamento de que a emenda contrariava dispositivo constitucional. Nesse caso, foi correta a decisão da comissão, pois são vedadas pela CF emendas que impliquem anulação de dotações relativas a pessoal e seus encargos. **Gabarito:** Certo. **Justificativa:** É vedada emenda que anule dotações de pessoal e encargos, como o pagamento do pessoal ativo, para custear outras despesas.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Suponha que, durante a tramitação do projeto de LOA, um deputado tenha proposto emenda para realocar recursos do orçamento originalmente destinados ao pagamento de pessoal ativo do Poder Executivo federal para o custeio de emendas parlamentares individuais em obras locais; suponha, ainda, que a comissão mista de orçamento tenha rejeitado a proposta, sob o fundamento de que a emenda contrariava dispositivo constitucional. Nesse caso, foi correta a decisão da comissão, pois são vedadas pela CF emendas que impliquem anulação de dotações relativas a pessoal e seus encargos.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 166** ▸ **§ 3º** ▸ **II** ▸ **"a"** · CF
+>
+> 📌 É vedada emenda que anule dotações de pessoal e encargos, como o pagamento do pessoal ativo, para custear outras despesas.
+>
+> 🔑 pessoal e seus encargos · emenda · comissão mista
+>
+> ⚠️ A banca pode dizer que a emenda pode cancelar a folha de pessoal.
+>
+> 💡 Emenda não mexe em pessoal, dívida e transferência.
+>
 
 **Art. 8 · Lei 10.180**
 
@@ -2076,9 +4422,43 @@ V - estabelecer classificações orçamentárias, tendo em vista as necessidades
 VI - propor medidas que objetivem a consolidação das informações orçamentárias das diversas esferas de governo.
 
 
-> **Como já foi cobrado — Elaboração própria / 2026:** O Sistema Integrado de Planejamento e Orçamento (SIOP) constitui a principal ferramenta informatizada de apoio à elaboração e ao acompanhamento do PPA, da LDO e da LOA no âmbito federal. **Gabarito:** Certo. **Justificativa:** O SIOP apoia a elaboração e o acompanhamento do PPA, da LDO e da LOA; não registra a execução contábil.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> O Sistema Integrado de Planejamento e Orçamento (SIOP) constitui a principal ferramenta informatizada de apoio à elaboração e ao acompanhamento do PPA, da LDO e da LOA no âmbito federal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8º** ▸ **I** · Lei 10.180/2001
+>
+> 📌 O ==SIOP== apoia a elaboração e o acompanhamento do PPA, da LDO e da LOA; não registra a execução contábil.
+>
+> 🔑 SIOP · PPA · LDO · LOA
+>
+> ⚠️ Conferir o gabarito. O SIOP vem do manual técnico de orçamento, sem texto carregado; a lei trata só das competências do órgão de orçamento.
+>
+> 💡 SIOP orça; SIAFI executa.
+>
 
-> **Como já foi cobrado — Elaboração própria / 2026:** O processo de orçamentação pressupõe a fixação, pelo órgão central de planejamento e orçamento, de limites (tetos) orçamentários setoriais, a partir dos quais cada órgão elabora sua proposta parcial de despesa. **Gabarito:** Certo. **Justificativa:** O órgão central estabelece normas e procedimentos da elaboração, entre eles limites (tetos) setoriais a partir dos quais cada órgão faz a sua proposta.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> O processo de orçamentação pressupõe a fixação, pelo órgão central de planejamento e orçamento, de limites (tetos) orçamentários setoriais, a partir dos quais cada órgão elabora sua proposta parcial de despesa.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8º** ▸ **II** · Lei 10.180/2001
+>
+> 📌 O órgão central estabelece normas e procedimentos da elaboração, entre eles ==limites (tetos) setoriais== a partir dos quais cada órgão faz a sua proposta.
+>
+> 🔑 limites (tetos) orçamentários setoriais · órgão central · proposta parcial · processo de orçamentação
+>
+> ⚠️ Conferir o gabarito. O teto setorial é prática do processo de elaboração descrita no manual técnico, sem texto carregado.
+>
+> 💡 Central dá o teto; setorial propõe.
+>
 
 **Art. 66 · CF**
 
@@ -2099,9 +4479,37 @@ VI - propor medidas que objetivem a consolidação das informações orçamentá
 § 7º Se a lei não for promulgada dentro de quarenta e oito horas pelo Presidente da República, nos casos dos § 3º e § 5º, o Presidente do Senado a promulgará, e, se este não o fizer em igual prazo, caberá ao Vice-Presidente do Senado fazê-lo.
 
 
-> **Como já foi cobrado — Elaboração própria / 2026:** No processo orçamentário, compete ao Presidente da Comissão Mista de Orçamento, e não ao Presidente da República, promulgar a lei orçamentária anual (LOA) quando decorrido o prazo constitucional sem sanção ou veto. **Gabarito:** Errado. **Justificativa:** Se o Presidente da República não promulgar em quarenta e oito horas, quem promulga é o Presidente do Senado, não o da Comissão Mista.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> No processo orçamentário, compete ao Presidente da Comissão Mista de Orçamento, e não ao Presidente da República, promulgar a lei orçamentária anual (LOA) quando decorrido o prazo constitucional sem sanção ou veto.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 66** ▸ **§ 7º** · CF
+>
+> 📌 Se o Presidente da República não promulgar em ==quarenta e oito horas==, quem promulga é o ==Presidente do Senado==, não o da ~~Comissão Mista~~.
+>
+> 🔑 promulgar · Comissão Mista de Orçamento · Presidente do Senado · sanção ou veto
+>
+> ⚠️ Se o Presidente do Senado não promulgar em igual prazo, o Vice-Presidente do Senado o faz.
+>
 
-> **Como já foi cobrado — Elaboração própria / 2026:** O veto parcial ou total oposto pelo Presidente da República ao projeto de lei orçamentária pode ser apreciado pelo Congresso Nacional em sessão conjunta, podendo ser rejeitado pelo voto da maioria absoluta dos membros de cada Casa. **Gabarito:** Certo. **Justificativa:** O veto é apreciado em sessão conjunta, em trinta dias, e só cai pela maioria absoluta de Deputados e Senadores.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> O veto parcial ou total oposto pelo Presidente da República ao projeto de lei orçamentária pode ser apreciado pelo Congresso Nacional em sessão conjunta, podendo ser rejeitado pelo voto da maioria absoluta dos membros de cada Casa.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 66** ▸ **§ 4º** · CF
+>
+> 📌 O ==veto== é apreciado em ==sessão conjunta==, em trinta dias, e só cai pela maioria absoluta de Deputados e Senadores.
+>
+> 🔑 veto · sessão conjunta · maioria absoluta · Congresso Nacional
+>
 
 **Art. 37 · CF**
 
@@ -2122,9 +4530,61 @@ VI - é garantido ao servidor público civil o direito à livre associação sin
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Os princípios da publicidade e da transparência têm o mesmo conteúdo e o mesmo fundamento jurídico no ordenamento brasileiro, decorrente de previsão constitucional, de modo que a divulgação do orçamento público e dos relatórios de execução orçamentária atende simultaneamente aos dois princípios, sendo desnecessário considerar normas específicas para garantir a transparência orçamentária. **Gabarito:** Errado. **Justificativa:** Publicidade (constitucional) e transparência (gestão fiscal) são princípios distintos; não têm mesmo conteúdo, e divulgar sozinho não basta.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Os princípios da publicidade e da transparência têm o mesmo conteúdo e o mesmo fundamento jurídico no ordenamento brasileiro, decorrente de previsão constitucional, de modo que a divulgação do orçamento público e dos relatórios de execução orçamentária atende simultaneamente aos dois princípios, sendo desnecessário considerar normas específicas para garantir a transparência orçamentária.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 37** ▸ **caput** · CF
+>
+> 📌 ==Publicidade== (constitucional) e ==transparência== (gestão fiscal) são princípios distintos; não têm ~~mesmo conteúdo~~, e divulgar sozinho não basta.
+>
+> 🔑 publicidade · transparência · mesmo conteúdo · normas específicas
+>
+> 💡 Publicar não é ser transparente.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2018:** Determinado servidor público do estado de Pernambuco, insatisfeito com a instituição financeira em que recebe seu salário, requereu administrativamente à administração pública que seus proventos fossem depositados em instituição financeira privada. Nessa situação hipotética, se for consultada a respeito do pedido, a PGE/PE, em consonância com o entendimento jurisprudencial, deverá manifestar-se - A) contra o acolhimento do pedido, em decorrência do princípio da unidade de caixa. - B) contra o acolhimento do pedido, tendo em vista a economicidade gerada à administração pública com o depósito em uma só instituição financeira. - C) a favor do acolhimento do pedido porque o salário não é disponibilidade de caixa. - D) a favor do acolhimento do pedido porque, embora seja disponibilidade de caixa, o salário tem natureza e destinação especiais. - E) contra o acolhimento do pedido porque, embora **Gabarito:** C. **Justificativa:** O salário do servidor não é disponibilidade de caixa; logo, ele pode pedir depósito em banco privado, e não vale unidade de caixa.
+> **Como já foi cobrado — CEBRASPE / 2018**
+>
+> Determinado servidor público do estado de Pernambuco, insatisfeito com a instituição financeira em que recebe seu salário, requereu administrativamente à administração pública que seus proventos fossem depositados em instituição financeira privada. Nessa situação hipotética, se for consultada a respeito do pedido, a PGE/PE, em consonância com o entendimento jurisprudencial, deverá manifestar-se
+>
+> - A) contra o acolhimento do pedido, em decorrência do princípio da unidade de caixa.
+>
+> - B) contra o acolhimento do pedido, tendo em vista a economicidade gerada à administração pública com o depósito em uma só instituição financeira.
+>
+> - C) a favor do acolhimento do pedido porque o salário não é disponibilidade de caixa.
+>
+> - D) a favor do acolhimento do pedido porque, embora seja disponibilidade de caixa, o salário tem natureza e destinação especiais.
+>
+> - E) contra o acolhimento do pedido porque, embora não seja disponibilidade de caixa, o salário deve ser depositado em instituição financeira oficial, nos termos da CF.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 37** · CF/88
+>
+> 📌 O salário do servidor ==não é disponibilidade de caixa==; logo, ele pode pedir depósito em banco privado, e não vale ~~unidade de caixa~~.
+>
+> 🔑 unidade de caixa · disponibilidade de caixa · instituição financeira privada · PGE/PE
+>
+> 🪤 A unidade de caixa vale para disponibilidades de caixa, não para a remuneração dos servidores.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o salário não integra a disponibilidade de caixa.
+>
+> - Letra B: Errada; a economicidade não afasta a liberdade do servidor.
+>
+> - Letra D: Errada; o salário não é disponibilidade de caixa.
+>
+> - Letra E: Errada; a Constituição não obriga depósito do salário em banco oficial.
+>
+> 💡 Salário não é caixa do Estado.
+>
 
 > **Pegadinha provável:** A unidade de caixa vale para disponibilidades de caixa, não para a remuneração dos servidores.
 
@@ -2135,9 +4595,37 @@ VI - é garantido ao servidor público civil o direito à livre associação sin
 Parágrafo único. Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais a União responda, ou que, em nome desta, assuma obrigações de natureza pecuniária. (Redação dada pela Emenda Constitucional nº 19, de 1998)
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Devido ao princípio da anualidade, o encerramento do exercício financeiro em 31 de dezembro extingue automaticamente o ciclo orçamentário correspondente, dispensando-se as etapas posteriores de avaliação e o julgamento de contas. **Gabarito:** Errado. **Justificativa:** O ciclo orçamentário vai além do exercício: inclui avaliação e julgamento das contas depois de 31/12, e não extingue automaticamente.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Devido ao princípio da anualidade, o encerramento do exercício financeiro em 31 de dezembro extingue automaticamente o ciclo orçamentário correspondente, dispensando-se as etapas posteriores de avaliação e o julgamento de contas.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 70** · CF
+>
+> 📌 O ==ciclo orçamentário== vai além do exercício: inclui avaliação e julgamento das contas depois de 31/12, e não ~~extingue automaticamente~~.
+>
+> 🔑 ciclo orçamentário · anualidade · avaliação · julgamento de contas
+>
+> 💡 Exercício acaba; ciclo continua.
+>
 
-> **Como já foi cobrado — Elaboração própria / 2026:** A fase de controle e avaliação do ciclo orçamentário restringe-se ao controle interno exercido pelo próprio Poder Executivo, não comportando controle externo pelo Poder Legislativo com auxílio do Tribunal de Contas. **Gabarito:** Errado. **Justificativa:** O controle inclui o externo, exercido pelo Legislativo com o Tribunal de Contas, além do interno; não se restringe ao Executivo.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> A fase de controle e avaliação do ciclo orçamentário restringe-se ao controle interno exercido pelo próprio Poder Executivo, não comportando controle externo pelo Poder Legislativo com auxílio do Tribunal de Contas.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 70** ▸ **caput** · CF
+>
+> 📌 O ==controle== inclui o ==externo==, exercido pelo Legislativo com o Tribunal de Contas, além do interno; não se ~~restringe~~ ao Executivo.
+>
+> 🔑 controle externo · Tribunal de Contas · controle interno · fase de controle
+>
 
 **Art. 2 · Lei 4.320**
 
@@ -2162,24 +4650,39 @@ II - Quadros demonstrativos da despesa, na forma dos Anexos nºs 6 a 9;
 III - Quadro demonstrativo do programa anual de trabalho do Govêrno, em têrmos de realização de obras e de prestação de serviços.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** O orçamento público visa apenas garantir o controle dos gastos excessivos do governo. **Gabarito:** Errado. **Justificativa:** O orçamento moderno planeja, gere e controla, e não apenas contém gastos.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> O orçamento público visa apenas garantir o controle dos gastos excessivos do governo.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** · Lei 4.320/1964
+>
+> 📌 O orçamento moderno ==planeja==, gere e controla, e não ~~apenas~~ contém gastos.
+>
+> 🔑 apenas · controle · gastos excessivos
+>
+> 💡 "Apenas" mata o item.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** O conceito de orçamento público vincula-se à sua função ao longo da história e nas sociedades. **Gabarito:** Certo. **Justificativa:** O conceito de orçamento evolui com a história: de contenção do governante a instrumento de planejamento e gestão.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> O conceito de orçamento público vincula-se à sua função ao longo da história e nas sociedades.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** · Lei 4.320/1964
+>
+> 📌 O conceito de orçamento ==evolui== com a história: de contenção do governante a instrumento de ==planejamento== e gestão.
+>
+> 🔑 conceito de orçamento · história · função
+>
 
 **Palavras-chave:** plano plurianual · lei orçamentária anual · transparência · exclusividade · emendas · não afetação · lei de diretrizes orçamentárias · anulação de despesa
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (24), 2025 (5), 2018 (1), 2017 (1), 2016 (1), 2009 (1), 2006 (1) — total 34 |
-| Elaboração própria | 2026 (15), 1964 (1) — total 16 |
-| Gran Cursos Online | 2026 (11) — total 11 |
-| Estratégia Concursos | 2026 (3) — total 3 |
-| AprovaLegis | 2026 (1) — total 1 |
-| FAFIPA | 2025 (1) — total 1 |
-| FUNDATEC | 2023 (1) — total 1 |
-| FCC | 2014 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -2254,9 +4757,59 @@ II - o orçamento de investimento das empresas em que a União, direta ou indire
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Acerca do orçamento público, assinale a opção correta. - A) No orçamento da União, a LDO não poderá dispor sobre a exclusão de quaisquer despesas primárias da apuração da meta de resultado primário dos orçamentos fiscal e da seguridade social. - B) O PPA conterá reserva de contingência, cuja forma de utilização e montante, definido com base na receita corrente líquida, serão estabelecidos na LOA, em conformidade com a Lei de Responsabilidade Fiscal. - C) A lei de diretrizes orçamentárias (LDO) estabelecerá as metas, as diretrizes e os objetivos da administração pública, levando em consideração a região em que forem feitas as despesas de capital e as despesas relativas aos programas de duração continuada. - D) O plano plurianual (PPA) estabelecerá as metas e as prioridades da administração pública e trará as orientações para a elaboração da lei orçamentária anual (LOA), além das políticas **Gabarito:** A. **Justificativa:** Na União, a LDO não pode excluir despesas primárias da apuração da meta de resultado primário, e não dispor livremente sobre exclusões.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Acerca do orçamento público, assinale a opção correta.
+>
+> - A) No orçamento da União, a LDO não poderá dispor sobre a exclusão de quaisquer despesas primárias da apuração da meta de resultado primário dos orçamentos fiscal e da seguridade social.
+>
+> - B) O PPA conterá reserva de contingência, cuja forma de utilização e montante, definido com base na receita corrente líquida, serão estabelecidos na LOA, em conformidade com a Lei de Responsabilidade Fiscal.
+>
+> - C) A lei de diretrizes orçamentárias (LDO) estabelecerá as metas, as diretrizes e os objetivos da administração pública, levando em consideração a região em que forem feitas as despesas de capital e as despesas relativas aos programas de duração continuada.
+>
+> - D) O plano plurianual (PPA) estabelecerá as metas e as prioridades da administração pública e trará as orientações para a elaboração da lei orçamentária anual (LOA), além das políticas de aplicação das agências financeiras oficiais de fomento.
+>
+> - E) A LOA compreenderá o orçamento monetário das empresas nas quais o Estado detenha a maioria do capital social, o orçamento fiscal com as despesas relativas à previdência, à saúde e à assistência social e o orçamento da seguridade social com as demais despesas correntes.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** · CF/88
+>
+> 📌 Na União, a LDO ==não pode== excluir despesas primárias da apuração da meta de resultado primário, e não ~~dispor livremente~~ sobre exclusões.
+>
+> 🔑 meta de resultado primário · LDO · reserva de contingência · PPA
+>
+> 🪤 As demais opções trocam as funções de PPA, LDO e LOA.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; forma e montante da reserva de contingência são fixados pela LDO, e a LOA a contém.
+>
+> - Letra C: Errada; a descrição das metas e diretrizes regionalizadas é do PPA, e não da LDO.
+>
+> - Letra D: Errada; a orientação para a LOA e a política das agências de fomento são da LDO, e não do PPA.
+>
+> - Letra E: Errada; a LOA compreende os orçamentos fiscal, de investimento das estatais e da seguridade, e não o orçamento monetário.
+>
+> 💡 LDO limita exclusões da meta primária.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2018:** A respeito dos instrumentos de planejamento da gestão pública, julgue o item a seguir. Caso determinado plano regional de desenvolvimento seja incompatível com o plano plurianual, caberá ao plenário do Congresso Nacional declarar a incompatibilidade, a partir de parecer aprovado pelo Tribunal de Contas da União. **Gabarito:** Errado. **Justificativa:** A compatibilidade de planos regionais com o PPA é apreciada pelo Congresso Nacional; não há declaração em plenário com parecer do TCU.
+> **Como já foi cobrado — CEBRASPE / 2018**
+>
+> A respeito dos instrumentos de planejamento da gestão pública, julgue o item a seguir. Caso determinado plano regional de desenvolvimento seja incompatível com o plano plurianual, caberá ao plenário do Congresso Nacional declarar a incompatibilidade, a partir de parecer aprovado pelo Tribunal de Contas da União.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** ▸ **§ 4º** · CF/88
+>
+> 📌 A compatibilidade de planos regionais com o PPA é apreciada pelo ==Congresso Nacional==; não há declaração em plenário com parecer ~~do TCU~~.
+>
+> 🔑 plano regional · plano plurianual · Tribunal de Contas da União · Congresso Nacional
+>
 
 > **Pegadinha provável:** As demais opções trocam as funções de PPA, LDO e LOA.
 
@@ -2299,7 +4852,40 @@ a) dos regimes geral de previdência social e próprio dos servidores públicos 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CONSULPLAN / 2018:** No que se refere, em termos gerais, à prática brasileira do orçamento-programa aplicável a todos os entes federativos, marque V para as afirmativas verdadeiras e F para as falsas. ( ) O conteúdo da Lei de Diretrizes Orçamentárias – LDO é amplo e complexo. Conforme determinado pela Lei de Responsabilidade Fiscal, a LDO, dentre os muitos aspectos a serem abordados, deve conter: o estabelecimento de metas fiscais, a fixação de critérios para limitação de empenho e movimentação financeira, a margem de expansão das despesas obrigatórias de natureza continuada e a avaliação do riscos fiscais. ( ) Muitas são as etapas de elaboração de um orçamento-programa, dentre as quais podem ser citadas: Planejamento do Processo de Elaboração; Definição de Macrodiretrizes; Revisão da Estrutura Programática, Estudo, Definição e Divulgação de Limites para a Proposta Setorial, Análise e Ajuste da Proposta Seto **Gabarito:** D. **Justificativa:** As três afirmativas são verdadeiras: conteúdo da LDO, etapas do orçamento-programa e consolidação por programa, e não há falsa.
+> **Como já foi cobrado — CONSULPLAN / 2018**
+>
+> No que se refere, em termos gerais, à prática brasileira do orçamento-programa aplicável a todos os entes federativos, marque V para as afirmativas verdadeiras e F para as falsas. ( ) O conteúdo da Lei de Diretrizes Orçamentárias – LDO é amplo e complexo. Conforme determinado pela Lei de Responsabilidade Fiscal, a LDO, dentre os muitos aspectos a serem abordados, deve conter: o estabelecimento de metas fiscais, a fixação de critérios para limitação de empenho e movimentação financeira, a margem de expansão das despesas obrigatórias de natureza continuada e a avaliação do riscos fiscais. ( ) Muitas são as etapas de elaboração de um orçamento-programa, dentre as quais podem ser citadas: Planejamento do Processo de Elaboração; Definição de Macrodiretrizes; Revisão da Estrutura Programática, Estudo, Definição e Divulgação de Limites para a Proposta Setorial, Análise e Ajuste da Proposta Setorial; Fechamento, Compatibilização e Consolidação da Proposta Orçamentária etc. ( ) Em consonância com a estrutura programática, a proposta orçamentária setorial será consolidada por programa, com detalhamento das respectivas atividades, projetos e operações especiais. A sequência está correta em
+>
+> - A) V, V, F.
+>
+> - B) V, F, V.
+>
+> - C) V, F, F.
+>
+> - D) V, V, V.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4º** · LC 101/2000
+>
+> 📌 As três afirmativas são ==verdadeiras==: conteúdo da LDO, etapas do orçamento-programa e consolidação por programa, e não ~~há falsa~~.
+>
+> 🔑 Lei de Diretrizes Orçamentárias · orçamento-programa · estrutura programática · metas fiscais
+>
+> 🪤 Quem marca F em alguma das assertivas erra por desconfiar de textos longos e técnicos.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a terceira também é verdadeira.
+>
+> - Letra B: Errada; a segunda também é verdadeira.
+>
+> - Letra C: Errada; só a primeira não basta; todas são verdadeiras.
+>
+> 💡 Todas verdadeiras: V, V, V.
+>
 
 > **Pegadinha provável:** Quem marca F em alguma das assertivas erra por desconfiar de textos longos e técnicos.
 
@@ -2312,7 +4898,44 @@ a) dos regimes geral de previdência social e próprio dos servidores públicos 
 § 2º Para cumprimento do disposto no parágrafo anterior, o cálculo das cotas terá por base os dados apurados no balanço do exercício anterior àquele em que se elaborar a proposta orçamentária do Govêrno obrigado à transferência. (Veto rejeitado no DOU, de 5.5.1964)
 
 
-> **Como já foi cobrado — FCC / 2016:** Considerando as disposições constitucionais e legais referentes ao orçamento público, na Lei Orçamentária Anual - A) os depósitos caução devem ser classificados como uma receita orçamentária de capital. - B) a autorização para a realização de operação de crédito, ainda que por antecipação da receita, nos termos da lei, é proibida. - C) a depreciação do ativo imobilizado referente ao período em que a lei se refere deve ser classificada como despesa orçamentária de capital. - D) as receitas e despesas orçamentárias devem ser registradas pelo valor total e bruto, sendo vedadas quaisquer deduções. - E) as despesas com salários de pessoal civil e a despesa com serviços de terceiros – pessoa física devem ter dotação inicial fixada em um único elemento de despesa. **Gabarito:** D. **Justificativa:** A LOA registra receitas e despesas pelo valor total e bruto, vedadas deduções; e não valor líquido.
+> **Como já foi cobrado — FCC / 2016**
+>
+> Considerando as disposições constitucionais e legais referentes ao orçamento público, na Lei Orçamentária Anual
+>
+> - A) os depósitos caução devem ser classificados como uma receita orçamentária de capital.
+>
+> - B) a autorização para a realização de operação de crédito, ainda que por antecipação da receita, nos termos da lei, é proibida.
+>
+> - C) a depreciação do ativo imobilizado referente ao período em que a lei se refere deve ser classificada como despesa orçamentária de capital.
+>
+> - D) as receitas e despesas orçamentárias devem ser registradas pelo valor total e bruto, sendo vedadas quaisquer deduções.
+>
+> - E) as despesas com salários de pessoal civil e a despesa com serviços de terceiros – pessoa física devem ter dotação inicial fixada em um único elemento de despesa.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6º** · Lei 4.320/1964
+>
+> 📌 A LOA registra receitas e despesas pelo ==valor total e bruto==, vedadas deduções; e não ~~valor líquido~~.
+>
+> 🔑 valor total e bruto · vedadas quaisquer deduções · Lei Orçamentária Anual
+>
+> 🪤 Operação de crédito por antecipação da receita é permitida, e não proibida.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; depósito caução é ingresso extraorçamentário, não receita.
+>
+> - Letra B: Errada; a LOA pode autorizar operação de crédito, inclusive por antecipação da receita.
+>
+> - Letra C: Errada; depreciação não é despesa orçamentária.
+>
+> - Letra E: Errada; essas despesas se classificam em elementos distintos.
+>
+> 💡 Princípio da universalidade: bruto.
+>
 
 > **Pegadinha provável:** Operação de crédito por antecipação da receita é permitida, e não proibida.
 
@@ -2335,7 +4958,22 @@ II - no âmbito dos Estados e no do Distrito Federal e Territórios, aos Preside
 § 5º Durante a execução orçamentária do exercício, não poderá haver a realização de despesas ou a assunção de obrigações que extrapolem os limites estabelecidos na ==lei de diretrizes orçamentárias==, exceto se previamente autorizadas, mediante a abertura de créditos suplementares ou especiais. (Incluído pela Emenda Constitucional nº 45, de 2004)
 
 
-> **Como já foi cobrado — CEBRASPE / 2013:** Considerando que, entre outros instrumentos, a integração entre planejamento e orçamento no Brasil se serve do tripé composto pelo plano plurianual (PPA), pela lei de diretrizes orçamentárias (LDO) e pela lei orçamentária anual (LOA), julgue o item seguinte. Sendo os três poderes da República independentes e as leis orçamentárias iniciativa do Poder Executivo, há, naturalmente, uma relação polêmica quanto ao encaminhamento das propostas remuneratórias dos Poderes Legislativo e Judiciário. Para que eventuais litígios e ingerências nesse âmbito sejam minimizados, a legislação determina que os parâmetros para a fixação da remuneração no Poder Legislativo, assim como os limites para a proposta orçamentária do Poder Judiciário e do Ministério Público, sejam incluídos no PPA. **Gabarito:** Errado. **Justificativa:** Parâmetros de remuneração do Legislativo e limites do Judiciário e MP constam da LDO, e não do PPA.
+> **Como já foi cobrado — CEBRASPE / 2013**
+>
+> Considerando que, entre outros instrumentos, a integração entre planejamento e orçamento no Brasil se serve do tripé composto pelo plano plurianual (PPA), pela lei de diretrizes orçamentárias (LDO) e pela lei orçamentária anual (LOA), julgue o item seguinte. Sendo os três poderes da República independentes e as leis orçamentárias iniciativa do Poder Executivo, há, naturalmente, uma relação polêmica quanto ao encaminhamento das propostas remuneratórias dos Poderes Legislativo e Judiciário. Para que eventuais litígios e ingerências nesse âmbito sejam minimizados, a legislação determina que os parâmetros para a fixação da remuneração no Poder Legislativo, assim como os limites para a proposta orçamentária do Poder Judiciário e do Ministério Público, sejam incluídos no PPA.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 99** · CF/88
+>
+> 📌 Parâmetros de remuneração do Legislativo e limites do Judiciário e MP constam da ==LDO==, e não ~~do PPA~~.
+>
+> 🔑 PPA · LDO · Poder Judiciário · Ministério Público
+>
+> 💡 Limites de proposta: LDO.
+>
 
 **Art. 167 · CF**
 
@@ -2358,7 +4996,42 @@ VII - a concessão ou utilização de créditos ilimitados;
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CETRO / 2013:** A Constituição Federal de 1988 trata, a partir do artigo 165, dos Orçamentos. Sobre o assunto, é correto afirmar que - A) a lei que instituir o Plano Plurianual estabelecerá, de forma regionalizada, as diretrizes, objetivos e metas da Administração Pública federal para as despesas correntes e outras delas decorrentes e para as relativas aos programas de duração continuada, bem como para as receitas de capital. - B) o Poder Executivo publicará, até trinta dias após o encerramento de cada semestre, relatório resumido da execução orçamentária. - C) é permitido o início de programas ou projetos não incluídos na Lei Orçamentária Anual. - D) os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados aos órgãos do Poder Executivo e da Defensoria Pública, ser lhes-ão entregues até o dia 30 de cada mês. - E) os créditos especiais e extra **Gabarito:** E. **Justificativa:** Créditos especiais e extraordinários vigoram no exercício autorizado; se promulgados nos últimos quatro meses, são reabertos e incorporados ao exercício seguinte.
+> **Como já foi cobrado — CETRO / 2013**
+>
+> A Constituição Federal de 1988 trata, a partir do artigo 165, dos Orçamentos. Sobre o assunto, é correto afirmar que
+>
+> - A) a lei que instituir o Plano Plurianual estabelecerá, de forma regionalizada, as diretrizes, objetivos e metas da Administração Pública federal para as despesas correntes e outras delas decorrentes e para as relativas aos programas de duração continuada, bem como para as receitas de capital.
+>
+> - B) o Poder Executivo publicará, até trinta dias após o encerramento de cada semestre, relatório resumido da execução orçamentária.
+>
+> - C) é permitido o início de programas ou projetos não incluídos na Lei Orçamentária Anual.
+>
+> - D) os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados aos órgãos do Poder Executivo e da Defensoria Pública, ser lhes-ão entregues até o dia 30 de cada mês.
+>
+> - E) os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, caso em que, reabertos nos limites de seus saldos, serão incorporados ao orçamento do exercício financeiro subsequente.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 167** ▸ **§ 2º** · CF/88
+>
+> 📌 Créditos especiais e extraordinários vigoram no exercício autorizado; se promulgados nos ==últimos quatro meses==, são reabertos e incorporados ao exercício seguinte.
+>
+> 🔑 créditos especiais · créditos extraordinários · últimos quatro meses · Plano Plurianual
+>
+> 🪤 Relatório resumido é bimestral; repasse ao Legislativo e Judiciário é até o dia 20.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o PPA trata de despesas de capital, e não de receitas de capital.
+>
+> - Letra B: Errada; o relatório resumido é bimestral.
+>
+> - Letra C: Errada; a CF veda início de programas fora da LOA.
+>
+> - Letra D: Errada; repasse ocorre até o dia 20, e não 30.
+>
 
 > **Pegadinha provável:** Relatório resumido é bimestral; repasse ao Legislativo e Judiciário é até o dia 20.
 
@@ -2377,28 +5050,46 @@ II - se houver autorização específica na ==lei de diretrizes orçamentárias=
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — FGV / 2008:** Assinale a assertiva correta. - A) Os créditos adicionais, independentemente da sua modalidade, podem ser inseridos por medida provisória. - B) A despesa com pessoal ativo e inativo da União, dos Estados, do Distrito Federal e dos Municípios não poderá exceder os limites estabelecidos em lei complementar. - C) Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia lei que autorize a inclusão, salvo se autorizado por medida provisória editada pelo chefe do Poder Executivo. - D) É permitida a edição de medida provisória sobre matéria relativa ao plano plurianual, diretrizes orçamentárias e créditos adicionais e suplementares. - E) Embora seja vedada a realização de despesas que excedam os créditos orçamentários ou adicionais, o mesmo não acontece com a assunção de obrigações diretas que venham a exceder os respectivos créditos. **Gabarito:** B. **Justificativa:** Despesa com pessoal da União, Estados, DF e Municípios não pode exceder os limites fixados em lei complementar, e não lei ordinária.
+> **Como já foi cobrado — FGV / 2008**
+>
+> Assinale a assertiva correta.
+>
+> - A) Os créditos adicionais, independentemente da sua modalidade, podem ser inseridos por medida provisória.
+>
+> - B) A despesa com pessoal ativo e inativo da União, dos Estados, do Distrito Federal e dos Municípios não poderá exceder os limites estabelecidos em lei complementar.
+>
+> - C) Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia lei que autorize a inclusão, salvo se autorizado por medida provisória editada pelo chefe do Poder Executivo.
+>
+> - D) É permitida a edição de medida provisória sobre matéria relativa ao plano plurianual, diretrizes orçamentárias e créditos adicionais e suplementares.
+>
+> - E) Embora seja vedada a realização de despesas que excedam os créditos orçamentários ou adicionais, o mesmo não acontece com a assunção de obrigações diretas que venham a exceder os respectivos créditos.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 169** · CF/1988
+>
+> 📌 Despesa com pessoal da União, Estados, DF e Municípios ==não pode exceder== os limites fixados em lei complementar, e não ~~lei ordinária~~.
+>
+> 🔑 despesa com pessoal · lei complementar · medida provisória · créditos adicionais
+>
+> 🪤 Créditos adicionais só por MP quando extraordinários.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; só créditos extraordinários.
+>
+> - Letra C: Errada; medida provisória não autoriza investimento plurianual.
+>
+> - Letra D: Errada; MP não trata de PPA e LDO.
+>
+> - Letra E: Errada; também é vedada a assunção de obrigações.
+>
 
 > **Pegadinha provável:** Créditos adicionais só por MP quando extraordinários.
 
 **Palavras-chave:** lei complementar · plano plurianual · lei orçamentária anual · gestão financeira e patrimonial · lei de diretrizes orçamentárias · exercício financeiro · administração direta e indireta · lei das diretrizes orçamentárias
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2018 (1), 2017 (1), 2013 (1), 2012 (1), 2008 (1), 2024 (1) — total 6 |
-| FCC | 2016 (3), 2015 (1), 2004 (1) — total 5 |
-| VUNESP | 2018 (1), 2016 (1) — total 2 |
-| FAFIPA | 2022 (1) — total 1 |
-| CONSULPLAN | 2018 (1) — total 1 |
-| COSEAC UFF | 2017 (1) — total 1 |
-| CETRO | 2013 (1) — total 1 |
-| NC UFPR | 2013 (1) — total 1 |
-| AOCP | 2012 (1) — total 1 |
-| FADE UFPE | 2012 (1) — total 1 |
-| CEPERJ | 2010 (1) — total 1 |
-| FGV | 2008 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -2465,9 +5156,37 @@ II - o orçamento de investimento das empresas em que a União, direta ou indire
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Julgue o próximo item, relativo ao PPA e a sua relação com as atividades de planejamento de uma empresa estatal dependente. O PPA da União deve estabelecer, de forma regionalizada, as diretrizes, os objetivos e as metas da administração pública federal, incluídas as despesas de capital e as despesas correntes delas decorrentes. **Gabarito:** Certo. **Justificativa:** O PPA fixa, de forma regionalizada, diretrizes, objetivos e metas para despesas de capital e as correntes delas decorrentes.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Julgue o próximo item, relativo ao PPA e a sua relação com as atividades de planejamento de uma empresa estatal dependente. O PPA da União deve estabelecer, de forma regionalizada, as diretrizes, os objetivos e as metas da administração pública federal, incluídas as despesas de capital e as despesas correntes delas decorrentes.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** ▸ **§ 1º** · CF
+>
+> 📌 O PPA fixa, de forma ==regionalizada==, diretrizes, objetivos e metas para despesas de capital e ==as correntes delas decorrentes==.
+>
+> 🔑 PPA · regionalizada · despesas de capital
+>
+> 🪤 A banca pode dizer que o PPA vale um só exercício.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Considere que, durante a elaboração do PPA federal, o Poder Executivo tenha optado por restringir suas metas exclusivamente às despesas de capital, com prioridade para os investimentos públicos. Nesse caso, tal prática está de acordo com o disposto na Constituição Federal de 1988, que veda a inclusão de despesas correntes no PPA. **Gabarito:** Errado. **Justificativa:** O PPA abrange despesas de capital e as correntes delas decorrentes, além dos programas continuados; nada veda despesas correntes.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Considere que, durante a elaboração do PPA federal, o Poder Executivo tenha optado por restringir suas metas exclusivamente às despesas de capital, com prioridade para os investimentos públicos. Nesse caso, tal prática está de acordo com o disposto na Constituição Federal de 1988, que veda a inclusão de despesas correntes no PPA.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** ▸ **§ 1º** · CF
+>
+> 📌 O ==PPA== abrange despesas de capital ==e as correntes delas decorrentes==, além dos programas continuados; nada ~~veda~~ despesas correntes.
+>
+> 🔑 PPA · despesas correntes · despesas de capital
+>
 
 > **Pegadinha provável:** A banca pode dizer que o PPA vale um só exercício.
 
@@ -2506,9 +5225,81 @@ b) com os dispositivos do texto do projeto de lei.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — VUNESP / 2018:** A Emenda Constitucional no 86, de 2015, introduziu o conceito de execução equitativa das emendas individuais ao projeto de Lei Orçamentária Anual. Para tanto, estabeleceu o limite percentual de 1,2% da receita corrente líquida, - A) cuja liberação financeira não pode ser obstada pelo Poder Executivo, salvo quando a execução da programação orçamentária correspondente for destinada a outros entes federados que estejam inadimplentes, ainda que temporariamente. - B) destinado integralmente a ações e serviços públicos de saúde, vedada a aplicação em despesas de pessoal ou encargos sociais, admitindo-se o cômputo das programações correspondentes no cálculo do percentual mínimo de aplicação em saúde fixado na Constituição Federal. - C) no qual se inserem também as programações oriundas de despesas discricionárias incluídas pelo Chefe do Poder Executivo, igualmente não afetadas por contingenciam **Gabarito:** D. **Justificativa:** As emendas individuais têm execução obrigatória, salvo impedimento técnico, com redução proporcional se a meta fiscal não for cumprida, e não contingenciamento total.
+> **Como já foi cobrado — VUNESP / 2018**
+>
+> A Emenda Constitucional no 86, de 2015, introduziu o conceito de execução equitativa das emendas individuais ao projeto de Lei Orçamentária Anual. Para tanto, estabeleceu o limite percentual de 1,2% da receita corrente líquida,
+>
+> - A) cuja liberação financeira não pode ser obstada pelo Poder Executivo, salvo quando a execução da programação orçamentária correspondente for destinada a outros entes federados que estejam inadimplentes, ainda que temporariamente.
+>
+> - B) destinado integralmente a ações e serviços públicos de saúde, vedada a aplicação em despesas de pessoal ou encargos sociais, admitindo-se o cômputo das programações correspondentes no cálculo do percentual mínimo de aplicação em saúde fixado na Constituição Federal.
+>
+> - C) no qual se inserem também as programações oriundas de despesas discricionárias incluídas pelo Chefe do Poder Executivo, igualmente não afetadas por contingenciamento na hipótese do não atingimento da meta de resultado fiscal prevista na Lei de Diretrizes Orçamentárias.
+>
+> - D) com obrigatoriedade da execução orçamentária e financeira das programações decorrentes, salvo impedimentos de ordem técnica, comportando redução, até a mesma proporção incidente sobre o conjunto das despesas discricionárias, na hipótese de não cumprimento da meta de resultado fiscal estabelecida na Lei de Diretrizes Orçamentárias.
+>
+> - E) havendo precedência da liberação financeira para as programações decorrentes das emendas inseridas em tal limite em relação àquelas destinadas a despesas discricionárias, sendo apenas estas últimas atingidas por limitações de empenho decorrentes de frustração da previsão de receita de impostos.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 166** · CF/88
+>
+> 📌 As emendas individuais têm ==execução obrigatória==, salvo impedimento técnico, com redução proporcional se a meta fiscal não for cumprida, e não ~~contingenciamento total~~.
+>
+> 🔑 execução equitativa · emendas individuais · meta de resultado fiscal · despesas discricionárias
+>
+> 🪤 A obrigatoriedade não é absoluta: admite impedimento técnico e redução na mesma proporção das discricionárias.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; admite impedimento técnico e inadimplência de entes não afeta a regra assim.
+>
+> - Letra B: Errada; a metade, não a totalidade, vai à saúde.
+>
+> - Letra C: Errada; não inclui despesas incluídas pelo Executivo.
+>
+> - Letra E: Errada; não há precedência de liberação financeira sobre discricionárias nesse sentido.
+>
+> 💡 Obrigatória, mas reduz junto com as discricionárias.
+>
 
-> **Como já foi cobrado — FGV / 2008:** Assinale a afirmativa incorreta. - A) As emendas ao projeto de lei do orçamento anual ou aos projetos que o modifiquem podem, entre outras hipóteses, ser aprovadas caso sejam relacionadas com a correção de erros ou omissões ou com os dispositivos do texto do projeto de lei. - B) Os recursos que, em decorrência de veto, emenda ou rejeição do projeto de lei orçamentária anual, ficarem sem despesas correspondentes não poderão ser utilizados mediante créditos especiais, mas somente como créditos suplementares, com prévia e específica autorização legislativa. - C) Os projetos de lei relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento anual e aos créditos adicionais serão apreciados pelas duas Casas do Congresso Nacional, na forma do regimento comum. - D) Caberá a uma Comissão mista permanente de Senadores e Deputados examinar e emitir parecer sobre os projetos referidos n **Gabarito:** B. **Justificativa:** Sobras por veto, emenda ou rejeição do orçamento podem virar crédito especial ou suplementar, conforme o caso, com autorização legislativa; e não somente suplementar.
+> **Como já foi cobrado — FGV / 2008**
+>
+> Assinale a afirmativa incorreta.
+>
+> - A) As emendas ao projeto de lei do orçamento anual ou aos projetos que o modifiquem podem, entre outras hipóteses, ser aprovadas caso sejam relacionadas com a correção de erros ou omissões ou com os dispositivos do texto do projeto de lei.
+>
+> - B) Os recursos que, em decorrência de veto, emenda ou rejeição do projeto de lei orçamentária anual, ficarem sem despesas correspondentes não poderão ser utilizados mediante créditos especiais, mas somente como créditos suplementares, com prévia e específica autorização legislativa.
+>
+> - C) Os projetos de lei relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento anual e aos créditos adicionais serão apreciados pelas duas Casas do Congresso Nacional, na forma do regimento comum.
+>
+> - D) Caberá a uma Comissão mista permanente de Senadores e Deputados examinar e emitir parecer sobre os projetos referidos neste artigo e sobre as contas apresentadas anualmente pelo Presidente da República.
+>
+> - E) O Presidente da República poderá enviar mensagem ao Congresso Nacional para propor modificação nos projetos a que se refere este artigo enquanto não iniciada a votação, na Comissão mista, da parte cuja alteração é proposta.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 166** ▸ **§ 8º** · CF/88
+>
+> 📌 Sobras por veto, emenda ou rejeição do orçamento podem virar crédito ==especial== ou suplementar, conforme o caso, com autorização legislativa; e não ~~somente suplementar~~.
+>
+> 🔑 créditos especiais · veto, emenda ou rejeição · créditos suplementares · autorização legislativa
+>
+> ⚠️ A pergunta pede a alternativa incorreta.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; correção de erros e omissões e adequação ao texto do projeto são hipóteses admitidas de emenda, então a afirmativa é correta.
+>
+> - Letra C: Errada; PPA, LDO, LOA e créditos adicionais são mesmo apreciados pelas duas Casas, na forma do regimento comum.
+>
+> - Letra D: Errada; a Comissão mista permanente examina os projetos e as contas anuais do Presidente, afirmativa correta.
+>
+> - Letra E: Errada; a mensagem de modificação é possível enquanto não iniciada a votação, na Comissão mista, da parte alterada.
+>
 
 > **Pegadinha provável:** A obrigatoriedade não é absoluta: admite impedimento técnico e redução na mesma proporção das discricionárias.
 
@@ -2557,9 +5348,83 @@ XVI - organização, garantias, direitos e deveres das polícias civis.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — FCC / 2018:** A respeito das competências legislativas dos entes federados para criarem seus orçamentos, a Constituição Federal dispõe que - A) o Congresso Nacional, através de resolução, pode delegar competência ao Presidente da República para legislar sobre orçamentos. - B) a iniciativa das leis orçamentárias cabe a qualquer membro ou Comissão da Câmara dos Deputados, do Senado Federal ou do Congresso Nacional. - C) compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre orçamento. - D) a sessão legislativa não será interrompida sem a aprovação do projeto de lei orçamentária anual. - E) o plano plurianual e a lei de diretrizes orçamentárias, em caso de relevante interesse público, podem ser alterados por medida provisória. **Gabarito:** C. **Justificativa:** União, Estados e DF legislam concorrentemente sobre orçamento; e não delegação ao Presidente nem alteração do PPA por medida provisória.
+> **Como já foi cobrado — FCC / 2018**
+>
+> A respeito das competências legislativas dos entes federados para criarem seus orçamentos, a Constituição Federal dispõe que
+>
+> - A) o Congresso Nacional, através de resolução, pode delegar competência ao Presidente da República para legislar sobre orçamentos.
+>
+> - B) a iniciativa das leis orçamentárias cabe a qualquer membro ou Comissão da Câmara dos Deputados, do Senado Federal ou do Congresso Nacional.
+>
+> - C) compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre orçamento.
+>
+> - D) a sessão legislativa não será interrompida sem a aprovação do projeto de lei orçamentária anual.
+>
+> - E) o plano plurianual e a lei de diretrizes orçamentárias, em caso de relevante interesse público, podem ser alterados por medida provisória.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 24** ▸ **II** · CF/88
+>
+> 📌 União, Estados e DF legislam ==concorrentemente== sobre orçamento; e não ~~delegação~~ ao Presidente nem alteração do PPA por ~~medida provisória~~.
+>
+> 🔑 concorrentemente · orçamento · Presidente da República · medida provisória
+>
+> 🪤 A alternativa D lembra a regra da LDO, mas aplicada à LOA.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o orçamento é matéria vedada à delegação legislativa.
+>
+> - Letra B: Errada; a iniciativa das leis orçamentárias é privativa do Chefe do Executivo.
+>
+> - Letra D: Errada; a regra de não interrupção da sessão vale para o projeto de LDO, não da LOA.
+>
+> - Letra E: Errada; a medida provisória é vedada para PPA e LDO.
+>
 
-> **Como já foi cobrado — COSEAC UFF / 2018:** A respeito das disposições constitucionais sobre orçamento público, julgue as afirmativas abaixo: I Trata-se de matéria de competência legislativa concorrente entre União, Estados e Distrito Federal. II É possível a edição de medida provisória para legislar sobre o tema. III As leis orçamentárias são, em regra, de iniciativa do Chefe do Poder Legislativo. IV As emendas individuais ao projeto de lei orçamentária serão aprovadas no limite de 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida prevista no projeto encaminhado pelo Poder Executivo, sendo que a metade deste percentual será destinada a ações e serviços públicos de saúde. Das afirmativas apresentadas, apenas: - A) I e IV estão corretas. - B) IV está correta. - C) II e IV estão corretas. - D) I e III estão corretas. - E) I, II e IV estão corretas. **Gabarito:** E. **Justificativa:** Orçamento é matéria de competência concorrente, admite medida provisória só para crédito extraordinário e as emendas individuais têm 1,2% da RCL; e não iniciativa do Legislativo.
+> **Como já foi cobrado — COSEAC UFF / 2018**
+>
+> A respeito das disposições constitucionais sobre orçamento público, julgue as afirmativas abaixo: I Trata-se de matéria de competência legislativa concorrente entre União, Estados e Distrito Federal. II É possível a edição de medida provisória para legislar sobre o tema. III As leis orçamentárias são, em regra, de iniciativa do Chefe do Poder Legislativo. IV As emendas individuais ao projeto de lei orçamentária serão aprovadas no limite de 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida prevista no projeto encaminhado pelo Poder Executivo, sendo que a metade deste percentual será destinada a ações e serviços públicos de saúde. Das afirmativas apresentadas, apenas:
+>
+> - A) I e IV estão corretas.
+>
+> - B) IV está correta.
+>
+> - C) II e IV estão corretas.
+>
+> - D) I e III estão corretas.
+>
+> - E) I, II e IV estão corretas.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 24** ▸ **II** · CF/88
+>
+> 📌 Orçamento é matéria de competência ==concorrente==, admite medida provisória só para crédito extraordinário e as emendas individuais têm 1,2% da RCL; e não ~~iniciativa do Legislativo~~.
+>
+> 🔑 concorrente · medida provisória · 1,2% · Chefe do Poder Legislativo
+>
+> ⚠️ Conferir o item II: a medida provisória é vedada para orçamento em geral, com ressalva do crédito extraordinário.
+>
+> 🪤 O item III troca o Executivo pelo Legislativo na iniciativa das leis orçamentárias.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; omite o item II e mantém só I e IV.
+>
+> - Letra B: Errada; deixa de fora os itens I e II.
+>
+> - Letra C: Errada; omite o item I, correto quanto à competência concorrente.
+>
+> - Letra D: Errada; inclui o item III, falso, pois a iniciativa é do Executivo.
+>
+> 💡 Iniciativa orçamentária é sempre do Executivo.
+>
 
 > **Pegadinha provável:** A alternativa D lembra a regra da LDO, mas aplicada à LOA.
 
@@ -2580,7 +5445,22 @@ XVI - organização, garantias, direitos e deveres das polícias civis.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — AprovaLegis / 2026:** Considera-se obrigatória de caráter continuado a despesa corrente derivada de lei, medida provisória ou ato administrativo normativo que fixe para o ente a obrigação legal de sua execução por período superior a dois exercícios, não se aplicando a exigência de estimativa de impacto orçamentário-financeiro e de demonstração da origem dos recursos ao reajustamento geral da remuneração dos servidores. **Gabarito:** Certo. **Justificativa:** A despesa obrigatória de caráter continuado dura mais de dois exercícios; o reajuste geral dos servidores fica fora da exigência de impacto.
+> **Como já foi cobrado — AprovaLegis / 2026**
+>
+> Considera-se obrigatória de caráter continuado a despesa corrente derivada de lei, medida provisória ou ato administrativo normativo que fixe para o ente a obrigação legal de sua execução por período superior a dois exercícios, não se aplicando a exigência de estimativa de impacto orçamentário-financeiro e de demonstração da origem dos recursos ao reajustamento geral da remuneração dos servidores.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 17** ▸ **§ 6º** · LC 101/2000
+>
+> 📌 A ==despesa obrigatória de caráter continuado== dura mais de ==dois exercícios==; o reajuste geral dos servidores fica fora da exigência de impacto.
+>
+> 🔑 dois exercícios · impacto orçamentário-financeiro · reajustamento geral da remuneração
+>
+> ⚠️ O serviço da dívida também fica fora da exigência.
+>
 
 **Art. 9 · LC 101**
 
@@ -2595,7 +5475,24 @@ XVI - organização, garantias, direitos e deveres das polícias civis.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** A programação financeira da empresa estatal dependente não está sujeita ao contingenciamento de recursos determinado pelo Poder Executivo, ainda que a realização da receita não comporte o cumprimento das metas de resultado primário. **Gabarito:** Errado. **Justificativa:** Se a receita não comportar as metas de resultado primário, vale a limitação de empenho e a movimentação financeira; a estatal dependente integra o ente; dizer que não está sujeita ao contingenciamento é erro.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> A programação financeira da empresa estatal dependente não está sujeita ao contingenciamento de recursos determinado pelo Poder Executivo, ainda que a realização da receita não comporte o cumprimento das metas de resultado primário.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 9º** ▸ **caput** · LC 101/2000
+>
+> 📌 Se a receita não comportar as metas de resultado primário, vale a ==limitação de empenho== e a movimentação financeira; a estatal dependente integra o ente; dizer que ~~não está sujeita~~ ao contingenciamento é erro.
+>
+> 🔑 empresa estatal dependente · contingenciamento · metas de resultado primário
+>
+> ⚠️ Conferir o gabarito. O dispositivo manda limitar os Poderes e o MP, sem citar expressamente a estatal dependente; a inclusão decorre da definição de ente na própria LRF (art. 1º, § 3º, I, "b"), que abrange as empresas estatais dependentes.
+>
+> 💡 Dependente se contingencia.
+>
 
 **Art. 2 · Lei 4.320**
 
@@ -2620,7 +5517,22 @@ II - Quadros demonstrativos da despesa, na forma dos Anexos nºs 6 a 9;
 III - Quadro demonstrativo do programa anual de trabalho do Govêrno, em têrmos de realização de obras e de prestação de serviços.
 
 
-> **Como já foi cobrado (questão inédita):** Acerca de princípios orçamentários, julgue o item a seguir. Pelo princípio da universalidade, a lei orçamentária deve compreender todas as receitas e todas as despesas. **Gabarito:** Certo. **Justificativa:** Pela universalidade, o orçamento compreende todas as receitas e despesas.
+> **Como já foi cobrado (questão inédita)**
+>
+> Acerca de princípios orçamentários, julgue o item a seguir. Pelo princípio da universalidade, a lei orçamentária deve compreender todas as receitas e todas as despesas.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** · Lei 4.320/1964
+>
+> 📌 Pela ==universalidade==, o orçamento ==compreende== todas as receitas e despesas.
+>
+> 🔑 universalidade · todas as receitas · todas as despesas
+>
+> 💡 Universalidade = tudo no orçamento.
+>
 
 **Art. 127 · CF**
 
@@ -2641,23 +5553,24 @@ III - Quadro demonstrativo do programa anual de trabalho do Govêrno, em têrmos
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2018:** A respeito do processo de elaboração e aprovação da proposta orçamentária do Ministério Público do Estado do Piauí (MP/PI), julgue o próximo item. Cabe ao Poder Judiciário do estado, amparado na autonomia administrativa e financeira garantida pelas Constituições Federal e Estadual, elaborar a proposta orçamentária do MP/PI, dentro dos limites estipulados na LDO, e encaminhá-la para deliberação e aprovação pela Assembleia Legislativa. **Gabarito:** Errado. **Justificativa:** A proposta orçamentária do MP é elaborada pelo próprio Ministério Público, e não pelo Poder Judiciário.
+> **Como já foi cobrado — CEBRASPE / 2018**
+>
+> A respeito do processo de elaboração e aprovação da proposta orçamentária do Ministério Público do Estado do Piauí (MP/PI), julgue o próximo item. Cabe ao Poder Judiciário do estado, amparado na autonomia administrativa e financeira garantida pelas Constituições Federal e Estadual, elaborar a proposta orçamentária do MP/PI, dentro dos limites estipulados na LDO, e encaminhá-la para deliberação e aprovação pela Assembleia Legislativa.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 127** ▸ **§ 3º** · CF/88
+>
+> 📌 A proposta orçamentária do MP é elaborada pelo ==próprio Ministério Público==, e não ~~pelo Poder Judiciário~~.
+>
+> 🔑 Poder Judiciário · proposta orçamentária · MP/PI · LDO
+>
+> 💡 Cada órgão autônomo elabora a própria proposta.
+>
 
 **Palavras-chave:** iniciativa · plano plurianual · despesas de capital · lei orçamentária anual · regionalizada · lei de diretrizes orçamentárias · poder executivo · medida provisória
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (3), 2018 (1) — total 4 |
-| FCC | 2009 (2), 2018 (1) — total 3 |
-| AprovaLegis | 2026 (1) — total 1 |
-| Elaboração própria | 2026 (1) — total 1 |
-| VUNESP | 2018 (1) — total 1 |
-| COSEAC UFF | 2018 (1) — total 1 |
-| FUNDEP | 2016 (1) — total 1 |
-| FGV | 2008 (1) — total 1 |
-| SMA | 2002 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -2710,9 +5623,61 @@ A Lei 4.320/1964 estatui normas gerais de direito financeiro para elaboração e
 **Art. 1º** Esta lei estatui ==normas gerais de direito financeiro== para elaboração e contrôle dos ==orçamentos e balanços== da União, dos Estados, dos Municípios e do ==Distrito Federal==, de acôrdo com o disposto no art. 5º, inciso XV, letra b, da Constituição Federal.
 
 
-> **Como já foi cobrado — CEBRASPE / 2018:** De acordo com a Lei do Direito Financeiro — Lei Federal n.º 4.320/1964 — e a Lei de Responsabilidade Fiscal (LRF) — Lei Complementar n.º 101/2000 — e suas alterações, julgue o seguinte item. Coube à LRF estabelecer normas gerais de direito financeiro destinadas à elaboração e ao controle dos orçamentos da União, dos estados, dos municípios e do Distrito Federal. **Gabarito:** Errado. **Justificativa:** Quem estabelece normas gerais de direito financeiro para elaboração e controle dos orçamentos é a Lei 4.320/1964, e não a LRF.
+> **Como já foi cobrado — CEBRASPE / 2018**
+>
+> De acordo com a Lei do Direito Financeiro — Lei Federal n.º 4.320/1964 — e a Lei de Responsabilidade Fiscal (LRF) — Lei Complementar n.º 101/2000 — e suas alterações, julgue o seguinte item. Coube à LRF estabelecer normas gerais de direito financeiro destinadas à elaboração e ao controle dos orçamentos da União, dos estados, dos municípios e do Distrito Federal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · Lei 4.320/1964
+>
+> 📌 Quem estabelece normas gerais de direito financeiro para elaboração e controle dos orçamentos é a ==Lei 4.320/1964==, e não a ~~LRF~~.
+>
+> 🔑 LRF · normas gerais de direito financeiro · Lei Federal n.º 4.320/1964 · orçamentos
+>
+> ⚠️ A LRF trata de responsabilidade na gestão fiscal, complementando a Lei 4.320.
+>
+> 💡 4.320 = orçamentos e balanços; LRF = gestão fiscal.
+>
 
-> **Como já foi cobrado — FUNDATEC / 2021:** A Lei nº 4.320/1964, que estabelece normas gerais de Direito Financeiro: - A) Foi recepcionada pela Constituição Federal atual na condição de lei complementar, mas pode ser alterada por lei ordinária. - B) Foi recepcionada pela Constituição Federal na condição de lei ordinária, mas somente pode ser alterada por lei complementar. - C) Foi recepcionada pela Constituição Federal atual, na condição de lei complementar e somente pode ser alterada por lei desta natureza. - D) Foi recepcionada pela Constituição Federal na condição de lei ordinária e, portanto, pode ser alterada por lei desta mesma natureza. - E) Não foi recepcionada pela Constituição Federal atual. **Gabarito:** C. **Justificativa:** A Lei 4.320/1964 foi recepcionada como lei complementar e só lei complementar a altera, e não lei ordinária.
+> **Como já foi cobrado — FUNDATEC / 2021**
+>
+> A Lei nº 4.320/1964, que estabelece normas gerais de Direito Financeiro:
+>
+> - A) Foi recepcionada pela Constituição Federal atual na condição de lei complementar, mas pode ser alterada por lei ordinária.
+>
+> - B) Foi recepcionada pela Constituição Federal na condição de lei ordinária, mas somente pode ser alterada por lei complementar.
+>
+> - C) Foi recepcionada pela Constituição Federal atual, na condição de lei complementar e somente pode ser alterada por lei desta natureza.
+>
+> - D) Foi recepcionada pela Constituição Federal na condição de lei ordinária e, portanto, pode ser alterada por lei desta mesma natureza.
+>
+> - E) Não foi recepcionada pela Constituição Federal atual.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · Lei 4.320/1964
+>
+> 📌 A Lei 4.320/1964 foi ==recepcionada== como lei complementar e só lei complementar a altera, e não ~~lei ordinária~~.
+>
+> 🔑 Lei nº 4.320/1964 · lei complementar · recepcionada
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a lei só pode ser alterada por lei complementar.
+>
+> - Letra B: Errada; foi recepcionada como complementar.
+>
+> - Letra D: Errada; não foi recepcionada como ordinária.
+>
+> - Letra E: Errada; ela foi recepcionada.
+>
+> 💡 Recepção como complementar = alteração só por complementar.
+>
 
 **Art. 167 · CF**
 
@@ -2735,9 +5700,41 @@ VII - a concessão ou utilização de créditos ilimitados;
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Elaboração própria / 2026:** A transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra, ou de um órgão para outro, são vedados pela Constituição Federal, salvo prévia autorização legislativa. **Gabarito:** Certo. **Justificativa:** Transposição, remanejamento ou transferência entre programações ou órgãos exigem prévia autorização legislativa.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> A transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra, ou de um órgão para outro, são vedados pela Constituição Federal, salvo prévia autorização legislativa.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 167** ▸ **VI** · CF
+>
+> 📌 ==Transposição, remanejamento ou transferência== entre programações ou órgãos exigem ==prévia autorização legislativa==.
+>
+> 🔑 transposição · remanejamento · transferência · autorização legislativa
+>
+> ⚠️ A CF ressalva expressamente ciência, tecnologia e inovação.
+>
+> 💡 Sem lei, não remaneja.
+>
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** Os créditos extraordinários destinam-se a despesas urgentes e imprevisíveis, como as decorrentes de guerra, comoção interna ou calamidade pública, sendo dispensada a indicação de fonte de recursos para a sua abertura na medida provisória ou decreto correspondente. **Gabarito:** Certo. **Justificativa:** O crédito extraordinário atende despesa urgente e imprevisível e dispensa indicar fonte de recursos.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> Os créditos extraordinários destinam-se a despesas urgentes e imprevisíveis, como as decorrentes de guerra, comoção interna ou calamidade pública, sendo dispensada a indicação de fonte de recursos para a sua abertura na medida provisória ou decreto correspondente.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 167** ▸ **§ 3º** · CF
+>
+> 📌 O crédito ==extraordinário== atende despesa ==urgente e imprevisível== e dispensa indicar fonte de recursos.
+>
+> 🔑 créditos extraordinários · despesas urgentes e imprevisíveis · fonte de recursos
+>
+> ⚠️ A exigência de indicar recursos vale só para suplementares e especiais; o extraordinário é aberto por medida provisória.
+>
 
 **Art. 2 · Lei 4.320**
 
@@ -2762,9 +5759,55 @@ II - Quadros demonstrativos da despesa, na forma dos Anexos nºs 6 a 9;
 III - Quadro demonstrativo do programa anual de trabalho do Govêrno, em têrmos de realização de obras e de prestação de serviços.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** O orçamento-programa, técnica adotada no Brasil desde a promulgação da Lei n.º 4.320/1964 e consolidada pela Constituição Federal de 1988, enfatiza os meios necessários para a execução das atividades em detrimento dos resultados a serem alcançados. **Gabarito:** Errado. **Justificativa:** O orçamento-programa enfatiza resultados, objetivos e metas, e não os meios.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> O orçamento-programa, técnica adotada no Brasil desde a promulgação da Lei n.º 4.320/1964 e consolidada pela Constituição Federal de 1988, enfatiza os meios necessários para a execução das atividades em detrimento dos resultados a serem alcançados.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** · Lei 4.320/1964
+>
+> 📌 O ==orçamento-programa== enfatiza ==resultados==, objetivos e metas, e não ~~os meios~~.
+>
+> 🔑 orçamento-programa · resultados · meios
+>
+> 💡 Programa: resultado, não meio.
+>
 
-> **Como já foi cobrado — FUMARC / 2016:** Os objetivos fundamentais de um sistema de classificação orçamentária são, EXCETO: - A) Contribuir para uma efetiva execução do orçamento. - B) Facilitar a formulação de indicadores e a análise dos fluxos de caixa dos programas de governo. - C) Facilitar o acompanhamento e o controle das realizações. - D) Possibilitar a análise dos efeitos econômicos e sociais das atividades governamentais. **Gabarito:** B. **Justificativa:** Os objetivos da classificação orçamentária incluem execução, controle e análise de efeitos econômicos e sociais; a análise dos fluxos de caixa não é objetivo fundamental, e não indicadores.
+> **Como já foi cobrado — FUMARC / 2016**
+>
+> Os objetivos fundamentais de um sistema de classificação orçamentária são, EXCETO:
+>
+> - A) Contribuir para uma efetiva execução do orçamento.
+>
+> - B) Facilitar a formulação de indicadores e a análise dos fluxos de caixa dos programas de governo.
+>
+> - C) Facilitar o acompanhamento e o controle das realizações.
+>
+> - D) Possibilitar a análise dos efeitos econômicos e sociais das atividades governamentais.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · Lei 4.320/1964
+>
+> 📌 Os objetivos da classificação orçamentária incluem execução, controle e análise de efeitos econômicos e sociais; a análise dos ==fluxos de caixa== não é objetivo fundamental, e não ~~indicadores~~.
+>
+> 🔑 classificação orçamentária · execução do orçamento · fluxos de caixa
+>
+> 🪤 A alternativa B mistura indicadores com fluxo de caixa, que é tema de controle financeiro.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; contribuir para a execução do orçamento é objetivo da classificação.
+>
+> - Letra C: Errada; facilitar acompanhamento e controle é objetivo da classificação.
+>
+> - Letra D: Errada; analisar efeitos econômicos e sociais é objetivo da classificação.
+>
 
 > **Pegadinha provável:** A alternativa B mistura indicadores com fluxo de caixa, que é tema de controle financeiro.
 
@@ -2779,9 +5822,41 @@ II - especiais, os destinados a despesas para as quais não haja dotação orça
 III - extraordinários, os destinados a despesas urgentes e imprevistas, em caso de guerra, comoção intestina ou calamidade pública.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Para cobrir a despesa com uma turma extra de um programa de capacitação já existente no orçamento, mas com dotação insuficiente, o gestor de recursos humanos deve solicitar a abertura de crédito especial, já que se trata de uma nova turma não prevista inicialmente. **Gabarito:** Errado. **Justificativa:** Dotação existente mas insuficiente se reforça com crédito suplementar; o crédito especial é para despesa sem dotação específica.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Para cobrir a despesa com uma turma extra de um programa de capacitação já existente no orçamento, mas com dotação insuficiente, o gestor de recursos humanos deve solicitar a abertura de crédito especial, já que se trata de uma nova turma não prevista inicialmente.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 41** ▸ **I e II** · Lei 4.320/1964
+>
+> 📌 Dotação existente mas insuficiente se reforça com crédito suplementar; o crédito especial é para despesa sem dotação específica.
+>
+> 🔑 crédito especial · dotação insuficiente · crédito suplementar
+>
+> 💡 Reforço = suplementar.
+>
 
-> **Como já foi cobrado — Elaboração própria / 1964:** Os créditos suplementares destinam-se ao reforço de dotação orçamentária já existente, ao passo que os créditos especiais destinam-se a despesas para as quais não haja dotação orçamentária específica. **Gabarito:** Certo. **Justificativa:** Suplementar reforça dotação existente; especial atende despesa sem dotação específica.
+> **Como já foi cobrado — Elaboração própria / 1964**
+>
+> Os créditos suplementares destinam-se ao reforço de dotação orçamentária já existente, ao passo que os créditos especiais destinam-se a despesas para as quais não haja dotação orçamentária específica.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 41** ▸ **I e II** · Lei 4.320/1964
+>
+> 📌 ==Suplementar== reforça dotação existente; ==especial== atende despesa sem dotação específica.
+>
+> 🔑 créditos suplementares · créditos especiais · reforço de dotação · dotação orçamentária
+>
+> 🪤 O item ficaria errado se trocasse as definições.
+>
+> 💡 Reforço = suplementar; novo = especial.
+>
 
 > **Pegadinha provável:** O item ficaria errado se trocasse as definições.
 
@@ -2790,9 +5865,57 @@ III - extraordinários, os destinados a despesas urgentes e imprevistas, em caso
 **Art. 83.** A contabilidade evidenciará perante a Fazenda Pública a situação de todos quantos, de qualquer modo, arrecadem receitas, efetuem despesas, administrem ou guardem bens a ela pertencentes ou confiados.
 
 
-> **Como já foi cobrado — CEBRASPE / 2016:** Acerca da contabilidade aplicada ao setor público, assinale a opção correta. - A) De acordo com a Lei n.º 4.320/1964, o sistema de contabilidade deve permitir o acompanhamento da execução orçamentária, o conhecimento da composição patrimonial, a determinação dos custos dos serviços mercantis e o levantamento de relatórios que possibilitem a identificação de desvios de recursos públicos. - B) O plano de contas aplicado ao setor público é obrigatório a todos os órgãos e a todas as entidades da administração direta e indireta dos entes da Federação. - C) Com a finalidade de controlar a execução do gasto público, a Lei de Responsabilidade Fiscal (LRF) determina que sejam elaborados o relatório resumido da execução orçamentária e o relatório de gestão fiscal, dispensando-se versões simplificadas desses documentos. - D) As Normas Brasileiras de Contabilidade Aplicada ao Setor Público (NBCASP)  **Gabarito:** E. **Justificativa:** O resultado orçamentário compara receita realizada com despesa executada; o financeiro depende dos saldos de início e fim do exercício; e não só da execução.
+> **Como já foi cobrado — CEBRASPE / 2016**
+>
+> Acerca da contabilidade aplicada ao setor público, assinale a opção correta.
+>
+> - A) De acordo com a Lei n.º 4.320/1964, o sistema de contabilidade deve permitir o acompanhamento da execução orçamentária, o conhecimento da composição patrimonial, a determinação dos custos dos serviços mercantis e o levantamento de relatórios que possibilitem a identificação de desvios de recursos públicos.
+>
+> - B) O plano de contas aplicado ao setor público é obrigatório a todos os órgãos e a todas as entidades da administração direta e indireta dos entes da Federação.
+>
+> - C) Com a finalidade de controlar a execução do gasto público, a Lei de Responsabilidade Fiscal (LRF) determina que sejam elaborados o relatório resumido da execução orçamentária e o relatório de gestão fiscal, dispensando-se versões simplificadas desses documentos.
+>
+> - D) As Normas Brasileiras de Contabilidade Aplicada ao Setor Público (NBCASP) devem ser observadas por todos os entes públicos ao elaborarem as informações contábeis.
+>
+> - E) O resultado orçamentário é obtido na comparação entre receita realizada e despesa executada, ao passo que o resultado financeiro depende dos saldos financeiros do início e do final do exercício social.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 83** · Lei 4.320/1964
+>
+> 📌 O resultado orçamentário compara ==receita realizada== com despesa executada; o financeiro depende dos saldos de início e fim do exercício; e não ~~só da execução~~.
+>
+> 🔑 resultado orçamentário · receita realizada · resultado financeiro
+>
+> 🪤 Itens longos misturam o texto da Lei 4.320 com a LRF e impõem obrigações a todos os entes sem base.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a identificação de desvios de recursos não consta como finalidade do sistema de contabilidade.
+>
+> - Letra B: Errada; a obrigatoriedade para todos os órgãos é apresentada sem base.
+>
+> - Letra C: Errada; a LRF admite versões simplificadas para pequenos municípios.
+>
+> - Letra D: Errada; a generalização da observância das NBCASP é imprecisa.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2013:** Acerca da contabilidade pública, seus métodos e procedimentos específicos, julgue o item subsequente. A contabilidade pública não registra os atos administrativos, assim entendidos os procedimentos que não provocam alteração qualitativa ou quantitativa na composição do patrimônio público. **Gabarito:** Errado. **Justificativa:** A contabilidade pública registra atos administrativos, embora não alterem o patrimônio, para controle e acompanhamento.
+> **Como já foi cobrado — CEBRASPE / 2013**
+>
+> Acerca da contabilidade pública, seus métodos e procedimentos específicos, julgue o item subsequente. A contabilidade pública não registra os atos administrativos, assim entendidos os procedimentos que não provocam alteração qualitativa ou quantitativa na composição do patrimônio público.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 83** · Lei 4.320/1964
+>
+> 📌 A contabilidade pública ==registra== atos administrativos, embora ~~não~~ alterem o patrimônio, para controle e acompanhamento.
+>
+> 🔑 contabilidade pública · atos administrativos · patrimônio público
+>
 
 > **Pegadinha provável:** Itens longos misturam o texto da Lei 4.320 com a LRF e impõem obrigações a todos os entes sem base.
 
@@ -2801,9 +5924,75 @@ III - extraordinários, os destinados a despesas urgentes e imprevistas, em caso
 **Art. 67.** Os pagamentos devidos pela Fazenda Pública, em virtude de sentença judiciária, far-se-ão na ordem de apresentação dos precatórios e à conta dos créditos respectivos, sendo proibida a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos adicionais abertos para êsse fim.
 
 
-> **Como já foi cobrado — GAMA / 2024:** De acordo com o art. 67 da Lei nº 4.320/1964, os pagamentos devidos pela Fazenda Pública em virtude de sentença judiciária: - A) Devem ser realizados fora da ordem de apresentação dos precatórios. - B) Podem ter a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos adicionais abertos para esse fim. - C) Devem ser realizados na ordem de apresentação dos precatórios e à conta dos créditos respectivos. - D) Não precisam ser realizados à conta dos créditos respectivos. **Gabarito:** C. **Justificativa:** Pagamentos por sentença judiciária seguem a ordem de apresentação dos precatórios e à conta dos créditos respectivos, e não fora da ordem.
+> **Como já foi cobrado — GAMA / 2024**
+>
+> De acordo com o art. 67 da Lei nº 4.320/1964, os pagamentos devidos pela Fazenda Pública em virtude de sentença judiciária:
+>
+> - A) Devem ser realizados fora da ordem de apresentação dos precatórios.
+>
+> - B) Podem ter a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos adicionais abertos para esse fim.
+>
+> - C) Devem ser realizados na ordem de apresentação dos precatórios e à conta dos créditos respectivos.
+>
+> - D) Não precisam ser realizados à conta dos créditos respectivos.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 67** · Lei 4.320/1964
+>
+> 📌 Pagamentos por sentença judiciária seguem a ==ordem de apresentação== dos precatórios e à conta dos créditos respectivos, e não ~~fora da ordem~~.
+>
+> 🔑 sentença judiciária · ordem de apresentação · precatórios · créditos respectivos
+>
+> 🪤 A alternativa B parece natural, mas a designação de casos ou de pessoas nas dotações é vedada.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a ordem de apresentação é obrigatória e não admite pagamento fora dela.
+>
+> - Letra B: Errada; a designação de casos ou de pessoas nas dotações é vedada.
+>
+> - Letra D: Errada; o pagamento deve ser feito à conta dos créditos respectivos.
+>
+> 💡 Ordem de apresentação e crédito respectivo: sem nomear pessoas.
+>
 
-> **Como já foi cobrado — AMEOSC / 2019:** Leia o trecho a seguir extraído da Lei n. 4320/1964 e assinale a alternativa correta: “Os pagamentos devidos pela Fazenda Pública, em virtude de sentença judiciária, far-se-ão na ordem de apresentação dos precatórios e à conta dos créditos respectivos, sendo ______________ a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos adicionais abertos para esse fim.” Assinale a alternativa que preenche corretamente a lacuna do texto: - A) Obrigatória. - B) Permitida. - C) Proibida. - D) Incentivada. **Gabarito:** C. **Justificativa:** A Lei 4.320 trata a designação de casos ou de pessoas nas dotações como proibida, e não permitida, obrigatória ou incentivada.
+> **Como já foi cobrado — AMEOSC / 2019**
+>
+> Leia o trecho a seguir extraído da Lei n. 4320/1964 e assinale a alternativa correta: “Os pagamentos devidos pela Fazenda Pública, em virtude de sentença judiciária, far-se-ão na ordem de apresentação dos precatórios e à conta dos créditos respectivos, sendo ______________ a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos adicionais abertos para esse fim.” Assinale a alternativa que preenche corretamente a lacuna do texto:
+>
+> - A) Obrigatória.
+>
+> - B) Permitida.
+>
+> - C) Proibida.
+>
+> - D) Incentivada.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 67** · Lei 4.320/1964
+>
+> 📌 A Lei 4.320 trata a ==designação== de casos ou de pessoas nas dotações como proibida, e não ~~permitida~~, obrigatória ou incentivada.
+>
+> 🔑 Lei n. 4320/1964 · precatórios · dotações orçamentárias · créditos adicionais
+>
+> 🪤 Confundir proibição com possibilidade de preferência pessoal na ordem de pagamento.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a designação de casos ou de pessoas não é obrigatória, é proibida.
+>
+> - Letra B: Errada; a designação de casos ou de pessoas não é permitida.
+>
+> - Letra D: Errada; a designação não é incentivada, é proibida.
+>
+> 💡 Precatório: ordem cronológica, designar pessoa é proibido.
+>
 
 > **Pegadinha provável:** A alternativa B parece natural, mas a designação de casos ou de pessoas nas dotações é vedada.
 
@@ -2812,9 +6001,59 @@ III - extraordinários, os destinados a despesas urgentes e imprevistas, em caso
 **Art. 71.** Constitui fundo especial o produto de receitas especificadas que, por lei, se vinculam à realização de determinados objetivos ou serviços, facultada a adoção de normas peculiares de aplicação.
 
 
-> **Como já foi cobrado — CEBRASPE / 2022:** Julgue o item subsequente, a respeito do direito financeiro e orçamentário. Para a instituição de um fundo público no DF, entre outros requisitos, é necessária a constituição de um conselho de administração composto de representantes do segmento respectivo da sociedade e de áreas técnicas pertinentes ao seu objetivo. **Gabarito:** Certo. **Justificativa:** Fundo público no DF exige, entre outros requisitos, conselho de administração com representantes da sociedade e de áreas técnicas.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> Julgue o item subsequente, a respeito do direito financeiro e orçamentário. Para a instituição de um fundo público no DF, entre outros requisitos, é necessária a constituição de um conselho de administração composto de representantes do segmento respectivo da sociedade e de áreas técnicas pertinentes ao seu objetivo.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 71** · Lei 4.320/1964
+>
+> 📌 Fundo público no DF exige, entre outros requisitos, ==conselho de administração== com representantes da sociedade e de áreas técnicas.
+>
+> 🔑 fundo público · DF · conselho de administração · áreas técnicas
+>
+> 🪤 Não basta lei e dotação: a gestão colegiada com participação social é requisito.
+>
 
-> **Como já foi cobrado — FCC / 2018:** Suponha que uma das fontes de recursos destinados a financiar o funcionamento de um fundo do Distrito Federal seja decorrente de um convênio firmado com a União para a realização de despesas correntes. Nesse caso e em conformidade com a Lei Complementar nº 292/2000, - A) a existência de dotação orçamentária prévia para a realização de tais despesas correntes pelo fundo é dispensável. - B) as normas gerais sobre execução orçamentária e financeira, na gestão dos recursos do fundo, devem ser observadas, inclusive as relativas ao controle, prestação e tomada de contas. - C) o superávit financeiro do fundo decorrente do convênio, se existente, deve ser transferido para o exercício seguinte a crédito do Tesouro do Distrito Federal. - D) o conselho de gestão fiscal deve submeter o balanço do fundo, que evidencia a aplicação dos recursos oriundos do convênio, ao exame da autoridade competente. - **Gabarito:** B. **Justificativa:** Recursos do fundo seguem as normas gerais de execução orçamentária e financeira, inclusive controle, prestação e tomada de contas, e não regime próprio sem dotação.
+> **Como já foi cobrado — FCC / 2018**
+>
+> Suponha que uma das fontes de recursos destinados a financiar o funcionamento de um fundo do Distrito Federal seja decorrente de um convênio firmado com a União para a realização de despesas correntes. Nesse caso e em conformidade com a Lei Complementar nº 292/2000,
+>
+> - A) a existência de dotação orçamentária prévia para a realização de tais despesas correntes pelo fundo é dispensável.
+>
+> - B) as normas gerais sobre execução orçamentária e financeira, na gestão dos recursos do fundo, devem ser observadas, inclusive as relativas ao controle, prestação e tomada de contas.
+>
+> - C) o superávit financeiro do fundo decorrente do convênio, se existente, deve ser transferido para o exercício seguinte a crédito do Tesouro do Distrito Federal.
+>
+> - D) o conselho de gestão fiscal deve submeter o balanço do fundo, que evidencia a aplicação dos recursos oriundos do convênio, ao exame da autoridade competente.
+>
+> - E) a movimentação de recursos financeiros decorrentes do convênio pode ser realizada por qualquer banco comercial, desde que selecionado por meio de processo licitatório.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 71** · Lei 4.320/1964
+>
+> 📌 Recursos do fundo seguem as ==normas gerais de execução orçamentária e financeira==, inclusive controle, prestação e tomada de contas, e não ~~regime próprio sem dotação~~.
+>
+> 🔑 convênio · despesas correntes · execução orçamentária e financeira · prestação e tomada de contas
+>
+> 🪤 Convênio não dispensa dotação, nem libera o fundo das normas gerais de controle.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a despesa do fundo exige dotação orçamentária prévia, mesmo com recursos de convênio.
+>
+> - Letra C: Errada; o tratamento do superávit segue regra própria do fundo, não a transferência automática ao Tesouro descrita.
+>
+> - Letra D: Errada; o balanço do fundo não é submetido pelo conselho de gestão fiscal nesses termos.
+>
+> - Letra E: Errada; a movimentação financeira segue regras de instituição financeira oficial, não qualquer banco por licitação.
+>
 
 > **Pegadinha provável:** Não basta lei e dotação: a gestão colegiada com participação social é requisito.
 
@@ -2839,33 +6078,22 @@ IV - o produto de operações de crédito autorizadas, em forma que jurìdicamen
 § 4° Para o fim de apurar os recursos utilizáveis, provenientes de excesso de arrecadação, deduzir-se-á a importância dos ==créditos extraordinários== abertos no exercício. (Veto rejeitado no DOU, de 5.5.1964)
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** O excesso de arrecadação, para fins de abertura de créditos suplementares e especiais, corresponde ao saldo positivo das diferenças acumuladas mês a mês entre a arrecadação prevista e a realizada, considerando-se, ainda, os créditos extraordinários abertos no exercício. **Gabarito:** Errado. **Justificativa:** No excesso de arrecadação considera-se a tendência do exercício; os créditos extraordinários são deduzidos dos recursos utilizáveis.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> O excesso de arrecadação, para fins de abertura de créditos suplementares e especiais, corresponde ao saldo positivo das diferenças acumuladas mês a mês entre a arrecadação prevista e a realizada, considerando-se, ainda, os créditos extraordinários abertos no exercício.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 43** ▸ **§ 3º** e **§ 4º** · Lei 4.320/1964
+>
+> 📌 No excesso de arrecadação considera-se a ==tendência do exercício==; os ~~créditos extraordinários~~ são deduzidos dos recursos utilizáveis.
+>
+> 🔑 excesso de arrecadação · créditos extraordinários · tendência do exercício
+>
 
 **Palavras-chave:** orçamentos e balanços · normas gerais de direito financeiro · lei nº 4.320/1964 · normas gerais · créditos extraordinários · lei nº 4.320/64 · distrito federal · créditos suplementares
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (2), 2021 (1), 2018 (1), 2016 (1), 2013 (1), 2022 (1) — total 7 |
-| Elaboração própria | 1964 (3), 2026 (1) — total 4 |
-| FCC | 2018 (2), 2006 (1) — total 3 |
-| Gran Cursos Online | 2026 (2) — total 2 |
-| Estratégia Concursos | 2026 (2) — total 2 |
-| Instituto AOCP | 2019 (1), 2018 (1) — total 2 |
-| VUNESP | 2015 (1), 2012 (1) — total 2 |
-| AprovaLegis | 2026 (1) — total 1 |
-| FUNDATEC | 2021 (1) — total 1 |
-| IBFC | 2019 (1) — total 1 |
-| CPCON UEPB | 2017 (1) — total 1 |
-| FUMARC | 2016 (1) — total 1 |
-| FEPESE | 2014 (1) — total 1 |
-| CETRO | 2013 (1) — total 1 |
-| PUC PR | 2013 (1) — total 1 |
-| COPERVE UFPB | 2001 (1) — total 1 |
-| ESAF | 1998 (1) — total 1 |
-| GAMA | 2024 (1) — total 1 |
-| AMEOSC | 2019 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -2951,9 +6179,41 @@ II - o orçamento de investimento das empresas em que a União, direta ou indire
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Quanto ao conceito de orçamento público, julgue o item a seguir. Embora adote a forma de lei, o orçamento público possui conteúdo de ato administrativo, podendo ser instituído por decreto em situações de urgência fiscal. **Gabarito:** Errado. **Justificativa:** O orçamento é lei de iniciativa do Poder Executivo; jamais é instituído por decreto, nem em urgência fiscal.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Quanto ao conceito de orçamento público, julgue o item a seguir. Embora adote a forma de lei, o orçamento público possui conteúdo de ato administrativo, podendo ser instituído por decreto em situações de urgência fiscal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** ▸ **caput** · CF
+>
+> 📌 O orçamento é ==lei== de iniciativa do ==Poder Executivo==; jamais é ~~instituído por decreto~~, nem em urgência fiscal.
+>
+> 🔑 lei · decreto · urgência fiscal
+>
+> ⚠️ Em urgência, o instrumento é o crédito extraordinário por medida provisória, não um orçamento por decreto.
+>
+> 💡 PPA, LDO e LOA: lei, nunca decreto.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** No que concerne à lei de diretrizes orçamentárias (LDO), julgar o item a seguir. A LDO compreenderá as metas e prioridades do orçamento público federal com as diretrizes da política fiscal e monetária do período de vigência do Plano Plurianual. **Gabarito:** Errado. **Justificativa:** A LDO fixa metas e prioridades e diretrizes de política fiscal; não trata de política monetária nem se prende ao Plano Plurianual.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> No que concerne à lei de diretrizes orçamentárias (LDO), julgar o item a seguir. A LDO compreenderá as metas e prioridades do orçamento público federal com as diretrizes da política fiscal e monetária do período de vigência do Plano Plurianual.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** ▸ **§ 2º** · CF
+>
+> 📌 A LDO fixa ==metas e prioridades== e diretrizes de ==política fiscal==; não trata de política ~~monetária~~ nem se prende ao ~~Plano Plurianual~~.
+>
+> 🔑 LDO · metas e prioridades · política fiscal
+>
+> ⚠️ Redação da EC 109/2021: diretrizes de política fiscal em consonância com a trajetória sustentável da dívida.
+>
 
 **Art. 4 · LC 101**
 
@@ -2994,9 +6254,41 @@ a) dos regimes geral de previdência social e próprio dos servidores públicos 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** O anexo de metas fiscais das empresas estatais estabelecerá metas anuais relativas a receitas e despesas e integrará o projeto da LOA. **Gabarito:** Errado. **Justificativa:** O Anexo de Metas Fiscais integra o projeto da LDO, e não da LOA.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> O anexo de metas fiscais das empresas estatais estabelecerá metas anuais relativas a receitas e despesas e integrará o projeto da LOA.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4º** ▸ **§ 1º** · LC 101/2000
+>
+> 📌 O ==Anexo de Metas Fiscais== integra o projeto da ==LDO==, e não da ~~LOA~~.
+>
+> 🔑 anexo de metas fiscais · metas anuais · projeto da LOA
+>
+> ⚠️ O dispositivo traz a anotação "Vide ADI 7064"; o resultado da ação não foi conferido.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** A LDO poderá dispor sobre a exclusão de quaisquer despesas primárias da apuração da meta de resultado primário dos orçamentos fiscal e da seguridade social. **Gabarito:** Errado. **Justificativa:** A LDO não pode excluir despesas primárias da apuração da meta de resultado primário.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> A LDO poderá dispor sobre a exclusão de quaisquer despesas primárias da apuração da meta de resultado primário dos orçamentos fiscal e da seguridade social.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4º** ▸ **§ 7º** · LC 101/2000
+>
+> 📌 A LDO não pode excluir despesas primárias da apuração da meta de resultado primário.
+>
+> 🔑 meta de resultado primário · exclusão de despesas primárias · LDO · arcabouço fiscal
+>
+> ⚠️ Regra incluída pela LC 200/2023
+>
+> 💡 Meta sem exclusão.
+>
 
 **Art. 71 · CF**
 
@@ -3015,9 +6307,37 @@ V - fiscalizar as contas nacionais das empresas supranacionais de cujo capital s
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Considerando o disposto na Lei de Responsabilidade Fiscal (LRF), a gestão das finanças públicas e dispositivos constitucionais orçamentários, bem como o que dispõe a Lei n.º 4.320/1964, julgue o item subsequente. Compete ao Poder Executivo federal consolidar as contas anuais dos entes federativos e emitir parecer prévio conclusivo sobre a execução orçamentária, incluindo-se os resultados da arrecadação em relação à previsão, as ações de recuperação de créditos e os balanços contábeis do exercício. **Gabarito:** Errado. **Justificativa:** Parecer prévio sobre as contas é do Tribunal de Contas, e não do Poder Executivo federal, que não consolida contas de todos os entes.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Considerando o disposto na Lei de Responsabilidade Fiscal (LRF), a gestão das finanças públicas e dispositivos constitucionais orçamentários, bem como o que dispõe a Lei n.º 4.320/1964, julgue o item subsequente. Compete ao Poder Executivo federal consolidar as contas anuais dos entes federativos e emitir parecer prévio conclusivo sobre a execução orçamentária, incluindo-se os resultados da arrecadação em relação à previsão, as ações de recuperação de créditos e os balanços contábeis do exercício.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 71** · CF/88
+>
+> 📌 Parecer prévio sobre as contas é do ==Tribunal de Contas==, e não do ~~Poder Executivo federal~~, que não consolida contas de todos os entes.
+>
+> 🔑 parecer prévio · Poder Executivo federal · execução orçamentária · contas anuais
+>
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Julgue o item a seguir, no que concerne a crédito público, despesa pública e fiscalização financeira e orçamentária, com base na jurisprudência do STF e no disposto na Lei n.º 4.320/1964. É legítimo ao Poder Legislativo, no exercício do controle externo, apreciar as contas dos respectivos tribunais de contas, mesmo sendo estes últimos considerados órgãos auxiliares do referido poder. **Gabarito:** Certo. **Justificativa:** O Poder Legislativo aprecia as contas dos tribunais de contas no controle externo, embora esses sejam órgãos auxiliares.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Julgue o item a seguir, no que concerne a crédito público, despesa pública e fiscalização financeira e orçamentária, com base na jurisprudência do STF e no disposto na Lei n.º 4.320/1964. É legítimo ao Poder Legislativo, no exercício do controle externo, apreciar as contas dos respectivos tribunais de contas, mesmo sendo estes últimos considerados órgãos auxiliares do referido poder.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 71** · CF/88
+>
+> 📌 O ==Poder Legislativo== aprecia as contas dos tribunais de contas no controle externo, embora esses sejam órgãos ==auxiliares==.
+>
+> 🔑 Poder Legislativo · controle externo · tribunais de contas · órgãos auxiliares
+>
+> 🪤 Auxiliar não significa subordinado nem imune ao julgamento das próprias contas.
+>
 
 > **Pegadinha provável:** Auxiliar não significa subordinado nem imune ao julgamento das próprias contas.
 
@@ -3026,9 +6346,41 @@ V - fiscalizar as contas nacionais das empresas supranacionais de cujo capital s
 **Art. 34.** O ==exercício financeiro== coincidirá com o ano civil.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** O orçamento público, instrumento de planejamento e execução das finanças do Estado, expressa, em termos financeiros, a programação dos gastos públicos e das receitas para um período determinado. **Gabarito:** Certo. **Justificativa:** O orçamento expressa a programação financeira de receitas e despesas para um período determinado, o exercício.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> O orçamento público, instrumento de planejamento e execução das finanças do Estado, expressa, em termos financeiros, a programação dos gastos públicos e das receitas para um período determinado.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 34** · Lei 4.320/1964
+>
+> 📌 O orçamento expressa a ==programação financeira== de receitas e despesas para um ==período determinado==, o exercício.
+>
+> 🔑 período determinado · programação dos gastos · receitas
+>
+> ⚠️ O exercício financeiro coincide com o ano civil.
+>
 
-> **Como já foi cobrado — Elaboração própria / 2026:** A fase de execução orçamentária inicia-se com a sanção da Lei Orçamentária Anual e estende-se ao longo do exercício financeiro, compreendendo a realização da receita e da despesa públicas. **Gabarito:** Certo. **Justificativa:** A execução da LOA começa com a sua sanção e se estende pelo exercício, com realização de receita e despesa.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> A fase de execução orçamentária inicia-se com a sanção da Lei Orçamentária Anual e estende-se ao longo do exercício financeiro, compreendendo a realização da receita e da despesa públicas.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 34** · Lei 4.320/1964
+>
+> 📌 A ==execução== da LOA começa com a sua ==sanção== e se estende pelo exercício, com realização de receita e despesa.
+>
+> 🔑 execução orçamentária · sanção · exercício financeiro · receita e da despesa
+>
+> ⚠️ O marco de início da execução é entendimento doutrinário; a lei fixa o exercício como ano civil.
+>
+> 💡 Sancionou, executa.
+>
 
 **Art. 5 · LC 101**
 
@@ -3055,9 +6407,41 @@ V - conterá, em anexo, a estimativa das despesas financeiras e das despesas pri
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Julgue o seguinte item, relativo à LOA e a sua execução no âmbito de uma empresa estatal dependente. A LOA deve conter, em anexo, demonstrativo da compatibilidade da programação dos orçamentos com os objetivos e as metas constantes do anexo de metas fiscais da LDO. **Gabarito:** Certo. **Justificativa:** O demonstrativo de compatibilidade da LOA se refere ao Anexo de Metas Fiscais, documento que integra a LDO.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Julgue o seguinte item, relativo à LOA e a sua execução no âmbito de uma empresa estatal dependente. A LOA deve conter, em anexo, demonstrativo da compatibilidade da programação dos orçamentos com os objetivos e as metas constantes do anexo de metas fiscais da LDO.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5º** ▸ **I** · LC 101/2000
+>
+> 📌 O ==demonstrativo de compatibilidade== da LOA se refere ao ==Anexo de Metas Fiscais==, documento que integra a LDO.
+>
+> 🔑 demonstrativo · compatibilidade · anexo de metas fiscais
+>
+> 🪤 A banca pode apontar o PPA, e não o Anexo de Metas Fiscais da LDO, como parâmetro.
+>
+> 💡 LOA mostra aderência às metas.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** No que se refere à lei orçamentária anual (LOA), julgue o item subsequente. No orçamento anual da União, devem estar incluídas as despesas do Banco Central do Brasil relativas a pessoal, encargos sociais, custeio administrativo e investimentos, conforme determinado na LRF. **Gabarito:** Certo. **Justificativa:** A LOA da União inclui as despesas do Banco Central com pessoal e encargos, custeio administrativo e investimentos.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> No que se refere à lei orçamentária anual (LOA), julgue o item subsequente. No orçamento anual da União, devem estar incluídas as despesas do Banco Central do Brasil relativas a pessoal, encargos sociais, custeio administrativo e investimentos, conforme determinado na LRF.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5º** ▸ **§ 6º** · LC 101/2000
+>
+> 📌 A LOA da ==União== inclui as despesas do ==Banco Central== com pessoal e encargos, custeio administrativo e investimentos.
+>
+> 🔑 orçamento anual da União · Banco Central do Brasil · pessoal · custeio administrativo
+>
+> 🪤 A banca trocaria 'incluídas' por 'excluídas' do orçamento da União.
+>
 
 > **Pegadinha provável:** A banca pode apontar o PPA, e não o Anexo de Metas Fiscais da LDO, como parâmetro.
 
@@ -3074,9 +6458,41 @@ V - conterá, em anexo, a estimativa das despesas financeiras e das despesas pri
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Suponha que, ao final de determinado bimestre, tenha sido verificado que, na execução do orçamento anual, a realização da receita não comportava o cumprimento das metas de resultado primário estabelecidas no Anexo de Metas Fiscais. Nesse caso, caberia privativamente ao Ministério Público promover, por ato próprio e nos montantes necessários, nos quinze dias subsequentes, limitação de empenho e movimentação financeira, segundo os critérios fixados pela lei orçamentária anual. **Gabarito:** Errado. **Justificativa:** Os Poderes e o MP limitam empenho por ato próprio em trinta dias, e não em quinze dias; a competência não é privativa do MP.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Suponha que, ao final de determinado bimestre, tenha sido verificado que, na execução do orçamento anual, a realização da receita não comportava o cumprimento das metas de resultado primário estabelecidas no Anexo de Metas Fiscais. Nesse caso, caberia privativamente ao Ministério Público promover, por ato próprio e nos montantes necessários, nos quinze dias subsequentes, limitação de empenho e movimentação financeira, segundo os critérios fixados pela lei orçamentária anual.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 9º** ▸ **caput** · LC 101/2000
+>
+> 📌 Os ==Poderes e o MP== limitam empenho por ato próprio em ==trinta dias==, e não em ~~quinze dias~~; a competência não é ~~privativa~~ do MP.
+>
+> 🔑 limitação de empenho · ato próprio · trinta dias
+>
+> ⚠️ Se Legislativo, Judiciário e MP não limitarem no prazo, o Executivo fica autorizado a fazê-lo.
+>
+> 💡 30 dias, todos os Poderes e o MP.
+>
 
-> **Como já foi cobrado — Elaboração própria / 2026:** Acerca das alterações orçamentárias, julgue o item a seguir. A limitação de empenho e de movimentação financeira, prevista na Lei de Responsabilidade Fiscal como instrumento de ajuste fiscal, constitui espécie de alteração da programação financeira, e não da própria lei orçamentária, razão pela qual não se confunde com os créditos adicionais. **Gabarito:** Certo. **Justificativa:** A limitação de empenho mexe na programação financeira, não nos valores da lei orçamentária; não se confunde com crédito adicional.
+> **Como já foi cobrado — Elaboração própria / 2026**
+>
+> Acerca das alterações orçamentárias, julgue o item a seguir. A limitação de empenho e de movimentação financeira, prevista na Lei de Responsabilidade Fiscal como instrumento de ajuste fiscal, constitui espécie de alteração da programação financeira, e não da própria lei orçamentária, razão pela qual não se confunde com os créditos adicionais.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 9º** ▸ **caput** · LC 101/2000
+>
+> 📌 A ==limitação de empenho== mexe na ==programação financeira==, não nos valores da lei orçamentária; não se confunde com crédito adicional.
+>
+> 🔑 limitação de empenho · programação financeira · créditos adicionais · Lei de Responsabilidade Fiscal
+>
+> 💡 Contingencia o ritmo, não o valor.
+>
 
 **Art. 167 · CF**
 
@@ -3099,9 +6515,43 @@ VII - a concessão ou utilização de créditos ilimitados;
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** A Constituição Federal de 1988 proíbe o início de investimentos cuja execução ultrapasse um exercício financeiro, sem que haja sua prévia inclusão no PPA. **Gabarito:** Certo. **Justificativa:** Investimento que passa de um exercício só começa com inclusão prévia no PPA ou em lei que autorize essa inclusão.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> A Constituição Federal de 1988 proíbe o início de investimentos cuja execução ultrapasse um exercício financeiro, sem que haja sua prévia inclusão no PPA.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 167** ▸ **§ 1º** · CF
+>
+> 📌 ==Investimento== que passa de um exercício só começa com inclusão prévia no ==PPA== ou em lei que autorize essa inclusão.
+>
+> 🔑 investimentos · exercício financeiro · prévia inclusão · PPA
+>
+> ⚠️ A infração é crime de responsabilidade.
+>
+> 🪤 A banca pode dizer que o início por decreto supre a inclusão.
+>
+> 💡 Sem PPA, sem início.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Em consonância com as normas de direito financeiro, o remanejamento e a transferência de recursos de uma categoria de programação para outra podem ser realizados mediante decreto do Poder Executivo, independentemente de autorização na lei de diretrizes orçamentárias. **Gabarito:** Errado. **Justificativa:** Remanejamento e transferência entre categorias exigem prévia autorização legislativa; não valem independentemente de lei, só por decreto.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Em consonância com as normas de direito financeiro, o remanejamento e a transferência de recursos de uma categoria de programação para outra podem ser realizados mediante decreto do Poder Executivo, independentemente de autorização na lei de diretrizes orçamentárias.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 167** ▸ **VI** · CF
+>
+> 📌 Remanejamento e transferência entre categorias exigem ==prévia autorização legislativa==; não valem ~~independentemente~~ de lei, só por decreto.
+>
+> 🔑 remanejamento · transferência · decreto · autorização
+>
+> ⚠️ A autorização legislativa é a regra; a LDO não a substitui, e a Constituição só ressalva ações de ciência, tecnologia e inovação.
+>
 
 > **Pegadinha provável:** A banca pode dizer que o início por decreto supre a inclusão.
 
@@ -3140,26 +6590,47 @@ b) com os dispositivos do texto do projeto de lei.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Compete constitucionalmente à Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO) examinar e emitir parecer sobre os projetos de lei orçamentária, bem como exercer o acompanhamento e a fiscalização orçamentária, sem prejuízo da atuação das demais comissões do Congresso Nacional. **Gabarito:** Certo. **Justificativa:** A Comissão mista examina e emite parecer sobre os projetos e fiscaliza a execução orçamentária, sem excluir as demais comissões.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Compete constitucionalmente à Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO) examinar e emitir parecer sobre os projetos de lei orçamentária, bem como exercer o acompanhamento e a fiscalização orçamentária, sem prejuízo da atuação das demais comissões do Congresso Nacional.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 166** ▸ **§ 1º** · CF
+>
+> 📌 A ==Comissão mista== examina e emite parecer sobre os projetos e ==fiscaliza== a execução orçamentária, sem excluir as demais comissões.
+>
+> 🔑 Comissão Mista · parecer · fiscalização orçamentária · demais comissões
+>
+> 🪤 A banca pode dizer que a Comissão mista impede a atuação das demais.
+>
+> 💡 CMO: parecer e fiscalização.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** É facultado ao presidente da República enviar mensagem ao Congresso Nacional para propor modificações no projeto de lei do orçamento anual (PLOA), desde que o envio da proposta preceda o início da votação, na Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), da parte que se pretende alterar. **Gabarito:** Certo. **Justificativa:** O Presidente pode enviar mensagem propondo modificar o projeto enquanto não iniciada a votação da parte, na Comissão mista.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> É facultado ao presidente da República enviar mensagem ao Congresso Nacional para propor modificações no projeto de lei do orçamento anual (PLOA), desde que o envio da proposta preceda o início da votação, na Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), da parte que se pretende alterar.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 166** ▸ **§ 5º** · CF
+>
+> 📌 O Presidente pode ==enviar mensagem== propondo modificar o projeto ==enquanto não iniciada a votação== da parte, na Comissão mista.
+>
+> 🔑 mensagem · modificações no projeto de lei · início da votação
+>
+> 🪤 A banca pode admitir a mensagem depois de iniciada a votação.
+>
+> 💡 Mensagem vale até a votação começar.
+>
 
 > **Pegadinha provável:** A banca pode dizer que a Comissão mista impede a atuação das demais.
 
 **Palavras-chave:** anexo de metas fiscais · exercício financeiro · execução orçamentária · siggo · decreto · metas anuais · lei de diretrizes orçamentárias · compatibilidade
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (28), 2025 (6), 2023 (2), 2024 (2), 2017 (1), 2021 (1) — total 40 |
-| Elaboração própria | 2026 (5), 2010 (2), 1964 (1) — total 8 |
-| AprovaLegis | 2026 (1) — total 1 |
-| Gran Cursos Online | 2026 (1) — total 1 |
-| FUNRIO | 2018 (1) — total 1 |
-| CONSULPLAN | 2017 (1) — total 1 |
-| CCV UFC | 2014 (1) — total 1 |
-| IADES | 2022 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -3251,9 +6722,59 @@ a) dos regimes geral de previdência social e próprio dos servidores públicos 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** De acordo as disposições da Lei de Responsabilidade Fiscal relativas às leis orçamentárias, - A) a lei de diretrizes orçamentárias não pode dispor sobre a exclusão de despesas primárias da apuração da meta de resultado primário dos orçamentos fiscal e da seguridade social. - B) a lei orçamentária anual deve estabelecer regras para o equilíbrio entre receitas e despesas. - C) a lei de diretrizes orçamentárias deve conter a estimativa das despesas financeiras e das despesas primárias obrigatórias e discricionárias. - D) a lei orçamentária anual deve dispor sobre os critérios da limitação de empenho, que deve ser efetivada em caso de realização de receita insuficiente para cumprimento da meta de resultado primário. - E) o plano plurianual deve regular o controle dos custos e a avaliação dos resultados dos programas financiados com recursos dos orçamentos. **Gabarito:** A. **Justificativa:** A LDO não pode dispor sobre a exclusão de despesas primárias da apuração da meta de resultado primário; as demais alternativas atribuem à LOA ou ao PPA matéria da LDO.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> De acordo as disposições da Lei de Responsabilidade Fiscal relativas às leis orçamentárias,
+>
+> - A) a lei de diretrizes orçamentárias não pode dispor sobre a exclusão de despesas primárias da apuração da meta de resultado primário dos orçamentos fiscal e da seguridade social.
+>
+> - B) a lei orçamentária anual deve estabelecer regras para o equilíbrio entre receitas e despesas.
+>
+> - C) a lei de diretrizes orçamentárias deve conter a estimativa das despesas financeiras e das despesas primárias obrigatórias e discricionárias.
+>
+> - D) a lei orçamentária anual deve dispor sobre os critérios da limitação de empenho, que deve ser efetivada em caso de realização de receita insuficiente para cumprimento da meta de resultado primário.
+>
+> - E) o plano plurianual deve regular o controle dos custos e a avaliação dos resultados dos programas financiados com recursos dos orçamentos.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4º** · LC 101/2000
+>
+> 📌 A LDO ==não pode== dispor sobre a exclusão de despesas primárias da apuração da meta de resultado primário; as demais alternativas atribuem à LOA ou ao PPA matéria da LDO.
+>
+> 🔑 lei de diretrizes orçamentárias · exclusão de despesas primárias · meta de resultado primário · limitação de empenho
+>
+> 🪤 As demais alternativas trocam o instrumento: equilíbrio, limitação de empenho e custos são matérias da LDO.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; as regras de equilíbrio entre receitas e despesas são da LDO e não da LOA.
+>
+> - Letra C: Errada; esse conteúdo não é atribuído à LDO nesses termos pela LRF.
+>
+> - Letra D: Errada; os critérios da limitação de empenho são definidos na LDO e não na LOA.
+>
+> - Letra E: Errada; o controle de custos é matéria da LDO e não do plano plurianual.
+>
+> 💡 Equilíbrio, limitação e custos: LDO.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Considerando as diretrizes, o processo, as normas e os sistemas aplicados ao orçamento público, julgue o item subsequente. O anexo de riscos fiscais do projeto de lei de diretrizes orçamentárias (LDO) deve conter os limites e os parâmetros orçamentários dos Poderes Executivo, Legislativo e Judiciário e dos órgãos autônomos. **Gabarito:** Errado. **Justificativa:** Limites e parâmetros orçamentários dos Poderes constam da LDO e não do anexo de riscos fiscais, que avalia passivos contingentes.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Considerando as diretrizes, o processo, as normas e os sistemas aplicados ao orçamento público, julgue o item subsequente. O anexo de riscos fiscais do projeto de lei de diretrizes orçamentárias (LDO) deve conter os limites e os parâmetros orçamentários dos Poderes Executivo, Legislativo e Judiciário e dos órgãos autônomos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · LC 101/2000
+>
+> 📌 Limites e parâmetros orçamentários dos Poderes constam da ==LDO== e não do ~~anexo de riscos fiscais~~, que avalia passivos contingentes.
+>
+> 🔑 anexo de riscos fiscais · limites · parâmetros orçamentários · LDO
+>
 
 > **Pegadinha provável:** As demais alternativas trocam o instrumento: equilíbrio, limitação de empenho e custos são matérias da LDO.
 
@@ -3270,9 +6791,61 @@ a) dos regimes geral de previdência social e próprio dos servidores públicos 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Ao final de cada bimestre, caso se constate que a arrecadação das receitas poderá ser insuficiente para o cumprimento das metas de resultado primário ou nominal previstas no anexo de metas fiscais, os Poderes e o Ministério Público deverão adotar medidas de ajuste fiscal. A adoção dessas providências deve ocorrer - A) imediatamente após a verificação da insuficiência de receitas. - B) ao final do exercício financeiro em que constatada a insuficiência de receitas. - C) conforme conveniência e oportunidade da administração pública. - D) até trinta dias após a verificação da insuficiência de receitas. - E) até sessenta dias após a verificação da insuficiência de receitas. **Gabarito:** D. **Justificativa:** Constatada a insuficiência de receita ao fim do bimestre, Poderes e MP promovem a limitação em trinta dias.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Ao final de cada bimestre, caso se constate que a arrecadação das receitas poderá ser insuficiente para o cumprimento das metas de resultado primário ou nominal previstas no anexo de metas fiscais, os Poderes e o Ministério Público deverão adotar medidas de ajuste fiscal. A adoção dessas providências deve ocorrer
+>
+> - A) imediatamente após a verificação da insuficiência de receitas.
+>
+> - B) ao final do exercício financeiro em que constatada a insuficiência de receitas.
+>
+> - C) conforme conveniência e oportunidade da administração pública.
+>
+> - D) até trinta dias após a verificação da insuficiência de receitas.
+>
+> - E) até sessenta dias após a verificação da insuficiência de receitas.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 9º** · LC 101/2000
+>
+> 📌 Constatada a insuficiência de receita ao fim do bimestre, Poderes e MP promovem a limitação em ==trinta dias==.
+>
+> 🔑 bimestre · metas de resultado primário · Ministério Público · medidas de ajuste fiscal
+>
+> 🪤 A pegadinha é trocar trinta por sessenta dias ou por providência imediata.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a LRF fixa prazo de trinta dias, não providência imediata.
+>
+> - Letra B: Errada; esperar o fim do exercício esvaziaria o ajuste bimestral.
+>
+> - Letra C: Errada; a limitação é dever, não decisão discricionária.
+>
+> - Letra E: Errada; o prazo legal é de trinta dias, não de sessenta.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item a seguir, a respeito de despesa pública e de execução orçamentária e financeira. Despesas que constituem obrigação legal do ente público não poderão sofrer a limitação de empenho determinada quando a realização da receita não se mostra suficiente para o atingimento das metas fiscais. **Gabarito:** Certo. **Justificativa:** Obrigações legais do ente ficam fora da limitação de empenho, que atinge apenas despesas discricionárias.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Julgue o item a seguir, a respeito de despesa pública e de execução orçamentária e financeira. Despesas que constituem obrigação legal do ente público não poderão sofrer a limitação de empenho determinada quando a realização da receita não se mostra suficiente para o atingimento das metas fiscais.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 9º** ▸ **§ 2º** · LC 101/2000
+>
+> 📌 ==Obrigações legais== do ente ficam fora da limitação de empenho, que atinge apenas despesas discricionárias.
+>
+> 🔑 obrigação legal · limitação de empenho · metas fiscais
+>
+> 🪤 Não confundir: despesas discricionárias podem ser limitadas.
+>
+> 💡 Obrigatória não contingencia.
+>
 
 > **Pegadinha provável:** A pegadinha é trocar trinta por sessenta dias ou por providência imediata.
 
@@ -3301,9 +6874,57 @@ V - conterá, em anexo, a estimativa das despesas financeiras e das despesas pri
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** No que se refere à lei de diretrizes orçamentárias (LDO) e à lei orçamentária anual (LOA), julgue o item a seguir. As informações sobre as medidas de compensação a renúncias de receita deverão ser excluídas no projeto da LOA. **Gabarito:** Errado. **Justificativa:** O projeto da LOA deve conter demonstrativo do efeito da renúncia de receita e das medidas de compensação; excluídas é erro.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> No que se refere à lei de diretrizes orçamentárias (LDO) e à lei orçamentária anual (LOA), julgue o item a seguir. As informações sobre as medidas de compensação a renúncias de receita deverão ser excluídas no projeto da LOA.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5º** ▸ **II** · LC 101/2000
+>
+> 📌 O projeto da LOA ==deve conter== demonstrativo do efeito da renúncia de receita e das medidas de compensação; ~~excluídas~~ é erro.
+>
+> 🔑 medidas de compensação · renúncias de receita · projeto da LOA · excluídas
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** De acordo com a Constituição Federal de 1988 e a Lei de Responsabilidade Fiscal, é possível consignar na LOA - A) crédito com dotação ilimitada, desde que destinado ao atendimento de passivos contingentes e outros riscos e eventos fiscais imprevistos. - B) condições e exigências para transferências de recursos a entidades públicas e privadas. - C) crédito com finalidade imprecisa, desde que previsto no PPA. - D) atualização monetária do principal da dívida mobiliária refinanciada em montante prudencial superior à variação do índice de preços previsto na LDO. - E) previsões de despesas para exercícios seguintes, com a especificação dos investimentos plurianuais e daqueles em andamento. **Gabarito:** E. **Justificativa:** A LOA pode trazer despesas de exercícios seguintes, com os investimentos plurianuais e em andamento, e não dotação ilimitada ou finalidade imprecisa.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> De acordo com a Constituição Federal de 1988 e a Lei de Responsabilidade Fiscal, é possível consignar na LOA
+>
+> - A) crédito com dotação ilimitada, desde que destinado ao atendimento de passivos contingentes e outros riscos e eventos fiscais imprevistos.
+>
+> - B) condições e exigências para transferências de recursos a entidades públicas e privadas.
+>
+> - C) crédito com finalidade imprecisa, desde que previsto no PPA.
+>
+> - D) atualização monetária do principal da dívida mobiliária refinanciada em montante prudencial superior à variação do índice de preços previsto na LDO.
+>
+> - E) previsões de despesas para exercícios seguintes, com a especificação dos investimentos plurianuais e daqueles em andamento.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5º** · LC 101/2000
+>
+> 📌 A LOA pode trazer ==despesas de exercícios seguintes==, com os investimentos plurianuais e em andamento, e não ~~dotação ilimitada ou finalidade imprecisa~~.
+>
+> 🔑 LOA · investimentos plurianuais · dotação ilimitada · finalidade imprecisa
+>
+> 🪤 A LOA exige especificar despesas e fontes, sem dotação ilimitada.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a dotação ilimitada é vedada, e passivos contingentes se atendem pela reserva de contingência.
+>
+> - Letra B: Errada; as condições para transferências a entidades públicas e privadas são matéria da LDO.
+>
+> - Letra C: Errada; crédito com finalidade imprecisa é vedado, ainda que previsto no PPA.
+>
+> - Letra D: Errada; a atualização do principal da dívida refinanciada não pode superar a variação do índice previsto na LDO.
+>
 
 > **Pegadinha provável:** A LOA exige especificar despesas e fontes, sem dotação ilimitada.
 
@@ -3314,9 +6935,61 @@ V - conterá, em anexo, a estimativa das despesas financeiras e das despesas pri
 Parágrafo único. Os recursos legalmente vinculados a finalidade específica serão utilizados exclusivamente para atender ao objeto de sua vinculação, ainda que em exercício diverso daquele em que ocorrer o ingresso.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Assinale a opção correta no que diz respeito à programação orçamentária e financeira, com base no disposto na Lei de Responsabilidade Fiscal. - A) A limitação de empenho suspende automaticamente a execução de contratos vigentes, sem ônus, independentemente de aditivos, reequilíbrio econômico-financeiro ou comunicação formal aos contratados. - B) O Decreto de Programação Orçamentária e Financeira (DPOF), editado pelo Poder Executivo, substitui integralmente a LOA quando houver frustração de receita, passando a definir dotações e autorizações de gasto no lugar da lei aprovada. - C) A limitação de empenho torna desnecessárias a reestimativa da receita e a reprogramação do cronograma de desembolso, bastando restringir autorizações de gasto para recompor o equilíbrio fiscal. - D) Os recursos legalmente vinculados a finalidade específica serão utilizados exclusivamente para atender ao objeto d **Gabarito:** D. **Justificativa:** Recursos vinculados a finalidade específica atendem só ao objeto da vinculação, ainda que em exercício diverso do ingresso, e não apenas no mesmo exercício.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Assinale a opção correta no que diz respeito à programação orçamentária e financeira, com base no disposto na Lei de Responsabilidade Fiscal.
+>
+> - A) A limitação de empenho suspende automaticamente a execução de contratos vigentes, sem ônus, independentemente de aditivos, reequilíbrio econômico-financeiro ou comunicação formal aos contratados.
+>
+> - B) O Decreto de Programação Orçamentária e Financeira (DPOF), editado pelo Poder Executivo, substitui integralmente a LOA quando houver frustração de receita, passando a definir dotações e autorizações de gasto no lugar da lei aprovada.
+>
+> - C) A limitação de empenho torna desnecessárias a reestimativa da receita e a reprogramação do cronograma de desembolso, bastando restringir autorizações de gasto para recompor o equilíbrio fiscal.
+>
+> - D) Os recursos legalmente vinculados a finalidade específica serão utilizados exclusivamente para atender ao objeto de sua vinculação, ainda que em exercício diverso daquele em que ocorrer o ingresso.
+>
+> - E) Poderão ser cancelados os restos a pagar processados para o atendimento à meta, independentemente da etapa de liquidação, de controles específicos ou de respaldo em norma de despesa.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8º** ▸ **parágrafo único** · LC 101/2000
+>
+> 📌 Recursos ==vinculados== a finalidade específica atendem só ao objeto da vinculação, ainda que em ==exercício diverso== do ingresso, e não ~~apenas no mesmo exercício~~.
+>
+> 🔑 recursos legalmente vinculados · finalidade específica · exercício diverso · limitação de empenho
+>
+> 🪤 Pegadinha: cada erro estende ou dispensa algo que a norma não dispensa.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a limitação de empenho não suspende contratos automaticamente nem dispensa as formalidades contratuais.
+>
+> - Letra B: Errada; o decreto de programação não substitui a LOA nem cria dotações.
+>
+> - Letra C: Errada; a limitação exige reestimativa da receita e reprogramação do cronograma de desembolso.
+>
+> - Letra E: Errada; a LRF não autoriza cancelar restos a pagar processados para cumprir meta, sem liquidação e norma de despesa.
+>
+> 💡 Vínculo atravessa o ano.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item a seguir, a respeito da programação e execução orçamentária e financeira. O atraso no cronograma de desembolso do governo minimiza o empoçamento de despesas. **Gabarito:** Errado. **Justificativa:** O atraso no cronograma de desembolso agrava, e não minimiza, o empoçamento de despesas, que são recursos parados e não utilizados.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Julgue o item a seguir, a respeito da programação e execução orçamentária e financeira. O atraso no cronograma de desembolso do governo minimiza o empoçamento de despesas.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8** · LC 101/2000
+>
+> 📌 O atraso no cronograma de desembolso ==agrava==, e não ~~minimiza~~, o empoçamento de despesas, que são recursos parados e não utilizados.
+>
+> 🔑 cronograma de desembolso · empoçamento de despesas
+>
+> 💡 Atraso gera empoçamento.
+>
 
 > **Pegadinha provável:** Pegadinha: cada erro estende ou dispensa algo que a norma não dispensa.
 
@@ -3347,9 +7020,57 @@ II - o orçamento de investimento das empresas em que a União, direta ou indire
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Julgue o seguinte item, que versam sobre as leis de natureza orçamentária, o seu conteúdo, os requisitos e o processo de aprovação. As despesas do Banco Central do Brasil com pessoal e encargos sociais devem correr por conta de suas reservas, não integrando a lei orçamentária anual, senão quando da apuração trimestral do resultado das suas operações de política monetária. **Gabarito:** Errado. **Justificativa:** As despesas do Banco Central, inclusive com pessoal, integram a lei orçamentária anual e não correm por conta de suas reservas.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Julgue o seguinte item, que versam sobre as leis de natureza orçamentária, o seu conteúdo, os requisitos e o processo de aprovação. As despesas do Banco Central do Brasil com pessoal e encargos sociais devem correr por conta de suas reservas, não integrando a lei orçamentária anual, senão quando da apuração trimestral do resultado das suas operações de política monetária.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** · CF/88
+>
+> 📌 As despesas do Banco Central, inclusive com pessoal, ==integram a lei orçamentária anual== e não correm ~~por conta de suas reservas~~.
+>
+> 🔑 Banco Central · pessoal e encargos sociais · reservas · lei orçamentária anual
+>
 
-> **Como já foi cobrado — SUSTENTE / 2025:** Uma Administração Pública que ignora o planejamento orçamentário corre risco de inviabilizar projetos prioritários. Identifique a alternativa que reforça esse alerta. - A) Fixar metas mínimas de arrecadação, distribuindo verbas ilimitadas a qualquer iniciativa. - B) Executar despesas acima do previsto, sem controle legislativo ou mecanismos de transparência. - C) Validar gastos sigilosos nos diversos setores, afastando a prestação de contas à sociedade. - D) Remanejar todos os recursos para uma única área, abandonando as demais políticas estatais. - E) Basear-se em mecanismos sólidos de previsão de receitas, alocando recursos em conformidade com os objetivos. **Gabarito:** E. **Justificativa:** O planejamento sólido se baseia em previsão de receitas alinhada aos objetivos, e não gasto sem controle ou sigilo.
+> **Como já foi cobrado — SUSTENTE / 2025**
+>
+> Uma Administração Pública que ignora o planejamento orçamentário corre risco de inviabilizar projetos prioritários. Identifique a alternativa que reforça esse alerta.
+>
+> - A) Fixar metas mínimas de arrecadação, distribuindo verbas ilimitadas a qualquer iniciativa.
+>
+> - B) Executar despesas acima do previsto, sem controle legislativo ou mecanismos de transparência.
+>
+> - C) Validar gastos sigilosos nos diversos setores, afastando a prestação de contas à sociedade.
+>
+> - D) Remanejar todos os recursos para uma única área, abandonando as demais políticas estatais.
+>
+> - E) Basear-se em mecanismos sólidos de previsão de receitas, alocando recursos em conformidade com os objetivos.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** · CF/88
+>
+> 📌 O planejamento sólido se baseia em ==previsão de receitas== alinhada aos objetivos, e não ~~gasto sem controle~~ ou ~~sigilo~~.
+>
+> 🔑 planejamento orçamentário · previsão de receitas · objetivos
+>
+> 🪤 As demais alternativas descrevem condutas que ignoram o planejamento e o controle.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; verbas ilimitadas contrariam o planejamento.
+>
+> - Letra B: Errada; gastar além do previsto sem controle é exemplo de falha.
+>
+> - Letra C: Errada; gasto sigiloso fere transparência, mas não é o ponto do planejamento.
+>
+> - Letra D: Errada; concentrar tudo numa área abandona as demais políticas.
+>
 
 > **Pegadinha provável:** As demais alternativas descrevem condutas que ignoram o planejamento e o controle.
 
@@ -3374,9 +7095,57 @@ II - a Estados entende-se considerado o Distrito Federal;
 III - a Tribunais de Contas estão incluídos: Tribunal de Contas da União, Tribunal de Contas do Estado e, quando houver, Tribunal de Contas dos Municípios e Tribunal de Contas do Município.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Acerca das receitas e despesas públicas, julgue o item a seguir. A Lei de Responsabilidade Fiscal estabelece que o equilíbrio entre receitas e despesas é um princípio fundamental da gestão fiscal responsável, sendo o planejamento orçamentário um instrumento essencial para se atingir esse equilíbrio. **Gabarito:** Certo. **Justificativa:** A LRF funda a gestão fiscal responsável no equilíbrio entre receitas e despesas, e o planejamento orçamentário é o instrumento para alcançá-lo.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Acerca das receitas e despesas públicas, julgue o item a seguir. A Lei de Responsabilidade Fiscal estabelece que o equilíbrio entre receitas e despesas é um princípio fundamental da gestão fiscal responsável, sendo o planejamento orçamentário um instrumento essencial para se atingir esse equilíbrio.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1º** ▸ **§ 1º** · LC 101/2000
+>
+> 📌 A LRF funda a gestão fiscal responsável no ==equilíbrio== entre receitas e despesas, e o ==planejamento== orçamentário é o instrumento para alcançá-lo.
+>
+> 🔑 equilíbrio entre receitas e despesas · Lei de Responsabilidade Fiscal · planejamento orçamentário
+>
+> 💡 Planejar + transparecer + prevenir + corrigir = gestão fiscal responsável.
+>
 
-> **Como já foi cobrado — PUC PR / 2012:** O planejamento, o equilíbrio fiscal e a transparência da gestão mediante a ampliação da visibilidade, para o cidadão, são pressupostos básicos da: - A) Lei de Plano Plurianual. - B) Lei de Diretrizes Orçamentárias. - C) Lei Orçamentária Anual. - D) Lei de Responsabilidade Fiscal. - E) Lei de Plano Diretor. **Gabarito:** D. **Justificativa:** Planejamento, equilíbrio fiscal e transparência são pressupostos da Lei de Responsabilidade Fiscal, e não LDO ou LOA.
+> **Como já foi cobrado — PUC PR / 2012**
+>
+> O planejamento, o equilíbrio fiscal e a transparência da gestão mediante a ampliação da visibilidade, para o cidadão, são pressupostos básicos da:
+>
+> - A) Lei de Plano Plurianual.
+>
+> - B) Lei de Diretrizes Orçamentárias.
+>
+> - C) Lei Orçamentária Anual.
+>
+> - D) Lei de Responsabilidade Fiscal.
+>
+> - E) Lei de Plano Diretor.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1º** · LC 101/2000
+>
+> 📌 Planejamento, equilíbrio fiscal e transparência são pressupostos da ==Lei de Responsabilidade Fiscal==, e não ~~LDO ou LOA~~.
+>
+> 🔑 planejamento · equilíbrio fiscal · transparência · Lei de Responsabilidade Fiscal
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o PPA trata de planejamento de médio prazo.
+>
+> - Letra B: Errada; a LDO é instrumento de metas e prioridades.
+>
+> - Letra C: Errada; a LOA é o orçamento anual.
+>
+> - Letra E: Errada; o plano diretor é matéria urbana.
+>
 
 **Art. 2 · LC 101**
 
@@ -3399,7 +7168,40 @@ c) na União, nos Estados e nos Municípios, a contribuição dos servidores par
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** À luz da Lei de Responsabilidade Fiscal — LRF (Lei Complementar n.º 101/2000), julgue os itens a seguir. I Considera-se empresa controlada, para os fins da LRF, aquela cuja maioria do capital social com direito a voto pertence diretamente à União, não se aplicando o conceito às sociedades em cujo capital social participem os demais entes federativos. II A LOA é o instrumento legal que define os critérios e a forma de limitação de empenho a ser aplicada nas hipóteses de frustração de receita. III O projeto de LDO deve conter, obrigatoriamente, o anexo de metas fiscais, que estabelece metas anuais relativas a receitas, despesas, resultados primário e nominal, e montante da dívida pública, para o então exercício e os dois seguintes. Assinale a opção correta. - A) Apenas o item I está certo. - B) Apenas o item III está certo. - C) Apenas os itens I e II estão certos. - D) Apenas os itens II  **Gabarito:** B. **Justificativa:** Controlada é a empresa de capital majoritário de qualquer ente da Federação; o anexo de metas fiscais integra o projeto de LDO; critérios de limitação de empenho vêm da LDO e não da LOA.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> À luz da Lei de Responsabilidade Fiscal — LRF (Lei Complementar n.º 101/2000), julgue os itens a seguir. I Considera-se empresa controlada, para os fins da LRF, aquela cuja maioria do capital social com direito a voto pertence diretamente à União, não se aplicando o conceito às sociedades em cujo capital social participem os demais entes federativos. II A LOA é o instrumento legal que define os critérios e a forma de limitação de empenho a ser aplicada nas hipóteses de frustração de receita. III O projeto de LDO deve conter, obrigatoriamente, o anexo de metas fiscais, que estabelece metas anuais relativas a receitas, despesas, resultados primário e nominal, e montante da dívida pública, para o então exercício e os dois seguintes. Assinale a opção correta.
+>
+> - A) Apenas o item I está certo.
+>
+> - B) Apenas o item III está certo.
+>
+> - C) Apenas os itens I e II estão certos.
+>
+> - D) Apenas os itens II e III estão certos.
+>
+> - E) Todos os itens estão certos.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** ▸ **Art. 4º** · LC 101/2000
+>
+> 📌 ==Controlada== é a empresa de capital majoritário de ==qualquer ente da Federação==; o ==anexo de metas fiscais== integra o projeto de LDO; critérios de limitação de empenho vêm da LDO e não da ~~LOA~~.
+>
+> 🔑 empresa controlada · limitação de empenho · anexo de metas fiscais · LDO
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o item I está errado, pois controlada pode ser de qualquer ente da Federação.
+>
+> - Letra C: Errada; os itens I e II estão errados, pois controle vale para qualquer ente e a limitação de empenho está na LDO.
+>
+> - Letra D: Errada; o item II está errado, porque os critérios de limitação de empenho constam da LDO.
+>
+> - Letra E: Errada; os itens I e II estão errados, então nem todos estão certos.
+>
 
 **Art. 7 · LC 101**
 
@@ -3412,21 +7214,48 @@ c) na União, nos Estados e nos Municípios, a contribuição dos servidores par
 § 3º Os balanços trimestrais do Banco Central do Brasil conterão notas explicativas sobre os custos da remuneração das disponibilidades do Tesouro Nacional e da manutenção das reservas cambiais e a rentabilidade de sua carteira de títulos, destacando os de emissão da União. Seção IV — Da Execução Orçamentária e do Cumprimento das Metas
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Consoante a Lei de Responsabilidade Fiscal, o resultado do Banco Central do Brasil, apurado após a constituição ou reversão de reserva, - A) se negativo, constituirá obrigação do Tesouro Nacional para com o Banco Central do Brasil. - B) se positivo, constituirá obrigação do Tesouro Nacional para com o Banco Central do Brasil. - C) se negativo, constituirá despesa do Banco Central do Brasil para sua dotação orçamentária de manejo da política cambiária. - D) se positivo, constituirá receita do Banco Central do Brasil para sua dotação de manejo da política cambiária. - E) se negativo, constituirá obrigação do Banco Central do Brasil para com o Tesouro Nacional. **Gabarito:** A. **Justificativa:** O resultado negativo do Banco Central, após reservas, constitui obrigação do Tesouro para com ele; o positivo é receita do Tesouro.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Consoante a Lei de Responsabilidade Fiscal, o resultado do Banco Central do Brasil, apurado após a constituição ou reversão de reserva,
+>
+> - A) se negativo, constituirá obrigação do Tesouro Nacional para com o Banco Central do Brasil.
+>
+> - B) se positivo, constituirá obrigação do Tesouro Nacional para com o Banco Central do Brasil.
+>
+> - C) se negativo, constituirá despesa do Banco Central do Brasil para sua dotação orçamentária de manejo da política cambiária.
+>
+> - D) se positivo, constituirá receita do Banco Central do Brasil para sua dotação de manejo da política cambiária.
+>
+> - E) se negativo, constituirá obrigação do Banco Central do Brasil para com o Tesouro Nacional.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 7º** ▸ **§ 1º** e **§ 2º** · LC 101/2000
+>
+> 📌 O resultado negativo do Banco Central, após reservas, constitui ==obrigação do Tesouro== para com ele; o positivo é ==receita do Tesouro==.
+>
+> 🔑 Banco Central do Brasil · resultado · obrigação do Tesouro Nacional · reserva
+>
+> 🪤 Pegadinha: inverter o sentido, atribuindo obrigação ao BC ou receita do BC.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; o resultado positivo constitui receita do Tesouro, não obrigação dele.
+>
+> - Letra C: Errada; o resultado negativo é obrigação do Tesouro, não despesa do BC em dotação cambial.
+>
+> - Letra D: Errada; o resultado positivo é receita do Tesouro Nacional, não do Banco Central.
+>
+> - Letra E: Errada; a obrigação no resultado negativo é do Tesouro para com o BC, não o inverso.
+>
+> 💡 Positivo: Tesouro recebe. Negativo: Tesouro paga.
+>
 
 > **Pegadinha provável:** Pegadinha: inverter o sentido, atribuindo obrigação ao BC ou receita do BC.
 
 **Palavras-chave:** limitação de empenho · anexo de metas fiscais · lei de diretrizes orçamentárias · anexo de riscos fiscais · resultado primário · passivos contingentes · lei orçamentária anual · metas fiscais
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (35), 2024 (28), 2023 (12), 2026 (5), 2013 (1), 2008 (1) — total 82 |
-| IADES | 2024 (2) — total 2 |
-| SUSTENTE | 2025 (1) — total 1 |
-| PUC PR | 2012 (1) — total 1 |
-| CESGRANRIO | 2008 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -3491,9 +7320,81 @@ II - estar acompanhada de ==medidas de compensação==, no período mencionado n
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Acerca das renúncias de receitas, assinale a opção correta, considerando as disposições da LRF e o entendimento do STF. - A) A estimativa de impacto orçamentário e financeiro da proposição legislativa atinente a benefício tributário que implique renúncia de receitas é condição de validade formal da lei, sem a qual a norma padecerá de vício insanável. - B) A proposta legislativa que veicule a concessão de benefício tributário cujos beneficiários sejam pessoas físicas deve estar acompanhada de estimativa de quantitativo de beneficiários. - C) A concessão de benefício tributário que implique renúncia de receita associada a investimentos de longo prazo deve observar cláusula de vigência máxima de 5 anos. - D) O diferimento do pagamento de tributos em prazo não superior a 5 anos equipara-se à concessão de benefício tributário, para fins de cumprimento das exigências previstas na LRF. - E) Na  **Gabarito:** A. **Justificativa:** A estimativa de impacto orçamentário e financeiro é condição de validade formal da lei de renúncia, e não mera recomendação.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Acerca das renúncias de receitas, assinale a opção correta, considerando as disposições da LRF e o entendimento do STF.
+>
+> - A) A estimativa de impacto orçamentário e financeiro da proposição legislativa atinente a benefício tributário que implique renúncia de receitas é condição de validade formal da lei, sem a qual a norma padecerá de vício insanável.
+>
+> - B) A proposta legislativa que veicule a concessão de benefício tributário cujos beneficiários sejam pessoas físicas deve estar acompanhada de estimativa de quantitativo de beneficiários.
+>
+> - C) A concessão de benefício tributário que implique renúncia de receita associada a investimentos de longo prazo deve observar cláusula de vigência máxima de 5 anos.
+>
+> - D) O diferimento do pagamento de tributos em prazo não superior a 5 anos equipara-se à concessão de benefício tributário, para fins de cumprimento das exigências previstas na LRF.
+>
+> - E) Na hipótese de concessão de benefícios tributários que implique renúncia de receitas, caso se opte pela implementação de medida compensatória em vez de previsão da renúncia na lei orçamentária, a redução de despesas será uma alternativa possível.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 14** · Lei Complementar 101/2000
+>
+> 📌 A estimativa de ==impacto orçamentário e financeiro== é condição de validade formal da lei de renúncia, e não mera ~~recomendação~~.
+>
+> 🔑 renúncias de receitas · estimativa de impacto orçamentário e financeiro · medida compensatória · diferimento
+>
+> ⚠️ A redação da LRF sobre renúncias foi alterada recentemente; conferir o texto vigente.
+>
+> 🪤 Alternativas sobre prazo de cinco anos e compensação por despesa parecem plausíveis, mas não tratam da validade formal da lei.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; o requisito de quantitativo de beneficiários não é a condição de validade apontada pela LRF e pelo STF.
+>
+> - Letra C: Errada; prazo máximo fixo de cinco anos não é a regra geral cobrada para renúncias ligadas a investimentos.
+>
+> - Letra D: Errada; o diferimento de pagamento não é tratado como benefício equiparado para as exigências da LRF.
+>
+> - Letra E: Errada; a compensação da renúncia se dá por aumento de receita, não por redução de despesas.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Caso o governo de determinado estado da Federação pretenda editar lei para conceder isenção de ICMS para indústrias de reciclagem de resíduos sólidos, a concessão dessa renúncia, de acordo com a LRF, deve - A) demonstrar que a renúncia não afetará as metas de resultados fiscais previstas na LDO ou estar acompanhada de medidas de compensação. - B) ser considerada como receita de capital para fins de balanço orçamentário. - C) ser aprovada pelo tribunal de contas respectivo antes da sanção da lei. - D) estar acompanhada da estimativa do impacto orçamentário exclusivamente para o exercício em que inicie sua vigência. - E) ser autorizada por decreto do Poder Executivo. **Gabarito:** A. **Justificativa:** A renúncia exige demonstrar que não afeta as metas da LDO ou medidas de compensação, e não decreto nem aprovação prévia do tribunal de contas.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Caso o governo de determinado estado da Federação pretenda editar lei para conceder isenção de ICMS para indústrias de reciclagem de resíduos sólidos, a concessão dessa renúncia, de acordo com a LRF, deve
+>
+> - A) demonstrar que a renúncia não afetará as metas de resultados fiscais previstas na LDO ou estar acompanhada de medidas de compensação.
+>
+> - B) ser considerada como receita de capital para fins de balanço orçamentário.
+>
+> - C) ser aprovada pelo tribunal de contas respectivo antes da sanção da lei.
+>
+> - D) estar acompanhada da estimativa do impacto orçamentário exclusivamente para o exercício em que inicie sua vigência.
+>
+> - E) ser autorizada por decreto do Poder Executivo.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 14** · Lei Complementar 101/2000
+>
+> 📌 A renúncia exige demonstrar que não afeta as metas da LDO ou ==medidas de compensação==, e não ~~decreto~~ nem aprovação prévia do tribunal de contas.
+>
+> 🔑 isenção de ICMS · renúncia · medidas de compensação · metas de resultados fiscais
+>
+> 🪤 Renúncia não é receita de capital, e a concessão exige lei específica.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; renúncia é receita que deixa de ingressar, não receita de capital no balanço.
+>
+> - Letra C: Errada; a LRF não exige aprovação prévia do tribunal de contas.
+>
+> - Letra D: Errada; a estimativa de impacto abrange o exercício de início da vigência e os dois seguintes.
+>
+> - Letra E: Errada; a renúncia exige lei específica, não decreto do Executivo.
+>
 
 > **Pegadinha provável:** Alternativas sobre prazo de cinco anos e compensação por despesa parecem plausíveis, mas não tratam da validade formal da lei.
 
@@ -3504,9 +7405,57 @@ II - estar acompanhada de ==medidas de compensação==, no período mencionado n
 Parágrafo único. É vedada a realização de ==transferências voluntárias== para o ente que não observe o disposto no caput, no que se refere aos impostos.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Com base na Lei de Responsabilidade Fiscal (LRF), assinale a opção correta em relação à responsabilidade na gestão fiscal. - A) É vedada a realização de transferências voluntárias para o ente que deixe de arrecadar impostos de sua competência constitucional. - B) É vedada a realização de qualquer transferência para o ente que deixe de arrecadar impostos de sua competência constitucional. - C) A não arrecadação dos impostos de competência constitucional do ente não repercute no recebimento das transferências voluntárias nem no das obrigatórias. - D) A arrecadação de todos os tributos de competência do ente é mera recomendação de responsabilidade na gestão fiscal. **Gabarito:** A. **Justificativa:** É vedada transferência voluntária ao ente que não institui, prevê e arrecada os impostos de sua competência, e não qualquer transferência.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Com base na Lei de Responsabilidade Fiscal (LRF), assinale a opção correta em relação à responsabilidade na gestão fiscal.
+>
+> - A) É vedada a realização de transferências voluntárias para o ente que deixe de arrecadar impostos de sua competência constitucional.
+>
+> - B) É vedada a realização de qualquer transferência para o ente que deixe de arrecadar impostos de sua competência constitucional.
+>
+> - C) A não arrecadação dos impostos de competência constitucional do ente não repercute no recebimento das transferências voluntárias nem no das obrigatórias.
+>
+> - D) A arrecadação de todos os tributos de competência do ente é mera recomendação de responsabilidade na gestão fiscal.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** ▸ **parágrafo único** · LC 101/2000
+>
+> 📌 É vedada transferência ==voluntária== ao ente que não institui, prevê e arrecada os impostos de sua competência, e não ~~qualquer transferência~~.
+>
+> 🔑 transferências voluntárias · deixe de arrecadar impostos · competência constitucional
+>
+> 🪤 Estender a vedação a toda transferência, inclusive as obrigatórias, é erro frequente.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; a vedação alcança apenas transferências voluntárias.
+>
+> - Letra C: Errada; a não arrecadação repercute nas transferências voluntárias.
+>
+> - Letra D: Errada; a arrecadação é requisito de responsabilidade fiscal, e não mera recomendação.
+>
+> 💡 Sem arrecadar imposto próprio, sem voluntária.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Acerca da receita pública e de sua execução orçamentária e financeira, julgue o item a seguir. É vedada a realização de transferências voluntárias ao ente público que não realize a efetiva arrecadação dos impostos de sua competência. **Gabarito:** Certo. **Justificativa:** É vedada transferência voluntária ao ente que não realiza a efetiva arrecadação dos impostos de sua competência.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Acerca da receita pública e de sua execução orçamentária e financeira, julgue o item a seguir. É vedada a realização de transferências voluntárias ao ente público que não realize a efetiva arrecadação dos impostos de sua competência.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** ▸ **Parágrafo único** · Lei Complementar 101/2000
+>
+> 📌 É vedada transferência voluntária ao ente que não realiza a efetiva arrecadação dos ==impostos== de sua competência.
+>
+> 🔑 transferências voluntárias · efetiva arrecadação · impostos
+>
+> ⚠️ Há ressalva para transferências de saúde, educação e assistência social.
+>
 
 > **Pegadinha provável:** Estender a vedação a toda transferência, inclusive as obrigatórias, é erro frequente.
 
@@ -3521,9 +7470,37 @@ Parágrafo único. É vedada a realização de ==transferências voluntárias== 
 § 3º O Poder Executivo de cada ente colocará à disposição dos demais Poderes e do Ministério Público, no mínimo trinta dias antes do prazo final para encaminhamento de suas propostas orçamentárias, os estudos e as estimativas das receitas para o exercício subseqüente, inclusive da corrente líquida, e as respectivas memórias de cálculo.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Com base nos dispositivos da Lei de Responsabilidade Fiscal (Lei Complementar n.º 101/2000), julgue o item a seguir. O montante das receitas de operação de crédito previstas pelos entes da Federação não pode exceder o somatório das despesas de capital constantes do projeto de lei orçamentária. **Gabarito:** Certo. **Justificativa:** Receitas de operação de crédito não podem exceder as despesas de capital previstas no projeto de lei orçamentária (regra de ouro).
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Com base nos dispositivos da Lei de Responsabilidade Fiscal (Lei Complementar n.º 101/2000), julgue o item a seguir. O montante das receitas de operação de crédito previstas pelos entes da Federação não pode exceder o somatório das despesas de capital constantes do projeto de lei orçamentária.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 12** ▸ **§ 2º** · LC 101/2000
+>
+> 📌 Receitas de ==operação de crédito== não podem exceder as despesas de capital previstas no projeto de lei orçamentária (regra de ouro).
+>
+> 🔑 receitas de operação de crédito · despesas de capital · projeto de lei orçamentária
+>
+> ⚠️ A CF/88 repete a regra de ouro, com exceção para créditos suplementares ou especiais com finalidade precisa e aprovados por maioria absoluta.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Acerca da classificação de receita pública, do pagamento das despesas públicas e da Lei Complementar n.º 101/2000 (Lei de Responsabilidade Fiscal – LRF), julgue o item seguinte. Conforme a LRF, a reestimativa de receita pelo Poder Legislativo somente será admitida se comprovado erro ou omissão de ordem técnica ou legal. **Gabarito:** Certo. **Justificativa:** O Legislativo só pode reestimar a receita se comprovar erro ou omissão de ordem técnica ou legal na proposta.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Acerca da classificação de receita pública, do pagamento das despesas públicas e da Lei Complementar n.º 101/2000 (Lei de Responsabilidade Fiscal – LRF), julgue o item seguinte. Conforme a LRF, a reestimativa de receita pelo Poder Legislativo somente será admitida se comprovado erro ou omissão de ordem técnica ou legal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 12** ▸ **§ 1º** · LC 101/2000
+>
+> 📌 O Legislativo só pode ==reestimar== a receita se comprovar erro ou omissão de ordem técnica ou legal na proposta.
+>
+> 🔑 reestimativa de receita · Poder Legislativo · erro ou omissão
+>
 
 **Art. 11 · Lei 4.320**
 
@@ -3538,9 +7515,39 @@ Parágrafo único. É vedada a realização de ==transferências voluntárias== 
 § 4º - A classificação da receita obedecerá ao seguinte esquema: (Redação dada pelo Decreto Lei nº 1.939, de 1982)
 
 
-> **Como já foi cobrado (questão inédita):** Acerca de receita pública, julgue o item a seguir. O produto da alienação de bens é classificado como receita de capital. **Gabarito:** Certo. **Justificativa:** A alienação de bens gera receita de capital.
+> **Como já foi cobrado (questão inédita)**
+>
+> Acerca de receita pública, julgue o item a seguir. O produto da alienação de bens é classificado como receita de capital.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** ▸ **§ 2º** · Lei 4.320/1964
+>
+> 📌 A alienação de bens gera receita de ==capital==.
+>
+> 🔑 alienação de bens · receita de capital
+>
+> 💡 Venda de patrimônio é capital.
+>
 
-> **Como já foi cobrado (questão inédita):** Acerca de receita pública, julgue o item a seguir. O produto de operações de crédito é classificado como receita corrente. **Gabarito:** Errado. **Justificativa:** O produto de operações de crédito é receita de capital, e não receita corrente.
+> **Como já foi cobrado (questão inédita)**
+>
+> Acerca de receita pública, julgue o item a seguir. O produto de operações de crédito é classificado como receita corrente.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** ▸ **§ 2º** · Lei 4.320/1964
+>
+> 📌 O produto de operações de crédito é ==receita de capital==, e não ~~receita corrente~~.
+>
+> 🔑 operações de crédito · receita corrente · receita de capital
+>
+> 💡 Endividamento, alienação de bens e amortizações: capital.
+>
 
 **Art. 2 · LC 101**
 
@@ -3563,9 +7570,83 @@ c) na União, nos Estados e nos Municípios, a contribuição dos servidores par
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** De acordo com o disposto na Lei de Responsabilidade Fiscal, a receita corrente líquida - A) é exclusivamente composta pelas receitas provenientes de impostos e taxas. - B) exclui as transferências constitucionais e legais realizadas entre os entes federativos. - C) é calculada apenas com base nas receitas correntes e de capital. - D) é utilizada para o cálculo dos limites de despesas com pessoal dos entes federativos. - E) é um indicador irrelevante para o controle do endividamento dos entes federativos. **Gabarito:** D. **Justificativa:** A receita corrente líquida serve de base para os limites de despesas com pessoal dos entes, e não somente de impostos e taxas.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> De acordo com o disposto na Lei de Responsabilidade Fiscal, a receita corrente líquida
+>
+> - A) é exclusivamente composta pelas receitas provenientes de impostos e taxas.
+>
+> - B) exclui as transferências constitucionais e legais realizadas entre os entes federativos.
+>
+> - C) é calculada apenas com base nas receitas correntes e de capital.
+>
+> - D) é utilizada para o cálculo dos limites de despesas com pessoal dos entes federativos.
+>
+> - E) é um indicador irrelevante para o controle do endividamento dos entes federativos.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** ▸ **IV** · LC 101/2000
+>
+> 📌 A ==receita corrente líquida== serve de base para os limites de despesas com pessoal dos entes, e não ~~somente de impostos e taxas~~.
+>
+> 🔑 receita corrente líquida · limites de despesas com pessoal · transferências constitucionais · endividamento
+>
+> 🪤 A RCL também é referência para endividamento, e não só para pessoal.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a RCL reúne receitas correntes de várias espécies, com deduções, e não só impostos e taxas.
+>
+> - Letra B: Errada; inclui as transferências recebidas e deduz apenas as parcelas constitucionalmente entregues a outros entes.
+>
+> - Letra C: Errada; a RCL parte das receitas correntes, e as de capital não a compõem.
+>
+> - Letra E: Errada; a RCL é referência para limites de endividamento, e não é irrelevante.
+>
+> 💡 RCL = régua dos limites.
+>
 
-> **Como já foi cobrado — FMP / 2015:** Considere as assertivas abaixo: I – Contas iliquidáveis são aquelas que, por culpa do administrador público responsável, não se tem como chegar a uma conclusão sobre sua regularidade. II – As receitas tributárias transferidas pelos Estados aos Municípios, por ordem constitucional, não entram no computo da Receita Corrente Líquida do Estado. III – O espaço temporal dentro do qual o orçamento é executado chama-se exercício orçamentário. Quais das assertivas acima estão corretas? - A) Apenas a I e II. - B) Apenas a II e III. - C) Apenas a II. - D) Apenas a I, II e III. - E) Apenas a I. **Gabarito:** C. **Justificativa:** Apenas a II está correta: transferências constitucionais aos Municípios são deduzidas da receita corrente líquida estadual e não integram seu cômputo.
+> **Como já foi cobrado — FMP / 2015**
+>
+> Considere as assertivas abaixo: I – Contas iliquidáveis são aquelas que, por culpa do administrador público responsável, não se tem como chegar a uma conclusão sobre sua regularidade. II – As receitas tributárias transferidas pelos Estados aos Municípios, por ordem constitucional, não entram no computo da Receita Corrente Líquida do Estado. III – O espaço temporal dentro do qual o orçamento é executado chama-se exercício orçamentário. Quais das assertivas acima estão corretas?
+>
+> - A) Apenas a I e II.
+>
+> - B) Apenas a II e III.
+>
+> - C) Apenas a II.
+>
+> - D) Apenas a I, II e III.
+>
+> - E) Apenas a I.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** · LC 101/2000
+>
+> 📌 Apenas a II está correta: transferências constitucionais aos Municípios são ==deduzidas== da receita corrente líquida estadual e não ~~integram~~ seu cômputo.
+>
+> 🔑 Receita Corrente Líquida · contas iliquidáveis · exercício orçamentário · receitas tributárias transferidas
+>
+> ⚠️ Exercício financeiro é o termo correto, e coincide com o ano civil.
+>
+> 🪤 O espaço de execução do orçamento é exercício financeiro; contas iliquidáveis decorrem de caso fortuito ou força maior, sem culpa do gestor.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a I é falsa e a III é correta.
+>
+> - Letra B: Errada; a III está correta e a II também, mas a I não.
+>
+> - Letra D: Errada; a I é falsa.
+>
+> - Letra E: Errada; só a II e a III são verdadeiras.
+>
 
 > **Pegadinha provável:** A RCL também é referência para endividamento, e não só para pessoal.
 
@@ -3582,7 +7663,24 @@ III - assunção direta de compromisso, confissão de dívida ou operação asse
 IV - assunção de obrigação, sem autorização orçamentária, com fornecedores para pagamento a posteriori de bens e serviços. Subseção III — Das Operações de Crédito por Antecipação de Receita Orçamentária
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** O poder público não pode receber antecipadamente valores de empresa na qual detenha, direta ou indiretamente, a maioria do capital social com direito a voto, sob pena de se caracterizar operação de crédito vedada pela Lei de Responsabilidade Fiscal, excetuando-se dessa proibição apenas a distribuição de lucros e dividendos, na forma da legislação. **Gabarito:** Certo. **Justificativa:** Receber valores antecipados de empresa controlada equivale a operação de crédito vedada, salvo lucros e dividendos.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> O poder público não pode receber antecipadamente valores de empresa na qual detenha, direta ou indiretamente, a maioria do capital social com direito a voto, sob pena de se caracterizar operação de crédito vedada pela Lei de Responsabilidade Fiscal, excetuando-se dessa proibição apenas a distribuição de lucros e dividendos, na forma da legislação.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 37** ▸ **II** · LC 101/2000
+>
+> 📌 Receber valores antecipados de empresa controlada equivale a operação de crédito vedada, salvo lucros e dividendos.
+>
+> 🔑 receber antecipadamente · maioria do capital social · lucros e dividendos
+>
+> ⚠️ O item ficaria errado se dissesse que o adiantamento da estatal controlada é permitido.
+>
+> 💡 Antecipação da estatal: crédito vedado.
+>
 
 **Art. 9 · LC 101**
 
@@ -3597,7 +7695,44 @@ IV - assunção de obrigação, sem autorização orçamentária, com fornecedor
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — IADES / 2023:** Segundo o Decreto nº 32.598/2010, assinale a alternativa correspondente à competência do órgão central de administração financeira. - A) Promover a conciliação dos registros das contas dos agentes arrecadadores. - B) Promover os registros diários das transferências oriundas dos agentes arrecadadores. - C) Remeter ao órgão central de contabilidade os demonstrativos da receita arrecadada. - D) Manter atualizada a receita arrecadada nas rubricas orçamentárias próprias. - E) Efetuar o repasse do produto da arrecadação de tributos e demais receitas públicas do Distrito Federal. **Gabarito:** B. **Justificativa:** Ao órgão central de administração financeira cabe promover os registros diários das transferências dos agentes arrecadadores, e não tarefas contábeis.
+> **Como já foi cobrado — IADES / 2023**
+>
+> Segundo o Decreto nº 32.598/2010, assinale a alternativa correspondente à competência do órgão central de administração financeira.
+>
+> - A) Promover a conciliação dos registros das contas dos agentes arrecadadores.
+>
+> - B) Promover os registros diários das transferências oriundas dos agentes arrecadadores.
+>
+> - C) Remeter ao órgão central de contabilidade os demonstrativos da receita arrecadada.
+>
+> - D) Manter atualizada a receita arrecadada nas rubricas orçamentárias próprias.
+>
+> - E) Efetuar o repasse do produto da arrecadação de tributos e demais receitas públicas do Distrito Federal.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 9** · LC 101/2000
+>
+> 📌 Ao órgão central de administração financeira cabe ==promover os registros diários das transferências== dos agentes arrecadadores, e não ~~tarefas contábeis~~.
+>
+> 🔑 órgão central de administração financeira · registros diários · agentes arrecadadores
+>
+> 🪤 Conciliação, remessa de demonstrativos e atualização da receita são tarefas de contabilidade, não da administração financeira.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a conciliação das contas dos agentes arrecadadores cabe ao órgão central de contabilidade.
+>
+> - Letra C: Errada; remeter demonstrativos da receita é tarefa ligada à contabilidade.
+>
+> - Letra D: Errada; manter a receita atualizada nas rubricas é atribuição da contabilidade.
+>
+> - Letra E: Errada; o repasse do produto da arrecadação não é competência atribuída ao órgão de administração financeira nessa lista.
+>
+> 💡 Financeira registra transferências; contabilidade concilia e demonstra.
+>
 
 > **Pegadinha provável:** Conciliação, remessa de demonstrativos e atualização da receita são tarefas de contabilidade, não da administração financeira.
 
@@ -3612,17 +7747,24 @@ IV - assunção de obrigação, sem autorização orçamentária, com fornecedor
 § 3º Os balanços trimestrais do Banco Central do Brasil conterão notas explicativas sobre os custos da remuneração das disponibilidades do Tesouro Nacional e da manutenção das reservas cambiais e a rentabilidade de sua carteira de títulos, destacando os de emissão da União. Seção IV — Da Execução Orçamentária e do Cumprimento das Metas
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Acerca da receita pública e de sua execução orçamentária e financeira, julgue o item a seguir. O resultado do Banco Central do Brasil, apurado após a constituição ou reversão de reservas, constitui receita do Tesouro Nacional. **Gabarito:** Certo. **Justificativa:** O resultado do Banco Central, apurado após reservas, se positivo é receita do Tesouro Nacional; se negativo, obrigação do Tesouro.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Acerca da receita pública e de sua execução orçamentária e financeira, julgue o item a seguir. O resultado do Banco Central do Brasil, apurado após a constituição ou reversão de reservas, constitui receita do Tesouro Nacional.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 7º** · LC 101/2000
+>
+> 📌 O resultado do Banco Central, apurado após reservas, se positivo é ==receita do Tesouro Nacional==; se negativo, obrigação do Tesouro.
+>
+> 🔑 Banco Central do Brasil · reservas · receita do Tesouro Nacional
+>
+> 💡 Positivo entra, negativo o Tesouro cobre.
+>
 
 **Palavras-chave:** renúncia de receita · medidas de compensação · estimativa do impacto orçamentário-financeiro · medida de compensação · transferências voluntárias · receita corrente · receita de capital · receita corrente líquida
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (11), 2025 (7), 2026 (6), 2023 (6), 2014 (1) — total 31 |
-| FMP | 2015 (2) — total 2 |
-| IADES | 2023 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -3690,9 +7832,57 @@ A despesa obrigatória de caráter continuado é a despesa corrente derivada de 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Julgue o seguinte item, a respeito do ciclo orçamentário e das alterações orçamentárias no contexto da gestão de contratos e programas de capacitação. Um contrato de software de RH com vigência de quatro anos, ainda que seu empenho seja renovado anualmente, é considerado despesa obrigatória de caráter continuado, exigindo-se, para sua criação, a estimativa de impacto orçamentário-financeiro prevista na Lei de Responsabilidade Fiscal. **Gabarito:** Errado. **Justificativa:** Contrato com vigência de quatro anos e empenho anual é despesa obrigatória de caráter continuado; a despesa continuada decorre de lei, medida provisória ou ato normativo, e não de contrato.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Julgue o seguinte item, a respeito do ciclo orçamentário e das alterações orçamentárias no contexto da gestão de contratos e programas de capacitação. Um contrato de software de RH com vigência de quatro anos, ainda que seu empenho seja renovado anualmente, é considerado despesa obrigatória de caráter continuado, exigindo-se, para sua criação, a estimativa de impacto orçamentário-financeiro prevista na Lei de Responsabilidade Fiscal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 17** · LC 101/2000
+>
+> 📌 Contrato com vigência de quatro anos e empenho anual ~~é despesa obrigatória de caráter continuado~~; a ==despesa continuada== decorre de lei, medida provisória ou ato normativo, e não de contrato.
+>
+> 🔑 contrato de software · vigência de quatro anos · despesa obrigatória de caráter continuado
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** O chefe do Poder Executivo de certo município pretende instituir, por ato normativo, programa permanente de transferência mensal de renda, com execução prevista por prazo indeterminado e impacto financeiro relevante. O processo administrativo contém apenas a justificativa social da medida, sem estimativa do impacto orçamentário-financeiro, sem declaração do ordenador a respeito da adequação com a LOA e compatibilidade com o PPA e a LDO, sem demonstração da origem dos recursos e sem comprovação de que a despesa não afetará as metas fiscais. Considerando a situação hipotética precedente, assinale a opção correta com base na Lei de Responsabilidade Fiscal (LRF). - A) A compensação exigida para despesa obrigatória continuada pode decorrer de operação de crédito, alienação de bens, superávit financeiro ou inscrição de restos a pagar não processados. - B) A despesa poderá ser executada se houv **Gabarito:** C. **Justificativa:** Instituir programa permanente exige estimativa de impacto, declaração de adequação orçamentária e compensação com aumento permanente de receita ou redução permanente de despesa.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> O chefe do Poder Executivo de certo município pretende instituir, por ato normativo, programa permanente de transferência mensal de renda, com execução prevista por prazo indeterminado e impacto financeiro relevante. O processo administrativo contém apenas a justificativa social da medida, sem estimativa do impacto orçamentário-financeiro, sem declaração do ordenador a respeito da adequação com a LOA e compatibilidade com o PPA e a LDO, sem demonstração da origem dos recursos e sem comprovação de que a despesa não afetará as metas fiscais. Considerando a situação hipotética precedente, assinale a opção correta com base na Lei de Responsabilidade Fiscal (LRF).
+>
+> - A) A compensação exigida para despesa obrigatória continuada pode decorrer de operação de crédito, alienação de bens, superávit financeiro ou inscrição de restos a pagar não processados.
+>
+> - B) A despesa poderá ser executada se houver relevante finalidade social, pois programas redistributivos permanentes dispensam estimativa de impacto e declaração formal de adequação orçamentária.
+>
+> - C) A instituição do programa é irregular, pois o processo administrativo deveria conter a estimativa de impacto, a declaração de adequação e compatibilidade, e a origem dos recursos e compensação fiscal no caso de despesa continuada.
+>
+> - D) A despesa poderá ser empenhada e licitada antes da instrução fiscal exigida, desde que a estimativa de impacto e a compensação sejam apresentadas até o encerramento do exercício.
+>
+> - E) A despesa obrigatória de caráter continuado somente se configura quando criada por lei formal, não alcançando programas instituídos por medida provisória ou ato administrativo normativo.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 16** e **Art. 17** · LC 101/2000
+>
+> 📌 Instituir programa permanente exige ==estimativa de impacto==, declaração de adequação orçamentária e compensação com aumento permanente de receita ou redução permanente de despesa.
+>
+> 🔑 programa permanente · estimativa do impacto orçamentário-financeiro · declaração do ordenador · compensação
+>
+> 🪤 A relevância social do programa não dispensa as exigências fiscais.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a compensação exige aumento permanente de receita ou redução permanente de despesa.
+>
+> - Letra B: Errada; finalidade social não dispensa a estimativa de impacto nem a declaração de adequação.
+>
+> - Letra D: Errada; as exigências são prévias ao empenho e à licitação, não posteriores.
+>
+> - Letra E: Errada; a despesa continuada também decorre de medida provisória ou ato administrativo normativo.
+>
 
 > **Pegadinha provável:** A relevância social do programa não dispensa as exigências fiscais.
 
@@ -3707,9 +7897,81 @@ A despesa obrigatória de caráter continuado é a despesa corrente derivada de 
 § 3º Para a apuração da ==despesa total com pessoal==, será observada a remuneração bruta do servidor, sem qualquer dedução ou retenção, ressalvada a redução para atendimento ao disposto no art. 37, inciso XI, da Constituição Federal. (Incluído pela Lei Complementar nº 178, de 2021)
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Na verificação do atendimento dos limites estabelecidos em relação às despesas de pessoal das entidades do setor público, devem ser contempladas as - A) despesas decorrentes de decisões judiciais, cujo fato gerador tenha ocorrido em período anterior ao da apuração dos limites das despesas de pessoal. - B) despesas decorrentes de incentivos à demissão voluntária. - C) despesas decorrentes de indenizações por demissão de servidores. - D) despesas de terceirização de mão de obra que não tenha por objetivo a substituição de servidores. - E) despesas relativas aos encargos sociais recolhidos pelo ente público às entidades de previdência. **Gabarito:** E. **Justificativa:** Entram no limite de pessoal os encargos sociais recolhidos às entidades de previdência, e não PDV nem indenizações por demissão.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Na verificação do atendimento dos limites estabelecidos em relação às despesas de pessoal das entidades do setor público, devem ser contempladas as
+>
+> - A) despesas decorrentes de decisões judiciais, cujo fato gerador tenha ocorrido em período anterior ao da apuração dos limites das despesas de pessoal.
+>
+> - B) despesas decorrentes de incentivos à demissão voluntária.
+>
+> - C) despesas decorrentes de indenizações por demissão de servidores.
+>
+> - D) despesas de terceirização de mão de obra que não tenha por objetivo a substituição de servidores.
+>
+> - E) despesas relativas aos encargos sociais recolhidos pelo ente público às entidades de previdência.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 18** e **Art. 19** ▸ **§ 1º** · LC 101/2000
+>
+> 📌 Entram no limite de pessoal os ==encargos sociais== recolhidos às entidades de previdência, e não ~~PDV~~ nem indenizações por demissão.
+>
+> 🔑 limites estabelecidos · despesas de pessoal · encargos sociais · incentivos à demissão voluntária
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; despesa de decisão judicial de competência de período anterior é excluída do cômputo.
+>
+> - Letra B: Errada; incentivos à demissão voluntária são excluídos do cômputo do limite.
+>
+> - Letra C: Errada; indenizações por demissão de servidores são excluídas do cômputo.
+>
+> - Letra D: Errada; só a terceirização que substitui servidores entra no limite, e não a que não os substitui.
+>
+> 💡 Excluídos: PDV, indenização, decisão judicial anterior.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** À luz da jurisprudência firmada pelo STF acerca da composição da despesa com pessoal prevista na Lei de Responsabilidade Fiscal (LRF), assinale a opção correta. - A) A LRF não possui natureza de norma geral de direito financeiro. - B) É possível excluir os valores pagos a inativos e pensionistas do cálculo da despesa com pessoal, por decisão do ente federativo. - C) A definição de despesa com pessoal pode ser livremente modificada por lei estadual. - D) A exclusão de parcelas da despesa com pessoal feita em desacordo com a LRF viola a CF. - E) O imposto de renda retido na fonte não integra a despesa com pessoal, por não representar gasto efetivo. **Gabarito:** D. **Justificativa:** A exclusão de parcelas da despesa com pessoal em desacordo com a LRF viola a CF, pois a LRF é norma geral, e não livremente alterável por lei estadual.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> À luz da jurisprudência firmada pelo STF acerca da composição da despesa com pessoal prevista na Lei de Responsabilidade Fiscal (LRF), assinale a opção correta.
+>
+> - A) A LRF não possui natureza de norma geral de direito financeiro.
+>
+> - B) É possível excluir os valores pagos a inativos e pensionistas do cálculo da despesa com pessoal, por decisão do ente federativo.
+>
+> - C) A definição de despesa com pessoal pode ser livremente modificada por lei estadual.
+>
+> - D) A exclusão de parcelas da despesa com pessoal feita em desacordo com a LRF viola a CF.
+>
+> - E) O imposto de renda retido na fonte não integra a despesa com pessoal, por não representar gasto efetivo.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 18** · LC 101/2000
+>
+> 📌 A ==exclusão== de parcelas da despesa com pessoal em desacordo com a LRF viola a CF, pois a LRF é ==norma geral==, e não ~~livremente alterável por lei estadual~~.
+>
+> 🔑 jurisprudência · STF · despesa com pessoal · norma geral
+>
+> 🪤 Acreditar que o ente pode redefinir por lei própria o que compõe a despesa com pessoal.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a LRF é norma geral de direito financeiro, conforme o STF.
+>
+> - Letra B: Errada; inativos e pensionistas integram a despesa com pessoal e o ente não pode excluí-los por conta própria.
+>
+> - Letra C: Errada; o conceito é norma geral federal e lei estadual não pode alterá-lo livremente.
+>
+> - Letra E: Errada; o imposto de renda retido na fonte integra a despesa com pessoal, pois compõe a remuneração bruta.
+>
+> 💡 Conceito de despesa com pessoal é norma geral federal.
+>
 
 > **Pegadinha provável:** Acreditar que o ente pode redefinir por lei própria o que compõe a despesa com pessoal.
 
@@ -3744,9 +8006,63 @@ b) da compensação financeira de que trata o § 9º do art. 201 da Constituiç�
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Julgue o item a seguir, de acordo com a Lei de Responsabilidade Fiscal (LRF). Caso um estado apresente receita corrente líquida de R$ 70 milhões no exercício de 2026, o limite de despesa de pessoal para o mesmo exercício será de R$ 35 milhões. **Gabarito:** Errado. **Justificativa:** Limite de pessoal dos estados é 60% da RCL, o que dá R$ 42 milhões, e não R$ 35 milhões.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Julgue o item a seguir, de acordo com a Lei de Responsabilidade Fiscal (LRF). Caso um estado apresente receita corrente líquida de R$ 70 milhões no exercício de 2026, o limite de despesa de pessoal para o mesmo exercício será de R$ 35 milhões.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 19** ▸ **II** · LC 101/2000
+>
+> 📌 Limite de pessoal dos estados é ==60%== da RCL, o que dá R$ 42 milhões, e não ~~R$ 35 milhões~~.
+>
+> 🔑 receita corrente líquida · limite de despesa de pessoal · R$ 35 milhões · estado
+>
+> ⚠️ O limite total é repartido entre os Poderes.
+>
+> 💡 Estado: 60% da RCL.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** De acordo com a Lei Complementar n.º 101/2000, que estabelece normas de finanças públicas voltadas para a responsabilidade na gestão fiscal, a despesa total com pessoal da União, em cada período de apuração, deve obedecer ao limite percentual de - A) 60% da receita de operações de crédito. - B) 60% da receita do Tesouro Nacional. - C) 40% da receita financeira disponível. - D) 50% da receita corrente líquida. - E) 50% da receita tributária corrente. **Gabarito:** D. **Justificativa:** A despesa total com pessoal da União não pode exceder 50% da receita corrente líquida, e não 60% da receita de operações de crédito.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> De acordo com a Lei Complementar n.º 101/2000, que estabelece normas de finanças públicas voltadas para a responsabilidade na gestão fiscal, a despesa total com pessoal da União, em cada período de apuração, deve obedecer ao limite percentual de
+>
+> - A) 60% da receita de operações de crédito.
+>
+> - B) 60% da receita do Tesouro Nacional.
+>
+> - C) 40% da receita financeira disponível.
+>
+> - D) 50% da receita corrente líquida.
+>
+> - E) 50% da receita tributária corrente.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 19** ▸ **I** · LC 101/2000
+>
+> 📌 A despesa total com pessoal da União não pode exceder ==50%== da ==receita corrente líquida==, e não ~~60% da receita de operações de crédito~~.
+>
+> 🔑 despesa total com pessoal · União · receita corrente líquida · 50%
+>
+> 🪤 Misturar o limite da União (50%) com o de estados e municípios (60%).
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a base é a receita corrente líquida, não receita de operações de crédito, e o limite da União é outro.
+>
+> - Letra B: Errada; o parâmetro não é receita do Tesouro Nacional, e sim a receita corrente líquida.
+>
+> - Letra C: Errada; não existe base de receita financeira disponível nem limite de 40% para a União.
+>
+> - Letra E: Errada; a base não é receita tributária corrente, mas a receita corrente líquida.
+>
+> 💡 União 50%, estados e municípios 60% da RCL.
+>
 
 > **Pegadinha provável:** Misturar o limite da União (50%) com o de estados e municípios (60%).
 
@@ -3767,9 +8083,37 @@ IV - provimento de cargo público, admissão ou contratação de pessoal a qualq
 V - contratação de hora extra, salvo no caso do disposto no inciso II do § 6º do art. 57 da Constituição e as situações previstas na lei de diretrizes orçamentárias.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Acerca das despesas com pessoal na administração pública e das despesas de exercícios anteriores, julgue o item a seguir. A criação de cargo, emprego ou função pelo Poder Executivo será vedada se a respectiva despesa total com pessoal exceder 90% do limite estabelecido na lei. **Gabarito:** Errado. **Justificativa:** A vedação de criar cargo surge ao exceder o limite prudencial, que é 95% do limite, e não 90%.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Acerca das despesas com pessoal na administração pública e das despesas de exercícios anteriores, julgue o item a seguir. A criação de cargo, emprego ou função pelo Poder Executivo será vedada se a respectiva despesa total com pessoal exceder 90% do limite estabelecido na lei.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 22** ▸ **Parágrafo único** · LC 101/2000
+>
+> 📌 A vedação de criar cargo surge ao exceder o limite ==prudencial==, que é 95% do limite, e não ~~90%~~.
+>
+> 🔑 criação de cargo · 90% do limite · despesa total com pessoal · Poder Executivo
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** No que se refere à definição e ao controle de limites aplicáveis às despesas com pessoal dos entes da Federação e a despesas de exercícios anteriores, julgue o item seguinte. A vedação de criação de cargo, emprego ou função é uma restrição que deverá ser aplicada apenas quando a despesa total com pessoal superar o limite máximo do percentual da receita corrente líquida permitido pela legislação. **Gabarito:** Errado. **Justificativa:** A vedação de criar cargo vale já ao ultrapassar o limite prudencial (95%), e não apenas o limite máximo.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> No que se refere à definição e ao controle de limites aplicáveis às despesas com pessoal dos entes da Federação e a despesas de exercícios anteriores, julgue o item seguinte. A vedação de criação de cargo, emprego ou função é uma restrição que deverá ser aplicada apenas quando a despesa total com pessoal superar o limite máximo do percentual da receita corrente líquida permitido pela legislação.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 22** · LC 101/2000
+>
+> 📌 A vedação de criar cargo vale já ao ultrapassar o limite ==prudencial== (95%), e não ~~apenas o limite máximo~~.
+>
+> 🔑 vedação de criação de cargo · limite máximo · despesa total com pessoal · receita corrente líquida
+>
+> 💡 Passou de 95%: vedações já valem.
+>
 
 **Art. 16 · LC 101**
 
@@ -3796,9 +8140,57 @@ I - empenho e licitação de serviços, fornecimento de bens ou execução de ob
 II - desapropriação de imóveis urbanos a que se refere o § 3ºdo art. 182 da Constituição. Subseção I — Da ==Despesa Obrigatória de Caráter Continuado==
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Assinale a opção correta em relação ao disposto na Lei Complementar n.º 101/2000 sobre geração da despesa. - A) Criação, expansão ou aperfeiçoamento que acarrete aumento de despesa, quando acompanhado de declaração do ordenador de despesa de que o aumento tem adequação orçamentária e financeira com a lei orçamentária anual e compatibilidade com o plano plurianual e com a lei de diretrizes orçamentárias, afasta a necessidade da estimativa do impacto orçamentário-financeiro no exercício em que deva entrar em vigor e nos dois subsequentes. - B) Criação, expansão ou aperfeiçoamento que acarrete aumento de despesa deve ser acompanhado de estimativa de impacto orçamentário-financeiro no exercício em que deva entrar em vigor e no próximo subsequente, apenas, bem como de declaração do ordenador de despesa de que o aumento tem adequação orçamentária e financeira com a lei orçamentária anual e com **Gabarito:** E. **Justificativa:** Aumento de despesa exige estimativa de impacto no exercício de vigência e nos dois subsequentes, mais declaração do ordenador, e não só o próximo nem dispensa da estimativa.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Assinale a opção correta em relação ao disposto na Lei Complementar n.º 101/2000 sobre geração da despesa.
+>
+> - A) Criação, expansão ou aperfeiçoamento que acarrete aumento de despesa, quando acompanhado de declaração do ordenador de despesa de que o aumento tem adequação orçamentária e financeira com a lei orçamentária anual e compatibilidade com o plano plurianual e com a lei de diretrizes orçamentárias, afasta a necessidade da estimativa do impacto orçamentário-financeiro no exercício em que deva entrar em vigor e nos dois subsequentes.
+>
+> - B) Criação, expansão ou aperfeiçoamento que acarrete aumento de despesa deve ser acompanhado de estimativa de impacto orçamentário-financeiro no exercício em que deva entrar em vigor e no próximo subsequente, apenas, bem como de declaração do ordenador de despesa de que o aumento tem adequação orçamentária e financeira com a lei orçamentária anual e compatibilidade com o plano plurianual e com a lei de diretrizes orçamentárias.
+>
+> - C) A criação ou expansão de ação governamental que acarrete aumento de despesa será considerada não autorizada, irregular e lesiva ao patrimônio público quando não acompanhada da estimativa do impacto orçamentário-financeiro no exercício que deva entrar em vigor e nos dois subsequentes, sendo possível o aperfeiçoamento da ação.
+>
+> - D) O aperfeiçoamento da ação que acarrete aumento da despesa não é considerado lesivo ao patrimônio quando não acompanhado da estimativa de impacto orçamentário-financeiro no exercício em que deva entrar em vigor e nos dois subsequentes nem de declaração do ordenador de despesa de que o aumento tem adequação orçamentária e financeira com a lei orçamentária anual e compatibilidade com o plano plurianual e com a lei de diretrizes orçamentárias.
+>
+> - E) Criação, expansão ou aperfeiçoamento que acarrete aumento de despesa deve ser acompanhado de estimativa de impacto orçamentário-financeiro no exercício em que deva entrar em vigor e nos dois subsequentes, bem como de declaração do ordenador de despesa de que o aumento tem adequação orçamentária e financeira com a lei orçamentária anual e compatibilidade com o plano plurianual e com a lei de diretrizes orçamentárias.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 16** ▸ **I e II** · LC 101/2000
+>
+> 📌 Aumento de despesa exige estimativa de impacto no exercício de vigência e nos ==dois subsequentes==, mais declaração do ordenador, e não ~~só o próximo~~ nem dispensa da estimativa.
+>
+> 🔑 estimativa de impacto orçamentário-financeiro · declaração do ordenador de despesa · dois subsequentes · aperfeiçoamento
+>
+> 🪤 A declaração do ordenador não substitui a estimativa de impacto, pois as duas exigências são cumulativas.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a declaração do ordenador não afasta a estimativa de impacto, pois as duas exigências são cumulativas.
+>
+> - Letra B: Errada; a estimativa abrange o exercício de vigência e os dois subsequentes, não apenas o próximo.
+>
+> - Letra C: Errada; o aperfeiçoamento também é abrangido, pois a regra alcança criação, expansão e aperfeiçoamento.
+>
+> - Letra D: Errada; sem estimativa e declaração, o ato é considerado não autorizado, irregular e lesivo ao patrimônio público.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Com base na Lei de Responsabilidade Fiscal, julgue o item a seguir. A geração de despesa deve ser precedida de declaração do ordenador da despesa de que o aumento apresenta conformidade orçamentária e financeira com a lei orçamentária anual, bem como compatibilidade com o plano plurianual e a lei de diretrizes orçamentárias. **Gabarito:** Certo. **Justificativa:** A geração de despesa exige declaração do ordenador de adequação à LOA e compatibilidade com PPA e LDO.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Com base na Lei de Responsabilidade Fiscal, julgue o item a seguir. A geração de despesa deve ser precedida de declaração do ordenador da despesa de que o aumento apresenta conformidade orçamentária e financeira com a lei orçamentária anual, bem como compatibilidade com o plano plurianual e a lei de diretrizes orçamentárias.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 16** ▸ **II** · LC 101/2000
+>
+> 📌 A geração de despesa exige ==declaração do ordenador== de adequação à LOA e compatibilidade com PPA e LDO.
+>
+> 🔑 declaração do ordenador da despesa · lei orçamentária anual · plano plurianual · lei de diretrizes orçamentárias
+>
 
 > **Pegadinha provável:** A declaração do ordenador não substitui a estimativa de impacto, pois as duas exigências são cumulativas.
 
@@ -3825,9 +8217,79 @@ III - contratar operações de crédito, ressalvadas as destinadas ao pagamento 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Em um cenário de descumprimento dos limites de despesa com pessoal, uma estratégia eficaz para garantir a responsabilização dos gestores e a correção da situação é a - A) a publicação de um relatório detalhado, com a identificação dos responsáveis pelo descumprimento dos limites, as justificativas apresentadas e as medidas corretivas a serem adotadas, com o objetivo de garantir a transparência e o controle social. - B) abertura de processo administrativo para apuração das responsabilidades, com aplicação de sanções disciplinares aos gestores que deram causa ao excesso, como a suspensão do exercício de funções públicas. - C) a adoção de medidas de contenção de despesas, como a suspensão de novas contratações, a redução de gastos com viagens e diárias e a renegociação de contratos com fornecedores, além da abertura de processo administrativo para apuração das responsabilidades. - D) implem **Gabarito:** C. **Justificativa:** Contenção de despesas somada à apuração de responsabilidades é a estratégia eficaz, e não apenas relatório, sanção isolada, PDV ou alta de alíquota.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Em um cenário de descumprimento dos limites de despesa com pessoal, uma estratégia eficaz para garantir a responsabilização dos gestores e a correção da situação é a
+>
+> - A) a publicação de um relatório detalhado, com a identificação dos responsáveis pelo descumprimento dos limites, as justificativas apresentadas e as medidas corretivas a serem adotadas, com o objetivo de garantir a transparência e o controle social.
+>
+> - B) abertura de processo administrativo para apuração das responsabilidades, com aplicação de sanções disciplinares aos gestores que deram causa ao excesso, como a suspensão do exercício de funções públicas.
+>
+> - C) a adoção de medidas de contenção de despesas, como a suspensão de novas contratações, a redução de gastos com viagens e diárias e a renegociação de contratos com fornecedores, além da abertura de processo administrativo para apuração das responsabilidades.
+>
+> - D) implementação de um programa de demissão voluntária, com o objetivo de reduzir o número de servidores públicos e de diminuir as despesas com pessoal.
+>
+> - E) aprovação de uma lei que autorize o aumento da alíquota de contribuição previdenciária dos servidores públicos, com vistas a aumentar a arrecadação e a reduzir o déficit do sistema previdenciário.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 23** · LC 101/2000
+>
+> 📌 Contenção de despesas somada à apuração de ==responsabilidades== é a estratégia eficaz, e não ~~apenas relatório~~, sanção isolada, PDV ou alta de alíquota.
+>
+> 🔑 limites de despesa com pessoal · medidas de contenção de despesas · processo administrativo · responsabilização dos gestores
+>
+> 🪤 Alternativas isoladas parecem boas, mas só a C combina correção e responsabilização.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; relatório assegura transparência, mas sozinho não contém nem corrige o excesso de despesa.
+>
+> - Letra B: Errada; sanção disciplinar isolada não reduz a despesa, e a suspensão de funções não é a medida central.
+>
+> - Letra D: Errada; PDV é uma medida possível, mas isolada não garante responsabilização dos gestores.
+>
+> - Letra E: Errada; aumentar alíquota previdenciária não trata o excesso de despesa nem responsabiliza gestores.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Um estado que não possui tribunal de contas dos municípios apurou, nos últimos 12 meses, receita corrente líquida (RCL) de R$ 18 trilhões. No mesmo período, a despesa total com pessoal do Poder Legislativo, incluída a do tribunal de contas estadual, foi de R$ 590 bilhões, o que corresponde a cerca de 3,28% da RCL apurada. Nessa situação hipotética, conforme o disposto na Lei de Responsabilidade Fiscal (Lei n.º 101/2000), há excesso na despesa do Poder Legislativo, - A) devendo o ente eliminar pelo menos 1/3 do excesso no primeiro quadrimestre, sem necessidade de eliminar o total do percentual excedente. - B) devendo o ente eliminar o percentual excedente em até dois quadrimestres, sendo pelo menos 1/3 no primeiro quadrimestre. - C) devendo tal excesso ser eliminado em um quadrimestre. - D) devendo tal excesso ser eliminado até o final do exercício corrente. - E) não havendo, porém, neces **Gabarito:** B. **Justificativa:** Legislativo estadual com TCE tem limite de 3% da RCL; 3,28% é excesso a eliminar em dois quadrimestres, ao menos 1/3 no primeiro, e não em um quadrimestre.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Um estado que não possui tribunal de contas dos municípios apurou, nos últimos 12 meses, receita corrente líquida (RCL) de R$ 18 trilhões. No mesmo período, a despesa total com pessoal do Poder Legislativo, incluída a do tribunal de contas estadual, foi de R$ 590 bilhões, o que corresponde a cerca de 3,28% da RCL apurada. Nessa situação hipotética, conforme o disposto na Lei de Responsabilidade Fiscal (Lei n.º 101/2000), há excesso na despesa do Poder Legislativo,
+>
+> - A) devendo o ente eliminar pelo menos 1/3 do excesso no primeiro quadrimestre, sem necessidade de eliminar o total do percentual excedente.
+>
+> - B) devendo o ente eliminar o percentual excedente em até dois quadrimestres, sendo pelo menos 1/3 no primeiro quadrimestre.
+>
+> - C) devendo tal excesso ser eliminado em um quadrimestre.
+>
+> - D) devendo tal excesso ser eliminado até o final do exercício corrente.
+>
+> - E) não havendo, porém, necessidade de eliminar o percentual excedente.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 23** · LC 101/2000
+>
+> 📌 Legislativo estadual com TCE tem limite de 3% da RCL; 3,28% é excesso a eliminar em ==dois quadrimestres==, ao menos 1/3 no primeiro, e não ~~em um quadrimestre~~.
+>
+> 🔑 Poder Legislativo · receita corrente líquida · excesso · quadrimestre
+>
+> 🪤 Esquecer que o prazo é de dois quadrimestres, não de um.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o excesso deve ser eliminado integralmente, não apenas 1/3.
+>
+> - Letra C: Errada; o prazo é de dois quadrimestres, não de um só.
+>
+> - Letra D: Errada; o prazo não é o fim do exercício, mas os dois quadrimestres seguintes.
+>
+> - Letra E: Errada; 3,28% supera o limite de 3%, então há obrigação de eliminar o excesso.
+>
 
 > **Pegadinha provável:** Alternativas isoladas parecem boas, mas só a C combina correção e responsabilização.
 
@@ -3846,9 +8308,61 @@ II - se houver autorização específica na lei de diretrizes orçamentárias, r
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Para se adequar ao limite legal da despesa com pessoal, os entes da Federação podem adotar diversas providências para reduzir as despesas com servidores ativos, inativos e pensionistas. Tais providências, conforme o ordenamento jurídico pertinente, incluem a I exoneração de servidores não estáveis; II redução temporária da remuneração dos servidores, acompanhada da adequação da jornada de trabalho; III redução, em pelo menos 20%, das despesas com cargos comissionados e funções de confiança; IV decretação da perda do cargo pelo servidor estável, desde que observados os requisitos legais e constitucionais; V redução ou a suspensão temporária das aposentadorias dos servidores públicos. Estão certos apenas os itens - A) I, II e V. - B) I, III e IV. - C) I, IV e V. - D) II, III e IV. - E) II, III e V. **Gabarito:** B. **Justificativa:** São válidos exonerar não estáveis, cortar 20% de cargos em comissão e perder cargo de estável; reduzir remuneração e suspender aposentadorias não cabem.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Para se adequar ao limite legal da despesa com pessoal, os entes da Federação podem adotar diversas providências para reduzir as despesas com servidores ativos, inativos e pensionistas. Tais providências, conforme o ordenamento jurídico pertinente, incluem a I exoneração de servidores não estáveis; II redução temporária da remuneração dos servidores, acompanhada da adequação da jornada de trabalho; III redução, em pelo menos 20%, das despesas com cargos comissionados e funções de confiança; IV decretação da perda do cargo pelo servidor estável, desde que observados os requisitos legais e constitucionais; V redução ou a suspensão temporária das aposentadorias dos servidores públicos. Estão certos apenas os itens
+>
+> - A) I, II e V.
+>
+> - B) I, III e IV.
+>
+> - C) I, IV e V.
+>
+> - D) II, III e IV.
+>
+> - E) II, III e V.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 169** ▸ **§ 3º** e **§ 4º** · CF/88
+>
+> 📌 São válidos ==exonerar== não estáveis, cortar 20% de cargos em comissão e perder cargo de estável; ~~reduzir remuneração~~ e suspender aposentadorias não cabem.
+>
+> 🔑 servidores não estáveis · cargos comissionados · servidor estável · aposentadorias
+>
+> ⚠️ A redução temporária de jornada com salário foi afastada pelo STF.
+>
+> 🪤 Incluir redução de remuneração e mexer em aposentadorias.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; inclui o item II, afastado pelo STF, e o item V, que é inadmissível.
+>
+> - Letra C: Errada; inclui o item V, pois aposentadorias não podem ser reduzidas nem suspensas.
+>
+> - Letra D: Errada; inclui o item II, pois a redução de remuneração com jornada não é válida.
+>
+> - Letra E: Errada; inclui os itens II e V, ambos incorretos, e deixa de fora os itens I e IV, corretos.
+>
+> 💡 Primeiro comissionados, depois não estáveis, por fim estáveis.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2013:** Acerca de finanças públicas, julgue o item subsecutivo. O servidor estável que perder o cargo em razão do cumprimento dos limites de despesa com pessoal da União fará jus à indenização correspondente a um mês de remuneração por ano de serviço. **Gabarito:** Certo. **Justificativa:** Servidor estável que perde o cargo por limite de despesa tem indenização de um mês de remuneração por ano de serviço.
+> **Como já foi cobrado — CEBRASPE / 2013**
+>
+> Acerca de finanças públicas, julgue o item subsecutivo. O servidor estável que perder o cargo em razão do cumprimento dos limites de despesa com pessoal da União fará jus à indenização correspondente a um mês de remuneração por ano de serviço.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 169** ▸ **§ 5º** · CF/88
+>
+> 📌 Servidor estável que perde o cargo por limite de despesa tem ==indenização== de um mês de remuneração por ano de serviço.
+>
+> 🔑 servidor estável · limites de despesa · indenização · ano de serviço
+>
 
 > **Pegadinha provável:** Incluir redução de remuneração e mexer em aposentadorias.
 
@@ -3859,24 +8373,63 @@ II - se houver autorização específica na lei de diretrizes orçamentárias, r
 Parágrafo único. Na determinação da ==disponibilidade de caixa== serão considerados os encargos e despesas compromissadas a pagar até o final do exercício.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Julgue o item que se seguem, com base no disposto na legislação aplicada ao setor público sobre o tratamento contábil dos restos a pagar. Na apuração da disponibilidade de caixa, a Lei de Responsabilidade Fiscal exige que sejam considerados os encargos e despesas compromissadas a pagar até o final do exercício. **Gabarito:** Certo. **Justificativa:** Na apuração da disponibilidade de caixa consideram-se os encargos e despesas compromissadas a pagar até o fim do exercício.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Julgue o item que se seguem, com base no disposto na legislação aplicada ao setor público sobre o tratamento contábil dos restos a pagar. Na apuração da disponibilidade de caixa, a Lei de Responsabilidade Fiscal exige que sejam considerados os encargos e despesas compromissadas a pagar até o final do exercício.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 42** ▸ **Parágrafo único** · LC 101/2000
+>
+> 📌 Na apuração da ==disponibilidade de caixa== consideram-se os encargos e despesas ==compromissadas== a pagar até o fim do exercício.
+>
+> 🔑 disponibilidade de caixa · encargos · despesas compromissadas · exercício
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Suponha que, no último quadrimestre de mandato, o prefeito de determinado município celebre contrato de obra pública com pagamento em parcelas que só serão totalmente quitadas no exercício financeiro seguinte. Nessa situação hipotética, de acordo com o disposto na Lei Complementar n.º 101/2000 (Lei de Responsabilidade Fiscal), esse contrato é - A) vedado, dada a exigência legal de cumprimento integral de obrigação de despesa durante o mandato. - B) permitido se houver disponibilidade de caixa suficiente. - C) permitido, pois só é prevista vedação a despesa com pessoal. - D) permitido, pois só há previsão de vedação a despesa de capital. - E) vedado, pois configura crime. **Gabarito:** B. **Justificativa:** Nos dois últimos quadrimestres do mandato, a obrigação com parcelas no exercício seguinte é permitida se houver suficiente disponibilidade de caixa, e não vedada de forma absoluta.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Suponha que, no último quadrimestre de mandato, o prefeito de determinado município celebre contrato de obra pública com pagamento em parcelas que só serão totalmente quitadas no exercício financeiro seguinte. Nessa situação hipotética, de acordo com o disposto na Lei Complementar n.º 101/2000 (Lei de Responsabilidade Fiscal), esse contrato é
+>
+> - A) vedado, dada a exigência legal de cumprimento integral de obrigação de despesa durante o mandato.
+>
+> - B) permitido se houver disponibilidade de caixa suficiente.
+>
+> - C) permitido, pois só é prevista vedação a despesa com pessoal.
+>
+> - D) permitido, pois só há previsão de vedação a despesa de capital.
+>
+> - E) vedado, pois configura crime.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 42** · LC 101/2000
+>
+> 📌 Nos dois últimos quadrimestres do mandato, a obrigação com parcelas no exercício seguinte é ==permitida== se houver suficiente ==disponibilidade de caixa==, e não ~~vedada~~ de forma absoluta.
+>
+> 🔑 último quadrimestre de mandato · parcelas · exercício financeiro seguinte · disponibilidade de caixa
+>
+> 🪤 Confundir a vedação com proibição total de despesa que ultrapasse o mandato; a lei admite parcelas futuras com caixa garantido.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a lei não exige quitação integral no mandato quando há parcelas futuras com caixa suficiente.
+>
+> - Letra C: Errada; a vedação alcança obrigações de despesa em geral, não apenas despesa com pessoal.
+>
+> - Letra D: Errada; a regra não se limita a despesa de capital, vale para qualquer obrigação de despesa.
+>
+> - Letra E: Errada; com disponibilidade de caixa suficiente não há vedação nem ilícito na obrigação assumida.
+>
+> 💡 Mandato acabando: ou paga tudo nele, ou deixa caixa.
+>
 
 > **Pegadinha provável:** Confundir a vedação com proibição total de despesa que ultrapasse o mandato; a lei admite parcelas futuras com caixa garantido.
 
 **Palavras-chave:** despesa total com pessoal · receita corrente líquida · limite prudencial · despesa com pessoal · despesa obrigatória de caráter continuado · aumento permanente de receita · despesa corrente · disponibilidade de caixa
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (30), 2025 (25), 2026 (25), 2023 (17), 2013 (1) — total 98 |
-| Gran Cursos Online | 2026 (2) — total 2 |
-| FCC | 2013 (1), 2012 (1) — total 2 |
-| FGV | 2025 (1) — total 1 |
-| VUNESP | 2013 (1) — total 1 |
-| Com. Exam. | 2012 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -3954,9 +8507,81 @@ d) previsão orçamentária de ==contrapartida==.
 § 3º Para fins da aplicação das sanções de ==suspensão== de ==transferências voluntárias== constantes desta Lei Complementar, excetuam-se aquelas relativas a ações de educação, ==saúde== e assistência social.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Assinale a opção correta acerca das transferências voluntárias. - A) O ente transferidor deve possuir dotação orçamentária própria para a realização do repasse. - B) O beneficiário deve demonstrar que aplica os percentuais máximos de recursos exigidos pela Constituição Federal de 1988 nas áreas da saúde e da educação. - C) Os recursos recebidos por transferência voluntária podem ser utilizados para objetivos e finalidades diversos dos pactuados, desde que haja aprovação do Poder Legislativo do ente beneficiário. - D) A transferência deve respeitar as vedações e limitações previstas na Constituição Federal de 1988, exceto aquelas relacionadas à realização de operações de crédito entre entes federativos. - E) O ente beneficiário deve comprovar que está inadimplente em relação aos tributos, empréstimos e financiamentos devidos ao ente que realizará a transferência, bem como demonstrar que p **Gabarito:** A. **Justificativa:** O ente que transfere precisa de dotação específica própria, e não apenas autorização do Legislativo para desviar finalidade.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Assinale a opção correta acerca das transferências voluntárias.
+>
+> - A) O ente transferidor deve possuir dotação orçamentária própria para a realização do repasse.
+>
+> - B) O beneficiário deve demonstrar que aplica os percentuais máximos de recursos exigidos pela Constituição Federal de 1988 nas áreas da saúde e da educação.
+>
+> - C) Os recursos recebidos por transferência voluntária podem ser utilizados para objetivos e finalidades diversos dos pactuados, desde que haja aprovação do Poder Legislativo do ente beneficiário.
+>
+> - D) A transferência deve respeitar as vedações e limitações previstas na Constituição Federal de 1988, exceto aquelas relacionadas à realização de operações de crédito entre entes federativos.
+>
+> - E) O ente beneficiário deve comprovar que está inadimplente em relação aos tributos, empréstimos e financiamentos devidos ao ente que realizará a transferência, bem como demonstrar que prestou contas adequadamente de eventuais recursos anteriormente recebidos.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 25** ▸ **I** · LC 101/2000
+>
+> 📌 O ente que transfere precisa de ==dotação específica== própria, e não ~~apenas autorização do Legislativo~~ para desviar finalidade.
+>
+> 🔑 dotação orçamentária própria · transferências voluntárias · ente transferidor
+>
+> 🪤 A alternativa E inverte a exigência: o beneficiário deve estar em dia, não inadimplente.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; exige-se comprovar o cumprimento dos limites mínimos, e não máximos.
+>
+> - Letra C: Errada; o desvio de finalidade é vedado, mesmo com aprovação legislativa.
+>
+> - Letra D: Errada; as vedações constitucionais, inclusive sobre operações de crédito, também se aplicam.
+>
+> - Letra E: Errada; o beneficiário deve estar em dia, e não inadimplente.
+>
+> 💡 Quem transfere tem dotação.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Acerca das transferências financeiras voluntárias entre entes públicos, assinale a opção correta. - A) Ao receber transferência voluntária da União, o município de Bota Vista não pode utilizar os recursos transferidos em finalidade diversa da pactuada, exceto em ações de educação, saúde, previdência e assistência social. - B) O ordenamento jurídico brasileiro permite que o estado de Roraima transfira voluntariamente recursos e conceda empréstimos ao município de Boa Vista para pagamento de despesas com pessoal ativo, inativo e pensionista. - C) Para que a União transfira voluntariamente valores para o município de Boa Vista, é necessária a existência de dotação específica em lei orçamentária federal. - D) Não promovida a redução da despesa total com pessoal, quando em excesso, o ente público fica impedido de receber transferências voluntárias, salvo se o excesso ocorrer no primeiro quadr **Gabarito:** C. **Justificativa:** A transferência voluntária exige dotação específica na lei orçamentária do ente que transfere, e não dispensa de previsão orçamentária.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Acerca das transferências financeiras voluntárias entre entes públicos, assinale a opção correta.
+>
+> - A) Ao receber transferência voluntária da União, o município de Bota Vista não pode utilizar os recursos transferidos em finalidade diversa da pactuada, exceto em ações de educação, saúde, previdência e assistência social.
+>
+> - B) O ordenamento jurídico brasileiro permite que o estado de Roraima transfira voluntariamente recursos e conceda empréstimos ao município de Boa Vista para pagamento de despesas com pessoal ativo, inativo e pensionista.
+>
+> - C) Para que a União transfira voluntariamente valores para o município de Boa Vista, é necessária a existência de dotação específica em lei orçamentária federal.
+>
+> - D) Não promovida a redução da despesa total com pessoal, quando em excesso, o ente público fica impedido de receber transferências voluntárias, salvo se o excesso ocorrer no primeiro quadrimestre do último ano de mandato do chefe do Poder Executivo local.
+>
+> - E) Para receber transferência voluntária da União, o município de Boa Vista deve apresentar certidão negativa de débitos federais ou certidão positiva com efeitos de negativa e deve estar em dia com empréstimos e financiamentos recebidos do governo federal, não sendo necessária a prestação de contas de recursos anteriormente recebidos do mesmo ente.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 25** ▸ **I** · LC 101/2000
+>
+> 📌 A transferência voluntária exige ==dotação específica== na lei orçamentária do ente que transfere, e não ~~dispensa de previsão orçamentária~~.
+>
+> 🔑 transferência voluntária · dotação específica · lei orçamentária federal
+>
+> 🪤 Parece que os recursos podem ser desviados da finalidade, mas isso é vedado, e as exceções citadas na alternativa A não existem.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a vedação de desvio de finalidade não tem essas exceções.
+>
+> - Letra B: Errada; a transferência não pode custear pessoal ativo, inativo e pensionista.
+>
+> - Letra D: Errada; a vedação de recebimento por excesso de pessoal não tem essa exceção de quadrimestre.
+>
+> - Letra E: Errada; a prestação de contas de recursos anteriores também é exigida.
+>
 
 > **Pegadinha provável:** A alternativa E inverte a exigência: o beneficiário deve estar em dia, não inadimplente.
 
@@ -3967,9 +8592,39 @@ d) previsão orçamentária de ==contrapartida==.
 Parágrafo único. É vedada a realização de ==transferências voluntárias== para o ente que não observe o disposto no caput, no que se refere aos impostos.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** O rateio da receita proveniente da arrecadação de impostos entre os entes federados representa um mecanismo fundamental para amenizar as desigualdades regionais. Assinale a opção correta em relação às transferências voluntárias entre entes da Federação, sob as regras da LRF. É vedada a realização de transferências voluntárias para o ente que deixe de arrecadar impostos de sua competência constitucional. **Gabarito:** Certo. **Justificativa:** A efetiva arrecadação dos impostos da competência do ente é requisito de responsabilidade fiscal; sem ela, transferência voluntária é vedada.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> O rateio da receita proveniente da arrecadação de impostos entre os entes federados representa um mecanismo fundamental para amenizar as desigualdades regionais. Assinale a opção correta em relação às transferências voluntárias entre entes da Federação, sob as regras da LRF. É vedada a realização de transferências voluntárias para o ente que deixe de arrecadar impostos de sua competência constitucional.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** ▸ **parágrafo único** · LC 101/2000
+>
+> 📌 A ==efetiva arrecadação== dos impostos da competência do ente é requisito de responsabilidade fiscal; sem ela, ==transferência voluntária== é vedada.
+>
+> 🔑 transferências voluntárias · impostos · competência constitucional · arrecadar
+>
+> 🪤 O item ficaria errado se a vedação alcançasse também os repasses constitucionais.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Em relação à gestão orçamentária no setor público, à publicação de dados orçamentários e à receita pública, julgue o item a seguir, com base na LRF e na Lei n.º 4.320/1964. Consoante o estabelecido na LRF, as transferências voluntárias devem ser contabilizadas quando há compromisso formal de transferência, não na ocasião do efetivo recebimento, tendo a LRF criado uma exceção ao critério de arrecadação estabelecido na Lei n.º 4.320/1964, permitindo que transferências voluntárias sejam contabilizadas antes do efetivo recebimento. **Gabarito:** Errado. **Justificativa:** A LRF não criou exceção ao critério de arrecadação da Lei 4.320; receita contabilizada no compromisso formal não é a regra.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Em relação à gestão orçamentária no setor público, à publicação de dados orçamentários e à receita pública, julgue o item a seguir, com base na LRF e na Lei n.º 4.320/1964. Consoante o estabelecido na LRF, as transferências voluntárias devem ser contabilizadas quando há compromisso formal de transferência, não na ocasião do efetivo recebimento, tendo a LRF criado uma exceção ao critério de arrecadação estabelecido na Lei n.º 4.320/1964, permitindo que transferências voluntárias sejam contabilizadas antes do efetivo recebimento.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** · LC 101/2000
+>
+> 📌 A LRF ==não criou exceção== ao critério de arrecadação da Lei 4.320; receita ~~contabilizada no compromisso formal~~ não é a regra.
+>
+> 🔑 transferências voluntárias · compromisso formal · critério de arrecadação · Lei n.º 4.320/1964
+>
+> 💡 Receita só conta quando arrecada.
+>
 
 > **Pegadinha provável:** O item ficaria errado se a vedação alcançasse também os repasses constitucionais.
 
@@ -3996,23 +8651,48 @@ c) despesas, por função e subfunção.
 § 2º O descumprimento do prazo previsto neste artigo sujeita o ente às sanções previstas no § 2º do art. 51.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** A não publicação do Relatório Resumido da Execução Orçamentária (RREO) nos prazos previstos em lei sujeita o ente federativo à sanção de impedimento para o recebimento de transferências voluntárias e contratação de operações de crédito, excetuadas as destinadas ao refinanciamento do principal da dívida mobiliária. **Gabarito:** Errado. **Justificativa:** Não publicar o RREO no prazo impede o ente de receber transferências voluntárias e de contratar operações de crédito.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> A não publicação do Relatório Resumido da Execução Orçamentária (RREO) nos prazos previstos em lei sujeita o ente federativo à sanção de impedimento para o recebimento de transferências voluntárias e contratação de operações de crédito, excetuadas as destinadas ao refinanciamento do principal da dívida mobiliária.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 52** ▸ **§ 2º** · LC 101/2000
+>
+> 📌 Não publicar o RREO no prazo impede o ente de receber transferências voluntárias e de contratar operações de crédito.
+>
+> 🔑 RREO · sanção · transferências voluntárias · operações de crédito
+>
+> ⚠️ Conferir o gabarito. A ressalva legal vigente alcança as operações destinadas ao pagamento da dívida mobiliária, e não só ao refinanciamento do principal.
+>
+> ⚠️ O item ficaria errado se dissesse que a sanção alcança também as transferências constitucionais.
+>
 
 **Art. 71 · Lei 4.320**
 
 **Art. 71.** Constitui fundo especial o produto de receitas especificadas que, por lei, se vinculam à realização de determinados objetivos ou serviços, facultada a adoção de normas peculiares de aplicação.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Julgue o seguinte item, acerca das normas de planejamento, orçamento, finanças, patrimônio e contabilidade do Distrito Federal. Para movimentar os recursos oriundos de convênios celebrados, as unidades gestoras deverão solicitar ao órgão central de administração financeira a abertura de conta-corrente específica. **Gabarito:** Certo. **Justificativa:** Para movimentar recursos de convênios, a unidade gestora solicita ao órgão central de administração financeira a conta-corrente específica.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Julgue o seguinte item, acerca das normas de planejamento, orçamento, finanças, patrimônio e contabilidade do Distrito Federal. Para movimentar os recursos oriundos de convênios celebrados, as unidades gestoras deverão solicitar ao órgão central de administração financeira a abertura de conta-corrente específica.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 71** · Lei 4.320/1964
+>
+> 📌 Para movimentar recursos de convênios, a unidade gestora solicita ao órgão central de administração financeira a ==conta-corrente específica==.
+>
+> 🔑 recursos oriundos de convênios · conta-corrente específica · unidades gestoras · administração financeira
+>
+> 💡 Convênio tem conta própria.
+>
 
 **Palavras-chave:** transferência voluntária · transferências voluntárias · contrapartida · sistema único de saúde · convênio · suspensão · saúde · recursos correntes ou de capital
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (9), 2025 (7), 2024 (5), 2023 (4) — total 25 |
-| AprovaLegis | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -4071,9 +8751,57 @@ A destinação de recursos para, direta ou indiretamente, cobrir necessidades de
 § 2º Compreende-se incluída a concessão de empréstimos, financiamentos e refinanciamentos, inclusive as respectivas prorrogações e a composição de dívidas, a concessão de subvenções e a participação em constituição ou aumento de capital.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Suponha que o governo pretenda aportar recursos financeiros próprios para ajudar uma empresa com fins lucrativos. Nessa hipótese, - A) é condição indispensável para tanto a existência de lei específica que autorize a concessão da ajuda para aquela empresa. - B) o governo não poderá fazê-lo dada a existência de proibição legal absoluta para tanto. - C) é condição indispensável para tanto que a ajuda seja instrumentalizada como empréstimo à empresa. - D) é condição necessária e suficiente para tanto que seja inserida, na lei orçamentária, dotação específica para a citada ajuda. - E) a ajuda será classificada como subvenção social se seu propósito for a manutenção de empregos **Gabarito:** A. **Justificativa:** Ajuda a empresa com fins lucrativos exige lei específica, e não proibição absoluta nem apenas dotação.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Suponha que o governo pretenda aportar recursos financeiros próprios para ajudar uma empresa com fins lucrativos. Nessa hipótese,
+>
+> - A) é condição indispensável para tanto a existência de lei específica que autorize a concessão da ajuda para aquela empresa.
+>
+> - B) o governo não poderá fazê-lo dada a existência de proibição legal absoluta para tanto.
+>
+> - C) é condição indispensável para tanto que a ajuda seja instrumentalizada como empréstimo à empresa.
+>
+> - D) é condição necessária e suficiente para tanto que seja inserida, na lei orçamentária, dotação específica para a citada ajuda.
+>
+> - E) a ajuda será classificada como subvenção social se seu propósito for a manutenção de empregos
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 26** · LC 101/2000
+>
+> 📌 Ajuda a empresa com fins lucrativos exige ==lei específica==, e não ~~proibição absoluta~~ nem apenas dotação.
+>
+> 🔑 lei específica · empresa com fins lucrativos · ajuda · dotação específica
+>
+> 🪤 Dotação na lei orçamentária sozinha não basta, pois a lei específica é indispensável.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; não há proibição absoluta, pois lei específica autoriza.
+>
+> - Letra C: Errada; a ajuda não precisa ser empréstimo, podendo ser subvenção.
+>
+> - Letra D: Errada; a dotação sozinha não basta, pois exige lei específica.
+>
+> - Letra E: Errada; subvenção social é para entidades sem fins lucrativos, e empresa lucrativa recebe subvenção econômica.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Com base na Lei de Responsabilidade Fiscal (LRF), julgue o item a seguir. A concessão de subvenções, empréstimos, financiamentos e refinanciamentos, inclusive as respectivas prorrogações, deverá ser autorizada por lei específica, atender às condições estabelecidas na lei de diretrizes orçamentárias e estar prevista no orçamento ou em seus créditos adicionais. **Gabarito:** Certo. **Justificativa:** Subvenções e empréstimos exigem lei específica, observância da LDO e previsão no orçamento ou em créditos adicionais.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Com base na Lei de Responsabilidade Fiscal (LRF), julgue o item a seguir. A concessão de subvenções, empréstimos, financiamentos e refinanciamentos, inclusive as respectivas prorrogações, deverá ser autorizada por lei específica, atender às condições estabelecidas na lei de diretrizes orçamentárias e estar prevista no orçamento ou em seus créditos adicionais.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 26** · LC 101/2000
+>
+> 📌 Subvenções e empréstimos exigem ==lei específica==, observância da LDO e previsão no orçamento ou em créditos adicionais.
+>
+> 🔑 lei específica · subvenções · lei de diretrizes orçamentárias · créditos adicionais
+>
 
 > **Pegadinha provável:** Dotação na lei orçamentária sozinha não basta, pois a lei específica é indispensável.
 
@@ -4086,7 +8814,46 @@ A destinação de recursos para, direta ou indiretamente, cobrir necessidades de
 § 2º O descumprimento dos prazos previstos neste artigo impedirá, até que a situação seja regularizada, que o Poder ou órgão referido no art. 20 receba transferências voluntárias e contrate operações de crédito, exceto as destinadas ao pagamento da dívida mobiliária. (Redação dada pela Lei Complementar nº 178, de 2021) (Vigência) Seção III — Do Relatório Resumido da Execução Orçamentária
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** À luz das disposições finais e transitórias constantes no Capítulo X da Lei de Responsabilidade Fiscal (LRF), assinale a opção correta. a) A constatação de infrações às normas da LRF somente pode ser apurada de ofício pelos tribunais de contas, vedada a provocação ou representação por parte de cidadãos ou associações, sob pena de violação ao sigilo administrativo. b) O descumprimento dos prazos de envio das contas anuais para fins de consolidação das contas públicas nacionais sujeita o ente inadimplente à suspensão das transferências voluntárias de recursos da União, exceto as destinadas a ações de educação, saúde e assistência social. c) Eventuais conflitos interpretativos ou omissões nas normas gerais de contabilidade e de consolidação nacional das contas públicas devem ser dirimidos privativamente por resolução do Senado Federal. d) As sanções de suspensão de transferências voluntária **Gabarito:** B. **Justificativa:** Descumprir o prazo de envio das contas para a consolidação impede receber transferências voluntárias e contratar crédito, com ressalva da dívida mobiliária; das voluntárias, a lei exclui ainda educação, saúde e assistência social.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> À luz das disposições finais e transitórias constantes no Capítulo X da Lei de Responsabilidade Fiscal (LRF), assinale a opção correta. a) A constatação de infrações às normas da LRF somente pode ser apurada de ofício pelos tribunais de contas, vedada a provocação ou representação por parte de cidadãos ou associações, sob pena de violação ao sigilo administrativo. b) O descumprimento dos prazos de envio das contas anuais para fins de consolidação das contas públicas nacionais sujeita o ente inadimplente à suspensão das transferências voluntárias de recursos da União, exceto as destinadas a ações de educação, saúde e assistência social. c) Eventuais conflitos interpretativos ou omissões nas normas gerais de contabilidade e de consolidação nacional das contas públicas devem ser dirimidos privativamente por resolução do Senado Federal. d) As sanções de suspensão de transferências voluntárias aplicam-se imediatamente a qualquer tipo de transferência orçamentária decorrente de determinação constitucional ou de repartição de receitas tributárias. e) O descumprimento das regras de gestão fiscal responsável estabelecidas na LRF enseja unicamente sanções institucionais de caráter político-administrativo para o ente público, sem reflexos de responsabilização pessoal civil ou criminal para o agente ordenador.
+>
+> - A) A constatação de infrações às normas da LRF somente pode ser apurada de ofício pelos tribunais de contas, vedada a provocação ou representação por parte de cidadãos ou associações, sob pena de violação ao sigilo administrativo.
+>
+> - B) O descumprimento dos prazos de envio das contas anuais para fins de consolidação das contas públicas nacionais sujeita o ente inadimplente à suspensão das transferências voluntárias de recursos da União, exceto as destinadas a ações de educação, saúde e assistência social.
+>
+> - C) Eventuais conflitos interpretativos ou omissões nas normas gerais de contabilidade e de consolidação nacional das contas públicas devem ser dirimidos privativamente por resolução do Senado Federal.
+>
+> - D) As sanções de suspensão de transferências voluntárias aplicam-se imediatamente a qualquer tipo de transferência orçamentária decorrente de determinação constitucional ou de repartição de receitas tributárias.
+>
+> - E) O descumprimento das regras de gestão fiscal responsável estabelecidas na LRF enseja unicamente sanções institucionais de caráter político-administrativo para o ente público, sem reflexos de responsabilização pessoal civil ou criminal para o agente ordenador.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 51** ▸ **§ 2º** · LC 101/2000
+>
+> 📌 ==Descumprir o prazo== de envio das contas para a consolidação ==impede== receber transferências voluntárias e contratar crédito, com ressalva da dívida mobiliária; das voluntárias, a lei exclui ainda educação, saúde e assistência social.
+>
+> 🔑 prazos de envio · consolidação das contas públicas · transferências voluntárias · educação, saúde e assistência social
+>
+> ⚠️ A regra do prazo ressalva só o pagamento da dívida mobiliária; a exceção de educação, saúde e assistência social vem da regra geral sobre as sanções de transferências voluntárias; o prazo e a sanção atuais vêm da LC 178/2021.
+>
+> 🪤 A banca pode ignorar a ressalva de educação, saúde e assistência social.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; qualquer cidadão, partido, associação ou sindicato pode denunciar o descumprimento da LRF ao tribunal de contas e ao Ministério Público.
+>
+> - Letra C: Errada; as normas gerais de consolidação cabem ao órgão central de contabilidade da União, e não ao Senado.
+>
+> - Letra D: Errada; a suspensão não atinge transferências decorrentes de determinação constitucional ou legal, que por definição não são voluntárias.
+>
+> - Letra E: Errada; as infrações à LRF também são punidas nas esferas penal e de improbidade, com responsabilização pessoal do agente.
+>
+> 💡 Contas fora do prazo: sem transferência voluntária.
+>
 
 > **Pegadinha provável:** A banca pode ignorar a ressalva de educação, saúde e assistência social.
 
@@ -4111,7 +8878,36 @@ II - a Estados entende-se considerado o Distrito Federal;
 III - a Tribunais de Contas estão incluídos: Tribunal de Contas da União, Tribunal de Contas do Estado e, quando houver, Tribunal de Contas dos Municípios e Tribunal de Contas do Município.
 
 
-> **Como já foi cobrado — IDECAN / 2017:** Analise as afirmativas, marque V para as verdadeiras e F para as falsas. ( ) De acordo com a Lei de Responsabilidade Fiscal, é vedado ao poder público efetuar repasses de recursos ao setor privado. ( ) A execução de despesa orçamentária não prevista originalmente no Orçamento se dá pela abertura de crédito adicional suplementar. ( ) O Orçamento pode prever já na sua elaboração que haverá déficit fiscal no exercício seguinte. ( ) O não cumprimento das disposições da Lei Orçamentária implica o gestor em infração político-administrativa. A sequência está correta em - A) F, F, V, F. - B) F, V, F, V. - C) V, V, V, V. - D) V, F, F, F. **Gabarito:** A. **Justificativa:** O orçamento pode prever déficit; repasses ao setor privado não são vedados, e despesa nova exige crédito especial, e não suplementar.
+> **Como já foi cobrado — IDECAN / 2017**
+>
+> Analise as afirmativas, marque V para as verdadeiras e F para as falsas. ( ) De acordo com a Lei de Responsabilidade Fiscal, é vedado ao poder público efetuar repasses de recursos ao setor privado. ( ) A execução de despesa orçamentária não prevista originalmente no Orçamento se dá pela abertura de crédito adicional suplementar. ( ) O Orçamento pode prever já na sua elaboração que haverá déficit fiscal no exercício seguinte. ( ) O não cumprimento das disposições da Lei Orçamentária implica o gestor em infração político-administrativa. A sequência está correta em
+>
+> - A) F, F, V, F.
+>
+> - B) F, V, F, V.
+>
+> - C) V, V, V, V.
+>
+> - D) V, F, F, F.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · LC 101/2000
+>
+> 📌 O orçamento pode prever ==déficit==; repasses ao setor privado não são vedados, e despesa nova exige crédito ~~especial~~, e não suplementar.
+>
+> 🔑 déficit fiscal · setor privado · crédito adicional suplementar · Lei de Responsabilidade Fiscal
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; a despesa não prevista exige crédito especial, e a segunda afirmativa é falsa.
+>
+> - Letra C: Errada; nem todas são verdadeiras, pois a LRF não veda repasses ao setor privado.
+>
+> - Letra D: Errada; a primeira afirmativa é falsa e a terceira é verdadeira.
+>
 
 **Art. 14 · LC 101**
 
@@ -4130,7 +8926,22 @@ II - estar acompanhada de medidas de compensação, no período mencionado no ca
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Julgue o seguinte item, acerca das normas de planejamento, orçamento, finanças, patrimônio e contabilidade do Distrito Federal. A proposta de concessão de incentivos de natureza creditícia originária de órgãos da administração distrital deve ser instruída por meio de processo administrativo. **Gabarito:** Certo. **Justificativa:** A proposta de incentivo de natureza creditícia deve ser instruída por processo administrativo.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Julgue o seguinte item, acerca das normas de planejamento, orçamento, finanças, patrimônio e contabilidade do Distrito Federal. A proposta de concessão de incentivos de natureza creditícia originária de órgãos da administração distrital deve ser instruída por meio de processo administrativo.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 14** · LC 101/2000
+>
+> 📌 A proposta de incentivo de natureza ==creditícia== deve ser instruída por ==processo administrativo==.
+>
+> 🔑 incentivos de natureza creditícia · processo administrativo · administração distrital
+>
+> 💡 Incentivo exige processo instruído.
+>
 
 **Art. 35 · LC 101**
 
@@ -4145,17 +8956,22 @@ II - refinanciar dívidas não contraídas junto à própria instituição conce
 § 2º O disposto no caput não impede Estados e Municípios de comprar títulos da dívida da União como aplicação de suas disponibilidades.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Com relação à disciplina jurídica da responsabilidade fiscal de acordo com a Lei de Responsabilidade Fiscal (LRF) e a jurisprudência dos tribunais superiores, julgue o item que se segue. Admite-se a concessão de crédito por ente da Federação a pessoa física, ou jurídica que não esteja sob seu controle direto ou indireto, podendo ser estipulado que os encargos financeiros e as comissões sejam inferiores ao custo de captação. **Gabarito:** Errado. **Justificativa:** A LRF veda concessão de crédito a pessoa física ou jurídica fora do controle do ente, e vedam-se encargos e comissões inferiores ao custo de captação; não se admite a hipótese descrita.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Com relação à disciplina jurídica da responsabilidade fiscal de acordo com a Lei de Responsabilidade Fiscal (LRF) e a jurisprudência dos tribunais superiores, julgue o item que se segue. Admite-se a concessão de crédito por ente da Federação a pessoa física, ou jurídica que não esteja sob seu controle direto ou indireto, podendo ser estipulado que os encargos financeiros e as comissões sejam inferiores ao custo de captação.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 35** · LC 101/2000
+>
+> 📌 A LRF veda concessão de crédito a ==pessoa física== ou jurídica fora do controle do ente, e vedam-se encargos e comissões ~~inferiores~~ ao custo de captação; ==não se admite== a hipótese descrita.
+>
+> 🔑 concessão de crédito · pessoa física · custo de captação · encargos financeiros
+>
 
 **Palavras-chave:** lei específica · lei de diretrizes orçamentárias · déficits de pessoas jurídicas · pessoas físicas · entidades privadas · previsão no orçamento · prazos de envio · consolidação das contas públicas
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (2), 2023 (2), 2025 (1) — total 5 |
-| Gran Cursos Online | 2026 (2) — total 2 |
-| IDECAN | 2017 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -4234,9 +9050,61 @@ V - refinanciamento da ==dívida mobiliária==: emissão de títulos para pagame
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** A dívida pública consolidada compreende o montante total das obrigações financeiras assumidas pelo ente federativo em decorrência de leis, contratos, convênios ou tratados, destinadas a amortização em prazo superior a doze meses, com exclusão das operações de crédito de prazo inferior a doze meses que tenham constado na lei orçamentária anual - LOA. **Gabarito:** Errado. **Justificativa:** A dívida consolidada inclui as operações de prazo inferior a 12 meses cuja receita tenha constado do orçamento; o item as exclui.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> A dívida pública consolidada compreende o montante total das obrigações financeiras assumidas pelo ente federativo em decorrência de leis, contratos, convênios ou tratados, destinadas a amortização em prazo superior a doze meses, com exclusão das operações de crédito de prazo inferior a doze meses que tenham constado na lei orçamentária anual - LOA.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 29** ▸ **§ 3º** · LC 101/2000
+>
+> 📌 A dívida consolidada inclui as operações de prazo inferior a 12 meses cuja receita tenha constado do orçamento; o item as exclui.
+>
+> 🔑 dívida pública consolidada · prazo superior a doze meses · operações de curto prazo · receita no orçamento
+>
+> ⚠️ O conceito está no art. 29, I.
+>
+> 💡 Curto prazo no orçamento entra na consolidada.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** No que concerne à dívida pública, julgue os itens que se seguem, de acordo com a LRF. I A dívida pública consolidada contempla as operações de crédito de prazo inferior a doze meses cujas receitas tenham constado do orçamento. II O ente federado que extrapolar o limite da dívida pública consolidada, enquanto perdurar esse excesso, não poderá realizar operação de crédito interna ou externa, inclusive para pagamento da dívida mobiliária. III Os precatórios judiciais não pagos durante a execução do orçamento em que houverem sido incluídos integram a dívida consolidada. Assinale a opção correta. - A) Apenas o item II está certo. - B) Apenas o item III está certo. - C) Apenas os itens I e II estão certos. - D) Apenas os itens I e III estão certos. - E) Todos os itens estão certos. **Gabarito:** D. **Justificativa:** Integram a dívida consolidada as operações de prazo inferior a doze meses com receita orçada e os precatórios não pagos no exercício, e não sem exceção nas vedações.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> No que concerne à dívida pública, julgue os itens que se seguem, de acordo com a LRF. I A dívida pública consolidada contempla as operações de crédito de prazo inferior a doze meses cujas receitas tenham constado do orçamento. II O ente federado que extrapolar o limite da dívida pública consolidada, enquanto perdurar esse excesso, não poderá realizar operação de crédito interna ou externa, inclusive para pagamento da dívida mobiliária. III Os precatórios judiciais não pagos durante a execução do orçamento em que houverem sido incluídos integram a dívida consolidada. Assinale a opção correta.
+>
+> - A) Apenas o item II está certo.
+>
+> - B) Apenas o item III está certo.
+>
+> - C) Apenas os itens I e II estão certos.
+>
+> - D) Apenas os itens I e III estão certos.
+>
+> - E) Todos os itens estão certos.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 29** ▸ **§ 3º** e **Art. 30** ▸ **§ 7º** · LC 101/2000
+>
+> 📌 Integram a dívida consolidada as operações de ==prazo inferior a doze meses== com receita orçada e os precatórios não pagos no exercício, e não ~~sem exceção~~ nas vedações.
+>
+> 🔑 dívida pública consolidada · operação de crédito · precatórios · dívida mobiliária
+>
+> 🪤 O item II erra porque o refinanciamento da dívida mobiliária é ressalvado da vedação.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; os itens I e III também estão certos, e o item II erra ao omitir a ressalva da dívida mobiliária.
+>
+> - Letra B: Errada; o item I também está certo.
+>
+> - Letra C: Errada; o item II está errado e o item III está certo.
+>
+> - Letra E: Errada; o item II está errado, pois o refinanciamento da dívida mobiliária é ressalvado.
+>
 
 > **Pegadinha provável:** O item II erra porque o refinanciamento da dívida mobiliária é ressalvado da vedação.
 
@@ -4269,9 +9137,59 @@ IV - aprovar previamente, por voto secreto, após argüição em sessão secreta
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Compete constitucionalmente ao Senado Federal fixar, por proposta do Presidente da República, os limites globais para o montante da dívida consolidada da União, dos Estados, do Distrito Federal e dos Municípios. **Gabarito:** Certo. **Justificativa:** O Senado Federal fixa, por proposta do Presidente da República, os limites globais da dívida consolidada de todos os entes.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Compete constitucionalmente ao Senado Federal fixar, por proposta do Presidente da República, os limites globais para o montante da dívida consolidada da União, dos Estados, do Distrito Federal e dos Municípios.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 52** ▸ **VI** · CF
+>
+> 📌 O ==Senado Federal== fixa, por proposta do Presidente da República, os ==limites globais== da dívida consolidada de todos os entes.
+>
+> 🔑 Senado Federal · limites globais · dívida consolidada · Presidente da República
+>
 
-> **Como já foi cobrado — CEBRASPE / 2024:** No que se refere às operações de crédito, julgue os itens subsecutivos, considerando o disposto na Constituição Federal de 1988 e na LRF, bem como o entendimento jurisprudencial do STF. I O estado federado que pretenda contratar operação de crédito externo deverá formalizar o correspondente pedido perante o Ministério da Fazenda, devendo o pleito estar acompanhado, obrigatoriamente, de autorização específica do Senado Federal. II Contraria a regra de ouro prevista no texto constitucional a contratação de operações de crédito para o custeio de despesas correntes. III Em caso de calamidade financeira, se determinado estado descumprir o limite da dívida consolidada ao final de um quadrimestre, o prazo previsto na LRF para que tal ente federado elimine o excesso da dívida poderá ser suspenso. Assinale a opção correta. - A) Apenas o item I está certo. - B) Apenas o item II está certo. - C) Ap **Gabarito:** A. **Justificativa:** Crédito externo de estado exige pedido ao Ministério da Fazenda com autorização do Senado; regra de ouro veda exceder despesas de capital, e não toda despesa corrente.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> No que se refere às operações de crédito, julgue os itens subsecutivos, considerando o disposto na Constituição Federal de 1988 e na LRF, bem como o entendimento jurisprudencial do STF. I O estado federado que pretenda contratar operação de crédito externo deverá formalizar o correspondente pedido perante o Ministério da Fazenda, devendo o pleito estar acompanhado, obrigatoriamente, de autorização específica do Senado Federal. II Contraria a regra de ouro prevista no texto constitucional a contratação de operações de crédito para o custeio de despesas correntes. III Em caso de calamidade financeira, se determinado estado descumprir o limite da dívida consolidada ao final de um quadrimestre, o prazo previsto na LRF para que tal ente federado elimine o excesso da dívida poderá ser suspenso. Assinale a opção correta.
+>
+> - A) Apenas o item I está certo.
+>
+> - B) Apenas o item II está certo.
+>
+> - C) Apenas os itens I e III estão certos.
+>
+> - D) Apenas os itens II e III estão certos.
+>
+> - E) Todos os itens estão certos.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 52** · CF/88
+>
+> 📌 Crédito externo de estado exige pedido ao ==Ministério da Fazenda== com autorização do Senado; regra de ouro veda exceder despesas de capital, e não ~~toda despesa corrente~~.
+>
+> 🔑 operação de crédito externo · Senado Federal · regra de ouro · calamidade financeira
+>
+> ⚠️ A suspensão de prazos da LRF depende de calamidade pública reconhecida pelo Legislativo, e não de 'calamidade financeira'.
+>
+> 🪤 O item II simplifica a regra de ouro e o item III cita calamidade inexistente na lei.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; a regra de ouro veda operações que excedam as despesas de capital, e não toda despesa corrente, e o item I é certo.
+>
+> - Letra C: Errada; o item III cita calamidade financeira, mas a suspensão de prazos exige calamidade pública reconhecida.
+>
+> - Letra D: Errada; os itens II e III distorcem a regra de ouro e a suspensão de prazos.
+>
+> - Letra E: Errada; apenas o item I está certo.
+>
 
 > **Pegadinha provável:** O item II simplifica a regra de ouro e o item III cita calamidade inexistente na lei.
 
@@ -4298,9 +9216,39 @@ b) no último ano de mandato do Presidente, Governador ou Prefeito Municipal.
 § 3º O Banco Central do Brasil manterá sistema de acompanhamento e controle do saldo do crédito aberto e, no caso de inobservância dos limites, aplicará as sanções cabíveis à instituição credora. Subseção IV — Das Operações com o Banco Central do Brasil
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** As operações de crédito por antecipação de receita orçamentária (ARO) podem ser contratadas no último ano de mandato do governador ou do prefeito, desde que a liquidação integral dos valores contratados ocorra até o dia 31 de dezembro do mesmo exercício financeiro. **Gabarito:** Errado. **Justificativa:** Proibida a ARO no último ano de mandato do Presidente, Governador ou Prefeito, mesmo se liquidada até 31/12.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> As operações de crédito por antecipação de receita orçamentária (ARO) podem ser contratadas no último ano de mandato do governador ou do prefeito, desde que a liquidação integral dos valores contratados ocorra até o dia 31 de dezembro do mesmo exercício financeiro.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 38** ▸ **IV** ▸ **"b"** · LC 101/2000
+>
+> 📌 Proibida a ARO no último ano de mandato do Presidente, Governador ou Prefeito, mesmo se liquidada até 31/12.
+>
+> 🔑 ARO · último ano de mandato · vedação · liquidação até 10 de dezembro
+>
+> 💡 Último ano: ARO proibida.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** A contratação de ARO destina-se a atender a insuficiências de caixa ao longo do exercício financeiro, podendo ser realizada a partir do primeiro dia do ano civil e exigindo liquidação com juros e encargos incidentes até o dia trinta e um de dezembro do mesmo exercício. **Gabarito:** Errado. **Justificativa:** A ARO só pode ser contratada a partir do décimo dia do exercício e deve ser liquidada até dez de dezembro.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> A contratação de ARO destina-se a atender a insuficiências de caixa ao longo do exercício financeiro, podendo ser realizada a partir do primeiro dia do ano civil e exigindo liquidação com juros e encargos incidentes até o dia trinta e um de dezembro do mesmo exercício.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 38** ▸ **I e II** · LC 101/2000
+>
+> 📌 A ARO só pode ser contratada a partir do ==décimo dia== do exercício e deve ser liquidada até ~~dez de dezembro~~.
+>
+> 🔑 ARO · primeiro dia do ano civil · trinta e um de dezembro · insuficiências de caixa
+>
+> 💡 ARO: de 10/1 a 10/12.
+>
 
 **Art. 30 · LC 101**
 
@@ -4327,9 +9275,59 @@ IV - metodologia de apuração dos resultados primário e nominal.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** A respeito de aspectos relativos ao direito financeiro e ao orçamento público, bem como à despesa e à receita públicas, julgue os itens que se seguem. Ao ser constituído precatório contra o DF, seu valor será considerado, de acordo com a LRF, dívida pública mobiliária. **Gabarito:** Errado. **Justificativa:** Precatório não pago durante a execução do orçamento integra a dívida consolidada, e não a mobiliária.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> A respeito de aspectos relativos ao direito financeiro e ao orçamento público, bem como à despesa e à receita públicas, julgue os itens que se seguem. Ao ser constituído precatório contra o DF, seu valor será considerado, de acordo com a LRF, dívida pública mobiliária.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 30** ▸ **§ 7º** · LC 101/2000
+>
+> 📌 Precatório não pago durante a execução do orçamento integra a dívida ==consolidada==, e não a ~~mobiliária~~.
+>
+> 🔑 precatório · dívida pública mobiliária · LRF · DF
+>
 
-> **Como já foi cobrado — CEBRASPE / 2024:** A respeito da dívida pública, julgue os itens seguintes à luz da LRF. I A dívida pública fundada é representada pelos títulos emitidos pela União, incluídos os do Banco Central do Brasil, pelos estados e pelos municípios. II Para fins de cômputo dos limites da dívida pública, os precatórios judiciais que não forem pagos durante a execução do orçamento em que houverem sido incluídos integrarão a dívida consolidada. III Ante a impossibilidade de financiamento recíproco da dívida pública entre entes federados, é vedado aos estados e municípios comprar títulos da dívida da União como aplicação de suas disponibilidades de caixa. Assinale a opção correta. - A) Apenas o item I está certo. - B) Apenas o item II está certo. - C) Apenas os itens I e III estão certos. - D) Apenas os itens II e III estão certos. - E) Todos os itens estão certos. **Gabarito:** B. **Justificativa:** Só vale que precatórios não pagos no orçamento de inclusão integram a dívida consolidada; títulos descrevem dívida mobiliária, e não fundada.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> A respeito da dívida pública, julgue os itens seguintes à luz da LRF. I A dívida pública fundada é representada pelos títulos emitidos pela União, incluídos os do Banco Central do Brasil, pelos estados e pelos municípios. II Para fins de cômputo dos limites da dívida pública, os precatórios judiciais que não forem pagos durante a execução do orçamento em que houverem sido incluídos integrarão a dívida consolidada. III Ante a impossibilidade de financiamento recíproco da dívida pública entre entes federados, é vedado aos estados e municípios comprar títulos da dívida da União como aplicação de suas disponibilidades de caixa. Assinale a opção correta.
+>
+> - A) Apenas o item I está certo.
+>
+> - B) Apenas o item II está certo.
+>
+> - C) Apenas os itens I e III estão certos.
+>
+> - D) Apenas os itens II e III estão certos.
+>
+> - E) Todos os itens estão certos.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 30** ▸ **§ 7º** · LC 101/2000
+>
+> 📌 Só vale que precatórios não pagos no orçamento de inclusão integram a ==dívida consolidada==; títulos descrevem dívida mobiliária, e não ~~fundada~~.
+>
+> 🔑 precatórios · dívida consolidada · dívida pública fundada · títulos da dívida
+>
+> 🪤 O item I troca dívida mobiliária por fundada, e o item III proíbe algo que a lei permite.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o item I descreve a dívida mobiliária, e não a fundada, e o item II também está certo.
+>
+> - Letra C: Errada; os itens I e III estão errados.
+>
+> - Letra D: Errada; o item III é falso, pois os entes podem aplicar disponibilidades em títulos da União.
+>
+> - Letra E: Errada; os itens I e III contêm erros.
+>
+> 💡 Precatório não pago vira dívida consolidada.
+>
 
 > **Pegadinha provável:** O item I troca dívida mobiliária por fundada, e o item III proíbe algo que a lei permite.
 
@@ -4346,9 +9344,61 @@ II - refinanciar dívidas não contraídas junto à própria instituição conce
 § 2º O disposto no caput não impede Estados e ==Municípios== de comprar títulos da dívida da União como aplicação de suas disponibilidades.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** A respeito do crédito público, assinale a opção correta, com base na LRF. - A) Os estados não podem comprar títulos da dívida da União como forma de aplicar suas disponibilidades. - B) A captação de recursos a título de antecipação de receita de tributo ou contribuição cujo fato gerador ainda não tenha ocorrido é uma das hipóteses legítimas em que se pode realizar operação de crédito. - C) No último ano do mandato do governador estadual, somente será possível contratar operação de crédito por antecipação de receita se houver autorização legislativa específica. - D) É vedada a realização de operação de crédito entre entes federados, ainda que viabilizada por intermédio de fundo. - E) Admite-se atualmente que o Banco Central emita títulos da dívida pública, que, por sua vez, poderão ser adquiridos por instituições financeiras estatais como forma de aplicação de recursos próprios. **Gabarito:** D. **Justificativa:** É vedada operação de crédito entre entes da Federação, ainda que por intermédio de fundo; estados podem comprar títulos da União, e não estão proibidos.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> A respeito do crédito público, assinale a opção correta, com base na LRF.
+>
+> - A) Os estados não podem comprar títulos da dívida da União como forma de aplicar suas disponibilidades.
+>
+> - B) A captação de recursos a título de antecipação de receita de tributo ou contribuição cujo fato gerador ainda não tenha ocorrido é uma das hipóteses legítimas em que se pode realizar operação de crédito.
+>
+> - C) No último ano do mandato do governador estadual, somente será possível contratar operação de crédito por antecipação de receita se houver autorização legislativa específica.
+>
+> - D) É vedada a realização de operação de crédito entre entes federados, ainda que viabilizada por intermédio de fundo.
+>
+> - E) Admite-se atualmente que o Banco Central emita títulos da dívida pública, que, por sua vez, poderão ser adquiridos por instituições financeiras estatais como forma de aplicação de recursos próprios.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 35** · LC 101/2000
+>
+> 📌 É vedada operação de crédito entre entes da Federação, ==ainda que por intermédio de fundo==; estados podem comprar títulos da União, e não ~~estão proibidos~~.
+>
+> 🔑 operação de crédito · entes federados · fundo · títulos da dívida
+>
+> 🪤 Comprar títulos da União para aplicar disponibilidades é permitido e não é operação de crédito vedada.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; estados podem comprar títulos da dívida da União para aplicar disponibilidades.
+>
+> - Letra B: Errada; antecipação de receita de tributo com fato gerador futuro é vedada e equiparada a operação de crédito irregular.
+>
+> - Letra C: Errada; no último ano de mandato a contratação de ARO é vedada, ainda que haja autorização legislativa.
+>
+> - Letra E: Errada; a emissão de títulos pelo Banco Central é vedada pela LRF desde o prazo fixado após sua publicação.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** É vedada a realização de operação de crédito entre um ente da Federação, diretamente ou por intermédio de suas empresas estatais dependentes, e uma instituição financeira estatal controlada, salvo quando destinada ao refinanciamento de dívidas já existentes. **Gabarito:** Errado. **Justificativa:** A vedação de crédito entre ente e instituição financeira estatal controlada vale inclusive para refinanciamento.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> É vedada a realização de operação de crédito entre um ente da Federação, diretamente ou por intermédio de suas empresas estatais dependentes, e uma instituição financeira estatal controlada, salvo quando destinada ao refinanciamento de dívidas já existentes.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 35** ▸ **caput** · LC 101/2000
+>
+> 📌 A vedação de crédito entre ente e instituição financeira estatal controlada vale inclusive para refinanciamento.
+>
+> 🔑 operação de crédito entre entes · instituição financeira controlada · refinanciamento · vedação
+>
+> ⚠️ O art. 35 veda a operação ainda que sob a forma de novação, refinanciamento ou postergação; a proibição direta com a controladora está no art. 36. Atualização verificada em 20/10/2026: o art. 35, § 1º, I, tem redação da LC 212/2025 (ressalva para estruturação de projetos e contraprestações de PPP ou concessão); a vedação do caput segue; gabarito mantido.
+>
+> 💡 Refinanciar não abre exceção.
+>
 
 > **Pegadinha provável:** Comprar títulos da União para aplicar disponibilidades é permitido e não é operação de crédito vedada.
 
@@ -4377,9 +9427,59 @@ VI - observância das demais restrições estabelecidas nesta Lei Complementar.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Com base na LRF, assinale a opção correta no que se refere a dívida e endividamento no setor público. - A) É integralmente vedada a realização de operações de crédito entre entes da Federação, inclusive para antecipação de receitas vinculadas a transferências constitucionais. - B) A contratação de operação de crédito exige autorização legislativa específica e deve observar os limites globais fixados pelo Senado Federal para cada ente da Federação. - C) A dívida pública consolidada restringe-se aos contratos de financiamento com instituições financeiras e organismos internacionais. - D) A operação de crédito pode ser contratada por ente da Federação ainda que não esteja prevista na LOA, desde que haja disponibilidade financeira no momento da contratação. - E) Por ser titulada, a dívida mobiliária é automaticamente considerada extraorçamentária e, portanto, excluída dos limites de endivida **Gabarito:** B. **Justificativa:** A operação de crédito exige autorização legislativa específica e respeito aos limites globais do Senado, e não dispensa de previsão orçamentária.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Com base na LRF, assinale a opção correta no que se refere a dívida e endividamento no setor público.
+>
+> - A) É integralmente vedada a realização de operações de crédito entre entes da Federação, inclusive para antecipação de receitas vinculadas a transferências constitucionais.
+>
+> - B) A contratação de operação de crédito exige autorização legislativa específica e deve observar os limites globais fixados pelo Senado Federal para cada ente da Federação.
+>
+> - C) A dívida pública consolidada restringe-se aos contratos de financiamento com instituições financeiras e organismos internacionais.
+>
+> - D) A operação de crédito pode ser contratada por ente da Federação ainda que não esteja prevista na LOA, desde que haja disponibilidade financeira no momento da contratação.
+>
+> - E) Por ser titulada, a dívida mobiliária é automaticamente considerada extraorçamentária e, portanto, excluída dos limites de endividamento.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 32** · LC 101/2000
+>
+> 📌 A operação de crédito exige ==autorização legislativa específica== e respeito aos limites globais do Senado, e não ~~dispensa~~ de previsão orçamentária.
+>
+> 🔑 operação de crédito · autorização legislativa específica · limites globais · Senado Federal
+>
+> 🪤 Dívida mobiliária integra a dívida consolidada e se sujeita a limites.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a vedação não é integral, pois estados e municípios podem comprar títulos da União para aplicar disponibilidades.
+>
+> - Letra C: Errada; a dívida consolidada inclui também obrigações legais, tratados, precatórios e dívida mobiliária, não só financiamentos.
+>
+> - Letra D: Errada; a operação exige inclusão dos recursos no orçamento ou em crédito adicional, não basta disponibilidade financeira.
+>
+> - Letra E: Errada; a dívida mobiliária integra a dívida consolidada e se sujeita aos limites de endividamento.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item que se segue, de acordo com a Lei de Responsabilidade Fiscal — LRF (Lei Complementar n.º 101/2000) e o Novo Regime Fiscal (Lei Complementar n.º 200/2023). Os órgãos do Poder Judiciário são dotados de autonomia financeira para contratar empréstimos e realizar operações de crédito de forma direta, sem necessidade de prévia autorização legislativa ou observância dos limites de endividamento impostos pela LRF. **Gabarito:** Errado. **Justificativa:** Órgãos do Judiciário não têm competência para contratar operações de crédito; a contratação cabe ao ente, com limites e autorização, e não autonomia direta sem autorização.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Julgue o item que se segue, de acordo com a Lei de Responsabilidade Fiscal — LRF (Lei Complementar n.º 101/2000) e o Novo Regime Fiscal (Lei Complementar n.º 200/2023). Os órgãos do Poder Judiciário são dotados de autonomia financeira para contratar empréstimos e realizar operações de crédito de forma direta, sem necessidade de prévia autorização legislativa ou observância dos limites de endividamento impostos pela LRF.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 32** · LC 101/2000
+>
+> 📌 Órgãos do Judiciário ==não têm== competência para contratar operações de crédito; a contratação cabe ao ente, com ==limites== e autorização, e não ~~autonomia direta sem autorização~~.
+>
+> 🔑 Poder Judiciário · operações de crédito · autorização legislativa · limites de endividamento
+>
+> 💡 Quem contrata crédito é o ente, não o órgão.
+>
 
 > **Pegadinha provável:** Dívida mobiliária integra a dívida consolidada e se sujeita a limites.
 
@@ -4396,9 +9496,61 @@ III - assunção direta de compromisso, confissão de dívida ou operação asse
 IV - assunção de obrigação, sem autorização orçamentária, com fornecedores para pagamento a posteriori de bens e serviços. Subseção III — Das ==Operações de Crédito== por Antecipação de Receita Orçamentária
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Equipara-se a operação de crédito, sujeitando-se às mesmas normas e limites, a assunção direta de obrigação, pelo ente controlador, perante fornecedores de bens ou prestadores de serviços, para pagamento postergado em parcelas que avancem para o exercício financeiro subsequente. **Gabarito:** Certo. **Justificativa:** Assumir obrigação com fornecedores para pagamento posterior equipara-se a operação de crédito.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Equipara-se a operação de crédito, sujeitando-se às mesmas normas e limites, a assunção direta de obrigação, pelo ente controlador, perante fornecedores de bens ou prestadores de serviços, para pagamento postergado em parcelas que avancem para o exercício financeiro subsequente.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 37** ▸ **IV** · LC 101/2000
+>
+> 📌 Assumir obrigação com fornecedores para pagamento posterior equipara-se a operação de crédito.
+>
+> 🔑 equiparação a operação de crédito · fornecedores · pagamento posterior · obrigação sem autorização
+>
+> ⚠️ O item ficaria errado se dissesse que a assunção de obrigação com fornecedores não se equipara a crédito.
+>
+> 💡 Fiado com fornecedor é crédito.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** No último ano de mandato, determinado prefeito, diante de insuficiência temporária de caixa, adotou as seguintes medidas: I recebeu antecipadamente valores de empresa estatal controlada pelo município, que detém diretamente a maioria do capital social com direito a voto, a título de futura prestação de serviços; II assumiu compromisso de pagamento a fornecedores mediante obrigação direta sem prévia autorização orçamentária; e III buscou contratar operação de crédito junto a instituição financeira estatal sob seu controle, com previsão de liquidação integral ainda no mesmo exercício financeiro. Considerando essa situação hipotética e o regime jurídico das operações de crédito públicas, assinale a opção correta. - A) A vedação à contratação de operação de crédito por antecipação de receita no último ano de mandato restringe-se às operações realizadas com instituições financeiras privadas,  **Gabarito:** B. **Justificativa:** Receber antecipadamente valores de estatal controlada e assumir compromissos diretos com fornecedores equiparam-se a operação de crédito vedada, e não a medidas válidas.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> No último ano de mandato, determinado prefeito, diante de insuficiência temporária de caixa, adotou as seguintes medidas: I recebeu antecipadamente valores de empresa estatal controlada pelo município, que detém diretamente a maioria do capital social com direito a voto, a título de futura prestação de serviços; II assumiu compromisso de pagamento a fornecedores mediante obrigação direta sem prévia autorização orçamentária; e III buscou contratar operação de crédito junto a instituição financeira estatal sob seu controle, com previsão de liquidação integral ainda no mesmo exercício financeiro. Considerando essa situação hipotética e o regime jurídico das operações de crédito públicas, assinale a opção correta.
+>
+> - A) A vedação à contratação de operação de crédito por antecipação de receita no último ano de mandato restringe-se às operações realizadas com instituições financeiras privadas, não se aplicando às instituições financeiras estatais.
+>
+> - B) O recebimento antecipado de valores da empresa estatal controlada pelo município, bem como a assunção direta de compromissos com fornecedores sem autorização orçamentária, equiparam-se a operações de crédito vedadas pela Lei de Responsabilidade Fiscal.
+>
+> - C) A contratação de operação de crédito por antecipação de receita no último ano de mandato do chefe do Poder Executivo é considerada anulável, admitindo-se, contudo, convalidação posterior pelo Poder Legislativo do ente.
+>
+> - D) As medidas adotadas são válidas, pois visam suprir insuficiência de caixa, não configurando operação de crédito por antecipação de receita, desde que liquidadas dentro do mesmo exercício financeiro.
+>
+> - E) A contratação de operação de crédito junto a instituição financeira estatal controlada pelo próprio município é admitida pela Lei de Responsabilidade Fiscal quando destinada a atender insuficiência de caixa, desde que observadas as regras aplicáveis às operações de crédito por antecipação de receita orçamentária.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 37** · LC 101/2000
+>
+> 📌 Receber antecipadamente valores de estatal controlada e assumir compromissos diretos com fornecedores equiparam-se a ==operação de crédito== vedada, e não a medidas ~~válidas~~.
+>
+> 🔑 empresa estatal · antecipadamente · fornecedores · operação de crédito
+>
+> 🪤 As medidas, ainda que quitadas no exercício, não deixam de ser equiparadas a operação de crédito.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a vedação alcança também instituições financeiras estatais controladas pelo ente.
+>
+> - Letra C: Errada; a lei trata como nulo o ato, e não como anulável com convalidação.
+>
+> - Letra D: Errada; a liquidação no exercício não afasta a equiparação a operação de crédito vedada.
+>
+> - Letra E: Errada; a lei veda operação com instituição financeira controlada pelo próprio ente.
+>
 
 > **Pegadinha provável:** As medidas, ainda que quitadas no exercício, não deixam de ser equiparadas a operação de crédito.
 
@@ -4409,29 +9561,41 @@ IV - assunção de obrigação, sem autorização orçamentária, com fornecedor
 Parágrafo único. A dívida fundada será escriturada com individuação e especificações que permitam verificar, a qualquer momento, a posição dos empréstimos, bem como os respectivos serviços de amortização e juros.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** A dívida fundada compreende os compromissos financeiros de curto prazo, de exigibilidade imediata, cujo pagamento independe de autorização orçamentária anual por constituírem meras obrigações de tesouraria. **Gabarito:** Errado. **Justificativa:** A dívida fundada é de mais de 12 meses; os compromissos de curto prazo e sem autorização orçamentária compõem a dívida flutuante.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> A dívida fundada compreende os compromissos financeiros de curto prazo, de exigibilidade imediata, cujo pagamento independe de autorização orçamentária anual por constituírem meras obrigações de tesouraria.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 98** · Lei 4.320/1964
+>
+> 📌 A dívida fundada é de mais de 12 meses; os compromissos de curto prazo e sem autorização orçamentária compõem a dívida flutuante.
+>
+> 🔑 dívida fundada · dívida flutuante · doze meses · autorização orçamentária
+>
+> 💡 Fundada: longo prazo.
+>
 
-> **Como já foi cobrado — AprovaLegis / 2026:** A dívida fundada compreende os compromissos de exigibilidade superior a doze meses, contraídos para atender a desequilíbrio orçamentário ou a financiamento de obras e serviços públicos, nela se incluindo, por força da LRF, as operações de crédito por Antecipação de Receita Orçamentária, ainda que liquidadas no próprio exercício. **Gabarito:** Errado. **Justificativa:** A dívida fundada passa de doze meses; a Antecipação de Receita é paga no exercício e por isso fica fora dela.
+> **Como já foi cobrado — AprovaLegis / 2026**
+>
+> A dívida fundada compreende os compromissos de exigibilidade superior a doze meses, contraídos para atender a desequilíbrio orçamentário ou a financiamento de obras e serviços públicos, nela se incluindo, por força da LRF, as operações de crédito por Antecipação de Receita Orçamentária, ainda que liquidadas no próprio exercício.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 98** · Lei 4.320/1964
+>
+> 📌 A ==dívida fundada== passa de doze meses; a ~~Antecipação de Receita~~ é paga no exercício e por isso fica fora dela.
+>
+> 🔑 dívida fundada · doze meses · Antecipação de Receita Orçamentária · LRF
+>
+> ⚠️ O item atribui à LRF a inclusão; a LRF manda liquidar a operação por antecipação de receita até 10 de dezembro, e por isso ela não passa de doze meses.
+>
 
 **Palavras-chave:** operação de crédito · dívida consolidada · operações de crédito · doze meses · senado federal · dívida mobiliária · municípios · orçamento
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (18), 2025 (17), 2026 (14), 2023 (10), 2013 (3), 2011 (1), 2019 (1) — total 64 |
-| VUNESP | 2015 (2) — total 2 |
-| FCC | 2018 (1), 2015 (1) — total 2 |
-| AprovaLegis | 2026 (1) — total 1 |
-| Gran Cursos Online | 2026 (1) — total 1 |
-| CONSULPLAN | 2018 (1) — total 1 |
-| IDECAN | 2018 (1) — total 1 |
-| Instituto AOCP | 2016 (1) — total 1 |
-| SMA | 2011 (1) — total 1 |
-| FUNRIO | 2009 (1) — total 1 |
-| FEPESE | 2014 (1) — total 1 |
-| SSOA | 2014 (1) — total 1 |
-| SSOA UFBA | 2013 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -4476,9 +9640,37 @@ A LRF veda aplicar a receita de capital derivada da alienação de bens e direit
 **Art. 44.** É vedada a aplicação da ==receita de capital== derivada da ==alienação de bens== e direitos que integram o patrimônio público para o financiamento de ==despesa corrente==, salvo se destinada por lei aos regimes de ==previdência social==, geral e próprio dos servidores públicos.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Considerando as diretrizes, o processo, as normas e os sistemas aplicados ao orçamento público, julgue o item subsequente. A Lei de Responsabilidade Fiscal veda a aplicação da receita de capital derivada da alienação de bens e direitos que integram o patrimônio público ao financiamento de despesa corrente, salvo se destinada por lei aos regimes de previdência social, geral e próprio dos servidores públicos. **Gabarito:** Certo. **Justificativa:** A LRF veda aplicar receita de alienação de bens em despesa corrente, salvo para regimes de previdência.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Considerando as diretrizes, o processo, as normas e os sistemas aplicados ao orçamento público, julgue o item subsequente. A Lei de Responsabilidade Fiscal veda a aplicação da receita de capital derivada da alienação de bens e direitos que integram o patrimônio público ao financiamento de despesa corrente, salvo se destinada por lei aos regimes de previdência social, geral e próprio dos servidores públicos.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 44** · LC 101/2000
+>
+> 📌 A LRF ==veda== aplicar receita de ==alienação de bens== em despesa corrente, salvo para regimes de previdência.
+>
+> 🔑 receita de capital · alienação de bens · despesa corrente · previdência social
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Com relação à disciplina jurídica da responsabilidade fiscal de acordo com a Lei de Responsabilidade Fiscal (LRF) e a jurisprudência dos tribunais superiores, julgue o item que se segue. No âmbito da gestão patrimonial, os entes federados podem utilizar os recursos oriundos da alienação de bens e direitos que integram o patrimônio público para o financiamento de despesa corrente, incluída, quando autorizada em lei, a destinação para os regimes de previdência social geral e próprio dos servidores públicos. **Gabarito:** Errado. **Justificativa:** Em regra é vedada a aplicação da receita de capital da alienação de bens em despesa corrente; a exceção é a destinação por lei aos regimes de previdência.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Com relação à disciplina jurídica da responsabilidade fiscal de acordo com a Lei de Responsabilidade Fiscal (LRF) e a jurisprudência dos tribunais superiores, julgue o item que se segue. No âmbito da gestão patrimonial, os entes federados podem utilizar os recursos oriundos da alienação de bens e direitos que integram o patrimônio público para o financiamento de despesa corrente, incluída, quando autorizada em lei, a destinação para os regimes de previdência social geral e próprio dos servidores públicos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 44** · LC 101/2000
+>
+> 📌 Em regra é ==vedada== a aplicação da receita de capital da alienação de bens em ~~despesa corrente~~; a exceção é a destinação por lei aos regimes de previdência.
+>
+> 🔑 alienação de bens e direitos · despesa corrente · regimes de previdência social · patrimônio público
+>
+> 💡 Vendeu patrimônio? Não gasta em custeio, salvo previdência.
+>
 
 **Art. 43 · LC 101**
 
@@ -4493,9 +9685,59 @@ I - títulos da dívida pública estadual e municipal, bem como em ações e out
 II - empréstimos, de qualquer natureza, aos segurados e ao Poder Público, inclusive a suas empresas controladas. Seção II — Da Preservação do Patrimônio Público
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Em município que disponha de regime próprio de previdência social de seus servidores, o gestor do regime próprio fica proibido, quanto às disponibilidades de caixa desse regime, de - A) aplicá-las em ações de empresas negociadas em bolsa de valores. - B) aplicá-las em títulos do Tesouro Nacional. - C) aplicá-las por meio de corretoras de valores. - D) administrá-las na mesma conta dos recursos ordinários do município. - E) administrá-las por meio de fundos. **Gabarito:** D. **Justificativa:** O regime próprio deve manter suas disponibilidades em conta separada dos recursos do ente, e não na mesma conta dos recursos ordinários.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Em município que disponha de regime próprio de previdência social de seus servidores, o gestor do regime próprio fica proibido, quanto às disponibilidades de caixa desse regime, de
+>
+> - A) aplicá-las em ações de empresas negociadas em bolsa de valores.
+>
+> - B) aplicá-las em títulos do Tesouro Nacional.
+>
+> - C) aplicá-las por meio de corretoras de valores.
+>
+> - D) administrá-las na mesma conta dos recursos ordinários do município.
+>
+> - E) administrá-las por meio de fundos.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 43** · LC 101/2000
+>
+> 📌 O regime próprio deve manter suas disponibilidades em ==conta separada== dos recursos do ente, e não ~~na mesma conta~~ dos recursos ordinários.
+>
+> 🔑 regime próprio de previdência · disponibilidades de caixa · mesma conta · recursos ordinários
+>
+> 🪤 Achar que títulos e fundos são vedados; a proibição está na mistura de contas e em papéis do próprio ente.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a vedação legal alcança papéis de empresas controladas pelo ente, não ações em geral.
+>
+> - Letra B: Errada; títulos do Tesouro Nacional não são vedados, pois a restrição atinge dívida estadual e municipal.
+>
+> - Letra C: Errada; a LRF não proíbe operar por corretoras de valores.
+>
+> - Letra E: Errada; a LRF não veda a administração por meio de fundos.
+>
+> 💡 Dinheiro da previdência não se mistura.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Com base no disposto na Lei de Responsabilidade Fiscal, julgue o item a seguir. As disponibilidades de caixa do regime próprio dos servidores públicos municipais devem ser depositadas em conta separada das demais disponibilidades do respectivo ente e não podem ser aplicadas em títulos da dívida pública estadual. **Gabarito:** Certo. **Justificativa:** As disponibilidades do regime próprio ficam em conta separada e não podem ser aplicadas em títulos da dívida de outros entes, como estados.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Com base no disposto na Lei de Responsabilidade Fiscal, julgue o item a seguir. As disponibilidades de caixa do regime próprio dos servidores públicos municipais devem ser depositadas em conta separada das demais disponibilidades do respectivo ente e não podem ser aplicadas em títulos da dívida pública estadual.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 43** · LC 101/2000
+>
+> 📌 As disponibilidades do regime próprio ficam em ==conta separada== e não podem ser aplicadas em ==títulos da dívida== de outros entes, como estados.
+>
+> 🔑 regime próprio · conta separada · disponibilidades de caixa · dívida pública estadual
+>
 
 > **Pegadinha provável:** Achar que títulos e fundos são vedados; a proibição está na mistura de contas e em papéis do próprio ente.
 
@@ -4506,15 +9748,24 @@ II - empréstimos, de qualquer natureza, aos segurados e ao Poder Público, incl
 Parágrafo único. O Poder Executivo de cada ente encaminhará ao Legislativo, até a data do envio do projeto de lei de diretrizes orçamentárias, relatório com as informações necessárias ao cumprimento do disposto neste artigo, ao qual será dada ampla divulgação.
 
 
-> **Como já foi cobrado (questão inédita):** Acerca de gestão patrimonial no Direito Financeiro, julgue o item a seguir. A lei orçamentária e as de créditos adicionais só podem incluir novos projetos depois de adequadamente atendidos os projetos em andamento e contempladas as despesas de conservação do patrimônio público. Para isso, o Poder Legislativo de cada ente deve encaminhar ao Executivo, até a data do envio do projeto de lei de diretrizes orçamentárias, relatório com as informações necessárias, ao qual será dada ampla divulgação. **Gabarito:** Errado. **Justificativa:** Quem encaminha o relatório sobre projetos em andamento e conservação do patrimônio é o Poder Executivo ao Legislativo, e não o Legislativo ao Executivo.
+> **Como já foi cobrado (questão inédita)**
+>
+> Acerca de gestão patrimonial no Direito Financeiro, julgue o item a seguir. A lei orçamentária e as de créditos adicionais só podem incluir novos projetos depois de adequadamente atendidos os projetos em andamento e contempladas as despesas de conservação do patrimônio público. Para isso, o Poder Legislativo de cada ente deve encaminhar ao Executivo, até a data do envio do projeto de lei de diretrizes orçamentárias, relatório com as informações necessárias, ao qual será dada ampla divulgação.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 45** · LC 101/2000
+>
+> 📌 Quem encaminha o relatório sobre projetos em andamento e conservação do patrimônio é o ==Poder Executivo== ao Legislativo, e não o ~~Legislativo ao Executivo~~.
+>
+> 🔑 projetos em andamento · conservação do patrimônio público · lei de diretrizes orçamentárias · relatório
+>
+> 💡 Executivo envia ao Legislativo, junto com a LDO.
+>
 
 **Palavras-chave:** receita de capital · alienação de bens · despesa corrente · regime próprio · alienação de bens e direitos · despesas correntes · disponibilidades de caixa · previdência social
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (3), 2024 (3), 2026 (2) — total 8 |
 
 **O que a banca cobra**
 
@@ -4586,9 +9837,83 @@ IV - divulgação no Portal de ==Transparência==, em formato aberto e padroniza
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Tendo por fundamento as disposições da LRF, incluídas suas alterações, assinale a opção correta. - A) A transparência da gestão fiscal foi ampliada, com a obrigação de divulgação em meios eletrônicos de informações sobre execução orçamentária e financeira em formato aberto, o que permite rastreabilidade e interoperabilidade entre diferentes esferas de governo. - B) Os relatórios de acompanhamento fiscal foram substituídos por demonstrativos de sustentabilidade com periodicidade reduzida e divulgação facultativa pelos entes federativos. - C) O princípio da publicidade foi relativizado, o que tornou o acesso a informações fiscais condicionado à solicitação prévia dos cidadãos mediante regulamentação própria de cada ente. - D) A estrutura do planejamento governamental admite que os instrumentos orçamentários sejam elaborados de forma independente, sem necessidade de compatibilização entre p **Gabarito:** A. **Justificativa:** A LRF exige divulgar execução orçamentária e financeira em meios eletrônicos de acesso público, em tempo real.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Tendo por fundamento as disposições da LRF, incluídas suas alterações, assinale a opção correta.
+>
+> - A) A transparência da gestão fiscal foi ampliada, com a obrigação de divulgação em meios eletrônicos de informações sobre execução orçamentária e financeira em formato aberto, o que permite rastreabilidade e interoperabilidade entre diferentes esferas de governo.
+>
+> - B) Os relatórios de acompanhamento fiscal foram substituídos por demonstrativos de sustentabilidade com periodicidade reduzida e divulgação facultativa pelos entes federativos.
+>
+> - C) O princípio da publicidade foi relativizado, o que tornou o acesso a informações fiscais condicionado à solicitação prévia dos cidadãos mediante regulamentação própria de cada ente.
+>
+> - D) A estrutura do planejamento governamental admite que os instrumentos orçamentários sejam elaborados de forma independente, sem necessidade de compatibilização entre planos, diretrizes e orçamentos anuais.
+>
+> - E) As recentes alterações relativas à LDO permitem que as diretrizes orçamentárias sejam simplificadas para conter apenas metas de curto prazo, desvinculando-se da programação fiscal de médio e longo prazos.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 48** ▸ **§ 1º** ▸ **II** · LC 101/2000
+>
+> 📌 A LRF exige divulgar ==execução orçamentária e financeira== em ==meios eletrônicos de acesso público==, em tempo real.
+>
+> 🔑 transparência da gestão fiscal · meios eletrônicos · formato aberto · rastreabilidade
+>
+> ⚠️ O formato aberto e padronizado consta expressamente na LRF para benefícios tributários; para a execução vale o formato fixado pelo órgão central de contabilidade da União.
+>
+> 🪤 A banca oferece alternativas que tornam facultativa a divulgação ou condicionam o acesso a pedido.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; os relatórios fiscais bimestral e quadrimestral continuam obrigatórios e publicados em prazo, sem troca por demonstrativos facultativos.
+>
+> - Letra C: Errada; o acesso independe de pedido do cidadão e de regulamento próprio de cada ente.
+>
+> - Letra D: Errada; a lei orçamentária anual deve ser elaborada de forma compatível com o plano plurianual e a lei de diretrizes, nunca de modo independente.
+>
+> - Letra E: Errada; a LDO mantém o anexo de metas fiscais com metas para o exercício e os dois seguintes, e não apenas de curto prazo.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Com base nas disposições da Lei Complementar n.º 131/2009 (Lei da Transparência), assinale a opção correta no que diz respeito ao conteúdo mínimo obrigatório a ser disponibilizado pelos entes federados quanto à despesa pública. - A) O conteúdo disponibilizado deve incluir a avaliação qualitativa da eficiência do gasto público realizada por auditoria externa independente, além dos dados quantitativos da execução financeira. - B) Os entes federados devem disponibilizar, no mínimo, o número do processo licitatório, a identificação completa dos sócios da empresa vencedora e a nota fiscal digitalizada, independentemente do valor da contratação. - C) A exigência de “tempo real” implica a transmissão ao vivo (streaming) das sessões de licitação e dos atos de assinatura de contratos, de forma a garantir a auditabilidade instantânea do processo pela sociedade civil. - D) A lei exige a publicação  **Gabarito:** E. **Justificativa:** A lei exige divulgar, no momento da realização, os atos da execução da despesa, com número do processo, bem ou serviço e beneficiário, e não só despesas de capital.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Com base nas disposições da Lei Complementar n.º 131/2009 (Lei da Transparência), assinale a opção correta no que diz respeito ao conteúdo mínimo obrigatório a ser disponibilizado pelos entes federados quanto à despesa pública.
+>
+> - A) O conteúdo disponibilizado deve incluir a avaliação qualitativa da eficiência do gasto público realizada por auditoria externa independente, além dos dados quantitativos da execução financeira.
+>
+> - B) Os entes federados devem disponibilizar, no mínimo, o número do processo licitatório, a identificação completa dos sócios da empresa vencedora e a nota fiscal digitalizada, independentemente do valor da contratação.
+>
+> - C) A exigência de “tempo real” implica a transmissão ao vivo (streaming) das sessões de licitação e dos atos de assinatura de contratos, de forma a garantir a auditabilidade instantânea do processo pela sociedade civil.
+>
+> - D) A lei exige a publicação pormenorizada apenas das despesas de capital (investimentos), sendo facultativa a divulgação detalhada das despesas correntes de caráter continuado, como folha de pagamento, dada a necessidade de preservação da segurança dos dados pessoais.
+>
+> - E) É obrigatória a divulgação de todos os atos praticados pelas unidades gestoras no decorrer da execução da despesa, no momento de sua realização, incluindo-se o número do correspondente processo, o bem fornecido ou serviço prestado e a pessoa física ou jurídica beneficiária do pagamento.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 48-A** · LC 101/2000
+>
+> 📌 A lei exige divulgar, ==no momento da realização==, os atos da execução da despesa, com ==número do processo==, bem ou serviço e beneficiário, e não ~~só despesas de capital~~.
+>
+> 🔑 unidades gestoras · número do correspondente processo · bem fornecido ou serviço prestado · pessoa física ou jurídica
+>
+> 🪤 Alternativas com exigências extras (auditoria externa, streaming, sócios) ou isenções para folha ultrapassam ou contrariam o texto.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a lei não exige avaliação qualitativa por auditoria externa independente.
+>
+> - Letra B: Errada; a lei não exige identificar sócios da vencedora nem digitalizar nota fiscal em qualquer contratação.
+>
+> - Letra C: Errada; tempo real significa divulgar no momento do ato, não transmitir sessões ao vivo.
+>
+> - Letra D: Errada; a divulgação alcança toda a execução da despesa, e não só as de capital.
+>
+> 💡 Despesa: processo, objeto e beneficiário, na hora.
+>
 
 > **Pegadinha provável:** A banca oferece alternativas que tornam facultativa a divulgação ou condicionam o acesso a pedido.
 
@@ -4627,9 +9952,81 @@ c) do cumprimento do disposto no inciso II e na alínea b do inciso IV do art. 3
 § 4º Os relatórios referidos nos arts. 52 e 54 deverão ser elaborados de forma padronizada, segundo modelos que poderão ser atualizados pelo conselho de que trata o art. 67. Seção V — Das Prestações de Contas
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** A LRF estabelece procedimentos a serem cumpridos em relação ao relatório de gestão fiscal, cuja finalidade é o controle, o monitoramento e a publicidade do cumprimento dos limites legalmente estabelecidos. Acerca do referido relatório, julgue os itens a seguir. I A despesa total com pessoal deve ser apresentada no relatório de forma comparativa com os limites estabelecidos na LRF, com a distinção das parcelas referentes a inativos e pensionistas. II Os responsáveis pela administração financeira e pelo controle interno das entidades sujeitas à emissão do relatório devem apor as suas assinaturas no documento. III A indicação das medidas a serem adotadas pelas entidades sujeitas à emissão do relatório, com vistas à correção dos limites que tenham sido por elas ultrapassados, é um procedimento de caráter facultativo. Assinale a opção correta. - A) Apenas o item I está certo. - B) Apenas o it **Gabarito:** C. **Justificativa:** O RGF compara a despesa com pessoal aos limites, distingue inativos e pensionistas e é assinado pelos responsáveis; indicar medidas corretivas é obrigatório, e não facultativo.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> A LRF estabelece procedimentos a serem cumpridos em relação ao relatório de gestão fiscal, cuja finalidade é o controle, o monitoramento e a publicidade do cumprimento dos limites legalmente estabelecidos. Acerca do referido relatório, julgue os itens a seguir. I A despesa total com pessoal deve ser apresentada no relatório de forma comparativa com os limites estabelecidos na LRF, com a distinção das parcelas referentes a inativos e pensionistas. II Os responsáveis pela administração financeira e pelo controle interno das entidades sujeitas à emissão do relatório devem apor as suas assinaturas no documento. III A indicação das medidas a serem adotadas pelas entidades sujeitas à emissão do relatório, com vistas à correção dos limites que tenham sido por elas ultrapassados, é um procedimento de caráter facultativo. Assinale a opção correta.
+>
+> - A) Apenas o item I está certo.
+>
+> - B) Apenas o item III está certo.
+>
+> - C) Apenas os itens I e II estão certos.
+>
+> - D) Apenas os itens II e III estão certos.
+>
+> - E) Todos os itens estão certos.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 55** · LC 101/2000
+>
+> 📌 O RGF compara a despesa com pessoal aos limites, distingue inativos e pensionistas e é assinado pelos responsáveis; indicar ==medidas corretivas== é ==obrigatório==, e não ~~facultativo~~.
+>
+> 🔑 relatório de gestão fiscal · despesa total com pessoal · inativos e pensionistas · facultativo
+>
+> 🪤 A indicação das medidas corretivas é obrigatória quando o limite é ultrapassado.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o item II também está certo, pois os responsáveis pela administração financeira e controle interno assinam o relatório.
+>
+> - Letra B: Errada; o item III é falso, pois indicar medidas corretivas é obrigatório.
+>
+> - Letra D: Errada; o item III é falso, pois a indicação das medidas é obrigatória.
+>
+> - Letra E: Errada; o item III é falso, pois a indicação das medidas não é facultativa.
+>
+> 💡 Medida corretiva não é facultativa.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** O relatório de gestão fiscal (RGF) - A) estima o impacto orçamentário-financeiro de novas medidas legislativas que alterem a arrecadação de receitas ou a criação de despesas obrigatórias, com a indicação das fontes de recursos para a sua cobertura e a avaliação da sua sustentabilidade no longo prazo. - B) compara as despesas com pessoal, a dívida consolidada líquida, a concessão de garantias e as operações de crédito com os limites estabelecidos na LRF, apresentando as justificativas para eventuais desvios e as medidas corretivas adotadas. - C) analisa a evolução da receita tributária nos últimos cinco anos, com projeções para os próximos três, identificando os principais contribuintes e as alíquotas aplicadas. - D) detalha as despesas com investimentos em infraestrutura, com indicação dos projetos em andamento e dos resultados esperados e análise de custo-benefício e do cronograma de ex **Gabarito:** B. **Justificativa:** O RGF compara despesa com pessoal, dívida, garantias e operações de crédito com os limites da LRF, e não receita tributária ou impacto social.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> O relatório de gestão fiscal (RGF)
+>
+> - A) estima o impacto orçamentário-financeiro de novas medidas legislativas que alterem a arrecadação de receitas ou a criação de despesas obrigatórias, com a indicação das fontes de recursos para a sua cobertura e a avaliação da sua sustentabilidade no longo prazo.
+>
+> - B) compara as despesas com pessoal, a dívida consolidada líquida, a concessão de garantias e as operações de crédito com os limites estabelecidos na LRF, apresentando as justificativas para eventuais desvios e as medidas corretivas adotadas.
+>
+> - C) analisa a evolução da receita tributária nos últimos cinco anos, com projeções para os próximos três, identificando os principais contribuintes e as alíquotas aplicadas.
+>
+> - D) detalha as despesas com investimentos em infraestrutura, com indicação dos projetos em andamento e dos resultados esperados e análise de custo-benefício e do cronograma de execução.
+>
+> - E) avalia o impacto das políticas públicas sobre o desenvolvimento social e econômico do país, com indicadores de educação, saúde, emprego e renda.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 55** ▸ **I** · LC 101/2000
+>
+> 📌 O RGF compara ==despesa com pessoal==, dívida, garantias e operações de crédito com os limites da LRF, e não ~~receita tributária~~ ou impacto social.
+>
+> 🔑 relatório de gestão fiscal · despesas com pessoal · dívida consolidada líquida · operações de crédito
+>
+> 🪤 As demais alternativas descrevem outros documentos, sem relação com o RGF.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a estimativa de impacto orçamentário-financeiro é exigida na criação de despesas, não no RGF.
+>
+> - Letra C: Errada; a análise da receita tributária por contribuinte não integra o RGF.
+>
+> - Letra D: Errada; o RGF não detalha projetos de infraestrutura nem análise de custo-benefício.
+>
+> - Letra E: Errada; indicadores sociais e econômicos não são conteúdo do RGF.
+>
 
 > **Pegadinha provável:** A indicação das medidas corretivas é obrigatória quando o limite é ultrapassado.
 
@@ -4662,9 +10059,59 @@ IV - que os gastos com inativos e pensionistas se encontram acima do limite defi
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Os tribunais de contas alertam os órgãos públicos sobre riscos fiscais, incentivando o cumprimento das metas e prevenindo irregularidades, em conformidade com a LRF. Acerca desse assunto, assinale a opção correta. - A) Aos tribunais de contas compete realizar os cálculos dos limites da despesa total com pessoal de cada Poder e órgão, conforme definido na LRF. - B) Os tribunais de contas somente devem emitir alertas quando a despesa com pessoal ultrapassar o limite de 95% e quando a dívida mobiliária exceder o limite definido no Senado Federal. - C) Nos termos da LRF, os tribunais de contas devem emitir alertas quando constatarem fatos que possam comprometer os custos ou os resultados dos programas, desde que também estejam presentes indícios de irregularidades na gestão orçamentária. - D) Os tribunais de contas alertarão os poderes quando os montantes das dívidas consolidada e mobiliária **Gabarito:** D. **Justificativa:** Os tribunais de contas alertam quando dívidas, operações de crédito e garantias passam de 90% dos limites, e não só após o exercício nem só aos 95%.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Os tribunais de contas alertam os órgãos públicos sobre riscos fiscais, incentivando o cumprimento das metas e prevenindo irregularidades, em conformidade com a LRF. Acerca desse assunto, assinale a opção correta.
+>
+> - A) Aos tribunais de contas compete realizar os cálculos dos limites da despesa total com pessoal de cada Poder e órgão, conforme definido na LRF.
+>
+> - B) Os tribunais de contas somente devem emitir alertas quando a despesa com pessoal ultrapassar o limite de 95% e quando a dívida mobiliária exceder o limite definido no Senado Federal.
+>
+> - C) Nos termos da LRF, os tribunais de contas devem emitir alertas quando constatarem fatos que possam comprometer os custos ou os resultados dos programas, desde que também estejam presentes indícios de irregularidades na gestão orçamentária.
+>
+> - D) Os tribunais de contas alertarão os poderes quando os montantes das dívidas consolidada e mobiliária, das operações de crédito e da concessão de garantia se encontrarem acima de 90% dos respectivos limites.
+>
+> - E) A LRF estabelece que os alertas dos tribunais de contas só podem ocorrer após o encerramento do exercício financeiro, quando já consolidados os dados da execução orçamentária e financeira.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 59** ▸ **§ 1º, III** · LC 101/2000
+>
+> 📌 Os tribunais de contas alertam quando dívidas, operações de crédito e garantias passam de ==90%== dos limites, e não ~~só após o exercício~~ nem só aos 95%.
+>
+> 🔑 tribunais de contas · 90% · dívida mobiliária · operações de crédito
+>
+> 🪤 Alertas ocorrem durante o exercício, sem exigir indício de irregularidade.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; os tribunais de contas verificam os cálculos dos limites, não os realizam.
+>
+> - Letra B: Errada; o alerta de pessoal ocorre ao ultrapassar 90% do limite, e não apenas aos 95%.
+>
+> - Letra C: Errada; o alerta por risco aos custos ou resultados dos programas não exige indício de irregularidade na gestão orçamentária.
+>
+> - Letra E: Errada; os alertas ocorrem durante o exercício, sem esperar seu encerramento.
+>
+> 💡 Alerta de endividamento: 90%.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item subsecutivo de acordo com a Lei de Responsabilidade Fiscal (LRF). O Poder Legislativo, diretamente ou com o auxílio dos tribunais de contas, e o sistema de controle interno de cada Poder e do Ministério Público devem fiscalizar o cumprimento da LRF. **Gabarito:** Certo. **Justificativa:** O Poder Legislativo, com auxílio dos tribunais de contas, e o controle interno de cada Poder e do Ministério Público fiscalizam o cumprimento da LRF.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Julgue o item subsecutivo de acordo com a Lei de Responsabilidade Fiscal (LRF). O Poder Legislativo, diretamente ou com o auxílio dos tribunais de contas, e o sistema de controle interno de cada Poder e do Ministério Público devem fiscalizar o cumprimento da LRF.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 59** · LC 101/2000
+>
+> 📌 O ==Poder Legislativo==, com auxílio dos tribunais de contas, e o controle interno de cada Poder e do ==Ministério Público== fiscalizam o cumprimento da LRF.
+>
+> 🔑 Poder Legislativo · tribunais de contas · sistema de controle interno · Ministério Público
+>
 
 > **Pegadinha provável:** Alertas ocorrem durante o exercício, sem exigir indício de irregularidade.
 
@@ -4691,9 +10138,61 @@ c) despesas, por função e subfunção.
 § 2º O descumprimento do prazo previsto neste artigo sujeita o ente às sanções previstas no § 2º do art. 51.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Com relação ao relatório resumido da execução orçamentária e ao relatório de gestão fiscal, assinale a opção correta. - A) O relatório resumido da execução orçamentária e o relatório de gestão fiscal, apesar de serem instrumentos distintos de transparência fiscal, têm a mesma periodicidade, o mesmo conteúdo e os mesmos responsáveis por sua emissão. - B) O relatório de gestão fiscal é elaborado apenas ao final do exercício financeiro e substitui a prestação de contas anual dos gestores públicos. - C) O relatório resumido da execução orçamentária evidencia a execução orçamentária, e o relatório de gestão fiscal permite acompanhar limites relativos à gestão fiscal, como despesa com pessoal, dívida consolidada e concessão de garantias. - D) O relatório de gestão fiscal integra o relatório resumido da execução orçamentária e é elaborado exclusivamente pelo Poder Executivo. - E) O relatório re **Gabarito:** C. **Justificativa:** O RREO evidencia a execução orçamentária e o RGF acompanha limites como pessoal, dívida e garantias, e não são idênticos em periodicidade e conteúdo.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Com relação ao relatório resumido da execução orçamentária e ao relatório de gestão fiscal, assinale a opção correta.
+>
+> - A) O relatório resumido da execução orçamentária e o relatório de gestão fiscal, apesar de serem instrumentos distintos de transparência fiscal, têm a mesma periodicidade, o mesmo conteúdo e os mesmos responsáveis por sua emissão.
+>
+> - B) O relatório de gestão fiscal é elaborado apenas ao final do exercício financeiro e substitui a prestação de contas anual dos gestores públicos.
+>
+> - C) O relatório resumido da execução orçamentária evidencia a execução orçamentária, e o relatório de gestão fiscal permite acompanhar limites relativos à gestão fiscal, como despesa com pessoal, dívida consolidada e concessão de garantias.
+>
+> - D) O relatório de gestão fiscal integra o relatório resumido da execução orçamentária e é elaborado exclusivamente pelo Poder Executivo.
+>
+> - E) O relatório resumido da execução orçamentária é publicado ao final de cada quadrimestre e tem a finalidade principal de evidenciar o cumprimento dos limites de despesa com pessoal.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 52** · LC 101/2000
+>
+> 📌 O RREO evidencia a ==execução orçamentária== e o RGF acompanha limites como pessoal, dívida e garantias, e não ~~são idênticos~~ em periodicidade e conteúdo.
+>
+> 🔑 relatório resumido da execução orçamentária · relatório de gestão fiscal · despesa com pessoal · concessão de garantias
+>
+> 🪤 Instrumentos distintos têm periodicidade e responsáveis diferentes.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; os relatórios têm periodicidade, conteúdo e responsáveis distintos.
+>
+> - Letra B: Errada; o relatório de gestão fiscal é quadrimestral e não substitui a prestação de contas anual.
+>
+> - Letra D: Errada; o relatório de gestão fiscal é autônomo e emitido por todos os Poderes e órgãos, não só pelo Executivo.
+>
+> - Letra E: Errada; o relatório resumido é bimestral e foca a execução orçamentária, não os limites de pessoal.
+>
+> 💡 RREO bimestral; RGF quadrimestral.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** No que diz respeito à transparência e ao controle das contas públicas estabelecidos pela LRF, julgue o item a seguir. O demonstrativo de metas fiscais de receitas, despesas e do resultado primário e nominal, bem como o demonstrativo das despesas com pessoal, integram obrigatoriamente a estrutura básica de publicação quadrimestral do RREO. **Gabarito:** Errado. **Justificativa:** O RREO é bimestral e a despesa com pessoal integra o RGF; quadrimestral é a periodicidade do RGF.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> No que diz respeito à transparência e ao controle das contas públicas estabelecidos pela LRF, julgue o item a seguir. O demonstrativo de metas fiscais de receitas, despesas e do resultado primário e nominal, bem como o demonstrativo das despesas com pessoal, integram obrigatoriamente a estrutura básica de publicação quadrimestral do RREO.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 52** ▸ **caput** · LC 101/2000
+>
+> 📌 O ==RREO== é ==bimestral== e a despesa com pessoal integra o RGF; ~~quadrimestral~~ é a periodicidade do RGF.
+>
+> 🔑 RREO · quadrimestral · despesas com pessoal · metas fiscais
+>
+> ⚠️ Os resultados nominal e primário acompanham o RREO bimestral; o erro está na periodicidade e na despesa com pessoal, que é conteúdo do RGF.
+>
 
 > **Pegadinha provável:** Instrumentos distintos têm periodicidade e responsáveis diferentes.
 
@@ -4720,9 +10219,77 @@ VI - a demonstração das variações patrimoniais dará destaque à origem e ao
 § 3º A Administração Pública manterá sistema de custos que permita a avaliação e o acompanhamento da gestão orçamentária, financeira e patrimonial.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Assinale a opção correta em relação ao IPAAM, com base no disposto na Lei Complementar n.º 101/2000. - A) A escrituração das contas do IPAAM deverá observar o regime de caixa para as despesas e o regime de competência para as receitas, com vistas à antecipação da disponibilidade financeira no balanço. - B) As receitas e despesas previdenciárias do regime próprio de previdência ao qual os servidores do IPAAM pertencem devem ser apresentadas em conjunto com as demais receitas e despesas correntes, sendo vedada a sua segregação. - C) A disponibilidade de caixa do IPAAM deve ser mantida em depósitos bancários, podendo o órgão deixar de escriturar as disponibilidades que estejam vinculadas a fundos específicos de preservação ambiental. - D) A escrituração das contas deverá observar as normas gerais de consolidação das contas públicas definidas pelo órgão central de contabilidade da União, dev **Gabarito:** D. **Justificativa:** A escrituração segue as normas de consolidação do órgão central de contabilidade da União, com despesa e compromisso por competência, e não regime de caixa misto.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Assinale a opção correta em relação ao IPAAM, com base no disposto na Lei Complementar n.º 101/2000.
+>
+> - A) A escrituração das contas do IPAAM deverá observar o regime de caixa para as despesas e o regime de competência para as receitas, com vistas à antecipação da disponibilidade financeira no balanço.
+>
+> - B) As receitas e despesas previdenciárias do regime próprio de previdência ao qual os servidores do IPAAM pertencem devem ser apresentadas em conjunto com as demais receitas e despesas correntes, sendo vedada a sua segregação.
+>
+> - C) A disponibilidade de caixa do IPAAM deve ser mantida em depósitos bancários, podendo o órgão deixar de escriturar as disponibilidades que estejam vinculadas a fundos específicos de preservação ambiental.
+>
+> - D) A escrituração das contas deverá observar as normas gerais de consolidação das contas públicas definidas pelo órgão central de contabilidade da União, devendo a despesa e a assunção de compromisso do IPAAM ser registradas segundo o regime de competência.
+>
+> - E) Por ser o IPAAM uma autarquia estadual, a consolidação anual das contas é facultativa, bem como a observância das normas gerais para consolidação das contas públicas definidas pelo órgão central de contabilidade da União.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 50** · LC 101/2000
+>
+> 📌 A escrituração segue as normas de consolidação do ==órgão central de contabilidade da União==, com despesa e compromisso por competência, e não ~~regime de caixa~~ misto.
+>
+> 🔑 escrituração · regime de competência · órgão central de contabilidade da União · consolidação
+>
+> 🪤 Alternativas que invertem caixa e competência ou tornam a consolidação facultativa.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; despesa segue competência, e não há regime misto de caixa e competência.
+>
+> - Letra B: Errada; receitas e despesas previdenciárias devem ser apresentadas separadamente.
+>
+> - Letra C: Errada; disponibilidades vinculadas devem ser escrituradas de forma individualizada.
+>
+> - Letra E: Errada; consolidação é obrigatória e as normas gerais valem para todos os entes.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Acerca do sistema de custos, é correto afirmar que a Lei Complementar n.º 101/2000 (Lei de Responsabilidade Fiscal – LRF) - A) veda normas relativas aos custos e à avaliação dos resultados dos programas governamentais. - B) disciplina o desequilíbrio entre receitas, despesas e custos. - C) exclui à avaliação dos resultados dos programas financiados baseados em custos. - D) restringiu disposições legais em relação ao controle de custos. - E) prevê o controle de custos. **Gabarito:** E. **Justificativa:** A LRF prevê controle de custos e avaliação dos resultados dos programas, e não veda.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Acerca do sistema de custos, é correto afirmar que a Lei Complementar n.º 101/2000 (Lei de Responsabilidade Fiscal – LRF)
+>
+> - A) veda normas relativas aos custos e à avaliação dos resultados dos programas governamentais.
+>
+> - B) disciplina o desequilíbrio entre receitas, despesas e custos.
+>
+> - C) exclui à avaliação dos resultados dos programas financiados baseados em custos.
+>
+> - D) restringiu disposições legais em relação ao controle de custos.
+>
+> - E) prevê o controle de custos.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 50** ▸ **§ 3º** · LC 101/2000
+>
+> 📌 A LRF ==prevê== controle de custos e avaliação dos resultados dos programas, e não ~~veda~~.
+>
+> 🔑 controle de custos · avaliação dos resultados · programas · LRF
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a LRF prevê normas de custos.
+>
+> - Letra B: Errada; não disciplina esse desequilíbrio.
+>
+> - Letra C: Errada; a LRF inclui a avaliação com base em custos.
+>
+> - Letra D: Errada; não restringiu o controle de custos.
+>
 
 > **Pegadinha provável:** Alternativas que invertem caixa e competência ou tornam a consolidação facultativa.
 
@@ -4741,9 +10308,61 @@ IV - Chefe do Ministério Público, da União e dos Estados.
 Parágrafo único. O relatório também será assinado pelas autoridades responsáveis pela administração financeira e pelo controle interno, bem como por outras definidas por ato próprio de cada Poder ou órgão referido no art. 20.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** O demonstrativo do montante da dívida consolidada e da despesa total com pessoal emitido para comprovar a observância dos tetos legais é o - A) balanço orçamentário, integrante do relatório resumido da execução orçamentária (RREO), devendo ser publicado pelo Poder Executivo. - B) relatório de gestão fiscal (RGF), publicado exclusivamente pelo Poder Executivo para todos os entes. - C) relatório resumido da execução orçamentária (RREO), com foco na demonstração do cumprimento de limites fiscais. - D) relatório resumido da execução orçamentária (RREO), que deve ser publicado bimestralmente. - E) relatório de gestão fiscal (RGF), que deve ser publicado quadrimestralmente. **Gabarito:** E. **Justificativa:** O demonstrativo da dívida consolidada e da despesa com pessoal é o relatório de gestão fiscal, publicado quadrimestralmente, e não o RREO.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> O demonstrativo do montante da dívida consolidada e da despesa total com pessoal emitido para comprovar a observância dos tetos legais é o
+>
+> - A) balanço orçamentário, integrante do relatório resumido da execução orçamentária (RREO), devendo ser publicado pelo Poder Executivo.
+>
+> - B) relatório de gestão fiscal (RGF), publicado exclusivamente pelo Poder Executivo para todos os entes.
+>
+> - C) relatório resumido da execução orçamentária (RREO), com foco na demonstração do cumprimento de limites fiscais.
+>
+> - D) relatório resumido da execução orçamentária (RREO), que deve ser publicado bimestralmente.
+>
+> - E) relatório de gestão fiscal (RGF), que deve ser publicado quadrimestralmente.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 54** · LC 101/2000
+>
+> 📌 O demonstrativo da dívida consolidada e da despesa com pessoal é o ==relatório de gestão fiscal==, publicado quadrimestralmente, e não ~~o RREO~~.
+>
+> 🔑 relatório de gestão fiscal · dívida consolidada · despesa total com pessoal · quadrimestralmente
+>
+> ⚠️ O RGF é de todos os Poderes e órgãos, não só do Executivo.
+>
+> 🪤 Quem confunde RREO bimestral com RGF quadrimestral erra.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o balanço orçamentário não comprova dívida e pessoal; isso cabe ao RGF.
+>
+> - Letra B: Errada; o RGF é publicado por todos os Poderes e órgãos, não só pelo Executivo.
+>
+> - Letra C: Errada; o RREO acompanha a execução orçamentária, e os limites são demonstrados no RGF.
+>
+> - Letra D: Errada; o RREO é bimestral e não comprova os tetos de dívida e pessoal.
+>
+> 💡 RGF = Quadrimestre.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Julgue o item a seguir, com base nas disposições da Lei de Responsabilidade Fiscal. Por ser órgão do Poder Judiciário e não exercer função orçamentária primária, o STM está dispensado da publicação do relatório de gestão fiscal. **Gabarito:** Errado. **Justificativa:** Todos os Poderes e órgãos, inclusive o Judiciário, publicam o RGF, e o STM não está dispensado.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Julgue o item a seguir, com base nas disposições da Lei de Responsabilidade Fiscal. Por ser órgão do Poder Judiciário e não exercer função orçamentária primária, o STM está dispensado da publicação do relatório de gestão fiscal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 54** ▸ **I** · LC 101/2000
+>
+> 📌 Todos os Poderes e órgãos, inclusive o ==Judiciário==, publicam o RGF, e o STM ~~não está dispensado~~.
+>
+> 🔑 Poder Judiciário · STM · relatório de gestão fiscal · dispensado
+>
 
 > **Pegadinha provável:** Quem confunde RREO bimestral com RGF quadrimestral erra.
 
@@ -4752,9 +10371,59 @@ Parágrafo único. O relatório também será assinado pelas autoridades respons
 **Art. 73.** As infrações dos dispositivos desta Lei Complementar serão punidas segundo o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal); a Lei nº 1.079, de 10 de abril de 1950; o Decreto-Lei nº 201, de 27 de fevereiro de 1967; a Lei nº 8.429, de 2 de junho de 1992; e demais normas da legislação pertinente.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Ainda com base na Lei da Transparência, assinale a opção em que é corretamente indicada a sanção institucional aplicável ao ente que não disponibilizar as informações financeiras nos prazos e condições estipulados na lei. - A) aplicação de multa diária pessoal ao gestor responsável pela transparência interna e ao ordenador de despesas, no valor de 30% dos seus vencimentos, a ser recolhida ao fundo de defesa de direitos difusos - B) impedimento do recebimento de transferências voluntárias, conforme previsto na Lei de Responsabilidade Fiscal, aplicável a todos os entes da Federação - C) suspensão do repasse das cotas do fundo de participação dos municípios (FPM) ou do fundo de participação dos estados (FPE) até que a situação de transparência seja normalizada - D) decretação automática de intervenção federal no estado ou município inadimplente, com vistas ao restabelecimento da moralidade  **Gabarito:** B. **Justificativa:** O ente que descumpre a transparência fica impedido de receber transferências voluntárias, e não suspensão de FPM/FPE, intervenção ou multa pessoal.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Ainda com base na Lei da Transparência, assinale a opção em que é corretamente indicada a sanção institucional aplicável ao ente que não disponibilizar as informações financeiras nos prazos e condições estipulados na lei.
+>
+> - A) aplicação de multa diária pessoal ao gestor responsável pela transparência interna e ao ordenador de despesas, no valor de 30% dos seus vencimentos, a ser recolhida ao fundo de defesa de direitos difusos
+>
+> - B) impedimento do recebimento de transferências voluntárias, conforme previsto na Lei de Responsabilidade Fiscal, aplicável a todos os entes da Federação
+>
+> - C) suspensão do repasse das cotas do fundo de participação dos municípios (FPM) ou do fundo de participação dos estados (FPE) até que a situação de transparência seja normalizada
+>
+> - D) decretação automática de intervenção federal no estado ou município inadimplente, com vistas ao restabelecimento da moralidade administrativa
+>
+> - E) responsabilização pessoal do chefe do Poder Executivo por crime de responsabilidade, com seu afastamento cautelar imediato do cargo até a regularização da situação no portal da transparência
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 73-C** · LC 101/2000
+>
+> 📌 O ente que descumpre a transparência fica impedido de receber ==transferências voluntárias==, e não ~~suspensão de FPM/FPE~~, intervenção ou multa pessoal.
+>
+> 🔑 transferências voluntárias · Lei de Responsabilidade Fiscal · sanção institucional · fundo de participação
+>
+> 🪤 Confundir sanção ao ente com punição pessoal ao gestor ou suspensão de fundos constitucionais de participação.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a lei não prevê multa diária pessoal ao gestor nesses termos.
+>
+> - Letra C: Errada; a sanção não é a suspensão de FPM ou FPE, mas o impedimento de transferências voluntárias.
+>
+> - Letra D: Errada; não há intervenção federal automática por descumprimento de transparência.
+>
+> - Letra E: Errada; a sanção institucional ao ente não é afastamento cautelar do chefe do Executivo.
+>
+> 💡 Sanção ao ente: sem transferência voluntária.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Com base nas disposições da Lei Complementar n.º 131/2009 (Lei da Transparência), julgue o próximo item. A legitimidade para denunciar o descumprimento das normas definidas na Lei de Responsabilidade Fiscal a um tribunal de contas é conferida a qualquer cidadão, partido político, associação ou sindicato. **Gabarito:** Certo. **Justificativa:** Qualquer cidadão, partido político, associação ou sindicato é parte legítima para denunciar descumprimento da LRF ao tribunal de contas.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Com base nas disposições da Lei Complementar n.º 131/2009 (Lei da Transparência), julgue o próximo item. A legitimidade para denunciar o descumprimento das normas definidas na Lei de Responsabilidade Fiscal a um tribunal de contas é conferida a qualquer cidadão, partido político, associação ou sindicato.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 73-A** · LC 101/2000
+>
+> 📌 Qualquer ==cidadão==, partido político, associação ou sindicato é parte legítima para denunciar descumprimento da LRF ao tribunal de contas.
+>
+> 🔑 cidadão · partido político · associação · sindicato
+>
 
 > **Pegadinha provável:** Confundir sanção ao ente com punição pessoal ao gestor ou suspensão de fundos constitucionais de participação.
 
@@ -4767,20 +10436,37 @@ Parágrafo único. O relatório também será assinado pelas autoridades respons
 § 2º O descumprimento dos prazos previstos neste artigo impedirá, até que a situação seja regularizada, que o Poder ou órgão referido no art. 20 receba transferências voluntárias e contrate ==operações de crédito==, exceto as destinadas ao pagamento da dívida mobiliária. (Redação dada pela Lei Complementar nº 178, de 2021) (Vigência) Seção III — Do Relatório Resumido da ==Execução Orçamentária==
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** A respeito dos controles interno e externo das contas públicas, julgue o próximo item conforme a jurisprudência do STF. Não conflita com a garantia constitucional de autonomia política dos entes federativos a regra contida na LRF segundo a qual os estados e municípios devem encaminhar ao Poder Executivo da União, para fins de consolidação e divulgação, os dados relativos às contas públicas estaduais e municipais. **Gabarito:** Certo. **Justificativa:** A exigência de enviar dados ao Executivo da União para consolidação e divulgação não ofende a autonomia dos entes.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> A respeito dos controles interno e externo das contas públicas, julgue o próximo item conforme a jurisprudência do STF. Não conflita com a garantia constitucional de autonomia política dos entes federativos a regra contida na LRF segundo a qual os estados e municípios devem encaminhar ao Poder Executivo da União, para fins de consolidação e divulgação, os dados relativos às contas públicas estaduais e municipais.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 51** · LC 101/2000
+>
+> 📌 A exigência de enviar dados ao Executivo da União para ==consolidação== e divulgação não ofende a autonomia dos entes.
+>
+> 🔑 estados e municípios · consolidação · autonomia política · Poder Executivo da União
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Com base na Lei de Responsabilidade Fiscal (Lei Complementar n.º 101/2000), julgue o item a seguir. Caso os estados, o Distrito Federal e os municípios deixem de disponibilizar suas informações e seus dados contábeis, orçamentários e fiscais conforme periodicidade, formato e sistema estabelecidos pelo órgão central de contabilidade da União, eles ficarão vedados de contratar operações de crédito, exceto as destinadas ao pagamento da dívida mobiliária. **Gabarito:** Certo. **Justificativa:** O ente que não disponibiliza dados ao órgão central de contabilidade da União fica impedido de contratar operações de crédito, salvo para a dívida mobiliária.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Com base na Lei de Responsabilidade Fiscal (Lei Complementar n.º 101/2000), julgue o item a seguir. Caso os estados, o Distrito Federal e os municípios deixem de disponibilizar suas informações e seus dados contábeis, orçamentários e fiscais conforme periodicidade, formato e sistema estabelecidos pelo órgão central de contabilidade da União, eles ficarão vedados de contratar operações de crédito, exceto as destinadas ao pagamento da dívida mobiliária.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 51** · LC 101/2000
+>
+> 📌 O ente que não disponibiliza dados ao ==órgão central de contabilidade da União== fica impedido de contratar operações de crédito, salvo para a ==dívida mobiliária==.
+>
+> 🔑 órgão central de contabilidade da União · operações de crédito · dívida mobiliária · periodicidade, formato e sistema
+>
 
 **Palavras-chave:** relatório de gestão fiscal · operações de crédito · transparência · execução orçamentária · meios eletrônicos · tribunais de contas · dívida consolidada · despesas com pessoal
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (28), 2024 (22), 2026 (19), 2023 (11) — total 80 |
-| NC UFPR | 2013 (2) — total 2 |
-| Gran Cursos Online | 2026 (1) — total 1 |
-| FCC | 2016 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -4857,9 +10543,79 @@ II - a Estados entende-se considerado o Distrito Federal;
 III - a Tribunais de Contas estão incluídos: Tribunal de Contas da União, Tribunal de Contas do Estado e, quando houver, Tribunal de Contas dos Municípios e Tribunal de Contas do Município.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** À luz da Lei de Responsabilidade Fiscal (LRF), assinale a opção correta. - A) A criação ou expansão de despesa obrigatória de caráter continuado dispensa a estimativa do impacto orçamentário-financeiro quando houver previsão genérica na lei orçamentária anual, desde que o montante total anual da despesa esteja dentro do limite de gasto estabelecido pela lei. - B) Para fins de controle fiscal, a despesa total com pessoal de cada ente federativo não poderá exceder 60% da receita corrente líquida, sendo vedada a fixação de limites distintos para estados e municípios. - C) As exigências de transparência da gestão fiscal se restringem à publicação do relatório resumido da execução orçamentária e do relatório de gestão fiscal, dispensada a disponibilização eletrônica de informações em tempo real. - D) A ação planejada da gestão fiscal, prevista na LRF, materializa-se no plano plurianual, na le **Gabarito:** D. **Justificativa:** A ação planejada da gestão fiscal materializa-se em PPA, LDO e LOA integrados e compatíveis, e não em limites únicos ou dispensas de transparência.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> À luz da Lei de Responsabilidade Fiscal (LRF), assinale a opção correta.
+>
+> - A) A criação ou expansão de despesa obrigatória de caráter continuado dispensa a estimativa do impacto orçamentário-financeiro quando houver previsão genérica na lei orçamentária anual, desde que o montante total anual da despesa esteja dentro do limite de gasto estabelecido pela lei.
+>
+> - B) Para fins de controle fiscal, a despesa total com pessoal de cada ente federativo não poderá exceder 60% da receita corrente líquida, sendo vedada a fixação de limites distintos para estados e municípios.
+>
+> - C) As exigências de transparência da gestão fiscal se restringem à publicação do relatório resumido da execução orçamentária e do relatório de gestão fiscal, dispensada a disponibilização eletrônica de informações em tempo real.
+>
+> - D) A ação planejada da gestão fiscal, prevista na LRF, materializa-se no plano plurianual, na lei de diretrizes orçamentárias e na lei orçamentária anual, instrumentos que devem ser elaborados de forma integrada e compatível entre si, de modo a viabilizar o equilíbrio entre receitas e despesas e a sustentabilidade da dívida pública.
+>
+> - E) A dívida fundada compreende os compromissos financeiros assumidos pelo ente da Federação cuja exigibilidade ocorra dentro do exercício financeiro, como os restos a pagar não processados e as operações de crédito por antecipação de receita orçamentária.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1º** ▸ **§ 1º** · LC 101/2000
+>
+> 📌 A ação planejada da gestão fiscal materializa-se em ==PPA, LDO e LOA== integrados e compatíveis, e não ~~em limites únicos~~ ou dispensas de transparência.
+>
+> 🔑 plano plurianual · lei de diretrizes orçamentárias · lei orçamentária anual · dívida fundada
+>
+> 🪤 Cuidado com as demais opções, que distorcem limites, transparência e conceito de dívida fundada.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; previsão genérica na lei orçamentária não dispensa a estimativa de impacto nem as demais exigências.
+>
+> - Letra B: Errada; os limites de pessoal variam por esfera e Poder, e a LRF fixa percentuais distintos para a União.
+>
+> - Letra C: Errada; a transparência inclui divulgação eletrônica de informações de acesso público, e não só os dois relatórios.
+>
+> - Letra E: Errada; dívida fundada tem exigibilidade superior a doze meses, e o conceito descrito corresponde à dívida flutuante.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Assinale a opção correta de acordo com a Lei de Responsabilidade Fiscal (LRF). - A) O projeto de LOA pode ser apresentado sem demonstrativo de compatibilidade com os objetivos e as metas fiscais da LDO, desde que haja anexo específico com a previsão da receita corrente líquida. - B) A reserva de contingência prevista no projeto de LOA destina-se exclusivamente à cobertura de despesas discricionárias fixadas pela administração pública ao longo do exercício financeiro. - C) A LRF estabelece normas de finanças públicas voltadas à responsabilidade na gestão fiscal, com ação planejada, transparente e com limites para resultados e endividamento. - D) Empresa estatal dependente é a empresa controlada que recebe do ente controlador recursos para despesas de capital, mesmo quando os aportes forem destinados ao aumento de participação acionária. - E) Para fins de apuração da receita corrente líqui **Gabarito:** C. **Justificativa:** A LRF estabelece normas de finanças públicas para a gestão fiscal responsável, planejada e transparente, com limites para resultados e endividamento, e não dispensa de demonstrativos.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Assinale a opção correta de acordo com a Lei de Responsabilidade Fiscal (LRF).
+>
+> - A) O projeto de LOA pode ser apresentado sem demonstrativo de compatibilidade com os objetivos e as metas fiscais da LDO, desde que haja anexo específico com a previsão da receita corrente líquida.
+>
+> - B) A reserva de contingência prevista no projeto de LOA destina-se exclusivamente à cobertura de despesas discricionárias fixadas pela administração pública ao longo do exercício financeiro.
+>
+> - C) A LRF estabelece normas de finanças públicas voltadas à responsabilidade na gestão fiscal, com ação planejada, transparente e com limites para resultados e endividamento.
+>
+> - D) Empresa estatal dependente é a empresa controlada que recebe do ente controlador recursos para despesas de capital, mesmo quando os aportes forem destinados ao aumento de participação acionária.
+>
+> - E) Para fins de apuração da receita corrente líquida dos estados, não são deduzidas as parcelas das receitas transferidas aos municípios por determinação constitucional.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1º** · LC 101/2000
+>
+> 📌 A LRF estabelece ==normas de finanças públicas== para a gestão fiscal responsável, planejada e transparente, com limites para resultados e endividamento, e não ~~dispensa de demonstrativos~~.
+>
+> 🔑 responsabilidade na gestão fiscal · ação planejada · transparente · endividamento
+>
+> 🪤 Demonstrativo de compatibilidade com a LDO é obrigatório no projeto de LOA.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o projeto de LOA deve trazer demonstrativo de compatibilidade com as metas da LDO, sem substituição por anexo de RCL.
+>
+> - Letra B: Errada; a reserva de contingência atende passivos contingentes e riscos fiscais imprevistos, não despesas discricionárias.
+>
+> - Letra D: Errada; aportes destinados a aumento de participação acionária não caracterizam empresa estatal dependente.
+>
+> - Letra E: Errada; na RCL dos estados deduzem-se as parcelas transferidas aos municípios por determinação constitucional.
+>
 
 > **Pegadinha provável:** Cuidado com as demais opções, que distorcem limites, transparência e conceito de dívida fundada.
 
@@ -4884,9 +10640,83 @@ c) na União, nos Estados e nos Municípios, a contribuição dos servidores par
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Durante a elaboração do relatório de gestão fiscal de um estado da Federação, foram incluídos no cálculo da receita corrente líquida os valores arrecadados com receitas tributárias, patrimoniais, industriais, agropecuárias, de serviços e os valores recebidos de contribuições dos servidores públicos para o custeio do regime próprio de previdência. A receita corrente líquida foi apurada somando-se as receitas arrecadadas no mês de referência e nos onze anteriores, excluídas as duplicidades. Nessa situação hipotética, de acordo com a Lei de Responsabilidade Fiscal, o referido cálculo está - A) incorreto, pois deveriam ser excluídas as receitas patrimoniais, por não serem receitas correntes, e sim de investimento. - B) incorreto, pois as receitas agropecuárias e industriais não devem integrar o orçamento público, visto que oriundas de atividades de exploração do patrimônio próprio do estado. **Gabarito:** E. **Justificativa:** Na RCL, a contribuição do servidor para o regime próprio de previdência é deduzida, e não somada ao cálculo; o restante do cálculo está certo.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Durante a elaboração do relatório de gestão fiscal de um estado da Federação, foram incluídos no cálculo da receita corrente líquida os valores arrecadados com receitas tributárias, patrimoniais, industriais, agropecuárias, de serviços e os valores recebidos de contribuições dos servidores públicos para o custeio do regime próprio de previdência. A receita corrente líquida foi apurada somando-se as receitas arrecadadas no mês de referência e nos onze anteriores, excluídas as duplicidades. Nessa situação hipotética, de acordo com a Lei de Responsabilidade Fiscal, o referido cálculo está
+>
+> - A) incorreto, pois deveriam ser excluídas as receitas patrimoniais, por não serem receitas correntes, e sim de investimento.
+>
+> - B) incorreto, pois as receitas agropecuárias e industriais não devem integrar o orçamento público, visto que oriundas de atividades de exploração do patrimônio próprio do estado.
+>
+> - C) incorreto, pois o período de cálculo de apuração deve restringir-se ao ano civil.
+>
+> - D) correto, pois todas as receitas arrecadadas pelo ente devem compor a receita corrente líquida.
+>
+> - E) incorreto, pois o recolhimento das contribuições dos servidores para o regime próprio de previdência deve ser excluído do cálculo.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** ▸ **IV** · LC 101/2000
+>
+> 📌 Na RCL, a contribuição do servidor para o ==regime próprio de previdência== é deduzida, e não ~~somada~~ ao cálculo; o restante do cálculo está certo.
+>
+> 🔑 receita corrente líquida · contribuições dos servidores · regime próprio de previdência · onze anteriores
+>
+> 🪤 Receitas patrimoniais, industriais e agropecuárias são receitas correntes e entram na RCL; o erro está só nas contribuições do RPPS.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; receitas patrimoniais são receitas correntes e integram a RCL.
+>
+> - Letra B: Errada; receitas agropecuárias e industriais são receitas correntes e compõem a RCL.
+>
+> - Letra C: Errada; o período é de doze meses, e não o ano civil.
+>
+> - Letra D: Errada; nem todas as receitas entram, pois há deduções legais, como a contribuição do RPPS.
+>
+> 💡 RCL: 12 meses; contribuição do RPPS sai.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Assinale a opção correta de acordo com o disposto na Lei de Responsabilidade Fiscal. - A) Para a apuração da despesa total com pessoal, deve ser observada, sem ressalvas, a remuneração líquida do servidor. - B) É permitido, em caráter excepcional, consignar na lei orçamentária anual crédito com dotação ilimitada. - C) A receita corrente líquida será apurada somando-se as receitas arrecadadas no mês em referência e nos onze anteriores, excluídas as duplicidades. - D) Os recursos legalmente vinculados a finalidade específica poderão ser utilizados para atender objeto alheio à sua vinculação, desde que sua utilização seja devidamente justificada. - E) O Poder Executivo fica obrigado a demonstrar e avaliar o cumprimento das metas fiscais a cada semestre, sempre ao final dos meses de junho e dezembro. **Gabarito:** C. **Justificativa:** A receita corrente líquida soma as receitas do mês de referência e dos onze meses anteriores, excluídas duplicidades, e não apenas o mês corrente.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Assinale a opção correta de acordo com o disposto na Lei de Responsabilidade Fiscal.
+>
+> - A) Para a apuração da despesa total com pessoal, deve ser observada, sem ressalvas, a remuneração líquida do servidor.
+>
+> - B) É permitido, em caráter excepcional, consignar na lei orçamentária anual crédito com dotação ilimitada.
+>
+> - C) A receita corrente líquida será apurada somando-se as receitas arrecadadas no mês em referência e nos onze anteriores, excluídas as duplicidades.
+>
+> - D) Os recursos legalmente vinculados a finalidade específica poderão ser utilizados para atender objeto alheio à sua vinculação, desde que sua utilização seja devidamente justificada.
+>
+> - E) O Poder Executivo fica obrigado a demonstrar e avaliar o cumprimento das metas fiscais a cada semestre, sempre ao final dos meses de junho e dezembro.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** ▸ **§ 3º** · LC 101/2000
+>
+> 📌 A ==receita corrente líquida== soma as receitas do mês de referência e dos onze meses anteriores, excluídas duplicidades, e não ~~apenas o mês corrente~~.
+>
+> 🔑 receita corrente líquida · onze anteriores · duplicidades · dotação ilimitada
+>
+> 🪤 Parece que vinculação admite justificativa ou que dotação ilimitada é possível, mas ambas são vedadas.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a despesa com pessoal considera a remuneração bruta, sem dedução ou retenção.
+>
+> - Letra B: Errada; a dotação ilimitada é vedada, sem exceção.
+>
+> - Letra D: Errada; recursos vinculados só podem ser usados no objeto da vinculação, e a justificativa não altera isso.
+>
+> - Letra E: Errada; a avaliação das metas é quadrimestral, em audiência pública, e não semestral.
+>
+> 💡 Mês atual + 11 anteriores = 12 meses.
+>
 
 > **Pegadinha provável:** Receitas patrimoniais, industriais e agropecuárias são receitas correntes e entram na RCL; o erro está só nas contribuições do RPPS.
 
@@ -4895,9 +10725,61 @@ c) na União, nos Estados e nos Municípios, a contribuição dos servidores par
 **Art. 73.** As infrações dos dispositivos desta Lei Complementar serão punidas segundo o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal); a Lei nº 1.079, de 10 de abril de 1950; o Decreto-Lei nº 201, de 27 de fevereiro de 1967; a Lei nº 8.429, de 2 de junho de 1992; e demais normas da legislação pertinente.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** À luz das disposições finais e transitórias constantes no Capítulo X da Lei de Responsabilidade Fiscal (LRF), assinale a opção correta. - A) A constatação de infrações às normas da LRF somente pode ser apurada de ofício pelos tribunais de contas, sendo vedada a atuação de cidadãos ou entidades da sociedade civil. - B) Durante a vigência de calamidade pública reconhecida pelo Poder Legislativo municipal, ficam afastadas todas as normas de transparência, controle e fiscalização previstas na LRF. - C) Lei municipal pode estabelecer limites inferiores aos previstos na LRF para a dívida consolidada e mobiliária, operações de crédito e concessão de garantias. - D) O município pode custear despesas de competência de outro ente federativo por meio de transferência financeira direta, independentemente de autorização legislativa específica, desde que haja interesse público local devidamente justif **Gabarito:** C. **Justificativa:** A lei municipal pode fixar limites inferiores aos da LRF para dívida e garantias; a denúncia ao tribunal de contas cabe a qualquer cidadão, e não só a filiados.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> À luz das disposições finais e transitórias constantes no Capítulo X da Lei de Responsabilidade Fiscal (LRF), assinale a opção correta.
+>
+> - A) A constatação de infrações às normas da LRF somente pode ser apurada de ofício pelos tribunais de contas, sendo vedada a atuação de cidadãos ou entidades da sociedade civil.
+>
+> - B) Durante a vigência de calamidade pública reconhecida pelo Poder Legislativo municipal, ficam afastadas todas as normas de transparência, controle e fiscalização previstas na LRF.
+>
+> - C) Lei municipal pode estabelecer limites inferiores aos previstos na LRF para a dívida consolidada e mobiliária, operações de crédito e concessão de garantias.
+>
+> - D) O município pode custear despesas de competência de outro ente federativo por meio de transferência financeira direta, independentemente de autorização legislativa específica, desde que haja interesse público local devidamente justificado.
+>
+> - E) Qualquer cidadão, desde que filiado a partido político, associação ou sindicato, é parte legítima para denunciar ao tribunal de contas do respectivo estado e ao órgão competente do Ministério Público o descumprimento das prescrições estabelecidas na LRF.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 73** · LC 101/2000
+>
+> 📌 A lei municipal pode fixar limites ==inferiores== aos da LRF para dívida e garantias; a denúncia ao tribunal de contas cabe a qualquer cidadão, e não ~~só a filiados~~.
+>
+> 🔑 limites inferiores · dívida consolidada · concessão de garantias · lei municipal
+>
+> 🪤 Todas as demais alternativas distorcem regras de legitimidade, calamidade e transferências.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a LRF admite denúncia por qualquer cidadão, partido, associação ou sindicato, não só apuração de ofício.
+>
+> - Letra B: Errada; a calamidade afasta metas e limitação de empenho, não as normas de transparência e fiscalização.
+>
+> - Letra D: Errada; custear despesa de outro ente exige autorização na LDO e na lei orçamentária, além de convênio ou acordo.
+>
+> - Letra E: Errada; a legitimidade é de qualquer cidadão, partido, associação ou sindicato, sem exigir filiação.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Com referência ao direito financeiro e às definições legais aplicáveis, julgue o item seguinte. A Lei de Responsabilidade Fiscal contém tipos penais específicos para as infrações dos seus dispositivos. **Gabarito:** Errado. **Justificativa:** A LRF não contém tipos penais; as infrações fiscais são tipificadas em lei própria e no Código Penal, e não na LRF.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Com referência ao direito financeiro e às definições legais aplicáveis, julgue o item seguinte. A Lei de Responsabilidade Fiscal contém tipos penais específicos para as infrações dos seus dispositivos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 73** · LC 101/2000
+>
+> 📌 A LRF ==não contém== tipos penais; as infrações fiscais são tipificadas em ~~lei própria~~ e no Código Penal, e não na LRF.
+>
+> 🔑 tipos penais · Lei de Responsabilidade Fiscal · infrações · direito financeiro
+>
+> ⚠️ Os crimes contra as finanças públicas foram tipificados pela Lei 10.028/2000.
+>
+> 💡 Crime fiscal está em lei à parte.
+>
 
 > **Pegadinha provável:** Todas as demais alternativas distorcem regras de legitimidade, calamidade e transferências.
 
@@ -4906,7 +10788,20 @@ c) na União, nos Estados e nos Municípios, a contribuição dos servidores par
 **Art. 3º** (VETADO) Seção II — Da Lei de Diretrizes Orçamentárias
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** A respeito da Lei de Responsabilidade Fiscal (LRF), da fiscalização e do controle externo dos orçamentos e das finanças públicas na Constituição Federal de 1988 (CF), julgue o item a seguir. A LRF é aplicável às empresas públicas dependentes, impondo-lhes que, ao firmarem contratos de gestão, incluam em seus balanços trimestrais nota explicativa informando a venda de bens, prestação de serviços ou concessão de empréstimos com condições diferentes das vigentes no mercado. **Gabarito:** Certo. **Justificativa:** A LRF alcança a empresa estatal dependente, que deve incluir nota explicativa em balanços trimestrais sobre operações em condições diferentes das de mercado.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> A respeito da Lei de Responsabilidade Fiscal (LRF), da fiscalização e do controle externo dos orçamentos e das finanças públicas na Constituição Federal de 1988 (CF), julgue o item a seguir. A LRF é aplicável às empresas públicas dependentes, impondo-lhes que, ao firmarem contratos de gestão, incluam em seus balanços trimestrais nota explicativa informando a venda de bens, prestação de serviços ou concessão de empréstimos com condições diferentes das vigentes no mercado.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · LC 101/2000
+>
+> 📌 A LRF alcança a ==empresa estatal dependente==, que deve incluir nota explicativa em ==balanços trimestrais== sobre operações em condições diferentes das de mercado.
+>
+> 🔑 empresas públicas dependentes · contratos de gestão · balanços trimestrais · nota explicativa
+>
 
 **Art. 65 · LC 101**
 
@@ -4933,7 +10828,44 @@ II - serão dispensados os limites e afastadas as vedações e sanções previst
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Um município do estado do Paraná foi atingido por uma forte tempestade de granizo que destelhou casas, destruiu a cobertura de escolas e de prédios públicos e afetou sua infraestrutura de energia elétrica e de fornecimento de água potável. Diante dessa situação, a Assembleia Legislativa do Estado publicou decreto reconhecendo a calamidade pública naquele município. Considerando essa situação hipotética, assinale a opção correta, de acordo com a Lei de Responsabilidade Fiscal. - A) O município estará dispensado do atingimento dos resultados fiscais enquanto perdurar a calamidade pública, bem como do cumprimento dos requisitos para criar ação governamental que cause aumento de despesa pública, desde que ela seja destinada ao combate à calamidade pública. - B) O município estará dispensado do atingimento dos resultados fiscais enquanto perdurar a calamidade pública, mas não estará dispensad **Gabarito:** B. **Justificativa:** Em calamidade reconhecida pela Assembleia, o município fica dispensado dos resultados fiscais, mas não dos requisitos para criar despesa, e não dispensado de ambos.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Um município do estado do Paraná foi atingido por uma forte tempestade de granizo que destelhou casas, destruiu a cobertura de escolas e de prédios públicos e afetou sua infraestrutura de energia elétrica e de fornecimento de água potável. Diante dessa situação, a Assembleia Legislativa do Estado publicou decreto reconhecendo a calamidade pública naquele município. Considerando essa situação hipotética, assinale a opção correta, de acordo com a Lei de Responsabilidade Fiscal.
+>
+> - A) O município estará dispensado do atingimento dos resultados fiscais enquanto perdurar a calamidade pública, bem como do cumprimento dos requisitos para criar ação governamental que cause aumento de despesa pública, desde que ela seja destinada ao combate à calamidade pública.
+>
+> - B) O município estará dispensado do atingimento dos resultados fiscais enquanto perdurar a calamidade pública, mas não estará dispensado do cumprimento dos requisitos para criar ação governamental que cause aumento de despesa pública, ainda que ela seja destinada ao combate à calamidade pública.
+>
+> - C) A contagem dos prazos para atingimento dos limites de despesa com pessoal no município será suspensa, mas ele não estará dispensado do atingimento dos resultados fiscais, enquanto perdurar a calamidade pública.
+>
+> - D) A contagem dos prazos para atingimento dos limites de despesa com pessoal no município será suspensa, enquanto perdurar a calamidade pública, e ele estará dispensado do cumprimento dos requisitos para criar ação governamental que cause aumento de despesa pública, desde que ela seja destinada ao combate à calamidade pública.
+>
+> - E) O município não estará dispensado do atingimento dos resultados fiscais enquanto perdurar a calamidade pública, mas estará dispensado do cumprimento dos requisitos para criar ação governamental que cause aumento de despesa pública, desde que ela seja destinada ao combate à calamidade pública.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 65** · LC 101/2000
+>
+> 📌 Em calamidade reconhecida pela Assembleia, o município fica ==dispensado dos resultados fiscais==, mas não dos requisitos para criar despesa, e não ~~dispensado de ambos~~.
+>
+> 🔑 calamidade pública · resultados fiscais · ação governamental · aumento de despesa
+>
+> ⚠️ A dispensa dos requisitos para criar despesa vale para calamidade de âmbito nacional.
+>
+> 🪤 Prazos de pessoal suspensos não significam dispensa dos requisitos de nova despesa.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a dispensa dos requisitos de criação de despesa não alcança município em calamidade reconhecida pela Assembleia.
+>
+> - Letra C: Errada; durante a calamidade o ente fica dispensado do atingimento dos resultados fiscais.
+>
+> - Letra D: Errada; não há dispensa dos requisitos para criar ação governamental de aumento de despesa nesse caso.
+>
+> - Letra E: Errada; o ente fica dispensado dos resultados fiscais, mas não dos requisitos de criação de despesa.
+>
 
 > **Pegadinha provável:** Prazos de pessoal suspensos não significam dispensa dos requisitos de nova despesa.
 
@@ -4968,7 +10900,42 @@ b) da compensação financeira de que trata o § 9º do art. 201 da Constituiç�
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** Um dos maiores avanços nas finanças públicas brasileiras veio com a Lei Complementar n.º 101/2000, a Lei de Responsabilidade Fiscal (LRF). Assinale a opção em que é indicada uma das mudanças introduzidas pela LRF para as finanças públicas. - A) criação das obrigações reajustáveis do Tesouro Nacional (ORTN) - B) limitação dos gastos da União com pessoal a até 50% da receita corrente líquida - C) proibição da emissão de títulos públicos por estados e municípios - D) criação da lei de diretrizes orçamentárias (LDO) - E) estabelecimento do Banco Central do Brasil como autoridade monetária **Gabarito:** B. **Justificativa:** A LRF limita a despesa com pessoal da União a 50% da receita corrente líquida, e não proíbe títulos de estados e municípios.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> Um dos maiores avanços nas finanças públicas brasileiras veio com a Lei Complementar n.º 101/2000, a Lei de Responsabilidade Fiscal (LRF). Assinale a opção em que é indicada uma das mudanças introduzidas pela LRF para as finanças públicas.
+>
+> - A) criação das obrigações reajustáveis do Tesouro Nacional (ORTN)
+>
+> - B) limitação dos gastos da União com pessoal a até 50% da receita corrente líquida
+>
+> - C) proibição da emissão de títulos públicos por estados e municípios
+>
+> - D) criação da lei de diretrizes orçamentárias (LDO)
+>
+> - E) estabelecimento do Banco Central do Brasil como autoridade monetária
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 19** ▸ **I** · LC 101/2000
+>
+> 📌 A LRF limita a despesa com pessoal da União a ==50% da receita corrente líquida==, e não ~~proíbe títulos~~ de estados e municípios.
+>
+> 🔑 gastos da União com pessoal · 50% · receita corrente líquida · LRF
+>
+> 🪤 Instrumentos anteriores à LRF, como LDO e ORTN, confundem a questão.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; as ORTN são anteriores, criadas na década de 1960, e não têm relação com a LRF.
+>
+> - Letra C: Errada; a LRF disciplina a dívida mobiliária de estados e municípios, sem proibir a emissão.
+>
+> - Letra D: Errada; a LDO foi instituída pela Constituição de 1988, antes da LRF.
+>
+> - Letra E: Errada; o Banco Central foi estabelecido como autoridade monetária bem antes da LRF.
+>
 
 > **Pegadinha provável:** Instrumentos anteriores à LRF, como LDO e ORTN, confundem a questão.
 
@@ -4997,7 +10964,44 @@ V - conterá, em anexo, a estimativa das despesas financeiras e das despesas pri
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Com base nas disposições da Lei Complementar n.º 101/2000 (Lei de Responsabilidade Fiscal – LRF), assinale a opção correta. - A) O contingenciamento de despesas decorrente da queda de arrecadação poderá alcançar o auxílio financeiro instituído por lei e destinado às famílias mais carentes, apesar da finalidade nobre desse benefício social. - B) A LRF aplica-se a toda a administração direta e indireta da União, dos estados, do Distrito Federal e dos municípios. - C) A reserva de contingência pode ser utilizada para o pagamento de restos a pagar que excederem as disponibilidades de caixa ao final do exercício. - D) Todas as despesas relativas à dívida pública, contratual ou mobiliária, constarão da LOA, porém o refinanciamento da dívida deverá constar separadamente na LOA e nas leis de créditos adicionais. - E) No cálculo da receita corrente líquida dos municípios, serão deduzidos os valor **Gabarito:** D. **Justificativa:** Despesas da dívida constam da LOA, mas o refinanciamento consta separadamente na LOA e nas leis de crédito adicional, e não junto às demais.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Com base nas disposições da Lei Complementar n.º 101/2000 (Lei de Responsabilidade Fiscal – LRF), assinale a opção correta.
+>
+> - A) O contingenciamento de despesas decorrente da queda de arrecadação poderá alcançar o auxílio financeiro instituído por lei e destinado às famílias mais carentes, apesar da finalidade nobre desse benefício social.
+>
+> - B) A LRF aplica-se a toda a administração direta e indireta da União, dos estados, do Distrito Federal e dos municípios.
+>
+> - C) A reserva de contingência pode ser utilizada para o pagamento de restos a pagar que excederem as disponibilidades de caixa ao final do exercício.
+>
+> - D) Todas as despesas relativas à dívida pública, contratual ou mobiliária, constarão da LOA, porém o refinanciamento da dívida deverá constar separadamente na LOA e nas leis de créditos adicionais.
+>
+> - E) No cálculo da receita corrente líquida dos municípios, serão deduzidos os valores do imposto de renda retido na fonte dos seus servidores públicos municipais.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5º** ▸ **§ 1º** · LC 101/2000
+>
+> 📌 Despesas da dívida constam da LOA, mas o ==refinanciamento== consta separadamente na LOA e nas leis de crédito adicional, e não ~~junto às demais~~.
+>
+> 🔑 reserva de contingência · refinanciamento da dívida · receita corrente líquida · restos a pagar
+>
+> 🪤 Reserva de contingência não paga restos a pagar e o IRRF dos servidores não é deduzido da RCL municipal.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a limitação de empenho não alcança despesas que constituam obrigações constitucionais e legais do ente.
+>
+> - Letra B: Errada; empresas estatais não dependentes ficam fora do alcance da LRF.
+>
+> - Letra C: Errada; a reserva de contingência atende riscos e eventos fiscais imprevistos, e não restos a pagar.
+>
+> - Letra E: Errada; o imposto de renda retido dos servidores pertence ao município e integra a receita corrente líquida.
+>
+> 💡 Refinanciamento aparece em destaque.
+>
 
 > **Pegadinha provável:** Reserva de contingência não paga restos a pagar e o IRRF dos servidores não é deduzido da RCL municipal.
 
@@ -5008,17 +11012,48 @@ V - conterá, em anexo, a estimativa das despesas financeiras e das despesas pri
 Parágrafo único. É vedada a realização de transferências voluntárias para o ente que não observe o disposto no caput, no que se refere aos impostos.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Considerando a abrangência e o alcance da Lei Complementar n.º 101/2000 (Lei de Responsabilidade Fiscal — LRF) e os controles inerentes ao ambiente da administração pública, assinale a opção correta. - A) O total da receita corrente líquida dos municípios é a diferença entre as receitas públicas recolhidas e as parcelas entregues aos estados por previsão constitucional. - B) A aquiescência do chefe do Poder Executivo federal é requisito para que o Congresso Nacional apure denúncia anônima que comunique irregularidades na gestão de renúncias de receitas. - C) Sistematizar níveis de operações garante controle satisfatório das transações autorizadas ou aprovadas pelos escalões com alçada formalizada para deferir repasse de recursos e ordenar a execução de projetos. - D) O ente público garante a predominância de seu interesse na arrecadação fiscal ao assegurar que todos os tributos criados,  **Gabarito:** D. **Justificativa:** Gestão fiscal responsável exige efetiva arrecadação de todos os tributos da competência do ente, em convergência com a lei e o equilíbrio das contas, e não dispensa de cobrança.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Considerando a abrangência e o alcance da Lei Complementar n.º 101/2000 (Lei de Responsabilidade Fiscal — LRF) e os controles inerentes ao ambiente da administração pública, assinale a opção correta.
+>
+> - A) O total da receita corrente líquida dos municípios é a diferença entre as receitas públicas recolhidas e as parcelas entregues aos estados por previsão constitucional.
+>
+> - B) A aquiescência do chefe do Poder Executivo federal é requisito para que o Congresso Nacional apure denúncia anônima que comunique irregularidades na gestão de renúncias de receitas.
+>
+> - C) Sistematizar níveis de operações garante controle satisfatório das transações autorizadas ou aprovadas pelos escalões com alçada formalizada para deferir repasse de recursos e ordenar a execução de projetos.
+>
+> - D) O ente público garante a predominância de seu interesse na arrecadação fiscal ao assegurar que todos os tributos criados, convergentes com as exigências das legislações tributárias, ratifiquem o equilíbrio das contas públicas.
+>
+> - E) O demonstrativo da compatibilidade da programação dos orçamentos contempla, entre outras, as metas de inflação para o exercício subsequente, necessárias ao cumprimento das metas fiscais.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** · LC 101/2000
+>
+> 📌 Gestão fiscal responsável exige ==efetiva arrecadação== de todos os tributos da competência do ente, em convergência com a lei e o equilíbrio das contas, e não ~~dispensa de cobrança~~.
+>
+> 🔑 receita corrente líquida · equilíbrio das contas públicas · renúncias de receitas · tributos
+>
+> 🪤 As demais opções trazem conceitos de RCL, denúncia e controle que não correspondem à LRF.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a RCL municipal deduz contribuições de servidores e compensação previdenciária, e não repasses a estados.
+>
+> - Letra B: Errada; a fiscalização do Legislativo e dos controles não depende de aquiescência do chefe do Executivo.
+>
+> - Letra C: Errada; estruturar alçadas formais não garante controle satisfatório sem verificação efetiva das operações.
+>
+> - Letra E: Errada; o demonstrativo liga a programação às metas fiscais da LDO, e metas de inflação não são seu conteúdo.
+>
+> 💡 Competência tributária se exerce por inteiro.
+>
 
 > **Pegadinha provável:** As demais opções trazem conceitos de RCL, denúncia e controle que não correspondem à LRF.
 
 **Palavras-chave:** receita corrente líquida · equilíbrio das contas públicas · onze anteriores · transferências constitucionais · ação planejada e transparente · prevenção de riscos · despesas com pessoal · custeio em geral
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (18), 2023 (8), 2025 (5), 2026 (2) — total 33 |
 
 **O que a banca cobra**
 
@@ -5103,9 +11138,57 @@ IX - condições e limites para concessão, ampliação ou prorrogação de ince
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2012:** Com relação a empréstimos públicos, julgue o item seguinte. Compete à União estabelecer a política a respeito dos empréstimos públicos e fiscalizar as operações de crédito realizadas. **Gabarito:** Certo. **Justificativa:** Compete à União fixar a política de empréstimos públicos e fiscalizar as operações de crédito.
+> **Como já foi cobrado — CEBRASPE / 2012**
+>
+> Com relação a empréstimos públicos, julgue o item seguinte. Compete à União estabelecer a política a respeito dos empréstimos públicos e fiscalizar as operações de crédito realizadas.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 163** · CF/88
+>
+> 📌 Compete à ==União== fixar a política de empréstimos públicos e fiscalizar as operações de crédito.
+>
+> 🔑 União · empréstimos públicos · operações de crédito
+>
 
-> **Como já foi cobrado — PLANEXCON / 2022:** Como se pode conceituar crédito público: - A) Contrato administrativo pelo qual o ente público recebe um específico valor, reconhecendo em contrapartida, a obrigação de restituí-lo com acréscimos de juros, no prazo estabelecido. - B) Contrato administrativo firmado entre o ente público e um banco provado, com valor específico, se obrigando a pagar em determinado prazo, sem acréscimo de juros. - C) Contrato administrativo onde a quantia que o ente público tomou como empréstimo, deve ser restituída em parte, com juros e correção no prazo determinado no mesmo. - D) Contrato administrativo em que o ente público compromete-se a pagar, de uma só vez o valor contratado, sem que precise reconhecer a obrigação de pagar o mesmo. - E) Empréstimo tomado pelo ente público, com empresa privada, se comprometendo a pagar de acordo com a arrecadação do ente. **Gabarito:** A. **Justificativa:** Crédito público é contrato em que o ente recebe valor e se obriga a restituí-lo com juros, no prazo, e não sem juros.
+> **Como já foi cobrado — PLANEXCON / 2022**
+>
+> Como se pode conceituar crédito público:
+>
+> - A) Contrato administrativo pelo qual o ente público recebe um específico valor, reconhecendo em contrapartida, a obrigação de restituí-lo com acréscimos de juros, no prazo estabelecido.
+>
+> - B) Contrato administrativo firmado entre o ente público e um banco provado, com valor específico, se obrigando a pagar em determinado prazo, sem acréscimo de juros.
+>
+> - C) Contrato administrativo onde a quantia que o ente público tomou como empréstimo, deve ser restituída em parte, com juros e correção no prazo determinado no mesmo.
+>
+> - D) Contrato administrativo em que o ente público compromete-se a pagar, de uma só vez o valor contratado, sem que precise reconhecer a obrigação de pagar o mesmo.
+>
+> - E) Empréstimo tomado pelo ente público, com empresa privada, se comprometendo a pagar de acordo com a arrecadação do ente.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 163** · CF/88
+>
+> 📌 Crédito público é ==contrato== em que o ente recebe valor e se obriga a restituí-lo com juros, no prazo, e não ~~sem juros~~.
+>
+> 🔑 crédito público · contrato administrativo · restituí-lo · juros
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; no crédito público há juros.
+>
+> - Letra C: Errada; a restituição é integral, não parcial.
+>
+> - Letra D: Errada; há reconhecimento da obrigação de pagar.
+>
+> - Letra E: Errada; o crédito público não depende da arrecadação.
+>
+> 💡 Crédito público = empréstimo com devolução e juros.
+>
 
 **Art. 3 · Lei 4.320**
 
@@ -5114,9 +11197,37 @@ IX - condições e limites para concessão, ampliação ou prorrogação de ince
 Parágrafo único. Não se consideram para os fins deste artigo as operações de crédito por antecipação da receita, as emissões de papel-moeda e outras entradas compensatórias, no ativo e passivo financeiros . (Veto rejeitado no DOU, de 5.5.1964)
 
 
-> **Como já foi cobrado — CEBRASPE / 2013:** Acerca das atividades financeiras realizadas pelo Estado, julgue o item a seguir. A criação de crédito público é um dos processos utilizados pelo Estado para obtenção de receita pública. **Gabarito:** Certo. **Justificativa:** O crédito público (empréstimos) é meio de obtenção de receita pública pelo Estado, ao lado da receita tributária e patrimonial.
+> **Como já foi cobrado — CEBRASPE / 2013**
+>
+> Acerca das atividades financeiras realizadas pelo Estado, julgue o item a seguir. A criação de crédito público é um dos processos utilizados pelo Estado para obtenção de receita pública.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · Lei 4.320/1964
+>
+> 📌 O ==crédito público== (empréstimos) é meio de obtenção de receita pública pelo Estado, ao lado da receita tributária e patrimonial.
+>
+> 🔑 crédito público · receita pública · Estado
+>
+> ⚠️ Doutrinariamente, é receita de natureza não originária e entra como ingresso (receita de capital).
+>
 
-> **Como já foi cobrado — SSOA UFBA / 2008:** Para atender às obrigações definidas constitucionalmente, o Estado necessita de recursos. Com base no conhecimento dessas necessidades, que estão retratadas, no diagrama, pelas letras A, B, C e D, é correto afirmar: No que se refere a C, a gestão dos recursos obtidos é feita através dos créditos extraordinários. **Gabarito:** Errado. **Justificativa:** Créditos extraordinários atendem despesas urgentes e imprevisíveis; não são meio de gestão dos recursos obtidos.
+> **Como já foi cobrado — SSOA UFBA / 2008**
+>
+> Para atender às obrigações definidas constitucionalmente, o Estado necessita de recursos. Com base no conhecimento dessas necessidades, que estão retratadas, no diagrama, pelas letras A, B, C e D, é correto afirmar: No que se refere a C, a gestão dos recursos obtidos é feita através dos créditos extraordinários.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · Lei 4.320/1964
+>
+> 📌 Créditos extraordinários atendem despesas ==urgentes e imprevisíveis==; não são meio de ~~gestão dos recursos obtidos~~.
+>
+> 🔑 gestão dos recursos · créditos extraordinários · necessidades públicas
+>
 
 **Art. 43 · Lei 4.320**
 
@@ -5139,9 +11250,37 @@ IV - o produto de operações de crédito autorizadas, em forma que jurìdicamen
 § 4° Para o fim de apurar os recursos utilizáveis, provenientes de excesso de arrecadação, deduzir-se-á a importância dos créditos extraordinários abertos no exercício. (Veto rejeitado no DOU, de 5.5.1964)
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** O superávit financeiro, apurado em balanço patrimonial do exercício anterior, é calculado pela diferença positiva entre o ativo financeiro e o passivo financeiro, conjugando-se, ainda, os saldos dos créditos adicionais reabertos e as operações de crédito vinculadas a eles. **Gabarito:** Errado. **Justificativa:** Superávit financeiro é a diferença positiva entre ativo e passivo financeiros, conjugando-se os saldos dos créditos adicionais transferidos, e não reabertos, e as operações de crédito vinculadas.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> O superávit financeiro, apurado em balanço patrimonial do exercício anterior, é calculado pela diferença positiva entre o ativo financeiro e o passivo financeiro, conjugando-se, ainda, os saldos dos créditos adicionais reabertos e as operações de crédito vinculadas a eles.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 43** ▸ **§ 2º** · Lei 4.320/1964
+>
+> 📌 ==Superávit financeiro== é a diferença positiva entre ==ativo e passivo financeiros==, conjugando-se os saldos dos créditos adicionais ==transferidos==, e não ~~reabertos~~, e as operações de crédito vinculadas.
+>
+> 🔑 superávit financeiro · ativo financeiro · passivo financeiro · créditos adicionais transferidos
+>
+> 💡 *Superávit: ativo menos passivo financeiro, com créditos transferidos.*
+>
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** O superávit financeiro, apurado no Balanço Patrimonial do exercício anterior, é calculado pela diferença positiva entre o ativo financeiro e o passivo financeiro, conjugando-se, ainda, os saldos dos créditos adicionais transferidos e as operações de crédito a eles vinculadas. **Gabarito:** Certo. **Justificativa:** Superávit financeiro é a diferença positiva entre ativo e passivo financeiros, somados os saldos de créditos adicionais transferidos e as operações de crédito vinculadas.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> O superávit financeiro, apurado no Balanço Patrimonial do exercício anterior, é calculado pela diferença positiva entre o ativo financeiro e o passivo financeiro, conjugando-se, ainda, os saldos dos créditos adicionais transferidos e as operações de crédito a eles vinculadas.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 43** ▸ **§ 2º** · Lei 4.320/1964
+>
+> 📌 ==Superávit financeiro== é a diferença positiva entre ==ativo e passivo financeiros==, somados os saldos de créditos adicionais transferidos e as operações de crédito vinculadas.
+>
+> 🔑 superávit financeiro · ativo financeiro · passivo financeiro
+>
 
 **Art. 29 · LC 101**
 
@@ -5166,9 +11305,59 @@ V - refinanciamento da dívida mobiliária: emissão de títulos para pagamento 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Conceitua-se como dívida pública fundada - A) a dívida pública representada por títulos emitidos pela União, incluídos os do Banco Central do Brasil, pelos estados e pelos municípios. - B) o montante total, apurado sem duplicidade, das obrigações financeiras do ente da Federação, assumidas em virtude de leis, contratos, convênios ou tratados e da realização de operações de crédito, para amortização em prazo superior a doze meses. - C) a dívida pública representada por títulos emitidos pela União, incluídos os do Banco Central do Brasil, para amortização em prazo inferior a doze meses. - D) o montante total, apurado sem duplicidade, das obrigações financeiras do ente da Federação, assumidas em virtude de leis, contratos, convênios ou tratados e da realização de operações de crédito, para amortização em prazo inferior a doze meses. - E) o montante total, apurado com duplicidade, das obriga **Gabarito:** B. **Justificativa:** Dívida fundada é o montante total, apurado sem duplicidade, das obrigações para amortização em prazo superior a doze meses, e não inferior.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Conceitua-se como dívida pública fundada
+>
+> - A) a dívida pública representada por títulos emitidos pela União, incluídos os do Banco Central do Brasil, pelos estados e pelos municípios.
+>
+> - B) o montante total, apurado sem duplicidade, das obrigações financeiras do ente da Federação, assumidas em virtude de leis, contratos, convênios ou tratados e da realização de operações de crédito, para amortização em prazo superior a doze meses.
+>
+> - C) a dívida pública representada por títulos emitidos pela União, incluídos os do Banco Central do Brasil, para amortização em prazo inferior a doze meses.
+>
+> - D) o montante total, apurado sem duplicidade, das obrigações financeiras do ente da Federação, assumidas em virtude de leis, contratos, convênios ou tratados e da realização de operações de crédito, para amortização em prazo inferior a doze meses.
+>
+> - E) o montante total, apurado com duplicidade, das obrigações financeiras do ente da Federação, assumidas em virtude de leis, contratos, convênios ou tratados e da realização de operações de crédito, para amortização em prazo superior a doze meses.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 29** ▸ **I** · LC 101/2000
+>
+> 📌 Dívida fundada é o montante total, apurado ==sem duplicidade==, das obrigações para amortização em prazo ==superior a doze meses==, e não ~~inferior~~.
+>
+> 🔑 dívida pública fundada · sem duplicidade · doze meses · operações de crédito
+>
+> 🪤 A alternativa A descreve a dívida mobiliária, e não a fundada.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; descreve a dívida mobiliária.
+>
+> - Letra C: Errada; refere-se a títulos da União com prazo inferior, e não ao conceito de fundada.
+>
+> - Letra D: Errada; o prazo inferior a doze meses contraria o conceito de fundada.
+>
+> - Letra E: Errada; a apuração é sem duplicidade, e não com duplicidade.
+>
 
-> **Como já foi cobrado (questão inédita):** Acerca de crédito público, julgue o item a seguir. Para a Lei de Responsabilidade Fiscal, operação de crédito inclui o compromisso financeiro assumido em razão de mútuo, abertura de crédito, emissão e aceite de título, aquisição financiada de bens e arrendamento mercantil. **Gabarito:** Certo. **Justificativa:** Operação de crédito abrange mútuo, abertura de crédito, emissão e aceite de título, aquisição financiada e arrendamento mercantil.
+> **Como já foi cobrado (questão inédita)**
+>
+> Acerca de crédito público, julgue o item a seguir. Para a Lei de Responsabilidade Fiscal, operação de crédito inclui o compromisso financeiro assumido em razão de mútuo, abertura de crédito, emissão e aceite de título, aquisição financiada de bens e arrendamento mercantil.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 29** ▸ **III** · LC 101/2000
+>
+> 📌 ==Operação de crédito== abrange mútuo, abertura de crédito, emissão e aceite de título, aquisição financiada e ==arrendamento mercantil==.
+>
+> 🔑 operação de crédito · mútuo · arrendamento mercantil · aquisição financiada de bens
+>
+> 💡 Compromisso financeiro, mesmo sem dinheiro direto.
+>
 
 > **Pegadinha provável:** A alternativa A descreve a dívida mobiliária, e não a fundada.
 
@@ -5187,7 +11376,20 @@ IV - os débitos de tesouraria.
 Parágrafo único. O registro dos restos a pagar far-se-á por exercício e por credor distinguindo-se as despesas processadas das não processadas.
 
 
-> **Como já foi cobrado (questão inédita):** Acerca de crédito público, julgue o item a seguir. A dívida flutuante compreende os compromissos de exigibilidade superior a doze meses, contraídos para atender a desequilíbrio orçamentário ou a financiamento de obras e serviços públicos. **Gabarito:** Errado. **Justificativa:** A dívida flutuante tem exigibilidade de curto prazo, até doze meses, e não superior a doze meses; a fundada ou consolidada é a de longo prazo.
+> **Como já foi cobrado (questão inédita)**
+>
+> Acerca de crédito público, julgue o item a seguir. A dívida flutuante compreende os compromissos de exigibilidade superior a doze meses, contraídos para atender a desequilíbrio orçamentário ou a financiamento de obras e serviços públicos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 92** · Lei 4.320/1964
+>
+> 📌 A dívida ==flutuante== tem exigibilidade de ==curto prazo==, até doze meses, e não ~~superior a doze meses~~; a fundada ou consolidada é a de longo prazo.
+>
+> 🔑 dívida flutuante · doze meses · desequilíbrio orçamentário · financiamento de obras
+>
 
 **Art. 98 · Lei 4.320**
 
@@ -5196,7 +11398,22 @@ Parágrafo único. O registro dos restos a pagar far-se-á por exercício e por 
 Parágrafo único. A dívida fundada será escriturada com individuação e especificações que permitam verificar, a qualquer momento, a posição dos empréstimos, bem como os respectivos serviços de amortização e juros.
 
 
-> **Como já foi cobrado (questão inédita):** Acerca de crédito público, julgue o item a seguir. A dívida fundada compreende os compromissos de exigibilidade superior a doze meses, contraídos para atender a desequilíbrio orçamentário ou a financiamento de obras e serviços públicos. **Gabarito:** Certo. **Justificativa:** A dívida fundada compreende compromissos de exigibilidade superior a doze meses, para equilibrar o orçamento ou financiar obras e serviços.
+> **Como já foi cobrado (questão inédita)**
+>
+> Acerca de crédito público, julgue o item a seguir. A dívida fundada compreende os compromissos de exigibilidade superior a doze meses, contraídos para atender a desequilíbrio orçamentário ou a financiamento de obras e serviços públicos.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 98** · Lei 4.320/1964
+>
+> 📌 A ==dívida fundada== compreende compromissos de exigibilidade ==superior a doze meses==, para equilibrar o orçamento ou financiar obras e serviços.
+>
+> 🔑 dívida fundada · superior a doze meses · financiamento de obras e serviços públicos
+>
+> 💡 Fundada = consolidada, longo prazo.
+>
 
 **Art. 165 · CF**
 
@@ -5225,7 +11442,42 @@ II - o orçamento de investimento das empresas em que a União, direta ou indire
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — FAURGS / 2017:** Sobre os conceitos relacionados às finanças públicas, assinale a alternativa correta. - A) A Dívida Líquida do Setor Público corresponde ao total das obrigações do setor público não financeiro deduzido dos seus ativos financeiros junto aos agentes privados não financeiros e ao resto do mundo. - B) Os Ajustes Patrimoniais correspondem a variações nos saldos da dívida líquida não consideradas no cálculo do déficit público, incluindo as receitas de privatização e excluindo a incorporação de passivos contingentes. - C) Em relação à captação de recursos da Dívida Pública Federal, esta pode ocorrer por emissão de títulos públicos ou por contratos. - D) O Resultado Primário corresponde à diferença entre a arrecadação de impostos, taxas, contribuições e outras receitas inerentes à função arrecadadora do Estado, excluindo-se as receitas de aplicações financeiras e as despesas orçamentárias do gov **Gabarito:** C. **Justificativa:** A Dívida Pública Federal capta recursos por emissão de títulos ou por contratos, e não só por títulos.
+> **Como já foi cobrado — FAURGS / 2017**
+>
+> Sobre os conceitos relacionados às finanças públicas, assinale a alternativa correta.
+>
+> - A) A Dívida Líquida do Setor Público corresponde ao total das obrigações do setor público não financeiro deduzido dos seus ativos financeiros junto aos agentes privados não financeiros e ao resto do mundo.
+>
+> - B) Os Ajustes Patrimoniais correspondem a variações nos saldos da dívida líquida não consideradas no cálculo do déficit público, incluindo as receitas de privatização e excluindo a incorporação de passivos contingentes.
+>
+> - C) Em relação à captação de recursos da Dívida Pública Federal, esta pode ocorrer por emissão de títulos públicos ou por contratos.
+>
+> - D) O Resultado Primário corresponde à diferença entre a arrecadação de impostos, taxas, contribuições e outras receitas inerentes à função arrecadadora do Estado, excluindo-se as receitas de aplicações financeiras e as despesas orçamentárias do governo no período, incluindo as despesas com amortização, juros e encargos da dívida, bem como as despesas com concessão de empréstimos.
+>
+> - E) Para se obter o Resultado Nominal, deve-se acrescentar ao Resultado Primário os valores pagos, mas não recebidos, de juros nominais junto ao sistema financeiro, ao setor privado não financeiro e ao resto do mundo.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 165** · CF/88
+>
+> 📌 A Dívida Pública Federal capta recursos por ==emissão de títulos== ou por contratos, e não ~~só por títulos~~.
+>
+> 🔑 Dívida Pública Federal · emissão de títulos públicos · contratos · Resultado Primário
+>
+> 🪤 Resultado primário exclui juros e amortização; ajustes patrimoniais incluem passivos contingentes.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a dívida líquida abrange também o Banco Central e deduz ativos do setor público, não nos termos descritos.
+>
+> - Letra B: Errada; os ajustes patrimoniais incluem o reconhecimento de passivos contingentes.
+>
+> - Letra D: Errada; o resultado primário exclui juros e amortização da dívida.
+>
+> - Letra E: Errada; o resultado nominal soma ao primário os juros nominais líquidos, e não apenas os pagos e não recebidos.
+>
 
 > **Pegadinha provável:** Resultado primário exclui juros e amortização; ajustes patrimoniais incluem passivos contingentes.
 
@@ -5258,23 +11510,46 @@ IV - aprovar previamente, por voto secreto, após argüição em sessão secreta
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — FAURGS / 2016:** Em relação à Dívida Pública, é correto afirmar que - A) compete ao Senado Federal fixar, por proposta do Presidente da República, limites globais para o montante da dívida consolidada da União, dos Estados, do Distrito Federal e dos Municípios. - B) a dívida flutuante compreende os depósitos, os restos a pagar, excluídos os serviços da dívida a pagar e os débitos de tesouraria. - C) o Passivo Financeiro compreenderá as dívidas fundadas e outras que dependam de autorização legislativa para amortização ou resgate. - D) o Passivo Permanente compreenderá as dívidas fundadas e outras cujo pagamento independa de autorização orçamentária. - E) a discriminação ou especificação da despesa por elementos obedecerá, em Transferências de Capital, os Juros da Dívida Pública, e em Transferências Correntes, a Amortização da Dívida Pública. **Gabarito:** A. **Justificativa:** Compete ao Senado Federal fixar, por proposta do Presidente, limites globais da dívida consolidada; e não ao Congresso em bloco.
+> **Como já foi cobrado — FAURGS / 2016**
+>
+> Em relação à Dívida Pública, é correto afirmar que
+>
+> - A) compete ao Senado Federal fixar, por proposta do Presidente da República, limites globais para o montante da dívida consolidada da União, dos Estados, do Distrito Federal e dos Municípios.
+>
+> - B) a dívida flutuante compreende os depósitos, os restos a pagar, excluídos os serviços da dívida a pagar e os débitos de tesouraria.
+>
+> - C) o Passivo Financeiro compreenderá as dívidas fundadas e outras que dependam de autorização legislativa para amortização ou resgate.
+>
+> - D) o Passivo Permanente compreenderá as dívidas fundadas e outras cujo pagamento independa de autorização orçamentária.
+>
+> - E) a discriminação ou especificação da despesa por elementos obedecerá, em Transferências de Capital, os Juros da Dívida Pública, e em Transferências Correntes, a Amortização da Dívida Pública.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 52** ▸ **VI** · CF/1988
+>
+> 📌 Compete ao ==Senado Federal== fixar, por proposta do Presidente, limites globais da dívida consolidada; e não ~~ao Congresso em bloco~~.
+>
+> 🔑 Senado Federal · dívida consolidada · limites globais
+>
+> 🪤 As alternativas B a E trocam conceitos de dívida flutuante, fundada e classificação por elementos.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; a dívida flutuante inclui serviços da dívida a pagar e débitos de tesouraria.
+>
+> - Letra C: Errada; essa descrição corresponde ao passivo permanente.
+>
+> - Letra D: Errada; essa descrição corresponde ao passivo financeiro.
+>
+> - Letra E: Errada; os juros são despesa corrente e a amortização, de capital.
+>
 
 > **Pegadinha provável:** As alternativas B a E trocam conceitos de dívida flutuante, fundada e classificação por elementos.
 
 **Palavras-chave:** crédito público · necessidades públicas · superávit financeiro · ativo financeiro · passivo financeiro · doze meses · dívida pública federal · empréstimos públicos
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (1), 2013 (1), 2012 (1), 2023 (1) — total 4 |
-| SSOA UFBA | 2008 (3) — total 3 |
-| FAURGS | 2017 (1), 2016 (1) — total 2 |
-| Gran Cursos Online | 2026 (1) — total 1 |
-| PLANEXCON | 2022 (1) — total 1 |
-| CONSULPLAN | 2018 (1) — total 1 |
-| FCC | 2006 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -5347,9 +11622,37 @@ V - refinanciamento da dívida mobiliária: emissão de títulos para pagamento 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** Acerca de natureza jurídica no Direito Financeiro, julgue o item a seguir. Integram a dívida pública consolidada as operações de crédito de prazo inferior a doze meses cujas receitas tenham constado do orçamento. **Gabarito:** Certo. **Justificativa:** Operações de crédito com prazo inferior a doze meses integram a dívida consolidada quando suas receitas tenham constado do orçamento.
+> **Como já foi cobrado (questão inédita)**
+>
+> Acerca de natureza jurídica no Direito Financeiro, julgue o item a seguir. Integram a dívida pública consolidada as operações de crédito de prazo inferior a doze meses cujas receitas tenham constado do orçamento.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 29** ▸ **§ 3º** · LC 101/2000 (LRF)
+>
+> 📌 Operações de crédito com prazo ==inferior a doze meses== integram a dívida consolidada quando suas receitas tenham constado do orçamento.
+>
+> 🔑 dívida pública consolidada · operações de crédito · inferior a doze meses · orçamento
+>
+> 💡 Curto prazo entra se a receita foi orçada.
+>
 
-> **Como já foi cobrado (questão inédita):** Acerca de natureza jurídica no Direito Financeiro, julgue o item a seguir. A dívida pública mobiliária é aquela representada por títulos emitidos pela União, inclusive os do Banco Central do Brasil, pelos Estados e pelos Municípios. **Gabarito:** Certo. **Justificativa:** Dívida pública mobiliária é a representada por títulos de emissão da União, inclusive do Banco Central, dos Estados e dos Municípios.
+> **Como já foi cobrado (questão inédita)**
+>
+> Acerca de natureza jurídica no Direito Financeiro, julgue o item a seguir. A dívida pública mobiliária é aquela representada por títulos emitidos pela União, inclusive os do Banco Central do Brasil, pelos Estados e pelos Municípios.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 29** ▸ **II** · LC 101/2000 (LRF)
+>
+> 📌 Dívida pública ==mobiliária== é a representada por títulos de emissão da União, inclusive do Banco Central, dos Estados e dos Municípios.
+>
+> 🔑 dívida pública mobiliária · títulos · Banco Central do Brasil · Municípios
+>
 
 **Art. 48 · CF**
 
@@ -5386,7 +11689,24 @@ XIV - moeda, seus limites de emissão, e montante da dívida mobiliária federal
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2004:** Julgue o item a seguir, que versam sobre o crédito público. Constitucionalmente, a matéria de dívida pública federal, em sentido geral, deve ser tratada por meio de lei, apesar de o Senado Federal ter diversas atribuições relativas à matéria. **Gabarito:** Certo. **Justificativa:** Dívida pública federal, em sentido geral, exige lei, embora o Senado tenha atribuições próprias sobre o tema.
+> **Como já foi cobrado — CEBRASPE / 2004**
+>
+> Julgue o item a seguir, que versam sobre o crédito público. Constitucionalmente, a matéria de dívida pública federal, em sentido geral, deve ser tratada por meio de lei, apesar de o Senado Federal ter diversas atribuições relativas à matéria.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 48** ▸ **II** · CF/88
+>
+> 📌 Dívida pública federal, em sentido geral, exige ==lei==, embora o Senado tenha atribuições próprias sobre o tema.
+>
+> 🔑 dívida pública federal · lei · Senado Federal · atribuições
+>
+> 🪤 Confundir as atribuições privativas do Senado, que são por resolução, com a regra geral de dispor sobre dívida por lei.
+>
+> 💡 Regra geral: lei; limites e autorizações: Senado.
+>
 
 > **Pegadinha provável:** Confundir as atribuições privativas do Senado, que são por resolução, com a regra geral de dispor sobre dívida por lei.
 
@@ -5415,7 +11735,22 @@ IV - metodologia de apuração dos resultados primário e nominal.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** Acerca de natureza jurídica no Direito Financeiro, julgue o item a seguir. Os precatórios judiciais não pagos durante a execução do orçamento em que houverem sido incluídos integram a dívida consolidada, para fins de aplicação dos limites. **Gabarito:** Certo. **Justificativa:** Precatórios não pagos durante a execução do orçamento em que foram incluídos integram a dívida consolidada, para fins de limites.
+> **Como já foi cobrado (questão inédita)**
+>
+> Acerca de natureza jurídica no Direito Financeiro, julgue o item a seguir. Os precatórios judiciais não pagos durante a execução do orçamento em que houverem sido incluídos integram a dívida consolidada, para fins de aplicação dos limites.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 30** ▸ **§ 7º** · LC 101/2000 (LRF)
+>
+> 📌 Precatórios ==não pagos== durante a execução do orçamento em que foram incluídos integram a dívida consolidada, para fins de limites.
+>
+> 🔑 precatórios judiciais · execução do orçamento · dívida consolidada · limites
+>
+> 💡 Precatório vencido e não pago vira dívida.
+>
 
 **Art. 98 · Lei 4.320**
 
@@ -5424,15 +11759,22 @@ IV - metodologia de apuração dos resultados primário e nominal.
 Parágrafo único. A dívida fundada será escriturada com individuação e especificações que permitam verificar, a qualquer momento, a posição dos empréstimos, bem como os respectivos serviços de amortização e juros.
 
 
-> **Como já foi cobrado (questão inédita):** Acerca de natureza jurídica no Direito Financeiro, julgue o item a seguir. A dívida fundada compreende os compromissos de exigibilidade superior a doze meses contraídos para atender a desequilíbrio orçamentário ou a financeiro de obras e serviços públicos, devendo ser escriturada com individuação e especificações que permitam verificar a qualquer momento a posição dos empréstimos e os respectivos serviços de amortização e juros. **Gabarito:** Certo. **Justificativa:** Dívida fundada compreende compromissos de exigibilidade superior a doze meses para atender a desequilíbrio orçamentário ou financeiro de obras e serviços.
+> **Como já foi cobrado (questão inédita)**
+>
+> Acerca de natureza jurídica no Direito Financeiro, julgue o item a seguir. A dívida fundada compreende os compromissos de exigibilidade superior a doze meses contraídos para atender a desequilíbrio orçamentário ou a financeiro de obras e serviços públicos, devendo ser escriturada com individuação e especificações que permitam verificar a qualquer momento a posição dos empréstimos e os respectivos serviços de amortização e juros.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 98** · Lei 4.320/1964
+>
+> 📌 Dívida ==fundada== compreende compromissos de exigibilidade superior a doze meses para atender a desequilíbrio orçamentário ou financeiro de obras e serviços.
+>
+> 🔑 dívida fundada · doze meses · desequilíbrio orçamentário · amortização e juros
+>
 
 **Palavras-chave:** dívida pública consolidada · doze meses · operações de crédito · banco central do brasil · dívida pública federal · senado federal · atribuições · sem duplicidade
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2004 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -5518,9 +11860,63 @@ IV - aprovar previamente, por voto secreto, após argüição em sessão secreta
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2004:** Quando a dívida pública atinge patamares incompatíveis com a capacidade de pagamento do Estado, é razoável se admitir que a gestão das finanças não está centrada no equilíbrio entre as receitas e despesas, gerando expectativas negativas quanto à solvência dos compromissos assumidos pelo setor público, fato que compromete os investimentos privados e o próprio crescimento da economia. Em relação aos aspectos constitucionais ou legais do endividamento estatal, julgue o item subseqüente.  Privativamente, compete ao Senado Federal fixar, por proposta do Presidente da República, limites globais para o montante da dívida consolidada da União, dos estados, do Distrito Federal (DF) e dos municípios, no qual se incluem as dívidas ativas tributária e não-tributária. **Gabarito:** Errado. **Justificativa:** Compete privativamente ao Senado fixar limites globais da dívida consolidada, mas as dívidas ativas tributária e não tributária integram esse montante.
+> **Como já foi cobrado — CEBRASPE / 2004**
+>
+> Quando a dívida pública atinge patamares incompatíveis com a capacidade de pagamento do Estado, é razoável se admitir que a gestão das finanças não está centrada no equilíbrio entre as receitas e despesas, gerando expectativas negativas quanto à solvência dos compromissos assumidos pelo setor público, fato que compromete os investimentos privados e o próprio crescimento da economia. Em relação aos aspectos constitucionais ou legais do endividamento estatal, julgue o item subseqüente.  Privativamente, compete ao Senado Federal fixar, por proposta do Presidente da República, limites globais para o montante da dívida consolidada da União, dos estados, do Distrito Federal (DF) e dos municípios, no qual se incluem as dívidas ativas tributária e não-tributária.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 52** ▸ **VI** · CF/88
+>
+> 📌 Compete privativamente ao Senado fixar limites globais da dívida consolidada, mas as ==dívidas ativas== tributária e não tributária ~~integram~~ esse montante.
+>
+> 🔑 Senado Federal · limites globais · dívida consolidada · dívidas ativas
+>
+> ⚠️ A dívida ativa é crédito do ente e não dívida, por isso não compõe a dívida consolidada.
+>
+> 💡 Dívida ativa é direito a receber, não obrigação a pagar.
+>
 
-> **Como já foi cobrado — FCC / 2005:** A competência para autorizar operações externas de natureza financeira, de interesse da União, dos Estados, do Distrito Federal, dos Territórios e dos Municípios, é atribuída pela Constituição Federal, em caráter privativo, - A) ao Senado Federal. - B) à Câmara dos Deputados. - C) ao Chefe do Poder Judiciário. - D) ao Congresso Nacional. - E) ao Chefe do Poder Executivo. **Gabarito:** A. **Justificativa:** Compete privativamente ao Senado Federal autorizar operações externas de natureza financeira de todos os entes.
+> **Como já foi cobrado — FCC / 2005**
+>
+> A competência para autorizar operações externas de natureza financeira, de interesse da União, dos Estados, do Distrito Federal, dos Territórios e dos Municípios, é atribuída pela Constituição Federal, em caráter privativo,
+>
+> - A) ao Senado Federal.
+>
+> - B) à Câmara dos Deputados.
+>
+> - C) ao Chefe do Poder Judiciário.
+>
+> - D) ao Congresso Nacional.
+>
+> - E) ao Chefe do Poder Executivo.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 52** ▸ **V** · CF/88
+>
+> 📌 Compete privativamente ao ==Senado Federal== autorizar operações externas de natureza financeira de todos os entes.
+>
+> 🔑 operações externas · Senado Federal · natureza financeira
+>
+> 🪤 O Congresso Nacional aparece como distrator, mas a competência é só do Senado.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; a Câmara dos Deputados não tem essa competência privativa.
+>
+> - Letra C: Errada; o Chefe do Poder Judiciário não autoriza operações externas.
+>
+> - Letra D: Errada; a competência é privativa do Senado, e não do Congresso Nacional como um todo.
+>
+> - Letra E: Errada; o Executivo contrata, mas a autorização cabe ao Senado.
+>
+> 💡 Operação externa = Senado.
+>
 
 > **Pegadinha provável:** O Congresso Nacional aparece como distrator, mas a competência é só do Senado.
 
@@ -5543,9 +11939,37 @@ II - obterá resultado primário necessário à recondução da dívida ao limit
 § 5º As normas deste artigo serão observadas nos casos de descumprimento dos limites da dívida mobiliária e das operações de crédito internas e externas. Seção IV — Das Operações de Crédito Subseção I — Da Contratação
 
 
-> **Como já foi cobrado (questão inédita):** Acerca de controle, fiscalização e prestação de contas no Direito Financeiro, julgue o item a seguir. Se a dívida consolidada de um ente da Federação ultrapassar o limite ao final de um quadrimestre, o ente deverá reconduzi-la ao limite até o término dos três quadrimestres seguintes, reduzindo o excedente em pelo menos 25% no primeiro deles. **Gabarito:** Certo. **Justificativa:** Excedido o limite da dívida ao fim de um quadrimestre, a recondução ocorre nos três quadrimestres seguintes, com redução de ao menos 25% no primeiro.
+> **Como já foi cobrado (questão inédita)**
+>
+> Acerca de controle, fiscalização e prestação de contas no Direito Financeiro, julgue o item a seguir. Se a dívida consolidada de um ente da Federação ultrapassar o limite ao final de um quadrimestre, o ente deverá reconduzi-la ao limite até o término dos três quadrimestres seguintes, reduzindo o excedente em pelo menos 25% no primeiro deles.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 31** · LC 101/2000 (LRF)
+>
+> 📌 Excedido o limite da dívida ao fim de um quadrimestre, a recondução ocorre nos ==três quadrimestres== seguintes, com redução de ao menos ==25%== no primeiro.
+>
+> 🔑 dívida consolidada · três quadrimestres · 25% · limite
+>
 
-> **Como já foi cobrado (questão inédita):** Acerca de controle, fiscalização e prestação de contas no Direito Financeiro, julgue o item a seguir. Caso o montante da dívida exceda o limite no primeiro quadrimestre do último ano do mandato do Chefe do Poder Executivo, as restrições aplicáveis enquanto perdurar o excesso incidem imediatamente, sem que o ente disponha do prazo de recondução. **Gabarito:** Certo. **Justificativa:** Se o excesso ocorrer no primeiro quadrimestre do último ano do mandato, aplicam-se de imediato as restrições, sem prazo de recondução.
+> **Como já foi cobrado (questão inédita)**
+>
+> Acerca de controle, fiscalização e prestação de contas no Direito Financeiro, julgue o item a seguir. Caso o montante da dívida exceda o limite no primeiro quadrimestre do último ano do mandato do Chefe do Poder Executivo, as restrições aplicáveis enquanto perdurar o excesso incidem imediatamente, sem que o ente disponha do prazo de recondução.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 31** ▸ **§ 4º** · LC 101/2000 (LRF)
+>
+> 📌 Se o excesso ocorrer no ==primeiro quadrimestre do último ano== do mandato, aplicam-se de imediato as restrições, sem prazo de recondução.
+>
+> 🔑 primeiro quadrimestre · último ano do mandato · recondução · restrições
+>
+> 💡 Fim de mandato: sem prazo de graça.
+>
 
 **Art. 32 · LC 101**
 
@@ -5572,7 +11996,22 @@ VI - observância das demais restrições estabelecidas nesta Lei Complementar.
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado (questão inédita):** Acerca de controle, fiscalização e prestação de contas no Direito Financeiro, julgue o item a seguir. Para que o ente da Federação formalize pleito de contratação de operação de crédito externo, é suficiente a autorização prévia e expressa na lei orçamentária, em créditos adicionais ou em lei específica, dispensada a autorização específica do Senado Federal, que se aplica apenas às operações internas. **Gabarito:** Errado. **Justificativa:** Operação de crédito externo exige, além da autorização na lei, autorização específica do Senado Federal (e verificação do Ministério da Fazenda), e não dispensa dessa autorização.
+> **Como já foi cobrado (questão inédita)**
+>
+> Acerca de controle, fiscalização e prestação de contas no Direito Financeiro, julgue o item a seguir. Para que o ente da Federação formalize pleito de contratação de operação de crédito externo, é suficiente a autorização prévia e expressa na lei orçamentária, em créditos adicionais ou em lei específica, dispensada a autorização específica do Senado Federal, que se aplica apenas às operações internas.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 32** · LC 101/2000
+>
+> 📌 Operação de crédito externo exige, além da autorização na lei, ==autorização específica do Senado Federal== (e verificação do Ministério da Fazenda), e não ~~dispensa dessa autorização~~.
+>
+> 🔑 operação de crédito externo · autorização específica do Senado Federal · lei orçamentária · créditos adicionais
+>
+> 💡 Crédito externo: sempre passa pelo Senado.
+>
 
 **Art. 33 · LC 101**
 
@@ -5587,17 +12026,24 @@ VI - observância das demais restrições estabelecidas nesta Lei Complementar.
 § 4º Também se constituirá reserva, no montante equivalente ao excesso, se não atendido o disposto no inciso III do art. 167 da Constituição, consideradas as disposições do § 3º do art. 32. Subseção II — Das Vedações
 
 
-> **Como já foi cobrado (questão inédita):** Acerca de controle, fiscalização e prestação de contas no Direito Financeiro, julgue o item a seguir. A operação de crédito realizada com infração às normas da Lei de Responsabilidade Fiscal é considerada nula e deve ser cancelada mediante devolução do principal, vedados o pagamento de juros e demais encargos financeiros. Se a devolução não ocorrer no exercício de ingresso dos recursos, será consignada reserva específica na lei orçamentária do exercício seguinte. **Gabarito:** Certo. **Justificativa:** Operação de crédito com infração à LRF é nula, cancelada com devolução do principal, sem juros e encargos.
+> **Como já foi cobrado (questão inédita)**
+>
+> Acerca de controle, fiscalização e prestação de contas no Direito Financeiro, julgue o item a seguir. A operação de crédito realizada com infração às normas da Lei de Responsabilidade Fiscal é considerada nula e deve ser cancelada mediante devolução do principal, vedados o pagamento de juros e demais encargos financeiros. Se a devolução não ocorrer no exercício de ingresso dos recursos, será consignada reserva específica na lei orçamentária do exercício seguinte.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 33** · LC 101/2000 (LRF)
+>
+> 📌 Operação de crédito com infração à LRF é ==nula==, cancelada com devolução do principal, sem juros e encargos.
+>
+> 🔑 operação de crédito · nula · devolução do principal · reserva específica
+>
+> 💡 Nula: devolve só o principal.
+>
 
 **Palavras-chave:** senado federal · dívida consolidada · operações externas · natureza financeira · limites globais · operação de crédito · dívidas ativas · privativa
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| ESAF | 1998 (2), 2003 (1) — total 3 |
-| FCC | 2005 (1) — total 1 |
-| CEBRASPE | 2004 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -5655,9 +12101,45 @@ Os créditos da Fazenda Pública, tributários ou não, são escriturados como r
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** A inscrição do crédito tributário em dívida ativa configura fato contábil permutativo, pois não altera o valor do patrimônio líquido do ente público. **Gabarito:** Certo. **Justificativa:** A inscrição em dívida ativa apenas reclassifica o crédito, sem alterar o patrimônio líquido.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> A inscrição do crédito tributário em dívida ativa configura fato contábil permutativo, pois não altera o valor do patrimônio líquido do ente público.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 39** ▸ **§ 1º** · Lei 4.320/1964
+>
+> 📌 A inscrição em ==dívida ativa== apenas ==reclassifica== o crédito, sem alterar o patrimônio líquido.
+>
+> 🔑 dívida ativa · fato contábil permutativo · patrimônio líquido
+>
+> ⚠️ Conferir o gabarito. A natureza permutativa vem do manual de contabilidade aplicada ao setor público, cujo texto não está carregado.
+>
+> 🪤 O item ficaria errado se dissesse que a inscrição aumenta o patrimônio líquido (fato modificativo).
+>
+> 💡 Inscrever não enriquece: troca crédito por crédito.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2026:** A dívida ativa da União será apurada e inscrita pela Secretaria da Receita Federal do Brasil, órgão competente para assegurar a liquidez e certeza do crédito tributário federal. **Gabarito:** Errado. **Justificativa:** A dívida ativa da União é apurada e inscrita na Procuradoria da Fazenda Nacional, não na Receita Federal.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> A dívida ativa da União será apurada e inscrita pela Secretaria da Receita Federal do Brasil, órgão competente para assegurar a liquidez e certeza do crédito tributário federal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 39** ▸ **§ 5º** · Lei 4.320/1964
+>
+> 📌 A dívida ativa da União é apurada e inscrita na Procuradoria da Fazenda Nacional, não na Receita Federal.
+>
+> 🔑 dívida ativa da União · Procuradoria-Geral da Fazenda Nacional · apuração e inscrição · Receita Federal
+>
+> ⚠️ A CF (art. 131, § 3º) confia à PGFN a representação da União na execução da dívida ativa tributária.
+>
+> 💡 Dívida ativa da União: PGFN.
+>
 
 > **Pegadinha provável:** O item ficaria errado se dissesse que a inscrição aumenta o patrimônio líquido (fato modificativo).
 
@@ -5666,15 +12148,22 @@ Os créditos da Fazenda Pública, tributários ou não, são escriturados como r
 **Art. 101.** Os resultados gerais do exercício serão demonstrados no Balanço Orçamentário, no Balanço Financeiro, no Balanço Patrimonial, na Demonstração das Variações Patrimoniais, segundo os Anexos números 12, 13, 14 e 15 e os quadros demonstrativos constantes dos Anexos números 1, 6, 7, 8, 9, 10, 11, 16 e 17.
 
 
-> **Como já foi cobrado — CEBRASPE / 2022:** Julgue o item subsequente, a respeito do direito financeiro e orçamentário. A Procuradoria-Geral do DF deve encaminhar bimestralmente o demonstrativo de movimentação financeira dos parcelamentos administrativos ao órgão central de contabilidade. **Gabarito:** Errado. **Justificativa:** O encaminhamento do demonstrativo de movimentação dos parcelamentos tem periodicidade mensal, e não bimestral.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> Julgue o item subsequente, a respeito do direito financeiro e orçamentário. A Procuradoria-Geral do DF deve encaminhar bimestralmente o demonstrativo de movimentação financeira dos parcelamentos administrativos ao órgão central de contabilidade.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 101** · Lei 4.320/1964
+>
+> 📌 O encaminhamento do demonstrativo de movimentação dos parcelamentos tem periodicidade ==mensal==, e não ~~bimestral~~.
+>
+> 🔑 Procuradoria-Geral do DF · demonstrativo de movimentação financeira · parcelamentos administrativos · órgão central de contabilidade
+>
 
 **Palavras-chave:** dívida ativa · inscrição como dívida ativa · receita do exercício · escriturados · créditos não tributários · multas administrativas · dívida ativa da união · procuradoria-geral da fazenda nacional
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (7), 2026 (4), 2022 (1) — total 12 |
 
 **O que a banca cobra**
 

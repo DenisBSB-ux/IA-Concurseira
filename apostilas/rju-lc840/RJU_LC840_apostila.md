@@ -44,17 +44,39 @@ O cargo público é o conjunto de atribuições e responsabilidades previstas na
 Parágrafo único. Os cargos públicos são criados por lei, com denominação própria e subsídio ou vencimentos pagos pelos cofres públicos, para provimento em caráter efetivo ou em comissão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Situação hipotética: Jane e Caio exercem cargos públicos em determinado órgão da administração direta em âmbito distrital. O cargo de Jane é de provimento efetivo e o de Caio é de provimento em comissão. Assertiva: Nessa situação, a Lei Complementar Distrital n.º 840/2011 é aplicável aos dois servidores. **Gabarito:** Certo. **Justificativa:** A lei vale para quem ocupa cargo público, seja de provimento efetivo ou em comissão.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Situação hipotética: Jane e Caio exercem cargos públicos em determinado órgão da administração direta em âmbito distrital. O cargo de Jane é de provimento efetivo e o de Caio é de provimento em comissão. Assertiva: Nessa situação, a Lei Complementar Distrital n.º 840/2011 é aplicável aos dois servidores.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** ▸ **Parágrafo único** · LC 840/2011
+>
+> 📌 A lei vale para quem ocupa ==cargo público==, seja de provimento ==efetivo== ou em comissão.
+>
+> 🔑 Lei Complementar Distrital n.º 840/2011 · aplicável aos dois servidores · provimento efetivo · provimento em comissão
+>
 
-> **Como já foi cobrado — CEBRASPE / 2014:** Os cargos para provimento em caráter efetivo somente podem ser criados por lei. No caso de cargos a serem providos em comissão, faculta-se ao chefe do Poder Executivo a sua criação mediante decreto. **Gabarito:** Errado. **Justificativa:** Todo cargo, efetivo ou em comissão, só se cria por lei; não cabe decreto do chefe do Executivo.
+> **Como já foi cobrado — CEBRASPE / 2014**
+>
+> Os cargos para provimento em caráter efetivo somente podem ser criados por lei. No caso de cargos a serem providos em comissão, faculta-se ao chefe do Poder Executivo a sua criação mediante decreto.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** ▸ **Parágrafo único** · LC 840/2011
+>
+> 📌 Todo cargo, ==efetivo ou em comissão==, só se cria por ==lei==; não cabe ~~decreto~~ do chefe do Executivo.
+>
+> 🔑 somente podem ser criados por lei · cargos a serem providos em comissão · decreto
+>
+> 💡 Cargo público nasce de lei, nunca de decreto.
+>
 
 **Palavras-chave:** lei complementar distrital n.º 840/2011 · aplicável aos dois servidores · provimento efetivo · provimento em comissão · somente podem ser criados por lei · cargos a serem providos em comissão · decreto
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2021 (1), 2014 (1) — total 2 |
 
 **O que a banca cobra**
 
@@ -100,9 +122,35 @@ Posse e exercício têm prazos distintos. A posse ocorre em trinta dias da publi
 **Art. 9º** É vedado editar atos de ==nomeação==, posse ou exercício com ==efeito retroativo==.
 
 
-> **Como já foi cobrado — CEBRASPE / 2022:** É garantida, a qualquer tempo, a posse com efeitos retroativos ao indivíduo que se encontre impedido de tomá-la na data regularmente designada ou no prazo legal. **Gabarito:** Errado. **Justificativa:** É vedada a posse com efeito retroativo; não há garantia a qualquer tempo, nem para quem estava impedido.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> É garantida, a qualquer tempo, a posse com efeitos retroativos ao indivíduo que se encontre impedido de tomá-la na data regularmente designada ou no prazo legal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 9** · LC 840/2011
+>
+> 📌 É ==vedada== a posse com efeito retroativo; não há garantia ~~a qualquer tempo~~, nem para quem estava impedido.
+>
+> 🔑 posse com efeitos retroativos · a qualquer tempo · impedido
+>
 
-> **Como já foi cobrado — CEBRASPE / 2017:** Segundo a lei em apreço, nomeação é a forma originária de provimento de cargo público, podendo o ato de nomeação ser editado com effect retroativo. **Gabarito:** Errado. **Justificativa:** A nomeação é forma de provimento, mas é vedado editar o ato com efeito retroativo.
+> **Como já foi cobrado — CEBRASPE / 2017**
+>
+> Segundo a lei em apreço, nomeação é a forma originária de provimento de cargo público, podendo o ato de nomeação ser editado com effect retroativo.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 9** · LC 840/2011
+>
+> 📌 A nomeação é forma de provimento, mas é ==vedado== editar o ato com efeito ~~retroativo~~.
+>
+> 🔑 nomeação · forma originária de provimento · retroativo
+>
 
 **Art. 36 · LC 840**
 
@@ -115,9 +163,35 @@ Posse e exercício têm prazos distintos. A posse ocorre em trinta dias da publi
 § 3º É de cinco dias úteis o prazo para o servidor retornar ao exercício do cargo, contados da data em que tomou ciência do ato de ==reintegração==.
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Servidor público demitido que ajuizar ação e obtiver decisão que declara inválida a sua demissão deverá ser reintegrado caso o cargo não houver sido extinto e, na hipótese de extinção, deverá permanecer em disponibilidade. **Gabarito:** Certo. **Justificativa:** Demissão invalidada leva à reintegração; se o cargo foi extinto, o servidor fica em disponibilidade.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Servidor público demitido que ajuizar ação e obtiver decisão que declara inválida a sua demissão deverá ser reintegrado caso o cargo não houver sido extinto e, na hipótese de extinção, deverá permanecer em disponibilidade.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 36** ▸ **§ 1º** · LC 840/2011
+>
+> 📌 Demissão invalidada leva à ==reintegração==; se o cargo foi extinto, o servidor fica em ==disponibilidade==.
+>
+> 🔑 reintegrado · cargo não houver sido extinto · extinção · disponibilidade
+>
 
-> **Como já foi cobrado — CEBRASPE / 2009:** Considere que um servidor público civil estável do DF tenha sido demitido por meio de decisão administrativa em sede de processo administrativo disciplinar e que seu advogado tenha conseguido anular essa decisão administrativa no Tribunal de Justiça do DF e dos Territórios, o que fez que o servidor fosse reinvestido no cargo anteriormente por ele ocupado. Nessa situação, houve readaptação. **Gabarito:** Errado. **Justificativa:** Reinvestidura após demissão invalidada é reintegração, e não readaptação (esta decorre de limitação física ou mental).
+> **Como já foi cobrado — CEBRASPE / 2009**
+>
+> Considere que um servidor público civil estável do DF tenha sido demitido por meio de decisão administrativa em sede de processo administrativo disciplinar e que seu advogado tenha conseguido anular essa decisão administrativa no Tribunal de Justiça do DF e dos Territórios, o que fez que o servidor fosse reinvestido no cargo anteriormente por ele ocupado. Nessa situação, houve readaptação.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 36** · LC 840/2011
+>
+> 📌 Reinvestidura após demissão invalidada é ==reintegração==, e não ~~readaptação~~ (esta decorre de limitação física ou mental).
+>
+> 🔑 reinvestido · readaptação · demitido
+>
 
 **Art. 19 · LC 840**
 
@@ -140,9 +214,37 @@ III – se receber proventos de aposentadoria inacumuláveis com a remuneração
 § 5º O servidor que não entrar em exercício no prazo do § 2º deve ser exonerado.
 
 
-> **Como já foi cobrado — CEBRASPE / 2017:** Após tomar posse em cargo efetivo, o servidor público do DF terá 5 dias úteis para efetivamente começar a desempenhar as atribuições do respectivo cargo, contados da data da posse. **Gabarito:** Certo. **Justificativa:** Depois da posse, o prazo para entrar em exercício é de cinco dias úteis.
+> **Como já foi cobrado — CEBRASPE / 2017**
+>
+> Após tomar posse em cargo efetivo, o servidor público do DF terá 5 dias úteis para efetivamente começar a desempenhar as atribuições do respectivo cargo, contados da data da posse.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 19** ▸ **§ 2º** · LC 840/2011
+>
+> 📌 Depois da posse, o prazo para entrar em exercício é de ==cinco dias úteis==.
+>
+> 🔑 5 dias úteis · tomar posse · contados da data da posse
+>
 
-> **Como já foi cobrado — CEBRASPE / 2009:** Será demitido pela administração pública aquele que, após ter sido aprovado em concurso público e tomado posse em cargo de provimento efetivo no GDF, não entrar, sem justo motivo, em exercício no prazo estabelecido. **Gabarito:** Errado. **Justificativa:** Quem tomou posse e não entra em exercício no prazo é exonerado de ofício, e não demitido: demissão é penalidade disciplinar.
+> **Como já foi cobrado — CEBRASPE / 2009**
+>
+> Será demitido pela administração pública aquele que, após ter sido aprovado em concurso público e tomado posse em cargo de provimento efetivo no GDF, não entrar, sem justo motivo, em exercício no prazo estabelecido.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 19** ▸ **§ 5º** · LC 840/2011
+>
+> 📌 Quem tomou posse e não entra em exercício no prazo é ==exonerado== de ofício, e não ~~demitido~~: demissão é penalidade disciplinar.
+>
+> 🔑 exercício · prazo estabelecido · demitido
+>
+> 💡 Perdeu o prazo de exercício: exoneração, não demissão.
+>
 
 **Art. 44 · LC 840**
 
@@ -157,9 +259,37 @@ II – em caso de vacância do cargo.
 § 2º O substituto faz jus aos vencimentos ou subsídio pelo exercício do cargo de direção ou chefia, pagos na proporção dos dias de efetiva substituição.
 
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** Durante afastamento legal de titular de cargo em comissão de direção, a Administração designou servidor para substituí-lo. Encerrado o expediente normal, o substituto continuou exercendo integralmente as atribuições de seu próprio cargo efetivo, além daquelas inerentes ao cargo do titular afastado. A acumulação das atribuições descrita é compatível com a Lei n. 840/2011, pois o substituto deve exercer cumulativamente as atribuições do cargo de que é titular com as do cargo ou função do substituído, sem prejuízo da remuneração a que fizer jus pela substituição. **Gabarito:** Certo. **Justificativa:** O substituto assume automaticamente o cargo de direção ou chefia nas ausências do titular e recebe vencimentos proporcionais aos dias de substituição.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> Durante afastamento legal de titular de cargo em comissão de direção, a Administração designou servidor para substituí-lo. Encerrado o expediente normal, o substituto continuou exercendo integralmente as atribuições de seu próprio cargo efetivo, além daquelas inerentes ao cargo do titular afastado. A acumulação das atribuições descrita é compatível com a Lei n. 840/2011, pois o substituto deve exercer cumulativamente as atribuições do cargo de que é titular com as do cargo ou função do substituído, sem prejuízo da remuneração a que fizer jus pela substituição.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 44** ▸ **§ 1º** · LC 840/2011
+>
+> 📌 O substituto ==assume automaticamente== o cargo de direção ou chefia nas ausências do titular e recebe vencimentos ==proporcionais aos dias== de substituição.
+>
+> 🔑 substituí-lo · substituto · cargo em comissão de direção · remuneração a que fizer jus pela substituição
+>
+> ⚠️ Conferir o gabarito. O texto carregado trata da assunção automática e do pagamento proporcional, sem dizer expressamente que as atribuições se acumulam.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Ocorrendo a vacância do cargo em comissão de direção ou chefia, o substituto legal deverá assumir automaticamente o exercício das atribuições até o provimento definitivo do cargo. **Gabarito:** Certo. **Justificativa:** Vagando o cargo de direção ou chefia, o substituto assume automaticamente o exercício.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Ocorrendo a vacância do cargo em comissão de direção ou chefia, o substituto legal deverá assumir automaticamente o exercício das atribuições até o provimento definitivo do cargo.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 44** ▸ **§ 1º** ▸ **II** · LC 840/2011
+>
+> 📌 Vagando o cargo de direção ou chefia, o substituto assume ==automaticamente== o exercício.
+>
+> 🔑 vacância · substituto legal · automaticamente
+>
 
 **Art. 35 · LC 840**
 
@@ -168,9 +298,35 @@ II – em caso de vacância do cargo.
 Parágrafo único. Nas hipóteses do art. 34, I e II, encontrando-se provido o cargo, o servidor deve exercer suas atribuições como excedente, até a ocorrência de vaga.
 
 
-> **Como já foi cobrado — CEBRASPE / 2022:** Na hipótese de reversão de aposentadoria, o servidor deverá ser alocado no mesmo cargo anteriormente ocupado ou no cargo resultante de eventual transformação. **Gabarito:** Certo. **Justificativa:** A reversão se faz no mesmo cargo ou no cargo resultante de sua transformação.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> Na hipótese de reversão de aposentadoria, o servidor deverá ser alocado no mesmo cargo anteriormente ocupado ou no cargo resultante de eventual transformação.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 35** · LC 840/2011
+>
+> 📌 A reversão se faz no ==mesmo cargo== ou no ==cargo resultante de sua transformação==.
+>
+> 🔑 reversão de aposentadoria · mesmo cargo · cargo resultante de eventual transformação
+>
 
-> **Como já foi cobrado — CEBRASPE / 2009:** Considere que uma servidora pública do GDF tenha se aposentado voluntariamente e que o cargo por ela ocupado tenha sido transformado em outro. Nessa situação, se ela requerer sua reversão, a administração não pode deferir seu requerimento, haja vista a transformação do cargo que ela ocupava antes de se aposentar. **Gabarito:** Errado. **Justificativa:** A reversão faz-se no cargo resultante da transformação; mudança do cargo não impede o retorno do aposentado.
+> **Como já foi cobrado — CEBRASPE / 2009**
+>
+> Considere que uma servidora pública do GDF tenha se aposentado voluntariamente e que o cargo por ela ocupado tenha sido transformado em outro. Nessa situação, se ela requerer sua reversão, a administração não pode deferir seu requerimento, haja vista a transformação do cargo que ela ocupava antes de se aposentar.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 35** · LC 840/2011
+>
+> 📌 A reversão faz-se no ==cargo resultante da transformação==; mudança do cargo não ~~impede~~ o retorno do aposentado.
+>
+> 🔑 reversão · transformação do cargo · aposentado voluntariamente
+>
 
 **Art. 37 · LC 840**
 
@@ -189,9 +345,35 @@ IV – invalidação da posse em cargo público decorrente de decisão judicial.
 § 2º O servidor tem de retornar ao exercício do cargo até o dia seguinte ao da ciência do ato de ==recondução==.
 
 
-> **Como já foi cobrado — CEBRASPE / 2022:** A recondução é a reinvestidura de servidor no cargo anteriormente ocupado ou no cargo resultante de sua transformação, quando invalidada a sua demissão por decisão administrativa ou judicial, com o restabelecimento dos direitos que o servidor deixou de auferir enquanto esteve demitido. **Gabarito:** Errado. **Justificativa:** Recondução é o retorno do servidor estável ao cargo anterior; a reinvestidura por demissão invalidada é a reintegração.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> A recondução é a reinvestidura de servidor no cargo anteriormente ocupado ou no cargo resultante de sua transformação, quando invalidada a sua demissão por decisão administrativa ou judicial, com o restabelecimento dos direitos que o servidor deixou de auferir enquanto esteve demitido.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 37** · LC 840/2011
+>
+> 📌 ~~Recondução~~ é o retorno do servidor ==estável== ao cargo anterior; a reinvestidura por demissão invalidada é a ==reintegração==.
+>
+> 🔑 recondução · reinvestidura · demissão por decisão · reintegração
+>
 
-> **Como já foi cobrado — CEBRASPE / 2013:** Recondução é a forma de provimento de cargo público em que um servidor público estável retorna ao cargo anteriormente ocupado, por reprovação em estágio probatório, desistência de estágio probatório ou por reintegração do anterior ocupante do cargo, de acordo com a Lei Complementar Distrital n.º 840/2011. **Gabarito:** Certo. **Justificativa:** A recondução alcança o servidor estável e tem uma quarta causa legal além das citadas: a invalidação judicial da posse em outro cargo.
+> **Como já foi cobrado — CEBRASPE / 2013**
+>
+> Recondução é a forma de provimento de cargo público em que um servidor público estável retorna ao cargo anteriormente ocupado, por reprovação em estágio probatório, desistência de estágio probatório ou por reintegração do anterior ocupante do cargo, de acordo com a Lei Complementar Distrital n.º 840/2011.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 37** ▸ **I a III** · LC 840/2011
+>
+> 📌 A ==recondução== alcança o servidor estável e tem uma quarta causa legal além das citadas: a invalidação judicial da posse em outro cargo.
+>
+> 🔑 recondução · estável · reintegração do anterior ocupante
+>
 
 **Art. 15 · LC 840**
 
@@ -202,9 +384,37 @@ I – acumular as atribuições de ambos os cargos;
 II – optar pela remuneração de um deles durante o período da interinidade.
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Servidor público que acumule dois cargos em comissão um deles interinamente e que venha a exercer cumulativamente as atribuições de ambos fará jus ao acúmulo remuneratório dos cargos, mesmo no período da interinidade. **Gabarito:** Errado. **Justificativa:** Na interinidade acumulam-se as atribuições, mas o servidor deve optar por uma só remuneração, sem acúmulo remuneratório.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Servidor público que acumule dois cargos em comissão um deles interinamente e que venha a exercer cumulativamente as atribuições de ambos fará jus ao acúmulo remuneratório dos cargos, mesmo no período da interinidade.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 15** ▸ **II** · LC 840/2011
+>
+> 📌 Na interinidade acumulam-se as atribuições, mas o servidor deve ==optar== por uma só remuneração, sem ~~acúmulo~~ remuneratório.
+>
+> 🔑 cargos em comissão · interinamente · acúmulo remuneratório · atribuições de ambos
+>
 
-> **Como já foi cobrado — CEBRASPE / 2009:** Um servidor do GDF ocupante de cargo em comissão pode ser nomeado para exercício, interinamente, em outro cargo de confiança, sem prejuízo das atribuições daquele que ocupa. **Gabarito:** Certo. **Justificativa:** Em interinidade, o comissionado acumula as atribuições dos dois cargos e opta pela remuneração de um deles.
+> **Como já foi cobrado — CEBRASPE / 2009**
+>
+> Um servidor do GDF ocupante de cargo em comissão pode ser nomeado para exercício, interinamente, em outro cargo de confiança, sem prejuízo das atribuições daquele que ocupa.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 15** ▸ **I** · LC 840/2011
+>
+> 📌 Em interinidade, o comissionado ==acumula as atribuições== dos dois cargos e opta pela remuneração de um deles.
+>
+> 🔑 interinamente · cargo em comissão · atribuições
+>
+> 💡 Interino em comissão: soma as tarefas, escolhe um salário.
+>
 
 **Art. 17 · LC 840**
 
@@ -229,23 +439,41 @@ IV – licença para o serviço militar.
 § 5º Deve ser tornado sem efeito o ato de ==nomeação== se a posse não ocorrer no prazo previsto neste artigo.
 
 
-> **Como já foi cobrado — CEBRASPE / 2004:** A assinatura de termo de posse, por um servidor público nomeado para cargo de provimento efetivo na administração direta do DF, não caracteriza a celebração de um contrato administrativo. **Gabarito:** Certo. **Justificativa:** Na posse o servidor assina termo com atribuições, direitos e deveres fixados em lei: vínculo estatutário, e não contrato.
+> **Como já foi cobrado — CEBRASPE / 2004**
+>
+> A assinatura de termo de posse, por um servidor público nomeado para cargo de provimento efetivo na administração direta do DF, não caracteriza a celebração de um contrato administrativo.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 17** · LC 840/2011
+>
+> 📌 Na posse o servidor assina ==termo== com atribuições, direitos e deveres fixados em lei: vínculo estatutário, e não contrato.
+>
+> 🔑 termo de posse · contrato administrativo · cargo de provimento efetivo
+>
 
-> **Como já foi cobrado — AprovaLegis / 2026:** A posse deve ocorrer no prazo de trinta dias contados da publicação do ato de nomeação, tornando-se sem efeito a nomeação daquele que não tomar posse nesse prazo; uma vez empossado, o servidor deve entrar em exercício no prazo de cinco dias úteis contados da data da posse. **Gabarito:** Certo. **Justificativa:** Posse em trinta dias da publicação da nomeação; depois dela, cinco dias úteis para entrar em exercício.
+> **Como já foi cobrado — AprovaLegis / 2026**
+>
+> A posse deve ocorrer no prazo de trinta dias contados da publicação do ato de nomeação, tornando-se sem efeito a nomeação daquele que não tomar posse nesse prazo; uma vez empossado, o servidor deve entrar em exercício no prazo de cinco dias úteis contados da data da posse.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 17** ▸ **§ 1º** · LC 840/2011
+>
+> 📌 Posse em ==trinta dias== da publicação da nomeação; depois dela, ==cinco dias úteis== para entrar em exercício.
+>
+> 🔑 trinta dias · ato de nomeação · cinco dias úteis · data da posse
+>
+> 🪤 A banca troca as consequências: sem posse, a nomeação fica sem efeito; empossado que não entra em exercício é exonerado.
+>
 
 > **Pegadinha provável:** A banca troca as consequências: sem posse, a nomeação fica sem efeito; empossado que não entra em exercício é exonerado.
 
 **Palavras-chave:** estágio probatório · recondução · disponibilidade · reintegração · nomeação · efeito retroativo · interinamente · cargo em comissão
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2021 (8), 2017 (7), 2022 (6), 2009 (6), 2023 (2), 2014 (2), 2004 (2), 2024 (1), 2019 (1), 2013 (1), 2002 (1) — total 37 |
-| Gran Cursos Online | 2026 (6) — total 6 |
-| Elaboração própria | s/d (6) — total 6 |
-| AprovaLegis | 2026 (4) — total 4 |
-| Estratégia Concursos | 2026 (4) — total 4 |
 
 **O que a banca cobra**
 
@@ -308,9 +536,35 @@ Este assunto reúne direitos do servidor com prazos e limites próprios. As fér
 § 2º O direito ao adicional de ==insalubridade== ou ==periculosidade== cessa com a eliminação das condições ou dos riscos que deram causa a sua concessão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Não são acumuláveis os adicionais de insalubridade e periculosidade na remuneração do servidor público. **Gabarito:** Certo. **Justificativa:** Quem tem direito aos dois adicionais tem de optar por um deles; a cumulação não é permitida.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Não são acumuláveis os adicionais de insalubridade e periculosidade na remuneração do servidor público.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 79** ▸ **§ 1º** · LC 840/2011
+>
+> 📌 Quem tem direito aos dois adicionais ==tem de optar por um deles==; a cumulação não é permitida.
+>
+> 🔑 insalubridade · periculosidade · acumuláveis
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Servidores que laborarem de forma permanente em contato com substâncias tóxicas, radioativas ou que gerem risco à vida podem perceber cumulativamente os adicionais de insalubridade e de periculosidade, de acordo com as circunstâncias. **Gabarito:** Errado. **Justificativa:** Não há exceção por circunstância: o servidor opta por um adicional, e não cumula insalubridade e periculosidade.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Servidores que laborarem de forma permanente em contato com substâncias tóxicas, radioativas ou que gerem risco à vida podem perceber cumulativamente os adicionais de insalubridade e de periculosidade, de acordo com as circunstâncias.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 79** ▸ **§ 1º** · LC 840/2011
+>
+> 📌 Não há exceção por circunstância: o servidor ==opta por um== adicional, e não ~~cumula~~ insalubridade e periculosidade.
+>
+> 🔑 cumulativamente · insalubridade · periculosidade
+>
 
 **Art. 144 · LC 840**
 
@@ -327,9 +581,37 @@ II – não se encontre respondendo a processo disciplinar.
 § 3º A licença pode ser prorrogada por igual período, uma única vez.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** A critério da administração, ao servidor ocupante de cargo de provimento efetivo, ainda que em estágio probatório, poderá ser concedida licença para o trato de assuntos particulares pelo prazo de até 3 anos consecutivos, sem remuneração. **Gabarito:** Errado. **Justificativa:** A licença para assuntos particulares é concedida, a critério da administração, ao servidor estável, e não ao servidor em estágio probatório.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> A critério da administração, ao servidor ocupante de cargo de provimento efetivo, ainda que em estágio probatório, poderá ser concedida licença para o trato de assuntos particulares pelo prazo de até 3 anos consecutivos, sem remuneração.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 144** · LC 840/2011
+>
+> 📌 A licença para assuntos particulares é concedida, a critério da administração, ao ==servidor estável==, e não ao servidor em ~~estágio probatório~~.
+>
+> 🔑 assuntos particulares · estágio probatório · provimento efetivo
+>
+> 💡 Sem estabilidade, sem licença particular.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2009:** A licença para o trato de assuntos particulares poderá ser concedida aos servidores ocupantes de cargo efetivo, que não estejam em estágio probatório, pelo prazo de até três anos consecutivos e, por ser sem remuneração, não poderá ser interrompida. **Gabarito:** Errado. **Justificativa:** A licença para assuntos particulares, mesmo sem remuneração, pode ser interrompida a qualquer tempo, a pedido do servidor ou a critério da administração; não vale dizer que não poderá ser interrompida.
+> **Como já foi cobrado — CEBRASPE / 2009**
+>
+> A licença para o trato de assuntos particulares poderá ser concedida aos servidores ocupantes de cargo efetivo, que não estejam em estágio probatório, pelo prazo de até três anos consecutivos e, por ser sem remuneração, não poderá ser interrompida.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 144** ▸ **§ 1º** · LC 840/2011
+>
+> 📌 A licença para assuntos particulares, mesmo sem remuneração, ==pode ser interrompida== a qualquer tempo, a pedido do servidor ou a critério da administração; não vale dizer que ~~não poderá ser interrompida~~.
+>
+> 🔑 trato de assuntos particulares · interrompida · sem remuneração
+>
 
 **Art. 100 · LC 840**
 
@@ -364,9 +646,35 @@ III – o valor máximo da hora trabalhada corresponde aos seguintes percentuais
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Os servidores estáveis e os que estejam em estágio probatório fazem jus à gratificação por encargo de curso ou concurso caso participem, em caráter eventual, de comissão de concurso público para correção de provas discursivas. **Gabarito:** Errado. **Justificativa:** A gratificação por encargo de curso ou concurso é devida ao servidor estável, e não ao em estágio probatório.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Os servidores estáveis e os que estejam em estágio probatório fazem jus à gratificação por encargo de curso ou concurso caso participem, em caráter eventual, de comissão de concurso público para correção de provas discursivas.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 100** · LC 840/2011
+>
+> 📌 A gratificação por encargo de curso ou concurso é devida ao servidor ==estável==, e não ao ~~em estágio probatório~~.
+>
+> 🔑 gratificação por encargo de curso ou concurso · estágio probatório · servidores estáveis
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Somente ao servidor público estável é devida gratificação por encargo de curso ou concurso. **Gabarito:** Certo. **Justificativa:** A gratificação exige servidor estável que atue em caráter eventual (instrutor, banca, logística ou aplicação de prova de concurso).
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Somente ao servidor público estável é devida gratificação por encargo de curso ou concurso.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 100** · LC 840/2011
+>
+> 📌 A gratificação exige ==servidor estável== que atue em ==caráter eventual== (instrutor, banca, logística ou aplicação de prova de concurso).
+>
+> 🔑 servidor público estável · gratificação por encargo de curso ou concurso
+>
 
 **Art. 125 · LC 840**
 
@@ -383,9 +691,59 @@ III – o valor máximo da hora trabalhada corresponde aos seguintes percentuais
 § 5º Mediante requerimento do servidor e no interesse da administração pública, as férias podem ser parceladas em até três períodos, nenhum deles inferior a dez dias.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Considerando as regras sobre férias dispostas na Lei Complementar Distrital nº 840/2011, as férias podem ser acumuladas por necessidade do serviço público até o limite máximo de - A) dois períodos. - B) três períodos. - C) quatro períodos. - D) cinco períodos. - E) não há limite de acumulação por necessidade do serviço. **Gabarito:** A. **Justificativa:** As férias podem ser acumuladas por necessidade do serviço até dois períodos.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Considerando as regras sobre férias dispostas na Lei Complementar Distrital nº 840/2011, as férias podem ser acumuladas por necessidade do serviço público até o limite máximo de
+>
+> - A) dois períodos.
+>
+> - B) três períodos.
+>
+> - C) quatro períodos.
+>
+> - D) cinco períodos.
+>
+> - E) não há limite de acumulação por necessidade do serviço.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 125** ▸ **§ 4º** · LC 840/2011
+>
+> 📌 As férias podem ser acumuladas por necessidade do serviço até ==dois períodos==.
+>
+> 🔑 férias · dois períodos · necessidade do serviço
+>
+> 🪤 Aumentar o limite (três a cinco períodos) ou dizer que não há limite.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; excede em um período o limite legal.
+>
+> - Letra C: Errada; dobra o limite legal.
+>
+> - Letra D: Errada; ultrapassa mais que o dobro do limite legal.
+>
+> - Letra E: Errada; há limite expresso para o acúmulo, com ressalva só para legislação específica.
+>
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** Carlos, servidor público distrital, requereu o parcelamento de suas férias de trinta dias em três períodos, respectivamente, de oito, dez e doze dias. Embora a chefia tenha reconhecido que o fracionamento não acarretaria prejuízo ao serviço, o setor de pessoal indeferiu o pedido em razão da duração do primeiro período. A decisão do setor de pessoal está de acordo com a Lei n. 840/2011, pois, embora as férias possam ser parceladas em até três períodos, nenhum deles pode ser inferior a dez dias. **Gabarito:** Certo. **Justificativa:** Férias podem ser parceladas em até três períodos, mas nenhum com menos de dez dias, ainda que a soma seja trinta.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> Carlos, servidor público distrital, requereu o parcelamento de suas férias de trinta dias em três períodos, respectivamente, de oito, dez e doze dias. Embora a chefia tenha reconhecido que o fracionamento não acarretaria prejuízo ao serviço, o setor de pessoal indeferiu o pedido em razão da duração do primeiro período. A decisão do setor de pessoal está de acordo com a Lei n. 840/2011, pois, embora as férias possam ser parceladas em até três períodos, nenhum deles pode ser inferior a dez dias.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 125** ▸ **§ 5º** · LC 840/2011
+>
+> 📌 Férias podem ser parceladas em até ==três períodos==, mas nenhum com ==menos de dez dias==, ainda que a soma seja trinta.
+>
+> 🔑 parcelamento · três períodos · inferior a dez dias · oito, dez e doze dias
+>
+> 🪤 Somar trinta dias não basta: o período de oito dias fica abaixo do mínimo.
+>
 
 > **Pegadinha provável:** Aumentar o limite (três a cinco períodos) ou dizer que não há limite.
 
@@ -396,9 +754,59 @@ III – o valor máximo da hora trabalhada corresponde aos seguintes percentuais
 Parágrafo único. Na hipótese de o servidor retornar à sede em prazo menor do que o previsto para o seu afastamento, tem de restituir, no prazo previsto neste artigo, as diárias recebidas em excesso.
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Se a viagem programada para o servidor público do DF não se realizar, ele deve restituir as diárias recebidas antecipadamente no prazo improrrogável de - A) vinte e quatro horas. - B) quarenta e oito horas. - C) setenta e duas horas. - D) cinco dias úteis. - E) dez dias úteis. **Gabarito:** C. **Justificativa:** Quem recebe diária ou passagem e não viaja devolve tudo em setenta e duas horas, contadas da data em que deveria ter viajado.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Se a viagem programada para o servidor público do DF não se realizar, ele deve restituir as diárias recebidas antecipadamente no prazo improrrogável de
+>
+> - A) vinte e quatro horas.
+>
+> - B) quarenta e oito horas.
+>
+> - C) setenta e duas horas.
+>
+> - D) cinco dias úteis.
+>
+> - E) dez dias úteis.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 105** · LC 840/2011
+>
+> 📌 Quem recebe diária ou passagem e não viaja devolve tudo em ==setenta e duas horas==, contadas da data em que deveria ter viajado.
+>
+> 🔑 diárias · viagem · setenta e duas horas
+>
+> 🪤 Trocar o prazo em horas por 24, 48 horas ou por dias úteis.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; vinte e quatro horas fica em um terço do prazo legal.
+>
+> - Letra B: Errada; quarenta e oito horas fica em dois terços do prazo legal.
+>
+> - Letra D: Errada; cinco dias úteis excede o prazo legal, que é contado em horas.
+>
+> - Letra E: Errada; dez dias úteis é muito mais que o prazo legal.
+>
+> 💡 Três dias, mas contados em horas: 72.
+>
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** Joana, servidora distrital, recebeu antecipadamente passagens e diárias para participar, a serviço, de reunião em outro estado. Na data prevista, contudo, a viagem foi cancelada por decisão da própria Administração. Como não deu causa ao cancelamento, Joana entendeu que poderia aguardar o fechamento da folha de pagamento do mês seguinte para devolver os valores recebidos. Ainda que o cancelamento da viagem tenha ocorrido por determinação administrativa e sem responsabilidade da servidora, Joana deve restituir integralmente as diárias e passagens recebidas no prazo de setenta e duas horas, contado da data em que deveria ter viajado. **Gabarito:** Certo. **Justificativa:** Quem recebe diária ou passagem e não viaja, por qualquer motivo, devolve tudo em setenta e duas horas da data da viagem.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> Joana, servidora distrital, recebeu antecipadamente passagens e diárias para participar, a serviço, de reunião em outro estado. Na data prevista, contudo, a viagem foi cancelada por decisão da própria Administração. Como não deu causa ao cancelamento, Joana entendeu que poderia aguardar o fechamento da folha de pagamento do mês seguinte para devolver os valores recebidos. Ainda que o cancelamento da viagem tenha ocorrido por determinação administrativa e sem responsabilidade da servidora, Joana deve restituir integralmente as diárias e passagens recebidas no prazo de setenta e duas horas, contado da data em que deveria ter viajado.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 105** · LC 840/2011
+>
+> 📌 Quem recebe diária ou passagem e ==não viaja==, por qualquer motivo, devolve tudo em ==setenta e duas horas== da data da viagem.
+>
+> 🔑 restituir integralmente · setenta e duas horas · diárias e passagens · cancelamento da viagem
+>
 
 > **Pegadinha provável:** Trocar o prazo em horas por 24, 48 horas ou por dias úteis.
 
@@ -415,9 +823,37 @@ Parágrafo único. Na hipótese de o servidor retornar à sede em prazo menor do
 § 4º Comprovada por junta médica oficial a necessidade de licença por período superior a cento e oitenta dias, a licença é sem remuneração ou subsídio, observado o prazo inicial previsto no § 3º.
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Caso um servidor público civil do Distrito Federal obtenha licença por motivo de doença em pessoa da família, sua remuneração será integral nos primeiros noventa dias da licença, sofrendo redução proporcional apenas a partir do quarto mês consecutivo de afastamento. **Gabarito:** Errado. **Justificativa:** A licença é sem prejuízo da remuneração por até cento e oitenta dias no ano; não há noventa dias nem redução proporcional, e só depois disso passa a ser sem remuneração.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Caso um servidor público civil do Distrito Federal obtenha licença por motivo de doença em pessoa da família, sua remuneração será integral nos primeiros noventa dias da licença, sofrendo redução proporcional apenas a partir do quarto mês consecutivo de afastamento.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 134** ▸ **§ 3º** · LC 840/2011
+>
+> 📌 A licença é ==sem prejuízo da remuneração== por até cento e oitenta dias no ano; não há ~~noventa dias~~ nem ~~redução proporcional~~, e só depois disso passa a ser sem remuneração.
+>
+> 🔑 doença em pessoa da família · noventa dias · redução proporcional
+>
+> 💡 Remunerada até 180 dias no ano; acima disso, sem remuneração.
+>
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** Após seu pai ser submetido a procedimento cirúrgico, Renato, servidor público distrital, demonstrou perante junta médica oficial que sua assistência direta ao familiar era indispensável e que não poderia ser prestada simultaneamente com o exercício do cargo. A Administração reconheceu o preenchimento dos requisitos, mas informou que eventual licença seria necessariamente sem remuneração. A orientação da Administração está incorreta, pois a licença por motivo de doença em pessoa da família, preenchidos os requisitos legais, é concedida sem prejuízo da remuneração ou do subsídio do cargo efetivo. **Gabarito:** Certo. **Justificativa:** Licença por doença em pessoa da família é concedida sem prejuízo da remuneração do cargo efetivo, preenchidos os requisitos.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> Após seu pai ser submetido a procedimento cirúrgico, Renato, servidor público distrital, demonstrou perante junta médica oficial que sua assistência direta ao familiar era indispensável e que não poderia ser prestada simultaneamente com o exercício do cargo. A Administração reconheceu o preenchimento dos requisitos, mas informou que eventual licença seria necessariamente sem remuneração. A orientação da Administração está incorreta, pois a licença por motivo de doença em pessoa da família, preenchidos os requisitos legais, é concedida sem prejuízo da remuneração ou do subsídio do cargo efetivo.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 134** ▸ **§ 2º** · LC 840/2011
+>
+> 📌 Licença por doença em pessoa da família é concedida ==sem prejuízo da remuneração== do cargo efetivo, preenchidos os requisitos.
+>
+> 🔑 doença em pessoa da família · sem prejuízo da remuneração · junta médica oficial · assistência direta
+>
 
 **Art. 74 · LC 840**
 
@@ -436,9 +872,53 @@ IV – indenizações.
 § 2º As indenizações não se incorporam ao vencimento ou provento para qualquer efeito.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Além do vencimento básico, podem ser pagas ao servidor público, vantagens, parcelas remuneratórias referentes a... - A) gratificações, que não se incorporam ao vencimento para qualquer efeito. - B) adicionais, que não se incorporam ao vencimento para qualquer efeito. - C) indenizações, que não se incorporam ao vencimento ou provento para qualquer efeito. - D) prêmios, que são incorporados ao vencimento ou provento. **Gabarito:** C. **Justificativa:** As indenizações não se incorporam ao vencimento ou provento para nenhum efeito; gratificações e adicionais incorporam-se nos casos legais.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Além do vencimento básico, podem ser pagas ao servidor público, vantagens, parcelas remuneratórias referentes a...
+>
+> - A) gratificações, que não se incorporam ao vencimento para qualquer efeito.
+>
+> - B) adicionais, que não se incorporam ao vencimento para qualquer efeito.
+>
+> - C) indenizações, que não se incorporam ao vencimento ou provento para qualquer efeito.
+>
+> - D) prêmios, que são incorporados ao vencimento ou provento.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 74** ▸ **§ 2º** · LC 840/2011
+>
+> 📌 As indenizações não se incorporam ao vencimento ou provento para nenhum efeito; gratificações e adicionais incorporam-se nos casos legais.
+>
+> 🔑 indenizações · vantagens · incorporam ao vencimento
+>
+> ⚠️ A banca estende a não incorporação às gratificações ou adicionais.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a regra de não incorporação vale só para as indenizações, não para as gratificações.
+>
+> - Letra B: Errada; adicionais também se incorporam ao vencimento, conforme a lei indicar.
+>
+> - Letra D: Errada; prêmios não figuram entre as vantagens previstas (gratificações, adicionais, abonos e indenizações).
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** É vedada a incorporação de parcelas remuneratórias como gratificações, adicionais e indenizações ao vencimento do servidor público. **Gabarito:** Errado. **Justificativa:** Gratificações e adicionais incorporam-se ao vencimento nos casos legais; a vedação vale só para indenizações, e não para todas as parcelas.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> É vedada a incorporação de parcelas remuneratórias como gratificações, adicionais e indenizações ao vencimento do servidor público.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 74** ▸ **§ 1º** · LC 840/2011
+>
+> 📌 Gratificações e adicionais ==incorporam-se== ao vencimento nos casos legais; a vedação vale só para indenizações, e não para ~~todas as parcelas~~.
+>
+> 🔑 incorporação · gratificações · adicionais · indenizações
+>
 
 **Art. 92 · LC 840**
 
@@ -449,21 +929,39 @@ IV – indenizações.
 § 2º O décimo terceiro salário é devido sobre a parcela da retribuição pecuniária percebida por servidor efetivo pelo exercício de função de confiança ou cargo em comissão, observada a proporcionalidade de que trata este artigo e o art. 121, §1º.
 
 
-> **Como já foi cobrado — CEBRASPE / 2022:** A gratificação natalina corresponde a um doze avos da remuneração ou subsídio devido ao servidor no mês de dezembro, sendo que a fração igual ou superior a quinze dias de efetivo exercício no mês é considerada como mês integral para o cálculo proporcional. **Gabarito:** Certo. **Justificativa:** O décimo terceiro corresponde a um doze avos por mês de exercício, e a fração superior a quatorze dias (quinze ou mais) conta como mês integral.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> A gratificação natalina corresponde a um doze avos da remuneração ou subsídio devido ao servidor no mês de dezembro, sendo que a fração igual ou superior a quinze dias de efetivo exercício no mês é considerada como mês integral para o cálculo proporcional.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 92** ▸ **§ 1º** · LC 840/2011
+>
+> 📌 O décimo terceiro corresponde a um doze avos por mês de exercício, e a fração ==superior a quatorze dias== (quinze ou mais) conta como mês integral.
+>
+> 🔑 gratificação natalina · um doze avos · quinze dias
+>
+> 💡 Mais de 14 dias = mês cheio.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** A remuneração de caráter proporcional percebida por servidor distrital em virtude de substituição legal de cargo em comissão integra a base de cálculo para fins de pagamento do décimo terceiro salário. **Gabarito:** Certo. **Justificativa:** O décimo terceiro incide sobre a parcela paga pelo exercício de função de confiança ou cargo em comissão, de forma proporcional.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> A remuneração de caráter proporcional percebida por servidor distrital em virtude de substituição legal de cargo em comissão integra a base de cálculo para fins de pagamento do décimo terceiro salário.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 92** ▸ **§ 2º** · LC 840/2011
+>
+> 📌 O décimo terceiro incide sobre a parcela paga pelo exercício de ==função de confiança ou cargo em comissão==, de forma ==proporcional==.
+>
+> 🔑 décimo terceiro · base de cálculo · substituição legal · proporcional
+>
 
 **Palavras-chave:** periculosidade · estágio probatório · gratificação por encargo de curso ou concurso · insalubridade · parcelamento · setenta e duas horas · doença em pessoa da família · acumuláveis
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (15), 2021 (3), 2022 (3), 2024 (2), 2009 (2), 2019 (1), 2017 (1) — total 27 |
-| Estratégia Concursos | 2023 (5), 2026 (2) — total 7 |
-| Gran Cursos Online | 2026 (6) — total 6 |
-| Elaboração própria | s/d (2) — total 2 |
-| AprovaLegis | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -558,18 +1056,37 @@ b) os requerimentos de ==expedição de certidões== para ==defesa de direito== 
 c) as ==requisições== para a defesa da administração pública.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** É dever do servidor público civil distrital atender com presteza aos requerimentos de expedição de certidões para defesa de direito ou de esclarecimento de situações de interesse pessoal, bem como às requisições para defesa da administração pública. **Gabarito:** Certo. **Justificativa:** Atender com presteza as certidões para defesa de direito e as requisições de defesa da administração é dever do servidor.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> É dever do servidor público civil distrital atender com presteza aos requerimentos de expedição de certidões para defesa de direito ou de esclarecimento de situações de interesse pessoal, bem como às requisições para defesa da administração pública.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 180** ▸ **XVI** ▸ **"b"** · LC 840/2011
+>
+> 📌 Atender com presteza as ==certidões para defesa de direito== e as requisições de defesa da administração é dever do servidor.
+>
+> 🔑 certidões · defesa de direito · requisições
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Constitui dever do servidor zelar pela economia do material e pela conservação do patrimônio público. **Gabarito:** Certo. **Justificativa:** Zelar pela economia do material e pela conservação do patrimônio público é dever do servidor.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Constitui dever do servidor zelar pela economia do material e pela conservação do patrimônio público.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 180** ▸ **IX** · LC 840/2011
+>
+> 📌 Zelar pela ==economia do material== e pela conservação do patrimônio público é dever do servidor.
+>
+> 🔑 economia do material · conservação do patrimônio público
+>
 
 **Palavras-chave:** defesa de direito · economia do material · presteza · expedição de certidões · patrimônio público · dever funcional · certidões · requisições
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2022 (1), 2025 (1), 2023 (1), 2004 (1) — total 4 |
-| Gran Cursos Online | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -626,9 +1143,35 @@ O servidor responde penal, civil e administrativamente pelo exercício irregular
 § 3º A ==responsabilidade administrativa== perante a administração pública não exclui a competência do Tribunal de Contas prevista na Lei Orgânica do Distrito Federal.
 
 
-> **Como já foi cobrado — CEBRASPE / 2026:** De acordo com a Lei Complementar do Distrito Federal n.° 840/2011, a responsabilidade administrativa do servidor não é afastada no caso de absolvição penal com decisão transitada em julgado que reconheça que o fato não constitui infração penal. **Gabarito:** Certo. **Justificativa:** Só a absolvição penal que negue a existência do fato ou a autoria afasta a responsabilidade administrativa; fato que não é infração penal não basta.
+> **Como já foi cobrado — CEBRASPE / 2026**
+>
+> De acordo com a Lei Complementar do Distrito Federal n.° 840/2011, a responsabilidade administrativa do servidor não é afastada no caso de absolvição penal com decisão transitada em julgado que reconheça que o fato não constitui infração penal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 181** ▸ **§ 2º** · LC 840/2011
+>
+> 📌 Só a absolvição penal que ==negue a existência do fato ou a autoria== afasta a responsabilidade administrativa; fato que não é infração penal não basta.
+>
+> 🔑 absolvição penal · não constitui infração penal · não é afastada
+>
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Não se pune na esfera administrativa o servidor público que tenha sido absolvido na esfera penal por falta de provas em decisão judicial transitada em julgado. **Gabarito:** Errado. **Justificativa:** Só a absolvição penal por negativa de autoria ou inexistência do fato afasta a punição; falta de provas não impede a sanção administrativa.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Não se pune na esfera administrativa o servidor público que tenha sido absolvido na esfera penal por falta de provas em decisão judicial transitada em julgado.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 181** ▸ **§ 2º** · LC 840/2011
+>
+> 📌 Só a absolvição penal por ==negativa de autoria ou inexistência do fato== afasta a punição; ~~falta de provas~~ não impede a sanção administrativa.
+>
+> 🔑 falta de provas · absolvido na esfera penal · esfera penal
+>
 
 **Art. 190 · LC 840**
 
@@ -667,9 +1210,35 @@ XIII – perturbar, sem justa causa, a ordem e a serenidade no recinto da repart
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** A conduta do servidor público de recusar fé a documento público é infração classificada como média. **Gabarito:** Errado. **Justificativa:** Recusar fé a documento público é infração leve, e não média.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> A conduta do servidor público de recusar fé a documento público é infração classificada como média.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 190** ▸ **VI** · LC 840/2011
+>
+> 📌 Recusar fé a documento público é infração ==leve==, e não ~~média~~.
+>
+> 🔑 recusar fé a documento público · infração · média
+>
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Constitui infração disciplinar leve o ato comissivo e doloso do servidor público de utilizar indevidamente a sua identificação funcional em ilegítimo benefício próprio, podendo, nesse caso, ser aplicada ao servidor a penalidade de advertência ou, caso as circunstâncias assim o justificarem, de suspensão de até 30 dias. **Gabarito:** Certo. **Justificativa:** Usar indevidamente a identificação funcional em benefício próprio é infração leve, punida com advertência ou, motivadamente, com suspensão de até trinta dias.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Constitui infração disciplinar leve o ato comissivo e doloso do servidor público de utilizar indevidamente a sua identificação funcional em ilegítimo benefício próprio, podendo, nesse caso, ser aplicada ao servidor a penalidade de advertência ou, caso as circunstâncias assim o justificarem, de suspensão de até 30 dias.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 190** ▸ **XV** · LC 840/2011
+>
+> 📌 Usar indevidamente a identificação funcional em benefício próprio é infração leve, punida com advertência ou, motivadamente, com suspensão de até trinta dias.
+>
+> 🔑 identificação funcional · advertência · suspensão de até 30 dias
+>
 
 **Art. 208 · LC 840**
 
@@ -692,9 +1261,37 @@ III – um ano, quanto à ==advertência==.
 § 5º Os prazos de prescrição previstos na lei penal, havendo ação penal em curso, aplicam-se às infrações disciplinares capituladas também como crime.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** A ação disciplinar cujo objeto seja a prática de infração apenada com suspensão prescreve em dois anos. **Gabarito:** Certo. **Justificativa:** A ação disciplinar sobre infração punida com suspensão prescreve em dois anos.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> A ação disciplinar cujo objeto seja a prática de infração apenada com suspensão prescreve em dois anos.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 208** ▸ **II** · LC 840/2011
+>
+> 📌 A ação disciplinar sobre infração punida com ==suspensão== prescreve em ==dois anos==.
+>
+> 🔑 ação disciplinar · suspensão · dois anos
+>
+> 💡 Prescrição disciplinar: cinco anos (demissão), dois (suspensão), um (advertência).
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Se, em um mesmo dia, um servidor público praticar duas condutas caracterizadas como infrações disciplinares, em que uma delas o sujeite à sanção de advertência e a outra, à de suspensão, as ações disciplinares correspondentes prescreverão no mesmo prazo. **Gabarito:** Errado. **Justificativa:** Advertência prescreve em um ano e suspensão em dois anos; os prazos são diferentes, não o mesmo prazo.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Se, em um mesmo dia, um servidor público praticar duas condutas caracterizadas como infrações disciplinares, em que uma delas o sujeite à sanção de advertência e a outra, à de suspensão, as ações disciplinares correspondentes prescreverão no mesmo prazo.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 208** ▸ **II** · LC 840/2011
+>
+> 📌 Advertência prescreve em ==um ano== e suspensão em ==dois anos==; os prazos são diferentes, não o ~~mesmo prazo~~.
+>
+> 🔑 advertência · suspensão · mesmo prazo
+>
 
 **Art. 193 · LC 840**
 
@@ -735,9 +1332,55 @@ b) nos períodos de licença ou afastamento do cargo sem remuneração, desde qu
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** De acordo com a Lei Complementar n.° 840/2011, que dispõe sobre o regime jurídico dos servidores públicos civis do DF, cometerá uma infração grave o(a) servidor(a) que - A) servidor(a) que - B) praticar ato de assédio sexual ou moral. - C) coagir ou aliciar subordinado no sentido de filiar-se a associação, sindicato, partido político ou qualquer outra espécie de agremiação. - D) exercer atividade privada incompatível com o exercício do cargo público ou da função de confiança. **Gabarito:** A. **Justificativa:** A desídia (descumprimento repetido de vários deveres) é infração grave do grupo I; assédio, coação de filiação e atividade privada incompatível com o cargo são médias.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> De acordo com a Lei Complementar n.° 840/2011, que dispõe sobre o regime jurídico dos servidores públicos civis do DF, cometerá uma infração grave o(a) servidor(a) que
+>
+> - A) servidor(a) que
+>
+> - B) praticar ato de assédio sexual ou moral.
+>
+> - C) coagir ou aliciar subordinado no sentido de filiar-se a associação, sindicato, partido político ou qualquer outra espécie de agremiação.
+>
+> - D) exercer atividade privada incompatível com o exercício do cargo público ou da função de confiança.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 193** ▸ **III** · LC 840/2011
+>
+> 📌 A desídia (descumprimento repetido de vários deveres) é infração grave do grupo I; assédio, coação de filiação e atividade privada incompatível com o cargo são médias.
+>
+> 🔑 infração grave · assédio sexual ou moral · atividade privada
+>
+> ⚠️ O texto da alternativa A veio truncado ("servidor(a) que"); a desídia é a infração grave do grupo I e as demais alternativas são médias do grupo II.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; o assédio, sexual ou moral, está entre as infrações médias do grupo II.
+>
+> - Letra C: Errada; coagir ou aliciar subordinado a se filiar a agremiação também figura entre as médias do grupo II.
+>
+> - Letra D: Errada; atividade privada incompatível com o cargo ou a função de confiança é média do grupo II, e a incompatível só com o horário é média do grupo I.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2022:** Ao servidor público civil do Distrito Federal é vedado participar de gerência ou administração de sociedade privada, ou exercer o comércio, exceto na qualidade de acionista, cotista ou comanditário. **Gabarito:** Certo. **Justificativa:** É vedado exercer o comércio ou participar de gerência de sociedade privada, ressalvada a condição de acionista, cotista ou comanditário.
+> **Como já foi cobrado — CEBRASPE / 2022**
+>
+> Ao servidor público civil do Distrito Federal é vedado participar de gerência ou administração de sociedade privada, ou exercer o comércio, exceto na qualidade de acionista, cotista ou comanditário.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 193** ▸ **IX** · LC 840/2011
+>
+> 📌 É vedado exercer o ==comércio== ou participar de gerência de sociedade privada, ressalvada a condição de ==acionista, cotista ou comanditário==.
+>
+> 🔑 gerência ou administração · comércio · comanditário
+>
+> 💡 Investidor passivo pode; gestor, não.
+>
 
 **Art. 191 · LC 840**
 
@@ -756,9 +1399,71 @@ V – praticar o comércio ou a usura na repartição;
 VI – discriminar qualquer pessoa, no recinto da repartição, com a finalidade de expô-la a situação humilhante, vexatória, angustiante ou constrangedora, em relação a nascimento, idade, etnia, raça, cor, sexo, estado civil, trabalho rural ou urbano, religião, convicções políticas ou filosóficas, orientação sexual, deficiência física, imunológica, sensorial ou mental, por ter cumprido pena, ou por qualquer particularidade ou condição.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Conforme o regime disciplinar do servidor público, constitui infração média... - A) praticar ato incompatível com a moralidade administrativa. - B) perturbar, sem justa causa, a ordem e a serenidade no recinto da repartição. - C) não comparecer, quando convocado, a inspeção ou perícia médica. - D) descumprir dever funcional ou decisões administrativas emanadas dos órgãos competentes. **Gabarito:** A. **Justificativa:** Praticar ato incompatível com a moralidade administrativa é infração média do grupo I; as demais alternativas são leves.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Conforme o regime disciplinar do servidor público, constitui infração média...
+>
+> - A) praticar ato incompatível com a moralidade administrativa.
+>
+> - B) perturbar, sem justa causa, a ordem e a serenidade no recinto da repartição.
+>
+> - C) não comparecer, quando convocado, a inspeção ou perícia médica.
+>
+> - D) descumprir dever funcional ou decisões administrativas emanadas dos órgãos competentes.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 191** ▸ **IV** · LC 840/2011
+>
+> 📌 Praticar ato incompatível com a moralidade administrativa é infração média do grupo I; as demais alternativas são leves.
+>
+> 🔑 moralidade administrativa · infração média · perícia médica
+>
+> ⚠️ Descumprir deveres, faltar à perícia e perturbar a ordem parecem graves, mas são leves.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; perturbar a ordem e a serenidade da repartição é infração leve.
+>
+> - Letra C: Errada; faltar à inspeção ou perícia médica quando convocado é infração leve.
+>
+> - Letra D: Errada; descumprir dever funcional ou decisão administrativa é infração leve, a primeira do rol.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** O servidor público que exercer atividade privada incompatível com o horário do serviço poderá ser punido com a sanção de... - A) advertência. - B) suspensão. - C) demissão. - D) cassação. **Gabarito:** B. **Justificativa:** Atividade privada incompatível com o horário do serviço é infração média do grupo I, punida com suspensão de até trinta dias.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> O servidor público que exercer atividade privada incompatível com o horário do serviço poderá ser punido com a sanção de...
+>
+> - A) advertência.
+>
+> - B) suspensão.
+>
+> - C) demissão.
+>
+> - D) cassação.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 191** ▸ **III** · LC 840/2011
+>
+> 📌 Atividade privada incompatível com o horário do serviço é infração média do grupo I, punida com suspensão de até trinta dias.
+>
+> 🔑 atividade privada incompatível · suspensão · horário do serviço
+>
+> ⚠️ Não confundir com a atividade incompatível com o cargo, que é do grupo II.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a advertência cabe às infrações leves, e esta é média.
+>
+> - Letra C: Errada; a demissão é reservada às infrações graves.
+>
+> - Letra D: Errada; a cassação atinge o aposentado ou colocado em disponibilidade por falta punível com demissão.
+>
 
 **Art. 201 · LC 840**
 
@@ -771,9 +1476,35 @@ VI – discriminar qualquer pessoa, no recinto da repartição, com a finalidade
 § 3º A sanção disciplinar cancelada nos termos deste artigo não pode ser considerada para efeitos de ==reincidência==.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Se uma sanção disciplinar de suspensão for cancelada dos assentamentos funcionais de um servidor público, ela não poderá ser considerada para efeitos de reincidência. **Gabarito:** Certo. **Justificativa:** Sanção cancelada não pode ser considerada para efeitos de reincidência.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Se uma sanção disciplinar de suspensão for cancelada dos assentamentos funcionais de um servidor público, ela não poderá ser considerada para efeitos de reincidência.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 201** ▸ **§ 3º** · LC 840/2011
+>
+> 📌 Sanção cancelada ==não pode ser considerada== para efeitos de reincidência.
+>
+> 🔑 reincidência · cancelada · suspensão
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** O cancelamento dos registros funcionais de suspensão ou de advertência produzirá efeitos retroativos e futuros, de modo que o servidor poderá ser beneficiado com a contagem de tempo de serviço do período de cumprimento da penalidade. **Gabarito:** Errado. **Justificativa:** O cancelamento do registro não surte efeitos retroativos; não há efeito retroativo sobre o período já cumprido da penalidade.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> O cancelamento dos registros funcionais de suspensão ou de advertência produzirá efeitos retroativos e futuros, de modo que o servidor poderá ser beneficiado com a contagem de tempo de serviço do período de cumprimento da penalidade.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 201** ▸ **§ 1º** · LC 840/2011
+>
+> 📌 O cancelamento do registro ==não surte efeitos retroativos==; não há efeito ~~retroativo~~ sobre o período já cumprido da penalidade.
+>
+> 🔑 cancelamento · efeitos retroativos · contagem de tempo de serviço
+>
 
 **Art. 195 · LC 840**
 
@@ -792,9 +1523,57 @@ V – destituição do cargo em comissão.
 Parágrafo único. As sanções disciplinares são aplicadas às infrações disciplinares tipificadas em lei.
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Dentre as penalidades disciplinares exaustivamente capituladas na LC nº 840/2011, não se inclui a de - A) advertência. - B) suspensão. - C) repreensão escrita. - D) cassação de aposentadoria ou disponibilidade. - E) destituição de cargo em comissão. **Gabarito:** C. **Justificativa:** O rol de sanções é fechado: advertência, suspensão, demissão, cassação e destituição; repreensão escrita não existe.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Dentre as penalidades disciplinares exaustivamente capituladas na LC nº 840/2011, não se inclui a de
+>
+> - A) advertência.
+>
+> - B) suspensão.
+>
+> - C) repreensão escrita.
+>
+> - D) cassação de aposentadoria ou disponibilidade.
+>
+> - E) destituição de cargo em comissão.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 195** · LC 840/2011
+>
+> 📌 O rol de sanções é fechado: advertência, suspensão, demissão, cassação e destituição; ==repreensão escrita== não existe.
+>
+> 🔑 repreensão escrita · advertência · suspensão
+>
+> 🪤 Repreensão escrita soa como a advertência, mas não é sanção prevista.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Certa; a advertência é a sanção das infrações leves.
+>
+> - Letra B: Certa; a suspensão é a sanção das infrações médias.
+>
+> - Letra D: Certa; a cassação de aposentadoria ou de disponibilidade integra o rol de sanções.
+>
+> - Letra E: Certa; a destituição de cargo em comissão alcança o servidor sem vínculo efetivo.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2009:** A demissão e a exoneração são penalidades disciplinares possíveis de serem aplicadas ao servidor do DF. **Gabarito:** Errado. **Justificativa:** A exoneração não é sanção disciplinar: o rol é advertência, suspensão, demissão, cassação e destituição, e não exoneração.
+> **Como já foi cobrado — CEBRASPE / 2009**
+>
+> A demissão e a exoneração são penalidades disciplinares possíveis de serem aplicadas ao servidor do DF.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 195** · LC 840/2011
+>
+> 📌 A ==exoneração não é sanção== disciplinar: o rol é advertência, suspensão, demissão, cassação e destituição, e não ~~exoneração~~.
+>
+> 🔑 demissão e a exoneração · penalidades disciplinares
+>
 
 > **Pegadinha provável:** Repreensão escrita soa como a advertência, mas não é sanção prevista.
 
@@ -825,21 +1604,57 @@ II – o servidor fica obrigado a cumprir integralmente a jornada de trabalho a 
 § 5º A multa de que trata o § 4º corresponde ao valor diário dos proventos de aposentadoria por dia de ==suspensão== cabível.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** A sanção de suspensão deve ser aplicada ao servidor que praticar infração disciplinar média ou reincidir na prática de infração disciplinar leve, sendo consequência de tal sanção o afastamento do servidor do exercício de suas funções, sem prejuízo do recebimento de sua remuneração no período em que ele estiver afastado. **Gabarito:** Errado. **Justificativa:** A suspensão afasta o servidor do cargo com perda da remuneração dos dias de afastamento, e não sem prejuízo dela.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> A sanção de suspensão deve ser aplicada ao servidor que praticar infração disciplinar média ou reincidir na prática de infração disciplinar leve, sendo consequência de tal sanção o afastamento do servidor do exercício de suas funções, sem prejuízo do recebimento de sua remuneração no período em que ele estiver afastado.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 200** · LC 840/2011
+>
+> 📌 A suspensão afasta o servidor do cargo ==com perda da remuneração== dos dias de afastamento, e não ~~sem prejuízo~~ dela.
+>
+> 🔑 suspensão · infração disciplinar média · remuneração
+>
 
-> **Como já foi cobrado — CEBRASPE / 2021:** A penalidade disciplinar de suspensão não poderá exceder noventa dias e, quando for conveniente para o serviço público, poderá ser convertida em multa na base de - A) trinta por cento por dia de vencimento, ficando o servidor dispensado de comparecer ao trabalho. - B) cinquenta por cento por dia de vencimento, ficando o servidor obrigado a permanecer em exercício. - C) cinquenta por cento por dia de vencimento, ficando o servidor liberado de suas funções ordinárias. - D) setenta por cento por dia de vencimento, ficando o servidor obrigado a permanecer em exercício. **Gabarito:** B. **Justificativa:** A suspensão pode virar multa de cinquenta por cento do valor diário, por dia, e o servidor cumpre a jornada normalmente.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> A penalidade disciplinar de suspensão não poderá exceder noventa dias e, quando for conveniente para o serviço público, poderá ser convertida em multa na base de
+>
+> - A) trinta por cento por dia de vencimento, ficando o servidor dispensado de comparecer ao trabalho.
+>
+> - B) cinquenta por cento por dia de vencimento, ficando o servidor obrigado a permanecer em exercício.
+>
+> - C) cinquenta por cento por dia de vencimento, ficando o servidor liberado de suas funções ordinárias.
+>
+> - D) setenta por cento por dia de vencimento, ficando o servidor obrigado a permanecer em exercício.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 200** ▸ **§ 3º** · LC 840/2011
+>
+> 📌 A suspensão pode virar multa de ==cinquenta por cento== do valor diário, por dia, e o servidor ==cumpre a jornada== normalmente.
+>
+> 🔑 cinquenta por cento · suspensão · multa
+>
+> 🪤 Outros percentuais ou a dispensa do trabalho, que trocam a regra da multa.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o percentual legal é cinquenta por cento, e não trinta.
+>
+> - Letra C: Errada; o percentual está certo, mas o servidor não é liberado, pois cumpre integralmente a jornada.
+>
+> - Letra D: Errada; setenta por cento não é o percentual legal, pois a multa corresponde à metade do valor diário.
+>
 
 > **Pegadinha provável:** Outros percentuais ou a dispensa do trabalho, que trocam a regra da multa.
 
 **Palavras-chave:** suspensão · advertência · responsabilidade administrativa · reincidência · demissão · identificação funcional · cancelamento · dois anos
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (18), 2024 (8), 2019 (5), 2009 (4), 2021 (3), 2014 (3), 2004 (2), 2022 (1), 2026 (1), 2017 (1) — total 46 |
-| Gran Cursos Online | 2026 (6) — total 6 |
-| AprovaLegis | 2026 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -919,9 +1734,35 @@ II – o Governador ou o titular do órgão central de sistema de correição, n
 § 5º Concluídos os trabalhos da ==sindicância patrimonial==, a comissão responsável por sua condução deve elaborar relatório sobre os fatos apurados, concluindo pelo arquivamento ou pela instauração de ==processo disciplinar==.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** Em razão de fundados indícios de evolução patrimonial incompatível com a remuneração de determinado auditor do TCDF, poderá ser determinada a instauração de sindicância patrimonial pelo presidente do TCDF. **Gabarito:** Certo. **Justificativa:** Diante de evolução patrimonial incompatível, a sindicância patrimonial pode ser determinada pelo Presidente do Tribunal de Contas, no respectivo órgão.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> Em razão de fundados indícios de evolução patrimonial incompatível com a remuneração de determinado auditor do TCDF, poderá ser determinada a instauração de sindicância patrimonial pelo presidente do TCDF.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 216** ▸ **§ 1º** ▸ **I** · LC 840/2011
+>
+> 📌 Diante de evolução patrimonial incompatível, a ==sindicância patrimonial== pode ser determinada pelo Presidente do ==Tribunal de Contas==, no respectivo órgão.
+>
+> 🔑 evolução patrimonial incompatível · sindicância patrimonial · presidente do TCDF
+>
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** Diante de sinais de evolução patrimonial incompatível com os rendimentos de servidor, a autoridade competente instaurou sindicância patrimonial, conduzida sigilosamente por comissão de três servidores estáveis. Ao final, a comissão concluiu pela existência de elementos suficientes para caracterizar infração disciplinar grave e, assegurados contraditório e ampla defesa, aplicou diretamente a penalidade correspondente. A atuação da comissão é incompatível com a Lei n. 840/2011, pois a sindicância patrimonial possui caráter exclusivamente investigativo e, ao final, seu relatório deve concluir pelo arquivamento ou pela instauração de processo disciplinar, não cabendo aplicação direta de sanção. **Gabarito:** Certo. **Justificativa:** A sindicância patrimonial é investigativa: termina em relatório que conclui por arquivamento ou processo disciplinar, sem aplicar pena.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> Diante de sinais de evolução patrimonial incompatível com os rendimentos de servidor, a autoridade competente instaurou sindicância patrimonial, conduzida sigilosamente por comissão de três servidores estáveis. Ao final, a comissão concluiu pela existência de elementos suficientes para caracterizar infração disciplinar grave e, assegurados contraditório e ampla defesa, aplicou diretamente a penalidade correspondente. A atuação da comissão é incompatível com a Lei n. 840/2011, pois a sindicância patrimonial possui caráter exclusivamente investigativo e, ao final, seu relatório deve concluir pelo arquivamento ou pela instauração de processo disciplinar, não cabendo aplicação direta de sanção.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 216** ▸ **§ 5º** · LC 840/2011
+>
+> 📌 A sindicância patrimonial é ==investigativa==: termina em relatório que conclui por arquivamento ou processo disciplinar, sem aplicar pena.
+>
+> 🔑 sindicância patrimonial · exclusivamente investigativo · arquivamento
+>
 
 **Art. 221 · LC 840**
 
@@ -936,9 +1777,39 @@ III – exoneração a pedido;
 IV – aposentadoria voluntária.
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Situação hipotética: Faltando dois dias para o início de suas férias, Maria recebeu a citação para apresentar defesa em processo instaurado para apurar falta a ela imputada por ter escrito comentários em página da Internet contra a administração pública do Distrito Federal. A comissão de processo disciplinar informou a suspensão das férias de Maria e, como medida cautelar, determinou seu afastamento de sua lotação original. Maria foi transferida para outra unidade administrativa do mesmo órgão, uma vez que teria sido comprovada a materialidade e a autoria dos atos a ela atribuídos. Nessa situação, tanto a suspensão das férias de Maria quanto seu afastamento da lotação original estão de acordo com previsão legal. **Gabarito:** Certo. **Justificativa:** Desde a instauração até o fim do prazo de defesa fica vedado conceder férias, e em vez do afastamento preventivo pode haver exercício provisório em outra unidade do órgão.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Situação hipotética: Faltando dois dias para o início de suas férias, Maria recebeu a citação para apresentar defesa em processo instaurado para apurar falta a ela imputada por ter escrito comentários em página da Internet contra a administração pública do Distrito Federal. A comissão de processo disciplinar informou a suspensão das férias de Maria e, como medida cautelar, determinou seu afastamento de sua lotação original. Maria foi transferida para outra unidade administrativa do mesmo órgão, uma vez que teria sido comprovada a materialidade e a autoria dos atos a ela atribuídos. Nessa situação, tanto a suspensão das férias de Maria quanto seu afastamento da lotação original estão de acordo com previsão legal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 221** ▸ **I** · LC 840/2011
+>
+> 📌 Desde a instauração até o fim do prazo de defesa fica ==vedado conceder férias==, e em vez do afastamento preventivo pode haver exercício provisório em outra unidade do órgão.
+>
+> 🔑 suspensão das férias · afastamento da lotação original · previsão legal
+>
+> ⚠️ Conferir o gabarito. O texto atribui o exercício provisório à autoridade instauradora, e o item fala em determinação da comissão.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2019:** Em se tratando de servidor que esteja respondendo a processo administrativo disciplinar em razão do cometimento de infração disciplinar, eventual pedido de exoneração do cargo ou de aposentadoria voluntária apresentado antes da conclusão do prazo para a defesa escrita deverá ser indeferido. **Gabarito:** Certo. **Justificativa:** Até a conclusão do prazo da defesa escrita é vedado deferir exoneração a pedido ou aposentadoria voluntária do servidor acusado.
+> **Como já foi cobrado — CEBRASPE / 2019**
+>
+> Em se tratando de servidor que esteja respondendo a processo administrativo disciplinar em razão do cometimento de infração disciplinar, eventual pedido de exoneração do cargo ou de aposentadoria voluntária apresentado antes da conclusão do prazo para a defesa escrita deverá ser indeferido.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 221** ▸ **III** · LC 840/2011
+>
+> 📌 Até a conclusão do prazo da defesa escrita é ==vedado deferir exoneração a pedido== ou aposentadoria voluntária do servidor acusado.
+>
+> 🔑 exoneração do cargo · aposentadoria voluntária · prazo para a defesa escrita
+>
+> ⚠️ A autoridade instauradora pode autorizar o pedido.
+>
 
 **Art. 222 · LC 840**
 
@@ -953,9 +1824,55 @@ II – cessar por determinação da autoridade competente.
 § 2º Salvo motivo de caso fortuito ou força maior, o servidor afastado não pode comparecer à repartição de onde foi afastado, exceto quanto autorizado pela autoridade competente ou pela ==comissão processante==.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** A autoridade instauradora de processo disciplinar pode determinar o afastamento do servidor público do exercício do seu cargo, como medida cautelar e a fim de que o servidor não venha a influir na apuração da infração disciplinar, pelo prazo de até... - A) sessenta dias, sem prejuízo da remuneração. - B) sessenta dias, com suspensão do recebimento da remuneração. - C) trinta dias, sem prejuízo da remuneração. - D) trinta dias, com suspensão do recebimento da remuneração. **Gabarito:** A. **Justificativa:** O afastamento preventivo é de até sessenta dias, sem prejuízo da remuneração, e não trinta dias nem sem remuneração.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> A autoridade instauradora de processo disciplinar pode determinar o afastamento do servidor público do exercício do seu cargo, como medida cautelar e a fim de que o servidor não venha a influir na apuração da infração disciplinar, pelo prazo de até...
+>
+> - A) sessenta dias, sem prejuízo da remuneração.
+>
+> - B) sessenta dias, com suspensão do recebimento da remuneração.
+>
+> - C) trinta dias, sem prejuízo da remuneração.
+>
+> - D) trinta dias, com suspensão do recebimento da remuneração.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 222** · LC 840/2011
+>
+> 📌 O afastamento preventivo é de até ==sessenta dias==, ==sem prejuízo da remuneração==, e não ~~trinta dias~~ nem sem remuneração.
+>
+> 🔑 afastamento do servidor · sessenta dias · sem prejuízo da remuneração
+>
+> 🪤 A banca trocaria sessenta por trinta dias ou o afastamento remunerado por suspensão do pagamento.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; o prazo está correto, mas o afastamento preventivo não suprime a remuneração.
+>
+> - Letra C: Errada; o prazo é menor que o legal, embora a remuneração seja corretamente preservada.
+>
+> - Letra D: Errada; erra o prazo, menor que o legal, e também o corte da remuneração.
+>
+> 💡 Cautelar de sessenta dias não corta o salário.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2009:** No tocante ao regime jurídico dos servidores do DF, julgue o item a seguir. Como medida cautelar, o servidor processado pela prática de irregularidade administrativa poderá ser afastado preventivamente do cargo que ocupa na administração pública do DF pela autoridade instauradora do processo disciplinar, pelo prazo de até 60 dias, sem prejuízo da remuneração. **Gabarito:** Certo. **Justificativa:** O afastamento preventivo pela autoridade instauradora dura até sessenta dias, sem prejuízo da remuneração.
+> **Como já foi cobrado — CEBRASPE / 2009**
+>
+> No tocante ao regime jurídico dos servidores do DF, julgue o item a seguir. Como medida cautelar, o servidor processado pela prática de irregularidade administrativa poderá ser afastado preventivamente do cargo que ocupa na administração pública do DF pela autoridade instauradora do processo disciplinar, pelo prazo de até 60 dias, sem prejuízo da remuneração.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 222** · LC 840/2011
+>
+> 📌 O afastamento preventivo pela autoridade instauradora dura até ==sessenta dias==, sem prejuízo da remuneração.
+>
+> 🔑 afastado preventivamente · até 60 dias · sem prejuízo da remuneração
+>
 
 > **Pegadinha provável:** A banca trocaria sessenta por trinta dias ou o afastamento remunerado por suspensão do pagamento.
 
@@ -984,9 +1901,39 @@ II – cessar por determinação da autoridade competente.
 § 10. A comissão funciona com a presença de todos os seus membros.
 
 
-> **Como já foi cobrado — CEBRASPE / 2019:** João, servidor público civil estável de autarquia distrital, investido em cargo público que exige nível médio como escolaridade, foi designado pela autoridade competente a integrar comissão em processo administrativo disciplinar pela prática de infração funcional de outro servidor público em exercício no mesmo órgão. Entretanto, João recusou-se a integrar a comissão, sem apresentar qualquer justificativa. Nesse caso, a comissão processante deverá ser composta, necessariamente, por 3 (três) servidores públicos estáveis, designados pela autoridade competente. **Gabarito:** Certo. **Justificativa:** A comissão processante é composta de três servidores estáveis designados pela autoridade competente.
+> **Como já foi cobrado — CEBRASPE / 2019**
+>
+> João, servidor público civil estável de autarquia distrital, investido em cargo público que exige nível médio como escolaridade, foi designado pela autoridade competente a integrar comissão em processo administrativo disciplinar pela prática de infração funcional de outro servidor público em exercício no mesmo órgão. Entretanto, João recusou-se a integrar a comissão, sem apresentar qualquer justificativa. Nesse caso, a comissão processante deverá ser composta, necessariamente, por 3 (três) servidores públicos estáveis, designados pela autoridade competente.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 229** ▸ **§ 1º** · LC 840/2011
+>
+> 📌 A comissão processante é composta de ==três servidores estáveis== designados pela autoridade competente.
+>
+> 🔑 comissão processante · três servidores estáveis · autoridade competente
+>
+> 🪤 Trocar o número de membros ou admitir servidores não estáveis na comissão.
+>
+> 💡 *Comissão: três estáveis.*
+>
 
-> **Como já foi cobrado — CEBRASPE / 2019:** João, servidor público civil estável de autarquia distrital, investido em cargo público que exige nível médio como escolaridade, foi designado pela autoridade competente a integrar comissão em processo administrativo disciplinar pela prática de infração funcional de outro servidor público em exercício no mesmo órgão. Entretanto, João recusou-se a integrar a comissão, sem apresentar qualquer justificativa. Caso o processo administrativo disciplinar tenha sido em desfavor de servidor que exerça cargo cuja escolaridade exigida seja nível superior, João não poderia integrar a comissão processante, por expressa vedação legal. **Gabarito:** Certo. **Justificativa:** Os membros da comissão são escolhidos entre ocupantes de cargo de escolaridade igual ou superior à do servidor acusado.
+> **Como já foi cobrado — CEBRASPE / 2019**
+>
+> João, servidor público civil estável de autarquia distrital, investido em cargo público que exige nível médio como escolaridade, foi designado pela autoridade competente a integrar comissão em processo administrativo disciplinar pela prática de infração funcional de outro servidor público em exercício no mesmo órgão. Entretanto, João recusou-se a integrar a comissão, sem apresentar qualquer justificativa. Caso o processo administrativo disciplinar tenha sido em desfavor de servidor que exerça cargo cuja escolaridade exigida seja nível superior, João não poderia integrar a comissão processante, por expressa vedação legal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 229** ▸ **§ 2º** · LC 840/2011
+>
+> 📌 Os membros da comissão são escolhidos entre ocupantes de cargo de escolaridade ==igual ou superior== à do servidor acusado.
+>
+> 🔑 nível superior · não poderia integrar a comissão processante · expressa vedação legal
+>
 
 > **Pegadinha provável:** Trocar o número de membros ou admitir servidores não estáveis na comissão.
 
@@ -1009,9 +1956,53 @@ II – ==processo disciplinar==.
 § 5º Se houver indícios suficientes quanto à autoria e à materialidade da infração disciplinar, a autoridade administrativa pode instaurar imediatamente o ==processo disciplinar==, dispensada a instauração de ==sindicância==.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Em relação à sindicância no que tange a responsabilidade disciplinar de agentes públicos, assinale a opção correta. - A) O procedimento de sindicância não é indispensável para a punição disciplinar de agente público. - B) Caso a sindicância recolha elementos probatórios suficientes e seja permitido ao servidor interessado formular defesa, poderá ser aplicada a ele, desde logo, a sanção de demissão. - C) A fim de preservar a intimidade dos agentes públicos, as sindicâncias, em regra, devem tramitar de forma sigilosa. - D) De modo a não influenciar indevidamente o julgamento do processo administrativo disciplinar instaurado, a sindicância, quando concluída, deve ser arquivada. **Gabarito:** A. **Justificativa:** A sindicância não é indispensável para punir: havendo indícios suficientes de autoria e materialidade, instaura-se direto o processo disciplinar.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Em relação à sindicância no que tange a responsabilidade disciplinar de agentes públicos, assinale a opção correta.
+>
+> - A) O procedimento de sindicância não é indispensável para a punição disciplinar de agente público.
+>
+> - B) Caso a sindicância recolha elementos probatórios suficientes e seja permitido ao servidor interessado formular defesa, poderá ser aplicada a ele, desde logo, a sanção de demissão.
+>
+> - C) A fim de preservar a intimidade dos agentes públicos, as sindicâncias, em regra, devem tramitar de forma sigilosa.
+>
+> - D) De modo a não influenciar indevidamente o julgamento do processo administrativo disciplinar instaurado, a sindicância, quando concluída, deve ser arquivada.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 212** ▸ **§ 5º** · LC 840/2011
+>
+> 📌 A sindicância não é indispensável para punir: havendo indícios suficientes de autoria e materialidade, instaura-se direto o processo disciplinar.
+>
+> 🔑 não é indispensável · sindicância · punição disciplinar
+>
+> ⚠️ A banca afirmaria que a sindicância é etapa obrigatória antes do processo disciplinar.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; a sindicância pode resultar em arquivamento, em processo disciplinar ou em advertência ou suspensão de até trinta dias, nunca em demissão.
+>
+> - Letra C: Errada; a lei prevê sigilo expresso apenas para a sindicância patrimonial, e a instauração da sindicância é publicada no Diário Oficial.
+>
+> - Letra D: Errada; a sindicância concluída pode levar ao arquivamento, mas também à instauração de processo disciplinar, cujos autos recebem os dela apensados.
+>
 
-> **Como já foi cobrado — Gran Cursos Online / 2026:** A corregedoria de autarquia distrital recebeu mensagem anônima contendo descrição detalhada de possível fraude praticada por servidor, acompanhada de indicação precisa de documentos e contratos que poderiam confirmar os fatos. A autoridade determinou o arquivamento imediato, sob o fundamento de que a ausência de identificação do denunciante impediria qualquer atuação administrativa. A providência está correta, pois a Lei n. 840/2011 exige identificação e endereço do denunciante como condição indispensável não apenas para a representação formal, mas também para qualquer investigação preliminar destinada a verificar a plausibilidade de denúncia anônima. **Gabarito:** Errado. **Justificativa:** Denúncia anônima não é descartada: a administração pode iniciar reservadamente investigações para colher provas; a identificação é exigida na representação formal.
+> **Como já foi cobrado — Gran Cursos Online / 2026**
+>
+> A corregedoria de autarquia distrital recebeu mensagem anônima contendo descrição detalhada de possível fraude praticada por servidor, acompanhada de indicação precisa de documentos e contratos que poderiam confirmar os fatos. A autoridade determinou o arquivamento imediato, sob o fundamento de que a ausência de identificação do denunciante impediria qualquer atuação administrativa. A providência está correta, pois a Lei n. 840/2011 exige identificação e endereço do denunciante como condição indispensável não apenas para a representação formal, mas também para qualquer investigação preliminar destinada a verificar a plausibilidade de denúncia anônima.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 212** ▸ **§ 2º** · LC 840/2011
+>
+> 📌 Denúncia anônima não é descartada: a administração pode ==iniciar reservadamente investigações== para colher provas; a identificação é exigida na representação formal.
+>
+> 🔑 mensagem anônima · identificação do denunciante · investigação preliminar
+>
 
 **Art. 215 · LC 840**
 
@@ -1028,7 +2019,42 @@ III – aplicação de sanção de advertência ou suspensão de até trinta dia
 § 2º Aplicam-se, a partir do ato processual de que trata o § 1º, as normas do ==processo disciplinar==, incluídas as garantias ao contraditório e à ampla defesa e as normas relativas à ==comissão processante==.
 
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Conforme o estatuto civil dos servidores do DF (Lei Complementar nº 840/2011), o procedimento simplificado de sindicância poderá resultar diretamente na aplicação da penalidade de - A) demissão ou suspensão de até trinta dias. - B) advertência ou suspensão de até trinta dias. - C) advertência ou suspensão de até noventa dias. - D) destituição de cargo em comissão. - E) apenas arquivamento do feito. **Gabarito:** B. **Justificativa:** A sindicância pode resultar em arquivamento, em processo disciplinar ou em advertência ou suspensão de até trinta dias.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Conforme o estatuto civil dos servidores do DF (Lei Complementar nº 840/2011), o procedimento simplificado de sindicância poderá resultar diretamente na aplicação da penalidade de
+>
+> - A) demissão ou suspensão de até trinta dias.
+>
+> - B) advertência ou suspensão de até trinta dias.
+>
+> - C) advertência ou suspensão de até noventa dias.
+>
+> - D) destituição de cargo em comissão.
+>
+> - E) apenas arquivamento do feito.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 215** ▸ **III** · LC 840/2011
+>
+> 📌 A sindicância pode resultar em arquivamento, em processo disciplinar ou em advertência ou suspensão de até trinta dias.
+>
+> 🔑 sindicância · advertência · trinta dias
+>
+> ⚠️ Pena mais grave exige processo disciplinar: suspensão maior, demissão ou cassação não saem da sindicância.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a demissão não sai da sindicância, que alcança só advertência ou suspensão curta.
+>
+> - Letra C: Errada; a suspensão aplicável na sindicância fica em trinta dias, e não em noventa.
+>
+> - Letra D: Errada; a destituição de cargo em comissão exige processo disciplinar.
+>
+> - Letra E: Errada; o arquivamento é um dos resultados possíveis, mas não o único.
+>
 
 **Art. 213 · LC 840**
 
@@ -1047,7 +2073,22 @@ II – quando a punibilidade estiver extinta.
 § 2º Deve ser arquivada eventual denúncia ou representação que se refira a qualquer das hipóteses previstas neste artigo.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** O fato de determinada conduta praticada por servidor público já ter sido objeto de julgamento pelo Poder Judiciário em sentença penal transitada em julgado que reconheceu a inexistência do fato ou a negativa da autoria não impede a apuração daquele evento em sindicância ou processo disciplinar. **Gabarito:** Errado. **Justificativa:** Sentença penal transitada que reconhece inexistência do fato ou negativa de autoria impede a apuração disciplinar; é falso que não impede.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> O fato de determinada conduta praticada por servidor público já ter sido objeto de julgamento pelo Poder Judiciário em sentença penal transitada em julgado que reconheceu a inexistência do fato ou a negativa da autoria não impede a apuração daquele evento em sindicância ou processo disciplinar.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 213** ▸ **II** · LC 840/2011
+>
+> 📌 Sentença penal transitada que reconhece ==inexistência do fato== ou negativa de autoria ==impede== a apuração disciplinar; é falso que ~~não impede~~.
+>
+> 🔑 inexistência do fato · negativa da autoria · sentença penal transitada em julgado
+>
+> ⚠️ Resta apenas a apuração de eventual infração disciplinar residual.
+>
 
 **Art. 214 · LC 840**
 
@@ -1062,19 +2103,44 @@ II – apurar a materialidade de infração disciplinar sobre a qual haja apenas
 § 2º O prazo para conclusão da ==sindicância== é de até trinta dias, prorrogável por igual período, a critério da autoridade competente.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** A sindicância é o procedimento investigativo destinado a identificar a autoria de infração disciplinar quando desconhecida, e a apurar a materialidade de infração disciplinar sobre a qual haja apenas indícios ou que tenha sido apenas noticiada, tendo prazo de conclusão de.... - A) até trinta dias, improrrogável. - B) até trinta dias, prorrogável por igual período, a critério da autoridade competente. - C) até sessenta dias, improrrogável. - D) até sessenta dias, prorrogável por igual período, a critério da autoridade competente. **Gabarito:** B. **Justificativa:** A sindicância tem prazo de até trinta dias, prorrogável por igual período a critério da autoridade, e não sessenta dias.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> A sindicância é o procedimento investigativo destinado a identificar a autoria de infração disciplinar quando desconhecida, e a apurar a materialidade de infração disciplinar sobre a qual haja apenas indícios ou que tenha sido apenas noticiada, tendo prazo de conclusão de....
+>
+> - A) até trinta dias, improrrogável.
+>
+> - B) até trinta dias, prorrogável por igual período, a critério da autoridade competente.
+>
+> - C) até sessenta dias, improrrogável.
+>
+> - D) até sessenta dias, prorrogável por igual período, a critério da autoridade competente.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 214** ▸ **§ 2º** · LC 840/2011
+>
+> 📌 A sindicância tem prazo de até ==trinta dias==, prorrogável por igual período a critério da autoridade, e não ~~sessenta dias~~.
+>
+> 🔑 trinta dias · prorrogável por igual período · critério da autoridade competente
+>
+> 🪤 A banca usaria o prazo do processo disciplinar ou tornaria a sindicância improrrogável.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o prazo inicial está certo, mas a lei admite prorrogação a critério da autoridade.
+>
+> - Letra C: Errada; erra o prazo e ainda veda a prorrogação, que a lei admite.
+>
+> - Letra D: Errada; mantém a prorrogação, mas o prazo inicial é o do processo disciplinar, e não o da sindicância.
+>
+> 💡 Sindicância: 30 mais 30; processo disciplinar: 60 mais 60.
+>
 
 > **Pegadinha provável:** A banca usaria o prazo do processo disciplinar ou tornaria a sindicância improrrogável.
 
 **Palavras-chave:** sindicância patrimonial · sessenta dias · três servidores estáveis · processo disciplinar · comissão processante · investigação preliminar · exclusivamente investigativo · sindicância
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2019 (4), 2023 (3), 2009 (3), 2021 (2), 2024 (2), 2017 (1), 2014 (1) — total 16 |
-| Elaboração própria | s/d (6) — total 6 |
-| Gran Cursos Online | 2026 (5) — total 5 |
 
 **O que a banca cobra**
 
@@ -1159,9 +2225,53 @@ IV – na hipótese do art. 100, § 2º.
 § 6º À servidora lactante é permitida a utilização de até 2 horas da jornada diária de trabalho para amamentação, até que o lactente complete 24 meses de vida.”
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Ao servidor que tenha cônjuge com deficiência pode ser concedido horário especial que consiste na redução de até - A) 30% da jornada de trabalho, desde que a necessidade seja atestada por médico particular. - B) 50% da jornada de trabalho, desde que a necessidade seja atestada por junta médica oficial. - C) 30% da jornada de trabalho, desde que a necessidade seja atestada por junta médica oficial. - D) 50% da jornada de trabalho, desde que a necessidade seja atestada por médico particular. **Gabarito:** B. **Justificativa:** Cônjuge com deficiência: redução de até 50% da jornada, atestada por junta médica oficial, e não 30% nem médico particular.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Ao servidor que tenha cônjuge com deficiência pode ser concedido horário especial que consiste na redução de até
+>
+> - A) 30% da jornada de trabalho, desde que a necessidade seja atestada por médico particular.
+>
+> - B) 50% da jornada de trabalho, desde que a necessidade seja atestada por junta médica oficial.
+>
+> - C) 30% da jornada de trabalho, desde que a necessidade seja atestada por junta médica oficial.
+>
+> - D) 50% da jornada de trabalho, desde que a necessidade seja atestada por médico particular.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 61** ▸ **§ 1º** · LC 840/2011
+>
+> 📌 Cônjuge com deficiência: redução de até ==50%== da jornada, atestada por junta médica oficial, e não ~~30%~~ nem médico particular.
+>
+> 🔑 cônjuge com deficiência · junta médica oficial · 50% da jornada de trabalho
+>
+> 🪤 A banca troca o percentual (30%) ou aceita atestado de médico particular.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; erra o percentual (30%) e aceita médico particular, quando a necessidade é atestada por junta oficial.
+>
+> - Letra C: Errada; o teto da redução é metade da jornada, e não os 30% apontados.
+>
+> - Letra D: Errada; o percentual está certo, mas atestado de médico particular não basta.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Tanto ao servidor público matriculado em curso da educação básica quanto ao matriculado em curso da educação superior poderá ser concedido horário especial, se houver incompatibilidade entre o horário de aula e o da unidade administrativa onde trabalham, sem que haja prejuízo do exercício do cargo. **Gabarito:** Certo. **Justificativa:** O horário especial alcança estudantes da educação básica e superior quando há incompatibilidade de horários, sem prejuízo do cargo.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Tanto ao servidor público matriculado em curso da educação básica quanto ao matriculado em curso da educação superior poderá ser concedido horário especial, se houver incompatibilidade entre o horário de aula e o da unidade administrativa onde trabalham, sem que haja prejuízo do exercício do cargo.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 61** ▸ **III** · LC 840/2011
+>
+> 📌 O horário especial alcança estudantes da ==educação básica e superior== quando há incompatibilidade de horários, sem prejuízo do cargo.
+>
+> 🔑 educação básica · educação superior · horário especial
+>
 
 > **Pegadinha provável:** A banca troca o percentual (30%) ou aceita atestado de médico particular.
 
@@ -1176,9 +2286,53 @@ IV – na hipótese do art. 100, § 2º.
 § 3º A ==jornada de trabalho== em sistema de escala de revezamento deve ser definida em lei ou regulamento, observando o registro em folha de ponto do horário de entrada e de saída.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** O regime de trabalho do servidor efetivo não ocupante de cargo em comissão ou de função de confiança será, em regra, de 30 horas semanais, podendo ser ampliado para 40 horas semanais, desde que a ampliação seja do interesse da administração pública e haja anuência do servidor, observando-se a proporcionalidade salarial. **Gabarito:** Certo. **Justificativa:** A regra é de trinta horas semanais; ampliar para quarenta exige interesse da administração, anuência do servidor e proporcionalidade salarial.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> O regime de trabalho do servidor efetivo não ocupante de cargo em comissão ou de função de confiança será, em regra, de 30 horas semanais, podendo ser ampliado para 40 horas semanais, desde que a ampliação seja do interesse da administração pública e haja anuência do servidor, observando-se a proporcionalidade salarial.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 57** ▸ **§ 1º** · LC 840/2011
+>
+> 📌 A regra é de ==trinta horas== semanais; ampliar para quarenta exige interesse da administração, anuência do servidor e proporcionalidade salarial.
+>
+> 🔑 30 horas semanais · 40 horas semanais · anuência do servidor
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** No interesse da administração pública, o regime de trabalho dos servidores públicos do Distrito Federal pode ser ampliado de trinta para quarenta horas semanais - A) sem a anuência do servidor e sem a necessidade de se observar a proporcionalidade salarial. - B) com a anuência do servidor e sem a necessidade de se observar a proporcionalidade salarial. - C) com a anuência do servidor, havendo a necessidade de se observar a proporcionalidade salarial. - D) sem a anuência do servidor, havendo a necessidade de se observar a proporcionalidade salarial. **Gabarito:** C. **Justificativa:** A ampliação para quarenta horas exige anuência do servidor e ajuste proporcional do salário, e não dispensa de nenhum dos dois.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> No interesse da administração pública, o regime de trabalho dos servidores públicos do Distrito Federal pode ser ampliado de trinta para quarenta horas semanais
+>
+> - A) sem a anuência do servidor e sem a necessidade de se observar a proporcionalidade salarial.
+>
+> - B) com a anuência do servidor e sem a necessidade de se observar a proporcionalidade salarial.
+>
+> - C) com a anuência do servidor, havendo a necessidade de se observar a proporcionalidade salarial.
+>
+> - D) sem a anuência do servidor, havendo a necessidade de se observar a proporcionalidade salarial.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 57** ▸ **§ 1º** · LC 840/2011
+>
+> 📌 A ampliação para quarenta horas exige ==anuência do servidor== e ajuste proporcional do salário, e não ~~dispensa~~ de nenhum dos dois.
+>
+> 🔑 anuência do servidor · proporcionalidade salarial · trinta para quarenta horas
+>
+> 🪤 A banca dispensa um dos dois requisitos (anuência ou proporcionalidade).
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; dispensa duas condições da lei: o consentimento do servidor e o ajuste proporcional do salário.
+>
+> - Letra B: Errada; a anuência está certa, mas o salário deve acompanhar proporcionalmente a jornada.
+>
+> - Letra D: Errada; o salário proporcional está certo, mas o servidor precisa concordar com a ampliação.
+>
 
 > **Pegadinha provável:** A banca dispensa um dos dois requisitos (anuência ou proporcionalidade).
 
@@ -1191,9 +2345,35 @@ I – abandono do cargo, se ocorrerem por mais de trinta dias consecutivos;
 II – inassiduidade habitual, se ocorrerem por mais de sessenta dias, interpoladamente, no período de doze meses.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Configuram-se como abandono do cargo de servidor público as faltas injustificadas ao serviço por mais de 40 dias, interpoladamente, no período de 12 meses, ou por mais de 30 dias consecutivos. **Gabarito:** Errado. **Justificativa:** Abandono exige mais de trinta dias consecutivos; faltas interpoladas (mais de sessenta dias em doze meses) são inassiduidade habitual, e não abandono.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Configuram-se como abandono do cargo de servidor público as faltas injustificadas ao serviço por mais de 40 dias, interpoladamente, no período de 12 meses, ou por mais de 30 dias consecutivos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 64** ▸ **I** · LC 840/2011
+>
+> 📌 Abandono exige ==mais de trinta dias consecutivos==; faltas interpoladas (mais de sessenta dias em doze meses) são inassiduidade habitual, e não ~~abandono~~.
+>
+> 🔑 abandono do cargo · interpoladamente · 30 dias consecutivos
+>
 
-> **Como já foi cobrado — CEBRASPE / 2021:** Ficará configurado o abandono de emprego caso um servidor público falte ao serviço por mais de trinta dias consecutivos ou em mais de trinta dias alternados no período de um ano de trabalho. **Gabarito:** Errado. **Justificativa:** Só trinta dias consecutivos configuram abandono; dias alternados levam à inassiduidade habitual (mais de sessenta em doze meses), e não ao abandono.
+> **Como já foi cobrado — CEBRASPE / 2021**
+>
+> Ficará configurado o abandono de emprego caso um servidor público falte ao serviço por mais de trinta dias consecutivos ou em mais de trinta dias alternados no período de um ano de trabalho.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 64** ▸ **I** · LC 840/2011
+>
+> 📌 Só ==trinta dias consecutivos== configuram abandono; dias alternados levam à inassiduidade habitual (mais de sessenta em doze meses), e não ao ~~abandono~~.
+>
+> 🔑 abandono · trinta dias consecutivos · alternados
+>
 
 **Art. 55 · LC 840**
 
@@ -1212,7 +2392,20 @@ V – o regime e a ==jornada de trabalho==.
 § 1º As alterações de requisitos para provimento de cargo público de carreira aplicam-se, exclusivamente, àqueles servidores cujo ingresso se der após elas terem sido publicadas. (declarado(a) inconstitucional pelo(a) ADI 20180020075790 de 21/09/2018)
 
 
-> **Como já foi cobrado — CEBRASPE / 2024:** As carreiras e os respectivos cargos de provimento efetivo serão criados por decreto, o qual deverá fixar, entre outros aspectos, os critérios de capacitação, o regime e a jornada de trabalho dos servidores. **Gabarito:** Errado. **Justificativa:** Carreira e cargos efetivos são criados por lei, e não por decreto.
+> **Como já foi cobrado — CEBRASPE / 2024**
+>
+> As carreiras e os respectivos cargos de provimento efetivo serão criados por decreto, o qual deverá fixar, entre outros aspectos, os critérios de capacitação, o regime e a jornada de trabalho dos servidores.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 55** · LC 840/2011
+>
+> 📌 Carreira e cargos efetivos são criados por ==lei==, e não por ~~decreto~~.
+>
+> 🔑 decreto · provimento efetivo · jornada de trabalho
+>
 
 **Art. 62 · LC 840**
 
@@ -1233,7 +2426,38 @@ a) casamento;
 b) falecimento do cônjuge, companheiro, parceiro homoafetivo, pai, mãe, padrasto, madrasta, filho, irmão, enteado ou menor sob guarda ou tutela.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Em razão de casamento, o servidor público do DF poderá se ausentar do serviço, sem prejuízo da remuneração ou subsídio, - A) por oito dias consecutivos, incluído o dia da cerimônia, mediante comunicação prévia à chefia imediata. - B) por oito dias consecutivos, excluído o dia da cerimônia, dispensada a comunicação prévia à chefia imediata. - C) por dez dias consecutivos, incluído o dia da cerimônia, mediante comunicação prévia à chefia imediata. - D) por dez dias consecutivos, excluído o dia da cerimônia, dispensada a comunicação prévia à chefia imediata. **Gabarito:** A. **Justificativa:** Casamento dá oito dias consecutivos, com o dia da cerimônia incluído, mediante comunicação prévia à chefia; e não dez dias.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Em razão de casamento, o servidor público do DF poderá se ausentar do serviço, sem prejuízo da remuneração ou subsídio,
+>
+> - A) por oito dias consecutivos, incluído o dia da cerimônia, mediante comunicação prévia à chefia imediata.
+>
+> - B) por oito dias consecutivos, excluído o dia da cerimônia, dispensada a comunicação prévia à chefia imediata.
+>
+> - C) por dez dias consecutivos, incluído o dia da cerimônia, mediante comunicação prévia à chefia imediata.
+>
+> - D) por dez dias consecutivos, excluído o dia da cerimônia, dispensada a comunicação prévia à chefia imediata.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 62** ▸ **III** ▸ **"a"** · LC 840/2011
+>
+> 📌 Casamento dá oito dias consecutivos, com o dia da cerimônia incluído, mediante comunicação prévia à chefia; e não dez dias.
+>
+> 🔑 casamento · oito dias consecutivos · comunicação prévia
+>
+> ⚠️ A banca troca “incluído” por “excluído” ou dispensa a comunicação prévia.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; o dia da cerimônia entra na contagem e a comunicação prévia à chefia é exigida.
+>
+> - Letra C: Errada; o afastamento por casamento é de oito dias, e não dez.
+>
+> - Letra D: Errada; soma o prazo de dez dias com a dispensa de comunicação à chefia.
+>
 
 **Art. 56 · LC 840**
 
@@ -1244,15 +2468,40 @@ b) falecimento do cônjuge, companheiro, parceiro homoafetivo, pai, mãe, padras
 § 2º A promoção não interrompe o tempo de exercício no cargo.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Em regra, a promoção é a movimentação de servidor público do último padrão de uma classe para o primeiro padrão da classe imediatamente superior e ocorre - A) somente por merecimento, não interrompendo o tempo de exercício no cargo. - B) somente por antiguidade, interrompendo o tempo de exercício no cargo. - C) por merecimento ou por antiguidade, não interrompendo o tempo de exercício no cargo. - D) por merecimento ou por antiguidade, interrompendo o tempo de exercício no cargo. **Gabarito:** C. **Justificativa:** A promoção ocorre por merecimento ou antiguidade e não interrompe o tempo de exercício, e não só por merecimento.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Em regra, a promoção é a movimentação de servidor público do último padrão de uma classe para o primeiro padrão da classe imediatamente superior e ocorre
+>
+> - A) somente por merecimento, não interrompendo o tempo de exercício no cargo.
+>
+> - B) somente por antiguidade, interrompendo o tempo de exercício no cargo.
+>
+> - C) por merecimento ou por antiguidade, não interrompendo o tempo de exercício no cargo.
+>
+> - D) por merecimento ou por antiguidade, interrompendo o tempo de exercício no cargo.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 56** ▸ **§ 1º** · LC 840/2011
+>
+> 📌 A promoção ocorre por merecimento ou antiguidade e não interrompe o tempo de exercício, e não só por merecimento.
+>
+> 🔑 promoção · merecimento ou por antiguidade · não interrompendo
+>
+> ⚠️ A banca restringe o critério a só merecimento ou só antiguidade, ou troca “não interrompe” por “interrompe”.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o merecimento não é o único critério, pois a antiguidade também vale.
+>
+> - Letra B: Errada; só a antiguidade não basta, e ainda faz o tempo parar de contar na promoção.
+>
+> - Letra D: Errada; acerta os dois critérios, mas supõe interrupção do tempo de exercício, que continua contando.
+>
 
 **Palavras-chave:** horário especial · anuência do servidor · junta médica oficial · educação superior · decreto · provimento efetivo · jornada de trabalho · 30 horas semanais
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2023 (7), 2024 (2), 2021 (2), 2019 (1) — total 12 |
 
 **O que a banca cobra**
 
@@ -1308,9 +2557,37 @@ A previdência social destina-se exclusivamente aos servidores ocupantes de carg
 Parágrafo único. O servidor readaptado não sofre prejuízo em sua remuneração ou subsídio.
 
 
-> **Como já foi cobrado — CEBRASPE / 2009:** No tocante ao regime jurídico dos servidores do DF, julgue o item a seguir. No caso de incapacidade, o retorno ou alocação do servidor estável sob capacidade física ou mental comprovadamente reduzida configura reintegração. **Gabarito:** Errado. **Justificativa:** O retorno do servidor com capacidade reduzida é readaptação, e não reintegração, que é a reinvestidura do demitido com demissão invalidada.
+> **Como já foi cobrado — CEBRASPE / 2009**
+>
+> No tocante ao regime jurídico dos servidores do DF, julgue o item a seguir. No caso de incapacidade, o retorno ou alocação do servidor estável sob capacidade física ou mental comprovadamente reduzida configura reintegração.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 277** · LC 840/2011
+>
+> 📌 O retorno do servidor com capacidade reduzida é ==readaptação==, e não ~~reintegração~~, que é a reinvestidura do demitido com demissão invalidada.
+>
+> 🔑 capacidade física ou mental · reintegração · comprovadamente reduzida
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** A readaptação funcional é o instituto adequado para ajustar provisoriamente as atribuições do cargo de servidora pública que se encontre em período de gestação ou lactação. **Gabarito:** Errado. **Justificativa:** A readaptação atende servidor efetivo com redução da capacidade laboral comprovada em inspeção médica; não ajusta atribuições por gestação ou lactação.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> A readaptação funcional é o instituto adequado para ajustar provisoriamente as atribuições do cargo de servidora pública que se encontre em período de gestação ou lactação.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 277** · LC 840/2011
+>
+> 📌 A ==readaptação== atende servidor efetivo com ==redução da capacidade laboral== comprovada em inspeção médica; não ajusta atribuições por ~~gestação ou lactação~~.
+>
+> 🔑 readaptação funcional · gestação · lactação · provisoriamente
+>
+> 💡 Readaptação é por limitação de saúde, não por gravidez.
+>
 
 **Art. 276 · LC 840**
 
@@ -1319,9 +2596,37 @@ Parágrafo único. O servidor readaptado não sofre prejuízo em sua remuneraç�
 Parágrafo único. O tratamento referido neste artigo constitui medida de exceção e somente é admissível quando inexistirem meios e recursos adequados em instituição pública.
 
 
-> **Como já foi cobrado — CEBRASPE / 2019:** Em caso de servidor público que tenha se acidentado em serviço e necessite de tratamento especializado disponível exclusivamente em instituição privada, o governo do DF poderá ser responsabilizado pelo custeio desse tratamento. **Gabarito:** Certo. **Justificativa:** O servidor acidentado em serviço pode ser tratado em instituição privada às expensas do DF, em caráter de exceção.
+> **Como já foi cobrado — CEBRASPE / 2019**
+>
+> Em caso de servidor público que tenha se acidentado em serviço e necessite de tratamento especializado disponível exclusivamente em instituição privada, o governo do DF poderá ser responsabilizado pelo custeio desse tratamento.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 276** · LC 840/2011
+>
+> 📌 O servidor acidentado em serviço pode ser tratado em ==instituição privada às expensas do DF==, em caráter de exceção.
+>
+> 🔑 acidentado em serviço · tratamento especializado · instituição privada
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Amanda, servidora estável do TCDF, sofreu grave acidente de trabalho em serviço. O tratamento de urgência especializado exigido pelo quadro clínico de Amanda não está disponível na rede do SUS e nem em serviços próprios do DF. Nessa situação fática, o Distrito Federal poderá ser responsabilizado pelo custeio integral do tratamento especializado de Amanda em instituição privada de saúde. **Gabarito:** Certo. **Justificativa:** O acidentado em serviço pode ser tratado em instituição privada às expensas do Distrito Federal, como medida de exceção, se faltarem meios na rede pública.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Amanda, servidora estável do TCDF, sofreu grave acidente de trabalho em serviço. O tratamento de urgência especializado exigido pelo quadro clínico de Amanda não está disponível na rede do SUS e nem em serviços próprios do DF. Nessa situação fática, o Distrito Federal poderá ser responsabilizado pelo custeio integral do tratamento especializado de Amanda em instituição privada de saúde.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 276** · LC 840/2011
+>
+> 📌 O acidentado em serviço pode ser tratado em ==instituição privada== às expensas do Distrito Federal, como medida de ==exceção==, se faltarem meios na rede pública.
+>
+> 🔑 acidente · tratamento especializado · instituição privada · SUS
+>
+> 🪤 Sem acidente em serviço, a regra não vale; é exceção.
+>
 
 > **Pegadinha provável:** Sem acidente em serviço, a regra não vale; é exceção.
 
@@ -1330,7 +2635,22 @@ Parágrafo único. O tratamento referido neste artigo constitui medida de exceç
 **Art. 269.** A previdência social destina-se exclusivamente aos servidores ocupantes de cargo de provimento efetivo, na forma prevista na Constituição Federal e em lei complementar específica.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O Regime Próprio de Previdência Social dos Servidores do Distrito Federal (RPPS/DF) destina-se a todos os servidores ativos da administração direta e indireta, abrangendo inclusive os ocupantes de cargo exclusivamente em comissão. **Gabarito:** Errado. **Justificativa:** A previdência social destina-se exclusivamente aos ocupantes de cargo efetivo; não alcança todos os servidores ativos, nem o cargo só em comissão.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O Regime Próprio de Previdência Social dos Servidores do Distrito Federal (RPPS/DF) destina-se a todos os servidores ativos da administração direta e indireta, abrangendo inclusive os ocupantes de cargo exclusivamente em comissão.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 269** · LC 840/2011
+>
+> 📌 A previdência social destina-se ==exclusivamente== aos ocupantes de ==cargo efetivo==; não alcança ~~todos os servidores ativos~~, nem o cargo só em comissão.
+>
+> 🔑 Regime Próprio de Previdência Social · todos os servidores ativos · exclusivamente em comissão
+>
+> 💡 Só efetivo tem RPPS.
+>
 
 **Art. 271 · LC 840**
 
@@ -1349,7 +2669,22 @@ V – por meio de planos em regime de autogestão direta e indireta.
 Parágrafo único. No caso do inciso V, fica permitida a celebração de instrumentos de ajuste com órgãos e entidades da administração direta e indireta do Distrito Federal, para auxílio na gestão e operacionalização da assistência à saúde.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** A assistência à saúde do servidor ativo ou inativo e de seus dependentes distritais é restrita aos atendimentos prestados diretamente pelo Sistema Único de Saúde (SUS), vedado o credenciamento de redes médicas particulares. **Gabarito:** Errado. **Justificativa:** A assistência à saúde é prestada pelo SUS, pelo serviço do órgão, por rede privada credenciada, por ressarcimento e por autogestão; não é restrita ao SUS.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> A assistência à saúde do servidor ativo ou inativo e de seus dependentes distritais é restrita aos atendimentos prestados diretamente pelo Sistema Único de Saúde (SUS), vedado o credenciamento de redes médicas particulares.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 271** ▸ **III** · LC 840/2011
+>
+> 📌 A assistência à saúde é prestada pelo SUS, pelo serviço do órgão, por ==rede privada credenciada==, por ressarcimento e por autogestão; não é ~~restrita ao SUS~~.
+>
+> 🔑 assistência à saúde · Sistema Único de Saúde · credenciamento · redes médicas particulares
+>
+> 💡 Cinco formas de assistência.
+>
 
 **Art. 37 · CF**
 
@@ -1370,7 +2705,22 @@ VI - é garantido ao servidor público civil o direito à livre associação sin
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Se a junta médica oficial constatar, em inspeção periódica, que cessaram por completo as limitações físicas e mentais do servidor readaptado, este deverá retornar ao exercício do seu cargo público de origem. **Gabarito:** Certo. **Justificativa:** A readaptação dura enquanto permanecer a limitação; cessada, o servidor volta ao cargo de origem.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Se a junta médica oficial constatar, em inspeção periódica, que cessaram por completo as limitações físicas e mentais do servidor readaptado, este deverá retornar ao exercício do seu cargo público de origem.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 37** ▸ **§ 13** · CF
+>
+> 📌 A readaptação dura ==enquanto permanecer a limitação==; cessada, o servidor volta ao cargo de origem.
+>
+> 🔑 junta médica · readaptado · cargo público de origem · limitações
+>
+> ⚠️ O retorno ao cargo decorre da regra constitucional da readaptação "enquanto permanecer nesta condição"; o texto carregado do regime local não traz o procedimento de retorno.
+>
 
 **Art. 274 · LC 840**
 
@@ -1387,7 +2737,20 @@ VI - é garantido ao servidor público civil o direito à livre associação sin
 § 5º O atestado médico de até três dias durante o bimestre do ano civil pode ser recebido pela chefia imediata, sem a homologação do serviço de saúde.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O atestado médico ou odontológico particular apresentado por servidor distrital para licença de até três dias, corridos ou não, dentro de um mesmo bimestre civil, dispensa homologação oficial por junta médica, devendo ser entregue diretamente à chefia imediata. **Gabarito:** Certo. **Justificativa:** Atestado de até três dias no bimestre pode ser recebido pela chefia imediata, sem homologação do serviço de saúde.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O atestado médico ou odontológico particular apresentado por servidor distrital para licença de até três dias, corridos ou não, dentro de um mesmo bimestre civil, dispensa homologação oficial por junta médica, devendo ser entregue diretamente à chefia imediata.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 274** ▸ **§ 5º** · LC 840/2011
+>
+> 📌 Atestado de até ==três dias== no bimestre pode ser recebido pela ==chefia imediata==, sem homologação do serviço de saúde.
+>
+> 🔑 três dias · bimestre · chefia imediata · homologação
+>
 
 **Art. 30 · LC 769**
 
@@ -1398,7 +2761,24 @@ VI - é garantido ao servidor público civil o direito à livre associação sin
 § 2º A pensão temporária é composta de cota ou cotas que podem se extinguir ou reverter por motivo de morte, cessação de invalidez ou maioridade do pensionista. (Parágrafo alterado(a) pelo(a) Lei Complementar 840 de 23/12/2011)
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Havendo mais de um beneficiário habilitado, o valor da pensão por morte instituída por falecimento de servidor público distrital estável será rateado entre todos em partes rigorosamente iguais. **Gabarito:** Errado. **Justificativa:** A pensão é rateada entre os habilitados em cotas individualizadas, conforme o tipo de pensão e de dependente; não em partes rigorosamente iguais.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Havendo mais de um beneficiário habilitado, o valor da pensão por morte instituída por falecimento de servidor público distrital estável será rateado entre todos em partes rigorosamente iguais.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 30-B** · LC 769/2008
+>
+> 📌 A pensão é ==rateada== entre os habilitados em ==cotas individualizadas==, conforme o tipo de pensão e de dependente; não em ~~partes rigorosamente iguais~~.
+>
+> 🔑 pensão por morte · rateado · partes rigorosamente iguais
+>
+> ⚠️ Gabarito ajustado ao texto do dispositivo carregado. Constava Certo.
+>
+> 💡 Pensão: cota individualizada, não divisão igual.
+>
 
 **Art. 29 · LC 769**
 
@@ -1415,16 +2795,24 @@ II – à totalidade da remuneração do servidor no cargo efetivo na data anter
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O cálculo e a concessão do benefício de pensão por morte devem ser regidos de forma estrita pela legislação vigente na data em que ocorrer o falecimento do segurado instituidor do benefício. **Gabarito:** Certo. **Justificativa:** A pensão é concedida com base na legislação vigente na data do falecimento, vedado novo cálculo pelo reajuste do teto do RGPS.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O cálculo e a concessão do benefício de pensão por morte devem ser regidos de forma estrita pela legislação vigente na data em que ocorrer o falecimento do segurado instituidor do benefício.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 29** ▸ **§ 2º** · LC 769/2008
+>
+> 📌 A pensão é concedida com base na ==legislação vigente na data== do falecimento, vedado novo cálculo pelo reajuste do teto do RGPS.
+>
+> 🔑 legislação vigente · falecimento · pensão por morte
+>
+> 💡 Vale a lei da data do óbito.
+>
 
 **Palavras-chave:** tratamento especializado · instituição privada · readaptação funcional · pensão por morte · acidentado em serviço · capacidade física ou mental · reintegração · comprovadamente reduzida
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (10) — total 10 |
-| CEBRASPE | 2019 (1), 2009 (1) — total 2 |
 
 **O que a banca cobra**
 
@@ -1477,9 +2865,37 @@ I – representação pelo ==sindicato==, inclusive como ==substituto processual
 II – desconto em folha, sem ônus para a entidade sindical a que for filiado, do valor das mensalidades e contribuições definidas em assembleia geral da categoria.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O desconto em folha de pagamento das mensalidades e contribuições devidas à entidade sindical de classe pelo servidor filiado deve ser realizado pela administração pública com a cobrança de uma taxa administrativa de cinco por cento retida do sindicato. **Gabarito:** Errado. **Justificativa:** O desconto em folha das mensalidades sindicais é feito sem ônus para a entidade sindical; não há taxa administrativa.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O desconto em folha de pagamento das mensalidades e contribuições devidas à entidade sindical de classe pelo servidor filiado deve ser realizado pela administração pública com a cobrança de uma taxa administrativa de cinco por cento retida do sindicato.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 282** ▸ **II** · LC 840/2011
+>
+> 📌 O desconto em folha das mensalidades sindicais é feito ==sem ônus== para a entidade sindical; não há ~~taxa administrativa~~.
+>
+> 🔑 desconto em folha · taxa administrativa · entidade sindical
+>
+> 💡 Desconto em folha é gratuito para o sindicato.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Ao servidor público civil distrital é garantido o direito de livre associação sindical, cabendo ao sindicato a prerrogativa de atuar na defesa de seus interesses individuais e coletivos, inclusive na qualidade de substituto processual em ações judiciais. **Gabarito:** Certo. **Justificativa:** Ao servidor civil é assegurada a livre associação sindical, com representação pelo sindicato, inclusive como substituto processual.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Ao servidor público civil distrital é garantido o direito de livre associação sindical, cabendo ao sindicato a prerrogativa de atuar na defesa de seus interesses individuais e coletivos, inclusive na qualidade de substituto processual em ações judiciais.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 282** ▸ **I** · LC 840/2011
+>
+> 📌 Ao servidor civil é assegurada a livre associação sindical, com ==representação pelo sindicato==, inclusive como ==substituto processual==.
+>
+> 🔑 livre associação sindical · substituto processual · sindicato
+>
 
 **Art. 279 · LC 840**
 
@@ -1490,14 +2906,40 @@ I – prêmio pela apresentação de ==ideias, inventos ou trabalhos== que favor
 II – concessão de medalha, diploma de honra ao mérito, condecoração e ==elogio==.
 
 
-> **Como já foi cobrado — CEBRASPE / 2017:** Acerca dos agentes públicos, julgue o item a seguir à luz da Constituição Federal de 1988 e da Lei Complementar n.º 840/2011, que regula o regime jurídico dos servidores públicos civis do DF. A lei em questão prevê a possibilidade de concessão formal de elogio a servidor, bem como a premiação dele pela apresentação de ideias, inventos ou trabalhos que fomentem a eficiência no serviço público. **Gabarito:** Certo. **Justificativa:** Podem ser instituídos incentivos funcionais: prêmio por ideias, inventos ou trabalhos e concessão de elogio, medalha e diploma de honra ao mérito.
+> **Como já foi cobrado — CEBRASPE / 2017**
+>
+> Acerca dos agentes públicos, julgue o item a seguir à luz da Constituição Federal de 1988 e da Lei Complementar n.º 840/2011, que regula o regime jurídico dos servidores públicos civis do DF. A lei em questão prevê a possibilidade de concessão formal de elogio a servidor, bem como a premiação dele pela apresentação de ideias, inventos ou trabalhos que fomentem a eficiência no serviço público.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 279** ▸ **I e II** · LC 840/2011
+>
+> 📌 Podem ser instituídos incentivos funcionais: ==prêmio por ideias, inventos ou trabalhos== e concessão de elogio, medalha e diploma de honra ao mérito.
+>
+> 🔑 elogio · premiação · ideias, inventos ou trabalhos
+>
 
 **Art. 278 · LC 840**
 
 **Art. 278.** O ==dia do servidor público== é comemorado em ==vinte e oito de outubro==.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** A Lei Complementar Distrital nº 840/2011 estabelece que o dia do servidor público será comemorado oficialmente em vinte e oito de outubro. **Gabarito:** Certo. **Justificativa:** O dia do servidor público é comemorado em vinte e oito de outubro.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> A Lei Complementar Distrital nº 840/2011 estabelece que o dia do servidor público será comemorado oficialmente em vinte e oito de outubro.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 278** · LC 840/2011
+>
+> 📌 O dia do servidor público é comemorado em ==vinte e oito de outubro==.
+>
+> 🔑 dia do servidor público · vinte e oito de outubro
+>
 
 **Art. 283 · LC 840**
 
@@ -1510,14 +2952,40 @@ II – concessão de medalha, diploma de honra ao mérito, condecoração e ==el
 § 3º Equiparam-se à condição de companheira ou companheiro os parceiros homoafetivos que mantenham relacionamento civil permanente, desde que devidamente comprovado.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Para os efeitos da Lei Complementar Distrital nº 840/2011, consideram-se como membros da família do servidor unicamente o cônjuge, o companheiro e os filhos, vedada a inclusão de dependentes econômicos sob qualquer pretexto. **Gabarito:** Errado. **Justificativa:** Família do servidor: cônjuge ou companheiro, filhos e, pela legislação do imposto de renda, os dependentes econômicos; não é unicamente o núcleo restrito.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Para os efeitos da Lei Complementar Distrital nº 840/2011, consideram-se como membros da família do servidor unicamente o cônjuge, o companheiro e os filhos, vedada a inclusão de dependentes econômicos sob qualquer pretexto.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 283** · LC 840/2011
+>
+> 📌 Família do servidor: cônjuge ou companheiro, filhos e, pela legislação do imposto de renda, os ==dependentes econômicos==; não é ~~unicamente~~ o núcleo restrito.
+>
+> 🔑 membros da família · dependentes econômicos · unicamente
+>
 
 **Art. 290 · LC 840**
 
 **Art. 290.** As remissões feitas na legislação distrital a dispositivo da Lei federal nº 8.112, de 11 de dezembro de 1990, ou a dispositivos das leis revogadas por esta Lei Complementar consideram-se feitas às disposições correspondentes desta Lei Complementar.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** As remissões feitas em leis ou decretos distritais anteriores a dispositivos da Lei federal nº 8.112/1990 consideram-se feitas de forma direta às disposições correspondentes da Lei Complementar Distrital nº 840/2011. **Gabarito:** Certo. **Justificativa:** Remissões da legislação distrital à Lei 8.112 consideram-se feitas às disposições correspondentes do regime distrital.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> As remissões feitas em leis ou decretos distritais anteriores a dispositivos da Lei federal nº 8.112/1990 consideram-se feitas de forma direta às disposições correspondentes da Lei Complementar Distrital nº 840/2011.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 290** · LC 840/2011
+>
+> 📌 Remissões da legislação distrital à Lei 8.112 consideram-se feitas às ==disposições correspondentes== do regime distrital.
+>
+> 🔑 remissões · Lei federal nº 8.112/1990 · disposições correspondentes
+>
 
 **Art. 211 · LC 840**
 
@@ -1532,30 +3000,62 @@ II – concessão de medalha, diploma de honra ao mérito, condecoração e ==el
 § 4º Os conflitos entre servidores podem ser tratados em mesa de comissão de mediação, a ser disciplinada em lei específica.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Aos processos administrativos disciplinares regidos pela Lei Complementar nº 840/2011 aplica-se, de forma subsidiária, a Lei Distrital de Processo Administrativo (Lei nº 3.300/2004). **Gabarito:** Errado. **Justificativa:** A LC 840 não traz regra de aplicação subsidiária da Lei nº 3.300/2004; a lei distrital de processo administrativo é a Lei nº 2.834/2001.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Aos processos administrativos disciplinares regidos pela Lei Complementar nº 840/2011 aplica-se, de forma subsidiária, a Lei Distrital de Processo Administrativo (Lei nº 3.300/2004).
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 211** · LC 840/2011
+>
+> 📌 A LC 840 não traz regra de aplicação ==subsidiária== da Lei nº 3.300/2004; a lei distrital de processo administrativo é a Lei nº 2.834/2001.
+>
+> 🔑 subsidiária · Lei nº 3.300/2004 · processos administrativos disciplinares
+>
 
 **Art. 289 · LC 840**
 
 **Art. 289.** O décimo terceiro salário, previsto nesta Lei Complementar, substitui a gratificação natalícia prevista na Lei nº 3.279, de 31 de dezembro de 2003.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O décimo terceiro salário instituído pela Lei Complementar Distrital nº 840/2011 veio em substituição integral à parcela anteriormente denominada gratificação natalícia na legislação antiga do DF. **Gabarito:** Certo. **Justificativa:** O décimo terceiro salário substitui a gratificação natalícia da lei anterior.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O décimo terceiro salário instituído pela Lei Complementar Distrital nº 840/2011 veio em substituição integral à parcela anteriormente denominada gratificação natalícia na legislação antiga do DF.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 289** · LC 840/2011
+>
+> 📌 O décimo terceiro salário ==substitui== a gratificação natalícia da lei anterior.
+>
+> 🔑 décimo terceiro salário · gratificação natalícia · substituição integral
+>
 
 **Art. 288 · LC 840**
 
 **Art. 288.** Ficam mantidas, até sua adequação às disposições desta Lei Complementar, as normas regulamentares expedidas com base na legislação anterior, exceto naquilo que conflitarem com esta Lei Complementar.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Ficam mantidas as normas regulamentares e decretos distritais expedidos sob a legislação anterior, as quais perdem vigência unicamente se conflitarem expressamente com as disposições da Lei Complementar Distrital nº 840/2011. **Gabarito:** Errado. **Justificativa:** As normas regulamentares anteriores ficam mantidas até sua adequação, exceto no que conflitarem; o item restringe a regra com unicamente e expressamente.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Ficam mantidas as normas regulamentares e decretos distritais expedidos sob a legislação anterior, as quais perdem vigência unicamente se conflitarem expressamente com as disposições da Lei Complementar Distrital nº 840/2011.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 288** · LC 840/2011
+>
+> 📌 As normas regulamentares anteriores ficam mantidas ==até sua adequação==, exceto no que conflitarem; o item restringe a regra com ~~unicamente~~ e ~~expressamente~~.
+>
+> 🔑 normas regulamentares · legislação anterior · conflitarem
+>
 
 **Palavras-chave:** elogio · premiação · ideias, inventos ou trabalhos · dia do servidor público · vinte e oito de outubro · livre associação sindical · substituto processual · sindicato
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (9) — total 9 |
-| CEBRASPE | 2017 (1) — total 1 |
 
 **O que a banca cobra**
 
@@ -1632,9 +3132,37 @@ VI - é garantido ao servidor público civil o direito à livre associação sin
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O direito de greve do servidor público será exercido nos termos e nos limites definidos em lei complementar. **Gabarito:** Errado. **Justificativa:** O direito de greve é exercido nos termos de lei específica, e não de lei complementar.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O direito de greve do servidor público será exercido nos termos e nos limites definidos em lei complementar.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 37** ▸ **VII** · CF
+>
+> 📌 O direito de greve é exercido nos termos de ==lei específica==, e não de ~~lei complementar~~.
+>
+> 🔑 direito de greve · lei complementar · limites
+>
+> ⚠️ Gabarito ajustado ao texto do dispositivo carregado. Constava Certo.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O prazo de validade do concurso público será de até dois anos, admitindo-se prorrogação automática e sucessiva por igual período por até três vezes. **Gabarito:** Errado. **Justificativa:** O concurso vale até dois anos, prorrogável uma vez por igual período; não há prorrogação automática e sucessiva.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O prazo de validade do concurso público será de até dois anos, admitindo-se prorrogação automática e sucessiva por igual período por até três vezes.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 37** ▸ **III** · CF
+>
+> 📌 O concurso vale até dois anos, ==prorrogável uma vez== por igual período; não há prorrogação ~~automática e sucessiva~~.
+>
+> 🔑 até dois anos · prorrogação automática e sucessiva · três vezes
+>
 
 **Art. 38 · CF**
 
@@ -1651,9 +3179,39 @@ IV - em qualquer caso que exija o afastamento para o exercício de mandato eleti
 V - na hipótese de ser segurado de regime próprio de previdência social, permanecerá filiado a esse regime, no ente federativo de origem. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O servidor público investido no mandato de Vereador, caso haja compatibilidade de horários, poderá perceber as vantagens de seu cargo efetivo, acumulando-as sem prejuízo com a remuneração do cargo eletivo municipal. **Gabarito:** Certo. **Justificativa:** O servidor eleito Vereador, havendo compatibilidade de horários, acumula as vantagens do cargo com a remuneração do cargo eletivo.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O servidor público investido no mandato de Vereador, caso haja compatibilidade de horários, poderá perceber as vantagens de seu cargo efetivo, acumulando-as sem prejuízo com a remuneração do cargo eletivo municipal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 38** ▸ **III** · CF
+>
+> 📌 O servidor eleito ==Vereador==, havendo ==compatibilidade de horários==, acumula as vantagens do cargo com a remuneração do cargo eletivo.
+>
+> 🔑 Vereador · compatibilidade de horários · remuneração do cargo eletivo
+>
+> 💡 Vereador sem compatibilidade de horário segue a regra do Prefeito.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** Ao servidor público da administração direta investido no mandato de Prefeito, aplica-se a regra de afastamento compulsório de seu cargo público, sendo-lhe, todavia, assegurado o direito de optar pela remuneração do cargo de origem. **Gabarito:** Certo. **Justificativa:** O servidor eleito Prefeito é afastado do cargo, mas pode optar pela remuneração do cargo de origem.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> Ao servidor público da administração direta investido no mandato de Prefeito, aplica-se a regra de afastamento compulsório de seu cargo público, sendo-lhe, todavia, assegurado o direito de optar pela remuneração do cargo de origem.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 38** ▸ **II** · CF
+>
+> 📌 O servidor eleito ==Prefeito== é ==afastado== do cargo, mas pode optar pela remuneração do cargo de origem.
+>
+> 🔑 Prefeito · afastamento · optar pela remuneração
+>
+> 💡 Prefeito: afasta e escolhe o salário. Vereador: depende do horário.
+>
 
 **Art. 41 · CF**
 
@@ -1674,9 +3232,39 @@ III - mediante procedimento de avaliação periódica de desempenho, na forma de
 § 4º Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade. (Incluído pela Emenda Constitucional nº 19, de 1998)
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** São estáveis após dois anos de efetivo exercício os servidores públicos nomeados para cargo de provimento efetivo em virtude de aprovação em concurso público. **Gabarito:** Errado. **Justificativa:** A estabilidade se adquire com três anos de efetivo exercício, e não dois anos.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> São estáveis após dois anos de efetivo exercício os servidores públicos nomeados para cargo de provimento efetivo em virtude de aprovação em concurso público.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 41** · CF
+>
+> 📌 A estabilidade se adquire com ==três anos== de efetivo exercício, e não ~~dois anos~~.
+>
+> 🔑 dois anos · efetivo exercício · concurso público
+>
+> 💡 Estável: três anos, desde a EC 19.
+>
 
-> **Como já foi cobrado — Elaboração própria / s/d:** O servidor público estável somente perderá o cargo público em virtude de sentença judicial transitada em julgado ou mediante processo administrativo disciplinar no qual lhe seja assegurada ampla defesa, inexistindo outras hipóteses constitucionais. **Gabarito:** Errado. **Justificativa:** Além da sentença judicial transitada em julgado e do processo administrativo com ampla defesa, o estável perde o cargo por avaliação periódica de desempenho; há outras hipóteses.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> O servidor público estável somente perderá o cargo público em virtude de sentença judicial transitada em julgado ou mediante processo administrativo disciplinar no qual lhe seja assegurada ampla defesa, inexistindo outras hipóteses constitucionais.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 41** ▸ **§ 1º** · CF
+>
+> 📌 Além da sentença judicial transitada em julgado e do processo administrativo com ampla defesa, o estável perde o cargo por ==avaliação periódica de desempenho==; há ~~outras hipóteses~~.
+>
+> 🔑 perderá o cargo · sentença judicial transitada em julgado · inexistindo outras hipóteses constitucionais
+>
+> 💡 Três hipóteses no texto constitucional: sentença, PAD e avaliação de desempenho.
+>
 
 **Art. 40 · CF**
 
@@ -1693,15 +3281,24 @@ III - no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — Elaboração própria / s/d:** A Constituição Federal de 1988 proíbe a existência de mais de um regime próprio de previdência social e de mais de um órgão ou entidade gestora desse regime em cada ente federativo. **Gabarito:** Certo. **Justificativa:** É vedada a existência de mais de um regime próprio de previdência e de mais de um órgão gestor desse regime em cada ente federativo.
+> **Como já foi cobrado — Elaboração própria / s/d**
+>
+> A Constituição Federal de 1988 proíbe a existência de mais de um regime próprio de previdência social e de mais de um órgão ou entidade gestora desse regime em cada ente federativo.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 40** ▸ **§ 20** · CF
+>
+> 📌 É ==vedada== a existência de mais de um regime próprio de previdência e de mais de um órgão gestor desse regime em cada ==ente federativo==.
+>
+> 🔑 regime próprio de previdência social · órgão ou entidade gestora · ente federativo
+>
+> 💡 Um ente, um RPPS e um gestor.
+>
 
 **Palavras-chave:** compatibilidade de horários · estrangeiros · terminantemente vedado · requisitos estabelecidos em lei · concurso público de provas ou de provas e títulos · cargo em comissão · livre nomeação e exoneração · até dois anos
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| Elaboração própria | s/d (20) — total 20 |
 
 **O que a banca cobra**
 

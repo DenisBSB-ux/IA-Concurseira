@@ -46,18 +46,90 @@ A RIDE (Região Integrada de Desenvolvimento do Distrito Federal e Entorno) é c
 § 2º Os Municípios que vierem a ser constituídos a partir de desmembramento de território de Município citado no § 1º deste artigo passarão a compor, automaticamente, a Região Integrada de Desenvolvimento do Distrito Federal e ==Entorno==.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** No que diz respeito a questões ambientais do DF e à Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE-DF), julgue o item a seguir. Municípios criados por meio de desmembramento de municípios que fazem parte da RIDE-DF serão desligados automaticamente dessa região. **Gabarito:** Errado. **Justificativa:** Os municípios desmembrados passam a compor a RIDE automaticamente, e não são desligados dela.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> No que diz respeito a questões ambientais do DF e à Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE-DF), julgue o item a seguir. Municípios criados por meio de desmembramento de municípios que fazem parte da RIDE-DF serão desligados automaticamente dessa região.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** ▸ **§ 2º** · LC 94/1998
+>
+> 📌 Os municípios desmembrados passam a compor a RIDE ==automaticamente==, e não são ~~desligados~~ dela.
+>
+> 🔑 desmembramento · automaticamente · RIDE-DF
+>
+> 💡 Desmembrou, entrou.
+>
 
-> **Como já foi cobrado — CEBRASPE / 2023:** Compõem a RIDE todos os municípios polarizados por Brasília, uma vez que estão sob influência direta da capital do país. **Gabarito:** Errado. **Justificativa:** A RIDE tem lista fechada de municípios definida em lei; não basta ser polarizado por Brasília.
+> **Como já foi cobrado — CEBRASPE / 2023**
+>
+> Compõem a RIDE todos os municípios polarizados por Brasília, uma vez que estão sob influência direta da capital do país.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1º** ▸ **§ 1º** · LC 94/1998
+>
+> 📌 A RIDE tem ==lista fechada== de municípios definida em lei; não basta ser ~~polarizado por Brasília~~.
+>
+> 🔑 RIDE · municípios · polarizados
+>
 
 **Art. 3 · LC 94**
 
 **Art. 3º** Consideram-se de interesse da ==RIDE== os ==serviços públicos comuns== ao Distrito Federal e aos Municípios que a integram, especialmente aqueles relacionados às áreas de infra-estrutura e de ==geração de empregos==.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Acerca da Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE), julgue o item a seguir. Os serviços públicos específicos do Distrito Federal, como os de geração de empregos, são considerados de interesse dos integrantes da RIDE. **Gabarito:** Errado. **Justificativa:** O interesse da RIDE recai sobre serviços comuns ao DF e aos municípios, e não sobre serviços específicos do DF.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Acerca da Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE), julgue o item a seguir. Os serviços públicos específicos do Distrito Federal, como os de geração de empregos, são considerados de interesse dos integrantes da RIDE.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · LC 94/1998
+>
+> 📌 O interesse da RIDE recai sobre serviços ==comuns== ao DF e aos municípios, e não sobre serviços ~~específicos~~ do DF.
+>
+> 🔑 serviços públicos · geração de empregos · interesse
+>
 
-> **Como já foi cobrado — IDECAN, CBM DF / 2025:** Consideram-se de interesse da Região Integrada de Desenvolvimento do Distrito Federal e Entorno - Ride: a) os serviços públicos comuns à União, ao Distrito Federal e aos Municípios que a integram, especialmente aqueles relacionados às áreas de infraestrutura e saneamento básico. b) os serviços públicos exclusivos aos Municípios que a integram, especialmente aqueles relacionados às áreas de geração de empregos e saneamento básico. c) os serviços públicos comuns à União, ao Distrito Federal e aos Municípios que a integram, especialmente aqueles relacionados às áreas de licitações públicas. d) os serviços públicos comuns ao Distrito Federal e aos Municípios que a integram, especialmente aqueles relacionados às áreas de infraestrutura e de geração de empregos. - A) os serviços públicos comuns à União, ao Distrito Federal e aos Municípios que a integram, especialmente aqueles relacionados às  **Gabarito:** D. **Justificativa:** O interesse da RIDE recai sobre serviços comuns ao DF e aos municípios, e não exclusivos de um ente nem da União.
+> **Como já foi cobrado — IDECAN, CBM DF / 2025**
+>
+> Consideram-se de interesse da Região Integrada de Desenvolvimento do Distrito Federal e Entorno - Ride: a) os serviços públicos comuns à União, ao Distrito Federal e aos Municípios que a integram, especialmente aqueles relacionados às áreas de infraestrutura e saneamento básico. b) os serviços públicos exclusivos aos Municípios que a integram, especialmente aqueles relacionados às áreas de geração de empregos e saneamento básico. c) os serviços públicos comuns à União, ao Distrito Federal e aos Municípios que a integram, especialmente aqueles relacionados às áreas de licitações públicas. d) os serviços públicos comuns ao Distrito Federal e aos Municípios que a integram, especialmente aqueles relacionados às áreas de infraestrutura e de geração de empregos.
+>
+> - A) os serviços públicos comuns à União, ao Distrito Federal e aos Municípios que a integram, especialmente aqueles relacionados às áreas de infraestrutura e saneamento básico.
+>
+> - B) os serviços públicos exclusivos aos Municípios que a integram, especialmente aqueles relacionados às áreas de geração de empregos e saneamento básico.
+>
+> - C) os serviços públicos comuns à União, ao Distrito Federal e aos Municípios que a integram, especialmente aqueles relacionados às áreas de licitações públicas.
+>
+> - D) os serviços públicos comuns ao Distrito Federal e aos Municípios que a integram, especialmente aqueles relacionados às áreas de infraestrutura e de geração de empregos.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** · LC 94/1998
+>
+> 📌 O interesse da RIDE recai sobre serviços ==comuns ao DF e aos municípios==, e não ~~exclusivos~~ de um ente nem da União.
+>
+> 🔑 serviços públicos comuns · infraestrutura · geração de empregos
+>
+> 🪤 Acrescentar a União e o saneamento básico à fórmula da lei, que cita só DF, municípios, infraestrutura e empregos.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; acrescenta saneamento básico à ênfase e a União aos entes, o que o texto da lei não traz.
+>
+> - Letra B: Errada; troca serviços comuns por serviços exclusivos dos municípios, ideia oposta à de interesse comum.
+>
+> - Letra C: Errada; licitações públicas não são área de interesse prevista, nem na lei nem no regulamento.
+>
 
 > **Pegadinha provável:** Acrescentar a União e o saneamento básico à fórmula da lei, que cita só DF, municípios, infraestrutura e empregos.
 
@@ -110,9 +182,35 @@ XIII - turismo; e
 XIV - segurança pública.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025:** Compete ao conselho administrativo da RIDE-DF (COARIDE) a compatibilização de programas e projetos da RIDE-DF com os demais planos de desenvolvimento regionais do país. **Gabarito:** Certo. **Justificativa:** Cabe ao COARIDE harmonizar e compatibilizar os programas e projetos da RIDE com os planos regionais de desenvolvimento.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> Compete ao conselho administrativo da RIDE-DF (COARIDE) a compatibilização de programas e projetos da RIDE-DF com os demais planos de desenvolvimento regionais do país.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3º** ▸ **IV** e **V** · Decreto 7.469/2011
+>
+> 📌 Cabe ao ==COARIDE== harmonizar e compatibilizar os programas e projetos da RIDE com os planos regionais de desenvolvimento.
+>
+> 🔑 COARIDE · compatibilizar · programas e projetos
+>
 
-> **Como já foi cobrado — CEBRASPE / 2025:** No que diz respeito a questões ambientais do DF e à Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE-DF), julgue o item a seguir. Compete ao conselho administrativo da RIDE-DF a compatibilização de programas e projetos da RIDE-DF com os demais planos de desenvolvimento regionais do país. **Gabarito:** Certo. **Justificativa:** Ao conselho cabe harmonizar os programas e projetos da RIDE com os planos regionais de desenvolvimento.
+> **Como já foi cobrado — CEBRASPE / 2025**
+>
+> No que diz respeito a questões ambientais do DF e à Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE-DF), julgue o item a seguir. Compete ao conselho administrativo da RIDE-DF a compatibilização de programas e projetos da RIDE-DF com os demais planos de desenvolvimento regionais do país.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** ▸ **V** · Decreto 7.469/2011
+>
+> 📌 Ao conselho cabe ==harmonizar== os programas e projetos da RIDE com os planos regionais de desenvolvimento.
+>
+> 🔑 programas e projetos · planos · compatibilização
+>
 
 **Art. 5 · LC 94**
 
@@ -125,9 +223,81 @@ II - de natureza orçamentária que lhe forem destinados pelo Distrito Federal, 
 III - de operações de crédito externas e internas.
 
 
-> **Como já foi cobrado — IDECAN, CBM DF / 2025:** De acordo com a Lei Complementar nº 94/1998, os programas e projetos prioritários da Região Integrada de Desenvolvimento do Distrito Federal e Entorno (Ride) - especialmente voltados para infraestrutura básica e geração de empregos - contam com determinadas fontes de financiamento. Nesse sentido, a lei estabelece que tais recursos podem advir: a) de doações privadas e convênios internacionais sem necessidade da autorização legal. b) exclusivamente de dotações federais previstas no Orçamento da União. c) apenas de recursos vinculados ao Fundo Constitucional do Distrito Federal. d) de dotações orçamentárias da União, do Distrito Federal, de Goiás, de Minas Gerais, dos Municípios abrangidos e de operações de crédito internas e externas. - E) - especialmente voltados para infraestrutura básica e geração de empregos - contam com determinadas fontes de financiamento. Nesse sentido, a lei estab **Gabarito:** D. **Justificativa:** Recursos de todos os entes (União, DF, Goiás, Minas e municípios) e de crédito interno e externo; e não doações privadas ou fundo único.
+> **Como já foi cobrado — IDECAN, CBM DF / 2025**
+>
+> De acordo com a Lei Complementar nº 94/1998, os programas e projetos prioritários da Região Integrada de Desenvolvimento do Distrito Federal e Entorno (Ride) - especialmente voltados para infraestrutura básica e geração de empregos - contam com determinadas fontes de financiamento. Nesse sentido, a lei estabelece que tais recursos podem advir: a) de doações privadas e convênios internacionais sem necessidade da autorização legal. b) exclusivamente de dotações federais previstas no Orçamento da União. c) apenas de recursos vinculados ao Fundo Constitucional do Distrito Federal. d) de dotações orçamentárias da União, do Distrito Federal, de Goiás, de Minas Gerais, dos Municípios abrangidos e de operações de crédito internas e externas.
+>
+> - E) - especialmente voltados para infraestrutura básica e geração de empregos - contam com determinadas fontes de financiamento. Nesse sentido, a lei estabelece que tais recursos podem advir:
+>
+> - A) de doações privadas e convênios internacionais sem necessidade da autorização legal.
+>
+> - B) exclusivamente de dotações federais previstas no Orçamento da União.
+>
+> - C) apenas de recursos vinculados ao Fundo Constitucional do Distrito Federal.
+>
+> - D) de dotações orçamentárias da União, do Distrito Federal, de Goiás, de Minas Gerais, dos Municípios abrangidos e de operações de crédito internas e externas.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5** · LC 94/1998
+>
+> 📌 Recursos de ==todos os entes== (União, DF, Goiás, Minas e municípios) e de crédito interno e externo; e não ~~doações privadas~~ ou fundo único.
+>
+> 🔑 dotações orçamentárias · operações de crédito · Municípios abrangidos
+>
+> 🪤 As palavras exclusivamente e apenas (B e C) restringem a uma só fonte, quando a lei admite várias.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; doações privadas e convênios internacionais não constam como fonte prevista.
+>
+> - Letra B: Errada; exclusivamente estreita demais, pois a lei admite também recursos distritais, estaduais, municipais e de crédito.
+>
+> - Letra C: Errada; o Fundo Constitucional do Distrito Federal não é citado como fonte dos programas da RIDE.
+>
 
-> **Como já foi cobrado — IADES, SEPLAD DF / 2023:** A Lei Complementar n. 94/1988 (sic), art. 5º, dispõe que os programas e os projetos prioritários para a Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE-DF), com especial ênfase para os relativos à infraestrutura básica e à geração de empregos, serão financiados com recursos a) exclusivos da União. b) oriundos da concessão de serviços e de infraestrutura para a iniciativa privada. c) a fundo perdido, financiados por fundos de pensão de empresas estatais. d) oriundos da União, do Distrito Federal, dos estados de Goiás e de Minas Gerais e dos municípios integrantes da RIDE-DF. e) oriundos da poupança e do Fundo de Garantia por Tempo de Serviço (FGTS), depositados em bancos públicos. - C) , art. 5º, dispõe que os programas e os projetos prioritários para a Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE-DF), com especial ênfase para os relativo **Gabarito:** D. **Justificativa:** O financiamento é compartilhado entre União, DF, Goiás, Minas Gerais e municípios integrantes, além de crédito; e não exclusivo da União.
+> **Como já foi cobrado — IADES, SEPLAD DF / 2023**
+>
+> A Lei Complementar n. 94/1988 (sic), art. 5º, dispõe que os programas e os projetos prioritários para a Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE-DF), com especial ênfase para os relativos à infraestrutura básica e à geração de empregos, serão financiados com recursos a) exclusivos da União. b) oriundos da concessão de serviços e de infraestrutura para a iniciativa privada. c) a fundo perdido, financiados por fundos de pensão de empresas estatais. d) oriundos da União, do Distrito Federal, dos estados de Goiás e de Minas Gerais e dos municípios integrantes da RIDE-DF. e) oriundos da poupança e do Fundo de Garantia por Tempo de Serviço (FGTS), depositados em bancos públicos.
+>
+> - C) , art. 5º, dispõe que os programas e os projetos prioritários para a Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE-DF), com especial ênfase para os relativos à infraestrutura básica e à geração de empregos, serão financiados com recursos
+>
+> - A) exclusivos da União.
+>
+> - B) oriundos da concessão de serviços e de infraestrutura para a iniciativa privada.
+>
+> - D) oriundos da União, do Distrito Federal, dos estados de Goiás e de Minas Gerais e dos municípios integrantes da RIDE-DF.
+>
+> - E) oriundos da poupança e do Fundo de Garantia por Tempo de Serviço (FGTS), depositados em bancos públicos.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5** ▸ **II** · LC 94/1998
+>
+> 📌 O financiamento é ==compartilhado== entre União, DF, Goiás, Minas Gerais e ==municípios integrantes==, além de crédito; e não ~~exclusivo da União~~.
+>
+> 🔑 Distrito Federal · estados de Goiás · municípios integrantes
+>
+> ⚠️ O enunciado traz 1988, mas a lei é de 1998.
+>
+> 🪤 A alternativa A reduz o financiamento ao orçamento federal, quando a lei reúne vários entes.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; os recursos não são exclusivos da União, pois o Distrito Federal, os estados e os municípios também destinam orçamento.
+>
+> - Letra B: Errada; concessão de serviços e infraestrutura à iniciativa privada não figura entre as fontes previstas na lei.
+>
+> - Letra C: Errada; fundo perdido financiado por fundos de pensão de estatais não é fonte prevista para os programas.
+>
+> - Letra E: Errada; poupança e FGTS depositados em bancos públicos não são citados como recursos dos programas da RIDE.
+>
+> 💡 Todos pagam: União, DF, estados e municípios, mais crédito.
+>
 
 > **Pegadinha provável:** As palavras exclusivamente e apenas (B e C) restringem a uma só fonte, quando a lei admite várias.
 
@@ -144,7 +314,44 @@ II - linhas de crédito especiais para atividades prioritárias;
 III - isenções e incentivos fiscais, em caráter temporário, de fomento a atividades produtivas em programas de ==geração de empregos== e fixação de mão-de-obra.
 
 
-> **Como já foi cobrado — Elaboração própria / 2023:** De acordo com o que explicita o Art. 4º da Lei Complementar n. 94, de 19 de fevereiro de 1998, preencha a lacuna e assinale a alternativa correta. É o ____________________________ autorizado a instituir o Programa Especial de Desenvolvimento do Entorno do Distrito Federal. - A) Ministério dos Direitos Humanos e Cidadania. - B) Núcleo de Desenvolvimento Econômico. - C) Ministério das Cidades. - D) Poder Legislativo. - E) Poder Executivo. **Gabarito:** E. **Justificativa:** A lei autoriza o Poder Executivo a criar a RIDE, o conselho e o programa; e não o Poder Legislativo.
+> **Como já foi cobrado — Elaboração própria / 2023**
+>
+> De acordo com o que explicita o Art. 4º da Lei Complementar n. 94, de 19 de fevereiro de 1998, preencha a lacuna e assinale a alternativa correta. É o ____________________________ autorizado a instituir o Programa Especial de Desenvolvimento do Entorno do Distrito Federal.
+>
+> - A) Ministério dos Direitos Humanos e Cidadania.
+>
+> - B) Núcleo de Desenvolvimento Econômico.
+>
+> - C) Ministério das Cidades.
+>
+> - D) Poder Legislativo.
+>
+> - E) Poder Executivo.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · LC 94/1998
+>
+> 📌 A lei ==autoriza o Poder Executivo== a criar a RIDE, o conselho e o programa; e não o ~~Poder Legislativo~~.
+>
+> 🔑 Poder Executivo · Programa Especial de Desenvolvimento do Entorno · autorizado
+>
+> 🪤 Os ministérios (A e C) parecem plausíveis, mas a lei autoriza o Poder Executivo em geral, sem apontar pasta.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a lei não designa ministério algum e fala do Poder Executivo de forma genérica.
+>
+> - Letra B: Errada; Núcleo de Desenvolvimento Econômico não existe na lei nem no regulamento da RIDE.
+>
+> - Letra C: Errada; o Ministério das Cidades apenas tem assento no conselho da RIDE, sem competência para instituir o programa.
+>
+> - Letra D: Errada; o Legislativo edita a lei complementar, mas a instituição do programa é autorizada ao Executivo.
+>
+> 💡 Nos artigos iniciais da LC 94, quem recebe a autorização é sempre o Executivo.
+>
 
 > **Pegadinha provável:** Os ministérios (A e C) parecem plausíveis, mas a lei autoriza o Poder Executivo em geral, sem apontar pasta.
 
@@ -161,7 +368,22 @@ III - isenções e incentivos fiscais, em caráter temporário, de fomento a ati
 § 4º Lei federal disporá sobre a utilização, pelo Governo do Distrito Federal, da polícia civil, da polícia penal, da polícia militar e do corpo de bombeiros militar. (Redação dada pela Emenda Constitucional nº 104, de 2019)
 
 
-> **Como já foi cobrado — IADES, SEE / 2023:** A mancha urbana do DF é formada por Regiões Administrativas que têm status de município. **Gabarito:** Errado. **Justificativa:** As RAs são divisões administrativas do GDF, sem autonomia política, e não status de município: é vedada a divisão do DF em Municípios.
+> **Como já foi cobrado — IADES, SEE / 2023**
+>
+> A mancha urbana do DF é formada por Regiões Administrativas que têm status de município.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 32** · CF
+>
+> 📌 As RAs são divisões ==administrativas== do GDF, sem autonomia política, e não ~~status de município~~: é vedada a divisão do DF em Municípios.
+>
+> 🔑 município · vedada · divisão
+>
+> 💡 RA não elege prefeito: não é município.
+>
 
 **Art. 2 · LC 94**
 
@@ -170,7 +392,22 @@ III - isenções e incentivos fiscais, em caráter temporário, de fomento a ati
 Parágrafo único. As atribuições e a composição do Conselho de que trata este artigo serão definidas em regulamento, dele participando representantes dos Estados e Municípios abrangidos pela ==RIDE==.
 
 
-> **Como já foi cobrado — IADES, SEE / 2023:** A Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE-DF) foi instituída pela Lei Complementar nº 94/1998. A definição de sua área de abrangência compreende o Distrito Federal (DF), bem como municípios do estado de Goiás e do estado de Minas Gerais. A RIDE-DF terminou por englobar, em uma mesma região de planejamento, municípios que mantêm com o DF relações de natureza nitidamente metropolitana com outros que estabelecem relações de natureza regional. A respeito da RIDE-DF, julgue o item a seguir. A RIDE-DF envolve diversos entes federados: os estados, os municípios, o DF e a União, todos participantes da formulação de políticas públicas de uso desse recorte territorial. **Gabarito:** Certo. **Justificativa:** O conselho que coordena a RIDE tem representantes dos Estados e Municípios abrangidos, além da União e do DF: gestão federativa e compartilhada.
+> **Como já foi cobrado — IADES, SEE / 2023**
+>
+> A Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE-DF) foi instituída pela Lei Complementar nº 94/1998. A definição de sua área de abrangência compreende o Distrito Federal (DF), bem como municípios do estado de Goiás e do estado de Minas Gerais. A RIDE-DF terminou por englobar, em uma mesma região de planejamento, municípios que mantêm com o DF relações de natureza nitidamente metropolitana com outros que estabelecem relações de natureza regional. A respeito da RIDE-DF, julgue o item a seguir. A RIDE-DF envolve diversos entes federados: os estados, os municípios, o DF e a União, todos participantes da formulação de políticas públicas de uso desse recorte territorial.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2º** ▸ **parágrafo único** · LC 94/1998
+>
+> 📌 O conselho que coordena a RIDE tem ==representantes dos Estados e Municípios== abrangidos, além da União e do DF: gestão federativa e compartilhada.
+>
+> 🔑 representantes · Estados e Municípios · RIDE
+>
+> 🪤 A banca pode excluir a União ou os Municípios da governança, ou omitir Minas Gerais.
+>
 
 > **Pegadinha provável:** A banca pode excluir a União ou os Municípios da governança, ou omitir Minas Gerais.
 
@@ -183,53 +420,24 @@ Parágrafo único. As atribuições e a composição do Conselho de que trata es
 § 2º Cada Território elegerá quatro Deputados.
 
 
-> **Como já foi cobrado — QUADRIX, SEE / 2022:** Quanto aos aspectos históricos, étnicos, políticos, sociais e culturais do Distrito Federal, julgue o item a seguir. O número de deputados federais eleito por cada unidade da Federação é proporcional à população de cada uma delas. O Distrito Federal, que possui um contingente populacional reduzido em relação ao total nacional, elege apenas onze deputados federais, de um total de 513, a cada quatro anos. **Gabarito:** Errado. **Justificativa:** O DF elege oito deputados federais, o piso assegurado a cada unidade da Federação, e não onze.
+> **Como já foi cobrado — QUADRIX, SEE / 2022**
+>
+> Quanto aos aspectos históricos, étnicos, políticos, sociais e culturais do Distrito Federal, julgue o item a seguir. O número de deputados federais eleito por cada unidade da Federação é proporcional à população de cada uma delas. O Distrito Federal, que possui um contingente populacional reduzido em relação ao total nacional, elege apenas onze deputados federais, de um total de 513, a cada quatro anos.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 45** ▸ **§ 1º** · CF
+>
+> 📌 O DF elege ==oito== deputados federais, o piso assegurado a cada unidade da Federação, e não ~~onze~~.
+>
+> 🔑 deputados federais · oito · proporcional
+>
+> 💡 DF: 8 federais, 3 senadores e 24 distritais.
+>
 
 **Palavras-chave:** lúcio costa · regiões administrativas · geração de empregos · plano piloto · entorno · descoberto · ride · serviços públicos comuns
-
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (20), 2021 (19), 2023 (5), 2024 (2), 2022 (2), 2020 (1) — total 49 |
-| Elaboração própria | s/d (36), 2023 (1) — total 37 |
-| QUADRIX, SEE | 2022 (11), 2025 (2), 2021 (1) — total 14 |
-| IBFC | 2022 (9) — total 9 |
-| IADES, SEE | 2023 (7) — total 7 |
-| QUADRIX | 2022 (6), 2023 (1) — total 7 |
-| Estratégia Concursos | 2026 (4), 2023 (3) — total 7 |
-| Gran Cursos Online | 2026 (5) — total 5 |
-| IDECAN, CBM DF | 2025 (5) — total 5 |
-| IADES | 2024 (3), 2022 (2) — total 5 |
-| QUADRIX, NOVACAP | 2024 (4) — total 4 |
-| Instituto AOCP, PMDF | 2023 (4) — total 4 |
-| IADES, SEPLAD | 2023 (4) — total 4 |
-| QUADRIX, IPREV | 2023 (4) — total 4 |
-| IADES, ADASA | 2022 (3) — total 3 |
-| QUADRIX, CREFITO 11ª Região | 2023 (3) — total 3 |
-| IADES, SEPLAD DF | 2023 (2) — total 2 |
-| AprovaLegis | 2026 (2) — total 2 |
-| FUNIVERSA, PC | 2009 (2) — total 2 |
-| IADES, METRÔ | 2014 (2) — total 2 |
-| Instituto Verbena, Prefeitura de Cidade Ocidental | 2023 (2) — total 2 |
-| QUADRIX, PROCON | 2023 (2) — total 2 |
-| IADES, SEAGRI | 2023 (2) — total 2 |
-| Instituto AOCP, PM | 2022 (2) — total 2 |
-| CESPE | 2022 (1), 2019 (1) — total 2 |
-| IDECAN | 2025 (1) — total 1 |
-| IADES, EMATER | 2024 (1) — total 1 |
-| IADES, PC | 2016 (1) — total 1 |
-| OBJETIVA, Prefeitura de Piratininga | 2023 (1) — total 1 |
-| CONSULPLAN, Prefeitura de Congonhas | 2010 (1) — total 1 |
-| ASSEGE, Prefeitura de Aramari | 2023 (1) — total 1 |
-| FAU UNICENTRO, Prefeitura de Nossa Senhora das Graças | 2023 (1) — total 1 |
-| W2, Prefeitura de Paranaíta | 2023 (1) — total 1 |
-| QUADRIX, CRA | 2023 (1) — total 1 |
-| QUADRIX, CRN 1ª Região | 2022 (1) — total 1 |
-| QUADRIX, CRTR 4ª Região | 2022 (1) — total 1 |
-| QUADRIX, COREN | 2023 (1) — total 1 |
-| IBFC, DETRAN | 2022 (1) — total 1 |
-| IBRAE, SEDES | 2019 (1) — total 1 |
 
 **O que a banca cobra**
 

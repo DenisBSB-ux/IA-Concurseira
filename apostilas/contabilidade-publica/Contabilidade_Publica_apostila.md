@@ -83,13 +83,6 @@
 
 **Palavras-chave:** representação fidedigna · prestação de contas · contabilidade pública · incerteza · verificabilidade · ativo · características qualitativas · tempestividade
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (24), 2025 (16) — total 40 |
-| FGV | 2026 (12) — total 12 |
-
 **O que a banca cobra**
 
 - ★ Relevância, representação fidedigna, compreensibilidade, tempestividade, comparabilidade e verificabilidade são as características qualitativas.
@@ -107,9 +100,79 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** No que se refere à contabilidade aplicada ao setor público (CASP), assinale a opção correta. - A) A CASP registra e evidencia orçamento, finanças e patrimônio, visando informar usuários sobre a situação orçamentária, financeira e patrimonial. - B) A CASP adota, de forma restritiva, o regime de caixa para todas as demonstrações. - C) A CASP dispensa o conceito de resultado patrimonial por ser setor público. - D) A CASP tem por objeto exclusivo o orçamento, não abrangendo elementos patrimoniais. - E) A aplicação da CASP limita-se à administração direta federal. **Gabarito:** A. **Justificativa:** A CASP registra e evidencia orçamento, finanças e patrimônio, e não só orçamento nem só regime de caixa.
+> **Questão — CEBRASPE / 2026**
+>
+> No que se refere à contabilidade aplicada ao setor público (CASP), assinale a opção correta.
+>
+> - A) A CASP registra e evidencia orçamento, finanças e patrimônio, visando informar usuários sobre a situação orçamentária, financeira e patrimonial.
+>
+> - B) A CASP adota, de forma restritiva, o regime de caixa para todas as demonstrações.
+>
+> - C) A CASP dispensa o conceito de resultado patrimonial por ser setor público.
+>
+> - D) A CASP tem por objeto exclusivo o orçamento, não abrangendo elementos patrimoniais.
+>
+> - E) A aplicação da CASP limita-se à administração direta federal.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> 📌 A CASP registra e evidencia ==orçamento, finanças e patrimônio==, e não ~~só orçamento~~ nem ~~só regime de caixa~~.
+>
+> 🔑 CASP · orçamento, finanças e patrimônio · resultado patrimonial · regime de caixa
+>
+> 🪤 Aplica-se amplamente, com regimes orçamentário e patrimonial combinados.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; a CASP adota regimes combinados, com competência para o patrimônio.
+>
+> - Letra C: Errada; o resultado patrimonial é conceito central na CASP.
+>
+> - Letra D: Errada; o objeto é o patrimônio, não exclusivamente o orçamento.
+>
+> - Letra E: Errada; a CASP alcança toda a administração pública, nas três esferas.
+>
+> 💡 Descarte alternativas com 'exclusivo' ou 'dispensa'.
+>
 
-> **Questão — CEBRASPE / 2026:** Assinale a opção correta no que concerne ao objeto e ao campo de aplicação da contabilidade pública. - A) A contabilidade pública não contempla qualquer informação sobre resultado patrimonial. - B) O objeto da contabilidade pública limita-se à execução do orçamento público, excluindo o patrimônio. - C) A contabilidade pública abrange orçamento, finanças e patrimônio, alcançando a administração pública direta e indireta nas três esferas de Poder. - D) Conforme as normas de contabilidade pública, utiliza-se no setor público apenas regime de caixa em todas as demonstrações contábeis e econômicas. - E) As normas de contabilidade pública aplicam-se exclusivamente às movimentações contábeis realizadas no âmbito da administração direta federal. **Gabarito:** C. **Justificativa:** A contabilidade pública abrange orçamento, finanças e patrimônio e alcança a administração direta e indireta nos três Poderes, e não só o orçamento.
+> **Questão — CEBRASPE / 2026**
+>
+> Assinale a opção correta no que concerne ao objeto e ao campo de aplicação da contabilidade pública.
+>
+> - A) A contabilidade pública não contempla qualquer informação sobre resultado patrimonial.
+>
+> - B) O objeto da contabilidade pública limita-se à execução do orçamento público, excluindo o patrimônio.
+>
+> - C) A contabilidade pública abrange orçamento, finanças e patrimônio, alcançando a administração pública direta e indireta nas três esferas de Poder.
+>
+> - D) Conforme as normas de contabilidade pública, utiliza-se no setor público apenas regime de caixa em todas as demonstrações contábeis e econômicas.
+>
+> - E) As normas de contabilidade pública aplicam-se exclusivamente às movimentações contábeis realizadas no âmbito da administração direta federal.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> 📌 A contabilidade pública abrange ==orçamento, finanças e patrimônio== e alcança a administração ==direta e indireta== nos três Poderes, e não ~~só o orçamento~~.
+>
+> 🔑 contabilidade pública · orçamento, finanças e patrimônio · administração pública direta e indireta · três esferas
+>
+> 🪤 Abrangência é ampla, não restrita à União.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a contabilidade pública apura resultado patrimonial.
+>
+> - Letra B: Errada; o objeto inclui patrimônio, além do orçamento.
+>
+> - Letra D: Errada; adota-se regime misto, com competência no patrimonial.
+>
+> - Letra E: Errada; a aplicação alcança toda a administração, nas três esferas.
+>
+> 💡 Cuidado com 'exclusivamente' e 'apenas'.
+>
 
 **Checklist de fixação**
 
@@ -207,12 +270,6 @@
 
 **Palavras-chave:** dimensões jurídica, econômica e patrimonial · essência econômica · forma legal · entidades públicas · acesso à informação contábil · ainda for útil · relevância · essência jurídica
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (2), 2026 (1) — total 3 |
-
 **O que a banca cobra**
 
 - ★ Na contabilização, a essência econômica prevalece sobre a forma jurídica em caso de conflito, considerando-se as dimensões jurídica, econômica e patrimonial do evento.
@@ -230,9 +287,35 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** Conforme as normas contábeis relativas à demonstração dos fluxos de caixa (DFC), à consolidação das demonstrações contábeis, às transações no setor público e à despesa pública, julgue o item. No registro contábil das transações das entidades públicas, o contador deve considerar as dimensões jurídica, econômica e patrimonial do evento, assegurando que, em situações de conflito, a essência econômica da transação prevaleça sobre a sua forma legal. **Gabarito:** Certo. **Justificativa:** Na contabilização, a essência econômica prevalece sobre a forma jurídica em caso de conflito, considerando-se as dimensões jurídica, econômica e patrimonial do evento.
+> **Questão — CEBRASPE / 2026**
+>
+> Conforme as normas contábeis relativas à demonstração dos fluxos de caixa (DFC), à consolidação das demonstrações contábeis, às transações no setor público e à despesa pública, julgue o item. No registro contábil das transações das entidades públicas, o contador deve considerar as dimensões jurídica, econômica e patrimonial do evento, assegurando que, em situações de conflito, a essência econômica da transação prevaleça sobre a sua forma legal.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> 📌 Na contabilização, a ==essência== econômica prevalece sobre a forma jurídica em caso de conflito, considerando-se as dimensões ==jurídica, econômica e patrimonial== do evento.
+>
+> 🔑 dimensões jurídica, econômica e patrimonial · essência econômica · forma legal · entidades públicas
+>
+> 🪤 Pode parecer que o ato legal sempre manda, mas a prevalência da essência sobre a forma não depende da formalização jurídica.
+>
 
-> **Questão — CEBRASPE / 2025:** No que concerne à contabilidade pública, julgue o item a seguir. O princípio que assegura o acesso à informação contábil enquanto ela ainda for útil é o da relevância. **Gabarito:** Errado. **Justificativa:** O acesso à informação enquanto ainda é útil decorre da tempestividade (oportunidade), e não da relevância, que trata da capacidade de influenciar decisões.
+> **Questão — CEBRASPE / 2025**
+>
+> No que concerne à contabilidade pública, julgue o item a seguir. O princípio que assegura o acesso à informação contábil enquanto ela ainda for útil é o da relevância.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> 📌 O acesso à informação enquanto ainda é útil decorre da ==tempestividade== (oportunidade), ==e não== da ~~relevância~~, que trata da capacidade de influenciar decisões.
+>
+> 🔑 acesso à informação contábil · ainda for útil · relevância
+>
+> 💡 Útil a tempo = tempestividade. Relevância = faz diferença na decisão.
+>
 
 **Checklist de fixação**
 
@@ -284,12 +367,6 @@
 
 **Palavras-chave:** ativo · propriedade legal · recurso controlado · evento passado · potencial de serviços · benefícios econômicos · ativo patrimonial · controle
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (8), 2025 (5) — total 13 |
-
 **O que a banca cobra**
 
 - ★ Para compor o ativo, o item é recurso controlado pela entidade e resultante de evento passado, e não propriedade ou desembolso.
@@ -307,9 +384,57 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** De acordo com os critérios estabelecidos pelo MCASP (11.ª edição), ativo público é definido como - A) direito arrecadado exclusivamente por tributos. - B) recurso controlado que gere benefícios econômicos ou potencial de serviços. - C) todo recurso que gere exclusivamente lucro financeiro. - D) qualquer bem adquirido por meio de dotação orçamentária. - E) bem que possa ser prontamente convertido em valor disponível em caixa. **Gabarito:** B. **Justificativa:** Ativo público é recurso controlado que gera benefícios econômicos ou potencial de serviços, e não lucro financeiro ou liquidez imediata.
+> **Questão — CEBRASPE / 2026**
+>
+> De acordo com os critérios estabelecidos pelo MCASP (11.ª edição), ativo público é definido como
+>
+> - A) direito arrecadado exclusivamente por tributos.
+>
+> - B) recurso controlado que gere benefícios econômicos ou potencial de serviços.
+>
+> - C) todo recurso que gere exclusivamente lucro financeiro.
+>
+> - D) qualquer bem adquirido por meio de dotação orçamentária.
+>
+> - E) bem que possa ser prontamente convertido em valor disponível em caixa.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> 📌 Ativo público é ==recurso controlado== que gera benefícios econômicos ou potencial de serviços, e não ~~lucro financeiro~~ ou liquidez imediata.
+>
+> 🔑 ativo público · recurso controlado · benefícios econômicos · potencial de serviços
+>
+> 🪤 Ativo não se limita a tributos, lucro, dotação ou liquidez imediata.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; restringe o ativo a direitos oriundos de tributos, deixando de fora bens e outros recursos controlados que geram benefícios.
+>
+> - Letra C: Errada; limita o benefício ao lucro financeiro, ignorando o potencial de serviços típico de ativos do setor público.
+>
+> - Letra D: Errada; trata a forma de aquisição, por dotação orçamentária, como critério, quando o que importa é controle e geração de benefícios.
+>
+> - Letra E: Errada; descreve liquidez de um ativo circulante, não o conceito geral, que abrange ativos sem conversão imediata em caixa.
+>
+> 💡 Controle + potencial de serviços.
+>
 
-> **Questão — CEBRASPE / 2026:** No que se refere à composição do patrimônio público, julgue o item que se seguem. A forma física de um recurso não é condição necessária para sua definição como item do ativo patrimonial. **Gabarito:** Certo. **Justificativa:** A forma física não é necessária para definir ativo, pois há ativos intangíveis e direitos.
+> **Questão — CEBRASPE / 2026**
+>
+> No que se refere à composição do patrimônio público, julgue o item que se seguem. A forma física de um recurso não é condição necessária para sua definição como item do ativo patrimonial.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> 📌 A ==forma física== não é necessária para definir ativo, pois há ativos intangíveis e direitos.
+>
+> 🔑 forma física · ativo patrimonial · recurso
+>
+> 💡 Ativo pode ser intangível.
+>
 
 **Checklist de fixação**
 
@@ -357,12 +482,6 @@
 
 **Palavras-chave:** passivo · saída de recursos · evento passado · obrigação presente · direito incondicional · refinanciamento · doze meses · obrigação atual
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (7), 2025 (5) — total 12 |
-
 **O que a banca cobra**
 
 - ★ Sem direito incondicional de diferir a liquidação por doze meses após o balanço, o passivo é circulante, mesmo com potencial de refinanciamento.
@@ -380,9 +499,53 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** No que se refere à composição do patrimônio público, julgue o item que se seguem. Na contabilidade pública, um passivo deve originar-se em uma transação com contraprestação. **Gabarito:** Errado. **Justificativa:** Passivo não depende de transação com contraprestação; pode surgir de transações sem contraprestação, como obrigações legais.
+> **Questão — CEBRASPE / 2026**
+>
+> No que se refere à composição do patrimônio público, julgue o item que se seguem. Na contabilidade pública, um passivo deve originar-se em uma transação com contraprestação.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> 📌 Passivo ==não depende== de transação ~~com contraprestação~~; pode surgir de transações sem contraprestação, como obrigações legais.
+>
+> 🔑 passivo · transação com contraprestação · contabilidade pública
+>
+> 💡 Passivo público vai além das trocas.
+>
 
-> **Questão — CEBRASPE / 2026:** Suponha que certo servidor esteja classificando alguns itens patrimoniais, mas esteja em dúvida sobre quais podem ser registrados no passivo da entidade. Nessa situação, é correto definir o passivo do ente público como - A) uma obrigação atual, fruto de evento passado, cuja extinção deva resultar na saída de recursos da entidade. - B) um conjunto de compromissos futuros que, para sua satisfação, exigirão o sacrifício de recursos da entidade. - C) um evento presente resultado de iniciativas passadas que provoque a diminuição da situação patrimonial líquida da entidade. - D) uma obrigação legal ou uma obrigação legalmente vinculada ao ente público. - E) uma obrigação que provavelmente será liquidada ou extinta sem a saída de recursos da entidade. **Gabarito:** A. **Justificativa:** Passivo é obrigação presente decorrente de evento passado, cuja extinção deve resultar em saída de recursos, e não mero compromisso futuro.
+> **Questão — CEBRASPE / 2026**
+>
+> Suponha que certo servidor esteja classificando alguns itens patrimoniais, mas esteja em dúvida sobre quais podem ser registrados no passivo da entidade. Nessa situação, é correto definir o passivo do ente público como
+>
+> - A) uma obrigação atual, fruto de evento passado, cuja extinção deva resultar na saída de recursos da entidade.
+>
+> - B) um conjunto de compromissos futuros que, para sua satisfação, exigirão o sacrifício de recursos da entidade.
+>
+> - C) um evento presente resultado de iniciativas passadas que provoque a diminuição da situação patrimonial líquida da entidade.
+>
+> - D) uma obrigação legal ou uma obrigação legalmente vinculada ao ente público.
+>
+> - E) uma obrigação que provavelmente será liquidada ou extinta sem a saída de recursos da entidade.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> 📌 Passivo é ==obrigação presente== decorrente de ==evento passado==, cuja extinção deve resultar em saída de recursos, e não ~~mero compromisso futuro~~.
+>
+> 🔑 obrigação atual · evento passado · saída de recursos · passivo
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; fala em compromissos futuros genéricos, sem exigir que a obrigação já exista hoje, decorrente de fato passado.
+>
+> - Letra C: Errada; trata o passivo como evento que reduz o patrimônio líquido, confundindo o conceito com variação patrimonial diminutiva.
+>
+> - Letra D: Errada; reduz o passivo à natureza legal da obrigação, omitindo evento passado e saída de recursos, e ignora obrigações não legais.
+>
+> - Letra E: Errada; prevê extinção sem saída de recursos, contrariando a característica essencial de que o passivo se extingue com sacrifício de benefícios.
+>
 
 **Checklist de fixação**
 
@@ -413,12 +576,6 @@
 
 **Palavras-chave:** patrimônio líquido · resultado patrimonial · saldo patrimonial · passivos · ativos · balanço patrimonial · passivo permanente · superávit financeiro
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (2), 2025 (1) — total 3 |
-
 **O que a banca cobra**
 
 - ★ O passivo compreende obrigações presentes e provisões reconhecidas, e não bens e direitos.
@@ -436,9 +593,55 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** A respeito da composição do patrimônio público, assinale a opção correta. - A) O passivo de uma entidade compreende suas obrigações presentes e suas provisões reconhecidas. - B) No contexto do patrimônio público, saldo patrimonial é sinônimo de superávit ou déficit orçamentário. - C) Variações patrimoniais não afetam o valor do patrimônio líquido. - D) O patrimônio público de uma entidade corresponde à soma de receitas e despesas em determinado exercício. - E) O ativo de uma entidade registra bens, direitos e obrigações exigíveis do exercício corrente e dos próximos. **Gabarito:** A. **Justificativa:** O passivo compreende obrigações presentes e provisões reconhecidas, e não bens e direitos.
+> **Questão — CEBRASPE / 2026**
+>
+> A respeito da composição do patrimônio público, assinale a opção correta.
+>
+> - A) O passivo de uma entidade compreende suas obrigações presentes e suas provisões reconhecidas.
+>
+> - B) No contexto do patrimônio público, saldo patrimonial é sinônimo de superávit ou déficit orçamentário.
+>
+> - C) Variações patrimoniais não afetam o valor do patrimônio líquido.
+>
+> - D) O patrimônio público de uma entidade corresponde à soma de receitas e despesas em determinado exercício.
+>
+> - E) O ativo de uma entidade registra bens, direitos e obrigações exigíveis do exercício corrente e dos próximos.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> 📌 O passivo compreende ==obrigações presentes== e provisões reconhecidas, e não ~~bens e direitos~~.
+>
+> 🔑 passivo · obrigações presentes · provisões · saldo patrimonial
+>
+> 🪤 Saldo patrimonial não é resultado orçamentário, e variações patrimoniais alteram o patrimônio líquido.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; saldo patrimonial não é resultado orçamentário.
+>
+> - Letra C: Errada; as variações patrimoniais alteram o patrimônio líquido.
+>
+> - Letra D: Errada; patrimônio é o conjunto de ativos e passivos, não soma de receitas e despesas.
+>
+> - Letra E: Errada; o ativo registra bens e direitos, e obrigações pertencem ao passivo.
+>
 
-> **Questão — CEBRASPE / 2026:** No que se refere à composição do patrimônio público, julgue o item seguinte. Saldo patrimonial e resultado patrimonial são conceitos equivalentes que expressam o patrimônio líquido da entidade. **Gabarito:** Errado. **Justificativa:** Saldo patrimonial e resultado patrimonial são conceitos equivalentes; o resultado é a variação do período.
+> **Questão — CEBRASPE / 2026**
+>
+> No que se refere à composição do patrimônio público, julgue o item seguinte. Saldo patrimonial e resultado patrimonial são conceitos equivalentes que expressam o patrimônio líquido da entidade.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> 📌 Saldo patrimonial e ==resultado patrimonial== são conceitos ~~equivalentes~~; o resultado é a variação do período.
+>
+> 🔑 saldo patrimonial · resultado patrimonial · patrimônio líquido
+>
+> 💡 Resultado é fluxo; saldo é estoque.
+>
 
 **Checklist de fixação**
 
@@ -482,12 +685,6 @@
 
 **Palavras-chave:** variação patrimonial aumentativa · variações patrimoniais qualitativas · variação patrimonial qualitativa · variação patrimonial diminutiva · efeito monetário · compra à vista · bem de alto valor · passivo patrimonial
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (11), 2025 (4) — total 15 |
-
 **O que a banca cobra**
 
 - ★ Variações patrimoniais qualitativas são permutativas e provocam efeito monetário no patrimônio líquido; a compra à vista só troca um ativo por outro.
@@ -505,9 +702,79 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** O pagamento de salários já reconhecidos contabilmente como obrigação gera o efeito patrimonial denominado - A) receita corrente. - B) variação qualitativa. - C) variação patrimonial diminutiva. - D) resultado positivo. - E) variação patrimonial aumentativa. **Gabarito:** B. **Justificativa:** Pagar salário já reconhecido como obrigação é fato qualitativo: reduz passivo e ativo, e não VPD.
+> **Questão — CEBRASPE / 2026**
+>
+> O pagamento de salários já reconhecidos contabilmente como obrigação gera o efeito patrimonial denominado
+>
+> - A) receita corrente.
+>
+> - B) variação qualitativa.
+>
+> - C) variação patrimonial diminutiva.
+>
+> - D) resultado positivo.
+>
+> - E) variação patrimonial aumentativa.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> 📌 Pagar salário já reconhecido como obrigação é fato ==qualitativo==: reduz passivo e ativo, e não ~~VPD~~.
+>
+> 🔑 pagamento de salários · obrigação · variação qualitativa
+>
+> 🪤 A VPD já ocorreu no reconhecimento da obrigação, não no pagamento.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; pagamento não é receita.
+>
+> - Letra C: Errada; a VPD ocorreu no reconhecimento da obrigação, e o pagamento só quita o passivo.
+>
+> - Letra D: Errada; o pagamento não gera resultado.
+>
+> - Letra E: Errada; pagamento de salário não é VPA.
+>
+> 💡 Pagou o que já devia: permutativo.
+>
 
-> **Questão — CEBRASPE / 2026:** De acordo com o MCASP (11.ª edição), a aquisição de material de consumo cuja utilização será imediata deve ser reconhecida como - A) despesa de custeio. - B) ativo permanente. - C) variação patrimonial qualitativa. - D) variação patrimonial diminutiva. - E) variação patrimonial aumentativa. **Gabarito:** D. **Justificativa:** Consumo imediato de material gera VPD, e não ativo permanente nem variação qualitativa.
+> **Questão — CEBRASPE / 2026**
+>
+> De acordo com o MCASP (11.ª edição), a aquisição de material de consumo cuja utilização será imediata deve ser reconhecida como
+>
+> - A) despesa de custeio.
+>
+> - B) ativo permanente.
+>
+> - C) variação patrimonial qualitativa.
+>
+> - D) variação patrimonial diminutiva.
+>
+> - E) variação patrimonial aumentativa.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> 📌 Consumo imediato de material gera ==VPD==, e não ~~ativo permanente~~ nem variação qualitativa.
+>
+> 🔑 material de consumo · utilização será imediata · variação patrimonial diminutiva
+>
+> 🪤 Chamar de despesa de custeio, que é termo orçamentário.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; despesa de custeio é classificação orçamentária, não efeito patrimonial.
+>
+> - Letra B: Errada; o consumo imediato não forma ativo.
+>
+> - Letra C: Errada; o consumo reduz o patrimônio líquido e é quantitativo.
+>
+> - Letra E: Errada; o consumo diminui o patrimônio.
+>
+> 💡 Consumiu na hora: VPD direta.
+>
 
 **Checklist de fixação**
 
@@ -559,12 +826,6 @@
 
 **Palavras-chave:** variação patrimonial diminutiva · variação patrimonial aumentativa · fato gerador · terceiro · compromisso firme · regime contábil · iptu · ativo imobilizado
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (18), 2026 (16) — total 34 |
-
 **O que a banca cobra**
 
 - ★ Depreciação e lançamento de crédito tributário alteram o PL, e não recebimento ou pagamento de itens já reconhecidos, que são permutativos.
@@ -582,9 +843,77 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** De acordo com o MCASP (11.ª edição), as variações patrimoniais quantitativas são as que - A) alteram o patrimônio líquido. - B) correspondem apenas a entradas de caixa. - C) são registradas apenas no PCASP classe 5. - D) não alteram o patrimônio líquido. - E) afetam apenas o orçamento. **Gabarito:** A. **Justificativa:** Variações patrimoniais quantitativas alteram o patrimônio líquido, e não apenas o caixa ou o orçamento.
+> **Questão — CEBRASPE / 2026**
+>
+> De acordo com o MCASP (11.ª edição), as variações patrimoniais quantitativas são as que
+>
+> - A) alteram o patrimônio líquido.
+>
+> - B) correspondem apenas a entradas de caixa.
+>
+> - C) são registradas apenas no PCASP classe 5.
+>
+> - D) não alteram o patrimônio líquido.
+>
+> - E) afetam apenas o orçamento.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> 📌 Variações patrimoniais ==quantitativas== alteram o patrimônio líquido, e não ~~apenas o caixa ou o orçamento~~.
+>
+> 🔑 variações patrimoniais quantitativas · patrimônio líquido · MCASP
+>
+> 🪤 Confundir quantitativa com movimento de caixa.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; variação quantitativa nem sempre envolve caixa e envolve mudança no patrimônio líquido.
+>
+> - Letra C: Errada; os registros ocorrem nas classes 3 e 4 do PCASP, e não na classe 5.
+>
+> - Letra D: Errada; é a variação qualitativa que não altera o patrimônio líquido.
+>
+> - Letra E: Errada; a variação quantitativa é patrimonial e não apenas orçamentária.
+>
+> 💡 Quantitativa muda o PL; qualitativa só a composição.
+>
 
-> **Questão — CEBRASPE / 2026:** As perdas com alienação referem-se a situações em que o valor do ativo imobilizado alienado seja menor do que o seu - A) valor de exaustão. - B) valor inicial. - C) valor de amortização. - D) valor contábil. - E) valor de depreciação. **Gabarito:** Errado. **Justificativa:** Perda com alienação ocorre quando o valor de venda é menor que o valor contábil do ativo, e não valor inicial.
+> **Questão — CEBRASPE / 2026**
+>
+> As perdas com alienação referem-se a situações em que o valor do ativo imobilizado alienado seja menor do que o seu
+>
+> - A) valor de exaustão.
+>
+> - B) valor inicial.
+>
+> - C) valor de amortização.
+>
+> - D) valor contábil.
+>
+> - E) valor de depreciação.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> 📌 Perda com alienação ocorre quando o valor de venda é menor que o ==valor contábil== do ativo, e não ~~valor inicial~~.
+>
+> 🔑 perdas com alienação · ativo imobilizado · valor contábil
+>
+> 🪤 Depreciação, exaustão e amortização são parcelas do valor contábil, não a base de comparação.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; exaustão é a redução de ativo de recursos minerais e não é base de comparação.
+>
+> - Letra B: Errada; o valor inicial não considera a depreciação acumulada, diferente do valor contábil.
+>
+> - Letra C: Errada; amortização reduz o valor do intangível e não é o parâmetro da perda.
+>
+> - Letra E: Errada; depreciação é parcela que compõe o valor contábil, e não o parâmetro da perda.
+>
 
 **Checklist de fixação**
 
@@ -624,12 +953,6 @@
 
 **Palavras-chave:** variação patrimonial diminutiva · crédito tributário · depreciação · variações patrimoniais aumentativas · fato gerador · regime de competência · execução orçamentária · receita orçamentária
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| FGV | 2026 (2) — total 2 |
-
 **O que a banca cobra**
 
 - ★ Lançamento de IPTU e depreciação são variações quantitativas, aumentativa e diminutiva; arrecadação de dívida ativa e compra à vista são qualitativas.
@@ -647,9 +970,77 @@
 
 **Como já foi cobrado**
 
-> **Questão — FGV / 2026:** De acordo com o Plano de Contas Aplicado ao Setor Público, as variações patrimoniais aumentativas (VPA) e as variações patrimoniais diminutivas (VPD) são reconhecidas no período em que - A) há entrada e saída de caixa. - B) acontece o seu fato gerador. - C) ocorre a aprovação orçamentária. - D) emite-se o documento comprobatório . - E) há aprovação dos órgãos de controle interno. **Gabarito:** B. **Justificativa:** VPA e VPD são reconhecidas quando ocorre o fato gerador, pelo regime de competência, e não entrada ou saída de caixa.
+> **Questão — FGV / 2026**
+>
+> De acordo com o Plano de Contas Aplicado ao Setor Público, as variações patrimoniais aumentativas (VPA) e as variações patrimoniais diminutivas (VPD) são reconhecidas no período em que
+>
+> - A) há entrada e saída de caixa.
+>
+> - B) acontece o seu fato gerador.
+>
+> - C) ocorre a aprovação orçamentária.
+>
+> - D) emite-se o documento comprobatório .
+>
+> - E) há aprovação dos órgãos de controle interno.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> 📌 VPA e VPD são reconhecidas quando ocorre o ==fato gerador==, pelo regime de competência, e não ~~entrada ou saída de caixa~~.
+>
+> 🔑 variações patrimoniais aumentativas · fato gerador · Plano de Contas Aplicado ao Setor Público
+>
+> 🪤 O reconhecimento independe do caixa, do documento e da aprovação orçamentária.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o reconhecimento independe do caixa, pois segue a competência.
+>
+> - Letra C: Errada; a aprovação orçamentária não define o reconhecimento patrimonial.
+>
+> - Letra D: Errada; o documento não define o reconhecimento, e sim o fato gerador.
+>
+> - Letra E: Errada; a aprovação do controle interno não é condição do reconhecimento.
+>
 
-> **Questão — FGV / 2026:** O Município Beta realizou, no exercício financeiro de 2025, as seguintes operações patrimoniais: I. Reconhecimento do crédito tributário referente ao IPTU lançado em 1º de janeiro, no valor de R$ 15 milhões. II. Arrecadação de R$ 4 milhões relativos a créditos tributários anteriormente registrados em dívida ativa. III. Aquisição à vista de equipamentos hospitalares no valor de R$ 6 milhões. IV. Reconhecimento contábil da depreciação de bens móveis no montante de R$ 800 mil. À luz da Lei nº 4.320/1964, do Manual de Contabilidade Aplicada ao Setor Público (MCASP) e das Normas Brasileiras de Contabilidade Aplicadas ao Setor Público, assinale a opção correta. - A) As operações I e II representam variações patrimoniais quantitativas aumentativas, enquanto as operações III e IV configuram variações qualitativas. - B) As operações II e III representam variações patrimoniais qualitativas, enquan **Gabarito:** B. **Justificativa:** Lançamento de IPTU e depreciação são variações quantitativas, aumentativa e diminutiva; arrecadação de dívida ativa e compra à vista são qualitativas.
+> **Questão — FGV / 2026**
+>
+> O Município Beta realizou, no exercício financeiro de 2025, as seguintes operações patrimoniais: I. Reconhecimento do crédito tributário referente ao IPTU lançado em 1º de janeiro, no valor de R$ 15 milhões. II. Arrecadação de R$ 4 milhões relativos a créditos tributários anteriormente registrados em dívida ativa. III. Aquisição à vista de equipamentos hospitalares no valor de R$ 6 milhões. IV. Reconhecimento contábil da depreciação de bens móveis no montante de R$ 800 mil. À luz da Lei nº 4.320/1964, do Manual de Contabilidade Aplicada ao Setor Público (MCASP) e das Normas Brasileiras de Contabilidade Aplicadas ao Setor Público, assinale a opção correta.
+>
+> - A) As operações I e II representam variações patrimoniais quantitativas aumentativas, enquanto as operações III e IV configuram variações qualitativas.
+>
+> - B) As operações II e III representam variações patrimoniais qualitativas, enquanto as operações I e IV configuram, respectivamente, variação quantitativa aumentativa e quantitativa diminutiva.
+>
+> - C) Apenas a operação IV representa variação patrimonial quantitativa, sendo as demais classificadas como qualitativas.
+>
+> - D) As operações I e III representam variações patrimoniais quantitativas aumentativas, enquanto as operações II e IV configuram variações quantitativas diminutivas.
+>
+> - E) Todas as operações descritas configuram fatos permutativos, sem alteração da situação patrimonial líquida do ente público.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> 📌 Lançamento de IPTU e depreciação são variações ==quantitativas==, aumentativa e diminutiva; arrecadação de dívida ativa e compra à vista são ==qualitativas==.
+>
+> 🔑 crédito tributário · depreciação · variação quantitativa aumentativa · variações patrimoniais qualitativas
+>
+> 🪤 Arrecadação do crédito e compra à vista apenas trocam elementos do ativo, sem alterar o patrimônio líquido.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a operação II é permutativa, e a III também.
+>
+> - Letra C: Errada; a operação I também é variação quantitativa.
+>
+> - Letra D: Errada; III é qualitativa e II também.
+>
+> - Letra E: Errada; I e IV alteram o patrimônio líquido.
+>
+> 💡 Mexe no PL = quantitativa; só troca ativos = qualitativa.
+>
 
 **Checklist de fixação**
 
@@ -688,12 +1079,6 @@
 
 **Palavras-chave:** resultado patrimonial · variação patrimonial aumentativa · variações patrimoniais diminutivas · depreciação · autarquia · doação sem encargos · variação patrimonial diminutiva · empenho da despesa
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (1), 2025 (1) — total 2 |
-
 **O que a banca cobra**
 
 - ★ Doação de equipamentos sem encargos é VPA, e não variação qualitativa nem ajuste direto no PL.
@@ -711,9 +1096,57 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** Considere que uma autarquia tenha recebido equipamentos por doação sem encargos. Nesse caso, sob a perspectiva das variações patrimoniais, o referido ingresso deve ser classificado como - A) ajuste realizado diretamente no patrimônio líquido, sem reflexo no resultado patrimonial da autarquia. - B) variação patrimonial qualitativa. - C) variação patrimonial aumentativa. - D) variação patrimonial diminutiva. - E) ingresso extraorçamentário. **Gabarito:** C. **Justificativa:** Doação de equipamentos sem encargos é VPA, e não variação qualitativa nem ajuste direto no PL.
+> **Questão — CEBRASPE / 2026**
+>
+> Considere que uma autarquia tenha recebido equipamentos por doação sem encargos. Nesse caso, sob a perspectiva das variações patrimoniais, o referido ingresso deve ser classificado como
+>
+> - A) ajuste realizado diretamente no patrimônio líquido, sem reflexo no resultado patrimonial da autarquia.
+>
+> - B) variação patrimonial qualitativa.
+>
+> - C) variação patrimonial aumentativa.
+>
+> - D) variação patrimonial diminutiva.
+>
+> - E) ingresso extraorçamentário.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> 📌 Doação de equipamentos sem encargos é ==VPA==, e não ~~variação qualitativa~~ nem ajuste direto no PL.
+>
+> 🔑 autarquia · doação sem encargos · variação patrimonial aumentativa
+>
+> 🪤 Tratar a doação como ajuste direto no patrimônio líquido.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a doação passa pelo resultado, e não direto pelo patrimônio líquido.
+>
+> - Letra B: Errada; a doação altera o patrimônio líquido e é quantitativa.
+>
+> - Letra D: Errada; o ingresso de bem sem encargos aumenta o patrimônio.
+>
+> - Letra E: Errada; a doação não se relaciona a ingresso extraorçamentário.
+>
+> 💡 Doação recebida aumenta o PL via resultado.
+>
 
-> **Questão — CEBRASPE / 2025:** A conclusão do processo licitatório para a contratação de serviços de manutenção de equipamentos em determinado órgão público ocorreu no mês de fevereiro, o empenho da despesa no mês de março, a entrega do serviço e a liquidação da despesa no mês de abril e o pagamento junto ao fornecedor no mês de maio. Considerando a situação hipotética precedente e a realização da variação patrimonial e apuração do resultado patrimonial no setor público, julgue o item que se segue. A realização da variação patrimonial diminutiva se dará concomitantemente com o empenho da despesa, no mês de março. **Gabarito:** Errado. **Justificativa:** A VPD ocorre com o fato gerador, na entrega do serviço (abril), e não com o empenho em março.
+> **Questão — CEBRASPE / 2025**
+>
+> A conclusão do processo licitatório para a contratação de serviços de manutenção de equipamentos em determinado órgão público ocorreu no mês de fevereiro, o empenho da despesa no mês de março, a entrega do serviço e a liquidação da despesa no mês de abril e o pagamento junto ao fornecedor no mês de maio. Considerando a situação hipotética precedente e a realização da variação patrimonial e apuração do resultado patrimonial no setor público, julgue o item que se segue. A realização da variação patrimonial diminutiva se dará concomitantemente com o empenho da despesa, no mês de março.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> 📌 A VPD ocorre com o ==fato gerador==, na entrega do serviço (abril), e não ~~com o empenho~~ em março.
+>
+> 🔑 variação patrimonial diminutiva · empenho da despesa · entrega do serviço · liquidação da despesa
+>
+> 💡 Empenho é fase orçamentária; não gera VPD.
+>
 
 **Checklist de fixação**
 
@@ -756,12 +1189,6 @@
 
 **Palavras-chave:** fato gerador · receita orçamentária · arrecadação · regime orçamentário · variação patrimonial aumentativa · enfoque patrimonial · regime contábil · iptu
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (34), 2026 (21) — total 55 |
-
 **O que a banca cobra**
 
 - ★ A receita orçamentária é considerada realizada na arrecadação, e não no recolhimento ao Tesouro.
@@ -779,9 +1206,79 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** No que se refere ao MCASP e à Lei n.º 4.320/1964, assinale a opção correta. - A) A receita orçamentária deve ser reconhecida, em todos os casos, no exercício do fato gerador, independentemente da arrecadação. - B) A despesa orçamentária pertence ao exercício financeiro em que ocorrer o pagamento, ainda que tenha sido empenhada em exercício anterior. - C) O MCASP afastou a necessidade de distinção entre o enfoque patrimonial e o enfoque orçamentário da contabilidade pública. - D) O MCASP substitui o regime orçamentário da Lei n.º 4.320/1964, razão pela qual a receita orçamentária passou a pertencer ao exercício do lançamento. - E) Para fins orçamentários, pertencem ao exercício financeiro as receitas nele arrecadadas e as despesas nele legalmente empenhadas. **Gabarito:** E. **Justificativa:** Para fins orçamentários, pertencem ao exercício as receitas arrecadadas e as despesas empenhadas, e não o fato gerador.
+> **Questão — CEBRASPE / 2026**
+>
+> No que se refere ao MCASP e à Lei n.º 4.320/1964, assinale a opção correta.
+>
+> - A) A receita orçamentária deve ser reconhecida, em todos os casos, no exercício do fato gerador, independentemente da arrecadação.
+>
+> - B) A despesa orçamentária pertence ao exercício financeiro em que ocorrer o pagamento, ainda que tenha sido empenhada em exercício anterior.
+>
+> - C) O MCASP afastou a necessidade de distinção entre o enfoque patrimonial e o enfoque orçamentário da contabilidade pública.
+>
+> - D) O MCASP substitui o regime orçamentário da Lei n.º 4.320/1964, razão pela qual a receita orçamentária passou a pertencer ao exercício do lançamento.
+>
+> - E) Para fins orçamentários, pertencem ao exercício financeiro as receitas nele arrecadadas e as despesas nele legalmente empenhadas.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 35** ▸ **I e II** · Lei 4.320/1964
+>
+> 📌 Para fins orçamentários, pertencem ao exercício as ==receitas arrecadadas== e as despesas ==empenhadas==, e não ~~o fato gerador~~.
+>
+> 🔑 MCASP · Lei n.º 4.320/1964 · receitas arrecadadas · despesas empenhadas
+>
+> 🪤 Pensar que o MCASP substituiu o regime orçamentário.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a receita orçamentária pertence ao exercício da arrecadação.
+>
+> - Letra B: Errada; a despesa pertence ao exercício do empenho.
+>
+> - Letra C: Errada; o MCASP mantém a distinção entre os enfoques.
+>
+> - Letra D: Errada; o MCASP não substitui o regime orçamentário da lei.
+>
+> 💡 Orçamento: arrecadada e empenhada.
+>
 
-> **Questão — CEBRASPE / 2026:** Em relação aos regimes patrimonial e orçamentário, assinale a opção correta. - A) Todas as demonstrações seguem regime de caixa. - B) O reconhecimento patrimonial da despesa ocorre na liquidação. - C) O regime orçamentário não utiliza a fase de liquidação. - D) A liquidação é irrelevante para a inscrição em restos a pagar. - E) O reconhecimento patrimonial ocorre apenas no pagamento. **Gabarito:** B. **Justificativa:** Reconhecimento patrimonial da despesa ocorre na liquidação (fato gerador), e não no pagamento.
+> **Questão — CEBRASPE / 2026**
+>
+> Em relação aos regimes patrimonial e orçamentário, assinale a opção correta.
+>
+> - A) Todas as demonstrações seguem regime de caixa.
+>
+> - B) O reconhecimento patrimonial da despesa ocorre na liquidação.
+>
+> - C) O regime orçamentário não utiliza a fase de liquidação.
+>
+> - D) A liquidação é irrelevante para a inscrição em restos a pagar.
+>
+> - E) O reconhecimento patrimonial ocorre apenas no pagamento.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> 📌 Reconhecimento patrimonial da despesa ocorre na ==liquidação== (fato gerador), e não ~~no pagamento~~.
+>
+> 🔑 regimes patrimonial · liquidação · restos a pagar · reconhecimento patrimonial
+>
+> 🪤 Associar o regime patrimonial ao pagamento.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; só o regime orçamentário da receita usa caixa, enquanto as demonstrações patrimoniais seguem a competência.
+>
+> - Letra C: Errada; a liquidação é estágio da despesa orçamentária, entre o empenho e o pagamento, e portanto é utilizada.
+>
+> - Letra D: Errada; a liquidação define a inscrição em restos a pagar, pois separa os processados dos não processados.
+>
+> - Letra E: Errada; condiciona o reconhecimento patrimonial ao desembolso, quando ele decorre do fato gerador, que antecede o pagamento.
+>
 
 **Checklist de fixação**
 
@@ -813,13 +1310,6 @@
 
 **Palavras-chave:** custo histórico · custo de reposição · base de mensuração · valor de mercado · capacidade financeira · valor justo · mensuração · ativos
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (6), 2025 (3), 2024 (3), 2022 (3), 2023 (2) — total 17 |
-| FGV | 2022 (6), 2024 (5), 2025 (2), 2023 (2), 2026 (1) — total 16 |
-
 **O que a banca cobra**
 
 - ★ A base de mensuração permite avaliar custo dos serviços, capacidade operacional e capacidade financeira, ou seja, todos os itens.
@@ -837,9 +1327,55 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** De acordo com as bases de mensuração para os ativos, o custo histórico - A) pode ser alocado como despesa do exercício na forma de depreciação ou amortização para determinados ativos. - B) corresponde ao preço líquido de venda, deduzindo os gastos de alienação para refletir o valor de mercado do ativo. - C) baseia-se no custo de reposição ou substituição, considerando o custo mais econômico para substituir o potencial de serviços do ativo. - D) considera o valor em uso, apurado pelo valor presente dos benefícios econômicos gerados pelo ativo. - E) deve ser ajustado periodicamente para refletir as mudanças nos preços e os aumentos de valor de mercado. **Gabarito:** A. **Justificativa:** O custo histórico pode ser alocado como despesa por depreciação ou amortização, e não valor de mercado nem custo de reposição.
+> **Questão — CEBRASPE / 2026**
+>
+> De acordo com as bases de mensuração para os ativos, o custo histórico
+>
+> - A) pode ser alocado como despesa do exercício na forma de depreciação ou amortização para determinados ativos.
+>
+> - B) corresponde ao preço líquido de venda, deduzindo os gastos de alienação para refletir o valor de mercado do ativo.
+>
+> - C) baseia-se no custo de reposição ou substituição, considerando o custo mais econômico para substituir o potencial de serviços do ativo.
+>
+> - D) considera o valor em uso, apurado pelo valor presente dos benefícios econômicos gerados pelo ativo.
+>
+> - E) deve ser ajustado periodicamente para refletir as mudanças nos preços e os aumentos de valor de mercado.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> 📌 O ==custo histórico== pode ser alocado como despesa por ==depreciação ou amortização==, e não ~~valor de mercado~~ nem ~~custo de reposição~~.
+>
+> 🔑 custo histórico · depreciação ou amortização · despesa do exercício · ativos
+>
+> 🪤 As demais alternativas descrevem valor de mercado, custo de reposição e valor em uso.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; descreve o valor realizável líquido, não o custo histórico.
+>
+> - Letra C: Errada; descreve o custo de reposição.
+>
+> - Letra D: Errada; descreve o valor em uso.
+>
+> - Letra E: Errada; ajuste periódico a preços e mercado é característica do valor de mercado ou da reavaliação, não do custo histórico.
+>
+> 💡 Custo histórico = preço pago, consumido via depreciação.
+>
 
-> **Questão — CEBRASPE / 2026:** De acordo com a NBC TSP ‒ Estrutura Conceitual, julgue o próximo item. Segundo a referida norma, o reconhecimento de ativos e passivos depende de mensuração a valor justo. **Gabarito:** Errado. **Justificativa:** O reconhecimento de ativos e passivos depende de mensuração confiável, que pode usar várias bases, e não apenas valor justo.
+> **Questão — CEBRASPE / 2026**
+>
+> De acordo com a NBC TSP ‒ Estrutura Conceitual, julgue o próximo item. Segundo a referida norma, o reconhecimento de ativos e passivos depende de mensuração a valor justo.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> 📌 O reconhecimento de ativos e passivos depende de ==mensuração confiável==, que pode usar várias bases, e não ~~apenas valor justo~~.
+>
+> 🔑 reconhecimento de ativos e passivos · mensuração a valor justo · NBC TSP
+>
 
 **Checklist de fixação**
 
@@ -869,12 +1405,6 @@
 
 **Palavras-chave:** ativo intangível · valor justo · fase de pesquisa · reavaliação · variação patrimonial diminutiva · valor recuperável · mercado ativo · despesa
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (22), 2026 (20) — total 42 |
-
 **O que a banca cobra**
 
 - ★ Intangível de vida útil indefinida não é amortizado, mas sofre teste de valor recuperável diante de indícios de perda.
@@ -892,9 +1422,75 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** De acordo com o MCASP (11.ª edição), assinale a opção correta acerca do ativo intangível. - A) O ativo intangível compreende bem não monetário identificável sem substância física, reconhecido quando controlado pela entidade e capaz de gerar benefícios econômicos futuros ou potencial de serviços. - B) Ativo intangível é todo bem incorpóreo pertencente a uma entidade pública, ainda que não identificável. - C) Bens incorpóreos utilizados pela administração pública não integram o objeto da contabilidade aplicada ao setor público. - D) O reconhecimento contábil de ativo intangível no setor público depende de sua vinculação direta com a execução orçamentária da despesa no exercício. - E) Gastos com treinamento de pessoal para utilização de sistema informatizado devem, em regra, ser reconhecidos como ativo intangível, por contribuírem para a melhoria das atividades institucionais. **Gabarito:** A. **Justificativa:** Ativo intangível é bem não monetário identificável, sem substância física, controlado e gerador de benefícios ou potencial de serviços; e não qualquer bem incorpóreo.
+> **Questão — CEBRASPE / 2026**
+>
+> De acordo com o MCASP (11.ª edição), assinale a opção correta acerca do ativo intangível.
+>
+> - A) O ativo intangível compreende bem não monetário identificável sem substância física, reconhecido quando controlado pela entidade e capaz de gerar benefícios econômicos futuros ou potencial de serviços.
+>
+> - B) Ativo intangível é todo bem incorpóreo pertencente a uma entidade pública, ainda que não identificável.
+>
+> - C) Bens incorpóreos utilizados pela administração pública não integram o objeto da contabilidade aplicada ao setor público.
+>
+> - D) O reconhecimento contábil de ativo intangível no setor público depende de sua vinculação direta com a execução orçamentária da despesa no exercício.
+>
+> - E) Gastos com treinamento de pessoal para utilização de sistema informatizado devem, em regra, ser reconhecidos como ativo intangível, por contribuírem para a melhoria das atividades institucionais.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> 📌 Ativo intangível é bem ==não monetário== identificável, sem substância física, ==controlado== e gerador de benefícios ou potencial de serviços; e não ~~qualquer bem incorpóreo~~.
+>
+> 🔑 ativo intangível · não monetário · identificável · substância física
+>
+> 🪤 A alternativa B omite a identificabilidade; a D e a E criam condições inexistentes no reconhecimento.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; o intangível precisa ser identificável, não é todo bem incorpóreo.
+>
+> - Letra C: Errada; bens incorpóreos integram o objeto da contabilidade pública.
+>
+> - Letra D: Errada; o reconhecimento independe de vínculo com a execução orçamentária.
+>
+> - Letra E: Errada; gastos com treinamento são despesa, não intangível.
+>
 
-> **Questão — CEBRASPE / 2026:** Uma fundação mantém software desenvolvido internamente, os gastos atendem aos critérios de desenvolvimento e são mensuráveis com confiabilidade. Nessa situação hipotética, segundo a NBC TSP 08, deve-se - A) reconhecer como ativo apenas quando houver receitas de licenciamento. - B) ativar como intangível apenas a fase de desenvolvimento e reconhecer a fase de pesquisa como despesa. - C) reconhecer todos os gastos como despesa. - D) registrar o item como imobilizado. - E) ativar a pesquisa e o desenvolvimento. **Gabarito:** B. **Justificativa:** Software interno: ativa-se só a fase de desenvolvimento, que cumpre os critérios, e a pesquisa é despesa, e não ambas ativadas.
+> **Questão — CEBRASPE / 2026**
+>
+> Uma fundação mantém software desenvolvido internamente, os gastos atendem aos critérios de desenvolvimento e são mensuráveis com confiabilidade. Nessa situação hipotética, segundo a NBC TSP 08, deve-se
+>
+> - A) reconhecer como ativo apenas quando houver receitas de licenciamento.
+>
+> - B) ativar como intangível apenas a fase de desenvolvimento e reconhecer a fase de pesquisa como despesa.
+>
+> - C) reconhecer todos os gastos como despesa.
+>
+> - D) registrar o item como imobilizado.
+>
+> - E) ativar a pesquisa e o desenvolvimento.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> 📌 Software interno: ativa-se só a fase de ==desenvolvimento==, que cumpre os critérios, e a pesquisa é despesa, e não ~~ambas ativadas~~.
+>
+> 🔑 software desenvolvido internamente · desenvolvimento · pesquisa · despesa
+>
+> 🪤 Ativar também a pesquisa ignora a vedação da norma.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; as receitas de licenciamento não são condição de reconhecimento.
+>
+> - Letra C: Errada; o desenvolvimento que cumpre os critérios é ativado.
+>
+> - Letra D: Errada; software é intangível, não imobilizado.
+>
+> - Letra E: Errada; a pesquisa é despesa.
+>
 
 **Checklist de fixação**
 
@@ -939,12 +1535,6 @@
 
 **Palavras-chave:** valor em uso · valor contábil · valor recuperável · valor justo líquido · potencial de serviços · ativo não gerador de caixa · ativo gerador de caixa · perda
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (24), 2026 (20), 2024 (3) — total 47 |
-
 **O que a banca cobra**
 
 - ★ Valor recuperável do ativo gerador de caixa é o maior entre valor justo líquido de despesas de venda e valor em uso, e não o menor.
@@ -962,9 +1552,77 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** Em uma secretaria de saúde, um aparelho de raios X perdeu capacidade de serviço por obsolescência tecnológica, sem geração identificável de caixa. Nessa situação hipotética, para o teste de recuperabilidade do bem, prioriza-se - A) o preço histórico corrigido. - B) o valor em uso pela abordagem do custo de reposição depreciado, que reflete o potencial de serviços. - C) o valor em uso por fluxos de caixa descontados do equipamento. - D) o teste de múltiplos de mercado, obrigatório no setor público. - E) o valor justo menos despesas de venda, em todas as situações. **Gabarito:** B. **Justificativa:** Sem caixa identificável, prioriza-se o valor em uso pelo custo de reposição depreciado, e não fluxos de caixa descontados.
+> **Questão — CEBRASPE / 2026**
+>
+> Em uma secretaria de saúde, um aparelho de raios X perdeu capacidade de serviço por obsolescência tecnológica, sem geração identificável de caixa. Nessa situação hipotética, para o teste de recuperabilidade do bem, prioriza-se
+>
+> - A) o preço histórico corrigido.
+>
+> - B) o valor em uso pela abordagem do custo de reposição depreciado, que reflete o potencial de serviços.
+>
+> - C) o valor em uso por fluxos de caixa descontados do equipamento.
+>
+> - D) o teste de múltiplos de mercado, obrigatório no setor público.
+>
+> - E) o valor justo menos despesas de venda, em todas as situações.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> 📌 Sem caixa identificável, prioriza-se o valor em uso pelo ==custo de reposição depreciado==, e não ~~fluxos de caixa descontados~~.
+>
+> 🔑 raios X · obsolescência · custo de reposição depreciado · potencial de serviços
+>
+> 🪤 Fluxos de caixa descontados não cabem a ativo sem geração de caixa.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; preço histórico corrigido não mede recuperabilidade.
+>
+> - Letra C: Errada; fluxos descontados exigem geração de caixa, ausente aqui.
+>
+> - Letra D: Errada; múltiplos de mercado não são obrigatórios no setor público.
+>
+> - Letra E: Errada; o valor justo menos despesas de venda não é usado em todas as situações.
+>
+> 💡 Obsolescência: reposição depreciada.
+>
 
-> **Questão — CEBRASPE / 2026:** Suponha que um hospital público tenha identificado a obsolescência de um equipamento de imagem que não gera entradas de caixa identificáveis. Nesse caso, para o teste de recuperabilidade do ativo, deve-se priorizar a mensuração do valor em uso do equipamento por meio - A) do custo histórico corrigido do ativo. - B) dos múltiplos de mercado obrigatórios. - C) do custo de reposição depreciado, refletindo-se o potencial de serviços do ativo. - D) do preço líquido de venda em leilão, que deve ser adotado para mensurar a recuperabilidade de ativos em todas as situações. - E) dos fluxos de caixa descontados do ativo. **Gabarito:** C. **Justificativa:** Sem caixa identificável, o valor em uso se mede pelo custo de reposição depreciado, refletindo o potencial de serviços, e não fluxos de caixa descontados.
+> **Questão — CEBRASPE / 2026**
+>
+> Suponha que um hospital público tenha identificado a obsolescência de um equipamento de imagem que não gera entradas de caixa identificáveis. Nesse caso, para o teste de recuperabilidade do ativo, deve-se priorizar a mensuração do valor em uso do equipamento por meio
+>
+> - A) do custo histórico corrigido do ativo.
+>
+> - B) dos múltiplos de mercado obrigatórios.
+>
+> - C) do custo de reposição depreciado, refletindo-se o potencial de serviços do ativo.
+>
+> - D) do preço líquido de venda em leilão, que deve ser adotado para mensurar a recuperabilidade de ativos em todas as situações.
+>
+> - E) dos fluxos de caixa descontados do ativo.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> 📌 Sem caixa identificável, o valor em uso se mede pelo ==custo de reposição depreciado==, refletindo o potencial de serviços, e não ~~fluxos de caixa descontados~~.
+>
+> 🔑 equipamento de imagem · valor em uso · custo de reposição depreciado
+>
+> 🪤 Fluxos descontados só valem para ativo gerador de caixa.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; custo histórico corrigido não mede o valor em uso.
+>
+> - Letra B: Errada; múltiplos de mercado não são obrigatórios.
+>
+> - Letra D: Errada; o preço em leilão não vale para todas as situações.
+>
+> - Letra E: Errada; fluxos descontados são para ativo gerador de caixa.
+>
 
 **Checklist de fixação**
 
@@ -994,12 +1652,6 @@
 
 **Palavras-chave:** depreciação · valor residual · ativo imobilizado · vida útil · cotas constantes · valor líquido contábil · exaustão · soma dos dígitos
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (18), 2025 (18) — total 36 |
-
 **O que a banca cobra**
 
 - ★ Ativo com componentes relevantes de vidas úteis distintas é depreciado por componentes, cada um pela sua vida útil, e não pela vida útil global.
@@ -1017,9 +1669,77 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** De acordo com as normas vigentes aplicadas à contabilidade no setor público, o valor depreciável de um ativo - A) restringe-se ao preço de nota fiscal pago ao fornecedor pelo bem, sendo vedada a inclusão de gastos com transporte, montagem e instalação na base de cálculo da depreciação acumulada. - B) é a totalidade do seu custo histórico de aquisição ou produção, somado de forma linear ao valor residual estimado para o encerramento de sua vida útil. - C) é calculado com base no valor de mercado atualizado do ativo no encerramento do balanço, desconsiderando-se o custo histórico e o valor residual estipulado no inventário inicial. - D) corresponde ao custo de um ativo, ou a outra base que substitua o custo, menos o seu valor residual. - E) corresponde ao seu custo histórico de aquisição somado ao valor residual estimado que a entidade espera obter no final de sua vida útil econômica. **Gabarito:** D. **Justificativa:** Valor depreciável é o custo menos o valor residual, e não custo mais residual.
+> **Questão — CEBRASPE / 2026**
+>
+> De acordo com as normas vigentes aplicadas à contabilidade no setor público, o valor depreciável de um ativo
+>
+> - A) restringe-se ao preço de nota fiscal pago ao fornecedor pelo bem, sendo vedada a inclusão de gastos com transporte, montagem e instalação na base de cálculo da depreciação acumulada.
+>
+> - B) é a totalidade do seu custo histórico de aquisição ou produção, somado de forma linear ao valor residual estimado para o encerramento de sua vida útil.
+>
+> - C) é calculado com base no valor de mercado atualizado do ativo no encerramento do balanço, desconsiderando-se o custo histórico e o valor residual estipulado no inventário inicial.
+>
+> - D) corresponde ao custo de um ativo, ou a outra base que substitua o custo, menos o seu valor residual.
+>
+> - E) corresponde ao seu custo histórico de aquisição somado ao valor residual estimado que a entidade espera obter no final de sua vida útil econômica.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> 📌 Valor depreciável é o ==custo menos o valor residual==, e não ~~custo mais residual~~.
+>
+> 🔑 valor depreciável · custo · valor residual · ativo
+>
+> 🪤 Somar o residual ao custo inverte a lógica: o residual é excluído da base.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o custo inclui gastos de transporte, montagem e instalação, não só o preço da nota.
+>
+> - Letra B: Errada; o residual é deduzido, e não somado ao custo.
+>
+> - Letra C: Errada; a base é o custo ou outra base substituta, menos o residual, sem partir do valor de mercado.
+>
+> - Letra E: Errada; o residual é subtraído do custo, e não somado.
+>
 
-> **Questão — CEBRASPE / 2026:** Considerando que, no encerramento do exercício, uma secretaria tenha reconhecido depreciação do parque de máquinas e reversão de provisão para causas trabalhistas, assinale a opção correta a respeito do resultado patrimonial. - A) A depreciação reduz o resultado, e a reversão de provisão aumenta o resultado. - B) Nem a depreciação nem a reversão de provisão afetam o resultado visto que são estimativas. - C) A depreciação e a reversão impactam o resultado apenas no pagamento. - D) A depreciação é variação qualitativa e não afeta o resultado - E) A reversão de provisão reduz o resultado. **Gabarito:** A. **Justificativa:** Depreciação é variação patrimonial diminutiva e reduz o resultado; reversão de provisão é variação aumentativa e o eleva, e não apenas no pagamento.
+> **Questão — CEBRASPE / 2026**
+>
+> Considerando que, no encerramento do exercício, uma secretaria tenha reconhecido depreciação do parque de máquinas e reversão de provisão para causas trabalhistas, assinale a opção correta a respeito do resultado patrimonial.
+>
+> - A) A depreciação reduz o resultado, e a reversão de provisão aumenta o resultado.
+>
+> - B) Nem a depreciação nem a reversão de provisão afetam o resultado visto que são estimativas.
+>
+> - C) A depreciação e a reversão impactam o resultado apenas no pagamento.
+>
+> - D) A depreciação é variação qualitativa e não afeta o resultado
+>
+> - E) A reversão de provisão reduz o resultado.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> 📌 Depreciação é ==variação patrimonial diminutiva== e reduz o resultado; reversão de provisão é variação aumentativa e o eleva, e não ~~apenas no pagamento~~.
+>
+> 🔑 depreciação · reversão de provisão · resultado patrimonial · variação
+>
+> 🪤 Tratar estimativa como neutra ou vincular ao pagamento ignora o regime de competência.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; depreciação é variação diminutiva e reversão de provisão é aumentativa, ambas reconhecidas no resultado, mesmo sendo estimativas.
+>
+> - Letra C: Errada; esses fatos são reconhecidos pelo regime de competência, no momento do fato gerador, sem depender de pagamento.
+>
+> - Letra D: Errada; classifica a depreciação como variação qualitativa sem efeito no resultado, mas ela reduz o patrimônio líquido e o resultado.
+>
+> - Letra E: Errada; inverte o efeito da reversão de provisão, que cancela uma despesa anterior e, por isso, aumenta o resultado.
+>
+> 💡 Depreciação diminui; reversão de provisão aumenta.
+>
 
 **Checklist de fixação**
 
@@ -1051,12 +1771,6 @@
 
 **Palavras-chave:** provisão · provisões · variação patrimonial diminutiva · obrigação presente · perda provável · confiabilidade · 2024 · passivos
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (7), 2026 (6) — total 13 |
-
 **O que a banca cobra**
 
 - ★ Provisão exige requisitos cumulativos: obrigação presente de evento passado, saída provável de recursos e estimativa confiável.
@@ -1074,9 +1788,55 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** Servidor da secretaria de fazenda (SEFA), Paulo, contador, consultou Fábio, também contador na SEFA, para esclarecer se determinado passivo constitui uma provisão. Nessa situação hipotética, é correto que Fábio informe que as provisões, diferentemente dos demais passivos, - A) apresentam incerteza quanto ao prazo ou valor. - B) ocorrem com regularidade. - C) são ajustes de valores contábeis. - D) têm alta previsibilidade. - E) somam montante pouco expressivo. **Gabarito:** A. **Justificativa:** Provisões são passivos com incerteza quanto ao prazo ou ao valor, e não regularidade ou previsibilidade.
+> **Questão — CEBRASPE / 2026**
+>
+> Servidor da secretaria de fazenda (SEFA), Paulo, contador, consultou Fábio, também contador na SEFA, para esclarecer se determinado passivo constitui uma provisão. Nessa situação hipotética, é correto que Fábio informe que as provisões, diferentemente dos demais passivos,
+>
+> - A) apresentam incerteza quanto ao prazo ou valor.
+>
+> - B) ocorrem com regularidade.
+>
+> - C) são ajustes de valores contábeis.
+>
+> - D) têm alta previsibilidade.
+>
+> - E) somam montante pouco expressivo.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> 📌 Provisões são passivos com ==incerteza== quanto ao prazo ou ao valor, e não ~~regularidade~~ ou previsibilidade.
+>
+> 🔑 provisões · passivos · incerteza · prazo ou valor
+>
+> 🪤 Regularidade, ajuste contábil e materialidade não distinguem provisões.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; regularidade de ocorrência não distingue provisões.
+>
+> - Letra C: Errada; provisões são passivos, não ajustes de valores contábeis.
+>
+> - Letra D: Errada; provisões têm baixa previsibilidade, por causa da incerteza.
+>
+> - Letra E: Errada; o montante pode ser expressivo e não define a provisão.
+>
 
-> **Questão — CEBRASPE / 2026:** No que se refere a provisões, estoques e créditos adicionais de ente público, julgue o item. Para o reconhecimento de provisão, deve haver obrigação presente, legal ou não formalizada, resultante de evento passado, probabilidade de saída de recursos para liquidar a obrigação e possibilidade de estimativa confiável do valor da obrigação. **Gabarito:** Certo. **Justificativa:** Provisão exige requisitos cumulativos: obrigação presente de evento passado, saída provável de recursos e estimativa confiável.
+> **Questão — CEBRASPE / 2026**
+>
+> No que se refere a provisões, estoques e créditos adicionais de ente público, julgue o item. Para o reconhecimento de provisão, deve haver obrigação presente, legal ou não formalizada, resultante de evento passado, probabilidade de saída de recursos para liquidar a obrigação e possibilidade de estimativa confiável do valor da obrigação.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> 📌 Provisão exige ==requisitos cumulativos==: obrigação presente de evento passado, saída provável de recursos e estimativa confiável.
+>
+> 🔑 obrigação presente · evento passado · estimativa confiável · provisão
+>
+> 🪤 A obrigação pode ser legal ou não formalizada, e os três requisitos valem juntos.
+>
 
 **Checklist de fixação**
 
@@ -1113,13 +1873,6 @@
 
 **Palavras-chave:** provisão · passivo contingente · passivo · notas explicativas · provável · passivos contingentes · possível · obrigação presente
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (22), 2026 (20), 2022 (1) — total 43 |
-| FGV | 2024 (2), 2023 (2), 2022 (2) — total 6 |
-
 **O que a banca cobra**
 
 - ★ Ativo contingente não é reconhecido; quando a entrada de benefícios é provável, divulga-se em notas a natureza e, se aplicável, a estimativa do efeito financeiro.
@@ -1137,9 +1890,75 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** No que diz respeito aos passivos contingentes, assinale a opção correta. - A) A natureza do saldo da conta de execução de passivos contingentes é devedora. - B) No anexo de metas fiscais, avaliam-se os passivos contingentes. - C) No anexo de riscos fiscais, são informadas as providências a serem tomadas na avaliação dos passivos contingentes. - D) Os passivos contingentes estão no plano de contas excluído das contas de controle. - E) Os passivos contingentes não afetam as contas públicas. **Gabarito:** C. **Justificativa:** O anexo de riscos fiscais traz as providências a tomar quanto aos passivos contingentes, e não o anexo de metas fiscais.
+> **Questão — CEBRASPE / 2026**
+>
+> No que diz respeito aos passivos contingentes, assinale a opção correta.
+>
+> - A) A natureza do saldo da conta de execução de passivos contingentes é devedora.
+>
+> - B) No anexo de metas fiscais, avaliam-se os passivos contingentes.
+>
+> - C) No anexo de riscos fiscais, são informadas as providências a serem tomadas na avaliação dos passivos contingentes.
+>
+> - D) Os passivos contingentes estão no plano de contas excluído das contas de controle.
+>
+> - E) Os passivos contingentes não afetam as contas públicas.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> 📌 O anexo de ==riscos fiscais== traz as providências a tomar quanto aos passivos contingentes, e não ~~o anexo de metas fiscais~~.
+>
+> 🔑 passivos contingentes · anexo de riscos fiscais · anexo de metas fiscais · contas de controle
+>
+> 🪤 Passivos contingentes afetam as contas públicas por seu risco fiscal, ainda que não reconhecidos.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; atribui natureza devedora à conta de execução, mas ela tem saldo credor, como contrapartida do controle devedor.
+>
+> - Letra B: Errada; atribui a avaliação ao anexo de metas fiscais, que trata de metas, e não de riscos e passivos contingentes.
+>
+> - Letra D: Errada; exclui os passivos contingentes das contas de controle, mas é nelas que são registrados.
+>
+> - Letra E: Errada; nega qualquer efeito nas contas públicas, embora a concretização do passivo possa gerar saída futura de recursos.
+>
 
-> **Questão — CEBRASPE / 2026:** Segundo a NBC TSP 03, o reconhecimento de provisões representa um desafio para as entidades públicas. As provisões se distinguem dos demais passivos porque - A) estão estritamente associadas a riscos contingentes. - B) derivam de apropriações por competência. - C) envolvem incerteza sobre o prazo ou o valor do desembolso. - D) consistem em ajustes com impacto no resultado do exercício. - E) decorrem de riscos legalmente assumidos. **Gabarito:** C. **Justificativa:** Provisões distinguem-se dos demais passivos pela incerteza quanto ao prazo ou ao valor do desembolso, e não por riscos contingentes ou apropriação.
+> **Questão — CEBRASPE / 2026**
+>
+> Segundo a NBC TSP 03, o reconhecimento de provisões representa um desafio para as entidades públicas. As provisões se distinguem dos demais passivos porque
+>
+> - A) estão estritamente associadas a riscos contingentes.
+>
+> - B) derivam de apropriações por competência.
+>
+> - C) envolvem incerteza sobre o prazo ou o valor do desembolso.
+>
+> - D) consistem em ajustes com impacto no resultado do exercício.
+>
+> - E) decorrem de riscos legalmente assumidos.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> 📌 Provisões distinguem-se dos demais passivos pela ==incerteza== quanto ao prazo ou ao valor do desembolso, e não ~~por riscos contingentes~~ ou apropriação.
+>
+> 🔑 provisões · demais passivos · incerteza · prazo ou o valor
+>
+> 🪤 Apropriações por competência (como férias a pagar) têm menor incerteza e não são provisões.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; os passivos contingentes é que se ligam a eventos incertos, não as provisões.
+>
+> - Letra B: Errada; apropriações por competência são passivos com menor incerteza, não provisões.
+>
+> - Letra D: Errada; impacto no resultado ocorre em outros passivos também e não distingue provisões.
+>
+> - Letra E: Errada; riscos legalmente assumidos não definem provisão.
+>
 
 **Checklist de fixação**
 
@@ -1196,9 +2015,33 @@
 
 **Como já foi cobrado**
 
-> **Questão inédita:** Acerca do tratamento contábil dos impostos e contribuições, julgue o item a seguir. As receitas de contribuições integram a categoria econômica das receitas correntes. **Gabarito:** Certo. **Justificativa:** As receitas de contribuições integram as receitas correntes, junto de tributária, patrimonial e outras.
+> **Questão inédita**
+>
+> Acerca do tratamento contábil dos impostos e contribuições, julgue o item a seguir. As receitas de contribuições integram a categoria econômica das receitas correntes.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 11** ▸ **§ 1º** · Lei 4.320/1964
+>
+> 📌 As receitas de ==contribuições== integram as ==receitas correntes==, junto de tributária, patrimonial e outras.
+>
+> 🔑 receitas de contribuições · categoria econômica · receitas correntes
+>
 
-> **Questão inédita:** Acerca do tratamento contábil dos impostos e contribuições, julgue o item a seguir. Os impostos devem ser reconhecidos como receita somente no momento da arrecadação em caixa. **Gabarito:** Errado. **Justificativa:** Imposto é reconhecido como receita no fato gerador, pelo regime de competência no aspecto patrimonial, e não somente na arrecadação em caixa.
+> **Questão inédita**
+>
+> Acerca do tratamento contábil dos impostos e contribuições, julgue o item a seguir. Os impostos devem ser reconhecidos como receita somente no momento da arrecadação em caixa.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> 📌 Imposto é reconhecido como receita no ==fato gerador==, pelo regime de competência no aspecto patrimonial, e ~~não somente na arrecadação em caixa~~.
+>
+> 🔑 impostos · reconhecidos como receita · arrecadação em caixa
+>
 
 **Checklist de fixação**
 
@@ -1243,12 +2086,6 @@
 
 **Palavras-chave:** direcionadores de custos · bases de rateio · custo · custos indiretos · sistema de custos · objetos de custos · custo do período · regime de competência
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (12), 2026 (6), 2024 (3) — total 21 |
-
 **O que a banca cobra**
 
 - ★ Custo é apurado pelo regime de competência, independentemente do momento da execução orçamentária.
@@ -1266,9 +2103,57 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** De acordo com o disposto no MIC, a comparabilidade - A) é atributo exclusivo das informações de natureza financeira, não se aplicando às informações gerenciais de custos. - B) dispensa uniformidade nos critérios de mensuração, pois diferenças metodológicas enriquecem a análise comparativa entre unidades. - C) impede a consideração de especificidades regionais e exige homogeneização absoluta das estruturas operacionais. - D) é qualidade intrínseca e isolada de cada item informacional, sendo aferida independentemente da existência de dados equivalentes para confronto. - E) exige a adoção de modelo padronizado de gerenciamento de custos quando houver análise comparativa entre entidades ou entre unidades organizacionais, a fim de assegurar consistência metodológica. **Gabarito:** E. **Justificativa:** A comparabilidade exige modelo padronizado de gerenciamento de custos na análise entre entidades ou unidades, para dar consistência metodológica, e não dispensa uniformidade.
+> **Questão — CEBRASPE / 2026**
+>
+> De acordo com o disposto no MIC, a comparabilidade
+>
+> - A) é atributo exclusivo das informações de natureza financeira, não se aplicando às informações gerenciais de custos.
+>
+> - B) dispensa uniformidade nos critérios de mensuração, pois diferenças metodológicas enriquecem a análise comparativa entre unidades.
+>
+> - C) impede a consideração de especificidades regionais e exige homogeneização absoluta das estruturas operacionais.
+>
+> - D) é qualidade intrínseca e isolada de cada item informacional, sendo aferida independentemente da existência de dados equivalentes para confronto.
+>
+> - E) exige a adoção de modelo padronizado de gerenciamento de custos quando houver análise comparativa entre entidades ou entre unidades organizacionais, a fim de assegurar consistência metodológica.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> 📌 A ==comparabilidade== exige modelo padronizado de gerenciamento de custos na análise entre entidades ou unidades, para dar consistência metodológica, e não ~~dispensa uniformidade~~.
+>
+> 🔑 comparabilidade · modelo padronizado · análise comparativa · consistência metodológica
+>
+> 🪤 Tratar comparabilidade como qualidade isolada de cada item.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a comparabilidade também se aplica às informações gerenciais de custos.
+>
+> - Letra B: Errada; a comparabilidade exige uniformidade nos critérios de mensuração.
+>
+> - Letra C: Errada; ela não exige homogeneização absoluta nem impede considerar especificidades.
+>
+> - Letra D: Errada; a comparabilidade é relacional e só se mede em confronto com dados equivalentes.
+>
+> 💡 Comparar exige medir do mesmo jeito.
+>
 
-> **Questão — CEBRASPE / 2026:** Em relação ao sistema de custos empregado na contabilidade pública, julgue o item seguinte. As matérias-primas adquiridas para suprir o uso futuro nos processos industriais constituem custos desses processos, distinguindo-se dos investimentos efetuados. **Gabarito:** Errado. **Justificativa:** Matéria-prima comprada para uso futuro é investimento (estoque) e não custo; só vira custo quando consumida no processo.
+> **Questão — CEBRASPE / 2026**
+>
+> Em relação ao sistema de custos empregado na contabilidade pública, julgue o item seguinte. As matérias-primas adquiridas para suprir o uso futuro nos processos industriais constituem custos desses processos, distinguindo-se dos investimentos efetuados.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> 📌 Matéria-prima comprada para uso futuro é ==investimento== (estoque) e não ~~custo~~; só vira custo quando consumida no processo.
+>
+> 🔑 matérias-primas · uso futuro · investimentos
+>
+> 💡 Comprou e guardou: investimento. Consumiu: custo.
+>
 
 **Checklist de fixação**
 
@@ -1298,12 +2183,6 @@
 
 **Palavras-chave:** lei n.º 4.320/1964 · lei de responsabilidade fiscal · sistema de custos · apuração de custos · serviços industriais · secretaria do tesouro nacional · contabilidade de custos · projetos e atividades
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (5) — total 5 |
-
 **O que a banca cobra**
 
 - ★ A Lei 4.320/1964 já previa custos dos serviços industriais e a portaria da STN instituiu o sistema federal; a LRF exige o sistema, não o tornou facultativo.
@@ -1321,9 +2200,55 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** No que diz respeito ao sistema de custos no setor público, assinale a opção correta. - A) Aspectos legais não influenciam o sistema de custos, que se constitui de informações gerenciais. - B) O sistema de custos não se aplica a todo o setor público por ausência de finalidade lucrativa. - C) A terminologia de custos se aplica a bens públicos, mas não a serviços públicos, devido à impossibilidade de divisibilidade destes. - D) No sistema de custos, os custos e as despesas orçamentárias obedecem aos mesmos critérios de mensuração e apropriação. - E) A informação de custos deve apoiar planejamento, orçamento, avaliação de desempenho e transparência. **Gabarito:** E. **Justificativa:** A informação de custos deve apoiar planejamento, orçamento, avaliação de desempenho e transparência, e não ser alheia aos aspectos legais.
+> **Questão — CEBRASPE / 2026**
+>
+> No que diz respeito ao sistema de custos no setor público, assinale a opção correta.
+>
+> - A) Aspectos legais não influenciam o sistema de custos, que se constitui de informações gerenciais.
+>
+> - B) O sistema de custos não se aplica a todo o setor público por ausência de finalidade lucrativa.
+>
+> - C) A terminologia de custos se aplica a bens públicos, mas não a serviços públicos, devido à impossibilidade de divisibilidade destes.
+>
+> - D) No sistema de custos, os custos e as despesas orçamentárias obedecem aos mesmos critérios de mensuração e apropriação.
+>
+> - E) A informação de custos deve apoiar planejamento, orçamento, avaliação de desempenho e transparência.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> 📌 A informação de custos deve ==apoiar== planejamento, orçamento, avaliação de desempenho e transparência, e não ~~ser alheia aos aspectos legais~~.
+>
+> 🔑 sistema de custos · planejamento · avaliação de desempenho · transparência
+>
+> 🪤 As demais afirmam exclusões ou identidades que o sistema de custos não tem.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; aspectos legais influenciam o sistema, como a LRF e a Lei 4.320/1964.
+>
+> - Letra B: Errada; o sistema se aplica a todo o setor público, e a falta de lucro não o afasta.
+>
+> - Letra C: Errada; a terminologia de custos se aplica também aos serviços públicos.
+>
+> - Letra D: Errada; custos e despesas orçamentárias têm critérios distintos, pois custos seguem a competência.
+>
 
-> **Questão — CEBRASPE / 2026:** Em relação ao sistema de custos empregado na contabilidade pública, julgue o item seguinte. A Lei n.º 4.320/1964 tornou obrigatória a contabilidade de custos para todos os projetos e atividades da área pública. **Gabarito:** Errado. **Justificativa:** A Lei 4.320/1964 tratou de custos nos serviços industriais, e não para todos os projetos e atividades da área pública.
+> **Questão — CEBRASPE / 2026**
+>
+> Em relação ao sistema de custos empregado na contabilidade pública, julgue o item seguinte. A Lei n.º 4.320/1964 tornou obrigatória a contabilidade de custos para todos os projetos e atividades da área pública.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 99** · Lei 4.320/1964
+>
+> 📌 A Lei 4.320/1964 tratou de custos nos ==serviços industriais==, e não ~~para todos os projetos e atividades~~ da área pública.
+>
+> 🔑 Lei n.º 4.320/1964 · contabilidade de custos · projetos e atividades · área pública
+>
 
 **Checklist de fixação**
 
@@ -1355,12 +2280,6 @@
 
 **Palavras-chave:** siafi · sistema de informação de custos · direcionador de custo · causa e efeito · custos indiretos · custo do período · objetos de custos · siape
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (8), 2024 (6), 2026 (5) — total 19 |
-
 **O que a banca cobra**
 
 - ★ Direcionador de custo estabelece causa e efeito na alocação de custos indiretos e é priorizado sobre bases de rateio, de caráter residual.
@@ -1378,9 +2297,79 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** De acordo com o disposto no MIC, o sistema de informação de custos (SIC/TG) - A) dispensa atualização nos sistemas de origem para refletir novos dados. - B) permite que o usuário altere diretamente os dados contábeis originais para fins de ajuste gerencial. - C) é sistema de informação transacional que aceita lançamentos diretos de custos. - D) combina atributos e métricas para a geração de informação de custos, mas não permite alterações nos dados originais. - E) substitui integralmente os sistemas estruturantes de origem com acesso a todos os seus dados. **Gabarito:** D. **Justificativa:** O sistema de informação de custos combina atributos e métricas para gerar informação de custos e não altera os dados originais, e não aceita lançamentos diretos.
+> **Questão — CEBRASPE / 2026**
+>
+> De acordo com o disposto no MIC, o sistema de informação de custos (SIC/TG)
+>
+> - A) dispensa atualização nos sistemas de origem para refletir novos dados.
+>
+> - B) permite que o usuário altere diretamente os dados contábeis originais para fins de ajuste gerencial.
+>
+> - C) é sistema de informação transacional que aceita lançamentos diretos de custos.
+>
+> - D) combina atributos e métricas para a geração de informação de custos, mas não permite alterações nos dados originais.
+>
+> - E) substitui integralmente os sistemas estruturantes de origem com acesso a todos os seus dados.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> 📌 O sistema de informação de custos ==combina== atributos e métricas para gerar informação de custos e não altera os dados originais, e não ~~aceita lançamentos diretos~~.
+>
+> 🔑 sistema de informação de custos · atributos · métricas · dados originais
+>
+> 🪤 Achar que o sistema de custos é transacional e altera dados contábeis.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; afirma que o sistema dispensa atualização, mas ele depende dos dados dos sistemas de origem, que precisam estar atualizados.
+>
+> - Letra B: Errada; permite ao usuário alterar dados contábeis originais, o que o sistema não admite, pois apenas combina e apresenta as informações.
+>
+> - Letra C: Errada; classifica-o como transacional com lançamentos diretos, mas ele é um sistema de informação gerencial que não recebe lançamentos.
+>
+> - Letra E: Errada; diz que substitui os sistemas estruturantes, mas ele os complementa extraindo dados, sem acesso integral nem substituição.
+>
+> 💡 Sistema de custos só lê: ajustes são feitos na origem.
+>
 
-> **Questão — CEBRASPE / 2026:** Considerando as disposições da NBC TSP 34, referente aos custos no setor público, assinale a opção correta. - A) Entre os objetivos do sistema de custos está principalmente o controle dos gastos da própria entidade, não estando prevista a comparação de seus custos com os de outras entidades públicas ou privadas. - B) A geração das informações de custo é da responsabilidade do profissional da contabilidade, enquanto a integridade e a fidedignidade das informações extraídas das bases de dados de origem são de responsabilidade dos gestores das transações registradas nos sistemas integrados ao sistema de informação de custos. - C) A administração da entidade deve utilizar apenas um método de custeio, definido pela própria NBC TSP 34, independentemente das necessidades da entidade e de seu ambiente operacional. - D) As informações de custo devem ser rastreáveis à fonte de dados de origem, exc **Gabarito:** B. **Justificativa:** A geração das informações de custo cabe ao contador, e a integridade e fidedignidade dos dados de origem cabem aos gestores das transações, e não ao contador.
+> **Questão — CEBRASPE / 2026**
+>
+> Considerando as disposições da NBC TSP 34, referente aos custos no setor público, assinale a opção correta.
+>
+> - A) Entre os objetivos do sistema de custos está principalmente o controle dos gastos da própria entidade, não estando prevista a comparação de seus custos com os de outras entidades públicas ou privadas.
+>
+> - B) A geração das informações de custo é da responsabilidade do profissional da contabilidade, enquanto a integridade e a fidedignidade das informações extraídas das bases de dados de origem são de responsabilidade dos gestores das transações registradas nos sistemas integrados ao sistema de informação de custos.
+>
+> - C) A administração da entidade deve utilizar apenas um método de custeio, definido pela própria NBC TSP 34, independentemente das necessidades da entidade e de seu ambiente operacional.
+>
+> - D) As informações de custo devem ser rastreáveis à fonte de dados de origem, exceto quando apresentadas por meio de diferentes métodos de custeio ou bases de mensuração.
+>
+> - E) Na definição dos centros de responsabilidade, a entidade deve considerar predominantemente os custos associados às atividades desenvolvidas, independentemente de sua estrutura organizacional e das unidades responsáveis.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> 📌 A geração das informações de custo cabe ao ==contador==, e a integridade e fidedignidade dos dados de origem cabem aos ==gestores== das transações, e não ~~ao contador~~.
+>
+> 🔑 NBC TSP 34 · profissional da contabilidade · gestores · fidedignidade
+>
+> 🪤 A alternativa mistura a divisão de responsabilidades entre contador e gestores com restrições inexistentes na norma.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; a norma prevê também a comparação de custos com outras entidades.
+>
+> - Letra C: Errada; a entidade escolhe o método conforme suas necessidades, e a norma não impõe um único.
+>
+> - Letra D: Errada; a rastreabilidade à fonte é exigida sem a exceção citada.
+>
+> - Letra E: Errada; os centros de responsabilidade consideram a estrutura organizacional e as unidades responsáveis.
+>
+> 💡 Contador gera a informação; gestor responde pela origem dos dados.
+>
 
 **Checklist de fixação**
 
@@ -1410,12 +2399,6 @@
 
 **Palavras-chave:** relevância · informação de custos · custo variável · tempestividade · volume de atividades · relação direta · representação fidedigna · comparabilidade
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (3), 2025 (3), 2024 (1) — total 7 |
-
 **O que a banca cobra**
 
 - ★ Custo variável guarda relação direta com o volume de atividades realizadas.
@@ -1433,9 +2416,55 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** Para fins de gestão de custos, ganha especial relevância o conceito de custo variável, previsto no Manual de Informações do Sistema de Custos do Governo Federal. Considerada a relevância do conceito de custo variável, assinale a opção em que o referido conceito é corretamente apresentado. - A) custo que só varia ante expressiva variação do volume de atividades realizadas - B) custo que provoca consumo ou utilização de recursos para a geração de bens ou serviços - C) custo que exige direcionadores de custos para a realização da alocação dos objetos de custeio - D) custo identificado e apropriado direta e objetivamente ao objeto de custo - E) custo que guarda relação direta com o volume de atividades realizadas **Gabarito:** E. **Justificativa:** Custo variável guarda relação direta com o volume de atividades realizadas.
+> **Questão — CEBRASPE / 2026**
+>
+> Para fins de gestão de custos, ganha especial relevância o conceito de custo variável, previsto no Manual de Informações do Sistema de Custos do Governo Federal. Considerada a relevância do conceito de custo variável, assinale a opção em que o referido conceito é corretamente apresentado.
+>
+> - A) custo que só varia ante expressiva variação do volume de atividades realizadas
+>
+> - B) custo que provoca consumo ou utilização de recursos para a geração de bens ou serviços
+>
+> - C) custo que exige direcionadores de custos para a realização da alocação dos objetos de custeio
+>
+> - D) custo identificado e apropriado direta e objetivamente ao objeto de custo
+>
+> - E) custo que guarda relação direta com o volume de atividades realizadas
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> 📌 Custo ==variável== guarda relação direta com o volume de atividades realizadas.
+>
+> 🔑 custo variável · volume de atividades · relação direta
+>
+> 🪤 Outras opções definem custo, custo indireto e custo direto.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; custo variável acompanha o volume, e não varia só diante de variação expressiva.
+>
+> - Letra B: Errada; descreve o conceito geral de custo, não o variável.
+>
+> - Letra C: Errada; descreve custo indireto, que exige direcionadores.
+>
+> - Letra D: Errada; descreve custo direto, apropriado direta e objetivamente.
+>
+> 💡 Variável varia com o volume.
+>
 
-> **Questão — CEBRASPE / 2026:** Acerca da apuração de custos no setor público e do plano de contas aplicado ao setor público (PCASP), julgue o item a seguir. Para ser útil e compreensível ao usuário, a informação de custos deve levar em consideração as características qualitativas de relevância, representação fidedigna e comparabilidade. **Gabarito:** Certo. **Justificativa:** A informação de custos útil e compreensível considera relevância, representação fidedigna e comparabilidade.
+> **Questão — CEBRASPE / 2026**
+>
+> Acerca da apuração de custos no setor público e do plano de contas aplicado ao setor público (PCASP), julgue o item a seguir. Para ser útil e compreensível ao usuário, a informação de custos deve levar em consideração as características qualitativas de relevância, representação fidedigna e comparabilidade.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> 📌 A informação de custos útil e compreensível considera ==relevância==, ==representação fidedigna== e comparabilidade.
+>
+> 🔑 relevância · representação fidedigna · comparabilidade · informação de custos
+>
 
 **Checklist de fixação**
 
@@ -1467,12 +2496,6 @@
 
 **Palavras-chave:** desembolso · pagamento · gasto · valor total · volume de produção · custo indireto · perda · custo direto
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (2), 2024 (1) — total 3 |
-
 **O que a banca cobra**
 
 - ★ Gasto não mensurável por rota é custo indireto; pneus roubados são perda; lubrificante identificado é custo direto; caminhões são investimento, e não custo variável.
@@ -1490,9 +2513,79 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** No âmbito da contabilidade de custos aplicada ao setor público, desembolso é conceituado como - A) o registro contábil do consumo de recursos, independentemente do momento em que ocorra a movimentação financeira. - B) o conjunto de bens ou direitos reconhecidos no ativo em função dos benefícios futuros esperados. - C) o pagamento resultante do gasto. - D) o consumo ou a utilização de recursos para a geração de bens ou serviços. - E) o dispêndio de um ativo ou a criação de um passivo, estando ou não relacionado à obtenção de um bem ou serviço. **Gabarito:** C. **Justificativa:** Desembolso é o pagamento resultante do gasto, ou seja, a saída financeira, e não o consumo nem o registro do gasto.
+> **Questão — CEBRASPE / 2026**
+>
+> No âmbito da contabilidade de custos aplicada ao setor público, desembolso é conceituado como
+>
+> - A) o registro contábil do consumo de recursos, independentemente do momento em que ocorra a movimentação financeira.
+>
+> - B) o conjunto de bens ou direitos reconhecidos no ativo em função dos benefícios futuros esperados.
+>
+> - C) o pagamento resultante do gasto.
+>
+> - D) o consumo ou a utilização de recursos para a geração de bens ou serviços.
+>
+> - E) o dispêndio de um ativo ou a criação de um passivo, estando ou não relacionado à obtenção de um bem ou serviço.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> 📌 ==Desembolso== é o ==pagamento== resultante do gasto, ou seja, a saída financeira, e não ~~o consumo~~ nem o registro do gasto.
+>
+> 🔑 desembolso · pagamento · gasto
+>
+> 🪤 Confunde-se desembolso (financeiro) com custo (consumo) e com gasto (dispêndio).
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; descreve o custo ou a despesa, que é o consumo, sem relação com o pagamento.
+>
+> - Letra B: Errada; conceito de ativo, ligado a benefícios futuros, e não de desembolso.
+>
+> - Letra D: Errada; é o conceito de custo, consumo de recursos para gerar bens ou serviços.
+>
+> - Letra E: Errada; é o conceito de gasto, dispêndio que cria passivo ou reduz ativo.
+>
+> 💡 Desembolso = dinheiro saindo; custo = consumo; gasto = compromisso.
+>
 
-> **Questão — CEBRASPE / 2026:** A secretaria estadual de logística de um ente federado está aprimorando seu modelo de gerenciamento de custos para medir o desempenho de sua frota de veículos. A equipe de contabilidade está revisando a classificação dos seguintes eventos no período de referência. I gastos com combustível e manutenção, não sendo possível medir com precisão o quanto foi consumido por cada rota de veículo (objeto de custo) II pneus roubados em um depósito, o que não contribuiu para a geração do serviço de transporte III gastos com lubrificantes, sendo que é possível identificar a quantidade exata aplicada em cada veículo em cada ordem de serviço de manutenção IV aquisição de dois novos caminhões para a frota Tendo como base a terminologia de custos no setor público, assinale a opção correta. - A) O evento I é custo indireto; o evento II é custo variável; o evento III é custo direto; e o evento IV é investi **Gabarito:** B. **Justificativa:** Gasto não mensurável por rota é custo indireto; pneus roubados são perda; lubrificante identificado é custo direto; caminhões são investimento, e não custo variável.
+> **Questão — CEBRASPE / 2026**
+>
+> A secretaria estadual de logística de um ente federado está aprimorando seu modelo de gerenciamento de custos para medir o desempenho de sua frota de veículos. A equipe de contabilidade está revisando a classificação dos seguintes eventos no período de referência. I gastos com combustível e manutenção, não sendo possível medir com precisão o quanto foi consumido por cada rota de veículo (objeto de custo) II pneus roubados em um depósito, o que não contribuiu para a geração do serviço de transporte III gastos com lubrificantes, sendo que é possível identificar a quantidade exata aplicada em cada veículo em cada ordem de serviço de manutenção IV aquisição de dois novos caminhões para a frota Tendo como base a terminologia de custos no setor público, assinale a opção correta.
+>
+> - A) O evento I é custo indireto; o evento II é custo variável; o evento III é custo direto; e o evento IV é investimento.
+>
+> - B) O evento I é custo indireto; o evento II é perda; o evento III é custo direto; e o evento IV é investimento.
+>
+> - C) O evento I é custo direto; o evento II é perda; o evento III é custo indireto; e o evento IV é gasto.
+>
+> - D) O evento I é custo fixo; o evento II é desembolso; o evento III é custo variável; e o evento IV é custo finalístico.
+>
+> - E) O evento I é custo de suporte; o evento II é perda; o evento III é custo fixo; e o evento IV é custo direto.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> 📌 Gasto não mensurável por rota é custo ==indireto==; pneus roubados são ==perda==; lubrificante identificado é custo direto; caminhões são investimento, e não ~~custo variável~~.
+>
+> 🔑 custo indireto · perda · custo direto · investimento
+>
+> 🪤 Confundir perda (sem contribuir para o serviço) com custo ou desembolso.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; pneus roubados são perda, pois não contribuíram para o serviço, e não custo variável.
+>
+> - Letra C: Errada; o custo de combustível não mensurável por rota é indireto, e o lubrificante identificado é direto, ao contrário do indicado.
+>
+> - Letra D: Errada; os rótulos não se aplicam: os pneus roubados são perda, não desembolso, e os caminhões são investimento.
+>
+> - Letra E: Errada; o evento IV é investimento, não custo direto, e o evento III é custo direto, não fixo.
+>
+> 💡 Mede com precisão = direto; senão, indireto.
+>
 
 **Checklist de fixação**
 
@@ -1537,12 +2630,6 @@
 
 **Palavras-chave:** pcasp · regras de integridade · contrapartida · classe 6 · natureza de informação de controle · natureza patrimonial · conta de ativo · classe 5
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (25), 2026 (20) — total 45 |
-
 **O que a banca cobra**
 
 - ★ Na natureza orçamentária a arrecadação é lançada nas classes 5 e 6 (receita a realizar e realizada); classe 7 é de controle, não orçamentária.
@@ -1560,9 +2647,77 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** No que se refere à natureza da informação contábil na estrutura do Plano de Contas Aplicado ao Setor Público (PCASP), assinale a opção correta. - A) Depreciações e provisões devem ser reconhecidas na natureza orçamentária. - B) As contas patrimoniais não integram o PCASP, pois são tratadas por plano societário próprio, e, portanto, não são registradas em nenhuma das naturezas de informação contábil previstas no PCASP. - C) A natureza de informação de controle não admite registro por partidas dobradas. - D) As naturezas da informação contábil previstas no PCASP são patrimonial, orçamentária e de controle, e os fatos devem ser reconhecidos na natureza pertinente ao seu escopo, podendo haver registros simultâneos quando o evento tiver dimensões distintas. - E) A natureza de compensação substituiu, na versão mais recente do PCASP, a natureza de controle, devendo registrar os compromissos orç **Gabarito:** D. **Justificativa:** O PCASP tem três naturezas (patrimonial, orçamentária e de controle) e o fato vai à natureza pertinente, com registros simultâneos quando houver dimensões distintas, e não natureza de compensação.
+> **Questão — CEBRASPE / 2026**
+>
+> No que se refere à natureza da informação contábil na estrutura do Plano de Contas Aplicado ao Setor Público (PCASP), assinale a opção correta.
+>
+> - A) Depreciações e provisões devem ser reconhecidas na natureza orçamentária.
+>
+> - B) As contas patrimoniais não integram o PCASP, pois são tratadas por plano societário próprio, e, portanto, não são registradas em nenhuma das naturezas de informação contábil previstas no PCASP.
+>
+> - C) A natureza de informação de controle não admite registro por partidas dobradas.
+>
+> - D) As naturezas da informação contábil previstas no PCASP são patrimonial, orçamentária e de controle, e os fatos devem ser reconhecidos na natureza pertinente ao seu escopo, podendo haver registros simultâneos quando o evento tiver dimensões distintas.
+>
+> - E) A natureza de compensação substituiu, na versão mais recente do PCASP, a natureza de controle, devendo registrar os compromissos orçamentários da entidade.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> 📌 O PCASP tem três naturezas (patrimonial, orçamentária e de controle) e o fato vai à natureza pertinente, com registros simultâneos quando houver ==dimensões== distintas, e não ~~natureza de compensação~~.
+>
+> 🔑 natureza da informação contábil · patrimonial · orçamentária · controle
+>
+> 🪤 Dizer que depreciação é orçamentária ou que controle não usa partidas dobradas.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; depreciação e provisões são fatos patrimoniais.
+>
+> - Letra B: Errada; contas patrimoniais integram o PCASP, na natureza patrimonial.
+>
+> - Letra C: Errada; a natureza de controle também usa partidas dobradas.
+>
+> - Letra E: Errada; não existe natureza de compensação substituindo a de controle.
+>
+> 💡 Três naturezas, registro simultâneo permitido.
+>
 
-> **Questão — CEBRASPE / 2026:** De acordo como PCASP, as operações de registro da execução do orçamento, apuração de custos da atividade de fiscalização ambiental e apropriação de juros a pagar pertencem, respectivamente, às classes de contas - A) 6 – execução do planejamento, 8 – controles credores e 8 –controles credores. - B) 3 – variações patrimoniais diminutivas, 3 – variações patrimoniais diminutivas e 7 – controles devedores. - C) 3 – variações patrimoniais diminutivas, 7 – controles devedores 3 – variações patrimoniais diminutivas. - D) 6 – controles da execução do planejamento e orçamento, 8 –controles credores e 3 – variações patrimoniais diminutivas. - E) 6 – controles da execução do planejamento e orçamento, 3 –variações patrimoniais diminutivas e 8 – controles credores. **Gabarito:** D. **Justificativa:** Execução do orçamento é classe 6; apuração de custos é classe 8 (controles credores); juros a pagar são classe 3 (VPD).
+> **Questão — CEBRASPE / 2026**
+>
+> De acordo como PCASP, as operações de registro da execução do orçamento, apuração de custos da atividade de fiscalização ambiental e apropriação de juros a pagar pertencem, respectivamente, às classes de contas
+>
+> - A) 6 – execução do planejamento, 8 – controles credores e 8 –controles credores.
+>
+> - B) 3 – variações patrimoniais diminutivas, 3 – variações patrimoniais diminutivas e 7 – controles devedores.
+>
+> - C) 3 – variações patrimoniais diminutivas, 7 – controles devedores 3 – variações patrimoniais diminutivas.
+>
+> - D) 6 – controles da execução do planejamento e orçamento, 8 –controles credores e 3 – variações patrimoniais diminutivas.
+>
+> - E) 6 – controles da execução do planejamento e orçamento, 3 –variações patrimoniais diminutivas e 8 – controles credores.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> 📌 Execução do orçamento é classe 6; apuração de custos é classe 8 (==controles credores==); juros a pagar são classe 3 (VPD).
+>
+> 🔑 classes de contas · execução do orçamento · apuração de custos · juros a pagar
+>
+> 🪤 Custos ficam no controle, não na VPD.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; põe a execução do orçamento na classe 6 sem nomear corretamente, mas classifica os juros a pagar em controles credores, quando são variação patrimonial diminutiva.
+>
+> - Letra B: Errada; coloca a execução do orçamento em VPD, quando é classe 6, e os juros a pagar em controles devedores, quando são VPD.
+>
+> - Letra C: Errada; coloca a execução do orçamento em VPD e a apuração de custos em controles devedores, quando são classes 6 e 8.
+>
+> - Letra E: Errada; coloca a apuração de custos em VPD e os juros a pagar em controles credores, invertendo as classes 8 e 3.
+>
 
 **Checklist de fixação**
 
@@ -1602,13 +2757,6 @@
 
 **Palavras-chave:** balanço orçamentário · resultado orçamentário · restos a pagar · despesa empenhada · superavitário · superávit financeiro · previsão atualizada da receita · créditos adicionais
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (26), 2024 (21), 2026 (20) — total 67 |
-| Elaboração própria | 2010 (1) — total 1 |
-
 **O que a banca cobra**
 
 - ★ O balanço orçamentário confronta receitas e despesas previstas com as realizadas.
@@ -1626,9 +2774,37 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** Julgue o item seguinte, relativo à contabilidade pública brasileira. O balanço orçamentário é composto por um único quadro, denominado quadro principal. **Gabarito:** Errado. **Justificativa:** Balanço orçamentário tem quadro principal e também quadros de restos a pagar processados e não processados, e não um único quadro.
+> **Questão — CEBRASPE / 2026**
+>
+> Julgue o item seguinte, relativo à contabilidade pública brasileira. O balanço orçamentário é composto por um único quadro, denominado quadro principal.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> 📌 Balanço orçamentário tem ==quadro principal== e também quadros de restos a pagar processados e não processados, e não ~~um único quadro~~.
+>
+> 🔑 balanço orçamentário · quadro principal · único quadro
+>
 
-> **Questão — CEBRASPE / 2026:** Acerca das demonstrações contábeis aplicadas ao setor público e ao processo de consolidação dessas demonstrações, julgue o item seguinte. No balanço orçamentário, as receitas realizadas correspondem às efetivamente arrecadadas pelo ente público durante o exercício financeiro. **Gabarito:** Certo. **Justificativa:** As receitas realizadas no balanço orçamentário são as efetivamente arrecadadas no exercício.
+> **Questão — CEBRASPE / 2026**
+>
+> Acerca das demonstrações contábeis aplicadas ao setor público e ao processo de consolidação dessas demonstrações, julgue o item seguinte. No balanço orçamentário, as receitas realizadas correspondem às efetivamente arrecadadas pelo ente público durante o exercício financeiro.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 102** · Lei 4.320/1964
+>
+> 📌 As receitas ==realizadas== no balanço orçamentário são as efetivamente arrecadadas no exercício.
+>
+> 🔑 balanço orçamentário · receitas realizadas · efetivamente arrecadadas
+>
+> 🪤 Receita realizada é a arrecadada, e não a lançada ou prevista.
+>
+> 💡 Realizada = arrecadada.
+>
 
 **Checklist de fixação**
 
@@ -1667,13 +2843,6 @@
 
 **Palavras-chave:** balanço financeiro · resultado financeiro · restos a pagar · superávit financeiro · superavitário · saldos em espécie · extraorçamentários · créditos adicionais
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (16), 2024 (13), 2026 (7) — total 36 |
-| Gran Cursos Online | 2026 (1) — total 1 |
-
 **O que a banca cobra**
 
 - ★ O balanço financeiro apura o resultado financeiro; o superávit financeiro que lastreia créditos adicionais é apurado no balanço patrimonial.
@@ -1691,9 +2860,59 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** De acordo com o disposto no MCASP, a finalidade do balanço financeiro é - A) evidenciar a movimentação financeira do exercício, possibilitando a apuração do resultado financeiro, que não se confunde com superávit financeiro. - B) evidenciar exclusivamente as entradas e saídas de caixa, sem qualquer apuração de resultado. - C) apurar o resultado primário do exercício, mediante confronto entre receitas e despesas primárias. - D) demonstrar o superávit ou déficit financeiro do exercício, que constitui seu objetivo principal e fundamento para a abertura de créditos adicionais. - E) evidenciar as receitas e despesas sob o enfoque patrimonial para a apuração do resultado patrimonial do exercício. **Gabarito:** A. **Justificativa:** O balanço financeiro evidencia a movimentação financeira do exercício e apura o resultado financeiro, que não se confunde com superávit financeiro.
+> **Questão — CEBRASPE / 2026**
+>
+> De acordo com o disposto no MCASP, a finalidade do balanço financeiro é
+>
+> - A) evidenciar a movimentação financeira do exercício, possibilitando a apuração do resultado financeiro, que não se confunde com superávit financeiro.
+>
+> - B) evidenciar exclusivamente as entradas e saídas de caixa, sem qualquer apuração de resultado.
+>
+> - C) apurar o resultado primário do exercício, mediante confronto entre receitas e despesas primárias.
+>
+> - D) demonstrar o superávit ou déficit financeiro do exercício, que constitui seu objetivo principal e fundamento para a abertura de créditos adicionais.
+>
+> - E) evidenciar as receitas e despesas sob o enfoque patrimonial para a apuração do resultado patrimonial do exercício.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 103** · Lei 4.320/1964
+>
+> 📌 O balanço financeiro ==evidencia a movimentação financeira== do exercício e apura o ==resultado financeiro==, que não se confunde com superávit financeiro.
+>
+> 🔑 balanço financeiro · movimentação financeira · resultado financeiro · superávit financeiro
+>
+> 🪤 Alternativas misturam resultado financeiro com superávit financeiro, resultado primário e resultado patrimonial.
+>
+> ⚠️ ERROS
+>
+> - Letra B: Errada; o balanço financeiro apura o resultado financeiro do exercício, além de evidenciar entradas e saídas.
+>
+> - Letra C: Errada; resultado primário pertence ao enfoque fiscal, não ao balanço financeiro.
+>
+> - Letra D: Errada; o superávit financeiro é apurado no balanço patrimonial e é ele que lastreia os créditos adicionais.
+>
+> - Letra E: Errada; o enfoque patrimonial e o resultado patrimonial pertencem à demonstração das variações patrimoniais.
+>
 
-> **Questão — CEBRASPE / 2026:** Acerca da estrutura do plano de contas aplicado ao setor público (PCASP) e das demonstrações contábeis aplicadas ao setor público, julgue o item a seguir. O balanço financeiro evidencia ingressos e dispêndios orçamentários e extraorçamentários, bem como os saldos em espécie do exercício anterior e do exercício corrente. **Gabarito:** Certo. **Justificativa:** O balanço financeiro evidencia ingressos e dispêndios orçamentários e extraorçamentários e os saldos em espécie do exercício anterior e do seguinte.
+> **Questão — CEBRASPE / 2026**
+>
+> Acerca da estrutura do plano de contas aplicado ao setor público (PCASP) e das demonstrações contábeis aplicadas ao setor público, julgue o item a seguir. O balanço financeiro evidencia ingressos e dispêndios orçamentários e extraorçamentários, bem como os saldos em espécie do exercício anterior e do exercício corrente.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 103** · Lei 4.320/1964
+>
+> 📌 O balanço financeiro evidencia ingressos e dispêndios ==orçamentários e extraorçamentários== e os ==saldos em espécie== do exercício anterior e do seguinte.
+>
+> 🔑 balanço financeiro · ingressos e dispêndios · extraorçamentários · saldos em espécie
+>
+> 💡 BF: receita, despesa, extra e saldos.
+>
 
 **Checklist de fixação**
 
@@ -1742,14 +2961,6 @@
 
 **Palavras-chave:** resultado patrimonial · demonstração das variações patrimoniais · variações patrimoniais aumentativas · variações patrimoniais diminutivas · execução orçamentária · indicador de desempenho · saldo patrimonial · variações patrimoniais
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (11), 2025 (5), 2024 (4) — total 20 |
-| FGV | 2025 (5), 2026 (3) — total 8 |
-| Instituto ACCESS | 2026 (1), 2025 (1) — total 2 |
-
 **O que a banca cobra**
 
 - ★ A DVP indica o resultado patrimonial e evidencia as alterações, resultantes ou independentes da execução orçamentária, no patrimônio e não no caixa.
@@ -1767,9 +2978,59 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** De acordo com o enfoque patrimonial da contabilidade pública, a apuração do resultado patrimonial do exercício decorre - A) do saldo financeiro disponível ao final do exercício, apurado no balanço financeiro. - B) do confronto entre receitas arrecadadas e despesas empenhadas no orçamento anual. - C) da diferença entre ingressos e desembolsos financeiros registrados no período. - D) do total de despesas orçamentárias liquidadas no exercício. - E) do confronto entre as variações patrimoniais aumentativas e as variações patrimoniais diminutivas. **Gabarito:** E. **Justificativa:** O resultado patrimonial decorre do confronto entre VPA e VPD do período, e não de fluxos financeiros ou orçamentários.
+> **Questão — CEBRASPE / 2026**
+>
+> De acordo com o enfoque patrimonial da contabilidade pública, a apuração do resultado patrimonial do exercício decorre
+>
+> - A) do saldo financeiro disponível ao final do exercício, apurado no balanço financeiro.
+>
+> - B) do confronto entre receitas arrecadadas e despesas empenhadas no orçamento anual.
+>
+> - C) da diferença entre ingressos e desembolsos financeiros registrados no período.
+>
+> - D) do total de despesas orçamentárias liquidadas no exercício.
+>
+> - E) do confronto entre as variações patrimoniais aumentativas e as variações patrimoniais diminutivas.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> 📌 O resultado patrimonial decorre do confronto entre ==VPA e VPD== do período, e não ~~de fluxos financeiros ou orçamentários~~.
+>
+> 🔑 resultado patrimonial · variações patrimoniais aumentativas · variações patrimoniais diminutivas
+>
+> 🪤 Fluxos financeiros e orçamentários pertencem a outras demonstrações, como balanço financeiro e orçamentário.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; saldo financeiro refere-se ao balanço financeiro, e não ao resultado patrimonial.
+>
+> - Letra B: Errada; confronta receita e despesa orçamentárias, enfoque orçamentário.
+>
+> - Letra C: Errada; trata de fluxo financeiro, e não do resultado patrimonial.
+>
+> - Letra D: Errada; despesa orçamentária liquidada é conceito orçamentário e não apura resultado patrimonial.
+>
+> 💡 VPA menos VPD.
+>
 
-> **Questão — CEBRASPE / 2026:** No que se refere à composição do patrimônio público, julgue o item que se seguem. O resultado patrimonial integra o saldo patrimonial do exercício em que foi apurado. **Gabarito:** Certo. **Justificativa:** O resultado patrimonial do exercício, apurado pela diferença entre VPA e VPD, integra o saldo patrimonial do exercício em que foi apurado.
+> **Questão — CEBRASPE / 2026**
+>
+> No que se refere à composição do patrimônio público, julgue o item que se seguem. O resultado patrimonial integra o saldo patrimonial do exercício em que foi apurado.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> 📌 O ==resultado patrimonial== do exercício, apurado pela diferença entre VPA e VPD, integra o ==saldo patrimonial== do exercício em que foi apurado.
+>
+> 🔑 resultado patrimonial · saldo patrimonial · exercício
+>
+> 🪤 Item parece óbvio, mas confunde quem troca resultado por saldo.
+>
+> 💡 Resultado do período alimenta o patrimônio líquido.
+>
 
 **Checklist de fixação**
 
@@ -1799,12 +3060,6 @@
 
 **Palavras-chave:** balanço patrimonial · passivo financeiro · saldo patrimonial · ativo financeiro · autorização orçamentária · superávit financeiro · quadro principal · passivo permanente
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2024 (16), 2025 (14), 2026 (11) — total 41 |
-
 **O que a banca cobra**
 
 - ★ Passivos financeiros sem passivo patrimonial associado ficam no quadro de ativos e passivos financeiros e permanentes, e não no passivo circulante do quadro principal.
@@ -1822,9 +3077,79 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** O saldo patrimonial, segundo o critério adotado pela CASP, corresponde - A) ao resultado financeiro do período. - B) à diferença entre receitas e despesas orçamentárias. - C) à diferença entre ativo e passivo. - D) à soma das receitas arrecadadas. - E) ao total das disponibilidades financeiras. **Gabarito:** C. **Justificativa:** O saldo patrimonial é a diferença entre ativo e passivo, e não resultado financeiro.
+> **Questão — CEBRASPE / 2026**
+>
+> O saldo patrimonial, segundo o critério adotado pela CASP, corresponde
+>
+> - A) ao resultado financeiro do período.
+>
+> - B) à diferença entre receitas e despesas orçamentárias.
+>
+> - C) à diferença entre ativo e passivo.
+>
+> - D) à soma das receitas arrecadadas.
+>
+> - E) ao total das disponibilidades financeiras.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> 📌 O saldo patrimonial é a ==diferença entre ativo e passivo==, e não ~~resultado financeiro~~.
+>
+> 🔑 saldo patrimonial · diferença entre ativo e passivo · resultado financeiro
+>
+> 🪤 Confundir com o resultado financeiro ou orçamentário.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; o resultado financeiro decorre de ativo e passivo financeiros, não do saldo patrimonial.
+>
+> - Letra B: Errada; a diferença entre receitas e despesas orçamentárias é o resultado orçamentário.
+>
+> - Letra D: Errada; a soma das receitas arrecadadas é a receita realizada.
+>
+> - Letra E: Errada; disponibilidades financeiras são apenas parte do ativo.
+>
 
-> **Questão — CEBRASPE / 2026:** Para fins de classificação no balanço patrimonial de um ente público, passivo financeiro - A) é a obrigação cuja liquidação exija o sacrifício de caixa. - B) corresponde a empréstimos, financiamentos e outras obrigações financeiras de curto ou longo prazo. - C) corresponde às obrigações exigíveis a curto prazo cujo pagamento independa de autorização orçamentária. - D) corresponde ao serviço da dívida pública. - E) é o mesmo que passivo circulante. **Gabarito:** C. **Justificativa:** Passivo financeiro corresponde às obrigações exigíveis cujo pagamento independe de autorização orçamentária, e não ao serviço da dívida.
+> **Questão — CEBRASPE / 2026**
+>
+> Para fins de classificação no balanço patrimonial de um ente público, passivo financeiro
+>
+> - A) é a obrigação cuja liquidação exija o sacrifício de caixa.
+>
+> - B) corresponde a empréstimos, financiamentos e outras obrigações financeiras de curto ou longo prazo.
+>
+> - C) corresponde às obrigações exigíveis a curto prazo cujo pagamento independa de autorização orçamentária.
+>
+> - D) corresponde ao serviço da dívida pública.
+>
+> - E) é o mesmo que passivo circulante.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 105** ▸ **§ 3º** · Lei 4.320/1964
+>
+> 📌 Passivo financeiro corresponde às obrigações exigíveis cujo pagamento ==independe de autorização orçamentária==, e não ~~ao serviço da dívida~~.
+>
+> 🔑 passivo financeiro · autorização orçamentária · obrigações
+>
+> 🪤 Confundir passivo financeiro com passivo circulante ou com dívida fundada.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; sacrifício de caixa define passivo em sentido amplo, não o passivo financeiro.
+>
+> - Letra B: Errada; essa descrição aproxima-se de passivo permanente ou de dívida fundada.
+>
+> - Letra D: Errada; serviço da dívida é despesa orçamentária, não classificação de passivo.
+>
+> - Letra E: Errada; passivo financeiro e passivo circulante usam critérios distintos.
+>
+> 💡 Financeiro = sem depender de orçamento.
+>
 
 **Checklist de fixação**
 
@@ -1864,12 +3189,6 @@
 
 **Palavras-chave:** fluxos de caixa · atividades operacionais · método direto · equivalentes de caixa · atividades de investimento · financiamento · ativo imobilizado · método indireto
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (14), 2025 (11), 2024 (3) — total 28 |
-
 **O que a banca cobra**
 
 - ★ Resultado patrimonial = VPA − VPD: 552.000 − 391.200 = superávit de 160.800, e não nulo.
@@ -1887,9 +3206,55 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** Assinale a opção que apresenta um equivalente de caixa, de acordo com a NBC TSP 12 – demonstração dos fluxos de caixa. - A) depósitos com bloqueio contratual de 120 dias - B) depósito judicial vinculado a processo, resgatável apenas por decisão final - C) títulos permanentes mantidos para política pública de longo prazo - D) aplicação financeira com resgate em 180 dias, mesmo com liquidez diária - E) aplicação de curto prazo (até 3 meses), alta liquidez e risco insignificante de valor **Gabarito:** E. **Justificativa:** Equivalente de caixa é aplicação de curto prazo (até três meses), alta liquidez e risco insignificante de mudança de valor, e não bloqueio, restrição judicial ou prazo longo.
+> **Questão — CEBRASPE / 2026**
+>
+> Assinale a opção que apresenta um equivalente de caixa, de acordo com a NBC TSP 12 – demonstração dos fluxos de caixa.
+>
+> - A) depósitos com bloqueio contratual de 120 dias
+>
+> - B) depósito judicial vinculado a processo, resgatável apenas por decisão final
+>
+> - C) títulos permanentes mantidos para política pública de longo prazo
+>
+> - D) aplicação financeira com resgate em 180 dias, mesmo com liquidez diária
+>
+> - E) aplicação de curto prazo (até 3 meses), alta liquidez e risco insignificante de valor
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> 📌 Equivalente de caixa é aplicação de ==curto prazo== (até três meses), alta liquidez e risco insignificante de mudança de valor, e não ~~bloqueio, restrição judicial ou prazo longo~~.
+>
+> 🔑 equivalente de caixa · alta liquidez · risco insignificante · curto prazo
+>
+> 🪤 Prazos de 120 ou 180 dias e restrições de resgate afastam o conceito, mesmo com liquidez diária.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; bloqueio contratual de 120 dias excede três meses e descaracteriza o equivalente de caixa.
+>
+> - Letra B: Errada; depósito judicial condicionado a decisão final tem restrição de resgate e não é equivalente de caixa.
+>
+> - Letra C: Errada; títulos permanentes de política pública de longo prazo são investimentos, não equivalentes de caixa.
+>
+> - Letra D: Errada; resgate em 180 dias supera o curto prazo exigido, ainda que haja liquidez diária.
+>
 
-> **Questão — CEBRASPE / 2026:** No que concerne à apresentação das demonstrações contábeis, julgue o item seguinte, em conformidade com o disposto nas NBC TSP pertinentes. Os fluxos de caixa em moeda estrangeira devem ser registrados na moeda funcional da entidade, mediante a aplicação da taxa cambial vigente na data da ocorrência do fluxo de caixa. **Gabarito:** Certo. **Justificativa:** Fluxos de caixa em moeda estrangeira são registrados na moeda funcional pela taxa de câmbio vigente na data do fluxo.
+> **Questão — CEBRASPE / 2026**
+>
+> No que concerne à apresentação das demonstrações contábeis, julgue o item seguinte, em conformidade com o disposto nas NBC TSP pertinentes. Os fluxos de caixa em moeda estrangeira devem ser registrados na moeda funcional da entidade, mediante a aplicação da taxa cambial vigente na data da ocorrência do fluxo de caixa.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> 📌 Fluxos de caixa em moeda estrangeira são registrados na ==moeda funcional== pela taxa de câmbio vigente na ==data do fluxo==.
+>
+> 🔑 moeda estrangeira · moeda funcional · taxa cambial · data da ocorrência
+>
+> 🪤 Usar a taxa do fim do exercício em vez da data do fluxo seria erro.
+>
 
 **Checklist de fixação**
 
@@ -1918,12 +3283,6 @@
 
 **Palavras-chave:** resultado patrimonial · lançamento de impostos · imóvel em doação · folha de pessoal · operação de crédito · recebimento de bem em doação · superavitário · doação
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2025 (9), 2024 (3) — total 12 |
-
 **O que a banca cobra**
 
 - ★ VPA de 200 (impostos lançados) − VPD de 120 (pessoal) = superávit de 80 mil, e não 100 mil.
@@ -1939,9 +3298,35 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2025:** No primeiro exercício financeiro já encerrado em uma entidade do setor público, os seguintes eventos foram contabilizados: • aprovação da lei orçamentária anual no valor de R$ 200 mil; • lançamento de impostos no valor de R$ 120 mil, tendo sido arrecadados R$ 100 mil; • empenho, liquidação e pagamento de despesas de folha no valor de R$ 60 mil; • empenho e liquidação de um veículo no valor de R$ 80 mil, metade paga à vista e metade inscrita em restos a pagar; • recebimento de um imóvel em doação no valor de R$ 130 mil. Considerando as informações precedentes, julgue o próximo item, a respeito do fechamento das demonstrações contábeis aplicadas ao setor público. O resultado patrimonial do exercício apurado na demonstração das variações patrimoniais foi superavitário em R$ 110 mil. **Gabarito:** Errado. **Justificativa:** VPA de 250 (impostos 120 + doação 130) − VPD de 60 (folha) = superávit de 190 mil, e não 110 mil.
+> **Questão — CEBRASPE / 2025**
+>
+> No primeiro exercício financeiro já encerrado em uma entidade do setor público, os seguintes eventos foram contabilizados: • aprovação da lei orçamentária anual no valor de R$ 200 mil; • lançamento de impostos no valor de R$ 120 mil, tendo sido arrecadados R$ 100 mil; • empenho, liquidação e pagamento de despesas de folha no valor de R$ 60 mil; • empenho e liquidação de um veículo no valor de R$ 80 mil, metade paga à vista e metade inscrita em restos a pagar; • recebimento de um imóvel em doação no valor de R$ 130 mil. Considerando as informações precedentes, julgue o próximo item, a respeito do fechamento das demonstrações contábeis aplicadas ao setor público. O resultado patrimonial do exercício apurado na demonstração das variações patrimoniais foi superavitário em R$ 110 mil.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> 📌 VPA de 250 (impostos 120 + doação 130) − VPD de 60 (folha) = ==superávit== de 190 mil, e não ~~110 mil~~.
+>
+> 🔑 resultado patrimonial · imóvel em doação · lançamento de impostos · superavitário em R$ 110 mil
+>
+> 💡 Veículo comprado é ativo, sem VPD.
+>
 
-> **Questão — CEBRASPE / 2025:** As seguintes transações ocorreram em determinada entidade do setor público em um exercício financeiro já encerrado: • aprovação da lei orçamentária anual no valor de $ 800, tanto para a receita orçamentária como para a despesa orçamentária; • lançamento de impostos no valor de $ 600, tendo sidos arrecadados $ 500 desse valor; • empenho, liquidação e pagamento de despesa de pessoal no valor de $ 400; • recebimento de imóvel em doação no valor de $ 300; • empenho e liquidação de veículo no valor de $ 200, metade paga à vista e metade inscrita em restos a pagar. Tendo como base a situação hipotética apresentada e a estrutura e fechamento das demonstrações contábeis do setor público, julgue o item que se segue. O resultado patrimonial do exercício apurado na demonstração das variações patrimoniais foi superavitário em $ 500. **Gabarito:** Certo. **Justificativa:** VPA de 900 (impostos lançados 600 + doação 300) − VPD de 400 (pessoal) = superávit de 500.
+> **Questão — CEBRASPE / 2025**
+>
+> As seguintes transações ocorreram em determinada entidade do setor público em um exercício financeiro já encerrado: • aprovação da lei orçamentária anual no valor de $ 800, tanto para a receita orçamentária como para a despesa orçamentária; • lançamento de impostos no valor de $ 600, tendo sidos arrecadados $ 500 desse valor; • empenho, liquidação e pagamento de despesa de pessoal no valor de $ 400; • recebimento de imóvel em doação no valor de $ 300; • empenho e liquidação de veículo no valor de $ 200, metade paga à vista e metade inscrita em restos a pagar. Tendo como base a situação hipotética apresentada e a estrutura e fechamento das demonstrações contábeis do setor público, julgue o item que se segue. O resultado patrimonial do exercício apurado na demonstração das variações patrimoniais foi superavitário em $ 500.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> 📌 VPA de 900 (impostos lançados 600 + doação 300) − VPD de 400 (pessoal) = ==superávit== de 500.
+>
+> 🔑 resultado patrimonial · lançamento de impostos · recebimento de imóvel em doação · superavitário em $ 500
+>
+> 💡 Imposto entra como VPA pelo lançamento (fato gerador), não pela arrecadação.
+>
 
 **Checklist de fixação**
 
@@ -1978,13 +3363,6 @@
 
 **Palavras-chave:** notas explicativas · demonstrações contábeis · parte integrante · ativo imobilizado · baixa · resultado do período · desreconhecido · investimentos em imóveis
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (3), 2024 (3), 2025 (1) — total 7 |
-| FGV | 2025 (3), 2026 (1) — total 4 |
-
 **O que a banca cobra**
 
 - ★ Ganho ou perda na baixa do imobilizado entra no resultado do período quando o item é desreconhecido.
@@ -2002,9 +3380,55 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** Assinale a opção correta acerca das notas explicativas nas demonstrações contábeis, conforme disposto no MCASP. - A) As notas explicativas devem conter apenas informações financeiras. - B) As notas explicativas são facultativas nas demonstrações contábeis. - C) As notas explicativas são exigidas apenas para entidades dependentes. - D) As notas explicativas são substituídas pelo relatório de gestão. - E) As notas explicativas são consideradas parte integrante das demonstrações contábeis. **Gabarito:** E. **Justificativa:** As notas explicativas são parte integrante das demonstrações contábeis, e não facultativas nem substituídas pelo relatório de gestão.
+> **Questão — CEBRASPE / 2026**
+>
+> Assinale a opção correta acerca das notas explicativas nas demonstrações contábeis, conforme disposto no MCASP.
+>
+> - A) As notas explicativas devem conter apenas informações financeiras.
+>
+> - B) As notas explicativas são facultativas nas demonstrações contábeis.
+>
+> - C) As notas explicativas são exigidas apenas para entidades dependentes.
+>
+> - D) As notas explicativas são substituídas pelo relatório de gestão.
+>
+> - E) As notas explicativas são consideradas parte integrante das demonstrações contábeis.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> 📌 As notas explicativas são ==parte integrante== das demonstrações contábeis, e não ~~facultativas~~ nem substituídas pelo relatório de gestão.
+>
+> 🔑 notas explicativas · demonstrações contábeis · facultativas · relatório de gestão
+>
+> 🪤 Quem as trata como facultativas ou como substituídas pelo relatório de gestão ignora que elas integram as demonstrações.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; as notas trazem também informações não financeiras e qualitativas.
+>
+> - Letra B: Errada; as notas são exigidas, e não facultativas.
+>
+> - Letra C: Errada; a exigência não se restringe a entidades dependentes.
+>
+> - Letra D: Errada; o relatório de gestão tem outra finalidade e não substitui as notas.
+>
+> 💡 Nota explicativa faz parte, não é anexo opcional.
+>
 
-> **Questão — CEBRASPE / 2026:** Considerando o que dispõem as NBC TSP acerca de estoques e ativo imobilizado, julgue o item que se segue. O resultado apurado na baixa de um item do ativo imobilizado, seja ele um ganho ou uma perda, deve ser incluído na apuração do resultado do período quando o item for desreconhecido. **Gabarito:** Certo. **Justificativa:** Ganho ou perda na baixa do imobilizado entra no resultado do período quando o item é desreconhecido.
+> **Questão — CEBRASPE / 2026**
+>
+> Considerando o que dispõem as NBC TSP acerca de estoques e ativo imobilizado, julgue o item que se segue. O resultado apurado na baixa de um item do ativo imobilizado, seja ele um ganho ou uma perda, deve ser incluído na apuração do resultado do período quando o item for desreconhecido.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> 📌 Ganho ou perda na baixa do imobilizado entra no ==resultado do período== quando o item é desreconhecido.
+>
+> 🔑 ativo imobilizado · baixa · resultado do período · desreconhecido
+>
 
 **Checklist de fixação**
 
@@ -2032,12 +3456,6 @@
 
 **Palavras-chave:** consolidação · transações recíprocas · políticas contábeis · saldos recíprocos · secretaria do tesouro nacional · intragovernamental · intergovernamental · demonstrações individuais
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (10), 2025 (3), 2024 (2) — total 15 |
-
 **O que a banca cobra**
 
 - ★ Na consolidação eliminam-se saldos e transações recíprocas e aplicam-se critérios uniformes de políticas contábeis, e não dispensa das eliminações.
@@ -2055,9 +3473,77 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** Para fins de elaboração de demonstrações contábeis consolidadas, o MCASP, alinhado com a NBC TSP 17, exemplifica itens “que não serão excluídos nos demonstrativos consolidados do orçamento fiscal e da seguridade social”. Esses itens incluem - A) as transações e os saldos recíprocos entre as entidades. - B) as alterações patrimoniais dentro de uma mesma entidade, tais como as decorrentes de depreciação. - C) as parcelas dos resultados do exercício, do lucro ou do prejuízo acumulado que corresponderem a resultados ainda não realizados. - D) as participações nas empresas estatais dependentes. - E) o custo dos ativos reconhecidos que corresponderem a resultados ainda não realizados. **Gabarito:** B. **Justificativa:** Não são excluídas as alterações patrimoniais dentro de uma mesma entidade, como a depreciação, e não saldos recíprocos nem participações.
+> **Questão — CEBRASPE / 2026**
+>
+> Para fins de elaboração de demonstrações contábeis consolidadas, o MCASP, alinhado com a NBC TSP 17, exemplifica itens “que não serão excluídos nos demonstrativos consolidados do orçamento fiscal e da seguridade social”. Esses itens incluem
+>
+> - A) as transações e os saldos recíprocos entre as entidades.
+>
+> - B) as alterações patrimoniais dentro de uma mesma entidade, tais como as decorrentes de depreciação.
+>
+> - C) as parcelas dos resultados do exercício, do lucro ou do prejuízo acumulado que corresponderem a resultados ainda não realizados.
+>
+> - D) as participações nas empresas estatais dependentes.
+>
+> - E) o custo dos ativos reconhecidos que corresponderem a resultados ainda não realizados.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> 📌 Não são excluídas as ==alterações patrimoniais== dentro de uma mesma entidade, como a depreciação, e não ~~saldos recíprocos~~ nem participações.
+>
+> 🔑 alterações patrimoniais · depreciação · mesma entidade · saldos recíprocos
+>
+> 🪤 Saldos recíprocos, participações e resultados não realizados são excluídos; o que fica é a variação interna de uma só entidade.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; transações e saldos recíprocos são justamente excluídos.
+>
+> - Letra C: Errada; resultados ainda não realizados são excluídos na consolidação.
+>
+> - Letra D: Errada; participações em estatais dependentes são excluídas.
+>
+> - Letra E: Errada; o custo de ativos ligado a resultados não realizados é excluído.
+>
 
-> **Questão — CEBRASPE / 2026:** O processo por meio do qual se agregam os saldos das contas de mais de uma entidade, excluindo-se as transações recíprocas, de modo a disponibilizar os macroagregados do setor público, proporcionando uma visão global do resultado, denomina-se - A) aquisição. - B) convergência. - C) consolidação. - D) restituição. - E) contabilidade. **Gabarito:** C. **Justificativa:** O processo que agrega saldos de mais de uma entidade, excluindo transações recíprocas, para gerar macroagregados, é a consolidação.
+> **Questão — CEBRASPE / 2026**
+>
+> O processo por meio do qual se agregam os saldos das contas de mais de uma entidade, excluindo-se as transações recíprocas, de modo a disponibilizar os macroagregados do setor público, proporcionando uma visão global do resultado, denomina-se
+>
+> - A) aquisição.
+>
+> - B) convergência.
+>
+> - C) consolidação.
+>
+> - D) restituição.
+>
+> - E) contabilidade.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> 📌 O processo que agrega saldos de mais de uma entidade, excluindo transações recíprocas, para gerar macroagregados, é a ==consolidação==.
+>
+> 🔑 agregam os saldos · transações recíprocas · macroagregados · visão global
+>
+> 🪤 Os termos convergência e aquisição lembram contabilidade, mas não descrevem agregação com eliminação.
+>
+> ⚠️ ERROS
+>
+> - Letra A: Errada; aquisição é a obtenção de um bem ou direito, e não a agregação com eliminação.
+>
+> - Letra B: Errada; convergência é o alinhamento às normas internacionais.
+>
+> - Letra D: Errada; restituição é devolução de valores.
+>
+> - Letra E: Errada; contabilidade é a ciência geral, e não o processo descrito.
+>
+> 💡 Agrega e elimina: consolidação.
+>
 
 **Checklist de fixação**
 
@@ -2096,12 +3582,6 @@
 
 **Palavras-chave:** sem contraprestação · contabilidade de hedge · documentação formal · facultada · eficácia do instrumento · instrumento financeiro · contratos formais · não contratual
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (4) — total 4 |
-
 **O que a banca cobra**
 
 - ★ Para a contabilidade de hedge, a documentação formal no início da operação é exigida, e não facultada; a eficácia é avaliada pela entidade, sem depender de comprovação por auditores.
@@ -2119,9 +3599,37 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** Com base nas Normas Brasileiras de Contabilidade para o Setor Público relativas a instrumentos financeiros, julgue o item seguinte. No âmbito do setor público, a definição de instrumento financeiro restringe-se aos contratos formais, não sendo admitida a inclusão de contas a receber ou a pagar que derivem de compromissos de natureza não contratual, ainda que possuam efeito econômico similar. **Gabarito:** Errado. **Justificativa:** A definição de instrumento financeiro inclui contas a receber e a pagar de natureza não contratual com efeito similar, e não se restringe a contratos formais.
+> **Questão — CEBRASPE / 2026**
+>
+> Com base nas Normas Brasileiras de Contabilidade para o Setor Público relativas a instrumentos financeiros, julgue o item seguinte. No âmbito do setor público, a definição de instrumento financeiro restringe-se aos contratos formais, não sendo admitida a inclusão de contas a receber ou a pagar que derivem de compromissos de natureza não contratual, ainda que possuam efeito econômico similar.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> 📌 A definição de instrumento financeiro ==inclui== contas a receber e a pagar de natureza não contratual com efeito similar, e não ~~se restringe a contratos formais~~.
+>
+> 🔑 instrumento financeiro · contratos formais · não contratual · contas a receber ou a pagar
+>
+> 💡 No setor público, instrumento financeiro também abrange compromissos não contratuais de efeito similar.
+>
 
-> **Questão — CEBRASPE / 2026:** Com base nas Normas Brasileiras de Contabilidade para o Setor Público relativas a instrumentos financeiros, julgue o item seguinte. No reconhecimento inicial, a entidade do setor público pode mensurar contas a receber e contas a pagar de curto prazo pelo valor da fatura original, sem necessidade de ajuste ao valor presente, desde que o efeito do desconto financeiro seja considerado imaterial. **Gabarito:** Certo. **Justificativa:** Contas a receber e a pagar de curto prazo podem ser mensuradas pelo valor da fatura original, sem ajuste a valor presente, se o desconto for imaterial.
+> **Questão — CEBRASPE / 2026**
+>
+> Com base nas Normas Brasileiras de Contabilidade para o Setor Público relativas a instrumentos financeiros, julgue o item seguinte. No reconhecimento inicial, a entidade do setor público pode mensurar contas a receber e contas a pagar de curto prazo pelo valor da fatura original, sem necessidade de ajuste ao valor presente, desde que o efeito do desconto financeiro seja considerado imaterial.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> 📌 Contas a receber e a pagar de curto prazo podem ser mensuradas pelo ==valor da fatura== original, sem ajuste a valor presente, se o desconto for ==imaterial==.
+>
+> 🔑 contas a receber · curto prazo · valor da fatura original · imaterial
+>
+> 🪤 Pode parecer que todo recebível exige desconto a valor presente, mas a imaterialidade dispensa o ajuste.
+>
+> 💡 Imaterial dispensa desconto.
+>
 
 **Checklist de fixação**
 
@@ -2170,15 +3678,6 @@
 
 **Palavras-chave:** empenho · despesas de exercícios anteriores · investimentos · liquidação · restos a pagar · despesa total com pessoal · orçamento de desempenho · limitação de empenho
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (30) — total 30 |
-| Gran Cursos Online | 2026 (7) — total 7 |
-| AprovaLegis | 2026 (4) — total 4 |
-| Estratégia Concursos | 2026 (3) — total 3 |
-
 **O que a banca cobra**
 
 - ★ A vinculação ao planejamento é do orçamento-programa; o de desempenho não tem vinculação necessária com o plano.
@@ -2196,9 +3695,39 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** A criação de cargo, emprego ou função pelo Poder Executivo será vedada se a respectiva despesa total com pessoal exceder 90% do limite estabelecido na lei. **Gabarito:** Errado. **Justificativa:** A vedação de criar cargo dispara com 95% do limite (limite prudencial), e não com 90%.
+> **Questão — CEBRASPE / 2026**
+>
+> A criação de cargo, emprego ou função pelo Poder Executivo será vedada se a respectiva despesa total com pessoal exceder 90% do limite estabelecido na lei.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 22** ▸ **parágrafo único** ▸ **II** · LC 101/2000
+>
+> 📌 A vedação de criar cargo dispara com ==95% do limite== (limite prudencial), e não com ~~90%~~.
+>
+> 🔑 criação de cargo · 90% do limite · despesa total com pessoal
+>
 
-> **Questão — CEBRASPE / 2026:** O empenho representa reserva formal de parte do orçamento destinada a assegurar um pagamento futuro, vinculando o Estado ao compromisso assumido antes mesmo da conclusão da obrigação financeira definitiva. **Gabarito:** Certo. **Justificativa:** O empenho reserva dotação e vincula o Estado ao compromisso, antes mesmo da conclusão da prestação.
+> **Questão — CEBRASPE / 2026**
+>
+> O empenho representa reserva formal de parte do orçamento destinada a assegurar um pagamento futuro, vinculando o Estado ao compromisso assumido antes mesmo da conclusão da obrigação financeira definitiva.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 58** · Lei 4.320/1964
+>
+> 📌 O ==empenho== reserva dotação e ==vincula o Estado== ao compromisso, antes mesmo da conclusão da prestação.
+>
+> 🔑 empenho · reserva formal · compromisso assumido
+>
+> 🪤 O item ficaria errado se dissesse que o empenho só existe depois da entrega.
+>
+> 💡 Empenho nasce antes da entrega.
+>
 
 **Checklist de fixação**
 
@@ -2238,13 +3767,6 @@
 
 **Palavras-chave:** termo de execução descentralizada · provisão · orçamentos fiscal e da seguridade · trinta dias · siafi · execução orçamentária e financeira · descentralização externa · convênio
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (16) — total 16 |
-| Estratégia Concursos | 2026 (1) — total 1 |
-
 **O que a banca cobra**
 
 - ★ A descentralização externa entre órgãos federais se formaliza por Termo de Execução Descentralizada, sem convênio.
@@ -2262,9 +3784,41 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** Ainda que regularmente empenhada e liquidada a despesa, seu pagamento poderá ser postergado por insuficiência de disponibilidade financeira decorrente da programação financeira e do cronograma de desembolso. **Gabarito:** Certo. **Justificativa:** A programação financeira e o cronograma mensal de desembolso regulam quando se paga; a liquidação da despesa não garante pagamento imediato.
+> **Questão — CEBRASPE / 2026**
+>
+> Ainda que regularmente empenhada e liquidada a despesa, seu pagamento poderá ser postergado por insuficiência de disponibilidade financeira decorrente da programação financeira e do cronograma de desembolso.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8º** ▸ **caput** · LC 101/2000
+>
+> 📌 A ==programação financeira== e o cronograma mensal de ==desembolso== regulam quando se paga; a liquidação da despesa não garante pagamento imediato.
+>
+> 🔑 programação financeira · cronograma de desembolso · empenhada e liquidada · disponibilidade financeira
+>
+> ⚠️ O texto carregado só manda o Executivo fixar a programação financeira e o cronograma mensal de desembolso; o adiamento do pagamento por falta de disponibilidade decorre dessa lógica, sem frase literal.
+>
+> 🪤 O item ficaria errado se dissesse que a liquidação garante o pagamento imediato.
+>
 
-> **Questão — CEBRASPE / 2026:** A utilização do SIAFI é obrigatória para todos os órgãos da Administração Direta Federal, autarquias e fundações públicas federais, mas é facultativa para as empresas públicas e sociedades de economia mista federais. **Gabarito:** Certo. **Justificativa:** O SIAFI é de uso obrigatório para a administração direta, autarquias e fundações; para estatais não dependentes o uso é facultativo.
+> **Questão — CEBRASPE / 2026**
+>
+> A utilização do SIAFI é obrigatória para todos os órgãos da Administração Direta Federal, autarquias e fundações públicas federais, mas é facultativa para as empresas públicas e sociedades de economia mista federais.
+>
+> **Gabarito:** Certo
+>
+> **Resolução**
+>
+> 📌 O SIAFI é de uso obrigatório para a administração direta, autarquias e fundações; para estatais não dependentes o uso é facultativo.
+>
+> 🔑 SIAFI · uso obrigatório · estatais não dependentes · orçamentos fiscal e da seguridade
+>
+> ⚠️ O item ficaria errado se dissesse que o uso do SIAFI é facultativo para a administração direta.
+>
+> 💡 Quem está no OFSS usa o SIAFI.
+>
 
 **Checklist de fixação**
 
@@ -2297,14 +3851,6 @@
 
 **Palavras-chave:** suprimento de fundos · empenho · regime de adiantamento · prestar contas · liquidação · prazo de prestação de contas · forma ordinária · servidor em alcance
 
-**Banca / ano / quantidade**
-
-| Banca | Anos (quantidade) |
-|---|---|
-| CEBRASPE | 2026 (8) — total 8 |
-| Gran Cursos Online | 2026 (4) — total 4 |
-| AprovaLegis | 2026 (1) — total 1 |
-
 **O que a banca cobra**
 
 - ★ A LRF não fixa prazo de 30 dias para prestar contas do suprimento; o prazo vem da norma do regime de adiantamento.
@@ -2322,9 +3868,41 @@
 
 **Como já foi cobrado**
 
-> **Questão — CEBRASPE / 2026:** O suprimento de fundos é forma ordinária de execução de despesas, aplicável a quaisquer gastos, desde que exista dotação suficiente. **Gabarito:** Errado. **Justificativa:** O suprimento de fundos é exceção para despesas que não possam seguir o processo normal; não é forma ordinária para quaisquer gastos.
+> **Questão — CEBRASPE / 2026**
+>
+> O suprimento de fundos é forma ordinária de execução de despesas, aplicável a quaisquer gastos, desde que exista dotação suficiente.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ Art. 45 ▸ caput · Decreto 93.872/1986
+>
+> 📌 O suprimento de fundos é exceção para despesas que não possam seguir o processo normal; não é forma ordinária para quaisquer gastos.
+>
+> 🔑 suprimento de fundos · forma ordinária · processo normal de aplicação · dotação suficiente
+>
+> ⚠️ A concessão é excepcional, a critério do ordenador, nos casos dos incisos I a III.
+>
+> 💡 Adiantamento é exceção.
+>
 
-> **Questão — CEBRASPE / 2026:** O ordenador de despesa não poderá conceder a servidor suprimento de fundos para despesas feitas em caráter sigiloso, ainda que tenha empenho e dotação própria. **Gabarito:** Errado. **Justificativa:** A despesa em caráter sigiloso é hipótese admitida de suprimento de fundos, conforme se classificar em regulamento; não há vedação.
+> **Questão — CEBRASPE / 2026**
+>
+> O ordenador de despesa não poderá conceder a servidor suprimento de fundos para despesas feitas em caráter sigiloso, ainda que tenha empenho e dotação própria.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 45** ▸ **II** · Decreto 93.872/1986
+>
+> 📌 A despesa em ==caráter sigiloso== é hipótese ==admitida== de suprimento de fundos, conforme se classificar em regulamento; não há ~~vedação~~.
+>
+> 🔑 caráter sigiloso · suprimento de fundos · empenho · dotação própria
+>
+> 💡 Sigilosa pode, com prestação de contas.
+>
 
 **Checklist de fixação**
 
