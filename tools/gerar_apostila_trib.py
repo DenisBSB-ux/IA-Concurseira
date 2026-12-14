@@ -241,7 +241,7 @@ def render(ap, pdf, md):
         t = Table([[c_] for c_ in cel], colWidths=[170 * mm], splitByRow=1)      # uma linha por bloco: a caixa pode quebrar entre páginas
         t.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, -1), FUNDO), ('BOX', (0, 0), (-1, -1), 0.5, BORDA), ('LEFTPADDING', (0, 0), (-1, -1), 8), ('RIGHTPADDING', (0, 0), (-1, -1), 8), ('TOPPADDING', (0, 0), (-1, -1), 1), ('BOTTOMPADDING', (0, 0), (-1, -1), 1), ('TOPPADDING', (0, 0), (-1, 0), 5), ('BOTTOMPADDING', (0, -1), (-1, -1), 5)])); return t
     PAG = {}
-    ANX = bool(ap.get('anexo'))      # apostilas originais em anexo no fim (Direito Civil): os assuntos seguem o padrão novo e linkam a teoria do anexo
+    ANX = bool(ap.get('anexo')) and ORIG_N > 0      # apostilas originais em anexo no fim (Direito Civil): os assuntos seguem o padrão novo e linkam a teoria do anexo
     EXT = any(x.get('ext') for c in ap['caps'] for x in c['secs'])      # há Parte I (PDF de 04/09 incorporado)?
     tid = lambda x: ('pI%d' % x['ext']) if x.get('ext') else x['id']      # destino do link do assunto
     def anc(id_): m = Spacer(1, 0.1); m.anc = id_; return m      # marcador sem altura: registra a página do assunto (afterFlowable)
@@ -472,6 +472,8 @@ GERAL = {
     'fin': dict(mat='Direito Financeiro', nome='Direito Financeiro', slug='direito-financeiro', arq='Direito_Financeiro_apostila',
                 pdfs=[('afo-lei-4-320-1964', None), ('afo-lei-de-responsabilidade-fiscal-lc-101-2000', None), ('afo-decreto-distrital-32-598-2010', None)],
                 fonte='Constituição Federal (arts. 163 a 169), Lei 4.320/1964, Lei Complementar 101/2000 (LRF) e Decreto distrital 32.598/2010, texto consolidado.'),
+    'aud': dict(mat='Auditoria Fiscal do ICMS e do ISS', nome='Auditoria Fiscal do ICMS e do ISS', slug='auditoria-icms-iss', arq='Auditoria_ICMS_ISS_apostila', pdfs=[],
+                fonte='NBC TA (CFC; 240, 315, 330, 500, 501, 505, 540, 550, 560, 570 e 580), Lei Complementar 87/1996 (Lei Kandir) e Lei Complementar 116/2003 (ISS), texto carregado na plataforma.'),
     'lotcdf': dict(mat='Lei Orgânica do TCDF', nome='Lei Orgânica do TCDF', slug='lei-organica-tcdf', arq='Lei_Organica_TCDF_apostila', tcdf='Lei Orgânica do TCDF',
                    pdfs=[('lei-organica-do-tcdf-lei-organica-do-tcdf-lc-1-1994', None)], fonte='Lei Orgânica do TCDF (LC distrital 1/1994), texto consolidado (SINJ-DF).'),
     'ri': dict(mat='Reg. Interno', nome='Regimento Interno do TCDF', slug='regimento-interno-tcdf', arq='Regimento_Interno_TCDF_apostila', tcdf='Reg. Interno',

@@ -1,0 +1,2175 @@
+{
+ "1": {
+  "resumo": "A auditoria busca obter **segurança razoável**, isto é, nível elevado, mas não absoluto, de segurança de que as demonstrações contábeis estão livres de distorção relevante, inclusive decorrente de fraude (NBC TA 240, art. 9). O auditor exerce **julgamento profissional** e **ceticismo profissional** (NBC TA 315, art. 3). Se não obtiver evidência apropriada e suficiente, deve tentar obter evidência adicional e, não conseguindo, expressar **opinião com ressalva** ou abster-se de opinar (NBC TA 330, art. 27). A auditoria operacional avalia economicidade, eficiência, eficácia e efetividade; a auditoria financeira busca confiabilidade das informações financeiras, e o controle externo também abrange conformidade e desempenho. O **relatório** deve ser claro, objetivo e completo, com achados, evidências, critérios e recomendações, relatando limitações de escopo e resistência do auditado, e reconhecendo conformidade ou desempenho satisfatório quando for o caso.",
+  "tabelas": [
+   {
+    "titulo": "Asseguração razoável x limitada",
+    "cab": [
+     "Aspecto",
+     "Asseguração razoável",
+     "Asseguração limitada"
+    ],
+    "linhas": [
+     [
+      "Nível de segurança",
+      "Elevado, mas não absoluto",
+      "Menor; conclusão em forma negativa"
+     ],
+     [
+      "Forma da conclusão",
+      "Opinião positiva sobre as demonstrações",
+      "Nada chegou ao conhecimento do auditor"
+     ],
+     [
+      "Asseguração absoluta",
+      "Não existe",
+      "Não existe"
+     ]
+    ]
+   },
+   {
+    "titulo": "Tipos de auditoria (conforme regras)",
+    "cab": [
+     "Tipo",
+     "Foco"
+    ],
+    "linhas": [
+     [
+      "Operacional",
+      "Economicidade, eficiência, eficácia e efetividade da gestão"
+     ],
+     [
+      "Financeira",
+      "Confiabilidade das informações financeiras e opinião sobre as demonstrações contábeis"
+     ],
+     [
+      "Conformidade",
+      "Atendimento a leis e normas; integra o controle externo"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Segurança razoável é nível elevado, mas não absoluto, de segurança.",
+   "O maior risco de não detectar fraude, em relação ao erro, não reduz a responsabilidade do auditor.",
+   "O auditor deve manter ceticismo e julgamento profissionais; evitar o ceticismo contraria os princípios de auditoria.",
+   "Sem evidência apropriada e suficiente, o auditor tenta obter evidência adicional e, se não conseguir, ressalva ou abstém-se de opinar.",
+   "A independência abrange pensamento e aparência; ameaças são identificadas, avaliadas e tratadas com salvaguardas.",
+   "Conclusão negativa (nada chegou ao conhecimento do auditor) caracteriza asseguração limitada.",
+   "O relatório deve relatar limitações de escopo e resistência do auditado, sem omitir dificuldades.",
+   "A recomendação deve ser construtiva e prática, sem detalhe excessivo, preservando a autonomia do gestor."
+  ]
+ },
+ "2": {
+  "resumo": "**Controle interno** é processo que abrange o plano da organização, métodos e medidas para conduzi-la com segurança ao alcance de seus objetivos, incluindo políticas e procedimentos para dar confiabilidade aos relatórios financeiros e conformidade com leis e regulamentos. Seus cinco componentes são ambiente de controle, avaliação de riscos, atividades de controle, informação e comunicação e monitoramento. O auditor entende o **ambiente de controle** (cultura, integridade, governança, atribuição de autoridade, competência e responsabilização) e o **processo de avaliação de riscos** da entidade (NBC TA 315, arts. 21 e 22). O controle interno tem limitações inerentes e as atividades de controle podem ser custosas, redundantes, burocráticas e sujeitas a conluio. A **auditoria interna** avalia gerenciamento de riscos, controles internos e governança, e não é substituída pela auditoria externa. A auditoria governamental é exercida pelo controle interno dos órgãos e pelo controle externo (tribunais de contas).",
+  "tabelas": [
+   {
+    "titulo": "Entendimento exigido do auditor (NBC TA 315)",
+    "cab": [
+     "Artigo",
+     "Objeto",
+     "Pontos centrais"
+    ],
+    "linhas": [
+     [
+      "Art. 21",
+      "Ambiente de controles",
+      "Supervisão da administração, cultura de integridade e ética, independência da governança, autoridade e responsabilidade, competência e responsabilização"
+     ],
+     [
+      "Art. 22",
+      "Processo de avaliação de riscos da entidade",
+      "Identificar riscos relevantes aos objetivos dos relatórios financeiros, avaliar importância e probabilidade, endereçar os riscos e analisar se o processo é apropriado"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Os cinco componentes do controle interno: ambiente de controle, avaliação de riscos, atividades de controle, informação e comunicação, monitoramento.",
+   "Os objetivos do controle interno abrangem três categorias: operações, comunicação (relatórios) e conformidade.",
+   "O controle interno tem limitações inerentes e não é imune a elas.",
+   "Atividades de controle podem gerar redundância, burocracia, custo e conluio.",
+   "A auditoria interna não é substituída pela auditoria externa, pois têm finalidades e vínculos distintos.",
+   "A auditoria interna avalia adequação e eficácia de gerenciamento de riscos, controles internos e governança.",
+   "A auditoria governamental é exercida pelo controle interno dos órgãos e pelo controle externo, como tribunais de contas.",
+   "Priorizar riscos pelo apetite ao risco e desenvolver respostas aos riscos são boas práticas."
+  ]
+ },
+ "3": {
+  "resumo": "O **risco de auditoria** é função dos riscos de distorção relevante e do **risco de detecção** (NBC TA 315, art. 2). Os riscos de distorção relevante existem no nível geral das demonstrações e no nível da afirmação, este composto por **risco inerente** e **risco de controle** (art. 4). Os procedimentos de avaliação de riscos fornecem base para identificar e avaliar esses riscos e para planejar procedimentos adicionais, de forma não tendenciosa (art. 13). Ao planejar, o auditor considera as razões da avaliação de risco e obtém evidência mais persuasiva quanto maior o risco (NBC TA 330, art. 7). O planejamento exige conhecimento prévio do objeto antes da matriz; o programa de auditoria pode ser ajustado na execução. Também se avalia a continuidade operacional (NBC TA 570, art. 9) e a **materialidade** considera relevância quantitativa e qualitativa.",
+  "tabelas": [
+   {
+    "titulo": "Componentes do risco",
+    "cab": [
+     "Risco",
+     "Conceito",
+     "Quem controla/Observação"
+    ],
+    "linhas": [
+     [
+      "Risco inerente",
+      "Suscetibilidade da afirmação a distorção relevante antes da consideração de controles",
+      "Integra o risco de distorção relevante"
+     ],
+     [
+      "Risco de controle",
+      "Risco de a distorção não ser prevenida, detectada e corrigida tempestivamente pelos controles internos",
+      "Integra o risco de distorção relevante"
+     ],
+     [
+      "Risco de detecção",
+      "Componente do risco de auditoria, distinto do risco de distorção relevante",
+      "Mantido baixo com testes substantivos mais extensos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Risco de auditoria é função dos riscos de distorção relevante e do risco de detecção.",
+   "O risco de distorção relevante na afirmação compõe-se de risco inerente e risco de controle, e não de risco de detecção.",
+   "Riscos de distorção relevante existem no nível geral das demonstrações e no nível da afirmação.",
+   "Quanto maior o risco avaliado, mais persuasiva deve ser a evidência de auditoria.",
+   "Para manter o risco de auditoria baixo, busca-se risco de detecção baixo, com testes substantivos mais extensos.",
+   "Risco de 5% equivale a 95% de asseguração razoável, e não absoluta.",
+   "O planejamento exige conhecimento prévio do objeto e exame preliminar antes da matriz de planejamento.",
+   "Antes de concluir, reavalia-se risco e materialidade à luz das evidências para obter os achados."
+  ]
+ },
+ "4": {
+  "resumo": "Os **procedimentos de auditoria** são os meios de obter **evidências**, e entre eles estão a **inspeção física** (exame direto de bens, ativos e obras no local), a **circularização** (confirmação externa), o exame de documentos originais e os **procedimentos analíticos**. A **confirmação externa** é a evidência obtida como resposta por escrito direta de um terceiro ao auditor (Art. 6, NBC TA 505), o que aumenta sua confiabilidade; pode ser **positiva** (responde concordando ou discordando) ou **negativa** (responde só se discordar). Os **procedimentos analíticos** são usados também no planejamento e na avaliação preliminar de riscos, e perto do final da auditoria o auditor deve verificar se seus resultados indicam risco de distorção relevante decorrente de fraude não reconhecido anteriormente (Art. 53, NBC TA 240). Variação de saldo muito superior ao indicador operacional é desvio inesperado e exige investigação com **testes de detalhes**. Ao achar divergência, o auditor apura a **causa** do achado, e a **documentação** (papéis de trabalho) liga achados às evidências, com **conclusões** registradas, inclusive sobre a confiança em controles testados em auditoria anterior (Art. 29, NBC TA 330). O uso de IAG exige transparência, documentação dos procedimentos e supervisão do auditor.",
+  "tabelas": [
+   {
+    "titulo": "Confirmação externa: termos da NBC TA 505 (Art. 6)",
+    "cab": [
+     "Termo",
+     "Significado"
+    ],
+    "linhas": [
+     [
+      "Solicitação de confirmação positiva",
+      "A parte que confirma responde diretamente ao auditor, indicando se concorda ou discorda, ou fornecendo as informações solicitadas"
+     ],
+     [
+      "Solicitação de confirmação negativa",
+      "A parte que confirma responde diretamente ao auditor somente se discorda das informações da solicitação"
+     ],
+     [
+      "Resposta não recebida",
+      "A parte não responde, ou responde de forma incompleta, a uma solicitação positiva, ou há devolução de solicitação não entregue"
+     ],
+     [
+      "Exceção",
+      "Resposta que indica diferença entre as informações confirmadas ou entre os registros da entidade e as informações da parte que confirma"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A inspeção física examina diretamente bens e obras no local, como constatar piso cimentado em vez do cerâmico previsto no contrato.",
+   "Confirmação externa é a evidência obtida como resposta por escrito direta de um terceiro ao auditor.",
+   "Na confirmação negativa, a parte só responde se discordar das informações da solicitação.",
+   "A circularização obtém evidência de terceiros sobre saldos ou informações da entidade, o que aumenta a confiabilidade.",
+   "Ao constatar divergência entre registro e estoque físico, o auditor deve apurar a causa do achado.",
+   "Procedimentos analíticos podem ser usados no planejamento e na avaliação preliminar de riscos, e não só no encerramento.",
+   "Variação de saldo muito superior ao indicador operacional é desvio inesperado que exige investigação com testes de detalhes.",
+   "A documentação liga os achados às evidências que os suportam, e o uso de IAG exige transparência e supervisão do auditor."
+  ]
+ },
+ "5": {
+  "resumo": "Ao definir testes de controles e **testes de detalhes**, o auditor deve determinar meios eficazes de selecionar os itens a testar (Art. 10, NBC TA 500). Na **amostragem estatística**, a seleção é probabilística, cada unidade da população tem chance conhecida e igual de seleção, e é possível estimar risco e erro e inferir para a população, registrando-se o **grau de incerteza** da generalização. Concluir sobre toda a população exige amostra representativa, em regra estatística; a amostragem baseada no risco direciona itens e não permite essa extrapolação. Na amostragem não estatística, o auditor deve obter evidência apropriada e suficiente. O **risco de amostragem** é a conclusão da amostra diferir da que seria obtida na população; o risco não resultante da amostragem vem de procedimentos inadequados ou de interpretação equivocada da evidência. A **distorção tolerável** é um valor monetário fixado pelo auditor, e com distorção esperada alta deve-se considerar amostra maior.",
+  "tabelas": [
+   {
+    "titulo": "Risco de amostragem x risco não resultante da amostragem",
+    "cab": [
+     "Aspecto",
+     "Risco de amostragem",
+     "Risco não resultante da amostragem"
+    ],
+    "linhas": [
+     [
+      "Origem",
+      "A conclusão da amostra difere da que seria obtida na população (ex.: concluir haver distorção que não existe)",
+      "Procedimentos inadequados ou interpretação equivocada da evidência"
+     ],
+     [
+      "Relação com a seleção de itens",
+      "Está ligado à seleção de itens da amostra",
+      "Não decorre da seleção de itens"
+     ]
+    ]
+   },
+   {
+    "titulo": "Amostragem estatística x baseada no risco/não estatística",
+    "cab": [
+     "Aspecto",
+     "Estatística",
+     "Baseada no risco / não estatística"
+    ],
+    "linhas": [
+     [
+      "Seleção",
+      "Probabilística, com chance conhecida e igual para cada unidade",
+      "Direciona itens conforme o risco"
+     ],
+     [
+      "Inferência à população",
+      "Permite, estimando risco e erro",
+      "Não permite extrapolar para toda a população"
+     ],
+     [
+      "Exigência de evidência",
+      "Registra-se o grau de incerteza da generalização",
+      "Evidência apropriada e suficiente"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Ao definir testes de controles e de detalhes, o auditor deve determinar meios eficazes de seleção dos itens a testar.",
+   "Na amostragem estatística, toda unidade da população tem chance conhecida e igual de seleção.",
+   "A amostragem estatística permite estimar risco e erro e inferir para a população, registrando-se o grau de incerteza.",
+   "Concluir sobre toda a população exige amostra representativa, em regra estatística; a amostragem baseada no risco não permite extrapolar.",
+   "Na amostragem não estatística o auditor deve obter evidência apropriada e suficiente.",
+   "Com distorção esperada alta, deve-se considerar amostra maior nos testes de detalhes.",
+   "Distorção tolerável é valor monetário fixado pelo auditor.",
+   "Taxa de desvio ou distorção inesperadamente alta eleva o risco avaliado, salvo evidência adicional em contrário, sem invalidar automaticamente a amostra."
+  ]
+ },
+ "6": {
+  "resumo": "**Testes de observância** (testes de controle) avaliam se os **controles internos** existem, funcionam como estabelecido e são cumpridos, ou seja, sua efetividade operacional e a aderência aos procedimentos da administração (Art. 4, NBC TA 330). Os **procedimentos substantivos** detectam distorções relevantes nas afirmações e incluem testes de detalhes e procedimentos analíticos substantivos; a suficiência, exatidão e validade dos dados cabem a eles, e não aos testes de observância. O auditor deve realizar testes de controle se pretende confiar na efetividade dos controles, ou se os procedimentos substantivos sozinhos não fornecem evidência apropriada e suficiente (Art. 8). Ao testar, deve usar outros procedimentos além da indagação, verificando como, com que consistência e por quem os controles foram aplicados, e se há controles indiretos dos quais dependem (Art. 10). Testes de controle não dispensam os testes substantivos.",
+  "tabelas": [
+   {
+    "titulo": "Teste de controle x procedimento substantivo (Art. 4, NBC TA 330)",
+    "cab": [
+     "Aspecto",
+     "Teste de controle (observância)",
+     "Procedimento substantivo"
+    ],
+    "linhas": [
+     [
+      "Finalidade",
+      "Avaliar a efetividade operacional dos controles na prevenção ou detecção e correção de distorções relevantes",
+      "Detectar distorções relevantes no nível de afirmações"
+     ],
+     [
+      "Objeto",
+      "Controles internos e sua confiabilidade",
+      "Veracidade de saldos, transações e divulgações; suficiência, exatidão e validade dos dados"
+     ],
+     [
+      "Formas",
+      "Inspeção de documentos, entrevistas e outros procedimentos além da indagação",
+      "Testes de detalhes e procedimentos analíticos substantivos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Testes de observância avaliam se os controles internos existem e funcionam como estabelecido.",
+   "Teste de controle avalia a efetividade operacional dos controles na prevenção ou detecção e correção de distorções relevantes.",
+   "Suficiência, exatidão e validade dos dados são objeto dos testes substantivos, e não dos de observância.",
+   "Procedimentos substantivos incluem testes de detalhes e procedimentos analíticos substantivos.",
+   "Se os procedimentos substantivos sozinhos não fornecem evidência suficiente, o auditor deve aplicar testes de controle.",
+   "Nos testes de controle, a indagação sozinha não basta: aplicam-se também inspeção de documentos e outros procedimentos.",
+   "O auditor verifica o modo, a consistência e por quem ou por quais meios os controles foram aplicados, e se dependem de controles indiretos.",
+   "Testes de observância não substituem nem dispensam os testes substantivos."
+  ]
+ },
+ "7": {
+  "resumo": "Segundo o Art. 4 da NBC TA 330, **procedimento substantivo** é o planejado para detectar **distorções** relevantes no nível de afirmações e inclui **testes de detalhes** (classes de transações, saldos de contas e divulgações) e **procedimentos analíticos substantivos**. **Teste de controle** avalia a efetividade operacional dos controles na prevenção, detecção e correção de distorções relevantes. Os testes substantivos buscam evidência sobre suficiência, exatidão, validade e integridade de registros e saldos, e podem ser feitos sem testes de controle, com maior volume. Controles eficazes permitem reduzir a quantidade de testes substantivos, mas não os dispensam nem os ampliam. Testes de detalhes e analíticos diferem em propósito e método, e não há roteiro único.",
+  "tabelas": [
+   {
+    "titulo": "Teste de controle x procedimento substantivo (Art. 4, NBC TA 330)",
+    "cab": [
+     "Aspecto",
+     "Teste de controle",
+     "Procedimento substantivo"
+    ],
+    "linhas": [
+     [
+      "Finalidade",
+      "Avaliar a efetividade operacional dos controles",
+      "Detectar distorções relevantes no nível de afirmações"
+     ],
+     [
+      "Espécies",
+      "Avaliam desenho e operação dos controles",
+      "Testes de detalhes e procedimentos analíticos substantivos"
+     ],
+     [
+      "Exemplo nas questões",
+      "Verificar a eficácia dos controles internos",
+      "Confirmação externa de saldos e prazos de contas a receber (teste de detalhes); prazo médio de pagamento a fornecedores (analítico substantivo)"
+     ]
+    ]
+   },
+   {
+    "titulo": "Espécies de procedimento substantivo",
+    "cab": [
+     "Espécie",
+     "Aplicação",
+     "Característica"
+    ],
+    "linhas": [
+     [
+      "Teste de detalhes",
+      "Classes de transações, saldos de contas e divulgações",
+      "Ex.: confirmação externa de saldos"
+     ],
+     [
+      "Procedimento analítico substantivo",
+      "Comparação de relações",
+      "Ex.: prazo médio de pagamento a fornecedores"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Procedimento substantivo é planejado para detectar distorções relevantes no nível de afirmações.",
+   "Os procedimentos substantivos incluem testes de detalhes e procedimentos analíticos substantivos.",
+   "Testes de detalhes aplicam-se a classes de transações, saldos de contas e divulgações.",
+   "Teste de controle avalia a efetividade operacional dos controles, não é procedimento substantivo.",
+   "Confirmação externa de saldos de contas a receber é teste de detalhes, e não teste de controle.",
+   "Prazo médio de pagamento a fornecedores é procedimento analítico substantivo.",
+   "Controles eficazes permitem reduzir a quantidade de testes substantivos, sem dispensá-los.",
+   "Testes substantivos podem ser feitos sem testes de controle, com maior volume.",
+   "Testes de detalhes e analíticos substantivos não são testes de observância: estes avaliam controles."
+  ]
+ },
+ "8": {
+  "resumo": "O **procedimento substantivo** detecta **distorções relevantes** nas afirmações e abrange testes de detalhes e procedimentos analíticos substantivos (Art. 4, NBC TA 330). O teste de controle avalia a eficácia operacional dos controles e não é substantivo. Os testes de **superavaliação** miram contas que tendem a ser infladas, como **ativo** e **despesas** (conforme o gabarito), enquanto a subavaliação alcança as demais, como passivo e receitas. Ambos exigem análises comparativas entre valores registrados e parâmetros técnicos, sem foco em um só grupo. Pelo Art. 7, quanto maior o risco avaliado, mais persuasiva deve ser a evidência, e a natureza, a época e a extensão dos procedimentos respondem aos riscos de nível de afirmação (risco inerente e de controle). Pelo Art. 8, testes de controle são exigidos se o auditor espera controles efetivos ou se só os substantivos não bastam; pelo Art. 9, quanto maior a confiança no controle, mais persuasiva a evidência.",
+  "tabelas": [
+   {
+    "titulo": "Superavaliação x subavaliação (conforme as regras das questões)",
+    "cab": [
+     "Aspecto",
+     "Superavaliação",
+     "Subavaliação"
+    ],
+    "linhas": [
+     [
+      "Contas típicas",
+      "Ativo e despesas (conforme o gabarito)",
+      "Passivo e receitas"
+     ],
+     [
+      "Método",
+      "Comparação entre valores registrados e parâmetros técnicos",
+      "Comparação entre valores registrados e parâmetros técnicos"
+     ]
+    ]
+   },
+   {
+    "titulo": "Quando fazer testes de controle (Art. 8, NBC TA 330)",
+    "cab": [
+     "Hipótese",
+     "Consequência"
+    ],
+    "linhas": [
+     [
+      "Avaliação de risco inclui expectativa de controles operando efetivamente",
+      "Planejar e realizar testes de controle"
+     ],
+     [
+      "Procedimentos substantivos isoladamente não dão evidência apropriada e suficiente",
+      "Planejar e realizar testes de controle, mesmo sem esperar controles efetivos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Procedimento substantivo detecta distorções relevantes no nível de afirmações.",
+   "Procedimentos substantivos abrangem testes de detalhes e procedimentos analíticos substantivos.",
+   "Teste de controle avalia a eficácia operacional dos controles e não é procedimento substantivo.",
+   "Superavaliação atinge contas que tendem a ser infladas: ativo e despesas, conforme o gabarito.",
+   "Testes de super e subavaliação exigem comparação entre valores registrados e parâmetros técnicos.",
+   "Se só procedimentos substantivos não dão evidência suficiente, o auditor realiza testes de controle.",
+   "Quanto maior o risco avaliado, mais persuasiva deve ser a evidência.",
+   "Suficiência mede a quantidade da evidência; adequação mede a qualidade (relevância e confiabilidade).",
+   "Evidência de auditoria inclui registros contábeis e informações de outras fontes."
+  ]
+ },
+ "9": {
+  "resumo": "Pela NBC TA 500 (Art. 5), **evidência** de auditoria compreende as informações usadas pelo auditor para fundamentar sua opinião, incluindo registros contábeis e informações de outras fontes. A **adequação** mede a qualidade (relevância e **confiabilidade**) e a suficiência mede a quantidade. Segundo a NBC TA 505 (Art. 2), a evidência é mais confiável quando vem de **fontes externas** independentes, quando obtida diretamente pelo auditor e quando está em forma de documento; assim, confirmações externas podem ser mais confiáveis que evidência gerada internamente. Quanto maior o risco, a materialidade e a sensibilidade, mais persuasiva e robusta deve ser a evidência (Art. 9, NBC TA 330). Entrevistas e observações são válidas, em geral corroboradas por outras evidências. Sem evidência adequada e suficiente, o auditor deve abster-se de relatar o achado.",
+  "tabelas": [
+   {
+    "titulo": "Fatores de maior confiabilidade da evidência (Art. 2, NBC TA 505)",
+    "cab": [
+     "Mais confiável",
+     "Menos confiável"
+    ],
+    "linhas": [
+     [
+      "Obtida de fontes independentes externas à entidade",
+      "Gerada internamente pela entidade"
+     ],
+     [
+      "Obtida diretamente pelo auditor",
+      "Obtida indiretamente ou por inferência"
+     ],
+     [
+      "Na forma de documento (papel, eletrônico ou outro meio)",
+      "Sem documento que a corrobore, como testemunho isolado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Suficiência x adequação (Art. 5, NBC TA 500)",
+    "cab": [
+     "Conceito",
+     "Mede",
+     "Componentes"
+    ],
+    "linhas": [
+     [
+      "Suficiência",
+      "Quantidade da evidência",
+      "Depende do risco de distorção relevante e da qualidade da evidência"
+     ],
+     [
+      "Adequação",
+      "Qualidade da evidência",
+      "Relevância e confiabilidade"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Evidência de auditoria inclui registros contábeis e informações de outras fontes.",
+   "Adequação mede a qualidade da evidência: relevância e confiabilidade.",
+   "Evidência de fontes externas independentes é mais confiável que a produzida internamente.",
+   "Evidência obtida diretamente pelo auditor é mais confiável que a obtida indiretamente ou por inferência.",
+   "Com riscos elevados de distorção, o auditor obtém evidência mais persuasiva, e não mais resumida.",
+   "Achado é qualquer desvio em relação ao critério; não exige dano financeiro.",
+   "Achados podem se apoiar em evidência circunstancial, se qualificada quanto às limitações e corroborada.",
+   "Sem evidência adequada e suficiente, o auditor deve abster-se de relatar o achado.",
+   "O auditor deve documentar as evidências coletadas, inclusive as que não sustentam diretamente a conclusão."
+  ]
+ },
+ "10": {
+  "resumo": "A **responsabilidade primária** por prevenir e detectar **fraude** é da administração e dos responsáveis pela **governança**, e não do auditor. O auditor deve planejar e executar a auditoria para obter **segurança razoável** (nível elevado, mas não absoluto) de que as demonstrações estão livres de distorção relevante, por **fraude** ou **erro**. Isso inclui identificar e avaliar os riscos de fraude, responder a eles e comunicar os assuntos relacionados à fraude. O risco de não detectar fraude é maior que o de não detectar erro, mas isso não reduz a responsabilidade do auditor. O **ceticismo profissional** é postura questionadora e alerta, mantida durante toda a auditoria, inclusive quanto à possibilidade de transgressão dos controles pela administração. Nas respostas aos riscos, o auditor incorpora **imprevisibilidade** na natureza, na época e na extensão dos procedimentos. O auditor pode identificar ou suspeitar de fraude, mas não estabelece juridicamente se ela ocorreu. Fraude ou suspeita envolvendo a administração, empregados com funções significativas no controle interno ou outros, exceto assuntos claramente inconsequentes, deve ser comunicada em tempo hábil à governança, salvo se a lei ou o regulamento proibir.",
+  "tabelas": [
+   {
+    "titulo": "Fraude e erro na auditoria (NBC TA 240)",
+    "cab": [
+     "Aspecto",
+     "Conteúdo"
+    ],
+    "linhas": [
+     [
+      "Risco de não detecção",
+      "Maior para distorção por fraude do que por erro"
+     ],
+     [
+      "Responsabilidade do auditor",
+      "Mantida: segurança razoável para fraude e para erro"
+     ],
+     [
+      "Procedimentos eficazes",
+      "Os eficazes para detectar erro podem não ser eficazes para detectar fraude"
+     ],
+     [
+      "Caracterização jurídica",
+      "Não cabe ao auditor estabelecer juridicamente se houve fraude"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A responsabilidade primária por prevenir e detectar fraude é da administração e da governança, e não do auditor.",
+   "O auditor busca segurança razoável, que é nível elevado, mas não absoluto, de segurança.",
+   "O auditor não revisa todas as transações; aplica procedimentos com base em risco, relevância e amostragem.",
+   "Ceticismo profissional é postura questionadora e alerta com avaliação crítica das evidências, e não presunção de desonestidade.",
+   "O ceticismo profissional deve ser mantido durante toda a auditoria, considerando a possibilidade de transgressão dos controles pela administração.",
+   "Na resposta aos riscos de fraude, o auditor incorpora imprevisibilidade na natureza, na época e na extensão dos procedimentos.",
+   "A caracterização jurídica da fraude não cabe ao auditor, que pode apenas identificá-la ou suspeitar dela.",
+   "Fraude ou suspeita envolvendo a administração deve ser comunicada em tempo hábil à governança, que discute com o auditor os procedimentos necessários, salvo proibição legal."
+  ]
+ },
+ "11": {
+  "resumo": "A **auditoria financeira** aumenta o grau de confiança dos usuários nas demonstrações contábeis. Ela busca **asseguração razoável**, e não absoluta, expressa em opinião e/ou relatório. O auditor examina registros e documentos, coleta informações e confirmações e confronta a situação real com os critérios aplicáveis, verificando se as demonstrações refletem adequadamente a posição patrimonial e o desempenho. As distorções identificadas são comunicadas à administração ou à governança. Se não forem corrigidas, o auditor avalia sua relevância e o impacto na opinião. Segundo a NBC TA 540, o auditor deve revisar o resultado das estimativas contábeis anteriores, ou sua reestimativa subsequente, para identificar e avaliar riscos de distorção relevante no período corrente. Essa revisão não visa questionar julgamentos anteriores que eram apropriados com as informações disponíveis na época. **Eventos subsequentes** e **contingências** são pontos críticos, mas só os relevantes exigem ajuste ou divulgação.",
+  "tabelas": [],
+  "checklist": [
+   "A auditoria financeira aumenta o grau de confiança dos usuários nas demonstrações contábeis.",
+   "A asseguração da auditoria financeira é razoável, e não absoluta.",
+   "O auditor confronta a situação real do objeto com os critérios aplicáveis, e não com outros parâmetros.",
+   "Distorções identificadas são comunicadas à administração ou à governança.",
+   "Distorções não corrigidas têm sua relevância e seu impacto na opinião avaliados pelo auditor.",
+   "O auditor deve revisar o resultado das estimativas contábeis anteriores para identificar e avaliar riscos no período corrente.",
+   "A revisão de estimativas anteriores não visa questionar julgamentos que eram apropriados com as informações disponíveis na época.",
+   "Nem toda contingência é refletida: depende de probabilidade e mensuração, podendo ser apenas divulgada."
+  ]
+ },
+ "12": {
+  "resumo": "Os **registros contábeis** compreendem os lançamentos e sua documentação-suporte, os livros diário e razão e as planilhas de conciliações. A **evidência de auditoria** inclui as informações dos registros contábeis e as de outras fontes. A **suficiência** mede a quantidade de evidência, e a **adequação** mede a qualidade, isto é, a relevância e a confiabilidade. A evidência é mais confiável quando vem de fontes independentes externas, quando é obtida diretamente pelo auditor e quando está na forma de documento. A **confirmação externa** é a resposta escrita direta de um terceiro ao auditor, em papel, em meio eletrônico ou outro. Na **confirmação positiva** o terceiro sempre responde, concordando, discordando ou fornecendo as informações. Na confirmação negativa ele responde só se discordar. Quanto maior o risco avaliado, mais persuasiva deve ser a evidência. Na recomposição do caixa, o **saldo credor** indica possível **caixa dois**.",
+  "tabelas": [
+   {
+    "titulo": "Confirmação positiva x negativa (NBC TA 505)",
+    "cab": [
+     "Aspecto",
+     "Positiva",
+     "Negativa"
+    ],
+    "linhas": [
+     [
+      "Resposta do terceiro",
+      "Sempre responde ao auditor",
+      "Responde só se discordar"
+     ],
+     [
+      "Conteúdo da resposta",
+      "Concorda, discorda ou fornece as informações solicitadas",
+      "Apenas a discordância"
+     ]
+    ]
+   },
+   {
+    "titulo": "Suficiência x adequação da evidência",
+    "cab": [
+     "Conceito",
+     "Mede",
+     "Característica"
+    ],
+    "linhas": [
+     [
+      "Suficiência",
+      "Quantidade de evidência",
+      "Afetada pelo risco avaliado e pela qualidade da evidência"
+     ],
+     [
+      "Adequação",
+      "Qualidade da evidência",
+      "Relevância e confiabilidade"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Suficiência é a medida da quantidade de evidência de auditoria.",
+   "Adequação é a medida da qualidade da evidência, ou seja, sua relevância e confiabilidade.",
+   "Registros contábeis incluem lançamentos, documentação-suporte, livros diário e razão e planilhas de conciliações.",
+   "A evidência de auditoria inclui registros contábeis e informações de outras fontes.",
+   "Resposta escrita do banco direto ao auditor é confirmação externa.",
+   "Evidência de fontes externas independentes é, em regra, mais confiável que a gerada internamente pela entidade.",
+   "Na confirmação positiva o terceiro sempre responde; na negativa, só se discordar.",
+   "Quanto maior o risco avaliado, mais persuasiva deve ser a evidência.",
+   "Saldo credor de caixa na recomposição indica possível caixa dois."
+  ]
+ },
+ "13": {
+  "resumo": "O **saldo credor na conta caixa** não existe de fato: caixa não pode ter saldo real negativo. Quando aparece na escrituração, é indício de **omissão de receitas** (falta de emissão de documentos fiscais), de **recursos sem origem** ou de despesa lançada erradamente, e pode ser usado como evidência de infração. O auditor deve investigar até o **documento de origem**, conciliar com bancos e EFD e testar a **ocultação de receitas**, e não apenas reclassificar contabilmente. Recompor o caixa exige conciliação ampliada, mês a mês, de livro caixa, extratos, recebimentos e arquivos fiscais, e não simples declaração da administração. Pela NBC TA 240, a **intencionalidade** distingue fraude de erro; o auditor não determina juridicamente se houve fraude. A fraude da administração é mais difícil de detectar, pois ela pode manipular registros e burlar controles, e as limitações inerentes da auditoria não justificam aceitar evidência menos que persuasiva.",
+  "tabelas": [
+   {
+    "titulo": "Fraude x erro e fraude da administração x de empregados (NBC TA 240)",
+    "cab": [
+     "Aspecto",
+     "Fraude",
+     "Erro"
+    ],
+    "linhas": [
+     [
+      "Ação subjacente",
+      "Intencional",
+      "Não intencional"
+     ],
+     [
+      "Papel do auditor",
+      "Identifica ou suspeita de distorção decorrente de fraude, mas não determina juridicamente sua ocorrência",
+      "Identifica distorção nas demonstrações contábeis"
+     ],
+     [
+      "Risco de não detecção",
+      "Maior quando praticada pela administração, que pode manipular registros e burlar controles",
+      "Não há essa distinção nos textos fornecidos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Caixa não tem saldo credor real; o saldo credor na escrituração é indício de omissão de receitas ou de recursos sem origem.",
+   "O saldo credor de caixa pode ser usado como evidência de infração.",
+   "O saldo credor também pode indicar inconsistência na escrituração, como despesa lançada erradamente.",
+   "O tratamento correto é investigar até o documento de origem, conciliar com bancos e EFD e testar ocultação de receitas, e não reclassificar contabilmente.",
+   "Recompor o caixa exige conciliação ampliada mês a mês de livro caixa, extratos, recebimentos e arquivos fiscais, e não declaração da administração.",
+   "A intencionalidade da ação distingue fraude (intencional) de erro (não intencional).",
+   "O auditor pode identificar ou suspeitar de fraude, mas não estabelece juridicamente se ela ocorreu.",
+   "Limitações inerentes da auditoria não justificam aceitar evidência menos que persuasiva."
+  ]
+ },
+ "14": {
+  "resumo": "Para validar **aumento de capital social**, **integralização** ou adiantamentos de sócios, não basta declaração ou alteração contratual isolada: exige-se **transferência bancária** identificada do sócio, conciliação bancária, documento societário e contabilização coerente. Pela NBC TA 550, transações com **partes relacionadas** no **curso normal dos negócios** podem não representar risco de distorção relevante maior que as com partes não relacionadas. Em algumas circunstâncias, porém, o risco é maior: estruturas complexas, sistemas ineficazes de identificação e transações fora das condições normais de mercado, como as sem contraprestação. Mesmo que a estrutura de relatório exija pouco ou nada, o auditor deve obter **entendimento** dessas partes, o que também ajuda a avaliar fatores de risco de fraude. As limitações inerentes da auditoria têm efeito potencial maior nesse tema, pois a administração pode desconhecer as partes e há mais oportunidade de conluio, ocultação ou manipulação.",
+  "tabelas": [
+   {
+    "titulo": "Risco das transações com partes relacionadas (NBC TA 550)",
+    "cab": [
+     "Situação",
+     "Risco de distorção relevante"
+    ],
+    "linhas": [
+     [
+      "Curso normal dos negócios",
+      "Pode não ser maior que o de transações similares com partes não relacionadas"
+     ],
+     [
+      "Estruturas extensas e complexas de relacionamentos",
+      "Pode ser maior"
+     ],
+     [
+      "Sistemas de informação ineficazes para identificar transações e saldos",
+      "Pode ser maior"
+     ],
+     [
+      "Transações fora das condições normais de mercado, como sem contraprestação",
+      "Pode ser maior"
+     ]
+    ]
+   },
+   {
+    "titulo": "Entidades sob controle comum do estado",
+    "cab": [
+     "Situação",
+     "Parte relacionada?"
+    ],
+    "linhas": [
+     [
+      "Apenas controle comum do estado",
+      "Não necessariamente"
+     ],
+     [
+      "Controle comum do estado com transações significativas ou compartilhamento significativo de recursos",
+      "Sim, passam a ser consideradas"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A integralização exige transferência bancária identificada do sócio, conciliação bancária, documento societário e contabilização coerente.",
+   "Declaração ou alteração contratual isolada não comprova a efetiva entrega dos recursos.",
+   "Transações com partes relacionadas no curso normal dos negócios podem não trazer risco maior que transações similares com não relacionadas.",
+   "Dizer que partes relacionadas sempre implicam risco significativo é incorreto.",
+   "Mesmo com estrutura que exige pouco ou nada, o auditor deve obter entendimento das partes relacionadas; ficar dispensado é falso.",
+   "O entendimento das partes relacionadas ajuda a avaliar fatores de risco de fraude, pois a fraude pode ser cometida mais facilmente por meio delas.",
+   "Os efeitos potenciais das limitações inerentes sobre a detecção de distorções são maiores no contexto de partes relacionadas.",
+   "Transação em condições normais de mercado é a feita entre comprador e vendedor voluntários, não relacionados, independentes e buscando seus melhores interesses.",
+   "Entidades sob controle comum do estado não são sempre partes relacionadas; exige-se transações significativas ou compartilhamento significativo de recursos."
+  ]
+ },
+ "15": {
+  "resumo": "Aquisições de mercadorias, bens, serviços e outros ativos **não contabilizados** e sem comprovação da **origem do numerário** indicam **caixa dois**. O auditor considera a autuação por omissão e a inclusão na **base de cálculo**. O procedimento é confrontar NF-e de entrada com recebimento, fornecedores e extratos bancários, com corte e circularização, e não analisar margens isoladamente. Pela NBC TA 500, **evidência de auditoria** é a informação usada para chegar às conclusões que fundamentam a opinião, incluindo os **registros contábeis** e outras fontes. A **adequação** mede a qualidade da evidência (relevância e confiabilidade). Pela NBC TA 240, o auditor busca **segurança razoável**, nível elevado mas não absoluto, e a **responsabilidade primária** por prevenir e detectar fraude é da administração e da governança.",
+  "tabelas": [
+   {
+    "titulo": "Conceitos de evidência de auditoria (NBC TA 500)",
+    "cab": [
+     "Conceito",
+     "Significado"
+    ],
+    "linhas": [
+     [
+      "Evidência de auditoria",
+      "Informações usadas pelo auditor para concluir e fundamentar a opinião, incluindo registros contábeis e outras fontes"
+     ],
+     [
+      "Adequação",
+      "Medida da qualidade da evidência: relevância e confiabilidade para suportar as conclusões"
+     ],
+     [
+      "Suficiência",
+      "Medida da quantidade da evidência"
+     ],
+     [
+      "Registros contábeis",
+      "Lançamentos e documentação-suporte (cheques, transferências, faturas, contratos), livros diário, razões e auxiliares, e planilhas de trabalho"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Aquisições não contabilizadas e sem origem comprovada indicam caixa dois.",
+   "Nesses casos, o auditor considera autuação por omissão e inclusão na base de cálculo.",
+   "O procedimento correto confronta NF-e de entrada com recebimento, fornecedores e extratos bancários, com corte e circularização, e não análise de margens isolada.",
+   "Evidência de auditoria compreende as informações usadas para fundamentar a opinião, incluindo registros contábeis e outras fontes.",
+   "A adequação é a medida da qualidade da evidência: relevância e confiabilidade.",
+   "A suficiência mede a quantidade da evidência; a qualidade é medida pela adequação.",
+   "A quantidade necessária de evidência depende dos riscos de distorção relevante avaliados e da qualidade da evidência obtida.",
+   "Os registros contábeis incluem livros e a documentação-suporte, como cheques, transferências, faturas e contratos.",
+   "O auditor obtém segurança razoável, e não absoluta; a responsabilidade primária por prevenir e detectar fraude é da administração e da governança."
+  ]
+ },
+ "16": {
+  "resumo": "A **baixa fictícia de títulos a receber** é **fraude** (ato intencional), não erro contábil não intencional; ela mascara inadimplência e afeta os analíticos. É detectada por **confirmação externa**, que é a evidência de auditoria obtida como resposta escrita direta de um terceiro (a **parte que confirma**) ao auditor, em papel, formato eletrônico ou outro meio. Evidência obtida diretamente pelo auditor é mais confiável que a obtida indiretamente ou por inferência. O auditor mantém controle das solicitações (define a informação, escolhe a parte, endereça com retorno direto a ele e envia, com 2º pedido se cabível). Diante de recusa da administração, indaga os motivos, avalia riscos (inclusive de fraude) e executa **procedimentos alternativos**. Para cada **resposta não recebida** faz procedimentos alternativos; se a resposta positiva for necessária e não vier, os alternativos não bastam e há implicações para a opinião (NBC TA 705).",
+  "tabelas": [
+   {
+    "titulo": "Tipos de solicitação e de resposta (NBC TA 505, item 6)",
+    "cab": [
+     "Conceito",
+     "Como funciona"
+    ],
+    "linhas": [
+     [
+      "Confirmação positiva",
+      "A parte responde diretamente ao auditor, indicando se concorda ou discorda, ou fornecendo as informações solicitadas"
+     ],
+     [
+      "Confirmação negativa",
+      "A parte responde diretamente ao auditor somente se discordar das informações da solicitação"
+     ],
+     [
+      "Resposta não recebida",
+      "A parte não responde ou responde de forma incompleta à positiva, ou há devolução de solicitação não entregue (ex.: destinatário não localizado)"
+     ],
+     [
+      "Exceção",
+      "Resposta que indica diferença entre as informações solicitadas, ou entre os registros da entidade e as informações da parte que confirma"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A baixa fictícia de títulos a receber é fraude, ato intencional, e não erro contábil não intencional.",
+   "A baixa fictícia mascara inadimplência e é detectada por confirmação externa; afeta os analíticos.",
+   "Confirmação externa é a resposta escrita direta de terceiro ao auditor, em papel, formato eletrônico ou outro meio.",
+   "Evidência obtida diretamente pelo auditor é mais confiável que a obtida indiretamente ou por inferência.",
+   "Na confirmação negativa a parte responde ao auditor somente se discordar.",
+   "A devolução de solicitação não entregue é resposta não recebida, e não exceção.",
+   "Diante de recusa da administração, o auditor questiona os motivos e executa procedimentos alternativos, não a aceita sem questionamento.",
+   "Se a resposta positiva é necessária e não vem, os procedimentos alternativos não bastam e há implicações para a opinião (NBC TA 705), como ressalva ou abstenção."
+  ]
+ },
+ "17": {
+  "resumo": "O cotejamento de recebíveis com os registros contábeis de receitas apoia-se em **confirmações externas**. A evidência é mais confiável quando vem de **fontes independentes externas**, quando obtida diretamente pelo auditor e quando está em forma de documento; assim, confirmações recebidas diretamente pelo auditor podem ser mais confiáveis que a evidência gerada internamente pela entidade. O auditor mantém controle sobre as solicitações, e as respostas devem ir diretamente a ele, sem passar pela administração. Se a administração recusar o envio, o auditor indaga as razões, avalia riscos de distorção relevante (inclusive fraude) e executa **procedimentos alternativos**, mesmo que a recusa pareça razoável. Se a confirmação positiva for necessária e os alternativos não derem evidência, há implicações para a opinião (NBC TA 705), com opinião modificada.",
+  "tabelas": [
+   {
+    "titulo": "Confirmação positiva x negativa x resposta não recebida",
+    "cab": [
+     "Conceito",
+     "Característica"
+    ],
+    "linhas": [
+     [
+      "Positiva",
+      "A parte responde ao auditor, concordando ou discordando, ou fornecendo a informação solicitada"
+     ],
+     [
+      "Negativa",
+      "A parte responde somente se discordar das informações"
+     ],
+     [
+      "Resposta não recebida",
+      "Ausência de resposta ou resposta incompleta à positiva, ou devolução de solicitação não entregue"
+     ],
+     [
+      "Exceção",
+      "Resposta que indica diferença entre as informações solicitadas ou entre os registros da entidade e as da parte que confirma"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A evidência é mais confiável quando vem de fontes independentes externas à entidade.",
+   "Confirmações recebidas diretamente pelo auditor podem ser mais confiáveis que a evidência gerada internamente.",
+   "A evidência obtida direta pelo auditor é mais confiável que a obtida indiretamente ou por inferência.",
+   "Confirmação externa é resposta escrita direta de terceiro ao auditor, em papel, formato eletrônico ou outro meio.",
+   "Na confirmação negativa a parte responde somente se discordar; concordar ou discordar é a positiva.",
+   "O auditor controla as solicitações: define a informação, escolhe a parte, endereça, envia e faz 2º pedido se cabível.",
+   "As respostas vão diretamente ao auditor, sem passar pela administração para repasse.",
+   "Mesmo com recusa razoável da administração, o auditor executa procedimentos alternativos; e, se a positiva for necessária e sem evidência alternativa, a opinião é modificada (NBC TA 705)."
+  ]
+ },
+ "18": {
+  "resumo": "Na auditoria dos estoques, a **superavaliação dos custos** ocorre, por exemplo, ao ativar **ociosidade anormal** ou **propaganda** no custo, o que superavalia ativo circulante e lucro líquido. O custo inclui frete, seguro e impostos não recuperáveis, exclui despesas administrativas e de venda, e respeita o menor entre custo e VRL. Se o estoque for relevante, o auditor acompanha a **contagem física** (avalia instruções, observa, inspeciona e testa), salvo se **impraticável**, e testa os registros finais de estoque. Se a contagem for em data diferente do balanço, testa as movimentações entre as datas. Se o acompanhamento for impraticável, aplica procedimentos alternativos; sem evidência, modifica a opinião (NBC TA 705). O plano concilia NF-e, EFD, razão e inventário físico, reprecifica com fichas de custo, testa o corte e revisa rateios de CIF.",
+  "tabelas": [],
+  "checklist": [
+   "Observar o inventário físico, testar corte, reprecificar com fichas de custo e revisar rateios de CIF, e não só indicadores.",
+   "Ativar ociosidade anormal no estoque superavalia ativo circulante e lucro, e não subavalia.",
+   "Propaganda ativada no custo do estoque superavalia lucro líquido e ativo circulante.",
+   "A correção da superavaliação é efeito contábil e não altera o caixa operacional.",
+   "O custo dos estoques inclui frete, seguro e impostos não recuperáveis, exclui despesas administrativas e de venda, e respeita o menor entre custo e VRL.",
+   "O plano correto concilia NF-e, EFD, razão e inventário físico e recompõe o custo sem ICMS recuperável, sem aceitar o custo do ERP.",
+   "Com estoque relevante, o auditor acompanha a contagem física, salvo se impraticável.",
+   "Com contagem em data diferente do balanço, o auditor testa as movimentações até a data das demonstrações; se o acompanhamento for impraticável e sem evidência alternativa, modifica a opinião (NBC TA 705)."
+  ]
+ },
+ "19": {
+  "resumo": "A auditoria do ativo realizável a longo prazo, para identificar **origens de recursos fictícias**, deve integrar a verificação documental dos ativos com a análise crítica da origem dos recursos, por cruzamento de informações. Empréstimos de sócios não formalizados, com offshores e sem amortização indicam origens fictícias para lavagem de receita, e não planejamento tributário legítimo. Pela NBC TA 540, as **estimativas contábeis** são feitas pela administração quando os valores não podem ser observados diretamente, e estão sujeitas à **incerteza da estimativa**. A natureza, a época e a extensão dos procedimentos variam conforme essa incerteza, e o risco inerente é avaliado separadamente. Pela NBC TA 550, as transações com **partes relacionadas** podem ter risco maior de **distorção relevante** (por exemplo, sem contraprestação), e o entendimento delas é necessário mesmo sem exigência na estrutura aplicável e serve à avaliação de fatores de risco de fraude.",
+  "tabelas": [
+   {
+    "titulo": "Transações com partes relacionadas (NBC TA 550)",
+    "cab": [
+     "Situação",
+     "Risco de distorção relevante"
+    ],
+    "linhas": [
+     [
+      "Transação no curso normal dos negócios",
+      "Pode não ser maior que o de transações similares com partes não relacionadas"
+     ],
+     [
+      "Relacionamentos e estruturas extensos e complexos",
+      "Pode ser maior, pela complexidade das transações"
+     ],
+     [
+      "Sistemas de informação ineficazes na identificação das transações",
+      "Pode ser maior"
+     ],
+     [
+      "Fora dos termos normais de mercado (por exemplo, sem contraprestação)",
+      "Pode ser maior"
+     ]
+    ]
+   },
+   {
+    "titulo": "Grau de incerteza da estimativa e procedimentos (NBC TA 540)",
+    "cab": [
+     "Incerteza, complexidade e subjetividade",
+     "Procedimentos de avaliação de risco e adicionais"
+    ],
+    "linhas": [
+     [
+      "Muito baixas",
+      "Não se espera que sejam extensos"
+     ],
+     [
+      "Muito altas",
+      "Espera-se que sejam mais extensos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A verificação documental dos ativos deve ser integrada à análise crítica das origens dos recursos, por cruzamento de informações.",
+   "Empréstimos de sócios não formalizados, com offshores e sem amortização indicam origens fictícias para lavagem de receita.",
+   "Estimativas contábeis são feitas pela administração quando os valores monetários não podem ser diretamente observados.",
+   "A incerteza da estimativa reflete limitações inerentes de conhecimento ou dados.",
+   "Na NBC TA 540, natureza, época e extensão dos procedimentos variam conforme a incerteza da estimativa.",
+   "A NBC TA 540 exige a avaliação separada do risco inerente no nível de afirmações.",
+   "Nem toda transação com parte relacionada tem risco maior; as do curso normal dos negócios podem não ter.",
+   "O auditor deve entender as partes relacionadas mesmo sem exigências na estrutura aplicável, pois a fraude pode ser cometida mais facilmente por meio delas."
+  ]
+ },
+ "20": {
+  "resumo": "**Ativos ocultos** indicam subavaliação de ativos para reduzir a base de cálculo dos tributos. Para identificá-los, o auditor concilia registros com o inventário físico e analisa alienações, inventaria, comprova a propriedade, reclassifica gastos não elegíveis e recalcula a depreciação. Pela NBC TA 540, estimativas como vida útil e depreciação são feitas pela administração porque não há observação direta, e há **incerteza da estimativa**. Os procedimentos são escalonados conforme essa incerteza, complexidade e subjetividade, e o risco inerente é avaliado separadamente. Pela NBC TA 500, a **evidência de auditoria** inclui os **registros contábeis** e informações de outras fontes, o que ajuda a achar ativos não registrados.",
+  "tabelas": [
+   {
+    "titulo": "Evidência de auditoria e registros contábeis (NBC TA 500)",
+    "cab": [
+     "Conceito",
+     "Conteúdo"
+    ],
+    "linhas": [
+     [
+      "Registros contábeis",
+      "Lançamentos e documentação-suporte, livros diário, razões geral e auxiliares, reclassificações não refletidas no diário e planilhas de trabalho"
+     ],
+     [
+      "Evidência de auditoria",
+      "Informações usadas pelo auditor para chegar às conclusões da opinião, incluindo registros contábeis e informações de outras fontes"
+     ],
+     [
+      "Adequação da evidência",
+      "Medida da qualidade: relevância e confiabilidade para suportar as conclusões"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Ativos ocultos indicam subavaliação de ativos para reduzir a base de cálculo dos tributos.",
+   "Conciliar registros com inventário físico e analisar alienações identifica ativos ocultos e alienações fictícias.",
+   "Ativos ocultos e capitalizações indevidas exigem inventariar, comprovar propriedade, reclassificar gastos não elegíveis e recalcular depreciação.",
+   "Vida útil e depreciação são estimativas contábeis feitas pela administração por não haver observação direta.",
+   "Na NBC TA 540, os procedimentos variam conforme a incerteza da estimativa (escalabilidade).",
+   "Incerteza, complexidade e subjetividade muito altas pedem procedimentos mais extensos; muito baixas, não se esperam extensos.",
+   "Na NBC TA 540, o risco inerente é avaliado separadamente, no nível de afirmações.",
+   "A evidência de auditoria inclui registros contábeis e informações obtidas de outras fontes."
+  ]
+ },
+ "21": {
+  "resumo": "A **alienação fictícia** de bens aparece pela falta de documentos da transação e pelo uso contínuo do bem após a suposta venda. A transferência jurídica sem transferência de riscos e benefícios fere a essência sobre a forma e a representação fidedigna. A baixa exige confrontar contrato e nota fiscal, comprovar o recebimento bancário e o comprador, e baixar o cadastro físico, e não basta declaração da gestão. Pela NBC TA 550, as transações com **partes relacionadas** podem não ter risco maior se ocorrerem no **curso normal dos negócios**, mas o auditor precisa obter o entendimento delas mesmo sem exigência na estrutura aplicável, inclusive para avaliar fatores de risco de **fraude**. A responsabilidade primária pela prevenção e detecção de fraude é da administração e dos responsáveis pela governança (NBC TA 240), e com partes relacionadas as limitações inerentes da auditoria têm efeito maior.",
+  "tabelas": [
+   {
+    "titulo": "Por que as limitações inerentes pesam mais com partes relacionadas (NBC TA 550)",
+    "cab": [
+     "Razão",
+     "Efeito"
+    ],
+    "linhas": [
+     [
+      "A administração pode desconhecer todas as partes relacionadas e suas transações",
+      "Principalmente se a estrutura aplicável não tiver exigências para partes relacionadas"
+     ],
+     [
+      "Relacionamentos com partes relacionadas",
+      "Maior oportunidade de conluio, ocultação ou manipulação pela administração"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Alienação fictícia aparece por falta de documentos da transação e uso contínuo do bem após a suposta venda.",
+   "Transferência jurídica sem transferência de riscos e benefícios fere a essência sobre a forma e a representação fidedigna.",
+   "A baixa exige confrontar contrato e nota fiscal, comprovar recebimento bancário e comprador, e baixar o cadastro físico.",
+   "Declaração da gestão não basta para comprovar a baixa do bem.",
+   "Transações com partes relacionadas no curso normal dos negócios podem não ter risco maior que as similares com partes não relacionadas.",
+   "Mesmo com exigências mínimas ou nenhuma na estrutura aplicável, o auditor deve entender as partes relacionadas.",
+   "O entendimento das partes relacionadas permite avaliar fatores de risco de fraude, pois ela é cometida mais facilmente por meio delas.",
+   "A responsabilidade primária pela prevenção e detecção de fraude é da administração e dos responsáveis pela governança."
+  ]
+ },
+ "22": {
+  "resumo": "O **ativo intangível** é reconhecido quando há **benefícios econômicos futuros prováveis** e o custo ou o valor justo pode ser medido com confiabilidade. A medição inicial é pelo **custo**, e não pelo valor justo. O valor justo só entra em aquisição sem contraprestação. O intangível de **vida útil indefinida** não é amortizado, mas passa por **teste de valor recuperável** quando há indícios de perda. O de vida útil definida é amortizado. Na **reavaliação**, exige-se **mercado ativo**. O aumento vai à **reserva de reavaliação**, salvo se reverter decréscimo anterior da mesma classe reconhecido no resultado. Gastos da **fase de pesquisa** são **variação patrimonial diminutiva**. Gastos de **desenvolvimento** só são ativados se atendidos os requisitos, como viabilidade técnica e intenção de concluir e usar ou vender.",
+  "tabelas": [
+   {
+    "titulo": "Vida útil definida x indefinida",
+    "cab": [
+     "Aspecto",
+     "Vida útil definida",
+     "Vida útil indefinida"
+    ],
+    "linhas": [
+     [
+      "Amortização",
+      "Amortizado ao longo da vida útil",
+      "Não é amortizado"
+     ],
+     [
+      "Valor recuperável",
+      "Avaliado diante de indícios de perda",
+      "Teste de valor recuperável diante de indícios de perda"
+     ],
+     [
+      "Exemplo das regras",
+      "Software com licença de 4 anos, com controle e benefícios, amortizado pela vida útil definida",
+      "Não há exemplo nas regras fornecidas"
+     ]
+    ]
+   },
+   {
+    "titulo": "Pesquisa x desenvolvimento",
+    "cab": [
+     "Fase",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Pesquisa",
+      "Nenhum intangível é reconhecido. O gasto é variação patrimonial diminutiva."
+     ],
+     [
+      "Desenvolvimento",
+      "Ativado só se atendidos os requisitos, como viabilidade técnica e intenção de concluir e usar ou vender."
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Intangível de vida útil indefinida não é amortizado.",
+   "Intangível de vida útil indefinida sofre teste de valor recuperável quando há indícios de perda.",
+   "A mensuração inicial do intangível é pelo custo, e não pelo valor justo ou de mercado.",
+   "O valor justo é usado na mensuração inicial só em transação sem contraprestação.",
+   "O reconhecimento exige benefícios futuros prováveis e custo ou valor justo confiável.",
+   "A reavaliação só é permitida se o valor justo puder ser apurado em relação a um mercado ativo.",
+   "O aumento por reavaliação vai à reserva de reavaliação, salvo se reverter decréscimo anterior da mesma classe no resultado, caso em que é receita.",
+   "Gastos da fase de pesquisa são variação patrimonial diminutiva. Os de desenvolvimento só são ativados se cumpridos os requisitos."
+  ]
+ },
+ "23": {
+  "resumo": "A **NBC TA 505** trata do uso de procedimentos de **confirmação externa** pelo auditor, conforme as NBC TA 330 e 500. O objetivo é planejar e executar esses procedimentos para obter **evidência de auditoria relevante e confiável**. **Confirmação externa** é a resposta por escrito, direta ao auditor, de um terceiro (a **parte que confirma**), em papel, eletrônico ou outro meio. A evidência é mais confiável quando vem de **fontes independentes externas**, quando é obtida **diretamente pelo auditor** e quando está na forma de documento. Por isso, confirmações recebidas diretamente podem ser mais confiáveis que a evidência interna. Indagações sobre litígio e reclamações ficam com a NBC TA 501. Pela **NBC TA 560**, o auditor executa procedimentos para identificar os eventos entre a data das demonstrações e a **data do relatório**. Também deve responder a fatos que cheguem ao seu conhecimento após o relatório e que poderiam tê-lo levado a alterar o relatório. Não se espera que repita procedimentos que já deram conclusões satisfatórias.",
+  "tabelas": [
+   {
+    "titulo": "Confirmação positiva x negativa",
+    "cab": [
+     "Aspecto",
+     "Positiva",
+     "Negativa"
+    ],
+    "linhas": [
+     [
+      "Quando a parte responde",
+      "Sempre responde ao auditor, concordando ou discordando, ou fornecendo a informação solicitada",
+      "Responde ao auditor somente se discordar das informações"
+     ],
+     [
+      "Destinatário da resposta",
+      "Diretamente o auditor",
+      "Diretamente o auditor"
+     ]
+    ]
+   },
+   {
+    "titulo": "Termos da NBC TA 505 (item 6)",
+    "cab": [
+     "Termo",
+     "Significado"
+    ],
+    "linhas": [
+     [
+      "Resposta não recebida",
+      "A parte não responde, ou responde de modo incompleto, a uma confirmação positiva, ou a solicitação não entregue é devolvida"
+     ],
+     [
+      "Exceção",
+      "Resposta que indica diferença entre as informações solicitadas, ou entre os registros da entidade e as informações da parte que confirma"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Confirmação externa é a evidência obtida como resposta por escrito direta ao auditor, de um terceiro, em papel, eletrônico ou outro meio.",
+   "O objetivo da confirmação externa é obter evidência de auditoria relevante e confiável.",
+   "A evidência obtida de fontes independentes externas à entidade é mais confiável.",
+   "A evidência obtida diretamente pelo auditor é mais confiável que a obtida indiretamente ou por inferência.",
+   "Confirmações recebidas diretamente pelo auditor podem ser mais confiáveis que a evidência gerada internamente pela entidade.",
+   "Na confirmação negativa a parte responde somente se discordar das informações.",
+   "Indagações sobre litígio e reclamações são tratadas na NBC TA 501, e não na NBC TA 505.",
+   "Pela NBC TA 560, o auditor busca evidência de que os eventos entre a data das demonstrações e a data do relatório foram identificados. Não repete procedimentos que já deram conclusões satisfatórias."
+  ]
+ },
+ "24": {
+  "resumo": "As distorções nas demonstrações contábeis podem vir de **fraude** ou **erro**. O fator distintivo é a ação ser **intencional** (fraude) ou **não intencional** (erro). **Passivos fictícios** indicam possível manipulação intencional, e o auditor deve avaliar materialidade e má-fé. Pela **NBC TA 240**, o auditor deve planejar e executar a auditoria para obter **segurança razoável** de que as demonstrações estão livres de distorção relevante decorrente de fraude. Isso inclui identificar e avaliar os riscos e planejar respostas aos riscos avaliados, além de comunicar assuntos relacionados à fraude. O risco de não detectar fraude é maior que o de não detectar erro, mas isso não diminui a responsabilidade do auditor. Segurança razoável é nível elevado, mas não absoluto. A **confirmação externa** (NBC TA 505) é um procedimento útil nessa verificação. Ela é conduzida pelo auditor e fornece evidência mais confiável quando recebida diretamente de terceiros independentes.",
+  "tabelas": [
+   {
+    "titulo": "Fraude x erro (NBC TA 240)",
+    "cab": [
+     "Aspecto",
+     "Fraude",
+     "Erro"
+    ],
+    "linhas": [
+     [
+      "Natureza da ação",
+      "Intencional",
+      "Não intencional"
+     ],
+     [
+      "Risco de não detecção",
+      "Maior que o do erro",
+      "Menor que o da fraude"
+     ],
+     [
+      "Responsabilidade do auditor",
+      "Segurança razoável, e não absoluta",
+      "Segurança razoável, e não absoluta"
+     ]
+    ]
+   },
+   {
+    "titulo": "Confirmação positiva x negativa",
+    "cab": [
+     "Aspecto",
+     "Positiva",
+     "Negativa"
+    ],
+    "linhas": [
+     [
+      "Resposta da parte que confirma",
+      "Em qualquer caso, concordando ou discordando, ou fornecendo a informação",
+      "Somente se discordar"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O fator distintivo entre fraude e erro é a ação ser intencional ou não intencional.",
+   "O auditor deve obter segurança razoável, que é nível elevado, mas não absoluto, de que as demonstrações estão livres de distorção relevante decorrente de fraude.",
+   "O auditor identifica e avalia os riscos de distorção por fraude e planeja respostas aos riscos avaliados.",
+   "O risco de não detectar fraude é maior que o de não detectar erro, mas isso não diminui a responsabilidade do auditor.",
+   "O auditor também deve comunicar e informar assuntos relacionados à fraude.",
+   "Na confirmação positiva a parte responde ao auditor em qualquer caso. Na negativa, só se discordar.",
+   "A evidência obtida de fontes independentes externas e diretamente pelo auditor é mais confiável.",
+   "Litígios e reclamações são tratados pela NBC TA 501, e não pela NBC TA 505."
+  ]
+ },
+ "25": {
+  "resumo": "A **confirmação externa** é evidência de auditoria obtida como resposta por escrito, direta ao auditor, de um terceiro (a **parte que confirma**), em papel, meio eletrônico ou outro meio. A evidência é mais confiável quando vem de **fontes independentes externas** à entidade e quando é obtida diretamente pelo auditor, e não de forma indireta ou por inferência. Por isso, a confirmação externa recebida diretamente pode ser mais confiável que a evidência gerada internamente pela entidade. O objetivo do auditor é planejar e executar os procedimentos de confirmação externa para obter evidência **relevante e confiável**. Na **confirmação positiva** a parte responde, concordando ou discordando. Na **confirmação negativa** ela responde somente se discordar. A norma não trata de indagações sobre litígios e reclamações. Os **eventos subsequentes** são os ocorridos entre a data das demonstrações e a data do relatório do auditor, e os fatos que o auditor conhece após o relatório. O auditor executa procedimentos para identificar os que exijam ajuste ou divulgação, sem repetir os já com conclusão satisfatória.",
+  "tabelas": [
+   {
+    "titulo": "Confirmação positiva x negativa",
+    "cab": [
+     "Aspecto",
+     "Positiva",
+     "Negativa"
+    ],
+    "linhas": [
+     [
+      "Quem responde",
+      "Parte que confirma, diretamente ao auditor",
+      "Parte que confirma, diretamente ao auditor"
+     ],
+     [
+      "Quando responde",
+      "Indicando se concorda ou discorda, ou fornecendo a informação solicitada",
+      "Somente se discorda das informações da solicitação"
+     ]
+    ]
+   },
+   {
+    "titulo": "Datas relacionadas às demonstrações contábeis (NBC TA 560)",
+    "cab": [
+     "Data",
+     "Significado"
+    ],
+    "linhas": [
+     [
+      "Data das demonstrações contábeis",
+      "Encerramento do último período coberto pelas demonstrações"
+     ],
+     [
+      "Data de aprovação",
+      "Todos os quadros foram elaborados e os responsáveis assumem a responsabilidade por eles"
+     ],
+     [
+      "Data do relatório do auditor",
+      "Data do relatório do auditor independente conforme a NBC TA 700"
+     ],
+     [
+      "Data de divulgação",
+      "Relatório do auditor e demonstrações auditadas ficam disponíveis a terceiros"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A evidência de auditoria é mais confiável quando obtida de fontes independentes externas à entidade.",
+   "A evidência obtida diretamente pelo auditor é mais confiável que a obtida indiretamente ou por inferência.",
+   "Confirmação externa é a resposta por escrito, direta ao auditor, de um terceiro (parte que confirma), em papel, meio eletrônico ou outro meio.",
+   "Na confirmação negativa a parte responde diretamente ao auditor somente se discordar das informações da solicitação.",
+   "A resposta em qualquer caso, concordando ou discordando, caracteriza a confirmação positiva.",
+   "O objetivo da confirmação externa é obter evidência de auditoria relevante e confiável.",
+   "A norma de confirmação externa não aborda indagações sobre litígios e reclamações.",
+   "Eventos subsequentes são os ocorridos entre a data das demonstrações e a data do relatório do auditor, mais os fatos conhecidos após esse relatório."
+  ]
+ },
+ "26": {
+  "resumo": "Na base de **continuidade operacional** presume-se que a entidade continuará operando e realizará seus ativos e liquidará seus passivos no curso normal dos negócios. Cabe à **administração** avaliar a capacidade de continuidade, mesmo que a estrutura de relatório financeiro não exija avaliação explícita. O auditor planeja e executa procedimentos para analisar essa avaliação, incluindo os julgamentos significativos em que ela se baseia. A **representação formal** é uma declaração escrita da administração ao auditor, para confirmar certos assuntos ou suportar outra evidência, e não inclui as demonstrações contábeis nem livros e registros. Ela é evidência de auditoria, como as respostas a indagações, mas isoladamente não fornece evidência **apropriada e suficiente**. O auditor solicita representações formais de membros da administração com responsabilidades pelas demonstrações e conhecimento dos assuntos envolvidos.",
+  "tabelas": [],
+  "checklist": [
+   "Na base de continuidade operacional presume-se que a entidade realizará ativos e liquidará passivos no curso normal dos negócios.",
+   "Cabe à administração avaliar a capacidade de continuidade operacional da entidade.",
+   "O auditor deve analisar a avaliação da administração, incluindo os julgamentos significativos em que ela se baseia.",
+   "Mesmo sem exigência explícita na estrutura de relatório, a administração deve avaliar a continuidade quando essa base é fundamental na elaboração das demonstrações.",
+   "Representação formal é declaração escrita da administração ao auditor, para confirmar assuntos ou suportar outra evidência.",
+   "Representações formais não incluem as demonstrações contábeis, as afirmações nelas contidas nem livros e registros comprobatórios.",
+   "Representações formais são evidência de auditoria, mas sozinhas não são evidência apropriada e suficiente.",
+   "O auditor solicita representações formais de membros da administração com responsabilidades pelas demonstrações e conhecimento dos assuntos."
+  ]
+ },
+ "27": {
+  "resumo": "**Evidência de auditoria** compreende as informações usadas pelo auditor para chegar às conclusões em que se fundamenta sua opinião, incluindo as contidas nos **registros contábeis** e as de outras fontes. Os registros contábeis abrangem lançamentos e sua documentação-suporte (faturas, contratos), livros diário e razões e planilhas de suporte. A **adequação** mede a qualidade da evidência, isto é, sua relevância e confiabilidade. A **representação formal** é declaração escrita da administração ao auditor; não inclui as demonstrações, as afirmações nelas contidas nem livros e registros. Ainda que confiável, ela sozinha não fornece evidência apropriada e suficiente e não afeta a natureza ou extensão das demais evidências. O auditor deve solicitar representação de que a administração forneceu todas as informações e acessos e de que todas as transações foram registradas. No patrimônio líquido, imóveis sem laudo de avaliação indicam erro ou fraude por ausência de valor justo, e lucros não realizados entre partes relacionadas são eliminados na equivalência patrimonial.",
+  "tabelas": [],
+  "checklist": [
+   "Evidência de auditoria são as informações usadas para chegar às conclusões da opinião, vindas dos registros contábeis e de outras fontes.",
+   "Adequação é a medida da qualidade da evidência: sua relevância e confiabilidade.",
+   "Os registros contábeis incluem livros, planilhas de suporte e documentação-suporte dos lançamentos, como faturas e contratos.",
+   "Representação formal é declaração escrita da administração ao auditor e não inclui demonstrações, afirmações nelas contidas nem livros e registros.",
+   "Representações formais, ainda que confiáveis, sozinhas não fornecem evidência apropriada e suficiente.",
+   "Representações formais não afetam a natureza ou extensão das outras evidências obtidas pelo auditor.",
+   "O auditor deve solicitar representação de que a administração forneceu todas as informações e acessos necessários e de que todas as transações foram registradas.",
+   "Imóveis sem laudo de avaliação indicam erro ou fraude na avaliação do PL por ausência de valor justo.",
+   "Lucros não realizados entre partes relacionadas são eliminados no cálculo da equivalência patrimonial."
+  ]
+ },
+ "28": {
+  "resumo": "Segundo a NBC TA 500, o objetivo do auditor é definir e executar procedimentos que permitam obter **evidência de auditoria** apropriada e suficiente, para conclusões razoáveis que fundamentem a **opinião**. Evidência de auditoria compreende as informações usadas para chegar às conclusões da opinião, incluindo as contidas nos **registros contábeis** e as obtidas de outras fontes. Os registros contábeis abrangem lançamentos e documentação-suporte (cheques, faturas, contratos), livros diário, razões geral e auxiliares, reclassificações e planilhas de alocações de custos, cálculos, conciliações e divulgações. A **adequação** mede a qualidade da evidência (relevância e confiabilidade), enquanto a suficiência mede a quantidade. Pela NBC TA 580, a representação formal é declaração escrita da administração ao auditor; sozinha, não fornece evidência apropriada e suficiente, e sua confiabilidade não altera a natureza ou extensão das demais evidências. Em regra de questão: ganho de equivalência patrimonial não realizado financeiramente compõe a **reserva de lucros a realizar**, que estaria subavaliada.",
+  "tabelas": [
+   {
+    "titulo": "Suficiência x adequação da evidência de auditoria",
+    "cab": [
+     "Conceito",
+     "O que mede",
+     "Aspectos"
+    ],
+    "linhas": [
+     [
+      "Suficiência",
+      "Quantidade da evidência",
+      "Afetada pelo risco avaliado e pela qualidade da evidência"
+     ],
+     [
+      "Adequação",
+      "Qualidade da evidência",
+      "Relevância e confiabilidade para suportar as conclusões da opinião"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Evidência de auditoria são as informações usadas pelo auditor para chegar às conclusões que fundamentam a opinião.",
+   "A evidência inclui os registros contábeis e informações obtidas de outras fontes.",
+   "A adequação mede a qualidade da evidência: relevância e confiabilidade.",
+   "A suficiência mede a quantidade da evidência.",
+   "Registros contábeis incluem lançamentos, documentação-suporte e planilhas de cálculos e conciliações, não apenas diário e razão.",
+   "O objetivo do auditor é obter evidência apropriada e suficiente para conclusões razoáveis que fundamentem a opinião.",
+   "Representações formais, sozinhas, não são evidência apropriada e suficiente; outros procedimentos continuam necessários.",
+   "Representação formal não inclui demonstrações contábeis, suas afirmações nem livros e registros comprobatórios.",
+   "Ganho de equivalência não realizado financeiramente compõe a reserva de lucros a realizar."
+  ]
+ },
+ "29": {
+  "resumo": "A **responsabilidade primária** pela prevenção e detecção de **fraude** é da administração e dos responsáveis pela governança, com ênfase em prevenção e dissuasão, e não do auditor. O auditor deve planejar e executar a auditoria para obter **segurança razoável** de que as demonstrações estão livres de distorção relevante decorrente de fraude, identificando e avaliando os riscos e implementando respostas; também comunica e informa assuntos relacionados à fraude à administração e aos responsáveis pela governança. A NBC TA 240 deve ser aplicada com outras normas, como as NBC TA 200, 220, 315, 330 e 701. Segundo a NBC TA 315, o risco de auditoria é função dos **riscos de distorção relevante** e do risco de detecção; os riscos de distorção relevante existem no nível geral das demonstrações e no nível da afirmação. No nível da afirmação, compõem-se de **risco inerente** (suscetibilidade a distorção antes dos controles) e risco de controle (distorção não prevenida, detectada e corrigida tempestivamente pelos controles internos).",
+  "tabelas": [
+   {
+    "titulo": "Componentes do risco de distorção relevante no nível da afirmação",
+    "cab": [
+     "Risco",
+     "Definição"
+    ],
+    "linhas": [
+     [
+      "Risco inerente",
+      "Suscetibilidade de uma afirmação a distorção que pode ser relevante, antes da consideração de quaisquer controles relacionados"
+     ],
+     [
+      "Risco de controle",
+      "Risco de que a distorção não seja prevenida, detectada e corrigida tempestivamente pelos controles internos da entidade"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A responsabilidade primária pela prevenção e detecção de fraude é da administração e dos responsáveis pela governança.",
+   "A administração deve enfatizar prevenção e dissuasão da fraude.",
+   "O auditor busca segurança razoável de que as demonstrações estão livres de distorção relevante por fraude.",
+   "A responsabilidade do auditor inclui identificar e avaliar riscos e planejar e implementar respostas.",
+   "O auditor também comunica e informa assuntos relacionados à fraude, em momentos apropriados ao longo do trabalho.",
+   "A NBC TA 240 deve ser aplicada juntamente com outras normas, como NBC TA 315 e 330.",
+   "O risco de auditoria é função dos riscos de distorção relevante e do risco de detecção.",
+   "Os riscos de distorção relevante existem no nível geral das demonstrações e no nível da afirmação.",
+   "Risco inerente é a suscetibilidade da afirmação a distorção antes da consideração de controles."
+  ]
+ },
+ "30": {
+  "resumo": "Pela NBC TA 330, o objetivo do auditor é obter **evidência de auditoria** apropriada e suficiente sobre os riscos avaliados de distorção relevante, por meio de respostas apropriadas. O auditor deve implementar **respostas gerais** para os riscos no nível das demonstrações contábeis. **Procedimento substantivo** detecta distorções relevantes no nível das afirmações e inclui **testes de detalhes** e **procedimentos analíticos substantivos**; **teste de controle** avalia a efetividade operacional dos controles. Quanto maior a confiança do auditor na efetividade do controle, mais persuasiva deve ser a evidência obtida nos testes de controle. Quanto à fraude (NBC TA 240), a responsabilidade primária é da administração e dos responsáveis pela governança, e o auditor busca segurança razoável, identificando e avaliando riscos e respondendo a eles. Em regra de questão: despesa antecipada (como seguro anual) reconhecida pelo regime de caixa vai toda ao resultado no mês, subavaliando o lucro naquele mês.",
+  "tabelas": [
+   {
+    "titulo": "Teste de controle x procedimento substantivo",
+    "cab": [
+     "Procedimento",
+     "Finalidade",
+     "Espécies"
+    ],
+    "linhas": [
+     [
+      "Teste de controle",
+      "Avaliar a efetividade operacional dos controles na prevenção ou detecção e correção de distorções relevantes no nível de afirmações",
+      "Não se subdivide nos textos fornecidos"
+     ],
+     [
+      "Procedimento substantivo",
+      "Detectar distorções relevantes no nível de afirmações",
+      "Testes de detalhes (classes de transações, saldos de contas e divulgações) e procedimentos analíticos substantivos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O objetivo do auditor é obter evidência apropriada e suficiente sobre os riscos avaliados, por meio de respostas apropriadas.",
+   "O auditor deve planejar e implementar respostas gerais para os riscos de distorção relevante no nível das demonstrações.",
+   "Procedimento substantivo detecta distorções relevantes no nível das afirmações.",
+   "Procedimentos substantivos incluem testes de detalhes e procedimentos analíticos substantivos.",
+   "Teste de controle avalia a efetividade operacional dos controles.",
+   "Quanto maior a confiança na efetividade do controle, mais persuasiva deve ser a evidência de auditoria.",
+   "A responsabilidade primária pela prevenção e detecção de fraude é da administração e dos responsáveis pela governança.",
+   "O auditor busca segurança razoável contra distorção por fraude, identificando e avaliando riscos e implementando respostas.",
+   "Despesa antecipada reconhecida pelo caixa vai toda ao resultado no mês, subavaliando o lucro naquele mês."
+  ]
+ },
+ "31": {
+  "resumo": "Segundo a **NBC TA 240**, as distorções nas demonstrações contábeis podem decorrer de **fraude** ou **erro**, e o fator distintivo é a **intencionalidade** da ação subjacente, não o valor da distorção. Duas espécies de distorção intencional interessam ao auditor: **informações financeiras fraudulentas** e **apropriação indevida de ativos**. A fraude é um conceito jurídico amplo, mas o auditor se preocupa com a fraude que cause distorção relevante. Ele pode identificar ou suspeitar de fraude, mas **não estabelece juridicamente** se ela ocorreu. A suspeita inclui alegações de fraude que cheguem ao conhecimento do auditor durante a auditoria. O risco de não detectar fraude é maior que o de erro, mas o auditor continua responsável por obter **segurança razoável** (nível elevado, não absoluto). As limitações inerentes da auditoria não justificam aceitar evidência menos que persuasiva.",
+  "tabelas": [
+   {
+    "titulo": "Fraude x erro (NBC TA 240)",
+    "cab": [
+     "Aspecto",
+     "Fraude",
+     "Erro"
+    ],
+    "linhas": [
+     [
+      "Natureza da ação",
+      "Intencional",
+      "Não intencional"
+     ],
+     [
+      "Origem",
+      "Pode causar distorção nas demonstrações contábeis",
+      "Pode causar distorção nas demonstrações contábeis"
+     ],
+     [
+      "Fator distintivo",
+      "Intencionalidade da ação",
+      "Ausência de intencionalidade"
+     ],
+     [
+      "Risco de não detecção",
+      "Maior",
+      "Menor"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O que distingue fraude de erro é a intencionalidade da ação que causa a distorção.",
+   "O valor da distorção não distingue fraude de erro.",
+   "As duas espécies de distorção intencional são informações financeiras fraudulentas e apropriação indevida de ativos.",
+   "O auditor não estabelece juridicamente se ocorreu fraude.",
+   "A suspeita de fraude inclui alegações que cheguem ao conhecimento do auditor durante a auditoria.",
+   "O risco de não detectar fraude é maior que o de erro, sem reduzir a responsabilidade do auditor.",
+   "Segurança razoável é um nível elevado, mas não absoluto, de segurança.",
+   "Limitações inerentes da auditoria não justificam aceitar evidência menos que persuasiva."
+  ]
+ },
+ "32": {
+  "resumo": "A **responsabilidade primária** pela prevenção e detecção de **fraude** é da **administração** e dos responsáveis pela **governança**, que devem enfatizar a **prevenção** (reduz oportunidades) e a **dissuasão** (probabilidade de detecção e punição). O auditor, pela **NBC TA 240**, deve planejar e executar a auditoria para obter **segurança razoável** de que não há distorção relevante por fraude. Isso inclui identificar e avaliar riscos e planejar e implementar respostas a eles, além de **comunicar** assuntos relacionados à fraude. A norma é aplicada com outras, como as NBC TA 200, 220, 315, 330 e 701. A **NBC TA 540** trata das **estimativas contábeis**, feitas pela administração quando os valores não podem ser diretamente observados. Elas estão sujeitas à **incerteza da estimativa**, que gera **subjetividade** e variação nos resultados. Quanto maiores a incerteza, a complexidade e a subjetividade, mais extensos são os procedimentos esperados.",
+  "tabelas": [
+   {
+    "titulo": "Quem responde pelo quê na fraude (NBC TA 240)",
+    "cab": [
+     "Agente",
+     "Responsabilidade"
+    ],
+    "linhas": [
+     [
+      "Administração e governança",
+      "Responsabilidade primária pela prevenção e detecção de fraude"
+     ],
+     [
+      "Auditor",
+      "Planejar e executar a auditoria para obter segurança razoável de ausência de distorção relevante por fraude"
+     ],
+     [
+      "Auditor",
+      "Identificar e avaliar riscos de distorção por fraude e planejar e implementar respostas"
+     ],
+     [
+      "Auditor",
+      "Comunicar e informar assuntos relacionados à fraude"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A responsabilidade primária pela prevenção e detecção de fraude é da administração e da governança.",
+   "O auditor busca segurança razoável, não absoluta.",
+   "A responsabilidade do auditor inclui identificar e avaliar riscos de fraude e planejar e implementar respostas.",
+   "A responsabilidade do auditor inclui comunicar e informar assuntos relacionados à fraude.",
+   "A NBC TA 240 deve ser aplicada juntamente com outras normas, como as NBC TA 200, 220, 315, 330 e 701.",
+   "Prevenção reduz oportunidades; dissuasão persuade pela probabilidade de detecção e punição.",
+   "Estimativas contábeis são feitas pela administração quando os valores monetários não podem ser diretamente observados.",
+   "Natureza, época e extensão dos procedimentos variam conforme incerteza, complexidade e subjetividade da estimativa."
+  ]
+ },
+ "33": {
+  "resumo": "Pela **LC 87**, o direito de crédito de ICMS para **compensação** com débito do imposto depende da **idoneidade da documentação** e, se for o caso, da **escrituração** nos prazos e condições da legislação. O direito de utilizar o crédito se extingue após **cinco anos contados da data de emissão** do documento. A legislação estadual dispõe sobre o período de apuração. As obrigações vencem no fim do período e se liquidam por compensação ou pagamento em dinheiro. Se os créditos superam os débitos, o saldo é transportado para o período seguinte; se os débitos superam, a diferença é paga no prazo fixado pelo Estado. Débitos e créditos são apurados por estabelecimento, com compensação de saldos entre os estabelecimentos do mesmo contribuinte no Estado. No regime de **estimativa**, o ajuste final se faz pela escrituração regular e as obrigações acessórias não são dispensadas. Identificar fraudes e erros na escrita fiscal exige o **cruzamento** entre registros contábeis, fiscais e documentos de suporte.",
+  "tabelas": [
+   {
+    "titulo": "Resultado da apuração no período (art. 24)",
+    "cab": [
+     "Situação",
+     "Consequência"
+    ],
+    "linhas": [
+     [
+      "Créditos escriturados no período mais saldo credor anterior",
+      "Obrigações liquidadas por compensação até esse montante"
+     ],
+     [
+      "Débitos superam créditos",
+      "Diferença liquidada dentro do prazo fixado pelo Estado"
+     ],
+     [
+      "Créditos superam débitos",
+      "Diferença transportada para o período seguinte"
+     ]
+    ]
+   },
+   {
+    "titulo": "Saldos credores acumulados (art. 25)",
+    "cab": [
+     "Tipo de saldo",
+     "Destino possível"
+    ],
+    "linhas": [
+     [
+      "Operações do art. 3º, II e parágrafo único (conforme texto)",
+      "Imputação a qualquer estabelecimento no Estado; saldo remanescente transferido a outros contribuintes do mesmo Estado, com documento da autoridade competente"
+     ],
+     [
+      "Demais casos",
+      "Imputação ou transferência somente se lei estadual permitir"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O crédito para compensação exige idoneidade da documentação e, se for o caso, escrituração nos prazos e condições da legislação.",
+   "O prazo de cinco anos para usar o crédito conta da data de emissão do documento.",
+   "Se os créditos superam os débitos, a diferença é transportada para o período seguinte.",
+   "Se os débitos superam os créditos, a diferença é liquidada no prazo fixado pelo Estado.",
+   "As obrigações vencem na data em que termina o período de apuração.",
+   "Débitos e créditos são apurados em cada estabelecimento, com compensação de saldos entre estabelecimentos do mesmo sujeito passivo no Estado.",
+   "A transferência de saldos credores nos demais casos depende de lei estadual que a permita.",
+   "Na estimativa, o ajuste final se faz pela escrituração regular e as obrigações acessórias não são dispensadas.",
+   "Detectar fraude na escrita fiscal exige cruzar registros contábeis, fiscais e documentos de suporte."
+  ]
+ },
+ "34": {
+  "resumo": "A auditoria da **EFD** consiste em cotejar a escrituração com os **documentos fiscais** (notas fiscais eletrônicas) para revelar divergências na apuração do ICMS devido. Registros do sistema de gestão ou contábil, isolados, não bastam. O **crédito** de ICMS depende de **idoneidade da documentação** e, se for o caso, de **escrituração** nos prazos e condições da legislação. O direito de crédito **extingue-se em cinco anos contados da data de emissão** do documento. A apuração é feita **por estabelecimento**, com compensação de saldos entre estabelecimentos do mesmo sujeito passivo no Estado. As obrigações vencem no fim do período de apuração e são liquidadas por **compensação** ou por pagamento em dinheiro. A lei estadual pode adotar **estimativa**, que o contribuinte pode impugnar e que não dispensa obrigações acessórias.",
+  "tabelas": [
+   {
+    "titulo": "Liquidação das obrigações no período de apuração (art. 24)",
+    "cab": [
+     "Situação",
+     "Consequência"
+    ],
+    "linhas": [
+     [
+      "Créditos do período mais saldo credor anterior cobrem os débitos",
+      "Obrigações liquidadas por compensação até o montante dos créditos"
+     ],
+     [
+      "Débitos superam os créditos",
+      "Diferença liquidada dentro do prazo fixado pelo Estado"
+     ],
+     [
+      "Créditos superam os débitos",
+      "Diferença transportada para o período seguinte"
+     ]
+    ]
+   },
+   {
+    "titulo": "Regime normal x estimativa (arts. 24 a 26)",
+    "cab": [
+     "Aspecto",
+     "Regime normal",
+     "Estimativa"
+    ],
+    "linhas": [
+     [
+      "Base",
+      "Débitos e créditos apurados por estabelecimento",
+      "Imposto calculado por estimativa para um período, pago em parcelas periódicas, conforme porte ou atividade"
+     ],
+     [
+      "Contraditório",
+      "Não especificado nos textos",
+      "Sujeito passivo pode impugnar e instaurar processo contraditório"
+     ],
+     [
+      "Ajuste",
+      "Não se aplica",
+      "No fim do período, com base na escrituração regular: paga a diferença positiva ou compensa a negativa nos períodos seguintes"
+     ],
+     [
+      "Obrigações acessórias",
+      "Mantidas",
+      "Mantidas, pois a inclusão no regime não as dispensa"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Cotejar a EFD com os documentos fiscais revela divergências na apuração do ICMS devido.",
+   "A auditoria da EFD exige cruzamento com as notas fiscais eletrônicas; sistema de gestão ou contábil não basta.",
+   "O crédito exige idoneidade da documentação e, se for o caso, escrituração nos prazos e condições da legislação.",
+   "O prazo de cinco anos conta da data de emissão do documento, e não da escrituração.",
+   "As obrigações vencem no fim do período de apuração e compensam-se até o total dos créditos do período mais o saldo credor anterior.",
+   "Débito maior que crédito gera diferença liquidada no prazo fixado pelo Estado.",
+   "Débitos e créditos são apurados por estabelecimento, compensando-se saldos entre estabelecimentos do mesmo sujeito passivo no Estado.",
+   "Na estimativa, o contribuinte pode impugnar, o ajuste usa a escrituração regular e as obrigações acessórias continuam exigidas."
+  ]
+ },
+ "35": {
+  "resumo": "O ICMS é **não cumulativo**: compensa-se o devido em cada operação com o montante cobrado nas anteriores pelo mesmo ou por outro Estado. O **direito de creditar-se** alcança mercadoria destinada a comercialização e também a **uso ou consumo** e a **ativo permanente**, além de serviços de transporte interestadual e intermunicipal e de comunicação. Não geram crédito as entradas isentas ou não tributadas, nem as alheias à atividade do estabelecimento. Veículos de transporte pessoal presumem-se alheios, salvo prova em contrário. É vedado o crédito de insumos cuja saída seja não tributada ou isenta, salvo saída para o exterior. Há **estorno** em saída isenta ou não tributada imprevisível na entrada, integração em industrialização com saída isenta, uso em fim alheio, e perecimento, deterioração ou extravio. O direito de crédito extingue-se em cinco anos da emissão do documento, e exige documentação idônea.",
+  "tabelas": [
+   {
+    "titulo": "Hipóteses de estorno do crédito (art. 21)",
+    "cab": [
+     "Hipótese",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "Saída ou prestação não tributada ou isenta, imprevisível na entrada",
+      "Estorno do crédito"
+     ],
+     [
+      "Integrada ou consumida em industrialização com saída do produto não tributada ou isenta",
+      "Estorno do crédito"
+     ],
+     [
+      "Utilizada em fim alheio à atividade do estabelecimento",
+      "Estorno do crédito"
+     ],
+     [
+      "Perecimento, deterioração ou extravio",
+      "Estorno do crédito"
+     ],
+     [
+      "Operações destinadas ao exterior",
+      "Não se estornam os créditos (§ 2º)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O ICMS é não cumulativo e compensa-se com o montante cobrado nas anteriores pelo mesmo ou por outro Estado.",
+   "O crédito alcança uso ou consumo e ativo permanente, e não apenas comercialização ou industrialização.",
+   "Entrada de operação isenta ou não tributada não gera crédito, salvo previsão em contrário da legislação.",
+   "Veículos de transporte pessoal presumem-se alheios à atividade, salvo prova em contrário.",
+   "É vedado o crédito de insumos de saída isenta, salvo se a saída for destinada ao exterior.",
+   "Crédito de ativo permanente é apropriado em quarenta e oito avos, com a primeira fração no mês da entrada; aproveitar tudo de uma vez é indevido.",
+   "Alienado o bem antes de quatro anos, o saldo do crédito não apropriado é cancelado.",
+   "Perecimento, deterioração, extravio e uso em fim alheio exigem estorno; o direito de crédito se extingue em cinco anos da emissão, com documentação idônea."
+  ]
+ },
+ "36.1": {
+  "resumo": "A **base de cálculo** do ISS é o **preço do serviço**. Nos serviços dos itens **7.02 e 7.05** da lista, o valor dos **materiais fornecidos pelo prestador** não integra a base de cálculo, ou seja, é deduzido. Essa exclusão vale só para esses itens e não alcança o 3.04 nem os demais. No subitem 7.06, o material fornecido pelo prestador integra a base. No subitem **3.04**, quando o serviço é prestado em mais de um Município, a base é **proporcional à extensão** da ferrovia, rodovia, dutos, condutos ou cabos, ou ao **número de postes** existentes em cada Município. Mercadorias produzidas pelo prestador fora do local da obra ficam sujeitas ao ICMS, por ressalva expressa no subitem 7.02.",
+  "tabelas": [
+   {
+    "titulo": "Base de cálculo do ISS conforme o subitem",
+    "cab": [
+     "Subitem",
+     "Regra da base de cálculo"
+    ],
+    "linhas": [
+     [
+      "Regra geral",
+      "Preço do serviço"
+     ],
+     [
+      "7.02 e 7.05",
+      "Não integra a base o valor dos materiais fornecidos pelo prestador"
+     ],
+     [
+      "7.06",
+      "Material fornecido pelo prestador integra a base"
+     ],
+     [
+      "3.04 em mais de um Município",
+      "Base proporcional à extensão (ferrovia, rodovia, dutos, condutos, cabos) ou ao número de postes em cada Município"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A base de cálculo do ISS é o preço do serviço.",
+   "Nos itens 7.02 e 7.05, o valor dos materiais fornecidos pelo prestador não integra a base do ISS.",
+   "A exclusão dos materiais vale só para os itens 7.02 e 7.05, e não para os demais itens da lista.",
+   "A dedução dos materiais alcança os itens 7.02 e 7.05, e não o 3.04.",
+   "No item 3.04 em vários Municípios, a base é proporcional à extensão ou ao número de postes em cada um.",
+   "A base do item 3.04 não é dividida em partes iguais entre os Municípios.",
+   "No subitem 7.06, o material fornecido pelo prestador integra a base do ISS.",
+   "Mercadorias produzidas pelo prestador fora do local da obra ficam sujeitas ao ICMS, por ressalva expressa no subitem 7.02."
+  ]
+ },
+ "36.2": {
+  "resumo": "O **ISS** incide sobre os serviços da **lista anexa** (Art. 1º da LC 116), ainda que não sejam a **atividade preponderante** do prestador. Assim, o comércio que produz eventos paga ISS sobre eles. Exibições cinematográficas e espetáculos circenses estão no **item 12** da lista e ficam sujeitos ao ISS, e não ao ICMS, salvo exceções expressas (Art. 1º, §2º). A incidência depende do serviço descrito na lista e não da **denominação** dada a ele (Art. 1º, §4º). A regra geral do Art. 3º é o **estabelecimento prestador**. Nos subitens do item 12, exceto o **12.13**, o ISS é devido no **local da execução**. A produção de eventos, espetáculos e shows (12.13) é a exceção e segue o estabelecimento do prestador.",
+  "tabelas": [
+   {
+    "titulo": "Local de devolução do ISS no item 12",
+    "cab": [
+     "Subitem",
+     "Serviço",
+     "Local em que o ISS é devido"
+    ],
+    "linhas": [
+     [
+      "12.13",
+      "Produção, mesmo que não esporádica, de espetáculos, shows e eventos",
+      "Estabelecimento prestador"
+     ],
+     [
+      "Demais subitens do item 12",
+      "Diversões, lazer e entretenimento",
+      "Local da execução dos serviços"
+     ]
+    ]
+   },
+   {
+    "titulo": "Subitens do item 12 citados",
+    "cab": [
+     "Subitem",
+     "Conteúdo"
+    ],
+    "linhas": [
+     [
+      "12.05",
+      "Parques de diversões"
+     ],
+     [
+      "12.09",
+      "Bilhares, boliches e diversões eletrônicas ou não"
+     ],
+     [
+      "12.10",
+      "Corridas e competições de animais"
+     ],
+     [
+      "12.11",
+      "Competições esportivas ou de destreza física ou intelectual, com ou sem participação do espectador"
+     ],
+     [
+      "12.12",
+      "Execução de música; recreação e animação em festas e eventos; desfiles de blocos e trios elétricos"
+     ],
+     [
+      "12.14",
+      "Fornecimento de música para ambientes por transmissão"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O ISS incide sobre serviço da lista ainda que não seja a atividade preponderante do prestador.",
+   "O comércio que produz eventos paga ISS sobre esses serviços.",
+   "Exibições cinematográficas e espetáculos circenses ficam no item 12 e sujeitam-se ao ISS, e não ao ICMS, salvo exceções expressas.",
+   "A denominação dada ao serviço não afasta o ISS; vale o serviço descrito na lista.",
+   "Nos subitens do item 12, exceto o 12.13, o ISS é devido no local da execução.",
+   "No 12.13 (produção de eventos, espetáculos e shows), o ISS é devido no estabelecimento do prestador.",
+   "O 12.09 traz bilhares, boliches e diversões eletrônicas ou não; corridas e competições de animais ficam no 12.10.",
+   "O 12.11 abrange competições com ou sem participação do espectador.",
+   "Recreação e animação em festas e desfiles de blocos e trios elétricos estão no 12.12, e não no 12.05."
+  ]
+ },
+ "36.3": {
+  "resumo": "A **propaganda e publicidade** estão no subitem **17.06**, que abrange promoção de vendas, planejamento de campanhas e elaboração de desenhos, textos e materiais publicitários. Sujeitam-se ao **ISS** e não ao ICMS, mesmo havendo fornecimento de materiais (Art. 1º, §2º, da LC 116). O imposto incide ainda que o serviço não seja a atividade preponderante da agência. Também incide sobre serviço proveniente do exterior ou iniciado no exterior (Art. 1º, §1º). Como não consta das exceções, vale a regra geral do Art. 3º: ISS devido no **estabelecimento prestador**, ou no domicílio do prestador na falta dele. A **base de cálculo** é o preço do serviço (Art. 7º), e a dedução de materiais vale só para os subitens 7.02 e 7.05.",
+  "tabelas": [
+   {
+    "titulo": "Dedução de materiais da base de cálculo (Art. 7º, §2º, I)",
+    "cab": [
+     "Serviço",
+     "Materiais fornecidos pelo prestador"
+    ],
+    "linhas": [
+     [
+      "Subitens 7.02 e 7.05",
+      "Valor dos materiais não integra a base de cálculo"
+     ],
+     [
+      "Propaganda e publicidade (17.06)",
+      "Materiais integram a base de cálculo; base é o preço do serviço"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O subitem 17.06 abrange propaganda e publicidade, promoção de vendas, planejamento de campanhas e elaboração de desenhos, textos e materiais publicitários.",
+   "Propaganda e publicidade sujeitam-se ao ISS, e não ao ICMS, mesmo com fornecimento de materiais.",
+   "O ISS incide sobre serviço da lista mesmo que não seja a atividade preponderante da agência.",
+   "A denominação dada pela agência ao serviço é irrelevante para a incidência.",
+   "Em regra, o ISS é devido no estabelecimento prestador ou, na falta, no domicílio do prestador.",
+   "Publicidade não consta das exceções do Art. 3º; o imposto não é devido no local do tomador.",
+   "A base de cálculo do ISS é o preço do serviço.",
+   "A dedução do valor dos materiais vale para os subitens 7.02 e 7.05, e não para publicidade.",
+   "Filial, sucursal ou escritório são denominações irrelevantes; basta unidade econômica ou profissional, permanente ou temporária.",
+   "O ISS incide também sobre serviço proveniente do exterior ou cuja prestação se iniciou no exterior."
+  ]
+ },
+ "36.4": {
+  "resumo": "O item **10** da lista trata de **intermediação e congêneres**, todos sujeitos ao **ISS**. O **10.01** abrange câmbio, seguros, cartões de crédito, planos de saúde e previdência privada. O **10.02** abrange títulos, valores mobiliários e contratos. O **10.03** abrange licenciamento, cessão e direitos de propriedade industrial, artística ou literária. O **10.04** abrange leasing, franquia e factoring. A incidência independe da denominação do serviço (Art. 1º, §4º, da LC 116). Quanto ao local, vale a regra geral do Art. 3º: **estabelecimento prestador** ou, na falta, domicílio do prestador, e não o tomador.",
+  "tabelas": [
+   {
+    "titulo": "Subitens do item 10 (intermediação e congêneres)",
+    "cab": [
+     "Subitem",
+     "Conteúdo"
+    ],
+    "linhas": [
+     [
+      "10.01",
+      "Agenciamento, corretagem ou intermediação de câmbio, seguros, cartões de crédito, planos de saúde e previdência privada"
+     ],
+     [
+      "10.02",
+      "Agenciamento, corretagem ou intermediação de títulos, valores mobiliários e contratos"
+     ],
+     [
+      "10.03",
+      "Direitos de propriedade industrial, artística ou literária"
+     ],
+     [
+      "10.04",
+      "Leasing (arrendamento mercantil), franquia (franchising) e factoring (faturização)"
+     ],
+     [
+      "10.05",
+      "Corretagem de bens móveis ou imóveis não abrangida em outros itens, inclusive Bolsas de Mercadorias e Futuros"
+     ],
+     [
+      "10.06",
+      "Agenciamento marítimo"
+     ],
+     [
+      "10.07",
+      "Agenciamento de notícias"
+     ],
+     [
+      "10.08",
+      "Agenciamento de publicidade e propaganda, inclusive de veiculação por quaisquer meios"
+     ],
+     [
+      "10.09",
+      "Representação de qualquer natureza, inclusive comercial"
+     ],
+     [
+      "10.10",
+      "Distribuição de bens de terceiros"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O 10.01 abrange câmbio, seguros, cartões de crédito, planos de saúde e previdência privada.",
+   "Agenciamento e corretagem de títulos, valores mobiliários e contratos estão no 10.02.",
+   "O 10.03 abrange direitos de propriedade industrial, artística ou literária, sujeitos ao ISS.",
+   "O 10.04 abrange leasing, franquia e factoring.",
+   "O 10.05 trata da corretagem de bens móveis ou imóveis não abrangida em outros itens, inclusive Bolsas de Mercadorias e Futuros.",
+   "Agenciamento marítimo é o 10.06 e agenciamento de notícias é o 10.07.",
+   "O 10.08 abrange agenciamento de publicidade e propaganda, inclusive de veiculação por quaisquer meios.",
+   "O 10.09 trata de representação de qualquer natureza, inclusive comercial.",
+   "O 10.10 prevê a distribuição de bens de terceiros, sujeita ao ISS independentemente da denominação.",
+   "Regra geral: ISS devido no estabelecimento prestador ou, na falta, no domicílio do prestador, e não no do tomador."
+  ]
+ },
+ "36.5": {
+  "resumo": "O **ISS** tem como **fato gerador** a prestação de serviços da **lista anexa**, ainda que não sejam **atividade preponderante** do prestador (Art. 1º, LC 116). A incidência não depende da **denominação** dada ao serviço (§ 4º). Os serviços da lista, salvo exceções expressas, não ficam sujeitos ao **ICMS**, ainda que envolvam fornecimento de mercadorias (§ 2º). O imposto incide também sobre serviço proveniente do exterior ou lá iniciado (§ 1º). A **base de cálculo** é o **preço do serviço** (Art. 7º), e só se excluem os materiais fornecidos pelo prestador nos itens 7.02 e 7.05, o que não alcança a informática.",
+  "tabelas": [
+   {
+    "titulo": "Subitens de informática citados nas regras",
+    "cab": [
+     "Subitem",
+     "Abrange"
+    ],
+    "linhas": [
+     [
+      "1.01",
+      "Análise e desenvolvimento de sistemas"
+     ],
+     [
+      "1.05",
+      "Licenciamento ou cessão de direito de uso de programas de computação"
+     ],
+     [
+      "1.07",
+      "Suporte técnico em informática, inclusive instalação, configuração e manutenção de programas e bancos de dados"
+     ],
+     [
+      "1.08",
+      "Planejamento, confecção, manutenção e atualização de páginas eletrônicas"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O ISS incide sobre serviço da lista ainda que não seja atividade preponderante do prestador.",
+   "A incidência do ISS não depende da denominação dada ao serviço.",
+   "O licenciamento ou cessão de direito de uso de programas de computação (1.05) sofre ISS.",
+   "O subitem 1.07 abrange suporte técnico em informática, inclusive instalação, configuração e manutenção de programas e bancos de dados.",
+   "O subitem 1.08 abrange planejamento, confecção, manutenção e atualização de páginas eletrônicas.",
+   "Serviços do item 1, salvo exceções expressas na lista, não se sujeitam ao ICMS, mesmo com fornecimento de mercadorias.",
+   "O ISS incide sobre serviço proveniente do exterior ou lá iniciado, devido no local do estabelecimento do tomador ou, na falta, onde ele estiver domiciliado.",
+   "A base de cálculo do ISS é o preço do serviço; a exclusão dos materiais só vale para os itens 7.02 e 7.05."
+  ]
+ },
+ "36.6": {
+  "resumo": "O **ISS** incide sobre os serviços da **lista anexa** (inclusive o **item 15**) ainda que não sejam **atividade preponderante** do prestador; o que define a incidência é a natureza do serviço, não a do prestador (Art. 1º, LC 116). Esses serviços, salvo exceções expressas, não sofrem **ICMS** (§ 2º). A regra geral do Art. 3º é o local do estabelecimento prestador, com exceções em que o imposto é devido no local do **tomador**. Nos serviços do subitem 15.01, o imposto é devido, em regra, no domicílio do tomador. As regras de questões identificam o tomador: o cotista (fundos, clubes de investimento e carteira de valores mobiliários), cada consorciado (consórcios) e o primeiro titular (cartão).",
+  "tabelas": [
+   {
+    "titulo": "Quem é o tomador no subitem 15.01",
+    "cab": [
+     "Serviço",
+     "Tomador"
+    ],
+    "linhas": [
+     [
+      "Administração de fundos, clubes de investimento e carteira de valores mobiliários",
+      "O cotista"
+     ],
+     [
+      "Administração de consórcios",
+      "Cada consorciado"
+     ],
+     [
+      "Administração de cartão prestada aos portadores",
+      "O primeiro titular do cartão"
+     ],
+     [
+      "Leasing",
+      "O arrendatário; se não domiciliado no País, o beneficiário do serviço no País"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A incidência do ISS independe de preponderância: instituição financeira que presta serviços do item 15 paga ISS ainda que sua atividade principal seja outra.",
+   "Os serviços do item 15 sofrem ISS, e não ICMS, pela natureza do serviço e não do prestador.",
+   "Administração de fundos, consórcio, cartão e carteira está no subitem 15.01, e o ISS é devido, em regra, no domicílio do tomador.",
+   "Na administração de fundos, clubes de investimento e carteira de valores mobiliários, o tomador é o cotista.",
+   "Na administração de consórcios, o tomador é cada consorciado.",
+   "Na administração de cartão prestada aos portadores, o tomador é o primeiro titular do cartão.",
+   "No leasing, o imposto é devido no domicílio do tomador, o arrendatário.",
+   "O subitem 15.02 compreende abertura de contas em geral, no País e no exterior, e sua manutenção, ativas e inativas; a custódia em geral está no 15.12."
+  ]
+ },
+ "36.7": {
+  "resumo": "O **ISS** tem como **fato gerador** a prestação de serviços da **lista anexa**, ainda que não sejam **atividade preponderante** do prestador, e a incidência não depende da **denominação** dada ao serviço, de modo que o nome contratual não afasta a tributação (Art. 1º, LC 116). Os serviços da lista, salvo exceções expressas, não ficam sujeitos ao **ICMS**, ainda que haja fornecimento de mercadorias. O subitem 3.01 (locação de bens móveis) foi vetado e não está em vigor na lista. A regra geral do Art. 3º é o local do **estabelecimento prestador** (ou domicílio, na falta dele), ressalvadas as exceções, como a instalação de andaimes, palcos e coberturas (3.05). Nos serviços do subitem 3.04 em mais de um Município, a base de cálculo é proporcional à extensão da rodovia, ferrovia, dutos, condutos e cabos, ou ao número de postes (Art. 7º, § 1º).",
+  "tabelas": [
+   {
+    "titulo": "Local de incidência: regra geral e exceções citadas",
+    "cab": [
+     "Situação",
+     "Local em que o ISS é devido"
+    ],
+    "linhas": [
+     [
+      "Regra geral",
+      "Estabelecimento prestador ou, na falta, domicílio do prestador"
+     ],
+     [
+      "Serviço proveniente do exterior (Art. 1º, § 1º)",
+      "Estabelecimento do tomador ou intermediário ou, na falta, onde estiver domiciliado"
+     ],
+     [
+      "Subitem 3.05 (andaimes, palcos, coberturas e outras estruturas)",
+      "Local da instalação das estruturas"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A incidência do ISS independe da denominação dada ao serviço; o nome contratual não afasta a tributação.",
+   "O ISS incide sobre serviço da lista independentemente de ser atividade preponderante do prestador.",
+   "Serviços da lista, salvo exceções expressas, não ficam sujeitos ao ICMS ainda que haja fornecimento de mercadorias.",
+   "O subitem 3.01 (locação de bens móveis) foi vetado e não está em vigor na lista.",
+   "A regra geral do ISS é o local do estabelecimento prestador, ou o domicílio na falta dele.",
+   "O ISS da cessão de andaimes, palcos e coberturas é devido no local da instalação das estruturas.",
+   "Nos serviços do subitem 3.04, a base de cálculo é proporcional à extensão da ferrovia, rodovia, dutos, condutos e cabos, ou ao número de postes em cada Município.",
+   "O ISS incide sobre serviços com bens públicos explorados por autorização, permissão ou concessão, quando o usuário final paga tarifa, preço ou pedágio."
+  ]
+ },
+ "36.8": {
+  "resumo": "Hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros e ambulatórios constam do **subitem 4.03** e são tributados pelo **ISS** (Art. 1º, LC 116). Casas de repouso, creches e asilos não ficam no 4.03, porque têm subitem próprio na lista. Os serviços da lista não ficam sujeitos ao **ICMS**, mesmo que envolvam fornecimento de mercadorias (como medicamentos), salvo exceção expressa da própria lista (Art. 1º, § 2º). O ISS incide independentemente da atividade preponderante do prestador e da denominação dada ao serviço (Art. 1º, caput e § 4º). Em regra, o imposto é devido no local do **estabelecimento prestador**, ou, na falta dele, no domicílio do prestador (Art. 3º). Nos planos de saúde dos subitens 4.22 e 4.23, o ISS é devido no domicílio do tomador (o beneficiário). Havendo dependentes, vale o domicílio do titular. A base de cálculo é o preço do serviço (Art. 7º).",
+  "tabelas": [
+   {
+    "titulo": "Local de incidência do ISS na área de saúde humana",
+    "cab": [
+     "Situação",
+     "Local em que o ISS é devido",
+     "Fundamento"
+    ],
+    "linhas": [
+     [
+      "Hospitais, clínicas, laboratórios etc. (subitem 4.03)",
+      "Estabelecimento prestador ou, na falta, domicílio do prestador",
+      "Art. 3º, regra geral"
+     ],
+     [
+      "Planos de saúde (subitens 4.22 e 4.23)",
+      "Domicílio do tomador (beneficiário); havendo dependentes, domicílio do titular",
+      "Exceção ao Art. 3º, conforme as regras do assunto"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros e ambulatórios constam do subitem 4.03 e são tributados pelo ISS.",
+   "Casas de repouso, creches e asilos não ficam no subitem 4.03, pois têm subitem próprio na lista.",
+   "Serviço da lista anexa fica fora do ICMS mesmo com fornecimento de mercadorias, salvo exceção expressa da própria lista.",
+   "O ISS incide sobre o serviço da lista ainda que ele não seja a atividade preponderante do prestador.",
+   "A incidência do ISS não depende da denominação dada ao serviço.",
+   "Em regra, o ISS é devido no local do estabelecimento prestador ou, na falta, no domicílio do prestador.",
+   "Nos planos de saúde dos subitens 4.22 e 4.23, o ISS é devido no domicílio do tomador. Havendo dependentes, vale o domicílio do titular.",
+   "A base de cálculo é o preço do serviço. A exclusão do valor dos materiais fornecidos pelo prestador vale apenas para os itens 7.02 e 7.05, e não para laboratórios."
+  ]
+ },
+ "36.9": {
+  "resumo": "A medicina e assistência veterinária e congêneres constam do item 5 da lista e estão sujeitas ao **ISS**, e não ao ICMS, ressalvadas as exceções expressas da lista (Art. 1º, § 2º, LC 116). O **subitem 5.01** abrange medicina veterinária e zootecnia. Hospitais, clínicas, ambulatórios e prontos-socorros veterinários estão no **5.02**, e os laboratórios de análise veterinária estão no **5.03**. Inseminação artificial e fertilização in vitro ficam no 5.04, a coleta de sangue, leite, tecidos, sêmen e órgãos no 5.06, e as unidades móveis de atendimento no 5.07. Guarda, tratamento, amestramento, embelezamento e alojamento constam do 5.08. Em regra, o ISS é devido no **estabelecimento prestador** (Art. 3º). Nos planos de atendimento veterinário (**subitem 5.09**), é devido no domicílio do tomador. A incidência não depende da denominação do serviço nem de preponderância (Art. 1º, caput e § 4º).",
+  "tabelas": [
+   {
+    "titulo": "Subitens da medicina veterinária (item 5 da lista)",
+    "cab": [
+     "Subitem",
+     "Serviço"
+    ],
+    "linhas": [
+     [
+      "5.01",
+      "Medicina veterinária e zootecnia"
+     ],
+     [
+      "5.02",
+      "Hospitais, clínicas, ambulatórios, prontos-socorros e congêneres na área veterinária"
+     ],
+     [
+      "5.03",
+      "Laboratórios de análise na área veterinária"
+     ],
+     [
+      "5.04",
+      "Inseminação artificial, fertilização in vitro e congêneres"
+     ],
+     [
+      "5.05",
+      "Bancos de sangue e de órgãos e congêneres"
+     ],
+     [
+      "5.06",
+      "Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos"
+     ],
+     [
+      "5.07",
+      "Unidades de atendimento, assistência ou tratamento móvel e congêneres"
+     ],
+     [
+      "5.08",
+      "Guarda, tratamento, amestramento, embelezamento, alojamento e congêneres"
+     ],
+     [
+      "5.09",
+      "Planos de atendimento e assistência médico-veterinária"
+     ]
+    ]
+   },
+   {
+    "titulo": "Local de incidência do ISS na área veterinária",
+    "cab": [
+     "Situação",
+     "Local em que o ISS é devido"
+    ],
+    "linhas": [
+     [
+      "Regra geral (por exemplo, 5.08)",
+      "Estabelecimento prestador ou, na falta, domicílio do prestador (Art. 3º)"
+     ],
+     [
+      "Planos de atendimento veterinário (5.09)",
+      "Domicílio do tomador"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O subitem 5.01 abrange medicina veterinária e zootecnia, sujeitas ao ISS e não ao ICMS, ressalvadas exceções expressas da lista.",
+   "Hospitais, clínicas, ambulatórios e prontos-socorros veterinários estão no subitem 5.02, e não no 5.03.",
+   "Laboratórios de análise veterinária constam do subitem 5.03 e geram ISS independentemente de preponderância.",
+   "Inseminação artificial, fertilização in vitro e congêneres estão no subitem 5.04.",
+   "A coleta de sangue, leite, tecidos, sêmen e órgãos está no subitem 5.06, e não no 5.05, que trata de bancos de sangue e de órgãos.",
+   "O subitem 5.07 contempla unidades de atendimento, assistência ou tratamento móvel e congêneres.",
+   "Guarda, tratamento, amestramento, embelezamento e alojamento constam do subitem 5.08, com ISS devido, em regra, no estabelecimento prestador.",
+   "Nos planos de atendimento veterinário do subitem 5.09, o ISS é devido no domicílio do tomador.",
+   "O ISS incide sobre o serviço da lista independentemente da denominação dada ao serviço prestado."
+  ]
+ },
+ "36.9.1": {
+  "resumo": "Centros de emagrecimento, spa e congêneres integram o **item 6** da lista (cuidados pessoais, estética, atividades físicas) e estão sujeitos ao **ISS**, de competência dos Municípios e do DF (Art. 1º, LC 116). Ficam no **subitem 6.05**, e não no 6.03, que trata de banhos, duchas, sauna e massagens. Mesmo que o serviço envolva fornecimento de alimentos e produtos, não há **ICMS**, salvo exceção expressa da lista (Art. 1º, § 2º). O ISS independe de o serviço ser a atividade preponderante e da denominação dada a ele (Art. 1º, caput e § 4º). Incide também sobre serviço proveniente do exterior ou cuja prestação ali se tenha iniciado (Art. 1º, § 1º). Em regra, é devido no local do **estabelecimento prestador** ou, na falta, no domicílio do prestador, pois o 6.05 não está nas exceções (Art. 3º). O estabelecimento prestador é a unidade econômica ou profissional, permanente ou temporária, sendo irrelevante o nome de filial, sucursal ou posto (Art. 4º). A base de cálculo é o preço do serviço (Art. 7º).",
+  "tabelas": [
+   {
+    "titulo": "Subitens 6.03 e 6.05 do item 6 da lista",
+    "cab": [
+     "Subitem",
+     "Serviço",
+     "Tributação"
+    ],
+    "linhas": [
+     [
+      "6.03",
+      "Banhos, duchas, sauna, massagens e congêneres",
+      "ISS"
+     ],
+     [
+      "6.05",
+      "Centros de emagrecimento, spa e congêneres",
+      "ISS, mesmo com fornecimento de alimentos e produtos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Centros de emagrecimento, spa e congêneres estão no item 6 da lista e são sujeitos ao ISS.",
+   "Centro de emagrecimento e spa ficam no subitem 6.05, e não no 6.03, que trata de banhos, duchas, sauna e massagens.",
+   "Serviço da lista não sofre ICMS mesmo com fornecimento de mercadorias, salvo exceções expressas na lista.",
+   "O ISS incide sobre o serviço da lista mesmo que ele seja secundário, pois não se exige atividade preponderante.",
+   "A incidência do ISS independe da denominação dada ao serviço.",
+   "Regra geral: o ISS é devido no local do estabelecimento prestador ou, na falta, no domicílio do prestador. O subitem 6.05 não está nas exceções.",
+   "Estabelecimento prestador é a unidade econômica ou profissional, permanente ou temporária, e é irrelevante o nome de filial, sucursal ou posto.",
+   "A base de cálculo do ISS é o preço do serviço. A exclusão do valor dos materiais fornecidos vale apenas para os itens 7.02 e 7.05."
+  ]
+ },
+ "36.9.2": {
+  "resumo": "O **ISS** tem como fato gerador a prestação de serviços da lista anexa, ainda que não sejam a **atividade preponderante** do prestador (art. 1º da LC 116). Agenciamento, organização, promoção, intermediação e execução de programas de turismo estão no **subitem 9.02**; o guia de turismo está no **9.03**. A incidência não depende da **denominação** dada ao serviço, de modo que agência ou operadora, o serviço da lista é tributado. Como regra geral, o imposto é devido no **estabelecimento prestador** ou, na falta, no domicílio do prestador, e o agenciamento de excursões não está entre as exceções. A **base de cálculo** é o preço do serviço, e a exclusão de materiais é restrita aos itens 7.02 e 7.05. Estabelecimento prestador é a unidade econômica ou profissional, permanente ou temporária, sendo irrelevantes denominações como sede, filial, agência, posto ou sucursal.",
+  "tabelas": [
+   {
+    "titulo": "Subitens da lista ligados ao turismo",
+    "cab": [
+     "Subitem",
+     "Serviço"
+    ],
+    "linhas": [
+     [
+      "9.02",
+      "Agenciamento, organização, promoção, intermediação e execução de programas de turismo"
+     ],
+     [
+      "9.03",
+      "Guia de turismo"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O agenciamento, a organização, a promoção, a intermediação e a execução de programas de turismo estão no subitem 9.02 e sujeitam-se ao ISS.",
+   "Guia de turismo está no subitem 9.03, e não no 9.02.",
+   "O ISS incide sobre serviço da lista ainda que não seja a atividade preponderante da agência.",
+   "A incidência do ISS não depende da denominação dada ao serviço: operadora ou agência, o serviço da lista é tributado.",
+   "No agenciamento de excursões (9.02), o ISS é devido no estabelecimento prestador ou, na falta, no domicílio do prestador.",
+   "Estabelecimento prestador é a unidade econômica ou profissional, permanente ou temporária, sendo irrelevantes as denominações sede, filial, agência, posto, sucursal ou escritório.",
+   "Serviços da lista ficam sujeitos ao ISS, e não ao ICMS, ainda que envolvam fornecimento de mercadorias, ressalvadas exceções expressas na lista.",
+   "A base de cálculo do ISS é o preço do serviço, inclusive no agenciamento de turismo."
+  ]
+ },
+ "36.10": {
+  "resumo": "A **base de cálculo** do ISS é, como regra, o **preço do serviço** (art. 7º da LC 116). O § 2º, I, exclui da base apenas o valor dos **materiais fornecidos pelo prestador** nos serviços dos itens **7.02 e 7.05** da lista. Assim, em outros serviços com aplicação de materiais, peças e partes (por exemplo, oficina que conserta veículos), não há exclusão do valor das peças. A exclusão alcança materiais do prestador, e não os fornecidos pelo tomador. Para o subitem **3.04** prestado no território de **mais de um Município**, a base é proporcional à extensão da ferrovia, rodovia, dutos, condutos ou cabos, ou ao número de postes existentes em cada Município, e não é atribuída integralmente à sede do prestador.",
+  "tabelas": [
+   {
+    "titulo": "Regras especiais de base de cálculo (art. 7º)",
+    "cab": [
+     "Situação",
+     "Tratamento da base de cálculo"
+    ],
+    "linhas": [
+     [
+      "Regra geral",
+      "Preço do serviço"
+     ],
+     [
+      "Itens 7.02 e 7.05, materiais fornecidos pelo prestador",
+      "Valor dos materiais não integra a base"
+     ],
+     [
+      "Demais serviços com materiais, peças e partes",
+      "Sem a exclusão prevista para 7.02 e 7.05"
+     ],
+     [
+      "Subitem 3.04 em mais de um Município",
+      "Base proporcional à extensão da ferrovia, rodovia, dutos, condutos, cabos ou ao número de postes em cada Município"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A base de cálculo do ISS é, como regra, o preço do serviço.",
+   "Nos itens 7.02 e 7.05, os materiais fornecidos pelo prestador não integram a base do ISS.",
+   "A exclusão dos materiais vale somente para os itens 7.02 e 7.05, e não para qualquer serviço com materiais, peças e partes.",
+   "A exclusão alcança materiais fornecidos pelo prestador, e não os fornecidos pelo tomador.",
+   "Oficina que conserta veículos e fornece peças não tem exclusão do valor das peças da base do ISS.",
+   "No subitem 3.04 prestado em mais de um Município, a base é proporcional à extensão da ferrovia, rodovia, dutos, condutos, cabos ou ao número de postes em cada Município.",
+   "No subitem 3.04, a base é rateada entre os Municípios, e não atribuída integralmente à sede do prestador.",
+   "A exclusão dos materiais é dedução da base de cálculo prevista só para os itens 7.02 e 7.05."
+  ]
+ },
+ "37": {
+  "resumo": "O **ISS** incide sobre serviços da **lista anexa**, ainda que não sejam a **atividade preponderante** do prestador; assim, composição gráfica acessória realiza o fato gerador (art. 1º da LC 116). Composição gráfica, fotocomposição, clicheria, zincografia, litografia e fotolitografia estão no **subitem 13.05**, e não no 13.04, que trata de reprografia, microfilmagem e digitalização. Os serviços farmacêuticos constam do **subitem 4.07**, no item 4 (saúde, assistência médica e congêneres), e não no item 13. Serviço da lista não sofre ICMS ainda que haja fornecimento de mercadorias, salvo exceções expressas. A incidência depende da previsão na lista, e não da denominação contratual. Em regra o imposto é devido no **estabelecimento prestador** (ou no domicílio, se não houver), e a composição gráfica não está entre as exceções; a base é o preço do serviço.",
+  "tabelas": [
+   {
+    "titulo": "Localização na lista anexa",
+    "cab": [
+     "Serviço",
+     "Subitem / item"
+    ],
+    "linhas": [
+     [
+      "Composição gráfica, fotocomposição, clicheria, zincografia, litografia, fotolitografia",
+      "13.05"
+     ],
+     [
+      "Reprografia, microfilmagem e digitalização",
+      "13.04"
+     ],
+     [
+      "Serviços farmacêuticos",
+      "4.07 (item 4, saúde, assistência médica e congêneres)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Composição gráfica, fotocomposição, clicheria, zincografia, litografia e fotolitografia estão no subitem 13.05.",
+   "O subitem 13.04 trata de reprografia, microfilmagem e digitalização, e não de composição gráfica.",
+   "O ISS incide sobre serviço da lista ainda que não seja preponderante; composição gráfica acessória realiza o fato gerador.",
+   "Serviço da lista não sofre ICMS ainda que haja fornecimento de mercadorias, salvo exceções expressas.",
+   "A incidência do ISS depende da previsão do serviço na lista anexa, e não da denominação dada no contrato.",
+   "Os serviços farmacêuticos constam do subitem 4.07, no item da saúde e assistência médica, e não no item 13.",
+   "Em regra o ISS é devido no estabelecimento prestador ou, na falta, no domicílio do prestador; a composição gráfica não está entre as exceções.",
+   "A base de cálculo do ISS é o preço do serviço, e a exclusão de materiais é restrita a hipóteses específicas (itens 7.02 e 7.05).",
+   "Estabelecimento prestador é a unidade econômica ou profissional, permanente ou temporária, sendo irrelevantes as denominações sede, filial, sucursal ou escritório."
+  ]
+ },
+ "38": {
+  "resumo": "O **débito fiscal** nasce com o **fato gerador** (art. 12 da LC 87). Na regra principal, o fato gerador ocorre na **saída de mercadoria** de estabelecimento de contribuinte. Na prestação de **transporte interestadual e intermunicipal**, ocorre no **início da prestação**. Só no transporte iniciado no exterior o marco é o **ato final do transporte**. A lei estadual define o **período de apuração** (art. 24). As obrigações vencem quando o período termina e são liquidadas por compensação, até o montante dos créditos escriturados no período mais o saldo credor anterior, ou por pagamento em dinheiro da diferença no prazo fixado pelo Estado. Se os créditos superam os débitos, o saldo é transportado ao período seguinte. Débitos e créditos são apurados em cada estabelecimento, com compensação de saldos entre estabelecimentos do mesmo sujeito passivo no Estado (art. 25). Em substituição, a lei estadual pode adotar o cotejo por mercadoria ou serviço, ou a estimativa (art. 26). Na estimativa, o contribuinte continua obrigado às obrigações acessórias e o ajuste final se faz pela **escrituração regular**.",
+  "tabelas": [
+   {
+    "titulo": "Momento do fato gerador conforme a operação (art. 12)",
+    "cab": [
+     "Operação",
+     "Momento do fato gerador"
+    ],
+    "linhas": [
+     [
+      "Circulação de mercadoria",
+      "Saída de mercadoria de estabelecimento de contribuinte (inciso I)"
+     ],
+     [
+      "Transporte interestadual e intermunicipal",
+      "Início da prestação do serviço (inciso V)"
+     ],
+     [
+      "Transporte iniciado no exterior",
+      "Ato final do transporte (inciso VI)"
+     ],
+     [
+      "Importação de mercadorias ou bens",
+      "Desembaraço aduaneiro (inciso IX)"
+     ],
+     [
+      "Serviço de comunicação",
+      "Prestação onerosa do serviço, por qualquer meio (inciso VII)"
+     ]
+    ]
+   },
+   {
+    "titulo": "Regime normal de apuração x regimes substitutivos (arts. 24 a 26)",
+    "cab": [
+     "Regime",
+     "Como se apura",
+     "Pontos-chave"
+    ],
+    "linhas": [
+     [
+      "Normal (arts. 24 e 25)",
+      "Confronto de débitos e créditos no período de apuração, por estabelecimento",
+      "Compensação até o montante dos créditos mais o saldo credor anterior; diferença devedora paga no prazo fixado; saldo credor transportado ao período seguinte"
+     ],
+     [
+      "Cotejo por mercadoria ou serviço (art. 26, I e II)",
+      "Dentro de determinado período ou em cada operação",
+      "Só por lei estadual, em substituição ao regime dos arts. 24 e 25"
+     ],
+     [
+      "Estimativa (art. 26, III)",
+      "Imposto pago em parcelas periódicas, calculado por estimativa, conforme o porte ou a atividade do estabelecimento",
+      "Direito de impugnar a estimativa; ajuste final pela escrituração regular; diferença positiva é paga e a negativa é compensada nos períodos seguintes; mantêm-se as obrigações acessórias"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O fato gerador do ICMS ocorre, em regra, na saída de mercadoria de estabelecimento de contribuinte, e esse momento determina o débito fiscal a escriturar.",
+   "No transporte interestadual e intermunicipal, o fato gerador ocorre no início da prestação do serviço.",
+   "Só no transporte iniciado no exterior o fato gerador ocorre no ato final do transporte.",
+   "A legislação estadual dispõe sobre o período de apuração, e as obrigações vencem na data em que ele termina.",
+   "As obrigações do período são liquidadas por compensação até o montante dos créditos escriturados no mesmo período mais o saldo credor de períodos anteriores.",
+   "Se os débitos superam os créditos, a diferença é paga no prazo fixado pelo Estado; se os créditos superam os débitos, a diferença é transportada ao período seguinte.",
+   "Débitos e créditos são apurados em cada estabelecimento, com compensação de saldos credores e devedores entre os estabelecimentos do mesmo sujeito passivo localizados no Estado.",
+   "Na estimativa, o contribuinte não fica dispensado das obrigações acessórias, e o ajuste do período é feito com base na escrituração regular."
+  ]
+ }
+}
