@@ -6,6 +6,8 @@ RAIZ=$(cd "$(dirname "$0")/../../.." && pwd); SK=$RAIZ/.claude/skills/formatar-r
 O=$(realpath "$1"); F=$(realpath "$2"); M=$3; cd "$RAIZ" || exit 1; ERR=0
 falha(){ echo "✗ $1"; shift; printf '%s\n' "$@" | head -8; ERR=1; }
 T=$(mktemp -d); trap 'rm -rf "$T"' EXIT
+# vigência (15/12/2026): teoria só vale com a matéria conferida há no máximo 7 dias (selo ⚖️); bloqueia a entrega
+node $RAIZ/.claude/skills/atualizacao-legal-semanal/vigencia.js "$M" >$T/vig 2>&1 || falha "vigência" "$(cat $T/vig)"
 # rápidos em paralelo
 python3 $SK/verificar_modelo.py "$F" >$T/mod 2>&1 &
 python3 $SK/verificar_erros.py "$F" >$T/err 2>&1 &
