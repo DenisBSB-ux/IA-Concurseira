@@ -152,7 +152,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Conhec. DF
 
 - Concursos: TCDF 2026
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): Decreto 7.469, LC 94
 - Pesquisar: SINJ-DF (leis e decretos distritais), Câmara Legislativa
 
@@ -174,7 +174,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Conhecimentos sobre o Distrito Federal
 
 - Concursos: SEEC 2019
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): Decreto 7.469, LC 94
 - Pesquisar: SINJ-DF (leis e decretos distritais), Câmara Legislativa
 
@@ -324,7 +324,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Decreto 44.330
 
 - Concursos: TCDF 2026
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): —
 - Pesquisar: Planalto/SINJ-DF/STN conforme o assunto
 
@@ -565,7 +565,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## LODF
 
 - Concursos: TCDF 2026
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): —
 - Pesquisar: SINJ-DF (leis e decretos distritais), Câmara Legislativa
 
@@ -642,7 +642,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Lei Orgânica do Distrito Federal
 
 - Concursos: SEEC 2019
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): Decreto 7.469, LC 94
 - Pesquisar: SINJ-DF (leis e decretos distritais), Câmara Legislativa
 
@@ -653,7 +653,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Lei Orgânica do TCDF
 
 - Concursos: TCDF 2026
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): —
 - Pesquisar: SINJ-DF (leis e decretos distritais), Câmara Legislativa
 
@@ -855,7 +855,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## RJU LC840
 
 - Concursos: TCDF 2026
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): —
 - Pesquisar: Planalto/SINJ-DF/STN conforme o assunto
 
