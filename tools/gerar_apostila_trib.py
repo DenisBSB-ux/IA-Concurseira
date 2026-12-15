@@ -73,6 +73,8 @@ CIV_PDFS = [('direito-civil-lindb', 23), ('direito-civil-pessoas-naturais', 38),
 COB_CIV = {'1.1': 1, '1.2': 1, '1.3': 1, '2.1': 2, '2.2': 2, '2.3': 2, '2.4': 2, '2.5': 2, '2.6': 3, '3.1': 4, '3.2': 4, '3.3': 4, '3.4': 4, '3.5': 4, '3.6': 4, '4': 5,
            '5': 6, '6.1': 6, '6.2': 6, '12.3': 7, '7.1': 8, '8': 8}
 def num(s): return s.split(' ')[0]
+DUPNUMS = set()      # números de assunto que se repetem na mesma apostila
+def dkey(t): return t if num(t) in DUPNUMS else num(t)
 def juntar(textos_, k):       # artigo: linhas -> parágrafos curtos
     return textos_.get(k)
 def _paginas(slug_):
@@ -474,6 +476,8 @@ GERAL = {
                 fonte='Constituição Federal (arts. 163 a 169), Lei 4.320/1964, Lei Complementar 101/2000 (LRF) e Decreto distrital 32.598/2010, texto consolidado.'),
     'aud': dict(mat='Auditoria Fiscal do ICMS e do ISS', nome='Auditoria Fiscal do ICMS e do ISS', slug='auditoria-icms-iss', arq='Auditoria_ICMS_ISS_apostila', pdfs=[],
                 fonte='NBC TA (CFC; 240, 315, 330, 500, 501, 505, 540, 550, 560, 570 e 580), Lei Complementar 87/1996 (Lei Kandir) e Lei Complementar 116/2003 (ISS), texto carregado na plataforma.'),
+    'cg': dict(mat='Contabilidade Geral e de Custos', nome='Contabilidade Geral e de Custos', slug='contabilidade-geral-custos', arq='Contabilidade_Geral_Custos_apostila', pdfs=[],
+               fonte='Lei 6.404/1976 e Decreto-lei 1.598/1977 (texto carregado), CPC 00 (R2) e CPC 16 (R1) (CPC/CFC), Eliseu Martins (Contabilidade de Custos) e Berbel (Introdução à Contabilidade e Análise de Custos); resumos redigidos por IA só a partir dessas fontes e das resoluções.'),
     'lotcdf': dict(mat='Lei Orgânica do TCDF', nome='Lei Orgânica do TCDF', slug='lei-organica-tcdf', arq='Lei_Organica_TCDF_apostila', tcdf='Lei Orgânica do TCDF',
                    pdfs=[('lei-organica-do-tcdf-lei-organica-do-tcdf-lc-1-1994', None)], fonte='Lei Orgânica do TCDF (LC distrital 1/1994), texto consolidado (SINJ-DF).'),
     'ri': dict(mat='Reg. Interno', nome='Regimento Interno do TCDF', slug='regimento-interno-tcdf', arq='Regimento_Interno_TCDF_apostila', tcdf='Reg. Interno',
@@ -495,16 +499,16 @@ DADOS = {c_: (json.load(open(DADOS_ARQ(c_), encoding='utf-8')) if os.path.exists
 NOME_MAT = {**{k_: v_['nome'] for k_, v_ in GERAL.items()}, 'civ': 'Direito Civil', 'dt': 'Direito Tributário', 'lt': 'Legislação Tributária do DF', 'cp': 'Contabilidade Pública'}      # resumo, tabelas e checklist por assunto (redigidos pelo modo civdados)
 def gerar_dados(cod):      # redige, em lote (sonnet, sem ferramentas), resumo + tabelas comparativas + checklist de cada assunto dos itens 9–20, só a partir do texto da lei carregado e das resoluções
     import tempfile, concurrent.futures as cf
-    DADOS_CIV = DADOS[cod]; ap = construir(cod)[0]; secs = [x for c in ap['caps'] for x in c['secs'] if (x.get('merge') or x.get('merge_cp')) and num(x['titulo']) not in DADOS_CIV]
+    DADOS_CIV = DADOS[cod]; ap = construir(cod)[0]; secs = [x for c in ap['caps'] for x in c['secs'] if (x.get('merge') or x.get('merge_cp')) and dkey(x['titulo']) not in DADOS_CIV]
     SIS = (f'Você redige material de estudo de {NOME_MAT[cod]} para concurso (TCDF/SEEC-DF), ESTRITAMENTE a partir dos textos de lei e das regras fornecidos. '
            'É PROIBIDO inventar número, prazo, valor, artigo ou jurisprudência que não esteja nos textos fornecidos; cite só artigos fornecidos. Português do Brasil, conciso, sem markdown além de **negrito** em termos-chave. '
            'Para cada assunto devolva: "resumo" (3 a 6 frases com a essência do assunto), "tabelas" (0 a 2 tabelas comparativas úteis, cada uma {"titulo","cab":[colunas],"linhas":[[células]]}, só se houver comparação real nos textos; senão []) e '
-           '"checklist" (6 a 8 itens curtos de fixação, cada um uma afirmação verdadeira e objetiva que o aluno deve saber). Responda SÓ com um JSON {"<número do assunto>": {"resumo":..., "tabelas":[...], "checklist":[...]}, ...}.')
+           '"checklist" (6 a 8 itens curtos de fixação, cada um uma afirmação verdadeira e objetiva que o aluno deve saber). Responda SÓ com um JSON {"<chave do assunto: o texto exato entre colchetes após ASSUNTO>": {"resumo":..., "tabelas":[...], "checklist":[...]}, ...}.')
     def prompt(lote):
         out = []
         for x in lote:
             arts = '\n'.join(f'{a["rot"]} · {a["sg"]}: ' + ' '.join(a['linhas'])[:1500] for a in x['artigos'][:6]) or '\n'.join(' '.join(b_['lei'])[:1500] for b_ in x.get('blocos', [])[:4])
-            out.append(f'=== ASSUNTO {num(x["titulo"])} — {x["titulo"]}\nARTIGOS:\n{arts or "(texto da norma não carregado)"}\nREGRAS DAS QUESTÕES:\n' + '\n'.join('- ' + re.sub(r'==|~~|\*\*', '', y) for y in x['pontos'][:12]) + '\nPALAVRAS-CHAVE: ' + ', '.join(x['chaves']))
+            out.append(f'=== ASSUNTO [{dkey(x["titulo"])}] — {x["titulo"]}\nARTIGOS:\n{arts or "(texto da norma não carregado)"}\nREGRAS DAS QUESTÕES:\n' + '\n'.join('- ' + re.sub(r'==|~~|\*\*', '', y) for y in x['pontos'][:12]) + '\nPALAVRAS-CHAVE: ' + ', '.join(x['chaves']))
         return '\n\n'.join(out)
     def rodar(lote):
         for tent in range(2):
@@ -559,6 +563,7 @@ def construir(cod):
                  '**Atenção às fontes:** o RICMS-DF (Decreto 18.955/1997), o Ajuste SINIEF 07/2005 e o Decreto 23.499/2002 não têm texto oficial integral carregado (o SINJ traz só a redação original do RICMS; o CONFAZ não abriu; o Decreto 23.499 está em compilação não oficial). Nesses assuntos, o conteúdo vem das questões; **confira o texto vigente** na fonte oficial.']
         kart, cap, npts = 8, 1700, 12      # completa: mais artigos, mais texto e mais regras por assunto
     itens, mp, por = montar(mat, cob)
+    DUPNUMS.clear(); DUPNUMS.update(n_ for n_, c_ in collections.Counter(num(r_) for r_ in por).items() if c_ > 1)
     pedidos = {(sg, n) for qs in por.values() for q in qs for sg, n in q['arts']}; tx = textos(pedidos)
     caps = collections.OrderedDict()
     for rot, qs in por.items():
@@ -567,7 +572,7 @@ def construir(cod):
         COB_ = COB_BLOCO if cod == 'dt' else {}
         if cod == 'civ' and num(rot) in COB_CIV: sec['anexo'] = COB_CIV[num(rot)]
         elif (cod in GERAL or cod in ('civ', 'dt', 'lt')) and num(rot) not in COB_:      # estrutura mesclada (resumo, tabelas comparativas, artigo por artigo com 2 questões, checklist) + padrão atual; Parte I (dt) e Anexo (civ) ficam como estão
-            sec['merge'] = True; dd = DADOS[cod].get(num(rot), {}); sec['resumo'] = dd.get('resumo', ''); sec['tab_g'] = dd.get('tabelas', []); sec['checklist'] = dd.get('checklist', [])
+            sec['merge'] = True; dd = DADOS[cod].get(dkey(rot)) or DADOS[cod].get(rot) or DADOS[cod].get(num(rot), {}); sec['resumo'] = dd.get('resumo', ''); sec['tab_g'] = dd.get('tabelas', []); sec['checklist'] = dd.get('checklist', [])      # chave: número, título inteiro (quando o número se repete) ou, por fim, só o número
         if num(rot) in COB_:      # conteúdo já está na Parte I (apostila de 04/09): aqui só estatística, nível e link
             sec.update(ext=COB_[num(rot)], lei=[], pontos=[], chaves=[], sem_texto=False); sec.pop('peg', None); sec.pop('macete', None)
         if sec['sem_texto'] and not sec.get('ext'): sec['aviso'] = 'Texto da norma não carregado na plataforma: o conteúdo abaixo vem das resoluções das questões. Confira o dispositivo na fonte oficial.'
@@ -578,7 +583,7 @@ def construir(cod):
     for k, x in enumerate(todas): x['id'] = f's{cod}{k}'
     for c in caps.values(): c['id'] = f'c{cod}{c["n"]}'
     rank = []      # sem páginas de ranking "Assuntos mais cobrados" em nenhuma apostila (usuário, 09/12/2026)
-    return dict(anexo=(cod == 'civ' or cod in GERAL), site=('Direito Civil' if cod == 'civ' else MATERIA_SITE), nome=nome, materia=mat, sub=sub, intro=intro, rank=rank, leg=leg, caps=[caps[k] for k in sorted(caps)], fontes=FONTES_BASE[:1] + ['Resoluções das questões da lista de D.Tributário classificadas nos itens da Legislação Tributária do edital (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete).'] * (cod == 'lt') + ([f'Resoluções das questões da lista de Direito Civil (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete). Conferência em {HOJE.strftime("%d/%m/%Y")}: o texto do Código Civil carregado é o consolidado vigente (Normas.leg.br, Senado); a reforma do Código Civil (PL 4/2025) segue em tramitação no Senado e **não está em vigor**; não encontrei alteração recente da LINDB. Confira sempre o texto vigente no Planalto antes da prova.'] if cod == 'civ' else FONTES_BASE[1:] * (cod != 'lt')) + (['Texto consolidado dos tributos distritais: SINJ-DF (sinj.df.gov.br), sem as redações revogadas.'] if cod == 'lt' else ['Código Civil (Lei 10.406/2002), LINDB (Decreto-Lei 4.657/1942) e demais normas do edital, texto consolidado (Planalto e Senado).'] if cod == 'civ' else ['Código Tributário Nacional (Lei 5.172/1966) e Constituição Federal, texto consolidado (Planalto e Senado).'])), slug, arq
+    return dict(anexo=(cod == 'civ' or cod in GERAL), site=('Direito Civil' if cod == 'civ' else GERAL[cod]['mat'] if cod in GERAL else 'Legislação Tributária' if cod == 'lt' else MATERIA_SITE), nome=nome, materia=mat, sub=sub, intro=intro, rank=rank, leg=leg, caps=[caps[k] for k in sorted(caps)], fontes=FONTES_BASE[:1] + ['Resoluções das questões da lista de D.Tributário classificadas nos itens da Legislação Tributária do edital (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete).'] * (cod == 'lt') + ([f'Resoluções das questões da lista de Direito Civil (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete). Conferência em {HOJE.strftime("%d/%m/%Y")}: o texto do Código Civil carregado é o consolidado vigente (Normas.leg.br, Senado); a reforma do Código Civil (PL 4/2025) segue em tramitação no Senado e **não está em vigor**; não encontrei alteração recente da LINDB. Confira sempre o texto vigente no Planalto antes da prova.'] if cod == 'civ' else FONTES_BASE[1:] * (cod != 'lt')) + (['Texto consolidado dos tributos distritais: SINJ-DF (sinj.df.gov.br), sem as redações revogadas.'] if cod == 'lt' else ['Código Civil (Lei 10.406/2002), LINDB (Decreto-Lei 4.657/1942) e demais normas do edital, texto consolidado (Planalto e Senado).'] if cod == 'civ' else ['Código Tributário Nacional (Lei 5.172/1966) e Constituição Federal, texto consolidado (Planalto e Senado).'])), slug, arq
 def niveis(todas):         # nível 1/2/3 pela amplitude (mín–máx) da pontuação, em 3 faixas iguais (banca-alvo = 1 ponto; demais = 0,5)
     com = [x for x in todas if x['reais'] > 0]      # inéditas não contam: item só com inéditas fica cinza e fora da amplitude
     lo = min(x['score'] for x in com); hi = max(x['score'] for x in com); t = (hi - lo) / 3; c1, c2 = hi - t, lo + t

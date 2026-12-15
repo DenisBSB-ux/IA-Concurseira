@@ -1,0 +1,2479 @@
+{
+ "1.1": {
+  "resumo": "A **Contabilidade** é uma **ciência social** que estuda e controla o **patrimônio** das entidades, analisando os fenômenos patrimoniais decorrentes da ação humana. É a classificação da corrente majoritária: não é ciência exata, nem arte, nem apenas técnica. Tem objeto e métodos próprios, sendo **ciência autônoma** e não pertencente à área das Ciências Administrativas. Informa a composição do patrimônio e suas variações, de modo útil à decisão. A **contabilidade gerencial** usa dados contábeis para gestão e tomada de decisão interna, e não exclusivamente para fins fiscais. Contabilidade geral e societária são ramos de aplicação da ciência contábil. As demonstrações contábeis integram as técnicas contábeis, pois apresentam dados extraídos dos registros.",
+  "tabelas": [],
+  "checklist": [
+   "A contabilidade é classificada pela corrente majoritária como **ciência social**.",
+   "Não é ciência exata, arte ou mera técnica, segundo a corrente majoritária.",
+   "Estuda os fenômenos patrimoniais decorrentes da ação humana.",
+   "Tem objeto e métodos próprios; não pertence à área das Ciências Administrativas.",
+   "A contabilidade gerencial usa dados contábeis para gestão e decisão interna, e não só para fins fiscais.",
+   "Contabilidade geral e societária são ramos de aplicação da ciência contábil, e não expressões populares do termo.",
+   "As demonstrações contábeis integram as técnicas contábeis, sem exceção entre elas.",
+   "Contabilidade estuda e controla o patrimônio, informando sua composição e variações úteis à decisão."
+  ]
+ },
+ "1.2": {
+  "resumo": "O **objeto** da contabilidade é o **patrimônio das entidades** e suas variações, e não tributos, caixa ou lucro isoladamente. Estuda o patrimônio nos aspectos **qualitativo** e **quantitativo**. Na teoria atual, o patrimônio é visto em sentido amplo, incluindo aspectos além de bens, direitos e obrigações. O patrimônio em determinado momento, sem movimento, é objeto da **estática patrimonial**. Acionistas, credores e stakeholders são **usuários** da informação, e não o objeto. O patrimônio como objeto de estudo distingue a ciência contábil de outras ciências ligadas à gestão.",
+  "tabelas": [],
+  "checklist": [
+   "O objeto da contabilidade é o patrimônio das entidades e suas variações.",
+   "Tributos, caixa e lucro, isoladamente, não são o objeto da contabilidade.",
+   "O patrimônio é estudado nos aspectos qualitativo e quantitativo; o qualitativo não é excluído.",
+   "O patrimônio em determinado momento, sem movimento, é objeto da estática patrimonial.",
+   "Na teoria atual, o objeto é o patrimônio em sentido amplo, além de bens, direitos e obrigações.",
+   "Acionistas, credores e stakeholders são usuários, não o objeto.",
+   "Coletar, sintetizar e registrar são ações de acompanhamento sistemático do patrimônio.",
+   "O processo central da contabilidade é o controle do patrimônio; o suprimento de bens não inicia esse processo."
+  ]
+ },
+ "1.3": {
+  "resumo": "O **objetivo fundamental** da contabilidade é fornecer **informações econômico-financeiras úteis à tomada de decisão** dos agentes econômicos, internos e externos. Essa é a principal finalidade, e não atender só ao fisco, apurar resultado, controlar só o PL ou calcular impostos. Para isso a contabilidade estuda e controla o **patrimônio** e suas variações, nos aspectos quantitativo e qualitativo. Controlar o patrimônio é meio ou objeto, e a finalidade primordial é informar para a decisão. Alcançar o objetivo exige técnicas sofisticadas de registro, estimação, organização e síntese dos dados econômico-financeiros. O trabalhador que controla gastos e rendas para decidir sobre seus recursos aplica esse objetivo.",
+  "tabelas": [],
+  "checklist": [
+   "O objetivo fundamental é fornecer informações úteis à tomada de decisão dos usuários.",
+   "A principal finalidade não é atender só ao fisco, calcular impostos ou apurar resultado.",
+   "As informações são econômico-financeiras e auxiliam os usuários em decisões econômicas.",
+   "Controlar o patrimônio é meio ou objeto; a finalidade primordial é informar para a decisão.",
+   "A contabilidade atende usuários internos e externos, e não apenas os principais (investidores, credores).",
+   "A contabilidade tem por objeto o patrimônio e suas variações, que estuda e controla.",
+   "Estuda o patrimônio nos aspectos quantitativo e qualitativo.",
+   "Atingir o objetivo contábil exige técnicas sofisticadas de registro, estimação, organização e síntese de dados."
+  ]
+ },
+ "1.4": {
+  "resumo": "O **campo de atuação** (ou de aplicação) da Contabilidade abrange todas as entidades que possuem **patrimônio**, sejam pessoas físicas ou jurídicas, públicas ou privadas, **com ou sem fins lucrativos** (noção de azienda). Contabilidade pública, industrial e comercial são aplicações da ciência contábil a diferentes campos de atividade. Entidades de fins ideais (sociais, culturais, esportivas, beneficentes) não ficam fora, pois têm patrimônio. A **contabilidade pública** foca o patrimônio público e a prestação de contas à sociedade, e não a cobrança de impostos. A análise financeira usa a Contabilidade para avaliar crédito, e a de custos serve ao gerenciamento das atividades da empresa. Atuarial, ambiental, social e internacional são áreas em crescimento, somadas às tradicionais (fiscal, pública, auditoria, análise financeira).",
+  "tabelas": [
+   {
+    "titulo": "Áreas de aplicação e finalidade",
+    "cab": [
+     "Área",
+     "Foco/uso"
+    ],
+    "linhas": [
+     [
+      "Contabilidade pública",
+      "Patrimônio público e prestação de contas à sociedade (não cobrança de impostos)"
+     ],
+     [
+      "Análise financeira",
+      "Avaliar crédito, como na concessão de empréstimos por bancos"
+     ],
+     [
+      "Custos e gerenciamento",
+      "Gerenciamento das atividades da empresa"
+     ],
+     [
+      "Atuarial, ambiental, social e internacional",
+      "Áreas em crescimento, somadas às tradicionais (fiscal, pública, auditoria, análise financeira)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A Contabilidade se aplica a toda entidade com patrimônio, com ou sem fins lucrativos.",
+   "O campo de aplicação alcança pessoas físicas e jurídicas, públicas ou privadas.",
+   "Contabilidade pública, industrial e comercial são aplicações da ciência contábil a diferentes campos de atividade.",
+   "Entidades de fins ideais (sociais, culturais, esportivas, beneficentes) estão no campo de aplicação da Contabilidade.",
+   "A contabilidade pública tem foco no patrimônio público e na prestação de contas à sociedade, não na cobrança de impostos.",
+   "A análise financeira usa a Contabilidade para avaliar crédito, como em empréstimos bancários.",
+   "A contabilidade de custos e gerenciamento serve ao gerenciamento das atividades da empresa.",
+   "Atuarial, ambiental, social e internacional são áreas em crescimento."
+  ]
+ },
+ "1.5": {
+  "resumo": "**Usuários internos** são os administradores; **usuários externos** são sócios, acionistas, fornecedores, credores e governo. Os principais usuários dos relatórios para fins gerais são investidores e credores, que não podem exigir informações diretamente da entidade e dependem dos relatórios. Fornecedores e emprestadores os usam para avaliar a **capacidade de pagamento** e o limite de crédito. Os relatórios não mostram o valor da entidade, mas ajudam a estimá-lo, e não fornecem todas as informações necessárias, devendo ser combinados com outras fontes. Informações sobre eficiência e eficácia da administração ajudam a avaliar a gestão dos recursos e as perspectivas de fluxos de caixa.",
+  "tabelas": [
+   {
+    "titulo": "Usuários da informação contábil",
+    "cab": [
+     "Tipo",
+     "Quem são",
+     "Interesse"
+    ],
+    "linhas": [
+     [
+      "Internos",
+      "Administradores",
+      "Gerenciamento da entidade"
+     ],
+     [
+      "Externos",
+      "Sócios e acionistas",
+      "Informações de qualidade para avaliar o investimento"
+     ],
+     [
+      "Externos",
+      "Fornecedores e emprestadores/credores",
+      "Capacidade de pagamento e limite de crédito"
+     ],
+     [
+      "Externos",
+      "Governo",
+      "Dados tributários e estatísticos, além de outras informações econômicas e de controle"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Usuários internos são os administradores.",
+   "Sócios, acionistas, fornecedores, credores e governo são usuários externos.",
+   "Fornecedores e emprestadores avaliam capacidade de pagamento e limite de crédito.",
+   "Investidores e credores, que não podem exigir informações diretamente da entidade, são os principais usuários.",
+   "Os relatórios para fins gerais não trazem todas as informações necessárias; outras fontes devem ser consideradas.",
+   "Os relatórios não mostram o valor da entidade, mas ajudam a estimá-lo.",
+   "O interesse do governo não se restringe a dados tributários e estatísticos.",
+   "Os usuários podem precisar de consultor para fenômenos econômicos complexos."
+  ]
+ },
+ "2": {
+  "resumo": "As características qualitativas **fundamentais** são **relevância** e **representação fidedigna**; as de melhoria são comparabilidade, verificabilidade, tempestividade e compreensibilidade. Informação relevante tem valor preditivo, confirmatório ou ambos. **Ativo** é recurso econômico presente, controlado pela entidade como resultado de **eventos passados**; exige controle, e não propriedade. **Passivo** e **patrimônio líquido** são reivindicações, e o PL é a participação residual nos ativos após deduzidos todos os passivos. Receitas e despesas medem o desempenho, com base na competência. Pelo registro do valor original, os componentes do patrimônio são registrados pelos valores das transações. O **custo corrente** é valor de entrada que reflete as condições da data de mensuração, ao contrário do custo histórico. O CFC revogou a Resolução sobre princípios contábeis para a área pública, mas os princípios permanecem vigentes.",
+  "tabelas": [
+   {
+    "titulo": "Características qualitativas",
+    "cab": [
+     "Tipo",
+     "Características"
+    ],
+    "linhas": [
+     [
+      "Fundamentais",
+      "Relevância e representação fidedigna"
+     ],
+     [
+      "De melhoria",
+      "Comparabilidade, verificabilidade, tempestividade e compreensibilidade"
+     ]
+    ]
+   },
+   {
+    "titulo": "Elementos das demonstrações",
+    "cab": [
+     "Elemento",
+     "Natureza"
+    ],
+    "linhas": [
+     [
+      "Ativo",
+      "Recurso econômico presente controlado pela entidade (eventos passados)"
+     ],
+     [
+      "Passivo",
+      "Reivindicação"
+     ],
+     [
+      "Patrimônio líquido",
+      "Reivindicação; participação residual após deduzir todos os passivos"
+     ],
+     [
+      "Receitas e despesas",
+      "Medem o desempenho, com base na competência"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Relevância e representação fidedigna são as características qualitativas fundamentais.",
+   "Comparabilidade, verificabilidade, tempestividade e compreensibilidade são características de melhoria.",
+   "Ativo é recurso econômico presente controlado pela entidade como resultado de eventos passados.",
+   "O direito de propriedade não é essencial ao ativo; basta o controle do recurso.",
+   "Patrimônio líquido é o valor residual dos ativos após deduzidos todos os passivos.",
+   "Informação relevante tem valor preditivo, confirmatório ou ambos.",
+   "Pelo registro do valor original, os componentes do patrimônio são registrados pelos valores das transações.",
+   "Custo corrente é valor de entrada que reflete as condições da data de mensuração, ao contrário do custo histórico."
+  ]
+ },
+ "3": {
+  "resumo": "**Patrimônio** é o conjunto de bens, direitos e obrigações da entidade. O **patrimônio líquido** (situação líquida) é a diferença entre ativo (bens e direitos) e passivo (obrigações). A equação fundamental é **Ativo = Passivo + PL**, e o gráfico em T ou a balança representam a situação patrimonial, realizável por demonstrações como o balanço patrimonial. Quando o ativo é menor que o passivo exigível, o PL é negativo e há **passivo a descoberto**. Todo item patrimonial tem natureza qualitativa (espécie) e quantitativa (valor) ao mesmo tempo.",
+  "tabelas": [
+   {
+    "titulo": "Situações patrimoniais",
+    "cab": [
+     "Situação",
+     "Relação",
+     "Consequência"
+    ],
+    "linhas": [
+     [
+      "Situação líquida positiva",
+      "Ativo > Passivo (A = P + SL)",
+      "PL positivo, igual a Ativo − Passivo"
+     ],
+     [
+      "Passivo a descoberto",
+      "Ativo < Passivo exigível",
+      "PL negativo; ativo não cobre as obrigações com terceiros"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Patrimônio é o conjunto de bens, direitos e obrigações.",
+   "Patrimônio líquido é a diferença entre ativo e passivo.",
+   "Equação fundamental: Ativo = Passivo + PL.",
+   "Ativo menos passivo resulta na situação líquida (PL), não em situação total.",
+   "Passivo a descoberto: ativo menor que o passivo exigível, com PL negativo.",
+   "A situação patrimonial é realizável por demonstrações contábeis, como o balanço patrimonial.",
+   "Todo item do patrimônio tem natureza qualitativa e quantitativa ao mesmo tempo.",
+   "Contas de ativo, passivo e PL, inclusive retificadoras, são objeto da contabilidade."
+  ]
+ },
+ "3.1": {
+  "resumo": "Os **custos diretos** são atribuídos diretamente aos produtos. Os **custos indiretos** exigem **rateio** ou taxas estimadas. Um critério adequado apenas reduz a arbitrariedade do rateio e não elimina a imprecisão. As bases tradicionais (custo primário, mão de obra, horas-máquina) foram criticadas por arbitrariedade e podem distorcer custos. Na departamentalização, os custos dos departamentos de serviços vão antes aos produtivos e só depois aos produtos. No método sequencial (hierarquização), o departamento que já distribuiu seus custos não recebe mais rateio. Se continuar recebendo, com sucessivas rodadas, é o método recíproco.",
+  "tabelas": [
+   {
+    "titulo": "Rateio entre departamentos",
+    "cab": [
+     "Método",
+     "Característica"
+    ],
+    "linhas": [
+     [
+      "Hierarquização (sequencial)",
+      "Departamento que já teve custos distribuídos não recebe mais rateio dos demais"
+     ],
+     [
+      "Recíproco",
+      "Departamento continua recebendo; ocorrem sucessivas rodadas"
+     ]
+    ]
+   },
+   {
+    "titulo": "Critérios de rateio dos custos indiretos",
+    "cab": [
+     "Critério",
+     "Efeito"
+    ],
+    "linhas": [
+     [
+      "Quantidade produzida",
+      "Favorece B; B participa com 25.000 das 70.000 unidades"
+     ],
+     [
+      "Energia elétrica",
+      "Destina a maior parcela dos custos indiretos ao produto A"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Custos diretos são atribuídos diretamente aos produtos.",
+   "Custos indiretos exigem rateio ou taxas estimadas.",
+   "Critério adequado reduz a arbitrariedade do rateio, mas não elimina a imprecisão.",
+   "Pela quantidade produzida, B recebe 25.000/70.000 dos custos indiretos.",
+   "O critério da energia elétrica destina a maior parcela ao produto A.",
+   "Na departamentalização, os departamentos de serviços rateiam antes aos produtivos e depois aos produtos.",
+   "No custeio por absorção, os custos indiretos de fabricação, inclusive administração da fábrica, são rateados; despesas comerciais e administrativas não entram.",
+   "Descontos financeiros obtidos são receita financeira e não reduzem o custo do material.",
+   "A taxa de mão de obra direta inclui encargos, férias e 13º; transporte e alimentação, fixos, ficam fora."
+  ]
+ },
+ "4": {
+  "resumo": "**Fato administrativo** (contábil) afeta o patrimônio e deve ser registrado. **Ato administrativo**, em regra, não altera o patrimônio e não tem interesse contábil imediato, como a assinatura de contrato sem entrega. Os fatos podem ser **permutativos** (qualitativos, sem alterar o PL), **modificativos** (alteram o PL, aumentando ou diminuindo) ou **mistos** (parte permutativa e parte modificativa). A venda de imobilizado acima do valor contábil é fato misto. O empréstimo é permutativo na contratação, e os juros afetam o patrimônio depois.",
+  "tabelas": [
+   {
+    "titulo": "Classificação dos fatos",
+    "cab": [
+     "Tipo",
+     "Efeito no PL",
+     "Exemplo"
+    ],
+    "linhas": [
+     [
+      "Permutativo",
+      "Não altera",
+      "Troca de débito com fornecedor por produtos; contratação de empréstimo"
+     ],
+     [
+      "Modificativo",
+      "Altera (aumenta ou diminui)",
+      "Desvalorização do valor justo (diminutivo)"
+     ],
+     [
+      "Misto",
+      "Parte permutativa e parte modificativa",
+      "Venda de imobilizado acima do valor contábil (ganho)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Só o fato contábil deve ser registrado nas contas patrimoniais.",
+   "Ato administrativo, em regra, não altera o patrimônio.",
+   "Assinar contrato é ato administrativo sem efeito patrimonial imediato.",
+   "Fatos permutativos não alteram o PL.",
+   "Venda de imobilizado acima do valor contábil é fato misto.",
+   "Empréstimo na contratação é permutativo: ativo e passivo aumentam e o PL fica igual.",
+   "Desvalorização do valor justo reduz ativo e PL, sendo modificativo diminutivo.",
+   "Troca de dívida com fornecedor por produtos baixa passivo e estoque, sem alterar o PL."
+  ]
+ },
+ "4.1": {
+  "resumo": "**Departamento** é a unidade mínima administrativa, com atividades homogêneas, formada por pessoas e máquinas ou só por um desses componentes. Na **departamentalização**, os custos indiretos vão primeiro aos departamentos e só depois aos produtos, por critérios de **rateio**. Cada departamento é rateado pelo seu próprio critério, como número de empregados, kg de tinta ou número de estampas. O primeiro passo é classificar os departamentos em **produtivos** e de **apoio (serviços)**. Os custos dos departamentos de serviços são transferidos aos departamentos de produção, e estes os repassam aos produtos. O resultado é uma distribuição mais racional dos custos indiretos aos produtos. Em regra os departamentos são **centros de custos**, e o centro de custos exige estrutura homogênea, local único e coleta de dados.",
+  "tabelas": [
+   {
+    "titulo": "Departamentos de serviços x departamentos produtivos",
+    "cab": [
+     "Aspecto",
+     "Departamentos de serviços (apoio)",
+     "Departamentos produtivos (produção)"
+    ],
+    "linhas": [
+     [
+      "Atribuição de custos aos produtos",
+      "De forma indireta",
+      "Repassam seus custos aos produtos"
+     ],
+     [
+      "Destino dos custos",
+      "Rateados aos departamentos produtivos por critérios, e não lançados como despesa do período",
+      "Seguem para os produtos"
+     ],
+     [
+      "Exemplo de critério de rateio",
+      "Manutenção: volume de ordens de serviço atendidas",
+      "Número de empregados, kg de tinta, número de estampas"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Departamento é a unidade mínima administrativa com atividades homogêneas, formada por pessoas e máquinas ou só por um desses componentes.",
+   "Na departamentalização, os custos indiretos vão primeiro aos departamentos e depois aos produtos, por critérios de rateio.",
+   "A primeira etapa é classificar os departamentos em produtivos e de apoio (serviços).",
+   "Os custos dos departamentos de serviços são transferidos aos departamentos de produção antes de chegarem aos produtos.",
+   "Os custos da manutenção são rateados pelo volume de ordens de serviço atendidas, base que reflete o uso.",
+   "Cada departamento é rateado pelo seu critério, e não metade para cada modelo de produto.",
+   "Em regra os departamentos são centros de custos, e o centro de custos exige estrutura homogênea, local único e coleta de dados.",
+   "O método direto ignora as trocas entre departamentos de apoio e aloca os custos só aos departamentos produtivos."
+  ]
+ },
+ "5": {
+  "resumo": "A escrituração mercantil é feita no **livro diário**, que pode ser físico ou digital e é o livro indispensável. A entidade pode adotar livros auxiliares conforme sua necessidade. O registro segue o **regime de competência**, e cada lançamento tem número sequencial de identificação. A escrituração exige idioma e moeda corrente nacionais, forma contábil, ordem cronológica, ausência de borrões, rasuras ou emendas e suporte em documentos que comprovem o fato. O diário admite escrituração resumida de contas com muitas operações, com totais que não excedam trinta dias. O **plano de contas** completo traz elenco de contas, função e funcionamento. As **contas de compensação** registram eventos que não afetam de imediato o patrimônio ou o resultado, mas podem afetá-los no futuro.",
+  "tabelas": [],
+  "checklist": [
+   "A escrituração mercantil é feita no livro diário, que pode ser físico ou digital.",
+   "O livro diário é indispensável, e a entidade pode adotar outros livros auxiliares conforme sua necessidade.",
+   "O registro contábil segue o regime de competência, e o lançamento tem número sequencial de identificação.",
+   "A escrituração deve ser feita em idioma e moeda corrente nacionais.",
+   "A escrituração exige ordem cronológica, ausência de borrões, rasuras ou emendas e suporte em documentos que comprovem o fato.",
+   "O diário admite escrituração resumida de contas com muitas operações, com totais que não excedam trinta dias.",
+   "O plano de contas completo traz elenco de contas, função e funcionamento, e não só código e nome.",
+   "Contas de compensação registram eventos que não afetam de imediato o patrimônio ou o resultado, mas podem afetá-los no futuro."
+  ]
+ },
+ "6.1": {
+  "resumo": "**Receita** é o aumento de ativo ou a redução de passivo que eleva o patrimônio líquido, excluídas as contribuições dos detentores de instrumentos patrimoniais. A redução de passivo ocorre, por exemplo, quando a dívida diminui sem saída de caixa equivalente, como no desconto por antecipação. Em sentido amplo, os resultados do exercício se resumem a receitas e despesas. Conforme o Art. 187 da Lei 6.404, o resultado é apurado pelo **regime de competência**: entram no período as receitas e os rendimentos ganhos, independentemente da realização em moeda, e os custos, despesas, encargos e perdas correspondentes, pagos ou incorridos. A DRE parte da **receita bruta**, deduz abatimentos e impostos e chega à **receita líquida**. Deduzido o CMV, chega ao **lucro bruto**.",
+  "tabelas": [
+   {
+    "titulo": "Estrutura da DRE conforme o Art. 187 da Lei 6.404",
+    "cab": [
+     "Etapa",
+     "Conteúdo"
+    ],
+    "linhas": [
+     [
+      "Receita bruta",
+      "Receita bruta das vendas e serviços"
+     ],
+     [
+      "(-) Deduções",
+      "Deduções das vendas, abatimentos e impostos"
+     ],
+     [
+      "Receita líquida",
+      "Receita bruta menos as deduções"
+     ],
+     [
+      "Lucro bruto",
+      "Receita líquida menos o custo das mercadorias e serviços vendidos"
+     ],
+     [
+      "Resultado operacional",
+      "Lucro bruto menos despesas com vendas, despesas financeiras (deduzidas das receitas), despesas gerais e administrativas e outras despesas operacionais"
+     ],
+     [
+      "Outras receitas e despesas",
+      "Vêm após o lucro ou prejuízo operacional"
+     ],
+     [
+      "Antes do IR",
+      "Resultado do exercício antes do Imposto sobre a Renda e da provisão para o imposto"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Receita é aumento de ativo ou redução de passivo que eleva o patrimônio líquido, excluídas as contribuições dos sócios.",
+   "Só o aumento de ativo, sem considerar a redução de passivo, é um conceito incompleto de receita.",
+   "Em sentido amplo, os resultados do exercício se resumem a receitas e despesas, qualquer que seja a denominação.",
+   "Desconto por antecipação é exemplo de receita por redução de passivo, e extensão de prazo ou conversão não são.",
+   "Pelo regime de competência, as receitas ganhas entram no período independentemente da realização em moeda.",
+   "Os custos, despesas, encargos e perdas, pagos ou incorridos, correspondentes às receitas entram no mesmo período.",
+   "Receita líquida é a receita bruta menos deduções, abatimentos e impostos.",
+   "Lucro bruto é a receita líquida menos o CMV, e não a receita bruta menos despesas com vendas."
+  ]
+ },
+ "6.2 Despesa": {
+  "resumo": "A **despesa** é o gasto consumido no período, sem expectativa de benefício futuro além do período corrente, e reduz o patrimônio líquido por meio do resultado. Nem toda redução do PL é despesa: retiradas e distribuições aos sócios, por exemplo, não são. Pelo art. 187 da Lei 6.404, a DRE apresenta, após o **lucro bruto**, as despesas com vendas, as despesas financeiras (deduzidas das receitas), as gerais e administrativas e outras despesas operacionais, chegando ao lucro ou prejuízo operacional. A despesa é reconhecida por **competência**, quando incorrida e correspondente à receita, e não somente com o desembolso de moeda. As participações de debêntures, empregados, administradores e partes beneficiárias vêm após o resultado antes do IR e não se caracterizam como despesa. O custo das mercadorias e serviços vendidos é deduzido da receita líquida para chegar ao lucro bruto, antes das despesas operacionais.",
+  "tabelas": [
+   {
+    "titulo": "Sequência da DRE (art. 187)",
+    "cab": [
+     "Etapa",
+     "Conteúdo"
+    ],
+    "linhas": [
+     [
+      "Receita líquida",
+      "Receita bruta menos deduções, abatimentos e impostos"
+     ],
+     [
+      "Lucro bruto",
+      "Receita líquida menos custo das mercadorias e serviços vendidos"
+     ],
+     [
+      "Lucro ou prejuízo operacional",
+      "Lucro bruto menos despesas com vendas, financeiras líquidas, gerais e administrativas e outras operacionais; depois, outras receitas e outras despesas"
+     ],
+     [
+      "Resultado antes do IR",
+      "Apurado antes do Imposto sobre a Renda e da provisão para o imposto"
+     ],
+     [
+      "Participações",
+      "Debêntures, empregados, administradores, partes beneficiárias e fundos de assistência ou previdência de empregados, que não se caracterizam como despesa"
+     ],
+     [
+      "Lucro ou prejuízo líquido",
+      "Apresentado com o montante por ação do capital social"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Despesa reduz o patrimônio líquido, mas nem toda redução do PL é despesa.",
+   "Retiradas e distribuições aos sócios não são despesas.",
+   "Gasto sem expectativa de benefício além do período corrente é despesa, e não ativo nem custo.",
+   "O consumo de material de expediente é despesa na ocorrência.",
+   "O FGTS devido é despesa reconhecida na competência da folha, e não no recolhimento.",
+   "Só a contribuição patronal é despesa da empresa; o valor retido do empregado é passivo a recolher ao INSS.",
+   "A despesa é reconhecida por competência, e não somente com desembolso de moeda.",
+   "As participações de debêntures, empregados, administradores e partes beneficiárias vêm após o resultado antes do IR e não são despesa.",
+   "O custo das mercadorias e serviços vendidos é deduzido para apurar o lucro bruto, antes das despesas operacionais."
+  ]
+ },
+ "6.3 Ganhos": {
+  "resumo": "Pelo art. 187, § 1º, da Lei 6.404, o resultado do exercício computa as **receitas e rendimentos ganhos** no período, independentemente da sua realização em moeda, o que traduz o regime de **competência**. Computam-se também os custos, despesas, encargos e perdas, pagos ou incorridos, correspondentes a essas receitas e rendimentos, pelo confronto. A DRE parte da receita bruta, deduz devoluções, abatimentos e impostos para chegar à receita líquida e subtrai o custo das mercadorias e serviços vendidos para apurar o **lucro bruto**. Após o lucro ou prejuízo operacional vêm as outras receitas e outras despesas. As participações que não são despesa vêm depois do resultado antes do IR e da provisão. A DRE termina no lucro ou prejuízo líquido e no seu montante por ação do capital social.",
+  "tabelas": [],
+  "checklist": [
+   "As receitas e os rendimentos ganhos entram no resultado independentemente do recebimento em moeda.",
+   "Isso traduz o regime de competência.",
+   "Entram no resultado os custos e despesas, pagos ou incorridos, correspondentes às receitas ganhas no período.",
+   "Lucro bruto é a receita líquida menos o custo das mercadorias e serviços vendidos.",
+   "A receita líquida resulta da receita bruta menos deduções, abatimentos e impostos.",
+   "As outras receitas e despesas aparecem após o lucro ou prejuízo operacional.",
+   "As participações que não são despesa vêm após o resultado antes do IR e da provisão para o imposto.",
+   "A DRE discrimina o lucro ou prejuízo líquido e seu montante por ação do capital social.",
+   "As despesas financeiras, deduzidas das receitas financeiras, são despesas operacionais e não compõem o CMV/CSP."
+  ]
+ },
+ "6.4 Perdas": {
+  "resumo": "Segundo o art. 187, § 1º, b, da Lei 6.404, na apuração do resultado computam-se os custos, despesas, encargos e **perdas**, **pagos ou incorridos**, correspondentes às receitas e rendimentos do período. As perdas entram no resultado quando incorridas, tenham sido pagas ou não, e não apenas quando pagas em moeda. Há o **confronto** com as receitas: só se computam as perdas correspondentes às receitas e rendimentos do período, e não qualquer perda apenas paga. Outras despesas ficam no lucro operacional, e o resultado mostra o lucro ou prejuízo líquido e o montante por ação. A DRE apresenta o resultado antes do imposto de renda e da provisão.",
+  "tabelas": [],
+  "checklist": [
+   "Computam-se custos, despesas, encargos e perdas, pagos ou incorridos, correspondentes às receitas e rendimentos do período.",
+   "As perdas entram no resultado quando incorridas, tenham sido pagas ou não.",
+   "Perdas, custos, despesas e encargos são confrontados com as receitas a que correspondem.",
+   "Não basta a perda ter sido paga: ela precisa corresponder às receitas e rendimentos do período.",
+   "A exigência vale para os valores incorridos, e não apenas para os pagos.",
+   "Receitas, rendimentos e perdas entram no resultado pelo regime de competência.",
+   "Outras despesas ficam no lucro operacional.",
+   "A DRE mostra o resultado antes do imposto de renda e da provisão, o lucro ou prejuízo líquido e o montante por ação."
+  ]
+ },
+ "7": {
+  "resumo": "A **demonstração do resultado do exercício** (Art. 187) parte da **receita bruta** das vendas e serviços, deduz as **deduções das vendas, os abatimentos e os impostos** e chega à **receita líquida**. Dela subtrai-se o **custo das mercadorias e serviços vendidos**, obtendo-se o **lucro bruto**. Em seguida vêm as despesas com vendas, as despesas financeiras (deduzidas das receitas), as gerais e administrativas e outras despesas operacionais, até o resultado antes do Imposto sobre a Renda e da provisão para esse imposto. Só depois aparecem as participações de debêntures, empregados, administradores e partes beneficiárias, e por fim o lucro ou prejuízo líquido e seu montante por ação. No resultado computam-se as **receitas e os rendimentos ganhos** no período, **realizados ou não em moeda**, e os custos, despesas, encargos e perdas, pagos ou incorridos, correspondentes a eles. A **DLPAC** (Art. 186) vai do saldo inicial ao saldo final, e os ajustes de exercícios anteriores são só os de mudança de critério contábil ou retificação de erro.",
+  "tabelas": [
+   {
+    "titulo": "Sequência básica da DRE (Art. 187)",
+    "cab": [
+     "Etapa",
+     "Conteúdo"
+    ],
+    "linhas": [
+     [
+      "Receita bruta",
+      "Vendas e serviços"
+     ],
+     [
+      "(−) Deduções",
+      "Deduções das vendas, abatimentos e impostos"
+     ],
+     [
+      "(=) Receita líquida",
+      "Receita bruta menos deduções"
+     ],
+     [
+      "(−) Custo",
+      "Custo das mercadorias e serviços vendidos"
+     ],
+     [
+      "(=) Lucro bruto",
+      "Receita líquida menos custo"
+     ],
+     [
+      "(−) Despesas operacionais",
+      "Vendas, financeiras (deduzidas das receitas), gerais e administrativas e outras"
+     ],
+     [
+      "(=) Resultado antes do IR",
+      "Antes do Imposto sobre a Renda e da provisão"
+     ],
+     [
+      "(−) Participações",
+      "Debêntures, empregados, administradores e partes beneficiárias"
+     ],
+     [
+      "(=) Lucro ou prejuízo líquido",
+      "Com o montante por ação do capital social"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A DRE parte da receita bruta, deduz vendas, abatimentos e impostos e chega à receita líquida.",
+   "Lucro bruto é a receita líquida menos o custo das mercadorias e serviços vendidos.",
+   "Receitas e rendimentos são computados quando ganhos, realizados ou não em moeda.",
+   "Custos, despesas, encargos e perdas, pagos ou incorridos, correspondem às receitas e rendimentos ganhos no período.",
+   "A DRE evidencia o resultado antes do imposto de renda e da provisão para esse imposto.",
+   "As participações de debêntures, empregados, administradores e partes beneficiárias vêm após o resultado antes do imposto e da provisão.",
+   "A DRE discrimina o lucro ou prejuízo líquido do exercício e o montante por ação do capital social.",
+   "Ajustes de exercícios anteriores são apenas os decorrentes de mudança de critério contábil ou retificação de erro, e não quaisquer fatos subsequentes."
+  ]
+ },
+ "8.1 Caixa": {
+  "resumo": "No **regime de caixa**, receitas e despesas são reconhecidas no **recebimento** e no **pagamento**, como numa conta bancária, e o resultado considera só os fluxos efetivos do período. No **regime de competência**, receitas e despesas entram no período a que pertencem, independentemente de recebimento ou pagamento. Assim, a venda é receita no mês da venda, e não no recebimento. A competência dá melhor base para avaliar o desempenho passado e futuro da entidade. No setor público, o Art. 35 da Lei 4.320 diz que pertencem ao exercício as **receitas nele arrecadadas** (lógica de caixa para a receita) e as despesas nele **legalmente empenhadas**. Despesa efetivamente paga não é o critério, pois a despesa segue o empenho.",
+  "tabelas": [
+   {
+    "titulo": "Regime de caixa x regime de competência",
+    "cab": [
+     "Aspecto",
+     "Caixa",
+     "Competência"
+    ],
+    "linhas": [
+     [
+      "Reconhecimento da receita",
+      "No recebimento",
+      "Quando ocorre, sem esperar o recebimento"
+     ],
+     [
+      "Reconhecimento da despesa",
+      "No pagamento",
+      "No período a que pertence, independentemente do pagamento"
+     ],
+     [
+      "Exemplo",
+      "Venda registrada quando recebida",
+      "Venda registrada no mês da venda"
+     ]
+    ]
+   },
+   {
+    "titulo": "Art. 35 da Lei 4.320: o que pertence ao exercício",
+    "cab": [
+     "Item",
+     "Critério"
+    ],
+    "linhas": [
+     [
+      "Receitas",
+      "Arrecadadas no exercício"
+     ],
+     [
+      "Despesas",
+      "Legalmente empenhadas no exercício"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Reconhecer receita quando ocorre, sem esperar o recebimento, é regime de competência.",
+   "No regime de caixa, o resultado considera apenas pagamentos e recebimentos efetivos do período.",
+   "No regime de caixa, o registro ocorre no pagamento ou recebimento, e não na data do fato gerador.",
+   "Na competência, receitas e despesas entram no período a que pertencem, independentemente de recebimento ou pagamento.",
+   "Na competência, a venda é receita no mês da venda, e não no recebimento.",
+   "A competência dá base melhor para avaliar o desempenho passado e futuro que somente recebimentos e pagamentos à vista.",
+   "Pelo Art. 35 da Lei 4.320, pertencem ao exercício as receitas nele arrecadadas.",
+   "Pelo Art. 35 da Lei 4.320, pertencem ao exercício as despesas nele legalmente empenhadas, e não as efetivamente pagas."
+  ]
+ },
+ "8.1 Conceito, aplicabilidade, tratamento contábil e apropriação dos custos": {
+  "resumo": "A **produção contínua** fabrica produtos padronizados sem interrupção, enquanto a **produção por ordem** atende **encomendas** ou determinações especiais. Cimento, petroquímica, açúcar e álcool são produção contínua. Indústrias pesadas e equipamentos especiais são por ordem. Em serviços, saneamento, telefonia e energia são contínuos, e auditoria, consultoria e engenharia são por ordem. Uma empresa pode adotar os dois tipos ao mesmo tempo. Na produção por ordem, os custos diretos vão direto à ordem e os **custos indiretos** são rateados, em geral via **departamentos**. A contabilização pode ser analítica ou sintética.",
+  "tabelas": [
+   {
+    "titulo": "Produção contínua x produção por ordem",
+    "cab": [
+     "Aspecto",
+     "Contínua",
+     "Por ordem"
+    ],
+    "linhas": [
+     [
+      "Característica",
+      "Produtos padronizados, sem interrupção",
+      "Encomendas ou determinações especiais"
+     ],
+     [
+      "Exemplos industriais",
+      "Cimento, petroquímica, açúcar e álcool",
+      "Indústrias pesadas e equipamentos especiais"
+     ],
+     [
+      "Exemplos em serviços",
+      "Saneamento, telefonia e energia",
+      "Auditoria, consultoria e engenharia"
+     ],
+     [
+      "Custos",
+      "Difícil o custo unitário intermediário sem os volumes físicos transferidos entre departamentos, o que leva a estimativas",
+      "Diretos vão à ordem; indiretos são rateados, em geral via departamentos"
+     ]
+    ]
+   },
+   {
+    "titulo": "Subprodutos x co-produtos",
+    "cab": [
+     "Tipo",
+     "Característica"
+    ],
+    "linhas": [
+     [
+      "Subprodutos",
+      "Venda assegurada, mas pouca relevância no faturamento"
+     ],
+     [
+      "Co-produtos",
+      "Produtos principais, que respondem pelo faturamento"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Produção contínua fabrica produtos padronizados sem interrupção.",
+   "Produção por ordem atende encomendas ou determinações especiais.",
+   "Cimento, petroquímica, açúcar e álcool são produção contínua.",
+   "Em serviços, saneamento, telefonia e energia são contínuos, e auditoria, consultoria e engenharia são por ordem.",
+   "Uma empresa pode adotar os dois tipos de produção ao mesmo tempo.",
+   "Na produção por ordem, custos diretos vão direto à ordem e os indiretos são rateados, em geral via departamentos.",
+   "Na produção por ordem, a contabilização pode ser analítica ou sintética.",
+   "Produção conjunta também pode ocorrer na produção por ordem, e não é exclusiva da contínua."
+  ]
+ },
+ "8.2 Competência": {
+  "resumo": "O **regime de competência** reconhece receitas e despesas no período em que ocorrem os fatos geradores, independentemente de pagamento ou recebimento em moeda. Conforme o art. 187, §1º, da Lei 6.404, o resultado do exercício computa as **receitas e rendimentos ganhos no período**, mesmo que não realizados em moeda, e os **custos, despesas, encargos e perdas, pagos ou incorridos**, correspondentes a essas receitas. Assim, salário é despesa no mês da prestação do serviço, e a receita de serviço é reconhecida quando o serviço é prestado, não quando é faturado ou recebido. Aluguel pago antecipadamente fica no ativo como despesa antecipada e vira despesa mês a mês. Juros, inclusive os compostos, são apropriados ao longo do tempo, com valor crescente a cada período. A demonstração dos fluxos de caixa trata de caixa e fica fora da competência.",
+  "tabelas": [
+   {
+    "titulo": "Competência na prática",
+    "cab": [
+     "Situação",
+     "Tratamento pela competência"
+    ],
+    "linhas": [
+     [
+      "Salários do mês",
+      "Despesa no mês da prestação do serviço, não na data do pagamento"
+     ],
+     [
+      "Aluguel pago antecipadamente",
+      "Despesa antecipada no ativo; vira despesa mês a mês conforme o uso"
+     ],
+     [
+      "Serviço prestado a prazo",
+      "Receita no ato: D duplicatas a receber, C receita de serviços"
+     ],
+     [
+      "Juros do mês (1% sobre 72.000)",
+      "720: D despesa financeira, C empréstimo"
+     ],
+     [
+      "Provisão mensal de 13.º",
+      "1/12 da folha: 180 mil ÷ 12 = 15 mil"
+     ],
+     [
+      "Venda de produto",
+      "Receita na entrega ao cliente, com transferência de controle"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Pela competência, a despesa com salários é reconhecida no mês da prestação do serviço, não na data do pagamento.",
+   "Aluguel pago antecipadamente é despesa antecipada no ativo e vira despesa mês a mês conforme o uso.",
+   "Serviço a prazo gera receita no ato: debita-se duplicatas a receber e credita-se receita de serviços.",
+   "Juros de 1% sobre 72.000 dão 720, debitados em despesa financeira e creditados em empréstimo.",
+   "A provisão mensal de 13.º é 1/12 da folha: 180 mil ÷ 12 = 15 mil.",
+   "A receita é reconhecida na prestação do serviço, não no faturamento nem no recebimento.",
+   "Receita financeira de juros compostos é reconhecida ao longo do tempo e é crescente a cada período, mesmo com taxa constante.",
+   "A demonstração dos fluxos de caixa trata de caixa e fica fora da competência; a competência mostra os efeitos das transações nos períodos em que são produzidos."
+  ]
+ },
+ "8.2 Produção por ordem, produção contínua, produção conjunta": {
+  "resumo": "O **custeio por ordem** atende à produção sob encomenda, intermitente, com produtos personalizados e venda anterior à fabricação. Os custos são acumulados por encomenda e vão a cada ordem até o término. O **custeio por processo** atende à produção contínua e padronizada: os custos do período são divididos pelas unidades produzidas, o que dá o **custo médio unitário**. Na **produção conjunta**, uma mesma matéria-prima gera vários produtos, e os custos conjuntos podem ser rateados por critérios econômicos, como o valor de mercado, e não só pelo volume físico. **Coprodutos** são os produtos principais, de mesma matéria-prima e responsáveis pelo faturamento; **subprodutos** têm venda assegurada, mas pouca relevância. A produção conjunta pode ocorrer também na produção por ordem.",
+  "tabelas": [
+   {
+    "titulo": "Produção por ordem x produção contínua",
+    "cab": [
+     "Aspecto",
+     "Por ordem",
+     "Contínua"
+    ],
+    "linhas": [
+     [
+      "Natureza",
+      "Intermitente, sob encomenda",
+      "Contínua e padronizada"
+     ],
+     [
+      "Acumulação de custos",
+      "Por encomenda/ordem até o término",
+      "Por período, divididos pelas unidades produzidas"
+     ],
+     [
+      "Custo unitário",
+      "Conhecido por trabalho",
+      "Custo médio unitário"
+     ],
+     [
+      "Exemplos industriais",
+      "Indústrias pesadas, equipamentos especiais, construção civil",
+      "Cimento, petroquímica, açúcar"
+     ],
+     [
+      "Exemplos em serviços",
+      "Auditoria, consultoria, engenharia",
+      "Saneamento, telefonia, energia"
+     ]
+    ]
+   },
+   {
+    "titulo": "Coprodutos x subprodutos",
+    "cab": [
+     "Característica",
+     "Coprodutos",
+     "Subprodutos"
+    ],
+    "linhas": [
+     [
+      "Importância",
+      "Principais",
+      "Pouca relevância"
+     ],
+     [
+      "Origem",
+      "Mesma matéria-prima",
+      "Mesmo processo conjunto"
+     ],
+     [
+      "Faturamento",
+      "Responsáveis pelo faturamento",
+      "Venda assegurada, mas de pouca relevância"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Custeio por ordem atende produção sob encomenda; custeio por processo atende produção contínua e padronizada.",
+   "A produção por ordem é intermitente, acumula custos por encomenda, tem produtos personalizados e venda anterior à fabricação.",
+   "Na produção contínua, os custos do período divididos pelas unidades produzidas dão o custo médio unitário.",
+   "Na produção por ordem, os custos vão a cada ordem até o término.",
+   "Cimento, petroquímica e açúcar são produção contínua; indústrias pesadas, equipamentos especiais e construção civil trabalham por ordem.",
+   "Em serviços, saneamento, telefonia e energia são contínua; auditoria, consultoria e engenharia são por ordem.",
+   "Custos conjuntos podem ser rateados por critérios econômicos, como valor de mercado, e não só por volume físico.",
+   "A produção conjunta pode ocorrer na produção por ordem e não é exclusiva da contínua; coprodutos são os principais, subprodutos têm pouca relevância."
+  ]
+ },
+ "9.1": {
+  "resumo": "O **lançamento contábil** é feito pelo método das partidas dobradas (método de Veneza), o mais usado na escrituração. Todo lançamento tem débito e crédito de igual valor. Esse método facilita detectar erros e fraudes. Partidas dobradas são método de escrituração, não técnica da ciência contábil. Contas de **débito** típicas são ativo e despesas; contas de **crédito** típicas são passivo e receitas. Os lançamentos seguem fórmulas: 1ª, um débito e um crédito; 2ª, um débito e vários créditos; 3ª, vários débitos e um crédito; 4ª, vários débitos e vários créditos (\"Diversos a Diversos\"). A boa técnica exige clareza, exatidão e propriedades descritiva e intitulativa. O histórico padronizado é facultativo, e o requisito é descrever a essência da transação.",
+  "tabelas": [
+   {
+    "titulo": "Fórmulas de lançamento",
+    "cab": [
+     "Fórmula",
+     "Estrutura",
+     "Exemplo"
+    ],
+    "linhas": [
+     [
+      "1ª",
+      "Um débito e um crédito",
+      "Lançamento simples de uma conta contra outra"
+     ],
+     [
+      "2ª",
+      "Um débito e vários créditos",
+      "Mercadorias a Caixa e a Fornecedores"
+     ],
+     [
+      "3ª",
+      "Vários débitos e um crédito",
+      "Caixa e Juros passivos a transcorrer a Empréstimos bancários"
+     ],
+     [
+      "4ª",
+      "Vários débitos e vários créditos",
+      "\"Diversos a Diversos\""
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Contas de débito típicas: ativo e despesas; contas de crédito típicas: passivo e receitas.",
+   "Em partidas dobradas, todo lançamento tem débito e crédito de igual valor.",
+   "A terceira fórmula tem vários débitos e um só crédito, como caixa e juros passivos a transcorrer contra empréstimos bancários.",
+   "Um débito (mercadorias) e dois créditos (caixa e fornecedores) formam a segunda fórmula.",
+   "\"Diversos a Diversos\" é a quarta fórmula: vários débitos e vários créditos.",
+   "Imposto retido é do empregado: debita-se salários a pagar e credita-se IR retido a recolher, e não despesa de imposto de renda.",
+   "O FGTS sobre a folha é despesa de pessoal debitada no resultado, e não baixa de passivo.",
+   "O método de Veneza (partidas dobradas) é o mais usado na escrituração e facilita detectar erros e fraudes; o histórico padronizado é facultativo."
+  ]
+ },
+ "9.2": {
+  "resumo": "As contas contábeis dividem-se em **patrimoniais** (ativo, passivo e patrimônio líquido) e de **resultado** (receitas e despesas). Em regra, o **ativo** (bens e direitos) tem natureza **devedora**, e o passivo (obrigações) e o patrimônio líquido têm natureza **credora**. Essa regra tem exceção nas **contas retificadoras**, que têm saldo contrário ao da conta que ajustam. Exemplos: **depreciação acumulada** (credora, no ativo), **juros passivos a transcorrer** (devedora, no passivo) e **ações em tesouraria** (devedora, no PL). Por isso o ativo e o passivo têm contas devedoras e credoras. Os nomes das contas indicam a natureza qualitativa dos elementos patrimoniais e ajudam a análise do usuário.",
+  "tabelas": [
+   {
+    "titulo": "Natureza das contas patrimoniais e suas retificadoras",
+    "cab": [
+     "Grupo",
+     "Natureza normal",
+     "Exemplo de retificadora",
+     "Natureza da retificadora"
+    ],
+    "linhas": [
+     [
+      "Ativo",
+      "Devedora",
+      "Depreciação acumulada",
+      "Credora"
+     ],
+     [
+      "Passivo",
+      "Credora",
+      "Juros passivos a transcorrer",
+      "Devedora"
+     ],
+     [
+      "Patrimônio líquido",
+      "Credora",
+      "Ações em tesouraria",
+      "Devedora"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Ativo tem natureza devedora; passivo e patrimônio líquido têm natureza credora.",
+   "As contas contábeis dividem-se em patrimoniais (ativo, passivo e PL) e de resultado (receitas e despesas).",
+   "Dizer que ativo é sempre devedor e passivo sempre credor ignora as contas retificadoras.",
+   "Depreciação acumulada é conta credora, retificadora do ativo, e aumenta a crédito.",
+   "Juros passivos a transcorrer são conta devedora, retificadora do passivo.",
+   "Ações em tesouraria e capital a integralizar são contas devedoras do patrimônio líquido.",
+   "Passivo diminui por débito e aumenta por crédito.",
+   "Adiantamentos a fornecedores é ativo de saldo exclusivamente devedor, ao contrário dos ajustes de avaliação patrimonial, que podem ter saldo devedor ou credor."
+  ]
+ },
+ "9.3": {
+  "resumo": "A **demonstração do resultado do exercício** (Art. 187, Lei 6.404) parte da **receita bruta** e subtrai deduções, abatimentos e impostos, chegando à **receita líquida**. Dela se subtrai o custo das mercadorias e serviços vendidos para obter o **lucro bruto**. Em seguida vêm as despesas com vendas, as **despesas financeiras deduzidas das receitas**, as gerais e administrativas e outras despesas operacionais, que levam ao lucro ou prejuízo operacional. Depois vêm as outras receitas e despesas e o resultado antes do IR e da **provisão** para o imposto. Só então aparecem as participações de debêntures, empregados, administradores e partes beneficiárias, e por fim o lucro líquido e seu montante por ação. O resultado computa as receitas ganhas, independentemente de realização em moeda, e os custos, despesas, encargos e perdas, pagos ou incorridos, correspondentes (competência). No encerramento, as receitas ficam à direita (crédito) e as despesas à esquerda (débito). Lucros acumulados é conta patrimonial, não de resultado. A DLPA (Art. 186) discrimina saldo inicial, ajustes de exercícios anteriores, reversões, lucro líquido, transferências para reservas, dividendos, lucros incorporados ao capital e saldo final.",
+  "tabelas": [
+   {
+    "titulo": "Sequência da DRE (Art. 187)",
+    "cab": [
+     "Etapa",
+     "Conteúdo"
+    ],
+    "linhas": [
+     [
+      "Receita bruta",
+      "Vendas e serviços, menos deduções, abatimentos e impostos"
+     ],
+     [
+      "Receita líquida",
+      "Base para o cálculo do lucro bruto"
+     ],
+     [
+      "Lucro bruto",
+      "Receita líquida menos custo das mercadorias e serviços vendidos"
+     ],
+     [
+      "Resultado operacional",
+      "Após despesas com vendas, financeiras (deduzidas das receitas), gerais e administrativas e outras operacionais"
+     ],
+     [
+      "Antes do IR",
+      "Após outras receitas e despesas; considera a provisão para o imposto"
+     ],
+     [
+      "Participações",
+      "Debêntures, empregados, administradores e partes beneficiárias, discriminadas após o resultado antes do IR e da provisão"
+     ],
+     [
+      "Lucro líquido",
+      "Resultado final e seu montante por ação do capital social"
+     ]
+    ]
+   },
+   {
+    "titulo": "Encerramento: lados das contas de resultado",
+    "cab": [
+     "Conta",
+     "Lado no encerramento"
+    ],
+    "linhas": [
+     [
+      "Receitas",
+      "À direita (crédito)"
+     ],
+     [
+      "Despesas",
+      "À esquerda (débito)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A DRE traz a receita bruta, as deduções, os abatimentos e os impostos, e então a receita líquida.",
+   "Lucro bruto é a receita líquida menos o custo das mercadorias e serviços vendidos.",
+   "As despesas financeiras aparecem deduzidas das receitas financeiras, antes do resultado operacional.",
+   "O resultado do exercício computa receitas ganhas independentemente de realização em moeda, e custos e despesas pagos ou incorridos correspondentes (competência).",
+   "As participações de debêntures, empregados, administradores e partes beneficiárias aparecem após o resultado antes do IR e da provisão.",
+   "A DRE termina no lucro ou prejuízo líquido do exercício e seu montante por ação.",
+   "No encerramento, receita fica à direita (crédito) e despesa à esquerda (débito).",
+   "Lucros acumulados é conta patrimonial (PL), não de resultado.",
+   "Ajustes de exercícios anteriores abrangem só mudança de critério contábil e retificação de erro, sem relação com fatos subsequentes."
+  ]
+ },
+ "10.1": {
+  "resumo": "O **fato permutativo** (qualitativo) troca elementos patrimoniais sem alterar o valor do **patrimônio líquido**. Há permuta entre ativos, como caixa por aplicação financeira, e entre passivos. Também há permuta quando ativo e passivo aumentam ou diminuem simultaneamente e no mesmo valor, como no pagamento de título sem encargos. Os fatos modificativos (quantitativos) alteram o PL. Aporte de sócios e capital integralizado em dinheiro aumentam o ativo e o PL, e a compra de ações em tesouraria o reduz. O fato misto envolve elementos permutativos e modificativos, como a venda com baixa do estoque. O aumento de capital com reservas de capital só troca contas dentro do PL e é permutativo.",
+  "tabelas": [
+   {
+    "titulo": "Classificação dos fatos contábeis",
+    "cab": [
+     "Fato",
+     "Classificação",
+     "Efeito no PL"
+    ],
+    "linhas": [
+     [
+      "Investimento financeiro (caixa por aplicação)",
+      "Permutativo",
+      "Não altera"
+     ],
+     [
+      "Pagamento de título no vencimento, sem encargos",
+      "Permutativo",
+      "Não altera"
+     ],
+     [
+      "Aumento de capital com reservas de capital",
+      "Permutativo",
+      "Não altera o valor"
+     ],
+     [
+      "Aporte de sócios / capital integralizado em dinheiro",
+      "Modificativo",
+      "Aumenta"
+     ],
+     [
+      "Compra de ações em tesouraria",
+      "Modificativo diminutivo",
+      "Reduz"
+     ],
+     [
+      "Venda à vista com baixa do estoque",
+      "Modificativo (ou misto)",
+      "Altera"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O fato permutativo modifica só a qualidade do patrimônio e não altera o valor do PL.",
+   "Fatos qualitativos (permutativos) não alteram o PL; quem o modifica são os quantitativos.",
+   "Investimento financeiro troca caixa por aplicação e é permutativo.",
+   "Pagar título no vencimento, sem encargos, reduz ativo e passivo no mesmo valor e é permutativo.",
+   "Aumento simultâneo e de igual valor em ativo e passivo é permutativo.",
+   "Aporte dos sócios e capital integralizado em dinheiro aumentam ativo e PL e são fatos modificativos.",
+   "Compra de ações em tesouraria debita a retificadora do PL e credita bancos, reduzindo o PL: modificativo diminutivo.",
+   "Aumento de capital com reservas de capital troca contas dentro do PL e é permutativo."
+  ]
+ },
+ "10.2 Modificativos": {
+  "resumo": "**Fatos modificativos** alteram o **patrimônio líquido**. Os **aumentativos** elevam o PL, como venda com lucro, perdão de dívida (reduz passivo sem saída de ativo e gera receita) e reconhecimento de receita. Os **diminutivos** reduzem o PL, como amortização de intangíveis, salários a pagar reconhecidos, provisão para perdas esperadas e juros passivos reconhecidos pelo decurso de prazo. Todos esses fatos geram despesa ou receita e mexem no resultado. Já a baixa de título incobrável contra a provisão e as retenções sobre salários (parte do salário a pagar vai para obrigações de terceiros) são **permutativos**, porque só trocam elementos patrimoniais e não alteram o PL. A compra a prazo com encargos embutidos aumenta ativo e passivo sem resultado no ato, e as questões a tratam como fato misto aumentativo. Juros a transcorrer é conta retificadora do passivo, não conta de resultado.",
+  "tabelas": [
+   {
+    "titulo": "Fatos modificativos x permutativos nas questões",
+    "cab": [
+     "Fato",
+     "Efeito no PL",
+     "Classificação"
+    ],
+    "linhas": [
+     [
+      "Venda de mercadorias com lucro",
+      "Aumenta",
+      "Modificativo aumentativo"
+     ],
+     [
+      "Perdão de dívida",
+      "Aumenta (reduz passivo, gera receita)",
+      "Modificativo aumentativo"
+     ],
+     [
+      "Amortização de intangíveis",
+      "Diminui",
+      "Modificativo diminutivo"
+     ],
+     [
+      "Salários a pagar reconhecidos",
+      "Diminui na hora (despesa e obrigação)",
+      "Modificativo diminutivo"
+     ],
+     [
+      "Provisão para perdas esperadas",
+      "Diminui (despesa, reduz ativo)",
+      "Modificativo diminutivo"
+     ],
+     [
+      "Juros passivos reconhecidos pelo decurso de prazo",
+      "Diminui",
+      "Modificativo diminutivo"
+     ],
+     [
+      "Baixa de título incobrável contra a provisão",
+      "Não altera",
+      "Permutativo (primeira fórmula)"
+     ],
+     [
+      "Retenções sobre salários",
+      "Não altera",
+      "Permutativo (troca entre elementos passivos)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Venda com lucro eleva o resultado e aumenta ativo e PL: é fato modificativo, não mera troca.",
+   "Perdão de dívida reduz passivo sem saída de ativo, gera receita e aumenta o PL: é modificativo aumentativo.",
+   "Amortização de intangíveis é despesa que reduz ativo e PL: é modificativo diminutivo.",
+   "Reconhecer salários a pagar gera despesa e obrigação e reduz o PL na hora.",
+   "Constituir provisão para perdas esperadas gera despesa e reduz ativo: é modificativo diminutivo.",
+   "Baixar título incobrável contra a provisão é lançamento de primeira fórmula, só entre contas patrimoniais, sem alterar o PL.",
+   "Retenções sobre salários passam parte do salário a pagar para obrigações de terceiros: é permuta entre elementos passivos.",
+   "Juros a transcorrer é retificadora do passivo, não conta de resultado. Reconhecer juros passivos como despesa pelo decurso de prazo reduz o PL."
+  ]
+ },
+ "10.3 Mistos": {
+  "resumo": "O **fato misto** (ou composto) reúne, ao mesmo tempo, uma parte **permutativa** e uma parte **modificativa**. Ele é escriturado por lançamento de **terceira fórmula**, ou fórmula composta. Exemplos: venda à vista com lucro (entra caixa e sai estoque, e o lucro é a parte modificativa), venda de veículo abaixo do valor contábil (troca bem por caixa e gera perda) e pagamento de fornecedor ou empréstimo com juros de mora (baixa passivo e gera despesa financeira). Do lado do ativo, o recebimento de venda com juros por atraso troca crédito por caixa e gera receita financeira. Atenção: provisionar dividendos só passa valor do PL ao passivo. Esse fato é permutativo, não composto, mesmo que altere qualitativamente os grupos.",
+  "tabelas": [
+   {
+    "titulo": "Partes dos fatos mistos",
+    "cab": [
+     "Fato",
+     "Parte permutativa",
+     "Parte modificativa"
+    ],
+    "linhas": [
+     [
+      "Venda à vista com lucro",
+      "Entra caixa, sai estoque",
+      "Lucro"
+     ],
+     [
+      "Venda de veículo abaixo do valor contábil",
+      "Troca de bem por caixa",
+      "Perda"
+     ],
+     [
+      "Pagamento a fornecedor com juros de atraso",
+      "Baixa do passivo",
+      "Despesa de juros"
+     ],
+     [
+      "Amortização de empréstimo com juros de mora",
+      "Baixa do passivo",
+      "Despesa financeira"
+     ],
+     [
+      "Recebimento de venda com juros por atraso",
+      "Troca de crédito por caixa",
+      "Receita financeira"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Fato misto reúne, ao mesmo tempo, parte permutativa e parte modificativa.",
+   "Fatos mistos usam lançamento de terceira fórmula (fórmula composta), não de primeira ordem.",
+   "Venda à vista com lucro é fato misto: entra caixa, sai estoque e há lucro.",
+   "Pagar fornecedor em dinheiro com juros de atraso combina baixa de passivo e despesa de juros: é fato misto.",
+   "Venda de veículo abaixo do valor contábil gera perda além da troca de bem por caixa: é fato misto.",
+   "Amortizar empréstimo com juros de mora é fato misto, não permutativo puro.",
+   "Receber venda com juros por atraso mistura troca de crédito por caixa e receita financeira: é fato misto.",
+   "Provisionar dividendos só transfere valor do PL ao passivo: é permutativo, não composto."
+  ]
+ },
+ "11.1 Conteúdo": {
+  "resumo": "Conforme o **Art. 178 da Lei 6.404**, as contas do balanço são classificadas pelos elementos do patrimônio que registram. No ativo, a ordem é **decrescente de grau de liquidez**, em **ativo circulante** e **ativo não circulante**. O não circulante é composto por **realizável a longo prazo, investimentos, imobilizado e intangível**. O passivo se divide em **circulante, não circulante e patrimônio líquido**. O PL tem capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria e prejuízos acumulados. Saldos devedores e credores sem direito de compensação são classificados separadamente. O **Art. 179** detalha o conteúdo de cada grupo do ativo. O **Art. 180** manda classificar as obrigações no circulante quando vencerem no exercício seguinte e no não circulante se o prazo for maior, observado o parágrafo único do art. 179. Nas questões, quando o **ciclo operacional** é maior que o exercício social, o prazo do ciclo define a classificação.",
+  "tabelas": [
+   {
+    "titulo": "Grupos do ativo (Art. 179)",
+    "cab": [
+     "Grupo",
+     "Conteúdo"
+    ],
+    "linhas": [
+     [
+      "Ativo circulante",
+      "Disponibilidades, direitos realizáveis no curso do exercício seguinte e aplicações de recursos em despesas do exercício seguinte"
+     ],
+     [
+      "Realizável a longo prazo",
+      "Direitos realizáveis após o término do exercício seguinte, e direitos de vendas, adiantamentos ou empréstimos a coligadas, controladas, diretores, acionistas ou participantes no lucro que não constituírem negócios usuais"
+     ],
+     [
+      "Investimentos",
+      "Participações permanentes em outras sociedades e direitos não classificáveis no circulante que não se destinem à manutenção da atividade"
+     ],
+     [
+      "Imobilizado",
+      "Direitos sobre bens corpóreos destinados à manutenção das atividades, inclusive os decorrentes de operações que transfiram benefícios, riscos e controle desses bens"
+     ],
+     [
+      "Intangível",
+      "Direitos sobre bens incorpóreos destinados à manutenção da companhia, inclusive o fundo de comércio adquirido"
+     ]
+    ]
+   },
+   {
+    "titulo": "Estrutura do balanço (Art. 178)",
+    "cab": [
+     "Lado",
+     "Grupos"
+    ],
+    "linhas": [
+     [
+      "Ativo (ordem decrescente de liquidez)",
+      "Circulante; Não circulante (realizável a longo prazo, investimentos, imobilizado, intangível)"
+     ],
+     [
+      "Passivo",
+      "Circulante; Não circulante; Patrimônio líquido"
+     ],
+     [
+      "Patrimônio líquido",
+      "Capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria, prejuízos acumulados"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "No ativo, as contas seguem ordem decrescente de grau de liquidez.",
+   "O ativo se divide em circulante e não circulante. O não circulante compreende realizável a longo prazo, investimentos, imobilizado e intangível.",
+   "O passivo se divide em circulante, não circulante e patrimônio líquido.",
+   "O PL tem capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria e prejuízos acumulados.",
+   "Saldos devedores e credores sem direito de compensação são classificados separadamente, não em valor líquido único.",
+   "Bens incorpóreos, inclusive o fundo de comércio adquirido, vão para o intangível. O imobilizado cobre bens corpóreos.",
+   "No realizável a longo prazo ficam vendas, adiantamentos ou empréstimos a coligadas, controladas, diretores ou acionistas que não constituírem negócios usuais.",
+   "Obrigações com vencimento no exercício seguinte vão ao passivo circulante, e as de prazo maior ao não circulante. Se o ciclo operacional for maior que o exercício, ele define o prazo."
+  ]
+ },
+ "11.1 Conceito, tratamento contábil, análise das variações": {
+  "resumo": "**Controlar** é conhecer a realidade, compará-la com o que deveria ser, saber rapidamente das **divergências** e de suas origens e agir para corrigi-las. **Custos estimados** são custos médios passados, ajustados por mudanças esperadas em volume, qualidade e tecnologia. O controle por custos estimados fixa o custo estimado, apura o real, compara os dois, localiza as divergências e retifica os desvios. A comparação só é útil se estimado e real usarem o mesmo critério e se a estimativa for dividida em custos diretos e quotas de indiretos por departamento. Como o estimado aceita a média do passado como válida, pode nunca revelar ineficiências. O **custo-padrão** é mais científico, pois une teoria e prática, como a produtividade de cada máquina. Quando a produção efetiva difere da estimada (160.000 contra 200.000), o volume entra na análise de cada elemento, e a variação é classificada como favorável ou desfavorável.",
+  "tabelas": [
+   {
+    "titulo": "Custo estimado x custo-padrão",
+    "cab": [
+     "Aspecto",
+     "Custo estimado",
+     "Custo-padrão"
+    ],
+    "linhas": [
+     [
+      "Base",
+      "Média do passado com ajustes por mudanças esperadas em volume, qualidade e tecnologia",
+      "Base científica, que une teoria e prática, como a produtividade de cada máquina"
+     ],
+     [
+      "Risco",
+      "Pode nunca revelar ineficiências, pois aceita a média passada como válida",
+      "Tem base técnica para apontar ineficiências"
+     ],
+     [
+      "Referência",
+      "O que deverá ser, normalmente obtido (como o padrão corrente)",
+      "O padrão ideal é o que deveria ser; o corrente reflete o que deverá ser"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Controlar é conhecer a realidade, compará-la com o que deveria ser, saber das divergências e agir para corrigi-las.",
+   "Custos estimados são custos médios passados com melhorias por expectativas de mudanças em volume, qualidade e tecnologia.",
+   "O controle por custos estimados fixa o estimado, apura o real, compara, localiza divergências e retifica desvios.",
+   "A comparação exige estimativa dividida em custos diretos e quotas de indiretos por departamento, comparando itens de mesma natureza.",
+   "Estimado e real devem usar o mesmo critério; critérios diferentes não são comparáveis.",
+   "Custos controláveis estão sob a influência de determinada pessoa, e os não controláveis, de outra em nível superior; essa separação é o custeio por responsabilidade.",
+   "O custo estimado pode nunca revelar ineficiências, porque aceita a média do passado como válida.",
+   "O custo-padrão ideal é o que deveria ser; o estimado e o padrão corrente refletem o que deverá ser.",
+   "O custo-padrão é mais científico que o estimado, pois une teoria e prática.",
+   "Se a produção efetiva (160.000) difere da estimada (200.000), o volume entra na análise de cada elemento, e a variação é classificada como favorável ou desfavorável."
+  ]
+ },
+ "11.2": {
+  "resumo": "**Ativo** é um recurso econômico presente controlado pela entidade como resultado de eventos passados, com potencial de gerar benefícios econômicos futuros; não exige que tenha sido adquirido. Recurso econômico é um direito com potencial de gerar benefícios. **Passivo** é uma obrigação presente de transferir recurso econômico, resultante de eventos passados. O **patrimônio líquido** é a participação residual nos ativos após deduzir os passivos, ou seja, ativo menos passivo, e revela o capital próprio. Quando o patrimônio líquido tem saldo devedor, ocorre o **passivo a descoberto**: o passivo supera o ativo. Mensuração é o processo de determinar montantes; evidenciação é divulgar informações.",
+  "tabelas": [
+   {
+    "titulo": "Elementos patrimoniais",
+    "cab": [
+     "Elemento",
+     "Essência"
+    ],
+    "linhas": [
+     [
+      "Ativo",
+      "Recurso econômico presente, controlado pela entidade, resultante de eventos passados, com benefícios econômicos futuros"
+     ],
+     [
+      "Passivo",
+      "Obrigação presente de transferir recurso econômico, resultante de eventos passados"
+     ],
+     [
+      "Patrimônio líquido",
+      "Participação residual nos ativos após deduzir os passivos (ativo menos passivo)"
+     ],
+     [
+      "Passivo a descoberto",
+      "Patrimônio líquido com saldo devedor: o passivo supera o ativo"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Ativo é recurso controlado pela entidade, resultante de eventos passados e com benefícios econômicos futuros; não precisa ser adquirido.",
+   "Recurso econômico é um direito com potencial de gerar benefícios.",
+   "A participação dos sócios no ativo líquido é o patrimônio líquido, e não os passivos.",
+   "Passivo a descoberto ocorre quando o patrimônio líquido tem saldo devedor.",
+   "Patrimônio líquido é ativo menos passivo.",
+   "O capital próprio é revelado pelo patrimônio líquido, e não pelo ativo.",
+   "Mensuração é o processo de determinar montantes; evidenciação é divulgar informações.",
+   "Direitos de receber caixa ou produtos e serviços correspondem a obrigação de outra parte; direitos sobre bens corpóreos, como estoques e imobilizado, não.",
+   "Passivo exige obrigação presente de transferir recurso econômico, resultante de eventos passados.",
+   "Reivindicações que atendem à definição de passivo, como ações emitidas nessa condição, não integram o patrimônio líquido."
+  ]
+ },
+ "11.3": {
+  "resumo": "Segundo o **Art. 178 da Lei 6.404**, as contas do balanço são classificadas segundo os elementos do patrimônio e agrupadas de modo a facilitar a análise da situação financeira. No ativo, a ordem é **decrescente de grau de liquidez**: ativo circulante e ativo não circulante, que se compõe de realizável a longo prazo, investimentos, imobilizado e intangível. O passivo divide-se em circulante, não circulante e **patrimônio líquido**, que abrange capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria e prejuízos acumulados. O **Art. 179** define cada grupo do ativo: o imobilizado reúne bens corpóreos, e o intangível, bens incorpóreos, inclusive o fundo de comércio adquirido. Pelo **Art. 180**, as obrigações, inclusive financiamentos para aquisição de ativo não circulante, vão ao passivo circulante se vencerem no exercício seguinte. Saldos devedores e credores sem direito de compensação são classificados separadamente.",
+  "tabelas": [
+   {
+    "titulo": "Grupos do ativo (Art. 179)",
+    "cab": [
+     "Grupo",
+     "O que abrange"
+    ],
+    "linhas": [
+     [
+      "Ativo circulante",
+      "Disponibilidades, direitos realizáveis no exercício social seguinte e aplicações em despesas do exercício seguinte"
+     ],
+     [
+      "Realizável a longo prazo",
+      "Direitos realizáveis após o término do exercício seguinte, e adiantamentos ou empréstimos a coligadas, controladas, diretores, acionistas ou participantes no lucro que não sejam negócios usuais"
+     ],
+     [
+      "Investimentos",
+      "Participações permanentes em outras sociedades e direitos não classificáveis no circulante que não se destinem à manutenção da atividade"
+     ],
+     [
+      "Imobilizado",
+      "Direitos sobre bens corpóreos destinados à manutenção das atividades, inclusive os de operações que transfiram benefícios, riscos e controle"
+     ],
+     [
+      "Intangível",
+      "Direitos sobre bens incorpóreos destinados à manutenção da companhia, inclusive o fundo de comércio adquirido"
+     ]
+    ]
+   },
+   {
+    "titulo": "Estrutura do balanço (Art. 178)",
+    "cab": [
+     "Lado",
+     "Grupos"
+    ],
+    "linhas": [
+     [
+      "Ativo (ordem decrescente de liquidez)",
+      "Ativo circulante; ativo não circulante (realizável a longo prazo, investimentos, imobilizado, intangível)"
+     ],
+     [
+      "Passivo",
+      "Passivo circulante; passivo não circulante; patrimônio líquido"
+     ],
+     [
+      "Patrimônio líquido",
+      "Capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria e prejuízos acumulados"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "No ativo, as contas são dispostas em ordem decrescente de grau de liquidez, e não crescente.",
+   "O ativo não circulante compõe-se de realizável a longo prazo, investimentos, imobilizado e intangível.",
+   "O passivo divide-se em circulante, não circulante e patrimônio líquido.",
+   "O patrimônio líquido divide-se em capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria e prejuízos acumulados; reservas de lucros e prejuízos acumulados estão dentro dele.",
+   "Saldos devedores e credores sem direito de compensação são classificados separadamente.",
+   "O ativo circulante inclui disponibilidades, direitos realizáveis no exercício seguinte e despesas do exercício seguinte.",
+   "O realizável a longo prazo inclui adiantamentos ou empréstimos a diretores e acionistas que não constituam negócios usuais.",
+   "Investimentos abrangem participações permanentes em outras sociedades e direitos não classificáveis no circulante que não se destinem à atividade da companhia.",
+   "O imobilizado trata de bens corpóreos, e o intangível, de bens incorpóreos, inclusive o fundo de comércio adquirido.",
+   "Obrigações, inclusive financiamentos para aquisição de ativo não circulante, vão ao passivo circulante se vencerem no exercício seguinte; se o ciclo operacional for maior que o exercício, vale o prazo do ciclo."
+  ]
+ },
+ "11.4": {
+  "resumo": "O **art. 179 da Lei 6.404** classifica as contas do ativo em circulante, realizável a longo prazo, investimentos, imobilizado e intangível. **Investimentos** são participações permanentes e direitos que não se destinam à manutenção da atividade. **Imobilizado** são bens corpóreos destinados à manutenção das atividades. **Intangível** são bens incorpóreos, inclusive o fundo de comércio adquirido. O **art. 183** define a avaliação. Aplicações em instrumentos financeiros destinadas à negociação ou disponíveis para venda ficam a **valor justo**. As demais aplicações, direitos e títulos de crédito ficam pelo custo ou valor de emissão, atualizado, ajustado ao valor provável de realização se este for menor. Estoques ficam pelo custo de aquisição ou produção, com provisão se o valor de mercado for inferior. O **art. 180** manda classificar obrigações com vencimento no exercício seguinte no passivo circulante, mesmo quando financiam ativo não circulante. No patrimônio líquido, o **art. 182** trata o capital social (subscrito, menos a parcela não realizada), as reservas de capital, os ajustes de avaliação patrimonial, as reservas de lucros e as ações em tesouraria. O **art. 197** trata da reserva de lucros a realizar.",
+  "tabelas": [
+   {
+    "titulo": "Classificação do ativo (art. 179)",
+    "cab": [
+     "Grupo",
+     "O que compreende"
+    ],
+    "linhas": [
+     [
+      "Ativo circulante",
+      "Disponibilidades, direitos realizáveis no exercício social seguinte e aplicações em despesas do exercício seguinte"
+     ],
+     [
+      "Realizável a longo prazo",
+      "Direitos realizáveis após o término do exercício seguinte, e vendas, adiantamentos ou empréstimos a coligadas, controladas, diretores, acionistas ou participantes no lucro que não sejam negócios usuais"
+     ],
+     [
+      "Investimentos",
+      "Participações permanentes em outras sociedades e direitos não classificáveis no circulante que não se destinem à manutenção da atividade"
+     ],
+     [
+      "Imobilizado",
+      "Bens corpóreos destinados à manutenção das atividades, inclusive os decorrentes de operações que transfiram benefícios, riscos e controle"
+     ],
+     [
+      "Intangível",
+      "Bens incorpóreos destinados à manutenção da companhia, inclusive o fundo de comércio adquirido"
+     ]
+    ]
+   },
+   {
+    "titulo": "Avaliação do ativo (art. 183, I a III)",
+    "cab": [
+     "Item",
+     "Critério"
+    ],
+    "linhas": [
+     [
+      "Instrumentos financeiros para negociação ou disponíveis para venda",
+      "Valor justo"
+     ],
+     [
+      "Demais aplicações, direitos e títulos de crédito",
+      "Custo de aquisição ou valor de emissão, atualizado, ajustado ao valor provável de realização se menor"
+     ],
+     [
+      "Mercadorias, produtos, matérias-primas, produtos em fabricação e almoxarifado",
+      "Custo de aquisição ou produção, com provisão para ajustar ao valor de mercado se este for inferior"
+     ],
+     [
+      "Participações no capital de outras sociedades (ressalvados os arts. 248 a 250)",
+      "Custo de aquisição, menos provisão para perdas prováveis comprovadamente permanentes"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Bens corpóreos destinados à manutenção das atividades compõem o **imobilizado**.",
+   "Mobiliário de uso duradouro é imobilizado, ativado e depreciado.",
+   "Imóvel mantido para renda de aluguel ou para valorização, fora da operação, fica em **investimentos**, no ativo não circulante.",
+   "O **valor justo** depende da destinação (negociação ou venda). Nos demais casos, usa-se o custo ou o valor de realização, se menor.",
+   "Parcelas de financiamento que vencem no exercício seguinte vão ao **passivo circulante**, ainda que o ativo financiado seja não circulante.",
+   "Contas retificadoras, como a perda estimada com créditos duvidosos, integram o patrimônio e reduzem o ativo.",
+   "Juros a transcorrer e o ajuste a valor presente são retificadores do respectivo item patrimonial. Não são dedução da receita bruta.",
+   "**Equivalente de caixa** exige alta liquidez, curto prazo e risco insignificante de mudança de valor. Poupança de resgate imediato é equivalente de caixa, e créditos a receber de clientes não são disponibilidades.",
+   "As **ações em tesouraria** não têm direito a dividendo nem a voto enquanto mantidas em tesouraria (art. 30, § 4º)."
+  ]
+ },
+ "12.1 Balanço patrimonial": {
+  "resumo": "Pela **Lei 6.404 (art. 178)**, o balanço classifica as contas segundo os elementos do patrimônio e as agrupa para facilitar a análise da situação financeira. O ativo segue ordem decrescente de liquidez, em **ativo circulante** e ativo não circulante. O passivo se divide em **passivo circulante**, passivo não circulante e **patrimônio líquido**. O patrimônio líquido compreende capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, **ações em tesouraria** e prejuízos acumulados. As ações em tesouraria são destacadas como dedução do patrimônio líquido. Na **Lei 4.320 (art. 105)**, o balanço patrimonial público demonstra o ativo e o passivo financeiros, o ativo e o passivo permanentes, o saldo patrimonial e as contas de compensação. O **superávit financeiro** é a diferença positiva entre o ativo financeiro e o passivo financeiro (art. 43, § 2º) e serve de fonte para créditos adicionais.",
+  "tabelas": [
+   {
+    "titulo": "Estrutura do balanço: Lei 6.404 x Lei 4.320",
+    "cab": [
+     "Aspecto",
+     "Lei 6.404 (art. 178)",
+     "Lei 4.320 (art. 105)"
+    ],
+    "linhas": [
+     [
+      "Ativo",
+      "Circulante e não circulante (realizável a longo prazo, investimentos, imobilizado e intangível), em ordem decrescente de liquidez",
+      "Ativo financeiro e ativo permanente"
+     ],
+     [
+      "Passivo",
+      "Circulante, não circulante e patrimônio líquido",
+      "Passivo financeiro e passivo permanente"
+     ],
+     [
+      "Diferença entre ativo e passivo",
+      "Patrimônio líquido",
+      "Saldo patrimonial"
+     ],
+     [
+      "Controles extras",
+      "Saldos que a companhia não puder compensar são classificados separadamente",
+      "Contas de compensação"
+     ]
+    ]
+   },
+   {
+    "titulo": "Ativo e passivo financeiros x permanentes (Lei 4.320, art. 105)",
+    "cab": [
+     "Grupo",
+     "Conceito"
+    ],
+    "linhas": [
+     [
+      "Ativo financeiro",
+      "Créditos e valores realizáveis independentemente de autorização orçamentária e valores numerários"
+     ],
+     [
+      "Ativo permanente",
+      "Bens, créditos e valores cuja mobilização ou alienação dependa de autorização legislativa"
+     ],
+     [
+      "Passivo financeiro",
+      "Dívidas fundadas e outras cujo pagamento independa de autorização orçamentária"
+     ],
+     [
+      "Passivo permanente",
+      "Dívidas fundadas e outras que dependam de autorização legislativa para amortização ou resgate"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "No ativo, as contas seguem **ordem decrescente de liquidez**.",
+   "O passivo se divide em circulante, não circulante e patrimônio líquido.",
+   "O patrimônio líquido compreende capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria e prejuízos acumulados.",
+   "Gastos com emissão de ações e **ações em tesouraria** são redutores do patrimônio líquido.",
+   "Passivo é circulante quando a entidade não tem direito incondicional de diferir a liquidação por pelo menos doze meses após a data do balanço.",
+   "Impostos diferidos, ativos ou passivos, são sempre não circulantes.",
+   "O quadro principal do balanço público segrega circulante e não circulante, de forma sintética. Os ativos e passivos financeiros e permanentes ficam em quadro próprio, que integra o balanço.",
+   "O **saldo patrimonial** é a diferença entre ativo e passivo. Por exemplo, ativo líquido de R$ 1.800.000 menos passivo de R$ 600.000 dá R$ 1.200.000.",
+   "O **superávit financeiro** (ativo financeiro menos passivo financeiro) é fonte de créditos adicionais, mas não entra na receita realizada nem no resultado orçamentário."
+  ]
+ },
+ "12.1 Conceito, tratamento contábil e aplicação": {
+  "resumo": "**Controlar** é conhecer a realidade, compará-la com o que deveria ser, saber rapidamente das divergências e agir para corrigi-las quando houver condições. Para isso, não basta saber quanto se gastou. É preciso uma **base de comparação**, como o mês anterior, a média ou os **custos estimados**. No custeio por responsabilidade, os custos **controláveis** estão sob responsabilidade de determinada pessoa, e os **não controláveis** estão sob outra, de nível hierárquico superior. O sistema gera apenas um relatório adicional por departamento, sem mudar a apropriação de custos. No relatório do **chefe do departamento**, só os controláveis são comparados com a base. A principal crítica é a dificuldade de separar uns dos outros, com certo subjetivismo, mas isso não tira a utilidade do instrumento.",
+  "tabelas": [
+   {
+    "titulo": "Custos controláveis x não controláveis",
+    "cab": [
+     "Aspecto",
+     "Controláveis",
+     "Não controláveis"
+    ],
+    "linhas": [
+     [
+      "Responsável",
+      "Determinada pessoa (o chefe do departamento)",
+      "Outra pessoa, de nível hierárquico superior"
+     ],
+     [
+      "No relatório do chefe",
+      "Comparados com a base de comparação",
+      "Não são comparados no relatório dele; ficam nos níveis responsáveis"
+     ],
+     [
+      "Efeito na apropriação de custos",
+      "Nenhum: é só um relatório adicional",
+      "Nenhum: é só um relatório adicional"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "**Controlar** é conhecer a realidade, comparar com o que deveria ser, saber rápido das divergências e agir para corrigi-las.",
+   "Relatórios que só dizem quanto se gastou são insuficientes, pois falta uma **base de comparação**.",
+   "A base de comparação pode ser o mês anterior, a média ou os custos estimados.",
+   "Custos controláveis estão sob responsabilidade de determinada pessoa. Os não controláveis estão sob outra de nível hierárquico superior.",
+   "A separação entre controláveis e não controláveis **não é uma nova forma de custear**: é um relatório adicional, sem mudar a apropriação de custos.",
+   "O sistema de custeio por responsabilidade gera um relatório adicional por departamento, sem outro sistema.",
+   "Atribuir custos a um responsável não resolve o controle por si só, pois ainda é preciso comparar o ocorrido com o esperado.",
+   "A principal crítica é a dificuldade de separar controláveis e não controláveis, com certo subjetivismo, mas o instrumento não deve ser abandonado."
+  ]
+ },
+ "12.2": {
+  "resumo": "A **DRE** fornece informações essenciais sobre a formação do resultado e evidencia o desempenho da entidade. Deve apresentar de forma destacada o resultado atribuível a **controladores** e a **não controladores**. A **receita de juros pelo método dos juros efetivos** aparece separadamente, e não junto com outras receitas financeiras. O **resultado abrangente** é o resultado do período (DRE) somado aos **outros resultados abrangentes (ORA)** da DRA. Ganhos e perdas no desreconhecimento de ativos financeiros ao custo amortizado vão ao resultado do período. A variação do valor justo por risco de crédito do próprio passivo designado ao valor justo vai para ORA. Quem classifica despesas por função divulga informação adicional sobre a natureza, incluindo depreciação, amortização e benefícios a empregados.",
+  "tabelas": [
+   {
+    "titulo": "Onde o item é reconhecido",
+    "cab": [
+     "Item",
+     "Reconhecimento"
+    ],
+    "linhas": [
+     [
+      "Ganhos e perdas no desreconhecimento de ativos financeiros ao custo amortizado",
+      "Resultado do período (DRE)"
+     ],
+     [
+      "Variação do valor justo por risco de crédito do próprio passivo designado ao valor justo",
+      "Outros resultados abrangentes"
+     ],
+     [
+      "Receita de juros pelo método dos juros efetivos",
+      "DRE, em linha separada"
+     ],
+     [
+      "ORA de investidas por equivalência patrimonial",
+      "Linha própria, agrupada"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A DRE fornece informações essenciais sobre a formação do resultado e evidencia o desempenho da entidade.",
+   "A DRE apresenta de forma destacada o resultado atribuível a controladores e a não controladores.",
+   "A receita de juros pelo método dos juros efetivos é apresentada separadamente na DRE.",
+   "Resultado abrangente = resultado do período (DRE) + outros resultados abrangentes (DRA).",
+   "A parcela de ORA de investidas por equivalência patrimonial aparece agrupada em linha própria.",
+   "A variação do valor justo por risco de crédito do próprio passivo designado ao valor justo vai para ORA.",
+   "Ganhos e perdas no desreconhecimento de ativos financeiros ao custo amortizado vão ao resultado do período.",
+   "Quem classifica despesas por função divulga informação adicional sobre a natureza, como depreciação, amortização e benefícios a empregados."
+  ]
+ },
+ "12.3": {
+  "resumo": "A demonstração de lucros ou prejuízos acumulados é uma das demonstrações financeiras que a diretoria faz elaborar ao fim de cada exercício, com base na escrituração mercantil (art. 176). Segundo o art. 186, ela discrimina o **saldo do início do período**, os **ajustes de exercícios anteriores** e a **correção monetária** do saldo inicial. Discrimina também as **reversões de reservas** e o lucro líquido do exercício. Por fim, discrimina as transferências para reservas, os dividendos, a parcela dos lucros incorporada ao capital e o saldo ao fim do período. Só são **ajustes de exercícios anteriores** os decorrentes de mudança de critério contábil ou de retificação de erro imputável a exercício anterior, que não possam ser atribuídos a fatos subsequentes. A demonstração deve indicar o **dividendo por ação** do capital social e pode ser incluída na demonstração das mutações do patrimônio líquido, se esta for elaborada e publicada. As demonstrações registram a destinação dos lucros conforme proposta da administração, no pressuposto de aprovação pela assembleia-geral (art. 176, §3º).",
+  "tabelas": [
+   {
+    "titulo": "Conteúdo da demonstração (art. 186)",
+    "cab": [
+     "Inciso",
+     "O que discrimina"
+    ],
+    "linhas": [
+     [
+      "I",
+      "Saldo do início do período, ajustes de exercícios anteriores e correção monetária do saldo inicial"
+     ],
+     [
+      "II",
+      "Reversões de reservas e lucro líquido do exercício"
+     ],
+     [
+      "III",
+      "Transferências para reservas, dividendos, parcela dos lucros incorporada ao capital e saldo ao fim do período"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A demonstração de lucros ou prejuízos acumulados está entre as demonstrações do art. 176, elaboradas pela diretoria ao fim do exercício.",
+   "Ela discrimina saldo do início do período, ajustes de exercícios anteriores e correção monetária do saldo inicial.",
+   "Reversões de reservas e lucro líquido do exercício são discriminados nela.",
+   "Ela discrimina transferências para reservas, dividendos, parcela dos lucros incorporada ao capital e saldo ao fim do período.",
+   "Ajustes de exercícios anteriores são só os decorrentes de mudança de critério contábil ou de retificação de erro imputável a exercício anterior.",
+   "Para ser ajuste de exercício anterior, o efeito não pode ser atribuído a fatos subsequentes.",
+   "A demonstração deve indicar o dividendo por ação do capital social.",
+   "A demonstração pode ser incluída na demonstração das mutações do patrimônio líquido, se esta for elaborada e publicada."
+  ]
+ },
+ "12.4": {
+  "resumo": "Nos textos fornecidos, o tema aparece em questões de apuração do **resultado patrimonial**. Ele é calculado como **VPA (variações patrimoniais aumentativas) menos VPD (variações patrimoniais diminutivas)**. Impostos lançados, transferências e bem recebido em doação são VPA. Folha de pessoal, despesas e serviços são VPD. Equipamentos adquiridos são ativo e não geram VPD, e caução é passivo. A constituição ou reversão de provisões é item da própria DVP, e as notas explicativas apenas a detalham. Na DMPL, os **ajustes de avaliação patrimonial** são contrapartidas de valor justo ainda não computadas no resultado. Os resultados abrangentes na DMPL são segregados entre **controladores** e **não controladores**.",
+  "tabelas": [
+   {
+    "titulo": "Exemplos de apuração do resultado patrimonial (VPA − VPD)",
+    "cab": [
+     "VPA",
+     "VPD",
+     "Resultado"
+    ],
+    "linhas": [
+     [
+      "200 (impostos lançados)",
+      "120 (pessoal)",
+      "Superávit de 80 mil"
+     ],
+     [
+      "900 (impostos 600 + doação 300)",
+      "400 (pessoal)",
+      "Superávit de 500"
+     ],
+     [
+      "270 (impostos 100 + transferências 70 + doação 100)",
+      "60 (pessoal)",
+      "Superávit de 210 mil"
+     ],
+     [
+      "250 (impostos 120 + doação 130)",
+      "60 (folha)",
+      "Superávit de 190 mil"
+     ],
+     [
+      "220 (impostos 120 + doação 100)",
+      "50 (serviços)",
+      "Superávit de 170 mil"
+     ],
+     [
+      "310 (impostos 130 + doação 180)",
+      "100 (folha)",
+      "Superávit de 210 mil"
+     ],
+     [
+      "1.000 (impostos 600 + doação 400)",
+      "500 (despesas 300 + serviços 200)",
+      "Superávit de 500"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Resultado patrimonial = VPA − VPD.",
+   "Impostos lançados e bem recebido em doação são VPA.",
+   "Folha de pessoal, despesas e serviços são VPD.",
+   "Equipamentos adquiridos são ativo e não geram VPD.",
+   "Caução é passivo e não entra no resultado.",
+   "Constituição ou reversão de provisões é item da própria DVP, e as notas explicativas apenas a detalham.",
+   "Ajustes de avaliação patrimonial são contrapartidas de valor justo ainda não computadas no resultado.",
+   "Os resultados abrangentes na DMPL são segregados entre controladores e não controladores."
+  ]
+ },
+ "12.5": {
+  "resumo": "A **demonstração dos fluxos de caixa (DFC)** evidencia as alterações em **caixa e equivalentes de caixa** no período, segregadas em atividades **operacionais, de investimento e de financiamento**. **Equivalente de caixa** é aplicação de curto prazo (até três meses), de alta liquidez e com risco insignificante de mudança de valor. Bloqueio, restrição judicial e prazo longo descaracterizam o equivalente. A norma geral admite os métodos direto e indireto, mas o MCASP exige o **método direto**, com padronização nacional. No método direto entram só os recebimentos e pagamentos efetivos em caixa. Empenho a pagar e depreciação não são caixa. Movimentações entre itens de caixa e equivalentes não são fluxos de caixa. Fluxos em moeda estrangeira são registrados na moeda funcional pela taxa de câmbio da data do fluxo.",
+  "tabelas": [
+   {
+    "titulo": "Classificação dos fluxos na DFC",
+    "cab": [
+     "Atividade",
+     "Exemplos nas regras"
+    ],
+    "linhas": [
+     [
+      "Operacional",
+      "Impostos recebidos; taxas recebidas; pessoal pago; venda de energia"
+     ],
+     [
+      "Investimento",
+      "Compra de equipamentos, veículos e ativo imobilizado; dividendos de coligada"
+     ],
+     [
+      "Financiamento",
+      "Ingressos de operações de crédito; juros de empréstimo"
+     ]
+    ]
+   },
+   {
+    "titulo": "Método direto no MCASP",
+    "cab": [
+     "Item",
+     "Entra na DFC pelo método direto?"
+    ],
+    "linhas": [
+     [
+      "Taxas recebidas (700 mil) e pessoal pago (450 mil)",
+      "Sim, fluxo operacional líquido de 250 mil"
+     ],
+     [
+      "Compra de veículos",
+      "Não é operacional; é investimento"
+     ],
+     [
+      "Empenho a pagar",
+      "Não, pois não é caixa"
+     ],
+     [
+      "Depreciação",
+      "Não, pois não é caixa"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A DFC evidencia as alterações em caixa e equivalentes de caixa.",
+   "A DFC divide os fluxos em atividades operacionais, de investimento e de financiamento.",
+   "Ingressos de operações de crédito são fluxo de financiamento, não operacional.",
+   "Desembolsos para adquirir ativo imobilizado compõem o fluxo de investimento.",
+   "Equivalente de caixa é aplicação de curto prazo (até três meses), de alta liquidez e com risco insignificante de mudança de valor.",
+   "O MCASP exige o método direto na DFC, embora a norma geral admita também o indireto.",
+   "Empenho a pagar e depreciação não são caixa e não entram na DFC pelo método direto.",
+   "Movimentações entre itens de caixa e equivalentes não são fluxos de caixa.",
+   "Fluxos em moeda estrangeira são registrados na moeda funcional pela taxa de câmbio vigente na data do fluxo."
+  ]
+ },
+ "12.6": {
+  "resumo": "A **demonstração do valor adicionado (DVA)** indica o valor da **riqueza gerada** pela companhia e sua distribuição entre os elementos que contribuíram para gerá-la: **empregados, financiadores, acionistas, governo** e outros. Indica também a parcela da riqueza **não distribuída**, isto é, retida. O art. 176, V, da Lei 6.404 a exige apenas das **companhias abertas**. O art. 188, II, define seu conteúdo mínimo. A **DFC**, tratada no art. 188, I, mostra as alterações no caixa em fluxos das operações, dos financiamentos e dos investimentos. A DFC não se confunde com a DVA. A distribuição da riqueza aos proprietários aparece na DVA e na demonstração das mutações do patrimônio líquido, não na DRE.",
+  "tabelas": [
+   {
+    "titulo": "DFC x DVA (Lei 6.404, arts. 176 e 188)",
+    "cab": [
+     "Aspecto",
+     "DFC",
+     "DVA"
+    ],
+    "linhas": [
+     [
+      "Conteúdo mínimo",
+      "Alterações no caixa e equivalentes, em no mínimo 3 fluxos: operações, financiamentos e investimentos",
+      "Riqueza gerada, sua distribuição e a parcela não distribuída"
+     ],
+     [
+      "Dispositivo",
+      "Art. 176, IV, e art. 188, I",
+      "Art. 176, V, e art. 188, II"
+     ],
+     [
+      "Obrigatoriedade",
+      "Companhia fechada com PL abaixo de R$ 2.000.000,00 fica dispensada",
+      "Exigida só das companhias abertas"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A DVA mostra o valor da riqueza gerada pela companhia.",
+   "A DVA mostra a distribuição da riqueza entre empregados, financiadores, acionistas, governo e outros.",
+   "A DVA também indica a parcela da riqueza não distribuída, isto é, retida.",
+   "A DVA é obrigatória apenas para companhias abertas.",
+   "A distribuição da riqueza aos proprietários aparece na DVA e na demonstração das mutações do PL, não na DRE.",
+   "As alterações no caixa em fluxos operacionais, de financiamento e de investimento são conteúdo da DFC, não da DVA.",
+   "O art. 188 da Lei 6.404 define o conteúdo mínimo da DFC e da DVA.",
+   "A diretoria elabora as demonstrações ao fim do exercício, com base na escrituração mercantil da companhia."
+  ]
+ },
+ "13.1 Conteúdo, forma de apresentação e exigências legais de informações": {
+  "resumo": "A escrituração da companhia segue a legislação comercial, a Lei 6.404 e os princípios de contabilidade geralmente aceitos. Deve manter métodos uniformes no tempo e registrar as mutações pelo **regime de competência** (art. 177). A mudança de método com efeitos relevantes deve ser indicada em nota. As disposições da lei tributária que prescrevam critérios diferentes são observadas só em livros ou registros auxiliares, sem alterar a escrituração mercantil. As demonstrações das **companhias abertas** seguem também as normas da CVM e passam por auditoria independente. As **notas explicativas** complementam as demonstrações com informações adicionais e relevantes (art. 176, §4º). Contas semelhantes e pequenos saldos podem ser agregados, mas é vedada a designação genérica (art. 176, §2º). Itens de natureza distinta ou classes relevantes ficam separados.",
+  "tabelas": [
+   {
+    "titulo": "Estrutura do balanço (art. 178)",
+    "cab": [
+     "Grupo",
+     "Composição"
+    ],
+    "linhas": [
+     [
+      "Ativo",
+      "Ordem decrescente de liquidez: circulante e não circulante (realizável a longo prazo, investimentos, imobilizado e intangível)"
+     ],
+     [
+      "Passivo",
+      "Circulante, não circulante e patrimônio líquido"
+     ],
+     [
+      "Patrimônio líquido",
+      "Capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria e prejuízos acumulados"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A escrituração segue o regime de competência e métodos ou critérios contábeis uniformes no tempo.",
+   "Mudança de método contábil com efeitos relevantes deve ser indicada em nota, ressaltando esses efeitos.",
+   "A lei tributária com critérios diferentes é observada só em livros auxiliares e não exime a companhia de elaborar as demonstrações pela Lei das S.A.",
+   "As demonstrações das companhias abertas observam as normas da CVM e são auditadas por auditores independentes registrados.",
+   "As demonstrações são assinadas por administradores e por contabilistas legalmente habilitados.",
+   "Pequenos saldos podem ser agregados, mas é vedada designação genérica como 'diversas contas'.",
+   "Itens sem materialidade individual podem ser agregados; classes relevantes e itens de natureza distinta ficam separados.",
+   "Notas explicativas trazem informações adicionais e relevantes para compreender as demonstrações, não informações idênticas a elas.",
+   "A Lei 11.638 estendeu às sociedades de grande porte as regras contábeis da lei societária, mesmo sem serem S.A. e não apenas às de capital aberto."
+  ]
+ },
+ "13.1 Conceito, tratamento contábil, aplicação e análises das variações": {
+  "resumo": "O **custo-padrão** é o custo predeterminado, ou esperado, usado como referência de controle gerencial. Ele evidencia as variações entre o **custo real** e o esperado, e por isso sustenta a **gestão por exceção** e a análise de variações. Não substitui o custeio por absorção nem o variável, e sim os complementa. Também não dispensa o custo real, porque as variações só se apuram comparando o padrão com o real. O **padrão viável** é atingível pelo trabalhador médio com esforços razoáveis e já inclui as paradas usuais de homens e máquinas. Com parâmetros realistas, o padrão funciona como desafio e gera efeito psicológico positivo nos colaboradores. O **custo-padrão corrente** é mais eficiente que o custo estimado para apontar ineficiências e desvios de recursos.",
+  "tabelas": [],
+  "checklist": [
+   "O custo-padrão é ferramenta de controle gerencial, pois evidencia as variações entre o custo real e o esperado.",
+   "A metodologia de custeio padrão sustenta a análise de variações e a gestão por exceção, e não o custeio ABC.",
+   "O custo-padrão exige o custo real para apurar variações; não se pode prescindir dele.",
+   "O custo-padrão complementa o custeio por absorção ou variável, e não atua em substituição a eles.",
+   "O custo-padrão corrente é mais eficiente que o custo estimado para apontar ineficiências.",
+   "O padrão viável é atingível pelo trabalhador médio com esforços razoáveis e inclui as paradas usuais de homens e máquinas.",
+   "Com parâmetros realistas, o custo-padrão serve como desafio e gera efeito psicológico nos colaboradores.",
+   "O custo-padrão permite identificar ineficiências e desvios de recursos, sendo medida de eficiência.",
+   "Taxa real = custo real ÷ horas reais. Ex.: R$ 1.210 ÷ 100 h = R$ 12,10 (economia de R$ 90 na taxa)."
+  ]
+ },
+ "14": {
+  "resumo": "O art. 183 da Lei 6.404 (redação das Leis 11.638/2007 e 11.941/2009) define como os elementos do ativo são avaliados no balanço. Instrumentos financeiros destinados à negociação ou disponíveis para venda vão a **valor justo**. As demais aplicações, direitos e títulos de crédito ficam pelo custo ou valor de emissão atualizado, ajustado ao valor provável de realização quando este for inferior. Estoques ficam pelo custo de aquisição ou produção, deduzido de **provisão** para ajustá-lo ao valor de mercado quando este for inferior. Investimentos em participações ficam pelo custo, deduzido de provisão para perdas permanentes comprovadas. Ocorre **perda por impairment** quando o valor contábil excede o valor recuperável, que é o maior entre o valor justo líquido de despesa de venda e o **valor em uso**. Os ajustes de avaliação patrimonial a valor justo vão direto ao patrimônio líquido, e não ao resultado.",
+  "tabelas": [
+   {
+    "titulo": "Critérios de avaliação do ativo (art. 183, Lei 6.404)",
+    "cab": [
+     "Elemento do ativo",
+     "Critério de avaliação"
+    ],
+    "linhas": [
+     [
+      "Instrumentos financeiros para negociação ou disponíveis para venda (inc. I, a)",
+      "Valor justo"
+     ],
+     [
+      "Demais aplicações, direitos e títulos de crédito (inc. I, b)",
+      "Custo de aquisição ou valor de emissão, atualizado conforme lei ou contrato, ajustado ao valor provável de realização se este for inferior"
+     ],
+     [
+      "Mercadorias, produtos, matérias-primas, produtos em fabricação e bens em almoxarifado (inc. II)",
+      "Custo de aquisição ou produção, deduzido de provisão para ajustá-lo ao valor de mercado, se este for inferior"
+     ],
+     [
+      "Investimentos em participação no capital de outras sociedades (inc. III)",
+      "Custo de aquisição, deduzido de provisão para perdas prováveis, quando a perda estiver comprovada como permanente"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Intangível de vida útil indefinida não se amortiza e passa por teste de impairment ao menos anualmente.",
+   "Ativo biológico é mensurado ao valor justo menos despesas estimadas de venda, no reconhecimento inicial e ao fim de cada período.",
+   "Há perda quando o valor contábil excede o valor recuperável.",
+   "Valor recuperável é o maior entre o valor justo líquido de despesas de venda e o valor em uso, e não o menor.",
+   "Valor em uso estima os fluxos de caixa futuros do uso contínuo do ativo e também os da sua baixa final.",
+   "Diferença temporária tributável gera passivo fiscal diferido.",
+   "Ajustes de avaliação patrimonial é conta do patrimônio líquido, e não de resultado. Registra as contrapartidas das variações de valor justo.",
+   "Juros embutidos em transação de longo prazo são apropriados ao longo do prazo, por competência.",
+   "Perdas esperadas em créditos de liquidação duvidosa são estimativas lançadas em conta retificadora do ativo."
+  ]
+ },
+ "14.1": {
+  "resumo": "A **margem de contribuição unitária** é o preço de venda menos os custos e despesas variáveis unitários. Os custos e despesas fixos ficam fora desse cálculo. Ex.: 120 − 75 = R$ 45. Sua versão percentual divide a margem monetária pela receita de vendas, e não pelos custos variáveis. Em decisões como aceitar uma encomenda adicional, vale a margem da encomenda multiplicada pela quantidade: 65 − 25 − 24 − 7 = R$ 9, e 9 × 4.000 = R$ 36.000 de lucro adicional. Havendo **fator limitante**, como horas de máquina, prioriza-se o produto de maior margem de contribuição por unidade do fator, e não o de maior preço ou margem unitária. A **alavancagem operacional** mostra quanto o lucro varia para cada variação nas vendas.",
+  "tabelas": [],
+  "checklist": [
+   "Margem de contribuição unitária = preço de venda − custos e despesas variáveis unitários.",
+   "Exemplo: 120 − 75 = R$ 45, e não R$ 75.",
+   "Os custos e despesas fixos não entram na margem unitária. Ex.: 100 − 20 − 10 − 6 − 10 = R$ 54.",
+   "Margem de contribuição percentual = margem monetária ÷ receita de vendas. Ex.: (2,5 − 1,0 − 0,25) = R$ 1,25 mi ÷ 2,5 mi = 50%.",
+   "Com margem unitária de R$ 26 e fixos de R$ 39 mil, lucro de 15% das vendas exige 1.950 unidades.",
+   "Encomenda adicional com margem de R$ 9 × 4.000 unidades gera R$ 36.000 de lucro adicional e não deve ser recusada.",
+   "Com fator limitante, prioriza-se a maior margem por hora de máquina (Beta, 40 contra 30), e não a maior MC unitária ou o maior preço.",
+   "Com margem de R$ 35 por unidade e 100 mil unidades, o lucro é R$ 0,5 mi e a alavancagem é 7; +1% nas vendas eleva o lucro em 7%.",
+   "Com variáveis de 60%, a margem de segurança depende do preço, que não foi dado."
+  ]
+ },
+ "15.1": {
+  "resumo": "**Estoques** abrangem bens prontos para venda, bens em processo de produção e insumos, todos no mesmo grupo. A regra de mensuração é o **menor valor entre o custo e o valor realizável líquido**, e não o valor de mercado nem o custo de reposição. O **custo de aquisição** inclui o transporte a cargo do adquirente, e não tributos recuperáveis, armazenagem ou juros. Outros custos entram nos estoques somente se incorridos para levar o ativo ao local e à condição atuais. Só o desperdício anormal de materiais, mão de obra ou outros insumos fica fora do custo. Se o valor realizável líquido ficar abaixo do custo, ajusta-se o estoque a esse valor com perda reconhecida. A reversão da redução reduz a despesa com estoques no período em que ocorre. Entre os métodos, o **custo específico** serve a itens individualmente identificáveis, como automóveis em uma revendedora. Em deflação, a média ponderada gera custo menor que o **PEPS**, porque o PEPS baixa as compras antigas, mais caras.",
+  "tabelas": [
+   {
+    "titulo": "Custo de aquisição: o que entra e o que não entra",
+    "cab": [
+     "Item",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Transporte a cargo do adquirente",
+      "Compõe o custo de aquisição"
+     ],
+     [
+      "Tributos recuperáveis",
+      "Não compõem o custo"
+     ],
+     [
+      "Armazenagem",
+      "Não compõe o custo de aquisição"
+     ],
+     [
+      "Juros",
+      "Não compõem o custo de aquisição"
+     ],
+     [
+      "Desperdício anormal de materiais, mão de obra ou outros insumos",
+      "Excluído do custo"
+     ]
+    ]
+   },
+   {
+    "titulo": "Mensuração dos estoques: regra correta e erros comuns",
+    "cab": [
+     "Situação",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Custo menor que o valor realizável líquido",
+      "Mantém-se o custo"
+     ],
+     [
+      "Valor realizável líquido menor que o custo",
+      "Ajusta-se ao valor realizável líquido, com perda reconhecida"
+     ],
+     [
+      "Valor de mercado, custo de reposição ou valor justo",
+      "Não são o critério básico"
+     ],
+     [
+      "Reversão da redução",
+      "Reduz a despesa com estoques no período em que ocorre"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Estoques são avaliados pelo menor valor entre o custo e o valor realizável líquido.",
+   "O valor de mercado e o custo de reposição não são o critério básico de avaliação dos estoques.",
+   "Se o valor realizável líquido for menor que o custo, reconhece-se perda e ajusta-se o estoque.",
+   "A reversão da redução é reconhecida como redução da despesa com estoques no período em que ocorre.",
+   "O custo de aquisição inclui o transporte a cargo do adquirente, mas não os tributos recuperáveis.",
+   "Só o desperdício anormal de materiais, mão de obra ou outros insumos é excluído do custo dos estoques.",
+   "O custo específico é adequado para itens individualmente identificáveis, como automóveis em uma revendedora.",
+   "Em deflação, a média ponderada gera custo menor que o PEPS, pois o PEPS baixa as compras antigas, mais caras."
+  ]
+ },
+ "16": {
+  "resumo": "Na compra de matéria-prima, o estoque entra pelo **valor líquido**. O **ICMS** e o **IPI recuperáveis** vão para contas de ativo a recuperar, e o total é creditado a fornecedores. O ICMS recuperável não compõe o custo do estoque nem o custo das mercadorias vendidas e não vira despesa. Na venda, credita-se o ICMS a recolher e compensa-se o ICMS a recuperar. A venda a prazo gera dois registros: a receita (débito em duplicatas a receber, crédito em receita de vendas) e a baixa do estoque (débito em CMV). Pelo regime de competência, o custo vira despesa no mesmo período da receita. No inventário periódico, o CMV só é apurado no fim do período. No regime cumulativo, PIS e COFINS são despesa (dedução da receita) e não geram crédito. Só o regime não cumulativo permite crédito.",
+  "tabelas": [
+   {
+    "titulo": "Tributos recuperáveis: compra e venda",
+    "cab": [
+     "Momento",
+     "Tratamento do ICMS"
+    ],
+    "linhas": [
+     [
+      "Compra",
+      "Debita-se ICMS a recuperar (ativo); o estoque fica pelo valor líquido do imposto"
+     ],
+     [
+      "Venda",
+      "Credita-se ICMS a recolher; o ICMS a recuperar é compensado"
+     ],
+     [
+      "Frete na compra",
+      "O ICMS recuperável sai do custo (ex.: compras = 8.200 + 440 = R$ 8.640; ICMS a compensar = 1.800 + 60 = 1.860)"
+     ]
+    ]
+   },
+   {
+    "titulo": "PIS e COFINS: regime cumulativo e não cumulativo",
+    "cab": [
+     "Regime",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Cumulativo",
+      "São despesa (dedução da receita) e não geram crédito"
+     ],
+     [
+      "Não cumulativo",
+      "Permite crédito"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O ICMS recuperável é ativo (crédito tributário) e não integra o custo do estoque nem o CMV.",
+   "Na compra, debita-se ICMS a recuperar. Na venda, credita-se ICMS a recolher e compensa-se o ICMS a recuperar.",
+   "Matéria-prima entra no estoque pelo valor líquido. O IPI e o ICMS recuperáveis vão para contas de ativo a recuperar, e o total é creditado a fornecedores.",
+   "Material direto usado = estoque inicial + compras − estoque final de matéria-prima (R$ 348.000 no caso apresentado).",
+   "Compra à vista de material de uso próprio troca um ativo por outro, sem alterar o patrimônio líquido: é fato permutativo.",
+   "Pelo regime de competência, o custo dos produtos vendidos vira despesa no período em que a receita da venda é reconhecida.",
+   "No inventário periódico, o CMV só é apurado no fim do período, sem lançamento imediato.",
+   "No regime cumulativo, PIS e COFINS são despesa e não geram crédito. Só o não cumulativo permite crédito."
+  ]
+ },
+ "17": {
+  "resumo": "A **matéria-prima** é **investimento** quando adquirida para uso futuro. Vira **custo** quando consumida na produção e **despesa** quando o produto é vendido. A compra é **gasto**. A parte aplicada na produção vira custo, e a deterioração no estoque é **perda**. A perda normal de matéria-prima no processo produtivo é custo e aumenta o custo do produto. Despesas são itens não atribuíveis aos estoques que reduzem o patrimônio líquido. A informação de custos é altamente relevante na tomada de decisões. Também fornece dados para padrões e orçamentos que antecipam o desempenho futuro, além de avaliar estoques. O custo relevante é futuro e diferente entre as alternativas de decisão. Pelo princípio da materialidade, itens de valor pequeno dispensam tratamento mais rigoroso. Pela confrontação, reconhecida a receita, deduzem-se dela os esforços para obtê-la.",
+  "tabelas": [
+   {
+    "titulo": "Ciclo da matéria-prima e terminologia",
+    "cab": [
+     "Momento/Termo",
+     "Classificação"
+    ],
+    "linhas": [
+     [
+      "Compra da matéria-prima para uso futuro",
+      "Investimento (estoque); a compra é gasto"
+     ],
+     [
+      "Consumo na produção",
+      "Custo"
+     ],
+     [
+      "Venda do produto",
+      "Despesa"
+     ],
+     [
+      "Perda normal no processo produtivo",
+      "Custo (aumenta o custo do produto)"
+     ],
+     [
+      "Deterioração no estoque",
+      "Perda"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A matéria-prima adquirida para uso futuro é investimento, e não custo.",
+   "A matéria-prima só vira custo ao ser consumida na produção.",
+   "A venda do produto transforma o custo em despesa.",
+   "A perda normal de matéria-prima no processo produtivo é custo e aumenta o custo do produto.",
+   "A deterioração no estoque é perda, e não despesa nem investimento.",
+   "Despesas são itens não atribuíveis aos estoques que reduzem o patrimônio líquido.",
+   "Custo relevante é futuro e diferente entre as alternativas. Custo passado ou igual em todas é irrelevante.",
+   "Pela confrontação, reconhecida a receita, deduzem-se dela os valores dos esforços para obtê-la."
+  ]
+ },
+ "18 Contabilidade De Custos — Conceitos e classificação dos custos": {
+  "resumo": "Os custos podem ser classificados sob diferentes critérios. Quanto à **apropriação ao produto**, são **diretos** (identificáveis em cada unidade, como a madeira das mesas) ou **indiretos** (usados em vários produtos sem possibilidade de identificar a quantidade de cada um, como supervisão, energia, depreciação, materiais de consumo, aluguel e limpeza). Quanto ao **nível de atividade**, são **fixos**, **variáveis** e **mistos/semivariáveis**. O **custo fixo total** é constante dentro da faixa relevante, e o **fixo unitário** cai de forma inversamente proporcional ao volume. O **custo variável** oscila de forma proporcional ao volume. Na equação do custo total, o termo constante é o custo fixo total e o coeficiente de X é o custo variável unitário.",
+  "tabelas": [
+   {
+    "titulo": "Custo fixo x custo variável",
+    "cab": [
+     "Aspecto",
+     "Custo fixo",
+     "Custo variável"
+    ],
+    "linhas": [
+     [
+      "Total",
+      "Constante dentro da faixa relevante",
+      "Oscila proporcionalmente ao volume"
+     ],
+     [
+      "Unitário",
+      "Diminui com o aumento do volume (diluição)",
+      "Constante por unidade"
+     ],
+     [
+      "Na equação do custo",
+      "Termo constante (ex.: R$ 10.000)",
+      "Coeficiente de X (ex.: R$ 5,00)"
+     ]
+    ]
+   },
+   {
+    "titulo": "Critérios de classificação dos custos",
+    "cab": [
+     "Critério",
+     "Classes"
+    ],
+    "linhas": [
+     [
+      "Apropriação ao produto",
+      "Diretos e indiretos"
+     ],
+     [
+      "Nível de atividade (volume)",
+      "Fixos, variáveis e mistos"
+     ],
+     [
+      "Natureza",
+      "Diretos e indiretos, fixos e variáveis, primários e secundários"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Custo que oscila proporcionalmente ao volume das atividades é o custo variável.",
+   "Custo fixo total permanece constante dentro da faixa relevante; quem varia proporcionalmente ao volume é o variável.",
+   "Com mais unidades produzidas, o custo fixo unitário cai; com menos unidades, ele aumenta.",
+   "Diretos e indiretos classificam os custos pela apropriação ao produto, e não pelo nível de atividade.",
+   "Quanto ao nível de atividade, os custos são fixos, variáveis e mistos.",
+   "Material identificável diretamente em cada unidade, como a madeira das mesas, é custo direto.",
+   "Material usado em vários produtos sem identificar a quantidade de cada um é custo indireto e, por variar com a produção, variável.",
+   "A cobrança de mínimo contratual caracteriza custo semivariável, e o fixo independe da quantidade até a capacidade instalada.",
+   "Gastos diretos (matéria-prima direta, mão de obra direta e insumos diretos) são apropriados direto ao produto, sem rateio."
+  ]
+ },
+ "21 Contabilidade De Custos — Taxa de aplicação dos custos indiretos de produção": {
+  "resumo": "A **taxa de aplicação** (predeterminada) de CIP resulta da estimativa de volume, da estimativa dos custos indiretos e do critério de apropriação. Ela permite conhecer o custo antes do fim do período e normaliza a distribuição dos gastos indiretos sobre a produção do exercício, por isso é chamada de **Taxa de Normalização**. O CIP aplicado é a taxa multiplicada pela base de cada departamento (por exemplo, horas de máquina em A e horas de MOD em B). Como real e aplicado raramente coincidem, quase sempre surge a **Variação de CIP**. Quando o aplicado fica abaixo do incorrido, há custos **subaplicados**. A diferença relevante é distribuída a produtos vendidos (CPV) e estocados, levando-os ao custo real.",
+  "tabelas": [
+   {
+    "titulo": "Variação de CIP conforme o volume",
+    "cab": [
+     "Situação",
+     "CIP aplicado x real",
+     "Efeito"
+    ],
+    "linhas": [
+     [
+      "Mês de baixo volume",
+      "Aplicado menor que o real",
+      "Variação devedora (subaplicação)"
+     ],
+     [
+      "Mês de alto volume",
+      "Aplicado maior que o real",
+      "Variação inversa à do baixo volume"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A taxa de aplicação depende da estimativa de volume, da estimativa dos custos indiretos e do critério de apropriação.",
+   "CIP aplicado = taxa × base de cada departamento, usando a base própria de cada um (horas de máquina em A, horas de MOD em B).",
+   "Aplicado abaixo do incorrido significa custos subaplicados.",
+   "Exemplo: taxa = (3.000.000 ÷ 10.000) + 200 = $500 por hora-máquina; o fixo se dilui pelo volume e o variável é unitário.",
+   "A taxa também é chamada de Taxa de Normalização.",
+   "Com taxa de aplicação, a Variação de CIP surge quase sempre, e seu encerramento não é obrigatório mensalmente, costumando ocorrer ao final do exercício.",
+   "Para custos de balanço e resultado, a melhor taxa vem do volume esperado para o período, e não do volume normal.",
+   "A diferença relevante entre CIP aplicado e real é distribuída a produtos vendidos e estocados, levando-os ao custo real."
+  ]
+ },
+ "22 Contabilidade De Custos — Apuração da produção acabada, dos produtos em elaboração e dos produtos vendidos": {
+  "resumo": "Conforme o **Art. 183, II, da Lei 6.404**, os direitos sobre mercadorias e produtos do comércio, **matérias-primas**, produtos em fabricação e bens em almoxarifado são avaliados pelo **custo de aquisição ou produção**, deduzido de provisão para ajustá-lo ao valor de mercado, quando este for inferior. Não se usa sempre o valor justo. O **custo de produção** compreende matérias-primas, outros bens e serviços aplicados e pessoal da produção, inclusive supervisão direta, manutenção e guarda. Integram o custo também locação, manutenção e reparo, depreciação, amortização e exaustão ligadas à produção. O material direto usado é calculado por estoque inicial + compras − estoque final. Bens de consumo eventual podem ir direto ao custo se o valor for irrelevante em relação ao custo total (até 5% do custo dos produtos vendidos no exercício anterior), e não por um percentual de 15%. Encargos de bem arrendado não seguem a regra geral de custo e exigem ajuste do lucro líquido para o lucro real.",
+  "tabelas": [
+   {
+    "titulo": "Avaliação de itens do ativo (Art. 183, I e II)",
+    "cab": [
+     "Item",
+     "Critério"
+    ],
+    "linhas": [
+     [
+      "Mercadorias, matérias-primas, produtos em fabricação e bens em almoxarifado",
+      "Custo de aquisição ou produção, com provisão se o valor de mercado for inferior"
+     ],
+     [
+      "Aplicações em instrumentos financeiros para negociação ou disponíveis para venda",
+      "Valor justo"
+     ],
+     [
+      "Demais aplicações e direitos e títulos de crédito",
+      "Custo de aquisição ou valor de emissão, atualizado conforme a lei ou o contrato, ajustado ao valor provável de realização se este for inferior"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Matérias-primas, produtos em fabricação e almoxarifado são avaliados pelo custo de aquisição ou produção, com provisão se o mercado for inferior.",
+   "Mercadorias e produtos em fabricação não são avaliados sempre pelo valor justo.",
+   "Material direto usado = estoque inicial + compras − estoque final de matéria-prima.",
+   "O custo de produção inclui matérias-primas, outros bens e serviços aplicados e pessoal da produção, inclusive supervisão direta, manutenção e guarda.",
+   "A supervisão direta da produção é custo indireto de produção, e não despesa operacional do período.",
+   "Locação, manutenção e reparo, depreciação, amortização e exaustão ligadas à produção integram o custo.",
+   "Bens de consumo eventual de até 5% do custo total dos produtos vendidos no exercício anterior podem ir direto ao custo, e não 15%.",
+   "Encargos de bem arrendado não seguem a regra geral de custo, e a arrendatária ajusta o lucro líquido para apurar o lucro real."
+  ]
+ },
+ "23 Contabilidade De Custos — Utilização de equivalentes de produção": {
+  "resumo": "O **equivalente de produção** converte os produtos em elaboração (inacabados) em unidades acabadas, ponderando-os pelo **percentual de conclusão**, para obter o custo médio unitário. O custo unitário é o custo total dividido pela **produção equivalente**, e não pelas unidades iniciadas. Na **média ponderada**, o equivalente é igual às unidades concluídas mais o estoque final multiplicado pelo percentual de acabamento, calculado separadamente para **matérias-primas** e para **conversão**. No **PEPS**, as unidades iniciadas em período anterior contam só o esforço restante: 2.000 unidades a 50% valem 1.000 no período. Na **produção contínua**, os custos do mês são divididos pelo equivalente, e os estoques podem ser avaliados por PEPS ou custo médio. Os dois são aceitáveis, mas internamente o PEPS é preferível por não misturar períodos.",
+  "tabelas": [
+   {
+    "titulo": "Média ponderada x PEPS no equivalente de produção",
+    "cab": [
+     "Aspecto",
+     "Média ponderada",
+     "PEPS"
+    ],
+    "linhas": [
+     [
+      "Cálculo do equivalente",
+      "Concluídas + estoque final × percentual de acabamento",
+      "Conta só o esforço restante das unidades iniciadas antes (2.000 a 50% = 1.000 no período)"
+     ],
+     [
+      "Mistura de períodos",
+      "Sim",
+      "Não; por isso é preferível para uso interno"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Custo unitário = custo total ÷ produção equivalente, e não ÷ unidades iniciadas.",
+   "O equivalente de produção converte produtos em elaboração em unidades acabadas para obter o custo médio unitário.",
+   "Na média ponderada, equivalente = concluídas + estoque final × percentual de acabamento.",
+   "Matérias-primas e conversão têm equivalentes calculados separadamente quando o grau de acabamento difere.",
+   "Custo unitário = MP ÷ equivalente de MP + conversão ÷ equivalente de conversão.",
+   "Com MP no início, a matéria-prima exige equivalente de 100%, e os demais elementos têm outro grau de acabamento.",
+   "No PEPS, 2.000 unidades a 50% de esforço restante valem 1.000 no período.",
+   "Para avaliar estoques, PEPS e custo médio são aceitáveis."
+  ]
+ },
+ "25 Contabilidade De Custos — Tipos de custeio": {
+  "resumo": "O **custeio por absorção** apropria ao produto só os **custos de produção**, diretos e indiretos, fixos e variáveis. As despesas, como as administrativas e comerciais, vão direto ao resultado. É o método aceito para fins **societários e fiscais**. O **custeio variável** tem utilidade gerencial e não vale para esses fins. A diferença entre os dois está nos **custos fixos de produção**. Na absorção, parte do custo fixo fica no estoque e só vira despesa na venda, então o lucro aumenta, e não diminui. O **RKW** rateia aos produtos todos os custos e despesas, inclusive as financeiras.",
+  "tabelas": [
+   {
+    "titulo": "Absorção x custeio variável",
+    "cab": [
+     "Aspecto",
+     "Absorção",
+     "Variável"
+    ],
+    "linhas": [
+     [
+      "Custos apropriados ao produto",
+      "Custos de produção, diretos e indiretos, fixos e variáveis",
+      "Só custos variáveis"
+     ],
+     [
+      "Custos fixos de produção",
+      "Rateados ao produto; parte fica no estoque",
+      "Não entram no produto"
+     ],
+     [
+      "Uso",
+      "Fins societários e fiscais",
+      "Utilidade gerencial"
+     ],
+     [
+      "Despesas",
+      "Direto ao resultado",
+      "Direto ao resultado"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Para fins societários e fiscais o método aceito é a absorção, e não o custeio variável.",
+   "A absorção apropria ao produto só custos de produção, e não despesas.",
+   "Na absorção entram custos fixos e variáveis de produção, e não só os variáveis.",
+   "A diferença entre absorção e custeio variável está nos custos fixos de produção.",
+   "Na absorção, parte do custo fixo fica no estoque e só vira despesa na venda, então o lucro aumenta.",
+   "Absorção: 13 variável + 5 fixo unitário (50 mil ÷ 10 mil) = 18 por unidade; 1 mil unidades em estoque dão 18 mil.",
+   "Absorção: 25 + 5 de variáveis mais 150.000 ÷ 5.000 = 30 de custo fixo unitário dá 60 por unidade.",
+   "O RKW rateia aos produtos todos os custos e despesas, inclusive financeiras."
+  ]
+ },
+ "26 Contabilidade De Custos — Formas de controle dos custos": {
+  "resumo": "Na análise **custo-benefício** do sistema de custos, só se acrescenta informação se sua utilidade superar o gasto adicional para obtê-la. O **custo-padrão** é base de comparação com o **custo real** e só tem utilidade se o custo real for bem apurado. Por isso não elimina a apuração do custo real e aumenta o trabalho, pois exige comparação, análise de variações e correção quando cabível. O **custo-padrão corrente** liga-se ao orçamento, e não o ideal, que é rigoroso demais. O **custo-meta** (custo-alvo) é usado na concepção e no projeto dos produtos, para planejar custo e lucro. Na investigação das variações, o gasto com a busca das causas não deve superar o benefício.",
+  "tabelas": [
+   {
+    "titulo": "Custo-padrão x custo-meta",
+    "cab": [
+     "Aspecto",
+     "Custo-padrão",
+     "Custo-meta (alvo)"
+    ],
+    "linhas": [
+     [
+      "Uso",
+      "Base de comparação com o custo real",
+      "Planejar custo e lucro"
+     ],
+     [
+      "Momento",
+      "Processo produtivo e controle",
+      "Concepção e projeto dos produtos"
+     ],
+     [
+      "Exigência",
+      "Custo real bem apurado",
+      "Não se aplica ao processo produtivo"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Só se acrescenta informação ao sistema de custos se sua utilidade superar o gasto adicional.",
+   "O custo-padrão é base de comparação com o custo real.",
+   "O custo-padrão só tem utilidade se o custo real for bem apurado.",
+   "O custo-padrão não elimina a apuração do custo real e não reduz a carga de trabalho.",
+   "O custo-padrão corrente liga-se ao orçamento, e não o ideal, que é rigoroso demais.",
+   "O custo-meta é usado na concepção e no projeto dos produtos, e não no processo produtivo.",
+   "Na investigação das variações, o gasto com a busca das causas não deve ser superior ao benefício.",
+   "Na contabilização simplificada, os custos entram reais na Produção, a baixa é pelo padrão e o saldo remanescente mostra a diferença entre real e padrão."
+  ]
+ },
+ "31": {
+  "resumo": "A análise custo × volume × lucro parte da **margem de contribuição unitária (MC = preço − custo variável unitário)**. O **ponto de equilíbrio (PE)** em quantidade é igual a **custos e despesas fixos ÷ MC unitária**. No PE, a receita cobre os custos e despesas totais, fixos e variáveis, e o lucro é nulo. O PE é diretamente proporcional aos fixos: se eles sobem 10%, o PE sobe 10%. Para ter lucro é preciso passar do PE. Por isso, quando a divisão não é exata, arredonda-se para cima (84.000 ÷ 4,60 = 18.260,9, ou seja, 18.262 bolos). Com vários produtos, o PE usa a **MC ponderada do pacote (mix)**, ou o índice de MC ponderado se o cálculo for em reais. A **margem de segurança** é o quanto as vendas superam o PE. Uma margem de 25% sobre 5.000 unidades deixa o PE em 75% das vendas, ou 3.750 unidades. O incremento do lucro é o grau de alavancagem operacional (GAO) × a variação das vendas. Com GAO de 3 e vendas +10%, o lucro sobe 30%.",
+  "tabelas": [
+   {
+    "titulo": "Aplicações do ponto de equilíbrio (exemplos das regras)",
+    "cab": [
+     "Situação",
+     "Cálculo",
+     "Resultado"
+    ],
+    "linhas": [
+     [
+      "MC = 15 − 10; fixos de R$ 1.000",
+      "1.000 ÷ 5",
+      "PE = 200 unidades"
+     ],
+     [
+      "Fixos de R$ 3.500; MC de R$ 5",
+      "3.500 ÷ 5",
+      "PE = 700 unidades"
+     ],
+     [
+      "Preço 150; variável 60; fixos de R$ 30.000",
+      "30.000 ÷ (150 − 60)",
+      "PE ≈ 333 unidades"
+     ],
+     [
+      "PE de 500 un.; fixos de R$ 3.000; demais variáveis de 40 e 9",
+      "MC = 3.000 ÷ 500 = 6; preço = 6 + 40 + 9",
+      "Preço = R$ 55"
+     ],
+     [
+      "Índice de MC ponderado de 20%; lucro/custos de R$ 2,4 milhões",
+      "2,4 ÷ 0,2",
+      "Faturamento = R$ 12 milhões"
+     ],
+     [
+      "Margem de segurança de 25% sobre 5.000 un.",
+      "75% × 5.000",
+      "PE = 3.750 unidades"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "MC unitária = preço de venda − custo variável unitário.",
+   "PE em quantidade = custos e despesas fixos ÷ MC unitária.",
+   "O PE cobre custos e despesas totais (fixos e variáveis), e não apenas os fixos.",
+   "O PE é diretamente proporcional aos fixos: aumento percentual dos fixos gera o mesmo aumento percentual no PE.",
+   "Só há lucro depois de passar do PE, então o resultado da divisão deve ser arredondado para cima.",
+   "Com mix de produtos, o PE usa a MC ponderada do pacote (por exemplo, 1 A + 2 B), e não a MC de um só produto.",
+   "O PE em reais usa o índice de MC ponderado: faturamento = valor a cobrir ÷ índice (2,4 ÷ 0,2 = R$ 12 milhões).",
+   "Incremento no lucro = GAO × variação das vendas: GAO de 3 com vendas +10% dá lucro +30%."
+  ]
+ },
+ "32": {
+  "resumo": "No **ponto de equilíbrio contábil**, a receita iguala os custos e despesas totais e o resultado é nulo. Acima dele, a MC unitária de cada unidade adicional vira lucro. O PE em quantidade é fixos ÷ MC, e um aumento de 1% nos fixos gera 1% no PE. Variações nos custos variáveis unitários alteram a MC, mas o efeito no PE não é sempre proporcional idêntico, pois depende da MC resultante. O **PE econômico** inclui lucro igual ao custo de oportunidade do capital próprio, e por isso fica acima do contábil quando esse custo é positivo. No **PE financeiro** as disponibilidades não variam. Ele é diferente do resultado contábil nulo. A amortização de empréstimo não é custo, mas é desembolso obrigatório. Somada aos fixos desembolsáveis, ela aumenta o volume de equilíbrio financeiro. Com vários produtos, o PE global depende do **mix**. O equilíbrio único em unidades exige mesma MC em reais, e em reais exige mesma margem percentual, o que é exceção. O resultado por custo/volume/lucro segue o custeio variável, e por isso difere do absorção quando há variação de estoques.",
+  "tabelas": [
+   {
+    "titulo": "Tipos de ponto de equilíbrio",
+    "cab": [
+     "Tipo",
+     "Condição",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "Contábil",
+      "Receita = custos e despesas totais; resultado nulo",
+      "Acima dele, a MC unitária vira lucro"
+     ],
+     [
+      "Econômico",
+      "Lucro = custo de oportunidade do capital próprio",
+      "Fica acima do contábil se esse custo for positivo"
+     ],
+     [
+      "Financeiro",
+      "Disponibilidades não variam",
+      "Soma desembolsos obrigatórios (ex.: amortização de empréstimo) aos fixos desembolsáveis"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "No PE contábil a receita iguala custos e despesas totais e o resultado é nulo.",
+   "PE em quantidade = custos fixos ÷ MC; aumento de 1% nos fixos gera 1% no PE.",
+   "Variação nos variáveis unitários altera a MC, mas o efeito no PE não é sempre proporcional idêntico.",
+   "O PE econômico fica acima do contábil quando o custo de oportunidade do capital próprio é positivo.",
+   "No PE financeiro as disponibilidades não variam, e isso não equivale a resultado contábil nulo.",
+   "A amortização de empréstimo não é custo, mas é desembolso obrigatório e aumenta o volume de equilíbrio financeiro.",
+   "Com vários produtos, o PE global depende do mix de vendas.",
+   "Se os fixos sobem 40% e o lucro mínimo é mantido, a MC total sobe menos de 40%."
+  ]
+ },
+ "33": {
+  "resumo": "O **grau de alavancagem operacional (GAO)** é a variação percentual do lucro dividida pela variação percentual do volume de vendas. Também é igual à **MC total ÷ lucro operacional**. Com MC de 120.000 e lucro de 60.000, o GAO é 2,0. Calculado na situação inicial, o GAO × a variação percentual do volume estima a variação percentual do lucro. Com GAO de 6,5 e vendas +20%, o lucro varia 130%. Valor maior que 1 indica que o lucro varia proporcionalmente mais que o volume. O risco da alavancagem está na queda de vendas, que reduz o lucro de forma desproporcional. A **margem de segurança** é o volume acima do equilíbrio: com vendas de 14 e PE de 10, são 4 unidades, ou 4 ÷ 14 ≈ 28,6%. Quanto maior a margem de segurança, menor o GAO, pois o lucro fica mais distante do PE. Estruturas de custos diferentes com o mesmo PE só têm o mesmo risco operacional no ponto de equilíbrio.",
+  "tabelas": [
+   {
+    "titulo": "Cálculos de GAO e margem de segurança (exemplos das regras)",
+    "cab": [
+     "Dado",
+     "Cálculo",
+     "Resultado"
+    ],
+    "linhas": [
+     [
+      "MC de 120.000; lucro de 60.000",
+      "120.000 ÷ 60.000",
+      "GAO = 2,0"
+     ],
+     [
+      "Lucro +100%; volume +25%",
+      "100% ÷ 25%",
+      "GAO = 4"
+     ],
+     [
+      "Lucro +75%; volume +21,4%",
+      "75% ÷ 21,4%",
+      "GAO ≈ 3,5"
+     ],
+     [
+      "GAO de 6,5; vendas +20%",
+      "6,5 × 20%",
+      "Lucro +130%"
+     ],
+     [
+      "Vendas de 14 un.; PE de 10 un.",
+      "14 − 10; 4 ÷ 14",
+      "4 unidades; ≈ 28,6%"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "GAO = variação percentual do lucro ÷ variação percentual do volume de vendas.",
+   "GAO = MC total ÷ lucro operacional (120.000 ÷ 60.000 = 2,0).",
+   "Variação do lucro = GAO × variação das vendas (6,5 × 20% = 130%).",
+   "O risco da alavancagem está na queda de vendas, que reduz o lucro de forma desproporcional.",
+   "Quanto maior a margem de segurança, menor o GAO, pois o lucro fica mais distante do PE.",
+   "Margem de segurança = volume acima do equilíbrio: 14 − 10 = 4 unidades, ou ≈ 28,6% das vendas.",
+   "GAO maior que 1 indica que o lucro varia proporcionalmente mais que o volume.",
+   "Estruturas de custos diferentes com o mesmo PE só têm o mesmo risco operacional no ponto de equilíbrio."
+  ]
+ },
+ "34 Contabilidade De Custos — Margem de segurança": {
+  "resumo": "**Margem de segurança** é o valor, a quantidade ou o percentual das vendas que ficam acima do **ponto de equilíbrio**. Ela mostra quanto as vendas podem cair sem que a empresa entre em prejuízo. Pode ser expressa em valor, em unidade ou em percentual. Em valor, é a receita menos a receita no ponto de equilíbrio (800.000 − 600.000 = R$ 200.000). Em percentual, é (receita − ponto de equilíbrio) ÷ receita, ou ainda margem de lucro ÷ margem de contribuição. Quanto maior a margem de segurança, menor o grau de alavancagem operacional, e a relação é inversa.",
+  "tabelas": [
+   {
+    "titulo": "Formas de expressar e calcular a margem de segurança",
+    "cab": [
+     "Forma",
+     "Cálculo",
+     "Exemplo dos textos"
+    ],
+    "linhas": [
+     [
+      "Valor",
+      "Receita − receita no ponto de equilíbrio",
+      "800.000 − 600.000 = R$ 200.000"
+     ],
+     [
+      "Percentual (pela receita)",
+      "(Receita − ponto de equilíbrio) ÷ receita",
+      "Resultado de 30%"
+     ],
+     [
+      "Percentual (pelas margens)",
+      "Margem de lucro ÷ margem de contribuição",
+      "30% ÷ 50% = 60%"
+     ],
+     [
+      "Unidade",
+      "Vendas atuais − ponto de equilíbrio em unidades",
+      "Produção de 5.000 e equilíbrio de 1.000 dão excedente de 4.000 unidades"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Margem de segurança é o quanto as vendas excedem o ponto de equilíbrio, em valor, unidade ou percentual.",
+   "Ela indica quanto as vendas podem cair sem gerar prejuízo.",
+   "Em valor, é a receita menos a receita no ponto de equilíbrio: 800.000 − 600.000 = R$ 200.000.",
+   "Em percentual, é (receita − ponto de equilíbrio) ÷ receita.",
+   "Margem de segurança % = margem de lucro ÷ margem de contribuição, e não o inverso.",
+   "Margem de lucro de 30% sobre contribuição de 50% dá segurança de 60%.",
+   "Com margem de segurança de 60% sobre 100.000 unidades, o excedente é de 60.000 unidades e o equilíbrio é de 40.000.",
+   "Com margem de 80% e equilíbrio de 1.000 unidades, a produção foi de 5.000 e o excedente é de 4.000 unidades.",
+   "Quanto maior a margem de segurança, menor o grau de alavancagem operacional (relação inversa)."
+  ]
+ }
+}
