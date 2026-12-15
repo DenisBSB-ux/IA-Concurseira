@@ -605,6 +605,31 @@ def publicar(slug, arq, nome, titulo_botao, materia='D.Tributário'):
     open(ap, 'w', encoding='utf-8').write(a); return kb
 ANTIGOS = ['apostilas/d-tributario/Direito_Tributario_itens_complementares.pdf', 'apostilas/d-tributario/Direito_e_Legislacao_Tributaria_apostila.pdf', 'apostilas/d-tributario-direito-tributario-04-09.pdf']      # botões que esta geração substitui
 if QUAL.endswith('dados') and QUAL[:-5] in ('civ', 'dt', 'lt', 'cp') + tuple(GERAL): gerar_dados(QUAL[:-5]); sys.exit(0)
+# ---- Portões antes de gerar (usuário, 15/12/2026): matéria completa e teoria conferida há no máximo 7 dias ----
+NOMES_VIG = {'civ': ['Direito Civil'], 'dt': ['D.Tributário'], 'lt': ['Legislação Tributária'], 'cp': ['Contabilidade Pública']}
+def gate(cod):
+    pend = []
+    nomes = NOMES_VIG.get(cod) or sorted({GERAL[cod]['mat'], GERAL[cod].get('site', GERAL[cod]['mat'])})
+    r = subprocess.run(['node', os.path.join(RAIZ, '.claude/skills/atualizacao-legal-semanal/vigencia.js')] + nomes, capture_output=True, text=True, cwd=RAIZ)
+    if r.returncode: pend.append('VIGÊNCIA: ' + r.stdout.strip())
+    if cod in GERAL:      # completude: todo item/subitem folha do edital com 10 ou mais questões na lista
+        try:
+            if GERAL[cod].get('tcdf'):
+                src = open(os.path.join(RAIZ, 'js', 'edital.js'), encoding='utf-8').read(); m_ = re.search(r"\n  '%s': \{\s*itens: \[(.*?)\]" % re.escape(GERAL[cod]['tcdf']), src, re.S)
+                folhas = [a or b for a, b in re.findall(r"'((?:[^'\\]|\\.)*)'|\"([^\"]*)\"", m_.group(1))] if m_ else []
+                cont = collections.Counter(norm(q['ass']) for q in Q); falta = [(f, cont.get(norm(f), 0)) for f in folhas if cont.get(norm(f), 0) < 10]
+            else:
+                itens_ = edital(GERAL[cod]['mat']); mp_ = rotula(GERAL[cod]['mat'], itens_); folhas = sorted({v[2] for v in mp_.values()})
+                cont = collections.Counter(mp_[norm(q['ass'])][2] for q in Q if norm(q['ass']) in mp_); falta = [(f, cont.get(f, 0)) for f in folhas if cont.get(f, 0) < 10]
+            if falta: pend.append('MATÉRIA INCOMPLETA (<10 questões): ' + '; '.join('%s (%d)' % (f[:50], n) for f, n in falta[:12]) + (' …(+%d)' % (len(falta) - 12) if len(falta) > 12 else ''))
+        except Exception as e: pend.append('não consegui conferir a completude (%s); confira os itens com menos de 10 antes de gerar' % e)
+    return pend
+if not os.environ.get('APOSTILA_SEM_GATE'):
+    bloq = {c: gate(c) for c in (['dt', 'lt'] if QUAL in ('todas', 'uni') else [QUAL])}
+    if any(bloq.values()):
+        for c, p_ in bloq.items():
+            for x in p_: print('✘ %s: %s' % (c, x))
+        sys.exit('Apostila NÃO gerada: matéria incompleta ou teoria sem conferência recente (regra de 15/12/2026). Resolva as pendências, ou use APOSTILA_SEM_GATE=1 só com autorização do usuário.')
 for cod in (['dt', 'lt'] if QUAL in ('todas', 'uni') else [QUAL]):
     ap, slug, arq = construir(cod)
     if cod in GERAL and GERAL[cod].get('tcdf'): ap['edital'] = 'TCDF 2026'
