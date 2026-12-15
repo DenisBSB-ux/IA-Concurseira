@@ -441,13 +441,6 @@ Object.keys(FX).forEach(id => { const f = FX[id]; f.sel = new Set(); try{ localS
 let FX_ABERTO = null;
 function filtrosAtivos(){ return Object.values(FX).some(f => f.sel.size > 0); }
 function questaoNosFiltros(q){ for(const id in FX){ const f = FX[id]; if(f.sel.size && !f.sel.has(f.get(q))) return false; } return true; }
-function fxOpcoes(id, materias){
-  const f = FX[id], cont = {}, mats = new Set(materias);
-  ALL_QUESTIONS.forEach(q => { if(!mats.has(q.materia) || q.duplicataOculta || (q.t!=='CE' && q.t!=='MC')) return; const g = f.get(q); cont[g] = (cont[g]||0) + 1; });
-  const lista = Object.entries(cont);
-  if(id === 'ano') return lista.sort((a,b) => (a[0]==='Sem ano') - (b[0]==='Sem ano') || b[0].localeCompare(a[0]));
-  return lista.sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0],'pt-BR'));
-}
 function fxGravar(id){ /* sem persistência: o filtro pertence à fila da questão em andamento */ }
 function fxNorm(t){ return String(t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase(); }
 function fxMenuHtml(id, opcoes){
