@@ -282,19 +282,6 @@ function reta7Historia(){
   });
   return out;
 }
-// só o período da revisão: mesmas contagens, a partir de 'ini', e as questões distintas vistas por matéria
-function reta7HistoriaRev(ini){
-  const dias = {}, vistas = {}; const ini0 = reta7Dia0(ini);
-  materiasDisponiveis().forEach(mat => {
-    Object.entries(getBucket(mat).perguntas || {}).forEach(([uid, p]) => (p && p.historico || []).forEach(h => {
-      if(!h || !h.ts || h.ts < ini0) return;
-      const d = reta7Data(h.ts), m = ((dias[d] = dias[d] || {})[mat] = dias[d][mat] || { n:0, ok:0 });
-      m.n++; if(h.c === true) m.ok++;
-      (vistas[mat] = vistas[mat] || new Set()).add(uid);
-    }));
-  });
-  return { dias, vistas };
-}
 const R7_INI_KEY = 'tcdf_reta7_inicio_v2';
 // dia em que a revisão começou: o que você marcou, ou o primeiro dia do plano
 function reta7InicioRevisao(){
@@ -331,14 +318,6 @@ function reta7Fmt(m){ return m >= 60 ? Math.floor(m / 60) + 'h' + (m % 60 ? Stri
 function reta7RotuloDia(d){
   const hoje = reta7Data(Date.now()), df = reta7DiffDias(hoje, d), dp = retaDias() - df, dd = d.split('-');
   return { curta:dd[2] + '/' + dd[1], nome: df === 0 ? 'Hoje' : (df === 1 ? 'Amanhã' : (df < 0 ? R7_DIAS_SEM[reta7DiaSemana(d)] + ' ' + dd[2] + '/' + dd[1] : R7_DIAS_SEM[reta7DiaSemana(d)] + ' ' + dd[2])), dprova: dp > 0 ? 'D-' + dp : 'prova', df };
-}
-function reta7Porque(s){
-  const p = [];
-  p.push(s.acerto !== null ? 'acerto ' + Math.round(s.acerto * 100) + '%' : 'ainda não respondida');
-  if(s.resp) p.push(Math.round(s.cob * 100) + '% já vistas');
-  if(s.erros) p.push(s.erros + (s.erros === 1 ? ' erro em aberto' : ' erros em aberto'));
-  if(s.marcadas) p.push(s.marcadas + ' marcadas');
-  return p.join(' · ');
 }
 function reta7Leitura(b){ return (b.t.includes('1') && reta7SlugResumo(b.mat)) ? Math.min(R7_LEITURA, Math.max(0, b.min - 15)) : 0; }
 function reta7Cartao(b, dia0){
