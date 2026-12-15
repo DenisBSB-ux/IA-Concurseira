@@ -77,7 +77,7 @@
 
 ### 1 Fora do edital — garantias, duração e extinção dos contratos
 
-🟢 **3º nível — cobrança baixa** · 31 questões de prova real · ▲ 28 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CFora%20do%20edital%20%E2%80%94%20garantias%2C%20dura%C3%A7%C3%A3o%20e%20extin%C3%A7%C3%A3o%20dos%20contratos)
+🟢 **3º nível — cobrança baixa** · 31 questões de prova real · ▲ 28 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CFora%20do%20edital%20%E2%80%94%20garantias%2C%20dura%C3%A7%C3%A3o%20e%20extin%C3%A7%C3%A3o%20dos%20contratos)
 
 **Resumo teórico**
 
@@ -458,7 +458,7 @@ Parágrafo único. Nas contratações de serviços e fornecimentos contínuos co
 
 ### 2 IN nº 5/2017 — 2.2 Papel do fiscalizador do contrato
 
-🟢 **3º nível — cobrança baixa** · 16 questões de prova real · ▲ 16 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.2%20Papel%20do%20fiscalizador%20do%20contrato)
+🟢 **3º nível — cobrança baixa** · 16 questões de prova real · ▲ 16 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.2%20Papel%20do%20fiscalizador%20do%20contrato)
 
 **Resumo teórico**
 
@@ -697,7 +697,7 @@ Parágrafo único. Ocorrendo a situação de que trata o caput, observado o § 2
 
 ### 3 Lei 14.133/2021 — 1.1.1 Disposições preliminares (arts. 1º a 10)
 
-🟢 **3º nível — cobrança baixa** · 26 questões de prova real · ▲ 26 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.1%20Disposi%C3%A7%C3%B5es%20preliminares%20%28arts.%201%C2%BA%20a%2010%29)
+🟢 **3º nível — cobrança baixa** · 26 questões de prova real · ▲ 26 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.1%20Disposi%C3%A7%C3%B5es%20preliminares%20%28arts.%201%C2%BA%20a%2010%29)
 
 **Resumo teórico**
 
@@ -1151,7 +1151,7 @@ III - não sejam cônjuge ou companheiro de licitantes ou contratados habituais 
 
 ### 11 Lei Federal nº 9.784/1999
 
-🔴 **1º nível — cobrança alta** · 95 questões de prova real · ▲ 95 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C11%20Lei%20Federal%20n%C2%BA%209.784%2F1999)
+🔴 **1º nível — cobrança alta** · 95 questões de prova real · ▲ 95 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7C11%20Lei%20Federal%20n%C2%BA%209.784%2F1999)
 
 **Resumo teórico**
 
@@ -1644,7 +1644,7 @@ III - esteja litigando judicial ou administrativamente com o interessado ou resp
 
 ### 13 Lei Distrital nº 2.834/2001 e suas alterações
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C13%20Lei%20Distrital%20n%C2%BA%202.834%2F2001%20e%20suas%20altera%C3%A7%C3%B5es)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7C13%20Lei%20Distrital%20n%C2%BA%202.834%2F2001%20e%20suas%20altera%C3%A7%C3%B5es)
 
 **Resumo teórico**
 
@@ -1781,7 +1781,7 @@ Parágrafo único. Os processos administrativos em que figure como parte ou inte
 
 ### 94 Gestão e fiscalização de contratos — 1 Legislação aplicável à contratação de bens e serviços
 
-🟢 **3º nível — cobrança baixa** · 15 questões de prova real · ▲ 14 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%201%20Legisla%C3%A7%C3%A3o%20aplic%C3%A1vel%20%C3%A0%20contrata%C3%A7%C3%A3o%20de%20bens%20e%20servi%C3%A7os)
+🟢 **3º nível — cobrança baixa** · 15 questões de prova real · ▲ 14 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%201%20Legisla%C3%A7%C3%A3o%20aplic%C3%A1vel%20%C3%A0%20contrata%C3%A7%C3%A3o%20de%20bens%20e%20servi%C3%A7os)
 
 **Resumo teórico**
 
@@ -2150,7 +2150,7 @@ IV - após eventos relevantes, durante a gestão do contrato pelos servidores re
 
 ### 95 IN nº 5/2017 — 1.2 Instrução Normativa nº 5/2017 (demais dispositivos)
 
-🟢 **3º nível — cobrança baixa** · 42 questões de prova real · ▲ 41 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%201.2%20Instru%C3%A7%C3%A3o%20Normativa%20n%C2%BA%205%2F2017%20%28demais%20dispositivos%29)
+🟢 **3º nível — cobrança baixa** · 42 questões de prova real · ▲ 41 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%201.2%20Instru%C3%A7%C3%A3o%20Normativa%20n%C2%BA%205%2F2017%20%28demais%20dispositivos%29)
 
 **Resumo teórico**
 
@@ -2587,7 +2587,7 @@ IV - após eventos relevantes, durante a gestão do contrato pelos servidores re
 
 ### 96 IN nº 5/2017 — 2.7.2 Repactuação
 
-🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 9 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.7.2%20Repactua%C3%A7%C3%A3o)
+🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 9 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.7.2%20Repactua%C3%A7%C3%A3o)
 
 **Resumo teórico**
 
@@ -2870,7 +2870,7 @@ II - da data do Acordo, Convenção, ==Dissídio Coletivo== de Trabalho ou equiv
 
 ### 97 Lei 14.133/2021 — 1.1.2 Processo licitatório e fase preparatória (arts. 11 a 27)
 
-🟡 **2º nível — cobrança média** · 36 questões de prova real · ▲ 36 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Processo%20licitat%C3%B3rio%20e%20fase%20preparat%C3%B3ria%20%28arts.%2011%20a%2027%29)
+🟡 **2º nível — cobrança média** · 36 questões de prova real · ▲ 36 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Processo%20licitat%C3%B3rio%20e%20fase%20preparat%C3%B3ria%20%28arts.%2011%20a%2027%29)
 
 **Resumo teórico**
 
@@ -3388,7 +3388,7 @@ Parágrafo único. A alta administração do órgão ou entidade é responsável
 
 ### 98 IN nº 5/2017 — 2.4 Acompanhamento da execução contratual
 
-🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 10 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.4%20Acompanhamento%20da%20execu%C3%A7%C3%A3o%20contratual)
+🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 10 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.4%20Acompanhamento%20da%20execu%C3%A7%C3%A3o%20contratual)
 
 **Resumo teórico**
 
@@ -3670,7 +3670,7 @@ VI - a satisfação do público usuário.
 
 ### 99 Lei 14.133/2021 — 1.1.2 Modalidades e critérios de julgamento (arts. 28 a 39)
 
-🟢 **3º nível — cobrança baixa** · 27 questões de prova real · ▲ 27 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Modalidades%20e%20crit%C3%A9rios%20de%20julgamento%20%28arts.%2028%20a%2039%29)
+🟢 **3º nível — cobrança baixa** · 27 questões de prova real · ▲ 27 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Modalidades%20e%20crit%C3%A9rios%20de%20julgamento%20%28arts.%2028%20a%2039%29)
 
 **Resumo teórico**
 
@@ -4180,7 +4180,7 @@ VI - ==maior retorno econômico==.
 
 ### 100 IN nº 5/2017 — 2.6 Penalidades e sanções administrativas
 
-🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.6%20Penalidades%20e%20san%C3%A7%C3%B5es%20administrativas)
+🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.6%20Penalidades%20e%20san%C3%A7%C3%B5es%20administrativas)
 
 **Resumo teórico**
 
@@ -4238,7 +4238,7 @@ Parágrafo único. Se a ==multa== for de valor superior ao valor da ==garantia p
 
 ### 101 Lei 14.133/2021 — 1.1.2 Edital, propostas, julgamento, habilitação e encerramento (arts. 53 a 71)
 
-🟡 **2º nível — cobrança média** · 54 questões de prova real · ▲ 54 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Edital%2C%20propostas%2C%20julgamento%2C%20habilita%C3%A7%C3%A3o%20e%20encerramento%20%28arts.%2053%20a%2071%29)
+🟡 **2º nível — cobrança média** · 54 questões de prova real · ▲ 54 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Edital%2C%20propostas%2C%20julgamento%2C%20habilita%C3%A7%C3%A3o%20e%20encerramento%20%28arts.%2053%20a%2071%29)
 
 **Resumo teórico**
 
@@ -4855,7 +4855,7 @@ II - atualização de documentos cuja validade tenha expirado após a data de re
 
 ### 102 Lei 14.133/2021 — 1.1.2 Contratação direta (arts. 72 a 75)
 
-🟡 **2º nível — cobrança média** · 34 questões de prova real · ▲ 34 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Contrata%C3%A7%C3%A3o%20direta%20%28arts.%2072%20a%2075%29)
+🟡 **2º nível — cobrança média** · 34 questões de prova real · ▲ 34 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Contrata%C3%A7%C3%A3o%20direta%20%28arts.%2072%20a%2075%29)
 
 **Resumo teórico**
 
@@ -5123,7 +5123,7 @@ Parágrafo único. O ato que autoriza a contratação direta ou o extrato decorr
 
 ### 103 Fora do edital — contratos e demais dispositivos (art. 89 em diante)
 
-🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 4 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CFora%20do%20edital%20%E2%80%94%20contratos%20e%20demais%20dispositivos%20%28art.%2089%20em%20diante%29)
+🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 4 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CFora%20do%20edital%20%E2%80%94%20contratos%20e%20demais%20dispositivos%20%28art.%2089%20em%20diante%29)
 
 **Resumo teórico**
 
@@ -5471,7 +5471,7 @@ II - iguais ou superiores ao menor já ofertado, quando adotados os demais crit�
 
 ### 104 Gestão e fiscalização de contratos — 2.2 Papel do fiscalizador do contrato
 
-🟢 **3º nível — cobrança baixa** · 33 questões de prova real · ▲ 30 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.2%20Papel%20do%20fiscalizador%20do%20contrato)
+🟢 **3º nível — cobrança baixa** · 33 questões de prova real · ▲ 30 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.2%20Papel%20do%20fiscalizador%20do%20contrato)
 
 **Resumo teórico**
 
@@ -5852,7 +5852,7 @@ III - Fiscalização Administrativa: é o acompanhamento dos aspectos administra
 
 ### 105 IN nº 5/2017 — 2.1 Cláusulas e indicadores de nível de serviço
 
-🟢 **3º nível — cobrança baixa** · 11 questões de prova real · ▲ 11 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.1%20Cl%C3%A1usulas%20e%20indicadores%20de%20n%C3%ADvel%20de%20servi%C3%A7o)
+🟢 **3º nível — cobrança baixa** · 11 questões de prova real · ▲ 11 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.1%20Cl%C3%A1usulas%20e%20indicadores%20de%20n%C3%ADvel%20de%20servi%C3%A7o)
 
 **Resumo teórico**
 
@@ -5971,7 +5971,7 @@ Parágrafo único. Considerando-se que as instituições sem fins lucrativos goz
 
 ### 106 Gestão e fiscalização de contratos — 2.1 Cláusulas e indicadores de nível de serviço
 
-🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 10 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.1%20Cl%C3%A1usulas%20e%20indicadores%20de%20n%C3%ADvel%20de%20servi%C3%A7o)
+🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 10 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.1%20Cl%C3%A1usulas%20e%20indicadores%20de%20n%C3%ADvel%20de%20servi%C3%A7o)
 
 **Resumo teórico**
 
@@ -6080,7 +6080,7 @@ XIII - o prazo de garantia mínima do objeto, observados os prazos mínimos esta
 
 ### 107 IN nº 5/2017 — 2.7 Equação econômico-financeira
 
-🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 1 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.7%20Equa%C3%A7%C3%A3o%20econ%C3%B4mico-financeira)
+🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 1 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.7%20Equa%C3%A7%C3%A3o%20econ%C3%B4mico-financeira)
 
 **Resumo teórico**
 
@@ -6177,7 +6177,7 @@ II - ao acordo, à convenção coletiva ou ao dissídio coletivo ao qual a propo
 
 ### 108 Gestão e fiscalização de contratos — 2.7.1 Reajuste
 
-🟢 **3º nível — cobrança baixa** · 8 questões de prova real · ▲ 8 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.7.1%20Reajuste)
+🟢 **3º nível — cobrança baixa** · 8 questões de prova real · ▲ 8 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.7.1%20Reajuste)
 
 **Resumo teórico**
 
@@ -6356,7 +6356,7 @@ XIII - o prazo de garantia mínima do objeto, observados os prazos mínimos esta
 
 ### 109 IN nº 5/2017 — 2.3 Papel do preposto da contratada
 
-🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.3%20Papel%20do%20preposto%20da%20contratada)
+🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.3%20Papel%20do%20preposto%20da%20contratada)
 
 **Resumo teórico**
 
@@ -6434,7 +6434,7 @@ O preposto é o representante da contratada na execução do contrato. Deve ser 
 
 ### 110 Gestão e fiscalização de contratos — 2.3 Papel do preposto da contratada
 
-🟢 **3º nível — cobrança baixa** · 6 questões de prova real · ▲ 6 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.3%20Papel%20do%20preposto%20da%20contratada)
+🟢 **3º nível — cobrança baixa** · 6 questões de prova real · ▲ 6 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.3%20Papel%20do%20preposto%20da%20contratada)
 
 **Resumo teórico**
 
@@ -6486,7 +6486,7 @@ O preposto é o representante do contratado na execução do contrato. Conforme 
 
 ### 111 Gestão e fiscalização de contratos — 2.4 Acompanhamento da execução contratual
 
-🟢 **3º nível — cobrança baixa** · 19 questões de prova real · ▲ 19 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.4%20Acompanhamento%20da%20execu%C3%A7%C3%A3o%20contratual)
+🟢 **3º nível — cobrança baixa** · 19 questões de prova real · ▲ 19 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.4%20Acompanhamento%20da%20execu%C3%A7%C3%A3o%20contratual)
 
 **Resumo teórico**
 
@@ -6795,7 +6795,7 @@ IV - em caso de inadimplemento, efetuar diretamente o pagamento das verbas traba
 
 ### 112 Lei 14.133/2021 — 1.1.2 Procedimentos auxiliares (arts. 78 a 88)
 
-🟡 **2º nível — cobrança média** · 34 questões de prova real · ▲ 34 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Procedimentos%20auxiliares%20%28arts.%2078%20a%2088%29)
+🟡 **2º nível — cobrança média** · 34 questões de prova real · ▲ 34 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Procedimentos%20auxiliares%20%28arts.%2078%20a%2088%29)
 
 **Resumo teórico**
 
@@ -7276,7 +7276,7 @@ X - compra: aquisição remunerada de ==bens== para fornecimento de uma só vez 
 
 ### 113 IN nº 5/2017 — 2.5 Registro e notificação de irregularidades
 
-🟢 **3º nível — cobrança baixa** · 4 questões de prova real · ▲ 4 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.5%20Registro%20e%20notifica%C3%A7%C3%A3o%20de%20irregularidades)
+🟢 **3º nível — cobrança baixa** · 4 questões de prova real · ▲ 4 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CIN%20n%C2%BA%205%2F2017%20%E2%80%94%202.5%20Registro%20e%20notifica%C3%A7%C3%A3o%20de%20irregularidades)
 
 **Resumo teórico**
 
@@ -7351,7 +7351,7 @@ As ocorrências da execução contratual devem ser registradas durante toda a vi
 
 ### 114 Gestão e fiscalização de contratos — 2.5 Registro e notificação de irregularidades
 
-🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 9 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.5%20Registro%20e%20notifica%C3%A7%C3%A3o%20de%20irregularidades)
+🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 9 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.5%20Registro%20e%20notifica%C3%A7%C3%A3o%20de%20irregularidades)
 
 **Resumo teórico**
 
@@ -7573,7 +7573,7 @@ b) emitir termo circunstanciado para efeito de recebimento definitivo dos servi�
 
 ### 115 Gestão e fiscalização de contratos — 2.6 Penalidades e sanções administrativas
 
-🟢 **3º nível — cobrança baixa** · 30 questões de prova real · ▲ 27 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.6%20Penalidades%20e%20san%C3%A7%C3%B5es%20administrativas)
+🟢 **3º nível — cobrança baixa** · 30 questões de prova real · ▲ 27 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.6%20Penalidades%20e%20san%C3%A7%C3%B5es%20administrativas)
 
 **Resumo teórico**
 
@@ -7955,7 +7955,7 @@ Parágrafo único. (VETADO).
 
 ### 116 Gestão e fiscalização de contratos — 2.7 Equação econômico-financeira
 
-🟢 **3º nível — cobrança baixa** · 20 questões de prova real · ▲ 20 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.7%20Equa%C3%A7%C3%A3o%20econ%C3%B4mico-financeira)
+🟢 **3º nível — cobrança baixa** · 20 questões de prova real · ▲ 20 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.7%20Equa%C3%A7%C3%A3o%20econ%C3%B4mico-financeira)
 
 **Resumo teórico**
 
@@ -8211,7 +8211,7 @@ Parágrafo único. O pedido de restabelecimento do ==equilíbrio econômico-fina
 
 ### 117 Lei 14.133/2021 — 1.1.2 Disposições setoriais (arts. 40 a 52)
 
-🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 9 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Disposi%C3%A7%C3%B5es%20setoriais%20%28arts.%2040%20a%2052%29)
+🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 9 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Disposi%C3%A7%C3%B5es%20setoriais%20%28arts.%2040%20a%2052%29)
 
 **Resumo teórico**
 
@@ -8452,7 +8452,7 @@ Parágrafo único. Na hipótese prevista no caput deste artigo, a Administraçã
 
 ### 118 Gestão e fiscalização de contratos — 2.7.2 Repactuação
 
-🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 13 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.7.2%20Repactua%C3%A7%C3%A3o)
+🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 13 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.7.2%20Repactua%C3%A7%C3%A3o)
 
 **Resumo teórico**
 
@@ -8633,7 +8633,7 @@ V - a disponibilidade orçamentária do órgão ou entidade contratante.
 
 ### 119 Lei 14.133/2021 — 1.1.2 Alienações (arts. 76 e 77)
 
-🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Aliena%C3%A7%C3%B5es%20%28arts.%2076%20e%2077%29)
+🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CLei%2014.133%2F2021%20%E2%80%94%201.1.2%20Aliena%C3%A7%C3%B5es%20%28arts.%2076%20e%2077%29)
 
 **Resumo teórico**
 
@@ -8738,7 +8738,7 @@ g) alienação gratuita ou onerosa, aforamento, concessão de direito real de us
 
 ### 120 Gestão e fiscalização de contratos — 1 Legislação aplicável à contratação
 
-🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%201%20Legisla%C3%A7%C3%A3o%20aplic%C3%A1vel%20%C3%A0%20contrata%C3%A7%C3%A3o)
+🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%201%20Legisla%C3%A7%C3%A3o%20aplic%C3%A1vel%20%C3%A0%20contrata%C3%A7%C3%A3o)
 
 **Resumo teórico**
 
@@ -8848,7 +8848,7 @@ Parágrafo único. As impugnações, os pedidos de esclarecimento e os recursos 
 
 ### 121 Gestão e fiscalização de contratos — 2.5 Registro e notificação de ocorrências
 
-🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.5%20Registro%20e%20notifica%C3%A7%C3%A3o%20de%20ocorr%C3%AAncias)
+🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.5%20Registro%20e%20notifica%C3%A7%C3%A3o%20de%20ocorr%C3%AAncias)
 
 **Resumo teórico**
 
@@ -8957,7 +8957,7 @@ IX - não cumprimento das obrigações relativas à reserva de cargos prevista e
 
 ### 122 Gestão e fiscalização de contratos — 2.3 Preposto
 
-🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.3%20Preposto)
+🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Licita%C3%A7%C3%B5es%20e%20contratos%20administrativos%7C%7CGest%C3%A3o%20e%20fiscaliza%C3%A7%C3%A3o%20de%20contratos%20%E2%80%94%202.3%20Preposto)
 
 **Resumo teórico**
 

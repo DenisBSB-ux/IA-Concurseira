@@ -11,7 +11,7 @@
 
 ### 1 Domínio de tópicos atuais e relevantes acerca da realidade étnica, social, histórica, geográfica, cultural, política e econômica do Distrito Federal e
 
-🔴 **1º nível — cobrança alta** · 199 questões de prova real · ▲ 49 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1%20Dom%C3%ADnio%20de%20t%C3%B3picos%20atuais%20e%20relevantes%20acerca%20da%20realidade%20%C3%A9tnica%2C%20social%2C%20hist%C3%B3rica%2C%20geogr%C3%A1fica%2C%20cultural%2C%20pol%C3%ADtica%20e%20econ%C3%B4mica%20do%20Distrito%20Federal%20e)
+🔴 **1º nível — cobrança alta** · 199 questões de prova real · ▲ 49 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Conhec.%20DF%7C%7C1%20Dom%C3%ADnio%20de%20t%C3%B3picos%20atuais%20e%20relevantes%20acerca%20da%20realidade%20%C3%A9tnica%2C%20social%2C%20hist%C3%B3rica%2C%20geogr%C3%A1fica%2C%20cultural%2C%20pol%C3%ADtica%20e%20econ%C3%B4mica%20do%20Distrito%20Federal%20e)
 
 **Resumo teórico**
 

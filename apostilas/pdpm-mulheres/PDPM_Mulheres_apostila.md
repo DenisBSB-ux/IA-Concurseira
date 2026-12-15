@@ -20,7 +20,7 @@
 
 ### 2 PDP Mulheres (2020–2023)
 
-🔴 **1º nível — cobrança alta** · 61 questões de prova real · ▲ 13 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2%20PDP%20Mulheres%20%282020%E2%80%932023%29)
+🔴 **1º nível — cobrança alta** · 61 questões de prova real · ▲ 13 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=PDPM%20Mulheres%7C%7C2%20PDP%20Mulheres%20%282020%E2%80%932023%29)
 
 **Resumo teórico**
 
@@ -241,7 +241,7 @@ x) Secretaria Extraordinária da Família.
 
 ### 3 Maria da Penha — disposições preliminares (arts. 1º a 4º)
 
-🟢 **3º nível — cobrança baixa** · 3 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20disposi%C3%A7%C3%B5es%20preliminares%20%28arts.%201%C2%BA%20a%204%C2%BA%29)
+🟢 **3º nível — cobrança baixa** · 3 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=PDPM%20Mulheres%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20disposi%C3%A7%C3%B5es%20preliminares%20%28arts.%201%C2%BA%20a%204%C2%BA%29)
 
 **Resumo teórico**
 
@@ -342,7 +342,7 @@ O art. 2º garante a toda mulher, independentemente de classe, raça, etnia, ori
 
 ### 3 Maria da Penha — violência doméstica e familiar (arts. 5º a 7º)
 
-🔴 **1º nível — cobrança alta** · 42 questões de prova real · ▲ 15 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20viol%C3%AAncia%20dom%C3%A9stica%20e%20familiar%20%28arts.%205%C2%BA%20a%207%C2%BA%29)
+🔴 **1º nível — cobrança alta** · 42 questões de prova real · ▲ 15 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=PDPM%20Mulheres%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20viol%C3%AAncia%20dom%C3%A9stica%20e%20familiar%20%28arts.%205%C2%BA%20a%207%C2%BA%29)
 
 **Resumo teórico**
 
@@ -601,7 +601,7 @@ Parágrafo único. As relações pessoais enunciadas neste artigo independem de 
 
 ### 3 Maria da Penha — disposições transitórias e finais (arts. 33 a 46)
 
-🟢 **3º nível — cobrança baixa** · 10 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20disposi%C3%A7%C3%B5es%20transit%C3%B3rias%20e%20finais%20%28arts.%2033%20a%2046%29)
+🟢 **3º nível — cobrança baixa** · 10 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=PDPM%20Mulheres%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20disposi%C3%A7%C3%B5es%20transit%C3%B3rias%20e%20finais%20%28arts.%2033%20a%2046%29)
 
 **Resumo teórico**
 
@@ -817,7 +817,7 @@ Parágrafo único. As Secretarias de Segurança Pública dos Estados e do Distri
 
 ### 3 Maria da Penha — procedimentos: disposições gerais (arts. 13 a 17)
 
-🟢 **3º nível — cobrança baixa** · 14 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20procedimentos%3A%20disposi%C3%A7%C3%B5es%20gerais%20%28arts.%2013%20a%2017%29)
+🟢 **3º nível — cobrança baixa** · 14 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=PDPM%20Mulheres%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20procedimentos%3A%20disposi%C3%A7%C3%B5es%20gerais%20%28arts.%2013%20a%2017%29)
 
 **Resumo teórico**
 
@@ -987,7 +987,7 @@ Parágrafo único. Os atos processuais poderão realizar-se em horário noturno,
 
 ### 3 Maria da Penha — medidas protetivas de urgência (arts. 18 a 24-A)
 
-🟡 **2º nível — cobrança média** · 28 questões de prova real · ▲ 11 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20medidas%20protetivas%20de%20urg%C3%AAncia%20%28arts.%2018%20a%2024-A%29)
+🟡 **2º nível — cobrança média** · 28 questões de prova real · ▲ 11 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=PDPM%20Mulheres%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20medidas%20protetivas%20de%20urg%C3%AAncia%20%28arts.%2018%20a%2024-A%29)
 
 **Resumo teórico**
 
@@ -1413,7 +1413,7 @@ Parágrafo único. A ofendida não poderá entregar intimação ou notificação
 
 ### 3 Maria da Penha — assistência à mulher (arts. 8 a 12-C)
 
-🔴 **1º nível — cobrança alta** · 37 questões de prova real · ▲ 12 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20assist%C3%AAncia%20%C3%A0%20mulher%20%28arts.%208%C2%BA%20a%2012-C%29)
+🔴 **1º nível — cobrança alta** · 37 questões de prova real · ▲ 12 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=PDPM%20Mulheres%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20assist%C3%AAncia%20%C3%A0%20mulher%20%28arts.%208%C2%BA%20a%2012-C%29)
 
 **Resumo teórico**
 
@@ -1807,7 +1807,7 @@ V - a promoção e a realização de campanhas educativas de prevenção da viol
 
 ### 3 Maria da Penha — Ministério Público e assistência jurídica (arts. 25 a 28)
 
-🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 1 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20Minist%C3%A9rio%20P%C3%BAblico%20e%20assist%C3%AAncia%20jur%C3%ADdica%20%28arts.%2025%20a%2028%29)
+🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 1 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=PDPM%20Mulheres%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20Minist%C3%A9rio%20P%C3%BAblico%20e%20assist%C3%AAncia%20jur%C3%ADdica%20%28arts.%2025%20a%2028%29)
 
 **Resumo teórico**
 
@@ -1917,7 +1917,7 @@ III - cadastrar os casos de ==violência doméstica== e familiar contra a mulher
 
 ### 3 Maria da Penha — equipe multidisciplinar (arts. 29 a 32)
 
-🟢 **3º nível — cobrança baixa** · 2 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20equipe%20multidisciplinar%20%28arts.%2029%20a%2032%29)
+🟢 **3º nível — cobrança baixa** · 2 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=PDPM%20Mulheres%7C%7C3%20Maria%20da%20Penha%20%E2%80%94%20equipe%20multidisciplinar%20%28arts.%2029%20a%2032%29)
 
 **Resumo teórico**
 

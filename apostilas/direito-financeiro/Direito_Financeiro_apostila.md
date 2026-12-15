@@ -42,7 +42,7 @@
 
 ### 1.1 Conceito e objeto
 
-🟢 **3º nível — cobrança baixa** · 37 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.1%20Conceito%20e%20objeto)
+🟢 **3º nível — cobrança baixa** · 37 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C1.1%20Conceito%20e%20objeto)
 
 **Resumo teórico**
 
@@ -745,7 +745,7 @@ III - o cumprimento do programa de trabalho expresso em têrmos monetários e em
 
 ### 1.2 Direito financeiro na Constituição Federal de 1988
 
-🟢 **3º nível — cobrança baixa** · 57 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.2%20Direito%20financeiro%20na%20Constitui%C3%A7%C3%A3o%20Federal%20de%201988)
+🟢 **3º nível — cobrança baixa** · 57 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C1.2%20Direito%20financeiro%20na%20Constitui%C3%A7%C3%A3o%20Federal%20de%201988)
 
 **Resumo teórico**
 
@@ -1494,7 +1494,7 @@ b) com os dispositivos do texto do projeto de lei.
 
 ### 1.2.1 Normas gerais e orçamento
 
-🟢 **3º nível — cobrança baixa** · 56 questões de prova real · ▲ 1 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.2.1%20Normas%20gerais%20e%20or%C3%A7amento)
+🟢 **3º nível — cobrança baixa** · 56 questões de prova real · ▲ 1 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C1.2.1%20Normas%20gerais%20e%20or%C3%A7amento)
 
 **Resumo teórico**
 
@@ -2084,7 +2084,7 @@ IX - promover a proteção do patrimônio histórico-cultural local, observada a
 
 ### 2.1 Conceito e classificação de despesa pública
 
-🟢 **3º nível — cobrança baixa** · 17 questões de prova real · ▲ 13 de 2024–26 · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.1%20Conceito%20e%20classifica%C3%A7%C3%A3o%20de%20despesa%20p%C3%BAblica)
+🟢 **3º nível — cobrança baixa** · 17 questões de prova real · ▲ 13 de 2024–26 · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C2.1%20Conceito%20e%20classifica%C3%A7%C3%A3o%20de%20despesa%20p%C3%BAblica)
 
 **Resumo teórico**
 
@@ -2384,7 +2384,7 @@ III - Quadro demonstrativo do programa anual de trabalho do Govêrno, em têrmos
 
 ### 2.2 Disciplina constitucional dos precatórios
 
-🔴 **1º nível — cobrança alta** · 213 questões de prova real · ▲ 54 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.2%20Disciplina%20constitucional%20dos%20precat%C3%B3rios)
+🔴 **1º nível — cobrança alta** · 213 questões de prova real · ▲ 54 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C2.2%20Disciplina%20constitucional%20dos%20precat%C3%B3rios)
 
 **Resumo teórico**
 
@@ -2963,7 +2963,7 @@ VII - a concessão ou utilização de créditos ilimitados;
 
 ### 3.1 Conceito, ingresso e receitas
 
-🟢 **3º nível — cobrança baixa** · 12 questões de prova real · ▲ 6 de 2024–26 · 1 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.1%20Conceito%2C%20ingresso%20e%20receitas)
+🟢 **3º nível — cobrança baixa** · 12 questões de prova real · ▲ 6 de 2024–26 · 1 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C3.1%20Conceito%2C%20ingresso%20e%20receitas)
 
 **Resumo teórico**
 
@@ -3348,7 +3348,7 @@ II - as despesas nêle legalmente empenhadas.
 
 ### 3.2 Classificação das receitas públicas
 
-🟢 **3º nível — cobrança baixa** · 28 questões de prova real · ▲ 25 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.2%20Classifica%C3%A7%C3%A3o%20das%20receitas%20p%C3%BAblicas)
+🟢 **3º nível — cobrança baixa** · 28 questões de prova real · ▲ 25 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C3.2%20Classifica%C3%A7%C3%A3o%20das%20receitas%20p%C3%BAblicas)
 
 **Resumo teórico**
 
@@ -3779,7 +3779,7 @@ Parágrafo único. A presunção a que se refere este artigo é relativa e pode 
 
 ### 4.1 Conceito, espécies e natureza jurídica
 
-🟢 **3º nível — cobrança baixa** · 21 questões de prova real · ▲ 14 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.1%20Conceito%2C%20esp%C3%A9cies%20e%20natureza%20jur%C3%ADdica)
+🟢 **3º nível — cobrança baixa** · 21 questões de prova real · ▲ 14 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C4.1%20Conceito%2C%20esp%C3%A9cies%20e%20natureza%20jur%C3%ADdica)
 
 **Resumo teórico**
 
@@ -4191,7 +4191,7 @@ Parágrafo único. A descentralização de créditos de que trata este Decreto c
 
 ### 4.2 Princípios orçamentários
 
-🟡 **2º nível — cobrança média** · 68 questões de prova real · ▲ 60 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.2%20Princ%C3%ADpios%20or%C3%A7ament%C3%A1rios)
+🟡 **2º nível — cobrança média** · 68 questões de prova real · ▲ 60 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C4.2%20Princ%C3%ADpios%20or%C3%A7ament%C3%A1rios)
 
 **Resumo teórico**
 
@@ -4714,7 +4714,7 @@ III - Quadro demonstrativo do programa anual de trabalho do Govêrno, em têrmos
 
 ### 4.3 Leis orçamentárias
 
-🟢 **3º nível — cobrança baixa** · 22 questões de prova real · ▲ 1 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.3%20Leis%20or%C3%A7ament%C3%A1rias)
+🟢 **3º nível — cobrança baixa** · 22 questões de prova real · ▲ 1 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C4.3%20Leis%20or%C3%A7ament%C3%A1rias)
 
 **Resumo teórico**
 
@@ -5121,7 +5121,7 @@ II - se houver autorização específica na ==lei de diretrizes orçamentárias=
 
 ### 4.3.1 Espécies e tramitação legislativa
 
-🟢 **3º nível — cobrança baixa** · 14 questões de prova real · ▲ 5 de 2024–26 · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.3.1%20Esp%C3%A9cies%20e%20tramita%C3%A7%C3%A3o%20legislativa)
+🟢 **3º nível — cobrança baixa** · 14 questões de prova real · ▲ 5 de 2024–26 · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C4.3.1%20Esp%C3%A9cies%20e%20tramita%C3%A7%C3%A3o%20legislativa)
 
 **Resumo teórico**
 
@@ -5602,7 +5602,7 @@ III - Quadro demonstrativo do programa anual de trabalho do Govêrno, em têrmos
 
 ### 4.4 Lei Federal nº 4.320/1964 e suas alterações
 
-🟢 **3º nível — cobrança baixa** · 34 questões de prova real · ▲ 9 de 2024–26 · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.4%20Lei%20Federal%20n%C2%BA%204.320%2F1964%20e%20suas%20altera%C3%A7%C3%B5es)
+🟢 **3º nível — cobrança baixa** · 34 questões de prova real · ▲ 9 de 2024–26 · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C4.4%20Lei%20Federal%20n%C2%BA%204.320%2F1964%20e%20suas%20altera%C3%A7%C3%B5es)
 
 **Resumo teórico**
 
@@ -6125,7 +6125,7 @@ IV - o produto de operações de crédito autorizadas, em forma que jurìdicamen
 
 ### 4.5 Fiscalização financeira e orçamentária
 
-🟢 **3º nível — cobrança baixa** · 54 questões de prova real · ▲ 43 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.5%20Fiscaliza%C3%A7%C3%A3o%20financeira%20e%20or%C3%A7ament%C3%A1ria)
+🟢 **3º nível — cobrança baixa** · 54 questões de prova real · ▲ 43 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C4.5%20Fiscaliza%C3%A7%C3%A3o%20financeira%20e%20or%C3%A7ament%C3%A1ria)
 
 **Resumo teórico**
 
@@ -6665,7 +6665,7 @@ b) com os dispositivos do texto do projeto de lei.
 
 ### 5.1 Planejamento
 
-🟡 **2º nível — cobrança média** · 87 questões de prova real · ▲ 71 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.1%20Planejamento)
+🟡 **2º nível — cobrança média** · 87 questões de prova real · ▲ 71 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C5.1%20Planejamento)
 
 **Resumo teórico**
 
@@ -7287,7 +7287,7 @@ c) na União, nos Estados e nos Municípios, a contribuição dos servidores par
 
 ### 5.2 Receita pública
 
-🟢 **3º nível — cobrança baixa** · 34 questões de prova real · ▲ 24 de 2024–26 · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.2%20Receita%20p%C3%BAblica)
+🟢 **3º nível — cobrança baixa** · 34 questões de prova real · ▲ 24 de 2024–26 · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C5.2%20Receita%20p%C3%BAblica)
 
 **Resumo teórico**
 
@@ -7796,7 +7796,7 @@ IV - assunção de obrigação, sem autorização orçamentária, com fornecedor
 
 ### 5.3 Despesa pública
 
-🔴 **1º nível — cobrança alta** · 105 questões de prova real · ▲ 83 de 2024–26 · 3 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.3%20Despesa%20p%C3%BAblica)
+🔴 **1º nível — cobrança alta** · 105 questões de prova real · ▲ 83 de 2024–26 · 3 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C5.3%20Despesa%20p%C3%BAblica)
 
 **Resumo teórico**
 
@@ -8461,7 +8461,7 @@ Parágrafo único. Na determinação da ==disponibilidade de caixa== serão cons
 
 ### 5.4 Transferências voluntárias
 
-🟢 **3º nível — cobrança baixa** · 26 questões de prova real · ▲ 22 de 2024–26 · 1 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.4%20Transfer%C3%AAncias%20volunt%C3%A1rias)
+🟢 **3º nível — cobrança baixa** · 26 questões de prova real · ▲ 22 de 2024–26 · 1 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C5.4%20Transfer%C3%AAncias%20volunt%C3%A1rias)
 
 **Resumo teórico**
 
@@ -8724,7 +8724,7 @@ c) despesas, por função e subfunção.
 
 ### 5.5 Destinação de recursos públicos para o setor privado
 
-🟢 **3º nível — cobrança baixa** · 8 questões de prova real · ▲ 5 de 2024–26 · 2 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.5%20Destina%C3%A7%C3%A3o%20de%20recursos%20p%C3%BAblicos%20para%20o%20setor%20privado)
+🟢 **3º nível — cobrança baixa** · 8 questões de prova real · ▲ 5 de 2024–26 · 2 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C5.5%20Destina%C3%A7%C3%A3o%20de%20recursos%20p%C3%BAblicos%20para%20o%20setor%20privado)
 
 **Resumo teórico**
 
@@ -9001,7 +9001,7 @@ II - refinanciar dívidas não contraídas junto à própria instituição conce
 
 ### 5.6 Dívida e endividamento
 
-🟡 **2º nível — cobrança média** · 78 questões de prova real · ▲ 51 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.6%20D%C3%ADvida%20e%20endividamento)
+🟡 **2º nível — cobrança média** · 78 questões de prova real · ▲ 51 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C5.6%20D%C3%ADvida%20e%20endividamento)
 
 **Resumo teórico**
 
@@ -9627,7 +9627,7 @@ Parágrafo único. A dívida fundada será escriturada com individuação e espe
 
 ### 5.7 Gestão patrimonial
 
-🟢 **3º nível — cobrança baixa** · 8 questões de prova real · ▲ 8 de 2024–26 · 2 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.7%20Gest%C3%A3o%20patrimonial)
+🟢 **3º nível — cobrança baixa** · 8 questões de prova real · ▲ 8 de 2024–26 · 2 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C5.7%20Gest%C3%A3o%20patrimonial)
 
 **Resumo teórico**
 
@@ -9794,7 +9794,7 @@ Parágrafo único. O Poder Executivo de cada ente encaminhará ao Legislativo, a
 
 ### 5.8 Transparência, controle e fiscalização
 
-🟡 **2º nível — cobrança média** · 84 questões de prova real · ▲ 70 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.8%20Transpar%C3%AAncia%2C%20controle%20e%20fiscaliza%C3%A7%C3%A3o)
+🟡 **2º nível — cobrança média** · 84 questões de prova real · ▲ 70 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C5.8%20Transpar%C3%AAncia%2C%20controle%20e%20fiscaliza%C3%A7%C3%A3o)
 
 **Resumo teórico**
 
@@ -10498,7 +10498,7 @@ Parágrafo único. O relatório também será assinado pelas autoridades respons
 
 ### 5.9 Disposições preliminares, finais e transitórias
 
-🟢 **3º nível — cobrança baixa** · 33 questões de prova real · ▲ 25 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.9%20Disposi%C3%A7%C3%B5es%20preliminares%2C%20finais%20e%20transit%C3%B3rias)
+🟢 **3º nível — cobrança baixa** · 33 questões de prova real · ▲ 25 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C5.9%20Disposi%C3%A7%C3%B5es%20preliminares%2C%20finais%20e%20transit%C3%B3rias)
 
 **Resumo teórico**
 
@@ -11087,7 +11087,7 @@ Parágrafo único. É vedada a realização de transferências voluntárias para
 
 ### 6.1 Conceito e classificação de crédito público
 
-🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 2 de 2024–26 · 3 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C6.1%20Conceito%20e%20classifica%C3%A7%C3%A3o%20de%20cr%C3%A9dito%20p%C3%BAblico)
+🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 2 de 2024–26 · 3 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C6.1%20Conceito%20e%20classifica%C3%A7%C3%A3o%20de%20cr%C3%A9dito%20p%C3%BAblico)
 
 **Resumo teórico**
 
@@ -11581,7 +11581,7 @@ IV - aprovar previamente, por voto secreto, após argüição em sessão secreta
 
 ### 6.2 Natureza jurídica
 
-🟢 **3º nível — cobrança baixa** · 1 questões de prova real · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C6.2%20Natureza%20jur%C3%ADdica)
+🟢 **3º nível — cobrança baixa** · 1 questões de prova real · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C6.2%20Natureza%20jur%C3%ADdica)
 
 **Resumo teórico**
 
@@ -11804,7 +11804,7 @@ Parágrafo único. A dívida fundada será escriturada com individuação e espe
 
 ### 6.3 Controle, fiscalização e prestação de contas
 
-🟢 **3º nível — cobrança baixa** · 5 questões de prova real · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C6.3%20Controle%2C%20fiscaliza%C3%A7%C3%A3o%20e%20presta%C3%A7%C3%A3o%20de%20contas)
+🟢 **3º nível — cobrança baixa** · 5 questões de prova real · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C6.3%20Controle%2C%20fiscaliza%C3%A7%C3%A3o%20e%20presta%C3%A7%C3%A3o%20de%20contas)
 
 **Resumo teórico**
 
@@ -12075,7 +12075,7 @@ VI - observância das demais restrições estabelecidas nesta Lei Complementar.
 
 ### 7.1 Dívida ativa da União, dos Estados, do Distrito Federal, dos Municípios e dos Territórios, de natureza tributária e não tributária
 
-🟢 **3º nível — cobrança baixa** · 12 questões de prova real · ▲ 11 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7.1%20D%C3%ADvida%20ativa%20da%20Uni%C3%A3o%2C%20dos%20Estados%2C%20do%20Distrito%20Federal%2C%20dos%20Munic%C3%ADpios%20e%20dos%20Territ%C3%B3rios%2C%20de%20natureza%20tribut%C3%A1ria%20e%20n%C3%A3o%20tribut%C3%A1ria)
+🟢 **3º nível — cobrança baixa** · 12 questões de prova real · ▲ 11 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Financeiro%7C%7C7.1%20D%C3%ADvida%20ativa%20da%20Uni%C3%A3o%2C%20dos%20Estados%2C%20do%20Distrito%20Federal%2C%20dos%20Munic%C3%ADpios%20e%20dos%20Territ%C3%B3rios%2C%20de%20natureza%20tribut%C3%A1ria%20e%20n%C3%A3o%20tribut%C3%A1ria)
 
 **Resumo teórico**
 
