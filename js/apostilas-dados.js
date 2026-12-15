@@ -168,6 +168,14 @@ const APOSTILAS = [
   "url": "apostilas/auditoria-icms-iss/Auditoria_ICMS_ISS_apostila.pdf",
   "local": true
  },
+ {
+  "m": "Contabilidade Geral e de Custos",
+  "t": "Contabilidade Geral e de Custos — apostila por itens do edital + anexo",
+  "id": "",
+  "kb": 550,
+  "url": "apostilas/contabilidade-geral-custos/Contabilidade_Geral_Custos_apostila.pdf",
+  "local": true
+ },
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
 const APOSTILA_ALIAS = { 'auditoria tributaria df': 'Lei Distrital nº 4.717/2011 (reestrutura a Carreira de Auditoria Tributária do Distrito Federal)', 'redes': 'Redes de Computadores', 'direito constitucional': 'Constitucional', 'lingua portuguesa': 'Português', 'portugues': 'Português' };
