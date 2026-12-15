@@ -13,7 +13,7 @@
 
 ### 5.1 Fundamentos da Organização dos Poderes e do Distrito Federal (Poder Legislativo, Poder Executivo e Administração Pública).
 
-🟢 **3º nível — cobrança baixa** · 23 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.1%20Fundamentos%20da%20Organiza%C3%A7%C3%A3o%20dos%20Poderes%20e%20do%20Distrito%20Federal%20%28Poder%20Legislativo%2C%20Poder%20Executivo%20e%20Administra%C3%A7%C3%A3o%20P%C3%BAblica%29.)
+🟢 **3º nível — cobrança baixa** · 23 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Lei%20Org%C3%A2nica%20do%20Distrito%20Federal%7C%7C5.1%20Fundamentos%20da%20Organiza%C3%A7%C3%A3o%20dos%20Poderes%20e%20do%20Distrito%20Federal%20%28Poder%20Legislativo%2C%20Poder%20Executivo%20e%20Administra%C3%A7%C3%A3o%20P%C3%BAblica%29.)
 
 **Resumo teórico**
 
@@ -321,7 +321,7 @@ III - iniciativa popular.
 
 ### 5.2 Da Organização do Distrito Federal.
 
-🟡 **2º nível — cobrança média** · 67 questões de prova real · ▲ 18 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.2%20Da%20Organiza%C3%A7%C3%A3o%20do%20Distrito%20Federal.)
+🟡 **2º nível — cobrança média** · 67 questões de prova real · ▲ 18 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Lei%20Org%C3%A2nica%20do%20Distrito%20Federal%7C%7C5.2%20Da%20Organiza%C3%A7%C3%A3o%20do%20Distrito%20Federal.)
 
 **Resumo teórico**
 
@@ -837,7 +837,7 @@ XVI - organização, garantias, direitos e deveres da polícia civil. (Inciso re
 
 ### 5.3 Da Organização dos Poderes.
 
-🔴 **1º nível — cobrança alta** · 86 questões de prova real · ▲ 20 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.3%20Da%20Organiza%C3%A7%C3%A3o%20dos%20Poderes.)
+🔴 **1º nível — cobrança alta** · 86 questões de prova real · ▲ 20 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Lei%20Org%C3%A2nica%20do%20Distrito%20Federal%7C%7C5.3%20Da%20Organiza%C3%A7%C3%A3o%20dos%20Poderes.)
 
 **Resumo teórico**
 

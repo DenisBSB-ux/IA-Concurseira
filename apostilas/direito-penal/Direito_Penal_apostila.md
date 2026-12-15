@@ -19,7 +19,7 @@
 
 ### 1 Aplicação da lei penal
 
-🔴 **1º nível — cobrança alta** · 57 questões de prova real · ▲ 37 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1%20Aplica%C3%A7%C3%A3o%20da%20lei%20penal)
+🔴 **1º nível — cobrança alta** · 57 questões de prova real · ▲ 37 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Penal%7C%7C1%20Aplica%C3%A7%C3%A3o%20da%20lei%20penal)
 
 **Resumo teórico**
 
@@ -572,7 +572,7 @@ X - são invioláveis a intimidade, a vida privada, a honra e a imagem das pesso
 
 ### 2 Crime
 
-⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2%20Crime)
+⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Penal%7C%7C2%20Crime)
 
 **Resumo teórico**
 
@@ -764,7 +764,7 @@ Parágrafo único. Considera-se evitável o erro se o agente atua ou se omite se
 
 ### 3 Dolo e culpa
 
-🟢 **3º nível — cobrança baixa** · 5 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Dolo%20e%20culpa)
+🟢 **3º nível — cobrança baixa** · 5 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Penal%7C%7C3%20Dolo%20e%20culpa)
 
 **Resumo teórico**
 
@@ -896,7 +896,7 @@ Parágrafo único. Salvo os casos expressos em lei, ninguém pode ser punido por
 
 ### 4.1 Falsidade de títulos e outros papéis públicos; falsidade documental; fraudes em certames de interesse público
 
-🟢 **3º nível — cobrança baixa** · 23 questões de prova real · ▲ 16 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.1%20Falsidade%20de%20t%C3%ADtulos%20e%20outros%20pap%C3%A9is%20p%C3%BAblicos%3B%20falsidade%20documental%3B%20fraudes%20em%20certames%20de%20interesse%20p%C3%BAblico)
+🟢 **3º nível — cobrança baixa** · 23 questões de prova real · ▲ 16 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Penal%7C%7C4.1%20Falsidade%20de%20t%C3%ADtulos%20e%20outros%20pap%C3%A9is%20p%C3%BAblicos%3B%20falsidade%20documental%3B%20fraudes%20em%20certames%20de%20interesse%20p%C3%BAblico)
 
 **Resumo teórico**
 
@@ -1371,7 +1371,7 @@ Pena - reclusão, de um a cinco anos, e multa, se o documento é público; e de 
 
 ### 5.1 Crimes praticados por funcionário público e por particular contra a administração pública
 
-🔴 **1º nível — cobrança alta** · 62 questões de prova real · ▲ 43 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.1%20Crimes%20praticados%20por%20funcion%C3%A1rio%20p%C3%BAblico%20e%20por%20particular%20contra%20a%20administra%C3%A7%C3%A3o%20p%C3%BAblica)
+🔴 **1º nível — cobrança alta** · 62 questões de prova real · ▲ 43 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Penal%7C%7C5.1%20Crimes%20praticados%20por%20funcion%C3%A1rio%20p%C3%BAblico%20e%20por%20particular%20contra%20a%20administra%C3%A7%C3%A3o%20p%C3%BAblica)
 
 **Resumo teórico**
 
