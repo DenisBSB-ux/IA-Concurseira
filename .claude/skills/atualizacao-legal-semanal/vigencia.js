@@ -11,7 +11,9 @@ const nomes = args.filter(a => { const m = a.match(/^--dias=(\d+)$/); if (m) { d
 if (!nomes.length) { console.error('informe a matéria'); process.exit(2); }
 const hoje = new Date(); const dd = s => Math.floor((hoje - new Date(s + 'T00:00:00')) / 86400000);
 let bloqueia = false;
+let dispensadas = []; try { dispensadas = JSON.parse(fs.readFileSync(path.join(__dirname, 'sem_base_normativa.json'), 'utf8')).materias.map(x => x.toLowerCase()); } catch (e) {}
 for (const nome of nomes) {
+  if (dispensadas.includes(nome.toLowerCase())) { console.log('✔ vigência: "' + nome + '" dispensada (matéria sem base normativa; ver sem_base_normativa.json).'); continue; }
   const e = AL.find(x => new RegExp(x.re, 'i').test(nome));
   if (!e) { console.log('✘ vigência: "' + nome + '" não tem selo ⚖️ (nunca conferida). Conferir as normas e registrar o selo (selo.py --criar).'); bloqueia = true; continue; }
   const n = dd(e.data);
