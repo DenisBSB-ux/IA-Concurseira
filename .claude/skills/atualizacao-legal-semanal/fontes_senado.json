@@ -68,18 +68,22 @@
     "numero": 4320,
     "ano": 1964,
     "materias": [
-      "AFO"
+      "AFO",
+      "Direito Financeiro",
+      "Contabilidade Pública"
     ],
-    "mat": "AFO|or[çc]ament|administra[çc][ãa]o financeira|4\\.?320|responsabilidade fiscal"
+    "mat": "AFO|or[çc]ament|administra[çc][ãa]o financeira|4\\.?320|responsabilidade fiscal|direito financeiro|contabilidade p[úu]blica"
   },
   "LC 101": {
     "tipo": "LCP",
     "numero": 101,
     "ano": 2000,
     "materias": [
-      "AFO"
+      "AFO",
+      "Direito Financeiro",
+      "Contabilidade Pública"
     ],
-    "mat": "AFO|or[çc]ament|administra[çc][ãa]o financeira|4\\.?320|responsabilidade fiscal"
+    "mat": "AFO|or[çc]ament|administra[çc][ãa]o financeira|4\\.?320|responsabilidade fiscal|direito financeiro|contabilidade p[úu]blica"
   },
   "Lei 10.180": {
     "tipo": "LEI",
@@ -185,9 +189,10 @@
     "numero": 1598,
     "ano": 1977,
     "materias": [
-      "D.Tributário"
+      "D.Tributário",
+      "Contabilidade Geral e de Custos"
     ],
-    "mat": "tribut|lucro"
+    "mat": "tribut|lucro|contabilidade geral|custos"
   },
   "Decreto-lei 4.657": {
     "tipo": "DEL",
@@ -203,18 +208,20 @@
     "numero": 2848,
     "ano": 1940,
     "materias": [
-      "Primeiros Socorros"
+      "Primeiros Socorros",
+      "Direito Penal"
     ],
-    "mat": "primeiros socorros|socorro"
+    "mat": "penal|2\\.?848|primeiros socorros|socorro"
   },
   "Lei 10.406": {
     "tipo": "LEI",
     "numero": 10406,
     "ano": 2002,
     "materias": [
-      "Direito Civil"
+      "Direito Civil",
+      "Direito Empresarial"
     ],
-    "mat": "civil|10\\.?406"
+    "mat": "civil|10\\.?406|empresarial"
   },
   "Lei 8.213": {
     "tipo": "LEI",
@@ -312,5 +319,14 @@
     "Regimento Interno",
     "Constitucional",
     "Direito Civil"
-  ]
+  ],
+  "Lei 6.404": {
+    "tipo": "LEI",
+    "numero": 6404,
+    "ano": 1976,
+    "materias": [
+      "Contabilidade Geral e de Custos"
+    ],
+    "mat": "contabilidade geral|custos|6\\.?404"
+  }
 }
