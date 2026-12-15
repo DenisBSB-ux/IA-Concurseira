@@ -1,0 +1,5 @@
+{
+  "_aviso": "Matérias cujo conteúdo não tem norma, decreto ou súmula a conferir (só raciocínio e cálculo): ficam dispensadas do selo de 7 dias. Só entra aqui matéria sem nenhuma base normativa; matéria com norma (mesmo parcial) precisa de selo real.",
+  "materias": ["Matemática", "Raciocínio Lógico"],
+  "motivo": "conteúdo atemporal, sem base normativa (decidido em 15/12/2026)"
+}

@@ -46,7 +46,8 @@ hoje = datetime.date.today(); saida = []; md = ['# Relação semanal de conferê
 for mat in sorted(M):
     m = M[mat]; emuso = any(c in EM_USO for c in m['concursos']); sd = selo(mat)
     idade = (hoje - datetime.date.fromisoformat(sd)).days if sd else None
-    status = ('em dia' if sd and idade <= LIMITE else ('PENDENTE (selo de %s, %d dias)' % (sd, idade) if sd else 'PENDENTE (sem selo)')) if emuso else 'catálogo (fora da verificação obrigatória)'
+    dispensada = mat.lower() in [x.lower() for x in json.load(open(os.path.join(RAIZ, '.claude/skills/atualizacao-legal-semanal/sem_base_normativa.json'), encoding='utf-8'))['materias']]
+    status = ('dispensada (sem base normativa)' if dispensada else 'em dia' if sd and idade <= LIMITE else ('PENDENTE (selo de %s, %d dias)' % (sd, idade) if sd else 'PENDENTE (sem selo)')) if emuso else 'catálogo (fora da verificação obrigatória)'
     pesq = next((f for r, f in PESQUISA if re.search(r, mat, re.I)), 'Planalto/SINJ-DF/STN conforme o assunto')
     nor = sorted(k for k, n in NORMAS.items() if mat in (n.get('materias') or []) or (n.get('mat') and re.search(n['mat'], mat, re.I)))
     saida.append(dict(materia=mat, concursos=sorted(m['concursos']), selo=sd, status=status, emUso=emuso, senado=nor, pesquisa=pesq, itens=m['itens']))
