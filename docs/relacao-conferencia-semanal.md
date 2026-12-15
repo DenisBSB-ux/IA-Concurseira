@@ -5,14 +5,14 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## AFO
 
 - Concursos: TCDF 2026
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): Decreto 10.426, Decreto 93.872, LC 101, Lei 10.180, Lei 4.320
 - Pesquisar: Planalto (Lei 4.320, LRF), STN (MCASP, NBC TSP), CFC
 
 ## Adm (LGPD + LAI)
 
 - Concursos: TCDF 2026
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): Decreto-lei 4.657, Lei 12.527, Lei 13.709
 - Pesquisar: Planalto/SINJ-DF/STN conforme o assunto
 
@@ -37,7 +37,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Adm (Lei nº 8.429; nº 9.784; nº 2.834)
 
 - Concursos: TCDF 2026
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): Decreto-lei 4.657, Lei 8.429, Lei 9.784
 - Pesquisar: Planalto/SINJ-DF/STN conforme o assunto
 
@@ -49,7 +49,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Adm Geral & Pub
 
 - Concursos: TCDF 2026
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): Decreto-lei 4.657
 - Pesquisar: Planalto/SINJ-DF/STN conforme o assunto
 
@@ -104,7 +104,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Auditoria Fiscal do ICMS e do ISS
 
 - Concursos: SEEC 2019
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): CTN, EC 132, LC 116, LC 87, Lei 9.430
 - Pesquisar: Planalto (CTN, LCs, EC 132), SINJ-DF, Portal STF/STJ (súmulas e temas)
 
@@ -185,7 +185,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Constitucional
 
 - Concursos: TCDF 2026
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): CF
 - Pesquisar: Planalto/SINJ-DF/STN conforme o assunto
 
@@ -213,8 +213,8 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Contabilidade Geral e de Custos
 
 - Concursos: SEEC 2019
-- Selo ⚖️: sem selo | Situação: **PENDENTE (sem selo)**
-- Senado (automático): —
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
+- Senado (automático): Decreto-lei 1.598, Lei 6.404
 - Pesquisar: CFC (NBC TG/TA/TSP), CVM, Planalto (Lei 6.404, DL 1.598)
 
 | Item | Subitens |
@@ -257,8 +257,8 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Contabilidade Pública
 
 - Concursos: SEEC 2019
-- Selo ⚖️: sem selo | Situação: **PENDENTE (sem selo)**
-- Senado (automático): —
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
+- Senado (automático): LC 101, Lei 4.320
 - Pesquisar: Planalto (Lei 4.320, LRF), STN (MCASP, NBC TSP), CFC
 
 | Item | Subitens |
@@ -282,7 +282,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Contratos
 
 - Concursos: TCDF 2026
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): Lei 14.133
 - Pesquisar: Planalto (Lei 14.133 e alterações), decretos de valores, TCU
 
@@ -303,7 +303,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## D.Tributário
 
 - Concursos: TCDF 2026
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): CTN, Decreto-lei 1.598, EC 132, LC 116, LC 87, Lei 9.430
 - Pesquisar: Planalto (CTN, LCs, EC 132), SINJ-DF, Portal STF/STJ (súmulas e temas)
 
@@ -375,7 +375,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Direito Civil
 
 - Concursos: SEEC 2019, TCDF 2026
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): Lei 10.406
 - Pesquisar: Planalto (códigos), Portal STF/STJ (súmulas e temas)
 
@@ -413,7 +413,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Direito Constitucional
 
 - Concursos: SEEC 2019
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): CF
 - Pesquisar: Planalto/SINJ-DF/STN conforme o assunto
 
@@ -427,8 +427,8 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Direito Empresarial
 
 - Concursos: SEEC 2019
-- Selo ⚖️: sem selo | Situação: **PENDENTE (sem selo)**
-- Senado (automático): —
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
+- Senado (automático): Lei 10.406
 - Pesquisar: Planalto (códigos), Portal STF/STJ (súmulas e temas)
 
 | Item | Subitens |
@@ -443,8 +443,8 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Direito Financeiro
 
 - Concursos: SEEC 2019
-- Selo ⚖️: sem selo | Situação: **PENDENTE (sem selo)**
-- Senado (automático): —
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
+- Senado (automático): LC 101, Lei 4.320
 - Pesquisar: Planalto (Lei 4.320, LRF), STN (MCASP, NBC TSP), CFC
 
 | Item | Subitens |
@@ -460,8 +460,8 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Direito Penal
 
 - Concursos: SEEC 2019
-- Selo ⚖️: sem selo | Situação: **PENDENTE (sem selo)**
-- Senado (automático): —
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
+- Senado (automático): Decreto-lei 2.848
 - Pesquisar: Planalto (códigos), Portal STF/STJ (súmulas e temas)
 
 | Item | Subitens |
@@ -475,7 +475,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Direito Tributário
 
 - Concursos: SEEC 2019
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): CTN, Decreto-lei 1.598, EC 132, LC 116, LC 87, Lei 9.430
 - Pesquisar: Planalto (CTN, LCs, EC 132), SINJ-DF, Portal STF/STJ (súmulas e temas)
 
@@ -580,7 +580,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Legislação Tributária
 
 - Concursos: SEEC 2019
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): CTN, Decreto-lei 1.598, EC 132, LC 116, LC 87, Lei 9.430
 - Pesquisar: Planalto (CTN, LCs, EC 132), SINJ-DF, Portal STF/STJ (súmulas e temas)
 
@@ -612,7 +612,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Lei 14.133 220
 
 - Concursos: TCDF 2026
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): Lei 14.133
 - Pesquisar: Planalto (Lei 14.133 e alterações), decretos de valores, TCU
 
@@ -681,7 +681,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Licitações e Contratos
 
 - Concursos: SEEC 2019
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): Lei 14.133
 - Pesquisar: Planalto (Lei 14.133 e alterações), decretos de valores, TCU
 
@@ -694,7 +694,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Licitações e contratos administrativos
 
 - Concursos: TCDF 2026
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): Decreto-lei 4.657, Lei 14.133
 - Pesquisar: Planalto (Lei 14.133 e alterações), decretos de valores, TCU
 
@@ -775,7 +775,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## PDPM Mulheres
 
 - Concursos: TCDF 2026
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): Lei 11.340
 - Pesquisar: Planalto/SINJ-DF/STN conforme o assunto
 
@@ -821,7 +821,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Previdenciário
 
 - Concursos: TCDF 2026
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): CF, EC 103, LC 108, LC 109, LC 142, Lei 10.666, Lei 13.954, Lei 7.998, Lei 8.212, Lei 8.213, Lei 8.742, Lei 9.717
 - Pesquisar: Planalto/SINJ-DF/STN conforme o assunto
 

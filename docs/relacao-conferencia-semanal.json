@@ -7,8 +7,8 @@
    "concursos": [
     "TCDF 2026"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [
     "Decreto 10.426",
@@ -25,8 +25,8 @@
    "concursos": [
     "TCDF 2026"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [
     "Decreto-lei 4.657",
@@ -117,8 +117,8 @@
    "concursos": [
     "TCDF 2026"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [
     "Decreto-lei 4.657",
@@ -144,8 +144,8 @@
    "concursos": [
     "TCDF 2026"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [
     "Decreto-lei 4.657"
@@ -347,8 +347,8 @@
    "concursos": [
     "SEEC 2019"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [
     "CTN",
@@ -666,8 +666,8 @@
    "concursos": [
     "TCDF 2026"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [
     "CF"
@@ -771,10 +771,13 @@
    "concursos": [
     "SEEC 2019"
    ],
-   "selo": null,
-   "status": "PENDENTE (sem selo)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
-   "senado": [],
+   "senado": [
+    "Decreto-lei 1.598",
+    "Lei 6.404"
+   ],
    "pesquisa": "CFC (NBC TG/TA/TSP), CVM, Planalto (Lei 6.404, DL 1.598)",
    "itens": [
     {
@@ -1007,10 +1010,13 @@
    "concursos": [
     "SEEC 2019"
    ],
-   "selo": null,
-   "status": "PENDENTE (sem selo)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
-   "senado": [],
+   "senado": [
+    "LC 101",
+    "Lei 4.320"
+   ],
    "pesquisa": "Planalto (Lei 4.320, LRF), STN (MCASP, NBC TSP), CFC",
    "itens": [
     {
@@ -1129,8 +1135,8 @@
    "concursos": [
     "TCDF 2026"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [
     "Lei 14.133"
@@ -1199,8 +1205,8 @@
    "concursos": [
     "TCDF 2026"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [
     "CTN",
@@ -1476,8 +1482,8 @@
     "SEEC 2019",
     "TCDF 2026"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [
     "Lei 10.406"
@@ -1717,8 +1723,8 @@
    "concursos": [
     "SEEC 2019"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [
     "CF"
@@ -1766,10 +1772,12 @@
    "concursos": [
     "SEEC 2019"
    ],
-   "selo": null,
-   "status": "PENDENTE (sem selo)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
-   "senado": [],
+   "senado": [
+    "Lei 10.406"
+   ],
    "pesquisa": "Planalto (códigos), Portal STF/STJ (súmulas e temas)",
    "itens": [
     {
@@ -1841,10 +1849,13 @@
    "concursos": [
     "SEEC 2019"
    ],
-   "selo": null,
-   "status": "PENDENTE (sem selo)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
-   "senado": [],
+   "senado": [
+    "LC 101",
+    "Lei 4.320"
+   ],
    "pesquisa": "Planalto (Lei 4.320, LRF), STN (MCASP, NBC TSP), CFC",
    "itens": [
     {
@@ -1922,10 +1933,12 @@
    "concursos": [
     "SEEC 2019"
    ],
-   "selo": null,
-   "status": "PENDENTE (sem selo)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
-   "senado": [],
+   "senado": [
+    "Decreto-lei 2.848"
+   ],
    "pesquisa": "Planalto (códigos), Portal STF/STJ (súmulas e temas)",
    "itens": [
     {
@@ -1964,8 +1977,8 @@
    "concursos": [
     "SEEC 2019"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [
     "CTN",
@@ -2488,8 +2501,8 @@
    "concursos": [
     "SEEC 2019"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [
     "CTN",
@@ -2653,8 +2666,8 @@
    "concursos": [
     "TCDF 2026"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [
     "Lei 14.133"
@@ -2822,8 +2835,8 @@
    "concursos": [
     "SEEC 2019"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [
     "Lei 14.133"
@@ -2855,8 +2868,8 @@
    "concursos": [
     "TCDF 2026"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [
     "Decreto-lei 4.657",
@@ -3196,8 +3209,8 @@
    "concursos": [
     "TCDF 2026"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [
     "Lei 11.340"
@@ -3354,8 +3367,8 @@
    "concursos": [
     "TCDF 2026"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [
     "CF",
