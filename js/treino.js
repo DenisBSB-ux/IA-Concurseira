@@ -220,17 +220,6 @@ function treinoStatusHtml(it, tipo){
   const tent = n[0] ? ' · ' + n[0] + (n[0] === 1 ? ' tentativa' : ' tentativas') + ' (' + n[1] + (n[1] === 1 ? ' certa' : ' certas') + ')' : '';
   return '<span class="tr-status ' + (m === 'ok' ? 'ok' : 'no') + '">' + rot + tent + '</span>';
 }
-// tentativas e acertos desta matéria neste modo (cada resposta dada, também as repetidas)
-function treinoResumoTentativas(){
-  const lac = TR.modo === 'lacunas', tipo = lac ? 'l' : 'f', itens = lac ? TR.dados.lacunas : TR.dados.flash, b = treinoNLer()[TR.slug] || {}, mm = treinoLer()[TR.slug] || {};
-  let n = 0, a = 0;
-  itens.forEach(x => {
-    const k = treinoChaveItem(x, tipo), rec = b[k], m = mm[k];
-    if(rec && rec[0]){ n += rec[0]; a += rec[1] || 0; }
-    else if(m){ n += 1; if(m === 'ok') a += 1; }          // respondida antes de contar tentativas: vale pelo menos uma
-  });
-  return n ? '<p class="tr-tent" title="Cada resposta dada conta, inclusive as repetidas. As respondidas antes desta contagem valem uma tentativa cada.">Respostas dadas (com repetições): <b>' + n + '</b> · Acertos: <b>' + a + '</b> (' + Math.round(100 * a / n) + '%)</p>' : '';
-}
 // mostra só o item da questão: tira o comando do enunciado ("À luz …, julgue o item a seguir, relativo a …."); os dados e o hash não mudam
 function treinoSoItem(txt, minimo){
   // tira o comando ("Julgue o item seguinte, com base em … (Lei n.º 12.527/2011)."): o fim do comando é um ponto/!/?/: de FIM DE FRASE (não o "n.º", "art. 5º" etc.)
@@ -491,7 +480,6 @@ function treinoResetar(escopo){
   treinoGravar(m); if(typeof sincronizarRevisao === 'function') sincronizarRevisao(); treinoAtualizarPaineis();
   TR.filtro = 'todos'; TR.salvo = null; treinoMontarFila(); treinoDesenhar();
 }
-function treinoMontarFilaMantendo(){ const it = TR.fila[TR.i]; TR.fila.splice(TR.i, 1); if(TR.i >= TR.fila.length) TR.i = Math.max(0, TR.fila.length - 1); TR.virado = false; }
 function treinoTecla(e){
   if(!TR || !TR.box || !TR.box.isConnected) return;
   const foco = document.activeElement; if(foco && foco !== document.body && !TR.box.contains(foco)) return;   // só quando o foco está nesta janela (ou em lugar nenhum)
