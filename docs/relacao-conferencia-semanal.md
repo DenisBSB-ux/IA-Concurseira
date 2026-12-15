@@ -355,8 +355,8 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Direito Administrativo
 
 - Concursos: SEEC 2019
-- Selo ⚖️: sem selo | Situação: **PENDENTE (sem selo)**
-- Senado (automático): Decreto-lei 4.657
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
+- Senado (automático): Decreto-lei 4.657, Lei 14.133, Lei 8.429, Lei 9.784
 - Pesquisar: Planalto/SINJ-DF/STN conforme o assunto
 
 | Item | Subitens |
@@ -513,8 +513,8 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Economia e Finanças Públicas
 
 - Concursos: SEEC 2019
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
-- Senado (automático): —
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
+- Senado (automático): LC 101, Lei 4.320
 - Pesquisar: Planalto (Lei 4.320, LRF), STN (MCASP, NBC TSP), CFC
 
 | Item | Subitens |
@@ -631,7 +631,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Lei Distrital
 
 - Concursos: SEEC 2019
-- Selo ⚖️: sem selo | Situação: **PENDENTE (sem selo)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): —
 - Pesquisar: Planalto/SINJ-DF/STN conforme o assunto
 
@@ -668,8 +668,8 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Leis Federais
 
 - Concursos: SEEC 2019
-- Selo ⚖️: sem selo | Situação: **PENDENTE (sem selo)**
-- Senado (automático): —
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
+- Senado (automático): Lei 10.028, Lei 8.137
 - Pesquisar: Planalto/SINJ-DF/STN conforme o assunto
 
 | Item | Subitens |
@@ -737,8 +737,8 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Língua Portuguesa
 
 - Concursos: SEEC 2019
-- Selo ⚖️: sem selo | Situação: **PENDENTE (sem selo)**
-- Senado (automático): —
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
+- Senado (automático): Decreto 6.583, Decreto 7.875
 - Pesquisar: Planalto/SINJ-DF/STN conforme o assunto
 
 | Item | Subitens |
@@ -753,7 +753,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Matemática
 
 - Concursos: SEEC 2019
-- Selo ⚖️: sem selo | Situação: **PENDENTE (sem selo)**
+- Selo ⚖️: sem selo | Situação: **dispensada (sem base normativa)**
 - Senado (automático): —
 - Pesquisar: Planalto/SINJ-DF/STN conforme o assunto
 
@@ -794,8 +794,8 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Português
 
 - Concursos: TCDF 2026
-- Selo ⚖️: sem selo | Situação: **PENDENTE (sem selo)**
-- Senado (automático): —
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
+- Senado (automático): Decreto 6.583, Decreto 7.875
 - Pesquisar: Planalto/SINJ-DF/STN conforme o assunto
 
 | Item | Subitens |
@@ -837,7 +837,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Primeiros Socorros
 
 - Concursos: TCDF 2026
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: 2026-12-15 | Situação: **em dia**
 - Senado (automático): Decreto-lei 2.848
 - Pesquisar: Planalto/SINJ-DF/STN conforme o assunto
 
@@ -875,7 +875,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Raciocínio Lógico
 
 - Concursos: SEEC 2019
-- Selo ⚖️: sem selo | Situação: **PENDENTE (sem selo)**
+- Selo ⚖️: sem selo | Situação: **dispensada (sem base normativa)**
 - Senado (automático): —
 - Pesquisar: Planalto/SINJ-DF/STN conforme o assunto
 
@@ -914,7 +914,7 @@ Gerada em 15/12/2026 por `tools/gerar_relacao_conferencia.py`. Regra: matéria c
 ## Tecnologia da Informação
 
 - Concursos: SEEC 2019
-- Selo ⚖️: 2026-11-09 | Situação: **PENDENTE (selo de 2026-11-09, 36 dias)**
+- Selo ⚖️: sem selo | Situação: **PENDENTE (sem selo)**
 - Senado (automático): —
 - Pesquisar: Planalto/SINJ-DF/STN conforme o assunto
 

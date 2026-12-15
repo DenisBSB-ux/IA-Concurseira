@@ -1361,11 +1361,14 @@
    "concursos": [
     "SEEC 2019"
    ],
-   "selo": null,
-   "status": "PENDENTE (sem selo)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [
-    "Decreto-lei 4.657"
+    "Decreto-lei 4.657",
+    "Lei 14.133",
+    "Lei 8.429",
+    "Lei 9.784"
    ],
    "pesquisa": "Planalto/SINJ-DF/STN conforme o assunto",
    "itens": [
@@ -2187,10 +2190,13 @@
    "concursos": [
     "SEEC 2019"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
-   "senado": [],
+   "senado": [
+    "LC 101",
+    "Lei 4.320"
+   ],
    "pesquisa": "Planalto (Lei 4.320, LRF), STN (MCASP, NBC TSP), CFC",
    "itens": [
     {
@@ -2726,8 +2732,8 @@
    "concursos": [
     "SEEC 2019"
    ],
-   "selo": null,
-   "status": "PENDENTE (sem selo)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [],
    "pesquisa": "Planalto/SINJ-DF/STN conforme o assunto",
@@ -2807,10 +2813,13 @@
    "concursos": [
     "SEEC 2019"
    ],
-   "selo": null,
-   "status": "PENDENTE (sem selo)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
-   "senado": [],
+   "senado": [
+    "Lei 10.028",
+    "Lei 8.137"
+   ],
    "pesquisa": "Planalto/SINJ-DF/STN conforme o assunto",
    "itens": [
     {
@@ -3049,10 +3058,13 @@
    "concursos": [
     "SEEC 2019"
    ],
-   "selo": null,
-   "status": "PENDENTE (sem selo)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
-   "senado": [],
+   "senado": [
+    "Decreto 6.583",
+    "Decreto 7.875"
+   ],
    "pesquisa": "Planalto/SINJ-DF/STN conforme o assunto",
    "itens": [
     {
@@ -3110,7 +3122,7 @@
     "SEEC 2019"
    ],
    "selo": null,
-   "status": "PENDENTE (sem selo)",
+   "status": "dispensada (sem base normativa)",
    "emUso": true,
    "senado": [],
    "pesquisa": "Planalto/SINJ-DF/STN conforme o assunto",
@@ -3269,10 +3281,13 @@
    "concursos": [
     "TCDF 2026"
    ],
-   "selo": null,
-   "status": "PENDENTE (sem selo)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
-   "senado": [],
+   "senado": [
+    "Decreto 6.583",
+    "Decreto 7.875"
+   ],
    "pesquisa": "Planalto/SINJ-DF/STN conforme o assunto",
    "itens": [
     {
@@ -3423,8 +3438,8 @@
    "concursos": [
     "TCDF 2026"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": "2026-12-15",
+   "status": "em dia",
    "emUso": true,
    "senado": [
     "Decreto-lei 2.848"
@@ -3542,7 +3557,7 @@
     "SEEC 2019"
    ],
    "selo": null,
-   "status": "PENDENTE (sem selo)",
+   "status": "dispensada (sem base normativa)",
    "emUso": true,
    "senado": [],
    "pesquisa": "Planalto/SINJ-DF/STN conforme o assunto",
@@ -3670,8 +3685,8 @@
    "concursos": [
     "SEEC 2019"
    ],
-   "selo": "2026-11-09",
-   "status": "PENDENTE (selo de 2026-11-09, 36 dias)",
+   "selo": null,
+   "status": "PENDENTE (sem selo)",
    "emUso": true,
    "senado": [],
    "pesquisa": "Planalto/SINJ-DF/STN conforme o assunto",
