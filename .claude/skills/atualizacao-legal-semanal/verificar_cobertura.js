@@ -6,7 +6,8 @@ global.window = global; global.document = { addEventListener() {} }; global.esc 
 (0, eval)(fs.readFileSync('js/edital.js', 'utf8') + ';global.ED=EDITAL');
 (0, eval)(fs.readFileSync('js/atualizacoes-legais.js', 'utf8') + ';global.AL=ATUALIZACOES_LEGAIS');
 const fo = JSON.parse(fs.readFileSync(path.join(__dirname, 'fontes_senado.json'), 'utf8'));
-const materias = [...new Set([...Object.keys(ED), ...(fo._materias_extras || [])])];
+let rel = []; try { rel = JSON.parse(fs.readFileSync('docs/relacao-conferencia-semanal.json', 'utf8')).materias.filter(m => m.emUso).map(m => m.materia); } catch (e) { console.log('(sem docs/relacao-conferencia-semanal.json: rode python3 tools/gerar_relacao_conferencia.py)'); }
+const materias = [...new Set([...Object.keys(ED), ...(fo._materias_extras || []), ...rel])];   // + matérias em uso do SEEC 2019 (relação semanal)
 const ontem = new Date(Date.now() - 86400000).toISOString().slice(0, 10); const desde = process.argv[2] || ontem;
 const pend = [];
 for (const m of materias) {
