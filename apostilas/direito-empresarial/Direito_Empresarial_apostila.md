@@ -43,7 +43,7 @@
 
 ### 1.1 Empresário
 
-⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.1%20Empres%C3%A1rio)
+⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C1.1%20Empres%C3%A1rio)
 
 **Resumo teórico**
 
@@ -191,7 +191,7 @@ Parágrafo único. Aplica-se o disposto no caput deste artigo à associação qu
 
 ### 1.1.1 Conceito, caracterização, inscrição, capacidade
 
-🟢 **3º nível — cobrança baixa** · 24 questões de prova real · ▲ 18 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.1.1%20Conceito%2C%20caracteriza%C3%A7%C3%A3o%2C%20inscri%C3%A7%C3%A3o%2C%20capacidade)
+🟢 **3º nível — cobrança baixa** · 24 questões de prova real · ▲ 18 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C1.1.1%20Conceito%2C%20caracteriza%C3%A7%C3%A3o%2C%20inscri%C3%A7%C3%A3o%2C%20capacidade)
 
 **Resumo teórico**
 
@@ -787,7 +787,7 @@ Parágrafo único. Aplica-se o disposto no caput deste artigo à associação qu
 
 ### 1.2 Institutos complementares
 
-⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.2%20Institutos%20complementares)
+⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C1.2%20Institutos%20complementares)
 
 **Resumo teórico**
 
@@ -859,7 +859,7 @@ Estabelecimento é todo complexo de bens organizado para o exercício da empresa
 
 ### 1.2.1 Nome empresarial, estabelecimento empresarial, escrituração
 
-⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.2.1%20Nome%20empresarial%2C%20estabelecimento%20empresarial%2C%20escritura%C3%A7%C3%A3o)
+⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C1.2.1%20Nome%20empresarial%2C%20estabelecimento%20empresarial%2C%20escritura%C3%A7%C3%A3o)
 
 **Resumo teórico**
 
@@ -936,7 +936,7 @@ O nome empresarial pode ser firma ou denominação. A firma do empresário indiv
 
 ### 1.2.2 Microempresa e empresa de pequeno porte
 
-⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.2.2%20Microempresa%20e%20empresa%20de%20pequeno%20porte)
+⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C1.2.2%20Microempresa%20e%20empresa%20de%20pequeno%20porte)
 
 **Resumo teórico**
 
@@ -1025,7 +1025,7 @@ II - no caso de ==empresa de pequeno porte==, aufira, em cada ano-calendário, =
 
 ### 1.2.3 Prepostos
 
-⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.2.3%20Prepostos)
+⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C1.2.3%20Prepostos)
 
 **Resumo teórico**
 
@@ -1094,7 +1094,7 @@ O preposto atua em nome do preponente, que é o empresário. O preposto não pod
 
 ### 1.2.4 Escrituração
 
-⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.2.4%20Escritura%C3%A7%C3%A3o)
+⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C1.2.4%20Escritura%C3%A7%C3%A3o)
 
 **Resumo teórico**
 
@@ -1166,7 +1166,7 @@ O empresário e a sociedade empresária devem seguir um sistema de contabilidade
 
 ### 2.1 Classificação dos títulos de crédito
 
-🟢 **3º nível — cobrança baixa** · 7 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.1%20Classifica%C3%A7%C3%A3o%20dos%20t%C3%ADtulos%20de%20cr%C3%A9dito)
+🟢 **3º nível — cobrança baixa** · 7 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C2.1%20Classifica%C3%A7%C3%A3o%20dos%20t%C3%ADtulos%20de%20cr%C3%A9dito)
 
 **Resumo teórico**
 
@@ -1276,7 +1276,7 @@ O título de crédito rege-se por princípios como a cartularidade, a literalida
 
 ### 2.2 Letra de câmbio
 
-🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 2 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.2%20Letra%20de%20c%C3%A2mbio)
+🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 2 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C2.2%20Letra%20de%20c%C3%A2mbio)
 
 **Resumo teórico**
 
@@ -1426,7 +1426,7 @@ A letra de câmbio é uma ordem de pagamento: o sacador manda o sacado pagar qua
 
 ### 2.3 Nota promissória
 
-🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.3%20Nota%20promiss%C3%B3ria)
+🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C2.3%20Nota%20promiss%C3%B3ria)
 
 **Resumo teórico**
 
@@ -1457,7 +1457,7 @@ A nota promissória é uma promessa de pagamento. O emitente se obriga diretamen
 
 ### 2.4 Cheque
 
-⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.4%20Cheque)
+⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C2.4%20Cheque)
 
 **Resumo teórico**
 
@@ -1596,7 +1596,7 @@ Parágrafo único - A ação de regresso de um obrigado ao pagamento do ==cheque
 
 ### 2.5 Duplicata
 
-🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.5%20Duplicata)
+🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C2.5%20Duplicata)
 
 **Resumo teórico**
 
@@ -1776,7 +1776,7 @@ III - divergência nos prazos ou nos preços ajustados.
 
 ### 2.6 Protesto
 
-🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 7 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.6%20Protesto)
+🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 7 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C2.6%20Protesto)
 
 **Resumo teórico**
 
@@ -2115,7 +2115,7 @@ Parágrafo único. Qualquer irregularidade formal observada pelo Tabelião obsta
 
 ### 3.1 Conceito de sociedades
 
-🟢 **3º nível — cobrança baixa** · 11 questões de prova real · ▲ 10 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.1%20Conceito%20de%20sociedades)
+🟢 **3º nível — cobrança baixa** · 11 questões de prova real · ▲ 10 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C3.1%20Conceito%20de%20sociedades)
 
 **Resumo teórico**
 
@@ -2384,7 +2384,7 @@ Parágrafo único. Independentemente de seu objeto, considera-se empresária a s
 
 ### 3.1.1 Sociedades simples e empresárias
 
-🟡 **2º nível — cobrança média** · 26 questões de prova real · ▲ 18 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.1.1%20Sociedades%20simples%20e%20empres%C3%A1rias)
+🟡 **2º nível — cobrança média** · 26 questões de prova real · ▲ 18 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C3.1.1%20Sociedades%20simples%20e%20empres%C3%A1rias)
 
 **Resumo teórico**
 
@@ -2691,7 +2691,7 @@ Parágrafo único. Sem prejuízo do direito de fiscalizar a gestão dos negócio
 
 ### 3.2 Sociedade limitada
 
-🟢 **3º nível — cobrança baixa** · 11 questões de prova real · ▲ 7 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.2%20Sociedade%20limitada)
+🟢 **3º nível — cobrança baixa** · 11 questões de prova real · ▲ 7 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C3.2%20Sociedade%20limitada)
 
 **Resumo teórico**
 
@@ -2825,7 +2825,7 @@ A sociedade limitada tem o capital dividido em quotas. Pode ser pluripessoal ou 
 
 ### 3.3 Sociedade anônima
 
-🔴 **1º nível — cobrança alta** · 73 questões de prova real · ▲ 56 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.3%20Sociedade%20an%C3%B4nima)
+🔴 **1º nível — cobrança alta** · 73 questões de prova real · ▲ 56 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C3.3%20Sociedade%20an%C3%B4nima)
 
 **Resumo teórico**
 
@@ -3356,7 +3356,7 @@ a) prioridade no recebimento dos dividendos mencionados neste inciso corresponde
 
 ### 3.4 Lei Federal nº 6.404/1976 e suas alterações
 
-🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 6 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.4%20Lei%20Federal%20n%C2%BA%206.404%2F1976%20e%20suas%20altera%C3%A7%C3%B5es)
+🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 6 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C3.4%20Lei%20Federal%20n%C2%BA%206.404%2F1976%20e%20suas%20altera%C3%A7%C3%B5es)
 
 **Resumo teórico**
 
@@ -3578,7 +3578,7 @@ Parágrafo único. O ==contrato== de ==consórcio== e suas alterações serão a
 
 ### 3.5 Operações societárias
 
-🟢 **3º nível — cobrança baixa** · 15 questões de prova real · ▲ 11 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.5%20Opera%C3%A7%C3%B5es%20societ%C3%A1rias)
+🟢 **3º nível — cobrança baixa** · 15 questões de prova real · ▲ 11 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C3.5%20Opera%C3%A7%C3%B5es%20societ%C3%A1rias)
 
 **Resumo teórico**
 
@@ -3959,7 +3959,7 @@ II - pela ==incorporação== ou ==fusão==, e pela ==cisão== com versão de tod
 
 ### 3.6 Dissolução e liquidação de sociedades
 
-🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.6%20Dissolu%C3%A7%C3%A3o%20e%20liquida%C3%A7%C3%A3o%20de%20sociedades)
+🟢 **3º nível — cobrança baixa** · 9 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C3.6%20Dissolu%C3%A7%C3%A3o%20e%20liquida%C3%A7%C3%A3o%20de%20sociedades)
 
 **Resumo teórico**
 
@@ -4334,7 +4334,7 @@ III - por decisão de autoridade administrativa competente, nos casos e na forma
 
 ### 4.1 Características
 
-⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.1%20Caracter%C3%ADsticas)
+⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C4.1%20Caracter%C3%ADsticas)
 
 **Resumo teórico**
 
@@ -4428,7 +4428,7 @@ Parágrafo único. Nas ==relações contratuais privadas==, prevalecerão o prin
 
 ### 4.2 Compra e venda mercantil
 
-🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.2%20Compra%20e%20venda%20mercantil)
+🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C4.2%20Compra%20e%20venda%20mercantil)
 
 **Resumo teórico**
 
@@ -4670,7 +4670,7 @@ Parágrafo único. O proponente pode conferir poderes ao agente para que este o 
 
 ### 4.3 Franquia (franchising)
 
-⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.3%20Franquia%20%28franchising%29)
+⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C4.3%20Franquia%20%28franchising%29)
 
 **Resumo teórico**
 
@@ -4807,7 +4807,7 @@ c) valor estimado das instalações, dos equipamentos e do estoque inicial e sua
 
 ### 4.4 Contratos bancários impróprios
 
-⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.4%20Contratos%20banc%C3%A1rios%20impr%C3%B3prios)
+⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C4.4%20Contratos%20banc%C3%A1rios%20impr%C3%B3prios)
 
 **Resumo teórico**
 
@@ -4883,7 +4883,7 @@ Contratos bancários impróprios são os que não envolvem intermediação do cr
 
 ### 4.4.1 Alienação fiduciária em garantia, arrendamento mercantil (leasing), faturização (factoring)
 
-🟢 **3º nível — cobrança baixa** · 1 questões de prova real · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4.4.1%20Aliena%C3%A7%C3%A3o%20fiduci%C3%A1ria%20em%20garantia%2C%20arrendamento%20mercantil%20%28leasing%29%2C%20faturiza%C3%A7%C3%A3o%20%28factoring%29)
+🟢 **3º nível — cobrança baixa** · 1 questões de prova real · 4 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C4.4.1%20Aliena%C3%A7%C3%A3o%20fiduci%C3%A1ria%20em%20garantia%2C%20arrendamento%20mercantil%20%28leasing%29%2C%20faturiza%C3%A7%C3%A3o%20%28factoring%29)
 
 **Resumo teórico**
 
@@ -4916,7 +4916,7 @@ Na alienação fiduciária em garantia, o devedor transfere ao credor a propried
 
 ### 5.1 Lei Federal nº 11.101/2005 e suas alterações
 
-⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.1%20Lei%20Federal%20n%C2%BA%2011.101%2F2005%20e%20suas%20altera%C3%A7%C3%B5es)
+⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C5.1%20Lei%20Federal%20n%C2%BA%2011.101%2F2005%20e%20suas%20altera%C3%A7%C3%B5es)
 
 **Resumo teórico**
 
@@ -5102,7 +5102,7 @@ III - garantia da integralidade do pagamento dos créditos trabalhistas. (Parág
 
 ### 5.2 Teoria geral do direito falimentar
 
-⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5.2%20Teoria%20geral%20do%20direito%20falimentar)
+⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C5.2%20Teoria%20geral%20do%20direito%20falimentar)
 
 **Resumo teórico**
 
@@ -5249,7 +5249,7 @@ d) (Alínea acrescida pela Lei Complementar nº 147, de 7/8/2014, e revogada pel
 
 ### 6 O comércio eletrônico
 
-⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C6%20O%20com%C3%A9rcio%20eletr%C3%B4nico)
+⚪ **Questões Inéditas** · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Direito%20Empresarial%7C%7C6%20O%20com%C3%A9rcio%20eletr%C3%B4nico)
 
 **Resumo teórico**
 

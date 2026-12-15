@@ -41,7 +41,7 @@
 
 ### 1 Composição, Conselheiros e Auditores
 
-🔴 **1º nível — cobrança alta** · 46 questões de prova real · ▲ 19 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CComposi%C3%A7%C3%A3o%2C%20Conselheiros%20e%20Auditores)
+🔴 **1º nível — cobrança alta** · 46 questões de prova real · ▲ 19 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Reg.%20Interno%7C%7CComposi%C3%A7%C3%A3o%2C%20Conselheiros%20e%20Auditores)
 
 **Resumo teórico**
 
@@ -454,7 +454,7 @@ Parágrafo único. A preferência dos ==Auditores== será determinada, sucessiva
 
 ### 2 Competência e Atribuições do TCDF
 
-🟡 **2º nível — cobrança média** · 28 questões de prova real · ▲ 10 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CCompet%C3%AAncia%20e%20Atribui%C3%A7%C3%B5es%20do%20TCDF)
+🟡 **2º nível — cobrança média** · 28 questões de prova real · ▲ 10 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Reg.%20Interno%7C%7CCompet%C3%AAncia%20e%20Atribui%C3%A7%C3%B5es%20do%20TCDF)
 
 **Resumo teórico**
 
@@ -881,7 +881,7 @@ XI - decidir as questões administrativas ou, quando considerá-las relevantes, 
 
 ### 3 Ministério Público de Contas (MP/TCDF)
 
-🟢 **3º nível — cobrança baixa** · 15 questões de prova real · ▲ 9 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CMinist%C3%A9rio%20P%C3%BAblico%20de%20Contas%20%28MP%2FTCDF%29)
+🟢 **3º nível — cobrança baixa** · 15 questões de prova real · ▲ 9 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Reg.%20Interno%7C%7CMinist%C3%A9rio%20P%C3%BAblico%20de%20Contas%20%28MP%2FTCDF%29)
 
 **Resumo teórico**
 
@@ -1086,7 +1086,7 @@ III - superveniência de documento novo com eficácia sobre a prova produzida.
 
 ### 4 Processo, Fiscalização e Sanções
 
-🟢 **3º nível — cobrança baixa** · 16 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CProcesso%2C%20Fiscaliza%C3%A7%C3%A3o%20e%20San%C3%A7%C3%B5es)
+🟢 **3º nível — cobrança baixa** · 16 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Reg.%20Interno%7C%7CProcesso%2C%20Fiscaliza%C3%A7%C3%A3o%20e%20San%C3%A7%C3%B5es)
 
 **Resumo teórico**
 
@@ -1428,7 +1428,7 @@ VII – reincidência no descumprimento de determinação do Tribunal.
 
 ### 5 Composição, organização e eleição dos dirigentes
 
-🟢 **3º nível — cobrança baixa** · 6 questões de prova real · ▲ 6 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CComposi%C3%A7%C3%A3o%2C%20organiza%C3%A7%C3%A3o%20e%20elei%C3%A7%C3%A3o%20dos%20dirigentes)
+🟢 **3º nível — cobrança baixa** · 6 questões de prova real · ▲ 6 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Reg.%20Interno%7C%7CComposi%C3%A7%C3%A3o%2C%20organiza%C3%A7%C3%A3o%20e%20elei%C3%A7%C3%A3o%20dos%20dirigentes)
 
 **Resumo teórico**
 
@@ -1643,7 +1643,7 @@ Parágrafo único. Quando no exercício regular das demais atribuições de seu 
 
 ### 6 Serviços Auxiliares e Servidores
 
-🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 7 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CServi%C3%A7os%20Auxiliares%20e%20Servidores)
+🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 7 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Reg.%20Interno%7C%7CServi%C3%A7os%20Auxiliares%20e%20Servidores)
 
 **Resumo teórico**
 
@@ -1953,7 +1953,7 @@ IV – guardar sigilo sobre dados e informações obtidos em decorrência do exe
 
 ### 7 Conselheiros: vedações, ausências e impedimentos
 
-🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CConselheiros%3A%20veda%C3%A7%C3%B5es%2C%20aus%C3%AAncias%20e%20impedimentos)
+🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Reg.%20Interno%7C%7CConselheiros%3A%20veda%C3%A7%C3%B5es%2C%20aus%C3%AAncias%20e%20impedimentos)
 
 **Resumo teórico**
 
@@ -2087,7 +2087,7 @@ Parágrafo único. O cargo de Conselheiro, no caso de vacância, será exercido,
 
 ### 8 Comunicação das decisões
 
-🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CComunica%C3%A7%C3%A3o%20das%20decis%C3%B5es)
+🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Reg.%20Interno%7C%7CComunica%C3%A7%C3%A3o%20das%20decis%C3%B5es)
 
 **Resumo teórico**
 
@@ -2162,7 +2162,7 @@ II – consideram-se realizadas as notificações pela publicação no Diário O
 
 ### 9 Processo Normativo e Jurisprudência
 
-🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 4 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CProcesso%20Normativo%20e%20Jurisprud%C3%AAncia)
+🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 4 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Reg.%20Interno%7C%7CProcesso%20Normativo%20e%20Jurisprud%C3%AAncia)
 
 **Resumo teórico**
 
@@ -2421,7 +2421,7 @@ Parágrafo único. Ficarão vagos, com nota de cancelamento, os números dos enu
 
 ### 10 Plenário e Eleições
 
-🟢 **3º nível — cobrança baixa** · 16 questões de prova real · ▲ 7 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CPlen%C3%A1rio%20e%20Elei%C3%A7%C3%B5es)
+🟢 **3º nível — cobrança baixa** · 16 questões de prova real · ▲ 7 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Reg.%20Interno%7C%7CPlen%C3%A1rio%20e%20Elei%C3%A7%C3%B5es)
 
 **Resumo teórico**
 
@@ -2787,7 +2787,7 @@ Parágrafo único. Nas sessões reservadas serão julgados processos cuja preser
 
 ### 11 Competências da Cúpula Diretiva
 
-🟡 **2º nível — cobrança média** · 24 questões de prova real · ▲ 12 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CCompet%C3%AAncias%20da%20C%C3%BApula%20Diretiva)
+🟡 **2º nível — cobrança média** · 24 questões de prova real · ▲ 12 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Reg.%20Interno%7C%7CCompet%C3%AAncias%20da%20C%C3%BApula%20Diretiva)
 
 **Resumo teórico**
 
@@ -3120,7 +3120,7 @@ Parágrafo único. Se o ==Conselheiro== escolhido se declarar impedido ou em sus
 
 ### 12 Ordem dos Trabalhos e Sessões
 
-🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7COrdem%20dos%20Trabalhos%20e%20Sess%C3%B5es)
+🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Reg.%20Interno%7C%7COrdem%20dos%20Trabalhos%20e%20Sess%C3%B5es)
 
 **Resumo teórico**
 
@@ -3352,7 +3352,7 @@ Iniciada a fase de julgamento, os processos são relatados primeiro pelos Consel
 
 ### 13 Discussão, Votação e Decisões
 
-🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 12 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CDiscuss%C3%A3o%2C%20Vota%C3%A7%C3%A3o%20e%20Decis%C3%B5es)
+🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 12 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Reg.%20Interno%7C%7CDiscuss%C3%A3o%2C%20Vota%C3%A7%C3%A3o%20e%20Decis%C3%B5es)
 
 **Resumo teórico**
 
@@ -3667,7 +3667,7 @@ V - agravo.
 
 ### 14 Recursos e Reconsideração
 
-🟢 **3º nível — cobrança baixa** · 8 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CRecursos%20e%20Reconsidera%C3%A7%C3%A3o)
+🟢 **3º nível — cobrança baixa** · 8 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Reg.%20Interno%7C%7CRecursos%20e%20Reconsidera%C3%A7%C3%A3o)
 
 **Resumo teórico**
 
@@ -3953,7 +3953,7 @@ Parágrafo único. Não se conhecerá de recurso de reconsideração quando inte
 
 ### 15 Impedimento e Suspeição
 
-🟢 **3º nível — cobrança baixa** · 2 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CImpedimento%20e%20Suspei%C3%A7%C3%A3o)
+🟢 **3º nível — cobrança baixa** · 2 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Reg.%20Interno%7C%7CImpedimento%20e%20Suspei%C3%A7%C3%A3o)
 
 **Resumo teórico**
 
@@ -4118,7 +4118,7 @@ II - a parte que a alega houver praticado ato que signifique manifesta aceitaç�
 
 ### 16 Prazos Regimentais
 
-🟢 **3º nível — cobrança baixa** · 4 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CPrazos%20Regimentais)
+🟢 **3º nível — cobrança baixa** · 4 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Reg.%20Interno%7C%7CPrazos%20Regimentais)
 
 **Resumo teórico**
 

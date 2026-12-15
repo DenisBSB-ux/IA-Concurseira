@@ -18,7 +18,7 @@
 
 ### 1.1–1.2 Seguridade social: origem, conceito e princípios
 
-🟢 **3º nível — cobrança baixa** · 24 questões de prova real · ▲ 22 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.1%E2%80%931.2%20Seguridade%20social%3A%20origem%2C%20conceito%20e%20princ%C3%ADpios)
+🟢 **3º nível — cobrança baixa** · 24 questões de prova real · ▲ 22 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Previdenci%C3%A1rio%7C%7C1.1%E2%80%931.2%20Seguridade%20social%3A%20origem%2C%20conceito%20e%20princ%C3%ADpios)
 
 **Resumo teórico**
 
@@ -544,7 +544,7 @@ Parágrafo único. (Revogado pela Medida Provisória nº 871, de 18/1/2019, conv
 
 ### 1.3–1.4 RGPS (CF art. 201; Leis 8.212 e 8.213)
 
-🔴 **1º nível — cobrança alta** · 74 questões de prova real · ▲ 72 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.3%E2%80%931.4%20RGPS%20%28CF%20art.%20201%3B%20Leis%208.212%20e%208.213%29)
+🔴 **1º nível — cobrança alta** · 74 questões de prova real · ▲ 72 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Previdenci%C3%A1rio%7C%7C1.3%E2%80%931.4%20RGPS%20%28CF%20art.%20201%3B%20Leis%208.212%20e%208.213%29)
 
 **Resumo teórico**
 
@@ -1150,7 +1150,7 @@ III - no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e
 
 ### 1.5 RPPS (CF art. 40; Lei 9.717/1998)
 
-🟢 **3º nível — cobrança baixa** · 28 questões de prova real · ▲ 26 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.5%20RPPS%20%28CF%20art.%2040%3B%20Lei%209.717%2F1998%29)
+🟢 **3º nível — cobrança baixa** · 28 questões de prova real · ▲ 26 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Previdenci%C3%A1rio%7C%7C1.5%20RPPS%20%28CF%20art.%2040%3B%20Lei%209.717%2F1998%29)
 
 **Resumo teórico**
 
@@ -1554,7 +1554,7 @@ I - a natureza pública das unidades gestoras desses regimes e dos recursos apli
 
 ### 2.1 RPPS/DF (LCDF nº 769/2008)
 
-🟢 **3º nível — cobrança baixa** · 40 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2.1%20RPPS%2FDF%20%28LCDF%20n%C2%BA%20769%2F2008%29)
+🟢 **3º nível — cobrança baixa** · 40 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Previdenci%C3%A1rio%7C%7C2.1%20RPPS%2FDF%20%28LCDF%20n%C2%BA%20769%2F2008%29)
 
 **Resumo teórico**
 
@@ -2128,7 +2128,7 @@ Parágrafo único. O segurado pode renunciar a qualquer dos benefícios previsto
 
 ### 3.1–3.2 Previdência complementar (LC 108 e LC 109/2001)
 
-🟡 **2º nível — cobrança média** · 48 questões de prova real · ▲ 37 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.1%E2%80%933.2%20Previd%C3%AAncia%20complementar%20%28LC%20108%20e%20LC%20109%2F2001%29)
+🟡 **2º nível — cobrança média** · 48 questões de prova real · ▲ 37 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Previdenci%C3%A1rio%7C%7C3.1%E2%80%933.2%20Previd%C3%AAncia%20complementar%20%28LC%20108%20e%20LC%20109%2F2001%29)
 
 **Resumo teórico**
 
@@ -2550,7 +2550,7 @@ II - coletivos, quando tenham por objetivo garantir benefícios previdenciários
 
 ### 3.3 Previdência complementar do DF (LCDF nº 932/2017)
 
-🟢 **3º nível — cobrança baixa** · 19 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3.3%20Previd%C3%AAncia%20complementar%20do%20DF%20%28LCDF%20n%C2%BA%20932%2F2017%29)
+🟢 **3º nível — cobrança baixa** · 19 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Previdenci%C3%A1rio%7C%7C3.3%20Previd%C3%AAncia%20complementar%20do%20DF%20%28LCDF%20n%C2%BA%20932%2F2017%29)
 
 **Resumo teórico**
 

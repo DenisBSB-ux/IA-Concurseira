@@ -29,7 +29,7 @@
 
 ### 1 Disposições preliminares (arts. 1º a 3º)
 
-🟢 **3º nível — cobrança baixa** · 2 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CDisposi%C3%A7%C3%B5es%20preliminares%20%28arts.%201%C2%BA%20a%203%C2%BA%29)
+🟢 **3º nível — cobrança baixa** · 2 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=RJU%20LC840%7C%7CDisposi%C3%A7%C3%B5es%20preliminares%20%28arts.%201%C2%BA%20a%203%C2%BA%29)
 
 **Resumo teórico**
 
@@ -99,7 +99,7 @@ Parágrafo único. Os cargos públicos são criados por lei, com denominação p
 
 ### 2 Cargos públicos e funções de confiança (arts. 4º a 54)
 
-🔴 **1º nível — cobrança alta** · 57 questões de prova real · ▲ 15 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CCargos%20p%C3%BAblicos%20e%20fun%C3%A7%C3%B5es%20de%20confian%C3%A7a%20%28arts.%204%C2%BA%20a%2054%29)
+🔴 **1º nível — cobrança alta** · 57 questões de prova real · ▲ 15 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=RJU%20LC840%7C%7CCargos%20p%C3%BAblicos%20e%20fun%C3%A7%C3%B5es%20de%20confian%C3%A7a%20%28arts.%204%C2%BA%20a%2054%29)
 
 **Resumo teórico**
 
@@ -509,7 +509,7 @@ IV – licença para o serviço militar.
 
 ### 3 Direitos (arts. 66 a 179)
 
-🔴 **1º nível — cobrança alta** · 43 questões de prova real · ▲ 11 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CDireitos%20%28arts.%2066%20a%20179%29)
+🔴 **1º nível — cobrança alta** · 43 questões de prova real · ▲ 11 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=RJU%20LC840%7C%7CDireitos%20%28arts.%2066%20a%20179%29)
 
 **Resumo teórico**
 
@@ -997,7 +997,7 @@ IV – indenizações.
 
 ### 4 Deveres (art. 180)
 
-🟢 **3º nível — cobrança baixa** · 5 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CDeveres%20%28art.%20180%29)
+🟢 **3º nível — cobrança baixa** · 5 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=RJU%20LC840%7C%7CDeveres%20%28art.%20180%29)
 
 **Resumo teórico**
 
@@ -1109,7 +1109,7 @@ c) as ==requisições== para a defesa da administração pública.
 
 ### 5 Regime disciplinar (arts. 181 a 210)
 
-🔴 **1º nível — cobrança alta** · 53 questões de prova real · ▲ 16 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CRegime%20disciplinar%20%28arts.%20181%20a%20210%29)
+🔴 **1º nível — cobrança alta** · 53 questões de prova real · ▲ 16 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=RJU%20LC840%7C%7CRegime%20disciplinar%20%28arts.%20181%20a%20210%29)
 
 **Resumo teórico**
 
@@ -1690,7 +1690,7 @@ II – o servidor fica obrigado a cumprir integralmente a jornada de trabalho a 
 
 ### 6 Processos de apuração de infração disciplinar (arts. 211 a 267)
 
-🟡 **2º nível — cobrança média** · 27 questões de prova real · ▲ 7 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CProcessos%20de%20apura%C3%A7%C3%A3o%20de%20infra%C3%A7%C3%A3o%20disciplinar%20%28arts.%20211%20a%20267%29)
+🟡 **2º nível — cobrança média** · 27 questões de prova real · ▲ 7 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=RJU%20LC840%7C%7CProcessos%20de%20apura%C3%A7%C3%A3o%20de%20infra%C3%A7%C3%A3o%20disciplinar%20%28arts.%20211%20a%20267%29)
 
 **Resumo teórico**
 
@@ -2176,7 +2176,7 @@ II – apurar a materialidade de infração disciplinar sobre a qual haja apenas
 
 ### 7 Carreiras, regime e jornada de trabalho (arts. 55 a 65)
 
-🟢 **3º nível — cobrança baixa** · 12 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CCarreiras%2C%20regime%20e%20jornada%20de%20trabalho%20%28arts.%2055%20a%2065%29)
+🟢 **3º nível — cobrança baixa** · 12 questões de prova real · ▲ 2 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=RJU%20LC840%7C%7CCarreiras%2C%20regime%20e%20jornada%20de%20trabalho%20%28arts.%2055%20a%2065%29)
 
 **Resumo teórico**
 
@@ -2535,7 +2535,7 @@ b) falecimento do cônjuge, companheiro, parceiro homoafetivo, pai, mãe, padras
 
 ### 8 Seguridade social (arts. 268 a 277)
 
-🟢 **3º nível — cobrança baixa** · 12 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CSeguridade%20social%20%28arts.%20268%20a%20277%29)
+🟢 **3º nível — cobrança baixa** · 12 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=RJU%20LC840%7C%7CSeguridade%20social%20%28arts.%20268%20a%20277%29)
 
 **Resumo teórico**
 
@@ -2848,7 +2848,7 @@ II – à totalidade da remuneração do servidor no cargo efetivo na data anter
 
 ### 9 Disposições finais e transitórias (arts. 278 a 295)
 
-🟢 **3º nível — cobrança baixa** · 10 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CDisposi%C3%A7%C3%B5es%20finais%20e%20transit%C3%B3rias%20%28arts.%20278%20a%20295%29)
+🟢 **3º nível — cobrança baixa** · 10 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=RJU%20LC840%7C%7CDisposi%C3%A7%C3%B5es%20finais%20e%20transit%C3%B3rias%20%28arts.%20278%20a%20295%29)
 
 **Resumo teórico**
 
@@ -3088,7 +3088,7 @@ II – concessão de medalha, diploma de honra ao mérito, condecoração e ==el
 
 ### 10 CF/88 arts. 37 a 41 (servidores públicos)
 
-🟢 **3º nível — cobrança baixa** · 20 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7CCF%2F88%20arts.%2037%20a%2041%20%28servidores%20p%C3%BAblicos%29)
+🟢 **3º nível — cobrança baixa** · 20 questões de prova real · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=RJU%20LC840%7C%7CCF%2F88%20arts.%2037%20a%2041%20%28servidores%20p%C3%BAblicos%29)
 
 **Resumo teórico**
 

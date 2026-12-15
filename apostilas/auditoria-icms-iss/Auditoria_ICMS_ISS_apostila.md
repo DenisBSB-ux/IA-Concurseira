@@ -96,7 +96,7 @@
 
 ### 1 Noções gerais sobre auditoria: conceituação e objetivos
 
-🟡 **2º nível — cobrança média** · 42 questões de prova real · ▲ 42 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1%20No%C3%A7%C3%B5es%20gerais%20sobre%20auditoria%3A%20conceitua%C3%A7%C3%A3o%20e%20objetivos)
+🟡 **2º nível — cobrança média** · 42 questões de prova real · ▲ 42 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C1%20No%C3%A7%C3%B5es%20gerais%20sobre%20auditoria%3A%20conceitua%C3%A7%C3%A3o%20e%20objetivos)
 
 **Resumo teórico**
 
@@ -259,7 +259,7 @@ Se o auditor não obteve evidência de auditoria apropriada e suficiente quanto 
 
 ### 2 Distinção entre auditoria interna, independente e auditoria tributária
 
-🔴 **1º nível — cobrança alta** · 65 questões de prova real · ▲ 65 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C2%20Distin%C3%A7%C3%A3o%20entre%20auditoria%20interna%2C%20independente%20e%20auditoria%20tribut%C3%A1ria)
+🔴 **1º nível — cobrança alta** · 65 questões de prova real · ▲ 65 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C2%20Distin%C3%A7%C3%A3o%20entre%20auditoria%20interna%2C%20independente%20e%20auditoria%20tribut%C3%A1ria)
 
 **Resumo teórico**
 
@@ -378,7 +378,7 @@ O auditor deve obter entendimento do ambiente de controles relevante para a prep
 
 ### 3 Desenvolvimento do plano de auditoria
 
-🔴 **1º nível — cobrança alta** · 70 questões de prova real · ▲ 70 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C3%20Desenvolvimento%20do%20plano%20de%20auditoria)
+🔴 **1º nível — cobrança alta** · 70 questões de prova real · ▲ 70 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C3%20Desenvolvimento%20do%20plano%20de%20auditoria)
 
 **Resumo teórico**
 
@@ -640,7 +640,7 @@ O auditor deve planejar e realizar procedimentos de avaliação de riscos para o
 
 ### 4 Procedimentos de auditoria e suas aplicações
 
-🔴 **1º nível — cobrança alta** · 61 questões de prova real · ▲ 61 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C4%20Procedimentos%20de%20auditoria%20e%20suas%20aplica%C3%A7%C3%B5es)
+🔴 **1º nível — cobrança alta** · 61 questões de prova real · ▲ 61 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C4%20Procedimentos%20de%20auditoria%20e%20suas%20aplica%C3%A7%C3%B5es)
 
 **Resumo teórico**
 
@@ -801,7 +801,7 @@ Se o auditor planeja usar evidência de auditoria a respeito da efetividade oper
 
 ### 5 Amostragem em Auditoria
 
-🟢 **3º nível — cobrança baixa** · 23 questões de prova real · ▲ 23 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C5%20Amostragem%20em%20Auditoria)
+🟢 **3º nível — cobrança baixa** · 23 questões de prova real · ▲ 23 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C5%20Amostragem%20em%20Auditoria)
 
 **Resumo teórico**
 
@@ -880,7 +880,7 @@ Ao definir os testes de controles e os ==testes de detalhes==, o auditor deve de
 
 ### 6 Testes de Observância
 
-🟢 **3º nível — cobrança baixa** · 14 questões de prova real · ▲ 14 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C6%20Testes%20de%20Observ%C3%A2ncia)
+🟢 **3º nível — cobrança baixa** · 14 questões de prova real · ▲ 14 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C6%20Testes%20de%20Observ%C3%A2ncia)
 
 **Resumo teórico**
 
@@ -1114,7 +1114,7 @@ Ao planejar e executar os ==testes de controle==, o auditor deve:
 
 ### 7 Testes substantivos
 
-🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 10 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C7%20Testes%20substantivos)
+🟢 **3º nível — cobrança baixa** · 10 questões de prova real · ▲ 10 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C7%20Testes%20substantivos)
 
 **Resumo teórico**
 
@@ -1263,7 +1263,7 @@ Para fins das normas de auditoria, os termos abaixo têm os seguintes significad
 
 ### 8 Testes para subavaliação e testes para superavaliação
 
-🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 2 de 2024–26 · 8 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C8%20Testes%20para%20subavalia%C3%A7%C3%A3o%20e%20testes%20para%20superavalia%C3%A7%C3%A3o)
+🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 2 de 2024–26 · 8 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C8%20Testes%20para%20subavalia%C3%A7%C3%A3o%20e%20testes%20para%20superavalia%C3%A7%C3%A3o)
 
 **Resumo teórico**
 
@@ -1496,7 +1496,7 @@ Ao planejar procedimentos adicionais de auditoria a serem realizados, o auditor 
 
 ### 9 Evidências de auditoria
 
-🟡 **2º nível — cobrança média** · 29 questões de prova real · ▲ 29 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C9%20Evid%C3%AAncias%20de%20auditoria)
+🟡 **2º nível — cobrança média** · 29 questões de prova real · ▲ 29 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C9%20Evid%C3%AAncias%20de%20auditoria)
 
 **Resumo teórico**
 
@@ -1822,7 +1822,7 @@ Ao obter ==evidência== de auditoria relacionada com os riscos de distorção re
 
 ### 10 Identificação de fraudes na escrita contábil
 
-🟢 **3º nível — cobrança baixa** · 18 questões de prova real · ▲ 18 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C10%20Identifica%C3%A7%C3%A3o%20de%20fraudes%20na%20escrita%20cont%C3%A1bil)
+🟢 **3º nível — cobrança baixa** · 18 questões de prova real · ▲ 18 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C10%20Identifica%C3%A7%C3%A3o%20de%20fraudes%20na%20escrita%20cont%C3%A1bil)
 
 **Resumo teórico**
 
@@ -2094,7 +2094,7 @@ As distorções nas demonstrações contábeis podem originar-se de ==fraude== o
 
 ### 11 Demonstrações contábeis sujeitas a auditoria
 
-🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 13 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C11%20Demonstra%C3%A7%C3%B5es%20cont%C3%A1beis%20sujeitas%20a%20auditoria)
+🟢 **3º nível — cobrança baixa** · 13 questões de prova real · ▲ 13 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C11%20Demonstra%C3%A7%C3%B5es%20cont%C3%A1beis%20sujeitas%20a%20auditoria)
 
 **Resumo teórico**
 
@@ -2182,7 +2182,7 @@ O auditor deve revisar o resultado das estimativas contábeis anteriores ou, qua
 
 ### 12 Auditoria no ativo circulante: recomposição contábil do fluxo de caixa da empresa
 
-🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C12%20Auditoria%20no%20ativo%20circulante%3A%20recomposi%C3%A7%C3%A3o%20cont%C3%A1bil%20do%20fluxo%20de%20caixa%20da%20empresa)
+🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C12%20Auditoria%20no%20ativo%20circulante%3A%20recomposi%C3%A7%C3%A3o%20cont%C3%A1bil%20do%20fluxo%20de%20caixa%20da%20empresa)
 
 **Resumo teórico**
 
@@ -2343,7 +2343,7 @@ A NBC TA 500, item A5, indica que a confiabilidade da evidência de auditoria é
 
 ### 13 Identificação de saldo credor na conta caixa por falta de emissão de documentos fiscais
 
-🟢 **3º nível — cobrança baixa** · 5 questões de prova real · ▲ 5 de 2024–26 · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C13%20Identifica%C3%A7%C3%A3o%20de%20saldo%20credor%20na%20conta%20caixa%20por%20falta%20de%20emiss%C3%A3o%20de%20documentos%20fiscais)
+🟢 **3º nível — cobrança baixa** · 5 questões de prova real · ▲ 5 de 2024–26 · 5 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C13%20Identifica%C3%A7%C3%A3o%20de%20saldo%20credor%20na%20conta%20caixa%20por%20falta%20de%20emiss%C3%A3o%20de%20documentos%20fiscais)
 
 **Resumo teórico**
 
@@ -2522,7 +2522,7 @@ Devido à importância das limitações inerentes de uma auditoria na medida em 
 
 ### 14 Suprimento das disponibilidades sem que haja comprovação quanto à efetiva entrega dos recursos financeiros: aumento do capital social, adiantamentos d
 
-🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C14%20Suprimento%20das%20disponibilidades%20sem%20que%20haja%20comprova%C3%A7%C3%A3o%20quanto%20%C3%A0%20efetiva%20entrega%20dos%20recursos%20financeiros%3A%20aumento%20do%20capital%20social%2C%20adiantamentos%20d)
+🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C14%20Suprimento%20das%20disponibilidades%20sem%20que%20haja%20comprova%C3%A7%C3%A3o%20quanto%20%C3%A0%20efetiva%20entrega%20dos%20recursos%20financeiros%3A%20aumento%20do%20capital%20social%2C%20adiantamentos%20d)
 
 **Resumo teórico**
 
@@ -2790,7 +2790,7 @@ O auditor deve fazer indagações junto à ==administração== sobre:
 
 ### 15 Aquisições de mercadorias, bens, serviços e outros ativos não contabilizados e sem comprovação da origem do numerário
 
-🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 7 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C15%20Aquisi%C3%A7%C3%B5es%20de%20mercadorias%2C%20bens%2C%20servi%C3%A7os%20e%20outros%20ativos%20n%C3%A3o%20contabilizados%20e%20sem%20comprova%C3%A7%C3%A3o%20da%20origem%20do%20numer%C3%A1rio)
+🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 7 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C15%20Aquisi%C3%A7%C3%B5es%20de%20mercadorias%2C%20bens%2C%20servi%C3%A7os%20e%20outros%20ativos%20n%C3%A3o%20contabilizados%20e%20sem%20comprova%C3%A7%C3%A3o%20da%20origem%20do%20numer%C3%A1rio)
 
 **Resumo teórico**
 
@@ -2930,7 +2930,7 @@ Embora o risco de não detectar uma distorção relevante decorrente de fraude s
 
 ### 16 Baixa fictícia de títulos não recebidos
 
-🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 2 de 2024–26 · 8 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C16%20Baixa%20fict%C3%ADcia%20de%20t%C3%ADtulos%20n%C3%A3o%20recebidos)
+🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 2 de 2024–26 · 8 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C16%20Baixa%20fict%C3%ADcia%20de%20t%C3%ADtulos%20n%C3%A3o%20recebidos)
 
 **Resumo teórico**
 
@@ -3138,7 +3138,7 @@ Se o auditor determinou que uma resposta a uma solicitação de confirmação po
 
 ### 17 Cotejamento de recebíveis com os registros contábeis de receitas
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C17%20Cotejamento%20de%20receb%C3%ADveis%20com%20os%20registros%20cont%C3%A1beis%20de%20receitas)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C17%20Cotejamento%20de%20receb%C3%ADveis%20com%20os%20registros%20cont%C3%A1beis%20de%20receitas)
 
 **Resumo teórico**
 
@@ -3397,7 +3397,7 @@ Se o auditor determinou que uma resposta a uma solicitação de confirmação po
 
 ### 18 Auditoria no ativo não circulante: superavaliação dos custos de estoque
 
-🟢 **3º nível — cobrança baixa** · 7 questões de prova real · ▲ 7 de 2024–26 · 3 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C18%20Auditoria%20no%20ativo%20n%C3%A3o%20circulante%3A%20superavalia%C3%A7%C3%A3o%20dos%20custos%20de%20estoque)
+🟢 **3º nível — cobrança baixa** · 7 questões de prova real · ▲ 7 de 2024–26 · 3 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C18%20Auditoria%20no%20ativo%20n%C3%A3o%20circulante%3A%20superavalia%C3%A7%C3%A3o%20dos%20custos%20de%20estoque)
 
 **Resumo teórico**
 
@@ -3578,7 +3578,7 @@ Se o acompanhamento da ==contagem física== dos ==estoques== for ==impraticável
 
 ### 19 Auditoria no ativo realizável a longo prazo: identificação de origens de recursos fictícias
 
-🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 2 de 2024–26 · 8 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C19%20Auditoria%20no%20ativo%20realiz%C3%A1vel%20a%20longo%20prazo%3A%20identifica%C3%A7%C3%A3o%20de%20origens%20de%20recursos%20fict%C3%ADcias)
+🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 2 de 2024–26 · 8 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C19%20Auditoria%20no%20ativo%20realiz%C3%A1vel%20a%20longo%20prazo%3A%20identifica%C3%A7%C3%A3o%20de%20origens%20de%20recursos%20fict%C3%ADcias)
 
 **Resumo teórico**
 
@@ -3807,7 +3807,7 @@ Além disso, o entendimento dos relacionamentos e das transações com ==partes 
 
 ### 20 Auditoria no ativo imobilizado: ativos ocultos
 
-🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 7 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C20%20Auditoria%20no%20ativo%20imobilizado%3A%20ativos%20ocultos)
+🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 7 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C20%20Auditoria%20no%20ativo%20imobilizado%3A%20ativos%20ocultos)
 
 **Resumo teórico**
 
@@ -3985,7 +3985,7 @@ Esta Norma requer a avaliação separada do risco inerente para fins da avaliaç
 
 ### 21 Alienação fictícia de bens
 
-🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 7 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C21%20Aliena%C3%A7%C3%A3o%20fict%C3%ADcia%20de%20bens)
+🟢 **3º nível — cobrança baixa** · 3 questões de prova real · ▲ 3 de 2024–26 · 7 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C21%20Aliena%C3%A7%C3%A3o%20fict%C3%ADcia%20de%20bens)
 
 **Resumo teórico**
 
@@ -4179,7 +4179,7 @@ Devido às limitações inerentes em uma auditoria, há um risco inevitável de 
 
 ### 22 Auditoria no ativo intangível
 
-🟡 **2º nível — cobrança média** · 43 questões de prova real · ▲ 43 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C22%20Auditoria%20no%20ativo%20intang%C3%ADvel)
+🟡 **2º nível — cobrança média** · 43 questões de prova real · ▲ 43 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C22%20Auditoria%20no%20ativo%20intang%C3%ADvel)
 
 **Resumo teórico**
 
@@ -4234,7 +4234,7 @@ O ativo intangível é reconhecido quando há benefícios econômicos futuros pr
 
 ### 23 Auditoria no passivo circulante de curto prazo
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C23%20Auditoria%20no%20passivo%20circulante%20de%20curto%20prazo)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C23%20Auditoria%20no%20passivo%20circulante%20de%20curto%20prazo)
 
 **Resumo teórico**
 
@@ -4458,7 +4458,7 @@ O auditor independente deve executar procedimentos de auditoria desenhados para 
 
 ### 24 Passivos fictícios
 
-🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C24%20Passivos%20fict%C3%ADcios)
+🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C24%20Passivos%20fict%C3%ADcios)
 
 **Resumo teórico**
 
@@ -4690,7 +4690,7 @@ Esta Norma trata do uso de procedimentos de ==confirmação externa== pelo audit
 
 ### 25 Identificação de passivos já pagos e não baixados
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C25%20Identifica%C3%A7%C3%A3o%20de%20passivos%20j%C3%A1%20pagos%20e%20n%C3%A3o%20baixados)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C25%20Identifica%C3%A7%C3%A3o%20de%20passivos%20j%C3%A1%20pagos%20e%20n%C3%A3o%20baixados)
 
 **Resumo teórico**
 
@@ -4933,7 +4933,7 @@ O auditor independente deve executar procedimentos de auditoria desenhados para 
 
 ### 26 Auditoria no passivo não circulante
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C26%20Auditoria%20no%20passivo%20n%C3%A3o%20circulante)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C26%20Auditoria%20no%20passivo%20n%C3%A3o%20circulante)
 
 **Resumo teórico**
 
@@ -5119,7 +5119,7 @@ O auditor deve solicitar à ==administração== que forneça ==representação f
 
 ### 27 Auditoria no patrimônio líquido
 
-🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 2 de 2024–26 · 8 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C27%20Auditoria%20no%20patrim%C3%B4nio%20l%C3%ADquido)
+🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 2 de 2024–26 · 8 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C27%20Auditoria%20no%20patrim%C3%B4nio%20l%C3%ADquido)
 
 **Resumo teórico**
 
@@ -5275,7 +5275,7 @@ O auditor deve solicitar à ==administração== que forneça ==representação f
 
 ### 28 Contabilização de reservas
 
-🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C28%20Contabiliza%C3%A7%C3%A3o%20de%20reservas)
+🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C28%20Contabiliza%C3%A7%C3%A3o%20de%20reservas)
 
 **Resumo teórico**
 
@@ -5447,7 +5447,7 @@ Para fins das normas de auditoria, representação formal é uma declaração es
 
 ### 29 Auditoria em contas de resultado
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C29%20Auditoria%20em%20contas%20de%20resultado)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C29%20Auditoria%20em%20contas%20de%20resultado)
 
 **Resumo teórico**
 
@@ -5697,7 +5697,7 @@ O processo de identificação e avaliação de riscos por parte do auditor é in
 
 ### 30 Registro de receitas e despesas
 
-🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C30%20Registro%20de%20receitas%20e%20despesas)
+🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C30%20Registro%20de%20receitas%20e%20despesas)
 
 **Resumo teórico**
 
@@ -5948,7 +5948,7 @@ O auditor deve planejar e realizar testes de controle para obter evidência de a
 
 ### 31 Ocultação de receitas
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C31%20Oculta%C3%A7%C3%A3o%20de%20receitas)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C31%20Oculta%C3%A7%C3%A3o%20de%20receitas)
 
 **Resumo teórico**
 
@@ -6199,7 +6199,7 @@ A determinação do auditor sobre se a ==fraude== ou suspeita de ==fraude== é r
 
 ### 32 Superavaliação de custos e despesas
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C32%20Superavalia%C3%A7%C3%A3o%20de%20custos%20e%20despesas)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C32%20Superavalia%C3%A7%C3%A3o%20de%20custos%20e%20despesas)
 
 **Resumo teórico**
 
@@ -6429,7 +6429,7 @@ Esta Norma requer a avaliação separada do risco inerente para fins da avaliaç
 
 ### 33 Identificação de fraudes e erros na escrita fiscal
 
-🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C33%20Identifica%C3%A7%C3%A3o%20de%20fraudes%20e%20erros%20na%20escrita%20fiscal)
+🟢 **3º nível — cobrança baixa** · 1 questões de prova real · ▲ 1 de 2024–26 · 9 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C33%20Identifica%C3%A7%C3%A3o%20de%20fraudes%20e%20erros%20na%20escrita%20fiscal)
 
 **Resumo teórico**
 
@@ -6667,7 +6667,7 @@ III - que, em função do porte ou da atividade do estabelecimento, o imposto se
 
 ### 34 Auditoria na Escrita Fiscal Digital (EFD) e nos documentos fiscais
 
-🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 2 de 2024–26 · 8 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C34%20Auditoria%20na%20Escrita%20Fiscal%20Digital%20%28EFD%29%20e%20nos%20documentos%20fiscais)
+🟢 **3º nível — cobrança baixa** · 2 questões de prova real · ▲ 2 de 2024–26 · 8 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C34%20Auditoria%20na%20Escrita%20Fiscal%20Digital%20%28EFD%29%20e%20nos%20documentos%20fiscais)
 
 **Resumo teórico**
 
@@ -6906,7 +6906,7 @@ III - que, em função do porte ou da atividade do estabelecimento, o imposto se
 
 ### 35 Auditoria para identificação de apropriação indevida de crédito do ICMS
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C35%20Auditoria%20para%20identifica%C3%A7%C3%A3o%20de%20apropria%C3%A7%C3%A3o%20indevida%20de%20cr%C3%A9dito%20do%20ICMS)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C35%20Auditoria%20para%20identifica%C3%A7%C3%A3o%20de%20apropria%C3%A7%C3%A3o%20indevida%20de%20cr%C3%A9dito%20do%20ICMS)
 
 **Resumo teórico**
 
@@ -7091,7 +7091,7 @@ Parágrafo único. O direito de utilizar o crédito extingue-se depois de decorr
 
 ### 36.1 Construção civil
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C36.1%20Constru%C3%A7%C3%A3o%20civil)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C36.1%20Constru%C3%A7%C3%A3o%20civil)
 
 **Resumo teórico**
 
@@ -7183,7 +7183,7 @@ II - (VETADO)
 
 ### 36.2 Diversões, lazer e entretenimento
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C36.2%20Divers%C3%B5es%2C%20lazer%20e%20entretenimento)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C36.2%20Divers%C3%B5es%2C%20lazer%20e%20entretenimento)
 
 **Resumo teórico**
 
@@ -7344,7 +7344,7 @@ VIII – da execução da decoração e jardinagem, do corte e poda de árvores,
 
 ### 36.3 Propaganda e publicidade
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C36.3%20Propaganda%20e%20publicidade)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C36.3%20Propaganda%20e%20publicidade)
 
 **Resumo teórico**
 
@@ -7558,7 +7558,7 @@ II - (VETADO)
 
 ### 36.4 Intermediação e congêneres
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C36.4%20Intermedia%C3%A7%C3%A3o%20e%20cong%C3%AAneres)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C36.4%20Intermedia%C3%A7%C3%A3o%20e%20cong%C3%AAneres)
 
 **Resumo teórico**
 
@@ -7696,7 +7696,7 @@ VIII – da execução da decoração e jardinagem, do corte e poda de árvores,
 
 ### 36.5 Informática e congêneres
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C36.5%20Inform%C3%A1tica%20e%20cong%C3%AAneres)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C36.5%20Inform%C3%A1tica%20e%20cong%C3%AAneres)
 
 **Resumo teórico**
 
@@ -7818,7 +7818,7 @@ II - (VETADO)
 
 ### 36.6 Setor bancário ou financeiro
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C36.6%20Setor%20banc%C3%A1rio%20ou%20financeiro)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C36.6%20Setor%20banc%C3%A1rio%20ou%20financeiro)
 
 **Resumo teórico**
 
@@ -7963,7 +7963,7 @@ VIII – da execução da decoração e jardinagem, do corte e poda de árvores,
 
 ### 36.7 Locação/cessão de veículo, máquina, equipamento ou qualquer bem, mediante quantia certa e previamente estipulada ao usuário, em que seja fornecido conjuntamente motorista ou operador para a execução do serviço
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C36.7%20Loca%C3%A7%C3%A3o%2Fcess%C3%A3o%20de%20ve%C3%ADculo%2C%20m%C3%A1quina%2C%20equipamento%20ou%20qualquer%20bem%2C%20mediante%20quantia%20certa%20e%20previamente%20estipulada%20ao%20usu%C3%A1rio%2C%20em%20que%20seja%20fornecido%20conjuntamente%20motorista%20ou%20operador%20para%20a%20execu%C3%A7%C3%A3o%20do%20servi%C3%A7o)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C36.7%20Loca%C3%A7%C3%A3o%2Fcess%C3%A3o%20de%20ve%C3%ADculo%2C%20m%C3%A1quina%2C%20equipamento%20ou%20qualquer%20bem%2C%20mediante%20quantia%20certa%20e%20previamente%20estipulada%20ao%20usu%C3%A1rio%2C%20em%20que%20seja%20fornecido%20conjuntamente%20motorista%20ou%20operador%20para%20a%20execu%C3%A7%C3%A3o%20do%20servi%C3%A7o)
 
 **Resumo teórico**
 
@@ -8109,7 +8109,7 @@ VIII – da execução da decoração e jardinagem, do corte e poda de árvores,
 
 ### 36.8 Saúde, assistência médica e congêneres prestados por hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros, ambulatórios, casas de repouso e de recuperação, creches, asilos e congêneres
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C36.8%20Sa%C3%BAde%2C%20assist%C3%AAncia%20m%C3%A9dica%20e%20cong%C3%AAneres%20prestados%20por%20hospitais%2C%20cl%C3%ADnicas%2C%20laborat%C3%B3rios%2C%20sanat%C3%B3rios%2C%20manic%C3%B4mios%2C%20casas%20de%20sa%C3%BAde%2C%20prontos-socorros%2C%20ambulat%C3%B3rios%2C%20casas%20de%20repouso%20e%20de%20recupera%C3%A7%C3%A3o%2C%20creches%2C%20asilos%20e%20cong%C3%AAneres)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C36.8%20Sa%C3%BAde%2C%20assist%C3%AAncia%20m%C3%A9dica%20e%20cong%C3%AAneres%20prestados%20por%20hospitais%2C%20cl%C3%ADnicas%2C%20laborat%C3%B3rios%2C%20sanat%C3%B3rios%2C%20manic%C3%B4mios%2C%20casas%20de%20sa%C3%BAde%2C%20prontos-socorros%2C%20ambulat%C3%B3rios%2C%20casas%20de%20repouso%20e%20de%20recupera%C3%A7%C3%A3o%2C%20creches%2C%20asilos%20e%20cong%C3%AAneres)
 
 **Resumo teórico**
 
@@ -8308,7 +8308,7 @@ II - (VETADO)
 
 ### 36.9 Medicina e assistência veterinária e congêneres
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C36.9%20Medicina%20e%20assist%C3%AAncia%20veterin%C3%A1ria%20e%20cong%C3%AAneres)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C36.9%20Medicina%20e%20assist%C3%AAncia%20veterin%C3%A1ria%20e%20cong%C3%AAneres)
 
 **Resumo teórico**
 
@@ -8463,7 +8463,7 @@ VIII – da execução da decoração e jardinagem, do corte e poda de árvores,
 
 ### 36.9.1 Centros de emagrecimentos, spa e congêneres
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C36.9.1%20Centros%20de%20emagrecimentos%2C%20spa%20e%20cong%C3%AAneres)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C36.9.1%20Centros%20de%20emagrecimentos%2C%20spa%20e%20cong%C3%AAneres)
 
 **Resumo teórico**
 
@@ -8643,7 +8643,7 @@ II - (VETADO)
 
 ### 36.9.2 Agência de turismo
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C36.9.2%20Ag%C3%AAncia%20de%20turismo)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C36.9.2%20Ag%C3%AAncia%20de%20turismo)
 
 **Resumo teórico**
 
@@ -8842,7 +8842,7 @@ II - (VETADO)
 
 ### 36.10 Auditoria na apuração da base de cálculo do ISS nas prestações de serviços com aplicação de materiais, de peças e partes
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C36.10%20Auditoria%20na%20apura%C3%A7%C3%A3o%20da%20base%20de%20c%C3%A1lculo%20do%20ISS%20nas%20presta%C3%A7%C3%B5es%20de%20servi%C3%A7os%20com%20aplica%C3%A7%C3%A3o%20de%20materiais%2C%20de%20pe%C3%A7as%20e%20partes)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C36.10%20Auditoria%20na%20apura%C3%A7%C3%A3o%20da%20base%20de%20c%C3%A1lculo%20do%20ISS%20nas%20presta%C3%A7%C3%B5es%20de%20servi%C3%A7os%20com%20aplica%C3%A7%C3%A3o%20de%20materiais%2C%20de%20pe%C3%A7as%20e%20partes)
 
 **Resumo teórico**
 
@@ -8936,7 +8936,7 @@ II - (VETADO)
 
 ### 37 Tributação dos serviços de composição gráfica e de produtos farmacêuticos manipulados
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C37%20Tributa%C3%A7%C3%A3o%20dos%20servi%C3%A7os%20de%20composi%C3%A7%C3%A3o%20gr%C3%A1fica%20e%20de%20produtos%20farmac%C3%AAuticos%20manipulados)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C37%20Tributa%C3%A7%C3%A3o%20dos%20servi%C3%A7os%20de%20composi%C3%A7%C3%A3o%20gr%C3%A1fica%20e%20de%20produtos%20farmac%C3%AAuticos%20manipulados)
 
 **Resumo teórico**
 
@@ -9136,7 +9136,7 @@ II - (VETADO)
 
 ### 38 Verificação de registro do débito fiscal nos livros fiscais definidos na legislação tributária
 
-⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C38%20Verifica%C3%A7%C3%A3o%20de%20registro%20do%20d%C3%A9bito%20fiscal%20nos%20livros%20fiscais%20definidos%20na%20legisla%C3%A7%C3%A3o%20tribut%C3%A1ria)
+⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Auditoria%20Fiscal%20do%20ICMS%20e%20do%20ISS%7C%7C38%20Verifica%C3%A7%C3%A3o%20de%20registro%20do%20d%C3%A9bito%20fiscal%20nos%20livros%20fiscais%20definidos%20na%20legisla%C3%A7%C3%A3o%20tribut%C3%A1ria)
 
 **Resumo teórico**
 

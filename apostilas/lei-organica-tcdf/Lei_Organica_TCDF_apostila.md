@@ -15,7 +15,7 @@
 
 ### 1.1 Natureza, competência e jurisdição
 
-🔴 **1º nível — cobrança alta** · 98 questões de prova real · ▲ 26 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.1%20Natureza%2C%20compet%C3%AAncia%20e%20jurisdi%C3%A7%C3%A3o)
+🔴 **1º nível — cobrança alta** · 98 questões de prova real · ▲ 26 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Lei%20Org%C3%A2nica%20do%20TCDF%7C%7C1.1%20Natureza%2C%20compet%C3%AAncia%20e%20jurisdi%C3%A7%C3%A3o)
 
 **Resumo teórico**
 
@@ -454,7 +454,7 @@ Parágrafo único. Os atos a que se refere este artigo serão apreciados pelo Tr
 
 ### 1.2 Composição
 
-🟢 **3º nível — cobrança baixa** · 18 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.2%20Composi%C3%A7%C3%A3o)
+🟢 **3º nível — cobrança baixa** · 18 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Lei%20Org%C3%A2nica%20do%20TCDF%7C%7C1.2%20Composi%C3%A7%C3%A3o)
 
 **Resumo teórico**
 
@@ -772,7 +772,7 @@ VII – elaborar e propor à Câmara Legislativa outros projetos de lei de seu i
 
 ### 1.3 Plenário e câmaras
 
-🟢 **3º nível — cobrança baixa** · 7 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.3%20Plen%C3%A1rio%20e%20c%C3%A2maras)
+🟢 **3º nível — cobrança baixa** · 7 questões de prova real · ▲ 3 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Lei%20Org%C3%A2nica%20do%20TCDF%7C%7C1.3%20Plen%C3%A1rio%20e%20c%C3%A2maras)
 
 **Resumo teórico**
 
@@ -962,7 +962,7 @@ d) dos dirigentes de entidades dotadas de personalidade jurídica de direito pri
 
 ### 1.4 Presidente, vice-presidente, conselheiros, auditores e MP
 
-🔴 **1º nível — cobrança alta** · 84 questões de prova real · ▲ 42 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.4%20Presidente%2C%20vice-presidente%2C%20conselheiros%2C%20auditores%20e%20MP)
+🔴 **1º nível — cobrança alta** · 84 questões de prova real · ▲ 42 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Lei%20Org%C3%A2nica%20do%20TCDF%7C%7C1.4%20Presidente%2C%20vice-presidente%2C%20conselheiros%2C%20auditores%20e%20MP)
 
 **Resumo teórico**
 
@@ -1378,7 +1378,7 @@ VII – dedicar-se à atividade político-partidária.
 
 ### 1.5 Serviços auxiliares do TCDF
 
-🟢 **3º nível — cobrança baixa** · 18 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=D.Tribut%C3%A1rio%7C%7C1.5%20Servi%C3%A7os%20auxiliares%20do%20TCDF)
+🟢 **3º nível — cobrança baixa** · 18 questões de prova real · ▲ 5 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Lei%20Org%C3%A2nica%20do%20TCDF%7C%7C1.5%20Servi%C3%A7os%20auxiliares%20do%20TCDF)
 
 **Resumo teórico**
 
