@@ -176,6 +176,14 @@ const APOSTILAS = [
   "url": "apostilas/contabilidade-geral-custos/Contabilidade_Geral_Custos_apostila.pdf",
   "local": true
  },
+ {
+  "m": "Economia e Finanças Públicas",
+  "t": "Economia e Finanças Públicas — apostila por itens do edital + anexo",
+  "id": "",
+  "kb": 772,
+  "url": "apostilas/economia-financas-publicas/Economia_Financas_Publicas_apostila.pdf",
+  "local": true
+ },
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
 const APOSTILA_ALIAS = { 'auditoria tributaria df': 'Lei Distrital nº 4.717/2011 (reestrutura a Carreira de Auditoria Tributária do Distrito Federal)', 'redes': 'Redes de Computadores', 'direito constitucional': 'Constitucional', 'lingua portuguesa': 'Português', 'portugues': 'Português' };
