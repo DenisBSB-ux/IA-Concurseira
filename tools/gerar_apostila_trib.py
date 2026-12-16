@@ -16,7 +16,9 @@ def norm(x): return re.sub(r'[^a-z0-9]+', ' ', ''.join(c for c in unicodedata.no
 emb = open(os.path.join(RAIZ, 'js', 'concursos-embutidos.js'), encoding='utf-8').read()
 i0 = emb.index('"id": "seec-2019-afrdf-pre"')
 def edital(mat):
-    j = emb.index('"%s": [' % mat, i0); k = emb.index('\n     ],', j); out = []
+    m_ = re.compile(re.escape('"%s": [' % mat) + r'\s*\{').search(emb, i0)      # a lista de itens (não o dicionário 'itensRepetidos', que usa o mesmo nome)
+    j = m_.start() if m_ else emb.index('"%s": [' % mat, i0)
+    ind = emb[emb.rfind('\n', 0, j) + 1:j]; k = emb.index('\n' + ind + '],', j); out = []      # o fecho da lista tem o mesmo recuo da abertura
     for n, t, subs in re.findall(r'"n": (\d+),\s*"t": "(.*?)",?(?:\s*"subs": \[(.*?)\])?\s*\}', emb[j:k], re.S):
         ss = [re.sub(r'\s*\.\s*$', '', x) for x in re.findall(r'"(.*?)"', subs or '')]
         out.append((int(n), re.sub(r'\s*\.\s*$', '', t), ss))
@@ -478,6 +480,8 @@ GERAL = {
                 fonte='NBC TA (CFC; 240, 315, 330, 500, 501, 505, 540, 550, 560, 570 e 580), Lei Complementar 87/1996 (Lei Kandir) e Lei Complementar 116/2003 (ISS), texto carregado na plataforma.'),
     'cg': dict(mat='Contabilidade Geral e de Custos', nome='Contabilidade Geral e de Custos', slug='contabilidade-geral-custos', arq='Contabilidade_Geral_Custos_apostila', pdfs=[],
                fonte='Lei 6.404/1976 e Decreto-lei 1.598/1977 (texto carregado), CPC 00 (R2) e CPC 16 (R1) (CPC/CFC), Eliseu Martins (Contabilidade de Custos) e Berbel (Introdução à Contabilidade e Análise de Custos); resumos redigidos por IA só a partir dessas fontes e das resoluções.'),
+    'econ': dict(mat='Economia e Finanças Públicas', nome='Economia e Finanças Públicas', slug='economia-financas-publicas', arq='Economia_Financas_Publicas_apostila', pdfs=[],
+                 fonte='Constituição Federal (arts. 37, 40, 52, 165 a 167), Lei 4.320/1964 e Lei Complementar 101/2000 (LRF), texto carregado; microeconomia, macroeconomia, moeda e crédito e comércio exterior por doutrina básica (conceitos consagrados); resumos redigidos por IA só a partir dessas fontes e das resoluções.'),
     'lotcdf': dict(mat='Lei Orgânica do TCDF', nome='Lei Orgânica do TCDF', slug='lei-organica-tcdf', arq='Lei_Organica_TCDF_apostila', tcdf='Lei Orgânica do TCDF',
                    pdfs=[('lei-organica-do-tcdf-lei-organica-do-tcdf-lc-1-1994', None)], fonte='Lei Orgânica do TCDF (LC distrital 1/1994), texto consolidado (SINJ-DF).'),
     'ri': dict(mat='Reg. Interno', nome='Regimento Interno do TCDF', slug='regimento-interno-tcdf', arq='Regimento_Interno_TCDF_apostila', tcdf='Reg. Interno',
