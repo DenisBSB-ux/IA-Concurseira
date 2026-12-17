@@ -760,7 +760,7 @@ function renderEstatisticasPorMateria(){
   const adapt = concursoListaAdaptada(materiasDisponiveis());
   const foraVisivel = concursoForaVisivel();
   if(materias.length<2 && !(adapt.adapta && (adapt.faltantes.length || adapt.ocultas.length))) return ''; // com 1 matéria só, isso duplicaria o card grande de cima
-  const linhas = materias.map(m=>{
+  let linhas = materias.map(m=>{
     const s = computeSnapshotMateria(m);
     const respondidas = s.ac + s.erradas;
     const q = quizGeralDe(m);
@@ -783,7 +783,7 @@ function renderEstatisticasPorMateria(){
   if(filtroAtivo){ for(let i = linhas.length - 1; i >= 0; i--) if(!linhas[i].total) linhas.splice(i, 1); }
   const somaQ = linhas.reduce((a, l) => a + (l.total || 0), 0);
   const faltam = adapt.faltantes.map(f => ({ nome: f.materia, faltante: true, peso: f.peso, acertos: 0, erros: 0, pct: 0, respondidas: 0, total: 0, ativa: false }));
-  if(!filtroAtivo) linhas.unshift(...faltam);
+  if(!filtroAtivo){ const porAnexo = (typeof concursoLinhasPorAnexo === 'function') ? concursoLinhasPorAnexo(linhas, faltam) : null; if(porAnexo) linhas = porAnexo; else linhas.unshift(...faltam); }      // concurso com anexo numerado: uma linha por matéria, na ordem do anexo
   const estiloCelula = 'font-size:13px;font-weight:400;font-family:inherit;line-height:1.4;';
   const atividade = computeAtividadeDiariaGeral();
   return `
@@ -864,7 +864,7 @@ function renderTabelaEstatisticas(linhas, estiloCelula){
         return `<div class="bar-row conc-faltante" style="flex-wrap:wrap;align-items:center;padding:8px 10px 8px 12px;margin-bottom:6px;${estiloCelula}">
         <button type="button" class="mat-seta" data-toggle-mat="${esc(l.nome)}" title="Assuntos do edital" aria-label="Assuntos do edital de ${esc(l.nome)}" style="width:18px;color:inherit;">▾</button>
         <div style="width:26px;">${i+1}</div>
-        <div class="name" style="flex:1;font-weight:700;display:flex;align-items:center;gap:6px;flex-wrap:wrap;"><span>${concNumMat(l.nome)}${esc(l.nome)}</span> <span class="conc-tag-falta">FALTA LISTA</span> <span style="font-weight:400;font-size:12px;opacity:.8;">${l.peso ? concNum(l.peso) + ' questões na prova' : 'cobrada no edital'}</span> <button type="button" class="prova-det-btn" data-conc-importar="1" title="Importar o .md desta matéria" style="margin-top:0;">Importar lista</button></div>
+        <div class="name" style="flex:1;font-weight:700;display:flex;align-items:center;gap:6px;flex-wrap:wrap;"><span>${l.rotulo ? esc(l.rotulo) : concNumMat(l.nome) + esc(l.nome)}</span> ${l.refLista ? '<span class="conc-star rel">usa a lista ' + esc(l.refLista) + '</span>' : '<span class="conc-tag-falta">FALTA LISTA</span>'} <span style="font-weight:400;font-size:12px;opacity:.8;">${l.peso ? concNum(l.peso) + ' questões na prova' : 'cobrada no edital'}</span> <button type="button" class="prova-det-btn" data-conc-importar="1" title="Importar o .md desta matéria" style="margin-top:0;">Importar lista</button></div>
         <div style="width:56px;text-align:right;">0</div><div style="width:76px;text-align:right;">—</div><div style="width:60px;text-align:right;">—</div><div style="width:52px;text-align:right;">—</div><div style="width:56px;text-align:right;">—</div><div style="width:90px;text-align:right;">—</div>
       </div>
       <details class="composicao-det composicao-det-mat" data-comp-tema="${esc(kf)}" ${COMPOSICAO_ABERTOS.has(kf) ? 'open' : ''}>
@@ -883,7 +883,7 @@ function renderTabelaEstatisticas(linhas, estiloCelula){
         <button type="button" class="mat-seta" data-toggle-mat="${esc(l.nome)}" title="Distribuição por assunto" aria-label="Distribuição por assunto de ${esc(l.nome)}" style="width:18px;color:${cor.fgForte};">${COMPOSICAO_ABERTOS.has('mat:'+l.nome)?'▴':'▾'}</button>
         <div style="width:26px;${estiloCelula}color:${cor.fg};">${l.ativa?'▸':i+1}</div>
         <div class="name" style="cursor:pointer;flex:1;${estiloCelula}color:${cor.fgForte};font-weight:${l.ativa?800:600};display:flex;align-items:center;gap:6px;" data-macro-materia="${esc(l.nome)}">
-          <span>${concNumMat(l.nome)}${esc(l.nome)}${apostilaChip(l.nome)}${l.foraDoCargo ? ' <span class="conc-tag-fora">fora do cargo</span>' : (typeof concursoMarca==='function'?concursoMarca(l.nome):'')}${(!l.foraDoCargo && typeof concursoChipFaltam==='function') ? concursoChipFaltam(l.nome) : ''}${l.ativa?' <span style="font-size:11px;font-weight:600;opacity:.75;">(selecionada)</span>':''}</span>
+          <span>${l.rotulo ? esc(l.rotulo) : concNumMat(l.nome) + esc(l.nome)}${apostilaChip(l.nome)}${l.foraDoCargo ? ' <span class="conc-tag-fora">fora do cargo</span>' : (typeof concursoMarca==='function'?concursoMarca(l.nome):'')}${(!l.foraDoCargo && typeof concursoChipFaltam==='function') ? concursoChipFaltam(l.nome) : ''}${l.ativa?' <span style="font-size:11px;font-weight:600;opacity:.75;">(selecionada)</span>':''}</span>
           ${l.ativa ? `<button data-continuar-materia="${esc(l.nome)}" style="font-size:11px;font-weight:700;padding:2px 8px;border-radius:10px;border:1px solid ${cor.fgForte};background:transparent;color:${cor.fgForte};cursor:pointer;white-space:nowrap;">▶ Continuar</button>` : ''}
           ${l.ativa ? `<button class="js-config" title="Configurar simulado: quantidade, ordem e filtros" aria-label="Configurar simulado" style="font-size:11px;font-weight:700;padding:2px 7px;border-radius:10px;border:1px solid ${cor.fgForte};background:transparent;color:${cor.fgForte};cursor:pointer;line-height:1.3;">⚙</button>` : ''}
         </div>
