@@ -10377,11 +10377,11 @@ const CONCURSOS_EMBUTIDOS = [
    "Conhecimentos do Distrito Federal e Política para Mulheres",
    "Noções de Primeiros Socorros",
    "Conhecimentos Comuns de Saúde Pública – Sistema Único de Saúde (SUS)",
-   "Ética",
    "Segurança do Paciente",
    "Regime Jurídico dos Servidores do DF",
+   "Direito Administrativo",
    "Legislação Profissional",
-   "Ética Profissional",
+   "Ética",
    "Normas Técnicas",
    "SUS",
    "Saúde Coletiva",
@@ -10389,15 +10389,14 @@ const CONCURSOS_EMBUTIDOS = [
    "Linguagem, Fala e Audição",
    "Motricidade Orofacial, Disfagia, Voz e Atuação Hospitalar",
    "Saúde Auditiva, Prevenção e Educação em Saúde",
-   "Temas Transversais e Populações Específicas",
-   "Segurança do Paciente e Proteção de Dados"
+   "Temas Transversais e Populações Específicas"
   ],
   "cargos": [
    {
     "nome": "Especialista em Saúde — Fonoaudiólogo",
     "materias": [
      "Legislação Profissional",
-     "Ética Profissional",
+     "Ética",
      "Normas Técnicas",
      "SUS",
      "Saúde Coletiva",
@@ -10405,8 +10404,7 @@ const CONCURSOS_EMBUTIDOS = [
      "Linguagem, Fala e Audição",
      "Motricidade Orofacial, Disfagia, Voz e Atuação Hospitalar",
      "Saúde Auditiva, Prevenção e Educação em Saúde",
-     "Temas Transversais e Populações Específicas",
-     "Segurança do Paciente e Proteção de Dados"
+     "Temas Transversais e Populações Específicas"
     ],
     "qtd": {},
     "topicos": {
@@ -10435,9 +10433,49 @@ const CONCURSOS_EMBUTIDOS = [
        "n": 5,
        "t": "responsabilidade técnica e atuação do fonoaudiólogo no SUS.",
        "subs": []
+      },
+      {
+       "n": 6,
+       "t": "Lei nº 12.303/2010 (obrigatoriedade das emissões otoacústicas evocadas);",
+       "subs": []
+      },
+      {
+       "n": 7,
+       "t": "Lei nº 10.436/2002 e Decreto nº 5.626/2005 (Libras);",
+       "subs": []
+      },
+      {
+       "n": 8,
+       "t": "Resolução CFFa nº 777/2025 (registro em prontuários físicos e eletrônicos, digitalização e sistemas informatizados);",
+       "subs": []
+      },
+      {
+       "n": 9,
+       "t": "Resolução CFFa nº 740/2024, alterada pela Resolução CFFa nº 762/2024 (atuação do fonoaudiólogo supervisor de estágio);",
+       "subs": []
+      },
+      {
+       "n": 10,
+       "t": "Resolução CFFa nº 580/2020 (Telefonoaudiologia);",
+       "subs": []
+      },
+      {
+       "n": 11,
+       "t": "Resolução CFFa nº 771/2025 (especialidades reconhecidas)",
+       "subs": []
+      },
+      {
+       "n": 12,
+       "t": "Resolução CFFa nº 833/2026 (Registro de Qualificação de Especialista – RQE).",
+       "subs": []
+      },
+      {
+       "n": 13,
+       "t": "Resolução CFFa nº 655/2022 (Manual de Biossegurança);",
+       "subs": []
       }
      ],
-     "Ética Profissional": [
+     "Ética": [
       {
        "n": 1,
        "t": "Código de Ética da Fonoaudiologia (Resolução CFFa nº 640/2021 e atualizações)",
@@ -10460,42 +10498,12 @@ const CONCURSOS_EMBUTIDOS = [
       },
       {
        "n": 5,
-       "t": "Lei nº 12.303/2010 (obrigatoriedade das emissões otoacústicas evocadas);",
+       "t": "Decreto nº 1.171/1994 (Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, aplicável como referência);",
        "subs": []
       },
       {
        "n": 6,
-       "t": "Lei nº 10.436/2002 e Decreto nº 5.626/2005 (Libras);",
-       "subs": []
-      },
-      {
-       "n": 7,
-       "t": "Resolução CFFa nº 777/2025 (registro em prontuários físicos e eletrônicos, digitalização e sistemas informatizados);",
-       "subs": []
-      },
-      {
-       "n": 8,
-       "t": "Resolução CFFa nº 740/2024, alterada pela Resolução CFFa nº 762/2024 (atuação do fonoaudiólogo supervisor de estágio);",
-       "subs": []
-      },
-      {
-       "n": 9,
-       "t": "Resolução CFFa nº 655/2022 (Manual de Biossegurança);",
-       "subs": []
-      },
-      {
-       "n": 10,
-       "t": "Resolução CFFa nº 580/2020 (Telefonoaudiologia);",
-       "subs": []
-      },
-      {
-       "n": 11,
-       "t": "Resolução CFFa nº 771/2025 (especialidades reconhecidas)",
-       "subs": []
-      },
-      {
-       "n": 12,
-       "t": "Resolução CFFa nº 833/2026 (Registro de Qualificação de Especialista – RQE).",
+       "t": "normas de conduta do serviço público do Distrito Federal;",
        "subs": []
       }
      ],
@@ -10766,18 +10774,6 @@ const CONCURSOS_EMBUTIDOS = [
         "5.3 envelhecimento saudável, preservação da capacidade funcional e manejo das alterações fonoaudiológicas decorrentes da senescência e senilidade."
        ]
       }
-     ],
-     "Segurança do Paciente e Proteção de Dados": [
-      {
-       "n": 1,
-       "t": "Segurança do paciente em serviços de saúde: Portaria GM/MS nº 529/2013 (Programa Nacional de Segurança do Paciente)",
-       "subs": [
-        "1.1 RDC Anvisa nº 36/2013 e suas alterações;",
-        "1.2 notificação de eventos adversos;",
-        "1.3 cultura de segurança;",
-        "1.4 biossegurança em fonoaudiologia (Resolução CFFa nº 655/2022)."
-       ]
-      }
      ]
     },
     "itens": [
@@ -10814,9 +10810,9 @@ const CONCURSOS_EMBUTIDOS = [
    "Conhecimentos do Distrito Federal e Política para Mulheres",
    "Noções de Primeiros Socorros",
    "Conhecimentos Comuns de Saúde Pública – Sistema Único de Saúde (SUS)",
-   "Ética",
    "Segurança do Paciente",
-   "Regime Jurídico dos Servidores do DF"
+   "Regime Jurídico dos Servidores do DF",
+   "Direito Administrativo"
   ],
   "qtdComuns": {},
   "topicosComuns": {
@@ -10978,17 +10974,6 @@ const CONCURSOS_EMBUTIDOS = [
      ]
     }
    ],
-   "Ética": [
-    {
-     "n": 1,
-     "t": "Ética e conduta no serviço público:",
-     "subs": [
-      "1.1 princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência);",
-      "1.2 Decreto nº 1.171/1994 (Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, aplicável como referência);",
-      "1.3 normas de conduta do serviço público do Distrito Federal;"
-     ]
-    }
-   ],
    "Segurança do Paciente": [
     {
      "n": 1,
@@ -11011,6 +10996,16 @@ const CONCURSOS_EMBUTIDOS = [
       "2.1 Aplicação no setor saúde: dados sensíveis de saúde, bases legais para o tratamento, direitos dos titulares, segurança da informação.",
       "2.2 sigilo profissional em fonoaudiologia; proteção de dados de pacientes;"
      ]
+    },
+    {
+     "n": 3,
+     "t": "Segurança do paciente em serviços de saúde: Portaria GM/MS nº 529/2013 (Programa Nacional de Segurança do Paciente)",
+     "subs": [
+      "3.1 RDC Anvisa nº 36/2013 e suas alterações;",
+      "3.2 notificação de eventos adversos;",
+      "3.3 cultura de segurança;",
+      "3.4 biossegurança em fonoaudiologia (Resolução CFFa nº 655/2022)."
+     ]
     }
    ],
    "Regime Jurídico dos Servidores do DF": [
@@ -11019,12 +11014,24 @@ const CONCURSOS_EMBUTIDOS = [
      "t": "Lei Complementar nº 840/2011 (Regime Jurídico dos Servidores do DF), no que couber.",
      "subs": []
     }
+   ],
+   "Direito Administrativo": [
+    {
+     "n": 1,
+     "t": "princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência);",
+     "subs": []
+    }
    ]
   },
   "semListaMaterias": [
    "Conhecimentos Comuns de Saúde Pública – Sistema Único de Saúde (SUS)",
-   "SUS",
-   "Segurança do Paciente e Proteção de Dados"
-  ]
+   "SUS"
+  ],
+  "assuntosDaLista": {
+   "Administrativo (geral)": [
+    "Regime jurídico-administrativo"
+   ],
+   "Conhec. DF": "*"
+  }
  }
 ];
