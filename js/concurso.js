@@ -683,7 +683,10 @@ function concursoTelaHtml(){
       ${req ? `<small class="cx-req" title="${esc(req[1])}">${esc(req[1])}</small>` : ''}
       <small class="cx-meta">${nm} matéria${nm === 1 ? '' : 's'} específica${nm === 1 ? '' : 's'}${qEsp ? ' · ' + qEsp + ' questões' : ''}</small></label>`;
   }).join('');
-  const chips = todos.map(x => `<button type="button" class="cx-chip ${x.id === CONC_SEL ? 'sel' : ''}" data-ct-conc="${esc(x.id)}" title="${esc(x.nome)}"><b>${esc(sigla(x))}</b>${x.preEdital ? '<em class="tag-pre">Pré-edital</em>' : ''}<small>${esc(dataCurta(x))}${x.banca ? ' · ' + esc(x.banca) : ''}</small></button>`).join('');
+  /* cor do selo pelo status: pré-edital (amarelo), prova já realizada = finalizado (vermelho), demais = vigente (verde) */
+  const hoje0 = new Date(); hoje0.setHours(0, 0, 0, 0);
+  const statusDe = x => { if(x.preEdital) return ['pre', 'Pré-edital']; const d = concursoDataObj(x.data); return (d && d < hoje0) ? ['fin', 'Finalizado'] : ['vig', 'Vigente']; };
+  const chips = todos.map(x => { const st = statusDe(x); return `<button type="button" class="cx-chip cx-st-${st[0]} ${x.id === CONC_SEL ? 'sel' : ''}" title="${esc(x.nome)} · ${st[1]}" data-ct-conc="${esc(x.id)}" <b>${esc(sigla(x))}</b>${x.preEdital ? '<em class="tag-pre">Pré-edital</em>' : ''}<small>${esc(dataCurta(x))}${x.banca ? ' · ' + esc(x.banca) : ''}</small></button>`; }).join('');
   const podeExcluir = !ehPadrao;
   const usuario = (typeof USUARIO_ATUAL !== 'undefined' && USUARIO_ATUAL) ? USUARIO_ATUAL : null;
   const cargoSel = ehPadrao ? '' : String(CONC_SEL_CARGO || '').split(' — ').pop();
@@ -700,7 +703,7 @@ function concursoTelaHtml(){
     <header class="cx-top"><img src="img/logo-ia-concurseira.png" alt="IA Concurseira" class="cx-logo"><div class="cx-tit"><h1>IA Concurseira</h1><p>${CONC_TELA_ABERTA ? 'Trocar de concurso ou cargo' : (CONC_DB.escolhido ? 'Confirme o concurso e o cargo para entrar' : 'Escolha o concurso e o cargo para começar')}</p></div>
       <div class="cx-user"><button type="button" class="cx-tema" data-ct-tema="1" title="Alternar modo claro/escuro" aria-label="Alternar modo claro ou escuro"><span aria-hidden="true">${document.body.classList.contains('theme-light') ? '🌙' : '☀️'}</span></button>${usuario ? (() => { const nm = String(usuario.nome || usuario.email || '').trim(), ini = nm.split(/[\s@._-]+/).filter(Boolean).slice(0, 2).map(x => x[0]).join('').toUpperCase() || '?'; return `<div class="cx-conta" title="${esc(usuario.email || nm)}"><span class="cx-av" aria-hidden="true">${esc(ini)}</span><span class="cx-nome">${esc(nm)}</span><button type="button" class="cx-sair" data-ct-sair="1" title="Sair da conta" aria-label="Sair da conta"><span aria-hidden="true">⎋</span> Sair</button></div>`; })() : ''}</div></header>
     <ol class="cx-passos" aria-label="Etapas"><li class="on"><b>1</b> Concurso</li><li class="${(ehPadrao || !cargos.length || CONC_SEL_CARGO) ? 'on' : ''}"><b>2</b> Cargo</li><li><b>3</b> Estudar</li></ol>
-    <div class="cx-chips" role="tablist" aria-label="Concursos">${chips}<button type="button" class="cx-chip cx-novo" data-conc-abrir="1" title="Carregar o edital (PDF) de outro concurso">＋ Edital</button></div>
+    <div class="cx-chips" role="tablist" aria-label="Concursos">${chips}</div>
     <section class="cx-painel">
       <div class="cx-cab"><div><h2>${esc(c.nome)}${c.preEdital ? ' <span class="tag-pre">Pré-edital</span>' : ''}</h2><p>${esc(c.orgao || '')}${c.banca ? ' · banca ' + esc(c.banca) : ''}</p></div>
         <span class="cx-dias ${dias !== null && dias >= 0 ? '' : 'off'}">${esc(diasTxt)}</span></div>
