@@ -10416,367 +10416,367 @@ const CONCURSOS_EMBUTIDOS = [
     "topicos": {
      "Legislação Profissional": [
       {
-       "n": 1,
+       "n": "15.1",
        "t": "Lei nº 6.965/1981 (regulamentação da profissão de fonoaudiólogo).",
        "subs": []
       },
       {
-       "n": 2,
+       "n": "15.2",
        "t": "Decreto nº 87.218/1982 (regulamento) e suas atualizações.",
        "subs": []
       },
       {
-       "n": 3,
+       "n": "15.3",
        "t": "Conselho Federal e Conselhos Regionais de Fonoaudiologia (CFFa/CRFas).",
        "subs": []
       },
       {
-       "n": 4,
+       "n": "15.4",
        "t": "Registro profissional e atribuições privativas.",
        "subs": []
       },
       {
-       "n": 5,
+       "n": "15.5",
        "t": "Responsabilidade técnica e atuação do fonoaudiólogo no SUS.",
        "subs": []
       },
       {
-       "n": 6,
+       "n": "15.6",
        "t": "Lei nº 12.303/2010 (obrigatoriedade das emissões otoacústicas evocadas).",
        "subs": []
       },
       {
-       "n": 7,
+       "n": "15.7",
        "t": "Lei nº 10.436/2002 e Decreto nº 5.626/2005 (Libras).",
        "subs": []
       },
       {
-       "n": 8,
+       "n": "15.8",
        "t": "Resolução CFFa nº 777/2025 (registro em prontuários físicos e eletrônicos, digitalização e sistemas informatizados).",
        "subs": []
       },
       {
-       "n": 9,
+       "n": "15.9",
        "t": "Resolução CFFa nº 740/2024, alterada pela Resolução CFFa nº 762/2024 (atuação do fonoaudiólogo supervisor de estágio).",
        "subs": []
       },
       {
-       "n": 10,
+       "n": "15.10",
        "t": "Resolução CFFa nº 580/2020 (Telefonoaudiologia).",
        "subs": []
       },
       {
-       "n": 11,
+       "n": "15.11",
        "t": "Resolução CFFa nº 771/2025 (especialidades reconhecidas).",
        "subs": []
       },
       {
-       "n": 12,
+       "n": "15.12",
        "t": "Resolução CFFa nº 833/2026 (Registro de Qualificação de Especialista – RQE).",
        "subs": []
       },
       {
-       "n": 13,
+       "n": "15.13",
        "t": "Resolução CFFa nº 655/2022 (Manual de Biossegurança).",
        "subs": []
       }
      ],
      "Ética": [
       {
-       "n": 1,
+       "n": "16.1",
        "t": "Código de Ética da Fonoaudiologia (Resolução CFFa nº 640/2021 e atualizações).",
        "subs": []
       },
       {
-       "n": 2,
+       "n": "16.2",
        "t": "Código de Processo Disciplinar (Resolução CFFa nº 720/2023 e atualizações).",
        "subs": []
       },
       {
-       "n": 3,
+       "n": "16.3",
        "t": "Ética profissional e sigilo.",
        "subs": []
       },
       {
-       "n": 4,
+       "n": "16.4",
        "t": "Relações com pacientes, equipe e instituições.",
        "subs": []
       },
       {
-       "n": 5,
+       "n": "16.5",
        "t": "Decreto nº 1.171/1994 (Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, aplicável como referência).",
        "subs": []
       },
       {
-       "n": 6,
+       "n": "16.6",
        "t": "Normas de conduta do serviço público do Distrito Federal.",
        "subs": []
       }
      ],
      "Normas Técnicas": [
       {
-       "n": 1,
+       "n": "17.1",
        "t": "Elaboração de pareceres, relatórios e laudos fonoaudiológicos.",
        "subs": []
       },
       {
-       "n": 2,
+       "n": "17.2",
        "t": "Registro em prontuário.",
        "subs": []
       },
       {
-       "n": 3,
+       "n": "17.3",
        "t": "Fornecimento de dados estatísticos das atividades.",
        "subs": []
       },
       {
-       "n": 4,
+       "n": "17.4",
        "t": "Assessoramento técnico em assuntos específicos de Fonoaudiologia.",
        "subs": []
       }
      ],
      "Sistema Único de Saúde – SUS": [
       {
-       "n": 1,
+       "n": "18.1",
        "t": "Princípios, diretrizes, organização e financiamento do SUS (Lei nº 8.080/1990 e Lei nº 8.142/1990 e suas alterações).",
        "subs": []
       },
       {
-       "n": 2,
+       "n": "18.2",
        "t": "Níveis de atenção à saúde e Redes de Atenção à Saúde (RAS).",
        "subs": []
       },
       {
-       "n": 3,
+       "n": "18.3",
        "t": "Atuação do fonoaudiólogo na rede de serviços de saúde do Distrito Federal.",
        "subs": []
       },
       {
-       "n": 4,
+       "n": "18.4",
        "t": "Política Nacional de Atenção Básica (Anexo XXII da Portaria de Consolidação GM/MS nº 2/2017, origem Portaria GM/MS nº 2.436/2017) e atualizações.",
        "subs": []
       },
       {
-       "n": 5,
+       "n": "18.5",
        "t": "Equipes de Saúde da Família (eSF), equipes de Atenção Básica (eAB) e equipes multiprofissionais na Atenção Primária à Saúde (eMulti – Portaria GM/MS nº 635/2023 e atualizações).",
        "subs": []
       },
       {
-       "n": 6,
+       "n": "18.6",
        "t": "Território, adscrição e trabalho em equipe.",
        "subs": []
       }
      ],
      "Saúde Coletiva": [
       {
-       "n": 1,
+       "n": "19.1",
        "t": "Fonoaudiologia em Saúde Coletiva: atuação na Atenção Primária à Saúde, Estratégia Saúde da Família e eMulti.",
        "subs": []
       },
       {
-       "n": 2,
+       "n": "19.2",
        "t": "Promoção da saúde e prevenção de agravos (Política Nacional de Promoção da Saúde – Anexo I da PRC GM/MS nº 2/2017 e atualizações).",
        "subs": []
       },
       {
-       "n": 3,
+       "n": "19.3",
        "t": "Política Nacional de Educação Permanente em Saúde (PNEPS – Portaria GM/MS nº 198/2004 e atualizações).",
        "subs": []
       },
       {
-       "n": 4,
+       "n": "19.4",
        "t": "Epidemiologia aplicada à Fonoaudiologia.",
        "subs": []
       },
       {
-       "n": 5,
+       "n": "19.5",
        "t": "Prática Baseada em Evidências na tomada de decisão clínica em saúde pública.",
        "subs": []
       },
       {
-       "n": 6,
+       "n": "19.6",
        "t": "Fonoaudiologia nas Redes de Atenção: Rede Materna e Infantil (Rede Alyne – PRT GM/MS nº 5.350/2024).",
        "subs": []
       },
       {
-       "n": 7,
+       "n": "19.7",
        "t": "Rede de Urgências e Emergências (RUE).",
        "subs": []
       },
       {
-       "n": 8,
+       "n": "19.8",
        "t": "Rede de Atenção Psicossocial (RAPS).",
        "subs": []
       },
       {
-       "n": 9,
+       "n": "19.9",
        "t": "Rede de Cuidados à Pessoa com Deficiência (RCPCD).",
        "subs": []
       },
       {
-       "n": 10,
+       "n": "19.10",
        "t": "Atenção às Pessoas com Doenças Crônicas (Anexo IV da PRC GM/MS nº 3/2017).",
        "subs": []
       }
      ],
      "Gestão de Serviços": [
       {
-       "n": 1,
+       "n": "20.1",
        "t": "Organização e gestão de serviços fonoaudiológicos: planejamento assistencial; gestão de processos, fluxos, protocolos e procedimentos.",
        "subs": []
       },
       {
-       "n": 2,
+       "n": "20.2",
        "t": "Gestão do acesso e filas de espera; capacidade assistencial, produtividade e dimensionamento da força de trabalho.",
        "subs": []
       },
       {
-       "n": 3,
+       "n": "20.3",
        "t": "Indicadores de estrutura, processo, resultado, acesso e funcionalidade; monitoramento, auditoria, gestão de riscos e melhoria contínua da qualidade.",
        "subs": []
       }
      ],
      "Linguagem, Fala e Audição": [
       {
-       "n": 1,
+       "n": "21.1",
        "t": "Mecanismos físicos da comunicação oral; aspectos anatomofisiológicos da fonação e da audição.",
        "subs": []
       },
       {
-       "n": 2,
+       "n": "21.2",
        "t": "Desenvolvimento da linguagem infantil: aspectos teóricos e anatomofisiológicos; aquisição e desvio da linguagem oral e escrita.",
        "subs": [
-        "2.1 Atrasos de linguagem em perspectiva pragmática."
+        "21.2.1 Atrasos de linguagem em perspectiva pragmática."
        ]
       },
       {
-       "n": 3,
+       "n": "21.3",
        "t": "Distúrbios da linguagem oral e escrita, da fala e da fluência: avaliação, diagnóstico diferencial e conduta fonoaudiológica.",
        "subs": [
-        "3.1 Gagueira e taquifemia (avaliação, classificação e tratamento).",
-        "3.2 Transtornos do neurodesenvolvimento (Transtorno do Espectro Autista, Transtornos Globais do Desenvolvimento e Transtornos Específicos de Aprendizagem)."
+        "21.3.1 Gagueira e taquifemia (avaliação, classificação e tratamento).",
+        "21.3.2 Transtornos do neurodesenvolvimento (Transtorno do Espectro Autista, Transtornos Globais do Desenvolvimento e Transtornos Específicos de Aprendizagem)."
        ]
       },
       {
-       "n": 4,
+       "n": "21.4",
        "t": "Transtornos de linguagem associados a lesões neurológicas: afasias, apraxias e distúrbios de comunicação decorrentes de lesões cerebrais e doenças neurodegenerativas.",
        "subs": []
       },
       {
-       "n": 5,
+       "n": "21.5",
        "t": "Audiologia e otoneurologia: anatomofisiologia do sistema auditivo e vestibular.",
        "subs": [
-        "5.1 Processamento auditivo central.",
-        "5.2 Metodologia da avaliação audiológica (comportamental, acústica e eletrofisiológica) em todos os ciclos de vida.",
-        "5.3 Detecção precoce e intervenção na deficiência auditiva.",
-        "5.4 Reabilitação da pessoa com deficiência auditiva e com alteração vestibular.",
-        "5.5 Tecnologias assistivas."
+        "21.5.1 Processamento auditivo central.",
+        "21.5.2 Metodologia da avaliação audiológica (comportamental, acústica e eletrofisiológica) em todos os ciclos de vida.",
+        "21.5.3 Detecção precoce e intervenção na deficiência auditiva.",
+        "21.5.4 Reabilitação da pessoa com deficiência auditiva e com alteração vestibular.",
+        "21.5.5 Tecnologias assistivas."
        ]
       }
      ],
      "Saúde Auditiva, Prevenção e Educação em Saúde": [
       {
-       "n": 1,
+       "n": "22.1",
        "t": "Triagem Auditiva Neonatal Universal: Lei nº 12.303/2010 e suas alterações.",
        "subs": [
-        "1.1 Programa Nacional de Triagem Auditiva Neonatal; saúde auditiva no SUS."
+        "22.1.1 Programa Nacional de Triagem Auditiva Neonatal; saúde auditiva no SUS."
        ]
       },
       {
-       "n": 2,
+       "n": "22.2",
        "t": "Prevenção dos distúrbios da comunicação oral e escrita, da voz e da audição.",
        "subs": [
-        "2.1 Políticas públicas de saúde auditiva e da linguagem."
+        "22.2.1 Políticas públicas de saúde auditiva e da linguagem."
        ]
       },
       {
-       "n": 3,
+       "n": "22.3",
        "t": "Fonoaudiologia educacional e coletiva: atuação na educação básica e na saúde coletiva.",
        "subs": [
-        "3.1 Educação em saúde e mobilização social.",
-        "3.2 Inclusão social, educacional, comunitária e laboral."
+        "22.3.1 Educação em saúde e mobilização social.",
+        "22.3.2 Inclusão social, educacional, comunitária e laboral."
        ]
       }
      ],
      "Motricidade Orofacial, Disfagia, Voz e Atuação Hospitalar": [
       {
-       "n": 1,
+       "n": "23.1",
        "t": "Motricidade orofacial: desenvolvimento das funções estomatognáticas (respiração, mastigação, deglutição e fala).",
        "subs": [
-        "1.1 Distúrbios miofuncionais orofaciais e cervicais.",
-        "1.2 Fissuras labiopalatinas e insuficiência/incompetência velofaríngea.",
-        "1.3 Avaliação do frênulo lingual."
+        "23.1.1 Distúrbios miofuncionais orofaciais e cervicais.",
+        "23.1.2 Fissuras labiopalatinas e insuficiência/incompetência velofaríngea.",
+        "23.1.3 Avaliação do frênulo lingual."
        ]
       },
       {
-       "n": 2,
+       "n": "23.2",
        "t": "Disfagia e alimentação: mecanismos da deglutição e suas alterações em todos os ciclos de vida.",
        "subs": [
-        "2.1 Distúrbios alimentares pediátricos.",
-        "2.2 Atuação fonoaudiológica na área materno-infantil, apoio ao aleitamento materno, transição alimentar e articulação com o Banco de Leite Humano (RDC Anvisa nº 918/2024)."
+        "23.2.1 Distúrbios alimentares pediátricos.",
+        "23.2.2 Atuação fonoaudiológica na área materno-infantil, apoio ao aleitamento materno, transição alimentar e articulação com o Banco de Leite Humano (RDC Anvisa nº 918/2024)."
        ]
       },
       {
-       "n": 3,
+       "n": "23.3",
        "t": "Voz e cabeça e pescoço: anatomofisiologia da fonação; distúrbios vocais, avaliação, diagnóstico diferencial, prevenção e reabilitação vocal.",
        "subs": [
-        "3.1 Atuação fonoaudiológica no câncer de cabeça e pescoço."
+        "23.3.1 Atuação fonoaudiológica no câncer de cabeça e pescoço."
        ]
       },
       {
-       "n": 4,
+       "n": "23.4",
        "t": "Atuação fonoaudiológica hospitalar e em alta complexidade: unidades de internação e unidades de terapia intensiva neonatal, pediátrica e adulto; disfagia e prevenção de broncopneumonias por aspiração; atuação interdisciplinar na condição de traqueostomia; comunicação alternativa; atuação em pacientes com queimaduras; cuidados paliativos e qualidade de vida no fim da vida.",
        "subs": []
       },
       {
-       "n": 5,
+       "n": "23.5",
        "t": "Saúde do trabalhador: programas de saúde auditiva e vocal do trabalhador.",
        "subs": [
-        "5.1 Prevenção de agravos relacionados ao trabalho."
+        "23.5.1 Prevenção de agravos relacionados ao trabalho."
        ]
       }
      ],
      "Temas Transversais e Populações Específicas": [
       {
-       "n": 1,
+       "n": "24.1",
        "t": "Classificação Internacional de Funcionalidade, Incapacidade e Saúde (CIF): fundamentos e estrutura.",
        "subs": [
-        "1.1 Modelo biopsicossocial.",
-        "1.2 Funções e estruturas do corpo, atividades e participação, fatores ambientais e pessoais.",
-        "1.3 Capacidade versus desempenho.",
-        "1.4 Barreiras e facilitadores.",
-        "1.5 Aplicação no raciocínio clínico, diagnóstico funcional, planejamento terapêutico e mensuração de resultados."
+        "24.1.1 Modelo biopsicossocial.",
+        "24.1.2 Funções e estruturas do corpo, atividades e participação, fatores ambientais e pessoais.",
+        "24.1.3 Capacidade versus desempenho.",
+        "24.1.4 Barreiras e facilitadores.",
+        "24.1.5 Aplicação no raciocínio clínico, diagnóstico funcional, planejamento terapêutico e mensuração de resultados."
        ]
       },
       {
-       "n": 2,
+       "n": "24.2",
        "t": "Comunicação Aumentativa e Alternativa (CAA) e tecnologias assistivas: indicação, técnicas e recursos para acessibilidade comunicativa.",
        "subs": [
-        "2.1 Comunicação por meio da Língua Brasileira de Sinais (Lei nº 10.436/2002 e Decreto nº 5.626/2005)."
+        "24.2.1 Comunicação por meio da Língua Brasileira de Sinais (Lei nº 10.436/2002 e Decreto nº 5.626/2005)."
        ]
       },
       {
-       "n": 3,
+       "n": "24.3",
        "t": "Telefonoaudiologia: diretrizes, regulamentação (Resolução CFFa nº 580/2020) e prática remota.",
        "subs": []
       },
       {
-       "n": 4,
+       "n": "24.4",
        "t": "Atuação com populações específicas: saúde da criança e do adolescente.",
        "subs": [
-        "4.1 Saúde do adulto e do idoso.",
-        "4.2 Saúde da pessoa com deficiência.",
-        "4.3 Saúde prisional.",
-        "4.4 Saúde da população LGBTQIA+."
+        "24.4.1 Saúde do adulto e do idoso.",
+        "24.4.2 Saúde da pessoa com deficiência.",
+        "24.4.3 Saúde prisional.",
+        "24.4.4 Saúde da população LGBTQIA+."
        ]
       },
       {
-       "n": 5,
+       "n": "24.5",
        "t": "Cuidado centrado na pessoa e na família: orientação a familiares e cuidadores.",
        "subs": [
-        "5.1 Promoção da autonomia, funcionalidade e participação.",
-        "5.2 O olhar fonoaudiológico sobre o brincar e o desenvolvimento infantil.",
-        "5.3 Envelhecimento saudável, preservação da capacidade funcional e manejo das alterações fonoaudiológicas decorrentes da senescência e senilidade."
+        "24.5.1 Promoção da autonomia, funcionalidade e participação.",
+        "24.5.2 O olhar fonoaudiológico sobre o brincar e o desenvolvimento infantil.",
+        "24.5.3 Envelhecimento saudável, preservação da capacidade funcional e manejo das alterações fonoaudiológicas decorrentes da senescência e senilidade."
        ]
       }
      ]
@@ -10829,308 +10829,308 @@ const CONCURSOS_EMBUTIDOS = [
   "topicosComuns": {
    "Língua Portuguesa": [
     {
-     "n": 1,
+     "n": "1.1",
      "t": "Compreensão e interpretação de textos de gêneros variados; reconhecimento de tipos e gêneros textuais.",
      "subs": []
     },
     {
-     "n": 2,
+     "n": "1.2",
      "t": "Domínio da ortografia oficial.",
      "subs": []
     },
     {
-     "n": 3,
+     "n": "1.3",
      "t": "Domínio dos mecanismos de coesão textual: emprego de elementos de referenciação, substituição e repetição, de conectores e de outros elementos de sequenciação textual; emprego de tempos e modos verbais.",
      "subs": []
     },
     {
-     "n": 4,
+     "n": "1.4",
      "t": "Domínio da estrutura morfossintática do período: emprego das classes de palavras; relações de coordenação e de subordinação entre orações e entre termos da oração; emprego dos sinais de pontuação; concordância verbal e nominal; regência verbal e nominal; emprego do sinal indicativo de crase; colocação dos pronomes átonos.",
      "subs": []
     },
     {
-     "n": 5,
+     "n": "1.5",
      "t": "Reescrita de frases e parágrafos do texto: significação das palavras; substituição de palavras ou de trechos de texto; reorganização da estrutura de orações e de períodos do texto; reescrita de textos de diferentes gêneros e níveis de formalidade.",
      "subs": []
     }
    ],
    "Lei Orgânica do Distrito Federal": [
     {
-     "n": 1,
+     "n": "2.1",
      "t": "Fundamentos da organização dos poderes e do Distrito Federal (Poder Legislativo, Poder Executivo e administração pública).",
      "subs": []
     },
     {
-     "n": 2,
+     "n": "2.2",
      "t": "Organização do Distrito Federal.",
      "subs": []
     },
     {
-     "n": 3,
+     "n": "2.3",
      "t": "Organização dos poderes.",
      "subs": []
     },
     {
-     "n": 4,
+     "n": "2.4",
      "t": "Tributação e orçamento do Distrito Federal.",
      "subs": []
     },
     {
-     "n": 5,
+     "n": "2.5",
      "t": "Ordem econômica do Distrito Federal.",
      "subs": []
     }
    ],
    "Conhecimentos do Distrito Federal": [
     {
-     "n": 1,
+     "n": "3.1",
      "t": "Domínio de tópicos atuais e relevantes acerca da realidade étnica, social, histórica, geográfica, cultural, política e econômica do Distrito Federal e da Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE).",
      "subs": []
     }
    ],
    "Política para Mulheres": [
     {
-     "n": 1,
+     "n": "4.1",
      "t": "Lei Federal nº 11.340/2006 – Lei Maria da Penha.",
      "subs": []
     },
     {
-     "n": 2,
+     "n": "4.2",
      "t": "II Plano Distrital de Políticas para as Mulheres (II PDPM – Decreto nº 42.590/2021, vigência 2021–2030).",
      "subs": []
     },
     {
-     "n": 3,
+     "n": "4.3",
      "t": "Plano Distrital de Combate à Violência e de Proteção à Mulher (PDCV-Mulher – Decreto nº 48.878/2026, vigência 2025–2034).",
      "subs": []
     },
     {
-     "n": 4,
+     "n": "4.4",
      "t": "Rede de enfrentamento à violência contra a mulher e equipamentos de proteção e acolhimento.",
      "subs": []
     }
    ],
    "Regime Jurídico dos Servidores do DF": [
     {
-     "n": 1,
+     "n": "5.1",
      "t": "Lei Complementar nº 840/2011 (Regime Jurídico dos Servidores do DF), no que couber.",
      "subs": []
     }
    ],
    "Conhecimentos Comuns de Saúde Pública – Sistema Único de Saúde (SUS)": [
     {
-     "n": 1,
+     "n": "6.1",
      "t": "Evolução histórica da organização do sistema de saúde no Brasil e a construção do SUS: princípios (universalidade, integralidade e equidade), diretrizes (descentralização, regionalização, hierarquização e participação social) e organização; Lei nº 8.080/1990 e suas alterações (Lei Orgânica da Saúde).",
      "subs": []
     },
     {
-     "n": 2,
+     "n": "6.2",
      "t": "Lei nº 8.142/1990 e suas alterações (participação da comunidade e transferências intergovernamentais).",
      "subs": []
     },
     {
-     "n": 3,
+     "n": "6.3",
      "t": "Decreto nº 7.508/2011 e suas alterações (regiões de saúde, planejamento da saúde e contratos organizativos da ação pública).",
      "subs": []
     },
     {
-     "n": 4,
+     "n": "6.4",
      "t": "Redes de Atenção à Saúde (RAS).",
      "subs": []
     },
     {
-     "n": 5,
+     "n": "6.5",
      "t": "Redes temáticas (Portaria de Consolidação GM/MS nº 3/2017 e atualizações).",
      "subs": []
     }
    ],
    "Direito Constitucional": [
     {
-     "n": 1,
+     "n": "7.1",
      "t": "Constituição Federal de 1988:",
      "subs": [
-      "1.1 art. 37 (princípios da Administração Pública);",
-      "1.2 arts. 194 a 200 (Saúde)."
+      "7.1.1 art. 37 (princípios da Administração Pública);",
+      "7.1.2 arts. 194 a 200 (Saúde)."
      ]
     }
    ],
    "Legislação Distrital": [
     {
-     "n": 1,
+     "n": "8.1",
      "t": "Lei Orgânica do Distrito Federal (LODF) (disposições sobre saúde).",
      "subs": []
     },
     {
-     "n": 2,
+     "n": "8.2",
      "t": "Lei nº 87/1989, reestruturada pela Lei nº 3.320/2004 e renomeada pela Lei nº 6.903/2021 (Carreira Especialista em Saúde Pública do Distrito Federal), com as especialidades acrescentadas pela Lei nº 7.216/2023.",
      "subs": []
     },
     {
-     "n": 3,
+     "n": "8.3",
      "t": "Política Nacional de Atenção Básica (PNAB): Anexo XXII da Portaria de Consolidação GM/MS nº 2/2017 (originada na Portaria GM/MS nº 2.436/2017) e suas atualizações.",
      "subs": []
     },
     {
-     "n": 4,
+     "n": "8.4",
      "t": "Financiamento da Atenção Primária à Saúde e suas atualizações.",
      "subs": []
     },
     {
-     "n": 5,
+     "n": "8.5",
      "t": "Atributos da APS (acesso de primeiro contato, longitudinalidade, integralidade e coordenação do cuidado) e população adscrita.",
      "subs": []
     },
     {
-     "n": 6,
+     "n": "8.6",
      "t": "Equipes de Saúde da Família (eSF), equipes de Atenção Básica (eAB) e equipes multiprofissionais (eMulti – Portaria GM/MS nº 635/2023 e atualizações).",
      "subs": []
     },
     {
-     "n": 7,
+     "n": "8.7",
      "t": "Atenção domiciliar (Programa Melhor em Casa – Portaria GM/MS nº 825/2016, consolidada na Portaria de Consolidação GM/MS nº 5/2017 e atualizada pela Portaria GM/MS nº 3.005/2024).",
      "subs": []
     }
    ],
    "Políticas Nacionais de Saúde": [
     {
-     "n": 1,
+     "n": "9.1",
      "t": "Política Nacional de Promoção da Saúde (PNPS – Anexo I da Portaria de Consolidação GM/MS nº 2/2017, origem Portaria GM/MS nº 2.446/2014).",
      "subs": []
     },
     {
-     "n": 2,
+     "n": "9.2",
      "t": "Política Nacional de Humanização (PNH – Portaria de Consolidação GM/MS nº 2/2017, origem Portaria GM/MS nº 2.261/2005).",
      "subs": []
     },
     {
-     "n": 3,
+     "n": "9.3",
      "t": "Rede de Atenção à Saúde das Pessoas com Doenças Crônicas (Anexo IV da Portaria de Consolidação GM/MS nº 3/2017).",
      "subs": []
     },
     {
-     "n": 4,
+     "n": "9.4",
      "t": "Política Nacional de Vigilância em Saúde (Resolução CNS nº 588/2018).",
      "subs": []
     },
     {
-     "n": 5,
+     "n": "9.5",
      "t": "Política Nacional de Práticas Integrativas e Complementares (Portaria GM/MS nº 971/2006 e atualizações).",
      "subs": []
     },
     {
-     "n": 6,
+     "n": "9.6",
      "t": "Política Nacional de Educação Permanente em Saúde (Portaria GM/MS nº 198/2004 e atualizações).",
      "subs": []
     },
     {
-     "n": 7,
+     "n": "9.7",
      "t": "Política Nacional de Saúde do Trabalhador e da Trabalhadora (Portaria GM/MS nº 1.823/2012 e atualizações).",
      "subs": []
     },
     {
-     "n": 8,
+     "n": "9.8",
      "t": "Política Nacional de Atenção Integral à Saúde das Mulheres (PNAISM) e Política Nacional de Atenção Integral à Saúde da Criança (PNAISC – Portaria GM/MS nº 1.130/2015).",
      "subs": []
     }
    ],
    "Vigilância em Saúde e Sistemas de Informação": [
     {
-     "n": 1,
+     "n": "10.1",
      "t": "Vigilância epidemiológica (Lei nº 6.259/1975), vigilância sanitária (Lei nº 9.782/1999) e vigilância ambiental.",
      "subs": []
     },
     {
-     "n": 2,
+     "n": "10.2",
      "t": "Lista Nacional de Notificação Compulsória de doenças, agravos e eventos de saúde pública (Anexo 1 do Anexo V da Portaria de Consolidação GM/MS nº 4/2017 e suas atualizações, inclusive as Portarias GM/MS nº 10.175/2026 e nº 11.211/2026).",
      "subs": []
     },
     {
-     "n": 3,
+     "n": "10.3",
      "t": "Registro no e-SINAN.",
      "subs": []
     },
     {
-     "n": 4,
+     "n": "10.4",
      "t": "Sistemas de informação em saúde (SINAN, SIM, SINASC, CNES, SIA/SUS, SIH/SUS, SISAB/e-SUS APS, SISVAN e SISREG).",
      "subs": []
     },
     {
-     "n": 5,
+     "n": "10.5",
      "t": "Rede Nacional de Dados em Saúde (RNDS – Portaria nº 1.434/2020).",
      "subs": []
     }
    ],
    "Instrumentos de Planejamento e Financiamento do SUS": [
     {
-     "n": 1,
+     "n": "11.1",
      "t": "Plano de Saúde, Programação Anual de Saúde e Relatório Anual de Gestão (conforme Lei nº 8.142/1990 e Lei Complementar nº 141/2012 e seus regulamentos).",
      "subs": []
     },
     {
-     "n": 2,
+     "n": "11.2",
      "t": "Emenda Constitucional nº 29/2000.",
      "subs": []
     },
     {
-     "n": 3,
+     "n": "11.3",
      "t": "SIOPS (Sistema de Informações sobre Orçamentos Públicos em Saúde).",
      "subs": []
     },
     {
-     "n": 4,
+     "n": "11.4",
      "t": "Aplicação mínima em ações e serviços públicos de saúde.",
      "subs": []
     },
     {
-     "n": 5,
+     "n": "11.5",
      "t": "Plano Distrital de Saúde 2024–2027.",
      "subs": []
     }
    ],
    "Segurança do Paciente": [
     {
-     "n": 1,
+     "n": "12.1",
      "t": "Segurança do paciente e biossegurança:",
      "subs": [
-      "1.1 Portaria GM/MS nº 529/2013 (Programa Nacional de Segurança do Paciente) e RDC Anvisa nº 36/2013 e suas alterações;",
-      "1.2 Portaria GM/MS nº 2.095/2013 (Protocolos Básicos de Segurança do Paciente);",
-      "1.3 RDC Anvisa nº 63/2011 (boas práticas de funcionamento de serviços de saúde);",
-      "1.4 notificação de eventos adversos;",
-      "1.5 cultura de segurança;",
-      "1.6 NR-32 (segurança e saúde no trabalho em serviços de saúde);",
-      "1.7 precauções padrão e específicas;",
-      "1.8 higienização das mãos."
+      "12.1.1 Portaria GM/MS nº 529/2013 (Programa Nacional de Segurança do Paciente) e RDC Anvisa nº 36/2013 e suas alterações;",
+      "12.1.2 Portaria GM/MS nº 2.095/2013 (Protocolos Básicos de Segurança do Paciente);",
+      "12.1.3 RDC Anvisa nº 63/2011 (boas práticas de funcionamento de serviços de saúde);",
+      "12.1.4 notificação de eventos adversos;",
+      "12.1.5 cultura de segurança;",
+      "12.1.6 NR-32 (segurança e saúde no trabalho em serviços de saúde);",
+      "12.1.7 precauções padrão e específicas;",
+      "12.1.8 higienização das mãos."
      ]
     },
     {
-     "n": 2,
+     "n": "12.2",
      "t": "Lei nº 13.709/2018 e suas alterações (Lei Geral de Proteção de Dados Pessoais – LGPD), com as alterações da Lei nº 13.853/2019.",
      "subs": [
-      "2.1 Aplicação no setor saúde: dados sensíveis de saúde, bases legais para o tratamento, direitos dos titulares, segurança da informação;",
-      "2.2 sigilo profissional em fonoaudiologia; proteção de dados de pacientes."
+      "12.2.1 Aplicação no setor saúde: dados sensíveis de saúde, bases legais para o tratamento, direitos dos titulares, segurança da informação;",
+      "12.2.2 sigilo profissional em fonoaudiologia; proteção de dados de pacientes."
      ]
     },
     {
-     "n": 3,
+     "n": "12.3",
      "t": "Segurança do paciente em serviços de saúde: Portaria GM/MS nº 529/2013 (Programa Nacional de Segurança do Paciente).",
      "subs": [
-      "3.1 RDC Anvisa nº 36/2013 e suas alterações;",
-      "3.2 notificação de eventos adversos;",
-      "3.3 cultura de segurança;",
-      "3.4 biossegurança em fonoaudiologia (Resolução CFFa nº 655/2022)."
+      "12.3.1 RDC Anvisa nº 36/2013 e suas alterações;",
+      "12.3.2 notificação de eventos adversos;",
+      "12.3.3 cultura de segurança;",
+      "12.3.4 biossegurança em fonoaudiologia (Resolução CFFa nº 655/2022)."
      ]
     }
    ],
    "Noções de Primeiros Socorros": [
     {
-     "n": 1,
+     "n": "13.1",
      "t": "Cuidados iniciais com a vítima; identificação de situações de emergência e acionamento do socorro especializado; cuidados básicos em casos de engasgo; sangramentos, fraturas, queimaduras, desmaio, convulsões e intoxicações; suporte básico de vida e parada cardiorrespiratória.",
      "subs": []
     }
    ],
    "Direito Administrativo": [
     {
-     "n": 1,
+     "n": "14.1",
      "t": "Princípios da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência).",
      "subs": []
     }
@@ -11151,6 +11151,32 @@ const CONCURSOS_EMBUTIDOS = [
     "Carreiras, regime e jornada de trabalho (arts. 55 a 65)",
     "CF/88 arts. 37 a 41 (servidores públicos)"
    ]
+  },
+  "numMaterias": {
+   "Língua Portuguesa": 1,
+   "Lei Orgânica do Distrito Federal": 2,
+   "Conhecimentos do Distrito Federal": 3,
+   "Política para Mulheres": 4,
+   "Regime Jurídico dos Servidores do DF": 5,
+   "Conhecimentos Comuns de Saúde Pública – Sistema Único de Saúde (SUS)": 6,
+   "Direito Constitucional": 7,
+   "Legislação Distrital": 8,
+   "Políticas Nacionais de Saúde": 9,
+   "Vigilância em Saúde e Sistemas de Informação": 10,
+   "Instrumentos de Planejamento e Financiamento do SUS": 11,
+   "Segurança do Paciente": 12,
+   "Noções de Primeiros Socorros": 13,
+   "Direito Administrativo": 14,
+   "Legislação Profissional": 15,
+   "Ética": 16,
+   "Normas Técnicas": 17,
+   "Sistema Único de Saúde – SUS": 18,
+   "Saúde Coletiva": 19,
+   "Gestão de Serviços": 20,
+   "Linguagem, Fala e Audição": 21,
+   "Saúde Auditiva, Prevenção e Educação em Saúde": 22,
+   "Motricidade Orofacial, Disfagia, Voz e Atuação Hospitalar": 23,
+   "Temas Transversais e Populações Específicas": 24
   }
  }
 ];

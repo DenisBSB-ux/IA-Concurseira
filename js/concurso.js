@@ -796,6 +796,8 @@ const CONC_GENERICAS = new Set(['const', 'distr', 'feder', 'norma', 'artig', 're
 const CONC_SIN = { sangr: 'hemor', sangu: 'hemor' };
 const CONC_ALIAS = [[/\blindb\b/gi, ' lei de introducao as normas do direito brasileiro '], [/\blrf\b/gi, ' lei de responsabilidade fiscal '], [/\blgpd\b/gi, ' lei geral de protecao de dados '], [/\bcpc\b/gi, ' codigo de processo civil ']];
 function concNum(x){ return Math.round((Number(x) || 0) * 10) / 10; }
+/* número da matéria no edital (ex.: "12. "), só quando o concurso o define (campo numMaterias, anexo do SES-DF) */
+function concNumMat(nome){ try{ const n = ((typeof CONCURSO !== 'undefined' && CONCURSO.numMaterias) || {})[nome]; return n ? n + '. ' : ''; }catch(_){ return ''; } }
 function concCurto(t, n){ t = String(t || ''); n = n || 150; return t.length > n ? t.slice(0, n - 1) + '…' : t; }
 function concStems(txt){
   let t0 = String(txt || ''); CONC_ALIAS.forEach(([re, to]) => { t0 = t0.replace(re, to); });
