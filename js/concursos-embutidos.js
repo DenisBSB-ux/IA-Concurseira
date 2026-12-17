@@ -11023,7 +11023,8 @@ const CONCURSOS_EMBUTIDOS = [
   },
   "semListaMaterias": [
    "Conhecimentos Comuns de Saúde Pública – Sistema Único de Saúde (SUS)",
-   "SUS"
+   "SUS",
+   "Segurança do Paciente e Proteção de Dados"
   ]
  }
 ];

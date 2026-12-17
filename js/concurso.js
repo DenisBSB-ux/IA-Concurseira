@@ -475,7 +475,7 @@ const CONC_CATALOGO = [
   { slug: 'administrativo-geral', mat: 'Administrativo (geral)', mat2: ['D. Administrativo'], nome: 'Administrativo (geral)', n: 500, dir: ['direito administrativo', 'atos administrativos', 'poderes administrativos'], rel: ['administrativo'] },
   { slug: 'adm-geral-pub', mat: 'Adm Geral & Pub', nome: 'Adm Geral & Pub (administração geral e pública)', n: 200, dir: ['administracao publica', 'administracao geral', 'gestao publica'], rel: ['administracao'] },
   { slug: 'adm-8429', mat: 'Adm (Lei nº 8.429; nº 9.784; nº 2.834)', nome: 'Adm: Lei 8.429, 9.784 e 2.834', n: 200, dir: ['improbidade', 'processo administrativo', '8.429', '9.784', '2.834'], rel: ['direito administrativo'] },
-  { slug: 'adm-lgpd-lai', mat: 'Adm (LGPD + LAI)', nome: 'Adm: LGPD + LAI', n: 203, dir: ['lgpd', 'protecao de dados', 'acesso a informacao', 'lei de acesso', 'transparencia', 'ouvidoria', '13.709', '12.527'], rel: ['direito administrativo'] },
+  { slug: 'adm-lgpd-lai', mat: 'Adm (LGPD + LAI)', nome: 'Adm: LGPD + LAI', n: 203, dir: ['lgpd', 'protecao de dados', 'acesso a informacao', 'lei de acesso', 'transparencia', 'ouvidoria', '13.709', '12.527'], rel: ['direito administrativo'], prefixos: { '13.709': 'LGPD', '12.527': 'LAI' } },
   { slug: 'afo', mat: 'AFO', nome: 'AFO', n: 300, dir: ['orcamento', 'financas publicas', 'administracao financeira', 'afo', 'responsabilidade fiscal', 'lrf', 'contabilidade publica', 'direito financeiro'], rel: [] },
   { slug: 'contabilidade-publica', mat: 'Contabilidade Pública', nome: 'Contabilidade Pública', n: 0, dir: ['contabilidade publica'], rel: [] },
   { slug: 'direito-financeiro', mat: 'Direito Financeiro', nome: 'Direito Financeiro', n: 0, dir: ['direito financeiro'], rel: [] },
@@ -557,6 +557,7 @@ function concursoComparar(c){
     // norma citada nos itens/subitens do edital (ex.: 4.8 "Lei Complementar nº 840/2011") liga a lista da base mesmo que o nome da matéria não a cite
     const txt = ' ' + concNorm(((c.topicos || {})[m] || []).map(x => x.t + ' ' + (x.subs || []).join(' ')).join(' ')) + ' ';
     const semListaM = (c.semListaMaterias || []).some(x => concNorm(x) === concNorm(m));      // matéria separada pelo usuário: nem a norma citada nos itens a liga a uma lista
+    if(semListaM) r.diretas = r.diretas.filter(e => String(e.slug).startsWith('imp:'));      // matéria sem lista: nem o nome da matéria a liga a uma lista da base (só lista importada com o nome dela)
     CONC_CATALOGO.forEach(e => {
       const ks = e.dir.filter(k => /\d{2,}|\d\.\d/.test(k)).map(k => '(^|[^0-9.])' + concNorm(k).replace(/\./g, '\\.') + '(?![0-9])');
       if(ks.length && !semListaM && !porNorma.has(e.slug) && !r.diretas.includes(e) && new RegExp(ks.join('|')).test(txt)){ r.diretas.push(e); porNorma.add(e.slug); (r.norma = r.norma || {})[e.slug] = ks.join('|'); }
@@ -837,13 +838,15 @@ function concursoAnaliseAssuntos(){
     const nomes = [e.mat].concat(e.mat2 || []);
     const temas = new Set(); nomes.forEach(n => (temasPorMateria[n] || new Set()).forEach(t => temas.add(t)));
     const itens = [];
-    let soNorma = false;
+    let soNorma = false, pref = null;      // pref: prefixos (LGPD, LAI) das normas da lista que o edital cita
     linhas.forEach(l => {
-      const reN = l.norma && l.norma[e.slug] ? new RegExp(l.norma[e.slug]) : null; if(reN) soNorma = true;      // lista ligada ao edital pela norma citada: só os itens que citam essa norma
-      tp[l.materia].forEach(x => { const texto = x.t + ' ' + (x.subs || []).join(' '); if(reN && !reN.test(' ' + concNorm(texto) + ' ')) return; itens.push({ materia: l.materia, n: x.n, t: x.t, texto, stems: concStems(texto), reN }); });
+      const reN = l.norma && l.norma[e.slug] ? new RegExp(l.norma[e.slug]) : null; if(reN && !e.prefixos) soNorma = true;      // lista ligada ao edital pela norma citada: só os itens que citam essa norma
+      tp[l.materia].forEach(x => { const texto = x.t + ' ' + (x.subs || []).join(' '); if(reN && !reN.test(' ' + concNorm(texto) + ' ')) return;
+        if(reN && e.prefixos){ pref = pref || new Set(); Object.keys(e.prefixos).forEach(k => { if(new RegExp('(^|[^0-9.])' + concNorm(k).replace(/\./g, '\\.') + '(?![0-9])').test(' ' + concNorm(texto) + ' ')) pref.add(e.prefixos[k]); }); }
+        itens.push({ materia: l.materia, n: x.n, t: x.t, texto, stems: concStems(texto), reN }); });
     });
     // matéria criada pela importação: o assunto de cada questão já foi trocado pelo "N item do edital"; sem número = fora do edital
-    const permitidos = new Set([...temas].filter(t => soNorma || (imps.includes(e) ? /^\d+(?:\.\d+)*\s/.test(t) : concursoTemaCasa(t, itens))));      // lista da norma inteira (ex.: LC 840): todos os assuntos dela são do edital
+    const permitidos = new Set([...temas].filter(t => soNorma || (pref && [...pref].some(p => String(t).startsWith(p + ' '))) || (imps.includes(e) ? /^\d+(?:\.\d+)*\s/.test(t) : concursoTemaCasa(t, itens))));      // lista da norma inteira (ex.: LC 840): todos os assuntos dela são do edital
     filtro[e.mat] = { permitidos, todos: temas, itens, nomes };
     (e.mat2 || []).forEach(n => { filtro[n] = filtro[e.mat]; });
   });
