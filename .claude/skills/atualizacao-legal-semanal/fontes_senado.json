@@ -372,5 +372,41 @@
       "Língua Portuguesa"
     ],
     "mat": "^Portugu|^L[íi]ngua Portuguesa"
+  },
+  "Lei 8.987": {
+    "tipo": "LEI",
+    "numero": 8987,
+    "ano": 1995,
+    "materias": [
+      "Administrativo (geral)"
+    ],
+    "mat": "Administrativo|Adm Geral|concess|8\\.?987|servi[çc]o p[úu]blico"
+  },
+  "Lei 11.079": {
+    "tipo": "LEI",
+    "numero": 11079,
+    "ano": 2004,
+    "materias": [
+      "Administrativo (geral)"
+    ],
+    "mat": "Administrativo|Adm Geral|PPP|11\\.?079|parceria"
+  },
+  "Lei 13.019": {
+    "tipo": "LEI",
+    "numero": 13019,
+    "ano": 2014,
+    "materias": [
+      "Administrativo (geral)"
+    ],
+    "mat": "Administrativo|Adm Geral|13\\.?019|terceiro setor|parceria"
+  },
+  "Lei 13.460": {
+    "tipo": "LEI",
+    "numero": 13460,
+    "ano": 2017,
+    "materias": [
+      "Administrativo (geral)"
+    ],
+    "mat": "Administrativo|Adm Geral|13\\.?460|usu[áa]rio"
   }
 }
