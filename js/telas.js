@@ -1685,6 +1685,33 @@ function materiaSemArtigos(m){
   const n = String(m||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   return /portugues|redes de computadores|analise (de )?dados/.test(n);
 }
+/* Liga cada assunto da lista a uma linha (item/subitem) do edital: pelo mesmo texto ou, na falta, pelo item de maior afinidade de palavras.
+   Usado pela distribuição por assunto e pelo selo "faltam N" ao lado do nome da matéria (mesma regra nos dois lugares). */
+function ligarTemasAoEdital(temas, linhasEd){
+    const nrm = x => String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+    const porLabel = new Map(); temas.forEach(x => porLabel.set(nrm(x), x));
+    // assunto da lista que não tem o mesmo texto do item (ex.: "2.1 Pessoas naturais", "1 LINDB" × item "2 Pessoas naturais" do edital): vai para o item de maior afinidade de palavras
+    const candidatos = linhasEd.filter(L => !L.cab).map(L => ({ L, st: concStems(L.label.replace(/^\d+(?:\.\d+)*\s+/, '')) }));
+    const doItem = new Map();      // label do item -> assuntos da lista que caem nele
+    temas.forEach(x => {
+      if(linhasEd.some(L => !L.cab && nrm(L.label) === nrm(x))) return;
+      const ts = concStems(String(x).replace(/^\d+(?:\.\d+)*\s+/, '')); if(!ts.size) return;
+      let melhor = null, pts = 0;
+      candidatos.forEach(c => { let n = 0; ts.forEach(w => { if(c.st.has(w)) n++; }); const sc = n ? n + (/^\d+\s/.test(c.L.label) ? 0.5 : 0) + n / (c.st.size || 1) * 0.1 : 0; if(sc > pts){ pts = sc; melhor = c.L; } });      // mais palavras em comum; empate: item de nível 1 e depois o mais específico
+      if(melhor){ const k = melhor.label; doItem.set(k, (doItem.get(k) || []).concat(x)); }
+    });
+  return { nrm, porLabel, doItem };
+}
+/* Linhas folha (item/subitem) do edital sem nenhum assunto/questão na lista da matéria: são as que aparecem como FALTA */
+function concursoFaltantesDaMateria(m){
+  try{
+    const linhasEd = (typeof concursoEditalLinhas==='function') ? concursoEditalLinhas(m) : null; if(!linhasEd) return null;
+    const cont = {}; questoesDaMateria(m).forEach(q=>{ const t = q.tema||'Geral'; cont[t] = (cont[t]||0)+1; });
+    const temas = Object.keys(cont);
+    const { nrm, porLabel, doItem } = ligarTemasAoEdital(temas, linhasEd);
+    return linhasEd.filter(L => !L.cab && !porLabel.get(nrm(L.label)) && !(doItem.get(L.label) || []).length && !L.rep && !L.pai).map(L => L.label);
+  }catch(_){ return null; }
+}
 function distribuicaoAssuntosMateriaHtml(m){
   const qs = questoesDaMateria(m), cont = {};
   qs.forEach(q=>{ const t = q.tema||'Geral'; cont[t] = (cont[t]||0)+1; });
@@ -1708,18 +1735,7 @@ function distribuicaoAssuntosMateriaHtml(m){
   };
   if(linhasEd){
     // todos os itens e subitens do edital, na ordem e um por linha; as questões entram na linha do seu item e as vazias esperam ser preenchidas
-    const nrm = x => String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
-    const porLabel = new Map(); temas.forEach(x => porLabel.set(nrm(x), x)); const usados = new Set(), out = [];
-    // assunto da lista que não tem o mesmo texto do item (ex.: "2.1 Pessoas naturais", "1 LINDB" × item "2 Pessoas naturais" do edital): vai para o item de maior afinidade de palavras
-    const candidatos = linhasEd.filter(L => !L.cab).map(L => ({ L, st: concStems(L.label.replace(/^\d+(?:\.\d+)*\s+/, '')) }));
-    const doItem = new Map();      // label do item -> assuntos da lista que caem nele
-    temas.forEach(x => {
-      if(linhasEd.some(L => !L.cab && nrm(L.label) === nrm(x))) return;
-      const ts = concStems(String(x).replace(/^\d+(?:\.\d+)*\s+/, '')); if(!ts.size) return;
-      let melhor = null, pts = 0;
-      candidatos.forEach(c => { let n = 0; ts.forEach(w => { if(c.st.has(w)) n++; }); const sc = n ? n + (/^\d+\s/.test(c.L.label) ? 0.5 : 0) + n / (c.st.size || 1) * 0.1 : 0; if(sc > pts){ pts = sc; melhor = c.L; } });      // mais palavras em comum; empate: item de nível 1 e depois o mais específico
-      if(melhor){ const k = melhor.label; doItem.set(k, (doItem.get(k) || []).concat(x)); }
-    });
+    const { nrm, porLabel, doItem } = ligarTemasAoEdital(temas, linhasEd); const usados = new Set(), out = [];
     /* lista ligada a várias matérias do edital (ex.: Adm LGPD + LAI × "Saúde Pública, Ética…" e "Segurança do Paciente…"): um menu recolhível por matéria, com a contagem de itens e de FALTA */
     let grp = null;
     const fechaGrupo = () => {

@@ -941,8 +941,11 @@ function concursoChipFaltam(matBase){
     const dentro = new Set((a.itens || []).filter(i => i.materia === ma).map(i => String(i.n)));
     falt = a.faltam.filter(x => x.materia === ma).concat(CONCURSO.topicos[ma].filter(x => !dentro.has(String(x.n))).map(x => ({ n: x.n, t: x.t })));
   }
+  /* mesma conta da distribuição por assunto: item e subitem folha do edital sem questão (telas.js: concursoFaltantesDaMateria) */
+  const folhas = (typeof concursoFaltantesDaMateria === 'function') ? concursoFaltantesDaMateria(matBase) : null;
+  if(folhas) falt = folhas.map(l => { const mm = String(l).match(/^(\d+(?:\.\d+)*)\s+(.*)$/); return { n: mm ? mm[1] : '', t: mm ? mm[2] : l }; });
   if(!falt.length) return '';
-  return ` <span class="conc-tag-falta" title="Assuntos do edital sem questões nesta lista: ${esc(falt.map(x => x.n + ' ' + x.t).join(' | ').slice(0, 400))}">faltam ${falt.length} assunto${falt.length > 1 ? 's' : ''}</span>`;
+  return ` <span class="conc-tag-falta" title="Itens e subitens do edital sem questões nesta lista: ${esc(falt.map(x => x.n + ' ' + x.t).join(' | ').slice(0, 400))}">faltam ${falt.length} ${falt.length > 1 ? 'itens' : 'item'}</span>`;
 }
 
 concursoCarregar();
