@@ -800,7 +800,9 @@ function concNum(x){ return Math.round((Number(x) || 0) * 10) / 10; }
 function concNumMat(nome){ try{ const n = ((typeof CONCURSO !== 'undefined' && CONCURSO.numMaterias) || {})[nome]; return n ? n + '. ' : ''; }catch(_){ return ''; } }
 /* Tabela "Estatísticas por matéria" na ordem do anexo do edital (concursos com numMaterias): uma linha por matéria do anexo, com a lista ligada
    dentro dela (estatísticas da lista) ou FALTA LISTA; lista que cobre 2 matérias fica na 1ª e a 2ª mostra "usa a lista X". Devolve null sem numMaterias. */
+let CONC_MAT_ANEXO = {};      // nome da lista -> matéria do anexo a que ela pertence na tabela (preenchido por concursoLinhasPorAnexo)
 function concursoLinhasPorAnexo(linhas, faltam){
+  CONC_MAT_ANEXO = {};
   const num = (typeof CONCURSO !== 'undefined' && CONCURSO.numMaterias) || null; if(!num) return null;
   const cmp = concursoComparar(CONCURSO), ordem = Object.keys(num).sort((x, y) => num[x] - num[y]);
   const porLista = {}; linhas.forEach(l => { porLista[concNorm(l.nome)] = l; });
@@ -808,7 +810,7 @@ function concursoLinhasPorAnexo(linhas, faltam){
   ordem.forEach(m => {
     const cl = cmp.linhas.find(x => x.materia === m), rot = num[m] + '. ' + m;
     const ls = cl ? cl.diretas.concat(cl.relacionadas) : [], donas = [], remetidas = [];
-    ls.forEach(e => { const k = concNorm(e.mat), row = porLista[k]; if(!row) return; if(dona[k] === undefined || dona[k] === m){ if(dona[k] === undefined){ dona[k] = m; donas.push(row); } } else remetidas.push(row); });
+    ls.forEach(e => { const k = concNorm(e.mat), row = porLista[k]; if(!row) return; if(dona[k] === undefined || dona[k] === m){ if(dona[k] === undefined){ dona[k] = m; donas.push(row); CONC_MAT_ANEXO[k] = m; } } else remetidas.push(row); });
     if(donas.length){ donas.forEach(row => out.push(Object.assign({}, row, { rotulo: donas.length > 1 ? rot + ' — ' + row.nome : rot }))); return; }
     const f = faltam.find(x => x.nome === m) || { nome: m, faltante: true, peso: 0, acertos: 0, erros: 0, pct: 0, respondidas: 0, total: 0, ativa: false };
     out.push(Object.assign({}, f, { rotulo: rot, refLista: remetidas.length ? remetidas[0].nome : '' }));
@@ -897,6 +899,18 @@ function concursoMarcarForaDoCargo(){
 /* linhas do edital (item, subitem, em ordem) das matérias do edital ligadas a esta matéria; null se a matéria não segue o edital do cargo */
 function concursoEditalLinhas(m){
   try{
+    /* concurso com anexo numerado: a matéria do anexo mostra TODOS os seus itens e subitens (nunca só os que citam a norma da lista); o que a lista não cobre fica como FALTA */
+    const ma = CONC_MAT_ANEXO[concNorm(m)];
+    if(ma && (CONCURSO.topicos || {})[ma]){
+      const out = [];
+      CONCURSO.topicos[ma].forEach(x => {
+        const t = String(x.t).replace(/\s*\.\s*$/, '');
+        out.push({ n: String(x.n), label: x.n + ' ' + t, pai: (x.subs || []).length > 0, rep: false });
+        const numsSubs = (x.subs || []).map(sb => (String(sb).match(/^(\d+(?:\.\d+)*)\.?\s/) || [])[1]).filter(Boolean);
+        (x.subs || []).forEach(sb => { const mm = String(sb).match(/^(\d+(?:\.\d+)*)\.?\s+(.*)$/); if(mm) out.push({ n: mm[1], label: mm[1] + ' ' + mm[2].replace(/\s*\.\s*$/, ''), pai: numsSubs.some(n => n.startsWith(mm[1] + '.')), rep: false }); });
+      });
+      return out;
+    }
     const an = concursoAssuntosDe(m); if(!an || !an.itens || !an.itens.length) return null;
     const mats = []; an.itens.forEach(it => { if(!mats.includes(it.materia)) mats.push(it.materia); });
     const tp = CONCURSO.topicos || {}, out = [];
@@ -917,8 +931,15 @@ function concursoEditalLinhas(m){
 }
 function concursoAssuntosDe(matBase){ const f = concursoAnaliseAssuntos(); return f ? (f[matBase] || null) : null; }
 function concursoChipFaltam(matBase){
-  const a = concursoAssuntosDe(matBase); if(!a || !a.faltam.length) return '';
-  return ` <span class="conc-tag-falta" title="Assuntos do edital sem questões nesta lista: ${esc(a.faltam.map(x => x.n + ' ' + x.t).join(' | ').slice(0, 400))}">faltam ${a.faltam.length} assunto${a.faltam.length > 1 ? 's' : ''}</span>`;
+  const a = concursoAssuntosDe(matBase); if(!a) return '';
+  let falt = a.faltam;
+  const ma = CONC_MAT_ANEXO[concNorm(matBase)];
+  if(ma && (CONCURSO.topicos || {})[ma]){      // anexo numerado: só os itens da matéria do anexo; item que a norma da lista não cita também é FALTA
+    const dentro = new Set((a.itens || []).filter(i => i.materia === ma).map(i => String(i.n)));
+    falt = a.faltam.filter(x => x.materia === ma).concat(CONCURSO.topicos[ma].filter(x => !dentro.has(String(x.n))).map(x => ({ n: x.n, t: x.t })));
+  }
+  if(!falt.length) return '';
+  return ` <span class="conc-tag-falta" title="Assuntos do edital sem questões nesta lista: ${esc(falt.map(x => x.n + ' ' + x.t).join(' | ').slice(0, 400))}">faltam ${falt.length} assunto${falt.length > 1 ? 's' : ''}</span>`;
 }
 
 concursoCarregar();
