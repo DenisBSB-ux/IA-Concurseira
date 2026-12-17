@@ -846,7 +846,9 @@ function concursoAnaliseAssuntos(){
         itens.push({ materia: l.materia, n: x.n, t: x.t, texto, stems: concStems(texto), reN }); });
     });
     // matéria criada pela importação: o assunto de cada questão já foi trocado pelo "N item do edital"; sem número = fora do edital
-    const permitidos = new Set([...temas].filter(t => soNorma || (pref && [...pref].some(p => String(t).startsWith(p + ' '))) || (imps.includes(e) ? /^\d+(?:\.\d+)*\s/.test(t) : concursoTemaCasa(t, itens))));      // lista da norma inteira (ex.: LC 840): todos os assuntos dela são do edital
+    let permitidos = new Set([...temas].filter(t => soNorma || (pref && [...pref].some(p => String(t).startsWith(p + ' '))) || (imps.includes(e) ? /^\d+(?:\.\d+)*\s/.test(t) : concursoTemaCasa(t, itens))));      // lista da norma inteira (ex.: LC 840): todos os assuntos dela são do edital
+    /* o concurso pode fixar os assuntos da lista que o edital cobre (assuntosDaLista: { "Lista": ["Assunto", …] } ou "*" para todos), quando o casamento por palavra não basta */
+    const fixo = (CONCURSO.assuntosDaLista || {})[e.mat]; if(fixo) permitidos = fixo === '*' ? new Set(temas) : new Set([...temas].filter(t => fixo.includes(t)));
     filtro[e.mat] = { permitidos, todos: temas, itens, nomes };
     (e.mat2 || []).forEach(n => { filtro[n] = filtro[e.mat]; });
   });
