@@ -82,6 +82,9 @@ function limparHtmlEditado(html){
   return esc(htmlParaTextoPlano(html));
 }
 
+/* rótulo exibido na tela de matérias cujo nome interno (chave de listas, progresso e importação) não muda */
+const ROTULO_MATERIA_TELA = { 'Administrativo (geral)': 'Direito Administrativo' };
+function nomeMateriaTela(n){ return ROTULO_MATERIA_TELA[n] || n; }
 function esc(str){
   // remove marcadores de citação tipo "[cite: 4]" ou "[cite: 4, 7]" que vêm do
   // material de origem — não fazem sentido pro usuário final da plataforma
