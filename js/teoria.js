@@ -346,6 +346,10 @@ const LEI_FONTES = {
   'NBC TA 560':{ arquivo:'js/nbcta560-texto.js', global:'NBCTA560_TEXTO', titulo:'NBC TA 560 · Eventos subsequentes (CFC; texto do PDF oficial, conferir revisão vigente)', max:17 },
   'NBC TA 570':{ arquivo:'js/nbcta570-texto.js', global:'NBCTA570_TEXTO', titulo:'NBC TA 570 · Continuidade operacional (CFC; texto do PDF oficial, conferir revisão vigente)', max:44 },
   'NBC TA 580':{ arquivo:'js/nbcta580-texto.js', global:'NBCTA580_TEXTO', titulo:'NBC TA 580 · Representações formais (CFC; texto do PDF oficial, conferir revisão vigente)', max:20 },
+  'Lei 8.987':{ arquivo:'js/l8987-texto.js', global:'L8987_TEXTO', titulo:'Lei 8.987/1995 · Concessões e permissões de serviços públicos (compilação vigente da Câmara dos Deputados, via Normas.leg.br)', max:47 },
+  'Lei 11.079':{ arquivo:'js/l11079-texto.js', global:'L11079_TEXTO', titulo:'Lei 11.079/2004 · Parcerias público-privadas (PPP) (compilação vigente da Câmara dos Deputados, via Normas.leg.br)', max:30 },
+  'Lei 13.019':{ arquivo:'js/l13019-texto.js', global:'L13019_TEXTO', titulo:'Lei 13.019/2014 · Marco regulatório das organizações da sociedade civil (termos de colaboração e de fomento, acordo de cooperação) (compilação vigente da Câmara dos Deputados, via Normas.leg.br)', max:88 },
+  'Lei 13.460':{ arquivo:'js/l13460-texto.js', global:'L13460_TEXTO', titulo:'Lei 13.460/2017 · Participação, proteção e defesa dos direitos do usuário dos serviços públicos da administração pública (texto consolidado do Normas.leg.br/Senado)', max:25 },
 };
 function teoriaLeisDaQuestao(q){
   if(!q) return [];
