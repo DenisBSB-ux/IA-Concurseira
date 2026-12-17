@@ -3311,3 +3311,13 @@ body:not(.theme-light) .busca-geral-li:hover, body:not(.theme-light) .busca-gera
 .entrando-conta-barra{ width:min(320px,80%); height:8px; margin:0 auto; border-radius:6px; background:rgba(127,143,168,.28); overflow:hidden; }
 .entrando-conta-barra span{ display:block; height:100%; width:0; border-radius:6px; background:#4f8fd6; animation:entrandoContaAvanca 9s cubic-bezier(.1,.6,.2,1) forwards; }
 @keyframes entrandoContaAvanca{ from{ width:4%; } to{ width:92%; } }
+
+/* lista ligada a várias matérias do edital: um menu recolhível por matéria (v868) */
+.ed-materia-det{ margin:8px 0; border:1px solid rgba(128,128,128,.3); border-radius:6px; }
+.ed-materia-det > summary.ed-materia{ margin:0; padding:8px 10px; display:flex; flex-wrap:wrap; gap:4px 10px; align-items:baseline; }
+.ed-materia-det > summary.ed-materia::before{ content:'▸'; display:inline-block; width:1.1em; transition:transform .15s; }
+.ed-materia-det[open] > summary.ed-materia::before{ transform:rotate(90deg); }
+.ed-materia-nome{ flex:1 1 60%; min-width:0; }
+.ed-materia-cont{ font-size:12px; font-weight:600; text-transform:none; letter-spacing:0; opacity:.85; }
+.ed-materia-corpo{ padding:2px 8px 8px; }
+.ed-materia-corpo .conc-assunto-falta .name{ white-space:normal; }

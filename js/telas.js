@@ -1720,15 +1720,25 @@ function distribuicaoAssuntosMateriaHtml(m){
       candidatos.forEach(c => { let n = 0; ts.forEach(w => { if(c.st.has(w)) n++; }); const sc = n ? n + (/^\d+\s/.test(c.L.label) ? 0.5 : 0) + n / (c.st.size || 1) * 0.1 : 0; if(sc > pts){ pts = sc; melhor = c.L; } });      // mais palavras em comum; empate: item de nível 1 e depois o mais específico
       if(melhor){ const k = melhor.label; doItem.set(k, (doItem.get(k) || []).concat(x)); }
     });
+    /* lista ligada a várias matérias do edital (ex.: Adm LGPD + LAI × "Saúde Pública, Ética…" e "Segurança do Paciente…"): um menu recolhível por matéria, com a contagem de itens e de FALTA */
+    let grp = null;
+    const fechaGrupo = () => {
+      if(!grp) return;
+      const kg = 'edm:' + m + '||' + grp.cab;
+      out.push(`<details class="composicao-det ed-materia-det" data-comp-tema="${esc(kg)}" ${COMPOSICAO_ABERTOS.has(kg) ? 'open' : ''}><summary class="ed-materia"><span class="ed-materia-nome">${esc(grp.cab)}</span> <span class="ed-materia-cont">${grp.n} ${grp.n === 1 ? 'item' : 'itens'}${grp.falta ? ' · <b>' + grp.falta + ' FALTA</b>' : ''}</span></summary><div class="ed-materia-corpo">${grp.html.join('')}</div></details>`);
+      grp = null;
+    };
+    const emite = (...h) => { (grp ? grp.html : out).push(...h); };
     linhasEd.forEach(L => {
-      if(L.cab){ out.push(`<div class="ed-materia">${esc(L.cab)}</div>`); return; }
+      if(L.cab){ fechaGrupo(); grp = { cab: L.cab, html: [], n: 0, falta: 0 }; return; }
       const x = porLabel.get(nrm(L.label)), ass = doItem.get(L.label);
-      if(x){ usados.add(x); out.push(linhaTema(x)); }
-      else if(ass && ass.length){ ass.forEach(a => usados.add(a)); out.push(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)}</div></div>`, ...ass.map(linhaTema)); }
+      if(x){ usados.add(x); if(grp) grp.n++; emite(linhaTema(x)); }
+      else if(ass && ass.length){ ass.forEach(a => usados.add(a)); if(grp) grp.n++; emite(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)}</div></div>`, ...ass.map(linhaTema)); }
       else if(L.rep) return;      // item repetido em outra matéria do edital: já aparece lá, não duplica aqui
-      else if(L.pai) out.push(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)}</div></div>`);
-      else out.push(`<div class="bar-row composicao-linha conc-assunto-falta" title="Assunto do edital sem questões nesta lista"><div class="name">⚠️ ${esc(L.label)} <span class="conc-tag-falta">FALTA</span></div><div class="bar-track"><div class="bar-fill" style="width:0%;"></div></div><div class="pct">0</div></div>`);
+      else if(L.pai) emite(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)}</div></div>`);
+      else { if(grp){ grp.n++; grp.falta++; } emite(`<div class="bar-row composicao-linha conc-assunto-falta" title="Assunto do edital sem questões nesta lista"><div class="name">⚠️ ${esc(L.label)} <span class="conc-tag-falta">FALTA</span></div><div class="bar-track"><div class="bar-fill" style="width:0%;"></div></div><div class="pct">0</div></div>`); }
     });
+    fechaGrupo();
     const extras = temas.filter(x => !usados.has(x));
     if(extras.length) out.push('<div class="ed-materia">Outros assuntos desta lista</div>', ...extras.map(linhaTema));
     return out.join('');
