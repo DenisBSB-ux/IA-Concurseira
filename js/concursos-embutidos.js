@@ -10313,37 +10313,61 @@ const CONCURSOS_EMBUTIDOS = [
   "banca": "Cebraspe",
   "data": "2027-05-02",
   "rotulo": "02/05/2027 (tarde)",
-  "link": "https://www.cebraspe.org.br",
+  "link": "http://www.cebraspe.org.br/concursos/ses_df_26_especialista",
   "remuneracao": "R$ 4.191,37",
-  "vagas": "30 imediatas (15 AC, 6 PcD, 6 PPP, 3 HIPO) e 190 de cadastro de reserva",
+  "vagas": "30 imediatas (15 AC, 6 PcD, 6 PPP, 3 HIPO) e 190 de cadastro de reserva (95 AC, 38 PcD, 38 PPP, 19 HIPO)",
   "itens": [
    [
     "Edital",
-    "Nº 1 – SES/DF, de 15/12/2026 (DODF nº 232, de 16/12/2026)"
+    "Nº 1 – SES/DF, de 15/12/2026 (DODF nº 232, de 16/12/2026); executado pelo Cebraspe; cargo de Especialista em Saúde da Carreira Especialista em Saúde Pública do DF"
    ],
    [
-    "Banca",
-    "Cebraspe – itens Certo/Errado (um item errado anula um certo)"
+    "Regime",
+    "Regime Jurídico Único dos Servidores Civis do DF (LC 840/2011), Lei Distrital 3.320/2004 e Lei Distrital 5.174/2013"
    ],
    [
-    "Jornada",
-    "20 horas semanais"
+    "Taxa de inscrição",
+    "R$ 108,00"
+   ],
+   [
+    "Inscrições",
+    "17/2 a 9/3/2027; pagamento até 11/3/2027"
+   ],
+   [
+    "Isenção de taxa",
+    "Solicitação de 18 a 25/1/2027"
+   ],
+   [
+    "Fases",
+    "Provas objetivas (P1 e P2) e prova discursiva (P3), eliminatórias e classificatórias; avaliação biopsicossocial (PcD), heteroidentificação (negros) e avaliação da vida pregressa (Lei Distrital 7.462/2024)"
    ],
    [
     "Prova",
-    "2/5/2027 (tarde); 4h30"
+    "2/5/2027, turno da tarde; objetivas e discursiva em 4h30"
    ],
    [
-    "Estrutura",
-    "P1 Conhecimentos gerais (50 itens); P2 Conhecimentos específicos (70 itens); P3 Discursiva (30 pontos, até 30 linhas)"
+    "Objetivas",
+    "P1 Conhecimentos gerais (50 itens) e P2 Conhecimentos específicos (70 itens); itens Certo/Errado; 120 pontos; acerto +1,00, erro −1,00 (um item errado anula um certo), em branco ou marcação dupla 0,00"
    ],
    [
-    "Notas mínimas",
-    "P1 ≥ 10; P2 ≥ 21; P1 + P2 ≥ 36; Discursiva ≥ 15"
+    "Aprovação nas objetivas",
+    "P1 ≥ 10 pontos; P2 ≥ 21 pontos; P1 + P2 ≥ 36 pontos"
    ],
    [
     "Discursiva",
-    "30 pontos, até 30 linhas; conteúdo: Atualidades – tópicos relevantes e atuais de diversas áreas"
+    "30 pontos; texto dissertativo de até 30 linhas, tema comum a todas as especialidades (Atualidades); NPD = NC − 6 × NE ÷ TL; aprovado com NPD ≥ 15,00; corrigida só para os mais bem classificados nas objetivas (Fonoaudiólogo: 220 AC, 88 PcD, 88 PP, 44 HIPO)"
+   ],
+   [
+    "Gabaritos preliminares",
+    "4/5/2027 (com justificativas; recursos de 5 a 11/5/2027)"
+   ],
+   [
+    "Resultado final do concurso",
+    "3/12/2027 (previsto)"
+   ],
+   [
+    "Validade",
+    "2 anos, contados da homologação, prorrogável uma vez por igual período"
    ]
   ],
   "materias": [
@@ -10538,15 +10562,27 @@ const CONCURSOS_EMBUTIDOS = [
     "itens": [
      [
       "Requisito",
-      "Fonoaudiólogo (Cargo 18)"
+      "Graduação em Fonoaudiologia, com diploma registrado, fornecido por instituição reconhecida pelo MEC, e registro no conselho de classe"
      ],
      [
-      "Vagas",
-      "30 imediatas (15 AC, 6 PcD, 6 PPP, 3 HIPO) e 190 de cadastro de reserva"
+      "Vagas imediatas",
+      "30 (15 AC, 6 PcD, 6 PPP, 3 HIPO); cadastro de reserva 190 (95 AC, 38 PcD, 38 PPP, 19 HIPO)"
+     ],
+     [
+      "Remuneração",
+      "R$ 4.191,37"
      ],
      [
       "Jornada",
       "20 horas semanais"
+     ],
+     [
+      "Lotação",
+      "Qualquer unidade da Saúde da Secretaria de Estado de Saúde do DF"
+     ],
+     [
+      "Atribuições",
+      "Planejar, coordenar, controlar, avaliar e executar atividades de promoção da saúde, avaliação e diagnóstico, orientação, terapia, habilitação e reabilitação dos aspectos fonoaudiológicos (audição periférica e central, função vestibular, linguagem oral e escrita, voz, fluência, articulação da fala, sistema miofuncional orofacial, cervical e deglutição); ensino e pesquisa; participar de programas de treinamento"
      ]
     ]
    }
@@ -10642,7 +10678,7 @@ const CONCURSOS_EMBUTIDOS = [
    "Conhecimentos Comuns de Saúde Pública – Sistema Único de Saúde (SUS)": [
     {
      "n": 1,
-     "t": "Evolução histórica da organização do sistema de saúde no Brasil e a construção do SUS: princípios (universalidade, integralidade e equidade), diretrizes (descentralização, regionalização, hierarquização e participação social) e organização; Lei nº 8.080/1990 e suas alterações (Lei Orgânica da Saúde); Lei nº 8.142/1990 e suas alterações (participação da comunidade e transferências intergovernamentais); Decreto nº 7.508/2011 e suas alterações (regiões de saúde, planejamento da saúde e contratos organizativos da ação pública); Redes de Atenção à Saúde (RAS) e redes temáticas (Portaria de Consolidação GM/MS nº 3/2017 e atualizações).",
+     "t": "Evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS): princípios (universalidade, integralidade e equidade), diretrizes (descentralização, regionalização, hierarquização e participação social) e organização; Lei nº 8.080/1990 e suas alterações (Lei Orgânica da Saúde); Lei nº 8.142/1990 e suas alterações (participação da comunidade e transferências intergovernamentais); Decreto nº 7.508/2011 e suas alterações (regiões de saúde, planejamento da saúde e contratos organizativos da ação pública); Redes de Atenção à Saúde (RAS) e redes temáticas (Portaria de Consolidação GM/MS nº 3/2017 e atualizações).",
      "subs": []
     },
     {
