@@ -475,7 +475,7 @@ const CONC_CATALOGO = [
   { slug: 'administrativo-geral', mat: 'Administrativo (geral)', mat2: ['D. Administrativo'], nome: 'Administrativo (geral)', n: 500, dir: ['direito administrativo', 'atos administrativos', 'poderes administrativos'], rel: ['administrativo'] },
   { slug: 'adm-geral-pub', mat: 'Adm Geral & Pub', nome: 'Adm Geral & Pub (administração geral e pública)', n: 200, dir: ['administracao publica', 'administracao geral', 'gestao publica'], rel: ['administracao'] },
   { slug: 'adm-8429', mat: 'Adm (Lei nº 8.429; nº 9.784; nº 2.834)', nome: 'Adm: Lei 8.429, 9.784 e 2.834', n: 200, dir: ['improbidade', 'processo administrativo', '8.429', '9.784', '2.834'], rel: ['direito administrativo'] },
-  { slug: 'adm-lgpd-lai', mat: 'Adm (LGPD + LAI)', nome: 'Adm: LGPD + LAI', n: 203, dir: ['lgpd', 'protecao de dados', 'acesso a informacao', 'lei de acesso', 'transparencia', 'ouvidoria'], rel: ['direito administrativo'] },
+  { slug: 'adm-lgpd-lai', mat: 'Adm (LGPD + LAI)', nome: 'Adm: LGPD + LAI', n: 203, dir: ['lgpd', 'protecao de dados', 'acesso a informacao', 'lei de acesso', 'transparencia', 'ouvidoria', '13.709', '12.527'], rel: ['direito administrativo'] },
   { slug: 'afo', mat: 'AFO', nome: 'AFO', n: 300, dir: ['orcamento', 'financas publicas', 'administracao financeira', 'afo', 'responsabilidade fiscal', 'lrf', 'contabilidade publica', 'direito financeiro'], rel: [] },
   { slug: 'contabilidade-publica', mat: 'Contabilidade Pública', nome: 'Contabilidade Pública', n: 0, dir: ['contabilidade publica'], rel: [] },
   { slug: 'direito-financeiro', mat: 'Direito Financeiro', nome: 'Direito Financeiro', n: 0, dir: ['direito financeiro'], rel: [] },
@@ -493,7 +493,7 @@ const CONC_CATALOGO = [
   { slug: 'lei-14133', mat: 'Lei 14.133 220', nome: 'Lei 14.133/2021 (Licitações)', n: 232, dir: ['14.133', 'licitacoes', 'licitacao', 'licitacoes e contratos'], rel: ['contratos administrativos'] },
   { slug: 'lei-organica-tcdf', mat: 'Lei Orgânica do TCDF', nome: 'Lei Orgânica do TCDF (LC 1/1994)', n: 225, dir: ['lei organica do tcdf', 'lei organica do tribunal de contas', 'lc 1/1994'], rel: ['controle externo', 'tribunal de contas'] },
   { slug: 'lodf', mat: 'LODF', nome: 'LODF', n: 224, dir: ['lei organica do distrito federal', 'lodf', 'lei organica do df'], rel: ['distrito federal'] },
-  { slug: 'pdpm', mat: 'PDPM Mulheres', nome: 'PDPM / Mulheres (Lei Maria da Penha)', n: 200, dir: ['maria da penha', 'violencia domestica', 'politicas para mulheres', 'pdpm'], rel: ['mulher', 'genero'] },
+  { slug: 'pdpm', mat: 'PDPM Mulheres', nome: 'PDPM / Mulheres (Lei Maria da Penha)', n: 200, dir: ['maria da penha', 'violencia domestica', 'politicas para mulheres', 'politica para mulheres', 'pdpm'], rel: ['mulher', 'genero'] },
   { slug: 'previdenciario', mat: 'Previdenciário', nome: 'Previdenciário', n: 233, dir: ['previdenciario', 'seguridade social', 'previdencia'], rel: [] },
   { slug: 'primeiros-socorros', mat: 'Primeiros Socorros', nome: 'Primeiros Socorros', n: 100, dir: ['primeiros socorros'], rel: [] },
   { slug: 'reg-interno', mat: 'Reg. Interno', nome: 'Regimento Interno do TCDF', n: 215, dir: ['regimento interno'], rel: ['tribunal de contas', 'controle externo'] },
@@ -562,11 +562,13 @@ function concursoComparar(c){
       if(ks.length && !semListaM && !porNome.has(e.slug) && !r.diretas.includes(e) && new RegExp(ks.join('|')).test(txt)){ r.diretas.push(e); porNome.add(e.slug); (r.norma = r.norma || {})[e.slug] = ks.join('|'); }
     });
     if(fora.size){ r.diretas = r.diretas.filter(e => !fora.has(e.slug)); r.relacionadas = r.relacionadas.filter(e => !fora.has(e.slug)); r.vizinhas = r.vizinhas.filter(e => !fora.has(e.slug)); }
-    if(/ licitac/.test(txt)) CONC_CATALOGO.forEach(e => { if((c.tambemMostrar || []).includes(e.slug) && !r.vizinhas.includes(e) && !r.diretas.includes(e)) r.vizinhas.push(e); });      // escolha do usuário: listas de licitações/contratos ficam visíveis
-    if(r.diretas.length) r.relacionadas = [];
+    if(/ licitac/.test(txt)) CONC_CATALOGO.forEach(e => { if((c.tambemMostrar || []).includes(e.slug) && !r.diretas.includes(e)){ (r.explicitas = r.explicitas || []).push(e); if(!r.vizinhas.includes(e)) r.vizinhas.push(e); } });      // escolha do usuário: listas de licitações/contratos ficam visíveis
+    /* ligada só pela norma citada no item: não esconde as listas relacionadas pelo nome da matéria (ex.: Noções de Informática cita a LGPD, mas continua relacionada a Análise de Dados) */
+    if(r.diretas.length && !(r.norma && r.diretas.every(e => r.norma[e.slug]))) r.relacionadas = [];
     return { materia: m, peso: qn[concNorm(m)] || 0, ...r };
   });
-  const usados = new Set(); linhas.forEach(l => l.diretas.concat(l.relacionadas, l.vizinhas || []).forEach(e => usados.add(e.slug)));
+  /* lista visível = ligada por nome/norma (diretas), relacionada ou escolhida pelo concurso (tambemMostrar/mantemVisiveis); "vizinha" (só palavra-chave de outra matéria do edital) conta para a cobertura, mas NÃO mantém a lista visível */
+  const usados = new Set(); linhas.forEach(l => l.diretas.concat(l.relacionadas, l.explicitas || []).forEach(e => usados.add(e.slug)));
   (c.mantemVisiveis || []).forEach(sl => usados.add(sl));      // listas da base que continuam visíveis mesmo com a matéria do edital separada (FALTA LISTA)
   return { linhas, usados, cobertas: linhas.filter(l => l.diretas.length).length, parciais: linhas.filter(l => !l.diretas.length && l.relacionadas.length).length, semLista: linhas.filter(l => !l.diretas.length && !l.relacionadas.length) };
 }
@@ -756,12 +758,14 @@ function concursoMateriaNoCargo(nome, cmp){
   const e = concEntradaDaMateria(nome);
   /* a lista "Licitações e contratos administrativos" (Lei 14.133) só fica no cargo quando o edital cobre licitações/contratos; antes ficava visível em qualquer concurso */
   if(e) return e.slug === 'licitacoes-contratos' ? ['licitacoes-contratos', 'lei-14133', 'contratos'].some(sl => cmp.usados.has(sl)) : cmp.usados.has(e.slug);
-  if(/\bd\.?\s*administrativo\s*\(/i.test(String(nome))) return true;   // D. Administrativo (leis): partes do item 10.4/11/13/14 do edital, não ficam "fora do cargo"
+  if(/\bd\.?\s*administrativo\s*\(/i.test(String(nome))) return cmp.linhas.some(l => /administrativ/.test(concNorm(l.materia)));   // D. Administrativo (leis): partes de Direito Administrativo; só ficam se o edital tiver essa matéria
   // lista importada por você que não é uma das 20 da base: fica se o nome bater com alguma matéria do edital
-  if(/4\.717\/2011/.test(nm)) return true;      // Lei Distrital 4.717/2011 consta do edital: nunca recebe o selo "fora do cargo"
+  if(/4\.717\/2011/.test(nm)) return concTopicosDoCargo().some(x => /4\.717\/2011/.test(x.t + ' ' + (x.subs || []).join(' ')));      // Lei Distrital 4.717/2011: só quando o edital a cita
   const nn = concNucleo(nome);
   if(concTopicosDoCargo().some(x => concListaCasaTopico(nome, x.t))) return true;
-  return cmp.linhas.some(l => { const ln = concNorm(l.materia), lc = concNucleo(l.materia); return ln.includes(nm) || nm.includes(ln) || (nn && lc && (nn === lc || lc.includes(nn) || nn.includes(lc))); });
+  /* nome da lista × nome da matéria do edital: por palavras inteiras ("penal" não casa "processual penal" por acaso) */
+  const pal = (a, b) => a.length >= 4 && (' ' + b + ' ').includes(' ' + a + ' ');
+  return cmp.linhas.some(l => { const ln = concNorm(l.materia), lc = concNucleo(l.materia); return ln === nm || pal(ln, nm) || pal(nm, ln) || (nn && lc && (nn === lc || pal(lc, nn) || pal(nn, lc))); });
 }
 /* para o cargo ativo: quais matérias da base ficam visíveis, quais saem e quais do edital ainda não têm lista */
 function concursoListaAdaptada(nomes){

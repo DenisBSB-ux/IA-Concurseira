@@ -9433,6 +9433,7 @@ const CONCURSOS_EMBUTIDOS = [
  },
  {
   "id": "bcb-2024-analista-pre",
+  "mantemVisiveis": ["adm-8429"],
   "embutido": true,
   "preEdital": true,
   "nome": "BCB 2024 — Analista do Banco Central",
