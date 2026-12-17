@@ -798,6 +798,24 @@ const CONC_ALIAS = [[/\blindb\b/gi, ' lei de introducao as normas do direito bra
 function concNum(x){ return Math.round((Number(x) || 0) * 10) / 10; }
 /* número da matéria no edital (ex.: "12. "), só quando o concurso o define (campo numMaterias, anexo do SES-DF) */
 function concNumMat(nome){ try{ const n = ((typeof CONCURSO !== 'undefined' && CONCURSO.numMaterias) || {})[nome]; return n ? n + '. ' : ''; }catch(_){ return ''; } }
+/* Tabela "Estatísticas por matéria" na ordem do anexo do edital (concursos com numMaterias): uma linha por matéria do anexo, com a lista ligada
+   dentro dela (estatísticas da lista) ou FALTA LISTA; lista que cobre 2 matérias fica na 1ª e a 2ª mostra "usa a lista X". Devolve null sem numMaterias. */
+function concursoLinhasPorAnexo(linhas, faltam){
+  const num = (typeof CONCURSO !== 'undefined' && CONCURSO.numMaterias) || null; if(!num) return null;
+  const cmp = concursoComparar(CONCURSO), ordem = Object.keys(num).sort((x, y) => num[x] - num[y]);
+  const porLista = {}; linhas.forEach(l => { porLista[concNorm(l.nome)] = l; });
+  const dona = {}, out = [];
+  ordem.forEach(m => {
+    const cl = cmp.linhas.find(x => x.materia === m), rot = num[m] + '. ' + m;
+    const ls = cl ? cl.diretas.concat(cl.relacionadas) : [], donas = [], remetidas = [];
+    ls.forEach(e => { const k = concNorm(e.mat), row = porLista[k]; if(!row) return; if(dona[k] === undefined || dona[k] === m){ if(dona[k] === undefined){ dona[k] = m; donas.push(row); } } else remetidas.push(row); });
+    if(donas.length){ donas.forEach(row => out.push(Object.assign({}, row, { rotulo: donas.length > 1 ? rot + ' — ' + row.nome : rot }))); return; }
+    const f = faltam.find(x => x.nome === m) || { nome: m, faltante: true, peso: 0, acertos: 0, erros: 0, pct: 0, respondidas: 0, total: 0, ativa: false };
+    out.push(Object.assign({}, f, { rotulo: rot, refLista: remetidas.length ? remetidas[0].nome : '' }));
+  });
+  linhas.forEach(l => { if(dona[concNorm(l.nome)] === undefined) out.push(l); });      // listas fora das matérias do anexo (ex.: fora do cargo) ficam no fim
+  return out;
+}
 function concCurto(t, n){ t = String(t || ''); n = n || 150; return t.length > n ? t.slice(0, n - 1) + '…' : t; }
 function concStems(txt){
   let t0 = String(txt || ''); CONC_ALIAS.forEach(([re, to]) => { t0 = t0.replace(re, to); });
