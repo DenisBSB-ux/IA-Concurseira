@@ -10729,6 +10729,9 @@ const CONCURSOS_EMBUTIDOS = [
      "subs": []
     }
    ]
-  }
+  },
+  "semListaMaterias": [
+   "Conhecimentos Comuns de Saúde Pública – Sistema Único de Saúde (SUS)"
+  ]
  }
 ];
