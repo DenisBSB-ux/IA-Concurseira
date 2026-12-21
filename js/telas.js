@@ -930,7 +930,7 @@ function renderDashboardAnalitico(){
       const pctErro = tt ? 100-pctAcerto : 0;
       return `
       <div class="assunto-analise-row">
-        <div class="assunto-analise-nome">${esc(a.tema)} <span class="cnt">(${a.total})</span></div>
+        <div class="assunto-analise-nome">${esc(rotuloAssuntoNoEdital(STATE.materia, a.tema))} <span class="cnt">(${a.total})</span></div>
         <div class="assunto-analise-incidencia" title="Frequência nesta base: ${a.nProvasComTema} de ${a.totalProvas} provas (${pct(a.frequencia)}); últimos 5 anos: ${a.provasRecentesComTema} de ${a.totalProvasRecentes}">
           <span class="inc-badge" style="background:transparent;color:inherit;font-weight:600;">Base: ${a.nProvasComTema}/${a.totalProvas} provas · ${pct(a.frequencia)}</span>
         </div>
@@ -952,7 +952,7 @@ function renderLetterhead(){
   const totalVisivel = ALL_QUESTIONS.filter(q=>!q.duplicataOculta).length;
   const countBadge = '';
   const tituloExibido = 'IA Concurseira';
-  const escopoTema = (STATE.materia && STATE.tema!=='todos') ? `<div class="escopo-aviso">📍 estatísticas filtradas por assunto: <b>${esc(STATE.tema)}</b> — <a href="#" id="link-limpar-assunto-header">ver a matéria inteira</a></div>` : '';
+  const escopoTema = (STATE.materia && STATE.tema!=='todos') ? `<div class="escopo-aviso">📍 estatísticas filtradas por assunto: <b>${esc(rotuloAssuntoNoEdital(STATE.materia, STATE.tema))}</b> — <a href="#" id="link-limpar-assunto-header">ver a matéria inteira</a></div>` : '';
   return `
   <div class="letterhead">
     <div class="seal">
@@ -1392,7 +1392,7 @@ function renderLanding(){
   const tabelaEstat = renderEstatisticasPorMateria();
   return `
   <div class="landing-hero">
-    <h2 class="section-title">${esc(STATE.materia || 'Painel do candidato')}${STATE.tema!=='todos' ? ` <span class="materia-assunto-label" style="font-size:14px;">· ${esc(STATE.tema)}</span>` : ''} ${STATE.materia ? atualizacaoLegalBadge(STATE.materia) : ''} ${qtdSimuladosGerados>0 ? `<span class="sim-count-badge">${qtdSimuladosGerados}</span>` : ''}</h2>
+    <h2 class="section-title">${esc(STATE.materia || 'Painel do candidato')}${STATE.tema!=='todos' ? ` <span class="materia-assunto-label" style="font-size:14px;">· ${esc(rotuloAssuntoNoEdital(STATE.materia, STATE.tema))}</span>` : ''} ${STATE.materia ? atualizacaoLegalBadge(STATE.materia) : ''} ${qtdSimuladosGerados>0 ? `<span class="sim-count-badge">${qtdSimuladosGerados}</span>` : ''}</h2>
     ${STATE.simuladoSalvoMsg ? `<div class="side-status ok" style="margin-bottom:8px;">✓ Simulado salvo! Veja em "Simulados salvos" logo abaixo.</div>` : ''}
     ${(()=>{ const d = diasDesdeUltimoBackupArquivo(); const temProgresso = Object.values(PROGRESS||{}).some(b=>b && Object.keys(b.perguntas||{}).length>20);
       return (temProgresso && (d===null || d>=14)) ? `<div class="side-status" style="margin-bottom:8px;font-size:12px;">💾 ${d===null ? 'Você ainda não baixou um backup do seu progresso.' : 'Seu último backup em arquivo foi há '+d+' dias.'} <button type="button" class="btn-outline btn-sm" data-exportar-backup>Baixar agora</button></div>` : ''; })()}
@@ -1922,7 +1922,7 @@ function gerarImpressao(){
   const niveisTxt = Array.from(setup.niveis).map(k=>NIVEL_LABEL[k]).join(', ');
   const html = `
     <div class="print-header">
-      <h2>${esc(CONFIG.title)} — ${esc(nomeMateriaTela(STATE.materia))}${STATE.tema!=='todos'?` · ${esc(STATE.tema)}`:''}</h2>
+      <h2>${esc(CONFIG.title)} — ${esc(nomeMateriaTela(STATE.materia))}${STATE.tema!=='todos'?` · ${esc(rotuloAssuntoNoEdital(STATE.materia, STATE.tema))}`:''}</h2>
       <p>${questoes.length} questões · Nível de incidência: ${esc(niveisTxt)} · Gerado em ${dataHoje}</p>
     </div>
     ${questoes.map((q,i)=>`
