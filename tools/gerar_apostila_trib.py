@@ -606,7 +606,11 @@ def publicar(slug, arq, nome, titulo_botao, materia='D.Tributário'):
     bloco = ' ' + json.dumps(reg, ensure_ascii=False, indent=1).replace('\n', '\n ')
     if pdf in a: a = re.sub(r' \{\s*"m": "%s",\s*"t": "[^"]*",\s*"id": "",\s*"kb": \d+,\s*"url": "%s",\s*"local": true\s*\},?\n' % (re.escape(materia), re.escape(pdf)), lambda _m: bloco + ',\n', a, count=1)
     else: a = re.sub(r',?\s*\n\];\n', lambda _m: ',\n' + bloco + '\n];\n', a, count=1)
-    open(ap, 'w', encoding='utf-8').write(a); return kb
+    open(ap, 'w', encoding='utf-8').write(a)
+    # o selo "Atualizar de acordo com o edital" lê js/apostilas-secoes.js (títulos do .md): regenerar sempre que uma apostila muda (o .md é gravado antes de publicar())
+    try: subprocess.run(['node', os.path.join(RAIZ, 'tools', 'gerar_secoes_apostilas.js')], cwd=RAIZ, check=False)
+    except Exception: pass
+    return kb
 ANTIGOS = ['apostilas/d-tributario/Direito_Tributario_itens_complementares.pdf', 'apostilas/d-tributario/Direito_e_Legislacao_Tributaria_apostila.pdf', 'apostilas/d-tributario-direito-tributario-04-09.pdf']      # botões que esta geração substitui
 if QUAL.endswith('dados') and QUAL[:-5] in ('civ', 'dt', 'lt', 'cp') + tuple(GERAL): gerar_dados(QUAL[:-5]); sys.exit(0)
 # ---- Portões antes de gerar (usuário, 15/12/2026): matéria completa e teoria conferida há no máximo 7 dias ----

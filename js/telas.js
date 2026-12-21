@@ -1210,10 +1210,22 @@ function apostilasDe(materia){
   const cand = new Set([materia, apostilaMateria(materia), sem, apostilaMateria(sem)]);
   return APOSTILAS.filter(a => cand.has(a.m));
 }
+/* Itens folha do edital em uso que NÃO têm seção em nenhuma apostila da matéria (títulos em js/apostilas-secoes.js, gerado do .md). null = sem dados para comparar (apostila só em PDF ou sem edital). */
+function apostilaItensSemSecao(materia){
+  try{
+    if(typeof APOSTILAS_SECOES === 'undefined' || typeof concursoEditalLinhas !== 'function') return null;
+    const secoes = []; apostilasDe(materia).forEach(a => { (APOSTILAS_SECOES[a.url] || []).forEach(t => secoes.push(String(t).replace(/^\d+(?:\.\d+)*\.?\s+/, ''))); });
+    const linhas = concursoEditalLinhas(materia); if(!secoes.length || !linhas) return null;
+    const folhas = linhas.filter(L => !L.cab && !L.pai && !L.rep);
+    const sem = folhas.filter(L => { const ti = outrasTextoItem(L.label), st = concStems(ti); return !secoes.some(t => outrasAssuntoEquivale(ti, st, t)); });
+    return { sem: sem.length, total: folhas.length };
+  }catch(_){ return null; }
+}
 function apostilaChip(materia){
   const ap = apostilasDe(materia), n = ap.length; if(!n) return '';
-  const um = n === 1;
-  return ` <button type="button" class="ap-link" data-apostila-pop="${esc(String(APOSTILAS.indexOf(ap[0])))}" title="${um ? 'Ler a apostila em PDF (abre numa janela)' : 'Ler as ' + n + ' apostilas desta matéria (abre numa janela)'}"><span class="ap-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6M9 12h6"/></svg></span><span class="ap-tx">${um ? 'Apostila' : n + ' apostilas'}</span></button>`;
+  const um = n === 1, df = apostilaItensSemSecao(materia);
+  const selo = (df && df.sem > 0) ? ` <span class="ap-atualizar" title="${esc(df.sem + ' de ' + df.total + ' itens do edital em uso não têm seção na apostila: atualizar de acordo com o edital')}">↻ Atualizar de acordo com o edital (${df.sem})</span>` : '';
+  return ` <button type="button" class="ap-link" data-apostila-pop="${esc(String(APOSTILAS.indexOf(ap[0])))}" title="${um ? 'Ler a apostila em PDF (abre numa janela)' : 'Ler as ' + n + ' apostilas desta matéria (abre numa janela)'}"><span class="ap-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6M9 12h6"/></svg></span><span class="ap-tx">${um ? 'Apostila' : n + ' apostilas'}</span></button>${selo}`;
 }
 /* janela (pop-up) com o PDF da apostila: arquivo do site direto; do Drive, pela visualização incorporada */
 function apostilaPopAbrir(i, semEditor){
