@@ -1547,7 +1547,7 @@ function renderComposicaoSimulado(queue, titulo, destaque){
   return `<div class="composicao">
     <div class="composicao-titulo${destaque?' composicao-titulo-destaque':''}">${esc(titulo||'Composição do simulado')}${destaque ? '' : ` <b>${queue.length}</b> ${queue.length===1?'questão':'questões'}`}</div>
     ${ordem.map(t=>{
-      const linha = `<div class="name">${esc(t)}</div>
+      const linha = `<div class="name">${esc(rotuloAssuntoNoEdital(STATE.materia, t))}</div>
       <div class="bar-track"><div class="bar-fill" style="width:${Math.max(4, Math.round(cont[t]*100/max))}%;"></div></div>
       <div class="pct">${cont[t]}</div>`;
       if(!destaque) return `<div class="bar-row composicao-linha" title="${esc(t)}">${linha}</div>`;
@@ -1719,6 +1719,25 @@ function ligarTemasAoEdital(temas, linhasEd){
     });
   return { nrm, porLabel, doItem, cobre };
 }
+/* Rótulo do assunto da lista na numeração do EDITAL em uso (usuário, 21/12/2026): o assunto "5.1 Hierárquico, disciplinar…" vem do edital de origem da lista;
+   no edital da RFB ele aparece como "2.1 Hierárquico, disciplinar…" (número do item onde cai). Assunto que não cai em item nenhum perde o número de origem; o que já tem o texto do item fica como está. */
+const _semNumAss = x => String(x || '').replace(/^\d+(?:\.\d+)*\s+/, '');
+let _rotAssCache = { k: '', v: null };
+function rotuloAssuntoNoEdital(m, tema){
+  try{
+    if(typeof CONCURSO === 'undefined' || CONCURSO.padrao !== false) return tema;      // concurso padrão (TCDF): as listas já seguem a numeração do edital
+    const linhasEd = (typeof concursoEditalLinhas === 'function') ? concursoEditalLinhas(m) : null; if(!linhasEd) return tema;
+    const chave = m + '|' + (typeof CONCURSO !== 'undefined' && CONCURSO.id || '') + '|' + ALL_QUESTIONS.length + '|' + linhasEd.length;
+    if(_rotAssCache.k !== chave){
+      const cont = {}; questoesDaMateria(m).forEach(q => { const t = q.tema || 'Geral'; cont[t] = 1; });
+      const temas = Object.keys(cont), { nrm, porLabel, doItem } = ligarTemasAoEdital(temas, linhasEd), v = new Map();
+      linhasEd.forEach(L => { if(L.cab) return; const num = (L.label.match(/^(\d+(?:\.\d+)*)\s/) || [])[1]; (doItem.get(L.label) || []).forEach(a => { if(!porLabel.get(nrm(L.label))) v.set(a, num ? num + ' ' + _semNumAss(a) : _semNumAss(a)); }); });
+      temas.forEach(t => { if(!v.has(t) && !linhasEd.some(L => !L.cab && nrm(L.label) === nrm(t))) v.set(t, _semNumAss(t)); });
+      _rotAssCache = { k: chave, v };
+    }
+    return _rotAssCache.v.get(tema) || tema;
+  }catch(_){ return tema; }
+}
 /* Linhas folha (item/subitem) do edital sem nenhum assunto/questão na lista da matéria: são as que aparecem como FALTA */
 function concursoFaltantesDaMateria(m){
   try{
@@ -1744,9 +1763,9 @@ function distribuicaoAssuntosMateriaHtml(m){
   const semArt = materiaSemArtigos(m);
   const linhaTema = t=>{
     const k = 'ass:'+m+'||'+t;
-    if(semArt) return `<div class="composicao-det"><div class="bar-row composicao-linha" title="${esc(t)}"><div class="name">${esc(t)}${(an && !an.permitidos.has(t)) ? ' <span class="conc-tag-fora">fora do edital</span>' : ''}</div><div class="bar-track"><div class="bar-fill" style="width:${Math.max(4, Math.round(cont[t]*100/max))}%;"></div></div><div class="pct">${cont[t]} <button type="button" class="btn-treinar-tema" data-treinar-tema="1" title="Estudar só as questões deste assunto">▶</button></div></div></div>`;
+    if(semArt) return `<div class="composicao-det"><div class="bar-row composicao-linha" title="${esc(rotuloAssuntoNoEdital(m, t))}"><div class="name">${esc(rotuloAssuntoNoEdital(m, t))}${(an && !an.permitidos.has(t)) ? ' <span class="conc-tag-fora">fora do edital</span>' : ''}</div><div class="bar-track"><div class="bar-fill" style="width:${Math.max(4, Math.round(cont[t]*100/max))}%;"></div></div><div class="pct">${cont[t]} <button type="button" class="btn-treinar-tema" data-treinar-tema="1" title="Estudar só as questões deste assunto">▶</button></div></div></div>`;
     return `<details class="composicao-det" data-comp-tema="${esc(k)}" ${COMPOSICAO_ABERTOS.has(k)?'open':''}>
-      <summary class="bar-row composicao-linha" title="${esc(t)}"><div class="name">${esc(t)}${(an && !an.permitidos.has(t)) ? ' <span class="conc-tag-fora">fora do edital</span>' : ''}</div><div class="bar-track"><div class="bar-fill" style="width:${Math.max(4, Math.round(cont[t]*100/max))}%;"></div></div><div class="pct">${cont[t]} <button type="button" class="btn-treinar-tema" data-treinar-tema="1" title="Estudar só as questões deste assunto">▶</button></div></summary>
+      <summary class="bar-row composicao-linha" title="${esc(rotuloAssuntoNoEdital(m, t))}"><div class="name">${esc(rotuloAssuntoNoEdital(m, t))}${(an && !an.permitidos.has(t)) ? ' <span class="conc-tag-fora">fora do edital</span>' : ''}</div><div class="bar-track"><div class="bar-fill" style="width:${Math.max(4, Math.round(cont[t]*100/max))}%;"></div></div><div class="pct">${cont[t]} <button type="button" class="btn-treinar-tema" data-treinar-tema="1" title="Estudar só as questões deste assunto">▶</button></div></summary>
       <div class="composicao-arts">${COMPOSICAO_ABERTOS.has(k)?detalharArtigosDoAssunto(m,t):''}</div>
     </details>`;
   };
@@ -1767,7 +1786,7 @@ function distribuicaoAssuntosMateriaHtml(m){
       const x = porLabel.get(nrm(L.label)), ass = doItem.get(L.label);
       if(x){ usados.add(x); if(grp) grp.n++; emite(linhaTema(x)); }
       else if(ass && ass.length){ ass.forEach(a => usados.add(a)); if(grp) grp.n++; emite(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)}</div></div>`, ...ass.map(linhaTema)); }
-      else if((cobre.get(L.label) || []).length){ if(grp) grp.n++; emite(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)} <span class="conc-tag-ok">✓ coberto por «${esc(concCurto(cobre.get(L.label)[0]))}»</span></div></div>`); }
+      else if((cobre.get(L.label) || []).length){ if(grp) grp.n++; emite(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)} <span class="conc-tag-ok">✓ coberto por «${esc(concCurto(rotuloAssuntoNoEdital(m, cobre.get(L.label)[0])))}»</span></div></div>`); }
       else if(L.rep) return;      // item repetido em outra matéria do edital: já aparece lá, não duplica aqui
       else if(L.pai) emite(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)}</div></div>`);
       else { if(grp){ grp.n++; grp.falta++; } emite(`<div class="bar-row composicao-linha conc-assunto-falta" title="Assunto do edital sem questões nesta lista"><div class="name">⚠️ ${esc(L.label)} <span class="conc-tag-falta">FALTA</span></div><div class="bar-track"><div class="bar-fill" style="width:0%;"></div></div><div class="pct">0</div></div>`); }
