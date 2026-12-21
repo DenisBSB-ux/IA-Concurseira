@@ -11,3 +11,5 @@ __pycache__/
 *.pyc
 # Índice local da prateleira (gerado do zip de exportação; não vai para o repositório)
 prateleira*.json
+foto*.json
+novo_edital_saida/
