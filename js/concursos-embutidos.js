@@ -11222,6 +11222,7 @@ const CONCURSOS_EMBUTIDOS = [
    ]
   ],
   "materias": [],
+  "abasPorMateria": true,
   "listasExtras": {
    "Contabilidade Geral e Avançada": [
     "Contabilidade Geral e de Custos"
