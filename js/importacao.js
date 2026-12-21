@@ -1406,9 +1406,15 @@ function materiasDistintasDoMesmoEdital(a, b){
     });
   }catch(_){ return false; }
 }
+/* pares que o usuário mandou MANTER SEPARADOS ("✖ Cancelar" no aviso): não voltam a ser sugeridos neste aparelho (cópias intencionais entre listas, ex.: Leis Federais × Administrativo (geral)) */
+const PARES_MESCLAR_IGNORADOS_KEY = 'ia_pares_mesclar_ignorados_v1';
+function chaveParMesclar(a, b){ return [a, b].sort().join('||'); }
+function paresMesclarIgnorados(){ try{ return new Set(JSON.parse(localStorage.getItem(PARES_MESCLAR_IGNORADOS_KEY) || '[]')); }catch(_){ return new Set(); } }
+function ignorarParMesclar(a, b){ try{ const s = paresMesclarIgnorados(); s.add(chaveParMesclar(a, b)); localStorage.setItem(PARES_MESCLAR_IGNORADOS_KEY, JSON.stringify([...s])); }catch(_){} CACHE_MATERIAS_DUPLICADAS = { assinatura: null, pares: [] }; }
 let CACHE_MATERIAS_DUPLICADAS = { assinatura: null, pares: [] };
 function detectarMateriasDuplicadas(){
-  const assinatura = ALL_QUESTIONS.length + '|' + materiasDisponiveis().join('|');
+  const ignorados = paresMesclarIgnorados();
+  const assinatura = ALL_QUESTIONS.length + '|' + materiasDisponiveis().join('|') + '|' + ignorados.size;
   if(CACHE_MATERIAS_DUPLICADAS.assinatura===assinatura) return CACHE_MATERIAS_DUPLICADAS.pares;
   const mapa = chavesPorMateria();
   const nomes = Object.keys(mapa).filter(m=>mapa[m].size>=3);
@@ -1419,6 +1425,7 @@ function detectarMateriasDuplicadas(){
       if(r.pct<LIMIAR_MATERIA_SEMELHANTE) continue;
       // duas matérias distintas do MESMO edital (ex.: cópias da varredura entre matérias) não são duplicata
       if(materiasDistintasDoMesmoEdital(nomes[i], nomes[j])) continue;
+      if(ignorados.has(chaveParMesclar(nomes[i], nomes[j]))) continue;      // o usuário já escolheu manter as duas
       // empate de tamanho: fica o nome mais descritivo (mais longo)
       const a = nomes[i], b = nomes[j];
       const aVira = mapa[a].size!==mapa[b].size ? mapa[a].size<mapa[b].size : a.length<b.length;
@@ -1435,11 +1442,12 @@ function renderAvisoMateriasDuplicadas(){
   if(pares.length===0) return '';
   return `<div class="card-block" style="margin-top:24px;border:1px solid var(--stamp-red);">
     <h3>⚠ Matérias com o mesmo conteúdo sob nomes diferentes</h3>
-    <p style="font-size:12px;color:var(--ink-soft);margin-bottom:12px;">Estas matérias têm muitas questões com o mesmo enunciado. Mesclar junta tudo numa só, mantém a versão mais atual de cada questão repetida e soma o progresso.</p>
+    <p style="font-size:12px;color:var(--ink-soft);margin-bottom:12px;">Estas matérias têm muitas questões com o mesmo enunciado. <b>Aceitar</b> junta tudo numa só, mantém a versão mais atual de cada questão repetida e soma o progresso. <b>Cancelar</b> mantém as duas separadas (cópia intencional entre listas) e não avisa de novo neste aparelho.</p>
     ${pares.map(p=>`<div class="bar-row" style="flex-wrap:wrap;">
       <div class="name">"${esc(p.origem)}" ↔ "${esc(p.destino)}"</div>
       <div class="pct" style="margin-right:8px;width:auto;white-space:nowrap;">${p.bateram} em comum (${Math.round(p.pct*100)}%)</div>
-      <button class="btn-outline" data-mesclar-par-origem="${esc(p.origem)}" data-mesclar-par-destino="${esc(p.destino)}" style="padding:4px 10px;font-size:11px;">🔗 Mesclar "${esc(p.origem)}" em "${esc(p.destino)}"</button>
+      <button class="btn-outline" data-mesclar-par-origem="${esc(p.origem)}" data-mesclar-par-destino="${esc(p.destino)}" style="padding:4px 10px;font-size:11px;">✅ Aceitar: mesclar "${esc(p.origem)}" em "${esc(p.destino)}"</button>
+      <button class="btn-outline" data-manter-par-origem="${esc(p.origem)}" data-manter-par-destino="${esc(p.destino)}" style="padding:4px 10px;font-size:11px;margin-left:6px;">✖ Cancelar: manter separadas</button>
     </div>`).join('')}
   </div>`;
 }
