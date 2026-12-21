@@ -527,13 +527,14 @@ document.addEventListener('click', e => {
   if(FX_ABERTO && !(e.target.closest && e.target.closest('.bc-menu'))){ FX_ABERTO = null; render(); }
 });
 document.addEventListener('keydown', e => { if(e.key === 'Escape' && FX_ABERTO){ FX_ABERTO = null; render(); } });
-function computeSnapshotMateria(materiaKey, comFiltroBanca){
+function computeSnapshotMateria(materiaKey, comFiltroBanca, soTemas){      // soTemas (Set de assuntos): aba por matéria do edital (RFB) conta só as questões desses assuntos
   const bucket = getBucket(materiaKey);
   let ac=0, erradas=0, ultimaRespostaTs=null;
   Object.entries(bucket.perguntas).forEach(([uid,p])=>{
     const qq = BY_UID[uid];
     if(!qq || qq.duplicataOculta || (qq.t!=='CE' && qq.t!=='MC')) return; // órfã, duplicata oculta ou fora do escopo do total: não conta (senão 'respondidas' passa do total)
     if(comFiltroBanca && !questaoNosFiltros(qq)) return;
+    if(soTemas && !soTemas.has(qq.tema || 'Geral')) return;
     if(p.ultimoResultado===true) ac++;
     else if(p.ultimoResultado===false) erradas++;
     // (item 3) última resposta dada nesta matéria — o último item do histórico
@@ -544,7 +545,7 @@ function computeSnapshotMateria(materiaKey, comFiltroBanca){
       if(tsDaQuestao && (!ultimaRespostaTs || tsDaQuestao>ultimaRespostaTs)) ultimaRespostaTs = tsDaQuestao;
     }
   });
-  const totalPontuavel = ALL_QUESTIONS.filter(q=>q.materia===materiaKey && !q.duplicataOculta && (q.t==='CE'||q.t==='MC') && (!comFiltroBanca || questaoNosFiltros(q))).length;
+  const totalPontuavel = ALL_QUESTIONS.filter(q=>q.materia===materiaKey && !q.duplicataOculta && (q.t==='CE'||q.t==='MC') && (!comFiltroBanca || questaoNosFiltros(q)) && (!soTemas || soTemas.has(q.tema || 'Geral'))).length;
   return { taxa: pct(ac, ac+erradas), ac, erradas, totalPontuavel, ultimaRespostaTs };
 }
 
@@ -783,7 +784,8 @@ function renderEstatisticasPorMateria(){
   if(filtroAtivo){ for(let i = linhas.length - 1; i >= 0; i--) if(!linhas[i].total) linhas.splice(i, 1); }
   const somaQ = linhas.reduce((a, l) => a + (l.total || 0), 0);
   const faltam = adapt.faltantes.map(f => ({ nome: f.materia, faltante: true, peso: f.peso, acertos: 0, erros: 0, pct: 0, respondidas: 0, total: 0, ativa: false }));
-  if(!filtroAtivo){ const porAnexo = (typeof concursoLinhasPorAnexo === 'function') ? concursoLinhasPorAnexo(linhas, faltam) : null; if(porAnexo) linhas = porAnexo; else linhas.unshift(...faltam); linhas = concExpandirAbas(linhas); }      // concurso com anexo numerado: uma linha por matéria, na ordem do anexo
+  if(!filtroAtivo){ const porAnexo = (typeof concursoLinhasPorAnexo === 'function') ? concursoLinhasPorAnexo(linhas, faltam) : null; if(porAnexo) linhas = porAnexo; else linhas.unshift(...faltam); linhas = concExpandirAbas(linhas);
+    linhas = linhas.map(l => { if(!l.matEd || l.faltante) return l; const ts = temasDaAbaMateria(l.nome, l.matEd); if(!ts) return l; const sn = computeSnapshotMateria(l.nome, false, ts); return Object.assign({}, l, { acertos: sn.ac, erros: sn.erradas, pct: sn.taxa, respondidas: sn.ac + sn.erradas, total: sn.totalPontuavel, ultimaRespostaTs: sn.ultimaRespostaTs }); }); }      // concurso com anexo numerado: uma linha por matéria, na ordem do anexo
   const estiloCelula = 'font-size:13px;font-weight:400;font-family:inherit;line-height:1.4;';
   const atividade = computeAtividadeDiariaGeral();
   return `
@@ -1788,6 +1790,14 @@ function concursoFaltantesDaMateria(m, soMat){
     const cobComp = concCobertosPorComplementar(m); if(cobComp.size) res = res.filter(lbl => !cobComp.has(lbl));
     return res;
   }catch(_){ return null; }
+}
+/* RFB (abasPorMateria): assuntos da lista que caem nos itens de UMA matéria do edital (matEd). Lista ligada a 2+ matérias (D.Tributário em Direito Tributário e Legislação Tributária) mostra em cada aba só as questões dos seus assuntos; assunto que não cai em item nenhum não entra em aba nenhuma. */
+function temasDaAbaMateria(m, matEd){
+  const linhasTodas = (typeof concursoEditalLinhas === 'function') ? concursoEditalLinhas(m) : null; if(!linhasTodas || !matEd) return null;
+  const cont = {}; questoesDaMateria(m).forEach(q => { cont[q.tema || 'Geral'] = 1; });
+  const { nrm, porLabel, doItem } = ligarTemasAoEdital(Object.keys(cont), linhasTodas), out = new Set();
+  concLinhasDaMateriaEd(linhasTodas, matEd).forEach(L => { if(L.cab) return; (doItem.get(L.label) || []).forEach(t => out.add(t)); const p = porLabel.get(nrm(L.label)); if(p) out.add(p); });
+  return out;
 }
 function distribuicaoAssuntosMateriaHtml(m, soMat){
   const qs = questoesDaMateria(m), cont = {};
