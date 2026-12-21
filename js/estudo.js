@@ -817,7 +817,7 @@ function renderErros(){
   <h2 class="section-title">Caderno de erros</h2>`;
 
   if(lista.length){
-    html += `<p class="section-desc">${lista.length} questão(ões) com o último resultado registrado como erro${STATE.tema!=='todos'?` no assunto ${esc(STATE.tema)}`:''}. Refaça-as para atualizar o status.</p>
+    html += `<p class="section-desc">${lista.length} questão(ões) com o último resultado registrado como erro${STATE.tema!=='todos'?` no assunto ${esc(rotuloAssuntoNoEdital(STATE.materia, STATE.tema))}`:''}. Refaça-as para atualizar o status.</p>
 
     ${lista.map(({uid,p})=>{
       const q = BY_UID[uid];
