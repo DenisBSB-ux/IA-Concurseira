@@ -49,9 +49,17 @@ const q = (uid, materia, tema, enun, extra) => Object.assign({ uid, materia, tem
   t('inclui Armadilha', /\*\*Armadilha:\*\* PRAZO \+ NUMERO/.test(md), true); t('inclui Trecho, Correção e Explicação', /\*\*Trecho:\*\* prazo de 10 dias[\s\S]*\*\*Correção:\*\* o prazo é de 5 dias[\s\S]*\*\*Explicação:\*\* Explicação do erro\./.test(md), true);
   t('inclui Cobrança e origem da classificação', /\*\*Cobrança:\*\* Literal da lei/.test(md) && /\*\*Origem da classificação:\*\* ia/.test(md), true); t('inclui alternativas da múltipla escolha', /- \*\*A\)\*\* Primeira\n- \*\*B\)\*\* Segunda/.test(md), true);
   t('assunto trocado pelo item do edital', /\*\*Assunto:\*\* 1 Assunto do edital/.test(md), true);
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ferr-')), arq = path.join(dir, 'copia.md'); fs.writeFileSync(arq, md);
-  const r = JSON.parse(execFileSync('node', ['.claude/skills/formatar-resolucoes/verificar_importador.js', arq, arq], { encoding: 'utf8' }).replace(/^[^{]*/, ''));
-  t('importador do site: enunciados iguais', r.enunciadosIguais, true); t('importador do site: gabaritos', r.gabaritosDivergentes, []); t('importador do site: resolução bem formatada', r.resolucoesMalFormatadas, []);
+  /* o importador do site (parseMarkdownQuestoes + auxiliares de js/importacao.js) lê o arquivo gerado, sem navegador (o CI não tem playwright) */
+  const imp = fs.readFileSync(path.join(__dirname, '..', 'js', 'importacao.js'), 'utf8'), vmx = require('vm'), sbi = { console };
+  const fnx = (n) => { const a = imp.indexOf('function ' + n + '('); let d = 0; const b = imp.indexOf('{', a); for(let k = b; k < imp.length; k++){ if(imp[k] === '{') d++; else if(imp[k] === '}'){ d--; if(!d) return imp.slice(a, k + 1); } } };
+  const fecho = new Set(['parseMarkdownQuestoes']); let mud = true; while(mud){ mud = false; for(const n of [...fecho]) (fnx(n).match(/\b[a-zA-Z_]\w*(?=\()/g) || []).forEach(m => { if(!fecho.has(m) && imp.includes('function ' + m + '(')){ fecho.add(m); mud = true; } }); }
+  vmx.createContext(sbi); vmx.runInContext([...fecho].map(fnx).join('\n'), sbi);
+  const r = sbi.parseMarkdownQuestoes(md);
+  t('importador do site: leu as 2 questões', [r.results.length, r.ignoradas], [2, 0]);
+  t('importador do site: gabaritos', r.results.map(x => x.g), ['Errado', 'B']);
+  t('importador do site: enunciados', r.results.map(x => x.q), [ce.q, mc.q]);
+  t('importador do site: assunto do edital', r.results.map(x => x.tema), ['1 Assunto do edital', '2 Outro assunto']);
+  t('importador do site: alternativas da MC', r.results[1].alt && r.results[1].alt.length, 2);
 }
 
 /* 6) a foto de segurança percebe quando uma lista some (e não acusa quando nada mudou) */
