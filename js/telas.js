@@ -1691,15 +1691,25 @@ function ligarTemasAoEdital(temas, linhasEd){
     const nrm = x => String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
     const porLabel = new Map(); temas.forEach(x => porLabel.set(nrm(x), x));
     // assunto da lista que não tem o mesmo texto do item (ex.: "2.1 Pessoas naturais", "1 LINDB" × item "2 Pessoas naturais" do edital): vai para o item de maior afinidade de palavras
-    const candidatos = linhasEd.filter(L => !L.cab).map(L => ({ L, st: concStems(L.label.replace(/^\d+(?:\.\d+)*\s+/, '')) }));
+    let cabAtual = ''; const candidatos = []; linhasEd.forEach(L => { if(L.cab){ cabAtual = L.cab; return; } candidatos.push({ L, mat: cabAtual, st: concStems(L.label.replace(/^\d+(?:\.\d+)*\s+/, '')), nt: nrm(L.label.replace(/^\d+(?:\.\d+)*\s+/, '')) }); });
     const doItem = new Map();      // label do item -> assuntos da lista que caem nele
-    const cobre = new Map();      // label do item -> assuntos de outro item que também o cobrem (enumeração)
+    const cobre = new Map();      // label do item -> assuntos de outro item que também o cobrem (enumeração ou assunto do item pai)
+    const filhosDoPai = [];
     temas.forEach(x => {
       if(linhasEd.some(L => !L.cab && nrm(L.label) === nrm(x))) return;
       const ts = concStems(String(x).replace(/^\d+(?:\.\d+)*\s+/, '')); if(!ts.size) return;
-      let melhor = null, pts = 0;
-      candidatos.forEach(c => { let n = 0; ts.forEach(w => { if(c.st.has(w)) n++; }); const sc = n ? n + (/^\d+\s/.test(c.L.label) ? 0.5 : 0) + n / (c.st.size || 1) * 0.1 : 0; if(sc > pts){ pts = sc; melhor = c.L; } });      // mais palavras em comum; empate: item de nível 1 e depois o mais específico
+      let melhor = null, melhorC = null, pts = 0, melhorN = 0, melhorSt = 0;
+      const at = nrm(String(x).replace(/^\d+(?:\.\d+)*\s+/, ''));
+      /* mais palavras em comum; empate: o texto do item COMEÇA o assunto (ou o inverso: "Serviços públicos" × "3.1 Serviços públicos: conceito…", "Bens" × "Bens imóveis, móveis…"; texto igual é o caso mais forte), ou a frase do item (2+ palavras) está contida no assunto; depois item de nível 1 e por fim o mais específico.
+         (antes o item de nível 1 vencia o empate sempre: "Constituição do crédito tributário" ia para "Crédito tributário" e deixava o item de mesmo nome como FALTA) */
+      candidatos.forEach(c => { let n = 0; ts.forEach(w => { if(c.st.has(w)) n++; }); const pal = x => x.split(' ').length, pre = !!at && !!c.nt && (at.startsWith(c.nt) || c.nt.startsWith(at)), cont = !!at && !!c.nt && ((pal(c.nt) >= 2 && at.includes(c.nt)) || (pal(at) >= 2 && c.nt.includes(at))), frase = n ? (pre ? 1 : cont ? 0.25 : 0) : 0; const sc = n ? n + frase * 0.4 + (/^\d+\s/.test(c.L.label) ? 0.05 : 0) + n / (c.st.size || 1) * 0.01 : 0; if(sc > pts){ pts = sc; melhor = c.L; melhorC = c; melhorN = n; melhorSt = c.st.size; } });      // mais palavras em comum; empate: item de nível 1 e depois o mais específico
       if(melhor){ const k = melhor.label; doItem.set(k, (doItem.get(k) || []).concat(x)); }
+      /* assunto do MESMO TAMANHO do item pai (2+ palavras, todas elas no texto do item pai e ao menos 60% das palavras do item) cobre os subitens folha que a lista não detalha; assunto mais ESPECÍFICO que o pai (tem palavras que o pai não tem, ex.: "Princípios do direito tributário" × "Direito Tributário") não cobre
+         (ex.: "Limitações constitucionais do poder de tributar" × item 2 → cobre 2.1 Imunidades e 2.2 Princípios constitucionais tributários); ligação fraca não cobre filho */
+      if(melhor && melhor.pai && melhorN >= 2 && melhorN === ts.size && melhorN / Math.max(1, melhorSt) >= 0.6 && !/\b(lei|decreto|portaria|resolu\w*|instru\w*|ato|ec|emenda)\b[^,;]{0,40}\d/i.test(String(x))){      // simétrica: a maior parte das palavras do assunto está no item pai (assunto estreito, ex.: um decreto que cita "imposto sobre a renda", não cobre o tema todo)
+        const num = (melhor.label.match(/^(\d+(?:\.\d+)*)\s/) || [])[1];
+        if(num) candidatos.forEach(c => { if(c.mat === melhorC.mat && c.L.label.startsWith(num + '.') && !c.L.pai && !porLabel.has(nrm(c.L.label))) filhosDoPai.push([c.L.label, x]); });
+      }
       /* assunto que ENUMERA itens irmãos (ex.: "Hierárquico, disciplinar, regulamentar e de polícia" × 2.1 Poder hierárquico, 2.2 Poder disciplinar, 2.3 Poder regulamentar, 2.4 Poder de polícia):
          o assunto cobre cada item irmão cujas palavras próprias (as que o item pai não tem) aparecem todas no assunto; vale só com 2 ou mais irmãos do mesmo pai, e o item cobrado não é FALTA */
       if(melhor){
@@ -1707,16 +1717,18 @@ function ligarTemasAoEdital(temas, linhasEd){
         candidatos.forEach(c => {
           const num = (c.L.label.match(/^(\d+(?:\.\d+)*)\s/) || [])[1]; if(!num || c.L.pai) return;      // só irmãos folha: um item com subitens é tema amplo, não é "coberto" por um assunto específico
           const paiNum = num.includes('.') ? num.slice(0, num.lastIndexOf('.')) : '';
-          const pai = paiNum ? candidatos.find(d => (d.L.label.match(/^(\d+(?:\.\d+)*)\s/) || [])[1] === paiNum) : null;
+          const pai = paiNum ? candidatos.find(d => d.mat === c.mat && (d.L.label.match(/^(\d+(?:\.\d+)*)\s/) || [])[1] === paiNum) : null;
           const proprias = [...c.st].filter(w => !(pai && pai.st.has(w)));
           if(!proprias.length || !proprias.every(w => ts.has(w))) return;
-          if(!grupo.has(paiNum)) grupo.set(paiNum, []); grupo.get(paiNum).push(c.L);
+          const gk = c.mat + '|' + paiNum; if(!grupo.has(gk)) grupo.set(gk, []); grupo.get(gk).push(c.L);
         });
         /* o assunto tem de ser mesmo uma enumeração: as palavras próprias dos itens irmãos explicam TODAS as palavras do assunto (tirando as do item pai); assunto com outro tema não cobre item vizinho */
-        const explica = ls => { const un = new Set(); let pst = new Set(); ls.forEach(L => { const c = candidatos.find(d => d.L === L); const num = (L.label.match(/^(\d+(?:\.\d+)*)\s/) || [])[1]; const paiNum = num && num.includes('.') ? num.slice(0, num.lastIndexOf('.')) : ''; const pai = paiNum ? candidatos.find(d => (d.L.label.match(/^(\d+(?:\.\d+)*)\s/) || [])[1] === paiNum) : null; if(pai) pst = pai.st; c.st.forEach(w => { if(!(pai && pai.st.has(w))) un.add(w); }); }); return [...ts].filter(w => !pst.has(w)).every(w => un.has(w)); };
+        const explica = ls => { const un = new Set(); let pst = new Set(); ls.forEach(L => { const c = candidatos.find(d => d.L === L); const num = (L.label.match(/^(\d+(?:\.\d+)*)\s/) || [])[1]; const paiNum = num && num.includes('.') ? num.slice(0, num.lastIndexOf('.')) : ''; const pai = paiNum ? candidatos.find(d => d.mat === c.mat && (d.L.label.match(/^(\d+(?:\.\d+)*)\s/) || [])[1] === paiNum) : null; if(pai) pst = pai.st; c.st.forEach(w => { if(!(pai && pai.st.has(w))) un.add(w); }); }); return [...ts].filter(w => !pst.has(w)).every(w => un.has(w)); };
         grupo.forEach(ls => { if(ls.length >= 2 && explica(ls) && ls.some(L => L.label === melhor.label)) ls.forEach(L => { if(L.label !== melhor.label && !porLabel.has(nrm(L.label))) cobre.set(L.label, (cobre.get(L.label) || []).concat(x)); }); });
       }
     });
+  /* subitem sem assunto próprio ligado herda o assunto do item pai (ligação forte) */
+  filhosDoPai.forEach(([lab, x]) => { if(!(doItem.get(lab) || []).length) cobre.set(lab, (cobre.get(lab) || []).concat(x)); });
   return { nrm, porLabel, doItem, cobre };
 }
 /* Rótulo do assunto da lista na numeração do EDITAL em uso (usuário, 21/12/2026): o assunto "5.1 Hierárquico, disciplinar…" vem do edital de origem da lista;
