@@ -5,7 +5,8 @@
    Não altera o site nem as listas; o índice (prateleira.json) é local e não vai para o repositório.
 
    Uso:
-     node tools/prateleira.js gerar  <zip-ou-pasta> [prateleira.json]      # monta o índice e imprime o resumo
+     node tools/prateleira.js gerar  nuvem [prateleira.json]                # lê DIRETO da nuvem pública (sem zip, sem login)
+     node tools/prateleira.js gerar  <zip-ou-pasta> [prateleira.json]      # ou das listas exportadas (zip/pasta de .md)
      node tools/prateleira.js norma  <prateleira.json> "Lei 8.429" [artigo]  # onde estão as questões de uma norma
      node tools/prateleira.js assunto <prateleira.json> "improbidade"        # assuntos que contêm o texto, por lista */
 const fs = require('fs'), os = require('os'), path = require('path'), { execFileSync } = require('child_process');
@@ -41,6 +42,42 @@ function normasDoBloco(b){
   });
   return out;
 }
+/* Lê DIRETO da nuvem (Firestore, coleção pública "publico", só leitura, sem login): as matérias publicadas e não removidas, com as questões de cada pedaço (__pN).
+   Só vê o que foi publicado com "Publicar na nuvem"; o progresso pessoal (coleção "progresso") e importações não publicadas ficam fora. */
+const PROJETO = 'plataforma-questoes-b6f07';
+function valorFs(x){
+  const k = Object.keys(x)[0], v = x[k];
+  if(k === 'arrayValue') return (v.values || []).map(valorFs);
+  if(k === 'mapValue'){ const o = {}; Object.entries(v.fields || {}).forEach(([a, b]) => { o[a] = valorFs(b); }); return o; }
+  if(k === 'nullValue') return null;
+  if(k === 'integerValue') return Number(v);
+  return v;
+}
+function lerNuvem(){
+  const docs = []; let tok = '';
+  do {
+    const url = `https://firestore.googleapis.com/v1/projects/${PROJETO}/databases/(default)/documents/publico?pageSize=300${tok ? '&pageToken=' + encodeURIComponent(tok) : ''}`;
+    const r = JSON.parse(execFileSync('curl', ['-s', '-m', '90', url], { maxBuffer: 1 << 29 }).toString());
+    if(r.error) throw new Error('Firestore: ' + (r.error.message || JSON.stringify(r.error)));
+    docs.push(...(r.documents || [])); tok = r.nextPageToken || '';
+  } while(tok);
+  const por = {}; docs.forEach(d => { por[d.name.split('/').pop()] = d; });
+  const Q = [], listas = [];
+  Object.entries(por).filter(([n]) => !n.includes('__p')).forEach(([slug, d]) => {
+    const f = d.fields || {}; if(!f.materia || (f.removido && f.removido.booleanValue) || !f.numChunks) return;
+    const lista = f.materia.stringValue, n = Number(f.numChunks.integerValue); let qtd = 0;
+    for(let i = 0; i < n; i++){
+      const c = por[slug + '__p' + i]; if(!c) continue;
+      for(const it of (c.fields.questoes && c.fields.questoes.arrayValue.values) || []){
+        const q = valorFs(it); if(q.duplicataOculta) continue; qtd++;
+        const r = String(q.r || '');
+        Q.push({ id: q.uid, lista, tema: q.tema || '', temaPadrao: semNumero(q.tema) || q.tema || '', numOrigem: numeroDe(q.tema), normas: normasDoBloco(r), tipo: q.t === 'MC' ? 'MC' : 'CE', gab: q.g || '', banca: String(q.bc || '').split('/')[0].trim(), ano: String(q.ar || ''), resolvida: r.trim().length > 0, chave: nrm(q.q).slice(-160), foraEdital: !!q.foraEdital });
+      }
+    }
+    listas.push({ slug, lista, qtd, atualizado: d.updateTime.slice(0, 10) });
+  });
+  return { Q, listas };
+}
 function lerLista(arq){
   const t = fs.readFileSync(arq, 'utf8'), lista = ((t.match(/^# (.*)$/m) || [, path.basename(arq)])[1]).trim(), qs = [];
   for(const b of t.split(/^(?=## QUESTÃO \d+\s*$)/m).slice(1)){
@@ -57,8 +94,9 @@ function lerLista(arq){
   return qs;
 }
 function gerar(entrada, saida){
-  const pasta = pastaDeMd(entrada), arqs = fs.readdirSync(pasta).filter(f => f.endsWith('.md')).sort();
-  const Q = []; arqs.forEach(f => lerLista(path.join(pasta, f)).forEach(q => Q.push(q)));
+  let Q = [];
+  if(entrada === 'nuvem'){ const n = lerNuvem(); Q = n.Q; console.log('Nuvem (publico): ' + n.listas.length + ' matérias publicadas | ' + n.listas.map(l => l.lista + ' ' + l.qtd + ' (' + l.atualizado + ')').join('; ')); }
+  else { const pasta = pastaDeMd(entrada), arqs = fs.readdirSync(pasta).filter(f => f.endsWith('.md')).sort(); arqs.forEach(f => lerLista(path.join(pasta, f)).forEach(q => Q.push(q))); }
   const listas = {}, normas = {}, assuntos = {}, porChave = {};
   Q.forEach(q => {
     const L = listas[q.lista] = listas[q.lista] || { q: 0, CE: 0, MC: 0, comNorma: 0, semResolucao: 0, assuntos: new Set() };
