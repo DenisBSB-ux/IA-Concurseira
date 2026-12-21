@@ -937,8 +937,27 @@ function concursoEditalLinhas(m){
     return out;
   }catch(_){ return null; }
 }
+/* linhas do edital só da matéria `mat` (entre o cabeçalho dela e o próximo), sem o cabeçalho */
+function concLinhasDaMateriaEd(linhasEd, mat){
+  const out = []; let dentro = false;
+  (linhasEd || []).forEach(L => { if(L.cab){ dentro = (L.cab === mat); return; } if(dentro) out.push(L); });
+  return out;
+}
+/* concurso com abasPorMateria (RFB): lista ligada a 2+ matérias do edital vira uma linha principal por matéria (Direito Tributário, Legislação Tributária…), cada uma com seus itens e seu "faltam N" */
+function concExpandirAbas(linhas){
+  if(typeof CONCURSO === 'undefined' || !CONCURSO.abasPorMateria) return linhas;
+  const out = [];
+  linhas.forEach(l => {
+    if(l.faltante || l.foraDoCargo){ out.push(l); return; }
+    let ed = null; try{ ed = concursoEditalLinhas(l.nome); }catch(_){}
+    const cabs = ed ? ed.filter(x => x.cab).map(x => x.cab) : [];
+    if(cabs.length < 2){ out.push(l); return; }
+    cabs.forEach((c, k) => out.push(Object.assign({}, l, { rotulo: c, matEd: c, ativa: !!l.ativa && k === 0 })));
+  });
+  return out;
+}
 function concursoAssuntosDe(matBase){ const f = concursoAnaliseAssuntos(); return f ? (f[matBase] || null) : null; }
-function concursoChipFaltam(matBase){
+function concursoChipFaltam(matBase, soMat){
   const a = concursoAssuntosDe(matBase); if(!a) return '';
   let falt = a.faltam;
   const ma = CONC_MAT_ANEXO[concNorm(matBase)];
@@ -947,7 +966,7 @@ function concursoChipFaltam(matBase){
     falt = a.faltam.filter(x => x.materia === ma).concat(CONCURSO.topicos[ma].filter(x => !dentro.has(String(x.n))).map(x => ({ n: x.n, t: x.t })));
   }
   /* mesma conta da distribuição por assunto: item e subitem folha do edital sem questão (telas.js: concursoFaltantesDaMateria) */
-  const folhas = (typeof concursoFaltantesDaMateria === 'function') ? concursoFaltantesDaMateria(matBase) : null;
+  const folhas = (typeof concursoFaltantesDaMateria === 'function') ? concursoFaltantesDaMateria(matBase, soMat) : null;
   if(folhas) falt = folhas.map(l => { const mm = String(l).match(/^(\d+(?:\.\d+)*)\s+(.*)$/); return { n: mm ? mm[1] : '', t: mm ? mm[2] : l }; });
   if(!falt.length) return '';
   return ` <span class="conc-tag-falta" title="Itens e subitens do edital sem questões nesta lista: ${esc(falt.map(x => x.n + ' ' + x.t).join(' | ').slice(0, 400))}">faltam ${falt.length} ${falt.length > 1 ? 'itens' : 'item'}</span>`;
