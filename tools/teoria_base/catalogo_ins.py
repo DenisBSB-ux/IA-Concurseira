@@ -27,4 +27,16 @@ INS = [
  (2111,2022,'RFB',{'15':'9'}),                    # porto seco
  (2318,2026,'RFB',{'15':'10','14':'3'}),          # OEA
  (2102,2022,'RFB',{'14':'5'}),                    # AFRMM e TUM
+ (2324,2026,'RFB',{'13':'4'}),                    # IPI: hipóteses de suspensão
+ (1432,2013,'RFB',{'13':'4'}),                    # IPI: registro especial de bebidas
+ (770,2007,'RFB',{'13':'4'}),                     # IPI: registro especial e selo de controle de cigarros
+ (1204,2011,'RFB',{'13':'4'}),                    # IPI: tributação de cigarros e cigarrilhas
+ (1969,2020,'RFB',{'13':'5'}),                    # IOF
+ (2331,2026,'RFB',{'13':'1'}),                    # IRRF sobre comissões e corretagens
+ (2356,2026,'RFB',{'13':'1, 2'}),                 # retenção na fonte de IR e CSLL
+ (2004,2021,'RFB',{'13':'1, 2'}),                 # ECF
+ (2344,2026,'RFB',{'13':'3'}),                    # saldos credores de PIS/Cofins: compensação
+ (2237,2024,'RFB',{'12':'8','13':'3'}),           # DCTFWeb
+ (2091,2022,'RFB',{'11':'15, 21'}),               # arrolamento de bens e representação para medida cautelar fiscal
+ (2205,2024,'RFB',{'11':'19, 20'}),               # exclusão de multas e cancelamento de representação fiscal (Dec. 70.235, art. 25)
 ]
