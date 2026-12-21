@@ -15,7 +15,7 @@ function questoes(fonte){
   return Q;
 }
 function tirar(fonte){
-  const Q = questoes(fonte), { sb, ativar } = carregarSite(Q), out = {}, nomes = [...new Set(Q.map(q => q.materia))];
+  const Q = Array.isArray(fonte) ? fonte : questoes(fonte), { sb, ativar } = carregarSite(Q), out = {}, nomes = [...new Set(Q.map(q => q.materia))];
   for(const c of sb.CONCURSOS_EMBUTIDOS) for(const cg of ((c.cargos || []).length ? c.cargos : [{ nome: '' }])){
     const k = c.id + '|' + cg.nome;
     try{ const cc = ativar(c, cg.nome), cmp = sb.concursoComparar(cc), rows = sb.concursoLinhasPorAnexo ? sb.concursoLinhasPorAnexo(nomes.map(m => ({ nome: m, total: 1 })), cc.materias.map(m => ({ nome: m, faltante: true, total: 0 }))) : null;
@@ -25,6 +25,8 @@ function tirar(fonte){
   }
   return out;
 }
+module.exports = { tirar };
+if(require.main !== module){ /* usado como módulo (testes) */ } else {
 const [cmd, arq] = process.argv.slice(2), i = process.argv.indexOf('--fonte'), fonte = i < 0 ? 'nuvem' : process.argv[i + 1];
 if(cmd === 'gerar' && arq){ const f = tirar(fonte); fs.writeFileSync(arq, JSON.stringify(f)); console.log('Foto de', Object.keys(f).length, 'concursos/cargos gravada em', arq); }
 else if(cmd === 'comparar' && arq){
@@ -32,3 +34,4 @@ else if(cmd === 'comparar' && arq){
   for(const k of new Set([...Object.keys(a), ...Object.keys(b)])){ if(!a[k]) mud.push(k + ' — NOVO'); else if(!b[k]) mud.push(k + ' — REMOVIDO'); else if(JSON.stringify(a[k]) !== JSON.stringify(b[k])){ const d = Object.keys(a[k]).filter(c => JSON.stringify(a[k][c]) !== JSON.stringify(b[k][c])); mud.push(k + ' — mudou: ' + d.join(', ')); } }
   console.log(mud.length ? 'MUDOU (confira se foi pedido):\n  ' + mud.join('\n  ') : 'Nada mudou em ' + Object.keys(b).length + ' concursos/cargos.'); process.exit(mud.length ? 1 : 0);
 } else console.log('Uso:\n  node tools/foto_concursos.js gerar foto.json [--fonte nuvem|<pasta|zip>]\n  node tools/foto_concursos.js comparar foto.json [--fonte ...]');
+}

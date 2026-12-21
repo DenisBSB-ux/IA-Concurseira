@@ -23,7 +23,16 @@ function normasDaResolucao(r){
 }
 function questaoParaMd(raw, n, assunto){
   const ano = (String(raw.bc || '').match(/\b(19|20)\d{2}\b/g) || []).slice(-1)[0] || raw.ar || '—';
-  let md = `## QUESTÃO ${n}\n\n**ID:** ${raw.uid}\n**Banca/Cargo:** ${raw.bc || '—'}\n**Ano:** ${ano} | **Nível:** ${NIVEL[raw.nv] || 'Média incidência'} | **Tendência:** ${tendCurta(raw.td)}\n**Assunto:** ${assunto}\n\n### Enunciado\n${raw.q}\n\n`;
+  let md = `## QUESTÃO ${n}\n\n**ID:** ${raw.uid}\n**Banca/Cargo:** ${raw.bc || '—'}\n**Ano:** ${ano} | **Nível:** ${NIVEL[raw.nv] || 'Média incidência'} | **Tendência:** ${tendCurta(raw.td)}\n**Assunto:** ${assunto}\n`;
+  if(raw.cob) md += `**Cobrança:** ${raw.cob}\n`;
+  /* classificação (armadilha/sinal): mesmos campos do export do site (js/estudo.js gerarMarkdownDaMateria + armEfetiva) */
+  const errado = raw.g === 'Errado', ap = String(raw.ap || '').toUpperCase(), as_ = String(raw.as || '').toUpperCase(), sc = String(raw.sc || '').toUpperCase();
+  if(raw.t === 'CE' && (errado ? !!ap : !!(ap || sc || raw.ao))){
+    if(errado){ md += `**Armadilha:** ${[ap, as_].filter(Boolean).join(' + ')}\n`; if(raw.tr) md += `**Trecho:** ${raw.tr}\n`; if(raw.co) md += `**Correção:** ${raw.co}\n`; if(raw.ex) md += `**Explicação:** ${typeof raw.ex === 'string' ? raw.ex : JSON.stringify(raw.ex)}\n`; }
+    else { if(sc) md += `**Sinal:** ${sc}\n`; if(raw.tr) md += `**Trecho:** ${raw.tr}\n`; }
+    md += `**Origem da classificação:** ${raw.ao || 'ia'}\n`;
+  }
+  md += `\n### Enunciado\n${raw.q}\n\n`;
   if(raw.t === 'MC' && Array.isArray(raw.alt)){ md += '### Alternativas\n'; raw.alt.forEach(a => { md += `- **${String(a.letra).toUpperCase()})** ${a.texto}\n`; }); md += `\n**Gabarito:** ${raw.g}\n\n`; }
   else md += `**Gabarito:** ${raw.g}\n\n`;
   return md + `### Resolução\n${raw.r || ''}\n`;
@@ -33,7 +42,10 @@ function lerQuestoes(fonte, S){
   if(fonte === 'nuvem'){
     const n = P.lerNuvem(true);
     n.Q.forEach(x => { const q = { uid: 'n' + (u++), materia: x.lista, tema: x.tema, t: x.tipo, q: String(x.raw.q || ''), raw: x.raw };
-      const nm = normasDaResolucao(x.raw.r); if(nm){ const nn = S.normalizarNorma(nm.nome); if(nn) { q.artn = [nn + '|' + nm.n]; q.art = [nm.n]; } } Q.push(q); });
+      /* o registro da nuvem já traz artn/art estruturados (campo Artigo): vale mais que ler a linha ⚖️ da resolução */
+      if(Array.isArray(x.raw.artn) && x.raw.artn.length){ q.artn = x.raw.artn; q.art = x.raw.art; }
+      else { const nm = normasDaResolucao(x.raw.r); if(nm){ const nn = S.normalizarNorma(nm.nome); if(nn) { q.artn = [nn + '|' + nm.n]; q.art = [nm.n]; } } }
+      Q.push(q); });
     return { Q, descricao: 'nuvem pública: ' + n.listas.length + ' matérias, ' + Q.length + ' questões' };
   }
   const pasta = P.pastaDeMd(fonte);
@@ -89,20 +101,34 @@ function analisar(sb, ativar, concurso, cargoNome, Q, vias){
   const c = ativar(concurso, cargoNome), porMat = {}; Q.forEach(q => (porMat[q.materia] = porMat[q.materia] || []).push(q));
   const nomesQ = new Set(Object.keys(porMat));
   const rows = sb.concursoLinhasPorAnexo ? sb.concursoLinhasPorAnexo([...nomesQ].map(m => ({ nome: m, total: 1 })), c.materias.map(m => ({ nome: m, faltante: true, total: 0 }))) : null;
-  const out = { cargo: c.cargo, materias: [] };
+  const out = { cargo: c.cargo, materias: [] }, ligadosDaLista = {};      // lista -> assuntos ligados a algum item de QUALQUER matéria do cargo (lista compartilhada: D.Tributário serve a 2 matérias)
   for(const matEd of c.materias){
-    const listas = listasDaMateria(sb, rows, matEd, nomesQ), fol = folhasDaMateria(c.topicos[matEd] || []), proprias = {};
+    const listas = listasDaMateria(sb, rows, matEd, nomesQ), fol = folhasDaMateria(c.topicos[matEd] || []), proprias = {}, avisos = [], semItem = [], faltaSite = new Set();
     listas.forEach(l => { const edl = sb.concursoEditalLinhas(l); if(!edl) return; const cont = {};
       (porMat[l] || []).forEach(q => { const k = q.tema || 'Geral'; cont[k] = (cont[k] || 0) + 1; });
-      const lig = sb.ligarTemasAoEdital(Object.keys(cont), edl);
-      /* assunto com o MESMO texto do item cai direto nele (o site trata esse caso à parte: ligarTemasAoEdital o ignora e porLabel o devolve); os demais vêm de doItem */
-      fol.forEach(f => { const lab = f.n + ' ' + f.t, ex = lig.porLabel.get(nrm(lab)); proprias[f.n] = (proprias[f.n] || 0) + (ex ? (cont[ex] || 0) : 0) + ((lig.doItem.get(lab) || []).reduce((s, a) => s + (cont[a] || 0), 0)); }); });
+      const lig = sb.ligarTemasAoEdital(Object.keys(cont), edl), ligados = ligadosDaLista[l] = ligadosDaLista[l] || new Set();
+      /* o rótulo do item vem das linhas do SITE (edl), nunca reconstruído: assim texto/pontuação diferentes não zeram a contagem em silêncio */
+      fol.forEach(f => { const L = edl.find(x => !x.cab && String(x.n) === f.n); if(!L){ return; } const lab = L.label, ex = lig.porLabel.get(nrm(lab));
+        /* assunto com o MESMO texto do item cai direto nele (o site trata esse caso à parte: ligarTemasAoEdital o ignora e porLabel o devolve); os demais vêm de doItem */
+        const cobreEx = ex ? (cont[ex] || 0) : 0, via = (lig.doItem.get(lab) || []); if(ex) ligados.add(ex); via.forEach(a => ligados.add(a));
+        proprias[f.n] = (proprias[f.n] || 0) + cobreEx + via.reduce((s, a) => s + (cont[a] || 0), 0); });
+      /* reconciliação: assuntos da lista que não caem em nenhum item folha do edital desta matéria (ficam de fora do edital, não somem em silêncio) */
+      Object.keys(cont).forEach(t => { if(!ligados.has(t) && !fol.some(f => { const L = edl.find(x => !x.cab && String(x.n) === f.n); return L && (lig.cobre.get(L.label) || []).includes(t); })) semItem.push({ lista: l, tema: t, q: cont[t] }); });
+      fol.forEach(f => { const L = edl.find(x => !x.cab && String(x.n) === f.n); if(L) (lig.cobre.get(L.label) || []).forEach(t => ligados.add(t)); });
+      /* conferência cruzada com a regra do próprio site: o que o site marca como FALTA nesta lista não pode ter questão própria na ferramenta */
+      try{ (sb.concursoFaltantesDaMateria(l) || []).forEach(lbl => faltaSite.add(lbl)); }catch(_){}
+    });
+    /* item do edital sem linha correspondente no site em NENHUMA lista da matéria: o rótulo não bate e a contagem ficaria zerada em silêncio (lista complementar tem só os itens da sua norma: isso é normal) */
+    if(listas.length) fol.forEach(f => { if(!listas.some(l => (sb.concursoEditalLinhas(l) || []).some(x => !x.cab && String(x.n) === f.n))) avisos.push(`item ${f.n} sem linha no site em nenhuma lista da matéria (rótulo do edital não bate)`); });
+    fol.forEach(f => { const L = listas.map(l => (sb.concursoEditalLinhas(l) || []).find(x => !x.cab && String(x.n) === f.n)).find(Boolean); if(L && faltaSite.has(L.label) && (proprias[f.n] || 0) > 0) avisos.push(`DIVERGÊNCIA: o site marca FALTA no item ${f.n}, mas a ferramenta contou ${proprias[f.n]} próprias`); });
     /* candidata que já existe (mesmo enunciado) na lista própria da matéria não conta: é uma cópia já importada */
     const chaveQ = q => nrm(q.q).slice(-160), jaTem = new Set(); listas.forEach(l => (porMat[l] || []).forEach(q => jaTem.add(chaveQ(q))));
     const itens = fol.map(f => { const lab = f.n + ' ' + f.t, p = proprias[f.n] || 0, cs = candidatas(sb, Q, lab, listas, c.ligacoesNorma).filter(x => vias.includes(x.via) && !jaTem.has(chaveQ(x.q)));
       return { n: f.n, t: f.t, rotulo: lab, proprias: p, candidatas: cs, depois: p + cs.length, faltam: Math.max(0, 10 - p - cs.length) }; });
-    out.materias.push({ materia: matEd, listas, itens });
+    out.materias.push({ materia: matEd, listas, itens, avisos, semItem });
   }
+  /* assunto só conta como "sem item" se NENHUMA matéria do cargo que usa a lista o ligou */
+  out.materias.forEach(m => { m.semItem = m.semItem.filter(x => !(ligadosDaLista[x.lista] && ligadosDaLista[x.lista].has(x.tema))); });
   return out;
 }
 
@@ -142,6 +168,10 @@ function relatorio(analises, concurso, desc){
     L.push('', `Total do cargo: ${tf} folhas · ${tfalta} inéditas para chegar a 10 em todas (só depois de esgotar o TEC e as cópias).`, '');
     resumo.push([a.cargo, tf, tfalta]);
   }
+  const av = analises.flatMap(a => a.materias.flatMap(m => m.avisos.map(x => `${m.materia}: ${x}`))); if(av.length){ L.push('## ⚠️ Avisos da conferência (ferramenta × site)', ''); av.forEach(x => L.push('- ' + x)); L.push(''); }
+  L.push('## Assuntos das listas ligadas que não caem em nenhum item do edital', '', 'Ficam fora do edital deste concurso (não se perdem: continuam na lista). Confira se algum devia ter item.', '');
+  for(const a of analises) for(const m of a.materias){ if(!m.semItem.length) continue; L.push(`**${m.materia}**: ` + m.semItem.sort((u, v) => v.q - u.q).slice(0, 12).map(x => `${x.tema.slice(0, 50)} (${x.q})`).join('; ') + (m.semItem.length > 12 ? ` … +${m.semItem.length - 12}` : '')); }
+  L.push('');
   L.push('## Apostilas: atualizar de acordo com o edital', '', 'Compara os títulos da apostila (`.md` ao lado do PDF) com os itens folha do edital. Só informa; gerar a apostila exige matéria completa e conferida há no máximo 7 dias.', '');
   for(const a of analises){ L.push('### ' + a.cargo, '', '| Matéria | Apostila | Situação | Itens do edital sem seção |', '|---|---|---|---:|'); (a.apostilas || []).forEach(x => L.push(`| ${x.materia} | ${x.arquivo || '—'} | ${x.estado} | ${x.semSecao ? x.semSecao.length + '/' + x.folhas : '—'} |`)); L.push(''); }
   L.push('## Itens abaixo de 10 (por matéria)', '');
@@ -185,8 +215,10 @@ function main(){
   fs.writeFileSync(path.join(saida, 'relatorio.md'), relatorio(analises, concurso, descricao));
   fs.writeFileSync(path.join(saida, 'relatorio.json'), JSON.stringify(analises.map(a => ({ cargo: a.cargo, materias: a.materias.map(m => ({ materia: m.materia, listas: m.listas, itens: m.itens.map(i => ({ n: i.n, t: i.t, proprias: i.proprias, candidatas: i.candidatas.length, faltam: i.faltam })) })) })), null, 1));
   console.log('Fonte:', descricao);
+  const nav = analises.reduce((t, a) => t + a.materias.reduce((u, m) => u + m.avisos.length, 0), 0); if(nav) console.log('⚠️  ' + nav + ' aviso(s) de conferência ferramenta × site: veja o relatório.');
   analises.forEach(a => { const tf = a.materias.reduce((s, m) => s + m.itens.length, 0), fa = a.materias.reduce((s, m) => s + m.itens.reduce((x, i) => x + i.faltam, 0), 0); console.log(' ', a.cargo.slice(0, 60), '|', a.materias.length, 'matérias |', tf, 'folhas |', fa, 'inéditas para 10'); });
   if(arg('copiar')){ const arq = copiar(analises, Q, saida); console.log('Cópias geradas:', arq.length ? '\n  ' + arq.join('\n  ') : 'nenhuma (nada a copiar)'); }
   console.log('Relatório em', path.join(saida, 'relatorio.md'));
 }
-main();
+if(require.main === module) main();
+module.exports = { questaoParaMd, candidatas, analisar, copiar, lerQuestoes, folhasDaMateria, relatorio };
