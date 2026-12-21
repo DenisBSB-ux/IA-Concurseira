@@ -11223,6 +11223,7 @@ const CONCURSOS_EMBUTIDOS = [
   ],
   "materias": [],
   "abasPorMateria": true,
+  "numeraMaterias": true,
   "ligacoesNorma": {
    "tributos de competencia dos estados e do distrito federal": [["CF", 155, 155], ["LC 87", null, null]],
    "tributos de competencia dos municipios": [["CF", 156, 156], ["LC 116", null, null]],
