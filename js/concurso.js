@@ -945,6 +945,19 @@ function concursoEditalLinhas(m){
   }catch(_){ return null; }
 }
 /* linhas do edital só da matéria `mat` (entre o cabeçalho dela e o próximo), sem o cabeçalho */
+/* RFB (flag agrupaLeis): dentro de cada matéria, os itens cujo título termina com a norma entre parênteses ("Improbidade Administrativa (Lei nº 8.429/1992)") vão para o fim, no tópico Legislação, com a numeração original do edital. Só ordem de exibição: o vínculo assunto×item e o FALTA usam a ordem do edital. */
+function concAgrupaLeis(rows){
+  if(!rows || typeof CONCURSO === 'undefined' || !CONCURSO.agrupaLeis) return rows;
+  const RE_LEI = /\((?:Lei(?: Complementar)?|Decreto(?:-Lei)?|LC)\s*n[ºo°.]?\s*[\d.]+[^)]*\)\s*\.?\s*$/i;
+  const out = []; let normais = [], leis = [], destino = normais;
+  const fecha = () => { normais.forEach(r => out.push(r)); leis.forEach(r => out.push(Object.assign({}, r, { leiGrupo: true }))); normais = []; leis = []; destino = normais; };
+  rows.forEach(r => {
+    if(r.cab){ fecha(); out.push(r); return; }
+    if(!/\./.test(String(r.n))) destino = RE_LEI.test(String(r.label)) ? leis : normais;      // item de 1º nível decide; os subitens seguem o pai
+    destino.push(r);
+  });
+  fecha(); return out;
+}
 function concLinhasDaMateriaEd(linhasEd, mat){
   const out = []; let dentro = false;
   (linhasEd || []).forEach(L => { if(L.cab){ dentro = (L.cab === mat); return; } if(dentro) out.push(L); });

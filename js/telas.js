@@ -1779,7 +1779,7 @@ function distribuicaoAssuntosMateriaHtml(m, soMat){
   const an = (typeof concursoAssuntosDe==='function') ? concursoAssuntosDe(m) : null;
   const faltamHtml = (an && an.faltam.length) ? `<div class="conc-assuntos-falta">${an.faltam.map(x=>`<div class="bar-row composicao-linha conc-assunto-falta" title="Assunto do edital sem questões nesta lista"><div class="name">⚠️ ${x.n} ${esc(concCurto(x.t))} <span class="conc-tag-falta">FALTA</span></div><div class="bar-track"><div class="bar-fill" style="width:0%;"></div></div><div class="pct">0</div></div>`).join('')}</div>` : '';
   const linhasEdTodas = (typeof concursoEditalLinhas==='function') ? concursoEditalLinhas(m) : null;
-  const linhasEd = (linhasEdTodas && soMat) ? concLinhasDaMateriaEd(linhasEdTodas, soMat) : linhasEdTodas;      // aba da matéria do edital: só os itens dela
+  const linhasEd = concAgrupaLeis((linhasEdTodas && soMat) ? concLinhasDaMateriaEd(linhasEdTodas, soMat) : linhasEdTodas);      // aba da matéria do edital: só os itens dela; itens que são lei vão para o tópico Legislação (só exibição)
   if(!temas.length && !linhasEd) return '<div class="composicao-art-vazio">Nenhuma questão nesta matéria.</div>' + faltamHtml;
   const max = Math.max(1, ...Object.values(cont));
   // matérias sem base legal (Português, Redes, Análise de Dados e IA): sem o menu de artigos (não se aplica)
@@ -1804,8 +1804,10 @@ function distribuicaoAssuntosMateriaHtml(m, soMat){
       grp = null;
     };
     const emite = (...h) => { (grp ? grp.html : out).push(...h); };
+    let leisAberto = false;
     linhasEd.forEach(L => {
-      if(L.cab){ fechaGrupo(); grp = { cab: L.cab, html: [], n: 0, falta: 0 }; return; }
+      if(L.cab){ fechaGrupo(); grp = { cab: L.cab, html: [], n: 0, falta: 0 }; leisAberto = false; return; }
+      if(L.leiGrupo && !leisAberto){ leisAberto = true; emite('<div class="ed-materia ed-leis">⚖️ Legislação</div>'); }
       const x = porLabel.get(nrm(L.label)), ass = doItem.get(L.label);
       if(x){ usados.add(x); if(grp) grp.n++; emite(linhaTema(x)); }
       else if(ass && ass.length){ ass.forEach(a => usados.add(a)); if(grp) grp.n++; emite(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)}</div></div>`, ...ass.map(linhaTema)); }
