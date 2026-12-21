@@ -721,7 +721,7 @@ function concursoTelaHtml(){
       ${!ehPadrao && !cargos.length ? '<p>Este concurso não tem cargos cadastrados. Use "＋ Edital" para completar.</p>' : ''}
     </section>
     <div class="cx-barra-acao"><div class="cx-sel"><small>${CONC_TELA_ABERTA ? 'Trocando para' : 'Selecionado'}</small><b>${esc(sigla(c))}${cargoSel ? ' · ' + esc(cargoSel) : ''}</b></div>
-      <div class="cx-bt">${CONC_TELA_ABERTA ? '<button type="button" class="side-action-btn compact" data-ct-voltar="1">← Voltar</button>' : ''}${podeExcluir ? '<button type="button" class="side-action-btn compact" data-ct-excluir="1" title="Remover este concurso da lista">🗑 Excluir concurso</button>' : ''}
+      <div class="cx-bt">${CONC_TELA_ABERTA ? '<button type="button" class="side-action-btn compact" data-ct-voltar="1">← Voltar</button>' : ''}${podeExcluir ? '<button type="button" class="side-action-btn compact excluir" data-ct-excluir="1" title="Excluir este concurso da lista">🗑 Excluir Concurso</button>' : ''}
       <button type="button" class="btn btn-primary" data-ct-entrar="1">▶ Entrar na plataforma</button></div></div>
   </div></div>`;
 }
@@ -733,7 +733,7 @@ function concursoTelaBind(){
     if(t.hasAttribute('data-ct-tema')){ if(typeof alternarTema === 'function') alternarTema(); return; }
     if(t.hasAttribute('data-ct-sair')){ if(typeof sairDaContaConfirmar === 'function') sairDaContaConfirmar(); return; }
     if(t.hasAttribute('data-ct-voltar')){ CONC_TELA_ABERTA = false; concursoSessaoMarcar(true); return render(); }
-    if(t.hasAttribute('data-ct-excluir')){ if(confirm('Remover este concurso da lista?')){ concursoExcluir(CONC_SEL); CONC_SEL = 'padrao'; render(); } return; }
+    if(t.hasAttribute('data-ct-excluir')){ if(confirm('Excluir este concurso?\n\nEle sai da sua lista. Suas listas de questões e o progresso não são apagados.' + (concursoEhEmbutido(CONC_SEL) ? '\nO cadastro no código só é removido por pedido ao Claude.' : ''))){ concursoExcluir(CONC_SEL); CONC_SEL = 'padrao'; render(); } return; }
     if(t.hasAttribute('data-ct-entrar')){
       const c = [CONCURSO_PADRAO].concat(concursosTodos()).find(x => x.id === CONC_SEL) || CONCURSO_PADRAO;
       if(c.id !== 'padrao' && (c.cargos || []).length && !CONC_SEL_CARGO){ alert('Escolha o cargo.'); return; }
