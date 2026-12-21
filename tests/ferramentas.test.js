@@ -1,0 +1,63 @@
+/* Testes das ferramentas novo_edital / foto_concursos / harness_site (offline, com questões de teste).
+   Travam os erros já encontrados: assunto idêntico ao item não contava como própria; rótulo reconstruído em vez do rótulo do site; candidata já copiada contada de novo;
+   cópia perdendo campos; foto que não percebe mudança. Rodar: node tests/ferramentas.test.js */
+const fs = require('fs'), os = require('os'), path = require('path'), { execFileSync } = require('child_process');
+const mk = require('../tools/harness_site.js'), NE = require('../tools/novo_edital.js'), FOTO = require('../tools/foto_concursos.js');
+let ok = 0, falhas = 0;
+const t = (nome, a, b) => { if(JSON.stringify(a) === JSON.stringify(b)) ok++; else { falhas++; console.log('FALHOU:', nome, '\n  obtido:', JSON.stringify(a), '\n  esperado:', JSON.stringify(b)); } };
+const LODF = 'Lei Orgânica do Distrito Federal', CARGO = 'Especialista em Saúde — Fonoaudiólogo', ID = 'sesdf-2026-fonoaudiologo';
+const q = (uid, materia, tema, enun, extra) => Object.assign({ uid, materia, tema, q: enun, t: 'CE' }, extra || {});
+
+/* 1) assunto de texto IDÊNTICO ao do item conta como própria (erro de 21/12/2026) e o rótulo vem do site */
+{
+  const probe = mk([q('p', LODF, 'x', 'p')]); const c0 = probe.sb.CONCURSOS_EMBUTIDOS.find(c => c.id === ID); probe.ativar(c0, CARGO);
+  probe.sb.concursoLinhasPorAnexo([{ nome: LODF, total: 1 }], probe.sb.CONCURSO.materias.map(m => ({ nome: m, faltante: true, total: 0 })));
+  const labels = probe.sb.concursoEditalLinhas(LODF).filter(l => !l.cab && !l.pai).map(l => l.label);
+  const Q = []; labels.slice(0, 2).forEach((lb, i) => { for(let k = 0; k < 3 + i; k++) Q.push(q('e' + i + k, LODF, lb, 'enunciado exato ' + i + k)); });
+  const { sb, ativar } = mk(Q), c = sb.CONCURSOS_EMBUTIDOS.find(x => x.id === ID);
+  const a = NE.analisar(sb, ativar, c, CARGO, Q, ['norma', 'curada']), m = a.materias.find(x => x.materia === LODF);
+  t('lista ligada à matéria', m.listas, [LODF]);
+  t('item 1 com assunto idêntico: 3 próprias', m.itens[0].proprias, 3);
+  t('item 2 com assunto idêntico: 4 próprias', m.itens[1].proprias, 4);
+  t('item sem questão: 0 próprias', m.itens[2].proprias, 0);
+  t('sem divergência ferramenta × site', m.avisos, []);
+  /* 2) o que o site marca como FALTA nunca tem questão própria na ferramenta, e vice-versa (a menos que "cobre") */
+  sb.concursoLinhasPorAnexo([{ nome: LODF, total: 1 }], sb.CONCURSO.materias.map(x => ({ nome: x, faltante: true, total: 0 })));
+  const falta = new Set(sb.concursoFaltantesDaMateria(LODF) || []), edl = sb.concursoEditalLinhas(LODF);
+  const dif = m.itens.filter(i => { const L = edl.find(x => !x.cab && String(x.n) === i.n); return L && ((falta.has(L.label) && i.proprias > 0) || (!falta.has(L.label) && i.proprias === 0)); }).map(i => i.n);
+  t('FALTA do site == 0 próprias na ferramenta', dif, []);
+  /* 3) assunto que não cai em nenhum item aparece na reconciliação (não some em silêncio) */
+  const Q2 = Q.concat([q('z1', LODF, 'Assunto que não existe no edital xyz', 'fora 1'), q('z2', LODF, 'Assunto que não existe no edital xyz', 'fora 2')]);
+  const h2 = mk(Q2), a2 = NE.analisar(h2.sb, h2.ativar, h2.sb.CONCURSOS_EMBUTIDOS.find(x => x.id === ID), CARGO, Q2, ['norma']);
+  t('assunto fora do edital reconciliado', a2.materias.find(x => x.materia === LODF).semItem.map(x => [x.tema, x.q]), [['Assunto que não existe no edital xyz', 2]]);
+}
+
+/* 4) candidata que já existe (mesmo enunciado) na lista da matéria não é contada de novo */
+{
+  const enun = 'a administração pública direta e indireta obedecerá aos princípios de legalidade impessoalidade moralidade publicidade e eficiência';
+  const Q = [q('c1', LODF, 'x', enun, { artn: ['CF|37'], art: [37] }), q('c2', 'Constitucional', '13.2 Da Administração Pública: princípios e disposições gerais', enun, { artn: ['CF|37'], art: [37] })];
+  const { sb, ativar } = mk(Q), c = sb.CONCURSOS_EMBUTIDOS.find(x => x.id === ID);
+  const a = NE.analisar(sb, ativar, c, CARGO, Q, ['norma', 'curada', 'assunto']);
+  t('candidata já presente na lista da matéria não conta', a.materias.find(x => x.materia === LODF).itens.reduce((s, i) => s + i.candidatas.length, 0), 0);
+}
+
+/* 5) cópia fiel ao export do site: classificação, cobrança, alternativas; e o importador do site lê o arquivo */
+{
+  const ce = { uid: 'k1', q: 'Texto do item certo ou errado sobre prazo.', t: 'CE', g: 'Errado', bc: 'CEBRASPE (CESPE) - TCDF/TCDF/Auditor/2025', nv: 'alta', td: '↑ Crescente', ap: 'prazo', as: 'numero', tr: 'prazo de 10 dias', co: 'o prazo é de 5 dias', ex: 'Explicação do erro.', ao: 'ia', cob: 'Literal da lei', r: '⚖️ **Art. 5** · Lei 9.784/1999\n📌 O prazo é de cinco dias.' };
+  const mc = { uid: 'k2', q: 'Assinale a correta.', t: 'MC', g: 'B', bc: 'FGV - TCDF/TCDF/Auditor/2024', nv: 'media', td: '→ Estável', alt: [{ letra: 'a', texto: 'Primeira' }, { letra: 'b', texto: 'Segunda' }], r: '⚖️ **Art. 1** · CF/1988\n📌 Regra.' };
+  const md = '# Lista de teste\n\n' + NE.questaoParaMd(ce, 1, '1 Assunto do edital') + '\n---\n\n' + NE.questaoParaMd(mc, 2, '2 Outro assunto') + '\n---\n';
+  t('inclui Armadilha', /\*\*Armadilha:\*\* PRAZO \+ NUMERO/.test(md), true); t('inclui Trecho, Correção e Explicação', /\*\*Trecho:\*\* prazo de 10 dias[\s\S]*\*\*Correção:\*\* o prazo é de 5 dias[\s\S]*\*\*Explicação:\*\* Explicação do erro\./.test(md), true);
+  t('inclui Cobrança e origem da classificação', /\*\*Cobrança:\*\* Literal da lei/.test(md) && /\*\*Origem da classificação:\*\* ia/.test(md), true); t('inclui alternativas da múltipla escolha', /- \*\*A\)\*\* Primeira\n- \*\*B\)\*\* Segunda/.test(md), true);
+  t('assunto trocado pelo item do edital', /\*\*Assunto:\*\* 1 Assunto do edital/.test(md), true);
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ferr-')), arq = path.join(dir, 'copia.md'); fs.writeFileSync(arq, md);
+  const r = JSON.parse(execFileSync('node', ['.claude/skills/formatar-resolucoes/verificar_importador.js', arq, arq], { encoding: 'utf8' }).replace(/^[^{]*/, ''));
+  t('importador do site: enunciados iguais', r.enunciadosIguais, true); t('importador do site: gabaritos', r.gabaritosDivergentes, []); t('importador do site: resolução bem formatada', r.resolucoesMalFormatadas, []);
+}
+
+/* 6) a foto de segurança percebe quando uma lista some (e não acusa quando nada mudou) */
+{
+  const Q = [q('f1', LODF, 'a', 'e1'), q('f2', 'Constitucional', 'b', 'e2'), q('f3', 'D.Tributário', 'c', 'e3')];
+  const fotoA = JSON.stringify(FOTO.tirar(Q)), fotoB = JSON.stringify(FOTO.tirar(Q)), fotoC = JSON.stringify(FOTO.tirar(Q.filter(x => x.materia !== LODF)));
+  t('foto repetida igual', fotoA === fotoB, true); t('foto muda quando uma lista some', fotoA === fotoC, false);
+}
+console.log('ferramentas:', ok, 'ok,', falhas, 'falhas'); process.exit(falhas ? 1 : 0);
