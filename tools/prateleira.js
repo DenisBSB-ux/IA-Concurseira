@@ -62,21 +62,23 @@ function lerNuvem(completo){
     docs.push(...(r.documents || [])); tok = r.nextPageToken || '';
   } while(tok);
   const por = {}; docs.forEach(d => { por[d.name.split('/').pop()] = d; });
-  const Q = [], listas = [];
+  const Q = [], listas = [], avisos = [];
   Object.entries(por).filter(([n]) => !n.includes('__p')).forEach(([slug, d]) => {
     const f = d.fields || {}; if(!f.materia || (f.removido && f.removido.booleanValue) || !f.numChunks) return;
     const lista = f.materia.stringValue, n = Number(f.numChunks.integerValue); let qtd = 0;
     for(let i = 0; i < n; i++){
-      const c = por[slug + '__p' + i]; if(!c) continue;
+      const c = por[slug + '__p' + i]; if(!c){ avisos.push(`«${lista}»: pedaço ${i + 1}/${n} ausente na nuvem (a lista pode estar incompleta aqui)`); continue; }
       for(const it of (c.fields.questoes && c.fields.questoes.arrayValue.values) || []){
         const q = valorFs(it); if(q.duplicataOculta) continue; qtd++;
         const r = String(q.r || '');
         Q.push({ id: q.uid, lista, tema: q.tema || '', temaPadrao: semNumero(q.tema) || q.tema || '', numOrigem: numeroDe(q.tema), normas: normasDoBloco(r), tipo: q.t === 'MC' ? 'MC' : 'CE', gab: q.g || '', banca: String(q.bc || '').split('/')[0].trim(), ano: String(q.ar || ''), resolvida: r.trim().length > 0, chave: nrm(q.q).slice(-160), foraEdital: !!q.foraEdital, ...(completo ? { raw: q } : {}) });
       }
     }
+    if(!qtd) avisos.push(`«${lista}»: manifesto com ${n} pedaço(s), mas 0 questões lidas`);
     listas.push({ slug, lista, qtd, atualizado: d.updateTime.slice(0, 10) });
   });
-  return { Q, listas };
+  if(avisos.length) console.error('⚠️  Leitura da nuvem incompleta:\n  ' + avisos.join('\n  '));
+  return { Q, listas, avisos };
 }
 function lerLista(arq){
   const t = fs.readFileSync(arq, 'utf8'), lista = ((t.match(/^# (.*)$/m) || [, path.basename(arq)])[1]).trim(), qs = [];
