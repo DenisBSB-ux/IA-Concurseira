@@ -783,7 +783,7 @@ function renderEstatisticasPorMateria(){
   if(filtroAtivo){ for(let i = linhas.length - 1; i >= 0; i--) if(!linhas[i].total) linhas.splice(i, 1); }
   const somaQ = linhas.reduce((a, l) => a + (l.total || 0), 0);
   const faltam = adapt.faltantes.map(f => ({ nome: f.materia, faltante: true, peso: f.peso, acertos: 0, erros: 0, pct: 0, respondidas: 0, total: 0, ativa: false }));
-  if(!filtroAtivo){ const porAnexo = (typeof concursoLinhasPorAnexo === 'function') ? concursoLinhasPorAnexo(linhas, faltam) : null; if(porAnexo) linhas = porAnexo; else linhas.unshift(...faltam); }      // concurso com anexo numerado: uma linha por matéria, na ordem do anexo
+  if(!filtroAtivo){ const porAnexo = (typeof concursoLinhasPorAnexo === 'function') ? concursoLinhasPorAnexo(linhas, faltam) : null; if(porAnexo) linhas = porAnexo; else linhas.unshift(...faltam); linhas = concExpandirAbas(linhas); }      // concurso com anexo numerado: uma linha por matéria, na ordem do anexo
   const estiloCelula = 'font-size:13px;font-weight:400;font-family:inherit;line-height:1.4;';
   const atividade = computeAtividadeDiariaGeral();
   return `
@@ -883,7 +883,7 @@ function renderTabelaEstatisticas(linhas, estiloCelula){
         <button type="button" class="mat-seta" data-toggle-mat="${esc(l.nome)}" title="Distribuição por assunto" aria-label="Distribuição por assunto de ${esc(l.nome)}" style="width:18px;color:${cor.fgForte};">${COMPOSICAO_ABERTOS.has('mat:'+l.nome)?'▴':'▾'}</button>
         <div style="width:26px;${estiloCelula}color:${cor.fg};">${l.ativa?'▸':i+1}</div>
         <div class="name" style="cursor:pointer;flex:1;${estiloCelula}color:${cor.fgForte};font-weight:${l.ativa?800:600};display:flex;align-items:center;gap:6px;" data-macro-materia="${esc(l.nome)}">
-          <span>${l.rotulo ? esc(l.rotulo) : concNumMat(l.nome) + esc(nomeMateriaTela(l.nome))}${apostilaChip(l.nome)}${l.foraDoCargo ? ' <span class="conc-tag-fora">fora do cargo</span>' : (typeof concursoMarca==='function'?concursoMarca(l.nome):'')}${(!l.foraDoCargo && typeof concursoChipFaltam==='function') ? concursoChipFaltam(l.nome) : ''}${l.ativa?' <span style="font-size:11px;font-weight:600;opacity:.75;">(selecionada)</span>':''}</span>
+          <span>${l.rotulo ? esc(l.rotulo) : concNumMat(l.nome) + esc(nomeMateriaTela(l.nome))}${apostilaChip(l.nome)}${l.foraDoCargo ? ' <span class="conc-tag-fora">fora do cargo</span>' : (typeof concursoMarca==='function'?concursoMarca(l.nome):'')}${(!l.foraDoCargo && typeof concursoChipFaltam==='function') ? concursoChipFaltam(l.nome, l.matEd) : ''}${l.ativa?' <span style="font-size:11px;font-weight:600;opacity:.75;">(selecionada)</span>':''}</span>
           ${l.ativa ? `<button data-continuar-materia="${esc(l.nome)}" style="font-size:11px;font-weight:700;padding:2px 8px;border-radius:10px;border:1px solid ${cor.fgForte};background:transparent;color:${cor.fgForte};cursor:pointer;white-space:nowrap;">▶ Continuar</button>` : ''}
           ${l.ativa ? `<button class="js-config" title="Configurar simulado: quantidade, ordem e filtros" aria-label="Configurar simulado" style="font-size:11px;font-weight:700;padding:2px 7px;border-radius:10px;border:1px solid ${cor.fgForte};background:transparent;color:${cor.fgForte};cursor:pointer;line-height:1.3;">⚙</button>` : ''}
         </div>
@@ -894,9 +894,9 @@ function renderTabelaEstatisticas(linhas, estiloCelula){
         <div style="width:56px;text-align:right;${estiloCelula}color:${cor.fgForte};font-weight:700;">${l.respondidas ? l.pct+'%' : '—'}</div>
         <div style="width:90px;text-align:right;${estiloCelula}color:${cor.fg};font-size:11px;" title="${l.ultimaRespostaTs ? new Date(l.ultimaRespostaTs).toLocaleString('pt-BR') : ''}">${l.ultimaRespostaTs ? formatarDataHoraSalvamento(l.ultimaRespostaTs) : '—'}</div>
       </div>
-      <details class="composicao-det composicao-det-mat" data-comp-tema="mat:${esc(l.nome)}" ${COMPOSICAO_ABERTOS.has('mat:'+l.nome)?'open':''}>
+      <details class="composicao-det composicao-det-mat" data-comp-tema="mat:${esc(l.nome)}${l.matEd ? '§' + esc(l.matEd) : ''}" ${COMPOSICAO_ABERTOS.has('mat:'+l.nome+(l.matEd ? '§' + l.matEd : ''))?'open':''}>
         <summary class="composicao-mat-sum"></summary>
-        <div class="composicao-arts">${COMPOSICAO_ABERTOS.has('mat:'+l.nome)?distribuicaoAssuntosMateriaHtml(l.nome):''}</div>
+        <div class="composicao-arts">${COMPOSICAO_ABERTOS.has('mat:'+l.nome+(l.matEd ? '§' + l.matEd : ''))?distribuicaoAssuntosMateriaHtml(l.nome, l.matEd):''}</div>
       </details>`;
     }).join('')}`;
   return cabecalhoTabela;
@@ -1573,7 +1573,7 @@ document.addEventListener('toggle', e=>{
   if(d.open) COMPOSICAO_ABERTOS.add(d.dataset.compTema); else COMPOSICAO_ABERTOS.delete(d.dataset.compTema);
   if(d.open && /^(mat|ass):/.test(d.dataset.compTema||'')){ // estatísticas: monta o detalhe só ao abrir
     const box = d.querySelector(':scope > .composicao-arts'), k = d.dataset.compTema;
-    if(box && !box.innerHTML.trim()) box.innerHTML = k.startsWith('mat:') ? distribuicaoAssuntosMateriaHtml(k.slice(4)) : detalharArtigosDoAssunto(...k.slice(4).split('||'));
+    if(box && !box.innerHTML.trim()) box.innerHTML = k.startsWith('mat:') ? distribuicaoAssuntosMateriaHtml(...k.slice(4).split('§')) : detalharArtigosDoAssunto(...k.slice(4).split('||'));
   }
 }, true);
 // faixa de artigos do rótulo do tema: "(arts. 11 a 27)", "(arts. 76 e 77)", "(art. 89 em diante)"
@@ -1739,16 +1739,17 @@ function rotuloAssuntoNoEdital(m, tema){
   }catch(_){ return tema; }
 }
 /* Linhas folha (item/subitem) do edital sem nenhum assunto/questão na lista da matéria: são as que aparecem como FALTA */
-function concursoFaltantesDaMateria(m){
+function concursoFaltantesDaMateria(m, soMat){
   try{
-    const linhasEd = (typeof concursoEditalLinhas==='function') ? concursoEditalLinhas(m) : null; if(!linhasEd) return null;
+    let linhasEd = (typeof concursoEditalLinhas==='function') ? concursoEditalLinhas(m) : null; if(!linhasEd) return null;
     const cont = {}; questoesDaMateria(m).forEach(q=>{ const t = q.tema||'Geral'; cont[t] = (cont[t]||0)+1; });
     const temas = Object.keys(cont);
     const { nrm, porLabel, doItem, cobre } = ligarTemasAoEdital(temas, linhasEd);
+    if(soMat) linhasEd = concLinhasDaMateriaEd(linhasEd, soMat);      // aba da matéria do edital: só os itens dela (o vínculo assunto×item já foi calculado com a lista inteira)
     return linhasEd.filter(L => !L.cab && !porLabel.get(nrm(L.label)) && !(doItem.get(L.label) || []).length && !(cobre.get(L.label) || []).length && !L.rep && !L.pai).map(L => L.label);
   }catch(_){ return null; }
 }
-function distribuicaoAssuntosMateriaHtml(m){
+function distribuicaoAssuntosMateriaHtml(m, soMat){
   const qs = questoesDaMateria(m), cont = {};
   qs.forEach(q=>{ const t = q.tema||'Geral'; cont[t] = (cont[t]||0)+1; });
   const temas = temasDisponiveis(m).filter(t=>cont[t]);
@@ -1756,7 +1757,8 @@ function distribuicaoAssuntosMateriaHtml(m){
   // lista adaptada ao cargo: assuntos do edital que ainda não têm questões nesta lista ficam em destaque
   const an = (typeof concursoAssuntosDe==='function') ? concursoAssuntosDe(m) : null;
   const faltamHtml = (an && an.faltam.length) ? `<div class="conc-assuntos-falta">${an.faltam.map(x=>`<div class="bar-row composicao-linha conc-assunto-falta" title="Assunto do edital sem questões nesta lista"><div class="name">⚠️ ${x.n} ${esc(concCurto(x.t))} <span class="conc-tag-falta">FALTA</span></div><div class="bar-track"><div class="bar-fill" style="width:0%;"></div></div><div class="pct">0</div></div>`).join('')}</div>` : '';
-  const linhasEd = (typeof concursoEditalLinhas==='function') ? concursoEditalLinhas(m) : null;
+  const linhasEdTodas = (typeof concursoEditalLinhas==='function') ? concursoEditalLinhas(m) : null;
+  const linhasEd = (linhasEdTodas && soMat) ? concLinhasDaMateriaEd(linhasEdTodas, soMat) : linhasEdTodas;      // aba da matéria do edital: só os itens dela
   if(!temas.length && !linhasEd) return '<div class="composicao-art-vazio">Nenhuma questão nesta matéria.</div>' + faltamHtml;
   const max = Math.max(1, ...Object.values(cont));
   // matérias sem base legal (Português, Redes, Análise de Dados e IA): sem o menu de artigos (não se aplica)
@@ -1771,7 +1773,7 @@ function distribuicaoAssuntosMateriaHtml(m){
   };
   if(linhasEd){
     // todos os itens e subitens do edital, na ordem e um por linha; as questões entram na linha do seu item e as vazias esperam ser preenchidas
-    const { nrm, porLabel, doItem, cobre } = ligarTemasAoEdital(temas, linhasEd); const usados = new Set(), out = [];
+    const { nrm, porLabel, doItem, cobre } = ligarTemasAoEdital(temas, linhasEdTodas); const usados = new Set(), out = [];      // vínculo assunto×item sempre com a lista inteira
     /* lista ligada a várias matérias do edital (ex.: Adm LGPD + LAI × "Saúde Pública, Ética…" e "Segurança do Paciente…"): um menu recolhível por matéria, com a contagem de itens e de FALTA */
     let grp = null;
     const fechaGrupo = () => {
@@ -1792,7 +1794,12 @@ function distribuicaoAssuntosMateriaHtml(m){
       else { if(grp){ grp.n++; grp.falta++; } emite(`<div class="bar-row composicao-linha conc-assunto-falta" title="Assunto do edital sem questões nesta lista"><div class="name">⚠️ ${esc(L.label)} <span class="conc-tag-falta">FALTA</span></div><div class="bar-track"><div class="bar-fill" style="width:0%;"></div></div><div class="pct">0</div></div>`); }
     });
     fechaGrupo();
-    const extras = temas.filter(x => !usados.has(x));
+    let extras = temas.filter(x => !usados.has(x));
+    if(soMat){      // aba de uma matéria: assunto ligado a item de outra matéria da mesma lista não é "outro assunto"; os realmente soltos aparecem só na 1ª aba
+      const dosOutros = new Set(); linhasEdTodas.forEach(L => { if(L.cab) return; const x = porLabel.get(nrm(L.label)); if(x) dosOutros.add(x); (doItem.get(L.label) || []).forEach(a => dosOutros.add(a)); (cobre.get(L.label) || []).forEach(a => dosOutros.add(a)); });
+      const primeira = (linhasEdTodas.find(L => L.cab) || {}).cab === soMat;
+      extras = primeira ? extras.filter(x => !dosOutros.has(x)) : [];
+    }
     if(extras.length) out.push('<div class="ed-materia">Outros assuntos desta lista</div>', ...extras.map(linhaTema));
     return out.join('');
   }

@@ -1,0 +1,59 @@
+# Auditoria: como a plataforma conta o que o edital cobre (RFB, 21/12/2026)
+
+**Pergunta do usuário:** a análise considera todas as questões da plataforma, independentemente do concurso selecionado?
+**Resposta curta: não.** Ela olha só a lista ligada à matéria do edital e só o **texto do rótulo do assunto**. Questões de outras listas e o conteúdo das questões não entram.
+
+## 1. Como funciona hoje (código lido)
+1. `concursoComparar` (js/concurso.js) decide **quais listas** aparecem para o concurso: nome da matéria, norma citada, palavra-chave ou escolha explícita do concurso. Lista não ligada some, mesmo com questões úteis.
+2. `concursoEditalLinhas` monta os itens e subitens da matéria do edital (Anexo I).
+3. `ligarTemasAoEdital` (js/telas.js) liga cada **assunto da lista** a **um** item do edital pelo maior número de palavras em comum (raiz de 5 letras, sem palavras genéricas; empate vai para o item de nível 1).
+4. `concursoFaltantesDaMateria` diz FALTA para o item folha sem assunto ligado. É essa conta que gera "faltam N itens".
+5. As questões vêm de `questoesDaMateria(m)`: **só a lista daquela matéria**.
+
+## 2. Prova de que a conta é mecânica (reprodução exata)
+Usei como assuntos da lista D.Tributário os rótulos das duas apostilas (Direito Tributário e Legislação Tributária) e rodei o mesmo código nos itens da RFB.
+- **AFRFB:** 115 itens sem assunto = **18** em Direito Tributário + **97** em Legislação Tributária. É exatamente o "faltam 115" do print.
+- **ATRFB:** 143 = 47 (Direito Tributário e Previdenciário) + 96 (Legislação Tributária).
+
+## 3. Achados
+**A. Escopo por lista.** Questão de outra lista (ex.: Constitucional sobre Sistema Tributário Nacional, AFO sobre receitas tributárias, Previdenciário) não conta para os itens de Direito Tributário da RFB. Só a "Varredura entre matérias" manual copia questões.
+**B. Critério só pelo rótulo.** Não se usa enunciado nem o campo **Artigo** (⚖️). O rótulo do assunto vem do edital de origem da lista (SEEC-DF 2019), com outras palavras e outra estrutura.
+**C. Taxonomia diferente.** A lista D.Tributário é do SEEC-DF: legislação do DF (ICMS-DF, ISS, IPTU, CIP, Decretos Distritais). A Legislação Tributária da RFB é federal (IR, IPI, IOF, PIS/Cofins, CSLL, ITR, Simples). Logo, a maior parte dos 97 FALTA em Legislação Tributária é **FALTA legítimo** (não há questão federal na lista).
+**D. Falsos FALTA (o assunto existe, com outras palavras).** Dos 18 FALTA de Direito Tributário, pela leitura dos rótulos: 9 estão cobertos, 3 provavelmente cobertos e 6 realmente faltam.
+
+| Item da RFB (FALTA) | Leitura | Assunto da lista que cobre |
+|---|---|---|
+| 2.1 Imunidades | coberto | 3.2 Limitações constitucionais do poder de tributar (84 questões) |
+| 2.2 Princípios constitucionais tributários | coberto | 3.1 Princípios (45 questões) |
+| 5 Tributos dos Estados e do DF; 6 Tributos dos Municípios | coberto | 4.6.2 Impostos da União, dos estados, do DF e dos municípios |
+| 13.2 Constituição do crédito tributário | coberto | 19.1 Constituição do crédito tributário (mesmas palavras) |
+| 13.4.1, 13.5.1, 13.6.1 Modalidades | coberto | Suspensão, Extinção e Exclusão do crédito (assuntos do nível pai) |
+| 16.1 Fiscalização | coberto | 26.1 Fiscalização |
+| 12.1 Conceito, 12.5 Substituição tributária, 13.1 Conceito | provável | Fato gerador / Responsabilidade tributária / Crédito tributário (não confirmado sem ler as questões) |
+| 16.2 Dívida ativa, 20 Ilícito tributário, 21 Ação Cautelar Fiscal, 23.1 a 23.3 Elisão, evasão, abuso de formas | falta de verdade | não há assunto equivalente |
+
+**E. Falsas ligações (cobertura que não existe).** O mesmo algoritmo liga assuntos a itens por coincidência de palavra, escondendo FALTA real. Exemplos: "5.6 Decreto Distrital nº 25.508" → item "Imposto sobre a Renda"; "6.1 Decreto Distrital nº 28.445" → "Imposto sobre a Propriedade Territorial Rural"; "5 Taxas e Contribuição de Melhoria" → "Contribuições Sociais"; "7.5 Tratados Internacionais" → "CIDE"; "3.1 Princípios" → "Obrigação tributária principal e acessória".
+**F. Causas no código.**
+- Empate vai para o item de **nível 1**: "19.1 Constituição do crédito tributário" foi para "13 Crédito tributário" e deixou "13.2 Constituição do crédito tributário" FALTA.
+- A palavra **"constituição"** está na lista de genéricas (`CONC_GENERICAS`), então "Constituição do crédito" perde o ponto.
+- Cada assunto liga a **um** item. Assunto do nível pai não cobre os filhos (2.1, 2.2, 13.4.1…).
+- Não há **grau de confiança**: ligação por 1 palavra pesa igual à por 5.
+- Não há relatório de ligações suspeitas.
+
+## 4. Limites desta auditoria
+- Li **rótulos**, não enunciados. Não tenho a exportação atual do site (só 3 listas); usei as apostilas como proxy dos assuntos.
+- Os 97 FALTA de Legislação Tributária não foram revisados item a item; a leitura de "falta de verdade" vale para os federais, mas deve ser confirmada.
+- Não medi o efeito de contar questões de outras listas (precisa da exportação completa).
+
+## 5. Melhorias sugeridas (ordem de efeito)
+1. **Pai cobre filhos:** assunto ligado a item pai cobre os subitens que a lista não detalha (resolve 2.1, 2.2, 13.4.1, 13.5.1, 13.6.1). Baixo esforço.
+2. **Empate e palavras genéricas:** preferir o item mais específico quando o texto bate inteiro; não tratar "constituição" como genérica fora de "Constituição Federal". Baixo esforço.
+3. **Ligação curada por concurso** (`ligacoes`: item → assuntos), feita por leitura semântica como a deste relatório, para casos como Impostos dos Estados/Municípios. Médio.
+4. **Ligar por conteúdo:** usar o campo **Artigo** (norma + dispositivo) e o enunciado, não só o rótulo; os itens da RFB citam normas (Lei 8.397/1992 etc.). Médio-alto, maior efeito.
+5. **Contar questões de todas as listas** por norma e artigo e mostrar no FALTA "há N questões em outra lista" com botão para copiar (a varredura entre matérias vira recurso da tela). Alto.
+6. **Níveis no FALTA:** "sem questão", "coberto por assunto mais amplo", "abaixo de 10", "ok", em vez de só FALTA.
+7. **Relatório de ligações suspeitas** (pontuação baixa, decreto distrital × item federal) e teste permanente que reproduza este número (115 = 18 + 97).
+8. **Confiança visível:** marcar a ligação por 1 palavra como "provável".
+
+## 6. O que mudou nesta entrega
+Direito Tributário e Legislação Tributária ganharam **abas principais próprias** na tabela da RFB (flag `abasPorMateria`), cada uma com seus itens e seu "faltam N" (AFRFB: 18 e 97; ATRFB: 47 e 96). Os outros 6 concursos ficaram sem mudança no harness.
