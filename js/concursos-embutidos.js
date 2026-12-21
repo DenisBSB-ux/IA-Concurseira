@@ -11222,6 +11222,11 @@ const CONCURSOS_EMBUTIDOS = [
    ]
   ],
   "materias": [],
+  "listasExtras": {
+   "Contabilidade Geral e Avançada": [
+    "Contabilidade Geral e de Custos"
+   ]
+  },
   "cargos": [
    {
     "nome": "Auditor-Fiscal da Receita Federal do Brasil (AFRFB)",

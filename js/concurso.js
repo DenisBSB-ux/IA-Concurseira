@@ -536,6 +536,11 @@ function concListaCasaTopico(nome, titulo){
   return a.length >= 12 && b.length >= 12 && (a === b || b.includes(a) || a.includes(b));
 }
 function concTopicosDoCargo(){ try{ return [].concat(...Object.values(CONCURSO.topicos || {})); }catch(_){ return []; } }
+/* ligação explícita do concurso (campo listasExtras: matéria do edital → nomes de listas importadas), para quando o nome da matéria não casa com o da lista
+   (ex.: RFB "Contabilidade Geral e Avançada" × lista "Contabilidade Geral e de Custos"); sem o campo, nada muda */
+function concListaExtra(materia, nucleoLista){
+  try{ const ex = (CONCURSO.listasExtras || {})[materia]; return !!ex && ex.some(x => concNucleo(x) === nucleoLista); }catch(_){ return false; }
+}
 /* listas importadas (fora do catálogo das 20) cujo núcleo bate com a matéria do edital: a lista é da base e vale para qualquer edital */
 function concImportadasDaMateria(m){
   const alvo = concNucleo(m); if(!alvo) return [];
@@ -543,7 +548,7 @@ function concImportadasDaMateria(m){
   try{ ALL_QUESTIONS.forEach(q => {
     const nm = q.materia; if(!nm || vistos.has(nm) || q.duplicataOculta) return; vistos.add(nm);
     if(concEntradaDaMateria(nm)) return;
-    const n = concNucleo(nm); if(n && (n === alvo || alvo.includes(n) || n.includes(alvo) || concPalavrasContidas(n, alvo))) out.push({ slug: 'imp:' + concNorm(nm), mat: nm, nome: nm, n: 0, dir: [], rel: [] });
+    const n = concNucleo(nm); if(n && (n === alvo || alvo.includes(n) || n.includes(alvo) || concPalavrasContidas(n, alvo) || concListaExtra(m, n))) out.push({ slug: 'imp:' + concNorm(nm), mat: nm, nome: nm, n: 0, dir: [], rel: [] });
   }); }catch(_){}
   return out;
 }
