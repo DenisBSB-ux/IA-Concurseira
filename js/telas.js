@@ -1803,7 +1803,7 @@ function distribuicaoAssuntosMateriaHtml(m, soMat){
       else if((cobre.get(L.label) || []).length){ if(grp) grp.n++; emite(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)} <span class="conc-tag-ok">✓ coberto por «${esc(concCurto(rotuloAssuntoNoEdital(m, cobre.get(L.label)[0])))}»</span></div></div>`); }
       else if(L.rep) return;      // item repetido em outra matéria do edital: já aparece lá, não duplica aqui
       else if(L.pai) emite(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)}</div></div>`);
-      else { if(grp){ grp.n++; grp.falta++; } emite(`<div class="bar-row composicao-linha conc-assunto-falta" title="Assunto do edital sem questões nesta lista"><div class="name">⚠️ ${esc(L.label)} <span class="conc-tag-falta">FALTA</span></div><div class="bar-track"><div class="bar-fill" style="width:0%;"></div></div><div class="pct">0</div></div>`); }
+      else { if(grp){ grp.n++; grp.falta++; } emite(`<div class="bar-row composicao-linha conc-assunto-falta" title="Assunto do edital sem questões nesta lista"><div class="name">⚠️ ${esc(L.label)} <span class="conc-tag-falta">FALTA</span>${typeof chipOutrasListas === 'function' ? chipOutrasListas(L.label, m) : ''}</div><div class="bar-track"><div class="bar-fill" style="width:0%;"></div></div><div class="pct">0</div></div>`); }
     });
     fechaGrupo();
     let extras = temas.filter(x => !usados.has(x));
