@@ -637,6 +637,9 @@ function attachHandlers(){
   root.querySelectorAll('[data-salvar-materia]').forEach(el=>{
     el.addEventListener('click', ()=> salvarMateriaAgora(el.dataset.salvarMateria));
   });
+  root.querySelectorAll('[data-manter-par-origem]').forEach(el=>{
+    el.addEventListener('click', ()=>{ ignorarParMesclar(el.dataset.manterParOrigem, el.dataset.manterParDestino); render(); });
+  });
   root.querySelectorAll('[data-mesclar-par-origem]').forEach(el=>{
     el.addEventListener('click', async ()=>{
       const nomeOrigem = el.dataset.mesclarParOrigem;
