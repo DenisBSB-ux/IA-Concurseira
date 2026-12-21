@@ -73,4 +73,21 @@ const q = (uid, materia, tema, enun, extra) => Object.assign({ uid, materia, tem
   const SEC = require('../tools/gerar_secoes_apostilas.js');
   t('js/apostilas-secoes.js em dia (rode: node tools/gerar_secoes_apostilas.js)', fs.readFileSync(path.join(__dirname, '..', 'js', 'apostilas-secoes.js'), 'utf8') === SEC.gerar(), true);
 }
+/* 8) RFB: lista ligada a 2+ matérias do edital (D.Tributário em Direito Tributário e Legislação Tributária) conta em cada aba só as questões dos assuntos daquela matéria (antes as duas abas mostravam o total da lista) */
+{
+  const { sb, ativar } = mk([]); const c = sb.CONCURSOS_EMBUTIDOS.find(x => x.id.startsWith('rfb'));
+  if(c){
+    ativar(c, ''); const ed = sb.concursoEditalLinhas('D.Tributário'), cabs = ed.filter(x => x.cab).map(x => x.cab);
+    const folha = cab => sb.concLinhasDaMateriaEd(ed, cab).find(L => !L.cab && !L.pai);
+    if(cabs.length >= 2){
+      const l1 = folha(cabs[0]), l2 = folha(cabs[1]);
+      const Q = [q('a1', 'D.Tributário', l1.label, 'e1'), q('a2', 'D.Tributário', l1.label, 'e2'), q('a3', 'D.Tributário', l2.label, 'e3')];
+      const m2 = mk(Q); m2.ativar(c, '');
+      const t1 = m2.sb.temasDaAbaMateria('D.Tributário', cabs[0]), t2 = m2.sb.temasDaAbaMateria('D.Tributário', cabs[1]);
+      t('aba 1 conta só os assuntos dela', Q.filter(x => t1.has(x.tema)).length, 2);
+      t('aba 2 conta só os assuntos dela', Q.filter(x => t2.has(x.tema)).length, 1);
+      t('nenhuma questão nas duas abas', [...t1].filter(x => t2.has(x)).length, 0);
+    }
+  }
+}
 console.log('ferramentas:', ok, 'ok,', falhas, 'falhas'); process.exit(falhas ? 1 : 0);
