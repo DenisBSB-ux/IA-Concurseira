@@ -9,3 +9,5 @@ sentinela.log
 # Cache do Python
 __pycache__/
 *.pyc
+# Índice local da prateleira (gerado do zip de exportação; não vai para o repositório)
+prateleira*.json
