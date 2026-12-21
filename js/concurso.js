@@ -809,9 +809,10 @@ function concNum(x){ return Math.round((Number(x) || 0) * 10) / 10; }
 function concNumMat(nome){ try{ const n = ((typeof CONCURSO !== 'undefined' && CONCURSO.numMaterias) || {})[nome]; return n ? n + '. ' : ''; }catch(_){ return ''; } }
 /* Tabela "Estatísticas por matéria" na ordem do anexo do edital (concursos com numMaterias): uma linha por matéria do anexo, com a lista ligada
    dentro dela (estatísticas da lista) ou FALTA LISTA; lista que cobre 2 matérias fica na 1ª e a 2ª mostra "usa a lista X". Devolve null sem numMaterias. */
+let CONC_COMPL = {};      // RFB: matéria do edital -> listas complementares (2ª lista da mesma matéria, ex.: Adm LGPD+LAI); os itens que elas cobrem não são FALTA na lista principal
 let CONC_MAT_ANEXO = {};      // nome da lista -> matéria do anexo a que ela pertence na tabela (preenchido por concursoLinhasPorAnexo)
 function concursoLinhasPorAnexo(linhas, faltam){
-  CONC_MAT_ANEXO = {};
+  CONC_MAT_ANEXO = {}; CONC_COMPL = {};
   const num = (typeof CONCURSO !== 'undefined' && CONCURSO.numMaterias) || null; if(!num) return null;
   const cmp = concursoComparar(CONCURSO), ordem = Object.keys(num).sort((x, y) => num[x] - num[y]);
   const porLista = {}; linhas.forEach(l => { porLista[concNorm(l.nome)] = l; });
@@ -824,7 +825,7 @@ function concursoLinhasPorAnexo(linhas, faltam){
     const ls = cl ? cl.diretas.concat(cl.relacionadas) : [], donas = [], remetidas = [];
     ls.forEach(e => { const k = concNorm(e.mat), row = porLista[k]; if(!row) return;
       if(compart(k)){ donas.push(Object.assign({}, row, { matEd: m, ativa: !!row.ativa && dona[k] === undefined })); if(dona[k] === undefined) dona[k] = m; return; }
-      if(dona[k] === undefined || dona[k] === m){ if(dona[k] === undefined){ dona[k] = m; donas.push(row); CONC_MAT_ANEXO[k] = m; } } else remetidas.push(row); });
+      if(dona[k] === undefined || dona[k] === m){ if(dona[k] === undefined){ dona[k] = m; donas.push(row); if(CONCURSO.abasPorMateria && donas.length > 1) (CONC_COMPL[m] = CONC_COMPL[m] || []).push(row.nome); else CONC_MAT_ANEXO[k] = m; /* RFB: 2ª lista da mesma matéria é complementar (ex.: Adm LGPD+LAI em Direito Administrativo): mostra só os itens que citam a norma dela, não os 90 restantes como FALTA */ } } else remetidas.push(row); });
     if(donas.length){ donas.forEach(row => out.push(Object.assign({}, row, { rotulo: donas.length > 1 ? rot + ' — ' + row.nome : rot }))); return; }
     const f = faltam.find(x => x.nome === m) || { nome: m, faltante: true, peso: 0, acertos: 0, erros: 0, pct: 0, respondidas: 0, total: 0, ativa: false };
     out.push(Object.assign({}, f, { rotulo: rot, refLista: remetidas.length ? remetidas[0].nome : '' }));

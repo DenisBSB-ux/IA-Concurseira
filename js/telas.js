@@ -1758,7 +1758,16 @@ function concursoFaltantesDaMateria(m, soMat){
     const temas = Object.keys(cont);
     const { nrm, porLabel, doItem, cobre } = ligarTemasAoEdital(temas, linhasEd);
     if(soMat) linhasEd = concLinhasDaMateriaEd(linhasEd, soMat);      // aba da matéria do edital: só os itens dela (o vínculo assunto×item já foi calculado com a lista inteira)
-    return linhasEd.filter(L => !L.cab && !porLabel.get(nrm(L.label)) && !(doItem.get(L.label) || []).length && !(cobre.get(L.label) || []).length && !L.rep && !L.pai).map(L => L.label);
+    let res = linhasEd.filter(L => !L.cab && !porLabel.get(nrm(L.label)) && !(doItem.get(L.label) || []).length && !(cobre.get(L.label) || []).length && !L.rep && !L.pai).map(L => L.label);
+    /* RFB: item que a lista complementar da mesma matéria cobre (ex.: LGPD e LAI em Direito Administrativo, pela Adm LGPD+LAI) não é FALTA aqui */
+    const ma = (typeof CONC_MAT_ANEXO !== 'undefined') ? CONC_MAT_ANEXO[concNorm(m)] : null;
+    ((typeof CONC_COMPL !== 'undefined' && ma && CONC_COMPL[ma]) || []).forEach(l2 => {
+      const ed2 = concursoEditalLinhas(l2); if(!ed2) return;
+      const c2 = {}; questoesDaMateria(l2).forEach(q => { const t = q.tema || 'Geral'; c2[t] = (c2[t] || 0) + 1; });
+      const g = ligarTemasAoEdital(Object.keys(c2), ed2); const ok = new Set(); g.doItem.forEach((v, k) => { if(v.length) ok.add(k); }); g.cobre.forEach((v, k) => { if(v.length) ok.add(k); });
+      res = res.filter(lbl => !ok.has(lbl));
+    });
+    return res;
   }catch(_){ return null; }
 }
 function distribuicaoAssuntosMateriaHtml(m, soMat){
