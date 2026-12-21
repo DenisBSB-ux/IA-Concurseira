@@ -3327,3 +3327,4 @@ body:not(.theme-light) .busca-geral-li:hover, body:not(.theme-light) .busca-gera
 .cx-chip.cx-st-vig:hover{ background:#bbf7d0; } .cx-chip.cx-st-pre:hover{ background:#fef08a; } .cx-chip.cx-st-fin:hover{ background:#fecaca; }
 .cx-chip.cx-st-vig.sel, .cx-chip.cx-st-pre.sel, .cx-chip.cx-st-fin.sel, body.theme-light .cx-chip.cx-st-vig.sel, body.theme-light .cx-chip.cx-st-pre.sel, body.theme-light .cx-chip.cx-st-fin.sel{ box-shadow:0 0 0 2.5px #4f46e5 inset, 0 8px 20px rgba(79,70,229,.28); border-color:#4f46e5; }
 .conc-tag-ok{ display:inline-block; margin-left:6px; font-size:12px; font-weight:700; color:#2f8f5b; }
+.conc-tag-outra{ display:inline-block; margin-left:6px; font-size:12px; font-weight:700; color:#2b6cb0; cursor:help; }

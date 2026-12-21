@@ -11223,6 +11223,15 @@ const CONCURSOS_EMBUTIDOS = [
   ],
   "materias": [],
   "abasPorMateria": true,
+  "ligacoesNorma": {
+   "tributos de competencia dos estados e do distrito federal": [["CF", 155, 155], ["LC 87", null, null]],
+   "tributos de competencia dos municipios": [["CF", 156, 156], ["LC 116", null, null]],
+   "divida ativa": [["CTN", 201, 204], ["Lei 6.830", null, null]],
+   "ilicito tributario": [["CTN", 136, 138], ["Lei 8.137", null, null]],
+   "elisao e evasao tributaria": [["CTN", 116, 116]],
+   "abuso de formas": [["CTN", 116, 116]],
+   "interpretacao economica do direito tributario": [["CTN", 109, 110], ["CTN", 116, 116]]
+  },
   "listasExtras": {
    "Contabilidade Geral e Avançada": [
     "Contabilidade Geral e de Custos"
