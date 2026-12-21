@@ -915,6 +915,9 @@ body.focus-mode .app{ padding-top:10px; max-width:none; }
   text-align:left;
 }
 .side-action-btn:hover{ border-color:var(--gold); background:#fffdf8; }
+/* Botão Excluir Concurso: vermelho (usuário, 21/12/2026) */
+.side-action-btn.excluir, body:not(.theme-light) .side-action-btn.excluir{ background:#c62828; color:#fff; border-color:#b71c1c; font-weight:700; }
+.side-action-btn.excluir:hover, body:not(.theme-light) .side-action-btn.excluir:hover{ background:#a31515; border-color:#8e1010; color:#fff; }
 .side-action-btn.compact{
   padding:7px 11px; font-size:12px; margin-bottom:5px;
 }
