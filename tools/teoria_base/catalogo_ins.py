@@ -39,4 +39,6 @@ INS = [
  (2237,2024,'RFB',{'12':'8','13':'3'}),           # DCTFWeb
  (2091,2022,'RFB',{'11':'15, 21'}),               # arrolamento de bens e representação para medida cautelar fiscal
  (2205,2024,'RFB',{'11':'19, 20'}),               # exclusão de multas e cancelamento de representação fiscal (Dec. 70.235, art. 25)
+ (2003,2021,'RFB',{'13':'1, 2'}),                 # ECD
+ (140,2018,'CGSN',{'13':'10'}),                   # Resolução CGSN: Simples Nacional (regulamenta a LC 123/2006)
 ]

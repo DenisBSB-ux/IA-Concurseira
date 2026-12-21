@@ -48,10 +48,10 @@ for i,h in enumerate(h1):
         for e in out: put(entrada(e),'List Bullet')
     infra=[(n,an,sig,it) for n,an,sig,it in ins_da(k) if VI[f'{sig}|{n}|{an}'].get('vigente')]
     if infra:
-        put('Instruções normativas da Receita Federal (vigentes na base de normas da Receita em 21/12/2026)',neg=True)
+        put('Instruções normativas da Receita Federal e resoluções do CGSN (vigentes na base de normas da Receita em 21/12/2026)',neg=True)
         for n,an,sig,it in infra:
             r=VI[f'{sig}|{n}|{an}']
-            put(f"Instrução Normativa {sig} nº {num(n)}/{an} ({r['data']}) — {ementa(r['ementa'])} · Itens do edital: {it} · {r['url']}",'List Bullet')
+            put(f"{'Resolução' if sig=='CGSN' else 'Instrução Normativa'} {sig} nº {num(n) if sig!='CGSN' else n}/{an} ({r['data']}) — {ementa(r['ementa'])} · Itens do edital: {it} · {r['url']}",'List Bullet')
         put('As instruções normativas são alteradas com frequência (por exemplo, a IN RFB 2.055/2021 já foi alterada em 2024 e em 2026): confira a redação atual no sistema de normas da Receita.')
     if v.get('tecnicas'):
         put('Normas técnicas (CFC)',neg=True)
