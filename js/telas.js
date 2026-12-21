@@ -1693,14 +1693,31 @@ function ligarTemasAoEdital(temas, linhasEd){
     // assunto da lista que não tem o mesmo texto do item (ex.: "2.1 Pessoas naturais", "1 LINDB" × item "2 Pessoas naturais" do edital): vai para o item de maior afinidade de palavras
     const candidatos = linhasEd.filter(L => !L.cab).map(L => ({ L, st: concStems(L.label.replace(/^\d+(?:\.\d+)*\s+/, '')) }));
     const doItem = new Map();      // label do item -> assuntos da lista que caem nele
+    const cobre = new Map();      // label do item -> assuntos de outro item que também o cobrem (enumeração)
     temas.forEach(x => {
       if(linhasEd.some(L => !L.cab && nrm(L.label) === nrm(x))) return;
       const ts = concStems(String(x).replace(/^\d+(?:\.\d+)*\s+/, '')); if(!ts.size) return;
       let melhor = null, pts = 0;
       candidatos.forEach(c => { let n = 0; ts.forEach(w => { if(c.st.has(w)) n++; }); const sc = n ? n + (/^\d+\s/.test(c.L.label) ? 0.5 : 0) + n / (c.st.size || 1) * 0.1 : 0; if(sc > pts){ pts = sc; melhor = c.L; } });      // mais palavras em comum; empate: item de nível 1 e depois o mais específico
       if(melhor){ const k = melhor.label; doItem.set(k, (doItem.get(k) || []).concat(x)); }
+      /* assunto que ENUMERA itens irmãos (ex.: "Hierárquico, disciplinar, regulamentar e de polícia" × 2.1 Poder hierárquico, 2.2 Poder disciplinar, 2.3 Poder regulamentar, 2.4 Poder de polícia):
+         o assunto cobre cada item irmão cujas palavras próprias (as que o item pai não tem) aparecem todas no assunto; vale só com 2 ou mais irmãos do mesmo pai, e o item cobrado não é FALTA */
+      if(melhor){
+        const grupo = new Map();
+        candidatos.forEach(c => {
+          const num = (c.L.label.match(/^(\d+(?:\.\d+)*)\s/) || [])[1]; if(!num || c.L.pai) return;      // só irmãos folha: um item com subitens é tema amplo, não é "coberto" por um assunto específico
+          const paiNum = num.includes('.') ? num.slice(0, num.lastIndexOf('.')) : '';
+          const pai = paiNum ? candidatos.find(d => (d.L.label.match(/^(\d+(?:\.\d+)*)\s/) || [])[1] === paiNum) : null;
+          const proprias = [...c.st].filter(w => !(pai && pai.st.has(w)));
+          if(!proprias.length || !proprias.every(w => ts.has(w))) return;
+          if(!grupo.has(paiNum)) grupo.set(paiNum, []); grupo.get(paiNum).push(c.L);
+        });
+        /* o assunto tem de ser mesmo uma enumeração: as palavras próprias dos itens irmãos explicam TODAS as palavras do assunto (tirando as do item pai); assunto com outro tema não cobre item vizinho */
+        const explica = ls => { const un = new Set(); let pst = new Set(); ls.forEach(L => { const c = candidatos.find(d => d.L === L); const num = (L.label.match(/^(\d+(?:\.\d+)*)\s/) || [])[1]; const paiNum = num && num.includes('.') ? num.slice(0, num.lastIndexOf('.')) : ''; const pai = paiNum ? candidatos.find(d => (d.L.label.match(/^(\d+(?:\.\d+)*)\s/) || [])[1] === paiNum) : null; if(pai) pst = pai.st; c.st.forEach(w => { if(!(pai && pai.st.has(w))) un.add(w); }); }); return [...ts].filter(w => !pst.has(w)).every(w => un.has(w)); };
+        grupo.forEach(ls => { if(ls.length >= 2 && explica(ls) && ls.some(L => L.label === melhor.label)) ls.forEach(L => { if(L.label !== melhor.label && !porLabel.has(nrm(L.label))) cobre.set(L.label, (cobre.get(L.label) || []).concat(x)); }); });
+      }
     });
-  return { nrm, porLabel, doItem };
+  return { nrm, porLabel, doItem, cobre };
 }
 /* Linhas folha (item/subitem) do edital sem nenhum assunto/questão na lista da matéria: são as que aparecem como FALTA */
 function concursoFaltantesDaMateria(m){
@@ -1708,8 +1725,8 @@ function concursoFaltantesDaMateria(m){
     const linhasEd = (typeof concursoEditalLinhas==='function') ? concursoEditalLinhas(m) : null; if(!linhasEd) return null;
     const cont = {}; questoesDaMateria(m).forEach(q=>{ const t = q.tema||'Geral'; cont[t] = (cont[t]||0)+1; });
     const temas = Object.keys(cont);
-    const { nrm, porLabel, doItem } = ligarTemasAoEdital(temas, linhasEd);
-    return linhasEd.filter(L => !L.cab && !porLabel.get(nrm(L.label)) && !(doItem.get(L.label) || []).length && !L.rep && !L.pai).map(L => L.label);
+    const { nrm, porLabel, doItem, cobre } = ligarTemasAoEdital(temas, linhasEd);
+    return linhasEd.filter(L => !L.cab && !porLabel.get(nrm(L.label)) && !(doItem.get(L.label) || []).length && !(cobre.get(L.label) || []).length && !L.rep && !L.pai).map(L => L.label);
   }catch(_){ return null; }
 }
 function distribuicaoAssuntosMateriaHtml(m){
@@ -1735,7 +1752,7 @@ function distribuicaoAssuntosMateriaHtml(m){
   };
   if(linhasEd){
     // todos os itens e subitens do edital, na ordem e um por linha; as questões entram na linha do seu item e as vazias esperam ser preenchidas
-    const { nrm, porLabel, doItem } = ligarTemasAoEdital(temas, linhasEd); const usados = new Set(), out = [];
+    const { nrm, porLabel, doItem, cobre } = ligarTemasAoEdital(temas, linhasEd); const usados = new Set(), out = [];
     /* lista ligada a várias matérias do edital (ex.: Adm LGPD + LAI × "Saúde Pública, Ética…" e "Segurança do Paciente…"): um menu recolhível por matéria, com a contagem de itens e de FALTA */
     let grp = null;
     const fechaGrupo = () => {
@@ -1750,6 +1767,7 @@ function distribuicaoAssuntosMateriaHtml(m){
       const x = porLabel.get(nrm(L.label)), ass = doItem.get(L.label);
       if(x){ usados.add(x); if(grp) grp.n++; emite(linhaTema(x)); }
       else if(ass && ass.length){ ass.forEach(a => usados.add(a)); if(grp) grp.n++; emite(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)}</div></div>`, ...ass.map(linhaTema)); }
+      else if((cobre.get(L.label) || []).length){ if(grp) grp.n++; emite(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)} <span class="conc-tag-ok">✓ coberto por «${esc(concCurto(cobre.get(L.label)[0]))}»</span></div></div>`); }
       else if(L.rep) return;      // item repetido em outra matéria do edital: já aparece lá, não duplica aqui
       else if(L.pai) emite(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)}</div></div>`);
       else { if(grp){ grp.n++; grp.falta++; } emite(`<div class="bar-row composicao-linha conc-assunto-falta" title="Assunto do edital sem questões nesta lista"><div class="name">⚠️ ${esc(L.label)} <span class="conc-tag-falta">FALTA</span></div><div class="bar-track"><div class="bar-fill" style="width:0%;"></div></div><div class="pct">0</div></div>`); }
