@@ -1,6 +1,9 @@
 import json,urllib.request,urllib.parse,sys,os,time
 sys.path.insert(0,'tools/teoria_base')
-import catalogo as C
+import importlib
+TB=os.environ.get('TB_CAT','catalogo')      # catálogo a conferir (catalogo = AFRFB; catalogo_fono = SES-DF Fonoaudiologia)
+C=importlib.import_module(TB)
+VERIF='tools/teoria_base/verif.json' if TB=='catalogo' else f'tools/teoria_base/verif_{TB}.json'
 H={'Accept':'application/json','User-Agent':'TCDF-Plataforma-sync/1.0 (estudo pessoal; leitura de dados abertos)'}
 A='https://legis.senado.leg.br/dadosabertos/legislacao/'
 def get(u):
@@ -11,7 +14,7 @@ def get(u):
 def lst(x):
     if x in (None,'',{}): return []
     return x if isinstance(x,list) else [x]
-cache=json.load(open('tools/teoria_base/verif.json',encoding='utf-8')) if os.path.exists('tools/teoria_base/verif.json') else {}
+cache=json.load(open(VERIF,encoding='utf-8')) if os.path.exists(VERIF) else {}
 def achar(t,n,a):
     k=f'{t}|{n}|{a}'
     if k in cache: return cache[k]
@@ -38,5 +41,5 @@ for m,v in C.CAT.items():
         flag='' if 'erro' not in r else '  ❌ '+r['erro']
         if 'erro' not in r: flag=(' [REVOGADA]' if r['sit']=='R' else '')+(f' [{r["n"]} docs]' if r['n']>1 else '')
         print(f"M{m:>2} | {e['r'][:48]:48} | {r.get('nome','')[:34]:34} | {r.get('ementa','')[:90]}{flag}")
-json.dump(cache,open('tools/teoria_base/verif.json','w',encoding='utf-8'),ensure_ascii=False)
+json.dump(cache,open(VERIF,'w',encoding='utf-8'),ensure_ascii=False)
 print(tot,'normas')
