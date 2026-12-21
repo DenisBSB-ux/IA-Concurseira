@@ -68,4 +68,9 @@ const q = (uid, materia, tema, enun, extra) => Object.assign({ uid, materia, tem
   const fotoA = JSON.stringify(FOTO.tirar(Q)), fotoB = JSON.stringify(FOTO.tirar(Q)), fotoC = JSON.stringify(FOTO.tirar(Q.filter(x => x.materia !== LODF)));
   t('foto repetida igual', fotoA === fotoB, true); t('foto muda quando uma lista some', fotoA === fotoC, false);
 }
+/* 7) js/apostilas-secoes.js (usado pelo selo "Atualizar de acordo com o edital") não pode ficar velho em relação aos .md das apostilas */
+{
+  const SEC = require('../tools/gerar_secoes_apostilas.js');
+  t('js/apostilas-secoes.js em dia (rode: node tools/gerar_secoes_apostilas.js)', fs.readFileSync(path.join(__dirname, '..', 'js', 'apostilas-secoes.js'), 'utf8') === SEC.gerar(), true);
+}
 console.log('ferramentas:', ok, 'ok,', falhas, 'falhas'); process.exit(falhas ? 1 : 0);
