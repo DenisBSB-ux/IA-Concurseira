@@ -1751,6 +1751,20 @@ function rotuloAssuntoNoEdital(m, tema){
   }catch(_){ return tema; }
 }
 /* Linhas folha (item/subitem) do edital sem nenhum assunto/questão na lista da matéria: são as que aparecem como FALTA */
+/* RFB: itens da matéria que uma lista complementar da mesma matéria cobre (ex.: LGPD e LAI em Direito Administrativo, pela Adm LGPD+LAI) -> Map label -> nome da lista complementar */
+function concCobertosPorComplementar(m){
+  const mapa = new Map();
+  try{
+    const ma = (typeof CONC_MAT_ANEXO !== 'undefined') ? CONC_MAT_ANEXO[concNorm(m)] : null;
+    ((typeof CONC_COMPL !== 'undefined' && ma && CONC_COMPL[ma]) || []).forEach(l2 => {
+      const ed2 = concursoEditalLinhas(l2); if(!ed2) return;
+      const c2 = {}; questoesDaMateria(l2).forEach(q => { const t = q.tema || 'Geral'; c2[t] = (c2[t] || 0) + 1; });
+      const g = ligarTemasAoEdital(Object.keys(c2), ed2);
+      g.doItem.forEach((v, k) => { if(v.length && !mapa.has(k)) mapa.set(k, l2); }); g.cobre.forEach((v, k) => { if(v.length && !mapa.has(k)) mapa.set(k, l2); });
+    });
+  }catch(_){}
+  return mapa;
+}
 function concursoFaltantesDaMateria(m, soMat){
   try{
     let linhasEd = (typeof concursoEditalLinhas==='function') ? concursoEditalLinhas(m) : null; if(!linhasEd) return null;
@@ -1759,14 +1773,7 @@ function concursoFaltantesDaMateria(m, soMat){
     const { nrm, porLabel, doItem, cobre } = ligarTemasAoEdital(temas, linhasEd);
     if(soMat) linhasEd = concLinhasDaMateriaEd(linhasEd, soMat);      // aba da matéria do edital: só os itens dela (o vínculo assunto×item já foi calculado com a lista inteira)
     let res = linhasEd.filter(L => !L.cab && !porLabel.get(nrm(L.label)) && !(doItem.get(L.label) || []).length && !(cobre.get(L.label) || []).length && !L.rep && !L.pai).map(L => L.label);
-    /* RFB: item que a lista complementar da mesma matéria cobre (ex.: LGPD e LAI em Direito Administrativo, pela Adm LGPD+LAI) não é FALTA aqui */
-    const ma = (typeof CONC_MAT_ANEXO !== 'undefined') ? CONC_MAT_ANEXO[concNorm(m)] : null;
-    ((typeof CONC_COMPL !== 'undefined' && ma && CONC_COMPL[ma]) || []).forEach(l2 => {
-      const ed2 = concursoEditalLinhas(l2); if(!ed2) return;
-      const c2 = {}; questoesDaMateria(l2).forEach(q => { const t = q.tema || 'Geral'; c2[t] = (c2[t] || 0) + 1; });
-      const g = ligarTemasAoEdital(Object.keys(c2), ed2); const ok = new Set(); g.doItem.forEach((v, k) => { if(v.length) ok.add(k); }); g.cobre.forEach((v, k) => { if(v.length) ok.add(k); });
-      res = res.filter(lbl => !ok.has(lbl));
-    });
+    const cobComp = concCobertosPorComplementar(m); if(cobComp.size) res = res.filter(lbl => !cobComp.has(lbl));
     return res;
   }catch(_){ return null; }
 }
@@ -1803,20 +1810,31 @@ function distribuicaoAssuntosMateriaHtml(m, soMat){
       out.push(`<details class="composicao-det ed-materia-det" data-comp-tema="${esc(kg)}" ${COMPOSICAO_ABERTOS.has(kg) ? 'open' : ''}><summary class="ed-materia"><span class="ed-materia-nome">${concNumMat(grp.cab)}${esc(grp.cab)}</span> <span class="ed-materia-cont">${grp.n} ${grp.n === 1 ? 'item' : 'itens'}${grp.falta ? ' · <b>' + grp.falta + ' FALTA</b>' : ''}</span></summary><div class="ed-materia-corpo">${grp.html.join('')}</div></details>`);
       grp = null;
     };
-    const emite = (...h) => { (grp ? grp.html : out).push(...h); };
-    let leisAberto = false;
+    /* tópico Legislação (RFB, flag agrupaLeis): menu recolhível com os itens que são lei, dentro da matéria */
+    const cobComp = concCobertosPorComplementar(m);
+    let leis = null;
+    const fechaLeis = () => {
+      if(!leis) return;
+      const kl = 'edl:' + m + '||' + (grp ? grp.cab : '');
+      const falta = leis.html.filter(h => /conc-assunto-falta/.test(h)).length;
+      (grp ? grp.html : out).push(`<details class="composicao-det ed-materia-det ed-leis" data-comp-tema="${esc(kl)}" ${COMPOSICAO_ABERTOS.has(kl) ? 'open' : ''}><summary class="ed-materia"><span class="ed-materia-nome">⚖️ Legislação</span> <span class="ed-materia-cont">${leis.n} ${leis.n === 1 ? 'item' : 'itens'}${falta ? ' · <b>' + falta + ' FALTA</b>' : ''}</span></summary><div class="ed-materia-corpo">${leis.html.join('')}</div></details>`);
+      leis = null;
+    };
+    const emite = (...h) => { (leis ? leis.html : (grp ? grp.html : out)).push(...h); };
     linhasEd.forEach(L => {
-      if(L.cab){ fechaGrupo(); grp = { cab: L.cab, html: [], n: 0, falta: 0 }; leisAberto = false; return; }
-      if(L.leiGrupo && !leisAberto){ leisAberto = true; emite('<div class="ed-materia ed-leis">⚖️ Legislação</div>'); }
+      if(L.cab){ fechaLeis(); fechaGrupo(); grp = { cab: L.cab, html: [], n: 0, falta: 0 }; return; }
+      if(L.leiGrupo && !leis) leis = { html: [], n: 0 };
+      if(leis && !L.rep && !/\./.test(String(L.n))) leis.n++;      // conta só os itens de 1º nível (os subitens vêm junto)
       const x = porLabel.get(nrm(L.label)), ass = doItem.get(L.label);
       if(x){ usados.add(x); if(grp) grp.n++; emite(linhaTema(x)); }
       else if(ass && ass.length){ ass.forEach(a => usados.add(a)); if(grp) grp.n++; emite(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)}</div></div>`, ...ass.map(linhaTema)); }
       else if((cobre.get(L.label) || []).length){ if(grp) grp.n++; emite(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)} <span class="conc-tag-ok">✓ coberto por «${esc(concCurto(rotuloAssuntoNoEdital(m, cobre.get(L.label)[0])))}»</span></div></div>`); }
+      else if(cobComp.has(L.label)){ if(grp) grp.n++; emite(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)} <span class="conc-tag-ok">✓ coberto pela lista «${esc(cobComp.get(L.label))}»</span></div></div>`); }
       else if(L.rep) return;      // item repetido em outra matéria do edital: já aparece lá, não duplica aqui
       else if(L.pai) emite(`<div class="bar-row composicao-linha ed-pai" title="${esc(L.label)}"><div class="name">${esc(L.label)}</div></div>`);
       else { if(grp){ grp.n++; grp.falta++; } emite(`<div class="bar-row composicao-linha conc-assunto-falta" title="Assunto do edital sem questões nesta lista"><div class="name">⚠️ ${esc(L.label)} <span class="conc-tag-falta">FALTA</span>${typeof chipOutrasListas === 'function' ? chipOutrasListas(L.label, m) : ''}</div><div class="bar-track"><div class="bar-fill" style="width:0%;"></div></div><div class="pct">0</div></div>`); }
     });
-    fechaGrupo();
+    fechaLeis(); fechaGrupo();
     let extras = temas.filter(x => !usados.has(x));
     if(soMat){      // aba de uma matéria: assunto ligado a item de outra matéria da mesma lista não é "outro assunto"; os realmente soltos aparecem só na 1ª aba
       const dosOutros = new Set(); linhasEdTodas.forEach(L => { if(L.cab) return; const x = porLabel.get(nrm(L.label)); if(x) dosOutros.add(x); (doItem.get(L.label) || []).forEach(a => dosOutros.add(a)); (cobre.get(L.label) || []).forEach(a => dosOutros.add(a)); });
