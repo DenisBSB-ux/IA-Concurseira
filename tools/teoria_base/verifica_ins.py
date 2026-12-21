@@ -6,7 +6,7 @@ import sijut, catalogo_ins as CI
 saida={}
 for n,a,sig,mats in CI.INS:
     k=f'{sig}|{n}|{a}'
-    try: d=sijut.pesquisar(str(n),str(a),'42',pag=20)
+    try: d=sijut.pesquisar(str(n),str(a),'67' if sig=='CGSN' else '42','51' if sig=='CGSN' else '',pag=20)  # CGSN = Resolução do Comitê Gestor do Simples Nacional
     except Exception as e: saida[k]={'erro':str(e)[:80]}; print('ERRO',k,e); continue
     atos=[x for x in d['atos'] if x['numeroAto']==str(n) and x['anoAto']==str(a) and sig in [o['siglaOrgao'] for o in x['orgaos']]]
     princ=[x for x in atos if not re.match(r'(Retifica|Republica)',html.unescape(x['ementa'] or ''))]
