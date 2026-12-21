@@ -53,7 +53,7 @@ function valorFs(x){
   if(k === 'integerValue') return Number(v);
   return v;
 }
-function lerNuvem(){
+function lerNuvem(completo){
   const docs = []; let tok = '';
   do {
     const url = `https://firestore.googleapis.com/v1/projects/${PROJETO}/databases/(default)/documents/publico?pageSize=300${tok ? '&pageToken=' + encodeURIComponent(tok) : ''}`;
@@ -71,7 +71,7 @@ function lerNuvem(){
       for(const it of (c.fields.questoes && c.fields.questoes.arrayValue.values) || []){
         const q = valorFs(it); if(q.duplicataOculta) continue; qtd++;
         const r = String(q.r || '');
-        Q.push({ id: q.uid, lista, tema: q.tema || '', temaPadrao: semNumero(q.tema) || q.tema || '', numOrigem: numeroDe(q.tema), normas: normasDoBloco(r), tipo: q.t === 'MC' ? 'MC' : 'CE', gab: q.g || '', banca: String(q.bc || '').split('/')[0].trim(), ano: String(q.ar || ''), resolvida: r.trim().length > 0, chave: nrm(q.q).slice(-160), foraEdital: !!q.foraEdital });
+        Q.push({ id: q.uid, lista, tema: q.tema || '', temaPadrao: semNumero(q.tema) || q.tema || '', numOrigem: numeroDe(q.tema), normas: normasDoBloco(r), tipo: q.t === 'MC' ? 'MC' : 'CE', gab: q.g || '', banca: String(q.bc || '').split('/')[0].trim(), ano: String(q.ar || ''), resolvida: r.trim().length > 0, chave: nrm(q.q).slice(-160), foraEdital: !!q.foraEdital, ...(completo ? { raw: q } : {}) });
       }
     }
     listas.push({ slug, lista, qtd, atualizado: d.updateTime.slice(0, 10) });
@@ -134,8 +134,10 @@ function consultaAssunto(arq, texto){
   achados.sort((a, b) => b.total - a.total).slice(0, 40).forEach(a => console.log(String(a.total).padStart(5), a.rotulo.slice(0, 70), '|', Object.entries(a.listas).map(([l, c]) => l + ' ' + c).join('; ')));
   if(!achados.length) console.log('Nenhum assunto com "' + texto + '".');
 }
+module.exports = { lerNuvem, lerLista, pastaDeMd, canonNorma, normasDoBloco, nrm, semNumero };
 const [cmd, a, b, c] = process.argv.slice(2);
-if(cmd === 'gerar' && a) gerar(a, b || 'prateleira.json');
+if(require.main !== module){ /* usado como módulo (novo_edital.js): não executa a linha de comando */ }
+else if(cmd === 'gerar' && a) gerar(a, b || 'prateleira.json');
 else if(cmd === 'norma' && a && b) consultaNorma(a, b, c);
 else if(cmd === 'assunto' && a && b) consultaAssunto(a, b);
 else console.log('Uso:\n  node tools/prateleira.js gerar <zip-ou-pasta> [prateleira.json]\n  node tools/prateleira.js norma <prateleira.json> "Lei 8.429" [artigo]\n  node tools/prateleira.js assunto <prateleira.json> "improbidade"');
