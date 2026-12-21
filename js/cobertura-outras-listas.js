@@ -23,16 +23,20 @@ function faixasArtigosNoTexto(txt){
   while((m = re.exec(String(txt || '')))){ const de = +m[1], ate = m[2] ? +m[2] : de; if(ate >= de) out.push([de, ate]); }
   return out;
 }
+/* radicais (5 letras) de palavras que sozinhas não identificam um assunto */
+const OUTRAS_GENERICAS = new Set(['conce', 'estru', 'class', 'natur', 'regim', 'jurid', 'dispo', 'compe', 'princ', 'espec', 'requi', 'efeit', 'prazo', 'forma', 'tipos', 'gerai', 'funda', 'organ', 'finali', 'objet', 'carac', 'hipot', 'modal', 'aplic', 'proce']);
 /* texto do item sem número, sem parênteses (a norma entre parênteses não é palavra do assunto) */
 function outrasTextoItem(label){ return String(label || '').replace(/^\d+(?:\.\d+)*\s+/, '').replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim(); }
-/* assunto de outra lista equivalente ao item: texto igual, ou 2+ palavras próprias em comum cobrindo ≥60% dos dois textos */
+/* assunto de outra lista equivalente ao item: texto igual (2+ palavras próprias) ou 3+ palavras próprias em comum cobrindo ≥60% dos dois textos */
 function outrasAssuntoEquivale(textoItem, itemSt, tema){
   const tt = outrasTextoItem(tema); if(!tt || !textoItem) return false;
   const nrm = x => String(x).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  if(itemSt.size < 2) return false;      // item de uma palavra só ("Conceito", "Estrutura", "Classificação") é genérico: nunca casa por assunto
+  if([...itemSt].every(w => OUTRAS_GENERICAS.has(w))) return false;      // item só de palavras genéricas ("Regime jurídico", "Disposições gerais", "Competência e prazos")
   if(nrm(tt) === nrm(textoItem)) return true;
-  const ts = concStems(tt); if(!ts.size || !itemSt.size) return false;
+  const ts = concStems(tt); if(!ts.size) return false;
   let n = 0; ts.forEach(w => { if(itemSt.has(w)) n++; });
-  return n >= 2 && n / ts.size >= 0.6 && n / itemSt.size >= 0.6;
+  return n >= 3 && n / ts.size >= 0.6 && n / itemSt.size >= 0.6;
 }
 let _outrasIdx = { k: '', porNorma: null, temas: null };
 /* índices das questões de todas as listas: norma → matéria → [artigos de cada questão]; matéria → tema → nº de questões */

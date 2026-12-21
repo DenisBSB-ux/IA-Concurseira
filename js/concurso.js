@@ -73,6 +73,7 @@ function concursoCarregar(){
     const cgo = (c.cargos || []).find(x => x.nome === cargo) || {};
     CONCURSO = Object.assign({}, CONCURSO_PADRAO, c, { padrao: false, cargo, materias: concursoMateriasDoCargo(c, cargo), qtd: Object.assign({}, c.qtdComuns || {}, cgo.qtd || {}), itensCargo: cgo.itens || [], topicos: Object.assign({}, c.topicosComuns || {}, cgo.topicos || {}) });
   }
+  if(CONCURSO && CONCURSO.numeraMaterias){ CONCURSO.numMaterias = {}; (CONCURSO.materias || []).forEach((m, i) => { CONCURSO.numMaterias[m] = i + 1; }); }      // numeração = ordem das matérias do cargo no edital (RFB)
   try{ const pf = perfilProgressoId(); if(typeof window.__perfilProg === 'string' && window.__perfilProg !== pf && typeof STATE !== 'undefined' && STATE){
     STATE.quiz = null; STATE.flashDeck = null; STATE.materia = null; STATE.tema = 'todos'; try{ if(typeof render === 'function') setTimeout(render, 0); }catch(_){} }
     window.__perfilProg = pf; }catch(_){}
@@ -814,11 +815,16 @@ function concursoLinhasPorAnexo(linhas, faltam){
   const num = (typeof CONCURSO !== 'undefined' && CONCURSO.numMaterias) || null; if(!num) return null;
   const cmp = concursoComparar(CONCURSO), ordem = Object.keys(num).sort((x, y) => num[x] - num[y]);
   const porLista = {}; linhas.forEach(l => { porLista[concNorm(l.nome)] = l; });
-  const dona = {}, out = [];
+  const dona = {}, out = [], serve = {};      // serve: lista -> matérias do anexo que ela cobre
+  ordem.forEach(m => { const cl = cmp.linhas.find(x => x.materia === m); (cl ? cl.diretas.concat(cl.relacionadas) : []).forEach(e => { const k = concNorm(e.mat); if(porLista[k]){ (serve[k] = serve[k] || []); if(!serve[k].includes(m)) serve[k].push(m); } }); });
+  /* abasPorMateria (RFB): lista que cobre 2+ matérias do cargo aparece em CADA matéria, com os itens só dela (matEd), em vez de "usa a lista X" */
+  const compart = k => !!(CONCURSO && CONCURSO.abasPorMateria) && (serve[k] || []).length > 1;
   ordem.forEach(m => {
     const cl = cmp.linhas.find(x => x.materia === m), rot = num[m] + '. ' + m;
     const ls = cl ? cl.diretas.concat(cl.relacionadas) : [], donas = [], remetidas = [];
-    ls.forEach(e => { const k = concNorm(e.mat), row = porLista[k]; if(!row) return; if(dona[k] === undefined || dona[k] === m){ if(dona[k] === undefined){ dona[k] = m; donas.push(row); CONC_MAT_ANEXO[k] = m; } } else remetidas.push(row); });
+    ls.forEach(e => { const k = concNorm(e.mat), row = porLista[k]; if(!row) return;
+      if(compart(k)){ donas.push(Object.assign({}, row, { matEd: m, ativa: !!row.ativa && dona[k] === undefined })); if(dona[k] === undefined) dona[k] = m; return; }
+      if(dona[k] === undefined || dona[k] === m){ if(dona[k] === undefined){ dona[k] = m; donas.push(row); CONC_MAT_ANEXO[k] = m; } } else remetidas.push(row); });
     if(donas.length){ donas.forEach(row => out.push(Object.assign({}, row, { rotulo: donas.length > 1 ? rot + ' — ' + row.nome : rot }))); return; }
     const f = faltam.find(x => x.nome === m) || { nome: m, faltante: true, peso: 0, acertos: 0, erros: 0, pct: 0, respondidas: 0, total: 0, ativa: false };
     out.push(Object.assign({}, f, { rotulo: rot, refLista: remetidas.length ? remetidas[0].nome : '' }));
@@ -948,7 +954,7 @@ function concExpandirAbas(linhas){
   if(typeof CONCURSO === 'undefined' || !CONCURSO.abasPorMateria) return linhas;
   const out = [];
   linhas.forEach(l => {
-    if(l.faltante || l.foraDoCargo){ out.push(l); return; }
+    if(l.faltante || l.foraDoCargo || l.matEd){ out.push(l); return; }      // matEd: linha já separada por matéria (concursoLinhasPorAnexo)
     let ed = null; try{ ed = concursoEditalLinhas(l.nome); }catch(_){}
     const cabs = ed ? ed.filter(x => x.cab).map(x => x.cab) : [];
     if(cabs.length < 2){ out.push(l); return; }
