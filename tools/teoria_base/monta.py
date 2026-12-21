@@ -6,6 +6,10 @@ import json,re,sys,subprocess,docx
 sys.path.insert(0,'tools/teoria_base')
 import catalogo as C
 V=json.load(open('tools/teoria_base/verif.json',encoding='utf-8'))
+import catalogo_ins as CI
+VI=json.load(open('tools/teoria_base/verif_ins.json',encoding='utf-8'))
+def num(n): return f'{n:,}'.replace(',','.')
+def ins_da(k): return [(n,an,sig,m[k]) for n,an,sig,m in CI.INS if k in m]
 # enunciados das súmulas já carregadas no site (copiados do portal do STF, conforme js/sumulas-texto.js)
 SUM=json.loads(subprocess.check_output(['node','-e',"const fs=require('fs'),vm=require('vm');const sb={};vm.createContext(sb);vm.runInContext(fs.readFileSync('js/sumulas-texto.js','utf8').replace(/^const /m,'var '),sb);console.log(JSON.stringify(sb.SUMULAS_TEXTO))"]))
 ORIG, SAIDA = sys.argv[1], sys.argv[2]      # .docx das matérias do cargo (entrada) e .docx com a teoria-base (saída)
@@ -42,6 +46,13 @@ for i,h in enumerate(h1):
     if out:
         put('Demais leis e normas da base da matéria',neg=True)
         for e in out: put(entrada(e),'List Bullet')
+    infra=[(n,an,sig,it) for n,an,sig,it in ins_da(k) if VI[f'{sig}|{n}|{an}'].get('vigente')]
+    if infra:
+        put('Instruções normativas da Receita Federal (vigentes na base de normas da Receita em 21/12/2026)',neg=True)
+        for n,an,sig,it in infra:
+            r=VI[f'{sig}|{n}|{an}']
+            put(f"Instrução Normativa {sig} nº {num(n)}/{an} ({r['data']}) — {ementa(r['ementa'])} · Itens do edital: {it} · {r['url']}",'List Bullet')
+        put('As instruções normativas são alteradas com frequência (por exemplo, a IN RFB 2.055/2021 já foi alterada em 2024 e em 2026): confira a redação atual no sistema de normas da Receita.')
     if v.get('tecnicas'):
         put('Normas técnicas (CFC)',neg=True)
         for t in v['tecnicas']: put(t,'List Bullet')
@@ -66,6 +77,6 @@ for t in ['Leis, decretos e emendas: cada norma foi conferida na base oficial de
  'Normas técnicas do CFC (NBC TG, NBC TA, NBC PA, NBC TI): numeração e títulos conforme a série oficial do CFC e dos CPC; não abri o texto oficial nesta sessão. As NBC TA marcadas como carregadas no site têm o texto já copiado do PDF do CFC.',
  'Jurisprudência: só entraram as súmulas cujo enunciado já está carregado no site. O portal do STF bloqueia o acesso automático, então não listei outras para não arriscar erro de número ou de texto.',
  'Doutrina: obras de referência conhecidas da área, por autor e título, sem edição nem ano. Não verifiquei catálogo nem edição atual.',
- 'Normas infralegais (instruções normativas, portarias, convênios e resoluções) não entraram, porque não há como confirmá-las na base do Senado.']:
+ 'Instruções normativas da Receita Federal (matérias 11, 12, 13, 14 e 15): conferidas uma a uma na base oficial de normas da Receita (número, órgão, ementa, vigência e link); as revogadas foram trocadas pela norma que as substituiu. Portarias, atos declaratórios, convênios e resoluções de outros órgãos não entraram.']:
     d.add_paragraph(t,style='List Bullet')
 d.save(SAIDA); print('salvo',SAIDA)
