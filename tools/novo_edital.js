@@ -95,8 +95,11 @@ function analisar(sb, ativar, concurso, cargoNome, Q, vias){
     listas.forEach(l => { const edl = sb.concursoEditalLinhas(l); if(!edl) return; const cont = {};
       (porMat[l] || []).forEach(q => { const k = q.tema || 'Geral'; cont[k] = (cont[k] || 0) + 1; });
       const lig = sb.ligarTemasAoEdital(Object.keys(cont), edl);
-      fol.forEach(f => { const lab = f.n + ' ' + f.t; proprias[f.n] = (proprias[f.n] || 0) + ((lig.doItem.get(lab) || []).reduce((s, a) => s + (cont[a] || 0), 0)); }); });
-    const itens = fol.map(f => { const lab = f.n + ' ' + f.t, p = proprias[f.n] || 0, cs = candidatas(sb, Q, lab, listas, c.ligacoesNorma).filter(x => vias.includes(x.via));
+      /* assunto com o MESMO texto do item cai direto nele (o site trata esse caso à parte: ligarTemasAoEdital o ignora e porLabel o devolve); os demais vêm de doItem */
+      fol.forEach(f => { const lab = f.n + ' ' + f.t, ex = lig.porLabel.get(nrm(lab)); proprias[f.n] = (proprias[f.n] || 0) + (ex ? (cont[ex] || 0) : 0) + ((lig.doItem.get(lab) || []).reduce((s, a) => s + (cont[a] || 0), 0)); }); });
+    /* candidata que já existe (mesmo enunciado) na lista própria da matéria não conta: é uma cópia já importada */
+    const chaveQ = q => nrm(q.q).slice(-160), jaTem = new Set(); listas.forEach(l => (porMat[l] || []).forEach(q => jaTem.add(chaveQ(q))));
+    const itens = fol.map(f => { const lab = f.n + ' ' + f.t, p = proprias[f.n] || 0, cs = candidatas(sb, Q, lab, listas, c.ligacoesNorma).filter(x => vias.includes(x.via) && !jaTem.has(chaveQ(x.q)));
       return { n: f.n, t: f.t, rotulo: lab, proprias: p, candidatas: cs, depois: p + cs.length, faltam: Math.max(0, 10 - p - cs.length) }; });
     out.materias.push({ materia: matEd, listas, itens });
   }
