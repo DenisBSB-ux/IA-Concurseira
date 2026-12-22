@@ -105,7 +105,7 @@ async function apostilaEditorAbrir(i, leitura){
   if(salvo && !salvo.startsWith(APED.ver)){ antigo = true; try{ if(!localStorage.getItem('tcdf-apostila-ed-antigo:' + APED.chave)) localStorage.setItem('tcdf-apostila-ed-antigo:' + APED.chave, salvo); localStorage.removeItem('tcdf-apostila-ed:' + APED.chave); }catch(_){} salvo = null; }
   else if(salvo) salvo = salvo.slice(APED.ver.length);
   const ajuda = cx.querySelector('.ap-pop-ajuda'); if(ajuda) ajuda.style.display = 'none';
-  const ed = document.createElement('div'); ed.className = 'aped'; ed.innerHTML = apedBarra() + `<div class="aped-leit" hidden><span class="aped-grp"><button type="button" class="aped-bt aped-prim" data-aped="editar" title="Voltar a editar o texto">✏️ Editar texto</button><button type="button" class="aped-bt" data-aped="restaurar" title="Descartar o texto salvo e voltar ao texto original formatado">↺ Texto original</button></span><span id="aped-msg-l" class="aped-msg"></span><span class="aped-grp aped-dir"><button type="button" class="aped-bt" data-aped="word" title="Baixar o texto editado em arquivo do Word (.doc)">⬇ Word</button><button type="button" class="aped-bt" data-aped="pdf" title="Baixar o PDF do texto salvo">📄 PDF</button><button type="button" class="aped-bt" data-aped="imprimir" title="Imprimir">🖨 Imprimir</button><button type="button" class="aped-bt" data-aped="verpdf" title="Ver o PDF original">📕 PDF original</button></span></div><div class="aped-corpo" id="aped-corpo" contenteditable="true" spellcheck="false">${salvo || APED.original}</div>`;
+  const ed = document.createElement('div'); ed.className = 'aped'; ed.innerHTML = apedBarra() + `<div class="aped-leit" hidden><span class="aped-grp"><button type="button" class="aped-bt aped-prim" data-aped="editar" title="Voltar a editar o texto">✏️ Editar texto</button><button type="button" class="aped-bt" data-aped="restaurar" title="Descartar o texto salvo e voltar ao texto original formatado">↺ Texto original</button></span><span id="aped-msg-l" class="aped-msg"></span><span class="aped-grp aped-dir"><button type="button" class="aped-bt" data-aped="word" title="Baixar o texto editado em arquivo do Word (.doc)">⬇ Word</button><button type="button" class="aped-bt" data-aped="pdf" title="Baixar o PDF do texto salvo">📄 PDF</button><button type="button" class="aped-bt" data-aped="imprimir" title="Imprimir">🖨 Imprimir</button><button type="button" class="aped-bt" data-aped="verpdf" title="Ver o PDF original">📕 PDF original</button></span></div><div class="aped-corpo" id="aped-corpo" contenteditable="true" spellcheck="false">${salvo || APED.original}</div><div class="aped-pag" id="aped-pag" hidden></div>`;
   fr.replaceWith(ed); cx.classList.add('aped-on');
   APED.base = salvo || APED.original; APED.sujo = false;
   if(leitura) apedLeitura(true);      // texto já salvo: abre só para ler; "✏️ Editar texto" libera a edição
@@ -118,10 +118,46 @@ function apedRestaurarSel(){ const c = document.getElementById('aped-corpo'); if
 /* modo leitura (depois de salvar): o texto salvo continua aberto, sem a barra de edição; "Editar texto" volta a editar */
 function apedLeitura(sim){
   const ed = document.querySelector('.aped'), c = apedCorpo(); if(!ed || !c) return;
+  const pag = document.getElementById('aped-pag'); if(pag){ c.hidden = !!sim; pag.hidden = !sim; if(sim) apedPaginar(); }      // leitura = folhas A4 como no PDF; edição = texto corrido editável
   const barra = ed.querySelector('.aped-barra'), acoes = ed.querySelector('.aped-acoes'), leit = ed.querySelector('.aped-leit');
   if(barra) barra.hidden = !!sim; if(acoes) acoes.hidden = !!sim; if(leit) leit.hidden = !sim;      // salvar fecha o menu de edição inteiro (barra + Salvar/Descartar/Restaurar)
   c.setAttribute('contenteditable', sim ? 'false' : 'true'); if(!sim) c.focus();
 }
+/* Leitura em folhas A4 (usuário, 22/12/2026): depois de Salvar, o texto editado aparece como o PDF original: folhas A4 com a mesma formatação (faixa de nível, tabelas, caixas, marcas),
+   cada assunto em página nova, rodapé "matéria · página N de M". Paginação gulosa por blocos, medida na tela; o texto editável (#aped-corpo) não é tocado (a folha é uma cópia). */
+const APED_A4 = { w: 794, h: 1123, pt: 64, pb: 76 };
+function apedPaginar(){
+  const c = apedCorpo(), pag = document.getElementById('aped-pag'); if(!c || !pag) return;
+  const src = document.createElement('div'); src.innerHTML = c.innerHTML;
+  const lista = []; const filhos = [...src.children];
+  for(let i = 0; i < filhos.length; i++){      // faixa de nível = título do assunto + linha do nível; título "cola" no bloco seguinte
+    const el = filhos[i], prox = filhos[i + 1];
+    if(el.tagName === 'H3' && prox && prox.matches('p.aped-niv')){ const f = document.createElement('div'); f.className = 'aped-faixa ' + [...prox.classList].find(x => /^aped-n\d$/.test(x)); f.id = el.id; el.removeAttribute('id'); f.append(el, prox); lista.push(f); i++; }
+    else lista.push(el);
+  }
+  const grupos = []; for(let i = 0; i < lista.length; i++){
+    const el = lista[i], cola = /^(H2|H4)$/.test(el.tagName) || (el.tagName === 'P' && el.classList.contains('aped-sub')) || el.classList.contains('aped-faixa');
+    if(cola && lista[i + 1] && !/^H[123]$/.test(lista[i + 1].tagName)){ const g = document.createElement('div'); g.append(el, lista[i + 1]); grupos.push(g); i++; } else grupos.push(el);
+  }
+  pag.replaceChildren(); const raiz = document.createElement('div'); raiz.className = 'aped-pag-in'; pag.appendChild(raiz);
+  const util = APED_A4.h - APED_A4.pt - APED_A4.pb; let corpo = null, antes = null;
+  const nova = () => { const f = document.createElement('div'); f.className = 'aped-folha'; corpo = document.createElement('div'); corpo.className = 'aped-fbody aped-corpo'; f.appendChild(corpo); raiz.appendChild(f); return f; };
+  nova();
+  for(const el of grupos){
+    const h = el.tagName;
+    if(h === 'H1'){ antes = el; continue; }      // título do documento: o PDF não tem
+    const abre = h === 'H2' || (h === 'H3' || el.classList.contains('aped-faixa')) && !(antes && antes.tagName === 'H2');
+    if(abre && corpo.children.length) nova();
+    corpo.appendChild(el);
+    if(corpo.children.length > 1 && corpo.scrollHeight > util){ corpo.removeChild(el); nova(); corpo.appendChild(el); }
+    if(corpo.scrollHeight > util){ corpo.style.height = 'auto'; corpo.style.overflow = 'visible'; }      // bloco maior que a página: a folha cresce
+    antes = el;
+  }
+  const folhas = [...raiz.children], nome = ((APOSTILAS[APED.i] || {}).m) || ''; folhas.forEach((f, k) => { const r = document.createElement('div'); r.className = 'aped-rod'; r.textContent = `${nome} · página ${k + 1} de ${folhas.length}`; f.appendChild(r); });
+  apedAjustaZoom();
+}
+function apedAjustaZoom(){ const pag = document.getElementById('aped-pag'); if(!pag || pag.hidden) return; const raiz = pag.firstElementChild; if(raiz) raiz.style.zoom = Math.min(1, Math.max(0.4, (pag.clientWidth - 28) / APED_A4.w)); }
+window.addEventListener('resize', () => { clearTimeout(apedAjustaZoom._t); apedAjustaZoom._t = setTimeout(apedAjustaZoom, 120); });
 function apedCorpo(){ return document.getElementById('aped-corpo'); }
 /* página própria com o texto editado, formatada como na janela (mesmo CSS do site); usada em "↗ Abrir" e "Imprimir" */
 function apedJanela(imprimir){
@@ -158,7 +194,7 @@ async function apedAcao(el){
   if(a === 'restaurar'){
     if(!confirm('Voltar ao texto original da apostila? Sua versão editada salva será apagada.')) return;
     try{ localStorage.removeItem('tcdf-apostila-ed:' + APED.chave); }catch(_){} c.innerHTML = APED.original; APED.base = APED.original; APED.sujo = false;
-    await apedNuvem('gravar', null); apedMsg('Texto original restaurado.'); return;
+    await apedNuvem('gravar', null); apedMsg('Texto original restaurado.'); { const pg = document.getElementById('aped-pag'); if(pg && !pg.hidden) apedPaginar(); } return;
   }
   if(a === 'word') return apedBaixarWord();
   if(a === 'pdf') return apedBaixarPdf();
@@ -172,7 +208,7 @@ document.addEventListener('click', e => {
   const ed = t.closest('[data-ap-editar]'); if(ed){ e.preventDefault(); e.stopPropagation(); apostilaEditorAbrir(+ed.dataset.apEditar); return; }
   const lk = t.closest('a[data-aped-a]'); if(lk){      // links do sumário e do "Treinar" dentro do texto editável
     e.preventDefault(); e.stopPropagation(); const h = lk.getAttribute('href') || '';
-    if(h.charAt(0) === '#'){ const c = apedCorpo(); let alvo = null; try{ alvo = c && c.querySelector('[id="' + h.slice(1).replace(/"/g, '') + '"]'); }catch(_){} if(alvo) alvo.scrollIntoView({ block: 'start' }); else apedMsg('Destino não encontrado.'); return; }
+    if(h.charAt(0) === '#'){ const pg = document.getElementById('aped-pag'), c = (pg && !pg.hidden) ? pg : apedCorpo(); let alvo = null; try{ alvo = c && c.querySelector('[id="' + h.slice(1).replace(/"/g, '') + '"]'); }catch(_){} if(alvo) alvo.scrollIntoView({ block: 'start' }); else apedMsg('Destino não encontrado.'); return; }
     if(/^\.\.\/\.\.\/index\.html\?/.test(h)){ if(APED.sujo && !confirm('Há alterações não salvas. Sair mesmo assim?')) return; location.href = 'index.html' + h.slice(h.indexOf('?')); return; }
     window.open(h, '_blank', 'noopener'); return;
   }
