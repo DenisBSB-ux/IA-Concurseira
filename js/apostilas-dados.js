@@ -191,7 +191,8 @@ const APOSTILAS = [
   "kb": 264,
   "url": "apostilas/economia-financas-publicas-rfb/Economia_Financas_Publicas_RFB_apostila.pdf",
   "local": true,
-  "c": "rfb-2026-carreira-tributaria-aduaneira"
+  "c": "rfb-2026-carreira-tributaria-aduaneira",
+  "rev": "202612221503"
  },
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
