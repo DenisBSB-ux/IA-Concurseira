@@ -290,6 +290,7 @@ function render(){
   }
   ensureMateriaSelecionada();
   document.body.classList.toggle('focus-mode', !!STATE.focusMode);
+  if(typeof marcarTelaCheiaQuestao==='function') marcarTelaCheiaQuestao();      // a tela cheia só esconde o resto enquanto há questão aberta
   root.innerHTML = `
     ${STATE.focusMode ? '' : renderLetterhead()}
     ${STATE.focusMode ? '' : renderAvisoSyncAusente()}

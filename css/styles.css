@@ -3366,3 +3366,10 @@ body.apostila-solo > *:not(#ap-pop):not(script):not(style){ display:none !import
 body.apostila-solo .ap-pop{ background:#12171b; padding:0; }
 body.apostila-solo .ap-pop-cx{ width:100vw !important; height:100vh !important; max-height:100vh; border-radius:0; resize:none; }
 body.apostila-solo [data-ap-max], body.apostila-solo [data-ap-janela]{ display:none; }
+
+/* tela cheia na questão (usuário, 22/12/2026): só a janela da questão; sem cabeçalho, menu lateral, trilha e filtros */
+body.qm-tela-cheia .letterhead, body.qm-tela-cheia .sidebar, body.qm-tela-cheia .qm-breadcrumb, body.qm-tela-cheia .qm-filtros{ display:none !important; }
+body.qm-tela-cheia .app, body.qm-tela-cheia.focus-mode .app{ width:100%; max-width:none; padding-top:0; }
+body.qm-tela-cheia .app-shell{ grid-template-columns:1fr; grid-template-areas:"main"; }
+body.qm-tela-cheia .main-content{ padding:0; }
+
