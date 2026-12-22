@@ -15,7 +15,16 @@ def norm(x): return re.sub(r'[^a-z0-9]+', ' ', ''.join(c for c in unicodedata.no
 # ---- edital (SEEC-DF 2019): folhas por matéria ----
 emb = open(os.path.join(RAIZ, 'js', 'concursos-embutidos.js'), encoding='utf-8').read()
 i0 = emb.index('"id": "seec-2019-afrdf-pre"')
+EDITAL_RFB = None      # concurso RFB (AFRFB): quando preenchido, os itens da matéria vêm do cadastro da RFB (só folhas), não do edital da SEEC
+def edital_rfb(mat):
+    L_ = json.loads(emb[emb.index('['):emb.rindex(']') + 1]); c_ = next(x for x in L_ if x['id'].startswith('rfb-2026'))['cargos'][0]; out = []
+    for it in c_['topicos'][mat]:
+        subs = [re.sub(r'\s*\.\s*$', '', x) for x in it.get('subs', [])]
+        folhas = [x for x in subs if not any(o != x and o.split(' ')[0].startswith(x.split(' ')[0] + '.') for o in subs)]      # item que tem subitens (ex.: 3.1, 3.2) não é folha
+        out.append((int(it['n']), re.sub(r'\s*\.\s*$', '', it['t']), folhas))
+    return out
 def edital(mat):
+    if EDITAL_RFB: return edital_rfb(mat)
     m_ = re.compile(re.escape('"%s": [' % mat) + r'\s*\{').search(emb, i0)      # a lista de itens (não o dicionário 'itensRepetidos', que usa o mesmo nome)
     j = m_.start() if m_ else emb.index('"%s": [' % mat, i0)
     ind = emb[emb.rfind('\n', 0, j) + 1:j]; k = emb.index('\n' + ind + '],', j); out = []      # o fecho da lista tem o mesmo recuo da abertura
@@ -481,7 +490,8 @@ GERAL = {
     'cg': dict(mat='Contabilidade Geral e de Custos', nome='Contabilidade Geral e de Custos', slug='contabilidade-geral-custos', arq='Contabilidade_Geral_Custos_apostila', pdfs=[],
                fonte='Lei 6.404/1976 e Decreto-lei 1.598/1977 (texto carregado), CPC 00 (R2) e CPC 16 (R1) (CPC/CFC), Eliseu Martins (Contabilidade de Custos) e Berbel (Introdução à Contabilidade e Análise de Custos); resumos redigidos por IA só a partir dessas fontes e das resoluções.'),
     'econ': dict(mat='Economia e Finanças Públicas', nome='Economia e Finanças Públicas', slug='economia-financas-publicas', arq='Economia_Financas_Publicas_apostila', pdfs=[],
-                 fonte='Constituição Federal (arts. 37, 40, 52, 165 a 167), Lei 4.320/1964 e Lei Complementar 101/2000 (LRF), texto carregado; microeconomia, macroeconomia, moeda e crédito e comércio exterior por doutrina básica (conceitos consagrados); resumos redigidos por IA só a partir dessas fontes e das resoluções.'),
+                 rfb='Economia e Finanças Públicas', dados='econrfb', concurso='RFB (Auditor-Fiscal)', edital_nome='RFB 2026, Auditor-Fiscal da Receita Federal do Brasil (AFRFB), matéria 6',      # itens e numeração do edital da RFB (a lista do site já está nessa numeração)
+                 fonte='Constituição Federal (arts. 3º e 153), Lei 4.320/1964, Lei Complementar 101/2000 (LRF), Lei Complementar 200/2023 e as leis e decretos-leis dos planos de estabilização (ementas conferidas na base do Senado), texto carregado quando houver; microeconomia, macroeconomia e finanças públicas por doutrina básica (conceitos consagrados); resumos redigidos por IA só a partir dessas fontes e das resoluções.'),
     'lotcdf': dict(mat='Lei Orgânica do TCDF', nome='Lei Orgânica do TCDF', slug='lei-organica-tcdf', arq='Lei_Organica_TCDF_apostila', tcdf='Lei Orgânica do TCDF',
                    pdfs=[('lei-organica-do-tcdf-lei-organica-do-tcdf-lc-1-1994', None)], fonte='Lei Orgânica do TCDF (LC distrital 1/1994), texto consolidado (SINJ-DF).'),
     'ri': dict(mat='Reg. Interno', nome='Regimento Interno do TCDF', slug='regimento-interno-tcdf', arq='Regimento_Interno_TCDF_apostila', tcdf='Reg. Interno',
@@ -498,13 +508,15 @@ GERAL = {
     'emp': dict(mat='Direito Empresarial', nome='Direito Empresarial', slug='direito-empresarial', arq='Direito_Empresarial_apostila', pdfs=[('direito-empresarial-anterior', 22)],
                 fonte='Código Civil (Lei 10.406/2002), Lei 6.404/1976, Lei 11.101/2005 e demais normas do edital, texto consolidado (Planalto).'),
 }
-DADOS_ARQ = lambda cod: os.path.join(RAIZ, 'tools', f'apostila_{cod}_dados.json')
+DADOS_ARQ = lambda cod: os.path.join(RAIZ, 'tools', f'apostila_{GERAL[cod].get("dados", cod) if cod in GERAL else cod}_dados.json')
 DADOS = {c_: (json.load(open(DADOS_ARQ(c_), encoding='utf-8')) if os.path.exists(DADOS_ARQ(c_)) else {}) for c_ in ('civ', 'dt', 'lt', 'cp') + tuple(GERAL)}      # resumo, tabelas e checklist por assunto (redigidos pelo modo <cod>dados)
+_cod_ = QUAL[:-5] if QUAL.endswith('dados') else QUAL
+if _cod_ in GERAL and GERAL[_cod_].get('rfb'): EDITAL_RFB = GERAL[_cod_]['rfb']      # liga os itens da RFB antes de montar/gerar
 NOME_MAT = {**{k_: v_['nome'] for k_, v_ in GERAL.items()}, 'civ': 'Direito Civil', 'dt': 'Direito Tributário', 'lt': 'Legislação Tributária do DF', 'cp': 'Contabilidade Pública'}      # resumo, tabelas e checklist por assunto (redigidos pelo modo civdados)
 def gerar_dados(cod):      # redige, em lote (sonnet, sem ferramentas), resumo + tabelas comparativas + checklist de cada assunto dos itens 9–20, só a partir do texto da lei carregado e das resoluções
     import tempfile, concurrent.futures as cf
     DADOS_CIV = DADOS[cod]; ap = construir(cod)[0]; secs = [x for c in ap['caps'] for x in c['secs'] if (x.get('merge') or x.get('merge_cp')) and dkey(x['titulo']) not in DADOS_CIV]
-    SIS = (f'Você redige material de estudo de {NOME_MAT[cod]} para concurso (TCDF/SEEC-DF), ESTRITAMENTE a partir dos textos de lei e das regras fornecidos. '
+    SIS = (f'Você redige material de estudo de {NOME_MAT[cod]} para concurso ({GERAL[cod].get("concurso", "TCDF/SEEC-DF") if cod in GERAL else "TCDF/SEEC-DF"}), ESTRITAMENTE a partir dos textos de lei e das regras fornecidos. '
            'É PROIBIDO inventar número, prazo, valor, artigo ou jurisprudência que não esteja nos textos fornecidos; cite só artigos fornecidos. Português do Brasil, conciso, sem markdown além de **negrito** em termos-chave. '
            'Para cada assunto devolva: "resumo" (3 a 6 frases com a essência do assunto), "tabelas" (0 a 2 tabelas comparativas úteis, cada uma {"titulo","cab":[colunas],"linhas":[[células]]}, só se houver comparação real nos textos; senão []) e '
            '"checklist" (6 a 8 itens curtos de fixação, cada um uma afirmação verdadeira e objetiva que o aluno deve saber). Responda SÓ com um JSON {"<chave do assunto: o texto exato entre colchetes após ASSUNTO>": {"resumo":..., "tabelas":[...], "checklist":[...]}, ...}.')
@@ -550,9 +562,9 @@ def construir(cod):
         kart, cap, npts = 5, 1100, 8
     elif cod in GERAL:
         g_ = GERAL[cod]; mat, cob = g_['mat'], set(); nome = g_['nome']; slug = g_['slug']; arq = g_['arq']
-        sub = f'Apostila pelos itens do edital de {nome}, com a apostila anterior em anexo'
+        sub = f'Apostila pelos itens do edital de {nome}' + (', com a apostila anterior em anexo' if g_['pdfs'] else '')
         intro = [f'Organizada pelos itens do edital de **{nome}**. **Todos os assuntos seguem o mesmo padrão**: **nível de cobrança** (vermelho = alta, amarelo = média, verde = baixa; **cinza = só questões inéditas**, que não contam), quantidade de questões de prova real, resumo teórico, tabelas comparativas, análise **artigo por artigo** com 2 questões reais e a pegadinha provável, **palavras-chave**, pontos ★ e **checklist de fixação**.',
-                 f'A apostila anterior de {nome} segue **sem alteração no Anexo**, no fim do PDF (páginas originais).']
+                 ] + ([f'A apostila anterior de {nome} segue **sem alteração no Anexo**, no fim do PDF (páginas originais).'] if g_['pdfs'] else [])
         kart, cap, npts = 8, 1700, 12
     elif cod == 'civ':
         mat, cob = 'Direito Civil', set(); nome = 'Direito Civil'; slug = 'direito-civil'; arq = 'Direito_Civil_apostila'
@@ -641,12 +653,13 @@ if not os.environ.get('APOSTILA_SEM_GATE'):
 for cod in (['dt', 'lt'] if QUAL in ('todas', 'uni') else [QUAL]):
     ap, slug, arq = construir(cod)
     if cod in GERAL and GERAL[cod].get('tcdf'): ap['edital'] = 'TCDF 2026'
+    if cod in GERAL and GERAL[cod].get('edital_nome'): ap['edital'] = GERAL[cod]['edital_nome']
     if cod in GERAL: ap['fontes'] = [FONTES_BASE[0], f'Resoluções das questões da lista de {ap["nome"]} (⚖️ dispositivo, 📌 regra, 🪤 armadilha, 💡 macete). Conferência em {HOJE.strftime("%d/%m/%Y")}: textos de lei carregados na plataforma (consolidados); confira sempre o texto vigente no Planalto antes da prova.', GERAL[cod]['fonte']]
     if cod == 'civ': ANTIGOS += ['apostilas/' + a + '.pdf' for a, _ in CIV_PDFS]
     if cod in GERAL: ANTIGOS += ['apostilas/' + a + '.pdf' for a, _ in GERAL[cod]['pdfs']]      # botões das apostilas anteriores: elas agora estão no Anexo
     os.makedirs(os.path.join(RAIZ, 'apostilas', slug), exist_ok=True)
     pdf = os.path.join(RAIZ, 'apostilas', slug, arq + '.pdf'); render(ap, pdf, pdf[:-4] + '.md')
-    kb = publicar(slug, arq, ap['nome'], ap['nome'] + (' — apostila completa (04/09 + itens complementares)' if cod == 'dt' else ' — apostila completa (todos os itens do edital + anexo)' if cod == 'civ' else ' — apostila por itens do edital (SEEC-DF)' if cod == 'cp' else ' — apostila por itens do edital + anexo' if cod in GERAL else ' — apostila por itens do edital'), ap['materia'] if cod in ('cp', 'civ') or cod in GERAL else 'D.Tributário')
+    kb = publicar(slug, arq, ap['nome'], ap['nome'] + (' — apostila completa (04/09 + itens complementares)' if cod == 'dt' else ' — apostila completa (todos os itens do edital + anexo)' if cod == 'civ' else ' — apostila por itens do edital (SEEC-DF)' if cod == 'cp' else (' — apostila por itens do edital (RFB)' if GERAL[cod].get('rfb') else ' — apostila por itens do edital + anexo') if cod in GERAL else ' — apostila por itens do edital'), ap['materia'] if cod in ('cp', 'civ') or cod in GERAL else 'D.Tributário')
     print(cod, '| capítulos', len(ap['caps']), '| seções', sum(len(c['secs']) for c in ap['caps']), '| PDF', kb, 'KB')
 for velho in ['apostilas/d-tributario/Direito_Tributario_itens_complementares', 'apostilas/d-tributario/Direito_e_Legislacao_Tributaria_apostila']:      # arquivos das versões anteriores, substituídos
     for ext in ('.pdf', '.md'):
