@@ -3373,3 +3373,8 @@ body.qm-tela-cheia .app, body.qm-tela-cheia.focus-mode .app{ width:100%; max-wid
 body.qm-tela-cheia .app-shell{ grid-template-columns:1fr; grid-template-areas:"main"; }
 body.qm-tela-cheia .main-content{ padding:0; }
 
+/* avanço travado até marcar Estudar/Revisar/Concluído (usuário, 22/12/2026): botões de avançar esmaecidos mas clicáveis; o clique destaca as três opções */
+.icon-btn.btn-bloq{ opacity:.4; cursor:not-allowed; }
+.estudo-seg.estudo-chama{ animation:estudoChama .5s ease 3; outline:2px solid #e6bb62; outline-offset:4px; border-radius:10px; }
+@keyframes estudoChama{ 0%,100%{ transform:translateX(0); } 25%{ transform:translateX(-5px); } 75%{ transform:translateX(5px); } }
+
