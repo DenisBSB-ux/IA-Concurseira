@@ -178,9 +178,9 @@ const APOSTILAS = [
  },
  {
   "m": "Economia e Finanças Públicas",
-  "t": "Economia e Finanças Públicas — apostila por itens do edital + anexo",
+  "t": "Economia e Finanças Públicas — apostila por itens do edital (RFB)",
   "id": "",
-  "kb": 772,
+  "kb": 284,
   "url": "apostilas/economia-financas-publicas/Economia_Financas_Publicas_apostila.pdf",
   "local": true
  },

@@ -1219,7 +1219,9 @@ function apostilaItensSemSecao(materia){
     const secoes = []; apostilasDe(materia).forEach(a => { (APOSTILAS_SECOES[a.url] || []).forEach(t => secoes.push(String(t).replace(/^\d+(?:\.\d+)*\.?\s+/, ''))); });
     const linhas = concursoEditalLinhas(materia); if(!secoes.length || !linhas) return null;
     const folhas = linhas.filter(L => !L.cab && !L.pai && !L.rep);
-    const sem = folhas.filter(L => { const ti = outrasTextoItem(L.label), st = concStems(ti); return !secoes.some(t => outrasAssuntoEquivale(ti, st, t)); });
+    const nrm = x => String(x).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+    const brutas = new Set(); apostilasDe(materia).forEach(a => { (APOSTILAS_SECOES[a.url] || []).forEach(t => brutas.add(nrm(t))); });      // título com a numeração: "3.1.2 Função distributiva" = o item do edital de mesmo número e texto (cobre item curto, que o casamento por palavras recusa)
+    const sem = folhas.filter(L => { if(brutas.has(nrm(L.label))) return false; const ti = outrasTextoItem(L.label), st = concStems(ti); return !secoes.some(t => outrasAssuntoEquivale(ti, st, t)); });
     return { sem: sem.length, total: folhas.length };
   }catch(_){ return null; }
 }
