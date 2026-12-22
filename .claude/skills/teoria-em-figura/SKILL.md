@@ -26,7 +26,7 @@ description: Gera e mantém as "figuras" das resoluções do IA Concurseira (car
 3. Servir o site (`python3 -m http.server 8399` na raiz) e indexar: `node indexar_lista.js lista.md indice.json`.
 4. Gerar em blocos de ~50 questões (subagentes), por **posição** (`pos:K`), seguindo `ROTEIRO.md`, `ROTEIRO_EXT.md` e, para matérias de conceito, `ROTEIRO_ANALISE.md`. Cada agente valida com `LISTA=lista.md [MATERIA=…] [MAXPOS=N] node validar.js arquivo.js`.
 5. Filtrar a qualidade ANTES de integrar: descartar cartão cuja fonte só sustenta parte do ponto que decide a questão, está datada, é fraca demais ou contradiz a resolução da lista; listar essas divergências para o usuário (sem alterar gabarito).
-6. Converter `pos` em `n`+`h`: `node converter_pos.js indice.json entrada.js saida.js`; gravar em `js/teoria-cartoes-<matéria>.js`; incluir o `<script>` em `index.html` (depois de `teoria-cartoes.js`) e subir `vNNN`.
+6. Converter `pos` em `n`+`h`: `node converter_pos.js indice.json entrada.js saida.js`; gravar em `js/teoria-cartoes-<matéria>.js`; acrescentar o nome do arquivo em `CARTOES_ARQUIVOS` (fim de `js/teoria-cartoes.js`; **não** pôr `<script>` no `index.html`: os cartões carregam em segundo plano por `cartoesCarregarTudo`, e `tests/geral.test.js` confere lista × pasta) e subir `vNNN`.
 7. `bash tests/run.sh` + `node testar_figuras.js lista.md "<Matéria>"` (cartões em questões distintas; as demais com resolução em figura; largura ok em 1280 e 380 px). PR, esperar o teste, squash-merge.
 8. Entregar relatório curto: situação, o que falta (pos, nº, assunto, início do enunciado), conferências pedidas e o que depende do usuário.
 

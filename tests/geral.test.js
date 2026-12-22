@@ -17,6 +17,15 @@ t('versão única no index.html', versoes.length === 1, versoes.join(','));
 const refs = [...html.matchAll(/(?:src|href)="((?:js|css)\/[^"?]+)/g)].map(m => m[1]);
 t('arquivos referenciados existem', refs.every(r => fs.existsSync(path.join(raiz, r))), refs.filter(r => !fs.existsSync(path.join(raiz, r))).join(','));
 
+// 2a. cartões de teoria em figura carregam sob demanda (cartoesCarregarTudo): a lista CARTOES_ARQUIVOS e a pasta js/ têm de ser iguais, senão um arquivo novo fica sem carregar
+{
+  const base = fs.readFileSync(path.join(raiz, 'js', 'teoria-cartoes.js'), 'utf8');
+  const lista = [...(base.match(/const CARTOES_ARQUIVOS = \[([\s\S]*?)\];/) || ['', ''])[1].matchAll(/"([^"]+)"/g)].map(m => m[1]).sort();
+  const pasta = fs.readdirSync(path.join(raiz, 'js')).filter(f => /^teoria-cartoes-.*\.js$/.test(f)).sort();
+  t('cartões: lista CARTOES_ARQUIVOS = arquivos de js/', lista.length > 0 && JSON.stringify(lista) === JSON.stringify(pasta), 'só na lista: ' + lista.filter(x => !pasta.includes(x)) + ' | só na pasta: ' + pasta.filter(x => !lista.includes(x)));
+  t('cartões: index.html só carrega o arquivo-base (o resto vem por cartoesCarregarTudo)', !/teoria-cartoes-[^"]*\.js/.test(html));
+}
+
 // 2b. app instalável: manifesto válido e ícones existentes
 try {
   const man = JSON.parse(fs.readFileSync(path.join(raiz, 'manifest.webmanifest'), 'utf8'));
