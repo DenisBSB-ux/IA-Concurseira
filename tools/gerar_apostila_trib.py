@@ -489,8 +489,8 @@ GERAL = {
                 fonte='NBC TA (CFC; 240, 315, 330, 500, 501, 505, 540, 550, 560, 570 e 580), Lei Complementar 87/1996 (Lei Kandir) e Lei Complementar 116/2003 (ISS), texto carregado na plataforma.'),
     'cg': dict(mat='Contabilidade Geral e de Custos', nome='Contabilidade Geral e de Custos', slug='contabilidade-geral-custos', arq='Contabilidade_Geral_Custos_apostila', pdfs=[],
                fonte='Lei 6.404/1976 e Decreto-lei 1.598/1977 (texto carregado), CPC 00 (R2) e CPC 16 (R1) (CPC/CFC), Eliseu Martins (Contabilidade de Custos) e Berbel (Introdução à Contabilidade e Análise de Custos); resumos redigidos por IA só a partir dessas fontes e das resoluções.'),
-    'econ': dict(mat='Economia e Finanças Públicas', nome='Economia e Finanças Públicas', slug='economia-financas-publicas', arq='Economia_Financas_Publicas_apostila', pdfs=[],
-                 rfb='Economia e Finanças Públicas', dados='econrfb', concurso='RFB (Auditor-Fiscal)', edital_nome='RFB 2026, Auditor-Fiscal da Receita Federal do Brasil (AFRFB), matéria 6',      # itens e numeração do edital da RFB (a lista do site já está nessa numeração)
+    'econ': dict(mat='Economia e Finanças Públicas', nome='Economia e Finanças Públicas', slug='economia-financas-publicas-rfb', arq='Economia_Financas_Publicas_RFB_apostila', pdfs=[],
+                 apostila_concurso='rfb-2026-carreira-tributaria-aduaneira', rfb='Economia e Finanças Públicas', dados='econrfb', concurso='RFB (Auditor-Fiscal)', edital_nome='RFB 2026, Auditor-Fiscal da Receita Federal do Brasil (AFRFB), matéria 6',      # itens e numeração do edital da RFB (a lista do site já está nessa numeração)
                  fonte='Constituição Federal (arts. 3º e 153), Lei 4.320/1964, Lei Complementar 101/2000 (LRF), Lei Complementar 200/2023 e as leis e decretos-leis dos planos de estabilização (ementas conferidas na base do Senado), texto carregado quando houver; microeconomia, macroeconomia e finanças públicas por doutrina básica (conceitos consagrados); resumos redigidos por IA só a partir dessas fontes e das resoluções.'),
     'lotcdf': dict(mat='Lei Orgânica do TCDF', nome='Lei Orgânica do TCDF', slug='lei-organica-tcdf', arq='Lei_Organica_TCDF_apostila', tcdf='Lei Orgânica do TCDF',
                    pdfs=[('lei-organica-do-tcdf-lei-organica-do-tcdf-lc-1-1994', None)], fonte='Lei Orgânica do TCDF (LC distrital 1/1994), texto consolidado (SINJ-DF).'),
@@ -610,13 +610,14 @@ def niveis(todas):         # nível 1/2/3 pela amplitude (mín–máx) da pontua
 def fmt(v): return str(int(v)) if float(v).is_integer() else f'{v:.1f}'.replace('.', ',')
 def faixas_txt(lg):       # texto das 3 faixas de pontuação
     a, b = math.ceil(lg['c2'] * 2) / 2, math.ceil(lg['c1'] * 2) / 2; return (f'{fmt(b)} a {fmt(lg["hi"])} pts', f'{fmt(a)} a {fmt(b - .5)} pts', f'{fmt(lg["lo"])} a {fmt(a - .5)} pts')
-def publicar(slug, arq, nome, titulo_botao, materia='D.Tributário'):
+def publicar(slug, arq, nome, titulo_botao, materia='D.Tributário', conc=None):      # conc = id do concurso: a apostila só aparece nele (campo "c" do registro) e, nele, substitui a genérica da matéria
     pdf = f'apostilas/{slug}/{arq}.pdf'; kb = round(os.path.getsize(os.path.join(RAIZ, pdf)) / 1024)
     ap = os.path.join(RAIZ, 'js', 'apostilas-dados.js'); a = open(ap, encoding='utf-8').read()
     for velho in ANTIGOS: a = re.sub(r' \{\s*"m": "[^"]*",\s*"t": "[^"]*",\s*"id": "[^"]*",\s*"kb": \d+,\s*"url": "%s",\s*"local": true\s*\},?\n' % re.escape(velho), '', a)      # qualquer matéria (ex.: botões antigos de "AFO")
     reg = {"m": materia, "t": titulo_botao, "id": "", "kb": kb, "url": pdf, "local": True}
+    if conc: reg["c"] = conc
     bloco = ' ' + json.dumps(reg, ensure_ascii=False, indent=1).replace('\n', '\n ')
-    if pdf in a: a = re.sub(r' \{\s*"m": "%s",\s*"t": "[^"]*",\s*"id": "",\s*"kb": \d+,\s*"url": "%s",\s*"local": true\s*\},?\n' % (re.escape(materia), re.escape(pdf)), lambda _m: bloco + ',\n', a, count=1)
+    if pdf in a: a = re.sub(r' \{\s*"m": "%s",\s*"t": "[^"]*",\s*"id": "",\s*"kb": \d+,\s*"url": "%s",\s*"local": true(?:,\s*"c": "[^"]*")?\s*\},?\n' % (re.escape(materia), re.escape(pdf)), lambda _m: bloco + ',\n', a, count=1)
     else: a = re.sub(r',?\s*\n\];\n', lambda _m: ',\n' + bloco + '\n];\n', a, count=1)
     open(ap, 'w', encoding='utf-8').write(a)
     # o selo "Atualizar de acordo com o edital" lê js/apostilas-secoes.js (títulos do .md): regenerar sempre que uma apostila muda (o .md é gravado antes de publicar())
@@ -659,7 +660,7 @@ for cod in (['dt', 'lt'] if QUAL in ('todas', 'uni') else [QUAL]):
     if cod in GERAL: ANTIGOS += ['apostilas/' + a + '.pdf' for a, _ in GERAL[cod]['pdfs']]      # botões das apostilas anteriores: elas agora estão no Anexo
     os.makedirs(os.path.join(RAIZ, 'apostilas', slug), exist_ok=True)
     pdf = os.path.join(RAIZ, 'apostilas', slug, arq + '.pdf'); render(ap, pdf, pdf[:-4] + '.md')
-    kb = publicar(slug, arq, ap['nome'], ap['nome'] + (' — apostila completa (04/09 + itens complementares)' if cod == 'dt' else ' — apostila completa (todos os itens do edital + anexo)' if cod == 'civ' else ' — apostila por itens do edital (SEEC-DF)' if cod == 'cp' else (' — apostila por itens do edital (RFB)' if GERAL[cod].get('rfb') else ' — apostila por itens do edital + anexo') if cod in GERAL else ' — apostila por itens do edital'), ap['materia'] if cod in ('cp', 'civ') or cod in GERAL else 'D.Tributário')
+    kb = publicar(slug, arq, ap['nome'], ap['nome'] + (' — apostila completa (04/09 + itens complementares)' if cod == 'dt' else ' — apostila completa (todos os itens do edital + anexo)' if cod == 'civ' else ' — apostila por itens do edital (SEEC-DF)' if cod == 'cp' else (' — apostila por itens do edital (RFB)' if GERAL[cod].get('rfb') else ' — apostila por itens do edital + anexo') if cod in GERAL else ' — apostila por itens do edital'), ap['materia'] if cod in ('cp', 'civ') or cod in GERAL else 'D.Tributário', GERAL[cod].get('apostila_concurso') if cod in GERAL else None)
     print(cod, '| capítulos', len(ap['caps']), '| seções', sum(len(c['secs']) for c in ap['caps']), '| PDF', kb, 'KB')
 for velho in ['apostilas/d-tributario/Direito_Tributario_itens_complementares', 'apostilas/d-tributario/Direito_e_Legislacao_Tributaria_apostila']:      # arquivos das versões anteriores, substituídos
     for ext in ('.pdf', '.md'):

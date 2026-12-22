@@ -1206,11 +1206,17 @@ function renderMateriaPage(){
 }
 
 /* ---------- aba "Matérias": todas as apostilas em PDF (abrem no Google Drive) ---------- */
+/* Apostila específica de um concurso (campo "c" do registro em js/apostilas-dados.js): só aparece nele e, nele, substitui a genérica da mesma matéria; as sem "c" valem para todos como antes. */
+function apostilaVisivel(a){
+  const cid = (typeof CONCURSO !== 'undefined' && CONCURSO && CONCURSO.id) || '';
+  if(a.c) return a.c === cid;
+  return !APOSTILAS.some(b => b.c && b.c === cid && b.m === a.m);
+}
 function apostilasDe(materia){
   if(typeof APOSTILAS === 'undefined') return [];
   const sem = String(materia || '').replace(/^[^-]+ - /, '');      // "Banca - Matéria" (sem data) também acha a apostila
   const cand = new Set([materia, apostilaMateria(materia), sem, apostilaMateria(sem)]);
-  return APOSTILAS.filter(a => cand.has(a.m));
+  return APOSTILAS.filter(a => cand.has(a.m) && apostilaVisivel(a));
 }
 /* Itens folha do edital em uso que NÃO têm seção em nenhuma apostila da matéria (títulos em js/apostilas-secoes.js, gerado do .md). null = sem dados para comparar (apostila só em PDF ou sem edital). */
 function apostilaItensSemSecao(materia){
@@ -1221,7 +1227,7 @@ function apostilaItensSemSecao(materia){
     const folhas = linhas.filter(L => !L.cab && !L.pai && !L.rep);
     const nrm = x => String(x).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
     const brutas = new Set(); apostilasDe(materia).forEach(a => { (APOSTILAS_SECOES[a.url] || []).forEach(t => brutas.add(nrm(t))); });      // título com a numeração: "3.1.2 Função distributiva" = o item do edital de mesmo número e texto (cobre item curto, que o casamento por palavras recusa)
-    const sem = folhas.filter(L => { if(brutas.has(nrm(L.label))) return false; const ti = outrasTextoItem(L.label), st = concStems(ti); return !secoes.some(t => outrasAssuntoEquivale(ti, st, t)); });
+    const sem = folhas.filter(L => { if(CONCURSO && CONCURSO.numeraMaterias && brutas.has(nrm(L.label))) return false; const ti = outrasTextoItem(L.label), st = concStems(ti); return !secoes.some(t => outrasAssuntoEquivale(ti, st, t)); });
     return { sem: sem.length, total: folhas.length };
   }catch(_){ return null; }
 }
@@ -1235,7 +1241,7 @@ function apostilaChip(materia){
 /* janela (pop-up) com o PDF da apostila: arquivo do site direto; do Drive, pela visualização incorporada */
 function apostilaPopAbrir(i, semEditor){
   const a = (typeof APOSTILAS !== 'undefined') ? APOSTILAS[i] : null; if(!a) return;
-  const irmas = APOSTILAS.map((x, j) => x.m === a.m ? j : -1).filter(j => j >= 0);
+  const irmas = APOSTILAS.map((x, j) => x.m === a.m && apostilaVisivel(x) ? j : -1).filter(j => j >= 0);
   const url = apostilaUrl(a), src = a.url ? a.url + '#view=FitH&toolbar=1' : 'https://drive.google.com/file/d/' + a.id + '/preview';
   let box = document.getElementById('ap-pop'); if(box) box.remove();
   box = document.createElement('div'); box.id = 'ap-pop'; box.className = 'ap-pop'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', a.t);
@@ -1261,7 +1267,7 @@ document.addEventListener('click', e => {
 document.addEventListener('keydown', e => { if(e.key === 'Escape'){ const p = document.getElementById('ap-pop'); if(p && !(typeof APED !== 'undefined' && APED.sujo && p.querySelector('.aped-on'))) p.remove(); } });
 function teoriaBotoesMateria(m){ return ''; }   // botões da apostila do edital e de publicação ocultos (a publicação na nuvem segue automática)
 function renderApostilas(){
-  const todas = (typeof APOSTILAS !== 'undefined') ? APOSTILAS : [];
+  const todas = (typeof APOSTILAS !== 'undefined') ? APOSTILAS.filter(apostilaVisivel) : [];
   const foco = apostilaMateria(STATE.apostilaFoco || '');
   const grupos = {}; todas.forEach(a => { (grupos[a.m] = grupos[a.m] || []).push(a); });
   const ordem = Object.keys(grupos).sort((a,b) => (a===foco ? -1 : b===foco ? 1 : a.localeCompare(b,'pt-BR')));
