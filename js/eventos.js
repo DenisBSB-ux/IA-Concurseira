@@ -387,7 +387,11 @@ function attachHandlers(){
   root.querySelectorAll('[data-estudo-marca]').forEach(el=>{
     el.addEventListener('click', ()=>{
       const quiz = STATE.quiz; if(!quiz) return;
-      definirEstudoMarca(quiz.materia, el.dataset.uid, el.dataset.estudoMarca);
+      // com a badge aberta, escolher o mesmo nível que a questão já tinha o CONFIRMA (definirEstudoMarca alternaria e desmarcaria)
+      const escolhido = el.dataset.estudoMarca, pendente = !!(quiz.nivelPend && quiz.nivelPend[el.dataset.uid]);
+      if(!pendente || estudoMarca(quiz.materia, el.dataset.uid) !== escolhido) definirEstudoMarca(quiz.materia, el.dataset.uid, escolhido);
+      if(pendente) delete quiz.nivelPend[el.dataset.uid];
+      salvarQuizEmAndamento();
       // a marca da última questão respondida encerra o simulado (a finalização automática esperou por ela)
       if(!quiz.finished && quiz.queue.every(u=>quiz.respostas[u]) && estudoMarca(quiz.materia, quiz.queue[quiz.idx])){ finalizarQuiz(); return; }
       render();

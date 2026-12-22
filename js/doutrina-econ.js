@@ -40,6 +40,12 @@ const DOUTRINA_ECON = {
      "Salários são variáveis-fluxo e o capital existente é variável-estoque."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "1.2": {
@@ -74,6 +80,12 @@ const DOUTRINA_ECON = {
      "Com mais renda, a demanda por um bem inferior diminui."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "1.3": {
@@ -106,6 +118,12 @@ const DOUTRINA_ECON = {
      "Um preço máximo abaixo do preço de equilíbrio gera escassez."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "1.4": {
@@ -148,6 +166,12 @@ const DOUTRINA_ECON = {
      "Se o consumo de y cai quando o preço de x sobe, os bens se comportam como complementares."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "1.5": {
@@ -190,6 +214,12 @@ const DOUTRINA_ECON = {
      "Nessa mesma função simétrica, se o salário dobra, a razão ótima capital/trabalho também dobra."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "1.6": {
@@ -222,6 +252,12 @@ const DOUTRINA_ECON = {
      "Há alta concentração quando as quatro maiores empresas superam 80% do mercado."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "1.7": {
@@ -255,6 +291,12 @@ const DOUTRINA_ECON = {
      "Competir por novas tecnologias é competição por inovação, e não competição tática."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "1.8": {
@@ -288,6 +330,12 @@ const DOUTRINA_ECON = {
      "Pelo 1º teorema do bem-estar, sob condições competitivas, o equilíbrio walrasiano é eficiente de Pareto."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "1.9": {
@@ -320,6 +368,12 @@ const DOUTRINA_ECON = {
      "Em domínio irrestrito, exigir racionalidade, Pareto e independência das alternativas irrelevantes leva à ditadura, e não à regra da maioria."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "1.10": {
@@ -356,6 +410,12 @@ const DOUTRINA_ECON = {
      "Diferenças de decisão no contexto de pobreza decorrem de escassez e restrições, e não só de educação financeira e informação."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "2.1": {
@@ -397,6 +457,12 @@ const DOUTRINA_ECON = {
      "Valores correntes (nominais) não medem crescimento real."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "2.2": {
@@ -438,6 +504,12 @@ const DOUTRINA_ECON = {
      "Com câmbio flexível e mobilidade perfeita de capitais, a política monetária é eficaz."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "2.3": {
@@ -478,6 +550,12 @@ const DOUTRINA_ECON = {
      "O salário real é o nominal descontado da inflação: ganho real de 3% com inflação de 5% exige reajuste nominal de 8,15% (1,03 × 1,05 = 1,0815)."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "2.4": {
@@ -519,6 +597,12 @@ const DOUTRINA_ECON = {
      "O aumento do passivo não monetário do sistema bancário retira liquidez."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "2.5": {
@@ -551,6 +635,12 @@ const DOUTRINA_ECON = {
      "A emissão de moeda favorece o governo, que arrecada senhoriagem e imposto inflacionário."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "2.6": {
@@ -591,6 +681,12 @@ const DOUTRINA_ECON = {
      "A renda de Haig-Simons soma o consumo à variação do patrimônio líquido no período, incluindo ganhos não realizados."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "2.7": {
@@ -624,6 +720,12 @@ const DOUTRINA_ECON = {
      "O equilíbrio no IS-LM exige a combinação de renda e juros que equilibre simultaneamente IS e LM."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "2.8": {
@@ -657,6 +759,12 @@ const DOUTRINA_ECON = {
      "A demanda efetiva, definida para a economia agregada, determina o emprego conforme as expectativas dos empresários."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "2.9": {
@@ -692,6 +800,12 @@ const DOUTRINA_ECON = {
      "A recessão dos anos 1990 após o Plano Collor não foi compensada por exportações favorecidas por desvalorização cambial."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "2.10": {
@@ -732,6 +846,12 @@ const DOUTRINA_ECON = {
      "O PNB supera o PIB quando a renda líquida recebida do exterior é positiva."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "2.11": {
@@ -764,6 +884,12 @@ const DOUTRINA_ECON = {
      "O Executivo demonstra e avalia o cumprimento das metas em audiência pública quadrimestral, até o final de maio, setembro e fevereiro."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "3.1.1": {
@@ -806,6 +932,12 @@ const DOUTRINA_ECON = {
      "A alocação deve conciliar eficiência econômica, eficácia e equidade social."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "3.1.2": {
@@ -841,6 +973,12 @@ const DOUTRINA_ECON = {
      "Pleno emprego e estabilidade de preços são objetivos da função estabilizadora."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "3.1.3": {
@@ -873,6 +1011,12 @@ const DOUTRINA_ECON = {
      "A redução de desigualdades é o objetivo próprio da função distributiva."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "3.2.1": {
@@ -906,6 +1050,12 @@ const DOUTRINA_ECON = {
      "O produto do tributo custeia atividades gerais ou específicas do ente."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "3.2.2": {
@@ -940,6 +1090,12 @@ const DOUTRINA_ECON = {
      "Exemplo: com Qd = 100 − 2Pc, Qs = 4Ps e imposto de 20% sobre o preço do produtor (Pc = 1,2Ps), Ps = 15,625 e Pc = 18,75."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  },
  "3.2.3": {
@@ -981,6 +1137,12 @@ const DOUTRINA_ECON = {
      "A carga tributária é a razão entre tributos e PIB, e a repartição de receitas não a altera."
     ]
    }
+  ],
+  "fontes": [
+   [
+    "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026",
+    ""
+   ]
   ]
  }
 };
