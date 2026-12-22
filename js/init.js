@@ -132,6 +132,14 @@ setTimeout(verificarNovaVersao, _tentativaDeAtualizar() ? 3000 : 20000);      //
       }
     }
   }catch(e){ console.warn('link treinar falhou', e); }
+  // janela independente da apostila (botão "Janela própria"): ?apostila=<pdf>&solo=1 abre só a apostila, em tela cheia, sem o resto do site
+  try{
+    const ap = new URLSearchParams(location.search).get('apostila');
+    if(ap && typeof APOSTILAS !== 'undefined' && typeof apostilaPopAbrir === 'function'){
+      const k = APOSTILAS.findIndex(x => x.url === ap || x.id === ap);
+      if(k >= 0){ document.body.classList.add('apostila-solo'); document.title = APOSTILAS[k].m + ' — ' + APOSTILAS[k].t; apostilaPopAbrir(k); }
+    }
+  }catch(e){ console.warn('janela da apostila falhou', e); }
   // salvamento automático silencioso a cada minuto, além do salvamento
   // já disparado a cada resposta/ação
   setInterval(()=>{ saveProgress(); }, 60000);

@@ -1239,14 +1239,27 @@ function apostilaChip(materia){
   return ` <button type="button" class="ap-link${bloq ? ' ap-bloq' : ''}" ${bloq ? 'data-apostila-bloq="1" aria-disabled="true"' : 'data-apostila-pop="' + esc(String(APOSTILAS.indexOf(ap[0]))) + '"'} title="${bloq ? 'Apostila incompleta para o edital em uso: ' + df.sem + ' de ' + df.total + ' itens sem seção. O botão libera quando ela for atualizada de acordo com o edital.' : (um ? 'Ler a apostila em PDF (abre numa janela)' : 'Ler as ' + n + ' apostilas desta matéria (abre numa janela)')}"><span class="ap-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6M9 12h6"/></svg></span><span class="ap-tx">${um ? 'Apostila' : n + ' apostilas'}</span></button>${selo}`;
 }
 /* janela (pop-up) com o PDF da apostila: arquivo do site direto; do Drive, pela visualização incorporada */
+function apostilaMaximizar(bt){
+  const cx = document.querySelector('#ap-pop .ap-pop-cx'); if(!cx) return;
+  const on = cx.classList.toggle('ap-max'); cx.style.width = ''; cx.style.height = '';      // arrastar o canto deixa largura/altura inline, que impediria restaurar
+  bt = bt || cx.querySelector('[data-ap-max]'); if(bt) bt.textContent = on ? '🗗 Restaurar' : '⛶ Maximizar';
+  if(typeof pdfaZoom === 'function' && typeof PDFA !== 'undefined' && PDFA.vista) setTimeout(() => pdfaZoom(0), 60);      // reajusta a largura das páginas ao novo tamanho
+}
+/* janela independente: nova janela do navegador só com a apostila (index.html?apostila=<pdf>&solo=1, tratado em js/init.js) */
+function apostilaJanelaPropria(){
+  const box = document.getElementById('ap-pop'), a = box && APOSTILAS[+box.dataset.apI]; if(!a) return;
+  const w = window.open(location.pathname + '?apostila=' + encodeURIComponent(a.url || a.id) + '&solo=1', '_blank', 'popup=yes,width=1280,height=900,left=30,top=20');
+  if(!w){ alert('Libere as janelas pop-up deste site para abrir a apostila em janela própria.'); return; }
+  box.remove();
+}
 function apostilaPopAbrir(i, semEditor){
   const a = (typeof APOSTILAS !== 'undefined') ? APOSTILAS[i] : null; if(!a) return;
   const irmas = APOSTILAS.map((x, j) => x.m === a.m && apostilaVisivel(x) ? j : -1).filter(j => j >= 0);
   const url = apostilaUrl(a), src = a.url ? a.url + '#view=FitH&toolbar=1' : 'https://drive.google.com/file/d/' + a.id + '/preview';
   let box = document.getElementById('ap-pop'); if(box) box.remove();
-  box = document.createElement('div'); box.id = 'ap-pop'; box.className = 'ap-pop'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', a.t);
+  box = document.createElement('div'); box.id = 'ap-pop'; box.className = 'ap-pop'; box.dataset.apI = String(i); box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', a.t);
   box.innerHTML = `<div class="ap-pop-cx"><div class="ap-pop-top"><div class="ap-pop-t"><b>${esc(a.m)}</b><small>${esc(a.t)}</small></div>
-    <button type="button" class="ap-pop-bt" data-ap-max="1" title="Maximizar ou restaurar a janela">⛶ Maximizar</button><a class="ap-pop-bt" data-ap-abrir="1" href="${esc(url)}" target="_blank" rel="noopener noreferrer" title="Abrir em outra aba (com o texto editado, quando houver)">↗ Abrir</a>${a.url ? `<a class="ap-pop-bt" data-ap-baixar="1" href="${esc(a.url)}" download title="Baixar o PDF (do texto editado, quando houver)">⬇ Baixar</a>` : ''}
+    <button type="button" class="ap-pop-bt" data-ap-max="1" title="Maximizar ou restaurar a janela">⛶ Maximizar</button><button type="button" class="ap-pop-bt" data-ap-janela="1" title="Abrir a apostila numa janela independente, só com o PDF e as ferramentas de edição">🗗 Janela própria</button><a class="ap-pop-bt" data-ap-abrir="1" href="${esc(url)}" target="_blank" rel="noopener noreferrer" title="Abrir em outra aba (com o texto editado, quando houver)">↗ Abrir</a>${a.url ? `<a class="ap-pop-bt" data-ap-baixar="1" href="${esc(a.url)}" download title="Baixar o PDF (do texto editado, quando houver)">⬇ Baixar</a>` : ''}
     <button type="button" class="ap-pop-x" data-ap-pop-fechar="1" aria-label="Fechar">✕</button></div>
     ${irmas.length > 1 ? `<div class="ap-pop-abas" role="tablist" aria-label="Apostilas de ${esc(a.m)}">${irmas.map(j => `<button type="button" role="tab" class="ap-pop-aba${j === i ? ' on' : ''}" data-ap-pop-troca="${j}" aria-selected="${j === i}" title="${esc(APOSTILAS[j].t)}">${esc(APOSTILAS[j].t.replace(/^.*? · /, '').slice(0, 60))}</button>`).join('')}</div>` : ''}
     <iframe class="ap-pop-fr" src="${esc(src)}" title="${esc(a.t)}"></iframe>
@@ -1262,9 +1275,11 @@ document.addEventListener('click', e => {
   if(t.closest('[data-apostila-bloq]')){ e.preventDefault(); e.stopPropagation(); return; }      // botão esmaecido: apostila ainda não está de acordo com o edital
   const b = t.closest('[data-apostila-pop]'); if(b){ e.preventDefault(); e.stopPropagation(); apostilaPopAbrir(+b.dataset.apostilaPop); return; }
   const l = t.closest('a[data-ap-i]'); if(l && !(e.ctrlKey || e.metaKey || e.shiftKey || e.button)){ e.preventDefault(); apostilaPopAbrir(+l.dataset.apI); return; }
-  if(t.closest('[data-ap-pop-fechar]') || t === document.getElementById('ap-pop')){ const p = document.getElementById('ap-pop'); if(p) p.remove(); }
+  const mx = t.closest('[data-ap-max]'); if(mx){ e.preventDefault(); e.stopPropagation(); apostilaMaximizar(mx); return; }
+  const jn = t.closest('[data-ap-janela]'); if(jn){ e.preventDefault(); e.stopPropagation(); apostilaJanelaPropria(); return; }
+  if(t.closest('[data-ap-pop-fechar]') || t === document.getElementById('ap-pop')){ if(document.body.classList.contains('apostila-solo')){ window.close(); return; } const p = document.getElementById('ap-pop'); if(p) p.remove(); }
 }, true);
-document.addEventListener('keydown', e => { if(e.key === 'Escape'){ const p = document.getElementById('ap-pop'); if(p && !(typeof APED !== 'undefined' && APED.sujo && p.querySelector('.aped-on'))) p.remove(); } });
+document.addEventListener('keydown', e => { if(e.key === 'Escape' && !document.body.classList.contains('apostila-solo')){ const p = document.getElementById('ap-pop'); if(p && !(typeof APED !== 'undefined' && APED.sujo && p.querySelector('.aped-on'))) p.remove(); } });
 function teoriaBotoesMateria(m){ return ''; }   // botões da apostila do edital e de publicação ocultos (a publicação na nuvem segue automática)
 function renderApostilas(){
   const todas = (typeof APOSTILAS !== 'undefined') ? APOSTILAS.filter(apostilaVisivel) : [];
