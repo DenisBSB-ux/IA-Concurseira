@@ -1,39 +1,6 @@
 # Economia e Finanças Públicas
 
-## Sumário
-
 🔴 1º nível: 34 a 49,5 pts · 🟡 2º nível: 18,5 a 33,5 pts · 🟢 3º nível: 2,5 a 18 pts · ⚪ Questões Inéditas: só inéditas, sem prova real (pontuação por assunto: questões de prova real da banca FGV + metade das demais; ▲ = com questões de 2024 a 2026)
-
-- **[1. Microeconomia](#1-microeconomia)**
-  - 🟢 [1.1 Conceitos básicos: problema econômico fundamental, mercado, fluxos econômicos em uma economia de mercado, variáveis-fluxo e variáveis-estoque](#11-conceitos-básicos-problema-econômico-fundamental-mercado-fluxos-econômicos-em-uma-economia-de-mercado-variáveis-fluxo-e-variáveis-estoque) · 15 · ▲15
-  - 🟡 [1.2 Demanda e oferta; deslocamentos das curvas de demanda e oferta](#12-demanda-e-oferta-deslocamentos-das-curvas-de-demanda-e-oferta) · 23 · ▲23
-  - 🟢 [1.3 Elasticidades da demanda e da oferta](#13-elasticidades-da-demanda-e-da-oferta) · 17 · ▲17
-  - 🔴 [1.4 Teoria do consumidor: restrição orçamentária, preferências, utilidade, curvas de indiferença, escolha do consumidor, efeitos renda e substituição, demanda de mercado e excedente do consumidor](#14-teoria-do-consumidor-restrição-orçamentária-preferências-utilidade-curvas-de-indiferença-escolha-do-consumidor-efeitos-renda-e-substituição-demanda-de-mercado-e-excedente-do-consumidor) · 39 · ▲39
-  - 🟡 [1.5 Teoria da produção e dos custos: fatores de produção, função de produção, produtividade, rendimentos de escala, rendimentos marginais decrescentes, custos de produção e excedente do produtor](#15-teoria-da-produção-e-dos-custos-fatores-de-produção-função-de-produção-produtividade-rendimentos-de-escala-rendimentos-marginais-decrescentes-custos-de-produção-e-excedente-do-produtor) · 32 · ▲32
-  - 🟢 [1.6 Mercados competitivos: concorrência perfeita, maximização de lucros, oferta da firma e equilíbrio de mercado](#16-mercados-competitivos-concorrência-perfeita-maximização-de-lucros-oferta-da-firma-e-equilíbrio-de-mercado) · 12 · ▲12
-  - 🔴 [1.7 Poder de mercado: monopólio, monopsônio e oligopólio](#17-poder-de-mercado-monopólio-monopsônio-e-oligopólio) · 51 · ▲51
-  - 🟢 [1.8 Eficiência econômica: eficiência nas trocas, livre comércio, vantagem comparativa e fronteira de possibilidades de produção](#18-eficiência-econômica-eficiência-nas-trocas-livre-comércio-vantagem-comparativa-e-fronteira-de-possibilidades-de-produção) · 13 · ▲13
-  - 🔴 [1.9 Falhas de mercado: assimetria de informação, risco moral, seleção adversa, papel do governo, bens públicos e externalidades](#19-falhas-de-mercado-assimetria-de-informação-risco-moral-seleção-adversa-papel-do-governo-bens-públicos-e-externalidades) · 50 · ▲50
-  - 🟢 [1.10 Economia comportamental: conceito, Sistema 1 e Sistema 2, heurísticas e vieses cognitivos, nudges, aversão à perda, comportamento de manada, sobrecarga de opções e viés do status quo](#110-economia-comportamental-conceito-sistema-1-e-sistema-2-heurísticas-e-vieses-cognitivos-nudges-aversão-à-perda-comportamento-de-manada-sobrecarga-de-opções-e-viés-do-status-quo) · 21 · ▲21
-- **[2. Macroeconomia](#2-macroeconomia)**
-  - 🟡 [2.1 Contas nacionais: agregados macroeconômicos, produto, renda e despesa, diferentes conceitos de produto, consumo, investimento e poupança](#21-contas-nacionais-agregados-macroeconômicos-produto-renda-e-despesa-diferentes-conceitos-de-produto-consumo-investimento-e-poupança) · 35 · ▲35
-  - 🟡 [2.2 Setor externo: exportações e importações; balanço de pagamentos; transações correntes; contas de capital e financeira; erros e omissões; taxas e regimes cambiais](#22-setor-externo-exportações-e-importações-balanço-de-pagamentos-transações-correntes-contas-de-capital-e-financeira-erros-e-omissões-taxas-e-regimes-cambiais) · 41 · ▲41
-  - 🔴 [2.3 Inflação e índices de preços](#23-inflação-e-índices-de-preços) · 44 · ▲44
-  - 🟢 [2.4 Moeda: funções, oferta e demanda de moeda e agregados monetários](#24-moeda-funções-oferta-e-demanda-de-moeda-e-agregados-monetários) · 16 · ▲16
-  - 🟢 [2.5 Política monetária: objetivos, metas de inflação, taxa básica de juros, operações de mercado aberto, recolhimentos compulsórios, redesconto e mecanismos de transmissão](#25-política-monetária-objetivos-metas-de-inflação-taxa-básica-de-juros-operações-de-mercado-aberto-recolhimentos-compulsórios-redesconto-e-mecanismos-de-transmissão) · 9 · ▲9
-  - 🟢 [2.6 Política fiscal: tributos, gastos públicos e efeitos sobre a atividade econômica](#26-política-fiscal-tributos-gastos-públicos-e-efeitos-sobre-a-atividade-econômica) · 13 · ▲13
-  - 🟢 [2.7 Ciclos econômicos e estabilização econômica](#27-ciclos-econômicos-e-estabilização-econômica) · 22 · ▲22
-  - 🔴 [2.8 Modelo IS-LM](#28-modelo-is-lm) · 49 · ▲49
-  - 🟢 [2.9 Planos de estabilização econômica no Brasil: Planos Cruzado, Bresser, Verão, Collor I, Collor II e Real](#29-planos-de-estabilização-econômica-no-brasil-planos-cruzado-bresser-verão-collor-i-collor-ii-e-real) · 5 · ▲5
-  - 🟡 [2.10 Resultados fiscais: resultados primário, nominal e operacional; dívida pública e sustentabilidade fiscal](#210-resultados-fiscais-resultados-primário-nominal-e-operacional-dívida-pública-e-sustentabilidade-fiscal) · 62 · ▲62
-  - ⚪ [2.11 Regras fiscais e regime fiscal sustentável](#211-regras-fiscais-e-regime-fiscal-sustentável) · Questões Inéditas
-- **[3. Finanças Públicas](#3-finanças-públicas)**
-  - 🟢 [3.1.1 Função alocativa](#311-função-alocativa) · 7 · ▲7
-  - 🟢 [3.1.2 Função distributiva](#312-função-distributiva) · 7 · ▲7
-  - 🟢 [3.1.3 Função estabilizadora](#313-função-estabilizadora) · 7 · ▲7
-  - ⚪ [3.2.1 Ingressos e receitas públicos: conceitos, distinções e classificações fundamentais](#321-ingressos-e-receitas-públicos-conceitos-distinções-e-classificações-fundamentais) · Questões Inéditas
-  - 🟢 [3.2.2 Fontes tributárias e não tributárias de financiamento público](#322-fontes-tributárias-e-não-tributárias-de-financiamento-público) · 10 · ▲8
-  - 🟢 [3.2.3 Tributação como instrumento de financiamento do Estado e de atuação econômica e social](#323-tributação-como-instrumento-de-financiamento-do-estado-e-de-atuação-econômica-e-social) · 5 · ▲4
 
 ## 1. Microeconomia
 
@@ -43,7 +10,7 @@
 
 **Resumo teórico**
 
-O problema econômico fundamental é a escassez: os recursos são limitados frente aos desejos, o que obriga a escolher o que, como e para quem produzir. Cada escolha implica um custo de oportunidade, que é o benefício da melhor alternativa preterida. Na economia de mercado, o sistema de preços livre sinaliza escassez ou abundância. No fluxo circular básico, famílias e empresas trocam bens e fatores de produção. Variáveis-fluxo são medidas ao longo de um período, enquanto variáveis-estoque são medidas em um momento determinado.
+O problema econômico fundamental é a ==escassez==: os recursos são limitados frente aos desejos, o que obriga a escolher o que, como e para quem produzir. Cada escolha implica um ==custo de oportunidade==, que é o benefício da melhor alternativa preterida. Na ==economia de mercado==, o sistema de preços livre sinaliza escassez ou abundância. No fluxo circular básico, famílias e empresas trocam bens e fatores de produção. Variáveis-fluxo são medidas ao longo de um período, enquanto variáveis-estoque são medidas em um momento determinado.
 
 **Tabela comparativa — Variável-fluxo x variável-estoque**
 
@@ -96,7 +63,7 @@ O problema econômico fundamental é a escassez: os recursos são limitados fren
 
 **Resumo teórico**
 
-Demanda e oferta determinam o preço e a quantidade de equilíbrio. Mudanças em fatores como renda ou preço de bens relacionados deslocam a demanda, enquanto a tecnologia e o custo de produção deslocam a oferta. Já a mudança no preço do próprio bem provoca movimento ao longo da curva, sem deslocá-la. Quando as duas curvas se deslocam ao mesmo tempo, o sentido de uma das variáveis (preço ou quantidade) pode ficar indeterminado.
+==Demanda== e ==oferta== determinam o preço e a quantidade de equilíbrio. Mudanças em fatores como renda ou preço de bens relacionados deslocam a demanda, enquanto a tecnologia e o custo de produção deslocam a oferta. Já a mudança no preço do próprio bem provoca movimento ao longo da curva, sem deslocá-la. Quando as duas curvas se deslocam ao mesmo tempo, o sentido de uma das variáveis (preço ou quantidade) pode ficar ==indeterminado==.
 
 **Tabela comparativa — Efeitos dos deslocamentos sobre o equilíbrio**
 
@@ -143,7 +110,7 @@ Demanda e oferta determinam o preço e a quantidade de equilíbrio. Mudanças em
 
 **Resumo teórico**
 
-A elasticidade mede a sensibilidade da quantidade a variações de outra variável, como o preço. A demanda é elástica quando o módulo da elasticidade-preço supera 1 e inelástica quando fica abaixo de 1; se for perfeitamente inelástica, vale zero. O método do ponto médio fornece o mesmo valor nos dois sentidos da variação. A elasticidade define o efeito do preço sobre a receita total. Os bens substitutos ajudam a explicar o grau de elasticidade, e uma curva mais vertical indica menor variação da quantidade.
+A ==elasticidade== mede a sensibilidade da quantidade a variações de outra variável, como o preço. A demanda é elástica quando o módulo da elasticidade-preço supera 1 e ==inelástica== quando fica abaixo de 1; se for perfeitamente inelástica, vale zero. O ==método do ponto médio== fornece o mesmo valor nos dois sentidos da variação. A elasticidade define o efeito do preço sobre a receita total. Os bens substitutos ajudam a explicar o grau de elasticidade, e uma curva mais vertical indica menor variação da quantidade.
 
 **Tabela comparativa — Elasticidade-preço da demanda e receita total**
 
@@ -188,7 +155,7 @@ A elasticidade mede a sensibilidade da quantidade a variações de outra variáv
 
 **Resumo teórico**
 
-A restrição orçamentária reúne todas as combinações de bens que a renda permite comprar. As preferências são representadas por curvas de indiferença, que não se cruzam; quando são convexas, a taxa marginal de substituição diminui em valor absoluto ao longo da curva. A forma da utilidade (Cobb-Douglas, substitutos perfeitos, complementares perfeitos ou quase-linear) determina como o consumidor escolhe. Mudanças de preço permitem classificar bens como substitutos ou complementares.
+A ==restrição orçamentária== reúne todas as combinações de bens que a renda permite comprar. As ==preferências== são representadas por curvas de indiferença, que não se cruzam; quando são convexas, a ==taxa marginal de substituição== diminui em valor absoluto ao longo da curva. A forma da utilidade (Cobb-Douglas, substitutos perfeitos, complementares perfeitos ou quase-linear) determina como o consumidor escolhe. Mudanças de preço permitem classificar bens como substitutos ou complementares.
 
 **Tabela comparativa — Tipos de preferências e escolha do consumidor**
 
@@ -242,7 +209,7 @@ A restrição orçamentária reúne todas as combinações de bens que a renda p
 
 **Resumo teórico**
 
-A função de produção liga os insumos ao produto, e o produto marginal é obtido pela derivada dessa função. O produto médio cresce quando o marginal o supera e é máximo quando os dois se igualam. Os rendimentos de escala indicam como a produção responde ao aumento dos fatores; na Cobb-Douglas, dependem da soma dos expoentes. Nos custos, com curvas em U, o custo marginal corta os custos médios em seus pontos de mínimo.
+A ==função de produção== liga os insumos ao produto, e o ==produto marginal== é obtido pela derivada dessa função. O produto médio cresce quando o marginal o supera e é máximo quando os dois se igualam. Os ==rendimentos de escala== indicam como a produção responde ao aumento dos fatores; na Cobb-Douglas, dependem da soma dos expoentes. Nos custos, com curvas em U, o custo marginal corta os custos médios em seus pontos de mínimo.
 
 **Tabela comparativa — Rendimentos de escala na Cobb-Douglas**
 
@@ -296,7 +263,7 @@ A função de produção liga os insumos ao produto, e o produto marginal é obt
 
 **Resumo teórico**
 
-A concorrência perfeita reúne várias empresas, produtos homogêneos, livre entrada e saída e ausência de poder de mercado, de modo que a firma é tomadora de preço. Ela maximiza o lucro produzindo onde o preço iguala o custo marginal, desde que o preço cubra o custo variável médio. O lucro é a diferença entre preço e custo total médio, multiplicada pela quantidade. No equilíbrio competitivo, o excedente social é máximo; já o monopolista iguala receita marginal e custo marginal, com receita marginal inferior ao preço.
+A ==concorrência perfeita== reúne várias empresas, produtos homogêneos, livre entrada e saída e ausência de poder de mercado, de modo que a firma é ==tomadora de preço==. Ela maximiza o lucro produzindo onde o preço iguala o custo marginal, desde que o preço cubra o ==custo variável médio==. O lucro é a diferença entre preço e custo total médio, multiplicada pela quantidade. No equilíbrio competitivo, o excedente social é máximo; já o monopolista iguala receita marginal e custo marginal, com receita marginal inferior ao preço.
 
 **Tabela comparativa — Concorrência perfeita x monopólio**
 
@@ -341,7 +308,7 @@ A concorrência perfeita reúne várias empresas, produtos homogêneos, livre en
 
 **Resumo teórico**
 
-As estruturas de mercado se distinguem pelo número de firmas, pela diferenciação do produto, pelas barreiras à entrada e pela interação estratégica. No monopólio há um só vendedor, sem substitutos próximos e com barreiras à entrada, o que sustenta lucro no longo prazo. No oligopólio, poucas firmas relevantes tomam decisões interdependentes e competem em quantidade ou preço. A concorrência monopolística reúne muitos vendedores de produtos diferenciados, com preço acima do competitivo. O material fornecido não detalha o monopsônio.
+As estruturas de mercado se distinguem pelo número de firmas, pela diferenciação do produto, pelas barreiras à entrada e pela interação estratégica. No ==monopólio== há um só vendedor, sem substitutos próximos e com ==barreiras à entrada==, o que sustenta lucro no longo prazo. No ==oligopólio==, poucas firmas relevantes tomam decisões interdependentes e competem em quantidade ou preço. A concorrência monopolística reúne muitos vendedores de produtos diferenciados, com preço acima do competitivo. O material fornecido não detalha o monopsônio.
 
 **Tabela comparativa — Estruturas de mercado do lado da oferta**
 
@@ -387,7 +354,7 @@ As estruturas de mercado se distinguem pelo número de firmas, pela diferenciaç
 
 **Resumo teórico**
 
-A fronteira de possibilidades de produção mostra as quantidades máximas de dois bens produzíveis com recursos e tecnologia dados. Sobre ela, produzir mais de um bem exige produzir menos do outro, o que revela o custo de oportunidade. Nas trocas, representadas na caixa de Edgeworth, a eficiência está na curva de contrato, onde os ganhos de troca se esgotam. Em alocação interior, isso ocorre quando as taxas marginais de substituição são iguais. O equilíbrio competitivo é eficiente de Pareto, mas nem toda alocação eficiente é equilíbrio para uma dada dotação.
+A ==fronteira de possibilidades de produção== mostra as quantidades máximas de dois bens produzíveis com recursos e tecnologia dados. Sobre ela, produzir mais de um bem exige produzir menos do outro, o que revela o ==custo de oportunidade==. Nas trocas, representadas na ==caixa de Edgeworth==, a eficiência está na curva de contrato, onde os ganhos de troca se esgotam. Em alocação interior, isso ocorre quando as taxas marginais de substituição são iguais. O equilíbrio competitivo é eficiente de Pareto, mas nem toda alocação eficiente é equilíbrio para uma dada dotação.
 
 **Tabela comparativa — Posição em relação à fronteira de possibilidades de produção**
 
@@ -433,7 +400,7 @@ A fronteira de possibilidades de produção mostra as quantidades máximas de do
 
 **Resumo teórico**
 
-Há falhas de mercado quando ele não aloca os recursos com eficiência, o que pode justificar a ação do governo. Bens públicos são não rivais e não excludentes, o que reduz o incentivo à oferta privada e impede a precificação eficiente. Sem poder excluir quem não paga, surge o problema do carona, e a contribuição voluntária fica abaixo da eficiente. Há externalidade positiva quando o benefício alcança também outras pessoas, como na vacinação em massa. O material fornecido não detalha assimetria de informação, risco moral e seleção adversa.
+Há falhas de mercado quando ele não aloca os recursos com eficiência, o que pode justificar a ação do governo. ==Bens públicos== são não rivais e não excludentes, o que reduz o incentivo à oferta privada e impede a precificação eficiente. Sem poder excluir quem não paga, surge o problema do ==carona==, e a contribuição voluntária fica abaixo da eficiente. Há ==externalidade positiva== quando o benefício alcança também outras pessoas, como na vacinação em massa. O material fornecido não detalha assimetria de informação, risco moral e seleção adversa.
 
 **Tabela comparativa — Tipos de bens**
 
@@ -478,7 +445,7 @@ Há falhas de mercado quando ele não aloca os recursos com eficiência, o que p
 
 **Resumo teórico**
 
-A economia comportamental mostra que decisões econômicas sofrem influência de heurísticas, vieses e normas sociais, inclusive em contextos competitivos. As heurísticas dão decisões rápidas e podem ser úteis sob incerteza, mas também geram vieses; o Sistema 2 monitora e corrige o Sistema 1, sem anular completamente as respostas intuitivas. Na teoria do prospecto, a perda pesa mais que um ganho de igual magnitude, e na manada imita-se o comportamento alheio. A pobreza, com escassez e restrições de curto prazo, amplifica o viés de presente. Nudges e sobrecarga de opções constam do assunto, mas as regras-base deste material não os desenvolvem; estude-os em fonte complementar.
+A ==economia comportamental== mostra que decisões econômicas sofrem influência de heurísticas, vieses e normas sociais, inclusive em contextos competitivos. As heurísticas dão decisões rápidas e podem ser úteis sob incerteza, mas também geram vieses; o Sistema 2 monitora e corrige o Sistema 1, sem anular completamente as respostas intuitivas. Na ==teoria do prospecto==, a perda pesa mais que um ganho de igual magnitude, e na ==manada== imita-se o comportamento alheio. A pobreza, com escassez e restrições de curto prazo, amplifica o viés de presente. Nudges e sobrecarga de opções constam do assunto, mas as regras-base deste material não os desenvolvem; estude-os em fonte complementar.
 
 **Tabela comparativa — Vieses e comportamentos: como reconhecer**
 
@@ -529,7 +496,7 @@ A economia comportamental mostra que decisões econômicas sofrem influência de
 
 **Resumo teórico**
 
-As contas nacionais medem a atividade pelas óticas do produto, renda e despesa, que se igualam. No fluxo circular, as famílias ofertam fatores de produção, recebem renda (salários, lucros, aluguéis) e compram bens e serviços das firmas. A despesa agregada inclui consumo, investimento, governo e exportações líquidas, mesmo quando negativas. Os conceitos de produto se distinguem pela depreciação, pela renda líquida enviada ao exterior e pelos impostos indiretos líquidos de subsídios. Sem governo e setor externo, o investimento iguala a poupança, isto é, a renda menos o consumo.
+As contas nacionais medem a atividade pelas óticas do ==produto, renda e despesa==, que se igualam. No ==fluxo circular==, as famílias ofertam fatores de produção, recebem renda (salários, lucros, aluguéis) e compram bens e serviços das firmas. A despesa agregada inclui consumo, investimento, governo e exportações líquidas, mesmo quando negativas. Os conceitos de produto se distinguem pela ==depreciação==, pela renda líquida enviada ao exterior e pelos impostos indiretos líquidos de subsídios. Sem governo e setor externo, o investimento iguala a poupança, isto é, a renda menos o consumo.
 
 **Tabela comparativa — Passagem entre conceitos de produto**
 
@@ -582,7 +549,7 @@ As contas nacionais medem a atividade pelas óticas do produto, renda e despesa,
 
 **Resumo teórico**
 
-O balanço de pagamentos registra as transações entre residentes e não residentes. A conta corrente reúne bens, serviços, renda primária e renda secundária (transferências). As contas capital e financeira registram, entre outros itens, ativos não financeiros não produzidos, investimentos e ativos de reserva. No regime cambial, com mobilidade perfeita de capitais, a política monetária é eficaz no câmbio flexível e a fiscal no câmbio fixo. Atenção: as regras-base colocam marcas e patentes na conta capital, mas, no BPM6, a venda de patentes é em geral tratada como serviço de pesquisa e desenvolvimento (conta corrente), então confira esse ponto no manual.
+O ==balanço de pagamentos== registra as transações entre residentes e não residentes. A ==conta corrente== reúne bens, serviços, renda primária e renda secundária (transferências). As contas capital e financeira registram, entre outros itens, ativos não financeiros não produzidos, investimentos e ativos de reserva. No regime cambial, com ==mobilidade perfeita de capitais==, a política monetária é eficaz no câmbio flexível e a fiscal no câmbio fixo. Atenção: as regras-base colocam marcas e patentes na conta capital, mas, no BPM6, a venda de patentes é em geral tratada como serviço de pesquisa e desenvolvimento (conta corrente), então confira esse ponto no manual.
 
 **Tabela comparativa — Onde registrar no balanço de pagamentos**
 
@@ -635,7 +602,7 @@ O balanço de pagamentos registra as transações entre residentes e não reside
 
 **Resumo teórico**
 
-A curva de Phillips mostra uma relação inversa de curto prazo entre desemprego e inflação, que se complica no longo prazo com as expectativas, quando a curva é vertical. A inflação de demanda surge quando a procura cresce mais que a oferta e pressiona os preços. Já a inflação inercial decorre da realimentação da inflação passada pela indexação. Com expectativas racionais, os agentes usam a informação disponível e não erram sistematicamente. Com histerese, a desinflação permanente exige desemprego maior e eleva a taxa natural.
+A ==curva de Phillips== mostra uma relação inversa de curto prazo entre desemprego e inflação, que se complica no longo prazo com as expectativas, quando a curva é vertical. A ==inflação de demanda== surge quando a procura cresce mais que a oferta e pressiona os preços. Já a ==inflação inercial== decorre da realimentação da inflação passada pela indexação. Com expectativas racionais, os agentes usam a informação disponível e não erram sistematicamente. Com histerese, a desinflação permanente exige desemprego maior e eleva a taxa natural.
 
 **Tabela comparativa — Curva de Phillips: curto e longo prazo**
 
@@ -737,7 +704,7 @@ X - compra: aquisição remunerada de bens para fornecimento de uma só vez ou p
 
 **Resumo teórico**
 
-A moeda funciona como intermediário das trocas, unidade de valor e reserva de valor, e a hiperinflação corrói esta última. A demanda real por moeda aumenta com o produto e diminui com a taxa nominal de juros. O M1 reúne o papel-moeda em poder do público e os depósitos à vista, incluindo moeda criada pelos bancos comerciais. O multiplicador monetário é a razão entre meios de pagamento e base monetária e diminui quando o compulsório aumenta.
+A moeda funciona como ==intermediário das trocas==, unidade de valor e reserva de valor, e a hiperinflação corrói esta última. A ==demanda real por moeda== aumenta com o produto e diminui com a taxa nominal de juros. O M1 reúne o papel-moeda em poder do público e os depósitos à vista, incluindo moeda criada pelos bancos comerciais. O ==multiplicador monetário== é a razão entre meios de pagamento e base monetária e diminui quando o compulsório aumenta.
 
 **Tabela comparativa — Funções da moeda**
 
@@ -790,7 +757,7 @@ A moeda funciona como intermediário das trocas, unidade de valor e reserva de v
 
 **Resumo teórico**
 
-Política monetária é a ação do Banco Central sobre moeda e juros em busca da estabilidade de preços. Seus instrumentos incluem as operações de mercado aberto, os depósitos compulsórios e o redesconto. Com inflação acima da meta e hiato positivo, o Copom eleva a Selic, e o juro nominal reage mais que proporcionalmente ao desvio. O aperto monetário contém a demanda e a inflação, mas encarece a dívida e freia o crescimento.
+==Política monetária== é a ação do Banco Central sobre moeda e juros em busca da estabilidade de preços. Seus instrumentos incluem as ==operações de mercado aberto==, os ==depósitos compulsórios== e o redesconto. Com inflação acima da meta e hiato positivo, o Copom eleva a Selic, e o juro nominal reage mais que proporcionalmente ao desvio. O aperto monetário contém a demanda e a inflação, mas encarece a dívida e freia o crescimento.
 
 **Tabela comparativa — Instrumentos: contração e expansão**
 
@@ -835,7 +802,7 @@ Política monetária é a ação do Banco Central sobre moeda e juros em busca d
 
 **Resumo teórico**
 
-Política fiscal é o uso de tributos e gastos públicos para afetar a atividade econômica, enquanto juros, crédito e Banco Central pertencem à política monetária. A expansão fiscal eleva a demanda agregada e, com capacidade ociosa, o produto, mas pode pressionar a inflação, e a alta dos juros pelo Banco Central pode atenuar o efeito. Keynesianos defendem o gasto público ativo para estabilizar a economia, e clássicos confiam na autorregulação. Na tributação, importam o peso morto, o limite de receita indicado pela curva de Laffer e o conceito de renda de Haig-Simons.
+==Política fiscal== é o uso de tributos e gastos públicos para afetar a atividade econômica, enquanto juros, crédito e Banco Central pertencem à ==política monetária==. A expansão fiscal eleva a ==demanda agregada== e, com capacidade ociosa, o produto, mas pode pressionar a inflação, e a alta dos juros pelo Banco Central pode atenuar o efeito. Keynesianos defendem o gasto público ativo para estabilizar a economia, e clássicos confiam na autorregulação. Na tributação, importam o peso morto, o limite de receita indicado pela curva de Laffer e o conceito de renda de Haig-Simons.
 
 **Tabela comparativa — Política fiscal x política monetária**
 
@@ -887,7 +854,7 @@ Política fiscal é o uso de tributos e gastos públicos para afetar a atividade
 
 **Resumo teórico**
 
-Os ciclos econômicos são analisados pela interação entre demanda agregada, negativamente inclinada no plano renda e preços, e oferta agregada, positivamente inclinada no curto prazo. Na recessão, cabe política fiscal expansionista, cujo efeito pode ser reduzido pelo efeito deslocamento via alta dos juros. No modelo clássico, com preços e salários flexíveis, o produto depende apenas da oferta; com salário nominal rígido, preços e moeda afetam variáveis reais. A CF, no art. 170, VIII, inclui a busca do pleno emprego entre os princípios da ordem econômica.
+Os ciclos econômicos são analisados pela interação entre ==demanda agregada==, negativamente inclinada no plano renda e preços, e ==oferta agregada==, positivamente inclinada no curto prazo. Na recessão, cabe ==política fiscal expansionista==, cujo efeito pode ser reduzido pelo efeito deslocamento via alta dos juros. No modelo clássico, com preços e salários flexíveis, o produto depende apenas da oferta; com salário nominal rígido, preços e moeda afetam variáveis reais. A CF, no art. 170, VIII, inclui a busca do pleno emprego entre os princípios da ordem econômica.
 
 **Tabela comparativa — Modelo clássico x salário nominal rígido**
 
@@ -1001,7 +968,7 @@ Parágrafo único. É assegurado a todos o livre exercício de qualquer atividad
 
 **Resumo teórico**
 
-O modelo IS-LM determina conjuntamente a renda e a taxa de juros: a política fiscal se expressa por gastos e tributos, e a moeda afeta a renda por meio dos juros. Na visão keynesiana, a política fiscal é anticíclica e desloca a demanda agregada. O multiplicador amplia o efeito do gasto autônomo sobre a renda, depende da propensão marginal a consumir e é reduzido pelos vazamentos. O desemprego persistente levou à noção de demanda efetiva, definida pela interseção entre oferta e demanda agregadas.
+O modelo IS-LM determina conjuntamente a renda e a taxa de juros: a política fiscal se expressa por gastos e tributos, e a moeda afeta a renda por meio dos ==juros==. Na visão keynesiana, a política fiscal é anticíclica e desloca a demanda agregada. O ==multiplicador== amplia o efeito do gasto autônomo sobre a renda, depende da ==propensão marginal a consumir== e é reduzido pelos vazamentos. O desemprego persistente levou à noção de demanda efetiva, definida pela interseção entre oferta e demanda agregadas.
 
 **Tabela comparativa — Base de incidência no cálculo da renda**
 
@@ -1047,7 +1014,7 @@ O modelo IS-LM determina conjuntamente a renda e a taxa de juros: a política fi
 
 **Resumo teórico**
 
-Os planos de estabilização mostram a mudança no diagnóstico da inflação brasileira. O Plano Cruzado atacou a inércia inflacionária com congelamento e fim da indexação, sem apostar na contração da demanda. O Bresser e o Verão passaram a reconhecer também o peso do ajuste fiscal e da demanda, embora ainda recorressem a congelamentos. O Plano Collor se destacou pelo bloqueio de ativos financeiros. O Plano Real utilizou a URV e depois passou à emissão do real, seguido de câmbio valorizado.
+Os planos de estabilização mostram a mudança no diagnóstico da inflação brasileira. O ==Plano Cruzado== atacou a inércia inflacionária com congelamento e fim da indexação, sem apostar na contração da demanda. O ==Bresser== e o ==Verão== passaram a reconhecer também o peso do ajuste fiscal e da demanda, embora ainda recorressem a congelamentos. O Plano Collor se destacou pelo bloqueio de ativos financeiros. O Plano Real utilizou a URV e depois passou à emissão do real, seguido de câmbio valorizado.
 
 **Tabela comparativa — Planos, normas e marcas principais**
 
@@ -1093,7 +1060,7 @@ Os planos de estabilização mostram a mudança no diagnóstico da inflação br
 
 **Resumo teórico**
 
-A análise fiscal observa os resultados primário, nominal e operacional e a trajetória da dívida pública. A LC 101 define a responsabilidade fiscal como ação planejada e transparente, com cumprimento de metas de resultado e respeito a limites, inclusive de dívida e operações de crédito. Cumprir metas não basta para a sustentabilidade intertemporal, que depende também da dívida, do crescimento e do custo de financiamento. Na leitura dos resultados, é preciso considerar o efeito do ciclo econômico e da inflação. Também se deve separar a política fiscal (gastos e tributos) da política monetária (moeda e juros).
+A análise fiscal observa os resultados ==primário==, ==nominal== e operacional e a trajetória da ==dívida pública==. A LC 101 define a responsabilidade fiscal como ação planejada e transparente, com cumprimento de metas de resultado e respeito a limites, inclusive de dívida e operações de crédito. Cumprir metas não basta para a sustentabilidade intertemporal, que depende também da dívida, do crescimento e do custo de financiamento. Na leitura dos resultados, é preciso considerar o efeito do ciclo econômico e da inflação. Também se deve separar a política fiscal (gastos e tributos) da política monetária (moeda e juros).
 
 **Tabela comparativa — Política fiscal x política monetária**
 
@@ -1223,7 +1190,7 @@ VII - a concessão ou utilização de créditos ilimitados;
 
 **Resumo teórico**
 
-As regras fiscais limitam o endividamento e a despesa e exigem planejamento com metas. A regra de ouro (art. 167, III, da CF) veda operações de crédito acima das despesas de capital, salvo créditos suplementares ou especiais com finalidade precisa aprovados por maioria absoluta. Na LC 101, o Anexo de Metas Fiscais integra o projeto de LDO, e o risco de descumprir as metas leva à limitação de empenho (art. 9º). A renúncia de receita (art. 14) e o aumento de despesa (art. 16) exigem estimativa de impacto no exercício de início e nos dois seguintes. Atenção: o § 3º do art. 9º traz remissão à ADI 2238; por informação externa ao material fornecido, o STF o declarou inconstitucional, portanto revise as questões que o tratam como aplicável.
+As regras fiscais limitam o endividamento e a despesa e exigem planejamento com metas. A ==regra de ouro== (art. 167, III, da CF) veda operações de crédito acima das ==despesas de capital==, salvo créditos suplementares ou especiais com finalidade precisa aprovados por maioria absoluta. Na LC 101, o ==Anexo de Metas Fiscais== integra o projeto de LDO, e o risco de descumprir as metas leva à limitação de empenho (art. 9º). A renúncia de receita (art. 14) e o aumento de despesa (art. 16) exigem estimativa de impacto no exercício de início e nos dois seguintes. Atenção: o § 3º do art. 9º traz remissão à ADI 2238; por informação externa ao material fornecido, o STF o declarou inconstitucional, portanto revise as questões que o tratam como aplicável.
 
 **Tabela comparativa — Renúncia de receita x aumento de despesa**
 
@@ -1529,7 +1496,7 @@ II - desapropriação de imóveis urbanos a que se refere o § 3ºdo art. 182 da
 
 **Art. 9 · LC 101**
 
-**Art. 9º** Se verificado, ao final de um bimestre, que a realização da receita poderá não comportar o cumprimento das metas de ==resultado primário== ou nominal estabelecidas no ==Anexo de Metas Fiscais==, os Poderes e o ==Ministério Público== promoverão, por ato próprio e nos montantes necessários, nos trinta dias subseqüentes, ==limitação de empenho== e movimentação financeira, segundo os critérios fixados pela lei de diretrizes orçamentárias.
+**Art. 9º** Se verificado, ao final de um bimestre, que a realização da receita poderá não comportar o cumprimento das metas de ==resultado primário== ou nominal estabelecidas no ==Anexo de Metas Fiscais==, os Poderes e o ==Ministério Público== promoverão, por ato próprio e nos montantes necessários, nos trinta dias subseqüentes, limitação de empenho e movimentação financeira, segundo os critérios fixados pela lei de diretrizes orçamentárias.
 
 § 1º No caso de restabelecimento da receita prevista, ainda que parcial, a recomposição das dotações cujos empenhos foram limitados dar-se-á de forma proporcional às reduções efetivadas.
 
@@ -1720,7 +1687,7 @@ V - refinanciamento da dívida mobiliária: emissão de títulos para pagamento 
 
 **Resumo teórico**
 
-Musgrave atribui ao Estado três funções: alocativa, distributiva e estabilizadora. A função alocativa corrige falhas de mercado e provê bens e serviços, sobretudo os bens públicos que o mercado não oferta adequadamente. Justificam a intervenção, entre outras, externalidades, monopólio natural e falhas de informação. A alocação de recursos deve conciliar eficiência, eficácia e equidade.
+Musgrave atribui ao Estado três funções: ==alocativa==, distributiva e estabilizadora. A função alocativa corrige ==falhas de mercado== e provê bens e serviços, sobretudo os ==bens públicos== que o mercado não oferta adequadamente. Justificam a intervenção, entre outras, externalidades, monopólio natural e falhas de informação. A alocação de recursos deve conciliar eficiência, eficácia e equidade.
 
 **Tabela comparativa — Funções do Estado segundo Musgrave**
 
@@ -1774,7 +1741,7 @@ Musgrave atribui ao Estado três funções: alocativa, distributiva e estabiliza
 
 **Resumo teórico**
 
-A função distributiva ajusta a distribuição de renda e riqueza, pois o mercado não gera, por si, um resultado justo ou equitativo. Atua sobre a renda originária do mercado por meio de tributos, transferências e subsídios. Alinha-se ao objetivo do art. 3º, III, da CF de erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais. No art. 153 da CF, o imposto de renda deve observar a progressividade, além da generalidade e da universalidade.
+A função ==distributiva== ajusta a distribuição de renda e riqueza, pois o mercado não gera, por si, um resultado justo ou equitativo. Atua sobre a renda originária do mercado por meio de ==tributos==, ==transferências== e subsídios. Alinha-se ao objetivo do art. 3º, III, da CF de erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais. No art. 153 da CF, o imposto de renda deve observar a progressividade, além da generalidade e da universalidade.
 
 **Tabela comparativa — É função distributiva?**
 
@@ -1940,7 +1907,7 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo cont
 
 **Resumo teórico**
 
-A função estabilizadora busca pleno emprego, estabilidade de preços e crescimento, suavizando o ciclo econômico. Cabe ao Estado, pois não se pode confiar no autoajuste do mercado diante da rigidez de preços e salários. Atua por políticas anticíclicas, fiscais e monetárias. Conta também com estabilizadores automáticos, que operam sem nova decisão discricionária.
+A função ==estabilizadora== busca pleno emprego, estabilidade de preços e crescimento, suavizando o ciclo econômico. Cabe ao Estado, pois não se pode confiar no autoajuste do mercado diante da rigidez de preços e salários. Atua por ==políticas anticíclicas==, fiscais e monetárias. Conta também com ==estabilizadores automáticos==, que operam sem nova decisão discricionária.
 
 **Tabela comparativa — Atuação conforme a fase do ciclo**
 
@@ -1983,7 +1950,7 @@ A função estabilizadora busca pleno emprego, estabilidade de preços e crescim
 
 **Resumo teórico**
 
-A receita pública classifica-se em duas categorias econômicas: Receitas Correntes e Receitas de Capital (Lei 4.320, art. 11). São correntes as receitas tributária, de contribuições, patrimonial, agropecuária, industrial, de serviços e outras, além dos recursos de outras pessoas de direito público ou privado destinados a Despesas Correntes. São de capital as provenientes de constituição de dívidas, da conversão em espécie de bens e direitos, dos recursos destinados a Despesas de Capital e do superávit do Orçamento Corrente. Tributo é receita derivada instituída pelas entidades de direito público, compreendendo impostos, taxas e contribuições (art. 9º).
+A receita pública classifica-se em duas categorias econômicas: ==Receitas Correntes== e ==Receitas de Capital== (Lei 4.320, art. 11). São correntes as receitas tributária, de contribuições, patrimonial, agropecuária, industrial, de serviços e outras, além dos recursos de outras pessoas de direito público ou privado destinados a ==Despesas Correntes==. São de capital as provenientes de constituição de dívidas, da conversão em espécie de bens e direitos, dos recursos destinados a Despesas de Capital e do superávit do Orçamento Corrente. Tributo é receita derivada instituída pelas entidades de direito público, compreendendo impostos, taxas e contribuições (art. 9º).
 
 **Tabela comparativa — Receitas Correntes x Receitas de Capital (Lei 4.320, art. 11)**
 
@@ -2044,7 +2011,7 @@ A receita pública classifica-se em duas categorias econômicas: Receitas Corren
 
 **Art. 9 · Lei 4.320**
 
-**Art. 9º** ==Tributo== é a ==receita derivada== instituída pelas entidades de direito público, compreendendo os ==impostos==, as taxas e ==contribuições== nos têrmos da Constituição e das leis vigentes em matéria financeira, destinando-se o seu produto ao custeio de atividades gerais ou específicas exercidas por essas entidades (Veto rejeitado no DOU, de 5.5.1964)
+**Art. 9º** ==Tributo== é a ==receita derivada== instituída pelas entidades de direito público, compreendendo os ==impostos==, as taxas e contribuições nos têrmos da Constituição e das leis vigentes em matéria financeira, destinando-se o seu produto ao custeio de atividades gerais ou específicas exercidas por essas entidades (Veto rejeitado no DOU, de 5.5.1964)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -2098,7 +2065,7 @@ A receita pública classifica-se em duas categorias econômicas: Receitas Corren
 
 **Resumo teórico**
 
-O financiamento tributário afeta preços, quantidades e bem-estar: em geral, tributos distorcem decisões e geram peso morto, uma perda de excedente além da receita arrecadada, o que cria o trade-off entre eficiência e equidade. A elasticidade importa: com demanda inelástica, a quantidade varia pouco e o aumento do imposto eleva a receita. Com oferta perfeitamente elástica, o produtor repassa todo o tributo ao consumidor. O subsídio em concorrência perfeita eleva os excedentes de consumidores e produtores, mas a avaliação do bem-estar total deve considerar também o custo para o governo.
+O financiamento tributário afeta preços, quantidades e bem-estar: em geral, tributos distorcem decisões e geram ==peso morto==, uma perda de excedente além da receita arrecadada, o que cria o trade-off entre ==eficiência== e equidade. A elasticidade importa: com demanda inelástica, a quantidade varia pouco e o aumento do imposto eleva a receita. Com oferta perfeitamente elástica, o produtor repassa todo o tributo ao consumidor. O ==subsídio== em concorrência perfeita eleva os excedentes de consumidores e produtores, mas a avaliação do bem-estar total deve considerar também o custo para o governo.
 
 **Tabela comparativa — Tributo por unidade x tributo lump-sum**
 
@@ -2142,7 +2109,7 @@ O financiamento tributário afeta preços, quantidades e bem-estar: em geral, tr
 
 **Resumo teórico**
 
-A tributação financia o Estado e também afeta a distribuição de renda, avaliada pela equidade e pela progressividade. Pelo princípio do benefício, paga-se conforme o proveito obtido dos bens públicos; pelo da capacidade de pagamento, quem pode mais paga mais. Tributos indiretos, sobre o consumo, tendem a ser regressivos, e a estrutura tributária brasileira, concentrada no consumo, é regressiva. A incidência econômica pode diferir da legal, pois o ônus pode ser transferido a outros agentes.
+A tributação financia o Estado e também afeta a distribuição de renda, avaliada pela ==equidade== e pela ==progressividade==. Pelo princípio do benefício, paga-se conforme o proveito obtido dos bens públicos; pelo da capacidade de pagamento, quem pode mais paga mais. Tributos indiretos, sobre o consumo, tendem a ser ==regressivos==, e a estrutura tributária brasileira, concentrada no consumo, é regressiva. A incidência econômica pode diferir da legal, pois o ônus pode ser transferido a outros agentes.
 
 **Tabela comparativa — Equidade horizontal x equidade vertical**
 
