@@ -3301,10 +3301,10 @@ body:not(.theme-light) .busca-geral-li:hover, body:not(.theme-light) .busca-gera
 .pdfa-hl{ pointer-events:none; } .pdfa-m{ position:absolute; mix-blend-mode:multiply; opacity:.6; }
 .pdfa-txt{ line-height:1; overflow:hidden; } .pdfa-txt span,.pdfa-txt br{ color:transparent !important; position:absolute; white-space:pre; transform-origin:0 0; cursor:text; }
 .pdfa-txt ::selection{ background:rgba(30,100,220,.35); }
-.pdfa-top{ pointer-events:none; } .pdfa[data-f="pen"] .pdfa-top,.pdfa[data-f="tx"] .pdfa-top{ pointer-events:auto; cursor:crosshair; touch-action:none; }
-.pdfa[data-f="pen"] .pdfa-txt,.pdfa[data-f="tx"] .pdfa-txt{ pointer-events:none; }
+.pdfa-top{ pointer-events:none; } .pdfa[data-f="pen"] .pdfa-top,.pdfa[data-f="tx"] .pdfa-top,.pdfa[data-f="sh"] .pdfa-top,.pdfa[data-f="nt"] .pdfa-top,.pdfa[data-f="st"] .pdfa-top{ pointer-events:auto; cursor:crosshair; touch-action:none; }
+.pdfa[data-f="pen"] .pdfa-txt,.pdfa[data-f="tx"] .pdfa-txt,.pdfa[data-f="sh"] .pdfa-txt,.pdfa[data-f="nt"] .pdfa-txt,.pdfa[data-f="st"] .pdfa-txt{ pointer-events:none; }
 .pdfa[data-f="er"] .pdfa-top,.pdfa[data-f="er"] .pdfa-hl{ pointer-events:auto; } .pdfa[data-f="er"] [data-id]{ cursor:pointer; outline:1px dashed #c62828; }
-.pdfa-sv{ position:absolute; inset:0; width:100%; height:100%; pointer-events:none; overflow:visible; } .pdfa[data-f="er"] .pdfa-sv polyline{ pointer-events:stroke; cursor:pointer; }
+.pdfa-sv{ position:absolute; inset:0; width:100%; height:100%; pointer-events:none; overflow:visible; } .pdfa[data-f="er"] .pdfa-sv polyline,.pdfa[data-f="er"] .pdfa-sv line,.pdfa[data-f="er"] .pdfa-sv rect,.pdfa[data-f="er"] .pdfa-sv ellipse{ pointer-events:stroke; cursor:pointer; }
 .pdfa-tx{ position:absolute; white-space:pre-wrap; line-height:1.15; font-family:Helvetica,Arial,sans-serif; pointer-events:auto; } .pdfa-tx-ed{ outline:1px dashed #1d3f6e; min-width:30px; background:rgba(255,255,255,.7); }
 /* tela "Entrando na sua conta…": barra de progresso que avança até ~90% enquanto a nuvem vincula a conta */
 .entrando-conta{ padding:60px 24px; text-align:center; font-family:var(--font-mono); font-size:13px; color:#7f8fa8; }
@@ -3338,3 +3338,31 @@ body:not(.theme-light) .ap-atualizar{ color:#ffd98a; background:rgba(224,162,42,
 
 /* botão Apostila esmaecido: apostila ainda sem seção para algum item do edital em uso (selo "Atualizar de acordo com o edital" ao lado) */
 .ap-link.ap-bloq,.ap-link.ap-bloq:hover{ opacity:.45; cursor:not-allowed; transform:none; box-shadow:none; filter:grayscale(.6); background:linear-gradient(180deg,#3d86d4,#2c66ad); border-color:#2f6fb5; }
+
+/* apostila em PDF: sublinhado, tachado, nota adesiva, carimbo, barra agrupada e organização das páginas */
+.pdfa{ position:relative; }
+.pdfa-m.pdfa-u,.pdfa-m.pdfa-s{ mix-blend-mode:normal; opacity:1; }
+.pdfa-nt{ position:absolute; box-sizing:border-box; padding:3px 4px; line-height:1.2; color:#222; white-space:pre-wrap; word-break:break-word; border:1px solid rgba(0,0,0,.3); box-shadow:1px 2px 4px rgba(0,0,0,.35); font-family:Helvetica,Arial,sans-serif; pointer-events:auto; }
+.pdfa-nt.pdfa-tx-ed{ outline:1px dashed #1d3f6e; min-height:1.4em; }
+.pdfa-k{ line-height:1; font-weight:700; user-select:none; }
+.pdfa-tit{ font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:#5a6677; margin-left:6px; }
+.pdfa-sel{ font:inherit; font-size:13px; padding:4px 5px; border:1px solid #b9c1cc; border-radius:6px; background:#fff; color:#1d2633; max-width:130px; }
+.pdfa-esp-g[hidden]{ display:none !important; }
+.pdfa-org{ position:absolute; inset:0; z-index:6; display:flex; flex-direction:column; background:#1b2128; color:#e7ebee; }
+.pdfa-org-top{ display:flex; flex-wrap:wrap; align-items:center; gap:8px; padding:8px 10px; background:#f1f3f6; color:#1d2633; border-bottom:1px solid #cfd5dd; }
+.pdfa-org-aj{ font-size:12px; color:#4a5565; flex:1 1 220px; }
+.pdfa-org-grade{ flex:1; min-height:0; overflow:auto; display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:10px; padding:12px; align-content:start; }
+.pdfa-oc{ background:#27303a; border:1px solid #3b4654; border-radius:8px; padding:8px; display:flex; flex-direction:column; align-items:center; gap:6px; }
+.pdfa-oc.del{ opacity:.45; outline:2px dashed #e57373; }
+.pdfa-oc-img{ width:100%; height:150px; display:flex; align-items:center; justify-content:center; overflow:hidden; background:#fff; border-radius:4px; }
+.pdfa-oc-img img{ max-height:140px; max-width:100%; transition:transform .15s; }
+.pdfa-oc-n{ font-size:12px; text-align:center; }
+.pdfa-oc-bt{ display:flex; flex-wrap:wrap; gap:4px; justify-content:center; }
+.pdfa-oc-bt button{ font:inherit; font-size:13px; padding:3px 7px; border:1px solid #6b7889; border-radius:6px; background:#34404d; color:#e7ebee; cursor:pointer; }
+.pdfa-oc-bt input{ width:48px; font-size:12px; padding:2px 3px; }
+
+/* janela independente da apostila (?apostila=...&solo=1): só o PDF e as ferramentas, em tela cheia */
+body.apostila-solo > *:not(#ap-pop):not(script):not(style){ display:none !important; }
+body.apostila-solo .ap-pop{ background:#12171b; padding:0; }
+body.apostila-solo .ap-pop-cx{ width:100vw !important; height:100vh !important; max-height:100vh; border-radius:0; resize:none; }
+body.apostila-solo [data-ap-max], body.apostila-solo [data-ap-janela]{ display:none; }
