@@ -51,6 +51,8 @@ try{
     });
   }
 }catch(_){}
+// cartões de teoria em figura (~3 MB, js/teoria-cartoes-*.js): saíram do index.html para não atrasar a abertura; carregam em segundo plano logo depois de a tela abrir
+try{ window.addEventListener('load', ()=>{ setTimeout(()=>{ try{ cartoesCarregarTudo(); }catch(_){} }, 600); }); }catch(_){}
 /* ---- app instalável (PWA) e atualização ---- */
 window.addEventListener('beforeinstallprompt', e=>{ e.preventDefault(); window.__PROMPT_INSTALAR = e; try{ if(APP_INICIADO) render(); }catch(_){} });
 window.addEventListener('appinstalled', ()=>{ window.__PROMPT_INSTALAR = null; try{ render(); }catch(_){} });

@@ -145,3 +145,55 @@ function cartaoResolucaoHtml(q){
     ${altsJustificadasHtml(q)}
   </section>`;
 }
+
+/* Carga sob demanda dos cartões (usuário, 22/12/2026: o site estava lento ao iniciar): os 30 arquivos js/teoria-cartoes-*.js somam ~3 MB e eram baixados
+   ANTES de a tela abrir. Agora só este arquivo (funções + cartões-base) é síncrono; os demais carregam em segundo plano logo depois de a tela abrir
+   (init.js chama cartoesCarregarTudo), na ORDEM da lista abaixo (a busca devolve o primeiro cartão que casa). Arquivo novo = acrescentar o nome aqui;
+   tests/geral.test.js confere que a lista e a pasta js/ são iguais. */
+const CARTOES_ARQUIVOS = [
+  "teoria-cartoes-trib-1.js",
+  "teoria-cartoes-trib-2.js",
+  "teoria-cartoes-trib-3.js",
+  "teoria-cartoes-trib-4.js",
+  "teoria-cartoes-trib-5.js",
+  "teoria-cartoes-trib-6.js",
+  "teoria-cartoes-trib-7.js",
+  "teoria-cartoes-stf.js",
+  "teoria-cartoes-ext.js",
+  "teoria-cartoes-ad.js",
+  "teoria-cartoes-ad2.js",
+  "teoria-cartoes-cdf.js",
+  "teoria-cartoes-civil.js",
+  "teoria-cartoes-civil-ext.js",
+  "teoria-cartoes-rju.js",
+  "teoria-cartoes-ps.js",
+  "teoria-cartoes-pdpm.js",
+  "teoria-cartoes-cf.js",
+  "teoria-cartoes-adm.js",
+  "teoria-cartoes-prev.js",
+  "teoria-cartoes-in5.js",
+  "teoria-cartoes-d44.js",
+  "teoria-cartoes-ctr.js",
+  "teoria-cartoes-l14.js",
+  "teoria-cartoes-lo.js",
+  "teoria-cartoes-afo.js",
+  "teoria-cartoes-l84.js",
+  "teoria-cartoes-lgpd.js",
+  "teoria-cartoes-lodf.js",
+  "teoria-cartoes-ri.js"
+];
+let CARTOES_PROMESSA = null;
+function cartoesCarregarTudo(){
+  if(CARTOES_PROMESSA) return CARTOES_PROMESSA;
+  const v = ((window.__TCDF_BUILD__||{}).versao||'');
+  CARTOES_PROMESSA = Promise.all(CARTOES_ARQUIVOS.map(f => new Promise(ok => {
+    const sc = document.createElement('script'); sc.src = 'js/' + f + (v ? '?v=' + v : '');
+    sc.async = false;                       // baixa em paralelo, mas executa na ordem em que foi inserido
+    sc.onload = ok; sc.onerror = () => ok();      // um arquivo que falhe não derruba os outros
+    document.head.appendChild(sc);
+  }))).then(() => {
+    // a questão aberta enquanto os cartões chegavam já mostrou a resolução em figura: redesenha uma vez (sem mexer em edição ou pop-up abertos)
+    try{ if(STATE.quiz && !(typeof edicaoAtual !== 'undefined' && edicaoAtual) && !document.querySelector('.lei-modal:not([hidden])')) render(); }catch(_){}
+  });
+  return CARTOES_PROMESSA;
+}
