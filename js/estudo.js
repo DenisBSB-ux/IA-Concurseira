@@ -24,25 +24,17 @@ function btnBarra(id, ico, rotulo, o={}){
   const dica = o.atalho ? `${rotulo} (${o.atalho})` : rotulo;
   return `<button type="button" class="icon-btn${o.ligado?' btn-em-uso':''}${o.bloq?' btn-bloq':''}" id="${id}" aria-label="${esc(rotulo)}" title="${esc(dica)}"${o.ligado!==undefined?` aria-pressed="${o.ligado?'true':'false'}"`:''}${o.off?' disabled':(o.bloq?' aria-disabled="true"':'')}>${icoSvg(ico)}</button>`;
 }
-// marcas por questão: Estudar (teoria) = precisa estudar a matéria, Revisar (matéria) = ler o resumo ou o mapa mental, Concluído = só responder questões; dados usados na Reta Final
+// marcas por questão = nível de conhecimento: Baixo (chute) = precisa estudar a matéria (n:'teoria'), Médio (revisar) = ler o resumo ou o mapa mental, Alto (concluído) = só responder questões; as chaves n não mudam (dados da Reta Final)
 const ESTUDO_MARCAS = [
-  { n:'teoria',  ico:'📚', rot:'Estudar (teoria)',  dica:'Precisa estudar a matéria (teoria) antes de avançar' },
-  { n:'revisar', ico:'🔁', rot:'Revisar (matéria)', dica:'Precisa ler o resumo ou o mapa mental' },
-  { n:'avancar', ico:'✅', rot:'Concluído', dica:'Está dominada: só responder questões' }
+  { n:'teoria',  ico:'📚', rot:'Baixo (chute)',  dica:'Nível baixo (chute): precisa estudar a matéria (teoria) antes de avançar' },
+  { n:'revisar', ico:'🔁', rot:'Médio (revisar)', dica:'Nível médio: precisa ler o resumo ou o mapa mental' },
+  { n:'avancar', ico:'✅', rot:'Alto (concluído)', dica:'Nível alto: está dominada, só responder questões' }
 ];
-// com a marca pendente, as três opções saem da página e viram a badge flutuante (estudoFlutuanteHtml); depois de marcar, voltam para a página (para trocar ou desmarcar)
-function estudoSegHtml(materiaKey, uid){
-  if(avancoBloqueado()) return '';
-  const atual = estudoMarca(materiaKey, uid);
-  return `<div class="estudo-seg" role="group" aria-label="Como estudar esta questão">` + ESTUDO_MARCAS.map(m =>
-    `<button type="button" class="estudo-btn estudo-${m.n}${atual===m.n?' ativo':''}" data-estudo-marca="${m.n}" data-uid="${esc(uid)}" aria-pressed="${atual===m.n?'true':'false'}" title="${esc(m.dica)}${atual===m.n?' (clique para desmarcar)':''}"><span aria-hidden="true">${m.ico}</span> ${m.rot}</button>`
-  ).join('') + `</div>`;
-}
-// badge flutuante (usuário, 22/12/2026): ao responder, as três opções ficam fixas na tela, onde quer que a rolagem esteja, até o usuário escolher uma
+// badge flutuante (usuário, 22/12/2026): surge só depois de responder e some quando o usuário escolhe o nível de conhecimento; não há mais a faixa embaixo das alternativas
 function estudoFlutuanteHtml(materiaKey, uid){
   if(!avancoBloqueado()) return '';
-  return `<div class="estudo-flutua" id="estudo-flutua" role="group" aria-label="Escolha como estudar esta questão para continuar">
-    <span class="estudo-flutua-tit">Como estudar esta questão?<small>Escolha uma opção para ir à próxima</small></span>
+  return `<div class="estudo-flutua" id="estudo-flutua" role="group" aria-label="Escolha o nível de conhecimento desta questão para continuar">
+    <span class="estudo-flutua-tit">Nível de conhecimento?<small>Escolha para ir à próxima questão</small></span>
     <span class="estudo-flutua-op">` + ESTUDO_MARCAS.map(m =>
     `<button type="button" class="estudo-btn estudo-${m.n}" data-estudo-marca="${m.n}" data-uid="${esc(uid)}" aria-pressed="false" title="${esc(m.dica)}"><span aria-hidden="true">${m.ico}</span> ${esc(m.rot)}</button>`
   ).join('') + `</span></div>`;
@@ -244,7 +236,6 @@ function renderQuiz(){
           </div>
         </div>
         <div class="answers">${optionsHtml}</div>
-        ${q.t ? estudoSegHtml(quiz.materia, uidAtual) : ''}
       </div>
       <div class="case-col-right">
         ${revelado ? renderResolucao(q, resposta, quiz) : renderResolucaoPlaceholder(q)}
@@ -522,10 +513,10 @@ function renderResolucao(q, resposta, quiz){
     ${(edicaoAtual===q.uid || typeof cartaoComparativoHtml!=='function') ? '' : cartaoComparativoHtml(q, resposta && resposta.picked)}
 `)}
   </div>
-  ${(() => { const bl = avancoBloqueado(), dica = bl ? ' disabled title="Escolha Estudar (teoria), Revisar (matéria) ou Concluído para continuar"' : '';
+  ${(() => { const bl = avancoBloqueado(), dica = bl ? ' disabled title="Escolha o nível de conhecimento (Baixo, Médio ou Alto) para continuar"' : '';
     return temProxima ? `<button class="btn btn-gold btn-sm" id="btn-proxima-rapida"${dica} style="margin-top:16px;width:100%;justify-content:center;">Próxima questão ⏩</button>`
     : (proximaNaoRespondidaIdx>=0 ? `<button class="btn btn-gold btn-sm" data-jump="${proximaNaoRespondidaIdx}"${dica} style="margin-top:16px;width:100%;justify-content:center;">Ir para questão ${proximaNaoRespondidaIdx+1} (não respondida) ⏩</button>`
-    : (bl ? `<button class="btn btn-gold btn-sm" disabled title="Escolha Estudar (teoria), Revisar (matéria) ou Concluído para finalizar" style="margin-top:16px;width:100%;justify-content:center;">Finalizar simulado</button>` : '')); })()}
+    : (bl ? `<button class="btn btn-gold btn-sm" disabled title="Escolha o nível de conhecimento (Baixo, Médio ou Alto) para finalizar" style="margin-top:16px;width:100%;justify-content:center;">Finalizar simulado</button>` : '')); })()}
   `;
 }
 
@@ -558,7 +549,7 @@ function pickAnswer(opt, uidClicado){
 
 
 
-// só se passa à próxima questão depois de escolher Estudar (teoria), Revisar (matéria) ou Concluído na questão já respondida
+// só se passa à próxima questão depois de escolher o nível de conhecimento (Baixo/Médio/Alto) na questão já respondida
 // (voltar continua livre; simulado reaberto/revisão não exige a marca)
 function avancoBloqueado(){
   const q = STATE.quiz;
@@ -566,11 +557,10 @@ function avancoBloqueado(){
   const uid = q.queue[q.idx];
   return !!(uid && q.respostas && q.respostas[uid] && !estudoMarca(q.materia, uid));
 }
-// avanço travado até escolher Estudar/Revisar/Concluído: leva o olhar às três opções e destaca (antes o clique não fazia nada e não dizia por quê)
+// avanço travado até escolher o nível de conhecimento: destaca a badge flutuante (antes o clique não fazia nada e não dizia por quê)
 function avisarAvancoBloqueado(){
   try{
-    const seg = document.getElementById('estudo-flutua') || document.querySelector('.estudo-seg'); if(!seg) return;
-    if(seg.id !== 'estudo-flutua') seg.scrollIntoView({ block:'center', behavior:'smooth' });      // a badge flutuante já está à vista
+    const seg = document.getElementById('estudo-flutua'); if(!seg) return;
     seg.classList.remove('estudo-chama'); void seg.offsetWidth; seg.classList.add('estudo-chama');
     setTimeout(()=>seg.classList.remove('estudo-chama'), 1600);
   }catch(_){}
