@@ -3392,3 +3392,6 @@ body.theme-light .estudo-flutua .estudo-btn{ border-color:rgba(0,0,0,.25); backg
 @keyframes estudoChamaF{ 0%,100%{ transform:translateX(-50%); } 25%{ transform:translateX(calc(-50% - 6px)); } 75%{ transform:translateX(calc(-50% + 6px)); } }
 @media (max-width:700px){ .estudo-flutua{ bottom:84px; padding:8px 12px; } .estudo-flutua .estudo-btn{ font-size:14px; padding:7px 12px; } }
 
+/* leitura × edição da apostila em PDF (usuário, 22/12/2026): em leitura só ficam ✏️ Editar, zoom e página; as ferramentas aparecem ao editar */
+.pdfa-leitura .pdfa-bar > :not(.pdfa-dir):not(.pdfa-msg){ display:none; }
+.pdfa-bt.pdfa-ed{ font-weight:700; } .pdfa-bt.pdfa-ed.on{ background:#1f4e8c; color:#fff; border-color:#1f4e8c; }

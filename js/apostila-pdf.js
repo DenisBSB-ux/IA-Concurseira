@@ -21,7 +21,11 @@ async function pdfaLibs(){ await pdfaScript(PDFA_JS, PDFA_JS_SRI, () => window.p
 
 /* ---------- guardar / ler as marcas ---------- */
 function pdfaChave(){ return 'tcdf-apostila-pdf:' + PDFA.url; }
-function pdfaLer(){ try{ const v = JSON.parse(localStorage.getItem(pdfaChave()) || 'null'); return v && Array.isArray(v.marks) ? v.marks : null; }catch(_){ return null; } }
+/* Revisão do PDF (usuário, 22/12/2026): a apostila regerada muda o layout e as marcas salvas (coordenadas relativas por página) ficam fora do lugar. O cadastro da apostila
+   (js/apostilas-dados.js) traz "rev" a cada geração; marca salva sem a mesma "rev" é descartada (cópia em tcdf-apostila-pdf-bak:<url>) no aparelho e na nuvem. Sem "rev" no cadastro, nada é descartado. */
+function pdfaDescartar(v){ try{ localStorage.setItem('tcdf-apostila-pdf-bak:' + PDFA.url, JSON.stringify(v)); localStorage.removeItem(pdfaChave()); }catch(_){} PDFA.descartou = true; pdfaNuvem('gravar', null); }
+function pdfaSalvo(){ try{ const v = JSON.parse(localStorage.getItem(pdfaChave()) || 'null'); if(!v) return null; if(PDFA.rev && v.rev !== PDFA.rev){ pdfaDescartar(v); return null; } return v; }catch(_){ return null; } }
+function pdfaLer(){ const v = pdfaSalvo(); return v && Array.isArray(v.marks) ? v.marks : null; }
 async function pdfaNuvem(acao, valor){
   try{
     if(typeof fbDb === 'undefined' || !fbDb || !STATE.syncCode) return null;
@@ -33,10 +37,18 @@ async function pdfaNuvem(acao, valor){
     return true;
   }catch(e){ console.warn('Apostila PDF: nuvem indisponível', e); return null; }
 }
+/* modo leitura × edição (usuário, 22/12/2026): a apostila abre só para ler; ✏️ Editar mostra a barra e liga as ferramentas; 💾 Salvar ou ✔ Concluir edição voltam à leitura (o arquivo continua aberto) */
+function pdfaModo(edit){
+  if(!edit && PDFA.ferr) PDFA.ferrEdit = PDFA.ferr;
+  PDFA.edit = !!edit; if(!PDFA.vista) return;
+  PDFA.vista.classList.toggle('pdfa-leitura', !edit);
+  const bt = PDFA.vista.querySelector('[data-pdfa="editar"]'); if(bt){ bt.textContent = edit ? '✔ Concluir edição' : '✏️ Editar'; bt.classList.toggle('on', !!edit); }
+  pdfaFerramenta(edit ? (PDFA.ferrEdit || 'hl') : '');
+}
 function pdfaMsg(t){ const m = document.getElementById('pdfa-msg'); if(m) m.textContent = t; }
-function pdfaLerOrg(){ try{ const v = JSON.parse(localStorage.getItem(pdfaChave()) || 'null'); return v && Array.isArray(v.org) ? v.org : null; }catch(_){ return null; } }
+function pdfaLerOrg(){ const v = pdfaSalvo(); return v && Array.isArray(v.org) ? v.org : null; }
 function pdfaSalvar(agora){
-  const json = (PDFA.marks.length || PDFA.org) ? JSON.stringify({ v: 2, marks: PDFA.marks, org: PDFA.org }) : null;
+  const json = (PDFA.marks.length || PDFA.org) ? JSON.stringify({ v: 2, rev: PDFA.rev || '', marks: PDFA.marks, org: PDFA.org }) : null;
   try{ if(json) localStorage.setItem(pdfaChave(), json); else localStorage.removeItem(pdfaChave()); }catch(_){ pdfaMsg('Não foi possível salvar neste aparelho.'); return; }
   pdfaMsg(json ? (agora ? 'Salvando na nuvem…' : 'Salvo neste aparelho…') : 'Sem anotações.');
   clearTimeout(PDFA.tNuvem);
@@ -256,7 +268,7 @@ function pdfaBarraHtml(){
     <span class="pdfa-grp pdfa-tit">Desenho</span><span class="pdfa-grp">${f('pen', '✏️ Caneta', 'Desenhar à mão livre')}${f('sh', '▭ Forma', 'Arraste na página para desenhar a forma escolhida')}${selF}${f('nt', '📝 Nota', 'Clique na página para escrever uma nota adesiva')}${f('st', '★ Carimbo', 'Clique na página para carimbar')}${selC}${f('er', '🧽 Apagar', 'Clique numa marca para apagar')}</span>
     <span class="pdfa-pal pdfa-grp"></span>${esp}${b('grifar', '🖍 Aplicar à seleção', 'Aplica a ferramenta ao texto selecionado (use no celular)')}
     <span class="pdfa-grp pdfa-tit">Arquivo</span><span class="pdfa-grp">${b('desfazer', '↩ Desfazer', 'Desfazer a última marca (Ctrl+Z)')}${b('refazer', '↪ Refazer', 'Refazer a marca desfeita (Ctrl+Y)')}${b('salvar', '💾 Salvar', 'Salvar agora no aparelho e na nuvem (também salva sozinho a cada marca)')}${b('baixar', '⬇ PDF anotado', 'Baixar o PDF com as marcas e a organização das páginas')}${b('paginas', '📄 Páginas', 'Girar, excluir e reordenar páginas (vale para o PDF baixado)')}</span>
-    <span class="pdfa-grp pdfa-dir"><button type="button" class="pdfa-bt" data-pdfa="menos" title="Diminuir">−</button><span id="pdfa-zoom" class="pdfa-z">100%</span><button type="button" class="pdfa-bt" data-pdfa="mais" title="Aumentar">+</button>
+    <span class="pdfa-grp pdfa-dir"><button type="button" class="pdfa-bt pdfa-ed" data-pdfa="editar" title="Mostrar ou esconder as ferramentas de edição direta no PDF">✏️ Editar</button><button type="button" class="pdfa-bt" data-pdfa="menos" title="Diminuir">−</button><span id="pdfa-zoom" class="pdfa-z">100%</span><button type="button" class="pdfa-bt" data-pdfa="mais" title="Aumentar">+</button>
     <input id="pdfa-pg" class="pdfa-pg-in" type="number" min="1" value="1" aria-label="Página"><span id="pdfa-tot" class="pdfa-z">/ 1</span></span><span id="pdfa-msg" class="pdfa-msg" role="status"></span></div>`;
 }
 /* ---------- organizar páginas (grade de miniaturas) ---------- */
@@ -302,9 +314,9 @@ async function pdfaAbrir(box, a, i){
   const fr = box.querySelector('.ap-pop-fr'), cx = box.querySelector('.ap-pop-cx'); if(!fr || !cx || !a.url) return;
   try{ await pdfaLibs(); }catch(e){ console.warn(e); return; }      // sem a biblioteca, fica o PDF do navegador
   if(!document.body.contains(box)) return;
-  Object.assign(PDFA, { url: a.url, i, doc: null, bytes: null, zoom: 1, ferr: 'hl', n: 0 });
+  Object.assign(PDFA, { url: a.url, i, doc: null, bytes: null, zoom: 1, ferr: '', n: 0, edit: false, rev: a.rev || '', descartou: false });
   PDFA.marks = pdfaLer() || []; PDFA.org = pdfaLerOrg(); PDFA.refazer = []; PDFA.thumbs = {}; PDFA.orgTmp = null;
-  const vista = document.createElement('div'); vista.className = 'pdfa'; vista.dataset.f = 'hl';
+  const vista = document.createElement('div'); vista.className = 'pdfa pdfa-leitura'; vista.dataset.f = '';      // abre só para leitura: o botão ✏️ Editar liga a barra de edição
   vista.innerHTML = pdfaBarraHtml() + '<div class="pdfa-rol"><div class="pdfa-fl"></div></div>';
   fr.replaceWith(vista); PDFA.vista = vista; cx.classList.add('pdfa-on'); const aj = cx.querySelector('.ap-pop-ajuda'); if(aj) aj.style.display = 'none';
   pdfaMsg('Carregando a apostila…');
@@ -317,11 +329,11 @@ async function pdfaAbrir(box, a, i){
   PDFA.obs = new IntersectionObserver(es => { for(const e of es){ if(e.isIntersecting) pdfaPagina(e.target); else pdfaLiberar(e.target); } }, { root: ro, rootMargin: '800px 0px' });
   pdfaPaginas().forEach(el => PDFA.obs.observe(el));
   document.getElementById('pdfa-tot').textContent = '/ ' + PDFA.n; document.getElementById('pdfa-pg').max = PDFA.n;
-  pdfaFerramenta('hl'); pdfaMsg(PDFA.marks.length ? PDFA.marks.length + ' anotação(ões) carregada(s).' : '');
+  pdfaModo(false); pdfaMsg(PDFA.descartou ? 'As anotações antigas foram removidas porque a apostila foi atualizada.' : PDFA.marks.length ? PDFA.marks.length + ' anotação(ões) carregada(s).' : '');
   let wUlt = ro.clientWidth; try{ new ResizeObserver(() => { if(Math.abs(ro.clientWidth - wUlt) > 12){ wUlt = ro.clientWidth; clearTimeout(PDFA.tRes); PDFA.tRes = setTimeout(() => { if(PDFA.vista && document.body.contains(PDFA.vista)) pdfaZoom(0); }, 150); } }).observe(ro); }catch(_){}      // janela redimensionada ou maximizada: reajusta a largura das páginas
   let raf = 0; ro.addEventListener('scroll', () => { if(raf) return; raf = requestAnimationFrame(() => { raf = 0; const e = document.getElementById('pdfa-pg'); if(e && document.activeElement !== e) e.value = pdfaPaginaAtual(); }); });
   if(!PDFA.marks.length && !PDFA.org) pdfaNuvem('ler').then(v => {      // sem cópia no aparelho: busca na nuvem sem travar a abertura
-    if(!v || PDFA.marks.length || PDFA.org || PDFA.url !== a.url) return; try{ const j = JSON.parse(v); if(j && ((Array.isArray(j.marks) && j.marks.length) || Array.isArray(j.org))){ PDFA.marks = Array.isArray(j.marks) ? j.marks : []; PDFA.org = Array.isArray(j.org) ? j.org : null; localStorage.setItem(pdfaChave(), v); pdfaPaginas().forEach(el => { if(el._r) pdfaMarcas(el); }); pdfaMsg('Anotações carregadas da nuvem.'); } }catch(_){}
+    if(!v || PDFA.marks.length || PDFA.org || PDFA.url !== a.url) return; try{ const j = JSON.parse(v); if(PDFA.rev && j && j.rev !== PDFA.rev){ pdfaNuvem('gravar', null); return; } if(j && ((Array.isArray(j.marks) && j.marks.length) || Array.isArray(j.org))){ PDFA.marks = Array.isArray(j.marks) ? j.marks : []; PDFA.org = Array.isArray(j.org) ? j.org : null; localStorage.setItem(pdfaChave(), v); pdfaPaginas().forEach(el => { if(el._r) pdfaMarcas(el); }); pdfaMsg('Anotações carregadas da nuvem.'); } }catch(_){}
   });
 }
 
@@ -345,7 +357,7 @@ document.addEventListener('click', e => {
   const b = t.closest('[data-pdfa]'); if(b){
     const a = b.dataset.pdfa;
     if(a === 'desfazer') pdfaDesfazer(); else if(a === 'refazer') pdfaRefazer(); else if(a === 'mais') pdfaZoom(1); else if(a === 'menos') pdfaZoom(-1);
-    else if(a === 'salvar') pdfaSalvar(true); else if(a === 'baixar') pdfaBaixar(); else if(a === 'paginas') pdfaOrgAbrir();
+    else if(a === 'editar') pdfaModo(!PDFA.edit); else if(a === 'salvar'){ pdfaSalvar(true); pdfaModo(false); } else if(a === 'baixar') pdfaBaixar(); else if(a === 'paginas') pdfaOrgAbrir();
     else if(a === 'grifar'){ if(!pdfaGrifar()) pdfaMsg('Selecione um trecho de texto antes.'); }
     return;
   }
