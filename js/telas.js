@@ -1260,7 +1260,7 @@ function apostilaPopAbrir(i, semEditor){
   let box = document.getElementById('ap-pop'); if(box) box.remove();
   box = document.createElement('div'); box.id = 'ap-pop'; box.className = 'ap-pop'; box.dataset.apI = String(i); box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', a.t);
   box.innerHTML = `<div class="ap-pop-cx"><div class="ap-pop-top"><div class="ap-pop-t"><b>${esc(a.m)}</b><small>${esc(a.t)}</small></div>
-    <button type="button" class="ap-pop-bt" data-ap-max="1" title="Maximizar ou restaurar a janela">⛶ Maximizar</button><button type="button" class="ap-pop-bt" data-ap-janela="1" title="Abrir a apostila numa janela independente, só com o PDF e as ferramentas de edição">🗗 Janela própria</button><a class="ap-pop-bt" data-ap-abrir="1" href="${esc(url)}" target="_blank" rel="noopener noreferrer" title="Abrir em outra aba (com o texto editado, quando houver)">↗ Abrir</a>${a.url ? `<a class="ap-pop-bt" data-ap-baixar="1" href="${esc(a.url)}" download title="Baixar o PDF (do texto editado, quando houver)">⬇ Baixar</a>` : ''}
+    <button type="button" class="ap-pop-bt" data-ap-max="1" title="Maximizar ou restaurar a janela">⛶ Maximizar</button><button type="button" class="ap-pop-bt" data-ap-janela="1" title="Abrir a apostila numa janela independente, só com o PDF e as ferramentas de edição">🗗 Janela própria</button>${(a.url && /\.pdf$/i.test(a.url) && typeof APOSTILAS_SECOES !== 'undefined' && APOSTILAS_SECOES[a.url]) ? `<button type="button" class="ap-pop-bt ap-pop-ed" data-ap-editar="${i}" title="Editar o texto da apostila como no Word: apagar, inserir e quebrar linha, com a mesma formatação do PDF">✏️ Editar texto</button>` : ''}<a class="ap-pop-bt" data-ap-abrir="1" href="${esc(url)}" target="_blank" rel="noopener noreferrer" title="Abrir em outra aba (com o texto editado, quando houver)">↗ Abrir</a>${a.url ? `<a class="ap-pop-bt" data-ap-baixar="1" href="${esc(a.url)}" download title="Baixar o PDF (do texto editado, quando houver)">⬇ Baixar</a>` : ''}
     <button type="button" class="ap-pop-x" data-ap-pop-fechar="1" aria-label="Fechar">✕</button></div>
     ${irmas.length > 1 ? `<div class="ap-pop-abas" role="tablist" aria-label="Apostilas de ${esc(a.m)}">${irmas.map(j => `<button type="button" role="tab" class="ap-pop-aba${j === i ? ' on' : ''}" data-ap-pop-troca="${j}" aria-selected="${j === i}" title="${esc(APOSTILAS[j].t)}">${esc(APOSTILAS[j].t.replace(/^.*? · /, '').slice(0, 60))}</button>`).join('')}</div>` : ''}
     <iframe class="ap-pop-fr" src="${esc(src)}" title="${esc(a.t)}"></iframe>
@@ -1268,6 +1268,7 @@ function apostilaPopAbrir(i, semEditor){
   document.body.appendChild(box);
   /* a apostila abre no PDF (pdf.js) com barra para grifar, escrever e desenhar; as marcas ficam salvas no aparelho e na nuvem.
      Se a biblioteca não carregar, continua o PDF do próprio navegador. */
+  try{ if(!semEditor && typeof apedSalvoValido === 'function' && apedSalvoValido(a)){ apostilaEditorAbrir(i, true); return; } }catch(_){}      // há texto editado salvo (desta revisão da apostila): abre nele, só para ler; "📕 PDF original" volta ao PDF
   try{ if(a.url && /\.pdf$/i.test(a.url) && typeof pdfaAbrir === 'function') pdfaAbrir(box, a, i); }catch(_){}
 }
 document.addEventListener('click', e => {
