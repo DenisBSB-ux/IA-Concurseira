@@ -42,7 +42,7 @@ function pdfaModo(edit){
   if(!edit && PDFA.ferr) PDFA.ferrEdit = PDFA.ferr;
   PDFA.edit = !!edit; if(!PDFA.vista) return;
   PDFA.vista.classList.toggle('pdfa-leitura', !edit);
-  const bt = PDFA.vista.querySelector('[data-pdfa="editar"]'); if(bt){ bt.textContent = edit ? '✔ Concluir edição' : '✏️ Editar'; bt.classList.toggle('on', !!edit); }
+  const bt = PDFA.vista.querySelector('[data-pdfa="editar"]'); if(bt){ bt.textContent = edit ? '✔ Concluir anotações' : '🖍 Anotar'; bt.classList.toggle('on', !!edit); }
   pdfaFerramenta(edit ? (PDFA.ferrEdit || 'ed') : '');
 }
 function pdfaMsg(t){ const m = document.getElementById('pdfa-msg'); if(m) m.textContent = t; }
@@ -329,11 +329,11 @@ function pdfaBarraHtml(){
   const selF = `<select id="pdfa-forma" class="pdfa-sel" aria-label="Tipo de forma">${PDFA_FORMAS.map(x => `<option value="${x[0]}">${x[1]}</option>`).join('')}</select>`;
   const selC = `<select id="pdfa-carimbo" class="pdfa-sel" aria-label="Carimbo">${PDFA_CARIMBOS.map(x => `<option>${x}</option>`).join('')}</select>`;
   const esp = `<span class="pdfa-grp pdfa-esp-g" hidden><label for="pdfa-esp" class="pdfa-z">Espessura</label><select id="pdfa-esp" class="pdfa-sel" aria-label="Espessura do traço">${PDFA_ESP.map(x => `<option value="${x[1]}"${x[1] === 2.5 ? ' selected' : ''}>${x[0]}</option>`).join('')}</select></span>`;
-  return `<div class="pdfa-bar"><span class="pdfa-grp pdfa-tit">Texto</span><span class="pdfa-grp">${f('ed', '✎ Editar texto', 'Clique numa linha do texto para editá-la: apagar, inserir palavras e espaços (Enter confirma, Esc cancela)')}${f('hl', '🖍 Grifar', 'Selecione o texto para grifar')}${f('ul', '<u>S</u> Sublinhar', 'Selecione o texto para sublinhar')}${f('sk', '<s>R</s> Riscar', 'Selecione o texto para riscar')}${f('tx', '🅣 Texto', 'Clique na página para escrever')}</span>
+  return `<div class="pdfa-bar"><span class="pdfa-grp pdfa-tit">Texto</span><span class="pdfa-grp">${f('ed', '✎ Corrigir linha', 'Clique numa linha do texto do PDF para cobri-la com o texto corrigido (Enter confirma, Esc cancela). Para editar como no Word, use ✏️ Editar texto, no alto da janela')}${f('hl', '🖍 Grifar', 'Selecione o texto para grifar')}${f('ul', '<u>S</u> Sublinhar', 'Selecione o texto para sublinhar')}${f('sk', '<s>R</s> Riscar', 'Selecione o texto para riscar')}${f('tx', '🅣 Texto', 'Clique na página para escrever')}</span>
     <span class="pdfa-grp pdfa-tit">Desenho</span><span class="pdfa-grp">${f('pen', '✏️ Caneta', 'Desenhar à mão livre')}${f('sh', '▭ Forma', 'Arraste na página para desenhar a forma escolhida')}${selF}${f('nt', '📝 Nota', 'Clique na página para escrever uma nota adesiva')}${f('st', '★ Carimbo', 'Clique na página para carimbar')}${selC}${f('er', '🧽 Apagar', 'Clique numa marca para apagar')}</span>
     <span class="pdfa-pal pdfa-grp"></span>${esp}${b('grifar', '🖍 Aplicar à seleção', 'Aplica a ferramenta ao texto selecionado (use no celular)')}
     <span class="pdfa-grp pdfa-tit">Arquivo</span><span class="pdfa-grp">${b('desfazer', '↩ Desfazer', 'Desfazer a última marca (Ctrl+Z)')}${b('refazer', '↪ Refazer', 'Refazer a marca desfeita (Ctrl+Y)')}${b('salvar', '💾 Salvar', 'Salvar agora no aparelho e na nuvem (também salva sozinho a cada marca)')}${b('baixar', '⬇ PDF anotado', 'Baixar o PDF com as marcas e a organização das páginas')}${b('paginas', '📄 Páginas', 'Girar, excluir e reordenar páginas (vale para o PDF baixado)')}</span>
-    <span class="pdfa-grp pdfa-dir"><button type="button" class="pdfa-bt pdfa-ed" data-pdfa="editar" title="Mostrar ou esconder as ferramentas de edição direta no PDF">✏️ Editar</button><button type="button" class="pdfa-bt" data-pdfa="menos" title="Diminuir">−</button><span id="pdfa-zoom" class="pdfa-z">100%</span><button type="button" class="pdfa-bt" data-pdfa="mais" title="Aumentar">+</button>
+    <span class="pdfa-grp pdfa-dir"><button type="button" class="pdfa-bt pdfa-ed" data-pdfa="editar" title="Anotar sobre o PDF: grifar, sublinhar, caneta, formas, notas, carimbos e corrigir linha">🖍 Anotar</button><button type="button" class="pdfa-bt" data-pdfa="menos" title="Diminuir">−</button><span id="pdfa-zoom" class="pdfa-z">100%</span><button type="button" class="pdfa-bt" data-pdfa="mais" title="Aumentar">+</button>
     <input id="pdfa-pg" class="pdfa-pg-in" type="number" min="1" value="1" aria-label="Página"><span id="pdfa-tot" class="pdfa-z">/ 1</span></span><span id="pdfa-msg" class="pdfa-msg" role="status"></span></div>`;
 }
 /* ---------- organizar páginas (grade de miniaturas) ---------- */
