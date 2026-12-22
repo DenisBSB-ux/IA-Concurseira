@@ -3378,3 +3378,17 @@ body.qm-tela-cheia .main-content{ padding:0; }
 .estudo-seg.estudo-chama{ animation:estudoChama .5s ease 3; outline:2px solid #e6bb62; outline-offset:4px; border-radius:10px; }
 @keyframes estudoChama{ 0%,100%{ transform:translateX(0); } 25%{ transform:translateX(-5px); } 75%{ transform:translateX(5px); } }
 
+/* badge flutuante Estudar/Revisar/Concluído (usuário, 22/12/2026): aparece ao responder e fica fixa na tela até escolher uma opção */
+.estudo-flutua{ position:fixed; left:50%; bottom:92px; transform:translateX(-50%); z-index:70; display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:8px 14px; max-width:min(760px, calc(100vw - 24px)); padding:10px 16px; border-radius:16px; background:var(--black-900, #17181c); color:#eceae4; border:1.5px solid #e6bb62; box-shadow:0 10px 30px rgba(0,0,0,.45); animation:estudoSobe .28s ease-out; }
+.estudo-flutua-tit{ display:flex; flex-direction:column; font-size:15px; font-weight:700; line-height:1.25; }
+.estudo-flutua-tit small{ font-size:12px; font-weight:400; opacity:.75; }
+.estudo-flutua-op{ display:flex; flex-wrap:wrap; gap:8px; justify-content:center; }
+.estudo-flutua .estudo-btn{ font-size:15px; padding:8px 16px; border-color:rgba(255,255,255,.28); background:rgba(255,255,255,.06); }
+.estudo-flutua .estudo-btn:hover{ background:rgba(255,255,255,.14); border-color:#e6bb62; }
+body.theme-light .estudo-flutua{ background:#fffdf7; color:#222; box-shadow:0 10px 30px rgba(0,0,0,.22); }
+body.theme-light .estudo-flutua .estudo-btn{ border-color:rgba(0,0,0,.25); background:rgba(0,0,0,.04); }
+.estudo-flutua.estudo-chama{ animation:estudoChamaF .5s ease 3; outline:2px solid #e6bb62; outline-offset:3px; }
+@keyframes estudoSobe{ from{ opacity:0; transform:translate(-50%, 18px); } to{ opacity:1; transform:translate(-50%, 0); } }
+@keyframes estudoChamaF{ 0%,100%{ transform:translateX(-50%); } 25%{ transform:translateX(calc(-50% - 6px)); } 75%{ transform:translateX(calc(-50% + 6px)); } }
+@media (max-width:700px){ .estudo-flutua{ bottom:84px; padding:8px 12px; } .estudo-flutua .estudo-btn{ font-size:14px; padding:7px 12px; } }
+

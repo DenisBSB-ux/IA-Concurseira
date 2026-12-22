@@ -30,11 +30,22 @@ const ESTUDO_MARCAS = [
   { n:'revisar', ico:'🔁', rot:'Revisar (matéria)', dica:'Precisa ler o resumo ou o mapa mental' },
   { n:'avancar', ico:'✅', rot:'Concluído', dica:'Está dominada: só responder questões' }
 ];
+// com a marca pendente, as três opções saem da página e viram a badge flutuante (estudoFlutuanteHtml); depois de marcar, voltam para a página (para trocar ou desmarcar)
 function estudoSegHtml(materiaKey, uid){
+  if(avancoBloqueado()) return '';
   const atual = estudoMarca(materiaKey, uid);
-  return `<div class="estudo-seg${avancoBloqueado() ? ' pendente' : ''}" role="group" aria-label="Como estudar esta questão">` + ESTUDO_MARCAS.map(m =>
+  return `<div class="estudo-seg" role="group" aria-label="Como estudar esta questão">` + ESTUDO_MARCAS.map(m =>
     `<button type="button" class="estudo-btn estudo-${m.n}${atual===m.n?' ativo':''}" data-estudo-marca="${m.n}" data-uid="${esc(uid)}" aria-pressed="${atual===m.n?'true':'false'}" title="${esc(m.dica)}${atual===m.n?' (clique para desmarcar)':''}"><span aria-hidden="true">${m.ico}</span> ${m.rot}</button>`
-  ).join('') + (avancoBloqueado() ? `<span class="estudo-aviso" role="status">Escolha uma opção para ir à próxima questão</span>` : '') + `</div>`;
+  ).join('') + `</div>`;
+}
+// badge flutuante (usuário, 22/12/2026): ao responder, as três opções ficam fixas na tela, onde quer que a rolagem esteja, até o usuário escolher uma
+function estudoFlutuanteHtml(materiaKey, uid){
+  if(!avancoBloqueado()) return '';
+  return `<div class="estudo-flutua" id="estudo-flutua" role="group" aria-label="Escolha como estudar esta questão para continuar">
+    <span class="estudo-flutua-tit">Como estudar esta questão?<small>Escolha uma opção para ir à próxima</small></span>
+    <span class="estudo-flutua-op">` + ESTUDO_MARCAS.map(m =>
+    `<button type="button" class="estudo-btn estudo-${m.n}" data-estudo-marca="${m.n}" data-uid="${esc(uid)}" aria-pressed="false" title="${esc(m.dica)}"><span aria-hidden="true">${m.ico}</span> ${esc(m.rot)}</button>`
+  ).join('') + `</span></div>`;
 }
 function renderQuiz(){
   try{ if(STATE.quiz && !STATE.quiz.finished && !STATE.quiz.reaberto && typeof reconciliarProgressoComQuiz==='function') reconciliarProgressoComQuiz(STATE.quiz); }catch(_){}
@@ -285,6 +296,7 @@ function renderQuiz(){
         <div class="pagination-strip">${celulas}</div>`;
       })() : ''}` : ''}
   </div>
+  ${q.t ? estudoFlutuanteHtml(quiz.materia, uidAtual) : ''}
   `;
 }
 
@@ -557,8 +569,8 @@ function avancoBloqueado(){
 // avanço travado até escolher Estudar/Revisar/Concluído: leva o olhar às três opções e destaca (antes o clique não fazia nada e não dizia por quê)
 function avisarAvancoBloqueado(){
   try{
-    const seg = document.querySelector('.estudo-seg'); if(!seg) return;
-    seg.scrollIntoView({ block:'center', behavior:'smooth' });
+    const seg = document.getElementById('estudo-flutua') || document.querySelector('.estudo-seg'); if(!seg) return;
+    if(seg.id !== 'estudo-flutua') seg.scrollIntoView({ block:'center', behavior:'smooth' });      // a badge flutuante já está à vista
     seg.classList.remove('estudo-chama'); void seg.offsetWidth; seg.classList.add('estudo-chama');
     setTimeout(()=>seg.classList.remove('estudo-chama'), 1600);
   }catch(_){}
