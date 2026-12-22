@@ -530,9 +530,20 @@ function doutrinaCpDaQuestao(q){
   return null;
 }
 /* CP_BLOCO:FIM */
+/* ECON_BLOCO:INI (gerado por tools/gerar_doutrina_econ.py) */
+const ECON_TITULOS = {"1.1": "Conceitos básicos: problema econômico fundamental, mercado, fluxos econômicos em uma economia de mercado, variáveis-fluxo e variáveis-estoque", "1.2": "Demanda e oferta; deslocamentos das curvas de demanda e oferta", "1.3": "Elasticidades da demanda e da oferta", "1.4": "Teoria do consumidor: restrição orçamentária, preferências, utilidade, curvas de indiferença, escolha do consumidor, efeitos renda e substituição, demanda de mercado e excedente do consumidor", "1.5": "Teoria da produção e dos custos: fatores de produção, função de produção, produtividade, rendimentos de escala, rendimentos marginais decrescentes, custos de produção e excedente do produtor", "1.6": "Mercados competitivos: concorrência perfeita, maximização de lucros, oferta da firma e equilíbrio de mercado", "1.7": "Poder de mercado: monopólio, monopsônio e oligopólio", "1.8": "Eficiência econômica: eficiência nas trocas, livre comércio, vantagem comparativa e fronteira de possibilidades de produção", "1.9": "Falhas de mercado: assimetria de informação, risco moral, seleção adversa, papel do governo, bens públicos e externalidades", "1.10": "Economia comportamental: conceito, Sistema 1 e Sistema 2, heurísticas e vieses cognitivos, nudges, aversão à perda, comportamento de manada, sobrecarga de opções e viés do status quo", "2.1": "Contas nacionais: agregados macroeconômicos, produto, renda e despesa, diferentes conceitos de produto, consumo, investimento e poupança", "2.2": "Setor externo: exportações e importações; balanço de pagamentos; transações correntes; contas de capital e financeira; erros e omissões; taxas e regimes cambiais", "2.3": "Inflação e índices de preços", "2.4": "Moeda: funções, oferta e demanda de moeda e agregados monetários", "2.5": "Política monetária: objetivos, metas de inflação, taxa básica de juros, operações de mercado aberto, recolhimentos compulsórios, redesconto e mecanismos de transmissão", "2.6": "Política fiscal: tributos, gastos públicos e efeitos sobre a atividade econômica", "2.7": "Ciclos econômicos e estabilização econômica", "2.8": "Modelo IS-LM", "2.9": "Planos de estabilização econômica no Brasil: Planos Cruzado, Bresser, Verão, Collor I, Collor II e Real", "2.10": "Resultados fiscais: resultados primário, nominal e operacional; dívida pública e sustentabilidade fiscal", "2.11": "Regras fiscais e regime fiscal sustentável", "3.1.1": "Função alocativa", "3.1.2": "Função distributiva", "3.1.3": "Função estabilizadora", "3.2.1": "Ingressos e receitas públicos: conceitos, distinções e classificações fundamentais", "3.2.2": "Fontes tributárias e não tributárias de financiamento público", "3.2.3": "Tributação como instrumento de financiamento do Estado e de atuação econômica e social"};
+function doutrinaEconDaQuestao(q){
+  if(!/^economia e finan[çc]as p[úu]blicas/i.test(String(q.materia||'').trim())) return null;
+  for(const x of [q.tema, q.temaOriginal]){
+    const m = String(x||'').trim().match(/^(\d+(?:\.\d+)*)\b/);
+    if(m && ECON_TITULOS[m[1]]) return 'econ:' + m[1];
+  }
+  return null;
+}
+/* ECON_BLOCO:FIM */
 function doutrinaDaQuestao(q){
   if(!q) return null;
-  { const k = doutrinaDfDaQuestao(q) || doutrinaDadmDaQuestao(q) || doutrinaPtDaQuestao(q) || doutrinaAfoDaQuestao(q) || doutrinaCpDaQuestao(q); if(k) return k; } const t = String(q.q||'') + ' ' + String(q.tema||'');
+  { const k = doutrinaDfDaQuestao(q) || doutrinaDadmDaQuestao(q) || doutrinaPtDaQuestao(q) || doutrinaAfoDaQuestao(q) || doutrinaCpDaQuestao(q) || doutrinaEconDaQuestao(q); if(k) return k; } const t = String(q.q||'') + ' ' + String(q.tema||'');
   const ehConst = /constitucional/i.test(String(q.materia||''));   // 'gerações futuras' e 'eficácia' aparecem em outras disciplinas
   if(ehConst && /Bonavides|gera[çc][õo]es|dimens[õo]es.{0,30}direitos fundamentais/i.test(t)) return 'geracoes';
   if(ehConst && /efic[áa]cia (plena|contida|limitada)|normas (constitucionais )?program[áa]ticas|classifica[çc][ãa]o tripartite|aplicabilidade das normas|restringida pelo legislador infraconstitucional/i.test(t)) return 'eficacia';
@@ -550,6 +561,7 @@ function doutrinaDaQuestao(q){
 }
 function doutrinaTitulo(chave){
   if(/^afo:/.test(chave)) return 'AFO · ' + (AFO_TITULOS[String(chave).slice(4)] || 'apostila');
+  if(/^econ:/.test(chave)) return 'Economia · ' + (ECON_TITULOS[String(chave).slice(5)] || 'teoria');
   if(/^cp:/.test(chave)) return 'Contabilidade Pública · ' + (CP_TITULOS[String(chave).slice(3)] || 'apostila');
   if(/^pt:/.test(chave)) return 'Português · ' + (PT_TITULOS[String(chave).slice(3)] || 'apostila');
   if(/^df:/.test(chave)) return DF_TITULOS[String(chave).slice(3)] || 'Conhecimentos do DF';
@@ -593,6 +605,17 @@ function doutrinaAfoCarregar(){
     anexarScriptComTimeout(sc);
   });
   return doutrinaAfoPromessa;
+}
+let doutrinaEconPromessa = null;
+function doutrinaEconCarregar(){
+  if(typeof DOUTRINA_ECON!=='undefined') return Promise.resolve();
+  if(doutrinaEconPromessa) return doutrinaEconPromessa;
+  doutrinaEconPromessa = new Promise((ok,falha)=>{
+    const sc = document.createElement('script'); sc.src = 'js/doutrina-econ.js?v=' + ((window.__TCDF_BUILD__||{}).versao||'');
+    sc.onload = ok; sc.onerror = ()=>{ doutrinaEconPromessa = null; falha(new Error('Não foi possível carregar a teoria.')); };
+    anexarScriptComTimeout(sc);
+  });
+  return doutrinaEconPromessa;
 }
 let doutrinaCpPromessa = null;
 function doutrinaCpCarregar(){
@@ -690,6 +713,10 @@ async function doutrinaAbrir(chave, uid){
     document.getElementById('lei-corpo').textContent = 'Carregando…';
     try{ await doutrinaAfoCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
     d = DOUTRINA_AFO[String(chave).slice(4)]; if(d) ini = doutrinaDfSecao(d, BY_UID[uid]||{});
+  } else if(!d && /^econ:/.test(chave)){
+    document.getElementById('lei-corpo').textContent = 'Carregando…';
+    try{ await doutrinaEconCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
+    d = DOUTRINA_ECON[String(chave).slice(5)]; if(d) ini = doutrinaDfSecao(d, BY_UID[uid]||{});
   } else if(!d && /^cp:/.test(chave)){
     document.getElementById('lei-corpo').textContent = 'Carregando…';
     try{ await doutrinaCpCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
