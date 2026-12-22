@@ -3395,3 +3395,9 @@ body.theme-light .estudo-flutua .estudo-btn{ border-color:rgba(0,0,0,.25); backg
 /* leitura × edição da apostila em PDF (usuário, 22/12/2026): em leitura só ficam ✏️ Editar, zoom e página; as ferramentas aparecem ao editar */
 .pdfa-leitura .pdfa-bar > :not(.pdfa-dir):not(.pdfa-msg){ display:none; }
 .pdfa-bt.pdfa-ed{ font-weight:700; } .pdfa-bt.pdfa-ed.on{ background:#1f4e8c; color:#fff; border-color:#1f4e8c; }
+
+/* ✎ Editar texto da apostila em PDF (usuário, 22/12/2026): linha editada = texto novo sobre a cor do fundo; o campo de edição fica no mesmo lugar e corpo da linha */
+.pdfa-edt{ position:absolute; white-space:pre; box-sizing:border-box; padding:0 1px; pointer-events:none; z-index:2; }
+.pdfa-edt.pdfa-edt-in{ pointer-events:auto; outline:2px solid #1f4e8c; border-radius:2px; min-width:30px; cursor:text; z-index:6; }
+.pdfa[data-f="ed"] .pdfa-edt:not(.pdfa-edt-in){ pointer-events:auto; cursor:text; } .pdfa[data-f="ed"] .pdfa-edt:not(.pdfa-edt-in):hover{ outline:1px dashed #1f4e8c; }
+.pdfa[data-f="ed"] .pdfa-txt span{ cursor:text; } .pdfa[data-f="ed"] .pdfa-txt span:hover{ background:rgba(31,78,140,.14); border-radius:2px; }
