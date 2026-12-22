@@ -3449,3 +3449,14 @@ body.theme-light .aped-pal{ background:#fff; }
 .aped-corpo .aped-sum a, .aped-corpo .aped-capit a{ color:#1d3f6e; text-decoration:none; } .aped-corpo .aped-capit, .aped-corpo .aped-capit b{ font-size:15px; }
 .aped-corpo table.aped-leg{ table-layout:fixed; width:100%; margin:8px 0 12px; } .aped-corpo table.aped-leg th, .aped-corpo table.aped-leg td{ font-size:13px; word-break:normal; }
 @media (max-width:560px){ .aped-corpo{ padding:12px; } }
+
+/* leitura em folhas A4, como o PDF (usuário, 22/12/2026) */
+.aped-pag{ flex:1; overflow:auto; background:#cfd5dd; padding:14px 0; } .aped-pag[hidden], .aped-corpo[hidden]{ display:none !important; }
+.aped-folha{ position:relative; width:794px; min-height:1123px; margin:0 auto 14px; padding:64px 76px 76px; box-sizing:border-box; background:#fff; color:#1b2430; box-shadow:0 1px 6px rgba(0,0,0,.35); font:12.8px/1.5 'DejaVu Sans',Verdana,sans-serif; }
+.aped-folha .aped-fbody.aped-corpo{ flex:none; overflow:hidden; padding:0; height:983px; background:transparent; font-size:12.8px; line-height:1.5; color:#1b2430; }
+.aped-folha .aped-corpo h2{ font-size:21px; color:#1f4e8c; margin:0 0 4px; } .aped-folha .aped-corpo h3{ font-size:16px; color:#1b2430; margin:0 0 3px; } .aped-folha .aped-corpo h4{ font-size:13px; color:#5b6577; margin:10px 0 3px; }
+.aped-folha .aped-corpo p.aped-sub{ font-size:12.8px; color:#5b6577; margin:10px 0 3px; }
+.aped-folha .aped-faixa{ padding:6px 10px; margin:6px 0 10px; border-left:4px solid #999; border-radius:2px; } .aped-folha .aped-faixa h3{ margin:0 0 2px; } .aped-folha .aped-faixa p.aped-niv{ background:none; border:0; padding:0; margin:0; font-size:11px; color:#5b6577; }
+.aped-folha .aped-faixa.aped-n1{ background:#fde2e0; border-left-color:#d9534f; } .aped-folha .aped-faixa.aped-n2{ background:#fff3c4; border-left-color:#e0a800; } .aped-folha .aped-faixa.aped-n3{ background:#dff1e3; border-left-color:#2e9e5b; } .aped-folha .aped-faixa.aped-n4{ background:#e8eaed; border-left-color:#8a93a0; }
+.aped-folha .aped-corpo table{ font-size:11.5px; } .aped-folha .aped-corpo p{ margin:0 0 6px; } .aped-folha .aped-corpo ul{ margin:4px 0 6px; padding-left:18px; }
+.aped-rod{ position:absolute; left:0; right:0; bottom:30px; text-align:center; font-size:10.5px; color:#5b6577; }
