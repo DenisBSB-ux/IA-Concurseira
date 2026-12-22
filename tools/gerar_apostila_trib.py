@@ -305,7 +305,7 @@ def render(ap, pdf, md):
             dados = [[Paragraph(f'<b>{c}</b>', st['box']) for c in ('Assunto', 'Qtd', '▲ 24-26', ('Ano (quantidade)' if UN else 'Banca: ano (quantidade)'))]] + [[Paragraph(link(tid(x), rich(x['titulo'])[:100]) + f' <font size=7 color="#5b6577">{pg(tid(x))}</font>', st['box']), Paragraph(str(x['reais']), st['box']), Paragraph(str(x['recentes'] or '—'), st['box']), Paragraph(rich(resumo_bancas(x['bancas'], UN)), st['box'])] for x in ap['rank']]
             t = Table(dados, colWidths=[66 * mm, 13 * mm, 17 * mm, 74 * mm], repeatRows=1)
             t.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, 0), colors.HexColor('#dfe8f5')), ('GRID', (0, 0), (-1, -1), 0.4, BORDA), ('VALIGN', (0, 0), (-1, -1), 'TOP')] + [('BACKGROUND', (0, k + 1), (-1, k + 1), COR[x['lv']]) for k, x in enumerate(ap['rank'])])); E.append(t)
-        if SEM_CAPA: E = [leg_, Spacer(1, 3), Paragraph(f'Cores pelo nível de cobrança (pontuação por assunto com prova real: mínimo {fmt(lg["lo"])}, máximo {fmt(lg["hi"])}); pontuação = questões de prova real da banca da prova ({BANCA_ALVO}) + metade das demais; ▲ = com questões de 2024 a 2026.', st['sel']), Spacer(1, 6)]      # abre direto no 1º conteúdo: só a legenda das cores
+        if SEM_CAPA: E = []      # abre direto no 1º conteúdo, sem capa, apresentação, sumário nem legenda (usuário, 22/12/2026)
         else: E += [PageBreak()]
         if EXT:       # Parte I: páginas em branco aqui, substituídas pelas páginas do PDF de 04/09 no fim (pypdf)
             for k in range(1, ORIG_N + 1):
@@ -412,7 +412,7 @@ def render(ap, pdf, md):
         L += [f'  - {EM[x["lv"]]} [{plano(x["titulo"])}](#{slug(x["titulo"])}) · {"Questões Inéditas" if x["lv"] == 4 else x["reais"]}{" · ▲" + str(x["recentes"]) if x["recentes"] else ""}' for x in ss]
     L.append('')
     if ap.get('rank'): L += ['## Assuntos mais cobrados', '', '| Assunto | Qtd | ▲ 2024–26 | ' + ('Ano (quantidade)' if un_ else 'Banca: ano (quantidade)') + ' |', '|---|---|---|---|'] + [f'| {EM[x["lv"]]} {plano(x["titulo"])[:110]} | {x["reais"]} | {x["recentes"] or "—"} | {resumo_bancas(x["bancas"], un_)} |' for x in ap['rank']] + ['']
-    if SEM_CAPA: L = [f'# {ap["nome"]}', '', L[4], '']      # sem sumário: abre direto no 1º conteúdo, só com a legenda das cores
+    if SEM_CAPA: L = [f'# {ap["nome"]}', '']      # sem sumário nem legenda: abre direto no 1º conteúdo
     pa = None
     for c in ap['caps']:
         if c.get('parte') and c['parte'] != pa: pa = c['parte']; L += [f'## {pa}', '']
@@ -632,8 +632,9 @@ def publicar(slug, arq, nome, titulo_botao, materia='D.Tributário', conc=None):
     for velho in ANTIGOS: a = re.sub(r' \{\s*"m": "[^"]*",\s*"t": "[^"]*",\s*"id": "[^"]*",\s*"kb": \d+,\s*"url": "%s",\s*"local": true\s*\},?\n' % re.escape(velho), '', a)      # qualquer matéria (ex.: botões antigos de "AFO")
     reg = {"m": materia, "t": titulo_botao, "id": "", "kb": kb, "url": pdf, "local": True}
     if conc: reg["c"] = conc
+    reg["rev"] = datetime.datetime.now().strftime('%Y%m%d%H%M')      # revisão do PDF: o visualizador descarta marcas salvas de outra revisão (js/apostila-pdf.js, pdfaSalvo)
     bloco = ' ' + json.dumps(reg, ensure_ascii=False, indent=1).replace('\n', '\n ')
-    if pdf in a: a = re.sub(r' \{\s*"m": "%s",\s*"t": "[^"]*",\s*"id": "",\s*"kb": \d+,\s*"url": "%s",\s*"local": true(?:,\s*"c": "[^"]*")?\s*\},?\n' % (re.escape(materia), re.escape(pdf)), lambda _m: bloco + ',\n', a, count=1)
+    if pdf in a: a = re.sub(r' \{\s*"m": "%s",\s*"t": "[^"]*",\s*"id": "",\s*"kb": \d+,\s*"url": "%s",\s*"local": true(?:,\s*"c": "[^"]*")?(?:,\s*"rev": "[^"]*")?\s*\},?\n' % (re.escape(materia), re.escape(pdf)), lambda _m: bloco + ',\n', a, count=1)
     else: a = re.sub(r',?\s*\n\];\n', lambda _m: ',\n' + bloco + '\n];\n', a, count=1)
     open(ap, 'w', encoding='utf-8').write(a)
     # o selo "Atualizar de acordo com o edital" lê js/apostilas-secoes.js (títulos do .md): regenerar sempre que uma apostila muda (o .md é gravado antes de publicar())

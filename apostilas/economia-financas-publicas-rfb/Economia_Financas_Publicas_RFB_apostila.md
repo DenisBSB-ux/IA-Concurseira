@@ -1,7 +1,5 @@
 # Economia e Finanças Públicas
 
-🔴 1º nível: 34 a 49,5 pts · 🟡 2º nível: 18,5 a 33,5 pts · 🟢 3º nível: 2,5 a 18 pts · ⚪ Questões Inéditas: só inéditas, sem prova real (pontuação por assunto: questões de prova real da banca FGV + metade das demais; ▲ = com questões de 2024 a 2026)
-
 ## 1. Microeconomia
 
 ### 1.1 Conceitos básicos: problema econômico fundamental, mercado, fluxos econômicos em uma economia de mercado, variáveis-fluxo e variáveis-estoque
