@@ -26,4 +26,16 @@ for(const slug of Object.keys(INDICE)){
   }
   const orfaos = [...ids].filter(i => !usados.has(i)); if(orfaos.length) console.log('aviso: ' + slug + ' tem ' + orfaos.length + ' tópico(s) fora de qualquer perfil');
 }
+// fichas de doutrina (js/doutrina-*.js): o pop-up lê ficha.fontes e cada seção tem lei[]; sem isso a ficha trava em "Carregando…" (aconteceu com Economia em 22/12/2026)
+{
+  const vm = require('vm');
+  for(const f of fs.readdirSync(path.join(__dirname, '..', 'js')).filter(x => /^doutrina-.*\.js$/.test(x))){
+    const sb = {}; vm.createContext(sb); vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'js', f), 'utf8').replace(/^const /mg, 'var '), sb);
+    for(const [nome, obj] of Object.entries(sb)){ if(!/^DOUTRINA_/.test(nome)) continue;
+      for(const [k, d] of Object.entries(obj)){ if(!d || !d.secs) continue;
+        check(Array.isArray(d.fontes), f + ' ' + k + ': ficha sem fontes (o pop-up não abre)');
+        d.secs.forEach((sc, i) => check(sc.titulo && Array.isArray(sc.lei) && sc.lei.length, f + ' ' + k + ' seção ' + i + ': sem título ou sem lei[]')); }
+    }
+  }
+}
 console.log('teoria: ' + ok + ' ok, ' + falhas + ' falhas'); process.exit(falhas ? 1 : 0);

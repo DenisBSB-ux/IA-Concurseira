@@ -529,6 +529,7 @@ function pickAnswer(opt, uidClicado){
   const q = BY_UID[uid];
   const correct = opt === gabaritoEfetivo(q);
   quiz.respostas[uid] = { picked: opt, correct };
+  (quiz.nivelPend = quiz.nivelPend || {})[uid] = true;      // toda resposta pede o nível de conhecimento de novo (a badge), mesmo que a questão já tivesse uma marca antiga
   if(quiz.limpas) delete quiz.limpas[uid];
   // tempo gasto na questão (s), sem contar pausas longas: máx. 10 min
   const seg = (TEMPO_QUESTAO.uid===uid && TEMPO_QUESTAO.ts) ? Math.min(600, Math.round((Date.now()-TEMPO_QUESTAO.ts)/1000)) : null;
@@ -555,7 +556,7 @@ function avancoBloqueado(){
   const q = STATE.quiz;
   if(!q || q.finished || q.reaberto) return false;
   const uid = q.queue[q.idx];
-  return !!(uid && q.respostas && q.respostas[uid] && !estudoMarca(q.materia, uid));
+  return !!(uid && q.respostas && q.respostas[uid] && (!estudoMarca(q.materia, uid) || (q.nivelPend && q.nivelPend[uid])));
 }
 // avanço travado até escolher o nível de conhecimento: destaca a badge flutuante (antes o clique não fazia nada e não dizia por quê)
 function avisarAvancoBloqueado(){
@@ -634,7 +635,7 @@ function resetQuestaoAtual(){
   const uid = quiz.queue[quiz.idx];
   if(!quiz.respostas[uid]) return;
   if(!quiz.respostas[uid].recuperadaDoHistorico) undoRegistro(quiz.materia, uid);   // a recuperada do histórico é tentativa de OUTRO simulado
-  delete quiz.respostas[uid];
+  delete quiz.respostas[uid]; if(quiz.nivelPend) delete quiz.nivelPend[uid];
   // "limpa" de propósito: sem isto, a cura do histórico (curarRespostasDoHistorico) trazia a resposta de volta
   // quando a questão já tinha outra tentativa registrada (outro simulado ou rodada anterior)
   (quiz.limpas = quiz.limpas || {})[uid] = true;
