@@ -22,7 +22,7 @@ function icoSvg(nome){ return `<svg class="ico" viewBox="0 0 24 24" width="18" h
 // botão da barra de estudo: rótulo acessível + dica com atalho; toggles usam aria-pressed
 function btnBarra(id, ico, rotulo, o={}){
   const dica = o.atalho ? `${rotulo} (${o.atalho})` : rotulo;
-  return `<button type="button" class="icon-btn${o.ligado?' btn-em-uso':''}" id="${id}" aria-label="${esc(rotulo)}" title="${esc(dica)}"${o.ligado!==undefined?` aria-pressed="${o.ligado?'true':'false'}"`:''}${o.off?' disabled':''}>${icoSvg(ico)}</button>`;
+  return `<button type="button" class="icon-btn${o.ligado?' btn-em-uso':''}${o.bloq?' btn-bloq':''}" id="${id}" aria-label="${esc(rotulo)}" title="${esc(dica)}"${o.ligado!==undefined?` aria-pressed="${o.ligado?'true':'false'}"`:''}${o.off?' disabled':(o.bloq?' aria-disabled="true"':'')}>${icoSvg(ico)}</button>`;
 }
 // marcas por questão: Estudar (teoria) = precisa estudar a matéria, Revisar (matéria) = ler o resumo ou o mapa mental, Concluído = só responder questões; dados usados na Reta Final
 const ESTUDO_MARCAS = [
@@ -245,9 +245,9 @@ function renderQuiz(){
         <div class="toolbar-grupo" role="group" aria-label="Navegar entre questões">
           ${btnBarra('btn-prev','esq','Questão anterior',{atalho:'←',off:quiz.idx===0})}
           <span class="q-jump-label" aria-live="polite">${quiz.idx+1} / ${quiz.queue.length}</span>
-          ${btnBarra('btn-next-arrow','dir','Próxima questão',{atalho:'→',off:quiz.idx===quiz.queue.length-1 || avancoBloqueado()})}
-          ${btnBarra('btn-jump-ultima-respondida','dupla','Próxima não respondida',{atalho:'N',off:!quiz.queue.some((u,i)=>i!==quiz.idx && !quiz.respostas[u]) || avancoBloqueado()})}
-          ${btnBarra('btn-jump-proximo-assunto','assunto','Próximo assunto',{off:idxProximoAssunto<0 || avancoBloqueado()})}
+          ${btnBarra('btn-next-arrow','dir','Próxima questão',{atalho:'→',off:quiz.idx===quiz.queue.length-1, bloq:avancoBloqueado()})}
+          ${btnBarra('btn-jump-ultima-respondida','dupla','Próxima não respondida',{atalho:'N',off:!quiz.queue.some((u,i)=>i!==quiz.idx && !quiz.respostas[u]), bloq:avancoBloqueado()})}
+          ${btnBarra('btn-jump-proximo-assunto','assunto','Próximo assunto',{off:idxProximoAssunto<0, bloq:avancoBloqueado()})}
         </div>
         <span class="toolbar-divider" role="separator"></span>
         <div class="toolbar-grupo" role="group" aria-label="Ferramentas">
@@ -554,6 +554,15 @@ function avancoBloqueado(){
   const uid = q.queue[q.idx];
   return !!(uid && q.respostas && q.respostas[uid] && !estudoMarca(q.materia, uid));
 }
+// avanço travado até escolher Estudar/Revisar/Concluído: leva o olhar às três opções e destaca (antes o clique não fazia nada e não dizia por quê)
+function avisarAvancoBloqueado(){
+  try{
+    const seg = document.querySelector('.estudo-seg'); if(!seg) return;
+    seg.scrollIntoView({ block:'center', behavior:'smooth' });
+    seg.classList.remove('estudo-chama'); void seg.offsetWidth; seg.classList.add('estudo-chama');
+    setTimeout(()=>seg.classList.remove('estudo-chama'), 1600);
+  }catch(_){}
+}
 function goPrev(){
   const quiz = STATE.quiz;
   if(quiz.idx>0){ chuteArmado=null; dicaChuteAberta=null; quiz.idx -= 1; salvarQuizEmAndamento(); render(); }
@@ -561,14 +570,14 @@ function goPrev(){
 // seta simples →: próxima questão da fila (respondida ou não)
 function goNext(){
   const quiz = STATE.quiz;
-  if(avancoBloqueado()) return;
+  if(avancoBloqueado()){ avisarAvancoBloqueado(); return; }
   if(quiz.idx < quiz.queue.length-1){ chuteArmado=null; dicaChuteAberta=null; quiz.idx += 1; salvarQuizEmAndamento(); render(); }
 }
 // seta dupla ⏩: próxima questão NÃO respondida (depois da atual; se não houver, a primeira não respondida;
 // com tudo respondido, segue em ordem)
 function goNextNaoRespondida(){
   const quiz = STATE.quiz;
-  if(avancoBloqueado()) return;
+  if(avancoBloqueado()){ avisarAvancoBloqueado(); return; }
   const livre = i => !quiz.respostas[quiz.queue[i]];
   let alvo = -1;
   for(let i=quiz.idx+1; i<quiz.queue.length; i++){ if(livre(i)){ alvo = i; break; } }
@@ -578,7 +587,7 @@ function goNextNaoRespondida(){
 }
 function goToQuestion(i){
   const quiz = STATE.quiz;
-  if(i > quiz.idx && avancoBloqueado()) return;
+  if(i > quiz.idx && avancoBloqueado()){ avisarAvancoBloqueado(); return; }
   if(i>=0 && i<quiz.queue.length){ chuteArmado=null; dicaChuteAberta=null; quiz.idx = i; salvarQuizEmAndamento(); render(); }
 }
 
