@@ -43,7 +43,7 @@ function pdfaModo(edit){
   PDFA.edit = !!edit; if(!PDFA.vista) return;
   PDFA.vista.classList.toggle('pdfa-leitura', !edit);
   const bt = PDFA.vista.querySelector('[data-pdfa="editar"]'); if(bt){ bt.textContent = edit ? '✔ Concluir edição' : '✏️ Editar'; bt.classList.toggle('on', !!edit); }
-  pdfaFerramenta(edit ? (PDFA.ferrEdit || 'hl') : '');
+  pdfaFerramenta(edit ? (PDFA.ferrEdit || 'ed') : '');
 }
 function pdfaMsg(t){ const m = document.getElementById('pdfa-msg'); if(m) m.textContent = t; }
 function pdfaLerOrg(){ const v = pdfaSalvo(); return v && Array.isArray(v.org) ? v.org : null; }
@@ -103,6 +103,10 @@ function pdfaMarcas(el){
   for(const m of ms.filter(m => m.t === 'x')){
     const d = document.createElement('div'); d.className = 'pdfa-tx'; d.dataset.id = m.id; d.textContent = m.s; d.style.cssText = `left:${m.x * 100}%;top:${m.y * 100}%;color:${m.c};font-size:${Math.max(6, m.z * W)}px`; top.appendChild(d);
   }
+  for(const m of ms.filter(m => m.t === 'e')){      // texto editado: cobre a linha original com a cor do fundo e escreve o texto novo por cima
+    const d = document.createElement('div'); d.className = 'pdfa-edt'; d.dataset.id = m.id; d.textContent = m.s;
+    d.style.cssText = `left:${m.r[0] * 100}%;top:${m.r[1] * 100}%;min-width:${m.r[2] * 100}%;height:${m.r[3] * 100}%;line-height:${m.r[3] * H}px;background:${m.g};color:${m.c};font-size:${Math.max(6, m.z * W)}px;font-family:${m.ff || 'sans-serif'}`; top.appendChild(d);
+  }
   for(const m of ms.filter(m => m.t === 'n')){      // nota adesiva
     const d = document.createElement('div'); d.className = 'pdfa-nt'; d.dataset.id = m.id; d.textContent = m.s; d.style.cssText = `left:${m.x * 100}%;top:${m.y * 100}%;width:${m.w * 100}%;background:${m.c};font-size:${Math.max(6, m.z * W)}px`; top.appendChild(d);
   }
@@ -139,6 +143,61 @@ function pdfaGrifar(){
     pdfaAdd({ t: tipo, p: +el.dataset.p, r: nr, c: cor }); feito++;
   }
   if(feito) sel.removeAllRanges(); return !!feito;
+}
+/* ✎ Editar texto (usuário, 22/12/2026): clicar numa linha do texto abre um campo no mesmo lugar, com o mesmo corpo e a cor do fundo da página; dá para apagar, inserir palavras e espaços.
+   A edição é uma marca {t:'e', r:[x,y,l,a] relativos, o: texto original, s: texto novo, z: corpo, g: cor do fundo, c: cor do texto}: o PDF não é refeito, o texto novo cobre o original
+   (no PDF anotado o original continua no arquivo, por baixo). Texto igual ao original remove a edição. */
+function pdfaCoresDaLinha(el, r){      // cor do fundo (a mais comum na linha) e do texto (o pixel mais escuro), lidas do canvas da página
+  const padrao = { g: '#ffffff', c: '#1b2430' }, cv = el.querySelector('.pdfa-cv canvas'); if(!cv) return padrao;
+  const w = cv.width, h = cv.height, x0 = Math.max(0, Math.floor(r[0] * w)), y0 = Math.max(0, Math.floor(r[1] * h)), lw = Math.max(1, Math.min(w - x0, Math.floor(r[2] * w))), lh = Math.max(1, Math.min(h - y0, Math.floor(r[3] * h)));
+  let d; try{ d = cv.getContext('2d').getImageData(x0, y0, lw, lh).data; }catch(_){ return padrao; }
+  const bal = {}; let esc = 1e9, ec = null; const hex = (a, b, c) => '#' + [a, b, c].map(v => Math.round(v).toString(16).padStart(2, '0')).join('');
+  for(let i = 0; i < d.length; i += 4){
+    const k = (d[i] >> 3) << 10 | (d[i + 1] >> 3) << 5 | (d[i + 2] >> 3), b = bal[k] || (bal[k] = [0, 0, 0, 0]); b[0]++; b[1] += d[i]; b[2] += d[i + 1]; b[3] += d[i + 2];
+    const lum = d[i] * 0.3 + d[i + 1] * 0.59 + d[i + 2] * 0.11; if(lum < esc){ esc = lum; ec = hex(d[i], d[i + 1], d[i + 2]); }
+  }
+  const top = Object.values(bal).sort((a, b) => b[0] - a[0])[0]; if(!top) return padrao;
+  return { g: hex(top[1] / top[0], top[2] / top[0], top[3] / top[0]), c: ec && esc < 150 ? ec : padrao.c };
+}
+function pdfaLinhaDe(sp){      // trechos do texto original que formam a mesma linha (negrito, marca e cor vêm em trechos separados), da esquerda para a direita, sem atravessar salto de coluna
+  const rs = sp.getBoundingClientRect(), h = rs.height, cy = (rs.top + rs.bottom) / 2, bx = x => x.getBoundingClientRect();
+  const lin = [...sp.parentElement.querySelectorAll(':scope > span')].filter(x => { const r = bx(x); return r.width > 0 && x.textContent !== '' && Math.abs((r.top + r.bottom) / 2 - cy) < h * 0.45; }).sort((a, b) => bx(a).left - bx(b).left);
+  let i = lin.indexOf(sp), ini = i, fim = i;
+  while(ini > 0 && bx(lin[ini]).left - bx(lin[ini - 1]).right <= h * 1.2) ini--;
+  while(fim < lin.length - 1 && bx(lin[fim + 1]).left - bx(lin[fim]).right <= h * 1.2) fim++;
+  return lin.slice(ini, fim + 1);
+}
+function pdfaTextoDaLinha(ts){      // junta os trechos; onde há folga visual entre dois trechos sem espaço no texto, acrescenta um espaço
+  let t = '', hh = ts[0].getBoundingClientRect().height;
+  ts.forEach((x, k) => { if(k){ const gap = x.getBoundingClientRect().left - ts[k - 1].getBoundingClientRect().right; if(gap > hh * 0.15 && !/\s$/.test(t) && !/^\s/.test(x.textContent)) t += ' '; } t += x.textContent; });
+  return t;
+}
+function pdfaEditarLinha(el, alvo){      // alvo: <span> do texto original da página ou <div.pdfa-edt> de uma edição já feita
+  const top = el.querySelector('.pdfa-top'), pr = el.getBoundingClientRect(), W = el.clientWidth, H = el.clientHeight;
+  const m = alvo.classList.contains('pdfa-edt') ? PDFA.marks.find(x => String(x.id) === alvo.dataset.id) : null; if(alvo.classList.contains('pdfa-edt') && !m) return;
+  let r, orig, z, g, c, ff;
+  if(m){ ({ r, o: orig, z, g, c, ff } = m); }
+  else{
+    const ts = pdfaLinhaDe(alvo), bs = ts.map(x => x.getBoundingClientRect()), cs = getComputedStyle(ts[0]), pad = 0.004; orig = pdfaTextoDaLinha(ts); if(!orig.trim()) return;
+    const b = { left: Math.min(...bs.map(x => x.left)), top: Math.min(...bs.map(x => x.top)), right: Math.max(...bs.map(x => x.right)), bottom: Math.max(...bs.map(x => x.bottom)) };
+    const hr = (b.bottom - b.top) / pr.height;      // folga: a marca amarela e o fundo colorido passam da caixa do texto (mais embaixo, onde ficam as hastes das letras)
+    r = [(b.left - pr.left) / pr.width - pad, (b.top - pr.top) / pr.height - 0.12 * hr, (b.right - b.left) / pr.width + 2 * pad, hr * 1.42].map(x => Math.round(Math.max(0, x) * 10000) / 10000);
+    z = Math.round(parseFloat(cs.fontSize) / W * 10000) / 10000; ff = cs.fontFamily; ({ g, c } = pdfaCoresDaLinha(el, r));
+  }
+  const ed = document.createElement('div'); ed.className = 'pdfa-edt pdfa-edt-in'; ed.spellcheck = false; ed.textContent = m ? m.s : orig;
+  ed.contentEditable = 'plaintext-only'; if(ed.contentEditable !== 'plaintext-only') ed.contentEditable = 'true';
+  ed.style.cssText = `left:${r[0] * 100}%;top:${r[1] * 100}%;min-width:${r[2] * 100}%;height:${r[3] * 100}%;line-height:${r[3] * H}px;background:${g};color:${c};font-size:${Math.max(6, z * W)}px;font-family:${ff || 'sans-serif'}`;
+  if(m) alvo.style.visibility = 'hidden';
+  top.appendChild(ed); ed.focus(); const rg = document.createRange(); rg.selectNodeContents(ed); rg.collapse(false); const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(rg);
+  let fim = false;
+  const termina = cancelar => {
+    if(fim) return; fim = true; const s = (ed.innerText || '').replace(/\n+$/, '').replace(/\n/g, ' '); ed.remove(); if(m) alvo.style.visibility = '';
+    if(cancelar) return;
+    if(m){ if(s === m.o) pdfaRemover(m.id); else if(s !== m.s){ m.s = s; pdfaSalvar(); pdfaMarcas(el); } }
+    else if(s !== orig) pdfaAdd({ t: 'e', p: +el.dataset.p, r, o: orig, s, z, g, c, ff });
+  };
+  ed.addEventListener('blur', () => termina(false));
+  ed.addEventListener('keydown', e => { if(e.key === 'Enter'){ e.preventDefault(); termina(false); } else if(e.key === 'Escape'){ e.preventDefault(); termina(true); } e.stopPropagation(); });
 }
 function pdfaTexto(el, ev){
   const top = el.querySelector('.pdfa-top'), [x, y] = pdfaPontoNaPagina(el, ev), W = el.clientWidth;
@@ -182,9 +241,10 @@ function pdfaFerramenta(f){
   const pal = PDFA.vista.querySelector('.pdfa-pal'); if(pal) pdfaPaleta(pal);
   const gs = PDFA.vista.querySelector('[data-pdfa="grifar"]'); if(gs) gs.hidden = !['hl', 'ul', 'sk'].includes(f);
   const es = PDFA.vista.querySelector('.pdfa-esp-g'); if(es) es.hidden = !['pen', 'sh'].includes(f);
+  if(f === 'ed') pdfaMsg('Clique numa linha do texto para editá-la. Enter confirma, Esc cancela.');
 }
 function pdfaPaleta(pal){
-  const f = PDFA.ferr; if(f === 'er'){ pal.innerHTML = ''; return; }
+  const f = PDFA.ferr; if(f === 'er' || f === 'ed'){ pal.innerHTML = ''; return; }
   const marca = f === 'hl' || f === 'nt', cores = marca ? PDFA_MARCA : PDFA_TINTA, atual = marca ? PDFA.corMarca : PDFA.corTinta;
   pal.innerHTML = cores.map(c => `<button type="button" class="pdfa-cor${c === atual ? ' on' : ''}" data-pdfa-cor="${c}" style="background:${c}" aria-label="Cor ${c}"></button>`).join('');
 }
@@ -223,6 +283,11 @@ async function pdfaExportar(){
         if(m.k === 'arrow'){ const ang = Math.atan2(y2 - y1, x2 - x1), Lh = (m.h || 0.02) * W; for(const d of [0.5, -0.5]) pg.drawLine({ start: { x: x2, y: y2 }, end: { x: x2 - Lh * Math.cos(ang + d), y: y2 - Lh * Math.sin(ang + d) }, thickness: esp, color: c, lineCap: redo }); } }
     }
     else if(m.t === 'x'){ const tam = Math.max(5, m.z * W); m.s.split('\n').forEach((ln, k) => { try{ pg.drawText(ln, { x: m.x * W, y: H - m.y * H - tam * (k + 1), size: tam, font: fonte, color: cor(m.c) }); }catch(_){ pg.drawText(limpa(ln), { x: m.x * W, y: H - m.y * H - tam * (k + 1), size: tam, font: fonte, color: cor(m.c) }); } }); }
+    else if(m.t === 'e'){      // texto editado: retângulo na cor do fundo sobre a linha original e o texto novo por cima (o original continua no arquivo, por baixo)
+      const tam = Math.max(5, m.z * W), x = m.r[0] * W, yb = H - (m.r[1] + m.r[3]) * H, alt = m.r[3] * H, novo = limpa(m.s || '');
+      pg.drawRectangle({ x, y: yb, width: Math.max(m.r[2] * W, fonte.widthOfTextAtSize(novo, tam) + 3), height: alt, color: cor(m.g) });
+      if(novo) pg.drawText(novo, { x: x + 1, y: yb + alt * 0.28, size: tam, font: fonte, color: cor(m.c) });
+    }
     else if(m.t === 'n'){      // nota adesiva: cartão colorido com o texto quebrado na largura
       const tam = Math.max(5, m.z * W), larg = m.w * W, linhas = [];
       (m.s || '').split('\n').forEach(par => { let atual = ''; par.split(' ').forEach(pal => { const t = atual ? atual + ' ' + pal : pal; if(atual && fonte.widthOfTextAtSize(limpa(t), tam) > larg - 6){ linhas.push(atual); atual = pal; } else atual = t; }); linhas.push(atual); });
@@ -264,7 +329,7 @@ function pdfaBarraHtml(){
   const selF = `<select id="pdfa-forma" class="pdfa-sel" aria-label="Tipo de forma">${PDFA_FORMAS.map(x => `<option value="${x[0]}">${x[1]}</option>`).join('')}</select>`;
   const selC = `<select id="pdfa-carimbo" class="pdfa-sel" aria-label="Carimbo">${PDFA_CARIMBOS.map(x => `<option>${x}</option>`).join('')}</select>`;
   const esp = `<span class="pdfa-grp pdfa-esp-g" hidden><label for="pdfa-esp" class="pdfa-z">Espessura</label><select id="pdfa-esp" class="pdfa-sel" aria-label="Espessura do traço">${PDFA_ESP.map(x => `<option value="${x[1]}"${x[1] === 2.5 ? ' selected' : ''}>${x[0]}</option>`).join('')}</select></span>`;
-  return `<div class="pdfa-bar"><span class="pdfa-grp pdfa-tit">Texto</span><span class="pdfa-grp">${f('hl', '🖍 Grifar', 'Selecione o texto para grifar')}${f('ul', '<u>S</u> Sublinhar', 'Selecione o texto para sublinhar')}${f('sk', '<s>R</s> Riscar', 'Selecione o texto para riscar')}${f('tx', '🅣 Texto', 'Clique na página para escrever')}</span>
+  return `<div class="pdfa-bar"><span class="pdfa-grp pdfa-tit">Texto</span><span class="pdfa-grp">${f('ed', '✎ Editar texto', 'Clique numa linha do texto para editá-la: apagar, inserir palavras e espaços (Enter confirma, Esc cancela)')}${f('hl', '🖍 Grifar', 'Selecione o texto para grifar')}${f('ul', '<u>S</u> Sublinhar', 'Selecione o texto para sublinhar')}${f('sk', '<s>R</s> Riscar', 'Selecione o texto para riscar')}${f('tx', '🅣 Texto', 'Clique na página para escrever')}</span>
     <span class="pdfa-grp pdfa-tit">Desenho</span><span class="pdfa-grp">${f('pen', '✏️ Caneta', 'Desenhar à mão livre')}${f('sh', '▭ Forma', 'Arraste na página para desenhar a forma escolhida')}${selF}${f('nt', '📝 Nota', 'Clique na página para escrever uma nota adesiva')}${f('st', '★ Carimbo', 'Clique na página para carimbar')}${selC}${f('er', '🧽 Apagar', 'Clique numa marca para apagar')}</span>
     <span class="pdfa-pal pdfa-grp"></span>${esp}${b('grifar', '🖍 Aplicar à seleção', 'Aplica a ferramenta ao texto selecionado (use no celular)')}
     <span class="pdfa-grp pdfa-tit">Arquivo</span><span class="pdfa-grp">${b('desfazer', '↩ Desfazer', 'Desfazer a última marca (Ctrl+Z)')}${b('refazer', '↪ Refazer', 'Refazer a marca desfeita (Ctrl+Y)')}${b('salvar', '💾 Salvar', 'Salvar agora no aparelho e na nuvem (também salva sozinho a cada marca)')}${b('baixar', '⬇ PDF anotado', 'Baixar o PDF com as marcas e a organização das páginas')}${b('paginas', '📄 Páginas', 'Girar, excluir e reordenar páginas (vale para o PDF baixado)')}</span>
@@ -364,6 +429,12 @@ document.addEventListener('click', e => {
   if(PDFA.ferr === 'er'){ const m = t.closest('[data-id]'); if(m) pdfaRemover(m.dataset.id); }
 });
 document.addEventListener('mouseup', e => { if(PDFA.vista && ['hl', 'ul', 'sk'].includes(PDFA.ferr) && e.target.closest && e.target.closest('.pdfa-rol')) setTimeout(pdfaGrifar, 0); });
+document.addEventListener('click', e => {      // ✎ Editar texto: clique numa linha do texto original ou numa edição já feita
+  if(!PDFA.vista || PDFA.ferr !== 'ed' || !e.target.closest || e.target.closest('.pdfa-edt-in')) return;
+  const sel = window.getSelection(); if(sel && !sel.isCollapsed) return;      // arrastar para selecionar não abre o editor
+  const ed = e.target.closest('.pdfa-edt'), sp = ed ? null : e.target.closest('.pdfa-txt > span'); const alvo = ed || sp; if(!alvo || !alvo.closest) return;
+  const el = alvo.closest('.pdfa-pg'); if(el) pdfaEditarLinha(el, alvo);
+});
 document.addEventListener('pointerdown', e => {
   if(!PDFA.vista || !e.target.closest) return; const top = e.target.closest('.pdfa-top'); if(!top) return; const el = top.closest('.pdfa-pg');
   if(e.button !== 0) return;

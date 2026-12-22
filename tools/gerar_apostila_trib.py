@@ -146,6 +146,7 @@ def enxuga(txt, chaves=(), mx=3):      # destaque enxuto (só nas apostilas com 
     for i, m in enumerate(ach):
         out += [txt[ult:m.start()], ('==' + m.group(2) + '==') if i in fica else m.group(2)]; ult = m.end()
     return ''.join(out) + txt[ult:]
+def sem_sub(t): return re.sub(r'~~(.+?)~~', r'\1', t) if ENXUTO else t      # apostila enxuta: sem sublinhado nos pontos
 def destacar(txt, chaves):    # marca ==palavra-chave== no texto da lei (só marcação; o texto não muda)
     for k in chaves:
         txt = re.sub(r'(?<![\w=])(%s)(?![\w=])' % re.escape(k), r'==\1==', txt, flags=re.I)
@@ -331,10 +332,10 @@ def render(ap, pdf, md):
                     if bq.get('macete'): E += [caixa('Macete.', bq['macete'], colors.HexColor('#e8f5ee')), Spacer(1, 3)]
                     if bq.get('peg'): E += [caixa('Pegadinha.', bq['peg'], PEG), Spacer(1, 3)]
                 if s.get('merge'):      # estrutura mesclada (apostilas antigas + padrão atual): resumo, tabelas, artigo por artigo, destaques, checklist
-                    if s.get('resumo'): E += [Paragraph('Resumo teórico', st['h3']), Paragraph(rich(enxuga(s['resumo'], s['chaves'])), st['txt'])]
+                    if s.get('resumo'): E += [Paragraph('Resumo teórico', st['h3']), Paragraph(rich(enxuga(s['resumo'], s['chaves'], 2)), st['txt'])]
                     for tg in s.get('tab_g', []):
                         try:
-                            n_ = len(tg['cab']); tb = Table([[Paragraph(f'<b>{rich(str(c_))}</b>', st['box']) for c_ in tg['cab']]] + [[Paragraph(rich(enxuga(str(c_), s['chaves'])), st['box']) for c_ in (r_ + [''] * n_)[:n_]] for r_ in tg['linhas']], colWidths=[170 * mm / n_] * n_, repeatRows=1)
+                            n_ = len(tg['cab']); tb = Table([[Paragraph(f'<b>{rich(str(c_))}</b>', st['box']) for c_ in tg['cab']]] + [[Paragraph(rich(enxuga(str(c_), s['chaves'], 1)), st['box']) for c_ in (r_ + [''] * n_)[:n_]] for r_ in tg['linhas']], colWidths=[170 * mm / n_] * n_, repeatRows=1)
                             tb.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, 0), colors.HexColor('#dfe8f5')), ('GRID', (0, 0), (-1, -1), 0.4, BORDA), ('VALIGN', (0, 0), (-1, -1), 'TOP')])); E += [Paragraph('Tabela comparativa — ' + rich(str(tg.get('titulo', ''))), st['h3']), tb, Spacer(1, 4)]
                         except Exception: pass
                     if s.get('artigos'): E.append(Paragraph('Análise artigo por artigo', st['h3']))
@@ -348,17 +349,17 @@ def render(ap, pdf, md):
                     E.append(Paragraph('Texto da lei', st['h3']))
                     for x in s['lei']: E.append(Paragraph(rich(x), ParagraphStyle('li', parent=st['txt'], leftIndent=8 if x.startswith('•') else 0)))
                 elif s.get('aviso'): E.append(caixa('Atenção.', s['aviso'], PEG))
-                if s['chaves']: E += [Spacer(1, 2), caixa('Palavras-chave.', ' · '.join('==' + k + '==' for k in s['chaves']), colors.HexColor('#fffbe6'))]
+                if s['chaves']: E += [Spacer(1, 2), caixa('Palavras-chave.', ' · '.join((k if ENXUTO else '==' + k + '==') for k in s['chaves']), colors.HexColor('#fffbe6'))]
                 if s['pontos']:
                     E.append(Paragraph('O que a banca cobra <font size=8 color="#5b6577">(★ = pontos mais repetidos nas questões)</font>', st['h3']))
-                    for x in s['pontos']: E.append(Paragraph('•&nbsp; ' + rich(enxuga(x, s['chaves'])), ParagraphStyle('li2', parent=st['txt'], leftIndent=10, firstLineIndent=-8)))
+                    for x in s['pontos']: E.append(Paragraph('•&nbsp; ' + rich(sem_sub(enxuga(x, s['chaves'], 0))), ParagraphStyle('li2', parent=st['txt'], leftIndent=10, firstLineIndent=-8)))
                 if s.get('macete'): E += [Spacer(1, 3), caixa('Macete.', s['macete'], colors.HexColor('#e8f5ee'))]
                 if s.get('peg') and not s.get('merge'): E += [Spacer(1, 3), caixa('Pegadinha.', s['peg'], PEG)]
                 if s.get('merge_cp') and s.get('cob2'):
                     E.append(Paragraph('Como já foi cobrado', st['h3']))
                     for q_ in s['cob2']:
                         E += [caixa_q('Questão' + (' inédita.' if q_['ined'] else f' — {q_["banca"]} / {q_["ano"]}.'), q_), Spacer(1, 4)]
-                if (s.get('merge') or s.get('merge_cp')) and s.get('checklist'): E += [Paragraph('Checklist de fixação', st['h3'])] + [Paragraph('☐&nbsp; ' + rich(enxuga(str(x), s['chaves'])), ParagraphStyle('ck', parent=st['txt'], leftIndent=10, firstLineIndent=-10)) for x in s['checklist']]
+                if (s.get('merge') or s.get('merge_cp')) and s.get('checklist'): E += [Paragraph('Checklist de fixação', st['h3'])] + [Paragraph('☐&nbsp; ' + rich(enxuga(str(x), s['chaves'], 0)), ParagraphStyle('ck', parent=st['txt'], leftIndent=10, firstLineIndent=-10)) for x in s['checklist']]
             E.append(PageBreak())
         # revisão final: só os assuntos do 1º nível, com palavras-chave e os pontos ★
         E += [Paragraph('<a name="revisao"/>Revisão final — assuntos do 1º nível', st['h1']), Paragraph('Para a véspera da prova: palavras-chave e os pontos mais repetidos dos assuntos de cobrança alta.', st['sel'])]
@@ -366,7 +367,7 @@ def render(ap, pdf, md):
             for s in c['secs']:
                 if s['lv'] != 1: continue
                 bl = [Paragraph(f'<b>{link(tid(s), rich(s["titulo"])[:120])}</b> <font size=8 color="#5b6577">· {s["reais"]} questões · {pg(tid(s))}</font>', st['box'])]
-                if s['chaves']: bl.append(Paragraph('<b>Chaves:</b> ' + rich(' · '.join('==' + k + '==' for k in s['chaves'][:6])), st['box']))
+                if s['chaves']: bl.append(Paragraph('<b>Chaves:</b> ' + rich(' · '.join((k if ENXUTO else '==' + k + '==') for k in s['chaves'][:6])), st['box']))
                 for x in [y for y in s['pontos'] if y.startswith('★')][:3]: bl.append(Paragraph('•&nbsp; ' + rich(x[2:]), ParagraphStyle('rv', parent=st['box'], leftIndent=8, firstLineIndent=-8)))
                 if s.get('ext'): bl.append(Paragraph(PI_NOTA, st['box']))
                 E += [faixa(1, bl), Spacer(1, 3)]
