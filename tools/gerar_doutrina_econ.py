@@ -28,7 +28,8 @@ for k, f in D.items():
     if f.get('checklist'): secs.append({'titulo': 'Checklist de fixação', 'lei': [plano(x) for x in f['checklist']]})
     if f.get('nota_revisao'): secs[0]['peg'] = plano(f['nota_revisao'])
     tit = titulo_item(k); titulos[k] = tit
-    fichas[k] = {'titulo': tit, 'secs': secs}
+    # o pop-up lê d.fontes.map(...) para o rodapé "Síntese própria; fontes:": sem o campo a ficha não abre (ficava em "Carregando…")
+    fichas[k] = {'titulo': tit, 'secs': secs, 'fontes': [['Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 22/12/2026', '']]}
 open(os.path.join(RAIZ, 'js', 'doutrina-econ.js'), 'w', encoding='utf-8').write(
     '/* Teoria de Economia e Finanças Públicas (edital RFB, matéria 6): resumo, tabelas comparativas e checklist por item (gerado por tools/gerar_doutrina_econ.py a partir de tools/apostila_econrfb_dados.json).\n   Carregado só ao abrir o pop-up (o mapa assunto -> ficha fica em js/teoria.js, bloco ECON_BLOCO). */\nconst DOUTRINA_ECON = ' + json.dumps(fichas, ensure_ascii=False, indent=1) + ';\n')
 bloco = '''/* ECON_BLOCO:INI (gerado por tools/gerar_doutrina_econ.py) */
