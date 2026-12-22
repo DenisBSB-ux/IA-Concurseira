@@ -408,4 +408,6 @@ function alternarTelaCheia(){
     else (document.documentElement.requestFullscreen||function(){return Promise.reject();}).call(document.documentElement).catch(()=>{});
   }catch(_){}
 }
-document.addEventListener('fullscreenchange', ()=>{ try{ if(typeof render==='function' && STATE.quiz) render(); }catch(_){} });
+// tela cheia na questão: mostra só o cartão da questão (sem cabeçalho, menu lateral, trilha nem filtros); a classe sai junto com a tela cheia
+function marcarTelaCheiaQuestao(){ try{ document.body.classList.toggle('qm-tela-cheia', !!document.fullscreenElement && !!STATE.quiz); }catch(_){} }
+document.addEventListener('fullscreenchange', ()=>{ marcarTelaCheiaQuestao(); try{ if(typeof render==='function' && STATE.quiz) render(); }catch(_){} });
