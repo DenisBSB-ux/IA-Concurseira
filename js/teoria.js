@@ -360,6 +360,10 @@ const LEI_FONTES = {
   'NBC TG 24':{ arquivo:'js/nbctg24-texto.js', global:'NBCTG24_TEXTO', titulo:'NBC TG 24 · Evento subsequente (CFC; texto do PDF oficial, conferir revisão vigente)', max:22 },
   'NBC TG 25':{ arquivo:'js/nbctg25-texto.js', global:'NBCTG25_TEXTO', titulo:'NBC TG 25 · Provisões, passivos contingentes e ativos contingentes (CFC; texto do PDF oficial, conferir revisão vigente)', max:92 },
   'NBC TG 26':{ arquivo:'js/nbctg26-texto.js', global:'NBCTG26_TEXTO', titulo:'NBC TG 26 · Apresentação das demonstrações contábeis (CFC; texto do PDF oficial, conferir revisão vigente)', max:138 },
+  'NBC TG 09':{ arquivo:'js/nbctg09-texto.js', global:'NBCTG09_TEXTO', titulo:'NBC TG 09 · Demonstração do valor adicionado (CFC; texto do PDF oficial, conferir revisão vigente)', max:52 },
+  'NBC TG 12':{ arquivo:'js/nbctg12-texto.js', global:'NBCTG12_TEXTO', titulo:'NBC TG 12 · Ajuste a valor presente (CFC; texto do PDF oficial, conferir revisão vigente)', max:39 },
+  'NBC TG 46':{ arquivo:'js/nbctg46-texto.js', global:'NBCTG46_TEXTO', titulo:'NBC TG 46 · Mensuração do valor justo (CFC; texto do PDF oficial, conferir revisão vigente)', max:99 },
+  'ITG 2000':{ arquivo:'js/itg2000-texto.js', global:'ITG2000_TEXTO', titulo:'ITG 2000 · Escrituração contábil (CFC; texto do PDF oficial, conferir revisão vigente)', max:36 },
   'NBC TG 41':{ arquivo:'js/nbctg41-texto.js', global:'NBCTG41_TEXTO', titulo:'NBC TG 41 · Resultado por ação (CFC; texto do PDF oficial, conferir revisão vigente)', max:73 },
   'NBC TG 50':{ arquivo:'js/nbctg50-texto.js', global:'NBCTG50_TEXTO', titulo:'NBC TG 50 · Contratos de seguro (CFC; texto do PDF oficial, conferir revisão vigente)', max:132 },
   'NBC TG 27':{ arquivo:'js/nbctg27-texto.js', global:'NBCTG27_TEXTO', titulo:'NBC TG 27 · Ativo imobilizado (CFC; texto do PDF oficial, conferir revisão vigente)', max:80 },
@@ -389,8 +393,8 @@ function teoriaLeisDaQuestao(q){
   if((mm = linha.match(/S[úu]mula\s*(\d+)\s*·\s*TCU/i))) refs = refs.concat([{ norma:'SUM TCU', n:mm[1], txt:true }]);
   if((mm = linha.match(/Item\s+(A?\d+)[^·]*·\s*NBC TA\s*(\d+)/i)) && LEI_FONTES['NBC TA '+mm[2]]) refs = refs.concat([{ norma:'NBC TA '+mm[2], n:mm[1].toUpperCase(), txt:true }]);
   // NBC TG / CPC (ex.: "Item 67 · NBC TG 27", "Itens 3, 4 e 5 · NBC TG Estrutura Conceitual", "Item B64 · NBC TG 48"): vale o 1º item citado e a referência da linha ⚖️ vem antes do campo Artigo
-  if((mm = linha.match(/Ite(?:m|ns)\s+([A-Z]{0,3}\d+(?:\.\d+)*[A-Z]{0,2})[^·]*·\s*(?:NBC TG|CPC)\s*(\d+|Estrutura Conceitual)/i))){
-    const nn = /^\d+$/.test(mm[2]) ? 'NBC TG '+mm[2].padStart(2,'0') : 'NBC TG Estrutura Conceitual';
+  if((mm = linha.match(/Ite(?:m|ns)\s+([A-Z]{0,3}\d+(?:\.\d+)*[A-Z]{0,2})[^·]*·\s*(NBC TG|CPC|ITG)\s*(\d+|Estrutura Conceitual)/i))){
+    const nn = /^ITG$/i.test(mm[2]) ? 'ITG '+mm[3] : /^\d+$/.test(mm[3]) ? 'NBC TG '+mm[3].padStart(2,'0') : 'NBC TG Estrutura Conceitual';
     if(LEI_FONTES[nn]) refs = [{ norma:nn, n:mm[1].toUpperCase(), txt:true }].concat(refs);
   }
   if((mm = linha.match(/S[úu]mula Vinculante\s*(\d+)/i))) refs = refs.concat([{ norma:'SUM', n:'SV '+mm[1], txt:true }]);
@@ -571,9 +575,21 @@ function doutrinaEconDaQuestao(q){
   return null;
 }
 /* ECON_BLOCO:FIM */
+/* CONT_BLOCO:INI (gerado por tools/gerar_doutrina_cont.py) */
+const CONT_TITULOS = {"1.1": "Patrimônio: componentes patrimoniais, ativo, passivo e situação líquida. Equação fundamental do patrimônio", "3": "Sistema de contas, contas patrimoniais, de resultado e plano de contas", "4": "Escrituração: conceito e métodos, partidas dobradas, lançamento contábil, rotina, fórmulas, processos de escrituração", "17": "Folha de pagamentos: cálculos, tratamento de encargos e contabilização", "4.1": "Livros Contábeis Obrigatórios, SPED Contábil", "2": "Fatos contábeis e respectivas variações patrimoniais", "18": "Operações com mercadorias, fatores que alteram valores de compra e venda, forma de registro e apuração do custo das mercadorias ou dos serviços vendidos (NBC TG 16 (R2))", "1.4": "Ativos: conceitos, estrutura, classificações, contas, processos de avaliação, registros contábeis e evidenciações", "6": "Instrumentos financeiros: definições, classificação, reconhecimento e mensuração (NBC TG 48)", "12": "Tratamentos de Reparo e conservação de bens do ativo, gastos de capital versus gastos do período (NBC TG 27 (R4))", "11": "Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da vida útil, forma de cálculo e registros (NBC TG 27 (R4))", "23": "Mensuração a Valor justo e apuração dos ativos líquidos: conceitos envolvidos, cálculos e apuração e tratamento contábil (NBC TG 46 (R2))", "15": "Operações financeiras ativas e passivas, tratamento contábil e cálculo das variações monetárias, das receitas e despesas financeiras, empréstimos e financiamentos: apropriação de principal, juros transcorridos e a transcorrer e tratamento técnico dos ajustes a valor presente", "13": "Debêntures, conceito, avaliação e tratamento contábil", "1.5": "Passivos: conceitos, estrutura, classificações, contas, processos de avaliação, registros contábeis e evidenciações", "1.6": "Patrimônio líquido: capital social, adiantamentos para aumento de capital, ajustes de avaliação patrimonial, ações em tesouraria, prejuízos acumulados, reservas de capital e de lucros, cálculos, constituição, utilização, reversão, registros contábeis e formas de evidenciação", "7": "Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25)", "25.1": "Balanço Patrimonial: obrigatoriedade, apresentação, conteúdo dos grupos e subgrupos", "25": "Demonstrações Contábeis, obrigatoriedade de apresentação e elaboração (Lei n. 6.404/76 e NBC)", "25.2": "Demonstração do Resultado do Exercício: estrutura, evidenciação, características e elaboração", "27": "Análise das Demonstrações. Análise horizontal e indicadores de evolução. Índices e quocientes financeiros de estrutura, liquidez, rentabilidade e econômicos", "25.5": "Demonstração do Fluxo de Caixa: obrigatoriedade, conceito, métodos de elaboração e forma de apresentação"};
+function doutrinaContDaQuestao(q){
+  if(!/^contabilidade geral e de custos/i.test(String(q.materia||'').trim())) return null;
+  const norm = s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim();
+  for(const x of [q.tema, q.temaOriginal]){
+    const m = String(x||'').trim().match(/^(\d+(?:\.\d+)*)\s+(.*)$/);
+    if(m && CONT_TITULOS[m[1]] && norm(m[2]).slice(0,28) === norm(CONT_TITULOS[m[1]]).slice(0,28)) return 'cont:' + m[1];   // número E início do título iguais (a lista da SEEC usa outra numeração)
+  }
+  return null;
+}
+/* CONT_BLOCO:FIM */
 function doutrinaDaQuestao(q){
   if(!q) return null;
-  { const k = doutrinaDfDaQuestao(q) || doutrinaDadmDaQuestao(q) || doutrinaPtDaQuestao(q) || doutrinaAfoDaQuestao(q) || doutrinaCpDaQuestao(q) || doutrinaEconDaQuestao(q); if(k) return k; } const t = String(q.q||'') + ' ' + String(q.tema||'');
+  { const k = doutrinaDfDaQuestao(q) || doutrinaDadmDaQuestao(q) || doutrinaPtDaQuestao(q) || doutrinaAfoDaQuestao(q) || doutrinaCpDaQuestao(q) || doutrinaEconDaQuestao(q) || doutrinaContDaQuestao(q); if(k) return k; } const t = String(q.q||'') + ' ' + String(q.tema||'');
   const ehConst = /constitucional/i.test(String(q.materia||''));   // 'gerações futuras' e 'eficácia' aparecem em outras disciplinas
   if(ehConst && /Bonavides|gera[çc][õo]es|dimens[õo]es.{0,30}direitos fundamentais/i.test(t)) return 'geracoes';
   if(ehConst && /efic[áa]cia (plena|contida|limitada)|normas (constitucionais )?program[áa]ticas|classifica[çc][ãa]o tripartite|aplicabilidade das normas|restringida pelo legislador infraconstitucional/i.test(t)) return 'eficacia';
@@ -591,6 +607,7 @@ function doutrinaDaQuestao(q){
 }
 function doutrinaTitulo(chave){
   if(/^afo:/.test(chave)) return 'AFO · ' + (AFO_TITULOS[String(chave).slice(4)] || 'apostila');
+  if(/^cont:/.test(chave)) return 'Contabilidade · ' + (CONT_TITULOS[String(chave).slice(5)] || 'teoria');
   if(/^econ:/.test(chave)) return 'Economia · ' + (ECON_TITULOS[String(chave).slice(5)] || 'teoria');
   if(/^cp:/.test(chave)) return 'Contabilidade Pública · ' + (CP_TITULOS[String(chave).slice(3)] || 'apostila');
   if(/^pt:/.test(chave)) return 'Português · ' + (PT_TITULOS[String(chave).slice(3)] || 'apostila');
@@ -635,6 +652,17 @@ function doutrinaAfoCarregar(){
     anexarScriptComTimeout(sc);
   });
   return doutrinaAfoPromessa;
+}
+let doutrinaContPromessa = null;
+function doutrinaContCarregar(){
+  if(typeof DOUTRINA_CONT!=='undefined') return Promise.resolve();
+  if(doutrinaContPromessa) return doutrinaContPromessa;
+  doutrinaContPromessa = new Promise((ok,falha)=>{
+    const sc = document.createElement('script'); sc.src = 'js/doutrina-cont.js?v=' + ((window.__TCDF_BUILD__||{}).versao||'');
+    sc.onload = ok; sc.onerror = ()=>{ doutrinaContPromessa = null; falha(new Error('Não foi possível carregar a teoria.')); };
+    anexarScriptComTimeout(sc);
+  });
+  return doutrinaContPromessa;
 }
 let doutrinaEconPromessa = null;
 function doutrinaEconCarregar(){
@@ -743,6 +771,10 @@ async function doutrinaAbrir(chave, uid){
     document.getElementById('lei-corpo').textContent = 'Carregando…';
     try{ await doutrinaAfoCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
     d = DOUTRINA_AFO[String(chave).slice(4)]; if(d) ini = doutrinaDfSecao(d, BY_UID[uid]||{});
+  } else if(!d && /^cont:/.test(chave)){
+    document.getElementById('lei-corpo').textContent = 'Carregando…';
+    try{ await doutrinaContCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
+    d = DOUTRINA_CONT[String(chave).slice(5)]; if(d) ini = doutrinaDfSecao(d, BY_UID[uid]||{});
   } else if(!d && /^econ:/.test(chave)){
     document.getElementById('lei-corpo').textContent = 'Carregando…';
     try{ await doutrinaEconCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
