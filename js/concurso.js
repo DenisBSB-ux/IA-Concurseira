@@ -548,6 +548,7 @@ function concImportadasDaMateria(m){
   const vistos = new Set(), out = [];
   try{ ALL_QUESTIONS.forEach(q => {
     const nm = q.materia; if(!nm || vistos.has(nm) || q.duplicataOculta) return; vistos.add(nm);
+    if(concListaFora(nm)) return;
     if(concEntradaDaMateria(nm)) return;
     const n = concNucleo(nm); if(n && (n === alvo || alvo.includes(n) || n.includes(alvo) || concPalavrasContidas(n, alvo) || concListaExtra(m, n))) out.push({ slug: 'imp:' + concNorm(nm), mat: nm, nome: nm, n: 0, dir: [], rel: [] });
   }); }catch(_){}
@@ -764,9 +765,12 @@ function foraDoCargoBotao(){
 }
 function concursoForaVisivel(){ try{ return localStorage.getItem('ia_conc_fora_v2') === '1'; }catch(_){ return false; } }      // a escolha "mostrar fora do edital" é lembrada entre sessões
 /* listas feitas para um concurso só (usuário, 22/12/2026: lista e apostila da RFB são específicas da RFB; não alteram outro concurso): nome da lista -> id do único concurso onde ela fica visível */
-const CONC_LISTA_EXCLUSIVA = { 'Contabilidade Geral e Avançada': 'rfb-2026-carreira-tributaria-aduaneira' };
+const CONC_LISTA_EXCLUSIVA = { 'Contabilidade Geral e Avançada': 'rfb-2026-carreira-tributaria-aduaneira', 'Auditoria': 'rfb-2026-carreira-tributaria-aduaneira' };
+/* listas que o concurso NÃO usa (campo listasFora do cadastro): não entram como lista da matéria nem ficam visíveis (ex.: RFB × "Auditoria Fiscal do ICMS e do ISS", feita para o edital da SEEC) */
+const concListaFora = nome => { try{ return ((CONCURSO && CONCURSO.listasFora) || []).includes(nome); }catch(_){ return false; } };
 function concursoMateriaNoCargo(nome, cmp){
   const exclusivo = CONC_LISTA_EXCLUSIVA[nome]; if(exclusivo && exclusivo !== CONCURSO.id) return false;
+  if(concListaFora(nome)) return false;
   const nm = concNorm(nome);
   const e = concEntradaDaMateria(nome);
   /* a lista "Licitações e contratos administrativos" (Lei 14.133) só fica no cargo quando o edital cobre licitações/contratos; antes ficava visível em qualquer concurso */
