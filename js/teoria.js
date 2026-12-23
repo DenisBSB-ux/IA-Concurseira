@@ -346,6 +346,31 @@ const LEI_FONTES = {
   'NBC TA 560':{ arquivo:'js/nbcta560-texto.js', global:'NBCTA560_TEXTO', titulo:'NBC TA 560 · Eventos subsequentes (CFC; texto do PDF oficial, conferir revisão vigente)', max:17 },
   'NBC TA 570':{ arquivo:'js/nbcta570-texto.js', global:'NBCTA570_TEXTO', titulo:'NBC TA 570 · Continuidade operacional (CFC; texto do PDF oficial, conferir revisão vigente)', max:44 },
   'NBC TA 580':{ arquivo:'js/nbcta580-texto.js', global:'NBCTA580_TEXTO', titulo:'NBC TA 580 · Representações formais (CFC; texto do PDF oficial, conferir revisão vigente)', max:20 },
+  'NBC TG 01':{ arquivo:'js/nbctg01-texto.js', global:'NBCTG01_TEXTO', titulo:'NBC TG 01 · Redução ao valor recuperável de ativos (CFC; texto do PDF oficial, conferir revisão vigente)', max:136 },
+  'NBC TG 02':{ arquivo:'js/nbctg02-texto.js', global:'NBCTG02_TEXTO', titulo:'NBC TG 02 · Efeitos das mudanças nas taxas de câmbio e conversão de demonstrações contábeis (CFC; texto do PDF oficial, conferir revisão vigente)', max:60 },
+  'NBC TG 03':{ arquivo:'js/nbctg03-texto.js', global:'NBCTG03_TEXTO', titulo:'NBC TG 03 · Demonstração dos fluxos de caixa (CFC; texto do PDF oficial, conferir revisão vigente) — ATENÇÃO: o PDF consolidado já traz a Revisão NBC 31 (vale a partir de 2027); trechos marcados "Revisão NBC 31" não estão em vigor em 2026', max:65 },
+  'NBC TG 04':{ arquivo:'js/nbctg04-texto.js', global:'NBCTG04_TEXTO', titulo:'NBC TG 04 · Ativo intangível (CFC; texto do PDF oficial, conferir revisão vigente)', max:131 },
+  'NBC TG 06':{ arquivo:'js/nbctg06-texto.js', global:'NBCTG06_TEXTO', titulo:'NBC TG 06 · Arrendamentos (CFC; texto do PDF oficial, conferir revisão vigente)', max:106 },
+  'NBC TG 07':{ arquivo:'js/nbctg07-texto.js', global:'NBCTG07_TEXTO', titulo:'NBC TG 07 · Subvenção e assistência governamentais (CFC; texto do PDF oficial, conferir revisão vigente)', max:39 },
+  'NBC TG 15':{ arquivo:'js/nbctg15-texto.js', global:'NBCTG15_TEXTO', titulo:'NBC TG 15 · Combinação de negócios (CFC; texto do PDF oficial, conferir revisão vigente)', max:67 },
+  'NBC TG 16':{ arquivo:'js/nbctg16-texto.js', global:'NBCTG16_TEXTO', titulo:'NBC TG 16 · Estoques (CFC; texto do PDF oficial, conferir revisão vigente)', max:39 },
+  'NBC TG 18':{ arquivo:'js/nbctg18-texto.js', global:'NBCTG18_TEXTO', titulo:'NBC TG 18 · Investimento em coligada, controlada e empreendimento controlado em conjunto (CFC; texto do PDF oficial, conferir revisão vigente)', max:47 },
+  'NBC TG 20':{ arquivo:'js/nbctg20-texto.js', global:'NBCTG20_TEXTO', titulo:'NBC TG 20 · Custos de empréstimos (CFC; texto do PDF oficial, conferir revisão vigente)', max:28 },
+  'NBC TG 23':{ arquivo:'js/nbctg23-texto.js', global:'NBCTG23_TEXTO', titulo:'NBC TG 23 · Políticas contábeis, mudança de estimativa e retificação de erro (CFC; texto do PDF oficial, conferir revisão vigente)', max:53 },
+  'NBC TG 24':{ arquivo:'js/nbctg24-texto.js', global:'NBCTG24_TEXTO', titulo:'NBC TG 24 · Evento subsequente (CFC; texto do PDF oficial, conferir revisão vigente)', max:22 },
+  'NBC TG 25':{ arquivo:'js/nbctg25-texto.js', global:'NBCTG25_TEXTO', titulo:'NBC TG 25 · Provisões, passivos contingentes e ativos contingentes (CFC; texto do PDF oficial, conferir revisão vigente)', max:92 },
+  'NBC TG 26':{ arquivo:'js/nbctg26-texto.js', global:'NBCTG26_TEXTO', titulo:'NBC TG 26 · Apresentação das demonstrações contábeis (CFC; texto do PDF oficial, conferir revisão vigente)', max:138 },
+  'NBC TG 41':{ arquivo:'js/nbctg41-texto.js', global:'NBCTG41_TEXTO', titulo:'NBC TG 41 · Resultado por ação (CFC; texto do PDF oficial, conferir revisão vigente)', max:73 },
+  'NBC TG 50':{ arquivo:'js/nbctg50-texto.js', global:'NBCTG50_TEXTO', titulo:'NBC TG 50 · Contratos de seguro (CFC; texto do PDF oficial, conferir revisão vigente)', max:132 },
+  'NBC TG 27':{ arquivo:'js/nbctg27-texto.js', global:'NBCTG27_TEXTO', titulo:'NBC TG 27 · Ativo imobilizado (CFC; texto do PDF oficial, conferir revisão vigente)', max:80 },
+  'NBC TG 28':{ arquivo:'js/nbctg28-texto.js', global:'NBCTG28_TEXTO', titulo:'NBC TG 28 · Propriedade para investimento (CFC; texto do PDF oficial, conferir revisão vigente)', max:84 },
+  'NBC TG 31':{ arquivo:'js/nbctg31-texto.js', global:'NBCTG31_TEXTO', titulo:'NBC TG 31 · Ativo não circulante mantido para venda e operação descontinuada (CFC; texto do PDF oficial, conferir revisão vigente)', max:43 },
+  'NBC TG 32':{ arquivo:'js/nbctg32-texto.js', global:'NBCTG32_TEXTO', titulo:'NBC TG 32 · Tributos sobre o lucro (CFC; texto do PDF oficial, conferir revisão vigente)', max:94 },
+  'NBC TG 33':{ arquivo:'js/nbctg33-texto.js', global:'NBCTG33_TEXTO', titulo:'NBC TG 33 · Benefícios a empregados (CFC; texto do PDF oficial, conferir revisão vigente)', max:177 },
+  'NBC TG 39':{ arquivo:'js/nbctg39-texto.js', global:'NBCTG39_TEXTO', titulo:'NBC TG 39 · Instrumentos financeiros: apresentação (CFC; texto do PDF oficial, conferir revisão vigente)', max:50 },
+  'NBC TG 47':{ arquivo:'js/nbctg47-texto.js', global:'NBCTG47_TEXTO', titulo:'NBC TG 47 · Receita de contrato com cliente (CFC; texto do PDF oficial, conferir revisão vigente)', max:129 },
+  'NBC TG 48':{ arquivo:'js/nbctg48-texto.js', global:'NBCTG48_TEXTO', titulo:'NBC TG 48 · Instrumentos financeiros (CFC; texto do PDF oficial, conferir revisão vigente)', max:0 },
+  'NBC TG Estrutura Conceitual':{ arquivo:'js/nbctgec-texto.js', global:'NBCTGEC_TEXTO', titulo:'NBC TG Estrutura Conceitual · Estrutura Conceitual para Relatório Financeiro (CFC; texto do PDF oficial, conferir revisão vigente)', max:0 },
   'Lei 8.987':{ arquivo:'js/l8987-texto.js', global:'L8987_TEXTO', titulo:'Lei 8.987/1995 · Concessões e permissões de serviços públicos (compilação vigente da Câmara dos Deputados, via Normas.leg.br)', max:47 },
   'Lei 11.079':{ arquivo:'js/l11079-texto.js', global:'L11079_TEXTO', titulo:'Lei 11.079/2004 · Parcerias público-privadas (PPP) (compilação vigente da Câmara dos Deputados, via Normas.leg.br)', max:30 },
   'Lei 13.019':{ arquivo:'js/l13019-texto.js', global:'L13019_TEXTO', titulo:'Lei 13.019/2014 · Marco regulatório das organizações da sociedade civil (termos de colaboração e de fomento, acordo de cooperação) (compilação vigente da Câmara dos Deputados, via Normas.leg.br)', max:88 },
@@ -363,6 +388,11 @@ function teoriaLeisDaQuestao(q){
   if((mm = linha.match(/Art\.?\s*(\d+)[^·]*·\s*EC 132/))) refs = refs.concat([{ norma:'EC 132', n:+mm[1] }]);
   if((mm = linha.match(/S[úu]mula\s*(\d+)\s*·\s*TCU/i))) refs = refs.concat([{ norma:'SUM TCU', n:mm[1], txt:true }]);
   if((mm = linha.match(/Item\s+(A?\d+)[^·]*·\s*NBC TA\s*(\d+)/i)) && LEI_FONTES['NBC TA '+mm[2]]) refs = refs.concat([{ norma:'NBC TA '+mm[2], n:mm[1].toUpperCase(), txt:true }]);
+  // NBC TG / CPC (ex.: "Item 67 · NBC TG 27", "Itens 3, 4 e 5 · NBC TG Estrutura Conceitual", "Item B64 · NBC TG 48"): vale o 1º item citado e a referência da linha ⚖️ vem antes do campo Artigo
+  if((mm = linha.match(/Ite(?:m|ns)\s+([A-Z]{0,3}\d+(?:\.\d+)*[A-Z]{0,2})[^·]*·\s*(?:NBC TG|CPC)\s*(\d+|Estrutura Conceitual)/i))){
+    const nn = /^\d+$/.test(mm[2]) ? 'NBC TG '+mm[2].padStart(2,'0') : 'NBC TG Estrutura Conceitual';
+    if(LEI_FONTES[nn]) refs = [{ norma:nn, n:mm[1].toUpperCase(), txt:true }].concat(refs);
+  }
   if((mm = linha.match(/S[úu]mula Vinculante\s*(\d+)/i))) refs = refs.concat([{ norma:'SUM', n:'SV '+mm[1], txt:true }]);
   else if((mm = linha.match(/S[úu]mula\s*(\d+)\s*·\s*STF/i))) refs = refs.concat([{ norma:'SUM', n:'S '+mm[1], txt:true }]);
   if((mm = linha.match(/Art\.?\s*(\d+-[A-Z])\b[^·]*·\s*([^·(]+?)\s*$/))){ const nn = normalizarNorma(mm[2].replace(/\/\d{4}$/,'').trim()); if(LEI_FONTES[nn]) refs = [{ norma:nn, n:mm[1], txt:true }].concat(refs.filter(r=> !(r.norma===nn && String(r.n)===mm[1].split('-')[0]))); }

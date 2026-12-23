@@ -40,7 +40,7 @@ import sys,json
 s=open(sys.argv[1]).read()
 try: d=json.loads(s[s.index('{'):])
 except Exception: print('✗ auditar_lista: saída ilegível\n',s[-300:]); sys.exit(1)
-bloq=('semBotaoNaPlataforma','semPopup','semCampoArtigo','semAlvo','gabaritoDiferente','semResolucao','idsRepetidos')
+bloq=('semBotaoNaPlataforma','semPopup','popupSemTexto','semCampoArtigo','semAlvo','gabaritoDiferente','semResolucao','idsRepetidos')
 ruim={k:(len(v) if isinstance(v,list) else v) for k,v in d.items() if k in bloq and v not in ([],0,True,None,'')}
 if not ruim: ruim={k:(len(v) if isinstance(v,list) else v) for k,v in d.items() if v not in ([],0,True,None,'') and k not in ('lidas','originais','atualizacaoAConferir','dispositivoComVideADI','comBadgeAtualizada','semPopupJustificado')}
 if ruim: print('✗ pop-up/gabarito (auditar_lista):',ruim); sys.exit(1)

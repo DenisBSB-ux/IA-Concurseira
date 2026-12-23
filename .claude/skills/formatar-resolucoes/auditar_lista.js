@@ -28,7 +28,8 @@ const srv = spawn('python3', ['-m', 'http.server', '8398'], { stdio: 'ignore' })
       let badge = false; try { badge = !!questaoAtualizadaAviso(q); } catch (_) {}
       rows.push({ n: i + 1, vide, juris, conferido, badge, g: q.g || '', gIgual: !!O[i] && q.g === O[i].g, res: !!(q.r && q.r.length > 30), pop: l.length > 0 || botao, botao, texto: texto || (botao && l.length === 0), ref });
     }
-    const semArtigo = []; md.split(/\n(?=## QUESTÃO )/).slice(1).forEach((bl, k) => { if (/^⚖️(?!.*Eixo \d)/m.test(bl) && !/^\*\*Artigo:\*\*/m.test(bl)) semArtigo.push(k + 1); });
+    const semArtigo = []; md.split(/\n(?=## QUESTÃO )/).slice(1).forEach((bl, k) => { // Eixo (Decreto 42.590) e NBC TG com 1º item não numérico (A…, B…, 5A, 3.9, Estrutura Conceitual) não cabem no campo Artigo, que só guarda números: ficam só no ⚖️ (regra de 23/12/2026)
+      if (/^⚖️(?!.*Eixo \d)/m.test(bl) && !/^\*\*Artigo:\*\*/m.test(bl) && !/^⚖️[^\n]*Ite(?:m|ns)\s+(?:[A-Z]{1,3}\d|\d+\.\d|\d+[A-Z]\b)[^\n]*·\s*NBC TG/m.test(bl) && !/^⚖️[^\n]*·\s*NBC TG Estrutura Conceitual/m.test(bl)) semArtigo.push(k + 1); });
     const ids = md.match(/\*\*ID:\*\* \S+/g) || [];
     window.__semArtigo = semArtigo;
     const mcSemErros = []; md.split(/\n(?=## QUESTÃO )/).slice(1).forEach((bl, k) => { if (/^- \*\*[A-E]\)\*\*/m.test(bl) && !/^⚠️ ERROS/m.test(bl)) mcSemErros.push(k + 1); });
