@@ -203,6 +203,16 @@ const APOSTILAS = [
   "local": true,
   "c": "rfb-2026-carreira-tributaria-aduaneira",
   "rev": "202612231657"
+ },
+ {
+  "m": "Auditoria",
+  "t": "Auditoria — apostila por itens do edital (RFB)",
+  "id": "",
+  "kb": 675,
+  "url": "apostilas/auditoria-rfb/Auditoria_RFB_apostila.pdf",
+  "local": true,
+  "c": "rfb-2026-carreira-tributaria-aduaneira",
+  "rev": "202612231820"
  }
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
