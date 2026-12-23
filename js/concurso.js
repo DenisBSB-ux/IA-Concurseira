@@ -92,6 +92,21 @@ function concursoSalvar(c){
   CONC_DB.ativo = id; CONC_DB.cargo = ((novo.cargos || [])[0] || {}).nome || '';
   concursoGravarDB();      // a escolha (obrigatória) só vale quando o usuário confirma em "Estudar este"
 }
+/* aviso ao trocar de concurso (usuário, 23/12/2026): só a RFB foi reorganizada item a item pelo edital; as listas e apostilas específicas dela não valem nos outros concursos */
+function concursoAvisoTroca(c){
+  try{
+    const rfb = /^rfb-/.test(String(c.id || ''));
+    const nome = esc(String(c.nome || c.id || 'Concurso'));
+    const msg = rfb
+      ? 'Listas e apostilas específicas deste edital: Contabilidade Geral e Avançada, Auditoria e Economia e Finanças Públicas têm lista e apostila próprias, na numeração do edital da RFB. Elas não aparecem nem mudam nos outros concursos.'
+      : 'Este concurso usa as listas da base, ainda não reorganizadas item a item pelo edital dele. Só a RFB foi reorganizada até agora; as listas e apostilas específicas da RFB não aparecem aqui.';
+    const ant = document.getElementById('conc-aviso-troca'); if(ant) ant.remove();
+    const el = document.createElement('div'); el.id = 'conc-aviso-troca'; el.className = 'conc-aviso-troca'; el.setAttribute('role', 'status');
+    el.innerHTML = '<div class="cat-txt"><b>' + nome + '</b><span>' + esc(msg) + '</span></div><button type="button" class="cat-ok">Entendi</button>';
+    el.querySelector('.cat-ok').onclick = () => el.remove();
+    document.body.appendChild(el);
+  }catch(_){}
+}
 function concursoEscolher(id, cargo){ CONC_DB.ativo = id; CONC_DB.cargo = cargo || ''; CONC_DB.escolhido = true; concursoGravarDB(); }
 function concursoExcluir(id){ CONC_DB.lista = CONC_DB.lista.filter(x => x.id !== id); if(concursoEhEmbutido(id)){ CONC_DB.ocultos = (CONC_DB.ocultos || []).filter(x => x !== id).concat(id); } if(CONC_DB.ativo === id){ CONC_DB.ativo = 'padrao'; CONC_DB.cargo = ''; } concursoGravarDB(); }
 function concursoDataObj(iso){
@@ -740,6 +755,7 @@ function concursoTelaBind(){
       if(c.id !== 'padrao' && (c.cargos || []).length && !CONC_SEL_CARGO){ alert('Escolha o cargo.'); return; }
       CONC_TELA_ABERTA = false; concursoSessaoMarcar(true); concursoEscolher(c.id, c.id === 'padrao' ? '' : CONC_SEL_CARGO); window.scrollTo(0, 0); render();
       if(typeof ativarPerfilDeEstudo === 'function') ativarPerfilDeEstudo();      // progresso e estatísticas deste concurso/cargo
+      concursoAvisoTroca(c);
     }
   });
   raiz.addEventListener('change', e => { if(e.target && e.target.name === 'ct-cargo'){ CONC_SEL_CARGO = e.target.value; render(); } });
