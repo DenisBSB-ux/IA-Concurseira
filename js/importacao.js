@@ -752,7 +752,7 @@ async function processImportedText(content, sugestaoNome, modoForcado){
     // Nome novo: compara o CONTEÚDO (enunciados) com as matérias existentes e, se
     // a sobreposição for forte, pergunta antes de criar uma matéria separada com o
     // mesmo conteúdo sob outro nome.
-    if(existentes.length===0 && !modoForcado){
+    if(existentes.length===0 && !modoForcado && !listaExclusivaDeConcurso(materiaNome)){      // lista própria de um concurso (ex.: RFB) é cópia de propósito: não oferece mesclar
       const semelhante = encontrarMateriaSemelhante(materiaNome, results);
       if(semelhante){
         STATE.importSemelhante = { content, materiaNome, results, ignoradas, semGabarito, materiaExistente: semelhante.materia, pct: semelhante.pct };
@@ -1397,7 +1397,16 @@ function sobreposicao(a, b){
 // estão na base. A sugestão é sempre mesclar a menor na maior.
 // true se os dois nomes são matérias diferentes de um mesmo concurso (edital): o conteúdo em comum é
 // intencional (questão copiada para o item do edital), então não se sugere mesclar
+/* lista própria de um concurso (CONC_LISTA_EXCLUSIVA, js/concurso.js): é cópia intencional de outra lista (reclassificada pelo edital dele) e nunca deve ser mesclada nem oferecida para mesclar; aceita "Banca - Matéria - data" ou só o nome */
+function listaExclusivaDeConcurso(nome){
+  try{
+    if(typeof CONC_LISTA_EXCLUSIVA === 'undefined') return false;
+    const nuc = (String(nome || '').match(/^.+? - (.+) - \d{4}(?:-\d{2}-\d{2})?$/) || [])[1] || String(nome || '');
+    return !!CONC_LISTA_EXCLUSIVA[nuc.trim()];
+  }catch(_){ return false; }
+}
 function materiasDistintasDoMesmoEdital(a, b){
+  if(listaExclusivaDeConcurso(a) || listaExclusivaDeConcurso(b)) return true;
   try{
     if(typeof concursosTodos !== 'function') return false;
     return concursosTodos().some(c => {
