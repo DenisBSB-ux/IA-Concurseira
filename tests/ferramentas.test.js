@@ -100,4 +100,14 @@ const q = (uid, materia, tema, enun, extra) => Object.assign({ uid, materia, tem
   t('2ª matéria acha o item 1 dela', lt.find(x => String(x.n) === '1').label, '1 Imposto sobre a Renda');
   t('lista sem cabeçalho devolve tudo', NE.linhasDaSecao([{ n: '1', label: 'a' }], 'X').length, 1);
 }
+/* lista própria de um concurso nunca é oferecida para mesclar (bug de 23/12/2026: "Direito Tributário" da RFB, cópia da D.Tributário, caía no aviso de mesclar) */
+{
+  const vm = require('vm'), m3 = mk([{ uid: 'u1', materia: 'D.Tributário', tema: 'x', q: 'x' }]);
+  vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'js', 'importacao.js'), 'utf8').replace(/^(const|let) /mg, 'var '), m3.sb);
+  const ex = m3.sb.listaExclusivaDeConcurso;
+  t('título Banca - Matéria - data da lista própria', ex('FGV - Direito Tributário - 2026-12-23'), true);
+  t('nome simples da lista própria', ex('Auditoria'), true);
+  t('lista compartilhada não é exclusiva', ex('FGV - D.Tributário - 2026-12-23'), false);
+  t('par com lista própria não vira sugestão de mesclar', m3.sb.materiasDistintasDoMesmoEdital('Direito Tributário', 'D.Tributário'), true);
+}
 console.log('ferramentas:', ok, 'ok,', falhas, 'falhas'); process.exit(falhas ? 1 : 0);
