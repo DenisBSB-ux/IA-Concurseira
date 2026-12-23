@@ -1,0 +1,2170 @@
+{
+ "1.1": {
+  "titulo": "Normas Brasileiras de Contabilidade (NBC TA e NBC PA)",
+  "resumo": "Este item reúne o arcabouço normativo da auditoria independente e os conceitos que a banca cobra de forma transversal. As ==NBC TA== orientam a execução da auditoria de demonstrações contábeis (planejamento, riscos, evidência, relatório), enquanto as NBC PA tratam de matérias de apoio, como o controle de qualidade das firmas, que deve funcionar de modo contínuo e proporcional ao porte, sem ser dispensado em firmas pequenas. O trabalho de asseguração envolve três partes: auditor independente, parte responsável e usuários previstos, e o objeto apropriado à asseguração razoável também serve à limitada, mas não o inverso. A auditoria independente emite opinião sobre as demonstrações; a perícia contábil esclarece questões técnicas em litígios. Na governança corporativa, a auditoria interna liga-se ao conselho de administração por meio do comitê de auditoria, pode ser terceirizada e vai além dos registros contábeis, avaliando riscos, controles e governança. Também cai a base de ==continuidade operacional==: as demonstrações para fins gerais a adotam, salvo intenção de liquidar ou cessar operações, e a NBC TA 570 vale para qualquer auditoria de demonstrações, não só de entidades listadas.",
+  "tabelas": [
+   {
+    "titulo": "NBC TA x NBC PA",
+    "cab": [
+     "Aspecto",
+     "NBC TA",
+     "NBC PA"
+    ],
+    "linhas": [
+     [
+      "Foco",
+      "Execução da auditoria das demonstrações contábeis",
+      "Matérias de apoio ao trabalho do auditor, como o controle de qualidade da firma"
+     ],
+     [
+      "Exemplo de tema",
+      "Riscos, evidência, amostragem, relatório",
+      "Sistema de gestão de qualidade da firma"
+     ],
+     [
+      "Alcance do controle de qualidade",
+      "Aplica-se ao trabalho de auditoria",
+      "Aplica-se também a firmas de pequeno porte, de forma proporcional"
+     ]
+    ]
+   },
+   {
+    "titulo": "Auditoria independente x perícia x auditoria interna",
+    "cab": [
+     "Atividade",
+     "Finalidade",
+     "Destinatário típico"
+    ],
+    "linhas": [
+     [
+      "Auditoria independente",
+      "Opinião sobre as demonstrações contábeis",
+      "Usuários das demonstrações"
+     ],
+     [
+      "Perícia contábil",
+      "Esclarecer questões técnicas em litígios, com laudo pericial",
+      "Juízo ou partes do litígio"
+     ],
+     [
+      "Auditoria interna",
+      "Avaliar riscos, controles e governança",
+      "Conselho de administração, via comitê de auditoria"
+     ],
+     [
+      "Comitê de auditoria",
+      "Supervisionar controles e auditorias; presta contas ao conselho",
+      "Conselho de administração"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A asseguração de informações históricas envolve auditor independente, parte responsável e usuários previstos.",
+   "Objeto apropriado para asseguração razoável também é apropriado para a limitada, mas o inverso não vale.",
+   "Firmas de pequeno porte mantêm políticas de qualidade e de monitoramento da independência, adaptadas à escala.",
+   "A revisão de qualidade do trabalho é proporcional à complexidade e ao número de julgamentos significativos.",
+   "A auditoria interna pode ser terceirizada e não se limita a opinar sobre demonstrações financeiras.",
+   "O comitê de auditoria presta contas ao conselho de administração e não substitui o auditor independente.",
+   "A NBC TA 570 aplica-se a qualquer auditoria de demonstrações, não apenas de entidades listadas."
+  ]
+ },
+ "1.2": {
+  "titulo": "Amostragem em Auditoria (NBC TA 530)",
+  "resumo": "A amostragem em auditoria trata da seleção de itens de uma população para testes de controles e de detalhes e da avaliação dos resultados. Segundo a NBC TA 530, a amostragem estatística tem duas características: ==seleção aleatória== dos itens e uso da teoria das probabilidades para avaliar os resultados; a não estatística usa o julgamento para selecionar os itens. A norma admite as duas abordagens (item A4) e afirma que a escolha entre elas é questão de julgamento do auditor, sem apontar uma como preferível (item A9). O tamanho da amostra não distingue uma abordagem da outra e pode resultar de fórmula estatística ou de julgamento profissional (item A11). Em qualquer abordagem, a evidência obtida deve ser apropriada e suficiente. A população-alvo deve corresponder ao que se quer concluir: para avaliar se um programa alcança o público pretendido, parte-se do público potencial, e não só dos cadastrados. A documentação registra critérios de estratificação e método de seleção. Na estratificação e na seleção com base em valores, o auditor considera as características da população (item A8). Na amostragem por atributos estima-se a taxa de desvios, e procedimentos analíticos podem direcionar seleções adicionais.",
+  "tabelas": [
+   {
+    "titulo": "Amostragem estatística x não estatística (NBC TA 530)",
+    "cab": [
+     "Aspecto",
+     "Estatística",
+     "Não estatística"
+    ],
+    "linhas": [
+     [
+      "Seleção dos itens",
+      "Aleatória, com probabilidade conhecida de seleção",
+      "Baseada no julgamento do auditor"
+     ],
+     [
+      "Avaliação dos resultados",
+      "Teoria das probabilidades",
+      "Julgamento profissional"
+     ],
+     [
+      "Escolha da abordagem",
+      "Questão de julgamento do auditor",
+      "Questão de julgamento do auditor"
+     ],
+     [
+      "Tamanho da amostra",
+      "Pode vir de fórmula estatística",
+      "Pode vir de julgamento; o tamanho não define a abordagem"
+     ]
+    ]
+   },
+   {
+    "titulo": "Pontos de atenção em provas",
+    "cab": [
+     "Tema",
+     "Ideia central"
+    ],
+    "linhas": [
+     [
+      "População-alvo",
+      "Deve refletir o universo sobre o qual se quer concluir"
+     ],
+     [
+      "Documentação",
+      "Registra critérios de estratificação e método de seleção"
+     ],
+     [
+      "Estratificação e valor",
+      "Considerar as características da população antes de escolher"
+     ],
+     [
+      "Amostragem por atributos",
+      "Estima a taxa de desvios em um atributo, como o uso correto de CFOP ou CST"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Amostragem estatística exige seleção aleatória e uso da teoria das probabilidades.",
+   "Usar amostragem estatística ou não estatística é questão de julgamento do auditor.",
+   "O tamanho da amostra não é critério para distinguir a abordagem estatística da não estatística.",
+   "Em ambas as abordagens, a evidência obtida deve ser apropriada e suficiente.",
+   "A população-alvo deve corresponder ao universo sobre o qual se quer concluir.",
+   "A documentação registra os critérios de estratificação e o método de seleção.",
+   "Na amostragem estatística registra-se o grau de incerteza da generalização."
+  ]
+ },
+ "1.3": {
+  "titulo": "Testes de observância",
+  "resumo": "Testes de observância (testes de controle) verificam se os controles internos existem e funcionam de fato ao longo do período, ou seja, sua efetividade operacional; não se confundem com os testes substantivos, que examinam saldos e transações. A banca cobra o contexto que os cerca: conceito de controle interno como processo que reúne plano da organização, métodos e medidas para conduzir a entidade com segurança aos objetivos; componentes (ambiente de controle, avaliação de riscos, atividades de controle, informação e comunicação, monitoramento); risco como probabilidade de perda ou incerteza ligada ao cumprimento de objetivos; ==prevenção== priorizada sobre detecção; controles gerais (inclusive do sistema de software) distintos dos ==controles de aplicativos==; monitoramento contínuo e avaliações específicas; e a avaliação dos controles como etapa obrigatória da auditoria independente. Fluxograma e questionário são técnicas complementares. Cultura de confiança não dispensa teste de observância, pois confiança não é evidência. Governança e controle interno se apoiam, e comunicar deficiências com transparência favorece a melhoria contínua.",
+  "tabelas": [
+   {
+    "titulo": "Componentes do controle interno e exemplos cobrados",
+    "cab": [
+     "Componente",
+     "Ideia central",
+     "Exemplo típico"
+    ],
+    "linhas": [
+     [
+      "Ambiente de controle",
+      "Tom da direção, integridade, cultura e atribuição de autoridade; envolve todos os níveis",
+      "Medidas disciplinares aplicadas de forma consistente"
+     ],
+     [
+      "Avaliação de riscos",
+      "Identificar e analisar riscos aos objetivos, considerando dimensões financeira, operacional, estratégica e de conformidade",
+      "Priorizar riscos pelo apetite ao risco e definir respostas"
+     ],
+     [
+      "Atividades de controle",
+      "Políticas e procedimentos que tratam os riscos, com prioridade para a prevenção",
+      "Controles gerais e de aplicativos em sistemas de informação"
+     ],
+     [
+      "Informação e comunicação",
+      "Informação oportuna, clara e em todas as direções; rastreabilidade em sistemas",
+      "Acesso a informações externas relevantes"
+     ],
+     [
+      "Monitoramento",
+      "Acompanhamento contínuo e avaliações específicas da eficácia dos controles",
+      "Avaliação por auditor interno, externo ou instituição fiscalizadora"
+     ]
+    ]
+   },
+   {
+    "titulo": "Teste de observância x teste substantivo",
+    "cab": [
+     "Aspecto",
+     "Teste de observância (de controle)",
+     "Teste substantivo"
+    ],
+    "linhas": [
+     [
+      "Objeto",
+      "Efetividade operacional dos controles",
+      "Saldos, transações e divulgações"
+     ],
+     [
+      "Pergunta",
+      "O controle funciona como desenhado, durante o período?",
+      "Há distorção relevante no valor ou na informação?"
+     ],
+     [
+      "Quando é indispensável",
+      "Quando a confiança nos controles reduz os testes substantivos ou estes não bastam sozinhos",
+      "Sempre há algum procedimento substantivo para o que for relevante"
+     ],
+     [
+      "Efeito de cultura de confiança",
+      "Não dispensa o teste; confiança não é evidência",
+      "Não substitui o teste de controle"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Teste de observância avalia se o controle funciona de fato (efetividade operacional), e não apenas se está desenhado.",
+   "A avaliação dos controles internos é etapa obrigatória do processo de auditoria independente.",
+   "Controle interno é processo com plano da organização, métodos e medidas voltados ao alcance dos objetivos com segurança.",
+   "Procedimentos de prevenção têm prioridade sobre os de detecção na adoção de controles.",
+   "Controle do sistema de software integra os controles gerais, e não os controles de aplicativos.",
+   "Fluxograma e questionário de controle interno são técnicas complementares, sem hierarquia de recomendação.",
+   "Monitoramento contínuo costuma ser mais eficaz e menos oneroso que avaliações específicas isoladas.",
+   "Cultura organizacional de confiança não substitui teste de observância sobre controles de acesso."
+  ]
+ },
+ "1.4": {
+  "titulo": "Testes substantivos",
+  "resumo": "Os testes substantivos são procedimentos de auditoria desenhados para detectar distorções relevantes no nível das afirmações. Conforme a NBC TA 330, abrangem ==testes de detalhes== (classes de transações, saldos de contas e divulgações) e ==procedimentos analíticos substantivos==, que avaliam relações e tendências e são tratados na NBC TA 520. Os dois são substantivos, mas diferem em propósito e método: o teste de detalhes examina itens um a um, com documentos e confirmações; o analítico compara com valores esperados e investiga diferenças. O auditor pode combiná-los conforme o risco avaliado. Já os testes de controle verificam se os controles operam como estabelecido (efetividade operacional), o que se liga à avaliação operacional de eficiência e eficácia, e não substitui os substantivos. Programa de compliance robusto ou controles bem avaliados não permitem reduzir de forma significativa a extensão dos testes substantivos diante do risco de fraude: o ceticismo profissional exige tratar esse risco independentemente da confiança na gestão.",
+  "tabelas": [
+   {
+    "titulo": "Testes de detalhes × procedimentos analíticos substantivos",
+    "cab": [
+     "Aspecto",
+     "Testes de detalhes",
+     "Analíticos substantivos"
+    ],
+    "linhas": [
+     [
+      "Propósito",
+      "Verificar a exatidão de itens, saldos e divulgações",
+      "Avaliar plausibilidade por relações e tendências"
+     ],
+     [
+      "Método",
+      "Exame item a item (documentos, confirmação, recálculo)",
+      "Comparação com valor esperado e investigação de diferenças"
+     ],
+     [
+      "Foco",
+      "Transações, saldos e divulgações específicos",
+      "Conjuntos de dados e relações entre informações"
+     ],
+     [
+      "Natureza",
+      "Substantivo",
+      "Substantivo"
+     ]
+    ]
+   },
+   {
+    "titulo": "Testes de controle × testes substantivos",
+    "cab": [
+     "Aspecto",
+     "Testes de controle",
+     "Testes substantivos"
+    ],
+    "linhas": [
+     [
+      "Objetivo",
+      "Verificar se os controles operam como estabelecido",
+      "Detectar distorções relevantes nas afirmações"
+     ],
+     [
+      "Foco",
+      "Efetividade operacional dos controles",
+      "Valores e informações das demonstrações"
+     ],
+     [
+      "Relação com o risco",
+      "Podem reduzir a extensão dos substantivos quando confiáveis",
+      "Nunca eliminados por completo diante de risco relevante"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Testes substantivos compreendem testes de detalhes e procedimentos analíticos substantivos.",
+   "Testes de detalhes e analíticos não coincidem em propósito nem em método.",
+   "O auditor pode combinar os dois tipos conforme o risco avaliado.",
+   "Testar se os controles funcionam como estabelecido é avaliação operacional, não teste substantivo.",
+   "Compliance robusto não autoriza reduzir significativamente os testes substantivos diante do risco de fraude.",
+   "O ceticismo profissional se mantém mesmo quando a gestão parece confiável."
+  ]
+ },
+ "1.6": {
+  "titulo": "Evidências de auditoria",
+  "resumo": "A evidência de auditoria é a informação usada pelo auditor para fundamentar suas conclusões e a opinião. Segundo a NBC TA 500, item 6, o auditor deve definir e executar procedimentos apropriados às circunstâncias para obter evidência ==apropriada e suficiente==: suficiência mede a quantidade e apropriação mede a qualidade (relevância e confiabilidade). A banca explora que o achado de auditoria é um desvio em relação ao critério, nasce da comparação entre situação encontrada e critério, e não exige dano financeiro nem é sempre grave: a relevância varia. Evidência circunstancial pode sustentar achado quando suas limitações são declaradas e ela é corroborada por outros elementos. Se não houver evidência adequada e suficiente, o auditor se abstém de relatar o achado, e não o relata com ressalvas. Na supervisão, cabe verificar se os procedimentos foram aplicados como planejado e avaliar as evidências do achado. Informação suficiente é factual e convincente, de modo que uma pessoa prudente e informada chegue à mesma conclusão do auditor. Cuidado com afirmações absolutas (sempre, nunca, apenas).",
+  "tabelas": [
+   {
+    "titulo": "Suficiência e adequação da evidência",
+    "cab": [
+     "Conceito",
+     "O que mede",
+     "Pergunta-chave"
+    ],
+    "linhas": [
+     [
+      "Suficiência",
+      "Quantidade da evidência",
+      "Há evidência bastante para sustentar a conclusão?"
+     ],
+     [
+      "Adequação (apropriação)",
+      "Qualidade: relevância e confiabilidade",
+      "A evidência trata do assunto e merece confiança?"
+     ],
+     [
+      "Evidência circunstancial",
+      "Inferência a partir de fatos relacionados",
+      "Limitações foram declaradas e há corroboração?"
+     ]
+    ]
+   },
+   {
+    "titulo": "Achado de auditoria: o que é e o que não é",
+    "cab": [
+     "Afirmação",
+     "Correta?",
+     "Motivo"
+    ],
+    "linhas": [
+     [
+      "Exige dano financeiro",
+      "Não",
+      "Basta desvio em relação ao critério"
+     ],
+     [
+      "É sempre grave",
+      "Não",
+      "A relevância varia"
+     ],
+     [
+      "Pode ter base circunstancial",
+      "Sim",
+      "Se qualificada e corroborada"
+     ],
+     [
+      "Pode ser relatado sem evidência adequada",
+      "Não",
+      "Sem evidência, o auditor se abstém de relatar"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Evidência apropriada e suficiente fundamenta as conclusões e a opinião do auditor.",
+   "Suficiência é quantidade; adequação é qualidade, ligada a relevância e confiabilidade.",
+   "Achado é desvio em relação ao critério e não depende de dano financeiro.",
+   "Nem todo achado é grave: a relevância varia.",
+   "Evidência circunstancial só sustenta achado se for qualificada quanto às limitações e corroborada.",
+   "Sem evidência adequada e suficiente, o auditor se abstém de relatar o achado.",
+   "O supervisor verifica a aplicação dos procedimentos e avalia as evidências do achado."
+  ]
+ },
+ "1.7": {
+  "titulo": "Procedimentos de auditoria",
+  "resumo": "Procedimentos de auditoria são as técnicas aplicadas para obter evidência suficiente e apropriada: exame documental, inspeção física, observação, indagação e entrevista, confirmação externa, recálculo, reexecução e ==revisão analítica==. A revisão analítica compara dados, analisa tendências e relações e serve a todas as fases: avaliação preliminar de riscos no planejamento, execução e revisão final próxima do encerramento, não só ao final. A entrevista é técnica qualitativa de coleta de dados; o questionário amplo é quantitativo. O ==planejamento== define materialidade e risco para focar nos aspectos mais relevantes; o plano baseado em risco tem enfoque top-down, a partir dos objetivos e riscos da organização. A materialidade influencia a seleção dos itens e não se confunde com relevância, que também tem dimensão qualitativa. O programa de auditoria detalha procedimentos, inclusive analíticos, e o plano visa assegurar evidência suficiente e apropriada. Conclusão em forma negativa caracteriza asseguração limitada. Auditoria interna e externa têm finalidades distintas e não se substituem. Risco é o efeito da incerteza nos objetivos, positivo, negativo ou ambos.",
+  "tabelas": [
+   {
+    "titulo": "Técnicas e procedimentos de auditoria",
+    "cab": [
+     "Técnica",
+     "O que faz",
+     "Exemplo de uso"
+    ],
+    "linhas": [
+     [
+      "Exame documental",
+      "Confere documentos originais e a adequação da transação à atividade",
+      "Verificar a normalidade da operação"
+     ],
+     [
+      "Inspeção física",
+      "Constata a existência de bens",
+      "Contagem e vistoria de ativos"
+     ],
+     [
+      "Revisão analítica",
+      "Compara dados e analisa tendências",
+      "Planejamento, execução e revisão final"
+     ],
+     [
+      "Entrevista",
+      "Coleta qualitativa e aprofundada de informação",
+      "Entender processos e controles"
+     ],
+     [
+      "Recálculo",
+      "Confere a exatidão de cálculos",
+      "Conferência de cálculos"
+     ]
+    ]
+   },
+   {
+    "titulo": "Conceitos de planejamento",
+    "cab": [
+     "Conceito",
+     "Ideia central"
+    ],
+    "linhas": [
+     [
+      "Materialidade",
+      "Aspecto quantitativo da relevância; influencia a seleção de itens"
+     ],
+     [
+      "Relevância",
+      "Valor e também natureza (fatores qualitativos)"
+     ],
+     [
+      "Plano baseado em risco",
+      "Enfoque top-down, a partir de objetivos e riscos"
+     ],
+     [
+      "Programa de auditoria",
+      "Define procedimentos, inclusive analíticos, por tarefa"
+     ],
+     [
+      "Asseguração limitada",
+      "Conclusão em forma negativa"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A revisão analítica pode ser usada no planejamento, na execução e na revisão final.",
+   "A entrevista é técnica qualitativa de coleta de dados.",
+   "Os testes incluem exame documental, inspeção física, conferência de cálculos e entrevistas.",
+   "Materialidade influencia a seleção de itens e não equivale a relevância.",
+   "O plano baseado em risco tem enfoque top-down.",
+   "Auditoria externa não dispensa a interna.",
+   "Conclusão em forma negativa caracteriza asseguração limitada.",
+   "Risco é o efeito da incerteza nos objetivos e pode ser positivo ou negativo."
+  ]
+ },
+ "1.8": {
+  "titulo": "Documentação de auditoria",
+  "resumo": "Os papéis de trabalho registram o trabalho do auditor, as verificações feitas e as conclusões alcançadas; servem à auditoria, e não à orientação dos gestores nem à gestão diária do auditado. Na NBC TA 230, item 9, ao documentar natureza, época e extensão dos procedimentos, o auditor registra as características dos itens testados, quem executou o trabalho e quando foi concluído, e quem revisou e a data e extensão da revisão. Conforme o item A13, documentar quem revisou ==não implica== que cada documento de trabalho traga evidência de revisão: basta documentar que o trabalho foi revisado, por quem e quando. Registrar procedimentos e ==conclusões== é obrigatório, não facultativo. Os papéis são de propriedade do auditor, não do auditado, e sua guarda e o acesso de terceiros seguem sigilo e normas. Codificação e indexação facilitam o acesso, mas não substituem descrição clara de conteúdo, fonte e data. Marcas de auditoria (ticks) são recurso de técnica, não condição de validade da evidência. Papel incompleto não sustenta a conclusão: reexecuta-se e documenta-se. O uso de inteligência artificial exige transparência, registro dos procedimentos e supervisão do auditor.",
+  "tabelas": [
+   {
+    "titulo": "Conteúdo mínimo do registro (NBC TA 230, item 9)",
+    "cab": [
+     "Elemento",
+     "O que registrar"
+    ],
+    "linhas": [
+     [
+      "Itens testados",
+      "Características que identificam itens ou assuntos específicos"
+     ],
+     [
+      "Execução",
+      "Quem executou o trabalho e a data de conclusão"
+     ],
+     [
+      "Revisão",
+      "Quem revisou, a data e a extensão da revisão"
+     ]
+    ]
+   },
+   {
+    "titulo": "Afirmações típicas sobre papéis de trabalho",
+    "cab": [
+     "Afirmação",
+     "Correta?",
+     "Motivo"
+    ],
+    "linhas": [
+     [
+      "Orientam a gestão do auditado",
+      "Não",
+      "Documentam o trabalho do auditor"
+     ],
+     [
+      "Conclusões são facultativas",
+      "Não",
+      "Procedimentos e conclusões devem ser registrados"
+     ],
+     [
+      "Propriedade do auditado",
+      "Não",
+      "Pertencem ao auditor"
+     ],
+     [
+      "Todo papel tem tick",
+      "Não",
+      "Tick não é requisito de validade"
+     ],
+     [
+      "Codificação dispensa descrição",
+      "Não",
+      "Conteúdo, fonte e data seguem exigidos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Papéis de trabalho evidenciam o trabalho, as verificações e as conclusões do auditor.",
+   "Devem registrar procedimentos e conclusões, o que não é facultativo.",
+   "Registram quem executou, quem revisou e as datas.",
+   "Não é preciso evidência de revisão em cada documento de trabalho individual.",
+   "Os papéis pertencem ao auditor, e não à entidade auditada.",
+   "Codificação facilita o acesso, mas não substitui a descrição de conteúdo, fonte e data.",
+   "Papel incompleto não sustenta a conclusão; reexecutar e documentar."
+  ]
+ },
+ "1.9": {
+  "titulo": "Relatório de auditoria",
+  "resumo": "O relatório de auditoria comunica os resultados de forma clara, objetiva e completa, com linguagem acessível. Traz objetivo, escopo e metodologia, achados (condição, critério, causa e efeito), evidências, conclusão e recomendações ou encaminhamentos, sem ocultar limitações de escopo. A resistência do auditado em fornecer documentos é limitação e deve constar no relatório. A comunicação não espera o fim: há comunicações intermediárias com a entidade auditada durante o trabalho. Na auditoria de conformidade, a documentação liga os achados às evidências que os suportam. O parecer é a opinião do auditor e não pode ser dispensado por estarem claras as conclusões. Na auditoria independente, a NBC TA 705, item 9, manda abster-se de opinião quando o auditor não consegue evidência apropriada e suficiente e os possíveis efeitos de distorções não detectadas seriam ==relevantes e generalizados==; se forem relevantes, mas não generalizados, a opinião é com ressalva (item 13). Decidir materialidade e tipo de opinião envolve julgamento profissional; ceticismo é a atitude questionadora diante das evidências.",
+  "tabelas": [
+   {
+    "titulo": "Opiniões modificadas por limitação de evidência (NBC TA 705)",
+    "cab": [
+     "Situação",
+     "Efeitos possíveis",
+     "Resultado"
+    ],
+    "linhas": [
+     [
+      "Sem evidência suficiente",
+      "Relevantes, mas não generalizados",
+      "Opinião com ressalva"
+     ],
+     [
+      "Sem evidência suficiente",
+      "Relevantes e generalizados",
+      "Abstenção de opinião (ou renúncia)"
+     ],
+     [
+      "Distorção relevante e generalizada",
+      "Contradiz a estrutura aplicável",
+      "Opinião adversa"
+     ]
+    ]
+   },
+   {
+    "titulo": "Conteúdo do relatório de auditoria governamental",
+    "cab": [
+     "Elemento",
+     "Papel"
+    ],
+    "linhas": [
+     [
+      "Objetivo, escopo e metodologia",
+      "Contextualizam o trabalho"
+     ],
+     [
+      "Achados e evidências",
+      "Sustentam as conclusões"
+     ],
+     [
+      "Critérios",
+      "Padrão de comparação"
+     ],
+     [
+      "Recomendações",
+      "Corrigem irregularidades"
+     ],
+     [
+      "Limitações de escopo",
+      "Devem ser informadas, nunca omitidas"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O relatório deve ser claro, objetivo e completo, com linguagem acessível.",
+   "Traz achados, evidências, critérios e recomendações.",
+   "Limitações de escopo e resistência do auditado devem constar do relatório.",
+   "Há comunicações intermediárias com a entidade ao longo da auditoria.",
+   "A documentação liga achados às evidências que os suportam.",
+   "Abstenção de opinião exige efeitos possíveis relevantes e generalizados por falta de evidência.",
+   "Decidir materialidade e tipo de opinião é julgamento profissional, não ceticismo."
+  ]
+ },
+ "2.1": {
+  "titulo": "Identificação de fraudes na escrita contábil",
+  "resumo": "A fraude se distingue do erro pela ==intenção==: na fraude a ação que gera a distorção é intencional; no erro, não. A responsabilidade primária por prevenir e detectar fraude é da administração e dos responsáveis pela governança; o auditor planeja e executa a auditoria para obter segurança razoável de que as demonstrações não contêm distorção relevante, causada por fraude ou erro, mantendo ceticismo profissional. Na prática da prova, a banca apresenta uma entidade com riscos em várias frentes (passivos fictícios, passivos pagos e não baixados, passivos de curto prazo sem registro, aumento de capital sem comprovação da entrega dos recursos, reservas e subvenções mal contabilizadas, inconsistências na escrita fiscal) e pede o procedimento adequado. A resposta correta é a ==abordagem integrada==, que cruza passivo, patrimônio líquido e contas de resultado com a escrita fiscal e exige evidência documental, em vez de testes isolados ou apenas quantitativos. Indício de fraude ou irregularidade grave deve ser comunicado à administração e, quando cabível, ao órgão de controle externo; a comunicação não se limita à administração.",
+  "tabelas": [
+   {
+    "titulo": "Fraude x erro",
+    "cab": [
+     "Critério",
+     "Fraude",
+     "Erro"
+    ],
+    "linhas": [
+     [
+      "Intenção",
+      "Intencional",
+      "Não intencional"
+     ],
+     [
+      "Foco do auditor",
+      "Distorção relevante causada por fraude",
+      "Distorção relevante causada por erro"
+     ],
+     [
+      "Responsável primário pela prevenção e detecção",
+      "Administração e governança",
+      "Administração e governança"
+     ],
+     [
+      "Postura do auditor",
+      "Ceticismo profissional",
+      "Ceticismo profissional"
+     ]
+    ]
+   },
+   {
+    "titulo": "Áreas de risco na escrita e abordagem do auditor",
+    "cab": [
+     "Área",
+     "Risco típico",
+     "Evidência buscada"
+    ],
+    "linhas": [
+     [
+      "Passivo",
+      "Passivo fictício, passivo pago não baixado, passivo de curto prazo sem registro",
+      "Confirmações, comprovantes de pagamento, contratos"
+     ],
+     [
+      "Patrimônio líquido",
+      "Aumento de capital sem entrega de recursos",
+      "Comprovação da entrada dos recursos"
+     ],
+     [
+      "Reservas e subvenções",
+      "Contabilização inadequada",
+      "Documentos de concessão e critérios contábeis"
+     ],
+     [
+      "Escrita fiscal",
+      "Inconsistência com os registros contábeis",
+      "Testes de consistência cruzando os livros"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O fator distintivo entre fraude e erro é a intencionalidade da ação.",
+   "A responsabilidade primária pela prevenção e detecção de fraude é da administração e da governança.",
+   "O auditor obtém segurança razoável, e não absoluta, de que não há distorção relevante.",
+   "Riscos em passivos, patrimônio líquido e resultado pedem abordagem integrada com testes de consistência na escrita fiscal.",
+   "Procedimentos isolados ou só quantitativos deixam fraudes passarem.",
+   "Indício de fraude ou irregularidade grave é comunicado à administração e, quando cabível, ao órgão de controle externo."
+  ]
+ },
+ "2.2.1": {
+  "titulo": "Recomposição contábil do fluxo de caixa da empresa",
+  "resumo": "A recomposição do fluxo de caixa é técnica de auditoria fiscal que reconstrói, período a período, as entradas e saídas de recursos da empresa a partir dos registros contábeis e dos documentos disponíveis, para testar se o caixa é consistente com o que foi escriturado. Quando a reconstrução mostra ==saldo credor na conta caixa==, isto é, pagamentos superiores aos recursos disponíveis, o resultado é contabilmente impossível: indica que houve ingressos de recursos sem registro, o que costuma associar-se à omissão de receitas, à falta de emissão de documentos fiscais e ao chamado ==caixa dois==. O auditor então solicita a comprovação da origem dos recursos e, na falta dela, considera a autuação. As demonstrações contábeis elaboradas pela administração, sob supervisão dos responsáveis pela governança, estão sujeitas à auditoria. A técnica complementa os procedimentos analíticos e de detalhe, pois confronta saldos escriturados com a movimentação documental e evidencia fraude ou erro na escrita.",
+  "tabelas": [
+   {
+    "titulo": "Recomposição do caixa: leitura do resultado",
+    "cab": [
+     "Resultado da recomposição",
+     "Significado",
+     "Providência do auditor"
+    ],
+    "linhas": [
+     [
+      "Saldo devedor coerente",
+      "Escrituração consistente com a movimentação",
+      "Seguir com os demais testes"
+     ],
+     [
+      "Saldo credor no caixa",
+      "Recursos usados sem registro de origem",
+      "Pedir a comprovação da origem dos recursos"
+     ],
+     [
+      "Origem não comprovada",
+      "Indício de omissão de receitas e caixa dois",
+      "Considerar a autuação e documentar a evidência"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A recomposição reconstrói entradas e saídas para testar a consistência do caixa escriturado.",
+   "Saldo credor na conta caixa é anomalia e indica recursos sem origem registrada.",
+   "Saldo credor costuma associar-se à falta de emissão de documentos fiscais e ao caixa dois.",
+   "O auditor exige a comprovação da origem dos recursos antes de concluir.",
+   "As demonstrações elaboradas pela administração estão sujeitas à auditoria."
+  ]
+ },
+ "2.2.2": {
+  "titulo": "Identificação de saldo credor na conta caixa por falta de emissão de documentos fiscais",
+  "resumo": "A conta caixa representa recursos disponíveis e, por natureza, não pode ter saldo credor real: um saldo credor indica que saíram mais recursos do que entraram segundo os registros. Na auditoria de tributos, esse saldo é ==indício== de inconsistência na escrituração, como receitas omitidas (vendas sem emissão de documentos fiscais) ou despesas lançadas incorretamente, e pode ser usado como evidência de infração tributária, sem que a ausência de documentos fiscais o afaste. Para apurar a extensão, o auditor recompõe o ==fluxo de caixa== do passado, mês a mês, confrontando livro caixa, extratos bancários, recebimentos e arquivos fiscais, com testes de corte. A declaração da administração, a contagem física atual do caixa ou a comparação setorial não substituem esses testes sobre os registros da entidade, pois não provam o que ocorreu no período. A evidência deve ser suficiente e apropriada, com origem externa sempre que possível.",
+  "tabelas": [
+   {
+    "titulo": "Saldo credor em caixa: leitura e resposta",
+    "cab": [
+     "Situação",
+     "Interpretação",
+     "Procedimento"
+    ],
+    "linhas": [
+     [
+      "Saldo credor no encerramento",
+      "Inconsistência ou recursos sem origem registrada",
+      "Recompor o fluxo de caixa"
+     ],
+     [
+      "Vendas sem documento fiscal",
+      "Possível omissão de receitas",
+      "Cruzar recebimentos, extratos e arquivos fiscais"
+     ],
+     [
+      "Despesa lançada incorretamente",
+      "Distorção na escrituração",
+      "Conferir documentos de suporte"
+     ]
+    ]
+   },
+   {
+    "titulo": "Evidências que não substituem a recomposição",
+    "cab": [
+     "Procedimento",
+     "Por que é insuficiente"
+    ],
+    "linhas": [
+     [
+      "Declaração da administração",
+      "Não é evidência externa nem prova o passado"
+     ],
+     [
+      "Contagem física atual",
+      "Mostra o saldo de hoje, não o histórico"
+     ],
+     [
+      "Comparação setorial",
+      "Não testa os registros da entidade"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Caixa não pode ter saldo credor real.",
+   "Saldo credor é indício de omissão de receitas ou de recursos sem origem.",
+   "O saldo credor pode ser usado como evidência de infração tributária.",
+   "A falta de documentos fiscais não afasta a evidência do saldo credor.",
+   "A recomposição do caixa confronta livro caixa, extratos e arquivos fiscais mês a mês.",
+   "Declaração da administração não substitui testes sobre os registros."
+  ]
+ },
+ "2.2.3": {
+  "titulo": "Suprimento das disponibilidades sem que haja comprovação quanto à efetiva entrega dos recursos financeiros: aumento do capital social, adiantamentos de clientes, empréstimos de sócios ou de terceiros, operações, prestações ou recebimentos sem origem, alienação de investimentos e bens do ativo imobilizado",
+  "resumo": "O tema trata de entradas de caixa ou aumentos patrimoniais sem prova de que o dinheiro efetivamente ingressou: aumento de capital, adiantamentos de clientes, empréstimos de sócios ou terceiros, recebimentos sem origem e alienação de investimentos e imobilizado. O risco é ==suprimento fictício== usado para encobrir omissão de receitas ou saldos de origem não explicada. O auditor não aceita declaração da administração nem documento societário isolado: busca evidência externa e rastreável, a partir de testes de detalhes. No aumento de capital, a integralização se prova por transferência bancária identificada do sócio, conciliação bancária, documento societário (alteração contratual ou ata) e contabilização coerente, em conjunto. Para empréstimos, confirmam-se contrato, origem e capacidade financeira do mutuante, trânsito bancário e encargos. Para adiantamentos, verificam-se contrato, entrega e entrega do bem ou serviço. Para alienações, conferem-se contrato, recebimento e baixa do bem. A NBC TA 330, item 21, exige testes de detalhes quando o risco significativo é tratado apenas por procedimentos substantivos.",
+  "tabelas": [
+   {
+    "titulo": "Suprimentos e evidências correspondentes",
+    "cab": [
+     "Suprimento",
+     "Evidência principal",
+     "Risco"
+    ],
+    "linhas": [
+     [
+      "Aumento de capital",
+      "Transferência bancária identificada, conciliação, ato societário e registro",
+      "Integralização fictícia"
+     ],
+     [
+      "Empréstimo de sócio ou terceiro",
+      "Contrato, origem dos recursos, trânsito bancário, encargos",
+      "Origem não comprovada"
+     ],
+     [
+      "Adiantamento de cliente",
+      "Contrato, recebimento e entrega do bem ou serviço",
+      "Receita omitida"
+     ],
+     [
+      "Alienação de investimento ou imobilizado",
+      "Contrato, recebimento, baixa contábil",
+      "Operação simulada"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Suprimento sem prova da entrega do recurso financeiro é indício de fraude ou omissão.",
+   "Declaração da administração não substitui prova bancária.",
+   "Documento societário isolado não comprova a integralização do capital.",
+   "A integralização exige trânsito bancário, conciliação, ato societário e contabilização coerente.",
+   "Empréstimo exige comprovar origem e capacidade do mutuante.",
+   "Risco significativo tratado só com procedimentos substantivos exige testes de detalhes."
+  ]
+ },
+ "2.2.4": {
+  "titulo": "Aquisições de mercadorias, bens, serviços e outros ativos não contabilizados e sem comprovação da origem do numerário",
+  "resumo": "Este item trata de compras e aquisições de ativos que não aparecem na escrituração e cujo pagamento não tem origem de recursos comprovada. Para o auditor fiscal, a lógica é a mesma da recomposição do caixa: se a empresa pagou por mercadorias, bens ou serviços sem registrar a operação e sem demonstrar de onde veio o dinheiro, presume-se que usou recursos à margem da escrituração, o chamado ==caixa dois==. Esse achado é indício de omissão de receitas anteriores, que financiaram a compra, e de fraude fiscal. Na prática, o auditor identifica as aquisições por meio de documentos de terceiros, cruzamento de informações e confirmações externas, intima o contribuinte a comprovar a ==origem do numerário== e, se não houver comprovação, considera a autuação por omissão e a inclusão dos valores na base de cálculo do imposto. A ausência de registro contábil das aquisições também distorce ativos, estoques e resultado.",
+  "tabelas": [
+   {
+    "titulo": "Aquisição não contabilizada: do indício à autuação",
+    "cab": [
+     "Etapa",
+     "O que o auditor faz",
+     "Resultado possível"
+    ],
+    "linhas": [
+     [
+      "Identificação",
+      "Localiza a aquisição por documentos de terceiros e cruzamentos",
+      "Aquisição sem registro na escrita"
+     ],
+     [
+      "Questionamento",
+      "Pede a comprovação da origem do numerário",
+      "Origem comprovada ou não"
+     ],
+     [
+      "Conclusão",
+      "Avalia a falta de comprovação",
+      "Indício de caixa dois e omissão de receitas"
+     ],
+     [
+      "Providência",
+      "Considera a autuação",
+      "Inclusão na base de cálculo"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Aquisição não contabilizada e sem origem comprovada indica prática de caixa dois.",
+   "O auditor exige a comprovação da origem do numerário usado na compra.",
+   "A falta de comprovação leva a considerar a autuação por omissão.",
+   "Os valores podem ser incluídos na base de cálculo do imposto.",
+   "A falta de registro distorce ativos, estoques e resultado."
+  ]
+ },
+ "2.2.5": {
+  "titulo": "Baixa fictícia de títulos não recebidos",
+  "resumo": "A baixa fictícia consiste em dar baixa em duplicatas ou outros títulos a receber como se tivessem sido pagos, quando o dinheiro não ingressou. A prática mascara a inadimplência, esconde a falta de recebimento e pode encobrir desvio de recursos, em geral com lançamento de contrapartida artificial. O procedimento recomendado para detectá-la é a ==confirmação externa==: o auditor mantém o controle das solicitações e obtém resposta por escrito direta do terceiro, a parte que confirma, como o cliente devedor, com evidência relevante e confiável (NBC TA 505, itens 5 a 7). Além dela, o auditor compara baixas com extratos bancários e com o fluxo de recebimentos. A baixa fictícia não é neutra para os ==procedimentos analíticos==: ela altera indicadores como prazo médio de recebimento, inadimplência e relação entre contas a receber e receita, de modo que as conclusões analíticas ficam distorcidas e devem ser reavaliadas quando houver indício de fraude.",
+  "tabelas": [
+   {
+    "titulo": "Baixa fictícia: efeito e detecção",
+    "cab": [
+     "Aspecto",
+     "Descrição"
+    ],
+    "linhas": [
+     [
+      "Natureza",
+      "Baixa de título como pago sem ingresso do dinheiro"
+     ],
+     [
+      "Efeito contábil",
+      "Oculta inadimplência e distorce contas a receber"
+     ],
+     [
+      "Efeito nos analíticos",
+      "Distorce indicadores e compromete as conclusões"
+     ],
+     [
+      "Procedimento recomendado",
+      "Confirmação externa com o devedor, com resposta direta ao auditor"
+     ],
+     [
+      "Procedimento complementar",
+      "Confronto das baixas com extratos bancários e recebimentos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Baixa fictícia registra como recebido um título que não foi pago.",
+   "Ela mascara a inadimplência e pode encobrir desvio de recursos.",
+   "A confirmação externa é procedimento recomendável para detectá-la.",
+   "A resposta da confirmação vem por escrito, direta de terceiro ao auditor.",
+   "A baixa fictícia distorce os procedimentos analíticos e afeta suas conclusões.",
+   "Confrontar baixas com extratos bancários é teste complementar útil."
+  ]
+ },
+ "2.2.7": {
+  "titulo": "Superavaliação na formação dos custos de estoque",
+  "resumo": "Superavaliação de estoques ocorre quando o custo registrado inclui gastos que não pertencem a ele, inflando o ativo e, por consequência, o resultado do período. O auditor testa a formação do custo e separa o que compõe o custo de aquisição ou de produção do que deve ir a despesa: tributos recuperáveis, como ICMS sobre matérias-primas, não integram o custo; gastos com armazenagem posteriores à produção e perdas anormais também são excluídos do valor do estoque. Corrigida a superavaliação, o ==lucro== do período diminui (a despesa antes capitalizada é reconhecida), mas o ajuste é contábil e não altera o ==caixa==; a questão típica mistura esses efeitos e inclui alternativas que mexem em caixa ou no critério de avaliação (como PEPS) sem relação com o erro. Em auditoria que busca tanto superavaliação de custos quanto passivos de curto prazo não registrados, o procedimento adequado é integrado, apoiado em evidências documentais e verificação independente, nunca análise isolada. Fazer o cálculo exige remover cada item indevido do saldo informado.",
+  "tabelas": [
+   {
+    "titulo": "Itens que não devem compor o custo do estoque",
+    "cab": [
+     "Item",
+     "Tratamento correto",
+     "Efeito de corrigir"
+    ],
+    "linhas": [
+     [
+      "ICMS recuperável sobre matérias-primas",
+      "Recuperar como tributo, fora do custo",
+      "Reduz o estoque"
+     ],
+     [
+      "Armazenagem de produto acabado",
+      "Despesa do período",
+      "Reduz o estoque e o lucro"
+     ],
+     [
+      "Perdas anormais",
+      "Despesa do período",
+      "Reduz o estoque e o lucro"
+     ],
+     [
+      "Gastos regulares de produção",
+      "Permanecem no custo",
+      "Sem ajuste"
+     ]
+    ]
+   },
+   {
+    "titulo": "Efeitos da correção da superavaliação",
+    "cab": [
+     "Demonstração",
+     "Efeito",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "Balanço (estoque)",
+      "Diminui",
+      "Saldo ajustado pela exclusão dos itens indevidos"
+     ],
+     [
+      "DRE (lucro)",
+      "Diminui",
+      "Despesa passa a ser reconhecida"
+     ],
+     [
+      "Caixa",
+      "Não se altera",
+      "Ajuste contábil, sem desembolso novo"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Tributo recuperável não integra o custo do estoque.",
+   "Gastos de armazenagem de produto acabado e perdas anormais não entram no custo do estoque.",
+   "Corrigir a superavaliação reduz o estoque e o lucro do período.",
+   "O ajuste da superavaliação não altera o caixa.",
+   "Critério de avaliação como PEPS não é a causa da superavaliação por inclusão indevida.",
+   "Auditar custos de estoque e passivos de curto prazo exige abordagem integrada com evidência documental."
+  ]
+ },
+ "2.3.1.1": {
+  "titulo": "Classificação e mensuração de participações societárias",
+  "resumo": "Participações societárias são investimentos em outras entidades. A classificação (coligadas, controladas, controle em conjunto e outros investimentos) depende de influência significativa e controle. Segundo a NBC TG 18, item 3, o método da equivalência patrimonial reconhece o investimento inicialmente pelo custo e o ajusta depois pela parcela do investidor nas mudanças dos ativos líquidos da investida; a influência significativa pode se evidenciar por representação no conselho ou na diretoria e por participação em decisões de políticas (item 6). Para o auditor, o foco é existência, direitos, avaliação e apresentação. Ele confirma a titularidade com documentos societários e externos, recalcula a equivalência com demonstrações da investida e examina eliminações de resultados não realizados, perdas por desvalorização e divulgação. A abordagem eficaz integra a verificação documental dos ativos com a análise crítica da ==origem dos recursos== por cruzamento de informações, e não procedimentos isolados. Aceitar informação da administração sem testes adicionais é erro típico.",
+  "tabelas": [
+   {
+    "titulo": "Método e relação com a investida",
+    "cab": [
+     "Relação",
+     "Característica",
+     "Foco do auditor"
+    ],
+    "linhas": [
+     [
+      "Controlada",
+      "Controle sobre a investida",
+      "Equivalência nas demonstrações individuais e consolidação"
+     ],
+     [
+      "Coligada",
+      "Influência significativa",
+      "Equivalência patrimonial"
+     ],
+     [
+      "Controle em conjunto",
+      "Decisões compartilhadas",
+      "Classificação e método aplicável"
+     ],
+     [
+      "Outros investimentos",
+      "Sem influência significativa",
+      "Mensuração conforme norma aplicável"
+     ]
+    ]
+   },
+   {
+    "titulo": "Procedimentos de auditoria",
+    "cab": [
+     "Assertiva",
+     "Procedimento"
+    ],
+    "linhas": [
+     [
+      "Existência e direitos",
+      "Documentos societários e confirmação externa"
+     ],
+     [
+      "Avaliação",
+      "Recálculo da equivalência com dados da investida"
+     ],
+     [
+      "Origem dos recursos",
+      "Cruzamento entre documentos e fluxo financeiro"
+     ],
+     [
+      "Divulgação",
+      "Conferência das notas explicativas"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A classificação depende de controle ou influência significativa.",
+   "Equivalência patrimonial parte do custo e ajusta pela parcela do investidor na investida.",
+   "Auditor recalcula a equivalência com as demonstrações da investida.",
+   "Documentos e origem dos recursos devem ser cruzados.",
+   "Informação da administração sem teste adicional não basta.",
+   "Verifica-se desvalorização e adequada divulgação."
+  ]
+ },
+ "2.3.2.1": {
+  "titulo": "Ativos ocultos",
+  "resumo": "Ativos ocultos são bens e direitos da entidade que existem, mas não estão registrados ou estão registrados por valor inferior ao real. Indicam possível ==subavaliação== de ativos para reduzir a base de cálculo de tributos e esconder patrimônio. Exemplos: máquinas em uso sem registro, bens baixados por alienações fictícias e gastos indevidamente tratados como despesa. O inverso (capitalizar como melhoria gastos de manutenção sem benefício econômico futuro comprovado) é capitalização indevida, que superavalia ativo e exige reclassificação e recálculo da depreciação. A abordagem do auditor vai da realidade ao registro: inventário físico, conciliação com os registros e análise das alienações (contrato, recebimento, beneficiário), vistoria e verificação de propriedade por documentos. Declaração da administração e procedimentos analíticos de tendência ou índices não substituem comprovação do bem nem os controles internos bastam. Para capitalizações, avalia-se se o gasto atende aos critérios de reconhecimento da NBC TG 27, de modo que manutenção rotineira vai ao resultado.",
+  "tabelas": [
+   {
+    "titulo": "Ativo oculto × capitalização indevida",
+    "cab": [
+     "Aspecto",
+     "Ativo oculto",
+     "Capitalização indevida"
+    ],
+    "linhas": [
+     [
+      "Efeito no ativo",
+      "Subavaliado ou omitido",
+      "Superavaliado"
+     ],
+     [
+      "Motivação típica",
+      "Reduzir tributos e esconder patrimônio",
+      "Melhorar resultado e patrimônio"
+     ],
+     [
+      "Exemplo",
+      "Máquina em uso sem registro",
+      "Manutenção lançada como melhoria"
+     ],
+     [
+      "Tratamento",
+      "Inventariar, comprovar e registrar",
+      "Reclassificar e recalcular depreciação"
+     ]
+    ]
+   },
+   {
+    "titulo": "Procedimentos de detecção",
+    "cab": [
+     "Procedimento",
+     "Detecta"
+    ],
+    "linhas": [
+     [
+      "Inventário físico conciliado com o razão",
+      "Bens existentes e não registrados"
+     ],
+     [
+      "Análise de alienações e baixas",
+      "Alienação fictícia"
+     ],
+     [
+      "Documentos de propriedade e compra",
+      "Titularidade do bem"
+     ],
+     [
+      "Exame dos gastos capitalizados",
+      "Capitalização sem benefício futuro"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Ativos ocultos indicam subavaliação, possivelmente para reduzir tributos.",
+   "O inventário físico conciliado com os registros é o procedimento central.",
+   "Alienações devem ser analisadas para detectar baixas fictícias.",
+   "Declaração da administração não comprova a existência ou a propriedade do bem.",
+   "Manutenção sem benefício econômico futuro não se capitaliza.",
+   "Capitalização indevida exige reclassificação e recálculo da depreciação."
+  ]
+ },
+ "2.3.2.2": {
+  "titulo": "Alienação fictícia de bens",
+  "resumo": "Na alienação fictícia, o bem do ativo imobilizado é registrado como vendido ou baixado, mas na prática permanece com a entidade ou a venda não ocorreu de fato, o que pode ocultar patrimônio, gerar ganho ou perda indevidos ou encobrir desvio. Os principais sinais são a ==ausência de documentos== que comprovem a transação e a ==continuidade do uso do bem== pela entidade após a suposta venda. Na auditoria da baixa, o auditor busca evidência externa da efetiva alienação: confronto de contrato e nota fiscal, comprovação do recebimento por meio bancário, identificação e existência do comprador e baixa também no cadastro físico do bem. Nota fiscal ou ordem interna isoladas, valor líquido contábil zerado e declaração da gestão não provam a alienação, pois são documentos internos ou conclusões sem suporte independente. Cabe ao auditor aplicar ceticismo e obter evidência suficiente e apropriada.",
+  "tabelas": [
+   {
+    "titulo": "Indícios de alienação fictícia",
+    "cab": [
+     "Indício",
+     "O que sugere"
+    ],
+    "linhas": [
+     [
+      "Falta de documentos da transação",
+      "Venda sem suporte"
+     ],
+     [
+      "Uso contínuo do bem após a venda",
+      "Bem não saiu da entidade"
+     ],
+     [
+      "Comprador não identificado",
+      "Operação sem contraparte real"
+     ],
+     [
+      "Sem recebimento bancário",
+      "Preço não pago"
+     ]
+    ]
+   },
+   {
+    "titulo": "Suporte adequado à baixa",
+    "cab": [
+     "Evidência",
+     "Função"
+    ],
+    "linhas": [
+     [
+      "Contrato e nota fiscal confrontados",
+      "Comprovam a operação documentada"
+     ],
+     [
+      "Recebimento bancário",
+      "Prova a entrada do preço"
+     ],
+     [
+      "Identificação do comprador",
+      "Confirma a contraparte"
+     ],
+     [
+      "Baixa no cadastro físico",
+      "Confirma a saída do bem"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Alienação fictícia se evidencia pela falta de documentos da transação.",
+   "O uso contínuo do bem após a suposta venda é indício forte.",
+   "A baixa deve ser suportada por evidência externa.",
+   "Contrato e nota fiscal devem ser confrontados com o recebimento bancário.",
+   "Declaração da gestão não prova a alienação.",
+   "Valor líquido zerado não comprova a alienação."
+  ]
+ },
+ "2.4.2": {
+  "titulo": "Passivos fictícios",
+  "resumo": "Passivo fictício é a obrigação registrada na contabilidade sem lastro em operação real, geralmente para justificar a entrada de recursos de origem não comprovada, ocultar receitas omitidas ou simular financiamento. Os sinais clássicos são ==empréstimos de sócios== não formalizados, contratos com empresas em paraísos fiscais, juros pagos regularmente (que dão aparência de operação real) e principal que nunca é amortizado. Em auditoria do passivo não circulante, o auditor confronta o saldo com contratos, confirmações externas, comprovantes de ingresso e pagamento e a capacidade de o credor ter fornecido os recursos. A banca costuma descrever essa estrutura e pedir o enquadramento: indício de ==origem de recursos fictícia==, usada para dar aparência lícita a receitas não declaradas, e não planejamento tributário legítimo. Juros mensais pagos não provam a operação; a ausência de amortização do principal revela simulação. Tributos apurados e não recolhidos reforçam o indício e merecem comunicação conforme a legislação.",
+  "tabelas": [
+   {
+    "titulo": "Sinais de passivo fictício",
+    "cab": [
+     "Sinal",
+     "Por que levanta suspeita"
+    ],
+    "linhas": [
+     [
+      "Empréstimo de sócio sem contrato formal",
+      "Ausência de lastro documental da operação"
+     ],
+     [
+      "Credor em paraíso fiscal",
+      "Dificulta confirmar a existência e a origem dos recursos"
+     ],
+     [
+      "Juros pagos, principal nunca amortizado",
+      "Dá aparência de dívida real sem quitação efetiva"
+     ],
+     [
+      "Tributos apurados e não recolhidos",
+      "Reforça a hipótese de ocultação de receitas"
+     ]
+    ]
+   },
+   {
+    "titulo": "Procedimentos do auditor",
+    "cab": [
+     "Procedimento",
+     "Finalidade"
+    ],
+    "linhas": [
+     [
+      "Confirmação externa com o credor",
+      "Verificar existência e saldo da obrigação"
+     ],
+     [
+      "Exame de contratos e comprovantes de ingresso",
+      "Comprovar a entrada efetiva dos recursos"
+     ],
+     [
+      "Análise da capacidade do credor",
+      "Avaliar se podia ter fornecido os recursos"
+     ],
+     [
+      "Teste de pagamentos e amortizações",
+      "Verificar se a dívida é realmente liquidada"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Passivo fictício é obrigação registrada sem lastro em operação real.",
+   "Empréstimo de sócio não formalizado com offshore é indício de origem de recursos fictícia.",
+   "Juros pagos mensalmente não comprovam a existência da operação.",
+   "Principal que nunca é amortizado indica simulação.",
+   "Tributos apurados e não recolhidos reforçam o indício de ocultação de receitas.",
+   "A estrutura descrita não configura planejamento tributário legítimo."
+  ]
+ },
+ "2.5.1": {
+  "titulo": "Aumento do capital social sem comprovação quanto à efetiva entrega dos recursos financeiros",
+  "resumo": "No aumento de capital, o auditor verifica se a ==integralização== de fato ocorreu: entrada de dinheiro conferida em extratos bancários, transferência de bens com documentação adequada ou capitalização de reservas e lucros devidamente suportada. Sem comprovação da efetiva entrega dos recursos, o capital pode estar superavaliado e o patrimônio líquido (PL) distorcido, o que pode indicar erro ou fraude. Quando a integralização é feita com bens, como imóveis, o ==laudo de avaliação== é exigido para aferir o valor justo do bem entregue; a ausência desse laudo compromete a conta do PL e indica erro ou fraude na avaliação, por falta de valor justo, e não mera diferença de avaliação, ágio ou subavaliação do capital. O auditor também confere atos societários e registro do aumento, aplicando ceticismo profissional e exigindo evidência suficiente e apropriada de origem independente.",
+  "tabelas": [
+   {
+    "titulo": "Formas de integralização e evidência",
+    "cab": [
+     "Forma",
+     "Evidência esperada"
+    ],
+    "linhas": [
+     [
+      "Dinheiro",
+      "Extrato bancário e comprovante de ingresso"
+     ],
+     [
+      "Bens (imóveis)",
+      "Laudo de avaliação e documentação de transferência"
+     ],
+     [
+      "Capitalização de reservas",
+      "Suporte contábil das reservas e ato societário"
+     ]
+    ]
+   },
+   {
+    "titulo": "Risco quando falta comprovação",
+    "cab": [
+     "Falha",
+     "Consequência na auditoria"
+    ],
+    "linhas": [
+     [
+      "Sem prova de entrega dos recursos",
+      "Capital possivelmente fictício"
+     ],
+     [
+      "Imóvel sem laudo de avaliação",
+      "Valor justo não demonstrado; erro ou fraude no PL"
+     ],
+     [
+      "Ato societário ausente",
+      "Aumento sem respaldo formal"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O auditor confirma a efetiva entrega dos recursos na integralização.",
+   "Integralização em bens exige laudo de avaliação.",
+   "Imóveis sem laudo comprometem a conta do patrimônio líquido.",
+   "A ausência de laudo indica erro ou fraude na avaliação, por falta de valor justo.",
+   "Não se trata de mero ajuste de avaliação nem de ágio.",
+   "A evidência deve ser suficiente, apropriada e de origem independente."
+  ]
+ },
+ "1.5": {
+  "resumo": "Nos testes de **superavaliação**, o foco são as contas que tendem a ser infladas, como **ativo** e **despesas**. Nos de **subavaliação**, pela mesma convenção, o foco recai sobre **passivo** e **receitas**. Ambos exigem comparar os valores registrados com parâmetros técnicos. O **procedimento substantivo** detecta distorções relevantes no nível das afirmações, enquanto o **teste de controle** avalia a efetividade operacional dos controles. Quanto maior o risco avaliado, mais persuasiva deve ser a evidência.",
+  "tabelas": [
+   {
+    "titulo": "Superavaliação x subavaliação",
+    "cab": [
+     "Teste",
+     "Risco examinado",
+     "Contas em foco"
+    ],
+    "linhas": [
+     [
+      "Superavaliação",
+      "Valor registrado maior que o devido",
+      "Ativo e despesas"
+     ],
+     [
+      "Subavaliação",
+      "Valor registrado menor que o devido",
+      "Passivo e receitas"
+     ]
+    ]
+   },
+   {
+    "titulo": "Procedimentos de auditoria",
+    "cab": [
+     "Procedimento",
+     "Finalidade",
+     "Abrangência"
+    ],
+    "linhas": [
+     [
+      "Substantivo",
+      "Detectar distorções relevantes no nível das afirmações",
+      "Testes de detalhes e procedimentos analíticos substantivos"
+     ],
+     [
+      "Teste de controle",
+      "Avaliar a efetividade operacional dos controles",
+      "Controles que previnem ou detectam e corrigem distorções relevantes"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Superavaliação se testa principalmente em ativo e despesas.",
+   "Procedimentos substantivos abrangem testes de detalhes e procedimentos analíticos substantivos.",
+   "Teste de controle não é procedimento substantivo.",
+   "Testes de controle são exigidos se o auditor espera confiar nos controles ou se apenas os substantivos não bastam.",
+   "Quanto maior a confiança no controle, mais persuasiva deve ser a evidência sobre sua efetividade.",
+   "Quanto maior o risco avaliado, mais persuasiva deve ser a evidência.",
+   "Suficiência mede a quantidade da evidência; adequação mede a qualidade (relevância e confiabilidade).",
+   "A evidência de auditoria inclui os registros contábeis e informações de outras fontes."
+  ]
+ },
+ "2.2.6": {
+  "resumo": "Ao conferir recebíveis e os correspondentes registros de receitas, a **confirmação externa** é fonte importante de evidência, pois é resposta escrita de terceiro enviada diretamente ao auditor. A evidência de fontes independentes externas, obtida diretamente e em forma documental, é mais confiável. O auditor deve manter o **controle** sobre as solicitações e o envio. Em caso de recusa da administração ou de resposta não recebida, executa **procedimentos alternativos**. Quando a resposta positiva é necessária, esses procedimentos não a substituem.",
+  "tabelas": [
+   {
+    "titulo": "Confirmação positiva x negativa",
+    "cab": [
+     "Tipo",
+     "Quando a parte que confirma responde"
+    ],
+    "linhas": [
+     [
+      "Positiva",
+      "Sempre é solicitada a responder, concordando, discordando ou fornecendo a informação"
+     ],
+     [
+      "Negativa",
+      "Somente se discordar das informações fornecidas"
+     ]
+    ]
+   },
+   {
+    "titulo": "Ocorrências na confirmação externa",
+    "cab": [
+     "Situação",
+     "Significado ou conduta"
+    ],
+    "linhas": [
+     [
+      "Exceção",
+      "Resposta que indica diferença em relação à informação a confirmar ou aos registros da entidade"
+     ],
+     [
+      "Resposta não recebida",
+      "Executar procedimentos alternativos para cada caso"
+     ],
+     [
+      "Recusa da administração",
+      "Indagar as razões, avaliar riscos (inclusive de fraude) e executar procedimentos alternativos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Evidência de fontes independentes externas é mais confiável.",
+   "Evidência obtida diretamente pelo auditor é mais confiável que a indireta ou por inferência.",
+   "Confirmação externa é resposta escrita direta de terceiro ao auditor, em papel, meio eletrônico ou outro.",
+   "O auditor controla a informação a confirmar, a escolha da parte, o endereçamento e o envio, inclusive o segundo pedido quando aplicável.",
+   "As respostas devem retornar diretamente ao auditor.",
+   "Mesmo que a recusa da administração seja razoável, são necessários procedimentos alternativos.",
+   "Devolução de solicitação não entregue é tratada como resposta não recebida.",
+   "Sem uma confirmação positiva considerada necessária, o auditor determina as implicações para a auditoria e a opinião conforme a NBC TA 705."
+  ]
+ },
+ "2.3.1.2": {
+  "resumo": "**Propriedade para investimento** é terreno ou edifício (ou parte dele, ou ambos) mantido para auferir **aluguel**, para **valorização do capital** ou ambos, e não para uso próprio nem para venda no curso ordinário. É reconhecida quando os benefícios econômicos futuros são prováveis e o custo pode ser mensurado confiavelmente. A mensuração inicial é ao **custo**, incluindo os **custos de transação**. Na propriedade mista sem venda separada, só há classificação como investimento se a parte de uso próprio for insignificante.",
+  "tabelas": [
+   {
+    "titulo": "Classificação do imóvel",
+    "cab": [
+     "Destinação",
+     "É propriedade para investimento?"
+    ],
+    "linhas": [
+     [
+      "Aluguel ou valorização do capital",
+      "Sim"
+     ],
+     [
+      "Venda no curso ordinário do negócio",
+      "Não; é estoque (NBC TG 16)"
+     ],
+     [
+      "Uso na produção, em serviços ou na administração",
+      "Não; é propriedade ocupada pelo proprietário"
+     ],
+     [
+      "Ocupado por empregados, mesmo pagando aluguel a mercado",
+      "Não"
+     ],
+     [
+      "Arrendado a outra entidade sob arrendamento financeiro",
+      "Não"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Partes que podem ser vendidas ou arrendadas financeiramente em separado são contabilizadas separadamente.",
+   "Sem possibilidade de separação, a parte de uso próprio deve ser insignificante para o imóvel ser propriedade para investimento.",
+   "O reconhecimento exige benefícios econômicos futuros prováveis e custo mensurável confiavelmente.",
+   "O custo da propriedade comprada inclui o preço de compra e os dispêndios diretamente atribuíveis, como serviços legais e impostos de transferência.",
+   "A mensuração inicial é ao custo, com inclusão dos custos de transação.",
+   "A escolha entre valor justo e custo é política contábil aplicada a todas as propriedades para investimento.",
+   "A transferência exige mudança de uso evidenciada; a mera intenção da administração não basta.",
+   "O ganho ou a perda na alienação (valor líquido da alienação menos valor contábil) vai para o resultado."
+  ]
+ },
+ "2.3.2.3": {
+  "resumo": "O **valor depreciável** (custo menos **valor residual**) deve ser apropriado de forma sistemática ao longo da **vida útil** estimada, de modo que erros nessas estimativas superestimam ou subestimam a despesa de depreciação. Valor residual, vida útil e método de depreciação são revisados pelo menos ao final de cada exercício, e as alterações são tratadas como **mudança de estimativa** contábil (NBC TG 23). A depreciação começa quando o ativo está disponível para uso e cessa na classificação como mantido para venda ou na baixa, o que ocorrer primeiro. **Terrenos** e edifícios são contabilizados separadamente, e os terrenos, em regra, não são depreciados.",
+  "tabelas": [
+   {
+    "titulo": "Métodos de depreciação e padrão da despesa",
+    "cab": [
+     "Método",
+     "Comportamento da despesa"
+    ],
+    "linhas": [
+     [
+      "Linha reta",
+      "Constante"
+     ],
+     [
+      "Saldos decrescentes",
+      "Decrescente"
+     ],
+     [
+      "Unidades produzidas",
+      "Baseada no uso; pode ser zero sem produção"
+     ]
+    ]
+   },
+   {
+    "titulo": "Terreno x edifício",
+    "cab": [
+     "Aspecto",
+     "Terreno",
+     "Edifício"
+    ],
+    "linhas": [
+     [
+      "Vida útil",
+      "Em regra ilimitada (exceções: pedreiras e aterros)",
+      "Limitada"
+     ],
+     [
+      "Depreciação",
+      "Em regra não é depreciado",
+      "É depreciável"
+     ],
+     [
+      "Contabilização",
+      "Separada, mesmo se adquirido em conjunto",
+      "Separada; a valorização do terreno não afeta seu valor contábil"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O **valor depreciável** é o custo menos o valor residual, apropriado sistematicamente ao longo da vida útil.",
+   "Valor residual, vida útil e método de depreciação são revisados pelo menos ao final de cada exercício.",
+   "Mudar o método de depreciação é **mudança de estimativa** contábil, não retificação de erro.",
+   "Ativo ocioso continua sendo depreciado, salvo se totalmente depreciado; nos métodos pelo uso, a despesa pode ser zero sem produção.",
+   "A depreciação cessa na classificação como mantido para venda ou na baixa, o que ocorrer primeiro.",
+   "Se o valor residual for igual ou superior ao valor contábil, a despesa de depreciação é zero.",
+   "Componente com custo significativo em relação ao total é depreciado separadamente.",
+   "A **vida útil** reflete a utilidade esperada para a entidade e pode ser menor que a vida econômica."
+  ]
+ },
+ "2.3.2.4": {
+  "resumo": "Um ativo está desvalorizado quando seu valor contábil excede o **valor recuperável**, que é o maior entre o **valor justo líquido** de despesas de venda e o **valor em uso**. Ao fim de cada período de reporte, a entidade avalia se há indicação de desvalorização e, havendo, estima o valor recuperável. Intangíveis com vida útil indefinida ou ainda não disponíveis para uso e o **goodwill** de combinação de negócios são testados anualmente, mesmo sem indicação. A perda é reconhecida imediatamente no resultado, salvo em ativo reavaliado, caso em que reduz o saldo da reavaliação.",
+  "tabelas": [
+   {
+    "titulo": "Quando testar a recuperabilidade",
+    "cab": [
+     "Ativo",
+     "Quando estimar o valor recuperável"
+    ],
+    "linhas": [
+     [
+      "Ativos em geral",
+      "Quando houver indicação de desvalorização"
+     ],
+     [
+      "Intangível com vida útil indefinida",
+      "No mínimo anualmente, mesmo sem indicação"
+     ],
+     [
+      "Intangível ainda não disponível para uso",
+      "No mínimo anualmente, mesmo sem indicação"
+     ],
+     [
+      "Goodwill de combinação de negócios",
+      "Anualmente, mesmo sem indicação"
+     ]
+    ]
+   },
+   {
+    "titulo": "Reconhecimento e reversão da perda",
+    "cab": [
+     "Situação",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Ativo não reavaliado",
+      "Perda imediata no resultado"
+     ],
+     [
+      "Ativo reavaliado",
+      "Diminuição do saldo da reavaliação"
+     ],
+     [
+      "Reversão em outros ativos",
+      "Limitada ao valor contábil líquido que existiria sem a perda"
+     ],
+     [
+      "Goodwill",
+      "Perda não se reverte"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O ativo está desvalorizado quando o valor contábil excede o **valor recuperável**.",
+   "Valor recuperável é o **maior** entre valor justo líquido de despesas de venda e valor em uso.",
+   "Se um desses dois valores superar o valor contábil, não há desvalorização e não é preciso estimar o outro.",
+   "O **goodwill** de combinação de negócios é testado anualmente, com ou sem indicação.",
+   "O teste anual do intangível de vida útil indefinida pode ser feito em qualquer momento, desde que sempre no mesmo período; se reconhecido no ano corrente, testa-se antes do fim desse ano.",
+   "Na unidade geradora de caixa, a perda reduz primeiro o goodwill e depois os demais ativos, proporcionalmente.",
+   "Após a perda, a depreciação é ajustada prospectivamente sobre o valor contábil revisado menos o residual.",
+   "A perda de goodwill não se reverte; nos outros ativos, a reversão não pode exceder o valor contábil líquido que existiria sem a perda."
+  ]
+ },
+ "2.3.3.1": {
+  "resumo": "No intangível gerado internamente, os gastos da fase de **pesquisa** são despesa quando incorridos. Os da fase de **desenvolvimento** só formam ativo se a entidade demonstrar **todos os aspectos** exigidos no item 57. Marcas, títulos de publicações, listas de clientes e itens similares gerados internamente não são reconhecidos como ativo. Intangível com vida útil indefinida não é amortizado, mas é testado quanto à perda de valor anualmente e sempre que houver indícios. Intangível adquirido em combinação de negócios tem como custo o valor justo na data de aquisição.",
+  "tabelas": [
+   {
+    "titulo": "Pesquisa x desenvolvimento",
+    "cab": [
+     "Aspecto",
+     "Pesquisa",
+     "Desenvolvimento"
+    ],
+    "linhas": [
+     [
+      "Reconhece ativo?",
+      "Não",
+      "Somente se demonstrados todos os aspectos do item 57"
+     ],
+     [
+      "Tratamento dos gastos",
+      "Despesa quando incorridos",
+      "Ativo a partir da data em que os critérios são atendidos"
+     ]
+    ]
+   },
+   {
+    "titulo": "Vida útil definida x indefinida",
+    "cab": [
+     "Aspecto",
+     "Definida",
+     "Indefinida"
+    ],
+    "linhas": [
+     [
+      "Amortização",
+      "Amortizado",
+      "Não amortizado"
+     ],
+     [
+      "Revisão ou teste",
+      "Período e método de amortização revisados ao menos a cada exercício",
+      "Teste de recuperabilidade anual e quando houver indícios"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Gasto com **pesquisa** é despesa quando incorrido.",
+   "O ativo de desenvolvimento exige, entre outros, **viabilidade técnica**, **intenção de concluir**, capacidade de usar ou vender, benefícios futuros, recursos e mensuração confiável.",
+   "Marcas e listas de clientes geradas internamente não são ativos intangíveis.",
+   "Gasto já reconhecido como despesa não pode ser reintegrado ao custo do ativo.",
+   "Gastos indiretos não atribuíveis ao preparo do ativo, ineficiências, prejuízos operacionais iniciais e treinamento de pessoal não compõem o custo.",
+   "Intangível de vida útil indefinida não é amortizado e é testado anualmente e sempre que houver indícios de perda.",
+   "Mudanças no período ou método de amortização são **mudanças de estimativa** contábil (NBC TG 23).",
+   "Em combinação de negócios, o item que não atende à definição de ativo intangível integra o ágio (**goodwill**)."
+  ]
+ },
+ "2.4.1": {
+  "resumo": "Para investigar a falta de registro de **passivos de curto prazo**, são úteis a **confirmação externa** (NBC TA 505) e os procedimentos sobre **eventos subsequentes** (NBC TA 560). A confirmação externa é resposta por escrito, direta ao auditor, de um terceiro (a **parte que confirma**). A evidência de fontes independentes externas, obtida diretamente pelo auditor e em forma documental, tende a ser mais confiável. Quanto aos eventos até a **data do relatório**, o auditor deve obter evidência de que foram identificados os que exigem ajuste ou divulgação.",
+  "tabelas": [
+   {
+    "titulo": "Confirmação positiva x negativa",
+    "cab": [
+     "Aspecto",
+     "Positiva",
+     "Negativa"
+    ],
+    "linhas": [
+     [
+      "Quando a parte responde",
+      "Indica se concorda ou discorda, ou fornece a informação solicitada",
+      "Somente se discordar"
+     ],
+     [
+      "Forma de resposta",
+      "Direta ao auditor",
+      "Direta ao auditor"
+     ]
+    ]
+   },
+   {
+    "titulo": "Resposta não recebida x exceção",
+    "cab": [
+     "Situação",
+     "Conceito"
+    ],
+    "linhas": [
+     [
+      "Resposta não recebida",
+      "Falta de resposta ou resposta incompleta à solicitação positiva, ou devolução de solicitação não entregue"
+     ],
+     [
+      "Exceção",
+      "Resposta que indica diferença em relação às informações a confirmar ou aos registros da entidade"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Confirmação externa é resposta por escrito, direta ao auditor, de um terceiro, em papel, meio eletrônico ou outro meio.",
+   "Evidência de fontes independentes externas à entidade é mais confiável.",
+   "Evidência obtida diretamente pelo auditor é mais confiável que a obtida indiretamente ou por inferência.",
+   "Confirmações recebidas diretamente pelo auditor podem ser mais confiáveis que a evidência gerada internamente.",
+   "Na confirmação negativa, a parte responde somente se discordar.",
+   "A NBC TA 505 não aborda indagações sobre litígio e reclamações, tratadas na NBC TA 501.",
+   "O auditor deve identificar os eventos entre a data das demonstrações e a do relatório que exigem ajuste ou divulgação.",
+   "Não se esperam procedimentos adicionais sobre assuntos que já tiveram conclusões satisfatórias."
+  ]
+ },
+ "2.4.3": {
+  "resumo": "Para identificar **passivos já pagos e não baixados**, a **confirmação externa** permite confrontar os registros da entidade com a informação fornecida diretamente por terceiros. Uma diferença apontada pela parte que confirma é uma **exceção**. A evidência externa e obtida diretamente pelo auditor tende a ser mais confiável que a gerada internamente. A NBC TA 560 complementa com o exame dos **eventos subsequentes** à data das demonstrações contábeis.",
+  "tabelas": [
+   {
+    "titulo": "Datas relevantes (NBC TA 560)",
+    "cab": [
+     "Data",
+     "Significado"
+    ],
+    "linhas": [
+     [
+      "Das demonstrações contábeis",
+      "Encerramento do último período coberto"
+     ],
+     [
+      "Da aprovação",
+      "Quadros elaborados e responsabilidade assumida por quem tem autoridade reconhecida"
+     ],
+     [
+      "Do relatório do auditor",
+      "Data do relatório sobre as demonstrações, conforme a NBC TA 700"
+     ],
+     [
+      "Da divulgação",
+      "Relatório e demonstrações auditadas disponibilizados a terceiros"
+     ]
+    ]
+   },
+   {
+    "titulo": "Confirmação positiva x negativa",
+    "cab": [
+     "Tipo",
+     "Resposta esperada"
+    ],
+    "linhas": [
+     [
+      "Positiva",
+      "Concordando ou discordando, ou fornecendo a informação"
+     ],
+     [
+      "Negativa",
+      "Somente em caso de discordância"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Confirmação externa é resposta por escrito de terceiro, enviada diretamente ao auditor.",
+   "Evidência externa e independente é mais confiável.",
+   "Evidência em forma de documento, em papel ou meio eletrônico, é mais confiável.",
+   "Exceção é a resposta que indica diferença em relação à solicitação ou aos registros da entidade.",
+   "O objetivo da confirmação externa é obter evidência relevante e confiável.",
+   "Eventos subsequentes incluem os ocorridos até a data do relatório e os fatos conhecidos pelo auditor após essa data.",
+   "A data de divulgação é aquela em que relatório e demonstrações auditadas ficam disponíveis a terceiros.",
+   "Procedimentos já conclusivos não precisam ser complementados para os mesmos assuntos."
+  ]
+ },
+ "2.5.2": {
+  "resumo": "A contabilização de reservas deve ser suportada por **evidência de auditoria**, que inclui os **registros contábeis** e informações de outras fontes. A **reserva de lucros a realizar** (Lei 6.404, art. 197) pode ser constituída quando o dividendo obrigatório ultrapassa a parcela realizada do lucro líquido, por proposta dos órgãos de administração à assembleia-geral. O resultado líquido positivo da **equivalência patrimonial** integra os valores não considerados realizados. A **representação formal** da administração é evidência necessária, mas sozinha não é apropriada e suficiente.",
+  "tabelas": [
+   {
+    "titulo": "Suficiência x adequação",
+    "cab": [
+     "Atributo",
+     "Mede",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "Suficiência",
+      "Quantidade da evidência",
+      "Afetada pelo risco avaliado e pela qualidade da evidência"
+     ],
+     [
+      "Adequação",
+      "Qualidade da evidência",
+      "Relevância e confiabilidade para suportar as conclusões"
+     ]
+    ]
+   },
+   {
+    "titulo": "Lucro realizado para fins do art. 197",
+    "cab": [
+     "Item",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Parcela realizada",
+      "Parte do lucro líquido que exceder a soma dos itens abaixo"
+     ],
+     [
+      "Equivalência patrimonial",
+      "Resultado líquido positivo"
+     ],
+     [
+      "Valor de mercado",
+      "Lucro, rendimento ou ganho líquidos com realização financeira após o término do exercício social seguinte"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A reserva de lucros a realizar pode receber o excesso do dividendo obrigatório sobre a parcela realizada do lucro líquido.",
+   "Ela somente pode ser utilizada para pagamento do dividendo obrigatório.",
+   "Para o inciso III do art. 202, integram a reserva os lucros a realizar de cada exercício que forem os primeiros realizados em dinheiro.",
+   "O resultado positivo da equivalência patrimonial é deduzido no cálculo da parcela realizada do lucro.",
+   "Registros contábeis incluem lançamentos, documentação-suporte, razões e planilhas de cálculos e conciliações.",
+   "Suficiência refere-se à quantidade e adequação à qualidade da evidência.",
+   "Representações formais não dispensam nem alteram a natureza ou extensão das demais evidências.",
+   "Representação formal é declaração escrita da administração e não inclui as demonstrações contábeis nem os livros e registros comprobatórios."
+  ]
+ },
+ "2.5.3": {
+  "resumo": "A **subvenção governamental** só é reconhecida quando há **razoável segurança** de que a entidade cumprirá as condições e de que o valor será recebido, e o simples recebimento não é prova conclusiva disso. Ela vai ao resultado como **receita**, em base sistemática, confrontada com as despesas que pretende compensar, e **não pode ser creditada diretamente no patrimônio líquido**. A parcela do lucro decorrente de subvenções para investimentos pode, depois, ser destinada à **reserva de incentivos fiscais**, por proposta da administração, e excluída da base do dividendo obrigatório. Assim, é indevido levar a subvenção direto à reserva sem passar pelo resultado.",
+  "tabelas": [
+   {
+    "titulo": "Momento do reconhecimento da receita",
+    "cab": [
+     "Tipo de subvenção",
+     "Reconhecimento"
+    ],
+    "linhas": [
+     [
+      "Compensa despesas",
+      "Ao longo do período, em confronto com as despesas correspondentes"
+     ],
+     [
+      "Gastos ou perdas já incorridos, ou suporte imediato sem despesa futura",
+      "No período em que se tornar recebível"
+     ],
+     [
+      "Relacionada a ativo depreciável",
+      "Ao longo da vida útil, na mesma proporção da depreciação"
+     ]
+    ]
+   },
+   {
+    "titulo": "Apresentação da subvenção relacionada a ativos no balanço",
+    "cab": [
+     "Alternativa",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Receita diferida",
+      "Conta de passivo"
+     ],
+     [
+      "Dedução do ativo",
+      "Reduz o valor contábil do ativo relacionado"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Sem **razoável segurança** de cumprimento das condições e de recebimento, a subvenção não é reconhecida.",
+   "Receber a subvenção **não é prova conclusiva** de que as condições foram ou serão cumpridas.",
+   "A subvenção transita pelo **resultado** e não pode ser creditada diretamente no patrimônio líquido.",
+   "A destinação à **reserva de incentivos fiscais** não é automática: depende de proposta da administração e deliberação da assembleia.",
+   "A subvenção de ativo depreciável não vira receita integral no recebimento; acompanha a depreciação.",
+   "A devolução de subvenção é tratada como **revisão de estimativa contábil**, e o reembolso é aplicado primeiro contra o crédito diferido não amortizado.",
+   "Devem ser divulgados a política contábil, os métodos de apresentação e a natureza e extensão das subvenções."
+  ]
+ },
+ "2.6.1": {
+  "resumo": "No registro de receitas e despesas, o regime de caixa pode distorcer o resultado: uma **despesa antecipada** lançada integralmente no mês do pagamento subavalia o lucro daquele mês. O auditor busca **segurança razoável** contra distorção relevante por fraude e responde aos riscos avaliados para obter evidência apropriada e suficiente. As respostas incluem **respostas gerais** no nível das demonstrações e procedimentos adicionais no nível das afirmações, como **testes de controle** e **procedimentos substantivos**. A responsabilidade primária pela prevenção e detecção de fraude é da administração e da governança.",
+  "tabelas": [
+   {
+    "titulo": "Teste de controle x procedimento substantivo",
+    "cab": [
+     "Aspecto",
+     "Teste de controle",
+     "Procedimento substantivo"
+    ],
+    "linhas": [
+     [
+      "Finalidade",
+      "Avaliar a efetividade operacional dos controles",
+      "Detectar distorções relevantes no nível de afirmações"
+     ],
+     [
+      "Foco",
+      "Controles que previnem ou detectam e corrigem distorções",
+      "Transações, saldos e divulgações"
+     ],
+     [
+      "Modalidades",
+      "Teste da efetividade do controle",
+      "Testes de detalhes e procedimentos analíticos substantivos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Despesa antecipada reconhecida pelo caixa vai toda ao resultado do mês e **subavalia o lucro** desse mês.",
+   "A responsabilidade primária pela fraude é da **administração e da governança**, não do auditor.",
+   "Procedimentos substantivos abrangem **testes de detalhes** e **procedimentos analíticos substantivos**.",
+   "Quanto maior o risco avaliado, **mais persuasiva** deve ser a evidência.",
+   "Quanto maior a confiança na efetividade do controle, mais persuasiva deve ser a evidência dos testes de controle.",
+   "Se a avaliação de risco considera que os controles são efetivos, o auditor deve testá-los.",
+   "Riscos no nível das demonstrações contábeis exigem **respostas gerais**.",
+   "A NBC TA 240 é aplicada em conjunto com outras normas, como as NBC TA 200, 315 e 330."
+  ]
+ },
+ "2.6.2": {
+  "resumo": "A ocultação de receitas pode configurar **fraude**, que se distingue do erro pela **intencionalidade** da ação, e não pelo valor da distorção. Para o auditor, importam dois tipos de distorção intencional: **informações financeiras fraudulentas** e **apropriação indevida de ativos**. Ele busca segurança razoável, elevada mas não absoluta, e não decide juridicamente se houve fraude. O risco de não detectar fraude é maior que o de erro, mas isso não reduz sua responsabilidade nem permite aceitar evidência menos que persuasiva.",
+  "tabelas": [
+   {
+    "titulo": "Fraude x erro",
+    "cab": [
+     "Aspecto",
+     "Fraude",
+     "Erro"
+    ],
+    "linhas": [
+     [
+      "Ação que causa a distorção",
+      "Intencional",
+      "Não intencional"
+     ],
+     [
+      "Risco de não detecção",
+      "Maior",
+      "Menor"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O que distingue fraude de erro é a **intenção**, e não o valor.",
+   "Os dois tipos de distorção intencional são **informações financeiras fraudulentas** e **apropriação indevida de ativos**.",
+   "O auditor **não determina juridicamente** se ocorreu fraude.",
+   "Suspeita de fraude inclui **alegações** que chegam ao conhecimento do auditor durante a auditoria.",
+   "Segurança razoável é um nível **elevado, mas não absoluto**.",
+   "Limitações inerentes não justificam evidência **menos que persuasiva**.",
+   "A fraude da administração é mais difícil de detectar, pois ela pode manipular registros ou burlar controles.",
+   "A relevância da fraude envolve julgamento profissional, com considerações **qualitativas e quantitativas**."
+  ]
+ },
+ "2.6.3": {
+  "resumo": "Na auditoria de receitas, o auditor parte da **presunção de risco de fraude no reconhecimento de receita** e determina quais tipos de receita, transações ou afirmações geram esse risco (NBC TA 240). Pela NBC TG 47, a receita é reconhecida quando, ou à medida que, a **obrigação de performance** é satisfeita, com a **transferência de controle** do bem ou serviço ao cliente. Há subavaliação quando receita que já atende a esses critérios fica de fora ou é registrada a menor, por isso a análise passa pelo momento do reconhecimento e pela mensuração do **preço da transação**. Variações inesperadas ou não usuais nos procedimentos analíticos sobre receita devem ser avaliadas como possível indício de fraude.",
+  "tabelas": [
+   {
+    "titulo": "Mensuração da receita (NBC TG 47)",
+    "cab": [
+     "Elemento",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Valores fixos ou variáveis",
+      "Podem compor o preço da transação"
+     ],
+     [
+      "Contraprestação variável",
+      "Incluída somente na medida em que for altamente provável não haver reversão significativa"
+     ],
+     [
+      "Quantias cobradas em nome de terceiros",
+      "Excluídas do preço da transação"
+     ],
+     [
+      "Contraprestação que não seja dinheiro",
+      "Mensurada ao valor justo"
+     ],
+     [
+      "Componente de financiamento significativo",
+      "Ajusta-se pelo valor do dinheiro no tempo"
+     ],
+     [
+      "Várias obrigações de performance",
+      "Alocação pelo preço de venda individual, não em partes iguais"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Há **presunção de risco de fraude** no reconhecimento de receita, e o auditor define quais receitas, transações ou afirmações a geram.",
+   "A receita é reconhecida com a satisfação da **obrigação de performance**; a assinatura do contrato, por si só, não basta.",
+   "O ativo é considerado transferido quando, ou à medida que, o cliente obtém o **controle**.",
+   "Um dos critérios para contabilizar o contrato é ser provável o recebimento, considerando a capacidade e a intenção do cliente de pagar.",
+   "O contrato pode ser aprovado por escrito, verbalmente ou por outras práticas usuais de negócios, e deve ter substância comercial.",
+   "O **preço da transação** exclui quantias cobradas em nome de terceiros, como alguns impostos sobre vendas.",
+   "Variações não usuais nos analíticos de receita podem indicar risco de distorção por fraude.",
+   "Dúvida sobre a autenticidade de registro ou documento exige investigação mais profunda, não bastando a confirmação da administração."
+  ]
+ },
+ "2.6.4": {
+  "resumo": "A superavaliação de custos e despesas pode decorrer de erro ou de **fraude**, e o auditor deve obter **segurança razoável** de que as demonstrações como um todo estão livres de distorção relevante. A **responsabilidade primária** pela prevenção e detecção da fraude é da administração e dos responsáveis pela governança. Valores que não podem ser observados diretamente exigem **estimativas contábeis**, sujeitas a incerteza, subjetividade e complexidade que afetam sua susceptibilidade à distorção (NBC TA 540). Os procedimentos de auditoria sobre estimativas são escalonados conforme esses fatores e os riscos avaliados.",
+  "tabelas": [
+   {
+    "titulo": "Fraude: papéis na NBC TA 240",
+    "cab": [
+     "Quem",
+     "Responsabilidade"
+    ],
+    "linhas": [
+     [
+      "Administração e governança",
+      "Responsabilidade primária pela prevenção e detecção; cultura de honestidade e comportamento ético"
+     ],
+     [
+      "Auditor",
+      "Segurança razoável; identificar, avaliar e responder aos riscos de fraude; comunicar e informar assuntos de fraude"
+     ]
+    ]
+   },
+   {
+    "titulo": "Estimativas: efeito da incerteza, complexidade e subjetividade (NBC TA 540)",
+    "cab": [
+     "Nível",
+     "Procedimentos esperados"
+    ],
+    "linhas": [
+     [
+      "Muito baixo",
+      "Não se espera que sejam extensos"
+     ],
+     [
+      "Muito alto",
+      "Espera-se que sejam mais extensos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A **responsabilidade primária** pela fraude é da administração e da governança.",
+   "O risco de não detectar distorção por fraude é maior que o de não detectar erro, mas isso não reduz a responsabilidade do auditor.",
+   "**Segurança razoável** é um nível elevado, mas não absoluto.",
+   "A responsabilidade do auditor inclui também comunicar e informar assuntos relacionados à fraude.",
+   "A prevenção reduz oportunidades; a dissuasão atua pela probabilidade de detecção e punição.",
+   "A NBC TA 240 é aplicada em conjunto com outras normas, como as NBC TA 200, 220, 315, 330 e 701.",
+   "A NBC TA 540 se aplica a todas as estimativas, mas os procedimentos não são uniformes.",
+   "A NBC TA 540 exige avaliação separada do **risco inerente**, afetado por incerteza, complexidade, subjetividade e sua inter-relação."
+  ]
+ },
+ "2.7.1": {
+  "resumo": "A companhia só pode pagar **dividendos** à conta de lucro líquido do exercício, lucros acumulados e reserva de lucros, admitida a reserva de capital para as ações preferenciais do art. 17, § 5º, da Lei 6.404. A distribuição irregular gera **responsabilidade solidária** de administradores e fiscais, que devem repor a importância à caixa social, sem prejuízo da ação penal cabível. Quando a distribuição ou outra transação envolve **partes relacionadas**, como acionistas nessa condição, o auditor deve atentar a termos que podem não ser os de mercado. Nas transações significativas fora do curso normal dos negócios, avaliam-se a racionalidade de negócio, a autorização, a contabilização e a divulgação.",
+  "tabelas": [
+   {
+    "titulo": "Restituição de dividendos irregulares (art. 201)",
+    "cab": [
+     "Situação",
+     "Consequência"
+    ],
+    "linhas": [
+     [
+      "Acionista de boa-fé",
+      "Não é obrigado a restituir"
+     ],
+     [
+      "Distribuição sem balanço ou em desacordo com seus resultados",
+      "Presume-se a má-fé"
+     ],
+     [
+      "Administradores e fiscais",
+      "Respondem solidariamente e repõem o valor à caixa social"
+     ]
+    ]
+   },
+   {
+    "titulo": "Transações com partes relacionadas (NBC TA 550)",
+    "cab": [
+     "Contexto",
+     "Abordagem"
+    ],
+    "linhas": [
+     [
+      "No curso normal dos negócios",
+      "Podem não representar risco maior que o de transações similares com terceiros"
+     ],
+     [
+      "Significativas e fora do curso normal",
+      "Inspecionar contratos, avaliar racionalidade, termos, contabilização e divulgação, e obter evidência de autorização"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Dividendos saem de **lucro líquido**, lucros acumulados e reserva de lucros; reserva de capital apenas na exceção das preferenciais.",
+   "A responsabilidade pela distribuição irregular é **solidária** entre administradores e fiscais, não apenas dos acionistas.",
+   "Dividendos recebidos de boa-fé não são restituídos.",
+   "Os lucros não destinados às reservas previstas na lei devem ser distribuídos como dividendos.",
+   "Afirmação de que a transação seguiu termos de partes independentes exige **evidência apropriada e suficiente**.",
+   "Transações com partes relacionadas podem não seguir condições de mercado, inclusive sem pagamento de contraprestação.",
+   "Assuntos significativos sobre partes relacionadas são comunicados à governança, salvo se todos os seus membros estiverem na administração.",
+   "Havendo exigências sobre partes relacionadas na estrutura de relatório, o auditor deve obter **representações formais** da administração."
+  ]
+ },
+ "2.7.2": {
+  "resumo": "A companhia só pode pagar **dividendos** à conta de **lucro líquido** do exercício, lucros acumulados e **reserva de lucros**, admitida a reserva de capital para as preferenciais do art. 17, § 5º (art. 201 da Lei 6.404). O **dividendo obrigatório** é o fixado no estatuto ou, se este for omisso, o calculado pelas regras do art. 202. A distribuição irregular gera responsabilidade solidária de administradores e fiscais, mas o acionista de **boa-fé** não restitui o que recebeu. Nas transações com **partes relacionadas**, o auditor obtém evidência sobre autorização, racionalidade de negócio e afirmações de equivalência a condições de mercado. As informações apresentadas pela entidade têm sua confiabilidade avaliada antes do uso.",
+  "tabelas": [
+   {
+    "titulo": "Dividendo obrigatório conforme o estatuto",
+    "cab": [
+     "Situação",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Estatuto fixa o dividendo",
+      "Vale a parcela estabelecida no estatuto (percentual do lucro ou do capital, ou outros critérios)"
+     ],
+     [
+      "Estatuto omisso",
+      "Metade do lucro líquido ajustado pela reserva legal e pela reserva para contingências (e sua reversão)"
+     ],
+     [
+      "Estatuto omisso alterado pela assembleia",
+      "Não inferior a 25% do lucro líquido ajustado"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Fontes gerais de dividendos: lucro líquido do exercício, lucros acumulados e reserva de lucros; a reserva de capital só serve às preferenciais, nos casos da lei.",
+   "Dividendo irregular gera responsabilidade solidária de administradores e fiscais, com reposição à caixa social, sem prejuízo da ação penal cabível.",
+   "Acionista de boa-fé não restitui dividendos; presume-se má-fé se pagos sem balanço ou em desacordo com ele.",
+   "O dividendo obrigatório pode ser limitado ao lucro líquido realizado, registrando-se a diferença como reserva de lucros a realizar.",
+   "Lucros da reserva a realizar, quando realizados e não absorvidos por prejuízos, são acrescidos ao primeiro dividendo declarado após a realização.",
+   "O dividendo não é obrigatório no exercício em que a administração informa à AGO ser ele incompatível com a situação financeira, com parecer do conselho fiscal.",
+   "Em transação significativa com parte relacionada fora do curso normal, o auditor inspeciona contratos, avalia a racionalidade de negócio e obtém evidência de autorização e aprovação.",
+   "Se a administração afirma que a transação seguiu termos de partes independentes, o auditor deve obter evidência apropriada e suficiente dessa afirmação."
+  ]
+ },
+ "2.8": {
+  "resumo": "Na importação, o **custo de aquisição** dos estoques reúne preço de compra, impostos de importação e tributos não recuperáveis, transporte, seguro, manuseio e outros gastos diretamente atribuíveis, deduzidos os descontos comerciais e abatimentos. A transação em moeda estrangeira é reconhecida inicialmente na **moeda funcional** pela taxa de câmbio à vista da data da transação. Ao fim do período, os itens monetários são convertidos pela **taxa de fechamento**, e as variações cambiais vão, em regra, para o resultado. O auditor avalia se as informações da entidade são confiáveis, exatas, íntegras e detalhadas o suficiente.",
+  "tabelas": [
+   {
+    "titulo": "Taxa de câmbio aplicável",
+    "cab": [
+     "Item ou momento",
+     "Taxa"
+    ],
+    "linhas": [
+     [
+      "Reconhecimento inicial",
+      "À vista, da data da transação"
+     ],
+     [
+      "Item monetário no fim do período",
+      "De fechamento"
+     ],
+     [
+      "Item não monetário ao custo histórico",
+      "Da data da transação"
+     ],
+     [
+      "Item não monetário a valor justo",
+      "Das datas em que o valor justo for mensurado"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Impostos de importação e outros tributos não recuperáveis integram o custo dos estoques; os recuperáveis não.",
+   "Transporte, seguro e manuseio atribuíveis à aquisição compõem o custo, e descontos comerciais e abatimentos são deduzidos.",
+   "No reconhecimento inicial, usa-se a taxa à vista da data da transação.",
+   "Itens monetários em moeda estrangeira são convertidos pela taxa de fechamento ao término do período.",
+   "Variação cambial de item monetário é reconhecida no resultado do período em que surgir, salvo a exceção do item 32 da NBC TG 02.",
+   "A moeda funcional é a do ambiente econômico principal, onde a entidade principalmente gera e despende caixa, e não necessariamente a do país da sede.",
+   "O auditor obtém evidência sobre a exatidão e a integridade das informações da entidade, conforme necessário, e avalia se são precisas e detalhadas o bastante.",
+   "Evidências inconsistentes ou dúvida sobre a confiabilidade exigem modificar ou acrescentar procedimentos e considerar o efeito em outros aspectos da auditoria."
+  ]
+ },
+ "3": {
+  "resumo": "A LC 105 impõe às **instituições financeiras**, inclusive as equiparadas, sigilo em suas operações ativas e passivas e serviços prestados, dever extensivo ao Banco Central. Não há violação, por exemplo, na revelação com **consentimento expresso** dos interessados nem na comunicação de ilícitos penais ou administrativos às autoridades. Os **agentes fiscais** só podem examinar documentos e registros havendo processo administrativo instaurado ou procedimento fiscal em curso e sendo o exame indispensável. O Judiciário e o Legislativo têm regras próprias de acesso, e a quebra ilegal do sigilo é crime.",
+  "tabelas": [
+   {
+    "titulo": "Acesso a informações sigilosas",
+    "cab": [
+     "Quem acessa",
+     "Condição"
+    ],
+    "linhas": [
+     [
+      "Poder Judiciário",
+      "Ordem judicial; acesso restrito às partes, sem uso estranho à lide"
+     ],
+     [
+      "Poder Legislativo Federal e CPIs",
+      "Fundamentação e aprovação prévia do plenário da Casa ou da CPI"
+     ],
+     [
+      "Agentes fiscais tributários",
+      "Processo administrativo ou procedimento fiscal em curso e exame indispensável"
+     ],
+     [
+      "Comissão de inquérito sobre servidor público",
+      "Prévia autorização judicial, ainda que não haja processo judicial em curso"
+     ],
+     [
+      "Banco Central, na fiscalização e em regime especial",
+      "O sigilo não lhe pode ser oposto"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Factoring obedece às normas aplicáveis às instituições financeiras para os efeitos da LC 105.",
+   "Não violam o sigilo a revelação com consentimento expresso dos interessados e a comunicação de ilícitos penais ou administrativos às autoridades.",
+   "O exame fiscal exige processo ou procedimento em curso e indispensabilidade; mera conveniência não basta.",
+   "O resultado dos exames fiscais e os documentos obtidos permanecem em sigilo, observada a legislação tributária.",
+   "Os informes à administração tributária limitam-se à identificação dos titulares e aos montantes globais mensais, vedado indicar a origem ou a natureza dos gastos.",
+   "As operações das administrações direta e indireta de todos os entes não se incluem nesse dever de informar.",
+   "O sigilo não pode ser oposto ao Banco Central na fiscalização nem no inquérito em instituição submetida a regime especial.",
+   "A quebra ilegal de sigilo é punida com reclusão de um a quatro anos e multa, mesmas penas de quem omite, retarda ou presta falsamente informações requeridas."
+  ]
+ }
+}
