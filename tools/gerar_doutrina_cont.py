@@ -25,7 +25,7 @@ open(os.path.join(RAIZ, 'js', 'doutrina-cont.js'), 'w', encoding='utf-8').write(
 bloco = '''/* CONT_BLOCO:INI (gerado por tools/gerar_doutrina_cont.py) */
 const CONT_TITULOS = ''' + json.dumps(titulos, ensure_ascii=False) + ''';
 function doutrinaContDaQuestao(q){
-  if(!/^contabilidade geral e de custos/i.test(String(q.materia||'').trim())) return null;
+  if(!/^contabilidade geral e (?:de custos|avan[çc]ada)/i.test(String(q.materia||'').trim())) return null;
   const norm = s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9 ]+/g,' ').replace(/\\s+/g,' ').trim();
   for(const x of [q.tema, q.temaOriginal]){
     const m = String(x||'').trim().match(/^(\\d+(?:\\.\\d+)*)\\s+(.*)$/);
