@@ -3460,3 +3460,10 @@ body.theme-light .aped-pal{ background:#fff; }
 .aped-folha .aped-faixa.aped-n1{ background:#fde2e0; border-left-color:#d9534f; } .aped-folha .aped-faixa.aped-n2{ background:#fff3c4; border-left-color:#e0a800; } .aped-folha .aped-faixa.aped-n3{ background:#dff1e3; border-left-color:#2e9e5b; } .aped-folha .aped-faixa.aped-n4{ background:#e8eaed; border-left-color:#8a93a0; }
 .aped-folha .aped-corpo table{ font-size:11.5px; } .aped-folha .aped-corpo p{ margin:0 0 6px; } .aped-folha .aped-corpo ul{ margin:4px 0 6px; padding-left:18px; }
 .aped-rod{ position:absolute; left:0; right:0; bottom:30px; text-align:center; font-size:10.5px; color:#5b6577; }
+
+/* aviso ao trocar de concurso (usuário, 23/12/2026): escuro por padrão, claro em body.theme-light */
+.conc-aviso-troca{ position:fixed; top:12px; left:50%; transform:translateX(-50%); z-index:9000; width:min(640px, calc(100vw - 24px)); display:flex; gap:12px; align-items:center; padding:12px 14px; border-radius:12px; background:#2a2412; color:#f2e3b3; border:1px solid #8a6a1f; box-shadow:0 8px 28px rgba(0,0,0,.45); font-size:14px; line-height:1.4; }
+.conc-aviso-troca .cat-txt{ flex:1; display:flex; flex-direction:column; gap:3px; }
+.conc-aviso-troca .cat-ok{ flex:none; padding:7px 14px; border-radius:8px; border:0; background:#e6bb62; color:#2a2412; font-size:14px; font-weight:600; cursor:pointer; }
+body.theme-light .conc-aviso-troca{ background:#fff7e0; color:#3b2f0b; border-color:#e6bb62; box-shadow:0 8px 28px rgba(0,0,0,.25); }
+body.theme-light .conc-aviso-troca .cat-ok{ background:#8a5a00; color:#fff; }
