@@ -98,7 +98,7 @@ function concursoAvisoTroca(c){
     const rfb = /^rfb-/.test(String(c.id || ''));
     const nome = esc(String(c.nome || c.id || 'Concurso'));
     const msg = rfb
-      ? 'Listas e apostilas específicas deste edital: Contabilidade Geral e Avançada, Auditoria e Economia e Finanças Públicas têm lista e apostila próprias, na numeração do edital da RFB. Elas não aparecem nem mudam nos outros concursos.'
+      ? 'Listas e apostilas específicas deste edital: Contabilidade Geral e Avançada, Auditoria e Economia e Finanças Públicas têm lista e apostila próprias, e Direito Tributário tem lista própria (sem apostila ainda), todas na numeração do edital da RFB. Elas não aparecem nem mudam nos outros concursos.'
       : 'Este concurso usa as listas da base, ainda não reorganizadas item a item pelo edital dele. Só a RFB foi reorganizada até agora; as listas e apostilas específicas da RFB não aparecem aqui.';
     const ant = document.getElementById('conc-aviso-troca'); if(ant) ant.remove();
     const el = document.createElement('div'); el.id = 'conc-aviso-troca'; el.className = 'conc-aviso-troca'; el.setAttribute('role', 'status');
@@ -781,7 +781,7 @@ function foraDoCargoBotao(){
 }
 function concursoForaVisivel(){ try{ return localStorage.getItem('ia_conc_fora_v2') === '1'; }catch(_){ return false; } }      // a escolha "mostrar fora do edital" é lembrada entre sessões
 /* listas feitas para um concurso só (usuário, 22/12/2026: lista e apostila da RFB são específicas da RFB; não alteram outro concurso): nome da lista -> id do único concurso onde ela fica visível */
-const CONC_LISTA_EXCLUSIVA = { 'Contabilidade Geral e Avançada': 'rfb-2026-carreira-tributaria-aduaneira', 'Auditoria': 'rfb-2026-carreira-tributaria-aduaneira' };
+const CONC_LISTA_EXCLUSIVA = { 'Contabilidade Geral e Avançada': 'rfb-2026-carreira-tributaria-aduaneira', 'Auditoria': 'rfb-2026-carreira-tributaria-aduaneira', 'Direito Tributário': 'rfb-2026-carreira-tributaria-aduaneira' };
 /* listas que o concurso NÃO usa (campo listasFora do cadastro): não entram como lista da matéria nem ficam visíveis (ex.: RFB × "Auditoria Fiscal do ICMS e do ISS", feita para o edital da SEEC) */
 const concListaFora = nome => { try{ return ((CONCURSO && CONCURSO.listasFora) || []).includes(nome); }catch(_){ return false; } };
 function concursoMateriaNoCargo(nome, cmp){
