@@ -763,7 +763,10 @@ function foraDoCargoBotao(){
   return `<button type="button" class="conc-fora-bt${ver ? ' on' : ''}" data-conc-fora="1" role="switch" aria-checked="${ver}" title="${ver ? 'Clique para mostrar só as matérias do edital do seu cargo' : 'Clique para mostrar todas as matérias e questões, inclusive as fora do edital do seu cargo' + (partes.length ? ' (' + partes.join(' e ') + ')' : '')}"><span class="cfb-chave" aria-hidden="true"><i></i></span><span class="cfb-txt">${ver ? 'Todas as matérias' : 'Matérias do edital'}</span></button>`;
 }
 function concursoForaVisivel(){ try{ return localStorage.getItem('ia_conc_fora_v2') === '1'; }catch(_){ return false; } }      // a escolha "mostrar fora do edital" é lembrada entre sessões
+/* listas feitas para um concurso só (usuário, 22/12/2026: lista e apostila da RFB são específicas da RFB; não alteram outro concurso): nome da lista -> id do único concurso onde ela fica visível */
+const CONC_LISTA_EXCLUSIVA = { 'Contabilidade Geral e Avançada': 'rfb-2026-carreira-tributaria-aduaneira' };
 function concursoMateriaNoCargo(nome, cmp){
+  const exclusivo = CONC_LISTA_EXCLUSIVA[nome]; if(exclusivo && exclusivo !== CONCURSO.id) return false;
   const nm = concNorm(nome);
   const e = concEntradaDaMateria(nome);
   /* a lista "Licitações e contratos administrativos" (Lei 14.133) só fica no cargo quando o edital cobre licitações/contratos; antes ficava visível em qualquer concurso */

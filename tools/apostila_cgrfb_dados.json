@@ -1,0 +1,2091 @@
+{
+ "1.1": {
+  "resumo": "Patrimônio é o conjunto de bens, direitos e obrigações da entidade. Ativo reúne os recursos controlados (bens e direitos); passivo, as obrigações com terceiros; patrimônio líquido (situação líquida) é a parte residual, pertencente aos sócios: PL = Ativo − Passivo. A equação fundamental é Ativo = Passivo + PL. Origens de recursos: capital de terceiros (passivo) e capital próprio (PL); aplicações: o ativo. Passivo a descoberto ocorre quando o passivo supera o ativo, isto é, PL negativo. Fatos permutativos trocam elementos dentro do mesmo grupo sem alterar o PL. A banca costuma pedir o cálculo do PL (ex.: ativo 410.000 − passivo 190.000 = 220.000) e pegar o candidato que confunde PL com o total do ativo, ou que trata operação interna entre setores como ativo/passivo.",
+  "tabelas": [
+   {
+    "titulo": "Elementos do balanço",
+    "cab": [
+     "Elemento",
+     "Conteúdo",
+     "Natureza"
+    ],
+    "linhas": [
+     [
+      "Ativo",
+      "Bens e direitos controlados",
+      "Devedora"
+     ],
+     [
+      "Passivo",
+      "Obrigações com terceiros (capital de terceiros)",
+      "Credora"
+     ],
+     [
+      "Patrimônio líquido",
+      "Capital próprio = Ativo − Passivo",
+      "Credora"
+     ],
+     [
+      "Passivo a descoberto",
+      "Passivo > Ativo (PL negativo)",
+      "—"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Ativo = Passivo + Patrimônio Líquido.",
+   "PL = Ativo − Passivo (ex.: 650.000 − 450.000 = 200.000).",
+   "Capital próprio está no PL; capital de terceiros está no passivo.",
+   "Passivo a descoberto = PL negativo, não é sinônimo de prejuízo do ano.",
+   "Aumento de ativo pode ser compensado por redução de outro item do próprio ativo (permutativo).",
+   "Operação entre setores da mesma empresa não movimenta o patrimônio.",
+   "Contabilidade gerencial atende usuários internos."
+  ]
+ },
+ "1.4": {
+  "resumo": "Pela Estrutura Conceitual, ativo é um recurso econômico presente controlado pela entidade como resultado de eventos passados (4.3); recurso econômico é um direito com potencial de produzir benefícios econômicos (4.4), não exige propriedade jurídica. Havendo incerteza, o ativo pode ser reconhecido com estimativas razoáveis, bem explicadas. Caixa compreende numerário em espécie e depósitos bancários disponíveis; equivalentes de caixa são aplicações de curto prazo, alta liquidez e insignificante risco de mudança de valor (NBC TG 03, item 6): aplicação de um ano fica fora das disponibilidades. Contas a receber: saldo líquido = valor bruto − perda estimada, aplicando a taxa de cada prazo sobre o valor devido; no circulante entra só o que vence até o fim do exercício seguinte, líquido da perda. Integralização de capital com reservas não ajusta o custo do ativo.",
+  "tabelas": [
+   {
+    "titulo": "Disponibilidades",
+    "cab": [
+     "Item",
+     "Inclui?"
+    ],
+    "linhas": [
+     [
+      "Caixa e saldo em conta corrente",
+      "Sim"
+     ],
+     [
+      "Aplicação de curto prazo, alta liquidez",
+      "Sim (equivalente de caixa)"
+     ],
+     [
+      "Aplicação de um ano",
+      "Não"
+     ],
+     [
+      "Duplicatas a receber, clientes, estoques",
+      "Não"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Ativo = recurso econômico presente controlado, de eventos passados.",
+   "Recurso econômico = direito com potencial de gerar benefícios econômicos.",
+   "Propriedade legal não é requisito único do controle.",
+   "Incerteza não impede o reconhecimento com estimativas razoáveis.",
+   "Disponibilidades = caixa + depósitos bancários disponíveis.",
+   "Equivalente de caixa: curto prazo, alta liquidez, risco insignificante.",
+   "Saldo líquido de clientes = bruto − perda estimada sobre o que falta receber.",
+   "No circulante entra só a parcela com vencimento no período, líquida da perda."
+  ]
+ },
+ "1.5": {
+  "resumo": "Passivo é uma obrigação presente da entidade de transferir um recurso econômico como resultado de eventos passados (Estrutura Conceitual, item 4.26): obrigação presente, não futura. Só é passivo o que já existe na data do balanço. Na apresentação (NBC TG 26), separa-se circulante e não circulante pela liquidação esperada em até doze meses; a classificação depende do direito de adiar a liquidação por pelo menos doze meses na data do balanço, e fato posterior (como perdão da dívida) não altera a classificação naquela data. Passivo é mensurado pelo valor da obrigação: só a parcela já recebida ou incorrida é registrada, não o total contratado (ex.: contrato de 100.000 com 40.000 recebidos → passivo de 40.000). Receita recebida antecipadamente é obrigação de desempenho quando o curso ou serviço ainda será prestado. Diferenças temporárias tributáveis geram passivo fiscal diferido (ex.: depreciação fiscal mais rápida que a contábil adia tributos), no não circulante.",
+  "tabelas": [
+   {
+    "titulo": "Circulante × não circulante",
+    "cab": [
+     "Critério",
+     "Circulante",
+     "Não circulante"
+    ],
+    "linhas": [
+     [
+      "Liquidação esperada",
+      "Até doze meses",
+      "Após doze meses"
+     ],
+     [
+      "Direito de adiar na data do balanço",
+      "Não há direito de adiar 12 meses",
+      "Há direito de adiar por 12 meses"
+     ],
+     [
+      "Fato posterior ao balanço",
+      "Não muda a classificação",
+      "Idem"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Passivo é obrigação presente decorrente de evento passado, nunca futuro.",
+   "Passivo exige transferência de recurso econômico.",
+   "Circulante: liquidação esperada em até doze meses.",
+   "A classificação olha o direito de adiar existente na data do balanço.",
+   "Perdão ou renegociação posterior não corrige a classificação da data do balanço.",
+   "Registra-se só a parcela já recebida ou incorrida, não o total contratado.",
+   "Depreciação fiscal acelerada gera passivo fiscal diferido, no não circulante.",
+   "Recebimento antecipado de curso a prestar é obrigação de desempenho, não receita."
+  ]
+ },
+ "1.6": {
+  "resumo": "Patrimônio líquido (PL) é a participação residual nos ativos após deduzir todos os passivos (Estrutura Conceitual, 4.63): PL = Ativo − Passivo. Receitas aumentam o PL e despesas o reduzem; não confunda PL com despesa nem com passivo. Na Lei 6.404, art. 182: capital social discrimina o subscrito e, por dedução, a parcela não realizada; reservas de capital registram, por ex., o ágio na emissão de ações sem valor nominal e o produto da alienação de partes beneficiárias e bônus de subscrição; reservas de lucros nascem da apropriação de lucros; ajustes de avaliação patrimonial recebem contrapartidas de valor justo enquanto não computadas no resultado (regime de competência); ações em tesouraria são dedução do PL, destacadas no balanço contra a conta que registrou a origem dos recursos usados na compra. Prejuízos acumulados também reduzem o PL. A banca cobra a classificação de cada conta (capital × reserva × ajuste) e a natureza residual do PL.",
+  "tabelas": [
+   {
+    "titulo": "Onde cada item fica no PL (Lei 6.404, art. 182)",
+    "cab": [
+     "Item",
+     "Grupo",
+     "Efeito"
+    ],
+    "linhas": [
+     [
+      "Ágio na emissão de ações",
+      "Reserva de capital",
+      "Não passa pelo resultado"
+     ],
+     [
+      "Apropriação de lucros",
+      "Reserva de lucros",
+      "Origem: lucro da companhia"
+     ],
+     [
+      "Valor justo ainda não realizado",
+      "Ajuste de avaliação patrimonial",
+      "Fica no PL até ir ao resultado"
+     ],
+     [
+      "Ações em tesouraria",
+      "Dedução do PL",
+      "Destacadas no balanço"
+     ],
+     [
+      "Capital subscrito não integralizado",
+      "Dedução do capital social",
+      "Mostra só o realizado"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "PL é participação residual nos ativos após deduzir todos os passivos.",
+   "Despesa reduz o PL; receita o aumenta.",
+   "Ações em tesouraria são dedução do PL, não ativo.",
+   "Ajustes de avaliação patrimonial registram valor justo enquanto não computados no resultado.",
+   "Ágio na emissão de ações sem valor nominal é reserva de capital.",
+   "Reservas de lucros são constituídas pela apropriação de lucros.",
+   "Capital social discrimina o subscrito e, por dedução, a parcela não realizada."
+  ]
+ },
+ "2": {
+  "resumo": "Fatos contábeis são eventos que alteram o patrimônio. Classificam-se em permutativos (trocam elementos sem mudar o PL), modificativos (alteram o PL, por receita ou despesa) e mistos. Pelo regime de competência, receitas e despesas são reconhecidas quando ocorrem, independentemente de caixa; pelo regime de caixa, só no recebimento e pagamento. Aplicação: salário é despesa no mês trabalhado; aluguel pago antecipadamente é despesa antecipada (ativo) e vira despesa conforme o uso; material vira despesa quando consumido; publicidade, conforme as inserções; contrato de ensino, conforme as aulas dadas; receita é reconhecida quando o serviço é prestado, ainda que recebida parceladamente. Contratar sem entrega nem pagamento é ato administrativo e não varia o ativo. Perda estimada reduz o ativo e o resultado, sem criar passivo. A banca pede o efeito no ativo, no PL e no resultado do mês.",
+  "tabelas": [
+   {
+    "titulo": "Competência × caixa",
+    "cab": [
+     "Critério",
+     "Receita",
+     "Despesa"
+    ],
+    "linhas": [
+     [
+      "Competência",
+      "Quando ocorre/ganha",
+      "Quando incorrida"
+     ],
+     [
+      "Caixa",
+      "Quando recebida",
+      "Quando paga"
+     ]
+    ]
+   },
+   {
+    "titulo": "Tipos de fato",
+    "cab": [
+     "Fato",
+     "Efeito no PL",
+     "Exemplo"
+    ],
+    "linhas": [
+     [
+      "Permutativo",
+      "Não altera",
+      "Compra à vista de estoque"
+     ],
+     [
+      "Modificativo",
+      "Altera",
+      "Pagamento de salário do mês"
+     ],
+     [
+      "Ato administrativo",
+      "Sem variação",
+      "Assinatura de contrato"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Competência: receita e despesa pelo fato gerador, não pelo caixa.",
+   "Regime de caixa reconhece no recebimento e no pagamento.",
+   "Salário trabalhado e não pago já é despesa do mês.",
+   "Aluguel pago antecipado é ativo; vira despesa no período de uso.",
+   "Material de consumo vira despesa quando consumido.",
+   "Receita de serviço é reconhecida na prestação, mesmo recebida em parcelas.",
+   "Contrato assinado sem entrega nem pagamento: variação zero.",
+   "Perda estimada reduz ativo e PL, sem passivo."
+  ]
+ },
+ "3": {
+  "resumo": "Contas são agrupamentos de fatos de mesma natureza. As patrimoniais (ativo, passivo e PL) compõem o balanço e têm saldo transportado entre exercícios; as de resultado (receitas e despesas) são apuradas no exercício e encerradas contra o resultado. Natureza do saldo: têm natureza devedora o ativo e as despesas; têm natureza credora o passivo, o patrimônio líquido e as receitas. Contas retificadoras têm saldo contrário ao do grupo (ex.: perdas estimadas em ativo, depreciação acumulada; ações em tesouraria no PL, de saldo devedor). O plano de contas é a relação ordenada das contas, que padroniza a escrituração. A banca cobra a natureza do saldo e a identificação de retificadoras.",
+  "tabelas": [
+   {
+    "titulo": "Natureza do saldo",
+    "cab": [
+     "Grupo",
+     "Aumenta com",
+     "Natureza"
+    ],
+    "linhas": [
+     [
+      "Ativo",
+      "Débito",
+      "Devedora"
+     ],
+     [
+      "Despesa",
+      "Débito",
+      "Devedora"
+     ],
+     [
+      "Passivo",
+      "Crédito",
+      "Credora"
+     ],
+     [
+      "Patrimônio líquido",
+      "Crédito",
+      "Credora"
+     ],
+     [
+      "Receita",
+      "Crédito",
+      "Credora"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Ativo e despesa têm natureza devedora.",
+   "Passivo, PL e receita têm natureza credora.",
+   "Contas patrimoniais compõem o balanço; contas de resultado são encerradas no exercício.",
+   "Conta retificadora tem saldo contrário ao do grupo em que está.",
+   "Ações em tesouraria são retificadora do PL com saldo devedor.",
+   "Plano de contas padroniza nomes e códigos para a escrituração."
+  ]
+ },
+ "4": {
+  "resumo": "Escrituração é o registro ordenado dos fatos contábeis. Pelo método das partidas dobradas, todo débito tem crédito de igual valor; o lançamento pode ser de 1ª fórmula (1 débito e 1 crédito), 2ª (um débito e vários créditos), 3ª (vários débitos e um crédito) ou 4ª (vários débitos e vários créditos, o caso das vendas com recebimento misto). Pela ITG 2000 (item 6), o registro contém no mínimo data, conta devedora, conta credora, histórico, valor e identificação unívoca do lançamento. Rotina de questões: receita pelo regime de competência, no momento da entrega ou da prestação (livros entregues em abril = receita em abril, mesmo recebida em fevereiro); compra a prazo debita estoque e credita fornecedores; ICMS recuperável fica fora do custo, em conta de ativo; juros recebidos são receita financeira, juros pagos por atraso são despesa financeira; taxas de cartão são despesa. Perdas estimadas reduzem Clientes (saldo líquido = a prazo − perda sobre ele).",
+  "tabelas": [
+   {
+    "titulo": "Fórmulas de lançamento",
+    "cab": [
+     "Fórmula",
+     "Estrutura",
+     "Exemplo"
+    ],
+    "linhas": [
+     [
+      "1ª",
+      "1 débito × 1 crédito",
+      "Caixa a Receita"
+     ],
+     [
+      "2ª",
+      "1 débito × n créditos",
+      "Estoque a Fornecedores e a Caixa"
+     ],
+     [
+      "3ª",
+      "n débitos × 1 crédito",
+      "Caixa, Banco, Duplicatas a Receber a Receita"
+     ],
+     [
+      "4ª",
+      "n débitos × n créditos",
+      "Composição mista"
+     ]
+    ]
+   },
+   {
+    "titulo": "Efeito patrimonial de fatos comuns",
+    "cab": [
+     "Fato",
+     "Débito",
+     "Crédito"
+    ],
+    "linhas": [
+     [
+      "Serviço recebido à vista",
+      "Caixa",
+      "Receita"
+     ],
+     [
+      "Compra de estoque a prazo",
+      "Estoques",
+      "Fornecedores"
+     ],
+     [
+      "Compra com ICMS recuperável",
+      "Estoques e ICMS a Recuperar",
+      "Fornecedores"
+     ],
+     [
+      "Juros de aplicação",
+      "Aplicação (realizável)",
+      "Receita financeira"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Em partidas dobradas, total de débitos = total de créditos.",
+   "Venda com recebimento misto é lançamento de 4ª/3ª fórmula, com receita creditada pelo total.",
+   "ITG 2000 exige data, contas devedora e credora, histórico, valor e identificação do lançamento.",
+   "Receita é reconhecida na entrega/prestação, não no recebimento antecipado.",
+   "Taxa de cartão é despesa, não dedução da receita (conforme a resolução da questão).",
+   "ICMS recuperável é debitado em ICMS a Recuperar, não compõe o custo do estoque.",
+   "Valor devolvido acima do emprestado remunera o dinheiro cedido: receita financeira.",
+   "Saldo líquido de Clientes = valores a receber − perda estimada calculada sobre eles."
+  ]
+ },
+ "4.1": {
+  "resumo": "Segundo a ITG 2000, os livros contábeis obrigatórios, entre eles o Livro Diário e o Livro Razão, devem ter formalidades extrínsecas: em forma não digital, encadernação, folhas numeradas sequencialmente e termos de abertura e encerramento; em forma digital, assinatura digital da entidade e do profissional da contabilidade habilitado. Admite-se o uso de códigos e abreviaturas nos históricos, desde que permanentes e uniformes, com o significado constando do Diário ou de registro especial. Se Diário e Razão forem gerados por fichas ou folhas soltas, adota-se o registro “Balancetes Diários e Balanços”. O Diário registra os fatos em ordem cronológica; o Razão, por conta. Lançamentos como pagamento em atraso de duplicata: débito de Duplicatas a Pagar pelo valor nominal e de Despesa com juros, crédito em Bancos pelo total.",
+  "tabelas": [
+   {
+    "titulo": "Formalidades extrínsecas (ITG 2000)",
+    "cab": [
+     "Forma",
+     "Exigência"
+    ],
+    "linhas": [
+     [
+      "Não digital",
+      "Encadernação, folhas numeradas, termos de abertura e encerramento"
+     ],
+     [
+      "Digital",
+      "Assinatura digital da entidade e do contabilista habilitado"
+     ],
+     [
+      "Folhas soltas",
+      "Registro “Balancetes Diários e Balanços”"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Livro Diário e Livro Razão são livros contábeis obrigatórios na ITG 2000.",
+   "Livro digital exige assinatura digital da entidade e do contabilista.",
+   "Livro não digital exige encadernação e folhas numeradas sequencialmente.",
+   "Códigos e abreviaturas nos históricos devem ser permanentes e uniformes.",
+   "Pagamento de duplicata em atraso: juros são despesa, a duplicata é baixada pelo valor nominal."
+  ]
+ },
+ "5": {
+  "resumo": "O balancete de verificação é a relação de todas as contas do razão com seus saldos (ou débitos e créditos acumulados) em determinada data, elaborado para conferir se o método das partidas dobradas foi respeitado: a soma dos saldos devedores deve ser igual à soma dos saldos credores. Ele é um instrumento de controle e de apoio à elaboração das demonstrações, e não uma demonstração contábil. Lista as contas patrimoniais e de resultado, cada uma com saldo devedor ou credor conforme sua natureza. A igualdade de totais mostra apenas que os lançamentos fecharam; ela não garante que estejam corretos. Podem passar despercebidos o lançamento omitido por inteiro, o lançamento duplicado, o valor errado debitado e creditado pelo mesmo montante, o lançamento na conta errada e os erros que se compensam. Já o lançamento feito só a débito ou só a crédito, a inversão de um lado ou o erro de soma de um dos lados geram diferença e aparecem. Por isso, a diferença entre os totais indica erro, mas totais iguais não provam ausência de erro.",
+  "tabelas": [
+   {
+    "titulo": "O que o balancete revela × o que não revela",
+    "cab": [
+     "Situação",
+     "Totais do balancete",
+     "Aparece?"
+    ],
+    "linhas": [
+     [
+      "Lançamento só a débito ou só a crédito",
+      "Diferentes",
+      "Sim"
+     ],
+     [
+      "Erro de soma ou de transporte de saldo",
+      "Diferentes",
+      "Sim"
+     ],
+     [
+      "Lançamento omitido por inteiro (débito e crédito)",
+      "Iguais",
+      "Não"
+     ],
+     [
+      "Lançamento duplicado",
+      "Iguais",
+      "Não"
+     ],
+     [
+      "Valor errado, igual nos dois lados",
+      "Iguais",
+      "Não"
+     ],
+     [
+      "Conta errada, com natureza igual",
+      "Iguais",
+      "Não"
+     ]
+    ]
+   },
+   {
+    "titulo": "Natureza do saldo das contas",
+    "cab": [
+     "Grupo",
+     "Saldo normal"
+    ],
+    "linhas": [
+     [
+      "Ativo",
+      "Devedor"
+     ],
+     [
+      "Despesas e custos",
+      "Devedor"
+     ],
+     [
+      "Passivo",
+      "Credor"
+     ],
+     [
+      "Patrimônio líquido",
+      "Credor"
+     ],
+     [
+      "Receitas",
+      "Credor"
+     ],
+     [
+      "Contas retificadoras",
+      "Contrário ao da conta principal"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O balancete de verificação não é demonstração contábil: é instrumento de controle.",
+   "Totais iguais mostram só que o método das partidas dobradas foi respeitado.",
+   "Diferença entre os totais indica erro de lançamento, de soma ou de transporte.",
+   "Lançamento omitido ou duplicado não gera diferença no balancete.",
+   "Erro de valor igual nos dois lados não é revelado.",
+   "Ativo e despesas têm saldo devedor; passivo, patrimônio líquido e receitas, credor.",
+   "Conta retificadora tem saldo contrário ao da conta que ela reduz.",
+   "O balancete lista as contas patrimoniais e as de resultado antes do encerramento."
+  ]
+ },
+ "6": {
+  "resumo": "Instrumento financeiro é contrato que gera ativo financeiro para uma entidade e passivo financeiro ou instrumento patrimonial para outra. O emissor classifica o que emite em passivo financeiro ou patrimônio pela essência: obrigação de entregar caixa ou número variável de ações é passivo; número fixo de ações por valor fixo é patrimônio. Contrato de seguro depende de risco de seguro significativo, não do nome. Do lado do detentor, a classificação do ativo financeiro combina modelo de negócio e características dos fluxos (só principal e juros): custo amortizado (receber fluxos), valor justo em outros resultados abrangentes (receber e vender) ou valor justo no resultado (demais). Participação estratégica em ações pode ser designada, de forma irrevogável, a valor justo em ORA. A perda de crédito esperada tem 3 estágios: estágio 1 = perda de 12 meses; aumento significativo do risco = perda de toda a vida; com evidência de perda efetiva, juros sobre o valor líquido.",
+  "tabelas": [
+   {
+    "titulo": "Classificação do ativo financeiro (detentor)",
+    "cab": [
+     "Modelo de negócio",
+     "Fluxos só principal e juros?",
+     "Categoria"
+    ],
+    "linhas": [
+     [
+      "Receber fluxos contratuais",
+      "Sim",
+      "Custo amortizado"
+     ],
+     [
+      "Receber fluxos e vender",
+      "Sim",
+      "Valor justo em ORA"
+     ],
+     [
+      "Outros modelos",
+      "Qualquer",
+      "Valor justo no resultado"
+     ],
+     [
+      "Qualquer",
+      "Não",
+      "Valor justo no resultado"
+     ],
+     [
+      "Ação sem negociação, designada",
+      "—",
+      "Valor justo em ORA (opção irrevogável)"
+     ]
+    ]
+   },
+   {
+    "titulo": "Perda de crédito esperada",
+    "cab": [
+     "Situação",
+     "Perda reconhecida"
+    ],
+    "linhas": [
+     [
+      "Estágio 1: sem aumento significativo do risco",
+      "Esperada para 12 meses"
+     ],
+     [
+      "Estágio 2: aumento significativo do risco",
+      "Esperada para toda a vida"
+     ],
+     [
+      "Estágio 3: evidência objetiva de perda",
+      "Toda a vida; juros sobre valor líquido da perda"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Instrumento financeiro gera ativo financeiro para uma parte e passivo ou patrimônio para a outra.",
+   "Emissor com número variável de ações a entregar tem passivo, não patrimônio.",
+   "Contrato de seguro exige transferência de risco de seguro significativo; risco financeiro apenas não basta.",
+   "Categorias do detentor: custo amortizado, valor justo em ORA e valor justo no resultado.",
+   "Fluxos que não são só principal e juros levam a valor justo no resultado.",
+   "Estágio 1 reconhece a perda esperada de 12 meses; aumento significativo do risco leva à perda de toda a vida.",
+   "Desconto concedido para antecipar recebimento é despesa financeira, não operacional.",
+   "Perda por impairment = valor contábil menos valor presente dos fluxos esperados (método, não diferença nominal)."
+  ]
+ },
+ "7": {
+  "resumo": "Provisão é passivo de prazo ou valor incertos. A NBC TG 25 (item 14) exige três requisitos para reconhecê-la: obrigação presente (legal ou não formalizada) decorrente de evento passado; probabilidade de saída de recursos (provável = mais provável que sim do que não); e estimativa confiável do valor. Faltando requisito, não há provisão: passivo contingente (saída apenas possível) é divulgado, salvo se a possibilidade de saída for remota; nesse caso nada se reconhece nem se divulga (item 86). Ativo contingente nunca é reconhecido (item 31); só é divulgado, com breve descrição da natureza, quando a entrada de benefícios for provável (item 89). Se houver desconto a valor presente, o aumento da provisão pela passagem do tempo é despesa financeira (item 60). Atenção: reserva para contingências é destinação do PL, não provisão; passivo contingente não altera o ativo.",
+  "tabelas": [
+   {
+    "titulo": "Tratamento contábil pela probabilidade",
+    "cab": [
+     "Situação",
+     "Passivo",
+     "Ativo"
+    ],
+    "linhas": [
+     [
+      "Provável + estimativa confiável",
+      "Reconhece provisão",
+      "—"
+     ],
+     [
+      "Possível (não provável)",
+      "Divulga passivo contingente",
+      "—"
+     ],
+     [
+      "Remota",
+      "Nem reconhece nem divulga",
+      "—"
+     ],
+     [
+      "Entrada provável de benefícios",
+      "—",
+      "Divulga; não reconhece"
+     ],
+     [
+      "Entrada realizada/praticamente certa",
+      "—",
+      "Deixa de ser contingente: ativo"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Provisão exige obrigação presente, saída provável e estimativa confiável.",
+   "Provável, na NBC TG 25, é mais provável que sim do que não.",
+   "Passivo contingente é divulgado, salvo se a saída for remota.",
+   "Saída remota: nenhum reconhecimento nem divulgação.",
+   "Ativo contingente não é reconhecido; entrada provável gera só divulgação.",
+   "Passagem do tempo em provisão descontada é despesa financeira.",
+   "Reserva para contingências é do PL e não equivale a provisão."
+  ]
+ },
+ "11": {
+  "resumo": "Depreciação é a alocação sistemática do valor depreciável ao longo da vida útil. Valor depreciável = custo menos valor residual. Método linear: (custo − residual) ÷ vida útil. Exemplo: custo 120.000, residual 20.000, vida 5 anos → 100.000 ÷ 5 = 20.000 por ano; em meses, divide-se por 60 e multiplica-se pelos meses de uso. A depreciação começa quando o bem está disponível para uso e é feita pelo período em que a entidade espera usá-lo, não pela vida útil geral. Terrenos têm, em regra, vida útil ilimitada e não se depreciam; a parcela de desmontagem incluída no custo é depreciada. Mudança de vida útil, valor residual ou método é mudança de estimativa: aplica-se prospectivamente, sem reapresentar períodos anteriores (NBC TG 23). Alienação: ganho ou perda = preço de venda menos valor contábil líquido da depreciação. Intangível de vida útil definida é amortizado; o de vida indefinida não, mas passa por teste de recuperabilidade (NBC TG 01). Exaustão refere-se a recursos minerais e florestais.",
+  "tabelas": [
+   {
+    "titulo": "Depreciação, amortização e exaustão",
+    "cab": [
+     "Termo",
+     "Aplica-se a",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "Depreciação",
+      "Imobilizado (bens corpóreos)",
+      "Terreno não deprecia"
+     ],
+     [
+      "Amortização",
+      "Intangível de vida útil definida",
+      "Vida indefinida: teste de recuperabilidade"
+     ],
+     [
+      "Exaustão",
+      "Recursos minerais e florestais",
+      "Esgotamento do recurso"
+     ]
+    ]
+   },
+   {
+    "titulo": "Mudanças e seus efeitos",
+    "cab": [
+     "Evento",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Revisão de vida útil/residual/método",
+      "Estimativa: prospectivo"
+     ],
+     [
+      "Perda por redução ao valor recuperável",
+      "Ajusta o ativo e depreciam-se os períodos restantes sobre o novo valor"
+     ],
+     [
+      "Venda do bem",
+      "Preço − valor contábil = ganho/perda"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Valor depreciável = custo menos valor residual.",
+   "Linear: (custo − residual) ÷ vida útil; proporcional aos meses de uso.",
+   "Depreciação começa quando o bem está disponível para uso, não apenas comprado.",
+   "Terreno tem vida útil ilimitada e não é depreciado.",
+   "Mudança de vida útil, residual ou método é estimativa e vale prospectivamente.",
+   "Ganho na venda = preço de venda menos valor contábil líquido.",
+   "Intangível de vida indefinida não é amortizado, mas é testado anualmente quanto à recuperabilidade.",
+   "Veículos destinados à venda são estoque e não se depreciam."
+  ]
+ },
+ "12": {
+  "resumo": "Gasto de capital é o que cria ou amplia benefícios econômicos futuros do imobilizado e vai para o ativo; gasto do período (manutenção e reparo rotineiro, que apenas mantém o bem funcionando) vai para resultado. Reconhece-se o imobilizado quando é provável que benefícios futuros fluam e o custo é mensurável. O custo inicial inclui preço de compra, tributos não recuperáveis, frete, seguro no transporte, preparação do local, montagem, testes e a estimativa inicial de desmontagem e restauração; descontos reduzem o custo. Fora do custo ficam treinamento, propaganda, abertura de nova instalação e custos administrativos gerais. Compra a prazo relevante é registrada pelo valor à vista. Juros de empréstimo só compõem o custo de ativo qualificável (NBC TG 20). Terrenos e edifícios são contabilizados separadamente. Imóvel alugado a terceiros é propriedade para investimento; estoque é o bem destinado à venda. A reavaliação não é permitida pela legislação brasileira atual: mantém-se o modelo do custo.",
+  "tabelas": [
+   {
+    "titulo": "Entra no custo × vai para o resultado",
+    "cab": [
+     "Gasto",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Preço de compra, tributo não recuperável",
+      "Custo do ativo"
+     ],
+     [
+      "Frete, seguro, instalação, testes",
+      "Custo do ativo"
+     ],
+     [
+      "Desmontagem e restauração (estimativa inicial)",
+      "Custo do ativo"
+     ],
+     [
+      "Treinamento, propaganda, abertura de instalação",
+      "Despesa do período"
+     ],
+     [
+      "Manutenção e reparo rotineiro",
+      "Despesa do período"
+     ],
+     [
+      "Juros em ativo qualificável",
+      "Custo (capitalização)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Gasto que amplia benefícios futuros é capitalizado; manutenção rotineira é despesa.",
+   "Custo inicial inclui frete, instalação e testes, e exclui treinamento e propaganda.",
+   "Desconto por pagamento à vista reduz o custo do imobilizado.",
+   "Compra a prazo é registrada pelo preço à vista; a diferença são juros.",
+   "A estimativa inicial de desmontagem e restauração integra o custo do ativo.",
+   "Terreno e edifício são contabilizados separadamente, mesmo comprados juntos.",
+   "Imóvel alugado a terceiros é propriedade para investimento, não imobilizado.",
+   "Capitalizam-se juros só de ativo qualificável, o que exige período substancial para ficar pronto."
+  ]
+ },
+ "13": {
+  "resumo": "Debênture confere ao titular direito de crédito contra a companhia, nas condições da escritura de emissão (Lei 6.404, art. 52); a emissão pode ser dividida em séries, com igual valor nominal e direitos na mesma série (art. 53). Pode assegurar juros fixos ou variáveis, participação no lucro e prêmio de reembolso (art. 56). Contabilmente é passivo: o prêmio recebido na emissão nasce no passivo e é apropriado ao resultado pelo prazo, reduzindo despesa financeira, e não vai a reserva de capital. Custos diretos de emissão reduzem o passivo (a apropriar) e são apropriados ao longo do prazo, não vão a despesa imediata. Despesa financeira total = valor de resgate − líquido captado (considerando custos e prêmio) mais os juros. Exemplo: nominal 1.000, custos 60 → líquido 940; encargo 60 apropriado pelo prazo, além dos juros. Debênture conversível em número fixo de ações com conversão obrigatória é patrimônio; pagamento obrigatório em caixa gera passivo. Perpétua vence por inadimplência dos juros, dissolução da companhia ou condições da escritura.",
+  "tabelas": [
+   {
+    "titulo": "Tratamento contábil na emissão",
+    "cab": [
+     "Item",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Valor captado",
+      "Passivo (circulante ou não circulante por vencimento)"
+     ],
+     [
+      "Prêmio de emissão",
+      "Passivo, apropriado ao resultado pelo prazo"
+     ],
+     [
+      "Custos diretos de emissão",
+      "Redutores do passivo, apropriados pelo prazo"
+     ],
+     [
+      "Gastos com emissão de ações",
+      "Redutores do patrimônio líquido"
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversíveis em ações",
+    "cab": [
+     "Condição",
+     "Classificação"
+    ],
+    "linhas": [
+     [
+      "Número fixo de ações, conversão obrigatória",
+      "Patrimônio líquido"
+     ],
+     [
+      "Número variável ou pagamento em caixa",
+      "Passivo"
+     ],
+     [
+      "Parte com juros/principal obrigatórios",
+      "Passivo (componente)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Debênture confere direito de crédito contra a companhia (art. 52).",
+   "Pode assegurar juros, participação no lucro e prêmio de reembolso (art. 56).",
+   "Prêmio de emissão nasce no passivo e é apropriado ao resultado, não à reserva de capital.",
+   "Custos diretos de emissão reduzem o passivo e são apropriados pelo prazo.",
+   "Despesa financeira total = resgate − líquido captado, mais juros.",
+   "Debênture perpétua vence por inadimplência dos juros ou dissolução da companhia.",
+   "Conversível em número fixo de ações com conversão obrigatória pode ser patrimônio.",
+   "Na emissão de conversíveis, os acionistas têm preferência na subscrição."
+  ]
+ },
+ "15": {
+  "resumo": "Empréstimo obtido registra o passivo pelo valor recebido, com custos de transação reduzindo-o, e os juros são apropriados pelo regime de competência (juros transcorridos = despesa financeira; juros a transcorrer = redutora do passivo). Na captação, o passivo é o principal; juros futuros não entram. Classifica-se por vencimento: parcela em até doze meses no circulante, o restante no não circulante. Ajuste a valor presente (NBC TG 12): VP = VF ÷ (1+i)ⁿ; exemplo: 110.000 em um ano a 10% → 100.000, e os 10.000 são juros apropriados ao longo do prazo (despesa financeira, ou receita financeira se for crédito). Custos de empréstimo diretamente atribuíveis a ativo qualificável são capitalizados (NBC TG 20): começa quando há gastos, custos de empréstimo e atividades de preparo; cessa quando substancialmente todas as atividades estão concluídas, e não no início do uso. Os demais viram despesa. Duplicata descontada sem transferência do risco de inadimplência permanece no ativo até o pagamento, com passivo contrapartida; o custo do desconto é despesa financeira.",
+  "tabelas": [
+   {
+    "titulo": "Capitalização de custos de empréstimo (NBC TG 20)",
+    "cab": [
+     "Fase",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Gastos, juros e preparo em andamento",
+      "Capitaliza no ativo qualificável"
+     ],
+     [
+      "Atividades substancialmente concluídas",
+      "Cessa a capitalização"
+     ],
+     [
+      "Empréstimo não ligado a ativo qualificável",
+      "Despesa financeira"
+     ],
+     [
+      "Estoque de giro rápido",
+      "Despesa (não é qualificável)"
+     ]
+    ]
+   },
+   {
+    "titulo": "Juros e ajuste a valor presente",
+    "cab": [
+     "Item",
+     "Natureza"
+    ],
+    "linhas": [
+     [
+      "Juros transcorridos",
+      "Despesa/receita financeira do período"
+     ],
+     [
+      "Juros a transcorrer",
+      "Redutora do passivo/ativo"
+     ],
+     [
+      "Desconto para antecipar recebimento",
+      "Despesa financeira"
+     ],
+     [
+      "Custos de transação do empréstimo",
+      "Reduzem o passivo"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "VP = VF ÷ (1+i)ⁿ; a diferença é apropriada como juros ao longo do prazo.",
+   "Custos de transação reduzem o passivo e são apropriados por competência.",
+   "Na captação, o passivo é o principal, sem juros futuros.",
+   "Só se capitalizam custos de empréstimo de ativo qualificável.",
+   "A capitalização cessa na conclusão substancial das atividades, não no início do uso.",
+   "Parcela exigível em até doze meses vai ao circulante.",
+   "Duplicata descontada com risco retido fica no ativo até o pagamento pelo cliente.",
+   "Desconto por antecipação de recebimento é despesa financeira."
+  ]
+ },
+ "17": {
+  "resumo": "A despesa com pessoal é reconhecida por competência, pelo valor bruto: debita-se Despesa de Salários pelo bruto e credita-se Salários a Pagar (líquido) e as retenções (INSS e IR retidos dos empregados) no passivo circulante. Imposto retido do empregado não é despesa da empresa. Férias e 13º são provisionados mês a mês (1/12 por mês trabalhado); quando o salário muda, a despesa do mês inclui o complemento dos meses anteriores sobre o novo valor. Adiantamentos e empréstimos a empregados são direito da empresa (ativo), não despesa. Pago integralmente no mês, o saldo de Salários a Pagar zera. Benefícios pós-emprego (NBC TG 33): o retorno sobre ativos do plano acima dos juros pela taxa de desconto vai a outros resultados abrangentes, não ao resultado; dividendos e JCP remuneram sócios, não empregados.",
+  "tabelas": [
+   {
+    "titulo": "Contabilização da folha",
+    "cab": [
+     "Conta",
+     "Lado",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "Despesa de salários",
+      "Débito",
+      "Valor bruto"
+     ],
+     [
+      "Salários a pagar",
+      "Crédito",
+      "Valor líquido"
+     ],
+     [
+      "INSS/IR retidos a recolher",
+      "Crédito",
+      "Passivo circulante"
+     ],
+     [
+      "Empréstimo a funcionário",
+      "Débito (ativo)",
+      "Direito, não despesa"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Despesa de salários = valor bruto.",
+   "Retenções do empregado são passivo, não despesa da empresa.",
+   "Férias e 13º são apropriados por competência, 1/12 por mês.",
+   "Aumento de salário exige complemento da provisão dos meses anteriores.",
+   "Empréstimo ao empregado é ativo (direito).",
+   "Retorno de ativos do plano acima dos juros na taxa de desconto → outros resultados abrangentes.",
+   "Dividendos e JCP não são benefícios a empregados.",
+   "Folha toda paga no mês: Salários a Pagar com saldo zero."
+  ]
+ },
+ "18": {
+  "resumo": "Pela NBC TG 16, estoques são mensurados pelo menor valor entre custo e valor realizável líquido (item 9). O custo de aquisição compreende preço de compra, impostos de importação e outros tributos (exceto os recuperáveis perante o fisco), transporte, seguro e manuseio, deduzidos descontos comerciais e abatimentos (item 11). Logo, ICMS recuperável fica fora do custo (compra de 80.000 com 12% de ICMS recuperável entra a 70.400). Compra a prazo com financiamento relevante: a diferença para o preço à vista é despesa de juros no prazo (item 18). Redução ao valor realizável líquido e perdas de estoque são despesa do período; o custo das vendas é reconhecido quando a receita é reconhecida (item 34). Perda anormal (desperdício anormal, item 16) é despesa, não custo. Valorização acima do custo não é reconhecida.",
+  "tabelas": [
+   {
+    "titulo": "O que compõe o custo de aquisição (item 11)",
+    "cab": [
+     "Entra",
+     "Não entra"
+    ],
+    "linhas": [
+     [
+      "Preço de compra",
+      "Tributos recuperáveis (ex.: ICMS a recuperar)"
+     ],
+     [
+      "Impostos de importação e tributos não recuperáveis",
+      "Descontos comerciais (são deduzidos)"
+     ],
+     [
+      "Transporte, seguro e manuseio a cargo do comprador",
+      "Despesas de venda e administrativas (item 16)"
+     ]
+    ]
+   },
+   {
+    "titulo": "Mensuração e reconhecimento",
+    "cab": [
+     "Situação",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Custo > valor realizável líquido",
+      "Reduzir ao VRL; perda é despesa do período"
+     ],
+     [
+      "VRL > custo",
+      "Mantém o custo; sem ganho antes da venda"
+     ],
+     [
+      "Venda",
+      "Custo baixado como despesa no período da receita"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Estoque = menor entre custo e valor realizável líquido.",
+   "Tributo recuperável não integra o custo de aquisição.",
+   "Frete e seguro pagos pelo comprador integram o custo.",
+   "Desconto comercial reduz o custo.",
+   "Compra a prazo com financiamento: diferença é despesa de juros, não custo.",
+   "Perda anormal e redução ao VRL são despesas do período.",
+   "Valorização acima do custo não é reconhecida.",
+   "Item não mantido para venda nem usado na produção não é estoque."
+  ]
+ },
+ "23": {
+  "resumo": "Valor justo é o preço que seria recebido pela venda de um ativo ou pago pela transferência de um passivo em transação não forçada no mercado principal (ou mais vantajoso) na data de mensuração: preço de saída, baseado em mercado e não específico da entidade. Maximiza dados observáveis e usa premissas dos participantes do mercado. A hierarquia classifica os dados: nível 1 (preços cotados em mercado ativo para itens idênticos), nível 2 (dados observáveis, direta ou indiretamente) e nível 3 (não observáveis). Patrimônio líquido (ativos líquidos) = ativos − passivos; ao mensurar ativos a valor justo, o resultado do ajuste altera o patrimônio conforme a natureza da mensuração (resultado ou ORA). Quando evento posterior ao balanço revela distorção, o auditor pede o ajuste; se a administração não ajusta, ele modifica a opinião conforme a relevância e a generalização da distorção, e não registra o ajuste ele próprio. Valor justo difere de valor em uso, que é específico da entidade.",
+  "tabelas": [
+   {
+    "titulo": "Hierarquia de valor justo",
+    "cab": [
+     "Nível",
+     "Dados",
+     "Exemplo"
+    ],
+    "linhas": [
+     [
+      "1",
+      "Preços cotados, mercado ativo, item idêntico",
+      "Ação negociada em bolsa"
+     ],
+     [
+      "2",
+      "Observáveis (direta ou indiretamente)",
+      "Preço de item similar"
+     ],
+     [
+      "3",
+      "Não observáveis",
+      "Modelo com premissas próprias"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Valor justo é preço de saída em transação não forçada.",
+   "É mensuração baseada em mercado, não específica da entidade.",
+   "Nível 1 usa preço cotado em mercado ativo de item idêntico.",
+   "Nível 3 usa dados não observáveis e exige maior divulgação.",
+   "Valor justo difere do valor em uso, que é específico da entidade.",
+   "Ativos líquidos = ativos menos passivos.",
+   "Distorção relevante não ajustada leva à modificação da opinião do auditor.",
+   "O auditor não faz o lançamento contábil: a administração é a responsável."
+  ]
+ },
+ "25": {
+  "resumo": "A Lei 6.404, art. 176, lista as demonstrações do fim do exercício: balanço patrimonial, demonstração dos lucros ou prejuízos acumulados, DRE, demonstração dos fluxos de caixa e, se companhia aberta, demonstração do valor adicionado. Devem ser publicadas com os valores do exercício anterior (comparatividade) e complementadas por notas explicativas. Relatório de sustentabilidade não consta desse rol legal. Apurado na DRE, o lucro é destinado e os dividendos aparecem na DMPL ou notas, não no balanço. Pela NBC TG 26, a apresentação se mantém de um período a outro, só mudando se outra forma for mais apropriada; as demonstrações trazem informação comparativa do período anterior e não projeções. Ciclo operacional: tempo entre a aquisição de ativos e a realização em caixa; se for de 16 meses, 16 é o prazo, não doze. Itens de natureza ou função distinta devem ser apresentados separadamente, salvo se imateriais.",
+  "tabelas": [
+   {
+    "titulo": "Rol do art. 176 da Lei 6.404",
+    "cab": [
+     "Demonstração",
+     "Obrigatória para"
+    ],
+    "linhas": [
+     [
+      "Balanço patrimonial",
+      "Companhias em geral"
+     ],
+     [
+      "Lucros ou prejuízos acumulados",
+      "Companhias em geral"
+     ],
+     [
+      "Resultado do exercício (DRE)",
+      "Companhias em geral"
+     ],
+     [
+      "Fluxos de caixa",
+      "Companhias em geral"
+     ],
+     [
+      "Valor adicionado",
+      "Só companhia aberta"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O art. 176 lista cinco demonstrações; a DVA é só da companhia aberta.",
+   "Demonstrações trazem valores do exercício anterior.",
+   "Notas explicativas complementam as demonstrações.",
+   "Lei societária não exige relatório de sustentabilidade.",
+   "Apresentação só muda quando outra for mais apropriada.",
+   "Ciclo operacional pode ser maior que doze meses.",
+   "Informação comparativa do período anterior, não projeção."
+  ]
+ },
+ "25.1": {
+  "resumo": "O balanço patrimonial (Lei 6.404, art. 176, I) é demonstração obrigatória e mostra Ativo, Passivo e PL. A NBC TG 26 manda separar circulante e não circulante. Ativo circulante: realização esperada no ciclo operacional normal, mantido para negociação, realizável até doze meses após a data do balanço, ou caixa/equivalente de caixa. Passivo circulante: liquidação esperada no ciclo operacional, mantido para negociação, a liquidar em até doze meses, ou quando a entidade não tem direito incondicional de diferir a liquidação por pelo menos doze meses. Ciclo operacional é o tempo entre a aquisição de ativos para processamento e sua realização em caixa; se não identificável, presume-se doze meses. Logo, item do ciclo operacional é circulante mesmo vencendo depois de doze meses. Ativos e passivos fiscais diferidos nunca são circulantes. Bem a ser usado e vendido no curto prazo vai ao circulante, não ao imobilizado.",
+  "tabelas": [
+   {
+    "titulo": "Critérios de classificação (NBC TG 26)",
+    "cab": [
+     "Critério",
+     "Ativo circulante",
+     "Passivo circulante"
+    ],
+    "linhas": [
+     [
+      "Ciclo operacional normal",
+      "Realização esperada",
+      "Liquidação esperada"
+     ],
+     [
+      "Mantido para negociação",
+      "Sim",
+      "Sim"
+     ],
+     [
+      "Até 12 meses da data do balanço",
+      "Realizável",
+      "A liquidar"
+     ],
+     [
+      "Caixa e equivalentes",
+      "Sim",
+      "—"
+     ],
+     [
+      "Sem direito incondicional de diferir 12 meses",
+      "—",
+      "Sim"
+     ],
+     [
+      "Impostos diferidos",
+      "Nunca",
+      "Nunca"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Balanço patrimonial é demonstração obrigatória (art. 176, I, Lei 6.404).",
+   "Ciclo operacional não identificável presume-se de doze meses.",
+   "Item do ciclo operacional é circulante mesmo vencendo após doze meses.",
+   "Passivo sem direito incondicional de adiar a liquidação por doze meses é circulante.",
+   "Caixa e equivalentes de caixa são ativo circulante.",
+   "Impostos diferidos não são classificados como circulantes.",
+   "Resultado antes dos impostos não compõe o balanço."
+  ]
+ },
+ "25.2": {
+  "resumo": "A DRE (Lei 6.404, art. 187) discrimina: receita bruta e deduções (abatimentos e impostos sobre vendas); receita líquida, custo das mercadorias e serviços vendidos e lucro bruto; despesas com vendas, financeiras líquidas, gerais e administrativas; lucro operacional; resultado antes do IR; participações; lucro líquido e seu montante por ação. Logo, tributos sobre vendas são dedução da receita bruta, não despesa. Lucro bruto = receita líquida − CMV/CPV, sem despesas operacionais. A NBC TG 26 admite classificar despesas pela natureza ou pela função; quem adota a função deve divulgar também informação sobre a natureza. Na apuração, entram receitas ganhas e custos e despesas incorridos (competência), independentemente de caixa. Dividendos distribuídos e valor por ação não são rubricas da DRE: aparecem na DMPL ou notas. Venda de ações em tesouraria é movimento do PL, na DMPL.",
+  "tabelas": [
+   {
+    "titulo": "Estrutura resumida da DRE",
+    "cab": [
+     "Passo",
+     "Conta",
+     "Resultado"
+    ],
+    "linhas": [
+     [
+      "1",
+      "Receita bruta − deduções",
+      "Receita líquida"
+     ],
+     [
+      "2",
+      "Receita líquida − CMV/CPV",
+      "Lucro bruto"
+     ],
+     [
+      "3",
+      "Lucro bruto − despesas operacionais",
+      "Lucro operacional"
+     ],
+     [
+      "4",
+      "± outras receitas/despesas",
+      "Resultado antes do IR"
+     ],
+     [
+      "5",
+      "− IR e participações",
+      "Lucro líquido"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Impostos sobre vendas são deduções da receita bruta.",
+   "Lucro bruto = receita líquida − custo das vendas.",
+   "Despesas administrativas e comerciais ficam abaixo do lucro bruto.",
+   "DRE pode usar método da natureza ou da função da despesa.",
+   "Na função da despesa, divulga-se também a natureza.",
+   "Dividendos e valor por ação vão à DMPL ou notas, não à DRE.",
+   "Resultado segue a competência, não o caixa."
+  ]
+ },
+ "25.5": {
+  "resumo": "A DFC (NBC TG 03; Lei 6.404, art. 176, IV) classifica os fluxos em atividades operacionais, de investimento e de financiamento. Caixa é numerário e depósitos disponíveis; equivalentes são aplicações de curto prazo, alta liquidez, conversíveis em montante conhecido e com insignificante risco de mudança de valor (em geral vencimento de três meses ou menos na aquisição). Operacional pode ser direto (recebimentos e pagamentos brutos) ou indireto (parte do lucro e ajusta variações de estoques/contas operacionais e itens sem efeito caixa, como depreciação, que é somada). Ganhos e perdas cambiais não realizados não são fluxo de caixa; o efeito do câmbio sobre caixa em moeda estrangeira aparece em separado. Venda de imobilizado: o valor recebido é fluxo de investimento; no método indireto, o ganho é subtraído e a perda somada ao lucro. Ex.: venda por 80 de bem com valor contábil 100 = perda de 20, somada no operacional; os 80 entram em investimento.",
+  "tabelas": [
+   {
+    "titulo": "Direto × indireto (atividades operacionais)",
+    "cab": [
+     "Aspecto",
+     "Direto",
+     "Indireto"
+    ],
+    "linhas": [
+     [
+      "Ponto de partida",
+      "Recebimentos e pagamentos brutos",
+      "Lucro líquido/operacional"
+     ],
+     [
+      "Depreciação",
+      "Não aparece",
+      "Somada ao lucro"
+     ],
+     [
+      "Ganho na venda de imobilizado",
+      "Não aparece",
+      "Subtraído"
+     ],
+     [
+      "Perda na venda de imobilizado",
+      "Não aparece",
+      "Somada"
+     ],
+     [
+      "Total operacional",
+      "Igual",
+      "Igual"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A DFC separa operacional, investimento e financiamento.",
+   "Equivalente de caixa exige conversibilidade imediata e insignificante risco de valor.",
+   "Método direto e indireto levam ao mesmo fluxo operacional.",
+   "No indireto, depreciação é somada ao lucro.",
+   "Ganho na venda de imobilizado é subtraído no indireto; perda é somada.",
+   "Valor recebido na venda do imobilizado é fluxo de investimento.",
+   "Efeito cambial sobre caixa em moeda estrangeira é apresentado em separado."
+  ]
+ },
+ "27": {
+  "resumo": "Análise horizontal compara a mesma conta ao longo dos períodos: variação % = (valor atual ÷ valor-base − 1) × 100; no número-índice, base = 100. Ex.: vendas de 200 para 250 = 125 (variação de 25%). Análise vertical mostra cada conta como % de um total (ex.: custo ÷ receita líquida). Liquidez corrente = AC ÷ PC; seca = (AC − estoques) ÷ PC; imediata = disponível ÷ PC; geral = (AC + realizável a longo prazo) ÷ (PC + ELP). Estrutura: endividamento = capital de terceiros ÷ capital total (ou ÷ PL). Rentabilidade: margem líquida = lucro líquido ÷ receita líquida; ROE = lucro líquido ÷ PL. Para a banca, interprete o efeito: com receita constante, lucro bruto sobe se o custo cai; lucro líquido pode subir por ganho não operacional, como reversão de perda por recuperabilidade (que é ganho no resultado), sem mudar vendas. Resultado operacional negativo com receita financeira ainda indica operação desfavorável.",
+  "tabelas": [
+   {
+    "titulo": "Principais indicadores",
+    "cab": [
+     "Indicador",
+     "Fórmula",
+     "Mede"
+    ],
+    "linhas": [
+     [
+      "Liquidez corrente",
+      "AC ÷ PC",
+      "Capacidade de pagar o curto prazo"
+     ],
+     [
+      "Liquidez seca",
+      "(AC − estoques) ÷ PC",
+      "Liquidez sem depender de estoques"
+     ],
+     [
+      "Endividamento",
+      "Capital de terceiros ÷ capital total",
+      "Dependência de terceiros"
+     ],
+     [
+      "Margem líquida",
+      "Lucro líquido ÷ receita líquida",
+      "Rentabilidade sobre vendas"
+     ],
+     [
+      "ROE",
+      "Lucro líquido ÷ PL",
+      "Retorno do acionista"
+     ],
+     [
+      "Análise horizontal",
+      "Valor atual ÷ valor-base",
+      "Evolução no tempo"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Análise horizontal compara períodos; vertical compara partes de um total.",
+   "Liquidez corrente = AC ÷ PC.",
+   "Liquidez seca exclui os estoques do ativo circulante.",
+   "ROE = lucro líquido ÷ patrimônio líquido.",
+   "Queda do custo maior que a da receita eleva o lucro bruto.",
+   "Reversão de perda por recuperabilidade aumenta o lucro sem alterar as vendas.",
+   "Resultado operacional negativo mostra operação desfavorável, mesmo com receita financeira."
+  ]
+ },
+ "1.2": {
+  "resumo": "O objetivo do relatório financeiro é fornecer informações úteis aos **usuários principais**, como investidores e credores, nas decisões sobre fornecimento de recursos à entidade, o que inclui avaliar a gestão desses recursos. Esses usuários não podem exigir dados diretamente, dependem dos relatórios para muitas informações e não têm necessidades idênticas. **Relevância** e **representação fidedigna** são características fundamentais. **Comparabilidade**, **tempestividade** e **verificabilidade** são características de melhoria. A representação fidedigna exige informação **completa, neutra e isenta de erros**.",
+  "tabelas": [
+   {
+    "titulo": "Características fundamentais x de melhoria",
+    "cab": [
+     "Característica",
+     "Grupo",
+     "Ideia central",
+     "Exemplo"
+    ],
+    "linhas": [
+     [
+      "Relevância",
+      "Fundamental",
+      "Faz diferença na decisão",
+      "Informação que levou a recusar uma encomenda"
+     ],
+     [
+      "Representação fidedigna",
+      "Fundamental",
+      "Completa, neutra e isenta de erros",
+      "Classificar perda provável como contingente para melhorar o resultado a viola"
+     ],
+     [
+      "Comparabilidade",
+      "Melhoria",
+      "Não se confunde com a relevância, que é fundamental",
+      "Nova apresentação interna adequada por ser relevante"
+     ],
+     [
+      "Tempestividade",
+      "Melhoria",
+      "Informação chega a tempo de influenciar decisões",
+      "Adiar o reconhecimento de multa já certa a fere"
+     ],
+     [
+      "Verificabilidade",
+      "Melhoria",
+      "Pode ceder espaço à tempestividade",
+      "Baixar estoque perdido sem esperar o laudo"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O objetivo do relatório é ser útil a investidores e credores em decisões sobre fornecimento de recursos, e não apresentar o valor de mercado da entidade.",
+   "O relatório não busca maximizar resultados nem evitar ressalvas.",
+   "Membros do público são alcançados quando atuam como investidores ou credores, e não como reguladores, empregados ou administradores.",
+   "As decisões dos usuários principais incluem votar ou influenciar a administração, e não apenas prever fluxos de caixa.",
+   "Informação relevante é a que faz diferença na decisão, e não a que se limita a ser apresentada.",
+   "Manter estimativa antiga para melhorar o resultado avaliado introduz viés e compromete a neutralidade.",
+   "A representação fidedigna exige completude, neutralidade e ausência de erros, e não tempestividade ou comparabilidade.",
+   "Adiar o reconhecimento de fato já certo fere a tempestividade, e não a materialidade."
+  ]
+ },
+ "1.3": {
+  "resumo": "**Entidade que reporta** é a que está obrigada a elaborar demonstrações contábeis, ou decide elaborá-las. Pode ser uma entidade, parte dela ou várias, e **não é necessariamente uma entidade legal** (pessoa jurídica). As demonstrações adotam a perspectiva da entidade que reporta como um todo, e não a de um grupo de usuários. Pressupõe-se a **continuidade operacional**, ou seja, que não há intenção nem necessidade de entrar em liquidação ou deixar de negociar. Pelo art. 14 da NBC TG 24, se a administração determinar, após o período contábil, que pretende liquidar a entidade ou deixar de operar, ou que não tem alternativa realista senão fazê-lo, não se usa o pressuposto de continuidade.",
+  "tabelas": [
+   {
+    "titulo": "Tipos de demonstrações conforme a entidade que reporta",
+    "cab": [
+     "Tipo",
+     "Quando ou como se aplica",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "Consolidadas",
+      "Controladora e controladas apresentadas como uma única entidade que reporta",
+      "Não são apresentadas como entidades independentes"
+     ],
+     [
+      "Não consolidadas",
+      "Podem ser elaboradas em adição às consolidadas",
+      "Não substituem as consolidadas quando estas são requeridas"
+     ],
+     [
+      "Combinadas",
+      "Duas ou mais entidades não vinculadas todas por relação controladora-controlada",
+      "A entidade que reporta compreende essas várias entidades"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A entidade que reporta não é necessariamente uma entidade legal.",
+   "A entidade que reporta pode ser uma entidade, parte de uma entidade ou várias entidades.",
+   "Controladora e controladas formam, nas consolidadas, uma única entidade que reporta.",
+   "Continuidade operacional não presume manutenção de atividade, preços, filiais ou políticas.",
+   "Na continuidade, presume-se que não há intenção nem necessidade de liquidar ou deixar de negociar.",
+   "Havendo intenção de liquidar, as demonstrações podem ter de usar base diferente.",
+   "Intenção de liquidar determinada após o período afasta a continuidade, e mera nota explicativa não basta (NBC TG 24, art. 14).",
+   "As demonstrações contábeis adotam a perspectiva da entidade que reporta como um todo."
+  ]
+ },
+ "8": {
+  "resumo": "Pela **equivalência patrimonial (MEP)**, o investimento é reconhecido inicialmente pelo custo e depois aumenta ou diminui conforme a participação nos lucros ou prejuízos gerados pela investida após a aquisição; as distribuições recebidas reduzem seu valor contábil (NBC TG 18, art. 10). A **influência significativa** é presumida a partir de 20% do voto e pode existir abaixo disso, por exemplo com representação na administração (art. 6). A Lei 6.404, art. 248, manda avaliar pelo MEP os investimentos em coligadas, controladas e sociedades do mesmo grupo ou sob controle comum, com balanço da investida na mesma data ou até 60 dias antes. Na aquisição, o **goodwill** integra o investimento e não é amortizado, e o excesso do valor justo líquido sobre o custo é receita (NBC TG 18, art. 32). Resultados não realizados em transações entre investidor e investida exigem eliminação (NBC TG 18, art. 28; Lei 6.404, art. 248, I).",
+  "tabelas": [
+   {
+    "titulo": "Efeitos no investidor pelo MEP",
+    "cab": [
+     "Evento",
+     "Valor do investimento",
+     "Contrapartida ou efeito"
+    ],
+    "linhas": [
+     [
+      "Lucro da investida",
+      "Aumenta pela participação",
+      "Receita no resultado do investidor"
+     ],
+     [
+      "Prejuízo da investida",
+      "Diminui pela participação",
+      "Resultado de equivalência negativo"
+     ],
+     [
+      "Distribuição de lucros ou dividendos recebida",
+      "Diminui",
+      "Não é nova receita de equivalência"
+     ],
+     [
+      "Outros resultados abrangentes da investida",
+      "Ajustado pela participação",
+      "Outros resultados abrangentes do investidor"
+     ]
+    ]
+   },
+   {
+    "titulo": "Diferenças na aquisição e transações entre as partes",
+    "cab": [
+     "Situação",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Goodwill",
+      "Incluído no investimento, sem amortização, sujeito ao teste de recuperabilidade"
+     ],
+     [
+      "Participação no valor justo líquido maior que o custo",
+      "Receita no período da aquisição"
+     ],
+     [
+      "Venda da investida ao investidor (ascendente)",
+      "Resultado reconhecido só na extensão da participação de outros investidores independentes"
+     ],
+     [
+      "Venda do investidor à investida (descendente)",
+      "Mesma regra, para ativos que não constituam negócio"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Equivalência = percentual de participação × lucro ou prejuízo total da investida, e não apenas os dividendos (sem considerar eventuais ajustes).",
+   "O lucro total da investida pode ser obtido dividindo a equivalência pelo percentual de participação, quando não há ajustes.",
+   "O preço pago corresponde à participação no ativo líquido a valor justo, com intangíveis identificados, mais o goodwill.",
+   "No balanço individual, o investimento nasce pelo custo total pago, incluído o ágio por expectativa de rentabilidade futura.",
+   "A perda por redução ao valor recuperável do goodwill vai para o resultado.",
+   "São indícios de influência significativa: participar das políticas, operações materiais, intercâmbio de gerentes e informação técnica essencial.",
+   "O MEP se aplica a partir da data em que a investida se torna coligada ou empreendimento controlado em conjunto.",
+   "O grupo Investimentos reúne participações permanentes e imóvel para aluguel, e não aplicação financeira de longo prazo."
+  ]
+ },
+ "9": {
+  "resumo": "Na combinação de negócios, o **goodwill** é o excesso da soma da contraprestação transferida, da participação de não controladores e, se houver estágios, da participação anterior a **valor justo** sobre o valor líquido dos ativos identificáveis e passivos assumidos. Ele representa benefícios econômicos futuros de ativos não identificados individualmente, como sinergias e posicionamento no mercado. Se os ativos líquidos superarem aquela soma, mesmo após a aplicação das exigências do item 36 da NBC TG 15, há **compra vantajosa**, com ganho no resultado atribuído ao adquirente. A compra de ativos que não constituem negócio não gera goodwill. O goodwill é testado anualmente quanto à recuperabilidade, e sua perda não é revertida.",
+  "tabelas": [
+   {
+    "titulo": "Goodwill x compra vantajosa",
+    "cab": [
+     "Aspecto",
+     "Goodwill",
+     "Compra vantajosa"
+    ],
+    "linhas": [
+     [
+      "Relação entre os valores",
+      "Soma do item 32(a) maior que os ativos líquidos",
+      "Ativos líquidos maiores que a soma do item 32(a)"
+     ],
+     [
+      "Contabilização",
+      "Ativo reconhecido na data da aquisição",
+      "Ganho no resultado na data da aquisição"
+     ],
+     [
+      "Atribuição",
+      "Adquirente reconhece o ativo",
+      "Ganho atribuído ao adquirente"
+     ]
+    ]
+   },
+   {
+    "titulo": "Combinação de negócios x aquisição de ativos que não constituem negócio",
+    "cab": [
+     "Aspecto",
+     "Combinação de negócios",
+     "Aquisição de ativos"
+    ],
+    "linhas": [
+     [
+      "Mensuração",
+      "Ativos líquidos identificáveis conforme a NBC TG 15",
+      "Custo do grupo alocado pelos valores justos na data da compra"
+     ],
+     [
+      "Goodwill",
+      "Pode surgir",
+      "Não surge"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O goodwill compara o preço com os ativos líquidos identificáveis a **valor justo**, e não com o patrimônio líquido contábil.",
+   "A marca identificável entra nos ativos líquidos; a equipe treinada não é reconhecida separadamente e fica no goodwill.",
+   "Com não controladores mensurados pela parcela proporcional, na compra de 90% o goodwill é o preço menos 90% dos ativos líquidos a valor justo.",
+   "Na compra vantajosa, o ganho vai ao **resultado**, e não a ajustes de avaliação patrimonial.",
+   "No balanço individual da controladora, o goodwill de controlada integra **Investimentos**; não vai para o Intangível.",
+   "A NBC TG 15 não se aplica à combinação de entidades ou negócios sob controle comum.",
+   "O goodwill deve ser testado **anualmente**, mesmo sem indícios de desvalorização.",
+   "A perda do goodwill não é revertida, pois o aumento equivaleria a goodwill gerado internamente."
+  ]
+ },
+ "10": {
+  "resumo": "Há perda por desvalorização se, e somente se, o **valor recuperável** for inferior ao **valor contábil**. O valor recuperável é o maior entre o **valor justo líquido** de despesas de venda e o **valor em uso**; se o primeiro não puder ser mensurado com confiabilidade, pode-se usar o valor em uso. A perda vai imediatamente ao resultado, salvo em ativo reavaliado, em que reduz o saldo da reavaliação. A reversão é limitada ao valor contábil que existiria sem a perda e é vedada para o goodwill.",
+  "tabelas": [
+   {
+    "titulo": "Reversão da perda por desvalorização",
+    "cab": [
+     "Aspecto",
+     "Ativo que não é goodwill",
+     "Goodwill"
+    ],
+    "linhas": [
+     [
+      "Reversão",
+      "Admitida, com limite",
+      "Vedada"
+     ],
+     [
+      "Limite",
+      "Valor contábil líquido de depreciação, amortização ou exaustão que existiria sem a perda",
+      "Não se aplica"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O valor recuperável é o **maior**, e não o menor, entre valor justo líquido de despesas de venda e valor em uso.",
+   "Se o valor recuperável superar o valor contábil, não há perda nem se aumenta o ativo para esse valor.",
+   "Sem base confiável para o valor justo líquido, o valor em uso pode servir como valor recuperável; o teste não é ignorado.",
+   "A perda é reconhecida no resultado; em ativo reavaliado, reduz a reserva de reavaliação.",
+   "A reversão não pode levar o ativo acima do valor contábil que teria sem a perda anterior.",
+   "A perda reconhecida sobre o **goodwill** nunca é revertida.",
+   "Ativo intangível com vida útil indefinida ou ainda não disponível para uso e goodwill são testados pelo menos anualmente.",
+   "No valor em uso em moeda estrangeira, o valor presente é convertido pela taxa de câmbio **à vista** na data do cálculo."
+  ]
+ },
+ "14": {
+  "resumo": "**Partes beneficiárias** são títulos negociáveis, sem valor nominal e estranhos ao capital social, que a companhia pode criar a qualquer tempo. Conferem **crédito eventual**, consistente em participação nos lucros anuais, limitada a 0,1 dos lucros, incluída a reserva para resgate. Podem ser alienadas ou atribuídas como remuneração de serviços, mas as companhias abertas não podem emiti-las. O produto da alienação é reserva de capital. Na ordem das participações estatutárias, vêm depois de empregados e administradores.",
+  "tabelas": [
+   {
+    "titulo": "Cálculo sucessivo das participações (exemplo das questões)",
+    "cab": [
+     "Ordem",
+     "Beneficiário",
+     "Base e valor"
+    ],
+    "linhas": [
+     [
+      "1ª",
+      "Empregados",
+      "Participação de 100.000"
+     ],
+     [
+      "2ª",
+      "Administradores",
+      "10% × 900.000 = 90.000"
+     ],
+     [
+      "3ª",
+      "Partes beneficiárias",
+      "10% × 810.000 = 81.000"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "São títulos negociáveis, **sem valor nominal** e estranhos ao capital social.",
+   "A participação nos lucros, inclusive para reserva de resgate, não ultrapassa **um décimo** dos lucros.",
+   "É vedado conferir direito privativo de acionista, salvo o de fiscalizar os atos dos administradores, e é proibida mais de uma classe ou série.",
+   "Companhias **abertas** não podem emitir partes beneficiárias.",
+   "As atribuídas gratuitamente duram no máximo 10 anos, salvo as destinadas a sociedades ou fundações beneficentes dos empregados.",
+   "Se o estatuto estipular resgate, deve criar **reserva especial**; a conversão em ações, se prevista, ocorre por capitalização de reserva criada para esse fim.",
+   "O produto da alienação de partes beneficiárias é registrado em **reserva de capital**.",
+   "Reforma que modifique ou reduza vantagens só vale com aprovação de, no mínimo, metade dos titulares em assembleia geral especial."
+  ]
+ },
+ "16": {
+  "resumo": "Pelo **regime de competência**, pagar ou receber antes não gera, por si só, despesa nem receita. O pagamento antecipado por benefício futuro é **despesa antecipada**, um direito no ativo, apropriado ao resultado conforme o benefício é consumido. O recebimento antes da entrega do bem ou serviço é **receita antecipada**, uma obrigação no passivo, que a NBC TG 47 chama de **passivo de contrato**. A separação entre circulante e não circulante depende do prazo em relação ao exercício seguinte.",
+  "tabelas": [
+   {
+    "titulo": "Despesa antecipada x receita antecipada",
+    "cab": [
+     "Aspecto",
+     "Despesa antecipada",
+     "Receita antecipada"
+    ],
+    "linhas": [
+     [
+      "Fato gerador",
+      "Pagamento antes do benefício",
+      "Recebimento antes da entrega do bem ou serviço"
+     ],
+     [
+      "Natureza",
+      "Direito (ativo)",
+      "Obrigação (passivo)"
+     ],
+     [
+      "Curto prazo",
+      "Ativo circulante",
+      "Passivo circulante"
+     ],
+     [
+      "Longo prazo",
+      "Realizável a longo prazo",
+      "Passivo não circulante"
+     ],
+     [
+      "Efeito no resultado",
+      "Despesa conforme o benefício é consumido",
+      "Receita conforme a obrigação é cumprida"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Aplicação de recursos em despesa do exercício seguinte é classificada no **ativo circulante** (art. 179, I).",
+   "Parcela da despesa antecipada que ultrapassa o exercício seguinte vai para o **realizável a longo prazo**: em um saldo de 18 meses, 12 ficam no circulante e 6 no longo prazo.",
+   "No pagamento antecipado, o ativo circulante diminui apenas pela parcela reclassificada para o longo prazo, pois a parcela de curto prazo só troca de conta dentro do circulante.",
+   "Seguro é apropriado linearmente durante a **vigência**, e não conforme as datas de pagamento.",
+   "Valor recebido antes da prestação do serviço, como mensalidade antes da aula, aumenta o **passivo**, e não a receita nem o patrimônio líquido.",
+   "Em aluguel recebido e ainda não auferido, até 12 meses ficam no passivo circulante e o restante no não circulante, excluído o período já transcorrido.",
+   "Desconto obtido pelo pagamento antecipado de uma obrigação é **receita financeira**.",
+   "A demonstração dos fluxos de caixa é a exceção ao regime de competência (NBC TG 26, item 27)."
+  ]
+ },
+ "19": {
+  "resumo": "Na NBC TG 06, o arrendatário reconhece, em regra, um **ativo de direito de uso** e um **passivo de arrendamento**, este pelo valor presente dos pagamentos não efetuados na data de início. Depois, o passivo cresce pelos juros, diminui pelos pagamentos e é remensurado quando há reavaliação ou modificação. Para **curto prazo** ou ativo de **baixo valor**, pode-se optar por reconhecer os pagamentos como despesa linear ou em outra base sistemática. Atenção: uma regra de questão mantém o prédio arrendado no imobilizado da arrendadora, mas o item 8 (c) da NBC TG 28 trata o edifício próprio em arrendamento operacional como propriedade para investimento, portanto confira o enunciado e o gabarito.",
+  "tabelas": [
+   {
+    "titulo": "Arrendatário: regra geral x isenção",
+    "cab": [
+     "Aspecto",
+     "Regra geral",
+     "Curto prazo ou baixo valor (opção)"
+    ],
+    "linhas": [
+     [
+      "Balanço",
+      "Ativo de direito de uso e passivo de arrendamento",
+      "Não se aplicam os requisitos dos itens 22 a 49"
+     ],
+     [
+      "Resultado",
+      "Depreciação e juros",
+      "Despesa linear ou em outra base sistemática"
+     ]
+    ]
+   },
+   {
+    "titulo": "Prazo de depreciação do direito de uso",
+    "cab": [
+     "Situação",
+     "Depreciar da data de início até"
+    ],
+    "linhas": [
+     [
+      "Há transferência de propriedade ou o custo reflete o exercício da opção de compra",
+      "O fim da vida útil do ativo subjacente"
+     ],
+     [
+      "Demais casos",
+      "O que ocorrer primeiro: fim da vida útil do direito de uso ou fim do prazo do arrendamento"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O passivo é descontado pela **taxa implícita** e, se ela não puder ser determinada imediatamente, pela **taxa incremental** sobre empréstimo do arrendatário (ex.: 10.000 × 2,4869 = 24.869).",
+   "O custo do direito de uso soma o passivo inicial, os pagamentos feitos até o início (menos incentivos), os custos diretos iniciais e a estimativa de desmontagem e restauração.",
+   "Exemplo de custo: 17.355 + 10.000 + 1.500 = 28.855.",
+   "O saldo do passivo aumenta com juros e diminui com pagamentos: 24.869 + 2.487 − 10.000 = 17.356.",
+   "Pagamento variável que não depende de índice ou taxa fica fora do passivo e vai ao resultado no período do evento que o gera.",
+   "A remensuração do passivo ajusta o **ativo de direito de uso**, indo ao resultado o excedente se o ativo chegar a zero.",
+   "Prazo equivalente à maior parte da vida econômica indica **arrendamento financeiro**, mesmo sem transferência de propriedade.",
+   "Na isenção, 12.000 de pagamentos em 10 meses geram despesa linear de 1.200 por mês."
+  ]
+ },
+ "20": {
+  "resumo": "**Propriedade para investimento** é o terreno ou edifício (ou parte dele) mantido para auferir aluguel, valorização do capital ou ambos, e não para uso próprio nem venda no curso ordinário dos negócios. É mensurada inicialmente pelo **custo**, incluídos os custos de transação, e no modelo do valor justo as variações vão ao resultado. Transferências exigem **alteração de uso** com evidência. Para a classificação como mantido para venda, a venda deve ser **altamente provável**; os textos fornecidos não definem operação descontinuada, que deve ser estudada à parte.",
+  "tabelas": [
+   {
+    "titulo": "Classificação conforme a destinação do imóvel",
+    "cab": [
+     "Destinação",
+     "Classificação"
+    ],
+    "linhas": [
+     [
+      "Aluguel por arrendamento operacional ou valorização do capital",
+      "Propriedade para investimento"
+     ],
+     [
+      "Produção, fornecimento de bens ou serviços ou administração",
+      "Propriedade ocupada pelo proprietário"
+     ],
+     [
+      "Venda no curso ordinário dos negócios",
+      "Estoque"
+     ],
+     [
+      "Venda altamente provável, atendidos os requisitos da NBC TG 31",
+      "Mantido para venda"
+     ]
+    ]
+   },
+   {
+    "titulo": "Transferências por alteração de uso",
+    "cab": [
+     "Evidência",
+     "De",
+     "Para"
+    ],
+    "linhas": [
+     [
+      "Início de ocupação pelo proprietário ou de desenvolvimento para ocupá-lo",
+      "Propriedade para investimento",
+      "Propriedade ocupada pelo proprietário"
+     ],
+     [
+      "Início de desenvolvimento com objetivo de venda",
+      "Propriedade para investimento",
+      "Estoque"
+     ],
+     [
+      "Fim da ocupação pelo proprietário",
+      "Propriedade ocupada pelo proprietário",
+      "Propriedade para investimento"
+     ],
+     [
+      "Começo de arrendamento operacional a outra entidade",
+      "Estoque",
+      "Propriedade para investimento"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Terreno de **uso futuro indeterminado** e prédio vago destinado a arrendamento operacional são propriedades para investimento.",
+   "Em imóvel de uso misto com partes separáveis, como nos andares de um edifício, a parte usada nos serviços fica no imobilizado e a arrendada é propriedade para investimento.",
+   "Serviços de apoio aos ocupantes não descaracterizam a propriedade para investimento se forem **insignificantes** em relação ao acordo.",
+   "A mudança apenas nas intenções da administração não autoriza a transferência.",
+   "No modelo do valor justo, a variação da propriedade para investimento vai ao **resultado** do período.",
+   "Na transferência de imóvel ocupado para propriedade para investimento a valor justo, o aumento vai, em regra, para **ajustes de avaliação patrimonial**.",
+   "No modelo de custo, a transferência para estoque é feita pelo **valor contábil**, sem remensuração a valor justo.",
+   "Para ser mantido para venda, exige-se plano comprometido, busca firme de comprador, preço razoável e conclusão esperada em até **um ano**, ressalvadas as exceções da norma."
+  ]
+ },
+ "21": {
+  "resumo": "Quando um ativo tem elementos tangíveis e intangíveis, a entidade avalia qual é o **mais significativo**: software integrante do equipamento é **imobilizado**, e software não integrante é **ativo intangível** (art. 4). Gastos com **pesquisa** são despesa quando incorridos (art. 54), e marcas, títulos de publicações, listas de clientes e itens similares **gerados internamente** não são reconhecidos como intangível (art. 63). O intangível com **vida útil definida** é amortizado sistematicamente a partir do momento em que está disponível para uso, segundo o padrão de consumo dos benefícios ou, se este não for determinável com confiabilidade, pelo **método linear** (art. 97).",
+  "tabelas": [
+   {
+    "titulo": "Ativo intangível, imobilizado ou despesa",
+    "cab": [
+     "Situação",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Software sem o qual a máquina não funciona, ou sistema operacional do computador",
+      "Ativo imobilizado"
+     ],
+     [
+      "Software que não é parte integrante do hardware",
+      "Ativo intangível"
+     ],
+     [
+      "Marca identificada na aquisição de controle (consolidado)",
+      "Ativo intangível, e não Investimentos"
+     ],
+     [
+      "Identidade visual comprada de terceiro para uso nos negócios",
+      "Ativo intangível, pelo custo"
+     ],
+     [
+      "Marca ou lista de clientes gerada internamente",
+      "Não se reconhece como intangível"
+     ],
+     [
+      "Pesquisa, treinamento, publicidade, pré-operação e reorganização",
+      "Despesa (ressalvado o custo pré-operacional incluído no imobilizado)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Gasto com pesquisa é despesa quando incorrido e não gera ativo intangível.",
+   "Publicidade, treinamento e remanejamento ou reorganização são despesas (art. 69).",
+   "O gasto com fornecimento de produtos vira despesa quando a entidade tem direito de acessá-los, e o de serviços, quando os recebe.",
+   "A amortização começa quando o ativo está disponível para uso, no local e nas condições necessários.",
+   "A amortização cessa na classificação como mantido para venda ou na baixa, o que ocorrer primeiro.",
+   "O valor amortizável considera o valor residual: R$ 8.000 por ano durante seis anos indicam R$ 48.000 amortizáveis.",
+   "Vida útil e valor residual são revisados, e a nova vida útil se aplica prospectivamente sobre o saldo existente.",
+   "Acesso a software-base contratado como serviço é despesa, mas customizações próprias, identificáveis e controladas são intangível."
+  ]
+ },
+ "22": {
+  "resumo": "Do resultado do exercício deduzem-se, antes de qualquer participação, os **prejuízos acumulados** e a provisão para o Imposto sobre a Renda (art. 189). Do lucro líquido, 5% vão para a **reserva legal** antes de qualquer outra destinação (art. 193), e a assembleia pode constituir a **reserva para contingências** (art. 195) e a **reserva de lucros a realizar** (art. 197). Se o estatuto for omisso, o **dividendo obrigatório** é metade do lucro líquido ajustado pela reserva legal e pela constituição e reversão da reserva para contingências (art. 202). A movimentação aparece na **DLPA**, que pode ser incluída na demonstração das mutações do patrimônio líquido (art. 186).",
+  "tabelas": [
+   {
+    "titulo": "Principais reservas de lucros",
+    "cab": [
+     "Reserva",
+     "Finalidade",
+     "Constituição",
+     "Utilização ou reversão"
+    ],
+    "linhas": [
+     [
+      "Legal (art. 193)",
+      "Assegurar a integridade do capital social",
+      "5% do lucro líquido, até 20% do capital social",
+      "Somente para compensar prejuízos ou aumentar o capital"
+     ],
+     [
+      "Contingências (art. 195)",
+      "Compensar, em exercício futuro, queda do lucro por perda provável e estimável",
+      "Proposta da administração, com causa e justificativa",
+      "Revertida quando ocorre a perda ou cessam as razões"
+     ],
+     [
+      "Lucros a realizar (art. 197)",
+      "Reter o excesso do dividendo obrigatório sobre o lucro realizado",
+      "Proposta da administração, aprovada pela assembleia",
+      "Somente para pagar o dividendo obrigatório"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O prejuízo do exercício é absorvido por lucros acumulados, reservas de lucros e reserva legal, nessa ordem.",
+   "A reserva legal pode deixar de ser constituída quando seu saldo, somado às reservas de capital do art. 182, § 1º, exceder 30% do capital social.",
+   "A reserva para contingências não exige provisão no resultado, e sua reversão volta a lucros acumulados.",
+   "Na apuração do lucro realizado, excluem-se o resultado positivo da equivalência patrimonial e os ganhos a valor de mercado com realização financeira após o exercício seguinte.",
+   "Os lucros a realizar, quando realizados e não absorvidos por prejuízos, são acrescidos ao primeiro dividendo declarado após a realização.",
+   "A reversão da reserva de lucros a realizar ocorre dentro do patrimônio líquido, sem afetar o resultado.",
+   "Dividendo obrigatório incompatível com a situação financeira vai para reserva especial e é pago quando a situação permitir.",
+   "A DLPA deve indicar o dividendo por ação do capital social."
+  ]
+ },
+ "24": {
+  "resumo": "A **subvenção governamental**, inclusive a não monetária a valor justo, só é reconhecida quando há **razoável segurança** de que as condições serão cumpridas e de que ela será recebida (art. 7). É reconhecida como **receita** ao longo do período, em base sistemática, confrontada com as despesas que compensa, e não pode ser creditada diretamente no patrimônio líquido (art. 12). Se compensa gastos ou perdas já incorridos, ou dá suporte financeiro imediato sem despesa futura, é receita no período em que se torna recebível (art. 20). A subvenção relacionada a ativos é apresentada como **receita diferida** no passivo ou como **dedução do ativo** (art. 24).",
+  "tabelas": [
+   {
+    "titulo": "Apresentação da subvenção relacionada a ativos (ativo de 2.000.000, subvenção de 600.000, 10 anos)",
+    "cab": [
+     "Aspecto",
+     "Receita diferida",
+     "Dedução do ativo"
+    ],
+    "linhas": [
+     [
+      "Registro inicial",
+      "Passivo de 600.000",
+      "Ativo líquido de 1.400.000"
+     ],
+     [
+      "Efeito anual",
+      "Receita de 60.000",
+      "Depreciação de 140.000"
+     ],
+     [
+      "Saldo após 1 ano",
+      "Receita diferida de 540.000",
+      "Ativo líquido de 1.260.000"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O reconhecimento exige razoável segurança quanto ao cumprimento das condições e ao recebimento da subvenção.",
+   "A subvenção não pode ser creditada diretamente no patrimônio líquido.",
+   "Ativo não monetário e subvenção são registrados pelo valor justo, admitido o valor nominal apenas se for impossível verificar o valor justo.",
+   "No método da receita diferida, a receita é reconhecida em base sistemática e racional durante a vida útil do ativo.",
+   "A devolução de subvenção é tratada como revisão de estimativa contábil.",
+   "Na devolução, abate-se primeiro o crédito diferido não amortizado, e o excedente vai imediatamente a despesa (100.000 − 40.000 = 60.000).",
+   "Divulgam-se a política contábil, a natureza e extensão das subvenções e outras assistências, e as condições e contingências ligadas à assistência reconhecida.",
+   "Contingências ativas ou passivas relacionadas à subvenção reconhecida seguem a NBC TG 25."
+  ]
+ },
+ "25.3": {
+  "resumo": "O **resultado abrangente** reúne o **resultado líquido** e os **outros resultados abrangentes (OCI)**, excluídas as transações com os sócios na condição de proprietários. Pode ser apresentado em demonstração única, com duas seções (resultado primeiro), ou em DRE separada, imediatamente antes da DRA, que parte do resultado do período. A regra geral é que toda receita e despesa vai ao resultado, salvo norma que requeira ou permita outro tratamento. Na Lei 6.404 (art. 182, § 3º), as contrapartidas de avaliação a **valor justo** ainda não computadas no resultado ficam em **ajustes de avaliação patrimonial**. Quando um item passa de OCI para o resultado, faz-se o **ajuste de reclassificação**, que evita a contagem em duplicidade.",
+  "tabelas": [
+   {
+    "titulo": "Formas de apresentação do resultado abrangente",
+    "cab": [
+     "Forma",
+     "Estrutura",
+     "Ponto de partida do OCI"
+    ],
+    "linhas": [
+     [
+      "Demonstração única",
+      "Duas seções, com o resultado primeiro",
+      "Segunda seção, após o resultado"
+     ],
+     [
+      "Duas demonstrações",
+      "DRE separada, imediatamente antes da DRA",
+      "A DRA parte do resultado do período"
+     ]
+    ]
+   },
+   {
+    "titulo": "Resultado líquido x outros resultados abrangentes",
+    "cab": [
+     "Aspecto",
+     "Resultado líquido",
+     "OCI"
+    ],
+    "linhas": [
+     [
+      "Alcance",
+      "Regra geral para receitas e despesas",
+      "Itens que norma requer ou permite tratar fora do resultado"
+     ],
+     [
+      "Efeitos tributários",
+      "Não tratado nos itens fornecidos",
+      "Componentes líquidos de tributos, ou antes deles com o efeito tributário total em montante único"
+     ],
+     [
+      "Reclassificação",
+      "Recebe o valor reclassificado",
+      "É ajustado no período da reclassificação (ganho realizado é deduzido)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "**Resultado abrangente** = resultado líquido + outros resultados abrangentes (ex.: 80.000 + 25.000 = 105.000).",
+   "Transações com os sócios na condição de proprietários não integram o resultado abrangente.",
+   "O OCI é apresentado por natureza, agrupado em itens **reclassificáveis** e **não reclassificáveis** ao resultado.",
+   "A participação em OCI de coligadas avaliadas por equivalência vai em separado, com o mesmo critério de agrupamento.",
+   "Os componentes de OCI podem ser apresentados líquidos de tributos ou antes deles, com o efeito tributário total em montante único.",
+   "A entidade deve divulgar os **ajustes de reclassificação** relativos aos componentes de OCI.",
+   "Variação de valor justo reconhecida em OCI vai para **ajustes de avaliação patrimonial**, no patrimônio líquido, e, em regra, permanece ali até ser transferida ao resultado.",
+   "Quem classifica as despesas por **função** deve divulgar informação adicional sobre a **natureza** delas."
+  ]
+ },
+ "25.4": {
+  "resumo": "A **DMPL** evidencia, para cada componente do patrimônio líquido, a conciliação entre o saldo inicial e o final do período. Separa, no mínimo, as mutações do **resultado líquido**, de cada item dos **outros resultados abrangentes** e das **transações com os proprietários** (NBC TG 26, item 106). Mostra também o resultado abrangente, dividido entre controladores e não controladores, e os efeitos de aplicação ou reapresentação retrospectiva. Pela Lei 6.404 (art. 186, § 2º), a **DLPA** pode ser incluída na DMPL, se esta for elaborada e publicada pela companhia. A DMPL é mais informativa porque alcança todas as contas do patrimônio líquido e a formação e utilização das reservas.",
+  "tabelas": [
+   {
+    "titulo": "DLPA x DMPL",
+    "cab": [
+     "Aspecto",
+     "DLPA",
+     "DMPL"
+    ],
+    "linhas": [
+     [
+      "Alcance",
+      "Lucros ou prejuízos acumulados",
+      "Todos os componentes do patrimônio líquido"
+     ],
+     [
+      "Conteúdo",
+      "Saldo inicial, ajustes de exercícios anteriores, correção monetária do saldo inicial, reversões, lucro líquido, transferências para reservas, dividendos, parcela incorporada ao capital e saldo final",
+      "Resultado abrangente, efeitos retrospectivos e conciliação dos saldos de cada componente"
+     ],
+     [
+      "Relação",
+      "Pode ser incluída na DMPL",
+      "Pode abranger a DLPA"
+     ]
+    ]
+   },
+   {
+    "titulo": "Efeito sobre o total do patrimônio líquido",
+    "cab": [
+     "Evento",
+     "Efeito no total"
+    ],
+    "linhas": [
+     [
+      "Aumento de capital com reservas",
+      "Não altera"
+     ],
+     [
+      "Compensação de prejuízo com reservas",
+      "Não altera"
+     ],
+     [
+      "Declaração de dividendos (com passivo)",
+      "Reduz"
+     ],
+     [
+      "Aquisição de ações em tesouraria",
+      "Reduz"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A DMPL concilia saldo inicial e final de **cada componente** do patrimônio líquido.",
+   "Aumento de capital com reservas e compensação de prejuízo são **mutações internas**: aparecem na DMPL, não no resultado nem no fluxo de caixa.",
+   "O lucro é apurado na DRE; sua destinação (reservas e dividendos) aparece na DMPL.",
+   "O montante de **dividendos** distribuídos e o valor por ação vão na DMPL ou nas notas explicativas.",
+   "A declaração de dividendos reduz a reserva de lucros e cria um **passivo** (Dividendos a pagar).",
+   "**Ações em tesouraria** são deduzidas do patrimônio líquido, sem ganho ou perda no resultado.",
+   "Ganho na venda de ações em tesouraria aumenta a **reserva de capital**.",
+   "Ajustes de exercícios anteriores decorrem apenas de mudança de critério contábil ou de retificação de erro não atribuível a fatos subsequentes (art. 186, § 1º)."
+  ]
+ },
+ "25.6": {
+  "resumo": "A **DVA** evidencia a riqueza criada pela entidade, a riqueza **recebida em transferência** e a forma como o total é distribuído. Salários, juros, aluguéis e lucros são **distribuição** do valor adicionado, e não deduções na sua geração. Na remuneração de **capitais de terceiros** entram juros, aluguéis e outras transferências; na de **capitais próprios**, juros sobre capital próprio, dividendos e lucros retidos. A construção de ativo para uso próprio equivale a produção vendida à própria empresa, e seu valor contábil integral é considerado receita. A distribuição segue o regime de competência, e não o pagamento.",
+  "tabelas": [
+   {
+    "titulo": "Riqueza criada x recebida em transferência",
+    "cab": [
+     "Riqueza criada pela entidade",
+     "Recebida em transferência"
+    ],
+    "linhas": [
+     [
+      "Receitas, inclusive venda de ativo não circulante",
+      "Resultado de equivalência patrimonial (positivo ou negativo)"
+     ],
+     [
+      "Construção de ativo para uso próprio",
+      "Receitas de juros"
+     ],
+     [
+      "Ajuste a valor justo de ativo não monetário",
+      "Variação cambial ativa"
+     ]
+    ]
+   },
+   {
+    "titulo": "Remuneração de capitais",
+    "cab": [
+     "Aspecto",
+     "Terceiros (8.3)",
+     "Próprios (8.4)"
+    ],
+    "linhas": [
+     [
+      "Itens",
+      "Juros, aluguéis e outras remunerações",
+      "JCP, dividendos, lucros retidos ou prejuízo do exercício"
+     ],
+     [
+      "Atenção",
+      "Despesa de juros do arrendamento é classificada como juros",
+      "Distribuição composta apenas por lucros do período"
+     ],
+     [
+      "Consolidada",
+      "Não tratado no item fornecido",
+      "Inclui a participação dos não controladores nos lucros retidos"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Na construção de ativo próprio, o **valor contábil integral** é receita; mão de obra própria, juros ativados e tributos são distribuição, e materiais e serviços de terceiros são insumos.",
+   "Venda de ativo não circulante, como um terreno alugado a terceiros, entra em **receitas**, não em transferências.",
+   "Receitas de juros e variação cambial ativa são valor **recebido em transferência**.",
+   "Ajuste a valor justo de ativo não monetário integra a **riqueza criada**; em propriedades para investimento, o efeito líquido vai em outras receitas.",
+   "No arrendamento, a amortização do direito de uso vai no **grupo 4** e os juros no **subgrupo 8.3**, como juros e não como aluguel.",
+   "A remuneração de capitais de terceiros inclui os **juros** dos empréstimos, e não o principal.",
+   "Dividendos e JCP na DVA incluem **apenas lucros do período**, para evitar dupla contagem com lucros já retidos antes.",
+   "Impostos são distribuídos por **competência**: entra o imposto do ano, e não o valor pago."
+  ]
+ },
+ "26": {
+  "resumo": "A NBC TG 23 exige que as **políticas contábeis** sejam aplicadas uniformemente a transações, eventos e condições semelhantes, o que favorece a **comparabilidade** entre períodos. A política só muda se uma norma, interpretação ou comunicado técnico exigir, ou se a mudança gerar informação confiável e mais relevante. Em regra, a mudança de política é aplicada **retrospectivamente**, a **mudança de estimativa** é reconhecida **prospectivamente** e o erro material de período anterior é corrigido retrospectivamente. A retificação de erro e a mudança de política têm efeitos destacados na **DMPL**. Na dúvida entre política e estimativa, trata-se como mudança de estimativa.",
+  "tabelas": [
+   {
+    "titulo": "Mudança de política x mudança de estimativa x retificação de erro",
+    "cab": [
+     "Aspecto",
+     "Mudança de política",
+     "Mudança de estimativa",
+     "Erro material de período anterior"
+    ],
+    "linhas": [
+     [
+      "Forma de aplicação",
+      "Retrospectiva",
+      "Prospectiva",
+      "Retrospectiva"
+     ],
+     [
+      "Como se faz",
+      "Ajusta o saldo de abertura do PL do período anterior mais antigo apresentado e os comparativos",
+      "Reconhece o efeito daí em diante",
+      "Reapresenta os comparativos ou os saldos de abertura, salvo impraticabilidade"
+     ],
+     [
+      "Efeito destacado na DMPL",
+      "Sim",
+      "Não",
+      "Sim"
+     ],
+     [
+      "Exemplo",
+      "Mudança na base de avaliação",
+      "Revisão de vida útil e valor residual",
+      "Correção de erro material de período anterior"
+     ]
+    ]
+   },
+   {
+    "titulo": "É ou não é mudança de política contábil?",
+    "cab": [
+     "Situação",
+     "Enquadramento"
+    ],
+    "linhas": [
+     [
+      "Mudança na base de avaliação",
+      "É mudança de política"
+     ],
+     [
+      "Adoção de política para transações diferentes em essência",
+      "Não é mudança de política"
+     ],
+     [
+      "Adoção de política para transações que não ocorriam antes ou eram imateriais",
+      "Não é mudança de política"
+     ],
+     [
+      "Difícil distinguir entre política e estimativa",
+      "Trata-se como mudança de estimativa"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Aplicar uniformemente as políticas contábeis possibilita a **comparabilidade**, e não a tempestividade.",
+   "A política só muda por **exigência normativa** ou para gerar informação **confiável e mais relevante** (item 14).",
+   "Na aplicação retrospectiva, apresenta-se a informação como se a nova política **sempre tivesse sido aplicada** (item 22).",
+   "**Vida útil** e **valor residual** são revisados ao menos ao final de cada exercício; a alteração é mudança de estimativa (NBC TG 27, item 51).",
+   "Exemplo de efeito prospectivo: (1.000.000 − 300.000) = 700.000 ÷ 5 anos = **140.000 por ano**.",
+   "A DMPL mostra, por componente do PL, os efeitos da **aplicação ou reapresentação retrospectiva** (NBC TG 26, item 106).",
+   "Erro material de período anterior é corrigido **retrospectivamente**, salvo impraticabilidade.",
+   "A divulgação de estoques inclui **políticas contábeis**, **valor total escriturado** e valor reconhecido como **despesa**, entre outros itens (NBC TG 16, item 36)."
+  ]
+ }
+}
