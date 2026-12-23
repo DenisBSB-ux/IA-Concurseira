@@ -90,4 +90,14 @@ const q = (uid, materia, tema, enun, extra) => Object.assign({ uid, materia, tem
     }
   }
 }
+/* lista ligada a 2 matérias: o número do item se repete entre as seções; a busca por n precisa ficar dentro da matéria pedida (bug de 23/12/2026: a 2ª matéria lia o rótulo da 1ª) */
+{
+  const edl = [{ cab: 'Direito Tributário' }, { n: '1', label: '1 Competência tributária' }, { n: '2', label: '2 Limitações' },
+               { cab: 'Legislação Tributária' }, { n: '1', label: '1 Imposto sobre a Renda' }, { n: '2', label: '2 CSLL' }];
+  const dt = NE.linhasDaSecao(edl, 'Direito Tributário'), lt = NE.linhasDaSecao(edl, 'Legislação Tributária');
+  t('seção da 1ª matéria', dt.map(x => x.label).join('|'), '1 Competência tributária|2 Limitações');
+  t('seção da 2ª matéria', lt.map(x => x.label).join('|'), '1 Imposto sobre a Renda|2 CSLL');
+  t('2ª matéria acha o item 1 dela', lt.find(x => String(x.n) === '1').label, '1 Imposto sobre a Renda');
+  t('lista sem cabeçalho devolve tudo', NE.linhasDaSecao([{ n: '1', label: 'a' }], 'X').length, 1);
+}
 console.log('ferramentas:', ok, 'ok,', falhas, 'falhas'); process.exit(falhas ? 1 : 0);

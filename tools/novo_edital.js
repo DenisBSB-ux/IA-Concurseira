@@ -97,6 +97,13 @@ function listasDaMateria(sb, rows, matEd, nomesQ){
   try{ sb.concImportadasDaMateria(matEd).forEach(e => nomes.add(e.nome)); }catch(_){}
   return [...nomes].filter(n => nomesQ.has(n));
 }
+/* linhas do edital só da matéria pedida: em lista ligada a 2 matérias (D.Tributário × Legislação Tributária) as linhas vêm em seções por cabeçalho {cab} e o número do item (n) se repete entre elas; procurar por n na lista inteira devolvia o rótulo da 1ª matéria */
+function linhasDaSecao(edl, mat){
+  edl = edl || []; if(!edl.some(x => x.cab)) return edl;
+  const out = []; let dentro = false;
+  edl.forEach(x => { if(x.cab){ dentro = (x.cab === mat); return; } if(dentro) out.push(x); });
+  return out;
+}
 function analisar(sb, ativar, concurso, cargoNome, Q, vias){
   const c = ativar(concurso, cargoNome), porMat = {}; Q.forEach(q => (porMat[q.materia] = porMat[q.materia] || []).push(q));
   const nomesQ = new Set(Object.keys(porMat));
@@ -108,19 +115,20 @@ function analisar(sb, ativar, concurso, cargoNome, Q, vias){
       (porMat[l] || []).forEach(q => { const k = q.tema || 'Geral'; cont[k] = (cont[k] || 0) + 1; });
       const lig = sb.ligarTemasAoEdital(Object.keys(cont), edl), ligados = ligadosDaLista[l] = ligadosDaLista[l] || new Set();
       /* o rótulo do item vem das linhas do SITE (edl), nunca reconstruído: assim texto/pontuação diferentes não zeram a contagem em silêncio */
-      fol.forEach(f => { const L = edl.find(x => !x.cab && String(x.n) === f.n); if(!L){ return; } const lab = L.label, ex = lig.porLabel.get(nrm(lab));
+      const edlSec = linhasDaSecao(edl, matEd);
+      fol.forEach(f => { const L = edlSec.find(x => !x.cab && String(x.n) === f.n); if(!L){ return; } const lab = L.label, ex = lig.porLabel.get(nrm(lab));
         /* assunto com o MESMO texto do item cai direto nele (o site trata esse caso à parte: ligarTemasAoEdital o ignora e porLabel o devolve); os demais vêm de doItem */
         const cobreEx = ex ? (cont[ex] || 0) : 0, via = (lig.doItem.get(lab) || []); if(ex) ligados.add(ex); via.forEach(a => ligados.add(a));
         proprias[f.n] = (proprias[f.n] || 0) + cobreEx + via.reduce((s, a) => s + (cont[a] || 0), 0); });
       /* reconciliação: assuntos da lista que não caem em nenhum item folha do edital desta matéria (ficam de fora do edital, não somem em silêncio) */
-      Object.keys(cont).forEach(t => { if(!ligados.has(t) && !fol.some(f => { const L = edl.find(x => !x.cab && String(x.n) === f.n); return L && (lig.cobre.get(L.label) || []).includes(t); })) semItem.push({ lista: l, tema: t, q: cont[t] }); });
-      fol.forEach(f => { const L = edl.find(x => !x.cab && String(x.n) === f.n); if(L) (lig.cobre.get(L.label) || []).forEach(t => ligados.add(t)); });
+      Object.keys(cont).forEach(t => { if(!ligados.has(t) && !fol.some(f => { const L = edlSec.find(x => !x.cab && String(x.n) === f.n); return L && (lig.cobre.get(L.label) || []).includes(t); })) semItem.push({ lista: l, tema: t, q: cont[t] }); });
+      fol.forEach(f => { const L = edlSec.find(x => !x.cab && String(x.n) === f.n); if(L) (lig.cobre.get(L.label) || []).forEach(t => ligados.add(t)); });
       /* conferência cruzada com a regra do próprio site: o que o site marca como FALTA nesta lista não pode ter questão própria na ferramenta */
       try{ (sb.concursoFaltantesDaMateria(l) || []).forEach(lbl => faltaSite.add(lbl)); }catch(_){}
     });
     /* item do edital sem linha correspondente no site em NENHUMA lista da matéria: o rótulo não bate e a contagem ficaria zerada em silêncio (lista complementar tem só os itens da sua norma: isso é normal) */
-    if(listas.length) fol.forEach(f => { if(!listas.some(l => (sb.concursoEditalLinhas(l) || []).some(x => !x.cab && String(x.n) === f.n))) avisos.push(`item ${f.n} sem linha no site em nenhuma lista da matéria (rótulo do edital não bate)`); });
-    fol.forEach(f => { const L = listas.map(l => (sb.concursoEditalLinhas(l) || []).find(x => !x.cab && String(x.n) === f.n)).find(Boolean); if(L && faltaSite.has(L.label) && (proprias[f.n] || 0) > 0) avisos.push(`DIVERGÊNCIA: o site marca FALTA no item ${f.n}, mas a ferramenta contou ${proprias[f.n]} próprias`); });
+    if(listas.length) fol.forEach(f => { if(!listas.some(l => linhasDaSecao(sb.concursoEditalLinhas(l), matEd).some(x => !x.cab && String(x.n) === f.n))) avisos.push(`item ${f.n} sem linha no site em nenhuma lista da matéria (rótulo do edital não bate)`); });
+    fol.forEach(f => { const L = listas.map(l => linhasDaSecao(sb.concursoEditalLinhas(l), matEd).find(x => !x.cab && String(x.n) === f.n)).find(Boolean); if(L && faltaSite.has(L.label) && (proprias[f.n] || 0) > 0) avisos.push(`DIVERGÊNCIA: o site marca FALTA no item ${f.n}, mas a ferramenta contou ${proprias[f.n]} próprias`); });
     /* candidata que já existe (mesmo enunciado) na lista própria da matéria não conta: é uma cópia já importada */
     const chaveQ = q => nrm(q.q).slice(-160), jaTem = new Set(); listas.forEach(l => (porMat[l] || []).forEach(q => jaTem.add(chaveQ(q))));
     const itens = fol.map(f => { const lab = f.n + ' ' + f.t, p = proprias[f.n] || 0, cs = candidatas(sb, Q, lab, listas, c.ligacoesNorma).filter(x => vias.includes(x.via) && !jaTem.has(chaveQ(x.q)));
@@ -221,4 +229,4 @@ function main(){
   console.log('Relatório em', path.join(saida, 'relatorio.md'));
 }
 if(require.main === module) main();
-module.exports = { questaoParaMd, candidatas, analisar, copiar, lerQuestoes, folhasDaMateria, relatorio };
+module.exports = { linhasDaSecao, questaoParaMd, candidatas, analisar, copiar, lerQuestoes, folhasDaMateria, relatorio };
