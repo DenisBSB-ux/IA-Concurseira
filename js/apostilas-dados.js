@@ -194,6 +194,16 @@ const APOSTILAS = [
   "c": "rfb-2026-carreira-tributaria-aduaneira",
   "rev": "202612221519"
  },
+ {
+  "m": "Contabilidade Geral e Avançada",
+  "t": "Contabilidade Geral e Avançada — apostila por itens do edital (RFB)",
+  "id": "",
+  "kb": 1016,
+  "url": "apostilas/contabilidade-geral-avancada-rfb/Contabilidade_Geral_Avancada_RFB_apostila.pdf",
+  "local": true,
+  "c": "rfb-2026-carreira-tributaria-aduaneira",
+  "rev": "202612231657"
+ }
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
 const APOSTILA_ALIAS = { 'auditoria tributaria df': 'Lei Distrital nº 4.717/2011 (reestrutura a Carreira de Auditoria Tributária do Distrito Federal)', 'redes': 'Redes de Computadores', 'direito constitucional': 'Constitucional', 'lingua portuguesa': 'Português', 'portugues': 'Português' };
