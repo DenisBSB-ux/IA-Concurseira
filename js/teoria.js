@@ -229,6 +229,7 @@ const TEORIA_LEI_URL = {
   'CF':'https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm',
   'LC 116':'https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm',
   'LC 87':'https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm',
+  'LC 105':'https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm',
   'Lei 9.430':'https://www.planalto.gov.br/ccivil_03/leis/l9430.htm',
   'Decreto-lei 2.848':'https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm',
   'Decreto-lei 1.598':'https://www.planalto.gov.br/ccivil_03/decreto-lei/del1598.htm',
@@ -281,6 +282,7 @@ const LEI_FONTES = {
   'LC 840':{ arquivo:'js/lc840-texto.js', global:'LC840_TEXTO', titulo:'LC 840/2011 · Regime Jurídico dos Servidores Civis do DF (texto consolidado do Drive, com alterações até a LC 1.039/2024, a Lei 7.586/2024 e a LC 1.064/2025 (art. 61, § 6º revogado); arts. 12, 13 e 141 revogados; conferir o texto oficial no SINJ-DF)', max:295 },
   'LC 116':{ arquivo:'js/lc116-texto.js', global:'LC116_TEXTO', titulo:'Lei Complementar 116/2003 · ISS', max:10 },
   'LC 87':{ arquivo:'js/lc87-texto.js', global:'LC87_TEXTO', titulo:'Lei Complementar 87/1996 · Lei Kandir (ICMS)', max:36 },
+  'LC 105':{ arquivo:'js/lc105-texto.js', global:'LC105_TEXTO', titulo:'Lei Complementar 105/2001 · Sigilo das operações de instituições financeiras', max:13 },
   'Decreto-lei 82':{ arquivo:'js/dl82-texto.js', global:'DL82_TEXTO', titulo:'Decreto-Lei 82/1966 · Sistema Tributário do Distrito Federal (texto do Planalto; conferir alterações posteriores)', max:223 },
   'Lei 7.431':{ arquivo:'js/l7431-texto.js', global:'L7431_TEXTO', titulo:'Lei 7.431/1985 · IPVA no Distrito Federal (texto do Planalto; conferir alterações posteriores)', max:10 },
   'LC 24':{ arquivo:'js/lc24-texto.js', global:'LC24_TEXTO', titulo:'Lei Complementar 24/1975 · Convênios de ICMS (texto do Planalto)', max:16 },
@@ -346,6 +348,28 @@ const LEI_FONTES = {
   'NBC TA 560':{ arquivo:'js/nbcta560-texto.js', global:'NBCTA560_TEXTO', titulo:'NBC TA 560 · Eventos subsequentes (CFC; texto do PDF oficial, conferir revisão vigente)', max:17 },
   'NBC TA 570':{ arquivo:'js/nbcta570-texto.js', global:'NBCTA570_TEXTO', titulo:'NBC TA 570 · Continuidade operacional (CFC; texto do PDF oficial, conferir revisão vigente)', max:44 },
   'NBC TA 580':{ arquivo:'js/nbcta580-texto.js', global:'NBCTA580_TEXTO', titulo:'NBC TA 580 · Representações formais (CFC; texto do PDF oficial, conferir revisão vigente)', max:20 },
+  'NBC TA 600':{ arquivo:'js/nbcta600-texto.js', global:'NBCTA600_TEXTO', titulo:'NBC TA 600 · Considerações especiais: auditorias de demonstrações contábeis de grupos, incluindo o trabalho dos auditores dos componentes (CFC; texto do PDF oficial, conferir revisão vigente)', max:59 },
+  'NBC TA 402':{ arquivo:'js/nbcta402-texto.js', global:'NBCTA402_TEXTO', titulo:'NBC TA 402 · Considerações de auditoria para a entidade que utiliza organização prestadora de serviços (CFC; texto do PDF oficial, conferir revisão vigente)', max:22 },
+  'NBC TA 265':{ arquivo:'js/nbcta265-texto.js', global:'NBCTA265_TEXTO', titulo:'NBC TA 265 · Comunicação de deficiências de controle interno (CFC; texto do PDF oficial, conferir revisão vigente)', max:11 },
+  'NBC TA 520':{ arquivo:'js/nbcta520-texto.js', global:'NBCTA520_TEXTO', titulo:'NBC TA 520 · Procedimentos analíticos (CFC; texto do PDF oficial, conferir revisão vigente)', max:7 },
+  'NBC TA 200':{ arquivo:'js/nbcta200-texto.js', global:'NBCTA200_TEXTO', titulo:'NBC TA 200 · Objetivos gerais do auditor independente e a condução da auditoria em conformidade com normas de auditoria (CFC; texto do PDF oficial, conferir revisão vigente)', max:24 },
+  'NBC TA 210':{ arquivo:'js/nbcta210-texto.js', global:'NBCTA210_TEXTO', titulo:'NBC TA 210 · Concordância com os termos do trabalho de auditoria (CFC; texto do PDF oficial, conferir revisão vigente)', max:21 },
+  'NBC TA 220':{ arquivo:'js/nbcta220-texto.js', global:'NBCTA220_TEXTO', titulo:'NBC TA 220 · Controle de qualidade da auditoria de demonstrações contábeis (CFC; texto do PDF oficial, conferir revisão vigente)', max:41 },
+  'NBC TA 230':{ arquivo:'js/nbcta230-texto.js', global:'NBCTA230_TEXTO', titulo:'NBC TA 230 · Documentação de auditoria (CFC; texto do PDF oficial, conferir revisão vigente)', max:16 },
+  'NBC TA 250':{ arquivo:'js/nbcta250-texto.js', global:'NBCTA250_TEXTO', titulo:'NBC TA 250 · Consideração de leis e regulamentos na auditoria de demonstrações contábeis (CFC; texto do PDF oficial, conferir revisão vigente)', max:30 },
+  'NBC TA 260':{ arquivo:'js/nbcta260-texto.js', global:'NBCTA260_TEXTO', titulo:'NBC TA 260 · Comunicação com os responsáveis pela governança (CFC; texto do PDF oficial, conferir revisão vigente)', max:23 },
+  'NBC TA 300':{ arquivo:'js/nbcta300-texto.js', global:'NBCTA300_TEXTO', titulo:'NBC TA 300 · Planejamento da auditoria de demonstrações contábeis (CFC; texto do PDF oficial, conferir revisão vigente)', max:13 },
+  'NBC TA 320':{ arquivo:'js/nbcta320-texto.js', global:'NBCTA320_TEXTO', titulo:'NBC TA 320 · Materialidade no planejamento e na execução da auditoria (CFC; texto do PDF oficial, conferir revisão vigente)', max:14 },
+  'NBC TA 450':{ arquivo:'js/nbcta450-texto.js', global:'NBCTA450_TEXTO', titulo:'NBC TA 450 · Avaliação das distorções identificadas durante a auditoria (CFC; texto do PDF oficial, conferir revisão vigente)', max:15 },
+  'NBC TA 510':{ arquivo:'js/nbcta510-texto.js', global:'NBCTA510_TEXTO', titulo:'NBC TA 510 · Trabalhos iniciais: saldos iniciais (CFC; texto do PDF oficial, conferir revisão vigente)', max:13 },
+  'NBC TA 530':{ arquivo:'js/nbcta530-texto.js', global:'NBCTA530_TEXTO', titulo:'NBC TA 530 · Amostragem em auditoria (CFC; texto do PDF oficial, conferir revisão vigente)', max:15 },
+  'NBC TA 610':{ arquivo:'js/nbcta610-texto.js', global:'NBCTA610_TEXTO', titulo:'NBC TA 610 · Utilização do trabalho da auditoria interna (CFC; texto do PDF oficial, conferir revisão vigente)', max:38 },
+  'NBC TA 700':{ arquivo:'js/nbcta700-texto.js', global:'NBCTA700_TEXTO', titulo:'NBC TA 700 · Formação da opinião e emissão do relatório do auditor independente (CFC; texto do PDF oficial, conferir revisão vigente)', max:54 },
+  'NBC TA 701':{ arquivo:'js/nbcta701-texto.js', global:'NBCTA701_TEXTO', titulo:'NBC TA 701 · Comunicação dos principais assuntos de auditoria no relatório do auditor independente (CFC; texto do PDF oficial, conferir revisão vigente)', max:18 },
+  'NBC TA 705':{ arquivo:'js/nbcta705-texto.js', global:'NBCTA705_TEXTO', titulo:'NBC TA 705 · Modificações na opinião do auditor independente (CFC; texto do PDF oficial, conferir revisão vigente)', max:30 },
+  'NBC TA 706':{ arquivo:'js/nbcta706-texto.js', global:'NBCTA706_TEXTO', titulo:'NBC TA 706 · Ênfases e parágrafos de outros assuntos no relatório do auditor independente (CFC; texto do PDF oficial, conferir revisão vigente)', max:12 },
+  'NBC TA 710':{ arquivo:'js/nbcta710-texto.js', global:'NBCTA710_TEXTO', titulo:'NBC TA 710 · Informações comparativas: valores correspondentes e demonstrações contábeis comparativas (CFC; texto do PDF oficial, conferir revisão vigente)', max:19 },
+  'NBC TA 720':{ arquivo:'js/nbcta720-texto.js', global:'NBCTA720_TEXTO', titulo:'NBC TA 720 · Responsabilidade do auditor em relação a outras informações (CFC; texto do PDF oficial, conferir revisão vigente)', max:25 },
   'NBC TG 01':{ arquivo:'js/nbctg01-texto.js', global:'NBCTG01_TEXTO', titulo:'NBC TG 01 · Redução ao valor recuperável de ativos (CFC; texto do PDF oficial, conferir revisão vigente)', max:136 },
   'NBC TG 02':{ arquivo:'js/nbctg02-texto.js', global:'NBCTG02_TEXTO', titulo:'NBC TG 02 · Efeitos das mudanças nas taxas de câmbio e conversão de demonstrações contábeis (CFC; texto do PDF oficial, conferir revisão vigente)', max:60 },
   'NBC TG 03':{ arquivo:'js/nbctg03-texto.js', global:'NBCTG03_TEXTO', titulo:'NBC TG 03 · Demonstração dos fluxos de caixa (CFC; texto do PDF oficial, conferir revisão vigente) — ATENÇÃO: o PDF consolidado já traz a Revisão NBC 31 (vale a partir de 2027); trechos marcados "Revisão NBC 31" não estão em vigor em 2026', max:65 },
@@ -587,9 +611,21 @@ function doutrinaContDaQuestao(q){
   return null;
 }
 /* CONT_BLOCO:FIM */
+/* AUD_BLOCO:INI (gerado por tools/gerar_doutrina_aud.py) */
+const AUD_TITULOS = {"1.1": "Normas Brasileiras de Contabilidade (NBC TA e NBC PA)", "1.2": "Amostragem em Auditoria (NBC TA 530)", "1.3": "Testes de observância", "1.4": "Testes substantivos", "1.6": "Evidências de auditoria", "1.7": "Procedimentos de auditoria", "1.8": "Documentação de auditoria", "1.9": "Relatório de auditoria", "2.1": "Identificação de fraudes na escrita contábil", "2.2.1": "Recomposição contábil do fluxo de caixa da empresa", "2.2.2": "Identificação de saldo credor na conta caixa por falta de emissão de documentos fiscais", "2.2.3": "Suprimento das disponibilidades sem que haja comprovação quanto à efetiva entrega dos recursos financeiros: aumento do capital social, adiantamentos de clientes, empréstimos de sócios ou de terceiros, operações, prestações ou recebimentos sem origem, alienação de investimentos e bens do ativo imobilizado", "2.2.4": "Aquisições de mercadorias, bens, serviços e outros ativos não contabilizados e sem comprovação da origem do numerário", "2.2.5": "Baixa fictícia de títulos não recebidos", "2.2.7": "Superavaliação na formação dos custos de estoque", "2.3.1.1": "Classificação e mensuração de participações societárias", "2.3.2.1": "Ativos ocultos", "2.3.2.2": "Alienação fictícia de bens", "2.4.2": "Passivos fictícios", "2.5.1": "Aumento do capital social sem comprovação quanto à efetiva entrega dos recursos financeiros"};
+function doutrinaAudDaQuestao(q){
+  if(!/^auditoria$/i.test(String(q.materia||'').trim())) return null;
+  const norm = s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim();
+  for(const x of [q.tema, q.temaOriginal]){
+    const m = String(x||'').trim().match(/^(\d+(?:\.\d+)*)\s+(.*)$/);
+    if(m && AUD_TITULOS[m[1]] && norm(m[2]).slice(0,28) === norm(AUD_TITULOS[m[1]]).slice(0,28)) return 'aud:' + m[1];   // número E início do título iguais (a lista da SEEC usa outra numeração)
+  }
+  return null;
+}
+/* AUD_BLOCO:FIM */
 function doutrinaDaQuestao(q){
   if(!q) return null;
-  { const k = doutrinaDfDaQuestao(q) || doutrinaDadmDaQuestao(q) || doutrinaPtDaQuestao(q) || doutrinaAfoDaQuestao(q) || doutrinaCpDaQuestao(q) || doutrinaEconDaQuestao(q) || doutrinaContDaQuestao(q); if(k) return k; } const t = String(q.q||'') + ' ' + String(q.tema||'');
+  { const k = doutrinaDfDaQuestao(q) || doutrinaDadmDaQuestao(q) || doutrinaPtDaQuestao(q) || doutrinaAfoDaQuestao(q) || doutrinaCpDaQuestao(q) || doutrinaEconDaQuestao(q) || doutrinaContDaQuestao(q) || doutrinaAudDaQuestao(q); if(k) return k; } const t = String(q.q||'') + ' ' + String(q.tema||'');
   const ehConst = /constitucional/i.test(String(q.materia||''));   // 'gerações futuras' e 'eficácia' aparecem em outras disciplinas
   if(ehConst && /Bonavides|gera[çc][õo]es|dimens[õo]es.{0,30}direitos fundamentais/i.test(t)) return 'geracoes';
   if(ehConst && /efic[áa]cia (plena|contida|limitada)|normas (constitucionais )?program[áa]ticas|classifica[çc][ãa]o tripartite|aplicabilidade das normas|restringida pelo legislador infraconstitucional/i.test(t)) return 'eficacia';
@@ -608,6 +644,7 @@ function doutrinaDaQuestao(q){
 function doutrinaTitulo(chave){
   if(/^afo:/.test(chave)) return 'AFO · ' + (AFO_TITULOS[String(chave).slice(4)] || 'apostila');
   if(/^cont:/.test(chave)) return 'Contabilidade · ' + (CONT_TITULOS[String(chave).slice(5)] || 'teoria');
+  if(/^aud:/.test(chave)) return 'Auditoria · ' + (AUD_TITULOS[String(chave).slice(4)] || 'teoria');
   if(/^econ:/.test(chave)) return 'Economia · ' + (ECON_TITULOS[String(chave).slice(5)] || 'teoria');
   if(/^cp:/.test(chave)) return 'Contabilidade Pública · ' + (CP_TITULOS[String(chave).slice(3)] || 'apostila');
   if(/^pt:/.test(chave)) return 'Português · ' + (PT_TITULOS[String(chave).slice(3)] || 'apostila');
@@ -663,6 +700,17 @@ function doutrinaContCarregar(){
     anexarScriptComTimeout(sc);
   });
   return doutrinaContPromessa;
+}
+let doutrinaAudPromessa = null;
+function doutrinaAudCarregar(){
+  if(typeof DOUTRINA_AUD!=='undefined') return Promise.resolve();
+  if(doutrinaAudPromessa) return doutrinaAudPromessa;
+  doutrinaAudPromessa = new Promise((ok,falha)=>{
+    const sc = document.createElement('script'); sc.src = 'js/doutrina-aud.js?v=' + ((window.__TCDF_BUILD__||{}).versao||'');
+    sc.onload = ok; sc.onerror = ()=>{ doutrinaAudPromessa = null; falha(new Error('Não foi possível carregar a teoria.')); };
+    anexarScriptComTimeout(sc);
+  });
+  return doutrinaAudPromessa;
 }
 let doutrinaEconPromessa = null;
 function doutrinaEconCarregar(){
@@ -775,6 +823,10 @@ async function doutrinaAbrir(chave, uid){
     document.getElementById('lei-corpo').textContent = 'Carregando…';
     try{ await doutrinaContCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
     d = DOUTRINA_CONT[String(chave).slice(5)]; if(d) ini = doutrinaDfSecao(d, BY_UID[uid]||{});
+  } else if(!d && /^aud:/.test(chave)){
+    document.getElementById('lei-corpo').textContent = 'Carregando…';
+    try{ await doutrinaAudCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
+    d = DOUTRINA_AUD[String(chave).slice(4)]; if(d) ini = doutrinaDfSecao(d, BY_UID[uid]||{});
   } else if(!d && /^econ:/.test(chave)){
     document.getElementById('lei-corpo').textContent = 'Carregando…';
     try{ await doutrinaEconCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
