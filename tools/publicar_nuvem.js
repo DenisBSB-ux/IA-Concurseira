@@ -143,7 +143,9 @@ sb.__TCDF_BUILD__ = { versao };
   console.log(`Conferência de pedaços já existentes na nuvem: ${iguais} idênticos, ${difs} diferentes (esperado: diferentes só nas matérias que mudaram).`);
   if(PUBLICAR){ // relê da nuvem e confere a contagem
     const relido = {}; listarNuvem().forEach(d => { relido[idDoc(d)] = dadosDoc(d); });
-    let bad = 0; GRAVACOES.forEach(g => { const r = relido[g.id]; if(!r || JSON.stringify(r) !== JSON.stringify(g.dados)){ bad++; console.error('NÃO confere ao reler: ' + g.id); } });
+    // o Firestore devolve os campos em ordem alfabética: comparar o CONTEÚDO (chaves ordenadas), não o texto na ordem de gravação
+    const canon = v => Array.isArray(v) ? v.map(canon) : (v && typeof v === 'object' ? Object.fromEntries(Object.keys(v).sort().map(k => [k, canon(v[k])])) : v);
+    let bad = 0; GRAVACOES.forEach(g => { const r = relido[g.id]; if(!r || JSON.stringify(canon(r)) !== JSON.stringify(canon(g.dados))){ bad++; console.error('NÃO confere ao reler: ' + g.id); } });
     console.log(bad ? `❌ ${bad} documento(s) não conferem ao reler.` : '✅ Releitura da nuvem confere com o que foi gravado.'); process.exit(bad ? 4 : 0);
   }
 })().catch(e => { console.error('ERRO:', e && e.stack || e); process.exit(1); });
