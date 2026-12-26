@@ -1,5 +1,12 @@
 {
   "permissions": {
-    "allow": ["Bash(git rm:*)"]
+    "allow": ["Bash(git rm:*)"],
+    "ask": ["Bash(node tools/publicar_nuvem.js * --publicar*)"],
+    "deny": ["Bash(printenv*)", "Bash(env)", "Bash(env *)", "Bash(echo *FIREBASE_SA_JSON*)", "Bash(cat *service*account*.json*)"]
+  },
+  "hooks": {
+    "Stop": [
+      { "hooks": [ { "type": "command", "command": "bash tools/stop_check.sh" } ] }
+    ]
   }
 }
