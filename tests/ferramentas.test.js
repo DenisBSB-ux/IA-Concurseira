@@ -108,6 +108,9 @@ const q = (uid, materia, tema, enun, extra) => Object.assign({ uid, materia, tem
   t('título Banca - Matéria - data da lista própria', ex('FGV - Direito Tributário - 2026-12-23'), true);
   t('nome simples da lista própria', ex('Auditoria'), true);
   t('lista compartilhada não é exclusiva', ex('FGV - D.Tributário - 2026-12-23'), false);
+  m3.sb.materiasDisponiveis = () => ['D.Tributário'];
+  m3.sb.concEntradaDaMateria = nome => (/^Direito Tribut/.test(nome) ? { mat: 'D.Tributário' } : null);   // o catálogo real trata "Direito Tributário" como apelido de D.Tributário
+  t('título da lista própria não vira apelido de D.Tributário', m3.sb.materiaDoTituloExistente('FGV - Direito Tributário - 2026-12-26'), '');
   t('par com lista própria não vira sugestão de mesclar', m3.sb.materiasDistintasDoMesmoEdital('Direito Tributário', 'D.Tributário'), true);
 }
 console.log('ferramentas:', ok, 'ok,', falhas, 'falhas'); process.exit(falhas ? 1 : 0);

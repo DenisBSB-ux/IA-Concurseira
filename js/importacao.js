@@ -1077,6 +1077,8 @@ function materiaDoTituloExistente(nome){
   const alvo = chave(m[1]); if(!alvo) return '';
   const disp = materiasDisponiveis();
   const exata = disp.find(x => x !== nome && chave(x) === alvo); if(exata) return exata;
+  // lista própria de concurso (CONC_LISTA_EXCLUSIVA) nunca vira apelido de outra matéria: "Direito Tributário" (RFB) caía em "D.Tributário" (SEEC) e as questões eram puladas como repetidas
+  if(listaExclusivaDeConcurso(m[1])) return '';
   // apelido do catálogo (ex.: "D. Administrativo" = matéria "Administrativo (geral)")
   try{
     const e = (typeof concEntradaDaMateria === 'function') ? concEntradaDaMateria(m[1]) : null;
