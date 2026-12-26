@@ -11319,7 +11319,8 @@ const CONCURSOS_EMBUTIDOS = [
   },
   "listasFora": [
    "Auditoria Fiscal do ICMS e do ISS",
-   "D.Tributário"
+   "D.Tributário",
+   "Previdenciário"
   ],
   "cargos": [
    {
