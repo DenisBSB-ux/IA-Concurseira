@@ -1,0 +1,1753 @@
+{
+ "1": {
+  "resumo": "A **seguridade social** é um conjunto integrado de ações dos Poderes Públicos e da sociedade para assegurar os direitos à **saúde**, à **previdência** e à **assistência social** (art. 194 da CF). É financiada por **toda a sociedade**, de forma direta e indireta, com recursos dos orçamentos da União, dos Estados, do DF e dos Municípios e com contribuições sociais (art. 195). A previdência, no Regime Geral, tem **caráter contributivo** e filiação obrigatória, observado o equilíbrio financeiro e atuarial (art. 201). A administração da seguridade é democrática e descentralizada, com **gestão quadripartite** nos órgãos colegiados.",
+  "tabelas": [
+   {
+    "titulo": "Gestão democrática e descentralizada nos três diplomas",
+    "cab": [
+     "Norma",
+     "Abrangência",
+     "Participantes indicados"
+    ],
+    "linhas": [
+     [
+      "CF, art. 194, parágrafo único, VII",
+      "Seguridade social",
+      "Trabalhadores, empregadores, aposentados e Governo, nos órgãos colegiados (gestão quadripartite)"
+     ],
+     [
+      "Lei 8.212, art. 1º, parágrafo único, g",
+      "Seguridade social",
+      "Comunidade, em especial trabalhadores, empresários e aposentados"
+     ],
+     [
+      "Lei 8.213, art. 2º, VIII e parágrafo único",
+      "Previdência social",
+      "Governo e comunidade, em especial trabalhadores em atividade, empregadores e aposentados, nos níveis federal, estadual e municipal"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A seguridade social abrange **saúde, previdência e assistência social**.",
+   "O financiamento é feito por toda a sociedade, de forma direta e indireta, com recursos orçamentários e contribuições sociais.",
+   "A diversidade da base de financiamento exige rubricas contábeis específicas para saúde, previdência e assistência.",
+   "O Regime Geral de Previdência Social é contributivo e de filiação obrigatória.",
+   "A organização do Regime Geral preserva o **equilíbrio financeiro e atuarial**.",
+   "A gestão quadripartite reúne trabalhadores, empregadores, aposentados e Governo.",
+   "Benefícios que substituem o salário de contribuição ou o rendimento do trabalho não podem ser inferiores ao salário mínimo.",
+   "A previdência complementar é facultativa e custeada por contribuição adicional."
+  ]
+ },
+ "2.1": {
+  "resumo": "A proteção social brasileira já existia antes de 1988, e a Constituição daquele ano a consolidou e ampliou sob o nome de **seguridade social**. O sistema resultante é **híbrido**: previdência ligada ao trabalho e contributiva, saúde universal e assistência seletiva. Na trajetória, destacam-se a previsão de aposentadoria por invalidez ao servidor na Constituição de 1891, a Lei Eloy Chaves (que não é marco da assistência) e o INPS, que priorizou a compra de serviços do setor privado. A reforma de 2019 teve como motivação principal o **equilíbrio fiscal e atuarial**.",
+  "tabelas": [
+   {
+    "titulo": "Lógica das áreas da seguridade após 1988",
+    "cab": [
+     "Área",
+     "Característica"
+    ],
+    "linhas": [
+     [
+      "Previdência",
+      "Ligada ao trabalho, de base contributiva (lógica do seguro social, conforme Boschetti)"
+     ],
+     [
+      "Saúde",
+      "Universal"
+     ],
+     [
+      "Assistência social",
+      "Seletiva; é direito do cidadão, mas ainda enfrenta assistencialismo e fragmentação"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A Constituição de 1891 previa aposentadoria por invalidez ao servidor público.",
+   "O INPS priorizou a compra de serviços do setor privado, e não a gestão com participação dos usuários.",
+   "A Constituição de 1988 avançou rumo ao **bem-estar social**, com diretrizes contra desigualdades e novas estruturas de proteção.",
+   "Para **Boschetti**, a previdência nos países capitalistas segue a lógica do seguro social, e não a da universalização.",
+   "Para **Silva**, as restrições à proteção previdenciária empurram os trabalhadores para planos privados de capitalização.",
+   "A EC 47 criou regra de transição mais branda para antigos servidores se aposentarem com integralidade e paridade.",
+   "A reforma de 2019 teve como motivação principal o equilíbrio fiscal e atuarial.",
+   "O Regime Geral sempre foi contributivo, embora hoje alguns benefícios dispensem tempo mínimo de contribuição."
+  ]
+ },
+ "2.2": {
+  "resumo": "**Saúde, previdência e assistência social** formam o conjunto integrado da seguridade social, de iniciativa dos Poderes Públicos e da sociedade. A distinção central está na contribuição: a previdência é **contributiva** e de filiação obrigatória, enquanto saúde e assistência não exigem contraprestação do usuário. A assistência segue as diretrizes de **descentralização político-administrativa** e participação da população (art. 204 da CF). A universalidade não dispensa, na previdência, filiação e contribuição, e a irredutibilidade não se confunde com o reajuste, cujos critérios cabem à lei.",
+  "tabelas": [
+   {
+    "titulo": "Previdência x saúde e assistência social",
+    "cab": [
+     "Aspecto",
+     "Previdência social",
+     "Saúde e assistência social"
+    ],
+    "linhas": [
+     [
+      "Contribuição do beneficiário",
+      "Exigida (caráter contributivo)",
+      "Sem contraprestação"
+     ],
+     [
+      "Integram a seguridade social",
+      "Sim",
+      "Sim"
+     ]
+    ]
+   },
+   {
+    "titulo": "Competências na assistência social (art. 204, I, da CF)",
+    "cab": [
+     "Esfera ou entidade",
+     "Atribuição"
+    ],
+    "linhas": [
+     [
+      "Federal",
+      "Coordenação e normas gerais"
+     ],
+     [
+      "Estadual e municipal",
+      "Coordenação e execução dos respectivos programas"
+     ],
+     [
+      "Entidades beneficentes e de assistência social",
+      "Coordenação e execução dos respectivos programas"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O tripé da seguridade é formado por **saúde, previdência e assistência social**; segurança pública não o integra.",
+   "Universalidade, uniformidade e equivalência urbano-rural e irredutibilidade são objetivos da seguridade.",
+   "A **equidade** na forma de participação no custeio é objetivo da seguridade.",
+   "A base de financiamento é **diversificada**, e não única.",
+   "Só a previdência tem caráter contributivo; não se exige contribuição prévia para todas as áreas.",
+   "A assistência social é financiada com recursos do orçamento da seguridade social, além de outras fontes.",
+   "A população participa, por organizações representativas, da formulação e do controle das políticas de assistência social.",
+   "Estados e DF podem vincular até 0,5% da receita tributária líquida a programa de inclusão e promoção social, vedado o uso em pessoal e encargos, serviço da dívida e outras despesas correntes não vinculadas às ações apoiadas."
+  ]
+ },
+ "2.3": {
+  "resumo": "A **seguridade social** é um conjunto integrado de ações de iniciativa dos Poderes Públicos e da sociedade, destinadas a assegurar os direitos relativos à **saúde, previdência e assistência social** (art. 194 da CF; art. 1º da Lei 8.212). Cabe ao Poder Público organizá-la com base nos objetivos do art. 194, parágrafo único, como universalidade, seletividade, irredutibilidade, equidade no custeio e gestão quadripartite. Seu financiamento é feito por toda a sociedade, de forma direta e indireta, com recursos dos orçamentos dos entes e de contribuições sociais (art. 195). A **previdência social**, organizada como Regime Geral, tem caráter contributivo e filiação obrigatória, com preservação do equilíbrio financeiro e atuarial (art. 201).",
+  "tabelas": [
+   {
+    "titulo": "Seguridade social (CF) x Previdência Social (Lei 8.213, conforme as regras de estudo)",
+    "cab": [
+     "Aspecto",
+     "Seguridade social",
+     "Previdência Social"
+    ],
+    "linhas": [
+     [
+      "Universalidade",
+      "Da cobertura e do atendimento",
+      "De participação nos planos previdenciários"
+     ],
+     [
+      "Abrangência",
+      "Saúde, previdência e assistência social",
+      "Proteção aos eventos previstos, mediante contribuição"
+     ],
+     [
+      "Uniformidade e equivalência",
+      "Entre populações urbanas e rurais",
+      "Entre populações urbanas e rurais"
+     ],
+     [
+      "Seletividade e distributividade",
+      "Na prestação dos benefícios e serviços",
+      "Na prestação dos benefícios"
+     ]
+    ]
+   },
+   {
+    "titulo": "Contribuições sociais do art. 195 da CF",
+    "cab": [
+     "Contribuinte ou fonte",
+     "Base ou observação"
+    ],
+    "linhas": [
+     [
+      "Empregador, empresa e equiparados",
+      "Folha de salários e demais rendimentos do trabalho; receita ou faturamento; lucro"
+     ],
+     [
+      "Trabalhador e demais segurados",
+      "Alíquotas podem ser progressivas; não incide sobre aposentadoria e pensão do RGPS"
+     ],
+     [
+      "Concursos de prognósticos",
+      "Sobre a receita"
+     ],
+     [
+      "Importador de bens ou serviços do exterior",
+      "Ou quem a lei a ele equiparar"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A seguridade social envolve ações dos **Poderes Públicos e da sociedade**, e não apenas do Estado.",
+   "A **irredutibilidade do valor dos benefícios** é objetivo constitucional da seguridade social.",
+   "A equidade se refere à forma de participação no **custeio**.",
+   "A diversidade da base de financiamento exige rubricas contábeis específicas para receitas e despesas de saúde, previdência e assistência.",
+   "A gestão é **quadripartite**: trabalhadores, empregadores, aposentados e Governo.",
+   "A uniformidade e equivalência entre urbanos e rurais admite diferenças justificadas de valores e requisitos.",
+   "A previdência social tem caráter **contributivo** e filiação **obrigatória**.",
+   "Benefício que substitui o salário de contribuição ou o rendimento do trabalho não pode ser inferior ao salário mínimo."
+  ]
+ },
+ "3.1": {
+  "resumo": "O Direito Previdenciário se apoia nas normas constitucionais sobre a **seguridade social**, que abrange saúde, previdência e assistência social (art. 194 da CF). Na repartição de competências, legislar sobre **seguridade social** é competência privativa da União (art. 22 da CF). Já **previdência social**, proteção e defesa da saúde são matérias de competência concorrente da União, dos Estados e do Distrito Federal (art. 24, XII). A Lei 8.213 traz os princípios e objetivos próprios da Previdência Social (art. 2º).",
+  "tabelas": [
+   {
+    "titulo": "Competência legislativa",
+    "cab": [
+     "Matéria",
+     "Competência",
+     "Quem legisla",
+     "Artigo da CF"
+    ],
+    "linhas": [
+     [
+      "Seguridade social",
+      "Privativa",
+      "União",
+      "Art. 22"
+     ],
+     [
+      "Previdência social, proteção e defesa da saúde",
+      "Concorrente",
+      "União, Estados e Distrito Federal",
+      "Art. 24, XII"
+     ]
+    ]
+   },
+   {
+    "titulo": "Gestão democrática e descentralizada",
+    "cab": [
+     "Norma",
+     "Âmbito",
+     "Participantes"
+    ],
+    "linhas": [
+     [
+      "CF, art. 194",
+      "Seguridade social",
+      "Trabalhadores, empregadores, aposentados e Governo, nos órgãos colegiados"
+     ],
+     [
+      "Lei 8.213, art. 2º",
+      "Previdência Social",
+      "Governo e comunidade, em especial trabalhadores em atividade, empregadores e aposentados"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Compete **privativamente à União** legislar sobre seguridade social.",
+   "Previdência social é matéria de competência **concorrente** entre União, Estados e Distrito Federal.",
+   "A seguridade social abrange saúde, previdência e assistência social.",
+   "A gestão da seguridade social é **quadripartite**, com participação nos órgãos colegiados.",
+   "A participação na gestão da Previdência Social é efetivada nos níveis federal, estadual e municipal.",
+   "Os benefícios são calculados considerando os salários de contribuição corrigidos monetariamente.",
+   "A irredutibilidade do valor dos benefícios visa preservar o **poder aquisitivo**.",
+   "A previdência complementar é **facultativa** e custeada por contribuição adicional."
+  ]
+ },
+ "3.2.1": {
+  "resumo": "O Decreto-lei 4.657 traz regras sobre vigência, revogação, integração, interpretação e aplicação da lei no tempo. Salvo disposição contrária, a lei começa a vigorar em todo o país **45 dias** depois de oficialmente publicada e, se não for temporária, vigora até que outra a modifique ou revogue. Na omissão da lei, o juiz recorre à **analogia, aos costumes e aos princípios gerais de direito**, e, ao aplicá-la, atende aos fins sociais e às exigências do bem comum. A lei em vigor tem **efeito imediato e geral**, respeitados o ato jurídico perfeito, o direito adquirido e a coisa julgada.",
+  "tabelas": [
+   {
+    "titulo": "Início da vigência e correções",
+    "cab": [
+     "Situação",
+     "Regra"
+    ],
+    "linhas": [
+     [
+      "Vigência no país, salvo disposição contrária",
+      "45 dias depois da publicação oficial"
+     ],
+     [
+      "Lei brasileira em Estados estrangeiros, quando admitida",
+      "3 meses depois da publicação oficial"
+     ],
+     [
+      "Nova publicação para correção antes da vigência",
+      "O prazo recomeça a correr da nova publicação"
+     ],
+     [
+      "Correção de lei já em vigor",
+      "Considera-se lei nova"
+     ]
+    ]
+   },
+   {
+    "titulo": "Limites ao efeito imediato da lei (art. 6º)",
+    "cab": [
+     "Instituto",
+     "Definição"
+    ],
+    "linhas": [
+     [
+      "Ato jurídico perfeito",
+      "Já consumado segundo a lei vigente ao tempo em que se efetuou"
+     ],
+     [
+      "Direito adquirido",
+      "O que o titular, ou alguém por ele, pode exercer, inclusive com termo prefixo ou condição preestabelecida inalterável a arbítrio de outrem"
+     ],
+     [
+      "Coisa julgada",
+      "Decisão judicial de que já não caiba recurso"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Salvo disposição contrária, a vacatio legis no país é de **45 dias**.",
+   "A correção de texto de lei já em vigor é considerada **lei nova**.",
+   "A revogação ocorre por declaração expressa, incompatibilidade ou regulação inteira da matéria.",
+   "Lei nova com disposições gerais ou especiais a par das existentes não revoga nem modifica a anterior.",
+   "Salvo disposição em contrário, **não há repristinação** quando a lei revogadora perde a vigência.",
+   "Os meios de integração previstos são analogia, costumes e princípios gerais de direito.",
+   "Na aplicação da lei, o juiz atende aos **fins sociais** e às exigências do bem comum.",
+   "A lei em vigor respeita o ato jurídico perfeito, o direito adquirido e a coisa julgada."
+  ]
+ },
+ "3.2.2": {
+  "resumo": "A lei em vigor tem **efeito imediato e geral**, mas deve respeitar o **ato jurídico perfeito**, o **direito adquirido** e a **coisa julgada** (art. 6º do Decreto-lei 4.657), garantia também ligada ao art. 5º da CF. O direito adquirido abrange o que já pode ser exercido e o que tem começo de exercício sujeito a termo prefixo ou a condição preestabelecida inalterável, a arbítrio de outrem. Na Previdência, a perda da qualidade de segurado faz caducar os direitos a ela inerentes, mas não prejudica a **aposentadoria** cujos requisitos já tenham sido todos preenchidos, segundo a legislação da época (art. 102 da Lei 8.213). A mesma lógica preserva a **pensão por morte** quando o falecido já reunia os requisitos para se aposentar.",
+  "tabelas": [
+   {
+    "titulo": "Limites à lei nova (art. 6º do Decreto-lei 4.657)",
+    "cab": [
+     "Instituto",
+     "Conceito legal"
+    ],
+    "linhas": [
+     [
+      "Ato jurídico perfeito",
+      "O já consumado segundo a lei vigente ao tempo em que se efetuou"
+     ],
+     [
+      "Direito adquirido",
+      "O que o titular, ou alguém por ele, pode exercer, ou cujo começo de exercício tenha termo prefixo ou condição preestabelecida inalterável, a arbítrio de outrem"
+     ],
+     [
+      "Coisa julgada",
+      "Decisão judicial de que já não caiba recurso"
+     ]
+    ]
+   },
+   {
+    "titulo": "Perda da qualidade de segurado (art. 102 da Lei 8.213)",
+    "cab": [
+     "Situação",
+     "Requisitos da aposentadoria já preenchidos",
+     "Requisitos não preenchidos"
+    ],
+    "linhas": [
+     [
+      "Aposentadoria do segurado",
+      "Direito não é prejudicado",
+      "Há caducidade dos direitos inerentes à qualidade"
+     ],
+     [
+      "Pensão por morte (óbito após a perda da qualidade)",
+      "É devida aos dependentes",
+      "Não é concedida"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada.",
+   "A lei em vigor tem efeito imediato e geral, respeitados esses três limites.",
+   "Ato jurídico perfeito é o já consumado segundo a lei vigente ao tempo em que se efetuou.",
+   "Há direito adquirido mesmo quando o começo do exercício tem termo prefixo ou condição preestabelecida inalterável, a arbítrio de outrem.",
+   "Coisa julgada é a decisão judicial de que já não caiba recurso.",
+   "A perda da qualidade de segurado importa caducidade dos direitos inerentes a essa qualidade.",
+   "A aposentadoria com todos os requisitos preenchidos segue a legislação da época em que foram atendidos, mesmo havendo posterior perda da qualidade.",
+   "Após a perda da qualidade, só há pensão por morte se o falecido já havia preenchido os requisitos para a aposentadoria."
+  ]
+ },
+ "3.3": {
+  "resumo": "A orientação dos tribunais superiores destaca que a **pensão por morte** é regida pela lei vigente na **data do óbito** e é devida se o falecido, mesmo sem a qualidade de segurado, preencheu até então os requisitos para aposentadoria. Há também entendimentos sobre **prova rural**, pois a exclusivamente testemunhal não basta, e sobre o **termo inicial** da aposentadoria por invalidez judicial sem requerimento administrativo, que é a citação válida. Outros pontos tratam de acidentes, acumulação de benefícios, cálculo e correção monetária, além do salário-maternidade da indígena menor de 16 anos.",
+  "tabelas": [],
+  "checklist": [
+   "A pensão por morte é regida pela lei vigente na data do óbito do segurado.",
+   "A prova exclusivamente testemunhal não basta para comprovar atividade rurícola com o fim de obter benefício previdenciário.",
+   "A definição regulamentar de grau mínimo de disacusia não exclui, por si só, a concessão do benefício.",
+   "A vítima de novo infortúnio faz jus a um único benefício somado ao salário de contribuição vigente no dia do acidente.",
+   "A acumulação de auxílio-acidente com aposentadoria exige que a lesão e a aposentadoria sejam anteriores a 11/11/1997.",
+   "Sem requerimento administrativo, a aposentadoria por invalidez concedida judicialmente começa na data da citação válida.",
+   "Não cabe correção monetária dos salários de contribuição no cálculo de auxílio-doença, aposentadoria por invalidez, pensão ou auxílio-reclusão concedidos antes da CF/1988.",
+   "A indígena menor de 16 anos faz jus ao salário-maternidade se atendidos os requisitos de segurada especial e a carência."
+  ]
+ },
+ "4.1": {
+  "resumo": "No **regime de repartição**, os contribuintes atuais pagam os benefícios atuais, de modo que o **envelhecimento populacional**, causado pela queda da mortalidade e da fecundidade, reduz a proporção de contribuintes por beneficiário. O Brasil fará entre 2015 e 2040 uma transição demográfica que os países maduros levaram mais de um século para percorrer. Desde o Plano Real, as reformas foram **paramétricas**, e não estruturais. A EC 103/2019 dá um respiro de cerca de 10 a 15 anos, após o qual a trajetória volta a ser insustentável sem nova reforma.",
+  "tabelas": [
+   {
+    "titulo": "RGPS em 2019",
+    "cab": [
+     "Item",
+     "Valor"
+    ],
+    "linhas": [
+     [
+      "Arrecadação",
+      "R$ 413,4 bilhões"
+     ],
+     [
+      "Despesa",
+      "R$ 626,5 bilhões"
+     ],
+     [
+      "Resultado",
+      "R$ 213,1 bilhões negativos"
+     ]
+    ]
+   },
+   {
+    "titulo": "Alternativas de ajuste e custo social",
+    "cab": [
+     "Alternativa",
+     "Efeito"
+    ],
+    "linhas": [
+     [
+      "Idade mínima com redução do valor médio dos benefícios",
+      "Combinação de menor custo social"
+     ],
+     [
+      "Aumento da alíquota",
+      "Cenário de maior custo: encarece as firmas e reduz trabalho, salários e consumo"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Na repartição, os contribuintes de hoje pagam os benefícios de hoje.",
+   "As reformas brasileiras desde o Plano Real foram paramétricas, e não estruturais.",
+   "Menor mortalidade e menor fecundidade envelhecem a população e reduzem a proporção de contribuintes por beneficiário.",
+   "No fim do percurso demográfico, os idosos com mais de 65 anos superarão as crianças de 0 a 14 anos.",
+   "Segundo o TCU, os regimes públicos de previdência consumiram 53% das despesas primárias do governo central em 2019.",
+   "Em 2019, o RGPS teve resultado negativo de R$ 213,1 bilhões.",
+   "Idade mínima com redução do valor médio dos benefícios é a combinação de menor custo social, e o aumento da alíquota é o cenário de maior custo.",
+   "O alívio trazido pela EC 103/2019 dura cerca de 10 a 15 anos."
+  ]
+ },
+ "5.1": {
+  "resumo": "A **seguridade social** é um conjunto integrado de ações de iniciativa dos Poderes Públicos e da sociedade, destinado a assegurar direitos relativos à **saúde, previdência e assistência social** (art. 194 da CF). Cabe ao Poder Público organizá-la com base em sete objetivos, entre eles universalidade, seletividade, equidade no custeio e **gestão quadripartite**. A Previdência Social tem princípios próprios no art. 2º da Lei 8.213 e no art. 3º da Lei 8.212, como filiação mediante contribuição, piso de um salário mínimo nos benefícios substitutivos da renda e previdência complementar facultativa. Para a prova, separe o que é da seguridade como um todo do que é específico da previdência.",
+  "tabelas": [
+   {
+    "titulo": "Seguridade Social (CF) x Previdência Social (Leis 8.213 e 8.212)",
+    "cab": [
+     "Tema",
+     "Seguridade (CF, art. 194)",
+     "Previdência (Lei 8.213, art. 2º; Lei 8.212, art. 3º)"
+    ],
+    "linhas": [
+     [
+      "Universalidade",
+      "Da cobertura e do atendimento",
+      "De participação nos planos previdenciários (mediante contribuição, na Lei 8.212)"
+     ],
+     [
+      "Seletividade e distributividade",
+      "Na prestação dos benefícios e serviços",
+      "Na prestação dos benefícios (Lei 8.213)"
+     ],
+     [
+      "Valor dos benefícios",
+      "Irredutibilidade",
+      "Irredutibilidade com preservação do poder aquisitivo; preservação do valor real"
+     ],
+     [
+      "Gestão",
+      "Democrática e descentralizada, quadripartite, em órgãos colegiados",
+      "Democrática e descentralizada, com governo e comunidade (Lei 8.213)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A seguridade social abrange saúde, previdência e assistência social, por iniciativa dos Poderes Públicos e da sociedade.",
+   "A gestão é **quadripartite**: trabalhadores, empregadores, aposentados e Governo.",
+   "A diversidade da base de financiamento exige rubricas contábeis específicas por área e preserva o caráter contributivo da previdência.",
+   "A equidade na forma de participação no custeio é objetivo da seguridade social.",
+   "Há uniformidade e equivalência dos benefícios e serviços às populações urbanas e rurais.",
+   "O piso de um salário mínimo alcança os benefícios que substituem o salário-de-contribuição ou o rendimento do trabalho.",
+   "O cálculo dos benefícios considera os salários-de-contribuição corrigidos monetariamente.",
+   "A previdência complementar é facultativa e custeada por contribuição adicional."
+  ]
+ },
+ "5.2": {
+  "resumo": "O **Conselho Nacional de Previdência Social (CNPS)**, instituído pelo art. 3º da Lei 8.213, é **órgão superior de deliberação colegiada**. Tem quinze membros: seis do Governo Federal e nove da sociedade civil, divididos igualmente entre aposentados e pensionistas, trabalhadores em atividade e empregadores. Os representantes titulares da sociedade civil têm mandato de 2 anos, com uma única recondução imediata. O Conselho reúne-se ordinariamente uma vez por mês e admite reuniões extraordinárias.",
+  "tabelas": [
+   {
+    "titulo": "Composição do CNPS",
+    "cab": [
+     "Segmento",
+     "Membros",
+     "Indicação"
+    ],
+    "linhas": [
+     [
+      "Governo Federal",
+      "6",
+      "Nomeação pelo Presidente da República"
+     ],
+     [
+      "Aposentados e pensionistas",
+      "3",
+      "Centrais sindicais e confederações nacionais; nomeação pelo Presidente da República"
+     ],
+     [
+      "Trabalhadores em atividade",
+      "3",
+      "Centrais sindicais e confederações nacionais; nomeação pelo Presidente da República"
+     ],
+     [
+      "Empregadores",
+      "3",
+      "Centrais sindicais e confederações nacionais; nomeação pelo Presidente da República"
+     ]
+    ]
+   },
+   {
+    "titulo": "Reuniões do CNPS",
+    "cab": [
+     "Tipo",
+     "Periodicidade",
+     "Convocação"
+    ],
+    "linhas": [
+     [
+      "Ordinária",
+      "Uma vez por mês",
+      "Pelo Presidente do CNPS; adiamento máximo de 15 dias se requerido pela maioria dos conselheiros"
+     ],
+     [
+      "Extraordinária",
+      "Conforme o regimento interno",
+      "Pelo Presidente ou a requerimento de um terço dos membros"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O CNPS tem quinze membros: seis do Governo Federal e nove da sociedade civil.",
+   "O CNPS é **quadripartite**: Governo, trabalhadores em atividade, empregadores e aposentados/pensionistas.",
+   "Membros e suplentes são nomeados pelo Presidente da República.",
+   "Titulares da sociedade civil têm mandato de 2 anos, com uma única recondução imediata.",
+   "A reunião ordinária é mensal, e a extraordinária pode ser requerida por um terço dos membros.",
+   "Os representantes dos trabalhadores em atividade, titulares e suplentes, têm estabilidade desde a nomeação até um ano após o término do mandato.",
+   "As ausências ao trabalho desses representantes, decorrentes das atividades do Conselho, são abonadas e computadas como jornada efetivamente trabalhada."
+  ]
+ },
+ "5.3": {
+  "resumo": "A Lei 8.212 organiza a **Seguridade Social** e define seu custeio, abrangendo saúde, previdência e assistência social, estruturadas em um **Sistema Nacional de Seguridade Social**. A Previdência assegura meios indispensáveis de manutenção diante de riscos como incapacidade, idade avançada e morte. A **Assistência Social** atende necessidades básicas independentemente de contribuição. O financiamento vem de toda a sociedade, de forma direta e indireta, com recursos dos entes federativos e de contribuições sociais.",
+  "tabelas": [
+   {
+    "titulo": "Previdência Social x Assistência Social (Lei 8.212)",
+    "cab": [
+     "Critério",
+     "Previdência (art. 3º)",
+     "Assistência (art. 4º)"
+    ],
+    "linhas": [
+     [
+      "Finalidade",
+      "Meios indispensáveis de manutenção aos beneficiários",
+      "Atendimento das necessidades básicas"
+     ],
+     [
+      "Contribuição",
+      "Participação mediante contribuição",
+      "Independe de contribuição à Seguridade Social"
+     ],
+     [
+      "Proteção",
+      "Incapacidade, idade avançada, tempo de serviço, desemprego involuntário, encargos de família, reclusão ou morte",
+      "Família, maternidade, infância, adolescência, velhice e pessoa portadora de deficiência"
+     ],
+     [
+      "Diretrizes típicas",
+      "Cálculo com salários-de-contribuição corrigidos e preservação do valor real",
+      "Descentralização político-administrativa e participação da população"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A Seguridade Social assegura direitos relativos à saúde, à previdência e à assistência social.",
+   "São princípios da Seguridade a universalidade da cobertura e do atendimento e a diversidade da base de financiamento.",
+   "A gestão é democrática e descentralizada, com participação da comunidade, em especial de trabalhadores, empresários e aposentados.",
+   "A Previdência protege, entre outros riscos, o desemprego involuntário, a reclusão e a morte daqueles de quem os beneficiários dependiam economicamente.",
+   "A Assistência Social independe de contribuição à Seguridade Social.",
+   "A Seguridade é financiada por toda a sociedade, com recursos da União, Estados, Distrito Federal, Municípios e de contribuições sociais.",
+   "No âmbito federal, o orçamento reúne receitas da União, das contribuições sociais e de outras fontes.",
+   "São contribuições sociais, entre outras, as das empresas sobre faturamento e lucro e as incidentes sobre a receita de concursos de prognósticos."
+  ]
+ },
+ "5.4.1": {
+  "resumo": "**Filiação** é o vínculo entre quem contribui e a previdência social, do qual decorrem direitos e obrigações (art. 20 do Decreto 3.048). Para o segurado obrigatório, ela decorre automaticamente da atividade remunerada; para o **facultativo**, da inscrição formalizada com o pagamento da primeira contribuição. **Inscrição** é o ato de cadastramento no RGPS, com comprovação dos dados pessoais, e varia conforme a categoria (art. 18). Os dados do **CNIS** valem como prova de filiação, tempo de contribuição e salários de contribuição, mas inserções extemporâneas exigem documentos comprobatórios (art. 19). O servidor efetivo e o militar amparados por **regime próprio** ficam excluídos do RGPS, salvo quanto a atividades concomitantes por ele abrangidas (art. 13 da Lei 8.212).",
+  "tabelas": [
+   {
+    "titulo": "Segurado obrigatório x facultativo",
+    "cab": [
+     "Aspecto",
+     "Obrigatório",
+     "Facultativo"
+    ],
+    "linhas": [
+     [
+      "Origem da filiação",
+      "Automática, pelo exercício de atividade remunerada",
+      "Inscrição com pagamento da primeira contribuição"
+     ],
+     [
+      "Condição",
+      "Exercer atividade que o enquadre como obrigatório",
+      "Maior de 16 anos, sem atividade que o torne obrigatório"
+     ],
+     [
+      "Inscrição após a morte",
+      "Admitida, inclusive para o segurado especial com os pressupostos da filiação; vedada ao contribuinte individual",
+      "Vedada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Como se faz a inscrição (art. 18 do Decreto 3.048)",
+    "cab": [
+     "Categoria",
+     "Forma"
+    ],
+    "linhas": [
+     [
+      "Empregado",
+      "Pelo empregador: formalização do contrato e, com o eSocial obrigatório, registro contratual eletrônico"
+     ],
+     [
+      "Trabalhador avulso",
+      "Cadastro e registro no órgão gestor de mão de obra (portuário) ou no sindicato (não portuário); depois, pelo eSocial"
+     ],
+     [
+      "Empregado doméstico",
+      "Pelo empregador, por registro contratual eletrônico no eSocial"
+     ],
+     [
+      "Contribuinte individual",
+      "Por ato próprio; o cooperado não inscrito é cadastrado pela cooperativa, e o contratado, pela pessoa jurídica"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A filiação do obrigatório é automática; a do facultativo depende de inscrição e do primeiro recolhimento, sem alcançar período anterior.",
+   "A inscrição post mortem é vedada ao contribuinte individual e ao facultativo.",
+   "É extemporânea a data de início de vínculo inserida após o último dia do quinto mês subsequente ao mês da admissão.",
+   "O segurado pode pedir a qualquer tempo inclusão, exclusão, ratificação ou retificação no CNIS, com documentos, observadas as ressalvas do art. 19.",
+   "O trabalho gratuito e o serviço voluntário da Lei 9.608 não geram filiação obrigatória.",
+   "Servidor efetivo de município sem regime próprio é segurado obrigatório do RGPS.",
+   "A RAIS fornece subsídios ao controle dos registros do FGTS e à concessão do abono salarial, entre outras finalidades.",
+   "Contrato de trabalho, carteira sanitária, carteira de férias e certificado de sindicato ou de órgão gestor de mão de obra comprovam tempo de contribuição."
+  ]
+ },
+ "5.4.2": {
+  "resumo": "**Carência** é o número mínimo de contribuições mensais indispensáveis para o beneficiário fazer jus ao benefício, consideradas a partir do primeiro dia dos meses de suas competências (art. 24 da Lei 8.213). O art. 25 fixa os prazos, e o art. 26 lista as prestações que a **dispensam**. Os benefícios por incapacidade exigem, em regra, 12 contribuições, dispensadas em caso de acidente, doença profissional ou do trabalho e doenças especificadas em lista. **Atenção** ao salário-maternidade da segurada especial: as regras das questões apontam dispensa de carência, mas o texto do art. 25, III, menciona 10 contribuições para ela, com remissão às ADIs 2.110 e 2.111; o art. 26, III, dispensa carência nos benefícios do art. 39, I.",
+  "tabelas": [
+   {
+    "titulo": "Carência por benefício (art. 25 da Lei 8.213)",
+    "cab": [
+     "Benefício",
+     "Contribuições mensais"
+    ],
+    "linhas": [
+     [
+      "Auxílio-doença (incapacidade temporária) e aposentadoria por invalidez",
+      "12"
+     ],
+     [
+      "Aposentadorias por idade, por tempo de serviço e especial",
+      "180"
+     ],
+     [
+      "Salário-maternidade das seguradas dos incisos V e VII do art. 11 e do art. 13 (texto legal; vide ADIs 2.110 e 2.111)",
+      "10, com redução no parto antecipado"
+     ],
+     [
+      "Auxílio-reclusão",
+      "24"
+     ]
+    ]
+   },
+   {
+    "titulo": "Prestações que independem de carência (art. 26)",
+    "cab": [
+     "Prestação",
+     "Alcance"
+    ],
+    "linhas": [
+     [
+      "Pensão por morte, salário-família e auxílio-acidente",
+      "Dispensa prevista no inciso I"
+     ],
+     [
+      "Auxílio-doença e aposentadoria por invalidez",
+      "Acidente de qualquer natureza, doença profissional ou do trabalho e doenças da lista, acometidas após a filiação"
+     ],
+     [
+      "Benefícios do art. 39, I",
+      "Segurados especiais"
+     ],
+     [
+      "Serviço social e reabilitação profissional",
+      "Dispensa prevista nos incisos IV e V"
+     ],
+     [
+      "Salário-maternidade",
+      "Empregada, trabalhadora avulsa e empregada doméstica"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Carência é contada em contribuições mensais mínimas exigidas para o benefício.",
+   "O auxílio por incapacidade temporária comum exige 12 contribuições, e não 24.",
+   "Acidente de qualquer natureza e doença profissional ou do trabalho dispensam carência nos benefícios por incapacidade.",
+   "O salário-maternidade de empregada, doméstica e avulsa não exige carência.",
+   "O auxílio-reclusão exige 24 contribuições mensais.",
+   "A pensão por morte, o salário-família e o auxílio-acidente dispensam carência.",
+   "No parto antecipado, a carência do salário-maternidade é reduzida em contribuições equivalentes aos meses de antecipação.",
+   "Perdida a qualidade de segurado, as contribuições anteriores só contam após cumprida, a partir da nova filiação, metade da carência exigida."
+  ]
+ },
+ "5.5": {
+  "resumo": "Os **segurados obrigatórios** são pessoas físicas enquadradas em categorias definidas no art. 11 da Lei 8.213 e no art. 9º do Decreto 3.048. O **empregado** abrange quem presta serviço à empresa em caráter não eventual, sob subordinação e mediante remuneração, além de hipóteses específicas, como o trabalho temporário e certos trabalhos no exterior. O enquadramento também distingue o doméstico, o contribuinte individual, o trabalhador avulso e o **segurado especial**. O aposentado que exerce atividade abrangida pelo RGPS é segurado obrigatório, e quem acumula atividades é filiado em relação a cada uma.",
+  "tabelas": [
+   {
+    "titulo": "Enquadramentos que costumam ser confundidos",
+    "cab": [
+     "Situação",
+     "Enquadramento"
+    ],
+    "linhas": [
+     [
+      "Serviço não contínuo, por conta própria, a família, até 2 dias por semana",
+      "Contribuinte individual"
+     ],
+     [
+      "Serviço doméstico por mais de 2 dias por semana, presentes os demais requisitos",
+      "Empregado doméstico"
+     ],
+     [
+      "Membro de conselho fiscal de sociedade por ações",
+      "Contribuinte individual"
+     ],
+     [
+      "Ministro de Estado e Secretário Estadual, Distrital ou Municipal sem vínculo efetivo",
+      "Empregado"
+     ],
+     [
+      "Dirigente sindical em mandato eletivo",
+      "Mantém o enquadramento anterior à investidura"
+     ],
+     [
+      "Trabalhador a diversas empresas, sem vínculo, com intermediação obrigatória do órgão gestor ou sindicato",
+      "Trabalhador avulso"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Trabalho temporário: empregado, por até 180 dias, consecutivos ou não, prorrogáveis por até 90 (art. 9º do Decreto 3.048).",
+   "O avulso pode ser sindicalizado ou não e não tem vínculo empregatício.",
+   "O segurado especial pode outorgar até 50% de imóvel de no máximo 4 módulos fiscais, por contrato escrito de parceria, meação ou comodato, se ambos continuarem na atividade.",
+   "O grupo familiar pode usar empregados por prazo determinado ou eventuais até 120 pessoas/dia no ano civil, em períodos corridos ou intercalados.",
+   "Excedido o limite de dias de hospedagem, o segurado especial é excluído a partir do primeiro dia do mês subsequente ao da ocorrência.",
+   "A atividade artística não afasta a condição de segurado especial se o valor mensal for inferior ao menor benefício de prestação continuada da Previdência Social.",
+   "O aposentado que volta a exercer atividade abrangida pelo RGPS é segurado obrigatório.",
+   "Quem exerce várias atividades abrangidas é filiado em relação a cada uma delas."
+  ]
+ },
+ "5.6": {
+  "resumo": "O RGPS tem caráter **contributivo** e **filiação obrigatória** (CF, art. 201). É **segurado obrigatório** como **empregado**, entre outros, quem presta serviço urbano ou rural à empresa, em caráter não eventual, sob subordinação e mediante remuneração. O **segurado facultativo** é o maior de 16 anos que se filia mediante contribuição e não exerce atividade que o torne obrigatório (Decreto 3.048, art. 11). Os servidores titulares de cargo efetivo abrangidos por **regime próprio** seguem o art. 40 da CF, mas a atividade remunerada paralela abrangida pelo RGPS os torna segurados obrigatórios também neste. Atenção: confira na lei o conceito de **empregado doméstico**, categoria própria e ligada a atividade sem fins lucrativos, pois há regras de questões no material que o contradizem.",
+  "tabelas": [
+   {
+    "titulo": "Segurado obrigatório x facultativo",
+    "cab": [
+     "Aspecto",
+     "Obrigatório",
+     "Facultativo"
+    ],
+    "linhas": [
+     [
+      "Filiação",
+      "Obrigatória",
+      "Por opção, mediante contribuição"
+     ],
+     [
+      "Atividade",
+      "Enquadrado nas categorias legais, como a de empregado",
+      "Não exerce atividade que o enquadre como obrigatório"
+     ],
+     [
+      "Exemplos",
+      "Empregado, contribuinte individual, ocupante só de cargo em comissão",
+      "Estudante, síndico não remunerado, quem se dedica só ao trabalho doméstico na própria residência"
+     ]
+    ]
+   },
+   {
+    "titulo": "Alíquotas do contribuinte individual e do facultativo (Lei 8.212, art. 21)",
+    "cab": [
+     "Situação",
+     "Alíquota",
+     "Base"
+    ],
+    "linhas": [
+     [
+      "Regra geral",
+      "20%",
+      "Salário-de-contribuição"
+     ],
+     [
+      "Opção por excluir a aposentadoria por tempo de contribuição: contribuinte individual por conta própria, sem relação de trabalho com empresa ou equiparado, e facultativo, ressalvadas as hipóteses de 5%",
+      "11%",
+      "Limite mínimo mensal do salário-de-contribuição"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "É empregado o contratado no Brasil, domiciliado aqui, para trabalhar em sucursal ou agência de empresa nacional no exterior, seja brasileiro ou estrangeiro.",
+   "O trabalhador contratado por empresa de trabalho temporário é segurado como empregado.",
+   "Ministro de confissão religiosa e membro de ordem religiosa são contribuintes individuais.",
+   "Vereador, prefeito ou vice sem regime próprio é segurado obrigatório como empregado.",
+   "O ocupante exclusivamente de cargo em comissão é segurado obrigatório como empregado.",
+   "Servidor de regime próprio que exerce atividade remunerada paralela abrangida pelo RGPS é segurado obrigatório deste.",
+   "A idade mínima para filiação como segurado facultativo é de 16 anos.",
+   "A previdência privada é complementar e não afasta a contribuição obrigatória do empregado ao RGPS."
+  ]
+ },
+ "5.7.1": {
+  "resumo": "O **período de graça** é o intervalo em que se mantém a **qualidade de segurado** independentemente de contribuições, com conservação de todos os direitos perante a Previdência. A regra é de 12 meses, prorrogável para 24 com mais de 120 contribuições sem perda da qualidade, com acréscimo de 12 meses para o desempregado que comprove a situação. Quem está em **gozo de benefício** mantém a qualidade sem limite de prazo, **exceto** no auxílio-acidente. Pelo Estatuto da Pessoa Idosa (art. 30), a perda da condição de segurado não é considerada na aposentadoria por idade se houver tempo de contribuição equivalente à carência na data do requerimento.",
+  "tabelas": [
+   {
+    "titulo": "Prazos de manutenção da qualidade de segurado",
+    "cab": [
+     "Situação",
+     "Prazo",
+     "Início da contagem"
+    ],
+    "linhas": [
+     [
+      "Em gozo de benefício, exceto auxílio-acidente",
+      "Sem limite",
+      "Enquanto durar o benefício"
+     ],
+     [
+      "Deixou a atividade, está suspenso ou licenciado sem remuneração",
+      "Até 12 meses",
+      "Cessação das contribuições (o Decreto inclui a cessação de benefício por incapacidade)"
+     ],
+     [
+      "Doença de segregação compulsória",
+      "Até 12 meses",
+      "Fim da segregação"
+     ],
+     [
+      "Segurado retido, detido ou recluso",
+      "Até 12 meses",
+      "Livramento"
+     ],
+     [
+      "Incorporado às Forças Armadas",
+      "Até 3 meses",
+      "Licenciamento"
+     ],
+     [
+      "Segurado facultativo",
+      "Até 6 meses",
+      "Cessação das contribuições"
+     ]
+    ]
+   },
+   {
+    "titulo": "Prorrogações do prazo de 12 meses",
+    "cab": [
+     "Condição",
+     "Prazo total"
+    ],
+    "linhas": [
+     [
+      "Regra geral",
+      "12 meses"
+     ],
+     [
+      "Desempregado com registro no órgão próprio",
+      "24 meses"
+     ],
+     [
+      "Mais de 120 contribuições sem perda da qualidade",
+      "24 meses"
+     ],
+     [
+      "Mais de 120 contribuições e desemprego registrado",
+      "36 meses"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O auxílio-acidente não garante a manutenção da qualidade de segurado sem limite de prazo.",
+   "Tanto o pedido de demissão quanto a dispensa por justa causa permitem o período de graça de 12 meses.",
+   "O prazo de 24 meses exige mais de 120 contribuições sem interrupção que acarrete a perda da qualidade.",
+   "O segurado facultativo tem período de graça de até 6 meses.",
+   "O prazo do recluso é de até 12 meses contados do livramento.",
+   "O prazo de quem prestou serviço militar é de até 3 meses após o licenciamento.",
+   "Durante o período de graça, o segurado conserva todos os seus direitos perante a Previdência.",
+   "Quem adoece após encerrado o período de graça, sem ter recuperado a qualidade de segurado, não tem direito ao auxílio por incapacidade temporária."
+  ]
+ },
+ "5.8": {
+  "resumo": "**Dependentes** são beneficiários do RGPS em razão do vínculo com o segurado e se dividem em três **classes**. Os da mesma classe concorrem em igualdade, e a existência de dependente em uma classe exclui os das seguintes. A **inscrição** do dependente é feita no requerimento do benefício, com os documentos exigidos. Quanto aos equiparados a filho, a Lei 8.213, na redação da Lei 15.108/2025, inclui o menor sob guarda judicial, que não aparece no texto do Decreto 3.048.",
+  "tabelas": [
+   {
+    "titulo": "Classes de dependentes",
+    "cab": [
+     "Classe",
+     "Quem integra",
+     "Dependência econômica"
+    ],
+    "linhas": [
+     [
+      "I",
+      "Cônjuge, companheiro(a) e filho não emancipado menor de 21 anos, inválido ou com deficiência intelectual, mental ou grave",
+      "Presumida para cônjuge, companheiro(a) e filhos"
+     ],
+     [
+      "II",
+      "Pais",
+      "Deve ser comprovada"
+     ],
+     [
+      "III",
+      "Irmão não emancipado menor de 21 anos, inválido ou com deficiência intelectual, mental ou grave",
+      "Deve ser comprovada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Equiparados a filho: Lei x Decreto",
+    "cab": [
+     "Aspecto",
+     "Lei 8.213, art. 16, § 2º",
+     "Decreto 3.048, art. 16, § 3º"
+    ],
+    "linhas": [
+     [
+      "Quem pode ser equiparado",
+      "Enteado, menor sob tutela e menor sob guarda judicial",
+      "Enteado e menor tutelado"
+     ],
+     [
+      "Requisitos",
+      "Declaração do segurado e falta de condições suficientes para o próprio sustento e educação",
+      "Comprovação da dependência econômica"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A existência de dependente de uma classe exclui do direito os das classes seguintes.",
+   "Cônjuge e filho menor de 21 anos não emancipado concorrem em igualdade na mesma classe.",
+   "O companheiro homoafetivo pode ser dependente de primeira classe.",
+   "Pais e irmãos precisam comprovar a dependência econômica.",
+   "O menor sob tutela só é equiparado a filho mediante apresentação do termo de tutela.",
+   "União estável é a convivência pública, contínua e duradoura, com intenção de constituir família.",
+   "A comprovação do vínculo e da dependência econômica exige, conforme o caso, no mínimo dois documentos.",
+   "A exclusão definitiva da qualidade de dependente por crime exige condenação com trânsito em julgado, não bastando a denúncia."
+  ]
+ },
+ "6": {
+  "resumo": "O **servidor civil ocupante de cargo efetivo** e o **militar** da União, dos Estados, do Distrito Federal ou dos Municípios, inclusive os de autarquias e fundações, são excluídos do RGPS **desde que amparados por regime próprio** (art. 12 da Lei 8.213, art. 13 da Lei 8.212 e art. 10 do Decreto 3.048). **Regime próprio** é o que assegura pelo menos as aposentadorias e a pensão por morte previstas no art. 40 da Constituição. Se exercerem **concomitantemente** atividade abrangida pelo RGPS, serão segurados obrigatórios em relação a ela. Se forem **requisitados** para órgão ou entidade cujo regime não permita a filiação nessa condição, permanecem vinculados ao regime de origem.",
+  "tabelas": [
+   {
+    "titulo": "Situação do servidor efetivo ou militar",
+    "cab": [
+     "Situação",
+     "Consequência previdenciária"
+    ],
+    "linhas": [
+     [
+      "Amparado por regime próprio",
+      "Excluído do RGPS"
+     ],
+     [
+      "Exerce também atividade abrangida pelo RGPS",
+      "Segurado obrigatório do RGPS em relação a essa atividade"
+     ],
+     [
+      "Requisitado para órgão ou entidade cujo regime não permite a filiação",
+      "Permanece no regime de origem, conforme as regras de contribuição de cada ente"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A exclusão do RGPS alcança o **servidor efetivo** e o **militar** de todos os entes federativos.",
+   "Servidores de **autarquias e fundações** nessas condições também são excluídos.",
+   "A exclusão depende de amparo por **regime próprio** de previdência social.",
+   "Regime próprio deve assegurar, no mínimo, **aposentadorias e pensão por morte**.",
+   "A atividade **concomitante** abrangida pelo RGPS gera filiação obrigatória em relação a ela.",
+   "O **requisitado** para entidade cujo regime não permita a filiação continua no regime de origem.",
+   "Cada ente estabelece as regras sobre a contribuição do requisitado."
+  ]
+ },
+ "7": {
+  "resumo": "Para a Lei 8.212 (art. 15), **empresa** é a firma individual ou sociedade que assume o risco de atividade econômica urbana ou rural, **com fins lucrativos ou não**, bem como os órgãos e entidades da administração pública direta, indireta e fundacional. **Empregador doméstico** é a pessoa ou família que admite a seu serviço empregado doméstico **sem finalidade lucrativa**. A lei ainda **equipara a empresa** o contribuinte individual e o proprietário ou dono de obra de construção civil, em relação a segurado que lhes presta serviço, além de cooperativas, associações, entidades de qualquer natureza, missões diplomáticas e repartições consulares de carreira estrangeiras.",
+  "tabelas": [
+   {
+    "titulo": "Empresa x empregador doméstico",
+    "cab": [
+     "Critério",
+     "Empresa",
+     "Empregador doméstico"
+    ],
+    "linhas": [
+     [
+      "Quem é",
+      "Firma individual ou sociedade; órgãos e entidades da administração pública",
+      "Pessoa ou família"
+     ],
+     [
+      "Finalidade lucrativa",
+      "Com fins lucrativos ou não",
+      "Sem finalidade lucrativa"
+     ],
+     [
+      "Elemento característico",
+      "Assume o risco de atividade econômica urbana ou rural (firma individual ou sociedade)",
+      "Admite empregado doméstico a seu serviço"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A **empresa** pode ter ou não fins lucrativos.",
+   "A administração pública **direta, indireta e fundacional** é considerada empresa.",
+   "O **empregador doméstico** é pessoa ou família, sem finalidade lucrativa.",
+   "O **contribuinte individual** é equiparado a empresa em relação a segurado que lhe presta serviço.",
+   "O **dono de obra** de construção civil, pessoa física, é equiparado a empresa em relação a segurado que lhe presta serviço.",
+   "**Cooperativas, associações** e entidades de qualquer natureza ou finalidade são equiparadas a empresa.",
+   "**Missões diplomáticas** e repartições consulares de carreira estrangeiras são equiparadas a empresa.",
+   "O **empregador doméstico** não figura entre os equiparados a empresa."
+  ]
+ },
+ "8.1.1": {
+  "resumo": "A **seguridade social** é financiada por toda a sociedade, de forma direta e indireta, com recursos dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios e com **contribuições sociais** (art. 195 da CF). Essas contribuições recaem sobre o empregador ou a empresa, o trabalhador e demais segurados, a receita de concursos de prognósticos e o importador de bens ou serviços do exterior. A contribuição da **União** vem de recursos adicionais do Orçamento Fiscal, e ela cobre eventuais **insuficiências financeiras** decorrentes do pagamento de benefícios de prestação continuada da Previdência (art. 16 da Lei 8.212). Contribuições instituídas ou modificadas só podem ser exigidas após **noventa dias** da publicação da lei, e fiscalizar, arrecadar e cobrar as contribuições previdenciárias compete à **Receita Federal**.",
+  "tabelas": [
+   {
+    "titulo": "Contribuições sociais no art. 195 da CF",
+    "cab": [
+     "Contribuinte ou fonte",
+     "Base ou observação"
+    ],
+    "linhas": [
+     [
+      "Empregador, empresa e equiparado",
+      "Folha de salários e demais rendimentos do trabalho; receita ou faturamento; lucro"
+     ],
+     [
+      "Trabalhador e demais segurados",
+      "Admite alíquotas progressivas conforme o salário de contribuição; não incide sobre aposentadoria e pensão do RGPS"
+     ],
+     [
+      "Concursos de prognósticos",
+      "Receita dos concursos"
+     ],
+     [
+      "Importador ou equiparado por lei",
+      "Importação de bens ou serviços do exterior"
+     ]
+    ]
+   },
+   {
+    "titulo": "Lei complementar x lei ordinária",
+    "cab": [
+     "Tipo de contribuição",
+     "Veículo legal"
+    ],
+    "linhas": [
+     [
+      "Já prevista na Constituição",
+      "Lei ordinária"
+     ],
+     [
+      "Residual, não cumulativa, com base e fato gerador novos",
+      "Lei complementar"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A contribuição da empresa sobre a **folha** alcança rendimentos pagos a pessoa física mesmo **sem vínculo empregatício**.",
+   "No RGPS, não há contribuição sobre **aposentadoria e pensão**.",
+   "A contribuição instituída ou modificada obedece à **anterioridade de noventa dias**.",
+   "Contribuições **residuais** exigem lei complementar.",
+   "A **União** cobre insuficiências financeiras ligadas a benefícios de prestação continuada da Previdência.",
+   "Compete à **Receita Federal** fiscalizar, arrecadar e cobrar as contribuições previdenciárias.",
+   "Nenhum benefício ou serviço da seguridade pode ser criado, majorado ou estendido sem a correspondente **fonte de custeio total**.",
+   "No âmbito federal, o orçamento da seguridade reúne receitas da **União**, das **contribuições sociais** e de **outras fontes** (art. 11 da Lei 8.212)."
+  ]
+ },
+ "8.2": {
+  "resumo": "No âmbito federal, o orçamento da **Seguridade Social** é composto por receitas da **União**, das **contribuições sociais** e de **outras fontes** (art. 11 da Lei 8.212). A contribuição da União consiste em **recursos adicionais do Orçamento Fiscal**, fixados obrigatoriamente na Lei Orçamentária Anual (LOA). A União também cobre eventuais **insuficiências financeiras** decorrentes do pagamento de benefícios de prestação continuada da Previdência Social (art. 16). Para pagar os **encargos previdenciários** da União, podem contribuir as contribuições das empresas sobre faturamento e lucro, assegurados recursos para Saúde e Assistência Social (art. 17).",
+  "tabelas": [
+   {
+    "titulo": "Receitas federais da Seguridade e papel da União",
+    "cab": [
+     "Item",
+     "Conteúdo",
+     "Base"
+    ],
+    "linhas": [
+     [
+      "Composição do orçamento",
+      "União, contribuições sociais e outras fontes",
+      "Lei 8.212, art. 11"
+     ],
+     [
+      "Contribuição da União",
+      "Recursos adicionais do Orçamento Fiscal, fixados na LOA",
+      "Lei 8.212, art. 16"
+     ],
+     [
+      "Insuficiências financeiras",
+      "Cobertas pela União quando decorrentes de benefícios de prestação continuada da Previdência",
+      "Lei 8.212, art. 16, parágrafo único"
+     ],
+     [
+      "Encargos previdenciários da União",
+      "Podem receber contribuições das empresas sobre faturamento e lucro",
+      "Lei 8.212, art. 17"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A seguridade é financiada por toda a sociedade, direta e indiretamente, com recursos dos orçamentos de todos os entes e de contribuições sociais.",
+   "O orçamento federal da Seguridade reúne receitas da União, das contribuições sociais e de outras fontes.",
+   "A contribuição da União são recursos adicionais do Orçamento Fiscal, fixados obrigatoriamente na LOA.",
+   "A União cobre insuficiências financeiras decorrentes de benefícios de prestação continuada da Previdência Social, na forma da LOA.",
+   "As contribuições das empresas sobre faturamento e lucro podem contribuir para os encargos previdenciários da União.",
+   "Nesse uso, deve ser assegurada a destinação de recursos às ações de Saúde e Assistência Social.",
+   "As contribuições dos empregadores domésticos e sobre concursos de prognósticos são contribuições sociais.",
+   "Novas fontes de custeio da seguridade exigem lei complementar."
+  ]
+ },
+ "8.3": {
+  "resumo": "As **contribuições sociais** alcançam empresas, empregadores domésticos, trabalhadores e a receita de **concursos de prognósticos** (art. 11 da Lei 8.212), e a CF inclui também o **importador** de bens ou serviços (art. 195, IV). A empresa contribui sobre **folha e demais rendimentos**, **receita ou faturamento** e **lucro**. Sobre as remunerações de empregados e avulsos, a cota patronal é de **20%**, acrescida de **1%, 2% ou 3%** conforme o risco de acidentes do trabalho na atividade preponderante (art. 22). A empresa arrecada e recolhe a contribuição dos segurados a seu serviço, enquanto contribuinte individual e facultativo recolhem por iniciativa própria, observadas as normas do art. 30. No regime próprio, contribuem o ente, os servidores ativos, os aposentados e os pensionistas (art. 40 da CF).",
+  "tabelas": [
+   {
+    "titulo": "Alíquotas patronais sobre remunerações de empregados e avulsos",
+    "cab": [
+     "Parcela",
+     "Alíquota"
+    ],
+    "linhas": [
+     [
+      "Contribuição básica",
+      "20%"
+     ],
+     [
+      "Riscos ambientais do trabalho: risco leve",
+      "1%"
+     ],
+     [
+      "Riscos ambientais do trabalho: risco médio",
+      "2%"
+     ],
+     [
+      "Riscos ambientais do trabalho: risco grave",
+      "3%"
+     ]
+    ]
+   },
+   {
+    "titulo": "Prazos de recolhimento",
+    "cab": [
+     "Responsável",
+     "O que recolhe",
+     "Prazo"
+    ],
+    "linhas": [
+     [
+      "Empresa",
+      "Contribuições arrecadadas dos empregados e avulsos e as a seu cargo sobre remunerações",
+      "Dia 20 do mês subsequente ao da competência"
+     ],
+     [
+      "Contribuinte individual e facultativo",
+      "Própria contribuição, por iniciativa própria",
+      "Dia 15 do mês seguinte ao da competência"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A contribuição sobre a folha alcança rendimentos do trabalho pagos a pessoa física, mesmo sem vínculo empregatício.",
+   "Não incide contribuição sobre aposentadoria e pensão concedidas pelo RGPS, mas no regime próprio aposentados e pensionistas contribuem.",
+   "Empregador doméstico é a pessoa ou família que admite empregado doméstico sem finalidade lucrativa, e não se confunde com empresa.",
+   "O contribuinte individual, em relação a segurado que lhe presta serviço, é equiparado a empresa.",
+   "A empresa deve descontar da remuneração a contribuição de empregados e avulsos e recolhê-la.",
+   "O segurado especial contribui sobre a receita da produção, e a empresa adquirente recolhe por sub-rogação até o dia 20 do mês seguinte.",
+   "Conforme o serviço, a contratante deve reter 11% da nota fiscal.",
+   "O custeio previsto no art. 195 da CF não inclui contribuição sobre transações bancárias nem sobre o mercado imobiliário."
+  ]
+ },
+ "8.4": {
+  "resumo": "A **decadência** é o prazo de 5 anos para a Fazenda constituir o crédito tributário, em regra contado do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado (art. 173 do CTN). A **prescrição** é o prazo de 5 anos para cobrar o crédito, contado da constituição definitiva, e admite causas de **interrupção** (art. 174). No lançamento por homologação, se a lei não fixar prazo, contam-se 5 anos do fato gerador, mas com dolo, fraude ou simulação aplica-se o art. 173, I (art. 150). Nos benefícios, prescrevem em 5 anos as parcelas e diferenças devidas pela Previdência (art. 103, parágrafo único, da Lei 8.213). O art. 103 traz prazo decadencial de 10 anos para revisão, mas o texto registra que a redação dada ao artigo pela Lei 13.846 foi declarada **inconstitucional** pelo STF na ADI 6.096.",
+  "tabelas": [
+   {
+    "titulo": "Prazos e termos iniciais",
+    "cab": [
+     "Situação",
+     "Prazo",
+     "Termo inicial"
+    ],
+    "linhas": [
+     [
+      "Decadência: regra geral",
+      "5 anos",
+      "Primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado"
+     ],
+     [
+      "Lançamento anulado por vício formal",
+      "5 anos",
+      "Data em que se tornar definitiva a decisão anulatória"
+     ],
+     [
+      "Homologação (se a lei não fixar prazo)",
+      "5 anos",
+      "Fato gerador"
+     ],
+     [
+      "Homologação com dolo, fraude ou simulação",
+      "5 anos",
+      "Na forma do art. 173, I"
+     ],
+     [
+      "Prescrição da cobrança",
+      "5 anos",
+      "Constituição definitiva do crédito"
+     ],
+     [
+      "Prestações e diferenças previdenciárias",
+      "5 anos",
+      "Data em que deveriam ter sido pagas"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A decadência atinge o direito de constituir o crédito, e a prescrição atinge a ação de cobrança.",
+   "No pagamento parcial de tributo sujeito a homologação, o prazo decadencial conta-se do fato gerador.",
+   "A notificação de medida preparatória indispensável ao lançamento é marco de contagem do prazo do art. 173.",
+   "O despacho do juiz que ordena a citação em execução fiscal interrompe a prescrição.",
+   "O protesto judicial ou extrajudicial da certidão de dívida ativa interrompe a prescrição.",
+   "O reconhecimento inequívoco do débito pelo devedor, ainda que extrajudicial, interrompe a prescrição.",
+   "A instauração de mediação e a instituição de arbitragem especial tributária e aduaneira interrompem a prescrição, esta retroagindo à data do requerimento.",
+   "Sem negativa expressa do direito, a prescrição atinge só as parcelas anteriores ao quinquênio, e não o fundo de direito."
+  ]
+ },
+ "8.5.1": {
+  "resumo": "O **salário de contribuição** é a base de cálculo definida no art. 28 da Lei 8.212 conforme a categoria do segurado. Para empregado e avulso, abrange a totalidade dos rendimentos destinados a retribuir o trabalho, inclusive **gorjetas**, ganhos habituais em utilidades e adiantamentos de reajuste. A contribuição patronal de 20% do art. 22, I, incide sobre o total das remunerações de empregados e avulsos, enquanto o empregador doméstico contribui sobre o salário de contribuição do empregado (art. 24). Pela EC 103, art. 26, até que lei discipline o cálculo, os benefícios usam a média dos salários de contribuição de todo o período contributivo desde julho de 1994 ou desde o início, se posterior.",
+  "tabelas": [
+   {
+    "titulo": "Salário de contribuição por segurado (art. 28 da Lei 8.212)",
+    "cab": [
+     "Segurado",
+     "Base"
+    ],
+    "linhas": [
+     [
+      "Empregado e avulso",
+      "Remuneração auferida no mês em uma ou mais empresas, com a totalidade dos rendimentos que retribuem o trabalho"
+     ],
+     [
+      "Empregado doméstico",
+      "Remuneração registrada na CTPS"
+     ],
+     [
+      "Contribuinte individual",
+      "Remuneração em empresas ou por atividade por conta própria, observado o limite máximo"
+     ],
+     [
+      "Facultativo",
+      "Valor por ele declarado, observado o limite máximo"
+     ]
+    ]
+   },
+   {
+    "titulo": "Contribuições patronais nos textos",
+    "cab": [
+     "Contribuinte",
+     "Principal",
+     "Acidentes do trabalho"
+    ],
+    "linhas": [
+     [
+      "Empresa (art. 22)",
+      "20% sobre o total das remunerações de empregados e avulsos",
+      "1%, 2% ou 3%, conforme o risco leve, médio ou grave"
+     ],
+     [
+      "Empregador doméstico (art. 24)",
+      "8% sobre o salário de contribuição do doméstico",
+      "0,8%"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O salário de contribuição do empregado inclui o salário contratual e os adicionais remuneratórios, mesmo pelo tempo à disposição do empregador.",
+   "Gorjetas e ganhos habituais sob a forma de utilidades integram o salário de contribuição.",
+   "Para o facultativo, a base é o valor declarado, observado o limite máximo.",
+   "O 13º salário integra o salário de contribuição, mas não entra no cálculo do salário de benefício.",
+   "A participação nos lucros paga conforme a lei específica fica fora do salário de contribuição e não entra no salário de benefício.",
+   "A PLR é negociada por comissão paritária com representante sindical ou por convenção ou acordo coletivo, com regras claras e objetivas (art. 2º da Lei 10.101).",
+   "Metas de saúde e segurança no trabalho não podem ser adotadas como critério da participação nos lucros.",
+   "A média do art. 26 da EC 103 considera 100% do período contributivo desde julho de 1994 ou desde o início, se posterior."
+  ]
+ },
+ "8.5.2": {
+  "resumo": "A regra geral do art. 28 da Lei 8.212 é que integram o **salário de contribuição** os rendimentos destinados a retribuir o trabalho. As **parcelas não integrantes** são as que a própria lei relaciona de forma **exclusiva**. Essa relação não pode ser ampliada por ajuste entre as partes nem por simples semelhança. Na prova, separe verbas remuneratórias de parcelas indenizatórias ou expressamente excluídas.",
+  "tabelas": [
+   {
+    "titulo": "Integram x não integram",
+    "cab": [
+     "Integram",
+     "Não integram"
+    ],
+    "linhas": [
+     [
+      "Gorjetas",
+      "Cessão de direitos autorais"
+     ],
+     [
+      "13º salário",
+      "Vale-cultura"
+     ],
+     [
+      "Comissões de vendas",
+      "Abono pecuniário da conversão de um terço das férias"
+     ],
+     [
+      "Horas extras",
+      "Multa de 40% do FGTS na dispensa sem justa causa"
+     ],
+     [
+      "Adicional de insalubridade",
+      "Diárias para viagens"
+     ],
+     [
+      "Ganhos habituais em utilidades",
+      "PLR paga conforme a legislação específica"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "As parcelas não integrantes são exclusivamente as relacionadas na lei.",
+   "O ajuste entre as partes não amplia a relação de parcelas excluídas.",
+   "Comissões de vendas sofrem contribuição porque remuneram o trabalho.",
+   "A cessão de direitos autorais e o vale-cultura ficam fora da base.",
+   "O abono pecuniário de um terço das férias fica fora da base, mas o 13º salário a integra.",
+   "A multa de 40% do FGTS tem caráter indenizatório e não sofre contribuição.",
+   "O empregador não recolhe contribuição sobre diárias para viagens.",
+   "A PLR só fica fora da base quando paga conforme a lei específica."
+  ]
+ },
+ "8.5.3": {
+  "resumo": "O salário de contribuição observa um **limite mínimo** e um **limite máximo**. Para o empregado, o mínimo é o **piso da categoria** ou, na falta dele, o salário mínimo, conforme o ajustado e o tempo trabalhado; para contribuinte individual e facultativo, é o salário mínimo mensal. O máximo é reajustado na mesma época e pelos mesmos índices dos benefícios de prestação continuada. O art. 29 da EC 103 permite ajustar, dentro do mesmo ano civil, as competências em que a remuneração ficou abaixo do mínimo.",
+  "tabelas": [
+   {
+    "titulo": "Limite mínimo por segurado",
+    "cab": [
+     "Segurado",
+     "Limite mínimo"
+    ],
+    "linhas": [
+     [
+      "Empregado",
+      "Piso da categoria ou, inexistindo, salário mínimo mensal, diário ou horário"
+     ],
+     [
+      "Menor aprendiz",
+      "Remuneração mínima definida em lei"
+     ],
+     [
+      "Contribuinte individual e facultativo",
+      "Salário mínimo no valor mensal"
+     ]
+    ]
+   },
+   {
+    "titulo": "Remuneração abaixo do mínimo (art. 29 da EC 103)",
+    "cab": [
+     "Opção",
+     "Efeito"
+    ],
+    "linhas": [
+     [
+      "Complementar",
+      "Paga a diferença até alcançar a contribuição mínima"
+     ],
+     [
+      "Utilizar o excedente",
+      "Aproveita em uma competência o que excedeu o mínimo em outra"
+     ],
+     [
+      "Agrupar",
+      "Soma contribuições inferiores de diferentes competências em contribuições mínimas mensais"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Complementação, aproveitamento do excedente e agrupamento só podem ser feitos ao longo do mesmo ano civil.",
+   "O limite máximo é reajustado na mesma época e com os mesmos índices dos benefícios de prestação continuada.",
+   "O valor do limite máximo é publicado por portaria ministerial sempre que o valor dos benefícios se altera.",
+   "A remuneração do condutor autônomo equivale a 20% do valor bruto do frete, carreto, transporte ou serviço, observado o limite máximo.",
+   "O reembolso babá é excluído se limitado ao menor salário de contribuição mensal, com registro, pagamento e recolhimento comprovados, até os seis anos da criança.",
+   "O valor mensal do plano educacional ou bolsa não pode ultrapassar 5% da remuneração ou uma vez e meia o limite mínimo mensal, o que for maior.",
+   "Salário, 13º, horas extras e adicional de insalubridade sofrem contribuição; a cessão de direitos autorais não."
+  ]
+ },
+ "8.5.4": {
+  "resumo": "A **escala transitória de salário-base**, estabelecida pela Lei 9.876/1999, servia ao enquadramento e à fixação do salário-de-contribuição dos segurados **contribuinte individual** e **facultativo** do RGPS. O art. 9º da Lei 10.666/2003 a extinguiu, de modo que não há mais progressão de classe de salário-base. Para o contribuinte individual, o salário-de-contribuição é a **remuneração auferida** no mês, em uma ou mais empresas ou por conta própria. Para o facultativo, é o **valor por ele declarado**. Em ambos os casos observam-se os limites aplicáveis.",
+  "tabelas": [
+   {
+    "titulo": "Salário-de-contribuição após a extinção da escala transitória",
+    "cab": [
+     "Aspecto",
+     "Contribuinte individual",
+     "Facultativo"
+    ],
+    "linhas": [
+     [
+      "Base",
+      "Remuneração auferida em uma ou mais empresas ou por conta própria, durante o mês",
+      "Valor por ele declarado"
+     ],
+     [
+      "Limite na Lei 8.212 (art. 28)",
+      "Limite máximo",
+      "Limite máximo"
+     ],
+     [
+      "Escala transitória de salário-base",
+      "Extinta",
+      "Extinta"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A escala transitória de salário-base foi extinta pelo art. 9º da Lei 10.666/2003.",
+   "A escala extinta havia sido estabelecida pela Lei 9.876/1999.",
+   "A escala alcançava os contribuintes individual e facultativo do RGPS.",
+   "Ela servia ao enquadramento e à fixação do salário-de-contribuição.",
+   "Com a extinção, não há progressão de classe de salário-base para o contribuinte individual.",
+   "O salário-de-contribuição do contribuinte individual é a remuneração auferida no mês, em uma ou mais empresas ou por conta própria, observado o limite máximo.",
+   "O salário-de-contribuição do facultativo é o valor por ele declarado, observado o limite máximo.",
+   "O Regulamento (art. 214) manda observar, para o contribuinte individual, os limites nele previstos."
+  ]
+ },
+ "8.5.5": {
+  "resumo": "Quando a **admissão**, a **dispensa**, o **afastamento** ou a **falta** do empregado ocorre no curso do mês, o salário-de-contribuição é **proporcional** ao número de dias de trabalho efetivo. A regra vale para o empregado, inclusive o doméstico. A Lei 8.212 (art. 28) remete a apuração à forma estabelecida em **regulamento**. O Regulamento, por sua vez, manda observar as normas do **INSS**.",
+  "tabelas": [
+   {
+    "titulo": "Proporcionalidade: Lei de Custeio x Regulamento",
+    "cab": [
+     "Norma",
+     "Como disciplina a apuração"
+    ],
+    "linhas": [
+     [
+      "Lei 8.212, art. 28",
+      "Proporcional na forma estabelecida em regulamento"
+     ],
+     [
+      "Regulamento (Decreto 3.048)",
+      "Proporcional aos dias de trabalho efetivo, observadas as normas do INSS"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A admissão no curso do mês torna o salário-de-contribuição proporcional.",
+   "A dispensa no curso do mês também gera proporcionalidade.",
+   "O afastamento e a falta no curso do mês seguem a mesma regra.",
+   "A medida da proporção é o número de dias de trabalho efetivo.",
+   "A proporcionalidade aplica-se ao empregado, inclusive o doméstico.",
+   "A Lei 8.212 remete a forma de apuração ao regulamento.",
+   "O Regulamento manda observar as normas estabelecidas pelo INSS."
+  ]
+ },
+ "8.5.6": {
+  "resumo": "Os valores do **salário-de-contribuição** são reajustados na **mesma época** e com os **mesmos índices** do reajustamento dos benefícios de prestação continuada da Previdência Social (art. 20, § 1º, da Lei 8.212). A regra se aplica a partir da entrada em vigor da Lei de Custeio e repercute também no **limite máximo**. Não se confunda esse reajustamento com os **adiantamentos decorrentes de reajuste salarial**, que integram o salário-de-contribuição do empregado e do trabalhador avulso.",
+  "tabelas": [],
+  "checklist": [
+   "Os valores do salário-de-contribuição são reajustados na mesma época dos benefícios de prestação continuada.",
+   "Os índices aplicados são os mesmos do reajustamento desses benefícios.",
+   "O reajustamento vale a partir da data de entrada em vigor da Lei 8.212.",
+   "O limite máximo do salário-de-contribuição acompanha, na época e no índice, o reajuste dos benefícios de prestação continuada.",
+   "Os adiantamentos decorrentes de reajuste salarial integram o salário-de-contribuição do empregado e do avulso.",
+   "Para o empregado e o avulso, consideram-se os rendimentos pagos, devidos ou creditados a qualquer título durante o mês, destinados a retribuir o trabalho.",
+   "O tempo à disposição do empregador ou tomador é considerado nos termos da lei, do contrato, de convenção ou acordo coletivo ou de sentença normativa.",
+   "A contribuição do empregado, inclusive o doméstico, e do avulso é calculada sobre o salário-de-contribuição mensal, de forma não cumulativa."
+  ]
+ },
+ "8.6.1": {
+  "resumo": "**Empresa** é a firma individual ou sociedade que assume o risco de atividade econômica urbana ou rural, com ou sem fins lucrativos, bem como os órgãos e entidades da administração pública direta, indireta e fundacional (art. 15 da Lei 8.212). Ela deve arrecadar e recolher as contribuições (art. 30), contribuir sobre as remunerações (art. 22) e cumprir obrigações acessórias, como folha de pagamento, escrituração contábil e declarações (art. 32). Na **cessão de mão de obra**, a contratante retém 11% do valor bruto da nota fiscal ou fatura (art. 31). Em diversas situações, exige-se ainda a **Certidão Negativa de Débito** (art. 47).",
+  "tabelas": [
+   {
+    "titulo": "Principais obrigações da empresa",
+    "cab": [
+     "Obrigação",
+     "Conteúdo",
+     "Base legal"
+    ],
+    "linhas": [
+     [
+      "Arrecadar e recolher",
+      "Descontar a contribuição de empregados e avulsos e recolhê-la com a parte patronal",
+      "Art. 30, I, Lei 8.212"
+     ],
+     [
+      "Folha e contabilidade",
+      "Preparar folhas de pagamento e lançar mensalmente os fatos geradores em títulos próprios",
+      "Art. 32, I e II"
+     ],
+     [
+      "Informar e declarar",
+      "Prestar informações à RFB e declarar dados à RFB e ao Conselho Curador do FGTS",
+      "Art. 32, III e IV"
+     ],
+     [
+      "Comunicar empregados",
+      "Informar mensalmente os valores recolhidos ao INSS",
+      "Art. 32, VI"
+     ],
+     [
+      "Reter na cessão de mão de obra",
+      "Reter 11% do valor bruto e recolher em nome da cedente",
+      "Art. 31"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "**Equiparam-se a empresa** o contribuinte individual e o dono de obra de construção civil (pessoa física), em relação ao segurado que lhes presta serviço, além de cooperativas, associações, entidades, missões diplomáticas e repartições consulares.",
+   "A contribuição patronal sobre a remuneração de empregados e avulsos é de **20%** (art. 22, I).",
+   "A contribuição pelos riscos ambientais do trabalho é de **1%, 2% ou 3%**, conforme o risco da **atividade preponderante**.",
+   "Com estabelecimento único, a alíquota de risco da atividade preponderante incide sobre toda a folha.",
+   "O valor retido de **11%** é recolhido em nome da **cedente**, e não da contratante.",
+   "A **CND** é exigida da empresa na alienação ou oneração de bem imóvel ou de direito a ele relativo.",
+   "A declaração de dados previdenciários deve ser apresentada mesmo sem fatos geradores, aplicando-se, quando couber, a penalidade legal.",
+   "A **Justiça do Trabalho** executa de ofício as contribuições sociais decorrentes de suas sentenças."
+  ]
+ },
+ "8.6.2": {
+  "resumo": "A empresa recolhe as contribuições arrecadadas e as de seu encargo até o **dia 20** do mês seguinte ao da competência, **antecipando** o vencimento se não houver expediente bancário. O contribuinte individual e o facultativo recolhem por iniciativa própria até o **dia 15** do mês seguinte, com **prorrogação** para o dia útil posterior. Há regras específicas para o décimo terceiro, a rescisão, a retenção de 11% e o recolhimento trimestral.",
+  "tabelas": [
+   {
+    "titulo": "Prazos de recolhimento",
+    "cab": [
+     "Situação",
+     "Vencimento",
+     "Sem expediente bancário"
+    ],
+    "linhas": [
+     [
+      "Empresa (remunerações)",
+      "Dia 20 do mês seguinte à competência",
+      "Antecipa"
+     ],
+     [
+      "Retenção sobre nota fiscal ou fatura",
+      "Dia 20 do mês seguinte à emissão",
+      "Antecipa"
+     ],
+     [
+      "Empregador doméstico",
+      "Dia 20 do mês seguinte à competência",
+      "Antecipa"
+     ],
+     [
+      "Contribuinte individual e facultativo",
+      "Dia 15 do mês seguinte à competência",
+      "Prorroga"
+     ],
+     [
+      "Opção trimestral (sobre um salário mínimo)",
+      "Dia 15 do mês seguinte ao trimestre civil",
+      "Prorroga"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A empresa recolhe até o **dia 20** e **antecipa** o pagamento quando não há expediente bancário nesse dia.",
+   "Contribuinte individual e facultativo recolhem até o **dia 15** e, sem expediente, no dia útil posterior.",
+   "A opção **trimestral** cabe ao contribuinte individual e ao facultativo que contribuem sobre um salário mínimo.",
+   "A contribuição sobre o **décimo terceiro** é descontada na última parcela, calculada em separado e recolhida até **20 de dezembro**.",
+   "Na **rescisão**, o recolhimento segue o prazo normal da empresa, no mês subsequente, com o décimo terceiro computado em separado.",
+   "A cooperativa de trabalho desconta **20%** da quota do cooperado e recolhe até o dia 20 do mês subsequente, ou no dia útil anterior.",
+   "Adquirente, consumidora, consignatária ou cooperativa recolhe a contribuição rural até o dia 20 do mês seguinte ao da venda ou consignação.",
+   "A **complementação até o mínimo** é recolhida pelo próprio segurado até o dia 15 do mês seguinte à competência, com acréscimos legais após esse prazo."
+  ]
+ },
+ "9.1": {
+  "resumo": "Na **construção civil**, o proprietário, o incorporador, o dono da obra ou o condômino respondem solidariamente com o construtor, e estes com a subempreiteira, **sem benefício de ordem**. Na **cessão de mão de obra**, inclusive em trabalho temporário, a contratante retém 11% do valor bruto da nota fiscal ou fatura e recolhe em nome da cedente (art. 31 da Lei 8.212). As empresas de **grupo econômico** de qualquer natureza respondem solidariamente entre si, assim como os produtores rurais do consórcio simplificado (art. 222 do Decreto 3.048).",
+  "tabelas": [
+   {
+    "titulo": "Mecanismos de responsabilidade",
+    "cab": [
+     "Hipótese",
+     "Mecanismo",
+     "Quem responde"
+    ],
+    "linhas": [
+     [
+      "Construção civil",
+      "Solidariedade sem benefício de ordem",
+      "Proprietário, incorporador, dono da obra ou condômino com o construtor; estes com a subempreiteira"
+     ],
+     [
+      "Cessão de mão de obra",
+      "Retenção de 11%",
+      "A contratante retém e recolhe em nome da cedente"
+     ],
+     [
+      "Grupo econômico",
+      "Solidariedade",
+      "As empresas integrantes, entre si"
+     ],
+     [
+      "Consórcio simplificado rural",
+      "Solidariedade",
+      "Os produtores rurais integrantes, entre si"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Na solidariedade da construção civil, **não se aplica benefício de ordem** em nenhuma hipótese.",
+   "Quem **adquire** prédio ou unidade de empresa comercializadora ou de incorporador fica excluído da solidariedade, que passa a ser destes com o construtor.",
+   "Não há contribuição na construção **residencial unifamiliar**, para uso próprio, de tipo econômico e **sem mão de obra assalariada**.",
+   "**Cessão de mão de obra** é a colocação de segurados à disposição do contratante, em suas dependências ou nas de terceiros, para serviços contínuos, ligados ou não à atividade-fim.",
+   "A retenção de **11%** é recolhida até o dia 20 do mês seguinte ao da emissão da nota, ou no dia útil anterior se não houver expediente bancário.",
+   "A cedente pode **compensar** o valor retido por qualquer estabelecimento; o saldo que não puder ser compensado é **restituído**.",
+   "Na retenção em nome de **consórcio**, observa-se a participação de cada consorciada conforme o ato constitutivo.",
+   "Empresas de **grupo econômico** de qualquer natureza respondem solidariamente entre si pelas obrigações do Regulamento."
+  ]
+ },
+ "10": {
+  "resumo": "A **isenção** exclui o crédito tributário e decorre sempre de lei, que especifica condições, requisitos, tributos alcançados e, se for o caso, prazo de duração (arts. 175 e 176 do CTN). Quando não é geral, é efetivada caso a caso por **despacho** da autoridade, com prova do cumprimento dos requisitos, e esse despacho não gera direito adquirido (art. 179). O **parcelamento** é concedido na forma e condição de lei específica e suspende a exigibilidade do crédito (arts. 151, VI, e 155-A). Salvo lei em contrário, o parcelamento não exclui juros e multas. Nem a isenção nem o parcelamento dispensam as **obrigações acessórias**.",
+  "tabelas": [
+   {
+    "titulo": "Isenção x Parcelamento",
+    "cab": [
+     "Aspecto",
+     "Isenção",
+     "Parcelamento"
+    ],
+    "linhas": [
+     [
+      "Efeito sobre o crédito",
+      "Exclui o crédito (art. 175, I)",
+      "Suspende a exigibilidade (art. 151, VI)"
+     ],
+     [
+      "Base legal da concessão",
+      "Sempre decorre de lei, ainda quando prevista em contrato (art. 176)",
+      "Forma e condição em lei específica (art. 155-A)"
+     ],
+     [
+      "Obrigações acessórias",
+      "Não são dispensadas",
+      "Não são dispensadas"
+     ],
+     [
+      "Juros e multas",
+      "O crédito é excluído",
+      "Não são excluídos, salvo lei em contrário"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "A isenção, ainda quando prevista em contrato, sempre decorre de lei.",
+   "A isenção não geral depende de despacho da autoridade, a requerimento com prova das condições e requisitos.",
+   "Em tributo lançado por período certo, sem a continuidade do reconhecimento, os efeitos cessam automaticamente a partir do primeiro dia do período não renovado.",
+   "O despacho que reconhece a isenção não gera direito adquirido.",
+   "Salvo lei em contrário, a isenção não se estende a taxas, contribuições de melhoria nem a tributos instituídos após a concessão.",
+   "A isenção pode ser revogada a qualquer tempo, salvo se concedida por prazo certo e em função de determinadas condições.",
+   "Salvo lei em contrário, o parcelamento não exclui juros e multas.",
+   "Sem lei específica para o devedor em recuperação judicial, aplicam-se as leis gerais de parcelamento do ente, com prazo não inferior ao da lei federal específica."
+  ]
+ },
+ "11": {
+  "resumo": "Em regra, a **responsabilidade por infrações** tributárias independe da intenção do agente ou do responsável e da efetividade, natureza e extensão dos efeitos do ato, salvo lei em contrário. A responsabilidade é **pessoal ao agente** em hipóteses específicas, como infrações definidas como crime ou contravenção e aquelas ligadas a dolo específico. A **denúncia espontânea** exclui a responsabilidade se houver confissão e pagamento do tributo e dos juros de mora, quando devidos, antes de qualquer procedimento fiscal relacionado à infração. O material fornecido não traz o texto das normas nem detalha os tipos penais previdenciários e os crimes contra a seguridade social, que devem ser estudados em fonte própria.",
+  "tabelas": [
+   {
+    "titulo": "Responsabilidade por infrações: regra geral x pessoal do agente",
+    "cab": [
+     "Hipótese",
+     "Tratamento"
+    ],
+    "linhas": [
+     [
+      "Regra geral",
+      "Independe da intenção e da efetividade, natureza e extensão dos efeitos, salvo lei em contrário"
+     ],
+     [
+      "Infração definida como crime ou contravenção",
+      "Pessoal ao agente, salvo exercício regular de administração, mandato, função, cargo ou emprego, ou cumprimento de ordem expressa de quem de direito"
+     ],
+     [
+      "Dolo específico elementar na definição da infração",
+      "Pessoal ao agente"
+     ],
+     [
+      "Infração decorrente direta e exclusivamente de dolo específico contra o representado, empregador ou pessoa jurídica",
+      "Pessoal ao agente (ex.: diretor ou gerente contra a própria pessoa jurídica)"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "Salvo lei em contrário, a responsabilidade por infrações tributárias independe da intenção do agente ou do responsável.",
+   "A efetividade, a natureza e a extensão dos efeitos do ato também não condicionam, em regra, a responsabilidade.",
+   "Nas infrações que são crime ou contravenção, a responsabilidade é pessoal ao agente, ressalvados o exercício regular de função e a ordem expressa de quem de direito.",
+   "Há responsabilidade pessoal do agente quando o dolo específico é elementar na definição da infração.",
+   "Diretor, gerente ou representante responde pessoalmente por infração decorrente direta e exclusivamente de dolo específico contra a própria pessoa jurídica.",
+   "A denúncia espontânea exige pagamento do tributo e dos juros de mora, se for o caso, e afasta inclusive a multa de mora.",
+   "O parcelamento do débito não equivale ao pagamento para a denúncia espontânea e não exclui a multa.",
+   "Não há denúncia espontânea após o início de procedimento de fiscalização relacionado à infração."
+  ]
+ }
+}
