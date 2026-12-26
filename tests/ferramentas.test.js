@@ -111,6 +111,10 @@ const q = (uid, materia, tema, enun, extra) => Object.assign({ uid, materia, tem
   m3.sb.materiasDisponiveis = () => ['D.Tributário'];
   m3.sb.concEntradaDaMateria = nome => (/^Direito Tribut/.test(nome) ? { mat: 'D.Tributário' } : null);   // o catálogo real trata "Direito Tributário" como apelido de D.Tributário
   t('título da lista própria não vira apelido de D.Tributário', m3.sb.materiaDoTituloExistente('FGV - Direito Tributário - 2026-12-26'), '');
+  t('listaExclusivaNome devolve o nome próprio', m3.sb.listaExclusivaNome('FGV - Direito Tributário - 2026-12-26'), 'Direito Tributário');
+  t('listaExclusivaNome ignora lista compartilhada', m3.sb.listaExclusivaNome('FGV - D.Tributário - 2026-12-26'), '');
+  m3.sb.concursoCompararMateria = () => ({ diretas: [{ mat: 'D.Tributário', slug: 'dtrib' }] });
+  t('matéria do edital com lista própria não vira D.Tributário', m3.sb.nomeNoSiteDaMateriaDoEdital('Direito Tributário'), 'Direito Tributário');
   t('par com lista própria não vira sugestão de mesclar', m3.sb.materiasDistintasDoMesmoEdital('Direito Tributário', 'D.Tributário'), true);
 }
 console.log('ferramentas:', ok, 'ok,', falhas, 'falhas'); process.exit(falhas ? 1 : 0);
