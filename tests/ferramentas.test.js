@@ -107,6 +107,8 @@ const q = (uid, materia, tema, enun, extra) => Object.assign({ uid, materia, tem
   const ex = m3.sb.listaExclusivaDeConcurso;
   t('título Banca - Matéria - data da lista própria', ex('FGV - Direito Tributário - 2026-12-23'), true);
   t('nome simples da lista própria', ex('Auditoria'), true);
+  t('lista própria Direito Previdenciário (RFB)', ex('FGV - Direito Previdenciário - 2026-12-26'), true);
+  t('Previdenciário da SEEC não é exclusiva', ex('FGV - Previdenciário - 2026-12-26'), false);
   t('lista compartilhada não é exclusiva', ex('FGV - D.Tributário - 2026-12-23'), false);
   m3.sb.materiasDisponiveis = () => ['D.Tributário'];
   m3.sb.concEntradaDaMateria = nome => (/^Direito Tribut/.test(nome) ? { mat: 'D.Tributário' } : null);   // o catálogo real trata "Direito Tributário" como apelido de D.Tributário
