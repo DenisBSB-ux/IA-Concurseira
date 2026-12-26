@@ -340,6 +340,14 @@ const LEI_FONTES = {
   'Lei 8.742':{ arquivo:'js/l8742-texto.js', global:'L8742_TEXTO', titulo:'Lei 8.742/1993 · LOAS, Benefício de Prestação Continuada (compilação da Câmara dos Deputados, via Normas.leg.br)', max:42 },
   'Lei 10.666':{ arquivo:'js/l10666-texto.js', global:'L10666_TEXTO', titulo:'Lei 10.666/2003 · Aposentadoria especial, FAP e outras regras do RGPS (compilação da Câmara dos Deputados, via Normas.leg.br)', max:15 },
   'Lei 10.887':{ arquivo:'js/l10887-texto.js', global:'L10887_TEXTO', titulo:'Lei 10.887/2004 · Regime próprio: contribuições e cálculo de proventos (compilação da Câmara dos Deputados, via Normas.leg.br)', max:18 },
+  'Decreto 3.048':{ arquivo:'js/d3048-texto.js', global:'D3048_TEXTO', titulo:'Decreto 3.048/1999 · Regulamento da Previdência Social (compilação do Planalto)', max:382 },
+  'LC 150':{ arquivo:'js/lc150-texto.js', global:'LC150_TEXTO', titulo:'Lei Complementar 150/2015 · Trabalho doméstico (compilação do Planalto)', max:47 },
+  'Lei 10.741':{ arquivo:'js/l10741-texto.js', global:'L10741_TEXTO', titulo:'Lei 10.741/2003 · Estatuto da Pessoa Idosa (compilação do Planalto)', max:118 },
+  'Lei 9.718':{ arquivo:'js/l9718-texto.js', global:'L9718_TEXTO', titulo:'Lei 9.718/1998 · PIS/Pasep e Cofins, legislação tributária federal (compilação do Planalto)', max:18 },
+  'Lei 10.101':{ arquivo:'js/l10101-texto.js', global:'L10101_TEXTO', titulo:'Lei 10.101/2000 · Participação nos lucros ou resultados (compilação do Planalto)', max:8 },
+  'Lei 11.457':{ arquivo:'js/l11457-texto.js', global:'L11457_TEXTO', titulo:'Lei 11.457/2007 · Administração tributária federal, Receita Federal do Brasil (compilação do Planalto)', max:52 },
+  'CLT':{ arquivo:'js/clt-texto.js', global:'CLT_TEXTO', titulo:'CLT · Decreto-Lei 5.452/1943 (compilação do Planalto)', max:922 },
+  'Decreto 10.854':{ arquivo:'js/d10854-texto.js', global:'D10854_TEXTO', titulo:'Decreto 10.854/2021 · Legislação trabalhista infralegal consolidada, incl. RAIS (compilação do Planalto)', max:188 },
   'NBC TA 240':{ arquivo:'js/nbcta240-texto.js', global:'NBCTA240_TEXTO', titulo:'NBC TA 240 · Responsabilidades do auditor em relação a fraude (CFC; texto do PDF oficial, conferir revisão vigente)', max:68 },
   'NBC TA 315':{ arquivo:'js/nbcta315-texto.js', global:'NBCTA315_TEXTO', titulo:'NBC TA 315 · Identificação e avaliação dos riscos de distorção relevante (CFC; texto do PDF oficial, conferir revisão vigente)', max:38 },
   'NBC TA 330':{ arquivo:'js/nbcta330-texto.js', global:'NBCTA330_TEXTO', titulo:'NBC TA 330 · Respostas do auditor aos riscos avaliados (CFC; texto do PDF oficial, conferir revisão vigente)', max:30 },
@@ -629,9 +637,21 @@ function doutrinaAudDaQuestao(q){
   return null;
 }
 /* AUD_BLOCO:FIM */
+/* PREV_BLOCO:INI (gerado por tools/gerar_doutrina_prev.py) */
+const PREV_TITULOS = {"2.1": "Origem e evolução legislativa da previdência e da seguridade social no Brasil"};
+function doutrinaPrevDaQuestao(q){
+  if(!/^direito previdenci[áa]rio/i.test(String(q.materia||'').trim())) return null;
+  const norm = s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim();
+  for(const x of [q.tema, q.temaOriginal]){
+    const m = String(x||'').trim().match(/^(\d+(?:\.\d+)*)\s+(.*)$/);
+    if(m && PREV_TITULOS[m[1]] && norm(m[2]).slice(0,28) === norm(PREV_TITULOS[m[1]]).slice(0,28)) return 'prev:' + m[1];   // número E início do título iguais (a lista da SEEC usa outra numeração)
+  }
+  return null;
+}
+/* PREV_BLOCO:FIM */
 function doutrinaDaQuestao(q){
   if(!q) return null;
-  { const k = doutrinaDfDaQuestao(q) || doutrinaDadmDaQuestao(q) || doutrinaPtDaQuestao(q) || doutrinaAfoDaQuestao(q) || doutrinaCpDaQuestao(q) || doutrinaEconDaQuestao(q) || doutrinaContDaQuestao(q) || doutrinaAudDaQuestao(q); if(k) return k; } const t = String(q.q||'') + ' ' + String(q.tema||'');
+  { const k = doutrinaDfDaQuestao(q) || doutrinaDadmDaQuestao(q) || doutrinaPtDaQuestao(q) || doutrinaAfoDaQuestao(q) || doutrinaCpDaQuestao(q) || doutrinaEconDaQuestao(q) || doutrinaContDaQuestao(q) || doutrinaAudDaQuestao(q) || doutrinaPrevDaQuestao(q); if(k) return k; } const t = String(q.q||'') + ' ' + String(q.tema||'');
   const ehConst = /constitucional/i.test(String(q.materia||''));   // 'gerações futuras' e 'eficácia' aparecem em outras disciplinas
   if(ehConst && /Bonavides|gera[çc][õo]es|dimens[õo]es.{0,30}direitos fundamentais/i.test(t)) return 'geracoes';
   if(ehConst && /efic[áa]cia (plena|contida|limitada)|normas (constitucionais )?program[áa]ticas|classifica[çc][ãa]o tripartite|aplicabilidade das normas|restringida pelo legislador infraconstitucional/i.test(t)) return 'eficacia';
@@ -651,6 +671,7 @@ function doutrinaTitulo(chave){
   if(/^afo:/.test(chave)) return 'AFO · ' + (AFO_TITULOS[String(chave).slice(4)] || 'apostila');
   if(/^cont:/.test(chave)) return 'Contabilidade · ' + (CONT_TITULOS[String(chave).slice(5)] || 'teoria');
   if(/^aud:/.test(chave)) return 'Auditoria · ' + (AUD_TITULOS[String(chave).slice(4)] || 'teoria');
+  if(/^prev:/.test(chave)) return 'Previdenciário · ' + (PREV_TITULOS[String(chave).slice(4)] || 'teoria');
   if(/^econ:/.test(chave)) return 'Economia · ' + (ECON_TITULOS[String(chave).slice(5)] || 'teoria');
   if(/^cp:/.test(chave)) return 'Contabilidade Pública · ' + (CP_TITULOS[String(chave).slice(3)] || 'apostila');
   if(/^pt:/.test(chave)) return 'Português · ' + (PT_TITULOS[String(chave).slice(3)] || 'apostila');
@@ -717,6 +738,17 @@ function doutrinaAudCarregar(){
     anexarScriptComTimeout(sc);
   });
   return doutrinaAudPromessa;
+}
+let doutrinaPrevPromessa = null;
+function doutrinaPrevCarregar(){
+  if(typeof DOUTRINA_PREV!=='undefined') return Promise.resolve();
+  if(doutrinaPrevPromessa) return doutrinaPrevPromessa;
+  doutrinaPrevPromessa = new Promise((ok,falha)=>{
+    const sc = document.createElement('script'); sc.src = 'js/doutrina-prev.js?v=' + ((window.__TCDF_BUILD__||{}).versao||'');
+    sc.onload = ok; sc.onerror = ()=>{ doutrinaPrevPromessa = null; falha(new Error('Não foi possível carregar a teoria.')); };
+    anexarScriptComTimeout(sc);
+  });
+  return doutrinaPrevPromessa;
 }
 let doutrinaEconPromessa = null;
 function doutrinaEconCarregar(){
@@ -833,6 +865,10 @@ async function doutrinaAbrir(chave, uid){
     document.getElementById('lei-corpo').textContent = 'Carregando…';
     try{ await doutrinaAudCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
     d = DOUTRINA_AUD[String(chave).slice(4)]; if(d) ini = doutrinaDfSecao(d, BY_UID[uid]||{});
+  } else if(!d && /^prev:/.test(chave)){
+    document.getElementById('lei-corpo').textContent = 'Carregando…';
+    try{ await doutrinaPrevCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
+    d = DOUTRINA_PREV[String(chave).slice(4)]; if(d) ini = doutrinaDfSecao(d, BY_UID[uid]||{});
   } else if(!d && /^econ:/.test(chave)){
     document.getElementById('lei-corpo').textContent = 'Carregando…';
     try{ await doutrinaEconCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
