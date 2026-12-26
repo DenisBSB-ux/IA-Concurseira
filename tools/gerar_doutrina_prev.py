@@ -18,7 +18,7 @@ for k, f in D.items():
     if f.get('checklist'): secs.append({'titulo': 'Checklist de fixação', 'lei': [plano(x) for x in f['checklist']]})
     titulos[k] = f['titulo']
     # o pop-up lê d.fontes.map(...): sem o campo a ficha não abre
-    fichas[k] = {'titulo': f['titulo'], 'secs': secs, 'fontes': [['Síntese própria feita a partir das resoluções das questões e do texto das normas carregadas no site (textos conferidos no Planalto: Decreto 4.682/1923, Decreto-Lei 72/1966, Lei 6.439/1977, Constituição de 1891, EC 20/1998, EC 41/2003, EC 47/2005; CF/1988 carregada no site); a doutrina citada nas questões (Boschetti, 2009; Silva, 2020) segue o gabarito da banca', '']]}
+    fichas[k] = {'titulo': f['titulo'], 'secs': secs, 'fontes': [[f.get('fontes') or 'Síntese própria feita a partir das resoluções das questões e do texto das normas carregadas no site (textos conferidos no Planalto: Decreto 4.682/1923, Decreto-Lei 72/1966, Lei 6.439/1977, Constituição de 1891, EC 20/1998, EC 41/2003, EC 47/2005; CF/1988 carregada no site); a doutrina citada nas questões (Boschetti, 2009; Silva, 2020) segue o gabarito da banca', '']]}
 open(os.path.join(RAIZ, 'js', 'doutrina-prev.js'), 'w', encoding='utf-8').write(
     '/* Teoria de Direito Previdenciário (assuntos sem dispositivo de norma carregado): resumo, tabelas e checklist (gerado por tools/gerar_doutrina_prev.py a partir de tools/doutrina_prev_dados.json). Carregado só ao abrir o pop-up; o mapa assunto -> ficha fica em js/teoria.js, bloco PREV_BLOCO. */\nconst DOUTRINA_PREV = '
     + json.dumps(fichas, ensure_ascii=False, indent=1) + ';\n')

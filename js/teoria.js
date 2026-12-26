@@ -270,6 +270,7 @@ const LEI_FONTES = {
   'Decreto 32.598':{ arquivo:'js/d32598-texto.js', global:'D32598_TEXTO', titulo:'Decreto Distrital 32.598/2010 · Normas de Planejamento, Orçamento, Finanças, Patrimônio e Contabilidade do DF (texto do SINJ-DF; conferir alterações posteriores)', max:142 },
   'Decreto 44.330':{ arquivo:'js/d44330-texto.js', global:'D44330_TEXTO', titulo:'Decreto Distrital 44.330/2023 · regulamenta a Lei 14.133 no DF', max:272 },
   'SUM TCU':{ arquivo:'js/sumulas-tcu-texto.js', global:'SUMULAS_TCU_TEXTO', titulo:'Súmulas do TCU', max:0 },
+  'SUM STJ':{ arquivo:'js/sumulas-stj-texto.js', global:'SUMULAS_STJ_TEXTO', titulo:'Súmulas do STJ (previdenciárias, enunciado oficial do portal do STJ)', max:0 },
   'Lei 4.320':{ arquivo:'js/l4320-texto.js', global:'L4320_TEXTO', titulo:'Lei 4.320/1964 · Normas Gerais de Direito Financeiro (compilado do Planalto, via terceiros; conferir o texto oficial)', max:115 },
   'LC 101':{ arquivo:'js/lc101-texto.js', global:'LC101_TEXTO', titulo:'LC 101/2000 · Lei de Responsabilidade Fiscal (compilado do Planalto, via terceiros; conferir o texto oficial)', max:75 },
   'Lei 13.709':{ arquivo:'js/l13709-texto.js', global:'L13709_TEXTO', titulo:'Lei 13.709/2018 · LGPD (texto vigente, base de dados abertos do Senado/Normas.leg.br)', max:65 },
@@ -429,6 +430,7 @@ function teoriaLeisDaQuestao(q){
   if((mm = linha.match(/Eixo\s+(\d)[^·]*·\s*Decreto 42\.590/i))) refs = refs.concat([{ norma:'Decreto 42.590', n:'ANEXO '+['I','II','III','IV','V','VI','VII','VIII','IX'][+mm[1]-1], txt:true }]);
   if((mm = linha.match(/Art\.?\s*(\d+)[^·]*·\s*EC 132/))) refs = refs.concat([{ norma:'EC 132', n:+mm[1] }]);
   if((mm = linha.match(/S[úu]mula\s*(\d+)\s*·\s*TCU/i))) refs = refs.concat([{ norma:'SUM TCU', n:mm[1], txt:true }]);
+  if((mm = linha.match(/S[úu]mula\s*(\d+)\s*·\s*STJ/i))) refs = refs.concat([{ norma:'SUM STJ', n:mm[1], txt:true }]);
   if((mm = linha.match(/Item\s+(A?\d+)[^·]*·\s*NBC TA\s*(\d+)/i)) && LEI_FONTES['NBC TA '+mm[2]]) refs = refs.concat([{ norma:'NBC TA '+mm[2], n:mm[1].toUpperCase(), txt:true }]);
   // NBC TG / CPC (ex.: "Item 67 · NBC TG 27", "Itens 3, 4 e 5 · NBC TG Estrutura Conceitual", "Item B64 · NBC TG 48"): vale o 1º item citado e a referência da linha ⚖️ vem antes do campo Artigo
   if((mm = linha.match(/Ite(?:m|ns)\s+([A-Z]{0,3}\d+(?:\.\d+)*[A-Z]{0,2})[^·]*·\s*(NBC TG|CPC|ITG)\s*(\d+|Estrutura Conceitual)/i))){
@@ -638,7 +640,7 @@ function doutrinaAudDaQuestao(q){
 }
 /* AUD_BLOCO:FIM */
 /* PREV_BLOCO:INI (gerado por tools/gerar_doutrina_prev.py) */
-const PREV_TITULOS = {"2.1": "Origem e evolução legislativa da previdência e da seguridade social no Brasil"};
+const PREV_TITULOS = {"2.1": "Origem e evolução legislativa da previdência e da seguridade social no Brasil", "4.1": "Problemas estruturais da Previdência Social"};
 function doutrinaPrevDaQuestao(q){
   if(!/^direito previdenci[áa]rio/i.test(String(q.materia||'').trim())) return null;
   const norm = s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim();
