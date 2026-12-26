@@ -16,3 +16,6 @@
 
 - [x] **Varredura entre matérias:** aprovada em 09/12/2026; arquivos gerados por matéria de destino (Auditoria Fiscal 42, Contabilidade Geral e de Custos 84, COSIF 75) para **+ Nova matéria**. Sem pop-up de teoria nessas matérias (doutrina do MCASP só existe em Contabilidade Pública).
 - [x] **Artigos-âncora** das questões de doutrina novas (D. Civil 20, D. Tributário 15): aprovados em 09/12/2026.
+- **Segurança da publicação na nuvem (26/12/2026):** a chave `publicador-listas` (papel Cloud Datastore User) ignora o `firestore.rules`; vale como senha de administrador. Girar a chave a cada 90 dias (criar nova, trocar `FIREBASE_SA_JSON`, apagar a antiga) e apagá-la quando não houver mais listas a publicar.
+- **Administrador por *custom claim* (opcional, só você):** hoje o administrador é um UID fixo em `firestore.rules`. A prática do Firebase é uma *custom claim* definida só pelo Admin SDK; exige papel de administrador do Authentication e publicar as regras, o que esta conta de serviço não tem. Não aplicado.
+
