@@ -408,5 +408,7 @@
       "Administrativo (geral)"
     ],
     "mat": "Administrativo|Adm Geral|13\\.?460|usu[áa]rio"
-  }
+  },
+  "Lei 8.397": {"tipo": "LEI", "numero": 8397, "ano": 1992, "materias": ["D.Tributário"], "mat": "tribut|cautelar fiscal|8\\.?397"},
+  "LC 225": {"tipo": "LCP", "numero": 225, "ano": 2026, "materias": ["D.Tributário"], "mat": "tribut|contribuinte|225"}
 }
