@@ -18,4 +18,4 @@
 - [x] **Artigos-âncora** das questões de doutrina novas (D. Civil 20, D. Tributário 15): aprovados em 09/12/2026.
 - **Segurança da publicação na nuvem (26/12/2026):** a chave `publicador-listas` (papel Cloud Datastore User) ignora o `firestore.rules`; vale como senha de administrador. Girar a chave a cada 90 dias (criar nova, trocar `FIREBASE_SA_JSON`, apagar a antiga) e apagá-la quando não houver mais listas a publicar.
 - **Administrador por *custom claim* (opcional, só você):** hoje o administrador é um UID fixo em `firestore.rules`. A prática do Firebase é uma *custom claim* definida só pelo Admin SDK; exige papel de administrador do Authentication e publicar as regras, o que esta conta de serviço não tem. Não aplicado.
-
+- **RFB · Direito Previdenciário (26/12/2026):** lista própria com 508 questões após as inéditas (325 na nuvem + 183 inéditas, simuladas, aguardando "pode gravar"). Faltam 10 questões nos itens **3.3 (Orientação dos tribunais superiores)** e **4.1 (Problemas estruturais da Previdência)**: precisam de TEC ou do texto da fonte. Apostila só depois disso.
