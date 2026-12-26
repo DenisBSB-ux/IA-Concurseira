@@ -153,5 +153,78 @@
    "EC 20/1998, EC 41/2003, EC 47/2005 e EC 103/2019 reformaram a previdência; a EC 47 trouxe regra de transição com proventos integrais.",
    "Doutrina cobrada: previdência como seguro social (Boschetti) e seguridade social híbrida, com previdência ligada ao trabalho."
   ]
+ },
+ "4.1": {
+  "titulo": "Problemas estruturais da Previdência Social",
+  "fontes": "Síntese de estudos do IPEA (Silva, Porsse e Bittencourt, \"O deficit da Previdência Social no Brasil: simulações de reforma com um modelo EGC dinâmico\", Pesquisa e Planejamento Econômico, v. 52, n. 1, 2022; Freitas e Paes, simulação com modelo de gerações sobrepostas, IPEA) e de dados do TCU (2019) citados neles; não é norma, e a questão segue a fonte indicada",
+  "resumo": "O sistema previdenciário brasileiro é financiado por **repartição**: os contribuintes de hoje pagam os benefícios de hoje. As reformas desde o Plano Real mudaram **parâmetros** (idade, tempo, alíquotas), não essa estrutura. O **envelhecimento populacional** (queda da mortalidade e da fecundidade) reduz a proporção de contribuintes por beneficiário e pressiona o **deficit**, que o estudo do IPEA descreve como estruturalmente deficitário no RGPS, o maior regime do país.",
+  "tabelas": [
+   {
+    "titulo": "Fatos citados nos estudos do IPEA",
+    "cab": [
+     "Tema",
+     "O que o estudo registra"
+    ],
+    "linhas": [
+     [
+      "Tipo de reforma desde o Plano Real",
+      "Mudanças de parâmetros do sistema de repartição, e não reformas estruturais com capitalização, ao contrário do que fizeram países da América Latina, Europa e Ásia Central"
+     ],
+     [
+      "Transição demográfica",
+      "Passagem de altas taxas de mortalidade e fecundidade para taxas baixas, o que gera o envelhecimento da população"
+     ],
+     [
+      "Velocidade no Brasil",
+      "Entre 2015 e 2040 o país percorrerá um caminho que países demograficamente maduros levaram mais de um século para fazer"
+     ],
+     [
+      "Pirâmide etária",
+      "No fim desse percurso, os idosos com mais de 65 anos superarão as crianças de 0 a 14 anos (IBGE, 2018)"
+     ],
+     [
+      "Peso no orçamento (TCU, 2019)",
+      "53% das despesas primárias do governo central foram para os regimes públicos de previdência (R$ 767,8 bilhões); só o RGPS gastou R$ 626,5 bilhões"
+     ],
+     [
+      "Resultado do RGPS em 2019 (TCU)",
+      "Arrecadação de R$ 413,4 bilhões e despesa de R$ 626,5 bilhões, com resultado de -R$ 213,1 bilhões, ou -3,10% do PIB"
+     ]
+    ]
+   },
+   {
+    "titulo": "Efeito de medidas de reforma (simulações do IPEA)",
+    "cab": [
+     "Medida",
+     "Resultado apontado"
+    ],
+    "linhas": [
+     [
+      "Idade mínima, sozinha",
+      "Insuficiente para estabilizar o deficit do RGPS"
+     ],
+     [
+      "Idade mínima mais redução do valor médio dos benefícios",
+      "Combinação de menor custo para a sociedade entre os cenários testados"
+     ],
+     [
+      "Aumento da alíquota de contribuição",
+      "Cenário de maior custo para a sociedade (eleva custos das firmas e reduz demanda por trabalho, salários e consumo)"
+     ],
+     [
+      "EC 103/2019, segundo o modelo de gerações sobrepostas",
+      "Dá um respiro de cerca de 10 a 15 anos em que o deficit se estabiliza; depois, a trajetória volta a ser insustentável sem nova reforma"
+     ]
+    ]
+   }
+  ],
+  "checklist": [
+   "O RGPS é de repartição simples: contribuintes atuais financiam os benefícios atuais.",
+   "As reformas desde o Plano Real foram paramétricas, e não estruturais (sem migração para capitalização).",
+   "Envelhecimento = transição de mortalidade e fecundidade altas para baixas; reduz a razão contribuintes/beneficiários.",
+   "Entre 2015 e 2040 o Brasil faz a transição demográfica que países maduros levaram mais de um século para fazer.",
+   "Segundo o TCU (2019), o RGPS teve resultado de -R$ 213,1 bilhões (-3,10% do PIB).",
+   "Segundo o IPEA, idade mínima sozinha não estabiliza o deficit; aumentar alíquota é o cenário de maior custo para a sociedade."
+  ]
  }
 }
