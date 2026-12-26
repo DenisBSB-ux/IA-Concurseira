@@ -670,6 +670,7 @@ function distribuirPorEdital(results){
 }
 /* nome com que a matéria do edital já existe no site (ex.: "Direito Tributário" do edital = lista "D.Tributário"): evita criar uma segunda aba */
 function nomeNoSiteDaMateriaDoEdital(m){
+  if(listaExclusivaDeConcurso(m)) return m;      // lista própria do concurso (ex.: "Direito Tributário" da RFB) nunca vira a lista da base ("D.Tributário")
   try{
     const existe = materiasDisponiveis();
     const r = concursoCompararMateria(m), e = (r.diretas || []).find(x => !String(x.slug).startsWith('imp:') && existe.some(n => [x.mat].concat(x.mat2 || []).includes(n)));
@@ -718,6 +719,8 @@ async function processImportedText(content, sugestaoNome, modoForcado){
   // matéria, sem criar uma aba nova, e os assuntos caem nos itens do edital dela. Soma (nunca substitui) o que já existe.
   const noExistente = materiaDoTituloExistente(materiaNome);
   if(noExistente){ materiaNome = noExistente; if(!modoForcado) modoForcado = 'somar'; }
+  const nomePropria = listaExclusivaNome(materiaNome);      // "FGV - Direito Tributário - data" → matéria própria "Direito Tributário" (RFB), inteira, sem distribuir pelo edital
+  if(nomePropria) materiaNome = nomePropria;
 
   try{
     const { results, ignoradas, semGabarito } = parseTxtQuestions(content);
@@ -738,7 +741,8 @@ async function processImportedText(content, sugestaoNome, modoForcado){
 
     // lista com o nome de uma matéria da plataforma (ex.: "AFO", "CEBRASPE - AFO - 2026-12-03"): fica inteira nessa matéria, sem distribuir pelo edital
     let nomeDaPlataforma = false;
-    try{ const nuc = (String(materiaNome).match(/^.+? - (.+) - \d{4}(?:-\d{2}-\d{2})?$/) || [])[1] || materiaNome; const ent = concEntradaDaMateria(nuc); if(ent && !modoForcado){ materiaNome = ent.mat; nomeDaPlataforma = true; } }catch(_){}
+    if(nomePropria) nomeDaPlataforma = true;
+    else try{ const nuc = (String(materiaNome).match(/^.+? - (.+) - \d{4}(?:-\d{2}-\d{2})?$/) || [])[1] || materiaNome; const ent = concEntradaDaMateria(nuc); if(ent && !modoForcado){ materiaNome = ent.mat; nomeDaPlataforma = true; } }catch(_){}
     // matéria própria de leis, com o escopo no nome (ex.: "CEBRASPE - D. Administrativo (Lei nº 8.429; nº 9.784) - 2026-12-03"): fica independente,
     // sem distribuir pelo edital e sem se misturar com a matéria da plataforma (pedido do usuário, 03/12/2026)
     let materiaDeLeis = false;
@@ -1400,13 +1404,14 @@ function sobreposicao(a, b){
 // true se os dois nomes são matérias diferentes de um mesmo concurso (edital): o conteúdo em comum é
 // intencional (questão copiada para o item do edital), então não se sugere mesclar
 /* lista própria de um concurso (CONC_LISTA_EXCLUSIVA, js/concurso.js): é cópia intencional de outra lista (reclassificada pelo edital dele) e nunca deve ser mesclada nem oferecida para mesclar; aceita "Banca - Matéria - data" ou só o nome */
-function listaExclusivaDeConcurso(nome){
+function listaExclusivaNome(nome){
   try{
-    if(typeof CONC_LISTA_EXCLUSIVA === 'undefined') return false;
-    const nuc = (String(nome || '').match(/^.+? - (.+) - \d{4}(?:-\d{2}-\d{2})?$/) || [])[1] || String(nome || '');
-    return !!CONC_LISTA_EXCLUSIVA[nuc.trim()];
-  }catch(_){ return false; }
+    if(typeof CONC_LISTA_EXCLUSIVA === 'undefined') return '';
+    const nuc = ((String(nome || '').match(/^.+? - (.+) - \d{4}(?:-\d{2}-\d{2})?$/) || [])[1] || String(nome || '')).trim();
+    return CONC_LISTA_EXCLUSIVA[nuc] ? nuc : '';
+  }catch(_){ return ''; }
 }
+function listaExclusivaDeConcurso(nome){ return !!listaExclusivaNome(nome); }
 function materiasDistintasDoMesmoEdital(a, b){
   if(listaExclusivaDeConcurso(a) || listaExclusivaDeConcurso(b)) return true;
   try{
