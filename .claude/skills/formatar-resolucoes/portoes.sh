@@ -15,7 +15,7 @@ python3 $SK/verificar_resolucoes.py "$O" "$F" ${GAB_ALT:+--gabaritos-alterados $
 node $SK/verificar_importador.js "$O" "$F" >$T/imp 2>&1 &
 node $SK/distintas_site.js "$F" >$T/dis 2>&1 &
 wait
-grep -qiE 'FALHA|ERRO|reprov|problema' $T/mod && ! grep -qiE '0 (falha|erro|problema)|sem (falha|erro|problema)' $T/mod && falha "modelo" "$(grep -iE 'FALHA|ERRO|reprov|problema' $T/mod)"
+grep -q '^MODELO: 0 problema' $T/mod || falha "modelo" "$(grep -iE 'FALHA|ERRO|reprov|problema' $T/mod)"
 grep -qiE 'FALHA|ERRO|problema' $T/err && ! grep -qiE '0 (falha|erro|problema)|sem (falha|erro|problema)|nenhum' $T/err && { echo "⚠ erros por alternativa (aviso, não bloqueia): $(grep -m1 problema $T/err)"; head -4 $T/err | tail -3; }
 tail -3 $T/res | grep -qiE 'FALHA|ERRO|diverg|alterad' && falha "resoluções" "$(tail -6 $T/res)"
 python3 - "$T/imp" "$T/dis" <<'P' || ERR=1
