@@ -234,6 +234,16 @@ const TEORIA_LEI_URL = {
   'LC 87':'https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm',
   'LC 105':'https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm',
   'Lei 9.430':'https://www.planalto.gov.br/ccivil_03/leis/l9430.htm',
+  'Decreto 350':'https://www.planalto.gov.br/ccivil_03/decreto/1990-1994/d0350.htm',
+  'Decreto 1.901':'https://www.planalto.gov.br/ccivil_03/decreto/d1901.htm',
+  'Decreto 4.982':'https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/decreto/d4982.htm',
+  'Decreto 8.058':'https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d8058.htm',
+  'Decreto 9.326':'https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9326.htm',
+  'Lei 14.286':'https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/L14286.htm',
+  'Lei 9.019':'https://www.planalto.gov.br/ccivil_03/leis/l9019.htm',
+  'Lei 4.131':'https://www.planalto.gov.br/ccivil_03/leis/l4131.htm',
+  'Lei 5.025':'https://www.planalto.gov.br/ccivil_03/leis/l5025.htm',
+  'Decreto 660':'https://www.planalto.gov.br/ccivil_03/decreto/1990-1994/D0660.htm',
   'Lei 9.715':'https://www.planalto.gov.br/ccivil_03/leis/l9715.htm',
   'Lei 8.981':'https://www.planalto.gov.br/ccivil_03/leis/l8981.htm',
   'Lei 9.532':'https://www.planalto.gov.br/ccivil_03/leis/l9532.htm',
@@ -371,6 +381,16 @@ const LEI_FONTES = {
   'LC 150':{ arquivo:'js/lc150-texto.js', global:'LC150_TEXTO', titulo:'Lei Complementar 150/2015 · Trabalho doméstico (compilação do Planalto)', max:47 },
   'Lei 10.741':{ arquivo:'js/l10741-texto.js', global:'L10741_TEXTO', titulo:'Lei 10.741/2003 · Estatuto da Pessoa Idosa (compilação do Planalto)', max:118 },
   'Lei 9.718':{ arquivo:'js/l9718-texto.js', global:'L9718_TEXTO', titulo:'Lei 9.718/1998 · PIS/Pasep e Cofins, legislação tributária federal (compilação do Planalto)', max:18 },
+  'Decreto 350':{ arquivo:'js/d350-texto.js', global:'D350_TEXTO', titulo:'Decreto 350/1991 · Tratado de Assunção, Mercado Comum do Sul (texto do Planalto)', max:24 },
+  'Decreto 1.901':{ arquivo:'js/d1901-texto.js', global:'D1901_TEXTO', titulo:'Decreto 1.901/1996 · Protocolo de Ouro Preto, estrutura institucional do Mercosul (texto do Planalto)', max:53 },
+  'Decreto 4.982':{ arquivo:'js/d4982-texto.js', global:'D4982_TEXTO', titulo:'Decreto 4.982/2004 · Protocolo de Olivos, solução de controvérsias no Mercosul (texto do Planalto)', max:56 },
+  'Decreto 8.058':{ arquivo:'js/d8058-texto.js', global:'D8058_TEXTO', titulo:'Decreto 8.058/2013 · Defesa comercial, antidumping (compilado do Planalto)', max:201 },
+  'Decreto 9.326':{ arquivo:'js/d9326-texto.js', global:'D9326_TEXTO', titulo:'Decreto 9.326/2018 · Acordo sobre Facilitação do Comércio, OMC (texto do Planalto)', max:24 },
+  'Lei 14.286':{ arquivo:'js/l14286-texto.js', global:'L14286_TEXTO', titulo:'Lei 14.286/2021 · Marco legal do câmbio (compilado do Planalto)', max:29 },
+  'Lei 9.019':{ arquivo:'js/l9019-texto.js', global:'L9019_TEXTO', titulo:'Lei 9.019/1995 · Direitos antidumping e compensatórios (compilado do Planalto)', max:15 },
+  'Lei 4.131':{ arquivo:'js/l4131-texto.js', global:'L4131_TEXTO', titulo:'Lei 4.131/1962 · Capitais estrangeiros e remessas (compilado do Planalto)', max:59 },
+  'Lei 5.025':{ arquivo:'js/l5025-texto.js', global:'L5025_TEXTO', titulo:'Lei 5.025/1966 · Intercâmbio comercial com o exterior (compilado do Planalto)', max:90 },
+  'Decreto 660':{ arquivo:'js/d660-texto.js', global:'D660_TEXTO', titulo:'Decreto 660/1992 · Siscomex (compilado do Planalto)', max:11 },
   'Lei 9.715':{ arquivo:'js/l9715-texto.js', global:'L9715_TEXTO', titulo:'Lei 9.715/1998 · PIS/Pasep (compilado do Planalto)', max:18 },
   'Lei 8.981':{ arquivo:'js/l8981-texto.js', global:'L8981_TEXTO', titulo:'Lei 8.981/1995 · Legislação tributária federal, IRPJ e CSLL (compilado do Planalto)', max:117 },
   'Lei 9.532':{ arquivo:'js/l9532-texto.js', global:'L9532_TEXTO', titulo:'Lei 9.532/1997 · Legislação tributária federal (compilado do Planalto)', max:82 },
@@ -703,9 +723,20 @@ function doutrinaPrevDaQuestao(q){
   return null;
 }
 /* PREV_BLOCO:FIM */
+/* CI_BLOCO:INI (gerado por tools/gerar_doutrina_ci.py) */
+const CI_TITULOS = {"1.1": "Conceitos básicos: problema econômico fundamental, mercado, fluxos econômicos em uma economia de mercado, variáveis-fluxo e variáveis-estoque", "1.3": "Elasticidades da demanda e da oferta", "1.4": "Teoria do consumidor: restrição orçamentária, preferências, utilidade, curvas de indiferença, escolha do consumidor, efeitos renda e substituição, demanda de mercado e excedente do consumidor", "1.5": "Teoria da produção e dos custos: fatores de produção, função de produção, produtividade, rendimentos de escala, rendimentos marginais decrescentes, custos de produção e excedente do produtor", "2.1.1": "2.1.1", "2.1.2": "2.1.2", "2.1.3": "2.1.3", "2.2.1": "2.2.1", "2.2.2": "2.2.2", "2.2.3.1": "2.2.3.1", "2.2.3.2": "2.2.3.2", "2.2.3.3": "2.2.3.3", "2.2.3.4": "2.2.3.4", "2.2.3.5": "2.2.3.5", "2.2.4": "2.2.4", "2.3.1": "2.3.1", "2.3.2": "2.3.2", "2.3.4": "2.3.4", "2.3.9": "2.3.9", "2.3.10": "2.3.10", "2.3.11": "2.3.11", "2.3.12": "2.3.12", "2.4.1": "2.4.1", "2.4.2": "2.4.2", "3.1": "Funções econômicas do Estado", "3.2": "Financiamento da atuação estatal", "3.3": "3.3", "4.1": "4.1", "4.2": "4.2", "4.3": "4.3", "4.6": "4.6", "4.7": "4.7", "5.1": "5.1", "5.2": "5.2", "5.3": "5.3", "5.4": "5.4"};
+function doutrinaCiDaQuestao(q){
+  if(!/^com[ée]rcio internacional/i.test(String(q.materia||'').trim())) return null;
+  for(const x of [q.tema, q.temaOriginal]){
+    const m = String(x||'').trim().match(/^(\d+(?:\.\d+)*)\b/);
+    if(m && CI_TITULOS[m[1]]) return 'ci:' + m[1];
+  }
+  return null;
+}
+/* CI_BLOCO:FIM */
 function doutrinaDaQuestao(q){
   if(!q) return null;
-  { const k = doutrinaDfDaQuestao(q) || doutrinaDadmDaQuestao(q) || doutrinaPtDaQuestao(q) || doutrinaAfoDaQuestao(q) || doutrinaCpDaQuestao(q) || doutrinaEconDaQuestao(q) || doutrinaContDaQuestao(q) || doutrinaAudDaQuestao(q) || doutrinaPrevDaQuestao(q); if(k) return k; } const t = String(q.q||'') + ' ' + String(q.tema||'');
+  { const k = doutrinaDfDaQuestao(q) || doutrinaDadmDaQuestao(q) || doutrinaPtDaQuestao(q) || doutrinaAfoDaQuestao(q) || doutrinaCpDaQuestao(q) || doutrinaEconDaQuestao(q) || doutrinaCiDaQuestao(q) || doutrinaContDaQuestao(q) || doutrinaAudDaQuestao(q) || doutrinaPrevDaQuestao(q); if(k) return k; } const t = String(q.q||'') + ' ' + String(q.tema||'');
   const ehConst = /constitucional/i.test(String(q.materia||''));   // 'gerações futuras' e 'eficácia' aparecem em outras disciplinas
   if(ehConst && /Bonavides|gera[çc][õo]es|dimens[õo]es.{0,30}direitos fundamentais/i.test(t)) return 'geracoes';
   if(ehConst && /efic[áa]cia (plena|contida|limitada)|normas (constitucionais )?program[áa]ticas|classifica[çc][ãa]o tripartite|aplicabilidade das normas|restringida pelo legislador infraconstitucional/i.test(t)) return 'eficacia';
@@ -726,6 +757,7 @@ function doutrinaTitulo(chave){
   if(/^cont:/.test(chave)) return 'Contabilidade · ' + (CONT_TITULOS[String(chave).slice(5)] || 'teoria');
   if(/^aud:/.test(chave)) return 'Auditoria · ' + (AUD_TITULOS[String(chave).slice(4)] || 'teoria');
   if(/^prev:/.test(chave)) return 'Previdenciário · ' + (PREV_TITULOS[String(chave).slice(4)] || 'teoria');
+  if(/^ci:/.test(chave)) return 'Comércio Internacional · ' + (CI_TITULOS[String(chave).slice(5)] || 'teoria');
   if(/^econ:/.test(chave)) return 'Economia · ' + (ECON_TITULOS[String(chave).slice(5)] || 'teoria');
   if(/^cp:/.test(chave)) return 'Contabilidade Pública · ' + (CP_TITULOS[String(chave).slice(3)] || 'apostila');
   if(/^pt:/.test(chave)) return 'Português · ' + (PT_TITULOS[String(chave).slice(3)] || 'apostila');
@@ -803,6 +835,17 @@ function doutrinaPrevCarregar(){
     anexarScriptComTimeout(sc);
   });
   return doutrinaPrevPromessa;
+}
+let doutrinaCiPromessa = null;
+function doutrinaCiCarregar(){
+  if(typeof DOUTRINA_CI!=='undefined') return Promise.resolve();
+  if(doutrinaCiPromessa) return doutrinaCiPromessa;
+  doutrinaCiPromessa = new Promise((ok,falha)=>{
+    const sc = document.createElement('script'); sc.src = 'js/doutrina-ci.js?v=' + ((window.__TCDF_BUILD__||{}).versao||'');
+    sc.onload = ok; sc.onerror = ()=>{ doutrinaCiPromessa = null; falha(new Error('Não foi possível carregar a teoria.')); };
+    anexarScriptComTimeout(sc);
+  });
+  return doutrinaCiPromessa;
 }
 let doutrinaEconPromessa = null;
 function doutrinaEconCarregar(){
@@ -923,6 +966,10 @@ async function doutrinaAbrir(chave, uid){
     document.getElementById('lei-corpo').textContent = 'Carregando…';
     try{ await doutrinaPrevCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
     d = DOUTRINA_PREV[String(chave).slice(4)]; if(d) ini = doutrinaDfSecao(d, BY_UID[uid]||{});
+  } else if(!d && /^ci:/.test(chave)){
+    document.getElementById('lei-corpo').textContent = 'Carregando…';
+    try{ await doutrinaCiCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
+    d = DOUTRINA_CI[String(chave).slice(5)]; if(d) ini = doutrinaDfSecao(d, BY_UID[uid]||{});
   } else if(!d && /^econ:/.test(chave)){
     document.getElementById('lei-corpo').textContent = 'Carregando…';
     try{ await doutrinaEconCarregar(); }catch(e){ document.getElementById('lei-corpo').textContent = e.message; return; }
