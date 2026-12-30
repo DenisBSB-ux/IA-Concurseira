@@ -29,11 +29,16 @@ class P(HTMLParser):
         t=re.sub(r'(?<=\d)o\b','º',t)   # 1o -> 1º (padrão dos demais js/*-texto.js)
         if t: s.paras.append(t)
 p=P(); p.feed(raw); p.flush()
-art=re.compile(r'^Art\.?\s*(\d+)\s*[ºo°]?\s*(?:-\s*([A-Z]{1,2})\b)?\s*[.\-–]?\s*(.*)$')
+art=re.compile(r'^Art\.?\s*(\d+)\s*[ºo°]?(?:-([A-Z]{1,2})\b)?\s*[.\-–]?\s*(.*)$')   # sufixo de artigo só com hífen colado (Art. 5º-A); \"Art. 2º - A União\" não é o art. 2º-A
 cab=re.compile(r'^(LIVRO|T[ÍI]TULO|CAP[ÍI]TULO|SE[ÇC][ÃA]O|SUBSE[ÇC][ÃA]O|PARTE|ANEXO|DISPOSI[ÇC][ÕO]ES)\b', re.I)
-res={}; k=None; fim=False
+import os
+SO_ANEXO = os.environ.get('SO_ANEXO') == '1'     # decreto que aprova regulamento (ex.: RIR, Decreto 9.580): só vale o texto do ANEXO (o regulamento), não os artigos do decreto
+res={}; k=None; fim=False; em_anexo=not SO_ANEXO
 for t in p.paras:
-    if re.match(r'^ANEXO\b',t,re.I) and res: fim=True
+    if SO_ANEXO and not em_anexo:
+        if re.match(r'^ANEXO\b',t,re.I): em_anexo=True
+        continue
+    if not SO_ANEXO and re.match(r'^ANEXO\b',t,re.I) and res: fim=True
     if fim: break
     m=art.match(t)
     if m and not re.match(r'^Art\.?\s*\d+\S*\s*(?:a|e)\s',t):
