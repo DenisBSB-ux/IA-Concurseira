@@ -233,6 +233,16 @@ const APOSTILAS = [
   "local": true,
   "c": "rfb-2026-carreira-tributaria-aduaneira",
   "rev": "202612262023"
+ },
+ {
+  "m": "Legislação Tributária",
+  "t": "Legislação Tributária — apostila por itens do edital (RFB)",
+  "id": "",
+  "kb": 2108,
+  "url": "apostilas/legislacao-tributaria-rfb/Legislacao_Tributaria_RFB_apostila.pdf",
+  "local": true,
+  "c": "rfb-2026-carreira-tributaria-aduaneira",
+  "rev": "202612301727"
  }
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
