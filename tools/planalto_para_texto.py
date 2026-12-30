@@ -29,7 +29,9 @@ class P(HTMLParser):
         t=re.sub(r'(?<=\d)o\b','º',t)   # 1o -> 1º (padrão dos demais js/*-texto.js)
         if t: s.paras.append(t)
 p=P(); p.feed(raw); p.flush()
-art=re.compile(r'^Art\.?\s*(\d+)\s*[ºo°]?(?:-([A-Z]{1,2})\b)?\s*[.\-–]?\s*(.*)$')   # sufixo de artigo só com hífen colado (Art. 5º-A); \"Art. 2º - A União\" não é o art. 2º-A
+art=re.compile(r'^Art\.?\s*(\d+)\s*[ºo°]?(?:-([A-Z]{1,2})\b)?\s*[.\-–]?\s*(.*)$')
+import os as _os
+if _os.environ.get('TRATADO') == '1': art=re.compile(r'(?i:^Artigo)\s+(\d+)\s*[ºo°]?(?:-([A-Z]{1,2})\b)?\s*[.\-–]?\s*(.*)$')   # tratado internacional promulgado por decreto: os artigos do tratado são "Artigo N" (os do decreto, "Art. Nº", ficam de fora)   # sufixo de artigo só com hífen colado (Art. 5º-A); \"Art. 2º - A União\" não é o art. 2º-A
 cab=re.compile(r'^(LIVRO|T[ÍI]TULO|CAP[ÍI]TULO|SE[ÇC][ÃA]O|SUBSE[ÇC][ÃA]O|PARTE|ANEXO|DISPOSI[ÇC][ÕO]ES)\b', re.I)
 import os
 SO_ANEXO = os.environ.get('SO_ANEXO') == '1'     # decreto que aprova regulamento (ex.: RIR, Decreto 9.580): só vale o texto do ANEXO (o regulamento), não os artigos do decreto
