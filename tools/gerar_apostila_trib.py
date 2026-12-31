@@ -162,9 +162,11 @@ def sem_erros(res):      # apostila enxuta: tira da resolução o bloco "⚠️ 
 def secao(rot, qs, kart, tx, cap=1100, npts=8):
     cont = collections.Counter(a for q in qs for a in q['arts'])
     lei = []; usados = 0; ad = []
-    for (sg, n), _ in cont.most_common(kart):
+    for (sg, n), _ in cont.most_common(None if ENXUTO else kart):      # apostila enxuta: TODO artigo citado pelas questões aparece (os 5 mais cobrados completos, os demais em uma linha)
         linhas = tx.get(f'{sg}|{n}')
-        if not linhas: continue
+        if not linhas:
+            if ENXUTO: ad.append((sg, n, None))      # texto da norma não carregado: entra só a linha com o nº e as questões
+            continue
         txt = ''; ls = []
         for l in linhas:
             if sum(len(x) for x in ls) + len(l) > cap: ls.append('(…) trecho; veja o artigo completo no ⚖️ da questão.'); break
@@ -174,12 +176,15 @@ def secao(rot, qs, kart, tx, cap=1100, npts=8):
     chaves = [k for k, _ in cc.most_common(8)]
     lei = [destacar(l, chaves) if not l.startswith('(…)') else l for l in lei]
     usadas = set(); artigos = []
+    completos = 0
     for ia_, (sg, n, ls) in enumerate(ad):      # análise artigo por artigo (estrutura das apostilas antigas): texto + 2 questões "como já foi cobrado" + pegadinha provável
-        if ENXUTO and ia_ >= ARTS_COMPLETOS:      # apostila enxuta (usuário, 31/12/2026): do 6º artigo em diante só uma linha (nº, norma e início do texto), sem questão
+        if ENXUTO and (ls is None or completos >= ARTS_COMPLETOS):      # apostila enxuta (usuário, 31/12/2026): do 6º artigo em diante (ou sem texto carregado) só uma linha (nº, norma e início do texto), sem questão
+            if ls is None: ls = ['(texto da norma não carregado no site)']
             ncob = sum(1 for q in qs if (sg, n) in q['arts']); curta = re.sub(r'\s+', ' ', re.sub(r'==|\*\*', '', ' '.join([re.sub(r'^Art(?:igo|\.)?\s*[\w\-º\.]+?\.?(?:\s|$)', '', ls[0], flags=re.I)] + [x.lstrip('• ') for x in ls[1:3]]))).strip()
             artigos.append(dict(rot=f'Art. {n}', sg=sg, curto=True, ncob=ncob, linhas=[curta[:150] + ('…' if len(curta) > 150 else '')], cobradas=[], peg='')); continue
         cand = [q for q in qs if (sg, n) in q['arts']]
         cand.sort(key=lambda q: (q['ined'], not q['banca'].upper().startswith(BANCA_ALVO.upper()), -(int(q['ano']) if q['ano'].isdigit() else 0), len(q['enun'])))
+        completos += 1
         NQ = 1 if ENXUTO else 2      # apostila enxuta: 1 questão por artigo (as outras estão na lista)
         esc = [q for q in cand if id(q) not in usadas][:NQ] or cand[:NQ]
         if len(esc) < NQ: esc += [q for q in cand if q not in esc][:NQ - len(esc)]

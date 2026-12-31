@@ -238,6 +238,278 @@ O ==GATT== antecede a OMC e, portanto, não foi criado dentro dela. O Brasil foi
 | Nação mais favorecida | Sim | Sim |
 | Tratamento nacional | Sim | Sim |
 
+**Análise artigo por artigo**
+
+**Art. 1 · GATT 1994**
+
+PARÁGRAFO 1
+
+O Acordo Geral sobre Tarifas e Comércio 1994 ("==GATT== 1994") consistirá:
+
+(a) das disposições do Acordo Geral sobre Tarifas e Comércio, datado de 30 de outubro de 1947, anexado à Ata Final Adotada na Conclusão da Segunda Sessão do Comitê Preparatório da Conferência das Nações Unidas sobre Comércio e Emprego (exclusive o Protocolo de Aplicação Provisória), conforme retificado, emendado ou modificado pelos termos dos instrumentos legais que tenham entrado em vigor antes da data de entrada em vigor do Acordo Constitutivo da OMC;
+
+(b) das disposições dos instrumentos legais listados abaixo que tenham entrado em vigor sob o ==GATT== 1947 antes da data de entrada em vigor do Acordo Constitutivo da OMC:
+
+(i) protocolos e certificações relativos a concessões tarifárias;
+
+(ii) protocolos de acessão (exclusive as disposições (a) relativas a aplicação provisória e retirada de aplicação provisória e (b) que estabelecem que a Parte II do ==GATT== 1947 será aplicada provisoriamente da forma mais completa desde que não incompatível com legislação existente na data do Protocolo)
+
+(iii) decisões sobre derrogações concedidas sob o Artigo XXVIII do ==GATT== 1947 e ainda em vigor na data de entrada em vigor do Acordo Constitutivo da OMC
+
+(iv) outras decisões das PARTES CONTRATANTES do ==GATT== 1947;
+
+(c) Os Entendimentos listados abaixo:
+
+(i) Entendimento sobre a Interpretação do Artigo II:1(b) do
+
+Acordo Geral sobre Tarifas e Comércio 1994;
+
+(ii) Entendimento sobre a Interpretação do Artigo XVII do
+
+Acordo Geral sobre Tarifas e Comércio 1994; .
+
+(iii) Entendimento sobre as disposições sobre Balanço de
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Um Auditor-Fiscal precisa identificar em que medida o texto do Acordo Geral de 30 de outubro de 1947 integra o GATT 1994. A esse respeito, é correto afirmar que o GATT 1994 compreende as disposições daquele Acordo
+>
+> - A) com as retificações, emendas e modificações em vigor antes da vigência do Acordo da OMC, incluído o Protocolo de Aplicação Provisória.
+>
+> - B) com as retificações, emendas e modificações em vigor antes da vigência do Acordo da OMC, excluído o Protocolo de Aplicação Provisória.
+>
+> - C) em sua redação original de 1947, sem as emendas posteriores, excluído o Protocolo de Aplicação Provisória.
+>
+> - D) com as modificações em vigor antes da assinatura da Ata Final de 1947, incluído o Protocolo de Aplicação Provisória.
+>
+> - E) com as emendas aprovadas a qualquer tempo, mesmo após a vigência do Acordo da OMC, excluído o Protocolo de Aplicação Provisória.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** ▸ **(a)** · GATT 1994 (composição)
+>
+> 📌 O GATT 1994 consiste, entre outros elementos, nas disposições do Acordo Geral de 1947 com as alterações vigentes antes do Acordo da OMC, ==exclusive o Protocolo de Aplicação Provisória==.
+>
+> 🔑 GATT 1994 · composição · GATT 1947 · Protocolo de Aplicação Provisória
+>
+> 🪤 A banca tende a incluir o Protocolo de Aplicação Provisória ou a deslocar o marco temporal das emendas.
+>
+> 💡 GATT 94 leva o 47 emendado, mas deixa o provisório de fora.
+>
+
+> **Pegadinha provável:** A banca tende a incluir o Protocolo de Aplicação Provisória ou a deslocar o marco temporal das emendas.
+
+**Art. 2 · Acordo OMC**
+
+ARTIGO II
+
+Escopo da OMC 1. A OMC constituirá o quadro institucional comum para a condução das relações comerciais entre seus Membros nos assuntos relacionados com os ==acordos== e instrumentos legais conexos incluídos nos Anexos ao presente Acordo.
+
+2... Os ==acordos== e os instrumentos legais conexos incluídos nos Anexos 1, 2 e 3 (denominados a seguir “==Acordos== Comerciais Multilaterais") formam parte integrante do presente Acordo e obrigam a todos os Membros.
+
+3. Os ==acordos== e os instrumentos legais conexos incluídos no Anexo 4 (denominados a seguir ''==Acordos== Comerciais Plurilaterais") também formam parte do presente Acordo para os Membros que os tenham aceito e são obrigatórios para estes. Os ==Acordos== Comerciais Plurilaterais não criam obrigações nem direitos para os Membros que não os tenham aceitado.
+
+4. O Acordo Geral sobre Tarifas Aduaneiras e Comércio de 1994, conforme se estipula no Anexo 1A (denominado a seguir "==GATT== 1994!) é juridicamente distinto do Acordo Geral sobre Tarifas Aduaneiras e Comércio com data de 30 de outubro de 1947, anexo à Ata Final adotada por ocasião do encerramento do segundo período de sessões da Comissão Preparatória da Conferência das Nações Unidas sobre Comércio e Emprego, posteriormente retificado, emendado ou modificado (denominado a seguir "==GATT== 1947").
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Sobre a relação entre o GATT 1994 e o GATT 1947, no âmbito do escopo da Organização Mundial do Comércio, assinale a afirmativa correta.
+>
+> - A) O GATT 1994, conforme estipulado no Anexo 1A, é juridicamente idêntico ao GATT 1947, do qual constitui mera consolidação com nova denominação.
+>
+> - B) O GATT 1994, conforme estipulado no Anexo 4, é juridicamente distinto do GATT 1947 e obriga somente os Membros que o tenham aceitado.
+>
+> - C) O GATT 1994, conforme estipulado no Anexo 1A, é juridicamente distinto do GATT 1947 apenas quanto às concessões tarifárias negociadas.
+>
+> - D) O GATT 1994, conforme estipulado no Anexo 1A, é juridicamente distinto do GATT 1947, ainda que este tenha sido posteriormente emendado ou modificado.
+>
+> - E) O GATT 1994, conforme estipulado no Anexo 2, é juridicamente um protocolo adicional ao GATT 1947, cuja vigência dele depende.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** ▸ **§ 4º** · Acordo Constitutivo da OMC
+>
+> 📌 O GATT 1994, previsto no Anexo 1A, é ==juridicamente distinto== do GATT 1947.
+>
+> 🔑 GATT 1994 · GATT 1947 · Anexo 1A · distinção jurídica
+>
+> 🪤 A banca costuma afirmar que o GATT 1994 é o mesmo instrumento de 1947 apenas renomeado.
+>
+> 💡 94 não é 47: juridicamente, são dois.
+>
+
+> **Pegadinha provável:** A banca costuma afirmar que o GATT 1994 é o mesmo instrumento de 1947 apenas renomeado.
+
+**Art. 2 · GATT 1994**
+
+PARÁGRAFO 2
+
+Notas Explicativas
+
+(a) As referências a "parte contratante" nas disposições do ==GATT== 1994 serão lidas como "Membro". As referências a "parte contratante menos desenvolvida" e "parte contratante desenvolvida" serão lidas como "país em desenvolvimento Membro" e "país desenvolvido Membro!. As referências a "Secretário Executivo" serão lidas como "Diretor Geral da OMC".
+
+(b) As referências a ação conjunta das PARTES CONTRATANTES nos Artigos XV:1, XV:2, XV:8, XXXVIII e as notas Ad Artigos 12 e XVIII; e nas disposições sobre ==Acordos== de Câmbio Especiais nos Artigos XV:2, XV:3, XV:6, XV:7 e XV:9 do ==GATT== 1994 serão tomadas como referências à OMC. As outras funções que as disposições do ==GATT== 1994 atribuem à ação conjunta das PARTES CONTRATANTES serão alocadas pela Conferência Ministerial.
+
+(c) (i) O texto do ==GATT== 1994 será autêntico em inglês, francês e espanhol.
+
+(ii) O texto do ==GATT== 1994 na língua francesa estará sujeito às retificações de termos indicados no Anexo A do documento MTN. TNC/41.
+
+(iii) O texto autêntico do ==GATT== 1994 na língua espanhola será o texto do Volume IV dos Instrumentos Básicos e Documentos Selecionados, sujeito às retificações de termos indicada no Anexo B do documento MTN.TNC/41
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> De acordo com as notas explicativas do GATT 1994, a referência a "parte contratante menos desenvolvida", constante de suas disposições, deve ser lida como
+>
+> - A) "país em desenvolvimento Membro".
+>
+> - B) "país de menor desenvolvimento relativo Membro".
+>
+> - C) "país menos desenvolvido não Membro".
+>
+> - D) "território aduaneiro autônomo Membro".
+>
+> - E) "país em transição para economia de mercado".
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** ▸ **(a)** · GATT 1994 (composição)
+>
+> 📌 No GATT 1994, "parte contratante menos desenvolvida" é lida como ==país em desenvolvimento Membro==.
+>
+> 🔑 notas explicativas · parte contratante · país em desenvolvimento · Membro
+>
+> 🪤 A semelhança das palavras induz a marcar país de menor desenvolvimento relativo.
+>
+> 💡 Menos desenvolvida vira em desenvolvimento.
+>
+
+> **Pegadinha provável:** A semelhança das palavras induz a marcar país de menor desenvolvimento relativo.
+
+**Art. 3 · GATT 1994**
+
+PARÁGRAFO 3
+
+(a) As disposições da Parte II do ==GATT== 1994 não serão aplicadas a medidas tomadas por um Membro sob legislação obrigatória específica, promulgada por este Membro antes de se tornar uma parte contratante do ==GATT== 1947, que proíbe o uso, venda ou aluguel de embarcações , fabricadas ou reconstruídas no estrangeiro em aplicações comerciais entre pontos no interior das águas nacionais ou de uma zona econômica exclusiva. Esta isenção se aplica: (a) à continuação ou renovação imediata de uma disposição não-conforme de tal legislação; e (b) a emenda a uma disposição não-conforme de tal legislação na medida em que a emenda não diminua a conformidade da disposição com a Parte II do ==GATT== 1947. Esta isenção é limitada a medidas tomadas sob legislação descrita acima que seja notificada e especificada antes da entrada em vigor do Acordo Constitutivo da OMC. Se tal legislação for subsequentemente modificada para reduzir sua conformidade com a Parte
+
+2% II do ==GATT== 1994, ela não mais estará qualificada à cobertura deste parágrafo.
+
+(b)JA Conferência Ministerial revisará esta isenção dentro de no máximo cinco anos após a entrada em vigor do Acordo Constitutivo da OMC e subsegientemente a cada dois anos enquanto a isenção estiver em vigor com o propósito de examinar se as condições que criaram a necessidade da isenção permanecem válidas.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> O GATT 1994 afasta a aplicação de sua Parte II a certas medidas baseadas em legislação específica sobre embarcações fabricadas ou reconstruídas no estrangeiro. Quanto à revisão dessa isenção, é correto afirmar que ela cabe à Conferência Ministerial,
+>
+> - A) no máximo dois anos após a vigência do Acordo da OMC e, depois, a cada cinco anos enquanto a isenção estiver em vigor.
+>
+> - B) no máximo cinco anos após a vigência do Acordo da OMC e, depois, anualmente enquanto a isenção estiver em vigor.
+>
+> - C) no máximo cinco anos após a vigência do Acordo da OMC, em exame único, vedadas novas revisões posteriores.
+>
+> - D) a cada dois anos a contar da vigência do Acordo da OMC, somente mediante pedido do Membro que se considere prejudicado.
+>
+> - E) no máximo cinco anos após a vigência do Acordo da OMC e, depois, a cada dois anos enquanto a isenção estiver em vigor.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** ▸ **(b)** · GATT 1994 (composição)
+>
+> 📌 A Conferência Ministerial revisa a isenção em no máximo cinco anos da vigência do Acordo da OMC e ==subsequentemente a cada dois anos== enquanto ela vigorar.
+>
+> 🔑 isenção · embarcações · Conferência Ministerial · revisão
+>
+> 🪤 A banca pode inverter os prazos de revisão ou confundi-los com a notificação anual.
+>
+> 💡 Primeiro em até 5, depois de 2 em 2; a estatística é todo ano.
+>
+
+> **Pegadinha provável:** A banca pode inverter os prazos de revisão ou confundi-los com a notificação anual.
+
+**Art. 16 · Acordo OMC**
+
+ARTIGO XVI
+
+Outras Disposições
+
+1. Exceto disposição em contrário no presente Acordo ou nos ==Acordos== , Multilaterais de Comércio, a OMC será regulada pelas decisões,
+
+procedimentos e práticas costumeiras seguidas pelas PARTES
+
+CONTRATANTES do ==GATT== 1947 e pelos órgãos estabelecidos no âmbito do
+
+==GATT== 1947.
+
+2. Na medida do praticável, o Secretariado do ==GATT== 1947 tornar-se á
+
+o Secretariado da OMC e o Diretor-Geral das PARTES CONTRATANTES do
+
+==GATT== 1947 exercerá o cargo de Diretor-Geral da OMC até que a
+
+Conferência Ministerial nomeie Diretor-Geral de acordo com o parágrafo
+
+2 do Artigo VI do presente Acordo.
+
++ 3. Na eventualidade de haver conflito entre uma disposição do presente Acordo e uma disposição de qualquer dos ==Acordos== Multilaterais de Comércio, as disposições do presente Acordo prevalecerão no tocante ao conflito.
+
+4. Todo Membro deverá assegurar a conformidade de suas leis, regulamentos e procedimentos administrativos com as obrigações constantes dos ==Acordos== anexos.
+
+5. Não serão feitas reservas em relação a qualquer disposição do presente Acordo. Reservas com relação a qualquer disposição dos ==Acordos== Multilaterais de Comércio somente poderão ser feitas na medida em que admitidas nos referidos ==Acordos==. Reservas com relação a disposições de um Acordo Plurilateral de Comércio serão regidas pelas disposições do Acordo pertinente.
+
+6. O presente Acordo será registrado de acordo com o disposto no Artigo 102 da Carta das Nações Unidas.
+
+Feito em Marraqueche no décimo-quinto dia do mês de abril de mil novecentos e noventa e quatro, em uma única cópia, nas línguas inglesa, francesa e espanhola, cada texto sendo autêntico.
+
+Notas Explicativas:
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Quanto ao acervo de decisões, procedimentos e práticas costumeiras seguidos sob o GATT 1947, assinale a afirmativa correta.
+>
+> - A) Deixaram de regular a OMC, salvo quando reeditados por decisão expressa da Conferência Ministerial.
+>
+> - B) Regulam a OMC em caráter absoluto, prevalecendo sobre disposições contrárias dos Acordos Multilaterais de Comércio.
+>
+> - C) Regulam a OMC, salvo disposição em contrário no Acordo Constitutivo ou nos Acordos Multilaterais de Comércio.
+>
+> - D) Regulam somente os Acordos Plurilaterais de Comércio, para os Membros que os tenham expressamente aceitado.
+>
+> - E) Regulam a OMC apenas até a nomeação do primeiro Diretor-Geral pela Conferência Ministerial.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 16** ▸ **§ 1º** · Acordo Constitutivo da OMC
+>
+> 📌 A OMC é regulada pelas decisões, procedimentos e práticas costumeiras do GATT 1947, ==exceto disposição em contrário== no Acordo Constitutivo ou nos Acordos Multilaterais de Comércio.
+>
+> 🔑 GATT 1947 · práticas costumeiras · continuidade · OMC
+>
+> 🪤 A banca pode sugerir ruptura total com o GATT 1947 ou prevalência absoluta de suas práticas.
+>
+> 💡 O costume do 47 segue, salvo texto em contrário.
+>
+
+> **Pegadinha provável:** A banca pode sugerir ruptura total com o GATT 1947 ou prevalência absoluta de suas práticas.
+
 **Palavras-chave:** gatt · gatt 1947 · nação mais favorecida · gatt 1994 · tarifas recíprocas · acordos · investimentos · segunda guerra mundial
 
 **O que a banca cobra**
@@ -358,6 +630,160 @@ A integração econômica se distingue pelo que os membros liberalizam e harmoni
 | Elemento | Área de Livre Comércio | Mercado Comum |
 |---|---|---|
 | Traço característico | Bens circulam sem obstáculos entre os membros | Tarifa externa comum somada à livre circulação de capital e trabalho |
+
+**Análise artigo por artigo**
+
+**Art. 5 · GATT XXIV**
+
+PARÁGRAFO 5
+
+Essas negociações serão realizadas de ==boa fé== com vistas a lograr um ajustamento compensatório mutuamente satisfatório. Em tais negociações, conforme disposto no parágrafo 6 do Artigo XXIV, serão plenamente levadas em conta as reduções de direitos em uma mesma linha tarifária realizadas por outros países partes quando da formação da união aduaneira. Se tais reduções não forem suficientes para prover o ajustamento compensatório necessário, a união aduaneira ofereceria compensação, a qual poderia tomar a forma de reduções em outras linhas tarifárias. Esta oferta será considerada pelos membros que tenham direitos de negociação na consolidação a ser modificada ou retirada. Se o ajustamento compensatório permanecer inaceitável, as negociações continuarão. Nos casos em que, a despeito dos esforços realizados, após um prazo razoável de tempo, não seja possível chegar a um acordo nas negociações sobre ajustamento compensatórios ao amparo do Artigo XXVIII, tal como desenvolvido no Entendimento sobre a Interpretação do Artigo XXVIII do GATT 1994, a união aduaneira estará livre para modificar ou retirar a concessão; os Membros afetados estarão então livres para retirar concessões substancialmente equivalentes em conformidade com o Artigo XXVIII. :
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Nas negociações sobre o ajustamento compensatório decorrente da formação de uma união aduaneira, as reduções de direitos em uma mesma linha tarifária realizadas por outros países partes da união
+>
+> - A) serão desconsideradas, devendo a união aduaneira oferecer compensação integral por meio de reduções em outras linhas tarifárias.
+>
+> - B) serão levadas em conta apenas parcialmente e, se insuficientes, os Membros afetados receberão compensação exclusivamente na mesma linha tarifária.
+>
+> - C) serão plenamente levadas em conta e, ainda que insuficientes, encerram a obrigação da união aduaneira de oferecer qualquer outra compensação.
+>
+> - D) serão plenamente levadas em conta e, se insuficientes, a união ofereceria compensação, que poderia consistir em reduções em outras linhas tarifárias.
+>
+> - E) serão consideradas somente se os Membros com direitos de negociação previamente as aceitarem como compensação suficiente e definitiva.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5** · Entendimento do Art. XXIV do GATT 1994
+>
+> 📌 As reduções na mesma linha tarifária são ==plenamente levadas em conta== e, se não bastarem, a união aduaneira ofereceria compensação, inclusive em outras linhas.
+>
+> 🔑 ajustamento compensatório · linha tarifária · compensação · boa fé
+>
+> 🪤 A banca pode afirmar que a compensação só pode ocorrer na mesma linha tarifária.
+>
+> 💡 Conta o que baixou; faltou, compensa em outra linha.
+>
+
+> **Pegadinha provável:** A banca pode afirmar que a compensação só pode ocorrer na mesma linha tarifária.
+
+**Art. 4 · GATT XXIV**
+
+PARÁGRAFO 4
+
+O parágrafo 6 do Artigo XXIV estabelece os procedimentos a serem seguidos quando um Membro parte em uma união aduaneira se propõe a elevação de uma tarifa consolidada. A esse respeito os Membros reafirmam que o procedimento previsto no Artigo XXVIII, tal como desenvolvido nas linhas de orientação (guidelines) adotadas em 10 de novembro de 1980 devem ser iniciados antes que as concessões tarifárias sejam modificadas ou retiradas com a formação de uma união aduaneira ou de um ==acordo interino== que leve à formação de uma união aduaneira.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Um Membro da OMC, parte em uma união aduaneira em formação, propõe-se a elevar uma tarifa consolidada. Quanto ao momento em que deve ser iniciado o procedimento de renegociação de concessões previsto no GATT, é correto afirmar que ele
+>
+> - A) pode ser iniciado depois da modificação das concessões, desde que antes da conclusão definitiva da formação da união aduaneira.
+>
+> - B) deve ser iniciado antes que as concessões tarifárias sejam modificadas ou retiradas com a formação da união aduaneira ou do acordo interino.
+>
+> - C) somente é exigido quando a união aduaneira estiver definitivamente formada, não se aplicando aos acordos interinos que a ela conduzam.
+>
+> - D) deve ser iniciado apenas se os Membros afetados já tiverem retirado concessões substancialmente equivalentes às que se pretende modificar.
+>
+> - E) é dispensado quando a elevação da tarifa consolidada decorrer da própria formação da união aduaneira, bastando a notificação do acordo.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · Entendimento do Art. XXIV do GATT 1994
+>
+> 📌 O procedimento de renegociação deve ser iniciado ==antes da modificação ou retirada das concessões== na formação de união aduaneira ou de acordo interino que a ela leve.
+>
+> 🔑 tarifa consolidada · renegociação · união aduaneira · acordo interino
+>
+> 🪤 A banca pode permitir a renegociação posterior à elevação da tarifa ou excluir os acordos interinos.
+>
+> 💡 Primeiro negocia, depois mexe na tarifa.
+>
+
+> **Pegadinha provável:** A banca pode permitir a renegociação posterior à elevação da tarifa ou excluir os acordos interinos.
+
+**Art. 7 · GATT XXIV**
+
+PARÁGRAFO 7
+
+Todas as notificações feitas ao amparo do parágrafo 7(a) do Artigo XXIV serão examinadas por um grupo de trabalho à luz das disposições relevantes do GATT 1994 e do parágrafo 1 do presente Entendimento. O grupo de trabalho submeterá um relatório ao Conselho para o Comércio de Bens com suas conclusões a esse respeito. O Conselho para o Comércio de Bens poderá fazer aos Membros as recomendações que julgar apropriadas.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Um acordo de área de livre comércio foi devidamente notificado à OMC. Quanto ao exame dessa notificação, é correto afirmar que
+>
+> - A) o Conselho para o Comércio de Bens a examinará diretamente e submeterá suas conclusões a um grupo de trabalho, que fará as recomendações.
+>
+> - B) um grupo de trabalho a examinará e fará, ele próprio, a aprovação definitiva do acordo, sem necessidade de relatório a outro órgão.
+>
+> - C) um grupo de trabalho a examinará e relatará ao Conselho para o Comércio de Bens, que ficará obrigado a recomendar alterações no acordo.
+>
+> - D) o exame por grupo de trabalho é facultativo e ocorre somente quando algum Membro afetado apresentar objeção formal ao acordo notificado.
+>
+> - E) um grupo de trabalho a examinará e relatará suas conclusões ao Conselho para o Comércio de Bens, que poderá fazer recomendações aos Membros.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 7** · Entendimento do Art. XXIV do GATT 1994
+>
+> 📌 Todas as notificações são examinadas por um grupo de trabalho, que relata ao Conselho para o Comércio de Bens, o qual ==poderá fazer as recomendações== que julgar apropriadas.
+>
+> 🔑 notificação · grupo de trabalho · Conselho para o Comércio de Bens · recomendações
+>
+> 🪤 A banca pode trocar os papéis do grupo de trabalho e do Conselho ou transformar a faculdade em obrigação.
+>
+> 💡 Grupo examina e relata; Conselho pode recomendar.
+>
+
+> **Pegadinha provável:** A banca pode trocar os papéis do grupo de trabalho e do Conselho ou transformar a faculdade em obrigação.
+
+**Art. 8 · GATT XXIV**
+
+PARÁGRAFO 8
+
+Com relação aos acordos interinos, o grupo de trabalho, em seu relatório, poderá fazer recomendações sobre o prazo proposto e sobre as medidas necessárias a completar a formação da união aduaneira ou ==área de livre comércio==. Poderá se necessário prever novo exame do acordo.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> No exame de um acordo interino destinado à formação de uma área de livre comércio, o grupo de trabalho, em seu relatório,
+>
+> - A) deverá limitar-se a registrar o prazo proposto pelas partes, sendo-lhe vedado recomendar medidas para completar a formação da área.
+>
+> - B) poderá fazer recomendações sobre o prazo proposto, mas não sobre as medidas necessárias para completar a formação da área.
+>
+> - C) poderá fazer recomendações sobre o prazo proposto e as medidas necessárias para completar a formação, prevendo, se necessário, novo exame.
+>
+> - D) poderá fazer recomendações apenas em se tratando de união aduaneira, pois os acordos de área de livre comércio não comportam essa análise.
+>
+> - E) poderá fazer recomendações sobre o prazo e as medidas, ficando vedado prever qualquer novo exame posterior do mesmo acordo.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8** · Entendimento do Art. XXIV do GATT 1994
+>
+> 📌 Nos acordos interinos, o grupo de trabalho pode recomendar sobre prazo e medidas e, ==se necessário, prever novo exame== do acordo.
+>
+> 🔑 acordo interino · prazo proposto · medidas necessárias · novo exame
+>
+> 🪤 A banca pode restringir as recomendações às uniões aduaneiras ou negar a possibilidade de novo exame.
+>
+> 💡 Interino: prazo, medidas e, se preciso, reexame.
+>
+
+> **Pegadinha provável:** A banca pode restringir as recomendações às uniões aduaneiras ou negar a possibilidade de novo exame.
 
 **Palavras-chave:** área de livre comércio · acordo interino · boa fé · brexit · soberania econômica · londres · integração europeia · asean
 
@@ -1767,6 +2193,160 @@ No contexto do ==GATT 1994==, o caso ==Brasil–Pneus== envolve a proibição de
 | Proibição em si | Considerada necessária |
 | Aplicação da proibição | Exigia barrar usados e reformados de todas as origens |
 
+**Análise artigo por artigo**
+
+**Art. 2 · GATT 1994**
+
+PARÁGRAFO 2
+
+Notas Explicativas
+
+(a) As referências a "parte contratante" nas disposições do GATT 1994 serão lidas como "Membro". As referências a "parte contratante menos desenvolvida" e "parte contratante desenvolvida" serão lidas como "país em desenvolvimento Membro" e "país desenvolvido Membro!. As referências a "Secretário Executivo" serão lidas como "Diretor Geral da OMC".
+
+(b) As referências a ação conjunta das PARTES CONTRATANTES nos Artigos XV:1, XV:2, XV:8, XXXVIII e as notas Ad Artigos 12 e XVIII; e nas disposições sobre Acordos de Câmbio Especiais nos Artigos XV:2, XV:3, XV:6, XV:7 e XV:9 do GATT 1994 serão tomadas como referências à OMC. As outras funções que as disposições do GATT 1994 atribuem à ação conjunta das PARTES CONTRATANTES serão alocadas pela Conferência Ministerial.
+
+(c) (i) O texto do GATT 1994 será autêntico em inglês, francês e espanhol.
+
+(ii) O texto do GATT 1994 na língua francesa estará sujeito às retificações de termos indicados no Anexo A do documento MTN. TNC/41.
+
+(iii) O texto autêntico do GATT 1994 na língua espanhola será o texto do Volume IV dos Instrumentos Básicos e Documentos Selecionados, sujeito às retificações de termos indicada no Anexo B do documento MTN.TNC/41
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Quanto aos idiomas, o texto do GATT 1994 é autêntico em
+>
+> - A) inglês e francês, apenas.
+>
+> - B) inglês, francês e espanhol.
+>
+> - C) inglês, espanhol e português.
+>
+> - D) inglês, francês e alemão.
+>
+> - E) inglês, com traduções oficiais.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** ▸ **c** ▸ **i** · GATT 1994 (composição)
+>
+> 📌 O texto do GATT 1994 é autêntico em ==inglês, francês e espanhol==.
+>
+> 🔑 idiomas · texto autêntico · francês · espanhol
+>
+> 🪤 A banca pode limitar a autenticidade ao inglês ou incluir o português.
+>
+> 💡 IFE: inglês, francês, espanhol.
+>
+
+> **Pegadinha provável:** A banca pode limitar a autenticidade ao inglês ou incluir o português.
+
+**Art. 1 · GATT 1994**
+
+PARÁGRAFO 1
+
+O Acordo Geral sobre Tarifas e Comércio 1994 ("GATT 1994") consistirá:
+
+(a) das disposições do Acordo Geral sobre Tarifas e Comércio, datado de 30 de outubro de 1947, anexado à Ata Final Adotada na Conclusão da Segunda Sessão do Comitê Preparatório da Conferência das Nações Unidas sobre Comércio e Emprego (exclusive o Protocolo de Aplicação Provisória), conforme retificado, emendado ou modificado pelos termos dos instrumentos legais que tenham entrado em vigor antes da data de entrada em vigor do Acordo Constitutivo da OMC;
+
+(b) das disposições dos instrumentos legais listados abaixo que tenham entrado em vigor sob o ==GATT 1947== antes da data de entrada em vigor do Acordo Constitutivo da OMC:
+
+(i) protocolos e certificações relativos a concessões tarifárias;
+
+(ii) protocolos de acessão (exclusive as disposições (a) relativas a aplicação provisória e retirada de aplicação provisória e (b) que estabelecem que a Parte II do ==GATT 1947== será aplicada provisoriamente da forma mais completa desde que não incompatível com legislação existente na data do Protocolo)
+
+(iii) decisões sobre derrogações concedidas sob o Artigo XXVIII do ==GATT 1947== e ainda em vigor na data de entrada em vigor do Acordo Constitutivo da OMC
+
+(iv) outras decisões das PARTES CONTRATANTES do ==GATT 1947==;
+
+(c) Os Entendimentos listados abaixo:
+
+(i) Entendimento sobre a Interpretação do Artigo II:1(b) do
+
+Acordo Geral sobre Tarifas e Comércio 1994;
+
+(ii) Entendimento sobre a Interpretação do Artigo XVII do
+
+Acordo Geral sobre Tarifas e Comércio 1994; .
+
+(iii) Entendimento sobre as disposições sobre Balanço de
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Entre os instrumentos legais que entraram em vigor sob o GATT 1947 e que compõem o GATT 1994 incluem-se
+>
+> - A) os protocolos e certificações relativos a concessões tarifárias e outras decisões das partes contratantes do GATT 1947.
+>
+> - B) os protocolos e certificações relativos a concessões tarifárias, desde que posteriores ao Acordo Constitutivo da OMC.
+>
+> - C) as decisões sobre derrogações já expiradas na data de entrada em vigor do Acordo Constitutivo da OMC.
+>
+> - D) os protocolos de aplicação provisória e de sua retirada firmados pelas partes contratantes do GATT 1947.
+>
+> - E) as decisões das partes contratantes do GATT 1947, exceto as que não se refiram a concessões tarifárias.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** ▸ **b** · GATT 1994 (composição)
+>
+> 📌 Integram o GATT 1994 os protocolos e certificações tarifárias, os protocolos de acessão, as derrogações ainda em vigor e ==outras decisões das PARTES CONTRATANTES== do GATT 1947.
+>
+> 🔑 concessões tarifárias · certificações · decisões · GATT 1947
+>
+> 🪤 A banca pode incluir derrogações expiradas ou instrumentos posteriores à criação da OMC.
+>
+> 💡 Tarifa, acessão, derrogação viva e demais decisões.
+>
+
+> **Pegadinha provável:** A banca pode incluir derrogações expiradas ou instrumentos posteriores à criação da OMC.
+
+**Art. 1 · GATT XXIV**
+
+PARÁGRAFO 1
+
+As uniões aduaneiras, áreas de livre comércio e acordos interinos que levem à formação de uniões aduaneiras ou áreas de livre comércio, para serem compatíveis com o Artigo XXIV, devem satisfazer, entre outras, as disposições dos parágrafos 5, 6, 7 e 8 daquele Artigo.
+
+Artigo XXIV:5
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> O Entendimento sobre uniões aduaneiras e áreas de livre comércio estabelece condições de compatibilidade aplicáveis
+>
+> - A) às uniões aduaneiras, às áreas de livre comércio e aos acordos interinos que levem à formação de uma ou de outra.
+>
+> - B) às uniões aduaneiras e às áreas de livre comércio já constituídas, ficando dispensados os acordos interinos.
+>
+> - C) às uniões aduaneiras e aos acordos interinos que levem à sua formação, ficando dispensadas as áreas de livre comércio.
+>
+> - D) apenas aos acordos interinos, pois as uniões aduaneiras e áreas de livre comércio constituídas são presumidas compatíveis.
+>
+> - E) às áreas de livre comércio e aos acordos interinos que levem à sua formação, ficando dispensadas as uniões aduaneiras.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** · Entendimento do Art. XXIV do GATT 1994
+>
+> 📌 As condições de compatibilidade alcançam uniões aduaneiras, áreas de livre comércio e ==acordos interinos== que levem à formação de uma ou de outra.
+>
+> 🔑 união aduaneira · área de livre comércio · acordo interino · compatibilidade
+>
+> 🪤 A banca pode excluir os acordos interinos das exigências de compatibilidade.
+>
+> 💡 União, área e o caminho até elas.
+>
+
+> **Pegadinha provável:** A banca pode excluir os acordos interinos das exigências de compatibilidade.
+
 **Palavras-chave:** gatt 1947 · união aduaneira · compatibilidade · brasil-pneus · pneus reformados · saúde pública · mercosul · composição
 
 **O que a banca cobra**
@@ -1797,6 +2377,243 @@ No contexto do ==GATT 1994==, o caso ==Brasil–Pneus== envolve a proibição de
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Com%C3%A9rcio%20Internacional%7C%7C2.3.3%20Acordo%20sobre%20Barreiras%20T%C3%A9cnicas%20ao%20Com%C3%A9rcio)
 
+**Análise artigo por artigo**
+
+**Art. 2 · OMC TBT**
+
+ARTIGO 2
+
+Preparação, Adoção and Aplicação de Regulamentos Técnicos por Instituições do Governo Central No que se refere às instituições de seu governo central:
+
+2.1 Os Membros assegurarão, a respeito de regulamentos técnicos, que os produtos importados do território de qualquer Membro recebam tratamento não menos favorável que aquele concedido aos produtos similares de origem nacional e a produtos similares originários de qualquer outro país.
+
+2.2 Os Membros assegurarão que os regulamentos técnicos não sejam elaborados, adotados ou aplicados com a finalidade ou o efeito de criar obstáculos técnicos ao comércio internacional. Para este fim, os regulamentos técnicos não serão mais restritivos ao comércio do que O necessário para realizar um ==objetivo legítimo==, tendo em conta os riscos que a não realização criaria. Tais objetivos legítimos são, inter alia: imperativos de segurança nacional; a prevenção de práticas enganosas; a proteção da saúde ou segurança humana, da saúde ou vida animal ou vegetal, ou do meio ambiente. Ao avaliar tais riscos, os elementos pertinentes a serem levados em consideração são, inter alia:
+
+a informação técnica e científica disponível, a tecnologia de processamento conexa ou os usos finais a que se destinam os produtos.
+
+2.3 Os regulamentos técnicos não serão mantidos se as circunstâncias ou objetivos que deram origem à sua adoção deixaram de existir ou se modificaram de modo a poderem ser atendidos de uma maneira menos restritiva ao comércio.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Sobre a relação entre regulamentos técnicos do governo central e os objetivos legítimos que podem justificá-los, assinale a afirmativa correta.
+>
+> - A) Não devem restringir o comércio além do necessário para realizar um objetivo legítimo, considerados os riscos de sua não realização.
+>
+> - B) Podem restringir o comércio em qualquer grau, desde que declarem perseguir um objetivo relacionado à segurança nacional.
+>
+> - C) Somente podem perseguir os objetivos legítimos expressamente listados no Acordo, cuja enumeração é taxativa.
+>
+> - D) Devem ser os menos restritivos possíveis, desconsiderando-se os riscos que a não realização do objetivo criaria.
+>
+> - E) Devem avaliar os riscos exclusivamente com base na informação científica, vedado considerar os usos finais dos produtos.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** ▸ **§ 2º** · Acordo TBT/OMC
+>
+> 📌 Os regulamentos técnicos não serão mais restritivos ao comércio ==do que o necessário para realizar um objetivo legítimo==, tendo em conta os riscos que a não realização criaria.
+>
+> 🔑 regulamento técnico · objetivo legítimo · necessidade · avaliação de riscos
+>
+> 🪤 Tratar a lista de objetivos legítimos como taxativa ou dispensar o teste de necessidade.
+>
+> 💡 Objetivo legítimo não é cheque em branco: restringe só o necessário.
+>
+
+> **Pegadinha provável:** Tratar a lista de objetivos legítimos como taxativa ou dispensar o teste de necessidade.
+
+**Art. 4 · OMC TBT**
+
+ARTIGO 4
+
+Elaboração, Adoção e Aplicação de Normas 4.1 Os Membros assegurarão que suas instituições de normalização do governo central aceitem e cumpram o ==Código de Boa Conduta== para a Elaboração, Adoção e Aplicação de Normas contido no Anexo 3 a este Acordo (doravante denominado "==Código de Boa Conduta==") . Eles tomarão as medidas razoáveis a seu alcance para assegurar que as instituições de normalização públicas locais ou não governamentais existentes em seu território, bem como as instituições de normalização regionais das quais eles ou uma ou mais instituições existentes em seu território sejam Membros, aceitem e cumpram este ==Código de Boa Conduta==. Adicionalmente, os Membros não tomarão medidas que tenham o efeito direto ou indireto de obrigar ou encorajar tais instituições de
+
+normalização a agir de forma incompatível com o ==Código de Boa Conduta==. As obrigações dos Membros, a respeito do cumprimento das disposições do ==Código de Boa Conduta== pelas instituições de normalização, se aplicarão independentemente de uma instituição de normalização ter aceito ou não o ==Código de Boa Conduta==.
+
+4.2 As instituições de normalização que tenham aceito e estejam cumprindo o ==Código de Boa Conduta== serão consideradas cumpridoras dos princípios deste Acordo pelos Membros. CONFORMIDADE COM REGULAMENTOS TÉCNICOS E NORMAS
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Quanto ao Código de Boa Conduta para a Elaboração, Adoção e Aplicação de Normas, assinale a afirmativa correta.
+>
+> - A) Os Membros devem assegurar, de forma absoluta, que as instituições não governamentais de normalização o aceitem e cumpram.
+>
+> - B) As obrigações dos Membros quanto ao seu cumprimento só se aplicam às instituições que o tenham formalmente aceitado.
+>
+> - C) Os Membros podem encorajar instituições locais a agir de forma diversa, desde que o façam apenas indiretamente.
+>
+> - D) Os Membros devem assegurar que as instituições de normalização do governo central o aceitem e cumpram.
+>
+> - E) As instituições de normalização regionais estão fora do alcance de qualquer providência a cargo dos Membros.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** ▸ **§ 1º** · Acordo TBT/OMC
+>
+> 📌 Os Membros ==assegurarão que as instituições de normalização do governo central== aceitem e cumpram o Código de Boa Conduta e tomarão medidas razoáveis quanto às locais, não governamentais e regionais.
+>
+> 🔑 Código de Boa Conduta · governo central · medidas razoáveis · normalização
+>
+> 🪤 Estender às instituições não governamentais o dever rígido que vale para as do governo central.
+>
+> 💡 Central: assegura. Local, privada ou regional: medidas razoáveis.
+>
+
+> **Pegadinha provável:** Estender às instituições não governamentais o dever rígido que vale para as do governo central.
+
+**Art. 5 · OMC TBT**
+
+ARTIGO 5
+
+Procedimentos para Avaliação de Conformidade por Instituições do Governo Central 5.1 Os Membros assegurarão que, nos casos em que seja exigida uma declaração positiva de conformidade com regulamentos técnicos ou normas, as instituições de seu governo central aplicarão as seguintes disposições a produtos originários do território de outros Membros:
+
+5.1.1 os procedimentos de avaliação de conformidade serão elaborados, adotados e aplicados de modo a conceder acesso a fornecedores de produtos similares originários dos territórios de outros Membros sob condições não menos favoráveis do que as concedidas a fornecedores de produtos similares de origem nacional ou originários de qualquer outro país, numa situação comparável; acesso implica o direito do fornecedor a uma avaliação de conformidade sob as regras do procedimento, incluindo, quando previsto por este procedimento, a possibilidade de efetuar as atividades de avaliação de conformidade no local das instalações e de receber a marca do sistema.
+
+5.1.2 os procedimentos de avaliação de conformidade não serão elaborados, adotados ou aplicados com a finalidade ou o efeito de criar obstáculos desnecessários ao comércio internacional. Isto significa, inter alia, que os procedimentos de avaliação de conformidade não deverão ser mais rigorosos ou ser aplicados mais rigorosamente do que o necessário para dar ao Membro importador confiança suficiente de que os produtos estão em conformidade com os regulamentos técnicos ou normas aplicáveis, levando em conta os riscos que a não conformidade criaria.
+
+5.2 Na implementação das disposições do parágrafo 1, os Membros assegurarão que:
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Nos procedimentos de avaliação de conformidade conduzidos por instituições do governo central, o direito de acesso assegurado a fornecedores de outros Membros
+>
+> - A) implica avaliação obrigatoriamente realizada no local das instalações, ainda que o procedimento não preveja tal possibilidade.
+>
+> - B) implica o recebimento automático da marca do sistema, independentemente do resultado e das regras do procedimento.
+>
+> - C) é concedido em condições não menos favoráveis que as nacionais, admitido tratamento pior que o dado a terceiros países.
+>
+> - D) implica avaliação sob as regras do procedimento, inclusive, se previsto, no local das instalações e com a marca do sistema.
+>
+> - E) depende de o Membro exportador conceder previamente acesso equivalente aos fornecedores do Membro importador.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5** ▸ **§ 1º** ▸ **1** · Acordo TBT/OMC
+>
+> 📌 O acesso implica o direito do fornecedor a uma avaliação de conformidade ==sob as regras do procedimento==, incluindo, quando previsto, a avaliação no local das instalações e o recebimento da marca do sistema.
+>
+> 🔑 avaliação de conformidade · acesso · fornecedores · marca do sistema
+>
+> 🪤 Apresentar a avaliação no local como sempre obrigatória, omitindo que depende de previsão no procedimento.
+>
+> 💡 Acesso é ser avaliado pelas regras; local e marca, só se previstos.
+>
+
+> **Pegadinha provável:** Apresentar a avaliação no local como sempre obrigatória, omitindo que depende de previsão no procedimento.
+
+**Art. 1 · OMC TBT**
+
+ARTIGO 1
+
+Disposições Gerais
+
+4.1 Os termos gerais para normalização e procedimentos de avaliação ãe conformidade terão normalmente o significado que lhes dão as definições adotadas pelo sistema das Nações Unidas e pelos organismos internacionais de normalização, levando em consideração seu contexto e à luz do objetivo e propósito deste Acordo.
+
+1.2 Entretanto, para os efeitos deste Acordo, o significado dos termos listados no Anexo 1 será o que ali se precisa.
+
+1.3 Todos os produtos, incluindo os industriais e agropecuários, estarão sujeitos às disposições deste Acordo.
+
+1.4 As ==especificações de compra== estabelecidas. pelos ==órgãos governamentais== para requisitos de produção e consumo de ==órgãos governamentais== não estarão sujeitas às disposições deste Acordo, mas estarão cobertas pelo Acordo de Compras Governamentais, conforme a abrangência do mesmo.
+
+1.5 As disposições deste Acordo não se aplicam a medidas sanitárias e fitossanitárias tal como definidas no Anexo A do Acordo sobre a Aplicação de Medidas Sanitárias e Fitossanitárias.
+
+1.6 Todas as referências deste Acordo a regulamentos técnicos, normas e procedimentos de avaliação de conformidade incluirão quaisquer emendas ao mesmos e quaisquer adições às regras ou aos produtos nelas referidos, exceto as emendas e adições de natureza insignificante. . REGULAMENTOS TÉCNICOS E NORMAS
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Um órgão governamental de um Membro da OMC estabelece especificações de compra relativas a requisitos para o seu próprio consumo. À luz do Acordo sobre Barreiras Técnicas ao Comércio, essas especificações
+>
+> - A) sujeitam-se a este Acordo, pois todas as especificações relativas a produtos são tratadas como regulamentos técnicos.
+>
+> - B) não se sujeitam a este Acordo, sendo cobertas pelo Acordo sobre a Aplicação de Medidas Sanitárias e Fitossanitárias.
+>
+> - C) não se sujeitam a este Acordo, sendo cobertas pelo Acordo de Compras Governamentais, conforme a abrangência deste.
+>
+> - D) sujeitam-se a este Acordo apenas quando se referirem a produtos industriais, excluídos os produtos agropecuários.
+>
+> - E) sujeitam-se simultaneamente a este Acordo e ao Acordo de Compras Governamentais, prevalecendo a regra menos restritiva.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** ▸ **§ 4º** · Acordo TBT/OMC
+>
+> 📌 As especificações de compra de órgãos governamentais para sua própria produção e consumo ==não estão sujeitas ao Acordo TBT==, ficando cobertas pelo Acordo de Compras Governamentais, conforme sua abrangência.
+>
+> 🔑 especificações de compra · órgãos governamentais · exclusão do TBT · Compras Governamentais
+>
+> 🪤 A banca tende a usar a regra de que todos os produtos se sujeitam ao Acordo para incluir também as compras do governo.
+>
+> 💡 Governo comprando para si: vai para Compras Governamentais, não para o TBT.
+>
+
+> **Pegadinha provável:** A banca tende a usar a regra de que todos os produtos se sujeitam ao Acordo para incluir também as compras do governo.
+
+**Art. 10 · OMC TBT**
+
+ARTIGO 10
+
+Informação sobre Regulamentos Técnicos, Normas e Procedimentos de Avaliação de conformidade 10.1 Cada Membro assegurará que exista um centro de informação que seja capaz de responder a todas as consultas razoáveis de outros Membros e de partes em outros Membros que estejam interessadas, bem como fornecer os documentos pertinentes, referentes:
+
+10.1.1 a qualquer ==regulamento técnico== adotado ou proposto em seu território por instituições do governo central ou instituições públicas locais, por instituições não governamentais que tenham poder legal de fazer cumprir um ==regulamento técnico==, ou por instituições regionais de normalização de que tais instituições sejam Membros ou participantes;
+
+10.1.2 a qualquer norma adotada ou proposta em seu território por instituições do governo central, instituições públicas locais, ou por instituições regionais de normalização das quais estas instituições sejam Membros ou participantes;
+
+10.1.3 a qualquer procedimento de avaliação de conformidade, ou projeto de procedimento de avaliação de conformidade, que Sejam operados em seu território por instituições do governo central ou instituições públicas locais, por instituições não governamentais que tenham poder legal de fazer cumprir um ==regulamento técnico==, ou por instituições regionais de
+
+normalização de que tais instituições sejam Membros ou participantes;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> A respeito do centro de informação que cada Membro deve assegurar, assinale a afirmativa correta.
+>
+> - A) Deve responder apenas a consultas formuladas oficialmente pelos governos de outros Membros, excluídas as partes privadas.
+>
+> - B) Deve informar somente sobre regulamentos técnicos já adotados, excluídas as propostas ainda em discussão.
+>
+> - C) Deve ser necessariamente único, sendo vedada a criação de mais de um centro por razões legais ou administrativas.
+>
+> - D) Deve prestar informações sobre regulamentos e normas, sem fornecer os documentos pertinentes aos consulentes.
+>
+> - E) Deve poder responder a consultas razoáveis de outros Membros e de partes interessadas situadas em outros Membros.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 10** ▸ **§ 1º** · Acordo TBT/OMC
+>
+> 📌 Cada Membro assegurará centro de informação capaz de responder a ==todas as consultas razoáveis de outros Membros e de partes em outros Membros== interessadas, fornecendo os documentos pertinentes.
+>
+> 🔑 centro de informação · consultas razoáveis · partes interessadas · documentos
+>
+> 🪤 Limitar o centro a consultas de governos ou a medidas já adotadas.
+>
+> 💡 Centro de informação atende governo e interessado, sobre o adotado e o proposto.
+>
+
+> **Pegadinha provável:** Limitar o centro a consultas de governos ou a medidas já adotadas.
+
+- **Art. 12 · OMC TBT** — Tratamento Especial e Diferenciado para Países . em Desenvolvimento Membros 12.1 Os Membros dispensarão tratamento diferenciado e mais favorável a paí… (1 questão)
 **Palavras-chave:** código de boa conduta · especificações de compra · órgãos governamentais · exclusão do tbt · compras governamentais · regulamento técnico · objetivo legítimo · necessidade
 
 **O que a banca cobra**
@@ -2015,6 +2832,255 @@ IX - o consumo cativo; e
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Com%C3%A9rcio%20Internacional%7C%7C2.3.5%20Acordo%20sobre%20a%20Implementa%C3%A7%C3%A3o%20do%20Artigo%20VII%20do%20Acordo%20Geral%20%E2%80%93%20Valora%C3%A7%C3%A3o%20Aduaneira)
 
+**Análise artigo por artigo**
+
+**Art. 8 · OMC Valoração**
+
+ARTIGO 8
+
+q2l 1. Na determinação do valor aduaneiro, segundo as disposições do Artigo 1, deverão ser acrescentados ao ==preço== efetivamente pago ou a pagar pelas mercadorias importadas:
+
+(a) - os seguintes elementos, na medida em que sejam suportados pelo comprador mas não estejam incluídos no ==preço== efetivamente pago ou a pagar pelas mercadorias:
+
+(i) comissões e corretagens, excetuadas as comissões de compra;
+
+(ii) o custo de embalagens e recipientes considerados, para fins aduaneiros, como formando um todo com as mercadorias em questão;
+
+(iii) o custo de embalar, compreendendo os gastos com mão-de-obra e com materiais;
+
+(b) - o valor, devidamente atribuído, dos seguintes bens e serviços, desde que fornecidos direta ou indiretamente pelo comprador, gratuitamente ou a preços reduzidos, para serem utilizados na produção e na venda para exportação das mercadorias importadas, e na medida em que tal valor não tiver sido incluído no ==preço== efetivamente pago ou a pagar:
+
+(i) materiais, componentes, partes e elementos semelhantes, incorporados às mercadorias importadas;
+
+(ii) ferramentas, matrizes, moldes e elementos semelhantes, empregados na produção das mercadorias importadas;
+
+(iii) materiais consumidos na produção das mercadorias importadas;
+
+(iv) projetos de engenharia, pesquisa e desenvolvimento, trabalhos de arte e de “design”, e planos e esboços, necessários à produção das mercadorias importadas e realizados fora do país de importação;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Quanto aos royalties e direitos de licença relacionados com as mercadorias objeto de valoração e não incluídos no preço, é correto afirmar que devem ser acrescidos quando
+>
+> - A) o comprador os pague por liberalidade, ainda que não sejam condição de venda das mercadorias.
+>
+> - B) o comprador os deva pagar diretamente ao vendedor, excluídos os pagamentos indiretos.
+>
+> - C) o vendedor os deva pagar a terceiro, mesmo sem ônus direto ou indireto para o comprador.
+>
+> - D) o comprador os deva pagar, direta ou indiretamente, como condição de venda das mercadorias.
+>
+> - E) o comprador os deva pagar após a importação, ainda que sem relação com as mercadorias valoradas.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 8** ▸ **§ 1º** ▸ **c** · Acordo de Valoração Aduaneira/OMC
+>
+> 📌 Royalties relacionados às mercadorias são acrescidos quando o comprador deva pagá-los, direta ou indiretamente, ==como condição de venda==.
+>
+> 🔑 royalties · licença · condição de venda · acréscimo
+>
+> 🪤 A banca dispensa a condição de venda ou exclui o pagamento indireto.
+>
+> 💡 Royalty entra se sem pagar não há venda.
+>
+
+> **Pegadinha provável:** A banca dispensa a condição de venda ou exclui o pagamento indireto.
+
+**Art. 1 · OMC Valoração**
+
+ARTIGO 1
+
+1. O valor aduaneiro de mercadorias importadas será o ==valor de transação==, isto é, o ==preço== efetivamente pago ou a pagar pelas mercadorias, em uma venda para exportação para o país de importação, ajustado de acordo com as disposições do Artigo 8, desde que:
+
+(a) não haja ==restrições== à cessão ou à utilização das mercadorias pelo comprador, ressalvadas as que:
+
+(i) sejam impostas ou exigidas por lei ou pela administração pública do país de importação;
+
+(ii) limitem a ==área geográfica== na qual as mercadorias podem ser revendidas; ou
+
+(iii) não afetem substancialmente o valor das mercadorias;
+
+(b) a venda ou o ==preço== não estejam sujeitos a alguma condição ou contra-prestação para a qual não se possa determinar um valor em relação às mercadorias objeto de valoração;
+
+(c) nenhuma parcela do resultado de qualquer ==revenda==, cessão ou utilização subsegiiente das mercadorias pelo comprador beneficie direta ou indiretamente o vendedor, a menos que um ajuste adequado possa ser feito, de conformidade com as disposições do Artigo 8; e (d) não haja ==vinculação== entre o comprador e o vendedor ou, se houver, que o ==valor de transação== seja aceitável para fins aduaneiros, conforme as disposições do parágrafo 2 deste Artigo.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Em uma importação entre pessoas vinculadas, a administração aduaneira passou a ter motivos para considerar que a vinculação influenciou o preço. Nessa situação, de acordo com o Acordo de Valoração Aduaneira, a administração deverá
+>
+> - A) comunicar os motivos ao importador e dar-lhe oportunidade razoável para contestar, fazendo a comunicação por escrito se ele a solicitar.
+>
+> - B) rejeitar de imediato o valor de transação, pois a existência de vinculação é motivo suficiente para considerá-lo inaceitável.
+>
+> - C) comunicar os motivos ao exportador e dar-lhe oportunidade razoável para contestar, informando o importador apenas da decisão final.
+>
+> - D) comunicar os motivos ao importador, obrigatoriamente por escrito, sem abrir oportunidade de contestação antes de afastar o valor.
+>
+> - E) aceitar o valor de transação, caso os motivos decorram de informações obtidas por meios diversos das prestadas pelo importador.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** ▸ **§ 2º** ▸ **a** · Acordo de Valoração Aduaneira/OMC
+>
+> 📌 Havendo motivos para crer que a vinculação influenciou o preço, a aduana os comunica ao importador e lhe dá ==oportunidade razoável para contestar==.
+>
+> 🔑 vinculação · preço · contraditório · importador
+>
+> 🪤 A banca afirma que a mera vinculação basta para rejeitar o valor de transação.
+>
+> 💡 Vinculou? Examina, avisa e deixa contestar.
+>
+
+> **Pegadinha provável:** A banca afirma que a mera vinculação basta para rejeitar o valor de transação.
+
+**Art. 5 · OMC Valoração**
+
+ARTIGO 5
+
+1. (a) Se as mercadorias importadas, ou mercadorias idênticas ou similares importadas, forem vendidas no país de importação no estado em que são importadas, o seu valor aduaneiro, segundo as disposições deste Artigo, basear-se-á no ==preço== unitário pelo qual as mercadorias importadas ou as mercadorias idênticas ou similares importadas, são vendidas desta forma na maior quantidade total, ao tempo da importação ou aproximadamente ao tempo da importação das mercadorias objeto de valoração, a pessoas não vinculadas àquelas de quem compram tais mercadorias, sujeito tal ==preço== às seguintes deduções:
+
+(i) as comissões usualmente pagas ou acordadas em serem pagas, ou os acréscimos usualmente efetuados a título de lucros e despesas gerais relativos a vendas em tal país de mercadorias importadas da mesma classe ou espécie;
+
+(ii) os custos usuais de transporte e seguro, bem como os custos associados, incorridos no país de importação;
+
+(iii) quando adequado, os custos e encargos referidos no parágrafo 2 do Artigo 8; e (iv) os direitos aduaneiros e outros tributos nacionais pagáveis no país de importação em razão da importação ou venda das mercadorias.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> O valor aduaneiro será apurado a partir do preço unitário de revenda, no país de importação, de mercadorias no estado em que foram importadas. Entre as deduções previstas para esse preço está
+>
+> - A) o custo de materiais fornecidos gratuitamente pelo comprador ao produtor estrangeiro.
+>
+> - B) a comissão de compra paga pelo importador a seu agente no exterior.
+>
+> - C) o lucro efetivo do exportador na venda destinada ao país de importação.
+>
+> - D) o custo usual de processamento no país de exportação, anterior ao embarque.
+>
+> - E) o custo usual de transporte e seguro incorrido no país de importação.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5** ▸ **§ 1º** ▸ **a** · Acordo de Valoração Aduaneira/OMC
+>
+> 📌 Do preço de revenda deduzem-se, entre outros, os ==custos usuais de transporte e seguro no país de importação== e os tributos devidos pela importação ou venda.
+>
+> 🔑 método dedutivo · deduções · transporte interno · seguro
+>
+> 🪤 A banca mistura os acréscimos do valor de transação com as deduções da revenda.
+>
+> 💡 Dedutivo tira o que aconteceu depois de chegar.
+>
+
+> **Pegadinha provável:** A banca mistura os acréscimos do valor de transação com as deduções da revenda.
+
+**Art. 2 · OMC Valoração**
+
+ARTIGO 2
+
+1. (a) Se o valor aduaneiro das mercadorias importadas não puder ser determinado segundo as disposições do Artigo 1, será ele o ==valor de transação== de mercadorias idênticas vendidas para exportação para o mesmo país de importação e exportadas ao mesmo tempo que as mercadorias objeto de valoração, ou em tempo aproximado;
+
+(b) Na aplicação deste Artigo será utilizado, para estabelecer o valor aduaneiro, o ==valor de transação== de mercadorias idênticas, numa venda no mesmo nível comercial e substancialmente na mesma quantidade das mercadorias objeto de valoração. Inexistindo tal venda, será utilizado o ==valor de transação== de mercadorias idênticas vendidas em um nível comercial diferente e/ou em quantidade diferente, ajustado para se levar em conta diferenças atribuíveis aos níveis comerciais e/ou às quantidades diferentes, desde que tais ajustes possam ser efetuados com base em evidência comprovada que claramente demonstre que os ajustes são razoáveis e exatos, quer conduzam a um aumento quer a uma diminuição no valor.
+
+2. Quando os custos e encargos referidos no parágrafo 2 do Artigo 8 estiverem incluídos no ==valor de transação==, este valor deverá ser ajustado para se levar em conta diferenças significativas de tais custos e encargos entre as mercadorias importadas e as idênticas às importadas, resultantes de diferenças nas distâncias e nos meios de transporte.
+
+3. Se, na aplicação deste Artigo, for encontrado mais de um ==valor de transação== de mercadorias idênticas, o mais baixo deles será o utilizado na determinação do valor aduaneiro das mercadorias importadas.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Na valoração pelo valor de transação de mercadorias idênticas, inexistindo venda no mesmo nível comercial e substancialmente na mesma quantidade das mercadorias objeto de valoração, deve-se
+>
+> - A) usar venda em nível ou quantidade diferente, com ajustes comprovadamente razoáveis e exatos, que podem aumentar ou diminuir o valor.
+>
+> - B) usar venda em nível ou quantidade diferente, com ajustes comprovadamente razoáveis e exatos, admitidos apenas se aumentarem o valor.
+>
+> - C) passar diretamente ao valor de transação de mercadorias similares, pois não se admite ajuste entre mercadorias idênticas.
+>
+> - D) usar venda em nível ou quantidade diferente, sem qualquer ajuste, desde que exportada em tempo aproximado.
+>
+> - E) usar venda em nível ou quantidade diferente, com ajustes estimados pela administração, ainda que sem evidência comprovada.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** ▸ **§ 1º** ▸ **b** · Acordo de Valoração Aduaneira/OMC
+>
+> 📌 Faltando venda idêntica em igual nível e quantidade, usa-se venda diferente com ajustes baseados em evidência comprovada, ==para mais ou para menos==.
+>
+> 🔑 mercadorias idênticas · nível comercial · quantidade · ajuste
+>
+> 🪤 A banca admite o ajuste só em um sentido ou sem prova.
+>
+> 💡 Idêntica diferente: ajusta com prova, sobe ou desce.
+>
+
+> **Pegadinha provável:** A banca admite o ajuste só em um sentido ou sem prova.
+
+**Art. 3 · OMC Valoração**
+
+ARTIGO 3
+
+í. (a) Se o valor aduaneiro das mercadorias importadas não puder ser determinado segundo as disposições dos Artigos 1 e 2, será , ele o ==valor de transação== de mercadorias similares vendidas para
+
+exportação para o mesmo país de importação e exportadas ao mesmo tempo que as mercadorias objeto de valoração, ou em tempo aproximado;
+
+(b) Na aplicação deste Artigo, será utilizado, para estabelecer o valor aduaneiro, o ==valor de transação== de mercadorias similares, numa venda no mesmo nível comercial e substancialmente na mesma quantidade que as mercadorias objeto de valoração. Inexistindo tal venda, será utilizado o ==valor de transação== de mercadorias similares vendidas em um nível comercial diferente e/ou em quantidade diferente, ajustado para se levar em conta diferenças atribuíveis aos níveis comerciais e/ou às quantidades, desde que tais ajustes possam ser efetuados com base em evidência comprovada, que claramente demonstre que os ajustes são razoáveis e exatos, quer estes conduzam a um aumento quer a uma diminuição no valor.
+
+2. Quando os custos e encargos referidos no parágrafo 2 do Artigo 8 estiverem incluídos no ==valor de transação==, este valor deverá ser ajustado para se levar em conta diferenças significativas de tais custos e encargos entre as mercadorias importadas e as similares às importadas, resultantes de diferenças nas distâncias e nos meios de transporte.
+
+3. Se, na aplicação deste Artigo, for encontrado mais de um ==valor de transação== de mercadorias similares, o mais baixo deles será utilizado na determinação do valor aduaneiro das mercadorias importadas.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Afastados os métodos anteriores, a fiscalização aplica o valor de transação de mercadorias similares e encontra três valores que atendem aos requisitos. O valor aduaneiro será determinado com base
+>
+> - A) no mais alto dos três valores de transação.
+>
+> - B) na média aritmética simples dos três valores de transação.
+>
+> - C) na média dos três valores, ponderada pelas quantidades.
+>
+> - D) no mais baixo dos três valores de transação.
+>
+> - E) no valor da operação escolhida pelo importador entre as três.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** ▸ **§ 3º** · Acordo de Valoração Aduaneira/OMC
+>
+> 📌 Encontrado mais de um valor de transação de mercadorias similares, utiliza-se ==o mais baixo deles==.
+>
+> 🔑 mercadorias similares · vários valores · menor valor · método sucessivo
+>
+> 🪤 A banca oferece a média como solução aparentemente equilibrada.
+>
+> 💡 Vários similares: vale o menor.
+>
+
+> **Pegadinha provável:** A banca oferece a média como solução aparentemente equilibrada.
+
+- **Art. 7 · OMC Valoração** — 1. Se o valor aduaneiro das mercadorias importadas não puder ser determinado com base no disposto nos Artigos 1 a 6, inclusive, tal valor será determi… (1 questão)
 **Palavras-chave:** revenda · método dedutivo · valor de transação · restrições · área geográfica · vinculação · preço · contraditório
 
 **O que a banca cobra**
@@ -2035,6 +3101,202 @@ IX - o consumo cativo; e
 ### 2.3.6 Acordo sobre Inspeção Pré-embarque
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Com%C3%A9rcio%20Internacional%7C%7C2.3.6%20Acordo%20sobre%20Inspe%C3%A7%C3%A3o%20Pr%C3%A9-embarque)
+
+**Análise artigo por artigo**
+
+**Art. 2 · OMC Inspeção Pré-Embarque**
+
+ARTIGO 2
+
+Obrigações dos Membros Usuários
+
+Não-discriminação 1. Os Membros usuários assegurarão que as atividades de inspeção pré-embarque sejam conduzidas de forma não-discriminatória e que os procedimentos e critérios adotados no desempenho das mesmas sejam objetivos e aplicados em bases iguais a todos os ==exportadores== afetados por essas atividades. Eles garantirão o desempenho uniforme da inspeção por parte de todos os inspetores de entidades de inspeção pré-embarque contratadas ou que deles receberem mandato. Exigências Governamentais 2. No desempenho das atividades de inspeção pré-embarque relacionadas a suas legislações, regulamentos e requisitos, os Membros usuários garantirão a observância do disposto no parágrafo 4 do Artigo III do GATT 1994, na medida em que seja pertinente. Local da Inspeção 3. Caberá aos Membros usuários garantir que todas as atividades de inspeção pré-embarque, incluindo a emissão de um Relatório de Liberação (Clean Report of Findings) ou de uma nota de não-emissão (note of non-issuance), sejam desempenhadas no território aduaneiro do qual as mercadorias sejam exportadas ou, caso a inspeção não possa ser 1 rica entendido que a presente disposição não obriga os Membros a permitir que entidades governamentais de outros Membros desenvolvam atividades de inspeção pré-embarque em seu território.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Em uma inspeção pré-embarque de quantidade e qualidade, os parâmetros a serem observados são
+>
+> - A) as normas internacionais pertinentes e, apenas na falta delas, as definidas pelo vendedor e pelo comprador no contrato.
+>
+> - B) as normas técnicas do Membro usuário e, na falta delas, as definidas no contrato de compra entre as partes.
+>
+> - C) as normas definidas pela entidade de inspeção e, na falta delas, as vigentes no território aduaneiro de exportação.
+>
+> - D) as normas definidas pelo vendedor e pelo comprador no contrato de compra e, na falta delas, as normas internacionais pertinentes.
+>
+> - E) as normas definidas unilateralmente pelo comprador e, na falta delas, as normas adotadas pelo Membro exportador.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** ▸ **§ 4º** · Acordo sobre Inspeção Pré-Embarque/OMC
+>
+> 📌 Quantidade e qualidade são inspecionadas conforme as normas do contrato de compra e, ==na ausência desses padrões==, conforme as normas internacionais pertinentes.
+>
+> 🔑 quantidade · qualidade · contrato de compra · normas internacionais
+>
+> 🪤 A banca tende a inverter a ordem entre o contrato e as normas internacionais.
+>
+> 💡 Primeiro o contrato, depois o mundo.
+>
+
+> **Pegadinha provável:** A banca tende a inverter a ordem entre o contrato e as normas internacionais.
+
+**Art. 4 · OMC Inspeção Pré-Embarque**
+
+ARTIGO 4
+
+Procedimentos Independentes de Exame Os Membros encorajarão as entidades de inspeção pré-embarque e os
+
+==exportadores== a solucionarem suas controvérsias mutuamente. No entanto, dois dias após a apresentação da queixa de acordo com o disposto no parágrafo 21 do Artigo 2, qualquer das partes poderá submeter a controvérsia a um exame independente. Os Membros tomarão as medidas razoáveis que estejam a seu alcance para garantir que os seguintes procedimentos sejam estabelecidos e mantidos para esse fim:
+
+(a) esses procedimentos serão administrados por uma entidade independente conjuntamente constituída por uma organização representante das entidades de inspeção pré-embarque e por uma organização representante dos ==exportadores== para os fins do presente Acordo;
+
+(b) a entidade independente mencionada no subparágrafo (a) do presente Artigo estabelecerá uma relação de peritos da seguinte maneira:
+
+(i) uma seção de membros designados por uma organização representante das entidades de inspeção pré-embarque; , (11) uma seção de membros designados por uma organização representante dos ==exportadores==; 5 Fica entendido que esta assistência técnica poderá ser prestada em bases bilaterais, plurilaterais ou multilaterais.
+
+SE)
+
+(iii) uma seção de peritos comerciais independentes, designados pela entidade independente mencionada no subparágrafo (a) do presente Artigo.
+
+A distribuição geográfica dos peritos incluídos nesta relação
+
+será feita de modo a permitir que quaisquer controvérsias
+
+relativas a esses procedimentos sejam rapidamente examinadas. A
+
+relação será elaborada dentro de um prazo de dois meses da
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Sobre a relação de peritos estabelecida pela entidade independente para o exame de controvérsias relativas à inspeção pré-embarque, assinale a afirmativa correta.
+>
+> - A) Deve ser atualizada a cada dois anos, ficar disponível ao público e ser notificada à Secretaria da OMC.
+>
+> - B) Deve ser atualizada anualmente e ter acesso restrito às partes em controvérsia e à Secretaria da OMC.
+>
+> - C) Deve ser composta exclusivamente por peritos comerciais independentes, sem indicações de exportadores ou de entidades de inspeção.
+>
+> - D) Deve ser elaborada pela Secretaria da OMC, que a distribui aos Membros e a atualiza anualmente.
+>
+> - E) Deve ser atualizada anualmente, ficar disponível ao público, ser notificada à Secretaria da OMC e distribuída a todos os Membros.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** ▸ **b** · Acordo sobre Inspeção Pré-Embarque/OMC
+>
+> 📌 A relação de peritos é ==atualizada anualmente==, pública, notificada à Secretaria da OMC e distribuída a todos os Membros.
+>
+> 🔑 relação de peritos · atualização anual · publicidade · Secretaria da OMC
+>
+> 🪤 A banca pode alterar a periodicidade ou tornar a relação sigilosa.
+>
+> 💡 Lista de peritos: anual, pública e notificada.
+>
+
+> **Pegadinha provável:** A banca pode alterar a periodicidade ou tornar a relação sigilosa.
+
+**Art. 1 · OMC Inspeção Pré-Embarque**
+
+ARTIGO 1
+
+Cobertura - Definições
+
+1. O presente Acordo será aplicado a todas as atividades de inspeção pré-embarque desempenhadas no território dos Membros, sejam elas contratadas ou determinadas pelo governo ou qualquer órgão governamental de um Membro;
+
+2. O termo "==Membro usuário==" significa um Membro cujo governo, ou qualquer órgão governamental, ==contrata== ou determina o uso de atividades de inspeção pré-embarque.
+
+3. Atividades de inspeção pré-embarque são todas as atividades relacionadas à verificação da ==qualidade==, quantidade, ==preço==, incluindo a taxa de ==câmbio== e termos financeiros, e/ou à classificação aduaneira de mercadorias a serem exportadas para o território do Membro usuário.
+
+4. O termo "entidade de inspeção pré-embarque" designa qualquer entidade contratada por, ou que recebe mandato de, um Membro para desempenhar atividades de inspeção pré-embarque.!
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Uma empresa contratada pelo governo de um Membro examina, antes do embarque, mercadorias destinadas ao território desse Membro. De acordo com o Acordo sobre Inspeção Pré-Embarque, as atividades de inspeção pré-embarque abrangem a verificação
+>
+> - A) da qualidade e da quantidade das mercadorias, ficando excluídos o preço, a taxa de câmbio e os termos financeiros da operação.
+>
+> - B) da qualidade, da quantidade e do preço das mercadorias, excluídas a taxa de câmbio e a classificação aduaneira.
+>
+> - C) da qualidade, da quantidade e do preço, incluídos a taxa de câmbio e os termos financeiros, e/ou a classificação aduaneira das mercadorias.
+>
+> - D) do preço e da classificação aduaneira das mercadorias, cabendo a verificação física apenas à aduana de importação.
+>
+> - E) da qualidade, da quantidade e do preço de mercadorias já desembarcadas no território do Membro que contratou a inspeção.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** ▸ **§ 3º** · Acordo sobre Inspeção Pré-Embarque/OMC
+>
+> 📌 A inspeção pré-embarque verifica qualidade, quantidade, preço, ==incluídos a taxa de câmbio e os termos financeiros==, e/ou a classificação aduaneira das mercadorias a exportar para o Membro usuário.
+>
+> 🔑 qualidade · preço · câmbio · classificação aduaneira
+>
+> 🪤 A banca tende a excluir o preço, o câmbio ou a classificação aduaneira, como se a inspeção fosse apenas física.
+>
+> 💡 QQPC: Qualidade, Quantidade, Preço e Classificação.
+>
+
+> **Pegadinha provável:** A banca tende a excluir o preço, o câmbio ou a classificação aduaneira, como se a inspeção fosse apenas física.
+
+**Art. 3 · OMC Inspeção Pré-Embarque**
+
+ARTIGO 3
+
+Obrigações dos Membros ==Exportadores==
+
+Não-discriminação
+
+1. Os Membros ==exportadores== assegurarão que suas leis e regulamentos que regem as atividades de inspeção pré-embarque sejam aplicadas de forma não-discriminatória. Transparência
+
+2. Os Membros ==exportadores== publicarão, sem demora, todas as leis e regulamentos aplicáveis a atividades de inspeção pré-embarque, de modo a permitir que outros governos e comerciantes tomem conhecimento dos mesmos. Assistência Técnica ,
+
+3. Os Membros ==exportadores== colocar-se-ão à disposição dos Membros usuários para, mediante solicitação destes, prestar-lhes assistência técnica visando à realização dos objetivos do presente Acordo em termos mutuamente acordados. ?
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> No tocante à transparência, o Acordo sobre Inspeção Pré-Embarque impõe aos Membros exportadores o dever de
+>
+> - A) publicar, no prazo de dois meses, as leis e regulamentos aplicáveis à inspeção pré-embarque, para conhecimento apenas de outros governos.
+>
+> - B) publicar sem demora todas as leis e regulamentos aplicáveis à inspeção pré-embarque, para conhecimento de outros governos e comerciantes.
+>
+> - C) comunicar as leis e regulamentos de inspeção pré-embarque somente aos Membros usuários que apresentarem solicitação.
+>
+> - D) publicar anualmente as leis e regulamentos aplicáveis à inspeção, de modo a informar as entidades de inspeção contratadas.
+>
+> - E) publicar sem demora apenas as leis sobre inspeção pré-embarque, dispensada a divulgação dos regulamentos correspondentes.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** ▸ **§ 2º** · Acordo sobre Inspeção Pré-Embarque/OMC
+>
+> 📌 Os Membros exportadores publicarão, ==sem demora==, todas as leis e regulamentos aplicáveis à inspeção pré-embarque.
+>
+> 🔑 Membro exportador · publicação · leis e regulamentos · transparência
+>
+> 🪤 A banca pode trocar a publicação sem demora por um prazo fixo ou por informação mediante pedido.
+>
+> 💡 Exportador publica tudo, sem demora.
+>
+
+> **Pegadinha provável:** A banca pode trocar a publicação sem demora por um prazo fixo ou por informação mediante pedido.
 
 **Palavras-chave:** qualidade · exportadores · membro exportador · preço · câmbio · classificação aduaneira · membro usuário · contrata
 
@@ -2057,6 +3319,253 @@ IX - o consumo cativo; e
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Com%C3%A9rcio%20Internacional%7C%7C2.3.7%20Acordo%20sobre%20Regras%20de%20Origem)
 
+**Análise artigo por artigo**
+
+**Art. 1 · OMC Regras de Origem**
+
+ARTIGO 1
+
+Regras de Origem 1. Para os fins das Partes I a IV deste Acordo, as regras de origem serão definidas como as leis, regulamentos e determinações administrativas de aplicação geral aplicados por qualquer Membro na determinação do ==país de origem== de mercadorias, desde que essas regras de origem não estejam relacionadas a regimes comerciais contratuais ou autônomos que prevejam a concessão de preferências tarifárias mais amplas do que os limites de aplicação do parágrafo 1 do Artigo I do GATT 1994.
+
+2. As regras de origem mencionadas no parágrafo 1 incluirão todas as regras de origem utilizadas em instrumentos não-preferenciais de política comercial, como na aplicação de: tratamento de nação mais favorecida no âmbito dos Artigos I, II, III, XI e XIII do GATT 1994; direitos antidumping e direitos compensatórias no âmbito do Artigo VI do GATT 1994; medidas de salvaguarda no âmbito do Artigo XIX do GATT 1994; exigências de marcação de origem no âmbito do Artigo IX do GATT 1994; e quaisquer restrições quantitativas discriminatórias ou quotas tarifárias. Incluirão também regras de origem usadas nas compras do setor público e estatísticas comerciais.? PARTE 11 REGIME DE APLICAÇÃO DE REGRAS DE ORIGEM
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Além das regras utilizadas em instrumentos como o tratamento de nação mais favorecida e as medidas de salvaguarda, o Acordo sobre Regras de Origem determina expressamente que também se incluem em seu alcance as regras de origem usadas
+>
+> - A) nas preferências tarifárias autônomas e nas estatísticas comerciais.
+>
+> - B) nas compras do setor público e nos regimes preferenciais contratuais.
+>
+> - C) nas áreas de livre comércio e nas uniões aduaneiras preferenciais.
+>
+> - D) nas compras do setor público e nas estatísticas comerciais.
+>
+> - E) nas estatísticas comerciais, excluídas as compras do setor público.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** ▸ **§ 2º** · Acordo sobre Regras de Origem/OMC
+>
+> 📌 O alcance do Acordo inclui as regras de origem usadas nas ==compras do setor público e estatísticas comerciais==.
+>
+> 🔑 alcance · compras públicas · estatísticas · instrumentos não preferenciais
+>
+> 🪤 A banca pode trocar compras públicas ou estatísticas por regimes preferenciais.
+>
+> 💡 Governo compra e conta: compras públicas e estatísticas entram.
+>
+
+> **Pegadinha provável:** A banca pode trocar compras públicas ou estatísticas por regimes preferenciais.
+
+**Art. 2 · OMC Regras de Origem**
+
+ARTIGO 2
+
+Disciplinas Durante o Período de Transição Até que o programa de trabalho para a ==harmonização== de regras de origem previsto na Parte IV esteja concluído, os Membros assegurarão que:
+
+(a) quando baixarem portarias de aplicação geral, as exigências
+
+a serem cumpridas sejam claramente definidas. Em particular:
+
+(i) quando for aplicado o critério de mudança de classificação tarifária, essa regra de origem, bem como quaisquer exceções a essa regra, deverão especificar
+
+à Fica entendido que a presente disposição será aplicada sem prejuízo das determinações formuladas para fins de definir a “indústria doméstica” ou “produtos similares da indústria doméstica” ou termos similares, onde quer que os mesmos se apliquem.
+
+2 dai claramente os subtítulos ou títulos da nomenclatura tarifária abrangidos pela regra;
+
+(ii) quando for aplicado o critério da percentagem ==ad valorem==, o método utilizado para calcular essa percentagem deverá também ser indicado nas regras de origem;
+
+(iii) quando for indicado o critério de operação de fabricação ou processamento, a operação que confere origem à mercadoria em questão deverá ser especificada com precisão;
+
+(Db) independentemente da medida ou instrumento de política comercial ao qual estão vinculadas, as regras de origem não sejam utilizadas como instrumentos para a consecução direta ou indireta de objetivos comerciais;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Quanto às exigências que as regras de origem podem impor durante o período de transição, é correto afirmar que elas
+>
+> - A) poderão exigir condições alheias à fabricação ou ao processamento, desde que publicadas previamente como pré-requisito para a origem.
+>
+> - B) não exigirão condições alheias à fabricação ou ao processamento, vedada a inclusão de custos indiretos no critério ad valorem.
+>
+> - C) poderão criar efeitos restritivos ao comércio internacional, desde que decorram de instrumento legítimo de política comercial.
+>
+> - D) poderão ser usadas para perseguir indiretamente objetivos comerciais, vedado apenas o uso direto com essa mesma finalidade.
+>
+> - E) não exigirão condições alheias à fabricação ou ao processamento, mas custos não ligados diretamente a estes podem integrar o critério ad valorem.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** ▸ **c** · Acordo sobre Regras de Origem/OMC
+>
+> 📌 Condições alheias à fabricação não podem ser pré-requisito de origem, ==mas custos não diretamente ligados à fabricação podem entrar no critério ad valorem==.
+>
+> 🔑 condições alheias · custos indiretos · ad valorem · efeitos restritivos
+>
+> 🪤 A banca transforma a ressalva sobre custos em proibição absoluta.
+>
+> 💡 Condição alheia não; custo indireto no ad valorem, sim.
+>
+
+> **Pegadinha provável:** A banca transforma a ressalva sobre custos em proibição absoluta.
+
+**Art. 3 · OMC Regras de Origem**
+
+ARTIGO 3
+
+Regime após o Período de Transição
+
+Levando em consideração o objetivo de todos os Membros de estabelecer regras de origem harmonizadas como resultado do programa de trabalho de ==harmonização== descrito na Parte IV, os Membros, mediante . a implementação dos resultados do programa de trabalho de ==harmonização==, assegurarão que: 3 no que se refere a solicitações feitas durante o primeiro ano após a entrada em vigor do Acordo Constitutivo da OMC, os Membros só ficarão obrigados a emitir os resultados dessas avaliações na maior brevidade possível.
+
+2+6
+
+(a) suas regras de origem sejam igualmente aplicadas para todos os fins descritos no Artigo 1 acima;
+
+(b) no âmbito de suas regras de origem, o país a ser identificado como a origem de uma determinada mercadoria seja o país onde a mercadoria em questão tenha sido produzida em sua totalidade ou, quando mais de um país estiver envolvido na produção da mercadoria, o país onde a última transformação substancial tenha sido efetuada;
+
+(c) as regras de origem que aplicarem a importações e exportações não sejam mais rigorosas do que aquelas aplicadas para determinar se uma mercadoria é nacional ou não e que as mesmas não discriminem entre outros Membros, independentemente da afiliação dos fabricantes da mercadoria em questão;
+
+(d) as regras de origem sejam administradas de forma consistente, uniforme, imparcial e razoável;
+
+(e) suas legislações, regulamentos e decisões judiciais e administrativas de aplicação geral relacionados a regras de origem sejam publicados como se estivessem sujeitos às disposições do parágrafo 1 do Artigo X do GATT 1994 e em conformidade com as mesmas;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Implementados os resultados do programa de harmonização, se mais de um país estiver envolvido na produção de uma mercadoria, deverá ser identificado como país de origem aquele onde
+>
+> - A) a maior parcela do valor agregado tenha sido incorporada.
+>
+> - B) a primeira transformação substancial tenha sido efetuada.
+>
+> - C) a última transformação substancial tenha sido efetuada.
+>
+> - D) a mercadoria tenha sido embarcada com destino ao importador.
+>
+> - E) a principal matéria-prima tenha sido originalmente obtida.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** ▸ **b** · Acordo sobre Regras de Origem/OMC
+>
+> 📌 A origem é o país de produção integral ou, havendo mais de um envolvido, o da ==última transformação substancial==.
+>
+> 🔑 origem · produção total · transformação substancial · harmonização
+>
+> 🪤 A banca troca a última transformação substancial por maior valor agregado ou primeira transformação.
+>
+> 💡 Muitos países na produção: vale quem transformou por último e de verdade.
+>
+
+> **Pegadinha provável:** A banca troca a última transformação substancial por maior valor agregado ou primeira transformação.
+
+**Art. 5 · OMC Regras de Origem**
+
+ARTIGO 5
+
+Informações e Procedimentos para Modificação e Introdução de Novas Regras de Origem 1. Cada Membro enviará ao Secretariado, 90 dias após a data de entrada em vigor do Acordo Constitutivo da OMC para si, suas regras de origem, decisões judiciais e decisões administrativas de aplicação geral relacionadas a regras de origem vigentes naquela data. Na eventualidade de alguma regra de origem não ser enviada inadvertidamente, o Membro em questão a enviará imediatamente após tomar conhecimento desse fato. As listas de informações recebidas pela Secretaria da OMC e disponíveis junto à mesma serão distribuídas aos Membros pela Secretaria da OMC.
+
+2. Durante o período mencionado no Artigo 2, os Membros que introduzirem modificações, com exceção de modificações de minimis, em suas regras de origem ou introduzirem novas regras de origem que, para os fins do presente Artigo, incluam qualquer regra de origem mencionada no parágrafo 1 e que não tenha sido enviada ao Secretariado, publicarão uma nota para esse efeito pelo menos 60 dias antes da entrada em vigor da regra modificada ou nova, de modo a permitir que partes interessadas fiquem cientes da intenção de introduzir ou modificar uma regra de origem, a menos que surjam ou ameacem surgir circunstâncias excepcionais para um Membro. Nesses casos excepcionais, o Membro publicará a regra modificada ou nova com a maior brevidade possível.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Durante o período de transição, um Membro pretende introduzir modificação não de minimis em suas regras de origem, sem que haja circunstância excepcional. Nesse caso, deverá
+>
+> - A) publicar nota a respeito pelo menos 90 dias antes da entrada em vigor da regra modificada.
+>
+> - B) publicar nota a respeito em até 60 dias depois da entrada em vigor da regra modificada.
+>
+> - C) publicar nota a respeito pelo menos 60 dias antes da entrada em vigor da regra modificada.
+>
+> - D) obter autorização do Comitê Técnico pelo menos 60 dias antes da vigência da regra modificada.
+>
+> - E) publicar nota a respeito pelo menos 150 dias antes da entrada em vigor da regra modificada.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5** ▸ **§ 2º** · Acordo sobre Regras de Origem/OMC
+>
+> 📌 Na transição, modificações não de minimis exigem nota publicada ==pelo menos 60 dias antes== da vigência, salvo circunstâncias excepcionais.
+>
+> 🔑 modificação · nota prévia · 60 dias · circunstâncias excepcionais
+>
+> 🪤 A banca troca os 60 dias da nota pelos 90 dias do envio ou pelos 150 dias da avaliação.
+>
+> 💡 Vai mudar? Avise 60 dias antes.
+>
+
+> **Pegadinha provável:** A banca troca os 60 dias da nota pelos 90 dias do envio ou pelos 150 dias da avaliação.
+
+**Art. 9 · OMC Regras de Origem**
+
+ARTIGO 9
+
+Objetivos e Princípios 1. Visando a harmonizar regras de origem e, inter alia, criar um ambiente mais previsível na condução do comércio mundial, a Conferência Ministerial desenvolverá o programa de trabalho descrito adiante juntamente com o CCA, com base nos seguintes princípios:
+
+(a) as regras de origem deverão ser igualmente aplicadas para todos os fins estabelecidos no Artigo 1;
+
+(b) as regras de origem deverão prever que o país a ser identificado como a origem de uma determinada mercadoria seja o país onde a mercadoria em questão tenha sido produzida em sua totalidade ou, quando mais de um país estiver envolvido na produção da mercadoria, o país onde a última transformação substancial tenha sido efetuada;
+
+(c) as regras de origem deverão ser objetivas, compreensíveis e previsíveis;
+
+tão
+
+(d) independentemente da medida ou instrumento ao qual possam estar vinculadas, as regras de origem não deverão ser utilizadas como instrumentos para a consecução direta ou indireta de objetivos comerciais. Não deverão, elas mesmas, criar efeitos restritivos, distorcivos ou desorganizadores do comércio internacional. Elas não implicarão exigências excessivamente rigorosas e não exigirão a observância de condições não relacionadas à fabricação ou ao processamento como um pré-requisito para a determinação do ==país de origem==. No entanto, custos não diretamente relacionados à fabricação ou ao processamento poderão ser incluídos para fins de aplicação de um critério de percentagem ==ad valorem==;
+
+(e) as regras de origem deverão ser administradas de forma consistente, uniforme, imparcial e razoável;
+
+(£) as regras de origem deverão ser coerentes;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Entre os princípios que orientam o programa de harmonização, o Acordo sobre Regras de Origem estabelece, quanto à técnica de formulação, que as regras de origem deverão
+>
+> - A) basear-se em regra negativa, admitidas regras positivas para esclarecê-la.
+>
+> - B) basear-se em regra positiva, vedado o uso de qualquer regra negativa.
+>
+> - C) combinar regras positivas e negativas, ambas como fundamento autônomo.
+>
+> - D) basear-se em regra positiva, admitidas regras negativas para esclarecê-la.
+>
+> - E) basear-se em regra negativa sempre que houver mais de um país produtor.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 9** ▸ **§ 1º** ▸ **g** · Acordo sobre Regras de Origem/OMC
+>
+> 📌 As regras de origem devem basear-se em ==regra positiva==, servindo a regra negativa apenas para esclarecê-la.
+>
+> 🔑 harmonização · regra positiva · regra negativa · princípios
+>
+> 🪤 A banca inverte as funções das regras ou proíbe totalmente a regra negativa.
+>
+> 💡 Positiva manda, negativa só explica.
+>
+
+> **Pegadinha provável:** A banca inverte as funções das regras ou proíbe totalmente a regra negativa.
+
+- **Art. 4 · OMC Regras de Origem** — Instituições 1. Estabelece-se um Comitê para Regras de Origem (denominado neste Acordo "o Comitê"), composto pelos representantes de cada um dos Membr… (1 questão)
 **Palavras-chave:** ad valorem · harmonização · definição · não preferenciais · regimes autônomos · país de origem · alcance · compras públicas
 
 **O que a banca cobra**
@@ -2078,6 +3587,255 @@ IX - o consumo cativo; e
 
 ⚪ **Questões Inéditas** · 10 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Com%C3%A9rcio%20Internacional%7C%7C2.3.8%20Acordo%20sobre%20Procedimentos%20para%20o%20Licenciamento%20de%20Importa%C3%A7%C3%B5es)
 
+**Análise artigo por artigo**
+
+**Art. 1 · OMC Licenciamento**
+
+ARTIGO 1
+
+Disposições Gerais
+
+1. Para os fins do presente Acordo, o licenciamento de importações será definido como os procedimentos administrativos utilizados na operação de regimes de licenciamento de importações que envolvem a apresentação de um ==pedido== ou de outra documentação (diferente daquela necessária para fins aduaneiros) ao órgão administrativo competente, como ==condição prévia== para a autorização de importações para o território aduaneiro do Membro importador.
+
+2. Caberá aos Membros garantir que os procedimentos administrativos utilizados para implementar regimes de licenciamento de importações estejam de acordo com as disposições do GATT 1994, inclusive as de seus anexos e protocolos, conforme interpretadas no âmbito do presente Acordo, com vistas a prevenir distorções comerciais que possam ser ocasionadas pela operação inadequada desses procedimentos, levando em consideração os objetivos de desenvolvimento econômico dos países em desenvolvimento Membros” e suas necessidades financeiras e comerciais.
+
+3. As regras sobre os procedimentos para o licenciamento de importações serão neutras em sua aplicação e administradas justa e equitativamente.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Para os fins do acordo da OMC sobre a matéria, o licenciamento de importações compreende os procedimentos administrativos que envolvem a apresentação, ao órgão competente, de
+>
+> - A) pedido ou outra documentação, inclusive a exigida para fins aduaneiros, como condição prévia para autorizar a importação.
+>
+> - B) pedido ou outra documentação, distinta da exigida para fins aduaneiros, como condição prévia para autorizar a importação.
+>
+> - C) pedido ou outra documentação, distinta da exigida para fins aduaneiros, como requisito posterior ao desembaraço da mercadoria.
+>
+> - D) declaração aduaneira, e somente ela, como condição prévia para autorizar a importação no território do Membro importador.
+>
+> - E) pedido ou outra documentação, distinta da exigida para fins aduaneiros, como condição prévia para autorizar a exportação no país de origem.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 1** ▸ **§ 1º** · Acordo sobre Licenciamento de Importações/OMC
+>
+> 📌 O licenciamento exige pedido ou documentação ==diferente daquela necessária para fins aduaneiros==, como condição prévia à autorização da importação.
+>
+> 🔑 definição · pedido · condição prévia · documentação não aduaneira
+>
+> 🪤 A banca tende a incluir a documentação aduaneira no conceito de licenciamento.
+>
+> 💡 Licença é pedido à parte: o papel da aduana não conta.
+>
+
+> **Pegadinha provável:** A banca tende a incluir a documentação aduaneira no conceito de licenciamento.
+
+**Art. 2 · OMC Licenciamento**
+
+ARTIGO 2
+
+==Licenciamento Automático== de Importações 1. O ==licenciamento automático== de importações será definido como o licenciamento de importações cujo ==pedido== de licença é aprovado em todos os casos e de acordo com o disposto no parágrafo 2(a). 4 Os procedimentos para o licenciamento de importações que exijam uma garantia sem efeitos restritivos sobre as importações serão consideradas incluídas no âmbito dos parágrafos 1 e 2 do presente Artigo.
+
+ZÃo 2. As seguintes disposições,” além daquelas previstas nos parágrafos 1 a 11 do Artigo 1 e no parágrafo 1 do presente Artigo, aplicar-se-ão aos procedimentos para o ==licenciamento automático== de importações:
+
+(a) os procedimentos para (o) ==licenciamento automático== de importações não serão administrados de modo a ter efeitos restritivos sobre importações sujeitas a ==licenciamento automático==. Considerar-se-á que os procedimentos para Oo ==licenciamento automático== terão efeitos comerciais restritivos a menos que, inter alia:
+
+(i) qualquer pessoa física, pessoa jurídica ou instituição que cumpra todas as exigências legais do Membro importador para desenvolver operações de importação envolvendo produtos sujeitos a ==licenciamento automático== seja também considerada qualificada para solicitar e obter licenças de importação;
+
+(ii) os pedidos de licença possam ser apresentados em qualquer dia útil anterior à liberação aduaneira das mercadorias em questão; .
+
+(iii) os pedidos de licença, quando apresentados de forma adequada e completa e acompanhados de todos os seus componentes, sejam imediatamente aprovados ao serem recebidos ou, no máximo, dentro de um prazo de dez dias úteis, se não for administrativamente viável aprová-los no ato de sua entrega;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> No licenciamento automático, um pedido é apresentado de forma adequada e completa, com todos os seus componentes. Para que o procedimento não seja considerado restritivo ao comércio, esse pedido deve ser aprovado
+>
+> - A) imediatamente ao ser recebido ou, se isso não for administrativamente viável, em no máximo dez dias úteis.
+>
+> - B) imediatamente ao ser recebido ou, se isso não for administrativamente viável, em no máximo vinte e um dias úteis.
+>
+> - C) em até dez dias corridos do recebimento, ainda que a aprovação no ato da entrega seja administrativamente viável.
+>
+> - D) imediatamente ao ser recebido ou, se isso não for administrativamente viável, em no máximo sessenta dias.
+>
+> - E) após a liberação aduaneira das mercadorias, no prazo máximo de dez dias úteis contados desse ato.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** ▸ **§ 2º** ▸ **a** ▸ **iii** · Acordo sobre Licenciamento de Importações/OMC
+>
+> 📌 Pedido automático completo é aprovado de imediato ou, se inviável, ==no máximo em dez dias úteis==.
+>
+> 🔑 licenciamento automático · aprovação · dez dias úteis · efeito restritivo
+>
+> 🪤 A banca pode trocar dias úteis por corridos ou importar prazos de publicação e notificação.
+>
+> 💡 Automático: na hora, ou 10 úteis.
+>
+
+> **Pegadinha provável:** A banca pode trocar dias úteis por corridos ou importar prazos de publicação e notificação.
+
+**Art. 3 · OMC Licenciamento**
+
+ARTIGO 3
+
+Licenciamento Não-Automático de Importações
+
+1. Além do disposto nos parágrafos 1 a 11 do Artigo 1, as seguintes disposições aplicar-se-ão a procedimentos não- automáticos para o 5 Um país em desenvolvimento Membro, diferente de um país em desenvolvimento Membro que seja uma Parte do Acordo sobre Procedimentos para o Licenciamento de Importações feito em 12 de abril de 1979, que tenha dificuldades específicas em relação às disposições dos subparágrafos (a)(ii) e (a)(iii) poderá, mediante notificação ao ==Comitê==, protelar a implementação desses subparágrafos durante um prazo não superior a dois anos a contar da data de entrada em vigor, para esse membro, do Acordo Constitutivo da OMC.
+
+licenciamento de importações. Os procedimentos não-automáticos para licenciamento de importações serão definidos como o licenciamento de importações que não se enquadre na ==definição== prevista no parágrafo 1 do Artigo 2.
+
+2. O licenciamento não-automático não terá efeitos comerciais restritivos ou distorcivos sobre as importações adicionais àqueles provocados pela imposição da restrição. Os procedimentos para o licenciamento não-automático corresponderão, em alcance e duração, à medida que se destinam a implementar e não envolverão uma carga administrativa maior do que aquela estritamente necessária à administração da medida em questão.
+
+3. No caso de o ilicenciamento ser necessário para fins não relacionados à implementação de restrições quantitativas, os Membros publicarão informações suficientes para que outros Membros e comerciantes fiquem cientes das bases necessárias para a concessão e/ou alocação de licenças.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Caso um Membro permita que interessados solicitem exceções ou derrogações à exigência de obter licença de importação, ele deverá
+>
+> - A) informar essa possibilidade apenas aos interessados que a solicitarem, preservando em sigilo a forma de apresentar o pedido.
+>
+> - B) publicar essa possibilidade, sendo vedado indicar as circunstâncias em que os pedidos seriam considerados.
+>
+> - C) submeter cada pedido de exceção à aprovação prévia do Comitê, que definirá a forma de sua apresentação.
+>
+> - D) publicar essa possibilidade e a forma de apresentar o pedido, indicando, na medida do possível, quando seria considerado.
+>
+> - E) publicar essa possibilidade somente para pessoas jurídicas, únicas legitimadas a pedir exceções ou derrogações.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** ▸ **§ 4º** · Acordo sobre Licenciamento de Importações/OMC
+>
+> 📌 Havendo possibilidade de exceções ou derrogações, o Membro ==incluirá esse fato nas informações publicadas==, com a forma de apresentar o pedido.
+>
+> 🔑 exceções · derrogações · publicação · não automático
+>
+> 🪤 A banca pode transformar o dever de publicar em aprovação pelo Comitê ou informação reservada.
+>
+> 💡 Abriu exceção? Publique como pedir.
+>
+
+> **Pegadinha provável:** A banca pode transformar o dever de publicar em aprovação pelo Comitê ou informação reservada.
+
+**Art. 5 · OMC Licenciamento**
+
+ARTIGO 5
+
+Notificação 1. Os Membros que instituírem procedimentos de licenciamento ou introduzirem mudanças nesses procedimentos notificarão o ==Comitê== a esse respeito num prazo de sessenta dias a contar da data de sua ==publicação==.
+
+2. As notificações sobre a instituição de regime de licenciamento de importações incluirão as seguintes informações:
+
+(a) uma relação dos produtos sujeitos a regime de licenciamento;
+
+(b) o ponto de contato para a obtenção de informações sobre requisitos para a obtenção de licenças de importação;
+
+(c) órgão(s) administrativo(s) competente(s) para a apresentação de pedidos de licenças;
+
+6 Às vezes denominados "titulares de quotas".
+
+(d) data e nome da ==publicação== na qual os procedimentos necessários para o licenciamento estão publicados;
+
+(e) uma indicação sobre se o procedimento de licenciamento é automático ou não-automático, de acordo com as definições contidas nos Artigos 2 e 3;
+
+(£) no caso dos procedimentos automáticos de licenciamento de importações, sua finalidade administrativa;
+
+(g) no caso dos procedimentos não-automáticos de licenciamento de importações, uma indicação da medida que estiver sendo implementada por meio do regime de licenciamento; e
+
+(h) duração esperada do regime de licenciamento, se for possível estimá-la com alguma probabilidade ou, não sendo possível fornecer esta informação, as razões para este fato.
+
+3. As notificações de mudanças introduzidas no regime de licenciamento de importações indicarão os elementos mencionados acima, se ocorrerem mudanças no mesmo.
+
+4. Os Membros notificarão o ==Comitê== a respeito da(s) ==publicação==(ões) na qual as informações exigidas no âmbito do parágrafo 4 do Artigo 1 serão publicadas.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Na notificação da instituição de um regime de licenciamento de importações, uma informação específica dos procedimentos automáticos é
+>
+> - A) a indicação da medida implementada por meio do regime.
+>
+> - B) o valor estimado das importações afetadas pelo regime.
+>
+> - C) a finalidade administrativa do procedimento.
+>
+> - D) a relação dos importadores já habilitados a obter licença.
+>
+> - E) a justificativa para não haver ponto de contato informativo.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5** ▸ **§ 2º** · Acordo sobre Licenciamento de Importações/OMC
+>
+> 📌 Para o regime automático, notifica-se ==sua finalidade administrativa==; para o não automático, a medida implementada.
+>
+> 🔑 notificação · automático · finalidade administrativa · Comitê
+>
+> 🪤 A banca inverte a informação exigida para o regime automático com a do não automático.
+>
+> 💡 Automático tem finalidade; não automático tem medida.
+>
+
+> **Pegadinha provável:** A banca inverte a informação exigida para o regime automático com a do não automático.
+
+**Art. 4 · OMC Licenciamento**
+
+ARTIGO 4
+
+Instituições É estabelecido, no âmbito do presente Acordo, um ==Comitê== sobre o Licenciamento de Importações composto de representantes de cada um dos Membros. O ==Comitê== elegerá seu próprio Presidente e Vice-Presidente e se reunirá sempre que necessário para dar aos Membros a oportunidade de se consultarem sobre questões relacionadas à operação do presente Acordo ou à promoção de seus objetivos.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Sobre o Comitê sobre o Licenciamento de Importações, assinale a afirmativa correta.
+>
+> - A) É composto de representantes de cada um dos Membros e elege seu próprio Presidente e Vice-Presidente.
+>
+> - B) É composto de representantes de Membros escolhidos pela Secretaria, que também designa seu Presidente.
+>
+> - C) É composto de representantes de cada um dos Membros e tem Presidente indicado pelo Conselho para o Comércio de Bens.
+>
+> - D) É composto apenas de representantes dos Membros que aplicam licenciamento e elege seu próprio Presidente.
+>
+> - E) É composto de representantes de cada um dos Membros e somente se reúne uma vez a cada dois anos.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** · Acordo sobre Licenciamento de Importações/OMC
+>
+> 📌 O Comitê tem representantes de ==cada um dos Membros==, elege seu Presidente e Vice-Presidente e se reúne sempre que necessário.
+>
+> 🔑 Comitê · composição · Presidente · reuniões
+>
+> 🪤 A banca pode confundir a frequência das reuniões com a do exame bienal.
+>
+> 💡 Todos sentam, o próprio Comitê elege, reúne quando precisar.
+>
+
+> **Pegadinha provável:** A banca pode confundir a frequência das reuniões com a do exame bienal.
+
+- **Art. 7 · OMC Licenciamento** — Exame 1. O Comitê examinará a implementação e operação do presente Acordo sempre que necessário, mas pelo menos uma vez a cada dois anos, levando : em… (1 questão)
 **Palavras-chave:** comitê · publicação · licenciamento automático · não automático · definição · pedido · condição prévia · documentação não aduaneira
 
 **O que a banca cobra**
@@ -2341,6 +4099,236 @@ Parágrafo único. Os termos "dano" e "indústria doméstica" deverão ser enten
 **Resumo teórico**
 
 O Acordo de Salvaguardas condiciona a aplicação de salvaguardas a uma ==investigação== prévia. Essa investigação deve comprovar o ==aumento das importações== e o ==prejuízo grave==, ou a ameaça de prejuízo grave, à indústria doméstica. Exige-se também o nexo causal entre as importações e o prejuízo ou a ameaça. Sem essa comprovação, a medida não pode ser adotada.
+
+**Análise artigo por artigo**
+
+**Art. 7 · OMC Salvaguardas**
+
+ARTIGO 7
+
+Duração e Revisão das Medidas de ==Salvaguarda==
+
+1. As medidas de ==salvaguarda== só serão aplicadas durante o período que seja necessário para prevenir ou remediar o ==prejuízo grave== e facilitar o ajustamento. Tal período não será superior a quatro anos, a menos que seja prorrogado nos termos do parágrafo segundo.
+
+2. O período mencionado no parágrafo primeiro poderá ser prorrogado desde que as autoridades competentes do Membro importador hajam determinado, de conformidade com os procedimentos estabelecidos nos Artigos 2, 3, 4 e 5 que a medida de ==salvaguarda== continua a ser necessária para prevenir ou remediar o ==prejuízo grave==; de que haja provas de que a indústria está em processo de ajustamento; e com a condição de que sejam observadas as disposições pertinentes dos Artigos 8 ela.
+
+3. O período total de aplicação de uma medida de ==salvaguarda==, contados o período de aplicação de qualquer medida provisória, o período de aplicação inicial e de qualquer prorrogação deste, não será superior a oito anos.
+
+4. A fim de facilitar o ajustamento, se a duração prevista de uma medida de ==salvaguarda==, notificada de conformidade com as disposições do parágrafo primeiro do Artigo 12, for superior a um ano, a medida será liberalizada progressivamente, em intervalos regulares, durante o período de aplicação. Se a duração da medida for superior a três anos, O Membro que a aplicar examinará a situação o mais tardar na metade do período de aplicação da medida e, se for o caso, suspenderá a medida ou acelerará o ritmo da liberalização. Uma medida prorrogada nos termos do parágrafo segundo não será mais restritiva do que o era ao cabo do período inicial e sua liberalização deverá prosseguir.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Um Membro notificou medida de salvaguarda com duração prevista de quatro anos. Em relação à sua liberalização e revisão, é correto afirmar que o Membro deverá
+>
+> - A) liberalizá-la progressivamente em intervalos regulares e examinar a situação somente ao término do período de aplicação.
+>
+> - B) mantê-la inalterada até a metade do período e, a partir de então, liberalizá-la integralmente em uma única etapa.
+>
+> - C) liberalizá-la progressivamente em intervalos regulares e examinar a situação o mais tardar na metade do período de aplicação.
+>
+> - D) liberalizá-la progressivamente apenas se houver prorrogação, examinando a situação ao final do primeiro ano de vigência.
+>
+> - E) examinar a situação o mais tardar na metade do período, ficando vedado acelerar o ritmo da liberalização previsto.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 7** ▸ **§ 4º** · Acordo sobre Salvaguardas/OMC
+>
+> 📌 Medida superior a um ano é liberalizada progressivamente e, se superior a três, examinada ==até a metade do período==.
+>
+> 🔑 liberalização · revisão intermediária · um ano · três anos
+>
+> 🪤 Confundir o marco de um ano da liberalização com o de três anos do exame.
+>
+> 💡 Mais de 1, libera; mais de 3, revisa no meio.
+>
+
+> **Pegadinha provável:** Confundir o marco de um ano da liberalização com o de três anos do exame.
+
+**Art. 4 · OMC Salvaguardas**
+
+ARTIGO 4
+
+Determinação de prejuízo ou ameaça de ==prejuízo grave== 1. Para fins deste Acordo:
+
+(a) entender-se-á por "==prejuízo grave=="! a deterioração geral significativa da situação de uma indústria nacional;
+
+3Ssy4
+
+(b) entender-se-á por "ameaça de ==prejuízo grave==" o ==prejuízo grave== que seja claramente iminente, de acordo com as disposições do parágrafo segundo. A determinação de existência de uma ameaça de ==prejuízo grave== será baseada em fatos e não simplesmente em alegações, conjecturas ou possibilidades remotas; e
+
+(c) para fins de determinação da existência de prejuízo ou de
+
+ameaça de prejuízo, entender-se-á por "indústria nacional" o conjunto dos produtores dos bens similares ou diretamente concorrentes que operem dentro do território de um Membro ou aqueles cuja produção conjunta de bens similares ou diretamente concorrentes constitua uma proporção substancial da produção nacional de tais bens.
+
+2. (a) No curso da ==investigação== destinada a determinar se o aumento das ==importações== tem causado ou ameaçam causar ==prejuízo grave== a uma indústria nacional nos termos do presente Acordo, as autoridades competentes avaliarão todos os fatores relevantes de caráter objetivo e quantificável que tenham relação com a situação daquela indústria, especialmente o ritmo de crescimento das importações do produto considerado bem como seu crescimento em volume, em termos absolutos e relativos; a parcela do mercado interno absorvida pelas importações em acréscimo; as alterações no nível de vendas; a produção; a produtividade; a utilização da capacidade; os lucros e perdas; e o emprego.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Para fins de aplicação de medidas de salvaguarda, a ameaça de prejuízo grave é entendida como o prejuízo grave
+>
+> - A) claramente iminente, cuja existência deve ser determinada com base em fatos, e não em simples alegações, conjecturas ou possibilidades remotas.
+>
+> - B) meramente possível, cuja existência pode ser determinada com base em alegações fundamentadas apresentadas pela indústria nacional.
+>
+> - C) claramente iminente, cuja existência pode ser presumida sempre que as importações do produto aumentarem em termos absolutos.
+>
+> - D) já consumado, cuja existência deve ser demonstrada pela deterioração geral significativa da situação da indústria nacional.
+>
+> - E) provável no longo prazo, cuja existência deve ser determinada com base em projeções e conjecturas economicamente razoáveis.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** ▸ **§ 1º** ▸ **b** · Acordo sobre Salvaguardas/OMC
+>
+> 📌 Ameaça de prejuízo grave é o prejuízo grave ==claramente iminente==, determinado com base em fatos.
+>
+> 🔑 ameaça · prejuízo grave · iminência · fatos
+>
+> 🪤 Trocar iminência clara por mera possibilidade ou admitir alegações como prova.
+>
+> 💡 Ameaça: iminente e com fato, nunca com palpite.
+>
+
+> **Pegadinha provável:** Trocar iminência clara por mera possibilidade ou admitir alegações como prova.
+
+**Art. 2 · OMC Salvaguardas**
+
+ARTIGO 2
+
+Condições 1. Um Membro! só poderá aplicar uma medida de ==salvaguarda== a um produto após haver determinado, de conformidade com as disposições enunciadas abaixo, que as ==importações== daquele produto em seu território tenham aumentado em quantidades tais, seja em termos absolutos seja em proporção à produção nacional, e ocorram em condições tais que causam ou ameaçam causar ==prejuízo grave== ao setor nacional que produz bens similares ou diretamente concorrentes. Hyma união aduaneira poderá aplicar medida de salvaguarda como entidade única ou em nome de um Estado-membro. Quando a união aduaneira aplicar medida de salvaguarda como entidade única, todas as exigências para a determinação de existência ou ameaça de prejuízo grave nos termos do presente Acordo se basecarão nas condições vigentes na união aduaneira considerada em seu conjunto. Quando for aplicada medida de salvaguarda em nome de um Estado-membro, todas as exigências para a determinação de existência ou ameaça de prejuízo grave se basearão nas condições vigentes naquele Estado-membro, e a medida se limitará àquele Estado-membro. Nenhuma disposição do presente Acordo prejulgará a interpretação da relação que existe entre o Artigo XIX e o parágrafo 8 do artigo XXIV do GATT 1994.
+
+8S3 2. Medidas de ==salvaguarda== serão aplicadas ao produto importado independentemente de sua procedência.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Uma união aduaneira, Membro da OMC ou integrada por Membros, pretende aplicar medida de salvaguarda em nome de apenas um de seus Estados-membros. Nessa hipótese, é correto afirmar que
+>
+> - A) as exigências para determinar o prejuízo grave ou sua ameaça se baseiam nas condições da união como um todo, limitando-se a medida àquele Estado.
+>
+> - B) as exigências para determinar o prejuízo grave ou sua ameaça se baseiam nas condições daquele Estado, estendendo-se a medida a toda a união.
+>
+> - C) as exigências para determinar o prejuízo grave ou sua ameaça se baseiam nas condições daquele Estado-membro, ao qual a medida se limitará.
+>
+> - D) a união não pode agir em nome de um Estado-membro, devendo sempre aplicar a medida de salvaguarda como uma entidade única.
+>
+> - E) as exigências para determinar o prejuízo grave ou sua ameaça podem se basear, à escolha da união, nas condições do Estado ou do conjunto.
+>
+> **Gabarito:** C
+>
+> **Resolução**
+>
+> ⚖️ **Art. 2** ▸ **§ 1º** · Acordo sobre Salvaguardas/OMC
+>
+> 📌 Na salvaguarda aplicada pela união aduaneira em nome de um Estado-membro, a análise considera as condições desse Estado e a medida ==se limita a ele==.
+>
+> 🔑 união aduaneira · Estado-membro · prejuízo grave · abrangência
+>
+> 🪤 Misturar o regime da entidade única com o da aplicação em nome de um Estado-membro.
+>
+> 💡 Em nome de um, analisa um e atinge um.
+>
+
+> **Pegadinha provável:** Misturar o regime da entidade única com o da aplicação em nome de um Estado-membro.
+
+**Art. 5 · OMC Salvaguardas**
+
+ARTIGO 5
+
+Aplicação de Medidas de ==Salvaguarda==
+
+1. As medidas de ==salvaguarda== só serão aplicadas na proporção necessária para prevenir ou remediar ==prejuízo grave== e facilitar o ajustamento. Se é utilizada restrição quantitativa, tal medida não reduzirá a quantidade das ==importações== abaixo do nível de um período recente, que corresponderá à média das importações efetuadas nos três últimos anos representativos para os quais se disponha de estatísticas, a menos que se demonstre claramente a necessidade de se estabelecer um nível diferente para prevenir ou remediar o prejuízo grave. Os Membros deverão escolher as medidas que mais convenham à consecução daqueles objetivos.
+
+3ss
+
+2. (a) Nos casos em que seja distribuída uma quota entre países supridores, o Membro que aplica as restrições poderá buscar um acordo quanto à distribuição das parcelas da quota com todos os demais Membros que tenham um interesse substancial no suprimento do produto em questão. Nos casos em que tal método não seja razoavelmente factível, o Membro interessado atribuirá aos Membros que tenham um interesse substancial no suprimento do produto parcelas baseadas nas proporções da quantidade ou valor totais das ==importações== do produto efetuadas por tais Membros durante um período representativo anterior, levando devidamente em conta quaisquer fatores especiais que possam ter afetado ou estar afetando o comércio desse produto.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Caso um Membro utilize restrição quantitativa como medida de salvaguarda, sem demonstrar claramente a necessidade de nível diferente, a quantidade das importações não poderá ser reduzida abaixo
+>
+> - A) da média das importações realizadas nos cinco últimos anos representativos para os quais se disponha de estatísticas.
+>
+> - B) da média das importações realizadas nos três últimos anos representativos para os quais se disponha de estatísticas.
+>
+> - C) do volume importado no último ano representativo anterior à abertura da investigação de salvaguarda.
+>
+> - D) da menor quantidade anual importada nos três últimos anos representativos para os quais haja estatísticas.
+>
+> - E) da média das importações realizadas nos três anos civis de menor volume da última década estatística.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 5** ▸ **§ 1º** · Acordo sobre Salvaguardas/OMC
+>
+> 📌 A restrição quantitativa não reduz as importações abaixo da ==média dos três últimos anos representativos==, salvo necessidade claramente demonstrada.
+>
+> 🔑 restrição quantitativa · piso · média · anos representativos
+>
+> 🪤 Trocar três anos por cinco ou a média pelo último ano.
+>
+> 💡 Cota tem piso: média de três.
+>
+
+> **Pegadinha provável:** Trocar três anos por cinco ou a média pelo último ano.
+
+**Art. 6 · OMC Salvaguardas**
+
+ARTIGO 6
+
+Medidas de ==Salvaguarda== Provisórias
+
+Em circunstâncias críticas, em que qualquer demora acarretaria dano difícil de reparar, poderá ser adotada medida de ==salvaguarda== provisória em decorrência de determinação preliminar da existência de provas claras de que o aumento das ==importações== tem causado ou ameaça causar ==prejuízo grave==. A duração da medida provisória não excederá 200 dias e durante esse período se cumprirão as exigências pertinentes dos Artigos 2 a 7 e 12. As medidas dessa natureza deverão assumir a forma de aumentos nos impostos de importação, que serão prontamente , reembolsados se na investigação posterior a que se refere o parágrafo segundo do Artigo 4 não fique determinado que o aumento das importações haja causado ou ameaçado causar prejuízo grave a uma indústria nacional. Contar-se-á como parte do período inicial e das prorrogações a que se referem os parágrafos 1, 2 e 3 do Artigo 7 a duração dessas medidas
+
+provisórias.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Acerca da medida de salvaguarda provisória, adotada em circunstâncias críticas, assinale a afirmativa correta.
+>
+> - A) Assume a forma de restrição quantitativa, não excede 200 dias e sua duração é computada no período inicial e nas prorrogações.
+>
+> - B) Assume a forma de aumento do imposto de importação, não excede 200 dias e sua duração é excluída do período inicial da medida.
+>
+> - C) Assume a forma de aumento do imposto de importação, não excede 120 dias e sua duração é computada no período inicial da medida.
+>
+> - D) Assume a forma de aumento do imposto de importação, não excede 200 dias e sua duração é computada no período inicial e nas prorrogações.
+>
+> - E) Assume a forma de aumento do imposto de importação, dispensa determinação preliminar e não excede o prazo máximo de 200 dias.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 6** · Acordo sobre Salvaguardas/OMC
+>
+> 📌 A salvaguarda provisória é aumento de imposto de importação por até ==200 dias==, computados no período total.
+>
+> 🔑 provisória · imposto de importação · 200 dias · determinação preliminar
+>
+> 🪤 Admitir cota como medida provisória ou excluir seu prazo da duração total.
+>
+> 💡 Provisória: só imposto, até 200, e conta.
+>
+
+> **Pegadinha provável:** Admitir cota como medida provisória ou excluir seu prazo da duração total.
 
 **Palavras-chave:** prejuízo grave · salvaguarda · nexo causal · investigação · importações · indústria doméstica · processo investigativo · união aduaneira
 
@@ -2713,6 +4701,190 @@ O ==Órgão de Apelação== da OMC está paralisado desde 2019 e não emite deci
 |---|---|---|
 | Rodada Doha | OMC | Há impasse; busca aprimorar as disciplinas de antidumping e subsídios, preservando seus conceitos básicos |
 | Acordo MERCOSUL-União Europeia | Entre os blocos | Não é iniciativa no âmbito da OMC |
+
+**Análise artigo por artigo**
+
+**Art. 9 · Acordo OMC**
+
+ARTIGO IX
+
+Processo Decisório
+
+ER] 1. A OMC continuará Ê prática de processo decisório de consenso seguida pelo GATT 1947 1). salvo disposição em contrário, quando não for possível adotar uma decisão por consenso, a matéria em questão será decidida por votação. Nas reuniões da ==Conferência Ministerial== e do Conselho Geral, cada Membro da OMC terá um voto. Quando as Comunidades Européias exercerem seu direito de voto, terão o número de votos correspondente ao número de seus Estados- membros (2) que são Membros da OMC. As Decisões da ==Conferência Ministerial== e do Conselho Geral serão tomadas por maioria de votos, salvo disposição em contrário do presente Acordo ou do Acordo Multilateral de Comércio pertinentes (3 .
+
+2. A ==Conferência Ministerial== e o Conselho Geral terão autoridade exclusiva para adotar interpretações do presente Acordo e dos Acordos Multilaterais de Comércio. No caso de uma interpretação de um Acordo Multilateral de Comércio do Anexo 1, a ==Conferência Ministerial== e o Conselho Geral exercerão sua autoridade com base em uma recomendação do Conselho responsável pela funcionamento do Acordo em questão. A decisão de adotar uma interpretação será tomada por maioria de três- quartos dos Membros. O presente parágrafo não será utilizado de maneira a prejudicar as disposições de alteração do Artigo X.
+
+3. Em circunstâncias excepcionais, a ==Conferência Ministerial== poderá decidir a derrogação de uma obrigação de um Membro em virtude do presente Acordo ou de quaisquer dos Acordos Multilaterais de Comércio, desde que tal decisão seja tomada por três-quartos (4) gos Membros, salvo disposição em contrário no presente parágrafo.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Diante de divergências persistentes entre Membros sobre o alcance de uma regra de um Acordo Multilateral de Comércio do Anexo 1, cogita-se que a própria OMC adote uma interpretação da norma. Nesse caso, a decisão
+>
+> - A) compete exclusivamente ao Conselho responsável pelo Acordo, após recomendação do Conselho Geral, por maioria de três quartos dos Membros.
+>
+> - B) compete exclusivamente à Conferência Ministerial e ao Conselho Geral, com base em recomendação do Conselho responsável pelo Acordo, por três quartos dos Membros.
+>
+> - C) compete exclusivamente à Conferência Ministerial e ao Conselho Geral, com base em recomendação do Conselho responsável pelo Acordo, por dois terços dos Membros.
+>
+> - D) compete ao órgão de Solução de Controvérsias, com base em recomendação do Conselho responsável pelo Acordo, por consenso entre os Membros.
+>
+> - E) compete exclusivamente à Conferência Ministerial, vedada a atuação do Conselho Geral, com base em parecer do Secretariado, por maioria simples dos Membros.
+>
+> **Gabarito:** B
+>
+> **Resolução**
+>
+> ⚖️ **Art. 9** ▸ **§ 2º** · Acordo Constitutivo da OMC
+>
+> 📌 A Conferência Ministerial e o Conselho Geral têm autoridade exclusiva para adotar interpretações, exigida a maioria de ==três quartos dos Membros==.
+>
+> 🔑 interpretação · autoridade exclusiva · recomendação do Conselho · três quartos
+>
+> 🪤 Atribuir a interpretação autêntica ao órgão de Solução de Controvérsias ou trocar três quartos por dois terços.
+>
+> 💡 Interpretar: CM ou CG decidem, Conselho setorial recomenda, 3/4 aprovam.
+>
+
+> **Pegadinha provável:** Atribuir a interpretação autêntica ao órgão de Solução de Controvérsias ou trocar três quartos por dois terços.
+
+**Art. 10 · Acordo OMC**
+
+ARTIGO X
+
+Alterações
+
+1. Qualquer Membro da OMC poderá propor a alteração das disposições do presente Acordo ou dos Acordos Multilaterais de Comércio no Anexo 1 mediante apresentação de tal proposta à ==Conferência Ministerial==. Os Conselhos listados no parágrafo 5 do Artigo IV poderão também apresentar à ==Conferência Ministerial== propostas de alteração de disposições dos Acordos Multilaterais de Comércio do Anexo 1 cujo funcionamento supervisionam. Exceto se ==Conferência Ministerial== decidir por período mais longo, no período de 90 dias após a apresentação formal de proposta à Conferência Ministerial, qualquer decisão da Conferência Ministerial de apresentar proposta de alteração aos Membros para sua aceitação deverá ser adotada por consenso. Salvo aplicação do disposto nos parágrafos 2, 5 ou 6, tal decisão da Conferência Ministerial deverá especificar se se aplicam as disposições dos parágrafos 3 ou 4. Caso se alcance o consenso, à Conferência Ministerial apresentará prontamente a proposta de alteração aos Membros para aceitação. Caso não se alcance consenso na reunião da Conferência Ministerial dentro do período estabelecido, a Conferência Ministerial decidirá por maioria de dois-terços dos Membros quanto à apresentação da proposta aos Membros para aceitação. Exceto disposto nos parágrafos 2, 5 e 6, as disposições do parágrafo 3 se aplicarão à alteração proposta, a menos que a Conferência Ministerial decida por maioria de três-quartos dos Membros que o disposto no parágrafo 4 será aplicado.
+
+2. As alterações das disposições do presente Artigo e das disposições dos seguintes Artigos somente serão efetuadas com a aceitação de todos os Membros:
+
+Artigo IX do presente Acordo;
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Um Membro apresentou formalmente à Conferência Ministerial proposta de alteração de um Acordo Multilateral de Comércio do Anexo 1, mas não se alcançou consenso, no período estabelecido, para submetê-la à aceitação dos Membros. Nessa situação, a Conferência Ministerial
+>
+> - A) deverá arquivar a proposta, pois a sua apresentação aos Membros para aceitação depende necessariamente de consenso.
+>
+> - B) decidirá por maioria simples dos Membros se a proposta será apresentada aos Membros para aceitação.
+>
+> - C) decidirá por unanimidade dos Membros se a proposta será apresentada aos Membros para aceitação.
+>
+> - D) decidirá por maioria de dois terços dos Membros se a proposta será apresentada aos Membros para aceitação.
+>
+> - E) remeterá a proposta ao Conselho Geral, que a aprovará em definitivo por três quartos dos Membros, dispensada a aceitação.
+>
+> **Gabarito:** D
+>
+> **Resolução**
+>
+> ⚖️ **Art. 10** ▸ **§ 1º** · Acordo Constitutivo da OMC
+>
+> 📌 Frustrado o consenso no período fixado, a Conferência Ministerial decide por ==maioria de dois terços dos Membros== sobre submeter a alteração à aceitação.
+>
+> 🔑 alteração · consenso · dois terços · aceitação
+>
+> 🪤 Afirmar que a ausência de consenso bloqueia definitivamente a proposta de alteração.
+>
+> 💡 Emenda: primeiro consenso; travou, vota com 2/3.
+>
+
+> **Pegadinha provável:** Afirmar que a ausência de consenso bloqueia definitivamente a proposta de alteração.
+
+**Art. 3 · Acordo OMC**
+
+ARTIGO III
+
+Funções da OMC 1. A OMC facilitará a aplicação, administração e funcionamento do presente Acordo e dos Acordos Comerciais Multilaterais e promoverá a consecução de seus objetivos, e constituirá também o quadro jurídico . para a aplicação, administração e funcionamento dos Acordos Comerciais Plurilaterais.
+
+2. A OMC será o foro para as negociações entre seus Membros acerca de suas relações comerciais multilaterais em assuntos tratados no quadro dos acordos incluídos nos Anexos ao presente Acordo. A OMC poderá também servir de foro para ulteriores negociações entre seus Membros acerca de suas relações comerciais multilaterais, e de quadro jurídico para a aplicação dos resultados dessas negociações, segundo decida a ==Conferência Ministerial==.
+
+> 3. A OMC administrará o Entendimento relativo às mnormas e procedimentos que regem a ==solução de controvérsias== (denominado a seguir "Entendimento sobre ==Solução de Controvérsias==" ou "ESC!) que figura no Anexo 2 do presente Acordo.
+
+4. A OMC administrará o Mecanismo de Exame das Políticas Comerciais (denominado a seguir '"TPRM'!) estabelecido no Anexo 3 do presente Acordo.
+
+5. Com o objetivo de alcançar uma maior coerência na formulação das políticas econômicas em escala mundial, a OMC cooperará, no que couber, com o Fundo Monetário Internacional e com o Banco Internacional de Reconstrução e Desenvolvimento e com os órgãos a eles afiliados.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> No debate sobre a capacidade da OMC de responder a novos temas do comércio internacional, é correto afirmar, quanto à sua função negociadora, que a Organização
+>
+> - A) poderá servir de foro para ulteriores negociações sobre relações comerciais multilaterais entre os Membros, segundo decida a Conferência Ministerial.
+>
+> - B) está impedida de servir de foro para negociações que ultrapassem os assuntos já tratados nos acordos incluídos em seus Anexos.
+>
+> - C) poderá servir de foro para ulteriores negociações sobre relações comerciais multilaterais entre os Membros, segundo decida o Fundo Monetário Internacional.
+>
+> - D) deverá servir de foro para ulteriores negociações sobre relações comerciais multilaterais sempre que um único Membro assim o requerer.
+>
+> - E) poderá servir de foro para ulteriores negociações, mas sem constituir quadro jurídico para a aplicação dos resultados que delas decorram.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Art. 3** ▸ **§ 2º** · Acordo Constitutivo da OMC
+>
+> 📌 A OMC poderá servir de foro para ulteriores negociações multilaterais e de quadro jurídico para aplicar seus resultados, ==segundo decida a Conferência Ministerial==.
+>
+> 🔑 foro negociador · ulteriores negociações · Conferência Ministerial · quadro jurídico
+>
+> 🪤 Sustentar que o mandato negociador está limitado aos temas já previstos nos acordos vigentes.
+>
+> 💡 Tema novo pode entrar, se a Ministerial decidir.
+>
+
+> **Pegadinha provável:** Sustentar que o mandato negociador está limitado aos temas já previstos nos acordos vigentes.
+
+**Art. 4 · Acordo OMC**
+
+ARTIGO IV
+
+Estrutura da OMC 1. Estabelecer-se-á uma ==Conferência Ministerial==, composta por representantes de todos os Membros, que se reunirá ao menos uma vez cada dois anos. A ==Conferência Ministerial== desempenhará as funções da OMC e adotará as disposições necessárias para tais fins. A ==Conferência Ministerial== terá a faculdade de adotar decisões sobre todos os assuntos compreendidos no âmbito de qualquer dos Acordos Comerciais Multilaterais, caso assim o solicite um Membro, em conformidade com o estipulado especificamente em matéria de adoção de decisões no presente Acordo e no Acordo Comercial Multilateral relevante.
+
+2. Estabelecer-se-á um Conselho Geral, composto por representantes de todos os Membros, que se reunirá quando cabível. Nos intervalos entre reuniões da ==Conferência Ministerial==, o Conselho Geral desempenhará as funções da Conferência. O Conselho Geral cumprirá igualmente as funções que se lhe atribuam no presente Acordo. (9) Conselho Geral estabelecerá suas regras de procedimento e aprovará aos dos Comitês previstos no parágrafo 7.
+
+3. O Conselho Geral se reunirá quando couber para desempenhar as funções do órgão de ==Solução de Controvérsias== estabelecido no Entendimento sobre ==Solução de Controvérsias==. O órgão de ==Solução de Controvérsias== poderá ter seu próprio presidente, e estabelecerá as regras de procedimento que considere necessárias para o cumprimento de tais funções.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Considerando que a Conferência Ministerial não funciona de modo permanente, a estrutura da OMC assegura a continuidade decisória ao prever que
+>
+> - A) o Conselho Geral, composto por representantes eleitos de parte dos Membros, desempenha as funções da Conferência nos intervalos entre as reuniões desta.
+>
+> - B) o Conselho para o Comércio de Bens, composto por representantes dos Membros, desempenha as funções da Conferência nos intervalos entre as reuniões desta.
+>
+> - C) o órgão de Exame das Políticas Comerciais, com presidente próprio, desempenha as funções da Conferência nos intervalos entre as reuniões desta.
+>
+> - D) a Conferência Ministerial deve reunir-se ao menos uma vez por ano, vedado ao Conselho Geral exercer as suas funções nos respectivos intervalos.
+>
+> - E) o Conselho Geral, composto por representantes de todos os Membros, desempenha as funções da Conferência nos intervalos entre as reuniões desta.
+>
+> **Gabarito:** E
+>
+> **Resolução**
+>
+> ⚖️ **Art. 4** ▸ **§ 2º** · Acordo Constitutivo da OMC
+>
+> 📌 Nos intervalos entre as reuniões da Conferência Ministerial, suas funções são desempenhadas pelo ==Conselho Geral==, composto por todos os Membros.
+>
+> 🔑 Conselho Geral · Conferência Ministerial · intervalos · dois anos
+>
+> 🪤 Trocar o Conselho Geral por um conselho setorial ou apresentá-lo como órgão de composição restrita.
+>
+> 💡 Ministerial a cada 2 anos; no meio, manda o Geral.
+>
+
+> **Pegadinha provável:** Trocar o Conselho Geral por um conselho setorial ou apresentá-lo como órgão de composição restrita.
 
 **Palavras-chave:** órgão de apelação · solução de controvérsias · brasil · rodada de doha · conferência ministerial · mercosul-união europeia · entre os blocos · reforma da omc
 
