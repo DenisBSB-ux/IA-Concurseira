@@ -29,7 +29,7 @@ for k, f in D.items():
     if f.get('nota_revisao'): secs[0]['peg'] = plano(f['nota_revisao'])
     tit = titulo_item(k); titulos[k] = tit
     # o pop-up lê d.fontes.map(...) para o rodapé "Síntese própria; fontes:": sem o campo a ficha não abre (ficava em "Carregando…")
-    fichas[k] = {'titulo': tit, 'secs': secs, 'fontes': [['Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 30/12/2026', '']]}
+    fichas[k] = {'titulo': tit, 'secs': secs, 'fontes': (f.get('fontes') or [['Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 30/12/2026', '']])}
 open(os.path.join(RAIZ, 'js', 'doutrina-ci.js'), 'w', encoding='utf-8').write(
     '/* Teoria de Comércio Internacional (edital RFB, matéria 14): resumo, tabelas comparativas e checklist por item (gerado por tools/gerar_doutrina_ci.py a partir de tools/apostila_cirfb_dados.json).\n   Carregado só ao abrir o pop-up (o mapa assunto -> ficha fica em js/teoria.js, bloco CI_BLOCO). */\nconst DOUTRINA_CI = ' + json.dumps(fichas, ensure_ascii=False, indent=1) + ';\n')
 bloco = '''/* CI_BLOCO:INI (gerado por tools/gerar_doutrina_ci.py) */

@@ -42,6 +42,60 @@ const DOUTRINA_CI = {
    ]
   ]
  },
+ "1.2": {
+  "titulo": "Demanda e oferta; deslocamentos das curvas de demanda e oferta",
+  "secs": [
+   {
+    "titulo": "Resumo teórico",
+    "lei": [
+     "Em economias abertas, o trilema da macroeconomia aberta indica que é impossível ter ao mesmo tempo câmbio fixo, livre movimento de capitais e política monetária independente. No Brasil, o câmbio flutuante, adotado em 1999, ajuda a equilibrar as contas externas e absorve parte dos ajustes a choques internos e externos, mas aumenta a volatilidade. A desvalorização pressiona a inflação, e a valorização é vista como prejudicial às exportações e à indústria. Por isso surgem intervenções cambiais, no mercado à vista e no de derivativos, como o swap cambial. O governo também usa controles de capitais, com instrumentos como alíquota de IOF, prazos e montantes. Intervir pode gerar distorções, alterando incentivos e reduzindo a eficiência."
+    ]
+   },
+   {
+    "titulo": "Câmbio flutuante e atuação governamental",
+    "lei": [
+     "Aspecto · Característica",
+     "Ajuste externo no flutuante: Atua como mecanismo autorregulador das contas externas",
+     "Ajuste no câmbio fixo: Recai totalmente sobre outras variáveis, como juros, produtividade e emprego",
+     "Desvalorização da moeda nacional: Provoca pressões inflacionárias",
+     "Valorização da moeda nacional: Considerada prejudicial às exportações e à indústria nacional",
+     "Intervenções (objetivo declarado desde 1999): Prover liquidez e acumular reservas, sem influenciar nível ou tendência do câmbio",
+     "Controles de capitais: Obstáculos ou relaxamentos à entrada e à saída, e estímulo à entrada"
+    ]
+   },
+   {
+    "titulo": "Mercado de câmbio e instrumentos no Brasil",
+    "lei": [
+     "Conceito · Descrição",
+     "Mercado primário (varejo): Transações entre residentes e não residentes; altera o estoque de moeda estrangeira em posse de residentes",
+     "Mercado secundário (interbancário): Operações entre bancos com moeda originada no primário; não altera esse estoque",
+     "Swap cambial (BCB comprado no contrato): Ativo em taxa DI e passivo em variação cambial: equivale a estar vendido em dólares",
+     "Swap cambial reverso (BCB vende o contrato): BCB ativo em variação cambial e passivo em taxa de juros",
+     "Posição de câmbio comprada dos bancos: Contratos de compra excedem os de venda",
+     "Posição de câmbio vendida dos bancos: Contratos de venda excedem os de compra"
+    ]
+   },
+   {
+    "titulo": "Checklist de fixação",
+    "lei": [
+     "O trilema impede combinar câmbio fixo, livre mobilidade de capitais e política monetária independente.",
+     "No câmbio flutuante, a taxa é definida primordialmente por oferta e demanda, e a volatilidade aumenta.",
+     "O Banco Central do Brasil pode intervir tanto no mercado à vista quanto no de derivativos cambiais.",
+     "Se a contenção da valorização do real for percebida como temporária, isso reforça a atratividade do país para a entrada de capitais.",
+     "Fluxos de capitais para emergentes aumentaram em períodos de juros baixos nas economias avançadas e baixa aversão ao risco.",
+     "O fluxo cambial (câmbio contratado) exclui contratos interbancários, intervenções e operações externas do BCB.",
+     "As contrapartidas do fluxo cambial são a variação da posição dos bancos comerciais e as intervenções do BCB.",
+     "O cupom cambial representa o diferencial entre a taxa de juros DI e a variação cambial."
+    ]
+   }
+  ],
+  "fontes": [
+   [
+    "IPEA: intervenções do Banco Central e controles de capitais, 1999 a 2012",
+    "https://repositorio.ipea.gov.br/bitstreams/b8807714-de78-47e9-9003-e96df115642d/download"
+   ]
+  ]
+ },
  "1.3": {
   "titulo": "Elasticidades da demanda e da oferta",
   "secs": [
@@ -496,6 +550,58 @@ const DOUTRINA_CI = {
    ]
   ]
  },
+ "2.2.3.6": {
+  "titulo": "2.2.3.6",
+  "secs": [
+   {
+    "titulo": "Resumo teórico",
+    "lei": [
+     "O Regime de Origem MERCOSUL (ROM) define as normas para qualificar o produto originário, emitir a prova de origem, realizar verificação e controle e aplicar sanções. São originários os produtos totalmente obtidos nos Estados Partes, os elaborados exclusivamente com materiais originários e os que, usando materiais não originários, cumpram as condições de processamento suficiente. Operações simples, como embalagem ou montagem apenas com insumos não originários, não conferem origem. Há acumulação intra-MERCOSUL e, sob condições, com materiais de países andinos. Para obter a preferência tarifária, exigem-se expedição direta e prova de origem, que pode ser um certificado de origem, uma declaração de origem (autocertificação) ou a combinação de ambos, conforme escolha do Estado Parte exportador."
+    ]
+   },
+   {
+    "titulo": "Modalidades e documentos de origem",
+    "lei": [
+     "Documento · Características",
+     "Certificado de origem: Emissão a cargo das autoridades competentes, que podem delegá-la a organismos públicos ou entidades de classe em nível superior",
+     "Declaração de origem (autocertificação): Preenchida pelo exportador ou produtor do Estado Parte exportador, em fatura ou outro documento assinado, com informações mínimas",
+     "Declaração Juramentada de Origem (DJO): Assinada pelo produtor final; indica características, componentes e processos de elaboração e demonstra o cumprimento do ROM",
+     "Declaração de necessidade: Emitida por autoridade governamental em casos excepcionais de uso de materiais não originários; acompanha o certificado"
+    ]
+   },
+   {
+    "titulo": "Tratamento de itens na determinação da origem",
+    "lei": [
+     "Item · Regra",
+     "Materiais indiretos (ex.: combustível, ferramentas, lubrificantes): Não são levados em conta",
+     "Contêineres e embalagens exclusivamente para transporte: Não são levados em conta",
+     "Embalagens de varejo classificadas com o produto: Ignoradas na mudança de classificação tarifária; se o requisito for percentual de valor, as não originárias entram no cálculo",
+     "Materiais fungíveis: Distinguidos por separação física ou método de gestão de inventários, mantido durante todo o ano fiscal",
+     "Jogos ou sortidos: Originários se cada produto for originário, ou se o valor CIF dos não originários não exceder 15% do valor FOB do jogo",
+     "Material intermediário originário: Considerado 100% originário quando incorporado ao produto"
+    ]
+   },
+   {
+    "titulo": "Checklist de fixação",
+    "lei": [
+     "A prova de origem deve ser emitida em até 180 dias contados da data de emissão da fatura comercial.",
+     "A prova de origem vale por 12 meses contados da emissão; a suspensão do prazo, nas hipóteses previstas, não pode exceder 5 anos.",
+     "O importador deve ter a prova de origem em seu poder ao declarar, no documento de importação, que o produto é originário.",
+     "A expedição direta admite trânsito por países de fora do MERCOSUL sob controle aduaneiro, com operações limitadas a carga, descarga e conservação.",
+     "O valor dos materiais não originários corresponde ao seu valor CIF na importação.",
+     "Materiais de terceiros países que cumpram a Política Tarifária Comum recebem tratamento de originários quando incorporados a processos produtivos, conforme as normas do CMC.",
+     "A Comissão de Comércio do MERCOSUL (CCM) pode modificar os requisitos específicos de origem.",
+     "O ROM admite a intervenção de terceiros operadores, dos Estados Partes ou de terceiros países, se cumpridas as disposições aplicáveis."
+    ]
+   }
+  ],
+  "fontes": [
+   [
+    "Decreto 12.058/2024: Regime de Origem MERCOSUL (anexo, Planalto)",
+    "https://planalto.gov.br/CCIVIl_03/_Ato2023-2026/2024/Decreto/Anexo/D12058-anexo.pdf"
+   ]
+  ]
+ },
  "2.2.4": {
   "titulo": "2.2.4",
   "secs": [
@@ -855,6 +961,56 @@ const DOUTRINA_CI = {
    ]
   ]
  },
+ "2.4.3": {
+  "titulo": "2.4.3",
+  "secs": [
+   {
+    "titulo": "Resumo teórico",
+    "lei": [
+     "O Marco SAFE é o conjunto de normas da OMA para assegurar e facilitar o comércio mundial, adotado em junho de 2005, em Bruxelas, e atualizado periodicamente, inclusive em 2021. Funciona como patamar mínimo para os Membros, implementado por etapas, conforme a capacidade e a autoridade legal de cada administração. Apoia-se em três pilares: Aduana-Aduana, Aduana-Empresas e Aduana-outras autoridades públicas. Entre seus elementos estão a informação eletrônica antecipada, a gestão de risco coerente, a inspeção na saída de cargas de alto risco e os benefícios a empresas que cumprem padrões de segurança, como o Operador Econômico Autorizado (OEA). Prevê ainda o reconhecimento mútuo e o fortalecimento de capacidades."
+    ]
+   },
+   {
+    "titulo": "Os três pilares do Marco SAFE",
+    "lei": [
+     "Pilar · Foco",
+     "Pilar 1: Aduana-Aduana: Acordos em rede entre aduanas, com informação eletrônica antecipada para identificar cargas e meios de transporte de alto risco",
+     "Pilar 2: Aduana-Empresas: Parceria entre Aduanas e empresas",
+     "Pilar 3: Aduana-outras autoridades públicas: Cooperação com outras autoridades nacionais e internacionais"
+    ]
+   },
+   {
+    "titulo": "Elementos básicos do Marco SAFE",
+    "lei": [
+     "Elemento · Conteúdo",
+     "Informação antecipada: Harmoniza os requisitos de informação eletrônica antecipada sobre cargas de entrada, saída e trânsito",
+     "Gestão de risco: Cada país aderente se compromete a usar abordagem coerente contra ameaças à segurança",
+     "Inspeção na saída: A pedido razoável do país de destino, a aduana de origem inspeciona cargas ou transportes de alto risco, de preferência com equipamento não intrusivo",
+     "Benefícios às empresas: Vantagens a quem cumpre as normas de segurança da cadeia logística e as melhores práticas",
+     "Cooperação nas fronteiras: Estreita cooperação com outras autoridades de controle de fronteira"
+    ]
+   },
+   {
+    "titulo": "Checklist de fixação",
+    "lei": [
+     "O Marco SAFE busca conciliar segurança e facilitação do comércio internacional.",
+     "Inspecionar todos os envios é considerado inaceitável e desnecessário, pois paralisaria o comércio mundial.",
+     "O princípio central do Pilar 1 é o uso de informação eletrônica antecipada para identificar cargas e meios de transporte de alto risco.",
+     "A Norma 1 do Pilar 1 trata da gestão integrada da cadeia logística.",
+     "Os procedimentos integrados de controle aduaneiro exigem base legal adequada.",
+     "Os OEA podem obter benefícios como processamento mais rápido das mercadorias e menos inspeções.",
+     "A versão de 2021 reforça a cooperação com outras autoridades de fronteira e promove dispositivos de segurança inteligentes.",
+     "A implementação é gradual, e as administrações devem informá-la pelos mecanismos estabelecidos pela OMA."
+    ]
+   }
+  ],
+  "fontes": [
+   [
+    "OMA: Marco de Normas SAFE (2021, espanhol)",
+    "https://assets.ippc.int/static/media/files/publication/es/2022/01/safe-framework.pdf"
+   ]
+  ]
+ },
  "3.1": {
   "titulo": "Funções econômicas do Estado",
   "secs": [
@@ -1091,6 +1247,60 @@ const DOUTRINA_CI = {
    [
     "Resumo próprio feito a partir das resoluções das questões e do texto das normas carregadas no site; conferido em 30/12/2026",
     ""
+   ]
+  ]
+ },
+ "4.4": {
+  "titulo": "4.4",
+  "secs": [
+   {
+    "titulo": "Resumo teórico",
+    "lei": [
+     "A comissão de agente, conhecida como comag, é a remuneração paga a quem promove ou comercializa os produtos do exportador. Corresponde a um percentual sobre o valor da negociação concretizada. O agente é uma pessoa externa aos quadros da empresa exportadora e realiza a prospecção de mercado e o contato comercial. A fonte situa a venda por intermédio de agente de exportação ou representante do importador entre as formas de exportação direta, na qual o próprio produtor conduz o processo. A figura do agente é especialmente recomendada quando a empresa desconhece a cultura comercial do mercado-alvo, a legislação comercial local ou as barreiras alfandegárias. Nesses casos, evita gastos com pesquisa de mercado e eventuais transtornos na concretização da exportação. Não se deve confundi-lo com o agente de cargas, ligado ao transporte internacional."
+    ]
+   },
+   {
+    "titulo": "Agente de exportação e outros intermediários ou prestadores",
+    "lei": [
+     "Figura · Função principal",
+     "Agente de exportação: Prospecta o mercado e faz o contato comercial, mediante percentual sobre o valor da negociação concretizada (comag)",
+     "Agente de cargas: Gerencia e organiza o transporte internacional de mercadorias, intermediando o exportador e os prestadores logísticos",
+     "Despachante aduaneiro: Representa empresas e indivíduos junto às autoridades alfandegárias",
+     "Comercial exportadora e trading company: Especializadas em operações de exportação, com canais de distribuição e relacionamento com clientes no exterior"
+    ]
+   },
+   {
+    "titulo": "Onde o agente se encaixa nas formas de comercialização",
+    "lei": [
+     "Situação · Classificação e característica",
+     "Contato direto do exportador com o importador: Exportação direta: o exportador negocia preço, pagamento, prazo de entrega e responsabilidades",
+     "Venda por intermédio de agente de exportação ou representante do importador: Exportação direta: prospecção e contato comercial feitos por pessoa externa à empresa",
+     "Venda a comercial exportadora ou trading company: Exportação indireta: utiliza outra empresa para alcançar compradores externos",
+     "Venda a representantes de compradores externos localizados no mercado interno: Exportação indireta: a empresa sabe que o produto será exportado, mas não participa do processo"
+    ]
+   },
+   {
+    "titulo": "Checklist de fixação",
+    "lei": [
+     "Comag é a sigla usada para a comissão de agente.",
+     "A comissão de agente corresponde a um percentual sobre o valor da negociação concretizada.",
+     "O agente é pessoa externa aos quadros da empresa exportadora.",
+     "O agente promove ou comercializa os produtos do exportador, realizando prospecção de mercado e contato comercial.",
+     "A venda por intermédio de agente é apresentada como forma de exportação direta.",
+     "O agente é especialmente recomendado quando a empresa não conhece a cultura comercial do mercado-alvo.",
+     "O agente também é útil diante do desconhecimento da legislação comercial local e das barreiras alfandegárias.",
+     "Agente de cargas cuida do transporte internacional e não se confunde com o agente remunerado por comag."
+    ]
+   }
+  ],
+  "fontes": [
+   [
+    "Siscomex/gov.br: Formas de comercialização",
+    "https://www.gov.br/siscomex/pt-br/servicos/aprendendo-a-exportar/7-negociacao-com-o-importador/formas-de-comercializacao"
+   ],
+   [
+    "Siscomex/gov.br: Prestadores de serviços",
+    "https://www.gov.br/siscomex/pt-br/servicos/aprendendo-a-exportar/9-operacionalizacao-da-exportacao/prestadores-de-servicos"
    ]
   ]
  },
