@@ -243,6 +243,16 @@ const APOSTILAS = [
   "local": true,
   "c": "rfb-2026-carreira-tributaria-aduaneira",
   "rev": "202612301727"
+ },
+ {
+  "m": "Comércio Internacional",
+  "t": "Comércio Internacional — apostila por itens do edital (RFB)",
+  "id": "",
+  "kb": 458,
+  "url": "apostilas/comercio-internacional-rfb/Comercio_Internacional_RFB_apostila.pdf",
+  "local": true,
+  "c": "rfb-2026-carreira-tributaria-aduaneira",
+  "rev": "202612311823"
  }
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
