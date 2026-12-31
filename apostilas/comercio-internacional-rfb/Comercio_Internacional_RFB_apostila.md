@@ -270,7 +270,15 @@ Acordo Geral sobre Tarifas e Comércio 1994; .
 
 (iii) Entendimento sobre as disposições sobre Balanço de
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+Pagamentos do Acordo Geral sobre Tarifas e Comércio ias derrogações cobertas por esta disposição estão listadas na nota de pé de página 7 nas páginas 11 e 12 da Parte II do documento MTN/FA de 15 de dezembro de 1993 e MTN/FA/Corr.6e da 21 de Março da 1994. A Conferência Ministerial estabelecerá em sua primeira sessão uma lista revisada da derrogações cobertas por esta disposição, acrescida de quaisquer derrogações concedidas sob o ==GATT== 1947 após 15 de Dezembro de 1993 e antes da data de entrada em vigor do Acordo Constitutivo da OMC, e reduzida das derrogações que tenham expirado em tal momento.
+
+(iv) Entendimento sobre a Interpretação do Artigo XXIV do ' Acordo Geral sobre Tarifas e Comércio 1994;
+
+(v) Entendimento a Respeito de Derrogações de Obrigações sob o Acordo Geral sobre Tarifas e Comércio 1994;
+
+(vi) Entendimento sobre a Interpretação do Artigo XXVIII do Acordo Geral sobre Tarifas e Comércio 1994; e
+
+(d) O Protocolo de Marraqueche ao ==GATT== 1994.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -406,7 +414,11 @@ PARÁGRAFO 3
 
 (b)JA Conferência Ministerial revisará esta isenção dentro de no máximo cinco anos após a entrada em vigor do Acordo Constitutivo da OMC e subsegientemente a cada dois anos enquanto a isenção estiver em vigor com o propósito de examinar se as condições que criaram a necessidade da isenção permanecem válidas.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(c) Um Membro cujas medidas estejam cobertas por esta isenção deverá submeter anualmente uma notificação estatística detalhada que consista numa média móvel qgiiingiienal de entregas reais e esperadas das embarcações pertinentes, bem como informações adicionais sobre o uso, venda, aluguel ou reparação das embarcações pertinentes cobertas por esta isenção.
+
+(d) Um Membro que considere que esta isenção funciona de forma a justificar uma limitação recíproca e proporcional do uso, venda, aluguel ou reparação de embarcações construídas no território do Membro que invoca a isenção, estará livre para introduzir tal limitação sujeito a notificação prévia à Conferência Ministerial.
+
+(e) Esta isenção é concedida sem prejuízo de soluções relativas a aspectos específicos da legislação coberta por esta isenção negociadas em ==acordos== setoriais ou em outros foros.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -476,7 +488,11 @@ Feito em Marraqueche no décimo-quinto dia do mês de abril de mil novecentos e 
 
 Notas Explicativas:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+Entende-se que os termos "país" e "países", tais como utilizados no presente Acordo e nos ==Acordos== Multilaterais de (Comércio, incluem quaisquer territórios aduaneiros autônomos dos Membros da OMC.
+
+No caso de um território aduaneiro autônomo de um Membro da OMC, quando uma expressão no presente Acordo ou nos ==Acordos== Multilaterais de Comércio for qualificada pelo termo "nacional', tal expressão será entendida como pertencente aquele território aduaneiro, salvo especificação em contrário.
+
+, LISTA DE ANEROS
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -1319,7 +1335,17 @@ Em matéria de impostos, taxas e outros ==gravames== internos, os produtos origi
 
 > **Pegadinha provável:** A banca confunde o tratamento nacional com isenção ou com o tratamento do país de origem.
 
-- **Art. 9 · Decreto 350** — A administração e execução do presente Tratado e dos Acordos específicos e decisões que se adotem no quadro jurídico que o mesmo estabelece durante o … (1 questão)
+**Art. 9 · Decreto 350**
+
+ARTIGO 9
+
+A administração e execução do presente Tratado e dos Acordos específicos e decisões que se adotem no quadro jurídico que o mesmo estabelece durante o período de ==transição== estarão a cargo dos seguintes órgãos:
+
+a) Conselho do Mercado Comum:
+
+b) Grupo Mercado Comum.
+
+
 **Palavras-chave:** transição · acordos de complementação econômica · protocolo de brasília · nomenclatura comum do mercosul · sistema harmonizado · tratado de assunção · gravames · restrições
 
 **O que a banca cobra**
@@ -1557,9 +1583,37 @@ O Conselho do Mercado Comum é o órgão superior do Mercosul ao qual incumbe a 
 
 > **Pegadinha provável:** Atribuir a condução política ao Grupo Mercado Comum ou à Comissão Parlamentar.
 
-- **Art. 37 · Decreto 1.901** — As decisões dos órgãos do Mercosul serão tomadas por consenso e com a presença de todos os Estados Partes. Aplicação Interna das Normas Emanadas dos Ó… (1 questão)
-- **Art. 41 · Decreto 1.901** — As fontes jurídicas do Mercosul são: I - o Tratado de Assunção, seus protocolos e os instrumentos adicionais ou complementares; (1 questão)
-- **Art. 42 · Decreto 1.901** — As normas emanadas dos órgãos do Mercosul previstos no Artigo 2 deste Protocolo terão caráter obrigatório e deverão, quando necessário, ser incorporad… (1 questão)
+**Art. 37 · Decreto 1.901**
+
+Artigo 37
+
+As decisões dos órgãos do Mercosul serão tomadas por consenso e com a presença de todos os Estados Partes.
+
+Aplicação Interna das Normas Emanadas dos Órgãos do Mercosul
+
+
+**Art. 41 · Decreto 1.901**
+
+Artigo 41
+
+As fontes jurídicas do Mercosul são:
+
+I - o Tratado de Assunção, seus protocolos e os instrumentos adicionais ou complementares;
+
+II - os ==acordos== celebrados no âmbito do Tratado de Assunção e seus protocolos;
+
+III - as Decisões do Conselho do Mercado Comum, as Resoluções do Grupo Mercado Comum e as Diretrizes da Comissão do Mercosul, adotadas deste a entrada em vigor do Tratado de Assunção.
+
+
+**Art. 42 · Decreto 1.901**
+
+Artigo 42
+
+As normas emanadas dos órgãos do Mercosul previstos no Artigo 2 deste Protocolo terão caráter obrigatório e deverão, quando necessário, ser incorporadas aos ordenamentos jurídicos nacionais mediante os procedimentos previstos pela legislação de cada país.
+
+Sistema de Solução de controvérsias
+
+
 **Palavras-chave:** protocolo de ouro preto · foro consultivo · estrutura institucional · secretaria administrativa · 1994 · estatuto jurídico internacional · acordos · consultiva
 
 **O que a banca cobra**
@@ -1817,7 +1871,15 @@ Os Estados Partes declaram reconhecer como obrigatória, ipso facto e sem necess
 
 > **Pegadinha provável:** A banca pode exigir um acordo especial ou tornar facultativa a jurisdição de um dos tribunais.
 
-- **Art. 39 · Decreto 4.982** — Âmbito de Aplicação O procedimento estabelecido no presente Capítulo aplicar-se-á às reclamações efetuadas por particulares (pessoas físicas ou jurídi… (1 questão)
+**Art. 39 · Decreto 4.982**
+
+Artigo 39
+
+==Âmbito de Aplicação==
+
+O procedimento estabelecido no presente Capítulo aplicar-se-á às reclamações efetuadas por ==particulares== (pessoas físicas ou jurídicas) em razão da sanção ou aplicação, por qualquer dos Estados Partes, de medidas legais ou administrativas de efeito restritivo, discriminatórias ou de concorrência desleal, em violação do ==Tratado de Assunção==, do Protocolo de Ouro Preto, dos protocolos e acordos celebrados no marco do ==Tratado de Assunção==, das Decisões do Conselho do Mercado Comum, das Resoluções do Grupo Mercado Comum e das Diretrizes da Comissão de Comércio do MERCOSUL.
+
+
 **Palavras-chave:** normas do mercosul · negociações diretas · particulares · seção nacional · grupo de especialistas · protocolo de olivos · âmbito de aplicação · tratado de assunção
 
 **O que a banca cobra**
@@ -1881,7 +1943,7 @@ IX - estabelecer os comitês técnicos necessários ao adequado cumprimento de s
 
 X - desempenhar as tarefas vinculadas à política comercial comum que lhe solicite o Grupo ==Mercado Comum==;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+XI - adotar o Regimento Interno, que submeterá ao Grupo ==Mercado Comum== para sua homologação.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -2273,7 +2335,15 @@ Acordo Geral sobre Tarifas e Comércio 1994; .
 
 (iii) Entendimento sobre as disposições sobre Balanço de
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+Pagamentos do Acordo Geral sobre Tarifas e Comércio ias derrogações cobertas por esta disposição estão listadas na nota de pé de página 7 nas páginas 11 e 12 da Parte II do documento MTN/FA de 15 de dezembro de 1993 e MTN/FA/Corr.6e da 21 de Março da 1994. A Conferência Ministerial estabelecerá em sua primeira sessão uma lista revisada da derrogações cobertas por esta disposição, acrescida de quaisquer derrogações concedidas sob o ==GATT 1947== após 15 de Dezembro de 1993 e antes da data de entrada em vigor do Acordo Constitutivo da OMC, e reduzida das derrogações que tenham expirado em tal momento.
+
+(iv) Entendimento sobre a Interpretação do Artigo XXIV do ' Acordo Geral sobre Tarifas e Comércio 1994;
+
+(v) Entendimento a Respeito de Derrogações de Obrigações sob o Acordo Geral sobre Tarifas e Comércio 1994;
+
+(vi) Entendimento sobre a Interpretação do Artigo XXVIII do Acordo Geral sobre Tarifas e Comércio 1994; e
+
+(d) O Protocolo de Marraqueche ao GATT 1994.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -2393,7 +2463,41 @@ a informação técnica e científica disponível, a tecnologia de processamento
 
 2.3 Os regulamentos técnicos não serão mantidos se as circunstâncias ou objetivos que deram origem à sua adoção deixaram de existir ou se modificaram de modo a poderem ser atendidos de uma maneira menos restritiva ao comércio.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+2.4 Quando forem necessários regulamentos técnicos e existam normas internacionais pertinentes ou sua formulação definitiva for iminente, os Membros utilizarão estas normas, ou seus elementos pertinentes, como base de seus regulamentos técnicos, exceto quando tais normas internacionais ou seus elementos pertinentes sejam um meio inadequado ou ineficaz para a realização dos objetivos legítimos perseguidos, por exemplo, devido a fatores geográficos ou climáticos fundamentais ou problemas tecnológicos fundamentais.
+
+2.5 Um Membro que prepare, adote ou aplique um ==regulamento técnico== que possa ter um efeito significativo sobre o comércio de outros Membros deverá, sob solicitação de outro Membro, apresentar a justificativa para este ==regulamento técnico== nos termos das disposições dos parágrafos 2 a 4. Sempre que um ==regulamento técnico== seja elaborado, adotado ou aplicado em função de um dos objetivos legítimos explicitamente mencionados no parágrafo 2 e esteja em conformidade com as normas internacionais pertinentes, presumir-se-á, salvo refutação, que o mesmo não cria um obstáculo desnecessário ao comércio.
+
+2.6 Com o objetivo de harmonizar o mais amplamente possível os regulamentos técnicos, os Membros participarão integralmente, dentro do limite de seus recursos, da preparação, pelas instituições de normalização internacionais apropriadas, de normas internacionais para os produtos para os quais tenham adotado, ou prevejam adotar, regulamentos técnicos.
+
+2.7 Os Membros examinarão favoravelmente a possibilidade de aceitar os regulamentos técnicos de outros Membros como equivalentes, mesmo que estes regulamentos difiram dos seus, desde que estejam convencidos de que estes regulamentos realizam adequadamente os objetivos de seus próprios regulamentos.
+
+2.8 Sempre que apropriado, os Membros especificarão os regulamentos : ' técnicos baseados em prescrições relativas a produtos antes em termos de desempenho do que em termos de desenho ou características descritivas.
+
+2.9 Sempre que não existir uma norma internacional pertinente ou o conteúdo técnico de um projeto de ==regulamento técnico== não estiver em concordância com o conteúdo técnico da norma internacional pertinente e se o ==regulamento técnico== puder ter um efeito significativo sobre o comércio de outros Membros, os Membros:
+
+2.9.1 publicarão uma nota numa publicação com antecedência suficiente para que todas as partes interessadas existentes
+
+Is? em outros Membros possam tomar conhecimento de que planejam introduzir um determinado ==regulamento técnico==;
+
+2.9.2 notificarão os outros Membros por meio do Secretariado sobre os produtos a serem cobertos pelo ==regulamento técnico== planejado, junto com uma breve indicação de seu objetivo e arrazoado. Tais notificações serão feitas com a antecedência suficiente, quando emendas ainda possam ser introduzidas e comentários levados em consideração.
+
+2.9.3 quando se lhes solicite, fornecerão a outros Membros pormenores ou cópias do projeto de ==regulamento técnico== e, sempre que possível, identificarão as partes que difiram em substância das normas internacionais pertinentes;
+
+2.9.4 concederão, sem discriminação, um prazo razoável para que outros Membros façam comentários por escrito, discutirão estes comentários, caso solicitado, e levarão em consideração estes comentários escritos e o resultado destas discussões.
+
+2.10 Sem prejuízo das disposições do caput do parágrafo 9, quando surgirem ou houver ameaça de que surjam problemas urgentes de segurança, saúde, proteção do meio ambiente ou segurança nacional para um Membro, este Membro poderá omitir os passos enumerados no parágrafo 9 que julgue necessário, desde que o Membro, quando da adoção da norma:
+
+2.10.1 notifique imediatamente os outros Membros, por meio do Secretariado, sobre o ==regulamento técnico== em questão e os produtos cobertos, com uma breve indicação do objetivo e arrazoado do ==regulamento técnico==, inclusive a natureza dos problemas urgentes;
+
+2.10.2 quando se lhes solicite, forneça a outros Membros cópias do ==regulamento técnico==;
+
+2.10.3 sem discriminação, permita que outros Membros façam comentários por escrito, discuta estes comentários caso solicitado e leve em consideração estes comentários escritos e o resultado destas discussões.
+
+2.11 Os Membros assegurarão que todos os regulamentos técnicos que tenham sido adotados sejam prontamente publicados ou colocados à disposição de outra forma, de modo a permitir que, em outros Membros, as partes interessadas tomem conhecimento dos mesmos.
+
+2.12 Exceto nas circunstâncias urgentes a que se faz referência no parágrafo 10, os Membros deixarão um intervalo razoável entre a publicação dos regulamentos técnicos e sua entrada em vigor, de forma que os produtores dos Membros exportadores, particularmente os dos países em desenvolvimento Membros, disponham de tempo para adaptar seus produtos ou métodos de produção às exigências do Membro importador
+
+IS3
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -2481,7 +2585,65 @@ Procedimentos para Avaliação de Conformidade por Instituições do Governo Cen
 
 5.2 Na implementação das disposições do parágrafo 1, os Membros assegurarão que:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+5.2.1 os procedimentos de avaliação de conformidade sejam realizados e concluídos tão rapidamente quanto possível e numa ordem não menos favorável para produtos originários dos
+
+territórios de outros Membros do que para produtos nacionais similares;
+
+5.2.2 o período normal de processamento de cada procedimento de avaliação de conformidade seja publicado ou que o período de processamento previsto seja comunicado ao solicitante, a pedido deste; que, ao receber uma solicitação, a instituição competente examine prontamente se a documentação está completa e informe o solicitante de todas as deficiências de forma precisa e completa; que a instituição competente transmita, assim que possível, os resultados da avaliação de forma precisa e completa, a fim de que se possam tomar medidas corretivas caso necessário; que, mesmo quando haja deficiências, a instituição competente prossiga até onde for possível com o procedimento se o solicitante assim requerer; e que o solicitante seja informado, a seu pedido, do andamento do procedimento, explicando-se-lhe qualquer atraso.
+
+5.2.3 as informações requisitadas limitem-se ao necessário para avaliar a conformidade e determinar as taxas.
+
+5.2.4 a confidencialidade da informação sobre os produtos originários dos territórios de outros Membros que resulte ou seja fornecida em função de tais procedimentos de avaliação de conformidade seja respeitada da mesma forma que para produtos nacionais e de tal forma que os interesses comerciais legítimos sejam protegidos;
+
+5.2.5 quaisquer taxas cobradas para avaliar a conformidade de produtos originários de territórios de outros Membros sejam equitativas em relação a quaisquer taxas cobráveis para avaliar a conformidade de produtos similares de origem nacional ou originários de qualquer outro país, levando em conta comunicações, transportes e outros custos resultantes de diferenças entre a localização das instalações do solicitante e da instituição de avaliação de conformidade;
+
+5.2.6 a localização das instalações utilizadas em procedimentos de avaliação de conformidade e a coleta de amostras não causem inconvenientes desnecessários aos solicitantes ou seus agentes:
+
+5.2.7 sempre que as especificações de um produto sejam modificadas após a determinação de sua conformidade ao ==regulamento técnico== ou norma aplicável, os procedimentos de avaliação de conformidade para o produto modificado sejam limitados ao necessário para determinar se existe confiança suficiente de que o produto ainda satisfaz os regulamentos técnicos ou normas em questão;
+
+5.2.8 exista um procedimento para examinar as reclamações relativas à operação de um procedimento de avaliação de
+
+IS 6
+
+conformidade e tomar medidas corretivas quando a reclamação
+
+seja justificada.
+
+5.3 Nada nos parágrafos 1 e 2 impossibilitará os Membros de realizar verificações por amostragem razoáveis em seus territórios.
+
+5.4 Nos casos em que seja exigida uma declaração positiva de que os produtos estão em conformidade com regulamentos técnicos ou normas, e existam guias ou recomendações pertinentes emitidas por instituições de normalização internacionais, ou sua formulação definitiva for iminente, os Membros assegurarão que as instituições do governo central utilizarão estas guias ou recomendações, ou seus elementos pertinentes, como base de seus procedimentos de avaliação de conformidade, exceto quando, conforme devidamente explicado caso solicitado, tais guias ou recomendações, ou seus elementos pertinentes, sejam inadequados para os Membros em questão, por razões como, inter alia: imperativos de segurança nacional, a prevenção de práticas enganosas; a proteção da saúde ou segurança humana, da saúde ou vida animal ou vegetal, ou do meio ambiente; fatores climáticos ou outros fatores geográficos fundamentais; problemas fundamentais tecnológicos ou de infra-estrutura.
+
+5.5 Com o objetivo de harmonizar o mais amplamente possível os procedimentos de avaliação de conformidade, os Membros participarão integralmente, dentro do limite de seus recursos, da preparação, pelas instituições de normalização internacionais apropriadas, de guias ou recomendações sobre procedimentos de avaliação de conformidade.
+
+5.6 Sempre que não existir um guia ou recomendação pertinente emitidos por instituições de normalização internacionais ou o conteúdo técnico de um projeto de procedimento de avaliação de conformidade não estiver em concordância com o conteúdo técnico dos guias ou recomendações pertinentes emitidos por instituições de normalização internacionais e se o procedimento de avaliação de conformidade puder ter um efeito significativo sobre o comércio de outros Membros, os Membros:
+
+5.6.1 publicarão uma nota numa publicação com antecedência suficiente para que todas as partes interessadas existentes em outros Membros possam tomar conhecimento de que planejam introduzir um determinado procedimento de avaliação de conformidade;
+
+5.6.2 notificarão aos outros Membros por meio do Secretariado os produtos a serem cobertos pelo procedimento de avaliação
+
+. de conformidade planejado, junto com uma breve indicação de seu objetivo e arrazoado. Tais notificações serão feitas com a antecedência suficiente, quando emendas ainda possam ser introduzidas e comentários levados em consideração.
+
+5.6.3 quando se lhes solicite, fornecerão a outros Membros pormenores ou cópias do projeto de procedimento de avaliação de conformidade e, sempre que possível,
+
+identificarão as partes que difiram em substância dos guias ou recomendações pertinentes emitidos por instituições de normalização internacionais;
+
+5.6.4 concederão, sem discriminação, um prazo razoável para que outros Membros façam comentários por escrito, discutirão
+
+' estes comentários caso solicitado e levarão em consideração
+
+estes comentários escritos e o resultado destas discussões.
+
+5.7 Sem prejuízo das disposições do caput do parágrafo 6, quando surgirem ou houver ameaça de que surjam problemas urgentes de segurança, saúde, proteção do meio ambiente ou segurança nacional para um Membro, este Membro poderá omitir os passos enumerados no parágrafo 6 que julgue necessário, desde que o Membro, quando da adoção do procedimento:
+
+5.7.1 notifique imediatamente os outros Membros, por meio do Secretariado, sobre o procedimento em questão e os produtos cobertos, com uma breve indicação do objetivo e arrazoado do procedimento, inclusive a natureza dos problemas urgentes;
+
+5.7.2 quando se lhes solicite, forneça a outros Membros cópias do procedimento; '
+
+5.7.3 sem discriminação, permita que outros Membros façam comentários por escrito, discuta estes comentários caso solicitado e leve em consideração estes comentários escritos e o resultado destas discussões.
+
+5.8 Os Membros assegurarão que todos os procedimentos de avaliação de conformidade que tenham sido adotados sejam prontamente publicados ou colocados à disposição de outra forma, de modo a permitir que, em outros Membros, as partes interessadas tomem conhecimento dos mesmos.
+
+5.9 Exceto nas circunstâncias urgentes a que se faz referência no parágrafo 7, os Membros deixarão um intervalo razoável entre a publicação dos requisitos relativos aos procedimentos de avaliação de conformidade e sua entrada em vigor de forma que os produtores dos Membros exportadores, particularmente os dos países em desenvolvimento Membros, disponham de tempo para adaptar seus produtos ou métodos de produção às exigências do Membro importador.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -2579,7 +2741,47 @@ Informação sobre Regulamentos Técnicos, Normas e Procedimentos de Avaliação
 
 normalização de que tais instituições sejam Membros ou participantes;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+10.1.4 à condição de Membro e à participação do Membro, ou das instituições pertinentes do governo central ou públicas locais existentes em seu território em sistemas de avaliação de conformidade - e instituições de normalização internacionais ou regionais, bem como em arranjos bilaterais ou multilaterais no âmbito deste Acordo; ele deverá também ser capaz de fornecer as informações que seria razoável esperar sobre as disposições de tais sistemas e arranjos;
+
+10.1.5 à localização das notas publicadas de conformidade a este Acordo, ou à indicação de onde tal informação pode ser obtida; e
+
+10.1.6 à localização dos centros de informação mencionados no parágrafo 3.
+
+10.2 Se, entretanto, por razões legais ou administrativas, forem estabelecidos mais de um centro de informação por um Membro, este Membro deverá fornecer aos outros Membros informação completa e sem ambigiidade sobre o escopo e responsabilidade de cada um destes centros de informação. Adicionalmente, tal Membro assegurará que quaisquer consultas dirigidas a um centro de informação incorreto sejam prontamente transmitidas ao centro de informação correto.
+
+10.3 Cada Membro tomará as medidas razoáveis a seu alcance para assegurar que existam um ou mais centros de informação capazes de responder todas as consultas razoáveis de outros Membros e partes em outros Membros que estejam interessadas, bem como fornecer os documentos pertinentes, ou informação sobre onde podem ser obtidos, referentes:
+
+10.3.1 a quaisquer normas adotadas ou em projeto em seu território por instituições de normalização não governamentais, ou por instituições de normalização regionais dos quais tais instituições sejam Membros ou participantes; e '
+
+10.3.2 a quaisquer procedimentos de avaliação de conformidade, ou projeto de procedimentos de avaliação de conformidade, que sejam operados em seu território por instituições não governamentais, ou por instituições regionais das quais tais instituições sejam Membros ou participantes;
+
+10.3.3 à condição de Membro e à participação de instituições
+
+' não governamentais pertinentes existentes em seu território . em sistemas de avaliação de conformidade e instituições de normalização internacionais ou regionais, bem como em arranjos bilaterais ou multilaterais no âmbito deste Acordo; eles deverão também ser capazes de fornecer as informações que seria razoável esperar sobre as disposições de tais sistemas e arranjos;
+
+10.4 Os Membros tomarão as medidas razoáveis a seu alcance para assegurar que, quando forem solicitadas cópias de documentos por outros Membros ou por partes interessadas existentes em outros Membros, conforme as disposições deste Acordo, elas sejam fornecidas por um preço egiitativo (se não forem gratuitas) que deverá, à parte o custo real do envio, ser o mesmo para nacionais! do Membro em questão ou de qualquer outro Membro.
+
+10.5 Os países desenvolvidos Membros, a pedido de outros Membros, fornecerão, em inglês, francês ou espanhol, traduções dos documentos cobertos por uma notificação determinada ou, no caso de documentos volumosos, de resumos destes documentos.
+
+10.6 O Secretariado, ao receber notificações de conformidade com as disposições deste Acordo, circulará cópias das notificações a todos os Membros e instituições de avaliação de conformidade e de normalização internacionais, e levará à atenção dos países em desenvolvimento Membros quaisquer notificações relativas a produtos de seu particular interesse.
+
+10.7 Sempre que um Membro tiver alcançado um acordo com qualquer outro país ou países, em matérias relacionadas a regulamentos técnicos, normas ou procedimentos de avaliação de conformidade, que possa ter um efeito significativo sobre o comércio, pelo menos um Membro que seja parte do acordo deverá notificar os outros Membros por meio do Secretariado sobre os produtos a serem cobertos pelo acordo e incluir uma breve descrição do mesmo. Encorajam-se os Membros em questão a entrar, a pedido, em consultas com outros Membros a fim de concluir acordos similares ou permitir sua participação em tais acordos.
+
+10.8 Nada neste Acordo será interpretado no sentido de obrigar:
+
+10.8.1 à publicação de textos em línguas outras que não a do Membro;
+
+10.8.2 ao fornecimento de pormenores ou cópias de projetos em línguas outras que não a do Membro, exceto conforme estipulado no parágrafo 5; ou
+
+10.8.3 ao fornecimento pelos Membros de qualquer informação cuja revelação considerem contrária a seus imperativos essenciais de segurança.
+
+10.9 As notificações ao Secretariado serão feitas em inglês, francês ou espanhol.
+
+1 “Nacionais”, no caso de um território aduaneiro separado Membro da OMC, tomará o significado de pessoas, físicas ou jurídicas, domiciliadas ou que tenham um estabelecimento industrial ou comercial real e efetivo naquele território aduansiro.
+
+10.10 Os Membros designarão uma única autoridade do governo central como responsável pela implementação no nível nacional das disposições relativas a procedimentos de notificação sob este Acordo, à exceção dos incluídos no Anexo 3.
+
+10.11 Se, entretanto, por razões legais ou administrativas, a responsabilidade pelos procedimentos de notificação estiver dividida entre dois ou mais autoridades do governo central, o Membro em questão deverá fornecer aos outros Membros informação completa e sem ambigiidade sobre o escopo da responsabilidade destas autoridades.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -2613,7 +2815,35 @@ normalização de que tais instituições sejam Membros ou participantes;
 
 > **Pegadinha provável:** Limitar o centro a consultas de governos ou a medidas já adotadas.
 
-- **Art. 12 · OMC TBT** — Tratamento Especial e Diferenciado para Países . em Desenvolvimento Membros 12.1 Os Membros dispensarão tratamento diferenciado e mais favorável a paí… (1 questão)
+**Art. 12 · OMC TBT**
+
+ARTIGO 12
+
+Tratamento Especial e Diferenciado para Países . em Desenvolvimento Membros 12.1 Os Membros dispensarão tratamento diferenciado e mais favorável a países em desenvolvimento Membros deste Acordo, tanto por meio das disposições seguintes quanto pelas disposições pertinentes dos demais Artigos deste Acordo.
+
+12.2 Os Membros darão particular atenção às disposições deste Acordo que se referem aos direitos e obrigações de países em desenvolvimento Membros e levarão em conta as necessidades especiais de desenvolvimento, financeiras e comerciais dos países em desenvolvimento Membros na implementação deste Acordo, tanto no nível nacional quanto na operação dos arranjos institucionais deste Acordo.
+
+12.3 Os Membros levarão em conta as necessidades especiais de desenvolvimento, financeiras e comerciais dos países em desenvolvimento Membros na elaboração e aplicação de regulamentos técnicos, normas e procedimentos de avaliação de conformidade, com vistas a assegurar que tais regulamentos técnicos, normas e procedimentos de avaliação de conformidade não criem obstáculos desnecessários às exportações de países em desenvolvimento Membros.
+
+12.4 Os Membros reconhecem que, embora possam existir normas , guias e recomendações internacionais, os países em desenvolvimento, face às suas condições sócio-econômicas e tecnológicas particulares, podem adotar certos regulamentos técnicos, normas e procedimentos de
+
+16S avaliação de conformidade destinados a preservar a tecnologia autóctone e os métodos e processos de produção compatíveis com suas necessidades de desenvolvimento. Os Membros, portanto, reconhecem que não se deve esperar que os países em desenvolvimento Membros utilizem como base de seus regulamentos técnicos e normas, inclusive métodos de ensaio, normas internacionais que não sejam adequadas às suas necessidades de desenvolvimento, financeiras e comerciais.
+
+12.5 Os Membros tomarão as medidas razoáveis a seu alcance para assegurar que as instituições de normalização internacionais e os sistemas internacionais de avaliação de conformidade sejam organizados e operados de modo a facilitar a participação ativa e representativa das instituições pertinentes em todos os Membros, levando em conta os problemas especiais dos países em desenvolvimento Membros.
+
+12.6 Os Membros tomarão as medidas razoáveis a seu alcance para assegurar que as instituições internacionais de normalização, a pedido de países em desenvolvimento Membros, examine a possibilidade, e, se possível, elabore normas internacionais referentes a produtos de . especial interesse para países em desenvolvimento Membros.
+
+: 12.7 Os Membros prestarão, de acordo com as disposições do Artigo 11, assistência técnica aos países em desenvolvimento Membros para assegurar que a elaboração e aplicação de regulamentos técnicos, normas e procedimentos de avaliação de conformidade não criem obstáculos desnecessários à expansão e diversificação das exportações dos países em desenvolvimento Membros. Ao determinar os termos e condições da assistência técnica, será levado em conta o estádio de desenvolvimento do país solicitante e, em particular, dos países de menor desenvolvimento relativo Membros.
+
+12.8 Reconhece-se que países em desenvolvimento Membros podem enfrentar problemas especiais, inclusive institucionais e de infra- estrutura, no campo da elaboração e aplicação de regulamentos técnicos, normas e procedimentos de avaliação de conformidade. Reconhece-se, ademais, que as necessidades de desenvolvimento e comerciais dos países em desenvolvimento Membros, bem como seu estádio de desenvolvimento tecnológico, podem prejudicar sua capacidade de cumprir integralmente suas obrigações sob este Acordo. Os Membros, por conseguinte, levarão estes fatos integralmente em consideração. Em consequência, com o objetivo de assegurar que os países em desenvolvimento Membros sejam capazes de cumprir com este Acordo, faculta-se ao Comitê de Barreiras Técnicas ao Comércio previsto no Artigo 13 (denominado neste Acordo o "Comitê") que conceda, sob solicitação, exceções específicas limitadas no tempo, totais ou parciais, ao cumprimento das obrigações decorrentes deste Acordo. Ao examinar estas solicitações, o Comitê deve levar em conta os problemas especiais no campo da elaboração e aplicação de regulamentos técnicos, normas e procedimentos de avaliação de conformidade e as necessidades especiais de desenvolvimento e comerciais do país em desenvolvimento Membro, bem como seu estádio de desenvolvimento tecnológico, que podem prejudicar sua capacidade de cumprir integralmente as obrigações decorrentes deste Acordo. O Comitê levará em consideração, em
+
+particular, os problemas especiais dos países de menor desenvolvimento relativo.
+
+12.9 Durante as consultas, os países desenvolvidos Membros terão em mente as dificuldades especiais que enfrentam os países em desenvolvimento Membros na formulação e implementação de normas, regulamentos técnicos e procedimentos de avaliação de conformidade e, desejando assistir os países em desenvolvimento Membros em seus esforços nesta direção, os países desenvolvidos Membros levarão em conta as necessidades especiais daqueles em relação a financiamento, comércio e desenvolvimento.
+
+12.10 O Comitê examinará periodicamente o tratamento especial e diferenciado, tal como previsto neste Acordo, concedido aos países em desenvolvimento Membros nos níveis nacional e internacional. INSTITUIÇÕES, CONSULTAS E SOLUÇÃO DE CONTROVÉRSIAS
+
+
 **Palavras-chave:** código de boa conduta · especificações de compra · órgãos governamentais · exclusão do tbt · compras governamentais · regulamento técnico · objetivo legítimo · necessidade
 
 **O que a banca cobra**
@@ -2768,7 +2998,15 @@ VIII - a produtividade da indústria doméstica;
 
 IX - o consumo cativo; e
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+X - as importações ou a revenda do ==produto== importado pela indústria doméstica.
+
+§ 5º O efeito das importações objeto de ==dumping== será determinado em relação à produção da indústria doméstica quando os dados disponíveis permitirem a sua identificação individualizada, com base em critérios como:
+
+I - processo produtivo; e
+
+II - vendas e lucros dos produtores.
+
+§ 6º Não sendo possível a identificação individualizada dessa produção, os efeitos das importações objeto de ==dumping== serão determinados com base na produção do grupo ou gama de produtos que, definido da forma mais restrita possível, inclua o ==produto== similar doméstico e para o qual os dados necessários possam ser apresentados.
 
 
 > **Como já foi cobrado — CEBRASPE / 2021**
@@ -2858,7 +3096,19 @@ q2l 1. Na determinação do valor aduaneiro, segundo as disposições do Artigo 
 
 (iv) projetos de engenharia, pesquisa e desenvolvimento, trabalhos de arte e de “design”, e planos e esboços, necessários à produção das mercadorias importadas e realizados fora do país de importação;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(c) royalties e direitos de licença relacionados com as mercadorias objeto de valoração, que o comprador deva pagar, direta ou indiretamente, como condição de venda dessas mercadorias, na medida em que tais royalties e direitos de licença não estejam incluídos no ==preço== efetivamente pago ou a pagar ; ,
+
+(d) - o valor de qualquer parcela do resultado de qualquer ==revenda==, cessão ou utilização subsegiiente das mercadorias importadas, que reverta direta ou indiretamente ao vendedor.
+
+2. Ao elaborar sua legislação, cada Membro deverá prever a inclusão ou a exclusão, no valor aduaneiro, no todo ou em parte, dos seguintes elementos:
+
+t2? (a) - o custo de transporte das mercadorias importadas até o porto ou local de importação;
+
+(b) - os gastos relativos ao carregamento, descarregamento e manuseio, associados ao transporte das mercadorias importadas até o porto ou local de importação; e (c) - o custo do seguro.
+
+3. Os acréscimos ao ==preço== efetivamente pago ou a pagar, previstos neste Artigo, serão baseados exclusivamente em dados objetivos e quantificáveis.
+
+4. Na determinação do valor aduaneiro, nenhum acréscimo será feito ao ==preço== efetivamente pago ou a pagar, se não estiver previsto neste Artigo.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -2910,7 +3160,21 @@ ARTIGO 1
 
 (c) nenhuma parcela do resultado de qualquer ==revenda==, cessão ou utilização subsegiiente das mercadorias pelo comprador beneficie direta ou indiretamente o vendedor, a menos que um ajuste adequado possa ser feito, de conformidade com as disposições do Artigo 8; e (d) não haja ==vinculação== entre o comprador e o vendedor ou, se houver, que o ==valor de transação== seja aceitável para fins aduaneiros, conforme as disposições do parágrafo 2 deste Artigo.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+2. (a) Ao se determinar se o ==valor de transação== é aceitável para os fins do parágrafo 1, o fato de haver ==vinculação== entre comprador e vendedor, nos termos do Artigo 15, não constituirá, por si só, motivo suficiente para se considerar o ==valor de transação== inaceitável. Neste caso, as circunstâncias da venda serão examinadas e o valor de transação será aceito, desde que a vinculação não tenha influenciado o preço. Se a administração aduaneira, com base em informações prestadas pelo importador ou por outros meios, tiver motivos para considerar que a vinculação influenciou o preço, deverá comunicar tais motivos ao importador, a quem dará oportunidade razoável para contestar. Havendo solicitação do importador, os motivos lhe serão comunicados por escrito;
+
+(b) no caso de venda entre pessoas vinculadas, o ==valor de transação== será aceito e as mercadorias serão valoradas segundo as disposições do parágrafo 1, sempre que o importador demonstrar que tal valor se aproxima muito de um dos seguintes, vigentes ao mesmo tempo ou aproximadamente ao mesmo tempo:
+
+(i) o ==valor de transação== em vendas a compradores não vinculados, de mercadorias idênticas ou similares destinadas a exportação para o mesmo país de importação;
+
+(ii) o valor aduaneiro de mercadorias idênticas ou similares, tal como determinado com base nas disposições do Artigo 5;
+
+(iii) o valor aduaneiro de mercadorias idênticas ou similares, tal como determinado com base nas disposições do Artigo 6;
+
+Na aplicação dos critérios anteriores, deverão ser levadas na devida conta as diferenças comprovadas nos níveis comerciais e nas quantidades, os elementos enumerados no Artigo 8 e os custos suportados pelo vendedor, em vendas nas
+
+21+ quais ele e o comprador não sejam vinculados, e que não são suportados pelo vendedor em vendas nas quais ele e o comprador não sejam vinculados, e que não são suportados pelo vendedor em vendas nas quais ele o comprador sejam vinculados. .
+
+(c) Os critérios estabelecidos no parágrafo 2(b) devem ser utilizados por iniciativa do importador e exclusivamente para fins de comparação. Valores substitutivos não poderão ser estabelecidos com base nas disposições do parágrafo 2 (b).
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -2956,7 +3220,9 @@ ARTIGO 5
 
 (iii) quando adequado, os custos e encargos referidos no parágrafo 2 do Artigo 8; e (iv) os direitos aduaneiros e outros tributos nacionais pagáveis no país de importação em razão da importação ou venda das mercadorias.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(b) Se nem as mercadorias importadas nem as mercadorias idênticas ou similares importadas são vendidas ao tempo ou aproximadamente ao tempo da importação das mercadorias objeto de valoração, o valor aduaneiro que, em circunstâncias diversas, estaria sujeito às disposições do parágrafo 1 (a) deste Artigo, será baseado no ==preço== unitário pelo qual as mercadorias importadas, ou as mercadorias idênticas ou similares importadas, são vendidas no país de importação, no estado em que foram importadas, na data mais próxima posterior à importação das mercadorias objeto de valoração, mas antes de completados noventa dias após tal importação.
+
+2. Se nem as mercadorias importadas nem mercadorias idênticas ou similares importadas são vendidas no país de importação no estado em que foram importadas, e se assim solicitar o importador, o valor aduaneiro será baseado no ==preço== unitário pelo qual as mercadorias importadas e posteriormente processadas são vendidas no país de importação, na maior quantidade total, a pessoas não vinculadas àquelas de quem compram tais mercadorias, levando-se devidamente em conta o valor adicionado em decorrência de tal processamento, e as deduções previstas no parágrafo 1 (a) deste Artigo.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -3080,7 +3346,43 @@ exportação para o mesmo país de importação e exportadas ao mesmo tempo que 
 
 > **Pegadinha provável:** A banca oferece a média como solução aparentemente equilibrada.
 
-- **Art. 7 · OMC Valoração** — 1. Se o valor aduaneiro das mercadorias importadas não puder ser determinado com base no disposto nos Artigos 1 a 6, inclusive, tal valor será determi… (1 questão)
+**Art. 7 · OMC Valoração**
+
+ARTIGO 7
+
+1. Se o valor aduaneiro das mercadorias importadas não puder ser determinado com base no disposto nos Artigos 1 a 6, inclusive, tal valor será determinado usando-se critérios razoáveis, condizentes com os princípios e disposições gerais deste Acordo e com o Artigo VII do GATT 1994, e com base em dados disponíveis no país de importação.
+
+2. O valor aduaneiro definido segundo as disposições deste Artigo, não será baseado:
+
+(a) - no ==preço== de venda, no país de importação, de mercadorias
+
+produzidas neste;
+
+(b) - num sistema que preveja a adoção para fins aduaneiros do
+
+mais alto entre dois valores alternativos;
+
+(c) - no ==preço== das mercadorias no mercado interno do país de
+
+exportação;
+
+(d) - no custo de produção diferente dos valores computados que
+
+tenham sido determinados para mercadorias idênticas ou similares,
+
+de acordo com as disposições do Artigo 6;
+
+(e) - no ==preço== das mercadorias vendidas para exportação para um
+
+país diferente do país de importação;
+
+(£) - em valores aduaneiros mínimos; ou
+
+(g) - em valores arbitrários ou fictícios.
+
+3. Caso o solicite, o importador será informado, por escrito, sobre o valor aduaneiro determinado segundo as disposições deste Artigo, e sobre o método utilizado para determinar tal valor.
+
+
 **Palavras-chave:** revenda · método dedutivo · valor de transação · restrições · área geográfica · vinculação · preço · contraditório
 
 **O que a banca cobra**
@@ -3112,7 +3414,95 @@ Obrigações dos Membros Usuários
 
 Não-discriminação 1. Os Membros usuários assegurarão que as atividades de inspeção pré-embarque sejam conduzidas de forma não-discriminatória e que os procedimentos e critérios adotados no desempenho das mesmas sejam objetivos e aplicados em bases iguais a todos os ==exportadores== afetados por essas atividades. Eles garantirão o desempenho uniforme da inspeção por parte de todos os inspetores de entidades de inspeção pré-embarque contratadas ou que deles receberem mandato. Exigências Governamentais 2. No desempenho das atividades de inspeção pré-embarque relacionadas a suas legislações, regulamentos e requisitos, os Membros usuários garantirão a observância do disposto no parágrafo 4 do Artigo III do GATT 1994, na medida em que seja pertinente. Local da Inspeção 3. Caberá aos Membros usuários garantir que todas as atividades de inspeção pré-embarque, incluindo a emissão de um Relatório de Liberação (Clean Report of Findings) ou de uma nota de não-emissão (note of non-issuance), sejam desempenhadas no território aduaneiro do qual as mercadorias sejam exportadas ou, caso a inspeção não possa ser 1 rica entendido que a presente disposição não obriga os Membros a permitir que entidades governamentais de outros Membros desenvolvam atividades de inspeção pré-embarque em seu território.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+realizada no mencionado território aduaneiro devido à natureza complexa dos produtos envolvidos, ou se ambas as partes concordarenm, que elas sejam realizadas no território aduaneiro no qual as mercadorias sejam fabricadas. Normas 4. Os Membros usuários providenciarão para que as inspeções de quantidade e ==qualidade== sejam realizadas de acordo com as normas definidas pelo vendedor e pelo comprador no contrato de compra e que, na ausência desses padrões, sejam aplicadas as normas internacionais pertinentes.? Transparência 5. Os Membros usuários assegurarão que as atividades de inspeção pré-embarque sejam realizadas de forma transparente.
+
+6. Os Membros usuários tomarão as medidas necessárias para garantir que, quando inicialmente contactadas pelos ==exportadores==, as entidades de inspeção pré-embarque forneçam aos ==exportadores== uma relação de toda a informação necessária para que os mesmos cumpram os requisitos da inspeção. As entidades de inspeção pré-embarque fornecerão as informações propriamente ditas mediante solicitação dos ==exportadores==. Essas informações incluirão referências às leis e regulamentos dos Membros usuários relativos a atividades de inspeção pré-embarque e também os procedimentos e critérios utilizados para fins de inspeção e verificação de preço e taxa de câmbio, os direitos dos exportadores em relação as entidades de inspeção e os procedimentos de apelação previstos no parágrafo 21 do presente Artigo. Não serão aplicadas a um embarque exigências processuais adicionais ou mudanças introduzidas nos procedimentos existentes, a menos que o exportador em questão seja informado a respeito das mesmas no momento em que a data de inspeção for acordada. Entretanto, em situações de emergência do tipo previsto nos Artigos XX e XXI do GATT 1994, essas mudanças ou exigências adicionais poderão ser aplicadas a um embarque de mercadorias antes de o exportador ter sido informado a respeito das mesmas. Essa assistência, no entanto, não liberará os exportadores de suas obrigações em relação ao cumprimento dos regulamentos de importação dos Membros usuários.
+
+7. Caberá aos Membros usuários garantir que as informações mencionadas no parágrafo 6 do presente Artigo fiquem convenientemente disponíveis aos ==exportadores== e que os escritórios de inspeção pré- embarque mantidos por entidades de inspeção pré-embarque atuem como centros de informação onde essas informações possam ser obtidas. 2 Uma norma internacional é uma norma adotada por um órgão governamental ou entidade não-governamental ao qual todos os Membros possam associar-se e que desenvolva atividades reconhecidas no campo da normalização.
+
+8. Os Membros usuários publicarão prontamente todas as leis e regulamentos aplicáveis a atividades de inspeção pré-embarque, de modo a permitir que outros governos e comerciantes tomem conhecimento dos mesmos. Proteção de Informações Comerciais Confidenciais 9. Os Membros usuários tomarão as medidas necessárias para garantir que as entidades de inspeção pré-embarque lidem com todas as informações recebidas no decorrer de uma inspeção pré-embarque como informações comerciais confidenciais na medida em que não tenham sido publicadas, não estejam disponíveis de uma forma geral a terceiras partes ou não sejam de domínio público. Os Membros usuários certificar-se-ão de que as entidades de inspeção pré-embarque mantêm procedimentos para esse fim.
+
+10. Mediante solicitação dos Membros, os Membros usuários fornecerão informações sobre as medidas que estão tomando para fazer vigorar o parágrafo 9 do presente Artigo. As disposições deste parágrafo não obrigam nenhum Membro a revelar informações confidenciais cuja divulgação possa afetar a eficácia dos programas de inspeção pré- embarque ou prejudicar o legítimo interesse comercial de qualquer empresa pública ou privada.
+
+11. Caberá aos Membros usuários garantir que as entidades de inspeção pré-embarque não divulguem informações comerciais confidenciais a qualquer terceira parte; entretanto, elas poderão compartilhar essas informações com as entidades governamentais que as contrataram ou das quais receberam mandato. Os Membros usuários assegurarão que as informações comerciais confidenciais que recebam de entidades de inspeção pré-embarque contratadas ou às quais deram mandato sejam adequadamente salvaguardadas. As entidades de inspeção pré-embarque compartilharão informações comerciais confidenciais com os governos que as contratem ou dos quais recebam mandato somente dentro dos limites habitualmente necessários para a emissão de cartas de crédito ou outras formas de pagamento ou para fins aduaneiros, de emissão de licenças de importação ou de controle de divisas.
+
+12. Os Membros usuários assegurarão que as entidades de inspeção pré- embarque não exigirão que os ==exportadores== forneçam informações sobre:
+
+(a) dados de fabricação relativos a processos patenteados, licenciados ou não revelados publicamente ou a processos cuja patente esteja pendente;
+
+(b) dados técnicos não publicados, além daqueles necessários para demonstrar a observância de regulamentos ou normas técnicas;
+
+(c) preços internos, incluindo custos de fabricação;
+
+(d) níveis de lucro;
+
+(e) os termos de contratos entre ==exportadores== e seus fornecedores, a menos que a entidade não possa fazer a inspeção em questão de outra forma. Nesses casos, a entidade solicitará apenas as informações necessárias para esse fim.
+
+13. As informações mencionadas no parágrafo 12 do presente Artigo não serão solicitadas por entidades de inspeção pré-embarque mas poderão ser voluntariamente fornecidas pelo exportador para ilustrar um caso específico.
+
+Conflitos de Interesses
+
+14. Os Membros usuários assegurarão que as entidades de inspeção pré- embarque, levando também em consideração as disposições sobre a proteção de informações comerciais confidenciais contidas nos parágrafos 9 a 13 do presente Artigo, mantenham procedimentos para evitar conflitos de interesses:
+
+(a) entre entidades de inspeção pré-embarque e quaisquer entidades vinculadas às entidades de inspeção pré-embarque em questão, incluindo quaisquer entidades na qual estas tenham interesse financeiro ou comercial ou quaisquer entidades que tenham interesse financeiro nas entidades de inspeção pré-embarque em questão e cujos embarques de mercadorias venham a ser inspecionados pelas entidades de inspeção pré-embarque;
+
+(b) entre entidades de inspeção pré-embarque e quaisquer outras entidades, incluindo outras entidades sujeitas a inspeções pré- embarque, com exceção de entidades governamentais que tenham contratado ou determinado as inspeções;
+
+(c) com divisões de entidades de inspeção pré-embarque envolvidas com atividades diferentes daquelas necessárias para realizar a inspeção.
+
+Atrasos
+
+15. Os Membros usuários assegurarão que as entidades de inspeção pré- embarque evitem atrasos indevidos na inspeção do embarque de mercadorias. Os Membros usuários assegurarão que, uma vez acordada uma data de inspeção entre uma entidade de inspeção pré-embarque e um exportador, a entidade de inspeção pré-embarque realize a inspeção na data em questão, a menos que uma nova data seja mutuamente acordada entre o exportador e a entidade de inspeção pré-embarque, ou que esta seja impedida de realizar a inspeção naquela data pelo exportador ou por motivo de força maior. 2
+
+3 Fica entendido que, para os fins do presente Acordo, motivo de força maior significa '“compulsão ou coerção irresistível, desdobramentos imprevisíveis que justifiquem o descumprimento de um contrato".
+
+16. Os Membros usuários assegurarão que, após o recebimento dos documentos finais e a conclusão da inspeção, as entidades de inspeção pré-embarque emitam um Relatório de Liberação ou forneçam explicações detalhadas por escrito especificando as razões para a sua não-emissão dentro de um prazo de cinco dias úteis. Os Membros usuários assegurarão que, no caso de não-emissão de um Relatório de Liberação, as entidades de inspeção pré-embarque dêem aos ==exportadores== a oportunidade de apresentar suas opiniões por escrito e, mediante solicitação dos mesmos, de ter seus embarques de mercadorias re- inspecionados na maior brevidade possível, em data mutuamente conveniente. ,
+
+17. Os Membros usuários assegurarão que sempre que solicitado pelos ==exportadores==, as entidades de inspeção pré-embarque façam, antes da inspeção física, uma verificação preliminar de ==preço== e, se for o caso, da taxa de ==câmbio==, com base no contrato entre o exportador e o importador, da fatura pró-forma e, se pertinente, do pedido de autorização de importação. Os Membros usuários assegurarão que um preço ou taxa de câmbio, aceitos por uma entidade de inspeção pré- embarque com base nessa verificação preliminar, não sejam rejeitados, desde que as mercadorias correspondam à documentação e/ou licença de importação. Assegurarão também que, após a realização de uma verificação preliminar, as entidades de inspeção pré-embarque informem imediatamente os exportadores, por escrito, sobre sua aceitação ou sobre suas razões pormenorizadas para a não-aceitação do preço e/ou taxa de câmbio.
+
+18. Para evitar atrasos nos pagamentos, os Membros usuários assegurarão que as entidades de inspeção pré-embarque enviem, na maior brevidade possível, um Relatório de Liberação aos ==exportadores== ou a representantes designados pelos mesmos.
+
+19. Na eventualidade de ocorrerem erros escriturais no Relatório de Liberação, os Membros usuários assegurarão que as entidades de inspeção pré-embarque corrijam o erro e enviem as informações corrigidas às partes interessadas na maior brevidade possível. Verificação de Preços 20. Para evitar superfaturamento, subfaturamento e fraudes, os Membros usuários assegurarão que as pntidades de inspeção pré-embarque façam uma verificação de preços de acordo com as seguintes diretrizes:
+
+(a) as entidades de inspeção pré-embarque só poderão rejeitar um
+
+contrato de preços acordado entre um exportador e um importador
+
+4 as obrigações dos Membros usuários em relação aos serviços relativos a valoração aduaneira das entidades de inspeção pré-embarque serão as obrigações assumidas no âmbito do GATT 1994 e dos demais Acordos Comerciais Multilaterais incluídos no Anexo 1A do Acordo que Estabelece a Organização Mundial de Comércio. A
+
+ZS6 se puderem demonstrar que suas verificações de um ==preço== insatisfatório baseiam-se num processo de verificação realizado de acordo com os critérios descritos nos subparágrafos (b) a (e);
+
+(b) a entidade de inspeção pré-embarque baseará sua comparação de preços para fins de verificação do ==preço== de exportação no(s) ==preço==(s) de mercadorias idênticas ou similares e do mesmo país de exportação oferecidas para exportação, ao mesmo tempo ou aproximadamente ao mesmo tempo e em condições de venda competitivas e comparáveis, de acordo com as práticas comerciais usuais, e sem nenhum desconto padrão aplicável. Essa comparação será realizada de acordo com os seguintes critérios:
+
+(i) serão utilizados somente preços que ofereçam uma base de comparação válida, levando em consideração fatores econômicos pertinentes do país de importação e de um país ou países utilizados para fins de comparação de preços;
+
+(ii) a entidade de inspeção pré-embarque não utilizará o ==preço== de mercadorias oferecidas para exportação a diferentes países importadores para impor arbitrariamente o ==preço== mais baixo ao embarque;
+
+(iii) a entidade de inspeção pré-embarque levará em consideração os elementos específicos relacionados no subparágrafo (c) do presente Artigo;
+
+(iv) em qualquer estágio do processo descrito acima, a entidade de inspeção pré-embarque facultará ao exportador uma oportunidade de explicar seu ==preço==;
+
+' (c) ao verificarem preços, as entidades de inspeção pré-embarque levarão adequadamente em conta os termos do contrato de venda e fatores de ajuste de aplicação geral relativos à transação; esses fatores incluirão, embora não se limitem aos mesmos, o nível comercial e o volume da venda, prazos e condições de entrega, cláusulas de reajuste de preços, especificações de ==qualidade==, características especiais de projeto, especificações especiais de embarque ou embalagem, tamanho do pedido, vendas à vista, influências sazonais, taxas de licenciamento ou de propriedade intelectual e serviços prestados no âmbito do contrato, se estes não forem costumeiramente faturados em separado; incluirão ainda determinados elementos relativos ao ==preço== do exportador, como a relação contratual entre o exportador e o importador;
+
+(d) a verificação dos custos de transporte envolverá apenas o ==preço== acordado da modalidade de transporte adotada no país de exportação, conforme indicado no contrato de venda;
+
+(e) os seguintes fatores não serão levados em consideração para fins de verificação de preços:
+
+(i) o ==preço== de venda, no país de importação, das mercadorias produzidas nesse país;
+
+(ii) o ==preço== de mercadorias a serem exportadas de um país diferente do país de exportação;
+
+(iii) o custo de produção;
+
+(iv) preços ou valores arbitrários ou fictícios. Procedimentos de Apelação 21. Os Membros usuários assegurarão que as entidades de inspeção pré- embarque estabeleçam procedimentos para receber, considerar e emitir decisões sobre queixas apresentadas por ==exportadores== e para que as informações relativas a esses procedimentos fiquem disponíveis aos ==exportadores== de acordo com o disposto nos parágrafos 6 e 7 do presente Artigo. Os Membros usuários assegurarão que os procedimentos sejam desenvolvidos e mantidos de acordo com as seguintes diretrizes:
+
+(a) as entidades de inspeção pré-embarque designarão um ou mais funcionários para ficarem disponíveis durante o horário comercial normal em cada cidade ou porto no qual tenham um escritório administrativo para receber, considerar e emitir decisões sobre as apelações ou queixas de ==exportadores==;
+
+(b) os ==exportadores== apresentarão por escrito ao(s) funcionário(s) designado(s) os fatos relativos à transação em questão, a natureza da queixa e a solução sugerida;
+
+(c) o(s) funcionário(s) designado(s) examinará(ão) com boa vontade as queixas de ==exportadores== e emitirá(ão) uma decisão na maior brevidade possível após receber a documentação mencionada no subparágrafo (b) acima.
+
+Derrogação 22. Por derrogação do disposto no Artigo 2, os Membros usuários estabelecerão que, com exceção dos embarques de peças, os embarques cujo valor seja inferior a um valor mínimo aplicável a embarques dessa natureza segundo a definição adotada pelo ==Membro usuário== não serão inspecionados, a não ser em circunstâncias excepcionais. Esse valor mínimo será parte integrante das informações fornecidas a ==exportadores== de acordo com o disposto no parágrafo 6 do presente Artigo.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -3172,7 +3562,23 @@ relativas a esses procedimentos sejam rapidamente examinadas. A
 
 relação será elaborada dentro de um prazo de dois meses da
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+entrada em vigor do Acordo Constitutivo da OMC e atualizada anualmente. A relação ficará disponível ao público. Ela será notificada à Secretaria da OMC e distribuída a todos os
+
+Membros.
+
+(c) um exportador ou entidade de inspeção pré-embarque que deseje iniciar uma controvérsia entrará em contato com a entidade independente mencionada no subparágrafo (a) do presente Artigo e solicitará a formação de um grupo especial. A entidade independente ficará responsável pelo estabelecimento do grupo especial. Este grupo especial será composto por três membros. Os membros do grupo especial serão designados de modo a evitar custos e atrasos desnecessários. O primeiro membro será selecionado entre os membros incluídos na seção (i) da relação acima pela entidade de inspeção pré-embarque interessada, desde que esse membro não seja associado a essa entidade. O segundo membro será selecionado entre os membros incluídos na seção (ii) da relação acima pelo exportador interessado, desde que esse membro não seja associado ao exportador. O terceiro membro será selecionado entre os peritos incluídos na seção (iii) da relação acima pela entidade independente mencionada no subparágrafo (a) do presente Artigo. Não serão feitas objeções a qualquer perito comercial independente selecionado entre os peritos incluídos na seção (iii) da relação acima;
+
+(d) o perito comercial independente selecionado da seção (iii) da relação acima será designado presidente do grupo especial. Ele tomará as decisões necessárias para assegurar uma solução rápida da controvérsia pelo grupo especial, como, por exemplo, se os fatos do caso exigem que os panelistas se reúnam e, sendo necessária tal reunião, onde ela se realizará, levando em consideração o local da inspeção em questão;
+
+(e) se as partes envolvidas na controvérsias concordarem, a entidade independente mencionada no subparágrafo (a) do presente Artigo poderá selecionar um perito comercial independente entre aqueles incluídos na seção (iii) da relação acima para examinar a controvérsia em questão. Esse perito tomará as decisões necessárias para garantir uma solução rápida para a controvérsia, levando em consideração, por exemplo, o local da inspeção em questão;
+
+(£) o objetivo do exame será estabelecer se, no decorrer da inspeção que deu origem à controvérsia, as partes nela
+
+envolvidas observaram as disposições do presente Acordo. Os procedimentos serão expeditos e oferecerão a ambas as partes uma oportunidade para apresentar suas opiniões pessoalmente ou por escrito;
+
+(g) as decisões do grupo especial de três membros serão tomadas em regime de voto majoritário. A decisão sobre a controvérsia será apresentada dentro de um prazo de oito dias úteis a contar da data de solicitação do exame independente e será comunicada às partes envolvidas na controvérsia. Este prazo poderá ser dilatado mediante acordo entre as partes envolvidas na controvérsia. O grupo especial ou o perito comercial independente repartirá os custos, com base nos méritos do caso em questão;
+
+(h) a decisão do grupo especial será obrigatória para a entidade de inspeção pré-embarque e [o exportador envolvidos na controvérsia.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -3383,7 +3789,27 @@ a serem cumpridas sejam claramente definidas. Em particular:
 
 (Db) independentemente da medida ou instrumento de política comercial ao qual estão vinculadas, as regras de origem não sejam utilizadas como instrumentos para a consecução direta ou indireta de objetivos comerciais;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(c) as regras de origem não criem, elas mesmas, efeitos restritivos, distorcivos ou desorganizadores do comércio internacional. Elas não implicarão exigências indevidamente rigorosas nem exigirão a observância de condições não relacionadas à fabricação ou ao processamento como um pré- requisito para a determinação do ==país de origem==. No entanto, custos não diretamente relacionados à fabricação ou ao processamento poderão ser incluídos para fins de aplicação de um critério de percentagem ==ad valorem== compatível com o disposto no subparágrafo (a);
+
+(d) as regras de origem que aplicarem às importações e às exportações não sejam mais rigorosas do que aquelas aplicadas para determinar se uma mercadoria é nacional ou não e que as mesmas não discriminem entre outros Membros, independgntemente da afiliação dos fabricantes da mercadoria em questão; '
+
+É (e) suas regras de origem sejam administradas de forma consistente, uniforme, imparcial e razoável;
+
+(£) que suas regras de origem sejam baseadas numa regra positiva. As regras de origem que definem o que não confere origem (regra negativa) serão permitidas para fins de esclarecimento de uma regra positiva ou em casos individuais em que não seja necessária uma determinação positiva de origem;
+
+(g) suas legislações, regulamentos e normas judiciais e administrativas de aplicação geral relacionadas a regras de origem sejam publicadas como se estivessem sujeitas às disposições do parágrafo 1 do Artigo X do GATT 1994 e em conformidade com as mesmas;
+
+(h) mediante solicitação de um exportador, importador ou qualquer pessoa que apresente uma razão justificável, os
+
+2 Na que se refere as regras de origem aplicadas às compras governamentais, a presente disposição não criará obrigações adicionais âquelas já assumidas por Membros no âmbito do GATT 1994.
+
+resultados das avaliações da origem que confeririam a uma mercadoria sejam emitidos na maior brevidade possível, mas dentro de um prazo máximo de 150 dias? após a apresentação de um pedido de avaliação dessa natureza, desde que tenham sido apresentados todos os elementos necessários à sua realização. Os pedidos de avaliação serão aceitos antes de ser iniciado o comércio das mercadorias envolvidas e poderão ser aceitos em qualquer momento posterior. Essas avaliações terão validade durante um período de três anos, desde que os fatos e condições, inclusive as regras de origem, sob os quais tenham sido realizadas, permaneçam comparáveis. Observada a exigência de que as partes interessadas sejam previamente notificadas, essas avaliações deixarão de ter validade no momento em que for tomada uma decisão contrária à avaliação como resultado de um exame realizado nas condições previstas no subparágrafo (j). Essas avaliações ficarão disponíveis ao público, observados os limites previstos no subparágrafo (k) ;
+
+(i) ao introduzirem mudanças em suas regras de origem ou elaborarem novas regras de origem, essas mudanças não sejam aplicadas retroativamente como previsto em suas leis ou regulamentos e sem prejuízo dos mesmos;
+
+(3) qualquer medida administrativa que tomem em relação à determinação da origem seja prontamente reexaminável por tribunais ou processos judiciais, arbitrais ou administrativos independentes da autoridade que emitiu a determinação, e que esse novo exame possa modificar ou reverter a determinação;
+
+(k) todas as informações confidenciais por natureza ou fornecidas em bases confidenciais para fins de aplicação de regras de origem sejam tratadas como estritamente confidenciais pelas autoridades envolvidas, que não as revelarão sem a permissão expressa da pessoa ou governo que as forneceu, a não ser no contexto de processos judiciais e na medida necessária para atendê-los.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -3437,7 +3863,19 @@ Levando em consideração o objetivo de todos os Membros de estabelecer regras d
 
 (e) suas legislações, regulamentos e decisões judiciais e administrativas de aplicação geral relacionados a regras de origem sejam publicados como se estivessem sujeitos às disposições do parágrafo 1 do Artigo X do GATT 1994 e em conformidade com as mesmas;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(£) mediante solicitação de um exportador, importador ou qualquer pessoa que apresente uma razão justificável, os resultados das avaliações da origem que confeririam a uma mercadoria sejam emitidos na maior brevidade possível, mas dentro de um prazo máximo de 150 dias após a apresentação de um pedido de avaliação dessa natureza, desde que tenham sido apresentados todos os elementos necessários à sua realização. Os pedidos de avaliação serão aceitos antes de ser iniciado o comércio das mercadorias envolvidas e poderão ser aceitos em qualquer momento posterior. Essas avaliações terão validade durante um período de três anos, desde que os fatos e condições, inclusive as regras de origem, sob os quais tenham sido realizadas permaneçam comparáveis. Observada a exigência de que as partes interessadas sejam previamente notificadas, essas avaliações deixarão de ter validade no momento em que for tomada uma decisão contrária à avaliação como resultado de um exame realizado nas condições previstas no subparágrafo (h) adiante. Essas avaliações ficarão disponíveis ao público, observados os limites previstos no subparágrafo (i) abaixo;
+
+(9) ao introduzirem mudanças em suas regras de origem ou elaborarem novas regras de origem, essas mudanças não sejam aplicadas retroativamente como previsto em suas leis ou regulamentos e sem prejuízo dos mesmos;
+
+(hn) qualquer medida administrativa que tomem em relação à determinação da origem. seja prontamente reexaminável por tribunais ou processos judiciais, arbitrais ou administrativos
+
+Zy% independentes da autoridade que emitiu a determinação, e que esse novo exame possa modificar ou reverter a determinação;
+
+(i) todas as informações confidenciais por natureza ou fornecidas em bases confidenciais para fins de aplicação de regras de origem sejam tratadas como estritamente confidenciais pelas autoridades envolvidas, que não as revelarão sem a permissão expressa da pessoa ou governo que as forneceu, a não ser no contexto de processos judiciais e na medida necessária para atendê-los.
+
+PARTE III PROCEDIMENTOS RELATIVOS A NOTIFICAÇÕES, EXAMES, CONSULTAS E SOLUÇÃO DE
+
+CONTROVÉRSIAS
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -3531,7 +3969,67 @@ tão
 
 (£) as regras de origem deverão ser coerentes;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(9) as regras de origem deverão basear-se numa regra positiva. As regras negativas poderão ser usadas para fins de esclarecer uma regra positiva.
+
+Programa de Trabalho
+
+2. (a) O programa de trabalho será iniciado na maior brevidade possível após a entrada em vigor do Acordo Constitutivo da OMC e será concluído três anos após o seu início.
+
+(b) O Comitê e o Comitê Técnico previstos no Artigo 4 serão
+
+. os órgãos adequados para desenvolver esse trabalho.
+
+(c) Para obter contribuição pormenorizada do CCA, o Comitê solicitará ao Comitê Técnico que forneça suas interpretações e opiniões resultantes do trabalho descrito adiante com base nos princípios listados no parágrafo 1. Para garantir a conclusão do programa de trabalho de ==harmonização== dentro do prazo previsto, esse trabalho será realizado por setor de produtos, representado por diversos capítulos ou seções da nomenclatura do Sistema Harmonizado (SH).
+
+(i) Produtos Totalmente Obtidos e Operações ou Processos
+
+Mínimos O Comitê Técnico desenvolverá definições harmonizadas para:
+
+- bens a serem considerados totalmente obtidos num país. Este trabalho será o mais detalhado possível;
+
+- operações ou processos mínimos que, por si só, não conferem origem a um produto.
+
+Os resultados deste trabalho serão encaminhados ao Comitê
+
+dentro de um prazo de três meses a contar da data de
+
+recebimento da solicitação apresentada pelo Comitê.
+
+Zé (ii) Transformação Substancial - Mudança na Classificação Tarifária
+
+- O Comitê Técnico considerará e pormenorizará, com base no critério de transformação substancial, a utilização da mudança na posição ou subposição tarifária ao desenvolver regras de origem para determinados produtos ou setor de produtos e, se apropriado, a mudança mínima na nomenclatura que satisfaz esse critério.
+
+- O Comitê Técnico dividirá o trabalho acima por produto, levando em consideração os capítulos ou seções da nomenclatura do SH, de modo a apresentar os resultados de seu trabalho pelo menos trimestralmente. O Comitê Técnico concluirá o trabalho acima dentro de um prazo de um ano e três meses após receber a solicitação do Comitê.
+
+(iii) Transformação Substancial - Critérios Suplementares
+
+Uma vez concluído o trabalho previsto no subparágrafo (ii)
+
+para cada setor de produtos ou categoria individual de
+
+produtos em que a utilização exclusiva da nomenclatura do SH
+
+não permitir a expressão de transformação substancial, o
+
+Comitê Técnico:
+
+- considerará e aperfeiçoará, com base no critério de transformação substancial, a utilização, de maneira suplementar ou exclusiva, de outras exigências, inclusive percentagens ad valoremt e/ou operações de fabricação ou processamento?, ao desenvolver regras de origem para determinados produtos ou um setor de produtos;
+
+- poderá fornecer explicações para suas propostas;
+
+- dividirá o trabalho acima por produto, levando em consideração os capítulos ou seções da nomenclatura do SH, de modo a apresentar os resultados de seu trabalho ao Comitê pelo menos trimestralmente. O Comitê Técnico concluirá o trabalho acima dentro de um prazo de dois anos e três meses a contar da data de recebimento da solicitação do Comitê.
+
+Papel do Comitê
+
+3. Com base nos princípios listados no parágrafo 1:
+
+4 sa for prescrito o critério de percentagens ==ad valorem==, o método a ser utilizado para calcular essa percentagem será também indicado nas regras de origem.
+
+E Se for prescrito critério de operação de fabricação ou processamento, a operação que confere origem ao produto em questão será especificada com precisão.
+
+(a) o Comitê considerará periodicamente as interpretações e opiniões do Comitê Técnico, em conformidade com os prazos previstos nas seções (i), (ii) e (iii) do parágrafo 2(c), com vistas a endossar essas interpretações e opiniões. O Comitê poderá solicitar ao Comitê Técnico que refine ou aperfeiçoe seu trabalho e/ou desenvolva novas abordagens. Visando a auxiliar o Comitê Técnico, o Comitê deverá fornecer suas razões para solicitações de trabalhos adicionais e, se apropriado, sugerir abordagens alternativas;
+
+(b) uma vez concluído todo o trabalho identificado nas seções (i), (ii) e (iii) acima, o Comitê considerará os resultados em termos de sua coerência geral. Resultados do Programa de Trabalho de ==Harmonização== e Trabalhos Subsegientes 4. A Conferência Ministerial estabelecerá os resultados do programa de trabalho de garmonização num anexo que será parte integrante do presente Acordo.º A Conferência Ministerial estabelecerá um prazo para a entrada em vigor desse anexo. 4 Simultaneamente, será dada consideração a mecanismos para a solução de controvérsias relacionadas à classificação aduaneira.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -3565,7 +4063,17 @@ tão
 
 > **Pegadinha provável:** A banca inverte as funções das regras ou proíbe totalmente a regra negativa.
 
-- **Art. 4 · OMC Regras de Origem** — Instituições 1. Estabelece-se um Comitê para Regras de Origem (denominado neste Acordo "o Comitê"), composto pelos representantes de cada um dos Membr… (1 questão)
+**Art. 4 · OMC Regras de Origem**
+
+ARTIGO 4
+
+Instituições
+
+1. Estabelece-se um Comitê para Regras de Origem (denominado neste Acordo "o Comitê"), composto pelos representantes de cada um dos Membros. O Comitê elegerá seu próprio Presidente e se reunirá conforme necessário, mas nunca menos de uma vez por ano, visando a proporcionar aos Membros a oportunidade de consultarem-se sobre questões relativas à operação das Partes I, II, III e IV do Acordo ou para promover os objetivos estabelecidos nessas Partes e desempenhar outras responsabilidades designadas ao mesmo no âmbito do presente Acordo ou pelo Conselho para o Comércio de Bens. Quando necessário, o Comitê solicitará informações e orientações ao Comitê Técnico mencionado no parágrafo 2 sobre questões relacionadas ao presente Acordo. O Comitê poderá ainda solicitar outros trabalhos do Comitê Técnico considerados apropriados à promoção dos objetivos do presente Acordo acima mencionados. A Secretaria da OMC atuará como Secretaria do Comitê;
+
+2. Será estabelecido um Comitê Técnico sobre Regras de Origem (denominado neste Acordo "Comitê Técnico") sob os auspícios do Conselho de Cooperação Aduaneira (CCA), descrito no Anexo I. O Comitê Técnico desenvolverá o trabalho técnico previsto na Parte IV e prescrito no Anexo 1I. Quando apropriado, o Comitê Técnico solicitará informações e crientações ao Comitê sobre questões relacionadas ao presente Acordo. O Comitê Técnico poderá ainda solicitar outros trabalhos do Comitê considerados apropriados à promoção dos objetivos do presente Acordo acima mencionados. A Secretaria do CCA atuará como Secretaria do Comitê Técnico.
+
+
 **Palavras-chave:** ad valorem · harmonização · definição · não preferenciais · regimes autônomos · país de origem · alcance · compras públicas
 
 **O que a banca cobra**
@@ -3601,7 +4109,29 @@ Disposições Gerais
 
 3. As regras sobre os procedimentos para o licenciamento de importações serão neutras em sua aplicação e administradas justa e equitativamente.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+4. (a) As regras e todas as informações relativas aos procedimentos para a apresentação de pedidos de licenças, incluindo a qualificação de pessoas físicas, pessoas jurídicas e instituições para apresentar esses pedidos, o(s) órgão(s) administrativo(s) a ser(em) contatado(s) e as listas de produtos sujeitos a licenciamento serão publicados nos instrumentos notificados ao ==Comitê== de Licenças de Importação estabelecido, no Artigo 4 (neste Acordo denominado "==Comitê==") , de modo que governos” e agentes comerciais possam tomar conhecimento das mesmas. Sempre que possível, essa ==publicação== será feita vinte e um dias antes da data efetiva de vigência do requisito, mas nunca após essa data efetiva. Quaisquer exceções, derrogações ou mudanças efetuadas ou geradas pelas regras relativas aos procedimentos de licenciamento ou pela lista de produtos sujeitos a licença de importação serão publicadas da mesma maneira e dentro dos mesmos prazos especificados acima. Serão enviadas cópias dessas publicações para a Secretaria da OMC.
+
+(b) Os Membros que desejarem apresentar comentários por escrito
+
+terão uma oportunidade para discutir esses comentários mediante solicitação. O Membro interessado considerará adequadamente esses comentários e os resultados da referida discussão.
+
+5. Os formulários dos pedidos e os formulários para a renovação de licenças serão os mais simples possíveis. A autoridade competente poderá exigir documentos e informações considerados estritamente necessários 1 Os procedimentos referidos como "licenciamento", bem como outros procedimentos administrativos similares.
+
+Nenhuma disposição do presente Acordo será interpretada no sentido de implicar que a base, alcance ou duração de uma medida que estiver sendo implementada por meio de um procedimento de licenciamento poderá ser questionada no âmbito do presente Acordo.
+
+Para os fins do presente Acordo, o termo "governos" incluirá as autoridades competentes das Comunidades Européias.
+
+t39 para o funcionamento adequado do regime de licenciamento no momento da apresentação do ==pedido==.
+
+6. Os procedimentos para a apresentação de pedidos e os procedimentos para a renovação de licenças serão os mais simples possíveis. Os requerentes terão um prazo razoável para apresentarem os pedidos de licença. Se for especificado um prazo, esse prazo será de pelo menos vinte e um dias, podendo ser prorrogado se forem recebidos pedidos incompletos dentro do referido prazo. Os requerentes precisarão contatar apenas um órgão administrativo para apresentarem um ==pedido==. Se for estritamente necessário contatar mais de um órgão administrativo, os requerentes não precisarão contatar mais de três órgãos administrativos.
+
+7. Nenhum ==pedido== será rejeitado por erros insignificantes na documentação que não alterem os dados básicos contidos no mesmo. Não será aplicada qualquer penalidade mais severa do que a necessária para conformar uma advertência no caso de serem detectadas omissões ou erros na documentação ou nos procedimentos que tenham sido obviamente cometidos sem intenção fraudulenta ou patente negligência.
+
+8. As importações licenciadas não serão recusadas devido a variações insignificantes de valor, quantidade ou peso em relação aos valores designados na licença decorrentes de diferenças ocorridas durante o embarque, diferenças inerentes a embarques a granel e outras pequenas diferenças compatíveis com a prática comercial costumeira. 9. As divisas necessárias ao pagamento de importações licenciadas ficarão disponíveis aos titulares de licença nas mesmas bases em que ficariam para importadores de mercadorias não sujeitas a licenças de importação.
+
+10. O disposto no Artigo XXI do GATT 1994 aplicar-se-á a exceções por razões de segurança.
+
+11. O disposto no presente Acordo não obrigará nenhum Membro a revelar informações confidenciais que possam impedir a aplicação da lei ou que sejam por qualquer outro motivo contrárias ao interesse público ou prejudiciais aos legítimos interesses comerciais de empresas públicas ou privadas.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -3651,7 +4181,7 @@ ZÃo 2. As seguintes disposições,” além daquelas previstas nos parágrafos 
 
 (iii) os pedidos de licença, quando apresentados de forma adequada e completa e acompanhados de todos os seus componentes, sejam imediatamente aprovados ao serem recebidos ou, no máximo, dentro de um prazo de dez dias úteis, se não for administrativamente viável aprová-los no ato de sua entrega;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(b) os Membros reconhecem que o ==licenciamento automático== de importações poderá ser necessário sempre que outros procedimentos adequados não estiverem disponíveis. (6) ==licenciamento automático== de importações poderá ser mantido na medida em que as circunstâncias que o originaram continuarem a existir e seus propósitos administrativos básicos não possam ser alcançados de outra maneira.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -3699,7 +4229,43 @@ licenciamento de importações. Os procedimentos não-automáticos para licencia
 
 3. No caso de o ilicenciamento ser necessário para fins não relacionados à implementação de restrições quantitativas, os Membros publicarão informações suficientes para que outros Membros e comerciantes fiquem cientes das bases necessárias para a concessão e/ou alocação de licenças.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+4. Quando um Membro oferecer a pessoas físicas, pessoas jurídicas ou instituições a possibilidade de solicitar exceções ou derrogações da exigência de obter licenças para suas importações, ele incluirá esse fato nas informações publicadas no âmbito do parágrafo 4 do Artigo 1, bem como informações sobre como um ==pedido== dessa natureza deve ser apresentado e, na medida do possível, uma indicação das circunstâncias sob as quais esses pedidos seriam considerados.
+
+5. (a) Mediante solicitação de qualquer Membro interessado no comércio do produto em questão, os Membros fornecerão todas as informações pertinentes sobre:
+
+(i) a administração das restrições;
+
+(ii) as licenças de importação concedidas ao longo de um período recente;
+
+(iii) a distribuição dessas licenças entre países fornecedores;
+
+(iv) na medida do possível, estatísticas relativas às importações (a saber, valor e/ou volume) dos produtos sujeitos a licenciamento para importação. Os países em desenvolvimento Membros não terão qualquer ônus administrativo ou financeiro adicional para obter essas informações;
+
+(b) Os Membros que administram quotas por meio do licenciamento publicarão o valor geral das quotas a serem aplicadas por quantidade e/ou valor, as datas de abertura e fechamento das quotas e qualquer mudança nelas ocorrida, dentro dos prazos previstos no parágrafo 4 do Artigo 1 e de modo a permitir que governos e comerciantes tomem conhecimento dessas informações;
+
+(c) no caso de quotas alocadas entre países fornecedores, o Membro que estiver aplicando as restrições informará prontamente todos
+
+os demais Membros interessados em fornecer o produto em questão sobre as parcelas da quota alocada naquele momento, por quantidade ou valor, aos diversos países fornecedores e publicará essas informações dentro dos prazos especificados no parágrafo 4 do Artigo 1 e de maneira a permitir que governos e comerciantes tomem conhecimento das mesmas;
+
+(4) quando surgirem situações que acarretem a necessidade de antecipar uma data de abertura de quotas, as informações mencionadas no parágrafo 4 do Artigo 1 serão publicadas dentro dos prazos especificados no parágrafo 4 do Artigo 1 e de maneira a permitir que governos e comerciantes tomem conhecimento das mesmas ; ,
+
+(e) qualquer pessoa física, pessoa Jurídica ou instituição que cumpra os requisitos legais e administrativos do Membro importador poderá solicitar uma licença e ter essa solicitação considerada. Se o ==pedido== de licença não for aprovado, o requerente, mediante solicitação, será informado a respeito das razões que levaram a essa não-aprovação e terá o direito de apelar da decisão ou de solicitar um novo exame do ==pedido== de acordo com a legislação ou processos internos do Membro importador;
+
+(£f) a menos que não seja possível por razões que escapem do controle do Membro, o prazo para a tramitação dos pedidos não será superior a trinta dias se os pedidos forem considerados por ordem de chegada e não superior a sessenta dias se todos os pedidos forem considerados simultaneamente. Neste caso, O prazo para a tramitação dos pedidos começará no dia seguinte à data final do período anunciado para a apresentação de pedidos;
+
+(g) o prazo de validade das licenças terá uma duração razoável e não será curto a ponto de prejudicar as importações. O prazo de validade das licenças não prejudicará as importações de fontes distantes, a não ser em casos especiais em que as importações sejam necessárias para satisfazer exigências de curto prazo;
+
+(n) na administração das quotas, os Membros não impedirão que as importações sejam efetuadas de acordo com as licenças emitidas e não desestimularão a plena utilização das quotas;
+
+(i) ao emitirem licenças, os Membros levarão em consideração a conveniência de emitirem licenças para produtos em quantidades econômicas;
+
+(5) na alocação de licenças, o Membro deverá considerar o desempenho das importações do requerente. Nesse contexto, ele deverá considerar se as licenças anteriormente emitidas foram plenamente utilizadas ao longo de um período representativo recente. Se as licenças não tiverem sido plenamente utilizadas, o Membro examinará as razões que geraram esse fato e levará em consideração essas razões ao alocar novas licenças. Também será considerada a possibilidade de distribuir um número razoável de
+
+licenças a novos importadores, levando em consideração a conveniência de emitir licenças para produtos em quantidades econômicas. Nesse contexto, os importadores que realizam importações de produtos originários de países em desenvolvimento Membros, principalmente de países de menor desenvolvimento relativo Membros, serão especialmente considerados;
+
+(k) no caso de quotas administradas por meio de licenças que não sejam plocadas entre países fornecedores, os titulares de licença poderão escolher livremente as fontes de importações. No caso de quotas alocadas entre países fornecedores, a licença estipulará claramente o país ou países;
+
+(1) na aplicação do parágrafo 8 do Artigo 1, poderão ser feitos ajustes compensatórios em futuras alocações de licenças quando as importações ultrapassarem o nível de uma licença anterior.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -3763,7 +4329,7 @@ Notificação 1. Os Membros que instituírem procedimentos de licenciamento ou i
 
 4. Os Membros notificarão o ==Comitê== a respeito da(s) ==publicação==(ões) na qual as informações exigidas no âmbito do parágrafo 4 do Artigo 1 serão publicadas.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+5. Qualquer Membro interessado que considerar que um outro Membro não notificou a instituição de um procedimento para o licenciamento de importações ou de mudanças introduzidas no mesmo, de acordo com o disposto nos parágrafos 1 a 3 do presente Artigo, poderá levar esse fato à atenção desse outro Membro. Se a notificação não for feita prontamente após esse contato, o Membro poderá, ele mesmo, notificar o procedimento de licenciamento ou as mudanças introduzidas no mesmo, podendo incluir nessa notificação todas as informações pertinentes e disponíveis.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -3835,7 +4401,21 @@ Instituições É estabelecido, no âmbito do presente Acordo, um ==Comitê== so
 
 > **Pegadinha provável:** A banca pode confundir a frequência das reuniões com a do exame bienal.
 
-- **Art. 7 · OMC Licenciamento** — Exame 1. O Comitê examinará a implementação e operação do presente Acordo sempre que necessário, mas pelo menos uma vez a cada dois anos, levando : em… (1 questão)
+**Art. 7 · OMC Licenciamento**
+
+ARTIGO 7
+
+Exame
+
+1. O ==Comitê== examinará a implementação e operação do presente Acordo sempre que necessário, mas pelo menos uma vez a cada dois anos, levando : em consideração seus objetivos e os direitos e obrigações nele previstos.
+
+2. Como base para o exame do ==Comitê==, a Secretaria da OMC preparará um relatório factual baseado nas informações fornecidas de acordo com o Artigo 5, respostas ao questionário anual sobre os procedimentos necessários para o licenciamento de importações” e outras informações confiáveis pertinentes disponíveis ao mesmo. O relatório fornecerá uma sinopse das informações mencionadas acima, indicando, em particular, quaisquer mudanças ou desenvolvimentos ocorridos no período em exame e qualquer outra informação que o ==Comitê==, a seu critério, decida fornecer.
+
+3. Os Membros comprometem-se a preencher o questionário anual sobre procedimentos para o licenciamento de importações sem demora e por completo.
+
+4. O ==Comitê== informará o Conselho para o Comércio de Bens a respeito de mudanças ocorridas no período abordado por esses exames.
+
+
 **Palavras-chave:** comitê · publicação · licenciamento automático · não automático · definição · pedido · condição prévia · documentação não aduaneira
 
 **O que a banca cobra**
@@ -4065,7 +4645,13 @@ Parágrafo único. Os termos "dano" e "indústria doméstica" deverão ser enten
 
 > **Pegadinha provável:** A banca tende a trocar suspensão por encerramento ou a manter direitos provisórios.
 
-- **Art. 10 · Lei 9.019** — Para efeito de execução orçamentária, as receitas oriundas da cobrança dos direitos antidumping e dos direitos compensatórios, classificadas como rece… (1 questão)
+**Art. 10 · Lei 9.019**
+
+**Art. 10.** Para efeito de execução orçamentária, as receitas oriundas da cobrança dos direitos antidumping e dos direitos compensatórios, classificadas como receitas originárias, serão enquadradas na categoria de entradas compensatórias previstas no parágrafo único do art. 3º da Lei nº 4.320, de 17 de março de 1964.
+
+Parágrafo único. As receitas oriundas da cobrança dos direitos antidumping e dos Direitos Compensatórios de que trata este artigo, serão destinadas ao Ministério do Desenvolvimento, Indústria e Comércio Exterior, para aplicação na área de comércio exterior, conforme diretrizes estabelecidas pela CAMEX. (Incluído pela Medida Provisória nº 2.158-35, de 2001)
+
+
 **Palavras-chave:** direito compensatório · direito provisório · subsídio · prática anticoncorrencial · obrigatoriedade · eliminação · subsídios proibidos · desempenho exportador
 
 **O que a banca cobra**
@@ -4116,7 +4702,13 @@ Duração e Revisão das Medidas de ==Salvaguarda==
 
 4. A fim de facilitar o ajustamento, se a duração prevista de uma medida de ==salvaguarda==, notificada de conformidade com as disposições do parágrafo primeiro do Artigo 12, for superior a um ano, a medida será liberalizada progressivamente, em intervalos regulares, durante o período de aplicação. Se a duração da medida for superior a três anos, O Membro que a aplicar examinará a situação o mais tardar na metade do período de aplicação da medida e, se for o caso, suspenderá a medida ou acelerará o ritmo da liberalização. Uma medida prorrogada nos termos do parágrafo segundo não será mais restritiva do que o era ao cabo do período inicial e sua liberalização deverá prosseguir.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+5. Nenhuma medida de ==salvaguarda== voltará a ser aplicada à importação de um produto que tenha estado sujeito a uma medida dessa natureza adotada após a data de entrada em vigor do Acordo que cria a Organização Mundial de Comércio até que seja transcorrido período igual âquele durante o qual se tenha aplicado anteriormente tal medida, desde que o período de nãc-aplicação seja de pelo menos dois anos.
+
+6. Não obstante o disposto no parágrafo 5, poderá voltar a ser aplicada à importação de um produto uma medida de ==salvaguarda== cuja duração seja de 180 dias ou menos, caso:
+
+a) haja transcorrido pelo menos um ano desde a data de introdução de uma medida de ==salvaguarda== à importação daquele produto; e
+
+b) não tenha sido aplicada tal medida de ==salvaguarda== ao mesmo produto mais de duas vezes no período de cinco anos imediatamente anterior à data de introdução da medida.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -4168,7 +4760,9 @@ ameaça de prejuízo, entender-se-á por "indústria nacional" o conjunto dos pr
 
 2. (a) No curso da ==investigação== destinada a determinar se o aumento das ==importações== tem causado ou ameaçam causar ==prejuízo grave== a uma indústria nacional nos termos do presente Acordo, as autoridades competentes avaliarão todos os fatores relevantes de caráter objetivo e quantificável que tenham relação com a situação daquela indústria, especialmente o ritmo de crescimento das importações do produto considerado bem como seu crescimento em volume, em termos absolutos e relativos; a parcela do mercado interno absorvida pelas importações em acréscimo; as alterações no nível de vendas; a produção; a produtividade; a utilização da capacidade; os lucros e perdas; e o emprego.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(b) Não se procederá à determinação a que se refere o subparágrafo (a) a menos que a ==investigação== demonstre, com base em provas objetivas, a existência de um nexo de causalidade entre o aumento das ==importações== do produto em questão e o ==prejuízo grave== ou a ameaça de prejuízo grave. Quando outros fatores que não o aumento das importações estiverem simultaneamente causando prejuízo à indústria nacional, tal prejuízo não poderá ser atribuído ao aumento das importações.
+
+(c) As autoridades competentes providenciarão com presteza, de conformidade com as disposições do Artigo 3, a publicação de uma análise pormenorizada do caso que está sendo objeto de ==investigação== bem como uma demonstração da relevância dos fatores examinados.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -4254,7 +4848,7 @@ Aplicação de Medidas de ==Salvaguarda==
 
 2. (a) Nos casos em que seja distribuída uma quota entre países supridores, o Membro que aplica as restrições poderá buscar um acordo quanto à distribuição das parcelas da quota com todos os demais Membros que tenham um interesse substancial no suprimento do produto em questão. Nos casos em que tal método não seja razoavelmente factível, o Membro interessado atribuirá aos Membros que tenham um interesse substancial no suprimento do produto parcelas baseadas nas proporções da quantidade ou valor totais das ==importações== do produto efetuadas por tais Membros durante um período representativo anterior, levando devidamente em conta quaisquer fatores especiais que possam ter afetado ou estar afetando o comércio desse produto.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(b) Um Membro poderá afastar-se do disposto no subparágrafo (a) desde que se realizem consultas ao amparo do parágrafo 3 do Artigo 12 sob os auspícios do Comitê de Salvaguardas criado nos termos do parágrafo primeiro do Artigo 13 e com a condição de que seja apresentada ao Comitê demonstração clara de que (i) as ==importações== procedentes de certos Membros aumentaram em percentuais desproporcionais relativamente ao aumento total das ==importações== Go produto em pauta no período representativo, (ii) as razões para o afastamento do disposto no subparágrafo (a) são justificadas, e (iii) as condições de tal afastamento são egúitativa para todos os supridores do produto em pauta. A duração de qualquer medida dessa natureza não se prolongará além do período inicial previsto no parágrafo primeiro do Artigo 7. +60) afastamento mencionado acima não será permitido em caso de ameaça de ==prejuízo grave==.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -4390,7 +4984,131 @@ Cada Membro adotará ou manterá, na medida do razoável, procedimentos que perm
 
 (a) o pagamento de direitos aduaneiros, tributos e encargos determinados antes da chegada ou no momento da chegada dos bens e uma ==garantia== para qualquer quantidade ainda não determinada na forma de fiança, depósito ou outro instrumento adequado previsto em suas leis e regulamentos; ou
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(b) uma ==garantia== sob a forma de fiança, depósito ou outro instrumento adequado previsto em suas leis e regulamentos.
+
+3.3. Tal ==garantia== não será superior ao montante que o Membro exige para assegurar o pagamento de direitos aduaneiros, tributos e encargos finalmente devidos em razão dos bens cobertos pela ==garantia==.
+
+3.4. Nos casos em que tenha sido identificada uma infração que exija a imposição de penalidades pecuniárias ou multas, a ==garantia== poderá ser exigida para as penalidades e multas que possam ser impostas.
+
+3.5. As garantias previstas nos parágrafos 3.2 e 3.4 serão liberadas quando não forem mais necessárias.
+
+3.6. Nada nestas disposições afetará o direito dos Membros de examinar, reter, apreender ou confiscar os bens ou deles dispor de qualquer maneira que não seja incompatível com os direitos e obrigações do Membro no âmbito da OMC.
+
+4. Gestão de risco
+
+4.1. Cada Membro adotará ou manterá, na medida do possível, um sistema de gestão de risco para controle aduaneiro.
+
+4.2. Cada Membro elaborará e aplicará sua gestão de risco de forma a evitar discriminação arbitrária ou injustificável ou restrição disfarçada ao comércio internacional.
+
+4.3.Cada Membro concentrará o controle aduaneiro e, na medida do possível, outros controles de fronteira relevantes, sobre cargas de alto risco, e tornará mais ágil a liberação de cargas de baixo risco. Um Membro poderá também selecionar, de forma aleatória, cargas a serem submetidas a tais controles como parte da sua gestão de risco.
+
+4.4. Cada Membro baseará sua gestão de risco em uma avaliação do risco que utilize critérios de seleção adequados. Tais critérios de seleção poderão incluir, dentre outros, o código no Sistema Harmonizado, a natureza e descrição dos bens, o país de origem, o país de onde os bens foram enviados, o valor dos bens, o histórico de cumprimento de obrigações aduaneiras dos comerciantes e a modalidade de transporte.
+
+5. Auditoria pós-despacho aduaneiro
+
+5.1. Com vistas a tornar mais ágil a liberação dos bens, cada Membro adotará ou manterá mecanismo de auditoria posterior ao despacho aduaneiro para assegurar o cumprimento das leis e regulamentos aduaneiros aplicáveis.
+
+5.2 Cada Membro selecionará uma pessoa ou carga para auditoria pós-despacho aduaneiro com base no risco, que poderá incluir critérios de seleção adequados. Cada Membro realizará auditorias pós-despacho aduaneiro de forma transparente. Quando uma pessoa estiver envolvida no processo de auditoria e forem obtidos resultados conclusivos, o Membro notificará, sem demora, a pessoa cujos registros foram auditados a respeito dos resultados, dos seus direitos e obrigações, e das razões para os resultados.
+
+5.3 A informação obtida na auditoria pós-despacho aduaneiro poderá ser usada em processos administrativos ou judiciais posteriores.
+
+5.4 Os Membros usarão, sempre que viável, o resultado de auditoria pós-despacho aduaneiro na aplicação de gestão de riscos.
+
+6. Estabelecimento e publicação do tempo médio de liberação
+
+6.1 Os Membros são incentivados a calcular e publicar, periodicamente e de maneira uniforme, o tempo médio necessário para a ==liberação de bens==, pelo uso de ferramentas como, dentre outros, o Estudo sobre o Tempo de Liberação da Organização Mundial de Aduanas (referida no presente acordo como o "OMA") 6 .
+
+6.2 Os Membros são incentivados a compartilhar com o Comitê suas experiências no cálculo do tempo médio de liberação, incluindo metodologias utilizadas, os entraves identificados, e quaisquer efeitos sobre a eficiência.
+
+7. Medidas de ==Facilitação do Comércio== para operadores autorizados
+
+7.1 Cada Membro estabelecerá medidas adicionais de facilitação de comércio relacionadas a formalidades e procedimentos de importação, exportação, ou trânsito, nos termos do parágrafo 7.3, para os comerciantes que atendam a critérios específicos, doravante denominados operadores autorizados. Alternativamente, um Membro poderá oferecer tais medidas de ==facilitação do comércio== por meio de procedimentos aduaneiros disponíveis de maneira geral a todos os operadores, e não estará obrigado a estabelecer um regime separado.
+
+7.2 Os critérios especificados para qualificar-se como operador autorizado estarão relacionados ao cumprimento ou o risco de não cumprimento, dos requisitos especificados nas leis, regulamentos ou procedimentos de um Membro.
+
+(a) Tais critérios, que serão publicados, poderão incluir:
+
+(i) um histórico adequado de cumprimento de leis e regulamentos aduaneiros e demais legislação relacionada;
+
+(ii) um sistema de gestão de registros que permita os controles internos necessários;
+
+(iii) solvência financeira, incluindo, conforme o caso, a prestação de uma caução ou ==garantia== suficiente; e
+
+(iv) a segurança da cadeia de suprimentos.
+
+(b) Tais critérios não deverão:
+
+(i) ser concebidos ou aplicados de forma a permitir ou criar discriminação arbitrária ou injustificável entre operadores quando prevalecerem as mesmas condições; e
+
+(ii) restringir a participação de pequenas e médias empresas, na medida do possível.
+
+7.3 As medidas de ==facilitação do comércio== estabelecidas nos termos do parágrafo 7.1 incluirão pelo menos três das seguintes medidas 7 :
+
+(a) menor exigência de documentação e informação, conforme o caso;
+
+(b) menor índice de inspeções e exames físicos, conforme o caso;
+
+(c) tempo de liberação agilizado, conforme o caso;
+
+(d) pagamento diferido de direitos, tributos e encargos;
+
+(e) utilização de garantias globais ou garantias reduzidas;
+
+(f) uma declaração aduaneira única para todas as importações ou exportações realizadas em um determinado período; e
+
+(g) despacho aduaneiro dos bens nas instalações do operador autorizado ou em outro lugar autorizado pela Aduana.
+
+7.4. Os Membros são incentivados a desenvolver sistemas de operadores autorizados com base em ==padrões internacionais==, quando existam tais padrões, exceto quando tais padrões sejam um meio inadequado ou ineficaz para o cumprimento dos objetivos legítimos pretendidos.
+
+7.5. A fim de reforçar as medidas de ==facilitação do comércio== concedidas aos operadores, os Membros facultarão a outros Membros a possibilidade de negociar o reconhecimento mútuo de sistemas de operadores autorizados.
+
+7.6. Os Membros compartilharão, no âmbito do Comitê, informações relevantes sobre sistemas de operador autorizado em vigor.
+
+8. Remessas Expressas
+
+8.1. Cada Membro adotará ou manterá procedimentos que permitam, pelo menos, a liberação expressa de bens que tenham sido admitidos no território de um Membro por instalações de transporte aéreo de carga, por pessoa que tenha requerido tal tratamento de liberação expressa, mantendo o controle aduaneiro 8 . Se um Membro adotar critérios 9 que limitem quem possa requerer tal tratamento, o Membro poderá, com base em critérios publicados, solicitar que o requerente, como condições para a concessão do tratamento descrito no parágrafo 8.2 para suas remessas expressas:
+
+(a) proporcione infraestrutura adequada e o pagamento por despesas aduaneiras relacionadas ao processamento das remessas expressas nos casos em que o requerente preencha os requisitos do Membro para que esse processamento tenha lugar em uma instalação especializada;
+
+(b) apresente, antes da chegada de uma remessa expressa, as informações necessárias para a liberação;
+
+(c) recolha as taxas cujo montante se limite ao custo aproximado dos serviços prestados no fornecimento do tratamento descrito no parágrafo 8.2;
+
+(d) mantenha alto grau de controle sobre as remessas expressas por meio do uso de segurança interna, logística e tecnologia de rastreamento desde a coleta até a entrega;
+
+(e) proporcione o serviço de remessa expressa desde a coleta até a entrega;
+
+(f) assuma a responsabilidade pelo pagamento à autoridade aduaneira de todos os direitos, tributos e encargos referentes aos bens;
+
+(g) tenha um bom histórico de cumprimento das leis e regulamentos aduaneiros e demais legislação relacionada;
+
+(h) cumpra com outras condições diretamente relacionadas com o efetivo cumprimento das leis, regulamentos e atos normativos procedimentais do Membro, que digam respeito especificamente à concessão do tratamento descrito no parágrafo 8.2.
+
+8.2. Sem prejuízo do disposto nos parágrafos 8.1 e 8.3, os Membros:
+
+(a) minimizarão a documentação necessária para a liberação de remessas expressas nos termos do parágrafo 1.º do Artigo 10 e, na medida do possível, permitirão a liberação com base em uma única apresentação de informações sobre determinada remessa;
+
+(b) permitirão a liberação de remessas expressas o mais rapidamente possível após a chegada, em circunstâncias normais, contanto que as informações necessárias para a liberação tenham sido apresentadas;
+
+(c) envidarão esforços em aplicar o tratamento das alíneas (a) e (b) às remessas de qualquer peso ou valor, reconhecendo que um Membro está autorizado a exigir procedimentos de entrada adicionais, incluindo declarações e documentação instrutiva e o pagamento de direitos e tributos, e a limitar tal tratamento com base no tipo de bem, desde que o tratamento não se limite a bens de baixo valor tais como documentos; e
+
+(d) estabelecerão, na medida do possível, um valor de remessa ou um valor tributável como limite abaixo do qual não sejam cobrados direitos aduaneiros e tributos, exceto para certos bens prescritos. Não estão sujeitos a esta disposição tributos internos, tais como impostos sobre o valor agregado e impostos especiais sobre o consumo, aplicados às importações de forma consistente com o Artigo III do GATT 1994.
+
+8.3. Nada nos parágrafos 8.1 e 8.2 afetará o direito de um Membro de examinar, reter, apreender ou confiscar bens, ou recusar-lhes a entrada, de realizar auditorias pós-despacho aduaneiro , inclusive em conexão com o uso de sistemas de gestão de risco. Além disso, nada nos parágrafos 8.1 e 8.2 impedirá um Membro de exigir, como condição para a liberação, a apresentação de informação adicional e o cumprimento de requisitos de licenciamento não automático.
+
+9. Bens Perecíveis 10
+
+9.1. Com vistas a prevenir a perda ou a deterioração evitável de bens perecíveis, e contanto que todas as prescrições regulatórias tenham sido cumpridas, cada Membro assegurará que a ==liberação de bens== perecíveis seja realizada:
+
+(a) em circunstâncias normais, dentro do menor tempo possível; e
+
+(b) em circunstâncias excepcionais, quando for adequado fazê-lo, fora das horas de expediente das aduanas e outras autoridades competentes.
+
+9.2.Cada Membro dará a prioridade adequada aos bens perecíveis na programação de quaisquer exames que possam ser necessários.
+
+9.3. Cada Membro providenciará o armazenamento adequado dos bens perecíveis pendentes de liberação ou permitirá que um importador o faça. O Membro poderá exigir que quaisquer instalações de armazenamento providenciadas pelo importador tenham sido aprovadas ou designadas por suas autoridades competentes. A movimentação dos bens para essas instalações de armazenamento, incluindo autorizações dadas ao operador para a circulação dos bens, poderá estar sujeita, quando necessário, à aprovação das autoridades competentes. A pedido do importador, sempre que razoável e em conformidade com a legislação nacional, o Membro permitirá que os procedimentos necessários para a liberação ocorram naquelas instalações de armazenamento.
+
+9.4. Em casos de atraso significativo na ==liberação de bens== perecíveis, e mediante solicitação por escrito, o Membro importador apresentará, na medida do razoável, uma comunicação sobre os motivos do atraso.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -4446,7 +5164,79 @@ Artigo 10: Formalidades relacionadas À importação, exportação e trânsito
 
 2.1. Cada Membro envidará esforços, quando for o caso, para aceitar cópias impressas ou eletrônicas de documentos instrutivos exigidos para as formalidades de importação, exportação ou trânsito.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+2.2. Caso um órgão governamental de um Membro já detenha o original de tal documento, qualquer outro órgão desse Membro aceitará cópias impressas ou eletrônicas, se for o caso, do órgão que detenha o original, em vez do documento original.
+
+2.3. Um Membro não exigirá original ou cópia de declarações de exportação apresentadas às autoridades aduaneiras do Membro exportador como um requisito para a importação 11 .
+
+3. Uso de Normas Internacionais
+
+3.1. Os Membros são incentivados a utilizar normas internacionais relevantes, ou partes delas, como base para suas formalidades e procedimentos de importação, exportação e trânsito, salvo disposição em contrário no presente Acordo.
+
+3.2. Os Membros são incentivados a participar, dentro dos limites de seus recursos, na elaboração e revisão periódica de normas internacionais relevantes pelas organizações internacionais competentes.
+
+3.3. O Comitê elaborará procedimentos para o compartilhamento de informações relevantes entre os Membros e boas práticas sobre a aplicação de normas internacionais, conforme o caso.
+
+O Comitê também poderá convidar as organizações internacionais competentes para apresentarem o seu trabalho sobre normas internacionais. Se for o caso, o Comitê poderá identificar normas específicas de especial valor para os Membros.
+
+4. Guichê Único
+
+4.1.Os Membros envidarão esforços para estabelecer ou manter um guichê único que permita aos comerciantes apresentar documentos e/ou informações exigidas para a importação, a exportação ou o trânsito de bens por meio de um único ponto de entrada para as autoridades ou órgãos participantes. Após o exame dos documentos e informações por parte das autoridades ou órgãos participantes, os resultados serão comunicados tempestivamente aos requerentes por meio do guichê único.
+
+4.2.Nos casos em que a documentação e/ou informações exigidas já houverem sido recebida pelo guichê único, essa mesma documentação ou informações não serão solicitadas por autoridades ou órgãos participantes, exceto em circunstâncias urgentes e outras exceções limitadas que sejam tornadas públicas.
+
+4.3. Os Membros notificarão ao Comitê os detalhes de funcionamento do guichê único.
+
+4.4. Os Membros utilizarão, na medida do possível e razoável, tecnologia da informação para apoiar o funcionamento do guichê único.
+
+5. Inspeção pré-embarque
+
+5.1. Os Membros não exigirão a utilização de inspeções pré-embarque em relação à classificação tarifária e valoração aduaneira.
+
+5.2. Sem prejuízo dos direitos dos Membros de usar outros tipos de inspeção pré-embarque não abrangidas pelo parágrafo 5.1, os Membros são incentivados a não introduzir ou aplicar novas exigências quanto à sua utilização 12 .
+
+6. Uso de Despachantes Aduaneiros
+
+6.1. Sem prejuízo das preocupações importantes da política de alguns Membros que atualmente mantêm uma função especial para os despachantes aduaneiros, a partir da entrada em vigor deste Acordo os Membros não introduzirão o uso obrigatório de despachantes aduaneiros.
+
+6.2. Cada Membro notificará o Comitê e publicará as suas medidas sobre o uso de despachantes aduaneiros. Quaisquer modificações posteriores serão notificadas e publicadas de imediato.
+
+6.3. No que diz respeito ao licenciamento de despachantes aduaneiros, os Membros aplicarão regras transparentes e objetivas.
+
+7. Procedimentos comuns de fronteira e requisitos uniformes de documentação
+
+7.1. Cada Membro aplicará, sujeito ao parágrafo 7.2, procedimentos aduaneiros comuns e exigências de documentação uniformes para liberação e despacho aduaneiro de bens em todo o seu território.
+
+7.2. Nada do disposto no presente Artigo impedirá um Membro de:
+
+(a) diferenciar seus procedimentos e requisitos de documentação com base na natureza e tipo dos bens ou seus meios de transporte;
+
+(b) diferenciar seus procedimentos e requisitos de documentação para bens com base em gestão de risco;
+
+(c) diferenciar seus procedimentos e requisitos de documentação para conceder isenção total ou parcial de direitos aduaneiros e outros tributos;
+
+(d) aplicar sistemas para apresentação, arquivamento e processamento eletrônicos; ou
+
+(e) diferenciar seus procedimentos e requisitos de documentação de forma consistente com o Acordo sobre a Aplicação de Medidas Sanitárias e Fitossanitárias.
+
+8. Bens rejeitados
+
+8.1. Caso os bens apresentados para importação sejam rejeitados pela autoridade competente de um Membro em função do não cumprimento de regulamentos sanitários ou fitossanitários ou regulamentos técnicos estabelecidos, o Membro permitirá, sujeito às suas leis e regulamentos e de forma compatível com eles, que o importador reembarque ou devolva os bens rejeitados para o exportador ou para uma terceira pessoa designada pelo exportador.
+
+8.2. Quando for dada a opção prevista no parágrafo 8.1 e o importador não a exercer dentro de um prazo razoável, a autoridade competente poderá adotar outra medida para lidar com os bens não conformes.
+
+9. Admissão temporária de bens e aperfeiçoamento ativo e passivo
+
+9.1. Admissão temporária de bens
+
+Cada Membro permitirá, conforme previsto em suas leis e regulamentos, que bens sejam trazidos para o seu território aduaneiro condicionalmente desonerados para o seu território aduaneiro, total ou parcialmente, do pagamento de direitos aduaneiros e outros tributos, se tais bens forem trazidos com um fim específico, se estiverem destinados à reexportação dentro de um período específico, e se não tiverem sofrido qualquer alteração, com exceção da depreciação normal e deterioração decorrente do uso que deles for feito.
+
+9.2. Aperfeiçoamento ativo e passivo
+
+(a) Cada Membro permitirá, conforme previsto em suas leis e regulamentos, o aperfeiçoamento ativo e passivo de bens. Bens autorizados para aperfeiçoamento passivo poderão ser reimportados com desoneração total ou parcial dos direitos aduaneiros e outros tributos, de acordo com as leis e regulamentos do Membro.
+
+(b) Para os efeitos do presente Artigo, o termo "aperfeiçoamento ativo" significa o regime aduaneiro pelo qual certos bens podem ser trazidos ao território aduaneiro de um Membro condicionalmente desonerados, total ou parcialmente, do pagamento de direitos aduaneiros e outros tributos, ou elegíveis para restituição de direitos aduaneiros, com base em que tais bens sejam destinados a industrialização, processamento, ou reparo e posterior exportação.
+
+(c) Para efeitos do presente Artigo, o termo "aperfeiçoamento passivo" significa o regime aduaneiro pelo qual bens que se encontram em livre circulação no território aduaneiro de um Membro podem ser exportados temporariamente para a industrialização, processamento ou reparo no exterior e, em seguida, reimportado.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -4502,7 +5292,35 @@ Artigo 3: Soluções antecipadas
 
 (a) os requisitos para a petição de uma ==solução antecipada==, inclusive as informações a prestar e sua forma;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(b) o prazo dentro do qual a ==solução antecipada== será emitida; e
+
+(c) o prazo dentro do qual a ==solução antecipada== será válida.
+
+7. Cada Membro proverá, mediante pedido por escrito do requerente, uma revisão da ==solução antecipada== ou da decisão de revogar, modificar ou invalidar uma ==solução antecipada== 2 .
+
+8. Cada Membro envidará esforços para disponibilizar ao público as informações sobre as soluções antecipadas que, no seu entender, sejam de interesse significativo para outras partes interessadas, tendo em conta a necessidade de proteger informações comerciais confidenciais.
+
+9. Definições e escopo:
+
+(a) uma ==solução antecipada== é uma decisão por escrito fornecida por um Membro a um requerente antes da importação de um bem abrangido pelo requerimento, que estabelece o tratamento que tal Membro concederá ao bem no momento da sua importação, em relação:
+
+(i) à classificação tarifária do bem;
+
+(ii) à origem do bem 3 .
+
+(b) Além das soluções antecipadas definidas na alínea (a), os Membros são incentivados a emitir soluções antecipadas quanto:
+
+(i) aos métodos ou critérios adequados, bem como sua aplicação, a serem utilizados para a determinação do valor aduaneiro com fundamento em um determinado conjunto de fatos;
+
+(ii) à aplicabilidade das exigências do Membro para a redução ou isenção de direitos aduaneiros;
+
+(iii) à aplicação das exigências do Membro para quotas, incluindo quotas tarifárias; e
+
+(iv) a quaisquer questões adicionais para os quais um Membro considere adequado emitir uma ==solução antecipada==.
+
+(c) Um requerente é um exportador, importador ou qualquer pessoa que tenha motivos justificáveis, ou seus representantes.
+
+(d) Um Membro pode exigir que o requerente tenha representação legal ou esteja registrado em seu território. Na medida do possível, tais exigências não restringirão as categorias de pessoas que podem requerer soluções antecipadas, com particular atenção para as necessidades específicas das pequenas e médias empresas. Estes requisitos serão claros e transparentes e não constituirão meio de discriminação arbitrária ou injustificável.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -4570,7 +5388,35 @@ Artigo 1: Publicação e disponibilidade da informação
 
 2.1. Cada Membro disponibilizará e atualizará, na medida do possível e conforme o caso, as seguintes informações pela internet:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(a) uma descrição 1 dos seus procedimentos para a importação, exportação e trânsito, inclusive os procedimentos de recurso ou de revisão, em que se informe aos governos, comerciantes e outras partes interessadas sobre as medidas práticas necessárias para a importação, a exportação e o trânsito;
+
+(b) os formulários e documentos necessários para a importação, exportação ou trânsito de bens através do território desse Membro;
+
+(c) informações de contato de seus centros de informação.
+
+2.2. Sempre que viável, a descrição a que se refere a alínea (a) do parágrafo 2.1 também será disponibilizada em um dos idiomas oficiais da OMC.
+
+2.3. Os Membros são incentivados a disponibilizar pela internet informações comerciais adicionais, inclusive legislação comercial relevante e outras informações mencionadas no parágrafo 1.1.
+
+3. Centros de Informação
+
+3.1 Cada Membro estabelecerá ou manterá, nos limites de seus recursos disponíveis, um ou mais centros de informação para responder a questionamentos razoáveis de governos, comerciantes e outros interessados sobre as informações abrangidas pelo parágrafo 1.1 e fornecer os formulários e documentos referidos na alínea (a) do parágrafo 1.1.
+
+3.2 Os Membros de uma união aduaneira ou que participem de mecanismos de integração regional poderão estabelecer ou manter centros de informação comuns de âmbito regional para atender ao requisito do parágrafo 3.1 em relação aos seus procedimentos comuns.
+
+3.3 Os Membros são incentivados a não exigir o pagamento de taxas para responder a questionamentos e fornecer formulários e documentos exigidos. Se houver cobrança, os Membros limitarão o montante de suas taxas e encargos ao custo aproximado dos serviços prestados.
+
+3.4 Os centros de informação responderão a questionamentos e fornecerão os formulários e documentos dentro de um prazo razoável fixado por cada Membro, que poderá variar de acordo com a natureza ou a complexidade do pedido.
+
+4. Notificação
+
+Cada Membro notificará o Comitê de Facilitação estabelecido nos termos do parágrafo 1.1 do Artigo 23 (referido no presente Acordo como o "Comitê") quanto a:
+
+(a) o lugar ou lugares oficiais nos quais tenham sido publicados os itens previstos nas alíneas (a) a (j) do parágrafo 1.1;
+
+(b) o endereço eletrônico do sítio ou sítios da internet mencionados no parágrafo 2.1; e
+
+(c) as informações de contato dos centros de informação referidos no parágrafo 3.1.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -4626,7 +5472,13 @@ Artigo 23: Disposições institucionais
 
 1.6. O Comitê examinará o funcionamento e implementação do presente Acordo quatro anos após sua entrada em vigor, e periodicamente a partir de então.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+1.7. Os Membros são incentivados a levantar perante o Comitê dúvidas relacionadas à implementação e aplicação do presente Acordo.
+
+1.8. O Comitê incentivará e facilitará a celebração de debates ad hoc entre os Membros sobre questões específicas relacionadas ao presente Acordo com vistas a alcançar uma solução mutuamente satisfatória tão logo quanto possível.
+
+2. Comitê Nacional de ==Facilitação do Comércio==
+
+Cada Membro estabelecerá e/ou manterá um comitê nacional de ==facilitação do comércio== ou designará um mecanismo existente para facilitar a ==coordenação== nacional e a implementação das disciplinas do presente Acordo.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -4660,7 +5512,21 @@ Artigo 23: Disposições institucionais
 
 > **Pegadinha provável:** Misturar a periodicidade mínima anual das reuniões com o exame do Acordo após quatro anos.
 
-- **Art. 14 · Decreto 9.326** — 14: Categorias de disposições 1. Há três categorias de disciplinas: (a) a Categoria A contém disciplinas que um país em desenvolvimento Membro ou de m… (1 questão)
+**Art. 14 · Decreto 9.326**
+
+Artigo 14: Categorias de disposições
+
+1. Há três categorias de disciplinas:
+
+(a) a Categoria A contém disciplinas que um país em desenvolvimento Membro ou de menor desenvolvimento relativo Membro designa para implementação a partir da entrada em vigor do presente Acordo, ou, no caso de um país de menor desenvolvimento relativo Membro, no prazo de um ano após entrada em vigor, conforme o Artigo 15.
+
+(b) a Categoria B contém disciplinas que um país em desenvolvimento Membro e de menor desenvolvimento relativo Membro designa para implementação em data posterior a um período de transição em seguimento à entrada em vigor do presente Acordo, conforme o Artigo 16.
+
+(c) a Categoria C contém disciplinas que um país em desenvolvimento Membro e de menor desenvolvimento relativo Membro designa para implementação em data posterior a um período de transição em seguimento à entrada em vigor do presente Acordo, e que requeira a aquisição de capacidade para implementação por meio de prestação de assistência e apoio à capacitação, conforme o artigo 16.
+
+2. Cada país em desenvolvimento e de menor desenvolvimento relativo Membro designará por si próprio, individualmente, as disciplinas que incluirá em cada uma das Categorias A, B e C.
+
+
 **Palavras-chave:** solução antecipada · gerenciamento de riscos · coordenação · padrões internacionais · facilitação do comércio · garantia · liberação de bens · limite do montante
 
 **O que a banca cobra**
@@ -4716,7 +5582,23 @@ ER] 1. A OMC continuará Ê prática de processo decisório de consenso seguida 
 
 3. Em circunstâncias excepcionais, a ==Conferência Ministerial== poderá decidir a derrogação de uma obrigação de um Membro em virtude do presente Acordo ou de quaisquer dos Acordos Multilaterais de Comércio, desde que tal decisão seja tomada por três-quartos (4) gos Membros, salvo disposição em contrário no presente parágrafo.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(a) Um pedido de derrogação com respeito ao presente Acordo será submetido à ==Conferência Ministerial== para consideração de acordo com a prática de processo decisório por consenso. A ==Conferência Ministerial== estabelecerá um período de tempo, que não deverá exceder a 90 dias, para considerar o pedido. Caso não seja possível alcançar consenso durante o período de tempo estabelecido, qualquer decigão de conceder derrogação será tomada por maioria de três quartos dos Membros.
+
+1. Entende-se que o órgão pertinente decidiu por consenso matéria submetida a sua consideração quando nenhum dos Membros presentes à reunião na qual uma decisão for adotada objetar formalmente à proposta de decisão.
+
+2. O número de votos das Comunidades Européias e de seus Estados- membros não excederá jamais o número de Estados-membros das Comunidades Européias.
+
+3. As decisões do Conselho Geral, quando reunido na qualidade de órgão de ==Solução de Controvérsias== serão tomadas de acordo com o disposto no parágrafo 4 do Artigo 2 do Entendimento Relativo a Normas e Procedimentos de ==Solução de Controvérsias==.
+
+4. Deverá ser adotada por consenso a decisão de acordar postergação de qualquer obrigação sujeita a período de transição ou período de implementação por etapas que o Membro não tenha cumprido ao final do período pertinente.
+
+(b) Um pedido de derrogação com respeito aos Acordos
+
+Multilaterais de Comércio dos Anexos 1A, 1B ou 1C e seus anexos será submetido inicialmente ao Conselho para O Comércio de Bens, ao Conselho para o Comércio de Serviços ou ao Conselho para TRIPS, respectivamente, para consideração durante um período de tempo que não excederá a 90 dias. Ao final desse período de tempo, o Conselho pertinente submeterá a um relatório à ==Conferência Ministerial==.
+
+4. Uma decisão da ==Conferência Ministerial== de conceder derrogação deverá relatar as circunstâncias excepcionais que regulamentam a aplicação da derrogação e a data em que a derrogação deverá terminar. Qualquer derrogação concedida por período superior a um ano será revista pela ==Conferência Ministerial== em prazo não superior a um ano após a concessão, e subsequentemente a cada ano, até o término da derrogação. Em cada revisão, a ==Conferência Ministerial== examinará se as circunstâncias excepcionais que justificam a derrogação ainda existem e se os termos e condições relacionadas à derrogação foram cumpridos. A Conferência Ministerial, com base na revisão anual, poderá estender, modificar ou terminar a derrogação.
+
+5. As decisões relativas ao um Acordo de Comércio Plurilateral, incluindo as decisões sobre interpretações e derrogações serão reguladas pelas disposições daquele Acordo.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -4762,7 +5644,29 @@ Alterações
 
 Artigo IX do presente Acordo;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+Artigos I e II do GATT 1994;
+
+Artigo II:1 do GATS;
+
+Artigo 4 do Acordo sobre TRIPS.
+
+3. As alterações das disposições do presente Acordo, ou dos Acordos Multilaterais de Comércio dos Anexos 1A e 1C, com exceção das listadas nos parágrafos 2 e 6, cuja natureza poderia alterar os direitos e obrigações dos Membros, serão aplicáveis aos Membros que as aceitaram quando da aceitação por dois terços dos Membros e, posteriormente, aos outros Membros que as aceitarem quando de sua aceitação. A ==Conferência Ministerial== poderá decidir por maioria de três-quartos dos Membros que qualquer alteração que vigore de acordo com o presente parágrafo é de tal natureza que qualquer Membro que não a tenha aceitado dentro do período especificado pela ==Conferência Ministerial== terá, em todo caso, a liberdade de retirar-se da OMC ou permanecer seu Membro com o consentimento da ==Conferência Ministerial==.
+
+4. Alterações às disposições deste Acordo ou dos Acordos Multilaterais de Comércio dos Anexos 1A e 1C, exceto os listados nos parágrafos 2 e 6, cuja natureza poderia alterar os direitos e obrigações dos Membros, vigorarão para todos os Membros quando de sua aceitação por dois-terços dos Membros.
+
+5. Exceto pelo disposto no parágrafo 2 acima, alterações às Partes I, II e III do GATS e dos respectivos anexos vigorarão para os Membros que as aceitaram a partir da aceitação por dois-terços dos Membros e, posteriormente, para outros Membros quando de sua aceitação. A ==Conferência Ministerial== poderá decidir por maioria de três-quartos dos Membros que qualquer alteração que vigore de acordo com a disposição precedente é de tal natureza que qualquer Membro que não a tenha aceitado dentro do período especificado pela ==Conferência Ministerial== poderá em todo caso retirar-se da OMC ou permanecer seu Membro com o consentimento da ==Conferência Ministerial==. Alterações das Partes IV, V e VI do GATS e dos respectivos anexos vigorarão para todos os Membros quando de sua aceitação por dois-terços dos Membros.
+
+6. A despeito das demais disposições do presente Artigo, alterações ao Acordo de TRIPS que cumpram os requisitos do parágrafo 2 do Artigo 71 daquele Acordo poderão ser adotadas pela ==Conferência Ministerial== sem outro processo formal de aceitação.
+
+7. Qualquer Membro que aceite uma alteração ao presente Acordo ou a um Acordo Multilateral de Comércio do Anexo 1 deverá depositar um instrumento de aceitação com o Diretor-Geral da OMC dentro do período de aceitação determinado pela ==Conferência Ministerial==.
+
+8. Qualquer Membro da OMC poderá propor a alteração das disposições dos Acordos Multilaterais de Comércio contidos nos Anexos 2 e 3 mediante apresentação de proposta nesse sentido à Conferência
+
++ Ministerial. A decisão de aprovar as alterações ao Acordo Multilateral de Comércio contido no Anexo 2 deverá ser tomada por consenso e tais alterações vigorarão para todos os Membros quando da aprovação pela ==Conferência Ministerial==. As decisões de aprovar alterações no Anexo 3 vigorarão para todos os Membros quando de sua aprovação pela ==Conferência Ministerial==.
+
+9. A pedido dos Membros partes de um acordo comercial, a ==Conferência Ministerial== poderá decidir exclusivamente por consenso incluir o referido acordo no Anexo 4. A ==Conferência Ministerial==, a pedido dos Membros partes de um Acordo Plurilateral de Comércio, poderá decidir retirá-lo do Anexo 4.
+
+10. Alterações de um Acordo Plurilateral de Comércio serão regidas pelas disposições do Acordo em questão.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -4852,7 +5756,15 @@ Estrutura da OMC 1. Estabelecer-se-á uma ==Conferência Ministerial==, composta
 
 3. O Conselho Geral se reunirá quando couber para desempenhar as funções do órgão de ==Solução de Controvérsias== estabelecido no Entendimento sobre ==Solução de Controvérsias==. O órgão de ==Solução de Controvérsias== poderá ter seu próprio presidente, e estabelecerá as regras de procedimento que considere necessárias para o cumprimento de tais funções.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+4. O Conselho Geral se reunirá quando couber para desempenhar as funções do órgão de Exame das Políticas Comerciais estabelecido no TPRM. O órgão de Exame das Políticas Comerciais poderá ter seu próprio presidente, e estabelecerá as regras de procedimento que considere necessárias para o cumprimento de tais funções.
+
+5. Estabelecer-se-ão um Conselho para o Comércio de Bens, um Conselho para o Comércio de Serviços e um Conselho para os Aspectos dos Direitos de Propriedade Intelectual relacionadas com o Comércio (denominado a seguir "Conselho de YTRIPS"), que funcionará sob a orientação geral do Conselho Geral. O Conselho para o Comércio de Bens supervisará o funcionamento dos Acordos (Comerciais Multilaterais do Anexo 1A. O Conselho para o Comércio de Serviços supervisará o funcionamento do Acordo Geral sobre o Comércio de Serviços (denominado a seguir "GATS!). O Conselho para TRIPS supervisará o funcionamento do Acordo sobre os Aspectos dos Direitos de Propriedade Intelectual relacionados com o Comércio (denominado a seguir "Acordo sobre TRIPS"). Esses Conselhos desempenharão as funções a eles atribuídas nos respectivos Acordos e pelo Conselho Geral. Estabelecerão suas respectivas regras de procedimento, sujeitas a aprovação pelo Conselho Geral. Poderão participar desses Conselhos representantes de todos os Membros. Esses Conselhos se reunirão conforme necessário para desempenhar suas funções.
+
+6. O Conselho para o Comércio de Bens, o Conselho para o Comércio de Serviços e o Conselho para TRIPS estabelecerão os órgãos subsidiários que sejam necessários. Tais órgãos subsidiários fixarão suas respectivas regras de procedimento, sujeitas a aprovação pelos Conselhos correspondentes.
+
+7. A ==Conferência Ministerial== estabelecerá um Comitê de Comércio e Desenvolvimento, um Comitê àde Restrições por Motivo de Balanço de Pagamentos e um Comitê de Assuntos Orçamentários, Financeiros e Administrativos, que desempenharão as funções a eles atribuídas no presente Acordo e nos Acordos Comerciais Multilaterais, assim como as funções adicionais que lhes atribua o Conselho Geral, e poderá estabelecer Comitês adicionais com as funções que considere apropriadas. O Comitê de Comércio e Desenvolvimento examinará periodicamente, como parte de suas funções, as disposições especiais em favor dos países de menor desenvolvimento relativo Membros contidas nos Acordos Comerciais Multilaterais e apresentará relatório ao Conselho Geral para adoção de disposições apropriadas. Poderão participar desses Comitês representantes de todos os Membros.
+
+8. Os órgãos estabelecidos em virtude dos Acordos Comerciais Plurilaterais desempenharão as funções a eles atribuídas em consequência de tais Acordos e funcionarão dentro do marco institucional da OMC. Tais órgãos informarão regularmente o Conselho Geral sobre suas respectivas atividades.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -5532,7 +6444,41 @@ Parágrafo único. No âmbito das relações de correspondência bancária inter
 
 > **Pegadinha provável:** A banca tende a trocar a supervisão do país de origem pela supervisão brasileira ou a dispensá-la.
 
-- **Art. 5 · Lei 14.286** — Compete ao Banco Central do Brasil: I - regulamentar o mercado de câmbio e suas operações, incluídas as operações de swaps, e dispor sobre os tipos e … (1 questão)
+**Art. 5 · Lei 14.286**
+
+**Art. 5º** Compete ao ==Banco Central== do Brasil:
+
+I - regulamentar o mercado de ==câmbio== e suas operações, incluídas as operações de swaps, e dispor sobre os tipos e as características de produtos, as formas, os limites, as taxas, os prazos e outras condições;
+
+II - disciplinar a constituição, o funcionamento e a supervisão de ==instituições autorizadas== a operar no mercado de ==câmbio==, inclusive quando envolverem participação de ==não residente==;
+
+III - autorizar a constituição, o funcionamento, a transferência de controle, a fusão, a cisão e a incorporação de ==instituições autorizadas== a operar no mercado de ==câmbio==, inclusive quando envolverem participação de ==não residente==;
+
+IV - autorizar instituições em funcionamento a operar no mercado de ==câmbio==, inclusive quando envolverem participação de ==não residente==;
+
+V - cancelar, de ofício ou a pedido, nos termos do regulamento a ser editado pelo ==Banco Central== do Brasil, as autorizações de que tratam os incisos III e IV deste caput;
+
+VI - autorizar, nos termos do regulamento a ser editado pelo ==Banco Central== do Brasil, a posse e o exercício nos órgãos de administração ou nos órgãos previstos no estatuto ou no contrato social de ==instituições autorizadas== a operar no mercado de ==câmbio==;
+
+VII - supervisionar as ==instituições autorizadas== a operar no mercado de ==câmbio==, para fins do disposto nesta Lei, e aplicar-lhes as sanções cabíveis de que trata o art. 20 desta Lei;
+
+VIII - regulamentar as contas em reais de titularidade de não residentes, inclusive quanto aos requisitos e aos procedimentos para sua abertura e sua movimentação;
+
+IX - regulamentar as contas em moeda estrangeira no País, inclusive quanto aos requisitos e aos procedimentos para sua abertura e sua movimentação;
+
+X - manter as contas de depósito e de compensação, ==liquidação== e custódia, em reais e em moeda estrangeira, de titularidade de organismos internacionais, observados os limites, os prazos, as formas e as condições estabelecidos no regulamento a ser editado pelo ==Banco Central== do Brasil;
+
+XI - manter as contas de depósito e de compensação, ==liquidação== e custódia, em reais, de titularidade de bancos centrais estrangeiros ou de instituições domiciliadas ou com sede no exterior que prestem serviços de compensação, ==liquidação== e custódia no mercado internacional, observados os limites, os prazos, as formas e as condições estabelecidos no regulamento a ser editado pelo ==Banco Central== do Brasil.
+
+§ 1º No exercício das atividades de supervisão de que trata este artigo, o ==Banco Central== do Brasil poderá exigir das ==instituições autorizadas== a operar no mercado de ==câmbio== a disponibilização de dados e informações e a exibição de documentos e livros de escrituração, mantidos em meio físico ou digital, inclusive para a avaliação de suas operações ativas e passivas e dos riscos assumidos, considerada a negativa de atendimento como embaraço à fiscalização, sujeita às sanções aplicáveis de que trata o art. 20 desta Lei.
+
+§ 2º Os ativos de organismos internacionais e de bancos centrais estrangeiros mantidos nas contas de que tratam os incisos X e XI do caput deste artigo são impenhoráveis e imunes à execução quando utilizados no desempenho de suas funções próprias e não poderão ser objeto de arresto, de sequestro, de busca e apreensão ou de outro ato de constrição judicial.
+
+§ 3º Aplica-se o disposto no art. 6º da Lei nº 10.214, de 27 de março de 2001, aos ativos de instituições domiciliadas ou com sede no exterior que prestem serviços de compensação, ==liquidação== e custódia no mercado internacional, mantidos nas contas de que trata o inciso XI do caput deste artigo.
+
+§ 4º As contas em reais de titularidade de não residentes de que trata o inciso VIII do caput deste artigo terão o mesmo tratamento das contas em reais de titularidade de residentes, excetuados os requisitos e os procedimentos que o ==Banco Central== do Brasil vier a estabelecer, inclusive em relação a movimentações realizadas na forma prevista pelo art. 6º desta Lei.
+
+
 **Palavras-chave:** câmbio · taxa de câmbio · não residente · instituições autorizadas · banco central · icms · liquidação · termo
 
 **O que a banca cobra**
