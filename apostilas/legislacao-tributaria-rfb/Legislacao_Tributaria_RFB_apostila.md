@@ -1370,6 +1370,7 @@ Da ==base de cálculo== estimada
 
 > **Pegadinha provável:** A banca pode transformar a faculdade em obrigação ou excluir o adicional.
 
+- **Art. 22 · Lei 8.460** — (texto da norma não carregado no site) (1 questão)
 **Art. 162 · Decreto 9.580**
 
 **Art. 162.** As empresas individuais são equiparadas às pessoas jurídicas (Decreto-Lei nº 1.706, de 23 de outubro de 1979, art. 2º) .
@@ -1576,6 +1577,7 @@ X - verbas, dotações ou auxílios para representações ou custeio de despesas
 
 - **Art. 37 · Decreto 9.580** — Na hipótese de rendimentos do trabalho assalariado recebidos em moeda estrangeira por servidores ausentes no exterior a serviço do País de autarquias … (1 questão)
 - **Art. 44 · CTN** — A base de cálculo do impôsto é o montante, real, arbitrado ou presumido, da renda ou dos proventos tributáveis. (1 questão)
+- **Art. 27 · Lei 8.981** — Para efeito de apuração do Imposto de Renda, relativo aos fatos geradores ocorridos em cada mês, a pessoa jurídica determinará a base de cálculo mensa… (1 questão)
 **Palavras-chave:** base de cálculo · opção · estimativa · auxílio-alimentação · pecúnia · servidor público federal · retenção · tabelião
 
 **O que a banca cobra**
@@ -4198,6 +4200,8 @@ Parágrafo único. No caso das instituições a que se refere o inciso III do ar
 - **Art. 12 · Decreto-lei 1.598** — A receita bruta compreende: (Redação dada pela Lei nº 12.973, de 2014) (Vigência) I - o produto da venda de bens nas operações de conta própria; (Incl… (1 questão)
 - **Art. 218 · Decreto 9.580** — A pessoa jurídica que optar pelo pagamento do imposto sobre a renda na forma estabelecida nesta Seção deverá apurar o lucro real em 31 de dezembro de … (1 questão)
 - **Art. 219 · Decreto 9.580** — A pessoa jurídica sujeita à tributação com base no lucro real poderá optar pelo pagamento do imposto sobre a renda e do adicional, em cada mês, determ… (1 questão)
+- **Art. 229 · Decreto 9.580** — A adoção da forma de pagamento do imposto sobre a renda prevista no art. 217 , pelas pessoas jurídicas sujeitas ao lucro real, ou aquela referida no a… (1 questão)
+- **Art. 27 · Lei 9.249** — pessoas jurídicas que tiverem lucros, rendimentos ou ganhos de capital oriundos do exterior estão obrigadas ao regime de tributação com base no lucro … (1 questão)
 **Palavras-chave:** lucro real · estimativa · obrigações já pagas · exigibilidade · omissão no registro de receita · filial · lucros · balanço
 
 **O que a banca cobra**
@@ -4415,6 +4419,7 @@ II - os ganhos de capital, os rendimentos e ganhos líquidos auferidos em aplica
 - **Art. 14 · Lei 9.718** — Estão obrigadas à apuração do lucro real as pessoas jurídicas: I - cuja receita total no ano-calendário anterior seja superior ao limite de R$ 78.000.… (1 questão)
 - **Art. 593 · Decreto 9.580** — A pessoa jurídica que, até o ano-calendário anterior, houver sido tributada com base no lucro real deverá adicionar à base de cálculo do imposto sobre… (1 questão)
 - **Art. 53 · Lei 9.430** — Os valores recuperados, correspondentes a custos e despesas, inclusive com perdas no recebimento de créditos, deverão ser adicionados ao lucro presumi… (1 questão)
+- **Art. 52 · Lei 9.430** — Na apuração de ganho de capital de pessoa jurídica tributada pela lucro presumido ou arbitrado, os valores acrescidos em virtude de reavaliação soment… (1 questão)
 **Palavras-chave:** lucro presumido · calculado · anualmente · livro-caixa · escrituração contábil · movimentação financeira · facultada · empresas
 
 **O que a banca cobra**
@@ -4691,6 +4696,7 @@ Base de cálculo quando conhecida a ==receita bruta==
 - **Art. 55 · Lei 8.981** — O lucro arbitrado na forma do art. 51 constituirá também base de cálculo da contribuição social sobre o lucro, de que trata a Lei nº 7.689, de 15 de d… (1 questão)
 - **Art. 10 · Lei 9.532** — Do imposto apurado com base no lucro arbitrado ou no lucro presumido não será permitida qualquer dedução a título de incentivo fiscal. (1 questão)
 - **Art. 53 · Lei 9.430** — Os valores recuperados, correspondentes a custos e despesas, inclusive com perdas no recebimento de créditos, deverão ser adicionados ao lucro presumi… (1 questão)
+- **Art. 54 · Lei 9.430** — A pessoa jurídica que, até o ano-calendário anterior, houver sido tributada com base no lucro real deverá adicionar à base de cálculo do imposto de re… (1 questão)
 **Palavras-chave:** lucro arbitrado · receita bruta · adição · arbitrado · livros comerciais · livro razão · ordem inadequada · empregados
 
 **O que a banca cobra**
@@ -5647,6 +5653,8 @@ II - os demais rendimentos percebidos por pessoas físicas, que não estejam suj
 - **Art. 14 · LC 123** — Consideram-se isentos do imposto de renda, na fonte e na declaração de ajuste do beneficiário, os valores efetivamente pagos ou distribuídos ao titula… (1 questão)
 - **Art. 987 · Decreto 9.580** — As pessoas físicas ou jurídicas que efetuarem pagamentos com retenção do imposto sobre a renda na fonte deverão fornecer a pessoa física ou jurídica b… (1 questão)
 - **Art. 30 · Lei 10.833** — Os pagamentos efetuados pelas pessoas jurídicas a outras pessoas jurídicas de direito privado, pela prestação de serviços de limpeza, conservação, man… (1 questão)
+- **Art. 34 · Lei 10.833** — Ficam obrigadas a efetuar as retenções na fonte do imposto de renda, da CSLL, da COFINS e da contribuição para o PIS/PASEP, a que se refere o art. 64 … (1 questão)
+- **Art. 974 · Decreto 9.580** — As pessoas físicas ou jurídicas são obrigadas a prestar, na forma, no prazo e nas condições estabelecidos pela Secretaria da Receita Federal do Brasil… (1 questão)
 **Palavras-chave:** retenção · csll · irrf · simples nacional · nota fiscal · antecipação · cofins · sem fins lucrativos
 
 **O que a banca cobra**
@@ -8660,6 +8668,7 @@ II - aos estaleiros navais brasileiros nas atividades de conservação, moderniz
 - **Art. 239 · CF** — A arrecadação decorrente das contribuições para o Programa de Integração Social, criado pela Lei Complementar nº 7, de 7 de setembro de 1970, e para o… (1 questão)
 - **Art. 64 · Lei 9.430** — Os pagamentos efetuados por órgãos, autarquias e fundações da administração pública federal a pessoas jurídicas, pela fornecimento de bens ou prestaçã… (1 questão)
 - **Art. 2 · Lei 9.715** — A contribuição para o PIS/PASEP será apurada mensalmente: I - pelas pessoas jurídicas de direito privado e as que lhes são equiparadas pela legislação… (1 questão)
+- **Art. 47 · LC 101** — A empresa controlada que firmar contrato de gestão em que se estabeleçam objetivos e metas de desempenho, na forma da lei, disporá de autonomia gerenc… (1 questão)
 **Palavras-chave:** cofins · csll · pis/pasep · retenção · autonomia · retenção na fonte · pagamentos antecipados · administração pública federal
 
 **O que a banca cobra**
@@ -21809,6 +21818,8 @@ II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, ==rec
 - **Art. 20 · LC 123** — A opção feita na forma do art. 19 desta Lei Complementar pelos Estados importará adoção do mesmo limite de receita bruta anual para efeito de recolhim… (1 questão)
 - **Art. 21 · LC 123** — Os tributos devidos, apurados na forma dos arts. 18 a 20 desta Lei Complementar, deverão ser pagos: I - por meio de documento único de arrecadação, in… (1 questão)
 - **Art. 42 · LC 123** — Nas licitações públicas, a comprovação de regularidade fiscal e trabalhista das microempresas e das empresas de pequeno porte somente será exigida par… (1 questão)
+- **Art. 19 · LC 123** — Sem prejuízo da possibilidade de adoção de todas as faixas de receita previstas nos Anexos I a V desta Lei Complementar, os Estados cuja participação … (1 questão)
+- **Art. 146 · CF** — Cabe à lei complementar: I - dispor sobre conflitos de competência, em matéria tributária, entre a União, os Estados, o Distrito Federal e os Municípi… (1 questão)
 **Palavras-chave:** simples nacional · csll · microempresas · receita bruta · valores fixos mensais · irpj · microempreendedor individual · transporte intermunicipal de passageiros
 
 **O que a banca cobra**
@@ -22839,6 +22850,8 @@ b) a partir de 1º de janeiro do ano-calendário subsequente, na hipótese de n�
 - **Art. 3 · LC 123** — Para os efeitos desta Lei Complementar, consideram-se microempresas ou empresas de pequeno porte a sociedade empresária, a sociedade simples, a empres… (1 questão)
 - **Art. 28 · LC 123** — A exclusão do Simples Nacional será feita de ofício ou mediante comunicação das empresas optantes. Parágrafo único. As regras previstas nesta seção e … (1 questão)
 - **Art. 2 · LC 123** — O tratamento diferenciado e favorecido a ser dispensado às microempresas e empresas de pequeno porte de que trata o art. 1º desta Lei Complementar ser… (1 questão)
+- **Art. 30 · LC 123** — A exclusão do Simples Nacional, mediante comunicação das microempresas ou das empresas de pequeno porte, dar-se-á: I - por opção; II - obrigatoriament… (1 questão)
+- **Art. 36 · LC 123** — A falta de comunicação, quando obrigatória, da exclusão da pessoa jurídica do Simples Nacional, nos prazos determinados no § 1º do art. 30 desta Lei C… (1 questão)
 **Palavras-chave:** simples nacional · exclusão · sistema de comunicação eletrônica · pessoal · efeitos legais · acesso à justiça · justiça do trabalho · juizado especial
 
 **O que a banca cobra**

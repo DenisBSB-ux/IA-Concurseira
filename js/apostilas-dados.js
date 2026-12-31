@@ -238,21 +238,21 @@ const APOSTILAS = [
   "m": "Legislação Tributária",
   "t": "Legislação Tributária — apostila por itens do edital (RFB)",
   "id": "",
-  "kb": 1503,
+  "kb": 1505,
   "url": "apostilas/legislacao-tributaria-rfb/Legislacao_Tributaria_RFB_apostila.pdf",
   "local": true,
   "c": "rfb-2026-carreira-tributaria-aduaneira",
-  "rev": "202612311832"
+  "rev": "202612311901"
  },
  {
   "m": "Comércio Internacional",
   "t": "Comércio Internacional — apostila por itens do edital (RFB)",
   "id": "",
-  "kb": 378,
+  "kb": 503,
   "url": "apostilas/comercio-internacional-rfb/Comercio_Internacional_RFB_apostila.pdf",
   "local": true,
   "c": "rfb-2026-carreira-tributaria-aduaneira",
-  "rev": "202612311830"
+  "rev": "202612311901"
  },
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
