@@ -151,6 +151,14 @@ def destacar(txt, chaves):    # marca ==palavra-chave== no texto da lei (só mar
     for k in chaves:
         txt = re.sub(r'(?<![\w=])(%s)(?![\w=])' % re.escape(k), r'==\1==', txt, flags=re.I)
     return enxuga(txt, chaves)
+ARTS_COMPLETOS = 5      # apostila enxuta: quantos artigos por item saem com texto + questão (os demais, uma linha)
+def sem_erros(res):      # apostila enxuta: tira da resolução o bloco "⚠️ ERROS" (um motivo por letra); a resolução completa fica na lista
+    out = []; pulo = False
+    for l in res:
+        if re.match(r'^\W*ERROS\b', re.sub(r'^[^\w]+', '', l)) or re.match(r'^[-•]\s*(\*\*)?Letra\s+[A-E]', l): pulo = True; continue
+        if pulo and re.match(r'^[⚖️📌🔑🪤💡]', l): pulo = False
+        if not pulo: out.append(l)
+    return out
 def secao(rot, qs, kart, tx, cap=1100, npts=8):
     cont = collections.Counter(a for q in qs for a in q['arts'])
     lei = []; usados = 0; ad = []
@@ -166,13 +174,17 @@ def secao(rot, qs, kart, tx, cap=1100, npts=8):
     chaves = [k for k, _ in cc.most_common(8)]
     lei = [destacar(l, chaves) if not l.startswith('(…)') else l for l in lei]
     usadas = set(); artigos = []
-    for sg, n, ls in ad:      # análise artigo por artigo (estrutura das apostilas antigas): texto + 2 questões "como já foi cobrado" + pegadinha provável
+    for ia_, (sg, n, ls) in enumerate(ad):      # análise artigo por artigo (estrutura das apostilas antigas): texto + 2 questões "como já foi cobrado" + pegadinha provável
+        if ENXUTO and ia_ >= ARTS_COMPLETOS:      # apostila enxuta (usuário, 31/12/2026): do 6º artigo em diante só uma linha (nº, norma e início do texto), sem questão
+            ncob = sum(1 for q in qs if (sg, n) in q['arts']); curta = re.sub(r'\s+', ' ', re.sub(r'==|\*\*', '', ' '.join([re.sub(r'^Art(?:igo|\.)?\s*[\w\-º\.]+?\.?(?:\s|$)', '', ls[0], flags=re.I)] + [x.lstrip('• ') for x in ls[1:3]]))).strip()
+            artigos.append(dict(rot=f'Art. {n}', sg=sg, curto=True, ncob=ncob, linhas=[curta[:150] + ('…' if len(curta) > 150 else '')], cobradas=[], peg='')); continue
         cand = [q for q in qs if (sg, n) in q['arts']]
         cand.sort(key=lambda q: (q['ined'], not q['banca'].upper().startswith(BANCA_ALVO.upper()), -(int(q['ano']) if q['ano'].isdigit() else 0), len(q['enun'])))
-        esc = [q for q in cand if id(q) not in usadas][:2] or cand[:2]
-        if len(esc) < 2: esc += [q for q in cand if q not in esc][:2 - len(esc)]
+        NQ = 1 if ENXUTO else 2      # apostila enxuta: 1 questão por artigo (as outras estão na lista)
+        esc = [q for q in cand if id(q) not in usadas][:NQ] or cand[:NQ]
+        if len(esc) < NQ: esc += [q for q in cand if q not in esc][:NQ - len(esc)]
         usadas |= {id(q) for q in esc}
-        artigos.append(dict(rot=f'Art. {n}', sg=sg, linhas=[destacar(l, chaves) for l in ls], cobradas=[dict(banca=q['banca'], ano=q['ano'], ined=q['ined'], enun=q['enun'], alts=q['alts'], gab=q['gab'], just=q['just'], res=q['res']) for q in esc], peg=(dedup([x for q in esc for x in q['peg']], 1, 220) or [''])[0]))
+        artigos.append(dict(rot=f'Art. {n}', sg=sg, linhas=[destacar(l, chaves) for l in ls], cobradas=[dict(banca=q['banca'], ano=q['ano'], ined=q['ined'], enun=q['enun'], alts=q['alts'], gab=q['gab'], just=q['just'], res=(sem_erros(q['res']) if ENXUTO else q['res'])) for q in esc], peg=(dedup([x for q in esc for x in q['peg']], 1, 220) or [''])[0]))
     pontos = dedup(mais_repetidos([x for q in qs for x in q['pt']]), npts)
     pontos = [('★ ' if i < 3 else '') + x for i, x in enumerate(pontos)]
     reais = [q for q in qs if not q['ined']]; cb = collections.Counter((q['banca'], q['ano']) for q in reais)
@@ -223,7 +235,7 @@ def render(ap, pdf, md):
     from reportlab.lib import colors
     from reportlab.pdfbase import pdfmetrics
     from reportlab.pdfbase.ttfonts import TTFont
-    from reportlab.platypus import BaseDocTemplate, PageTemplate, Frame, Paragraph, Spacer, PageBreak, Table, TableStyle, KeepTogether
+    from reportlab.platypus import BaseDocTemplate, PageTemplate, Frame, Paragraph, Spacer, PageBreak, Table, TableStyle, KeepTogether, CondPageBreak
     from reportlab.pdfgen import canvas as rl_canvas
     FD = '/usr/share/fonts/truetype/dejavu/'
     pdfmetrics.registerFont(TTFont('DJ', FD + 'DejaVuSans.ttf')); pdfmetrics.registerFont(TTFont('DJ-B', FD + 'DejaVuSans-Bold.ttf'))
@@ -321,7 +333,9 @@ def render(ap, pdf, md):
             h = Paragraph(f'<a name="{c["id"]}"/>{c["n"]}. {c["t"]}', st['h1'])
             E += [anc(c['id']), h, Paragraph(f'Assunto {c["n"]} do edital' + ('' if SEM_CAPA else f' · {link("sumario", "↑ sumário")}'), st['sel'])]
             for si_, s in enumerate(c['secs']):
-                if si_: E.append(PageBreak())      # cada item começa em página nova
+                if si_:
+                    if ENXUTO and s['lv'] != 1 and c['secs'][si_ - 1]['lv'] != 1: E.append(CondPageBreak(70 * mm))      # apostila enxuta: página nova só quando o item (ou o anterior) é do 1º nível; os demais seguem no fluxo
+                    else: E.append(PageBreak())      # cada item começa em página nova
                 kt = KeepTogether([anc(s['id']), faixa(s['lv'], [Paragraph(f'<a name="{s["id"]}"/>{rich(s["titulo"])}', ParagraphStyle('h2c', parent=st['h2'], spaceBefore=0, spaceAfter=1)), Paragraph(f'<b>{s["nivel"]}</b>{"" if s["lv"] == 4 else " · " + str(s["reais"]) + " questões de prova real"}{" · <b>▲ " + str(s["recentes"]) + " de 2024–26</b>" if s["recentes"] else ""} · {s["ined"]} inéditas · {"" if SEM_CAPA else link("sumario", "↑ sumário") + " · "}{treino(s)}', st['sel'])])]); E.append(kt)
                 if s.get('anexo'): E.append(Paragraph(f'<b>Teoria completa nas apostilas originais:</b> {link("pI%d" % s["anexo"], "Anexo, p. " + str(PAG.get("pI%d" % s["anexo"], 0)))}', st['txt']))
                 for bq in s.get('blocos', []):      # conteúdo autoral por subtópico (Contabilidade Pública): texto, tabelas, macete e pegadinha
@@ -340,6 +354,8 @@ def render(ap, pdf, md):
                         except Exception: pass
                     if s.get('artigos'): E.append(Paragraph('Análise artigo por artigo', st['h3']))
                     for a_ in s.get('artigos', []):
+                        if a_.get('curto'):      # artigo fora dos mais cobrados: uma linha
+                            E.append(Paragraph(f'•&nbsp; <b>{a_["rot"]} · {a_["sg"]}</b> — {rich(a_["linhas"][0])}' + (f' <font size=8 color="#5b6577">({a_["ncob"]} {"questão" if a_["ncob"] == 1 else "questões"})</font>' if a_.get('ncob') else ''), ParagraphStyle('ac', parent=st['txt'], leftIndent=10, firstLineIndent=-8, spaceAfter=1))); continue
                         E.append(Paragraph(f'<b>{a_["rot"]} · {a_["sg"]}</b>', ParagraphStyle('ah', parent=st['txt'], textColor=AZ, spaceBefore=4)))
                         for jj, l_ in enumerate(a_['linhas']): E.append(Paragraph(rich(re.sub(r'^Art\.\s*[\w\-º\.]+?\.?\s', '', l_)) if jj == 0 else '•&nbsp; ' + rich(l_.lstrip('• ')), ParagraphStyle('al', parent=st['txt'], leftIndent=0 if jj == 0 else 8)))
                         for q_ in a_['cobradas']:
@@ -434,6 +450,7 @@ def render(ap, pdf, md):
                     except Exception: pass
                 if s.get('artigos'): L += ['**Análise artigo por artigo**', '']
                 for a_ in s.get('artigos', []):
+                    if a_.get('curto'): L += [f'- **{a_["rot"]} · {a_["sg"]}** — {pm(a_["linhas"][0])}' + (f' ({a_["ncob"]} {"questão" if a_["ncob"] == 1 else "questões"})' if a_.get('ncob') else '')]; continue
                     L += [f'**{a_["rot"]} · {a_["sg"]}**', ''] + lei_md(a_['linhas']) + ['']
                     for q_ in a_['cobradas']:
                         L += qmd('Como já foi cobrado' + (' (questão inédita)' if q_['ined'] else f' — {q_["banca"]} / {q_["ano"]}'), q_)
