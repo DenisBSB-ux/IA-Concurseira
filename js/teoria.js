@@ -245,6 +245,8 @@ const TEORIA_LEI_URL = {
   'Decreto 6.582':'https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6582.htm',
   'Lei 11.508':'https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11508.htm',
   'Decreto 6.814':'https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6814.htm',
+  'Lei 9.716':'https://www.planalto.gov.br/ccivil_03/leis/l9716.htm',
+  'Lei 8.032':'https://www.planalto.gov.br/ccivil_03/leis/l8032.htm',
   'Decreto 70.235':'https://www.planalto.gov.br/ccivil_03/decreto/d70235cons.htm',
   'LC 87':'https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm',
   'LC 105':'https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm',
@@ -550,6 +552,8 @@ const LEI_FONTES = {
   'Decreto 6.582':{ arquivo:'js/d6582-texto.js', global:'D6582_TEXTO', titulo:'Decreto 6.582/2008 · Bens do Reporto (compilado do Planalto, 31/12/2026)', max:4 },
   'Lei 11.508':{ arquivo:'js/l11508-texto.js', global:'L11508_TEXTO', titulo:'Lei 11.508/2007 · Zonas de Processamento de Exportação (ZPE) (compilado do Planalto, 31/12/2026)', max:28 },
   'Decreto 6.814':{ arquivo:'js/d6814-texto.js', global:'D6814_TEXTO', titulo:'Decreto 6.814/2009 · Regulamento das ZPE (compilado do Planalto, 31/12/2026)', max:15 },
+  'Lei 9.716':{ arquivo:'js/l9716-texto.js', global:'L9716_TEXTO', titulo:'Lei 9.716/1998 · Taxa de utilização do Siscomex (compilado do Planalto, 31/12/2026)', max:7 },
+  'Lei 8.032':{ arquivo:'js/l8032-texto.js', global:'L8032_TEXTO', titulo:'Lei 8.032/1990 · Isenção e redução do imposto de importação (compilado do Planalto, 31/12/2026)', max:11 },
 };
 function teoriaLeisDaQuestao(q){
   if(!q) return [];
