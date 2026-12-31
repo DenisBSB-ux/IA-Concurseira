@@ -82,56 +82,7 @@ b) entidades religiosas e templos de qualquer culto, inclusive suas organizaçõ
 >
 > 🪤 A banca retira a renda do alcance da imunidade ou a apresenta como proteção de mão única.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A imunidade abrange expressamente patrimônio, renda e serviços.
->
-> - Letra B: Errada; A vedação é recíproca e também obriga a União.
->
-> - Letra C: Errada; A imunidade protege todos os entes, inclusive os Municípios.
->
-> - Letra E: Errada; Respeitar a anterioridade não afasta uma imunidade.
->
 > 💡 PRS recíproco: patrimônio, renda e serviços, ninguém tributa o outro.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Assinale a opção que indica entidade cuja renda a Constituição Federal expressamente protege contra a instituição de impostos, observadas as condições ali previstas.
->
-> - A) Entidade sindical dos empregadores, sem fins lucrativos, que atenda aos requisitos da lei.
->
-> - B) Entidade sindical dos trabalhadores, sem fins lucrativos, que atenda aos requisitos da lei.
->
-> - C) Instituição de educação com fins lucrativos que atenda integralmente aos requisitos da lei.
->
-> - D) Instituição de assistência social com fins lucrativos que preste serviços relevantes.
->
-> - E) Sociedade empresária que edite livros, quanto à totalidade da renda obtida com as vendas.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 150** ▸ **VI** ▸ **c** · CF/88
->
-> 📌 São imunes a impostos o patrimônio, a renda ou os serviços das ==entidades sindicais dos trabalhadores==, além de partidos, suas fundações e instituições de educação e assistência social sem fins lucrativos, atendidos os requisitos da lei.
->
-> 🔑 imunidade · sindicato de trabalhadores · sem fins lucrativos · requisitos da lei
->
-> 🪤 A banca troca trabalhadores por empregadores ou estende a imunidade dos livros à renda da editora.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A proteção menciona as entidades sindicais dos trabalhadores, não as dos empregadores.
->
-> - Letra C: Errada; A instituição de educação deve ser sem fins lucrativos.
->
-> - Letra D: Errada; A instituição de assistência social deve ser sem fins lucrativos.
->
-> - Letra E: Errada; A imunidade dos livros recai sobre o objeto, e não sobre a renda da editora.
->
-> 💡 Sindicato imune é o do trabalhador, não o do patrão.
 >
 
 > **Pegadinha provável:** A banca retira a renda do alcance da imunidade ou a apresenta como proteção de mão única.
@@ -205,56 +156,7 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo cont
 >
 > 🪤 A banca mistura os critérios do imposto sobre a renda com os atributos do imposto sobre produtos industrializados.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Seletividade, essencialidade e não cumulatividade são atributos previstos para o imposto sobre produtos industrializados.
->
-> - Letra B: Errada; O texto exige progressividade, e não proporcionalidade.
->
-> - Letra D: Errada; A essencialidade orienta a seletividade do imposto sobre produtos industrializados, e a universalidade foi omitida.
->
-> - Letra E: Errada; A não cumulatividade não figura entre os critérios do imposto sobre a renda, e a generalidade foi omitida.
->
 > 💡 Renda é GUP: Generalidade, Universalidade, Progressividade.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Com o objetivo de elevar rapidamente a arrecadação, estuda-se a edição de ato do Poder Executivo para majorar as alíquotas do imposto sobre a renda. À luz da faculdade constitucional de alteração de alíquotas pelo Poder Executivo, é correto afirmar que
->
-> - A) ela não alcança o imposto sobre a renda, embora abranja, entre outros, o imposto sobre produtos industrializados.
->
-> - B) ela alcança o imposto sobre a renda, desde que atendidas as condições e os limites estabelecidos em lei.
->
-> - C) ela alcança o imposto sobre a renda, desde que o ato respeite os critérios da generalidade e da progressividade.
->
-> - D) ela alcança apenas os impostos sobre importação e exportação, excluídos os demais impostos federais.
->
-> - E) ela alcança todos os impostos federais, exceto o imposto sobre grandes fortunas e o territorial rural.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 153** ▸ **§ 1º** · CF/88
->
-> 📌 O Poder Executivo pode alterar alíquotas dos impostos sobre importação, exportação, produtos industrializados e operações financeiras, ==mas não do imposto sobre a renda==.
->
-> 🔑 Poder Executivo · alíquotas · imposto sobre a renda · legalidade
->
-> 🪤 A banca oferece a expressão sobre condições e limites legais para sugerir que a faculdade vale para qualquer imposto federal.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; As condições e os limites em lei valem apenas para os impostos enumerados, entre os quais não está o da renda.
->
-> - Letra C: Errada; Os critérios informadores do imposto não autorizam alteração de alíquotas pelo Executivo.
->
-> - Letra D: Errada; A faculdade abrange também produtos industrializados e operações de crédito, câmbio, seguro e valores mobiliários.
->
-> - Letra E: Errada; A faculdade se restringe a quatro impostos expressamente enumerados.
->
-> 💡 Executivo mexe em II, IE, IPI e IOF; no IR, não.
 >
 
 > **Pegadinha provável:** A banca mistura os critérios do imposto sobre a renda com os atributos do imposto sobre produtos industrializados.
@@ -310,56 +212,7 @@ IV - prioridade para o aproveitamento econômico e social dos rios e das massas 
 >
 > 🪤 A banca substitui os critérios ambientais por outros conceitos constitucionais verdadeiros em contexto diverso.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A ampliação de exportações não consta como critério.
->
-> - Letra B: Errada; A essencialidade se relaciona à seletividade do imposto sobre produtos industrializados.
->
-> - Letra D: Errada; São critérios do imposto sobre a renda, e não da concessão dos incentivos regionais.
->
-> - Letra E: Errada; São espécies de incentivos regionais, e não os critérios a considerar.
->
 > 💡 Incentivo regional olha o verde e o carbono.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Com vistas à redução das desigualdades regionais, pretende-se criar incentivo relativo ao imposto sobre a renda em determinado complexo geoeconômico e social. Segundo a Constituição Federal, os incentivos regionais podem compreender, na forma da lei,
->
-> - A) isenções, reduções ou diferimento permanente de tributos federais devidos por pessoas físicas ou jurídicas.
->
-> - B) isenções, reduções ou diferimento temporário de tributos federais devidos somente por pessoas jurídicas.
->
-> - C) isenções, reduções ou diferimento temporário de tributos municipais devidos por pessoas físicas ou jurídicas.
->
-> - D) isenções e reduções de tributos federais, vedado o diferimento em favor de qualquer contribuinte.
->
-> - E) isenções, reduções ou diferimento temporário de tributos federais devidos por pessoas físicas ou jurídicas.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 43** ▸ **§ 2º** ▸ **III** · CF/88
->
-> 📌 Os incentivos regionais podem compreender isenções, reduções ou ==diferimento temporário de tributos federais== devidos por pessoas físicas ou jurídicas.
->
-> 🔑 incentivos regionais · isenção · diferimento temporário · tributos federais
->
-> 🪤 A banca troca temporário por permanente ou restringe o benefício às pessoas jurídicas.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O diferimento previsto é temporário.
->
-> - Letra B: Errada; O incentivo alcança também as pessoas físicas.
->
-> - Letra C: Errada; O texto trata de tributos federais.
->
-> - Letra D: Errada; O diferimento temporário é expressamente admitido.
->
-> 💡 Incentivo regional: federal, temporário no diferimento, para PF e PJ.
 >
 
 > **Pegadinha provável:** A banca substitui os critérios ambientais por outros conceitos constitucionais verdadeiros em contexto diverso.
@@ -437,56 +290,7 @@ DOS RENDIMENTOS ISENTOS OU NÃO TRIBUTÁVEIS
 >
 > 🪤 A banca tende a trocar o mês do recebimento pelo mês da prestação do serviço ou pelo fim do ano.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O critério é o mês do recebimento, não o da prestação do serviço.
->
-> - Letra B: Errada; A tributação se dá no próprio mês do recebimento.
->
-> - Letra D: Errada; O reconhecimento da obrigação não equivale à entrega dos recursos.
->
-> - Letra E: Errada; O ajuste anual não elimina a tributação no mês do recebimento.
->
 > 💡 Caiu na mão, tributa no mês.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> De acordo com o Regulamento do Imposto sobre a Renda, para que haja a incidência do imposto é suficiente
->
-> - A) o benefício do contribuinte por qualquer forma e a qualquer título.
->
-> - B) o benefício do contribuinte obtido em dinheiro e a título oneroso.
->
-> - C) o enquadramento do rendimento em denominação prevista em lei específica.
->
-> - D) a percepção de valores pagos por fonte situada no território nacional.
->
-> - E) o benefício do contribuinte decorrente do trabalho ou do capital próprio.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 34** · Decreto 9.580/2018
->
-> 📌 Para a incidência do imposto sobre a renda, basta o benefício do contribuinte ==por qualquer forma e a qualquer título==.
->
-> 🔑 incidência · benefício · forma · título
->
-> 🪤 A banca tende a condicionar a incidência a pagamento em dinheiro ou a uma origem específica do ganho.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A norma admite qualquer forma e qualquer título, sem exigir dinheiro ou onerosidade.
->
-> - Letra C: Errada; A tributação independe da denominação dos rendimentos.
->
-> - Letra D: Errada; A localização da fonte é irrelevante para a tributação.
->
-> - Letra E: Errada; A norma não restringe a origem do benefício a trabalho ou capital.
->
-> 💡 Beneficiou, tributou: qualquer forma, qualquer título.
 >
 
 > **Pegadinha provável:** A banca tende a trocar o mês do recebimento pelo mês da prestação do serviço ou pelo fim do ano.
@@ -554,56 +358,7 @@ Tributação dos Ganhos de Capital das Pessoas Físicas
 >
 > 🪤 A banca tende a excluir os ganhos de capital do alcance da regra.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os ganhos de capital estão expressamente incluídos.
->
-> - Letra C: Errada; Os rendimentos também estão expressamente incluídos.
->
-> - Letra D: Errada; A expressão abrange proventos de qualquer natureza.
->
-> - Letra E: Errada; Não há condição de reinvestimento para a inclusão.
->
 > 💡 Qualquer natureza inclui o ganho de capital.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo a lei que alterou a tributação federal a partir de 1º de janeiro de 1995, a renda e os proventos percebidos por pessoas físicas residentes no país serão tributados pelo Imposto de Renda na forma
->
-> - A) exclusiva da própria lei, ficando afastada toda a legislação anterior.
->
-> - B) da legislação anterior, sem as modificações introduzidas pela própria lei.
->
-> - C) de regulamento posterior, único competente para definir essa tributação.
->
-> - D) da legislação vigente no ano anterior ao do recebimento de cada rendimento.
->
-> - E) da legislação vigente, com as modificações introduzidas pela própria lei.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 7** · Lei 8.981/1995
->
-> 📌 A tributação segue a ==legislação vigente, com as modificações introduzidas== pela própria lei de 1995.
->
-> 🔑 1995 · legislação vigente · modificações · pessoa física
->
-> 🪤 A banca tende a afirmar que a lei substituiu integralmente a legislação anterior.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A legislação vigente continua aplicável, com as modificações introduzidas.
->
-> - Letra B: Errada; As modificações trazidas pela lei integram a forma de tributação.
->
-> - Letra C: Errada; A regra remete à legislação vigente e às modificações legais, não a regulamento.
->
-> - Letra D: Errada; Não há remissão à legislação do ano anterior ao recebimento.
->
-> 💡 A lei de 95 modifica, não zera.
 >
 
 > **Pegadinha provável:** A banca tende a excluir os ganhos de capital do alcance da regra.
@@ -638,16 +393,6 @@ Tributação dos Ganhos de Capital das Pessoas Físicas
 > 🔑 base de cálculo · real · arbitrado · presumido
 >
 > 🪤 A banca tende a suprimir uma das três modalidades de apuração.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O montante arbitrado também é admitido como base de cálculo.
->
-> - Letra B: Errada; A base alcança os tributáveis e não se limita ao montante real.
->
-> - Letra C: Errada; O montante presumido também é admitido como base de cálculo.
->
-> - Letra D: Errada; A base é o montante da renda ou dos proventos, não o patrimônio.
 >
 > 💡 Base é RAP: real, arbitrado, presumido.
 >
@@ -745,56 +490,7 @@ II - de ==proventos== de qualquer natureza, assim entendidos os acréscimos patr
 >
 > 🪤 A banca inverte os conceitos de renda e de proventos de qualquer natureza.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A combinação de capital e trabalho também está abrangida.
->
-> - Letra C: Errada; O produto do capital é renda, e não provento.
->
-> - Letra D: Errada; Essa é a ideia residual aplicável aos proventos de qualquer natureza.
->
-> - Letra E: Errada; A definição se refere a capital e trabalho, não a patrimônio e consumo.
->
 > 💡 Renda = CTC: Capital, Trabalho ou Combinação.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Quanto às características da fonte e da origem dos rendimentos, a incidência do imposto sobre a renda
->
-> - A) depende da localização da fonte, mas independe de sua condição jurídica e de sua nacionalidade.
->
-> - B) independe da localização da fonte, mas exige que ela tenha nacionalidade brasileira.
->
-> - C) depende de a fonte estar juridicamente regularizada, qualquer que seja a origem do rendimento.
->
-> - D) independe da localização, da condição jurídica ou da nacionalidade da fonte, bem como da origem.
->
-> - E) independe da nacionalidade da fonte, mas varia conforme a origem lícita ou formal do rendimento declarada por ela.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 43** ▸ **§ 1º** · CTN
->
-> 📌 A incidência independe da ==localização, condição jurídica ou nacionalidade== da fonte, da origem e da forma de percepção.
->
-> 🔑 fonte · localização · nacionalidade · origem
->
-> 🪤 A banca torna relevante apenas um dos atributos da fonte, como a nacionalidade.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A localização da fonte também é irrelevante.
->
-> - Letra B: Errada; A nacionalidade da fonte é irrelevante.
->
-> - Letra C: Errada; A condição jurídica da fonte não condiciona a incidência.
->
-> - Letra E: Errada; A incidência independe da origem.
->
-> 💡 Fonte: não importa onde está, o que é, nem de onde é.
 >
 
 > **Pegadinha provável:** A banca inverte os conceitos de renda e de proventos de qualquer natureza.
@@ -836,56 +532,7 @@ III - de estar a pessoa jurídica regularmente constituída, bastando que config
 >
 > 🪤 A banca exige registro regular para que haja sujeição passiva.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A regular constituição da pessoa jurídica é dispensada.
->
-> - Letra C: Errada; Basta unidade econômica ou profissional; não se exige unidade jurídica.
->
-> - Letra D: Errada; A norma trata expressamente da pessoa jurídica não regularmente constituída.
->
-> - Letra E: Errada; Não há exigência de contrato ou denominação específica.
->
 > 💡 Sem registro, mas com unidade: o fisco alcança.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um menor de idade, civilmente incapaz, adquiriu a disponibilidade jurídica de rendimentos produzidos por aplicação de seu capital. Quanto à capacidade tributária passiva, é correto afirmar que ela
->
-> - A) depende da capacidade civil plena, somente surgindo quando o menor atingir a maioridade.
->
-> - B) depende de emancipação, sem a qual o rendimento não se considera disponível.
->
-> - C) transfere-se ao responsável legal, que passa a ser o único dotado de capacidade tributária.
->
-> - D) independe da capacidade civil, de modo que a incapacidade do menor não a afasta.
->
-> - E) fica suspensa enquanto o menor não puder administrar diretamente seus bens.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 126** ▸ **I** e **II** · CTN
->
-> 📌 A capacidade tributária passiva ==independe da capacidade civil== das pessoas naturais.
->
-> 🔑 capacidade passiva · incapaz · capacidade civil · pessoa natural
->
-> 🪤 A banca transporta a incapacidade do Direito Civil para o Direito Tributário.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A capacidade tributária passiva não depende da capacidade civil.
->
-> - Letra B: Errada; A emancipação não é condição para a capacidade tributária passiva.
->
-> - Letra C: Errada; A norma não retira a capacidade tributária passiva do incapaz.
->
-> - Letra E: Errada; A limitação à administração direta dos bens também é irrelevante.
->
-> 💡 Incapaz no civil, capaz no fisco.
 >
 
 > **Pegadinha provável:** A banca exige registro regular para que haja sujeição passiva.
@@ -931,16 +578,6 @@ Do pagamento a beneficiário não identificado
 >
 > 🪤 A banca exclui o lucro presumido ou o arbitrado da regra de antecipação.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Pessoas jurídicas no lucro real, presumido ou arbitrado também tratam a retenção como antecipação.
->
-> - Letra B: Errada; Também abrange pessoa física e lucro presumido ou arbitrado.
->
-> - Letra C: Errada; Lucro presumido e arbitrado também geram antecipação.
->
-> - Letra D: Errada; Para a pessoa física a retenção também é antecipação.
->
 > 💡 PF e PRA (Presumido, Real, Arbitrado) antecipam; o resto é exclusivo.
 >
 
@@ -978,16 +615,6 @@ DAS PENALIDADES E DOS ACRÉSCIMOS MORATÓRIOS
 > 🔑 compensação · comprovante · fonte pagadora · declaração
 >
 > 🪤 A banca admite documento produzido pelo próprio beneficiário como prova suficiente.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Quem emite é a fonte pagadora, em nome do contribuinte.
->
-> - Letra B: Errada; O comprovante deve ser emitido pela fonte pagadora em nome do contribuinte.
->
-> - Letra D: Errada; Documento elaborado pelo próprio contribuinte não atende à exigência.
->
-> - Letra E: Errada; O comprovante deve estar em nome do próprio contribuinte.
 >
 > 💡 Para compensar: meu nome, papel da fonte.
 >
@@ -1081,56 +708,7 @@ VIII - as importâncias relativas a multas ou vantagens recebidas de pessoa fís
 >
 > 🪤 A banca troca a data da percepção pela data da alienação ou pelo fim do ano.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O parâmetro é o valor na data da percepção, e não o custo de quem entregou.
->
-> - Letra C: Errada; A avaliação não é feita ao final do ano.
->
-> - Letra D: Errada; A tributação não espera a alienação para avaliar o bem.
->
-> - Letra E: Errada; A data da declaração não é o marco da avaliação.
->
 > 💡 Recebeu o bem, avaliou no dia.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> São tributáveis as importâncias com que o devedor for beneficiado nas hipóteses de perdão ou de cancelamento de dívida
->
-> - A) por mera liberalidade do credor.
->
-> - B) em razão da insolvência do devedor.
->
-> - C) em troca de serviços prestados.
->
-> - D) em virtude do decurso do prazo de cobrança.
->
-> - E) em troca de garantias oferecidas ao credor.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 47** ▸ **I** · Decreto 9.580/2018
->
-> 📌 É tributável o benefício do devedor com perdão ou cancelamento de dívida ==em troca de serviços prestados==.
->
-> 🔑 perdão de dívida · cancelamento · serviços · devedor
->
-> 🪤 A banca generaliza a hipótese para qualquer perdão de dívida.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A hipótese descrita exige a troca por serviços prestados.
->
-> - Letra B: Errada; A insolvência não é a condição prevista nessa hipótese.
->
-> - Letra D: Errada; O decurso de prazo não integra a hipótese.
->
-> - Letra E: Errada; A contrapartida prevista são serviços, e não garantias.
->
-> 💡 Dívida paga com trabalho é renda.
 >
 
 > **Pegadinha provável:** A banca troca a data da percepção pela data da alienação ou pelo fim do ano.
@@ -1166,56 +744,7 @@ VIII - as importâncias relativas a multas ou vantagens recebidas de pessoa fís
 >
 > 🪤 A banca troca a parcela que sofreu incidência pelo total dos rendimentos recebidos.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A regra não admite o total recebido, apenas a parcela que sofreu incidência do imposto.
->
-> - Letra B: Errada; Inverte o critério: vale a parcela em que houve incidência.
->
-> - Letra D: Errada; O critério é a parcela que sofreu incidência, e não o valor de mercado dos bens.
->
-> - Letra E: Errada; Considera-se a parcela sobre a qual incidiu o imposto, e não o valor do próprio imposto.
->
 > 💡 Só justifica o que o IR alcançou.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um contribuinte sujeito à regra específica de justificativa de acréscimo patrimonial obteve, em dois anos-base, valores dos quais apenas uma parte sofreu incidência do Imposto de Renda em cada um deles. Na justificativa do acréscimo, deve-se considerar
->
-> - A) em cada ano-base, somente a parcela sobre a qual o imposto incidiu naquele período.
->
-> - B) em cada ano-base, a totalidade dos valores, pois houve incidência parcial no período.
->
-> - C) a soma dos valores dos dois anos-base, sem distinguir o período de cada incidência.
->
-> - D) apenas a parcela tributada no primeiro ano-base, desprezando a do ano seguinte.
->
-> - E) em cada ano-base, somente a parcela que ficou fora da incidência do imposto.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 20** · Lei 8.134/1990
->
-> 📌 A parcela tributada que justifica o acréscimo patrimonial é apurada ==em cada ano-base==.
->
-> 🔑 justificativa · parcela tributada · ano-base · incidência parcial
->
-> 🪤 A banca sugere que a incidência parcial autoriza aproveitar o valor integral.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A incidência sobre uma parte não permite aproveitar a totalidade.
->
-> - Letra C: Errada; A apuração da parcela é feita em cada ano-base.
->
-> - Letra D: Errada; A regra se aplica a cada ano-base, sem excluir o segundo.
->
-> - Letra E: Errada; O que se considera é a parcela sobre a qual houve incidência.
->
-> 💡 Cada ano com a sua parcela tributada.
 >
 
 > **Pegadinha provável:** A banca troca a parcela que sofreu incidência pelo total dos rendimentos recebidos.
@@ -1297,85 +826,24 @@ VIII - as contribuições pagas pelos empregadores relativas a programas de prev
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — FGV / 2024**
+> **Como já foi cobrado — CEBRASPE / 2025**
 >
-> Aposentados e pensionistas portadores de doença grave têm direito à isenção do Imposto sobre a Renda. Isso está previsto na Lei nº 7.713/1988, que regulamenta o tema. Assinale a opção que apresenta a doença que possibilita a isenção de imposto sobre a renda.
+> Um aposentado do Regime Geral de Previdência Social, de 78 anos de idade, com autonomia para as atividades básicas da vida diária, apresentou relatório médico com diagnóstico de doença de Alzheimer de grau leve, confirmado durante a perícia médica. Considerando esse caso hipotético, julgue o próximo item. Trata-se de indivíduo portador de doença especificada no inciso XIV do art. 6 º da Lei n.º. 7.713/1988 com direito à isenção do imposto de renda.
 >
-> - A) Perda auditiva neurossensorial bilateral.
->
-> - B) Amputação de uma mão.
->
-> - C) Esclerose múltipla.
->
-> - D) Hemiparesia.
->
-> - E) Doença de Chagas.
->
-> **Gabarito:** C
+> **Gabarito:** Errado
 >
 > **Resolução**
 >
 > ⚖️ **Art. 6º** ▸ **XIV** · Lei 7.713/1988
 >
-> 📌 Entre as opções, só a ==esclerose múltipla== consta como doença grave que isenta proventos, e não ~~perda auditiva ou amputação~~.
+> 📌 Alzheimer leve, com autonomia preservada, ==não configura por si só== doença listada para isenção; ~~com direito~~ dependeria de caracterizar alienação mental.
 >
-> 🔑 doença grave · isenção · Esclerose múltipla
+> 🔑 Alzheimer · isenção · doença especificada · grau leve
 >
-> 🪤 Condições incapacitantes fora do rol não geram isenção por analogia.
+> ⚠️ Quando o Alzheimer resulta em alienação mental, reconhece-se a isenção.
 >
-> ⚠️ ERROS
+> 💡 Alzheimer não está no rol pelo nome: procure a alienação mental.
 >
-> - Letra A: Errada; a perda auditiva não integra o rol legal.
->
-> - Letra B: Errada; a amputação de uma mão não consta como doença do rol.
->
-> - Letra D: Errada; a fraqueza parcial de um lado do corpo não equivale à paralisia irreversível e incapacitante.
->
-> - Letra E: Errada; a doença de Chagas não está prevista no rol, sem prejuízo de eventual enquadramento por cardiopatia grave.
->
-> 💡 O rol de doenças é fechado.
->
-
-> **Como já foi cobrado — FGV / 2023**
->
-> As opções a seguir apresentam, segundo a Lei nº 7.713/1988, situações em que beneficiários da Previdência Social podem ser isentados do pagamento de imposto de renda. Sobre tais situações e a avaliação médico-pericial, assinale a afirmativa incorreta.
->
-> - A) As moléstias profissionais são passíveis de isenção de imposto de renda.
->
-> - B) Em caso de doenças passíveis de controle, o laudo deve ter a validade determinada.
->
-> - C) A doença não pode ter sido contraída depois da data da aposentadoria.
->
-> - D) Para o reconhecimento do direito, a doença deve ser comprovada por laudo pericial emitido por serviço médico oficial da União.
->
-> - E) Para a conclusão do laudo não é necessária a comprovação da patologia e sua gravidade por meio de exames complementares.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 6º** ▸ **XIV** · Lei 7.713/1988
->
-> 📌 É incorreto exigir doença anterior: há isenção mesmo se contraída ==depois da aposentadoria==, e não ~~apenas antes~~.
->
-> 🔑 isenção · aposentadoria · laudo · incorreta
->
-> ⚠️ O laudo oficial pode ser da União, dos Estados, do Distrito Federal ou dos Municípios. Na via judicial, o STJ admite outras provas.
->
-> 🪤 A questão pede a incorreta, e a lei protege expressamente a doença posterior à aposentadoria.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a afirmativa é verdadeira, pois proventos de portadores de moléstia profissional são isentos.
->
-> - Letra B: Errada; a afirmativa é verdadeira, pois doença controlável exige laudo com prazo de validade.
->
-> - Letra D: Errada; a banca a considerou verdadeira pela exigência de laudo oficial, embora ele também possa vir de outros entes.
->
-> - Letra E: Errada; a banca a considerou verdadeira, pois os exames complementares apoiam a perícia, mas não são requisito legal.
->
-
-> **Pegadinha provável:** Condições incapacitantes fora do rol não geram isenção por analogia.
 
 **Art. 64 · Lei 9.430**
 
@@ -1412,27 +880,6 @@ VIII - as contribuições pagas pelos empregadores relativas a programas de prev
 >
 > 🔑 valor retido · imposto de renda · compensado · competência federal
 >
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Julgue o item subsequente, com base na legislação que trata do imposto de renda retido na fonte. Os órgãos, autarquias e fundações da administração pública federal que efetuarem pagamentos a pessoas jurídicas pelo fornecimento de bens ou prestação de serviços estão obrigados a efetuar a retenção na fonte de imposto sobre a renda.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 64** · Lei 9.430/1996
->
-> 📌 Órgãos, autarquias e fundações federais devem ==reter na fonte== o imposto de renda ao pagar pessoas jurídicas por bens ou serviços.
->
-> 🔑 órgãos · autarquias · fundações · pessoas jurídicas · retenção na fonte
->
-> 🪤 A retenção alcança tanto o fornecimento de bens quanto a prestação de serviços.
->
-> 💡 Governo federal pagou empresa: retém.
->
-
-> **Pegadinha provável:** A retenção alcança tanto o fornecimento de bens quanto a prestação de serviços.
 
 **Art. 6 · Lei 8.134**
 
@@ -1485,16 +932,6 @@ c) em relação aos rendimentos a que se referem os arts. 9° e 10 da Lei n° 7.
 >
 > 🪤 Depreciação e transporte parecem custos da atividade, mas a lei veda a dedução para o registrador.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; a depreciação de instalações é vedada e os encargos previdenciários, dedutíveis, ficaram de fora.
->
-> - Letra C: Errada; locomoção e transporte só são dedutíveis por representante comercial autônomo.
->
-> - Letra D: Errada; inclui a depreciação, que a lei não permite deduzir.
->
-> - Letra E: Errada; reúne justamente os dois itens vedados.
->
 > 💡 Empregado e encargos entram; depreciação e locomoção ficam fora.
 >
 
@@ -1541,16 +978,6 @@ II - de proventos de qualquer natureza, assim entendidos os acréscimos patrimon
 >
 > 🪤 Deixar o dinheiro no exterior ou ser estrangeira não afasta a tributação do residente.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; o residente é tributado também sobre rendimentos do exterior, mesmo que não os traga ao país.
->
-> - Letra C: Errada; Brasil e Itália possuem acordo para evitar a dupla tributação.
->
-> - Letra D: Errada; o alcance decorre da residência e da universalidade, enquanto a generalidade diz respeito às pessoas tributadas em geral.
->
-> - Letra E: Errada; o elemento de conexão é a residência, sem exigir naturalização.
->
 > 💡 Residente tributa a renda mundial.
 >
 
@@ -1586,16 +1013,6 @@ II - de proventos de qualquer natureza, assim entendidos os acréscimos patrimon
 > 🔑 valor inferior · veículo · não incidência
 >
 > 🪤 Isenção supõe fato tributável dispensado por lei; aqui não há sequer acréscimo patrimonial.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a isenção pressupõe fato tributável que a lei dispensa, o que não há sem ganho.
->
-> - Letra C: Errada; a venda abaixo do custo não produz acréscimo patrimonial tributável.
->
-> - Letra D: Errada; não existe vedação constitucional específica envolvida na operação.
->
-> - Letra E: Errada; anistia perdoa infrações, e não houve infração.
 >
 > 💡 Sem ganho, sem fato gerador.
 >
@@ -1688,56 +1105,7 @@ III - de estar a pessoa jurídica regularmente constituída, bastando que config
 >
 > 🪤 A renda maior do filho não impede a dependência, mas ele também poderia declarar em nome próprio.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a incapacidade civil não afasta a tributação nem gera isenção.
->
-> - Letra B: Errada; o menor pode ser tributado em nome próprio, com seu CPF.
->
-> - Letra C: Errada; o pai não detém a guarda e a renda do filho não se desloca para ele por ganhar mais.
->
-> - Letra E: Errada; embora seja contribuinte, o menor não cumpre sozinho as obrigações, que cabem ao representante legal.
->
 > 💡 Guarda define quem pode incluir como dependente.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Determinada pessoa natural está sujeita a medida que a priva da administração direta de seus bens e negócios. Nessa situação, a sua capacidade tributária passiva
->
-> - A) desaparece, pois quem não administra diretamente os próprios bens não pode ser sujeito passivo.
->
-> - B) subsiste, pois não depende de a pessoa estar ou não sujeita a medida dessa natureza.
->
-> - C) subsiste apenas se a medida limitar, sem privar totalmente, a administração dos bens pelo atingido.
->
-> - D) subsiste somente quanto às atividades civis, ficando excluídas as comerciais e as profissionais.
->
-> - E) é transferida integralmente a quem passar a administrar os bens, enquanto perdurar a medida.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 126** ▸ **II** · CTN
->
-> 📌 A capacidade tributária passiva não é afetada por medidas que importem ==privação ou limitação== de atividades ou da administração de bens pela pessoa natural.
->
-> 🔑 privação · limitação · administração de bens · capacidade tributária
->
-> 🪤 A banca pode diferenciar privação de limitação, quando a regra trata as duas do mesmo modo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A privação da administração dos bens não afeta a capacidade tributária passiva.
->
-> - Letra C: Errada; A regra abrange tanto a privação quanto a limitação.
->
-> - Letra D: Errada; A independência alcança atividades civis, comerciais ou profissionais.
->
-> - Letra E: Errada; O texto não prevê transferência da capacidade ao administrador.
->
-> 💡 Privado ou limitado, continua tributado.
 >
 
 > **Pegadinha provável:** A renda maior do filho não impede a dependência, mas ele também poderia declarar em nome próprio.
@@ -1775,56 +1143,7 @@ Equiparação a pessoa jurídica
 >
 > 🪤 A banca suprime a ressalva da fonte pagadora ou exclui as obrigações acessórias da administradora.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A responsabilidade da administradora inclui expressamente as obrigações acessórias.
->
-> - Letra B: Errada; Ela alcança as demais obrigações tributárias, e não só as acessórias.
->
-> - Letra C: Errada; A responsabilidade da fonte pagadora pela retenção é ressalvada.
->
-> - Letra D: Errada; A responsabilidade não depende de omissão da fonte pagadora.
->
 > 💡 Retenção é da fonte; o resto é da administradora.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em relação a um fundo de investimento imobiliário, ressalvada a retenção na fonte que a norma atribui à fonte pagadora, o cumprimento das demais obrigações tributárias do fundo, inclusive as acessórias, é de responsabilidade
->
-> - A) dos cotistas do fundo, na proporção de suas cotas.
->
-> - B) da fonte pagadora dos rendimentos auferidos pelo fundo.
->
-> - C) do próprio fundo, com responsabilidade apenas subsidiária da administradora.
->
-> - D) da instituição administradora do fundo.
->
-> - E) do custodiante dos ativos que integram a carteira do fundo.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 830** · Decreto 9.580/2018
->
-> 📌 A ==instituição administradora== do fundo de investimento imobiliário responde pelas demais obrigações tributárias do fundo, inclusive acessórias.
->
-> 🔑 fundo imobiliário · administradora · responsabilidade · obrigações acessórias
->
-> 🪤 A banca troca a administradora por cotistas, custodiante ou fonte pagadora.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A responsabilidade não é atribuída aos cotistas.
->
-> - Letra B: Errada; A fonte pagadora é ressalvada apenas quanto à retenção do imposto sobre determinados rendimentos.
->
-> - Letra C: Errada; A norma atribui a responsabilidade à administradora, sem prever caráter subsidiário.
->
-> - Letra E: Errada; O custodiante não é indicado como responsável.
->
-> 💡 Quem administra o fundo, administra o fisco.
 >
 
 > **Pegadinha provável:** A banca suprime a ressalva da fonte pagadora ou exclui as obrigações acessórias da administradora.
@@ -1873,16 +1192,6 @@ c) 3% (três por cento) para as empresas em cuja atividade preponderante esse ri
 > ⚠️ A dispensa pressupõe valor que não dependa da natureza e da quantidade do trabalho.
 >
 > 🪤 A imunidade religiosa protege a entidade, não a renda pessoal do ministro.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a imunidade religiosa não alcança a renda pessoal do ministro.
->
-> - Letra B: Errada; não há isenção de imposto de renda para a prebenda.
->
-> - Letra D: Errada; a alíquota geral do contribuinte individual não é de quinze por cento.
->
-> - Letra E: Errada; o ministro religioso é segurado obrigatório como contribuinte individual.
 >
 > 💡 Prebenda: sem cota patronal, com IRPF.
 >
@@ -1965,16 +1274,6 @@ DO DOMICÍLIO DA PESSOA FÍSICA
 > 🔑 menor · declaração conjunta · proporcionalidade · rendimentos tributáveis
 >
 > 🪤 A banca afirma haver solidariedade pelo total ou troca a base da proporção para o patrimônio.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A responsabilidade dos rendimentos e bens do menor é limitada a uma parcela proporcional.
->
-> - Letra C: Errada; Há resposta pela parcela proporcional.
->
-> - Letra D: Errada; A proporção considera rendimentos tributáveis e base de cálculo, não patrimônio.
->
-> - Letra E: Errada; O critério é proporcional, e não a divisão em partes iguais.
 >
 > 💡 Menor paga só a sua fatia.
 >
@@ -2066,56 +1365,7 @@ Da ==base de cálculo== estimada
 >
 > 🪤 A banca pode transformar a faculdade em obrigação ou excluir o adicional.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O pagamento sobre base estimada é uma opção, e não uma obrigação.
->
-> - Letra B: Errada; A opção abrange tanto o imposto quanto o adicional em cada mês.
->
-> - Letra C: Errada; A periodicidade do pagamento por estimativa é mensal, e não trimestral.
->
-> - Letra E: Errada; A base prevista para essa opção é a estimada, e não a arbitrada.
->
 > 💡 Real pode estimar: todo mês, imposto mais adicional.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma pessoa jurídica tributada com base no lucro real pretende recolher o imposto sobre a renda mensalmente, sobre base de cálculo estimada. Conforme o Regulamento do Imposto sobre a Renda, essa opção será manifestada
->
-> - A) com o pagamento do imposto correspondente ao mês de janeiro ou ao mês de início de atividade.
->
-> - B) com o pagamento do imposto correspondente ao mês de dezembro do ano-calendário anterior.
->
-> - C) mediante requerimento prévio à Receita Federal, apresentado até o mês de janeiro.
->
-> - D) com a entrega da declaração referente ao mês de janeiro ou ao de início de atividade.
->
-> - E) com o pagamento do imposto correspondente a qualquer mês do primeiro trimestre.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 219** ▸ **parágrafo único** · Decreto 9.580/2018
->
-> 📌 A opção pela estimativa mensal é manifestada com o pagamento do imposto correspondente ao ==mês de janeiro ou de início de atividade==.
->
-> 🔑 opção · estimativa · janeiro · início de atividade
->
-> 🪤 A banca pode trocar o pagamento por requerimento ou declaração, ou alterar o mês de referência.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; O mês relevante é o de janeiro ou o de início de atividade.
->
-> - Letra C: Errada; A opção se manifesta pelo próprio pagamento, sem requerimento prévio.
->
-> - Letra D: Errada; O ato que manifesta a opção é o pagamento, e não a entrega de declaração.
->
-> - Letra E: Errada; Não há liberdade de escolha do mês dentro do trimestre.
->
-> 💡 Pagou janeiro (ou o primeiro mês), optou.
 >
 
 > **Pegadinha provável:** A banca pode transformar a faculdade em obrigação ou excluir o adicional.
@@ -2166,16 +1416,6 @@ II - profissões, ocupações e prestação de serviços não comerciais ( Decre
 > 🔑 tabelião · leiloeiro · IRPF · IRPJ
 >
 > 🪤 Ter atividade organizada e não ser pago pelo erário não transforma esses profissionais em empresa.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; nenhum dos dois é equiparado a pessoa jurídica.
->
-> - Letra B: Errada; o tabelião também se sujeita ao imposto da pessoa física.
->
-> - Letra C: Errada; o leiloeiro não é tributado como pessoa jurídica.
->
-> - Letra D: Errada; não existe opção entre os dois regimes.
 >
 > 💡 Cartório e leilão: CPF.
 >
@@ -2231,16 +1471,6 @@ VIII - as contribuições pagas pelos empregadores relativas a programas de prev
 >
 > 🪤 A moléstia profissional isenta proventos de aposentadoria, mas é excluída da isenção das pensões.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; contribuições do empregador à previdência privada de empregados e dirigentes são isentas.
->
-> - Letra B: Errada; os créditos em contas individuais do PIS e do Pasep são isentos.
->
-> - Letra D: Errada; serviços de saúde custeados pelo empregador em favor dos empregados são isentos.
->
-> - Letra E: Errada; vendas mensais de ações à vista dentro do limite de R$ 20.000,00 têm ganho isento.
->
 > 💡 Pensionista doente: isento, salvo moléstia profissional.
 >
 
@@ -2282,16 +1512,6 @@ Parágrafo único. No caso de alienação de diversos bens ou direitos da mesma 
 > 🔑 criptomoedas · ganho de capital · isento · alienação
 >
 > ⚠️ As regras de tributação de criptoativos podem mudar; confira a legislação vigente na data da prova.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; o limite de isenção considera o total alienado no mês, que não foi ultrapassado.
->
-> - Letra C: Errada; não há acréscimo ao valor de alienação no cálculo do ganho.
->
-> - Letra D: Errada; o ganho é a diferença entre alienação e custo, sem majoração.
->
-> - Letra E: Errada; o ganho de capital na venda de criptoativos é tributável pelas regras gerais.
 >
 > 💡 Cripto no país: até 35 mil vendidos no mês, isento.
 >
@@ -2349,121 +1569,13 @@ X - verbas, dotações ou auxílios para representações ou custeio de despesas
 >
 > 🪤 O seguro de vida em grupo tem tratamento diferente do individual.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; diárias para alimentação e pousada em serviço eventual fora da sede são isentas.
->
-> - Letra B: Errada; a ajuda de custo para remoção entre municípios é isenta.
->
-> - Letra C: Errada; o auxílio-moradia em substituição ao imóvel funcional é tratado como isento.
->
-> - Letra E: Errada; o auxílio-alimentação em pecúnia do servidor federal não é tributável.
->
 > 💡 Seguro individual pago pelo patrão é salário.
 >
 
 > **Pegadinha provável:** O seguro de vida em grupo tem tratamento diferente do individual.
 
-**Art. 37 · Decreto 9.580**
-
-**Art. 37.** Na hipótese de rendimentos do trabalho assalariado recebidos em moeda estrangeira por servidores ausentes no exterior a serviço do País de autarquias ou de repartições do Governo brasileiro situadas no exterior, consideram-se tributáveis vinte e cinco por cento do total recebido (Lei nº 9.250, de 1995, art. 5º, caput , e § 3º).
-
-Parágrafo único. Os rendimentos serão convertidos em reais por meio da utilização do valor do dólar dos Estados Unidos da América divulgado para compra pelo Banco Central do Brasil para o último dia útil da primeira quinzena do mês anterior ao do pagamento do rendimento (Lei nº 9.250, de 1995, art. 5º, § 1º).
-
-Seção II
-
-Dos rendimentos do trabalho não assalariado e assemelhados
-
-Subseção I
-
-Dos rendimentos diversos
-
-
-> **Como já foi cobrado — FGV / 2021**
->
-> De acordo com o Decreto nº 9580/2018, os rendimentos do trabalho assalariado recebidos em moeda estrangeira por servidores ausentes no exterior, a serviço de repartição do governo brasileiro situada no exterior, consideram-se tributáveis vinte e cinco por cento do total recebido. Assinale a opção que indica como os rendimentos serão convertidos em reais, com base no valor do dólar divulgado para compra pelo Banco Central do Brasil.
->
-> - A) no dia efetivo de pagamento do rendimento.
->
-> - B) no último dia útil do mês de pagamento do rendimento.
->
-> - C) na média do valor do dólar do mês de pagamento do rendimento.
->
-> - D) no último dia útil da primeira quinzena do mês anterior ao do pagamento do rendimento.
->
-> - E) no último dia útil da quinzena do mês do pagamento do rendimento.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 37** · Decreto 9.580/2018
->
-> 📌 A conversão usa o dólar de compra do último dia útil da ==primeira quinzena do mês anterior== ao pagamento, e não ~~o do dia do pagamento~~.
->
-> 🔑 moeda estrangeira · dólar · primeira quinzena · mês anterior
->
-> 🪤 A referência é anterior ao mês do pagamento, não a data em que o dinheiro é recebido.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a cotação do dia do pagamento não é a referência legal.
->
-> - Letra B: Errada; não se usa o fim do mês do próprio pagamento.
->
-> - Letra C: Errada; não há cálculo de média mensal.
->
-> - Letra E: Errada; a quinzena de referência é a primeira do mês anterior.
->
-
-> **Pegadinha provável:** A referência é anterior ao mês do pagamento, não a data em que o dinheiro é recebido.
-
-**Art. 44 · CTN**
-
-**Art. 44.** A ==base de cálculo== do impôsto é o montante, real, arbitrado ou presumido, da renda ou dos proventos tributáveis.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> De acordo com o Código Tributário Nacional, a base de cálculo do imposto sobre a renda e proventos de qualquer natureza é o montante
->
-> - A) real ou presumido, da renda ou dos proventos tributáveis, vedado o arbitramento.
->
-> - B) real, arbitrado ou presumido, da renda ou dos proventos tributáveis.
->
-> - C) real, arbitrado ou presumido, da receita bruta, tributável ou não.
->
-> - D) real, apurado exclusivamente a partir da renda, excluídos os proventos.
->
-> - E) arbitrado ou presumido, do patrimônio existente do contribuinte.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 44** · CTN
->
-> 📌 A base de cálculo do imposto sobre a renda é o montante ==real, arbitrado ou presumido== da renda ou dos proventos tributáveis.
->
-> 🔑 base de cálculo · montante · renda · proventos
->
-> 🪤 A banca pode suprimir uma das três formas do montante ou trocar renda por receita ou patrimônio.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O arbitramento é uma das formas expressamente admitidas para o montante.
->
-> - Letra C: Errada; A base se refere à renda ou aos proventos tributáveis, e não à receita bruta.
->
-> - Letra D: Errada; Os proventos tributáveis também integram a base, que não se limita ao montante real.
->
-> - Letra E: Errada; O texto inclui o montante real e se refere à renda ou aos proventos, não ao patrimônio.
->
-> 💡 RAP: Real, Arbitrado, Presumido.
->
-
-> **Pegadinha provável:** A banca pode suprimir uma das três formas do montante ou trocar renda por receita ou patrimônio.
-
+- **Art. 37 · Decreto 9.580** — Na hipótese de rendimentos do trabalho assalariado recebidos em moeda estrangeira por servidores ausentes no exterior a serviço do País de autarquias … (1 questão)
+- **Art. 44 · CTN** — A base de cálculo do impôsto é o montante, real, arbitrado ou presumido, da renda ou dos proventos tributáveis. (1 questão)
 **Palavras-chave:** base de cálculo · opção · estimativa · auxílio-alimentação · pecúnia · servidor público federal · retenção · tabelião
 
 **O que a banca cobra**
@@ -2545,56 +1657,7 @@ II - das ==deduções== de que trata o art. 8°
 >
 > 🪤 A banca inclui na soma um dos três grupos de rendimentos que a lei manda excluir.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; Os rendimentos tributados exclusivamente na fonte são excluídos da soma.
->
-> - Letra C: Errada; Os rendimentos isentos e os não tributáveis não integram a soma.
->
-> - Letra D: Errada; A diferença é apurada entre rendimentos e deduções, e não a partir do imposto devido.
->
-> - Letra E: Errada; A declaração anual considera os rendimentos do ano-base, e não os de um mês e de uma só fonte.
->
 > 💡 Ficam fora: isento, não tributável e exclusivo na fonte.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Durante o ano-base, Marta percebeu quatro grupos de rendimentos: (1) tributáveis, sujeitos ao ajuste anual; (2) isentos; (3) não tributáveis; e (4) tributados exclusivamente na fonte. Para apurar a base de cálculo na declaração anual, as deduções legais devem ser subtraídas da soma
->
-> - A) dos rendimentos dos grupos 1 e 4.
->
-> - B) apenas dos rendimentos do grupo 1.
->
-> - C) dos rendimentos dos grupos 1 e 3.
->
-> - D) dos rendimentos dos grupos 1, 2 e 3.
->
-> - E) dos rendimentos dos grupos 1, 2, 3 e 4.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 10** ▸ **I** · Lei 8.134/1990
->
-> 📌 As deduções da declaração anual são subtraídas ==somente dos rendimentos que não sejam isentos, não tributáveis ou tributados exclusivamente na fonte==.
->
-> 🔑 rendimentos isentos · não tributáveis · exclusivos na fonte · ajuste anual
->
-> 🪤 A banca sugere que o rendimento tributado exclusivamente na fonte volta à base anual por já ter sofrido imposto.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os rendimentos tributados exclusivamente na fonte são excluídos.
->
-> - Letra C: Errada; Os rendimentos não tributáveis são excluídos.
->
-> - Letra D: Errada; Os rendimentos isentos e os não tributáveis são excluídos.
->
-> - Letra E: Errada; A lei não manda somar todos os rendimentos, pois exclui três grupos.
->
-> 💡 Só o que vai ao ajuste recebe a dedução.
 >
 
 > **Pegadinha provável:** A banca inclui na soma um dos três grupos de rendimentos que a lei manda excluir.
@@ -2636,56 +1699,7 @@ DA APURAÇÃO DA COMPLEMENTAÇÃO
 >
 > 🪤 A banca troca o conectivo alternativo por cumulação entre deduções e desconto simplificado.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O texto usa a alternativa entre deduções e desconto simplificado, sem cumulação.
->
-> - Letra B: Errada; As deduções também podem ser utilizadas em lugar do desconto.
->
-> - Letra C: Errada; O desconto simplificado é expressamente admitido.
->
-> - Letra D: Errada; A segunda parcela da diferença é composta por deduções ou pelo desconto simplificado.
->
 > 💡 Deduções OU desconto, nunca os dois.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> João, que no ano-calendário recebeu rendimentos sujeitos ao ajuste anual e obteve resultado positivo na atividade rural, pretende fazer o recolhimento complementar do imposto. A soma da qual serão subtraídas as deduções ou o desconto simplificado abrange
->
-> - A) todos os rendimentos recebidos no ano-calendário sujeitos ao ajuste anual, inclusive o resultado positivo da atividade rural.
->
-> - B) todos os rendimentos recebidos no ano-calendário sujeitos ao ajuste anual, exceto o resultado positivo da atividade rural.
->
-> - C) apenas o resultado positivo da atividade rural, pois os demais rendimentos já se sujeitam à retenção na fonte.
->
-> - D) apenas os rendimentos recebidos no mês do recolhimento, inclusive o resultado positivo da atividade rural.
->
-> - E) todos os rendimentos recebidos no ano-calendário, inclusive os tributados exclusivamente na fonte e os isentos.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 125** ▸ **I** · Decreto 9.580/2018
->
-> 📌 A base do recolhimento complementar parte de todos os rendimentos do ano sujeitos ao ajuste, ==inclusive o resultado positivo da atividade rural==.
->
-> 🔑 recolhimento complementar · atividade rural · ano-calendário · ajuste anual
->
-> 🪤 A banca exclui a atividade rural da soma por ela ter apuração própria do resultado.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; O resultado positivo da atividade rural é incluído, e não excluído.
->
-> - Letra C: Errada; A soma alcança todos os rendimentos sujeitos ao ajuste anual.
->
-> - Letra D: Errada; São considerados os rendimentos recebidos no curso do ano-calendário.
->
-> - Letra E: Errada; A soma se limita aos rendimentos sujeitos à tributação no ajuste anual.
->
-> 💡 Complementar soma tudo do ajuste, com o campo junto.
 >
 
 > **Pegadinha provável:** A banca troca o conectivo alternativo por cumulação entre deduções e desconto simplificado.
@@ -2721,56 +1735,7 @@ DA APURAÇÃO DA COMPLEMENTAÇÃO
 >
 > 🪤 A banca troca o imposto devido pela base de cálculo ou pelos rendimentos.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O percentual incide sobre o imposto devido, e não sobre a base de cálculo.
->
-> - Letra C: Errada; A referência do limite é o imposto devido, e não os rendimentos.
->
-> - Letra D: Errada; A referência é o imposto devido, e não apenas o retido na fonte.
->
-> - Letra E: Errada; O limite vale para a soma das deduções, e não para cada uma isoladamente.
->
 > 💡 Seis por cento do imposto, não da renda.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um contribuinte pretende concentrar em uma única espécie todo o valor das deduções do imposto que a Lei nº 9.532/1997 submete a limite conjunto. Quanto a essa escolha, é correto afirmar que ela é
->
-> - A) impossível, pois cada dedução deve respeitar limite específico, além do limite global.
->
-> - B) possível sem qualquer limite, pois foram afastados tanto o limite global quanto os específicos.
->
-> - C) possível até o limite global, pois não se aplicam limites específicos a qualquer dessas deduções.
->
-> - D) impossível, pois o limite global deve ser repartido em partes iguais entre as deduções.
->
-> - E) possível até o limite específico da espécie escolhida, sem observância do limite global.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 22** · Lei 9.532/1997
->
-> 📌 Há limite global para a soma das deduções, ==não sendo aplicáveis limites específicos a quaisquer delas==.
->
-> 🔑 limite global · limites específicos · soma das deduções · imposto devido
->
-> 🪤 A banca cria sublimites por espécie de dedução ou afasta também o teto conjunto.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A lei afasta expressamente os limites específicos.
->
-> - Letra B: Errada; Apenas os limites específicos são afastados, permanecendo o global.
->
-> - Letra D: Errada; Não há regra de repartição igualitária do limite.
->
-> - Letra E: Errada; A soma continua sujeita ao limite global e não há limites específicos.
->
-> 💡 Um teto só para o conjunto, sem gavetas.
 >
 
 > **Pegadinha provável:** A banca troca o imposto devido pela base de cálculo ou pelos rendimentos.
@@ -2852,71 +1817,12 @@ Dos dependentes
 >
 > 🪤 A banca transporta para a fonte mensal todas as deduções da declaração anual.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O Regulamento permite as deduções previstas na seção própria, e não quaisquer deduções do ajuste anual.
->
-> - Letra B: Errada; As deduções são as previstas no Regulamento, sem espaço para pactuação.
->
-> - Letra D: Errada; São permitidas as deduções previstas na seção, sem restrição apenas a dependentes.
->
-> - Letra E: Errada; O Regulamento admite expressamente deduções na incidência mensal na fonte.
->
 > 💡 Na fonte, só deduz o que a seção da fonte prevê.
 >
 
 > **Pegadinha provável:** A banca transporta para a fonte mensal todas as deduções da declaração anual.
 
-**Art. 712 · Decreto 9.580**
-
-**Art. 712.** A ==base de cálculo== do imposto sobre a renda na fonte, para aplicação das tabelas progressivas constantes do art. 677 , será a diferença entre ( Lei nº 9.250, de 1995, art. 3º e art. 4º ):
-
-I - o somatório dos rendimentos pagos, no mês, pela mesma fonte pagadora, exceto os tributados exclusivamente na fonte e os isentos; e
-
-II - as ==deduções== permitidas na Seção VI deste Capítulo .
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Paulo recebe, no mesmo mês, rendimentos tributáveis de duas fontes pagadoras distintas. Para aplicação das tabelas progressivas do imposto na fonte, o Regulamento determina que a base de cálculo considere, entre os rendimentos e as deduções permitidas,
->
-> - A) o somatório dos rendimentos pagos no mês por todas as fontes pagadoras, exceto os isentos e os tributados exclusivamente na fonte.
->
-> - B) o somatório dos rendimentos pagos no ano pela mesma fonte pagadora, exceto os isentos e os tributados exclusivamente na fonte.
->
-> - C) o somatório dos rendimentos pagos no mês pela mesma fonte pagadora, inclusive os isentos e os tributados exclusivamente na fonte.
->
-> - D) o somatório dos rendimentos pagos no mês pela mesma fonte pagadora, exceto os isentos e os tributados exclusivamente na fonte.
->
-> - E) o maior rendimento pago no mês entre as fontes pagadoras, desprezados os valores de menor montante pagos pelas demais.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 712** ▸ **I e II** · Decreto 9.580/2018
->
-> 📌 A base do imposto na fonte é o somatório dos rendimentos pagos ==no mês, pela mesma fonte pagadora==, menos as deduções permitidas.
->
-> 🔑 fonte pagadora · mês · tabela progressiva · somatório
->
-> 🪤 A banca manda somar os rendimentos de fontes diferentes para calcular a retenção.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O somatório é o dos rendimentos pagos pela mesma fonte pagadora.
->
-> - Letra B: Errada; O período considerado é o mês, e não o ano.
->
-> - Letra C: Errada; Os rendimentos isentos e os tributados exclusivamente na fonte são excluídos.
->
-> - Letra E: Errada; Não há regra de escolha do maior rendimento, e sim soma por fonte pagadora.
->
-> 💡 Fonte retém olhando o próprio mês e o próprio pagamento.
->
-
-> **Pegadinha provável:** A banca manda somar os rendimentos de fontes diferentes para calcular a retenção.
-
+- **Art. 712 · Decreto 9.580** — A base de cálculo do imposto sobre a renda na fonte, para aplicação das tabelas progressivas constantes do art. 677 , será a diferença entre ( Lei nº … (1 questão)
 **Palavras-chave:** deduções · base de cálculo · ajuste anual · recolhimento complementar · limite global · imposto devido · indenizações · férias proporcionais
 
 **O que a banca cobra**
@@ -3012,56 +1918,7 @@ II - tributação exclusiva, nas demais hipóteses.
 >
 > 🪤 A banca pode confundir esse prazo com o vencimento no dia do pagamento aplicável a beneficiário não identificado.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O vencimento no dia do pagamento é próprio de outra incidência exclusiva na fonte.
->
-> - Letra C: Errada; O prazo vai até o mês subsequente ao encerramento.
->
-> - Letra D: Errada; O limite é o último dia útil, e não o primeiro.
->
-> - Letra E: Errada; O prazo se refere ao mês imediatamente subsequente.
->
 > 💡 Apurou num mês, recolhe até o fim do outro.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um fundo de investimento imobiliário constituído em 1997 distribui, após 31 de janeiro de 1999, lucros acumulados até 31 de dezembro de 1998. Essa distribuição sujeita-se ao imposto sobre a renda na fonte à alíquota de
->
-> - A) vinte por cento.
->
-> - B) quinze por cento.
->
-> - C) trinta e cinco por cento.
->
-> - D) dez por cento.
->
-> - E) vinte e cinco por cento.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 827** ▸ **§ 2º** · Decreto 9.580/2018
->
-> 📌 Lucros acumulados até 1998 por fundos imobiliários constituídos até 29 de dezembro de 1998 e distribuídos após 31 de janeiro de 1999 sofrem retenção de ==vinte e cinco por cento==.
->
-> 🔑 lucros acumulados · 1998 · fundo imobiliário · 25%
->
-> 🪤 A banca espera que o candidato aplique automaticamente a alíquota geral de 20%.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Essa é a regra geral, afastada para esses lucros acumulados.
->
-> - Letra B: Errada; A alíquota específica é de vinte e cinco por cento.
->
-> - Letra C: Errada; Essa alíquota refere-se a despesas e vantagens com beneficiário não identificado.
->
-> - Letra D: Errada; Não há previsão dessa alíquota para a hipótese.
->
-> 💡 Lucro velho de FII paga mais: 25%.
 >
 
 > **Pegadinha provável:** A banca pode confundir esse prazo com o vencimento no dia do pagamento aplicável a beneficiário não identificado.
@@ -3107,56 +1964,7 @@ Prêmios em dinheiro
 >
 > 🪤 A banca tende a trocar a tributação exclusiva por antecipação ou a alíquota de 35% por outra menor.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A alíquota prevista para essa hipótese é de trinta e cinco por cento, e não de vinte e cinco.
->
-> - Letra B: Errada; A tributação é exclusiva na fonte, e não antecipação do imposto devido.
->
-> - Letra D: Errada; Vinte por cento não é a alíquota aplicável a despesas e vantagens nessas condições.
->
-> - Letra E: Errada; Tanto a natureza da incidência quanto a alíquota divergem do previsto.
->
 > 💡 Sem nome e fora do salário: 35% e acabou.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> No caso da tributação exclusiva na fonte incidente sobre despesas e vantagens cujo beneficiário não foi identificado e que não foram incorporadas ao salário, o imposto sobre a renda considera-se vencido
->
-> - A) no dia do pagamento da referida importância.
->
-> - B) no último dia útil do mês subsequente ao do pagamento da importância.
->
-> - C) no último dia útil do mês em que for efetuado o pagamento da importância.
->
-> - D) no primeiro dia útil seguinte ao do pagamento da referida importância.
->
-> - E) na data prevista para a entrega da declaração da fonte pagadora.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 731** ▸ **§ 1º** · Decreto 9.580/2018
->
-> 📌 Na tributação exclusiva de despesas e vantagens sem beneficiário identificado, o imposto considera-se vencido ==no dia do pagamento== da importância.
->
-> 🔑 vencimento · dia do pagamento · fonte · beneficiário não identificado
->
-> 🪤 A banca pode importar o prazo do último dia útil do mês subsequente, próprio de outra incidência.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; O vencimento ocorre no próprio dia do pagamento, sem postergação para o mês seguinte.
->
-> - Letra C: Errada; Não se aguarda o fim do mês: o vencimento é no dia do pagamento.
->
-> - Letra D: Errada; Não há deslocamento para o dia útil seguinte.
->
-> - Letra E: Errada; O vencimento não se vincula à entrega de declaração.
->
-> 💡 Pagou sem identificar, venceu no mesmo dia.
 >
 
 > **Pegadinha provável:** A banca tende a trocar a tributação exclusiva por antecipação ou a alíquota de 35% por outra menor.
@@ -3206,56 +2014,7 @@ Da retenção do imposto sobre a renda e das obrigações da administradora do f
 >
 > 🪤 A banca explora a falsa ideia de que a isenção da pessoa jurídica afasta a incidência.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A incidência alcança qualquer beneficiário, inclusive pessoa jurídica isenta.
->
-> - Letra C: Errada; A alíquota na alienação de quotas é de vinte por cento.
->
-> - Letra D: Errada; A alíquota prevista é de vinte por cento.
->
-> - Letra E: Errada; A incidência alcança tanto a alienação quanto o resgate.
->
 > 💡 Quota de FII: 20% até para o isento.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma pessoa física aliena, sem resgate, quotas de fundo de investimento imobiliário com ganho. A incidência do imposto sobre a renda, considerado de tributação exclusiva, ocorrerá
->
-> - A) na fonte, mediante retenção, do mesmo modo previsto para o resgate das quotas.
->
-> - B) conforme a tabela progressiva, mediante ajuste na declaração anual do alienante.
->
-> - C) conforme as normas aplicáveis aos rendimentos de aplicações de renda fixa.
->
-> - D) conforme as normas dos ganhos de capital ou dos ganhos líquidos em renda variável.
->
-> - E) na fonte, à alíquota aplicável aos lucros distribuídos acumulados até 1998.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 829** ▸ **II** · Decreto 9.580/2018
->
-> 📌 Na alienação de quotas de fundo imobiliário, o imposto incide ==de acordo com as normas dos ganhos de capital ou dos ganhos líquidos em renda variável==, reservando-se a retenção na fonte ao resgate.
->
-> 🔑 alienação · resgate · ganho de capital · renda variável
->
-> 🪤 A banca tende a estender à alienação a retenção na fonte própria do resgate.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A incidência na fonte é a prevista para o resgate; nas demais hipóteses, seguem-se outras normas.
->
-> - Letra B: Errada; Não há previsão de tabela progressiva nem de ajuste anual para esse caso.
->
-> - Letra C: Errada; As normas aplicáveis são as de ganhos de capital ou de renda variável.
->
-> - Letra E: Errada; A regra dos lucros acumulados antigos não se aplica à alienação de quotas.
->
-> 💡 Resgatou, fonte; vendeu, ganho de capital ou renda variável.
 >
 
 > **Pegadinha provável:** A banca explora a falsa ideia de que a isenção da pessoa jurídica afasta a incidência.
@@ -3349,56 +2108,7 @@ DA TRIBUTAÇÃO ANUAL DE ALTAS RENDAS
 >
 > 🪤 Trocar a data prevista pela data em que a declaração foi efetivamente entregue.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O marco inicial é a data prevista para a entrega, e não a data efetiva.
->
-> - Letra B: Errada; As datas das retenções não são o termo inicial dos juros.
->
-> - Letra C: Errada; O termo inicial e o final não correspondem aos previstos.
->
-> - Letra E: Errada; A SELIC vai até o mês anterior ao da liberação.
->
 > 💡 Juros olham o calendário previsto, não o seu atraso.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Três contribuintes aguardam restituição do imposto de renda: Ana, cuja maior fonte de renda é o magistério; Bruno, idoso nos termos da legislação específica; e Caio, que não se enquadra em nenhuma dessas situações. A ordem de prioridade para o recebimento é
->
-> - A) Ana, Bruno e Caio.
->
-> - B) Bruno, Caio e Ana.
->
-> - C) Ana, Caio e Bruno.
->
-> - D) Caio, Bruno e Ana.
->
-> - E) Bruno, Ana e Caio.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 16** ▸ **Parágrafo único** · Lei 9.250/1995
->
-> 📌 A prioridade na restituição é: ==idosos, depois magistério como maior fonte de renda==, e por fim os demais contribuintes.
->
-> 🔑 restituição · prioridade · idosos · magistério
->
-> 🪤 Inverter idoso e professor, ou exigir apenas o exercício do magistério sem ser a maior fonte de renda.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os idosos precedem os contribuintes do magistério.
->
-> - Letra B: Errada; O magistério precede os demais contribuintes.
->
-> - Letra C: Errada; O idoso ocupa o primeiro lugar.
->
-> - Letra D: Errada; Os demais contribuintes ficam por último.
->
-> 💡 Idoso, professor, resto.
 >
 
 > **Pegadinha provável:** Trocar a data prevista pela data em que a declaração foi efetivamente entregue.
@@ -3440,56 +2150,7 @@ Contabilidade não centralizada
 >
 > 🪤 Condicionar a entrega a intimação ou a determinado tipo de empresa.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A entrega prevista é em meio digital, ao SPED.
->
-> - Letra B: Errada; A entrega não depende de intimação.
->
-> - Letra C: Errada; O destinatário previsto é o SPED.
->
-> - Letra E: Errada; A obrigação não se limita a quem tem rendimentos externos.
->
 > 💡 Lucro real: livro vira arquivo e vai para o SPED.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma companhia tributada pelo lucro real opera no Brasil e também aufere lucros, rendimentos e ganhos de capital no exterior. Sobre o alcance de sua escrituração, é correto afirmar que ela deve abranger
->
-> - A) apenas as operações e os resultados apurados em atividades no território nacional.
->
-> - B) os resultados no País e, do exterior, somente os valores já remetidos ao Brasil.
->
-> - C) todas as operações, os resultados no País e os lucros, rendimentos e ganhos do exterior.
->
-> - D) os resultados no País e, do exterior, somente os ganhos de capital realizados.
->
-> - E) apenas as operações que gerem imposto a recolher no respectivo período.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 265** ▸ **§ 1º** · Decreto 9.580/2018
->
-> 📌 A escrituração no lucro real abrange todas as operações, os resultados no País e os ==lucros, rendimentos e ganhos de capital auferidos no exterior==.
->
-> 🔑 escrituração · exterior · ganhos de capital · abrangência
->
-> 🪤 Condicionar o registro do resultado externo à remessa para o Brasil.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os lucros, rendimentos e ganhos de capital do exterior também são abrangidos.
->
-> - Letra B: Errada; A abrangência alcança o auferido no exterior, sem exigir remessa.
->
-> - Letra D: Errada; Também entram os lucros e os rendimentos do exterior.
->
-> - Letra E: Errada; A escrituração deve abranger todas as operações.
->
-> 💡 Auferiu, escriturou, aqui ou lá fora.
 >
 
 > **Pegadinha provável:** Condicionar a entrega a intimação ou a determinado tipo de empresa.
@@ -3535,56 +2196,7 @@ Do pagamento a ==beneficiário== não identificado
 >
 > 🪤 A banca presume que toda retenção é antecipação.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A antecipação é reservada à pessoa física e à pessoa jurídica do lucro real, presumido ou arbitrado.
->
-> - Letra B: Errada; A norma não prevê antecipação nem essa compensação para as demais hipóteses.
->
-> - Letra D: Errada; A norma não dispensa a retenção; apenas define sua natureza.
->
-> - Letra E: Errada; A tributação exclusiva na fonte não se sujeita a esse ajuste como antecipação.
->
 > 💡 Fora da lista, ficou na fonte e acabou.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> No recolhimento do imposto ao longo do período, uma pessoa jurídica tributada com base no lucro presumido sofreu a retenção na fonte prevista para os rendimentos do trabalho e assemelhados disciplinados na respectiva Seção do Regulamento. Para essa beneficiária, o imposto retido será considerado
->
-> - A) antecipação do imposto sobre a renda devido pela beneficiária.
->
-> - B) imposto devido exclusivamente na fonte, sem compensação posterior.
->
-> - C) antecipação apenas se a beneficiária migrar para o lucro real.
->
-> - D) imposto definitivo, por ser o lucro presumido uma base estimada.
->
-> - E) antecipação restrita à metade do valor retido pela fonte pagadora.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 729** ▸ **I** · Decreto 9.580/2018
->
-> 📌 O imposto retido é ==antecipação do imposto devido== quando o beneficiário é pessoa física ou pessoa jurídica do lucro real, presumido ou arbitrado.
->
-> 🔑 retenção na fonte · antecipação · lucro presumido · beneficiário
->
-> 🪤 A banca tende a dizer que só o lucro real trata a retenção como antecipação.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A tributação exclusiva vale apenas para as hipóteses que não sejam de pessoa física ou de pessoa jurídica do lucro real, presumido ou arbitrado.
->
-> - Letra C: Errada; O lucro presumido já está contemplado, sem exigência de mudança de regime.
->
-> - Letra D: Errada; A norma trata o lucro presumido do mesmo modo que o real e o arbitrado.
->
-> - Letra E: Errada; Não há qualquer limitação proporcional ao valor retido.
->
-> 💡 Real, presumido ou arbitrado: retido é adiantado.
 >
 
 > **Pegadinha provável:** A banca presume que toda retenção é antecipação.
@@ -3622,16 +2234,6 @@ Livro diário
 >
 > 🪤 Estender a liberdade de escolha dos livros ao próprio método de escrituração.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O número e a espécie dos livros ficam a critério da pessoa jurídica.
->
-> - Letra C: Errada; O sistema de contabilidade exige escrituração uniforme.
->
-> - Letra D: Errada; A escrituração deve ter correspondência com a documentação.
->
-> - Letra E: Errada; É obrigatória a utilização de livros e papéis adequados.
->
 > 💡 Uniforme é obrigação; quantos e quais livros é escolha.
 >
 
@@ -3667,16 +2269,6 @@ Livro diário
 > 🔑 Reais · base de cálculo · tributos federais · contribuições
 >
 > 🪤 Introduzir unidade fiscal ou moeda estrangeira para parte dos valores.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os valores também são expressos em Reais.
->
-> - Letra B: Errada; As bases de cálculo também são expressas em Reais.
->
-> - Letra C: Errada; A regra alcança igualmente as contribuições.
->
-> - Letra D: Errada; A norma não traz essa exceção.
 >
 > 💡 Base e valor, tudo em Real.
 >
@@ -3960,56 +2552,7 @@ Acima de 4.463,81
 >
 > 🪤 A banca altera uma das alíquotas ou suprime a faixa sem incidência.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; As tabelas trazem quatro alíquotas positivas.
->
-> - Letra B: Errada; Todas as tabelas têm uma primeira faixa sem incidência.
->
-> - Letra C: Errada; As alíquotas variam conforme a faixa da base de cálculo.
->
-> - Letra D: Errada; A terceira alíquota é de 22,5%, e não de 25%.
->
 > 💡 Sete e meio em degraus: 7,5, 15, 22,5 e, no topo, 27,5.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> De acordo com a tabela progressiva mensal aplicável aos meses de abril a dezembro do ano-calendário de 2015, não havia imposto a pagar quando a base de cálculo mensal fosse de até
->
-> - A) R$ 1.787,77, limite superior da faixa sem alíquota prevista para esse período.
->
-> - B) R$ 1.903,98, limite superior da faixa sem alíquota prevista para esse período.
->
-> - C) R$ 1.710,78, limite superior da faixa sem alíquota prevista para esse período.
->
-> - D) R$ 2.826,65, limite superior da faixa sem alíquota prevista para esse período.
->
-> - E) R$ 1.637,11, limite superior da faixa sem alíquota prevista para esse período.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 122** ▸ **VI** · Decreto 9.580/2018
->
-> 📌 De abril a dezembro de 2015, a faixa sem incidência da tabela mensal ia ==até R$ 1.903,98==.
->
-> 🔑 faixa isenta · abril de 2015 · tabela mensal · limite
->
-> 🪤 Usar o limite de janeiro a março de 2015 para os meses posteriores.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Esse limite vale para 2014 e para janeiro a março de 2015.
->
-> - Letra C: Errada; Esse limite é o do ano-calendário de 2013.
->
-> - Letra D: Errada; Esse é o limite superior da faixa de 7,5%.
->
-> - Letra E: Errada; Esse limite é o do ano-calendário de 2012.
->
-> 💡 Abril de 2015 virou a chave: 1.903,98.
 >
 
 > **Pegadinha provável:** A banca altera uma das alíquotas ou suprime a faixa sem incidência.
@@ -4047,56 +2590,7 @@ DO RECOLHIMENTO COMPLEMENTAR
 >
 > 🪤 A banca troca o último dia útil pelo primeiro, ou o mês subsequente pelo próprio mês.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O vencimento é no mês seguinte ao da percepção, e não no próprio mês.
->
-> - Letra C: Errada; O prazo vai até o último dia útil, e não o primeiro.
->
-> - Letra D: Errada; O prazo se encerra no mês imediatamente seguinte, não no segundo.
->
-> - Letra E: Errada; A apuração é mensal, sem vencimento trimestral.
->
 > 💡 Recebeu num mês, paga até o fim útil do outro.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma contribuinte percebeu, no início de dezembro de 2014, rendimentos sujeitos ao recolhimento mensal obrigatório, com imposto apurado pela tabela progressiva mensal. O pagamento desse imposto deveria ocorrer até o último dia útil de
->
-> - A) dezembro de 2014, por ser o mês em que os rendimentos foram efetivamente percebidos.
->
-> - B) dezembro de 2014, por ser necessário quitar o imposto dentro do próprio ano-calendário.
->
-> - C) fevereiro de 2015, por ser o segundo mês subsequente ao da percepção dos rendimentos.
->
-> - D) janeiro de 2015, por ser o mês subsequente ao da percepção dos rendimentos.
->
-> - E) abril de 2015, por acompanhar o período de aplicação da tabela do ano-calendário anterior.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 123** · Decreto 9.580/2018
->
-> 📌 O prazo de pagamento é contado pelo ==mês da percepção do rendimento==, vencendo no último dia útil do mês seguinte, ainda que já em outro ano.
->
-> 🔑 dezembro · virada do ano · prazo · último dia útil
->
-> 🪤 A virada do ano-calendário induz o candidato a antecipar o vencimento para dezembro.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O vencimento é no mês seguinte ao da percepção.
->
-> - Letra B: Errada; A virada do ano não antecipa o vencimento, que segue o mês subsequente.
->
-> - Letra C: Errada; O prazo é o mês imediatamente subsequente.
->
-> - Letra E: Errada; O vencimento não depende do período de aplicação da tabela.
->
-> 💡 Dezembro paga em janeiro.
 >
 
 > **Pegadinha provável:** A banca troca o último dia útil pelo primeiro, ou o mês subsequente pelo próprio mês.
@@ -4134,56 +2628,7 @@ DA BASE DE CÁLCULO
 >
 > 🪤 A banca trata o recolhimento mensal como tributação definitiva.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A incidência mensal não afasta a inclusão dos rendimentos no ajuste anual.
->
-> - Letra C: Errada; O imposto pago é deduzido do apurado na declaração.
->
-> - Letra D: Errada; Os rendimentos também integram a base de cálculo anual.
->
-> - Letra E: Errada; A integração à base anual não depende da falta de pagamento mensal.
->
 > 💡 Mensal antecipa, anual ajusta: soma a renda e abate o pago.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um contribuinte recolheu o imposto mensal sobre determinados rendimentos ao longo do ano. Ao apurar o imposto na declaração de ajuste anual, o valor já pago nos meses deverá ser
->
-> - A) deduzido da base de cálculo da declaração, que passa a desconsiderar os respectivos rendimentos.
->
-> - B) desconsiderado na declaração, pois o recolhimento mensal encerra a tributação desses rendimentos.
->
-> - C) somado ao imposto apurado na declaração, que considera na base de cálculo esses rendimentos.
->
-> - D) deduzido da base de cálculo da declaração, na qual os respectivos rendimentos permanecem incluídos.
->
-> - E) deduzido do imposto apurado na declaração, que considera na base de cálculo esses rendimentos.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 120** · Decreto 9.580/2018
->
-> 📌 O imposto pago mensalmente é ==deduzido do imposto apurado== na declaração de ajuste anual.
->
-> 🔑 imposto pago · dedução · imposto apurado · declaração
->
-> 🪤 Confundir dedução do imposto com dedução da base de cálculo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A dedução é do imposto apurado, não da base, e os rendimentos são considerados.
->
-> - Letra B: Errada; O imposto pago é aproveitado no ajuste anual.
->
-> - Letra C: Errada; O valor pago reduz o imposto apurado, não o aumenta.
->
-> - Letra D: Errada; O imposto pago é abatido do imposto apurado, e não da base de cálculo.
->
-> 💡 Imposto abate imposto, não a base.
 >
 
 > **Pegadinha provável:** A banca trata o recolhimento mensal como tributação definitiva.
@@ -4261,56 +2706,7 @@ DAS ISENÇÕES E das NÃO INCIDÊNCIAS
 >
 > 🪤 Inverter a alíquota com o percentual que forma a base de cálculo.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A alíquota não incide sobre o total, mas sobre uma parcela dele.
->
-> - Letra C: Errada; Os percentuais de alíquota e de base foram invertidos.
->
-> - Letra D: Errada; O percentual de vinte e oito refere-se à base, não à alíquota.
->
-> - Letra E: Errada; A base é de vinte e oito por cento, e não o seu complemento.
->
 > 💡 15 sobre 28: paga 15, enxerga só 28.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> O imposto sobre a renda pago pelas associações de poupança e empréstimo sobre rendimentos e ganhos líquidos de aplicações financeiras, na forma específica prevista no Regulamento, é considerado
->
-> - A) antecipação do imposto devido no período de apuração.
->
-> - B) pagamento por estimativa, sujeito a ajuste anual.
->
-> - C) tributação definitiva.
->
-> - D) crédito compensável com o imposto de períodos seguintes.
->
-> - E) recolhimento provisório, passível de restituição na declaração.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 861** ▸ **parágrafo único** · Decreto 9.580/2018
->
-> 📌 O imposto incidente sobre as aplicações financeiras das associações de poupança e empréstimo, na forma específica, é ==considerado tributação definitiva==.
->
-> 🔑 tributação definitiva · poupança e empréstimo · natureza do imposto · ajuste
->
-> 🪤 Tratar o valor pago como antecipação compensável.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O imposto não tem natureza de antecipação.
->
-> - Letra B: Errada; Não há previsão de estimativa nem de ajuste.
->
-> - Letra D: Errada; A regra não atribui natureza de crédito compensável.
->
-> - Letra E: Errada; A incidência é definitiva, e não provisória.
->
-> 💡 Poupança e empréstimo: pagou, acabou.
 >
 
 > **Pegadinha provável:** Inverter a alíquota com o percentual que forma a base de cálculo.
@@ -4348,56 +2744,7 @@ Parágrafo único. O imposto incidente na forma deste artigo será considerado =
 >
 > 🪤 Trocar o sujeito por outra entidade do sistema financeiro.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A regra não se dirige às empresas de factoring.
->
-> - Letra B: Errada; Cooperativas não são o sujeito indicado na regra.
->
-> - Letra C: Errada; O sujeito previsto é a associação, não essa sociedade.
->
-> - Letra E: Errada; Entidades de previdência não são mencionadas na regra.
->
 > 💡 28 é da APE: Associação de Poupança e Empréstimo.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> O contador de uma associação de poupança e empréstimo pretende deduzir, como antecipação, o imposto pago sobre aplicações financeiras na forma específica da Lei nº 9.430/1996. A pretensão é
->
-> - A) correta, pois esse imposto é considerado antecipação do devido no período.
->
-> - B) correta, desde que a dedução se limite a vinte e oito por cento do imposto pago.
->
-> - C) correta, desde que a dedução se limite a quinze por cento do imposto pago.
->
-> - D) incorreta, pois esse imposto é considerado tributação definitiva.
->
-> - E) incorreta, pois os rendimentos dessas aplicações são isentos do imposto.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 57** ▸ **parágrafo único** · Lei 9.430/1996
->
-> 📌 O imposto pago pelas associações de poupança e empréstimo sobre aplicações financeiras ==será considerado tributação definitiva==, sem natureza de antecipação.
->
-> 🔑 antecipação · dedução · tributação definitiva · poupança e empréstimo
->
-> 🪤 Usar os percentuais da regra como falsos limites de dedução.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A lei o qualifica como definitivo, e não como antecipação.
->
-> - Letra B: Errada; O percentual compõe a base de cálculo, não limita dedução.
->
-> - Letra C: Errada; O percentual é a alíquota, não um limite de dedução.
->
-> - Letra E: Errada; Há incidência do imposto, e não isenção.
->
-> 💡 Definitivo não se deduz como antecipação.
 >
 
 > **Pegadinha provável:** Trocar o sujeito por outra entidade do sistema financeiro.
@@ -4443,56 +2790,7 @@ Das normas gerais
 >
 > 🪤 Restringir a apenas uma das espécies ou estender a qualquer remessa.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os ganhos líquidos também são alcançados.
->
-> - Letra C: Errada; Os rendimentos também são alcançados.
->
-> - Letra D: Errada; A regra exige submissão à sistemática específica.
->
-> - Letra E: Errada; Não há limitação percentual na regra de não incidência.
->
 > 💡 Rendimento e ganho: os dois saem sem nova mordida.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um beneficiário no exterior receberá a distribuição de ganhos líquidos obtidos no País. Para que o Regulamento do Imposto sobre a Renda afaste nova incidência do imposto nessa distribuição, é necessário que esses ganhos
->
-> - A) sejam reinvestidos no País antes de sua efetiva distribuição ao beneficiário.
->
-> - B) sejam distribuídos somente após o encerramento do ano-calendário de sua apuração.
->
-> - C) sejam incluídos pelo beneficiário em declaração de ajuste anual no País.
->
-> - D) tenham sido auferidos por associação de poupança e empréstimo em aplicações financeiras.
->
-> - E) tenham sido submetidos à sistemática de tributação prevista no respectivo Título.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 889** · Decreto 9.580/2018
->
-> 📌 Não há nova incidência na distribuição ao exterior de ganhos que tenham sido ==submetidos à sistemática de tributação prevista no respectivo Título==.
->
-> 🔑 condição · sistemática própria · distribuição · exterior
->
-> 🪤 Acrescentar condições de prazo, reinvestimento ou declaração inexistentes.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A regra não exige reinvestimento.
->
-> - Letra B: Errada; A regra não fixa prazo para a distribuição.
->
-> - Letra C: Errada; A regra não condiciona o benefício a declaração.
->
-> - Letra D: Errada; A regra não se vincula a esse sujeito específico.
->
-> 💡 A chave é ter passado pela sistemática.
 >
 
 > **Pegadinha provável:** Restringir a apenas uma das espécies ou estender a qualquer remessa.
@@ -4582,56 +2880,7 @@ Parágrafo único. Quando positivo, o ==saldo== do imposto deverá ser pago até
 >
 > 🪤 Deslocar o vencimento para o mês seguinte ao da entrega.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O prazo termina no próprio mês fixado para a entrega.
->
-> - Letra C: Errada; O termo final é o último dia útil, não o primeiro.
->
-> - Letra D: Errada; O prazo se vincula ao mês de entrega, e não ao fim do ano-calendário.
->
-> - Letra E: Errada; O pagamento não precisa anteceder o mês de entrega.
->
 > 💡 Mês de entregar é mês de pagar.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Na declaração de ajuste anual, a soma dos montantes legalmente determinados para a apuração final do imposto da pessoa física constituirá
->
-> - A) valor a ser restituído, se positiva, e saldo do imposto a pagar, se negativa.
->
-> - B) saldo do imposto a pagar, se positiva, e crédito para o ano seguinte, se negativa.
->
-> - C) saldo do imposto a pagar, se positiva, e valor isento de tributação, se negativa.
->
-> - D) antecipação do imposto futuro, se positiva, e valor a ser restituído, se negativa.
->
-> - E) saldo do imposto a pagar, se positiva, e valor a ser restituído, se negativa.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 13** · Lei 9.250/1995
->
-> 📌 Na declaração de ajuste anual, a soma positiva é saldo a pagar e a negativa é ==valor a ser restituído==.
->
-> 🔑 ajuste anual · soma · positiva · negativa
->
-> 🪤 Inverter os sinais ou transformar o resultado negativo em crédito para o ano seguinte.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os efeitos dos sinais foram invertidos.
->
-> - Letra B: Errada; O resultado negativo constitui valor a ser restituído.
->
-> - Letra C: Errada; O resultado negativo não representa isenção, mas valor a restituir.
->
-> - Letra D: Errada; O resultado positivo é saldo do imposto a pagar.
->
-> 💡 Mais paga, menos volta.
 >
 
 > **Pegadinha provável:** Deslocar o vencimento para o mês seguinte ao da entrega.
@@ -4667,56 +2916,7 @@ Parágrafo único. Quando positivo, o ==saldo== do imposto deverá ser pago até
 >
 > 🪤 Substituir a soma por média ou pela tabela de um único mês multiplicada por doze.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A tabela anual soma as tabelas vigentes em cada mês, sem replicar a de dezembro.
->
-> - Letra C: Errada; O critério é a soma, e não a média das tabelas mensais.
->
-> - Letra D: Errada; A tabela anual não se baseia apenas na tabela de janeiro.
->
-> - Letra E: Errada; Consideram-se os meses do ano-calendário, não os do ano de entrega.
->
 > 💡 Tabela anual = SOMA das mensais, mês a mês.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em determinado ano-calendário, a tabela progressiva mensal foi alterada no meio do ano. Para calcular o imposto devido na declaração de ajuste anual, a tabela progressiva anual deverá
->
-> - A) corresponder à tabela mensal mais recente do ano, multiplicada por doze meses.
->
-> - B) corresponder à tabela mensal mais antiga do ano, multiplicada por doze meses.
->
-> - C) corresponder à tabela mensal mais favorável ao contribuinte, aplicada ao ano todo.
->
-> - D) ser substituída por dois cálculos anuais independentes, um para cada tabela.
->
-> - E) corresponder à soma das tabelas mensais vigentes em cada um dos meses do ano.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 79** · Decreto 9.580/2018
->
-> 📌 Havendo mudança no ano, a tabela anual resulta da soma das tabelas mensais ==vigentes em cada mês==.
->
-> 🔑 alteração de tabela · vigência · soma · tabela anual
->
-> 🪤 Aplicar ao ano inteiro apenas a tabela nova ou a mais benéfica.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A tabela anterior vale para os meses em que esteve vigente.
->
-> - Letra B: Errada; A tabela nova deve ser considerada nos meses em que vigorou.
->
-> - Letra C: Errada; Não há opção pela tabela mais favorável.
->
-> - Letra D: Errada; Há uma única tabela anual, formada pela soma das mensais.
->
-> 💡 Cada mês leva a sua tabela para a soma.
 >
 
 > **Pegadinha provável:** Substituir a soma por média ou pela tabela de um único mês multiplicada por doze.
@@ -4754,56 +2954,7 @@ DA BASE DE CÁLCULO
 >
 > 🪤 Tratar a incidência mensal como tributação definitiva.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A incidência mensal não afasta a inclusão desses rendimentos no ajuste.
->
-> - Letra B: Errada; O imposto pago é deduzido do apurado na declaração.
->
-> - Letra C: Errada; A integração não depende da falta de pagamento mensal.
->
-> - Letra E: Errada; Os rendimentos integram a base de cálculo do ajuste.
->
 > 💡 Mensal não encerra: soma no ano e abate o pago.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Márcia recebeu, durante o ano-calendário, rendimentos sujeitos à incidência mensal e pagou o imposto correspondente. Ao elaborar a declaração de ajuste anual, o imposto já pago deverá ser
->
-> - A) deduzido do imposto apurado na declaração, na qual os rendimentos também são incluídos.
->
-> - B) desconsiderado no cálculo, pois os rendimentos já tributados ficam fora da declaração.
->
-> - C) somado ao imposto apurado na declaração, na qual os rendimentos também são incluídos.
->
-> - D) somado à base de cálculo da declaração, junto com os rendimentos que o originaram.
->
-> - E) restituído integralmente, independentemente do imposto apurado na declaração anual.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 120** · Decreto 9.580/2018
->
-> 📌 O imposto pago sobre rendimentos de incidência mensal será ==deduzido do apurado== na declaração de ajuste anual.
->
-> 🔑 imposto pago · dedução · rendimentos mensais · declaração
->
-> 🪤 Sugerir que o imposto pago no mês é restituído por inteiro ou que os rendimentos saem da declaração.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; Os rendimentos integram a base de cálculo e o imposto pago é deduzido.
->
-> - Letra C: Errada; O imposto pago reduz o apurado, em vez de aumentá-lo.
->
-> - Letra D: Errada; O imposto pago é deduzido do imposto apurado, não somado à base.
->
-> - Letra E: Errada; A restituição depende do resultado do ajuste, não sendo automática.
->
-> 💡 Rendimento entra, imposto pago sai.
 >
 
 > **Pegadinha provável:** Tratar a incidência mensal como tributação definitiva.
@@ -4875,71 +3026,12 @@ DA APURAÇÃO ANUAL DO IMPOSTO SOBRE A RENDA
 >
 > 🪤 A banca pode trocar o ano-calendário por apuração mensal ou admitir só o saldo a pagar.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A apuração do ajuste considera os rendimentos do ano-calendário, e não cada mês isoladamente.
->
-> - Letra B: Errada; A apuração abrange também o valor a ser restituído.
->
-> - Letra D: Errada; A apuração abrange também o saldo do imposto a pagar.
->
-> - Letra E: Errada; A apuração se refere aos rendimentos percebidos no ano-calendário, não aos futuros.
->
 > 💡 Ajuste olha o ANO e tem duas saídas: pagar ou restituir.
 >
 
 > **Pegadinha provável:** A banca pode trocar o ano-calendário por apuração mensal ou admitir só o saldo a pagar.
 
-**Art. 116 · Decreto 9.580**
-
-**Art. 116.** O ==saldo== do imposto a pagar, na forma estabelecida no art. 81 , deverá ser pago até o ==último dia útil== do mês fixado para a entrega da declaração de ajuste anual, observado o disposto no art. 917 ( Lei nº 9.250, de 1995, art. 13, parágrafo único ).
-
-Seção II
-
-Do espólio e da saída definitiva do País
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Suponha que, em determinado exercício, o mês fixado para a entrega da declaração de ajuste anual seja maio, e que Paulo a tenha transmitido no início desse mês com saldo de imposto a pagar. O pagamento desse saldo deverá ocorrer até o
->
-> - A) dia da transmissão da declaração, pois a entrega antecipa o vencimento.
->
-> - B) último dia útil de junho, mês seguinte ao da entrega da declaração.
->
-> - C) último dia útil de maio, mês fixado para a entrega da declaração.
->
-> - D) trigésimo dia contado da data em que a declaração foi transmitida.
->
-> - E) último dia útil de dezembro do ano em que a declaração foi entregue.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 116** · Decreto 9.580/2018
->
-> 📌 O saldo do imposto a pagar vence no ==último dia útil do mês fixado== para a entrega da declaração de ajuste anual.
->
-> 🔑 vencimento · saldo a pagar · mês de entrega · último dia útil
->
-> 🪤 Contar o prazo a partir da data em que o contribuinte efetivamente transmitiu a declaração.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A entrega no início do mês não antecipa o prazo de pagamento.
->
-> - Letra B: Errada; O vencimento ocorre no próprio mês fixado para a entrega.
->
-> - Letra D: Errada; O prazo não é contado em dias a partir da transmissão.
->
-> - Letra E: Errada; O prazo se vincula ao mês de entrega, não ao encerramento do ano.
->
-> 💡 Entregou cedo, o vencimento não anda: fim do mês fixado.
->
-
-> **Pegadinha provável:** Contar o prazo a partir da data em que o contribuinte efetivamente transmitiu a declaração.
-
+- **Art. 116 · Decreto 9.580** — O saldo do imposto a pagar, na forma estabelecida no art. 81 , deverá ser pago até o último dia útil do mês fixado para a entrega da declaração de aju… (1 questão)
 **Palavras-chave:** soma · saldo · restituição · ano-calendário · último dia útil · dedução · parcelada · primeira quota
 
 **O que a banca cobra**
@@ -5021,56 +3113,7 @@ II - dos efeitos dos fatos efetivamente ocorridos.
 >
 > 🪤 Condicionar a incidência à produção dos resultados esperados pelas partes.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A definição é interpretada abstraindo-se desses efeitos.
->
-> - Letra B: Errada; A norma não condiciona a abstração à validade do ato.
->
-> - Letra C: Errada; Não há distinção entre efeitos favoráveis e desfavoráveis.
->
-> - Letra E: Errada; Os efeitos não se sobrepõem à definição legal; são abstraídos.
->
 > 💡 Efeito não define: abstrai-se.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A fiscalização verificou que determinada situação prevista em lei como fato gerador ocorreu por meio de atos cujo objeto é de natureza ilícita. À luz da regra de interpretação da definição legal do fato gerador, é correto afirmar que
->
-> - A) a ilicitude do objeto afasta, por si só, a ocorrência do fato gerador.
->
-> - B) a natureza do objeto é abstraída somente quando o ato for praticado por terceiro.
->
-> - C) a natureza do objeto dos atos praticados é abstraída na interpretação da definição legal.
->
-> - D) a definição legal deve ser interpretada conforme a licitude do objeto de cada ato.
->
-> - E) a ilicitude do objeto transforma a obrigação principal em obrigação acessória.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 118** ▸ **I** · CTN
->
-> 📌 A definição legal do fato gerador abstrai a ==natureza do objeto== dos atos praticados por contribuintes, responsáveis ou terceiros.
->
-> 🔑 objeto ilícito · abstração · interpretação · responsáveis
->
-> 🪤 Apelar à ideia de que atividade ilícita não pode gerar tributo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A natureza do objeto é abstraída e não afasta o fato gerador.
->
-> - Letra B: Errada; A regra vale para contribuintes, responsáveis e terceiros.
->
-> - Letra D: Errada; A interpretação independe da natureza do objeto.
->
-> - Letra E: Errada; O texto não prevê essa transformação de obrigação.
->
-> 💡 Objeto lícito ou não: abstrai.
 >
 
 > **Pegadinha provável:** Condicionar a incidência à produção dos resultados esperados pelas partes.
@@ -5110,56 +3153,7 @@ II - a destinação legal do produto da sua arrecadação.
 >
 > 🪤 Apresentar o nome ou a destinação como critério de identificação do tributo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A denominação é irrelevante para a qualificação.
->
-> - Letra B: Errada; A destinação legal é irrelevante para a qualificação.
->
-> - Letra C: Errada; As características formais são irrelevantes para qualificar o tributo.
->
-> - Letra D: Errada; A validade dos atos não é o critério de qualificação do tributo.
->
 > 💡 Quem dá a natureza é o fato gerador.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma lei denomina de "taxa" um tributo cujo fato gerador apresenta a natureza jurídica de imposto. Nessa situação, para qualificar a natureza jurídica específica do tributo, a denominação adotada é
->
-> - A) irrelevante, prevalecendo o que resulta do fato gerador da obrigação.
->
-> - B) determinante, por ter sido expressamente escolhida pela lei instituidora.
->
-> - C) relevante, desde que acompanhada das características formais de taxa.
->
-> - D) relevante apenas se confirmada pela destinação do produto arrecadado.
->
-> - E) presumidamente correta, até que o contribuinte demonstre efeitos diversos.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 4** ▸ **I** · CTN
->
-> 📌 Para qualificar o tributo, são ==irrelevantes a denominação== e demais características formais adotadas pela lei.
->
-> 🔑 denominação · características formais · natureza jurídica · imposto
->
-> 🪤 Induzir o candidato a aceitar o nome dado pela lei como definitivo.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A denominação adotada pela lei é irrelevante.
->
-> - Letra C: Errada; Denominação e características formais são igualmente irrelevantes.
->
-> - Letra D: Errada; A destinação legal também não serve para qualificar o tributo.
->
-> - Letra E: Errada; O texto não prevê presunção baseada no nome do tributo.
->
-> 💡 Nome não faz tributo.
 >
 
 > **Pegadinha provável:** Apresentar o nome ou a destinação como critério de identificação do tributo.
@@ -5195,56 +3189,7 @@ II - a destinação legal do produto da sua arrecadação.
 >
 > 🪤 A banca pode trocar "lei" por "legislação" ou suprimir um dos dois requisitos.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A situação deve ser também suficiente, e sua definição cabe à lei.
->
-> - Letra C: Errada; Exigem-se cumulativamente a necessidade e a suficiência.
->
-> - Letra D: Errada; Essa fórmula se refere ao fato gerador da obrigação acessória.
->
-> - Letra E: Errada; A definição é em lei e os requisitos são necessidade e suficiência.
->
 > 💡 Principal: LEI + NS (necessária e suficiente).
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um regulamento descreve uma situação como apta, por si só, a fazer nascer obrigação principal, sem que ela esteja definida em lei. Considerando o conceito de fato gerador da obrigação principal, essa situação
->
-> - A) constitui fato gerador, pois basta a previsão na legislação aplicável.
->
-> - B) constitui fato gerador, desde que seja suficiente à sua ocorrência.
->
-> - C) constitui fato gerador, desde que seja necessária à sua ocorrência.
->
-> - D) não constitui fato gerador apenas se impuser a abstenção de um ato.
->
-> - E) não constitui fato gerador dessa obrigação, pois falta a definição em lei.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 114** · CTN
->
-> 📌 Só há fato gerador da obrigação principal quando a situação é ==definida em lei== como necessária e suficiente à sua ocorrência.
->
-> 🔑 definição em lei · regulamento · obrigação principal · fato gerador
->
-> 🪤 Estender à obrigação principal a expressão usada para a acessória.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A referência à legislação aplicável pertence à obrigação acessória.
->
-> - Letra B: Errada; A suficiência não dispensa a definição em lei.
->
-> - Letra C: Errada; A necessidade não dispensa a definição em lei.
->
-> - Letra D: Errada; A falta de definição em lei basta, independentemente de abstenção.
->
-> 💡 Principal pede lei; acessória aceita legislação.
 >
 
 > **Pegadinha provável:** A banca pode trocar "lei" por "legislação" ou suprimir um dos dois requisitos.
@@ -5280,56 +3225,7 @@ II - a destinação legal do produto da sua arrecadação.
 >
 > 🪤 Trocar "legislação aplicável" por "lei" em sentido estrito.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Mistura o conceito de obrigação principal com o de obrigação acessória.
->
-> - Letra C: Errada; A abstenção de ato também está abrangida.
->
-> - Letra D: Errada; O ato imposto é justamente o que não configura obrigação principal.
->
-> - Letra E: Errada; A norma fala em qualquer situação, na forma da legislação aplicável.
->
 > 💡 Acessória: fazer ou não fazer, na forma da legislação.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A legislação aplicável determina que certa pessoa se abstenha de praticar um ato, sem que isso configure obrigação principal. A situação que impõe essa abstenção caracteriza
->
-> - A) fato gerador de obrigação principal.
->
-> - B) simples dever sem fato gerador, por não exigir conduta positiva.
->
-> - C) fato gerador de obrigação principal de natureza negativa.
->
-> - D) fato gerador de obrigação acessória.
->
-> - E) circunstância abstraída da interpretação por não envolver ação.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 115** · CTN
->
-> 📌 Também é fato gerador de obrigação acessória a situação que impõe a ==abstenção de ato== que não configure obrigação principal.
->
-> 🔑 abstenção · não fazer · obrigação acessória · legislação
->
-> 🪤 Fazer crer que a obrigação acessória abrange apenas condutas positivas.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A imposição descrita não configura obrigação principal.
->
-> - Letra B: Errada; A abstenção de ato também decorre de fato gerador de obrigação acessória.
->
-> - Letra C: Errada; O texto não prevê obrigação principal negativa para esse caso.
->
-> - Letra E: Errada; A ausência de ação não torna a situação abstraída.
->
-> 💡 Não fazer também é acessória.
 >
 
 > **Pegadinha provável:** Trocar "legislação aplicável" por "lei" em sentido estrito.
@@ -5408,56 +3304,7 @@ III - de estar a pessoa jurídica regularmente constituída, bastando que config
 >
 > 🪤 Exigir registro ou inscrição para reconhecer a capacidade tributária passiva.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A regular constituição é dispensável.
->
-> - Letra B: Errada; O texto não exige separação patrimonial formal.
->
-> - Letra C: Errada; A inscrição cadastral não é requisito.
->
-> - Letra D: Errada; A constituição regular não se soma à exigência, pois é dispensada.
->
 > 💡 Sem registro, mas com unidade: o Fisco alcança.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Marta está sujeita a medida que a proíbe de exercer atividade comercial, mas, apesar disso, continuou a exercê-la. À luz das regras sobre capacidade tributária passiva, assinale a afirmativa correta.
->
-> - A) A medida que limita a atividade comercial não afasta a capacidade tributária passiva de Marta.
->
-> - B) A capacidade tributária passiva de Marta fica suspensa enquanto durar a medida.
->
-> - C) A proibição afasta a capacidade tributária passiva, pois a atividade é irregular.
->
-> - D) A capacidade subsiste somente se a medida for de limitação parcial, e não de privação.
->
-> - E) A capacidade subsiste apenas quanto a atividades civis, mas não quanto às comerciais.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 126** ▸ **II** · CTN
->
-> 📌 A capacidade tributária passiva independe de a pessoa natural estar sujeita a medidas de ==privação ou limitação== de atividades ou da administração de seus bens ou negócios.
->
-> 🔑 capacidade tributária · privação · limitação · atividade comercial
->
-> 🪤 Distinguir indevidamente entre privação total e limitação parcial da atividade.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; Não há suspensão, pois a capacidade independe da medida.
->
-> - Letra C: Errada; A irregularidade do exercício não afasta a capacidade tributária.
->
-> - Letra D: Errada; Tanto a privação quanto a limitação são irrelevantes.
->
-> - Letra E: Errada; A regra abrange atividades civis, comerciais e profissionais.
->
-> 💡 Proibido de exercer não é dispensado de pagar.
 >
 
 > **Pegadinha provável:** Exigir registro ou inscrição para reconhecer a capacidade tributária passiva.
@@ -5497,56 +3344,7 @@ DO DOMICÍLIO DA PESSOA FÍSICA
 >
 > 🪤 Aplicar a limitação à declaração em separado.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A limitação refere-se à declaração conjunta.
->
-> - Letra C: Errada; O texto menciona os pais, não qualquer parente.
->
-> - Letra D: Errada; A omissão não é a hipótese prevista.
->
-> - Letra E: Errada; A proporção pressupõe rendimentos tributáveis do menor.
->
 > 💡 Juntou com os pais, responde só pela sua parte.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Os rendimentos de um menor foram declarados conjuntamente com os de seus pais. Nessa hipótese, os rendimentos e os bens do menor responderão pela parcela do imposto sobre a renda proporcional à relação entre
->
-> - A) os bens do menor e o total dos bens informados na declaração conjunta.
->
-> - B) os rendimentos totais do menor, inclusive os não tributáveis, e a base de cálculo do imposto.
->
-> - C) os rendimentos tributáveis do menor e o total do imposto devido pelos pais.
->
-> - D) os rendimentos tributáveis do menor e o total da base de cálculo do imposto.
->
-> - E) os rendimentos tributáveis do menor e os rendimentos isentos de toda a família.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 25** · Decreto 9.580/2018
->
-> 📌 Na declaração conjunta com os pais, o menor responde pelo imposto na proporção entre ==seus rendimentos tributáveis e o total da base de cálculo==.
->
-> 🔑 menor · declaração conjunta · proporcionalidade · base de cálculo
->
-> 🪤 Trocar rendimentos tributáveis por rendimentos totais ou por valor dos bens.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A proporção considera rendimentos e base de cálculo, não bens.
->
-> - Letra B: Errada; Somente os rendimentos tributáveis do menor entram na proporção.
->
-> - Letra C: Errada; O denominador é o total da base de cálculo, não o imposto.
->
-> - Letra E: Errada; Os rendimentos isentos não compõem a relação.
->
-> 💡 Menor paga na fatia: tributável dele sobre a base total.
 >
 
 > **Pegadinha provável:** Aplicar a limitação à declaração em separado.
@@ -5584,56 +3382,7 @@ Equiparação a pessoa jurídica
 >
 > 🪤 Excluir as obrigações acessórias ou ignorar a ressalva da retenção.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; As obrigações acessórias também cabem à administradora.
->
-> - Letra B: Errada; A responsabilidade não se restringe às acessórias.
->
-> - Letra D: Errada; A retenção pela fonte pagadora é expressamente ressalvada.
->
-> - Letra E: Errada; Não há responsabilidade subsidiária prevista.
->
 > 💡 Administradora leva o resto, até o acessório; retenção é da fonte.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em relação a um fundo de investimento imobiliário, ressalvada a retenção do imposto sobre a renda a cargo da fonte pagadora sobre determinados rendimentos, a responsabilidade pelo cumprimento das demais obrigações tributárias do fundo é
->
-> - A) dos cotistas do fundo, na proporção de suas cotas.
->
-> - B) da fonte pagadora, que responde por todas as obrigações do fundo.
->
-> - C) do próprio fundo, com exclusão de sua administradora.
->
-> - D) da instituição custodiante dos ativos, em caráter solidário com os cotistas.
->
-> - E) da instituição administradora do fundo.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 830** · Decreto 9.580/2018
->
-> 📌 A ==instituição administradora== do fundo de investimento imobiliário responde pelas demais obrigações tributárias do fundo.
->
-> 🔑 fundo imobiliário · administradora · responsabilidade · fonte pagadora
->
-> 🪤 Deslocar a responsabilidade para os cotistas ou para a fonte pagadora.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A responsabilidade não é atribuída aos cotistas.
->
-> - Letra B: Errada; A fonte pagadora é ressalvada apenas quanto à retenção.
->
-> - Letra C: Errada; A administradora é a responsável.
->
-> - Letra D: Errada; Não há previsão sobre custodiante nem solidariedade.
->
-> 💡 Fundo imobiliário: quem administra, responde.
 >
 
 > **Pegadinha provável:** Excluir as obrigações acessórias ou ignorar a ressalva da retenção.
@@ -5760,56 +3509,7 @@ Da ==base de cálculo== estimada
 >
 > 🪤 A banca troca o pagamento por uma formalidade, como requerimento ou declaração.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O mês de referência é janeiro ou o de início de atividade.
->
-> - Letra B: Errada; A manifestação se dá pelo pagamento, não por requerimento.
->
-> - Letra C: Errada; O pagamento que manifesta a opção é o de janeiro ou do início de atividade.
->
-> - Letra D: Errada; A escrituração não basta: exige-se o pagamento do imposto.
->
 > 💡 Quem paga janeiro (ou o primeiro mês), optou.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A opção pelo pagamento mensal do imposto sobre a renda, determinado sobre a base de cálculo estimada, é facultada pelo Regulamento do Imposto sobre a Renda à pessoa jurídica
->
-> - A) sujeita à tributação com base no lucro presumido.
->
-> - B) sujeita à tributação com base no lucro arbitrado.
->
-> - C) sujeita à tributação com base no lucro real.
->
-> - D) de qualquer regime de tributação, sem distinção.
->
-> - E) dispensada da tributação com base no lucro real.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 219** · Decreto 9.580/2018
->
-> 📌 A pessoa jurídica ==sujeita ao lucro real== pode optar pelo pagamento mensal do imposto sobre base de cálculo estimada.
->
-> 🔑 estimativa · lucro real · opção · pagamento mensal
->
-> 🪤 A banca associa a base estimada ao lucro presumido pela semelhança dos nomes.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A faculdade é prevista para quem se sujeita ao lucro real.
->
-> - Letra B: Errada; A norma não estende a opção ao lucro arbitrado, mas a atribui ao lucro real.
->
-> - Letra D: Errada; A opção é restrita à pessoa jurídica sujeita ao lucro real.
->
-> - Letra E: Errada; É justamente a sujeição ao lucro real que permite a opção.
->
-> 💡 Estimativa é coisa de quem está no lucro REAL.
 >
 
 > **Pegadinha provável:** A banca troca o pagamento por uma formalidade, como requerimento ou declaração.
@@ -5822,45 +3522,6 @@ Da ==base de cálculo== estimada
 
 § 2° Na extinção da pessoa jurídica, pela encerramento da liquidação, a ==apuração== da ==base de cálculo== e do imposto devido será efetuada na data desse evento. Pagamento por Estimativa
 
-
-> **Como já foi cobrado — FGV / 2023**
->
-> Acerca do regime de apuração do IRPJ, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) O IRPJ será determinado com base no lucro real, presumido ou arbitrado, por períodos de apuração quadrimestrais. ( ) A pessoa jurídica sujeita à tributação com base no lucro real poderá optar pelo pagamento do imposto sobre a renda e do adicional, em cada mês, determinados sobre a base de cálculo estimada. ( ) A base de cálculo estimada do IRPJ, em cada mês, será determinada por meio da aplicação de percentual sobre a receita bruta auferida mensalmente, deduzida das devoluções, das vendas canceladas e dos descontos incondicionais concedidos. As afirmativas são, respectivamente,
->
-> - A) V, V e V.
->
-> - B) V, V e F.
->
-> - C) F, F e V.
->
-> - D) F, V e V.
->
-> - E) F, F e F.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 1º** · Lei 9.430/1996
->
-> 📌 A apuração do IRPJ é ==trimestral==; no lucro real cabe a ==estimativa mensal== sobre a receita bruta ajustada, e não ~~períodos quadrimestrais~~.
->
-> 🔑 lucro real · base de cálculo estimada · receita bruta · IRPJ
->
-> 🪤 A primeira afirmativa parece correta, mas troca o período trimestral por quadrimestral.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a primeira afirmativa é falsa, pois a apuração é trimestral.
->
-> - Letra B: Errada; inverte o valor da primeira e da terceira afirmativas.
->
-> - Letra C: Errada; a segunda é verdadeira, pois a estimativa mensal é opção no lucro real.
->
-> - Letra E: Errada; a segunda e a terceira afirmativas são verdadeiras.
->
-> 💡 IRPJ: trimestre, ou estimativa mensal com ajuste anual.
->
 
 > **Como já foi cobrado — CEBRASPE / 2021**
 >
@@ -5878,8 +3539,6 @@ Da ==base de cálculo== estimada
 >
 > 💡 Lucro real: trimestral ou anual com estimativas mensais.
 >
-
-> **Pegadinha provável:** A primeira afirmativa parece correta, mas troca o período trimestral por quadrimestral.
 
 **Art. 44 · CTN**
 
@@ -5912,56 +3571,7 @@ Da ==base de cálculo== estimada
 >
 > 🪤 A banca troca uma das três modalidades por termos parecidos, como estimado ou contábil.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A norma não lista as modalidades estimada e venal; faltam a arbitrada e a presumida.
->
-> - Letra C: Errada; O arbitramento é expressamente admitido como modalidade da base de cálculo.
->
-> - Letra D: Errada; O texto fala em montante real e presumido, não em contábil ou estimado.
->
-> - Letra E: Errada; O montante presumido é expressamente admitido.
->
 > 💡 RAP: Real, Arbitrado, Presumido.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca da grandeza sobre a qual se mede a base de cálculo do imposto de renda, nos termos do Código Tributário Nacional, assinale a afirmativa correta.
->
-> - A) É o montante apenas da renda tributável, ficando os proventos fora da base de cálculo do imposto.
->
-> - B) É o montante da renda ou dos proventos tributáveis, admitidas as formas real, arbitrada ou presumida.
->
-> - C) É o montante da receita bruta auferida, qualquer que seja a forma de apuração adotada pelo contribuinte.
->
-> - D) É o montante do patrimônio total do contribuinte, apurado de forma real, arbitrada ou presumida.
->
-> - E) É o montante da renda ou dos proventos, tributáveis ou não, apurado somente pela forma real.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 44** · CTN
->
-> 📌 O imposto de renda tem por base de cálculo o montante da ==renda ou dos proventos tributáveis==, em forma real, arbitrada ou presumida.
->
-> 🔑 renda · proventos · tributáveis · montante
->
-> 🪤 A banca substitui renda ou proventos por receita bruta ou patrimônio.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os proventos tributáveis também integram a base de cálculo.
->
-> - Letra C: Errada; A norma se refere à renda ou aos proventos tributáveis, não à receita bruta.
->
-> - Letra D: Errada; A base de cálculo não é o patrimônio, e sim a renda ou os proventos.
->
-> - Letra E: Errada; Só entram os valores tributáveis, e há também as formas arbitrada e presumida.
->
-> 💡 Base do IR: renda OU proventos, sempre os tributáveis.
 >
 
 > **Pegadinha provável:** A banca troca uma das três modalidades por termos parecidos, como estimado ou contábil.
@@ -6019,56 +3629,7 @@ Da ==base de cálculo== estimada
 >
 > 🪤 A banca afirma que o recolhimento mensal é definitivo e elimina o ajuste.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A apuração mensal não afasta o ajuste.
->
-> - Letra B: Errada; A base continua a ser determinada mensalmente.
->
-> - Letra D: Errada; As duas providências coexistem, sem essa condição.
->
-> - Letra E: Errada; A norma ressalva o ajuste, sem vedá-lo em razão da apuração mensal.
->
 > 💡 Mensal não mata o ajuste.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Para efeito de apuração do imposto de renda relativo aos fatos geradores ocorridos em cada mês, a Lei nº 8.981/1995 estabelece que a pessoa jurídica determinará a base de cálculo
->
-> - A) mensalmente, conforme as regras da respectiva seção da lei.
->
-> - B) trimestralmente, conforme as regras da respectiva seção da lei.
->
-> - C) anualmente, conforme as regras da respectiva seção da lei.
->
-> - D) mensalmente, segundo critérios livremente fixados em sua escrituração.
->
-> - E) diariamente, com consolidação dos valores ao final de cada mês.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 27** · Lei 8.981/1995
->
-> 📌 Para os fatos geradores de cada mês, a pessoa jurídica determina a base de cálculo ==mensalmente==, sem prejuízo do ajuste.
->
-> 🔑 apuração · fatos geradores · base mensal · pessoa jurídica
->
-> 🪤 A banca troca a periodicidade mensal por trimestral ou anual.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A determinação da base de cálculo é mensal.
->
-> - Letra C: Errada; A norma manda determinar a base mensalmente, sem prejuízo do ajuste.
->
-> - Letra D: Errada; Devem ser observadas as regras previstas na lei, não critérios próprios.
->
-> - Letra E: Errada; Não há previsão de apuração diária.
->
-> 💡 Fato gerador do mês, base do mês.
 >
 
 > **Pegadinha provável:** A banca afirma que o recolhimento mensal é definitivo e elimina o ajuste.
@@ -6105,16 +3666,6 @@ Parágrafo único. Os valores da contribuição social a que se refere este arti
 > 🔑 CSLL · IRPJ · base de cálculo · renda
 >
 > 🪤 Ser usada para pagar tributo não faz da CSLL uma despesa operacional.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a vedação não invade reserva de lei complementar, segundo o Supremo.
->
-> - Letra B: Errada; a CSLL não é gasto necessário à produção da renda, mas parcela dela.
->
-> - Letra C: Errada; o Supremo não considera a CSLL despesa operacional excluída do conceito de renda.
->
-> - Letra E: Errada; não há lacuna, pois a lei veda expressamente a dedução.
 >
 > 💡 CSLL não reduz o próprio lucro nem o IRPJ.
 >
@@ -6210,56 +3761,7 @@ No ==lucro real==, tributos e contribuições são dedutíveis pelo ==regime de 
 >
 > 🪤 Trocar as multas excepcionadas pelas alcançadas pela vedação.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; As multas fiscais são, em regra, indedutíveis.
->
-> - Letra B: Errada; As multas compensatórias são excepcionadas da vedação.
->
-> - Letra C: Errada; A exceção alcança as infrações que não resultem falta ou insuficiência de pagamento.
->
-> - Letra D: Errada; A regra inverte o tratamento: as compensatórias é que são excepcionadas.
->
 > 💡 Compensa ou não falta tributo: deduz.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A pessoa jurídica Gama adquiriu máquinas para o seu ativo imobilizado, parte no mercado interno e parte por importação. Quanto aos impostos pagos nessas aquisições, Gama
->
-> - A) pode escolher entre custo ou despesa operacional em ambas as aquisições, conforme seu critério.
->
-> - B) pode, nas compras internas, escolher entre custo ou despesa, mas deve somar ao custo os pagos na importação.
->
-> - C) deve somar ao custo de aquisição os impostos internos e pode deduzir como despesa os de importação.
->
-> - D) deve deduzir como despesa operacional os impostos de ambas as aquisições, pelo regime de competência.
->
-> - E) deve acrescer ao custo de aquisição os impostos de ambas as compras, sem qualquer faculdade.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 352** ▸ **§ 4º** · Decreto 9.580/2018
->
-> 📌 Impostos na aquisição de ativo investimento, imobilizado e intangível podem ser custo ou despesa, ==exceto os da importação de bens, que se somam ao custo==.
->
-> 🔑 ativo imobilizado · importação · custo de aquisição · despesa operacional
->
-> 🪤 Estender à importação a faculdade de deduzir o imposto como despesa.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os impostos pagos na importação de bens não admitem opção.
->
-> - Letra C: Errada; A regra foi invertida entre compra interna e importação.
->
-> - Letra D: Errada; Há opção nas compras internas e acréscimo obrigatório ao custo na importação.
->
-> - Letra E: Errada; Fora da importação, a empresa pode optar pela despesa operacional.
->
-> 💡 Importou, incorporou ao custo.
 >
 
 > **Pegadinha provável:** Trocar as multas excepcionadas pelas alcançadas pela vedação.
@@ -6347,16 +3849,6 @@ VII - das despesas com brindes.
 >
 > 🪤 As demais opções são gastos com pessoal que a lei permite deduzir.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a alimentação fornecida aos empregados é dedutível.
->
-> - Letra B: Errada; seguros e planos de saúde em favor dos empregados são dedutíveis.
->
-> - Letra D: Errada; gastos com formação profissional de empregados são dedutíveis.
->
-> - Letra E: Errada; contribuições para previdência complementar dos empregados são dedutíveis, dentro dos limites legais.
->
 > 💡 Benefício ao empregado deduz; punição não.
 >
 
@@ -6394,16 +3886,6 @@ Pagamentos sem causa ou a beneficiário não identificado
 > 🔑 gratificações · participação no resultado · administradores · dirigentes
 >
 > 🪤 Confundir a remuneração dedutível dos administradores com suas gratificações e participações.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Aprovação e escrituração não afastam a vedação.
->
-> - Letra B: Errada; A vedação alcança tanto gratificações quanto participações.
->
-> - Letra C: Errada; A vedação não depende da residência do administrador.
->
-> - Letra E: Errada; A vedação alcança dirigentes e administradores, sócios ou não.
 >
 > 💡 Salário fixo pode; bônus de chefe não.
 >
@@ -6449,119 +3931,13 @@ Remuneração indireta a administradores e terceiros
 >
 > 🪤 Sugerir que o lançamento em despesa garante a dedução.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A escrituração não basta sem remuneração mensal fixa.
->
-> - Letra C: Errada; A dedutibilidade das remunerações encontra limites quanto às retiradas.
->
-> - Letra D: Errada; A residência no exterior trata de outra hipótese.
->
-> - Letra E: Errada; Não existe esse limite na norma.
->
 > 💡 Retirada dedutível: mensal, fixa e por serviço.
 >
 
 > **Pegadinha provável:** Sugerir que o lançamento em despesa garante a dedução.
 
-**Art. 376 · Decreto 9.580**
-
-**Art. 376.** Somente serão dedutíveis como despesas os prejuízos por desfalque, apropriação indébita e furto, por empregados ou terceiros, quando houver inquérito instaurado nos termos da legislação trabalhista ou quando apresentada queixa perante a autoridade policial ( Lei nº 4.506, de 1964, art. 47, § 3º ).
-
-Subseção XXVII
-
-Das contribuições e das doações
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> A empresa Zeta sofreu prejuízo decorrente de furto praticado por terceiros. Para que possa deduzi-lo como despesa, é necessário que
->
-> - A) haja sentença judicial transitada em julgado que reconheça a autoria e a materialidade do furto.
->
-> - B) o furto tenha sido praticado por empregado, pois prejuízos causados por terceiros são indedutíveis.
->
-> - C) haja, cumulativamente, inquérito trabalhista instaurado e queixa apresentada à autoridade policial.
->
-> - D) o prejuízo seja comunicado previamente à Receita Federal, que autorizará a respectiva dedução.
->
-> - E) haja inquérito instaurado nos termos da legislação trabalhista ou queixa apresentada à autoridade policial.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 376** · Decreto 9.580/2018
->
-> 📌 Prejuízos por desfalque, apropriação indébita e furto só são dedutíveis com ==inquérito trabalhista ou queixa perante a autoridade policial==.
->
-> 🔑 furto · desfalque · apropriação indébita · queixa policial
->
-> 🪤 Transformar os requisitos alternativos em cumulativos ou exigir decisão judicial.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Não se exige condenação judicial.
->
-> - Letra B: Errada; A regra abrange empregados e terceiros.
->
-> - Letra C: Errada; Os requisitos são alternativos.
->
-> - Letra D: Errada; Não há exigência de autorização fiscal.
->
-> 💡 Sumiu? Inquérito ou polícia.
->
-
-> **Pegadinha provável:** Transformar os requisitos alternativos em cumulativos ou exigir decisão judicial.
-
-**Art. 401 · Decreto 9.580**
-
-**Art. 401.** São indedutíveis, para fins de determinação do ==lucro real==, as despesas financeiras incorridas pela arrendatária em contratos de arrendamento mercantil, nos termos estabelecidos no art. 366 (Lei nº 12.973, de 2014, art. 48) .
-
-Custos de empréstimos
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> A pessoa jurídica Eta figura como arrendatária em contrato de arrendamento mercantil e incorreu em despesas financeiras decorrentes desse contrato. Para fins de determinação do lucro real, e nos termos da disciplina aplicável ao arrendamento, essas despesas financeiras são
->
-> - A) indedutíveis para a arrendatária que nelas incorreu em razão do contrato de arrendamento mercantil.
->
-> - B) dedutíveis pela arrendatária, segundo o regime de competência, como qualquer despesa financeira.
->
-> - C) dedutíveis pela arrendatária somente no encerramento do contrato de arrendamento mercantil.
->
-> - D) indedutíveis para a arrendadora, mas dedutíveis para a arrendatária que suporta o encargo.
->
-> - E) dedutíveis pela arrendatária desde que o bem arrendado esteja registrado em seu ativo.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 401** · Decreto 9.580/2018
->
-> 📌 As despesas financeiras incorridas pela ==arrendatária== em contratos de arrendamento mercantil são indedutíveis no lucro real.
->
-> 🔑 arrendamento mercantil · arrendatária · despesas financeiras · indedutibilidade
->
-> 🪤 Tratar essas despesas como despesas financeiras comuns ou trocar a arrendatária pela arrendadora.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A norma declara indedutíveis essas despesas da arrendatária.
->
-> - Letra C: Errada; Não há previsão de dedução diferida para o fim do contrato.
->
-> - Letra D: Errada; A vedação se dirige às despesas incorridas pela arrendatária.
->
-> - Letra E: Errada; A norma não condiciona a dedução ao registro do bem.
->
-> 💡 Arrendatária: juros do leasing não deduzem.
->
-
-> **Pegadinha provável:** Tratar essas despesas como despesas financeiras comuns ou trocar a arrendatária pela arrendadora.
-
+- **Art. 376 · Decreto 9.580** — Somente serão dedutíveis como despesas os prejuízos por desfalque, apropriação indébita e furto, por empregados ou terceiros, quando houver inquérito … (1 questão)
+- **Art. 401 · Decreto 9.580** — São indedutíveis, para fins de determinação do lucro real, as despesas financeiras incorridas pela arrendatária em contratos de arrendamento mercantil… (1 questão)
 **Palavras-chave:** lucro real · não dedutíveis · indedutibilidade · provisões · adicionadas · multas · infrações fiscais · regime de competência
 
 **O que a banca cobra**
@@ -6640,16 +4016,6 @@ Quem está no ==lucro real== pode pagar mensalmente por ==estimativa==, aplicand
 >
 > 🪤 A situação é chamada de passivo fictício, mas a consequência fiscal é presumir receita omitida.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; devedores duvidosos referem-se a créditos a receber de difícil liquidação.
->
-> - Letra C: Errada; o problema está no passivo, não em bens ou direitos inexistentes.
->
-> - Letra D: Errada; saldo credor de caixa é outra hipótese de presunção, ligada à conta caixa.
->
-> - Letra E: Errada; a irregularidade indica receita ocultada, não receita inventada.
->
 
 > **Pegadinha provável:** A situação é chamada de passivo fictício, mas a consequência fiscal é presumir receita omitida.
 
@@ -6709,16 +4075,6 @@ I
 > ⚠️ A disciplina atual da Lei 12.973/2014 manda computar esses lucros no balanço de 31 de dezembro.
 >
 > 🪤 Não é preciso remessa nem decisão da matriz sobre o destino do lucro.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; adota-se a tributação em bases universais, não a territorialidade.
->
-> - Letra B: Errada; a disponibilização não depende de decisão sobre o destino dos lucros.
->
-> - Letra C: Errada; a remessa efetiva ao Brasil não é exigida.
->
-> - Letra E: Errada; os lucros auferidos no exterior integram o resultado tributável no Brasil.
 >
 > 💡 Apurou no balanço, disponibilizou.
 >
@@ -6812,16 +4168,6 @@ VIII - o imposto sobre a renda pago no exterior, observado o disposto no art. 11
 >
 > 🪤 A primeira afirmativa restringe a dedução a pessoas jurídicas com o termo “apenas”.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; nega a doação aos fundos da criança e do adolescente, que é dedutível.
->
-> - Letra B: Errada; aceita a restrição a pessoas jurídicas e rejeita as duas afirmativas verdadeiras.
->
-> - Letra C: Errada; aceita a restrição a pessoas jurídicas e nega a fixação anual do limite do esporte.
->
-> - Letra D: Errada; a lei de cultura também permite a dedução por pessoas físicas.
->
 > 💡 Cultura, esporte e fundo da criança aceitam pessoa física.
 >
 
@@ -6849,160 +4195,9 @@ Parágrafo único. No caso das instituições a que se refere o inciso III do ar
 > 🔑 lucro arbitrado · receita líquida · percentuais · 20%
 >
 
-**Art. 12 · Decreto-lei 1.598**
-
-**Art. 12.** A receita bruta compreende: (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
-
-I - o produto da venda de bens nas operações de conta própria; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
-
-II - o preço da prestação de serviços em geral; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
-
-III - o resultado auferido nas operações de conta alheia; e (Incluído pela Lei nº 12.973, de 2014) (Vigência)
-
-IV - as receitas da atividade ou objeto principal da pessoa jurídica não compreendidas nos incisos I a III. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
-
-§ 1o A receita líquida será a receita bruta diminuída de: (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
-
-I - devoluções e vendas canceladas; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
-
-II - descontos concedidos incondicionalmente; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
-
-III - tributos sobre ela incidentes; e (Incluído pela Lei nº 12.973, de 2014) (Vigência)
-
-IV - valores decorrentes do ajuste a valor presente, de que trata o inciso VIII do caput do art. 183 da Lei no 6.404, de 15 de dezembro de 1976, das operações vinculadas à receita bruta. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
-
-§ 2º - O fato de a escrituração indicar saldo credor de caixa ou a manutenção, no passivo, de ==obrigações já pagas==, autoriza presunção de ==omissão no registro de receita==, ressalvada ao contribuinte a prova da improcedência da presunção.
-
-(…) trecho; veja o artigo completo no ⚖️ da questão.
-
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> A respeito do imposto de renda das pessoas jurídicas, bem como do lucro presumido, do lucro arbitrado e do lucro real, julgue o item a seguir. O valor dos serviços prestados inclui todos os tributos neles incidentes e será utilizado como base do lucro presumido.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 12** ▸ **§ 5º** · Decreto-Lei 1.598/1977
->
-> 📌 A receita de serviços usada no lucro presumido ==inclui os tributos sobre ela incidentes==.
->
-> 🔑 serviços prestados · tributos · lucro presumido · base
->
-> ⚠️ Tributos não cumulativos cobrados destacadamente do comprador, como mero depositário, ficam fora da receita bruta.
->
-> 🪤 Os tributos embutidos no preço não são descontados para chegar à base do presumido.
->
-> 💡 Presumido parte da receita bruta, com tributos dentro.
->
-
-> **Pegadinha provável:** Os tributos embutidos no preço não são descontados para chegar à base do presumido.
-
-**Art. 218 · Decreto 9.580**
-
-**Art. 218.** A pessoa jurídica que optar pelo pagamento do imposto sobre a renda na forma estabelecida nesta Seção deverá apurar o ==lucro real== em 31 de dezembro de cada ano ( Lei nº 9.430, de 1996, art. 2º, § 3º ).
-
-Parágrafo único. Nas hipóteses de que tratam os § 1º e § 2º do art. 217 , o ==lucro real== deverá ser apurado na data daquele evento ( Lei nº 9.430, de 1996, art. 1º, § 1º e § 2º ).
-
-Subseção I
-
-Do pagamento por ==estimativa==
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma pessoa jurídica optou pelo pagamento do imposto sobre a renda por estimativa mensal e não passou, no ano-calendário, por nenhum evento especial que antecipe a apuração. Nesse caso, ela deverá apurar o lucro real
->
-> - A) no último dia de cada mês do ano-calendário.
->
-> - B) no último dia de cada trimestre do ano-calendário.
->
-> - C) em 31 de dezembro de cada ano-calendário.
->
-> - D) em 30 de junho e em 31 de dezembro de cada ano.
->
-> - E) na data de entrega da declaração do ano seguinte.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 218** · Decreto 9.580/2018
->
-> 📌 Quem opta pelo pagamento por estimativa deve apurar o lucro real ==em 31 de dezembro de cada ano==, ressalvados os eventos especiais em que a apuração ocorre na data do próprio evento.
->
-> 🔑 lucro real · apuração anual · estimativa · 31 de dezembro
->
-> 🪤 A banca tende a confundir a periodicidade mensal do pagamento com a data de apuração do lucro real.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O recolhimento por estimativa é mensal, mas a apuração do lucro real é anual.
->
-> - Letra B: Errada; Para quem optou por essa forma, a data de apuração é anual, e não trimestral.
->
-> - Letra D: Errada; Não há previsão de apuração semestral.
->
-> - Letra E: Errada; A data de apuração é o encerramento do ano, e não a da entrega de declaração.
->
-> 💡 Paga por mês, apura em dezembro.
->
-
-> **Pegadinha provável:** A banca tende a confundir a periodicidade mensal do pagamento com a data de apuração do lucro real.
-
-**Art. 219 · Decreto 9.580**
-
-**Art. 219.** A pessoa jurídica sujeita à tributação com base no ==lucro real== poderá optar pelo pagamento do imposto sobre a renda e do adicional, em cada mês, determinados sobre a base de cálculo estimada ( Lei nº 9.430, de 1996, art. 2º ).
-
-Parágrafo único. A opção será manifestada com o pagamento do imposto sobre a renda correspondente ao mês de janeiro ou de início de atividade, observado o disposto no art. 229 (Lei nº 9.430, de 1996, art. 3º, parágrafo único ).
-
-Subseção II
-
-Da base de cálculo estimada
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma pessoa jurídica sujeita à tributação com base no lucro real pretende recolher mensalmente o imposto sobre a renda e o adicional sobre base de cálculo estimada. Essa opção será manifestada
->
-> - A) com o pagamento do imposto correspondente ao mês de janeiro ou ao de início de atividade.
->
-> - B) com o pagamento do imposto correspondente ao mês de dezembro ou ao de encerramento de atividade.
->
-> - C) com a entrega de requerimento à Receita Federal até o último dia útil do mês de janeiro.
->
-> - D) com o pagamento do imposto correspondente a qualquer mês, a critério da pessoa jurídica.
->
-> - E) com a apuração do lucro real em 31 de dezembro, ao se encerrar o respectivo ano-calendário.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 219** ▸ **parágrafo único** · Decreto 9.580/2018
->
-> 📌 A opção pelo pagamento mensal por estimativa é manifestada ==com o pagamento do imposto correspondente ao mês de janeiro ou de início de atividade==.
->
-> 🔑 estimativa mensal · opção · janeiro · início de atividade
->
-> 🪤 A banca tende a substituir o pagamento por um ato formal, como requerimento ou declaração.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; O pagamento que manifesta a opção é o do começo do período, e não o do final.
->
-> - Letra C: Errada; A opção se manifesta pelo próprio pagamento, sem requerimento.
->
-> - Letra D: Errada; O mês não é de livre escolha: é janeiro ou o de início de atividade.
->
-> - Letra E: Errada; A opção é manifestada no início, pelo pagamento, e não pela apuração no fim do ano.
->
-> 💡 Optou, pagou: janeiro ou estreia.
->
-
-> **Pegadinha provável:** A banca tende a substituir o pagamento por um ato formal, como requerimento ou declaração.
-
+- **Art. 12 · Decreto-lei 1.598** — A receita bruta compreende: (Redação dada pela Lei nº 12.973, de 2014) (Vigência) I - o produto da venda de bens nas operações de conta própria; (Incl… (1 questão)
+- **Art. 218 · Decreto 9.580** — A pessoa jurídica que optar pelo pagamento do imposto sobre a renda na forma estabelecida nesta Seção deverá apurar o lucro real em 31 de dezembro de … (1 questão)
+- **Art. 219 · Decreto 9.580** — A pessoa jurídica sujeita à tributação com base no lucro real poderá optar pelo pagamento do imposto sobre a renda e do adicional, em cada mês, determ… (1 questão)
 **Palavras-chave:** lucro real · estimativa · obrigações já pagas · exigibilidade · omissão no registro de receita · filial · lucros · balanço
 
 **O que a banca cobra**
@@ -7082,47 +4277,6 @@ No ==lucro presumido==, o IRPJ é apurado por ==períodos trimestrais==, e a bas
 >
 > 💡 Presumido: sempre por trimestre.
 >
-
-> **Como já foi cobrado (questão inédita)**
->
-> A sociedade Gama, tributada pelo lucro presumido, foi incorporada em 15 de maio. Nesse caso, a apuração da base de cálculo e do imposto de renda devido será efetuada
->
-> - A) em 30 de junho, data de encerramento do período trimestral em que ocorreu a incorporação.
->
-> - B) em 31 de março, data de encerramento do último período trimestral completo anterior à incorporação.
->
-> - C) em 31 de dezembro, data de encerramento do ano-calendário em que ocorreu a incorporação.
->
-> - D) na data do encerramento da liquidação da sociedade incorporada, ainda que posterior à incorporação.
->
-> - E) na data do evento de incorporação, sem aguardar o encerramento do trimestre em curso.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 1** ▸ **§ 1º** · Lei 9.430/1996
->
-> 📌 Nos casos de incorporação, fusão ou cisão, a base de cálculo e o imposto são apurados ==na data do evento==.
->
-> 🔑 incorporação · período de apuração · lucro presumido · data do evento
->
-> 🪤 A banca explora a regra geral dos trimestres para esconder a apuração na data do evento.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Na incorporação, a apuração é feita na data do evento, e não no fim do trimestre.
->
-> - Letra B: Errada; O fim do trimestre anterior não alcança os fatos ocorridos até a incorporação.
->
-> - Letra C: Errada; Os períodos são trimestrais e, na incorporação, a apuração é na data do evento.
->
-> - Letra D: Errada; O encerramento da liquidação é o marco da extinção por liquidação, não da incorporação.
->
-> 💡 Incorporou, fundiu ou cindiu: apurou no dia.
->
-
-> **Pegadinha provável:** A banca explora a regra geral dos trimestres para esconder a apuração na data do evento.
 
 **Art. 45 · Lei 8.981**
 
@@ -7258,160 +4412,9 @@ II - os ganhos de capital, os rendimentos e ganhos líquidos auferidos em aplica
 > 💡 Presumido: receita financeira entra por fora da presunção, mas cuidado com o “todas”.
 >
 
-**Art. 14 · Lei 9.718**
-
-**Art. 14.** Estão obrigadas à apuração do lucro real as pessoas jurídicas:
-
-I - cuja receita total no ano-calendário anterior seja superior ao limite de R$ 78.000.000,00 (setenta e oito milhões de reais) ou proporcional ao número de meses do período, quando inferior a 12 (doze) meses; (Redação dada pela Lei nº 12.814, de 2013) (Vigência)
-
-II - cujas atividades sejam de bancos comerciais, bancos de investimentos, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, sociedades corretoras de títulos, valores mobiliários e câmbio, distribuidoras de títulos e valores mobiliários, ==empresas== de arrendamento mercantil, cooperativas de crédito, ==empresas== de seguros privados e de capitalização e entidades de previdência privada aberta;
-
-III - que tiverem lucros, rendimentos ou ganhos de capital oriundos do exterior;
-
-IV - que, autorizadas pela legislação tributária, usufruam de benefícios fiscais relativos à isenção ou redução do imposto;
-
-V - que, no decorrer do ano-calendário, tenham efetuado pagamento mensal pelo regime de estimativa, na forma do art. 2° da Lei n° 9.430, de 1996;
-
-VI - que explorem as atividades de prestação cumulativa e contínua de serviços de assessoria creditícia, mercadológica, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, compras de direitos creditórios resultantes de vendas mercantis a prazo ou de prestação de serviços (factoring).
-
-VII - que explorem as atividades de securitização de créditos imobiliários, financeiros e do agronegócio (Incluído pela Lei nº 12.249, de 2010)
-
-(…) trecho; veja o artigo completo no ⚖️ da questão.
-
-
-> **Como já foi cobrado — FGV / 2022**
->
-> A Empresa GHIK teve receita anual no ano-calendário anterior de R$ 72.000.000 (setenta e dois milhões de reais) e isenção de IRPJ de 50% (cinquenta por cento), autorizada pela legislação tributária. Nesse caso, o regime tributário do IRPJ que pode ser adotado é o do lucro
->
-> - A) presumido com recolhimento mensal.
->
-> - B) real ou do lucro presumido.
->
-> - C) presumido com apuração trimestral.
->
-> - D) arbitrado.
->
-> - E) real com apuração anual ou trimestral.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 14** ▸ **IV** · Lei 9.718/1998
->
-> 📌 Usufruir isenção de IRPJ obriga ao ==lucro real==, anual ou trimestral, e não permite o ~~presumido~~.
->
-> 🔑 isenção de IRPJ · lucro · real · trimestral
->
-> 🪤 A receita está abaixo do limite de R$ 78 milhões; o que impede o presumido é o benefício fiscal.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o benefício de isenção impede a opção pelo lucro presumido.
->
-> - Letra B: Errada; só o lucro real é admitido, pois o presumido está vedado.
->
-> - Letra C: Errada; a apuração trimestral não afasta a vedação ao presumido.
->
-> - Letra D: Errada; o arbitramento depende de hipóteses como falhas na escrituração, não indicadas no caso.
->
-
-> **Pegadinha provável:** A receita está abaixo do limite de R$ 78 milhões; o que impede o presumido é o benefício fiscal.
-
-**Art. 593 · Decreto 9.580**
-
-**Art. 593.** A pessoa jurídica que, até o ano-calendário anterior, houver sido tributada com base no lucro real deverá adicionar à base de cálculo do imposto sobre a renda, correspondente ao primeiro período de apuração no qual houver optado pela tributação com base no ==lucro presumido==, os saldos dos valores cuja tributação havia diferido, independentemente da necessidade de controle na parte “B” do Lalur ( Lei nº 9.430, de 1996, art. 54 ).
-
-Mudança do ==lucro presumido== para o lucro real
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> A sociedade Alfa foi tributada com base no lucro real até o ano-calendário anterior e, no ano corrente, optou pelo lucro presumido. Ela mantém saldos de valores cuja tributação havia sido diferida, alguns dos quais não exigiam controle na parte “B” do Lalur. Nessa situação, a pessoa jurídica deverá
->
-> - A) adicionar à base de cálculo do primeiro período da opção pelo lucro presumido apenas os saldos diferidos que estejam controlados na parte “B” do Lalur.
->
-> - B) adicionar esses saldos à base de cálculo do primeiro período de apuração da opção pelo lucro presumido, independentemente de controle na parte “B” do Lalur.
->
-> - C) adicionar esses saldos à base de cálculo do último período de apuração em que foi tributada com base no lucro real, anterior à opção.
->
-> - D) adicionar esses saldos à base de cálculo de forma proporcional, ao longo dos quatro primeiros trimestres de tributação pelo lucro presumido.
->
-> - E) manter o diferimento desses saldos enquanto for tributada pelo lucro presumido, adicionando-os somente quando retornar ao lucro real.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 593** · Decreto 9.580/2018
->
-> 📌 Quem sai do lucro real para o presumido adiciona os saldos diferidos à base de cálculo do ==primeiro período de apuração da opção==, haja ou não controle na parte “B” do Lalur.
->
-> 🔑 lucro presumido · mudança de regime · saldos diferidos · parte B do Lalur
->
-> 🪤 A banca tende a limitar a adição aos saldos controlados na parte “B” do Lalur ou a deslocá-la para o último período do lucro real.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A adição não depende de o saldo estar controlado na parte “B” do Lalur.
->
-> - Letra C: Errada; A adição é feita no primeiro período da opção pelo lucro presumido, e não no último do lucro real.
->
-> - Letra D: Errada; Não há previsão de fracionamento: a adição é no primeiro período de apuração da opção.
->
-> - Letra E: Errada; O diferimento não se mantém com a mudança para o lucro presumido.
->
-> 💡 Entrou no presumido, acerta o diferido logo na primeira.
->
-
-> **Pegadinha provável:** A banca tende a limitar a adição aos saldos controlados na parte “B” do Lalur ou a deslocá-la para o último período do lucro real.
-
-**Art. 53 · Lei 9.430**
-
-**Art. 53.** Os valores recuperados, correspondentes a custos e despesas, inclusive com perdas no recebimento de créditos, deverão ser adicionados ao ==lucro presumido== ou arbitrado para determinação do imposto de renda, salvo se o contribuinte comprovar não os ter deduzido em período anterior no qual tenha se submetido ao regime de tributação com base no lucro real ou que se refiram a período no qual tenha se submetido ao regime de tributação com base no ==lucro presumido== ou arbitrado.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma pessoa jurídica tributada pelo lucro presumido recuperou, no trimestre corrente, um crédito que havia sido reconhecido como perda em período anterior. Quanto ao imposto de renda, o valor recuperado
->
-> - A) deve ser adicionado ao lucro presumido em qualquer hipótese, ainda que a perda se refira a período em que a empresa era tributada pelo lucro presumido.
->
-> - B) não deve ser adicionado ao lucro presumido, salvo se o Fisco comprovar que a perda foi deduzida em período anterior no qual houve tributação pelo lucro real.
->
-> - C) deve ser adicionado ao lucro presumido somente se a perda se referir a período em que a empresa era tributada com base no lucro arbitrado.
->
-> - D) deve ser adicionado ao lucro presumido, salvo se comprovado que não foi deduzido em período anterior no lucro real ou que se refere a período no lucro presumido ou arbitrado.
->
-> - E) não deve ser adicionado ao lucro presumido, por se tratar de recuperação de perda no recebimento de créditos, e não de recuperação de custo ou despesa.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 53** · Lei 9.430/1996
->
-> 📌 Custos, despesas e perdas recuperados são adicionados ao lucro presumido, salvo se ==o contribuinte comprovar== que não os deduziu no lucro real ou que se referem a período de lucro presumido ou arbitrado.
->
-> 🔑 valores recuperados · perdas com créditos · lucro presumido · ônus da prova
->
-> 🪤 A banca pode inverter o ônus da prova, atribuindo-o ao Fisco, ou suprimir as exceções.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Há exceção para valores referentes a período de tributação pelo lucro presumido ou arbitrado.
->
-> - Letra B: Errada; A regra é a adição, e o ônus de comprovar a exceção é do contribuinte.
->
-> - Letra C: Errada; Período de lucro arbitrado é justamente hipótese de exceção à adição.
->
-> - Letra E: Errada; As perdas no recebimento de créditos estão expressamente incluídas entre os custos e despesas recuperados.
->
-> 💡 Recuperou, somou; para não somar, o contribuinte prova.
->
-
-> **Pegadinha provável:** A banca pode inverter o ônus da prova, atribuindo-o ao Fisco, ou suprimir as exceções.
-
+- **Art. 14 · Lei 9.718** — Estão obrigadas à apuração do lucro real as pessoas jurídicas: I - cuja receita total no ano-calendário anterior seja superior ao limite de R$ 78.000.… (1 questão)
+- **Art. 593 · Decreto 9.580** — A pessoa jurídica que, até o ano-calendário anterior, houver sido tributada com base no lucro real deverá adicionar à base de cálculo do imposto sobre… (1 questão)
+- **Art. 53 · Lei 9.430** — Os valores recuperados, correspondentes a custos e despesas, inclusive com perdas no recebimento de créditos, deverão ser adicionados ao lucro presumi… (1 questão)
 **Palavras-chave:** lucro presumido · calculado · anualmente · livro-caixa · escrituração contábil · movimentação financeira · facultada · empresas
 
 **O que a banca cobra**
@@ -7506,56 +4509,7 @@ O ==lucro arbitrado== é forma de apuração trimestral aplicável nas hipótese
 >
 > 🪤 Trocar o período trimestral por mensal ou anual.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A regra geral é trimestral, e não mensal.
->
-> - Letra C: Errada; A lei não prevê período anual como regra para o arbitramento.
->
-> - Letra D: Errada; Não há previsão de período semestral.
->
-> - Letra E: Errada; Os trimestres têm datas fixas de encerramento no ano-calendário.
->
 > 💡 Março, junho, setembro, dezembro: fim de cada trimestre.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A pessoa jurídica Épsilon, tributada com base no lucro arbitrado, sofreu cisão no curso de um trimestre. Nesse caso, a apuração da base de cálculo e do imposto de renda devido será efetuada
->
-> - A) no último dia do trimestre em que ocorrer a cisão.
->
-> - B) em 31 de dezembro do ano-calendário em que ocorrer a cisão.
->
-> - C) no último dia do mês anterior àquele em que ocorrer a cisão.
->
-> - D) na data do evento de cisão.
->
-> - E) na data do encerramento da liquidação da pessoa jurídica.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 1** ▸ **§ 1º** · Lei 9.430/1996
->
-> 📌 Na incorporação, fusão ou cisão, a base de cálculo e o imposto são apurados ==na data do evento==.
->
-> 🔑 cisão · incorporação · fusão · data do evento
->
-> 🪤 Manter o encerramento trimestral mesmo diante do evento societário.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A cisão antecipa a apuração para a data do evento.
->
-> - Letra B: Errada; Não se aguarda o fim do ano-calendário.
->
-> - Letra C: Errada; A lei adota a data do próprio evento.
->
-> - Letra E: Errada; Esse marco se aplica à extinção por liquidação, e não à cisão.
->
-> 💡 Incorporou, fundiu ou cindiu: apura no dia.
 >
 
 > **Pegadinha provável:** Trocar o período trimestral por mensal ou anual.
@@ -7693,16 +4647,6 @@ Base de cálculo quando conhecida a ==receita bruta==
 >
 > 🪤 A possibilidade de autoarbitramento não torna o regime opcional em qualquer situação.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o item III é falso, pois o arbitramento depende de hipótese legal.
->
-> - Letra C: Errada; inclui o item III, falso, e exclui o II, verdadeiro.
->
-> - Letra D: Errada; inclui o item III e exclui o I, verdadeiro.
->
-> - Letra E: Errada; o item III não se sustenta.
->
 > 💡 Arbitrar exige motivo.
 >
 
@@ -7739,161 +4683,14 @@ Base de cálculo quando conhecida a ==receita bruta==
 >
 > 🪤 A banca pode trocar a aplicação conjunta por exclusividade, subsidiariedade ou opção.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma não traz exclusividade, pois manda observar também o Título XI.
->
-> - Letra C: Errada; O texto não estabelece caráter subsidiário para o Título XI.
->
-> - Letra D: Errada; A norma não remete às regras do lucro presumido como disciplina principal.
->
-> - Letra E: Errada; Os dois conjuntos se aplicam conjuntamente, sem opção do contribuinte.
->
 > 💡 Arbitrado: Título próprio E Título XI.
 >
 
 > **Pegadinha provável:** A banca pode trocar a aplicação conjunta por exclusividade, subsidiariedade ou opção.
 
-**Art. 55 · Lei 8.981**
-
-**Art. 55.** O ==lucro arbitrado== na forma do art. 51 constituirá também base de cálculo da contribuição social sobre o lucro, de que trata a Lei nº 7.689, de 15 de dezembro de 1988.
-
-Da Declaração de Rendimentos das Pessoas Jurídicas
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> A pessoa jurídica Alfa teve seu lucro arbitrado na forma prevista na legislação. Quanto aos reflexos desse arbitramento na contribuição social sobre o lucro, é correto afirmar que o lucro arbitrado
->
-> - A) produzirá efeitos somente para o imposto de renda, sem alcançar a contribuição social sobre o lucro.
->
-> - B) servirá de base para a contribuição social sobre o lucro apenas se o contribuinte assim optar.
->
-> - C) será substituído, na apuração da contribuição social sobre o lucro, pelo lucro real do mesmo período.
->
-> - D) constituirá também base de cálculo da contribuição social sobre o lucro.
->
-> - E) poderá ser deduzido da base de cálculo da contribuição social sobre o lucro do mesmo período.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 55** · Lei 8.981/1995
->
-> 📌 O lucro arbitrado constitui ==também base de cálculo da contribuição social sobre o lucro==.
->
-> 🔑 lucro arbitrado · CSLL · base de cálculo · reflexo
->
-> 🪤 Afirmar que o arbitramento atinge apenas o imposto de renda.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O lucro arbitrado alcança também a contribuição social.
->
-> - Letra B: Errada; A lei não condiciona a aplicação a opção do contribuinte.
->
-> - Letra C: Errada; A lei usa o próprio lucro arbitrado como base, sem substituição pelo lucro real.
->
-> - Letra E: Errada; O lucro arbitrado é base de cálculo, e não dedução.
->
-> 💡 Arbitrou o lucro, arbitrou para a CSLL também.
->
-
-> **Pegadinha provável:** Afirmar que o arbitramento atinge apenas o imposto de renda.
-
-**Art. 10 · Lei 9.532**
-
-**Art. 10.** Do imposto apurado com base no ==lucro arbitrado== ou no lucro presumido não será permitida qualquer dedução a título de incentivo fiscal.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> A sociedade Beta, tributada com base no lucro arbitrado, pretende reduzir o imposto apurado mediante dedução relativa a incentivo fiscal. Nessa situação, a dedução pretendida
->
-> - A) não é permitida, qualquer que seja o incentivo fiscal invocado.
->
-> - B) é permitida, desde que o arbitramento tenha sido efetuado pelo próprio contribuinte.
->
-> - C) é vedada no lucro arbitrado, mas admitida caso a tributação seja com base no lucro presumido.
->
-> - D) é permitida, desde que o incentivo seja utilizado no mesmo período de apuração do imposto.
->
-> - E) é permitida parcialmente, limitada à parcela do imposto que exceder a apurada pelo lucro real.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 10** · Lei 9.532/1997
->
-> 📌 Do imposto apurado pelo lucro arbitrado ou presumido ==não se permite qualquer dedução a título de incentivo fiscal==.
->
-> 🔑 incentivo fiscal · dedução · lucro arbitrado · lucro presumido
->
-> 🪤 Criar exceção à vedação ou restringi-la a apenas um dos regimes.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A vedação não distingue quem efetuou o arbitramento.
->
-> - Letra C: Errada; A vedação alcança tanto o lucro arbitrado quanto o presumido.
->
-> - Letra D: Errada; A lei não admite a dedução sob condição temporal.
->
-> - Letra E: Errada; A lei não prevê dedução parcial nem limite desse tipo.
->
-> 💡 Arbitrado e presumido: incentivo zero.
->
-
-> **Pegadinha provável:** Criar exceção à vedação ou restringi-la a apenas um dos regimes.
-
-**Art. 53 · Lei 9.430**
-
-**Art. 53.** Os valores recuperados, correspondentes a custos e despesas, inclusive com perdas no recebimento de créditos, deverão ser adicionados ao lucro presumido ou ==arbitrado== para determinação do imposto de renda, salvo se o contribuinte comprovar não os ter deduzido em período anterior no qual tenha se submetido ao regime de tributação com base no lucro real ou que se refiram a período no qual tenha se submetido ao regime de tributação com base no lucro presumido ou ==arbitrado==.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> A empresa Gama, sujeita ao lucro arbitrado, recuperou valores correspondentes a despesas incorridas em período anterior. Esses valores deixarão de ser adicionados ao lucro arbitrado para determinação do imposto de renda se a empresa comprovar que
->
-> - A) os deduziu integralmente em período anterior no qual se submeteu à tributação pelo lucro real.
->
-> - B) eles decorrem de perdas no recebimento de créditos, ainda que deduzidas quando tributada pelo lucro real.
->
-> - C) eles foram recuperados em período no qual já estava submetida à tributação pelo lucro arbitrado.
->
-> - D) não os contabilizou como receita no período em que ocorreu a respectiva recuperação.
->
-> - E) não os deduziu em período anterior no qual se submeteu à tributação pelo lucro real.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 53** · Lei 9.430/1996
->
-> 📌 Valores recuperados são adicionados ao lucro arbitrado, salvo se não deduzidos anteriormente no lucro real ou ==se referirem a período de lucro presumido ou arbitrado==.
->
-> 🔑 valores recuperados · adição · lucro real · comprovação
->
-> 🪤 Confundir o regime do período da despesa com o regime do período da recuperação.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A dedução anterior no lucro real é justamente o que impõe a adição.
->
-> - Letra B: Errada; As perdas no recebimento de créditos estão expressamente incluídas na regra de adição.
->
-> - Letra C: Errada; O que importa é o regime do período a que os valores se referem, e não o da recuperação.
->
-> - Letra D: Errada; A falta de registro como receita não é hipótese de exclusão da adição.
->
-> 💡 Não deduziu antes, não adiciona agora.
->
-
-> **Pegadinha provável:** Confundir o regime do período da despesa com o regime do período da recuperação.
-
+- **Art. 55 · Lei 8.981** — O lucro arbitrado na forma do art. 51 constituirá também base de cálculo da contribuição social sobre o lucro, de que trata a Lei nº 7.689, de 15 de d… (1 questão)
+- **Art. 10 · Lei 9.532** — Do imposto apurado com base no lucro arbitrado ou no lucro presumido não será permitida qualquer dedução a título de incentivo fiscal. (1 questão)
+- **Art. 53 · Lei 9.430** — Os valores recuperados, correspondentes a custos e despesas, inclusive com perdas no recebimento de créditos, deverão ser adicionados ao lucro presumi… (1 questão)
 **Palavras-chave:** lucro arbitrado · receita bruta · adição · arbitrado · livros comerciais · livro razão · ordem inadequada · empregados
 
 **O que a banca cobra**
@@ -7969,56 +4766,7 @@ A pessoa jurídica com ==lucros, rendimentos ou ganhos de capital== oriundos do 
 >
 > 🪤 A banca troca a exigência cumulativa por alternativa.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os dois reconhecimentos são cumulativos.
->
-> - Letra C: Errada; O consulado é o brasileiro, no país estrangeiro.
->
-> - Letra D: Errada; O órgão arrecadador também deve reconhecer o documento.
->
-> - Letra E: Errada; O consulado é o do país em que o imposto é devido.
->
 > 💡 Dois carimbos: o do fisco de lá e o do consulado do Brasil lá.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca do alcance da compensação, pela pessoa jurídica, do imposto de renda incidente no exterior, assinale a afirmativa correta.
->
-> - A) Alcança apenas o imposto sobre lucros computados no lucro real, sem incluir rendimentos e ganhos de capital.
->
-> - B) Alcança o imposto sobre lucros, rendimentos e ganhos de capital, ainda que não computados no lucro real.
->
-> - C) Alcança apenas o imposto sobre ganhos de capital computados no lucro real, sem incluir lucros.
->
-> - D) Alcança o imposto sobre lucros, rendimentos e ganhos de capital computados no lucro real.
->
-> - E) Alcança o imposto sobre lucros e rendimentos computados no lucro real, excluídos os ganhos de capital.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 26** · Lei 9.249/1995
->
-> 📌 A compensação abrange o imposto estrangeiro sobre lucros, rendimentos e ganhos de capital ==computados no lucro real==.
->
-> 🔑 alcance · rendimentos · ganhos de capital · cômputo
->
-> 🪤 A banca exclui uma das três espécies de resultado ou dispensa o cômputo no lucro real.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Rendimentos e ganhos de capital também são alcançados.
->
-> - Letra B: Errada; É necessário o cômputo no lucro real.
->
-> - Letra C: Errada; Os lucros também são alcançados.
->
-> - Letra E: Errada; Os ganhos de capital não são excluídos.
->
-> 💡 LRG no lucro real: Lucros, Rendimentos e Ganhos.
 >
 
 > **Pegadinha provável:** A banca troca a exigência cumulativa por alternativa.
@@ -8054,56 +4802,7 @@ A pessoa jurídica com ==lucros, rendimentos ou ganhos de capital== oriundos do 
 >
 > 🪤 A banca restringe o contratante a pessoa jurídica ou a empresa vinculada.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O critério é o domicílio do contratante.
->
-> - Letra B: Errada; O contratante pode ser pessoa física ou jurídica.
->
-> - Letra C: Errada; Não se exige vínculo com o contratante.
->
-> - Letra D: Errada; O país de trânsito dos recursos não é o critério previsto.
->
 > 💡 Serviço direto: olhe onde mora quem contratou.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Empresa brasileira prestou diretamente serviços a contratante domiciliado no exterior e pagou, no país deste, imposto de R$ 80.000,00 sobre a receita. O imposto de renda incidente no Brasil correspondente a essa operação, apurado para fins do limite legal, é de R$ 120.000,00. Atendidas as demais exigências, a empresa poderá compensar
->
-> - A) R$ 120.000,00, por ser esse o limite de compensação aplicável.
->
-> - B) R$ 40.000,00, correspondentes à diferença entre os dois valores.
->
-> - C) R$ 80.000,00, por ser o imposto pago no exterior inferior ao limite.
->
-> - D) nenhum valor, pois a compensação alcança apenas lucros e ganhos de capital.
->
-> - E) R$ 200.000,00, correspondentes à soma dos dois valores.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 15** · Lei 9.430/1996
->
-> 📌 Na prestação direta de serviços, o imposto pago no exterior é compensável ==observado o limite do imposto incidente no Brasil==.
->
-> 🔑 serviços · limite · imposto pago · compensação
->
-> 🪤 A banca confunde o limite com o valor a que o contribuinte teria direito.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Não se compensa mais do que foi pago no exterior.
->
-> - Letra B: Errada; A diferença não representa o valor compensável.
->
-> - Letra D: Errada; A receita de serviços prestados diretamente também admite compensação.
->
-> - Letra E: Errada; Os valores não se somam.
->
-> 💡 Compensa o menor: o que pagou ou o teto.
 >
 
 > **Pegadinha provável:** A banca restringe o contratante a pessoa jurídica ou a empresa vinculada.
@@ -8138,16 +4837,6 @@ A pessoa jurídica com ==lucros, rendimentos ou ganhos de capital== oriundos do 
 > 🔑 lucro real · obrigatoriedade · exterior · ganhos de capital
 >
 > 🪤 A banca transforma a obrigação em faculdade ou a condiciona à compensação.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; Trata-se de obrigação, e não de opção.
->
-> - Letra C: Errada; A obrigação não depende de pagamento de imposto no exterior.
->
-> - Letra D: Errada; Os ganhos de capital também geram a obrigação.
->
-> - Letra E: Errada; A obrigatoriedade independe da intenção de compensar.
 >
 > 💡 Ganhou lá fora, é lucro real sem escolha.
 >
@@ -8242,56 +4931,7 @@ IV - não permita o acesso a informações relativas à composição societária
 >
 > 🪤 Trocar alíquota máxima por mínima ou alterar o percentual de vinte por cento.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; O percentual previsto no texto é de vinte por cento.
->
-> - Letra C: Errada; O parâmetro é a alíquota máxima, e não a mínima.
->
-> - Letra D: Errada; O limite é alíquota inferior a vinte por cento.
->
-> - Letra E: Errada; Também se enquadra a tributação com alíquota máxima inferior a vinte por cento.
->
 > 💡 Máxima menor que 20: privilégio.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Determinado país concede vantagem de natureza fiscal a pessoas jurídicas não residentes. Para a caracterização de regime fiscal privilegiado, é relevante que essa vantagem seja concedida
->
-> - A) mediante exigência de efetiva atividade econômica substantiva no país ou em dependência.
->
-> - B) apenas a pessoas físicas residentes que não exerçam atividade econômica substantiva no país.
->
-> - C) sob condição de que a beneficiária reinvista no país os lucros da atividade substantiva ali exercida.
->
-> - D) somente a pessoas vinculadas a empresas brasileiras que exportem bens para aquele país.
->
-> - E) sem exigência de atividade econômica substantiva no país ou em dependência, ou sob condição de não a exercer.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 255** ▸ **Parágrafo único** ▸ **II** · Decreto 9.580/2018
->
-> 📌 Indica regime privilegiado a vantagem fiscal a não residente ==sem exigência de atividade econômica substantiva== ou condicionada ao seu não exercício.
->
-> 🔑 não residente · vantagem fiscal · atividade substantiva · regime privilegiado
->
-> 🪤 Inverter a condição, apresentando a exigência de atividade substantiva como sinal de privilégio.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A característica é justamente a ausência dessa exigência.
->
-> - Letra B: Errada; A vantagem considerada é a concedida a não residentes.
->
-> - Letra C: Errada; Essa condição de reinvestimento não consta da norma.
->
-> - Letra D: Errada; Não há requisito de vinculação nem de exportação.
->
-> 💡 Benefício a estrangeiro sem substância: privilégio.
 >
 
 > **Pegadinha provável:** Trocar alíquota máxima por mínima ou alterar o percentual de vinte por cento.
@@ -8339,56 +4979,7 @@ IV - deve ser limitada ao imposto devido no Brasil em razão dos ajustes previst
 >
 > 🪤 Trocar o lucro da controlada pelo da controladora ou o imposto brasileiro pelo estrangeiro.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os parâmetros são o lucro da controlada e o imposto devido no Brasil.
->
-> - Letra B: Errada; O lucro é o da controlada, e o imposto é o devido no Brasil.
->
-> - Letra C: Errada; O patrimônio líquido não é parâmetro, e o imposto limita-se ao dos ajustes.
->
-> - Letra D: Errada; Há também limite ligado ao imposto devido em razão dos ajustes.
->
 > 💡 Teto duplo: lucro lá fora, imposto do ajuste aqui.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A dedução, no lucro real e na base de cálculo da CSLL, das adições espontâneas de preços de transferência vinculadas a controlada no exterior deve observar, quanto à participação societária, a seguinte regra:
->
-> - A) ser integral, desde que a participação assegure o controle da entidade estrangeira.
->
-> - B) ser proporcional à participação detida na controlada no exterior.
->
-> - C) ser proporcional à participação da controlada no lucro da controladora brasileira.
->
-> - D) ser integral quando a controlada for direta e proporcional apenas quando for indireta.
->
-> - E) ser limitada à metade do percentual de participação detido na controlada no exterior.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 86** ▸ **§ 1º** ▸ **II** · Lei 12.973/2014
->
-> 📌 A dedução das adições de preços de transferência deve ser ==proporcional à participação== na controlada no exterior.
->
-> 🔑 dedução · proporcionalidade · participação societária · controlada
->
-> 🪤 Permitir dedução integral pelo simples fato de haver controle.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A dedução é proporcional, ainda que haja controle.
->
-> - Letra C: Errada; A proporção é a da participação na controlada no exterior.
->
-> - Letra D: Errada; A norma não diferencia controlada direta e indireta quanto à proporção.
->
-> - Letra E: Errada; Não há redução do percentual pela metade.
->
-> 💡 Deduz na medida da fatia.
 >
 
 > **Pegadinha provável:** Trocar o lucro da controlada pelo da controladora ou o imposto brasileiro pelo estrangeiro.
@@ -8426,56 +5017,7 @@ Parágrafo único. O Secretário da Receita Federal do Brasil do Ministério da 
 >
 > 🪤 Inverter as competências do Ministro e do Secretário.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A autorização para instituir é do Ministro da Fazenda.
->
-> - Letra B: Errada; A autorização é dada diretamente ao Ministro da Fazenda.
->
-> - Letra C: Errada; O mecanismo depende de ato da autoridade, não do contribuinte.
->
-> - Letra E: Errada; O Secretário pode determinar a aplicação a outras hipóteses.
->
 > 💡 Ministro cria, Secretário estende.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> O mecanismo de ajuste que o Ministro de Estado da Fazenda está autorizado a instituir, para fins de determinação de preços de transferência, caracteriza-se por
->
-> - A) ter prazo certo, aplicar-se à exportação e visar reduzir impactos da apreciação da moeda nacional.
->
-> - B) ter prazo indeterminado, aplicar-se à exportação e visar reduzir impactos da apreciação da moeda nacional.
->
-> - C) ter prazo certo, aplicar-se à importação e visar reduzir impactos da apreciação da moeda nacional.
->
-> - D) ter prazo certo, aplicar-se à exportação e visar reduzir impactos da depreciação da moeda nacional.
->
-> - E) ter prazo certo, aplicar-se à exportação e visar compensar os efeitos da inflação interna.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 240** · Decreto 9.580/2018
->
-> 📌 O ajuste é instituído por prazo certo, aplica-se à exportação e busca reduzir impactos da ==apreciação da moeda nacional==.
->
-> 🔑 mecanismo de ajuste · exportação · apreciação cambial · prazo certo
->
-> 🪤 Trocar exportação por importação ou apreciação por depreciação.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; O mecanismo é instituído por prazo certo.
->
-> - Letra C: Errada; O mecanismo é aplicável à exportação.
->
-> - Letra D: Errada; A finalidade se liga à apreciação da moeda nacional.
->
-> - Letra E: Errada; O objetivo é cambial, e não inflacionário.
->
-> 💡 Real forte aperta o exportador: ajuste com prazo.
 >
 
 > **Pegadinha provável:** Inverter as competências do Ministro e do Secretário.
@@ -8512,16 +5054,6 @@ DA APURAÇÃO DOS PREÇOS MÉDIOS
 > 🔑 opção · ano-calendário 2012 · preços de transferência · pessoa jurídica
 >
 > 🪤 Transformar a opção em obrigação ou deslocar o ano para 2013.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A aplicação era opcional.
->
-> - Letra B: Errada; O ano-calendário indicado é o de 2012.
->
-> - Letra D: Errada; A opção refere-se a 2012, e não ao ano seguinte.
->
-> - Letra E: Errada; O ano é 2012 e a aplicação era facultativa.
 >
 > 💡 Opção, não dever: 2012.
 >
@@ -8621,56 +5153,7 @@ Desdobramento do custo de aquisição
 >
 > 🪤 Trocar capital votante por capital total ou alterar o percentual.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; O percentual não gera presunção de controle, e o enunciado afasta o controle.
->
-> - Letra C: Errada; A presunção opera a partir de vinte por cento do capital votante.
->
-> - Letra D: Errada; Eleger a maioria dos administradores é característica do controle.
->
-> - Letra E: Errada; O percentual previsto é de vinte por cento ou mais.
->
 > 💡 Coligada: 20 ou mais no voto, sem mandar.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Para fins de avaliação de investimentos pelo patrimônio líquido, considera-se controlada a sociedade na qual a controladora
->
-> - A) tenha, somente de forma direta, direitos de sócio que garantam de modo permanente preponderância nas deliberações e eleição da maioria dos administradores.
->
-> - B) tenha, diretamente ou por outras controladas, direitos de sócio que garantam, ainda que eventualmente, preponderância nas deliberações e eleição da maioria dos administradores.
->
-> - C) detenha poder de participar nas decisões das políticas financeira ou operacional, sem, contudo, preponderar nas deliberações sociais.
->
-> - D) tenha, diretamente ou por outras controladas, direitos de sócio que garantam de modo permanente preponderância nas deliberações e eleição da maioria dos administradores.
->
-> - E) seja titular de vinte por cento ou mais do capital votante, ainda que não possa eleger a maioria dos administradores da investida.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 420** ▸ **§ 1º** · Decreto 9.580/2018
->
-> 📌 Controle exige preponderância nas deliberações e poder de eleger a maioria dos administradores, ==de modo permanente==, direta ou indiretamente.
->
-> 🔑 controlada · preponderância · permanente · administradores
->
-> 🪤 Trocar o caráter permanente por eventual ou excluir o controle indireto.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O controle também pode ser exercido por meio de outras controladas.
->
-> - Letra B: Errada; A preponderância deve ser assegurada de modo permanente.
->
-> - Letra C: Errada; Essa é a noção de influência significativa, própria das coligadas.
->
-> - Letra E: Errada; O percentual de vinte por cento presume influência significativa, não controle.
->
-> 💡 Controle: manda sempre e elege a maioria.
 >
 
 > **Pegadinha provável:** Trocar capital votante por capital total ou alterar o percentual.
@@ -8716,56 +5199,7 @@ IV - o prazo de 2 (dois) meses de que trata o inciso I do caput aplica-se aos ba
 >
 > 🪤 Permitir o diferimento do efeito ou estender o ajuste a qualquer fato corriqueiro.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; Os efeitos relevantes ocorridos no intervalo devem ser ajustados.
->
-> - Letra C: Errada; A norma manda ajustar, não exige novo balancete.
->
-> - Letra D: Errada; O ajuste recai sobre o balancete da investida.
->
-> - Letra E: Errada; O ajuste alcança efeitos relevantes de fatos extraordinários.
->
 > 💡 Defasou e houve susto relevante: ajusta.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A investidora encerra seu balanço em 31 de dezembro. Para determinar o valor de patrimônio líquido de sua coligada, poderá utilizar balanço patrimonial ou balancete de verificação da investida levantado
->
-> - A) na mesma data ou até três meses, no máximo, antes da data do balanço da investidora.
->
-> - B) na mesma data ou até dois meses, no máximo, depois da data do balanço da investidora.
->
-> - C) exclusivamente na mesma data do balanço da investidora, vedada qualquer defasagem.
->
-> - D) em qualquer data do mesmo ano-calendário, desde que auditado por auditor independente.
->
-> - E) na mesma data ou até dois meses, no máximo, antes da data do balanço da investidora.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 21** ▸ **I** · Decreto-Lei 1.598/1977
->
-> 📌 O balanço da investida pode ser da mesma data do balanço do contribuinte ou de ==até dois meses antes==.
->
-> 🔑 balanço da investida · balancete · dois meses · defasagem
->
-> 🪤 Admitir data posterior ou ampliar o prazo para três meses.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A antecedência máxima é de dois meses.
->
-> - Letra B: Errada; A defasagem admitida é anterior, não posterior.
->
-> - Letra C: Errada; Admite-se balanço levantado até dois meses antes.
->
-> - Letra D: Errada; Há limite de dois meses, sem a condição mencionada.
->
-> 💡 Dois meses, e só para trás.
 >
 
 > **Pegadinha provável:** Permitir o diferimento do efeito ou estender o ajuste a qualquer fato corriqueiro.
@@ -8813,56 +5247,7 @@ V - o valor do investimento do contribuinte será determinado por meio da aplica
 >
 > 🪤 Afirmar que a lei estrangeira dispensa ajustes ou que se aplica só a lei brasileira.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O ajuste das diferenças relevantes é exigido.
->
-> - Letra C: Errada; A apuração segue a legislação do país de domicílio.
->
-> - Letra D: Errada; Não há faculdade de escolha.
->
-> - Letra E: Errada; O ajuste se limita às diferenças relevantes.
->
 > 💡 Lei de lá, ajuste de cá no que pesa.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Constatou-se que a investida adota critérios contábeis não uniformes em relação aos da investidora. Na avaliação pelo patrimônio líquido, o contribuinte deverá
->
-> - A) ajustar o seu próprio balanço aos critérios da investida para eliminar as diferenças relevantes.
->
-> - B) ajustar o balanço ou balancete da investida para eliminar todas as diferenças, mesmo irrelevantes.
->
-> - C) ajustar o balanço ou balancete da investida para eliminar as diferenças relevantes de critérios.
->
-> - D) substituir o método do patrimônio líquido pelo custo de aquisição enquanto persistirem as diferenças.
->
-> - E) aceitar o balanço sem ajustes, desde que a investida tenha observado a lei comercial.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 423** ▸ **II** · Decreto 9.580/2018
->
-> 📌 Havendo critérios não uniformes, ajusta-se o balanço da investida para eliminar ==as diferenças relevantes==.
->
-> 🔑 critérios contábeis · uniformidade · ajustes · diferenças relevantes
->
-> 🪤 Inverter o balanço que recebe o ajuste ou exigir a eliminação de qualquer diferença.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O ajuste é feito no balanço ou balancete da investida.
->
-> - Letra B: Errada; Exige-se apenas a eliminação das diferenças relevantes.
->
-> - Letra D: Errada; A divergência se resolve por ajuste, sem troca de método.
->
-> - Letra E: Errada; A observância da lei comercial não dispensa a uniformização.
->
-> 💡 Ajusta a investida, só no que é relevante.
 >
 
 > **Pegadinha provável:** Afirmar que a lei estrangeira dispensa ajustes ou que se aplica só a lei brasileira.
@@ -8900,56 +5285,7 @@ Parágrafo único. Não serão computadas na determinação do ==lucro real== as
 >
 > 🪤 Tratar o ganho como tributável ou a perda como dedutível.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A neutralidade alcança tanto o aumento quanto a redução.
->
-> - Letra B: Errada; A redução também não é computada.
->
-> - Letra C: Errada; A contrapartida não integra a determinação do lucro real.
->
-> - Letra D: Errada; A regra não impõe essa condição.
->
 > 💡 Equivalência não soma nem subtrai no lucro real.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma pessoa jurídica brasileira registrou contrapartida de ajuste do valor de investimento em sociedade estrangeira que não funciona no País. Para a determinação do lucro real, essa contrapartida
->
-> - A) será computada, por derivar de investimento em sociedade estrangeira que não funciona no País.
->
-> - B) será computada apenas quando representar redução do valor do investimento na sociedade estrangeira.
->
-> - C) não será computada, por derivar de investimento em sociedade estrangeira que não funciona no País.
->
-> - D) não será computada somente se a sociedade estrangeira passar a funcionar no território nacional.
->
-> - E) será computada apenas quando representar aumento do valor do investimento na sociedade estrangeira.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 23** ▸ **Parágrafo único** · Decreto-Lei 1.598/1977
->
-> 📌 Contrapartidas de ajuste de investimentos em sociedades estrangeiras ==que não funcionem no País== não são computadas no lucro real.
->
-> 🔑 sociedade estrangeira · lucro real · contrapartida · exterior
->
-> 🪤 Sugerir que o fato de o investimento ser no exterior torna o ajuste tributável.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma determina justamente que não seja computada.
->
-> - Letra B: Errada; Não há exceção para a hipótese de redução.
->
-> - Letra D: Errada; A regra trata das sociedades que não funcionam no País.
->
-> - Letra E: Errada; O aumento também não é computado por essa regra.
->
-> 💡 Ajuste de fora que não funciona aqui fica fora do lucro real.
 >
 
 > **Pegadinha provável:** Tratar o ganho como tributável ou a perda como dedutível.
@@ -9029,56 +5365,7 @@ Subseção I
 >
 > 🪤 Trocar “até” por “a partir de” no recorte das operações.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O alcance é o das operações ocorridas até a data, não depois.
->
-> - Letra C: Errada; Existe um marco temporal.
->
-> - Letra D: Errada; O critério é a ocorrência da operação, não o registro.
->
-> - Letra E: Errada; O período seguinte está fora do recorte das operações alcançadas.
->
 > 💡 Operação olha para trás: ATÉ a data.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Quanto às operações ocorridas até a data-limite prevista no Regulamento do Imposto sobre a Renda, o tratamento assegurado é o de
->
-> - A) permanência da neutralidade tributária, com ajustes na base de cálculo do imposto a partir daquela data.
->
-> - B) extinção da neutralidade tributária, com tributação imediata e integral dos efeitos na data-limite.
->
-> - C) permanência da neutralidade tributária, com dispensa de quaisquer ajustes na base de cálculo do imposto.
->
-> - D) suspensão da neutralidade tributária até que a participação societária correspondente seja alienada.
->
-> - E) neutralidade tributária opcional, condicionada a requerimento prévio à administração tributária.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 618** · Decreto 9.580/2018
->
-> 📌 Para as operações ocorridas até a data-limite, ==permanece a neutralidade tributária==, com os ajustes cabíveis na base de cálculo a partir dessa data.
->
-> 🔑 neutralidade tributária · data-limite · ajustes · base de cálculo
->
-> 🪤 A banca pode afirmar que a neutralidade acabou ou que dispensa ajustes.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A neutralidade permanece, e não se extingue na data-limite.
->
-> - Letra C: Errada; Há dever de ajustar a base de cálculo.
->
-> - Letra D: Errada; Não há suspensão condicionada à alienação.
->
-> - Letra E: Errada; A norma não prevê opção nem requerimento.
->
-> 💡 Operação antiga: neutralidade fica, ajuste vem.
 >
 
 > **Pegadinha provável:** Trocar “até” por “a partir de” no recorte das operações.
@@ -9118,56 +5405,7 @@ Dos rendimentos de participações societárias
 >
 > 🪤 Atribuir a disciplina a órgão contábil ou societário.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A competência é da Receita Federal.
->
-> - Letra B: Errada; O conselho profissional não recebeu essa atribuição.
->
-> - Letra C: Errada; O contribuinte não disciplina o controle.
->
-> - Letra E: Errada; A competência não é do órgão julgador.
->
 > 💡 Subconta para o Fisco, regra do Fisco.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Ao atribuir à Secretaria da Receita Federal do Brasil competência normativa, o Regulamento do Imposto sobre a Renda refere-se à disciplina
->
-> - A) das alíquotas aplicáveis às reorganizações societárias.
->
-> - B) dos prazos de decadência relativos às operações societárias.
->
-> - C) dos critérios societários de aprovação de fusões e cisões.
->
-> - D) das hipóteses de isenção para sucessoras de pessoas jurídicas.
->
-> - E) do controle em subcontas nele previsto.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 414** · Decreto 9.580/2018
->
-> 📌 A competência atribuída à Receita Federal é a de disciplinar o ==controle em subcontas==.
->
-> 🔑 competência normativa · subcontas · regulamento · Receita Federal
->
-> 🪤 Ampliar a competência para alíquotas, prazos ou isenções.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A competência não alcança alíquotas.
->
-> - Letra B: Errada; Prazos decadenciais não são objeto dessa atribuição.
->
-> - Letra C: Errada; Matéria societária não é objeto dessa atribuição.
->
-> - Letra D: Errada; A atribuição não permite criar isenções.
->
-> 💡 A Receita detalha a SUBCONTA.
 >
 
 > **Pegadinha provável:** Atribuir a disciplina a órgão contábil ou societário.
@@ -9247,85 +5485,22 @@ Na ==retenção na fonte==, quem paga desconta o tributo e o recolhe. Os pagamen
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — FGV / 2025**
+> **Como já foi cobrado — CEBRASPE / 2025**
 >
-> No que cerce da possibilidade de retenção de tributos nos pagamentos realizados por órgãos da Administração Pública direta, autarquias, fundações, empresas públicas e sociedades de economia mista, avalie as afirmativas a seguir e assinale (V) para verdadeira e (F) para falsa. ( ) A retenção de tributos nos pagamentos efetuados pelos órgãos da Administração Pública direta fortalece a arrecadação ao antecipar recursos ao erário. ( ) A retenção de tributos nos pagamentos efetuados pelos órgãos da Administração Pública direta reduz riscos de sonegação e inadimplência. ( ) A retenção de tributos nos pagamentos efetuados pelos órgãos da Administração Pública direta viabiliza o cumprimento correto e tempestivo das obrigações tributárias, bem como a elevação da eficiência na fiscalização. ( ) A antecipação do recolhimento dos impostos sobre serviços, bens e contribuições sociais diretamente pela fonte pagadora promove o desequilíbrio fiscal, pois os gestores públicos antecipam os gastos em virtude da baixa disciplina na gestão das despesas. As afirmativas são, respectivamente,
+> No que concerne ao regime de tributação da CSLL, da COFINS e da contribuição para o PIS/PASEP, julgue o item a seguir. Os valores retidos não serão considerados como antecipação do que for devido pelo contribuinte que sofreu a retenção, em relação às respectivas contribuições.
 >
-> - A) V – V – V – F.
->
-> - B) F – V – V – F.
->
-> - C) V – F – V – F.
->
-> - D) V – V – F – F.
->
-> - E) F – F – V – F.
->
-> **Gabarito:** A
+> **Gabarito:** Errado
 >
 > **Resolução**
 >
-> ⚖️ **Art. 64** · Lei 9.430/1996
+> ⚖️ **Art. 64** ▸ **§ 3º** · Lei 9.430/1996
 >
-> 📌 Retenção por órgãos públicos antecipa receita, reduz sonegação e melhora a fiscalização, e não ~~promove desequilíbrio fiscal~~: a sequência é ==V, V, V, F==.
+> 📌 Os valores retidos são considerados ==antecipação== do devido pelo contribuinte, e não o ~~contrário~~ disso, em relação às respectivas contribuições.
 >
-> 🔑 retenção de tributos · sonegação · fiscalização · desequilíbrio fiscal
+> 🔑 valores retidos · antecipação · contribuinte · contribuições
 >
-> 🪤 A última afirmativa parte de um fato verdadeiro, a antecipação pela fonte, para chegar a uma conclusão falsa.
+> 💡 Retenção = antecipação.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; nega que a antecipação fortaleça a arrecadação, o que é verdadeiro.
->
-> - Letra C: Errada; nega a redução de sonegação e inadimplência, efeito próprio da retenção.
->
-> - Letra D: Errada; nega o ganho de cumprimento tempestivo e de eficiência na fiscalização.
->
-> - Letra E: Errada; rejeita as duas primeiras afirmativas, que são verdadeiras.
->
-> 💡 Retenção na fonte antecipa caixa e facilita o controle.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Em relação ao tratamento dos valores retidos, de acordo com a Instrução Normativa RFB nº 1234/2012, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) O valor do imposto e das contribuições sociais retidos será considerado como antecipação do que for devido pelo contribuinte em relação ao mesmo imposto e às mesmas contribuições e poderá ser compensado ou deduzido pelo contribuinte que sofreu a retenção, de acordo com determinadas regras. ( ) O valor retido relativo ao IR somente poderá ser deduzido do valor do imposto apurado no próprio mês da retenção, portanto, na hipótese em que o valor do IR retido na fonte seja superior ao devido, a diferença não poderá ser compensada. ( ) Os valores retidos na fonte a título de CSLL, Contribuição para o PIS/Pasep e COFINS somente poderão ser deduzidos com o que for devido em relação à mesma espécie de contribuição e no mês de apuração a que se refere a retenção, sendo que os valores retidos na fonte a título de CSLL, contribuição para o PIS/Pasep e COFINS que excederem ao valor da respectiva contribuição a pagar no mesmo mês de apuração, poderão ser restituídos ou compensados com débitos relativos a outros tributos administrados pela Receita Federal do Brasil. As afirmativas são, respectivamente,
->
-> - A) V – V – V.
->
-> - B) V – F – V.
->
-> - C) V – F – F.
->
-> - D) F – V – V.
->
-> - E) F – V – F.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 64** · Lei 9.430/1996
->
-> 📌 Retidos são antecipação; excesso de IR não se perde, e excedente de contribuições pode ser restituído ou compensado: sequência ==V, F, V==, e não ~~todas verdadeiras~~.
->
-> 🔑 antecipação · compensado · mês de apuração · restituídos
->
-> 🪤 A terceira afirmativa começa restritiva, mas a ressalva sobre o excedente a completa corretamente.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; considera verdadeira a vedação de compensar o IR retido a maior.
->
-> - Letra C: Errada; rejeita a regra de dedução e de aproveitamento do excedente das contribuições, que é correta.
->
-> - Letra D: Errada; nega a natureza de antecipação dos valores retidos e aceita a vedação sobre o IR.
->
-> - Letra E: Errada; inverte o julgamento das três afirmativas.
->
-> 💡 Retido é antecipação: sobrou, não se perde.
->
-
-> **Pegadinha provável:** A última afirmativa parte de um fato verdadeiro, a antecipação pela fonte, para chegar a uma conclusão falsa.
 
 **Art. 32 · Lei 10.833**
 
@@ -9361,23 +5536,6 @@ II - aos estaleiros navais brasileiros nas atividades de conservação, moderniz
 > 🪤 A dispensa total é para empresas estrangeiras; não confunda com o transporte internacional feito por empresas nacionais.
 >
 > 💡 Estrangeira transportando valores: nada se retém.
->
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Julgue o item a seguir, referente à CSLL, à contribuição ao PIS/PASEP e à COFINS. Não será exigida retenção de CSLL, COFINS e PIS/PASEP na hipótese de pagamentos efetuados às cooperativas em geral, em relação aos atos cooperados.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 32** · Lei 10.833/2003
->
-> 📌 Nos pagamentos a cooperativas por atos cooperados, a dispensa alcança ==apenas a CSLL==, e não ~~COFINS e PIS/PASEP~~.
->
-> 🔑 cooperativas · atos cooperados · CSLL · retenção
->
-> 💡 Cooperativa e ato cooperado: livra a CSLL.
 >
 
 > **Pegadinha provável:** A dispensa total é para empresas estrangeiras; não confunda com o transporte internacional feito por empresas nacionais.
@@ -9416,25 +5574,6 @@ II - os demais rendimentos percebidos por pessoas físicas, que não estejam suj
 > 💡 Mesmo mês e mesma fonte: soma tudo e abate o já retido.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Em relação ao imposto de renda retido na fonte (IRRF), julgue o item a seguir. O imposto incidente sobre os rendimentos do trabalho assalariado, pagos ou creditados por pessoas físicas ou jurídicas, e os demais rendimentos percebidos por pessoas físicas que não estejam sujeitos à tributação exclusiva na fonte, pagos ou creditados por pessoas jurídicas, será retido por ocasião de cada pagamento no mês.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 7º** ▸ **§ 1º** · Lei 7.713/1988
->
-> 📌 O imposto sobre salários e demais rendimentos sujeitos à retenção é retido ==por ocasião de cada pagamento== no mês.
->
-> 🔑 IRRF · trabalho assalariado · cada pagamento · tributação exclusiva
->
-> 🪤 Havendo vários pagamentos no mês, a retenção ocorre em cada um, sem esperar o fechamento mensal.
->
-> 💡 Pagou, reteve.
->
-
 > **Pegadinha provável:** Cada pagamento não é tributado isoladamente, mesmo que tenha natureza diferente.
 
 **Art. 720 · Decreto 9.580**
@@ -9453,47 +5592,6 @@ II - os demais rendimentos percebidos por pessoas físicas, que não estejam suj
 
 § 6º Os pagamentos efetuados às pessoas jurídicas optantes pelo ==Simples Nacional== não ficam sujeitos ao desconto do imposto sobre a renda de que trata este artigo ( Lei Complementar nº 123, de 2006, art. 13 ).
 
-
-> **Como já foi cobrado — FGV / 2026**
->
-> A Declaração do Imposto sobre a Renda Retido na Fonte (DIRF) é utilizada pela Receita Federal para identificar valores de IRRF e contribuições incidentes sobre pagamentos realizados durante o ano-calendário. Em auditoria interna, a AMAZUL revisou as situações em que determinadas entidades devem prestar informações referentes à retenção sobre pagamentos efetuados a pessoas jurídicas pelo fornecimento de bens ou serviços. Considerando o que estabelece a legislação, assinale a entidade que está obrigada a prestar essas informações na DIRF.
->
-> - A) Organizações da Sociedade Civil.
->
-> - B) Autarquias e fundações da Administração Pública Federal.
->
-> - C) Organizações privadas com fins lucrativos.
->
-> - D) Microempresas optantes pelo Simples Nacional.
->
-> - E) Estabelecimentos empresariais locais que mantenham contratos de fornecimento contínuo.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 720** · Decreto 9.580/2018
->
-> 📌 Devem informar na DIRF as retenções feitas as ==autarquias e fundações== da ==Administração Pública Federal==, e não ~~entidades privadas quaisquer~~.
->
-> 🔑 DIRF · autarquias e fundações · Administração Pública Federal · retenção
->
-> ⚠️ A DIRF foi substituída pelo eSocial e pela EFD-Reinf para fatos ocorridos a partir de 2025.
->
-> 🪤 A obrigação citada decorre da retenção especial sobre fornecimento de bens e serviços, própria de entidades públicas.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; organizações da sociedade civil não são sujeitas a essa retenção especial como fontes pagadoras.
->
-> - Letra C: Errada; empresas privadas não aplicam a retenção própria dos entes públicos federais.
->
-> - Letra D: Errada; o porte e a opção pelo Simples não atraem essa obrigação.
->
-> - Letra E: Errada; manter contrato de fornecimento contínuo não torna a empresa responsável por essa retenção.
->
-> 💡 Quem retém pela regra federal é quem informa.
->
 
 > **Como já foi cobrado — CEBRASPE / 2021**
 >
@@ -9519,18 +5617,10 @@ II - os demais rendimentos percebidos por pessoas físicas, que não estejam suj
 >
 > 🪤 O lucro real sugere usar as alíquotas não cumulativas de PIS e Cofins, que não valem para a retenção.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; usa IR de 1,2% e alíquotas não cumulativas de Cofins e PIS.
->
-> - Letra B: Errada; a empresa é do lucro real, e não do Simples Nacional.
->
-> - Letra D: Errada; o IR sobre serviço de manutenção é de 4,8%, e não de 1,2%.
->
 > 💡 Serviço: 9,45% no total.
 >
 
-> **Pegadinha provável:** A obrigação citada decorre da retenção especial sobre fornecimento de bens e serviços, própria de entidades públicas.
+> **Pegadinha provável:** O lucro real sugere usar as alíquotas não cumulativas de PIS e Cofins, que não valem para a retenção.
 
 **Art. 35 · Lei 10.833**
 
@@ -9554,100 +5644,9 @@ II - os demais rendimentos percebidos por pessoas físicas, que não estejam suj
 > 💡 Retenção entre empresas: fim do segundo decêndio.
 >
 
-**Art. 14 · LC 123**
-
-**Art. 14.** Consideram-se isentos do imposto de renda, na fonte e na declaração de ajuste do beneficiário, os valores efetivamente pagos ou distribuídos ao titular ou sócio da microempresa ou empresa de pequeno porte optante pelo ==Simples Nacional==, salvo os que corresponderem a pró-labore, aluguéis ou serviços prestados.
-
-§ 1º A isenção de que trata o caput deste artigo fica limitada ao valor resultante da aplicação dos percentuais de que trata o art. 15 da Lei nº 9.249, de 26 de dezembro de 1995, sobre a receita bruta mensal, no caso de ==antecipação== de fonte, ou da receita bruta total anual, tratando-se de declaração de ajuste, subtraído do valor devido na forma do ==Simples Nacional== no período.
-
-§ 2º O disposto no § 1º deste artigo não se aplica na hipótese de a pessoa jurídica manter escrituração contábil e evidenciar lucro superior àquele limite.
-
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Em relação ao imposto de renda retido na fonte (IRRF), julgue o item a seguir. Não são isentos do IRRF e da declaração de ajuste anual do beneficiário os valores efetivamente pagos ou distribuídos ao titular ou sócio de média empresa ou empresa de pequeno porte optante do Simples Nacional, salvo os que corresponderem a pró-labore, aluguéis ou serviços prestados.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 14** · LC 123/2006
->
-> 📌 Lucros distribuídos a sócio de ==microempresa== ou empresa de pequeno porte do Simples ==são isentos== de IRRF e no ajuste, salvo pró-labore, aluguéis ou serviços; ~~não são isentos~~.
->
-> 🔑 IRRF · Simples Nacional · pró-labore · isentos
->
-> ⚠️ A partir de 2026, há retenção sobre lucros e dividendos de valor elevado. A Receita a aplica também ao Simples, com controvérsia judicial. O enunciado ainda troca microempresa por média empresa.
->
-> 💡 Lucro do Simples é isento; pró-labore, aluguel e serviço são tributados.
->
-
-**Art. 987 · Decreto 9.580**
-
-**Art. 987.** As pessoas físicas ou jurídicas que efetuarem pagamentos com ==retenção== do imposto sobre a renda na fonte deverão fornecer a pessoa física ou jurídica beneficiária, na forma e nas condições estabelecidas pela Secretaria da Receita Federal do Brasil do Ministério da Fazenda, documento comprobatório, com indicação da natureza e do montante do pagamento, das deduções e do imposto sobre a renda retido no ano-calendário anterior, quando for o caso (Lei nº 8.981, de 1995, art. 86, caput ; e Lei nº 9.779, de 1999, art. 16) .
-
-Parágrafo único. O órgão gestor de mão de obra fica responsável por fornecer aos trabalhadores portuários avulsos, inclusive àqueles pertencentes à categoria dos arrumadores, o comprovante de rendimentos de que trata o caput ( Medida Provisória nº 2.158-35, de 2001, art. 65, caput e § 2º ).
-
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Em relação à retenção e ao recolhimento de tributos incidentes sobre bens e serviços, julgue o item a seguir. É dever do órgão público federal, na qualidade de fonte pagadora, fornecer à pessoa jurídica beneficiária do pagamento o comprovante anual de retenção, para fins de ajuste anual ou dedução dos tributos antecipados.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 987** · Decreto 9.580/2018
->
-> 📌 O órgão público federal que retém tributos deve fornecer à beneficiária o ==comprovante anual de retenção==.
->
-> 🔑 órgão público federal · fonte pagadora · comprovante anual de retenção
->
-> 🪤 A obrigação de reter vem acompanhada do dever de comprovar, para que a empresa possa deduzir o que foi antecipado.
->
-> 💡 Reteve, tem de comprovar.
->
-
-> **Pegadinha provável:** A obrigação de reter vem acompanhada do dever de comprovar, para que a empresa possa deduzir o que foi antecipado.
-
-**Art. 30 · Lei 10.833**
-
-**Art. 30.** Os pagamentos efetuados pelas pessoas jurídicas a outras pessoas jurídicas de direito privado, pela prestação de serviços de limpeza, conservação, manutenção, segurança, vigilância, transporte de valores e locação de mão-de-obra, pela prestação de serviços de assessoria creditícia, mercadológica, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, bem como pela remuneração de serviços profissionais, estão sujeitos a ==retenção== na fonte da Contribuição Social sobre o Lucro Líquido - ==CSLL==, da ==COFINS== e da contribuição para o PIS/PASEP. (Vide Medida Provisória nº 232, 2004)
-
-§ 1º O disposto neste artigo aplica-se inclusive aos pagamentos efetuados por:
-
-I - associações, inclusive entidades sindicais, federações, confederações, centrais sindicais e serviços sociais autônomos;
-
-II - sociedades simples, inclusive sociedades cooperativas;
-
-III - fundações de direito privado; ou
-
-IV - condomínios edilícios.
-
-§ 2º Não estão obrigadas a efetuar a ==retenção== a que se refere o caput as pessoas jurídicas optantes pelo SIMPLES.
-
-§ 3º As retenções de que trata o caput serão efetuadas sem prejuízo da ==retenção== do imposto de renda na fonte das pessoas jurídicas sujeitas a alíquotas específicas previstas na legislação do imposto de renda.
-
-§ 4º (Vide Medida Provisória nº 232, 2004)
-
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Julgue o item a seguir, referente à CSLL, à contribuição ao PIS/PASEP e à COFINS. Os pagamentos efetuados por pessoas jurídicas de direito privado a outras pessoas jurídicas de direito privado em virtude de licenciamento ou cessão de uso de software sem que o contrato estabeleça a prestação do serviço de programação estão sujeitos à retenção na fonte de CSLL, PIS/PASEP e COFINS.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 30** · Lei 10.833/2003
->
-> 📌 O licenciamento ou a cessão de uso de software, sem serviço de programação contratado, ==não sofre== a retenção das contribuições, pois ~~estão sujeitos~~ a ela os serviços.
->
-> 🔑 software · licenciamento · programação · retenção na fonte
->
-> 💡 Só licença, sem serviço, não retém.
->
-
+- **Art. 14 · LC 123** — Consideram-se isentos do imposto de renda, na fonte e na declaração de ajuste do beneficiário, os valores efetivamente pagos ou distribuídos ao titula… (1 questão)
+- **Art. 987 · Decreto 9.580** — As pessoas físicas ou jurídicas que efetuarem pagamentos com retenção do imposto sobre a renda na fonte deverão fornecer a pessoa física ou jurídica b… (1 questão)
+- **Art. 30 · Lei 10.833** — Os pagamentos efetuados pelas pessoas jurídicas a outras pessoas jurídicas de direito privado, pela prestação de serviços de limpeza, conservação, man… (1 questão)
 **Palavras-chave:** retenção · csll · irrf · simples nacional · nota fiscal · antecipação · cofins · sem fins lucrativos
 
 **O que a banca cobra**
@@ -9740,56 +5739,7 @@ II - o direito de alterar o regime adotado na forma prevista no inciso I, no dec
 >
 > 🪤 A banca pode trocar o Poder Executivo federal por outro sujeito ou inventar um percentual fixo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O percentual não é definido pelo contribuinte.
->
-> - Letra B: Errada; A definição não cabe ao Senado Federal.
->
-> - Letra D: Errada; O critério é percentual, e não o resultado da empresa.
->
-> - Letra E: Errada; Não há comparação com índice contratual de preços.
->
 > 💡 Quem diz o que é oscilação elevada é o Executivo.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A empresa Beta exerceu regularmente, em janeiro, a opção pelo regime de competência para as variações cambiais. Em agosto do mesmo ano, pretende alterar o regime adotado. Essa alteração
->
-> - A) somente é permitida se ocorrer elevada oscilação da taxa de câmbio.
->
-> - B) é livre, desde que comunicada ao Fisco até o mês de dezembro.
->
-> - C) é vedada em qualquer hipótese até o encerramento do ano-calendário.
->
-> - D) é permitida caso a empresa apure prejuízo fiscal no período.
->
-> - E) é permitida uma única vez, ao fim de qualquer trimestre, independentemente do câmbio.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 407** ▸ **§ 4º** ▸ **II** · Decreto 9.580/2018
->
-> 📌 No decorrer do ano-calendário, o direito de alterar o regime é ==restrito às hipóteses de elevada oscilação da taxa de câmbio==.
->
-> 🔑 alteração de regime · oscilação cambial · janeiro · exceção
->
-> 🪤 A banca costuma afirmar que a alteração é totalmente vedada ou totalmente livre durante o ano.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; No curso do ano a alteração não é livre, pois depende de elevada oscilação cambial.
->
-> - Letra C: Errada; Existe exceção para o caso de elevada oscilação da taxa de câmbio.
->
-> - Letra D: Errada; O resultado fiscal da empresa não é condição para alterar o regime.
->
-> - Letra E: Errada; Não há previsão de alteração trimestral desvinculada da oscilação cambial.
->
-> 💡 Mudar no meio do ano, só com câmbio em disparada.
 >
 
 > **Pegadinha provável:** A banca pode trocar o Poder Executivo federal por outro sujeito ou inventar um percentual fixo.
@@ -9835,56 +5785,7 @@ II - o direito de alterar o regime adotado na forma prevista no inciso I, no dec
 >
 > 🪤 A banca estende à importação a faculdade de escolher entre custo e despesa.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Fora da importação, a empresa pode optar por deduzir como despesa.
->
-> - Letra B: Errada; Há a faculdade de registro como custo e a obrigação de ativar os da importação.
->
-> - Letra C: Errada; Os impostos pagos na importação são obrigatoriamente acrescidos ao custo.
->
-> - Letra D: Errada; A alternativa inverte o tratamento das aquisições internas e das importações.
->
 > 💡 Comprou aqui, escolhe; importou, ativa.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma pessoa jurídica registrou contabilmente, pelo regime de competência, a despesa de CSLL do período. Na determinação do lucro real, o valor dessa contribuição
->
-> - A) não poderá ser deduzido.
->
-> - B) poderá ser deduzido no período de competência a que se referir.
->
-> - C) poderá ser deduzido somente no período em que for efetivamente pago.
->
-> - D) poderá ser deduzido se não houver depósito judicial nem suspensão de exigibilidade.
->
-> - E) poderá ser deduzido como custo de aquisição ou como despesa, a critério da empresa.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 352** ▸ **§ 6º** · Decreto 9.580/2018
->
-> 📌 Apesar de os tributos serem em regra dedutíveis por competência, o valor da CSLL ==não poderá ser deduzido== para determinar o lucro real.
->
-> 🔑 CSLL · indedutibilidade · lucro real · exceção
->
-> 🪤 A banca induz o candidato a aplicar à CSLL a regra geral de dedução por competência.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A regra geral da competência não alcança a CSLL, cuja dedução é vedada.
->
-> - Letra C: Errada; A vedação não é afastada pelo pagamento.
->
-> - Letra D: Errada; A vedação da CSLL independe de depósito ou suspensão.
->
-> - Letra E: Errada; Essa faculdade se refere a impostos na aquisição de certos bens, não à CSLL.
->
-> 💡 CSLL entra na contabilidade, mas não sai do lucro real.
 >
 
 > **Pegadinha provável:** A banca estende à importação a faculdade de escolher entre custo e despesa.
@@ -9921,16 +5822,6 @@ Variações passivas em função de índices ou coeficientes
 > 🔑 variação monetária · índice contratual · competência · lucro operacional
 >
 > 🪤 A banca tende a estender às variações por índices a regra de liquidação própria das variações cambiais.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Para variações por índices ou coeficientes, a inclusão não aguarda o recebimento.
->
-> - Letra B: Errada; Essa lógica de opção se refere às variações cambiais, não às decorrentes de índices.
->
-> - Letra D: Errada; A regra alcança índices aplicáveis por disposição legal ou contratual.
->
-> - Letra E: Errada; Não há opção de regime para as variações por índices contratuais.
 >
 > 💡 Índice corre no tempo (competência); câmbio espera liquidar.
 >
@@ -9979,16 +5870,6 @@ Variações passivas em função de índices ou coeficientes
 > 🔑 exigibilidade suspensa · liminar · depósito judicial · dedutibilidade
 >
 > 🪤 A banca sugere que o depósito judicial equivale a pagamento e autoriza a dedução.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O depósito judicial não restabelece a dedutibilidade quando a exigibilidade está suspensa.
->
-> - Letra C: Errada; A regra da competência não se aplica a tributos com exigibilidade suspensa pela liminar.
->
-> - Letra D: Errada; A vedação se aplica haja ou não depósito.
->
-> - Letra E: Errada; Não há previsão de dedução fracionada.
 >
 > 💡 Suspenso não deduz, com ou sem depósito.
 >
@@ -10082,56 +5963,7 @@ Da apuração anual do imposto sobre a renda
 >
 > 🪤 A banca troca o encerramento da liquidação pelo seu início ou pelo fim do trimestre.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O marco é o encerramento da liquidação, e não o seu início.
->
-> - Letra B: Errada; Na extinção a apuração não aguarda o fim do trimestre.
->
-> - Letra C: Errada; A extinção não posterga a apuração para o fim do ano-calendário.
->
-> - Letra D: Errada; A norma não antecipa a apuração para o mês anterior.
->
 > 💡 Acabou a liquidação, apura na hora.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> De acordo com o Regulamento do Imposto sobre a Renda, os períodos de apuração trimestrais do imposto das pessoas jurídicas encerram-se, em cada ano-calendário, nos dias
->
-> - A) 31 de janeiro, 30 de abril, 31 de julho e 31 de outubro.
->
-> - B) 31 de março, 30 de junho, 30 de setembro e 31 de dezembro.
->
-> - C) 30 de abril, 31 de julho, 31 de outubro e 31 de janeiro.
->
-> - D) 28 de fevereiro, 31 de maio, 31 de agosto e 30 de novembro.
->
-> - E) 31 de março, 30 de junho, 30 de setembro e 30 de novembro.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 217** · Decreto 9.580/2018
->
-> 📌 Os períodos de apuração trimestrais encerram-se em 31 de março, 30 de junho, 30 de setembro e ==31 de dezembro== de cada ano-calendário.
->
-> 🔑 IRPJ · apuração trimestral · encerramento · ano-calendário
->
-> 🪤 A banca desloca uma ou mais datas de encerramento para meses que não fecham o trimestre civil.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; As datas estão deslocadas em relação aos encerramentos previstos na norma.
->
-> - Letra C: Errada; Os trimestres da norma não terminam no mês seguinte ao fim de cada trimestre civil.
->
-> - Letra D: Errada; A norma não antecipa em um mês o fim de cada trimestre.
->
-> - Letra E: Errada; O último período encerra-se em 31 de dezembro, e não em 30 de novembro.
->
-> 💡 Trimestre do IRPJ é trimestre civil: março, junho, setembro, dezembro.
 >
 
 > **Pegadinha provável:** A banca troca o encerramento da liquidação pelo seu início ou pelo fim do trimestre.
@@ -10173,56 +6005,7 @@ Da transformação e da continuação
 >
 > 🪤 A banca troca a apuração em 31 de dezembro por doze meses contados do início da atividade.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A opção alcança os meses desde o início da atividade.
->
-> - Letra C: Errada; Na opção pela estimativa o lucro real é apurado em 31 de dezembro.
->
-> - Letra D: Errada; O pagamento por estimativa é feito em cada mês.
->
-> - Letra E: Errada; A apuração ocorre em 31 de dezembro, e não após doze meses de atividade.
->
 > 💡 Paga mês a mês, acerta no réveillon.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A empresa Beta foi constituída e iniciou suas atividades em 10 de fevereiro, submetendo-se à apuração trimestral. O período de apuração da primeira incidência do imposto sobre a renda compreenderá o prazo de
->
-> - A) 1º de janeiro a 31 de março.
->
-> - B) 10 de fevereiro a 31 de março.
->
-> - C) 10 de fevereiro a 9 de maio.
->
-> - D) 10 de fevereiro a 31 de dezembro.
->
-> - E) 10 de fevereiro a 30 de junho.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 230** · Decreto 9.580/2018
->
-> 📌 A primeira apuração após a constituição vai do início da atividade até o ==último dia do trimestre==.
->
-> 🔑 constituição · início da atividade · primeiro período · trimestre
->
-> 🪤 A banca conta três meses cheios a partir do início ou recua o começo para 1º de janeiro.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O primeiro período começa no início da atividade, e não no início do trimestre.
->
-> - Letra C: Errada; O período não soma três meses a partir do início; termina no último dia do trimestre.
->
-> - Letra D: Errada; Na apuração trimestral o primeiro período termina no fim do trimestre.
->
-> - Letra E: Errada; O trimestre incompleto não é agregado ao trimestre seguinte.
->
-> 💡 Começa quando abre, termina quando o trimestre fecha.
 >
 
 > **Pegadinha provável:** A banca troca a apuração em 31 de dezembro por doze meses contados do início da atividade.
@@ -10268,16 +6051,6 @@ Da transformação e da continuação
 >
 > 🪤 A imunidade da instituição de educação pressupõe serviços à disposição da população em geral.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o atendimento restrito a um grupo afasta a imunidade da instituição de educação.
->
-> - Letra C: Errada; a aplicação dos recursos é exigida, mas o benefício é isenção e não imunidade.
->
-> - Letra D: Errada; a falta de finalidade lucrativa não gera, por si só, não incidência.
->
-> - Letra E: Errada; o superávit é permitido se aplicado integralmente nos objetivos sociais.
->
 > 💡 Grupo restrito: isenção. População em geral: imunidade.
 >
 
@@ -10313,16 +6086,6 @@ Da transformação e da continuação
 > 🔑 lucro presumido · período de apuração · trimestre · IRPJ
 >
 > 🪤 A banca leva para o lucro presumido a sistemática anual com pagamentos mensais do lucro real.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; No lucro presumido os períodos são trimestrais, e não mensais.
->
-> - Letra B: Errada; O lucro presumido não é determinado em período anual.
->
-> - Letra D: Errada; Não há período semestral previsto para o lucro presumido.
->
-> - Letra E: Errada; Pagamento mensal com apuração anual é opção ligada ao lucro real.
 >
 > 💡 Presumido é sempre de três em três.
 >
@@ -10381,16 +6144,6 @@ Da transformação e da continuação
 > 🔑 base de cálculo · apuração mensal · fato gerador · ajuste
 >
 > 🪤 A banca apresenta a determinação mensal como definitiva, omitindo o ajuste.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O texto ressalva expressamente o ajuste.
->
-> - Letra B: Errada; Para os fatos geradores de cada mês a base é determinada mensalmente.
->
-> - Letra C: Errada; A periodicidade indicada no texto é mensal, e não semestral.
->
-> - Letra D: Errada; O texto não condiciona o ajuste a essa opção.
 >
 > 💡 Mês calcula, ajuste confere.
 >
@@ -10503,56 +6256,7 @@ V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emen
 >
 > 🪤 Confundir elaboração integrada com gestão unificada dos recursos.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A elaboração é integrada, e não separada.
->
-> - Letra B: Errada; Cada área conserva a gestão dos próprios recursos.
->
-> - Letra C: Errada; A responsabilidade é conjunta das três áreas.
->
-> - Letra E: Errada; A educação não integra o trio da seguridade, que inclui a assistência social.
->
 > 💡 Orçamento junto, cofre de cada um.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A contribuição social destinada à seguridade social que incide sobre o lucro tem, no desenho constitucional, como sujeitos passivos
->
-> - A) o trabalhador e os demais segurados da previdência social, com alíquotas progressivas.
->
-> - B) o empregador, a empresa e a entidade a ela equiparada na forma da lei.
->
-> - C) o importador de bens ou serviços do exterior e quem a lei a ele equiparar.
->
-> - D) somente o empregador que mantenha empregados com vínculo formal de trabalho.
->
-> - E) os Estados, o Distrito Federal e os Municípios, mediante receitas de seus orçamentos.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 195** ▸ **I** ▸ **c** · CF/88
->
-> 📌 A contribuição sobre o lucro é devida pelo ==empregador, pela empresa e pela entidade a ela equiparada na forma da lei==.
->
-> 🔑 seguridade social · lucro · empresa · sujeito passivo
->
-> 🪤 A banca tende a misturar os sujeitos das diferentes fontes de custeio da seguridade.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Esse grupo tem contribuição própria, que não é a incidente sobre o lucro.
->
-> - Letra C: Errada; O importador é uma fonte de custeio distinta da que incide sobre o lucro.
->
-> - Letra D: Errada; A previsão alcança também a empresa e a entidade equiparada, sem exigir vínculo formal.
->
-> - Letra E: Errada; Os entes participam com recursos orçamentários, não como contribuintes sobre o lucro.
->
-> 💡 Folha, faturamento e lucro: a tríade de quem emprega.
 >
 
 > **Pegadinha provável:** Confundir elaboração integrada com gestão unificada dos recursos.
@@ -10600,56 +6304,7 @@ V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emen
 >
 > 🪤 Tratar a não incidência constitucional como benefício dependente de lei.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A regra é de não incidência, e não de redução de alíquota.
->
-> - Letra C: Errada; A não incidência decorre da Constituição e não depende de autorização legal.
->
-> - Letra D: Errada; O texto não restringe a regra aos serviços.
->
-> - Letra E: Errada; A incidência é prevista para a importação, enquanto a exportação é desonerada.
->
 > 💡 Exportou, a receita escapou; importou, a contribuição chegou.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Caso uma contribuição social incidente na importação adote alíquota ad valorem, a base a ser considerada, segundo a Constituição, é
->
-> - A) o faturamento do importador.
->
-> - B) a receita bruta do importador.
->
-> - C) o lucro apurado na revenda.
->
-> - D) a unidade de medida adotada.
->
-> - E) o valor aduaneiro.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 149** ▸ **§ 2º** ▸ **III** ▸ **a** · CF/88
->
-> 📌 Na importação, a alíquota ad valorem das contribuições sociais e de intervenção tem por base ==o valor aduaneiro==.
->
-> 🔑 ad valorem · importação · valor aduaneiro · base de cálculo
->
-> 🪤 Oferecer faturamento ou receita bruta como base também para a importação.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O faturamento é base geral, mas a importação tem base própria indicada no texto.
->
-> - Letra B: Errada; A receita bruta não é a base indicada para a importação.
->
-> - Letra C: Errada; O lucro na revenda não figura entre as bases dessa alíquota.
->
-> - Letra D: Errada; A unidade de medida se relaciona à alíquota específica, não à ad valorem.
->
-> 💡 Importação ad valorem: olhe para a aduana.
 >
 
 > **Pegadinha provável:** Tratar a não incidência constitucional como benefício dependente de lei.
@@ -10706,16 +6361,6 @@ c ) o resultado do período-base, apurado com observância da legislação comer
 > 🔑 exclusão · Provisão para contingências · patrimônio líquido · Dividendos
 >
 > 🪤 A provisão reduz o lucro contábil, mas é indedutível e volta como adição.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a provisão para contingências é adição, não exclusão.
->
-> - Letra B: Errada; inclui a provisão, que é adicionada, e omite os dividendos.
->
-> - Letra C: Errada; inclui a provisão e omite o resultado positivo da equivalência.
->
-> - Letra E: Errada; a provisão para contingências não pode ser excluída.
 >
 > 💡 Receita já tributada na investida sai; provisão volta.
 >
@@ -10824,56 +6469,7 @@ c ) o resultado do período-base, apurado com observância da legislação comer
 >
 > 🪤 Inverter o momento, dizendo que o resultado é apurado depois da provisão para o imposto de renda.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O resultado é tomado antes da provisão, e não depois.
->
-> - Letra C: Errada; A regra geral parte do resultado, e não da receita bruta.
->
-> - Letra D: Errada; A base não depende de distribuição de lucros.
->
-> - Letra E: Errada; O patrimônio líquido não é a base da contribuição.
->
 > 💡 CSLL olha o resultado ANTES do IR.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A sociedade Alfa foi incorporada em agosto por outra pessoa jurídica. De acordo com a Lei nº 7.689/1988, a base de cálculo da contribuição social, nesse caso, é o resultado
->
-> - A) apurado em 31 de dezembro do ano em que ocorreu a incorporação.
->
-> - B) apurado em 31 de dezembro do ano anterior ao da incorporação.
->
-> - C) estimado pela média dos resultados dos três últimos exercícios.
->
-> - D) apurado no respectivo balanço levantado em razão da incorporação.
->
-> - E) correspondente à receita bruta acumulada até a data da incorporação.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 2º** ▸ **§ 1º** ▸ **b** · Lei 7.689/1988
->
-> 📌 Na incorporação, fusão, cisão ou encerramento de atividades, a base de cálculo é o ==resultado apurado no respectivo balanço==.
->
-> 🔑 incorporação · fusão · cisão · balanço
->
-> 🪤 Fazer o candidato esperar o dia 31 de dezembro mesmo havendo evento societário.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Na incorporação não se aguarda o fim do ano.
->
-> - Letra B: Errada; O resultado do ano anterior não substitui o do balanço do evento.
->
-> - Letra C: Errada; A lei não prevê média de exercícios anteriores.
->
-> - Letra E: Errada; A regra para o evento é o resultado do balanço, e não a receita bruta.
->
-> 💡 Evento societário pede balanço próprio.
 >
 
 > **Pegadinha provável:** Inverter o momento, dizendo que o resultado é apurado depois da provisão para o imposto de renda.
@@ -10925,56 +6521,7 @@ d) dos rendimentos produzidos por aplicações financeiras de renda fixa.
 >
 > 🪤 Aplicar o percentual só à receita bruta, deixando os demais ganhos fora ou somados integralmente.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O somatório inclui também outras receitas, ganhos e rendimentos.
->
-> - Letra B: Errada; O percentual dessa regra geral é de dez por cento.
->
-> - Letra D: Errada; Aplica-se apenas o percentual de dez por cento ao somatório.
->
-> - Letra E: Errada; O percentual incide sobre todo o somatório.
->
 > 💡 Junta tudo, depois tira 10%.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Quanto à relação entre a contribuição social sobre o lucro e o imposto de renda das pessoas jurídicas, a Lei nº 8.981/1995 determina que se aplicam à contribuição
->
-> - A) as mesmas normas de apuração, base de cálculo e alíquotas estabelecidas para o imposto.
->
-> - B) as mesmas normas de apuração e pagamento do imposto, mantidas a base de cálculo e as alíquotas próprias.
->
-> - C) as mesmas alíquotas do imposto, mantidas as normas próprias de apuração e de pagamento.
->
-> - D) as mesmas normas de pagamento do imposto, mas com regras de apuração inteiramente próprias.
->
-> - E) a mesma base de cálculo do imposto, mantidas as normas próprias de pagamento da contribuição.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 57** · Lei 8.981/1995
->
-> 📌 Aplicam-se à contribuição as mesmas normas de apuração e pagamento do imposto de renda, ==mantidas a base de cálculo e as alíquotas== previstas na legislação.
->
-> 🔑 apuração · pagamento · IRPJ · alíquotas
->
-> 🪤 Afirmar que a identidade de regras alcança também base de cálculo e alíquotas.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Base de cálculo e alíquotas da contribuição são mantidas as próprias.
->
-> - Letra C: Errada; A lei unifica apuração e pagamento, e não as alíquotas.
->
-> - Letra D: Errada; As normas de apuração também são as mesmas.
->
-> - Letra E: Errada; A base é mantida própria e o pagamento segue o do imposto.
->
-> 💡 Copia o rito do IR, não a conta.
 >
 
 > **Pegadinha provável:** Aplicar o percentual só à receita bruta, deixando os demais ganhos fora ou somados integralmente.
@@ -11009,16 +6556,6 @@ d) dos rendimentos produzidos por aplicações financeiras de renda fixa.
 > 🔑 CSLL · lucro · pessoas jurídicas · seguridade social
 >
 > 🪤 Trocar lucro por receita ou alterar a destinação da contribuição.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A materialidade é o lucro, e não a receita.
->
-> - Letra C: Errada; A contribuição alcança o lucro das pessoas jurídicas.
->
-> - Letra D: Errada; A destinação é a seguridade social.
->
-> - Letra E: Errada; A norma elege o lucro, e não o patrimônio.
 >
 > 💡 CSLL: Lucro de PJ para a Seguridade.
 >
@@ -11103,56 +6640,7 @@ Da Tributação do Imposto de Renda na Fonte
 >
 > 🪤 A banca omite a condição do regime ou transfere a obrigação aos sócios.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A regra exige a submissão ao regime do decreto-lei.
->
-> - Letra C: Errada; A regra se dirige apenas a certas sociedades civis.
->
-> - Letra D: Errada; O texto se refere a sociedades civis, e não a empresárias.
->
-> - Letra E: Errada; O texto trata da contribuição das sociedades, e não dos sócios.
->
 > 💡 Civil + regime do 2.397 = janeiro.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo a Lei nº 8.981/1995, a contribuição social sobre o lucro das sociedades civis submetidas ao regime do Decreto-Lei nº 2.397/1987 deverá ser paga até o
->
-> - A) primeiro dia útil do mês de janeiro de cada ano-calendário.
->
-> - B) último dia útil do mês de março de cada ano-calendário.
->
-> - C) último dia útil da primeira quinzena de janeiro de cada ano-calendário.
->
-> - D) último dia útil do mês de janeiro de cada ano-calendário.
->
-> - E) último dia útil do mês subsequente ao de apuração do lucro.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 59** · Lei 8.981/1995
->
-> 📌 O pagamento deve ocorrer até o ==último dia útil do mês de janeiro== de cada ano-calendário.
->
-> 🔑 prazo · pagamento · janeiro · sociedades civis
->
-> 🪤 A banca troca o último dia útil pelo primeiro ou muda o mês.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O prazo termina no último dia útil, e não no primeiro.
->
-> - Letra B: Errada; O mês indicado é janeiro.
->
-> - Letra C: Errada; O texto não limita o prazo à quinzena.
->
-> - Letra E: Errada; O prazo é anual e fixado em janeiro.
->
-> 💡 Janeiro, até o último útil.
 >
 
 > **Pegadinha provável:** A banca omite a condição do regime ou transfere a obrigação aos sócios.
@@ -11188,56 +6676,7 @@ Da Tributação do Imposto de Renda na Fonte
 >
 > 🪤 A banca pode incluir as pessoas físicas ou restringir a contribuição a um só tipo de pessoa jurídica.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A lei se refere a pessoas jurídicas, e não a pessoas físicas.
->
-> - Letra C: Errada; Inclui as pessoas físicas, que o texto não menciona.
->
-> - Letra D: Errada; Restringe a instituição, que alcança o lucro das pessoas jurídicas.
->
-> - Letra E: Errada; Restringe a um tipo de sociedade uma contribuição instituída sobre pessoas jurídicas.
->
 > 💡 Lucro de PJ, contribuição social.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma sociedade empresária questiona a finalidade da contribuição social que lhe é exigida sobre o lucro, nos termos da lei que a instituiu. Essa contribuição é destinada ao financiamento
->
-> - A) exclusivamente da previdência social.
->
-> - B) exclusivamente da saúde pública.
->
-> - C) da seguridade social.
->
-> - D) da educação básica pública.
->
-> - E) das despesas gerais da União.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 1** · Lei 7.689/1988
->
-> 📌 A contribuição sobre o lucro das pessoas jurídicas destina-se ao financiamento da ==seguridade social==.
->
-> 🔑 destinação · seguridade social · lucro · pessoa jurídica
->
-> 🪤 A banca troca seguridade social por previdência social ou por apenas uma de suas áreas.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O texto fala em seguridade social, sem restringi-la à previdência.
->
-> - Letra B: Errada; O texto não limita a destinação à saúde.
->
-> - Letra D: Errada; A educação não é a destinação indicada na lei.
->
-> - Letra E: Errada; A contribuição tem destinação específica à seguridade social.
->
-> 💡 Lucro financia a Seguridade.
 >
 
 > **Pegadinha provável:** A banca pode incluir as pessoas físicas ou restringir a contribuição a um só tipo de pessoa jurídica.
@@ -11273,56 +6712,7 @@ Da Tributação do Imposto de Renda na Fonte
 >
 > 🪤 A banca aproveita a remissão à lei de custeio para sugerir folha de salários como base.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A regra trata do lucro líquido, e não da receita bruta.
->
-> - Letra B: Errada; A remissão à lei de custeio não muda a base, que é o lucro líquido.
->
-> - Letra C: Errada; O faturamento não é mencionado na regra.
->
-> - Letra E: Errada; A movimentação financeira não é mencionada na regra.
->
 > 💡 Remete à 8.212, mas a base é o lucro.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A Lei nº 9.316/1996 traz regra específica sobre a contribuição social sobre o lucro líquido devida por certas instituições. Para identificar essas instituições, a norma
->
-> - A) remete às referidas no Decreto-Lei nº 2.397/1987.
->
-> - B) remete às referidas em dispositivo da Lei nº 8.212/1991.
->
-> - C) remete às referidas em dispositivo da Lei nº 7.689/1988.
->
-> - D) abrange todas as pessoas jurídicas que apurem lucro líquido.
->
-> - E) delega a identificação a ato da Receita Federal do Brasil.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 2** · Lei 9.316/1996
->
-> 📌 A regra específica alcança as instituições identificadas por remissão à ==Lei nº 8.212/1991==.
->
-> 🔑 instituições · remissão legal · Lei 8.212 · lucro líquido
->
-> 🪤 A banca troca a lei à qual se faz a remissão.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Esse decreto-lei é citado na disciplina das sociedades civis, e não nesta regra.
->
-> - Letra C: Errada; A remissão feita é à Lei nº 8.212/1991.
->
-> - Letra D: Errada; A regra é restrita às instituições objeto da remissão.
->
-> - Letra E: Errada; O texto identifica as instituições por remissão legal, sem delegação.
->
-> 💡 Instituições da 9.316? Procure na 8.212.
 >
 
 > **Pegadinha provável:** A banca aproveita a remissão à lei de custeio para sugerir folha de salários como base.
@@ -11432,56 +6822,7 @@ c ) o resultado do período-base, apurado com observância da legislação comer
 >
 > 🪤 A provisão para o Imposto de Renda é a exceção à adição das provisões não dedutíveis.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o resultado positivo da equivalência patrimonial é excluído.
->
-> - Letra B: Errada; lucros e dividendos computados como receita são excluídos, nas condições legais.
->
-> - Letra D: Errada; a provisão para o Imposto de Renda é ressalvada dessa adição.
->
-> - Letra E: Errada; a reserva de reavaliação baixada sem passar pelo resultado é adicionada.
->
 > 💡 Equivalência: negativa soma, positiva sai.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Na apuração da base de cálculo da CSLL, o valor de reserva de reavaliação baixada durante o período-base deve ser
->
-> - A) adicionado ao resultado, caso a contrapartida da baixa já tenha sido computada no resultado do período-base.
->
-> - B) adicionado ao resultado, caso a contrapartida da baixa não tenha sido computada no resultado do período-base.
->
-> - C) excluído do resultado, caso a contrapartida da baixa não tenha sido computada no resultado do período-base.
->
-> - D) excluído do resultado, caso a contrapartida da baixa já tenha sido computada no resultado do período-base.
->
-> - E) adicionado ao resultado em qualquer hipótese, ainda que a contrapartida já tenha integrado o resultado.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 2** ▸ **§ 1º** ▸ **c** ▸ **2** · Lei 7.689/1988
->
-> 📌 A reserva de reavaliação baixada no período-base é adicionada ao resultado quando a contrapartida ==não tenha sido computada== no resultado do período.
->
-> 🔑 CSLL · reserva de reavaliação · adição · contrapartida
->
-> 🪤 A banca pode inverter a condição, dizendo que se adiciona a reserva cuja contrapartida já foi computada.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Inverte a condição: a adição cabe quando a contrapartida não foi computada.
->
-> - Letra C: Errada; Troca adição por exclusão.
->
-> - Letra D: Errada; O ajuste previsto para a reserva baixada é de adição, sob condição oposta.
->
-> - Letra E: Errada; A adição é condicionada à falta de cômputo da contrapartida.
->
-> 💡 Baixou e não passou pelo resultado: soma.
 >
 
 > **Pegadinha provável:** A provisão para o Imposto de Renda é a exceção à adição das provisões não dedutíveis.
@@ -11529,16 +6870,6 @@ Incorporação, Fusão e Cisão
 >
 > 🪤 A banca pode induzir o candidato a esquecer alguma das três deduções ou a usar o percentual de atividade diferenciada.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Aplica o percentual sobre a receita bruta sem nenhuma dedução.
->
-> - Letra B: Errada; Deixa de deduzir os descontos incondicionais e as vendas canceladas, abatendo apenas parte das deduções.
->
-> - Letra C: Errada; Usa o percentual de 32%, próprio de atividades diferenciadas.
->
-> - Letra D: Errada; Usa o percentual de 38,4%, próprio de atividades diferenciadas.
->
 > 💡 Tira devolução, cancelamento e desconto incondicional; depois aplica 12.
 >
 
@@ -11577,16 +6908,6 @@ Parágrafo único. Os valores da contribuição social a que se refere este arti
 >
 > 🪤 A banca pode admitir a dedução em apenas uma das duas apurações.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A contribuição também não é dedutível de sua própria base.
->
-> - Letra B: Errada; A contribuição não pode ser deduzida no lucro real.
->
-> - Letra D: Errada; A lei veda a dedução nas duas apurações.
->
-> - Letra E: Errada; O ajuste é de adição, e não de exclusão.
->
 > 💡 CSLL não abate IRPJ nem a si mesma.
 >
 
@@ -11622,16 +6943,6 @@ Parágrafo único. Os valores da contribuição social a que se refere este arti
 > 🔑 base negativa · compensação · trava de 30% · lucro ajustado
 >
 > 🪤 A banca pode calcular o limite sobre o saldo da base negativa em vez do lucro líquido ajustado.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Compensa integralmente a base negativa, ignorando o limite.
->
-> - Letra B: Errada; Calcula os trinta por cento sobre a base negativa, e não sobre o lucro ajustado.
->
-> - Letra C: Errada; Indica o valor compensável como se fosse a base de cálculo.
->
-> - Letra D: Errada; Ignora a possibilidade de compensação.
 >
 > 💡 A trava de 30 mede o lucro, não o estoque.
 >
@@ -11670,16 +6981,6 @@ Da Declaração de Rendimentos das Pessoas Jurídicas
 > 🔑 lucro arbitrado · CSLL · base de cálculo · arbitramento
 >
 > 🪤 A banca pode limitar o arbitramento ao imposto de renda.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O lucro arbitrado alcança também a contribuição.
->
-> - Letra B: Errada; Não há dispensa; o lucro arbitrado é base da contribuição.
->
-> - Letra D: Errada; O lucro arbitrado é a própria base, e não uma dedução.
->
-> - Letra E: Errada; A lei não condiciona o efeito a opção do contribuinte.
 >
 > 💡 Arbitrou o lucro, arbitrou para a CSLL também.
 >
@@ -11792,56 +7093,7 @@ b) demonstrarem, através de balanços ou balancetes mensais (art. 35): (Redaç�
 >
 > 🪤 A banca pode trocar as leis comerciais pela legislação fiscal ou inverter a ordem das apurações.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O lucro líquido é apurado segundo as leis comerciais.
->
-> - Letra B: Errada; A apuração do lucro líquido vem antes, e não depois.
->
-> - Letra C: Errada; O ponto de partida é o lucro líquido, não a receita bruta.
->
-> - Letra E: Errada; A apuração prévia do lucro líquido é exigida.
->
 > 💡 Primeiro o comercial (lucro líquido), depois o fiscal (lucro real).
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Para determinar o saldo do imposto de renda a pagar ou a ser compensado no encerramento do ano-calendário, a pessoa jurídica poderá deduzir do imposto devido
->
-> - A) o imposto de renda retido na fonte sobre quaisquer receitas, ainda que não computadas na determinação do lucro real.
->
-> - B) os incentivos fiscais de dedução do imposto, sem sujeição a limites ou prazos fixados na legislação.
->
-> - C) o imposto de renda pago ou retido na fonte que tenha incidido sobre receitas computadas na determinação do lucro real.
->
-> - D) os incentivos fiscais de redução e isenção do imposto, calculados com base na receita bruta do período.
->
-> - E) a contribuição social sobre o lucro paga mensalmente no curso do mesmo ano-calendário.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 37** ▸ **§ 3º** · Lei 8.981/1995
->
-> 📌 Do imposto devido pode ser deduzido o imposto pago ou retido na fonte ==sobre receitas computadas na determinação do lucro real==.
->
-> 🔑 saldo do imposto · dedução · retenção na fonte · lucro real
->
-> 🪤 A banca costuma retirar a condição de que a receita tenha integrado o lucro real.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A dedução exige que as receitas tenham sido computadas no lucro real.
->
-> - Letra B: Errada; Os limites e prazos da legislação devem ser observados.
->
-> - Letra D: Errada; Esses incentivos são calculados com base no lucro da exploração.
->
-> - Letra E: Errada; O que se deduz é o imposto de renda pago mensalmente, não a contribuição social.
->
-> 💡 Só abate a retenção se a receita entrou na conta.
 >
 
 > **Pegadinha provável:** A banca pode trocar as leis comerciais pela legislação fiscal ou inverter a ordem das apurações.
@@ -11893,56 +7145,7 @@ d) dos rendimentos produzidos por aplicações financeiras de renda fixa.
 >
 > 🪤 A banca pode trocar a dedução da contribuição apurada por dedução da base de cálculo ou do imposto de renda.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os valores mensais são deduzidos da contribuição apurada no encerramento.
->
-> - Letra C: Errada; A dedução é feita da própria contribuição, não do imposto de renda.
->
-> - Letra D: Errada; Deduz-se da contribuição apurada, não da base de cálculo.
->
-> - Letra E: Errada; A contribuição não é dedutível do lucro real.
->
 > 💡 Antecipou CSLL, abate da CSLL final.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A respeito da relação entre a Contribuição Social sobre o Lucro e o imposto de renda das pessoas jurídicas, assinale a afirmativa correta.
->
-> - A) Aplicam-se à contribuição as mesmas normas de apuração e de pagamento do imposto, mantidas a base de cálculo e as alíquotas previstas na legislação da contribuição.
->
-> - B) Aplicam-se à contribuição as mesmas normas de apuração, de pagamento, de base de cálculo e de alíquotas estabelecidas para o imposto.
->
-> - C) Aplicam-se à contribuição as mesmas normas de base de cálculo e de alíquotas do imposto, mantidas as regras próprias de apuração e de pagamento.
->
-> - D) Aplicam-se à contribuição as mesmas normas de apuração do imposto, mas o seu pagamento segue regras e prazos próprios, distintos dos do imposto.
->
-> - E) Aplicam-se à contribuição as normas de pagamento do imposto, mas o seu período de apuração é necessariamente anual, qualquer que seja o do imposto.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 57** · Lei 8.981/1995
->
-> 📌 A contribuição segue as normas de apuração e de pagamento do imposto de renda das pessoas jurídicas, ==mantidas a base de cálculo e as alíquotas== previstas na sua legislação.
->
-> 🔑 CSLL · apuração · pagamento · base de cálculo
->
-> 🪤 A banca tende a estender a identidade de regras também à base de cálculo e às alíquotas.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A identidade de normas não alcança a base de cálculo nem as alíquotas, que são mantidas.
->
-> - Letra C: Errada; A regra está invertida: comuns são a apuração e o pagamento.
->
-> - Letra D: Errada; As normas de pagamento também são as mesmas do imposto.
->
-> - Letra E: Errada; As normas de apuração do imposto também se aplicam à contribuição.
->
-> 💡 Mesmo caminho (apurar e pagar), números próprios (base e alíquota).
 >
 
 > **Pegadinha provável:** A banca pode trocar a dedução da contribuição apurada por dedução da base de cálculo ou do imposto de renda.
@@ -11977,16 +7180,6 @@ d) dos rendimentos produzidos por aplicações financeiras de renda fixa.
 > 🔑 CSLL · União · financiar · seguridade social
 >
 > 🪤 A educação básica tem fonte própria, o salário-educação, que não se confunde com a CSLL.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a defesa é custeada pelo orçamento fiscal, não por essa contribuição.
->
-> - Letra B: Errada; a educação básica tem como fonte adicional o salário-educação.
->
-> - Letra D: Errada; não há destinação ao setor imobiliário.
->
-> - Letra E: Errada; o sistema financeiro não é financiado por contribuições sociais.
 >
 > 💡 CSLL financia a Seguridade.
 >
@@ -12068,67 +7261,12 @@ Parágrafo único. Os valores da contribuição social a que se refere este arti
 >
 > 🪤 A banca pode admitir a dedução em apenas uma das duas bases.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A indedutibilidade alcança também a base da própria contribuição.
->
-> - Letra B: Errada; A contribuição também não é dedutível do lucro real.
->
-> - Letra C: Errada; O registro como despesa não permite a dedução; exige a adição.
->
-> - Letra E: Errada; O ajuste correto é de adição, e não de exclusão.
->
 > 💡 CSLL não deduz de ninguém, nem dela mesma.
 >
 
 > **Pegadinha provável:** A banca pode admitir a dedução em apenas uma das duas bases.
 
-**Art. 58 · Lei 8.981**
-
-**Art. 58.** Para efeito de determinação da base de cálculo da contribuição social sobre o lucro, o lucro líquido ajustado poderá ser reduzido por compensação da base de cálculo negativa, apurada em períodos-base anteriores em, no máximo, trinta por cento. (Vide Lei nº 9.065, de 1995
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Na determinação da base de cálculo da contribuição social sobre o lucro, a compensação da base de cálculo negativa apurada em períodos-base anteriores
->
-> - A) pode reduzir o lucro líquido anterior aos ajustes em, no máximo, trinta por cento.
->
-> - B) está limitada a trinta por cento do saldo da base negativa acumulada em períodos anteriores.
->
-> - C) pode reduzir o lucro líquido ajustado integralmente, até o total da base negativa acumulada.
->
-> - D) deve reduzir o lucro líquido ajustado em, no mínimo, trinta por cento, havendo saldo disponível.
->
-> - E) pode reduzir o lucro líquido ajustado em, no máximo, trinta por cento.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 58** · Lei 8.981/1995
->
-> 📌 A base de cálculo negativa de períodos anteriores pode reduzir o lucro líquido ajustado ==em, no máximo, trinta por cento==.
->
-> 🔑 base negativa · compensação · lucro líquido ajustado · trinta por cento
->
-> 🪤 A banca pode aplicar o percentual ao saldo negativo acumulado em vez do lucro líquido ajustado.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O limite incide sobre o lucro líquido ajustado.
->
-> - Letra B: Errada; Os trinta por cento se referem à redução do lucro líquido ajustado, não ao saldo negativo.
->
-> - Letra C: Errada; A redução tem teto de trinta por cento.
->
-> - Letra D: Errada; Trinta por cento é o máximo, e não o mínimo.
->
-> 💡 A trava de 30% mede o lucro de hoje, não o prejuízo de ontem.
->
-
-> **Pegadinha provável:** A banca pode aplicar o percentual ao saldo negativo acumulado em vez do lucro líquido ajustado.
-
+- **Art. 58 · Lei 8.981** — Para efeito de determinação da base de cálculo da contribuição social sobre o lucro, o lucro líquido ajustado poderá ser reduzido por compensação da b… (1 questão)
 **Palavras-chave:** lucro real · csll · dedução · união · financiar · seguridade social · importou · preços de transferência
 
 **O que a banca cobra**
@@ -12220,56 +7358,7 @@ Como regra, compete exclusivamente à ==União== instituir contribuições socia
 >
 > 🪤 Oferecer as bases gerais, como faturamento, para a hipótese de importação.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; O faturamento é base admitida em geral, mas na importação usa-se o valor aduaneiro.
->
-> - Letra C: Errada; A receita bruta não é a base prevista para a importação.
->
-> - Letra D: Errada; A unidade de medida se relaciona à alíquota específica.
->
-> - Letra E: Errada; O lucro não figura entre as bases previstas.
->
 > 💡 Importou ad valorem, olhe a aduana.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um Município pretende instituir contribuição para o custeio de seu regime próprio de previdência social. De acordo com a Constituição, essa contribuição
->
-> - A) será instituída por lei, cobrada de servidores ativos, aposentados e pensionistas, e poderá ter alíquotas progressivas.
->
-> - B) não pode ser instituída pelo Município, pois a competência para criar contribuições sociais é sempre da União.
->
-> - C) será instituída por lei e cobrada somente dos servidores ativos, vedada a cobrança de aposentados e pensionistas.
->
-> - D) poderá ser instituída por decreto, cobrada de servidores ativos, aposentados e pensionistas, com alíquotas progressivas.
->
-> - E) será instituída por lei, cobrada de ativos, aposentados e pensionistas, vedada a progressividade das alíquotas.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 149** ▸ **§ 1º** · CF/88
->
-> 📌 Todos os entes instituirão, por lei, contribuições para o regime próprio, cobradas de ativos, aposentados e pensionistas, que ==poderão ter alíquotas progressivas==.
->
-> 🔑 regime próprio · entes federativos · alíquotas progressivas · aposentados
->
-> 🪤 Afirmar que só a União institui qualquer contribuição, ignorando a do regime próprio.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; Os Municípios também instituem contribuições para o custeio de seu regime próprio.
->
-> - Letra C: Errada; Aposentados e pensionistas também são contribuintes.
->
-> - Letra D: Errada; A instituição exige lei, e não decreto.
->
-> - Letra E: Errada; A progressividade das alíquotas é expressamente permitida.
->
-> 💡 Previdência própria: cada ente cria a sua, por lei, e pode escalonar.
 >
 
 > **Pegadinha provável:** Oferecer as bases gerais, como faturamento, para a hipótese de importação.
@@ -12327,56 +7416,7 @@ III - o recolhimento será unificado e centralizado e a distribuição da parcel
 >
 > 🪤 Tornar o regime obrigatório ou admitir retenção de repasses.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A adesão é opcional.
->
-> - Letra C: Errada; As condições diferenciadas por Estado são permitidas.
->
-> - Letra D: Errada; A distribuição é imediata, sem retenção ou condicionamento.
->
-> - Letra E: Errada; A fiscalização pode ser compartilhada, com cadastro nacional único.
->
 > 💡 Único, mas opcional; repasse na hora.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A definição de tratamento diferenciado e favorecido para as microempresas e empresas de pequeno porte, inclusive quanto a regimes especiais ou simplificados de contribuições sociais, é matéria reservada a
->
-> - A) lei ordinária federal, a quem cabe estabelecer normas gerais em matéria de legislação tributária.
->
-> - B) decreto do Poder Executivo, a quem cabe regulamentar os regimes simplificados de arrecadação.
->
-> - C) resolução do Senado Federal, a quem cabe fixar o tratamento favorecido das pequenas empresas.
->
-> - D) lei complementar, a quem cabe estabelecer normas gerais em matéria de legislação tributária.
->
-> - E) lei ordinária de cada ente federativo, a quem cabe definir o seu próprio tratamento favorecido.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 146** ▸ **III** ▸ **d** · CF/88
->
-> 📌 Cabe à ==lei complementar== definir o tratamento diferenciado e favorecido às microempresas e empresas de pequeno porte, inclusive quanto a contribuições sociais.
->
-> 🔑 lei complementar · microempresa · tratamento favorecido · normas gerais
->
-> 🪤 Substituir lei complementar por lei ordinária.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A matéria é reservada a lei complementar.
->
-> - Letra B: Errada; Decreto não é o instrumento previsto para essa definição.
->
-> - Letra C: Errada; Não há previsão de resolução do Senado para essa matéria.
->
-> - Letra E: Errada; Trata-se de norma geral reservada a lei complementar.
->
-> 💡 Pequena empresa, favor grande: só por complementar.
 >
 
 > **Pegadinha provável:** Tornar o regime obrigatório ou admitir retenção de repasses.
@@ -12424,56 +7464,7 @@ III - o recolhimento será unificado e centralizado e a distribuição da parcel
 >
 > 🪤 Trocar educação básica por superior ou empresas por empregados.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A destinação é a educação básica, e não a superior.
->
-> - Letra B: Errada; O recolhimento cabe às empresas.
->
-> - Letra C: Errada; A fonte adicional é da educação pública.
->
-> - Letra D: Errada; A destinação é a educação básica pública.
->
 > 💡 Salário-educação: empresa paga, escola básica pública recebe.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Quanto à destinação dos recursos da contribuição social do salário-educação, assinale a afirmativa correta.
->
-> - A) As cotas estaduais e municipais seguem a arrecadação obtida em cada território, vedado o uso para pagar aposentadorias e pensões.
->
-> - B) As cotas estaduais e municipais seguem o número de alunos da educação básica nas redes públicas, permitido o uso para pagar pensões.
->
-> - C) As cotas estaduais e municipais seguem o número de alunos da educação básica nas redes públicas, vedado o uso para pagar aposentadorias e pensões.
->
-> - D) As cotas estaduais e municipais seguem o número de alunos das redes públicas e privadas, vedado o uso para pagar aposentadorias e pensões.
->
-> - E) As cotas estaduais e municipais seguem a população de cada ente, permitido o uso para pagar aposentadorias de professores.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 212** ▸ **§ 6º** e **§ 7º** · CF/88
->
-> 📌 As cotas estaduais e municipais do salário-educação são distribuídas ==proporcionalmente ao número de alunos== da educação básica pública, vedado seu uso em aposentadorias e pensões.
->
-> 🔑 salário-educação · cotas · número de alunos · vedação a pensões
->
-> 🪤 Trocar o critério do número de alunos pelo local da arrecadação.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O critério é o número de alunos, e não a arrecadação local.
->
-> - Letra B: Errada; O uso para pensões é vedado.
->
-> - Letra D: Errada; Contam apenas os alunos das respectivas redes públicas.
->
-> - Letra E: Errada; O critério não é populacional e o uso em aposentadorias é vedado.
->
-> 💡 Cota conta aluno, não paga aposentado.
 >
 
 > **Pegadinha provável:** Trocar educação básica por superior ou empresas por empregados.
@@ -12577,56 +7568,7 @@ As ==contribuições sociais==, de intervenção no domínio econômico e de int
 >
 > 🪤 Misturar a base da alíquota específica com a da ad valorem.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; O faturamento é base admitida em geral, não a da importação.
->
-> - Letra C: Errada; A receita bruta não é a base indicada para a importação.
->
-> - Letra D: Errada; O lucro não figura entre as bases das alíquotas ad valorem.
->
-> - Letra E: Errada; A unidade de medida serve de base à alíquota específica.
->
 > 💡 Importou, olhe a aduana.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Sobre a contribuição extraordinária destinada a equacionar déficit atuarial de regime próprio de previdência social, assinale a afirmativa correta.
->
-> - A) É facultada a todos os entes federativos, se insuficiente a ampliação da base dos inativos, junto a outras medidas e por período determinado.
->
-> - B) É facultada no âmbito da União como primeira providência diante do déficit, antes de qualquer alteração na base de cálculo dos inativos.
->
-> - C) É facultada no âmbito da União, se insuficiente a ampliação da base dos inativos, vigorando por prazo indeterminado até o fim do déficit.
->
-> - D) É facultada no âmbito da União, se insuficiente a ampliação da base dos inativos, junto a outras medidas e por período determinado.
->
-> - E) É facultada no âmbito da União, por período determinado, alcançando os servidores ativos, mas não os aposentados nem os pensionistas.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 149** ▸ **§ 1º-B** · CF/88
->
-> 📌 A contribuição extraordinária é facultada no âmbito da União, com outras medidas de equacionamento, e ==vigorará por período determinado==.
->
-> 🔑 contribuição extraordinária · União · déficit · prazo determinado
->
-> 🪤 Estender a contribuição extraordinária a Estados e Municípios.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A faculdade é prevista no âmbito da União.
->
-> - Letra B: Errada; Depende de demonstrada insuficiência da medida anterior.
->
-> - Letra C: Errada; A vigência é por período determinado.
->
-> - Letra E: Errada; Alcança também aposentados e pensionistas.
->
-> 💡 Extra: só União, depois, acompanhada e com prazo.
 >
 
 > **Pegadinha provável:** Misturar a base da alíquota específica com a da ad valorem.
@@ -12682,56 +7624,7 @@ V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emen
 >
 > 🪤 Importar para o regime geral a cobrança de inativos própria dos regimes dos servidores.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A progressividade é permitida.
->
-> - Letra B: Errada; Não há incidência sobre esses benefícios do regime geral.
->
-> - Letra D: Errada; As pensões do regime geral também não sofrem incidência.
->
-> - Letra E: Errada; A progressividade se mede pelo salário de contribuição.
->
 > 💡 No geral, aposentado não paga.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa paga rendimentos do trabalho a uma pessoa física que lhe presta serviços sem vínculo empregatício. À luz das bases constitucionais de financiamento da seguridade social, a contribuição do empregador sobre a folha
->
-> - A) alcança apenas os salários pagos a empregados, ficando excluídos os rendimentos de prestadores sem vínculo empregatício.
->
-> - B) alcança salários e demais rendimentos do trabalho pagos ou creditados, a qualquer título, mesmo sem vínculo empregatício.
->
-> - C) alcança os rendimentos de prestadores sem vínculo somente quando efetivamente pagos, não bastando o simples crédito.
->
-> - D) alcança os rendimentos do trabalho pagos a pessoas físicas ou jurídicas, desde que haja prestação de serviço à empresa.
->
-> - E) alcança somente as verbas de natureza salarial em sentido estrito, excluídos os demais rendimentos do trabalho.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 195** ▸ **I** ▸ **a** · CF/88
->
-> 📌 A contribuição patronal incide sobre salários e rendimentos do trabalho pagos ou creditados à pessoa física, ==mesmo sem vínculo empregatício==.
->
-> 🔑 folha de salários · pessoa física · vínculo · empregador
->
-> 🪤 Condicionar a incidência à existência de vínculo de emprego.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A ausência de vínculo não afasta a incidência.
->
-> - Letra C: Errada; A base abrange valores pagos ou creditados.
->
-> - Letra D: Errada; A base da folha se refere à pessoa física.
->
-> - Letra E: Errada; A base inclui os demais rendimentos, a qualquer título.
->
-> 💡 Trabalhou como pessoa física, entrou na folha.
 >
 
 > **Pegadinha provável:** Importar para o regime geral a cobrança de inativos própria dos regimes dos servidores.
@@ -12773,56 +7666,7 @@ V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emen
 >
 > 🪤 Manter o casamento como hipótese de saque.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A retirada por casamento foi excepcionada.
->
-> - Letra B: Errada; A distribuição para contas individuais é vedada.
->
-> - Letra C: Errada; Os patrimônios são preservados, sem rateio.
->
-> - Letra D: Errada; Os saques continuam nas situações das leis específicas.
->
 > 💡 Casou, não sacou.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Da arrecadação das contribuições para o PIS e para o PASEP, uma parcela mínima deve ser destinada ao financiamento de programas de desenvolvimento econômico. Essa parcela e a instituição por meio da qual se dá o financiamento são, respectivamente,
->
-> - A) 40% e o Banco Nacional de Desenvolvimento Econômico e Social.
->
-> - B) 28% e a Caixa Econômica Federal.
->
-> - C) 28% e o Banco do Brasil.
->
-> - D) 28% e o Banco Nacional de Desenvolvimento Econômico e Social.
->
-> - E) 18% e o Banco Nacional de Desenvolvimento Econômico e Social.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 239** ▸ **§ 1º** · CF/88
->
-> 📌 Dos recursos do PIS/PASEP, ==no mínimo 28%== financiam programas de desenvolvimento econômico por meio do BNDES.
->
-> 🔑 PIS/PASEP · destinação · BNDES · desenvolvimento
->
-> 🪤 Alterar o percentual mínimo ou a instituição financeira.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O percentual mínimo é de 28%.
->
-> - Letra B: Errada; A instituição indicada é o banco de desenvolvimento.
->
-> - Letra C: Errada; A instituição indicada não é o Banco do Brasil.
->
-> - Letra E: Errada; O percentual mínimo é de 28%.
->
-> 💡 BNDES leva 28.
 >
 
 > **Pegadinha provável:** Manter o casamento como hipótese de saque.
@@ -12916,56 +7760,7 @@ II - seguinte ao da ocorrência do ==fato gerador==, nos demais casos.
 >
 > 🪤 Admitir mera suspensão ou desistência parcial das ações.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Exige-se desistência irrevogável, e não suspensão.
->
-> - Letra C: Errada; A desistência abrange todas as ações, com renúncia.
->
-> - Letra D: Errada; O benefício não depende de depósito nem de trânsito em julgado.
->
-> - Letra E: Errada; Basta a desistência com renúncia, sem decisão definitiva.
->
 > 💡 Quer o benefício? Desiste de tudo e renuncia.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa optou pelo pagamento em parcela única, previsto na Lei 10.637/2002, de débito cujo fato gerador ocorreu em março de 2000. Cumpridas as condições legais, os juros de mora serão exigidos a partir de
->
-> - A) fevereiro de 1999, marco aplicável a todos os débitos abrangidos pelo benefício.
->
-> - B) março de 2000, próprio mês em que se verificou o fato gerador do débito.
->
-> - C) maio de 2002, mês seguinte à data-limite dos fatos geradores alcançados.
->
-> - D) janeiro de 2003, mês em que se encerra o prazo para o pagamento em parcela única.
->
-> - E) abril de 2000, mês seguinte ao da ocorrência do fato gerador do débito.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 13** ▸ **§ 2º** ▸ **II** · Lei 10.637/2002
->
-> 📌 Para fatos geradores posteriores a janeiro de 1999, os juros de mora são exigidos a partir do ==mês seguinte ao da ocorrência do fato gerador==.
->
-> 🔑 juros de mora · parcela única · fevereiro de 1999 · fato gerador
->
-> 🪤 Aplicar o marco de fevereiro de 1999 a fatos geradores posteriores a janeiro de 1999.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Esse marco vale só para fatos geradores até janeiro de 1999.
->
-> - Letra B: Errada; A exigência começa no mês seguinte ao do fato gerador.
->
-> - Letra C: Errada; A data-limite dos fatos geradores não fixa o início dos juros.
->
-> - Letra D: Errada; O prazo de pagamento não define o termo inicial dos juros.
->
-> 💡 Até jan/99, juros desde fev/99; depois, mês seguinte.
 >
 
 > **Pegadinha provável:** Admitir mera suspensão ou desistência parcial das ações.
@@ -13129,187 +7924,14 @@ Parágrafo único. Se o dia do vencimento de que trata o caput deste artigo não
 >
 > 🪤 Trocar a antecipação pela prorrogação para o dia útil seguinte.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O prazo é antecipado, e não prorrogado.
->
-> - Letra C: Errada; Vencimento em dia não útil altera o prazo.
->
-> - Letra D: Errada; O vencimento é no 25º dia, com antecipação se não for útil.
->
-> - Letra E: Errada; O vencimento ocorre no mês subsequente ao do fato gerador.
->
 > 💡 Caiu no 25 sem expediente? Paga antes.
 >
 
 > **Pegadinha provável:** Trocar a antecipação pela prorrogação para o dia útil seguinte.
 
-**Art. 18 · Lei 10.637**
-
-**Art. 18.** Os débitos relativos à contribuição para o Programa de Formação do Patrimônio do Servidor Público (Pasep) dos Estados, do Distrito Federal e dos Municípios, bem como de suas autarquias e fundações públicas, sem exigibilidade suspensa, correspondentes a ==fato gerador== ocorrido até 30 de abril de 2002, poderão ser pagos mediante regime especial de parcelamento, por opção da pessoa jurídica de direito público interno devedora.
-
-Parágrafo único. A opção referida no caput deverá ser formalizada até o último dia útil do mês de setembro de 2002, nos termos e condições estabelecidos pela Secretaria da Receita Federal.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> O regime especial de parcelamento de débitos do Pasep previsto na Lei 10.637/2002, para Estados, Distrito Federal, Municípios e suas autarquias e fundações públicas, alcançou os débitos
->
-> - A) com exigibilidade suspensa, correspondentes a fato gerador ocorrido até 30 de abril de 2002.
->
-> - B) sem exigibilidade suspensa, correspondentes a fato gerador ocorrido até 30 de setembro de 2002.
->
-> - C) sem exigibilidade suspensa, com vencimento até 30 de abril de 2002, qualquer que seja o fato gerador.
->
-> - D) sem exigibilidade suspensa, correspondentes a fato gerador ocorrido até 30 de abril de 2002.
->
-> - E) com ou sem exigibilidade suspensa, correspondentes a fato gerador ocorrido até 31 de janeiro de 2003.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 18** · Lei 10.637/2002
->
-> 📌 O parcelamento especial do Pasep alcançou débitos sem exigibilidade suspensa relativos a ==fato gerador ocorrido até 30 de abril de 2002==.
->
-> 🔑 Pasep · parcelamento especial · entes públicos · fato gerador
->
-> 🪤 Confundir o marco do fato gerador (abril) com o prazo para formalizar a opção (setembro).
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O regime abrange débitos sem exigibilidade suspensa.
->
-> - Letra B: Errada; Setembro de 2002 é o prazo da opção, não o marco do fato gerador.
->
-> - Letra C: Errada; O marco é a data do fato gerador, e não a do vencimento.
->
-> - Letra E: Errada; A data e o alcance quanto à suspensão estão errados.
->
-> 💡 Fato até abril, opção até setembro.
->
-
-> **Pegadinha provável:** Confundir o marco do fato gerador (abril) com o prazo para formalizar a opção (setembro).
-
-**Art. 19 · Lei 10.637**
-
-**Art. 19.** O regime especial de parcelamento referido no art. 18 implica a consolidação dos débitos na data da opção e abrangerá a totalidade dos débitos existentes em nome da optante, constituídos ou não, inclusive os juros de mora incidentes até a data de opção.
-
-Parágrafo único. O débito consolidado na forma deste artigo:
-
-I - sujeitar-se-á, a partir da data da consolidação, a juros equivalentes à taxa do Selic para títulos federais, acumulada mensalmente, calculados a partir da data de deferimento do pedido até o mês anterior ao do pagamento, e adicionados de 1% (um por cento) relativamente ao mês em que o pagamento estiver sendo feito;
-
-II - será pago mensalmente, até o último dia útil da primeira quinzena de cada mês, no valor equivalente a 5% (cinco por cento) do valor devido no mesmo mês pela optante, relativo ao Pasep correspondente ao ==fato gerador== ocorrido no mês imediatamente anterior, até a liquidação total do débito;
-
-III - a última parcela será paga pelo valor residual do débito, quando inferior ao referido no inciso II.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> No regime especial de parcelamento do Pasep disciplinado pela Lei 10.637/2002, o valor de cada parcela mensal do débito consolidado, ressalvada a última quando residual, equivale a 5% do valor devido no mesmo mês pela optante, relativo ao Pasep correspondente ao fato gerador ocorrido
->
-> - A) no mês imediatamente anterior, com pagamento até o último dia útil da primeira quinzena de cada mês.
->
-> - B) no próprio mês do pagamento, com recolhimento até o último dia útil da primeira quinzena de cada mês.
->
-> - C) no mês imediatamente anterior, com pagamento até o último dia útil da segunda quinzena de cada mês.
->
-> - D) no segundo mês anterior, com pagamento até o último dia útil da primeira quinzena de cada mês.
->
-> - E) no mesmo mês do ano anterior, com pagamento até o último dia útil de cada mês subsequente.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 19** ▸ **Parágrafo único** ▸ **II** · Lei 10.637/2002
->
-> 📌 A parcela mensal equivale a 5% do valor devido no mês, relativo ao Pasep do ==fato gerador do mês imediatamente anterior==, e é paga até o último dia útil da primeira quinzena.
->
-> 🔑 parcela mensal · 5% · primeira quinzena · mês anterior
->
-> 🪤 Calcular os 5% sobre o saldo consolidado ou trocar a quinzena de pagamento.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; O fato gerador de referência é o do mês anterior.
->
-> - Letra C: Errada; O prazo é o da primeira quinzena.
->
-> - Letra D: Errada; A referência é o mês imediatamente anterior.
->
-> - Letra E: Errada; A referência temporal e o prazo estão errados.
->
-> 💡 5% do mês anterior, na primeira quinzena.
->
-
-> **Pegadinha provável:** Calcular os 5% sobre o saldo consolidado ou trocar a quinzena de pagamento.
-
-**Art. 70 · Lei 10.833**
-
-**Art. 70.** O descumprimento pelo importador, exportador ou adquirente de mercadoria importada por sua conta e ordem, da obrigação de manter, em boa guarda e ordem, os documentos relativos às transações que realizarem, pelo prazo decadencial estabelecido na legislação tributária a que estão submetidos, ou da obrigação de os apresentar à fiscalização aduaneira quando exigidos, implicará: (Vide)
-
-I - se relativo aos documentos comprobatórios da transação comercial ou os respectivos registros contábeis:
-
-a) a apuração do valor aduaneiro com base em método substitutivo ao valor de transação, caso exista dúvida quanto ao valor aduaneiro declarado; e
-
-b) o não-reconhecimento de tratamento mais benéfico de natureza tarifária, tributária ou aduaneira eventualmente concedido, com efeito retroativos à data do ==fato gerador==, caso não sejam apresentadas provas do regular cumprimento das condições previstas na legislação específica para obtê-lo;
-
-II - se relativo aos documentos obrigatórios de instrução das declarações aduaneiras:
-
-a) o arbitramento do preço da mercadoria para fins de determinação da base de cálculo, conforme os critérios definidos no art. 88 da Medida Provisória no 2.158-35, de 24 de agosto de 2001, se existir dúvida quanto ao preço efetivamente praticado; e
-
-b) a aplicação cumulativa das multas de:
-
-1. 5% (cinco por cento) do valor aduaneiro das mercadorias importadas; e
-
-2. 100% (cem por cento) sobre a diferença entre o preço declarado e o preço efetivamente praticado na importação ou entre o preço declarado e o preço arbitrado.
-
-(…) trecho; veja o artigo completo no ⚖️ da questão.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um importador não manteve em boa guarda os documentos comprobatórios da transação comercial pelo prazo exigido e não apresentou provas do regular cumprimento das condições de um tratamento tributário mais benéfico que lhe fora concedido. Quanto a esse benefício, a consequência é o seu não reconhecimento
->
-> - A) apenas a partir da data da intimação fiscal.
->
-> - B) apenas para as importações realizadas posteriormente.
->
-> - C) com efeitos retroativos à data do fato gerador.
->
-> - D) com efeitos retroativos à data da concessão do benefício.
->
-> - E) com efeitos a partir da decisão administrativa definitiva.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 70** ▸ **I** ▸ **b** · Lei 10.833/2003
->
-> 📌 Sem prova do cumprimento das condições, o tratamento mais benéfico não é reconhecido, ==com efeitos retroativos à data do fato gerador==.
->
-> 🔑 guarda de documentos · importador · benefício · retroatividade
->
-> 🪤 Trocar o marco da retroação para a data da intimação ou da concessão.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os efeitos retroagem, não começam na intimação.
->
-> - Letra B: Errada; A consequência não é só prospectiva.
->
-> - Letra D: Errada; O marco da retroação é o fato gerador.
->
-> - Letra E: Errada; Não se condiciona o efeito à decisão definitiva.
->
-> 💡 Sem documento, o benefício cai desde o fato gerador.
->
-
-> **Pegadinha provável:** Trocar o marco da retroação para a data da intimação ou da concessão.
-
+- **Art. 18 · Lei 10.637** — Os débitos relativos à contribuição para o Programa de Formação do Patrimônio do Servidor Público (Pasep) dos Estados, do Distrito Federal e dos Munic… (1 questão)
+- **Art. 19 · Lei 10.637** — O regime especial de parcelamento referido no art. 18 implica a consolidação dos débitos na data da opção e abrangerá a totalidade dos débitos existen… (1 questão)
+- **Art. 70 · Lei 10.833** — O descumprimento pelo importador, exportador ou adquirente de mercadoria importada por sua conta e ordem, da obrigação de manter, em boa guarda e orde… (1 questão)
 **Palavras-chave:** cofins · fato gerador · parcela única · pis/cofins · total das receitas · valor presente · incidência monofásica · pis/pasep
 
 **O que a banca cobra**
@@ -13392,56 +8014,7 @@ Parágrafo único. Na hipótese do inciso I do caput, relativamente à venda de 
 >
 > 🪤 Trocar a fonte do percentual ou a grandeza sobre a qual ele incide.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A base é apurada pela aplicação do percentual de mistura.
->
-> - Letra B: Errada; O percentual é fixado em lei, não em contrato.
->
-> - Letra D: Errada; A base é a própria parcela resultante do percentual, e não o restante.
->
-> - Letra E: Errada; O percentual incide sobre o valor da venda, não sobre o custo.
->
 > 💡 Mistura da lei vezes a venda.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma distribuidora de álcool para fins carburantes auferiu receita bruta com a venda desse produto. Sobre essa receita, as alíquotas da contribuição para o PIS/PASEP e da COFINS são, respectivamente, de:
->
-> - A) 1,6% e 7%.
->
-> - B) 0,65% e 3%.
->
-> - C) 7% e 1,6%.
->
-> - D) 1,6% e 3%.
->
-> - E) 0,65% e 7%.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 5** ▸ **I** · Lei 9.718/1998
->
-> 📌 Na venda de álcool carburante, a distribuidora aplica ==1,6% de PIS/PASEP e 7% de COFINS== sobre a receita bruta.
->
-> 🔑 distribuidora · álcool carburante · receita bruta · alíquotas
->
-> 🪤 Misturar as alíquotas do álcool com as das demais atividades.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; Essas alíquotas se aplicam à receita das demais atividades da distribuidora.
->
-> - Letra C: Errada; Os percentuais estão invertidos entre as contribuições.
->
-> - Letra D: Errada; A alíquota da COFINS foi trocada pela das demais atividades.
->
-> - Letra E: Errada; A alíquota do PIS/PASEP foi trocada pela das demais atividades.
->
-> 💡 Álcool: um e seis, sete.
 >
 
 > **Pegadinha provável:** Trocar a fonte do percentual ou a grandeza sobre a qual ele incide.
@@ -13477,56 +8050,7 @@ Parágrafo único. Na hipótese do inciso I do caput, relativamente à venda de 
 >
 > 🪤 Restringir a retenção só a serviços ou só a bens.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O fornecimento de bens também é alcançado.
->
-> - Letra B: Errada; Os beneficiários previstos são pessoas jurídicas de direito privado.
->
-> - Letra C: Errada; A norma se refere a pessoas jurídicas de direito privado.
->
-> - Letra E: Errada; A prestação de serviços em geral também é alcançada.
->
 > 💡 Convênio retém de PJ privada: bens e serviços.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Para estabelecer a responsabilidade pela retenção na fonte da CSLL, da COFINS e da contribuição para o PIS/PASEP em pagamentos feitos por órgãos, autarquias e fundações estaduais, distritais e municipais, a lei prevê que:
->
-> - A) a União, por intermédio da Secretaria da Receita Federal, deverá celebrar convênios com esses entes.
->
-> - B) a União, por intermédio da Secretaria da Receita Federal, poderá celebrar convênios com esses entes.
->
-> - C) os entes poderão instituir a retenção por ato próprio, independentemente de convênio com a União.
->
-> - D) a União, por intermédio do Senado Federal, poderá celebrar convênios com esses entes.
->
-> - E) a União, por intermédio da Secretaria da Receita Federal, poderá celebrar convênios apenas com os Estados e o Distrito Federal.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 33** · Lei 10.833/2003
->
-> 📌 A retenção por órgãos estaduais, distritais e municipais depende de ==convênio que a União poderá celebrar== por intermédio da Receita Federal.
->
-> 🔑 convênio · retenção na fonte · responsabilidade · entes subnacionais
->
-> 🪤 Transformar a faculdade em obrigação ou dispensar o convênio.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A celebração é uma faculdade, não uma obrigação.
->
-> - Letra C: Errada; A responsabilidade é estabelecida por meio de convênios.
->
-> - Letra D: Errada; A intermediação cabe à Secretaria da Receita Federal.
->
-> - Letra E: Errada; Os Municípios também podem celebrar os convênios.
->
-> 💡 Ente local retém se houver convênio.
 >
 
 > **Pegadinha provável:** Restringir a retenção só a serviços ou só a bens.
@@ -13573,16 +8097,6 @@ Parágrafo único - Não recairá, em nenhuma hipótese, sobre as transferência
 > 🔑 PASEP · periodicidade · recolhimento · mensal
 >
 > 🪤 As periodicidades mais longas tentam confundir com prazos de outras obrigações.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a lei não prevê recolhimento anual.
->
-> - Letra B: Errada; a periodicidade semestral não consta da lei instituidora.
->
-> - Letra C: Errada; o recolhimento não é trimestral.
->
-> - Letra D: Errada; o recolhimento não é bimestral.
 >
 > 💡 PASEP: todo mês.
 >
@@ -13668,67 +8182,12 @@ c) referidas no art. 5º da Lei no 9.716, de 26 de novembro de 1998;
 >
 > 🪤 A banca pode trocar o sujeito para direito público ou a base para o lucro.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A regra trata das pessoas jurídicas de direito privado, e não das de direito público.
->
-> - Letra C: Errada; A base indicada é o faturamento, não o lucro.
->
-> - Letra D: Errada; A regra não inclui as pessoas físicas.
->
-> - Letra E: Errada; A base indicada é o faturamento, não a folha de salários.
->
 > 💡 Privado fatura, privado contribui.
 >
 
 > **Pegadinha provável:** A banca pode trocar o sujeito para direito público ou a base para o lucro.
 
-**Art. 4 · Lei 9.718**
-
-**Art. 4º** As contribuições para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público - ==PIS/PASEP== e para o Financiamento da Seguridade Social - ==COFINS== devidas pelas refinarias de petróleo serão calculadas, respectivamente, com base nas seguintes alíquotas:
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> A legislação estabelece alíquotas próprias para o cálculo da contribuição para o PIS/PASEP e da COFINS devidas por determinado agente do setor de combustíveis. No dispositivo que trata dessas contribuições como devidas pelas refinarias de petróleo, o regime alcança:
->
-> - A) apenas a COFINS, permanecendo o PIS/PASEP das refinarias fora dessa previsão específica de alíquotas.
->
-> - B) as duas contribuições, calculadas com uma alíquota única e global, tendo as refinarias como devedoras.
->
-> - C) as duas contribuições, cada qual com a respectiva alíquota, tendo as distribuidoras como devedoras no lugar das refinarias.
->
-> - D) as duas contribuições, cada qual calculada com a respectiva alíquota, tendo as refinarias como devedoras.
->
-> - E) apenas o PIS/PASEP, permanecendo a COFINS das refinarias fora dessa previsão específica de alíquotas.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 4** · Lei 9.718/1998
->
-> 📌 O PIS/PASEP e a COFINS devidos pelas ==refinarias de petróleo== são calculados, respectivamente, com alíquotas específicas.
->
-> 🔑 refinarias de petróleo · sujeito passivo · alíquotas específicas · combustíveis
->
-> 🪤 Trocar a refinaria pela distribuidora ou limitar a regra a uma só contribuição.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A previsão abrange as duas contribuições.
->
-> - Letra B: Errada; As contribuições são calculadas respectivamente, cada uma com sua alíquota.
->
-> - Letra C: Errada; O texto aponta as refinarias como devedoras.
->
-> - Letra E: Errada; A COFINS também é expressamente alcançada.
->
-> 💡 Refinaria: duas contribuições, cada uma com a sua alíquota.
->
-
-> **Pegadinha provável:** Trocar a refinaria pela distribuidora ou limitar a regra a uma só contribuição.
-
+- **Art. 4 · Lei 9.718** — As contribuições para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público - PIS/PASEP e para o Financiamento da Segurida… (1 questão)
 **Palavras-chave:** faturamento · receita bruta · pis/pasep · cofins · distribuidora · senac · sindicato · condomínio
 
 **O que a banca cobra**
@@ -13826,47 +8285,6 @@ IV - as receitas de que trata o inciso IV do caput do art. 187 da Lei no 6.404, 
 > 💡 No cumulativo, a lista de exclusões vai além de descontos e devoluções.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Uma pessoa jurídica de direito privado apura a Cofins com base no faturamento, na sistemática da Lei nº 9.718/1998. Para esse fim, o faturamento compreende
->
-> - A) o total das receitas auferidas no mês, independentemente de sua denominação ou classificação contábil.
->
-> - B) a receita bruta de que trata a legislação do Decreto-Lei nº 1.598/1977.
->
-> - C) o lucro líquido do período, ajustado pelas adições e exclusões previstas na legislação do imposto sobre a renda.
->
-> - D) a receita líquida, assim entendida a receita bruta diminuída dos tributos incidentes e dos custos das vendas.
->
-> - E) apenas o valor das faturas emitidas e efetivamente recebidas pela pessoa jurídica no período de apuração.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 3º** · Lei 9.718/1998
->
-> 📌 Na Lei nº 9.718/1998, o faturamento que serve de base às contribuições compreende a ==receita bruta== definida no Decreto-Lei nº 1.598/1977.
->
-> 🔑 faturamento · receita bruta · Cofins · PIS/Pasep
->
-> 🪤 A banca tende a trocar o conceito de faturamento pelo total das receitas próprio da não cumulatividade.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Essa é a materialidade da incidência não cumulativa, e não o conceito de faturamento desta lei.
->
-> - Letra C: Errada; A base é o faturamento, ligado à receita bruta, e não ao lucro.
->
-> - Letra D: Errada; A lei remete à receita bruta, sem deduzir custos para chegar ao faturamento.
->
-> - Letra E: Errada; O texto não condiciona o faturamento à emissão de fatura nem ao recebimento.
->
-> 💡 9.718: faturamento é receita bruta.
->
-
-> **Pegadinha provável:** A banca tende a trocar o conceito de faturamento pelo total das receitas próprio da não cumulatividade.
-
 **Art. 1 · Lei 10.833**
 
 **Art. 1º** A Contribuição para o Financiamento da Seguridade Social - ==Cofins==, com a incidência não cumulativa, incide sobre o total das receitas auferidas no mês pela pessoa jurídica, independentemente de sua denominação ou classificação contábil. (Redação dada pela Lei nº 12.973, de 2014) (Vigência) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
@@ -13906,47 +8324,6 @@ V - referentes a:
 >
 > 💡 Cancelou ou descontou sem condição: sai da base.
 >
-
-> **Como já foi cobrado (questão inédita)**
->
-> Sobre as recuperações de créditos baixados como perda, na apuração da Cofins não cumulativa, é correto afirmar que
->
-> - A) integram a base de cálculo mesmo quando não representem ingresso de novas receitas.
->
-> - B) não integram a base de cálculo ainda que representem ingresso de novas receitas.
->
-> - C) não integram a base de cálculo somente quando o crédito recuperado for de pessoa jurídica ligada.
->
-> - D) não integram a base de cálculo quando não representem ingresso de novas receitas.
->
-> - E) integram a base de cálculo, admitida a exclusão apenas das reversões de provisões.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 1º** ▸ **§ 3º** ▸ **V** · Lei 10.833/2003
->
-> 📌 Reversões de provisões e recuperações de créditos baixados como perda ficam fora da base da Cofins quando ==não representem ingresso de novas receitas==.
->
-> 🔑 recuperação de créditos · reversão de provisões · perdas · Cofins
->
-> 🪤 A banca tende a omitir ou inverter a condição de não haver ingresso de novas receitas.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Sem ingresso de novas receitas, a recuperação fica fora da base.
->
-> - Letra B: Errada; A exclusão é condicionada à ausência de ingresso de novas receitas.
->
-> - Letra C: Errada; A norma não exige vínculo entre credor e devedor.
->
-> - Letra E: Errada; As recuperações de créditos recebem o mesmo tratamento das reversões de provisões.
->
-> 💡 Recuperou sem receita nova, não tributa.
->
-
-> **Pegadinha provável:** A banca tende a omitir ou inverter a condição de não haver ingresso de novas receitas.
 
 **Art. 1 · Lei 10.637**
 
@@ -13999,56 +8376,7 @@ a) ==vendas canceladas== e aos ==descontos incondicionais== concedidos;
 >
 > 🪤 A banca pode restringir a base à atividade principal ou à classificação contábil.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os valores do ajuste a valor presente integram o total, e a norma alcança todas as demais receitas.
->
-> - Letra B: Errada; O total das receitas inclui todas as demais receitas auferidas.
->
-> - Letra C: Errada; A incidência independe da denominação ou da classificação contábil.
->
-> - Letra D: Errada; A norma não limita o acréscimo às receitas financeiras.
->
 > 💡 Não cumulativo: receita bruta mais todo o resto, com AVP.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma indústria no regime não cumulativo do PIS/Pasep vendeu uma máquina que estava classificada em seu ativo imobilizado. Quanto à base de cálculo da contribuição, a receita dessa venda
->
-> - A) integra a base, pois a contribuição incide sobre todas as receitas, sem qualquer ressalva legal.
->
-> - B) não a integra, por decorrer da venda de bem do ativo não circulante classificado como imobilizado.
->
-> - C) integra a base, pois a exclusão alcança somente os bens do ativo não circulante classificados como investimento.
->
-> - D) não a integra, desde que o bem vendido seja classificado como estoque destinado à revenda.
->
-> - E) integra a base, pois somente a venda de bens intangíveis do ativo não circulante é desconsiderada.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 1º** ▸ **§ 3º** ▸ **VI** · Lei 10.637/2002
->
-> 📌 A receita da venda de bens do ativo não circulante classificado como ==investimento, imobilizado ou intangível== não integra a base do PIS/Pasep não cumulativo.
->
-> 🔑 ativo não circulante · imobilizado · venda de bens · PIS/Pasep
->
-> 🪤 A banca pode limitar a exclusão a apenas uma das classificações do ativo não circulante.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Há ressalvas expressas, entre elas a venda de bens do ativo imobilizado.
->
-> - Letra C: Errada; A exclusão abrange investimento, imobilizado e intangível.
->
-> - Letra D: Errada; A exclusão trata de bens do ativo não circulante, e não de estoque.
->
-> - Letra E: Errada; O imobilizado também está alcançado pela exclusão.
->
-> 💡 Vendeu III (investimento, imobilizado, intangível): fora da base.
 >
 
 > **Pegadinha provável:** A banca pode restringir a base à atividade principal ou à classificação contábil.
@@ -14191,25 +8519,6 @@ IV - condomínios edilícios.
 > 💡 Simples: não retém nem é retido.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Julgue o item subsequente à luz da legislação pertinente a impostos retidos na fonte. Uma pessoa jurídica de direito privado, optante pelo lucro real, que tenha realizado prestação de serviços de advocacia para outra pessoa jurídica terá as retenções previstas na legislação determinadas mediante aplicação das alíquotas de 3% para COFINS, 0,65% para PIS/PASEP, 1% para CSLL e 1,5% para IRPJ.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 30** · Lei 10.833/2003
->
-> 📌 Serviços de advocacia entre pessoas jurídicas sofrem retenção de ==1,5% de IRPJ== e de 3% de COFINS, 0,65% de PIS/PASEP e 1% de CSLL.
->
-> 🔑 advocacia · retenções · COFINS · IRPJ
->
-> 🪤 A informação sobre o lucro real não altera as alíquotas de retenção.
->
-> 💡 4,65% de contribuições mais 1,5% de IR.
->
-
 > **Pegadinha provável:** A dispensa vale nas duas pontas: como fonte pagadora e como prestadora.
 
 **Art. 167 · CF**
@@ -14348,120 +8657,9 @@ II - aos estaleiros navais brasileiros nas atividades de conservação, moderniz
 
 > **Pegadinha provável:** A dispensa vale nas duas pontas: como fonte pagadora e como prestadora.
 
-**Art. 239 · CF**
-
-**Art. 239.** A arrecadação decorrente das contribuições para o Programa de Integração Social, criado pela Lei Complementar nº 7, de 7 de setembro de 1970, e para o Programa de Formação do Patrimônio do Servidor Público, criado pela Lei Complementar nº 8, de 3 de dezembro de 1970, passa, a partir da promulgação desta Constituição, a financiar, nos termos que a lei dispuser, o programa do seguro-desemprego, outras ações da previdência social e o abono de que trata o § 3º deste artigo. (Redação dada pela Emenda Constitucional nº 103, de 2019)
-
-§ 1º Dos recursos mencionados no caput, no mínimo 28% (vinte e oito por cento) serão destinados para o financiamento de programas de desenvolvimento econômico, por meio do Banco Nacional de Desenvolvimento Econômico e Social, com critérios de remuneração que preservem o seu valor. (Redação dada pela Emenda Constitucional nº 103, de 2019)
-
-§ 2º Os patrimônios acumulados do Programa de Integração Social e do Programa de Formação do Patrimônio do Servidor Público são preservados, mantendo-se os critérios de saque nas situações previstas nas leis específicas, com exceção da retirada por motivo de casamento, ficando vedada a distribuição da arrecadação de que trata o "caput" deste artigo, para depósito nas contas individuais dos participantes.
-
-(…) trecho; veja o artigo completo no ⚖️ da questão.
-
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Acerca do FGTS e do PIS/PASEP, julgue o seguinte item, considerando, no que couber, o entendimento jurisprudencial do TST. A arrecadação decorrente das contribuições para o PIS/PASEP financia o programa do seguro-desemprego e o abono salarial.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 239** · CF/88
->
-> 📌 A arrecadação do PIS/PASEP custeia o ==seguro-desemprego== e o ==abono salarial==.
->
-> 🔑 PIS/PASEP · seguro-desemprego · abono salarial
->
-> ⚠️ A Constituição também destina parte desses recursos a outras ações e ao financiamento do desenvolvimento econômico.
->
-> 🪤 O item não diz "somente", por isso não exclui as demais destinações.
->
-
-> **Pegadinha provável:** O item não diz "somente", por isso não exclui as demais destinações.
-
-**Art. 64 · Lei 9.430**
-
-**Art. 64.** Os pagamentos efetuados por órgãos, autarquias e fundações da ==administração pública federal== a pessoas jurídicas, pela fornecimento de bens ou prestação de serviços, estão sujeitos à incidência, na fonte, do imposto sobre a renda, da contribuição social sobre o lucro líquido, da contribuição para seguridade social - ==COFINS== e da contribuição para o ==PIS/PASEP==.
-
-§ 1º A obrigação pela ==retenção== é do órgão ou entidade que efetuar o pagamento.
-
-§ 2º O valor retido, correspondente a cada tributo ou contribuição, será levado a crédito da respectiva conta de receita da União.
-
-§ 3º O valor do imposto e das contribuições sociais retido será considerado como antecipação do que for devido pela contribuinte em relação ao mesmo imposto e às mesmas contribuições.
-
-§ 4º O valor retido correspondente ao imposto de renda e a cada contribuição social somente poderá ser compensado com o que for devido em relação à mesma espécie de imposto ou contribuição.
-
-§ 5º O imposto de renda a ser retido será determinado mediante a aplicação da alíquota de quinze por cento sobre o resultado da multiplicação do valor a ser pago pela percentual de que trata o art. 15 da Lei nº 9.249, de 26 de dezembro de 1995, aplicável à espécie de receita correspondente ao tipo de bem fornecido ou de serviço prestado.
-
-§ 6º O valor da contribuição social sobre o lucro líquido, a ser retido, será determinado mediante a aplicação da alíquota de um por cento, sobre o montante a ser pago.
-
-§ 7º O valor da contribuição para a seguridade social - ==COFINS==, a ser retido, será determinado mediante a aplicação da alíquota respectiva sobre o montante a ser pago. (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
-
-(…) trecho; veja o artigo completo no ⚖️ da questão.
-
-
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> Em relação aos pagamentos efetuados pelos órgãos da administração direta federal a pessoas jurídicas em razão do fornecimento de bens ou da prestação de serviços, julgue o item a seguir com base na legislação pertinente. O valor retido correspondente ao imposto sobre a renda poderá ser compensado pelas pessoas jurídicas que forneceram bens ou prestaram serviços com o que for devido em relação aos impostos de competência da União, tais como imposto de renda, contribuição social sobre o lucro, PIS e COFINS.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 64** ▸ **§ 4º** · Lei 9.430/1996
->
-> 📌 O imposto de renda retido só pode ser compensado com tributo da ==mesma espécie==, e não com ~~os impostos de competência da União~~ em geral.
->
-> 🔑 valor retido · imposto sobre a renda · compensado · pessoas jurídicas
->
-> 💡 Retido de IR abate IR; cada contribuição abate a si mesma.
->
-
-**Art. 2 · Lei 9.715**
-
-**Art. 2º** A contribuição para o ==PIS/PASEP== será apurada mensalmente:
-
-I - pelas pessoas jurídicas de direito privado e as que lhes são equiparadas pela legislação do imposto de renda, inclusive as empresas públicas e as sociedades de economia mista e suas subsidiárias, com base no faturamento do mês; (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
-
-(Revogado pela Medida Provisória nº 2.158-35, de 24.8.2001)
-
-III - pelas pessoas jurídicas de direito público interno, com base no valor mensal das receitas correntes arrecadadas e das transferências correntes e de capital recebidas.
-
-§ 1º As sociedades cooperativas, além da contribuição sobre a folha de pagamento mensal, pagarão, também, a contribuição calculada na forma do inciso I, em relação às receitas decorrentes de operações praticadas com não associados. (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
-
-§ 2º Excluem-se do disposto no inciso II deste artigo os valores correspondentes à folha de pagamento das instituições ali referidas, custeadas com recursos originários dos Orçamentos Fiscal e da Seguridade Social. (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
-
-§ 3º Para determinação da base de cálculo, não se incluem, entre as receitas das autarquias, os recursos classificados como receitas do Tesouro Nacional nos Orçamentos Fiscal e da Seguridade Social da União.
-
-. (Revogado pela Medida Provisória nº 2158-35, de 2001)
-
-§ 5º O disposto nos §§ 2º, 3º e 4º somente se aplica a partir de 1º de novembro de 1996.
-
-(…) trecho; veja o artigo completo no ⚖️ da questão.
-
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Acerca de retenção tributária e obrigações fiscais acessórias, julgue o item a seguir, considerando a legislação pertinente em vigor. Pessoas jurídicas de direito público interno devem apurar a sua contribuição para o PIS/PASEP mensalmente com base no valor mensal das receitas correntes arrecadadas e das transferências correntes e de capital recebidas.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 2º** ▸ **III** · Lei 9.715/1998
->
-> 📌 Pessoas jurídicas de direito público interno apuram o PIS/PASEP mensalmente sobre ==receitas correntes== arrecadadas e transferências correntes e de capital recebidas.
->
-> 🔑 direito público interno · PIS/PASEP · receitas correntes · transferências
->
-> 🪤 A base inclui também as transferências de capital recebidas, e não só as correntes.
->
-> 💡 Ente público: receita corrente arrecadada mais transferência recebida.
->
-
-> **Pegadinha provável:** A base inclui também as transferências de capital recebidas, e não só as correntes.
-
+- **Art. 239 · CF** — A arrecadação decorrente das contribuições para o Programa de Integração Social, criado pela Lei Complementar nº 7, de 7 de setembro de 1970, e para o… (1 questão)
+- **Art. 64 · Lei 9.430** — Os pagamentos efetuados por órgãos, autarquias e fundações da administração pública federal a pessoas jurídicas, pela fornecimento de bens ou prestaçã… (1 questão)
+- **Art. 2 · Lei 9.715** — A contribuição para o PIS/PASEP será apurada mensalmente: I - pelas pessoas jurídicas de direito privado e as que lhes são equiparadas pela legislação… (1 questão)
 **Palavras-chave:** cofins · csll · pis/pasep · retenção · autonomia · retenção na fonte · pagamentos antecipados · administração pública federal
 
 **O que a banca cobra**
@@ -14550,56 +8748,7 @@ Parágrafo único. Se o dia do ==vencimento== de que trata o caput deste artigo 
 >
 > 🪤 Trocar o mês subsequente pelo próprio mês do fato gerador ou alterar o dia do vencimento.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O vencimento é no mês subsequente ao do fato gerador.
->
-> - Letra B: Errada; O dia fixado é o vigésimo quinto.
->
-> - Letra C: Errada; A lei fixa o dia vinte e cinco, e não o último dia útil do mês.
->
-> - Letra E: Errada; O prazo se conta para o mês imediatamente subsequente.
->
 > 💡 833: paga no 25 do mês seguinte.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em razão de fato gerador ocorrido em determinado mês, o vencimento da contribuição tratada pela Lei nº 10.833/2003 recairia, no mês seguinte, em um domingo, dia 25. Sabendo que a sexta-feira, dia 23, e a segunda-feira, dia 26, são dias úteis, o pagamento deverá ser feito até
->
-> - A) sexta-feira, dia 23, pois o prazo é antecipado para o primeiro dia útil que anteceder o vencimento.
->
-> - B) segunda-feira, dia 26, pois o prazo é prorrogado para o primeiro dia útil que se seguir ao vencimento.
->
-> - C) domingo, dia 25, por meio eletrônico, pois a data de vencimento fixada em lei é improrrogável.
->
-> - D) sexta-feira, dia 30, último dia útil do mês em que recairia o vencimento original da contribuição.
->
-> - E) segunda-feira, dia 26, desde que o contribuinte acrescente os juros relativos ao dia de atraso.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 11** ▸ **Parágrafo único** · Lei 10.833/2003
->
-> 📌 Se o dia 25 não for útil, o prazo de pagamento é ==antecipado para o primeiro dia útil que o anteceder==.
->
-> 🔑 vencimento · dia não útil · antecipação · fato gerador
->
-> 🪤 Aplicar a lógica de prorrogação para o dia útil seguinte.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; O prazo é antecipado, e não prorrogado.
->
-> - Letra C: Errada; A lei determina expressamente a antecipação quando o dia não é útil.
->
-> - Letra D: Errada; Não há deslocamento do vencimento para o fim do mês.
->
-> - Letra E: Errada; O vencimento se antecipa, de modo que pagar no dia 26 não atende ao prazo.
->
-> 💡 Caiu em dia não útil: paga antes.
 >
 
 > **Pegadinha provável:** Trocar o mês subsequente pelo próprio mês do fato gerador ou alterar o dia do vencimento.
@@ -14647,56 +8796,7 @@ II - seguinte ao da ocorrência do ==fato gerador==, nos demais casos.
 >
 > 🪤 Aplicar o marco de fevereiro de 1999 a fatos geradores posteriores a janeiro de 1999.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Fevereiro de 1999 vale apenas para fatos geradores ocorridos até janeiro de 1999.
->
-> - Letra C: Errada; A exigência começa no mês seguinte ao do fato gerador.
->
-> - Letra D: Errada; A data-limite de abril de 2002 não define o início dos juros.
->
-> - Letra E: Errada; O prazo de pagamento não é o termo inicial dos juros.
->
 > 💡 Até jan/99: conta de fev/99; depois: mês seguinte ao fato.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa discutia em juízo débitos abrangidos pelo pagamento em parcela única da Lei nº 10.637/2002, relativos a fatos geradores ocorridos até 30 de abril de 2002. Para usufruir do benefício, ela deveria
->
-> - A) desistir expressa e irrevogavelmente das ações e renunciar às alegações de direito que as fundam.
->
-> - B) requerer a suspensão das ações até a quitação, preservando as alegações de direito que as fundam.
->
-> - C) desistir das ações de forma expressa, ressalvado o direito de propor novamente a mesma discussão.
->
-> - D) depositar em juízo o montante integral e aguardar a decisão final para converter o valor em renda.
->
-> - E) desistir apenas das ações sem decisão favorável, mantendo as demais até o trânsito em julgado.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 13** ▸ **§ 1º** · Lei 10.637/2002
->
-> 📌 O pagamento em parcela única exige comprovar a ==desistência expressa e irrevogável== de todas as ações judiciais sobre os tributos e a renúncia ao direito alegado.
->
-> 🔑 parcela única · desistência · renúncia · ações judiciais
->
-> 🪤 Substituir desistência irrevogável por mera suspensão do processo.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; Exige-se desistência com renúncia, e não suspensão.
->
-> - Letra C: Errada; A desistência é irrevogável e acompanhada de renúncia ao direito alegado.
->
-> - Letra D: Errada; A lei não prevê depósito judicial como condição, mas desistência e renúncia.
->
-> - Letra E: Errada; A desistência abrange todas as ações sobre os tributos a serem pagos.
->
-> 💡 Quer o benefício? Desiste e renuncia.
 >
 
 > **Pegadinha provável:** Aplicar o marco de fevereiro de 1999 a fatos geradores posteriores a janeiro de 1999.
@@ -14754,16 +8854,6 @@ a) vendas canceladas e aos descontos incondicionais concedidos;
 >
 > 🪤 A incidência sobre a folha existe, mas não alcança todas as empresas.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a incidência sobre a folha alcança apenas certas entidades.
->
-> - Letra C: Errada; as receitas de exportação são desoneradas.
->
-> - Letra D: Errada; a competência é da União.
->
-> - Letra E: Errada; as alíquotas variam conforme o regime.
->
 > 💡 PIS: dois regimes sobre receita.
 >
 
@@ -14799,16 +8889,6 @@ a) vendas canceladas e aos descontos incondicionais concedidos;
 > 🔑 fato gerador · prazo de pagamento · segundo decêndio · mês subsequente
 >
 > 🪤 A banca tende a trocar o prazo da Lei nº 10.637/2002 pelo dia 25 previsto na Lei nº 10.833/2003.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O decêndio previsto é o segundo, e não o primeiro.
->
-> - Letra C: Errada; A primeira quinzena é referência das parcelas do regime especial do Pasep, não do pagamento regular.
->
-> - Letra D: Errada; Esse é o prazo previsto na Lei nº 10.833/2003.
->
-> - Letra E: Errada; O prazo recai no mês subsequente ao do fato gerador.
 >
 > 💡 10.637: segundo decêndio do mês seguinte.
 >
@@ -14848,139 +8928,13 @@ Parágrafo único. A opção referida no caput deverá ser formalizada até o ú
 >
 > 🪤 Misturar o marco temporal dos fatos geradores com o prazo para formalizar a opção.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; As referências de abril e setembro foram invertidas e o ano da opção está errado.
->
-> - Letra B: Errada; O marco dos fatos geradores é 30 de abril de 2002 e a opção vai até setembro de 2002.
->
-> - Letra C: Errada; Janeiro de 2003 é o prazo do pagamento em parcela única de outros débitos.
->
-> - Letra D: Errada; Janeiro de 1999 se relaciona à dispensa de juros em outro benefício.
->
 > 💡 Fato até abril, opção até setembro (2002).
 >
 
 > **Pegadinha provável:** Misturar o marco temporal dos fatos geradores com o prazo para formalizar a opção.
 
-**Art. 19 · Lei 10.637**
-
-**Art. 19.** O regime especial de parcelamento referido no art. 18 implica a consolidação dos débitos na data da opção e abrangerá a totalidade dos débitos existentes em nome da optante, constituídos ou não, inclusive os juros de mora incidentes até a data de opção.
-
-Parágrafo único. O débito consolidado na forma deste artigo:
-
-I - sujeitar-se-á, a partir da data da consolidação, a juros equivalentes à taxa do Selic para títulos federais, acumulada mensalmente, calculados a partir da data de deferimento do pedido até o mês anterior ao do pagamento, e adicionados de 1% (um por cento) relativamente ao mês em que o pagamento estiver sendo feito;
-
-II - será pago mensalmente, até o último dia útil da primeira quinzena de cada mês, no valor equivalente a 5% (cinco por cento) do valor devido no mesmo mês pela optante, relativo ao ==Pasep== correspondente ao ==fato gerador== ocorrido no mês imediatamente anterior, até a liquidação total do débito;
-
-III - a última parcela será paga pelo valor residual do débito, quando inferior ao referido no inciso II.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> No regime especial de parcelamento de débitos do Pasep previsto na Lei nº 10.637/2002, o valor de cada parcela mensal equivale a 5% do valor devido no mesmo mês pela optante, relativo ao Pasep correspondente ao fato gerador ocorrido
->
-> - A) no próprio mês do pagamento, com recolhimento até o último dia útil da primeira quinzena.
->
-> - B) no mês imediatamente anterior, com pagamento até o último dia útil da segunda quinzena.
->
-> - C) no mês imediatamente anterior, com pagamento até o último dia útil da primeira quinzena.
->
-> - D) no mesmo mês do ano anterior, com pagamento até o último dia útil da primeira quinzena.
->
-> - E) no segundo mês anterior, com pagamento até o vigésimo quinto dia do mês em curso.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 19** ▸ **Parágrafo único** ▸ **II** · Lei 10.637/2002
->
-> 📌 A parcela corresponde a 5% do Pasep relativo ao fato gerador do ==mês imediatamente anterior==, paga até o último dia útil da primeira quinzena.
->
-> 🔑 Pasep · parcela mensal · 5% · mês anterior
->
-> 🪤 Trocar o mês do fato gerador de referência ou a quinzena do vencimento.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A referência é o fato gerador do mês imediatamente anterior.
->
-> - Letra B: Errada; O vencimento é na primeira quinzena.
->
-> - Letra D: Errada; A lei não usa o mesmo mês do ano anterior como referência.
->
-> - Letra E: Errada; O mês de referência e o vencimento estão errados.
->
-> 💡 5% do mês passado, pago na 1ª quinzena.
->
-
-> **Pegadinha provável:** Trocar o mês do fato gerador de referência ou a quinzena do vencimento.
-
-**Art. 70 · Lei 10.833**
-
-**Art. 70.** O descumprimento pelo importador, exportador ou adquirente de mercadoria importada por sua conta e ordem, da obrigação de manter, em boa guarda e ordem, os documentos relativos às transações que realizarem, pelo prazo decadencial estabelecido na legislação tributária a que estão submetidos, ou da obrigação de os apresentar à fiscalização aduaneira quando exigidos, implicará: (Vide)
-
-I - se relativo aos documentos comprobatórios da transação comercial ou os respectivos registros contábeis:
-
-a) a apuração do valor aduaneiro com base em método substitutivo ao valor de transação, caso exista dúvida quanto ao valor aduaneiro declarado; e
-
-b) o não-reconhecimento de tratamento mais benéfico de natureza tarifária, tributária ou aduaneira eventualmente concedido, com efeito retroativos à data do ==fato gerador==, caso não sejam apresentadas provas do regular cumprimento das condições previstas na legislação específica para obtê-lo;
-
-II - se relativo aos documentos obrigatórios de instrução das declarações aduaneiras:
-
-a) o arbitramento do preço da mercadoria para fins de determinação da base de cálculo, conforme os critérios definidos no art. 88 da Medida Provisória no 2.158-35, de 24 de agosto de 2001, se existir dúvida quanto ao preço efetivamente praticado; e
-
-b) a aplicação cumulativa das multas de:
-
-1. 5% (cinco por cento) do valor aduaneiro das mercadorias importadas; e
-
-2. 100% (cem por cento) sobre a diferença entre o preço declarado e o preço efetivamente praticado na importação ou entre o preço declarado e o preço arbitrado.
-
-(…) trecho; veja o artigo completo no ⚖️ da questão.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um importador deixou de apresentar à fiscalização aduaneira documentos comprobatórios da transação comercial e não apresentou provas do regular cumprimento das condições para o tratamento tributário mais benéfico que lhe fora concedido. O benefício
->
-> - A) não será reconhecido, com efeitos apenas a partir da data da intimação fiscal.
->
-> - B) será mantido, aplicando-se somente multa de 5% sobre o valor aduaneiro.
->
-> - C) não será reconhecido, com efeitos a partir do mês seguinte ao do fato gerador.
->
-> - D) não será reconhecido, com efeitos retroativos à data do fato gerador.
->
-> - E) será suspenso até a apresentação dos documentos, sem qualquer efeito retroativo.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 70** ▸ **I** ▸ **b** · Lei 10.833/2003
->
-> 📌 Sem prova do cumprimento das condições, o tratamento mais benéfico não é reconhecido, ==com efeitos retroativos à data do fato gerador==.
->
-> 🔑 importação · guarda de documentos · benefício fiscal · retroatividade
->
-> 🪤 Deslocar os efeitos para a data da intimação ou da autuação.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os efeitos retroagem à data do fato gerador, não à intimação.
->
-> - Letra B: Errada; A multa de 5% se liga aos documentos de instrução das declarações e não preserva o benefício.
->
-> - Letra C: Errada; A retroação alcança a própria data do fato gerador.
->
-> - Letra E: Errada; A consequência é o não reconhecimento retroativo, e não mera suspensão.
->
-> 💡 Sem prova, o benefício cai desde o fato gerador.
->
-
-> **Pegadinha provável:** Deslocar os efeitos para a data da intimação ou da autuação.
-
+- **Art. 19 · Lei 10.637** — O regime especial de parcelamento referido no art. 18 implica a consolidação dos débitos na data da opção e abrangerá a totalidade dos débitos existen… (1 questão)
+- **Art. 70 · Lei 10.833** — O descumprimento pelo importador, exportador ou adquirente de mercadoria importada por sua conta e ordem, da obrigação de manter, em boa guarda e orde… (1 questão)
 **Palavras-chave:** fato gerador · vencimento · pasep · parcela única · pis/pasep · receita bruta · cumulativo · não cumulativo
 
 **O que a banca cobra**
@@ -15062,56 +9016,7 @@ Na regra geral, ==PIS/PASEP== e ==COFINS== das pessoas jurídicas de direito pri
 >
 > 🪤 A banca pode acrescentar sucos ou energéticos à relação exclusiva.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A cerveja de malte está em outra posição; aqui a referência é à cerveja sem álcool.
->
-> - Letra B: Errada; O suco de fruta não integra a relação exclusiva.
->
-> - Letra C: Errada; A bebida energética não consta da relação, que inclui a água.
->
-> - Letra D: Errada; A cerveja sem álcool está expressamente incluída.
->
 > 💡 ARC: Água, Refri, Cerveja sem álcool.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo o texto adotado da legislação de 2003, uma pessoa jurídica que industrializa cerveja de malte deve calcular o PIS/PASEP e a COFINS sobre a receita bruta da venda desse produto com as alíquotas, respectivamente, de
->
-> - A) 0,65% e 3%.
->
-> - B) 1,6% e 7%.
->
-> - C) 2,5% e 11,9%.
->
-> - D) 11,9% e 2,5%.
->
-> - E) 2,5% e 7%.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 49** · Lei 10.833/2003
->
-> 📌 Importadores e industrializadores das bebidas abrangidas calculam PIS/PASEP e COFINS às alíquotas de ==2,5% e 11,9%==.
->
-> 🔑 cerveja de malte · industrialização · alíquotas · bebidas
->
-> 🪤 A banca pode inverter as alíquotas ou usar as de outro setor.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Esses percentuais são de outra regra, relativa a distribuidoras de álcool.
->
-> - Letra B: Errada; Esses percentuais se referem à venda de álcool carburante.
->
-> - Letra D: Errada; A ordem está invertida entre as duas contribuições.
->
-> - Letra E: Errada; O percentual da COFINS para esses produtos é de 11,9%.
->
-> 💡 Bebida: 2,5 de PIS, 11,9 de COFINS.
 >
 
 > **Pegadinha provável:** A banca pode acrescentar sucos ou energéticos à relação exclusiva.
@@ -15147,56 +9052,7 @@ Na regra geral, ==PIS/PASEP== e ==COFINS== das pessoas jurídicas de direito pri
 >
 > 🪤 A banca pode inserir o IRPJ ou restringir a retenção apenas a serviços.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O IRPJ não está entre os tributos abrangidos, e o PIS/PASEP está.
->
-> - Letra C: Errada; Os beneficiários previstos são pessoas jurídicas de direito privado.
->
-> - Letra D: Errada; A previsão abrange tanto o fornecimento de bens quanto os serviços.
->
-> - Letra E: Errada; A CSLL também está abrangida pela retenção.
->
 > 💡 Convênio retém o trio CSLL, COFINS e PIS, sobre bens e serviços.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Determinado Município pretende que seus órgãos passem a reter na fonte contribuições federais nos pagamentos a fornecedores privados. De acordo com a legislação de 2003, essa responsabilidade pela retenção pode ser estabelecida mediante
->
-> - A) decreto do Prefeito, comunicado em seguida à Secretaria da Receita Federal.
->
-> - B) lei municipal específica, dispensada a participação da União no ajuste.
->
-> - C) convênio celebrado com o respectivo Estado, por intermédio da Secretaria de Fazenda.
->
-> - D) protocolo firmado com a União, por intermédio da Procuradoria-Geral da Fazenda Nacional.
->
-> - E) convênio celebrado com a União, por intermédio da Secretaria da Receita Federal.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 33** · Lei 10.833/2003
->
-> 📌 A retenção por órgãos estaduais, distritais e municipais pode ser estabelecida por ==convênio== celebrado pela União, por intermédio da Secretaria da Receita Federal.
->
-> 🔑 convênio · retenção na fonte · Receita Federal · entes subnacionais
->
-> 🪤 A banca pode apresentar a retenção como automática ou instituída por ato local.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O instrumento previsto é o convênio, e não um ato unilateral municipal.
->
-> - Letra B: Errada; A previsão exige convênio do qual a União participa.
->
-> - Letra C: Errada; O convênio é celebrado pela União, por meio da Receita Federal.
->
-> - Letra D: Errada; O órgão indicado é a Secretaria da Receita Federal, mediante convênio.
->
-> 💡 Ente local só retém se conveniar.
 >
 
 > **Pegadinha provável:** A banca pode inserir o IRPJ ou restringir a retenção apenas a serviços.
@@ -15238,56 +9094,7 @@ Parágrafo único. Na hipótese do inciso I do caput, relativamente à venda de 
 >
 > 🪤 A banca pode trocar o valor da venda pelo custo ou tributar a mistura inteira.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A base é obtida pela aplicação do percentual de mistura sobre a venda.
->
-> - Letra C: Errada; O percentual de mistura é o fixado em lei, e não em contrato.
->
-> - Letra D: Errada; O percentual incide sobre o valor da venda, e não sobre o custo.
->
-> - Letra E: Errada; A base é a parcela correspondente à mistura, e não o que sobra dela.
->
 > 💡 Mistura da lei vezes valor da venda.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma distribuidora de álcool para fins carburantes obtém receita da venda desse produto e também de outras atividades. Segundo o texto adotado da legislação de 1998, as alíquotas de PIS/PASEP e de COFINS incidentes sobre a receita bruta das demais atividades são, respectivamente, de
->
-> - A) 1,6% e 7%.
->
-> - B) 0,65% e 7%.
->
-> - C) 1,6% e 3%.
->
-> - D) 0,65% e 3%.
->
-> - E) 3% e 0,65%.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 5º** ▸ **I e II** · Lei 9.718/1998
->
-> 📌 Para a distribuidora de álcool carburante, as demais atividades sujeitam-se a ==0,65% e 3%==, e a venda de álcool a 1,6% e 7%.
->
-> 🔑 distribuidora · álcool carburante · alíquotas · receita bruta
->
-> 🪤 A banca pode aplicar os percentuais do álcool às demais atividades.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Esses percentuais são os da venda de álcool para fins carburantes.
->
-> - Letra B: Errada; O percentual de 7% é o da COFINS sobre a venda de álcool.
->
-> - Letra C: Errada; O percentual de 1,6% é o do PIS/PASEP sobre a venda de álcool.
->
-> - Letra E: Errada; A ordem está invertida entre as duas contribuições.
->
-> 💡 Álcool: 1,6 e 7; resto: 0,65 e 3.
 >
 
 > **Pegadinha provável:** A banca pode trocar o valor da venda pelo custo ou tributar a mistura inteira.
@@ -15322,16 +9129,6 @@ Parágrafo único. Na hipótese do inciso I do caput, relativamente à venda de 
 > 🔑 PIS/PASEP · COFINS · direito privado · faturamento
 >
 > 🪤 A banca pode incluir pessoas de direito público ou trocar faturamento por lucro.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A regra geral menciona apenas as pessoas jurídicas de direito privado.
->
-> - Letra B: Errada; A grandeza indicada é o faturamento, e não o lucro líquido.
->
-> - Letra D: Errada; As pessoas físicas não são mencionadas na regra geral.
->
-> - Letra E: Errada; A regra trata de pessoas de direito privado e de faturamento.
 >
 > 💡 Privado que fatura, contribui.
 >
@@ -15368,16 +9165,6 @@ Parágrafo único. Na hipótese do inciso I do caput, relativamente à venda de 
 > 🔑 refinaria · petróleo · alíquotas próprias · sujeito passivo
 >
 > 🪤 A banca pode trocar a refinaria por outro elo da cadeia, como o varejista.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; O comerciante varejista não é o agente indicado na regra.
->
-> - Letra C: Errada; A atividade de transporte não é mencionada na regra.
->
-> - Letra D: Errada; A regra se refere ao refino, e não à extração de petróleo.
->
-> - Letra E: Errada; O adquirente consumidor não é o agente indicado na regra.
 >
 > 💡 Regra própria começa no refino.
 >
@@ -15450,47 +9237,6 @@ V - valor das contraprestações de operações de arrendamento mercantil de pes
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — FGV / 2024**
->
-> As Leis nº 10.637/2002 e 10.833/2003 instituíram o regime de apuração não cumulativo da Contribuição para o PIS e para a COFINS, respectivamente. Sobre o referido regime, assinale a afirmativa correta.
->
-> - A) É aplicável às pessoas jurídicas optantes pelo regime de tributação denominado “Simples Nacional”.
->
-> - B) O regime não cumulativo permite o desconto de créditos calculados em relação a determinados custos, despesas e encargos da sociedade empresária sobre o valor do PIS e da COFINS apurados.
->
-> - C) Estabelece a incidência de alíquotas diferenciadas em razão da atividade prestada pela pessoa jurídica.
->
-> - D) O regime não cumulativo contempla a possibilidade de se compensar o que for devido em cada operação com o montante cobrado nas operações anteriores.
->
-> - E) É legítima a incidência da contribuição ao PIS e da COFINS não cumulativas sobre os valores recebidos por empresa exportadora em razão da transferência a terceiros de créditos de ICMS.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 3** · Lei 10.833/2003
->
-> 📌 No regime não cumulativo, descontam-se ==créditos== sobre certos custos, despesas e encargos do valor apurado das contribuições.
->
-> 🔑 não cumulativo · créditos · custos · PIS · COFINS
->
-> ⚠️ A partir de 2027, a CBS substitui o PIS e a Cofins.
->
-> 🪤 A compensação com o cobrado nas operações anteriores é a lógica do ICMS e do IPI.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; optantes pelo Simples Nacional não se submetem a esse regime.
->
-> - Letra C: Errada; o regime se define por alíquotas próprias com créditos, não por diferenciação conforme a atividade.
->
-> - Letra D: Errada; descreve a não cumulatividade do ICMS e do IPI.
->
-> - Letra E: Errada; a transferência de créditos de ICMS por exportadora não sofre essas contribuições.
->
-> 💡 PIS/Cofins: crédito sobre base, não imposto contra imposto.
->
-
 > **Como já foi cobrado — CEBRASPE / 2025**
 >
 > Julgue o item que se segue, relativo ao Sistema Tributário Nacional. A contribuição para o financiamento da seguridade social (COFINS) admite os regimes de apuração cumulativo e não cumulativo, sendo, neste último, permitida a dedução de créditos apurados com base em custos, despesas e encargos da pessoa jurídica contribuinte.
@@ -15512,7 +9258,7 @@ V - valor das contraprestações de operações de arrendamento mercantil de pes
 > 💡 Não cumulativo = tem crédito.
 >
 
-> **Pegadinha provável:** A compensação com o cobrado nas operações anteriores é a lógica do ICMS e do IPI.
+> **Pegadinha provável:** A redação genérica não significa que todo custo ou despesa gere crédito.
 
 **Art. 3 · Lei 10.637**
 
@@ -15561,56 +9307,7 @@ V - valor das contraprestações de operações de arrendamento mercantil de pes
 >
 > 🪤 A banca pode trocar a exceção do optante pelo SIMPLES por uma inclusão.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; O arrendamento contratado com optante pelo SIMPLES é a exceção expressa ao crédito.
->
-> - Letra C: Errada; A hipótese se refere a arrendamento mercantil de pessoa jurídica, e não de pessoa física.
->
-> - Letra D: Errada; Não há exigência de vinculação à exportação para essa hipótese de crédito.
->
-> - Letra E: Errada; As contraprestações de arrendamento mercantil têm previsão própria de crédito, além dos aluguéis.
->
 > 💡 Leasing dá crédito; leasing do SIMPLES, não.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A pessoa jurídica sujeita ao PIS/Pasep não cumulativo poderá descontar créditos calculados em relação a bens recebidos em devolução quando a receita da respectiva venda
->
-> - A) tenha integrado o faturamento do próprio mês, vedado o crédito se a venda ocorreu em mês anterior.
->
-> - B) tenha integrado o faturamento do mês ou de mês anterior, ainda que não tenha sido tributada na forma da lei.
->
-> - C) deva integrar o faturamento de mês posterior, quando ocorrer a revenda dos bens devolvidos pelo adquirente.
->
-> - D) tenha integrado o faturamento de mês anterior, vedado o crédito para vendas e devoluções no mesmo mês.
->
-> - E) tenha integrado o faturamento do mês ou de mês anterior e sido tributada conforme a lei da não cumulatividade.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 3** ▸ **VIII** · Lei 10.637/2002
->
-> 📌 A devolução gera crédito se a receita da venda integrou o faturamento ==do mês ou de mês anterior== e foi tributada conforme a lei.
->
-> 🔑 devolução de vendas · faturamento · PIS/Pasep · tributação
->
-> 🪤 A banca pode restringir o crédito ao mês da devolução ou dispensar a tributação anterior.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; São admitidas também as vendas que integraram o faturamento de mês anterior.
->
-> - Letra B: Errada; Exige-se que a receita da venda tenha sido tributada conforme a lei.
->
-> - Letra C: Errada; O requisito diz respeito à venda já faturada, e não a uma revenda futura.
->
-> - Letra D: Errada; O faturamento do próprio mês também permite o crédito.
->
-> 💡 Voltou a mercadoria: faturou antes ou agora, e tributou, credita.
 >
 
 > **Pegadinha provável:** A banca pode trocar a exceção do optante pelo SIMPLES por uma inclusão.
@@ -15664,56 +9361,7 @@ II - compensação com débitos próprios, vencidos ou vincendos, relativos a tr
 >
 > 🪤 A banca pode estender à comercial exportadora os benefícios de crédito da pessoa jurídica vendedora.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Nessa hipótese a apuração de créditos vinculados à exportação é vedada.
->
-> - Letra C: Errada; A vedação alcança a própria apuração, qualquer que seja a forma de uso pretendida.
->
-> - Letra D: Errada; Sem possibilidade de apurar o crédito, não há o que ressarcir.
->
-> - Letra E: Errada; Não há previsão de renúncia da vendedora que afaste a vedação.
->
 > 💡 Quem vende para a trading aproveita; a trading não credita.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa exportadora de mercadorias apurou créditos de COFINS vinculados à receita de exportação e não conseguiu utilizá-los, até o final do trimestre do ano civil, por dedução ou compensação. Nessa situação, a empresa
->
-> - A) deverá estornar o crédito não utilizado, pois o seu aproveitamento se encerra ao final de cada trimestre civil.
->
-> - B) poderá transferir o crédito não utilizado a outra pessoa jurídica, para abatimento de débitos desta última.
->
-> - C) poderá solicitar o ressarcimento em dinheiro do crédito, observada a legislação específica aplicável à matéria.
->
-> - D) poderá solicitar o ressarcimento em dinheiro somente após o encerramento do ano civil em que apurado o crédito.
->
-> - E) terá direito apenas a manter o crédito para dedução da contribuição devida sobre operações no mercado interno.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 6** ▸ **§ 2º** · Lei 10.833/2003
->
-> 📌 O crédito vinculado à exportação não utilizado por dedução ou compensação até o final de cada ==trimestre do ano civil== pode ser objeto de pedido de ressarcimento em dinheiro.
->
-> 🔑 exportação · ressarcimento · trimestre civil · COFINS
->
-> 🪤 A banca pode trocar o trimestre por mês ou ano, ou permitir transferência a terceiros.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O fim do trimestre não extingue o crédito e permite pedir o ressarcimento.
->
-> - Letra B: Errada; A compensação prevista é com débitos próprios, sem previsão de transferência a terceiros.
->
-> - Letra D: Errada; O marco é o final de cada trimestre do ano civil, e não o encerramento do ano.
->
-> - Letra E: Errada; Além da dedução, há a compensação com débitos próprios e o ressarcimento em dinheiro.
->
-> 💡 Exportou e sobrou: deduz, compensa e, fechado o trimestre, pede em dinheiro.
 >
 
 > **Pegadinha provável:** A banca pode estender à comercial exportadora os benefícios de crédito da pessoa jurídica vendedora.
@@ -15754,16 +9402,6 @@ DO PROCESSO ADMINISTRATIVO FISCAL
 > 🔑 ressarcimento · créditos presumidos · correção monetária · protocolo administrativo
 >
 > 🪤 A demora de 10 meses ainda está dentro do prazo legal, logo não há resistência ilegítima.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a falta de decisão imediata não é resistência, pois o Fisco ainda está no prazo legal.
->
-> - Letra C: Errada; o termo inicial é o fim do prazo de análise, sem depender da intimação da decisão final.
->
-> - Letra D: Errada; trata-se de ressarcimento de crédito escritural, não de restituição de pagamento indevido.
->
-> - Letra E: Errada; a mora do Fisco além do prazo autoriza a correção, conforme a jurisprudência.
 >
 
 > **Pegadinha provável:** A demora de 10 meses ainda está dentro do prazo legal, logo não há resistência ilegítima.
@@ -15810,16 +9448,6 @@ VI - no art. 13 desta Lei. (Incluído pela Lei nº 10.865, de 2004)
 > 🔑 PIS/Pasep · benfeitorias · imóvel próprio · extensão da COFINS
 >
 > 🪤 A banca pode explorar a redação original do PIS/Pasep, que menciona apenas imóveis de terceiros.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A regra da COFINS sobre edificações, que inclui imóveis próprios, foi estendida ao PIS/Pasep.
->
-> - Letra B: Errada; A lei manda aplicar ao PIS/Pasep a regra da COFINS sobre edificações e benfeitorias.
->
-> - Letra C: Errada; Essa condição se refere a imóvel de terceiro locado e não limita o crédito sobre imóvel próprio.
->
-> - Letra E: Errada; A condição prevista é a utilização nas atividades da empresa, e não a locação a terceiros.
 >
 > 💡 Obra usada na atividade: própria ou alheia, o PIS segue a COFINS.
 >
@@ -15922,54 +9550,7 @@ a) vendas canceladas e aos descontos incondicionais concedidos;
 >
 > 🪤 Ajuste contábil, dividendo e equivalência patrimonial parecem receita, mas ficam fora da base.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o ganho por avaliação a valor justo é ajuste contábil excluído da base.
->
-> - Letra C: Errada; dividendos de participações societárias são excluídos da base, mesmo contabilizados como receita.
->
-> - Letra D: Errada; o resultado da equivalência patrimonial é expressamente excluído da base.
->
 > 💡 Vendeu bem do giro, tributa. Só ajustou ou avaliou, não tributa.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A sociedade Gama está sujeita à incidência não cumulativa da Contribuição para o PIS/Pasep. Para a formação da respectiva base de cálculo, o total das receitas compreende
->
-> - A) somente a receita bruta, com os respectivos valores do ajuste a valor presente.
->
-> - B) a receita bruta e somente as demais receitas ligadas à atividade principal.
->
-> - C) a receita líquida e todas as demais receitas, sem o ajuste a valor presente.
->
-> - D) o lucro operacional, acrescido das receitas financeiras auferidas no mês.
->
-> - E) a receita bruta e todas as demais receitas, com os respectivos valores do ajuste a valor presente.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 1º** ▸ **§ 1º** · Lei 10.637/2002
->
-> 📌 Na não cumulatividade, o total das receitas abrange a receita bruta e ==todas as demais receitas== da pessoa jurídica, com os valores do ajuste a valor presente.
->
-> 🔑 não cumulativo · total das receitas · ajuste a valor presente · PIS/Pasep
->
-> 🪤 A banca pode limitar a base à receita bruta, como se fosse apenas o faturamento.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; além da receita bruta, entram todas as demais receitas da pessoa jurídica.
->
-> - Letra B: Errada; não há limitação das demais receitas à atividade principal.
->
-> - Letra C: Errada; a base parte da receita bruta e considera o ajuste a valor presente.
->
-> - Letra D: Errada; a base é formada por receitas, não por lucro.
->
-> 💡 Não cumulativo: bruta MAIS todas as outras.
 >
 
 > **Pegadinha provável:** Ajuste contábil, dividendo e equivalência patrimonial parecem receita, mas ficam fora da base.
@@ -16023,56 +9604,7 @@ IV - as receitas de que trata o inciso IV do caput do art. 187 da Lei no 6.404, 
 >
 > 🪤 A banca tende a trocar receita bruta por receita líquida ou pelo total das receitas da não cumulatividade.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; essa é a formulação própria da incidência não cumulativa, não a definição de faturamento.
->
-> - Letra C: Errada; a referência legal é à receita bruta, e não à líquida.
->
-> - Letra D: Errada; faturamento é definido pela receita bruta, não por resultado.
->
-> - Letra E: Errada; a lei não restringe o faturamento a vendas de mercadorias faturadas.
->
 > 💡 Faturou? Olhe a receita BRUTA.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma instituição autorizada pelo Banco Central do Brasil realiza operações de câmbio. Na apuração das contribuições calculadas sobre o faturamento, considera-se receita bruta, nessas operações,
->
-> - A) o valor total das vendas de moeda estrangeira realizadas pela instituição.
->
-> - B) a soma do preço de compra e do preço de venda da moeda estrangeira.
->
-> - C) o valor total das compras de moeda estrangeira realizadas pela instituição.
->
-> - D) a diferença positiva entre o preço de venda e o preço de compra da moeda estrangeira.
->
-> - E) a diferença, positiva ou negativa, entre os preços de venda e de compra da moeda.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 3º** ▸ **§ 4º** · Lei 9.718/1998
->
-> 📌 Nas operações de câmbio de instituição autorizada pelo Banco Central, a receita bruta é a ==diferença positiva== entre os preços de venda e de compra da moeda estrangeira.
->
-> 🔑 câmbio · receita bruta · diferença positiva · Banco Central
->
-> 🪤 A banca pode oferecer o valor total da venda da moeda como receita bruta.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; considera-se apenas a diferença positiva, e não o valor total das vendas.
->
-> - Letra B: Errada; o critério é de diferença entre os preços, não de soma.
->
-> - Letra C: Errada; o preço de compra é subtraído, não constitui por si a receita.
->
-> - Letra E: Errada; somente a diferença positiva é considerada receita bruta.
->
-> 💡 No câmbio, só o ganho: venda menos compra, se positivo.
 >
 
 > **Pegadinha provável:** A banca tende a trocar receita bruta por receita líquida ou pelo total das receitas da não cumulatividade.
@@ -16126,54 +9658,7 @@ V - referentes a:
 >
 > 🪤 A receita bruta é apenas parte do total das receitas.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; restringe a base à receita bruta, deixando de fora as demais receitas.
->
-> - Letra C: Errada; parte apenas da receita bruta, quando a base é o total das receitas.
->
-> - Letra D: Errada; a receita líquida não é o ponto de partida.
->
 > 💡 Não cumulativo: todas as receitas.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A sociedade Épsilon, sujeita à Cofins não cumulativa, computou como receita a recuperação de créditos anteriormente baixados como perda. Esse valor não integrará a base de cálculo da contribuição
->
-> - A) ainda que represente ingresso de nova receita.
->
-> - B) desde que represente ingresso de nova receita.
->
-> - C) somente se o crédito for avaliado pelo patrimônio líquido.
->
-> - D) desde que não represente ingresso de nova receita.
->
-> - E) somente se o valor for distribuído como lucro ou dividendo.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 1º** ▸ **§ 3º** ▸ **V** ▸ **b** · Lei 10.833/2003
->
-> 📌 Reversões de provisões e recuperações de créditos baixados como perda ficam fora da base da Cofins quando ==não representem ingresso de novas receitas==.
->
-> 🔑 recuperação de créditos · provisões · Cofins · exclusão
->
-> 🪤 A banca pode suprimir ou inverter a condição de não haver ingresso de nova receita.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a exclusão é condicionada à inexistência de ingresso de nova receita.
->
-> - Letra B: Errada; a condição é exatamente a oposta.
->
-> - Letra C: Errada; a avaliação pelo patrimônio líquido diz respeito a investimentos, não à recuperação de créditos.
->
-> - Letra E: Errada; lucros e dividendos são hipótese distinta e não condicionam a recuperação de créditos.
->
-> 💡 Recuperou sem receita nova, não tributa.
 >
 
 > **Pegadinha provável:** A receita bruta é apenas parte do total das receitas.
@@ -16225,16 +9710,6 @@ V - valor das contraprestações de operações de arrendamento mercantil de pes
 >
 > 🪤 A devolução parece equivaler à venda cancelada, mas o tratamento no não cumulativo é diferente.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; vendas canceladas podem ser excluídas da base.
->
-> - Letra C: Errada; descontos incondicionais podem ser excluídos da base.
->
-> - Letra D: Errada; a revenda com contribuição já exigida por substituição tributária é excluída.
->
-> - Letra E: Errada; o ICMS destacado no documento fiscal não integra a base.
->
 > 💡 Cancelou: exclui. Devolveu no não cumulativo: credita.
 >
 
@@ -16280,14 +9755,6 @@ II - obrigações contraídas pela pessoa jurídica, inclusive empréstimos e fi
 > 🔑 empréstimo · variações monetárias · receitas financeiras · alíquota zero
 >
 > 🪤 A alíquota de 4% é a regra das receitas financeiras, mas há ressalva para variação cambial de empréstimos.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a receita não é retirada da base, apenas tem alíquota reduzida a zero.
->
-> - Letra C: Errada; não há isenção, e sim alíquota zero.
->
-> - Letra D: Errada; a alíquota geral das receitas financeiras não se aplica à variação cambial de empréstimos.
 >
 
 > **Pegadinha provável:** A alíquota de 4% é a regra das receitas financeiras, mas há ressalva para variação cambial de empréstimos.
@@ -16397,25 +9864,6 @@ XI - as receitas decorrentes de prestação de serviços das empresas jornalíst
 > 💡 Presumido ou arbitrado: cumulativo.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Julgue o item subsequente, a respeito da tributação sobre o lucro no Brasil. As empresas devem observar a forma de cálculo do PIS/PASEP e da COFINS, uma vez que, se optarem pelo lucro presumido para fins de cálculo do IRPJ e da CSLL, será adotado o método não cumulativo; já se optarem pelo lucro real, o método utilizado deverá ser o cumulativo.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 8º** ▸ **II** · Lei 10.637/2002 · **Art. 10** ▸ **II** · Lei 10.833/2003
->
-> 📌 No lucro presumido, PIS e Cofins são, em regra, ==cumulativos==, e não ~~não cumulativos~~; o lucro real leva à não cumulatividade.
->
-> 🔑 lucro presumido · lucro real · cumulativo · PIS/PASEP
->
-> ⚠️ Há exceções de receitas e pessoas que ficam no cumulativo mesmo no lucro real.
->
-> 💡 Presumido: cumulativo. Real: não cumulativo.
->
-
 **Art. 3 · Lei 9.718**
 
 **Art. 3º** O faturamento a que se refere o art. 2º compreende a receita bruta de que trata o art. 12 do Decreto-Lei no 1.598, de 26 de dezembro de 1977. (Redação dada pela Lei nº 12.973, de 2014) (Vigência) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
@@ -16465,56 +9913,7 @@ IV - as receitas de que trata o inciso IV do caput do art. 187 da Lei no 6.404, 
 >
 > 🪤 A banca pode trocar o ativo intangível por ativo financeiro ou o desconto incondicional por condicional.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A exclusão exige que a contrapartida seja ativo intangível representativo de direito de exploração.
->
-> - Letra C: Errada; São excluídos os descontos incondicionais, e não os condicionais.
->
-> - Letra D: Errada; A exclusão das recuperações só alcança as que não representem ingresso de novas receitas.
->
-> - Letra E: Errada; A exclusão por venda de bens refere-se ao ativo não circulante classificado como investimento, imobilizado ou intangível.
->
 > 💡 Concessão que sai da base: obra que vira INTANGÍVEL.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma instituição autorizada pelo Banco Central do Brasil a operar em câmbio comprou moeda estrangeira por R$ 4.800.000 e a vendeu por R$ 5.000.000. Para fins de apuração do PIS/Pasep e da Cofins, a receita bruta dessa operação corresponde a
->
-> - A) R$ 5.000.000, que é o preço total de venda da moeda estrangeira, sem a dedução do respectivo preço de compra.
->
-> - B) R$ 4.800.000, que é o preço de compra da moeda estrangeira, por representar o volume de recursos aplicado na operação.
->
-> - C) R$ 9.800.000, que é a soma dos preços de compra e de venda, por representar o volume financeiro total movimentado.
->
-> - D) R$ 200.000, que é a diferença positiva entre o preço de venda e o preço de compra da moeda estrangeira.
->
-> - E) R$ 4.900.000, que é a média entre os preços de compra e de venda da moeda estrangeira negociada no período.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 3** ▸ **§ 4º** · Lei 9.718/1998
->
-> 📌 Nas operações de câmbio de instituição autorizada pelo Banco Central, a receita bruta é a ==diferença positiva entre o preço de venda e o preço de compra== da moeda estrangeira.
->
-> 🔑 câmbio · receita bruta · Banco Central · diferença positiva
->
-> 🪤 A banca pode induzir o candidato a tomar o valor total da venda como receita bruta.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Nas operações de câmbio, a receita bruta não é o preço total de venda.
->
-> - Letra B: Errada; O preço de compra não constitui a receita bruta da operação.
->
-> - Letra C: Errada; A norma adota a diferença entre os preços, e não a sua soma.
->
-> - Letra E: Errada; Não há previsão de média de preços para determinar a receita bruta.
->
-> 💡 Câmbio tributa o ganho: venda menos compra.
 >
 
 > **Pegadinha provável:** A banca pode trocar o ativo intangível por ativo financeiro ou o desconto incondicional por condicional.
@@ -16564,56 +9963,7 @@ II - o valor do ==crédito presumido== apurado na forma deste parágrafo deverá
 >
 > 🪤 A banca pode aplicar à unidade imobiliária o parcelamento de 12 meses do estoque de abertura.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O parcelamento em 12 meses é a regra do estoque de abertura, não a da unidade imobiliária.
->
-> - Letra B: Errada; A utilização acompanha o recebimento da receita, e não a assinatura do contrato.
->
-> - Letra D: Errada; A conclusão da obra não é o critério de utilização do crédito.
->
-> - Letra E: Errada; A proporção se baseia na receita de venda recebida, e não nos custos incorridos.
->
 > 💡 Imóvel: recebeu, aproveitou.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Ao ingressar na incidência não cumulativa da Cofins, uma pessoa jurídica apurou estoque de abertura de R$ 1.200.000, formado por bens para revenda adquiridos de pessoas jurídicas domiciliadas no País, que dão direito ao crédito presumido segundo a regra geral. Esse crédito será de
->
-> - A) R$ 36.000, a ser utilizado integralmente no primeiro mês de incidência não cumulativa da contribuição.
->
-> - B) R$ 7.800, a ser utilizado em 12 parcelas mensais, iguais e sucessivas de R$ 650 cada uma delas.
->
-> - C) R$ 91.200, a ser utilizado em 12 parcelas mensais, iguais e sucessivas de R$ 7.600 cada uma delas.
->
-> - D) R$ 36.000, a ser utilizado em 24 parcelas mensais, iguais e sucessivas de R$ 1.500 cada uma delas.
->
-> - E) R$ 36.000, a ser utilizado em 12 parcelas mensais, iguais e sucessivas de R$ 3.000.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 12** ▸ **§ 1º** e **§ 2º** · Lei 10.833/2003
->
-> 📌 Na regra geral, o crédito presumido de Cofins sobre o estoque de abertura é de ==3% do valor do estoque, utilizado em 12 parcelas mensais==, iguais e sucessivas.
->
-> 🔑 estoque de abertura · crédito presumido · Cofins · 12 parcelas
->
-> 🪤 A banca pode misturar o percentual do PIS/Pasep (0,65%) com o da Cofins (3%).
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O crédito presumido é parcelado, e não utilizado de uma só vez.
->
-> - Letra B: Errada; O percentual de 0,65% refere-se ao PIS/Pasep, e não à Cofins.
->
-> - Letra C: Errada; O percentual aplicável ao estoque de abertura na regra geral é de 3%, e não de 7,6%.
->
-> - Letra D: Errada; O número de parcelas é 12, e não 24.
->
-> 💡 Estoque na Cofins: 3% em 12 vezes.
 >
 
 > **Pegadinha provável:** A banca pode aplicar à unidade imobiliária o parcelamento de 12 meses do estoque de abertura.
@@ -16685,187 +10035,14 @@ II - obrigações contraídas pela pessoa jurídica, inclusive empréstimos e fi
 >
 > 🪤 O hedge também pode ter alíquota zero, mas só quando ligado à atividade operacional.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; os juros sobre capital próprio não têm alíquota zero.
->
-> - Letra C: Errada; o hedge só se beneficia quando relacionado às atividades operacionais.
->
-> - Letra D: Errada; juros de empréstimos e financiamentos são receita financeira tributada.
->
 > 💡 Câmbio de exportação: zero.
 >
 
 > **Pegadinha provável:** O hedge também pode ter alíquota zero, mas só quando ligado à atividade operacional.
 
-**Art. 10 · Lei 10.833**
-
-**Art. 10.** Permanecem sujeitas às normas da legislação da ==COFINS==, vigentes anteriormente a esta Lei, não se lhes aplicando as disposições dos arts. 1º a 8º: (Produção de efeito) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
-
-I – as pessoas jurídicas referidas nos §§ 6º, 8º e 9º do art. 3º da Lei nº 9.718, de 27 de novembro de 1998, e na Lei que institui o Estatuto da Segurança Privada e da Segurança das Instituições Financeiras; (Redação dada pela Lei nº 14.967, de 2024)
-
-II - as pessoas jurídicas tributadas pelo imposto de renda com base no ==lucro presumido== ou arbitrado; (Vide Medida Provisória nº 497, de 2010)
-
-III - as pessoas jurídicas optantes pelo SIMPLES;
-
-IV - as pessoas jurídicas imunes a impostos;
-
-V - os órgãos públicos, as autarquias e fundações públicas federais, estaduais e municipais, e as fundações cuja criação tenha sido autorizada por lei, referidas no art. 61 do Ato das Disposições Constitucionais Transitórias da Constituição;
-
-VI - sociedades cooperativas, exceto as de produção agropecuária, sem prejuízo das deduções de que trata o art. 15 da Medida Provisória no 2.158-35, de 24 de agosto de 2001, e o art. 17 da Lei no 10.684, de 30 de maio de 2003, não lhes aplicando as disposições do § 7º do art. 3º das Leis nos 10.637, de 30 de dezembro de 2002, e 10.833, de 29 de dezembro de 2003, e as de consumo; (Redação dada pela Lei nº 10.865, de 2004)
-
-VII - as receitas decorrentes das operações:
-
-a) referidas no inciso IV do § 3º do art. 1º; (Vide Lei nº 11.727, de 2008) (Vigência)
-
-b) sujeitas à substituição tributária da ==COFINS==;
-
-c) referidas no art. 5º da Lei no 9.716, de 26 de novembro de 1998;
-
-(…) trecho; veja o artigo completo no ⚖️ da questão.
-
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> No que se refere ao imposto sobre transmissão causa mortis e doação de quaisquer bens ou direitos (ITCMD), ao PIS/PASEP, à COFINS e às participações governamentais, julgue o item subsequente. O PIS/PASEP e a COFINS são cobrados, em regra, conforme a forma de tributação das empresas, sendo utilizado o método cumulativo, no caso do lucro presumido, ou o método não cumulativo, no caso do lucro real.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 10** · Lei 10.833/2003
->
-> 📌 Em regra, PIS e COFINS seguem o regime ==cumulativo== no lucro presumido e o ==não cumulativo== no lucro real.
->
-> 🔑 PIS/PASEP · COFINS · lucro presumido · lucro real · não cumulativo
->
-> ⚠️ Há exceções por atividade e por receita. A CBS substitui o PIS e a COFINS a partir de 2027.
->
-> 🪤 A expressão 'em regra' salva o item, pois existem exceções no lucro real.
->
-> 💡 Presumido acumula; real não acumula.
->
-
-> **Pegadinha provável:** A expressão 'em regra' salva o item, pois existem exceções no lucro real.
-
-**Art. 3 · Lei 10.833**
-
-**Art. 3º** Do valor apurado na forma do art. 2º a pessoa jurídica poderá descontar créditos calculados em relação a: (Produção de efeito) (Vide Medida Provisória nº 497, de 2010) (Regulamento) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
-
-I - bens adquiridos para revenda, exceto em relação às mercadorias e aos produtos referidos: (Redação dada pela Lei nº 10.865, de 2004)
-
-a) no inciso III do § 3º do art. 1º desta Lei; e (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeitos)
-
-b) nos §§ 1º e 1º-A do art. 2º desta Lei; (Redação dada pela lei nº 11.787, de 2008) (Vide Lei nº 9.718, de 1998)
-
-II - bens e serviços, utilizados como insumo na prestação de serviços e na produção ou fabricação de bens ou produtos destinados à venda, inclusive combustíveis e lubrificantes, exceto em relação ao pagamento de que trata o art. 2º da Lei no 10.485, de 3 de julho de 2002, devido pelo fabricante ou importador, ao concessionário, pela intermediação ou entrega dos veículos classificados nas posições 87.03 e 87.04 da Tipi; (Redação dada pela Lei nº 10.865, de 2004)
-
-III - energia elétrica e energia térmica, inclusive sob a forma de vapor, consumidas nos estabelecimentos da pessoa jurídica; (Redação dada pela Lei nº 11.488, de 2007)
-
-IV - aluguéis de prédios, máquinas e equipamentos, pagos a pessoa jurídica, utilizados nas atividades da empresa;
-
-V - valor das contraprestações de operações de arrendamento mercantil de pessoa jurídica, exceto de optante pelo Sistema Integrado de Pagamento de Impostos e Contribuições das Microempresas e das Empresas de Pequeno Porte - SIMPLES; (Redação dada pela Lei nº 10.865, de 2004)
-
-(…) trecho; veja o artigo completo no ⚖️ da questão.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Na apuração não cumulativa da Cofins, uma indústria pretende descontar créditos do valor apurado da contribuição. É admitido o crédito calculado em relação a
->
-> - A) energia térmica, inclusive sob a forma de vapor, consumida nos estabelecimentos da própria pessoa jurídica.
->
-> - B) aluguéis de máquinas e equipamentos pagos a pessoa física e utilizados nas atividades da própria empresa.
->
-> - C) contraprestações de arrendamento mercantil pagas a pessoa jurídica optante pelo Simples, por bens usados na atividade.
->
-> - D) pagamentos feitos pelo fabricante ao concessionário pela intermediação ou entrega dos veículos indicados na legislação.
->
-> - E) bens recebidos em devolução cuja receita de venda nunca tenha integrado o faturamento do mês ou de mês anterior.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 3** ▸ **III** · Lei 10.833/2003
->
-> 📌 Geram crédito de Cofins a energia elétrica e a energia térmica, inclusive sob a forma de vapor, ==consumidas nos estabelecimentos da pessoa jurídica==.
->
-> 🔑 Cofins · não cumulatividade · créditos · energia térmica
->
-> 🪤 A banca pode trocar aluguel pago a pessoa jurídica por aluguel pago a pessoa física.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; O crédito sobre aluguéis exige pagamento a pessoa jurídica.
->
-> - Letra C: Errada; O crédito não alcança arrendamento contratado com optante pelo Simples.
->
-> - Letra D: Errada; Esses pagamentos são expressamente excetuados do crédito sobre insumos.
->
-> - Letra E: Errada; O crédito na devolução exige que a receita da venda tenha integrado o faturamento e sido tributada.
->
-> 💡 Vapor também é energia: consumiu no estabelecimento, creditou.
->
-
-> **Pegadinha provável:** A banca pode trocar aluguel pago a pessoa jurídica por aluguel pago a pessoa física.
-
-**Art. 11 · Lei 10.637**
-
-**Art. 11.** A pessoa jurídica contribuinte do ==PIS/Pasep==, submetida à apuração do valor devido na forma do art. 3º, terá direito a desconto correspondente ao ==estoque de abertura== dos bens de que tratam os incisos I e II desse artigo, adquiridos de pessoa jurídica domiciliada no País, existentes em 1º de dezembro de 2002. Produção de efeito (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
-
-§ 1º O montante de ==crédito presumido== será igual ao resultado da aplicação do percentual de 0,65% (sessenta e cinco centésimos por cento) sobre o valor do estoque.
-
-§ 2º O ==crédito presumido== calculado segundo os §§ 1º e 7º será utilizado em 12 (doze) parcelas mensais, iguais e sucessivas, a partir da data a que se refere o caput deste artigo. (Redação dada pela Lei nº 10.865, de 2004)
-
-§ 3º A pessoa jurídica que, tributada com base no ==lucro presumido==, passar a adotar o regime de tributação com base no ==lucro real==, terá, na hipótese de, em decorrência dessa opção, sujeitar-se à incidência não-cumulativa da contribuição para o ==PIS/Pasep==, direito a desconto correspondente ao estoque de abertura dos bens e ao aproveitamento do crédito presumido na forma prevista neste artigo.
-
-§ 4º O disposto no caput aplica-se também aos estoques de produtos acabados e em elaboração. (Incluído pela Lei nº 10.684, de 30.5.2003)
-
-(…) trecho; veja o artigo completo no ⚖️ da questão.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> A legislação do PIS/Pasep estendeu o desconto sobre o estoque de abertura a certos estoques de produtos que não geraram crédito na aquisição, destinados à fabricação de produtos submetidos à incidência monofásica. Essa extensão
->
-> - A) aplica-se inclusive aos estoques de produtos adquiridos a alíquota zero, mas não aos de produtos isentos.
->
-> - B) não se aplica aos estoques de produtos adquiridos a alíquota zero, isentos ou não alcançados pela contribuição.
->
-> - C) aplica-se a quaisquer estoques sem crédito na aquisição, inclusive os não alcançados pela contribuição.
->
-> - D) gera crédito presumido calculado pelo percentual de 0,65% sobre o valor do estoque assim alcançado.
->
-> - E) restringe-se aos estoques destinados a produtos monofásicos listados em leis específicas, sem alcançar outros.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 11** ▸ **§ 5º** e **§ 6º** · Lei 10.637/2002
->
-> 📌 A extensão do crédito aos estoques destinados a produtos monofásicos ==não alcança produtos adquiridos a alíquota zero, isentos ou não alcançados== pela contribuição.
->
-> 🔑 PIS/Pasep · estoque de abertura · incidência monofásica · alíquota zero
->
-> 🪤 A banca pode incluir na extensão os produtos isentos ou adquiridos a alíquota zero.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Tanto a alíquota zero quanto a isenção afastam a extensão.
->
-> - Letra C: Errada; Os estoques de produtos não alcançados pela incidência estão excluídos.
->
-> - Letra D: Errada; Para esses estoques, a alíquota prevista é de 1,65%, e não 0,65%.
->
-> - Letra E: Errada; A extensão alcança também quaisquer outros produtos submetidos à incidência monofásica.
->
-> 💡 Zero, isento ou fora do alcance: sem extensão.
->
-
-> **Pegadinha provável:** A banca pode incluir na extensão os produtos isentos ou adquiridos a alíquota zero.
-
+- **Art. 10 · Lei 10.833** — Permanecem sujeitas às normas da legislação da COFINS, vigentes anteriormente a esta Lei, não se lhes aplicando as disposições dos arts. 1º a 8º: (Pro… (1 questão)
+- **Art. 3 · Lei 10.833** — Do valor apurado na forma do art. 2º a pessoa jurídica poderá descontar créditos calculados em relação a: (Produção de efeito) (Vide Medida Provisória… (1 questão)
+- **Art. 11 · Lei 10.637** — A pessoa jurídica contribuinte do PIS/Pasep, submetida à apuração do valor devido na forma do art. 3º, terá direito a desconto correspondente ao estoq… (1 questão)
 **Palavras-chave:** cofins · pis/pasep · lucro presumido · lucro real · estoque de abertura · crédito presumido · cumulativo · lucro arbitrado
 
 **O que a banca cobra**
@@ -16983,56 +10160,7 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo cont
 >
 > 🪤 A banca troca redução de impacto por não incidência.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A Constituição manda reduzir o impacto, e não afastar a incidência.
->
-> - Letra B: Errada; A regra se refere a bens de capital, e não a bens de consumo.
->
-> - Letra C: Errada; A regra beneficia a aquisição feita pelo contribuinte do imposto.
->
-> - Letra E: Errada; A regra trata da aquisição; para produtos destinados ao exterior há não incidência.
->
 > 💡 Bem de capital: o IPI alivia, não some.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Assinale a opção que reúne apenas impostos da União cujas alíquotas a Constituição faculta ao Poder Executivo alterar, atendidas as condições e os limites estabelecidos em lei.
->
-> - A) Importação, exportação, produtos industrializados e propriedade territorial rural.
->
-> - B) Importação, exportação, produtos industrializados e operações financeiras.
->
-> - C) Importação, renda, produtos industrializados e operações financeiras.
->
-> - D) Exportação, produtos industrializados, operações financeiras e grandes fortunas.
->
-> - E) Importação, produtos industrializados, renda e propriedade territorial rural.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 153** ▸ **§ 1º** · CF/88
->
-> 📌 A alteração de alíquotas pelo Executivo alcança os impostos sobre importação, exportação, ==produtos industrializados== e operações financeiras.
->
-> 🔑 IPI · competência da União · alíquotas · extrafiscalidade
->
-> 🪤 A banca insere o imposto sobre a renda ou o imposto rural na lista.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O imposto sobre a propriedade territorial rural não está entre os abrangidos pela faculdade.
->
-> - Letra C: Errada; O imposto sobre a renda não está abrangido pela faculdade.
->
-> - Letra D: Errada; O imposto sobre grandes fortunas não está abrangido pela faculdade.
->
-> - Letra E: Errada; Os impostos sobre a renda e sobre a propriedade rural não estão abrangidos.
->
-> 💡 II, IE, IPI e IOF: os quatro que o Executivo ajusta.
 >
 
 > **Pegadinha provável:** A banca troca redução de impacto por não incidência.
@@ -17092,56 +10220,7 @@ b) entidades religiosas e templos de qualquer culto, inclusive suas organizaçõ
 >
 > 🪤 A banca limita a imunidade ao produto final ou a condiciona à finalidade não lucrativa da editora.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A imunidade alcança expressamente o papel destinado à impressão.
->
-> - Letra C: Errada; A imunidade recai sobre os livros e o papel, e não sobre a renda da editora.
->
-> - Letra D: Errada; A imunidade do papel não depende da natureza da editora.
->
-> - Letra E: Errada; A exigência de autor brasileiro diz respeito à imunidade musical.
->
 > 💡 Livro imune leva o papel junto.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Quanto à imunidade dos fonogramas e videofonogramas musicais produzidos no Brasil com obras de autores brasileiros, bem como dos suportes materiais que os contenham, a Constituição ressalva
->
-> - A) a etapa de distribuição comercial de mídias ópticas de leitura a laser.
->
-> - B) os arquivos digitais que contenham as obras musicais ou literomusicais.
->
-> - C) as obras de autores estrangeiros interpretadas por artistas brasileiros.
->
-> - D) a etapa de replicação industrial de mídias ópticas de leitura a laser.
->
-> - E) a etapa de gravação em estúdio das obras de autores brasileiros.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 150** ▸ **VI** ▸ **e** · CF/88
->
-> 📌 A imunidade musical não alcança a etapa de ==replicação industrial de mídias ópticas de leitura a laser==.
->
-> 🔑 imunidade · fonogramas · replicação industrial · mídias ópticas
->
-> 🪤 A banca estende a ressalva aos arquivos digitais ou troca replicação por distribuição.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A ressalva é da replicação industrial, e não da distribuição comercial.
->
-> - Letra B: Errada; Os arquivos digitais estão expressamente abrangidos pela imunidade.
->
-> - Letra C: Errada; Obras em geral interpretadas por artistas brasileiros são alcançadas.
->
-> - Letra E: Errada; O texto não exclui a gravação em estúdio.
->
-> 💡 Música brasileira é imune, a fábrica de CD não.
 >
 
 > **Pegadinha provável:** A banca limita a imunidade ao produto final ou a condiciona à finalidade não lucrativa da editora.
@@ -17249,56 +10328,7 @@ VI - no quarto dia da data da emissão da respectiva nota fiscal, quanto aos pro
 >
 > 🪤 A banca tenta deslocar o momento para o início da operação ou para o início do uso do produto.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; O marco é a conclusão da operação, e não o seu início.
->
-> - Letra C: Errada; O início do consumo é critério de outra hipótese, ligada ao papel imune.
->
-> - Letra D: Errada; A norma não toma a saída dos insumos como momento do fato gerador.
->
-> - Letra E: Errada; Esse prazo se aplica a produtos faturados que não deixaram o estabelecimento.
->
 > 💡 Fez no local? Terminou, gerou.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma indústria emitiu a nota fiscal de venda de um lote de produtos, mas, por problemas logísticos do transportador, a mercadoria permaneceu no estabelecimento por vários dias. Nessa situação, considera-se ocorrido o fato gerador do IPI:
->
-> - A) na própria data da emissão da nota fiscal, ainda que os produtos permaneçam fisicamente no estabelecimento do contribuinte.
->
-> - B) no terceiro dia da data da emissão da nota fiscal, se até o dia anterior os produtos não tiverem deixado o estabelecimento.
->
-> - C) no quarto dia da data da emissão da nota fiscal, se até o dia anterior os produtos não tiverem deixado o estabelecimento.
->
-> - D) somente na data da efetiva saída dos produtos do estabelecimento, qualquer que seja o tempo decorrido desde a emissão da nota.
->
-> - E) no quinto dia da data da emissão da nota fiscal, se até o dia anterior os produtos não tiverem sido entregues ao comprador.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 36** ▸ **VI** · Decreto 7.212/2010
->
-> 📌 Se os produtos não deixarem o estabelecimento até o dia anterior, o fato gerador ocorre ==no quarto dia da data da emissão da nota fiscal==.
->
-> 🔑 nota fiscal · quarto dia · saída não efetivada · fato gerador
->
-> 🪤 A banca troca o quarto dia por outro prazo ou antecipa o fato gerador para a data da emissão da nota.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A simples emissão da nota não é o momento previsto para produtos que não saíram.
->
-> - Letra B: Errada; O prazo correto é o quarto dia, e não o terceiro.
->
-> - Letra D: Errada; Há momento próprio quando os produtos não saem até o dia anterior ao quarto.
->
-> - Letra E: Errada; Troca o quarto dia pelo quinto e a saída pela entrega.
->
-> 💡 Nota emitida e produto parado: no QUARTO dia, o IPI é cobrado.
 >
 
 > **Pegadinha provável:** A banca tenta deslocar o momento para o início da operação ou para o início do uso do produto.
@@ -17358,56 +10388,7 @@ Irrelevância dos Aspectos Jurídicos
 >
 > 🪤 A banca apresenta retornos voluntários como se estivessem entre as exceções.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O retorno decorre da vontade do exportador, fora das hipóteses previstas.
->
-> - Letra B: Errada; A regra alcança produto nacional que retorna, e não produto estrangeiro.
->
-> - Letra C: Errada; A hipótese exige que o produto não tenha sido vendido nos prazos autorizados.
->
-> - Letra E: Errada; A recompra voluntária não está entre os casos de retorno previstos.
->
 > 💡 Voltou sem querer, não paga; voltou porque quis, cuidado.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Não constitui fato gerador do IPI a saída de produtos incorporados ao ativo permanente quando promovida:
->
-> - A) após dois anos da incorporação, pelo estabelecimento industrial ou equiparado que os tenha industrializado ou importado.
->
-> - B) após cinco anos da fabricação, pelo estabelecimento industrial ou equiparado que os tenha industrializado ou importado.
->
-> - C) após cinco anos da incorporação, pelo estabelecimento industrial ou equiparado que os tenha industrializado ou importado.
->
-> - D) após cinco anos da incorporação, por qualquer estabelecimento que os tenha adquirido de terceiros no mercado interno.
->
-> - E) após dez anos da incorporação, pelo estabelecimento industrial ou equiparado que os tenha industrializado ou importado.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 38** ▸ **III** · Decreto 7.212/2010
->
-> 📌 Não é fato gerador a saída, por quem industrializou ou importou, de produto do ativo permanente ==após cinco anos de sua incorporação==.
->
-> 🔑 ativo permanente · cinco anos · incorporação · não incidência
->
-> 🪤 A banca troca o termo inicial do prazo, da incorporação para a fabricação ou aquisição.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O prazo previsto é de cinco anos, e não de dois.
->
-> - Letra B: Errada; O prazo conta da incorporação ao ativo, e não da fabricação.
->
-> - Letra D: Errada; A regra se dirige a quem industrializou ou importou os produtos.
->
-> - Letra E: Errada; Eleva indevidamente o prazo, que é de cinco anos.
->
-> 💡 Ativo com cinco anos de casa sai sem IPI.
 >
 
 > **Pegadinha provável:** A banca apresenta retornos voluntários como se estivessem entre as exceções.
@@ -17465,16 +10446,6 @@ VIII - a operação efetuada fora do estabelecimento industrial, consistente na 
 >
 > 🪤 As demais alternativas descrevem exclusões expressas do conceito de industrialização, com aparência de fabricação.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o preparo de refrigerante em bares e restaurantes para venda direta é excluído da industrialização.
->
-> - Letra B: Errada; a confecção de vestuário por encomenda direta do consumidor, em oficina, é excluída.
->
-> - Letra D: Errada; a manipulação de medicamentos em farmácia, com receita, não é industrialização.
->
-> - Letra E: Errada; a montagem de óculos com receita médica é excluída do conceito.
->
 > 💡 Embalagem de apresentação para revenda: tem IPI.
 >
 
@@ -17527,16 +10498,6 @@ Exclusões
 >
 > 🪤 As outras alternativas são exclusões legais que parecem industrialização.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; o preparo por encomenda com preponderância do trabalho profissional é excluído.
->
-> - Letra C: Errada; a manipulação em farmácia com receita médica é excluída.
->
-> - Letra D: Errada; o refrigerante preparado em restaurante para o consumidor não é industrialização.
->
-> - Letra E: Errada; alimentos sem embalagem de apresentação, para consumo de funcionários, ficam fora do conceito.
->
 > 💡 Mudou a apresentação pela embalagem: industrializou.
 >
 
@@ -17581,67 +10542,12 @@ Parágrafo único. Para os efeitos deste impôsto, considera-se industrializado 
 >
 > 🪤 A opção do desembaraço aduaneiro fala em produto nacional.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o desembaraço aduaneiro que gera o imposto é o de produto estrangeiro.
->
-> - Letra C: Errada; a produção, por si só, não é fato gerador.
->
-> - Letra D: Errada; a venda ao consumidor final não é fato gerador do imposto.
->
 > 💡 Desembaraço só de produto estrangeiro.
 >
 
 > **Pegadinha provável:** A opção do desembaraço aduaneiro fala em produto nacional.
 
-**Art. 37 · Decreto 7.212**
-
-**Art. 37.** Na hipótese de venda, exposição à venda, ou consumo no território nacional, de produtos destinados ao exterior, ou na hipótese de descumprimento das condições estabelecidas para a isenção ou a suspensão do imposto, considerar-se-á ocorrido o ==fato gerador== na data da saída dos produtos do estabelecimento industrial ou equiparado a industrial (Lei nº 4.502, de 1964, art. 9º, § 1º, e Lei nº 9.532, de 1997, art. 37, inciso II ).
-
-Exceções
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Produtos que saíram de um estabelecimento industrial como destinados ao exterior acabaram sendo vendidos no território nacional. Para fins do IPI, o fato gerador considera-se ocorrido na data:
->
-> - A) da venda dos produtos no mercado interno ao respectivo adquirente nacional.
->
-> - B) da saída dos produtos do estabelecimento industrial ou equiparado a industrial.
->
-> - C) da exposição à venda dos produtos no território nacional pelo detentor.
->
-> - D) do consumo efetivo dos produtos no território nacional pelo destinatário.
->
-> - E) da constatação, pela fiscalização, de que os produtos não foram exportados.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 37** · Decreto 7.212/2010
->
-> 📌 Vendidos, expostos à venda ou consumidos no País produtos destinados ao exterior, o fato gerador considera-se ocorrido ==na data da saída do estabelecimento industrial ou equiparado==.
->
-> 🔑 exportação · venda interna · data da saída · fato gerador
->
-> 🪤 A banca induz a marcar a data da venda ou do consumo no mercado interno.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A venda revela a hipótese, mas a data considerada é a da saída.
->
-> - Letra C: Errada; A exposição à venda não fixa a data do fato gerador.
->
-> - Letra D: Errada; O consumo não é a data de referência adotada.
->
-> - Letra E: Errada; A data não depende da apuração fiscal, mas da saída do estabelecimento.
->
-> 💡 Era para exportar e ficou? Volta a data para a saída.
->
-
-> **Pegadinha provável:** A banca induz a marcar a data da venda ou do consumo no mercado interno.
-
+- **Art. 37 · Decreto 7.212** — Na hipótese de venda, exposição à venda, ou consumo no território nacional, de produtos destinados ao exterior, ou na hipótese de descumprimento das c… (1 questão)
 **Palavras-chave:** fato gerador · não incidência · hipótese de incidência · produtos alimentares · embalagens especiais de apresentação · revenda · industrialização · embalagem
 
 **O que a banca cobra**
@@ -17713,56 +10619,7 @@ Pagamento do Imposto Suspenso
 >
 > 🪤 Apresentar caso em que falta apenas um dos requisitos.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A equiparação é da empresa comercial atacadista.
->
-> - Letra B: Errada; Falta o controle direto ou indireto.
->
-> - Letra C: Errada; A posição está fora do intervalo de 87.01 a 87.05.
->
-> - Letra E: Errada; A controladora e encomendante deve ser domiciliada no exterior.
->
 > 💡 Atacado, controle de fora e 87.01 a 87.05.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Na hipótese de equiparação a industrial da comercial atacadista controlada por pessoa jurídica domiciliada no exterior, os produtos das posições 87.01 a 87.05 da TIPI por ela adquiridos devem ter sido industrializados
->
-> - A) por encomenda, por conta e ordem da própria comercial atacadista.
->
-> - B) pela própria comercial atacadista, em estabelecimento de sua propriedade.
->
-> - C) por encomenda, por conta e ordem da pessoa jurídica domiciliada no exterior.
->
-> - D) por encomenda, por conta e ordem de pessoa jurídica domiciliada no País.
->
-> - E) por iniciativa do fabricante, para venda a qualquer comprador interessado.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 137** · Decreto 7.212/2010
->
-> 📌 A equiparação exige produtos industrializados por encomenda ==por conta e ordem de pessoa jurídica domiciliada no exterior== controladora da atacadista.
->
-> 🔑 encomenda · conta e ordem · exterior · posições 87.01 a 87.05
->
-> 🪤 Atribuir a encomenda à atacadista ou a uma empresa nacional.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A encomenda é por conta e ordem da pessoa jurídica do exterior.
->
-> - Letra B: Errada; A norma trata de produtos industrializados por encomenda.
->
-> - Letra D: Errada; O encomendante deve ser domiciliado no exterior.
->
-> - Letra E: Errada; Exige-se industrialização por encomenda, por conta e ordem da controladora estrangeira.
->
-> 💡 Quem manda fazer está lá fora.
 >
 
 > **Pegadinha provável:** Apresentar caso em que falta apenas um dos requisitos.
@@ -17804,56 +10661,7 @@ III - a emprego no acondicionamento de produtos tributados.
 >
 > 🪤 Atribuir o acréscimo ao encomendante porque foi ele quem forneceu os insumos.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O encomendante fornece os insumos, mas o acréscimo cabe ao industrializador.
->
-> - Letra B: Errada; Esse fornecedor não é indicado como responsável pelo acréscimo.
->
-> - Letra C: Errada; O adquirente final não participa do acréscimo.
->
-> - Letra D: Errada; O transportador não é indicado como responsável pelo acréscimo.
->
 > 💡 Quem industrializa, soma.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um estabelecimento executa industrialização por encomenda com matérias-primas novas fornecidas pelo encomendante. Assinale a destinação dos produtos, pelo encomendante, em que o valor dessas matérias-primas deve ser acrescido pelo industrializador ao valor da operação.
->
-> - A) Revenda dos produtos pelo encomendante no comércio.
->
-> - B) Uso próprio do encomendante, sem revenda, nova industrialização ou acondicionamento de tributados.
->
-> - C) Emprego como matéria-prima em nova industrialização.
->
-> - D) Emprego como produto intermediário em nova industrialização.
->
-> - E) Emprego no acondicionamento de produtos tributados.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 191** · Decreto 7.212/2010
->
-> 📌 O acréscimo ocorre desde que o encomendante ==não destine os produtos a comércio, a nova industrialização ou ao acondicionamento de produtos tributados==.
->
-> 🔑 destinação · encomendante · acréscimo · matérias-primas
->
-> 🪤 Inverter a condição e exigir o acréscimo justamente quando há revenda ou nova industrialização.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A destinação a comércio afasta o acréscimo.
->
-> - Letra C: Errada; Essa destinação afasta o acréscimo.
->
-> - Letra D: Errada; Essa destinação afasta o acréscimo.
->
-> - Letra E: Errada; Essa destinação afasta o acréscimo.
->
-> 💡 Vai vender, transformar ou embalar tributado: não soma.
 >
 
 > **Pegadinha provável:** Atribuir o acréscimo ao encomendante porque foi ele quem forneceu os insumos.
@@ -17889,56 +10697,7 @@ III - a emprego no acondicionamento de produtos tributados.
 >
 > 🪤 Estender à venda interna um benefício só porque o produto saiu de zona voltada à exportação.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A venda ao mercado interno sujeita o produto ao imposto normalmente incidente.
->
-> - Letra B: Errada; Não há previsão de suspensão para essa venda.
->
-> - Letra C: Errada; Essa alíquota pertence ao regime de tributação simplificada na importação.
->
-> - Letra E: Errada; Não há condição relativa à natureza do adquirente.
->
 > 💡 ZPE vendeu para dentro, paga normal.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A sujeição dos produtos industrializados em Zona de Processamento de Exportação ao pagamento do imposto normalmente incidente na operação é prevista para o caso em que tais produtos são
->
-> - A) vendidos para o mercado externo.
->
-> - B) mantidos em estoque na própria zona, sem venda.
->
-> - C) industrializados na zona, qualquer que seja o seu destino.
->
-> - D) remetidos ao exterior para nova industrialização.
->
-> - E) vendidos para o mercado interno.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 125** · Decreto 7.212/2010
->
-> 📌 A previsão de pagamento normal do imposto para produtos de Zona de Processamento de Exportação tem como condição que sejam ==vendidos para o mercado interno==.
->
-> 🔑 ZPE · condição · mercado interno · IPI
->
-> 🪤 Trocar mercado interno por mercado externo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A previsão refere-se à venda para o mercado interno.
->
-> - Letra B: Errada; A previsão tem como condição a venda para o mercado interno.
->
-> - Letra C: Errada; A previsão não alcança indistintamente todos os destinos.
->
-> - Letra D: Errada; A hipótese prevista é a venda no mercado interno.
->
-> 💡 Interno paga.
 >
 
 > **Pegadinha provável:** Estender à venda interna um benefício só porque o produto saiu de zona voltada à exportação.
@@ -18039,56 +10798,7 @@ II - dos produtos nacionais, o valor total da operação de que decorrer a saíd
 >
 > 🪤 A banca sugere que o destaque do frete em separado o retira da base de cálculo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Frete e despesas acessórias cobrados do comprador integram o valor da operação.
->
-> - Letra B: Errada; As demais despesas acessórias também integram o valor.
->
-> - Letra C: Errada; O frete cobrado do comprador integra o valor.
->
-> - Letra D: Errada; Basta que sejam cobrados ou debitados ao comprador ou destinatário.
->
 > 💡 Cobrou do comprador, entrou na base.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Salvo disposição regulamentar em contrário, por ocasião do despacho de importação, o valor tributável do IPI sobre produto de procedência estrangeira corresponde ao valor que servir ou que serviria de base para o cálculo dos tributos aduaneiros,
->
-> - A) acrescido do montante desses tributos e dos encargos cambiais efetivamente pagos pelo importador ou dele exigíveis.
->
-> - B) acrescido do montante desses tributos, excluídos os encargos cambiais, ainda que efetivamente pagos pelo importador.
->
-> - C) acrescido dos encargos cambiais efetivamente pagos pelo importador, excluído o montante dos tributos aduaneiros.
->
-> - D) acrescido do montante desses tributos e apenas dos encargos cambiais já efetivamente pagos pelo importador.
->
-> - E) acrescido do montante desses tributos e da margem de lucro normal estimada para a revenda no mercado interno.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 190** ▸ **I** ▸ **a** · Decreto 7.212/2010
->
-> 📌 No despacho de importação, o valor tributável é a base dos tributos aduaneiros acrescida desses tributos e dos encargos cambiais ==efetivamente pagos pelo importador ou dele exigíveis==.
->
-> 🔑 importação · despacho · tributos aduaneiros · encargos cambiais
->
-> 🪤 A banca costuma excluir os tributos aduaneiros ou limitar os encargos cambiais aos já pagos.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; Os encargos cambiais integram o valor tributável.
->
-> - Letra C: Errada; O montante dos tributos aduaneiros também é acrescido.
->
-> - Letra D: Errada; Também entram os encargos cambiais exigíveis do importador.
->
-> - Letra E: Errada; A margem de lucro não compõe o valor tributável no despacho de importação.
->
-> 💡 Importou: base aduaneira + tributos + câmbio (pago ou exigível).
 >
 
 > **Pegadinha provável:** A banca sugere que o destaque do frete em separado o retira da base de cálculo.
@@ -18134,56 +10844,7 @@ II - no caso de ==produto nacional==, o custo de fabricação, acrescido dos cus
 >
 > 🪤 A banca troca média ponderada por média simples ou o mês precedente pelo mês da saída.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A média é ponderada, e não aritmética simples.
->
-> - Letra C: Errada; A referência principal é o mês precedente ao da saída.
->
-> - Letra D: Errada; Não se adota o maior preço, mas a média ponderada.
->
-> - Letra E: Errada; O período de referência é mensal.
->
 > 💡 Ponderada, do mês de trás; faltou, volta mais um.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Inexistindo preço corrente no mercado atacadista para produto nacional, nas situações em que ele serviria de referência, a base de cálculo do IPI tomará o custo de fabricação,
->
-> - A) acrescido dos custos financeiros, de venda, administração e publicidade, excluídos o lucro normal e as demais parcelas do preço.
->
-> - B) acrescido dos custos de venda e administração e do lucro normal, excluídos os custos financeiros e os de publicidade.
->
-> - C) acrescido dos custos financeiros, de venda, administração e publicidade, do lucro normal e das demais parcelas devidas ao preço.
->
-> - D) acrescido apenas do lucro normal, desprezando-se as despesas financeiras e comerciais posteriores à fabricação do produto.
->
-> - E) acrescido dessas despesas e do lucro normal, salvo se o produto vier de outro estabelecimento industrial da mesma firma.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 196** ▸ **parágrafo único** ▸ **II** · Decreto 7.212/2010
->
-> 📌 Sem preço corrente, a base do produto nacional parte do custo de fabricação e soma custos financeiros, de venda, administração e publicidade, ==lucro normal e demais parcelas== adicionáveis ao preço.
->
-> 🔑 produto nacional · custo de fabricação · lucro normal · publicidade
->
-> 🪤 A banca omite o lucro normal ou a publicidade, ou cria exceção para produto vindo de outro estabelecimento da firma.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O lucro normal e as demais parcelas também são acrescidos.
->
-> - Letra B: Errada; Custos financeiros e de publicidade também integram a base.
->
-> - Letra D: Errada; As despesas financeiras, de venda, administração e publicidade são incluídas.
->
-> - Letra E: Errada; A regra vale ainda que o produto venha de outro estabelecimento da mesma firma.
->
-> 💡 Fabricação + finanças, venda, administração, propaganda e lucro.
 >
 
 > **Pegadinha provável:** A banca troca média ponderada por média simples ou o mês precedente pelo mês da saída.
@@ -18221,56 +10882,7 @@ Parágrafo único. Na falta de informação sobre o peso da mercadoria, adotar-s
 >
 > 🪤 A banca troca peso líquido por peso bruto.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Adota-se o peso líquido, e não o bruto.
->
-> - Letra B: Errada; A mediana se refere aos valores por quilograma, e não ao peso.
->
-> - Letra C: Errada; Importações anteriores do mesmo importador não são o critério.
->
-> - Letra E: Errada; Considera-se a unidade de carga utilizada naquele transporte, sem média.
->
 > 💡 Sem peso, vale o líquido que cabe na carga usada.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em uma importação, o extravio da mercadoria, somado à descrição genérica nos documentos comerciais e de transporte disponíveis, tornou impossível identificá-la. Nesse caso, a base de cálculo da tributação simplificada será arbitrada em valor equivalente à
->
-> - A) média dos valores por quilograma das importações definitivas pela mesma via de transporte, declaradas no semestre anterior.
->
-> - B) mediana dos valores por quilograma das importações definitivas pela mesma via de transporte, declaradas no semestre anterior.
->
-> - C) mediana dos valores por quilograma das importações definitivas por qualquer via de transporte, declaradas no semestre anterior.
->
-> - D) mediana dos valores por quilograma das importações definitivas pela mesma via de transporte, declaradas no ano anterior.
->
-> - E) mediana dos valores por quilograma das importações temporárias pela mesma via de transporte, declaradas no semestre anterior.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 198** · Decreto 7.212/2010
->
-> 📌 Impossibilitada a identificação da mercadoria, a base é arbitrada pela ==mediana dos valores por quilograma== das importações definitivas pela mesma via no semestre anterior, com frete e seguro internacionais.
->
-> 🔑 arbitramento · mediana · tributação simplificada · semestre anterior
->
-> 🪤 A banca troca mediana por média ou semestre por ano.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O critério é a mediana, e não a média.
->
-> - Letra C: Errada; Consideram-se apenas as importações pela mesma via de transporte.
->
-> - Letra D: Errada; O período é o semestre anterior.
->
-> - Letra E: Errada; Consideram-se as mercadorias importadas a título definitivo.
->
-> 💡 Mediana, mesma via, semestre anterior.
 >
 
 > **Pegadinha provável:** A banca troca peso líquido por peso bruto.
@@ -18314,16 +10926,6 @@ Da Base de Cálculo
 >
 > 🪤 A banca tende a transformar a regra geral em regra exclusiva, negando outras modalidades de cálculo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A regra geral não exclui outra modalidade prevista em legislação específica.
->
-> - Letra B: Errada; As alíquotas incidem sobre o valor tributável, e não sobre o custo de fabricação.
->
-> - Letra D: Errada; As alíquotas são as constantes da TIPI.
->
-> - Letra E: Errada; A outra modalidade depende de legislação específica, e não de acordo.
->
 > 💡 TIPI sobre valor é a regra, não a única.
 >
 
@@ -18363,16 +10965,6 @@ II - o valor que serviu de base de cálculo do imposto no desembaraço aduaneiro
 > 🔑 arrendamento mercantil · importador · desembaraço · arrendatário
 >
 > 🪤 A banca inverte o sentido da comparação, trocando superior por inferior.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A condição é preço igual ou superior, e não inferior.
->
-> - Letra B: Errada; A comparação é com o preço da importação direta pelo arrendatário.
->
-> - Letra C: Errada; A comparação não considera revenda pelo arrendador.
->
-> - Letra E: Errada; A condição não é ser inferior ao preço do atacado.
 >
 > 💡 Leasing no valor do desembaraço: preço igual ou maior que o da importação direta.
 >
@@ -18470,56 +11062,7 @@ Da Forma de Efetuar o Recolhimento
 >
 > 🪤 A banca costuma aplicar à importação a regra de débitos menos créditos do período.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; Essa é a regra residual, aplicável aos demais casos.
->
-> - Letra C: Errada; Essa fórmula é própria das operações de quem não é contribuinte habitual.
->
-> - Letra D: Errada; Essa fórmula se refere à comercialização de produtos trazidos como bagagem.
->
-> - Letra E: Errada; Na importação, o valor é o constante do registro da declaração de importação.
->
 > 💡 Importou, o valor está na DI do SISCOMEX.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Nas operações realizadas por firmas ou pessoas não sujeitas habitualmente ao pagamento do IPI, a importância a recolher será
->
-> - A) o valor integral do tributo devido, sem considerar o consignado no documento fiscal de aquisição.
->
-> - B) o valor consignado no documento fiscal de aquisição do produto, independentemente do tributo devido.
->
-> - C) a diferença entre o tributo devido e o consignado no documento fiscal de aquisição do produto.
->
-> - D) o resultado do cálculo do imposto do período, deduzidos os créditos apurados nesse mesmo período.
->
-> - E) o valor integral do imposto dispensado na aquisição do produto pela firma ou pessoa envolvida.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 260** ▸ **III** · Decreto 7.212/2010
->
-> 📌 Quem não é contribuinte habitual recolhe ==a diferença entre o tributo devido e o consignado no documento fiscal de aquisição==.
->
-> 🔑 contribuinte não habitual · diferença · documento fiscal · aquisição
->
-> 🪤 A banca pode exigir o tributo integral, ignorando o valor consignado na aquisição.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O valor consignado na aquisição é abatido do tributo devido.
->
-> - Letra B: Errada; Recolhe-se a diferença, e não o valor já consignado na aquisição.
->
-> - Letra D: Errada; Essa é a regra residual, aplicável aos demais casos.
->
-> - Letra E: Errada; O imposto dispensado integral se liga à bagagem desembaraçada com isenção.
->
-> 💡 Contribuinte eventual paga só a diferença.
 >
 
 > **Pegadinha provável:** A banca costuma aplicar à importação a regra de débitos menos créditos do período.
@@ -18561,56 +11104,7 @@ Da Forma de Efetuar o Recolhimento
 >
 > 🪤 A banca pode apresentar o equiparado a industrial ou a pequena empresa como exceção à apuração mensal.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O equiparado a industrial está abrangido pela apuração mensal nas saídas.
->
-> - Letra B: Errada; Essa é justamente a hipótese central da apuração mensal.
->
-> - Letra C: Errada; A apuração mensal alcança expressamente essa microempresa.
->
-> - Letra E: Errada; A apuração mensal alcança expressamente essa empresa.
->
 > 💡 Saiu do estabelecimento: mês; desembaraçou na aduana: fora do mês.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa de pequeno porte industrial, não optante pelo Simples Nacional, promove regularmente saídas de produtos tributados pelo IPI de seu estabelecimento. Quanto ao período de apuração do imposto incidente nessas saídas, é correto afirmar que ele é
->
-> - A) decendial, pois a apuração mensal não alcança as empresas de pequeno porte, ainda que fora do Simples Nacional.
->
-> - B) mensal, pois a regra geral de apuração também alcança a empresa de pequeno porte não optante pelo Simples Nacional.
->
-> - C) quinzenal, pois a empresa de pequeno porte fora do Simples Nacional segue período intermediário próprio.
->
-> - D) trimestral, pois o porte da empresa autoriza a apuração por trimestre-calendário do imposto devido nas saídas.
->
-> - E) determinado a cada operação, pois a empresa não optante pelo Simples Nacional apura o imposto por saída realizada.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 259** ▸ **§ 2º** · Decreto 7.212/2010
->
-> 📌 O período de apuração mensal do IPI nas saídas aplica-se ==também às microempresas e empresas de pequeno porte não optantes pelo Simples Nacional==.
->
-> 🔑 apuração mensal · saídas · empresa de pequeno porte · não optante
->
-> 🪤 A banca tende a sugerir que o porte da empresa, mesmo fora do Simples Nacional, muda o período de apuração.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A regra mensal alcança expressamente a empresa de pequeno porte não optante.
->
-> - Letra C: Errada; Não há período quinzenal próprio para essas empresas.
->
-> - Letra D: Errada; O trimestre-calendário se relaciona à acumulação de saldo credor, não à apuração das saídas.
->
-> - Letra E: Errada; As saídas são apuradas por período mensal, e não operação a operação.
->
-> 💡 Fora do Simples, pequeno apura como grande: por mês.
 >
 
 > **Pegadinha provável:** A banca pode apresentar o equiparado a industrial ou a pequena empresa como exceção à apuração mensal.
@@ -18650,56 +11144,7 @@ Da Forma de Efetuar o Recolhimento
 >
 > 🪤 A banca sugere estorno ou restituição imediata do saldo credor.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O saldo credor não é perdido nem estornado, mas transferido.
->
-> - Letra B: Errada; A regra é a transferência para o período seguinte, não a restituição imediata.
->
-> - Letra C: Errada; A transferência é temporal, para o período seguinte, e não para o adquirente.
->
-> - Letra E: Errada; Os créditos são deduzidos do imposto devido pelas saídas de produtos.
->
 > 💡 Sobrou crédito, leva para o próximo período.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Sobre o saldo credor de IPI decorrente da aquisição de matéria-prima, produto intermediário e material de embalagem aplicados na industrialização, que o contribuinte não puder deduzir do imposto devido na saída de outros produtos, é correto afirmar que aquele
->
-> - A) acumulado em cada trimestre-calendário poderá ser utilizado na forma regulamentar, inclusive quando os insumos forem aplicados em produto tributado à alíquota zero.
->
-> - B) acumulado em cada ano-calendário poderá ser utilizado na forma regulamentar, inclusive quando os insumos forem aplicados em produto tributado à alíquota zero.
->
-> - C) acumulado em cada trimestre-calendário poderá ser utilizado na forma regulamentar, salvo quando os insumos forem aplicados em produto isento.
->
-> - D) acumulado em cada trimestre-calendário deverá ser estornado quando os insumos forem aplicados em produto tributado à alíquota zero.
->
-> - E) apurado em cada mês poderá ser utilizado na forma regulamentar, apenas quando os insumos forem aplicados em produto exportado com imunidade.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 256** ▸ **§ 2º** · Decreto 7.212/2010
->
-> 📌 O saldo credor de insumos acumulado ==em cada trimestre-calendário== e não dedutível pode ser utilizado conforme o regulamento, inclusive se aplicado em produto isento, de alíquota zero ou exportado com imunidade.
->
-> 🔑 saldo credor · trimestre-calendário · insumos · alíquota zero
->
-> 🪤 A banca troca o trimestre-calendário por mês ou ano, ou exclui produto isento ou de alíquota zero.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A acumulação é considerada por trimestre-calendário, e não por ano.
->
-> - Letra C: Errada; O produto isento está expressamente incluído.
->
-> - Letra D: Errada; A alíquota zero não impõe estorno nessa hipótese; o saldo pode ser utilizado.
->
-> - Letra E: Errada; O marco é trimestral e abrange também produto isento ou de alíquota zero.
->
-> 💡 Saldo de insumo que sobra se junta por trimestre.
 >
 
 > **Pegadinha provável:** A banca sugere estorno ou restituição imediata do saldo credor.
@@ -18736,16 +11181,6 @@ Parágrafo único. No livro Registro de Apuração do IPI serão também registr
 > 🔑 Registro de Apuração · modelo 8 · totais · CFOP
 >
 > 🪤 A banca restringe o livro às saídas ou o transforma em registro documento a documento.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O livro consigna totais extraídos dos livros próprios, e não cada documento.
->
-> - Letra B: Errada; Abrange entradas e saídas, além de débitos, créditos e saldos.
->
-> - Letra C: Errada; Os totais seguem os períodos de apuração fixados no Regulamento.
->
-> - Letra D: Errada; São consignados também os valores fiscais, e os saldos são registrados.
 >
 > 💡 Modelo 8 é o resumo: totais, débitos, créditos e saldo.
 >
@@ -18856,56 +11291,7 @@ V - operações com ouro, ativo financeiro, ou instrumento cambial (Lei no 7.766
 >
 > 🪤 Estender ao câmbio a exclusão que vale só para o crédito.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A exclusão no crédito não afasta a incidência no câmbio.
->
-> - Letra C: Errada; A regra é inversa: exclui-se o crédito e preserva-se o câmbio.
->
-> - Letra D: Errada; O crédito externo não se submete ao IOF sobre crédito.
->
-> - Letra E: Errada; A exclusão prevista refere-se ao IOF sobre crédito.
->
 > 💡 Crédito de fora: sai do crédito, fica no câmbio.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo o Regulamento do IOF, o imposto incide sobre operações de seguro realizadas por
->
-> - A) seguradoras, entidades fechadas de previdência complementar e equiparadas a instituições financeiras.
->
-> - B) seguradoras, excluídas as entidades abertas de previdência complementar e as equiparadas.
->
-> - C) seguradoras, entidades abertas de previdência complementar e equiparadas a instituições financeiras.
->
-> - D) empresas de factoring, entidades abertas de previdência complementar e pessoas físicas.
->
-> - E) seguradoras e empresas que prestam cumulativamente assessoria creditícia e gestão de crédito.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 2** ▸ **III** · Decreto 6.306/2007
->
-> 📌 O IOF-seguro alcança operações de seguradoras, ==entidades abertas de previdência complementar== e equiparadas a instituições financeiras.
->
-> 🔑 IOF · seguro · seguradoras · previdência aberta
->
-> 🪤 Trocar entidades abertas por fechadas.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A previsão se refere a entidades abertas, não fechadas.
->
-> - Letra B: Errada; As entidades abertas e as equiparadas são expressamente incluídas.
->
-> - Letra D: Errada; Factoring é tratado nas operações de crédito, e pessoas físicas não constam.
->
-> - Letra E: Errada; Essas empresas figuram nas operações de crédito, não nas de seguro.
->
-> 💡 No IOF-seguro, a previdência é a ABERTA.
 >
 
 > **Pegadinha provável:** Estender ao câmbio a exclusão que vale só para o crédito.
@@ -18979,56 +11365,7 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo cont
 >
 > 🪤 Misturar a materialidade do IOF com a de outros impostos federais.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A propriedade territorial rural é materialidade de outro imposto federal.
->
-> - Letra C: Errada; Seguro e valores mobiliários integram a competência, sem exclusão.
->
-> - Letra D: Errada; Importação e exportação de produtos são materialidades de impostos distintos.
->
-> - Letra E: Errada; Renda e proventos são materialidade do imposto de renda.
->
 > 💡 IOF = Crédito, Câmbio, Seguro e Títulos (3C + S + T).
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Quanto às alíquotas do imposto sobre operações de crédito, câmbio, seguro e títulos ou valores mobiliários, a Constituição Federal estabelece que
->
-> - A) é facultado ao Poder Executivo alterá-las, sem sujeição a condições ou limites fixados em lei.
->
-> - B) é facultado ao Poder Executivo alterá-las, atendidas as condições e os limites estabelecidos em lei.
->
-> - C) é facultado ao Poder Executivo alterá-las, atendidas as condições e os limites fixados em decreto.
->
-> - D) é facultado ao Poder Executivo alterar sua base de cálculo, atendidos os limites estabelecidos em lei.
->
-> - E) é vedado ao Poder Executivo alterá-las, pois toda modificação depende de lei complementar.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 153** ▸ **§ 1º** · CF/88
->
-> 📌 O Poder Executivo pode alterar as alíquotas do IOF, ==atendidas as condições e os limites estabelecidos em lei==.
->
-> 🔑 IOF · alíquotas · Poder Executivo · limites legais
->
-> 🪤 Sugerir que a alteração pelo Executivo é livre ou que alcança a base de cálculo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A faculdade depende das condições e dos limites legais.
->
-> - Letra C: Errada; As condições e os limites são os estabelecidos em lei, não em decreto.
->
-> - Letra D: Errada; A faculdade prevista diz respeito às alíquotas, não à base de cálculo.
->
-> - Letra E: Errada; O texto constitucional admite expressamente a alteração pelo Executivo.
->
-> 💡 Executivo mexe na alíquota, mas dentro da cerca da lei.
 >
 
 > **Pegadinha provável:** Misturar a materialidade do IOF com a de outros impostos federais.
@@ -19085,16 +11422,6 @@ VIII - nas demais operações de ==câmbio==: trinta e oito centésimos por cent
 > 🔑 IOF · câmbio · alíquota máxima · limite
 >
 > 🪤 Confundir o teto com alíquotas específicas, como a de 0,38%.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O teto previsto no regulamento é superior a esse percentual.
->
-> - Letra B: Errada; O teto não é de vinte por cento, mas de cinco pontos acima.
->
-> - Letra C: Errada; O percentual supera o teto fixado no regulamento.
->
-> - Letra E: Errada; Esse percentual aparece como alíquota de certas operações, não como teto.
 >
 > 💡 Câmbio tem teto de um quarto: 25%.
 >
@@ -19215,56 +11542,7 @@ I - empréstimo sob qualquer modalidade, inclusive abertura de crédito e descon
 >
 > 🪤 A banca pode transformar a regra em absoluta ou invertê-la.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A regra é a oposta: o débito de encargos não configura entrega de recursos.
->
-> - Letra B: Errada; A regra é a não configuração, e a liberação parcelada não é a exceção ligada a ela.
->
-> - Letra C: Errada; O regulamento ressalva uma hipótese, de modo que a regra não é absoluta.
->
-> - Letra D: Errada; Não há regra que atribua ao débito de encargos esse efeito no vencimento.
->
 > 💡 Encargo debitado não é dinheiro entregue, salvo exceção.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Para fins do IOF, a expressão “operações de crédito” compreende, além do empréstimo sob qualquer modalidade, o mútuo de recursos financeiros
->
-> - A) somente quando o mutuante for instituição financeira.
->
-> - B) entre pessoas jurídicas ou entre pessoa jurídica e pessoa física.
->
-> - C) apenas entre pessoas jurídicas, excluídas as pessoas físicas.
->
-> - D) entre quaisquer pessoas, inclusive entre duas pessoas físicas.
->
-> - E) somente entre pessoa jurídica e empresa que exerça factoring.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 3** ▸ **§ 3º** ▸ **III** · Decreto 6.306/2007
->
-> 📌 São operações de crédito o mútuo de recursos financeiros ==entre pessoas jurídicas ou entre pessoa jurídica e pessoa física==.
->
-> 🔑 IOF crédito · mútuo · pessoa jurídica · pessoa física
->
-> 🪤 A banca tende a exigir instituição financeira ou a incluir o mútuo entre pessoas físicas.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O mútuo abrangido não é condicionado à presença de instituição financeira.
->
-> - Letra C: Errada; Também está abrangido o mútuo entre pessoa jurídica e pessoa física.
->
-> - Letra D: Errada; O texto não inclui o mútuo entre duas pessoas físicas.
->
-> - Letra E: Errada; O factoring é tratado na alienação de direitos creditórios, não como requisito do mútuo.
->
-> 💡 Mútuo no IOF: PJ com PJ ou PJ com PF.
 >
 
 > **Pegadinha provável:** A banca pode transformar a regra em absoluta ou invertê-la.
@@ -19309,16 +11587,6 @@ Parágrafo único. A incidência definida no inciso I exclui a definida no incis
 > 🔑 IOF · fato gerador · empréstimos · câmbio
 >
 > 🪤 As demais alternativas descrevem fatos geradores de outros tributos.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a propriedade de veículos é fato gerador do IPVA.
->
-> - Letra B: Errada; a aquisição de imóveis se relaciona a impostos de transmissão, não ao IOF.
->
-> - Letra C: Errada; a obtenção de renda é fato gerador do imposto de renda.
->
-> - Letra E: Errada; grandes fortunas são objeto de outro imposto federal previsto na Constituição.
 >
 
 > **Pegadinha provável:** As demais alternativas descrevem fatos geradores de outros tributos.
@@ -19376,16 +11644,6 @@ V - operações com ouro, ativo financeiro, ou instrumento cambial (Lei no 7.766
 >
 > 🪤 A última afirmativa troca quem vende o crédito por quem o compra.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; considera verdadeira a última afirmativa, mas na factoring o contribuinte é quem aliena o crédito.
->
-> - Letra C: Errada; inverte as três: as duas primeiras são verdadeiras e a terceira é falsa.
->
-> - Letra D: Errada; nega a condição de responsável da seguradora e aceita o adquirente como contribuinte.
->
-> - Letra E: Errada; as regras sobre seguro e crédito externo descritas são verdadeiras.
->
 > 💡 Seguro: segurado paga, seguradora recolhe. Factoring: quem vende é o contribuinte.
 >
 
@@ -19425,16 +11683,6 @@ Dos Responsáveis
 > 🔑 seguradoras · responsáveis tributárias · crédito externo · factoring · contribuinte
 >
 > 🪤 A última afirmativa troca quem vende o crédito por quem o compra.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; considera verdadeira a última afirmativa, mas na factoring o contribuinte é quem aliena o crédito.
->
-> - Letra C: Errada; inverte as três: as duas primeiras são verdadeiras e a terceira é falsa.
->
-> - Letra D: Errada; nega a condição de responsável da seguradora e aceita o adquirente como contribuinte.
->
-> - Letra E: Errada; as regras sobre seguro e crédito externo descritas são verdadeiras.
 >
 > 💡 Seguro: segurado paga, seguradora recolhe. Factoring: quem vende é o contribuinte.
 >
@@ -19478,179 +11726,14 @@ Dos Contribuintes
 >
 > 🪤 A banca troca liquidação por contratação.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O marco é a liquidação, e não a contratação.
->
-> - Letra B: Errada; O registro contábil pela empresa não define o momento no câmbio.
->
-> - Letra C: Errada; O vencimento de obrigação externa não é o momento previsto.
->
-> - Letra E: Errada; O simples pedido não corresponde à liquidação da operação.
->
 > 💡 Câmbio: liquidou, devido.
 >
 
 > **Pegadinha provável:** A banca troca liquidação por contratação.
 
-**Art. 18 · Decreto 6.306**
-
-**Art. 18.** O ==fato gerador== do IOF é o recebimento do prêmio (Lei no 5.143, de 1966, art. 1º, inciso II).
-
-§ 1º A expressão “operações de seguro” compreende seguros de vida e congêneres, seguro de acidentes pessoais e do trabalho, seguros de bens, valores, coisas e outros não especificados (Decreto-Lei no 1.783, de 1980, art. 1º, incisos II e III).
-
-§ 2º Ocorre o ==fato gerador== e torna-se devido o IOF no ato do recebimento total ou parcial do prêmio.
-
-DOS CONTRIBUINTES E DOS RESPONSÁVEIS
-
-Dos Contribuintes
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um segurado contratou seguro de bens com prêmio dividido em três pagamentos. Quanto ao momento do fato gerador do IOF, ele ocorre e o imposto torna-se devido
->
-> - A) no ato do recebimento total ou parcial do prêmio.
->
-> - B) no ato da emissão da apólice, pelo valor total do prêmio.
->
-> - C) apenas no ato do recebimento integral do prêmio contratado.
->
-> - D) no ato do pagamento da indenização ao beneficiário do seguro.
->
-> - E) na data em que se verificar o sinistro coberto pelo contrato.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 18** ▸ **§ 2º** · Decreto 6.306/2007
->
-> 📌 No IOF sobre seguro, o imposto é devido ==no ato do recebimento total ou parcial do prêmio==.
->
-> 🔑 IOF seguro · prêmio · recebimento parcial · momento do fato gerador
->
-> 🪤 A banca exige recebimento integral ou desloca o marco para a apólice.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; O fato gerador está ligado ao recebimento do prêmio, não à emissão da apólice.
->
-> - Letra C: Errada; O recebimento parcial já faz ocorrer o fato gerador.
->
-> - Letra D: Errada; A indenização não é o fato gerador; este é o recebimento do prêmio.
->
-> - Letra E: Errada; O sinistro não interfere no momento do fato gerador.
->
-> 💡 Prêmio entrou, ainda que em parte, IOF nasceu.
->
-
-> **Pegadinha provável:** A banca exige recebimento integral ou desloca o marco para a apólice.
-
-**Art. 25 · Decreto 6.306**
-
-**Art. 25.** O ==fato gerador== do IOF é a aquisição, cessão, resgate, repactuação ou pagamento para liquidação de títulos e valores mobiliários (Lei nº 5.172, de 1966, art. 63, inciso IV, e Lei no 8.894, de 1994, art. 2º, inciso II, alíneas “a” e “b”).
-
-§ 1º Ocorre o ==fato gerador== e torna-se devido o IOF no ato da realização das operações de que trata este artigo.
-
-§ 2º Aplica-se o disposto neste artigo a qualquer operação, independentemente da qualidade ou da forma jurídica de constituição do beneficiário da operação ou do seu titular, estando abrangidos, entre outros, fundos de investimentos e carteiras de títulos e valores mobiliários, fundos ou programas, ainda que sem personalidade jurídica, e entidades de previdência privada. (Redação dada pelo Decreto nº 6.613, de 2008)
-
-DOS CONTRIBUINTES E DOS RESPONSÁVEIS
-
-Dos Contribuintes
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Sobre a incidência do IOF nas operações relativas a títulos e valores mobiliários, considerando a figura do beneficiário ou titular da operação, assinale a afirmativa correta.
->
-> - A) Aplica-se somente a titulares dotados de personalidade jurídica, ficando excluídos os fundos e programas.
->
-> - B) Aplica-se a fundos de investimento, mas não alcança as entidades de previdência privada.
->
-> - C) Aplica-se a qualquer operação, independentemente da qualidade ou forma jurídica do titular, abrangendo fundos sem personalidade jurídica.
->
-> - D) Aplica-se às carteiras de títulos apenas quando o titular for instituição financeira.
->
-> - E) Aplica-se conforme a forma jurídica do beneficiário, dispensados os fundos de investimento.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 25** ▸ **§ 2º** · Decreto 6.306/2007
->
-> 📌 A regra do fato gerador sobre títulos vale para qualquer operação, ==independentemente da qualidade ou da forma jurídica== do beneficiário ou titular.
->
-> 🔑 IOF títulos · fundos de investimento · previdência privada · forma jurídica
->
-> 🪤 A banca exclui entes sem personalidade jurídica ou a previdência privada.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Fundos ou programas são abrangidos ainda que sem personalidade jurídica.
->
-> - Letra B: Errada; As entidades de previdência privada estão expressamente abrangidas.
->
-> - Letra D: Errada; A incidência independe da qualidade do titular.
->
-> - Letra E: Errada; A forma jurídica é irrelevante e os fundos de investimento estão incluídos.
->
-> 💡 Nos títulos, não importa quem é o titular.
->
-
-> **Pegadinha provável:** A banca exclui entes sem personalidade jurídica ou a previdência privada.
-
-**Art. 1 · Lei 5.143**
-
-Art 1º O Impôsto sôbre Operações Financeiras incide nas operações de crédito e seguro, realizadas por instituições financeiras e ==seguradoras==, e tem como ==fato gerador==:
-
-I - no caso de operações de crédito, a entrega do respectivo valor ou sua colocação à disposição do interessado;
-
-Il - no caso de operações de seguro, o recebimento do prêmio.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo a lei de 1966 que trata do Imposto sobre Operações Financeiras nas operações de crédito e seguro realizadas por instituições financeiras e seguradoras, o fato gerador, respectivamente, é
->
-> - A) a assinatura do contrato de crédito e o recebimento do prêmio do seguro.
->
-> - B) a entrega do valor ou sua colocação à disposição do interessado e a emissão da apólice.
->
-> - C) o pagamento da dívida pelo interessado e o pagamento da indenização ao segurado.
->
-> - D) o recebimento dos juros pela instituição e o recebimento do prêmio do seguro.
->
-> - E) a entrega do valor ou sua colocação à disposição do interessado e o recebimento do prêmio.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 1** ▸ **I e II** · Lei 5.143/1966
->
-> 📌 Na lei de 1966, o fato gerador é, no crédito, ==a entrega do valor ou sua colocação à disposição== do interessado e, no seguro, o recebimento do prêmio.
->
-> 🔑 IOF · crédito · seguro · fato gerador
->
-> 🪤 A banca troca o evento de um dos dois ramos, mantendo o outro correto.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; No crédito, o fato gerador é a entrega ou disponibilização, não a assinatura.
->
-> - Letra B: Errada; No seguro, o fato gerador é o recebimento do prêmio, não a emissão da apólice.
->
-> - Letra C: Errada; Nenhum dos dois eventos é o fato gerador previsto.
->
-> - Letra D: Errada; Os juros não definem o fato gerador no crédito.
->
-> 💡 Crédito: entregou; seguro: recebeu o prêmio.
->
-
-> **Pegadinha provável:** A banca troca o evento de um dos dois ramos, mantendo o outro correto.
-
+- **Art. 18 · Decreto 6.306** — O fato gerador do IOF é o recebimento do prêmio (Lei no 5.143, de 1966, art. 1º, inciso II). § 1º A expressão “operações de seguro” compreende seguros… (1 questão)
+- **Art. 25 · Decreto 6.306** — O fato gerador do IOF é a aquisição, cessão, resgate, repactuação ou pagamento para liquidação de títulos e valores mobiliários (Lei nº 5.172, de 1966… (1 questão)
+- **Art. 1 · Lei 5.143** — O Impôsto sôbre Operações Financeiras incide nas operações de crédito e seguro, realizadas por instituições financeiras e seguradoras, e tem como fato… (1 questão)
 **Palavras-chave:** iof crédito · momento do fato gerador · fato gerador · empréstimos · câmbio · seguradoras · responsáveis tributárias · crédito externo
 
 **O que a banca cobra**
@@ -19741,56 +11824,7 @@ II - Nas operações de ==seguro==, o segurador ou as instituições financeiras
 >
 > 🪤 Trocar o Banco Central, destinatário, pelo Conselho Monetário Nacional, que fixa os prazos.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O Conselho fixa os prazos, mas não é o destinatário do recolhimento.
->
-> - Letra B: Errada; A lei admite que o Banco Central determine outro recebedor.
->
-> - Letra D: Errada; As instituições financeiras são responsáveis, não destinatárias nos termos dessa lei.
->
-> - Letra E: Errada; O destinatário previsto é o Banco Central ou quem ele determinar.
->
 > 💡 Banco Central recebe; Conselho marca o prazo.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo a Lei nº 5.143/1966, nas operações de crédito, a cobrança do imposto e o seu recolhimento competem
->
-> - A) aos tomadores do crédito, inclusive quando contratem com instituições financeiras.
->
-> - B) ao Banco Central do Brasil, diretamente junto a cada um dos tomadores do crédito.
->
-> - C) ao segurador da operação ou a quem ele encarregar de receber os respectivos prêmios.
->
-> - D) ao Conselho Monetário Nacional, por intermédio dos agentes que vier a credenciar.
->
-> - E) às instituições financeiras referidas na Lei nº 4.595/1964.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 5** ▸ **I** · Lei 5.143/1966
->
-> 📌 Nas operações de crédito, a Lei nº 5.143 aponta como responsáveis ==as instituições financeiras da Lei nº 4.595==.
->
-> 🔑 Lei 5.143 · operações de crédito · Lei 4.595 · cobrança
->
-> 🪤 Trocar a regra das operações de crédito pela das operações de seguro.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A lei atribui a responsabilidade às instituições financeiras, e não aos tomadores.
->
-> - Letra B: Errada; O Banco Central é destinatário do recolhimento, não o cobrador junto aos tomadores.
->
-> - Letra C: Errada; Essa regra se aplica às operações de seguro.
->
-> - Letra D: Errada; Ao Conselho cabe fixar os prazos de recolhimento, não efetuar a cobrança.
->
-> 💡 Crédito é com a instituição financeira; seguro é com o segurador.
 >
 
 > **Pegadinha provável:** Trocar o Banco Central, destinatário, pelo Conselho Monetário Nacional, que fixa os prazos.
@@ -19836,56 +11870,7 @@ Da Alíquota
 >
 > 🪤 Cindir cobrança e recolhimento entre sujeitos diferentes.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A responsabilidade abrange também o recolhimento.
->
-> - Letra B: Errada; A cobrança também é atribuída aos responsáveis.
->
-> - Letra C: Errada; O Regulamento atribui aos responsáveis a cobrança e o recolhimento, e não apenas informações.
->
-> - Letra D: Errada; Não há repasse ao tomador; o responsável recolhe ao Tesouro Nacional.
->
 > 💡 Responsável faz o par: cobra e recolhe.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> O Banco Alfa, instituição financeira, efetuou uma operação de crédito com a sociedade Beta. Conforme o Regulamento do IOF, a responsabilidade pela cobrança do imposto e pelo seu recolhimento ao Tesouro Nacional é
->
-> - A) do Banco Alfa, por ser a instituição financeira que efetuou a operação de crédito.
->
-> - B) da sociedade Beta, por ser a tomadora dos recursos obtidos na operação de crédito.
->
-> - C) do Banco Central do Brasil, por ser a autoridade que supervisiona a instituição credora.
->
-> - D) da sociedade Beta quanto à cobrança e do Banco Alfa quanto ao recolhimento ao Tesouro.
->
-> - E) do Conselho Monetário Nacional, que fixa as condições da operação de crédito realizada.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 5** ▸ **I** · Decreto 6.306/2007
->
-> 📌 Nas operações de crédito efetuadas por instituições financeiras, ==a própria instituição financeira== cobra o IOF e o recolhe ao Tesouro Nacional.
->
-> 🔑 IOF · crédito · instituição financeira · responsável
->
-> 🪤 A banca tende a trocar a instituição que efetua a operação pelo tomador do crédito.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A responsabilidade é atribuída à instituição financeira que efetua a operação, e não à tomadora.
->
-> - Letra C: Errada; O Regulamento não atribui ao Banco Central a cobrança nas operações de crédito.
->
-> - Letra D: Errada; Cobrança e recolhimento cabem ambos à instituição financeira, sem divisão.
->
-> - Letra E: Errada; O Conselho não figura como responsável pela cobrança nem pelo recolhimento.
->
-> 💡 Quem empresta, cobra e recolhe.
 >
 
 > **Pegadinha provável:** Cindir cobrança e recolhimento entre sujeitos diferentes.
@@ -19924,16 +11909,6 @@ Da Base de Cálculo
 > 🔑 câmbio · autorização · responsável · Tesouro Nacional
 >
 > 🪤 Atribuir a responsabilidade ao comprador da moeda estrangeira.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; As partes compradora ou vendedora da moeda não são indicadas como responsáveis.
->
-> - Letra B: Errada; A responsabilidade das empresas de factoring refere-se à aquisição de direito creditório, não ao câmbio.
->
-> - Letra C: Errada; A seguradora não é apontada como responsável nas operações de câmbio.
->
-> - Letra E: Errada; A pessoa jurídica concedente responde no mútuo de recursos financeiros, não no câmbio.
 >
 > 💡 Câmbio: recolhe quem tem autorização para operar.
 >
@@ -20042,56 +12017,7 @@ II - na operação de desconto, inclusive na de alienação a empresas de factor
 >
 > 🪤 Aplicar ao principal definido o critério dos saldos devedores diários.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Esse critério se aplica quando o principal a ser utilizado não fica definido.
->
-> - Letra B: Errada; A base é o principal, sem previsão de acréscimo de juros.
->
-> - Letra C: Errada; Cada parcela é considerada pelo seu próprio valor de principal.
->
-> - Letra E: Errada; O valor líquido obtido é a base própria da operação de desconto.
->
 > 💡 Principal certo em fatias: cada fatia é uma base.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma indústria aliena a uma empresa de factoring direitos creditórios resultantes de vendas a prazo. Para fins do IOF incidente sobre essa operação, a base de cálculo é
->
-> - A) o valor líquido obtido na operação.
->
-> - B) o valor nominal dos direitos creditórios alienados à factoring.
->
-> - C) o valor do deságio cobrado pela empresa de factoring adquirente.
->
-> - D) o valor total das vendas a prazo que originaram os direitos creditórios.
->
-> - E) o somatório dos saldos devedores diários apurado no último dia do mês.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 7** ▸ **II** · Decreto 6.306/2007
->
-> 📌 No desconto, inclusive na alienação de créditos de vendas a prazo a factoring, a base do IOF é o ==valor líquido obtido==.
->
-> 🔑 desconto · factoring · direitos creditórios · valor líquido
->
-> 🪤 Oferecer o valor de face dos títulos no lugar do valor líquido.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A base é o valor líquido obtido, e não o valor de face dos créditos.
->
-> - Letra C: Errada; O deságio não é a base prevista para a alienação de créditos.
->
-> - Letra D: Errada; A base se refere à operação de alienação dos créditos, pelo líquido obtido.
->
-> - Letra E: Errada; Esse critério vale para crédito sem principal definido e para adiantamento a depositante.
->
-> 💡 Descontou? Tributa o que sobrou líquido.
 >
 
 > **Pegadinha provável:** Aplicar ao principal definido o critério dos saldos devedores diários.
@@ -20143,56 +12069,7 @@ Das Alíquotas
 >
 > 🪤 Dizer que os rendimentos são deduzidos ou somados ao valor de aquisição.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os rendimentos são somados, e não deduzidos.
->
-> - Letra B: Errada; O acréscimo é feito ao valor da cessão ou do resgate.
->
-> - Letra C: Errada; O acréscimo alcança rendimentos recebidos a qualquer título.
->
-> - Letra E: Errada; Há previsão expressa de acréscimo dos rendimentos periódicos.
->
 > 💡 Recebeu no caminho, soma na saída.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um investidor fez uma operação com títulos cujo valor inicial foi de R$ 100.000,00 e, na liquidação, o pagamento correspondente ao resgate foi de R$ 90.000,00. Na hipótese de incidência do IOF sobre esse pagamento de liquidação, o valor do imposto está limitado a
->
-> - A) R$ 10.000,00.
->
-> - B) R$ 90.000,00.
->
-> - C) R$ 5.000,00.
->
-> - D) R$ 95.000,00.
->
-> - E) R$ 4.500,00.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 28** ▸ **§ 1º** ▸ **IV** · Decreto 6.306/2007
->
-> 📌 Na liquidação inferior a 95% do valor inicial, o IOF fica limitado à ==diferença positiva entre 95% do valor inicial e o resgate ou cessão==.
->
-> 🔑 títulos · liquidação · 95% · limite do imposto
->
-> 🪤 Calcular o limite sobre 100% do valor inicial em vez de 95%.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Corresponde à diferença para o valor inicial integral, mas o parâmetro é de 95% dele.
->
-> - Letra B: Errada; É o valor do pagamento de liquidação, não o limite do imposto.
->
-> - Letra D: Errada; É o patamar de 95% do valor inicial, do qual ainda se subtrai o resgate.
->
-> - Letra E: Errada; Aplica 5% sobre o resgate, cálculo não previsto na norma.
->
-> 💡 Primeiro tira 95% do inicial, depois desconta o resgate.
 >
 
 > **Pegadinha provável:** Dizer que os rendimentos são deduzidos ou somados ao valor de aquisição.
@@ -20232,56 +12109,7 @@ Da Alíquota
 >
 > 🪤 Trocar mercado doméstico por internacional ou o dia da operação por outro.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A referência é a cotação do mercado doméstico.
->
-> - Letra C: Errada; A base é o preço de aquisição, aferido pela cotação do dia.
->
-> - Letra D: Errada; A base considera a aquisição, e não a venda posterior.
->
-> - Letra E: Errada; A cotação de referência é a do dia da operação.
->
 > 💡 Ouro: preço pago, cotação daqui, de hoje.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Tratando-se de ouro físico oriundo do exterior, o preço de aquisição que serve de base de cálculo do IOF será determinado, em moeda nacional, com base no valor de mercado
->
-> - A) internacional na data do desembaraço aduaneiro.
->
-> - B) doméstico na data do embarque no exterior.
->
-> - C) doméstico na data do desembaraço aduaneiro.
->
-> - D) internacional na data da aquisição no exterior.
->
-> - E) doméstico na data do contrato de compra e venda.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 38** ▸ **Parágrafo único** · Decreto 6.306/2007
->
-> 📌 Para ouro físico vindo do exterior, o preço segue o valor de mercado doméstico na data do ==desembaraço aduaneiro==.
->
-> 🔑 ouro físico · exterior · mercado doméstico · desembaraço
->
-> 🪤 Usar a cotação internacional ou a data de embarque.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O mercado de referência é o doméstico.
->
-> - Letra B: Errada; A data relevante é a do desembaraço aduaneiro.
->
-> - Letra D: Errada; Erram o mercado de referência e a data.
->
-> - Letra E: Errada; A data do contrato não é o critério previsto.
->
-> 💡 Ouro de fora vale o preço de dentro quando desembaraça.
 >
 
 > **Pegadinha provável:** Trocar mercado doméstico por internacional ou o dia da operação por outro.
@@ -20318,16 +12146,6 @@ Da Alíquota
 > 🔑 câmbio · moeda nacional · moeda estrangeira · posto à disposição
 >
 > 🪤 Trocar moeda nacional por moeda estrangeira na definição da base.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A base é expressa em moeda nacional.
->
-> - Letra B: Errada; Também integram a base os valores entregues ou postos à disposição.
->
-> - Letra C: Errada; A base é o montante da operação, e não a diferença entre taxas.
->
-> - Letra D: Errada; Não há previsão de apuração por saldo mensal no câmbio.
 >
 > 💡 Câmbio se mede em real: recebido, entregue ou disponível.
 >
@@ -20369,69 +12187,12 @@ II - nas operações de seguro, o valor global dos prêmios recebidos em cada m�
 >
 > 🪤 Trocar saldos por juros ou a apuração mensal por diária ou anual.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A lei adota o valor global dos saldos, com apuração mensal.
->
-> - Letra B: Errada; A base são os saldos das operações, e não os juros.
->
-> - Letra C: Errada; A apuração é mensal.
->
-> - Letra D: Errada; O desconto de títulos integra a base.
->
 > 💡 Na lei de 1966: saldo global, mês a mês.
 >
 
 > **Pegadinha provável:** Trocar saldos por juros ou a apuração mensal por diária ou anual.
 
-**Art. 21 · Decreto 6.306**
-
-**Art. 21.** A ==base de cálculo== do IOF é o valor dos prêmios pagos (Decreto-Lei nº 1.783, de 1980, art. 1º, incisos II e III).
-
-Da Alíquota
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa contrata um seguro e paga à seguradora o respectivo prêmio. Segundo o regulamento do IOF, a base de cálculo do imposto nessa operação é o valor
->
-> - A) da importância segurada na apólice.
->
-> - B) dos prêmios pagos.
->
-> - C) das indenizações pagas pela seguradora.
->
-> - D) dos prêmios pagos, deduzidas as indenizações.
->
-> - E) do bem ou interesse objeto do seguro.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 21** · Decreto 6.306/2007
->
-> 📌 Nas operações de seguro, a base do IOF é o ==valor dos prêmios pagos==.
->
-> 🔑 seguro · prêmios · apólice · base de cálculo
->
-> 🪤 Trocar o prêmio pela importância segurada ou pela indenização.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A base são os prêmios, não a cobertura contratada.
->
-> - Letra C: Errada; A indenização não compõe a base prevista para seguros.
->
-> - Letra D: Errada; Não há previsão de dedução das indenizações.
->
-> - Letra E: Errada; O valor do bem segurado não é a base do imposto.
->
-> 💡 Seguro tributa o que se paga, não o que se cobre.
->
-
-> **Pegadinha provável:** Trocar o prêmio pela importância segurada ou pela indenização.
-
+- **Art. 21 · Decreto 6.306** — A base de cálculo do IOF é o valor dos prêmios pagos (Decreto-Lei nº 1.783, de 1980, art. 1º, incisos II e III). Da Alíquota (1 questão)
 **Palavras-chave:** apuração mensal · base de cálculo · mercado doméstico · crédito rotativo · principal indefinido · saldos devedores · empréstimo · principal definido
 
 **O que a banca cobra**
@@ -20535,56 +12296,7 @@ DO FATO GERADOR
 >
 > 🪤 Vincular a cobrança ao vencimento ou ao pagamento do título descontado.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; O marco é a data do desconto, e não o vencimento do título.
->
-> - Letra C: Errada; O pagamento posterior do título não define a cobrança no desconto.
->
-> - Letra D: Errada; A cobrança é feita na própria data da operação.
->
-> - Letra E: Errada; O prazo de dez dias se refere a descumprimento de condições e a desclassificação.
->
 > 💡 Descontou, cobrou.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Certa operação de crédito não foi liquidada no vencimento, vindo o devedor a pagá-la somente semanas depois. Nesse caso, o IOF será cobrado
->
-> - A) na data do vencimento originalmente pactuado.
->
-> - B) na data da entrega dos recursos ao interessado.
->
-> - C) até o décimo dia subsequente ao vencimento não cumprido.
->
-> - D) no primeiro dia útil do mês subsequente ao do vencimento.
->
-> - E) na data do pagamento.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 10** ▸ **IV** · Decreto 6.306/2007
->
-> 📌 Na operação de crédito não liquidada no vencimento, o IOF é cobrado ==na data do pagamento==.
->
-> 🔑 inadimplemento · vencimento · pagamento · cobrança do IOF
->
-> 🪤 Fazer o candidato marcar a data do vencimento em vez da data do pagamento.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Não havendo liquidação no vencimento, o marco passa a ser o pagamento.
->
-> - Letra B: Errada; Essa é a regra residual, afastada pela regra específica da operação não liquidada.
->
-> - Letra C: Errada; O prazo de dez dias não se aplica à falta de liquidação no vencimento.
->
-> - Letra D: Errada; Esse marco é próprio da apuração da base de cálculo no último dia de cada mês.
->
-> 💡 Venceu e não pagou: o IOF espera o pagamento.
 >
 
 > **Pegadinha provável:** Vincular a cobrança ao vencimento ou ao pagamento do título descontado.
@@ -20644,16 +12356,6 @@ I - empréstimo sob qualquer modalidade, inclusive abertura de crédito e descon
 >
 > 🪤 A finalidade beneficente da doação não altera a natureza de empréstimo entre a empresa e o empregado.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o valor é devolvido pelo empregado, o que caracteriza empréstimo e não salário.
->
-> - Letra C: Errada; há mútuo entre empresa e empregado, sujeito a imposto federal.
->
-> - Letra D: Errada; a atualização e os juros recebidos são receitas financeiras da pessoa jurídica.
->
-> - Letra E: Errada; a devolução do principal apenas recompõe o ativo, sem gerar receita.
->
 > 💡 Mútuo de pessoa jurídica com pessoa física paga IOF.
 >
 
@@ -20696,16 +12398,6 @@ DO FATO GERADOR
 >
 > 🪤 Trocar a data da liquidação pela data da contratação.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A cobrança se vincula à liquidação, e não à contratação.
->
-> - Letra B: Errada; O registro de proposta não é o marco da cobrança.
->
-> - Letra C: Errada; O pedido do cliente não define o momento da cobrança.
->
-> - Letra D: Errada; Esse marco é próprio de operações de crédito com apuração mensal.
->
 > 💡 Câmbio: liquidou, cobrou.
 >
 
@@ -20747,16 +12439,6 @@ DO FATO GERADOR
 > 🔑 IOF seguro · prêmio · recebimento parcial · cobrança
 >
 > 🪤 Indicar a emissão da apólice ou a quitação da última parcela como momento da cobrança.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A cobrança se vincula ao recebimento do prêmio, e não à emissão da apólice.
->
-> - Letra C: Errada; O recebimento parcial já autoriza a cobrança.
->
-> - Letra D: Errada; A indenização não é o marco da cobrança; o que importa é o recebimento do prêmio.
->
-> - Letra E: Errada; O marco é o efetivo recebimento, e não o simples vencimento.
 >
 > 💡 Seguro: entrou prêmio, saiu IOF.
 >
@@ -20879,56 +12561,7 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo cont
 >
 > 🪤 Trocar o dever de progressividade por mera faculdade ou mudar a finalidade das alíquotas.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A progressividade é obrigatória e visa desestimular propriedades improdutivas.
->
-> - Letra B: Errada; A seletividade pela essencialidade é atributo do imposto sobre produtos industrializados.
->
-> - Letra D: Errada; O foco constitucional é a propriedade rural improdutiva, não imóveis urbanos.
->
-> - Letra E: Errada; Generalidade e universalidade são critérios do imposto de renda, e as alíquotas não são uniformes.
->
 > 💡 Terra parada paga mais.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Determinado Município deseja assumir a fiscalização e a cobrança do imposto sobre a propriedade territorial rural. Conforme a Constituição Federal, essa opção é admitida, na forma da lei,
->
-> - A) desde que eventual redução do imposto seja compensada com aumento de outro tributo municipal.
->
-> - B) admitindo-se a concessão de benefícios fiscais, pois a receita passa a ser integralmente municipal.
->
-> - C) desde que o Município institua o imposto por lei própria e fixe as respectivas alíquotas.
->
-> - D) desde que metade do produto arrecadado continue a ser repassada à União pelo Município optante.
->
-> - E) desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 153** ▸ **§ 4º** ▸ **III** · CF/88
->
-> 📌 O Município optante pode fiscalizar e cobrar o imposto, ==desde que não haja redução do imposto nem qualquer renúncia fiscal==.
->
-> 🔑 opção municipal · fiscalização · cobrança · renúncia fiscal
->
-> 🪤 Supor que o Município, ao ficar com toda a receita, pode conceder benefícios.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A Constituição veda a redução, sem admitir compensação.
->
-> - Letra B: Errada; Receber toda a receita não autoriza renúncia fiscal.
->
-> - Letra C: Errada; O Município fiscaliza e cobra, mas não institui o imposto.
->
-> - Letra D: Errada; Com a opção, a totalidade da arrecadação cabe ao Município.
->
-> 💡 Cobra, fica com tudo, mas não dá desconto.
 >
 
 > **Pegadinha provável:** Trocar o dever de progressividade por mera faculdade ou mudar a finalidade das alíquotas.
@@ -20980,56 +12613,7 @@ b) do produto da arrecadação do imposto previsto no art. 156-A distribuída ao
 >
 > 🪤 Trocar o critério de localização do imóvel pelo domicílio do proprietário.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; O percentual de um quarto refere-se a outra repartição de receita.
->
-> - Letra C: Errada; A totalidade depende da opção por fiscalizar e cobrar.
->
-> - Letra D: Errada; Esse percentual é critério de creditamento de outra receita.
->
-> - Letra E: Errada; O critério é a situação do imóvel, não o domicílio do proprietário.
->
 > 💡 Sem opção, meio a meio.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em certo exercício, o imposto sobre a propriedade territorial rural arrecadado sobre imóveis situados no Município Alfa foi de R$ 800 mil, e sobre imóveis situados no Município Beta, de R$ 600 mil. Apenas Beta havia optado, na forma da lei, por fiscalizar e cobrar o imposto. Os valores pertencentes a Alfa e a Beta são, respectivamente,
->
-> - A) R$ 400 mil e R$ 300 mil.
->
-> - B) R$ 400 mil e R$ 600 mil.
->
-> - C) R$ 800 mil e R$ 300 mil.
->
-> - D) R$ 200 mil e R$ 600 mil.
->
-> - E) R$ 800 mil e R$ 600 mil.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 158** ▸ **II** · CF/88
->
-> 📌 O Município não optante recebe metade do imposto, e o optante recebe ==a totalidade== relativa aos imóveis nele situados.
->
-> 🔑 cálculo · opção municipal · totalidade · metade
->
-> 🪤 Aplicar o mesmo percentual aos dois Municípios, sem observar qual fez a opção.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Ignora que o Município optante fica com a totalidade.
->
-> - Letra C: Errada; Inverte as regras do Município optante e do não optante.
->
-> - Letra D: Errada; Aplica um quarto ao Município não optante, que recebe metade.
->
-> - Letra E: Errada; Atribui a totalidade também ao Município que não fez a opção.
->
-> 💡 Optou, levou tudo; não optou, levou metade.
 >
 
 > **Pegadinha provável:** Trocar o critério de localização do imóvel pelo domicílio do proprietário.
@@ -21073,56 +12657,7 @@ IV - exploração que favoreça o bem-estar dos proprietários e dos trabalhador
 >
 > 🪤 Limitar o bem-estar apenas aos trabalhadores.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O requisito abrange também os proprietários.
->
-> - Letra B: Errada; Os consumidores não são mencionados nesse requisito.
->
-> - Letra C: Errada; A população urbana não é mencionada nesse requisito.
->
-> - Letra E: Errada; A arrecadação não é requisito da função social.
->
 > 💡 Bem-estar vale para quem é dono e para quem trabalha.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma fazenda apresenta aproveitamento racional e adequado, utiliza adequadamente os recursos naturais, preserva o meio ambiente e favorece o bem-estar de proprietários e trabalhadores, mas descumpre as disposições que regulam as relações de trabalho. À luz da Constituição Federal, a função social dessa propriedade rural
->
-> - A) é cumprida, pois o aproveitamento racional e adequado prevalece sobre os demais requisitos.
->
-> - B) é cumprida, pois basta o atendimento da maioria dos requisitos fixados na Constituição.
->
-> - C) não é cumprida, pois os requisitos constitucionais devem ser atendidos simultaneamente.
->
-> - D) é cumprida parcialmente, ficando a propriedade dispensada do requisito de natureza trabalhista.
->
-> - E) não é cumprida, embora bastasse atender ao requisito ambiental e ao de aproveitamento racional.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 186** ▸ **I a IV** · CF/88
->
-> 📌 A função social é cumprida quando a propriedade rural atende ==simultaneamente== aos requisitos constitucionais, segundo critérios e graus de exigência estabelecidos em lei.
->
-> 🔑 função social · simultaneidade · relações de trabalho · propriedade rural
->
-> 🪤 Sugerir que a produtividade elevada compensa o descumprimento de outro requisito.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Não há hierarquia que permita dispensar requisitos.
->
-> - Letra B: Errada; A exigência é de atendimento simultâneo, não por maioria.
->
-> - Letra D: Errada; Não existe cumprimento parcial nem dispensa do requisito trabalhista.
->
-> - Letra E: Errada; Todos os requisitos são exigidos, e não apenas dois.
->
-> 💡 Função social: ou tudo junto, ou nada.
 >
 
 > **Pegadinha provável:** Limitar o bem-estar apenas aos trabalhadores.
@@ -21214,56 +12749,7 @@ Imunidade
 >
 > 🪤 Trocar área contínua por soma de parcelas do mesmo titular.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Parcelas em área contínua compõem um só imóvel, sem critério de matrícula.
->
-> - Letra B: Errada; A definição exige área contínua.
->
-> - Letra C: Errada; O imóvel pode ser formado por mais de uma parcela.
->
-> - Letra D: Errada; A definição exige localização na zona rural, não destinação.
->
 > 💡 Contínua, uma ou várias parcelas, na zona rural.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Quanto à periodicidade de apuração e ao momento de ocorrência do fato gerador, o ITR é um imposto de apuração
->
-> - A) anual, considerando-se ocorrido o fato gerador em 31 de dezembro de cada ano.
->
-> - B) anual, considerando-se ocorrido o fato gerador em 1º de janeiro de cada ano.
->
-> - C) anual, considerando-se ocorrido o fato gerador na data de entrega da declaração do imposto.
->
-> - D) trimestral, considerando-se ocorrido o fato gerador no primeiro dia de cada trimestre.
->
-> - E) anual, considerando-se ocorrido o fato gerador na data de aquisição do imóvel rural.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 1** · Lei 9.393/1996
->
-> 📌 O ITR é de apuração anual e seu fato gerador ocorre em ==1º de janeiro de cada ano==.
->
-> 🔑 apuração anual · aspecto temporal · 1º de janeiro · ITR
->
-> 🪤 Trocar 1º de janeiro por 31 de dezembro, como no encerramento de um período.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A data fixada é 1º de janeiro.
->
-> - Letra C: Errada; A entrega da declaração não define o momento do fato gerador.
->
-> - Letra D: Errada; A apuração é anual, e não trimestral.
->
-> - Letra E: Errada; A data de aquisição não é o marco temporal do imposto.
->
-> 💡 ITR nasce no Ano Novo.
 >
 
 > **Pegadinha provável:** Trocar área contínua por soma de parcelas do mesmo titular.
@@ -21303,56 +12789,7 @@ Responsável
 >
 > 🪤 Restringir a posse àquela com justo título.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Abrange o possuidor a qualquer título, sem exigir justo título.
->
-> - Letra B: Errada; O possuidor é contribuinte, e não mero responsável.
->
-> - Letra C: Errada; O possuidor a qualquer título também é contribuinte.
->
-> - Letra E: Errada; O exercício de atividade sem posse não figura entre as hipóteses.
->
 > 💡 Dono, enfiteuta ou possuidor a qualquer título.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma contribuinte reside na capital do Estado e é proprietária de imóvel rural situado em município do interior. Quanto ao domicílio tributário para fins do ITR, é correto afirmar que ele é o município
->
-> - A) de localização do imóvel, sendo vedada a eleição de qualquer outro.
->
-> - B) de localização do imóvel, salvo se a contribuinte eleger o município de sua residência.
->
-> - C) de residência da contribuinte, sendo vedada a eleição do município de localização do imóvel.
->
-> - D) eleito pela contribuinte, desde que situado no mesmo Estado em que se localiza o imóvel.
->
-> - E) de residência da contribuinte, exceto se ela explorar pessoalmente o imóvel rural.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 4** ▸ **Parágrafo único** · Lei 9.393/1996
->
-> 📌 O domicílio tributário do contribuinte do ITR é o município de localização do imóvel, ==vedada a eleição de qualquer outro==.
->
-> 🔑 domicílio tributário · município · localização do imóvel · vedação
->
-> 🪤 Admitir a eleição de domicílio pelo contribuinte.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A eleição de outro domicílio é vedada.
->
-> - Letra C: Errada; O domicílio é o do local do imóvel, não o da residência.
->
-> - Letra D: Errada; Não há liberdade de eleição, nem dentro do Estado.
->
-> - Letra E: Errada; A regra não depende de exploração pessoal e não adota a residência.
->
-> 💡 No ITR, o domicílio fica onde está a terra.
 >
 
 > **Pegadinha provável:** Restringir a posse àquela com justo título.
@@ -21428,32 +12865,26 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo ==co
 >
 > 🪤 O convênio municipal distrai: ele não permite cobrar onde há imunidade.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a base do ITR é o valor da terra nua tributável, não o valor de referência do IPTU.
->
-> - Letra B: Errada; a imunidade da pequena gleba não depende de registro prévio no CAR.
->
-> - Letra C: Errada; o convênio permite ao município fiscalizar e cobrar, ficando com todo o produto.
->
-> - Letra E: Errada; o ITR é de competência da União, e o convênio não a transfere.
->
 
 > **Pegadinha provável:** O convênio municipal distrai: ele não permite cobrar onde há imunidade.
 
-**Art. 3-A · Lei 9.393**
+**Art. 3 · Lei 9.393**
 
-**Art. 3º-A.** Os imóveis rurais oficialmente reconhecidos como áreas ocupadas por remanescentes de comunidades de quilombos que estejam sob a ocupação direta e sejam explorados, individual ou coletivamente, pelos membros destas comunidades são isentos do Imposto sobre a Propriedade Territorial Rural - ITR. (Incluído pela Lei nº 13.043, de 2014) (Vigência)
+**Art. 3º** São isentos do imposto:
 
-§ 1º Ficam dispensados a constituição de créditos da Fazenda Nacional, a inscrição na Dívida Ativa da União e o ajuizamento da respectiva execução fiscal, e cancelados o lançamento e a inscrição relativos ao ITR referentes aos imóveis rurais de que trata o caput a partir da data do registro do título de domínio previsto no art. 68 do Ato das Disposições Constitucionais Transitórias. (Incluído pela Lei nº 13.043, de 2014) (Vigência)
+I - o imóvel rural compreendido em programa oficial de reforma agrária, caracterizado pelas autoridades competentes como assentamento, que, cumulativamente, atenda aos seguintes requisitos:
 
-§ 2º Observada a data prevista no § 1º, não serão aplicadas as penalidades estabelecidas nos arts. 7º e 9º para fatos geradores ocorridos até a data de publicação da lei decorrente da conversão da Medida Provisória no 651, de 9 de julho de 2014, e ficam anistiados os valores decorrentes de multas lançadas pela apresentação da declaração do ITR fora do prazo. (Incluído pela Lei nº 13.043, de 2014) (Vigência)
+a) seja explorado por associação ou cooperativa de produção;
 
-Seção III
+b) a fração ideal por família assentada não ultrapasse os limites estabelecidos no artigo anterior;
 
-Do ==Contribuinte== e do Responsável
+c) o assentado não possua outro imóvel.
 
-==Contribuinte==
+II - o conjunto de imóveis rurais de um mesmo proprietário, cuja área total observe os limites fixados no parágrafo único do artigo anterior, desde que, cumulativamente, o proprietário:
+
+a) o explore só ou com sua família, admitida ajuda eventual de terceiros;
+
+b) não possua imóvel urbano.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -21481,16 +12912,6 @@ Do ==Contribuinte== e do Responsável
 > 🔑 isenção · quilombolas · ocupação direta · exploração
 >
 > 🪤 Exigir exploração apenas coletiva ou admitir exploração por terceiros.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A exploração individual também é admitida.
->
-> - Letra B: Errada; Exige-se ocupação direta e exploração pelos próprios membros.
->
-> - Letra C: Errada; A exploração deve ser feita pelos membros das comunidades.
->
-> - Letra E: Errada; O reconhecimento oficial da área é requisito.
 >
 > 💡 Quilombo isento: reconhecido, ocupado e explorado pelos próprios, juntos ou sozinhos.
 >
@@ -21557,16 +12978,6 @@ III - VTNt, o valor da terra nua tributável, obtido pela multiplicação do VTN
 > 🔑 apuração · pagamento · contribuinte · homologação
 >
 > 🪤 Apresentar o ITR como imposto lançado de ofício ou por declaração.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Não se exige prévio procedimento da administração.
->
-> - Letra B: Errada; A apuração cabe ao próprio contribuinte.
->
-> - Letra C: Errada; A apuração fica sujeita a homologação posterior.
->
-> - Letra D: Errada; A regra não é o lançamento de ofício.
 >
 > 💡 ITR: o contribuinte apura e paga, o Fisco homologa depois.
 >
@@ -21680,53 +13091,6 @@ Entrega do ==DIAC== Fora do Prazo
 >
 > 🪤 A localização urbana sugere IPTU, mas a destinação rural atrai o ITR.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; imóvel urbano com destinação rural sujeita-se ao ITR, conforme a jurisprudência.
->
-> - Letra B: Errada; a destinação rural não afasta a tributação, apenas define o ITR em lugar do IPTU.
->
-> - Letra C: Errada; o critério é a destinação econômica do imóvel, ainda que dada pelo locatário.
->
-> - Letra D: Errada; a constituição de usufruto deve ser comunicada pelo contribuinte no DIAC.
->
-
-> **Como já foi cobrado — FGV / 2023**
->
-> A Fazenda Esperança é imóvel rural que tem 75% de sua área no território do Município Alfa e 25% no território do Município Beta (onde está situada a sede do imóvel); 20% da área da Fazenda Esperança é reserva legal devidamente cadastrada perante os órgãos competentes. João, proprietário do referido imóvel e residente em sua sede, é titular de outros imóveis rurais, mas não está declarando nem recolhendo devidamente o ITR da Fazenda Esperança, tendo sofrido execução fiscal para cobrança dessa dívida de ITR. Em relação ao tema, assinale a afirmativa correta.
->
-> - A) O domicílio tributário do contribuinte para fins de ITR, nesse caso, é o Município Alfa, onde situada a maior parte do imóvel, vedada a eleição de qualquer outro.
->
-> - B) As informações cadastrais deste imóvel rural integram o Cadastro de Imóveis Rurais – CAFIR, administrado pela Secretaria Especial da Receita Federal do Brasil, que poderá, a qualquer tempo, solicitar informações visando à sua atualização.
->
-> - C) O valor do ITR desse imóvel será apurado aplicando-se sobre o Valor da Terra Nua – VTN a alíquota correspondente, considerados a área total do imóvel e o Grau de Utilização - GU.
->
-> - D) O ITR é tributo sujeito a lançamento por declaração.
->
-> - E) Ocorrendo adjudicação, para fins fundiários, de imóvel rural penhorado em execução fiscal, o imóvel passará a integrar o patrimônio específico do ente federado União, com carta de adjudicação e registro imobiliário expedidos em seu nome.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 6º** · Lei 9.393/1996
->
-> 📌 As informações do imóvel integram o ==CAFIR==, administrado pela Receita, que pode pedir ==atualização a qualquer tempo==, e não ~~há lançamento por declaração~~.
->
-> 🔑 CAFIR · Secretaria Especial da Receita Federal do Brasil · informações cadastrais · atualização
->
-> 🪤 A maior área em Alfa induz a erro: o domicílio segue a sede do imóvel.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o domicílio tributário é o município da sede, que é Beta.
->
-> - Letra C: Errada; a alíquota incide sobre o valor da terra nua tributável, do qual se excluem áreas como a reserva legal.
->
-> - Letra D: Errada; o ITR é lançado por homologação.
->
-> - Letra E: Errada; o imóvel adjudicado para fins fundiários não é registrado em nome da União, mas da autarquia agrária.
->
 
 > **Pegadinha provável:** A localização urbana sugere IPTU, mas a destinação rural atrai o ITR.
 
@@ -21765,56 +13129,7 @@ Responsável
 >
 > 🪤 Os 60% no Município B são irrelevantes, pois a sede está no A.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a maior área em B não define o enquadramento.
->
-> - Letra B: Errada; enquadramento e domicílio seguem a sede, localizada em A.
->
-> - Letra D: Errada; o domicílio não se desloca para o município sem a sede.
->
-> - Letra E: Errada; o enquadramento é em A e a eleição de outro domicílio é vedada.
->
 > 💡 Sede define enquadramento e domicílio.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Carla reside na capital de um estado e é proprietária de imóvel rural localizado em município do interior. Para fins de ITR, o domicílio tributário de Carla é
->
-> - A) o município de sua residência habitual, admitida a eleição do município de localização do imóvel.
->
-> - B) o município de localização do imóvel, salvo se ela eleger outro e comunicar a escolha à Receita Federal.
->
-> - C) o município por ela eleito no documento cadastral do imóvel e, na falta de eleição, o da situação do bem.
->
-> - D) o município de localização do imóvel, vedada a eleição de qualquer outro.
->
-> - E) o município de sua residência, caso nele se concentre a administração das atividades do imóvel rural.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 4** ▸ **Parágrafo único** · Lei 9.393/1996
->
-> 📌 O domicílio tributário do contribuinte do ITR é o município de localização do imóvel, ==vedada a eleição de qualquer outro==.
->
-> 🔑 ITR · domicílio tributário · localização do imóvel · vedação de eleição
->
-> 🪤 A banca tende a admitir a eleição de domicílio, confundindo-a com a indicação de endereço para intimação.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O domicílio é o município do imóvel, e não o da residência.
->
-> - Letra B: Errada; A eleição de outro domicílio é vedada, mesmo com comunicação.
->
-> - Letra C: Errada; O documento cadastral permite apenas indicar endereço para intimação, sem eleger domicílio.
->
-> - Letra E: Errada; A lei não admite o critério do local de administração das atividades.
->
-> 💡 No ITR, o domicílio fica onde está a terra.
 >
 
 > **Pegadinha provável:** Os 60% no Município B são irrelevantes, pois a sede está no A.
@@ -21858,56 +13173,7 @@ Imunidade
 >
 > 🪤 A banca tende a afirmar que a simples declaração de interesse social já afasta o imposto.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A declaração de interesse social, por si só, não afasta a incidência.
->
-> - Letra B: Errada; A imissão prévia na posse é exceção à incidência.
->
-> - Letra D: Errada; A imissão prévia na posse afasta a incidência, em vez de condicioná-la.
->
-> - Letra E: Errada; A lei não prevê suspensão, mas incidência enquanto não transferida a propriedade.
->
 > 💡 Declarou, ainda paga; imitiu na posse, parou.
->
-
-> **Como já foi cobrado — FGV / 2021**
->
-> João é proprietário de imóvel rural de grandes dimensões situado no território de dois municípios, sendo 40% da área total do imóvel no Município A e 60% no Município B. A sede do imóvel fica localizada no Município A. Diante desse cenário, para efeitos de enquadramento do imóvel e de fixação do domicílio tributário do contribuinte no Imposto Territorial Rural (ITR), é correto afirmar que o imóvel:
->
-> - A) deverá ser enquadrado no Município B, mas o domicílio tributário do contribuinte é o Município A;
->
-> - B) deverá ser enquadrado no Município B, sendo este também o domicílio tributário do contribuinte;
->
-> - C) deverá ser enquadrado no Município A, sendo este também o domicílio tributário do contribuinte;
->
-> - D) deverá ser enquadrado no Município A, mas o domicílio tributário do contribuinte é o Município B;
->
-> - E) deverá ser enquadrado no Município B, mas o contribuinte poderá eleger o domicílio tributário em quaisquer dos municípios.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 1º** ▸ **§ 3º** e **Art. 4º** ▸ parágrafo único · Lei 9.393/1996
->
-> 📌 O imóvel em dois municípios é enquadrado no da ==sede==, que é também o ==domicílio tributário==, e não ~~no de maior área~~.
->
-> 🔑 sede do imóvel · enquadramento · domicílio tributário · Município A
->
-> 🪤 Os 60% no Município B são irrelevantes, pois a sede está no A.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a maior área em B não define o enquadramento.
->
-> - Letra B: Errada; enquadramento e domicílio seguem a sede, localizada em A.
->
-> - Letra D: Errada; o domicílio não se desloca para o município sem a sede.
->
-> - Letra E: Errada; o enquadramento é em A e a eleição de outro domicílio é vedada.
->
-> 💡 Sede define enquadramento e domicílio.
 >
 
 > **Pegadinha provável:** A banca tende a afirmar que a simples declaração de interesse social já afasta o imposto.
@@ -21956,16 +13222,6 @@ b) não possua imóvel urbano.
 > 🔑 reforma agrária · fração ideal · 30 hectares · associação ou cooperativa
 >
 > 🪤 Ser assentado não basta: a isenção exige também o respeito ao limite de área.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o assentamento não é hipótese de imunidade.
->
-> - Letra B: Errada; a isenção exige fração dentro do limite legal, que foi ultrapassado.
->
-> - Letra C: Errada; o limite de cinquenta hectares vale para outras regiões, não para o interior paulista.
->
-> - Letra E: Errada; a lei prevê isenção para assentamentos, desde que cumpridos os requisitos.
 >
 > 💡 Assentamento isento: cooperativa, área no limite e sem outro imóvel.
 >
@@ -22034,16 +13290,6 @@ III - VTNt, o valor da terra nua tributável, obtido pela multiplicação do VTN
 > ⚠️ A lei florestal atual admite o registro no Cadastro Ambiental Rural em lugar da averbação. A questão segue a tese da averbação.
 >
 > 🪤 A preservação efetiva da área parece bastar, mas falta a formalização.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; para a isenção, a averbação não é facultativa.
->
-> - Letra B: Errada; a isenção não é automática e depende de formalização.
->
-> - Letra D: Errada; a simples declaração do contribuinte não supre o registro.
->
-> - Letra E: Errada; a preservação de fato não substitui a averbação exigida.
 >
 > 💡 Reserva legal: averbar para isentar.
 >
@@ -22130,56 +13376,7 @@ Incentivos Fiscais e Crédito Rural
 >
 > 🪤 A banca restringe o VTN declarado ao ITR ou a apenas uma ponta do ganho de capital.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A lei determina expressamente o uso no ganho de capital.
->
-> - Letra C: Errada; O VTN declarado vale para o custo e para a venda.
->
-> - Letra D: Errada; O VTN declarado vale também como valor da venda.
->
-> - Letra E: Errada; A regra do ganho de capital não depende de desapropriação.
->
 > 💡 O VTN do ITR viaja até o imposto de renda.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Na apuração do ganho de capital de imóvel rural adquirido em 1994 e alienado atualmente, o custo de aquisição a considerar é
->
-> - A) o VTN declarado no ano de 1997, por ser o primeiro sob a sistemática da lei.
->
-> - B) o VTN declarado no ano da alienação, deduzido da valorização do período.
->
-> - C) o VTN declarado no ano da aquisição, tal como nos imóveis adquiridos depois de 1997.
->
-> - D) o valor da escritura pública, observada a regra pertinente da Lei nº 9.249, de 1995.
->
-> - E) o valor de mercado em 1º de janeiro de 1997, apurado em avaliação.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 19** ▸ **Parágrafo único** · Lei 9.393/1996
->
-> 📌 Para imóvel rural adquirido antes de 1997, o custo de aquisição é o ==valor constante da escritura pública==, observada a Lei nº 9.249, de 1995.
->
-> 🔑 ganho de capital · antes de 1997 · escritura pública · custo
->
-> 🪤 A banca aplica o VTN declarado também às aquisições antigas.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A lei não transporta o VTN de 1997 para aquisições anteriores.
->
-> - Letra B: Errada; Não há esse cálculo regressivo na lei.
->
-> - Letra C: Errada; Para aquisições anteriores a 1997 há regra própria, baseada na escritura.
->
-> - Letra E: Errada; A lei não prevê avaliação a valor de mercado para fixar o custo.
->
-> 💡 Antes de 97, vale a escritura.
 >
 
 > **Pegadinha provável:** A banca restringe o VTN declarado ao ITR ou a apenas uma ponta do ganho de capital.
@@ -22223,56 +13420,7 @@ Imunidade
 >
 > 🪤 A banca admite áreas descontínuas ou exige parcela única.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A área pode ser formada por mais de uma parcela.
->
-> - Letra B: Errada; A lei exige continuidade da área.
->
-> - Letra C: Errada; O conceito legal se baseia na área contínua, e não na matrícula.
->
-> - Letra D: Errada; O critério legal é a localização na zona rural, e não a exploração.
->
 > 💡 Contínua sempre; parcelas, uma ou várias.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Para a quantificação anual do ITR, a situação de propriedade, domínio útil ou posse do imóvel rural que configura o fato gerador é a existente em
->
-> - A) 31 de dezembro de cada ano.
->
-> - B) cada mês do ano, com apuração proporcional.
->
-> - C) 1º de janeiro de cada ano.
->
-> - D) data da entrega da declaração do imposto.
->
-> - E) data da última transmissão do imóvel.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 1** ▸ **caput** · Lei 9.393/1996
->
-> 📌 O ITR é de apuração anual e tem seu fato gerador em ==1º de janeiro de cada ano==.
->
-> 🔑 apuração anual · fato gerador · 1º de janeiro · ITR
->
-> 🪤 A banca troca 1º de janeiro por 31 de dezembro.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O fato gerador é fixado no primeiro dia do ano, e não no último.
->
-> - Letra B: Errada; A apuração é anual, sem fracionamento mensal.
->
-> - Letra D: Errada; A entrega da declaração não define o fato gerador.
->
-> - Letra E: Errada; A transmissão não desloca a data legal do fato gerador.
->
-> 💡 ITR nasce no Ano-Novo.
 >
 
 > **Pegadinha provável:** A banca admite áreas descontínuas ou exige parcela única.
@@ -22314,56 +13462,7 @@ DAS DISPOSIÇÕES FINAIS
 >
 > 🪤 A banca admite uma das duas vantagens, como reduzir sem restituir ou o contrário.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A lei veda a restituição de importâncias já recolhidas.
->
-> - Letra C: Errada; A vedação alcança também a redução do imposto a ser pago.
->
-> - Letra D: Errada; A lei não prevê compensação e veda a devolução do que foi recolhido.
->
-> - Letra E: Errada; O prazo de cinco exercícios se refere à comprovação de pagamento para incentivos e crédito rural.
->
 > 💡 Desapropriou por menos: nem abate, nem devolve.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um imóvel rural é objeto da desapropriação prevista na Constituição Federal. O proprietário havia declarado, para fins do ITR, um Valor da Terra Nua (VTN) superior àquele pelo qual a desapropriação veio a se efetivar. Nessa situação, é correto afirmar que o valor da terra nua para o depósito judicial
->
-> - A) não poderia ser inferior ao VTN declarado, e a desapropriação por valor menor autoriza restituir a diferença do imposto já recolhido.
->
-> - B) não poderia superar o VTN declarado, e a desapropriação por valor inferior não autoriza reduzir o imposto a pagar nem restituir quantias já recolhidas.
->
-> - C) não poderia superar o VTN declarado, mas a desapropriação por valor inferior autoriza reduzir o imposto ainda não pago, sem restituir o já recolhido.
->
-> - D) não poderia superar o VTN declarado, mas a desapropriação por valor inferior autoriza restituir o imposto recolhido a maior, sem reduzir o ainda devido.
->
-> - E) poderia superar o VTN declarado, desde que o proprietário recolhesse previamente a diferença do imposto correspondente ao novo valor.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 22** ▸ **Parágrafo único** · Lei 9.393/1996
->
-> 📌 Na desapropriação, o VTN do depósito judicial ==não pode ser superior ao VTN declarado==, e o pagamento de valor inferior não gera redução nem restituição do imposto.
->
-> 🔑 desapropriação · VTN declarado · depósito judicial · restituição vedada
->
-> 🪤 A banca tende a transformar o teto em piso ou a admitir restituição do imposto quando a desapropriação sai por valor menor que o declarado.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O VTN declarado funciona como teto, e não como piso, do depósito, e não há restituição.
->
-> - Letra C: Errada; A desapropriação por valor inferior também não autoriza reduzir o imposto a ser pago.
->
-> - Letra D: Errada; É vedada a restituição de quaisquer importâncias já recolhidas.
->
-> - Letra E: Errada; A lei impede que o depósito supere o VTN declarado e não prevê essa ressalva.
->
-> 💡 Declarou, é teto; recebeu menos, o imposto não volta nem diminui.
 >
 
 > **Pegadinha provável:** A banca admite uma das duas vantagens, como reduzir sem restituir ou o contrário.
@@ -22483,56 +13582,7 @@ III - VTNt, o valor da terra nua tributável, obtido pela multiplicação do VTN
 >
 > 🪤 Incluir na área aproveitável as benfeitorias ou as áreas ambientais, ou confundi-la com a área utilizada.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; As áreas ocupadas por benfeitorias úteis e necessárias são excluídas.
->
-> - Letra B: Errada; As áreas de preservação permanente também são excluídas.
->
-> - Letra C: Errada; Mistura o conceito com o de área efetivamente utilizada, que abrange pastagens.
->
-> - Letra E: Errada; Culturas e florestas plantadas afetam o valor da terra nua, não definem essa área.
->
 > 💡 Aproveitável: dá para explorar, sem benfeitoria e sem área não tributável.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Para determinar a área tributável pelo ITR, deve ser subtraída da área total do imóvel a área
->
-> - A) ocupada por construções e benfeitorias úteis e necessárias às atividades desenvolvidas no imóvel rural.
->
-> - B) coberta por florestas plantadas com finalidade de exploração econômica pelo próprio contribuinte.
->
-> - C) coberta por florestas nativas secundárias que ainda se encontrem em estágio inicial de regeneração.
->
-> - D) imprestável para exploração rural, assim considerada por simples declaração do próprio contribuinte.
->
-> - E) alagada para fins de constituição de reservatório de usinas hidrelétricas autorizada pelo poder público.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 10** ▸ **§ 1º** ▸ **II** · Lei 9.393/1996
->
-> 📌 A área alagada para reservatório de usina hidrelétrica ==autorizada pelo poder público== não integra a área tributável.
->
-> 🔑 área tributável · exclusões · reservatório · hidrelétrica
->
-> 🪤 Confundir as exclusões da área tributável com as da área aproveitável ou as do valor da terra nua.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Benfeitorias são excluídas da área aproveitável, não da área tributável.
->
-> - Letra B: Errada; A exclusão florestal abrange florestas nativas; as plantadas afetam apenas o valor da terra nua.
->
-> - Letra C: Errada; Para florestas secundárias, exige-se estágio médio ou avançado de regeneração.
->
-> - Letra D: Errada; Exige-se comprovação e declaração de interesse ecológico por ato de órgão competente.
->
-> 💡 Alagou para hidrelétrica autorizada, saiu da área tributável.
 >
 
 > **Pegadinha provável:** Incluir na área aproveitável as benfeitorias ou as áreas ambientais, ou confundi-la com a área utilizada.
@@ -22576,16 +13626,6 @@ Imunidade
 >
 > 🪤 Os 80% de área em Alfa induzem a um rateio que o enquadramento pela sede afasta.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o convênio não dá a Alfa o imposto de imóvel enquadrado em outro município.
->
-> - Letra B: Errada; sem sede em Alfa, não lhe cabe a metade do valor.
->
-> - Letra C: Errada; não há rateio pela proporção da área situada em cada município.
->
-> - Letra D: Errada; a área supera o limite de pequena gleba aplicável ao Rio Grande do Sul.
->
 > 💡 No ITR, manda a sede, não o tamanho da fatia.
 >
 
@@ -22627,16 +13667,6 @@ II - Cadastro Técnico Federal de Atividades Potencialmente Poluidoras ou Utiliz
 > ⚠️ Houve alteração legal em 2024 que passou a admitir o CAR para excluir áreas do ITR; confira a redação vigente sobre o ADA.
 >
 > 🪤 O ADA é entregue ao órgão ambiental, não à Receita Federal.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a área de reserva legal é excluída por inteiro, não pela metade.
->
-> - Letra B: Errada; o ADA é protocolado no órgão ambiental federal, não na Receita.
->
-> - Letra D: Errada; a mesma área não pode ser excluída duas vezes.
->
-> - Letra E: Errada; o possuidor com ânimo de dono é contribuinte e pode discutir o imposto.
 >
 > 💡 ADA errado: o órgão ambiental corrige, a Receita cobra.
 >
@@ -22690,16 +13720,6 @@ III – será de, no mínimo, R$ 20,00 (vinte reais). (Redação dada pela Lei n
 >
 > 🪤 A declaração de atividades imobiliárias é entregue por construtoras, incorporadoras e imobiliárias, não por cartórios.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; regularidade fiscal se comprova por certidão, não é a declaração dos cartórios.
->
-> - Letra B: Errada; essa declaração confessa débitos tributários federais, não informa transações de imóveis.
->
-> - Letra D: Errada; é a declaração do proprietário ou possuidor de imóvel rural para apurar o imposto.
->
-> - Letra E: Errada; é entregue por construtoras, incorporadoras e imobiliárias.
->
 > 💡 Cartório entrega DOI; imobiliária entrega Dimob.
 >
 
@@ -22743,16 +13763,6 @@ Entrega do DIAT Fora do Prazo
 > 🔑 DIAT · VTN · autoavaliação · preço de mercado
 >
 > 🪤 Trocar a data de referência ou o critério de preço de mercado por valor venal ou custo de aquisição.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A data de apuração é 1º de janeiro.
->
-> - Letra C: Errada; O parâmetro é o preço de mercado de terras, em autoavaliação.
->
-> - Letra D: Errada; A referência é 1º de janeiro, sem exigência de homologação prévia.
->
-> - Letra E: Errada; O critério é o preço de mercado, não o custo de aquisição.
 >
 > 💡 VTN no DIAT: mercado em 1º de janeiro, avaliado pelo próprio contribuinte.
 >
@@ -22808,17 +13818,21 @@ A ==Cide-combustíveis== incide sobre a ==importação== e a ==comercialização
 
 **Análise artigo por artigo**
 
-**Art. 1-A · Lei 10.336**
+**Art. 1 · Lei 10.336**
 
-**Art. 1º-A** A União entregará aos Estados e ao Distrito Federal, para ser aplicado, obrigatoriamente, no financiamento de programas de infra-estrutura de transportes, o percentual a que se refere o art. 159, III, da Constituição Federal, calculado sobre a arrecadação da contribuição prevista no art. 1º desta Lei, inclusive os respectivos adicionais, juros e multas moratórias cobrados, administrativa ou judicialmente, deduzidos os valores previstos no art. 8º desta Lei e a parcela desvinculada nos termos do art. 76 do Ato das Disposições Constitucionais Transitórias. (Incluído pela Lei nº 10.866, de 2004) (Vide Lei nº 10.890, de 2004) (Vide ADIN 5628)
+**Art. 1º** Fica instituída a Contribuição de Intervenção no Domínio Econômico incidente sobre a ==importação== e a ==comercialização== de petróleo e seus derivados, gás natural e seus derivados, e álcool etílico combustível (==Cide==), a que se refere os arts. 149 e 177 da Constituição Federal, com a redação dada pela Emenda Constitucional no 33, de 11 de dezembro de 2001.
 
-§ 1º Os recursos serão distribuídos pela União aos Estados e ao Distrito Federal, trimestralmente, até o 8º (oitavo) dia útil do mês subseqüente ao do encerramento de cada trimestre, mediante crédito em conta vinculada aberta para essa finalidade no Banco do Brasil S.A. ou em outra instituição financeira que venha a ser indicada pelo Poder Executivo federal. (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+§ 1º O produto da arrecadação da ==Cide== será destinada, na forma da lei orçamentária, ao:
 
-§ 2º A distribuição a que se refere o § 1º deste artigo observará os seguintes critérios: (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+I - pagamento de subsídios a preços ou transporte de álcool combustível, de gás natural e seus derivados e de derivados de petróleo;
 
-I – 40% (quarenta por cento) proporcionalmente à extensão da malha viária federal e estadual pavimentada existente em cada Estado e no Distrito Federal, conforme estatísticas elaboradas pelo Departamento Nacional de Infra-Estrutura de Transportes - DNIT; (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+II - financiamento de projetos ambientais relacionados com a indústria do petróleo e do gás; (Redação dada pela Lei nº 14.237, de 2021)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+III - financiamento de programas de infraestrutura de transportes; e (Redação dada pela Lei nº 14.237, de 2021)
+
+IV - financiamento do auxílio destinado a mitigar o efeito do preço do gás liquefeito de petróleo sobre o orçamento das famílias de ==baixa renda==. (Incluído pela Lei nº 14.237, de 2021)
+
+§ 2º Durante o ano de 2002, será avaliada a efetiva utilização dos recursos obtidos da ==Cide==, e, a partir de 2003, os critérios e diretrizes serão previstos em lei específica.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -22847,156 +13861,10 @@ I – 40% (quarenta por cento) proporcionalmente à extensão da malha viária f
 >
 > 🪤 A banca altera a periodicidade ou troca dia útil por dia corrido.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A periodicidade é trimestral.
->
-> - Letra C: Errada; O prazo vai até o oitavo dia útil.
->
-> - Letra D: Errada; A contagem é em dias úteis.
->
-> - Letra E: Errada; A distribuição é trimestral e em conta vinculada.
->
 > 💡 Tri-8: trimestre fechado, oitavo dia útil.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> A parcela da arrecadação da Cide-combustíveis que a União entrega aos Estados e ao Distrito Federal deve ser aplicada, obrigatoriamente,
->
-> - A) no pagamento de subsídios a preços de combustíveis consumidos no território estadual.
->
-> - B) no financiamento de programas de infraestrutura de transportes.
->
-> - C) no financiamento de projetos ambientais relacionados com a indústria do petróleo e do gás.
->
-> - D) em despesas livremente escolhidas pelo ente beneficiado em sua lei orçamentária.
->
-> - E) no financiamento do auxílio às famílias de baixa renda para aquisição de gás liquefeito de petróleo.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 1-A** ▸ **caput** · Lei 10.336/2001
->
-> 📌 A parcela da Cide entregue aos Estados e ao Distrito Federal é de aplicação obrigatória em ==programas de infraestrutura de transportes==.
->
-> 🔑 repartição · Estados · vinculação · transportes
->
-> 🪤 A banca oferece outras destinações legítimas da Cide como se valessem para a parcela estadual.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O subsídio é destinação geral da contribuição, não a aplicação obrigatória da parcela entregue.
->
-> - Letra C: Errada; Essa é uma destinação geral, não a imposta à parcela entregue aos Estados.
->
-> - Letra D: Errada; A aplicação é vinculada, sem livre escolha.
->
-> - Letra E: Errada; Essa destinação não é a imposta à parcela entregue aos entes.
->
-> 💡 Cide que desce para o Estado vira estrada.
->
-
 > **Pegadinha provável:** A banca altera a periodicidade ou troca dia útil por dia corrido.
-
-**Art. 1 · Lei 10.336**
-
-**Art. 1º** Fica instituída a Contribuição de Intervenção no Domínio Econômico incidente sobre a ==importação== e a ==comercialização== de petróleo e seus derivados, gás natural e seus derivados, e álcool etílico combustível (==Cide==), a que se refere os arts. 149 e 177 da Constituição Federal, com a redação dada pela Emenda Constitucional no 33, de 11 de dezembro de 2001.
-
-§ 1º O produto da arrecadação da ==Cide== será destinada, na forma da lei orçamentária, ao:
-
-I - pagamento de subsídios a preços ou transporte de álcool combustível, de gás natural e seus derivados e de derivados de petróleo;
-
-II - financiamento de projetos ambientais relacionados com a indústria do petróleo e do gás; (Redação dada pela Lei nº 14.237, de 2021)
-
-III - financiamento de programas de infraestrutura de transportes; e (Redação dada pela Lei nº 14.237, de 2021)
-
-IV - financiamento do auxílio destinado a mitigar o efeito do preço do gás liquefeito de petróleo sobre o orçamento das famílias de ==baixa renda==. (Incluído pela Lei nº 14.237, de 2021)
-
-§ 2º Durante o ano de 2002, será avaliada a efetiva utilização dos recursos obtidos da ==Cide==, e, a partir de 2003, os critérios e diretrizes serão previstos em lei específica.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> A Contribuição de Intervenção no Domínio Econômico (Cide) instituída pela Lei nº 10.336/2001 incide sobre
->
-> - A) a importação e a comercialização de petróleo e seus derivados, gás natural e seus derivados, e álcool etílico combustível.
->
-> - B) a produção e a exportação de petróleo e seus derivados, gás natural e seus derivados, e álcool etílico combustível.
->
-> - C) a importação e a comercialização de petróleo e seus derivados e de gás natural e seus derivados, excluído o álcool etílico combustível.
->
-> - D) a importação, apenas, de petróleo e seus derivados, gás natural e seus derivados, e álcool etílico combustível.
->
-> - E) a comercialização de petróleo, gás natural, álcool etílico combustível e energia elétrica, vedada a incidência na importação.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 1** ▸ **caput** · Lei 10.336/2001
->
-> 📌 A Cide-combustíveis incide sobre ==a importação e a comercialização== de petróleo, gás natural, seus derivados e álcool etílico combustível.
->
-> 🔑 Cide · importação · comercialização · combustíveis
->
-> 🪤 A banca tende a trocar comercialização por produção ou exportação, ou a excluir o álcool combustível.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; Troca as operações alcançadas: a incidência é sobre importação e comercialização.
->
-> - Letra C: Errada; O álcool etílico combustível está incluído na incidência.
->
-> - Letra D: Errada; A comercialização também é alcançada.
->
-> - Letra E: Errada; A importação é alcançada e a energia elétrica não integra a incidência.
->
-> 💡 Cide: Importa e Comercializa Petróleo, Gás e Álcool.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Entre as destinações legais do produto da arrecadação da Cide-combustíveis, a ser realizada na forma da lei orçamentária, encontra-se o
->
-> - A) financiamento do auxílio destinado a mitigar o efeito do preço da gasolina sobre o orçamento das famílias de qualquer faixa de renda.
->
-> - B) pagamento de subsídios a tarifas de energia elétrica consumida pelas famílias de baixa renda.
->
-> - C) financiamento do auxílio destinado a mitigar o efeito do preço do gás liquefeito de petróleo sobre o orçamento das famílias de baixa renda.
->
-> - D) financiamento de projetos ambientais relacionados com qualquer atividade industrial potencialmente poluidora.
->
-> - E) financiamento de programas de infraestrutura de saneamento básico nas regiões produtoras de petróleo.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 1** ▸ **§ 1º** ▸ **IV** · Lei 10.336/2001
->
-> 📌 A arrecadação da Cide pode financiar o auxílio que mitiga o efeito do preço do ==gás liquefeito de petróleo== sobre o orçamento das famílias de baixa renda.
->
-> 🔑 destinação · GLP · baixa renda · lei orçamentária
->
-> 🪤 A banca pode trocar o GLP por gasolina ou diesel, ou ampliar o público beneficiado.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O auxílio se refere ao gás liquefeito de petróleo e às famílias de baixa renda.
->
-> - Letra B: Errada; Os subsídios previstos são a preços ou transporte de combustíveis, não a tarifas de energia.
->
-> - Letra D: Errada; Os projetos ambientais devem se relacionar com a indústria do petróleo e do gás.
->
-> - Letra E: Errada; O programa de infraestrutura previsto é o de transportes.
->
-> 💡 Auxílio da Cide: botijão para baixa renda.
->
-
-> **Pegadinha provável:** A banca tende a trocar comercialização por produção ou exportação, ou a excluir o álcool combustível.
 
 **Art. 146 · CF**
 
@@ -23051,56 +13919,7 @@ III - o recolhimento será unificado e centralizado e a distribuição da parcel
 >
 > 🪤 A banca sugere que a lei instituidora da contribuição, por ser ordinária, pode fixar normas gerais de prazo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; As normas gerais sobre o tema são reservadas a lei complementar.
->
-> - Letra B: Errada; Ato do Executivo não supre a reserva prevista.
->
-> - Letra C: Errada; Há previsão de norma geral em lei complementar.
->
-> - Letra D: Errada; O texto não atribui a matéria a resolução.
->
 > 💡 OLCPD (obrigação, lançamento, crédito, prescrição, decadência) pede lei complementar.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A lei complementar pode instituir um regime único de arrecadação dos impostos e contribuições da União, dos Estados, do Distrito Federal e dos Municípios. Esse regime
->
-> - A) será obrigatório para todas as microempresas e empresas de pequeno porte.
->
-> - B) será opcional para cada ente federado, que decidirá sobre a adesão de seus contribuintes.
->
-> - C) será opcional para o contribuinte.
->
-> - D) abrangerá somente os impostos, excluídas as contribuições.
->
-> - E) poderá ser instituído por lei ordinária de cada ente federado.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 146** ▸ **§ 1º** ▸ **I** · CF/88
->
-> 📌 O regime único de arrecadação de impostos e contribuições instituído por lei complementar é ==opcional para o contribuinte==.
->
-> 🔑 regime único · contribuições · opção · microempresa
->
-> 🪤 A banca troca o caráter opcional por obrigatório ou transfere a opção ao ente federado.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O regime é de adesão opcional.
->
-> - Letra B: Errada; A opção é atribuída ao contribuinte.
->
-> - Letra D: Errada; O regime alcança impostos e contribuições.
->
-> - Letra E: Errada; A instituição cabe à lei complementar.
->
-> 💡 Regime único: quem escolhe é o contribuinte.
 >
 
 > **Pegadinha provável:** A banca sugere que a lei instituidora da contribuição, por ser ordinária, pode fixar normas gerais de prazo.
@@ -23203,56 +14022,7 @@ VI - álcool etílico combustível.
 >
 > 🪤 A banca pode trocar a importação pela exportação ou estender o fato gerador a qualquer pessoa.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A comercialização no mercado interno também é fato gerador.
->
-> - Letra B: Errada; As operações são as realizadas pelos contribuintes definidos em lei, e não por qualquer pessoa.
->
-> - Letra D: Errada; Produção e armazenamento não são indicados como fatos geradores.
->
-> - Letra E: Errada; A contribuição não incide sobre receitas de exportação, e a importação foi omitida.
->
 > 💡 Cide: entrou de fora ou vendeu aqui dentro.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A receita de comercialização de gás propano destinado à utilização como propelente em embalagem tipo aerossol
->
-> - A) não está sujeita à Cide até o limite quantitativo autorizado pela Secretaria da Receita Federal e nas condições estabelecidas pela ANP.
->
-> - B) não está sujeita à Cide em qualquer quantidade, desde que observadas as condições estabelecidas pela Secretaria da Receita Federal.
->
-> - C) está sujeita à Cide como qualquer outra comercialização de gás liquefeito de petróleo, independentemente da destinação dada.
->
-> - D) não está sujeita à Cide até o limite quantitativo autorizado pela ANP e nas condições estabelecidas pela Secretaria da Receita Federal.
->
-> - E) não está sujeita à Cide apenas quando se tratar de mistura de propano e butano, excluído o propano vendido isoladamente.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 3** ▸ **§ 3º** · Lei 10.336/2001
->
-> 📌 Propano, butano e sua mistura usados como propelentes em aerossol não sofrem Cide até o ==limite quantitativo autorizado pela ANP==, nas condições da Receita Federal.
->
-> 🔑 Cide · propelente · aerossol · limite quantitativo
->
-> 🪤 A banca pode inverter as competências da ANP e da Receita Federal ou suprimir o limite.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os papéis foram invertidos: o limite é da ANP e as condições são da Receita.
->
-> - Letra B: Errada; A não sujeição tem limite quantitativo.
->
-> - Letra C: Errada; A destinação como propelente de aerossol afasta a incidência, dentro do limite.
->
-> - Letra E: Errada; O benefício alcança o propano, o butano e a mistura deles.
->
-> 💡 ANP mede a quantidade, Receita dita as condições.
 >
 
 > **Pegadinha provável:** A banca pode trocar a importação pela exportação ou estender o fato gerador a qualquer pessoa.
@@ -23300,56 +14070,7 @@ V - comercialização de sobras de correntes.
 >
 > 🪤 A banca pode incluir o distribuidor ou o varejista, ou restringir a sujeição à pessoa jurídica.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A condição de contribuinte alcança também a pessoa física.
->
-> - Letra C: Errada; O distribuidor não figura entre os contribuintes; o formulador figura.
->
-> - Letra D: Errada; O exportador não é indicado como contribuinte, e o produtor foi omitido.
->
-> - Letra E: Errada; O varejista não é contribuinte, e o formulador foi omitido.
->
 > 💡 PFI: Produtor, Formulador, Importador.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma pessoa jurídica autorizada a operar Planta de Formulação de Combustíveis vende no mercado interno a gasolina que obteve em suas instalações. Para os fins da Cide-Combustíveis, a caracterização dessa empresa como formuladora compreende, entre as atividades que está autorizada a exercer,
->
-> - A) a mistura mecânica de correntes de hidrocarbonetos líquidos, com o objetivo de obter querosenes e óleos combustíveis.
->
-> - B) a extração de petróleo bruto e de gás natural, com o objetivo de obter correntes de hidrocarbonetos líquidos.
->
-> - C) a comercialização de álcool etílico combustível e de gás liquefeito de petróleo obtidos em suas instalações.
->
-> - D) a revenda de gasolinas e de diesel a varejo, diretamente ao consumidor final, em postos próprios.
->
-> - E) a mistura mecânica de correntes de hidrocarbonetos líquidos, com o objetivo de obter gasolinas e diesel.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 2** ▸ **Parágrafo único** · Lei 10.336/2001
->
-> 📌 O formulador adquire correntes e faz sua ==mistura mecânica para obter gasolinas e diesel==, além de armazenar, comercializar esses combustíveis e vender sobras de correntes.
->
-> 🔑 Cide · formulador · mistura mecânica · ANP
->
-> 🪤 A banca pode atribuir ao formulador a extração, o refino de outros produtos ou o varejo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A mistura do formulador visa obter gasolinas e diesel.
->
-> - Letra B: Errada; A extração não está entre as atividades do formulador.
->
-> - Letra C: Errada; A comercialização própria do formulador é de gasolinas e diesel, além de sobras de correntes.
->
-> - Letra D: Errada; A revenda varejista não integra as atividades descritas.
->
-> 💡 Formulador: compra, mistura, guarda, vende e passa a sobra.
 >
 
 > **Pegadinha provável:** A banca pode incluir o distribuidor ou o varejista, ou restringir a sujeição à pessoa jurídica.
@@ -23409,16 +14130,6 @@ VIII – álcool etílico combustível, R$ 37,20 por m³. (Incluído pela Lei n�
 >
 > 🪤 O contribuinte pode ser pessoa física ou jurídica em geral, mas a lei define o formulador como pessoa jurídica.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; o álcool etílico combustível está entre os produtos cuja comercialização gera a contribuição.
->
-> - Letra C: Errada; a lei define o formulador como pessoa jurídica autorizada pelo órgão regulador.
->
-> - Letra D: Errada; a contribuição devida na comercialização integra a receita bruta do vendedor.
->
-> - Letra E: Errada; na importação, o pagamento ocorre no registro da declaração de importação, e não na entrega.
->
 > 💡 CIDE-Combustíveis se calcula por volume ou peso.
 >
 
@@ -23466,16 +14177,6 @@ IV - financiamento do auxílio destinado a mitigar o efeito do preço do gás li
 > 🔑 Cide · instituição · petróleo · álcool combustível
 >
 > 🪤 A banca pode trocar comercialização por produção ou ampliar o álcool para qualquer tipo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A incidência é sobre importação e comercialização, e não sobre produção e exportação.
->
-> - Letra B: Errada; O gás natural, seus derivados e o álcool combustível estão incluídos.
->
-> - Letra D: Errada; A lei menciona comercialização e, entre os álcoois, o etílico combustível, sem citar biocombustíveis em geral.
->
-> - Letra E: Errada; A extração não é mencionada, e o álcool alcançado é o combustível.
 >
 > 💡 Importa ou vende: petróleo, gás, derivados e álcool combustível.
 >
@@ -23571,56 +14272,7 @@ V - comercialização de sobras de correntes.
 >
 > 🪤 Restringir o armazenamento aos produtos acabados ou aos insumos.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os combustíveis já formulados também estão incluídos.
->
-> - Letra B: Errada; Matérias-primas e correntes intermediárias também estão incluídas.
->
-> - Letra C: Errada; Esses itens não correspondem ao que a lei descreve.
->
-> - Letra E: Errada; O álcool não é mencionado e faltam as categorias legais.
->
 > 💡 Armazena o antes, o meio e o fim.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Assinale a opção que apresenta atividade expressamente incluída na definição legal de formulador de combustível líquido.
->
-> - A) Extração de petróleo bruto e de gás natural.
->
-> - B) Refino de petróleo bruto em unidades de destilação.
->
-> - C) Revenda varejista de combustíveis a consumidor final.
->
-> - D) Comercialização de sobras de correntes.
->
-> - E) Transporte dutoviário de combustíveis para terceiros.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 2** ▸ **Parágrafo único** ▸ **V** · Lei 10.336/2001
->
-> 📌 Além de adquirir, misturar, armazenar e comercializar gasolinas e diesel, o formulador exerce a ==comercialização de sobras de correntes==.
->
-> 🔑 formulador · sobras de correntes · atividades autorizadas · Cide
->
-> 🪤 Incluir refino, extração ou revenda varejista entre as atividades do formulador.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A extração não está entre as atividades do formulador.
->
-> - Letra B: Errada; O refino não integra a definição de formulador.
->
-> - Letra C: Errada; A revenda varejista não foi prevista para o formulador.
->
-> - Letra E: Errada; O transporte para terceiros não consta das atividades listadas.
->
-> 💡 Adquire, mistura, armazena, vende e ainda vende as sobras.
 >
 
 > **Pegadinha provável:** Restringir o armazenamento aos produtos acabados ou aos insumos.
@@ -23656,56 +14308,7 @@ V - comercialização de sobras de correntes.
 >
 > 🪤 Trocar responsabilidade solidária por subsidiária.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A responsabilidade é solidária, não subsidiária.
->
-> - Letra B: Errada; O adquirente também responde solidariamente pela própria contribuição.
->
-> - Letra C: Errada; A lei atribui expressamente responsabilidade ao adquirente.
->
-> - Letra D: Errada; A solidariedade não exclui o importador, que continua contribuinte.
->
 > 💡 Mandou importar, responde junto.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A sociedade Alfa, pessoa jurídica importadora, importou combustível sujeito à Cide por conta e ordem da sociedade Beta, adquirente. Quanto à contribuição devida, é correto afirmar que
->
-> - A) Beta é a única contribuinte, e Alfa, simples intermediária, nada deve.
->
-> - B) Alfa é contribuinte, e Beta responde apenas de forma subsidiária.
->
-> - C) Alfa é contribuinte, como importadora, e Beta é responsável solidária.
->
-> - D) Alfa é responsável solidária, e Beta é a contribuinte substituída.
->
-> - E) Alfa é a única obrigada, pois a importação foi registrada por ela.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 11** · Lei 10.336/2001
->
-> 📌 Na importação por conta e ordem, o importador é contribuinte e o adquirente é ==responsável solidário== pela Cide.
->
-> 🔑 importadora · adquirente · conta e ordem · responsável solidário
->
-> 🪤 Inverter os papéis de contribuinte e responsável entre importadora e adquirente.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A importadora é contribuinte e não se libera por agir por conta de terceiro.
->
-> - Letra B: Errada; A responsabilidade da adquirente é solidária.
->
-> - Letra D: Errada; Os papéis estão invertidos e não há substituição prevista.
->
-> - Letra E: Errada; A adquirente também responde pela contribuição.
->
-> 💡 Importadora contribui; quem encomenda, solidariza.
 >
 
 > **Pegadinha provável:** Trocar responsabilidade solidária por subsidiária.
@@ -23740,16 +14343,6 @@ V - comercialização de sobras de correntes.
 > 🔑 infração · adquirente · conta e ordem · Cide
 >
 > 🪤 Afirmar que o adquirente só responde em conjunto ou de forma subsidiária.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A resposta pode ser conjunta ou também isolada.
->
-> - Letra C: Errada; Não há benefício de ordem em favor do adquirente.
->
-> - Letra D: Errada; O texto não condiciona a responsabilidade à prova de dolo.
->
-> - Letra E: Errada; A lei alcança expressamente o adquirente.
 >
 > 💡 Na infração: junto ou sozinho.
 >
@@ -23861,56 +14454,7 @@ VIII – álcool etílico combustível, R$ 37,20 por m³. (Incluído pela Lei n�
 >
 > 🪤 Trocar a faculdade por obrigação ou o Poder Executivo pela ANP.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Trata-se de faculdade, e não de dever.
->
-> - Letra C: Errada; A dispensa alcança correntes não destinadas a essa formulação.
->
-> - Letra D: Errada; A competência para dispensar é do Poder Executivo; à ANP cabe estabelecer a marcação.
->
-> - Letra E: Errada; A condição refere-se à gasolina ou ao diesel.
->
 > 💡 Executivo dispensa, ANP marca.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> As alíquotas específicas da Cide são expressas ora por volume, ora por massa. Assinale a opção que reúne apenas produtos cuja alíquota é fixada por tonelada.
->
-> - A) Gás liquefeito de petróleo, inclusive o derivado de nafta, e querosene de aviação.
->
-> - B) Óleos combustíveis com baixo teor de enxofre e diesel destinado ao mercado interno.
->
-> - C) Gasolina e óleos combustíveis com alto teor de enxofre, importados ou nacionais.
->
-> - D) Querosenes diversos do de aviação e gás liquefeito derivado de gás natural.
->
-> - E) Óleos combustíveis com alto ou baixo teor de enxofre e gás liquefeito de petróleo.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 5** ▸ **V a VII** · Lei 10.336/2001
->
-> 📌 Na Cide, são tributados ==por tonelada== os óleos combustíveis e o gás liquefeito de petróleo.
->
-> 🔑 unidade de medida · tonelada · óleo combustível · GLP
->
-> 🪤 Misturar na mesma alternativa um produto medido em massa com outro medido em volume.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O querosene de aviação é tributado por metro cúbico.
->
-> - Letra B: Errada; O diesel é tributado por metro cúbico.
->
-> - Letra C: Errada; A gasolina é tributada por metro cúbico.
->
-> - Letra D: Errada; Os outros querosenes são tributados por metro cúbico.
->
-> 💡 Óleo e gás pesam na balança: tonelada.
 >
 
 > **Pegadinha provável:** Trocar a faculdade por obrigação ou o Poder Executivo pela ANP.
@@ -23945,16 +14489,6 @@ VIII – álcool etílico combustível, R$ 37,20 por m³. (Incluído pela Lei n�
 > 🔑 Cide · base de cálculo · unidade de medida · importação
 >
 > 🪤 A banca tenta levar o candidato a usar valor aduaneiro na importação ou preço na venda interna.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A unidade de medida vale também para a importação, sem uso do valor aduaneiro.
->
-> - Letra B: Errada; A comercialização interna também se baseia na unidade de medida.
->
-> - Letra D: Errada; A base é uma unidade de medida e não a receita.
->
-> - Letra E: Errada; A base é a unidade de medida adotada em lei, sem preço de referência.
 >
 > 💡 Cide mede, não precifica.
 >
@@ -24009,16 +14543,6 @@ VI - álcool etílico combustível.
 > 🔑 propano · butano · aerossol · não sujeição
 >
 > 🪤 Inverter os papéis da ANP e da Receita Federal ou retirar o limite quantitativo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A não sujeição respeita um limite quantitativo.
->
-> - Letra B: Errada; Os papéis foram invertidos: o limite é da ANP e as condições são da Receita.
->
-> - Letra C: Errada; Há exceção expressa para o uso como propelente em aerossol.
->
-> - Letra D: Errada; A lógica é inversa: a não sujeição vai até o limite.
 >
 > 💡 ANP dá a quantidade, Receita dá as condições.
 >
@@ -24126,56 +14650,7 @@ VIII – R$ 13,20 e R$ 24,00 por m³, no caso de álcool etílico combustível. 
 >
 > 🪤 A banca tende a inverter crédito e débito.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; Os lançamentos a crédito e a débito foram invertidos.
->
-> - Letra C: Errada; Há crédito em favor do PIS/Pasep e da Cofins.
->
-> - Letra D: Errada; A lei não prevê crédito contábil ao contribuinte.
->
-> - Letra E: Errada; O débito recai sobre a própria Cide.
->
 > 💡 Quem foi pago com a Cide ganha crédito; a Cide leva o débito.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A dedução da Cide dos valores da contribuição para o PIS/Pasep e da Cofins devidos na comercialização interna de combustíveis aplica-se às contribuições relativas
->
-> - A) a um mesmo período de apuração, perdendo-se o saldo não aproveitado.
->
-> - B) a um mesmo período de apuração ou a períodos anteriores.
->
-> - C) a um mesmo período de apuração ou a períodos posteriores.
->
-> - D) apenas a períodos de apuração posteriores ao do pagamento da Cide.
->
-> - E) a períodos de apuração do mesmo ano-calendário, anteriores ou posteriores.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 8** ▸ **§ 1º** · Lei 10.336/2001
->
-> 📌 A dedução da Cide no PIS/Pasep e na Cofins alcança contribuições ==do mesmo período de apuração ou posteriores==.
->
-> 🔑 período de apuração · posteriores · PIS/Pasep · Cofins
->
-> 🪤 A banca pode incluir períodos anteriores ou restringir a dedução ao mesmo período.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Também são alcançados os períodos posteriores.
->
-> - Letra B: Errada; A dedução não retroage a períodos anteriores.
->
-> - Letra D: Errada; O mesmo período de apuração também é admitido.
->
-> - Letra E: Errada; Não há limitação ao ano-calendário nem retroação.
->
-> 💡 Dedução anda para a frente: agora ou depois.
 >
 
 > **Pegadinha provável:** A banca tende a inverter crédito e débito.
@@ -24217,148 +14692,10 @@ Parágrafo único. A ==dedução== de que trata este artigo será efetuada pelo 
 >
 > 🪤 A banca costuma admitir apenas uma das duas origens do crédito.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A aquisição de outro contribuinte também gera dedução.
->
-> - Letra B: Errada; A contribuição paga na importação também é dedutível.
->
-> - Letra C: Errada; A dedução se refere aos próprios produtos tributados, e não a quaisquer insumos.
->
-> - Letra E: Errada; Não há dedução ligada a exportação ou transporte.
->
 > 💡 Importou ou comprou de contribuinte: deduz.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Em determinado mês, uma empresa importou gasolina e diesel, pagando a Cide, e comercializou esses produtos no mercado interno. Quanto à dedução da contribuição paga na importação, é correto afirmar que ela será efetuada
->
-> - A) pelo valor global pago nas importações do mês, sem necessidade de segregação por espécie de produto.
->
-> - B) pelo valor pago em cada importação, com segregação obrigatória por espécie de produto importado.
->
-> - C) pelo valor global pago nas importações do trimestre, sem segregação por espécie de produto.
->
-> - D) pelo valor global pago no mês, mas apurado separadamente para gasolinas e para diesel.
->
-> - E) pelo valor médio pago por metro cúbico nas importações realizadas nos últimos doze meses.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 7** ▸ **Parágrafo único** · Lei 10.336/2001
->
-> 📌 A dedução usa o ==valor global da Cide pago nas importações do mês==, considerado o conjunto dos produtos importados e comercializados.
->
-> 🔑 valor global · mês · sem segregação · importação
->
-> 🪤 A banca pode exigir controle separado por espécie de combustível.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A lei dispensa a segregação por espécie.
->
-> - Letra C: Errada; O período considerado é o mês, não o trimestre.
->
-> - Letra D: Errada; Considera-se o conjunto dos produtos, sem separação.
->
-> - Letra E: Errada; Não há cálculo por média de doze meses.
->
-> 💡 Dedução da importação: um bolo só, por mês.
->
-
 > **Pegadinha provável:** A banca costuma admitir apenas uma das duas origens do crédito.
-
-**Art. 8-A · Lei 10.336**
-
-**Art. 8º-A.** O valor da ==Cide==-Combustíveis pago pelo vendedor de ==hidrocarbonetos== líquidos não destinados à formulação de gasolina ou ==diesel== poderá ser deduzido dos valores devidos pela pessoa jurídica adquirente desses produtos, relativamente a tributos ou contribuições administrados pela Receita Federal do Brasil, nos termos, limites e condições estabelecidos em regulamento. (Redação dada pela Lei nº 11.196, de 2005)
-
-§ 1º A pessoa jurídica importadora dos produtos de que trata o caput deste artigo não destinados à formulação de gasolina ou ==diesel== poderá deduzir dos valores dos tributos ou contribuições administrados pela Receita Federal do Brasil, nos termos, limites e condições estabelecidos em regulamento, o valor da ==Cide==-Combustíveis pago na ==importação==. (Incluído pela Lei nº 11.196, de 2005)
-
-§ 2º Aplica-se o disposto neste artigo somente aos ==hidrocarbonetos== líquidos utilizados como insumo pela pessoa jurídica ==adquirente==. (Incluído pela Lei nº 11.196, de 2005)
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> A possibilidade de a pessoa jurídica adquirente deduzir a Cide-Combustíveis relativa a hidrocarbonetos líquidos não destinados à formulação de gasolina ou diesel aplica-se somente aos produtos
->
-> - A) revendidos no mercado interno pela própria pessoa jurídica adquirente.
->
-> - B) utilizados como insumo pela própria pessoa jurídica adquirente.
->
-> - C) utilizados como insumo por terceiros que os recebam da adquirente.
->
-> - D) incorporados ao ativo imobilizado da pessoa jurídica adquirente.
->
-> - E) destinados à exportação pela pessoa jurídica adquirente dos produtos.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 8-A** ▸ **§ 2º** · Lei 10.336/2001
->
-> 📌 A dedução vale somente para hidrocarbonetos líquidos ==utilizados como insumo pela pessoa jurídica adquirente==.
->
-> 🔑 insumo · adquirente · hidrocarbonetos · condição
->
-> 🪤 A banca tende a estender o benefício à simples revenda.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A revenda não atende à exigência de uso como insumo.
->
-> - Letra C: Errada; O uso como insumo deve ser da própria adquirente.
->
-> - Letra D: Errada; A condição é a utilização como insumo, não a imobilização.
->
-> - Letra E: Errada; A exportação não é a condição prevista para a dedução.
->
-> 💡 Sem insumo, sem dedução.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma indústria adquiriu hidrocarbonetos líquidos não destinados à formulação de gasolina ou diesel, utilizando-os como insumo, e o vendedor pagou a Cide-Combustíveis. Nos termos, limites e condições do regulamento, o valor pago poderá ser deduzido
->
-> - A) pela adquirente, exclusivamente dos valores da contribuição para o PIS/Pasep e da Cofins.
->
-> - B) pelo vendedor, dos valores de tributos ou contribuições administrados pela Receita Federal.
->
-> - C) pela adquirente, dos valores de quaisquer tributos federais, estaduais ou municipais.
->
-> - D) pela adquirente, dos valores de tributos ou contribuições administrados pela Receita Federal.
->
-> - E) pela adquirente, apenas dos valores da própria Cide devida em períodos posteriores.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 8-A** · Lei 10.336/2001
->
-> 📌 A Cide paga pelo vendedor desses hidrocarbonetos pode ser deduzida pela adquirente de ==tributos ou contribuições administrados pela Receita Federal==.
->
-> 🔑 hidrocarbonetos · adquirente · dedução · Receita Federal
->
-> 🪤 A banca pode limitar a dedução ao PIS/Pasep e à Cofins ou atribuí-la ao vendedor.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A dedução não se restringe a essas duas contribuições.
->
-> - Letra B: Errada; Quem deduz é a adquirente, não o vendedor.
->
-> - Letra C: Errada; Só alcança o que é administrado pela Receita Federal.
->
-> - Letra E: Errada; O alcance abrange outros tributos administrados pela Receita Federal.
->
-> 💡 Vendedor paga, comprador abate nos tributos da Receita.
->
-
-> **Pegadinha provável:** A banca tende a estender o benefício à simples revenda.
 
 **Art. 5 · Lei 10.336**
 
@@ -24415,56 +14752,7 @@ VIII – álcool etílico combustível, R$ 37,20 por m³. (Incluído pela Lei n�
 >
 > 🪤 A banca pode afirmar que a contribuição é excluída da receita bruta.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A lei determina a inclusão, e não a exclusão.
->
-> - Letra B: Errada; A integração se dá na receita do vendedor.
->
-> - Letra C: Errada; A regra alcança os produtos sujeitos à contribuição, sem restrição à gasolina.
->
-> - Letra D: Errada; Não há qualificação como receita financeira.
->
 > 💡 Cide na venda fica dentro da receita bruta.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa comercializou no mercado interno 100 m³ de correntes de hidrocarbonetos líquidos que, por suas características físico-químicas, só podem ser utilizadas na formulação de diesel, além de 50 t de óleo combustível com baixo teor de enxofre. Aplicadas as alíquotas específicas previstas na lei, sem deduções, a Cide apurada é de
->
-> - A) R$ 88.045,00.
->
-> - B) R$ 51.500,00.
->
-> - C) R$ 41.045,00.
->
-> - D) R$ 11.255,00.
->
-> - E) R$ 39.000,00.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 5** ▸ **§ 1º** · Lei 10.336/2001
->
-> 📌 Correntes utilizáveis exclusivamente para formular diesel sujeitam-se ==à mesma alíquota específica do diesel==, de R$ 390,00 por m³.
->
-> 🔑 correntes · diesel · óleo combustível · alíquota específica
->
-> 🪤 A banca tende a induzir o uso da alíquota das gasolinas para qualquer corrente.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Aplica indevidamente às correntes a alíquota das gasolinas.
->
-> - Letra B: Errada; Aplica ao óleo combustível a alíquota do gás liquefeito de petróleo.
->
-> - Letra D: Errada; Aplica às correntes a alíquota dos querosenes.
->
-> - Letra E: Errada; Desconsidera a contribuição sobre o óleo combustível.
->
-> 💡 Corrente só de diesel paga como diesel: 390.
 >
 
 > **Pegadinha provável:** A banca pode afirmar que a contribuição é excluída da receita bruta.
@@ -24499,16 +14787,6 @@ VIII – álcool etílico combustível, R$ 37,20 por m³. (Incluído pela Lei n�
 > 🔑 Cide · base de cálculo · unidade de medida · importação
 >
 > 🪤 A banca tende a trocar a unidade de medida pelo valor da operação ou pelo valor aduaneiro.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A base não é um valor monetário da operação, mas a unidade de medida.
->
-> - Letra C: Errada; A receita bruta não serve de base de cálculo da contribuição.
->
-> - Letra D: Errada; A unidade de medida vale igualmente para a importação.
->
-> - Letra E: Errada; Não há previsão de preço médio na definição da base.
 >
 > 💡 Cide-Combustíveis mede, não precifica: m³ ou tonelada.
 >
@@ -24627,56 +14905,7 @@ V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emen
 >
 > 🪤 A alternativa indicada acerta competências e substituições, mas seu trecho final sobre a administração é impreciso.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o IBS não substitui tributos federais nem é administrado pela Receita Federal.
->
-> - Letra C: Errada; o Imposto Seletivo recai sobre bens e serviços prejudiciais à saúde ou ao meio ambiente, não de forma geral.
->
-> - Letra D: Errada; há período de transição gradual.
->
-> - Letra E: Errada; IBS e CBS incidem sobre bens e serviços, com bases harmonizadas.
->
 > 💡 CBS: União e Receita. IBS: entes subnacionais e Comitê Gestor.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca da forma de financiamento da seguridade social, a Constituição Federal estabelece que ela será financiada
->
-> - A) por toda a sociedade, de forma direta e indireta, com recursos dos orçamentos dos entes federativos e de contribuições sociais.
->
-> - B) por toda a sociedade, apenas de forma direta, mediante as contribuições sociais previstas na Constituição.
->
-> - C) pelos empregadores e trabalhadores, de forma direta, vedado o uso de recursos orçamentários.
->
-> - D) por toda a sociedade, de forma direta e indireta, exclusivamente com recursos do orçamento da União.
->
-> - E) pela União, de forma direta, e pelos demais entes, de forma indireta, sem participação da sociedade.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 195** · CF/88
->
-> 📌 A seguridade social será financiada por toda a sociedade, ==de forma direta e indireta==, nos termos da lei.
->
-> 🔑 seguridade social · toda a sociedade · direta e indireta · orçamentos
->
-> 🪤 A banca restringe o financiamento a uma só forma, a um só ente ou apenas a empregadores e trabalhadores.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; O financiamento é direto e indireto, e inclui recursos orçamentários.
->
-> - Letra C: Errada; O financiamento cabe a toda a sociedade e conta com recursos dos orçamentos.
->
-> - Letra D: Errada; Também concorrem os orçamentos dos demais entes e as contribuições sociais.
->
-> - Letra E: Errada; O texto atribui o financiamento a toda a sociedade.
->
-> 💡 Todos pagam, por dentro e por fora: direta e indiretamente.
 >
 
 > **Pegadinha provável:** A alternativa indicada acerta competências e substituições, mas seu trecho final sobre a administração é impreciso.
@@ -24724,56 +14953,7 @@ V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emen
 >
 > 🪤 A banca mistura as bases da alíquota ad valorem com a base da alíquota específica.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O faturamento é base indicada para as demais situações, não para a importação.
->
-> - Letra B: Errada; A receita bruta não é a base indicada para a importação.
->
-> - Letra C: Errada; A unidade de medida é base de alíquota específica, e não ad valorem.
->
-> - Letra D: Errada; O lucro não figura entre as bases dessas alíquotas.
->
 > 💡 Importou ad valorem, olhe a aduana.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma sociedade empresária brasileira obtém parte de suas receitas com vendas no mercado interno e parte com exportações. No que se refere às contribuições sociais e de intervenção no domínio econômico, a Constituição Federal estabelece que elas
->
-> - A) não incidirão sobre as receitas decorrentes de exportação.
->
-> - B) incidirão sobre as receitas de exportação com alíquotas necessariamente reduzidas.
->
-> - C) não incidirão sobre as receitas de exportação de produtos, mas alcançarão as de exportação de serviços.
->
-> - D) incidirão sobre as receitas de exportação e não alcançarão a importação de produtos ou serviços.
->
-> - E) poderão incidir sobre as receitas de exportação, caso a lei assim determine expressamente.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 149** ▸ **§ 2º** ▸ **I** · CF/88
->
-> 📌 As contribuições sociais e de intervenção no domínio econômico ==não incidirão== sobre as receitas decorrentes de exportação.
->
-> 🔑 exportação · não incidência · contribuições sociais · CIDE
->
-> 🪤 A banca troca a não incidência por redução de alíquota ou restringe a regra apenas a produtos.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A regra é de não incidência, e não de redução de alíquota.
->
-> - Letra C: Errada; A regra trata das receitas de exportação sem distinguir produtos de serviços.
->
-> - Letra D: Errada; Ocorre o inverso: a exportação é desonerada e a importação é alcançada.
->
-> - Letra E: Errada; A vedação é constitucional e não pode ser afastada por lei.
->
-> 💡 Exportou, não contribuiu sobre essa receita.
 >
 
 > **Pegadinha provável:** A banca mistura as bases da alíquota ad valorem com a base da alíquota específica.
@@ -24831,58 +15011,7 @@ IV - serviços de qualquer natureza, não compreendidos no art. 155, I, b, defin
 >
 > 🪤 Opções que omitem o Distrito Federal parecem certas, mas estão incompletas.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a União não titulariza o IBS.
->
-> - Letra B: Errada; omite o Distrito Federal.
->
-> - Letra C: Errada; omite os Municípios.
->
-> - Letra D: Errada; inclui a União e omite os Municípios.
->
 > 💡 IBS é dos entes subnacionais; CBS é da União.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> A Lei Complementar nº 214/2025 regulamentou a reforma tributária aprovada pela Emenda Constitucional nº 132/2023, instituindo o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), que substituirão progressivamente tributos atualmente vigentes. Com base na estrutura e nos objetivos da reforma tributária regulamentada pela Lei Complementar nº 214/2025, assinale a afirmativa correta.
->
-> - A) O IBS substituirá tributos federais, estaduais e municipais, sendo administrado exclusivamente pela Receita Federal do Brasil, a quem caberá a arrecadação e a distribuição das receitas aos entes subnacionais.
->
-> - B) A CBS é de competência da União e substituirá o PIS e a Cofins, ao passo que o IBS é de competência compartilhada entre Estados, Distrito Federal e Municípios, substituindo o ICMS e o ISS, sendo ambos administrados pelo Comitê Gestor do IBS.
->
-> - C) O IS tem como fato gerador a circulação de bens e a prestação de serviços em geral, incidindo de forma ampla sobre toda a cadeia produtiva com o objetivo de simplificar a arrecadação e eliminar a cumulatividade tributária.
->
-> - D) A reforma tributária instituída pela LC nº 214/2025 terá implementação imediata, com a extinção do ICMS, do ISS, do PIS, da Cofins e do IPI a partir do exercício financeiro seguinte à sua publicação, sem período de transição.
->
-> - E) O IBS e a CBS formam a chamada Contribuição sobre Bens e Serviços dual, mas incidem sobre bases de cálculo distintas: o IBS incide exclusivamente sobre bens, e a CBS incide exclusivamente sobre serviços, mantendo a separação tradicional entre o ICMS e o ISS.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 156-A** e **Art. 195** ▸ **V** · CF/88
->
-> 📌 A CBS é federal e substitui PIS e Cofins; o IBS é ==compartilhado== e substitui ICMS e ISS, sem ~~implementação imediata~~.
->
-> 🔑 CBS · IBS · competência compartilhada · PIS · ICMS
->
-> ⚠️ Conferir o gabarito: a CBS é administrada pela Receita Federal, e não pelo Comitê Gestor do IBS.
->
-> 🪤 A alternativa indicada acerta competências e substituições, mas seu trecho final sobre a administração é impreciso.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o IBS não substitui tributos federais nem é administrado pela Receita Federal.
->
-> - Letra C: Errada; o Imposto Seletivo recai sobre bens e serviços prejudiciais à saúde ou ao meio ambiente, não de forma geral.
->
-> - Letra D: Errada; há período de transição gradual.
->
-> - Letra E: Errada; IBS e CBS incidem sobre bens e serviços, com bases harmonizadas.
->
-> 💡 CBS: União e Receita. IBS: entes subnacionais e Comitê Gestor.
 >
 
 > **Pegadinha provável:** Opções que omitem o Distrito Federal parecem certas, mas estão incompletas.
@@ -24922,16 +15051,6 @@ II - a Contribuição Social sobre Bens e Serviços (CBS), de competência da Un
 >
 > 🪤 A banca inclui a União no compartilhamento do imposto ou inverte as competências.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A contribuição é só da União, e o compartilhamento do imposto não inclui a União.
->
-> - Letra C: Errada; As competências foram invertidas.
->
-> - Letra D: Errada; O imposto é de competência compartilhada entre os entes subnacionais, e não da União.
->
-> - Letra E: Errada; Os Municípios também participam da competência sobre o imposto.
->
 > 💡 C de CBS, C de central: União. IBS é dos demais entes.
 >
 
@@ -24967,16 +15086,6 @@ II - a Contribuição Social sobre Bens e Serviços (CBS), de competência da Un
 > 🔑 direitos desportivos · importação · bens imateriais · alíquotas
 >
 > 🪤 A banca troca as regras de bens imateriais pelas de bens materiais ou cria alíquota diferenciada.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A importação desses direitos atrai tanto a contribuição quanto o imposto.
->
-> - Letra B: Errada; As alíquotas são as mesmas das operações realizadas no País.
->
-> - Letra C: Errada; As regras aplicáveis são as de bens imateriais, inclusive direitos, e de serviços.
->
-> - Letra E: Errada; A incidência sobre a importação desses direitos é expressa.
 >
 > 💡 Passe importado paga como no País e segue o rito dos imateriais.
 >
@@ -25097,23 +15206,6 @@ IV - o cumprimento de exigências legais, regulamentares ou administrativas.
 > 🔑 validade jurídica · forma contratual · lucro · operação
 >
 
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> A Reforma Tributária implementada pela Lei Complementar n.º 214/2025 instituiu o IBS e a CBS como tributos incidentes sobre o consumo, em substituição a diversos tributos indiretos. Considerando os critérios legais de definição das operações sujeitas a essa tributação, julgue o item a seguir. A incidência do IBS e da CBS depende da celebração de contrato de compra e venda, razão pela qual operações de locação, licenciamento e arrendamento mercantil não configuram hipóteses de incidência desses tributos.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 4º** · LC 214/2025
->
-> 📌 IBS e CBS ~~dependem de compra e venda~~: locação, licenciamento e arrendamento mercantil também são ==hipóteses de incidência==.
->
-> 🔑 compra e venda · locação · licenciamento · arrendamento mercantil
->
-> 💡 Operação onerosa vai muito além da venda.
->
-
 **Art. 6 · LC 214**
 
 **Art. 6º** O IBS e a CBS não incidem sobre:
@@ -25162,16 +15254,6 @@ VI - recebimento de dividendos e de juros sobre capital próprio, de juros ou re
 > 🔑 IBS · CBS · administradores · conselhos de administração
 >
 > 🪤 A regra geral da onerosidade tem exceções, o que torna falsa a afirmação absoluta.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; há operações não onerosas tributadas nas hipóteses previstas em lei.
->
-> - Letra B: Errada; a incidência desses tributos não altera a base do ITBI.
->
-> - Letra D: Errada; a especificação é dispensada quando todos os fornecimentos têm o mesmo tratamento.
->
-> - Letra E: Errada; o cumprimento de exigências não interfere na caracterização da incidência.
 >
 > 💡 Empregado e conselheiro não recolhem IBS e CBS por essa atuação.
 >
@@ -25267,16 +15349,6 @@ b) leilão judicial.
 >
 > 🪤 O princípio informador é o da neutralidade, e a troca pelo nome de equilíbrio passa despercebida.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; brindes são alcançados, e só certas bonificações ficam fora.
->
-> - Letra B: Errada; o lucro é irrelevante para caracterizar a operação.
->
-> - Letra C: Errada; o princípio descrito é o da neutralidade.
->
-> - Letra E: Errada; o ouro como ativo financeiro ou instrumento cambial é imune.
->
 > 💡 Sem nota idônea, considera-se fornecido.
 >
 
@@ -25343,85 +15415,12 @@ V - destinatário: aquele a quem for fornecido o bem ou serviço, podendo ser o 
 >
 > 🪤 A banca tende a tratar a locação como serviço e a energia como bem imaterial.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A locação está incluída nas operações com bens.
->
-> - Letra B: Errada; A energia com valor econômico é equiparada a bem material.
->
-> - Letra D: Errada; A locação é operação com bens e a energia se equipara a bem material.
->
-> - Letra E: Errada; A equiparação da energia é a bem material, e não a bem imaterial.
->
 > 💡 Alugou é bem; energia com valor é bem material.
 >
 
 > **Pegadinha provável:** A banca tende a tratar a locação como serviço e a energia como bem imaterial.
 
-**Art. 412 · LC 214**
-
-**Art. 412.** Considera-se ocorrido o ==fato gerador== do Imposto Seletivo no momento:
-
-I - do primeiro fornecimento a qualquer título do bem, inclusive decorrente dos negócios jurídicos mencionados nos incisos I a VIII do § 2º do art. 4º desta Lei Complementar;
-
-II - da arrematação em leilão público;
-
-III - da transferência não onerosa de bem produzido;
-
-IV - da incorporação do bem ao ativo imobilizado pelo fabricante;
-
-V - da extração de bem mineral;
-
-VI - do consumo do bem pelo fabricante;
-
-VII - do fornecimento ou do pagamento do serviço, o que ocorrer primeiro; ou
-
-VIII - da importação de bens e serviços.
-
-DA NÃO INCIDÊNCIA
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Assinale a opção que indica corretamente o momento em que se considera ocorrido o fato gerador do Imposto Seletivo.
->
-> - A) Quando o fabricante incorpora o bem ao seu ativo imobilizado, no momento dessa incorporação.
->
-> - B) Quando há arrematação em leilão público, no momento da posterior entrega do bem ao arrematante.
->
-> - C) Quando se trata de bem mineral, no momento da primeira venda realizada após a sua extração.
->
-> - D) Quando há transferência não onerosa de bem produzido, no momento da primeira revenda feita por quem o recebeu.
->
-> - E) Quando se trata de serviço, no momento do fornecimento ou do pagamento, o que ocorrer por último.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 412** ▸ **IV** · LC 214/2025
->
-> 📌 No caso de bem incorporado pelo fabricante ao próprio ativo imobilizado, ==o fato gerador do Imposto Seletivo ocorre no momento da incorporação==.
->
-> 🔑 Imposto Seletivo · fato gerador · ativo imobilizado · fabricante
->
-> 🪤 A banca tende a deslocar o momento do fato gerador para um evento posterior, como entrega ou revenda.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; O momento é o da própria arrematação.
->
-> - Letra C: Errada; No caso de bem mineral, o momento é o da extração.
->
-> - Letra D: Errada; O momento é o da própria transferência não onerosa.
->
-> - Letra E: Errada; Vale o que ocorrer primeiro entre fornecimento e pagamento.
->
-> 💡 Arrematou, extraiu, incorporou, consumiu: o fato gerador é na hora do próprio ato.
->
-
-> **Pegadinha provável:** A banca tende a deslocar o momento do fato gerador para um evento posterior, como entrega ou revenda.
-
+- **Art. 412 · LC 214** — Considera-se ocorrido o fato gerador do Imposto Seletivo no momento: I - do primeiro fornecimento a qualquer título do bem, inclusive decorrente dos n… (1 questão)
 **Palavras-chave:** ativo não circulante · contribuinte · validade jurídica · lucro · locação · fato gerador · administradores · conselhos de administração
 
 **O que a banca cobra**
@@ -25520,56 +15519,7 @@ II - não se aplica às operações relacionadas com exploração de atividades 
 >
 > 🪤 A banca estende a imunidade a qualquer operação com ouro.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A imunidade depende da definição legal como ativo financeiro ou instrumento cambial.
->
-> - Letra C: Errada; O uso como insumo de joias não é hipótese de imunidade.
->
-> - Letra D: Errada; A definição deve constar de lei, não de contrato.
->
-> - Letra E: Errada; A imunidade menciona apenas o ouro.
->
 > 💡 Ouro imune é o ouro que a lei chama de dinheiro.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Para fins da imunidade do IBS e da CBS, considera-se entidade religiosa e templo de qualquer culto a
->
-> - A) pessoa jurídica de direito privado sem fins lucrativos que tem como objetivos professar a fé religiosa e praticar a religião.
->
-> - B) pessoa jurídica de direito público sem fins lucrativos que tem como objetivos professar a fé religiosa e praticar a religião.
->
-> - C) pessoa natural ou jurídica que, sem fins lucrativos, se dedique a professar a fé religiosa e a praticar a religião.
->
-> - D) pessoa jurídica de direito privado, com ou sem fins lucrativos, que tem como objetivo principal prestar assistência social.
->
-> - E) pessoa jurídica de direito privado sem fins lucrativos mantida por ente público para a prática de atividades de culto.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 9** ▸ **§ 2º** ▸ **I** · LC 214/2025
->
-> 📌 Entidade religiosa e templo de qualquer culto é a ==pessoa jurídica de direito privado sem fins lucrativos== que tem como objetivos professar a fé religiosa e praticar a religião.
->
-> 🔑 entidade religiosa · templo · direito privado · sem fins lucrativos
->
-> 🪤 A banca troca direito privado por direito público ou admite pessoa natural.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A entidade é pessoa jurídica de direito privado.
->
-> - Letra C: Errada; O conceito abrange pessoa jurídica, não pessoa natural.
->
-> - Letra D: Errada; Exige-se ausência de fins lucrativos e objetivos religiosos.
->
-> - Letra E: Errada; O conceito não envolve manutenção por ente público.
->
-> 💡 Templo: privado, sem lucro, fé e prática.
 >
 
 > **Pegadinha provável:** A banca estende a imunidade a qualquer operação com ouro.
@@ -25604,16 +15554,6 @@ II - não se aplica às operações relacionadas com exploração de atividades 
 > 🔑 exportações · imunes · software · IBS
 >
 > 🪤 A entrega digital induz a pensar que não há exportação, mas a imunidade alcança serviços e bens imateriais.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a imunidade alcança também serviços.
->
-> - Letra B: Errada; não se exige embarque físico de bem corpóreo.
->
-> - Letra D: Errada; não há restrição a indústrias nem a cadastro especial de exportadores.
->
-> - Letra E: Errada; a exportação digital para o exterior também é imune.
 >
 > 💡 Exportou, não tributa.
 >
@@ -25655,16 +15595,6 @@ Das ==Exportações== de Bens Imateriais e de Serviços
 >
 > 🪤 A banca aplica ao exportador o estorno ou a perda do crédito.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A lei assegura ao exportador a apropriação e a utilização dos créditos.
->
-> - Letra B: Errada; As vedações ao creditamento continuam sendo observadas.
->
-> - Letra D: Errada; A exportação é imune e a norma não prevê essa autorização.
->
-> - Letra E: Errada; São imunes as exportações de bens e de serviços.
->
 > 💡 Exportou: não paga e ainda credita.
 >
 
@@ -25702,16 +15632,6 @@ Parágrafo único. O disposto no caput deste artigo não impede a apropriação 
 > 🔑 operação imune · adquirente · vedação de crédito · crédito presumido
 >
 > 🪤 A banca confunde o crédito assegurado ao exportador com crédito para quem adquire em operação imune.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Operações imunes não geram crédito para o adquirente.
->
-> - Letra B: Errada; Os créditos presumidos expressamente previstos não são impedidos.
->
-> - Letra C: Errada; Imunidade, isenção e alíquota zero recebem a mesma vedação.
->
-> - Letra E: Errada; O crédito presumido exige previsão expressa.
 >
 > 💡 Comprou imune, sem crédito; só presumido expresso.
 >
@@ -25836,56 +15756,7 @@ b) leilão judicial.
 >
 > 🪤 A banca cobra a redação antiga ou troca o que ocorrer primeiro pelo que ocorrer por último.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Vale a primeira das ocorrências, e não a última.
->
-> - Letra B: Errada; A exigibilidade anterior também faz ocorrer o fato gerador.
->
-> - Letra C: Errada; Não se aguarda o encerramento do contrato.
->
-> - Letra E: Errada; A assinatura do contrato não é um dos marcos previstos.
->
 > 💡 Continuado: venceu ou pagou, o que vier antes.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa contrata a compra de uma máquina e paga parte do preço antes do fornecimento. Em relação a essa parcela antecipada, o IBS e a CBS
->
-> - A) serão exigidos por antecipação na data do pagamento, tendo por base de cálculo o valor total da operação.
->
-> - B) serão exigidos apenas no fornecimento, pois o pagamento parcial anterior não produz efeito tributário.
->
-> - C) serão exigidos por antecipação somente quando o pagamento efetuado corresponder ao preço integral.
->
-> - D) serão exigidos por antecipação na data da assinatura do contrato, sobre o valor da parcela ajustada.
->
-> - E) serão exigidos por antecipação na data do pagamento, tendo por base de cálculo o valor da parcela paga.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 10** ▸ **§ 4º** ▸ **I** · LC 214/2025
->
-> 📌 Havendo pagamento antes do fornecimento, exigem-se antecipações em cada data de pagamento, com base de cálculo igual ==ao valor de cada parcela paga==.
->
-> 🔑 pagamento antecipado · antecipação · parcela · base de cálculo
->
-> 🪤 A banca afirma que o pagamento parcial não antecipa tributo ou que a base é o valor total.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A base da antecipação é o valor de cada parcela paga.
->
-> - Letra B: Errada; O pagamento antecipado, ainda que parcial, gera antecipação.
->
-> - Letra C: Errada; A regra alcança pagamento integral ou parcial.
->
-> - Letra D: Errada; A antecipação é exigida na data do pagamento de cada parcela.
->
-> 💡 Pagou parcela, antecipa sobre a parcela.
 >
 
 > **Pegadinha provável:** A banca cobra a redação antiga ou troca o que ocorrer primeiro pelo que ocorrer por último.
@@ -25943,56 +15814,7 @@ Disposições Gerais
 >
 > 🪤 A banca estende à construção civil o critério do pagamento próprio da locação.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Inverte os marcos das duas operações.
->
-> - Letra B: Errada; Na locação, o marco é o pagamento.
->
-> - Letra C: Errada; Na construção civil, o marco é o fornecimento.
->
-> - Letra E: Errada; Na locação, o marco é o pagamento.
->
 > 💡 Aluguel: pagou; obra: forneceu.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma incorporadora celebra com um comprador uma promessa de venda de um apartamento, ficando a escritura definitiva para o ano seguinte. A alienação não está sujeita a condição suspensiva. Para fins do IBS e da CBS, considera-se ocorrido o fato gerador da alienação
->
-> - A) na lavratura da escritura definitiva, pois a promessa não caracteriza alienação.
->
-> - B) no registro da escritura definitiva no cartório de registro de imóveis competente.
->
-> - C) na celebração da promessa de venda, documento representativo do compromisso.
->
-> - D) no pagamento de cada parcela do preço, tal como ocorre na locação do imóvel.
->
-> - E) na entrega das chaves do apartamento ao comprador, com a transferência da posse.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 254** ▸ **§ 1º** · LC 214/2025
->
-> 📌 Na alienação de imóvel, o fato gerador ocorre no ato de alienação, que abrange o contrato ==ainda que mediante instrumento de promessa==.
->
-> 🔑 bem imóvel · alienação · promessa · contrato
->
-> 🪤 A banca adia o fato gerador para a escritura, o registro ou a entrega das chaves.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O instrumento de promessa já caracteriza alienação.
->
-> - Letra B: Errada; O texto não adota o registro como marco.
->
-> - Letra D: Errada; O pagamento é o marco da locação, e não da alienação.
->
-> - Letra E: Errada; A entrega das chaves não é o marco previsto para a alienação.
->
-> 💡 Prometeu vender, já alienou.
 >
 
 > **Pegadinha provável:** A banca estende à construção civil o critério do pagamento próprio da locação.
@@ -26029,16 +15851,6 @@ Parágrafo único. Para efeitos do disposto no caput deste artigo, presumem-se e
 > 🔑 importação · entrada presumida · extravio · remessa postal
 >
 > 🪤 A banca omite ou amplia as exceções à presunção de entrada.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; Malas e remessas postais internacionais são expressamente excetuadas.
->
-> - Letra C: Errada; Essas são justamente as exceções à presunção.
->
-> - Letra D: Errada; O extravio apurado não impede a presunção de entrada.
->
-> - Letra E: Errada; A exceção prevista não se refere ao ativo imobilizado.
 >
 > 💡 Extraviou, presume que entrou; mala e postal ficam de fora.
 >
@@ -26096,16 +15908,6 @@ Do Local da ==Importação== de Bens Materiais
 >
 > 🪤 A banca mistura as hipóteses de liberação dos bens com as de lançamento.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Nesse caso, o marco é a liberação dos bens.
->
-> - Letra C: Errada; Nesse regime, o marco é a liberação dos bens.
->
-> - Letra D: Errada; Aplica-se o marco da liberação no despacho para consumo.
->
-> - Letra E: Errada; Também nesse caso vale a liberação dos bens.
->
 > 💡 Bagagem, extravio e sem declaração: lança.
 >
 
@@ -26159,16 +15961,6 @@ DA NÃO INCIDÊNCIA
 > 🔑 Imposto Seletivo · serviço · fornecimento · pagamento
 >
 > 🪤 A banca troca o que ocorrer primeiro pelo que ocorrer por último ou fixa um único marco.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Vale o evento que ocorrer primeiro.
->
-> - Letra B: Errada; O pagamento anterior também faz ocorrer o fato gerador.
->
-> - Letra C: Errada; O fornecimento anterior já faz ocorrer o fato gerador.
->
-> - Letra D: Errada; A contratação não é marco previsto.
 >
 > 💡 Serviço no Seletivo: fez ou pagou, valeu o primeiro.
 >
@@ -26286,56 +16078,7 @@ III - relacionada a bem móvel que seja remetido para o ==exterior== para execu�
 >
 > 🪤 Omitir o retorno do bem ao País ou admitir sua permanência no exterior.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; É necessário o retorno do bem ao País.
->
-> - Letra C: Errada; Sem bem localizado no País ou que a ele retorne, a hipótese não se configura.
->
-> - Letra D: Errada; A saída definitiva não atende à exigência de retorno.
->
-> - Letra E: Errada; A remessa deve ser para execução do serviço, com retorno posterior ao País.
->
 > 💡 Vai, conserta e volta: é importação.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um serviço fornecido por domiciliado no exterior é consumido concomitantemente no território nacional e no exterior. Nessa situação, considera-se importação:
->
-> - A) a totalidade do serviço, desde que haja algum consumo no território nacional.
->
-> - B) a totalidade do serviço, se a maior parte for consumida no território nacional.
->
-> - C) nenhuma parcela do serviço, pois o consumo não é exclusivo no território nacional.
->
-> - D) metade do serviço, independentemente da proporção consumida em cada território.
->
-> - E) apenas a parcela cujo consumo ocorrer no território nacional.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 64** ▸ **§ 3º** · LC 214/2025
->
-> 📌 No consumo simultâneo no País e no exterior, ==apenas a parcela consumida no País== é considerada importação.
->
-> 🔑 consumo concomitante · parcela · importação · exterior
->
-> 🪤 Aplicar critério de preponderância para tributar o serviço inteiro.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Somente a parcela consumida no País é importação.
->
-> - Letra B: Errada; Não há critério de preponderância; tributa-se a parcela consumida no País.
->
-> - Letra C: Errada; O consumo concomitante não afasta a importação da parcela nacional.
->
-> - Letra D: Errada; Não há presunção de divisão em partes iguais.
->
-> 💡 Dividiu o consumo, divide a importação.
 >
 
 > **Pegadinha provável:** Omitir o retorno do bem ao País ou admitir sua permanência no exterior.
@@ -26381,56 +16124,7 @@ Da Base de Cálculo
 >
 > 🪤 Indicar o local do recinto de entreposto no lugar do domicílio do adquirente.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A localização do entreposto não é o critério; usa-se o domicílio do adquirente.
->
-> - Letra B: Errada; O sujeito relevante é o adquirente, e não o depositário.
->
-> - Letra C: Errada; O desembarque não define o local da importação de mercadoria entrepostada.
->
-> - Letra E: Errada; O domicílio do remetente estrangeiro não é o critério previsto.
->
 > 💡 Entrepostou? Olhe para a casa de quem comprou.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um bem material importado é extraviado, e o extravio fica caracterizado em local diverso daquele em que o bem seria entregue. Para o IBS e a CBS, considera-se local da importação o:
->
-> - A) local onde ficou caracterizado o extravio do bem.
->
-> - B) local em que o bem seria entregue ao destinatário final.
->
-> - C) domicílio principal do adquirente do bem extraviado.
->
-> - D) domicílio principal do transportador responsável pelo bem.
->
-> - E) local de embarque do bem no país de sua procedência.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 68** ▸ **III** · LC 214/2025
->
-> 📌 Havendo extravio de bem material importado, o local da importação é aquele ==onde ficou caracterizado o extravio==.
->
-> 🔑 importação · extravio · local · bens materiais
->
-> 🪤 Aplicar ao extravio o local de entrega ou o domicílio do adquirente.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; O local previsto de entrega é substituído, no extravio, pelo local em que este se caracterizou.
->
-> - Letra C: Errada; O domicílio do adquirente é o critério para mercadoria entrepostada.
->
-> - Letra D: Errada; O domicílio do transportador não é critério de local.
->
-> - Letra E: Errada; O local de embarque no exterior não define o local da importação.
->
-> 💡 Sumiu? Vale onde o sumiço foi constatado.
 >
 
 > **Pegadinha provável:** Indicar o local do recinto de entreposto no lugar do domicílio do adquirente.
@@ -26476,56 +16170,7 @@ Parágrafo único. Para fins do disposto neste artigo, o ==destino== da operaç�
 >
 > 🪤 Tratar o destino como o estabelecimento ou o domicílio do fornecedor.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O destino não se confunde com o estabelecimento do fornecedor.
->
-> - Letra B: Errada; O início do transporte não é o conceito geral de destino.
->
-> - Letra D: Errada; A definição não parte do domicílio do fornecedor nem é delegada à lei do ente.
->
-> - Letra E: Errada; O local do contrato não define o destino.
->
 > 💡 Destino é onde a lei diz que a operação ocorreu.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em uma operação cujo destino é um Município situado em um Estado, a alíquota do IBS incidente corresponderá:
->
-> - A) à soma das alíquotas do Estado e do Município de origem da operação.
->
-> - B) à soma da alíquota do Estado de origem e do Município de destino.
->
-> - C) apenas à alíquota do Município de destino da operação.
->
-> - D) à maior entre as alíquotas do Estado e do Município de destino.
->
-> - E) à soma das alíquotas do Estado e do Município de destino da operação.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 15** ▸ **I** · LC 214/2025
->
-> 📌 A alíquota do IBS em cada operação é a ==soma das alíquotas do Estado e do Município de destino==, salvo quando o destino for o Distrito Federal.
->
-> 🔑 IBS · alíquota · destino · soma
->
-> 🪤 Misturar origem e destino entre a parcela estadual e a municipal.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A alíquota segue o destino, e não a origem.
->
-> - Letra B: Errada; Tanto a alíquota estadual quanto a municipal são as do destino.
->
-> - Letra C: Errada; A alíquota estadual de destino também integra a soma.
->
-> - Letra D: Errada; As alíquotas são somadas, sem escolha da maior.
->
-> 💡 IBS: Estado mais Município, ambos do destino.
 >
 
 > **Pegadinha provável:** Tratar o destino como o estabelecimento ou o domicílio do fornecedor.
@@ -26586,16 +16231,6 @@ a) ==adquirente==, nas operações onerosas;
 > 🔑 transporte · carga · local da entrega · documento fiscal
 >
 > 🪤 A regra do início do transporte vale para passageiros, não para carga.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a sede do transportador não define o local no transporte de carga.
->
-> - Letra B: Errada; o início do transporte é critério para passageiros.
->
-> - Letra D: Errada; prevalece o local da entrega, não a sede do destinatário.
->
-> - Letra E: Errada; o local é fixado em lei, sem escolha do contribuinte.
 >
 > 💡 Carga olha a chegada; passageiro olha a partida.
 >
@@ -26713,56 +16348,7 @@ IV - os reembolsos ou ressarcimentos recebidos por valores pagos relativos a ope
 >
 > 🪤 O valor cobrado parece a resposta natural, mas apenas um dos trechos compõe a base.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; a lei não manda pesquisar o valor de mercado da volta.
->
-> - Letra C: Errada; o total cobrado abrange os dois trechos.
->
-> - Letra D: Errada; não se usa o valor de mercado da ida.
->
-> - Letra E: Errada; há critério legal objetivo, sem arbitramento.
->
 > 💡 Ida e volta juntas: divide por dois.
->
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Nos termos da Lei Complementar n.º 214/2025, a base de cálculo do IBS é o valor da operação, assim compreendido o valor integral cobrado pelo fornecedor a qualquer título, incluídos os valores correspondentes
->
-> - A) aos ressarcimentos recebidos por valores pagos relativos a operações por conta e ordem de terceiros, quando a documentação fiscal relativa a essas operações for emitida em nome destes.
->
-> - B) aos juros, multas, acréscimos e encargos.
->
-> - C) ao montante da CBS incidente sobre a operação.
->
-> - D) aos descontos incondicionais.
->
-> - E) ao montante do IPI.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 12** ▸ **§1º** ▸ **II** · LC 214/2025
->
-> 📌 Integram a base de cálculo os ==juros, multas, acréscimos e encargos==, e não o ~~IPI ou descontos incondicionais~~.
->
-> 🔑 base de cálculo · juros · multas · encargos · valor da operação
->
-> 🪤 O próprio IBS e a CBS não entram na base, ao contrário da lógica do cálculo por dentro.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; esses ressarcimentos por conta e ordem de terceiros ficam fora da base.
->
-> - Letra C: Errada; a CBS não compõe a base do IBS.
->
-> - Letra D: Errada; descontos incondicionais são excluídos.
->
-> - Letra E: Errada; o IPI não integra a base.
->
-> 💡 Encargo cobrado entra; tributo sobre consumo e desconto incondicional saem.
 >
 
 > **Pegadinha provável:** O valor cobrado parece a resposta natural, mas apenas um dos trechos compõe a base.
@@ -26814,56 +16400,7 @@ II - Imposto sobre Serviços de Qualquer Natureza (ISS), previsto no inciso III 
 >
 > 🪤 A banca aplica à alíquota específica a exclusão geral da bonificação.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A exclusão da bonificação não se aplica à tributação por alíquota específica.
->
-> - Letra C: Errada; O registro em documento fiscal não afasta a inclusão na alíquota específica.
->
-> - Letra D: Errada; Na alíquota específica, os bens bonificados são considerados mesmo sem evento posterior.
->
-> - Letra E: Errada; Na alíquota específica, a base é expressa em unidade de medida, e não em valor.
->
 > 💡 Específica conta unidade: brinde também conta.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma indústria realiza, em 2030, operação sujeita ao Imposto Seletivo, na qual também há valores de IBS, CBS, ICMS e desconto incondicional. Quanto à presença do ICMS e do ISS na base de cálculo do Imposto Seletivo, é correto afirmar que
->
-> - A) o montante do ICMS integra a base de cálculo, mas o do ISS dela é excluído, até 31 de dezembro de 2032.
->
-> - B) o montante do ICMS e o do ISS integram a base de cálculo até 31 de dezembro de 2032, sendo excluídos somente depois.
->
-> - C) nem o montante do ICMS nem o do ISS integram a base de cálculo, regra que vigora até 31 de dezembro de 2032.
->
-> - D) nem o montante do ICMS nem o do ISS integram a base de cálculo, regra que vigora até 31 de dezembro de 2029.
->
-> - E) o montante do ISS integra a base de cálculo, mas o do ICMS dela é excluído, até 31 de dezembro de 2032.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 417** ▸ **§ 4º** ▸ **I e II** · LC 214/2025
->
-> 📌 Até ==31 de dezembro de 2032==, os montantes do ICMS e do ISS não integram a base de cálculo do Imposto Seletivo.
->
-> 🔑 Imposto Seletivo · ICMS · ISS · 2032
->
-> 🪤 A banca pode excluir apenas um dos dois impostos ou trocar o ano final.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A exclusão temporária alcança tanto o ICMS quanto o ISS.
->
-> - Letra B: Errada; Inverte a regra: a não integração é que vigora até essa data.
->
-> - Letra D: Errada; O termo final previsto é 31 de dezembro de 2032.
->
-> - Letra E: Errada; O ISS também está expressamente fora da base no período.
->
-> 💡 Até 32, ICMS e ISS ficam de fora do Seletivo.
 >
 
 > **Pegadinha provável:** A banca aplica à alíquota específica a exclusão geral da bonificação.
@@ -26925,16 +16462,6 @@ a) adquirente, nas operações onerosas;
 >
 > 🪤 A incidência por dentro, comum no ICMS, não se repete no IBS e na CBS.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; no bem móvel material vale o local da entrega ao destinatário.
->
-> - Letra C: Errada; o IBS e a CBS não integram a própria base.
->
-> - Letra D: Errada; o valor de mercado se apura entre partes não relacionadas.
->
-> - Letra E: Errada; descontos condicionais integram a base; os incondicionais é que saem.
->
 > 💡 Passageiro: ponto de partida.
 >
 
@@ -26972,16 +16499,6 @@ Parágrafo único. Para fins do disposto no caput, consideram-se partes relacion
 > 🔑 partes relacionadas · ad valorem · valor de mercado · valor de referência
 >
 > 🪤 A banca troca o piso por teto ou compara com operações entre partes relacionadas.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O piso é o valor de mercado, e não o custo de produção.
->
-> - Letra B: Errada; A comparação é com operações entre partes não relacionadas.
->
-> - Letra C: Errada; O valor de mercado funciona como piso, mesmo diante do valor documentado.
->
-> - Letra D: Errada; O texto fixa um limite mínimo, e não um limite máximo.
 >
 > 💡 Parente não vende abaixo do mercado.
 >
@@ -27025,173 +16542,14 @@ Da Alíquota
 >
 > 🪤 A banca admite ajuste cambial posterior ou usa a data do pagamento.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; É vedado qualquer ajuste posterior decorrente de variação cambial.
->
-> - Letra C: Errada; A referência é a taxa do Imposto sobre a Importação, e não a do pagamento.
->
-> - Letra D: Errada; Erra a taxa de referência e admite ajuste que é vedado.
->
-> - Letra E: Errada; Nesse caso, usa-se a taxa que seria empregada se houvesse tributação.
->
 > 💡 Câmbio do II, e depois não mexe.
 >
 
 > **Pegadinha provável:** A banca admite ajuste cambial posterior ou usa a data do pagamento.
 
-**Art. 185 · LC 214**
-
-**Art. 185.** A ==base de cálculo== do IBS e da CBS no regime específico de serviços financeiros será composta das receitas das operações, com as deduções previstas neste Capítulo.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> No regime específico de serviços financeiros, a base de cálculo do IBS e da CBS é composta
->
-> - A) pelas receitas das operações, vedada qualquer dedução na disciplina desse regime.
->
-> - B) pelo lucro líquido das operações, admitidas as adições previstas na disciplina desse regime.
->
-> - C) pelo valor total dos recursos movimentados, admitidas as deduções que o contribuinte comprovar.
->
-> - D) pelas receitas das operações, admitidas as deduções previstas na disciplina desse regime.
->
-> - E) pelas receitas de tarifas e comissões, excluídas as receitas das demais operações do regime.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 185** · LC 214/2025
->
-> 📌 Nos serviços financeiros, a base de cálculo do IBS e da CBS é composta das ==receitas das operações==, com as deduções previstas.
->
-> 🔑 serviços financeiros · receitas · deduções · regime específico
->
-> 🪤 A banca troca receitas por lucro ou nega as deduções.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; As deduções previstas para o regime são admitidas.
->
-> - Letra B: Errada; A base parte das receitas, e não do lucro líquido.
->
-> - Letra C: Errada; A base são as receitas, com as deduções previstas em lei, e não as que o contribuinte escolher comprovar.
->
-> - Letra E: Errada; O texto abrange as receitas das operações, sem restringir a tarifas e comissões.
->
-> 💡 Banco: receita menos o que a lei deixa.
->
-
-> **Pegadinha provável:** A banca troca receitas por lucro ou nega as deduções.
-
-**Art. 245 · LC 214**
-
-**Art. 245.** A ==base de cálculo== do IBS e da CBS sobre concursos de prognósticos é a receita própria da entidade decorrente dessa atividade, correspondente ao produto da arrecadação, com a dedução de:
-
-I - premiações pagas; e
-
-II - destinações obrigatórias por lei a órgão ou fundo público e aos demais beneficiários.
-
-Parágrafo único. As premiações pagas não ficam sujeitas à incidência do IBS e da CBS.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma entidade que explora concursos de prognósticos arrecada valores, paga prêmios e efetua destinações obrigatórias por lei a um fundo público. A base de cálculo do IBS e da CBS corresponde ao produto da arrecadação
->
-> - A) deduzido apenas das premiações pagas, mantidas as destinações obrigatórias.
->
-> - B) deduzido das premiações pagas e das destinações obrigatórias por lei.
->
-> - C) deduzido apenas das destinações obrigatórias, mantidas as premiações pagas.
->
-> - D) sem deduções, ficando as premiações pagas sujeitas à incidência dos dois tributos.
->
-> - E) deduzido das premiações pagas e de todas as despesas operacionais da entidade.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 245** · LC 214/2025
->
-> 📌 Nos concursos de prognósticos, a base é o produto da arrecadação deduzido das ==premiações pagas e das destinações obrigatórias por lei==.
->
-> 🔑 concursos de prognósticos · arrecadação · premiações · destinações obrigatórias
->
-> 🪤 A banca omite uma das deduções ou acrescenta despesas operacionais.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; As destinações obrigatórias por lei também são deduzidas.
->
-> - Letra C: Errada; As premiações pagas também são deduzidas.
->
-> - Letra D: Errada; Há deduções, e as premiações não sofrem incidência.
->
-> - Letra E: Errada; Despesas operacionais não figuram entre as deduções previstas.
->
-> 💡 Aposta menos prêmio e destino legal.
->
-
-> **Pegadinha provável:** A banca omite uma das deduções ou acrescenta despesas operacionais.
-
-**Art. 173 · LC 214**
-
-**Art. 173.** A ==base de cálculo== do IBS e da CBS será a quantidade de combustível objeto da operação.
-
-§ 1º A quantidade de combustível será aferida de acordo com a ==unidade de medida== própria de cada combustível.
-
-§ 2º O valor do IBS e da CBS, nos termos deste Capítulo, corresponderá à multiplicação da ==base de cálculo== pela ==alíquota específica== aplicável a cada combustível.
-
-Seção III
-
-Das Alíquotas
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> No regime específico de combustíveis, a base de cálculo do IBS e da CBS e a forma de obter o valor dos tributos são, respectivamente,
->
-> - A) o valor da operação com o combustível e a sua multiplicação pela alíquota ad valorem.
->
-> - B) a quantidade de combustível da operação e a sua multiplicação pela alíquota ad valorem.
->
-> - C) o valor de mercado do combustível e a sua multiplicação pela alíquota específica.
->
-> - D) a quantidade de combustível da operação e a sua multiplicação pela alíquota específica.
->
-> - E) a quantidade convertida em uma unidade única e a sua multiplicação por alíquota comum.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 173** · LC 214/2025
->
-> 📌 Nos combustíveis, a base de cálculo do IBS e da CBS é a ==quantidade de combustível objeto da operação==, multiplicada pela alíquota específica.
->
-> 🔑 combustíveis · quantidade · unidade de medida · alíquota específica
->
-> 🪤 A banca substitui quantidade por valor da operação ou alíquota específica por ad valorem.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A base é a quantidade, e a alíquota é específica.
->
-> - Letra B: Errada; A alíquota aplicável é a específica de cada combustível.
->
-> - Letra C: Errada; A base não é expressa em valor, mas em quantidade.
->
-> - Letra E: Errada; Cada combustível tem unidade de medida própria e alíquota específica.
->
-> 💡 Combustível: mede e multiplica.
->
-
-> **Pegadinha provável:** A banca substitui quantidade por valor da operação ou alíquota específica por ad valorem.
-
+- **Art. 185 · LC 214** — A base de cálculo do IBS e da CBS no regime específico de serviços financeiros será composta das receitas das operações, com as deduções previstas nes… (1 questão)
+- **Art. 245 · LC 214** — A base de cálculo do IBS e da CBS sobre concursos de prognósticos é a receita própria da entidade decorrente dessa atividade, correspondente ao produt… (1 questão)
+- **Art. 173 · LC 214** — A base de cálculo do IBS e da CBS será a quantidade de combustível objeto da operação. § 1º A quantidade de combustível será aferida de acordo com a u… (1 questão)
 **Palavras-chave:** base de cálculo · imposto seletivo · alíquota específica · unidade de medida · local da operação · transporte de passageiros · início do transporte · ida e volta
 
 **O que a banca cobra**
@@ -27274,56 +16632,7 @@ Parágrafo único. As reduções de alíquotas estabelecidas nos regimes diferen
 >
 > 🪤 A banca tende a omitir a ressalva ou a excluir os regimes específicos da regra.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os casos de alíquota nacionalmente uniforme são ressalvados, não incluídos.
->
-> - Letra B: Errada; Os regimes específicos estão abrangidos pela regra.
->
-> - Letra C: Errada; A ressalva do texto refere-se à alíquota nacionalmente uniforme.
->
-> - Letra D: Errada; O texto não traz ressalva para importações nessa regra.
->
 > 💡 Uniforme no país escapa da alíquota de cada ente.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Determinado Município fixou sua alíquota do IBS e pretende saber como ela incidirá sobre as diversas operações com bens e com serviços. Nos termos da lei complementar, a alíquota fixada por cada ente federativo
->
-> - A) poderá ser diferente para bens e para serviços, desde que seja uniforme dentro de cada um desses dois grupos de operações.
->
-> - B) será a mesma para todas as operações com bens ou com serviços, ressalvadas as hipóteses previstas em lei do próprio ente.
->
-> - C) será a mesma para todas as operações com bens ou com serviços, ressalvadas as hipóteses previstas na própria lei complementar.
->
-> - D) poderá variar conforme a essencialidade do bem ou do serviço, segundo os critérios definidos em lei de cada ente federativo.
->
-> - E) será a mesma para todas as operações com bens, admitida a fixação livre de alíquotas distintas para cada espécie de serviço.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 16** · LC 214/2025
->
-> 📌 A alíquota fixada por cada ente federativo é ==a mesma para todas as operações com bens ou com serviços==, ressalvadas as hipóteses da lei complementar.
->
-> 🔑 alíquota única · ente federativo · bens e serviços · ressalvas legais
->
-> 🪤 A banca tende a permitir que o ente diferencie alíquotas entre bens e serviços ou crie exceções por lei própria.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A regra é a mesma alíquota para operações com bens ou com serviços, sem separar os dois grupos.
->
-> - Letra B: Errada; As ressalvas são as previstas na lei complementar, e não em lei do ente.
->
-> - Letra D: Errada; O texto não autoriza diferenciação por essencialidade definida pelo ente.
->
-> - Letra E: Errada; Os serviços também se sujeitam à mesma alíquota.
->
-> 💡 Um ente, uma alíquota; exceção só pela lei complementar.
 >
 
 > **Pegadinha provável:** A banca tende a omitir a ressalva ou a excluir os regimes específicos da regra.
@@ -27365,56 +16674,7 @@ III - para o IBS e a CBS, após 2035, as vigentes no ano anterior.
 >
 > 🪤 A banca tende a fixar um ano específico como parâmetro permanente.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A repetição das alíquotas de 2033 refere-se a 2034 e 2035.
->
-> - Letra B: Errada; A regra remete ao ano anterior, e não permanentemente a 2035.
->
-> - Letra D: Errada; Não há cálculo por média para o período posterior a 2035.
->
-> - Letra E: Errada; O parâmetro é apenas o ano anterior.
->
 > 💡 Passou de 35, olhe o ano anterior.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Quanto à CBS, a lei complementar estabelece que as alíquotas de referência, no período de 2027 a 2035, serão fixadas
->
-> - A) por lei ordinária da União.
->
-> - B) por resolução do Congresso Nacional.
->
-> - C) por decreto do Poder Executivo federal.
->
-> - D) por resolução do Senado Federal.
->
-> - E) por resolução da Câmara dos Deputados.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 18** ▸ **I** · LC 214/2025
->
-> 📌 As alíquotas de referência da CBS de 2027 a 2035 são fixadas por ==resolução do Senado Federal==.
->
-> 🔑 CBS · alíquota de referência · Senado Federal · resolução
->
-> 🪤 A banca tende a trocar a resolução do Senado por lei ou decreto da União.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O instrumento previsto é resolução do Senado Federal.
->
-> - Letra B: Errada; A competência é do Senado Federal, e não do Congresso Nacional.
->
-> - Letra C: Errada; Não se trata de ato do Poder Executivo.
->
-> - Letra E: Errada; A resolução é do Senado, não da Câmara.
->
-> 💡 Referência é com o Senado.
 >
 
 > **Pegadinha provável:** A banca tende a fixar um ano específico como parâmetro permanente.
@@ -27462,16 +16722,6 @@ Das Atividades Desportivas
 >
 > 🪤 A banca troca os percentuais de redução: atividades desportivas e insumos agropecuários não têm redução total.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a lei não estabelece essa incompatibilidade e admite a redução para pessoas jurídicas que cumpram os requisitos.
->
-> - Letra B: Errada; o benefício não se restringe a deficiências graves, alcançando, por exemplo, deficiências físicas e visuais nos termos legais.
->
-> - Letra C: Errada; agrotóxicos não têm alíquota zero, enquadrando-se nos insumos agropecuários com redução parcial.
->
-> - Letra E: Errada; as atividades desportivas têm redução de 60%, não total.
->
 > 💡 Comunicação para o poder público: 60%.
 >
 
@@ -27511,16 +16761,6 @@ Das Alíquotas de Referência
 > 🔑 devolução · cancelamento · operação original · alíquota
 >
 > 🪤 A banca tende a sugerir a alíquota vigente na data da devolução ou do cancelamento.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A alteração posterior da alíquota não afeta a devolução.
->
-> - Letra C: Errada; Não há regra de escolha da menor alíquota.
->
-> - Letra D: Errada; A devolução não utiliza a alíquota de referência.
->
-> - Letra E: Errada; O texto não prevê média de alíquotas.
 >
 > 💡 Desfez a operação, repete a alíquota.
 >
@@ -27562,67 +16802,12 @@ Do Limite para as Alíquotas de Referência em 2030 e 2035
 >
 > 🪤 A banca tende a trocar o ano de 2033 por outro marco da transição ou por uma média.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O ano de referência é 2033.
->
-> - Letra B: Errada; O início da fixação do IBS não serve de parâmetro para esses anos.
->
-> - Letra C: Errada; O parâmetro legal é o ano de 2033.
->
-> - Letra D: Errada; O texto manda repetir as de 2033, sem média.
->
 > 💡 34 e 35 copiam 33.
 >
 
 > **Pegadinha provável:** A banca tende a trocar o ano de 2033 por outro marco da transição ou por uma média.
 
-**Art. 71 · LC 214**
-
-**Art. 71.** As alíquotas do IBS e da CBS incidentes sobre cada importação de bem material são as mesmas incidentes sobre a aquisição do respectivo bem no País, observadas as disposições próprias relativas à fixação das alíquotas nas importações de bens sujeitos aos regimes específicos de tributação.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa importará um bem material que também é comercializado no mercado interno. Observadas as disposições próprias dos regimes específicos, as alíquotas do IBS e da CBS incidentes sobre essa importação são
->
-> - A) as alíquotas de referência, ainda que difiram das cobradas no País.
->
-> - B) as mesmas incidentes sobre a aquisição do respectivo bem no País.
->
-> - C) superiores às da aquisição no País, para proteção do produtor nacional.
->
-> - D) inferiores às da aquisição no País, para compensar o imposto de importação.
->
-> - E) as fixadas por ato específico para cada operação de comércio exterior.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 71** · LC 214/2025
->
-> 📌 Na importação de bem material, as alíquotas do IBS e da CBS são ==as mesmas incidentes sobre a aquisição do respectivo bem no País==.
->
-> 🔑 importação · bem material · isonomia · IBS e CBS
->
-> 🪤 A banca tende a criar alíquota maior, menor ou própria para a importação.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A importação segue as alíquotas da aquisição interna do bem.
->
-> - Letra C: Errada; Não há previsão de agravamento na importação.
->
-> - Letra D: Errada; O texto assegura igualdade, sem redução compensatória.
->
-> - Letra E: Errada; Não há fixação de alíquota por operação de importação.
->
-> 💡 Importou ou comprou aqui, mesma alíquota.
->
-
-> **Pegadinha provável:** A banca tende a criar alíquota maior, menor ou própria para a importação.
-
+- **Art. 71 · LC 214** — As alíquotas do IBS e da CBS incidentes sobre cada importação de bem material são as mesmas incidentes sobre a aquisição do respectivo bem no País, ob… (1 questão)
 **Palavras-chave:** alíquota de referência · ente federativo · transição · ibs e cbs · comunicação institucional · autarquias · fundações públicas · alíquota única
 
 **O que a banca cobra**
@@ -27728,56 +16913,7 @@ IV - nos arts. 72, 73 e 74 desta Lei Complementar, em relação à sujeição pa
 >
 > 🪤 A banca tende a restringir o benefício aos bens importados.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os bens adquiridos no mercado interno também são alcançados.
->
-> - Letra B: Errada; Os bens importados também são alcançados.
->
-> - Letra C: Errada; Não há restrição dos bens nacionais a produtos fumígenos.
->
-> - Letra E: Errada; A norma não prevê suspensão parcial para os bens nacionais nas lojas francas.
->
 > 💡 Loja franca suspende o de fora e o de dentro.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Na importação de bens materiais sujeita ao Imposto Seletivo, sem aplicação de regime suspensivo, o imposto deverá ser pago
->
-> - A) no desembaraço aduaneiro dos bens importados.
->
-> - B) na entrada do veículo transportador no território nacional.
->
-> - C) até o vencimento fixado para o período de apuração do importador.
->
-> - D) na primeira saída dos bens do estabelecimento do importador.
->
-> - E) no registro da declaração de importação.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 434** ▸ **§ 3º** · LC 214/2025
->
-> 📌 O Imposto Seletivo na importação deve ser pago ==no registro da declaração de importação==.
->
-> 🔑 Imposto Seletivo · importação · pagamento · declaração de importação
->
-> 🪤 A banca costuma trocar o registro da declaração pelo desembaraço aduaneiro.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O momento legal de pagamento é o registro da declaração, e não o desembaraço.
->
-> - Letra B: Errada; A entrada do veículo não é o momento fixado para o pagamento.
->
-> - Letra C: Errada; Na importação o pagamento não segue o período de apuração.
->
-> - Letra D: Errada; O pagamento não é diferido para a saída posterior dos bens.
->
-> 💡 Registrou a declaração, pagou o Seletivo.
 >
 
 > **Pegadinha provável:** A banca tende a restringir o benefício aos bens importados.
@@ -27823,56 +16959,7 @@ DA SUJEIÇÃO PASSIVA
 >
 > 🪤 A banca pode transferir o dever de declarar ao fornecedor do gás.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; O dever de declarar não é atribuído ao produtor nem ao distribuidor.
->
-> - Letra C: Errada; O adquirente também está obrigado a declarar.
->
-> - Letra D: Errada; O importador também está obrigado a declarar.
->
-> - Letra E: Errada; O transportador não é indicado como declarante.
->
 > 💡 Quem recebe o gás é quem declara o uso: adquirente ou importador.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Gás natural beneficiado pela redução da alíquota do Imposto Seletivo recebeu destino diverso daquele que justificava o benefício. Quanto ao recolhimento do imposto, com os acréscimos legais, a condição do sujeito passivo será a de
->
-> - A) contribuinte, se for o adquirente, e responsável, se for o importador.
->
-> - B) contribuinte, tanto para o adquirente quanto para o importador do produto.
->
-> - C) responsável, se for o adquirente, e contribuinte, se for o importador.
->
-> - D) responsável, tanto para o adquirente quanto para o importador do produto.
->
-> - E) substituto, se for o adquirente, e responsável, se for o importador.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 423** ▸ **§ 2º** ▸ **I e II** · LC 214/2025
->
-> 📌 No desvio de destinação do gás natural, o adquirente recolhe o Imposto Seletivo como ==responsável== e o importador, como contribuinte.
->
-> 🔑 Imposto Seletivo · gás natural · desvio de destinação · responsável
->
-> 🪤 A banca tende a inverter a condição do adquirente com a do importador.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; As condições do adquirente e do importador foram invertidas.
->
-> - Letra B: Errada; O adquirente responde na condição de responsável, e não de contribuinte.
->
-> - Letra D: Errada; O importador responde na condição de contribuinte.
->
-> - Letra E: Errada; A norma não atribui a condição de substituto e qualifica o importador como contribuinte.
->
-> 💡 Importador é contribuinte; quem só adquire é responsável.
 >
 
 > **Pegadinha provável:** A banca pode transferir o dever de declarar ao fornecedor do gás.
@@ -27918,56 +17005,7 @@ II - algum dos fornecimentos puder ser considerado principal e os demais seus ac
 >
 > 🪤 A banca pode propor a aplicação da maior alíquota a todo o conjunto.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os fornecimentos são tratados como independentes, sem aplicação da maior alíquota.
->
-> - Letra B: Errada; O maior valor não define um fornecimento principal nessa situação.
->
-> - Letra C: Errada; A base de cálculo é arbitrada, e não declarada pelo adquirente.
->
-> - Letra D: Errada; A norma não transfere a responsabilidade ao adquirente.
->
 > 💡 Juntou errado, o Fisco separa e arbitra.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa fornece, na mesma operação, dois bens que não guardam entre si relação de principal e acessório. Os fornecimentos seguem iguais regras de incidência e de alíquota, mas regras diferentes de sujeição passiva. Nesse caso, a especificação de cada fornecimento e de seu valor é
->
-> - A) dispensada, pois a identidade de alíquotas basta para caracterizar o mesmo tratamento tributário.
->
-> - B) obrigatória, pois a diferença de sujeição passiva caracteriza tratamento tributário distinto.
->
-> - C) dispensada, pois a sujeição passiva não integra o conceito de tratamento tributário.
->
-> - D) facultativa, podendo o fornecedor optar pela cobrança unificada com a alíquota comum.
->
-> - E) obrigatória apenas se a diferença de sujeição passiva vier acompanhada de diferença de alíquota.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 7** ▸ **§ 1º** · LC 214/2025
->
-> 📌 Regras diferentes de ==sujeição passiva== caracterizam tratamento tributário distinto e exigem a especificação de cada fornecimento.
->
-> 🔑 fornecimentos múltiplos · especificação · tratamento tributário · sujeição passiva
->
-> 🪤 A banca pode sugerir que apenas a alíquota define o tratamento tributário.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A igualdade de alíquotas não basta quando há diferença de sujeição passiva.
->
-> - Letra C: Errada; A sujeição passiva está entre os critérios que distinguem o tratamento tributário.
->
-> - Letra D: Errada; Não há opção do fornecedor quando os tratamentos são distintos.
->
-> - Letra E: Errada; Basta a diferença em um dos critérios legais.
->
-> 💡 Mudou o sujeito passivo, separe os itens.
 >
 
 > **Pegadinha provável:** A banca pode propor a aplicação da maior alíquota a todo o conjunto.
@@ -28027,56 +17065,7 @@ II - de pedido de ressarcimento ou compensação com os valores do IBS e da CBS 
 >
 > 🪤 A banca costuma antecipar a compensação com outras operações, admitida só após a conclusão.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A compensação com outras operações só é admitida após a conclusão.
->
-> - Letra C: Errada; Antes da conclusão, o depósito deve ser feito em conta vinculada ao patrimônio de afetação.
->
-> - Letra D: Errada; Não há previsão de transferência do saldo aos adquirentes.
->
-> - Letra E: Errada; O pedido é possível antes da conclusão, com depósito em conta vinculada.
->
 > 💡 Obra em andamento, dinheiro preso na afetação.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa aliena, a prazo, unidades imobiliárias resultantes de incorporação. Quanto ao momento em que o IBS e a CBS incidentes nessa alienação são devidos, é correto afirmar que o serão
->
-> - A) integralmente na assinatura do contrato de alienação.
->
-> - B) integralmente na entrega das chaves ao adquirente.
->
-> - C) integralmente na quitação da última parcela do preço.
->
-> - D) em cada pagamento relativo à alienação das unidades.
->
-> - E) somente na conclusão da incorporação imobiliária.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 262** ▸ **caput** · LC 214/2025
->
-> 📌 Na incorporação imobiliária e no parcelamento de solo, o IBS e a CBS são devidos ==em cada pagamento==.
->
-> 🔑 incorporação imobiliária · parcelamento de solo · pagamento · IBS e CBS
->
-> 🪤 A banca pode deslocar a exigência para o contrato ou para a entrega do imóvel.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os tributos são devidos conforme cada pagamento, e não de uma só vez no contrato.
->
-> - Letra B: Errada; A entrega das chaves não é o momento fixado.
->
-> - Letra C: Errada; Não há diferimento até a última parcela.
->
-> - Letra E: Errada; A conclusão da obra é relevante para o saldo credor, e não para o momento em que os tributos são devidos.
->
-> 💡 Pingou parcela, pingou tributo.
 >
 
 > **Pegadinha provável:** A banca costuma antecipar a compensação com outras operações, admitida só após a conclusão.
@@ -28151,16 +17140,6 @@ d) entrega.
 > ⚠️ A responsabilidade da plataforma digital não é automática em qualquer venda; a lei fixa condições para ela.
 >
 > 🪤 A lógica antiga de origem e diferencial de alíquota contamina os itens, mas o IBS segue o destino.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o imposto não fica com o estado de origem.
->
-> - Letra B: Errada; o IBS não é arrecadado pela União nem rateado por fundo de participação.
->
-> - Letra D: Errada; o Simples Nacional não dispensa o recolhimento no destino.
->
-> - Letra E: Errada; os três primeiros itens são falsos.
 >
 > 💡 IBS vai para onde está o consumo.
 >
@@ -28272,56 +17251,7 @@ III - na hipótese do inciso V do caput deste artigo, será vinculada à operaç
 >
 > 🪤 O item sobre pagamento indevido parece justo, mas a restituição é barrada se o adquirente obteve crédito.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o item sobre vinculação e ordem cronológica também está certo.
->
-> - Letra B: Errada; a restituição é vedada quando a operação gerou crédito ao adquirente.
->
-> - Letra D: Errada; inclui o item falso sobre restituição e exclui o do split simplificado.
->
-> - Letra E: Errada; o item sobre pagamento indevido é falso.
->
 > 💡 Gerou crédito ao adquirente, não restitui.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma pessoa a quem a lei atribuiu responsabilidade pelo IBS e pela CBS efetua um pagamento que não se refere a uma operação específica. Nesse caso, a extinção de débitos resultante desse pagamento
->
-> - A) será imputada aos débitos não extintos do período de apuração, na ordem cronológica do documento fiscal.
->
-> - B) será vinculada à operação de maior valor realizada pelo contribuinte no período de apuração.
->
-> - C) ficará suspensa até que o responsável indique a operação específica a que o pagamento se refere.
->
-> - D) será imputada aos débitos mais recentes do período, na ordem inversa dos documentos fiscais.
->
-> - E) será convertida em crédito do responsável, a ser compensado nos períodos de apuração seguintes.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 27** ▸ **Parágrafo único** ▸ **III** · LC 214/2025
->
-> 📌 O pagamento do responsável vincula-se à operação específica e, se não houver, é ==imputado em ordem cronológica== aos débitos do período.
->
-> 🔑 responsável · operação específica · imputação · cronologia
->
-> 🪤 Afirmar que o pagamento do responsável é sempre vinculado a uma operação.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; Não há critério de maior valor; aplica-se a imputação cronológica.
->
-> - Letra C: Errada; A lei não prevê suspensão; determina a imputação cronológica.
->
-> - Letra D: Errada; A imputação segue a ordem cronológica, e não a inversa.
->
-> - Letra E: Errada; O pagamento extingue débitos por imputação, sem conversão em crédito do responsável.
->
-> 💡 Responsável: tem operação, cola nela; não tem, entra na fila.
 >
 
 > **Pegadinha provável:** O item sobre pagamento indevido parece justo, mas a restituição é barrada se o adquirente obteve crédito.
@@ -28371,56 +17301,7 @@ II - juros de mora, calculados à taxa referencial do Sistema Especial de Liquid
 >
 > 🪤 Calcular a multa diária sem aplicar o teto ou confundir seu termo inicial com o dos juros.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O percentual da multa de mora tem teto de vinte por cento.
->
-> - Letra B: Errada; O limite é de vinte, e não de trinta por cento.
->
-> - Letra D: Errada; A multa conta do primeiro dia subsequente ao vencimento; o marco mensal é dos juros.
->
-> - Letra E: Errada; Essa é a sistemática dos juros de mora, e não da multa.
->
 > 💡 0,33 por dia, para no 20.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um contribuinte paga valor superior ao saldo a recolher porque, após o final do período de apuração e antes do processamento de seu pagamento, parte dos débitos daquele período foi extinta por split payment. A parcela excedente, até o montante assim extinto nesse intervalo, será
->
-> - A) transferida ao contribuinte em até 30 dias úteis.
->
-> - B) mantida como crédito para compensação no período seguinte.
->
-> - C) transferida ao adquirente em até 3 dias úteis.
->
-> - D) restituída ao contribuinte somente mediante requerimento.
->
-> - E) transferida ao contribuinte em até 3 dias úteis.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 29** ▸ **§ 1º** · LC 214/2025
->
-> 📌 O excedente pago, limitado aos débitos extintos por split payment, adquirente ou responsável após o período e até o processamento do pagamento, é transferido ao contribuinte em ==até 3 dias úteis==.
->
-> 🔑 pagamento a maior · saldo a recolher · três dias úteis · devolução
->
-> 🪤 Transformar a devolução automática do excedente em crédito futuro ou em pedido de restituição.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O prazo é de três dias úteis.
->
-> - Letra B: Errada; A lei manda transferir o excedente ao contribuinte.
->
-> - Letra C: Errada; O destinatário da transferência é o contribuinte.
->
-> - Letra D: Errada; A transferência não é condicionada a requerimento.
->
-> 💡 Pagou a mais por causa do split: volta em 3 úteis.
 >
 
 > **Pegadinha provável:** Calcular a multa diária sem aplicar o teto ou confundir seu termo inicial com o dos juros.
@@ -28470,56 +17351,7 @@ III - não guardará relação com o valor dos débitos do IBS e da CBS efetivam
 >
 > 🪤 Dizer que o percentual reflete o tributo efetivamente devido em cada operação.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O percentual não guarda relação com o débito efetivo da operação.
->
-> - Letra B: Errada; O Comitê Gestor fixa o do IBS, e a RFB, o da CBS.
->
-> - Letra C: Errada; É vedado aplicar o procedimento simplificado a apenas um dos tributos.
->
-> - Letra E: Errada; A diferenciação por setor ou por contribuinte é admitida.
->
 > 💡 Simplificado: percentual estimado, não o débito real.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em uma operação com mercadoria, a transação de pagamento é originada sem a identificação dos valores de IBS e de CBS. Essa circunstância
->
-> - A) impede a liquidação financeira até que os valores sejam informados.
->
-> - B) implica opção pelo procedimento simplificado do split payment.
->
-> - C) transfere ao adquirente o dever de recolher o IBS e a CBS.
->
-> - D) sujeita a operação ao procedimento padrão, com cálculo posterior.
->
-> - E) dispensa a segregação dos tributos na liquidação da operação.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 33** ▸ **§ 2º-A** · LC 214/2025
->
-> 📌 Originar a transação sem identificar os valores de IBS e CBS ==implica opção pelo procedimento simplificado==.
->
-> 🔑 split payment · opção tácita · identificação de valores · simplificado
->
-> 🪤 Sugerir que a omissão dos valores afasta o split payment ou trava o pagamento.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Não há bloqueio; a consequência é a opção pelo procedimento simplificado.
->
-> - Letra C: Errada; A omissão não gera recolhimento pelo adquirente.
->
-> - Letra D: Errada; A falta de identificação leva ao procedimento simplificado, e não ao padrão.
->
-> - Letra E: Errada; A segregação ocorre com base em percentual preestabelecido.
->
-> 💡 Sem valores informados, vai no simplificado.
 >
 
 > **Pegadinha provável:** Dizer que o percentual reflete o tributo efetivamente devido em cada operação.
@@ -28583,16 +17415,6 @@ III - por outra pessoa ou entidade sem personalidade jurídica, nos casos em que
 >
 > 🪤 Atribuir o dever supletivo ao adquirente ou ao prestador de serviço de pagamento.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; O dever recai sobre o fornecedor ou a plataforma digital.
->
-> - Letra C: Errada; Não se atribui ao prestador de pagamento a emissão de documento fiscal.
->
-> - Letra D: Errada; A opção alcança apenas a informação de vinculação.
->
-> - Letra E: Errada; A consequência é informar a vinculação no documento fiscal.
->
 > 💡 Não mandou ao banco, escreve na nota.
 >
 
@@ -28644,16 +17466,6 @@ Do Pagamento pelo Responsável
 > 🔑 adquirente · regime regular · instrumento de pagamento · excedente
 >
 > 🪤 Converter a faculdade do adquirente em obrigação ou ampliar o uso do valor recolhido.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O recolhimento pelo adquirente é uma opção, e não um dever.
->
-> - Letra B: Errada; O valor destina-se exclusivamente aos débitos das respectivas operações.
->
-> - Letra C: Errada; O prazo de transferência do excedente é de três dias úteis.
->
-> - Letra D: Errada; A opção se exerce exclusivamente pelo recolhimento feito pelo adquirente.
 >
 > 💡 Sem split, o adquirente pode (não deve) recolher.
 >
@@ -28747,56 +17559,7 @@ A ==restituição== do IBS e da CBS pagos indevidamente ou a maior só é devida
 >
 > 🪤 Condicionar a retificação a intimação ou autorização do Fisco.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A regularização é imediata e não depende de intimação.
->
-> - Letra C: Errada; Não há diferimento, e as informações devem ser retificadas.
->
-> - Letra D: Errada; Não se exige autorização prévia.
->
-> - Letra E: Errada; A regularização independe do recebimento de valores.
->
 > 💡 Achou o erro, corrigiu já.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Antes da devolução integral do débito, competirá à RFB constituir o crédito da União caso o interessado
->
-> - A) não apresente créditos de mesma natureza compensáveis no terceiro período subsequente.
->
-> - B) não apresente créditos de mesma natureza compensáveis no primeiro período subsequente.
->
-> - C) não apresente créditos de qualquer natureza no próprio período em que houve o recebimento.
->
-> - D) apresente créditos de mesma natureza em valor inferior ao débito no primeiro período subsequente.
->
-> - E) não autorize expressamente a compensação no primeiro período subsequente ao do recebimento.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 393** ▸ **§ 5º** ▸ **I** · LC 214/2025
->
-> 📌 A RFB constituirá o crédito da União se não houver apuração de créditos compensáveis ==no primeiro período subsequente==.
->
-> 🔑 constituição do crédito · primeiro período · mesma natureza · União
->
-> 🪤 Trocar o primeiro período pelo terceiro, misturando com o prazo de três meses.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O marco é o primeiro período subsequente.
->
-> - Letra C: Errada; A regra trata de créditos de mesma natureza no período subsequente.
->
-> - Letra D: Errada; A hipótese é de não apresentação, não de insuficiência.
->
-> - Letra E: Errada; A compensação é de ofício e não depende de autorização.
->
-> 💡 Faltou já no primeiro, a RFB constitui.
 >
 
 > **Pegadinha provável:** Condicionar a retificação a intimação ou autorização do Fisco.
@@ -28840,56 +17603,7 @@ Do Ressarcimento
 >
 > 🪤 Trocar a conjunção cumulativa por alternativa.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os dois requisitos são cumulativos, sem dispensa da condição do Código.
->
-> - Letra B: Errada; A exigência é que a operação não tenha gerado crédito.
->
-> - Letra D: Errada; O crédito relevante é o do adquirente, não o do fornecedor.
->
-> - Letra E: Errada; A norma exige as duas condições, e não apenas uma delas.
->
 > 💡 Sem crédito lá, E com o CTN cá.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um contribuinte pagou IBS indevidamente em operação que não gerou crédito algum para o adquirente. Para que a restituição lhe seja devida, ainda é necessário que
->
-> - A) o adquirente apure crédito presumido em valor equivalente ao tributo que foi pago indevidamente.
->
-> - B) tenha decorrido o período de um ano contado da data do recolhimento indevido do tributo.
->
-> - C) o contribuinte tenha antes compensado o valor de ofício com débitos de períodos subsequentes.
->
-> - D) o valor pago a maior tenha sido devolvido ao Fundo acrescido de juros pela taxa Selic.
->
-> - E) tenha sido observado o disposto no Código Tributário Nacional a que a lei complementar expressamente remete.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 38** ▸ **II** · LC 214/2025
->
-> 📌 Mesmo sem crédito para o adquirente, a restituição depende de ter sido ==observado o disposto no Código Tributário Nacional==.
->
-> 🔑 restituição · Código Tributário Nacional · segundo requisito · contribuinte
->
-> 🪤 Apresentar a falta de crédito como requisito único.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A lei não prevê apuração de crédito presumido como requisito.
->
-> - Letra B: Errada; Não há essa carência para a restituição.
->
-> - Letra C: Errada; Compensação prévia não é requisito da restituição.
->
-> - Letra D: Errada; A devolução ao Fundo trata de valores recebidos indevidamente, não desta restituição.
->
-> 💡 Dois cadeados: crédito zero e CTN.
 >
 
 > **Pegadinha provável:** Trocar a conjunção cumulativa por alternativa.
@@ -28991,56 +17705,7 @@ II - à possibilidade de ajuste no cálculo de que trata o inciso II do caput de
 >
 > 🪤 A banca pode trocar IBS por CBS ou alterar o intervalo de anos.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O ajuste previsto decorre da alíquota do IBS, e não da CBS.
->
-> - Letra C: Errada; A hipótese é de elevação da alíquota, e não de redução.
->
-> - Letra D: Errada; O período previsto vai de 2029 a 2033.
->
-> - Letra E: Errada; O ajuste está ligado à alíquota do IBS, e não a correção monetária.
->
 > 💡 IBS sobe de 29 a 33, o cálculo pode se ajustar.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> O valor calculado a partir da média mensal de créditos e débitos, usado como referência para os pedidos de ressarcimento, poderá ser ajustado, nos termos do regulamento, para contemplar
->
-> - A) variações cambiais e as decorrentes de expansão ou implantação de empreendimento.
->
-> - B) variações sazonais e as decorrentes de redução ou encerramento de empreendimento.
->
-> - C) variações inflacionárias e as decorrentes de reorganização societária do contribuinte.
->
-> - D) variações sazonais e as decorrentes de expansão ou implantação de empreendimento.
->
-> - E) variações sazonais, desde que restritas às operações, sem alcançar as aquisições.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 40** ▸ **§ 3º** · LC 214/2025
->
-> 📌 O limite calculado pela média pode ser ajustado para contemplar ==variações sazonais== e variações decorrentes de expansão ou implantação de empreendimento.
->
-> 🔑 ajuste da média · sazonalidade · expansão · implantação
->
-> 🪤 A banca pode limitar a sazonalidade às vendas, quando ela alcança também as aquisições.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma menciona variações sazonais, e não cambiais.
->
-> - Letra B: Errada; O ajuste se refere à expansão ou implantação, e não à redução ou ao encerramento.
->
-> - Letra C: Errada; Nem inflação nem reorganização societária constam como causas de ajuste.
->
-> - Letra E: Errada; A sazonalidade abrange o valor das operações e também o das aquisições.
->
-> 💡 Safra e obra ajustam a média.
 >
 
 > **Pegadinha provável:** A banca pode trocar IBS por CBS ou alterar o intervalo de anos.
@@ -29086,56 +17751,7 @@ III - compensação, respectivamente, com os débitos do IBS e da CBS decorrente
 >
 > 🪤 A banca pode transformar a vedação de correção em vedação também de todo e qualquer juro.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A correção ou atualização monetária é vedada.
->
-> - Letra B: Errada; O valor é nominal, e há hipóteses expressas de juros no ressarcimento.
->
-> - Letra C: Errada; A vedação não prejudica os juros de ressarcimento expressamente previstos.
->
-> - Letra D: Errada; O valor nominal vale tanto para a compensação quanto para o ressarcimento.
->
 > 💡 Nominal sem correção; juros só se a lei disser.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo a disciplina de utilização dos créditos de IBS e de CBS, o contribuinte pode solicitar o ressarcimento como alternativa à
->
-> - A) compensação com o saldo vencido de períodos de apuração anteriores.
->
-> - B) compensação com débitos de fatos geradores de períodos de apuração subsequentes.
->
-> - C) compensação com débitos de fatos geradores do mesmo período de apuração.
->
-> - D) apropriação dos créditos no período de apuração correspondente.
->
-> - E) compensação com quaisquer tributos federais vencidos do contribuinte.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 53** ▸ **§ 1º** · LC 214/2025
->
-> 📌 Como alternativa à compensação com débitos de ==períodos subsequentes==, o contribuinte pode solicitar o ressarcimento dos créditos.
->
-> 🔑 ressarcimento · alternativa · períodos subsequentes · créditos
->
-> 🪤 A banca pode apresentar o ressarcimento como substituto de qualquer etapa da ordem de compensação.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O ressarcimento é alternativa à compensação futura, e não à quitação de saldo vencido.
->
-> - Letra C: Errada; A alternativa legal não substitui a compensação com débitos do próprio período.
->
-> - Letra D: Errada; O ressarcimento é forma de utilizar créditos apropriados, não substitui a apropriação.
->
-> - Letra E: Errada; A alternativa prevista refere-se à compensação com débitos futuros de IBS e CBS.
->
-> 💡 Ressarcir troca só o futuro.
 >
 
 > **Pegadinha provável:** A banca pode transformar a vedação de correção em vedação também de todo e qualquer juro.
@@ -29178,16 +17794,6 @@ IV - poderão ser ressarcidos em dinheiro ou compensados com outros tributos fed
 > 🔑 créditos de PIS e Cofins · extinção · ressarcimento em dinheiro · transição
 >
 > 🪤 A banca pode inverter as datas de referência dos requisitos e dos limites.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os requisitos são os da legislação das contribuições extintas, e os limites são os da data do pedido.
->
-> - Letra B: Errada; Os requisitos se aferem na data da extinção, e os limites na data do pedido ou da declaração.
->
-> - Letra D: Errada; Os requisitos são os vigentes na extinção, e há condições e limites a observar no pedido.
->
-> - Letra E: Errada; A referência é a legislação das contribuições e os limites dos tributos administrados pela Receita Federal.
 >
 > 💡 Requisito da extinção, limite do pedido.
 >
@@ -29283,56 +17889,7 @@ O ==regime regular== do IBS e da CBS abrange todas as regras de incidência e ap
 >
 > 🪤 A banca tende a apresentar os regimes diferenciados e específicos como se estivessem fora do regime regular.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os regimes diferenciados e específicos estão incluídos no regime regular.
->
-> - Letra B: Errada; Os regimes específicos também integram o regime regular.
->
-> - Letra D: Errada; O regime regular abrange tanto a incidência quanto a apuração.
->
-> - Letra E: Errada; Optantes pelo Simples Nacional ou pelo MEI seguem as regras desses regimes.
->
 > 💡 Regular é guarda-chuva: cobre geral, diferenciado e específico.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A sociedade Alfa é contribuinte do IBS e da CBS e não realizou opção pelo Simples Nacional nem pelo MEI. Nessa situação, Alfa
->
-> - A) fica sujeita ao regime regular do IBS e da CBS, independentemente de opção por esse regime.
->
-> - B) somente ingressa no regime regular do IBS e da CBS se fizer opção expressa por ele.
->
-> - C) fica sujeita às regras do Simples Nacional até que manifeste opção pelo regime regular.
->
-> - D) fica sujeita ao regime regular apenas quanto ao IBS, apurando a CBS pelas regras do Simples.
->
-> - E) pode escolher, a cada período de apuração, entre o regime regular e as regras do MEI.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 41** ▸ **§ 1º** · LC 214/2025
->
-> 📌 O contribuinte que ==não optar pelo Simples Nacional ou pelo MEI== fica sujeito ao regime regular do IBS e da CBS.
->
-> 🔑 regime regular · Simples Nacional · MEI · sujeição
->
-> 🪤 A banca pode afirmar que o ingresso no regime regular exige opção expressa.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A sujeição decorre da falta de opção pelo Simples Nacional ou pelo MEI.
->
-> - Letra C: Errada; Sem opção pelo Simples Nacional, aplica-se o regime regular.
->
-> - Letra D: Errada; O regime regular alcança os dois tributos.
->
-> - Letra E: Errada; Não há previsão de escolha por período, e Alfa não optou pelo MEI.
->
-> 💡 Não optou por Simples nem MEI? Caiu no regular.
 >
 
 > **Pegadinha provável:** A banca tende a apresentar os regimes diferenciados e específicos como se estivessem fora do regime regular.
@@ -29372,56 +17929,7 @@ O ==regime regular== do IBS e da CBS abrange todas as regras de incidência e ap
 >
 > 🪤 A banca tende a sugerir apuração autônoma por estabelecimento ou por ente federativo.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A apuração é consolidada, e não por estabelecimento.
->
-> - Letra C: Errada; A consolidação não se limita ao âmbito estadual.
->
-> - Letra D: Errada; A consolidação não se limita ao âmbito municipal.
->
-> - Letra E: Errada; Todos os estabelecimentos são abrangidos, sem escolha.
->
 > 💡 Um contribuinte, uma apuração.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em relação ao pagamento do IBS e da CBS e ao pedido de ressarcimento por contribuinte com diversos estabelecimentos, assinale a afirmativa correta.
->
-> - A) O pagamento é centralizado, mas o ressarcimento é pedido por cada estabelecimento.
->
-> - B) O ressarcimento é pedido de forma centralizada, mas cada estabelecimento paga o seu débito.
->
-> - C) Tanto o pagamento quanto o pedido de ressarcimento são centralizados em um único estabelecimento.
->
-> - D) O pagamento e o ressarcimento são centralizados em um estabelecimento por unidade da Federação.
->
-> - E) A centralização do pagamento e do ressarcimento é faculdade exercida a critério do contribuinte.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 42** ▸ **§ 1º** · LC 214/2025
->
-> 📌 O pagamento do IBS e da CBS e o pedido de ressarcimento ==serão centralizados em um único estabelecimento==.
->
-> 🔑 pagamento · ressarcimento · centralização · estabelecimento único
->
-> 🪤 A banca pode centralizar apenas o pagamento e descentralizar o ressarcimento.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O pedido de ressarcimento também é centralizado.
->
-> - Letra B: Errada; O pagamento também é centralizado.
->
-> - Letra D: Errada; A centralização se dá em um único estabelecimento.
->
-> - Letra E: Errada; A centralização é determinada pela lei, não facultativa.
->
-> 💡 Pagar e pedir de volta: tudo num só lugar.
 >
 
 > **Pegadinha provável:** A banca tende a sugerir apuração autônoma por estabelecimento ou por ente federativo.
@@ -29465,16 +17973,6 @@ Disposições Transitórias
 >
 > 🪤 As alternativas erradas trocam dever por opção ou cooperação por isolamento.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o Comitê Gestor deve atuar em conjunto com a Receita Federal.
->
-> - Letra B: Errada; a emissão de documento fiscal eletrônico é obrigatória.
->
-> - Letra C: Errada; o compartilhamento de informações cadastrais entre os fiscos é previsto.
->
-> - Letra D: Errada; o domicílio tributário eletrônico é obrigatório, sem opção de adesão.
->
 > 💡 Documento eletrônico e domicílio eletrônico não são escolha.
 >
 
@@ -29514,16 +18012,6 @@ II - a data de vencimento dos tributos.
 > 🔑 regulamento · prazo · apuração · vencimento
 >
 > 🪤 A banca pode repartir o prazo de apuração e o vencimento entre a lei e o regulamento.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A data de vencimento também é estabelecida pelo regulamento.
->
-> - Letra B: Errada; O prazo de conclusão da apuração também cabe ao regulamento.
->
-> - Letra C: Errada; As hipóteses de não consolidação são as previstas expressamente na lei complementar.
->
-> - Letra E: Errada; A opção do optante do Simples segue a lei complementar desse regime.
 >
 > 💡 Regulamento marca o relógio: quando apurar e quando vencer.
 >
@@ -29617,56 +18105,7 @@ Parágrafo único. O disposto no caput deste artigo não impede a ==apropriaçã
 >
 > 🪤 Estender a vedação aos créditos presumidos ou admitir presumido sem previsão expressa.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os créditos presumidos expressamente previstos são ressalvados.
->
-> - Letra B: Errada; A ressalva exige previsão expressa na lei complementar.
->
-> - Letra C: Errada; A previsão precisa ser expressa, não tácita ou analógica.
->
-> - Letra E: Errada; A ressalva do texto se refere a créditos presumidos, não ao regime do adquirente.
->
 > 💡 Presumido escapa, mas só se estiver escrito.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma sociedade contribuinte do IBS e da CBS no regime regular adquire mercadoria em operação isenta e a emprega em atividade tributada. Sem considerar eventual crédito presumido, a sociedade
->
-> - A) não poderá apropriar créditos, pois a aquisição decorreu de operação isenta.
->
-> - B) poderá apropriar créditos, pois a mercadoria foi empregada em atividade tributada.
->
-> - C) poderá apropriar créditos, pois a vedação alcança apenas as operações imunes.
->
-> - D) poderá apropriar créditos, pois está sujeita ao regime regular dos dois tributos.
->
-> - E) não poderá apropriar créditos de CBS, mas poderá apropriar os de IBS.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 49** · LC 214/2025
->
-> 📌 A aquisição em operação isenta ==não permite a apropriação de créditos== pelo adquirente.
->
-> 🔑 isenção · adquirente · atividade tributada · vedação
->
-> 🪤 Sugerir que o uso em atividade tributada garante o crédito mesmo com entrada isenta.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; O uso em atividade tributada não afasta a vedação.
->
-> - Letra C: Errada; A vedação alcança também as operações isentas.
->
-> - Letra D: Errada; O regime regular não afasta a vedação.
->
-> - Letra E: Errada; O texto não distingue entre os dois tributos.
->
-> 💡 Entrada isenta não vira crédito, ainda que a saída seja tributada.
 >
 
 > **Pegadinha provável:** Estender a vedação aos créditos presumidos ou admitir presumido sem previsão expressa.
@@ -29704,56 +18143,7 @@ Parágrafo único. Na hipótese de o ==fundo de investimento== ser contribuinte 
 >
 > 🪤 Deslocar a condição do fundo para os cotistas.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A condição recai sobre o próprio fundo.
->
-> - Letra B: Errada; O crédito abrange bens e serviços.
->
-> - Letra C: Errada; Não há condição de repasse aos cotistas.
->
-> - Letra E: Errada; O regime do fundo é determinante.
->
 > 💡 Fundo no regular, crédito liberado.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um fundo de investimento que não é contribuinte do IBS e da CBS no regime regular contrata serviços cujos fornecedores devem esses tributos. Nesse caso,
->
-> - A) o fundo não poderá aproveitar os créditos, mas os cotistas poderão fazê-lo na proporção de suas cotas.
->
-> - B) nem o fundo nem os seus cotistas poderão aproveitar os créditos relativos a essas aquisições.
->
-> - C) o fundo poderá aproveitar os créditos, ficando a vedação restrita aos seus cotistas.
->
-> - D) o fundo e os cotistas poderão aproveitar os créditos, desde que o tributo seja devido pelo fornecedor.
->
-> - E) a vedação atinge os créditos relativos a serviços, mas não os relativos a bens fornecidos ao fundo.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 209** · LC 214/2025
->
-> 📌 Em regra, o fundo de investimento ==e os seus cotistas== não aproveitam créditos de IBS e CBS devidos pelos fornecedores ao fundo.
->
-> 🔑 fundo de investimento · cotistas · vedação · fornecedores
->
-> 🪤 Transferir aos cotistas o crédito que o fundo não pode usar.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A vedação alcança também os cotistas.
->
-> - Letra C: Errada; A vedação alcança o próprio fundo.
->
-> - Letra D: Errada; O tributo devido pelo fornecedor não gera crédito a eles.
->
-> - Letra E: Errada; A vedação abrange quaisquer bens ou serviços.
->
-> 💡 Fundo fora do regime regular: nem fundo, nem cotista.
 >
 
 > **Pegadinha provável:** Deslocar a condição do fundo para os cotistas.
@@ -29799,16 +18189,6 @@ II - operações de que tratam os incisos IV e VI do caput do art. 9º desta Lei
 >
 > 🪤 Isenção e alíquota zero deixam a saída sem pagamento, mas tratam o crédito anterior de forma oposta.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; no regime de combustíveis o crédito não se condiciona à comprovação da extinção dos débitos.
->
-> - Letra B: Errada; quem recolhe IBS e CBS dentro do Simples não apropria créditos, nem de forma proporcional.
->
-> - Letra C: Errada; a transferência de créditos a terceiros é vedada, ressalvadas hipóteses de sucessão empresarial.
->
-> - Letra E: Errada; perecimento, deterioração, roubo, furto ou extravio exigem o estorno do crédito.
->
 
 > **Pegadinha provável:** Isenção e alíquota zero deixam a saída sem pagamento, mas tratam o crédito anterior de forma oposta.
 
@@ -29847,16 +18227,6 @@ Dos Bens e Serviços de Uso ou Consumo Pessoal
 >
 > 🪤 Restringir o alcance a um dos tributos, só à apropriação ou criar exceção para regimes específicos.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; O alcance abrange apropriação e utilização.
->
-> - Letra C: Errada; As regras alcançam os créditos do IBS e da CBS.
->
-> - Letra D: Errada; Alcançam todas as hipóteses previstas na lei complementar.
->
-> - Letra E: Errada; O texto não traz essa exceção.
->
 > 💡 Regra de crédito vale para todo crédito: apropriar e usar.
 >
 
@@ -29893,69 +18263,12 @@ Dos Bens e Serviços de Uso ou Consumo Pessoal
 >
 > 🪤 Presumir que regime específico implica vedação de crédito.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A lei permite expressamente o crédito ao fornecedor de hotelaria.
->
-> - Letra B: Errada; São permitidas tanto a apropriação quanto a utilização.
->
-> - Letra C: Errada; A permissão abrange IBS e CBS.
->
-> - Letra D: Errada; A permissão exige observar as regras gerais de crédito.
->
 > 💡 Hotel e parque: entrou compra, pode creditar.
 >
 
 > **Pegadinha provável:** Presumir que regime específico implica vedação de crédito.
 
-**Art. 291 · LC 214**
-
-**Art. 291.** Ficam permitidas a ==apropriação== e a ==utilização== de ==créditos== de IBS e de CBS nas aquisições de bens e serviços pelas agências de turismo, vedado o crédito dos valores que sejam deduzidos da base de cálculo, nos termos do inciso I do caput do art. 289 desta Lei Complementar, observado o disposto nos arts. 47 a 56 desta Lei Complementar.
-
-DA SOCIEDADE ANÔNIMA DO FUTEBOL - SAF
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Sobre os créditos de IBS e de CBS nas aquisições de bens e serviços feitas por agências de turismo, assinale a afirmativa correta.
->
-> - A) São permitidos, inclusive quanto aos valores que tenham sido deduzidos da base de cálculo da agência.
->
-> - B) São integralmente vedados, pois a agência já pode deduzir determinados valores da base de cálculo.
->
-> - C) São permitidos, mas é vedado o crédito relativo aos valores que sejam deduzidos da base de cálculo da agência.
->
-> - D) São permitidos apenas em relação aos valores que tenham sido deduzidos da base de cálculo da agência.
->
-> - E) São permitidos quanto à CBS e vedados quanto ao IBS sempre que houver dedução da base de cálculo.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 291** · LC 214/2025
->
-> 📌 Agências de turismo podem apropriar e utilizar créditos nas aquisições, ==vedado o crédito dos valores deduzidos== da base de cálculo.
->
-> 🔑 agências de turismo · dedução · base de cálculo · crédito
->
-> 🪤 Permitir crédito sobre valor já deduzido ou transformar a vedação parcial em total.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Há vedação expressa para os valores deduzidos.
->
-> - Letra B: Errada; A vedação atinge só os valores deduzidos.
->
-> - Letra D: Errada; Inverte a regra: justamente esses valores não geram crédito.
->
-> - Letra E: Errada; A regra não diferencia os dois tributos.
->
-> 💡 Deduziu da base, não credita.
->
-
-> **Pegadinha provável:** Permitir crédito sobre valor já deduzido ou transformar a vedação parcial em total.
-
+- **Art. 291 · LC 214** — Ficam permitidas a apropriação e a utilização de créditos de IBS e de CBS nas aquisições de bens e serviços pelas agências de turismo, vedado o crédit… (1 questão)
 **Palavras-chave:** não cumulatividade · vedação · apropriação · isenção · créditos · adquirente · utilização · fundo de investimento
 
 **O que a banca cobra**
@@ -30035,56 +18348,7 @@ Parágrafo único. O crédito de que trata o caput somente poderá ser utilizado
 >
 > 🪤 Trocar o ano do marco ou a posição da venda em relação a ele.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A devolução deve ocorrer a partir de 1º de janeiro de 2027.
->
-> - Letra C: Errada; As vendas devem ser anteriores à data.
->
-> - Letra D: Errada; O marco é 2027, não 2026.
->
-> - Letra E: Errada; A regra exige venda anterior ao marco.
->
 > 💡 Vende antes de 27, devolve em 27 ou depois.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> O crédito de CBS apropriado em razão da devolução, a partir de 2027, de bem vendido anteriormente poderá ser utilizado
->
-> - A) para compensação com a CBS ou com o IBS devido.
->
-> - B) somente para compensação com a própria CBS.
->
-> - C) para compensação com qualquer tributo federal.
->
-> - D) para compensação com a CBS ou para ressarcimento.
->
-> - E) somente para ressarcimento em dinheiro ao vendedor.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 379** ▸ **Parágrafo único** · LC 214/2025
->
-> 📌 O crédito da devolução na transição serve ==somente para compensar CBS==.
->
-> 🔑 crédito de CBS · compensação · vedação · transição
->
-> 🪤 Admitir compensação com IBS ou com outros tributos federais.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A utilização é restrita à CBS, vedada a compensação com outros tributos.
->
-> - Letra C: Errada; É vedada a compensação com outros tributos.
->
-> - Letra D: Errada; O ressarcimento é vedado.
->
-> - Letra E: Errada; O ressarcimento é vedado; o uso é por compensação.
->
-> 💡 Crédito de CBS morre na CBS.
 >
 
 > **Pegadinha provável:** Trocar o ano do marco ou a posição da venda em relação a ele.
@@ -30124,56 +18388,7 @@ Das Alíquotas de Referência
 >
 > 🪤 Restringir a regra à devolução e aplicar ao cancelamento a alíquota nova.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A regra da alíquota original abrange também o cancelamento.
->
-> - Letra C: Errada; A data do cancelamento não define a alíquota.
->
-> - Letra D: Errada; A lei não remete à alíquota de referência, mas à cobrada originalmente.
->
-> - Letra E: Errada; A regra não depende da condição do adquirente.
->
 > 💡 Cancelar é desfazer com o mesmo número.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma mercadoria foi vendida com determinada alíquota e, quando o adquirente a devolveu, a alíquota vigente para aquele bem já era mais alta. Para fins da devolução, deve ser aplicada a alíquota
->
-> - A) cobrada na operação original, ainda que outra esteja vigente na data em que ocorrer a devolução.
->
-> - B) vigente na data da devolução, por ser este o momento em que se desfaz a operação original.
->
-> - C) menor entre a cobrada na operação original e a vigente na data em que ocorrer a devolução.
->
-> - D) maior entre a cobrada na operação original e a vigente na data em que ocorrer a devolução.
->
-> - E) média entre a cobrada na operação original e a vigente na data em que ocorrer a devolução.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 17** · LC 214/2025
->
-> 📌 Na devolução, aplica-se ==a mesma alíquota cobrada na operação original==.
->
-> 🔑 devolução · alíquota · operação original · IBS e CBS
->
-> 🪤 A banca tende a sugerir a alíquota vigente na data da devolução.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A lei manda repetir a alíquota da operação original, não a da data da devolução.
->
-> - Letra C: Errada; Não há critério de escolha pela menor alíquota.
->
-> - Letra D: Errada; Não há critério de escolha pela maior alíquota.
->
-> - Letra E: Errada; Não existe cálculo de média; vale a alíquota original.
->
-> 💡 Devolveu? A alíquota volta junto.
 >
 
 > **Pegadinha provável:** Restringir a regra à devolução e aplicar ao cancelamento a alíquota nova.
@@ -30229,56 +18444,7 @@ II - aos valores de crédito presumido, nas hipóteses previstas nesta Lei Compl
 >
 > 🪤 Atribuir o crédito ao adquirente que devolve.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A possibilidade é atribuída ao fornecedor, não ao adquirente.
->
-> - Letra B: Errada; O fornecedor precisa estar sujeito ao regime regular.
->
-> - Letra D: Errada; Não há previsão de repartição do crédito.
->
-> - Letra E: Errada; O transportador não é mencionado na regra.
->
 > 💡 Quem não credita é o comprador; quem recupera é o vendedor regular.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A possibilidade específica de o fornecedor sujeito ao regime regular apropriar créditos quando a operação é desfeita pelo adquirente está prevista para os casos de
->
-> - A) devolução, mas não cancelamento, por adquirente não contribuinte no regime regular.
->
-> - B) cancelamento, mas não devolução, por adquirente não contribuinte no regime regular.
->
-> - C) devolução e cancelamento apenas por adquirente contribuinte no regime regular.
->
-> - D) devolução e cancelamento por adquirente não contribuinte no regime regular.
->
-> - E) perecimento e extravio do bem em poder de adquirente contribuinte no regime regular.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 47** ▸ **§ 8º** · LC 214/2025
->
-> 📌 A regra alcança ==devolução e cancelamento== por adquirente não contribuinte no regime regular.
->
-> 🔑 devolução · cancelamento · adquirente · regime regular
->
-> 🪤 Excluir o cancelamento ou inverter a condição do adquirente.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O cancelamento também está incluído.
->
-> - Letra B: Errada; A devolução também está incluída.
->
-> - Letra C: Errada; A regra trata do adquirente não contribuinte no regime regular.
->
-> - Letra E: Errada; Perecimento e extravio levam o adquirente a estornar crédito; não são a hipótese tratada.
->
-> 💡 Dois eventos (devolve ou cancela), um comprador fora do regime regular.
 >
 
 > **Pegadinha provável:** Atribuir o crédito ao adquirente que devolve.
@@ -30320,56 +18486,7 @@ Dos Veículos
 >
 > 🪤 Trocar o período da devolução pelo da venda ou proibir o uso posterior.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A referência é o período da devolução.
->
-> - Letra B: Errada; São admitidos também os períodos subsequentes.
->
-> - Letra C: Errada; O próprio período da devolução e os demais subsequentes são admitidos.
->
-> - Letra D: Errada; Não há previsão de abatimento em período anterior.
->
 > 💡 Abate quando volta, ou depois.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um fabricante recebeu em devolução bens cuja venda havia sido tributada pelo Imposto Seletivo. Nesse caso, a devolução gera direito
->
-> - A) ao ressarcimento em dinheiro do imposto cobrado na respectiva operação de venda.
->
-> - B) ao abatimento da metade do imposto cobrado na respectiva operação de venda.
->
-> - C) ao abatimento do imposto calculado pela alíquota vigente na data da devolução.
->
-> - D) ao abatimento do valor do imposto cobrado na respectiva operação de venda.
->
-> - E) à compensação do imposto cobrado na respectiva operação com a CBS devida.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 418** · LC 214/2025
->
-> 📌 A devolução de bem vendido gera ==abatimento do Imposto Seletivo cobrado na operação==.
->
-> 🔑 Imposto Seletivo · devolução · abatimento · venda
->
-> 🪤 Trocar abatimento por ressarcimento ou compensação com outro tributo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O texto prevê abatimento, não ressarcimento em dinheiro.
->
-> - Letra B: Errada; Não há limitação a percentual do imposto cobrado.
->
-> - Letra C: Errada; O valor é o cobrado na respectiva operação.
->
-> - Letra E: Errada; A regra trata de abatimento do Imposto Seletivo, sem prever compensação com a CBS.
->
-> 💡 Seletivo devolvido é Seletivo abatido.
 >
 
 > **Pegadinha provável:** Trocar o período da devolução pelo da venda ou proibir o uso posterior.
@@ -30468,65 +18585,22 @@ III - ==compensação==, respectivamente, com os débitos do IBS e da CBS decorr
 >
 > 🪤 A banca pode estender os juros à compensação ou confundi-los com correção monetária.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A ressalva diz respeito a juros em ressarcimento, não em compensação.
->
-> - Letra B: Errada; A ressalva trata de juros, e não de correção pelo IPCA.
->
-> - Letra C: Errada; As hipóteses precisam estar expressamente previstas na lei complementar.
->
-> - Letra D: Errada; Essa compensação não autoriza atualizar o crédito.
->
 > 💡 Juros só no ressarcimento, e só se a lei disser.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um contribuinte apropriou créditos de IBS e de CBS e somente os utilizou para compensar débitos vários períodos de apuração depois. Quanto ao valor desses créditos na compensação, é correto afirmar que
->
-> - A) serão corrigidos pela variação do IPCA entre a apropriação e a efetiva compensação.
->
-> - B) serão atualizados anualmente pela mesma sistemática aplicável ao valor da UPF.
->
-> - C) serão corrigidos monetariamente apenas quando transcorrido mais de um ano da apropriação.
->
-> - D) serão compensados pelo valor nominal, vedadas a correção e a atualização monetária.
->
-> - E) serão atualizados monetariamente somente quando usados contra débitos de períodos subsequentes.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 53** ▸ **§ 2º** · LC 214/2025
->
-> 📌 Os créditos de IBS e CBS são apropriados e compensados ou ressarcidos pelo ==valor nominal==.
->
-> 🔑 créditos · valor nominal · correção monetária · compensação
->
-> 🪤 A banca pode sugerir que o decurso do tempo autoriza corrigir o crédito pelo IPCA.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A correção monetária dos créditos é vedada.
->
-> - Letra B: Errada; A atualização da UPF não se estende aos créditos.
->
-> - Letra C: Errada; Não existe prazo a partir do qual o crédito passe a ser corrigido.
->
-> - Letra E: Errada; A vedação alcança a compensação em qualquer período.
->
-> 💡 Crédito não engorda: entra e sai pelo nominal.
 >
 
 > **Pegadinha provável:** A banca pode estender os juros à compensação ou confundi-los com correção monetária.
 
-**Art. 341-C · LC 214**
+**Art. 341 · LC 214**
 
-**Art. 341-C.** É instituída a Unidade Padrão Fiscal dos Tributos sobre Bens e Serviços (UPF), no valor de ==R$ 200,00== (duzentos reais), a ser atualizada anualmente pela variação do ==IPCA== ou de outro índice que vier a substituí-lo. (Incluído pela Lei Complementar nº 227, de 2026)
+**Art. 341.** A imposição do regime especial de fiscalização não elide a aplicação de penalidades previstas na legislação tributária, nem dispensa o sujeito passivo do cumprimento das demais obrigações, inclusive acessórias, não abrangidas pelo regime.
 
-Parágrafo único. Ato conjunto do ==CGIBS== e da RFB divulgará o valor atualizado da UPF, a que se refere o caput deste artigo. (Incluído pela Lei Complementar nº 227, de 2026)
+§ 1º As multas de ofício aplicáveis à CBS e ao IBS terão percentual duplicado para as infrações cometidas pelo sujeito passivo durante o período em que estiver submetido ao REF, sem prejuízo da adoção de outras medidas previstas na legislação tributária, administrativa ou penal.
+
+§ 2º Na hipótese em que tenham sido aplicadas as medidas a que se referem os incisos II a IV do caput do art. 339, deverão ser observados, para o lançamento de ofício, os prazos de recolhimento estabelecidos no REF.
+
+(Incluído pela Lei Complementar nº 227, de 2026)
+
+DAS INFRAÇÕES E PENALIDADES RELATIVAS AO IBS E À CBS
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -30555,56 +18629,7 @@ Parágrafo único. Ato conjunto do ==CGIBS== e da RFB divulgará o valor atualiz
 >
 > 🪤 A banca pode atribuir a divulgação a apenas um dos órgãos ou ao TCU.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A divulgação é conjunta com o CGIBS e não depende de oitiva do TCU.
->
-> - Letra C: Errada; O ato é conjunto, sem etapa de homologação.
->
-> - Letra D: Errada; Essa sistemática se refere a um valor de referência distinto, e não à UPF.
->
-> - Letra E: Errada; Não há previsão de decreto para divulgar o valor atualizado.
->
 > 💡 UPF tem dois donos do anúncio: CGIBS e RFB.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A respeito da Unidade Padrão Fiscal dos Tributos sobre Bens e Serviços (UPF), assinale a opção que indica corretamente seu valor de instituição e o critério de atualização.
->
-> - A) R$ 200,00, com atualização anual pela variação do IPCA ou de outro índice que vier a substituí-lo.
->
-> - B) R$ 200,00, com atualização mensal pela variação do IPCA ou de outro índice que vier a substituí-lo.
->
-> - C) R$ 100,00, com atualização anual pela variação do IPCA ou de outro índice que vier a substituí-lo.
->
-> - D) R$ 200,00, com atualização anual pela variação da arrecadação da CBS calculada com a alíquota de referência.
->
-> - E) R$ 200,00, mantido em valor nominal, vedada qualquer atualização monetária posterior à sua instituição.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 341-C** · LC 214/2025
->
-> 📌 A UPF foi instituída no valor de R$ 200,00 e é atualizada ==anualmente== pelo IPCA ou por índice que o substitua.
->
-> 🔑 UPF · R$ 200,00 · IPCA · atualização anual
->
-> 🪤 A banca pode trocar a periodicidade anual por mensal ou alterar o índice.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A periodicidade da atualização é anual, e não mensal.
->
-> - Letra C: Errada; O valor instituído é de R$ 200,00.
->
-> - Letra D: Errada; A variação da arrecadação da CBS não é o critério de atualização da UPF.
->
-> - Letra E: Errada; A norma determina a atualização anual da UPF.
->
-> 💡 UPF: 200 por ano no IPCA.
 >
 
 > **Pegadinha provável:** A banca pode atribuir a divulgação a apenas um dos órgãos ou ao TCU.
@@ -30674,56 +18699,7 @@ II - os repassados entre os corretores de imóveis.
 >
 > 🪤 A banca pode limitar a base ao preço nominal do contrato.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A atualização monetária integra o valor da operação.
->
-> - Letra B: Errada; Não se exige contrato autônomo.
->
-> - Letra D: Errada; A exclusão de tributos sobre o imóvel vale para locação e afins, não para a atualização na venda.
->
-> - Letra E: Errada; Não há limitação à parcela que exceda o IPCA.
->
 > 💡 Recebeu com correção, tributa com correção.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em operação com bem imóvel sujeita ao IBS e à CBS, o contrato prevê juros e variação monetária calculada por índice contratual. Para fins de base de cálculo, esses valores
->
-> - A) integram o valor da operação somente quando o índice decorrer de disposição legal.
->
-> - B) integram o valor da operação, ainda que o índice decorra de disposição contratual.
->
-> - C) são excluídos do valor da operação, por representarem mera recomposição da moeda.
->
-> - D) integram o valor da operação apenas quanto aos juros, excluídas as variações monetárias.
->
-> - E) integram o valor da operação apenas quando a variação decorrer da taxa de câmbio.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 255** ▸ **§ 1º** ▸ **I** · LC 214/2025
->
-> 📌 O valor da operação imobiliária inclui juros e variações monetárias decorrentes de câmbio, índice ou coeficiente aplicável por disposição ==legal ou contratual==.
->
-> 🔑 bem imóvel · base de cálculo · juros · variação monetária
->
-> 🪤 A banca pode afirmar que variação monetária é simples recomposição e fica fora da base.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Também se incluem os índices aplicáveis por disposição contratual.
->
-> - Letra C: Errada; A lei manda incluir juros e variações monetárias.
->
-> - Letra D: Errada; Tanto os juros quanto as variações monetárias são incluídos.
->
-> - Letra E: Errada; A inclusão abrange câmbio, índices e coeficientes.
->
-> 💡 No imóvel, juros e variação entram na base, da lei ou do contrato.
 >
 
 > **Pegadinha provável:** A banca pode limitar a base ao preço nominal do contrato.
@@ -30773,56 +18749,7 @@ II - no índice médio do ==IPCA== para 2026.
 >
 > 🪤 A banca pode trocar a média de 2026 pelo índice de dezembro ou pela média de 2022 a 2026.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A base de 2026 é o índice médio, e não o de dezembro.
->
-> - Letra B: Errada; Usa-se o índice do mês de apuração, e não a média de 2027.
->
-> - Letra C: Errada; O índice é o do próprio mês de apuração.
->
-> - Letra D: Errada; O índice médio considerado é apenas o de 2026.
->
 > 💡 Mês de agora contra a média de 2026.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Para os meses de janeiro a dezembro de 2027, o valor de referência calculado com base na média mensal de 2026, relacionada à entrega de parcela da arrecadação do IPI, corresponderá a essa média
->
-> - A) corrigida pela variação do IPCA até dezembro de 2026 e acrescida de 2%.
->
-> - B) corrigida pela variação da arrecadação da CBS em 12 meses e acrescida de 2%.
->
-> - C) corrigida pela variação do IPCA até o mês da apuração, sem qualquer acréscimo.
->
-> - D) corrigida pela variação do IPCA até o mês da apuração e acrescida de 2%.
->
-> - E) corrigida pela variação da arrecadação do IPI até o mês da apuração e acrescida de 2%.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 478** ▸ **I** · LC 214/2025
->
-> 📌 Em 2027, o valor de referência é a média mensal de 2026 corrigida pelo IPCA até o mês da apuração e acrescida de ==2%==.
->
-> 🔑 valor de referência · 2027 · IPCA · acréscimo de 2%
->
-> 🪤 A banca pode misturar o critério de 2027 com o aplicável a partir de 2028.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A correção vai até o mês da apuração.
->
-> - Letra B: Errada; A variação da arrecadação da CBS vale a partir de 2028.
->
-> - Letra C: Errada; Há acréscimo de 2% sobre o valor corrigido.
->
-> - Letra E: Errada; A variação do IPI serve para levar os valores a preços de 2026.
->
-> 💡 2027: média de 2026, IPCA e mais 2.
 >
 
 > **Pegadinha provável:** A banca pode trocar a média de 2026 pelo índice de dezembro ou pela média de 2022 a 2026.
@@ -30857,16 +18784,6 @@ II - no índice médio do ==IPCA== para 2026.
 > 🔑 atualização · periodicidade · anual · IPCA
 >
 > 🪤 A banca pode trocar o IPCA por um índice de arrecadação usado em outro contexto da mesma lei.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A atualização é anual, e não mensal.
->
-> - Letra B: Errada; O índice previsto para esse valor é o IPCA.
->
-> - Letra D: Errada; Não há previsão de atualização trimestral.
->
-> - Letra E: Errada; A arrecadação da CBS não é o parâmetro dessa atualização.
 >
 > 💡 Valor fixo em lei: uma vez por ano, IPCA.
 >
@@ -30980,56 +18897,7 @@ Dos Serviços de Educação
 >
 > 🪤 Confundir redução em 60% com redução a 60%.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A redução é em 60%, e não para 60%.
->
-> - Letra B: Errada; A redução alcança os dois tributos.
->
-> - Letra D: Errada; O percentual de redução é de 60%.
->
-> - Letra E: Errada; A norma menciona os alimentos para consumo humano sem essa restrição.
->
 > 💡 Reduz EM 60, sobram 40.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Entre as operações beneficiadas com redução de 60% das alíquotas do IBS e da CBS, observadas as definições e demais disposições aplicáveis, estão as realizadas com
->
-> - A) dispositivos de acessibilidade de uso geral por qualquer consumidor.
->
-> - B) produtos de higiene pessoal consumidos por famílias de qualquer renda.
->
-> - C) produtos agropecuários e florestais submetidos a industrialização.
->
-> - D) dispositivos de acessibilidade próprios para pessoas com deficiência.
->
-> - E) produções artísticas e audiovisuais estrangeiras exibidas no País.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 128** ▸ **IV** · LC 214/2025
->
-> 📌 A redução de 60% alcança os dispositivos de acessibilidade ==próprios para pessoas com deficiência==.
->
-> 🔑 acessibilidade · deficiência · redução de 60% · lista
->
-> 🪤 Ampliar o benefício suprimindo a qualificação do item da lista.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os dispositivos devem ser próprios para pessoas com deficiência.
->
-> - Letra B: Errada; Exige-se consumo majoritário por famílias de baixa renda.
->
-> - Letra C: Errada; A lista menciona os produtos in natura.
->
-> - Letra E: Errada; A lista menciona as produções nacionais.
->
-> 💡 Acessibilidade: tem que ser própria para PcD.
 >
 
 > **Pegadinha provável:** Confundir redução em 60% com redução a 60%.
@@ -31069,56 +18937,7 @@ II - a Contribuição Social sobre Bens e Serviços (CBS), de competência da Un
 >
 > 🪤 Incluir a União na competência do IBS.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A União não integra a competência compartilhada do IBS.
->
-> - Letra C: Errada; A competência da União refere-se à CBS.
->
-> - Letra D: Errada; Os Municípios participam da competência.
->
-> - Letra E: Errada; Os Estados participam da competência.
->
 > 💡 IBS é dos entes subnacionais.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A respeito da Contribuição Social sobre Bens e Serviços (CBS), é correto afirmar que se trata de tributo de competência
->
-> - A) compartilhada entre Estados, Municípios e Distrito Federal.
->
-> - B) compartilhada entre a União e o Distrito Federal.
->
-> - C) da União.
->
-> - D) compartilhada entre a União, os Estados e os Municípios.
->
-> - E) dos Estados e do Distrito Federal.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 1** ▸ **II** · LC 214/2025
->
-> 📌 A CBS é contribuição de competência ==da União==.
->
-> 🔑 CBS · União · contribuição social · competência
->
-> 🪤 Atribuir à CBS a competência compartilhada do IBS.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Essa é a competência do IBS.
->
-> - Letra B: Errada; A competência da CBS é apenas da União.
->
-> - Letra D: Errada; A CBS não é compartilhada.
->
-> - Letra E: Errada; A CBS pertence à União.
->
-> 💡 CBS é federal; IBS é dos demais entes.
 >
 
 > **Pegadinha provável:** Incluir a União na competência do IBS.
@@ -31158,16 +18977,6 @@ Dos Bens e Serviços de Uso ou Consumo Pessoal
 >
 > 🪤 Restringir o alcance só à apropriação ou só a um dos tributos.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A norma abrange a apropriação e também a utilização.
->
-> - Letra C: Errada; A norma alcança os dois tributos.
->
-> - Letra D: Errada; O alcance é o de todas as hipóteses previstas na lei complementar.
->
-> - Letra E: Errada; A norma não traz essa ressalva.
->
 > 💡 Todas: apropriar e utilizar, IBS e CBS.
 >
 
@@ -31203,16 +19012,6 @@ Dos Bens e Serviços de Uso ou Consumo Pessoal
 > 🔑 exportação · imunidade · bens · serviços
 >
 > 🪤 Excluir os serviços ou um dos tributos da imunidade.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A imunidade alcança bens e serviços.
->
-> - Letra C: Errada; A imunidade abrange também a CBS.
->
-> - Letra D: Errada; Trata-se de imunidade, não de redução.
->
-> - Letra E: Errada; A imunidade abrange também o IBS.
 >
 > 💡 Exportou bem ou serviço: imune aos dois.
 >
@@ -31258,75 +19057,12 @@ VI - outros recursos que lhe sejam destinados.” (NR)
 >
 > 🪤 Trocar o percentual ou afirmar que ele é a única fonte.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; 60% é percentual de redução de alíquotas, não de destinação.
->
-> - Letra B: Errada; A norma prevê também outros recursos.
->
-> - Letra C: Errada; O percentual é de 18%.
->
-> - Letra E: Errada; O percentual é de 18%.
->
 > 💡 Lei 7.998 recebe 18 da CBS.
 >
 
 > **Pegadinha provável:** Trocar o percentual ou afirmar que ele é a única fonte.
 
-**Art. 503 · LC 214**
-
-**Art. 503.** A Lei nº 9.432, de 8 de janeiro de 1997, passa a vigorar com as seguintes alterações: Produção de efeitos
-
-“Art. 11. ....................................................................................
-
-..........................................................................................................
-
-§ 9º-A. O disposto no § 9º não se aplica à Contribuição Social sobre Bens e Serviços - CBS.
-
-................................................................................................. ” (NR)
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> A alteração feita na lei de 8 de janeiro de 1997 (Lei nº 9.432) acrescentou ressalva segundo a qual determinada regra daquela lei
->
-> - A) não se aplica ao IBS.
->
-> - B) não se aplica ao IBS e à CBS.
->
-> - C) aplica-se somente à CBS.
->
-> - D) aplica-se à CBS com redução de 60%.
->
-> - E) não se aplica à CBS.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 503** · LC 214/2025
->
-> 📌 A ressalva incluída na Lei nº 9.432 estabelece que a regra nela indicada ==não se aplica à CBS==.
->
-> 🔑 Lei 9.432 · ressalva · CBS · não aplicação
->
-> 🪤 Estender a exclusão ao IBS.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A ressalva menciona a CBS.
->
-> - Letra B: Errada; A ressalva menciona apenas a CBS.
->
-> - Letra C: Errada; O texto afasta a aplicação à CBS.
->
-> - Letra D: Errada; Não há previsão de redução nessa ressalva.
->
-> 💡 Na 9.432, a ressalva é só da CBS.
->
-
-> **Pegadinha provável:** Estender a exclusão ao IBS.
-
+- **Art. 503 · LC 214** — A Lei nº 9.432, de 8 de janeiro de 1997, passa a vigorar com as seguintes alterações: Produção de efeitos “Art. 11. ..................................… (1 questão)
 **Palavras-chave:** redução de 60% · redução · créditos · apropriação · utilização · ibs e cbs · higiene pessoal · limpeza
 
 **O que a banca cobra**
@@ -31425,56 +19161,7 @@ VII - concursos de prognósticos e fantasy sport.
 >
 > 🪤 Estender a regra da embalagem às bebidas açucaradas.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A regra não menciona as bebidas açucaradas.
->
-> - Letra C: Errada; A regra abrange fumígenos e alcoólicas, não açucaradas.
->
-> - Letra D: Errada; Nenhuma dessas categorias é abrangida pela condição.
->
-> - Letra E: Errada; Os bens minerais não são abrangidos pela condição.
->
 > 💡 Embalagem primária: fumo e álcool, sem açúcar.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Para fins da regra do Imposto Seletivo aplicável a determinados bens, considera-se embalagem primária aquela
->
-> - A) em contato direto com o produto e destinada ao transporte entre estabelecimentos.
->
-> - B) sem contato direto com o produto e destinada ao consumidor final.
->
-> - C) em contato direto com o produto e destinada ao consumidor final.
->
-> - D) que agrupa várias unidades do produto e se destina ao comerciante varejista.
->
-> - E) em contato direto com o produto e destinada a posterior industrialização.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 409** ▸ **§ 2º** · LC 214/2025
->
-> 📌 Embalagem primária é a que está ==em contato direto com o produto== e é destinada ao consumidor final.
->
-> 🔑 embalagem primária · contato direto · consumidor final · conceito legal
->
-> 🪤 Trocar o consumidor final por transporte ou revenda.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A destinação exigida é ao consumidor final.
->
-> - Letra B: Errada; Exige-se contato direto com o produto.
->
-> - Letra D: Errada; A definição não trata de agrupamento nem de destino ao varejista.
->
-> - Letra E: Errada; O destino é o consumidor final, não nova industrialização.
->
-> 💡 Primária: toca o produto e vai ao consumidor.
 >
 
 > **Pegadinha provável:** Estender a regra da embalagem às bebidas açucaradas.
@@ -31548,56 +19235,7 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo cont
 >
 > 🪤 Trocar lei complementar por lei ordinária ou deslocar a competência para outro ente.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A Constituição exige lei complementar.
->
-> - Letra C: Errada; A competência é da União.
->
-> - Letra D: Errada; O imposto integra a competência federal, não a municipal.
->
-> - Letra E: Errada; A instituição se dá nos termos de lei complementar, não por ato do Executivo.
->
 > 💡 Seletivo: União + Complementar.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A Constituição faculta ao Poder Executivo, atendidas as condições e os limites estabelecidos em lei, alterar as alíquotas de determinados impostos federais. Na enumeração constitucional dessa faculdade, estão incluídos os impostos sobre
->
-> - A) importação, exportação, produtos industrializados e bens prejudiciais à saúde ou ao meio ambiente.
->
-> - B) importação, exportação, renda e operações de crédito, câmbio, seguro ou títulos.
->
-> - C) importação, produtos industrializados, propriedade territorial rural e bens prejudiciais à saúde.
->
-> - D) importação, exportação, produtos industrializados e operações de crédito, câmbio, seguro ou títulos.
->
-> - E) exportação, produtos industrializados, grandes fortunas e operações de crédito, câmbio ou seguro.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 153** ▸ **§ 1º** · CF/88
->
-> 📌 A faculdade de o Executivo alterar alíquotas alcança os impostos de importação, exportação, produtos industrializados e operações financeiras, ==sem menção ao Imposto Seletivo==.
->
-> 🔑 Poder Executivo · alíquotas · enumeração constitucional · extrafiscalidade
->
-> 🪤 Incluir o Imposto Seletivo na lista por causa de sua finalidade extrafiscal.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O imposto sobre bens prejudiciais não consta da enumeração.
->
-> - Letra B: Errada; O imposto sobre a renda não está incluído; o de produtos industrializados está.
->
-> - Letra C: Errada; O imposto rural e o sobre bens prejudiciais não integram a lista.
->
-> - Letra E: Errada; O imposto sobre grandes fortunas não está na enumeração.
->
-> 💡 Executivo mexe em II, IE, IPI e IOF; o Seletivo não está na lista.
 >
 
 > **Pegadinha provável:** Trocar lei complementar por lei ordinária ou deslocar a competência para outro ente.
@@ -31641,56 +19279,7 @@ DA BASE DE CÁLCULO
 >
 > 🪤 Parear um item excluído com outro que é tributado.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Bens minerais estão entre as categorias sujeitas ao imposto.
->
-> - Letra C: Errada; Concursos de prognósticos estão entre as categorias sujeitas ao imposto.
->
-> - Letra D: Errada; O carvão mineral é alcançado pelo imposto.
->
-> - Letra E: Errada; Veículos estão entre as categorias sujeitas ao imposto.
->
 > 💡 Luz e telefone ficam fora do Seletivo.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Determinado serviço teve sua alíquota reduzida com base na autorização específica de redução prevista na Emenda Constitucional nº 132, de 2023. Em relação ao Imposto Seletivo, esse serviço
->
-> - A) sujeita-se ao imposto com redução de alíquota na mesma proporção.
->
-> - B) sujeita-se ao imposto, com direito a crédito correspondente à redução.
->
-> - C) sujeita-se ao imposto integralmente, pois a redução não o alcança.
->
-> - D) sujeita-se ao imposto apenas quando for importado do exterior.
->
-> - E) não se sujeita à incidência do imposto.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 413** ▸ **III** · LC 214/2025
->
-> 📌 O Imposto Seletivo ==não incide== sobre bens e serviços com alíquotas reduzidas nos termos autorizados pela Emenda Constitucional nº 132.
->
-> 🔑 não incidência · alíquota reduzida · EC 132 · serviços
->
-> 🪤 Afirmar que há apenas redução proporcional do Imposto Seletivo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A lei estabelece não incidência, e não redução proporcional.
->
-> - Letra B: Errada; Não há incidência, e o imposto veda créditos.
->
-> - Letra C: Errada; A redução prevista na emenda afasta a incidência do imposto.
->
-> - Letra D: Errada; A não incidência não traz exceção para a importação.
->
-> 💡 Reduzido pela EC 132, Seletivo zero de incidência.
 >
 
 > **Pegadinha provável:** Parear um item excluído com outro que é tributado.
@@ -31725,16 +19314,6 @@ DA BASE DE CÁLCULO
 > 🔑 incidência única · vedação de crédito · monofasia · cadeia produtiva
 >
 > 🪤 Aplicar ao Imposto Seletivo a não cumulatividade própria do IPI.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; É vedado qualquer aproveitamento de crédito com operações anteriores.
->
-> - Letra B: Errada; Também é vedada a geração de créditos para operações posteriores.
->
-> - Letra C: Errada; A vedação é total, sem aproveitamento parcial.
->
-> - Letra E: Errada; A lei não prevê exceção por categoria.
 >
 > 💡 Seletivo bate uma vez: sem crédito para trás nem para a frente.
 >
@@ -31859,56 +19438,7 @@ b) ==leilão judicial==.
 >
 > 🪤 A banca troca a primeira ocorrência pela última ou considera apenas o pagamento.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A lei adota a primeira das ocorrências, e não a última.
->
-> - Letra C: Errada; A exigibilidade anterior ao pagamento já basta para o fato gerador.
->
-> - Letra D: Errada; Não se aguarda o fim do contrato nas operações continuadas.
->
-> - Letra E: Errada; Não há previsão de apuração anual proporcional como momento do fato gerador.
->
 > 💡 Venceu ou pagou: o que chegar antes.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma sociedade empresária arrematou mercadorias em leilão judicial. Quanto ao IBS e à CBS, o fornecimento considera-se ocorrido no momento
->
-> - A) da aquisição do bem pelo arrematante.
->
-> - B) da publicação do edital do leilão.
->
-> - C) da apreensão do bem que será levado a leilão.
->
-> - D) do início do transporte do bem arrematado.
->
-> - E) do término do processo judicial que originou o leilão.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 10** ▸ **§ 1º** ▸ **V** · LC 214/2025
->
-> 📌 No leilão judicial, o fornecimento considera-se ocorrido no momento da ==aquisição do bem==.
->
-> 🔑 leilão judicial · arrematação · aquisição · fornecimento
->
-> 🪤 A banca sugere marcos processuais, como edital ou fim do processo, no lugar da aquisição.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A publicação do edital não é o marco previsto para essa hipótese.
->
-> - Letra C: Errada; A apreensão não marca o fornecimento, que se dá na aquisição.
->
-> - Letra D: Errada; O início do transporte é critério próprio do serviço de transporte iniciado no País.
->
-> - Letra E: Errada; O encerramento do processo não é o critério definido.
->
-> 💡 Bateu o martelo, adquiriu: nasceu o fato gerador.
 >
 
 > **Pegadinha provável:** A banca troca a primeira ocorrência pela última ou considera apenas o pagamento.
@@ -31966,56 +19496,7 @@ Disposições Gerais
 >
 > 🪤 A banca transporta para a locação o critério da celebração do ato, próprio de outras operações imobiliárias.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A celebração do ato não é o critério adotado para a locação.
->
-> - Letra B: Errada; A entrega das chaves não é o marco previsto.
->
-> - Letra C: Errada; Os tributos são devidos em cada pagamento, sem aguardar o fim do contrato.
->
-> - Letra D: Errada; Não há previsão de fato gerador anual na locação.
->
 > 💡 Aluguel pagou, tributo nasceu.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma incorporadora firma com um cliente um instrumento de promessa para a venda de um apartamento, ficando a escritura definitiva para momento posterior. Para fins de IBS e CBS, é correto afirmar que
->
-> - A) a alienação somente se configura com a lavratura da escritura definitiva.
->
-> - B) a alienação somente se configura com a quitação integral do preço.
->
-> - C) a celebração do contrato por instrumento de promessa já se considera alienação.
->
-> - D) a alienação somente se configura com a entrega das chaves ao cliente.
->
-> - E) o fato gerador segue a regra da construção civil, no momento do fornecimento.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 254** ▸ **§ 1º** · LC 214/2025
->
-> 📌 Considera-se alienação a celebração do contrato, ==ainda que mediante instrumento de promessa==.
->
-> 🔑 alienação · bem imóvel · promessa · contrato
->
-> 🪤 A banca condiciona o fato gerador à escritura, à quitação ou à entrega das chaves.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A promessa já é suficiente para caracterizar a alienação.
->
-> - Letra B: Errada; A lei não exige quitação integral para haver alienação.
->
-> - Letra D: Errada; A entrega das chaves não é condição para a alienação.
->
-> - Letra E: Errada; A venda do imóvel é alienação, e não serviço de construção civil.
->
-> 💡 Prometeu vender por escrito, para o IBS já alienou.
 >
 
 > **Pegadinha provável:** A banca transporta para a locação o critério da celebração do ato, próprio de outras operações imobiliárias.
@@ -32068,16 +19549,6 @@ DA NÃO INCIDÊNCIA
 > 🔑 Imposto Seletivo · fabricante · ativo imobilizado · incorporação
 >
 > 🪤 A banca induz a crer que sem venda não há fato gerador.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A incorporação ao ativo pelo fabricante é hipótese expressa de fato gerador.
->
-> - Letra C: Errada; Não se aguarda a revenda, pois a incorporação já marca o fato gerador.
->
-> - Letra D: Errada; O fim da fabricação não é o marco previsto para a hipótese.
->
-> - Letra E: Errada; A depreciação não tem relevância para definir o momento.
 >
 > 💡 Fabricou e ficou com o bem: o Seletivo fica junto.
 >
@@ -32135,16 +19606,6 @@ Do Local da Importação de Bens Materiais
 >
 > 🪤 A banca aplica aos bens não declarados o critério da liberação no despacho para consumo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Essa regra vale para bens levados a despacho, e não para os não declarados.
->
-> - Letra B: Errada; O embarque no exterior não é critério previsto.
->
-> - Letra C: Errada; A revenda não define o fato gerador da importação.
->
-> - Letra E: Errada; O pagamento ao exportador não é o marco previsto.
->
 > 💡 Não declarou, o marco é o lançamento.
 >
 
@@ -32182,16 +19643,6 @@ Parágrafo único. Para efeitos do disposto no caput deste artigo, presumem-se e
 > 🔑 extravio · presunção de entrada · malas · remessas postais
 >
 > 🪤 A banca substitui as exceções por regimes aduaneiros ou tipos de carga.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A exceção prevista não menciona admissão temporária nem trânsito.
->
-> - Letra C: Errada; Não há exceção para granel ou contêineres.
->
-> - Letra D: Errada; A exceção não se define pela natureza do importador.
->
-> - Letra E: Errada; Não há exceção baseada na natureza ou destinação do bem.
 >
 > 💡 Mala e correio escapam da presunção.
 >
@@ -32289,56 +19740,7 @@ V - o fornecedor do serviço, ainda que residente ou domiciliado no exterior, na
 >
 > 🪤 A banca pode deslocar o momento para a revenda interna ou trocar o importador pelo fabricante estrangeiro.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; na entrada de bem estrangeiro, o contribuinte indicado é o importador.
->
-> - Letra B: Errada; a condição surge na entrada do bem, não na revenda.
->
-> - Letra C: Errada; o adquirente interno não é apontado como contribuinte na importação.
->
-> - Letra E: Errada; o momento está certo, mas o sujeito é o importador.
->
 > 💡 Importou e entrou: o importador pagou.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> No campo das atividades extrativas alcançadas pelo Imposto Seletivo, é contribuinte do imposto o
->
-> - A) adquirente do produto que recebe o bem extraído.
->
-> - B) proprietário do solo em que ocorre a extração.
->
-> - C) transportador que retira o produto do local extraído.
->
-> - D) beneficiador que primeiro industrializa o produto extraído.
->
-> - E) produtor-extrativista que realiza a extração.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 424** ▸ **IV** · LC 214/2025
->
-> 📌 É contribuinte do Imposto Seletivo o produtor-extrativista ==que realiza a extração==.
->
-> 🔑 produtor-extrativista · extração · contribuinte · Imposto Seletivo
->
-> 🪤 A banca pode transferir a condição ao adquirente ou ao dono do solo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o contribuinte é quem extrai, não quem adquire.
->
-> - Letra B: Errada; a propriedade do solo não é o critério legal.
->
-> - Letra C: Errada; transportar não se confunde com realizar a extração.
->
-> - Letra D: Errada; a lei se refere a quem realiza a extração.
->
-> 💡 Extraiu, assumiu.
 >
 
 > **Pegadinha provável:** A banca pode deslocar o momento para a revenda interna ou trocar o importador pelo fabricante estrangeiro.
@@ -32382,56 +19784,7 @@ DA PENA DE PERDIMENTO
 >
 > 🪤 A banca pode trocar o fato gerador pela data da constatação ou da notificação.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a data de referência não depende de notificação.
->
-> - Letra B: Errada; o lançamento não define a data em que se considera devido.
->
-> - Letra C: Errada; a referência é o fato gerador, não a constatação posterior.
->
-> - Letra E: Errada; o pagamento não fixa quando o imposto é devido.
->
 > 💡 A dívida volta no tempo: vale o fato gerador.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Nas hipóteses legais em que o Imposto Seletivo não pago no fornecimento de bens para empresa comercial exportadora deva ser recolhido, a responsabilidade pelo recolhimento é
->
-> - A) do fabricante que forneceu os bens para a empresa comercial exportadora.
->
-> - B) da empresa comercial exportadora que figurou como destinatária do fornecimento.
->
-> - C) do transportador encarregado de levar os bens até o local de embarque.
->
-> - D) do adquirente situado no exterior a quem os bens seriam destinados.
->
-> - E) do despachante aduaneiro que atuou na operação de exportação dos bens.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 427** · LC 214/2025
->
-> 📌 O Imposto Seletivo não pago no fornecimento para empresa comercial exportadora, nas hipóteses legais, é de responsabilidade ==da própria empresa comercial exportadora==.
->
-> 🔑 comercial exportadora · responsável · recolhimento · fornecimento
->
-> 🪤 A banca tende a manter a cobrança no fabricante fornecedor.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a responsabilidade é atribuída a quem recebeu os bens para exportação.
->
-> - Letra C: Errada; o transportador não é indicado como responsável.
->
-> - Letra D: Errada; o destinatário estrangeiro não é o responsável previsto.
->
-> - Letra E: Errada; o despachante não é apontado como responsável.
->
-> 💡 Comprou para exportar e a condição falhou: a exportadora responde.
 >
 
 > **Pegadinha provável:** A banca pode trocar o fato gerador pela data da constatação ou da notificação.
@@ -32489,56 +19842,7 @@ IV - nos arts. 72, 73 e 74 desta Lei Complementar, em relação à sujeição pa
 >
 > 🪤 A banca tende a trocar o registro da declaração pelo desembaraço aduaneiro.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o momento de pagamento é o registro da declaração.
->
-> - Letra B: Errada; o pagamento na importação não é adiado para a revenda.
->
-> - Letra C: Errada; o embarque no exterior não é o marco de pagamento.
->
-> - Letra D: Errada; não há prazo mensal posterior para a importação.
->
 > 💡 Registrou a DI, pagou o IS.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um contribuinte importa bem sujeito ao Imposto Seletivo sob admissão temporária para utilização econômica no País. Nesse caso, a suspensão do pagamento do imposto será
->
-> - A) total, devendo o imposto ser pago apenas se o bem não retornar ao exterior ao fim do regime.
->
-> - B) parcial, devendo o imposto ser pago proporcionalmente à receita obtida com o uso do bem no País.
->
-> - C) parcial, devendo o imposto ser pago proporcionalmente ao tempo de permanência do bem no País.
->
-> - D) inexistente, devendo o imposto ser pago integralmente no registro da declaração de importação.
->
-> - E) parcial, devendo ser pago metade do imposto na entrada do bem e metade na sua saída do País.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 434** ▸ **§ 6º** · LC 214/2025
->
-> 📌 Na admissão temporária para utilização econômica, a suspensão do Imposto Seletivo é parcial, com pagamento ==proporcional ao tempo de permanência dos bens no País==.
->
-> 🔑 admissão temporária · utilização econômica · suspensão parcial · permanência
->
-> 🪤 A banca pode apresentar a suspensão como total ou mudar o critério de proporcionalidade.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; para utilização econômica, a suspensão é apenas parcial.
->
-> - Letra B: Errada; o critério é o tempo de permanência, não a receita.
->
-> - Letra D: Errada; há suspensão, ainda que parcial.
->
-> - Letra E: Errada; não há divisão fixa em metades.
->
-> 💡 Usou para lucrar, paga pelo tempo que ficar.
 >
 
 > **Pegadinha provável:** A banca tende a trocar o registro da declaração pelo desembaraço aduaneiro.
@@ -32652,56 +19956,7 @@ VI - o ==valor de mercado== do bem, nas demais hipóteses. (Incluído pela Lei C
 >
 > 🪤 A banca mistura o valor de referência com o valor de arremate e o valor contábil.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Na arrematação, a base é o valor de arremate.
->
-> - Letra B: Errada; Na incorporação ao ativo imobilizado, a base é o valor contábil.
->
-> - Letra D: Errada; Na comercialização em geral, a base é o valor de venda.
->
-> - Letra E: Errada; Nessa hipótese, a base é a própria receita da entidade promotora.
->
 > 💡 Referência: de graça ou consumo, minério e fumo.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Nas hipóteses em que a lei complementar prevê a aplicação de alíquotas específicas do Imposto Seletivo, a base de cálculo é
->
-> - A) o valor de venda praticado na operação.
->
-> - B) aquela expressa em unidade de medida.
->
-> - C) o valor de referência definido pelo Poder Executivo.
->
-> - D) o valor de mercado em operações comparáveis.
->
-> - E) a receita própria da entidade que promove a atividade.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 414** ▸ **§ 1º** · LC 214/2025
->
-> 📌 Quando a alíquota do Imposto Seletivo é específica, a base de cálculo é a ==expressa em unidade de medida==.
->
-> 🔑 Imposto Seletivo · alíquota específica · unidade de medida · base de cálculo
->
-> 🪤 Manter o valor da operação como base mesmo havendo alíquota específica.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O valor monetário da venda não é a base quando a alíquota é específica.
->
-> - Letra C: Errada; O valor de referência é grandeza monetária, e não unidade de medida.
->
-> - Letra D: Errada; Esse parâmetro serve à comercialização entre partes relacionadas com alíquota ad valorem.
->
-> - Letra E: Errada; A receita própria é base de uma hipótese particular, sem relação com alíquota específica.
->
-> 💡 Alíquota específica mede quantidade, não preço.
 >
 
 > **Pegadinha provável:** A banca mistura o valor de referência com o valor de arremate e o valor contábil.
@@ -32753,56 +20008,7 @@ II - Imposto sobre Serviços de Qualquer Natureza (ISS), previsto no inciso III 
 >
 > 🪤 Alterar o ano limite ou afirmar que o imposto integra a própria base.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Nesse período, os dois impostos são excluídos da base.
->
-> - Letra B: Errada; O prazo vai até 2032 e alcança também o ISS.
->
-> - Letra D: Errada; Tanto o IBS quanto a CBS ficam fora da base.
->
-> - Letra E: Errada; O próprio Imposto Seletivo não integra a sua base.
->
 > 💡 IS não carrega IBS, CBS nem ele mesmo; ICMS e ISS ficam fora até 2032.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Para que uma parcela redutora do preço seja considerada desconto incondicional e, assim, não integre a base de cálculo do Imposto Seletivo, ela deve
->
-> - A) constar de contrato entre as partes e depender de evento posterior certo.
->
-> - B) constar do respectivo documento fiscal e não depender de evento posterior.
->
-> - C) constar do respectivo documento fiscal, ainda que dependa de evento posterior.
->
-> - D) ser concedida após a emissão do documento fiscal, sem depender de condição.
->
-> - E) ser autorizada previamente pelo fisco e escriturada na contabilidade do vendedor.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 417** ▸ **§ 1º** · LC 214/2025
->
-> 📌 Desconto incondicional é a parcela redutora do preço que ==conste do documento fiscal e não dependa de evento posterior==.
->
-> 🔑 desconto incondicional · documento fiscal · evento posterior · exclusão da base
->
-> 🪤 Aceitar desconto condicionado a evento futuro só porque está na nota.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Exige-se registro no documento fiscal e independência de evento posterior.
->
-> - Letra C: Errada; A dependência de evento posterior descaracteriza o desconto incondicional.
->
-> - Letra D: Errada; A parcela deve constar do próprio documento fiscal.
->
-> - Letra E: Errada; A norma não exige autorização prévia nem se contenta com a escrituração.
->
-> 💡 Incondicional: está na nota e não espera nada.
 >
 
 > **Pegadinha provável:** Alterar o ano limite ou afirmar que o imposto integra a própria base.
@@ -32839,16 +20045,6 @@ Parágrafo único. Para fins do disposto no caput, consideram-se partes relacion
 > 🔑 partes relacionadas · valor de mercado · ad valorem · operações comparáveis
 >
 > 🪤 Esquecer que o piso exige alíquota ad valorem e ausência de valor de referência.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O piso é o valor de mercado, e não o custo de produção.
->
-> - Letra B: Errada; A norma não adota o preço de revenda da adquirente.
->
-> - Letra C: Errada; Há um piso correspondente ao valor de mercado.
->
-> - Letra E: Errada; O valor contábil não é o piso nas operações entre partes relacionadas.
 >
 > 💡 Parente não ganha preço abaixo do mercado.
 >
@@ -32936,56 +20132,7 @@ A ==apuração== do IBS e da CBS consolida as operações de todos os estabeleci
 >
 > 🪤 A banca pode trocar a lei complementar pelo regulamento como fonte das exceções.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A ressalva exige previsão expressa na própria Lei Complementar.
->
-> - Letra B: Errada; Não há previsão de exceção por vontade do contribuinte.
->
-> - Letra C: Errada; Os regimes diferenciados estão, em regra, incluídos na consolidação.
->
-> - Letra E: Errada; Os regimes específicos também são incluídos, e a exceção não se presume.
->
 > 💡 Exceção à consolidação: só expressa e na própria lei.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em relação ao pagamento do IBS e da CBS e ao pedido de ressarcimento por contribuinte com diversos estabelecimentos, assinale a afirmativa correta.
->
-> - A) O pagamento será centralizado, mas o ressarcimento será pedido por cada estabelecimento.
->
-> - B) O pagamento e o pedido de ressarcimento serão centralizados em um único estabelecimento.
->
-> - C) O ressarcimento será centralizado, mas o pagamento será feito por cada estabelecimento.
->
-> - D) O pagamento e o ressarcimento serão descentralizados, observado o local de cada operação.
->
-> - E) O pagamento e o ressarcimento poderão ser centralizados, a critério do contribuinte.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 42** ▸ **§ 1º** · LC 214/2025
->
-> 📌 O pagamento do IBS e da CBS e o pedido de ressarcimento são ==centralizados em um único estabelecimento==.
->
-> 🔑 pagamento · ressarcimento · centralização · estabelecimento único
->
-> 🪤 A banca pode centralizar só o pagamento e deixar o ressarcimento por filial, ou o inverso.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A centralização alcança também o pedido de ressarcimento.
->
-> - Letra C: Errada; A centralização alcança também o pagamento.
->
-> - Letra D: Errada; A norma determina centralização, e não descentralização.
->
-> - Letra E: Errada; A centralização é obrigatória, pois a norma não a trata como faculdade.
->
-> 💡 Pagar e ressarcir: um só endereço.
 >
 
 > **Pegadinha provável:** A banca pode trocar a lei complementar pelo regulamento como fonte das exceções.
@@ -33025,56 +20172,7 @@ II - a data de ==vencimento== dos tributos.
 >
 > 🪤 A banca pode dividir as duas matérias entre fontes normativas diferentes.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O vencimento também é definido pelo regulamento.
->
-> - Letra B: Errada; O prazo para concluir a apuração também cabe ao regulamento.
->
-> - Letra C: Errada; A norma não remete o vencimento a lei ordinária.
->
-> - Letra D: Errada; A norma não remete o prazo de apuração a lei ordinária.
->
 > 💡 Prazo e vencimento: regulamento.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um contribuinte deseja saber onde será fixada a data de vencimento do IBS e da CBS apurados. De acordo com a Lei Complementar, essa data
->
-> - A) será escolhida pelo contribuinte no momento em que concluir a sua apuração.
->
-> - B) será definida por lei ordinária de cada ente, de modo independente para cada tributo.
->
-> - C) está fixada na Lei Complementar, cabendo ao regulamento apenas o prazo de apuração.
->
-> - D) será estabelecida pelo regulamento, assim como o prazo para concluir a apuração.
->
-> - E) será definida pelo estabelecimento centralizador, observado o prazo de apuração.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 44** ▸ **II** · LC 214/2025
->
-> 📌 A data de vencimento do IBS e da CBS é estabelecida ==pelo regulamento==.
->
-> 🔑 vencimento · regulamento · IBS · CBS
->
-> 🪤 A banca pode afirmar que a data de vencimento já consta da própria Lei Complementar.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O vencimento não é escolhido pelo contribuinte.
->
-> - Letra B: Errada; A norma atribui a definição ao regulamento, e não a leis ordinárias.
->
-> - Letra C: Errada; A Lei Complementar não fixa a data e a remete ao regulamento.
->
-> - Letra E: Errada; A centralização do pagamento não confere poder para fixar o vencimento.
->
-> 💡 Quando vence? Veja o regulamento.
 >
 
 > **Pegadinha provável:** A banca pode dividir as duas matérias entre fontes normativas diferentes.
@@ -33114,56 +20212,7 @@ II - a data de ==vencimento==.
 >
 > 🪤 A banca pode trocar a periodicidade ou dizer que ela será definida em regulamento.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; O período é mensal, e não quinzenal.
->
-> - Letra C: Errada; O período é mensal, e não trimestral.
->
-> - Letra D: Errada; O período não é decendial nem fica a critério do regulamento.
->
-> - Letra E: Errada; A norma fixa período mensal e não trata de antecipações.
->
 > 💡 Seletivo se apura mês a mês.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um Auditor-Fiscal é consultado sobre quais aspectos da apuração do Imposto Seletivo a Lei Complementar deixou a cargo do regulamento. A resposta correta é:
->
-> - A) O período de apuração e a data de vencimento do imposto.
->
-> - B) O prazo para conclusão da apuração e a data de vencimento do imposto.
->
-> - C) O período de apuração e o prazo para a sua conclusão.
->
-> - D) O prazo para conclusão da apuração, mas não a data de vencimento.
->
-> - E) A data de vencimento, mas não o prazo para conclusão da apuração.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 430** · LC 214/2025
->
-> 📌 No Imposto Seletivo, o período é mensal por lei, e o regulamento fixa o ==prazo para conclusão da apuração e a data de vencimento==.
->
-> 🔑 Imposto Seletivo · regulamento · vencimento · conclusão da apuração
->
-> 🪤 A banca inclui o período de apuração entre as matérias delegadas ao regulamento.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O período já é fixado como mensal pela própria Lei Complementar.
->
-> - Letra C: Errada; O período não foi delegado, pois já está definido como mensal.
->
-> - Letra D: Errada; A data de vencimento também cabe ao regulamento.
->
-> - Letra E: Errada; O prazo de conclusão também cabe ao regulamento.
->
-> 💡 Mês na lei; prazo e vencimento no regulamento.
 >
 
 > **Pegadinha provável:** A banca pode trocar a periodicidade ou dizer que ela será definida em regulamento.
@@ -33200,16 +20249,6 @@ DO ==PAGAMENTO==
 > 🔑 Imposto Seletivo · consolidação · estabelecimentos · apuração
 >
 > 🪤 A banca pode supor que o Imposto Seletivo, ao contrário do IBS e da CBS, é apurado por estabelecimento.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma exige a consolidação das operações de todos os estabelecimentos.
->
-> - Letra B: Errada; Não há limitação da consolidação por Estado.
->
-> - Letra D: Errada; A consolidação abrange todos os estabelecimentos, sem distinção de natureza.
->
-> - Letra E: Errada; A consolidação é obrigatória e total, sem escolha do contribuinte.
 >
 > 💡 Seletivo também junta todas as filiais.
 >
@@ -33288,81 +20327,34 @@ II - no caso de ==empresa de pequeno porte==, aufira, em cada ano-calendário, =
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — FGV / 2025**
+> **Como já foi cobrado — CEBRASPE / 2025**
 >
-> De acordo com a Lei Complementar nº 123, de 14 de dezembro de 2006, que institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte, os limites de receita bruta anual para fins de enquadramento são informações essenciais para a atuação do contador. Considerando o que a lei estabelece sobre a definição de Microempresa (ME) e Empresa de Pequeno Porte (EPP), assinale a afirmativa correta.
+> À luz das disposições da Lei Complementar n.⁰ 123/2006, acerca das microempresas (ME) e empresas de pequeno porte (EPP), assinale a opção correta.
 >
-> - A) Uma Microempresa (ME) aufere, em cada ano-calendário, receita bruta igual ou inferior a R$ 120.000,00, e uma Empresa de Pequeno Porte (EPP) aufere receita bruta superior a R$ 120.000,00 e igual ou inferior a R$ 1.200.000,00.
+> - A) Representante, no Brasil, de pessoa jurídica com sede no exterior não poderá beneficiar-se do tratamento jurídico diferenciado previsto na referida lei, mesmo que cumpridas as exigências previstas para tanto.
 >
-> - B) Uma Microempresa (ME) aufere, em cada ano-calendário, receita bruta igual ou inferior a R$ 360.000,00, e uma Empresa de Pequeno Porte (EPP) aufere receita bruta superior a R$ 360.000,00 e igual ou inferior a R$ 4.800.000,00.
+> - B) Pessoa jurídica constituída sob a forma de cooperativa de crédito poderá beneficiar-se do tratamento jurídico diferenciado previsto na referida lei.
 >
-> - C) Uma Microempresa (ME) aufere, em cada ano-calendário, receita bruta igual ou inferior a R$ 81.000,00, e uma Empresa de Pequeno Porte (EPP) aufere receita bruta superior a R$ 81.000,00 e igual ou inferior a R$ 4.800.000,00.
+> - C) O cumprimento de obrigações trabalhistas e previdenciárias acessórias não é objeto das normas gerais relativas ao tratamento diferenciado e favorecido previsto na referida lei.
 >
-> - D) Os limites de receita bruta para ME e EPP são fixados anualmente por decreto do Comitê Gestor do Simples Nacional.
+> - D) Por não serem consideradas ME nem EPP, as sociedades simples não se beneficiam do tratamento diferenciado e favorecido concedido àquelas empresas pela referida lei.
 >
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 3º** ▸ **I** e **II** · LC 123/2006
->
-> 📌 Microempresa fatura até ==R$ 360.000,00== e a de pequeno porte vai até ==R$ 4.800.000,00==, e não ~~até R$ 1.200.000,00~~.
->
-> 🔑 Microempresa · Empresa de Pequeno Porte · receita bruta · ano-calendário
->
-> 🪤 Os R$ 81.000,00 são o teto geral do MEI, e não o da microempresa.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; os valores de 120 mil e 1,2 milhão não são os limites vigentes.
->
-> - Letra C: Errada; 81 mil é o teto geral do MEI, não o da microempresa.
->
-> - Letra D: Errada; os limites estão fixados na própria lei complementar, não em decreto anual.
->
-> 💡 ME: 360 mil. EPP: 4,8 milhões.
->
-
-> **Como já foi cobrado — FGV / 2023**
->
-> O SIMPLES Nacional, instituído pela Lei Complementar 123/ 2006, visa a ajudar na formalização das micro e pequenas empresas, mas não é uma opção para todas que tenham receitas inferiores aos limites legais. Podem aderir ao SIMPLES
->
-> - A) As cooperativas de consumo.
->
-> - B) As empresas cujos titulares ou sócios guardem, cumulativamente, com o contratante do serviço, relação de pessoalidade, subordinação e habitualidade.
->
-> - C) As empresas que participem do capital de outra pessoa jurídica.
->
-> - D) As empresas que sejam filiais no país de pessoas jurídicas com sede no exterior.
->
-> - E) As empresas que sejam agências no país de pessoas jurídicas com sede no exterior.
+> - E) Para se beneficiarem do tratamento diferenciado e favorecido previsto na referida lei, as empresas de pequeno porte devem auferir, em cada ano-calendário, lucro líquido superior a R$ 360.000,00 e igual ou inferior a R$ 4.800.000,00.
 >
 > **Gabarito:** A
 >
 > **Resolução**
 >
-> ⚖️ **Art. 3º** ▸ **§ 4º** ▸ **VI** · LC 123/2006
+> ⚖️ **Art. 3** ▸ **§ 4º** · LC 123/2006
 >
-> 📌 As ==cooperativas de consumo== são a exceção que ==pode aderir== ao Simples, e não ~~filiais de empresa estrangeira~~.
+> 📌 Vedado o tratamento diferenciado ao ==representante== no Brasil de pessoa jurídica com sede no exterior, mesmo cumpridas as demais exigências, e não ~~lucro líquido~~ como critério.
 >
-> 🔑 cooperativas de consumo · SIMPLES · limites legais
+> 🔑 representante · pessoa jurídica com sede no exterior · tratamento jurídico diferenciado · cooperativa de crédito
 >
-> 🪤 A vedação alcança as cooperativas em geral, mas ressalva justamente as de consumo.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; pessoalidade, subordinação e habitualidade com o contratante revelam vínculo de emprego disfarçado e impedem a opção.
->
-> - Letra C: Errada; participar do capital de outra pessoa jurídica é causa de vedação.
->
-> - Letra D: Errada; filial de pessoa jurídica sediada no exterior não pode ser beneficiada.
->
-> - Letra E: Errada; agência de empresa estrangeira no país também é vedada.
->
-> 💡 Cooperativa de consumo: pode.
+> 🪤 Cooperativa de crédito parece permitida, mas a forma de cooperativa, salvo as de consumo, é vedada.
 >
 
-> **Pegadinha provável:** Os R$ 81.000,00 são o teto geral do MEI, e não o da microempresa.
+> **Pegadinha provável:** Cooperativa de crédito parece permitida, mas a forma de cooperativa, salvo as de consumo, é vedada.
 
 **Art. 2 · LC 123**
 
@@ -33453,16 +20445,6 @@ b) até o último dia útil do mês de janeiro do ano-calendário subsequente, n
 >
 > 🪤 O percentual que antecipa a exclusão é de 20%, e não de 10%.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o excesso não passou de 20%, e o parâmetro de 10% não se aplica.
->
-> - Letra B: Errada; não existe prazo para readequar a receita já auferida.
->
-> - Letra D: Errada; ultrapassado o limite, a consequência é a exclusão, e não novas alíquotas.
->
-> - Letra E: Errada; vender só no mercado interno não afasta a exclusão por excesso de receita.
->
 > 💡 Até 20%: ano seguinte. Acima de 20%: mês seguinte.
 >
 
@@ -33514,16 +20496,6 @@ III - PD: parcela a deduzir constante dos Anexos I a V desta Lei Complementar, (
 > ⚠️ A lei é mais rígida que a alternativa: o MEI não pode participar de nenhuma outra empresa como titular, sócio ou administrador.
 >
 > 🪤 A expressão “mais de uma empresa” é imprecisa, mas essa é a única opção compatível com a vedação legal.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; só as atividades autorizadas pelo Comitê Gestor permitem o enquadramento.
->
-> - Letra B: Errada; o limite do MEI é de receita bruta anual, não de salários mínimos por mês.
->
-> - Letra C: Errada; o MEI não pode ser sócio de outra empresa, qualquer que seja a remuneração.
->
-> - Letra D: Errada; o MEI só pode ter um empregado.
 >
 > 💡 MEI: um negócio só.
 >
@@ -33583,67 +20555,12 @@ X - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar
 >
 > 🪤 Abrange impostos e contribuições, mas nunca taxas.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; taxas não integram o recolhimento unificado, e o ISS municipal é abrangido.
->
-> - Letra B: Errada; taxas, federais ou estaduais, ficam fora do regime.
->
-> - Letra C: Errada; o ISS, imposto municipal, também é abrangido pelo regime.
->
-> - Letra D: Errada; as contribuições federais também são abrangidas pelo recolhimento unificado.
->
 > 💡 DAS: tributos sim, taxas não.
 >
 
 > **Pegadinha provável:** Abrange impostos e contribuições, mas nunca taxas.
 
-**Art. 31 · LC 123**
-
-**Art. 31.** A ==exclusão== das microempresas ou das empresas de pequeno porte do ==Simples Nacional== produzirá efeitos:
-
-I - na hipótese do inciso I do caput do art. 30 desta Lei Complementar, a partir de 1º de janeiro do ano-calendário subsequente, ressalvado o disposto no § 4º deste artigo;
-
-II - na hipótese do inciso II do caput do art. 30 desta Lei Complementar, a partir do mês seguinte da ocorrência da situação impeditiva;
-
-III - na hipótese do inciso III do caput do art. 30 desta Lei Complementar:
-
-a) desde o início das atividades;
-
-b) a partir de 1º de janeiro do ano-calendário subsequente, na hipótese de não ter ultrapassado em mais de 20% (vinte por cento) o limite proporcional de que trata o § 10 do art. 3º;
-
-IV - na hipótese do inciso V do caput do art. 17 desta Lei Complementar, a partir do ano-calendário subsequente ao da ciência da comunicação da ==exclusão==;
-
-V - na hipótese do inciso IV do caput do art. 30:
-
-a) a partir do mês subsequente à ultrapassagem em mais de 20% (vinte por cento) do limite de ==receita bruta== previsto no inciso II do art. 3º;
-
-b) a partir de 1º de janeiro do ano-calendário subsequente, na hipótese de não ter ultrapassado em mais de 20% (vinte por cento) o limite de ==receita bruta== previsto no inciso II do art. 3º.
-
-§ 1º Na hipótese prevista no inciso III do caput do art. 30 desta Lei Complementar, a ==microempresa== ou ==empresa de pequeno porte== não poderá optar, no ano-calendário subsequente ao do início de atividades, pelo ==Simples Nacional==.
-
-(…) trecho; veja o artigo completo no ⚖️ da questão.
-
-
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> Com base nas disposições do Código Civil e da Lei Complementar (LC) n.º 123/2006, julgue o item que se segue. O fato de uma sociedade empresária classificada como empresa de pequeno porte e optante do tratamento jurídico diferenciado previsto na mencionada LC passar a ter como sócia pessoa jurídica distinta é causa de exclusão do respectivo regime diferenciado, a partir do mês seguinte ao da ocorrência da respectiva situação impeditiva.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 31** · LC 123/2006
->
-> 📌 Sócia pessoa jurídica em EPP gera ==exclusão== do regime a partir do mês seguinte ao da ocorrência da situação impeditiva.
->
-> 🔑 pessoa jurídica · exclusão · mês seguinte · situação impeditiva
->
-> 🪤 O efeito conta do mês seguinte à situação impeditiva, e não do ano seguinte.
->
-
-> **Pegadinha provável:** O efeito conta do mês seguinte à situação impeditiva, e não do ano seguinte.
-
+- **Art. 31 · LC 123** — A exclusão das microempresas ou das empresas de pequeno porte do Simples Nacional produzirá efeitos: I - na hipótese do inciso I do caput do art. 30 d… (1 questão)
 **Palavras-chave:** microempresa · simples nacional · empresa de pequeno porte · receita bruta · pessoa jurídica · exclusão · cooperativas de consumo · simples
 
 **O que a banca cobra**
@@ -33737,37 +20654,6 @@ II - prova de quitação, regularidade ou inexistência de débito referente a t
 >
 > 🪤 Com receita abaixo de 360 mil o porte é microempresa, e não empresa de pequeno porte.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o órgão não pode criar exigência documental que exceda a essência da baixa.
->
-> - Letra B: Errada; com receita abaixo de 360 mil o porte é microempresa, e não empresa de pequeno porte.
->
-> - Letra C: Errada; a forma de sociedade por ações era vedada conforme a lei vigente à época da prova.
->
-> - Letra E: Errada; a lei não prevê esse percentual de redução de custos para microempresa.
->
-
-> **Como já foi cobrado — CEBRASPE / 2022**
->
-> À luz da Lei Complementar n.º 123/2006, que dispõe sobre as microempresas e as empresas de pequeno porte, julgue o próximo item. O registro de baixa dos atos constitutivos referentes a empresários e pessoas jurídicas ocorrerá independentemente da regularidade de obrigações tributárias, previdenciárias ou trabalhistas do empresário, da sociedade, dos sócios, dos administradores ou de empresas de que estes participem.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 9º** · LC 123/2006
->
-> 📌 A baixa do registro ocorre ==independentemente== da regularidade fiscal, previdenciária ou trabalhista.
->
-> 🔑 baixa · independentemente da regularidade · atos constitutivos
->
-> ⚠️ A baixa não impede a cobrança posterior dos débitos dos responsáveis.
->
-> 🪤 Baixar a empresa não significa quitar as dívidas.
->
-> 💡 Dívida não trava a baixa.
->
 
 > **Pegadinha provável:** Com receita abaixo de 360 mil o porte é microempresa, e não empresa de pequeno porte.
 
@@ -33781,43 +20667,6 @@ I - instaladas em área ou edificação desprovidas de regulação fundiária e 
 
 II - em residência do microempreendedor individual ou do titular ou sócio da microempresa ou empresa de pequeno porte, na hipótese em que a atividade não gere grande circulação de pessoas.
 
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Dentre as medidas previstas na Lei Complementar nº 123/2006 para facilitar a abertura e o encerramento de sociedades empresárias não é possível incluir
->
-> - A) a emissão de Alvará de Funcionamento Provisório, que permitirá o início de operação do estabelecimento imediatamente após o ato de registro de microempresa e empresa de pequeno porte, exceto nos casos em que o grau de risco da atividade seja alto, hipótese em que a emissão será feita em até 2 dias úteis.
->
-> - B) o registro dos atos constitutivos, de suas alterações e extinções (baixas), referentes a empresários e pessoas jurídicas em qualquer órgão dos 3 âmbitos de governo ocorrerá independentemente da regularidade de obrigações tributárias, previdenciárias ou trabalhistas, principais ou acessórias, do empresário, da sociedade, dos sócios, dos administradores ou de sociedades empresárias de que participem.
->
-> - C) não poderão ser exigidos pelos órgãos e entidades envolvidos na abertura e no fechamento de sociedades empresárias, dos 3 âmbitos de governo, documento de propriedade ou contrato de locação do imóvel onde será instalada a sede, filial ou outro estabelecimento, salvo para comprovação do endereço indicado.
->
-> - D) os requisitos de segurança sanitária, metrologia, controle ambiental e prevenção contra incêndios, para os fins de registro e legalização de empresários e pessoas jurídicas, deverão ser simplificados, racionalizados e uniformizados pelos órgãos envolvidos na abertura e fechamento de sociedades empresárias, no âmbito de suas competências.
->
-> - E) os órgãos e entidades envolvidos na abertura e fechamento de sociedades empresárias, dos 3 âmbitos de governo, no âmbito de suas atribuições, deverão manter à disposição dos usuários, de forma presencial e pela rede mundial de computadores, informações, orientações e instrumentos, de forma integrada e consolidada.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 7º** · LC 123/2006
->
-> 📌 Atividade de ==alto risco== ==não recebe== Alvará de Funcionamento Provisório, e não ~~o recebe em 2 dias úteis~~.
->
-> 🔑 Alvará de Funcionamento Provisório · grau de risco · registro · baixas
->
-> 🪤 A alternativa começa certa e só erra no final, ao criar prazo para o alto risco.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a medida consta da lei, que desvincula registro e baixa da regularidade fiscal e trabalhista.
->
-> - Letra C: Errada; a dispensa desses documentos, com a ressalva do endereço, está prevista.
->
-> - Letra D: Errada; simplificar e uniformizar essas exigências é medida prevista na lei.
->
-> - Letra E: Errada; o atendimento integrado, presencial e pela internet, é previsto.
->
 
 > **Como já foi cobrado — CEBRASPE / 2025**
 >
@@ -33845,18 +20694,8 @@ II - em residência do microempreendedor individual ou do titular ou sócio da m
 >
 > 🪤 Habite-se e regularização fundiária não são requisitos; vale o risco da atividade.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a propriedade do imóvel por sócio não é requisito do alvará provisório.
->
-> - Letra B: Errada; regularização fundiária e imobiliária não é requisito do alvará provisório.
->
-> - Letra C: Errada; instalação em residência de sócio não impede o alvará provisório.
->
-> - Letra E: Errada; o habite-se não é exigido para o alvará provisório.
->
 
-> **Pegadinha provável:** A alternativa começa certa e só erra no final, ao criar prazo para o alto risco.
+> **Pegadinha provável:** Habite-se e regularização fundiária não são requisitos; vale o risco da atividade.
 
 **Art. 10 · LC 123**
 
@@ -33895,56 +20734,7 @@ III - comprovação de regularidade de ==prepostos== dos empresários ou pessoas
 >
 > 🪤 A afirmativa sobre documentos adicionais troca a exceção da autorização prévia por inclusão.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a primeira afirmativa é falsa, pois os casos de autorização prévia são excetuados.
->
-> - Letra B: Errada; aponta só a afirmativa falsa.
->
-> - Letra C: Errada; inclui a primeira, que é falsa, e omite a terceira.
->
-> - Letra D: Errada; a segunda afirmativa também é verdadeira.
->
 > 💡 Autorização prévia é exceção.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Ao requerer a inscrição de uma filial, um empresário foi informado de que deveria apresentar o contrato de locação do imóvel em que ela funcionará. De acordo com as regras aplicáveis aos órgãos envolvidos na abertura e no fechamento de empresas, essa exigência
->
-> - A) é admitida sem restrições para filiais, pois a vedação de exigir contrato de locação protege apenas a instalação da sede da empresa.
->
-> - B) é proibida em qualquer hipótese, inclusive quando o documento se destine a comprovar o endereço indicado pelo empresário.
->
-> - C) é admitida apenas para comprovar que o empresário detém a propriedade ou a posse do imóvel por prazo compatível com a atividade.
->
-> - D) somente é admitida para comprovação do endereço indicado, regra que alcança igualmente a sede e os demais estabelecimentos.
->
-> - E) é admitida somente quando a atividade depender de autorização prévia, hipótese que constitui a única ressalva para esse tipo de documento.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 10** ▸ **II** · LC 123/2006
->
-> 📌 Documento de propriedade ou contrato de locação do imóvel da sede, filial ou outro estabelecimento não pode ser exigido, ==salvo para comprovação do endereço indicado==.
->
-> 🔑 inscrição · contrato de locação · filial · endereço
->
-> 🪤 A banca pode trocar a ressalva do endereço pela ressalva da autorização prévia, que se refere a outra vedação.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A vedação alcança sede, filial e outros estabelecimentos.
->
-> - Letra B: Errada; Há ressalva para a comprovação do endereço.
->
-> - Letra C: Errada; A ressalva se limita à comprovação do endereço, sem exigência de prazo ou titularidade.
->
-> - Letra E: Errada; A ressalva sobre o documento do imóvel é a comprovação do endereço, não a autorização prévia.
->
-> 💡 Papel do imóvel, só para provar o endereço.
 >
 
 > **Pegadinha provável:** A afirmativa sobre documentos adicionais troca a exceção da autorização prévia por inclusão.
@@ -33988,57 +20778,6 @@ II - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8
 >
 > 🔑 trâmite especial e simplificado · preferencialmente eletrônico · opcional · baixa
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a documentação de regularidade fiscal e trabalhista deve ser apresentada, com prazo para regularizar eventual restrição.
->
-> - Letra B: Errada; pessoa jurídica com outra pessoa jurídica no capital é vedada ao Simples.
->
-> - Letra D: Errada; R$ 360.000 é o limite da microempresa, e a EPP vai acima disso até o teto legal.
->
-> - Letra E: Errada; o enquadramento ou desenquadramento não altera contratos anteriores.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em relação aos custos de inscrição e de baixa do Microempreendedor Individual (MEI), ressalvado o que dispuser em contrário a própria lei complementar que rege a matéria, é correto afirmar que
->
-> - A) ficam reduzidos a zero apenas os custos de inscrição e registro, permanecendo devidas as taxas relativas aos procedimentos de baixa e encerramento.
->
-> - B) ficam reduzidos a zero os custos posteriores à inscrição, mas os custos prévios à abertura continuam a ser suportados pelo microempreendedor.
->
-> - C) ficam reduzidos a zero as taxas e os emolumentos de registro, excluídas as contribuições sindicais e as de fiscalização de profissões regulamentadas.
->
-> - D) ficam reduzidos pela metade os custos de abertura, inscrição e baixa, inclusive taxas e emolumentos cobrados pelos órgãos de registro.
->
-> - E) ficam reduzidos a zero, inclusive os custos prévios, abrangendo taxas, emolumentos e demais contribuições aos órgãos de registro e de licenciamento.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 4** ▸ **§ 3º** · LC 123/2006
->
-> 📌 Para o MEI, ficam ==reduzidos a zero todos os custos, inclusive prévios==, da abertura à baixa, ressalvado o disposto na própria lei complementar.
->
-> 🔑 MEI · custo zero · inscrição · baixa
->
-> 🪤 A banca costuma excluir da gratuidade a baixa, os custos prévios ou alguma contribuição específica.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A redução alcança também a baixa e o encerramento.
->
-> - Letra B: Errada; Os custos prévios também são reduzidos a zero.
->
-> - Letra C: Errada; As contribuições sindicais e de fiscalização profissional também estão incluídas.
->
-> - Letra D: Errada; A redução é a zero, não pela metade.
->
-> 💡 MEI: do nascer ao baixar, custo zero.
->
-
-> **Pegadinha provável:** A banca costuma excluir da gratuidade a baixa, os custos prévios ou alguma contribuição específica.
 
 **Art. 5 · LC 123**
 
@@ -34078,16 +20817,6 @@ III - da possibilidade de uso do nome empresarial de seu interesse.
 > 🔑 pesquisa prévia · endereço · licenças · nome empresarial
 >
 > 🪤 A banca pode inserir exigências estranhas, como situação fiscal ou capital mínimo, entre as informações da pesquisa prévia.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A situação fiscal dos sócios não integra o conteúdo das pesquisas prévias.
->
-> - Letra C: Errada; Não há previsão de informação sobre capital mínimo.
->
-> - Letra D: Errada; Os requisitos variam segundo atividade, porte, grau de risco e localização.
->
-> - Letra E: Errada; A possibilidade de exercer a atividade no local deve ser informada já na pesquisa prévia.
 >
 > 💡 Pesquisa prévia: Local, Licença e Nome.
 >
@@ -34169,45 +20898,6 @@ X - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — FGV / 2023**
->
-> O único tributo e respectivo fato gerador abarcado pelo regime do Simples Nacional indicado abaixo é:
->
-> - A) o Imposto de Renda relativo aos ganhos de capital auferidos na alienação de bens do ativo permanente;
->
-> - B) a Contribuição para manutenção da Seguridade Social, relativa ao trabalhador;
->
-> - C) o IPI incidente na importação de bens;
->
-> - D) a Contribuição Social sobre o Lucro Líquido (CSLL);
->
-> - E) o ISS devido em relação aos serviços sujeitos à substituição tributária ou retenção na fonte.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 13** ▸ **III** · LC 123/2006
->
-> 📌 A ==CSLL== está abrangida pelo Simples, e não o ~~ISS retido na fonte~~.
->
-> 🔑 Contribuição Social sobre o Lucro Líquido · Simples Nacional · fato gerador
->
-> 🪤 O ISS em regra está no Simples, mas não quando há substituição tributária ou retenção.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o ganho de capital sobre bens do ativo é tributado fora do Simples.
->
-> - Letra B: Errada; a contribuição do trabalhador é recolhida à parte.
->
-> - Letra C: Errada; o IPI na importação está excluído do regime.
->
-> - Letra E: Errada; o ISS sujeito a substituição ou retenção é recolhido fora do documento único.
->
-> 💡 CSLL entra; importação, ganho de capital e retenção ficam fora.
->
-
 > **Como já foi cobrado — CEBRASPE / 2023**
 >
 > No que se refere à administração tributária, julgue o item a seguir. O simples nacional, também conhecido como simples federal, unificou os sistemas de tributação de microempresas e pequenas empresas, englobando oito tributos distintos.
@@ -34224,8 +20914,6 @@ X - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar
 >
 > ⚠️ O rol de tributos do regime muda com a reforma tributária; conferir o vigente.
 >
-
-> **Pegadinha provável:** O ISS em regra está no Simples, mas não quando há substituição tributária ou retenção.
 
 **Art. 18 · LC 123**
 
@@ -34246,83 +20934,20 @@ III - PD: parcela a deduzir constante dos Anexos I a V desta Lei Complementar, (
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — FGV / 2022**
+> **Como já foi cobrado — CEBRASPE / 2024**
 >
-> O Microempreendedor Individual (MEI) foi desenhado para atender os seguintes objetivos, com exceção de
+> Em relação às principais características do empresário individual, julgue o item seguinte. Ao empresário individual é permitida, apenas, a contratação de um empregado, cujo salário deve ser o piso da categoria ou um salário mínimo.
 >
-> - A) estimular a formalização de micro empreendimentos.
->
-> - B) favorecer a inclusão previdenciária de autônomos com limitada capacidade contributiva.
->
-> - C) elevar a inclusão social de trabalhadores informais ou por conta própria.
->
-> - D) beneficiar o empreendedor individual com uma carga tributária reduzida frente aos demais empreendedores.
->
-> - E) atrair qualquer grupo ocupacional que deseje empreender em sua área de atuação.
->
-> **Gabarito:** E
+> **Gabarito:** Errado
 >
 > **Resolução**
 >
-> ⚖️ **Art. 18-A** e **Art. 18-E** · LC 123/2006
+> ⚖️ **Art. 18-C** · LC 123/2006
 >
-> 📌 O MEI formaliza e inclui pequenos empreendedores, mas não se destina a atrair ==qualquer grupo ocupacional==, e sim ~~todos~~ os permitidos em regulamento.
+> 📌 Limite de um empregado com salário mínimo ou piso vale para o ==MEI==, e não ~~para todo empresário individual~~.
 >
-> 🔑 MEI · formalização · inclusão · grupo ocupacional
+> 🔑 empresário individual · empregado · piso da categoria · salário mínimo
 >
-> 🪤 A questão pede a exceção, e a palavra qualquer é o que derruba a opção.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; estimular a formalização é objetivo do MEI.
->
-> - Letra B: Errada; a inclusão previdenciária é objetivo do MEI.
->
-> - Letra C: Errada; a inclusão social de informais é objetivo do MEI.
->
-> - Letra D: Errada; a carga reduzida é traço característico do MEI.
->
-> 💡 Só ocupações autorizadas entram no MEI.
->
-
-> **Como já foi cobrado — FGV / 2021**
->
-> As opções a seguir apresentam regras legais que se aplicam ao Microempreendedor Individual (MEI), à exceção de uma. Assinale-a.
->
-> - A) O MEI é modalidade de microempresa e todo benefício aplicável à microempresa estende-se a ele sempre que lhe for mais favorável.
->
-> - B) O MEI poderá utilizar sua residência como sede do estabelecimento, quando não for indispensável a existência de local próprio para o exercício da atividade.
->
-> - C) O empresário individual ou empreendedor, que exerça atividades de industrialização, comercialização e prestação de serviços no âmbito rural, desde que não tenha empregados, poderá enquadrar-se como MEI.
->
-> - D) O instituto do MEI é uma política pública que tem por objetivo a formalização de pequenos empreendimentos e a inclusão social e previdenciária.
->
-> - E) O MEI, inscrito no conselho profissional de sua categoria na qualidade de pessoa física, fica dispensado de realizar nova inscrição no mesmo conselho, na qualidade de empresário individual.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 18-A** e **Art. 18-E** · LC 123/2006
->
-> 📌 O MEI rural pode se enquadrar, mas a regra não é ~~X~~: a lei ==não exige ausência de empregados==, pois o MEI pode ter um empregado.
->
-> 🔑 MEI · âmbito rural · empregados · microempresa
->
-> 🪤 A questão pede a exceção: a opção errada acerta a atividade rural e erra só na proibição de empregados.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; é regra válida, pois o MEI é microempresa e aproveita os benefícios mais favoráveis.
->
-> - Letra B: Errada; é regra válida o uso da residência como sede quando o local próprio não é indispensável.
->
-> - Letra D: Errada; o objetivo de formalização e inclusão social e previdenciária está previsto em lei.
->
-> - Letra E: Errada; a dispensa de nova inscrição no conselho profissional é regra legal.
->
-
-> **Pegadinha provável:** A questão pede a exceção, e a palavra qualquer é o que derruba a opção.
 
 **Art. 17 · LC 123**
 
@@ -34358,45 +20983,6 @@ V - que possua débito com o Instituto Nacional do Seguro Social - INSS, ou com 
 > 🪤 O que veda é o domicílio do sócio no exterior, e não a sua nacionalidade.
 >
 > 💡 Sócio morando fora, Simples fora.
->
-
-> **Como já foi cobrado — CEBRASPE / 2021**
->
-> Determinada administração estadual recebeu consulta de contribuinte que deseja ingressar no Regime Especial Unificado de Arrecadação de Tributos e Contribuições Devidos pelas Microempresas e Empresas de Pequeno Porte – Simples Nacional. A pessoa jurídica em questão dedica-se à importação de produtos estrangeiros, possui um sócio domiciliado nos Estados Unidos da América, tem débitos constituídos de imposto sobre a importação de produtos estrangeiros e IPTU, ambos com a exigibilidade suspensa. Nessa situação hipotética,
->
-> - A) para aderir ao Simples Nacional, a pessoa jurídica deve quitar os débitos existentes.
->
-> - B) para aderir ao Simples Nacional, a pessoa jurídica deve quitar os débitos existentes e excluir o sócio domiciliado no exterior.
->
-> - C) para aderir ao Simples Nacional, a pessoa jurídica deve excluir o sócio domiciliado no exterior e quitar o IPTU.
->
-> - D) para aderir ao Simples Nacional, a pessoa jurídica deve excluir o sócio domiciliado no exterior.
->
-> - E) a pessoa jurídica está apta a ingressar no Simples Nacional.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 17** ▸ **II** e **V** · LC 123/2006
->
-> 📌 Basta ==excluir o sócio domiciliado no exterior==; débitos com exigibilidade suspensa não impedem a opção, e não é preciso ~~quitá-los~~.
->
-> 🔑 Simples Nacional · sócio domiciliado · exigibilidade suspensa · importação
->
-> 🪤 Os débitos induzem a exigir quitação, mas a suspensão da exigibilidade afasta a vedação.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; débitos suspensos não exigem quitação e o sócio no exterior continuaria impedindo a opção.
->
-> - Letra B: Errada; a exclusão do sócio é necessária, mas a quitação de débitos suspensos não.
->
-> - Letra C: Errada; o IPTU está com exigibilidade suspensa e não precisa ser pago.
->
-> - Letra E: Errada; o sócio domiciliado no exterior é causa de vedação.
->
-> 💡 Débito suspenso não barra o Simples.
 >
 
 > **Pegadinha provável:** O que veda é o domicílio do sócio no exterior, e não a sua nacionalidade.
@@ -34437,14 +21023,6 @@ III - Comitê para Integração das Administrações Tributárias e Gestão da R
 > 🔑 Comitê Gestor do Simples Nacional · SEBRAE · tratamento diferenciado · microempresas
 >
 > 🪤 A presença do SEBRAE no comitê é alteração recente e pode parecer estranha.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o limite indicado não é o previsto, e o Simples alcança faturamentos maiores.
->
-> - Letra B: Errada; o valor citado é o teto da microempresa, não o da empresa de pequeno porte.
->
-> - Letra D: Errada; a cooperativa de consumo é exceção e pode se beneficiar.
 >
 > 💡 Comitê Gestor: fiscos, SEBRAE e confederações.
 >
@@ -34543,56 +21121,7 @@ V - que possua ==débito== com o Instituto Nacional do Seguro Social - INSS, ou 
 >
 > 🪤 A vedação não se confunde com a sanção política repelida pelos tribunais.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a administração não é obrigada a aceitar empresa com débito exigível.
->
-> - Letra B: Errada; a restrição foi considerada constitucional e proporcional.
->
-> - Letra C: Errada; o impedimento está previsto expressamente na lei complementar.
->
-> - Letra D: Errada; a jurisprudência não trata essa vedação como cobrança indireta.
->
 > 💡 Deve ao Fisco sem suspensão: não entra no Simples.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Determinada Lei Complementar Federal, ao disciplinar o tratamento diferenciado e favorecido às microempresas e empresas de pequeno porte, possui dispositivo com a seguinte redação: Art. XX. Não poderão recolher os impostos e contribuições na forma do Simples Nacional a microempresa ou empresa de pequeno porte que possua débito com o Instituto Nacional do Seguro Social - INSS, ou com as Fazendas Públicas Federal, Estadual ou Municipal, cuja exigibilidade não esteja suspensa. É correto afirmar que a previsão legal acima
->
-> - A) viola o princípio da isonomia tributária, pois confere tratamento desigual às empresas que possuam débitos tributários.
->
-> - B) é inconstitucional, pois trata-se de restrição desproporcional e desarrazoada ao exercício da atividade econômica.
->
-> - C) viola o princípio da livre iniciativa, pois restringe a atividade econômica em razão de débitos tributários.
->
-> - D) configura meio ilícito de coação a pagamento de tributo.
->
-> - E) representa forma indireta de se reprovar a infração das leis fiscais e de se garantir a neutralidade, com enfoque na livre concorrência.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 17** ▸ **V** · LC 123/2006
->
-> 📌 Barrar no Simples quem tem débito exigível é forma válida de reprovar a infração fiscal e proteger a ==livre concorrência==.
->
-> 🔑 Simples Nacional · débito · livre concorrência · neutralidade
->
-> 🪤 A restrição parece sanção política, mas o STF a considerou constitucional.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; tratar de modo diverso devedores e regulares não ofende a isonomia, pois estão em situações distintas.
->
-> - Letra B: Errada; a restrição é considerada proporcional e constitucional.
->
-> - Letra C: Errada; a empresa continua livre para atuar, apenas em outro regime.
->
-> - Letra D: Errada; é requisito para um regime favorecido, e não coação ilícita para cobrar tributo.
->
-> 💡 Débito exigível: fora do Simples, sem inconstitucionalidade.
 >
 
 > **Pegadinha provável:** A vedação não se confunde com a sanção política repelida pelos tribunais.
@@ -34652,56 +21181,7 @@ V - na hipótese do inciso IV, nos casos em que a consulta se dê em dia não ú
 >
 > 🪤 As micro e pequenas cervejarias são exceção à vedação das bebidas alcoólicas.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a participação de pessoa jurídica no capital impede o regime, qualquer que seja a receita.
->
-> - Letra B: Errada; a exclusão não retroage ao início das atividades.
->
-> - Letra C: Errada; débito sem exigibilidade suspensa impede a opção.
->
-> - Letra D: Errada; micro e pequenas cervejarias são admitidas.
->
 > 💡 Optou, fica até o fim do ano.
->
-
-> **Como já foi cobrado — FGV / 2022**
->
-> Acerca do Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional e à luz da Lei Complementar nº 123/2006, julgue as afirmativas abaixo: I. Estão abrangidos pelo recolhimento no regime do Simples Nacional, dentre outros impostos federais, o Imposto sobre a Renda da Pessoa Jurídica - IRPJ; o Imposto sobre Produtos Industrializados - IPI e o Imposto sobre Operações de Crédito, Câmbio e Seguro, ou Relativas a Títulos ou Valores Mobiliários - IOF. II. A opção pelo Simples Nacional da pessoa jurídica enquadrada na condição de microempresa e empresa de pequeno porte é irretratável para todo o anocalendário. III. Não poderão recolher os impostos e contribuições na forma do Simples Nacional a microempresa ou empresa de pequeno porte que tenha sócio domiciliado no exterior. Está correto apenas o que se afirma em
->
-> - A) I.
->
-> - B) II.
->
-> - C) III.
->
-> - D) I e III.
->
-> - E) II e III.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 16** e **Art. 17** ▸ **II** · LC 123/2006
->
-> 📌 A opção é ==irretratável no ano-calendário== e sócio domiciliado no exterior impede o Simples; o regime não abrange o ~~IOF~~.
->
-> 🔑 irretratável · sócio domiciliado no exterior · IOF · Simples Nacional
->
-> 🪤 A primeira afirmativa acerta IRPJ e IPI e esconde o IOF no fim.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a afirmativa I é falsa por incluir o IOF.
->
-> - Letra B: Errada; a afirmativa III também está correta.
->
-> - Letra C: Errada; a afirmativa II também está correta.
->
-> - Letra D: Errada; a I é falsa e a II é verdadeira.
->
-> 💡 IOF nunca está no Simples.
 >
 
 > **Pegadinha provável:** As micro e pequenas cervejarias são exceção à vedação das bebidas alcoólicas.
@@ -34759,56 +21239,7 @@ b) a partir de 1º de janeiro do ano-calendário subsequente, na hipótese de n�
 >
 > 🪤 A banca aplica à vedação superveniente o efeito no ano seguinte, próprio da exclusão por opção.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os efeitos começam no mês seguinte ao da ocorrência, e não no próprio mês.
->
-> - Letra C: Errada; Essa regra vale para a exclusão por opção, não para a decorrente de vedação.
->
-> - Letra D: Errada; O marco é a ocorrência da situação impeditiva, e não o fim do prazo de comunicação.
->
-> - Letra E: Errada; Não há retroação ao início do ano nessa hipótese.
->
 > 💡 Vedou num mês, saiu no seguinte.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma microempresa optante pelo Simples Nacional tomou ciência da comunicação de sua exclusão em razão de débito com a Fazenda Pública Estadual, cuja exigibilidade não está suspensa. Para permanecer no regime, ela deverá comprovar a regularização do débito no prazo de até
->
-> - A) 30 dias, contados da ciência da comunicação da exclusão.
->
-> - B) 90 dias, contados do vencimento do débito não pago.
->
-> - C) 60 dias, contados da ciência da comunicação da exclusão.
->
-> - D) 90 dias, contados do início do ano-calendário seguinte.
->
-> - E) 90 dias, contados da ciência da comunicação da exclusão.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 31** ▸ **§ 2º** · LC 123/2006
->
-> 📌 A pessoa jurídica excluída por débito permanece no Simples Nacional se comprovar a regularização em até ==90 dias contados da ciência da comunicação da exclusão==.
->
-> 🔑 débito · regularização · 90 dias · ciência
->
-> 🪤 A banca troca o prazo de 90 dias ou desloca seu início para o vencimento do débito ou para o ano seguinte.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O prazo previsto é de até 90 dias.
->
-> - Letra B: Errada; O marco inicial é a ciência da comunicação, e não o vencimento.
->
-> - Letra C: Errada; O prazo previsto é de até 90 dias.
->
-> - Letra D: Errada; A contagem começa na ciência da comunicação da exclusão.
->
-> 💡 Soube da exclusão, tem 90 para regularizar.
 >
 
 > **Pegadinha provável:** A banca aplica à vedação superveniente o efeito no ano seguinte, próprio da exclusão por opção.
@@ -34855,16 +21286,6 @@ III - no caso de equivalência dos valores apresentados pelas microempresas e em
 > 🔑 pregão · empate · nova proposta · microempresa · preclusão
 >
 > 🪤 A alternativa descreve corretamente o procedimento e só falseia o prazo.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a baixa independe da regularidade das obrigações, logo o benefício se aplica.
->
-> - Letra C: Errada; a dispensa de publicação com manutenção da averbação é benefício aplicável.
->
-> - Letra D: Errada; o cancelamento do protesto sem anuência do credor, com a ressalva citada, é benefício legal.
->
-> - Letra E: Errada; a certidão criminal é de fato substituída por declaração do interessado.
 >
 
 > **Pegadinha provável:** A alternativa descreve corretamente o procedimento e só falseia o prazo.
@@ -34927,16 +21348,6 @@ b) até o último dia útil do mês de janeiro do ano-calendário subsequente, n
 > 🔑 comunicação de exclusão · sócio no exterior · prazo · mês subsequente
 >
 > 🪤 A banca oferece o prazo de janeiro, que pertence à exclusão por opção.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O prazo vai até o fim do mês subsequente ao da ocorrência.
->
-> - Letra B: Errada; Janeiro é o prazo da exclusão por opção, não da decorrente de vedação.
->
-> - Letra C: Errada; O prazo termina no primeiro mês subsequente, e não no segundo.
->
-> - Letra E: Errada; O prazo não se vincula ao encerramento do ano-calendário.
 >
 > 💡 Vedação não espera janeiro: comunica no mês seguinte.
 >
@@ -35008,45 +21419,6 @@ III - PD: parcela a deduzir constante dos Anexos I a V desta Lei Complementar, (
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — FGV / 2023**
->
-> É sabido que o instituto do MEI (Microempreendedor Individual) é uma política pública que tem por objetivo a formalização de pequenos empreendimentos e a inclusão social e previdenciária. Sobre o MEI, assinale a alternativa correta.
->
-> - A) É vedado impor restrições ao MEI relativamente ao exercício de profissão ou participação em licitações, em função da sua natureza jurídica, exceto quando for contratado para prestar serviços de hidráulica, eletricidade, pintura, alvenaria, carpintaria e de manutenção ou reparo de veículos.
->
-> - B) A formalização de MEI tem caráter eminentemente econômico ou fiscal.
->
-> - C) O MEI é modalidade de microempresa.
->
-> - D) O empreendedor que exerce atividades de industrialização, comercialização e prestação de serviços no âmbito rural e efetuar seu registro como MEI, perderá a condição de segurado especial da Previdência Social.
->
-> - E) Para o transportador autônomo de cargas inscrito como MEI, o limite de receita bruta anual será de R$ 81.000,00 (oitenta e um mil reais).
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 18-E** ▸ **§ 3º** · LC 123/2006
->
-> 📌 O microempreendedor individual é modalidade de ==microempresa==, e sua formalização não tem caráter ~~eminentemente econômico ou fiscal~~.
->
-> 🔑 MEI · microempresa · formalização
->
-> 🪤 A vedação de restrições ao MEI não traz a exceção de serviços inventada na primeira alternativa.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a vedação de restrições não traz a exceção indicada para esses serviços.
->
-> - Letra B: Errada; a lei afirma que a formalização não tem esse caráter.
->
-> - Letra D: Errada; o registro como MEI não retira a condição de segurado especial.
->
-> - Letra E: Errada; o transportador autônomo de cargas tem limite próprio, mais elevado.
->
-> 💡 MEI é uma espécie de ME.
->
-
 > **Como já foi cobrado — CEBRASPE / 2024**
 >
 > Para se enquadrar como microempreendedor individual (MEI), o empresário individual ou empreendedor deve atender alguns requisitos acumuladamente, sendo-lhe permitido
@@ -35075,18 +21447,8 @@ III - PD: parcela a deduzir constante dos Anexos I a V desta Lei Complementar, (
 >
 > 🪤 O empregado do MEI recebe salário mínimo ou piso; não é livre qualquer salário.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; startup não é requisito nem forma de constituição do MEI.
->
-> - Letra C: Errada; o MEI é optante do Simples, e não do lucro presumido.
->
-> - Letra D: Errada; o limite anual do MEI é de R$ 81 mil, sem prejuízo de conferir o vigente.
->
-> - Letra E: Errada; o MEI não pode ter mais de um estabelecimento.
->
 
-> **Pegadinha provável:** A vedação de restrições ao MEI não traz a exceção de serviços inventada na primeira alternativa.
+> **Pegadinha provável:** O empregado do MEI recebe salário mínimo ou piso; não é livre qualquer salário.
 
 **Art. 43 · LC 123**
 
@@ -35120,14 +21482,6 @@ III - PD: parcela a deduzir constante dos Anexos I a V desta Lei Complementar, (
 > 🔑 regularidade fiscal · decadência · direito à contratação · licitatório
 >
 > 🪤 O benefício dá prazo para regularizar, mas não dispensa a regularização.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; não há limitação por complexidade técnica.
->
-> - Letra C: Errada; o valor citado se refere à licitação exclusiva, não a um teto de participação.
->
-> - Letra D: Errada; não há preferência em razão de maior receita bruta.
 >
 > 💡 Não regularizou, decaiu.
 >
@@ -35175,138 +21529,10 @@ II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, ==rec
 >
 > 🪤 A banca pode excluir o resultado em conta alheia ou manter os descontos incondicionais na receita.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O resultado nas operações em conta alheia compõe a receita bruta.
->
-> - Letra C: Errada; Os descontos incondicionais concedidos não se incluem na receita bruta.
->
-> - Letra D: Errada; Vendas canceladas são excluídas, e o resultado em conta alheia é incluído.
->
-> - Letra E: Errada; A própria definição afasta vendas canceladas e descontos incondicionais.
->
 > 💡 Cancelou ou descontou sem condição: saiu da receita.
 >
 
 > **Pegadinha provável:** A banca pode excluir o resultado em conta alheia ou manter os descontos incondicionais na receita.
-
-**Art. 18-C · LC 123**
-
-**Art. 18-C.** Observado o disposto no caput e nos §§ 1º a 25 do art. 18-A desta Lei Complementar, poderá enquadrar-se como MEI o empresário individual ou o empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural que possua um único empregado que receba exclusivamente um salário mínimo ou o piso salarial da categoria profissional. (“Caput” do artigo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 238, de 21/10/2026)
-
-§ 1º Na hipótese referida no caput, o MEI:
-
-I - deverá reter e recolher a contribuição previdenciária relativa ao segurado a seu serviço na forma da lei, observados prazo e condições estabelecidos pelo CGSN;
-
-II - é obrigado a prestar informações relativas ao segurado a seu serviço, na forma estabelecida pelo CGSN; e
-
-III - está sujeito ao recolhimento da contribuição de que trata o inciso VI do caput do art. 13, calculada à alíquota de 3% (três por cento) sobre o salário de contribuição previsto no caput, na forma e prazos estabelecidos pelo CGSN.
-
-§ 2º Para os casos de afastamento legal do único empregado do MEI, será permitida a contratação de outro empregado, inclusive por prazo determinado, até que cessem as condições do afastamento, na forma estabelecida pelo Ministério do Trabalho e Emprego. (Vide Lei Complementar nº 238, de 21/10/2026)
-
-§ 3º O CGSN poderá determinar, com relação ao MEI, a forma, a periodicidade e o prazo:
-
-(…) trecho; veja o artigo completo no ⚖️ da questão.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um Microempreendedor Individual mantém um único empregado, remunerado com um salário mínimo. Além de reter e recolher a contribuição previdenciária do segurado, o MEI está sujeito, em razão dessa contratação, ao recolhimento de contribuição própria calculada à alíquota de
->
-> - A) 3% sobre a receita bruta auferida no mês.
->
-> - B) 8% sobre o salário de contribuição do empregado.
->
-> - C) 11% sobre o salário de contribuição do empregado.
->
-> - D) 3% sobre o salário de contribuição do empregado.
->
-> - E) 20% sobre o salário de contribuição do empregado.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 18-C** ▸ **§ 1º** ▸ **III** · LC 123/2006
->
-> 📌 O MEI com empregado recolhe contribuição própria de ==3% sobre o salário de contribuição==, além de reter a contribuição do segurado.
->
-> 🔑 MEI · empregado único · alíquota de 3% · salário de contribuição
->
-> 🪤 A banca tende a trocar a base pelo faturamento ou a alíquota por percentuais maiores.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A base é o salário de contribuição, e não a receita bruta.
->
-> - Letra B: Errada; A alíquota prevista é de três por cento.
->
-> - Letra C: Errada; O percentual não corresponde ao fixado, que é de três por cento.
->
-> - Letra E: Errada; O MEI se sujeita à alíquota reduzida de três por cento.
->
-> 💡 MEI com um empregado: três por cento sobre o salário.
->
-
-> **Pegadinha provável:** A banca tende a trocar a base pelo faturamento ou a alíquota por percentuais maiores.
-
-**Art. 18-A · LC 123**
-
-**Art. 18-A.** O Microempreendedor Individual - MEI poderá optar pelo recolhimento dos impostos e contribuições abrangidos pelo ==Simples Nacional== em valores fixos mensais, independentemente da ==receita bruta== por ele auferida no mês, na forma prevista neste artigo.
-
-§ 1º Para os efeitos desta Lei Complementar, considera-se MEI quem tenha auferido ==receita bruta==, no ano-calendário anterior, de até R$ 81.000,00 (oitenta e um mil reais), que seja optante pelo ==Simples Nacional== e que não esteja impedido de optar pela sistemática prevista neste artigo, e seja empresário individual que se enquadre na definição do art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), ou o empreendedor que exerça: (Parágrafo com redação dada pela Lei Complementar nº 188, de 31/12/2021) (Vide Lei Complementar nº 238, de 21/10/2026)
-
-I - as atividades de que trata o § 4º-A deste artigo; (Inciso acrescido pela Lei Complementar nº 188, de 31/12/2021)
-
-II - as atividades de que trata o § 4º-B deste artigo estabelecidas pelo CGSN; e (Inciso acrescido pela Lei Complementar nº 188, de 31/12/2021)
-
-III - as atividades de industrialização, comercialização e prestação de serviços no âmbito rural. (Inciso acrescido pela Lei Complementar nº 188, de 31/12/2021)
-
-§ 2º No caso de início de atividades, o limite de que trata o § 1º será de R$ 6.750,00 (seis mil, setecentos e cinquenta reais) multiplicados pelo número de meses compreendido entre o início da atividade e o final do respectivo ano-calendário, consideradas as frações de meses como um mês inteiro. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 238, de 21/10/2026)
-
-(…) trecho; veja o artigo completo no ⚖️ da questão.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um empresário individual optou pela sistemática de recolhimento própria do Microempreendedor Individual. Na vigência dessa opção, quanto à forma de determinação do valor devido, é correto afirmar que
->
-> - A) o recolhimento é feito em valores fixos mensais, vedada qualquer dedução na base de cálculo.
->
-> - B) o recolhimento é feito em valores fixos mensais, admitidas as deduções na base de cálculo previstas em lei.
->
-> - C) o recolhimento varia conforme a receita bruta do mês, vedada qualquer dedução na base de cálculo.
->
-> - D) o recolhimento é feito por alíquotas efetivas sobre a receita acumulada, vedada qualquer redução.
->
-> - E) o recolhimento é feito em valores fixos anuais, proporcionais à receita bruta do ano anterior.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 18-A** ▸ **§ 3º** ▸ **II** · LC 123/2006
->
-> 📌 O MEI optante recolhe ==valores fixos mensais, independentemente da receita bruta do mês==, sem qualquer dedução na base de cálculo.
->
-> 🔑 MEI · valor fixo mensal · receita bruta · dedução vedada
->
-> 🪤 A banca pode sugerir que o valor do MEI oscila com o faturamento ou admite deduções na base.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; Nessa sistemática não se aplica qualquer dedução na base de cálculo.
->
-> - Letra C: Errada; Os valores são fixos e independem da receita bruta mensal.
->
-> - Letra D: Errada; O MEI recolhe valores fixos, e não mediante alíquotas efetivas.
->
-> - Letra E: Errada; Os valores fixos são mensais e não proporcionais à receita.
->
-> 💡 MEI é boleto fixo: não varia nem deduz.
->
-
-> **Pegadinha provável:** A banca pode sugerir que o valor do MEI oscila com o faturamento ou admite deduções na base.
 
 **Palavras-chave:** simples nacional · repartição · receita bruta · microempresa · formalização · regularidade fiscal · decadência · direito à contratação
 
@@ -35338,7 +21564,7 @@ III - as atividades de industrialização, comercialização e prestação de se
 
 ### 10.3.4 Recolhimento dos tributos devidos
 
-🔴 **1º nível — cobrança alta** · 39 questões de prova real · ▲ 14 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Legisla%C3%A7%C3%A3o%20Tribut%C3%A1ria%7C%7C10.3.4%20Recolhimento%20dos%20tributos%20devidos)
+🟡 **2º nível — cobrança média** · 39 questões de prova real · ▲ 14 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Legisla%C3%A7%C3%A3o%20Tribut%C3%A1ria%7C%7C10.3.4%20Recolhimento%20dos%20tributos%20devidos)
 
 **Resumo teórico**
 
@@ -35387,85 +21613,24 @@ X - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — FGV / 2023**
+> **Como já foi cobrado — CEBRASPE / 2025**
 >
-> A característica e a facilidade do Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional é o recolhimento mensal, mediante documento único de arrecadação de tributos. Sobre os tributos que serão recolhidos neste documento único, assinale a alternativa correta.
+> Com base nos princípios contábeis e na legislação vigente sobre contribuições previdenciárias patronais, julgue o item a seguir. Nem todas as empresas optantes pelo Simples Nacional estão dispensadas do recolhimento do INSS patronal sobre a folha de pagamento.
 >
-> - A) A contribuição para manutenção da Seguridade Social, relativa ao trabalhador e o Imposto sobre a Renda da Pessoa Jurídica – IRPJ.
->
-> - B) O imposto sobre Produtos Industrializados – IPI, exceto o incidente na importação de bens e serviços e a contribuição Social sobre o Lucro Líquido – CSLL.
->
-> - C) A contribuição para o PIS/Pasep incidente na importação de bens e serviços e Imposto sobre Operações Relativas à Circulação de Mercadorias e Sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS.
->
-> - D) A contribuição previdenciária patronal de prestação de serviços advocatícios e Imposto sobre Serviços de Qualquer Natureza – ISS.
->
-> - E) O imposto sobre a Renda relativo aos ganhos de capital auferidos na alienação de bens do ativo permanente e a Contribuição para o Financiamento da Seguridade Social – COFINS.
->
-> **Gabarito:** B
+> **Gabarito:** Certo
 >
 > **Resolução**
 >
-> ⚖️ **Art. 13** · LC 123/2006
+> ⚖️ **Art. 13** ▸ **§ 3º** · LC 123/2006
 >
-> 📌 O documento único inclui o ==IPI==, salvo o da importação, e a ==CSLL==, e não ~~tributos sobre importação~~.
+> 📌 Optantes do Simples sujeitas ao Anexo IV, como vigilância e construção, ==recolhem== a contribuição patronal fora do DAS, logo nem todas estão dispensadas.
 >
-> 🔑 documento único · IPI · CSLL · Simples Nacional
+> 🔑 Simples Nacional · INSS patronal · folha de pagamento · optantes
 >
-> 🪤 Cada alternativa errada junta um tributo incluído a um excluído.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a contribuição relativa ao trabalhador não integra o documento único.
->
-> - Letra C: Errada; o PIS/Pasep sobre importação é recolhido à parte.
->
-> - Letra D: Errada; nos serviços advocatícios a contribuição patronal é recolhida fora do documento único.
->
-> - Letra E: Errada; o ganho de capital na venda de bens do ativo é tributado à parte.
->
-> 💡 Importação fica fora do Simples.
+> 🪤 A regra é a dispensa, mas atividades do Anexo IV recolhem a patronal à parte.
 >
 
-> **Como já foi cobrado — FGV / 2023**
->
-> O Simples Nacional é um regime especial unificado de arrecadação de tributos que atua como grande facilitador do cumprimento das obrigações tributárias por parte das Microempresas (ME) e Empresas de Pequeno Porte (EPP), pois abrange, em uma única cobrança, uma série de tributos devidos pelos sujeitos passivos tributários. A respeito das incidências de ICMS cujo recolhimento está abarcado pelo Simples Nacional, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) O ICMS devido por EPP nas operações sujeitas ao regime de substituição tributária com carnes e suas preparações não está abarcado pelo regime do Simples Nacional. ( ) O ICMS devido por ME nas operações sujeitas ao regime de substituição tributária com telhas e caixas d’água está abarcado pelo regime do Simples Nacional. ( ) O ICMS devido por EPP nas operações sujeitas ao regime de substituição tributária com produtos cerâmicos não está abarcado pelo regime do Simples Nacional. As afirmativas são, respectivamente,
->
-> - A) V – V – F.
->
-> - B) V – F – V.
->
-> - C) V – F – F.
->
-> - D) F – V – F.
->
-> - E) F – F – V.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 13** ▸ **§ 1º** ▸ **XIII** ▸ **a** · LC 123/2006
->
-> 📌 Na substituição tributária, carnes e produtos cerâmicos ficam ==fora do Simples==, assim como telhas e caixas d’água, que não estão ~~abarcadas~~.
->
-> 🔑 substituição tributária · carnes · telhas · produtos cerâmicos
->
-> 🪤 O porte da empresa, ME ou EPP, não muda a exclusão.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; inverte o julgamento das duas últimas afirmativas.
->
-> - Letra C: Errada; a terceira é verdadeira, pois produtos cerâmicos ficam fora.
->
-> - Letra D: Errada; inverte o julgamento das três afirmativas.
->
-> - Letra E: Errada; a primeira é verdadeira, pois carnes ficam fora.
->
-> 💡 Os três itens estão na lista de fora.
->
-
-> **Pegadinha provável:** Cada alternativa errada junta um tributo incluído a um excluído.
+> **Pegadinha provável:** A regra é a dispensa, mas atividades do Anexo IV recolhem a patronal à parte.
 
 **Art. 18 · LC 123**
 
@@ -35486,85 +21651,22 @@ III - PD: parcela a deduzir constante dos Anexos I a V desta Lei Complementar, (
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — FGV / 2023**
+> **Como já foi cobrado — CEBRASPE / 2025**
 >
-> O Microempreendedor Individual (MEI) pode optar pelo recolhimento dos tributos abrangidos pelo Simples Nacional. Em relação ao MEI, assinale a afirmativa correta.
+> A respeito das consequências tributárias dos contratos de prestação de serviços de vigilância armada com cessão de mão de obra, julgue o item a seguir. As microempresas e as empresas de pequeno porte que prestam serviço de vigilância mediante cessão de mão de obra não podem recolher impostos e contribuições pelo regime do Simples Nacional.
 >
-> - A) Servidores públicos federais, no exercício de suas atividades, podem ser microempreendedores individuais, nos termos da Lei nº 8.112/90.
->
-> - B) Não há limites de receita bruta anual para o enquadramento como MEI, desde que empreendedor atue como empresário individual.
->
-> - C) A pessoa inscrita como MEI pode ser sócia de outras empresas, respeitado o limite de receita bruta anual previsto pela legislação do Simples Nacional.
->
-> - D) possível o enquadramento, como MEI, do empreendedor que exerça as atividades de industrialização, comercialização ou prestação de serviços no âmbito rural, ainda que este possua um único empregado, que receba salário mínimo ou o piso salarial da categoria.
->
-> - E) O MEI não pode, em qualquer hipótese, utilizar sua residência como sede do estabelecimento.
->
-> **Gabarito:** D
+> **Gabarito:** Errado
 >
 > **Resolução**
 >
-> ⚖️ **Art. 18-C** · LC 123/2006
+> ⚖️ **Art. 18** ▸ **§ 5º-C** · LC 123/2006
 >
-> 📌 Pode ser MEI o empreendedor rural que industrialize, comercialize ou preste serviços, mesmo com ==um único empregado== remunerado pelo mínimo ou piso.
+> 📌 ME e EPP de vigilância com cessão de mão de obra ==podem optar== pelo Simples; ~~não podem recolher~~ é erro, pois a contribuição patronal é recolhida fora do DAS.
 >
-> 🔑 MEI · âmbito rural · único empregado · piso salarial
+> 🔑 vigilância · cessão de mão de obra · Simples Nacional · impostos e contribuições
 >
-> 🪤 O MEI pode usar a residência como sede em certas condições, o que derruba o "em qualquer hipótese".
+> ⚠️ A cessão de mão de obra em geral é vedada; a ressalva alcança construção, vigilância, limpeza, conservação e advocacia.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o regime estatutário federal veda ao servidor exercer o comércio como empresário.
->
-> - Letra B: Errada; há limite anual de receita bruta para o MEI.
->
-> - Letra C: Errada; o MEI não pode participar de outra empresa como sócio.
->
-> - Letra E: Errada; a residência pode servir de sede quando não for indispensável local próprio.
->
-> 💡 MEI: não é sócio de outra empresa e tem no máximo um empregado.
->
-
-> **Como já foi cobrado — FGV / 2022**
->
-> A Lei Complementar Federal nº 123/2006 prevê um regime ainda mais simplificado de recolhimento de impostos e contribuições abrangidos pelo Simples Nacional aos Microempreendedores Individuais (MEI). Sobre o regime de arrecadação instituído para o MEI, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) O Empresário Individual que possua mais de um estabelecimento não poderá optar pelo regime especial em valores fixos. ( ) O MEI é modalidade de microempresa. ( ) O MEI constituído na forma de startup poderá optar pela sistemática de recolhimento em valores fixos mensais. As afirmativas são, na ordem apresentada, respectivamente,
->
-> - A) V – V – F.
->
-> - B) V – F – F.
->
-> - C) F – V – V.
->
-> - D) F – V – F.
->
-> - E) F – F – V.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 18-A** ▸ **§ 4º** · LC 123/2006
->
-> 📌 O MEI é ==modalidade de microempresa==, não pode ter mais de um estabelecimento e, como ==startup==, não ~~pode~~ recolher em valores fixos.
->
-> 🔑 MEI · mais de um estabelecimento · modalidade de microempresa · startup
->
-> 🪤 A frase sobre startup inverte uma vedação em permissão.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a segunda afirmativa é verdadeira.
->
-> - Letra C: Errada; a primeira é verdadeira e a terceira é falsa.
->
-> - Letra D: Errada; a primeira afirmativa é verdadeira.
->
-> - Letra E: Errada; inverte o valor das três afirmativas.
->
-> 💡 Startup e MEI de valor fixo não combinam.
->
-
-> **Pegadinha provável:** O MEI pode usar a residência como sede em certas condições, o que derruba o "em qualquer hipótese".
 
 **Art. 17 · LC 123**
 
@@ -35611,56 +21713,7 @@ V - que possua débito com o Instituto Nacional do Seguro Social - INSS, ou com 
 >
 > 🪤 Respeitar o limite de receita não afasta a vedação pela atividade.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o transporte de passageiros entre municípios tem vedação, salvo exceções.
->
-> - Letra C: Errada; a vedação atinge o próprio ingresso, não apenas o recolhimento do ISS.
->
-> - Letra D: Errada; respeitar o limite de receita não supera a vedação pela atividade.
->
-> - Letra E: Errada; não há alíquota agravada para permitir a opção.
->
 > 💡 Passageiro entre cidades: em regra, fora.
->
-
-> **Como já foi cobrado — FGV / 2023**
->
-> A Lei Complementar nº 123/2006 veicula algumas situações que, caso presentes, impedem a microempresa ou empresa de pequeno porte de recolher os impostos e contribuições na forma do Simples Nacional. A única situação que não impede a adesão ao Simples Nacional por parte de tais empresas é:
->
-> - A) possuir débito de foro com a União cuja exigibilidade não esteja suspensa;
->
-> - B) prestar serviço de transporte intermunicipal de passageiros por via fluvial;
->
-> - C) exercer atividade de produção de munição;
->
-> - D) exercer atividade de produção de cervejas sem álcool por cervejaria de grande porte;
->
-> - E) realizar cessão de mão de obra.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 17** ▸ **VI** · LC 123/2006
->
-> 📌 O transporte intermunicipal de passageiros por via ==fluvial== não impede o Simples, e não se confunde com ~~cessão de mão de obra~~, que é vedada.
->
-> 🔑 não impede · transporte intermunicipal de passageiros · fluvial · Simples Nacional
->
-> 🪤 Transporte intermunicipal de passageiros costuma ser vedação, mas a via fluvial é exceção.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; débito com a Fazenda Federal sem exigibilidade suspensa impede a opção.
->
-> - Letra C: Errada; a produção de munição é atividade vedada.
->
-> - Letra D: Errada; a cerveja sem álcool de grande porte não está nas exceções permitidas.
->
-> - Letra E: Errada; a cessão de mão de obra é, em regra, vedada.
->
-> 💡 Passageiros pelo rio entram no Simples.
 >
 
 > **Pegadinha provável:** Respeitar o limite de receita não afasta a vedação pela atividade.
@@ -35680,85 +21733,36 @@ II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, ==rec
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — FGV / 2023**
+> **Como já foi cobrado — CEBRASPE / 2025**
 >
-> O Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte, conhecido como Simples Nacional, foi criado com a edição da Lei Complementar nº 123, de 14 de dezembro de 2006, com o objetivo de estabelecer normas gerais para um tratamento diferenciado e favorecido às microempresas e empresas de pequeno porte. Acerca do Simples Nacional, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) O sistema unificado de arrecadação do Simples abrange todos os impostos federais, além do ICMS e do ISS. ( ) As alíquotas, de acordo com as faixas de receita bruta, são idênticas para todos os tipos de atividades das empresas inscritas no Simples Nacional. ( ) Receita bruta máxima, para fins de enquadramento de empresas de pequeno porte no Simples nacional, é de R$ 4.800.000,00 anuais, sem prejuízo da adição de eventuais receita decorrentes da exportação de mercadorias ou serviços, desde que estas receitas também não excedam o limite de R$ 4.800.000,00. As afirmativas são, respectivamente,
+> De acordo com a Resolução CGSN n.º 140/2018, para fins de opção e permanência no regime tributário do simples nacional, são consideradas receitas brutas as que decorram de
 >
-> - A) F - F - V.
+> - A) verbas de patrocínio e venda de bens do ativo imobilizado.
 >
-> - B) F - V - V.
+> - B) gorjetas, royalties e verbas de patrocínio.
 >
-> - C) F - F - F.
+> - C) royalties, ganhos líquidos auferidos em aplicações de renda variável e gorjetas.
 >
-> - D) V - F - V.
+> - D) ganhos líquidos auferidos em aplicações de renda fixa, venda de bens do ativo imobilizado e royalties.
 >
-> - E) V - V - F.
+> - E) venda de bens do ativo imobilizado, verbas de patrocínio e ganhos líquidos auferidos em aplicações de renda variável.
 >
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 3º** ▸ **§ 14** · LC 123/2006
->
-> 📌 A EPP pode faturar até R$ 4.800.000,00 e ainda ==outro tanto em exportação==; o Simples não abrange todos os impostos federais nem tem alíquota única.
->
-> 🔑 Simples Nacional · alíquotas · exportação · R$ 4.800.000,00
->
-> 🪤 A primeira afirmativa seduz ao citar ICMS e ISS, mas erra ao incluir todos os impostos federais.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a segunda afirmativa é falsa, pois as alíquotas variam conforme a atividade.
->
-> - Letra C: Errada; a terceira afirmativa é verdadeira.
->
-> - Letra D: Errada; o Simples não abrange todos os impostos federais.
->
-> - Letra E: Errada; as duas primeiras são falsas e a terceira é verdadeira.
->
-> 💡 Exportação tem limite adicional próprio.
->
-
-> **Como já foi cobrado — FGV / 2022**
->
-> O Simples Nacional é um regime tributário diferenciado para micro e pequenas empresas. Uma de suas medidas inclui
->
-> - A) a aplicação de uma alíquota única e reduzida para as empresas que se enquadrem no regime.
->
-> - B) um limite de receita anual de até R$ 4,8 milhões para que micro e pequenas empresas sejam elegíveis, auferido no ano-calendário anterior.
->
-> - C) a possibilidade de contratação de até um empregado com salário de um salário-mínimo pelas microempresas.
->
-> - D) o impedimento de se beneficiar desse tratamento jurídico diferenciado, a filial de empresa com sede no exterior.
->
-> - E) a dispensa das empresas optantes de apresentarem a Relação Anual de Informações Sociais - RAIS e o Cadastro Geral de Empregados e Desempregados CAGED.
->
-> **Gabarito:** D
+> **Gabarito:** B
 >
 > **Resolução**
 >
-> ⚖️ **Art. 3º** ▸ **§4º** ▸ **II** · LC 123/2006
+> ⚖️ **Art. 3** · LC 123/2006
 >
-> 📌 A ==filial de empresa com sede no exterior== ==não se beneficia== do tratamento diferenciado, e o regime não tem ~~alíquota única~~.
+> 📌 Integram a receita bruta do Simples ==gorjetas, royalties e patrocínio==, e não ~~venda de imobilizado nem ganhos financeiros~~.
 >
-> 🔑 filial · sede no exterior · tratamento jurídico diferenciado · Simples Nacional
+> 🔑 gorjetas · royalties · verbas de patrocínio · receitas brutas
 >
-> 🪤 O limite de receita citado atrai, mas a lei o mede em cada ano-calendário, e não apenas no anterior.
+> 🪤 Cada alternativa errada mistura um item que compõe a receita com outro que fica fora.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; as alíquotas variam conforme a atividade e a faixa de receita.
->
-> - Letra B: Errada; a receita é aferida em cada ano-calendário, e não apenas no anterior.
->
-> - Letra C: Errada; o limite de um empregado é próprio do MEI, não das microempresas.
->
-> - Letra E: Errada; o regime não traz dispensa geral dessas informações trabalhistas.
->
-> 💡 Filial de estrangeira fica de fora.
+> 💡 Gorjeta, royalty e patrocínio entram; imobilizado e aplicação saem.
 >
 
-> **Pegadinha provável:** A primeira afirmativa seduz ao citar ICMS e ISS, mas erra ao incluir todos os impostos federais.
+> **Pegadinha provável:** Cada alternativa errada mistura um item que compõe a receita com outro que fica fora.
 
 **Art. 44 · LC 123**
 
@@ -35797,230 +21801,14 @@ II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, ==rec
 >
 > 🪤 A margem geral de empate é trocada pela do pregão.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; traz corretamente o dever de tratamento favorecido nas contratações públicas e seus objetivos.
->
-> - Letra C: Errada; a falta de três fornecedores competitivos locais ou regionais de fato afasta o benefício.
->
-> - Letra D: Errada; a licitação exclusiva nos itens até esse valor é realmente obrigatória.
->
-> - Letra E: Errada; o prazo de regularização e sua finalidade estão corretos.
->
 > 💡 Pregão: metade da margem geral (5% em vez de 10%).
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> De acordo com o previsto na Lei nº 123/2006, como forma de privilegiar pequenos negócios, serão consideradas empates aquelas situações em que as propostas de microempresas e empresas de pequeno porte sejam iguais ou superiores à proposta mais bem classificada, em até
->
-> - A) 10%.
->
-> - B) 15%.
->
-> - C) 20%.
->
-> - D) 25%.
->
-> - E) 30%.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 44** ▸ **§1º** · LC 123/2006
->
-> 📌 Há empate quando a proposta da pequena empresa é igual ou até ==10%== superior à mais bem classificada.
->
-> 🔑 empates · proposta mais bem classificada · microempresas · 10%
->
-> ⚠️ No pregão, a margem é de 5%.
->
-> 🪤 A margem do pregão é menor, mas o enunciado pede a regra geral.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; percentual sem previsão para o empate.
->
-> - Letra C: Errada; supera a margem legal de empate.
->
-> - Letra D: Errada; não corresponde à margem legal.
->
-> - Letra E: Errada; amplia indevidamente a margem de empate.
->
-> 💡 Geral 10%, pregão 5%.
 >
 
 > **Pegadinha provável:** A margem geral de empate é trocada pela do pregão.
 
-**Art. 20 · LC 123**
-
-**Art. 20.** A opção feita na forma do art. 19 desta Lei Complementar pelos Estados importará adoção do mesmo limite de ==receita bruta== anual para efeito de recolhimento na forma do ISS dos Municípios nele localizados, bem como para o do ISS devido no Distrito Federal. (Vide Lei Complementar nº 214, de 16/1/2025)
-
-§ 1º A empresa de pequeno porte que ultrapassar os limites a que se referem o caput e o § 4º do art. 19 estará automaticamente impedida de recolher o ICMS e o ISS na forma do ==Simples Nacional==, a partir do mês subsequente àquele em que tiver ocorrido o excesso, relativamente aos seus estabelecimentos localizados na unidade da Federação que os houver adotado, ressalvado o disposto nos §§ 11 e 13 do art. 3º. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
-
-§ 1º-A Os efeitos do impedimento previsto no § 1º ocorrerão no ano-calendário subsequente se o excesso verificado não for superior a 20% (vinte por cento) dos limites referidos.
-
-§ 2º O disposto no § 1º deste artigo não se aplica na hipótese de o Estado ou de o Distrito Federal adotarem, compulsoriamente ou por opção, a aplicação de faixa de ==receita bruta== superior à que vinha sendo utilizada no ano-calendário em que ocorreu o excesso da ==receita bruta==.
-
-(…) trecho; veja o artigo completo no ⚖️ da questão.
-
-
-> **Como já foi cobrado — FGV / 2023**
->
-> Todos os Estados e Municípios participam obrigatoriamente do Simples Nacional. Entretanto, a depender da participação de cada Estado no Produto Interno Bruto (PIB) brasileiro, poderão ser adotados pelos Estados limites diferenciados de receita bruta de EPP (sublimites), para efeitos de recolhimento de ICMS e ISS, conforme o caso. Acerca dos sublimites, assinale a afirmativa correta.
->
-> - A) O sublimite adotado por um Estado se aplica obrigatoriamente ao recolhimento do ISS dos Municípios nele localizados.
->
-> - B) Os sublimites são limites diferenciados de receita líquida das empresas inseridas no simples, aplicados aos optantes por este regime fiscal, válidos para efeito de recolhimento do ICMS, ISS e IPI.
->
-> - C) A taxa de inflação do ano anterior ao que será estabelecido o sublimite é que determina a possibilidade de os Estados ou o Distrito Federal adotarem valor maior ou menor de sublimite.
->
-> - D) O sublimite adotado por Estados é aplicado para o recolhimento de todos os tributos abrangidos pelo Simples Nacional, inclusive contribuições e impostos federais.
->
-> - E) O recolhimento do ISS dos Municípios não é afetado pelo sublimite adotado pelo Estado em que se localizam, em homenagem ao princípio federativo.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 20** · LC 123/2006
->
-> 📌 O sublimite adotado pelo Estado vale ==obrigatoriamente== para o ISS dos seus Municípios, e não ~~para os tributos federais~~.
->
-> 🔑 sublimite · ISS · Municípios · receita bruta
->
-> 🪤 A autonomia municipal não permite afastar o sublimite estadual.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; o sublimite é de receita bruta e não se aplica ao IPI.
->
-> - Letra C: Errada; o critério é a participação do Estado no PIB, não a inflação.
->
-> - Letra D: Errada; o sublimite não alcança os tributos federais.
->
-> - Letra E: Errada; o ISS dos Municípios segue o sublimite do respectivo Estado.
->
-> 💡 Sublimite do Estado puxa o ISS.
->
-
-> **Pegadinha provável:** A autonomia municipal não permite afastar o sublimite estadual.
-
-**Art. 21 · LC 123**
-
-**Art. 21.** Os tributos devidos, apurados na forma dos arts. 18 a 20 desta Lei Complementar, deverão ser pagos:
-
-I - por meio de documento único de arrecadação, instituído pelo Comitê Gestor;
-
-II - (REVOGADO)
-
-III - enquanto não regulamentado pelo Comitê Gestor, até o último dia útil da primeira quinzena do mês subsequente àquele a que se referir;
-
-IV - em banco integrante da rede arrecadadora do ==Simples Nacional==, na forma regulamentada pelo Comitê Gestor.
-
-§ 1º Na hipótese de a microempresa ou a empresa de pequeno porte possuir filiais, o recolhimento dos tributos do ==Simples Nacional== dar-se-á por intermédio da matriz.
-
-§ 2º Poderá ser adotado sistema simplificado de arrecadação do ==Simples Nacional==, inclusive sem utilização da rede bancária, mediante requerimento do Estado, Distrito Federal ou Município ao Comitê Gestor.
-
-§ 3º O valor não pago até a data do vencimento sujeitar-se-á à incidência de encargos legais na forma prevista na legislação do imposto sobre a renda.
-
-§ 3º-A (Vide Lei Complementar nº 214, de 16/1/2025)
-
-§ 4º A retenção na fonte de ISS das ==microempresas== ou das empresas de pequeno porte optantes pelo ==Simples Nacional== somente será permitida se observado o disposto no art. 3º da Lei Complementar nº 116, de 31 de julho de 2003, e deverá observar as seguintes normas: (Vide Lei Complementar nº 214, de 16/1/2025)
-
-(…) trecho; veja o artigo completo no ⚖️ da questão.
-
-
-> **Como já foi cobrado — FGV / 2023**
->
-> Acerca da retenção na fonte de ISS das microempresas ou das empresas de pequeno porte optantes pelo Simples Nacional que observam o disposto no Art. 3º da Lei Complementar nº 116/2003, analise as afirmativas a seguir, considerando V para a(s) verdadeira(s) e F para a(s) falsa(s). ( ) A alíquota aplicável na retenção na fonte deverá ser informada no documento fiscal e corresponderá à alíquota efetiva de ISS a que a microempresa ou a empresa de pequeno porte estiver sujeita no mês anterior ao da prestação. ( ) Na hipótese de a microempresa ou empresa de pequeno porte estar sujeita à tributação do ISS no Simples Nacional por valores fixos mensais, caberá a retenção na fonte pela alíquota efetiva de 2%. ( ) Não será eximida a responsabilidade do prestador de serviços quando a alíquota do ISS informada no documento fiscal for inferior à devida, hipótese em que o recolhimento dessa diferença será realizado em guia própria do Município. A sequência correta é:
->
-> - A) V, V, V;
->
-> - B) V, V, F;
->
-> - C) V, F, V;
->
-> - D) F, V, F;
->
-> - E) F, F, V.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 21** ▸ **§ 4º** · LC 123/2006
->
-> 📌 Na retenção do ISS, informa-se a alíquota efetiva do mês anterior; com ==valor fixo== ==não há retenção==; o prestador responde pela diferença, em guia do Município.
->
-> 🔑 retenção na fonte · alíquota efetiva · valores fixos mensais · guia própria do Município
->
-> 🪤 Os 2% existem para o início de atividades, e não para quem recolhe valor fixo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a segunda afirmativa é falsa, pois no valor fixo não há retenção.
->
-> - Letra B: Errada; a segunda é falsa e a terceira é verdadeira.
->
-> - Letra D: Errada; inverte o valor das três afirmativas.
->
-> - Letra E: Errada; a primeira afirmativa é verdadeira.
->
-> 💡 Valor fixo, retenção zero; início de atividade, 2%.
->
-
-> **Pegadinha provável:** Os 2% existem para o início de atividades, e não para quem recolhe valor fixo.
-
-**Art. 42 · LC 123**
-
-**Art. 42.** Nas licitações públicas, a comprovação de regularidade fiscal e trabalhista das ==microempresas== e das empresas de pequeno porte somente será exigida para efeito de assinatura do contrato. (Artigo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
-
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Devido à sua natureza, a participação de microempresas e empresas de pequeno porte em certames licitatórios realizados pela Administração Pública possui algumas peculiaridades em comparação com outras organizações. Com relação à comprovação de regularidade fiscal e trabalhista dessas empresas, conforme disposto na Lei nº 123/2006, assinale a afirmativa correta.
->
-> - A) Serão exigidas apenas durante a execução do serviço, após realizada a contratação.
->
-> - B) Apenas a comprovação de regularidade fiscal será exigida após a assinatura do contrato.
->
-> - C) Apenas a comprovação de regularidade trabalhista será exigida, sendo imprescindível para a participação no processo licitatório.
->
-> - D) Serão ambas as comprovações exigidas, sendo imprescindíveis para a participação no processo licitatório.
->
-> - E) Serão ambas as comprovações exigidas no momento de assinatura do contrato.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 42** · LC 123/2006
->
-> 📌 A comprovação da regularidade fiscal e trabalhista das pequenas empresas só é exigida para a ==assinatura do contrato==.
->
-> 🔑 regularidade fiscal e trabalhista · assinatura do contrato · certames licitatórios · microempresas
->
-> ⚠️ A documentação deve ser apresentada no certame, mesmo com restrições.
->
-> 🪤 Apresentar os documentos na licitação não é o mesmo que ter de comprovar a regularidade nessa fase.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a comprovação não fica adiada para a execução do serviço.
->
-> - Letra B: Errada; as duas regularidades seguem a mesma regra, exigidas para assinar o contrato.
->
-> - Letra C: Errada; a trabalhista não é a única nem é condição para participar.
->
-> - Letra D: Errada; restrições na regularidade não impedem a participação.
->
-> 💡 Regularidade se cobra na assinatura.
->
-
-> **Pegadinha provável:** Apresentar os documentos na licitação não é o mesmo que ter de comprovar a regularidade nessa fase.
-
+- **Art. 20 · LC 123** — A opção feita na forma do art. 19 desta Lei Complementar pelos Estados importará adoção do mesmo limite de receita bruta anual para efeito de recolhim… (1 questão)
+- **Art. 21 · LC 123** — Os tributos devidos, apurados na forma dos arts. 18 a 20 desta Lei Complementar, deverão ser pagos: I - por meio de documento único de arrecadação, in… (1 questão)
+- **Art. 42 · LC 123** — Nas licitações públicas, a comprovação de regularidade fiscal e trabalhista das microempresas e das empresas de pequeno porte somente será exigida par… (1 questão)
 **Palavras-chave:** simples nacional · csll · microempresas · receita bruta · valores fixos mensais · irpj · microempreendedor individual · transporte intermunicipal de passageiros
 
 **O que a banca cobra**
@@ -36116,56 +21904,7 @@ Parágrafo único. Enquanto o ==Comitê Gestor== não regulamentar o prazo para 
 >
 > 🪤 A banca pode trocar o CGSN pelo CGIBS, que aparece apenas como destinatário do IBS.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O CGIBS figura como destinatário do IBS, e não como quem define o sistema de repasses.
->
-> - Letra C: Errada; O Fórum trata de aspectos não tributários do tratamento favorecido.
->
-> - Letra D: Errada; O CGSIM cuida de atos cadastrais e do registro e legalização de empresas.
->
-> - Letra E: Errada; O CONFAZ indica representantes estaduais, mas não define o sistema de repasses.
->
 > 💡 Quem reparte o Simples é o gestor do Simples.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Enquanto o Comitê Gestor não regulamentar o prazo para o repasse do valor correspondente ao ICMS, esse repasse será efetuado
->
-> - A) no prazo fixado pela legislação do imposto sobre a renda para os encargos legais federais.
->
-> - B) até o último dia útil da primeira quinzena do mês subsequente ao da arrecadação.
->
-> - C) nos prazos estabelecidos em convênios celebrados no âmbito do colegiado previsto na Constituição Federal.
->
-> - D) nos prazos definidos por lei de cada Estado ou do Distrito Federal beneficiário.
->
-> - E) nos prazos estabelecidos por resolução do Comitê Gestor do Imposto sobre Bens e Serviços.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 22** ▸ **parágrafo único** · LC 123/2006
->
-> 📌 Sem regulamentação do Comitê Gestor, o repasse do ICMS segue os prazos dos ==convênios do colegiado constitucional==.
->
-> 🔑 ICMS · prazo de repasse · convênios · regra transitória
->
-> 🪤 A banca pode usar o prazo de pagamento do contribuinte como se fosse o prazo de repasse.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A legislação do imposto sobre a renda rege os encargos do valor pago em atraso.
->
-> - Letra B: Errada; Essa referência temporal trata do pagamento pelo contribuinte, e não do repasse do ICMS.
->
-> - Letra D: Errada; A regra transitória remete a convênios, e não à lei de cada ente.
->
-> - Letra E: Errada; O CGIBS não é a instância indicada para o prazo transitório do ICMS.
->
-> 💡 ICMS sem prazo do CGSN? Vale o convênio.
 >
 
 > **Pegadinha provável:** A banca pode trocar o CGSN pelo CGIBS, que aparece apenas como destinatário do IBS.
@@ -36221,56 +21960,7 @@ IV - em banco integrante da rede arrecadadora do Simples Nacional, na forma regu
 >
 > 🪤 A banca pode exigir banco oficial ou atribuir a regulamentação a outro órgão.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Não há exclusividade de banco oficial federal.
->
-> - Letra C: Errada; A rede é a do Simples Nacional, regulamentada pelo Comitê Gestor.
->
-> - Letra D: Errada; Exige-se que o banco integre a rede arrecadadora.
->
-> - Letra E: Errada; A regulamentação cabe ao Comitê Gestor.
->
 > 💡 Banco da rede do Simples, regra do Comitê.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> O recolhimento dos tributos apurados no Simples Nacional, cujo total arrecadado será depois objeto de repasse, deve ser feito por meio de
->
-> - A) guias distintas para cada ente federado, instituídas pelo Comitê Gestor.
->
-> - B) documento único de arrecadação, instituído por cada Estado ou Município.
->
-> - C) documento único de arrecadação, instituído pelo Instituto Nacional do Seguro Social.
->
-> - D) documento único de arrecadação, instituído pelo Comitê Gestor.
->
-> - E) documento federal para os tributos da União e guia própria para ICMS e ISS.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 21** ▸ **I** · LC 123/2006
->
-> 📌 Os tributos do Simples Nacional são pagos por ==documento único de arrecadação== instituído pelo Comitê Gestor.
->
-> 🔑 documento único · arrecadação · Comitê Gestor · recolhimento
->
-> 🪤 A banca pode sugerir guias separadas por ente em razão da posterior repartição.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O documento de arrecadação é único.
->
-> - Letra B: Errada; A instituição do documento cabe ao Comitê Gestor.
->
-> - Letra C: Errada; O INSS é destinatário de repasse, e não instituidor do documento.
->
-> - Letra E: Errada; Não há separação de guias por esfera federativa.
->
-> 💡 Paga junto, reparte depois.
 >
 
 > **Pegadinha provável:** A banca pode exigir banco oficial ou atribuir a regulamentação a outro órgão.
@@ -36313,16 +22003,6 @@ III - Comitê para Integração das Administrações Tributárias e Gestão da R
 > 🔑 CGSN · composição · entes federados · Sebrae
 >
 > 🪤 A banca pode apresentar paridade entre as três esferas ou esquecer o peso maior da União.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Estados com Distrito Federal e Municípios têm 2 representantes cada.
->
-> - Letra B: Errada; Inverte os números da União e dos Estados.
->
-> - Letra D: Errada; Os Municípios têm 2 representantes.
->
-> - Letra E: Errada; A União tem 4 representantes.
 >
 > 💡 CGSN: 4-2-2, mais 1 e 1.
 >
@@ -36402,45 +22082,6 @@ X - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — FGV / 2023**
->
-> O Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional), previsto na Lei Complementar nº 123/2006, abrange:
->
-> - A) Imposto sobre a Renda da Pessoa Jurídica; Contribuição Social sobre o Lucro Líquido; Imposto sobre Serviços de Qualquer Natureza;
->
-> - B) Imposto sobre a Renda da Pessoa Jurídica; Imposto sobre a Propriedade Territorial Rural; Imposto sobre Serviços de Qualquer Natureza;
->
-> - C) Contribuição Social sobre o Lucro Líquido; IPI incidente na importação de bens e serviços; ICMS devido por ocasião do desembaraço aduaneiro;
->
-> - D) Imposto sobre a Renda da Pessoa Jurídica; Imposto sobre a Importação de Produtos Estrangeiros; Imposto sobre Operações de Crédito, Câmbio e Seguro, ou Relativas a Títulos ou Valores Mobiliários;
->
-> - E) Imposto sobre a Exportação de Produtos Nacionais ou Nacionalizados; Imposto sobre Operações de Crédito, Câmbio e Seguro, ou Relativas a Títulos ou Valores Mobiliários; ICMS devido por ocasião do desembaraço aduaneiro.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 13** · LC 123/2006
->
-> 📌 O Simples abrange ==IRPJ, CSLL e ISS==, e não ~~ITR, Imposto de Importação ou IOF~~.
->
-> 🔑 Simples Nacional · Imposto sobre a Renda da Pessoa Jurídica · Contribuição Social sobre o Lucro Líquido · abrange
->
-> 🪤 Uma alternativa mistura IRPJ e ISS com o ITR, que fica fora do documento único.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; o ITR não integra o Simples.
->
-> - Letra C: Errada; IPI e ICMS na importação são recolhidos por fora.
->
-> - Letra D: Errada; Imposto de Importação e IOF ficam fora do regime.
->
-> - Letra E: Errada; nenhum dos três está no documento único.
->
-> 💡 Importação, exportação, IOF e ITR ficam de fora.
->
-
 > **Como já foi cobrado — CEBRASPE / 2023**
 >
 > À luz da Lei Complementar n.º 123/2006 (Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte), assinale a opção correta.
@@ -36467,18 +22108,8 @@ X - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar
 >
 > 🪤 Vendas canceladas não entram na receita bruta, e o MEI só pode ter um estabelecimento.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; as vendas canceladas e os descontos incondicionais não entram no cálculo da receita bruta.
->
-> - Letra B: Errada; os requisitos de segurança sanitária, metrologia e controle ambiental continuam exigidos.
->
-> - Letra D: Errada; o limite do MEI é de um único estabelecimento, não de cinco.
->
-> - Letra E: Errada; a inadimplência da ME ou EPP pode levar à inscrição no CADIN, como a de qualquer devedor.
->
 
-> **Pegadinha provável:** Uma alternativa mistura IRPJ e ISS com o ITR, que fica fora do documento único.
+> **Pegadinha provável:** Vendas canceladas não entram na receita bruta, e o MEI só pode ter um estabelecimento.
 
 **Art. 23 · LC 123**
 
@@ -36519,56 +22150,7 @@ X - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar
 >
 > 🪤 Fornecedor que recolhe ICMS em valor fixo não transfere crédito.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; o recolhimento do ICMS por valor fixo impede o crédito.
->
-> - Letra C: Errada; o optante do Simples não aproveita créditos.
->
-> - Letra D: Errada; não há direito para optante nem esse requerimento anual.
->
-> - Letra E: Errada; o crédito é para comercialização ou industrialização, e tem limite.
->
 > 💡 Crédito: comprador fora do Simples, mercadoria para revender ou industrializar.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A sociedade Alfa, não optante pelo Simples Nacional, adquire mercadorias de uma microempresa optante por esse regime. Não se verifica nenhuma das hipóteses que afastam o creditamento. Nesse caso, Alfa
->
-> - A) terá direito a crédito de ICMS se as mercadorias forem destinadas a uso ou consumo próprio, limitado ao ICMS efetivamente devido pela fornecedora nessas aquisições.
->
-> - B) terá direito a crédito de ICMS se as mercadorias forem destinadas a comercialização ou industrialização, limitado ao ICMS efetivamente devido pela fornecedora nessas aquisições.
->
-> - C) terá direito a crédito de ICMS se as mercadorias forem destinadas a comercialização ou industrialização, calculado pela alíquota aplicável às empresas do regime normal de apuração.
->
-> - D) terá direito a crédito de todos os tributos abrangidos pelo Simples Nacional, se as mercadorias forem destinadas a comercialização ou industrialização pela adquirente.
->
-> - E) não terá direito a crédito de ICMS, porque as optantes pelo Simples Nacional não transferem créditos de impostos abrangidos pelo regime em nenhuma hipótese.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 23** ▸ **§ 1º** · LC 123/2006
->
-> 📌 A pessoa jurídica não optante tem crédito do ICMS nas aquisições de mercadorias de ME ou EPP optante destinadas à comercialização ou industrialização, ==limitado ao ICMS efetivamente devido pela optante== nessas aquisições.
->
-> 🔑 crédito de ICMS · adquirente não optante · comercialização ou industrialização · limite do devido
->
-> 🪤 A banca tende a trocar a destinação para uso e consumo ou a estender o crédito a todos os tributos do Simples Nacional.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O crédito exige que as mercadorias se destinem à comercialização ou à industrialização, e não a uso ou consumo.
->
-> - Letra C: Errada; O crédito tem como limite o ICMS efetivamente devido pela optante, e não o que resultaria do regime normal.
->
-> - Letra D: Errada; O direito ao crédito previsto para essa aquisição refere-se ao ICMS, e não a todos os tributos do regime.
->
-> - Letra E: Errada; A vedação geral convive com a ressalva que assegura crédito de ICMS à adquirente não optante.
->
-> 💡 Comprou do Simples para vender ou industrializar: credita só o ICMS que o fornecedor deve.
 >
 
 > **Pegadinha provável:** Fornecedor que recolhe ICMS em valor fixo não transfere crédito.
@@ -36615,16 +22197,6 @@ X - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar
 > 🔑 ação fiscal · estabelecimento · AINF · CNPJ da matriz
 >
 > 🪤 O AINF é documento único para a obrigação principal, não para as obrigações acessórias.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o prazo de encerramento segue a legislação do ente fiscalizador, não um prazo específico da lei complementar.
->
-> - Letra B: Errada; a apuração considera em conjunto as receitas de todos os estabelecimentos, e não cada um isoladamente.
->
-> - Letra D: Errada; o AINF é o documento único para a obrigação principal, não para as acessórias.
->
-> - Letra E: Errada; a autuação por obrigação acessória segue a legislação do próprio ente, sem registro obrigatório no Sefisc.
 >
 > 💡 Fiscaliza na filial, autua na matriz.
 >
@@ -36676,16 +22248,6 @@ III - a movimentação dos recursos deve ser realizada exclusivamente mediante d
 >
 > 🪤 A alienação fiduciária é apenas uma faculdade, e o registro da operação não pode ser dispensado.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; os limites da usura não se aplicam, mas a lei não impõe capitalização anual.
->
-> - Letra C: Errada; a alienação fiduciária é uma faculdade, não garantia obrigatória.
->
-> - Letra D: Errada; a movimentação é feita exclusivamente por contas de depósito das partes, sem ressalva contratual.
->
-> - Letra E: Errada; o registro é obrigatório, sem dispensa para microempresa.
->
 > 💡 ESC ganha só com juros.
 >
 
@@ -36722,63 +22284,12 @@ III - a movimentação dos recursos deve ser realizada exclusivamente mediante d
 >
 > 🪤 A liberdade de negociação parece incompatível com o teto por sócio, mas os dois convivem.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; essas sociedades integram o Sistema Financeiro Nacional e não são disciplinadas pelo CGSN.
->
-> - Letra C: Errada; a forma exigida é a de sociedade por ações.
->
-> - Letra D: Errada; admitem-se também sócios investidores, inclusive pessoas jurídicas.
->
-> - Letra E: Errada; a garantia sobre recebíveis securitizados é permitida.
->
 > 💡 SGS: sociedade por ações, negociação livre com teto.
 >
 
 > **Pegadinha provável:** A liberdade de negociação parece incompatível com o teto por sócio, mas os dois convivem.
 
-**Art. 57 · LC 123**
-
-**Art. 57.** O Poder Executivo federal proporá, sempre que necessário, medidas no sentido de melhorar o acesso das microempresas e empresas de pequeno porte aos mercados de crédito e de capitais, objetivando a redução do custo de transação, a elevação da eficiência alocativa, o incentivo ao ambiente concorrencial e a qualidade do conjunto informacional, em especial o acesso e portabilidade das informações cadastrais relativas ao crédito.
-
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> De acordo com a Lei Complementar n.º 123/2006 (Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte), assinale a opção correta a respeito do estímulo a crédito e a capitalização conferido às microempresas e empresas de pequeno porte.
->
-> - A) É proibido o uso de recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES) para financiamentos destinados a microempresas e empresas de pequeno porte.
->
-> - B) Para fins de enquadramento da sociedade como microempresa e empresa de pequeno porte, os valores de capital aportado são considerados receitas da sociedade.
->
-> - C) O referido estatuto não permite que sociedades de garantia solidária, quando constituídas, utilizem seus recebíveis como garantia em operações de crédito.
->
-> - D) É assegurado às microempresas e às empresas de pequeno porte o acesso a linhas de crédito específicas com condições diferenciadas e menos burocráticas.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 57** e seguintes · LC 123/2006
->
-> 📌 As microempresas e empresas de pequeno porte têm acesso a ==linhas de crédito específicas==, com condições diferenciadas e menos burocracia.
->
-> 🔑 linhas de crédito · condições diferenciadas · capitalização · microempresas
->
-> 🪤 As demais alternativas transformam estímulos em proibições.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; não há proibição de recursos do BNDES para essas empresas.
->
-> - Letra B: Errada; capital aportado não é receita da sociedade.
->
-> - Letra C: Errada; o estatuto admite garantia envolvendo recebíveis.
->
-> 💡 Estatuto estimula crédito, não proíbe.
->
-
-> **Pegadinha provável:** As demais alternativas transformam estímulos em proibições.
-
+- **Art. 57 · LC 123** — O Poder Executivo federal proporá, sempre que necessário, medidas no sentido de melhorar o acesso das microempresas e empresas de pequeno porte aos me… (1 questão)
 **Palavras-chave:** simples nacional · comercialização ou industrialização · imposto sobre a renda da pessoa jurídica · contribuição social sobre o lucro líquido · abrange · documento único · pasep · importação
 
 **O que a banca cobra**
@@ -36874,54 +22385,7 @@ III - PD: parcela a deduzir constante dos Anexos I a V desta Lei Complementar, (
 >
 > 🪤 O teto de R$ 60.000,00 é antigo; o limite geral do MEI é de R$ 81.000,00.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; o valor indicado é um limite antigo, já superado.
->
-> - Letra C: Errada; microempresas, inclusive o MEI, são dispensadas da publicação de atos societários.
->
-> - Letra D: Errada; o MEI comprova a receita pelo registro de vendas ou serviços, sem exigência de Livro Caixa.
->
 > 💡 MEI pode trabalhar de casa.
->
-
-> **Como já foi cobrado — FGV / 2023**
->
-> Acerca do microempreendedor individual (MEI) e sua sistemática prevista na Lei Complementar nº 123/2006, é correto afirmar que:
->
-> - A) a tributação municipal do IPTU deverá assegurar tratamento mais favorecido ao MEI para realização de sua atividade no mesmo local em que residir;
->
-> - B) poderá enquadrar-se como MEI o empresário individual ou o empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural, com dois empregados que recebam exclusivamente um salário mínimo ou o piso salarial da categoria profissional;
->
-> - C) o MEI constituído na forma de startup pode optar pela sistemática de recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional em valores fixos mensais, independentemente da receita bruta por ele auferida no mês;
->
-> - D) a opção pelo recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional em valores fixos mensais, independentemente da receita bruta auferida no mês pelo MEI, poderá ser alterada dentro do mesmo ano-calendário;
->
-> - E) o MEI poderá ter sua inscrição automaticamente cancelada somente após o período de 24 meses consecutivos sem recolhimento ou declarações, independentemente de qualquer notificação, devendo a informação ser publicada no Portal do Empreendedor, na forma regulamentada pelo CGSIM.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 18-D** · LC 123/2006
->
-> 📌 O IPTU municipal deve dar ==tratamento mais favorecido== ao MEI que exerce a atividade no local onde reside, e não ~~admitir dois empregados~~.
->
-> 🔑 MEI · IPTU · tratamento mais favorecido · residir
->
-> 🪤 A alternativa dos empregados acerta quase tudo, mas o MEI só pode ter um.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; o MEI só pode ter um empregado.
->
-> - Letra C: Errada; o MEI constituído como startup não pode optar pelo valor fixo.
->
-> - Letra D: Errada; a opção é irretratável dentro do ano-calendário.
->
-> - Letra E: Errada; o período sem recolhimento ou declarações é de 12 meses, e não de 24.
->
-> 💡 MEI: um empregado; MEI startup não usa valor fixo.
 >
 
 > **Pegadinha provável:** O teto de R$ 60.000,00 é antigo; o limite geral do MEI é de R$ 81.000,00.
@@ -36949,45 +22413,6 @@ III - (REVOGADO)
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
-> **Como já foi cobrado — FGV / 2022**
->
-> Em observância a dispositivos constitucionais que determinam a concessão de tratamento diferenciado e favorecido às microempresas e empresas de pequeno porte, foi promulgada a Lei Complementar nº 123, em 2006. Este diploma legal contém normas que disciplinam tal tratamento especial no que se refere à apuração e ao recolhimento dos impostos e das contribuições da União, dos Estados, do Distrito Federal e dos Municípios, mediante regime único de arrecadação, inclusive obrigações acessórias – o Simples Nacional. No que se refere às Obrigações Fiscais Acessórias previstas na Lei Complementar nº 123, analise as afirmativas a seguir. I. As microempresas e empresas de pequeno porte optantes pelo Simples Nacional são obrigadas a manter em boa ordem e guarda os documentos que fundamentaram a apuração dos impostos e das contribuições devidos. II. O microempreendedor individual (MEI) deverá comprovar a receita bruta mediante apresentação do registro de vendas ou de prestação de serviços, na forma estabelecida pelo Comitê Gestor do Simples Nacional (CGSN). III. As microempresas e as empresas de pequeno porte optantes pelo Simples Nacional deverão manter o livro-caixa em que será escriturada sua movimentação financeira e bancária. Está correto o que se afirma em
->
-> - A) I, apenas.
->
-> - B) II, apenas.
->
-> - C) I e III, apenas.
->
-> - D) II e III, apenas.
->
-> - E) I, II e III.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 26** · LC 123/2006
->
-> 📌 Os optantes guardam os documentos, o MEI comprova a receita pelo registro de vendas ou serviços e as demais empresas mantêm ==livro-caixa==.
->
-> 🔑 documentos · registro de vendas · livro-caixa · CGSN
->
-> 🪤 O livro-caixa costuma gerar dúvida, mas é exigido das microempresas e EPP que não são MEI.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; as afirmativas II e III também estão corretas.
->
-> - Letra B: Errada; as afirmativas I e III também estão corretas.
->
-> - Letra C: Errada; a afirmativa II também está correta.
->
-> - Letra D: Errada; a afirmativa I também está correta.
->
-> 💡 Guardar, comprovar e escriturar.
->
-
 > **Como já foi cobrado — CEBRASPE / 2022**
 >
 > Julgue o próximo item, relativos à transformação digital no setor público. É obrigatória a escrituração dos livros contábeis e fiscais de microempresas, de empresas de pequeno porte optantes pelo Simples Nacional e de microempreendedor individual (MEI), uma vez que não pode ser dispensada, nesses casos, a emissão desses livros para aferir os registros das operações e as prestações realizadas.
@@ -37006,8 +22431,6 @@ III - (REVOGADO)
 >
 > 💡 MEI não escritura livros.
 >
-
-> **Pegadinha provável:** O livro-caixa costuma gerar dúvida, mas é exigido das microempresas e EPP que não são MEI.
 
 **Art. 38 · LC 123**
 
@@ -37053,16 +22476,6 @@ II - a 75% (setenta e cinco por cento), se houver a apresentação da ==declara�
 > 🔑 multa · obrigação acessória · Declaração · Defis
 >
 > 🪤 Pagar tudo em dia e entregar depois não apaga o atraso.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a entrega posterior não elimina o atraso já consumado.
->
-> - Letra C: Errada; a multa decorre do atraso, independentemente de divergência de valores.
->
-> - Letra D: Errada; o pagamento correto não dispensa a obrigação acessória.
->
-> - Letra E: Errada; a declaração é obrigação acessória, não gera obrigação principal.
 >
 > 💡 Pagou, mas atrasou a declaração: multa.
 >
@@ -37133,16 +22546,6 @@ II - a 75% (setenta e cinco por cento), se houver a apresentação da ==declara�
 > 🔑 Simples Nacional · declaração anual · confissão de dívida · obrigação acessória
 >
 > 🪤 A banca pode admitir a confissão de dívida, mas acrescentar a exigência de lançamento de ofício ou de notificação prévia.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A declaração já é instrumento suficiente para a exigência, sem depender de outro ato.
->
-> - Letra B: Errada; A declaração tem efeito de confissão de dívida e não é apenas informativa.
->
-> - Letra D: Errada; A norma a considera suficiente, sem complementação por livro-caixa.
->
-> - Letra E: Errada; A norma não condiciona a confissão a notificação nem à falta de impugnação.
 >
 > 💡 Declarou e não pagou: confessou, e já pode ser cobrado.
 >
@@ -37256,56 +22659,7 @@ V - na hipótese do inciso IV, nos casos em que a consulta se dê em dia não ú
 >
 > 🪤 A presidência cabe à União, apesar de o Comitê reunir os três níveis de governo.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; a primeira afirmativa é verdadeira e a terceira é falsa.
->
-> - Letra C: Errada; a segunda afirmativa é falsa: a presidência do Comitê não é rotativa entre os entes.
->
-> - Letra D: Errada; a terceira afirmativa é falsa: os critérios de enquadramento como ME e EPP estão na própria lei complementar, e não em ato do Comitê.
->
-> - Letra E: Errada; a segunda e a terceira afirmativas são falsas.
->
 > 💡 Comitê regulamenta a opção; a lei define o porte.
->
-
-> **Como já foi cobrado — FGV / 2023**
->
-> A opção pelo Simples Nacional implica aceitação de sistema de comunicação eletrônica, destinado, dentre outras finalidades, a cientificar o sujeito passivo de quaisquer tipos de atos administrativos, incluídos os relativos ao indeferimento de opção, à exclusão do regime e a ações fiscais; a encaminhar notificações e intimações; e a expedir avisos em geral. Acerca de tal sistema eletrônico e à luz da Lei Complementar nº 123/2006, é correto afirmar que:
->
-> - A) as comunicações serão feitas, por meio eletrônico, em portal próprio, seguindo-se a sua imprescindível publicação no Diário Oficial, mas dispensado o envio por via postal;
->
-> - B) a comunicação feita pelo sistema de comunicação eletrônica será considerada pessoal para todos os efeitos legais;
->
-> - C) por se tratar de sistema eletrônico, considerar-se-á realizada a comunicação no mesmo dia em que o sujeito passivo efetivar a consulta eletrônica ao teor da comunicação, inclusive se esta ocorrer em dia não útil;
->
-> - D) ocorrerá a intimação tácita se a consulta não for feita em até trinta dias contados da data da disponibilização da comunicação no portal, ou em prazo superior estipulado pelo Comitê Gestor do Simples Nacional;
->
-> - E) a ciência por meio do sistema de comunicação eletrônica do Simples Nacional deverá ser feita apenas mediante utilização de certificação digital, não sendo possível o uso de código de acesso.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 16** ▸ **§ 1º-B** · LC 123/2006
->
-> 📌 A comunicação pelo sistema eletrônico do Simples é considerada ==pessoal== para todos os efeitos legais, e não ~~depende de Diário Oficial~~.
->
-> 🔑 sistema de comunicação eletrônica · pessoal · efeitos legais · Simples Nacional
->
-> 🪤 A intimação tácita existe, mas o prazo para consulta é de 45 dias, e não de trinta.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a comunicação eletrônica dispensa também a publicação no Diário Oficial.
->
-> - Letra C: Errada; consulta em dia não útil considera-se feita no primeiro dia útil seguinte.
->
-> - Letra D: Errada; o prazo para consulta antes da intimação tácita é de 45 dias.
->
-> - Letra E: Errada; admite-se também o código de acesso.
->
-> 💡 Portal do Simples: é pessoal e dispensa Diário Oficial e correio.
 >
 
 > **Pegadinha provável:** A presidência cabe à União, apesar de o Comitê reunir os três níveis de governo.
@@ -37347,56 +22701,7 @@ V - na hipótese do inciso IV, nos casos em que a consulta se dê em dia não ú
 >
 > 🪤 A menção à proteção constitucional tenta dar aparência correta à ideia de que o excluído não segue o regime comum.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a vedação de participar do capital de outra empresa também é correta.
->
-> - Letra B: Errada; o excluído passa a seguir as normas das demais pessoas jurídicas.
->
-> - Letra C: Errada; inclui a afirmativa falsa sobre os efeitos da exclusão.
->
-> - Letra D: Errada; adota só a afirmativa falsa.
->
 > 💡 Saiu do Simples, segue a regra geral.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma microempresa foi excluída do Simples Nacional com efeitos desde o início das atividades, por ter ultrapassado em mais de 20% o limite proporcional de receita bruta. Caso pague, antes do início de procedimento de ofício, a totalidade ou a diferença dos tributos devidos conforme as normas gerais de incidência, o montante será acrescido
->
-> - A) de juros de mora e de multa de mora.
->
-> - B) somente de juros de mora.
->
-> - C) somente de multa de mora.
->
-> - D) de juros de mora e de multa de ofício.
->
-> - E) de juros de mora e de multa de 10% sobre a diferença apurada.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 32** ▸ **§ 1º** · LC 123/2006
->
-> 📌 Na exclusão retroativa ao início das atividades, os tributos pagos antes do procedimento de ofício são acrescidos ==tão somente de juros de mora==.
->
-> 🔑 exclusão retroativa · início de atividade · juros de mora · procedimento de ofício
->
-> 🪤 A banca tende a incluir multa de mora no pagamento feito antes do procedimento de ofício.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O acréscimo é limitado aos juros de mora, sem multa de mora.
->
-> - Letra C: Errada; O acréscimo previsto é o de juros de mora, e não o de multa.
->
-> - Letra D: Errada; Antes do procedimento de ofício, o pagamento recebe apenas juros de mora.
->
-> - Letra E: Errada; Não se soma percentual de multa ao pagamento espontâneo nessa hipótese.
->
-> 💡 Retroagiu e pagou antes do Fisco agir: só juros.
 >
 
 > **Pegadinha provável:** A menção à proteção constitucional tenta dar aparência correta à ideia de que o excluído não segue o regime comum.
@@ -37454,56 +22759,7 @@ b) a partir de 1º de janeiro do ano-calendário subsequente, na hipótese de n�
 >
 > 🪤 A banca tende a aplicar ao excesso superior a 20% o efeito diferido para janeiro, próprio do excesso de até esse percentual.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; Esse marco se aplica quando o excesso não supera 20% do limite.
->
-> - Letra C: Errada; Não há retroação ao começo do ano; o excesso superior a 20% produz efeitos no mês seguinte à ultrapassagem.
->
-> - Letra D: Errada; Os efeitos começam no mês subsequente à ultrapassagem, e não no próprio mês.
->
-> - Letra E: Errada; Esse marco é previsto para outra causa de exclusão, e não para o excesso de receita bruta.
->
 > 💡 Passou de 20%, sai no mês seguinte; não passou, sai em janeiro.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa de pequeno porte recebeu comunicação de exclusão do Simples Nacional em hipótese na qual a lei admite a permanência no regime mediante regularização do débito ou do cadastro fiscal. Para continuar como optante, ela deve comprovar a regularização no prazo de até
->
-> - A) 30 dias, contados a partir da ciência da comunicação da exclusão.
->
-> - B) 90 dias, contados a partir da expedição da comunicação da exclusão.
->
-> - C) 90 dias, contados a partir do início dos efeitos da exclusão.
->
-> - D) 90 dias, contados a partir da ciência da comunicação da exclusão.
->
-> - E) 60 dias, contados a partir da ciência da comunicação da exclusão.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 31** ▸ **§ 2º** · LC 123/2006
->
-> 📌 Nas hipóteses em que a regularização é admitida, a pessoa jurídica permanece no Simples Nacional se a comprovar em até ==90 dias da ciência da comunicação da exclusão==.
->
-> 🔑 regularização · permanência · 90 dias · ciência
->
-> 🪤 A banca tende a oferecer o prazo de 30 dias ou deslocar o termo inicial para a expedição do ato.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O prazo para comprovar a regularização é de até 90 dias.
->
-> - Letra B: Errada; A contagem começa na ciência da comunicação, e não na sua expedição.
->
-> - Letra C: Errada; O termo inicial é a ciência da comunicação, e não o começo dos efeitos.
->
-> - Letra E: Errada; O prazo previsto é de até 90 dias, e não de 60.
->
-> 💡 Ciente da exclusão, tem 90 para regularizar.
 >
 
 > **Pegadinha provável:** A banca tende a aplicar ao excesso superior a 20% o efeito diferido para janeiro, próprio do excesso de até esse percentual.
@@ -37538,16 +22794,6 @@ b) a partir de 1º de janeiro do ano-calendário subsequente, na hipótese de n�
 > 🔑 acesso à Justiça · Justiça do Trabalho · Juizado Especial · terceiros
 >
 > 🪤 A dispensa de vínculo do preposto parece falsa, mas é regra específica para as pequenas empresas.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; as afirmativas sobre Juizados e disseminação também são corretas.
->
-> - Letra B: Errada; omite a afirmativa sobre as medidas do Judiciário e do Ministério da Justiça, que é correta.
->
-> - Letra C: Errada; omite o acesso aos Juizados, que é correto.
->
-> - Letra D: Errada; omite a representação por terceiros na Justiça do Trabalho, que é correta.
 >
 > 💡 Preposto de ME e EPP só precisa conhecer os fatos.
 >
@@ -37585,181 +22831,14 @@ b) a partir de 1º de janeiro do ano-calendário subsequente, na hipótese de n�
 >
 > 🪤 A dispensa de vínculo do preposto parece falsa, mas é regra específica para as pequenas empresas.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; as afirmativas sobre Juizados e disseminação também são corretas.
->
-> - Letra B: Errada; omite a afirmativa sobre as medidas do Judiciário e do Ministério da Justiça, que é correta.
->
-> - Letra C: Errada; omite o acesso aos Juizados, que é correto.
->
-> - Letra D: Errada; omite a representação por terceiros na Justiça do Trabalho, que é correta.
->
 > 💡 Preposto de ME e EPP só precisa conhecer os fatos.
 >
 
 > **Pegadinha provável:** A dispensa de vínculo do preposto parece falsa, mas é regra específica para as pequenas empresas.
 
-**Art. 3 · LC 123**
-
-**Art. 3º** Para os efeitos desta Lei Complementar, consideram-se microempresas ou empresas de pequeno porte a sociedade empresária, a sociedade simples, a empresa individual de responsabilidade limitada e o empresário a que se refere o art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), devidamente registrados no Registro de Empresas Mercantis ou no Registro Civil de Pessoas Jurídicas, conforme o caso, desde que:
-
-I - no caso da microempresa, aufira, em cada ano-calendário, receita bruta igual ou inferior a R$ 360.000,00 (trezentos e sessenta mil reais); e
-
-II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, receita bruta superior a R$ 360.000,00 (trezentos e sessenta mil reais) e igual ou inferior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais). (Inciso com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
-
-§ 1º Considera-se receita bruta, para fins do disposto no caput, o produto da venda de bens e serviços nas operações de conta própria, o preço dos serviços prestados, o resultado nas operações em conta alheia e as demais receitas da atividade ou objeto principal das microempresas ou das empresas de pequeno porte, não incluídas as vendas canceladas e os descontos incondicionais concedidos. (Parágrafo com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
-
-§ 1º-A (Vide Lei Complementar nº 214, de 16/1/2025)
-
-(…) trecho; veja o artigo completo no ⚖️ da questão.
-
-
-> **Como já foi cobrado — FGV / 2024**
->
-> O Simples Nacional é a forma de tributação mais utilizada no Brasil pelas pessoas jurídicas, desde que possível o seu enquadramento no modelo previsto pela Lei Complementar nº 123/2006 e alterações posteriores. Em relação ao Simples Nacional analise os itens a seguir. I. É vedada a participação no Simples Nacional de pessoas jurídicas que participem do capital de outra pessoa jurídica. II. A exclusão do Simples Nacional pode ser feita de ofício ou mediante comunicação da empresa optante do regime. III. A exclusão de microempresas ou empresas de pequeno porte do Simples Nacional impede a aplicação das normas de tributação das demais pessoas jurídicas, por força da proteção constitucional prevista no Art. 146, III, c, da Lei Maior. Está correto o que se afirma em
->
-> - A) II, apenas.
->
-> - B) II e III, apenas.
->
-> - C) I, II e III.
->
-> - D) III, apenas.
->
-> - E) I e II, apenas.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 3º** ▸ **§4º** ▸ **VII** e **Art. 28** a **Art. 32** · LC 123/2006
->
-> 📌 É vedado participar do capital de outra empresa e a exclusão pode ser ==de ofício ou por comunicação==; o excluído ~~não escapa~~ das normas gerais.
->
-> 🔑 Simples Nacional · exclusão · de ofício · capital de outra pessoa jurídica
->
-> 🪤 A menção à proteção constitucional tenta dar aparência correta à ideia de que o excluído não segue o regime comum.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a vedação de participar do capital de outra empresa também é correta.
->
-> - Letra B: Errada; o excluído passa a seguir as normas das demais pessoas jurídicas.
->
-> - Letra C: Errada; inclui a afirmativa falsa sobre os efeitos da exclusão.
->
-> - Letra D: Errada; adota só a afirmativa falsa.
->
-> 💡 Saiu do Simples, segue a regra geral.
->
-
-> **Pegadinha provável:** A menção à proteção constitucional tenta dar aparência correta à ideia de que o excluído não segue o regime comum.
-
-**Art. 28 · LC 123**
-
-**Art. 28.** A ==exclusão== do ==Simples Nacional== será feita de ofício ou mediante comunicação das empresas optantes.
-
-Parágrafo único. As regras previstas nesta seção e o modo de sua implementação serão regulamentados pelo Comitê Gestor.
-
-
-> **Como já foi cobrado — FGV / 2024**
->
-> O Simples Nacional é a forma de tributação mais utilizada no Brasil pelas pessoas jurídicas, desde que possível o seu enquadramento no modelo previsto pela Lei Complementar nº 123/2006 e alterações posteriores. Em relação ao Simples Nacional analise os itens a seguir. I. É vedada a participação no Simples Nacional de pessoas jurídicas que participem do capital de outra pessoa jurídica. II. A exclusão do Simples Nacional pode ser feita de ofício ou mediante comunicação da empresa optante do regime. III. A exclusão de microempresas ou empresas de pequeno porte do Simples Nacional impede a aplicação das normas de tributação das demais pessoas jurídicas, por força da proteção constitucional prevista no Art. 146, III, c, da Lei Maior. Está correto o que se afirma em
->
-> - A) II, apenas.
->
-> - B) II e III, apenas.
->
-> - C) I, II e III.
->
-> - D) III, apenas.
->
-> - E) I e II, apenas.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 3º** ▸ **§4º** ▸ **VII** e **Art. 28** a **Art. 32** · LC 123/2006
->
-> 📌 É vedado participar do capital de outra empresa e a exclusão pode ser ==de ofício ou por comunicação==; o excluído ~~não escapa~~ das normas gerais.
->
-> 🔑 Simples Nacional · exclusão · de ofício · capital de outra pessoa jurídica
->
-> 🪤 A menção à proteção constitucional tenta dar aparência correta à ideia de que o excluído não segue o regime comum.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a vedação de participar do capital de outra empresa também é correta.
->
-> - Letra B: Errada; o excluído passa a seguir as normas das demais pessoas jurídicas.
->
-> - Letra C: Errada; inclui a afirmativa falsa sobre os efeitos da exclusão.
->
-> - Letra D: Errada; adota só a afirmativa falsa.
->
-> 💡 Saiu do Simples, segue a regra geral.
->
-
-> **Pegadinha provável:** A menção à proteção constitucional tenta dar aparência correta à ideia de que o excluído não segue o regime comum.
-
-**Art. 2 · LC 123**
-
-**Art. 2º** O tratamento diferenciado e favorecido a ser dispensado às microempresas e empresas de pequeno porte de que trata o art. 1º desta Lei Complementar será gerido pelas instâncias a seguir especificadas:
-
-I - Comitê Gestor do ==Simples Nacional==, vinculado ao Ministério da Fazenda, composto de 4 (quatro) representantes da União, 2 (dois) dos Estados e do Distrito Federal, 2 (dois) dos Municípios, 1 (um) do Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (Sebrae) e 1 (um) das confederações nacionais de representação do segmento de microempresas e empresas de pequeno porte referidas no art. 11 da Lei Complementar nº 147, de 7 de agosto de 2014, para tratar dos aspectos tributários; (Inciso com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
-
-II - Fórum Permanente das Microempresas e Empresas de Pequeno Porte, com a participação dos órgãos federais competentes e das entidades vinculadas ao setor, para tratar dos demais aspectos, ressalvado o disposto no inciso III do caput deste artigo;
-
-III - Comitê para Integração das Administrações Tributárias e Gestão da Rede Nacional para Simplificação do Registro e da Legalização de Empresas e Negócios - CGSIM, vinculado ao Ministério da Fazenda, composto por representantes da União, Estados, Municípios e Distrito Federal e demais órgãos de apoio e de registro, na forma definida pelo Poder Executivo, para tratar dos atos cadastrais tributários e do processo de registro e de legalização de empresários e de pessoas jurídicas. (Inciso com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
-
-(…) trecho; veja o artigo completo no ⚖️ da questão.
-
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Sobre o Comitê Gestor do Simples Nacional (CGSN), avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F). ( ) Compete ao Comitê Gestor do Simples Nacional regulamentar, entre outros assuntos, a opção, exclusão, tributação, fiscalização, arrecadação e cobrança dos tributos previstos no Regime Especial Unificado do Simples Nacional. ( ) A Presidência do Comitê Gestor do Simples Nacional é exercida em caráter rotativo, entre os representantes da União, dos Estados e do Distrito Federal e dos Municípios que o integram. ( ) Os critérios para enquadramento da pessoa jurídica, na condição de microempresa e empresa de pequeno porte, são estabelecidos em ato do Comitê Gestor do Simples Nacional e a opção, pelo contribuinte, é irretratável para todo o ano-calendário. As afirmativas são, respectivamente,
->
-> - A) V – F – F.
->
-> - B) F – F – V.
->
-> - C) V – V – F.
->
-> - D) V – F – V.
->
-> - E) V – V – V.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 2º** e **Art. 16** · LC 123/2006
->
-> 📌 O Comitê Gestor regulamenta o regime, sua presidência ==não é rotativa== e a opção é irretratável no ano-calendário.
->
-> 🔑 Comitê Gestor · Presidência · caráter rotativo · irretratável
->
-> ⚠️ Conferir o gabarito: os critérios de enquadramento como microempresa ou empresa de pequeno porte estão na própria lei complementar, e não em ato do Comitê.
->
-> 🪤 A presidência cabe à União, apesar de o Comitê reunir os três níveis de governo.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a primeira afirmativa é verdadeira e a terceira é falsa.
->
-> - Letra C: Errada; a segunda afirmativa é falsa: a presidência do Comitê não é rotativa entre os entes.
->
-> - Letra D: Errada; a terceira afirmativa é falsa: os critérios de enquadramento como ME e EPP estão na própria lei complementar, e não em ato do Comitê.
->
-> - Letra E: Errada; a segunda e a terceira afirmativas são falsas.
->
-> 💡 Comitê regulamenta a opção; a lei define o porte.
->
-
-> **Pegadinha provável:** A presidência cabe à União, apesar de o Comitê reunir os três níveis de governo.
-
+- **Art. 3 · LC 123** — Para os efeitos desta Lei Complementar, consideram-se microempresas ou empresas de pequeno porte a sociedade empresária, a sociedade simples, a empres… (1 questão)
+- **Art. 28 · LC 123** — A exclusão do Simples Nacional será feita de ofício ou mediante comunicação das empresas optantes. Parágrafo único. As regras previstas nesta seção e … (1 questão)
+- **Art. 2 · LC 123** — O tratamento diferenciado e favorecido a ser dispensado às microempresas e empresas de pequeno porte de que trata o art. 1º desta Lei Complementar ser… (1 questão)
 **Palavras-chave:** simples nacional · exclusão · sistema de comunicação eletrônica · pessoal · efeitos legais · acesso à justiça · justiça do trabalho · juizado especial
 
 **O que a banca cobra**
@@ -37848,56 +22927,7 @@ A ==fiscalização== do Simples Nacional compete à Secretaria Especial da Recei
 >
 > 🪤 Limitar o lançamento aos tributos ou ao território do ente fiscalizador.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A competência independe do ente federado que instituiu o tributo.
->
-> - Letra B: Errada; A competência alcança todos os estabelecimentos da empresa.
->
-> - Letra C: Errada; O lançamento não é condicionado a convênio de delegação.
->
-> - Letra D: Errada; Não há divisão de competência entre matriz e filiais.
->
 > 💡 Um fiscal lança tributo de todos os entes.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em procedimento de fiscalização realizado por secretaria de fazenda estadual, apurou-se valor não pago por empresa optante pelo Simples Nacional. Esse valor será exigido em lançamento de ofício
->
-> - A) pela autoridade competente que realizou a fiscalização.
->
-> - B) pela Secretaria da Receita Federal do Brasil, após receber o relatório do Estado.
->
-> - C) pelo Comitê Gestor do Simples Nacional, mediante representação do fisco estadual.
->
-> - D) pela autoridade do Município em que se situa a sede da empresa fiscalizada.
->
-> - E) por cada ente federado, em lançamentos separados quanto à respectiva parcela.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 33** ▸ **§ 3º** · LC 123/2006
->
-> 📌 O valor não pago apurado em fiscalização é exigido em lançamento de ofício ==pela autoridade que realizou a fiscalização==.
->
-> 🔑 lançamento de ofício · valor não pago · autoridade fiscal · Simples Nacional
->
-> 🪤 Deslocar o lançamento para a Receita Federal só porque o regime é nacional.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A exigência não é transferida para a Receita Federal.
->
-> - Letra C: Errada; O lançamento cabe a quem fiscalizou, e não ao Comitê Gestor.
->
-> - Letra D: Errada; A localização da sede não define quem lança.
->
-> - Letra E: Errada; O valor é exigido pela autoridade que fiscalizou, sem fracionamento por ente.
->
-> 💡 Quem fiscaliza, lança.
 >
 
 > **Pegadinha provável:** Limitar o lançamento aos tributos ou ao território do ente fiscalizador.
@@ -37941,56 +22971,7 @@ A ==fiscalização== do Simples Nacional compete à Secretaria Especial da Recei
 >
 > 🪤 Afirmar que a notificação já inicia a fiscalização ou que bloqueia a ação individual.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A notificação prévia não constitui início de procedimento fiscal.
->
-> - Letra C: Errada; A utilização do procedimento ocorre sem prejuízo da ação fiscal individual.
->
-> - Letra D: Errada; Ele não inicia o procedimento fiscal nem substitui a ação individual.
->
-> - Letra E: Errada; A forma e os prazos são regulamentados pelo CGSN.
->
 > 💡 Notificou para corrigir, ainda não fiscalizou.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Durante fiscalização em microempresa optante pelo Simples Nacional, o Auditor-Fiscal identificou fato que a legislação de um dos tributos incluídos no regime trata como presunção de omissão de receita. Nessa situação, é correto afirmar que
->
-> - A) se aplicam à optante somente as presunções existentes na legislação do imposto de renda.
->
-> - B) se aplicam à optante apenas as presunções reproduzidas em resolução do Comitê Gestor.
->
-> - C) as presunções são afastadas, pois a optante se submete a regime favorecido de tributação.
->
-> - D) se aplicam à optante as presunções federais, excluídas as relativas ao ICMS e ao ISS.
->
-> - E) se aplicam à optante todas as presunções existentes nas legislações dos tributos incluídos no regime.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 34** · LC 123/2006
->
-> 📌 Aplicam-se às optantes ==todas as presunções de omissão de receita== existentes nas legislações dos tributos incluídos no Simples Nacional.
->
-> 🔑 presunção · omissão de receita · optante · legislação de regência
->
-> 🪤 Restringir as presunções às do imposto de renda, confundindo com a regra de juros e multa.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Valem as presunções de todos os tributos incluídos no regime, não só as do imposto de renda.
->
-> - Letra B: Errada; A aplicação não depende de reprodução pelo Comitê Gestor.
->
-> - Letra C: Errada; O tratamento favorecido não afasta as presunções.
->
-> - Letra D: Errada; Não há exclusão das presunções estaduais e municipais dos tributos incluídos.
->
-> 💡 Presunção: todas; juros e multa: as do IR.
 >
 
 > **Pegadinha provável:** Afirmar que a notificação já inicia a fiscalização ou que bloqueia a ação individual.
@@ -38046,16 +23027,6 @@ II - autonomia na definição das regras para comprovação do cumprimento de ex
 >
 > 🪤 As demais alternativas criam exigências ou responsabilidades que distorcem a simplificação prevista.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; o registro não depende de regularidade tributária.
->
-> - Letra C: Errada; a responsabilidade decorrente da baixa é solidária.
->
-> - Letra D: Errada; não há isenção de fiscalização sanitária para o agricultor familiar.
->
-> - Letra E: Errada; não se exige pedido presencial em caso de fraude por terceiros.
->
 > 💡 Simplificação: cadastro único e registro sem exigir regularidade.
 >
 
@@ -38091,16 +23062,6 @@ II - autonomia na definição das regras para comprovação do cumprimento de ex
 > 🔑 juros · multa de ofício · imposto de renda · ICMS e ISS
 >
 > 🪤 Aplicar a legislação estadual ou municipal aos acréscimos do ICMS e do ISS.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A legislação estadual não rege esses acréscimos no regime.
->
-> - Letra B: Errada; A legislação municipal não rege esses acréscimos no regime.
->
-> - Letra D: Errada; O parâmetro legal é o imposto de renda, e não outro tributo federal.
->
-> - Letra E: Errada; Há uma regra única, sem variação conforme o ente instituidor.
 >
 > 💡 Atrasou no Simples, acréscimo de IR.
 >
@@ -38192,56 +23153,7 @@ Aplicam-se às optantes pelo Simples Nacional todas as ==presunções de omissã
 >
 > 🪤 Excluir os Municípios ou exigir procedimento fiscal já iniciado.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os Municípios também participam, e a finalidade inclui planejamento e procedimentos preparatórios.
->
-> - Letra C: Errada; A norma não exige autorização judicial para a permuta.
->
-> - Letra D: Errada; A finalidade abrange também a execução de procedimentos.
->
-> - Letra E: Errada; A permuta abrange informações de microempresas e de empresas de pequeno porte.
->
 > 💡 Quatro Fazendas, duas finalidades: planejar ou executar.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa optante pelo Simples Nacional recebeu notificação prévia para se autorregularizar quanto a divergências que indicam receitas não declaradas. Quanto à natureza dessa notificação, é correto afirmar que ela
->
-> - A) constitui início de procedimento fiscal, sendo realizada na forma e nos prazos regulamentados pelo Comitê Gestor do Simples Nacional.
->
-> - B) não constitui início de procedimento fiscal, sendo realizada na forma e nos prazos fixados por cada ente federado em lei própria.
->
-> - C) não constitui início de procedimento fiscal, sendo realizada na forma e nos prazos regulamentados pelo Comitê Gestor do Simples Nacional.
->
-> - D) constitui início de procedimento fiscal somente quando expedida pela Secretaria da Receita Federal do Brasil.
->
-> - E) não constitui início de procedimento fiscal, mas impede a realização de ação fiscal individual sobre o mesmo contribuinte.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 34** ▸ **§ 3º** · LC 123/2006
->
-> 📌 A notificação prévia para autorregularização ==não constitui início de procedimento fiscal== e segue forma e prazos regulamentados pelo CGSN.
->
-> 🔑 notificação prévia · autorregularização · CGSN · procedimento fiscal
->
-> 🪤 Afirmar que a notificação já inicia a fiscalização.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A notificação para autorregularização não inicia procedimento fiscal.
->
-> - Letra B: Errada; A regulamentação cabe ao Comitê Gestor.
->
-> - Letra D: Errada; A natureza não muda conforme o órgão expedidor.
->
-> - Letra E: Errada; O procedimento é utilizado sem prejuízo da ação fiscal individual.
->
-> 💡 Notificou para consertar, ainda não começou a fiscalizar.
 >
 
 > **Pegadinha provável:** Excluir os Municípios ou exigir procedimento fiscal já iniciado.
@@ -38281,56 +23193,7 @@ Aplicam-se às optantes pelo Simples Nacional todas as ==presunções de omissã
 >
 > 🪤 Dizer que basta manter a escrituração, sem demonstrar o lucro maior.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A declaração dos sócios não substitui a escrituração contábil.
->
-> - Letra B: Errada; Além de manter a escrituração, é preciso evidenciar o lucro superior.
->
-> - Letra D: Errada; A condição é a escrituração contábil com evidência do lucro.
->
-> - Letra E: Errada; O pró-labore é excluído da isenção.
->
 > 💡 Para passar do limite: contabilidade E lucro provado.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em auditoria sobre possível omissão de receita, examinam-se os pagamentos feitos por uma microempresa optante pelo Simples Nacional a seu sócio. Entre os valores efetivamente pagos a seguir, assinale o que pode ser alcançado pela isenção do imposto de renda, na fonte e na declaração de ajuste, observados os limites legais.
->
-> - A) Pró-labore pago ao sócio pela administração da sociedade.
->
-> - B) Aluguéis pagos ao sócio pelo uso de imóvel de sua propriedade.
->
-> - C) Remuneração paga ao sócio por serviços prestados à sociedade.
->
-> - D) Lucros distribuídos ao sócio em razão de sua participação na sociedade.
->
-> - E) Valores pagos ao sócio a título de aluguel de equipamentos à empresa.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 14** ▸ **caput** · LC 123/2006
->
-> 📌 São isentos os valores pagos ou distribuídos ao titular ou sócio, ==salvo pró-labore, aluguéis ou serviços prestados==.
->
-> 🔑 isenção · sócio · pró-labore · aluguéis
->
-> 🪤 Estender a isenção a toda quantia paga ao sócio.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O pró-labore é expressamente excluído da isenção.
->
-> - Letra B: Errada; Aluguéis são expressamente excluídos da isenção.
->
-> - Letra C: Errada; Serviços prestados são expressamente excluídos da isenção.
->
-> - Letra E: Errada; Trata-se de aluguel, excluído da isenção.
->
-> 💡 Fora da isenção: PAS (pró-labore, aluguel, serviço).
 >
 
 > **Pegadinha provável:** Dizer que basta manter a escrituração, sem demonstrar o lucro maior.
@@ -38365,16 +23228,6 @@ Aplicam-se às optantes pelo Simples Nacional todas as ==presunções de omissã
 > 🔑 multa de ofício · juros · imposto de renda · ICMS e ISS
 >
 > 🪤 Mandar aplicar as multas estaduais e municipais às parcelas de ICMS e ISS.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; As normas do imposto de renda alcançam também o ICMS e o ISS.
->
-> - Letra C: Errada; A regra unifica o tratamento pelas normas do imposto de renda.
->
-> - Letra D: Errada; Juros e multas de mora e de ofício seguem as normas do imposto de renda.
->
-> - Letra E: Errada; O parâmetro legal é o imposto de renda.
 >
 > 💡 Multa e juros no Simples vestem a roupa do IR.
 >
@@ -38411,16 +23264,6 @@ Aplicam-se às optantes pelo Simples Nacional todas as ==presunções de omissã
 > 🔑 consulta · competência tributária · Comitê Gestor · tributo estadual
 >
 > 🪤 Atribuir toda consulta do Simples à Receita Federal.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Consultas sobre tributos estaduais são excepcionadas da competência federal.
->
-> - Letra B: Errada; O Comitê Gestor disciplina a forma, mas a solução segue a competência tributária.
->
-> - Letra C: Errada; A norma não prevê solução federal com oitiva do Estado.
->
-> - Letra D: Errada; A matéria é estadual e a forma é disciplinada pelo Comitê Gestor.
 >
 > 💡 Tributo é do Estado, resposta é do Estado.
 >
@@ -38480,19 +23323,23 @@ No Simples Nacional, aplicam-se as normas de ==juros e multa de mora e de ofíci
 
 **Análise artigo por artigo**
 
-**Art. 38-B · LC 123**
+**Art. 38 · LC 123**
 
-**Art. 38-B.** As multas relativas à falta de prestação ou à incorreção no cumprimento de obrigações acessórias para com os órgãos e entidades federais, estaduais, distritais e municipais, quando em valor fixo ou mínimo, e na ausência de previsão legal de valores específicos e mais favoráveis para MEI, microempresa ou empresa de pequeno porte, terão redução de:
+**Art. 38.** O sujeito passivo que deixar de apresentar a Declaração Simplificada da Pessoa Jurídica a que se refere o art. 25 desta Lei Complementar, no prazo fixado, ou que a apresentar com incorreções ou omissões, será intimado a apresentar declaração original, no caso de não-apresentação, ou a prestar esclarecimentos, nos demais casos, no prazo estipulado pela autoridade fiscal, na forma definida pelo Comitê Gestor, e sujeitar-se-á às seguintes multas: (Vide Lei Complementar nº 214, de 16/1/2025)
 
-I - 90% (noventa por cento) para os MEI;
+I - de 2% (dois por cento) ao mês-calendário ou fração, incidentes sobre o montante dos tributos e contribuições informados na Declaração Simplificada da Pessoa Jurídica, ainda que integralmente pago, no caso de falta de entrega da declaração ou entrega após o prazo, limitada a 20% (vinte por cento), observado o disposto no § 3º deste artigo; (Vide Lei Complementar nº 214, de 16/1/2025)
 
-II - 50% (cinquenta por cento) para as microempresas ou empresas de pequeno porte optantes pelo ==Simples Nacional==. (Vide Lei Complementar nº 227, de 13/1/2026)
+II - de R$ 100,00 (cem reais) para cada grupo de 10 (dez) informações incorretas ou omitidas. (Vide Lei Complementar nº 214, de 16/1/2025)
 
-Parágrafo único. As reduções de que tratam os incisos I e II do caput não se aplicam na:
+§ 1º Para efeito de aplicação da multa prevista no inciso I do caput deste artigo, será considerado como termo inicial o dia seguinte ao término do prazo originalmente fixado para a entrega da declaração e como termo final a data da efetiva entrega ou, no caso de não-apresentação, da lavratura do auto de infração.
 
-I - hipótese de fraude, resistência ou embaraço à fiscalização; (Vide Lei Complementar nº 227, de 13/1/2026)
+§ 2º Observado o disposto no § 3º deste artigo, as multas serão reduzidas:
 
-II - ausência de pagamento da multa no prazo de 30 (trinta) dias após a notificação. (Artigo acrescido pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação)
+I - à metade, quando a declaração for apresentada após o prazo, mas antes de qualquer procedimento de ofício;
+
+II - a 75% (setenta e cinco por cento), se houver a apresentação da declaração no prazo fixado em intimação.
+
+(…) trecho; veja o artigo completo no ⚖️ da questão.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -38521,56 +23368,7 @@ II - ausência de pagamento da multa no prazo de 30 (trinta) dias após a notifi
 >
 > 🪤 Apresentar características neutras do contribuinte ou da multa como se afastassem o benefício.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A existência de filiais não é causa de exclusão do benefício.
->
-> - Letra C: Errada; O benefício vale para obrigações perante entes federais, estaduais, distritais e municipais.
->
-> - Letra D: Errada; Multas em valor mínimo também são alcançadas pela redução.
->
-> - Letra E: Errada; O pagamento dentro de trinta dias não afasta a redução.
->
 > 💡 FRE tira o desconto: Fraude, Resistência, Embaraço.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A respeito do alcance da redução de multas por descumprimento de obrigações acessórias concedida ao MEI, à microempresa e à empresa de pequeno porte optante pelo Simples Nacional, é correto afirmar que ela
->
-> - A) incide sobre multas fixas ou mínimas, cumulando-se com os valores específicos mais favoráveis em lei.
->
-> - B) incide sobre multas fixas ou mínimas, se não houver valores específicos mais favoráveis previstos em lei.
->
-> - C) incide sobre multas proporcionais ao tributo, se não houver valores específicos mais favoráveis.
->
-> - D) incide apenas sobre multas fixas ou mínimas aplicadas por órgãos e entidades federais.
->
-> - E) incide sobre multas fixas ou mínimas decorrentes da falta de pagamento do tributo devido.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 38-B** · LC 123/2006
->
-> 📌 A redução alcança multas por obrigações acessórias em valor fixo ou mínimo, ==na ausência de previsão legal de valores específicos e mais favoráveis==.
->
-> 🔑 valor fixo · valor mínimo · norma mais favorável · entes federados
->
-> 🪤 Sugerir que a redução se soma a valores específicos já mais benéficos.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A redução pressupõe a ausência de valores específicos e mais favoráveis.
->
-> - Letra C: Errada; A regra trata de multas em valor fixo ou mínimo.
->
-> - Letra D: Errada; Também alcança multas estaduais, distritais e municipais.
->
-> - Letra E: Errada; A regra trata de obrigações acessórias, não da falta de pagamento de tributo.
->
-> 💡 Fixa ou mínima, e só se não houver coisa melhor.
 >
 
 > **Pegadinha provável:** Apresentar características neutras do contribuinte ou da multa como se afastassem o benefício.
@@ -38626,56 +23424,7 @@ IV - em banco integrante da rede arrecadadora do ==Simples Nacional==, na forma 
 >
 > 🪤 Multa de ofício admite parcelamento, mas multa por descumprimento de obrigação acessória fica fora dessa regra.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o prazo máximo do parcelamento ordinário é de sessenta parcelas, não noventa.
->
-> - Letra B: Errada; o parcelamento de dívida ativa não libera o devedor de custas e emolumentos.
->
-> - Letra C: Errada; é vedado conceder parcelamento a sujeito passivo com falência decretada.
->
-> - Letra D: Errada; o parcelamento do regime não se aplica às multas por descumprimento de obrigação acessória.
->
 > 💡 Ofício vinculada a débito vencido: entra. Acessória: não entra.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Microempresa optante pelo Simples Nacional deixou de pagar, até a data do vencimento, o valor dos tributos apurados no regime. Nesse caso, o valor não pago sujeitar-se-á à incidência de
->
-> - A) encargos legais na forma prevista na legislação do imposto sobre a renda.
->
-> - B) encargos legais na forma fixada em resolução própria de cada ente federado credor.
->
-> - C) encargos legais na forma prevista na legislação das contribuições previdenciárias.
->
-> - D) encargos legais na forma prevista na legislação do ICMS do Estado da matriz.
->
-> - E) encargos legais na forma definida pelo banco integrante da rede arrecadadora.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 21** ▸ **§ 3º** · LC 123/2006
->
-> 📌 O valor não pago até o vencimento no Simples Nacional sujeita-se a encargos legais ==na forma da legislação do imposto sobre a renda==.
->
-> 🔑 vencimento · encargos legais · imposto de renda · Simples Nacional
->
-> 🪤 Trocar a legislação do imposto de renda pela de outro tributo ou por norma de cada ente.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A forma é a da legislação do imposto sobre a renda, não a de cada ente.
->
-> - Letra C: Errada; A legislação de referência é a do imposto sobre a renda.
->
-> - Letra D: Errada; A legislação do ICMS não rege os encargos do valor em atraso.
->
-> - Letra E: Errada; O banco arrecada, mas não define os encargos.
->
-> 💡 Venceu e não pagou: encargo com cara de IR.
 >
 
 > **Pegadinha provável:** Multa de ofício admite parcelamento, mas multa por descumprimento de obrigação acessória fica fora dessa regra.
@@ -38694,45 +23443,6 @@ II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, ==rec
 
 (…) trecho; veja o artigo completo no ⚖️ da questão.
 
-
-> **Como já foi cobrado — FGV / 2023**
->
-> Nos termos da Resolução CGSN nº 140/2018, compõe(m) a receita bruta para fins de enquadramento da microempresa (ME) ou empresa de pequeno porte (EPP) no Simples Nacional:
->
-> - A) as verbas de patrocínio;
->
-> - B) a venda de bens do ativo imobilizado;
->
-> - C) os juros moratórios auferidos em decorrência do atraso no pagamento de operações ou prestações;
->
-> - D) os valores recebidos a título de multa por rescisão contratual que não corresponda à parte executada do contrato;
->
-> - E) os rendimentos ou ganhos líquidos auferidos em aplicações de renda fixa ou variável.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 3** · LC 123/2006
->
-> 📌 Compõem a receita bruta no Simples as ==verbas de patrocínio==, e não ~~ganhos financeiros, encargos moratórios ou venda de imobilizado~~.
->
-> 🔑 verbas de patrocínio · receita bruta · Simples Nacional
->
-> 🪤 Juros e multas recebidos parecem receita da atividade, mas ficam fora.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a venda de ativo imobilizado não é receita da atividade.
->
-> - Letra C: Errada; juros moratórios por atraso são excluídos da receita bruta.
->
-> - Letra D: Errada; multa rescisória sem correspondência com parte executada do contrato fica fora.
->
-> - Letra E: Errada; rendimentos de aplicações financeiras não integram a receita bruta.
->
-> 💡 Patrocínio entra na conta.
->
 
 > **Como já foi cobrado — CEBRASPE / 2022**
 >
@@ -38760,20 +23470,10 @@ II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, ==rec
 >
 > 🪤 Juros por atraso e venda de ativo imobilizado são ingressos, mas não compõem a receita bruta do regime.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; rendimentos de aplicações financeiras não integram a receita bruta.
->
-> - Letra B: Errada; a remessa de amostra grátis não gera receita.
->
-> - Letra D: Errada; encargos por atraso no pagamento são excluídos da receita bruta.
->
-> - Letra E: Errada; a venda de ativo imobilizado não decorre da atividade e fica fora da receita bruta.
->
 > 💡 Patrocínio entra; amostra grátis, juros de mora e imobilizado ficam fora.
 >
 
-> **Pegadinha provável:** Juros e multas recebidos parecem receita da atividade, mas ficam fora.
+> **Pegadinha provável:** Juros por atraso e venda de ativo imobilizado são ingressos, mas não compõem a receita bruta do regime.
 
 **Art. 35 · LC 123**
 
@@ -38805,16 +23505,6 @@ II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, ==rec
 > 🔑 Simples Nacional · juros · multa de mora · imposto de renda
 >
 > 🪤 A banca tende a separar o ICMS e o ISS, remetendo-os à legislação estadual ou municipal.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A remissão ao imposto de renda alcança, quando for o caso, também o ICMS e o ISS.
->
-> - Letra B: Errada; O tributo tomado como referência é o imposto de renda.
->
-> - Letra D: Errada; A legislação estadual não é a referência para os acréscimos.
->
-> - Letra E: Errada; A regra abrange tanto os impostos quanto as contribuições.
 >
 > 💡 Atrasou no Simples? Juros e multa seguem o IR, até para ICMS e ISS.
 >
@@ -38899,47 +23589,6 @@ III - dos órgãos julgadores integrantes da estrutura administrativa do Estado,
 > 💡 Quem autua ou exclui, julga.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Um Estado realizou, em decorrência do IBS, lançamento contra empresa optante pelo Simples Nacional. Nessa hipótese, o contencioso administrativo será de competência
->
-> - A) dos órgãos julgadores da estrutura administrativa tributária da União.
->
-> - B) exclusivamente dos órgãos julgadores da estrutura interna do Estado autuante.
->
-> - C) do Município de localização da empresa, que poderá delegá-la ao Estado.
->
-> - D) dos Estados, Distrito Federal e Municípios, por meio do CGIBS.
->
-> - E) da União, por meio do CGIBS, com participação facultativa do Estado.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 39** ▸ **II** · LC 123/2006
->
-> 📌 Atos de Estados, Distrito Federal e Municípios decorrentes do IBS são julgados por esses entes ==por meio do CGIBS==.
->
-> 🔑 IBS · CGIBS · lançamento · contencioso
->
-> 🪤 Aplicar ao ato ligado ao IBS a regra dos órgãos próprios do ente, válida para atos não relacionados a esse imposto.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A União julga os atos realizados pela Receita Federal.
->
-> - Letra B: Errada; A estrutura própria do ente julga os atos não relacionados ao IBS.
->
-> - Letra C: Errada; A regra de convênio se refere a atos não relacionados ao IBS.
->
-> - Letra E: Errada; A atuação por meio do CGIBS é dos Estados, Distrito Federal e Municípios.
->
-> 💡 Tem IBS no ato local? Vai pelo CGIBS.
->
-
-> **Pegadinha provável:** Aplicar ao ato ligado ao IBS a regra dos órgãos próprios do ente, válida para atos não relacionados a esse imposto.
-
 **Art. 9 · LC 123**
 
 **Art. 9º** O registro dos atos constitutivos, de suas alterações e extinções (baixas), referentes a empresários e pessoas jurídicas em qualquer órgão dos 3 (três) âmbitos de governo ocorrerá independentemente da regularidade de obrigações tributárias, previdenciárias ou trabalhistas, principais ou acessórias, do empresário, da sociedade, dos sócios, dos administradores ou de empresas de que participem, sem prejuízo das responsabilidades do empresário, dos titulares, dos sócios ou dos administradores por tais obrigações, apuradas antes ou após o ato de extinção. (“Caput” do artigo com redação dada pela Lei Complementar nº 147, de 7/8/2014)
@@ -38983,56 +23632,7 @@ II - prova de quitação, regularidade ou inexistência de débito referente a t
 >
 > 🪤 Unir a dispensa de regularidade a uma suposta exoneração de responsabilidade.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; As responsabilidades permanecem.
->
-> - Letra B: Errada; Tanto as principais quanto as acessórias não condicionam o registro.
->
-> - Letra C: Errada; A regularidade trabalhista também não é exigida.
->
-> - Letra E: Errada; A independência alcança também as obrigações de sócios e administradores.
->
 > 💡 Registra sem certidão, mas responde do mesmo jeito.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> No arquivamento dos atos constitutivos de uma microempresa nos órgãos de registro, a certidão de inexistência de condenação criminal
->
-> - A) será substituída por declaração do titular ou administrador, firmada sob as penas da lei.
->
-> - B) será substituída por declaração do contador responsável, firmada sob as penas da lei.
->
-> - C) continuará exigida do administrador, sendo dispensada apenas para o titular da empresa.
->
-> - D) será substituída por certidão de regularidade fiscal do titular ou do administrador.
->
-> - E) será dispensada sem a apresentação de qualquer declaração ou documento substitutivo.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 9** ▸ **§ 1º** ▸ **I** · LC 123/2006
->
-> 📌 A certidão de inexistência de condenação criminal é substituída por ==declaração do titular ou administrador==, sob as penas da lei.
->
-> 🔑 arquivamento · certidão criminal · declaração · microempresa
->
-> 🪤 Trocar o declarante ou afirmar que a dispensa é total, sem documento substitutivo.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A declaração é do titular ou administrador.
->
-> - Letra C: Errada; A certidão é substituída por declaração em ambos os casos.
->
-> - Letra D: Errada; A substituição é por declaração, e a prova de regularidade fiscal também é dispensada.
->
-> - Letra E: Errada; Exige-se a declaração substitutiva.
->
-> 💡 Sai a certidão, entra a palavra do titular ou administrador.
 >
 
 > **Pegadinha provável:** Unir a dispensa de regularidade a uma suposta exoneração de responsabilidade.
@@ -39067,16 +23667,6 @@ II - prova de quitação, regularidade ou inexistência de débito referente a t
 > 🔑 juros · multa de mora · multa de ofício · imposto de renda
 >
 > 🪤 Afirmar que ICMS e ISS mantêm os acréscimos da legislação estadual ou municipal.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; As normas alcançam também o ICMS e o ISS, quando for o caso.
->
-> - Letra B: Errada; O parâmetro é o imposto de renda.
->
-> - Letra D: Errada; Há um parâmetro único, o do imposto de renda.
->
-> - Letra E: Errada; O parâmetro não é o das contribuições previdenciárias.
 >
 > 💡 No Simples, atraso e multa falam a língua do IR.
 >
@@ -39127,16 +23717,6 @@ IV - (Vide Lei Complementar nº 238, de 21/10/2026)
 > 🔑 licitação · prioridade regional · justificativa · melhor preço
 >
 > 🪤 Trocar o limite de 10% pelos 25% da cota ou a base de cálculo pelo preço estimado.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A prioridade exige justificativa.
->
-> - Letra B: Errada; O percentual de 25% se refere à cota em bens divisíveis.
->
-> - Letra C: Errada; A base é o melhor preço válido.
->
-> - Letra D: Errada; Há limite percentual definido.
 >
 > 💡 Vizinho tem prioridade: justifica e vai até 10% do melhor preço.
 >
@@ -39224,56 +23804,7 @@ II - prova de quitação, regularidade ou inexistência de débito referente a t
 >
 > 🪤 Afirmar que a certidão é dispensada sem qualquer substituição.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A declaração é do titular ou administrador.
->
-> - Letra B: Errada; A certidão é substituída também para o administrador.
->
-> - Letra D: Errada; Há substituição por declaração.
->
-> - Letra E: Errada; A declaração trata de impedimento por condenação criminal.
->
 > 💡 Sai a certidão, entra a palavra do dono sob as penas da lei.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa de pequeno porte com obrigações tributárias e trabalhistas pendentes requer o registro de sua extinção no órgão competente. Esse registro
->
-> - A) ocorrerá somente após a quitação das obrigações principais, dispensada a regularidade das acessórias.
->
-> - B) ocorrerá independentemente da regularidade, ficando extintas as responsabilidades dos sócios e gestores.
->
-> - C) ocorrerá sem prova de regularidade tributária, mas exige a prévia quitação das dívidas trabalhistas.
->
-> - D) ocorrerá independentemente da regularidade, respondendo apenas pelas obrigações apuradas antes dele.
->
-> - E) ocorrerá independentemente da regularidade, sem prejuízo das responsabilidades pelas obrigações.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 9** · LC 123/2006
->
-> 📌 O registro da extinção independe da regularidade fiscal, previdenciária ou trabalhista, ==sem prejuízo das responsabilidades== apuradas antes ou depois do ato.
->
-> 🔑 extinção · regularidade · responsabilidade · registro
->
-> 🪤 Confundir a dispensa de regularidade com perdão das obrigações.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Nem as obrigações principais condicionam o registro.
->
-> - Letra B: Errada; As responsabilidades são preservadas.
->
-> - Letra C: Errada; A regularidade trabalhista também não é exigida.
->
-> - Letra D: Errada; Respondem também pelas apuradas depois da extinção.
->
-> 💡 Registro sai livre; a responsabilidade fica.
 >
 
 > **Pegadinha provável:** Afirmar que a certidão é dispensada sem qualquer substituição.
@@ -39309,56 +23840,7 @@ II - prova de quitação, regularidade ou inexistência de débito referente a t
 >
 > 🪤 A banca tende a exigir que o representante seja empregado ou sócio.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O vínculo trabalhista não é exigido do representante.
->
-> - Letra C: Errada; O vínculo societário não é exigido do representante.
->
-> - Letra D: Errada; O terceiro precisa conhecer os fatos.
->
-> - Letra E: Errada; A substituição é expressamente facultada.
->
 > 💡 Sabe dos fatos, pode ir: crachá e cota são dispensáveis.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Quanto à natureza e ao alcance da possibilidade de substituição do empregador em processos na Justiça do Trabalho, prevista no estatuto das micro e pequenas empresas, é correto afirmar que se trata de
->
-> - A) faculdade do empregador, aplicável à microempresa, mas não à empresa de pequeno porte.
->
-> - B) dever do empregador, aplicável tanto à microempresa quanto à empresa de pequeno porte.
->
-> - C) faculdade sujeita a autorização do juiz, aplicável apenas à empresa de pequeno porte.
->
-> - D) faculdade do empregado, que escolhe quem representará a empresa na audiência.
->
-> - E) faculdade do empregador, aplicável tanto à microempresa quanto à empresa de pequeno porte.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 54** · LC 123/2006
->
-> 📌 A substituição na Justiça do Trabalho é ==facultada ao empregador== de microempresa ou de empresa de pequeno porte.
->
-> 🔑 faculdade · empregador · microempresa · pequeno porte
->
-> 🪤 Transformar a faculdade em obrigação ou restringi-la a uma só categoria.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; As duas categorias são alcançadas.
->
-> - Letra B: Errada; É faculdade, e não dever.
->
-> - Letra C: Errada; Não há exigência de autorização nem essa restrição.
->
-> - Letra D: Errada; A faculdade é do empregador.
->
-> 💡 ME e EPP: pode mandar outro, não precisa.
 >
 
 > **Pegadinha provável:** A banca tende a exigir que o representante seja empregado ou sócio.
@@ -39393,16 +23875,6 @@ II - prova de quitação, regularidade ou inexistência de débito referente a t
 > 🔑 juros · multa de mora · multa de ofício · imposto de renda
 >
 > 🪤 Excluir ICMS e ISS da regra federal.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A regra inclui o ICMS e o ISS.
->
-> - Letra C: Errada; O parâmetro é o imposto de renda.
->
-> - Letra D: Errada; Juros e multas seguem o mesmo parâmetro.
->
-> - Letra E: Errada; O imposto de referência é o de renda.
 >
 > 💡 No Simples, atraso é à moda do IR.
 >
@@ -39454,16 +23926,6 @@ IV - (Vide Lei Complementar nº 238, de 21/10/2026)
 >
 > 🪤 Trocar o dever por faculdade ou o teto por piso.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O estabelecimento da cota é obrigatório.
->
-> - Letra C: Errada; O percentual é um teto, e não um piso.
->
-> - Letra D: Errada; O limite de 10% refere-se à prioridade local ou regional sobre o melhor preço.
->
-> - Letra E: Errada; O limite da cota é de 25%.
->
 > 💡 Divisível divide: até um quarto para os pequenos.
 >
 
@@ -39500,67 +23962,12 @@ IV - (Vide Lei Complementar nº 238, de 21/10/2026)
 >
 > 🪤 Apresentar a contabilidade simplificada como obrigatória.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A adoção é opcional.
->
-> - Letra B: Errada; A regulamentação cabe ao Comitê Gestor.
->
-> - Letra D: Errada; Alcança também as empresas de pequeno porte.
->
-> - Letra E: Errada; Não há exigência de autorização judicial.
->
 > 💡 Simplificar é opção, e quem regula é o Comitê.
 >
 
 > **Pegadinha provável:** Apresentar a contabilidade simplificada como obrigatória.
 
-**Art. 79-E · LC 123**
-
-**Art. 79-E.** A empresa de pequeno porte optante pelo Simples Nacional em 31 de dezembro de 2017 que durante o ano-calendário de 2017 auferir receita bruta total anual entre R$ 3.600.000,01 (três milhões, seiscentos mil reais e um centavo) e R$ 4.800.000,00 (quatro milhões e oitocentos mil reais) continuará automaticamente incluída no Simples Nacional com efeitos a partir de 1o de janeiro de 2018, ressalvado o direito de exclusão por comunicação da optante. (Artigo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em ação judicial, discute-se a permanência no Simples Nacional, a partir de 2018, de empresa de pequeno porte optante em 31 de dezembro de 2017 que auferiu, naquele ano, receita bruta de R$ 4.000.000,00. Essa empresa
->
-> - A) continuaria incluída somente se apresentasse nova opção, produzindo efeitos a partir de 2018.
->
-> - B) seria automaticamente excluída, podendo formalizar nova opção a partir de janeiro de 2018.
->
-> - C) continuaria automaticamente incluída, vedada a exclusão por sua comunicação naquele ano.
->
-> - D) continuaria automaticamente incluída, ressalvado o direito de exclusão por comunicação dela.
->
-> - E) continuaria incluída apenas se a receita não ultrapassasse o total de R$ 3.600.000,00.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 79-E** · LC 123/2006
->
-> 📌 A empresa de pequeno porte com receita em 2017 entre R$ 3.600.000,01 e R$ 4.800.000,00 ==continuou automaticamente incluída== no Simples Nacional, salvo exclusão por comunicação.
->
-> 🔑 transição 2018 · receita bruta · permanência automática · exclusão
->
-> 🪤 Exigir nova opção para permanecer no regime.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A permanência é automática.
->
-> - Letra B: Errada; A faixa de receita garante a permanência.
->
-> - Letra C: Errada; O direito de exclusão é ressalvado.
->
-> - Letra E: Errada; A regra abrange receitas acima desse valor até R$ 4.800.000,00.
->
-> 💡 Entre 3,6 e 4,8 milhões: ficou sem pedir.
->
-
-> **Pegadinha provável:** Exigir nova opção para permanecer no regime.
-
+- **Art. 79 · LC 123** — Será concedido, para ingresso no Simples Nacional, parcelamento, em até 100 (cem) parcelas mensais e sucessivas, dos débitos com o Instituto Nacional … (1 questão)
 **Palavras-chave:** baixa · justiça do trabalho · representação · terceiros · conhecimento dos fatos · lançamento posterior · penalidades · processo judicial
 
 **O que a banca cobra**

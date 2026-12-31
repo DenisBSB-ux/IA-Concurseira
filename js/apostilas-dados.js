@@ -238,22 +238,22 @@ const APOSTILAS = [
   "m": "Legislação Tributária",
   "t": "Legislação Tributária — apostila por itens do edital (RFB)",
   "id": "",
-  "kb": 2108,
+  "kb": 1503,
   "url": "apostilas/legislacao-tributaria-rfb/Legislacao_Tributaria_RFB_apostila.pdf",
   "local": true,
   "c": "rfb-2026-carreira-tributaria-aduaneira",
-  "rev": "202612301727"
+  "rev": "202612311832"
  },
  {
   "m": "Comércio Internacional",
   "t": "Comércio Internacional — apostila por itens do edital (RFB)",
   "id": "",
-  "kb": 458,
+  "kb": 378,
   "url": "apostilas/comercio-internacional-rfb/Comercio_Internacional_RFB_apostila.pdf",
   "local": true,
   "c": "rfb-2026-carreira-tributaria-aduaneira",
-  "rev": "202612311823"
- }
+  "rev": "202612311830"
+ },
 ];
 /* nomes alternativos da matéria na base (o chip 📄 e a aba Matérias reconhecem os dois) */
 const APOSTILA_ALIAS = { 'auditoria tributaria df': 'Lei Distrital nº 4.717/2011 (reestrutura a Carreira de Auditoria Tributária do Distrito Federal)', 'redes': 'Redes de Computadores', 'direito constitucional': 'Constitucional', 'lingua portuguesa': 'Português', 'portugues': 'Português' };

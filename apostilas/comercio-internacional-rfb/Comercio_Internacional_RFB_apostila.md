@@ -438,16 +438,6 @@ Seção primeira - Preferência tarifária regional
 >
 > 🪤 A banca pode trocar a preferência tarifária regional por tarifa externa comum ou omitir um dos tipos de acordo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A tarifa externa comum não figura na composição; o elemento previsto é a preferência tarifária regional.
->
-> - Letra B: Errada; Os acordos de alcance parcial também integram a área.
->
-> - Letra D: Errada; A preferência é regional, e os acordos previstos são os de alcance regional e parcial.
->
-> - Letra E: Errada; A composição não menciona zona de livre comércio nem união aduaneira e inclui acordos regionais.
->
 > 💡 Tripé: Preferência, Regional e Parcial.
 >
 
@@ -490,16 +480,6 @@ Seção terceira - Acordos de ==alcance parcial==
 >
 > 🪤 A banca pode trocar todos os países-membros por maioria ou negar que os acordos regionais tratem das matérias dos parciais.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A participação é de todos os países-membros, e não apenas da maioria.
->
-> - Letra C: Errada; Eles podem referir-se às matérias previstas para os acordos de alcance parcial.
->
-> - Letra D: Errada; Participam todos os países-membros, e os instrumentos podem ser os mesmos dos acordos parciais.
->
-> - Letra E: Errada; A celebração ocorre no âmbito dos objetivos e disposições do Tratado.
->
 > 💡 Regional é geral: todos participam.
 >
 
@@ -540,16 +520,6 @@ Os direitos e obrigações que forem estabelecidos nos acordos de ==alcance parc
 >
 > 🪤 A banca pode usar a progressiva multilateralização para sugerir extensão automática dos benefícios a todos os membros.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Não há extensão automática aos que não subscreveram nem aderiram.
->
-> - Letra B: Errada; O texto contempla expressamente os países que a ele adiram.
->
-> - Letra C: Errada; A ausência de oposição não vincula; é preciso subscrever ou aderir.
->
-> - Letra D: Errada; A multilateralização progressiva é um propósito e não gera vinculação automática por decurso de tempo.
->
 > 💡 Parcial vale para quem assina ou adere.
 >
 
@@ -588,16 +558,6 @@ Os acordos de ==alcance parcial== poderão ser comerciais, de complementação e
 >
 > 🪤 A banca pode apresentar a enumeração das modalidades como se fosse taxativa.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O rol não é taxativo, pois se admitem outras modalidades.
->
-> - Letra C: Errada; Os acordos agropecuários são expressamente admitidos.
->
-> - Letra D: Errada; A modalidade comercial é apenas uma entre várias possíveis.
->
-> - Letra E: Errada; Outras modalidades são permitidas, e união aduaneira não consta da enumeração.
->
 > 💡 Co-Co-A-Pro e outras: Comercial, Complementação, Agropecuário, Promoção.
 >
 
@@ -635,16 +595,6 @@ Os acordos comerciais têm por finalidade exclusiva a promoção do comércio en
 > 🔑 acordos comerciais · finalidade exclusiva · promoção do comércio · normas específicas
 >
 > 🪤 A banca pode trocar finalidade exclusiva por principal ou confundir com a complementação econômica.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A finalidade é exclusiva, e não apenas principal.
->
-> - Letra B: Errada; A promoção é do comércio entre os países-membros.
->
-> - Letra C: Errada; A finalidade é promover o comércio, e há sujeição a normas específicas.
->
-> - Letra E: Errada; A finalidade é a promoção do comércio, sob normas específicas estabelecidas para esse efeito.
 >
 > 💡 Comercial só quer comércio.
 >
@@ -779,45 +729,6 @@ d) A adoção de acordos setoriais, com o fim de otimizar a utilização e mobil
 > 💡 Assunção libera o comércio por anexo.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Entre os principais instrumentos do período de transição, o Tratado de Assunção prevê a adoção de acordos setoriais, cuja finalidade é
->
-> - A) incentivar a competitividade externa dos Estados Partes e uniformizar a cobrança perante terceiros países.
->
-> - B) otimizar a utilização e mobilidade dos fatores de produção e alcançar escalas operativas eficientes.
->
-> - C) excluir setores sensíveis da liberação comercial e preservar a produção nacional de cada Estado.
->
-> - D) solucionar controvérsias comerciais entre os Estados Partes e aplicar medidas de salvaguarda setoriais.
->
-> - E) substituir a coordenação de políticas macroeconômicas e assegurar tratamento preferencial a cada setor.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 5** ▸ **d** · Decreto 350/1991 (Tratado de Assunção)
->
-> 📌 Os acordos setoriais visam otimizar a utilização e mobilidade dos fatores de produção e alcançar ==escalas operativas eficientes==.
->
-> 🔑 acordos setoriais · fatores de produção · escalas eficientes · transição
->
-> 🪤 A banca atribui aos acordos setoriais a finalidade própria da tarifa externa comum.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Incentivar a competitividade externa é a finalidade associada à tarifa externa comum.
->
-> - Letra C: Errada; Os acordos setoriais não têm finalidade de exclusão ou proteção de setores.
->
-> - Letra D: Errada; Controvérsias e salvaguardas são tratadas em instrumentos anexos próprios.
->
-> - Letra E: Errada; Os acordos setoriais convivem com a coordenação macroeconômica, sem substituí-la.
->
-> 💡 Setorial é fator e escala; tarifa externa é competitividade.
->
-
 > **Pegadinha provável:** O programa integra o próprio tratado como anexo, e não um protocolo posterior.
 
 **Art. 1 · Decreto 350**
@@ -863,56 +774,7 @@ O compromisso dos Estados Partes de harmonizar suas legislações, nas áreas pe
 >
 > 🪤 A banca pode combinar a tarifa externa comum com autonomia de política comercial ou restringir os foros aos regionais.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O Tratado prevê tarifa externa comum, e não tarifas nacionais autônomas.
->
-> - Letra B: Errada; A política comercial em relação a terceiros também deve ser comum.
->
-> - Letra C: Errada; A coordenação de posições abrange foros regionais e internacionais.
->
-> - Letra E: Errada; A eliminação de direitos alfandegários refere-se à circulação entre os países do bloco.
->
 > 💡 Para fora: tarifa comum, política comum, voz coordenada.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Ao decidirem constituir o MERCOSUL, os Estados Partes definiram o alcance do Mercado Comum. No que se refere à circulação entre os países, o Tratado de Assunção estabelece que o Mercado Comum implica a livre circulação de
->
-> - A) bens e serviços, excluídos os fatores produtivos, mediante a eliminação de direitos alfandegários e de restrições não tarifárias.
->
-> - B) bens, serviços e fatores produtivos, mediante, entre outros, a eliminação de direitos alfandegários e de restrições não tarifárias.
->
-> - C) bens, serviços e fatores produtivos, mediante a eliminação de direitos alfandegários, mantidas as restrições não tarifárias.
->
-> - D) bens e fatores produtivos, ficando a circulação de serviços sujeita apenas à coordenação de políticas setoriais.
->
-> - E) bens, serviços e fatores produtivos, mediante a redução parcial dos direitos alfandegários, preservadas as medidas de efeito equivalente.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 1** · Decreto 350/1991 (Tratado de Assunção)
->
-> 📌 O Mercado Comum implica a livre circulação de ==bens, serviços e fatores produtivos== entre os países, com eliminação de direitos alfandegários, restrições não tarifárias e medidas equivalentes.
->
-> 🔑 livre circulação · fatores produtivos · restrições não tarifárias · Mercado Comum
->
-> 🪤 A banca tende a suprimir os serviços ou os fatores produtivos, ou a manter as barreiras não tarifárias.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os fatores produtivos também estão abrangidos pela livre circulação.
->
-> - Letra C: Errada; As restrições não tarifárias também devem ser eliminadas.
->
-> - Letra D: Errada; Os serviços integram expressamente a livre circulação.
->
-> - Letra E: Errada; O Tratado prevê eliminação, inclusive das medidas de efeito equivalente, e não redução parcial.
->
-> 💡 Circula o trio: Bens, Serviços e Fatores (BSF).
 >
 
 > **Pegadinha provável:** A banca pode combinar a tarifa externa comum com autonomia de política comercial ou restringir os foros aos regionais.
@@ -949,16 +811,6 @@ O Mercado Comum estará fundado na reciprocidade de direitos e obrigações entr
 > 🔑 reciprocidade · direitos · obrigações · Estados Partes
 >
 > 🪤 A banca pode trocar a reciprocidade por assimetria ou proporcionalidade entre os Estados.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; O fundamento previsto é a reciprocidade, e não a diferenciação por porte.
->
-> - Letra C: Errada; A reciprocidade alcança também as obrigações, sem critério de proporcionalidade.
->
-> - Letra D: Errada; O Tratado não aponta a supranacionalidade como fundamento do Mercado Comum.
->
-> - Letra E: Errada; Vantagens unilaterais contrariam a ideia de reciprocidade.
 >
 > 💡 Mercado Comum: mão dupla em direitos e deveres.
 >
@@ -998,16 +850,6 @@ Durante o período de ==transição==, que se estenderá desde a entrada em vigo
 >
 > 🪤 A banca tende a substituir um dos três anexos por tarifa externa comum ou medidas antidumping.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A tarifa externa comum não figura entre esses três anexos.
->
-> - Letra B: Errada; O que se adotou foi um Regime Geral de Origem, e não um regime aduaneiro comum.
->
-> - Letra C: Errada; O texto prevê um Sistema de Solução de Controvérsias, sem tribunal permanente.
->
-> - Letra D: Errada; O terceiro instrumento são as Cláusulas de Salvaguarda, e não medidas antidumping.
->
 > 💡 Transição tem OCS: Origem, Controvérsias, Salvaguardas.
 >
 
@@ -1046,73 +888,12 @@ Em matéria de impostos, taxas e outros ==gravames== internos, os produtos origi
 >
 > 🪤 A banca confunde o tratamento nacional com isenção ou com o tratamento do país de origem.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O parâmetro é o produto nacional, e não o de terceiro país.
->
-> - Letra B: Errada; Aplica-se o tratamento dado ao produto nacional no outro Estado Parte.
->
-> - Letra C: Errada; O Tratado assegura igualdade de tratamento, e não isenção.
->
-> - Letra E: Errada; A regra alcança impostos, taxas e outros gravames internos.
->
 > 💡 Cruzou a fronteira do bloco: tributo interno de nacional.
 >
 
 > **Pegadinha provável:** A banca confunde o tratamento nacional com isenção ou com o tratamento do país de origem.
 
-**Art. 9 · Decreto 350**
-
-ARTIGO 9
-
-A administração e execução do presente Tratado e dos Acordos específicos e decisões que se adotem no quadro jurídico que o mesmo estabelece durante o período de ==transição== estarão a cargo dos seguintes órgãos:
-
-a) Conselho do Mercado Comum:
-
-b) Grupo Mercado Comum.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Durante o período de transição, a administração e execução do Tratado de Assunção e dos acordos específicos e decisões adotados em seu quadro jurídico ficaram a cargo
->
-> - A) do Conselho do Mercado Comum e do Grupo Mercado Comum.
->
-> - B) do Conselho do Mercado Comum e da Comissão de Comércio do MERCOSUL.
->
-> - C) do Grupo Mercado Comum e da Secretaria do MERCOSUL.
->
-> - D) do Conselho do Mercado Comum, com exclusividade.
->
-> - E) do Conselho do Mercado Comum, do Grupo Mercado Comum e do Parlamento do MERCOSUL.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 9** · Decreto 350/1991 (Tratado de Assunção)
->
-> 📌 Na transição, a administração e execução do Tratado couberam ao ==Conselho do Mercado Comum e ao Grupo Mercado Comum==.
->
-> 🔑 órgãos · Conselho · Grupo Mercado Comum · transição
->
-> 🪤 A banca insere órgãos que não constam da estrutura de transição prevista no Tratado.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A Comissão de Comércio não é prevista no texto como órgão desse período.
->
-> - Letra C: Errada; Os dois órgãos indicados são o Conselho e o Grupo, sem a Secretaria.
->
-> - Letra D: Errada; O Grupo Mercado Comum também integra essa estrutura.
->
-> - Letra E: Errada; O Parlamento não figura entre os órgãos previstos para a transição.
->
-> 💡 Transição em dupla: Conselho e Grupo.
->
-
-> **Pegadinha provável:** A banca insere órgãos que não constam da estrutura de transição prevista no Tratado.
-
+- **Art. 9 · Decreto 350** — A administração e execução do presente Tratado e dos Acordos específicos e decisões que se adotem no quadro jurídico que o mesmo estabelece durante o … (1 questão)
 **Palavras-chave:** transição · acordos de complementação econômica · protocolo de brasília · nomenclatura comum do mercosul · sistema harmonizado · tratado de assunção · gravames · restrições
 
 **O que a banca cobra**
@@ -1204,45 +985,6 @@ Parágrafo único - Poderão ser criados, nos termos do presente Protocolo, os �
 > 💡 Ouro Preto montou o organograma.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Caso se mostre necessário ampliar a estrutura do Mercosul para alcançar os objetivos do processo de integração, o Protocolo de Ouro Preto
->
-> - A) veda a criação de quaisquer órgãos além daqueles que foram nele expressamente enumerados.
->
-> - B) admite a criação de órgãos auxiliares somente mediante a celebração de um novo tratado.
->
-> - C) admite a criação, nos seus próprios termos, dos órgãos auxiliares que se fizerem necessários.
->
-> - D) admite a criação de órgãos auxiliares por ato unilateral de qualquer dos Estados Partes.
->
-> - E) admite a criação de órgãos superiores que substituam o Conselho do Mercado Comum.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 1** ▸ **Parágrafo único** · Decreto 1.901/1996 (Protocolo de Ouro Preto)
->
-> 📌 Podem ser criados, nos termos do Protocolo, os ==órgãos auxiliares== necessários aos objetivos da integração.
->
-> 🔑 órgãos auxiliares · criação · estrutura · integração
->
-> 🪤 Tratar o rol de órgãos como fechado, sem possibilidade de auxiliares.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; É admitida a criação de órgãos auxiliares.
->
-> - Letra B: Errada; A criação se dá nos termos do próprio Protocolo, sem exigência de novo tratado.
->
-> - Letra D: Errada; Não há previsão de criação unilateral por um Estado Parte.
->
-> - Letra E: Errada; A previsão alcança órgãos auxiliares, e não órgãos superiores substitutivos.
->
-> 💡 Rol de seis, mas cabem auxiliares.
->
-
 > **Pegadinha provável:** A lista reflete o texto original do protocolo, ainda sem o Parlamento do MERCOSUL.
 
 **Art. 34 · Decreto 1.901**
@@ -1306,16 +1048,6 @@ O ==Foro Consultivo== Econômico-Social terá função ==consultiva== e manifest
 >
 > 🪤 Confira o destinatário: a recomendação não vai à Secretaria nem à comissão parlamentar.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; o Foro não tem função deliberativa nem remete projetos à Comissão de Comércio.
->
-> - Letra C: Errada; não delibera nem se dirige à Secretaria Administrativa.
->
-> - Letra D: Errada; não delibera nem expede ato executivo.
->
-> - Letra E: Errada; não emite parecer à comissão parlamentar para virar protocolo.
->
 > 💡 Consultivo recomenda ao Grupo.
 >
 
@@ -1356,16 +1088,6 @@ Do Conselho do Mercado Comum
 >
 > 🪤 Trocar um dos três órgãos decisórios pela Comissão Parlamentar, pelo Foro ou pela Secretaria.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A Comissão Parlamentar Conjunta não figura entre os órgãos com capacidade decisória.
->
-> - Letra C: Errada; A Secretaria Administrativa não figura entre os órgãos com capacidade decisória.
->
-> - Letra D: Errada; O Foro Consultivo Econômico-Social não figura entre os órgãos com capacidade decisória.
->
-> - Letra E: Errada; Apenas o Conselho, dentre os três citados, tem capacidade decisória.
->
 > 💡 Decide quem é C-G-C: Conselho, Grupo e Comissão de Comércio.
 >
 
@@ -1404,175 +1126,14 @@ O Conselho do Mercado Comum é o órgão superior do Mercosul ao qual incumbe a 
 >
 > 🪤 Atribuir a condução política ao Grupo Mercado Comum ou à Comissão Parlamentar.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O órgão superior é o Conselho, e não o Grupo.
->
-> - Letra B: Errada; A Comissão de Comércio tem capacidade decisória, mas não é o órgão superior.
->
-> - Letra C: Errada; A condução política não foi atribuída à Comissão Parlamentar Conjunta.
->
-> - Letra D: Errada; A Secretaria não é o órgão superior nem conduz politicamente a integração.
->
 > 💡 Conselho comanda: é o topo e conduz a política.
 >
 
 > **Pegadinha provável:** Atribuir a condução política ao Grupo Mercado Comum ou à Comissão Parlamentar.
 
-**Art. 37 · Decreto 1.901**
-
-Artigo 37
-
-As decisões dos órgãos do Mercosul serão tomadas por consenso e com a presença de todos os Estados Partes.
-
-Aplicação Interna das Normas Emanadas dos Órgãos do Mercosul
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em uma reunião de órgão do Mercosul, pretende-se aprovar uma decisão. Segundo o sistema de tomada de decisões do Protocolo de Ouro Preto, a deliberação será tomada
->
-> - A) por consenso, com a presença da maioria dos Estados Partes.
->
-> - B) por consenso e com a presença de todos os Estados Partes.
->
-> - C) por maioria simples, com a presença de todos os Estados Partes.
->
-> - D) por maioria qualificada dos Estados Partes presentes à reunião.
->
-> - E) por consenso dos presentes, dispensada a participação dos ausentes.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 37** · Decreto 1.901/1996 (Protocolo de Ouro Preto)
->
-> 📌 As decisões dos órgãos do Mercosul são tomadas por ==consenso== e com a presença de todos os Estados Partes.
->
-> 🔑 consenso · presença de todos · Estados Partes · deliberação
->
-> 🪤 Manter o consenso, mas admitir a ausência de algum Estado Parte.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Exige-se a presença de todos os Estados Partes, não apenas da maioria.
->
-> - Letra C: Errada; O critério é o consenso, e não a maioria simples.
->
-> - Letra D: Errada; Não há previsão de maioria qualificada; exige-se consenso com todos presentes.
->
-> - Letra E: Errada; A presença de todos os Estados Partes é indispensável.
->
-> 💡 Todos presentes e todos de acordo.
->
-
-> **Pegadinha provável:** Manter o consenso, mas admitir a ausência de algum Estado Parte.
-
-**Art. 41 · Decreto 1.901**
-
-Artigo 41
-
-As fontes jurídicas do Mercosul são:
-
-I - o Tratado de Assunção, seus protocolos e os instrumentos adicionais ou complementares;
-
-II - os ==acordos== celebrados no âmbito do Tratado de Assunção e seus protocolos;
-
-III - as Decisões do Conselho do Mercado Comum, as Resoluções do Grupo Mercado Comum e as Diretrizes da Comissão do Mercosul, adotadas deste a entrada em vigor do Tratado de Assunção.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Entre as fontes jurídicas do Mercosul estão atos adotados por seus órgãos desde a entrada em vigor do Tratado de Assunção. A correspondência correta entre o ato e o órgão que o adota é:
->
-> - A) Resoluções do Conselho do Mercado Comum, Decisões do Grupo Mercado Comum e Diretrizes da Comissão de Comércio.
->
-> - B) Decisões do Conselho do Mercado Comum, Diretrizes do Grupo Mercado Comum e Resoluções da Comissão de Comércio.
->
-> - C) Diretrizes do Conselho do Mercado Comum, Resoluções do Grupo Mercado Comum e Decisões da Comissão de Comércio.
->
-> - D) Decisões do Conselho do Mercado Comum, Resoluções do Grupo Mercado Comum e Diretrizes da Comissão de Comércio.
->
-> - E) Resoluções do Conselho do Mercado Comum, Diretrizes do Grupo Mercado Comum e Decisões da Comissão de Comércio.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 41** ▸ **III** · Decreto 1.901/1996 (Protocolo de Ouro Preto)
->
-> 📌 São fontes jurídicas as Decisões do CMC, as ==Resoluções do GMC== e as Diretrizes da Comissão de Comércio.
->
-> 🔑 fontes jurídicas · Decisões · Resoluções · Diretrizes
->
-> 🪤 Embaralhar o nome do ato com o órgão que o adota.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Inverte os atos do Conselho e do Grupo.
->
-> - Letra B: Errada; Inverte os atos do Grupo e da Comissão.
->
-> - Letra C: Errada; Inverte os atos do Conselho e da Comissão.
->
-> - Letra E: Errada; Atribui a cada um dos três órgãos um ato que não é o seu.
->
-> 💡 Conselho decide, Grupo resolve, Comissão dirige.
->
-
-> **Pegadinha provável:** Embaralhar o nome do ato com o órgão que o adota.
-
-**Art. 42 · Decreto 1.901**
-
-Artigo 42
-
-As normas emanadas dos órgãos do Mercosul previstos no Artigo 2 deste Protocolo terão caráter obrigatório e deverão, quando necessário, ser incorporadas aos ordenamentos jurídicos nacionais mediante os procedimentos previstos pela legislação de cada país.
-
-Sistema de Solução de controvérsias
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Quanto às normas emanadas dos órgãos do Mercosul com capacidade decisória, o Protocolo de Ouro Preto estabelece que elas
->
-> - A) têm caráter obrigatório e, quando necessário, são incorporadas segundo os procedimentos da legislação de cada país.
->
-> - B) têm caráter facultativo e, quando conveniente, são incorporadas segundo os procedimentos da legislação de cada país.
->
-> - C) têm caráter obrigatório e, em qualquer caso, dispensam incorporação aos ordenamentos jurídicos nacionais.
->
-> - D) têm caráter obrigatório e, quando necessário, são incorporadas por procedimento uniforme fixado pelo Conselho.
->
-> - E) têm caráter obrigatório somente depois de aprovadas pela Secretaria Administrativa e publicadas em cada país.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 42** · Decreto 1.901/1996 (Protocolo de Ouro Preto)
->
-> 📌 As normas dos órgãos decisórios são obrigatórias e, ==quando necessário==, incorporadas conforme a legislação de cada país.
->
-> 🔑 caráter obrigatório · incorporação · ordenamento nacional · legislação interna
->
-> 🪤 Afirmar aplicação direta sempre ou incorporação por procedimento único do bloco.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; As normas têm caráter obrigatório, e não facultativo.
->
-> - Letra C: Errada; A incorporação deve ocorrer quando necessário.
->
-> - Letra D: Errada; A incorporação segue os procedimentos da legislação de cada país.
->
-> - Letra E: Errada; A obrigatoriedade não foi condicionada a aprovação pela Secretaria Administrativa.
->
-> 💡 Obriga sempre; incorpora se preciso, do jeito de cada país.
->
-
-> **Pegadinha provável:** Afirmar aplicação direta sempre ou incorporação por procedimento único do bloco.
-
+- **Art. 37 · Decreto 1.901** — As decisões dos órgãos do Mercosul serão tomadas por consenso e com a presença de todos os Estados Partes. Aplicação Interna das Normas Emanadas dos Ó… (1 questão)
+- **Art. 41 · Decreto 1.901** — As fontes jurídicas do Mercosul são: I - o Tratado de Assunção, seus protocolos e os instrumentos adicionais ou complementares; (1 questão)
+- **Art. 42 · Decreto 1.901** — As normas emanadas dos órgãos do Mercosul previstos no Artigo 2 deste Protocolo terão caráter obrigatório e deverão, quando necessário, ser incorporad… (1 questão)
 **Palavras-chave:** protocolo de ouro preto · foro consultivo · estrutura institucional · secretaria administrativa · 1994 · estatuto jurídico internacional · acordos · consultiva
 
 **O que a banca cobra**
@@ -1655,56 +1216,7 @@ Mecanismos Relativos a Aspectos Técnicos
 >
 > 🪤 A banca pode restringir a vedação à demandante ou adiar seu início para depois do laudo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A vedação alcança todas as partes, não só a demandante.
->
-> - Letra B: Errada; A vedação alcança todas as partes, não só a demandada.
->
-> - Letra C: Errada; Informar um órgão não autoriza o acionamento de outro foro.
->
-> - Letra D: Errada; A vedação opera desde o início do procedimento, não do laudo.
->
 > 💡 Escolheu o foro, fechou a porta para os dois.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um Estado Parte pretende questionar o não cumprimento, por outro Estado Parte, de um ato normativo do Mercosul. Assinale a opção que apresenta apenas atos cujas controvérsias se submetem aos procedimentos do Protocolo de Olivos.
->
-> - A) Decisões do Conselho do Mercado Comum e Resoluções do Grupo Mercado Comum, excluídas as Diretrizes da Comissão de Comércio do Mercosul.
->
-> - B) Tratado de Assunção e Protocolo de Ouro Preto, excluídas as normas emanadas dos órgãos do Mercosul.
->
-> - C) Decisões do Conselho do Mercado Comum, Resoluções do Grupo Mercado Comum e Diretrizes da Comissão de Comércio do Mercosul.
->
-> - D) Protocolos celebrados no marco do Tratado de Assunção, excluídos os acordos celebrados no mesmo marco.
->
-> - E) Resoluções do Grupo Mercado Comum e Diretrizes da Comissão de Comércio, excluído o próprio Tratado de Assunção.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 1** ▸ **§ 1º** · Decreto 4.982/2004 (Protocolo de Olivos)
->
-> 📌 Submetem-se ao Protocolo de Olivos as controvérsias entre Estados Partes sobre ==interpretação, aplicação ou não cumprimento== do Tratado de Assunção, do Protocolo de Ouro Preto, dos protocolos e acordos e das normas do CMC, do GMC e da CCM.
->
-> 🔑 âmbito de aplicação · Tratado de Assunção · normas do Mercosul · não cumprimento
->
-> 🪤 A banca tende a excluir um dos atos da lista, sobretudo as Diretrizes da Comissão de Comércio.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; As Diretrizes da Comissão de Comércio também estão abrangidas.
->
-> - Letra B: Errada; Decisões, Resoluções e Diretrizes dos órgãos também estão abrangidas.
->
-> - Letra D: Errada; Os acordos celebrados no marco do Tratado também estão abrangidos.
->
-> - Letra E: Errada; O Tratado de Assunção integra expressamente o âmbito de aplicação.
->
-> 💡 Tratado, Ouro Preto, protocolos e acordos, mais Decisões, Resoluções e Diretrizes.
 >
 
 > **Pegadinha provável:** A banca pode restringir a vedação à demandante ou adiar seu início para depois do laudo.
@@ -1750,56 +1262,7 @@ Intervenção do Grupo Mercado Comum
 >
 > 🪤 A banca pode trocar o Grupo Mercado Comum pelo Conselho ou pela Comissão de Comércio.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O destinatário e o intermediário estão trocados.
->
-> - Letra B: Errada; O destinatário é o Grupo Mercado Comum.
->
-> - Letra C: Errada; O Tribunal não é o destinatário dessa informação.
->
-> - Letra E: Errada; O destinatário é o Grupo, não o Conselho.
->
 > 💡 Informa o Grupo, via Secretaria.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Quanto ao prazo das negociações diretas entre Estados Partes em uma controvérsia, é correto afirmar que, salvo acordo entre as partes, elas não poderão exceder
->
-> - A) quinze dias, contados da data em que o Grupo Mercado Comum foi informado sobre a controvérsia.
->
-> - B) quinze dias, contados da data em que uma parte comunicou à outra a decisão de iniciar a controvérsia.
->
-> - C) trinta dias, contados da data em que uma parte comunicou à outra a decisão de iniciar a controvérsia.
->
-> - D) quinze dias, contados da data em que ocorreu o fato que deu origem à controvérsia entre as partes.
->
-> - E) trinta dias, contados da data em que a Secretaria Administrativa registrou o início das tratativas.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 5** ▸ **§ 1º** · Decreto 4.982/2004 (Protocolo de Olivos)
->
-> 📌 Salvo acordo entre as partes, as negociações diretas não excedem ==quinze dias== a partir da comunicação da decisão de iniciar a controvérsia.
->
-> 🔑 negociações diretas · quinze dias · comunicação · acordo entre as partes
->
-> 🪤 A banca costuma trocar o prazo ou o marco inicial da contagem.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O marco inicial é a comunicação entre as partes.
->
-> - Letra C: Errada; O prazo é de quinze dias.
->
-> - Letra D: Errada; A contagem não parte do fato gerador.
->
-> - Letra E: Errada; Prazo e marco inicial estão errados.
->
-> 💡 Negociação direta: 15 dias a contar do aviso ao outro.
 >
 
 > **Pegadinha provável:** A banca pode trocar o Grupo Mercado Comum pelo Conselho ou pela Comissão de Comércio.
@@ -1841,56 +1304,7 @@ Direito Aplicável
 >
 > 🪤 A banca pode permitir o julgamento por equidade de ofício ou a pedido de uma só parte.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Exige acordo das partes, não pedido de uma só.
->
-> - Letra B: Errada; A faculdade é preservada quando há acordo.
->
-> - Letra C: Errada; O tribunal não pode adotá-lo sem acordo das partes.
->
-> - Letra D: Errada; O Tribunal Permanente também pode, como instância direta e única.
->
 > 💡 Equidade só com as partes de acordo.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Para decidir uma controvérsia, os Tribunais Arbitrais Ad Hoc e o Tribunal Permanente de Revisão tomarão por base as normas do Mercosul,
->
-> - A) vedado o recurso a princípios e disposições de Direito Internacional, ainda que aplicáveis à matéria.
->
-> - B) bem como o direito interno do Estado demandado, que prevalece em caso de lacuna.
->
-> - C) bem como os princípios e disposições de Direito Internacional aplicáveis à matéria.
->
-> - D) admitido o Direito Internacional somente mediante autorização prévia do Conselho do Mercado Comum.
->
-> - E) bem como o direito interno do Estado demandante, no que for compatível com o Tratado de Assunção.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 34** ▸ **§ 1º** · Decreto 4.982/2004 (Protocolo de Olivos)
->
-> 📌 Os tribunais decidem com base nas normas do Mercosul e nos ==princípios e disposições de Direito Internacional== aplicáveis à matéria.
->
-> 🔑 direito aplicável · normas do Mercosul · Direito Internacional · tribunais
->
-> 🪤 A banca pode incluir o direito interno de um Estado ou excluir o Direito Internacional.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O Direito Internacional aplicável integra expressamente a base decisória.
->
-> - Letra B: Errada; O direito interno do demandado não integra a base indicada.
->
-> - Letra D: Errada; Não se exige autorização do Conselho.
->
-> - Letra E: Errada; O direito interno do demandante não integra a base indicada.
->
-> 💡 Norma Mercosul mais Direito Internacional; direito interno fica fora.
 >
 
 > **Pegadinha provável:** A banca pode permitir o julgamento por equidade de ofício ou a pedido de uma só parte.
@@ -1932,16 +1346,6 @@ Início do Trâmite
 >
 > 🪤 Particulares não acionam diretamente os tribunais arbitrais do bloco.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; particulares não são julgados por tribunal arbitral criado para disputas entre eles.
->
-> - Letra B: Errada; o particular não tem acesso direto ao Tribunal Permanente de Revisão.
->
-> - Letra C: Errada; há procedimento próprio para reclamações de particulares.
->
-> - Letra D: Errada; os tribunais arbitrais decidem por maioria.
->
 > 💡 Particular bate primeiro na Seção Nacional.
 >
 
@@ -1982,71 +1386,12 @@ Os Estados Partes declaram reconhecer como obrigatória, ipso facto e sem necess
 >
 > 🪤 A banca pode exigir um acordo especial ou tornar facultativa a jurisdição de um dos tribunais.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; O reconhecimento dispensa acordo especial.
->
-> - Letra C: Errada; A jurisdição é obrigatória.
->
-> - Letra D: Errada; Ambas as jurisdições são obrigatórias.
->
-> - Letra E: Errada; O Tribunal Permanente também dispensa acordo especial.
->
 > 💡 Ipso facto: aderiu, está sujeito.
 >
 
 > **Pegadinha provável:** A banca pode exigir um acordo especial ou tornar facultativa a jurisdição de um dos tribunais.
 
-**Art. 39 · Decreto 4.982**
-
-Artigo 39
-
-==Âmbito de Aplicação==
-
-O procedimento estabelecido no presente Capítulo aplicar-se-á às reclamações efetuadas por ==particulares== (pessoas físicas ou jurídicas) em razão da sanção ou aplicação, por qualquer dos Estados Partes, de medidas legais ou administrativas de efeito restritivo, discriminatórias ou de concorrência desleal, em violação do ==Tratado de Assunção==, do Protocolo de Ouro Preto, dos protocolos e acordos celebrados no marco do ==Tratado de Assunção==, das Decisões do Conselho do Mercado Comum, das Resoluções do Grupo Mercado Comum e das Diretrizes da Comissão de Comércio do MERCOSUL.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa sediada em um Estado Parte sente-se prejudicada por medida adotada por Estado Parte do Mercosul. O procedimento de reclamação de particulares previsto no Protocolo de Olivos aplica-se a reclamações
->
-> - A) apenas de pessoas jurídicas, contra medidas legais ou administrativas restritivas, discriminatórias ou de concorrência desleal.
->
-> - B) de pessoas físicas ou jurídicas, contra medidas legais ou administrativas restritivas, discriminatórias ou de concorrência desleal.
->
-> - C) de pessoas físicas ou jurídicas, contra medidas legais de efeito restritivo, excluídas as medidas administrativas.
->
-> - D) de pessoas físicas ou jurídicas, contra práticas restritivas ou desleais adotadas por outras empresas privadas.
->
-> - E) apenas de pessoas físicas, contra medidas administrativas discriminatórias, excluídas as de concorrência desleal.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 39** · Decreto 4.982/2004 (Protocolo de Olivos)
->
-> 📌 Particulares, ==pessoas físicas ou jurídicas==, podem reclamar contra medidas legais ou administrativas de um Estado Parte que violem as normas do Mercosul com efeito restritivo, discriminatório ou de concorrência desleal.
->
-> 🔑 reclamação de particulares · pessoas físicas ou jurídicas · medidas restritivas · concorrência desleal
->
-> 🪤 A banca pode restringir os legitimados às empresas ou excluir as medidas administrativas.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Pessoas físicas também podem reclamar.
->
-> - Letra C: Errada; As medidas administrativas também estão abrangidas.
->
-> - Letra D: Errada; A reclamação refere-se a medidas de um Estado Parte.
->
-> - Letra E: Errada; Abrange pessoas jurídicas e medidas de concorrência desleal.
->
-> 💡 Particular reclama de medida estatal: restritiva, discriminatória ou desleal.
->
-
-> **Pegadinha provável:** A banca pode restringir os legitimados às empresas ou excluir as medidas administrativas.
-
+- **Art. 39 · Decreto 4.982** — Âmbito de Aplicação O procedimento estabelecido no presente Capítulo aplicar-se-á às reclamações efetuadas por particulares (pessoas físicas ou jurídi… (1 questão)
 **Palavras-chave:** normas do mercosul · negociações diretas · particulares · seção nacional · grupo de especialistas · protocolo de olivos · âmbito de aplicação · tratado de assunção
 
 **O que a banca cobra**
@@ -2139,56 +1484,7 @@ X - desempenhar as tarefas vinculadas à política comercial comum que lhe solic
 >
 > 🪤 Atribuir as propostas a outro destinatário ou limitar a função à simples análise.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; As propostas são dirigidas ao Grupo Mercado Comum.
->
-> - Letra C: Errada; Além de analisar, a Comissão deve formular propostas.
->
-> - Letra D: Errada; O texto não prevê homologação pelos Estados Partes.
->
-> - Letra E: Errada; Os comitês são subordinados à Comissão e não destinatários das propostas.
->
 > 💡 Analisou a união aduaneira, propõe ao GMC.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> No que se refere à administração e à aplicação da tarifa externa comum acordada pelos Estados Partes, o Protocolo de Ouro Preto atribui à Comissão de Comércio do Mercosul a função de
->
-> - A) emitir somente opiniões sem caráter decisório sobre essas atividades.
->
-> - B) delegar a cada Estado Parte as decisões ligadas a essas atividades.
->
-> - C) aguardar a decisão de organizações internacionais sobre essas atividades.
->
-> - D) tomar as decisões vinculadas a essas atividades.
->
-> - E) restringir sua atuação à elaboração de estatísticas sobre essas atividades.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 19** ▸ **V** · Decreto 1.901/1996 (Protocolo de Ouro Preto)
->
-> 📌 A Comissão de Comércio do Mercosul tem competência para ==tomar as decisões== vinculadas à administração e à aplicação da tarifa externa comum.
->
-> 🔑 Comissão de Comércio · decisões · administração · aplicação da TEC
->
-> 🪤 Afirmar que a Comissão apenas propõe ou opina em matéria de administração da tarifa.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A atribuição é de tomar decisões, não apenas de opinar.
->
-> - Letra B: Errada; O texto confere as decisões à própria Comissão, sem prever delegação aos Estados.
->
-> - Letra C: Errada; Não há dependência de organizações internacionais para decidir.
->
-> - Letra E: Errada; A função atribuída é decisória, e não meramente estatística.
->
-> 💡 Administrar e aplicar a TEC: a CCM decide.
 >
 
 > **Pegadinha provável:** Atribuir as propostas a outro destinatário ou limitar a função à simples análise.
@@ -2236,56 +1532,7 @@ O compromisso dos Estados Partes de harmonizar suas legislações, nas áreas pe
 >
 > 🪤 A banca pode confundir a tarifa externa comum, voltada a terceiros, com a eliminação de tarifas entre os Estados Partes.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A política comercial prevista é comum, e não própria de cada Estado.
->
-> - Letra C: Errada; A política comercial comum se dirige a terceiros Estados ou agrupamentos de Estados.
->
-> - Letra D: Errada; A eliminação de direitos alfandegários refere-se à circulação de mercadorias entre os países do bloco.
->
-> - Letra E: Errada; O texto prevê coordenação de políticas monetária e cambial, sem mencionar moeda única.
->
 > 💡 Externa olha para fora: tarifa comum com política comum para terceiros.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> O Mercado Comum que implica, entre outros elementos, o estabelecimento de uma tarifa externa comum deveria, segundo o Tratado de Assunção, estar estabelecido em
->
-> - A) 31 de dezembro de 1991.
->
-> - B) 31 de dezembro de 1996.
->
-> - C) 1º de janeiro de 1994.
->
-> - D) 31 de dezembro de 1994.
->
-> - E) 31 de dezembro de 2000.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 1** · Decreto 350/1991 (Tratado de Assunção)
->
-> 📌 O Tratado de Assunção fixou que o Mercado Comum deveria estar estabelecido a ==31 de dezembro de 1994==.
->
-> 🔑 MERCOSUL · prazo · Mercado Comum · 1994
->
-> 🪤 Trocar o prazo de 1994 pelo ano de edição de outro ato do bloco.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A data prevista é o final de 1994.
->
-> - Letra B: Errada; O prazo fixado é anterior, em 1994.
->
-> - Letra C: Errada; O prazo é o último dia de 1994, não o primeiro dia daquele ano.
->
-> - Letra E: Errada; O Tratado não adiou o prazo para 2000.
->
-> 💡 Mercado Comum com data marcada: último dia de 94.
 >
 
 > **Pegadinha provável:** A banca pode confundir a tarifa externa comum, voltada a terceiros, com a eliminação de tarifas entre os Estados Partes.
@@ -2331,56 +1578,7 @@ d) A adoção de acordos setoriais, com o fim de otimizar a utilização e mobil
 >
 > 🪤 Trocar a finalidade de competitividade externa por arrecadação ou protecionismo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A finalidade indicada é a competitividade externa, não a arrecadação.
->
-> - Letra C: Errada; O texto não atribui à tarifa a proteção integral dos produtores.
->
-> - Letra D: Errada; A redução a tarifa zero é própria do Programa de Liberação Comercial.
->
-> - Letra E: Errada; O equilíbrio de balanças comerciais não é a finalidade prevista.
->
 > 💡 TEC é para competir lá fora.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> O Tratado de Assunção distingue, entre os instrumentos do período de transição, a tarifa externa comum do Programa de Liberação Comercial. Este último consiste em reduções tarifárias
->
-> - A) seletivas, negociadas e condicionadas, visando à tarifa zero entre os Estados Partes.
->
-> - B) progressivas, lineares e automáticas, visando à tarifa zero perante terceiros Estados.
->
-> - C) progressivas, lineares e automáticas, visando à tarifa zero entre os Estados Partes.
->
-> - D) imediatas, integrais e definitivas, visando à tarifa zero entre os Estados Partes.
->
-> - E) progressivas, setoriais e facultativas, visando à tarifa única perante terceiros Estados.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 5** ▸ **a** · Decreto 350/1991 (Tratado de Assunção)
->
-> 📌 O Programa de Liberação Comercial consiste em reduções tarifárias ==progressivas, lineares e automáticas== para chegar à tarifa zero entre os Estados Partes.
->
-> 🔑 Programa de Liberação · tarifa zero · reduções automáticas · comércio intrabloco
->
-> 🪤 Misturar a tarifa zero do comércio intrabloco com a tarifa externa comum.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; As reduções são progressivas, lineares e automáticas.
->
-> - Letra B: Errada; A tarifa zero diz respeito ao comércio entre os Estados Partes.
->
-> - Letra D: Errada; A redução é progressiva, e não imediata.
->
-> - Letra E: Errada; O programa não é facultativo nem se destina à tarifa perante terceiros.
->
-> 💡 PLA: Progressivas, Lineares e Automáticas.
 >
 
 > **Pegadinha provável:** Trocar a finalidade de competitividade externa por arrecadação ou protecionismo.
@@ -2669,45 +1867,6 @@ Do Valor Normal
 > ⚠️ A redação se aproxima do conceito usual; a banca exigiu a definição técnica.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> O Remessa Conforme, programa do governo federal lançado em 2023 e regulamentado pela Receita Federal por meio da Instrução Normativa n.º 2.146/2023, visa conferir maior agilidade e previsibilidade ao fluxo de comércio exterior. A referida regulamentação serviu para o enfrentamento de uma típica barreira comercial, que consiste na prática de venda de produtos a preço inferior ao praticado no comércio interno. A prática descrita no último período do texto anterior é denominada
->
-> - A) trusts.
->
-> - B) dumping.
->
-> - C) circumvention.
->
-> - D) cartel.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 7** · Decreto 8.058/2013
->
-> 📌 Vender no exterior a preço inferior ao praticado no mercado interno é ==dumping==, e não ~~formação de cartel~~.
->
-> 🔑 preço inferior · comércio interno · barreira comercial · dumping
->
-> ⚠️ A ligação feita pelo enunciado entre o Remessa Conforme e o dumping é discutível: o programa trata do despacho de remessas, não de defesa comercial.
->
-> 🪤 Cartel e truste também mexem com preços, mas tratam de concentração ou acordo entre empresas.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; truste é concentração de empresas sob controle comum, não venda abaixo do preço interno.
->
-> - Letra C: Errada; circumvention é a manobra para contornar medida de defesa comercial já aplicada.
->
-> - Letra D: Errada; cartel é acordo entre concorrentes para fixar preços ou dividir mercado.
->
-> 💡 Preço lá fora menor que o de casa: dumping.
->
-
-> **Pegadinha provável:** Cartel e truste também mexem com preços, mas tratam de concentração ou acordo entre empresas.
-
 **Art. 75 · Decreto 8.058**
 
 **Art. 75.** O DECOM só recomendará a aplicação de direitos ==antidumping== quando tiver alcançado uma determinação final positiva de ==dumping==, de dano à indústria doméstica e de nexo de causalidade entre ambos.
@@ -2818,14 +1977,6 @@ IX - o consumo cativo; e
 > 🔑 antidumping · autoridade governamental · nexo causal
 >
 > 🪤 A alternativa sobre imposto de importação aplica a anterioridade anual a um tributo que é exceção a ela.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; o imposto de importação não se submete à anterioridade anual.
->
-> - Letra C: Errada; medidas provisórias são admitidas após determinação preliminar.
->
-> - Letra D: Errada; a competência não é do Conselho Monetário Nacional, mas de órgãos de comércio exterior.
 >
 
 > **Pegadinha provável:** A alternativa sobre imposto de importação aplica a anterioridade anual a um tributo que é exceção a ela.
@@ -2995,56 +2146,7 @@ Parágrafo único. Os direitos antidumping e os direitos compensatórios serão 
 >
 > 🪤 A banca tende a trocar o montante de subsídios pelo valor aduaneiro ou a moeda nacional pela estrangeira.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A cobrança é feita em moeda corrente do País, e não em moeda estrangeira.
->
-> - Letra C: Errada; A base é o montante de subsídios apurado, e não o valor aduaneiro.
->
-> - Letra D: Errada; O direito não se calcula sobre a alíquota do imposto nem visa igualar preços.
->
-> - Letra E: Errada; O direito corresponde a percentual suficiente para sanar o dano, sem exigir a totalidade do montante.
->
 > 💡 Subsídio apurado, real cobrado, dano sanado.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa importa produto sujeito a direito compensatório definitivo. Quanto à relação entre esse direito e as obrigações tributárias incidentes na importação, é correto afirmar que o direito compensatório
->
-> - A) substitui o imposto de importação devido sobre o produto afetado, enquanto durar a vigência da medida aplicada.
->
-> - B) será deduzido do montante dos tributos devidos na importação do produto afetado, para evitar dupla cobrança.
->
-> - C) somente será cobrado quando o produto afetado estiver sujeito ao pagamento de tributos na importação.
->
-> - D) será cobrado independentemente de quaisquer obrigações de natureza tributária relativas à importação do produto afetado.
->
-> - E) integra o imposto de importação como adicional de alíquota, seguindo o regime tributário desse imposto.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 1** ▸ **Parágrafo único** · Lei 9.019/1995
->
-> 📌 Os direitos antidumping e compensatórios são cobrados ==independentemente de quaisquer obrigações de natureza tributária== relativas à importação.
->
-> 🔑 direito compensatório · natureza tributária · cobrança independente · importação
->
-> 🪤 A banca tende a tratar o direito compensatório como adicional ou substituto do imposto de importação.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A cobrança do direito não substitui nenhuma obrigação tributária.
->
-> - Letra B: Errada; Não há dedução: a cobrança é independente das obrigações tributárias.
->
-> - Letra C: Errada; A cobrança não depende da existência de tributo devido.
->
-> - Letra E: Errada; O direito é cobrado à parte e não constitui adicional de imposto.
->
-> 💡 Direito de defesa comercial anda por fora do tributo.
 >
 
 > **Pegadinha provável:** A banca tende a trocar o montante de subsídios pelo valor aduaneiro ou a moeda nacional pela estrangeira.
@@ -3086,56 +2188,7 @@ Parágrafo único. Os exportadores envolvidos no processo de investigação que 
 >
 > 🪤 A banca tende a estender ao direito compensatório os prazos maiores do antidumping.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A ampliação para duzentos e setenta dias é ressalva própria do direito antidumping.
->
-> - Letra C: Errada; A extensão a pedido do exportador refere-se ao direito antidumping provisório.
->
-> - Letra D: Errada; O limite do direito compensatório provisório é de cento e vinte dias.
->
-> - Letra E: Errada; O prazo de seis meses diz respeito à extensão do direito antidumping provisório.
->
 > 💡 Compensatório provisório: 120 e ponto.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A respeito da duração dos direitos compensatórios definitivos e dos compromissos homologados em matéria de subsídios, é correto afirmar que
->
-> - A) vigoram obrigatoriamente por cinco anos, ainda que a prática causadora de dano seja neutralizada antes desse prazo.
->
-> - B) vigoram por no máximo cinco anos, sendo vedada a manutenção da medida mesmo quando constatada sua necessidade em revisão.
->
-> - C) vigoram por prazo indeterminado, até que o exportador comprove, em revisão, o fim da concessão dos subsídios.
->
-> - D) vigoram pelo tempo e na medida necessários, limitados a cinco anos, salvo se a revisão mostrar necessária a sua manutenção.
->
-> - E) vigoram por no máximo cinco anos, prorrogados automaticamente por igual período se não houver pedido de revisão.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 9** ▸ **II** · Lei 9.019/1995
->
-> 📌 Direitos definitivos e compromissos não vigoram por mais de cinco anos, ==exceto quando, no caso de revisão==, for necessário manter a medida.
->
-> 🔑 direito definitivo · compromisso homologado · cinco anos · revisão
->
-> 🪤 A banca tende a transformar o teto de cinco anos em prazo fixo ou em limite absoluto.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Só permanecem em vigor enquanto necessários; cinco anos é o teto.
->
-> - Letra B: Errada; A revisão pode justificar a manutenção além de cinco anos.
->
-> - Letra C: Errada; A vigência é temporária, com limite de cinco anos como regra.
->
-> - Letra E: Errada; Não há prorrogação automática: a manutenção depende de revisão.
->
-> 💡 Até 5 anos; além disso, só com revisão.
 >
 
 > **Pegadinha provável:** A banca tende a estender ao direito compensatório os prazos maiores do antidumping.
@@ -3170,16 +2223,6 @@ Parágrafo único. Os exportadores envolvidos no processo de investigação que 
 > 🔑 SECEX · processo administrativo · montante de subsídio · relação causal
 >
 > 🪤 A banca tende a trocar a SECEX pela CAMEX.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; À CAMEX cabe, entre outros atos, homologar compromisso, e não fazer essa apuração.
->
-> - Letra C: Errada; Os textos não atribuem a esse órgão a apuração do subsídio e do dano.
->
-> - Letra D: Errada; O governo exportador pode celebrar compromisso, mas não conduz a apuração.
->
-> - Letra E: Errada; Os três elementos são apurados pela SECEX, sem divisão de competência.
 >
 > 💡 SECEX examina; CAMEX homologa o compromisso.
 >
@@ -3218,16 +2261,6 @@ Parágrafo único. Os termos "dano" e "indústria doméstica" deverão ser enten
 > 🔑 direito provisório · análise preliminar · indícios · ameaça de dano
 >
 > 🪤 A banca tende a exigir prova definitiva ou dano consumado para a medida provisória.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A aplicação ocorre durante a investigação e exige análise preliminar.
->
-> - Letra B: Errada; Os provisórios são aplicados no curso da investigação, com base em indícios.
->
-> - Letra C: Errada; Exigem-se também indícios de dano ou de ameaça de dano.
->
-> - Letra D: Errada; A ameaça de dano também autoriza a medida provisória.
 >
 > 💡 Provisório: indício, dano (ou ameaça) e necessidade.
 >
@@ -3269,69 +2302,12 @@ Parágrafo único. Os termos "dano" e "indústria doméstica" deverão ser enten
 >
 > 🪤 A banca tende a trocar suspensão por encerramento ou a manter direitos provisórios.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A homologação suspende a investigação, sem imposição de direitos.
->
-> - Letra B: Errada; A suspensão ocorre sem a imposição de direitos provisórios.
->
-> - Letra D: Errada; A regra é de suspensão e ressalva o disposto nos Acordos.
->
-> - Letra E: Errada; O compromisso pode ser celebrado com o exportador ou com o governo do país exportador.
->
 > 💡 Compromisso homologado: para a investigação, sem cobrança.
 >
 
 > **Pegadinha provável:** A banca tende a trocar suspensão por encerramento ou a manter direitos provisórios.
 
-**Art. 10 · Lei 9.019**
-
-**Art. 10.** Para efeito de execução orçamentária, as receitas oriundas da cobrança dos direitos antidumping e dos direitos compensatórios, classificadas como receitas originárias, serão enquadradas na categoria de entradas compensatórias previstas no parágrafo único do art. 3º da Lei nº 4.320, de 17 de março de 1964.
-
-Parágrafo único. As receitas oriundas da cobrança dos direitos antidumping e dos Direitos Compensatórios de que trata este artigo, serão destinadas ao Ministério do Desenvolvimento, Indústria e Comércio Exterior, para aplicação na área de comércio exterior, conforme diretrizes estabelecidas pela CAMEX. (Incluído pela Medida Provisória nº 2.158-35, de 2001)
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Após a aplicação de medida compensatória, verificou-se que o produto passou a ingressar no País por meio de práticas elisivas que frustram a sua aplicação. Nessa situação, a medida
->
-> - A) poderá ser estendida a terceiros países, mas não a partes, peças e componentes dos produtos objeto da medida.
->
-> - B) poderá ser estendida a partes, peças e componentes, desde que provenientes exclusivamente do país originalmente investigado.
->
-> - C) não poderá ser estendida, pois somente as medidas antidumping admitem extensão em caso de práticas elisivas.
->
-> - D) será estendida a terceiros países independentemente da constatação de que as práticas frustrem a sua aplicação.
->
-> - E) poderá ser estendida a terceiros países, bem como a partes, peças e componentes dos produtos objeto da medida vigente.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 10-A** · Lei 9.019/1995
->
-> 📌 Constatadas práticas elisivas, as medidas antidumping e compensatórias podem ser estendidas ==a terceiros países, bem como a partes, peças e componentes==.
->
-> 🔑 práticas elisivas · extensão da medida · terceiros países · partes e peças
->
-> 🪤 A banca tende a restringir a extensão ao antidumping ou a excluir partes e peças.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A extensão alcança também partes, peças e componentes.
->
-> - Letra B: Errada; A extensão também pode alcançar terceiros países.
->
-> - Letra C: Errada; As medidas compensatórias também podem ser estendidas.
->
-> - Letra D: Errada; A extensão exige a constatação de práticas elisivas que frustrem a aplicação.
->
-> 💡 Driblou a medida? Ela segue o país e as peças.
->
-
-> **Pegadinha provável:** A banca tende a restringir a extensão ao antidumping ou a excluir partes e peças.
-
+- **Art. 10 · Lei 9.019** — Para efeito de execução orçamentária, as receitas oriundas da cobrança dos direitos antidumping e dos direitos compensatórios, classificadas como rece… (1 questão)
 **Palavras-chave:** direito compensatório · direito provisório · subsídio · prática anticoncorrencial · obrigatoriedade · eliminação · subsídios proibidos · desempenho exportador
 
 **O que a banca cobra**
@@ -3455,56 +2431,7 @@ Cada Membro adotará ou manterá, na medida do razoável, procedimentos que perm
 >
 > 🪤 Confundir processar antes da chegada com liberar antes da chegada.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os manifestos de carga estão expressamente incluídos.
->
-> - Letra B: Errada; Trata-se de compromisso de adotar ou manter procedimentos, com início do processamento antes da chegada.
->
-> - Letra C: Errada; O objetivo é agilizar a liberação quando da chegada, e não liberar antes dela.
->
-> - Letra E: Errada; A apresentação antecipada em formato eletrônico é permitida, conforme o caso.
->
 > 💡 Processa antes, libera na chegada.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um importador pretende obter a liberação de bens antes da determinação final dos direitos aduaneiros, tributos e encargos, e a Aduana exige garantia como condição. Segundo o Acordo sobre Facilitação do Comércio, o montante dessa garantia
->
-> - A) deverá corresponder ao valor aduaneiro integral dos bens cobertos, acrescido dos direitos, tributos e encargos estimados pela Aduana.
->
-> - B) não será superior ao exigido para assegurar o pagamento dos direitos, tributos e encargos finalmente devidos pelos bens cobertos por ela.
->
-> - C) poderá ser fixado livremente por cada Membro, desde que a garantia seja prestada exclusivamente sob a forma de depósito em dinheiro.
->
-> - D) não será superior à metade dos direitos, tributos e encargos determinados antes da chegada ou no momento da chegada dos bens.
->
-> - E) deverá incluir, em qualquer caso, as penalidades pecuniárias e multas que possam vir a ser impostas ao importador dos bens.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 7** ▸ **§ 3.3** · Decreto 9.326/2018 (Facilitação do Comércio)
->
-> 📌 A garantia exigida para a liberação antecipada ==não pode superar o necessário para assegurar o pagamento do finalmente devido== em razão dos bens cobertos.
->
-> 🔑 garantia · liberação de bens · limite do montante · tributos devidos
->
-> 🪤 A banca tende a trocar o limite pelo valor dos bens ou a incluir multas automaticamente.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O limite se refere aos valores finalmente devidos, e não ao valor dos bens.
->
-> - Letra C: Errada; Há limite máximo, e a garantia pode assumir a forma de fiança, depósito ou outro instrumento adequado.
->
-> - Letra D: Errada; O Acordo não fixa percentual como limite.
->
-> - Letra E: Errada; A garantia para multas só é cabível quando identificada infração que exija sua imposição.
->
-> 💡 Garantia cobre a dívida, não a mercadoria.
 >
 
 > **Pegadinha provável:** Confundir processar antes da chegada com liberar antes da chegada.
@@ -3560,56 +2487,7 @@ Artigo 10: Formalidades relacionadas À importação, exportação e trânsito
 >
 > 🪤 Sugerir que a cópia poderia ser exigida, confundindo com a regra geral de aceitação de cópias.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A vedação alcança tanto o original quanto a cópia.
->
-> - Letra C: Errada; Não existe essa condição; a exigência é vedada.
->
-> - Letra D: Errada; A vedação não se restringe a bens perecíveis.
->
-> - Letra E: Errada; Não há previsão de autorização pelo Comitê.
->
 > 💡 Declaração de exportação lá fora: nem original, nem cópia.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Ao examinar suas formalidades de importação, um Membro constata que há duas medidas razoavelmente viáveis para cumprir o mesmo objetivo de política. Nesse caso, conforme o Acordo sobre Facilitação do Comércio, o Membro deve assegurar, conforme o caso, que a formalidade adotada seja
->
-> - A) a medida de menor custo para a administração aduaneira, ainda que imponha maior restrição ao comércio.
->
-> - B) a medida que assegure a maior arrecadação de tributos, entre as alternativas razoavelmente viáveis.
->
-> - C) a medida já em vigor, que deve ser mantida mesmo quando deixar de ser necessária, em nome da previsibilidade.
->
-> - D) a medida indicada pelo Comitê de Facilitação do Comércio, cuja escolha vincula o Membro examinador.
->
-> - E) a medida menos restritiva ao comércio entre as alternativas razoavelmente viáveis para atingir o objetivo.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 10** ▸ **§ 1.1** ▸ **c** · Decreto 9.326/2018 (Facilitação do Comércio)
->
-> 📌 Havendo alternativas razoavelmente viáveis para o objetivo de política, a formalidade deve ser ==a medida menos restritiva ao comércio==.
->
-> 🔑 formalidades · menor restrição · objetivo de política · simplificação
->
-> 🪤 Trocar o critério de menor restrição ao comércio por menor custo estatal ou maior arrecadação.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O critério é a menor restrição ao comércio, não o custo da administração.
->
-> - Letra B: Errada; A arrecadação não é o critério previsto.
->
-> - Letra C: Errada; Formalidades desnecessárias não devem ser mantidas, nem parcialmente.
->
-> - Letra D: Errada; Não cabe ao Comitê escolher a medida de cada Membro.
->
-> 💡 Duas opções viáveis: vence a que menos trava.
 >
 
 > **Pegadinha provável:** Sugerir que a cópia poderia ser exigida, confundindo com a regra geral de aceitação de cópias.
@@ -3665,56 +2543,7 @@ Artigo 3: Soluções antecipadas
 >
 > 🪤 Estender a pendência a terceiros, quando ela deve dizer respeito ao requerente.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A pendência que autoriza a recusa é a relativa ao próprio requerente.
->
-> - Letra B: Errada; O requerimento escrito e antecipado não é causa de recusa.
->
-> - Letra D: Errada; A falta de precedente não autoriza a recusa.
->
-> - Letra E: Errada; A existência de garantia não é hipótese de recusa.
->
 > 💡 Pendente do próprio ou já julgado: pode recusar.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa obteve solução antecipada e, posteriormente, a administração pretende revogá-la com efeitos retroativos. Segundo o Acordo sobre Facilitação do Comércio, essa retroatividade somente é possível se a decisão
->
-> - A) contrariar entendimento posterior da administração, ainda que as informações prestadas fossem corretas.
->
-> - B) houver sido baseada em informações incompletas, incorretas, falsas ou que induzam a erro.
->
-> - C) for alcançada por alteração superveniente da legislação que a fundamentou, independentemente das informações.
->
-> - D) tiver sido emitida há mais tempo que o prazo de validade publicado, mesmo sem vício nas informações.
->
-> - E) não tiver sido publicada como informação de interesse significativo para outras partes interessadas.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 3** ▸ **§ 4** · Decreto 9.326/2018 (Facilitação do Comércio)
->
-> 📌 A revogação, modificação ou invalidação só retroage se a solução antecipada tiver se baseado em ==informações incompletas, incorretas, falsas ou que induzam a erro==.
->
-> 🔑 solução antecipada · revogação · retroatividade · informações falsas
->
-> 🪤 Apresentar a mudança de legislação ou de entendimento como autorização para retroagir.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A mudança de entendimento, por si, não autoriza efeito retroativo.
->
-> - Letra C: Errada; A alteração da legislação afeta a validade, mas não é a hipótese que autoriza a retroação.
->
-> - Letra D: Errada; O decurso do prazo não autoriza revogação retroativa.
->
-> - Letra E: Errada; A falta de divulgação a terceiros não autoriza a retroação.
->
-> 💡 Só retroage se a informação foi ruim.
 >
 
 > **Pegadinha provável:** Estender a pendência a terceiros, quando ela deve dizer respeito ao requerente.
@@ -3782,16 +2611,6 @@ Artigo 1: Publicação e disponibilidade da informação
 >
 > 🪤 Incluir na lista dados individualizados de operadores ou exigir tradução ampla.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Essa divulgação não integra a lista de informações pela internet.
->
-> - Letra B: Errada; Publicam-se as disposições sobre penalidades, não a relação de autuados.
->
-> - Letra C: Errada; Não se exige, como regra, informação em idioma distinto do idioma do Membro.
->
-> - Letra D: Errada; Essa relação não consta das informações a disponibilizar.
->
 > 💡 Na internet: como fazer, o que preencher e quem contatar.
 >
 
@@ -3848,77 +2667,12 @@ Artigo 23: Disposições institucionais
 >
 > 🪤 Misturar a periodicidade mínima anual das reuniões com o exame do Acordo após quatro anos.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; É aberto a todos os Membros e elege o próprio presidente.
->
-> - Letra C: Errada; A reunião é no mínimo anual; quatro anos refere-se ao primeiro exame do Acordo.
->
-> - Letra D: Errada; O próprio Comitê estabelece suas regras de procedimento.
->
-> - Letra E: Errada; O Comitê pode estabelecer os órgãos subsidiários necessários.
->
 > 💡 Reunião todo ano; exame geral aos quatro.
 >
 
 > **Pegadinha provável:** Misturar a periodicidade mínima anual das reuniões com o exame do Acordo após quatro anos.
 
-**Art. 14 · Decreto 9.326**
-
-Artigo 14: Categorias de disposições
-
-1. Há três categorias de disciplinas:
-
-(a) a Categoria A contém disciplinas que um país em desenvolvimento Membro ou de menor desenvolvimento relativo Membro designa para implementação a partir da entrada em vigor do presente Acordo, ou, no caso de um país de menor desenvolvimento relativo Membro, no prazo de um ano após entrada em vigor, conforme o Artigo 15.
-
-(b) a Categoria B contém disciplinas que um país em desenvolvimento Membro e de menor desenvolvimento relativo Membro designa para implementação em data posterior a um período de transição em seguimento à entrada em vigor do presente Acordo, conforme o Artigo 16.
-
-(c) a Categoria C contém disciplinas que um país em desenvolvimento Membro e de menor desenvolvimento relativo Membro designa para implementação em data posterior a um período de transição em seguimento à entrada em vigor do presente Acordo, e que requeira a aquisição de capacidade para implementação por meio de prestação de assistência e apoio à capacitação, conforme o artigo 16.
-
-2. Cada país em desenvolvimento e de menor desenvolvimento relativo Membro designará por si próprio, individualmente, as disciplinas que incluirá em cada uma das Categorias A, B e C.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um país em desenvolvimento Membro pretende implementar certa disciplina apenas após um período de transição, e para isso precisa adquirir capacidade mediante assistência e apoio à capacitação. Essa disciplina deve ser designada pelo
->
-> - A) próprio país, na Categoria B.
->
-> - B) próprio país, na Categoria A.
->
-> - C) Comitê de Facilitação, na Categoria C.
->
-> - D) próprio país, na Categoria C.
->
-> - E) Comitê de Facilitação, na Categoria B.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 14** ▸ **§ 1** ▸ **c** · Decreto 9.326/2018 (Facilitação do Comércio)
->
-> 📌 Cada país designa por si próprio as categorias, cabendo à C as disciplinas com transição ==que requeiram assistência e apoio à capacitação==.
->
-> 🔑 categorias · país em desenvolvimento · transição · capacitação
->
-> 🪤 Confundir a Categoria B com a C, pois ambas têm período de transição.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A Categoria B envolve transição, mas não a exigência de assistência para capacitação.
->
-> - Letra B: Errada; A Categoria A é de implementação a partir da entrada em vigor, sem transição para países em desenvolvimento.
->
-> - Letra C: Errada; A designação é feita pelo próprio país, individualmente.
->
-> - Letra E: Errada; A designação não cabe ao Comitê, e a categoria correta é outra.
->
-> 💡 A: agora; B: depois; C: depois, com capacitação.
->
-
-> **Pegadinha provável:** Confundir a Categoria B com a C, pois ambas têm período de transição.
-
+- **Art. 14 · Decreto 9.326** — 14: Categorias de disposições 1. Há três categorias de disciplinas: (a) a Categoria A contém disciplinas que um país em desenvolvimento Membro ou de m… (1 questão)
 **Palavras-chave:** solução antecipada · gerenciamento de riscos · coordenação · padrões internacionais · facilitação do comércio · garantia · liberação de bens · limite do montante
 
 **O que a banca cobra**
@@ -4042,16 +2796,6 @@ A NCM tem ==oito dígitos==, dos quais os ==seis primeiros== vêm do ==Sistema H
 > 🔑 consulta · classificação · multa · juros de mora
 >
 > 🪤 Negar a consulta sobre classificação de mercadorias contraria a previsão legal expressa.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o item que nega a consulta é falso.
->
-> - Letra B: Errada; há previsão legal para consulta sobre classificação de mercadorias.
->
-> - Letra C: Errada; inclui o item falso que nega a consulta e omite a possibilidade de formulá-la.
->
-> - Letra E: Errada; os itens sobre cabimento da consulta se contradizem, e o que a nega é falso.
 >
 > 💡 Consultou no prazo, sem mora.
 >
@@ -4276,16 +3020,6 @@ Art. 9° Ficam assegurados os direitos e mantidas as obrigações decorrentes do
 >
 > 🪤 A banca pode trocar a atuação coordenada por substituição, subordinação ou competência exclusiva.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A atuação é coordenada com a Comissão Gestora, sem substituí-la.
->
-> - Letra B: Errada; A CAMEX também atua na articulação, de forma coordenada com a Comissão Gestora.
->
-> - Letra D: Errada; A coordenação é com a Comissão Gestora do SISCOMEX, e a articulação envolve a administração federal.
->
-> - Letra E: Errada; A norma prevê acompanhamento e atuação coordenada, sem poder de aprovação nem relação de subordinação.
->
 > 💡 CAMEX no Portal: acompanha e coordena junto, não manda sozinha.
 >
 
@@ -4325,16 +3059,6 @@ Das Normas, Formalidades e Procedimentos
 > 🔑 Relações Exteriores · âmbito externo · consulados · colaboração com o Conselho
 >
 > 🪤 A banca pode confundir quem estabelece a política (o Conselho) com quem a executa no exterior (o Ministério das Relações Exteriores).
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A execução no âmbito externo cabe ao Ministério das Relações Exteriores.
->
-> - Letra B: Errada; A política é estabelecida pelo Conselho, e o Ministério a executa no âmbito externo.
->
-> - Letra C: Errada; O texto atribui a execução externa ao Ministério e prevê coordenação, não subordinação hierárquica.
->
-> - Letra E: Errada; Autarquias e sociedades de economia mista também devem fornecer colaboração e informações.
 >
 > 💡 Conselho define; Itamaraty executa lá fora.
 >
@@ -4473,16 +3197,6 @@ DO MERCADO DE ==CÂMBIO==
 >
 > 🪤 A banca tende a substituir o critério da sede pela nacionalidade dos sócios ou pela origem do capital.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O critério do texto é residência, domicílio ou sede, e não a origem do capital.
->
-> - Letra B: Errada; Contratar com fornecedor no Brasil não altera o enquadramento de quem tem sede no exterior.
->
-> - Letra D: Errada; A definição não impõe condição relativa à nacionalidade dos sócios.
->
-> - Letra E: Errada; A definição de não residente abrange pessoas físicas e jurídicas.
->
 > 💡 Olhe onde está a sede, não de quem é o dinheiro.
 >
 
@@ -4520,16 +3234,6 @@ Parágrafo único. A taxa de ==câmbio== é livremente pactuada entre as ==insti
 > 🔑 taxa de câmbio · livre pactuação · instituições autorizadas · clientes
 >
 > 🪤 A banca costuma atribuir a fixação da taxa ao Banco Central ou ao Conselho Monetário Nacional.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; O texto estabelece a livre pactuação, sem fixação diária pela autarquia.
->
-> - Letra C: Errada; O Conselho estabelece diretrizes para as operações, mas a taxa é livremente pactuada.
->
-> - Letra D: Errada; A livre pactuação alcança também as relações com clientes.
->
-> - Letra E: Errada; As operações são realizadas sem limitação de valor, e a livre pactuação não tem esse teto.
 >
 > 💡 Taxa se pactua, não se tabela.
 >
@@ -4577,16 +3281,6 @@ II - por assegurar o processamento lícito de operações no mercado de ==câmbi
 >
 > 🪤 A banca tende a transferir a responsabilidade à instituição pelo fato de ela ter o dever de orientar.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A classificação é responsabilidade do cliente, e não da instituição.
->
-> - Letra B: Errada; A autarquia regulamenta a forma de classificação, mas não classifica a operação do cliente.
->
-> - Letra C: Errada; O texto não prevê solidariedade na classificação da finalidade.
->
-> - Letra D: Errada; A instituição deve prestar orientação e suporte, inclusive por meio virtual.
->
 > 💡 Cliente classifica, instituição orienta.
 >
 
@@ -4622,16 +3316,6 @@ II - por assegurar o processamento lícito de operações no mercado de ==câmbi
 > 🔑 instituições autorizadas · Banco Central · intermediação · câmbio
 >
 > 🪤 A banca pode usar a liberdade de operar sem limite de valor para sugerir que a intermediação é dispensável.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A autorização para operar é dada pelo Banco Central do Brasil.
->
-> - Letra C: Errada; A liberdade cambial não dispensa a intermediação de instituição autorizada.
->
-> - Letra D: Errada; O texto não prevê dispensa em razão do valor.
->
-> - Letra E: Errada; A exigência é de instituição autorizada, sem restrição a bancos públicos.
 >
 > 💡 Câmbio livre, mas só por porta autorizada.
 >
@@ -4671,85 +3355,12 @@ Parágrafo único. No âmbito das relações de correspondência bancária inter
 >
 > 🪤 A banca tende a trocar a supervisão do país de origem pela supervisão brasileira ou a dispensá-la.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Exige-se sujeição à regulação e à supervisão financeira no país de origem.
->
-> - Letra B: Errada; A regulação e a supervisão exigidas são as do país de origem.
->
-> - Letra C: Errada; Relações comerciais não bastam, pois se trata de instituições sujeitas a supervisão financeira.
->
-> - Letra E: Errada; As contas referidas são de instituições domiciliadas ou com sede no exterior.
->
 > 💡 Conta em reais de fora, só com fiscal em casa.
 >
 
 > **Pegadinha provável:** A banca tende a trocar a supervisão do país de origem pela supervisão brasileira ou a dispensá-la.
 
-**Art. 5 · Lei 14.286**
-
-**Art. 5º** Compete ao ==Banco Central== do Brasil:
-
-I - regulamentar o mercado de ==câmbio== e suas operações, incluídas as operações de swaps, e dispor sobre os tipos e as características de produtos, as formas, os limites, as taxas, os prazos e outras condições;
-
-II - disciplinar a constituição, o funcionamento e a supervisão de ==instituições autorizadas== a operar no mercado de ==câmbio==, inclusive quando envolverem participação de ==não residente==;
-
-III - autorizar a constituição, o funcionamento, a transferência de controle, a fusão, a cisão e a incorporação de ==instituições autorizadas== a operar no mercado de ==câmbio==, inclusive quando envolverem participação de ==não residente==;
-
-IV - autorizar instituições em funcionamento a operar no mercado de ==câmbio==, inclusive quando envolverem participação de ==não residente==;
-
-V - cancelar, de ofício ou a pedido, nos termos do regulamento a ser editado pelo ==Banco Central== do Brasil, as autorizações de que tratam os incisos III e IV deste caput;
-
-VI - autorizar, nos termos do regulamento a ser editado pelo ==Banco Central== do Brasil, a posse e o exercício nos órgãos de administração ou nos órgãos previstos no estatuto ou no contrato social de ==instituições autorizadas== a operar no mercado de ==câmbio==;
-
-VII - supervisionar as ==instituições autorizadas== a operar no mercado de ==câmbio==, para fins do disposto nesta Lei, e aplicar-lhes as sanções cabíveis de que trata o art. 20 desta Lei;
-
-VIII - regulamentar as contas em reais de titularidade de não residentes, inclusive quanto aos requisitos e aos procedimentos para sua abertura e sua movimentação;
-
-(…) trecho; veja o artigo completo no ⚖️ da questão.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa sediada no exterior deseja abrir e movimentar no Brasil uma conta em reais para liquidar obrigações decorrentes de seu comércio com brasileiros. A regulamentação dessa conta, inclusive quanto aos requisitos e procedimentos de abertura e movimentação, compete
->
-> - A) ao Conselho Monetário Nacional, a quem cabe também regulamentar as contas em moeda estrangeira no País.
->
-> - B) ao Banco Central do Brasil, a quem cabe também regulamentar as contas em moeda estrangeira no País.
->
-> - C) à Secretaria Especial da Receita Federal do Brasil, a quem cabe também supervisionar o banco depositário.
->
-> - D) à instituição depositária, que define livremente os requisitos de abertura e de movimentação da conta.
->
-> - E) ao Banco Central do Brasil, sendo vedado a ele regulamentar as contas em moeda estrangeira no País.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 5º** ▸ **VIII** · Lei 14.286/2021
->
-> 📌 Compete ==ao Banco Central do Brasil== regulamentar as contas em reais de não residentes e as contas em moeda estrangeira no País.
->
-> 🔑 conta em reais · não residente · Banco Central · regulamentação
->
-> 🪤 A banca costuma trocar o Banco Central pelo Conselho Monetário Nacional nas competências regulamentares.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A competência para regulamentar essas contas é do Banco Central do Brasil.
->
-> - Letra C: Errada; O texto atribui a regulamentação e a supervisão cambial ao Banco Central do Brasil.
->
-> - Letra D: Errada; Os requisitos e procedimentos são objeto de regulamentação pela autarquia.
->
-> - Letra E: Errada; A regulamentação das contas em moeda estrangeira também lhe compete.
->
-> 💡 Conta de gringo em reais: regra do BC.
->
-
-> **Pegadinha provável:** A banca costuma trocar o Banco Central pelo Conselho Monetário Nacional nas competências regulamentares.
-
+- **Art. 5 · Lei 14.286** — Compete ao Banco Central do Brasil: I - regulamentar o mercado de câmbio e suas operações, incluídas as operações de swaps, e dispor sobre os tipos e … (1 questão)
 **Palavras-chave:** câmbio · taxa de câmbio · não residente · instituições autorizadas · banco central · icms · liquidação · termo
 
 **O que a banca cobra**
@@ -4964,56 +3575,7 @@ II - capitais de não ==residentes==, mantidos no ==exterior== em favor de ==res
 >
 > 🪤 Trocar o critério da residência pelo da nacionalidade ou limitar o conceito a dinheiro.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A definição inclui bens, direitos e ativos de qualquer natureza.
->
-> - Letra B: Errada; O detentor deve ser residente.
->
-> - Letra C: Errada; Essa é a definição de capitais estrangeiros no País.
->
-> - Letra E: Errada; O critério é a residência, e não a nacionalidade, e não se limita a ativos financeiros.
->
 > 💡 Brasileiro aqui é quem reside, com o ativo lá fora.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Quanto aos capitais de não residentes mantidos no exterior em favor de residentes, a lei estabelece que
->
-> - A) o Banco Central do Brasil pode dispor sobre hipóteses em que serão equiparados a capitais brasileiros no exterior.
->
-> - B) a Receita Federal do Brasil pode dispor sobre hipóteses em que serão equiparados a capitais estrangeiros no País.
->
-> - C) o Banco Central do Brasil pode dispor sobre hipóteses em que serão equiparados a capitais estrangeiros no País.
->
-> - D) eles são automaticamente equiparados a capitais estrangeiros no País, independentemente de regulamentação.
->
-> - E) o Banco Central do Brasil está impedido de equipará-los, por estarem situados fora do território nacional.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 8** ▸ **Parágrafo único** ▸ **II** · Lei 14.286/2021
->
-> 📌 O Banco Central pode definir hipóteses em que capitais de não residentes mantidos no exterior em favor de residentes serão equiparados a ==capitais estrangeiros no País==.
->
-> 🔑 não residentes · exterior · favor de residentes · equiparação
->
-> 🪤 Atribuir a competência à Receita Federal ou tratar a equiparação como automática.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A equiparação a capitais brasileiros no exterior cabe aos capitais de residentes mantidos no País.
->
-> - Letra B: Errada; A autorização é dada ao Banco Central do Brasil.
->
-> - Letra D: Errada; A equiparação depende das hipóteses definidas pelo Banco Central.
->
-> - Letra E: Errada; A lei autoriza expressamente a equiparação.
->
-> 💡 Capital de estrangeiro segue estrangeiro, tratado como se estivesse no País.
 >
 
 > **Pegadinha provável:** Trocar o critério da residência pelo da nacionalidade ou limitar o conceito a dinheiro.
@@ -5059,56 +3621,7 @@ DAS INFORMAÇÕES PARA A COMPILAÇÃO DE ESTATÍSTICAS MACROECONÔMICAS OFICIAIS
 >
 > 🪤 Negar a possibilidade de dispensa ou dizer que a lei já fixa os prazos.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A requisição se dá a critério do próprio Banco Central.
->
-> - Letra C: Errada; A regulamentação pode definir situações de dispensa.
->
-> - Letra D: Errada; Formas e prazos podem ser definidos em regulamentação do Banco Central.
->
-> - Letra E: Errada; A regulamentação é editada pelo Banco Central.
->
 > 💡 Quem pede a informação também diz quem, como, quando e quando não precisa.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em relação aos capitais brasileiros no exterior e aos capitais estrangeiros no País, compete ao Banco Central do Brasil
->
-> - A) regulamentá-los e monitorá-los quanto a seus fluxos e estoques.
->
-> - B) regulamentá-los e monitorá-los quanto a seus fluxos, mas não quanto a seus estoques.
->
-> - C) monitorá-los quanto a fluxos e estoques, cabendo a regulamentação à Receita Federal.
->
-> - D) regulamentar apenas os capitais estrangeiros no País quanto a seus fluxos e estoques.
->
-> - E) autorizar previamente cada operação que altere seus fluxos ou estoques.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 10** ▸ **I** · Lei 14.286/2021
->
-> 📌 Compete ao Banco Central regulamentar e monitorar os capitais brasileiros no exterior e os estrangeiros no País quanto a seus ==fluxos e estoques==.
->
-> 🔑 Banco Central · regulamentar · monitorar · fluxos e estoques
->
-> 🪤 Suprimir os estoques ou repartir a competência com outro órgão.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A competência abrange também os estoques.
->
-> - Letra C: Errada; A regulamentação também compete ao Banco Central.
->
-> - Letra D: Errada; A competência alcança também os capitais brasileiros no exterior.
->
-> - Letra E: Errada; A competência prevista é de regulamentar e monitorar, sem autorização prévia de cada operação.
->
-> 💡 BC regula e monitora o que entra, sai e fica.
 >
 
 > **Pegadinha provável:** Negar a possibilidade de dispensa ou dizer que a lei já fixa os prazos.
@@ -5150,56 +3663,7 @@ DAS INFORMAÇÕES PARA A COMPILAÇÃO DE ESTATÍSTICAS MACROECONÔMICAS OFICIAIS
 >
 > 🪤 Restringir o benefício a pessoas jurídicas ou apenas a mercadorias.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; As exportações de serviços também estão abrangidas.
->
-> - Letra C: Errada; Pessoas físicas também estão abrangidas.
->
-> - Letra D: Errada; As exportações de mercadorias também estão abrangidas.
->
-> - Letra E: Errada; A faculdade dirige-se a residentes, domiciliados ou sediados no País.
->
 > 💡 Dois objetos, duas pessoas: mercadoria e serviço, física e jurídica.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma sociedade empresária com sede no País exportou mercadorias e recebeu o pagamento em moeda estrangeira em conta fora do território nacional. Quanto à manutenção desses recursos no exterior, é correto afirmar que ela
->
-> - A) é vedada, devendo os recursos da exportação ingressar integralmente no território nacional.
->
-> - B) é obrigatória, devendo os recursos da exportação permanecer depositados fora do País.
->
-> - C) é facultada, podendo os recursos relativos ao recebimento da exportação permanecer no exterior.
->
-> - D) depende de autorização prévia do Banco Central do Brasil para cada operação de exportação.
->
-> - E) é facultada somente para a parcela dos recursos destinada ao pagamento de importações.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 26** · Lei 14.286/2021
->
-> 📌 Os recursos em moeda estrangeira recebidos por exportações brasileiras de mercadorias e serviços têm sua manutenção no exterior ==facultada==.
->
-> 🔑 exportação · moeda estrangeira · manutenção no exterior · faculdade
->
-> 🪤 Trocar a faculdade de manter os recursos fora por obrigação de repatriar ou de manter.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A manutenção no exterior é permitida, não havendo obrigação de ingresso integral.
->
-> - Letra B: Errada; Trata-se de faculdade do exportador, e não de obrigação.
->
-> - Letra D: Errada; A norma faculta a manutenção sem exigir autorização prévia por operação.
->
-> - Letra E: Errada; A faculdade não é condicionada a destinação específica dos recursos.
->
-> 💡 Exportou e recebeu lá fora: fica se quiser.
 >
 
 > **Pegadinha provável:** Restringir o benefício a pessoas jurídicas ou apenas a mercadorias.
@@ -5289,56 +3753,7 @@ Parágrafo único. A estipulação de pagamento em ==moeda estrangeira== feita e
 >
 > 🪤 A banca tende a trocar nulidade de pleno direito por anulabilidade ou simples multa.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A consequência legal é a nulidade de pleno direito, não a anulabilidade.
->
-> - Letra C: Errada; A estipulação não é válida, e o texto não prevê essa multa como consequência.
->
-> - Letra D: Errada; A conversão posterior não afasta a nulidade prevista.
->
-> - Letra E: Errada; Não há previsão de ratificação capaz de dar eficácia à estipulação.
->
 > 💡 Fora da lista, é nulo de saída.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Sobre a estipulação de pagamento em moeda estrangeira de obrigações exequíveis no território nacional, no âmbito do comércio exterior, é correto afirmar que ela é admitida
->
-> - A) nos contratos e títulos referentes ao comércio exterior de bens, mas não nos relativos ao comércio exterior de serviços.
->
-> - B) nos contratos de comércio exterior de bens e serviços, vedada sua extensão ao respectivo financiamento e às garantias.
->
-> - C) nos contratos de comércio exterior de bens e serviços, apenas quando o credor e o devedor forem ambos não residentes.
->
-> - D) nos títulos de financiamento do comércio exterior, somente após autorização específica do Conselho Monetário Nacional.
->
-> - E) nos contratos e títulos referentes ao comércio exterior de bens e serviços, ao seu financiamento e às suas garantias.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 13** ▸ **I** · Lei 14.286/2021
->
-> 📌 Admite-se moeda estrangeira em contratos e títulos do comércio exterior de bens e serviços, ==ao seu financiamento e às suas garantias==.
->
-> 🔑 moeda estrangeira · comércio exterior · financiamento · garantias
->
-> 🪤 A banca pode restringir a permissão a bens ou excluir o financiamento e as garantias.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A permissão abrange tanto bens quanto serviços.
->
-> - Letra B: Errada; O financiamento e as garantias também estão abrangidos.
->
-> - Letra C: Errada; A hipótese do comércio exterior não exige que as partes sejam não residentes.
->
-> - Letra D: Errada; Essa hipótese não depende de autorização específica.
->
-> 💡 Comércio exterior leva o pacote: bens, serviços, financiamento e garantias.
 >
 
 > **Pegadinha provável:** A banca tende a trocar nulidade de pleno direito por anulabilidade ou simples multa.
@@ -5376,56 +3791,7 @@ Parágrafo único. A taxa de câmbio é livremente pactuada entre as ==institui�
 >
 > 🪤 A banca pode afirmar que o Banco Central ou o CMN fixa a taxa de câmbio.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A taxa é livremente pactuada, e não fixada pela autarquia.
->
-> - Letra B: Errada; O Conselho não fixa a taxa, e a livre pactuação alcança também os clientes.
->
-> - Letra C: Errada; A livre pactuação também vale entre as instituições e os clientes.
->
-> - Letra E: Errada; A lei trata da pactuação entre instituições autorizadas e entre elas e seus clientes.
->
 > 💡 Taxa se combina, não se decreta.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa brasileira pretende liquidar, no mercado de câmbio, uma importação de valor muito elevado. De acordo com a disciplina legal das operações nesse mercado, é correto afirmar que elas podem ser realizadas
->
-> - A) livremente, até o limite de valor fixado pelo Conselho Monetário Nacional, observados a legislação e o regulamento do Banco Central do Brasil.
->
-> - B) livremente, sem limitação de valor, observados a legislação, as diretrizes do Conselho Monetário Nacional e o regulamento do Banco Central do Brasil.
->
-> - C) sem limitação de valor, desde que haja autorização prévia do Banco Central do Brasil para cada operação de comércio exterior.
->
-> - D) livremente, sem limitação de valor, segundo diretrizes do Banco Central do Brasil e regulamento a ser editado pelo Conselho Monetário Nacional.
->
-> - E) sem limitação de valor, independentemente de diretrizes ou regulamentos, por se tratar de relação privada entre importador e exportador.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 2** · Lei 14.286/2021
->
-> 📌 As operações no mercado de câmbio podem ser realizadas livremente, ==sem limitação de valor==, observados a legislação, as diretrizes do CMN e o regulamento do BCB.
->
-> 🔑 mercado de câmbio · liberdade · sem limite de valor · diretrizes do CMN
->
-> 🪤 A banca tende a criar um teto de valor ou a trocar as competências do CMN e do Banco Central.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A liberdade para operar no mercado de câmbio não tem limitação de valor.
->
-> - Letra C: Errada; A lei prevê realização livre, sem exigir autorização prévia para cada operação.
->
-> - Letra D: Errada; As competências foram invertidas: as diretrizes são do Conselho e o regulamento é do Banco Central.
->
-> - Letra E: Errada; A liberdade está condicionada à legislação, às diretrizes e ao regulamento.
->
-> 💡 CMN dá o rumo (diretrizes), BCB escreve a regra (regulamento), e o valor não tem teto.
 >
 
 > **Pegadinha provável:** A banca pode afirmar que o Banco Central ou o CMN fixa a taxa de câmbio.
@@ -5460,16 +3826,6 @@ Parágrafo único. A taxa de câmbio é livremente pactuada entre as ==institui�
 > 🔑 instituições autorizadas · Banco Central · mercado de câmbio · regulamento
 >
 > 🪤 A banca costuma trocar o Banco Central pelo CMN ou pela Receita Federal como autorizador.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A autorização e o regulamento cabem ao Banco Central do Brasil.
->
-> - Letra C: Errada; A Receita Federal não é o órgão que autoriza instituições a operar em câmbio.
->
-> - Letra D: Errada; A autorização é exigida e não há dispensa para o comércio exterior.
->
-> - Letra E: Errada; Não há exceção para importações na exigência de instituição autorizada.
 >
 > 💡 Quem abre a porta do câmbio é o BCB.
 >
@@ -5512,16 +3868,6 @@ Parágrafo único. A taxa de câmbio é livremente pactuada entre as ==institui�
 > 🔑 exportação · recursos no exterior · pessoas físicas e jurídicas · faculdade
 >
 > 🪤 A banca pode excluir as pessoas físicas ou os serviços, ou transformar a faculdade em obrigação.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A faculdade alcança também as pessoas físicas residentes ou domiciliadas no País.
->
-> - Letra B: Errada; Os serviços prestados para o exterior também estão abrangidos.
->
-> - Letra D: Errada; A manutenção no exterior é uma faculdade, sem obrigação nem destinação imposta nessa regra.
->
-> - Letra E: Errada; O texto não estabelece percentual limite para a manutenção no exterior.
 >
 > 💡 Exportou, pode deixar lá fora: pessoa física ou jurídica, mercadoria ou serviço.
 >
@@ -5648,16 +3994,6 @@ II - internacional, quando o ponto de embarque ou de destino estiver situado for
 >
 > 🪤 A banca pode exigir que embarque e destino estejam ambos no exterior ou fracionar a responsabilidade entre os transportadores.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O transporte multimodal é regido por um único contrato, e não por um contrato para cada modalidade.
->
-> - Letra C: Errada; A responsabilidade é única, do Operador de Transporte Multimodal, e não fracionada por trecho.
->
-> - Letra D: Errada; Para ser internacional, basta que o ponto de embarque ou o de destino esteja fora do território nacional.
->
-> - Letra E: Errada; Bastam duas ou mais modalidades de transporte.
->
 > 💡 Um contrato, um responsável, dois ou mais modais; uma ponta fora já é internacional.
 >
 
@@ -5695,16 +4031,6 @@ DO CONTROLE ADUANEIRO E DA RESPONSABILIDADE TRIBUTÁRIA
 > 🔑 unidade de carga · contêiner · entrada e saída · transporte doméstico
 >
 > 🪤 A banca costuma inserir uma restrição ao uso doméstico ou à nacionalidade da unidade de carga.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A utilização no transporte doméstico também é livre.
->
-> - Letra B: Errada; A liberdade alcança unidades de carga de qualquer nacionalidade.
->
-> - Letra C: Errada; Tanto a entrada quanto a saída são livres.
->
-> - Letra E: Errada; Os acessórios e equipamentos da unidade de carga também estão abrangidos.
 >
 > 💡 Contêiner é livre: entra, sai e roda aqui dentro.
 >
@@ -5749,16 +4075,6 @@ II - na exportação, pela unidade aduaneira em cuja jurisdição se proceder o 
 > 🔑 trânsito aduaneiro · importação · ponto de entrada · beneficiário
 >
 > 🪤 A banca tende a trocar a unidade competente na importação pela regra da exportação.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; Na importação, a concessão cabe à unidade com jurisdição sobre o ponto de entrada das mercadorias.
->
-> - Letra C: Errada; O beneficiário do regime é o Operador de Transporte Multimodal.
->
-> - Letra D: Errada; A concessão vale para todos os percursos, independentemente de novas concessões.
->
-> - Letra E: Errada; A concessão é feita por unidade aduaneira e vale para todos os percursos no território nacional.
 >
 > 💡 Importou, concede quem vê entrar; exportou, concede quem desembaraça.
 >
@@ -5812,16 +4128,6 @@ NO TRANSPORTE ==MULTIMODAL== INTERNACIONAL DE CARGAS
 >
 > 🪤 A banca pode trocar o prazo de dez anos, o momento de efetivação da garantia ou o órgão habilitador.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O prazo da habilitação é de dez anos, prorrogável por igual período.
->
-> - Letra B: Errada; A garantia equivale ao crédito tributário suspenso e é efetivada na solicitação da operação de trânsito aduaneiro.
->
-> - Letra C: Errada; Também se admitem caução, títulos da dívida pública federal, outras fianças idôneas e seguro aduaneiro.
->
-> - Letra D: Errada; A habilitação para fins de controle aduaneiro cabe à Secretaria da Receita Federal.
->
 > 💡 Dez anos de habilitação; mais de dois milhões de patrimônio, sem garantia.
 >
 
@@ -5863,16 +4169,6 @@ Parágrafo único. Quando em virtude de tratado, acordo ou convenção internaci
 > 🔑 empresa estrangeira · representante legal · domicílio no País · multimodal
 >
 > 🪤 A banca pode afirmar que a empresa estrangeira está proibida de operar ou que precisa abrir filial.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Exige-se a manutenção de representante legal no País, e não a constituição de filial.
->
-> - Letra B: Errada; O representante legal deve ser domiciliado no País.
->
-> - Letra D: Errada; A empresa estrangeira pode realizar o transporte, desde que mantenha representante no País.
->
-> - Letra E: Errada; A observância dos acordos não dispensa o representante legal domiciliado no País.
 >
 > 💡 Gringa opera, mas com representante morando aqui.
 >
@@ -6033,56 +4329,7 @@ A ==logística internacional== planeja, implementa e controla fluxos entre país
 >
 > 🪤 A banca tende a deslocar o registro para o Ministério da Fazenda.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Exigem-se habilitação prévia e registro.
->
-> - Letra B: Errada; O registro é feito na ANTT; os ministérios são comunicados.
->
-> - Letra C: Errada; Habilitação e registro competem à ANTT.
->
-> - Letra D: Errada; As demais agências são apenas consultadas na habilitação.
->
 > 💡 OTM roda pela ANTT.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Quanto ao registro do Operador de Transporte Multimodal, a Agência Nacional de Transportes Terrestres deve manter
->
-> - A) sistemas separados, um para as disposições nacionais e outro para as dos acordos internacionais assinados pelo Brasil.
->
-> - B) sistema único, restrito às disposições nacionais, ficando os acordos internacionais a cargo do Ministério da Fazenda.
->
-> - C) sistema único, que inclua as disposições nacionais e as de quaisquer acordos internacionais, ainda que não assinados pelo Brasil.
->
-> - D) sistema compartilhado com o Ministério da Defesa, a quem cabe incluir as disposições dos acordos internacionais.
->
-> - E) sistema único, que inclua as disposições nacionais e as dos acordos internacionais de que o Brasil seja signatário.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 2** ▸ **§ 1º** · Decreto 3.411/2000
->
-> 📌 A ANTT mantém ==sistema único de registro==, abrangendo disposições nacionais e de acordos internacionais de que o Brasil seja signatário.
->
-> 🔑 ANTT · sistema único · registro · acordos internacionais
->
-> 🪤 A banca pode dividir o registro em sistemas distintos ou excluir os acordos internacionais.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O sistema de registro é único.
->
-> - Letra B: Errada; O sistema também inclui os acordos internacionais.
->
-> - Letra C: Errada; Só os acordos de que o Brasil seja signatário.
->
-> - Letra D: Errada; A manutenção cabe à ANTT; o Ministério apenas é comunicado.
->
-> 💡 Um só sistema: Brasil e acordos assinados.
 >
 
 > **Pegadinha provável:** A banca tende a deslocar o registro para o Ministério da Fazenda.
@@ -6120,56 +4367,7 @@ Parágrafo único. O Operador de Transporte Multimodal poderá ser transportador
 >
 > 🪤 A banca pode exigir frota própria como se fosse requisito para ser operador.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A lei permite que o operador não seja transportador.
->
-> - Letra B: Errada; O operador também pode ser transportador.
->
-> - Letra C: Errada; A lei não faz essa distinção quanto à condição de transportador.
->
-> - Letra E: Errada; Não há exigência de autorização especial nem caráter temporário.
->
 > 💡 OTM: com ou sem caminhão.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa é contratada como principal para levar uma carga da origem até o destino, em Transporte Multimodal. À luz da definição legal de Operador de Transporte Multimodal, é correto afirmar que ele é
->
-> - A) a pessoa jurídica contratada como principal, que realiza o transporte exclusivamente por meios próprios, vedados os terceiros.
->
-> - B) a pessoa jurídica contratada como principal, que realiza o transporte por meios próprios ou por intermédio de terceiros.
->
-> - C) a pessoa física ou jurídica contratada como principal, que realiza o transporte por meios próprios ou de terceiros.
->
-> - D) a pessoa jurídica contratada como mandatária do destinatário, que apenas intermedeia o transporte feito por terceiros.
->
-> - E) a pessoa jurídica subcontratada pelo transportador principal, que executa somente um dos trechos entre origem e destino.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 5** · Lei 9.611/1998
->
-> 📌 O Operador de Transporte Multimodal é a pessoa jurídica ==contratada como principal== para realizar o transporte da origem ao destino, por meios próprios ou de terceiros.
->
-> 🔑 OTM · pessoa jurídica · contratado principal · terceiros
->
-> 🪤 A banca tende a trocar o contratado principal por mero intermediário ou admitir pessoa física.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A lei admite a execução por intermédio de terceiros.
->
-> - Letra C: Errada; A definição abrange apenas pessoa jurídica.
->
-> - Letra D: Errada; O operador é contratado como principal, não como mero mandatário.
->
-> - Letra E: Errada; O operador é o contratado principal e responde pelo percurso da origem ao destino.
->
-> 💡 OTM é PJ e é o principal: faz ou manda fazer.
 >
 
 > **Pegadinha provável:** A banca pode exigir frota própria como se fosse requisito para ser operador.
@@ -6211,56 +4409,7 @@ Parágrafo único. Quando em virtude de tratado, acordo ou convenção internaci
 >
 > 🪤 A banca pode vedar a empresa estrangeira ou dispensar o representante no País.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A empresa estrangeira pode realizá-lo com representante no País.
->
-> - Letra B: Errada; É necessário manter representante legal domiciliado no País.
->
-> - Letra C: Errada; Exige-se representante legal, não filial com frota própria.
->
-> - Letra E: Errada; O representante observa a legislação nacional e os acordos.
->
 > 💡 Estrangeira opera, mas com PJ de casa.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em virtude de acordo internacional firmado pelo Brasil, um Operador de Transporte Multimodal é representado por pessoa física domiciliada no País. Essa representante deverá comprovar,
->
-> - A) após o registro, em até vinte dias, a inscrição no Cadastro de Pessoa Física do Ministério da Fazenda.
->
-> - B) por ocasião do registro, a inscrição no Cadastro de Pessoa Física do Ministério da Fazenda.
->
-> - C) por ocasião do registro, a inscrição como pessoa jurídica no cadastro do Ministério da Fazenda.
->
-> - D) por ocasião do primeiro transporte, a inscrição no cadastro mantido pelo Ministério da Defesa.
->
-> - E) por ocasião do registro, a condição de transportadora habilitada em ao menos um dos modais.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 4** ▸ **Parágrafo único** · Decreto 3.411/2000
->
-> 📌 A pessoa física representante deve comprovar a inscrição no CPF ==por ocasião do registro==.
->
-> 🔑 pessoa física · representante · CPF · registro
->
-> 🪤 A banca tende a alterar o momento da comprovação ou negar a representação por pessoa física prevista em tratado.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A comprovação é feita por ocasião do registro.
->
-> - Letra C: Errada; Exige-se a inscrição no cadastro de pessoa física.
->
-> - Letra D: Errada; O momento é o registro e o cadastro é o do Ministério da Fazenda.
->
-> - Letra E: Errada; A exigência prevista é a inscrição no cadastro de pessoa física.
->
-> 💡 Representante gente: CPF no ato do registro.
 >
 
 > **Pegadinha provável:** A banca pode vedar a empresa estrangeira ou dispensar o representante no País.
@@ -6295,16 +4444,6 @@ Parágrafo único. Quando em virtude de tratado, acordo ou convenção internaci
 > 🔑 multimodal · coleta · armazenagem · consolidação documental
 >
 > 🪤 A banca costuma excluir a armazenagem ou a consolidação documental do conceito.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; Esses serviços integram o Transporte Multimodal.
->
-> - Letra C: Errada; A armazenagem está expressamente incluída.
->
-> - Letra D: Errada; A consolidação e a desconsolidação documental estão incluídas.
->
-> - Letra E: Errada; Os serviços correlatos são os contratados entre a origem e o destino.
 >
 > 💡 Multimodal é pacote completo: coleta, guarda, papel e entrega.
 >
