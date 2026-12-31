@@ -188,11 +188,11 @@ const APOSTILAS = [
   "m": "Economia e Finanças Públicas",
   "t": "Economia e Finanças Públicas — apostila por itens do edital (RFB)",
   "id": "",
-  "kb": 241,
+  "kb": 250,
   "url": "apostilas/economia-financas-publicas-rfb/Economia_Financas_Publicas_RFB_apostila.pdf",
   "local": true,
   "c": "rfb-2026-carreira-tributaria-aduaneira",
-  "rev": "202612221519"
+  "rev": "202612312215"
  },
  {
   "m": "Contabilidade Geral e Avançada",

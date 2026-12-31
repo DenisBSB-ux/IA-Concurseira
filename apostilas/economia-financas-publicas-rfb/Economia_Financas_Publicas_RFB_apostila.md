@@ -57,7 +57,7 @@ O problema econômico fundamental é a ==escassez==: os recursos são limitados 
 
 ### 1.2 Demanda e oferta; deslocamentos das curvas de demanda e oferta
 
-🟡 **2º nível — cobrança média** · 23 questões de prova real · ▲ 23 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Economia%20e%20Finan%C3%A7as%20P%C3%BAblicas%7C%7C1.2%20Demanda%20e%20oferta%3B%20deslocamentos%20das%20curvas%20de%20demanda%20e%20oferta)
+🟢 **3º nível — cobrança baixa** · 23 questões de prova real · ▲ 23 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Economia%20e%20Finan%C3%A7as%20P%C3%BAblicas%7C%7C1.2%20Demanda%20e%20oferta%3B%20deslocamentos%20das%20curvas%20de%20demanda%20e%20oferta)
 
 **Resumo teórico**
 
@@ -149,7 +149,7 @@ A ==elasticidade== mede a sensibilidade da quantidade a variações de outra var
 
 ### 1.4 Teoria do consumidor: restrição orçamentária, preferências, utilidade, curvas de indiferença, escolha do consumidor, efeitos renda e substituição, demanda de mercado e excedente do consumidor
 
-🔴 **1º nível — cobrança alta** · 39 questões de prova real · ▲ 39 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Economia%20e%20Finan%C3%A7as%20P%C3%BAblicas%7C%7C1.4%20Teoria%20do%20consumidor%3A%20restri%C3%A7%C3%A3o%20or%C3%A7ament%C3%A1ria%2C%20prefer%C3%AAncias%2C%20utilidade%2C%20curvas%20de%20indiferen%C3%A7a%2C%20escolha%20do%20consumidor%2C%20efeitos%20renda%20e%20substitui%C3%A7%C3%A3o%2C%20demanda%20de%20mercado%20e%20excedente%20do%20consumidor)
+🟢 **3º nível — cobrança baixa** · 39 questões de prova real · ▲ 39 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Economia%20e%20Finan%C3%A7as%20P%C3%BAblicas%7C%7C1.4%20Teoria%20do%20consumidor%3A%20restri%C3%A7%C3%A3o%20or%C3%A7ament%C3%A1ria%2C%20prefer%C3%AAncias%2C%20utilidade%2C%20curvas%20de%20indiferen%C3%A7a%2C%20escolha%20do%20consumidor%2C%20efeitos%20renda%20e%20substitui%C3%A7%C3%A3o%2C%20demanda%20de%20mercado%20e%20excedente%20do%20consumidor)
 
 **Resumo teórico**
 
@@ -203,7 +203,7 @@ A ==restrição orçamentária== reúne todas as combinações de bens que a ren
 
 ### 1.5 Teoria da produção e dos custos: fatores de produção, função de produção, produtividade, rendimentos de escala, rendimentos marginais decrescentes, custos de produção e excedente do produtor
 
-🟡 **2º nível — cobrança média** · 32 questões de prova real · ▲ 32 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Economia%20e%20Finan%C3%A7as%20P%C3%BAblicas%7C%7C1.5%20Teoria%20da%20produ%C3%A7%C3%A3o%20e%20dos%20custos%3A%20fatores%20de%20produ%C3%A7%C3%A3o%2C%20fun%C3%A7%C3%A3o%20de%20produ%C3%A7%C3%A3o%2C%20produtividade%2C%20rendimentos%20de%20escala%2C%20rendimentos%20marginais%20decrescentes%2C%20custos%20de%20produ%C3%A7%C3%A3o%20e%20excedente%20do%20produtor)
+🟢 **3º nível — cobrança baixa** · 32 questões de prova real · ▲ 32 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Economia%20e%20Finan%C3%A7as%20P%C3%BAblicas%7C%7C1.5%20Teoria%20da%20produ%C3%A7%C3%A3o%20e%20dos%20custos%3A%20fatores%20de%20produ%C3%A7%C3%A3o%2C%20fun%C3%A7%C3%A3o%20de%20produ%C3%A7%C3%A3o%2C%20produtividade%2C%20rendimentos%20de%20escala%2C%20rendimentos%20marginais%20decrescentes%2C%20custos%20de%20produ%C3%A7%C3%A3o%20e%20excedente%20do%20produtor)
 
 **Resumo teórico**
 
@@ -302,7 +302,7 @@ A ==concorrência perfeita== reúne várias empresas, produtos homogêneos, livr
 
 ### 1.7 Poder de mercado: monopólio, monopsônio e oligopólio
 
-🔴 **1º nível — cobrança alta** · 51 questões de prova real · ▲ 51 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Economia%20e%20Finan%C3%A7as%20P%C3%BAblicas%7C%7C1.7%20Poder%20de%20mercado%3A%20monop%C3%B3lio%2C%20monops%C3%B4nio%20e%20oligop%C3%B3lio)
+🟡 **2º nível — cobrança média** · 51 questões de prova real · ▲ 51 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Economia%20e%20Finan%C3%A7as%20P%C3%BAblicas%7C%7C1.7%20Poder%20de%20mercado%3A%20monop%C3%B3lio%2C%20monops%C3%B4nio%20e%20oligop%C3%B3lio)
 
 **Resumo teórico**
 
@@ -394,7 +394,7 @@ A ==fronteira de possibilidades de produção== mostra as quantidades máximas d
 
 ### 1.9 Falhas de mercado: assimetria de informação, risco moral, seleção adversa, papel do governo, bens públicos e externalidades
 
-🔴 **1º nível — cobrança alta** · 50 questões de prova real · ▲ 50 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Economia%20e%20Finan%C3%A7as%20P%C3%BAblicas%7C%7C1.9%20Falhas%20de%20mercado%3A%20assimetria%20de%20informa%C3%A7%C3%A3o%2C%20risco%20moral%2C%20sele%C3%A7%C3%A3o%20adversa%2C%20papel%20do%20governo%2C%20bens%20p%C3%BAblicos%20e%20externalidades)
+🟡 **2º nível — cobrança média** · 50 questões de prova real · ▲ 50 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Economia%20e%20Finan%C3%A7as%20P%C3%BAblicas%7C%7C1.9%20Falhas%20de%20mercado%3A%20assimetria%20de%20informa%C3%A7%C3%A3o%2C%20risco%20moral%2C%20sele%C3%A7%C3%A3o%20adversa%2C%20papel%20do%20governo%2C%20bens%20p%C3%BAblicos%20e%20externalidades)
 
 **Resumo teórico**
 
@@ -490,7 +490,7 @@ A ==economia comportamental== mostra que decisões econômicas sofrem influênci
 
 ### 2.1 Contas nacionais: agregados macroeconômicos, produto, renda e despesa, diferentes conceitos de produto, consumo, investimento e poupança
 
-🟡 **2º nível — cobrança média** · 35 questões de prova real · ▲ 35 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Economia%20e%20Finan%C3%A7as%20P%C3%BAblicas%7C%7C2.1%20Contas%20nacionais%3A%20agregados%20macroecon%C3%B4micos%2C%20produto%2C%20renda%20e%20despesa%2C%20diferentes%20conceitos%20de%20produto%2C%20consumo%2C%20investimento%20e%20poupan%C3%A7a)
+🟢 **3º nível — cobrança baixa** · 35 questões de prova real · ▲ 35 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Economia%20e%20Finan%C3%A7as%20P%C3%BAblicas%7C%7C2.1%20Contas%20nacionais%3A%20agregados%20macroecon%C3%B4micos%2C%20produto%2C%20renda%20e%20despesa%2C%20diferentes%20conceitos%20de%20produto%2C%20consumo%2C%20investimento%20e%20poupan%C3%A7a)
 
 **Resumo teórico**
 
@@ -596,7 +596,7 @@ O ==balanço de pagamentos== registra as transações entre residentes e não re
 
 ### 2.3 Inflação e índices de preços
 
-🔴 **1º nível — cobrança alta** · 44 questões de prova real · ▲ 44 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Economia%20e%20Finan%C3%A7as%20P%C3%BAblicas%7C%7C2.3%20Infla%C3%A7%C3%A3o%20e%20%C3%ADndices%20de%20pre%C3%A7os)
+🟡 **2º nível — cobrança média** · 44 questões de prova real · ▲ 44 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Economia%20e%20Finan%C3%A7as%20P%C3%BAblicas%7C%7C2.3%20Infla%C3%A7%C3%A3o%20e%20%C3%ADndices%20de%20pre%C3%A7os)
 
 **Resumo teórico**
 
@@ -642,7 +642,207 @@ IX - licitante: pessoa física ou jurídica, ou consórcio de pessoas jurídicas
 
 X - compra: aquisição remunerada de bens para fornecimento de uma só vez ou parceladamente, considerada imediata aquela com prazo de entrega de até 30 (trinta) dias da ordem de fornecimento;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+XI - serviço: atividade ou conjunto de atividades destinadas a obter determinada utilidade, intelectual ou material, de interesse da Administração;
+
+XII - obra: toda atividade estabelecida, por força de lei, como privativa das profissões de arquiteto e engenheiro que implica intervenção no meio ambiente por meio de um conjunto harmônico de ações que, agregadas, formam um todo que inova o espaço físico da natureza ou acarreta alteração substancial das características originais de bem imóvel;
+
+XIII - bens e serviços comuns: aqueles cujos padrões de desempenho e qualidade podem ser objetivamente definidos pelo edital, por meio de especificações usuais de mercado;
+
+XIV - bens e serviços especiais: aqueles que, por sua alta heterogeneidade ou complexidade, não podem ser descritos na forma do inciso XIII do caput deste artigo, exigida justificativa prévia do contratante;
+
+XV - serviços e fornecimentos contínuos: serviços contratados e compras realizadas pela Administração Pública para a manutenção da atividade administrativa, decorrentes de necessidades permanentes ou prolongadas;
+
+XVI - serviços contínuos com regime de dedicação exclusiva de mão de obra: aqueles cujo modelo de execução contratual exige, entre outros requisitos, que:
+
+a) os empregados do contratado fiquem à disposição nas dependências do contratante para a prestação dos serviços;
+
+b) o contratado não compartilhe os recursos humanos e materiais disponíveis de uma contratação para execução simultânea de outros contratos;
+
+c) o contratado possibilite a fiscalização pelo contratante quanto à distribuição, controle e supervisão dos recursos humanos alocados aos seus contratos;
+
+XVII - serviços não contínuos ou contratados por escopo: aqueles que impõem ao contratado o dever de realizar a prestação de um serviço específico em período predeterminado, podendo ser prorrogado, desde que justificadamente, pelo prazo necessário à conclusão do objeto;
+
+XVIII - serviços técnicos especializados de natureza predominantemente intelectual: aqueles realizados em trabalhos relativos a:
+
+a) estudos técnicos, planejamentos, projetos básicos e projetos executivos;
+
+b) pareceres, perícias e avaliações em geral;
+
+c) assessorias e consultorias técnicas e auditorias financeiras e tributárias;
+
+d) fiscalização, supervisão e gerenciamento de obras e serviços;
+
+e) patrocínio ou defesa de causas judiciais e administrativas;
+
+f) treinamento e aperfeiçoamento de pessoal;
+
+g) restauração de obras de arte e de bens de valor histórico;
+
+h) controles de qualidade e tecnológico, análises, testes e ensaios de campo e laboratoriais, instrumentação e monitoramento de parâmetros específicos de obras e do meio ambiente e demais serviços de engenharia que se enquadrem na definição deste inciso;
+
+XIX - notória especialização: qualidade de profissional ou de empresa cujo conceito, no campo de sua especialidade, decorrente de desempenho anterior, estudos, experiência, publicações, organização, aparelhamento, equipe técnica ou outros requisitos relacionados com suas atividades, permite inferir que o seu trabalho é essencial e reconhecidamente adequado à plena satisfação do objeto do contrato;
+
+XX - estudo técnico preliminar: documento constitutivo da primeira etapa do planejamento de uma contratação que caracteriza o interesse público envolvido e a sua melhor solução e dá base ao anteprojeto, ao termo de referência ou ao projeto básico a serem elaborados caso se conclua pela viabilidade da contratação;
+
+XXI - serviço de engenharia: toda atividade ou conjunto de atividades destinadas a obter determinada utilidade, intelectual ou material, de interesse para a Administração e que, não enquadradas no conceito de obra a que se refere o inciso XII do caput deste artigo, são estabelecidas, por força de lei, como privativas das profissões de arquiteto e engenheiro ou de técnicos especializados, que compreendem:
+
+a) serviço comum de engenharia: todo serviço de engenharia que tem por objeto ações, objetivamente padronizáveis em termos de desempenho e qualidade, de manutenção, de adequação e de adaptação de bens móveis e imóveis, com preservação das características originais dos bens;
+
+b) serviço especial de engenharia: aquele que, por sua alta heterogeneidade ou complexidade, não pode se enquadrar na definição constante da alínea “a” deste inciso;
+
+XXII - obras, serviços e fornecimentos de grande vulto: aqueles cujo valor estimado supera R$ 200.000.000,00 (duzentos milhões de reais); (Vide Decreto nº 10.922, de 2021) (Vigência) (Vide Decreto nº 11.317, de 2022) Vigência (Vide Decreto nº 11.871, de 2023) Vigência (Vide Decreto nº 12.343, de 2024) Vigência (Vide Decreto nº 12.807, de 2025) Vigência (Vide Decreto nº 12.807/2025 — ATUALIZAÇÃO: grande vulto reajustado para R$ 261.968.421,04 a partir de 1º/1/2026. Fonte secundária, conferir no DOU.)
+
+XXIII - termo de referência: documento necessário para a contratação de bens e serviços, que deve conter os seguintes parâmetros e elementos descritivos:
+
+a) definição do objeto, incluídos sua natureza, os quantitativos, o prazo do contrato e, se for o caso, a possibilidade de sua prorrogação;
+
+b) fundamentação da contratação, que consiste na referência aos estudos técnicos preliminares correspondentes ou, quando não for possível divulgar esses estudos, no extrato das partes que não contiverem informações sigilosas;
+
+c) descrição da solução como um todo, considerado todo o ciclo de vida do objeto;
+
+d) requisitos da contratação;
+
+e) modelo de execução do objeto, que consiste na definição de como o contrato deverá produzir os resultados pretendidos desde o seu início até o seu encerramento;
+
+f) modelo de gestão do contrato, que descreve como a execução do objeto será acompanhada e fiscalizada pelo órgão ou entidade;
+
+g) critérios de medição e de pagamento;
+
+h) forma e critérios de seleção do fornecedor;
+
+i) estimativas do valor da contratação, acompanhadas dos preços unitários referenciais, das memórias de cálculo e dos documentos que lhe dão suporte, com os parâmetros utilizados para a obtenção dos preços e para os respectivos cálculos, que devem constar de documento separado e classificado;
+
+j) adequação orçamentária;
+
+XXIV - anteprojeto: peça técnica com todos os subsídios necessários à elaboração do projeto básico, que deve conter, no mínimo, os seguintes elementos:
+
+a) demonstração e justificativa do programa de necessidades, avaliação de demanda do público-alvo, motivação técnico- econômico-social do empreendimento, visão global dos investimentos e definições relacionadas ao nível de serviço desejado;
+
+b) condições de solidez, de segurança e de durabilidade;
+
+c) prazo de entrega;
+
+d) estética do projeto arquitetônico, traçado geométrico e/ou projeto da área de influência, quando cabível;
+
+e) parâmetros de adequação ao interesse público, de economia na utilização, de facilidade na execução, de impacto ambiental e de acessibilidade;
+
+f) proposta de concepção da obra ou do serviço de engenharia;
+
+g) projetos anteriores ou estudos preliminares que embasaram a concepção proposta;
+
+h) levantamento topográfico e cadastral;
+
+i) pareceres de sondagem;
+
+j) memorial descritivo dos elementos da edificação, dos componentes construtivos e dos materiais de construção, de forma a estabelecer padrões mínimos para a contratação;
+
+XXV - projeto básico: conjunto de elementos necessários e suficientes, com nível de precisão adequado para definir e dimensionar a obra ou o serviço, ou o complexo de obras ou de serviços objeto da licitação, elaborado com base nas indicações dos estudos técnicos preliminares, que assegure a viabilidade técnica e o adequado tratamento do impacto ambiental do empreendimento e que possibilite a avaliação do custo da obra e a definição dos métodos e do prazo de execução, devendo conter os seguintes elementos:
+
+a) levantamentos topográficos e cadastrais, sondagens e ensaios geotécnicos, ensaios e análises laboratoriais, estudos socioambientais e demais dados e levantamentos necessários para execução da solução escolhida;
+
+b) soluções técnicas globais e localizadas, suficientemente detalhadas, de forma a evitar, por ocasião da elaboração do projeto executivo e da realização das obras e montagem, a necessidade de reformulações ou variantes quanto à qualidade, ao preço e ao prazo inicialmente definidos;
+
+c) identificação dos tipos de serviços a executar e dos materiais e equipamentos a incorporar à obra, bem como das suas especificações, de modo a assegurar os melhores resultados para o empreendimento e a segurança executiva na utilização do objeto, para os fins a que se destina, considerados os riscos e os perigos identificáveis, sem frustrar o caráter competitivo para a sua execução;
+
+d) informações que possibilitem o estudo e a definição de métodos construtivos, de instalações provisórias e de condições organizacionais para a obra, sem frustrar o caráter competitivo para a sua execução;
+
+e) subsídios para montagem do plano de licitação e gestão da obra, compreendidos a sua programação, a estratégia de suprimentos, as normas de fiscalização e outros dados necessários em cada caso;
+
+f) orçamento detalhado do custo global da obra, fundamentado em quantitativos de serviços e fornecimentos propriamente avaliados, obrigatório exclusivamente para os regimes de execução previstos nos incisos I, II, III, IV e VII do caput do art. 46 desta Lei;
+
+XXVI - projeto executivo: conjunto de elementos necessários e suficientes à execução completa da obra, com o detalhamento das soluções previstas no projeto básico, a identificação de serviços, de materiais e de equipamentos a serem incorporados à obra, bem como suas especificações técnicas, de acordo com as normas técnicas pertinentes;
+
+XXVII - matriz de riscos: cláusula contratual definidora de riscos e de responsabilidades entre as partes e caracterizadora do equilíbrio econômico-financeiro inicial do contrato, em termos de ônus financeiro decorrente de eventos supervenientes à contratação, contendo, no mínimo, as seguintes informações:
+
+a) listagem de possíveis eventos supervenientes à assinatura do contrato que possam causar impacto em seu equilíbrio econômico-financeiro e previsão de eventual necessidade de prolação de termo aditivo por ocasião de sua ocorrência;
+
+b) no caso de obrigações de resultado, estabelecimento das frações do objeto com relação às quais haverá liberdade para os contratados inovarem em soluções metodológicas ou tecnológicas, em termos de modificação das soluções previamente delineadas no anteprojeto ou no projeto básico;
+
+c) no caso de obrigações de meio, estabelecimento preciso das frações do objeto com relação às quais não haverá liberdade para os contratados inovarem em soluções metodológicas ou tecnológicas, devendo haver obrigação de aderência entre a execução e a solução predefinida no anteprojeto ou no projeto básico, consideradas as características do regime de execução no caso de obras e serviços de engenharia;
+
+XXVIII - empreitada por preço unitário: contratação da execução da obra ou do serviço por preço certo de unidades determinadas;
+
+XXIX - empreitada por preço global: contratação da execução da obra ou do serviço por preço certo e total;
+
+XXX - empreitada integral: contratação de empreendimento em sua integralidade, compreendida a totalidade das etapas de obras, serviços e instalações necessárias, sob inteira responsabilidade do contratado até sua entrega ao contratante em condições de entrada em operação, com características adequadas às finalidades para as quais foi contratado e atendidos os requisitos técnicos e legais para sua utilização com segurança estrutural e operacional;
+
+XXXI - contratação por tarefa: regime de contratação de mão de obra para pequenos trabalhos por preço certo, com ou sem fornecimento de materiais;
+
+XXXII - contratação integrada: regime de contratação de obras e serviços de engenharia em que o contratado é responsável por elaborar e desenvolver os projetos básico e executivo, executar obras e serviços de engenharia, fornecer bens ou prestar serviços especiais e realizar montagem, teste, pré-operação e as demais operações necessárias e suficientes para a entrega final do objeto;
+
+XXXIII - contratação semi-integrada: regime de contratação de obras e serviços de engenharia em que o contratado é responsável por elaborar e desenvolver o projeto executivo, executar obras e serviços de engenharia, fornecer bens ou prestar serviços especiais e realizar montagem, teste, pré-operação e as demais operações necessárias e suficientes para a entrega final do objeto;
+
+XXXIV - fornecimento e prestação de serviço associado: regime de contratação em que, além do fornecimento do objeto, o contratado responsabiliza-se por sua operação, manutenção ou ambas, por tempo determinado;
+
+XXXV - licitação internacional: licitação processada em território nacional na qual é admitida a participação de licitantes estrangeiros, com a possibilidade de cotação de preços em moeda estrangeira, ou licitação na qual o objeto contratual pode ou deve ser executado no todo ou em parte em território estrangeiro;
+
+XXXVI - serviço nacional: serviço prestado em território nacional, nas condições estabelecidas pelo Poder Executivo federal;
+
+XXXVII - produto manufaturado nacional: produto manufaturado produzido no território nacional de acordo com o processo produtivo básico ou com as regras de origem estabelecidas pelo Poder Executivo federal;
+
+XXXVIII - concorrência: modalidade de licitação para contratação de bens e serviços especiais e de obras e serviços comuns e especiais de engenharia, cujo critério de julgamento poderá ser:
+
+a) menor preço;
+
+b) melhor técnica ou conteúdo artístico;
+
+c) técnica e preço;
+
+d) maior retorno econômico;
+
+e) maior desconto;
+
+XXXIX - concurso: modalidade de licitação para escolha de trabalho técnico, científico ou artístico, cujo critério de julgamento será o de melhor técnica ou conteúdo artístico, e para concessão de prêmio ou remuneração ao vencedor;
+
+XL - leilão: modalidade de licitação para alienação de bens imóveis ou de bens móveis inservíveis ou legalmente apreendidos a quem oferecer o maior lance;
+
+XLI - pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns, cujo critério de julgamento poderá ser o de menor preço ou o de maior desconto;
+
+XLII - diálogo competitivo: modalidade de licitação para contratação de obras, serviços e compras em que a Administração Pública realiza diálogos com licitantes previamente selecionados mediante critérios objetivos, com o intuito de desenvolver uma ou mais alternativas capazes de atender às suas necessidades, devendo os licitantes apresentar proposta final após o encerramento dos diálogos;
+
+XLIII - credenciamento: processo administrativo de chamamento público em que a Administração Pública convoca interessados em prestar serviços ou fornecer bens para que, preenchidos os requisitos necessários, se credenciem no órgão ou na entidade para executar o objeto quando convocados;
+
+XLIV - pré-qualificação: procedimento seletivo prévio à licitação, convocado por meio de edital, destinado à análise das condições de habilitação, total ou parcial, dos interessados ou do objeto;
+
+XLV - sistema de registro de preços: conjunto de procedimentos para realização, mediante contratação direta ou licitação nas modalidades pregão ou concorrência, de registro formal de preços relativos a prestação de serviços, a obras e a aquisição e locação de bens para contratações futuras;
+
+XLVI - ata de registro de preços: documento vinculativo e obrigacional, com característica de compromisso para futura contratação, no qual são registrados o objeto, os preços, os fornecedores, os órgãos participantes e as condições a serem praticadas, conforme as disposições contidas no edital da licitação, no aviso ou instrumento de contratação direta e nas propostas apresentadas;
+
+XLVII - órgão ou entidade gerenciadora: órgão ou entidade da Administração Pública responsável pela condução do conjunto de procedimentos para registro de preços e pelo gerenciamento da ata de registro de preços dele decorrente;
+
+XLVIII - órgão ou entidade participante: órgão ou entidade da Administração Pública que participa dos procedimentos iniciais da contratação para registro de preços e integra a ata de registro de preços;
+
+XLIX - órgão ou entidade não participante: órgão ou entidade da Administração Pública que não participa dos procedimentos iniciais da licitação para registro de preços e não integra a ata de registro de preços;
+
+L - comissão de contratação: conjunto de agentes públicos indicados pela Administração, em caráter permanente ou especial, com a função de receber, examinar e julgar documentos relativos às licitações e aos procedimentos auxiliares;
+
+LI - catálogo eletrônico de padronização de compras, serviços e obras: sistema informatizado, de gerenciamento centralizado e com indicação de preços, destinado a permitir a padronização de itens a serem adquiridos pela Administração Pública e que estarão disponíveis para a licitação;
+
+LII - sítio eletrônico oficial: sítio da internet, certificado digitalmente por autoridade certificadora, no qual o ente federativo divulga de forma centralizada as informações e os serviços de governo digital dos seus órgãos e entidades;
+
+LIII - contrato de eficiência: contrato cujo objeto é a prestação de serviços, que pode incluir a realização de obras e o fornecimento de bens, com o objetivo de proporcionar economia ao contratante, na forma de redução de despesas correntes, remunerado o contratado com base em percentual da economia gerada;
+
+LIV - seguro-garantia: seguro que garante o fiel cumprimento das obrigações assumidas pelo contratado;
+
+LV - produtos para pesquisa e desenvolvimento: bens, insumos, serviços e obras necessários para atividade de pesquisa científica e tecnológica, desenvolvimento de tecnologia ou inovação tecnológica, discriminados em projeto de pesquisa;
+
+LVI - sobrepreço: preço orçado para licitação ou contratado em valor expressivamente superior aos preços referenciais de mercado, seja de apenas 1 (um) item, se a licitação ou a contratação for por preços unitários de serviço, seja do valor global do objeto, se a licitação ou a contratação for por tarefa, empreitada por preço global ou empreitada integral, semi-integrada ou integrada;
+
+LVII - superfaturamento: dano provocado ao patrimônio da Administração, caracterizado, entre outras situações, por:
+
+a) medição de quantidades superiores às efetivamente executadas ou fornecidas;
+
+b) deficiência na execução de obras e de serviços de engenharia que resulte em diminuição da sua qualidade, vida útil ou segurança;
+
+c) alterações no orçamento de obras e de serviços de engenharia que causem desequilíbrio econômico-financeiro do contrato em favor do contratado;
+
+d) outras alterações de cláusulas financeiras que gerem recebimentos contratuais antecipados, distorção do cronograma físico-financeiro, prorrogação injustificada do prazo contratual com custos adicionais para a Administração ou reajuste irregular de preços;
+
+LVIII - reajustamento em sentido estrito: forma de manutenção do equilíbrio econômico-financeiro de contrato consistente na aplicação do índice de correção monetária previsto no contrato, que deve retratar a variação efetiva do custo de produção, admitida a adoção de índices específicos ou setoriais;
+
+LIX - repactuação: forma de manutenção do equilíbrio econômico-financeiro de contrato utilizada para serviços contínuos com regime de dedicação exclusiva de mão de obra ou predominância de mão de obra, por meio da análise da variação dos custos contratuais, devendo estar prevista no edital com data vinculada à apresentação das propostas, para os custos decorrentes do mercado, e com data vinculada ao acordo, à convenção coletiva ou ao dissídio coletivo ao qual o orçamento esteja vinculado, para os custos decorrentes da mão de obra;
+
+LX - agente de contratação: pessoa designada pela autoridade competente, entre servidores efetivos ou empregados públicos dos quadros permanentes da Administração Pública, para tomar decisões, acompanhar o trâmite da licitação, dar impulso ao procedimento licitatório e executar quaisquer outras atividades necessárias ao bom andamento do certame até a homologação.
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -915,16 +1115,6 @@ Parágrafo único. É assegurado a todos o livre exercício de qualquer atividad
 >
 > 🪤 O laissez-faire é clássico; as alternativas tentam atribuí-lo a Keynes.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a Escola Clássica defende a mínima intervenção estatal.
->
-> - Letra B: Errada; o laissez-faire é clássico, e não keynesiano.
->
-> - Letra C: Errada; Keynes rejeita o laissez-faire e defende a atuação do Estado.
->
-> - Letra D: Errada; a mão invisível expressa a autorregulação do mercado, sem intervencionismo.
->
 > 💡 Mão invisível é clássica; Estado anticíclico é keynesiano.
 >
 
@@ -962,7 +1152,7 @@ Parágrafo único. É assegurado a todos o livre exercício de qualquer atividad
 
 ### 2.8 Modelo IS-LM
 
-🔴 **1º nível — cobrança alta** · 49 questões de prova real · ▲ 49 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Economia%20e%20Finan%C3%A7as%20P%C3%BAblicas%7C%7C2.8%20Modelo%20IS-LM)
+🟡 **2º nível — cobrança média** · 49 questões de prova real · ▲ 49 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Economia%20e%20Finan%C3%A7as%20P%C3%BAblicas%7C%7C2.8%20Modelo%20IS-LM)
 
 **Resumo teórico**
 
@@ -1024,20 +1214,20 @@ Os planos de estabilização mostram a mudança no diagnóstico da inflação br
 | Collor | Lei 8.024/1990 | Cruzeiro e regras sobre a liquidez dos ativos financeiros |
 | Real | Lei 8.880/1994 e Lei 9.069/1995 | URV (1994); emissão do real e conversão das obrigações (1995) |
 
-**Palavras-chave:** plano bresser · ajuste fiscal · desindexação · plano cruzado · plano verão · decreto-lei 2.335/1987 · indexação · demanda agregada
+**Palavras-chave:** plano verão · ajuste fiscal · desindexação · congelamento · plano bresser · plano cruzado · indexação · demanda agregada
 
 **O que a banca cobra**
 
-- ★ O Plano Bresser (Decreto-Lei 2.335/1987) congelou preços e aluguéis, previu reajustes mensais de salários e criou a URP, e não a URV, que é do Plano Real.
-- ★ O Plano Bresser veio no Decreto-Lei 2.335/1987, que tratou do congelamento de preços e aluguéis, dos reajustes mensais de salários e da URP, e não nas demais normas citadas.
 - ★ O Plano Bresser (1987) combinou ajuste fiscal com desindexação, ao congelar preços e salários e tentar conter o déficit.
-- Plano Cruzado atacou a inércia inflacionária por congelamento e fim da indexação, sem apostar em contração da demanda.
-- Cruzado, Bresser e Verão mostram passagem do diagnóstico inercial para o reconhecimento do ajuste fiscal e da demanda.
+- ★ Plano Cruzado atacou a inércia inflacionária por congelamento e fim da indexação, sem apostar em contração da demanda.
+- ★ Cruzado, Bresser e Verão mostram passagem do diagnóstico inercial para o reconhecimento do ajuste fiscal e da demanda.
 - Mesmo com descrença nos controles, o Plano Verão adotou congelamento de preços e salários, como instrumento de estabilização.
 - O Plano Collor bloqueou ativos, mas a recessão dos anos 90 não foi compensada por exportações favorecidas por desvalorização cambial; o câmbio era valorizado após o Plano Real.
-- O Plano Cruzado (Decreto-Lei 2.283/1986) instituiu a nova unidade monetária e o Seguro-Desemprego.
-- No Plano Real, a Lei 8.880/1994 instituiu a URV e a Lei 9.069/1995 tratou da emissão do real e da conversão das obrigações.
-- A Lei 7.730/1989 (Plano Verão) instituiu o cruzado novo, congelou preços e fixou regras de desindexação, e não o cruzeiro e a liquidez dos ativos financeiros, que são da Lei 8.024/1990.
+- No Plano Verão, todos os preços, inclusive de serviços e tarifas, foram congelados por prazo indeterminado, podendo o Ministro da Fazenda suspender ou rever o congelamento.
+- No Plano Collor I, depósitos à vista e poupança foram convertidos em cruzeiros até NCz$ 50.000,00, ficando o excedente para conversão posterior em doze parcelas mensais.
+- Antes da emissão do Real, a URV servia exclusivamente como padrão de valor monetário, e o Cruzeiro Real seguia como meio de pagamento.
+- A poupança foi convertida em Real em 1º de julho de 1994 após atualização pro rata tempore, com manutenção das datas de aniversário para o crédito dos rendimentos.
+- No Plano Verão, obrigações sem correção ou com correção prefixada eram divididas pelo fator de conversão diário no vencimento, para eliminar a expectativa inflacionária embutida.
 
 > Macete: Bresser: congelamento, déficit e indexação. Cruzado = choque heterodoxo, inflação inercial.
 
@@ -1054,7 +1244,7 @@ Os planos de estabilização mostram a mudança no diagnóstico da inflação br
 
 ### 2.10 Resultados fiscais: resultados primário, nominal e operacional; dívida pública e sustentabilidade fiscal
 
-🟡 **2º nível — cobrança média** · 62 questões de prova real · ▲ 62 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Economia%20e%20Finan%C3%A7as%20P%C3%BAblicas%7C%7C2.10%20Resultados%20fiscais%3A%20resultados%20prim%C3%A1rio%2C%20nominal%20e%20operacional%3B%20d%C3%ADvida%20p%C3%BAblica%20e%20sustentabilidade%20fiscal)
+🔴 **1º nível — cobrança alta** · 62 questões de prova real · ▲ 62 de 2024–26 · 0 inéditas · [🎯 Treinar este assunto](../../index.html?treinar=Economia%20e%20Finan%C3%A7as%20P%C3%BAblicas%7C%7C2.10%20Resultados%20fiscais%3A%20resultados%20prim%C3%A1rio%2C%20nominal%20e%20operacional%3B%20d%C3%ADvida%20p%C3%BAblica%20e%20sustentabilidade%20fiscal)
 
 **Resumo teórico**
 
@@ -1132,7 +1322,33 @@ VI - a transposição, o remanejamento ou a transferência de recursos de uma ca
 
 VII - a concessão ou utilização de créditos ilimitados;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VIII - a utilização, sem autorização legislativa específica, de recursos dos orçamentos fiscal e da seguridade social para suprir necessidade ou cobrir déficit de empresas, fundações e fundos, inclusive dos mencionados no art. 165, § 5º;
+
+IX - a instituição de fundos de qualquer natureza, sem prévia autorização legislativa.
+
+X - a transferência voluntária de recursos e a concessão de empréstimos, inclusive por antecipação de receita, pelos Governos Federal e Estaduais e suas instituições financeiras, para pagamento de despesas com pessoal ativo, inativo e pensionista, dos Estados, do Distrito Federal e dos Municípios. (Incluído pela Emenda Constitucional nº 19, de 1998)
+
+XI - a utilização dos recursos provenientes das contribuições sociais de que trata o art. 195, I, a, e II, para a realização de despesas distintas do pagamento de benefícios do regime geral de previdência social de que trata o art. 201. (Incluído pela Emenda Constitucional nº 20, de 1998)
+
+XII - na forma estabelecida na lei complementar de que trata o § 22 do art. 40, a utilização de recursos de regime próprio de previdência social, incluídos os valores integrantes dos fundos previstos no art. 249, para a realização de despesas distintas do pagamento dos benefícios previdenciários do respectivo fundo vinculado àquele regime e das despesas necessárias à sua organização e ao seu funcionamento; (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+XIII - a transferência voluntária de recursos, a concessão de avais, as garantias e as subvenções pela União e a concessão de empréstimos e de financiamentos por instituições financeiras federais aos Estados, ao Distrito Federal e aos Municípios na hipótese de descumprimento das regras gerais de organização e de funcionamento de regime próprio de previdência social. (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+XIV - a criação de fundo público, quando seus objetivos puderem ser alcançados mediante a vinculação de receitas orçamentárias específicas ou mediante a execução direta por programação orçamentária e financeira de órgão ou entidade da administração pública. (Incluído pela Emenda Constitucional nº 109, de 2021)
+
+§ 1º Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade.
+
+§ 2º Os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, caso em que, reabertos nos limites de seus saldos, serão incorporados ao orçamento do exercício financeiro subseqüente.
+
+§ 3º A abertura de crédito extraordinário somente será admitida para atender a despesas imprevisíveis e urgentes, como as decorrentes de guerra, comoção interna ou calamidade pública, observado o disposto no art. 62.
+
+§ 4º É permitida a vinculação das receitas a que se referem os arts. 155, 156, 156-A, 157, 158 e as alíneas "a", "b", "d", "e" e "f" do inciso I e o inciso II do caput do art. 159 desta Constituição para pagamento de débitos com a União e para prestar-lhe garantia ou contragarantia. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+§ 5º A transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra poderão ser admitidos, no âmbito das atividades de ciência, tecnologia e inovação, com o objetivo de viabilizar os resultados de projetos restritos a essas funções, mediante ato do Poder Executivo, sem necessidade da prévia autorização legislativa prevista no inciso VI deste artigo. (Incluído pela Emenda Constitucional nº 85, de 2015)
+
+§ 6º Para fins da apuração ao término do exercício financeiro do cumprimento do limite de que trata o inciso III do caput deste artigo, as receitas das operações de crédito efetuadas no contexto da gestão da dívida pública mobiliária federal somente serão consideradas no exercício financeiro em que for realizada a respectiva despesa. (Incluído pela Emenda Constitucional nº 109, de 2021)
+
+§ 7º A lei não imporá nem transferirá qualquer encargo financeiro decorrente da prestação de serviço público, inclusive despesas de pessoal e seus encargos, para a União, os Estados, o Distrito Federal ou os Municípios, sem a previsão de fonte orçamentária e financeira necessária à realização da despesa ou sem a previsão da correspondente transferência de recursos financeiros necessários ao seu custeio, ressalvadas as obrigações assumidas espontaneamente pelos entes federados e aquelas decorrentes da fixação do salário mínimo, na forma do inciso IV do caput do art. 7º desta Constituição. (Incluído pela Emenda Constitucional nº 128, de 2022)
 
 
 > **Como já foi cobrado — CEBRASPE / 2024**
@@ -1217,7 +1433,33 @@ VI - a transposição, o remanejamento ou a transferência de recursos de uma ca
 
 VII - a concessão ou utilização de créditos ilimitados;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VIII - a utilização, sem autorização legislativa específica, de recursos dos orçamentos fiscal e da seguridade social para suprir necessidade ou cobrir déficit de empresas, fundações e fundos, inclusive dos mencionados no art. 165, § 5º;
+
+IX - a instituição de fundos de qualquer natureza, sem prévia autorização legislativa.
+
+X - a transferência voluntária de recursos e a concessão de empréstimos, inclusive por antecipação de receita, pelos Governos Federal e Estaduais e suas instituições financeiras, para pagamento de despesas com pessoal ativo, inativo e pensionista, dos Estados, do Distrito Federal e dos Municípios. (Incluído pela Emenda Constitucional nº 19, de 1998)
+
+XI - a utilização dos recursos provenientes das contribuições sociais de que trata o art. 195, I, a, e II, para a realização de despesas distintas do pagamento de benefícios do regime geral de previdência social de que trata o art. 201. (Incluído pela Emenda Constitucional nº 20, de 1998)
+
+XII - na forma estabelecida na lei complementar de que trata o § 22 do art. 40, a utilização de recursos de regime próprio de previdência social, incluídos os valores integrantes dos fundos previstos no art. 249, para a realização de despesas distintas do pagamento dos benefícios previdenciários do respectivo fundo vinculado àquele regime e das despesas necessárias à sua organização e ao seu funcionamento; (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+XIII - a transferência voluntária de recursos, a concessão de avais, as garantias e as subvenções pela União e a concessão de empréstimos e de financiamentos por instituições financeiras federais aos Estados, ao Distrito Federal e aos Municípios na hipótese de descumprimento das regras gerais de organização e de funcionamento de regime próprio de previdência social. (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+XIV - a criação de fundo público, quando seus objetivos puderem ser alcançados mediante a vinculação de receitas orçamentárias específicas ou mediante a execução direta por programação orçamentária e financeira de órgão ou entidade da administração pública. (Incluído pela Emenda Constitucional nº 109, de 2021)
+
+§ 1º Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade.
+
+§ 2º Os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, caso em que, reabertos nos limites de seus saldos, serão incorporados ao orçamento do exercício financeiro subseqüente.
+
+§ 3º A abertura de crédito extraordinário somente será admitida para atender a despesas imprevisíveis e urgentes, como as decorrentes de guerra, comoção interna ou calamidade pública, observado o disposto no art. 62.
+
+§ 4º É permitida a vinculação das receitas a que se referem os arts. 155, 156, 156-A, 157, 158 e as alíneas "a", "b", "d", "e" e "f" do inciso I e o inciso II do caput do art. 159 desta Constituição para pagamento de débitos com a União e para prestar-lhe garantia ou contragarantia. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+§ 5º A transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra poderão ser admitidos, no âmbito das atividades de ciência, tecnologia e inovação, com o objetivo de viabilizar os resultados de projetos restritos a essas funções, mediante ato do Poder Executivo, sem necessidade da prévia autorização legislativa prevista no inciso VI deste artigo. (Incluído pela Emenda Constitucional nº 85, de 2015)
+
+§ 6º Para fins da apuração ao término do exercício financeiro do cumprimento do limite de que trata o inciso III do caput deste artigo, as receitas das ==operações de crédito== efetuadas no contexto da gestão da dívida pública mobiliária federal somente serão consideradas no exercício financeiro em que for realizada a respectiva despesa. (Incluído pela Emenda Constitucional nº 109, de 2021)
+
+§ 7º A lei não imporá nem transferirá qualquer encargo financeiro decorrente da prestação de serviço público, inclusive despesas de pessoal e seus encargos, para a União, os Estados, o Distrito Federal ou os Municípios, sem a previsão de fonte orçamentária e financeira necessária à realização da despesa ou sem a previsão da correspondente transferência de recursos financeiros necessários ao seu custeio, ressalvadas as obrigações assumidas espontaneamente pelos entes federados e aquelas decorrentes da fixação do salário mínimo, na forma do inciso IV do caput do art. 7º desta Constituição. (Incluído pela Emenda Constitucional nº 128, de 2022)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -1237,25 +1479,6 @@ VII - a concessão ou utilização de créditos ilimitados;
 > 💡 Regra de ouro com exceção: quórum de maioria absoluta.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca da regra de ouro prevista na Constituição Federal, julgue o item a seguir. Para a regra de ouro, o parâmetro de comparação com o montante das operações de crédito é o conjunto das despesas de capital previstas no orçamento.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 167** ▸ **III** · CF/1988
->
-> 📌 O parâmetro de comparação das operações de crédito é o conjunto das ==despesas de capital== previstas no orçamento.
->
-> 🔑 parâmetro de comparação · operações de crédito · despesas de capital · orçamento
->
-> 🪤 Trocar por despesas correntes ou receitas correntes tornaria o item errado.
->
-
-> **Pegadinha provável:** Trocar por despesas correntes ou receitas correntes tornaria o item errado.
-
 **Art. 14 · LC 101**
 
 **Art. 14.** A concessão, ampliação ou prorrogação de incentivo ou benefício de natureza tributária da qual decorra ==renúncia de receita== deverá estar acompanhada de estimativa do impacto orçamentário-financeiro no exercício em que deva iniciar sua vigência e nos 2 (dois) exercícios subsequentes e atender ao disposto na lei de diretrizes orçamentárias e a pelo menos 1 (uma) das seguintes condições: (Redação dada pela Lei Complementar nº 224, de 2025) Produção de efeitos (Vide Lei nº 10.276, de 2001) (Vide ADI 6357)
@@ -1270,7 +1493,9 @@ II - estar acompanhada de medidas de compensação, no período mencionado no ca
 
 § 3º O disposto neste artigo não se aplica:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - às alterações das alíquotas dos impostos previstos nos incisos I, II, IV e V do art. 153 da Constituição, na forma do seu § 1º;
+
+II - ao cancelamento de débito cujo montante seja inferior ao dos respectivos custos de cobrança.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -1288,23 +1513,6 @@ II - estar acompanhada de medidas de compensação, no período mencionado no ca
 > 🔑 isenção · caráter geral · tratamento diferenciado · renúncia de receita
 >
 > 💡 Geral = não é renúncia; só o benefício específico conta.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca da renúncia de receita na LC 101, julgue o item a seguir. A estimativa de impacto orçamentário-financeiro da renúncia deve abranger apenas o exercício em que o benefício iniciar sua vigência.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 14** ▸ **caput** · LC 101/2000
->
-> 📌 A estimativa de impacto da renúncia abrange o ==exercício de vigência e os dois seguintes==, não ~~apenas o exercício inicial~~.
->
-> 🔑 estimativa de impacto · renúncia · exercício · vigência
->
-> 💡 Regra do triênio: ano da vigência + 2.
 >
 
 **Art. 4 · LC 101**
@@ -1343,7 +1551,33 @@ IV - avaliação da situação financeira e atuarial:
 
 a) dos regimes geral de previdência social e próprio dos servidores públicos e do Fundo de Amparo ao Trabalhador;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+b) dos demais fundos públicos e programas estatais de natureza atuarial;
+
+V - demonstrativo da estimativa e compensação da ==renúncia de receita== e da margem de expansão das despesas obrigatórias de caráter continuado.
+
+VI – quadro demonstrativo do cálculo da meta do ==resultado primário== de que trata o § 1º deste artigo, que evidencie os principais agregados de receitas e despesas, os resultados, comparando-os com os valores programados para o exercício em curso e os realizados nos 2 (dois) exercícios anteriores, e as estimativas para o exercício a que se refere a lei de diretrizes orçamentárias e para os subsequentes. (Incluído pela Lei Complementar nº 200, de 2023) Vigência
+
+§ 3º A lei de diretrizes orçamentárias conterá Anexo de Riscos Fiscais, onde serão avaliados os passivos contingentes e outros riscos capazes de afetar as contas públicas, informando as providências a serem tomadas, caso se concretizem.
+
+§ 4º A mensagem que encaminhar o projeto da União apresentará, em anexo específico, os objetivos das políticas monetária, creditícia e cambial, bem como os parâmetros e as projeções para seus principais agregados e variáveis, e ainda as metas de inflação, para o exercício subseqüente.
+
+§ 5º No caso da União, o ==Anexo de Metas Fiscais== do projeto de lei de diretrizes orçamentárias conterá também: (Incluído pela Lei Complementar nº 200, de 2023) Vigência
+
+I - as metas anuais para o exercício a que se referir e para os 3 (três) seguintes, com o objetivo de garantir sustentabilidade à trajetória da dívida pública; (Incluído pela Lei Complementar nº 200, de 2023) Vigência
+
+II – o marco fiscal de médio prazo, com projeções para os principais agregados fiscais que compõem os cenários de referência, distinguindo-se as despesas primárias das financeiras e as obrigatórias daquelas discricionárias; (Incluído pela Lei Complementar nº 200, de 2023) Vigência
+
+III - o efeito esperado e a compatibilidade, no período de 10 (dez) anos, do cumprimento das metas de ==resultado primário== sobre a trajetória de convergência da dívida pública, evidenciando o nível de resultados fiscais consistentes com a estabilização da Dívida Bruta do Governo Geral (DBGG) em relação ao Produto Interno Bruto (PIB); (Incluído pela Lei Complementar nº 200, de 2023) Vigência
+
+IV - os intervalos de tolerância para verificação do cumprimento das metas anuais de ==resultado primário==, convertido em valores correntes, de menos 0,25 p.p. (vinte e cinco centésimos ponto percentual) e de mais 0,25 p.p. (vinte e cinco centésimos ponto percentual) do PIB previsto no respectivo projeto de lei de diretrizes orçamentárias; (Incluído pela Lei Complementar nº 200, de 2023) Vigência
+
+V - os limites e os parâmetros orçamentários dos Poderes e órgãos autônomos compatíveis com as disposições estabelecidas na lei complementar prevista no inciso VIII do caput do art. 163 da Constituição Federal e no art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022; (Incluído pela Lei Complementar nº 200, de 2023) Vigência
+
+VI – a estimativa do impacto fiscal, quando couber, das recomendações resultantes da avaliação das políticas públicas previstas no § 16 do art. 37 da Constituição Federal. (Incluído pela Lei Complementar nº 200, de 2023) Vigência
+
+§ 6º Os Estados, o Distrito Federal e os Municípios poderão adotar, total ou parcialmente, no que couber, o disposto no § 5º deste artigo. (Incluído pela Lei Complementar nº 200, de 2023) Vigência
+
+§ 7º A lei de diretrizes orçamentárias não poderá dispor sobre a exclusão de quaisquer despesas primárias da apuração da meta de ==resultado primário== dos orçamentos fiscal e da seguridade social. (Incluído pela Lei Complementar nº 200, de 2023) Vigência Seção III — Da Lei Orçamentária Anual
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -1359,21 +1593,6 @@ a) dos regimes geral de previdência social e próprio dos servidores públicos 
 > 📌 A ==LDO== disporá sobre equilíbrio entre receitas e despesas e ==limitação de empenho==.
 >
 > 🔑 LDO · equilíbrio entre receitas e despesas · limitação de empenho · critérios e forma
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca das metas fiscais na lei de diretrizes orçamentárias, julgue o item a seguir. O Anexo de Metas Fiscais fixa metas apenas para o exercício a que se referir, vedada a projeção para os exercícios seguintes.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 4º** ▸ **§ 1º** · LC 101/2000
->
-> 📌 O Anexo de Metas Fiscais estabelece metas ==anuais== para o exercício de referência ==e para os dois seguintes==, e não ~~apenas para o exercício~~.
->
-> 🔑 Anexo de Metas Fiscais · exercício · projeção
 >
 
 **Art. 1 · LC 101**
@@ -1412,23 +1631,6 @@ III - a Tribunais de Contas estão incluídos: Tribunal de Contas da União, Tri
 > 🔑 metas de resultados · receitas e despesas · pressupostos · responsabilidade na gestão fiscal
 >
 > 💡 Metas de resultado são pressuposto da LRF.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca dos princípios e objetivos da Lei de Responsabilidade Fiscal, julgue o item a seguir. As disposições da LRF obrigam a União e os Estados, ficando os Municípios dispensados de seu cumprimento por força da autonomia municipal.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 1º** · LC 101/2000
->
-> 📌 A LRF obriga ==todos== os entes: União, Estados, Distrito Federal e ==Municípios==, e não ~~dispensa os Municípios~~ por autonomia.
->
-> 🔑 LRF · União e os Estados · Municípios · autonomia municipal
->
-> 💡 LRF vale para os três níveis da Federação.
 >
 
 **Art. 16 · LC 101**
@@ -1473,23 +1675,6 @@ II - desapropriação de imóveis urbanos a que se refere o § 3ºdo art. 182 da
 > 🪤 Pode-se achar que basta o valor final.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca da geração de despesas na LRF, julgue o item a seguir. A despesa considerada irrelevante, nos termos dispostos na lei de diretrizes orçamentárias, fica ressalvada das exigências de estimativa de impacto e de declaração do ordenador da despesa.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 16** ▸ **§ 3º** · LC 101/2000
->
-> 📌 Despesa ==irrelevante==, nos termos da LDO, fica ressalvada das exigências de estimativa de impacto e declaração do ordenador.
->
-> 🔑 despesa irrelevante · lei de diretrizes orçamentárias · estimativa de impacto · declaração do ordenador
->
-> 🪤 Quem define o que é irrelevante é a LDO.
->
-
 > **Pegadinha provável:** Pode-se achar que basta o valor final.
 
 **Art. 9 · LC 101**
@@ -1502,40 +1687,10 @@ II - desapropriação de imóveis urbanos a que se refere o § 3ºdo art. 182 da
 
 § 3º No caso de os Poderes Legislativo e Judiciário e o ==Ministério Público== não promoverem a limitação no prazo estabelecido no caput, é o Poder Executivo autorizado a limitar os valores financeiros segundo os critérios fixados pela lei de diretrizes orçamentárias. (Vide ADI 2238)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 4º Até o final dos meses de maio, setembro e fevereiro, o Ministro ou Secretário de Estado da Fazenda demonstrará e avaliará o cumprimento das metas fiscais de cada quadrimestre e a trajetória da dívida, em audiência pública na comissão referida no § 1º do art. 166 da Constituição Federal ou conjunta com as comissões temáticas do Congresso Nacional ou equivalente nas Casas Legislativas estaduais e municipais. (Redação dada pela Lei Complementar nº 200, de 2023) Vigência
 
+§ 5º No prazo de noventa dias após o encerramento de cada semestre, o Banco Central do Brasil apresentará, em reunião conjunta das comissões temáticas pertinentes do Congresso Nacional, avaliação do cumprimento dos objetivos e metas das políticas monetária, creditícia e cambial, evidenciando o impacto e o custo fiscal de suas operações e os resultados demonstrados nos balanços.
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca da limitação de empenho e da trajetória fiscal, julgue o item a seguir. As despesas destinadas ao pagamento do serviço da dívida estão sujeitas à limitação de empenho, por não constituírem obrigações constitucionais e legais do ente.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 9º** ▸ **§ 2º** · LC 101/2000
->
-> 📌 As despesas com ==serviço da dívida== são obrigações constitucionais e legais do ente e, por isso, ~~não~~ podem ser objeto de limitação de empenho.
->
-> 🔑 serviço da dívida · limitação de empenho · obrigações constitucionais
->
-> 💡 Dívida e obrigações legais: ressalvadas do contingenciamento.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca da limitação de empenho e da trajetória fiscal, julgue o item a seguir. No caso de restabelecimento, ainda que parcial, da receita prevista, a recomposição das dotações cujos empenhos foram limitados ocorre de forma proporcional às reduções efetivadas.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 9º** ▸ **§ 1º** · LC 101/2000
->
-> 📌 Restabelecida a receita, ainda que parcialmente, a ==recomposição== das dotações limitadas é ==proporcional== às reduções.
->
-> 🔑 restabelecimento · recomposição das dotações · proporcional
->
 
 **Art. 31 · LC 101**
 
@@ -1555,40 +1710,6 @@ II - obterá ==resultado primário== necessário à recondução da dívida ao l
 
 § 5º As normas deste artigo serão observadas nos casos de descumprimento dos limites da dívida mobiliária e das ==operações de crédito== internas e externas. Seção IV — Das ==Operações de Crédito== Subseção I — Da Contratação
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca dos limites para a dívida pública na LC 101, julgue o item a seguir. Para fins de verificação do atendimento do limite, a apuração do montante da dívida consolidada é efetuada ao final de cada semestre.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 31** · LC 101/2000
->
-> 📌 A dívida consolidada é apurada ao final de cada ==quadrimestre==, e não de cada ~~semestre~~.
->
-> 🔑 dívida consolidada · limite · semestre · quadrimestre
->
-> 💡 Dívida consolidada: conferência a cada quadrimestre (4 meses).
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca dos limites para a dívida pública na LC 101, julgue o item a seguir. Vencido o prazo para retorno da dívida ao limite, e enquanto perdurar o excesso, o ente fica impedido de receber transferências obrigatórias da União ou do Estado.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 31** ▸ **§ 1º** · LC 101/2000
->
-> 📌 Vencido o prazo de retorno ao limite, o ente fica impedido de realizar ==operações de crédito== (exceto refinanciamento do principal atualizado) e não de ~~receber transferências obrigatórias~~.
->
-> 🔑 prazo para retorno · excesso · transferências obrigatórias · impedido
->
-> 💡 Excesso de dívida: veda crédito e exige resultado primário; transferências voluntárias também ficam vedadas.
->
 
 **Art. 29 · LC 101**
 
@@ -1610,42 +1731,88 @@ V - refinanciamento da dívida mobiliária: emissão de títulos para pagamento 
 
 § 3º Também integram a dívida pública consolidada as ==operações de crédito== de prazo inferior a doze meses cujas receitas tenham constado do orçamento.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 4º O refinanciamento do principal da dívida mobiliária não excederá, ao término de cada exercício financeiro, o montante do final do exercício anterior, somado ao das ==operações de crédito== autorizadas no orçamento para este efeito e efetivamente realizadas, acrescido de atualização monetária. Seção II — Dos Limites da Dívida Pública e das ==Operações de Crédito==
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca dos limites para a dívida pública na LC 101, julgue o item a seguir. As operações de crédito de prazo inferior a doze meses, ainda que suas receitas tenham constado do orçamento, jamais integram a dívida pública consolidada.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 29** ▸ **§ 3º** · LC 101/2000
->
-> 📌 Operações de crédito com prazo inferior a doze meses, cujas receitas constaram do orçamento, ==integram== a dívida consolidada.
->
-> 🔑 prazo inferior a doze meses · receitas · orçamento · dívida pública consolidada
->
-> 💡 Curto prazo + receita no orçamento = entra na consolidada.
->
+**Art. 17 · LC 101**
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca dos limites para a dívida pública na LC 101, julgue o item a seguir. A dívida pública mobiliária é aquela representada por títulos emitidos exclusivamente pela União, não abrangendo os títulos emitidos por Estados e Municípios.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 29** ▸ **II** · LC 101/2000
->
-> 📌 Dívida pública ==mobiliária== é representada por títulos emitidos por União, Estados, DF e Municípios, e não ~~exclusivamente pela União~~.
->
-> 🔑 dívida pública mobiliária · títulos · União · Estados e Municípios
->
-> 💡 Mobiliária = títulos; de qualquer ente federado emissor.
->
+**Art. 17.** Considera-se obrigatória de caráter continuado a despesa corrente derivada de lei, medida provisória ou ato administrativo normativo que fixem para o ente a obrigação legal de sua execução por um período superior a dois exercícios. (Vide ADI 6357)
+
+§ 1º Os atos que criarem ou aumentarem despesa de que trata o caput deverão ser instruídos com a estimativa prevista no inciso I do art. 16 e demonstrar a origem dos recursos para seu custeio. (Vide Lei Complementar nº 176, de 2020)
+
+§ 2º Para efeito do atendimento do § 1º, o ato será acompanhado de comprovação de que a despesa criada ou aumentada não afetará as metas de resultados fiscais previstas no anexo referido no § 1º do art. 4º, devendo seus efeitos financeiros, nos períodos seguintes, ser compensados pelo aumento permanente de receita ou pela redução permanente de despesa. (Vide Lei Complementar nº 176, de 2020)
+
+§ 3º Para efeito do § 2º, considera-se aumento permanente de receita o proveniente da elevação de alíquotas, ampliação da base de cálculo, majoração ou criação de tributo ou contribuição. (Vide Lei Complementar nº 176, de 2020)
+
+§ 4º A comprovação referida no § 2º, apresentada pelo proponente, conterá as premissas e metodologia de cálculo utilizadas, sem prejuízo do exame de compatibilidade da despesa com as demais normas do plano plurianual e da lei de diretrizes orçamentárias. (Vide Lei Complementar nº 176, de 2020)
+
+§ 5º A despesa de que trata este artigo não será executada antes da implementação das medidas referidas no § 2º, as quais integrarão o instrumento que a criar ou aumentar. (Vide Lei Complementar nº 176, de 2020)
+
+§ 6º O disposto no § 1º não se aplica às despesas destinadas ao serviço da dívida nem ao reajustamento de remuneração de pessoal de que trata o inciso X do art. 37 da Constituição.
+
+§ 7º Considera-se aumento de despesa a prorrogação daquela criada por prazo determinado. Seção II — Das Despesas com Pessoal Subseção I — Definições e Limites
+
+
+**Art. 30 · LC 101**
+
+**Art. 30.** No prazo de noventa dias após a publicação desta Lei Complementar, o Presidente da República submeterá ao:
+
+I - Senado Federal: proposta de limites globais para o montante da dívida consolidada da União, Estados e Municípios, cumprindo o que estabelece o inciso VI do art. 52 da Constituição, bem como de limites e condições relativos aos incisos VII, VIII e IX do mesmo artigo;
+
+II - Congresso Nacional: projeto de lei que estabeleça limites para o montante da dívida mobiliária federal a que se refere o inciso XIV do art. 48 da Constituição, acompanhado da demonstração de sua adequação aos limites fixados para a dívida consolidada da União, atendido o disposto no inciso I do § 1º deste artigo.
+
+§ 1º As propostas referidas nos incisos I e II do caput e suas alterações conterão:
+
+I - demonstração de que os limites e condições guardam coerência com as normas estabelecidas nesta Lei Complementar e com os objetivos da política fiscal;
+
+II - estimativas do impacto da aplicação dos limites a cada uma das três esferas de governo;
+
+III - razões de eventual proposição de limites diferenciados por esfera de governo;
+
+IV - metodologia de apuração dos resultados primário e nominal.
+
+§ 2º As propostas mencionadas nos incisos I e II do caput também poderão ser apresentadas em termos de dívida líquida, evidenciando a forma e a metodologia de sua apuração.
+
+§ 3ºOs limites de que tratam os incisos I e II do caput serão fixados em percentual da receita corrente líquida para cada esfera de governo e aplicados igualmente a todos os entes da Federação que a integrem, constituindo, para cada um deles, limites máximos.
+
+§ 4º Para fins de verificação do atendimento do limite, a apuração do montante da dívida consolidada será efetuada ao final de cada quadrimestre.
+
+§ 5º No prazo previsto no art. 5º, o Presidente da República enviará ao Senado Federal ou ao Congresso Nacional, conforme o caso, proposta de manutenção ou alteração dos limites e condições previstos nos incisos I e II do caput.
+
+§ 6º Sempre que alterados os fundamentos das propostas de que trata este artigo, em razão de instabilidade econômica ou alterações nas políticas monetária ou cambial, o Presidente da República poderá encaminhar ao Senado Federal ou ao Congresso Nacional solicitação de revisão dos limites.
+
+§ 7º Os precatórios judiciais não pagos durante a execução do orçamento em que houverem sido incluídos integram a dívida consolidada, para fins de aplicação dos limites. Seção III — Da Recondução da Dívida aos Limites
+
+
+**Art. 2 · LC 101**
+
+**Art. 2º** Para os efeitos desta Lei Complementar, entende-se como:
+
+I - ente da Federação: a União, cada Estado, o Distrito Federal e cada Município;
+
+II - empresa controlada: sociedade cuja maioria do capital social com direito a voto pertença, direta ou indiretamente, a ente da Federação;
+
+III - empresa estatal dependente: empresa controlada que receba do ente controlador recursos financeiros para pagamento de despesas com pessoal ou de custeio em geral ou de capital, excluídos, no último caso, aqueles provenientes de aumento de participação acionária; (Regulamento)
+
+IV - receita corrente líquida: somatório das receitas tributárias, de contribuições, patrimoniais, industriais, agropecuárias, de serviços, transferências correntes e outras receitas também correntes, deduzidos:
+
+a) na União, os valores transferidos aos Estados, Distrito Federal e Municípios por determinação constitucional ou legal, inclusive os valores entregues aos Estados e ao Distrito Federal por meio do Fundo instituído pelo art. 159-A da Constituição, e as contribuições mencionadas na alínea “a” do inciso I e no inciso II do art. 195, e no art. 239 da Constituição; (Redação dada pela Lei Complementar nº 214, de 2025) Produção de efeitos
+
+b) nos Estados, as parcelas entregues aos Municípios por determinação constitucional;
+
+c) na União, nos Estados e nos Municípios, a contribuição dos servidores para o custeio do seu sistema de previdência e assistência social e as receitas provenientes da compensação financeira citada no § 9º do art. 201 da Constituição.
+
+§ 1º Serão computados no cálculo da receita corrente líquida os valores pagos e recebidos em decorrência da Lei Complementar nº 87, de 13 de setembro de 1996, e do fundo previsto pelo art. 60 do Ato das Disposições Constitucionais Transitórias.
+
+§ 2º Não serão considerados na receita corrente líquida do Distrito Federal e dos Estados do Amapá e de Roraima os recursos recebidos da União para atendimento das despesas de que trata o inciso V do § 1º do art. 19.
+
+§ 3º A receita corrente líquida será apurada somando-se as receitas arrecadadas no mês em referência e nos onze anteriores, excluídas as duplicidades.
+
+
+**Art. 15 · LC 101**
+
+**Art. 15.** Serão consideradas não autorizadas, irregulares e lesivas ao patrimônio público a geração de despesa ou assunção de obrigação que não atendam o disposto nos arts. 16 e 17.
+
 
 **Palavras-chave:** operações de crédito · regra de ouro · anexo de metas fiscais · limitação de empenho · renúncia de receita · despesas de capital · resultado primário · ministério público
 
@@ -1752,127 +1919,7 @@ A função ==distributiva== ajusta a distribuição de renda e riqueza, pois o m
 | Regulação da concorrência e do poder de monopólio | Alocativa |
 | Pleno emprego e estabilidade de preços | Estabilizadora |
 
-**Análise artigo por artigo**
-
-**Art. 3 · CF**
-
-**Art. 3º** Constituem objetivos fundamentais da República Federativa do Brasil:
-
-I - construir uma sociedade livre, justa e solidária;
-
-II - garantir o desenvolvimento nacional;
-
-III - erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais;
-
-IV - promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Julgue o item a seguir, acerca das funções econômicas do Estado. A função distributiva do Estado, na classificação de Musgrave, busca ajustar a distribuição de renda e de riqueza, o que se alinha ao objetivo fundamental da República de reduzir as desigualdades sociais e regionais.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 3º** ▸ **III** · CF/88
->
-> 📌 A função distributiva ajusta a ==distribuição de renda e de riqueza==, o que se alinha ao objetivo constitucional de reduzir as desigualdades sociais e regionais.
->
-> 🔑 função distributiva · Musgrave · distribuição de renda · desigualdades
->
-> 🪤 Confundir a função distributiva com a alocativa (bens públicos) ou com a estabilizadora (inflação e emprego).
->
-> 💡 Distributiva: tirar de quem tem mais e dar a quem tem menos.
->
-
-> **Pegadinha provável:** Confundir a função distributiva com a alocativa (bens públicos) ou com a estabilizadora (inflação e emprego).
-
-**Art. 153 · CF**
-
-**Art. 153.** Compete à União instituir impostos sobre: (Texto atualizado em 26/10/2026, base Normas.leg.br)
-
-I - importação de produtos estrangeiros;
-
-II - exportação, para o exterior, de produtos nacionais ou nacionalizados;
-
-III - renda e proventos de qualquer natureza;
-
-IV - produtos industrializados;
-
-V - operações de crédito, câmbio e seguro, ou relativas a títulos ou valores mobiliários;
-
-VI - propriedade territorial rural;
-
-VII - grandes fortunas, nos termos de lei complementar.
-
-VIII - produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023)
-
-§ 1º É facultado ao Poder Executivo, atendidas as condições e os limites estabelecidos em lei, alterar as alíquotas dos impostos enumerados nos incisos I, II, IV e V.
-
-§ 2º O imposto previsto no inciso III:
-
-I - será informado pelos critérios da generalidade, da universalidade e da progressividade, na forma da lei;
-
-II - (Revogado)
-
-§ 3º O imposto previsto no inciso IV:
-
-I - será seletivo, em função da essencialidade do produto;
-
-II - será não-cumulativo, compensando-se o que for devido em cada operação com o montante cobrado nas anteriores;
-
-III - não incidirá sobre produtos industrializados destinados ao exterior.
-
-IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo contribuinte do imposto, na forma da lei. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
-
-§ 4º O imposto previsto no inciso VI do capu t: (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
-
-(…) trecho; veja o artigo completo no ⚖️ da questão.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> Na classificação de Musgrave para as funções econômicas do Estado, a função distributiva é exercida, por exemplo, por meio de
->
-> - A) imposto de renda progressivo e transferências de renda.
->
-> - B) provisão de bens públicos puros, como a iluminação das vias.
->
-> - C) regulação de monopólios naturais.
->
-> - D) operações de mercado aberto para controle da inflação.
->
-> - E) política fiscal anticíclica em períodos de recessão.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 153** ▸ **§ 2º** ▸ **I** · CF/88
->
-> 📌 A função distributiva se vale de ==imposto de renda progressivo== e de transferências de renda, e não ~~de bens públicos, regulação ou política monetária~~.
->
-> 🔑 função distributiva · imposto progressivo · transferências de renda · Musgrave
->
-> 🪤 Tomar bens públicos e regulação (alocativa) ou mercado aberto e política anticíclica (estabilizadora) por instrumentos distributivos.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a provisão de bens públicos puros é função alocativa.
->
-> - Letra C: Errada; regular monopólios naturais corrige falha de mercado, o que é função alocativa.
->
-> - Letra D: Errada; operações de mercado aberto são política monetária, ligada à função estabilizadora.
->
-> - Letra E: Errada; política fiscal anticíclica em recessão é função estabilizadora.
->
-> 💡 Progressividade e transferências: distribuir renda.
->
-
-> **Pegadinha provável:** Tomar bens públicos e regulação (alocativa) ou mercado aberto e política anticíclica (estabilizadora) por instrumentos distributivos.
-
-**Palavras-chave:** função distributiva · distribuição de renda · transferências · musgrave · infraestrutura de transportes · desenvolvimento regional · investimentos públicos · elevado nível de emprego
+**Palavras-chave:** função distributiva · distribuição de renda · transferências · tributação progressiva · infraestrutura de transportes · desenvolvimento regional · investimentos públicos · elevado nível de emprego
 
 **O que a banca cobra**
 
@@ -1884,8 +1931,8 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo cont
 - Função redistributiva busca ajustar a distribuição de renda, como tributação maior sobre supérfluos e menor sobre cesta básica, e não política cambial, monetária ou de estabilização.
 - A função distributiva existe porque o mercado não gera, por si, uma distribuição de renda justa ou equitativa, exigindo ajustes do Estado.
 - A função distributiva ajusta a distribuição de renda e riqueza por tributação progressiva e transferências.
-- A função distributiva ajusta a distribuição de renda e de riqueza, o que se alinha ao objetivo constitucional de reduzir as desigualdades sociais e regionais.
-- A função distributiva se vale de imposto de renda progressivo e de transferências de renda, e não de bens públicos, regulação ou política monetária.
+- Na função distributiva, o governo ajusta a distribuição de renda por meio de tributação progressiva e gastos públicos direcionados.
+- Há tributação progressiva quando o ônus tributário recai mais fortemente sobre as camadas de renda mais alta.
 
 > Macete: Estabilização = emprego, preços e crescimento. Distribuição = renda. Distributiva = tirar de quem tem mais e dar a quem tem menos.
 
@@ -1988,23 +2035,6 @@ A receita pública classifica-se em duas categorias econômicas: ==Receitas Corr
 > 🔑 conversão · espécie · bens e direitos · receita de capital
 >
 > 💡 Vendeu patrimônio = capital.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca da classificação das receitas públicas, julgue o item a seguir. Por categoria econômica, a receita orçamentária classifica-se em receitas correntes e receitas de capital.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 11** · Lei 4.320/1964
->
-> 📌 Por categoria econômica, receitas são ==correntes== e de ==capital==.
->
-> 🔑 categoria econômica · receitas correntes · receitas de capital
->
-> 💡 Duas categorias: corrente e capital.
 >
 
 **Art. 9 · Lei 4.320**
