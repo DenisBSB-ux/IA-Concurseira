@@ -161,6 +161,7 @@ def sem_erros(res):      # apostila enxuta: tira da resolução o bloco "⚠️ 
     return out
 def secao(rot, qs, kart, tx, cap=1100, npts=8):
     cont = collections.Counter(a for q in qs for a in q['arts'])
+    if ENXUTO: cap = 10 ** 6      # apostila enxuta (usuário, 31/12/2026): o texto de cada artigo citado sai inteiro, sem o corte "(…) trecho"
     lei = []; usados = 0; ad = []
     for (sg, n), _ in cont.most_common(None if ENXUTO else kart):      # apostila enxuta: TODO artigo citado pelas questões aparece (os 5 mais cobrados completos, os demais em uma linha)
         linhas = tx.get(f'{sg}|{n}')
@@ -179,7 +180,9 @@ def secao(rot, qs, kart, tx, cap=1100, npts=8):
     completos = 0
     for ia_, (sg, n, ls) in enumerate(ad):      # análise artigo por artigo (estrutura das apostilas antigas): texto + 2 questões "como já foi cobrado" + pegadinha provável
         if ENXUTO and (ls is None or completos >= ARTS_COMPLETOS):      # apostila enxuta (usuário, 31/12/2026): do 6º artigo em diante (ou sem texto carregado) só uma linha (nº, norma e início do texto), sem questão
-            if ls is None: ls = ['(texto da norma não carregado no site)']
+            if ls is not None:      # artigo citado fora dos 5 mais cobrados: texto inteiro, sem questão
+                artigos.append(dict(rot=f'Art. {n}', sg=sg, linhas=[destacar(l, chaves) for l in ls], cobradas=[], peg='')); continue
+            ls = ['(texto da norma não carregado no site)']
             ncob = sum(1 for q in qs if (sg, n) in q['arts']); curta = re.sub(r'\s+', ' ', re.sub(r'==|\*\*', '', ' '.join([re.sub(r'^Art(?:igo|\.)?\s*[\w\-º\.]+?\.?(?:\s|$)', '', ls[0], flags=re.I)] + [x.lstrip('• ') for x in ls[1:3]]))).strip()
             artigos.append(dict(rot=f'Art. {n}', sg=sg, curto=True, ncob=ncob, linhas=[curta[:150] + ('…' if len(curta) > 150 else '')], cobradas=[], peg='')); continue
         cand = [q for q in qs if (sg, n) in q['arts']]

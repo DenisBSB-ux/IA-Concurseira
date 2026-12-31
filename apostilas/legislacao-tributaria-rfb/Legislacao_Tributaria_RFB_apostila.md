@@ -53,7 +53,25 @@ a) patrimônio, renda ou serviços, uns dos outros;
 
 b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes; (Redação dada pela Emenda Constitucional nº 132, de 2023)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos trabalhadores, das instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei;
+
+d) livros, jornais, periódicos e o papel destinado a sua impressão.
+
+e) fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores brasileiros e/ou obras em geral interpretadas por artistas brasileiros bem como os suportes materiais ou arquivos digitais que os contenham, salvo na etapa de replicação industrial de mídias ópticas de leitura a laser. (Incluída pela Emenda Constitucional nº 75, de 15.10.2013)
+
+§ 1º A vedação do inciso III, b, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, IV e V; e 154, II; e a vedação do inciso III, c, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, III e V; e 154, II, nem à fixação da base de cálculo dos impostos previstos nos arts. 155, III, e 156, I. (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
+
+§ 2º A vedação do inciso VI, "a", é extensiva às autarquias e às fundações instituídas e mantidas pelo poder público e à empresa pública prestadora de serviço postal, no que se refere ao patrimônio, à renda e aos serviços vinculados a suas finalidades essenciais ou às delas decorrentes. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+§ 3º - As vedações do inciso VI, "a", e do parágrafo anterior não se aplicam ao patrimônio, à renda e aos serviços, relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário, nem exonera o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel.
+
+§ 4º - As vedações expressas no inciso VI, alíneas "b" e "c", compreendem somente o patrimônio, a renda e os serviços, relacionados com as finalidades essenciais das entidades nelas mencionadas.
+
+§ 5º - A lei determinará medidas para que os consumidores sejam esclarecidos acerca dos impostos que incidam sobre mercadorias e serviços.
+
+§ 6º Qualquer subsídio ou isenção, redução de base de cálculo, concessão de crédito presumido, anistia ou remissão, relativos a impostos, taxas ou contribuições, só poderá ser concedido mediante lei específica, federal, estadual ou municipal, que regule exclusivamente as matérias acima enumeradas ou o correspondente tributo ou contribuição, sem prejuízo do disposto no art. 155, § 2.º, XII, g. (Redação dada pela Emenda Constitucional nº 3, de 1993)
+
+§ 7º A lei poderá atribuir a sujeito passivo de obrigação tributária a condição de responsável pelo pagamento de imposto ou contribuição, cujo fato gerador deva ocorrer posteriormente, assegurada a imediata e preferencial restituição da quantia paga, caso não se realize o fato gerador presumido. (Incluído pela Emenda Constitucional nº 3, de 1993)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -127,7 +145,33 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo cont
 
 § 4º O imposto previsto no inciso VI do capu t: (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - será progressivo e terá suas alíquotas fixadas de forma a desestimular a manutenção de propriedades improdutivas; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+II - não incidirá sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que não possua outro imóvel; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+III - será fiscalizado e cobrado pelos Municípios que assim optarem, na forma da lei, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Regulamento)
+
+§ 5º O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, sujeita-se exclusivamente à incidência do imposto de que trata o inciso V do "caput" deste artigo, devido na operação de origem; a alíquota mínima será de um por cento, assegurada a transferência do montante da arrecadação nos seguintes termos: (Vide Emenda Constitucional nº 3, de 1993)
+
+I - trinta por cento para o Estado, o Distrito Federal ou o Território, conforme a origem;
+
+II - setenta por cento para o Município de origem.
+
+§ 6º O imposto previsto no inciso VIII do caput deste artigo: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+I - não incidirá sobre as exportações nem sobre as operações com energia elétrica e com telecomunicações; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+II - incidirá uma única vez sobre o bem ou serviço; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+III - não integrará sua própria base de cálculo; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+IV - integrará a base de cálculo dos tributos previstos nos arts. 155, II, 156, III, 156-A e 195, V; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+V - poderá ter o mesmo fato gerador e base de cálculo de outros tributos; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+VI - terá suas alíquotas fixadas em lei ordinária, podendo ser específicas, por unidade de medida adotada, ou ad valorem ; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+VII - na extração, o imposto será cobrado independentemente da destinação, caso em que a alíquota máxima corresponderá a 1% (um por cento) do valor de mercado do produto. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -679,7 +723,43 @@ VII - os rendimentos recebidos no exterior, transferidos ou não para o País, d
 
 VIII - as importâncias relativas a multas ou vantagens recebidas de pessoa física na hipótese de rescisão de contrato, ressalvado o disposto na alínea “c” do inciso III do caput do art. 35 ;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+IX - as multas ou quaisquer outras vantagens recebidas de pessoa jurídica, ainda que a título de indenização, em decorrência de rescisão de contrato, ressalvado o disposto na alínea “c” do inciso III do caput do art. 35 ;
+
+X - os rendimentos derivados de atividades ou de transações ilícitas ou percebidos com infração à lei, independentemente das sanções cabíveis;
+
+XI - os interesses e quaisquer outros rendimentos de partes beneficiárias ou de fundador e de outros títulos semelhantes;
+
+XII - o valor do resgate dos títulos a que se refere o inciso XI, quando recebidos gratuitamente;
+
+XIII - as quantias correspondentes ao ==acréscimo patrimonial== da pessoa física, apurado mensalmente, quando esse acréscimo não for justificado pelos rendimentos tributáveis, não tributáveis, tributados exclusivamente na fonte ou objeto de tributação definitiva;
+
+XIV - os valores creditados em conta de depósito ou de investimento mantida junto a instituição financeira, em relação aos quais o titular, pessoa física ou jurídica, regularmente intimado, não comprove, por meio de documentação hábil e idônea, a origem dos recursos utilizados nessas operações;
+
+XV - os juros compensatórios ou moratórios de qualquer natureza, inclusive aqueles que resultarem de sentença, e quaisquer outras indenizações por atraso de pagamento, exceto aqueles correspondentes a rendimentos isentos ou não tributáveis;
+
+XVI - o salário-educação;
+
+XVII - os juros e quaisquer interesses produzidos pelo capital aplicado, ainda que resultante de rendimentos não tributáveis ou isentos;
+
+XVIII - o valor do laudêmio recebido;
+
+XIX - os juros determinados de acordo com o disposto no art. 22 da Lei nº 9.430, de 1996 , na forma estabelecida no art. 249;
+
+XX - a parcela dos rendimentos correspondentes a dividendos e lucros apurados a partir de 1º de janeiro de 1996 distribuídos a sócio ou acionista ou a titular de pessoa jurídica submetida ao regime de tributação com base no lucro presumido ou arbitrado que exceder ao valor calculado de acordo com o regime de tributação e para o qual não haja demonstração, por meio de escrituração contábil feita com observância à lei comercial, de que o lucro efetivo é maior do que o calculado de acordo com o regime de tributação ( Lei nº 7.713, de 1988, art. 3º, § 4º ; e Lei nº 9.249, de 1995, art. 10 );
+
+XXI - os rendimentos recebidos em decorrência de cobertura por sobrevivência em apólices de seguros de vida ( Medida Provisória nº 2.158-35, de 2001, art. 63, caput ); e
+
+XXII - os rendimentos auferidos no resgate de valores acumulados em provisões técnicas referentes a coberturas por sobrevivência de seguros de vida ( Medida Provisória nº 2.158-35, de 2001, art. 63, § 1º ).
+
+§ 1º Na hipótese prevista no inciso XIII do caput , o valor apurado será acrescido ao valor dos rendimentos tributáveis na declaração de ajuste anual e será submetido à aplicação das alíquotas constantes da tabela progressiva anual de que trata o art. 79 .
+
+§ 2º Os prêmios pagos poderão ser deduzidos dos rendimentos e dos valores recebidos na forma estabelecida nos incisos XXI e XXII do caput ( Medida Provisória nº 2.158-35, de 2001, art. 63, caput, e § 2º ).
+
+§ 3º Na hipótese de recebimento parcelado dos valores e dos rendimentos a que se referem os incisos XXI e XXII do caput , sob a forma de renda ou de resgate parcial, a dedução do prêmio será proporcional ao valor recebido ( Medida Provisória nº 2.158-35, de 2001, art. 63, § 3º ).
+
+Seção VI
+
+Dos rendimentos recebidos acumuladamente
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -823,7 +903,69 @@ VII - os seguros recebidos de entidades de previdência privada decorrentes de m
 
 VIII - as contribuições pagas pelos empregadores relativas a programas de previdência privada em favor de seus empregados e dirigentes;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+IX - os valores resgatados dos Planos de Poupança e Investimento - PAIT, de que trata o Decreto-Lei nº 2.292, de 21 de novembro de 1986, relativamente à parcela correspondente às contribuições efetuadas pelo participante; Vigência encerrada
+
+X - as contribuições empresariais a Plano de Poupança e Investimento - PAIT, a que se refere o art. 5º, § 2º, do Decreto-Lei nº 2.292, de 21 de novembro de 1986; Vigência encerrada
+
+XI - o pecúlio recebido pelos aposentados que voltam a trabalhar em atividade sujeita ao regime previdenciário, quando dela se afastarem, e pelos trabalhadores que ingressarem nesse regime após completarem sessenta anos de idade, pago pelo Instituto Nacional de Previdência Social ao segurado ou a seus dependentes, após sua morte, nos termos do art. 1º da Lei nº 6.243, de 24 de setembro de 1975;
+
+XII - as pensões e os proventos concedidos de acordo com os Decretos-Leis, nºs 8.794 e 8.795, de 23 de janeiro de 1946, e Lei nº 2.579, de 23 de agosto de 1955, e art. 30 da Lei nº 4.242, de 17 de julho de 1963, em decorrência de reforma ou falecimento de ex-combatente da Força Expedicionária Brasileira;
+
+XIII - capital das apólices de seguro ou pecúlio pago por morte do segurado, bem como os prêmios de seguro restituídos em qualquer caso, inclusive no de renúncia do contrato;
+
+XIV – os proventos de ==aposentadoria== ou reforma motivada por acidente em serviço e os percebidos pelos portadores de moléstia profissional, tuberculose ativa, alienação mental, esclerose múltipla, neoplasia maligna, cegueira, hanseníase, paralisia irreversível e incapacitante, cardiopatia grave, doença de Parkinson, espondiloartrose anquilosante, nefropatia grave, hepatopatia grave, estados avançados da doença de Paget (osteíte deformante), contaminação por radiação, síndrome da imunodeficiência adquirida, com base em conclusão da medicina especializada, mesmo que a doença tenha sido contraída depois da ==aposentadoria== ou reforma; (Redação dada pela Lei nº 11.052, de 2004) (Vide Lei nº 13.105, de 2015) (Vigência) (Vide ADIN 6025)
+
+XV - os rendimentos provenientes de ==aposentadoria== e pensão, de transferência para a reserva remunerada ou de reforma pagos pela Previdência Social da União, dos Estados, do Distrito Federal e dos Municípios, por qualquer pessoa jurídica de direito público interno ou por entidade de previdência privada, a partir do mês em que o contribuinte completar 65 (sessenta e cinco) anos de idade, sem prejuízo da parcela isenta prevista na tabela de incidência mensal do imposto, até o valor de: (Redação dada pela Lei nº 11.482, de 2007)
+
+a) R$ 1.313,69 (mil, trezentos e treze reais e sessenta e nove centavos), por mês, para o ano-calendário de 2007; (Incluído pela Lei nº 11.482, de 2007)
+
+b) R$ 1.372,81 (mil, trezentos e setenta e dois reais e oitenta e um centavos), por mês, para o ano-calendário de 2008; (Incluído pela Lei nº 11.482, de 2007)
+
+c) R$ 1.434,59 (mil, quatrocentos e trinta e quatro reais e cinqüenta e nove centavos), por mês, para o ano-calendário de 2009; (Incluído pela Lei nº 11.482, de 2007)
+
+d) R$ 1.499,15 (mil, quatrocentos e noventa e nove reais e quinze centavos), por mês, para o ano-calendário de 2010; (Redação dada pela Lei nº 12.469, de 2011)
+
+e) R$ 1.566,61 (mil, quinhentos e sessenta e seis reais e sessenta e um centavos), por mês, para o ano-calendário de 2011; (Incluída pela Lei nº 12.469, de 2011)
+
+f) R$ 1.637,11 (mil, seiscentos e trinta e sete reais e onze centavos), por mês, para o ano-calendário de 2012; (Incluída pela Lei nº 12.469, de 2011)
+
+g) R$ 1.710,78 (mil, setecentos e dez reais e setenta e oito centavos), por mês, para o ano-calendário de 2013; (Incluída pela Lei nº 12.469, de 2011)
+
+h) R$ 1.787,77 (mil, setecentos e oitenta e sete reais e setenta e sete centavos), por mês, a partir do ano-calendário de 2014. (Incluída pela Lei nº 12.469, de 2011)
+
+Vigência encerrada
+
+h) R$ 1.787,77 (mil, setecentos e oitenta e sete reais e setenta e sete centavos), por mês, para o ano-calendário de 2014 e nos meses de janeiro a março do ano-calendário de 2015; e (Redação dada pela Medida Provisória nº 670, de 2015)
+
+h) R$ 1.787,77 (mil, setecentos e oitenta e sete reais e setenta e sete centavos), por mês, para o ano-calendário de 2014 e nos meses de janeiro a março do ano-calendário de 2015; e (Redação dada pela Lei nº 13.149, de 2015)
+
+i) R$ 1.903,98 (mil, novecentos e três reais e noventa e oito centavos), por mês, a partir do mês de abril do ano-calendário de 2015; (Redação dada pela Medida Provisória nº 670, de 2015)
+
+i) R$ 1.903,98 (mil, novecentos e três reais e noventa e oito centavos), por mês, a partir do mês de abril do ano-calendário de 2015; (Redação dada pela Lei nº 13.149, de 2015)
+
+XVI - o valor dos bens adquiridos por doação ou herança;
+
+XVII - os valores decorrentes de aumento de capital:
+
+a) mediante a incorporação de reservas ou lucros que tenham sido tributados na forma do art. 36 desta Lei;
+
+b) efetuado com observância do disposto no art. 63 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977, relativamente aos lucros apurados em períodos-base encerrados anteriormente à vigência desta Lei;
+
+XVIII - a correção monetária de investimentos, calculada aos mesmos índices aprovados para os Bônus do Tesouro Nacional - BTN, e desde que seu pagamento ou crédito ocorra em intervalos não inferiores a trinta dias; (Redação dada pela Lei nº 7.799, de 1989)
+
+XIX - a diferença entre o valor de aplicação e o de resgate de quotas de fundos de aplicações de curto prazo;
+
+XX - ajuda de custo destinada a atender às despesas com transporte, frete e locomoção do beneficiado e seus familiares, em caso de remoção de um município para outro, sujeita à comprovação posterior pelo contribuinte.
+
+XXI - os valores recebidos a título de pensão quando o beneficiário desse rendimento for portador das doenças relacionadas no inciso XIV deste artigo, exceto as decorrentes de moléstia profissional, com base em conclusão da medicina especializada, mesmo que a doença tenha sido contraída após a concessão da pensão. (Incluído pela Lei nº 8.541, de 1992) (Vide Lei 9.250, de 1995)
+
+XXII - os valores pagos em espécie pelos Estados, Distrito Federal e Municípios, relativos ao Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS e ao Imposto sobre Serviços de Qualquer Natureza - ISS, no âmbito de programas de concessão de crédito voltados ao estímulo à solicitação de documento fiscal na aquisição de mercadorias e serviços. (Incluído pela Lei nº 11.945, de 2009). (Produção de efeitos).
+
+XXIII - o valor recebido a título de vale-cultura. (Incluído pela Lei nº 12.761, de 2012)
+
+Vigência encerrada
+
+Parágrafo único. O disposto no inciso XXII do caput deste artigo não se aplica aos prêmios recebidos por meio de sorteios, em espécie, bens ou serviços, no âmbito dos referidos programas. (Incluído pela Lei nº 11.945, de 2009) (Produção de efeitos)
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -863,7 +1005,9 @@ VIII - as contribuições pagas pelos empregadores relativas a programas de prev
 
 § 7º O valor da contribuição para a seguridade social - COFINS, a ser retido, será determinado mediante a aplicação da alíquota respectiva sobre o montante a ser pago. (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 8º O valor da contribuição para o PIS/PASEP, a ser retido, será determinado mediante a aplicação da alíquota respectiva sobre o montante a ser pago. (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+
+§ 9o Até 31 de dezembro de 2017, fica dispensada a retenção dos tributos na fonte de que trata o caput sobre os pagamentos efetuados por órgãos ou entidades da administração pública federal, mediante a utilização do Cartão de Pagamento do Governo Federal - CPGF, no caso de compra de passagens aéreas diretamente das companhias aéreas prestadoras de serviços de transporte aéreo. (Incluído pela Lei nº 13.043, de 2014)
 
 
 > **Como já foi cobrado — CEBRASPE / 2024**
@@ -903,7 +1047,7 @@ c) em relação aos rendimentos a que se referem os arts. 9° e 10 da Lei n° 7.
 
 § 3° As deduções de que trata este artigo não poderão exceder à receita mensal da respectiva atividade, permitido o cômputo do excesso de deduções nos meses seguintes, até dezembro, mas o excedente de deduções, porventura existente no final do ano-base, não será transposto para o ano seguinte.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 4° Sem prejuízo do disposto no art. 11 da Lei n° 7.713, de 1988, e na Lei n° 7.975, de 26 de dezembro de 1989, as deduções de que tratam os incisos I a III deste artigo somente serão admitidas em relação aos pagamentos efetuados a partir de 1° de janeiro de 1991.
 
 
 > **Como já foi cobrado — FGV / 2025**
@@ -1162,7 +1306,59 @@ b) 2% (dois por cento) para as empresas em cuja atividade preponderante esse ris
 
 c) 3% (três por cento) para as empresas em cuja atividade preponderante esse risco seja considerado grave.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+III - vinte por cento sobre o total das remunerações pagas ou creditadas a qualquer título, no decorrer do mês, aos segurados contribuintes individuais que lhe prestem serviços; (Inciso com redação dada pela Lei nº 9.876, de 26/11/1999)
+
+IV - quinze por cento sobre o valor bruto da nota fiscal ou fatura de prestação de serviços, relativamente a serviços que lhe são prestados por cooperados por intermédio de cooperativas de trabalho. (Inciso acrescido pela Lei nº 9.876, de 26/11/1999, e com execução suspensa pelo Senado Federal, na forma do art. 52, X da Constituição Federal, pela Resolução nº 10, de 30/3/2016)
+
+§ 1º No caso de bancos comerciais, bancos de investimentos, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, sociedades corretoras, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização, agentes autônomos de seguros privados e de crédito e entidades de previdência privada abertas e fechadas, além das contribuições referidas neste artigo e no art. 23, é devida a contribuição adicional de dois vírgula cinco por cento sobre a base de cálculo definida nos incisos I e III deste artigo. (Parágrafo com redação dada pela Lei nº 9.876, de 26/11/1999)
+
+§ 2º Não integram a remuneração as parcelas de que trata o § 9º do art. 28.
+
+§ 3º O Ministério do Trabalho e da Previdência Social poderá alterar, com base nas estatísticas de acidentes do trabalho, apuradas em inspeção, o enquadramento de empresas para efeito da contribuição a que se refere o inciso II deste artigo, a fim de estimular investimentos em prevenção de acidentes.
+
+§ 4º O Poder Executivo estabelecerá, na forma da lei, ouvido o Conselho Nacional da Seguridade Social, mecanismos de estímulo às empresas que se utilizem de empregados portadores de deficiências física, sensorial e/ou mental com desvio do padrão médio.
+
+§ 5º (Parágrafo acrescido pela Lei nº 8.540, de 22/12/1992 e revogado pela Lei nº 10.256, de 9/7/2001)
+
+§ 6º A contribuição empresarial da associação desportiva que mantém equipe de futebol profissional destinada à Seguridade Social, em substituição à prevista nos incisos I e II deste artigo, corresponde a cinco por cento da receita bruta, decorrente dos espetáculos desportivos de que participem em todo território nacional em qualquer modalidade desportiva, inclusive jogos internacionais, e de qualquer forma de patrocínio, licenciamento de uso de marcas e símbolos, publicidade, propaganda e de transmissão de espetáculos desportivos. (Parágrafo acrescido pela Lei nº 9.528, de 10/12/1997)
+
+§ 7º Caberá à entidade promotora do espetáculo a responsabilidade de efetuar o desconto de cinco por cento da receita bruta decorrente dos espetáculos desportivos e o respectivo recolhimento ao Instituto Nacional do Seguro Social, no prazo de até dois dias úteis após a realização do evento. (Parágrafo acrescido pela Lei nº 9.528, de 10/12/1997)
+
+§ 8º Caberá à associação desportiva que mantém equipe de futebol profissional informar à entidade promotora do espetáculo desportivo todas as receitas auferidas no evento, discriminando-as detalhadamente. (Parágrafo acrescido pela Lei nº 9.528, de 10/12/1997)
+
+§ 9º No caso de a associação desportiva que mantém equipe de futebol profissional receber recursos de empresa ou entidade, a título de patrocínio, licenciamento de uso de marcas e símbolos, publicidade, propaganda e transmissão de espetáculos, esta última ficará com a responsabilidade de reter e recolher o percentual de cinco por cento da receita bruta decorrente do evento, inadmitida qualquer dedução, no prazo estabelecido na alínea b, inciso I, do art. 30 desta Lei. (Parágrafo acrescido pela Lei nº 9.528, de 10/12/1997)
+
+§ 10. Não se aplica o disposto nos §§ 6º ao 9º às demais associações desportivas, que devem contribuir na forma dos incisos I e II deste artigo e do art. 23 desta Lei. (Parágrafo acrescido pela Lei nº 9.528, de 10/12/1997)
+
+§ 11. O disposto nos §§ 6º ao 9º deste artigo aplica-se à associação desportiva que mantenha equipe de futebol profissional e atividade econômica organizada para a produção e circulação de bens e serviços e que se organize regularmente, segundo um dos tipos regulados nos arts. 1.039 a 1.092 da Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil. (Parágrafo acrescido pela Lei nº 9.711, de 20/11/1998 e com nova redação dada pela Lei nº 11.345, de 14/9/2006)
+
+§ 11-A. O disposto no § 11 deste artigo aplica-se apenas às atividades diretamente relacionadas com a manutenção e administração de equipe profissional de futebol, não se estendendo às outras atividades econômicas exercidas pelas referidas sociedades empresariais beneficiárias. (Parágrafo acrescido pela Lei nº 11.505, de 18/7/2007)
+
+§ 12. (VETADO na Lei nº 10.170, de 29/12/2000)
+
+§ 13. Não se considera como remuneração direta ou indireta, para os efeitos desta Lei, os valores despendidos pelas entidades religiosas e instituições de ensino vocacional com ministro de confissão religiosa, membros de instituto de vida consagrada, de congregação ou de ordem religiosa em face do seu mister religioso ou para sua subsistência desde que fornecidos em condições que independam da natureza e da quantidade do trabalho executado. (Parágrafo acrescido pela Lei nº 10.170, de 29/12/2000)
+
+§ 14. Para efeito de interpretação do § 13 deste artigo:
+
+I - os critérios informadores dos valores despendidos pelas entidades religiosas e instituições de ensino vocacional aos ministros de confissão religiosa, membros de vida consagrada, de congregação ou de ordem religiosa não são taxativos e sim exemplificativos;
+
+II - os valores despendidos, ainda que pagos de forma e montante diferenciados, em pecúnia ou a título de ajuda de custo de moradia, transporte, formação educacional, vinculados exclusivamente à atividade religiosa não configuram remuneração direta ou indireta. (Parágrafo acrescido pela Lei nº 13.137, de 19/6/2015)
+
+§ 15. Na contratação de serviços de transporte rodoviário de carga ou de passageiro, de serviços prestados com a utilização de trator, máquina de terraplenagem, colheitadeira e assemelhados, a base de cálculo da contribuição da empresa corresponde a 20% (vinte por cento) do valor da nota fiscal, fatura ou recibo, quando esses serviços forem prestados por condutor autônomo de veículo rodoviário, auxiliar de condutor autônomo de veículo rodoviário, bem como por operador de máquinas. (Parágrafo acrescido pela Lei nº 13.202, de 8/12/2015)
+
+§ 16. Conforme previsto nos arts. 106 e 110 da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), o disposto no § 14 deste artigo aplica-se aos fatos geradores anteriores à data de vigência da Lei nº 13.137, de 19 de junho de 2015, consideradas nulas as autuações emitidas em desrespeito ao previsto no respectivo diploma legal. (Parágrafo acrescido pela Lei nº 14.057, de 11/9/2020)
+
+§ 17. A alíquota da contribuição prevista no inciso I do caput deste artigo, para os Municípios enquadrados nos coeficientes inferiores a 4,0 (quatro inteiros) da tabela de faixas de habitantes do § 2º do art. 91 da Lei nº 5.172, de 25 de outubro de 1966, será de:
+
+I - 8% (oito por cento) até 31 de dezembro de 2024;
+
+II - 12% (doze por cento) em 2025;
+
+III - 16% (dezesseis por cento) em 2026; e
+
+IV - 20% (vinte por cento) a partir de 1º de janeiro de 2027. (Parágrafo acrescido pela Lei nº 14.784, de 27/12/2023, e com redação dada pela Lei nº 14.973, de 16/9/2024)
+
+§ 18. Para fins de aproveitamento das alíquotas reduzidas de que trata o § 17, o Município deverá estar em situação de regularidade quanto ao disposto no art. 60 da Lei nº 9.069, de 29 de junho de 1995. (Parágrafo acrescido pela Lei nº 14.973, de 16/9/2024)
 
 
 > **Como já foi cobrado — FGV / 2022**
@@ -1216,7 +1412,9 @@ c) 3% (três por cento) para as empresas em cuja atividade preponderante esse ri
 
 § 7º O valor da contribuição para a seguridade social - COFINS, a ser retido, será determinado mediante a aplicação da alíquota respectiva sobre o montante a ser pago. (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 8º O valor da contribuição para o PIS/PASEP, a ser retido, será determinado mediante a aplicação da alíquota respectiva sobre o montante a ser pago. (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+
+§ 9o Até 31 de dezembro de 2017, fica dispensada a retenção dos tributos na fonte de que trata o caput sobre os pagamentos efetuados por órgãos ou entidades da administração pública federal, mediante a utilização do Cartão de Pagamento do Governo Federal - CPGF, no caso de compra de passagens aéreas diretamente das companhias aéreas prestadoras de serviços de transporte aéreo. (Incluído pela Lei nº 13.043, de 2014)
 
 
 > **Como já foi cobrado — CEBRASPE / 2024**
@@ -1389,7 +1587,25 @@ I - médico, engenheiro, advogado, dentista, veterinário, professor, economista
 
 II - profissões, ocupações e prestação de serviços não comerciais ( Decreto-Lei nº 5.844, de 1943, art. 6º, caput, alínea “b” );
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+III - agentes, representantes e outras pessoas sem vínculo empregatício que, ao tomar parte em atos de comércio, não os pratiquem, todavia, por conta própria ( Decreto-Lei nº 5.844, de 1943, art. 6º, caput, alínea “c” );
+
+IV - serventuários da Justiça, como tabeliães, notários, oficiais públicos, entre outros ( Decreto-Lei nº 5.844, de 1943, art. 6º, caput, alínea “d” );
+
+V - corretores, leiloeiros e despachantes, seus prepostos e seus adjuntos ( Decreto-Lei nº 5.844, de 1943, art. 6º, caput, alínea “e” );
+
+VI - exploração individual de contratos de empreitada unicamente de lavor, de qualquer natureza, quer se trate de trabalhos arquitetônicos, topográficos, terraplenagem, construções de alvenaria e outras congêneres, quer de serviços de utilidade pública, tanto de estudos como de construções ( Decreto-Lei nº 5.844, de 1943, art. 6º, caput, alínea “f” ); e
+
+VII - exploração de obras artísticas, didáticas, científicas, urbanísticas, projetos técnicos de construção, instalações ou equipamentos, exceto quando não explorados diretamente pelo autor ou pelo criador do bem ou da obra ( Decreto-Lei nº 5.844, de 1943, art. 6º, caput, alínea “g” ; e Lei nº 10.406, de 2002 - Código Civil, art. 966, parágrafo único ).
+
+Seção II
+
+Das empresas individuais imobiliárias
+
+Subseção I
+
+Da caracterização
+
+Incorporação e loteamento
 
 
 > **Como já foi cobrado — FGV / 2023**
@@ -1443,7 +1659,69 @@ VII - os seguros recebidos de entidades de previdência privada decorrentes de m
 
 VIII - as contribuições pagas pelos empregadores relativas a programas de previdência privada em favor de seus empregados e dirigentes;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+IX - os valores resgatados dos Planos de Poupança e Investimento - PAIT, de que trata o Decreto-Lei nº 2.292, de 21 de novembro de 1986, relativamente à parcela correspondente às contribuições efetuadas pelo participante; Vigência encerrada
+
+X - as contribuições empresariais a Plano de Poupança e Investimento - PAIT, a que se refere o art. 5º, § 2º, do Decreto-Lei nº 2.292, de 21 de novembro de 1986; Vigência encerrada
+
+XI - o pecúlio recebido pelos aposentados que voltam a trabalhar em atividade sujeita ao regime previdenciário, quando dela se afastarem, e pelos trabalhadores que ingressarem nesse regime após completarem sessenta anos de idade, pago pelo Instituto Nacional de Previdência Social ao segurado ou a seus dependentes, após sua morte, nos termos do art. 1º da Lei nº 6.243, de 24 de setembro de 1975;
+
+XII - as pensões e os proventos concedidos de acordo com os Decretos-Leis, nºs 8.794 e 8.795, de 23 de janeiro de 1946, e Lei nº 2.579, de 23 de agosto de 1955, e art. 30 da Lei nº 4.242, de 17 de julho de 1963, em decorrência de reforma ou falecimento de ex-combatente da Força Expedicionária Brasileira;
+
+XIII - capital das apólices de seguro ou pecúlio pago por morte do segurado, bem como os prêmios de seguro restituídos em qualquer caso, inclusive no de renúncia do contrato;
+
+XIV – os proventos de aposentadoria ou reforma motivada por acidente em serviço e os percebidos pelos portadores de moléstia profissional, tuberculose ativa, alienação mental, esclerose múltipla, neoplasia maligna, cegueira, hanseníase, paralisia irreversível e incapacitante, cardiopatia grave, doença de Parkinson, espondiloartrose anquilosante, nefropatia grave, hepatopatia grave, estados avançados da doença de Paget (osteíte deformante), contaminação por radiação, síndrome da imunodeficiência adquirida, com base em conclusão da medicina especializada, mesmo que a doença tenha sido contraída depois da aposentadoria ou reforma; (Redação dada pela Lei nº 11.052, de 2004) (Vide Lei nº 13.105, de 2015) (Vigência) (Vide ADIN 6025)
+
+XV - os rendimentos provenientes de aposentadoria e pensão, de transferência para a reserva remunerada ou de reforma pagos pela Previdência Social da União, dos Estados, do Distrito Federal e dos Municípios, por qualquer pessoa jurídica de direito público interno ou por entidade de previdência privada, a partir do mês em que o contribuinte completar 65 (sessenta e cinco) anos de idade, sem prejuízo da parcela isenta prevista na tabela de incidência mensal do imposto, até o valor de: (Redação dada pela Lei nº 11.482, de 2007)
+
+a) R$ 1.313,69 (mil, trezentos e treze reais e sessenta e nove centavos), por mês, para o ano-calendário de 2007; (Incluído pela Lei nº 11.482, de 2007)
+
+b) R$ 1.372,81 (mil, trezentos e setenta e dois reais e oitenta e um centavos), por mês, para o ano-calendário de 2008; (Incluído pela Lei nº 11.482, de 2007)
+
+c) R$ 1.434,59 (mil, quatrocentos e trinta e quatro reais e cinqüenta e nove centavos), por mês, para o ano-calendário de 2009; (Incluído pela Lei nº 11.482, de 2007)
+
+d) R$ 1.499,15 (mil, quatrocentos e noventa e nove reais e quinze centavos), por mês, para o ano-calendário de 2010; (Redação dada pela Lei nº 12.469, de 2011)
+
+e) R$ 1.566,61 (mil, quinhentos e sessenta e seis reais e sessenta e um centavos), por mês, para o ano-calendário de 2011; (Incluída pela Lei nº 12.469, de 2011)
+
+f) R$ 1.637,11 (mil, seiscentos e trinta e sete reais e onze centavos), por mês, para o ano-calendário de 2012; (Incluída pela Lei nº 12.469, de 2011)
+
+g) R$ 1.710,78 (mil, setecentos e dez reais e setenta e oito centavos), por mês, para o ano-calendário de 2013; (Incluída pela Lei nº 12.469, de 2011)
+
+h) R$ 1.787,77 (mil, setecentos e oitenta e sete reais e setenta e sete centavos), por mês, a partir do ano-calendário de 2014. (Incluída pela Lei nº 12.469, de 2011)
+
+Vigência encerrada
+
+h) R$ 1.787,77 (mil, setecentos e oitenta e sete reais e setenta e sete centavos), por mês, para o ano-calendário de 2014 e nos meses de janeiro a março do ano-calendário de 2015; e (Redação dada pela Medida Provisória nº 670, de 2015)
+
+h) R$ 1.787,77 (mil, setecentos e oitenta e sete reais e setenta e sete centavos), por mês, para o ano-calendário de 2014 e nos meses de janeiro a março do ano-calendário de 2015; e (Redação dada pela Lei nº 13.149, de 2015)
+
+i) R$ 1.903,98 (mil, novecentos e três reais e noventa e oito centavos), por mês, a partir do mês de abril do ano-calendário de 2015; (Redação dada pela Medida Provisória nº 670, de 2015)
+
+i) R$ 1.903,98 (mil, novecentos e três reais e noventa e oito centavos), por mês, a partir do mês de abril do ano-calendário de 2015; (Redação dada pela Lei nº 13.149, de 2015)
+
+XVI - o valor dos bens adquiridos por doação ou herança;
+
+XVII - os valores decorrentes de aumento de capital:
+
+a) mediante a incorporação de reservas ou lucros que tenham sido tributados na forma do art. 36 desta Lei;
+
+b) efetuado com observância do disposto no art. 63 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977, relativamente aos lucros apurados em períodos-base encerrados anteriormente à vigência desta Lei;
+
+XVIII - a correção monetária de investimentos, calculada aos mesmos índices aprovados para os Bônus do Tesouro Nacional - BTN, e desde que seu pagamento ou crédito ocorra em intervalos não inferiores a trinta dias; (Redação dada pela Lei nº 7.799, de 1989)
+
+XIX - a diferença entre o valor de aplicação e o de resgate de quotas de fundos de aplicações de curto prazo;
+
+XX - ajuda de custo destinada a atender às despesas com transporte, frete e locomoção do beneficiado e seus familiares, em caso de remoção de um município para outro, sujeita à comprovação posterior pelo contribuinte.
+
+XXI - os valores recebidos a título de pensão quando o beneficiário desse rendimento for portador das doenças relacionadas no inciso XIV deste artigo, exceto as decorrentes de moléstia profissional, com base em conclusão da medicina especializada, mesmo que a doença tenha sido contraída após a concessão da pensão. (Incluído pela Lei nº 8.541, de 1992) (Vide Lei 9.250, de 1995)
+
+XXII - os valores pagos em espécie pelos Estados, Distrito Federal e Municípios, relativos ao Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS e ao Imposto sobre Serviços de Qualquer Natureza - ISS, no âmbito de programas de concessão de crédito voltados ao estímulo à solicitação de documento fiscal na aquisição de mercadorias e serviços. (Incluído pela Lei nº 11.945, de 2009). (Produção de efeitos).
+
+XXIII - o valor recebido a título de vale-cultura. (Incluído pela Lei nº 12.761, de 2012)
+
+Vigência encerrada
+
+Parágrafo único. O disposto no inciso XXII do caput deste artigo não se aplica aos prêmios recebidos por meio de sorteios, em espécie, bens ou serviços, no âmbito dos referidos programas. (Incluído pela Lei nº 11.945, de 2009) (Produção de efeitos)
 
 
 > **Como já foi cobrado — FGV / 2023**
@@ -1541,7 +1819,51 @@ IX - prêmio de seguro individual de vida do empregado pago pelo empregador, qua
 
 X - verbas, dotações ou auxílios para representações ou custeio de despesas necessárias para o exercício de cargo, função ou emprego;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+XI - pensões, civis ou militares, de qualquer natureza, meios-soldos e quaisquer outros proventos recebidos de antigo empregador, de institutos, de caixas de aposentadoria ou de entidades governamentais, em decorrência de empregos, cargos ou funções exercidos no passado;
+
+XII - a parcela que exceder ao valor previsto na alínea “a” do inciso II do caput do art. 35 ;
+
+XIII - as remunerações relativas à prestação de serviço por:
+
+a) conselheiros fiscais e de administração, quando decorrentes de obrigação contratual ou estatutária;
+
+b) diretores ou administradores de sociedades anônimas, civis ou de qualquer espécie, quando decorrentes de obrigação contratual ou estatutária;
+
+c) titular de empresa individual ou sócios de qualquer espécie de sociedade, inclusive aquelas optantes pelo Simples Nacional, de que trata a Lei Complementar nº 123, de 2006 ; e
+
+d) trabalhadores que prestem serviços a diversas empresas, agrupados ou não em sindicato, inclusive estivadores, conferentes e assemelhados;
+
+XIV - os benefícios recebidos de entidades de previdência privada e as importâncias correspondentes ao resgate de contribuições, observado o disposto na alínea “i” do inciso II do caput do art. 35 ;
+
+XV - os resgates efetuados pelo quotista de FAPI, ressalvado o disposto na alínea “j” do inciso II do caput do art. 35 (Lei nº 9.532, de 1997, art. 11, § 1º) ;
+
+XVI - outras despesas ou encargos pagos pelos empregadores em favor do empregado;
+
+XVII - benefícios e vantagens concedidos a administradores, diretores, gerentes e seus assessores, ou a terceiros em relação à pessoa jurídica, decorrentes da contraprestação de arrendamento mercantil ou aluguel ou, quando for o caso, dos encargos de depreciação, relativos a veículos utilizados no transporte dessas pessoas e a imóveis cedidos para o seu uso (Lei nº 8.383, de 1991, art. 74);
+
+XVIII - as despesas pagas, diretamente ou por meio da contratação de terceiros, às pessoas a que se refere o inciso XVII, tais como a aquisição de alimentos ou de outros bens para utilização pelo beneficiário fora do estabelecimento da empresa, os pagamentos relativos a clubes e assemelhados, os salários e os encargos sociais de empregados postos à disposição ou cedidos pela empresa, a conservação, o custeio e a manutenção dos bens a que se refere o inciso XVII;
+
+XIX - a vantagem pecuniária individual paga aos servidores públicos federais dos Poderes Executivo, Legislativo e Judiciário da União, das autarquias e das fundações públicas federais, no valor de R$ 59,87 (cinquenta e nove reais e oitenta e sete centavos) (Lei nº 10.698, de 2 de julho de 2003, art. 1º);
+
+XX - o abono de permanência a que se referem:
+
+a) o art. 40, § 19, da Constituição;
+
+b) o art. 2º, § 5º , e o art. 3º, § 1º, da Emenda Constitucional nº 41, de 19 de dezembro de 2003 ; e
+
+c) o art. 7º da Lei nº 10.887, de 18 de junho de 2004 ; e
+
+XXI - o auxílio especial mensal concedido para jogadores, sem recursos ou com recursos limitados, titulares ou reservas das seleções brasileiras campeãs das copas mundiais masculinas da Fifa nos anos de 1958, 1962 e 1970 (Lei nº 12.663, de 2012, art. 37, caput, inciso II).
+
+§ 1º Para os efeitos de tributação, equipara-se a diretor de sociedade anônima o representante, no País, de firmas ou de sociedades estrangeiras autorizadas a funcionar no território nacional (Lei nº 3.470, de 1958, art. 45) .
+
+§ 2º Os rendimentos de que tratam os incisos XVII e XVIII do caput , quando tributados nos termos estabelecidos no § 1º do art. 731 , não serão adicionados à remuneração (Lei nº 8.383, de 1991, art. 74, § 2º) .
+
+§ 3º Serão também considerados rendimentos tributáveis a atualização monetária, os juros de mora e quaisquer outras indenizações pelo atraso no pagamento das remunerações previstas neste artigo (Lei nº 4.506, de 1964, art. 16, parágrafo único ; Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 43, § 1º ; e Lei nº 7.713, de 1988, art. 3º, § 4º).
+
+Subseção II
+
+Dos ausentes no exterior a serviço do País
 
 
 > **Como já foi cobrado — FGV / 2021**
@@ -1575,9 +1897,53 @@ X - verbas, dotações ou auxílios para representações ou custeio de despesas
 
 > **Pegadinha provável:** O seguro de vida em grupo tem tratamento diferente do individual.
 
-- **Art. 37 · Decreto 9.580** — Na hipótese de rendimentos do trabalho assalariado recebidos em moeda estrangeira por servidores ausentes no exterior a serviço do País de autarquias … (1 questão)
-- **Art. 44 · CTN** — A base de cálculo do impôsto é o montante, real, arbitrado ou presumido, da renda ou dos proventos tributáveis. (1 questão)
-- **Art. 27 · Lei 8.981** — Para efeito de apuração do Imposto de Renda, relativo aos fatos geradores ocorridos em cada mês, a pessoa jurídica determinará a base de cálculo mensa… (1 questão)
+**Art. 37 · Decreto 9.580**
+
+**Art. 37.** Na hipótese de rendimentos do trabalho assalariado recebidos em moeda estrangeira por servidores ausentes no exterior a serviço do País de autarquias ou de repartições do Governo brasileiro situadas no exterior, consideram-se tributáveis vinte e cinco por cento do total recebido (Lei nº 9.250, de 1995, art. 5º, caput , e § 3º).
+
+Parágrafo único. Os rendimentos serão convertidos em reais por meio da utilização do valor do dólar dos Estados Unidos da América divulgado para compra pelo Banco Central do Brasil para o último dia útil da primeira quinzena do mês anterior ao do pagamento do rendimento (Lei nº 9.250, de 1995, art. 5º, § 1º).
+
+Seção II
+
+Dos rendimentos do trabalho não assalariado e assemelhados
+
+Subseção I
+
+Dos rendimentos diversos
+
+
+**Art. 44 · CTN**
+
+**Art. 44.** A ==base de cálculo== do impôsto é o montante, real, arbitrado ou presumido, da renda ou dos proventos tributáveis.
+
+
+**Art. 27 · Lei 8.981**
+
+**Art. 27.** Para efeito de apuração do Imposto de Renda, relativo aos fatos geradores ocorridos em cada mês, a pessoa jurídica determinará a ==base de cálculo== mensalmente, de acordo com as regras previstas nesta seção, sem prejuízo do ajuste previsto no art. 37. (Vide Lei nº 9.249, de 1995)
+
+(Revogado pela Lei nº 9.249, de 1995)
+
+(Revogado pela Lei nº 9.249, de 1995)
+
+(Revogado pela Lei nº 9.249, de 1995)
+
+(Revogado pela Lei nº 9.249, de 1995)
+
+(Revogado pela Lei nº 9.249, de 1995)
+
+(Revogado pela Lei nº 9.249, de 1995)
+
+(Revogado pela Lei nº 9.249, de 1995)
+
+(Revogado pela Lei nº 9.249, de 1995)
+
+. (Revogado pela Lei nº 9.249, de 1995)
+
+(Revogado pela Lei nº 9.249, de 1995)
+
+(Revogado pela Lei nº 9.249, de 1995)
+
+
 **Palavras-chave:** base de cálculo · opção · estimativa · auxílio-alimentação · pecúnia · servidor público federal · retenção · tabelião
 
 **O que a banca cobra**
@@ -1758,7 +2124,81 @@ b) a pagamentos de despesas com instrução do contribuinte e de seus dependente
 
 1. R$ 2.480,66 (dois mil, quatrocentos e oitenta reais e sessenta e seis centavos) para o ano-calendário de 2007; (Redação dada pela Lei nº 11.482, de 2007)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+2. R$ 2.592,29 (dois mil, quinhentos e noventa e dois reais e vinte e nove centavos) para o ano-calendário de 2008; (Redação dada pela Lei nº 11.482, de 2007)
+
+3. R$ 2.708,94 (dois mil, setecentos e oito reais e noventa e quatro centavos) para o ano-calendário de 2009; (Redação dada pela Lei nº 11.482, de 2007)
+
+4. R$ 2.830,84 (dois mil, oitocentos e trinta reais e oitenta e quatro centavos) para o ano-calendário de 2010; (Redação dada pela Lei nº 12.469, de 2011)
+
+5. (revogado); (Redação dada pela Lei nº 11.482, de 2007)
+
+6. R$ 2.958,23 (dois mil, novecentos e cinquenta e oito reais e vinte e três centavos) para o ano-calendário de 2011; (Incluído pela Lei nº 12.469, de 2011)
+
+7. R$ 3.091,35 (três mil, noventa e um reais e trinta e cinco centavos) para o ano-calendário de 2012; (Incluído pela Lei nº 12.469, de 2011)
+
+8. R$ 3.230,46 (três mil, duzentos e trinta reais e quarenta e seis centavos) para o ano-calendário de 2013; (Incluído pela Lei nº 12.469, de 2011)
+
+9. R$ 3.375,83 (três mil, trezentos e setenta e cinco reais e oitenta e três centavos) para o ano-calendário de 2014; e (Redação dada Medida Provisória nº 670, de 2015)
+
+9. R$ 3.375,83 (três mil, trezentos e setenta e cinco reais e oitenta e três centavos) para o ano-calendário de 2014; e (Redação dada pela Lei nº 13.149, de 2015)
+
+10. R$ 3.561,50 (três mil, quinhentos e sessenta e um reais e cinquenta centavos), a partir do ano-calendário de 2015; (Redação dada pela Lei nº 13.149, de 2015)
+
+;
+
+c) à quantia, por dependente, de: (Redação dada pela Lei nº 11.482, de 2007)
+
+1. R$ 1.584,60 (mil, quinhentos e oitenta e quatro reais e sessenta centavos) para o ano-calendário de 2007; (Incluído pela Lei nº 11.482, de 2007)
+
+2. R$ 1.655,88 (mil, seiscentos e cinqüenta e cinco reais e oitenta e oito centavos) para o ano-calendário de 2008; (Incluído pela Lei nº 11.482, de 2007)
+
+3. R$ 1.730,40 (mil, setecentos e trinta reais e quarenta centavos) para o ano-calendário de 2009; (Incluído pela Lei nº 11.482, de 2007)
+
+4. R$ 1.808,28 (mil, oitocentos e oito reais e vinte e oito centavos) para o ano-calendário de 2010; (Redação dada pela Lei nº 12.469, de 2011)
+
+5. R$ 1.889,64 (mil, oitocentos e oitenta e nove reais e sessenta e quatro centavos) para o ano-calendário de 2011; (Incluído pela Lei nº 12.469, de 2011)
+
+6. R$ 1.974,72 (mil, novecentos e setenta e quatro reais e setenta e dois centavos) para o ano-calendário de 2012; (Incluído pela Lei nº 12.469, de 2011)
+
+7. R$ 2.063,64 (dois mil, sessenta e três reais e sessenta e quatro centavos) para o ano-calendário de 2013; (Incluído pela Lei nº 12.469, de 2011)
+
+8. R$ 2.156,52 (dois mil, cento e cinquenta e seis reais e cinquenta e dois centavos) a partir do ano-calendário de 2014; (Incluído pela Lei nº 12.469, de 2011)
+
+8. R$ 2.156,52 (dois mil, cento e cinquenta e seis reais e cinquenta e dois centavos) para o ano-calendário de 2014; e (Redação dada pela Lei nº 13.149, de 2015)
+
+9. R$ 2.275,08 (dois mil, duzentos e setenta e cinco reais e oito centavos) a partir do ano-calendário de 2015; (Redação dada pela Lei nº 13.149, de 2015)
+
+d) às contribuições para a Previdência Social da União, dos Estados, do Distrito Federal e dos Municípios;
+
+e) às contribuições para as entidades de previdência privada domiciliadas no País, cujo ônus tenha sido do contribuinte, destinadas a custear benefícios complementares assemelhados aos da Previdência Social;
+
+f) às importâncias pagas a título de pensão alimentícia em face das normas do Direito de Família, quando em cumprimento de decisão judicial, inclusive a prestação de alimentos provisionais, de acordo homologado judicialmente, ou de escritura pública a que se refere o art. 1.124-A da Lei no 5.869, de 11 de janeiro de 1973 - Código de Processo Civil; (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeitos)
+
+g) às despesas escrituradas no Livro Caixa, previstas nos incisos I a III do art. 6º da Lei nº 8.134, de 27 de dezembro de 1990, no caso de trabalho não-assalariado, inclusive dos leiloeiros e dos titulares de serviços notariais e de registro.
+
+h) (VETADO). (Incluído pela Lei nº 12.469, de 2011)
+
+i) às contribuições para as entidades fechadas de previdência complementar de que trata o § 15 do art. 40 da Constituição Federal, cujo ônus tenha sido do contribuinte, destinadas a custear benefícios complementares assemelhados aos da Previdência Social. (Redação dada pela Lei nº 14.463, de 2022)
+
+j) (VETADO). (Incluído pela Lei nº 13.149, de 2015)
+
+§ 1º A quantia correspondente à parcela isenta dos rendimentos provenientes de aposentadoria e pensão, transferência para a reserva remunerada ou reforma, pagos pela Previdência Social da União, dos Estados, do Distrito Federal e dos Municípios, por qualquer pessoa jurídica de direito público interno, ou por entidade de previdência privada, representada pela soma dos valores mensais computados a partir do mês em que o contribuinte completar sessenta e cinco anos de idade, não integrará a soma de que trata o inciso I.
+
+§ 2º O disposto na alínea a do inciso II:
+
+I - aplica-se, também, aos pagamentos efetuados a empresas domiciliadas no País, destinados à cobertura de despesas com hospitalização, médicas e odontológicas, bem como a entidades que assegurem direito de atendimento ou ressarcimento de despesas da mesma natureza;
+
+II - restringe-se aos pagamentos efetuados pelo contribuinte, relativos ao próprio tratamento e ao de seus dependentes;
+
+III - limita-se a pagamentos especificados e comprovados, com indicação do nome, endereço e número de inscrição no Cadastro de Pessoas Físicas - CPF ou no Cadastro Geral de Contribuintes - CGC de quem os recebeu, podendo, na falta de documentação, ser feita indicação do cheque nominativo pelo qual foi efetuado o pagamento;
+
+IV - não se aplica às despesas ressarcidas por entidade de qualquer espécie ou cobertas por contrato de seguro;
+
+V - no caso de despesas com aparelhos ortopédicos e próteses ortopédicas e dentárias, exige-se a comprovação com receituário médico e nota fiscal em nome do beneficiário.
+
+§ 3º As despesas médicas e de educação dos alimentandos, quando realizadas pelo alimentante em virtude de cumprimento de decisão judicial, de acordo homologado judicialmente ou de escritura pública a que se refere o art. 1.124-A da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, poderão ser deduzidas pelo alimentante na determinação da ==base de cálculo== do imposto de renda na declaração, observado, no caso de despesas de educação, o limite previsto na alínea b do inciso II do caput deste artigo. (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeitos)
+
+§ 4º (VETADO). (Incluído pela Lei nº 12.469, de 2011)
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -1824,7 +2264,15 @@ Dos dependentes
 
 > **Pegadinha provável:** A banca transporta para a fonte mensal todas as deduções da declaração anual.
 
-- **Art. 712 · Decreto 9.580** — A base de cálculo do imposto sobre a renda na fonte, para aplicação das tabelas progressivas constantes do art. 677 , será a diferença entre ( Lei nº … (1 questão)
+**Art. 712 · Decreto 9.580**
+
+**Art. 712.** A ==base de cálculo== do imposto sobre a renda na fonte, para aplicação das tabelas progressivas constantes do art. 677 , será a diferença entre ( Lei nº 9.250, de 1995, art. 3º e art. 4º ):
+
+I - o somatório dos rendimentos pagos, no mês, pela mesma fonte pagadora, exceto os tributados exclusivamente na fonte e os isentos; e
+
+II - as ==deduções== permitidas na Seção VI deste Capítulo .
+
+
 **Palavras-chave:** deduções · base de cálculo · ajuste anual · recolhimento complementar · limite global · imposto devido · indenizações · férias proporcionais
 
 **O que a banca cobra**
@@ -2525,7 +2973,53 @@ De 3.572,44 até 4.463,81
 
 Acima de 4.463,81
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+27,5
+
+826,15
+
+VI - para os meses de abril a dezembro do ano-calendário de 2015:
+
+TABELA PROGRESSIVA MENSAL
+
+BASE DE CÁLCULO (R$)
+
+ALÍQUOTA (%)
+
+==PARCELA A DEDUZIR== DO IMPOSTO (R$)
+
+Até 1.903,98
+
+-
+
+-
+
+De 1.903,99 até 2.826,65
+
+7,5
+
+142,80
+
+De 2.826,66 até 3.751,05
+
+15
+
+354,80
+
+De 3.751,06 até 4.664,68
+
+22,5
+
+636,13
+
+Acima de 4.664,68
+
+27,5
+
+869,36
+
+Parágrafo único. O imposto sobre a renda será calculado sobre os rendimentos recebidos em cada mês ( Lei nº 9.250, de 1995, art. 3º, parágrafo único ).
+
+DO PRAZO PARA RECOLHIMENTO
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -3033,7 +3527,15 @@ DA APURAÇÃO ANUAL DO IMPOSTO SOBRE A RENDA
 
 > **Pegadinha provável:** A banca pode trocar o ano-calendário por apuração mensal ou admitir só o saldo a pagar.
 
-- **Art. 116 · Decreto 9.580** — O saldo do imposto a pagar, na forma estabelecida no art. 81 , deverá ser pago até o último dia útil do mês fixado para a entrega da declaração de aju… (1 questão)
+**Art. 116 · Decreto 9.580**
+
+**Art. 116.** O ==saldo== do imposto a pagar, na forma estabelecida no art. 81 , deverá ser pago até o ==último dia útil== do mês fixado para a entrega da declaração de ajuste anual, observado o disposto no art. 917 ( Lei nº 9.250, de 1995, art. 13, parágrafo único ).
+
+Seção II
+
+Do espólio e da saída definitiva do País
+
+
 **Palavras-chave:** soma · saldo · restituição · ano-calendário · último dia útil · dedução · parcelada · primeira quota
 
 **O que a banca cobra**
@@ -3407,7 +3909,9 @@ II - as ==empresas individuais==, a que se refere o Capítulo II deste Título .
 
 § 5º Fica sujeito à tributação aplicável às pessoas jurídicas o fundo de investimento imobiliário nas condições previstas no art. 831 (Lei nº 9.779, de 1999, art. 2º ).
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 6º Exceto se houver disposição em contrário, a expressão pessoa jurídica, quando empregada neste Regulamento, compreende todos os contribuintes a que se refere este artigo.
+
+DAS PESSOAS JURÍDICAS
 
 
 > **Como já foi cobrado — CEBRASPE / 2022**
@@ -3734,7 +4238,15 @@ No ==lucro real==, tributos e contribuições são dedutíveis pelo ==regime de 
 
 § 4º Os impostos pagos pela pessoa jurídica na aquisição de bens do ativo não circulante investimentos, imobilizado e intangível, poderão, a seu critério, ser registrados como custo de aquisição ou deduzidos como despesas operacionais, exceto aqueles pagos na importação de bens que serão acrescidos ao custo de aquisição (Lei nº 8.981, de 1995, art. 41, § 4º ; e Lei nº 6.404, de 1976, art. 178, § 1º) .
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 5º Não são dedutíveis como custo ou despesas operacionais as ==multas== por ==infrações fiscais==, exceto as de natureza compensatória e as impostas por infrações de que não resultem falta ou insuficiência de pagamento de tributo (Lei nº 8.981, de 1995, art. 41, § 5º) .
+
+§ 6º O valor da CSLL não poderá ser deduzido para fins de determinação do ==lucro real== (Lei nº 9.316, de 1996, art. 1º) .
+
+§ 7º As contribuições sociais incidentes sobre o faturamento ou a receita bruta e sobre o valor das importações, pagas pela pessoa jurídica na aquisição de bens destinados ao ativo não circulante investimentos, imobilizado e intangível, serão acrescidas ao custo de aquisição (Lei nº 8.981, de 1995, art. 41, § 6º ; e Lei nº 6.404, de 1976, art. 178, § 1º) .
+
+Subseção XIII
+
+Do Fundo de Garantia do Tempo de Serviço
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -3786,7 +4298,25 @@ VI - das doações, exceto as referidas no § 2º;
 
 VII - das despesas com brindes.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VIII - de despesas de depreciação, amortização e exaustão geradas por bem objeto de arrendamento mercantil pela arrendatária, na hipótese em que esta reconheça contabilmente o encargo. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 1º Admitir-se-ão como dedutíveis as despesas com alimentação fornecida pela pessoa jurídica, indistintamente, a todos os seus empregados.
+
+§ 2º Poderão ser deduzidas as seguintes doações:
+
+I - as de que trata a Lei nº 8.313, de 23 de dezembro de 1991;
+
+II - as efetuadas às instituições de ensino e pesquisa cuja criação tenha sido autorizada por lei federal e que preencham os requisitos dos incisos I e II do art. 213 da Constituição Federal, até o limite de um e meio por cento do lucro operacional, antes de computada a sua dedução e a de que trata o inciso seguinte;
+
+III - as doações, até o limite de dois por cento do lucro operacional da pessoa jurídica, antes de computada a sua dedução, efetuadas a entidades civis, legalmente constituídas no Brasil, sem fins lucrativos, que prestem serviços gratuitos em benefício de empregados da pessoa jurídica doadora, e respectivos dependentes, ou em benefício da comunidade onde atuem, observadas as seguintes regras:
+
+a) as doações, quando em dinheiro, serão feitas mediante crédito em conta corrente bancária diretamente em nome da entidade beneficiária;
+
+b) a pessoa jurídica doadora manterá em arquivo, à disposição da fiscalização, declaração, segundo modelo aprovado pela Secretaria da Receita Federal, fornecida pela entidade beneficiária, em que esta se compromete a aplicar integralmente os recursos recebidos na realização de seus objetivos sociais, com identificação da pessoa física responsável pelo seu cumprimento, e a não distribuir lucros, bonificações ou vantagens a dirigentes, mantenedores ou associados, sob nenhuma forma ou pretexto;
+
+c) a entidade beneficiária deverá ser organização da sociedade civil, conforme a Lei no 13.019, de 31 de julho de 2014, desde que cumpridos os requisitos previstos nos arts. 3º e 16 da Lei no 9.790, de 23 de março de 1999, independentemente de certificação. (Redação dada pela Lei nº 13.204, de 2015)
+
+§ 3º Para fins de interpretação, na forma do inciso I do caput do art. 106 da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), e de apuração do lucro tributável da pessoa jurídica que atua na multiplicação de sementes, os limites de dedutibilidade previstos no art. 74 da Lei nº 3.470, de 28 de novembro de 1958, e no art. 12 da Lei nº 4.131, de 3 de setembro de 1962, não se aplicam aos casos de pagamentos ou de repasses efetuados a pessoa jurídica não ligada, nos termos do § 3º do art. 60 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977, domiciliada no País, pela exploração ou pelo uso de tecnologia de transgenia ou de licença de cultivares por terceiros, dispensada a exigência de registro dos contratos referentes a essas operações nos órgãos de fiscalização ou nas agências reguladoras para esse fim específico. (Incluído pela Lei nº 14.689, de 2023)
 
 
 > **Como já foi cobrado — CEBRASPE / 2021**
@@ -3938,8 +4468,22 @@ Remuneração indireta a administradores e terceiros
 
 > **Pegadinha provável:** Sugerir que o lançamento em despesa garante a dedução.
 
-- **Art. 376 · Decreto 9.580** — Somente serão dedutíveis como despesas os prejuízos por desfalque, apropriação indébita e furto, por empregados ou terceiros, quando houver inquérito … (1 questão)
-- **Art. 401 · Decreto 9.580** — São indedutíveis, para fins de determinação do lucro real, as despesas financeiras incorridas pela arrendatária em contratos de arrendamento mercantil… (1 questão)
+**Art. 376 · Decreto 9.580**
+
+**Art. 376.** Somente serão dedutíveis como despesas os prejuízos por desfalque, apropriação indébita e furto, por empregados ou terceiros, quando houver inquérito instaurado nos termos da legislação trabalhista ou quando apresentada queixa perante a autoridade policial ( Lei nº 4.506, de 1964, art. 47, § 3º ).
+
+Subseção XXVII
+
+Das contribuições e das doações
+
+
+**Art. 401 · Decreto 9.580**
+
+**Art. 401.** São indedutíveis, para fins de determinação do ==lucro real==, as despesas financeiras incorridas pela arrendatária em contratos de arrendamento mercantil, nos termos estabelecidos no art. 366 (Lei nº 12.973, de 2014, art. 48) .
+
+Custos de empréstimos
+
+
 **Palavras-chave:** lucro real · não dedutíveis · indedutibilidade · provisões · adicionadas · multas · infrações fiscais · regime de competência
 
 **O que a banca cobra**
@@ -4047,7 +4591,23 @@ d) na hipótese de adiantamento de recursos, efetuado pela coligada ou controlad
 
 I
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3º Não serão dedutíveis na determinação do ==lucro real== e da base de cálculo da Contribuição Social sobre o Lucro Líquido os juros, relativos a empréstimos, pagos ou creditados a empresa controlada ou coligada, independente do local de seu domicílio, incidentes sobre valor equivalente aos ==lucros== não disponibilizados por empresas controladas, domiciliadas no exterior. (Redação dada pela Medida Provisória nº 2158-35, de 2001)
+
+(Revogado pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 5º Relativamente aos ==lucros== apurados nos anos de 1996 e 1997, considerar-se-á vencido o prazo a que se refere o parágrafo anterior no dia 31 de dezembro de 1999.
+
+§ 6º Nas hipóteses das alíneas "c" e "d" do § 1º o valor considerado disponibilizado será o mutuado ou adiantado, limitado ao montante dos ==lucros== e reservas de ==lucros== passíveis de distribuição, proporcional à participação societária da empresa no País na data da disponibilização. (Incluído pela Lei nº 9.959, de 2000)
+
+§ 7º Considerar-se-á disponibilizado o lucro: (Incluído pela Lei nº 9.959, de 2000)
+
+a) na hipótese da alínea "c" do § 1º: (Incluído pela Lei nº 9.959, de 2000)
+
+1. na data da contratação da operação, relativamente a ==lucros== já apurados pela controlada ou coligada; (Incluído pela Lei nº 9.959, de 2000)
+
+2. na data da apuração do lucro, na coligada ou controlada, relativamente a operações de mútuo anteriormente contratadas; (Incluído pela Lei nº 9.959, de 2000)
+
+b) na hipótese da alínea "d" do § 1º, em 31 de dezembro do ano-calendário em que tenha sido encerrado o ciclo de produção sem que haja ocorrido a liquidação. (Incluído pela Lei nº 9.959, de 2000)
 
 
 > **Como já foi cobrado — FGV / 2023**
@@ -4099,7 +4659,11 @@ I - dos incentivos fiscais de dedução do imposto, observados os limites e praz
 
 II - dos incentivos fiscais de redução e isenção do imposto, calculados com base no lucro da exploração;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+III - do imposto de renda pago ou retido na fonte, incidente sobre receitas computadas na determinação do ==lucro real==;
+
+IV - do imposto de renda pago na forma deste artigo.
+
+§ 5º O disposto no § 2º não se aplica às sociedades resseguradoras locais de que trata o inciso I do caput do art. 4º da Lei Complementar nº 126, de 15 de janeiro de 2007. (Incluído pela Lei nº 15.525, de 2026) (Produção de efeitos) Seção II Pagamento do Imposto Escolha da Forma de Pagamento
 
 
 > **Como já foi cobrado — CEBRASPE / 2022**
@@ -4139,7 +4703,15 @@ VII - o imposto sobre a renda retido na fonte ou o pago, inclusive a título de 
 
 VIII - o imposto sobre a renda pago no exterior, observado o disposto no art. 115 ; e
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+IX - as doações e os patrocínios diretamente efetuados em prol de ações e serviços desenvolvidos no âmbito do Programa Nacional de Apoio à Atenção Oncológica - Pronon e do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência - Pronas/PCD, de que trata o art. 114 .
+
+§ 1º A soma das deduções a que se referem o inciso I ao inciso V do caput fica limitada a seis por cento do valor do imposto sobre a renda devido, para as quais não serão aplicados limites específicos, exceto em relação ao disposto no inciso III do caput , para o qual deve ser observado também o limite previsto no art. 99 (Lei nº 8.069, de 13 de julho de 1990, art. 260-A ; Lei nº 9.250, de 1995, art. 12, § 1º ; Lei nº 9.532, de 1997, art. 22 ; e Lei nº 11.438, de 2006, art. 1º, § 1º, inciso II).
+
+§ 2º A dedução de que trata o inciso VI do caput , observado o disposto no art. 111 , fica limitada ao valor do imposto sobre a renda apurado na forma estabelecida no art. 79 , deduzidos os valores de que tratam o inciso I ao inciso V do caput ( Lei nº 9.250, de 1995, art. 12, § 3º, inciso III, alínea “b” ).
+
+§ 3º O imposto sobre a renda retido na fonte somente poderá ser deduzido na declaração de ajuste anual se o contribuinte possuir comprovante de retenção emitido em seu nome pela fonte pagadora dos rendimentos, ressalvado o disposto nos § 1º e § 2º do art. 6º e no § 1º do art. 7º (Lei nº 7.450, de 23 de dezembro de 1985, art. 55) .
+
+§ 4º As deduções de que trata o inciso IX do caput ficam limitadas, cada uma, a um por cento do imposto sobre a renda devido (Lei nº 12.715, de 2012, art. 4º, § 6º, inciso I, alínea “e”) .
 
 
 > **Como já foi cobrado — FGV / 2023**
@@ -4197,11 +4769,73 @@ Parágrafo único. No caso das instituições a que se refere o inciso III do ar
 > 🔑 lucro arbitrado · receita líquida · percentuais · 20%
 >
 
-- **Art. 12 · Decreto-lei 1.598** — A receita bruta compreende: (Redação dada pela Lei nº 12.973, de 2014) (Vigência) I - o produto da venda de bens nas operações de conta própria; (Incl… (1 questão)
-- **Art. 218 · Decreto 9.580** — A pessoa jurídica que optar pelo pagamento do imposto sobre a renda na forma estabelecida nesta Seção deverá apurar o lucro real em 31 de dezembro de … (1 questão)
-- **Art. 219 · Decreto 9.580** — A pessoa jurídica sujeita à tributação com base no lucro real poderá optar pelo pagamento do imposto sobre a renda e do adicional, em cada mês, determ… (1 questão)
-- **Art. 229 · Decreto 9.580** — A adoção da forma de pagamento do imposto sobre a renda prevista no art. 217 , pelas pessoas jurídicas sujeitas ao lucro real, ou aquela referida no a… (1 questão)
-- **Art. 27 · Lei 9.249** — pessoas jurídicas que tiverem lucros, rendimentos ou ganhos de capital oriundos do exterior estão obrigadas ao regime de tributação com base no lucro … (1 questão)
+**Art. 12 · Decreto-lei 1.598**
+
+**Art. 12.** A receita bruta compreende: (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+
+I - o produto da venda de bens nas operações de conta própria; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+II - o preço da prestação de serviços em geral; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+III - o resultado auferido nas operações de conta alheia; e (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+IV - as receitas da atividade ou objeto principal da pessoa jurídica não compreendidas nos incisos I a III. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 1o A receita líquida será a receita bruta diminuída de: (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+
+I - devoluções e vendas canceladas; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+II - descontos concedidos incondicionalmente; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+III - tributos sobre ela incidentes; e (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+IV - valores decorrentes do ajuste a valor presente, de que trata o inciso VIII do caput do art. 183 da Lei no 6.404, de 15 de dezembro de 1976, das operações vinculadas à receita bruta. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 2º - O fato de a escrituração indicar saldo credor de caixa ou a manutenção, no passivo, de ==obrigações já pagas==, autoriza presunção de ==omissão no registro de receita==, ressalvada ao contribuinte a prova da improcedência da presunção.
+
+§ 3º - Provada, por indícios na escrituração do contribuinte ou qualquer outro elemento de prova, a omissão de receita, a autoridade tributária poderá arbitrá-la com base no valor dos recursos de caixa fornecidos à empresa por administradores, sócios da sociedade não anônima, titular da empresa individual, ou pelo acionista controlador da companhia, se a efetividade da entrega e a origem dos recursos não forem comprovadamente demonstradas.(Redação dada pelo Decreto-lei nº 1.648, de 1978).
+
+§ 4o Na receita bruta não se incluem os tributos não cumulativos cobrados, destacadamente, do comprador ou contratante pelo vendedor dos bens ou pelo prestador dos serviços na condição de mero depositário. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 5o Na receita bruta incluem-se os tributos sobre ela incidentes e os valores decorrentes do ajuste a valor presente, de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 15 de dezembro de 1976, das operações previstas no caput, observado o disposto no § 4o. (Incluído pela Lei nº 12.973, de 2014) (Vigência) Custo dos Bens ou Serviços
+
+
+**Art. 218 · Decreto 9.580**
+
+**Art. 218.** A pessoa jurídica que optar pelo pagamento do imposto sobre a renda na forma estabelecida nesta Seção deverá apurar o ==lucro real== em 31 de dezembro de cada ano ( Lei nº 9.430, de 1996, art. 2º, § 3º ).
+
+Parágrafo único. Nas hipóteses de que tratam os § 1º e § 2º do art. 217 , o ==lucro real== deverá ser apurado na data daquele evento ( Lei nº 9.430, de 1996, art. 1º, § 1º e § 2º ).
+
+Subseção I
+
+Do pagamento por ==estimativa==
+
+
+**Art. 219 · Decreto 9.580**
+
+**Art. 219.** A pessoa jurídica sujeita à tributação com base no ==lucro real== poderá optar pelo pagamento do imposto sobre a renda e do adicional, em cada mês, determinados sobre a base de cálculo estimada ( Lei nº 9.430, de 1996, art. 2º ).
+
+Parágrafo único. A opção será manifestada com o pagamento do imposto sobre a renda correspondente ao mês de janeiro ou de início de atividade, observado o disposto no art. 229 (Lei nº 9.430, de 1996, art. 3º, parágrafo único ).
+
+Subseção II
+
+Da base de cálculo estimada
+
+
+**Art. 229 · Decreto 9.580**
+
+**Art. 229.** A adoção da forma de pagamento do imposto sobre a renda prevista no art. 217 , pelas pessoas jurídicas sujeitas ao ==lucro real==, ou aquela referida no art. 218 , será irretratável para todo o ano-calendário ( Lei nº 9.430, de 1996, art. 3º ).
+
+Seção IV
+
+Do início de atividade
+
+
+**Art. 27 · Lei 9.249**
+
+**Art. 27.As** pessoas jurídicas que tiverem ==lucros==, rendimentos ou ganhos de capital oriundos do exterior estão obrigadas ao regime de tributação com base no ==lucro real==.
+
+
 **Palavras-chave:** lucro real · estimativa · obrigações já pagas · exigibilidade · omissão no registro de receita · filial · lucros · balanço
 
 **O que a banca cobra**
@@ -4394,7 +5028,11 @@ II - os ganhos de capital, os rendimentos e ganhos líquidos auferidos em aplica
 
 § 2o Para fins do disposto no § 1o, poderão ser considerados no valor contábil, e na proporção deste, os respectivos valores decorrentes dos efeitos do ajuste a valor presente de que trata o inciso III do caput do art. 184 da Lei nº 6.404, de 15 de dezembro de 1976. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3o Os ganhos decorrentes de avaliação de ativo ou passivo com base no valor justo não integrarão a base de cálculo do imposto, no momento em que forem apurados. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 4o Para fins do disposto no inciso II do caput, os ganhos e perdas decorrentes de avaliação do ativo com base em valor justo não serão considerados como parte integrante do valor contábil. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 5o O disposto no § 4o não se aplica aos ganhos que tenham sido anteriormente computados na base de cálculo do imposto. (Incluído pela Lei nº 12.973, de 2014) (Vigência) Opção
 
 
 > **Como já foi cobrado — CEBRASPE / 2022**
@@ -4416,10 +5054,46 @@ II - os ganhos de capital, os rendimentos e ganhos líquidos auferidos em aplica
 > 💡 Presumido: receita financeira entra por fora da presunção, mas cuidado com o “todas”.
 >
 
-- **Art. 14 · Lei 9.718** — Estão obrigadas à apuração do lucro real as pessoas jurídicas: I - cuja receita total no ano-calendário anterior seja superior ao limite de R$ 78.000.… (1 questão)
-- **Art. 593 · Decreto 9.580** — A pessoa jurídica que, até o ano-calendário anterior, houver sido tributada com base no lucro real deverá adicionar à base de cálculo do imposto sobre… (1 questão)
-- **Art. 53 · Lei 9.430** — Os valores recuperados, correspondentes a custos e despesas, inclusive com perdas no recebimento de créditos, deverão ser adicionados ao lucro presumi… (1 questão)
-- **Art. 52 · Lei 9.430** — Na apuração de ganho de capital de pessoa jurídica tributada pela lucro presumido ou arbitrado, os valores acrescidos em virtude de reavaliação soment… (1 questão)
+**Art. 14 · Lei 9.718**
+
+**Art. 14.** Estão obrigadas à apuração do lucro real as pessoas jurídicas:
+
+I - cuja receita total no ano-calendário anterior seja superior ao limite de R$ 78.000.000,00 (setenta e oito milhões de reais) ou proporcional ao número de meses do período, quando inferior a 12 (doze) meses; (Redação dada pela Lei nº 12.814, de 2013) (Vigência)
+
+II - cujas atividades sejam de bancos comerciais, bancos de investimentos, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, sociedades corretoras de títulos, valores mobiliários e câmbio, distribuidoras de títulos e valores mobiliários, ==empresas== de arrendamento mercantil, cooperativas de crédito, ==empresas== de seguros privados e de capitalização e entidades de previdência privada aberta;
+
+III - que tiverem lucros, rendimentos ou ganhos de capital oriundos do exterior;
+
+IV - que, autorizadas pela legislação tributária, usufruam de benefícios fiscais relativos à isenção ou redução do imposto;
+
+V - que, no decorrer do ano-calendário, tenham efetuado pagamento mensal pelo regime de estimativa, na forma do art. 2° da Lei n° 9.430, de 1996;
+
+VI - que explorem as atividades de prestação cumulativa e contínua de serviços de assessoria creditícia, mercadológica, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, compras de direitos creditórios resultantes de vendas mercantis a prazo ou de prestação de serviços (factoring).
+
+VII - que explorem as atividades de securitização de créditos imobiliários, financeiros e do agronegócio (Incluído pela Lei nº 12.249, de 2010)
+
+VII - que explorem as atividades de securitização de crédito. (Redação dada pela Lei nº 14.430, de 2022)
+
+DO Imposto sobre Operações de Crédito, Câmbio e Seguro, ou relativas a Títulos ou Valores Mobiliários
+
+
+**Art. 593 · Decreto 9.580**
+
+**Art. 593.** A pessoa jurídica que, até o ano-calendário anterior, houver sido tributada com base no lucro real deverá adicionar à base de cálculo do imposto sobre a renda, correspondente ao primeiro período de apuração no qual houver optado pela tributação com base no ==lucro presumido==, os saldos dos valores cuja tributação havia diferido, independentemente da necessidade de controle na parte “B” do Lalur ( Lei nº 9.430, de 1996, art. 54 ).
+
+Mudança do ==lucro presumido== para o lucro real
+
+
+**Art. 53 · Lei 9.430**
+
+**Art. 53.** Os valores recuperados, correspondentes a custos e despesas, inclusive com perdas no recebimento de créditos, deverão ser adicionados ao ==lucro presumido== ou arbitrado para determinação do imposto de renda, salvo se o contribuinte comprovar não os ter deduzido em período anterior no qual tenha se submetido ao regime de tributação com base no lucro real ou que se refiram a período no qual tenha se submetido ao regime de tributação com base no ==lucro presumido== ou arbitrado.
+
+
+**Art. 52 · Lei 9.430**
+
+**Art. 52.** Na apuração de ganho de capital de pessoa jurídica tributada pela ==lucro presumido== ou arbitrado, os valores acrescidos em virtude de reavaliação somente poderão ser computados como parte integrante dos custos de aquisição dos bens e direitos se a empresa comprovar que os valores acrescidos foram computados na determinação da base de cálculo do imposto de renda.
+
+
 **Palavras-chave:** lucro presumido · calculado · anualmente · livro-caixa · escrituração contábil · movimentação financeira · facultada · empresas
 
 **O que a banca cobra**
@@ -4589,7 +5263,31 @@ VIII - 0,9 (nove décimos) do valor mensal do aluguel devido.
 
 § 1º As alternativas previstas nos incisos V, VI e VII, a critério da autoridade lançadora, poderão ter sua aplicação limitada, respectivamente, às atividades comerciais, industriais e de prestação de serviços e, no caso de empresas com atividade mista, ser adotados isoladamente em cada atividade.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º Para os efeitos da aplicação do disposto no inciso I, quando o lucro real for decorrente de período-base anual, o valor que servirá de base ao arbitramento será proporcional ao número de meses do período-base considerado.
+
+§ 3º Para cálculo da atualização monetária a que se referem os incisos deste artigo, serão adotados os índices utilizados para fins de correção monetária das demonstrações financeiras, tomando-se como termo inicial a data do encerramento do período-base utilizado, e, como termo final, o mês a que se referir o arbitramento.
+
+§ 4º Nas alternativas previstas nos incisos V e VI do caput, as compras serão consideradas pelos valores totais das operações, devendo ser incluídos os valores decorrentes do ajuste a valor presente de que trata o inciso III do art. 184 da Lei nº 6.404, de 15 de dezembro de 1976. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+(Revogado pela Lei nº 9.430, de 1996)
+
+(Revogado pela Lei nº 9.430, de 1996)
+
+(Revogado pela Lei nº 9.430, de 1996)
+
+(Revogado pela Lei nº 9.430, de 1996)
+
+(Revogado pela Lei nº 9.430, de 1996)
+
+(Revogado pela Lei nº 9.430, de 1996)
+
+(Revogado pela Lei nº 9.430, de 1996)
+
+(Revogado pela Lei nº 9.249, de 1995)
+
+(Revogado pela Lei nº 9.249, de 1995)
+
+(Revogado pela Lei nº 9.249, de 1995)
 
 
 > **Como já foi cobrado — CEBRASPE / 2022**
@@ -4693,10 +5391,28 @@ Base de cálculo quando conhecida a ==receita bruta==
 
 > **Pegadinha provável:** A banca pode trocar a aplicação conjunta por exclusividade, subsidiariedade ou opção.
 
-- **Art. 55 · Lei 8.981** — O lucro arbitrado na forma do art. 51 constituirá também base de cálculo da contribuição social sobre o lucro, de que trata a Lei nº 7.689, de 15 de d… (1 questão)
-- **Art. 10 · Lei 9.532** — Do imposto apurado com base no lucro arbitrado ou no lucro presumido não será permitida qualquer dedução a título de incentivo fiscal. (1 questão)
-- **Art. 53 · Lei 9.430** — Os valores recuperados, correspondentes a custos e despesas, inclusive com perdas no recebimento de créditos, deverão ser adicionados ao lucro presumi… (1 questão)
-- **Art. 54 · Lei 9.430** — A pessoa jurídica que, até o ano-calendário anterior, houver sido tributada com base no lucro real deverá adicionar à base de cálculo do imposto de re… (1 questão)
+**Art. 55 · Lei 8.981**
+
+**Art. 55.** O ==lucro arbitrado== na forma do art. 51 constituirá também base de cálculo da contribuição social sobre o lucro, de que trata a Lei nº 7.689, de 15 de dezembro de 1988.
+
+Da Declaração de Rendimentos das Pessoas Jurídicas
+
+
+**Art. 10 · Lei 9.532**
+
+**Art. 10.** Do imposto apurado com base no ==lucro arbitrado== ou no lucro presumido não será permitida qualquer dedução a título de incentivo fiscal.
+
+
+**Art. 53 · Lei 9.430**
+
+**Art. 53.** Os valores recuperados, correspondentes a custos e despesas, inclusive com perdas no recebimento de créditos, deverão ser adicionados ao lucro presumido ou ==arbitrado== para determinação do imposto de renda, salvo se o contribuinte comprovar não os ter deduzido em período anterior no qual tenha se submetido ao regime de tributação com base no lucro real ou que se refiram a período no qual tenha se submetido ao regime de tributação com base no lucro presumido ou ==arbitrado==.
+
+
+**Art. 54 · Lei 9.430**
+
+**Art. 54.** A pessoa jurídica que, até o ano-calendário anterior, houver sido tributada com base no lucro real deverá adicionar à base de cálculo do imposto de renda, correspondente ao primeiro período de apuração no qual houver optado pela tributação com base no lucro presumido ou for tributada com base no ==lucro arbitrado==, os saldos dos valores cuja tributação havia diferido, independentemente da necessidade de controle no livro de que trata o inciso I do caput do art. 8o do Decreto-Lei no 1.598, de 26 de dezembro de 1977. (Redação dada pela Lei nº 12.973, de 2014) (Vigência) Seção III Normas Aplicáveis a Atividades Especiais Sociedades Civis
+
+
 **Palavras-chave:** lucro arbitrado · receita bruta · adição · arbitrado · livros comerciais · livro razão · ordem inadequada · empregados
 
 **O que a banca cobra**
@@ -5176,7 +5892,9 @@ III - o balanço ou ==balancete== da investida, levantado em data anterior à do
 
 IV - o prazo de 2 (dois) meses de que trata o inciso I do caput aplica-se aos balanços ou balancetes de verificação das sociedades de que a investida participe, direta ou indiretamente, com investimentos que devam ser avaliados pelo valor de patrimônio líquido para efeito de determinar o valor de patrimônio líquido da investida; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+V - o valor do investimento do contribuinte será determinado mediante a aplicação sobre o valor de patrimônio líquido ajustado de acordo com os números anteriores da porcentagem da participação do contribuinte na investida; e (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+
+VI - no caso de filiais, sucursais, controladas e coligadas, domiciliadas no ==exterior==, aplicam-se as normas da legislação correspondente do país de domicílio. (Incluído pela Lei nº 12.973, de 2014) (Vigência) ==Ajuste== do Valor do Investimento e Dividendos
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -5224,7 +5942,11 @@ IV - o prazo de que trata o inciso I aplica-se aos balanços ou aos balancetes d
 
 V - o valor do investimento do contribuinte será determinado por meio da aplicação sobre o valor de patrimônio líquido ajustado de acordo com os números anteriores da percentagem da participação do contribuinte na investida; e
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VI - na hipótese de filiais, sucursais, controladas e coligadas domiciliadas no ==exterior==, aplicam-se às normas da legislação correspondente do país de domicílio.
+
+Parágrafo único. Na hipótese prevista no inciso VI do caput , o patrimônio será apurado de acordo com a legislação correspondente do país de domicílio, ajustado de forma a eliminar as ==diferenças relevantes== decorrentes da diversidade de critérios conforme disposto no inciso II do caput ( Decreto-Lei nº 1.598, de 1977, art. 21 ).
+
+Disposição transitória quanto à avaliação do investimento no Regime Tributário de Transição
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -5488,7 +6210,9 @@ Na ==retenção na fonte==, quem paga desconta o tributo e o recolhe. Os pagamen
 
 § 7º O valor da contribuição para a seguridade social - ==COFINS==, a ser retido, será determinado mediante a aplicação da alíquota respectiva sobre o montante a ser pago. (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 8º O valor da contribuição para o PIS/PASEP, a ser retido, será determinado mediante a aplicação da alíquota respectiva sobre o montante a ser pago. (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+
+§ 9o Até 31 de dezembro de 2017, fica dispensada a ==retenção== dos tributos na fonte de que trata o caput sobre os pagamentos efetuados por órgãos ou entidades da administração pública federal, mediante a utilização do Cartão de Pagamento do Governo Federal - CPGF, no caso de compra de passagens aéreas diretamente das companhias aéreas prestadoras de serviços de transporte aéreo. (Incluído pela Lei nº 13.043, de 2014)
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -5650,11 +6374,67 @@ II - os demais rendimentos percebidos por pessoas físicas, que não estejam suj
 > 💡 Retenção entre empresas: fim do segundo decêndio.
 >
 
-- **Art. 14 · LC 123** — Consideram-se isentos do imposto de renda, na fonte e na declaração de ajuste do beneficiário, os valores efetivamente pagos ou distribuídos ao titula… (1 questão)
-- **Art. 987 · Decreto 9.580** — As pessoas físicas ou jurídicas que efetuarem pagamentos com retenção do imposto sobre a renda na fonte deverão fornecer a pessoa física ou jurídica b… (1 questão)
-- **Art. 30 · Lei 10.833** — Os pagamentos efetuados pelas pessoas jurídicas a outras pessoas jurídicas de direito privado, pela prestação de serviços de limpeza, conservação, man… (1 questão)
-- **Art. 34 · Lei 10.833** — Ficam obrigadas a efetuar as retenções na fonte do imposto de renda, da CSLL, da COFINS e da contribuição para o PIS/PASEP, a que se refere o art. 64 … (1 questão)
-- **Art. 974 · Decreto 9.580** — As pessoas físicas ou jurídicas são obrigadas a prestar, na forma, no prazo e nas condições estabelecidos pela Secretaria da Receita Federal do Brasil… (1 questão)
+**Art. 14 · LC 123**
+
+**Art. 14.** Consideram-se isentos do imposto de renda, na fonte e na declaração de ajuste do beneficiário, os valores efetivamente pagos ou distribuídos ao titular ou sócio da microempresa ou empresa de pequeno porte optante pelo ==Simples Nacional==, salvo os que corresponderem a pró-labore, aluguéis ou serviços prestados.
+
+§ 1º A isenção de que trata o caput deste artigo fica limitada ao valor resultante da aplicação dos percentuais de que trata o art. 15 da Lei nº 9.249, de 26 de dezembro de 1995, sobre a receita bruta mensal, no caso de ==antecipação== de fonte, ou da receita bruta total anual, tratando-se de declaração de ajuste, subtraído do valor devido na forma do ==Simples Nacional== no período.
+
+§ 2º O disposto no § 1º deste artigo não se aplica na hipótese de a pessoa jurídica manter escrituração contábil e evidenciar lucro superior àquele limite.
+
+
+**Art. 987 · Decreto 9.580**
+
+**Art. 987.** As pessoas físicas ou jurídicas que efetuarem pagamentos com ==retenção== do imposto sobre a renda na fonte deverão fornecer a pessoa física ou jurídica beneficiária, na forma e nas condições estabelecidas pela Secretaria da Receita Federal do Brasil do Ministério da Fazenda, documento comprobatório, com indicação da natureza e do montante do pagamento, das deduções e do imposto sobre a renda retido no ano-calendário anterior, quando for o caso (Lei nº 8.981, de 1995, art. 86, caput ; e Lei nº 9.779, de 1999, art. 16) .
+
+Parágrafo único. O órgão gestor de mão de obra fica responsável por fornecer aos trabalhadores portuários avulsos, inclusive àqueles pertencentes à categoria dos arrumadores, o comprovante de rendimentos de que trata o caput ( Medida Provisória nº 2.158-35, de 2001, art. 65, caput e § 2º ).
+
+
+**Art. 30 · Lei 10.833**
+
+**Art. 30.** Os pagamentos efetuados pelas pessoas jurídicas a outras pessoas jurídicas de direito privado, pela prestação de serviços de limpeza, conservação, manutenção, segurança, vigilância, transporte de valores e locação de mão-de-obra, pela prestação de serviços de assessoria creditícia, mercadológica, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, bem como pela remuneração de serviços profissionais, estão sujeitos a ==retenção== na fonte da Contribuição Social sobre o Lucro Líquido - ==CSLL==, da ==COFINS== e da contribuição para o PIS/PASEP. (Vide Medida Provisória nº 232, 2004)
+
+§ 1º O disposto neste artigo aplica-se inclusive aos pagamentos efetuados por:
+
+I - associações, inclusive entidades sindicais, federações, confederações, centrais sindicais e serviços sociais autônomos;
+
+II - sociedades simples, inclusive sociedades cooperativas;
+
+III - fundações de direito privado; ou
+
+IV - condomínios edilícios.
+
+§ 2º Não estão obrigadas a efetuar a ==retenção== a que se refere o caput as pessoas jurídicas optantes pelo SIMPLES.
+
+§ 3º As retenções de que trata o caput serão efetuadas sem prejuízo da ==retenção== do imposto de renda na fonte das pessoas jurídicas sujeitas a alíquotas específicas previstas na legislação do imposto de renda.
+
+§ 4º (Vide Medida Provisória nº 232, 2004)
+
+
+**Art. 34 · Lei 10.833**
+
+**Art. 34.** Ficam obrigadas a efetuar as retenções na fonte do imposto de renda, da ==CSLL==, da ==COFINS== e da contribuição para o PIS/PASEP, a que se refere o art. 64 da Lei no 9.430, de 27 de dezembro de 1996, as seguintes entidades da administração pública federal: (Produção de efeito)
+
+I - empresas públicas;
+
+II - sociedades de economia mista; e
+
+III - demais entidades em que a União, direta ou indiretamente, detenha a maioria do capital social com direito a voto, e que dela recebam recursos do Tesouro Nacional e estejam obrigadas a registrar sua execução orçamentária e financeira na modalidade total no Sistema Integrado de Administração Financeira do Governo Federal - SIAFI.
+
+Parágrafo único. A ==retenção== a que se refere o caput deste artigo não se aplica na hipótese de pagamentos relativos à aquisição de: (Redação dada pela Lei nº 11.727, de 2008)
+
+I – petróleo, gasolina, gás natural, óleo diesel, gás liquefeito de petróleo, querosene de aviação e demais derivados de petróleo e gás natural; (Incluído pela Lei nº 11.727, de 2008)
+
+II – álcool, biodiesel e demais biocombustíveis. (Incluído pela Lei nº 11.727, de 2008)
+
+
+**Art. 974 · Decreto 9.580**
+
+**Art. 974.** As pessoas físicas ou jurídicas são obrigadas a prestar, na forma, no prazo e nas condições estabelecidos pela Secretaria da Receita Federal do Brasil do Ministério da Fazenda, informações sobre os rendimentos que pagaram ou creditaram no ano-calendário anterior, por si ou como representantes de terceiros, com indicação da natureza das respectivas importâncias, do nome, do endereço e do número de inscrição no CPF ou no CNPJ, das pessoas que o receberam, e o imposto sobre a renda retido na fonte (Decreto-Lei nº 1.968, de 23 de novembro de 1982, art. 11 ; e Lei nº 9.779, de 1999, art.16) .
+
+Pagamentos efetuados a terceiros
+
+
 **Palavras-chave:** retenção · csll · irrf · simples nacional · nota fiscal · antecipação · cofins · sem fins lucrativos
 
 **O que a banca cobra**
@@ -5718,7 +6498,13 @@ I - o direito de efetuar a ==opção== pelo regime de ==competência== de que tr
 
 II - o direito de alterar o regime adotado na forma prevista no inciso I, no decorrer do ano-calendário, é restrito às hipóteses em que ocorra elevada oscilação da taxa de câmbio.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 5º Considera-se elevada oscilação da taxa de câmbio, para a aplicação do disposto no inciso II do § 4º, aquela superior a percentual determinado pelo Poder Executivo federal ( Medida Provisória nº 2.158-35, de 2001, art. 30, § 5º ).
+
+§ 6º A ==opção== ou a sua alteração, efetuada na forma estabelecida no § 4º, deverá ser comunicada à Secretaria da Receita Federal do Brasil do Ministério da Fazenda ( Medida Provisória nº 2.158-35, de 2001, art. 30, § 6º ):
+
+I - no mês de janeiro de cada ano-calendário, na hipótese prevista no inciso I do § 4º; ou
+
+II - no mês posterior ao de sua ocorrência, na hipótese prevista no inciso II do § 4º.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -5764,7 +6550,15 @@ II - o direito de alterar o regime adotado na forma prevista no inciso I, no dec
 
 § 4º Os impostos pagos pela pessoa jurídica na aquisição de bens do ativo não circulante investimentos, imobilizado e intangível, poderão, a seu critério, ser registrados como custo de aquisição ou deduzidos como despesas operacionais, exceto aqueles pagos na importação de bens que serão acrescidos ao custo de aquisição (Lei nº 8.981, de 1995, art. 41, § 4º ; e Lei nº 6.404, de 1976, art. 178, § 1º) .
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 5º Não são dedutíveis como custo ou despesas operacionais as multas por infrações fiscais, exceto as de natureza compensatória e as impostas por infrações de que não resultem falta ou insuficiência de pagamento de tributo (Lei nº 8.981, de 1995, art. 41, § 5º) .
+
+§ 6º O valor da CSLL não poderá ser deduzido para fins de determinação do lucro real (Lei nº 9.316, de 1996, art. 1º) .
+
+§ 7º As contribuições sociais incidentes sobre o faturamento ou a receita bruta e sobre o valor das importações, pagas pela pessoa jurídica na aquisição de bens destinados ao ativo não circulante investimentos, imobilizado e intangível, serão acrescidas ao custo de aquisição (Lei nº 8.981, de 1995, art. 41, § 6º ; e Lei nº 6.404, de 1976, art. 178, § 1º) .
+
+Subseção XIII
+
+Do Fundo de Garantia do Tempo de Serviço
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -6235,7 +7029,55 @@ IV - do importador de bens ou serviços do exterior, ou de quem a lei a ele equi
 
 V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023) (Vide Lei Complementar nº 214, de 2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 1º As receitas dos Estados, do Distrito Federal e dos Municípios destinadas à ==seguridade social== constarão dos respectivos orçamentos, não integrando o orçamento da União.
+
+§ 2º A proposta de orçamento da ==seguridade social== será elaborada de forma integrada pelos órgãos responsáveis pela saúde, previdência social e assistência social, tendo em vista as metas e prioridades estabelecidas na lei de diretrizes orçamentárias, assegurada a cada área a gestão de seus recursos.
+
+§ 3º A pessoa jurídica em débito com o sistema da ==seguridade social==, como estabelecido em lei, não poderá contratar com o Poder Público nem dele receber benefícios ou incentivos fiscais ou creditícios. (Vide Medida Provisória nº 526, de 2011) (Vide Lei nº 12.453, de 2011) (Vide Emenda constitucional nº 106, de 2020)
+
+§ 4º A lei poderá instituir outras fontes destinadas a garantir a manutenção ou expansão da ==seguridade social==, obedecido o disposto no art. 154, I.
+
+§ 5º Nenhum benefício ou serviço da ==seguridade social== poderá ser criado, majorado ou estendido sem a correspondente fonte de custeio total.
+
+§ 6º As contribuições sociais de que trata este artigo só poderão ser exigidas após decorridos noventa dias da data da publicação da lei que as houver instituído ou modificado, não se lhes aplicando o disposto no art. 150, III, "b".
+
+§ 7º São isentas de contribuição para a ==seguridade social== as entidades beneficentes de assistência social que atendam às exigências estabelecidas em lei.
+
+§ 8º O produtor, o parceiro, o meeiro e o arrendatário rurais e o pescador artesanal, bem como os respectivos cônjuges, que exerçam suas atividades em regime de economia familiar, sem empregados permanentes, contribuirão para a ==seguridade social== mediante a aplicação de uma alíquota sobre o resultado da comercialização da produção e farão jus aos benefícios nos termos da lei. (Redação dada pela Emenda Constitucional nº 20, de 1998)
+
+§ 9º As contribuições sociais previstas no inciso I do caput deste artigo poderão ter alíquotas diferenciadas em razão da atividade econômica, da utilização intensiva de mão de obra, do porte da empresa ou da condição estrutural do mercado de trabalho, sendo também autorizada a adoção de bases de cálculo diferenciadas apenas no caso das alíneas "b" e "c" do inciso I do caput. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+§ 10. A lei definirá os critérios de transferência de recursos para o sistema único de saúde e ações de assistência social da União para os Estados, o Distrito Federal e os Municípios, e dos Estados para os Municípios, observada a respectiva contrapartida de recursos. (Incluído pela Emenda Constitucional nº 20, de 1998)
+
+§ 11. São vedados a moratória e o parcelamento em prazo superior a 60 (sessenta) meses e, na forma de lei complementar, a remissão e a anistia das contribuições sociais de que tratam a alínea "a" do inciso I e o inciso II do caput. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+§ 12. A lei definirá os setores de atividade econômica para os quais as contribuições incidentes na forma dos incisos I, b; e IV do capu t, serão não-cumulativas. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+§ 13. (Revogado). (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+§ 14. O segurado somente terá reconhecida como tempo de contribuição ao Regime Geral de Previdência Social a competência cuja contribuição seja igual ou superior à contribuição mínima mensal exigida para sua categoria, assegurado o agrupamento de contribuições. (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+§ 15. A contribuição prevista no inciso V do caput poderá ter sua alíquota fixada em lei ordinária. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 16. Aplica-se à contribuição prevista no inciso V do caput o disposto no art. 156-A, § 1º, I a VI, VIII, X a XIII, § 3º, § 5º, II a VI e IX, e §§ 6º a 11 e 13. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 17. A contribuição prevista no inciso V do caput não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, 156-A e 195, I, "b", e IV, e da contribuição para o Programa de Integração Social de que trata o art. 239. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 18. Lei estabelecerá as hipóteses de devolução da contribuição prevista no inciso V do caput a pessoas físicas, inclusive em relação a limites e beneficiários, com o objetivo de reduzir as desigualdades de renda. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 19. A devolução de que trata o § 18 não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 20. Fica autorizada a dedução de rendas e despesas específicas para fins de cômputo de renda mínima elegível para a concessão do benefício de que trata o inciso V do caput do art. 203 desta Constituição, exclusivamente na forma da lei. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 21. A concessão de benefícios assistenciais e previdenciários observará a data do requerimento administrativo para fins do início da percepção financeira. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 22. As avaliações periciais, médicas ou biopsicossociais realizadas em juízo adotarão os mesmos instrumentos, parâmetros técnicos e critérios de quesitação exigidos para a via administrativa em âmbito nacional, na forma da lei. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 23. A decisão judicial que afastar as conclusões de laudo ou parecer técnico da administração pública deverá ser fundamentada de forma expressa e específica, com a indicação pormenorizada das razões técnicas ou científicas que justifiquem a divergência. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 24. No âmbito judicial, a apresentação de documento ou fato determinante para a decisão sobre o deferimento de benefício e não submetido à análise administrativa ensejará suspensão processual imediata para reanálise administrativa, em até 60 (sessenta) dias. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 25. A expedição de requisições de pequeno valor ou precatórios observará o disposto nos §§ 20 a 24 deste artigo. (Incluído pela Emenda Constitucional nº 143, de 2026)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -6283,7 +7125,21 @@ V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emen
 
 § 2º As contribuições sociais e de intervenção no domínio econômico de que trata o caput deste artigo: (Incluído pela Emenda Constitucional nº 33, de 2001)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - não incidirão sobre as receitas decorrentes de exportação; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+II - incidirão também sobre a importação de produtos estrangeiros ou serviços; (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
+
+III - poderão ter alíquotas: (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+a) ad valorem , tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de importação, o valor aduaneiro; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+b) específica, tendo por base a unidade de medida adotada. (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 3º A pessoa natural destinatária das operações de importação poderá ser equiparada a pessoa jurídica, na forma da lei. (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 4º A lei definirá as hipóteses em que as contribuições incidirão uma única vez. (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 5º A União instituirá contribuição de intervenção no domínio econômico relativa a agentes econômicos de grande porte que prestem serviços digitais, destinada a prevenir e reduzir riscos decorrentes da exploração econômica da atenção, da intermediação ou dos dados de usuários no mercado brasileiro, observado o disposto no § 2º deste artigo e aplicando-se o disposto no inciso I do § 4º do art. 177 desta Constituição. (Incluído pela Emenda Constitucional nº 143, de 2026)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -6341,7 +7197,7 @@ c ) o resultado do período-base, apurado com observância da legislação comer
 
 6 - ==exclusão== do valor, corrigido monetariamente, das provisões adicionadas na forma do item 3, que tenham sido baixadas no curso de período-base. (Incluído pela Lei nº 8.034, de 1990)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º No caso de pessoa jurídica desobrigada de escrituração contábil, a base de cálculo da contribuição corresponderá a dez por cento da receita bruta auferida no período de 1º janeiro a 31 de dezembro de cada ano, ressalvado o disposto na alínea b do parágrafo anterior.
 
 
 > **Como já foi cobrado — FGV / 2026**
@@ -6448,7 +7304,7 @@ c ) o resultado do período-base, apurado com observância da legislação comer
 
 6 - exclusão do valor, corrigido monetariamente, das provisões adicionadas na forma do item 3, que tenham sido baixadas no curso de período-base. (Incluído pela Lei nº 8.034, de 1990)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º No caso de pessoa jurídica desobrigada de escrituração contábil, a base de cálculo da contribuição corresponderá a ==dez por cento== da ==receita bruta== auferida no período de 1º janeiro a 31 de dezembro de cada ano, ressalvado o disposto na alínea b do parágrafo anterior.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -6801,7 +7657,7 @@ c ) o resultado do período-base, apurado com observância da legislação comer
 
 6 - exclusão do valor, corrigido monetariamente, das provisões adicionadas na forma do item 3, que tenham sido baixadas no curso de período-base. (Incluído pela Lei nº 8.034, de 1990)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º No caso de pessoa jurídica desobrigada de escrituração contábil, a ==base de cálculo== da contribuição corresponderá a dez por cento da receita bruta auferida no período de 1º janeiro a 31 de dezembro de cada ano, ressalvado o disposto na alínea b do parágrafo anterior.
 
 
 > **Como já foi cobrado — FGV / 2022**
@@ -7072,7 +7928,15 @@ a) efetuaram o pagamento do Imposto de Renda e da contribuição social sobre o 
 
 b) demonstrarem, através de balanços ou balancetes mensais (art. 35): (Redação dada pela Lei nº 9.065, de 1995
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+b.1) que o valor pago a menor decorreu da apuração do ==lucro real== e da base de cálculo da contribuição social sobre o lucro, na forma da legislação comercial e fiscal; ou (Incluído pela Lei nº 9.065, de 1995
+
+b.2) a existência de prejuízos fiscais, a partir do mês de janeiro do referido ano-calendário. (Incluído pela Lei nº 9.065, de 1995
+
+§ 6º As pessoas jurídicas não enquadradas nas disposições contidas no § 5º deverão determinar, mensalmente, o ==lucro real== e a base de cálculo da contribuição social sobre o lucro, de acordo com a legislação comercial e fiscal.
+
+§ 7º Na hipótese do parágrafo anterior o imposto e a contribuição social sobre o lucro devidos terão por vencimento o último dia útil do mês subseqüente ao de encerramento do período mensal.
+
+(Revogado pela Lei nº 9.430, de 1996)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -7216,7 +8080,31 @@ VIII - 0,9 (nove décimos) do valor mensal do aluguel devido.
 
 § 1º As alternativas previstas nos incisos V, VI e VII, a critério da autoridade lançadora, poderão ter sua aplicação limitada, respectivamente, às atividades comerciais, industriais e de prestação de serviços e, no caso de empresas com atividade mista, ser adotados isoladamente em cada atividade.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º Para os efeitos da aplicação do disposto no inciso I, quando o ==lucro real== for decorrente de período-base anual, o valor que servirá de base ao arbitramento será proporcional ao número de meses do período-base considerado.
+
+§ 3º Para cálculo da atualização monetária a que se referem os incisos deste artigo, serão adotados os índices utilizados para fins de correção monetária das demonstrações financeiras, tomando-se como termo inicial a data do encerramento do período-base utilizado, e, como termo final, o mês a que se referir o arbitramento.
+
+§ 4º Nas alternativas previstas nos incisos V e VI do caput, as compras serão consideradas pelos valores totais das operações, devendo ser incluídos os valores decorrentes do ajuste a valor presente de que trata o inciso III do art. 184 da Lei nº 6.404, de 15 de dezembro de 1976. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+(Revogado pela Lei nº 9.430, de 1996)
+
+(Revogado pela Lei nº 9.430, de 1996)
+
+(Revogado pela Lei nº 9.430, de 1996)
+
+(Revogado pela Lei nº 9.430, de 1996)
+
+(Revogado pela Lei nº 9.430, de 1996)
+
+(Revogado pela Lei nº 9.430, de 1996)
+
+(Revogado pela Lei nº 9.430, de 1996)
+
+(Revogado pela Lei nº 9.249, de 1995)
+
+(Revogado pela Lei nº 9.249, de 1995)
+
+(Revogado pela Lei nº 9.249, de 1995)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -7274,7 +8162,11 @@ Parágrafo único. Os valores da contribuição social a que se refere este arti
 
 > **Pegadinha provável:** A banca pode admitir a dedução em apenas uma das duas bases.
 
-- **Art. 58 · Lei 8.981** — Para efeito de determinação da base de cálculo da contribuição social sobre o lucro, o lucro líquido ajustado poderá ser reduzido por compensação da b… (1 questão)
+**Art. 58 · Lei 8.981**
+
+**Art. 58.** Para efeito de determinação da base de cálculo da contribuição social sobre o lucro, o lucro líquido ajustado poderá ser reduzido por compensação da base de cálculo negativa, apurada em períodos-base anteriores em, no máximo, trinta por cento. (Vide Lei nº 9.065, de 1995
+
+
 **Palavras-chave:** lucro real · csll · dedução · união · financiar · seguridade social · importou · preços de transferência
 
 **O que a banca cobra**
@@ -7337,7 +8229,21 @@ Como regra, compete exclusivamente à ==União== instituir contribuições socia
 
 § 2º As ==contribuições sociais== e de intervenção no domínio econômico de que trata o caput deste artigo: (Incluído pela Emenda Constitucional nº 33, de 2001)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - não incidirão sobre as receitas decorrentes de exportação; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+II - incidirão também sobre a ==importação== de produtos estrangeiros ou serviços; (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
+
+III - poderão ter alíquotas: (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+a) ad valorem , tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de ==importação==, o valor aduaneiro; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+b) específica, tendo por base a unidade de medida adotada. (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 3º A pessoa natural destinatária das operações de ==importação== poderá ser equiparada a pessoa jurídica, na forma da lei. (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 4º A lei definirá as hipóteses em que as contribuições incidirão uma única vez. (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 5º A ==União== instituirá contribuição de intervenção no domínio econômico relativa a agentes econômicos de grande porte que prestem serviços digitais, destinada a prevenir e reduzir riscos decorrentes da exploração econômica da atenção, da intermediação ou dos dados de usuários no mercado brasileiro, observado o disposto no § 2º deste artigo e aplicando-se o disposto no inciso I do § 4º do art. 177 desta Constituição. (Incluído pela Emenda Constitucional nº 143, de 2026)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -7395,7 +8301,25 @@ II - poderão ser estabelecidas condições de enquadramento diferenciadas por E
 
 III - o recolhimento será unificado e centralizado e a distribuição da parcela de recursos pertencentes aos respectivos entes federados será imediata, vedada qualquer retenção ou condicionamento; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+IV - a arrecadação, a fiscalização e a cobrança poderão ser compartilhadas pelos entes federados, adotado cadastro nacional único de contribuintes. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+§ 1º A lei complementar de que trata o inciso III, d, também poderá instituir um regime único de arrecadação dos impostos e contribuições da ==União==, dos Estados, do Distrito Federal e dos Municípios, observado que: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+I - será opcional para o contribuinte; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+II - poderão ser estabelecidas condições de enquadramento diferenciadas por Estado; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+III - o recolhimento será unificado e centralizado e a distribuição da parcela de recursos pertencentes aos respectivos entes federados será imediata, vedada qualquer retenção ou condicionamento; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+IV - a arrecadação, a fiscalização e a cobrança poderão ser compartilhadas pelos entes federados, adotado cadastro nacional único de contribuintes. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 2º É facultado ao optante pelo regime único de que trata o § 1º apurar e recolher os tributos previstos nos arts. 156-A e 195, V, nos termos estabelecidos nesses artigos, hipótese em que as parcelas a eles relativas não serão cobradas pelo regime único. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 3º Na hipótese de o recolhimento dos tributos previstos nos arts. 156-A e 195, V, ser realizado por meio do regime único de que trata o § 1º, enquanto perdurar a opção: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+I - não será permitida a apropriação de créditos dos tributos previstos nos arts. 156-A e 195, V, pelo contribuinte optante pelo regime único; e (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+II - será permitida a apropriação de créditos dos tributos previstos nos arts. 156-A e 195, V, pelo adquirente não optante pelo regime único de que trata o § 1º de bens materiais ou imateriais, inclusive direitos, e de serviços do optante, em montante equivalente ao cobrado por meio do regime único. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -7443,7 +8367,13 @@ III - o recolhimento será unificado e centralizado e a distribuição da parcel
 
 § 5º A educação básica pública terá como fonte adicional de financiamento a contribuição social do ==salário-educação==, recolhida pelas empresas na forma da lei. (Redação dada pela Emenda Constitucional nº 53, de 2006) (Vide Decreto nº 6.003, de 2006)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 6º As cotas estaduais e municipais da arrecadação da contribuição social do ==salário-educação== serão distribuídas proporcionalmente ao número de alunos matriculados na educação básica nas respectivas redes públicas de ensino. (Incluído pela Emenda Constitucional nº 53, de 2006)
+
+§ 7º É vedado o uso dos recursos referidos no caput e nos §§ 5º e 6º deste artigo para pagamento de aposentadorias e de pensões. (Incluído pela Emenda Constitucional nº 108, de 2020)
+
+§ 8º Na hipótese de extinção ou de substituição de impostos, serão redefinidos os percentuais referidos no caput deste artigo e no inciso II do caput do art. 212-A, de modo que resultem recursos vinculados à manutenção e ao desenvolvimento do ensino, bem como os recursos subvinculados aos fundos de que trata o art. 212-A desta Constituição, em aplicações equivalentes às anteriormente praticadas. (Incluído pela Emenda Constitucional nº 108, de 2020)
+
+§ 9º A lei disporá sobre normas de fiscalização, de avaliação e de controle das despesas com educação nas esferas estadual, distrital e municipal. (Incluído pela Emenda Constitucional nº 108, de 2020)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -7547,7 +8477,21 @@ As ==contribuições sociais==, de intervenção no domínio econômico e de int
 
 § 2º As contribuições sociais e de intervenção no domínio econômico de que trata o caput deste artigo: (Incluído pela Emenda Constitucional nº 33, de 2001)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - não incidirão sobre as receitas decorrentes de exportação; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+II - incidirão também sobre a ==importação== de produtos estrangeiros ou serviços; (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
+
+III - poderão ter alíquotas: (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+a) ad valorem , tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de ==importação==, o valor aduaneiro; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+b) específica, tendo por base a unidade de medida adotada. (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 3º A pessoa natural destinatária das operações de ==importação== poderá ser equiparada a pessoa jurídica, na forma da lei. (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 4º A lei definirá as hipóteses em que as contribuições incidirão uma única vez. (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 5º A ==União== instituirá contribuição de intervenção no domínio econômico relativa a agentes econômicos de grande porte que prestem serviços digitais, destinada a prevenir e reduzir riscos decorrentes da exploração econômica da atenção, da intermediação ou dos dados de usuários no mercado brasileiro, observado o disposto no § 2º deste artigo e aplicando-se o disposto no inciso I do § 4º do art. 177 desta Constituição. (Incluído pela Emenda Constitucional nº 143, de 2026)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -7603,7 +8547,55 @@ IV - do importador de bens ou serviços do exterior, ou de quem a lei a ele equi
 
 V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023) (Vide Lei Complementar nº 214, de 2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 1º As receitas dos Estados, do Distrito Federal e dos Municípios destinadas à seguridade social constarão dos respectivos orçamentos, não integrando o orçamento da ==União==.
+
+§ 2º A proposta de orçamento da seguridade social será elaborada de forma integrada pelos órgãos responsáveis pela saúde, previdência social e assistência social, tendo em vista as metas e prioridades estabelecidas na lei de diretrizes orçamentárias, assegurada a cada área a gestão de seus recursos.
+
+§ 3º A pessoa jurídica em débito com o sistema da seguridade social, como estabelecido em lei, não poderá contratar com o Poder Público nem dele receber benefícios ou incentivos fiscais ou creditícios. (Vide Medida Provisória nº 526, de 2011) (Vide Lei nº 12.453, de 2011) (Vide Emenda constitucional nº 106, de 2020)
+
+§ 4º A lei poderá instituir outras fontes destinadas a garantir a manutenção ou expansão da seguridade social, obedecido o disposto no art. 154, I.
+
+§ 5º Nenhum benefício ou serviço da seguridade social poderá ser criado, majorado ou estendido sem a correspondente fonte de custeio total.
+
+§ 6º As contribuições sociais de que trata este artigo só poderão ser exigidas após decorridos noventa dias da data da publicação da lei que as houver instituído ou modificado, não se lhes aplicando o disposto no art. 150, III, "b".
+
+§ 7º São isentas de contribuição para a seguridade social as entidades beneficentes de assistência social que atendam às exigências estabelecidas em lei.
+
+§ 8º O produtor, o parceiro, o meeiro e o arrendatário rurais e o pescador artesanal, bem como os respectivos cônjuges, que exerçam suas atividades em regime de economia familiar, sem empregados permanentes, contribuirão para a seguridade social mediante a aplicação de uma alíquota sobre o resultado da comercialização da produção e farão jus aos benefícios nos termos da lei. (Redação dada pela Emenda Constitucional nº 20, de 1998)
+
+§ 9º As contribuições sociais previstas no inciso I do caput deste artigo poderão ter alíquotas diferenciadas em razão da atividade econômica, da utilização intensiva de mão de obra, do porte da empresa ou da condição estrutural do mercado de trabalho, sendo também autorizada a adoção de bases de cálculo diferenciadas apenas no caso das alíneas "b" e "c" do inciso I do caput. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+§ 10. A lei definirá os critérios de transferência de recursos para o sistema único de saúde e ações de assistência social da ==União== para os Estados, o Distrito Federal e os Municípios, e dos Estados para os Municípios, observada a respectiva contrapartida de recursos. (Incluído pela Emenda Constitucional nº 20, de 1998)
+
+§ 11. São vedados a moratória e o parcelamento em prazo superior a 60 (sessenta) meses e, na forma de lei complementar, a remissão e a anistia das contribuições sociais de que tratam a alínea "a" do inciso I e o inciso II do caput. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+§ 12. A lei definirá os setores de atividade econômica para os quais as contribuições incidentes na forma dos incisos I, b; e IV do capu t, serão não-cumulativas. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+§ 13. (Revogado). (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+§ 14. O segurado somente terá reconhecida como tempo de contribuição ao Regime Geral de Previdência Social a ==competência== cuja contribuição seja igual ou superior à contribuição mínima mensal exigida para sua categoria, assegurado o agrupamento de contribuições. (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+§ 15. A contribuição prevista no inciso V do caput poderá ter sua alíquota fixada em lei ordinária. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 16. Aplica-se à contribuição prevista no inciso V do caput o disposto no art. 156-A, § 1º, I a VI, VIII, X a XIII, § 3º, § 5º, II a VI e IX, e §§ 6º a 11 e 13. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 17. A contribuição prevista no inciso V do caput não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, 156-A e 195, I, "b", e IV, e da contribuição para o Programa de Integração Social de que trata o art. 239. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 18. Lei estabelecerá as hipóteses de devolução da contribuição prevista no inciso V do caput a pessoas físicas, inclusive em relação a limites e beneficiários, com o objetivo de reduzir as desigualdades de renda. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 19. A devolução de que trata o § 18 não será computada na receita corrente líquida da ==União== para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 20. Fica autorizada a dedução de rendas e despesas específicas para fins de cômputo de renda mínima elegível para a concessão do benefício de que trata o inciso V do caput do art. 203 desta Constituição, exclusivamente na forma da lei. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 21. A concessão de benefícios assistenciais e previdenciários observará a data do requerimento administrativo para fins do início da percepção financeira. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 22. As avaliações periciais, médicas ou biopsicossociais realizadas em juízo adotarão os mesmos instrumentos, parâmetros técnicos e critérios de quesitação exigidos para a via administrativa em âmbito nacional, na forma da lei. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 23. A decisão judicial que afastar as conclusões de laudo ou parecer técnico da administração pública deverá ser fundamentada de forma expressa e específica, com a indicação pormenorizada das razões técnicas ou científicas que justifiquem a divergência. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 24. No âmbito judicial, a apresentação de documento ou fato determinante para a decisão sobre o deferimento de benefício e não submetido à análise administrativa ensejará suspensão processual imediata para reanálise administrativa, em até 60 (sessenta) dias. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 25. A expedição de requisições de pequeno valor ou precatórios observará o disposto nos §§ 20 a 24 deste artigo. (Incluído pela Emenda Constitucional nº 143, de 2026)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -7645,7 +8637,13 @@ V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emen
 
 § 2º Os patrimônios acumulados do Programa de Integração Social e do Programa de Formação do Patrimônio do Servidor Público são preservados, mantendo-se os critérios de saque nas situações previstas nas leis específicas, com exceção da retirada por motivo de casamento, ficando vedada a distribuição da arrecadação de que trata o "caput" deste artigo, para depósito nas contas individuais dos participantes.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3º Aos empregados que percebam de empregadores que contribuem para o Programa de Integração Social ou para o Programa de Formação do Patrimônio do Servidor Público remuneração mensal de até 2 (duas) vezes o salário mínimo do ano-base para pagamento em 2025, corrigida, a partir de 2026, pela variação anual do Índice Nacional de Preços ao Consumidor (INPC), calculado e divulgado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou de outro índice que vier a substituí-lo, acumulada no segundo exercício anterior ao de pagamento do benefício, é assegurado o pagamento de 1 (um) salário mínimo anual, computado nesse valor o rendimento das contas individuais, no caso daqueles que já participavam dos referidos Programas, até a data de promulgação desta Constituição.
+
+§ 3º-A. O limite para elegibilidade do benefício de que trata o § 3º deste artigo não será inferior ao valor equivalente ao salário mínimo do período trabalhado multiplicado pelo índice de 1,5 (um inteiro e cinco décimos). (Incluído pela Emenda Constitucional nº 135, de 2024)
+
+§ 4º O financiamento do seguro-desemprego receberá uma contribuição adicional da empresa cujo índice de rotatividade da força de trabalho superar o índice médio da rotatividade do setor, na forma estabelecida por lei.
+
+§ 5º Os programas de desenvolvimento econômico financiados na forma do § 1º e seus resultados serão anualmente avaliados e divulgados em meio de comunicação social eletrônico e apresentados em reunião da comissão mista permanente de que trata o § 1º do art. 166. (Incluído pela Emenda Constitucional nº 103, de 2019)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -7795,7 +8793,31 @@ V - referentes a:
 
 a) vendas canceladas e aos descontos incondicionais concedidos;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+b) reversões de provisões e recuperações de créditos baixados como perda, que não representem ingresso de novas receitas, o resultado positivo da avaliação de investimentos pelo valor do patrimônio líquido e os lucros e dividendos derivados de participações societárias, que tenham sido computados como receita; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+
+VI - de que trata o inciso IV do caput do art. 187 da Lei nº 6.404, de 15 de dezembro de 1976, decorrentes da venda de bens do ativo não circulante, classificado como investimento, imobilizado ou intangível; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+
+VII - decorrentes de transferência onerosa a outros contribuintes do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS de créditos de ICMS originados de operações de exportação, conforme o disposto no inciso II do § 1º do art. 25 da Lei Complementar no 87, de 13 de setembro de 1996. (Incluído pela Lei nº 11.945, de 2009). (Produção de efeitos).
+
+VIII - financeiras decorrentes do ajuste a ==valor presente== de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 15 de dezembro de 1976, referentes a receitas excluídas da base de cálculo da Contribuição para o ==PIS/Pasep==; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+IX - relativas aos ganhos decorrentes de avaliação de ativo e passivo com base no valor justo; (Incluído pela Lei nº 12.973, de 2014) (Vigência) (Vide Lei nº 14.789, de 2023) (Produção de efeitos)
+
+(Revogado pela Lei nº 14.789, de 2023) (Produção de efeitos)
+
+XI - reconhecidas pela construção, recuperação, reforma, ampliação ou melhoramento da infraestrutura, cuja contrapartida seja ativo intangível representativo de direito de exploração, no caso de contratos de concessão de serviços públicos; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+XII - relativas ao valor do imposto que deixar de ser pago em virtude das isenções e reduções de que tratam as alíneas “a”, “b”, “c” e “e” do § 1º do art. 19 do Decreto-Lei nº 1.598, de 1977; (Redação dada pela Medida Provisória nº 1.159, de 2023) Vigência encerrada
+
+XII - relativas ao valor do imposto que deixar de ser pago em virtude das isenções e reduções de que tratam as alíneas “a”, “b”, “c” e “e” do § 1º do art. 19 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977; (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+XIII - relativas ao prêmio na emissão de debêntures; e (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+XIV - relativas ao valor do ICMS que tenha incidido sobre a operação. (Incluído pela Lei nº 14.592, de 2023)
 
 
 > **Como já foi cobrado — CEBRASPE / 2023**
@@ -7835,7 +8857,139 @@ IV - aluguéis de prédios, máquinas e equipamentos, pagos a pessoa jurídica, 
 
 V - valor das contraprestações de operações de arrendamento mercantil de pessoa jurídica, exceto de optante pelo Sistema Integrado de Pagamento de Impostos e Contribuições das Microempresas e das Empresas de Pequeno Porte - SIMPLES; (Redação dada pela Lei nº 10.865, de 2004)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VI - máquinas, equipamentos e outros bens incorporados ao ativo imobilizado, adquiridos ou fabricados para locação a terceiros, ou para utilização na produção de bens destinados à venda ou na prestação de serviços; (Redação dada pela Lei nº 11.196, de 2005)
+
+VII - edificações e benfeitorias em imóveis próprios ou de terceiros, utilizados nas atividades da empresa;
+
+VIII - bens recebidos em devolução cuja receita de venda tenha integrado faturamento do mês ou de mês anterior, e tributada conforme o disposto nesta Lei;
+
+IX - armazenagem de mercadoria e frete na operação de venda, nos casos dos incisos I e II, quando o ônus for suportado pelo vendedor.
+
+X - vale-transporte, vale-refeição ou vale-alimentação, fardamento ou uniforme fornecidos aos empregados por pessoa jurídica que explore as atividades de prestação de serviços de limpeza, conservação e manutenção. (Incluído pela Lei nº 11.898, de 2009)
+
+XI - bens incorporados ao ativo intangível, adquiridos para utilização na produção de bens destinados a venda ou na prestação de serviços. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 1º Observado o disposto no § 15 deste artigo, o crédito será determinado mediante a aplicação da alíquota prevista no caput do art. 2º desta Lei sobre o valor: (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeito)
+
+I - dos itens mencionados nos incisos I e II do caput, adquiridos no mês;
+
+II - dos itens mencionados nos incisos III a V e IX do caput, incorridos no mês;
+
+III - dos encargos de depreciação e amortização dos bens mencionados nos incisos VI, VII e XI do caput, incorridos no mês; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+
+IV - dos bens mencionados no inciso VIII do caput, devolvidos no mês.
+
+§ 2º Não dará direito a crédito o valor: (Redação dada pela Lei nº 10.865, de 2004)
+
+Vigência encerrada
+
+I - de mão de obra paga a pessoa física; (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+II - da aquisição de bens ou serviços não sujeitos ao pagamento da contribuição, inclusive no caso de isenção, esse último quando revendidos ou utilizados como insumo em produtos ou serviços sujeitos à alíquota 0 (zero), isentos ou não alcançados pela contribuição; e (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+III - do ICMS que tenha incidido sobre a operação de aquisição. (Incluído pela Lei nº 14.592, de 2023)
+
+§ 3º O direito ao crédito aplica-se, exclusivamente, em relação:
+
+I - aos bens e serviços adquiridos de pessoa jurídica domiciliada no País;
+
+II - aos custos e despesas incorridos, pagos ou creditados a pessoa jurídica domiciliada no País;
+
+III - aos bens e serviços adquiridos e aos custos e despesas incorridos a partir do mês em que se iniciar a aplicação do disposto nesta Lei.
+
+§ 4º O crédito não aproveitado em determinado mês poderá sê-lo nos meses subseqüentes.
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+: (Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+§ 7º Na hipótese de a pessoa jurídica sujeitar-se à incidência não-cumulativa da ==COFINS==, em relação apenas à parte de suas receitas, o crédito será apurado, exclusivamente, em relação aos custos, despesas e encargos vinculados a essas receitas.
+
+§ 8º Observadas as normas a serem editadas pela Secretaria da Receita Federal, no caso de custos, despesas e encargos vinculados às receitas referidas no § 7º e àquelas submetidas ao regime de incidência cumulativa dessa contribuição, o crédito será determinado, a critério da pessoa jurídica, pelo método de:
+
+I - apropriação direta, inclusive em relação aos custos, por meio de sistema de contabilidade de custos integrada e coordenada com a escrituração; ou
+
+II - rateio proporcional, aplicando-se aos custos, despesas e encargos comuns a relação percentual existente entre a receita bruta sujeita à incidência não-cumulativa e a receita bruta total, auferidas em cada mês.
+
+§ 9º O método eleito pela pessoa jurídica para determinação do crédito, na forma do § 8º, será aplicado consistentemente por todo o ano-calendário e, igualmente, adotado na apuração do crédito relativo à contribuição para o ==PIS/PASEP== não-cumulativa, observadas as normas a serem editadas pela Secretaria da Receita Federal.
+
+§ 10. O valor dos créditos apurados de acordo com este artigo não constitui receita bruta da pessoa jurídica, servindo somente para dedução do valor devido da contribuição.
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+§ 13. Deverá ser estornado o crédito da ==COFINS== relativo a bens adquiridos para revenda ou utilizados como insumos na prestação de serviços e na produção ou fabricação de bens ou produtos destinados à venda, que tenham sido furtados ou roubados, inutilizados ou deteriorados, destruídos em sinistro ou, ainda, empregados em outros produtos que tenham tido a mesma destinação. (Incluído pela Lei nº 10.865, de 2004)
+
+§ 14. Opcionalmente, o contribuinte poderá calcular o crédito de que trata o inciso III do § 1º deste artigo, relativo à aquisição de máquinas e equipamentos destinados ao ativo imobilizado, no prazo de 4 (quatro) anos, mediante a aplicação, a cada mês, das alíquotas referidas no caput do art. 2º desta Lei sobre o valor correspondente a 1/48 (um quarenta e oito avos) do valor de aquisição do bem, de acordo com regulamentação da Secretaria da Receita Federal. (Incluído pela Lei nº 10.865, de 2004)
+
+§ 15. O crédito, na hipótese de aquisição, para revenda, de papel imune a impostos de que trata o art. 150, inciso VI, alínea d da Constituição Federal, quando destinado à impressão de periódicos, será determinado mediante a aplicação da alíquota prevista no § 2º do art. 2º desta Lei. (Incluído pela Lei nº 10.865, de 2004)
+
+§ 16. Opcionalmente, o contribuinte poderá calcular o crédito de que trata o inciso III do § 1º deste artigo, relativo à aquisição de embalagens de vidro retornáveis, classificadas no código 7010.90.21 da Tipi, destinadas ao ativo imobilizado, de acordo com regulamentação da Secretaria da Receita Federal do Brasil: (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeito)
+
+I – no prazo de 12 (doze) meses, à razão de 1/12 (um doze avos); ou (Incluído pela Lei nº 11.727, de 2008) (Produção de efeito)
+
+§ 16. Opcionalmente, o sujeito passivo poderá calcular o crédito de que trata o inciso III do § 1º deste artigo, relativo à aquisição de embalagens de vidro retornáveis classificadas no código 7010.90.21 da Tipi, destinadas ao ativo imobilizado, de acordo com regulamentação da Secretaria da Receita Federal do Brasil, no prazo de 12 (doze) meses, à razão de 1/12 (um doze avos). (Redação dada pela Lei nº 13.097, de 2015) (Vigência)
+
+I - (revogado); (Redação dada pela Lei nº 13.097, de 2015) (Vigência)
+
+II - (revogado). (Redação dada pela Lei nº 13.097, de 2015) (Vigência)
+
+§ 17. Ressalvado o disposto no § 2º deste artigo e nos §§ 1º a 3º do art. 2º desta Lei, na aquisição de mercadoria produzida por pessoa jurídica estabelecida na Zona Franca de Manaus, consoante projeto aprovado pelo Conselho de Administração da Superintendência da Zona Franca de Manaus (Suframa), o crédito será determinado mediante a aplicação da alíquota: (Redação dada pela Lei nº 12.507, de 2011)
+
+I - de 5,60% (cinco inteiros e sessenta centésimos por cento), nas operações com os bens referidos no inciso VI do art. 28 da Lei no 11.196, de 21 de novembro de 2005; (Incluído pela Lei nº 12.507, de 2011)
+
+II - de 7,60% (sete inteiros e sessenta centésimos por cento), na situação de que trata a alínea “b” do inciso II do § 5º do art. 2º desta Lei; e (Incluído pela Lei nº 12.507, de 2011)
+
+III - de 4,60% (quatro inteiros e sessenta centésimos por cento), nos demais casos. (Incluído pela Lei nº 12.507, de 2011)
+
+§ 18. No caso de devolução de vendas efetuadas em períodos anteriores, o crédito calculado mediante a aplicação da alíquota incidente na venda será apropriado no mês do recebimento da devolução. (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeitos)
+
+§ 19. As pessoas jurídicas que contratem serviço de transporte de carga prestado por: (Redação dada pela Lei nº 14.440, de 2022)
+
+I – pessoa física, transportador autônomo, poderá descontar, da ==Cofins== devida em cada período de apuração, crédito presumido calculado sobre o valor dos pagamentos efetuados por esses serviços; (Incluído pela Lei nº 11.051, de 2004)
+
+II - pessoa jurídica transportadora, optante pelo SIMPLES, poderá descontar, da ==Cofins== devida em cada período de apuração, crédito calculado sobre o valor dos pagamentos efetuados por esses serviços. (Incluído pela Lei nº 11.051, de 2004) (Vigência)
+
+§ 20. Relativamente aos créditos referidos no § 19 deste artigo, seu montante será determinado mediante aplicação, sobre o valor dos mencionados pagamentos, de alíquota correspondente a 75% (setenta e cinco por cento) daquela constante do art. 2º desta Lei. (Incluído pela Lei nº 11.051, de 2004) (Vigência)
+
+§ 21. Não integram o valor das máquinas, equipamentos e outros bens fabricados para incorporação ao ativo imobilizado na forma do inciso VI do caput deste artigo os custos de que tratam os incisos do § 2º deste artigo. (Incluído dada pela Lei nº 11.196, de 2005)
+
+§ 22. (Vide Medida Provisória nº 413, de 2008).
+
+Leis nºs 7.965, de 22 de dezembro de 1989 8.256, de 25 de novembro de 1991 art. 11 da Lei no 8.387, de 30 de dezembro de 1991 Lei no 8.857, de 8 de março de 1994
+
+§ 23. O disposto no § 17 deste artigo também se aplica na hipótese de aquisição de mercadoria produzida por pessoa jurídica estabelecida nas Áreas de Livre Comércio de que tratam as Leis nºs 7.965, de 22 de dezembro de 1989, , e 8.256, de 25 de novembro de 1991, o art. 11 da Lei no 8.387, de 30 de dezembro de 1991, e a Lei no 8.857, de 8 de março de 1994. (Incluído pela Lei nº 11.945, de 2009). (Produção de efeito).
+
+§ 24. Ressalvado o disposto no § 2º deste artigo e nos §§ 1º a 3º do art. 2º desta Lei, na hipótese de aquisição de mercadoria revendida por pessoa jurídica comercial estabelecida nas Áreas de Livre Comércio referidas no § 23 deste artigo, o crédito será determinado mediante a aplicação da alíquota de 3% (três por cento). (Incluído pela Lei nº 11.945, de 2009).
+
+§ 25. No cálculo do crédito de que tratam os incisos do caput, poderão ser considerados os valores decorrentes do ajuste a ==valor presente== de que trata o inciso III do caput do art. 184 da Lei nº 6.404, de 15 de dezembro de 1976. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 26. O disposto nos incisos VI e VII do caput não se aplica no caso de bem objeto de arrendamento mercantil, na pessoa jurídica arrendatária. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 27. Para fins do disposto nos incisos VI e VII do caput, fica vedado o desconto de quaisquer créditos calculados em relação a: (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+I - encargos associados a empréstimos registrados como custo na forma da alínea “b” do § 1º do art. 17 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977; e (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+II - custos estimados de desmontagem e remoção do imobilizado e de restauração do local em que estiver situado. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 28. No cálculo dos créditos a que se referem os incisos VI e VII do caput, não serão computados os ganhos e perdas decorrentes de avaliação de ativo com base no valor justo. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 29. Na execução de contratos de concessão de serviços públicos, os créditos gerados pelos serviços de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura, quando a receita correspondente tiver contrapartida em ativo intangível, representativo de direito de exploração, ou em ativo financeiro, somente poderão ser aproveitados, no caso do ativo intangível, à medida que este for amortizado e, no caso do ativo financeiro, na proporção de seu recebimento, excetuado, para ambos os casos, o crédito previsto no inciso VI do caput. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 30. O disposto no inciso XI do caput não se aplica ao ativo intangível referido no § 29. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -7877,7 +9031,33 @@ III - auferidas pela pessoa jurídica revendedora, na revenda de mercadorias em 
 
 V - referentes a:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+a) vendas canceladas e aos descontos incondicionais concedidos;
+
+b) reversões de provisões e recuperações de créditos baixados como perda que não representem ingresso de novas receitas, o resultado positivo da avaliação de investimentos pelo valor do patrimônio líquido e os lucros e dividendos derivados de participações societárias, que tenham sido computados como receita; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+
+º
+
+VI - decorrentes de transferência onerosa a outros contribuintes do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS de créditos de ICMS originados de operações de exportação, conforme o disposto no inciso II do § 1º do art. 25 da Lei Complementar no 87, de 13 de setembro de 1996. (Incluído pela Lei nº 11.945, de 2009). (Produção de efeito).
+
+VII - financeiras decorrentes do ajuste a ==valor presente== de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 15 de dezembro de 1976, referentes a receitas excluídas da base de cálculo da ==Cofins==; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+VIII - relativas aos ganhos decorrentes de avaliação do ativo e passivo com base no valor justo; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+(Revogado Lei nº 14.789, de 2023) (Produção de efeitos)
+
+X - reconhecidas pela construção, recuperação, reforma, ampliação ou melhoramento da infraestrutura, cuja contrapartida seja ativo intangível representativo de direito de exploração, no caso de contratos de concessão de serviços públicos; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+Vigência encerrada
+
+XI - relativas ao valor do imposto que deixar de ser pago em virtude das isenções e reduções de que tratam as alíneas “a”, “b”, “c” e “e” do § 1º do art. 19 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977; (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+XII - relativas ao prêmio na emissão de debêntures; e (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+XIII - relativas ao valor do ICMS que tenha incidido sobre a operação. (Redação dada pela Lei nº 14.592, de 2023)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -7937,9 +9117,59 @@ Parágrafo único. Se o dia do vencimento de que trata o caput deste artigo não
 
 > **Pegadinha provável:** Trocar a antecipação pela prorrogação para o dia útil seguinte.
 
-- **Art. 18 · Lei 10.637** — Os débitos relativos à contribuição para o Programa de Formação do Patrimônio do Servidor Público (Pasep) dos Estados, do Distrito Federal e dos Munic… (1 questão)
-- **Art. 19 · Lei 10.637** — O regime especial de parcelamento referido no art. 18 implica a consolidação dos débitos na data da opção e abrangerá a totalidade dos débitos existen… (1 questão)
-- **Art. 70 · Lei 10.833** — O descumprimento pelo importador, exportador ou adquirente de mercadoria importada por sua conta e ordem, da obrigação de manter, em boa guarda e orde… (1 questão)
+**Art. 18 · Lei 10.637**
+
+**Art. 18.** Os débitos relativos à contribuição para o Programa de Formação do Patrimônio do Servidor Público (Pasep) dos Estados, do Distrito Federal e dos Municípios, bem como de suas autarquias e fundações públicas, sem exigibilidade suspensa, correspondentes a ==fato gerador== ocorrido até 30 de abril de 2002, poderão ser pagos mediante regime especial de parcelamento, por opção da pessoa jurídica de direito público interno devedora.
+
+Parágrafo único. A opção referida no caput deverá ser formalizada até o último dia útil do mês de setembro de 2002, nos termos e condições estabelecidos pela Secretaria da Receita Federal.
+
+
+**Art. 19 · Lei 10.637**
+
+**Art. 19.** O regime especial de parcelamento referido no art. 18 implica a consolidação dos débitos na data da opção e abrangerá a totalidade dos débitos existentes em nome da optante, constituídos ou não, inclusive os juros de mora incidentes até a data de opção.
+
+Parágrafo único. O débito consolidado na forma deste artigo:
+
+I - sujeitar-se-á, a partir da data da consolidação, a juros equivalentes à taxa do Selic para títulos federais, acumulada mensalmente, calculados a partir da data de deferimento do pedido até o mês anterior ao do pagamento, e adicionados de 1% (um por cento) relativamente ao mês em que o pagamento estiver sendo feito;
+
+II - será pago mensalmente, até o último dia útil da primeira quinzena de cada mês, no valor equivalente a 5% (cinco por cento) do valor devido no mesmo mês pela optante, relativo ao Pasep correspondente ao ==fato gerador== ocorrido no mês imediatamente anterior, até a liquidação total do débito;
+
+III - a última parcela será paga pelo valor residual do débito, quando inferior ao referido no inciso II.
+
+
+**Art. 70 · Lei 10.833**
+
+**Art. 70.** O descumprimento pelo importador, exportador ou adquirente de mercadoria importada por sua conta e ordem, da obrigação de manter, em boa guarda e ordem, os documentos relativos às transações que realizarem, pelo prazo decadencial estabelecido na legislação tributária a que estão submetidos, ou da obrigação de os apresentar à fiscalização aduaneira quando exigidos, implicará: (Vide)
+
+I - se relativo aos documentos comprobatórios da transação comercial ou os respectivos registros contábeis:
+
+a) a apuração do valor aduaneiro com base em método substitutivo ao valor de transação, caso exista dúvida quanto ao valor aduaneiro declarado; e
+
+b) o não-reconhecimento de tratamento mais benéfico de natureza tarifária, tributária ou aduaneira eventualmente concedido, com efeito retroativos à data do ==fato gerador==, caso não sejam apresentadas provas do regular cumprimento das condições previstas na legislação específica para obtê-lo;
+
+II - se relativo aos documentos obrigatórios de instrução das declarações aduaneiras:
+
+a) o arbitramento do preço da mercadoria para fins de determinação da base de cálculo, conforme os critérios definidos no art. 88 da Medida Provisória no 2.158-35, de 24 de agosto de 2001, se existir dúvida quanto ao preço efetivamente praticado; e
+
+b) a aplicação cumulativa das multas de:
+
+1. 5% (cinco por cento) do valor aduaneiro das mercadorias importadas; e
+
+2. 100% (cem por cento) sobre a diferença entre o preço declarado e o preço efetivamente praticado na importação ou entre o preço declarado e o preço arbitrado.
+
+§ 1º Os documentos de que trata o caput compreendem os documentos de instrução das declarações aduaneiras, a correspondência comercial, incluídos os documentos de negociação e cotação de preços, os instrumentos de contrato comercial, financeiro e cambial, de transporte e seguro das mercadorias, os registros contábeis e os correspondentes documentos fiscais, bem como outros que a Secretaria da Receita Federal venha a exigir em ato normativo.
+
+§ 2º Nas hipóteses de incêndio, furto, roubo, extravio ou qualquer outro sinistro que provoque a perda ou deterioração dos documentos a que se refere o § 1º, deverá ser feita comunicação, por escrito, no prazo de 48 (quarenta e oito) horas do sinistro, à unidade de fiscalização aduaneira da Secretaria da Receita Federal que jurisdicione o domicílio matriz do sujeito passivo.
+
+§ 3º As multas previstas no inciso II do caput não se aplicam no caso de regular comunicação da ocorrência de um dos eventos previstos no § 2º.
+
+§ 4º Somente produzirá efeito a comunicação realizada dentro do prazo referido no § 2º e instruída com os documentos que comprovem o registro da ocorrência junto à autoridade competente para apurar o fato.
+
+§ 5º No caso de encerramento das atividades da pessoa jurídica, a guarda dos documentos referidos no caput será atribuída à pessoa responsável pela guarda dos demais documentos fiscais, nos termos da legislação específica.
+
+§ 6º A aplicação do disposto neste artigo não prejudica a aplicação das multas previstas no art. 107 do Decreto-Lei no 37, de 18 de novembro de 1966, com a redação dada pelo art. 77 desta Lei, nem a aplicação de outras penalidades cabíveis.
+
+
 **Palavras-chave:** cofins · fato gerador · parcela única · pis/cofins · total das receitas · valor presente · incidência monofásica · pis/pasep
 
 **O que a banca cobra**
@@ -8135,7 +9365,71 @@ b) sujeitas à substituição tributária da ==COFINS==;
 
 c) referidas no art. 5º da Lei no 9.716, de 26 de novembro de 1998;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VIII - as receitas decorrentes de prestação de serviços de telecomunicações;
+
+IX - as receitas decorrentes de venda de jornais e periódicos e de prestação de serviços das empresas jornalísticas e de radiodifusão sonora e de sons e imagens; (Redação dada pela Lei nº 10.865, de 2004)
+
+X - as receitas submetidas ao regime especial de tributação previsto no art. 47 da Lei no 10.637, de 30 de dezembro de 2002;
+
+XI - as receitas relativas a contratos firmados anteriormente a 31 de outubro de 2003:
+
+a) com prazo superior a 1 (um) ano, de administradoras de planos de consórcios de bens móveis e imóveis, regularmente autorizadas a funcionar pelo Banco Central;
+
+b) com prazo superior a 1 (um) ano, de construção por empreitada ou de fornecimento, a preço predeterminado, de bens ou serviços;
+
+c) de construção por empreitada ou de fornecimento, a preço predeterminado, de bens ou serviços contratados com pessoa jurídica de direito público, empresa pública, sociedade de economia mista ou suas subsidiárias, bem como os contratos posteriormente firmados decorrentes de propostas apresentadas, em processo licitatório, até aquela data;
+
+XII - as receitas decorrentes de prestação de serviços de transporte coletivo rodoviário, metroviário, ferroviário e aquaviário de passageiros;
+
+XIII - as receitas decorrentes de serviços: (Redação dada pela Lei nº 10.865, de 2004)
+
+a) prestados por hospital, pronto-socorro, clínica médica, odontológica, de fisioterapia e de fonoaudiologia, e laboratório de anatomia patológica, citológica ou de análises clínicas; e (Incluído pela Lei nº 10.865, de 2004)
+
+b) de diálise, raios X, radiodiagnóstico e radioterapia, quimioterapia e de banco de sangue; (Incluído pela Lei nº 10.865, de 2004)
+
+XIV - as receitas decorrentes de prestação de serviços de educação infantil, ensinos fundamental e médio e educação superior.
+
+XV - as receitas decorrentes de vendas de mercadorias realizadas pelas pessoas jurídicas referidas no art. 15 do Decreto-Lei no 1.455, de 7 de abril de 1976; (Incluído pela Lei nº 10.865, de 2004)
+
+XVI - as receitas decorrentes de prestação de serviço de transporte coletivo de passageiros, efetuado por empresas regulares de linhas aéreas domésticas, e as decorrentes da prestação de serviço de transporte de pessoas por empresas de táxi aéreo; (Incluído pela Lei nº 10.865, de 2004)
+
+XVII - as receitas auferidas por pessoas jurídicas, decorrentes da edição de periódicos e de informações neles contidas, que sejam relativas aos assinantes dos serviços públicos de telefonia; (Incluído pela Lei nº 10.865, de 2004)
+
+XVIII – as receitas decorrentes de prestação de serviços com aeronaves de uso agrícola inscritas no Registro Aeronáutico Brasileiro (RAB); (Incluído pela Lei nº 10.865, de 2004)
+
+XIX – as receitas decorrentes de prestação de serviços das empresas de call center, telemarketing, telecobrança e de teleatendimento em geral; (Incluído pela Lei nº 10.865, de 2004)
+
+XX - as receitas decorrentes da execução por administração, empreitada ou subempreitada de obras de construção civil, até 31 de dezembro de 2010; (Redação dada pela Medida Provisória nº 451, de 2008).
+
+XX – as receitas decorrentes da execução por administração, empreitada ou subempreitada, de obras de construção civil, até 31 de dezembro de 2015; (Redação dada pela Lei nº 12.375, de 2010)
+
+XX - as receitas decorrentes da execução por administração, empreitada ou subempreitada, de obras de construção civil; (Redação dada pela Lei nº 13.043, de 2014) Vigência
+
+XXI – as receitas auferidas por parques temáticos, e as decorrentes de serviços de hotelaria e de organização de feiras e eventos, conforme definido em ato conjunto dos Ministérios da Fazenda e do Turismo. (Incluído pela Lei nº 10.865, de 2004)
+
+XXII - as receitas decorrentes da prestação de serviços postais e telegráficos prestados pela Empresa Brasileira de Correios e Telégrafos; (Incluído pela Lei nº 10.925, de 2004) (Vide Lei nº 10.925, de 2004)
+
+XXIII - as receitas decorrentes de prestação de serviços públicos de concessionárias operadoras de rodovias; (Incluído pela Lei nº 10.925, de 2004)
+
+XXIV - as receitas decorrentes da prestação de serviços das agências de viagem e de viagens e turismo. (Incluído pela Lei nº 10.925, de 2004)
+
+XXV - as receitas auferidas por empresas de serviços de informática, decorrentes das atividades de desenvolvimento de software e o seu licenciamento ou cessão de direito de uso, bem como de análise, programação, instalação, configuração, assessoria, consultoria, suporte técnico e manutenção ou atualização de software, compreendidas ainda como softwares as páginas eletrônicas. (Incluído pela Lei nº 11.051, de 2004)
+
+XXVI - as receitas relativas às atividades de revenda de imóveis, desmembramento ou loteamento de terrenos, incorporação imobiliária e construção de prédio destinado à venda, quando decorrentes de contratos de longo prazo firmados antes de 31 de outubro de 2003; (Incluído dada pela Lei nº 11.196, de 2005)
+
+XXVII – (VETADO) (Incluído e vetado pela Lei nº 11.196, de 2005)
+
+XXVIII - (VETADO); (Incluído e vetado pela Lei nº 12.766, de 2012) Produção de efeito
+
+XXIX - as receitas decorrentes de operações de comercialização de pedra britada, de areia para construção civil e de areia de brita. (Incluído pela Lei nº 12.766, de 2012) Produção de efeito
+
+XXX - as receitas decorrentes da alienação de participações societárias. (Incluído pela Lei nº 13.043, de 2014) Vigência
+
+§ 1º Ficam convalidados os recolhimentos efetuados de acordo com a atual redação do inciso IX deste artigo. (Redação dada pela Lei nº 11.051, de 2004)
+
+§ 2º O disposto no inciso XXV do caput deste artigo não alcança a comercialização, licenciamento ou cessão de direito de uso de software importado. (Incluído pela Lei nº 11.051, de 2004)
+
+Parágrafo único. Se o dia do vencimento de que trata o caput não for dia útil, considerar-se-á antecipado o prazo para o primeiro dia útil que o anteceder. (Incluído pela Medida Provisória nº 447, de 2008)
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -8195,7 +9489,11 @@ c) referidas no art. 5º da Lei no 9.716, de 26 de novembro de 1998;
 
 > **Pegadinha provável:** A banca pode trocar o sujeito para direito público ou a base para o lucro.
 
-- **Art. 4 · Lei 9.718** — As contribuições para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público - PIS/PASEP e para o Financiamento da Segurida… (1 questão)
+**Art. 4 · Lei 9.718**
+
+**Art. 4º** As contribuições para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público - ==PIS/PASEP== e para o Financiamento da Seguridade Social - ==COFINS== devidas pelas refinarias de petróleo serão calculadas, respectivamente, com base nas seguintes alíquotas:
+
+
 **Palavras-chave:** faturamento · receita bruta · pis/pasep · cofins · distribuidora · senac · sindicato · condomínio
 
 **O que a banca cobra**
@@ -8271,7 +9569,99 @@ IV - as receitas de que trata o inciso IV do caput do art. 187 da Lei no 6.404, 
 
 (Revogado pela Lei nº 12.973, de 2014) (Vigência)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VI - a receita reconhecida pela construção, recuperação, ampliação ou melhoramento da infraestrutura, cuja contrapartida seja ativo intangível representativo de direito de exploração, no caso de contratos de concessão de serviços públicos. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+(Revogado pela Lei nº 11.051, de 2004)
+
+§ 4º Nas operações de câmbio, realizadas por instituição autorizada pelo Banco Central do Brasil, considera-se ==receita bruta== a diferença positiva entre o preço de venda e o preço de compra da moeda estrangeira.
+
+§ 5º Na hipótese das pessoas jurídicas referidas no § 1º do art. 22 da Lei nº 8.212, de 24 de julho de 1991, serão admitidas, para os efeitos da ==COFINS==, as mesmas exclusões e deduções facultadas para fins de determinação da ==base de cálculo== da contribuição para o ==PIS/PASEP==.
+
+§ 6º Na determinação da ==base de cálculo== das contribuições para o ==PIS/PASEP== e ==COFINS==, as pessoas jurídicas referidas no , além das exclusões e deduções mencionadas no parágrafo anterior, poderão excluir ou deduzir:
+
+I - no caso de bancos comerciais, bancos de investimentos, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, sociedades corretoras, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil e cooperativas de crédito:
+
+a) despesas incorridas nas operações de intermediação financeira;
+
+b) despesas de obrigações por empréstimos, para repasse, de recursos de instituições de direito privado;
+
+c) deságio na colocação de títulos;
+
+d) perdas com títulos de renda fixa e variável, exceto com ações;
+
+e) perdas com ativos financeiros e mercadorias, em operações de hedge;
+
+II - no caso de empresas de seguros privados, os rendimentos auferidos nas aplicações financeiras destinadas à garantia de provisões técnicas, durante o período de cobertura do risco;
+
+III - no caso de entidades de previdência privada, abertas e fechadas, os rendimentos auferidos nas aplicações financeiras destinadas ao pagamento de benefícios de aposentadoria, pensão, pecúlio e de resgates;
+
+IV - no caso de empresas de capitalização, os rendimentos auferidos nas aplicações financeiras destinadas ao pagamento de resgate de títulos.
+
+§ 6º Na determinação da ==base de cálculo== das contribuições para o ==PIS/PASEP== e ==COFINS==, as pessoas jurídicas referidas no § 1º do art. 22 da Lei no 8.212, de 1991, além das exclusões e deduções mencionadas no § 5º, poderão excluir ou deduzir: (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+I - no caso de bancos comerciais, bancos de investimentos, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, sociedades corretoras, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil e cooperativas de crédito: (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+a) despesas incorridas nas operações de intermediação financeira; (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+b) despesas de obrigações por empréstimos, para repasse, de recursos de instituições de direito privado; (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+c) deságio na colocação de títulos; (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+d) perdas com títulos de renda fixa e variável, exceto com ações; (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+e) perdas com ativos financeiros e mercadorias, em operações de hedge; (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+II - no caso de empresas de seguros privados, o valor referente às indenizações correspondentes aos sinistros ocorridos, efetivamente pago, deduzido das importâncias recebidas a título de cosseguro e resseguro, salvados e outros ressarcimentos. (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+III - no caso de entidades de previdência privada, abertas e fechadas, os rendimentos auferidos nas aplicações financeiras destinadas ao pagamento de benefícios de aposentadoria, pensão, pecúlio e de resgates; (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+IV - no caso de empresas de capitalização, os rendimentos auferidos nas aplicações financeiras destinadas ao pagamento de resgate de títulos. (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+§ 7º As exclusões previstas nos incisos II a IV do parágrafo anterior restringem-se aos rendimentos de aplicações financeiras que não excedam o total das provisões técnicas, constituídas na forma fixada pela Superintendência de Seguros Privados -SUSEP.
+
+§ 7º As exclusões previstas nos incisos III e IV do § 6º restringem-se aos rendimentos de aplicações financeiras proporcionados pelos ativos garantidores das provisões técnicas, limitados esses ativos ao montante das referidas provisões. (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+§ 8º Na determinação da ==base de cálculo== da contribuição para o ==PIS/PASEP== e da ==COFINS==, poderão ser deduzidas as despesas de captação de recursos incorridas pelas pessoas jurídicas que tenham por objeto a securitização de créditos:
+
+§ 8º Na determinação da ==base de cálculo== da Contribuição para o ==PIS/Pasep== e a ==Cofins==, poderão ser deduzidas as despesas de captação de recursos incorridas pelas pessoas jurídicas que tenham por objeto a securitização de créditos. (Redação dada pela Lei nº 14.430, de 2022)
+
+I - imobiliários, nos termos da ;
+
+I - (revogado); (Redação dada pela Lei nº 14.430, de 2022)
+
+II - financeiros, observada regulamentação editada pelo Conselho Monetário Nacional. )
+
+II - (revogado); (Redação dada pela Lei nº 14.430, de 2022)
+
+III - (revogado). (Redação dada pela Lei nº 14.430, de 2022)
+
+§ 9º Na determinação da ==base de cálculo== da contribuição para o ==PIS/PASEP== e ==COFINS==, as operadoras de planos de assistência à saúde poderão deduzir: (Incluído pela Medida Provisória nº 2.158-35, de 2001)
+
+I - co-responsabilidades cedidas; (Incluído pela Medida Provisória nº 2.158-35, de 2001)
+
+II - a parcela das contraprestações pecuniárias destinada à constituição de provisões técnicas; (Incluído pela Medida Provisória nº 2.158-35, de 2001)
+
+III - o valor referente às indenizações correspondentes aos eventos ocorridos, efetivamente pago, deduzido das importâncias recebidas a título de transferência de responsabilidades. (Incluído pela Medida Provisória nº 2.158-35, de 2001)
+
+§ 9º-A. Para efeito de interpretação, o valor referente às indenizações correspondentes aos eventos ocorridos de que trata o inciso III do § 9º entende-se o total dos custos assistenciais decorrentes da utilização pelos beneficiários da cobertura oferecida pelos planos de saúde, incluindo-se neste total os custos de beneficiários da própria operadora e os beneficiários de outra operadora atendidos a título de transferência de responsabilidade assumida. (Incluído pela Lei nº 12.873, de 2013)
+
+§ 9º-B. Para efeitos de interpretação do caput, não são considerados ==receita bruta== das administradoras de benefícios os valores devidos a outras operadoras de planos de assistência à saúde. (Incluído pela Lei nº 12.995, de 2014)
+
+º (Vigência encerrada)
+
+§ 10. Em substituição à remuneração por meio do pagamento de tarifas, as pessoas jurídicas que prestem serviços de arrecadação de receitas federais poderão excluir da ==base de cálculo== da ==Cofins== o valor a elas devido em cada período de apuração como remuneração por esses serviços, dividido pela alíquota referida no art. 18 da Lei no 10.684, de 30 de maio de 2003. (Incluído pela Lei nº 12.844, de 2013)
+
+(Vigência encerrada)
+
+§ 11. Caso não seja possível fazer a exclusão de que trata o § 10 na ==base de cálculo== da ==Cofins== referente ao período em que auferida remuneração, o montante excedente poderá ser excluído da ==base de cálculo== da Cofins dos períodos subsequentes. (Incluído pela Lei nº 12.844, de 2013)
+
+(Vigência encerrada)
+
+§ 12. A Secretaria da Receita Federal do Brasil do Ministério da Fazenda disciplinará o disposto nos §§ 10 e 11, inclusive quanto à definição do valor devido como remuneração dos serviços de arrecadação de receitas federais. (Incluído pela Lei nº 12.844, de 2013)
+
+§ 13. A contribuição incidente na hipótese de contratos, com prazo de execução superior a 1 (um) ano, de construção por empreitada ou de fornecimento, a preço predeterminado, de bens ou serviços a serem produzidos será calculada sobre a receita apurada de acordo com os critérios de reconhecimento adotados pela legislação do imposto sobre a renda, previstos para a espécie de operação. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 14. A pessoa jurídica poderá excluir da ==base de cálculo== da Contribuição para o ==PIS/Pasep== e da ==Cofins== incidentes sobre a receita decorrente da alienação de participação societária o valor despendido para aquisição dessa participação, desde que a receita de alienação não tenha sido excluída da base de cálculo das mencionadas contribuições na forma do inciso IV do § 2º do art. 3º. (Incluído pela Lei nº 13.043, de 2014) (Vigência)
 
 
 > **Como já foi cobrado — CEBRASPE / 2024**
@@ -8313,7 +9703,33 @@ III - auferidas pela pessoa jurídica revendedora, na revenda de mercadorias em 
 
 V - referentes a:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+a) ==vendas canceladas== e aos ==descontos incondicionais== concedidos;
+
+b) reversões de provisões e recuperações de créditos baixados como perda que não representem ingresso de novas receitas, o resultado positivo da avaliação de investimentos pelo valor do patrimônio líquido e os lucros e dividendos derivados de participações societárias, que tenham sido computados como receita; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+
+º
+
+VI - decorrentes de transferência onerosa a outros contribuintes do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS de créditos de ICMS originados de operações de exportação, conforme o disposto no inciso II do § 1º do art. 25 da Lei Complementar no 87, de 13 de setembro de 1996. (Incluído pela Lei nº 11.945, de 2009). (Produção de efeito).
+
+VII - financeiras decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 15 de dezembro de 1976, referentes a receitas excluídas da ==base de cálculo== da ==Cofins==; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+VIII - relativas aos ganhos decorrentes de avaliação do ativo e passivo com base no valor justo; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+(Revogado Lei nº 14.789, de 2023) (Produção de efeitos)
+
+X - reconhecidas pela construção, recuperação, reforma, ampliação ou melhoramento da infraestrutura, cuja contrapartida seja ativo intangível representativo de direito de exploração, no caso de contratos de concessão de serviços públicos; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+Vigência encerrada
+
+XI - relativas ao valor do imposto que deixar de ser pago em virtude das isenções e reduções de que tratam as alíneas “a”, “b”, “c” e “e” do § 1º do art. 19 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977; (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+XII - relativas ao prêmio na emissão de debêntures; e (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+XIII - relativas ao valor do ICMS que tenha incidido sobre a operação. (Redação dada pela Lei nº 14.592, de 2023)
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -8355,7 +9771,31 @@ V - referentes a:
 
 a) ==vendas canceladas== e aos ==descontos incondicionais== concedidos;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+b) reversões de provisões e recuperações de créditos baixados como perda, que não representem ingresso de novas receitas, o resultado positivo da avaliação de investimentos pelo valor do patrimônio líquido e os lucros e dividendos derivados de participações societárias, que tenham sido computados como receita; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+
+VI - de que trata o inciso IV do caput do art. 187 da Lei nº 6.404, de 15 de dezembro de 1976, decorrentes da venda de bens do ativo não circulante, classificado como investimento, imobilizado ou intangível; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+
+VII - decorrentes de transferência onerosa a outros contribuintes do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS de créditos de ICMS originados de operações de exportação, conforme o disposto no inciso II do § 1º do art. 25 da Lei Complementar no 87, de 13 de setembro de 1996. (Incluído pela Lei nº 11.945, de 2009). (Produção de efeitos).
+
+VIII - financeiras decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 15 de dezembro de 1976, referentes a receitas excluídas da ==base de cálculo== da Contribuição para o ==PIS/Pasep==; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+IX - relativas aos ganhos decorrentes de avaliação de ativo e passivo com base no valor justo; (Incluído pela Lei nº 12.973, de 2014) (Vigência) (Vide Lei nº 14.789, de 2023) (Produção de efeitos)
+
+(Revogado pela Lei nº 14.789, de 2023) (Produção de efeitos)
+
+XI - reconhecidas pela construção, recuperação, reforma, ampliação ou melhoramento da infraestrutura, cuja contrapartida seja ativo intangível representativo de direito de exploração, no caso de contratos de concessão de serviços públicos; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+XII - relativas ao valor do imposto que deixar de ser pago em virtude das isenções e reduções de que tratam as alíneas “a”, “b”, “c” e “e” do § 1º do art. 19 do Decreto-Lei nº 1.598, de 1977; (Redação dada pela Medida Provisória nº 1.159, de 2023) Vigência encerrada
+
+XII - relativas ao valor do imposto que deixar de ser pago em virtude das isenções e reduções de que tratam as alíneas “a”, “b”, “c” e “e” do § 1º do art. 19 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977; (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+XIII - relativas ao prêmio na emissão de debêntures; e (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+XIV - relativas ao valor do ICMS que tenha incidido sobre a operação. (Incluído pela Lei nº 14.592, de 2023)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -8413,7 +9853,11 @@ IV - valores decorrentes do ajuste a valor presente, de que trata o inciso VIII 
 
 § 2º - O fato de a escrituração indicar saldo credor de caixa ou a manutenção, no passivo, de obrigações já pagas, autoriza presunção de omissão no registro de receita, ressalvada ao contribuinte a prova da improcedência da presunção.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3º - Provada, por indícios na escrituração do contribuinte ou qualquer outro elemento de prova, a omissão de receita, a autoridade tributária poderá arbitrá-la com base no valor dos recursos de caixa fornecidos à empresa por administradores, sócios da sociedade não anônima, titular da empresa individual, ou pelo acionista controlador da companhia, se a efetividade da entrega e a origem dos recursos não forem comprovadamente demonstradas.(Redação dada pelo Decreto-lei nº 1.648, de 1978).
+
+§ 4o Na ==receita bruta== não se incluem os ==tributos== não cumulativos cobrados, destacadamente, do comprador ou contratante pelo vendedor dos bens ou pelo prestador dos serviços na condição de mero depositário. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 5o Na ==receita bruta== incluem-se os ==tributos== sobre ela incidentes e os valores decorrentes do ajuste a valor presente, de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 15 de dezembro de 1976, das operações previstas no caput, observado o disposto no § 4o. (Incluído pela Lei nº 12.973, de 2014) (Vigência) Custo dos Bens ou Serviços
 
 
 > **Como já foi cobrado — CEBRASPE / 2024**
@@ -8547,7 +9991,33 @@ VI - a transposição, o remanejamento ou a transferência de recursos de uma ca
 
 VII - a concessão ou utilização de créditos ilimitados;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VIII - a utilização, sem autorização legislativa específica, de recursos dos orçamentos fiscal e da seguridade social para suprir necessidade ou cobrir déficit de empresas, fundações e fundos, inclusive dos mencionados no art. 165, § 5º;
+
+IX - a instituição de fundos de qualquer natureza, sem prévia autorização legislativa.
+
+X - a transferência voluntária de recursos e a concessão de empréstimos, inclusive por antecipação de receita, pelos Governos Federal e Estaduais e suas instituições financeiras, para pagamento de despesas com pessoal ativo, inativo e pensionista, dos Estados, do Distrito Federal e dos Municípios. (Incluído pela Emenda Constitucional nº 19, de 1998)
+
+XI - a utilização dos recursos provenientes das contribuições sociais de que trata o art. 195, I, a, e II, para a realização de despesas distintas do pagamento de benefícios do regime geral de previdência social de que trata o art. 201. (Incluído pela Emenda Constitucional nº 20, de 1998)
+
+XII - na forma estabelecida na lei complementar de que trata o § 22 do art. 40, a utilização de recursos de regime próprio de previdência social, incluídos os valores integrantes dos fundos previstos no art. 249, para a realização de despesas distintas do pagamento dos benefícios previdenciários do respectivo fundo vinculado àquele regime e das despesas necessárias à sua organização e ao seu funcionamento; (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+XIII - a transferência voluntária de recursos, a concessão de avais, as garantias e as subvenções pela União e a concessão de empréstimos e de financiamentos por instituições financeiras federais aos Estados, ao Distrito Federal e aos Municípios na hipótese de descumprimento das regras gerais de organização e de funcionamento de regime próprio de previdência social. (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+XIV - a criação de fundo público, quando seus objetivos puderem ser alcançados mediante a vinculação de receitas orçamentárias específicas ou mediante a execução direta por programação orçamentária e financeira de órgão ou entidade da administração pública. (Incluído pela Emenda Constitucional nº 109, de 2021)
+
+§ 1º Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade.
+
+§ 2º Os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, caso em que, reabertos nos limites de seus saldos, serão incorporados ao orçamento do exercício financeiro subseqüente.
+
+§ 3º A abertura de crédito extraordinário somente será admitida para atender a despesas imprevisíveis e urgentes, como as decorrentes de guerra, comoção interna ou calamidade pública, observado o disposto no art. 62.
+
+§ 4º É permitida a vinculação das receitas a que se referem os arts. 155, 156, 156-A, 157, 158 e as alíneas "a", "b", "d", "e" e "f" do inciso I e o inciso II do caput do art. 159 desta Constituição para pagamento de débitos com a União e para prestar-lhe garantia ou contragarantia. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+§ 5º A transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra poderão ser admitidos, no âmbito das atividades de ciência, tecnologia e inovação, com o objetivo de viabilizar os resultados de projetos restritos a essas funções, mediante ato do Poder Executivo, sem necessidade da prévia autorização legislativa prevista no inciso VI deste artigo. (Incluído pela Emenda Constitucional nº 85, de 2015)
+
+§ 6º Para fins da apuração ao término do exercício financeiro do cumprimento do limite de que trata o inciso III do caput deste artigo, as receitas das operações de crédito efetuadas no contexto da gestão da dívida pública mobiliária federal somente serão consideradas no exercício financeiro em que for realizada a respectiva despesa. (Incluído pela Emenda Constitucional nº 109, de 2021)
+
+§ 7º A lei não imporá nem transferirá qualquer encargo financeiro decorrente da prestação de serviço público, inclusive despesas de pessoal e seus encargos, para a União, os Estados, o Distrito Federal ou os Municípios, sem a previsão de fonte orçamentária e financeira necessária à realização da despesa ou sem a previsão da correspondente transferência de recursos financeiros necessários ao seu custeio, ressalvadas as obrigações assumidas espontaneamente pelos entes federados e aquelas decorrentes da fixação do salário mínimo, na forma do inciso IV do caput do art. 7º desta Constituição. (Incluído pela Emenda Constitucional nº 128, de 2022)
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -8665,10 +10135,86 @@ II - aos estaleiros navais brasileiros nas atividades de conservação, moderniz
 
 > **Pegadinha provável:** A dispensa vale nas duas pontas: como fonte pagadora e como prestadora.
 
-- **Art. 239 · CF** — A arrecadação decorrente das contribuições para o Programa de Integração Social, criado pela Lei Complementar nº 7, de 7 de setembro de 1970, e para o… (1 questão)
-- **Art. 64 · Lei 9.430** — Os pagamentos efetuados por órgãos, autarquias e fundações da administração pública federal a pessoas jurídicas, pela fornecimento de bens ou prestaçã… (1 questão)
-- **Art. 2 · Lei 9.715** — A contribuição para o PIS/PASEP será apurada mensalmente: I - pelas pessoas jurídicas de direito privado e as que lhes são equiparadas pela legislação… (1 questão)
-- **Art. 47 · LC 101** — A empresa controlada que firmar contrato de gestão em que se estabeleçam objetivos e metas de desempenho, na forma da lei, disporá de autonomia gerenc… (1 questão)
+**Art. 239 · CF**
+
+**Art. 239.** A arrecadação decorrente das contribuições para o Programa de Integração Social, criado pela Lei Complementar nº 7, de 7 de setembro de 1970, e para o Programa de Formação do Patrimônio do Servidor Público, criado pela Lei Complementar nº 8, de 3 de dezembro de 1970, passa, a partir da promulgação desta Constituição, a financiar, nos termos que a lei dispuser, o programa do seguro-desemprego, outras ações da previdência social e o abono de que trata o § 3º deste artigo. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+§ 1º Dos recursos mencionados no caput, no mínimo 28% (vinte e oito por cento) serão destinados para o financiamento de programas de desenvolvimento econômico, por meio do Banco Nacional de Desenvolvimento Econômico e Social, com critérios de remuneração que preservem o seu valor. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+§ 2º Os patrimônios acumulados do Programa de Integração Social e do Programa de Formação do Patrimônio do Servidor Público são preservados, mantendo-se os critérios de saque nas situações previstas nas leis específicas, com exceção da retirada por motivo de casamento, ficando vedada a distribuição da arrecadação de que trata o "caput" deste artigo, para depósito nas contas individuais dos participantes.
+
+§ 3º Aos empregados que percebam de empregadores que contribuem para o Programa de Integração Social ou para o Programa de Formação do Patrimônio do Servidor Público remuneração mensal de até 2 (duas) vezes o salário mínimo do ano-base para pagamento em 2025, corrigida, a partir de 2026, pela variação anual do Índice Nacional de Preços ao Consumidor (INPC), calculado e divulgado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou de outro índice que vier a substituí-lo, acumulada no segundo exercício anterior ao de pagamento do benefício, é assegurado o pagamento de 1 (um) salário mínimo anual, computado nesse valor o rendimento das contas individuais, no caso daqueles que já participavam dos referidos Programas, até a data de promulgação desta Constituição.
+
+§ 3º-A. O limite para elegibilidade do benefício de que trata o § 3º deste artigo não será inferior ao valor equivalente ao salário mínimo do período trabalhado multiplicado pelo índice de 1,5 (um inteiro e cinco décimos). (Incluído pela Emenda Constitucional nº 135, de 2024)
+
+§ 4º O financiamento do seguro-desemprego receberá uma contribuição adicional da empresa cujo índice de rotatividade da força de trabalho superar o índice médio da rotatividade do setor, na forma estabelecida por lei.
+
+§ 5º Os programas de desenvolvimento econômico financiados na forma do § 1º e seus resultados serão anualmente avaliados e divulgados em meio de comunicação social eletrônico e apresentados em reunião da comissão mista permanente de que trata o § 1º do art. 166. (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+
+**Art. 64 · Lei 9.430**
+
+**Art. 64.** Os pagamentos efetuados por órgãos, autarquias e fundações da ==administração pública federal== a pessoas jurídicas, pela fornecimento de bens ou prestação de serviços, estão sujeitos à incidência, na fonte, do imposto sobre a renda, da contribuição social sobre o lucro líquido, da contribuição para seguridade social - ==COFINS== e da contribuição para o ==PIS/PASEP==.
+
+§ 1º A obrigação pela ==retenção== é do órgão ou entidade que efetuar o pagamento.
+
+§ 2º O valor retido, correspondente a cada tributo ou contribuição, será levado a crédito da respectiva conta de receita da União.
+
+§ 3º O valor do imposto e das contribuições sociais retido será considerado como antecipação do que for devido pela contribuinte em relação ao mesmo imposto e às mesmas contribuições.
+
+§ 4º O valor retido correspondente ao imposto de renda e a cada contribuição social somente poderá ser compensado com o que for devido em relação à mesma espécie de imposto ou contribuição.
+
+§ 5º O imposto de renda a ser retido será determinado mediante a aplicação da alíquota de quinze por cento sobre o resultado da multiplicação do valor a ser pago pela percentual de que trata o art. 15 da Lei nº 9.249, de 26 de dezembro de 1995, aplicável à espécie de receita correspondente ao tipo de bem fornecido ou de serviço prestado.
+
+§ 6º O valor da contribuição social sobre o lucro líquido, a ser retido, será determinado mediante a aplicação da alíquota de um por cento, sobre o montante a ser pago.
+
+§ 7º O valor da contribuição para a seguridade social - ==COFINS==, a ser retido, será determinado mediante a aplicação da alíquota respectiva sobre o montante a ser pago. (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+
+§ 8º O valor da contribuição para o ==PIS/PASEP==, a ser retido, será determinado mediante a aplicação da alíquota respectiva sobre o montante a ser pago. (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+
+§ 9o Até 31 de dezembro de 2017, fica dispensada a ==retenção== dos tributos na fonte de que trata o caput sobre os pagamentos efetuados por órgãos ou entidades da ==administração pública federal==, mediante a utilização do Cartão de Pagamento do Governo Federal - CPGF, no caso de compra de passagens aéreas diretamente das companhias aéreas prestadoras de serviços de transporte aéreo. (Incluído pela Lei nº 13.043, de 2014)
+
+
+**Art. 2 · Lei 9.715**
+
+**Art. 2º** A contribuição para o ==PIS/PASEP== será apurada mensalmente:
+
+I - pelas pessoas jurídicas de direito privado e as que lhes são equiparadas pela legislação do imposto de renda, inclusive as empresas públicas e as sociedades de economia mista e suas subsidiárias, com base no faturamento do mês; (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+
+(Revogado pela Medida Provisória nº 2.158-35, de 24.8.2001)
+
+III - pelas pessoas jurídicas de direito público interno, com base no valor mensal das receitas correntes arrecadadas e das transferências correntes e de capital recebidas.
+
+§ 1º As sociedades cooperativas, além da contribuição sobre a folha de pagamento mensal, pagarão, também, a contribuição calculada na forma do inciso I, em relação às receitas decorrentes de operações praticadas com não associados. (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+
+§ 2º Excluem-se do disposto no inciso II deste artigo os valores correspondentes à folha de pagamento das instituições ali referidas, custeadas com recursos originários dos Orçamentos Fiscal e da Seguridade Social. (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+
+§ 3º Para determinação da base de cálculo, não se incluem, entre as receitas das autarquias, os recursos classificados como receitas do Tesouro Nacional nos Orçamentos Fiscal e da Seguridade Social da União.
+
+. (Revogado pela Medida Provisória nº 2158-35, de 2001)
+
+§ 5º O disposto nos §§ 2º, 3º e 4º somente se aplica a partir de 1º de novembro de 1996.
+
+§ 6º A Secretaria do Tesouro Nacional efetuará a ==retenção== da contribuição para o ==PIS/PASEP==, devida sobre o valor das transferências de que trata o inciso III. (Incluído pela Medida Provisória nº 1.858-6, de 1999)
+
+§ 6º A Secretaria do Tesouro Nacional efetuará a ==retenção== da contribuição para o ==PIS/PASEP==, devida sobre o valor das transferências de que trata o inciso III. (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+§ 7º Excluem-se do disposto no inciso III do caput deste artigo os valores de transferências decorrentes de convênio, contrato de repasse ou instrumento congênere com objeto definido. (Incluído pela Lei nº 12.810, de 2013)
+
+
+**Art. 47 · LC 101**
+
+**Art. 47.** A empresa controlada que firmar contrato de gestão em que se estabeleçam objetivos e metas de desempenho, na forma da lei, disporá de ==autonomia== gerencial, orçamentária e financeira, sem prejuízo do disposto no inciso II do § 5º do art. 165 da Constituição.
+
+Parágrafo único. A empresa controlada incluirá em seus balanços trimestrais nota explicativa em que informará:
+
+I - fornecimento de bens e serviços ao controlador, com respectivos preços e condições, comparando-os com os praticados no mercado;
+
+II - recursos recebidos do controlador, a qualquer título, especificando valor, fonte e destinação;
+
+III - venda de bens, prestação de serviços ou concessão de empréstimos e financiamentos com preços, taxas, prazos ou condições diferentes dos vigentes no mercado.
+
+
 **Palavras-chave:** cofins · csll · pis/pasep · retenção · autonomia · retenção na fonte · pagamentos antecipados · administração pública federal
 
 **O que a banca cobra**
@@ -8832,7 +10378,31 @@ V - referentes a:
 
 a) vendas canceladas e aos descontos incondicionais concedidos;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+b) reversões de provisões e recuperações de créditos baixados como perda, que não representem ingresso de novas receitas, o resultado positivo da avaliação de investimentos pelo valor do patrimônio líquido e os lucros e dividendos derivados de participações societárias, que tenham sido computados como receita; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+
+VI - de que trata o inciso IV do caput do art. 187 da Lei nº 6.404, de 15 de dezembro de 1976, decorrentes da venda de bens do ativo não circulante, classificado como investimento, imobilizado ou intangível; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+
+VII - decorrentes de transferência onerosa a outros contribuintes do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS de créditos de ICMS originados de operações de exportação, conforme o disposto no inciso II do § 1º do art. 25 da Lei Complementar no 87, de 13 de setembro de 1996. (Incluído pela Lei nº 11.945, de 2009). (Produção de efeitos).
+
+VIII - financeiras decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 15 de dezembro de 1976, referentes a receitas excluídas da base de cálculo da Contribuição para o PIS/==Pasep==; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+IX - relativas aos ganhos decorrentes de avaliação de ativo e passivo com base no valor justo; (Incluído pela Lei nº 12.973, de 2014) (Vigência) (Vide Lei nº 14.789, de 2023) (Produção de efeitos)
+
+(Revogado pela Lei nº 14.789, de 2023) (Produção de efeitos)
+
+XI - reconhecidas pela construção, recuperação, reforma, ampliação ou melhoramento da infraestrutura, cuja contrapartida seja ativo intangível representativo de direito de exploração, no caso de contratos de concessão de serviços públicos; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+XII - relativas ao valor do imposto que deixar de ser pago em virtude das isenções e reduções de que tratam as alíneas “a”, “b”, “c” e “e” do § 1º do art. 19 do Decreto-Lei nº 1.598, de 1977; (Redação dada pela Medida Provisória nº 1.159, de 2023) Vigência encerrada
+
+XII - relativas ao valor do imposto que deixar de ser pago em virtude das isenções e reduções de que tratam as alíneas “a”, “b”, “c” e “e” do § 1º do art. 19 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977; (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+XIII - relativas ao prêmio na emissão de debêntures; e (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+XIV - relativas ao valor do ICMS que tenha incidido sobre a operação. (Incluído pela Lei nº 14.592, de 2023)
 
 
 > **Como já foi cobrado — CEBRASPE / 2024**
@@ -8942,8 +10512,52 @@ Parágrafo único. A opção referida no caput deverá ser formalizada até o ú
 
 > **Pegadinha provável:** Misturar o marco temporal dos fatos geradores com o prazo para formalizar a opção.
 
-- **Art. 19 · Lei 10.637** — O regime especial de parcelamento referido no art. 18 implica a consolidação dos débitos na data da opção e abrangerá a totalidade dos débitos existen… (1 questão)
-- **Art. 70 · Lei 10.833** — O descumprimento pelo importador, exportador ou adquirente de mercadoria importada por sua conta e ordem, da obrigação de manter, em boa guarda e orde… (1 questão)
+**Art. 19 · Lei 10.637**
+
+**Art. 19.** O regime especial de parcelamento referido no art. 18 implica a consolidação dos débitos na data da opção e abrangerá a totalidade dos débitos existentes em nome da optante, constituídos ou não, inclusive os juros de mora incidentes até a data de opção.
+
+Parágrafo único. O débito consolidado na forma deste artigo:
+
+I - sujeitar-se-á, a partir da data da consolidação, a juros equivalentes à taxa do Selic para títulos federais, acumulada mensalmente, calculados a partir da data de deferimento do pedido até o mês anterior ao do pagamento, e adicionados de 1% (um por cento) relativamente ao mês em que o pagamento estiver sendo feito;
+
+II - será pago mensalmente, até o último dia útil da primeira quinzena de cada mês, no valor equivalente a 5% (cinco por cento) do valor devido no mesmo mês pela optante, relativo ao ==Pasep== correspondente ao ==fato gerador== ocorrido no mês imediatamente anterior, até a liquidação total do débito;
+
+III - a última parcela será paga pelo valor residual do débito, quando inferior ao referido no inciso II.
+
+
+**Art. 70 · Lei 10.833**
+
+**Art. 70.** O descumprimento pelo importador, exportador ou adquirente de mercadoria importada por sua conta e ordem, da obrigação de manter, em boa guarda e ordem, os documentos relativos às transações que realizarem, pelo prazo decadencial estabelecido na legislação tributária a que estão submetidos, ou da obrigação de os apresentar à fiscalização aduaneira quando exigidos, implicará: (Vide)
+
+I - se relativo aos documentos comprobatórios da transação comercial ou os respectivos registros contábeis:
+
+a) a apuração do valor aduaneiro com base em método substitutivo ao valor de transação, caso exista dúvida quanto ao valor aduaneiro declarado; e
+
+b) o não-reconhecimento de tratamento mais benéfico de natureza tarifária, tributária ou aduaneira eventualmente concedido, com efeito retroativos à data do ==fato gerador==, caso não sejam apresentadas provas do regular cumprimento das condições previstas na legislação específica para obtê-lo;
+
+II - se relativo aos documentos obrigatórios de instrução das declarações aduaneiras:
+
+a) o arbitramento do preço da mercadoria para fins de determinação da base de cálculo, conforme os critérios definidos no art. 88 da Medida Provisória no 2.158-35, de 24 de agosto de 2001, se existir dúvida quanto ao preço efetivamente praticado; e
+
+b) a aplicação cumulativa das multas de:
+
+1. 5% (cinco por cento) do valor aduaneiro das mercadorias importadas; e
+
+2. 100% (cem por cento) sobre a diferença entre o preço declarado e o preço efetivamente praticado na importação ou entre o preço declarado e o preço arbitrado.
+
+§ 1º Os documentos de que trata o caput compreendem os documentos de instrução das declarações aduaneiras, a correspondência comercial, incluídos os documentos de negociação e cotação de preços, os instrumentos de contrato comercial, financeiro e cambial, de transporte e seguro das mercadorias, os registros contábeis e os correspondentes documentos fiscais, bem como outros que a Secretaria da Receita Federal venha a exigir em ato normativo.
+
+§ 2º Nas hipóteses de incêndio, furto, roubo, extravio ou qualquer outro sinistro que provoque a perda ou deterioração dos documentos a que se refere o § 1º, deverá ser feita comunicação, por escrito, no prazo de 48 (quarenta e oito) horas do sinistro, à unidade de fiscalização aduaneira da Secretaria da Receita Federal que jurisdicione o domicílio matriz do sujeito passivo.
+
+§ 3º As multas previstas no inciso II do caput não se aplicam no caso de regular comunicação da ocorrência de um dos eventos previstos no § 2º.
+
+§ 4º Somente produzirá efeito a comunicação realizada dentro do prazo referido no § 2º e instruída com os documentos que comprovem o registro da ocorrência junto à autoridade competente para apurar o fato.
+
+§ 5º No caso de encerramento das atividades da pessoa jurídica, a guarda dos documentos referidos no caput será atribuída à pessoa responsável pela guarda dos demais documentos fiscais, nos termos da legislação específica.
+
+§ 6º A aplicação do disposto neste artigo não prejudica a aplicação das multas previstas no art. 107 do Decreto-Lei no 37, de 18 de novembro de 1966, com a redação dada pelo art. 77 desta Lei, nem a aplicação de outras penalidades cabíveis.
+
+
 **Palavras-chave:** fato gerador · vencimento · pasep · parcela única · pis/pasep · receita bruta · cumulativo · não cumulativo
 
 **O que a banca cobra**
@@ -9243,7 +10857,139 @@ IV - aluguéis de prédios, máquinas e equipamentos, pagos a pessoa jurídica, 
 
 V - valor das contraprestações de operações de arrendamento mercantil de pessoa jurídica, exceto de optante pelo Sistema Integrado de Pagamento de Impostos e Contribuições das Microempresas e das Empresas de Pequeno Porte - SIMPLES; (Redação dada pela Lei nº 10.865, de 2004)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VI - máquinas, equipamentos e outros bens incorporados ao ativo imobilizado, adquiridos ou fabricados para locação a terceiros, ou para utilização na produção de bens destinados à venda ou na prestação de serviços; (Redação dada pela Lei nº 11.196, de 2005)
+
+VII - edificações e benfeitorias em imóveis próprios ou de terceiros, utilizados nas atividades da empresa;
+
+VIII - bens recebidos em devolução cuja receita de venda tenha integrado faturamento do mês ou de mês anterior, e tributada conforme o disposto nesta Lei;
+
+IX - armazenagem de mercadoria e frete na operação de venda, nos casos dos incisos I e II, quando o ônus for suportado pelo vendedor.
+
+X - vale-transporte, vale-refeição ou vale-alimentação, fardamento ou uniforme fornecidos aos empregados por pessoa jurídica que explore as atividades de prestação de serviços de limpeza, conservação e manutenção. (Incluído pela Lei nº 11.898, de 2009)
+
+XI - bens incorporados ao ativo intangível, adquiridos para utilização na produção de bens destinados a venda ou na prestação de serviços. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 1º Observado o disposto no § 15 deste artigo, o crédito será determinado mediante a aplicação da alíquota prevista no caput do art. 2º desta Lei sobre o valor: (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeito)
+
+I - dos itens mencionados nos incisos I e II do caput, adquiridos no mês;
+
+II - dos itens mencionados nos incisos III a V e IX do caput, incorridos no mês;
+
+III - dos encargos de depreciação e amortização dos bens mencionados nos incisos VI, VII e XI do caput, incorridos no mês; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+
+IV - dos bens mencionados no inciso VIII do caput, devolvidos no mês.
+
+§ 2º Não dará direito a crédito o valor: (Redação dada pela Lei nº 10.865, de 2004)
+
+Vigência encerrada
+
+I - de mão de obra paga a pessoa física; (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+II - da aquisição de bens ou serviços não sujeitos ao pagamento da contribuição, inclusive no caso de isenção, esse último quando revendidos ou utilizados como insumo em produtos ou serviços sujeitos à alíquota 0 (zero), isentos ou não alcançados pela contribuição; e (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+III - do ICMS que tenha incidido sobre a operação de aquisição. (Incluído pela Lei nº 14.592, de 2023)
+
+§ 3º O direito ao crédito aplica-se, exclusivamente, em relação:
+
+I - aos bens e serviços adquiridos de pessoa jurídica domiciliada no País;
+
+II - aos ==custos== e despesas incorridos, pagos ou creditados a pessoa jurídica domiciliada no País;
+
+III - aos bens e serviços adquiridos e aos ==custos== e despesas incorridos a partir do mês em que se iniciar a aplicação do disposto nesta Lei.
+
+§ 4º O crédito não aproveitado em determinado mês poderá sê-lo nos meses subseqüentes.
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+: (Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+§ 7º Na hipótese de a pessoa jurídica sujeitar-se à incidência não-cumulativa da ==COFINS==, em relação apenas à parte de suas receitas, o crédito será apurado, exclusivamente, em relação aos ==custos==, despesas e encargos vinculados a essas receitas.
+
+§ 8º Observadas as normas a serem editadas pela Secretaria da Receita Federal, no caso de ==custos==, despesas e encargos vinculados às receitas referidas no § 7º e àquelas submetidas ao regime de incidência cumulativa dessa contribuição, o crédito será determinado, a critério da pessoa jurídica, pelo método de:
+
+I - apropriação direta, inclusive em relação aos ==custos==, por meio de sistema de contabilidade de ==custos== integrada e coordenada com a escrituração; ou
+
+II - rateio proporcional, aplicando-se aos ==custos==, despesas e encargos comuns a relação percentual existente entre a receita bruta sujeita à incidência não-cumulativa e a receita bruta total, auferidas em cada mês.
+
+§ 9º O método eleito pela pessoa jurídica para determinação do crédito, na forma do § 8º, será aplicado consistentemente por todo o ano-calendário e, igualmente, adotado na apuração do crédito relativo à contribuição para o ==PIS/PASEP== não-cumulativa, observadas as normas a serem editadas pela Secretaria da Receita Federal.
+
+§ 10. O valor dos ==créditos== apurados de acordo com este artigo não constitui receita bruta da pessoa jurídica, servindo somente para dedução do valor devido da contribuição.
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+§ 13. Deverá ser estornado o crédito da ==COFINS== relativo a bens adquiridos para revenda ou utilizados como insumos na prestação de serviços e na produção ou fabricação de bens ou produtos destinados à venda, que tenham sido furtados ou roubados, inutilizados ou deteriorados, destruídos em sinistro ou, ainda, empregados em outros produtos que tenham tido a mesma destinação. (Incluído pela Lei nº 10.865, de 2004)
+
+§ 14. Opcionalmente, o contribuinte poderá calcular o crédito de que trata o inciso III do § 1º deste artigo, relativo à aquisição de máquinas e equipamentos destinados ao ativo imobilizado, no prazo de 4 (quatro) anos, mediante a aplicação, a cada mês, das alíquotas referidas no caput do art. 2º desta Lei sobre o valor correspondente a 1/48 (um quarenta e oito avos) do valor de aquisição do bem, de acordo com regulamentação da Secretaria da Receita Federal. (Incluído pela Lei nº 10.865, de 2004)
+
+§ 15. O crédito, na hipótese de aquisição, para revenda, de papel imune a impostos de que trata o art. 150, inciso VI, alínea d da Constituição Federal, quando destinado à impressão de periódicos, será determinado mediante a aplicação da alíquota prevista no § 2º do art. 2º desta Lei. (Incluído pela Lei nº 10.865, de 2004)
+
+§ 16. Opcionalmente, o contribuinte poderá calcular o crédito de que trata o inciso III do § 1º deste artigo, relativo à aquisição de embalagens de vidro retornáveis, classificadas no código 7010.90.21 da Tipi, destinadas ao ativo imobilizado, de acordo com regulamentação da Secretaria da Receita Federal do Brasil: (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeito)
+
+I – no prazo de 12 (doze) meses, à razão de 1/12 (um doze avos); ou (Incluído pela Lei nº 11.727, de 2008) (Produção de efeito)
+
+§ 16. Opcionalmente, o sujeito passivo poderá calcular o crédito de que trata o inciso III do § 1º deste artigo, relativo à aquisição de embalagens de vidro retornáveis classificadas no código 7010.90.21 da Tipi, destinadas ao ativo imobilizado, de acordo com regulamentação da Secretaria da Receita Federal do Brasil, no prazo de 12 (doze) meses, à razão de 1/12 (um doze avos). (Redação dada pela Lei nº 13.097, de 2015) (Vigência)
+
+I - (revogado); (Redação dada pela Lei nº 13.097, de 2015) (Vigência)
+
+II - (revogado). (Redação dada pela Lei nº 13.097, de 2015) (Vigência)
+
+§ 17. Ressalvado o disposto no § 2º deste artigo e nos §§ 1º a 3º do art. 2º desta Lei, na aquisição de mercadoria produzida por pessoa jurídica estabelecida na Zona Franca de Manaus, consoante projeto aprovado pelo Conselho de Administração da Superintendência da Zona Franca de Manaus (Suframa), o crédito será determinado mediante a aplicação da alíquota: (Redação dada pela Lei nº 12.507, de 2011)
+
+I - de 5,60% (cinco inteiros e sessenta centésimos por cento), nas operações com os bens referidos no inciso VI do art. 28 da Lei no 11.196, de 21 de novembro de 2005; (Incluído pela Lei nº 12.507, de 2011)
+
+II - de 7,60% (sete inteiros e sessenta centésimos por cento), na situação de que trata a alínea “b” do inciso II do § 5º do art. 2º desta Lei; e (Incluído pela Lei nº 12.507, de 2011)
+
+III - de 4,60% (quatro inteiros e sessenta centésimos por cento), nos demais casos. (Incluído pela Lei nº 12.507, de 2011)
+
+§ 18. No caso de devolução de vendas efetuadas em períodos anteriores, o crédito calculado mediante a aplicação da alíquota incidente na venda será apropriado no mês do recebimento da devolução. (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeitos)
+
+§ 19. As pessoas jurídicas que contratem serviço de transporte de carga prestado por: (Redação dada pela Lei nº 14.440, de 2022)
+
+I – pessoa física, transportador autônomo, poderá descontar, da ==Cofins== devida em cada período de apuração, crédito presumido calculado sobre o valor dos pagamentos efetuados por esses serviços; (Incluído pela Lei nº 11.051, de 2004)
+
+II - pessoa jurídica transportadora, optante pelo SIMPLES, poderá descontar, da ==Cofins== devida em cada período de apuração, crédito calculado sobre o valor dos pagamentos efetuados por esses serviços. (Incluído pela Lei nº 11.051, de 2004) (Vigência)
+
+§ 20. Relativamente aos ==créditos== referidos no § 19 deste artigo, seu montante será determinado mediante aplicação, sobre o valor dos mencionados pagamentos, de alíquota correspondente a 75% (setenta e cinco por cento) daquela constante do art. 2º desta Lei. (Incluído pela Lei nº 11.051, de 2004) (Vigência)
+
+§ 21. Não integram o valor das máquinas, equipamentos e outros bens fabricados para incorporação ao ativo imobilizado na forma do inciso VI do caput deste artigo os ==custos== de que tratam os incisos do § 2º deste artigo. (Incluído dada pela Lei nº 11.196, de 2005)
+
+§ 22. (Vide Medida Provisória nº 413, de 2008).
+
+Leis nºs 7.965, de 22 de dezembro de 1989 8.256, de 25 de novembro de 1991 art. 11 da Lei no 8.387, de 30 de dezembro de 1991 Lei no 8.857, de 8 de março de 1994
+
+§ 23. O disposto no § 17 deste artigo também se aplica na hipótese de aquisição de mercadoria produzida por pessoa jurídica estabelecida nas Áreas de Livre Comércio de que tratam as Leis nºs 7.965, de 22 de dezembro de 1989, , e 8.256, de 25 de novembro de 1991, o art. 11 da Lei no 8.387, de 30 de dezembro de 1991, e a Lei no 8.857, de 8 de março de 1994. (Incluído pela Lei nº 11.945, de 2009). (Produção de efeito).
+
+§ 24. Ressalvado o disposto no § 2º deste artigo e nos §§ 1º a 3º do art. 2º desta Lei, na hipótese de aquisição de mercadoria revendida por pessoa jurídica comercial estabelecida nas Áreas de Livre Comércio referidas no § 23 deste artigo, o crédito será determinado mediante a aplicação da alíquota de 3% (três por cento). (Incluído pela Lei nº 11.945, de 2009).
+
+§ 25. No cálculo do crédito de que tratam os incisos do caput, poderão ser considerados os valores decorrentes do ajuste a valor presente de que trata o inciso III do caput do art. 184 da Lei nº 6.404, de 15 de dezembro de 1976. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 26. O disposto nos incisos VI e VII do caput não se aplica no caso de bem objeto de arrendamento mercantil, na pessoa jurídica arrendatária. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 27. Para fins do disposto nos incisos VI e VII do caput, fica vedado o desconto de quaisquer ==créditos== calculados em relação a: (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+I - encargos associados a empréstimos registrados como custo na forma da alínea “b” do § 1º do art. 17 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977; e (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+II - ==custos== estimados de desmontagem e remoção do imobilizado e de restauração do local em que estiver situado. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 28. No cálculo dos ==créditos== a que se referem os incisos VI e VII do caput, não serão computados os ganhos e perdas decorrentes de avaliação de ativo com base no valor justo. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 29. Na execução de contratos de concessão de serviços públicos, os ==créditos== gerados pelos serviços de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura, quando a receita correspondente tiver contrapartida em ativo intangível, representativo de direito de exploração, ou em ativo financeiro, somente poderão ser aproveitados, no caso do ativo intangível, à medida que este for amortizado e, no caso do ativo financeiro, na proporção de seu recebimento, excetuado, para ambos os casos, o crédito previsto no inciso VI do caput. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 30. O disposto no inciso XI do caput não se aplica ao ativo intangível referido no § 29. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -9287,7 +11033,99 @@ IV – aluguéis de prédios, máquinas e equipamentos, pagos a pessoa jurídica
 
 V - valor das contraprestações de operações de arrendamento mercantil de pessoa jurídica, exceto de optante pelo Sistema Integrado de Pagamento de Impostos e Contribuições das Microempresas e das Empresas de Pequeno Porte - SIMPLES; (Redação dada pela Lei nº 10.865, de 2004)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VI - máquinas, equipamentos e outros bens incorporados ao ativo imobilizado, adquiridos ou fabricados para locação a terceiros ou para utilização na produção de bens destinados à venda ou na prestação de serviços. (Redação dada pela Lei nº 11.196, de 2005)
+
+VII - edificações e benfeitorias em imóveis de terceiros, quando o custo, inclusive de mão-de-obra, tenha sido suportado pela locatária;
+
+VIII - bens recebidos em devolução, cuja receita de venda tenha integrado faturamento do mês ou de mês anterior, e tributada conforme o disposto nesta Lei.
+
+IX - energia elétrica consumida nos estabelecimentos da pessoa jurídica. (Incluído pela Lei nº 10.684, de 30.5.2003)
+
+IX - energia elétrica e energia térmica, inclusive sob a forma de vapor, consumidas nos estabelecimentos da pessoa jurídica. (Redação dada pela Lei nº 11.488, de 2007)
+
+X - vale-transporte, vale-refeição ou vale-alimentação, fardamento ou uniforme fornecidos aos empregados por pessoa jurídica que explore as atividades de prestação de serviços de limpeza, conservação e manutenção. (Incluído pela Lei nº 11.898, de 2009)
+
+XI - bens incorporados ao ativo intangível, adquiridos para utilização na produção de bens destinados a venda ou na prestação de serviços. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 1º O crédito será determinado mediante a aplicação da alíquota prevista no caput do art. 2º desta Lei sobre o valor: (Redação dada pela Lei nº 10.865, de 2004) (Vide Lei nº 11.727, de 2008) (Vigência)
+
+I - dos itens mencionados nos incisos I e II do caput, adquiridos no mês;
+
+II - dos itens mencionados nos incisos IV, V e IX do caput, incorridos no mês; (Redação dada pela Lei nº 10.684, de 30.5.2003)
+
+III - dos encargos de depreciação e amortização dos bens mencionados nos incisos VI, VII e XI do caput, incorridos no mês; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+
+IV - dos bens mencionados no inciso VIII do caput, devolvidos no mês.
+
+§ 2º Não dará direito a crédito o valor: (Redação dada pela Lei nº 10.865, de 2004)
+
+Vigência encerrada
+
+I - de mão de obra paga a pessoa física; (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+II - da aquisição de bens ou serviços não sujeitos ao pagamento da contribuição, inclusive no caso de isenção, esse último quando revendidos ou utilizados como insumo em produtos ou serviços sujeitos à alíquota 0 (zero), isentos ou não alcançados pela contribuição; e (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+III - do ICMS que tenha incidido sobre a operação de aquisição. (Incluído pela Lei nº 14.592, de 2023)
+
+§ 3º O direito ao crédito aplica-se, exclusivamente, em relação:
+
+I - aos bens e serviços adquiridos de pessoa jurídica domiciliada no País;
+
+II - aos ==custos== e despesas incorridos, pagos ou creditados a pessoa jurídica domiciliada no País;
+
+III - aos bens e serviços adquiridos e aos ==custos== e despesas incorridos a partir do mês em que se iniciar a aplicação do disposto nesta Lei.
+
+§ 4º O crédito não aproveitado em determinado mês poderá sê-lo nos meses subseqüentes.
+
+§ 5º (VETADO)
+
+§ 6º (VETADO)
+
+§ 7º Na hipótese de a pessoa jurídica sujeitar-se à incidência não-cumulativa da contribuição para o ==PIS/Pasep==, em relação apenas a parte de suas receitas, o crédito será apurado, exclusivamente, em relação aos ==custos==, despesas e encargos vinculados a essas receitas. (Vide Lei nº 10.865, de 2004)
+
+§ 8º Observadas as normas a serem editadas pela Secretaria da Receita Federal, no caso de ==custos==, despesas e encargos vinculados às receitas referidas no § 7º e àquelas submetidas ao regime de incidência cumulativa dessa contribuição, o crédito será determinado, a critério da pessoa jurídica, pelo método de:
+
+I – apropriação direta, inclusive em relação aos ==custos==, por meio de sistema de contabilidade de ==custos== integrada e coordenada com a escrituração; ou
+
+II – rateio proporcional, aplicando-se aos ==custos==, despesas e encargos comuns a relação percentual existente entre a receita bruta sujeita à incidência não-cumulativa e a receita bruta total, auferidas em cada mês.
+
+§ 9º O método eleito pela pessoa jurídica será aplicado consistentemente por todo o ano-calendário, observadas as normas a serem editadas pela Secretaria da Receita Federal.
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+§ 12. Ressalvado o disposto no § 2º deste artigo e nos §§ 1º a 3º do art. 2º desta Lei, na aquisição de mercadoria produzida por pessoa jurídica estabelecida na Zona Franca de Manaus, consoante projeto aprovado pelo Conselho de Administração da Superintendência da Zona Franca de Manaus - SUFRAMA, o crédito será determinado mediante a aplicação da alíquota de 1% (um por cento) e, na situação de que trata a alínea b do inciso II do § 4º do art. 2º desta Lei, mediante a aplicação da alíquota de 1,65% (um inteiro e sessenta e cinco centésimos por cento). (Redação dada pela Lei nº 11.307, de 2006)
+
+§ 13. Não integram o valor das máquinas, equipamentos e outros bens fabricados para incorporação ao ativo imobilizado na forma do inciso VI do caput deste artigo os ==custos== de que tratam os incisos do § 2º deste artigo. (Incluído pela Lei nº 11.196, de 2005)
+
+§ 15. O disposto no § 12 deste artigo também se aplica na hipótese de aquisição de mercadoria produzida por pessoa jurídica estabelecida nas Áreas de Livre Comércio de que tratam as Leis nos 7.965, de 22 de dezembro de 1989, 8.210, de 19 de julho de 1991, e 8.256, de 25 de novembro de 1991, o art. 11 da Lei no 8.387, de 30 de dezembro de 1991, e a Lei no 8.857, de 8 de março de 1994. (Incluído pela Lei nº 11.945, de 2009). (Produção de efeitos).
+
+§ 16. Ressalvado o disposto no § 2º deste artigo e nos §§ 1º a 3º do art. 2º desta Lei, na hipótese de aquisição de mercadoria revendida por pessoa jurídica comercial estabelecida nas Áreas de Livre Comércio referidas no § 15, o crédito será determinado mediante a aplicação da alíquota de 0,65% (sessenta e cinco centésimos por cento). (Incluído pela Lei nº 11.945, de 2009).
+
+§ 17. No cálculo do crédito de que tratam os incisos do caput, poderão ser considerados os valores decorrentes do ajuste a valor presente de que trata o inciso III do caput do art. 184 da Lei nº 6.404, de 15 de dezembro de 1976. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 18. O disposto nos incisos VI e VII do caput não se aplica no caso de bem objeto de arrendamento mercantil, na pessoa jurídica arrendatária. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 19. Para fins do disposto nos incisos VI e VII do caput, fica vedado o desconto de quaisquer ==créditos== calculados em relação a: (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+I - encargos associados a empréstimos registrados como custo na forma da alínea “b” do § 1º do art. 17 do Decreto-Lei no 1.598, de 26 de dezembro de 1977; e (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+II - ==custos== estimados de desmontagem e remoção do imobilizado e de restauração do local em que estiver situado. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 20. No cálculo dos ==créditos== a que se referem os incisos VI e VII do caput, não serão computados os ganhos e perdas decorrentes de avaliação de ativo com base no valor justo. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 21. Na execução de contratos de concessão de serviços públicos, os ==créditos== gerados pelos serviços de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura, quando a receita correspondente tiver contrapartida em ativo intangível, representativo de direito de exploração, ou em ativo financeiro, somente poderão ser aproveitados, no caso do ativo intangível, à medida que este for amortizado e, no caso do ativo financeiro, na proporção de seu recebimento, excetuado, para ambos os casos, o crédito previsto no inciso VI do caput. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 22. O disposto no inciso XI do caput não se aplica ao ativo intangível referido no § 21. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -9532,7 +11370,31 @@ V - referentes a:
 
 a) vendas canceladas e aos descontos incondicionais concedidos;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+b) reversões de provisões e recuperações de créditos baixados como perda, que não representem ingresso de novas receitas, o resultado positivo da avaliação de investimentos pelo valor do patrimônio líquido e os lucros e dividendos derivados de participações societárias, que tenham sido computados como receita; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+
+VI - de que trata o inciso IV do caput do art. 187 da Lei nº 6.404, de 15 de dezembro de 1976, decorrentes da venda de bens do ativo não circulante, classificado como investimento, imobilizado ou intangível; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+
+VII - decorrentes de transferência onerosa a outros contribuintes do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS de créditos de ICMS originados de operações de exportação, conforme o disposto no inciso II do § 1º do art. 25 da Lei Complementar no 87, de 13 de setembro de 1996. (Incluído pela Lei nº 11.945, de 2009). (Produção de efeitos).
+
+VIII - financeiras decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 15 de dezembro de 1976, referentes a receitas excluídas da ==base de cálculo== da Contribuição para o ==PIS/Pasep==; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+IX - relativas aos ganhos decorrentes de avaliação de ativo e passivo com base no valor justo; (Incluído pela Lei nº 12.973, de 2014) (Vigência) (Vide Lei nº 14.789, de 2023) (Produção de efeitos)
+
+(Revogado pela Lei nº 14.789, de 2023) (Produção de efeitos)
+
+XI - reconhecidas pela construção, recuperação, reforma, ampliação ou melhoramento da infraestrutura, cuja contrapartida seja ativo intangível representativo de direito de exploração, no caso de contratos de concessão de serviços públicos; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+XII - relativas ao valor do imposto que deixar de ser pago em virtude das isenções e reduções de que tratam as alíneas “a”, “b”, “c” e “e” do § 1º do art. 19 do Decreto-Lei nº 1.598, de 1977; (Redação dada pela Medida Provisória nº 1.159, de 2023) Vigência encerrada
+
+XII - relativas ao valor do imposto que deixar de ser pago em virtude das isenções e reduções de que tratam as alíneas “a”, “b”, “c” e “e” do § 1º do art. 19 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977; (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+XIII - relativas ao prêmio na emissão de debêntures; e (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+XIV - relativas ao valor do ICMS que tenha incidido sobre a operação. (Incluído pela Lei nº 14.592, de 2023)
 
 
 > **Como já foi cobrado — CEBRASPE / 2022**
@@ -9584,7 +11446,99 @@ IV - as receitas de que trata o inciso IV do caput do art. 187 da Lei no 6.404, 
 
 (Revogado pela Lei nº 12.973, de 2014) (Vigência)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VI - a receita reconhecida pela construção, recuperação, ampliação ou melhoramento da infraestrutura, cuja contrapartida seja ativo intangível representativo de direito de exploração, no caso de contratos de concessão de serviços públicos. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+(Revogado pela Lei nº 11.051, de 2004)
+
+§ 4º Nas operações de câmbio, realizadas por instituição autorizada pelo Banco Central do Brasil, considera-se ==receita bruta== a diferença positiva entre o preço de venda e o preço de compra da moeda estrangeira.
+
+§ 5º Na hipótese das pessoas jurídicas referidas no § 1º do art. 22 da Lei nº 8.212, de 24 de julho de 1991, serão admitidas, para os efeitos da ==COFINS==, as mesmas exclusões e deduções facultadas para fins de determinação da ==base de cálculo== da contribuição para o ==PIS/PASEP==.
+
+§ 6º Na determinação da ==base de cálculo== das contribuições para o ==PIS/PASEP== e ==COFINS==, as pessoas jurídicas referidas no , além das exclusões e deduções mencionadas no parágrafo anterior, poderão excluir ou deduzir:
+
+I - no caso de bancos comerciais, bancos de investimentos, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, sociedades corretoras, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil e cooperativas de crédito:
+
+a) despesas incorridas nas operações de intermediação financeira;
+
+b) despesas de obrigações por empréstimos, para repasse, de recursos de instituições de direito privado;
+
+c) deságio na colocação de títulos;
+
+d) perdas com títulos de renda fixa e variável, exceto com ações;
+
+e) perdas com ativos financeiros e mercadorias, em operações de hedge;
+
+II - no caso de empresas de seguros privados, os rendimentos auferidos nas aplicações financeiras destinadas à garantia de provisões técnicas, durante o período de cobertura do risco;
+
+III - no caso de entidades de previdência privada, abertas e fechadas, os rendimentos auferidos nas aplicações financeiras destinadas ao pagamento de benefícios de aposentadoria, pensão, pecúlio e de resgates;
+
+IV - no caso de empresas de capitalização, os rendimentos auferidos nas aplicações financeiras destinadas ao pagamento de resgate de títulos.
+
+§ 6º Na determinação da ==base de cálculo== das contribuições para o ==PIS/PASEP== e ==COFINS==, as pessoas jurídicas referidas no § 1º do art. 22 da Lei no 8.212, de 1991, além das exclusões e deduções mencionadas no § 5º, poderão excluir ou deduzir: (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+I - no caso de bancos comerciais, bancos de investimentos, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, sociedades corretoras, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil e cooperativas de crédito: (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+a) despesas incorridas nas operações de intermediação financeira; (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+b) despesas de obrigações por empréstimos, para repasse, de recursos de instituições de direito privado; (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+c) deságio na colocação de títulos; (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+d) perdas com títulos de renda fixa e variável, exceto com ações; (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+e) perdas com ativos financeiros e mercadorias, em operações de hedge; (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+II - no caso de empresas de seguros privados, o valor referente às indenizações correspondentes aos sinistros ocorridos, efetivamente pago, deduzido das importâncias recebidas a título de cosseguro e resseguro, salvados e outros ressarcimentos. (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+III - no caso de entidades de previdência privada, abertas e fechadas, os rendimentos auferidos nas aplicações financeiras destinadas ao pagamento de benefícios de aposentadoria, pensão, pecúlio e de resgates; (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+IV - no caso de empresas de capitalização, os rendimentos auferidos nas aplicações financeiras destinadas ao pagamento de resgate de títulos. (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+§ 7º As exclusões previstas nos incisos II a IV do parágrafo anterior restringem-se aos rendimentos de aplicações financeiras que não excedam o total das provisões técnicas, constituídas na forma fixada pela Superintendência de Seguros Privados -SUSEP.
+
+§ 7º As exclusões previstas nos incisos III e IV do § 6º restringem-se aos rendimentos de aplicações financeiras proporcionados pelos ativos garantidores das provisões técnicas, limitados esses ativos ao montante das referidas provisões. (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+§ 8º Na determinação da ==base de cálculo== da contribuição para o ==PIS/PASEP== e da ==COFINS==, poderão ser deduzidas as despesas de captação de recursos incorridas pelas pessoas jurídicas que tenham por objeto a securitização de créditos:
+
+§ 8º Na determinação da ==base de cálculo== da Contribuição para o ==PIS/Pasep== e a ==Cofins==, poderão ser deduzidas as despesas de captação de recursos incorridas pelas pessoas jurídicas que tenham por objeto a securitização de créditos. (Redação dada pela Lei nº 14.430, de 2022)
+
+I - imobiliários, nos termos da ;
+
+I - (revogado); (Redação dada pela Lei nº 14.430, de 2022)
+
+II - financeiros, observada regulamentação editada pelo Conselho Monetário Nacional. )
+
+II - (revogado); (Redação dada pela Lei nº 14.430, de 2022)
+
+III - (revogado). (Redação dada pela Lei nº 14.430, de 2022)
+
+§ 9º Na determinação da ==base de cálculo== da contribuição para o ==PIS/PASEP== e ==COFINS==, as operadoras de planos de assistência à saúde poderão deduzir: (Incluído pela Medida Provisória nº 2.158-35, de 2001)
+
+I - co-responsabilidades cedidas; (Incluído pela Medida Provisória nº 2.158-35, de 2001)
+
+II - a parcela das contraprestações pecuniárias destinada à constituição de provisões técnicas; (Incluído pela Medida Provisória nº 2.158-35, de 2001)
+
+III - o valor referente às indenizações correspondentes aos eventos ocorridos, efetivamente pago, deduzido das importâncias recebidas a título de transferência de responsabilidades. (Incluído pela Medida Provisória nº 2.158-35, de 2001)
+
+§ 9º-A. Para efeito de interpretação, o valor referente às indenizações correspondentes aos eventos ocorridos de que trata o inciso III do § 9º entende-se o total dos custos assistenciais decorrentes da utilização pelos beneficiários da cobertura oferecida pelos planos de saúde, incluindo-se neste total os custos de beneficiários da própria operadora e os beneficiários de outra operadora atendidos a título de transferência de responsabilidade assumida. (Incluído pela Lei nº 12.873, de 2013)
+
+§ 9º-B. Para efeitos de interpretação do caput, não são considerados ==receita bruta== das administradoras de benefícios os valores devidos a outras operadoras de planos de assistência à saúde. (Incluído pela Lei nº 12.995, de 2014)
+
+º (Vigência encerrada)
+
+§ 10. Em substituição à remuneração por meio do pagamento de tarifas, as pessoas jurídicas que prestem serviços de arrecadação de receitas federais poderão excluir da ==base de cálculo== da ==Cofins== o valor a elas devido em cada período de apuração como remuneração por esses serviços, dividido pela alíquota referida no art. 18 da Lei no 10.684, de 30 de maio de 2003. (Incluído pela Lei nº 12.844, de 2013)
+
+(Vigência encerrada)
+
+§ 11. Caso não seja possível fazer a ==exclusão== de que trata o § 10 na ==base de cálculo== da ==Cofins== referente ao período em que auferida remuneração, o montante excedente poderá ser excluído da base de cálculo da Cofins dos períodos subsequentes. (Incluído pela Lei nº 12.844, de 2013)
+
+(Vigência encerrada)
+
+§ 12. A Secretaria da Receita Federal do Brasil do Ministério da Fazenda disciplinará o disposto nos §§ 10 e 11, inclusive quanto à definição do valor devido como remuneração dos serviços de arrecadação de receitas federais. (Incluído pela Lei nº 12.844, de 2013)
+
+§ 13. A contribuição incidente na hipótese de contratos, com prazo de execução superior a 1 (um) ano, de construção por empreitada ou de fornecimento, a preço predeterminado, de bens ou serviços a serem produzidos será calculada sobre a receita apurada de acordo com os critérios de reconhecimento adotados pela legislação do imposto sobre a renda, previstos para a espécie de operação. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 14. A pessoa jurídica poderá excluir da ==base de cálculo== da Contribuição para o ==PIS/Pasep== e da ==Cofins== incidentes sobre a receita decorrente da alienação de participação societária o valor despendido para aquisição dessa participação, desde que a receita de alienação não tenha sido excluída da base de cálculo das mencionadas contribuições na forma do inciso IV do § 2º do art. 3º. (Incluído pela Lei nº 13.043, de 2014) (Vigência)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -9638,7 +11592,33 @@ III - auferidas pela pessoa jurídica revendedora, na revenda de mercadorias em 
 
 V - referentes a:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+a) vendas canceladas e aos descontos incondicionais concedidos;
+
+b) reversões de provisões e recuperações de créditos baixados como perda que não representem ingresso de novas receitas, o resultado positivo da avaliação de investimentos pelo valor do patrimônio líquido e os lucros e dividendos derivados de participações societárias, que tenham sido computados como receita; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+
+º
+
+VI - decorrentes de transferência onerosa a outros contribuintes do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS de créditos de ICMS originados de operações de exportação, conforme o disposto no inciso II do § 1º do art. 25 da Lei Complementar no 87, de 13 de setembro de 1996. (Incluído pela Lei nº 11.945, de 2009). (Produção de efeito).
+
+VII - financeiras decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 15 de dezembro de 1976, referentes a receitas excluídas da ==base de cálculo== da ==Cofins==; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+VIII - relativas aos ganhos decorrentes de avaliação do ativo e passivo com base no valor justo; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+(Revogado Lei nº 14.789, de 2023) (Produção de efeitos)
+
+X - reconhecidas pela construção, recuperação, reforma, ampliação ou melhoramento da infraestrutura, cuja contrapartida seja ativo intangível representativo de direito de exploração, no caso de contratos de concessão de serviços públicos; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+Vigência encerrada
+
+XI - relativas ao valor do imposto que deixar de ser pago em virtude das isenções e reduções de que tratam as alíneas “a”, “b”, “c” e “e” do § 1º do art. 19 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977; (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+XII - relativas ao prêmio na emissão de debêntures; e (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+XIII - relativas ao valor do ICMS que tenha incidido sobre a operação. (Redação dada pela Lei nº 14.592, de 2023)
 
 
 > **Como já foi cobrado — CEBRASPE / 2024**
@@ -9690,7 +11670,139 @@ IV - aluguéis de prédios, máquinas e equipamentos, pagos a pessoa jurídica, 
 
 V - valor das contraprestações de operações de arrendamento mercantil de pessoa jurídica, exceto de optante pelo Sistema Integrado de Pagamento de Impostos e Contribuições das Microempresas e das Empresas de Pequeno Porte - SIMPLES; (Redação dada pela Lei nº 10.865, de 2004)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VI - máquinas, equipamentos e outros bens incorporados ao ativo imobilizado, adquiridos ou fabricados para locação a terceiros, ou para utilização na produção de bens destinados à venda ou na prestação de serviços; (Redação dada pela Lei nº 11.196, de 2005)
+
+VII - edificações e benfeitorias em imóveis próprios ou de terceiros, utilizados nas atividades da empresa;
+
+VIII - bens recebidos em devolução cuja receita de venda tenha integrado faturamento do mês ou de mês anterior, e tributada conforme o disposto nesta Lei;
+
+IX - armazenagem de mercadoria e frete na operação de venda, nos casos dos incisos I e II, quando o ônus for suportado pelo vendedor.
+
+X - vale-transporte, vale-refeição ou vale-alimentação, fardamento ou uniforme fornecidos aos empregados por pessoa jurídica que explore as atividades de prestação de serviços de limpeza, conservação e manutenção. (Incluído pela Lei nº 11.898, de 2009)
+
+XI - bens incorporados ao ativo intangível, adquiridos para utilização na produção de bens destinados a venda ou na prestação de serviços. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 1º Observado o disposto no § 15 deste artigo, o crédito será determinado mediante a aplicação da alíquota prevista no caput do art. 2º desta Lei sobre o valor: (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeito)
+
+I - dos itens mencionados nos incisos I e II do caput, adquiridos no mês;
+
+II - dos itens mencionados nos incisos III a V e IX do caput, incorridos no mês;
+
+III - dos encargos de depreciação e amortização dos bens mencionados nos incisos VI, VII e XI do caput, incorridos no mês; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+
+IV - dos bens mencionados no inciso VIII do caput, devolvidos no mês.
+
+§ 2º Não dará direito a crédito o valor: (Redação dada pela Lei nº 10.865, de 2004)
+
+Vigência encerrada
+
+I - de mão de obra paga a pessoa física; (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+II - da aquisição de bens ou serviços não sujeitos ao pagamento da contribuição, inclusive no caso de isenção, esse último quando revendidos ou utilizados como insumo em produtos ou serviços sujeitos à alíquota 0 (zero), isentos ou não alcançados pela contribuição; e (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+III - do ICMS que tenha incidido sobre a operação de aquisição. (Incluído pela Lei nº 14.592, de 2023)
+
+§ 3º O direito ao crédito aplica-se, exclusivamente, em relação:
+
+I - aos bens e serviços adquiridos de pessoa jurídica domiciliada no País;
+
+II - aos custos e despesas incorridos, pagos ou creditados a pessoa jurídica domiciliada no País;
+
+III - aos bens e serviços adquiridos e aos custos e despesas incorridos a partir do mês em que se iniciar a aplicação do disposto nesta Lei.
+
+§ 4º O crédito não aproveitado em determinado mês poderá sê-lo nos meses subseqüentes.
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+: (Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+§ 7º Na hipótese de a pessoa jurídica sujeitar-se à incidência não-cumulativa da ==COFINS==, em relação apenas à parte de suas receitas, o crédito será apurado, exclusivamente, em relação aos custos, despesas e encargos vinculados a essas receitas.
+
+§ 8º Observadas as normas a serem editadas pela Secretaria da Receita Federal, no caso de custos, despesas e encargos vinculados às receitas referidas no § 7º e àquelas submetidas ao regime de incidência cumulativa dessa contribuição, o crédito será determinado, a critério da pessoa jurídica, pelo método de:
+
+I - apropriação direta, inclusive em relação aos custos, por meio de sistema de contabilidade de custos integrada e coordenada com a escrituração; ou
+
+II - rateio proporcional, aplicando-se aos custos, despesas e encargos comuns a relação percentual existente entre a ==receita bruta== sujeita à incidência não-cumulativa e a ==receita bruta== total, auferidas em cada mês.
+
+§ 9º O método eleito pela pessoa jurídica para determinação do crédito, na forma do § 8º, será aplicado consistentemente por todo o ano-calendário e, igualmente, adotado na apuração do crédito relativo à contribuição para o ==PIS/PASEP== não-cumulativa, observadas as normas a serem editadas pela Secretaria da Receita Federal.
+
+§ 10. O valor dos créditos apurados de acordo com este artigo não constitui ==receita bruta== da pessoa jurídica, servindo somente para dedução do valor devido da contribuição.
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+§ 13. Deverá ser estornado o crédito da ==COFINS== relativo a bens adquiridos para revenda ou utilizados como insumos na prestação de serviços e na produção ou fabricação de bens ou produtos destinados à venda, que tenham sido furtados ou roubados, inutilizados ou deteriorados, destruídos em sinistro ou, ainda, empregados em outros produtos que tenham tido a mesma destinação. (Incluído pela Lei nº 10.865, de 2004)
+
+§ 14. Opcionalmente, o contribuinte poderá calcular o crédito de que trata o inciso III do § 1º deste artigo, relativo à aquisição de máquinas e equipamentos destinados ao ativo imobilizado, no prazo de 4 (quatro) anos, mediante a aplicação, a cada mês, das alíquotas referidas no caput do art. 2º desta Lei sobre o valor correspondente a 1/48 (um quarenta e oito avos) do valor de aquisição do bem, de acordo com regulamentação da Secretaria da Receita Federal. (Incluído pela Lei nº 10.865, de 2004)
+
+§ 15. O crédito, na hipótese de aquisição, para revenda, de papel imune a impostos de que trata o art. 150, inciso VI, alínea d da Constituição Federal, quando destinado à impressão de periódicos, será determinado mediante a aplicação da alíquota prevista no § 2º do art. 2º desta Lei. (Incluído pela Lei nº 10.865, de 2004)
+
+§ 16. Opcionalmente, o contribuinte poderá calcular o crédito de que trata o inciso III do § 1º deste artigo, relativo à aquisição de embalagens de vidro retornáveis, classificadas no código 7010.90.21 da Tipi, destinadas ao ativo imobilizado, de acordo com regulamentação da Secretaria da Receita Federal do Brasil: (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeito)
+
+I – no prazo de 12 (doze) meses, à razão de 1/12 (um doze avos); ou (Incluído pela Lei nº 11.727, de 2008) (Produção de efeito)
+
+§ 16. Opcionalmente, o sujeito passivo poderá calcular o crédito de que trata o inciso III do § 1º deste artigo, relativo à aquisição de embalagens de vidro retornáveis classificadas no código 7010.90.21 da Tipi, destinadas ao ativo imobilizado, de acordo com regulamentação da Secretaria da Receita Federal do Brasil, no prazo de 12 (doze) meses, à razão de 1/12 (um doze avos). (Redação dada pela Lei nº 13.097, de 2015) (Vigência)
+
+I - (revogado); (Redação dada pela Lei nº 13.097, de 2015) (Vigência)
+
+II - (revogado). (Redação dada pela Lei nº 13.097, de 2015) (Vigência)
+
+§ 17. Ressalvado o disposto no § 2º deste artigo e nos §§ 1º a 3º do art. 2º desta Lei, na aquisição de mercadoria produzida por pessoa jurídica estabelecida na Zona Franca de Manaus, consoante projeto aprovado pelo Conselho de Administração da Superintendência da Zona Franca de Manaus (Suframa), o crédito será determinado mediante a aplicação da alíquota: (Redação dada pela Lei nº 12.507, de 2011)
+
+I - de 5,60% (cinco inteiros e sessenta centésimos por cento), nas operações com os bens referidos no inciso VI do art. 28 da Lei no 11.196, de 21 de novembro de 2005; (Incluído pela Lei nº 12.507, de 2011)
+
+II - de 7,60% (sete inteiros e sessenta centésimos por cento), na situação de que trata a alínea “b” do inciso II do § 5º do art. 2º desta Lei; e (Incluído pela Lei nº 12.507, de 2011)
+
+III - de 4,60% (quatro inteiros e sessenta centésimos por cento), nos demais casos. (Incluído pela Lei nº 12.507, de 2011)
+
+§ 18. No caso de devolução de vendas efetuadas em períodos anteriores, o crédito calculado mediante a aplicação da alíquota incidente na venda será apropriado no mês do recebimento da devolução. (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeitos)
+
+§ 19. As pessoas jurídicas que contratem serviço de transporte de carga prestado por: (Redação dada pela Lei nº 14.440, de 2022)
+
+I – pessoa física, transportador autônomo, poderá descontar, da ==Cofins== devida em cada período de apuração, crédito presumido calculado sobre o valor dos pagamentos efetuados por esses serviços; (Incluído pela Lei nº 11.051, de 2004)
+
+II - pessoa jurídica transportadora, optante pelo SIMPLES, poderá descontar, da ==Cofins== devida em cada período de apuração, crédito calculado sobre o valor dos pagamentos efetuados por esses serviços. (Incluído pela Lei nº 11.051, de 2004) (Vigência)
+
+§ 20. Relativamente aos créditos referidos no § 19 deste artigo, seu montante será determinado mediante aplicação, sobre o valor dos mencionados pagamentos, de alíquota correspondente a 75% (setenta e cinco por cento) daquela constante do art. 2º desta Lei. (Incluído pela Lei nº 11.051, de 2004) (Vigência)
+
+§ 21. Não integram o valor das máquinas, equipamentos e outros bens fabricados para incorporação ao ativo imobilizado na forma do inciso VI do caput deste artigo os custos de que tratam os incisos do § 2º deste artigo. (Incluído dada pela Lei nº 11.196, de 2005)
+
+§ 22. (Vide Medida Provisória nº 413, de 2008).
+
+Leis nºs 7.965, de 22 de dezembro de 1989 8.256, de 25 de novembro de 1991 art. 11 da Lei no 8.387, de 30 de dezembro de 1991 Lei no 8.857, de 8 de março de 1994
+
+§ 23. O disposto no § 17 deste artigo também se aplica na hipótese de aquisição de mercadoria produzida por pessoa jurídica estabelecida nas Áreas de Livre Comércio de que tratam as Leis nºs 7.965, de 22 de dezembro de 1989, , e 8.256, de 25 de novembro de 1991, o art. 11 da Lei no 8.387, de 30 de dezembro de 1991, e a Lei no 8.857, de 8 de março de 1994. (Incluído pela Lei nº 11.945, de 2009). (Produção de efeito).
+
+§ 24. Ressalvado o disposto no § 2º deste artigo e nos §§ 1º a 3º do art. 2º desta Lei, na hipótese de aquisição de mercadoria revendida por pessoa jurídica comercial estabelecida nas Áreas de Livre Comércio referidas no § 23 deste artigo, o crédito será determinado mediante a aplicação da alíquota de 3% (três por cento). (Incluído pela Lei nº 11.945, de 2009).
+
+§ 25. No cálculo do crédito de que tratam os incisos do caput, poderão ser considerados os valores decorrentes do ajuste a valor presente de que trata o inciso III do caput do art. 184 da Lei nº 6.404, de 15 de dezembro de 1976. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 26. O disposto nos incisos VI e VII do caput não se aplica no caso de bem objeto de arrendamento mercantil, na pessoa jurídica arrendatária. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 27. Para fins do disposto nos incisos VI e VII do caput, fica vedado o desconto de quaisquer créditos calculados em relação a: (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+I - encargos associados a empréstimos registrados como custo na forma da alínea “b” do § 1º do art. 17 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977; e (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+II - custos estimados de desmontagem e remoção do imobilizado e de restauração do local em que estiver situado. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 28. No cálculo dos créditos a que se referem os incisos VI e VII do caput, não serão computados os ganhos e perdas decorrentes de avaliação de ativo com base no valor justo. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 29. Na execução de contratos de concessão de serviços públicos, os créditos gerados pelos serviços de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura, quando a receita correspondente tiver contrapartida em ativo intangível, representativo de direito de exploração, ou em ativo financeiro, somente poderão ser aproveitados, no caso do ativo intangível, à medida que este for amortizado e, no caso do ativo financeiro, na proporção de seu recebimento, excetuado, para ambos os casos, o crédito previsto no inciso VI do caput. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 30. O disposto no inciso XI do caput não se aplica ao ativo intangível referido no § 29. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
 
 
 > **Como já foi cobrado — FGV / 2023**
@@ -9738,7 +11850,11 @@ I - operações de exportação de bens e serviços para o exterior; e (Incluíd
 
 II - obrigações contraídas pela pessoa jurídica, inclusive empréstimos e financiamentos. (Incluído pelo Decreto nº 8.451, de 2015) (Produção de efeito)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 4º Ficam mantidas em zero as alíquotas das contribuições de que trata o caput incidentes sobre receitas financeiras decorrentes de operações de cobertura ( hedge ) realizadas em bolsa de valores, de mercadorias e de futuros ou no mercado de balcão organizado destinadas exclusivamente à proteção contra riscos inerentes às oscilações de preço ou de taxas quando, cumulativamente, o objeto do contrato negociado: (Incluído pelo Decreto nº 8.451, de 2015) (Produção de efeito)
+
+a) estiver relacionado com as atividades operacionais da pessoa jurídica; e (Incluído pelo Decreto nº 8.451, de 2015) (Produção de efeito)
+
+b) destinar-se à proteção de direitos ou obrigações da pessoa jurídica. (Incluído pelo Decreto nº 8.451, de 2015) (Produção de efeito)
 
 
 > **Como já foi cobrado — CEBRASPE / 2022**
@@ -9853,7 +11969,9 @@ X - (VETADO); (Redação dada pela Lei nº 12.973,de 2014)
 
 XI - as receitas decorrentes de prestação de serviços das empresas jornalísticas e de radiodifusão sonora e de sons e imagens. (Incluído pela Lei nº 10.684, de 30.5.2003)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+XII – as receitas decorrentes de operações de comercialização de pedra britada, de areia para construção civil e de areia de brita. (Incluído pela Lei nº 12.693, de 2012) (Vide Lei nº 12.715, de 2012)
+
+XIII - as receitas decorrentes da alienação de participações societárias. (Incluído pela Lei nº 13.043, de 2014) Vigência
 
 
 > **Como já foi cobrado — CEBRASPE / 2024**
@@ -9893,7 +12011,99 @@ IV - as receitas de que trata o inciso IV do caput do art. 187 da Lei no 6.404, 
 
 (Revogado pela Lei nº 12.973, de 2014) (Vigência)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VI - a receita reconhecida pela construção, recuperação, ampliação ou melhoramento da infraestrutura, cuja contrapartida seja ativo intangível representativo de direito de exploração, no caso de contratos de concessão de serviços públicos. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+(Revogado pela Lei nº 11.051, de 2004)
+
+§ 4º Nas operações de câmbio, realizadas por instituição autorizada pelo Banco Central do Brasil, considera-se receita bruta a diferença positiva entre o preço de venda e o preço de compra da moeda estrangeira.
+
+§ 5º Na hipótese das pessoas jurídicas referidas no § 1º do art. 22 da Lei nº 8.212, de 24 de julho de 1991, serão admitidas, para os efeitos da ==COFINS==, as mesmas exclusões e deduções facultadas para fins de determinação da base de cálculo da contribuição para o ==PIS/PASEP==.
+
+§ 6º Na determinação da base de cálculo das contribuições para o ==PIS/PASEP== e ==COFINS==, as pessoas jurídicas referidas no , além das exclusões e deduções mencionadas no parágrafo anterior, poderão excluir ou deduzir:
+
+I - no caso de bancos comerciais, bancos de investimentos, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, sociedades corretoras, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil e cooperativas de crédito:
+
+a) despesas incorridas nas operações de intermediação financeira;
+
+b) despesas de obrigações por empréstimos, para repasse, de recursos de instituições de direito privado;
+
+c) deságio na colocação de títulos;
+
+d) perdas com títulos de renda fixa e variável, exceto com ações;
+
+e) perdas com ativos financeiros e mercadorias, em operações de hedge;
+
+II - no caso de empresas de seguros privados, os rendimentos auferidos nas aplicações financeiras destinadas à garantia de provisões técnicas, durante o período de cobertura do risco;
+
+III - no caso de entidades de previdência privada, abertas e fechadas, os rendimentos auferidos nas aplicações financeiras destinadas ao pagamento de benefícios de aposentadoria, pensão, pecúlio e de resgates;
+
+IV - no caso de empresas de capitalização, os rendimentos auferidos nas aplicações financeiras destinadas ao pagamento de resgate de títulos.
+
+§ 6º Na determinação da base de cálculo das contribuições para o ==PIS/PASEP== e ==COFINS==, as pessoas jurídicas referidas no § 1º do art. 22 da Lei no 8.212, de 1991, além das exclusões e deduções mencionadas no § 5º, poderão excluir ou deduzir: (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+I - no caso de bancos comerciais, bancos de investimentos, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, sociedades corretoras, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil e cooperativas de crédito: (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+a) despesas incorridas nas operações de intermediação financeira; (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+b) despesas de obrigações por empréstimos, para repasse, de recursos de instituições de direito privado; (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+c) deságio na colocação de títulos; (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+d) perdas com títulos de renda fixa e variável, exceto com ações; (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+e) perdas com ativos financeiros e mercadorias, em operações de hedge; (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+II - no caso de empresas de seguros privados, o valor referente às indenizações correspondentes aos sinistros ocorridos, efetivamente pago, deduzido das importâncias recebidas a título de cosseguro e resseguro, salvados e outros ressarcimentos. (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+III - no caso de entidades de previdência privada, abertas e fechadas, os rendimentos auferidos nas aplicações financeiras destinadas ao pagamento de benefícios de aposentadoria, pensão, pecúlio e de resgates; (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+IV - no caso de empresas de capitalização, os rendimentos auferidos nas aplicações financeiras destinadas ao pagamento de resgate de títulos. (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+§ 7º As exclusões previstas nos incisos II a IV do parágrafo anterior restringem-se aos rendimentos de aplicações financeiras que não excedam o total das provisões técnicas, constituídas na forma fixada pela Superintendência de Seguros Privados -SUSEP.
+
+§ 7º As exclusões previstas nos incisos III e IV do § 6º restringem-se aos rendimentos de aplicações financeiras proporcionados pelos ativos garantidores das provisões técnicas, limitados esses ativos ao montante das referidas provisões. (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
+
+§ 8º Na determinação da base de cálculo da contribuição para o ==PIS/PASEP== e da ==COFINS==, poderão ser deduzidas as despesas de captação de recursos incorridas pelas pessoas jurídicas que tenham por objeto a securitização de créditos:
+
+§ 8º Na determinação da base de cálculo da Contribuição para o ==PIS/Pasep== e a ==Cofins==, poderão ser deduzidas as despesas de captação de recursos incorridas pelas pessoas jurídicas que tenham por objeto a securitização de créditos. (Redação dada pela Lei nº 14.430, de 2022)
+
+I - imobiliários, nos termos da ;
+
+I - (revogado); (Redação dada pela Lei nº 14.430, de 2022)
+
+II - financeiros, observada regulamentação editada pelo Conselho Monetário Nacional. )
+
+II - (revogado); (Redação dada pela Lei nº 14.430, de 2022)
+
+III - (revogado). (Redação dada pela Lei nº 14.430, de 2022)
+
+§ 9º Na determinação da base de cálculo da contribuição para o ==PIS/PASEP== e ==COFINS==, as operadoras de planos de assistência à saúde poderão deduzir: (Incluído pela Medida Provisória nº 2.158-35, de 2001)
+
+I - co-responsabilidades cedidas; (Incluído pela Medida Provisória nº 2.158-35, de 2001)
+
+II - a parcela das contraprestações pecuniárias destinada à constituição de provisões técnicas; (Incluído pela Medida Provisória nº 2.158-35, de 2001)
+
+III - o valor referente às indenizações correspondentes aos eventos ocorridos, efetivamente pago, deduzido das importâncias recebidas a título de transferência de responsabilidades. (Incluído pela Medida Provisória nº 2.158-35, de 2001)
+
+§ 9º-A. Para efeito de interpretação, o valor referente às indenizações correspondentes aos eventos ocorridos de que trata o inciso III do § 9º entende-se o total dos custos assistenciais decorrentes da utilização pelos beneficiários da cobertura oferecida pelos planos de saúde, incluindo-se neste total os custos de beneficiários da própria operadora e os beneficiários de outra operadora atendidos a título de transferência de responsabilidade assumida. (Incluído pela Lei nº 12.873, de 2013)
+
+§ 9º-B. Para efeitos de interpretação do caput, não são considerados receita bruta das administradoras de benefícios os valores devidos a outras operadoras de planos de assistência à saúde. (Incluído pela Lei nº 12.995, de 2014)
+
+º (Vigência encerrada)
+
+§ 10. Em substituição à remuneração por meio do pagamento de tarifas, as pessoas jurídicas que prestem serviços de arrecadação de receitas federais poderão excluir da base de cálculo da ==Cofins== o valor a elas devido em cada período de apuração como remuneração por esses serviços, dividido pela alíquota referida no art. 18 da Lei no 10.684, de 30 de maio de 2003. (Incluído pela Lei nº 12.844, de 2013)
+
+(Vigência encerrada)
+
+§ 11. Caso não seja possível fazer a exclusão de que trata o § 10 na base de cálculo da ==Cofins== referente ao período em que auferida remuneração, o montante excedente poderá ser excluído da base de cálculo da ==Cofins== dos períodos subsequentes. (Incluído pela Lei nº 12.844, de 2013)
+
+(Vigência encerrada)
+
+§ 12. A Secretaria da Receita Federal do Brasil do Ministério da Fazenda disciplinará o disposto nos §§ 10 e 11, inclusive quanto à definição do valor devido como remuneração dos serviços de arrecadação de receitas federais. (Incluído pela Lei nº 12.844, de 2013)
+
+§ 13. A contribuição incidente na hipótese de contratos, com prazo de execução superior a 1 (um) ano, de construção por empreitada ou de fornecimento, a preço predeterminado, de bens ou serviços a serem produzidos será calculada sobre a receita apurada de acordo com os critérios de reconhecimento adotados pela legislação do imposto sobre a renda, previstos para a espécie de operação. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 14. A pessoa jurídica poderá excluir da base de cálculo da Contribuição para o ==PIS/Pasep== e da ==Cofins== incidentes sobre a receita decorrente da alienação de participação societária o valor despendido para aquisição dessa participação, desde que a receita de alienação não tenha sido excluída da base de cálculo das mencionadas contribuições na forma do inciso IV do § 2º do art. 3º. (Incluído pela Lei nº 13.043, de 2014) (Vigência)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -9943,7 +12153,17 @@ I - no cálculo do crédito será aplicado o percentual previsto no § 1º sobre
 
 II - o valor do ==crédito presumido== apurado na forma deste parágrafo deverá ser utilizado na proporção da receita relativa à venda da unidade imobiliária, à medida do recebimento.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 5º A pessoa jurídica que, tributada com base no ==lucro presumido== ou optante pelo SIMPLES, passar a ser tributada com base no ==lucro real==, na hipótese de sujeitar-se à incidência não-cumulativa da ==COFINS==, terá direito ao aproveitamento do crédito presumido na forma prevista neste artigo, calculado sobre o estoque de abertura, devidamente comprovado, na data da mudança do regime de tributação adotado para fins do imposto de renda.
+
+§ 6º Os bens recebidos em devolução, tributados antes do início da aplicação desta Lei, ou da mudança do regime de tributação de que trata o § 5º, serão considerados como integrantes do ==estoque de abertura== referido no caput, devendo o crédito ser utilizado na forma do § 2º a partir da data da devolução.
+
+§ 7º O disposto neste artigo aplica-se, também, aos estoques de produtos que não geraram crédito na aquisição, em decorrência do disposto nos §§ 7º a 9º do art. 3º desta Lei, destinados à fabricação dos produtos de que tratam as Leis nos 9.990, de 21 de julho de 2000, 10.147, de 21 de dezembro de 2000, 10.485, de 3 de julho de 2002, e 10.560, de 13 de novembro de 2002, ou quaisquer outros submetidos à incidência monofásica da contribuição. (Incluído pela Lei nº 10.865, de 2004)
+
+§ 8º As disposições do § 7º deste artigo não se aplicam aos estoques de produtos adquiridos a alíquota 0 (zero), isentos ou não alcançados pela incidência da contribuição. (Incluído pela Lei nº 10.865, de 2004)
+
+§ 9º O montante do ==crédito presumido== de que trata o § 7º deste artigo será igual ao resultado da aplicação do percentual de 7,6% (sete inteiros e seis décimos por cento) sobre o valor do estoque. (Incluído pela Lei nº 10.865, de 2004)
+
+§ 10. O montante do ==crédito presumido== de que trata o § 7º deste artigo, relativo às pessoas jurídicas referidas no art. 51 desta Lei, será igual ao resultado da aplicação da alíquota de 3% (três por cento) sobre o valor dos bens em estoque adquiridos até 31 de janeiro de 2004, e de 7,6% (sete inteiros e seis décimos por cento) sobre o valor dos bens em estoque adquiridos a partir de 1º de fevereiro de 2004. (Redação dada pela Lei nº 10.925, de 2004) (Vide Lei nº 10.925, de 2004)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -10015,7 +12235,11 @@ I - operações de exportação de bens e serviços para o exterior; e (Incluíd
 
 II - obrigações contraídas pela pessoa jurídica, inclusive empréstimos e financiamentos. (Incluído pelo Decreto nº 8.451, de 2015) (Produção de efeito)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 4º Ficam mantidas em zero as alíquotas das contribuições de que trata o caput incidentes sobre receitas financeiras decorrentes de operações de cobertura ( hedge ) realizadas em bolsa de valores, de mercadorias e de futuros ou no mercado de balcão organizado destinadas exclusivamente à proteção contra riscos inerentes às oscilações de preço ou de taxas quando, cumulativamente, o objeto do contrato negociado: (Incluído pelo Decreto nº 8.451, de 2015) (Produção de efeito)
+
+a) estiver relacionado com as atividades operacionais da pessoa jurídica; e (Incluído pelo Decreto nº 8.451, de 2015) (Produção de efeito)
+
+b) destinar-se à proteção de direitos ou obrigações da pessoa jurídica. (Incluído pelo Decreto nº 8.451, de 2015) (Produção de efeito)
 
 
 > **Como já foi cobrado — CEBRASPE / 2024**
@@ -10049,9 +12273,269 @@ II - obrigações contraídas pela pessoa jurídica, inclusive empréstimos e fi
 
 > **Pegadinha provável:** O hedge também pode ter alíquota zero, mas só quando ligado à atividade operacional.
 
-- **Art. 10 · Lei 10.833** — Permanecem sujeitas às normas da legislação da COFINS, vigentes anteriormente a esta Lei, não se lhes aplicando as disposições dos arts. 1º a 8º: (Pro… (1 questão)
-- **Art. 3 · Lei 10.833** — Do valor apurado na forma do art. 2º a pessoa jurídica poderá descontar créditos calculados em relação a: (Produção de efeito) (Vide Medida Provisória… (1 questão)
-- **Art. 11 · Lei 10.637** — A pessoa jurídica contribuinte do PIS/Pasep, submetida à apuração do valor devido na forma do art. 3º, terá direito a desconto correspondente ao estoq… (1 questão)
+**Art. 10 · Lei 10.833**
+
+**Art. 10.** Permanecem sujeitas às normas da legislação da ==COFINS==, vigentes anteriormente a esta Lei, não se lhes aplicando as disposições dos arts. 1º a 8º: (Produção de efeito) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+
+I – as pessoas jurídicas referidas nos §§ 6º, 8º e 9º do art. 3º da Lei nº 9.718, de 27 de novembro de 1998, e na Lei que institui o Estatuto da Segurança Privada e da Segurança das Instituições Financeiras; (Redação dada pela Lei nº 14.967, de 2024)
+
+II - as pessoas jurídicas tributadas pelo imposto de renda com base no ==lucro presumido== ou arbitrado; (Vide Medida Provisória nº 497, de 2010)
+
+III - as pessoas jurídicas optantes pelo SIMPLES;
+
+IV - as pessoas jurídicas imunes a impostos;
+
+V - os órgãos públicos, as autarquias e fundações públicas federais, estaduais e municipais, e as fundações cuja criação tenha sido autorizada por lei, referidas no art. 61 do Ato das Disposições Constitucionais Transitórias da Constituição;
+
+VI - sociedades cooperativas, exceto as de produção agropecuária, sem prejuízo das deduções de que trata o art. 15 da Medida Provisória no 2.158-35, de 24 de agosto de 2001, e o art. 17 da Lei no 10.684, de 30 de maio de 2003, não lhes aplicando as disposições do § 7º do art. 3º das Leis nos 10.637, de 30 de dezembro de 2002, e 10.833, de 29 de dezembro de 2003, e as de consumo; (Redação dada pela Lei nº 10.865, de 2004)
+
+VII - as receitas decorrentes das operações:
+
+a) referidas no inciso IV do § 3º do art. 1º; (Vide Lei nº 11.727, de 2008) (Vigência)
+
+b) sujeitas à substituição tributária da ==COFINS==;
+
+c) referidas no art. 5º da Lei no 9.716, de 26 de novembro de 1998;
+
+VIII - as receitas decorrentes de prestação de serviços de telecomunicações;
+
+IX - as receitas decorrentes de venda de jornais e periódicos e de prestação de serviços das empresas jornalísticas e de radiodifusão sonora e de sons e imagens; (Redação dada pela Lei nº 10.865, de 2004)
+
+X - as receitas submetidas ao regime especial de tributação previsto no art. 47 da Lei no 10.637, de 30 de dezembro de 2002;
+
+XI - as receitas relativas a contratos firmados anteriormente a 31 de outubro de 2003:
+
+a) com prazo superior a 1 (um) ano, de administradoras de planos de consórcios de bens móveis e imóveis, regularmente autorizadas a funcionar pelo Banco Central;
+
+b) com prazo superior a 1 (um) ano, de construção por empreitada ou de fornecimento, a preço predeterminado, de bens ou serviços;
+
+c) de construção por empreitada ou de fornecimento, a preço predeterminado, de bens ou serviços contratados com pessoa jurídica de direito público, empresa pública, sociedade de economia mista ou suas subsidiárias, bem como os contratos posteriormente firmados decorrentes de propostas apresentadas, em processo licitatório, até aquela data;
+
+XII - as receitas decorrentes de prestação de serviços de transporte coletivo rodoviário, metroviário, ferroviário e aquaviário de passageiros;
+
+XIII - as receitas decorrentes de serviços: (Redação dada pela Lei nº 10.865, de 2004)
+
+a) prestados por hospital, pronto-socorro, clínica médica, odontológica, de fisioterapia e de fonoaudiologia, e laboratório de anatomia patológica, citológica ou de análises clínicas; e (Incluído pela Lei nº 10.865, de 2004)
+
+b) de diálise, raios X, radiodiagnóstico e radioterapia, quimioterapia e de banco de sangue; (Incluído pela Lei nº 10.865, de 2004)
+
+XIV - as receitas decorrentes de prestação de serviços de educação infantil, ensinos fundamental e médio e educação superior.
+
+XV - as receitas decorrentes de vendas de mercadorias realizadas pelas pessoas jurídicas referidas no art. 15 do Decreto-Lei no 1.455, de 7 de abril de 1976; (Incluído pela Lei nº 10.865, de 2004)
+
+XVI - as receitas decorrentes de prestação de serviço de transporte coletivo de passageiros, efetuado por empresas regulares de linhas aéreas domésticas, e as decorrentes da prestação de serviço de transporte de pessoas por empresas de táxi aéreo; (Incluído pela Lei nº 10.865, de 2004)
+
+XVII - as receitas auferidas por pessoas jurídicas, decorrentes da edição de periódicos e de informações neles contidas, que sejam relativas aos assinantes dos serviços públicos de telefonia; (Incluído pela Lei nº 10.865, de 2004)
+
+XVIII – as receitas decorrentes de prestação de serviços com aeronaves de uso agrícola inscritas no Registro Aeronáutico Brasileiro (RAB); (Incluído pela Lei nº 10.865, de 2004)
+
+XIX – as receitas decorrentes de prestação de serviços das empresas de call center, telemarketing, telecobrança e de teleatendimento em geral; (Incluído pela Lei nº 10.865, de 2004)
+
+XX - as receitas decorrentes da execução por administração, empreitada ou subempreitada de obras de construção civil, até 31 de dezembro de 2010; (Redação dada pela Medida Provisória nº 451, de 2008).
+
+XX – as receitas decorrentes da execução por administração, empreitada ou subempreitada, de obras de construção civil, até 31 de dezembro de 2015; (Redação dada pela Lei nº 12.375, de 2010)
+
+XX - as receitas decorrentes da execução por administração, empreitada ou subempreitada, de obras de construção civil; (Redação dada pela Lei nº 13.043, de 2014) Vigência
+
+XXI – as receitas auferidas por parques temáticos, e as decorrentes de serviços de hotelaria e de organização de feiras e eventos, conforme definido em ato conjunto dos Ministérios da Fazenda e do Turismo. (Incluído pela Lei nº 10.865, de 2004)
+
+XXII - as receitas decorrentes da prestação de serviços postais e telegráficos prestados pela Empresa Brasileira de Correios e Telégrafos; (Incluído pela Lei nº 10.925, de 2004) (Vide Lei nº 10.925, de 2004)
+
+XXIII - as receitas decorrentes de prestação de serviços públicos de concessionárias operadoras de rodovias; (Incluído pela Lei nº 10.925, de 2004)
+
+XXIV - as receitas decorrentes da prestação de serviços das agências de viagem e de viagens e turismo. (Incluído pela Lei nº 10.925, de 2004)
+
+XXV - as receitas auferidas por empresas de serviços de informática, decorrentes das atividades de desenvolvimento de software e o seu licenciamento ou cessão de direito de uso, bem como de análise, programação, instalação, configuração, assessoria, consultoria, suporte técnico e manutenção ou atualização de software, compreendidas ainda como softwares as páginas eletrônicas. (Incluído pela Lei nº 11.051, de 2004)
+
+XXVI - as receitas relativas às atividades de revenda de imóveis, desmembramento ou loteamento de terrenos, incorporação imobiliária e construção de prédio destinado à venda, quando decorrentes de contratos de longo prazo firmados antes de 31 de outubro de 2003; (Incluído dada pela Lei nº 11.196, de 2005)
+
+XXVII – (VETADO) (Incluído e vetado pela Lei nº 11.196, de 2005)
+
+XXVIII - (VETADO); (Incluído e vetado pela Lei nº 12.766, de 2012) Produção de efeito
+
+XXIX - as receitas decorrentes de operações de comercialização de pedra britada, de areia para construção civil e de areia de brita. (Incluído pela Lei nº 12.766, de 2012) Produção de efeito
+
+XXX - as receitas decorrentes da alienação de participações societárias. (Incluído pela Lei nº 13.043, de 2014) Vigência
+
+§ 1º Ficam convalidados os recolhimentos efetuados de acordo com a atual redação do inciso IX deste artigo. (Redação dada pela Lei nº 11.051, de 2004)
+
+§ 2º O disposto no inciso XXV do caput deste artigo não alcança a comercialização, licenciamento ou cessão de direito de uso de software importado. (Incluído pela Lei nº 11.051, de 2004)
+
+Parágrafo único. Se o dia do vencimento de que trata o caput não for dia útil, considerar-se-á antecipado o prazo para o primeiro dia útil que o anteceder. (Incluído pela Medida Provisória nº 447, de 2008)
+
+
+**Art. 3 · Lei 10.833**
+
+**Art. 3º** Do valor apurado na forma do art. 2º a pessoa jurídica poderá descontar créditos calculados em relação a: (Produção de efeito) (Vide Medida Provisória nº 497, de 2010) (Regulamento) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+
+I - bens adquiridos para revenda, exceto em relação às mercadorias e aos produtos referidos: (Redação dada pela Lei nº 10.865, de 2004)
+
+a) no inciso III do § 3º do art. 1º desta Lei; e (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeitos)
+
+b) nos §§ 1º e 1º-A do art. 2º desta Lei; (Redação dada pela lei nº 11.787, de 2008) (Vide Lei nº 9.718, de 1998)
+
+II - bens e serviços, utilizados como insumo na prestação de serviços e na produção ou fabricação de bens ou produtos destinados à venda, inclusive combustíveis e lubrificantes, exceto em relação ao pagamento de que trata o art. 2º da Lei no 10.485, de 3 de julho de 2002, devido pelo fabricante ou importador, ao concessionário, pela intermediação ou entrega dos veículos classificados nas posições 87.03 e 87.04 da Tipi; (Redação dada pela Lei nº 10.865, de 2004)
+
+III - energia elétrica e energia térmica, inclusive sob a forma de vapor, consumidas nos estabelecimentos da pessoa jurídica; (Redação dada pela Lei nº 11.488, de 2007)
+
+IV - aluguéis de prédios, máquinas e equipamentos, pagos a pessoa jurídica, utilizados nas atividades da empresa;
+
+V - valor das contraprestações de operações de arrendamento mercantil de pessoa jurídica, exceto de optante pelo Sistema Integrado de Pagamento de Impostos e Contribuições das Microempresas e das Empresas de Pequeno Porte - SIMPLES; (Redação dada pela Lei nº 10.865, de 2004)
+
+VI - máquinas, equipamentos e outros bens incorporados ao ativo imobilizado, adquiridos ou fabricados para locação a terceiros, ou para utilização na produção de bens destinados à venda ou na prestação de serviços; (Redação dada pela Lei nº 11.196, de 2005)
+
+VII - edificações e benfeitorias em imóveis próprios ou de terceiros, utilizados nas atividades da empresa;
+
+VIII - bens recebidos em devolução cuja receita de venda tenha integrado faturamento do mês ou de mês anterior, e tributada conforme o disposto nesta Lei;
+
+IX - armazenagem de mercadoria e frete na operação de venda, nos casos dos incisos I e II, quando o ônus for suportado pelo vendedor.
+
+X - vale-transporte, vale-refeição ou vale-alimentação, fardamento ou uniforme fornecidos aos empregados por pessoa jurídica que explore as atividades de prestação de serviços de limpeza, conservação e manutenção. (Incluído pela Lei nº 11.898, de 2009)
+
+XI - bens incorporados ao ativo intangível, adquiridos para utilização na produção de bens destinados a venda ou na prestação de serviços. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 1º Observado o disposto no § 15 deste artigo, o crédito será determinado mediante a aplicação da alíquota prevista no caput do art. 2º desta Lei sobre o valor: (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeito)
+
+I - dos itens mencionados nos incisos I e II do caput, adquiridos no mês;
+
+II - dos itens mencionados nos incisos III a V e IX do caput, incorridos no mês;
+
+III - dos encargos de depreciação e amortização dos bens mencionados nos incisos VI, VII e XI do caput, incorridos no mês; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+
+IV - dos bens mencionados no inciso VIII do caput, devolvidos no mês.
+
+§ 2º Não dará direito a crédito o valor: (Redação dada pela Lei nº 10.865, de 2004)
+
+Vigência encerrada
+
+I - de mão de obra paga a pessoa física; (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+II - da aquisição de bens ou serviços não sujeitos ao pagamento da contribuição, inclusive no caso de isenção, esse último quando revendidos ou utilizados como insumo em produtos ou serviços sujeitos à alíquota 0 (zero), isentos ou não alcançados pela contribuição; e (Redação dada pela Lei nº 14.592, de 2023)
+
+Vigência encerrada
+
+III - do ICMS que tenha incidido sobre a operação de aquisição. (Incluído pela Lei nº 14.592, de 2023)
+
+§ 3º O direito ao crédito aplica-se, exclusivamente, em relação:
+
+I - aos bens e serviços adquiridos de pessoa jurídica domiciliada no País;
+
+II - aos custos e despesas incorridos, pagos ou creditados a pessoa jurídica domiciliada no País;
+
+III - aos bens e serviços adquiridos e aos custos e despesas incorridos a partir do mês em que se iniciar a aplicação do disposto nesta Lei.
+
+§ 4º O crédito não aproveitado em determinado mês poderá sê-lo nos meses subseqüentes.
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+: (Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+§ 7º Na hipótese de a pessoa jurídica sujeitar-se à incidência não-cumulativa da ==COFINS==, em relação apenas à parte de suas receitas, o crédito será apurado, exclusivamente, em relação aos custos, despesas e encargos vinculados a essas receitas.
+
+§ 8º Observadas as normas a serem editadas pela Secretaria da Receita Federal, no caso de custos, despesas e encargos vinculados às receitas referidas no § 7º e àquelas submetidas ao regime de incidência cumulativa dessa contribuição, o crédito será determinado, a critério da pessoa jurídica, pelo método de:
+
+I - apropriação direta, inclusive em relação aos custos, por meio de sistema de contabilidade de custos integrada e coordenada com a escrituração; ou
+
+II - rateio proporcional, aplicando-se aos custos, despesas e encargos comuns a relação percentual existente entre a receita bruta sujeita à incidência não-cumulativa e a receita bruta total, auferidas em cada mês.
+
+§ 9º O método eleito pela pessoa jurídica para determinação do crédito, na forma do § 8º, será aplicado consistentemente por todo o ano-calendário e, igualmente, adotado na apuração do crédito relativo à contribuição para o ==PIS/PASEP== não-cumulativa, observadas as normas a serem editadas pela Secretaria da Receita Federal.
+
+§ 10. O valor dos créditos apurados de acordo com este artigo não constitui receita bruta da pessoa jurídica, servindo somente para dedução do valor devido da contribuição.
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+(Revogado pela Lei nº 10.925, de 2004)
+
+§ 13. Deverá ser estornado o crédito da ==COFINS== relativo a bens adquiridos para revenda ou utilizados como insumos na prestação de serviços e na produção ou fabricação de bens ou produtos destinados à venda, que tenham sido furtados ou roubados, inutilizados ou deteriorados, destruídos em sinistro ou, ainda, empregados em outros produtos que tenham tido a mesma destinação. (Incluído pela Lei nº 10.865, de 2004)
+
+§ 14. Opcionalmente, o contribuinte poderá calcular o crédito de que trata o inciso III do § 1º deste artigo, relativo à aquisição de máquinas e equipamentos destinados ao ativo imobilizado, no prazo de 4 (quatro) anos, mediante a aplicação, a cada mês, das alíquotas referidas no caput do art. 2º desta Lei sobre o valor correspondente a 1/48 (um quarenta e oito avos) do valor de aquisição do bem, de acordo com regulamentação da Secretaria da Receita Federal. (Incluído pela Lei nº 10.865, de 2004)
+
+§ 15. O crédito, na hipótese de aquisição, para revenda, de papel imune a impostos de que trata o art. 150, inciso VI, alínea d da Constituição Federal, quando destinado à impressão de periódicos, será determinado mediante a aplicação da alíquota prevista no § 2º do art. 2º desta Lei. (Incluído pela Lei nº 10.865, de 2004)
+
+§ 16. Opcionalmente, o contribuinte poderá calcular o crédito de que trata o inciso III do § 1º deste artigo, relativo à aquisição de embalagens de vidro retornáveis, classificadas no código 7010.90.21 da Tipi, destinadas ao ativo imobilizado, de acordo com regulamentação da Secretaria da Receita Federal do Brasil: (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeito)
+
+I – no prazo de 12 (doze) meses, à razão de 1/12 (um doze avos); ou (Incluído pela Lei nº 11.727, de 2008) (Produção de efeito)
+
+§ 16. Opcionalmente, o sujeito passivo poderá calcular o crédito de que trata o inciso III do § 1º deste artigo, relativo à aquisição de embalagens de vidro retornáveis classificadas no código 7010.90.21 da Tipi, destinadas ao ativo imobilizado, de acordo com regulamentação da Secretaria da Receita Federal do Brasil, no prazo de 12 (doze) meses, à razão de 1/12 (um doze avos). (Redação dada pela Lei nº 13.097, de 2015) (Vigência)
+
+I - (revogado); (Redação dada pela Lei nº 13.097, de 2015) (Vigência)
+
+II - (revogado). (Redação dada pela Lei nº 13.097, de 2015) (Vigência)
+
+§ 17. Ressalvado o disposto no § 2º deste artigo e nos §§ 1º a 3º do art. 2º desta Lei, na aquisição de mercadoria produzida por pessoa jurídica estabelecida na Zona Franca de Manaus, consoante projeto aprovado pelo Conselho de Administração da Superintendência da Zona Franca de Manaus (Suframa), o crédito será determinado mediante a aplicação da alíquota: (Redação dada pela Lei nº 12.507, de 2011)
+
+I - de 5,60% (cinco inteiros e sessenta centésimos por cento), nas operações com os bens referidos no inciso VI do art. 28 da Lei no 11.196, de 21 de novembro de 2005; (Incluído pela Lei nº 12.507, de 2011)
+
+II - de 7,60% (sete inteiros e sessenta centésimos por cento), na situação de que trata a alínea “b” do inciso II do § 5º do art. 2º desta Lei; e (Incluído pela Lei nº 12.507, de 2011)
+
+III - de 4,60% (quatro inteiros e sessenta centésimos por cento), nos demais casos. (Incluído pela Lei nº 12.507, de 2011)
+
+§ 18. No caso de devolução de vendas efetuadas em períodos anteriores, o crédito calculado mediante a aplicação da alíquota incidente na venda será apropriado no mês do recebimento da devolução. (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeitos)
+
+§ 19. As pessoas jurídicas que contratem serviço de transporte de carga prestado por: (Redação dada pela Lei nº 14.440, de 2022)
+
+I – pessoa física, transportador autônomo, poderá descontar, da ==Cofins== devida em cada período de apuração, ==crédito presumido== calculado sobre o valor dos pagamentos efetuados por esses serviços; (Incluído pela Lei nº 11.051, de 2004)
+
+II - pessoa jurídica transportadora, optante pelo SIMPLES, poderá descontar, da ==Cofins== devida em cada período de apuração, crédito calculado sobre o valor dos pagamentos efetuados por esses serviços. (Incluído pela Lei nº 11.051, de 2004) (Vigência)
+
+§ 20. Relativamente aos créditos referidos no § 19 deste artigo, seu montante será determinado mediante aplicação, sobre o valor dos mencionados pagamentos, de alíquota correspondente a 75% (setenta e cinco por cento) daquela constante do art. 2º desta Lei. (Incluído pela Lei nº 11.051, de 2004) (Vigência)
+
+§ 21. Não integram o valor das máquinas, equipamentos e outros bens fabricados para incorporação ao ativo imobilizado na forma do inciso VI do caput deste artigo os custos de que tratam os incisos do § 2º deste artigo. (Incluído dada pela Lei nº 11.196, de 2005)
+
+§ 22. (Vide Medida Provisória nº 413, de 2008).
+
+Leis nºs 7.965, de 22 de dezembro de 1989 8.256, de 25 de novembro de 1991 art. 11 da Lei no 8.387, de 30 de dezembro de 1991 Lei no 8.857, de 8 de março de 1994
+
+§ 23. O disposto no § 17 deste artigo também se aplica na hipótese de aquisição de mercadoria produzida por pessoa jurídica estabelecida nas Áreas de Livre Comércio de que tratam as Leis nºs 7.965, de 22 de dezembro de 1989, , e 8.256, de 25 de novembro de 1991, o art. 11 da Lei no 8.387, de 30 de dezembro de 1991, e a Lei no 8.857, de 8 de março de 1994. (Incluído pela Lei nº 11.945, de 2009). (Produção de efeito).
+
+§ 24. Ressalvado o disposto no § 2º deste artigo e nos §§ 1º a 3º do art. 2º desta Lei, na hipótese de aquisição de mercadoria revendida por pessoa jurídica comercial estabelecida nas Áreas de Livre Comércio referidas no § 23 deste artigo, o crédito será determinado mediante a aplicação da alíquota de 3% (três por cento). (Incluído pela Lei nº 11.945, de 2009).
+
+§ 25. No cálculo do crédito de que tratam os incisos do caput, poderão ser considerados os valores decorrentes do ajuste a valor presente de que trata o inciso III do caput do art. 184 da Lei nº 6.404, de 15 de dezembro de 1976. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 26. O disposto nos incisos VI e VII do caput não se aplica no caso de bem objeto de arrendamento mercantil, na pessoa jurídica arrendatária. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 27. Para fins do disposto nos incisos VI e VII do caput, fica vedado o desconto de quaisquer créditos calculados em relação a: (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+I - encargos associados a empréstimos registrados como custo na forma da alínea “b” do § 1º do art. 17 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977; e (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+II - custos estimados de desmontagem e remoção do imobilizado e de restauração do local em que estiver situado. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 28. No cálculo dos créditos a que se referem os incisos VI e VII do caput, não serão computados os ganhos e perdas decorrentes de avaliação de ativo com base no valor justo. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 29. Na execução de contratos de concessão de serviços públicos, os créditos gerados pelos serviços de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura, quando a receita correspondente tiver contrapartida em ativo intangível, representativo de direito de exploração, ou em ativo financeiro, somente poderão ser aproveitados, no caso do ativo intangível, à medida que este for amortizado e, no caso do ativo financeiro, na proporção de seu recebimento, excetuado, para ambos os casos, o crédito previsto no inciso VI do caput. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+§ 30. O disposto no inciso XI do caput não se aplica ao ativo intangível referido no § 29. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+
+**Art. 11 · Lei 10.637**
+
+**Art. 11.** A pessoa jurídica contribuinte do ==PIS/Pasep==, submetida à apuração do valor devido na forma do art. 3º, terá direito a desconto correspondente ao ==estoque de abertura== dos bens de que tratam os incisos I e II desse artigo, adquiridos de pessoa jurídica domiciliada no País, existentes em 1º de dezembro de 2002. Produção de efeito (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+
+§ 1º O montante de ==crédito presumido== será igual ao resultado da aplicação do percentual de 0,65% (sessenta e cinco centésimos por cento) sobre o valor do estoque.
+
+§ 2º O ==crédito presumido== calculado segundo os §§ 1º e 7º será utilizado em 12 (doze) parcelas mensais, iguais e sucessivas, a partir da data a que se refere o caput deste artigo. (Redação dada pela Lei nº 10.865, de 2004)
+
+§ 3º A pessoa jurídica que, tributada com base no ==lucro presumido==, passar a adotar o regime de tributação com base no ==lucro real==, terá, na hipótese de, em decorrência dessa opção, sujeitar-se à incidência não-cumulativa da contribuição para o ==PIS/Pasep==, direito a desconto correspondente ao estoque de abertura dos bens e ao aproveitamento do crédito presumido na forma prevista neste artigo.
+
+§ 4º O disposto no caput aplica-se também aos estoques de produtos acabados e em elaboração. (Incluído pela Lei nº 10.684, de 30.5.2003)
+
+§ 5º O disposto neste artigo aplica-se, também, aos estoques de produtos que não geraram crédito na aquisição, em decorrência do disposto nos §§ 7º a 9º do art. 3º desta Lei, destinados à fabricação dos produtos de que tratam as Leis nos 9.990, de 21 de julho de 2000, 10.147, 21 de dezembro de 2000, 10.485, de 3 de julho de 2002, e 10.560, de 13 de novembro de 2002, ou quaisquer outros submetidos à incidência monofásica da contribuição. (Incluído pela Lei nº 10.865, de 2004)
+
+§ 6º As disposições do § 5º não se aplicam aos estoques de produtos adquiridos a alíquota 0 (zero), isentos ou não alcançados pela incidência da contribuição. (Incluído pela Lei nº 10.865, de 2004)
+
+§ 7º O montante do ==crédito presumido== de que trata o § 5º deste artigo será igual ao resultado da aplicação da alíquota de 1,65% (um inteiro e sessenta e cinco centésimos por cento) sobre o valor do estoque, inclusive para as pessoas jurídicas fabricantes dos produtos referidos no art. 51 da Lei no 10.833, de 29 de dezembro de 2003. (Redação dada pela Lei nº 10.925, de 2004) (Vide Lei nº 10.925, de 2004)
+
+
 **Palavras-chave:** cofins · pis/pasep · lucro presumido · lucro real · estoque de abertura · crédito presumido · cumulativo · lucro arbitrado
 
 **O que a banca cobra**
@@ -10140,7 +12624,33 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo cont
 
 § 4º O imposto previsto no inciso VI do capu t: (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - será progressivo e terá suas ==alíquotas== fixadas de forma a desestimular a manutenção de propriedades improdutivas; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+II - não incidirá sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que não possua outro imóvel; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+III - será fiscalizado e cobrado pelos Municípios que assim optarem, na forma da lei, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Regulamento)
+
+§ 5º O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, sujeita-se exclusivamente à incidência do imposto de que trata o inciso V do "caput" deste artigo, devido na operação de origem; a alíquota mínima será de um por cento, assegurada a transferência do montante da arrecadação nos seguintes termos: (Vide Emenda Constitucional nº 3, de 1993)
+
+I - trinta por cento para o Estado, o Distrito Federal ou o Território, conforme a origem;
+
+II - setenta por cento para o Município de origem.
+
+§ 6º O imposto previsto no inciso VIII do caput deste artigo: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+I - não incidirá sobre as exportações nem sobre as operações com energia elétrica e com telecomunicações; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+II - incidirá uma única vez sobre o bem ou serviço; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+III - não integrará sua própria base de cálculo; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+IV - integrará a base de cálculo dos tributos previstos nos arts. 155, II, 156, III, 156-A e 195, V; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+V - poderá ter o mesmo fato gerador e base de cálculo de outros tributos; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+VI - terá suas ==alíquotas== fixadas em lei ordinária, podendo ser específicas, por unidade de medida adotada, ou ad valorem ; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+VII - na extração, o imposto será cobrado independentemente da destinação, caso em que a alíquota máxima corresponderá a 1% (um por cento) do valor de mercado do ==produto==. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -10200,7 +12710,25 @@ a) patrimônio, renda ou serviços, uns dos outros;
 
 b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes; (Redação dada pela Emenda Constitucional nº 132, de 2023)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos trabalhadores, das instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei;
+
+d) livros, jornais, periódicos e o papel destinado a sua impressão.
+
+e) fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores brasileiros e/ou obras em geral interpretadas por artistas brasileiros bem como os suportes materiais ou arquivos digitais que os contenham, salvo na etapa de replicação industrial de mídias ópticas de leitura a laser. (Incluída pela Emenda Constitucional nº 75, de 15.10.2013)
+
+§ 1º A vedação do inciso III, b, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, IV e V; e 154, II; e a vedação do inciso III, c, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, III e V; e 154, II, nem à fixação da base de cálculo dos impostos previstos nos arts. 155, III, e 156, I. (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
+
+§ 2º A vedação do inciso VI, "a", é extensiva às autarquias e às fundações instituídas e mantidas pelo poder público e à empresa pública prestadora de serviço postal, no que se refere ao patrimônio, à renda e aos serviços vinculados a suas finalidades essenciais ou às delas decorrentes. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+§ 3º - As vedações do inciso VI, "a", e do parágrafo anterior não se aplicam ao patrimônio, à renda e aos serviços, relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário, nem exonera o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel.
+
+§ 4º - As vedações expressas no inciso VI, alíneas "b" e "c", compreendem somente o patrimônio, a renda e os serviços, relacionados com as finalidades essenciais das entidades nelas mencionadas.
+
+§ 5º - A lei determinará medidas para que os consumidores sejam esclarecidos acerca dos impostos que incidam sobre mercadorias e serviços.
+
+§ 6º Qualquer subsídio ou isenção, redução de base de cálculo, concessão de crédito presumido, anistia ou remissão, relativos a impostos, taxas ou contribuições, só poderá ser concedido mediante lei específica, federal, estadual ou municipal, que regule exclusivamente as matérias acima enumeradas ou o correspondente tributo ou contribuição, sem prejuízo do disposto no art. 155, § 2.º, XII, g. (Redação dada pela Emenda Constitucional nº 3, de 1993)
+
+§ 7º A lei poderá atribuir a sujeito passivo de obrigação tributária a condição de responsável pelo pagamento de imposto ou contribuição, cujo fato gerador deva ocorrer posteriormente, assegurada a imediata e preferencial restituição da quantia paga, caso não se realize o fato gerador presumido. (Incluído pela Emenda Constitucional nº 3, de 1993)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -10308,7 +12836,21 @@ V - na saída de bens de produção dos associados para as suas cooperativas, eq
 
 VI - no quarto dia da data da emissão da respectiva nota fiscal, quanto aos produtos que até o dia anterior não tiverem deixado o estabelecimento do contribuinte (Lei nº 4.502, de 1964, art. 2º e art. 5º, inciso I, alínea “d”, e Decreto-Lei nº 1.133, de 1970, art. 1º );
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VII - no momento em que ficar concluída a operação industrial, quando a ==industrialização== se der no próprio local de consumo ou de utilização do produto, fora do estabelecimento industrial (Lei nº 4.502, de 1964, art. 2º, § 1º);
+
+VIII - no início do consumo ou da utilização do papel destinado à impressão de livros, jornais e periódicos, em finalidade diferente da que lhe é prevista na imunidade de que trata o inciso I do art. 18 , ou na saída do fabricante, do importador ou de seus estabelecimentos distribuidores, para pessoas que não sejam empresas jornalísticas ou editoras (Lei n o 9.532, de 1997, art. 40);
+
+IX - na aquisição ou, se a venda tiver sido feita antes de concluída a operação industrial, na conclusão desta, quanto aos produtos que, antes de sair do estabelecimento que os tenha industrializado por encomenda, sejam por este adquiridos;
+
+X - na data da emissão da nota fiscal pelo estabelecimento industrial, quando da ocorrência de qualquer das hipóteses enumeradas no inciso VII do art. 25 (Lei nº 9.532, de 1997, art. 39, § 4º);
+
+XI - no momento da sua venda, quanto aos produtos objeto de operação de venda que forem consumidos ou utilizados dentro do estabelecimento industrial (Lei nº 4.502, de 1964, art. 2º e art. 5º, inciso I, alínea “e”, Decreto-Lei nº 1.133, de 1970, art. 1º , e Lei nº 9.532, de 1997, art. 38 );
+
+XII - na saída simbólica de álcool das usinas produtoras para as suas cooperativas, equiparadas, por opção, a estabelecimento industrial; e
+
+XIII - na data do vencimento do prazo de permanência da mercadoria no recinto alfandegado, antes de aplicada a pena de perdimento, quando as mercadorias importadas forem consideradas abandonadas pelo decurso do referido prazo (Decreto-Lei n o 1.455, de 1976, art. 23, inciso II , e Lei n o 9.779, de 1999, art. 18, e parágrafo único).
+
+Parágrafo único. Na hipótese do inciso VII, considera-se concluída a operação industrial e ocorrido o ==fato gerador== na data da entrega do produto ao adquirente ou na data em que se iniciar o seu consumo ou a sua utilização, se anterior à formalização da entrega.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -10426,7 +12968,29 @@ VII - a moagem de café torrado, realizada por estabelecimento comercial varejis
 
 VIII - a operação efetuada fora do estabelecimento industrial, consistente na reunião de produtos, peças ou partes e de que resulte:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+a) edificação (casas, edifícios, pontes, hangares, galpões e semelhantes, e suas coberturas);
+
+b) instalação de oleodutos, usinas hidrelétricas, torres de refrigeração, estações e centrais telefônicas ou outros sistemas de telecomunicação e telefonia, estações, usinas e redes de distribuição de energia elétrica e semelhantes; ou
+
+c) fixação de unidades ou complexos industriais ao solo;
+
+IX - a montagem de óculos, mediante receita médica (Lei nº 4.502, de 1964, art. 3º, parágrafo único, inciso III , e Decreto-Lei nº 1.199, de 1971, art. 5º, alteração 2 a );
+
+X - o acondicionamento de produtos classificados nos Capítulos 16 a 22 da TIPI, adquiridos de terceiros, em embalagens confeccionadas sob a forma de cestas de natal e semelhantes (Decreto-Lei nº 400, de 1968, art. 9º);
+
+XI - o conserto, a restauração e o recondicionamento de produtos usados, nos casos em que se destinem ao uso da própria empresa executora ou quando essas operações sejam executadas por encomenda de terceiros não estabelecidos com o comércio de tais produtos, bem como o preparo, pelo consertador, restaurador ou recondicionador, de partes ou peças empregadas exclusiva e especificamente naquelas operações (Lei nº 4.502, de 1964, art. 3º, parágrafo único, inciso I);
+
+XII - o reparo de produtos com defeito de fabricação, inclusive mediante substituição de partes e peças, quando a operação for executada gratuitamente, ainda que por concessionários ou representantes, em virtude de garantia dada pelo fabricante (Lei nº 4.502, de 1964, art. 3º, parágrafo único, inciso I);
+
+XIII - a restauração de sacos usados, executada por processo rudimentar, ainda que com emprego de máquinas de costura;
+
+XIV - a mistura de tintas entre si, ou com concentrados de pigmentos, sob encomenda do consumidor ou usuário, realizada em estabelecimento comercial varejista, efetuada por máquina automática ou manual, desde que fabricante e varejista não sejam empresas interdependentes, controladora, controlada ou coligadas (Lei nº 4.502, de 1964, art. 3º, parágrafo único, inciso IV , e Lei n o 9.493, de 10 de setembro de 1997, art. 18); e
+
+XV - a operação de que resultem os produtos relacionados na Subposição 2401.20 da TIPI , quando exercida por produtor rural pessoa física (Lei n o 11.051, de 29 de dezembro de 2004, art. 12 , e Lei n o 11.452, de 27 de fevereiro de 2007, art. 10).
+
+Parágrafo único. O disposto no inciso VIII não exclui a incidência do imposto sobre os produtos, partes ou peças utilizados nas operações nele referidas.
+
+Embalagens de Transporte e de Apresentação
 
 
 > **Como já foi cobrado — FGV / 2023**
@@ -10556,7 +13120,13 @@ Parágrafo único. Para os efeitos deste impôsto, considera-se industrializado 
 
 > **Pegadinha provável:** A opção do desembaraço aduaneiro fala em produto nacional.
 
-- **Art. 37 · Decreto 7.212** — Na hipótese de venda, exposição à venda, ou consumo no território nacional, de produtos destinados ao exterior, ou na hipótese de descumprimento das c… (1 questão)
+**Art. 37 · Decreto 7.212**
+
+**Art. 37.** Na hipótese de venda, exposição à venda, ou consumo no território nacional, de produtos destinados ao exterior, ou na hipótese de descumprimento das condições estabelecidas para a isenção ou a suspensão do imposto, considerar-se-á ocorrido o ==fato gerador== na data da saída dos produtos do estabelecimento industrial ou equiparado a industrial (Lei nº 4.502, de 1964, art. 9º, § 1º, e Lei nº 9.532, de 1997, art. 37, inciso II ).
+
+Exceções
+
+
 **Palavras-chave:** fato gerador · não incidência · hipótese de incidência · produtos alimentares · embalagens especiais de apresentação · revenda · industrialização · embalagem
 
 **O que a banca cobra**
@@ -10778,7 +13348,13 @@ II - dos produtos nacionais, o valor total da operação de que decorrer a saíd
 
 § 1 o O ==valor da operação== referido na alínea “b” do inciso I e no inciso II compreende o preço do produto, acrescido do valor do ==frete== e das demais despesas acessórias, cobradas ou debitadas pelo contribuinte ao comprador ou destinatário (Lei nº 4.502, de 1964, art. 14, § 1º, Decreto-Lei n o 1.593, de 1977, art. 27 , e Lei n o 7.798, de 1989, art. 15 ).
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2 o Será também considerado como cobrado ou debitado pelo contribuinte, ao comprador ou destinatário, para efeitos do disposto no § 1 o , o valor do ==frete==, quando o transporte for realizado ou cobrado por firma controladora ou controlada - Lei n o 6.404, de 15 de dezembro de 1976, art. 243 , coligadas - Lei n o 10.406, de 10 de janeiro de 2002, art. 1.099 , e Lei n o 11.941, de 27 de maio de 2009, art. 46, parágrafo único , ou interligada - Decreto-Lei n o 1.950, de 1982, art. 10, § 2 o - do estabelecimento contribuinte ou por firma com a qual este tenha relação de interdependência, mesmo quando o ==frete== seja subcontratado (Lei nº 4.502, de 1964, art. 14, § 3º , e Lei nº 7.798, de 1989, art. 15 ).§ 3 o Não podem ser deduzidos do ==valor da operação== os descontos, diferenças ou abatimentos, concedidos a qualquer título, ainda que incondicionalmente ( Lei nº 4.502, de 1964, art. 14, § 2º , Decreto-Lei nº 1.593, de 1977, art. 27 , e Lei nº 7.798, de 1989, art. 15 ).
+
+§ 4 o Nas saídas de produtos a título de consignação mercantil, o ==valor da operação== referido na alínea “b” do inciso I e no inciso II do caput , será o preço de venda do consignatário, estabelecido pelo consignante.
+
+§ 5 o Poderão ser excluídos da base de cálculo do imposto os valores recebidos pelo fabricante ou importador nas vendas diretas ao consumidor final dos veículos classificados nas Posições 87.03 e 87.04 da ==TIPI==, por conta e ordem dos concessionários de que trata a Lei n o 6.729, de 28 de novembro de 1979 , a estes devidos pela intermediação ou entrega dos veículos, nos termos estabelecidos nos respectivos contratos de concessão (Lei n o 10.485, de 2002, art. 2 o ).
+
+§ 6 o Os valores referidos no § 5 o não poderão exceder a nove por cento do valor total da operação (Lei n} 10.485, de 2002, art. 2º, § 2º, inciso I).
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -11271,7 +13847,21 @@ IV - operações relativas a títulos ou valores mobiliários (Lei no 8.894, de 
 
 V - operações com ouro, ativo financeiro, ou instrumento cambial (Lei no 7.766, de 11 de maio de 1989, art. 4º).
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 1º A incidência definida no inciso I exclui a definida no inciso IV, e reciprocamente, quanto à emissão, ao pagamento ou resgate do título representativo de uma mesma operação de crédito (Lei no 5.172, de 25 de outubro de 1966, art. 63, parágrafo único).
+
+§ 2º Exclui-se da incidência do IOF referido no inciso I a operação de crédito externo, sem prejuízo da incidência definida no inciso II.
+
+§ 3º Não se submetem à incidência do imposto de que trata este Decreto as operações realizadas por órgãos da administração direta da União, dos Estados, do Distrito Federal e dos Municípios, e, desde que vinculadas às finalidades essenciais das respectivas entidades, as operações realizadas por:
+
+I - autarquias e fundações instituídas e mantidas pelo Poder Público;
+
+II - templos de qualquer culto;
+
+III - partidos políticos, inclusive suas fundações, entidades sindicais de trabalhadores e instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei.
+
+DA INCIDÊNCIA SOBRE OPERAÇÕES DE CRÉDITO
+
+DO FATO GERADOR
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -11345,7 +13935,33 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo cont
 
 § 4º O imposto previsto no inciso VI do capu t: (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - será progressivo e terá suas ==alíquotas== fixadas de forma a desestimular a manutenção de propriedades improdutivas; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+II - não incidirá sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que não possua outro imóvel; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+III - será fiscalizado e cobrado pelos Municípios que assim optarem, na forma da lei, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Regulamento)
+
+§ 5º O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, sujeita-se exclusivamente à incidência do imposto de que trata o inciso V do "caput" deste artigo, devido na operação de origem; a alíquota mínima será de um por cento, assegurada a transferência do montante da arrecadação nos seguintes termos: (Vide Emenda Constitucional nº 3, de 1993)
+
+I - trinta por cento para o Estado, o Distrito Federal ou o Território, conforme a origem;
+
+II - setenta por cento para o Município de origem.
+
+§ 6º O imposto previsto no inciso VIII do caput deste artigo: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+I - não incidirá sobre as exportações nem sobre as operações com energia elétrica e com telecomunicações; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+II - incidirá uma única vez sobre o bem ou serviço; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+III - não integrará sua própria base de cálculo; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+IV - integrará a base de cálculo dos tributos previstos nos arts. 155, II, 156, III, 156-A e 195, V; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+V - poderá ter o mesmo fato gerador e base de cálculo de outros tributos; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+VI - terá suas ==alíquotas== fixadas em lei ordinária, podendo ser específicas, por unidade de medida adotada, ou ad valorem ; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+VII - na extração, o imposto será cobrado independentemente da destinação, caso em que a ==alíquota máxima== corresponderá a 1% (um por cento) do valor de mercado do produto. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -11403,7 +14019,61 @@ VII - nas operações de ==câmbio== de natureza interbancária entre instituiç
 
 VIII - nas demais operações de ==câmbio==: trinta e oito centésimos por cento. (Incluído pelo decreto nº 6.345, de 2008)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VIII - nas operações de ==câmbio==, de transferências do e para o exterior, relativas a aplicações de fundos de investimento no mercado internacional, nos limites e condições fixados pela Comissão de Valores Mobiliários - CVM: zero; (Redação dada pelo Decreto nº 6.391, de 2008) (Revogado pelo Decreto nº 7.412, de 2010)
+
+IX - nas operações de ==câmbio==, liquidadas a partir de 17 de março de 2008, relativas a transferências do e para o exterior de recursos para aplicação no País, por investidor estrangeiro, em renda variável realizada em bolsa de valores ou em bolsa de mercadorias e futuros, na forma regulamentada pelo Conselho Monetário Nacional - CMN, excetuadas operações com derivativos que resultem em rendimentos predeterminados: zero; (Incluído pelo Decreto nº 6.391, de 2008) (Revogado pelo Decreto nº 6.613, de 2008)
+
+X - nas liquidações de operações de ==câmbio== para ingresso de recursos no País, realizadas por investidor estrangeiro, a partir de 17 de março de 2008, para aplicação no mercado financeiro e de capitais, excetuadas as operações de que tratam os incisos IX e XIII: um inteiro e cinco décimos por cento; (Incluído pelo Decreto nº 6.391, de 2008)
+
+(Revogado pelo Decreto nº 6.983, de 2009)
+
+XI - nas liquidações de operações de ==câmbio== para fins de retorno de recursos aplicados por investidor estrangeiro no mercado financeiro e de capitais, nas operações de que trata o inciso X, ainda que ingressados antes de 17 de março de 2008: zero; (Incluído pelo Decreto nº 6.391, de 2008) (Revogado pelo Decreto nº 6.613, de 2008)
+
+XII - nas liquidações de operações de ==câmbio== para remessa de juros sobre o capital próprio e dividendos recebidos por investidor estrangeiro, referentes às aplicações de que tratam os incisos IX, X e XIII, ainda que realizadas antes de 17 de março de 2008: zero; (Incluído pelo Decreto nº 6.391, de 2008)
+
+XII - nas liquidações de operações de ==câmbio== para remessa de juros sobre o capital próprio e dividendos recebidos por investidor estrangeiro, referentes às aplicações de que tratam os incisos XXI e XXII: zero; (Redação dada pelo Decreto nº 6.983, de 2009) (Revogado pelo Decreto nº 7.412, de 2010)
+
+(Revogado pelo Decreto nº 7.412, de 2010)
+
+(Revogado pelo Decreto nº 6.613, de 2008)
+
+(Revogado pelo Decreto nº 7.412, de 2010)
+
+(Revogado pelo Decreto nº 7.412, de 2010)
+
+(Revogado pelo Decreto nº 7.412, de 2010)
+
+(Revogado pelo Decreto nº 7.412, de 2010)
+
+(Revogado pelo Decreto nº 7.412, de 2010)
+
+(Revogado pelo Decreto nº 7.412, de 2010)
+
+XX - nas demais operações de ==câmbio==: trinta e oito centésimos por cento; (Incluído pelo Decreto nº 6.613, de 2008) (Revogado pelo Decreto nº 6.983, de 2009)
+
+(Revogado pelo Decreto nº 7.323, de 2010)
+
+(Revogado pelo Decreto nº 7.323, de 2010)
+
+(Revogado pelo Decreto nº 7.323, de 2010)
+
+(Revogado pelo Decreto nº 7.412, de 2010)
+
+XXV - nas liquidações de operações de ==câmbio== contratadas a partir de 5 de outubro de 2010 por investidor estrangeiro, relativas a transferências do exterior de recursos para aplicação no País em renda variável realizada em bolsa de valores ou em bolsa de mercadorias e futuros, na forma regulamentada pelo Conselho Monetário Nacional - CMN, excetuadas operações com derivativos que resultem em rendimentos predeterminados: dois por cento; (Incluído pelo Decreto nº 7.323, de 2010) (Revogado pelo Decreto nº 7.412, de 2010)
+
+XXVI - nas liquidações de operações de ==câmbio== contratadas a partir de 5 de outubro de 2010, para ingresso de recursos no País para aquisição de ações, por investidor estrangeiro, em oferta pública registrada ou dispensada de registro na Comissão de Valores Mobiliários ou para a subscrição de ações, desde que, nos dois casos, as companhias emissoras tenham registro para negociação das ações em bolsas de valores: dois por cento; (Incluído pelo Decreto nº 7.323, de 2010) (Revogado pelo Decreto nº 7.412, de 2010)
+
+XXVII - nas liquidações de operações de ==câmbio== para fins de retorno de recursos aplicados por investidor estrangeiro no mercado financeiro e de capitais, nas operações de que tratam os incisos XXIV, XXV e XXVI: zero; (Incluído pelo Decreto nº 7.323, de 2010) (Revogado pelo Decreto nº 7.412, de 2010)
+
+(Revogado pelo Decreto nº 7.330, de 2010)
+
+(Revogado pelo Decreto nº 7.412, de 2010)
+
+(Revogado pelo Decreto nº 7.412, de 2010)
+
+(Revogado pelo Decreto nº 7.412, de 2010)
+
+§ 3º Quando a operação de empréstimo for contratada pelo prazo médio mínimo superior a noventa dias e for liquidada antecipadamente, total ou parcialmente, descumprindo o prazo médio mínimo exigido, o contribuinte ficará sujeito ao pagamento do imposto calculado à alíquota estabelecida no inciso I do § 1º, acrescido de juros moratórios e multa, sem prejuízo das penalidades previstas no art. 23 da Lei no 4.131, de 3 de setembro de 1962, e no art. 72 da Lei no 9.069, de 29 de junho de 1995. (Redação dada pelo Decreto nº 6.391, de 2008) (Revogado pelo Decreto nº 7.412, de 2010)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -11522,7 +14192,13 @@ VII - na data do lançamento contábil, em relação às operações e às trans
 
 I - empréstimo sob qualquer modalidade, inclusive abertura de crédito e desconto de títulos (Decreto-Lei no 1.783, de 18 de abril de 1980, art. 1º, inciso I);
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+II - alienação, à empresa que exercer as atividades de factoring, de direitos creditórios resultantes de vendas a prazo (Lei no 9.532, de 1997, art. 58);
+
+III - mútuo de recursos financeiros entre pessoas jurídicas ou entre pessoa jurídica e pessoa física (Lei no 9.779, de 1999, art. 13).
+
+DOS CONTRIBUINTES E DOS RESPONSÁVEIS
+
+Dos Contribuintes
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -11624,7 +14300,21 @@ IV - operações relativas a títulos ou valores mobiliários (Lei no 8.894, de 
 
 V - operações com ouro, ativo financeiro, ou instrumento cambial (Lei no 7.766, de 11 de maio de 1989, art. 4º).
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 1º A incidência definida no inciso I exclui a definida no inciso IV, e reciprocamente, quanto à emissão, ao pagamento ou resgate do título representativo de uma mesma operação de crédito (Lei no 5.172, de 25 de outubro de 1966, art. 63, parágrafo único).
+
+§ 2º Exclui-se da incidência do IOF referido no inciso I a operação de ==crédito externo==, sem prejuízo da incidência definida no inciso II.
+
+§ 3º Não se submetem à incidência do imposto de que trata este Decreto as operações realizadas por órgãos da administração direta da União, dos Estados, do Distrito Federal e dos Municípios, e, desde que vinculadas às finalidades essenciais das respectivas entidades, as operações realizadas por:
+
+I - autarquias e fundações instituídas e mantidas pelo Poder Público;
+
+II - templos de qualquer culto;
+
+III - partidos políticos, inclusive suas fundações, entidades sindicais de trabalhadores e instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei.
+
+DA INCIDÊNCIA SOBRE OPERAÇÕES DE CRÉDITO
+
+DO ==FATO GERADOR==
 
 
 > **Como já foi cobrado — FGV / 2023**
@@ -11740,9 +14430,41 @@ Dos Contribuintes
 
 > **Pegadinha provável:** A banca troca liquidação por contratação.
 
-- **Art. 18 · Decreto 6.306** — O fato gerador do IOF é o recebimento do prêmio (Lei no 5.143, de 1966, art. 1º, inciso II). § 1º A expressão “operações de seguro” compreende seguros… (1 questão)
-- **Art. 25 · Decreto 6.306** — O fato gerador do IOF é a aquisição, cessão, resgate, repactuação ou pagamento para liquidação de títulos e valores mobiliários (Lei nº 5.172, de 1966… (1 questão)
-- **Art. 1 · Lei 5.143** — O Impôsto sôbre Operações Financeiras incide nas operações de crédito e seguro, realizadas por instituições financeiras e seguradoras, e tem como fato… (1 questão)
+**Art. 18 · Decreto 6.306**
+
+**Art. 18.** O ==fato gerador== do IOF é o recebimento do prêmio (Lei no 5.143, de 1966, art. 1º, inciso II).
+
+§ 1º A expressão “operações de seguro” compreende seguros de vida e congêneres, seguro de acidentes pessoais e do trabalho, seguros de bens, valores, coisas e outros não especificados (Decreto-Lei no 1.783, de 1980, art. 1º, incisos II e III).
+
+§ 2º Ocorre o ==fato gerador== e torna-se devido o IOF no ato do recebimento total ou parcial do prêmio.
+
+DOS CONTRIBUINTES E DOS RESPONSÁVEIS
+
+Dos Contribuintes
+
+
+**Art. 25 · Decreto 6.306**
+
+**Art. 25.** O ==fato gerador== do IOF é a aquisição, cessão, resgate, repactuação ou pagamento para liquidação de títulos e valores mobiliários (Lei nº 5.172, de 1966, art. 63, inciso IV, e Lei no 8.894, de 1994, art. 2º, inciso II, alíneas “a” e “b”).
+
+§ 1º Ocorre o ==fato gerador== e torna-se devido o IOF no ato da realização das operações de que trata este artigo.
+
+§ 2º Aplica-se o disposto neste artigo a qualquer operação, independentemente da qualidade ou da forma jurídica de constituição do beneficiário da operação ou do seu titular, estando abrangidos, entre outros, fundos de investimentos e carteiras de títulos e valores mobiliários, fundos ou programas, ainda que sem personalidade jurídica, e entidades de previdência privada. (Redação dada pelo Decreto nº 6.613, de 2008)
+
+DOS CONTRIBUINTES E DOS RESPONSÁVEIS
+
+Dos Contribuintes
+
+
+**Art. 1 · Lei 5.143**
+
+Art 1º O Impôsto sôbre Operações Financeiras incide nas operações de crédito e seguro, realizadas por instituições financeiras e ==seguradoras==, e tem como ==fato gerador==:
+
+I - no caso de operações de crédito, a entrega do respectivo valor ou sua colocação à disposição do interessado;
+
+Il - no caso de operações de seguro, o recebimento do prêmio.
+
+
 **Palavras-chave:** iof crédito · momento do fato gerador · fato gerador · empréstimos · câmbio · seguradoras · responsáveis tributárias · crédito externo
 
 **O que a banca cobra**
@@ -11997,7 +14719,125 @@ b) quando ficar definido o valor do principal a ser utilizado pelo mutuário, a 
 
 II - na operação de desconto, inclusive na de alienação a empresas de factoring de direitos creditórios resultantes de vendas a prazo, a ==base de cálculo== é o valor líquido obtido:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+a) mutuário pessoa jurídica: 0,0082% ao dia; (Redação dada pelo Decreto nº 12.499, de 2025) (Vide pelo Decreto Legislativo nº 176, de 2025) (Vide ADC nº 96)
+
+b) mutuário pessoa física: 0,0082% ao dia; (Redação dada pelo Decreto nº 6.339, de 2008).
+
+b) mutuário pessoa física: 0,0082% ao dia; (Redação dada pelo Decreto nº 8.392, de 2015) (Vigência)
+
+III - no adiantamento a depositante, a ==base de cálculo== é o somatório dos ==saldos devedores== diários, apurado no último dia de cada mês:
+
+a) mutuário pessoa jurídica: 0,0082% ao dia; (Redação dada pelo Decreto nº 12.499, de 2025) (Vide Decreto Legislativo nº 176, de 2025) (Vide ADC nº 96)
+
+b) mutuário pessoa física: 0,0082%; (Redação dada pelo Decreto nº 6.339, de 2008).
+
+b) mutuário pessoa física: 0,0082%; (Redação dada pelo Decreto nº 8.392, de 2015) (Vigência)
+
+IV - nos empréstimos, inclusive sob a forma de financiamento, sujeitos à liberação de recursos em parcelas, ainda que o pagamento seja parcelado, a ==base de cálculo== é o valor do principal de cada liberação:
+
+a) mutuário pessoa jurídica: 0,0082% ao dia; (Redação dada pelo Decreto nº 12.499, de 2025) (Vide Decreto Legislativo nº 176, de 2025) (Vide ADC nº 96)
+
+b) mutuário pessoa física: 0,0082% ao dia; (Redação dada pelo Decreto nº 6.339, de 2008).
+
+b) mutuário pessoa física: 0,0082% ao dia; (Redação dada pelo Decreto nº 8.392, de 2015) (Vigência)
+
+V - nos excessos de limite, ainda que o contrato esteja vencido:
+
+a) quando não ficar expressamente definido o valor do principal a ser utilizado, inclusive por estar contratualmente prevista a reutilização do crédito, até o termo final da operação, a ==base de cálculo== é o valor dos excessos computados no somatório dos ==saldos devedores== diários apurados no último dia de cada mês:
+
+1. mutuário pessoa jurídica: 0,0082% ao dia; (Redação dada pelo Decreto nº 12.499, de 2025) (Vide Decreto Legislativo nº 176, de 2025) (Vide ADC nº 96)
+
+2. mutuário pessoa física: 0,0082%; (Redação dada pelo Decreto nº 6.339, de 2008).
+
+2. mutuário pessoa física: 0,0082%; (Redação dada pelo Decreto nº 8.392, de 2015) (Vigência)
+
+b) quando ficar expressamente definido o valor do principal a ser utilizado, a ==base de cálculo== é o valor de cada excesso, apurado diariamente, resultante de novos valores entregues ao interessado, não se considerando como tais os débitos de encargos:
+
+1. mutuário pessoa jurídica: 0,0082% ao dia; (Redação dada pelo Decreto nº 12.499, de 2025) (Vide Decreto Legislativo nº 176, de 2025) (Vide ADC nº 96)
+
+2. mutuário pessoa física: 0,0082% ao dia; (Redação dada pelo Decreto nº 6.339, de 2008).
+
+2. mutuário pessoa física: 0,0082% ao dia; (Redação dada pelo Decreto nº 8.392, de 2015) (Vigência)
+
+VI - nas operações referidas nos incisos I a V, quando se tratar de mutuário pessoa jurídica optante pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte – Simples Nacional, de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006, inclusive microempreendedor individual – MEI, em que o valor seja igual ou inferior a R$ 30.000,00 (trinta mil reais), observado o disposto no art. 45, caput, inciso II: 0,00274% ou 0,00274% ao dia, conforme o caso; (Redação dada pelo Decreto nº 12.466, de 2025)
+
+VI - nas operações referidas nos incisos I a V, quando se tratar de mutuário pessoa jurídica optante pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte – Simples Nacional, de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006, inclusive microempreendedor individual – MEI, em que o valor seja igual ou inferior a R$ 30.000,00 (trinta mil reais), observado o disposto no art. 45, caput, inciso II: 0,00274% ou 0,00274% ao dia, conforme o caso; (Redação dada pelo Decreto nº 12.499, de 2025)
+
+VI - nas operações referidas nos incisos I a V, quando se tratar de mutuário pessoa jurídica optante pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte – Simples Nacional, de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006, inclusive microempreendedor individual – MEI, em que o valor seja igual ou inferior a R$ 30.000,00 (trinta mil reais), observado o disposto no art. 45, caput, inciso II: 0,00274% ou 0,00274% ao dia, conforme o caso; (Redação dada pelo Decreto nº 12.499, de 2025) (Vide Decreto Legislativo nº 176, de 2025) (Vide ADC nº 96)
+
+VII - nas operações de financiamento para aquisição de imóveis não residenciais, em que o mutuário seja pessoa física: 0,0082% ao dia. (Redação dada pelo Decreto nº 8.392, de 2015) (Vigência)
+
+§ 1º O IOF, cuja ==base de cálculo== não seja apurada por somatório de ==saldos devedores== diários, não excederá o valor resultante da aplicação da alíquota diária a cada valor de principal, prevista para a operação, multiplicada por trezentos e sessenta e cinco dias, acrescida da alíquota adicional de que trata o § 15, ainda que a operação seja de pagamento parcelado. (Redação dada pelo Decreto nº 6.391, de 2008)
+
+§ 2º No caso de operação de crédito não liquidada no vencimento, cuja tributação não tenha atingido a limitação prevista no § 1º, a exigência do IOF fica suspensa entre a data do vencimento original da obrigação e a da sua liquidação ou a data em que ocorrer qualquer das hipóteses previstas no § 7º.
+
+§ 3º Na hipótese do § 2º, será cobrado o IOF complementar, relativamente ao período em que ficou suspensa a exigência, mediante a aplicação da mesma alíquota sobre o valor não liquidado da obrigação vencida, até atingir a limitação prevista no § 1º.
+
+§ 4º O valor líquido a que se refere o inciso II deste artigo corresponde ao valor nominal do título ou do direito creditório, deduzidos os juros cobrados antecipadamente.
+
+§ 5º No caso de adiantamento concedido sobre cheque em depósito, a tributação será feita na forma estabelecida para desconto de títulos, observado o disposto no inciso XXII do art. 8º.
+
+§ 6º No caso de cheque admitido em depósito e devolvido por insuficiência de fundos, a ==base de cálculo== do IOF será igual ao valor a descoberto, verificado na respectiva conta, pelo seu débito, na forma estabelecida para o adiantamento a depositante.
+
+§ 7º Na prorrogação, renovação, novação, composição, consolidação, confissão de dívida e negócios assemelhados, de operação de crédito em que não haja substituição de devedor, a ==base de cálculo== do IOF será o valor não liquidado da operação anteriormente tributada, sendo essa tributação considerada complementar à anteriormente feita, aplicando-se a alíquota em vigor à época da operação inicial.
+
+§ 8º No caso do § 7º, se a ==base de cálculo== original for o somatório mensal dos ==saldos devedores== diários, a ==base de cálculo== será o valor renegociado na operação, com exclusão da parte amortizada na data do negócio.
+
+§ 9º Sem exclusão da cobrança do IOF prevista no § 7º, havendo entrega ou colocação de novos valores à disposição do interessado, esses constituirão nova ==base de cálculo==.
+
+§ 10. No caso de novação, composição, consolidação, confissão de dívida e negócios assemelhados de operação de crédito em que haja substituição de devedor, a ==base de cálculo== do IOF será o valor renegociado na operação.
+
+§ 11. Nos casos dos §§ 8º, 9º e 10, a alíquota aplicável é a que estiver em vigor na data da novação, composição, consolidação, confissão de dívida ou negócio assemelhado.
+
+§ 12. Os encargos integram a ==base de cálculo== quando o IOF for apurado pelo somatório dos ==saldos devedores== diários.
+
+§ 13. Nas operações de crédito decorrentes de registros ou lançamentos contábeis ou sem classificação específica, mas que, pela sua natureza, importem colocação ou entrega de recursos à disposição de terceiros, seja o mutuário pessoa física ou jurídica, as alíquotas serão aplicadas na forma dos incisos I a VI, conforme o caso.
+
+§ 14. Nas operações de crédito contratadas por prazo indeterminado e definido o valor do principal a ser utilizado pelo mutuário, aplicar-se-á a alíquota diária prevista para a operação e a ==base de cálculo== será o valor do principal multiplicado por trezentos e sessenta e cinco.
+
+§ 15. Sem prejuízo do disposto no caput, o IOF incide sobre as operações de crédito, independentemente do prazo da operação, à alíquota adicional de 0,95% (noventa e cinco centésimos por cento) para o mutuário pessoa jurídica e de 0,38% (trinta e oito centésimos por cento) para o mutuário pessoa física e para o MEI. (Redação dada pelo Decreto nº 12.466, de 2025)
+
+§ 15. Sem prejuízo do disposto no caput, o IOF incide sobre as operações de crédito à alíquota adicional de trinta e oito centésimos por cento, independentemente do prazo da operação, seja o mutuário pessoa física ou pessoa jurídica. (Incluído pelo Decreto nº 6.339, de 2008). (Vide Decreto Legislativo nº 176, de 2025) (Vide ADC nº 96)
+
+§ 16. Nas hipóteses de que tratam a alínea “a” do inciso I, o inciso III, e a alínea “a” do inciso V, o IOF incidirá sobre o somatório mensal dos acréscimos diários dos ==saldos devedores==, à alíquota adicional de que trata o § 15. (Incluído pelo Decreto nº 6.339, de 2008).
+
+§ 17. Nas negociações de que trata o § 7º não se aplica a alíquota adicional de que trata o § 15, exceto se houver entrega ou colocação de novos valores à disposição do interessado. (Incluído pelo Decreto nº 6.391, de 2008)
+
+§ 18. No caso de operação de crédito cuja ==base de cálculo== seja apurada por somatório dos ==saldos devedores== diários, constatada a inadimplência do tomador, a cobrança do IOF apurado a partir do último dia do mês subsequente ao da constatação de inadimplência dar-se-á na data da liquidação total ou parcial da operação ou da ocorrência de qualquer das hipóteses previstas no § 7º. (Incluído pelo Decreto nº 7.487, de 2011)
+
+§ 19. Na hipótese do § 18, por ocasião da liquidação total ou parcial da operação ou da ocorrência de qualquer das hipóteses previstas no § 7º, o IOF será cobrado mediante a aplicação das alíquotas previstas nos itens 1 ou 2 da alínea “a” do inciso I do caput, vigentes na data de ocorrência de cada saldo devedor diário, até atingir a limitação de trezentos e sessenta e cinco dias. (Incluído pelo Decreto nº 7.487, de 2011)
+
+§ 20. Nas operações de crédito contratadas entre 3 de abril de 2020 e 26 de novembro de 2020, as alíquotas do IOF previstas nos incisos I, II, III, IV, V, VI e VII do caput e no § 15 ficam reduzidas a zero. (Redação dada pelo Decreto nº 10.551, de 2020)
+
+§ 20-A. Nas operações de crédito contratadas entre 15 de dezembro de 2020 e 31 de dezembro de 2020, as alíquotas do IOF previstas nos incisos I, II, III, IV, V, VI e VII do caput e no § 15 ficam reduzidas a zero. (Incluído pelo Decreto nº 10.572, de 2020)
+
+§ 21. O disposto nos § 20 e § 20-A aplica-se também às operações de crédito: (Redação dada pelo Decreto nº 10.572, de 2020)
+
+I - previstas no § 7º, na hipótese de haver nova incidência de IOF, sem prejuízo da parcela cobrada na data da disponibilização dos recursos ao interessado; (Redação dada pelo Decreto nº 10.414, de 2020)
+
+II - não liquidadas no vencimento a que se refere o § 2º; e (Redação dada pelo Decreto nº 10.414, de 2020)
+
+III - cuja ==base de cálculo== seja apurada por somatório dos ==saldos devedores== diários na forma do disposto nos § 18 e § 19, hipótese na qual se aplica a alíquota zero aos ==saldos devedores== diários apurados entre 3 de abril de 2020 e 26 de novembro de 2020 e entre 15 de dezembro de 2020 e 31 de dezembro de 2020. (Redação dada pelo Decreto nº 10.572, de 2020)
+
+§ 22. Nas operações de crédito cujos fatos geradores ocorram entre 20 de setembro de 2021 e 31 de dezembro de 2021, as alíquotas do IOF previstas nos incisos I, II, III, IV, V e VII do caput ficam reduzidas, conforme o caso, a: (Incluído pelo Decreto nº 10.797, de 2021)
+
+I - mutuário pessoa jurídica: 0,00559%; (Incluído pelo Decreto nº 10.797, de 2021)
+
+II - mutuário pessoa física: 0,01118%; (Incluído pelo Decreto nº 10.797, de 2021)
+
+III - mutuário pessoa jurídica: 0,00559% ao dia; e (Incluído pelo Decreto nº 10.797, de 2021)
+
+IV - mutuário pessoa física: 0,01118% ao dia. (Incluído pelo Decreto nº 10.797, de 2021)
+
+§ 23. A operação de antecipação de pagamentos a fornecedores e demais financiamentos a fornecedores (“forfait” ou “risco sacado”) é considerada operação de crédito. (Incluído pelo Decreto nº 12.466, de 2025) (Produção de efeitos)
+
+§ 23. A operação de antecipação de pagamentos a fornecedores e demais financiamentos a fornecedores (“forfait” ou “risco sacado”) é considerada operação de crédito. (Redação dada pelo Decreto nº 12.499, de 2025) (Vide Decreto Legislativo nº 176, de 2025) (Vide ADC nº 96)
+
+§ 24. A operação de que trata o § 23 fica sujeita à incidência do IOF nos termos deste artigo, sendo a instituição a responsável pela cobrança e pelo recolhimento do imposto e, o devedor, o contribuinte. (Incluído pelo Decreto nº 12.466, de 2025) (Produção de efeitos)
+
+§ 24. A operação de que trata o § 23 fica sujeita à incidência do IOF nos termos deste artigo, sendo a instituição a responsável pela cobrança e pelo recolhimento do imposto. (Redação dada pelo Decreto nº 12.499, de 2025) (Vide Decreto Legislativo nº 176, de 2025) (Vide ADC nº 96)
+
+Da Alíquota Zero
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -12201,7 +15041,13 @@ II - nas operações de seguro, o valor global dos prêmios recebidos em cada m�
 
 > **Pegadinha provável:** Trocar saldos por juros ou a apuração mensal por diária ou anual.
 
-- **Art. 21 · Decreto 6.306** — A base de cálculo do IOF é o valor dos prêmios pagos (Decreto-Lei nº 1.783, de 1980, art. 1º, incisos II e III). Da Alíquota (1 questão)
+**Art. 21 · Decreto 6.306**
+
+**Art. 21.** A ==base de cálculo== do IOF é o valor dos prêmios pagos (Decreto-Lei nº 1.783, de 1980, art. 1º, incisos II e III).
+
+Da Alíquota
+
+
 **Palavras-chave:** apuração mensal · base de cálculo · mercado doméstico · crédito rotativo · principal indefinido · saldos devedores · empréstimo · principal definido
 
 **O que a banca cobra**
@@ -12336,7 +15182,13 @@ VII - na data do lançamento contábil, em relação às operações e às trans
 
 I - empréstimo sob qualquer modalidade, inclusive abertura de crédito e desconto de títulos (Decreto-Lei no 1.783, de 18 de abril de 1980, art. 1º, inciso I);
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+II - alienação, à empresa que exercer as atividades de factoring, de direitos creditórios resultantes de vendas a prazo (Lei no 9.532, de 1997, art. 58);
+
+III - mútuo de recursos financeiros entre pessoas jurídicas ou entre pessoa jurídica e pessoa física (Lei no 9.779, de 1999, art. 13).
+
+DOS CONTRIBUINTES E DOS RESPONSÁVEIS
+
+Dos Contribuintes
 
 
 > **Como já foi cobrado — FGV / 2023**
@@ -12541,7 +15393,33 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo cont
 
 § 4º O imposto previsto no inciso VI do capu t: (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - será progressivo e terá suas ==alíquotas== fixadas de forma a desestimular a manutenção de propriedades improdutivas; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+II - não incidirá sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que não possua outro imóvel; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+III - será fiscalizado e cobrado pelos Municípios que assim optarem, na forma da lei, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Regulamento)
+
+§ 5º O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, sujeita-se exclusivamente à incidência do imposto de que trata o inciso V do "caput" deste artigo, devido na operação de origem; a alíquota mínima será de um por cento, assegurada a transferência do montante da arrecadação nos seguintes termos: (Vide Emenda Constitucional nº 3, de 1993)
+
+I - trinta por cento para o Estado, o Distrito Federal ou o Território, conforme a origem;
+
+II - setenta por cento para o Município de origem.
+
+§ 6º O imposto previsto no inciso VIII do caput deste artigo: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+I - não incidirá sobre as exportações nem sobre as operações com energia elétrica e com telecomunicações; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+II - incidirá uma única vez sobre o bem ou serviço; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+III - não integrará sua própria base de cálculo; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+IV - integrará a base de cálculo dos tributos previstos nos arts. 155, II, 156, III, 156-A e 195, V; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+V - poderá ter o mesmo fato gerador e base de cálculo de outros tributos; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+VI - terá suas ==alíquotas== fixadas em lei ordinária, podendo ser específicas, por unidade de medida adotada, ou ad valorem ; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+VII - na extração, o imposto será cobrado independentemente da destinação, caso em que a alíquota máxima corresponderá a 1% (um por cento) do valor de mercado do produto. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -12593,7 +15471,19 @@ b) do produto da arrecadação do imposto previsto no art. 156-A distribuída ao
 
 § 1º As parcelas de receita pertencentes aos Municípios mencionadas no inciso IV, "a", serão creditadas conforme os seguintes critérios: (Incluído pela Emenda Constitucional nº 132, de 2023) (Vide Emenda Constitucional nº 132, de 2023) Vigência
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - 65% (sessenta e cinco por cento), no mínimo, na proporção do valor adicionado nas operações relativas à circulação de mercadorias e nas prestações de serviços, realizadas em seus territórios; (Redação dada pela Emenda Constitucional nº 108, de 2020)
+
+II - até 35% (trinta e cinco por cento), de acordo com o que dispuser lei estadual, observada, obrigatoriamente, a distribuição de, no mínimo, 10 (dez) pontos percentuais com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, considerado o nível socioeconômico dos educandos. (Redação dada pela Emenda Constitucional nº 108, de 2020)
+
+§ 2º As parcelas de receita pertencentes aos Municípios mencionadas no inciso IV, "b", serão creditadas conforme os seguintes critérios: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+I - 80% (oitenta por cento) na proporção da população; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+II - 10% (dez por cento) com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, considerado o nível socioeconômico dos educandos, de acordo com o que dispuser lei estadual; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+III - 5% (cinco por cento) com base em indicadores de preservação ambiental, de acordo com o que dispuser lei estadual; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+IV - 5% (cinco por cento) em montantes iguais para todos os Municípios do Estado. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -12843,7 +15733,33 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo ==co
 
 § 4º O imposto previsto no inciso VI do capu t: (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - será progressivo e terá suas alíquotas fixadas de forma a desestimular a manutenção de propriedades improdutivas; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+II - não incidirá sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que não possua outro imóvel; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+III - será fiscalizado e cobrado pelos Municípios que assim optarem, na forma da lei, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Regulamento)
+
+§ 5º O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, sujeita-se exclusivamente à incidência do imposto de que trata o inciso V do "caput" deste artigo, devido na operação de origem; a alíquota mínima será de um por cento, assegurada a transferência do montante da arrecadação nos seguintes termos: (Vide Emenda Constitucional nº 3, de 1993)
+
+I - trinta por cento para o Estado, o Distrito Federal ou o Território, conforme a origem;
+
+II - setenta por cento para o ==Município== de origem.
+
+§ 6º O imposto previsto no inciso VIII do caput deste artigo: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+I - não incidirá sobre as exportações nem sobre as operações com energia elétrica e com telecomunicações; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+II - incidirá uma única vez sobre o bem ou serviço; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+III - não integrará sua própria base de cálculo; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+IV - integrará a base de cálculo dos tributos previstos nos arts. 155, II, 156, III, 156-A e 195, V; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+V - poderá ter o mesmo ==fato gerador== e base de cálculo de outros tributos; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+VI - terá suas alíquotas fixadas em lei ordinária, podendo ser específicas, por unidade de medida adotada, ou ad valorem ; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+VII - na extração, o imposto será cobrado independentemente da destinação, caso em que a alíquota máxima corresponderá a 1% (um por cento) do valor de mercado do produto. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -12959,7 +15875,49 @@ f) alagadas para fins de constituição de reservatório de usinas hidrelétrica
 
 III - VTNt, o valor da terra nua tributável, obtido pela multiplicação do VTN pelo quociente entre a área tributável e a área total;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+IV - área aproveitável, a que for passível de exploração agrícola, pecuária, granjeira, aqüícola ou florestal, excluídas as áreas:
+
+a) ocupadas por benfeitorias úteis e necessárias;
+
+b) de que tratam as alíneas do inciso II deste parágrafo; (Redação dada pela Lei nº 11.428, de 2006)
+
+V - área efetivamente utilizada, a porção do imóvel que no ano anterior tenha:
+
+a) sido plantada com produtos vegetais;
+
+b) servido de pastagem, nativa ou plantada, observados índices de lotação por zona de pecuária;
+
+c) sido objeto de exploração extrativa, observados os índices de rendimento por produto e a legislação ambiental;
+
+d) servido para exploração de atividades granjeira e aqüícola;
+
+e) sido o objeto de implantação de projeto técnico, nos termos do art. 7º da Lei nº 8.629, de 25 de fevereiro de 1993;
+
+VI - Grau de Utilização - GU, a relação percentual entre a área efetivamente utilizada e a área aproveitável.
+
+§ 2º As informações que permitam determinar o GU deverão constar do DIAT.
+
+§ 3º Os índices a que se referem as alíneas "b" e "c" do inciso V do § 1º serão fixados, ouvido o Conselho Nacional de Política Agrícola, pela Secretaria da Receita Federal, que dispensará da sua aplicação os imóveis com área inferior a:
+
+a) 1.000 ha, se localizados em municípios compreendidos na Amazônia Ocidental ou no Pantanal mato-grossense e sul-mato-grossense;
+
+b) 500 ha, se localizados em municípios compreendidos no Polígono das Secas ou na Amazônia Oriental;
+
+c) 200 ha, se localizados em qualquer outro ==município==.
+
+§ 4º Para os fins do inciso V do § 1º, o ==contribuinte== poderá valer-se dos dados sobre a área utilizada e respectiva produção, fornecidos pelo arrendatário ou parceiro, quando o imóvel, ou parte dele, estiver sendo explorado em regime de arrendamento ou parceria.
+
+§ 5º Na hipótese de que trata a alínea "c" do inciso V do § 1º, será considerada a área total objeto de plano de manejo sustentado, desde que aprovado pelo órgão competente, e cujo cronograma esteja sendo cumprido pelo ==contribuinte==.
+
+§ 6º Será considerada como efetivamente utilizada a área dos imóveis rurais que, no ano anterior, estejam:
+
+I - comprovadamente situados em área de ocorrência de calamidade pública, da qual resulte frustração de safras ou destruição de pastagens, decretada pelo Poder Público no ano anterior ao de ocorrência do ==fato gerador== do ITR; (Redação dada pela Lei nº 15.574, de 2026)
+
+II - oficialmente destinados à execução de atividades de pesquisa e experimentação que objetivem o avanço tecnológico da agricultura.
+
+(Revogada pela Lei nº 12.651, de 2012)
+
+Valor do Imposto
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -13269,7 +16227,49 @@ f) alagadas para fins de constituição de reservatório de usinas hidrelétrica
 
 III - VTNt, o valor da terra nua tributável, obtido pela multiplicação do VTN pelo quociente entre a área tributável e a área total;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+IV - área aproveitável, a que for passível de exploração agrícola, pecuária, granjeira, aqüícola ou florestal, excluídas as áreas:
+
+a) ocupadas por benfeitorias úteis e necessárias;
+
+b) de que tratam as alíneas do inciso II deste parágrafo; (Redação dada pela Lei nº 11.428, de 2006)
+
+V - área efetivamente utilizada, a porção do imóvel que no ano anterior tenha:
+
+a) sido plantada com produtos vegetais;
+
+b) servido de pastagem, nativa ou plantada, observados índices de lotação por zona de pecuária;
+
+c) sido objeto de exploração extrativa, observados os índices de rendimento por produto e a legislação ambiental;
+
+d) servido para exploração de atividades granjeira e aqüícola;
+
+e) sido o objeto de implantação de projeto técnico, nos termos do art. 7º da Lei nº 8.629, de 25 de fevereiro de 1993;
+
+VI - Grau de Utilização - GU, a relação percentual entre a área efetivamente utilizada e a área aproveitável.
+
+§ 2º As informações que permitam determinar o GU deverão constar do DIAT.
+
+§ 3º Os índices a que se referem as alíneas "b" e "c" do inciso V do § 1º serão fixados, ouvido o Conselho Nacional de Política Agrícola, pela Secretaria da Receita Federal, que dispensará da sua aplicação os imóveis com área inferior a:
+
+a) 1.000 ha, se localizados em municípios compreendidos na Amazônia Ocidental ou no Pantanal mato-grossense e sul-mato-grossense;
+
+b) 500 ha, se localizados em municípios compreendidos no Polígono das Secas ou na Amazônia Oriental;
+
+c) 200 ha, se localizados em qualquer outro município.
+
+§ 4º Para os fins do inciso V do § 1º, o contribuinte poderá valer-se dos dados sobre a área utilizada e respectiva produção, fornecidos pelo arrendatário ou parceiro, quando o imóvel, ou parte dele, estiver sendo explorado em regime de arrendamento ou parceria.
+
+§ 5º Na hipótese de que trata a alínea "c" do inciso V do § 1º, será considerada a área total objeto de plano de manejo sustentado, desde que aprovado pelo órgão competente, e cujo cronograma esteja sendo cumprido pelo contribuinte.
+
+§ 6º Será considerada como efetivamente utilizada a área dos imóveis rurais que, no ano anterior, estejam:
+
+I - comprovadamente situados em área de ocorrência de calamidade pública, da qual resulte frustração de safras ou destruição de pastagens, decretada pelo Poder Público no ano anterior ao de ocorrência do fato gerador do ITR; (Redação dada pela Lei nº 15.574, de 2026)
+
+II - oficialmente destinados à execução de atividades de pesquisa e experimentação que objetivem o avanço tecnológico da agricultura.
+
+(Revogada pela Lei nº 12.651, de 2012)
+
+Valor do Imposto
 
 
 > **Como já foi cobrado — FGV / 2026**
@@ -13562,7 +16562,49 @@ f) alagadas para fins de constituição de reservatório de usinas hidrelétrica
 
 III - VTNt, o valor da terra nua tributável, obtido pela multiplicação do VTN pelo quociente entre a ==área tributável== e a área total;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+IV - área aproveitável, a que for passível de exploração agrícola, pecuária, granjeira, aqüícola ou florestal, excluídas as áreas:
+
+a) ocupadas por ==benfeitorias== úteis e necessárias;
+
+b) de que tratam as alíneas do inciso II deste parágrafo; (Redação dada pela Lei nº 11.428, de 2006)
+
+V - área efetivamente utilizada, a porção do imóvel que no ano anterior tenha:
+
+a) sido plantada com produtos vegetais;
+
+b) servido de pastagem, nativa ou plantada, observados índices de lotação por zona de pecuária;
+
+c) sido objeto de exploração extrativa, observados os índices de rendimento por produto e a legislação ambiental;
+
+d) servido para exploração de atividades granjeira e aqüícola;
+
+e) sido o objeto de implantação de projeto técnico, nos termos do art. 7º da Lei nº 8.629, de 25 de fevereiro de 1993;
+
+VI - Grau de Utilização - GU, a relação percentual entre a área efetivamente utilizada e a área aproveitável.
+
+§ 2º As informações que permitam determinar o GU deverão constar do DIAT.
+
+§ 3º Os índices a que se referem as alíneas "b" e "c" do inciso V do § 1º serão fixados, ouvido o Conselho Nacional de Política Agrícola, pela Secretaria da Receita Federal, que dispensará da sua aplicação os imóveis com área inferior a:
+
+a) 1.000 ha, se localizados em municípios compreendidos na Amazônia Ocidental ou no Pantanal mato-grossense e sul-mato-grossense;
+
+b) 500 ha, se localizados em municípios compreendidos no Polígono das Secas ou na Amazônia Oriental;
+
+c) 200 ha, se localizados em qualquer outro município.
+
+§ 4º Para os fins do inciso V do § 1º, o contribuinte poderá valer-se dos dados sobre a área utilizada e respectiva produção, fornecidos pelo arrendatário ou parceiro, quando o imóvel, ou parte dele, estiver sendo explorado em regime de arrendamento ou parceria.
+
+§ 5º Na hipótese de que trata a alínea "c" do inciso V do § 1º, será considerada a área total objeto de plano de manejo sustentado, desde que aprovado pelo órgão competente, e cujo cronograma esteja sendo cumprido pelo contribuinte.
+
+§ 6º Será considerada como efetivamente utilizada a área dos imóveis rurais que, no ano anterior, estejam:
+
+I - comprovadamente situados em área de ocorrência de calamidade pública, da qual resulte frustração de safras ou destruição de pastagens, decretada pelo Poder Público no ano anterior ao de ocorrência do fato gerador do ITR; (Redação dada pela Lei nº 15.574, de 2026)
+
+II - oficialmente destinados à execução de atividades de pesquisa e experimentação que objetivem o avanço tecnológico da agricultura.
+
+(Revogada pela Lei nº 12.651, de 2012)
+
+Valor do Imposto
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -13700,7 +16742,7 @@ b) a setenta e cinco por cento, caso a declaração seja apresentada no prazo fi
 
 III – será de, no mínimo, R$ 20,00 (vinte reais). (Redação dada pela Lei nº 10.865, de 2004)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3º O responsável que apresentar DOI com incorreções ou omissões será intimado a apresentar declaração retificadora, no prazo estabelecido pela Secretaria da Receita Federal, e sujeitar-se-á à multa de R$ 50,00 (cinqüenta reais) por informação inexata, incompleta ou omitida, que será reduzida em cinqüenta por cento, caso a retificadora seja apresentada no prazo fixado.
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -13899,7 +16941,25 @@ II - poderão ser estabelecidas condições de enquadramento diferenciadas por E
 
 III - o recolhimento será unificado e centralizado e a distribuição da parcela de recursos pertencentes aos respectivos entes federados será imediata, vedada qualquer retenção ou condicionamento; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+IV - a arrecadação, a fiscalização e a cobrança poderão ser compartilhadas pelos entes federados, adotado cadastro nacional único de contribuintes. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+§ 1º A ==lei complementar== de que trata o inciso III, d, também poderá instituir um regime único de arrecadação dos impostos e contribuições da União, dos Estados, do Distrito Federal e dos Municípios, observado que: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+I - será opcional para o contribuinte; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+II - poderão ser estabelecidas condições de enquadramento diferenciadas por Estado; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+III - o recolhimento será unificado e centralizado e a distribuição da parcela de recursos pertencentes aos respectivos entes federados será imediata, vedada qualquer retenção ou condicionamento; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+IV - a arrecadação, a fiscalização e a cobrança poderão ser compartilhadas pelos entes federados, adotado cadastro nacional único de contribuintes. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 2º É facultado ao optante pelo regime único de que trata o § 1º apurar e recolher os tributos previstos nos arts. 156-A e 195, V, nos termos estabelecidos nesses artigos, hipótese em que as parcelas a eles relativas não serão cobradas pelo regime único. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 3º Na hipótese de o recolhimento dos tributos previstos nos arts. 156-A e 195, V, ser realizado por meio do regime único de que trata o § 1º, enquanto perdurar a opção: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+I - não será permitida a apropriação de créditos dos tributos previstos nos arts. 156-A e 195, V, pelo contribuinte optante pelo regime único; e (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+II - será permitida a apropriação de créditos dos tributos previstos nos arts. 156-A e 195, V, pelo adquirente não optante pelo regime único de que trata o § 1º de bens materiais ou imateriais, inclusive direitos, e de serviços do optante, em montante equivalente ao cobrado por meio do regime único. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -14110,7 +17170,13 @@ VIII – álcool etílico combustível, R$ 37,20 por m³. (Incluído pela Lei n�
 
 § 3º O Poder Executivo poderá dispensar o pagamento da ==Cide== incidente sobre as correntes de hidrocarbonetos líquidos não destinados à formulação de gasolina ou diesel, nos termos e condições que estabelecer, inclusive de registro especial do produtor, ==formulador==, importador e adquirente. (Redação dada pela Lei nº 10.833, de 2003)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 4º Os hidrocarbonetos líquidos de que trata o § 3º serão identificados mediante marcação, nos termos e condições estabelecidos pela ANP. (Redação dada pela Lei nº 10.833, de 2003)
+
+(Revogado pela Lei nº 10.833, de 2003)
+
+(Revogado pela Lei nº 10.833, de 2003)
+
+§ 7º A ==Cide== devida na comercialização dos produtos referidos no caput integra a receita bruta do vendedor.
 
 
 > **Como já foi cobrado — FGV / 2023**
@@ -14434,7 +17500,13 @@ VIII – álcool etílico combustível, R$ 37,20 por m³. (Incluído pela Lei n�
 
 § 3º O Poder Executivo poderá dispensar o pagamento da ==Cide== incidente sobre as ==correntes== de hidrocarbonetos líquidos não destinados à formulação de gasolina ou ==diesel==, nos termos e condições que estabelecer, inclusive de registro especial do produtor, formulador, importador e adquirente. (Redação dada pela Lei nº 10.833, de 2003)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 4º Os hidrocarbonetos líquidos de que trata o § 3º serão identificados mediante marcação, nos termos e condições estabelecidos pela ANP. (Redação dada pela Lei nº 10.833, de 2003)
+
+(Revogado pela Lei nº 10.833, de 2003)
+
+(Revogado pela Lei nº 10.833, de 2003)
+
+§ 7º A ==Cide== devida na comercialização dos produtos referidos no caput integra a receita bruta do vendedor.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -14630,7 +17702,7 @@ VIII – R$ 13,20 e R$ 24,00 por m³, no caso de álcool etílico combustível. 
 
 § 1º A ==dedução== a que se refere este artigo aplica-se às contribuições relativas a um mesmo período de apuração ou posteriores.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º As parcelas da ==Cide== deduzidas na forma deste artigo serão contabilizadas, no âmbito do Tesouro Nacional, a crédito da contribuição para o ==PIS/Pasep== e da ==Cofins== e a débito da própria Cide, conforme normas estabelecidas pela Secretaria da Receita Federal.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -14732,7 +17804,13 @@ VIII – álcool etílico combustível, R$ 37,20 por m³. (Incluído pela Lei n�
 
 § 3º O Poder Executivo poderá dispensar o pagamento da ==Cide== incidente sobre as correntes de ==hidrocarbonetos== líquidos não destinados à formulação de gasolina ou ==diesel==, nos termos e condições que estabelecer, inclusive de registro especial do produtor, formulador, importador e adquirente. (Redação dada pela Lei nº 10.833, de 2003)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 4º Os ==hidrocarbonetos== líquidos de que trata o § 3º serão identificados mediante marcação, nos termos e condições estabelecidos pela ANP. (Redação dada pela Lei nº 10.833, de 2003)
+
+(Revogado pela Lei nº 10.833, de 2003)
+
+(Revogado pela Lei nº 10.833, de 2003)
+
+§ 7º A ==Cide== devida na comercialização dos produtos referidos no caput integra a receita bruta do vendedor.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -14883,7 +17961,55 @@ IV - do importador de bens ou serviços do exterior, ou de quem a lei a ele equi
 
 V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023) (Vide Lei Complementar nº 214, de 2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 1º As receitas dos ==Estados==, do ==Distrito Federal== e dos ==Municípios== destinadas à seguridade social constarão dos respectivos orçamentos, não integrando o orçamento da União.
+
+§ 2º A proposta de orçamento da ==seguridade social== será elaborada de forma integrada pelos órgãos responsáveis pela saúde, previdência social e assistência social, tendo em vista as metas e prioridades estabelecidas na lei de diretrizes orçamentárias, assegurada a cada área a gestão de seus recursos.
+
+§ 3º A pessoa jurídica em débito com o sistema da ==seguridade social==, como estabelecido em lei, não poderá contratar com o Poder Público nem dele receber benefícios ou incentivos fiscais ou creditícios. (Vide Medida Provisória nº 526, de 2011) (Vide Lei nº 12.453, de 2011) (Vide Emenda constitucional nº 106, de 2020)
+
+§ 4º A lei poderá instituir outras fontes destinadas a garantir a manutenção ou expansão da ==seguridade social==, obedecido o disposto no art. 154, I.
+
+§ 5º Nenhum benefício ou serviço da ==seguridade social== poderá ser criado, majorado ou estendido sem a correspondente fonte de custeio total.
+
+§ 6º As ==contribuições sociais== de que trata este artigo só poderão ser exigidas após decorridos noventa dias da data da publicação da lei que as houver instituído ou modificado, não se lhes aplicando o disposto no art. 150, III, "b".
+
+§ 7º São isentas de contribuição para a ==seguridade social== as entidades beneficentes de assistência social que atendam às exigências estabelecidas em lei.
+
+§ 8º O produtor, o parceiro, o meeiro e o arrendatário rurais e o pescador artesanal, bem como os respectivos cônjuges, que exerçam suas atividades em regime de economia familiar, sem empregados permanentes, contribuirão para a ==seguridade social== mediante a aplicação de uma alíquota sobre o resultado da comercialização da produção e farão jus aos benefícios nos termos da lei. (Redação dada pela Emenda Constitucional nº 20, de 1998)
+
+§ 9º As ==contribuições sociais== previstas no inciso I do caput deste artigo poderão ter alíquotas diferenciadas em razão da atividade econômica, da utilização intensiva de mão de obra, do porte da empresa ou da condição estrutural do mercado de trabalho, sendo também autorizada a adoção de bases de cálculo diferenciadas apenas no caso das alíneas "b" e "c" do inciso I do caput. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+§ 10. A lei definirá os critérios de transferência de recursos para o sistema único de saúde e ações de assistência social da União para os ==Estados==, o ==Distrito Federal== e os ==Municípios==, e dos Estados para os Municípios, observada a respectiva contrapartida de recursos. (Incluído pela Emenda Constitucional nº 20, de 1998)
+
+§ 11. São vedados a moratória e o parcelamento em prazo superior a 60 (sessenta) meses e, na forma de lei complementar, a remissão e a anistia das ==contribuições sociais== de que tratam a alínea "a" do inciso I e o inciso II do caput. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+§ 12. A lei definirá os setores de atividade econômica para os quais as contribuições incidentes na forma dos incisos I, b; e IV do capu t, serão não-cumulativas. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+§ 13. (Revogado). (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+§ 14. O segurado somente terá reconhecida como tempo de contribuição ao Regime Geral de Previdência Social a competência cuja contribuição seja igual ou superior à contribuição mínima mensal exigida para sua categoria, assegurado o agrupamento de contribuições. (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+§ 15. A contribuição prevista no inciso V do caput poderá ter sua alíquota fixada em lei ordinária. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 16. Aplica-se à contribuição prevista no inciso V do caput o disposto no art. 156-A, § 1º, I a VI, VIII, X a XIII, § 3º, § 5º, II a VI e IX, e §§ 6º a 11 e 13. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 17. A contribuição prevista no inciso V do caput não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, 156-A e 195, I, "b", e IV, e da contribuição para o Programa de Integração Social de que trata o art. 239. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 18. Lei estabelecerá as hipóteses de devolução da contribuição prevista no inciso V do caput a pessoas físicas, inclusive em relação a limites e beneficiários, com o objetivo de reduzir as desigualdades de renda. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 19. A devolução de que trata o § 18 não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 20. Fica autorizada a dedução de rendas e despesas específicas para fins de cômputo de renda mínima elegível para a concessão do benefício de que trata o inciso V do caput do art. 203 desta Constituição, exclusivamente na forma da lei. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 21. A concessão de benefícios assistenciais e previdenciários observará a data do requerimento administrativo para fins do início da percepção financeira. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 22. As avaliações periciais, médicas ou biopsicossociais realizadas em juízo adotarão os mesmos instrumentos, parâmetros técnicos e critérios de quesitação exigidos para a via administrativa em âmbito nacional, na forma da lei. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 23. A decisão judicial que afastar as conclusões de laudo ou parecer técnico da administração pública deverá ser fundamentada de forma expressa e específica, com a indicação pormenorizada das razões técnicas ou científicas que justifiquem a divergência. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 24. No âmbito judicial, a apresentação de documento ou fato determinante para a decisão sobre o deferimento de benefício e não submetido à análise administrativa ensejará suspensão processual imediata para reanálise administrativa, em até 60 (sessenta) dias. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 25. A expedição de requisições de pequeno valor ou precatórios observará o disposto nos §§ 20 a 24 deste artigo. (Incluído pela Emenda Constitucional nº 143, de 2026)
 
 
 > **Como já foi cobrado — FGV / 2026**
@@ -14933,7 +18059,21 @@ V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emen
 
 § 2º As ==contribuições sociais== e de intervenção no domínio econômico de que trata o caput deste artigo: (Incluído pela Emenda Constitucional nº 33, de 2001)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - não incidirão sobre as receitas decorrentes de exportação; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+II - incidirão também sobre a ==importação== de produtos estrangeiros ou serviços; (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
+
+III - poderão ter alíquotas: (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+a) ad valorem , tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de ==importação==, o valor aduaneiro; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+b) específica, tendo por base a unidade de medida adotada. (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 3º A pessoa natural destinatária das operações de ==importação== poderá ser equiparada a pessoa jurídica, na forma da lei. (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 4º A lei definirá as hipóteses em que as contribuições incidirão uma única vez. (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 5º A União instituirá contribuição de intervenção no domínio econômico relativa a agentes econômicos de grande porte que prestem serviços digitais, destinada a prevenir e reduzir riscos decorrentes da exploração econômica da atenção, da intermediação ou dos dados de usuários no mercado brasileiro, observado o disposto no § 2º deste artigo e aplicando-se o disposto no inciso I do § 4º do art. 177 desta Constituição. (Incluído pela Emenda Constitucional nº 143, de 2026)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -14991,7 +18131,23 @@ IV - serviços de qualquer natureza, não compreendidos no art. 155, I, b, defin
 
 § 2º O imposto previsto no inciso II:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - não incide sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre a transmissão de bens ou direitos decorrente de fusão, incorporação, cisão ou extinção de pessoa jurídica, salvo se, nesses casos, a atividade preponderante do adquirente for a compra e venda desses bens ou direitos, locação de bens imóveis ou arrendamento mercantil;
+
+II - compete ao Município da situação do bem.
+
+§ 3º Em relação ao imposto previsto no inciso III do caput deste artigo, cabe à lei complementar: (Redação dada pela Emenda Constitucional nº 37, de 2002) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+I - fixar as suas alíquotas máximas e mínimas; (Redação dada pela Emenda Constitucional nº 37, de 2002)
+
+II - excluir da sua incidência exportações de serviços para o exterior. (Incluído pela Emenda Constitucional nº 3, de 1993)
+
+III - regular a forma e as condições como isenções, incentivos e benefícios fiscais serão concedidos e revogados. (Incluído pela Emenda Constitucional nº 3, de 1993)
+
+§ 4º Cabe à lei complementar: (Revogado pela Emenda Constitucional nº 3, de 1993)
+
+I - fixar as alíquotas máximas dos impostos previstos nos incisos III e IV; (Revogado pela Emenda Constitucional nº 3, de 1993)
+
+II - excluir da incidência do imposto previsto no inciso IV exportações de serviços para o exterior. (Revogado pela Emenda Constitucional nº 3, de 1993) Seção V-A (Incluído pela Emenda Constitucional nº 132, de 2023) Do Imposto de ==Competência Compartilhada== entre ==Estados==,==Distrito Federal== e Municípios
 
 
 > **Como já foi cobrado — FGV / 2026**
@@ -15197,7 +18353,13 @@ IV - o cumprimento de exigências legais, regulamentares ou administrativas.
 
 § 4º O IBS e a CBS incidem sobre qualquer operação com bem ou com serviço realizada pelo ==contribuinte==, incluindo aquelas realizadas com ==ativo não circulante== ou no exercício de atividade econômica não habitual. (Redação dada pela Lei Complementar nº 227, de 2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 5º A incidência do IBS e da CBS sobre as operações de que trata o caput deste artigo não altera a base de cálculo do:
+
+I - Imposto sobre a Transmissão Causa Mortis e Doação de Quaisquer Bens ou Direitos (ITCD), de que trata o inciso I do caput do art. 155 da Constituição Federal;
+
+II - Imposto sobre a Transmissão Inter Vivos de Bens Imóveis e Direitos a eles relativos (ITBI), de que trata o inciso II do caput do art. 156 da Constituição Federal.
+
+§ 6º A aquisição e o fornecimento, por pessoa física caracterizada como ==contribuinte==, de bens e serviços não relacionados ao desenvolvimento de sua atividade econômica sujeitam-se às mesmas regras aplicáveis aos não contribuintes. (Incluído pela Lei Complementar nº 227, de 2026)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -15235,7 +18397,25 @@ V - rendimentos financeiros, exceto quando incluídos na base de cálculo no reg
 
 VI - recebimento de dividendos e de juros sobre capital próprio, de juros ou remuneração ao capital pagos pelas cooperativas e os resultados de avaliação de participações societárias, ressalvado o disposto no inciso III do caput do art. 5º desta Lei Complementar;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VII - demais operações com títulos ou valores mobiliários, com exceção do disposto para essas operações no regime específico de serviços financeiros de que trata a Seção III do Capítulo II do Título V deste Livro, nos termos previstos nesse regime e das demais situações previstas expressamente nesta Lei Complementar;
+
+VIII - doações sem contraprestação em benefício do doador;
+
+IX - transferências de recursos públicos e demais bens públicos para organizações da sociedade civil constituídas como pessoas jurídicas sem fins lucrativos no País, por meio de termos de fomento, termos de colaboração, acordos de cooperação, termos de parceria, termos de execução descentralizada, contratos de gestão, contratos de repasse, subvenções, convênios e demais instrumentos celebrados pela administração pública direta, por autarquias e por fundações públicas;
+
+X - destinação de recursos por sociedade cooperativa para os fundos previstos no art. 28 da Lei nº 5.764, de 16 de dezembro de 1971, e reversão dos recursos dessas reservas; e
+
+XI - o repasse da cooperativa para os seus associados dos valores decorrentes das operações previstas no caput do art. 271 desta Lei Complementar e a distribuição em dinheiro das sobras por sociedade cooperativa aos associados, apuradas em demonstração do resultado do exercício, ressalvado o disposto no inciso III do caput do art. 5º desta Lei Complementar.
+
+XII - as contribuições associativas estatutárias, de natureza não contraprestacional e destinadas à manutenção das associações civis sem fins econômicos que atendam aos requisitos previstos no art. 14 da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional). (Incluído pela Lei Complementar nº 227, de 2026)
+
+§ 1º O IBS e a CBS incidem sobre o conjunto de atos ou negócios jurídicos envolvendo as hipóteses previstas nos incisos III a VII do caput deste artigo que constituam, na essência, operação onerosa com bem ou com serviço.
+
+§ 2º Caso as doações de que trata o inciso VIII do caput deste artigo tenham por objeto bens ou serviços que tenham permitido a apropriação de créditos pelo doador, inclusive na produção:
+
+I - a doação será tributada com base no valor de mercado do bem ou serviço doado; ou
+
+II - por opção do ==contribuinte==, os créditos serão anulados.
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -15327,7 +18507,49 @@ b) leilão judicial.
 
 § 3º Nas operações de execução continuada ou fracionada, considera-se ocorrido o ==fato gerador== na primeira entre as seguintes ocorrências: (Redação dada pela Lei Complementar nº 227, de 2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - quando se torna exigível a parte da contraprestação correspondente a cada pagamento; ou (Incluído pela Lei Complementar nº 227, de 2026)
+
+II - pagamento da obrigação decorrente do fornecimento. (Incluído pela Lei Complementar nº 227, de 2026)
+
+§ 4º Para fins do disposto no caput deste artigo, caso ocorra pagamento, integral ou parcial, antes do fornecimento:
+
+I - na data de pagamento de cada parcela:
+
+a) serão exigidas antecipações dos tributos, calculadas da seguinte forma:
+
+1. a base de cálculo corresponderá ao valor de cada parcela paga;
+
+2. as alíquotas serão aquelas vigentes na data do pagamento de cada parcela;
+
+2. as alíquotas serão aquelas vigentes e aplicáveis à operação na data da emissão do documento fiscal eletrônico que corresponda ao pagamento ou na data do pagamento, o que ocorrer primeiro; (Redação dada pela Lei Complementar nº 227, de 2026)
+
+b) as antecipações de que trata a alínea “a” deste inciso constarão como débitos na apuração;
+
+II - na data do fornecimento:
+
+a) os valores definitivos dos tributos serão calculados da seguinte forma:
+
+1. a base de cálculo será o valor total da operação, incluindo as parcelas pagas antecipadamente;
+
+2. as alíquotas serão aquelas vigentes na data do fornecimento;
+
+b) caso os valores das antecipações sejam inferiores aos definitivos, as diferenças constarão como débitos na apuração; e
+
+c) caso os valores das antecipações sejam superiores aos definitivos, as diferenças serão apropriadas como créditos na apuração.
+
+c) caso os valores das antecipações sejam superiores aos definitivos, observar-se-ão as regras aplicáveis ao pagamento indevido ou a maior. (Redação dada pela Lei Complementar nº 227, de 2026)
+
+§ 5º Na hipótese do § 4º deste artigo, caso não ocorra o fornecimento a que se refere o pagamento, inclusive em decorrência de distrato, o fornecedor poderá apropriar créditos com base no valor das parcelas das antecipações devolvidas.
+
+§ 5º Na hipótese do § 4º deste artigo, caso não ocorra o fornecimento a que se refere o pagamento, inclusive em decorrência de distrato, observar-se-ão as regras aplicáveis ao cancelamento. (Redação dada pela Lei Complementar nº 227, de 2026)
+
+§ 6º A extinção dos débitos de que trata o § 4º permitirá ao adquirente a apropriação de crédito nos termos dos arts. 47 a 57 desta Lei Complementar. (Incluído pela Lei Complementar nº 227, de 2026)
+
+§ 7º O regulamento estabelecerá hipóteses em que, observado o prazo máximo de 5 (cinco) dias entre o pagamento antecipado e a data do fornecimento, as antecipações de que trata a alínea “a” do inciso I do § 4º deste artigo poderão constar como débitos no período de apuração do fornecimento. (Incluído pela Lei Complementar nº 227, de 2026)
+
+Seção IV
+
+Do Local da Operação
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -15395,7 +18617,13 @@ V - destinatário: aquele a quem for fornecido o bem ou serviço, podendo ser o 
 
 § 2º Incluem-se no conceito de fornecedor de que trata o inciso III do caput deste artigo as entidades sem personalidade jurídica, incluindo sociedade em comum, sociedade em conta de participação, consórcio, condomínio e fundo de investimento.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3º Incluem-se nas operações de que trata a alínea “a” do inciso I do caput deste artigo a ==locação==, o arrendamento e a cessão temporária do bem. (Incluído pela Lei Complementar nº 227, de 2026)
+
+DO IBS E DA CBS SOBRE OPERAÇÕES com bens e serviços
+
+Seção I
+
+Das Hipóteses de Incidência
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -15429,7 +18657,29 @@ V - destinatário: aquele a quem for fornecido o bem ou serviço, podendo ser o 
 
 > **Pegadinha provável:** A banca tende a tratar a locação como serviço e a energia como bem imaterial.
 
-- **Art. 412 · LC 214** — Considera-se ocorrido o fato gerador do Imposto Seletivo no momento: I - do primeiro fornecimento a qualquer título do bem, inclusive decorrente dos n… (1 questão)
+**Art. 412 · LC 214**
+
+**Art. 412.** Considera-se ocorrido o ==fato gerador== do Imposto Seletivo no momento:
+
+I - do primeiro fornecimento a qualquer título do bem, inclusive decorrente dos negócios jurídicos mencionados nos incisos I a VIII do § 2º do art. 4º desta Lei Complementar;
+
+II - da arrematação em leilão público;
+
+III - da transferência não onerosa de bem produzido;
+
+IV - da incorporação do bem ao ativo imobilizado pelo fabricante;
+
+V - da extração de bem mineral;
+
+VI - do consumo do bem pelo fabricante;
+
+VII - do fornecimento ou do pagamento do serviço, o que ocorrer primeiro; ou
+
+VIII - da importação de bens e serviços.
+
+DA NÃO INCIDÊNCIA
+
+
 **Palavras-chave:** ativo não circulante · contribuinte · validade jurídica · lucro · locação · fato gerador · administradores · conselhos de administração
 
 **O que a banca cobra**
@@ -15499,7 +18749,21 @@ I - compreende somente as operações relacionadas com as suas finalidades essen
 
 II - não se aplica às operações relacionadas com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário; e
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+III - não exonera o promitente comprador da obrigação de pagar tributo relativamente a bem imóvel.
+
+§ 2º Para efeitos do disposto no inciso II do caput deste artigo, considera-se:
+
+I - entidade religiosa e templo de qualquer culto a pessoa jurídica de direito privado sem fins lucrativos que tem como objetivos professar a fé religiosa e praticar a religião; e
+
+II - organização assistencial e beneficente a pessoa jurídica de direito privado sem fins lucrativos vinculada e mantida por entidade religiosa e templo de qualquer culto, que fornece bens e serviços na área de assistência social, sem discriminação ou exigência de qualquer natureza aos assistidos.
+
+§ 3º A ==imunidade== prevista no inciso III do caput deste artigo aplica-se, exclusivamente, às pessoas jurídicas sem fins lucrativos que cumpram, de forma cumulativa, os requisitos previstos no art. 14 da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional).
+
+§ 4º As imunidades das entidades previstas nos incisos I a III do caput deste artigo não se aplicam às suas aquisições de bens materiais e imateriais, inclusive direitos, e serviços.
+
+Seção III
+
+Do Momento de Ocorrência do Fato Gerador
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -15736,7 +19000,49 @@ b) leilão judicial.
 
 § 3º Nas operações de execução continuada ou fracionada, considera-se ocorrido o fato gerador na primeira entre as seguintes ocorrências: (Redação dada pela Lei Complementar nº 227, de 2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - quando se torna exigível a parte da contraprestação correspondente a cada ==pagamento==; ou (Incluído pela Lei Complementar nº 227, de 2026)
+
+II - ==pagamento== da obrigação decorrente do ==fornecimento==. (Incluído pela Lei Complementar nº 227, de 2026)
+
+§ 4º Para fins do disposto no caput deste artigo, caso ocorra ==pagamento==, integral ou parcial, antes do ==fornecimento==:
+
+I - na data de ==pagamento== de cada parcela:
+
+a) serão exigidas antecipações dos tributos, calculadas da seguinte forma:
+
+1. a base de cálculo corresponderá ao valor de cada parcela paga;
+
+2. as alíquotas serão aquelas vigentes na data do ==pagamento== de cada parcela;
+
+2. as alíquotas serão aquelas vigentes e aplicáveis à operação na data da emissão do documento fiscal eletrônico que corresponda ao ==pagamento== ou na data do ==pagamento==, o que ocorrer primeiro; (Redação dada pela Lei Complementar nº 227, de 2026)
+
+b) as antecipações de que trata a alínea “a” deste inciso constarão como débitos na apuração;
+
+II - na data do ==fornecimento==:
+
+a) os valores definitivos dos tributos serão calculados da seguinte forma:
+
+1. a base de cálculo será o valor total da operação, incluindo as parcelas pagas antecipadamente;
+
+2. as alíquotas serão aquelas vigentes na data do ==fornecimento==;
+
+b) caso os valores das antecipações sejam inferiores aos definitivos, as diferenças constarão como débitos na apuração; e
+
+c) caso os valores das antecipações sejam superiores aos definitivos, as diferenças serão apropriadas como créditos na apuração.
+
+c) caso os valores das antecipações sejam superiores aos definitivos, observar-se-ão as regras aplicáveis ao ==pagamento== indevido ou a maior. (Redação dada pela Lei Complementar nº 227, de 2026)
+
+§ 5º Na hipótese do § 4º deste artigo, caso não ocorra o ==fornecimento== a que se refere o ==pagamento==, inclusive em decorrência de distrato, o fornecedor poderá apropriar créditos com base no valor das parcelas das antecipações devolvidas.
+
+§ 5º Na hipótese do § 4º deste artigo, caso não ocorra o ==fornecimento== a que se refere o ==pagamento==, inclusive em decorrência de distrato, observar-se-ão as regras aplicáveis ao cancelamento. (Redação dada pela Lei Complementar nº 227, de 2026)
+
+§ 6º A extinção dos débitos de que trata o § 4º permitirá ao adquirente a apropriação de crédito nos termos dos arts. 47 a 57 desta Lei Complementar. (Incluído pela Lei Complementar nº 227, de 2026)
+
+§ 7º O regulamento estabelecerá hipóteses em que, observado o prazo máximo de 5 (cinco) dias entre o ==pagamento== antecipado e a data do ==fornecimento==, as antecipações de que trata a alínea “a” do inciso I do § 4º deste artigo poderão constar como débitos no período de apuração do ==fornecimento==. (Incluído pela Lei Complementar nº 227, de 2026)
+
+Seção IV
+
+Do Local da Operação
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -16058,7 +19364,53 @@ III - relacionada a bem móvel que seja remetido para o ==exterior== para execu�
 
 § 3º Na hipótese de haver consumo de serviços ou de bens imateriais, inclusive direitos, concomitantemente no território nacional e no ==exterior==, apenas a parcela cujo consumo ocorrer no País será considerada ==importação==.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 4º Os bens imateriais, inclusive direitos, e serviços cujo valor esteja incluído no valor aduaneiro de ==bens materiais== importados nos termos do art. 69 desta Lei Complementar sujeitam-se à incidência do IBS e da CBS na forma da Seção III deste Capítulo.
+
+§ 5º Na ==importação== de bens imateriais ou de serviços a que se refere o caput deste artigo:
+
+I - considera-se ocorrido o fato gerador do IBS e da CBS:
+
+a) no momento definido conforme o disposto no art. 10 desta Lei Complementar;
+
+b) no local definido conforme o disposto no art. 11 desta Lei Complementar; (Revogado pela Lei Complementar nº 227, de 2026)
+
+b) (revogada); (Redação dada pela Lei Complementar nº 227, de 2026)
+
+II - a base de cálculo é o valor da operação nos termos do art. 12 desta Lei Complementar;
+
+III - as alíquotas do IBS e da CBS incidentes sobre cada ==importação== de bem imaterial ou de serviço são as mesmas incidentes no fornecimento do mesmo bem imaterial ou serviço no País, observadas as disposições próprias relativas à fixação das alíquotas nas importações de bens imateriais ou de serviços sujeitos aos regimes específicos de tributação;
+
+IV - para fins da determinação das alíquotas estadual, distrital e municipal do IBS, o local da ==importação== é o ==destino== da operação definido nos termos do art. 11 desta Lei Complementar;
+
+IV - para fins da determinação das alíquotas estadual, distrital e municipal do IBS, considera-se ocorrida a ==importação== no local: (Redação dada pela Lei Complementar nº 227, de 2026)
+
+a) da operação definido nos termos dos incisos II a IX do caput do art. 11 desta Lei Complementar; ou (Incluído pela Lei Complementar nº 227, de 2026)
+
+b) do domicílio principal do ==adquirente== ou do destinatário, nos demais casos; (Incluído pela Lei Complementar nº 227, de 2026)
+
+V - o ==adquirente== é contribuinte do IBS e da CBS nas aquisições de bens imateriais, inclusive direitos, e serviços de fornecedor residente ou domiciliado no ==exterior==;
+
+VI - caso o ==adquirente== seja residente ou domiciliado no ==exterior==, o destinatário é contribuinte do IBS e da CBS nas aquisições de bens imateriais, inclusive direitos, e serviços de fornecedor residente ou domiciliado no ==exterior==;
+
+VII - o ==adquirente== sujeito ao regime regular do IBS e da CBS pode apropriar e utilizar crédito conforme o disposto nos arts. 47 a 56 desta Lei Complementar;
+
+VIII - o fornecedor residente ou domiciliado no ==exterior== é responsável solidário pelo pagamento do IBS e da CBS com o contribuinte, observando-se o disposto nos arts. 21 e 23 desta Lei Complementar;
+
+IX - as plataformas digitais, ainda que residentes e domiciliadas no ==exterior==, serão responsáveis pelo pagamento do IBS e da CBS nas importações realizadas por seu intermédio, observando-se o disposto nos arts. 22 e 23 desta Lei Complementar.
+
+§ 6º Aplicam-se também as regras específicas previstas no Título V deste Livro às importações de bens e serviços objeto de regimes específicos.
+
+§ 7º Não será considerado como ==importação== de serviço ou de bem imaterial, inclusive direitos, o consumo eventual por pessoa física não residente que permaneça temporariamente no País, nos termos do regulamento. (Revogado pela Lei Complementar nº 227, de 2026)
+
+§ 7º (Revogado). (Redação dada pela Lei Complementar nº 227, de 2026)
+
+Seção III
+
+Da ==Importação== de ==Bens Materiais==
+
+Subseção I
+
+Do Fato Gerador
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -16212,7 +19564,101 @@ X - bem ou serviço não abrangido pelos demais incisos deste artigo: (Redação
 
 a) ==adquirente==, nas operações onerosas;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+a) se a operação for onerosa: (Redação dada pela Lei Complementar nº 227, de 2026)
+
+1. o local do domicílio principal do ==adquirente== residente ou domiciliado no País; ou (Incluído pela Lei Complementar nº 227, de 2026)
+
+2. o local do domicílio principal do destinatário residente ou domiciliado no País, caso o ==adquirente== não seja residente ou domiciliado no País. (Incluído pela Lei Complementar nº 227, de 2026)
+
+b) destinatário, nas operações não onerosas.
+
+b) se a operação for não onerosa, o local do domicílio principal do destinatário residente ou domiciliado no País. (Redação dada pela Lei Complementar nº 227, de 2026)
+
+§ 1º Para fins do disposto no inciso I do caput deste artigo:
+
+I - em operação realizada de forma não presencial, assim entendida aquela em que a entrega ou disponibilização não ocorra na presença do ==adquirente== ou destinatário no estabelecimento do fornecedor, considera-se local da entrega ou disponibilização do bem ao destinatário o ==destino== final indicado pelo ==adquirente==:
+
+a) ao fornecedor, caso o serviço de ==transporte== seja de responsabilidade do fornecedor; ou
+
+b) ao terceiro responsável pelo ==transporte==, caso o serviço de ==transporte== seja de responsabilidade do ==adquirente==;
+
+II - considera-se ocorrida a operação no local do domicílio principal do destinatário, na aquisição de veículo automotor terrestre, aquático ou aéreo;
+
+III - considera-se ocorrida a operação no local onde se encontra o bem móvel material:
+
+a) na aquisição de bem nas hipóteses de:
+
+1. licitação promovida pelo poder público de bem apreendido ou abandonado; ou
+
+2. leilão judicial; e
+
+b) na constatação de irregularidade pela falta de documentação fiscal ou pelo acobertamento por documentação inidônea.
+
+§ 2º Para fins do disposto no inciso II do caput deste artigo, caso o bem imóvel esteja situado em mais de um Município, considera-se local do imóvel o Município onde está situada a maior parte da sua área.
+
+§ 3º Para fins desta Lei Complementar, considera-se local do domicílio principal do ==adquirente== ou, conforme o caso, do destinatário:
+
+I - o local constante do cadastro com identificação única de que trata o art. 59 desta Lei Complementar, que deverá considerar:
+
+a) para as pessoas físicas, o local da sua habitação permanente ou, na hipótese de inexistência ou de mais de uma habitação permanente, o local onde as suas relações econômicas forem mais relevantes; e
+
+b) para as pessoas jurídicas e entidades sem personalidade jurídica, conforme aplicável, o local de cada estabelecimento para o qual seja fornecido o bem ou serviço;
+
+II - na hipótese de ==adquirente== ou destinatário não regularmente cadastrado, o que resultar da combinação de ao menos 2 (dois) critérios não conflitantes entre si, à escolha do fornecedor, entre os seguintes:
+
+a) endereço declarado ao fornecedor;
+
+b) endereço obtido mediante coleta de outras informações comercialmente relevantes no curso da execução da operação;
+
+c) endereço do ==adquirente== constante do cadastro do arranjo de pagamento utilizado para o pagamento da operação; e
+
+d) endereço de Protocolo de Internet (IP) do dispositivo utilizado para contratação da operação ou obtido por emprego de método de geolocalização;
+
+III - caso não seja possível cumprir o disposto no inciso II deste parágrafo, será considerado o endereço declarado ao fornecedor.
+
+§ 4º Nas aquisições realizadas de forma centralizada por contribuinte sujeito ao regime regular do IBS e da CBS que possui mais de um estabelecimento e que não estejam sujeitas a vedação à apropriação de créditos:
+
+I - os serviços de que trata o inciso IX do caput deste artigo serão considerados prestados no domicílio principal do ==adquirente==; e
+
+I - os serviços de que trata o inciso IX do caput deste artigo e a locação de bem móvel material serão considerados fornecidos no domicílio principal do ==adquirente==; e (Redação dada pela Lei Complementar nº 227, de 2026)
+
+II - para fins do disposto no inciso X do caput deste artigo e no inciso I deste parágrafo, considera-se como domicílio principal do ==adquirente== o local do seu estabelecimento matriz.
+
+§ 5º Aplica-se aos serviços de que trata o inciso III do caput deste artigo que forem prestados à distância, ainda que parcialmente, o disposto no inciso X do caput deste artigo.
+
+§ 6º Caso a autoridade tributária constate que as informações prestadas pelo ==adquirente== nos termos do § 3º deste artigo estejam incorretas e resultem em pagamento a menor do IBS e da CBS, a diferença será exigida do ==adquirente==, com acréscimos legais.
+
+§ 7º Nas operações com abastecimento de água, gás canalizado e energia elétrica, considera-se como local da operação:
+
+I - o local da entrega ou disponibilização, nas operações destinadas a consumo;
+
+II - o local do estabelecimento principal do ==adquirente==, definido nos termos do § 4º deste artigo:
+
+II - o local do estabelecimento principal do ==adquirente==, definido nos termos do § 4º deste artigo, nas operações que não envolvam efetivo consumo: (Redação dada pela Lei Complementar nº 227, de 2026)
+
+a) no fornecimento de serviços de transmissão de energia elétrica; e
+
+b) nas demais operações, inclusive nas hipóteses de geração, distribuição ou comercialização de energia elétrica.
+
+§ 8º Na hipótese de que trata o inciso X do caput deste artigo, caso o ==adquirente== seja residente ou domiciliado no ==exterior== e o destinatário seja residente ou domiciliado no País, considera-se como local da operação o domicílio do destinatário. (Revogado pela Lei Complementar nº 227, de 2026)
+
+§ 8º (Revogado). (Redação dada pela Lei Complementar nº 227, de 2026)
+
+§ 9º Nas aquisições de energia elétrica realizadas de forma multilateral, considera-se local da operação o do estabelecimento ou domicílio do agente que figure com balanço energético devedor.
+
+§ 9º Nas aquisições de energia elétrica realizadas de forma multilateral, considera-se local da operação o do estabelecimento do agente ou de seus representados que figurem na posição devedora da liquidação financeira apurada pela Câmara de Comercialização de Energia Elétrica. (Redação dada pela Lei Complementar nº 227, de 2026)
+
+§ 10. Nas operações de ==transporte== dutoviário de gás natural, o local da operação será o do estabelecimento principal do:
+
+I - fornecedor na contratação de capacidade de entrada de gás natural do duto, nos termos da legislação aplicável; e
+
+II - ==adquirente==, na contratação de capacidade de saída do gás natural do duto.
+
+§ 11. Aplica-se o disposto no inciso X do caput deste artigo às operações de cessão de espaço para prestação de serviços publicitários.
+
+Seção V
+
+Da Base de Cálculo
 
 
 > **Como já foi cobrado — FGV / 2026**
@@ -16328,7 +19774,31 @@ III - os descontos incondicionais;
 
 IV - os reembolsos ou ressarcimentos recebidos por valores pagos relativos a operações por conta e ordem ou em nome de terceiros, desde que a documentação fiscal relativa a essas operações seja emitida em nome do terceiro; e
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+V - o montante incidente na operação dos tributos a que se referem o inciso II do caput do art. 155, o inciso III do caput do art. 156 e a alínea “b” do inciso I e o inciso IV do caput do art. 195 da Constituição Federal, e da Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (Contribuição para o PIS/Pasep) a que se refere o art. 239 da Constituição Federal, de 1º de janeiro de 2026 a 31 de dezembro de 2032;
+
+VI - a contribuição de que trata o art. 149-A da Constituição Federal.
+
+§ 3º Para efeitos do disposto no inciso III do § 2º deste artigo, considera-se desconto incondicional a parcela redutora do preço da operação que conste do respectivo documento fiscal e não dependa de evento posterior, inclusive se realizado por meio de programa de fidelidade concedido de forma não onerosa pelo próprio fornecedor.
+
+§ 4º A ==base de cálculo== corresponderá ao valor de mercado dos bens ou serviços, entendido como o valor praticado em operações comparáveis entre partes não relacionadas, nas seguintes hipóteses:
+
+I - falta do valor da operação;
+
+II - operação sem valor determinado;
+
+III - valor da operação não representado em dinheiro; e
+
+IV - operação entre partes relacionadas, nos termos do inciso IV do caput do art. 5º, observado o disposto nos seus §§ 2º a 7º.
+
+§ 5º Caso o valor da operação esteja expresso em moeda estrangeira, será feita sua conversão em moeda nacional por taxa de câmbio apurada pelo Banco Central do Brasil, de acordo com o disposto no regulamento.
+
+§ 6º Caso o contribuinte contrate instrumentos financeiros derivativos fora de condições de mercado e que ocultem, parcial ou integralmente, o valor da operação, o ganho no derivativo comporá a ==base de cálculo== do IBS e da CBS.
+
+§ 7º A ==base de cálculo== relativa à devolução ou ao cancelamento será a mesma utilizada na operação original.
+
+§ 8º No transporte internacional de passageiros, caso os trechos de ==ida e volta== sejam vendidos em conjunto, a ==base de cálculo== será a metade do valor cobrado.
+
+§ 9º Nas aquisições de energia elétrica realizadas de forma multilateral, a ==base de cálculo== é o valor da liquidação financeira apurada pela Câmara de Comercialização de Energia Elétrica, observada a participação proporcional dos estabelecimentos do agente ou de seus representados. (Incluído pela Lei Complementar nº 227, de 2026)
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -16442,7 +19912,101 @@ X - bem ou serviço não abrangido pelos demais incisos deste artigo: (Redação
 
 a) adquirente, nas operações onerosas;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+a) se a operação for onerosa: (Redação dada pela Lei Complementar nº 227, de 2026)
+
+1. o local do domicílio principal do adquirente residente ou domiciliado no País; ou (Incluído pela Lei Complementar nº 227, de 2026)
+
+2. o local do domicílio principal do destinatário residente ou domiciliado no País, caso o adquirente não seja residente ou domiciliado no País. (Incluído pela Lei Complementar nº 227, de 2026)
+
+b) destinatário, nas operações não onerosas.
+
+b) se a operação for não onerosa, o local do domicílio principal do destinatário residente ou domiciliado no País. (Redação dada pela Lei Complementar nº 227, de 2026)
+
+§ 1º Para fins do disposto no inciso I do caput deste artigo:
+
+I - em operação realizada de forma não presencial, assim entendida aquela em que a entrega ou disponibilização não ocorra na presença do adquirente ou destinatário no estabelecimento do fornecedor, considera-se local da entrega ou disponibilização do bem ao destinatário o destino final indicado pelo adquirente:
+
+a) ao fornecedor, caso o serviço de transporte seja de responsabilidade do fornecedor; ou
+
+b) ao terceiro responsável pelo transporte, caso o serviço de transporte seja de responsabilidade do adquirente;
+
+II - considera-se ocorrida a operação no local do domicílio principal do destinatário, na aquisição de veículo automotor terrestre, aquático ou aéreo;
+
+III - considera-se ocorrida a operação no local onde se encontra o bem móvel material:
+
+a) na aquisição de bem nas hipóteses de:
+
+1. licitação promovida pelo poder público de bem apreendido ou abandonado; ou
+
+2. leilão judicial; e
+
+b) na constatação de irregularidade pela falta de documentação fiscal ou pelo acobertamento por documentação inidônea.
+
+§ 2º Para fins do disposto no inciso II do caput deste artigo, caso o bem imóvel esteja situado em mais de um Município, considera-se local do imóvel o Município onde está situada a maior parte da sua área.
+
+§ 3º Para fins desta Lei Complementar, considera-se local do domicílio principal do adquirente ou, conforme o caso, do destinatário:
+
+I - o local constante do cadastro com identificação única de que trata o art. 59 desta Lei Complementar, que deverá considerar:
+
+a) para as pessoas físicas, o local da sua habitação permanente ou, na hipótese de inexistência ou de mais de uma habitação permanente, o local onde as suas relações econômicas forem mais relevantes; e
+
+b) para as pessoas jurídicas e entidades sem personalidade jurídica, conforme aplicável, o local de cada estabelecimento para o qual seja fornecido o bem ou serviço;
+
+II - na hipótese de adquirente ou destinatário não regularmente cadastrado, o que resultar da combinação de ao menos 2 (dois) critérios não conflitantes entre si, à escolha do fornecedor, entre os seguintes:
+
+a) endereço declarado ao fornecedor;
+
+b) endereço obtido mediante coleta de outras informações comercialmente relevantes no curso da execução da operação;
+
+c) endereço do adquirente constante do cadastro do arranjo de pagamento utilizado para o pagamento da operação; e
+
+d) endereço de Protocolo de Internet (IP) do dispositivo utilizado para contratação da operação ou obtido por emprego de método de geolocalização;
+
+III - caso não seja possível cumprir o disposto no inciso II deste parágrafo, será considerado o endereço declarado ao fornecedor.
+
+§ 4º Nas aquisições realizadas de forma centralizada por contribuinte sujeito ao regime regular do IBS e da CBS que possui mais de um estabelecimento e que não estejam sujeitas a vedação à apropriação de créditos:
+
+I - os serviços de que trata o inciso IX do caput deste artigo serão considerados prestados no domicílio principal do adquirente; e
+
+I - os serviços de que trata o inciso IX do caput deste artigo e a locação de bem móvel material serão considerados fornecidos no domicílio principal do adquirente; e (Redação dada pela Lei Complementar nº 227, de 2026)
+
+II - para fins do disposto no inciso X do caput deste artigo e no inciso I deste parágrafo, considera-se como domicílio principal do adquirente o local do seu estabelecimento matriz.
+
+§ 5º Aplica-se aos serviços de que trata o inciso III do caput deste artigo que forem prestados à distância, ainda que parcialmente, o disposto no inciso X do caput deste artigo.
+
+§ 6º Caso a autoridade tributária constate que as informações prestadas pelo adquirente nos termos do § 3º deste artigo estejam incorretas e resultem em pagamento a menor do IBS e da CBS, a diferença será exigida do adquirente, com acréscimos legais.
+
+§ 7º Nas operações com abastecimento de água, gás canalizado e energia elétrica, considera-se como ==local da operação==:
+
+I - o local da entrega ou disponibilização, nas operações destinadas a consumo;
+
+II - o local do estabelecimento principal do adquirente, definido nos termos do § 4º deste artigo:
+
+II - o local do estabelecimento principal do adquirente, definido nos termos do § 4º deste artigo, nas operações que não envolvam efetivo consumo: (Redação dada pela Lei Complementar nº 227, de 2026)
+
+a) no fornecimento de serviços de transmissão de energia elétrica; e
+
+b) nas demais operações, inclusive nas hipóteses de geração, distribuição ou comercialização de energia elétrica.
+
+§ 8º Na hipótese de que trata o inciso X do caput deste artigo, caso o adquirente seja residente ou domiciliado no exterior e o destinatário seja residente ou domiciliado no País, considera-se como ==local da operação== o domicílio do destinatário. (Revogado pela Lei Complementar nº 227, de 2026)
+
+§ 8º (Revogado). (Redação dada pela Lei Complementar nº 227, de 2026)
+
+§ 9º Nas aquisições de energia elétrica realizadas de forma multilateral, considera-se ==local da operação== o do estabelecimento ou domicílio do agente que figure com balanço energético devedor.
+
+§ 9º Nas aquisições de energia elétrica realizadas de forma multilateral, considera-se ==local da operação== o do estabelecimento do agente ou de seus representados que figurem na posição devedora da liquidação financeira apurada pela Câmara de Comercialização de Energia Elétrica. (Redação dada pela Lei Complementar nº 227, de 2026)
+
+§ 10. Nas operações de transporte dutoviário de gás natural, o ==local da operação== será o do estabelecimento principal do:
+
+I - fornecedor na contratação de capacidade de entrada de gás natural do duto, nos termos da legislação aplicável; e
+
+II - adquirente, na contratação de capacidade de saída do gás natural do duto.
+
+§ 11. Aplica-se o disposto no inciso X do caput deste artigo às operações de cessão de espaço para prestação de serviços publicitários.
+
+Seção V
+
+Da ==Base de Cálculo==
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -16556,9 +20120,35 @@ Da Alíquota
 
 > **Pegadinha provável:** A banca admite ajuste cambial posterior ou usa a data do pagamento.
 
-- **Art. 185 · LC 214** — A base de cálculo do IBS e da CBS no regime específico de serviços financeiros será composta das receitas das operações, com as deduções previstas nes… (1 questão)
-- **Art. 245 · LC 214** — A base de cálculo do IBS e da CBS sobre concursos de prognósticos é a receita própria da entidade decorrente dessa atividade, correspondente ao produt… (1 questão)
-- **Art. 173 · LC 214** — A base de cálculo do IBS e da CBS será a quantidade de combustível objeto da operação. § 1º A quantidade de combustível será aferida de acordo com a u… (1 questão)
+**Art. 185 · LC 214**
+
+**Art. 185.** A ==base de cálculo== do IBS e da CBS no regime específico de serviços financeiros será composta das receitas das operações, com as deduções previstas neste Capítulo.
+
+
+**Art. 245 · LC 214**
+
+**Art. 245.** A ==base de cálculo== do IBS e da CBS sobre concursos de prognósticos é a receita própria da entidade decorrente dessa atividade, correspondente ao produto da arrecadação, com a dedução de:
+
+I - premiações pagas; e
+
+II - destinações obrigatórias por lei a órgão ou fundo público e aos demais beneficiários.
+
+Parágrafo único. As premiações pagas não ficam sujeitas à incidência do IBS e da CBS.
+
+
+**Art. 173 · LC 214**
+
+**Art. 173.** A ==base de cálculo== do IBS e da CBS será a quantidade de combustível objeto da operação.
+
+§ 1º A quantidade de combustível será aferida de acordo com a ==unidade de medida== própria de cada combustível.
+
+§ 2º O valor do IBS e da CBS, nos termos deste Capítulo, corresponderá à multiplicação da ==base de cálculo== pela ==alíquota específica== aplicável a cada combustível.
+
+Seção III
+
+Das Alíquotas
+
+
 **Palavras-chave:** base de cálculo · imposto seletivo · alíquota específica · unidade de medida · local da operação · transporte de passageiros · início do transporte · ida e volta
 
 **O que a banca cobra**
@@ -16816,7 +20406,11 @@ Do Limite para as Alíquotas de Referência em 2030 e 2035
 
 > **Pegadinha provável:** A banca tende a trocar o ano de 2033 por outro marco da transição ou por uma média.
 
-- **Art. 71 · LC 214** — As alíquotas do IBS e da CBS incidentes sobre cada importação de bem material são as mesmas incidentes sobre a aquisição do respectivo bem no País, ob… (1 questão)
+**Art. 71 · LC 214**
+
+**Art. 71.** As alíquotas do IBS e da CBS incidentes sobre cada importação de bem material são as mesmas incidentes sobre a aquisição do respectivo bem no País, observadas as disposições próprias relativas à fixação das alíquotas nas importações de bens sujeitos aos regimes específicos de tributação.
+
+
 **Palavras-chave:** alíquota de referência · ente federativo · transição · ibs e cbs · comunicação institucional · autarquias · fundações públicas · alíquota única
 
 **O que a banca cobra**
@@ -16893,7 +20487,7 @@ IV - nos arts. 72, 73 e 74 desta Lei Complementar, em relação à sujeição pa
 
 § 5º No caso de lojas francas, a suspensão de que trata o § 4º deste artigo alcança os bens importados e os bens adquiridos no mercado interno.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 6º No caso de bens admitidos temporariamente no País para utilização econômica, a suspensão do ==pagamento== do ==Imposto Seletivo== será parcial, devendo ser pago proporcionalmente ao tempo de permanência dos bens no País, nos termos do art. 89 desta Lei Complementar.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -17045,7 +20639,11 @@ II - de pedido de ressarcimento ou compensação com os valores do IBS e da CBS 
 
 § 4º Na alienação de imóveis de que trata este artigo, o redutor de ajuste de que trata o art. 258 e, quando cabível, o redutor social de que trata o art. 259 desta Lei Complementar deverão ser deduzidos da base de cálculo relativa a cada parcela, de forma proporcional ao valor total do bem imóvel.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 5º No caso de lotes residenciais e imóveis residenciais novos cujo ==pagamento== tenha sido iniciado antes de 1º de janeiro de 2027, a aplicação dos redutores de que trata o § 4º deste artigo dar-se-á proporcionalmente ao valor total do imóvel, inclusive de parcelas pagas anteriormente à referida data.
+
+Seção VI
+
+Da Sujeição Passiva
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -17119,7 +20717,67 @@ d) entrega.
 
 § 2º Não é considerada plataforma digital aquela que executa somente uma das seguintes atividades:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - fornecimento de acesso à internet;
+
+II - serviços de pagamentos prestados por instituições autorizadas a funcionar pelo Banco Central do Brasil;
+
+III - publicidade; ou
+
+IV - busca ou comparação de fornecedores, desde que não cobre pelo serviço com base nas vendas realizadas.
+
+§ 3º Na hipótese de que trata o inciso I do caput deste artigo, o fornecedor residente ou domiciliado no exterior fica dispensado da inscrição de que trata o § 2º do art. 21 desta Lei Complementar se realizar operações exclusivamente por meio de plataforma digital inscrita no cadastro do IBS e da CBS no regime regular.
+
+§ 4º Para fins de aplicação do disposto no inciso II do caput deste artigo, compete ao Comitê Gestor do IBS e à Secretaria Especial da Receita Federal do Brasil (RFB) informar à plataforma digital a condição de contribuinte do fornecedor residente ou domiciliado no País que não esteja inscrito no cadastro.
+
+§ 5º A plataforma digital apresentará ao Comitê Gestor do IBS e à RFB, na forma do regulamento, informações sobre as operações e importações com bens ou com serviços realizadas por seu intermédio, inclusive identificando o fornecedor, ainda que não seja contribuinte.
+
+§ 6º Na hipótese em que o processo de ==pagamento== da operação ou importação seja iniciado pela plataforma digital, esta deverá apresentar as informações necessárias para a segregação e o recolhimento dos valores do IBS e da CBS devidos pelo fornecedor na liquidação financeira da operação (split payment), quando disponível, inclusive no procedimento simplificado, nos termos dos arts. 31 a 35 desta Lei Complementar.
+
+§ 7º A plataforma digital que cumprir o disposto nos §§ 5º e 6º deste artigo não será responsável pelo ==pagamento== de eventuais diferenças entre os valores do IBS e da CBS recolhidos e aqueles devidos na operação pelo fornecedor residente ou domiciliado no País.
+
+§ 7º A plataforma digital não será responsável pelo ==pagamento== de eventuais diferenças entre os valores de IBS e CBS recolhidos e aqueles devidos na operação pelo fornecedor residente e domiciliado no País caso: (Redação dada pela Lei Complementar nº 227, de 2026)
+
+I - seja possível realizar o split payment na liquidação financeira da operação e a plataforma digital apresente as informações de que trata o § 6º deste artigo; e (Incluído pela Lei Complementar nº 227, de 2026)
+
+II - a plataforma digital apresente as informações de que trata o § 5º deste artigo. (Incluído pela Lei Complementar nº 227, de 2026)
+
+§ 8º Na hipótese em que o fornecedor seja residente ou domiciliado no País e o processo de ==pagamento== da operação não seja iniciado pela plataforma digital, esta não será ==responsável tributária== caso cumpra o disposto no § 5º e o fornecedor emita documento fiscal eletrônico pelo valor da operação realizada por meio da plataforma. (Revogado pela Lei Complementar nº 227, de 2026)
+
+§ 8º (Revogado). (Redação dada pela Lei Complementar nº 227, de 2026)
+
+(Revogado pela Lei Complementar nº 227, de 2026)
+
+§ 9º (Revogado). (Redação dada pela Lei Complementar nº 227, de 2026)
+
+§ 10. Nas hipóteses em que a plataforma digital for responsável, nos termos dos incisos I e II do caput deste artigo:
+
+I - a plataforma será responsável solidária pelos débitos de IBS e de CBS do fornecedor relativos à operação, de acordo com as regras tributárias a ele aplicáveis, caso o fornecedor seja residente ou domiciliado no País e esteja inscrito como contribuinte do IBS e da CBS, no regime regular ou em regime favorecido; e
+
+II - nos demais casos, os débitos de IBS e de CBS serão calculados pelas regras do regime regular, inclusive quanto às alíquotas, regimes diferenciados e regimes específicos aplicáveis aos bens e serviços.
+
+§ 11. A plataforma digital não será ==responsável tributária== em relação às operações em que ela não controle nenhum dos elementos essenciais, nos termos do inciso II do § 1º deste artigo.
+
+§ 12. A plataforma digital poderá optar, com anuência do fornecedor residente ou domiciliado no País, observados os critérios estabelecidos no regulamento:
+
+I - por emitir documentos fiscais eletrônicos em nome do fornecedor, inclusive de forma consolidada; e
+
+II - por pagar o IBS e a CBS, com base no valor e nas demais informações da operação intermediada pela plataforma, mantida a obrigação do fornecedor em relação a eventuais diferenças.
+
+§ 13. A plataforma digital poderá optar, com anuência do fornecedor, na forma estabelecida em regulamento, por ser substituta tributária em relação às operações que intermediar de fornecedor residente ou domiciliado no País, hipótese na qual deverá: (Incluído pela Lei Complementar nº 227, de 2026)
+
+I - emitir documentos fiscais eletrônicos relativos às operações do fornecedor substituído, inclusive de forma consolidada; (Incluído pela Lei Complementar nº 227, de 2026)
+
+II - apurar o IBS e a CBS decorrentes das mencionadas operações de acordo com o disposto nos incisos I ou II do § 10 deste artigo, conforme o caso; e (Incluído pela Lei Complementar nº 227, de 2026)
+
+III - pagar o IBS e a CBS com base no valor e nas demais informações da operação intermediada pela plataforma, mantida a obrigação do fornecedor em relação a eventuais diferenças. (Incluído pela Lei Complementar nº 227, de 2026)
+
+§ 14. Na hipótese da alínea “b” do inciso II do caput deste artigo, caso a plataforma emita o documento fiscal no prazo de 30 (trinta) dias contado da data em que o fornecedor deveria tê-lo emitido e pague o IBS e a CBS conforme regulamento, com base no valor e nas demais informações da operação por ela intermediada, os acréscimos de que trata o § 2º do art. 29 desta Lei Complementar e a penalidade por falta de emissão do documento fiscal serão exigidos exclusivamente do fornecedor. (Incluído pela Lei Complementar nº 227, de 2026)
+
+§ 15. Nas hipóteses dos §§ 12, 13 e 14 deste artigo, a plataforma digital fica autorizada a calcular os débitos de IBS e de CBS pelas alíquotas de referência no caso de indisponibilidade de informação quanto às regras tributárias aplicáveis ao fornecedor e eventual diferença do IBS e da CBS devidos na operação deverá ser: (Incluído pela Lei Complementar nº 227, de 2026)
+
+I - paga pelo fornecedor, caso as alíquotas incidentes sejam maiores que as alíquotas de referência; ou (Incluído pela Lei Complementar nº 227, de 2026)
+
+II - devolvida caso as alíquotas incidentes sejam menores que as alíquotas de referência. (Incluído pela Lei Complementar nº 227, de 2026)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -17281,7 +20939,9 @@ II - juros de mora, calculados à taxa referencial do Sistema Especial de Liquid
 
 § 3º A multa de que trata o inciso I do § 2º deste artigo será calculada a partir do primeiro dia subsequente ao do vencimento do prazo previsto para o pagamento do tributo até o dia em que ocorrer o seu pagamento.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 4º O percentual da multa de que trata o inciso I do § 2º deste artigo fica limitado a 20% (vinte por cento).
+
+§ 5º Incidem juros de mora, nos termos do inciso II do § 2º deste artigo, sobre as multas punitivas inadimplidas. (Incluído pela Lei Complementar nº 227, de 2026)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -17331,7 +20991,35 @@ III - não guardará relação com o valor dos débitos do IBS e da CBS efetivam
 
 § 2º-A. A originação de transação de pagamento relativa à operação com bem ou com serviço sem a identificação dos valores do IBS e da CBS, nos termos do inciso II do § 1º do art. 32 desta Lei Complementar, implica opção pelo procedimento simplificado de que trata este artigo. (Incluído pela Lei Complementar nº 227, de 2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3º Os valores do IBS e da CBS recolhidos por meio do procedimento simplificado de que trata o caput serão utilizados para pagamento dos débitos não extintos do contribuinte decorrentes das operações de que trata o caput ocorridas no período de apuração, em ==ordem cronológica== do documento fiscal, segundo critérios estabelecidos no regulamento.
+
+§ 3º Os valores do IBS e da CBS recolhidos por meio do procedimento simplificado de que trata este artigo serão utilizados para pagamento, em ==ordem cronológica== do documento fiscal: (Redação dada pela Lei Complementar nº 227, de 2026)
+
+I - de débitos não extintos do contribuinte decorrentes de operações ocorridas no período de apuração em que o adquirente não seja contribuinte do IBS e da CBS no regime regular; e (Incluído pela Lei Complementar nº 227, de 2026)
+
+II - de outros débitos não extintos do contribuinte, no final do período de apuração, caso remanesçam valores não utilizados nos termos do inciso I do § 3º deste artigo. (Incluído pela Lei Complementar nº 227, de 2026)
+
+§ 4º O Comitê Gestor do IBS e a RFB:
+
+I - efetuarão o cálculo do saldo dos débitos do IBS e da CBS das operações de que trata o caput deste artigo, após a dedução das parcelas já extintas por quaisquer das ==modalidades== previstas no art. 27 desta Lei Complementar, no período de apuração; e
+
+II - transferirão ao fornecedor, em até 3 (três) dias úteis contados da conclusão da apuração, os valores recebidos que excederem o montante de que trata o inciso I deste parágrafo.
+
+§ 4º O Comitê Gestor do IBS (CGIBS) e a RFB transferirão ao fornecedor, em até 3 (três) dias úteis contados da conclusão da apuração, os valores do IBS e da CBS recolhidos por meio do procedimento simplificado no período de apuração e não utilizados nos termos do § 3º deste artigo. (Redação dada pela Lei Complementar nº 227, de 2026)
+
+§ 5º A opção de que trata o caput deste artigo será irretratável para todo o período de apuração. (Revogado pela Lei Complementar nº 227, de 2026)
+
+§ 5º (Revogado). (Redação dada pela Lei Complementar nº 227, de 2026)
+
+§ 6º Ato conjunto do Comitê Gestor do IBS e da RFB poderá determinar a utilização do procedimento simplificado de que trata este artigo para as operações mencionadas no caput, enquanto o procedimento padrão descrito no art. 32 não estiver em funcionamento em nível adequado para os principais instrumentos de pagamento eletrônico utilizados nessas operações.
+
+§ 6º Ato conjunto do CGIBS e da RFB poderá determinar a utilização do procedimento simplificado de que trata este artigo para as operações em que o adquirente não seja contribuinte do IBS e da CBS no regime regular, enquanto o procedimento padrão descrito no art. 32 não estiver em funcionamento em nível adequado para os principais instrumentos de pagamento eletrônico utilizados nessas operações. (Redação dada pela Lei Complementar nº 227, de 2026)
+
+§ 7º O recolhimento do IBS e da CBS por meio do procedimento simplificado de que trata este artigo: (Incluído pela Lei Complementar nº 227, de 2026)
+
+I - assegura a ==extinção== de débitos do contribuinte exclusivamente nos termos do § 3º deste artigo; e (Incluído pela Lei Complementar nº 227, de 2026)
+
+II - não gera direito ao adquirente contribuinte do IBS e da CBS no regime regular à apropriação de crédito pelo valor segregado e recolhido. (Incluído pela Lei Complementar nº 227, de 2026)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -17395,7 +21083,23 @@ III - por outra pessoa ou entidade sem personalidade jurídica que receber o pag
 
 III - por outra pessoa ou entidade sem personalidade jurídica, nos casos em que iniciarem a transação de pagamento. (Redação dada pela Lei Complementar nº 227, de 2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º-A. Nas transações de pagamento iniciadas pelo recebedor, esse poderá optar por não transmitir ao prestador de serviço de pagamento a informação a que se refere o inciso I do § 1º deste artigo, hipótese em que o fornecedor ou a plataforma digital deverá incluir no documento fiscal eletrônico informações que permitam a vinculação da operação com a transação de pagamento. (Incluído pela Lei Complementar nº 227, de 2026)
+
+§ 3º Antes da disponibilização dos recursos ao fornecedor, o prestador de serviço de pagamento ou a instituição operadora do sistema de pagamento deverá, com base nas informações recebidas, consultar sistema do Comitê Gestor do IBS e da RFB sobre os valores a serem segregados e recolhidos, que corresponderão à diferença positiva entre:
+
+I - os valores dos débitos do IBS e da CBS incidentes sobre a operação, destacados no documento fiscal eletrônico; e
+
+II - as parcelas dos débitos referidos no inciso I deste parágrafo já extintas por quaisquer das ==modalidades== previstas no art. 27 desta Lei Complementar.
+
+§ 4º Caso a consulta não possa ser efetuada nos termos do § 3º deste artigo, deverá ser adotado o seguinte procedimento:
+
+I - o prestador de serviços de pagamento ou a instituição operadora do sistema de pagamentos segregará e recolherá ao Comitê Gestor do IBS e à RFB o valor dos débitos do IBS e da CBS incidentes sobre as operações vinculadas à transação de pagamento, com base nas informações recebidas; e
+
+II - o Comitê Gestor do IBS e a RFB:
+
+a) efetuarão o cálculo dos valores dos débitos do IBS e da CBS das operações vinculadas à transação de pagamento, com a dedução das parcelas já extintas por quaisquer das ==modalidades== previstas no art. 27 desta Lei Complementar; e
+
+b) transferirão ao fornecedor, em até 3 (três) dias úteis, os valores recebidos que excederem ao montante de que trata a alínea “a” deste inciso.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -17539,7 +21243,19 @@ A ==restituição== do IBS e da CBS pagos indevidamente ou a maior só é devida
 
 § 4º O interessado deve ser cientificado das compensações de ofício realizadas em conformidade com o previsto no § 3º deste artigo.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 5º Competirá à RFB constituir o crédito da União na forma do art. 395, caso antes da devolução integral do débito de que trata o § 1º deste artigo:
+
+I - não seja apresentada pelo interessado a apuração de créditos de ==mesma natureza== passíveis de compensação no primeiro período subsequente ao da hipótese descrita no § 3º deste artigo; ou
+
+II - por qualquer motivo, os créditos de ==mesma natureza== passíveis de compensação cessem por três meses consecutivos; ou
+
+III - tiver decorrido o prazo de um ano da primeira compensação autorizada no § 3º deste artigo.
+
+§ 6º A retificação das informações prestadas na escrituração fiscal de que trata o caput que impute ao interessado o dever imediato de devolução de valores recebidos indevidamente, conforme previsto no § 1º deste artigo, configura o dia da ocorrência do recebimento indevido de que trata o § 1º do art. 395, para fins de fixação do termo inicial do prazo decadencial em relação ao montante decorrente da retificação.
+
+Seção VI
+
+Dos Procedimentos de Revisão da Apuração do Crédito e do Rito Processual
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -17685,7 +21401,11 @@ II - à possibilidade de ajuste no cálculo de que trata o inciso II do caput de
 
 § 3º O valor calculado nos termos do inciso II do caput deste artigo poderá ser ajustado, nos termos do regulamento, de modo a contemplar variações sazonais no valor das operações e das aquisições do contribuinte e variações decorrentes de expansão ou implantação de empreendimento econômico pelo contribuinte.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 4º Para os fins do disposto no inciso I do caput deste artigo, também serão considerados como bens e serviços incorporados ao ==ativo imobilizado== aqueles com a mesma natureza que, em decorrência das normas contábeis aplicáveis, forem contabilizados por concessionárias de serviços públicos como ativo de contrato, intangível ou financeiro.
+
+Seção XI
+
+Dos Regimes de Apuração
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -18277,7 +21997,13 @@ Dos Bens e Serviços de Uso ou Consumo Pessoal
 
 > **Pegadinha provável:** Presumir que regime específico implica vedação de crédito.
 
-- **Art. 291 · LC 214** — Ficam permitidas a apropriação e a utilização de créditos de IBS e de CBS nas aquisições de bens e serviços pelas agências de turismo, vedado o crédit… (1 questão)
+**Art. 291 · LC 214**
+
+**Art. 291.** Ficam permitidas a ==apropriação== e a ==utilização== de ==créditos== de IBS e de CBS nas aquisições de bens e serviços pelas agências de turismo, vedado o crédito dos valores que sejam deduzidos da base de cálculo, nos termos do inciso I do caput do art. 289 desta Lei Complementar, observado o disposto nos arts. 47 a 56 desta Lei Complementar.
+
+DA SOCIEDADE ANÔNIMA DO FUTEBOL - SAF
+
+
 **Palavras-chave:** não cumulatividade · vedação · apropriação · isenção · créditos · adquirente · utilização · fundo de investimento
 
 **O que a banca cobra**
@@ -18424,7 +22150,41 @@ II - aos valores de crédito presumido, nas hipóteses previstas nesta Lei Compl
 
 § 5º Na hipótese de que trata o § 4º, os créditos serão equivalentes aos valores do IBS e da CBS registrados em documento fiscal eletrônico idôneo.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 6º O adquirente deverá estornar o crédito apropriado caso o bem adquirido venha a perecer, deteriorar-se ou ser objeto de roubo, furto ou extravio.
+
+§ 7º No caso de roubo ou furto de bem do ativo imobilizado, o estorno de crédito de que trata o § 6º deste artigo será feito proporcionalmente ao prazo de vida útil e às taxas de depreciação definidos em regulamento.
+
+§ 8º Na ==devolução== e no ==cancelamento== de operações por adquirente não contribuinte no regime regular, o fornecedor sujeito ao regime regular poderá apropriar créditos com base nos valores dos débitos incidentes na operação devolvida ou cancelada.
+
+§ 8º Na ==devolução== e no ==cancelamento== de operações em que o adquirente não seja contribuinte no regime regular, o fornecedor sujeito ao regime regular poderá apropriar créditos ou estornar débitos com base nos valores dos débitos incidentes na operação devolvida ou cancelada. (Redação dada pela Lei Complementar nº 227, de 2026)
+
+§ 9º Na hipótese de o pagamento do IBS e da CBS ser realizado por meio do Simples Nacional, quando não for exercida a opção pelo regime regular de que trata o § 3º do art. 41 desta Lei Complementar:
+
+I - não será permitida a apropriação de créditos do IBS e da CBS pelo optante pelo Simples Nacional; e
+
+II - será permitida ao contribuinte sujeito ao regime regular do IBS e da CBS a apropriação de créditos do IBS e da CBS correspondentes aos valores desses tributos pagos na aquisição de bens e de serviços de optante pelo Simples Nacional, em montante equivalente ao devido por meio desse regime.
+
+§ 10. A realização de operações sujeitas a ==alíquota== reduzida não acarretará o estorno, parcial ou integral, dos créditos apropriados pelo contribuinte em suas aquisições, salvo quando expressamente previsto nesta Lei Complementar.
+
+§ 11. O contribuinte do IBS e da CBS no regime regular poderá creditar-se dos valores dos débitos extintos relativos a fornecimentos de bens e serviços não pagos por adquirente que tenha a falência decretada, nos termos da Lei nº 11.101, de 9 de fevereiro de 2005, desde que:
+
+I - a aquisição do bem ou serviço não tenha permitido a apropriação de créditos pelo adquirente;
+
+II - a operação tenha sido registrada na contabilidade do contribuinte desde o período de apuração em que ocorreu o fato gerador do IBS e da CBS; e
+
+III - o pagamento dos credores do adquirente falido tenha sido encerrado de forma definitiva.
+
+§ 12. Nas hipóteses de ==devolução== e no ==cancelamento== de operações em que o adquirente seja contribuinte do regime regular, o regulamento disciplinará os procedimentos e requisitos a serem observados, que poderão consistir em: (Incluído pela Lei Complementar nº 227, de 2026)
+
+I - para o adquirente, constituição de débito ou estorno de crédito; e (Incluído pela Lei Complementar nº 227, de 2026)
+
+II - para o fornecedor, apropriação de crédito ou estorno de débito. (Incluído pela Lei Complementar nº 227, de 2026)
+
+§ 13. Na ==devolução== e no ==cancelamento== de operações cujo débito do IBS e da CBS tenha sido extinto, no todo ou em parte, em razão de recolhimento na liquidação financeira realizado na forma dos arts. 31 a 34 desta Lei Complementar (split payment), o regulamento poderá prever a transferência total ou parcial ao fornecedor do valor recolhido, observado o seguinte: (Incluído pela Lei Complementar nº 227, de 2026)
+
+I - a transferência deverá ser realizada no prazo de até 3 (três) dias úteis contado da data do estorno do débito ou da data em que seria permitida a apropriação de crédito pelo fornecedor; e (Incluído pela Lei Complementar nº 227, de 2026)
+
+II - o valor transferido não poderá ser apropriado como crédito pelo fornecedor. (Incluído pela Lei Complementar nº 227, de 2026)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -18679,7 +22439,9 @@ II - os repassados entre os corretores de imóveis.
 
 § 4º Na hipótese de que trata o § 3º deste artigo, cada corretor é responsável pelo IBS e pela CBS incidente sobre a respectiva parte da remuneração.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 5º No caso de prestação de serviço de construção civil a não contribuinte do regime regular do IBS e da CBS em que haja fornecimento de materiais de construção, o prestador do serviço só poderá apropriar o crédito de IBS e CBS relativo à aquisição dos materiais de construção até o valor do débito relativo à prestação do serviço de construção civil.
+
+§ 6º O disposto no § 5º deste artigo não se aplica na prestação de serviço de construção civil para a administração pública direta, autarquias e fundações públicas.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -19071,7 +22833,19 @@ VI - outros recursos que lhe sejam destinados.” (NR)
 
 > **Pegadinha provável:** Trocar o percentual ou afirmar que ele é a única fonte.
 
-- **Art. 503 · LC 214** — A Lei nº 9.432, de 8 de janeiro de 1997, passa a vigorar com as seguintes alterações: Produção de efeitos “Art. 11. ..................................… (1 questão)
+**Art. 503 · LC 214**
+
+**Art. 503.** A Lei nº 9.432, de 8 de janeiro de 1997, passa a vigorar com as seguintes alterações: Produção de efeitos
+
+“Art. 11. ....................................................................................
+
+..........................................................................................................
+
+§ 9º-A. O disposto no § 9º não se aplica à Contribuição Social sobre Bens e Serviços - CBS.
+
+................................................................................................. ” (NR)
+
+
 **Palavras-chave:** redução de 60% · redução · créditos · apropriação · utilização · ibs e cbs · higiene pessoal · limpeza
 
 **O que a banca cobra**
@@ -19215,7 +22989,33 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo cont
 
 § 4º O imposto previsto no inciso VI do capu t: (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - será progressivo e terá suas ==alíquotas== fixadas de forma a desestimular a manutenção de propriedades improdutivas; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+II - não incidirá sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que não possua outro imóvel; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+III - será fiscalizado e cobrado pelos Municípios que assim optarem, na forma da lei, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Regulamento)
+
+§ 5º O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, sujeita-se exclusivamente à incidência do imposto de que trata o inciso V do "caput" deste artigo, devido na operação de origem; a alíquota mínima será de um por cento, assegurada a transferência do montante da arrecadação nos seguintes termos: (Vide Emenda Constitucional nº 3, de 1993)
+
+I - trinta por cento para o Estado, o Distrito Federal ou o Território, conforme a origem;
+
+II - setenta por cento para o Município de origem.
+
+§ 6º O imposto previsto no inciso VIII do caput deste artigo: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+I - não incidirá sobre as exportações nem sobre as operações com energia elétrica e com telecomunicações; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+II - incidirá uma única vez sobre o bem ou serviço; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+III - não integrará sua própria base de cálculo; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+IV - integrará a base de cálculo dos tributos previstos nos arts. 155, II, 156, III, 156-A e 195, V; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+V - poderá ter o mesmo fato gerador e base de cálculo de outros tributos; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+VI - terá suas ==alíquotas== fixadas em lei ordinária, podendo ser específicas, por unidade de medida adotada, ou ad valorem ; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+VII - na extração, o imposto será cobrado independentemente da destinação, caso em que a alíquota máxima corresponderá a 1% (um por cento) do valor de mercado do produto. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -19418,7 +23218,49 @@ b) ==leilão judicial==.
 
 § 3º Nas operações de execução continuada ou fracionada, considera-se ocorrido o ==fato gerador== na primeira entre as seguintes ocorrências: (Redação dada pela Lei Complementar nº 227, de 2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - quando se torna exigível a parte da contraprestação correspondente a cada ==pagamento==; ou (Incluído pela Lei Complementar nº 227, de 2026)
+
+II - ==pagamento== da obrigação decorrente do fornecimento. (Incluído pela Lei Complementar nº 227, de 2026)
+
+§ 4º Para fins do disposto no caput deste artigo, caso ocorra ==pagamento==, integral ou parcial, antes do fornecimento:
+
+I - na data de ==pagamento== de cada parcela:
+
+a) serão exigidas antecipações dos tributos, calculadas da seguinte forma:
+
+1. a base de cálculo corresponderá ao valor de cada parcela paga;
+
+2. as alíquotas serão aquelas vigentes na data do ==pagamento== de cada parcela;
+
+2. as alíquotas serão aquelas vigentes e aplicáveis à operação na data da emissão do documento fiscal eletrônico que corresponda ao ==pagamento== ou na data do ==pagamento==, o que ocorrer primeiro; (Redação dada pela Lei Complementar nº 227, de 2026)
+
+b) as antecipações de que trata a alínea “a” deste inciso constarão como débitos na apuração;
+
+II - na data do fornecimento:
+
+a) os valores definitivos dos tributos serão calculados da seguinte forma:
+
+1. a base de cálculo será o valor total da operação, incluindo as parcelas pagas antecipadamente;
+
+2. as alíquotas serão aquelas vigentes na data do fornecimento;
+
+b) caso os valores das antecipações sejam inferiores aos definitivos, as diferenças constarão como débitos na apuração; e
+
+c) caso os valores das antecipações sejam superiores aos definitivos, as diferenças serão apropriadas como créditos na apuração.
+
+c) caso os valores das antecipações sejam superiores aos definitivos, observar-se-ão as regras aplicáveis ao ==pagamento== indevido ou a maior. (Redação dada pela Lei Complementar nº 227, de 2026)
+
+§ 5º Na hipótese do § 4º deste artigo, caso não ocorra o fornecimento a que se refere o ==pagamento==, inclusive em decorrência de distrato, o fornecedor poderá apropriar créditos com base no valor das parcelas das antecipações devolvidas.
+
+§ 5º Na hipótese do § 4º deste artigo, caso não ocorra o fornecimento a que se refere o ==pagamento==, inclusive em decorrência de distrato, observar-se-ão as regras aplicáveis ao cancelamento. (Redação dada pela Lei Complementar nº 227, de 2026)
+
+§ 6º A extinção dos débitos de que trata o § 4º permitirá ao adquirente a apropriação de crédito nos termos dos arts. 47 a 57 desta Lei Complementar. (Incluído pela Lei Complementar nº 227, de 2026)
+
+§ 7º O regulamento estabelecerá hipóteses em que, observado o prazo máximo de 5 (cinco) dias entre o ==pagamento== antecipado e a data do fornecimento, as antecipações de que trata a alínea “a” do inciso I do § 4º deste artigo poderão constar como débitos no período de apuração do fornecimento. (Incluído pela Lei Complementar nº 227, de 2026)
+
+Seção IV
+
+Do Local da Operação
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -19822,7 +23664,7 @@ IV - nos arts. 72, 73 e 74 desta Lei Complementar, em relação à sujeição pa
 
 § 5º No caso de lojas francas, a suspensão de que trata o § 4º deste artigo alcança os bens importados e os bens adquiridos no mercado interno.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 6º No caso de bens admitidos temporariamente no País para utilização econômica, a suspensão do pagamento do ==Imposto Seletivo== será parcial, devendo ser pago proporcionalmente ao tempo de permanência dos bens no País, nos termos do art. 89 desta Lei Complementar.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -20333,7 +24175,67 @@ II - no caso de ==empresa de pequeno porte==, aufira, em cada ano-calendário, =
 
 § 1º-A (Vide Lei Complementar nº 214, de 16/1/2025)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º No caso de início de atividade no próprio ano-calendário, o limite a que se refere o caput deste artigo será proporcional ao número de meses em que a ==microempresa== ou a ==empresa de pequeno porte== houver exercido atividade, inclusive as frações de meses.
+
+§ 3º O enquadramento do empresário ou da sociedade ==simples== ou empresária como ==microempresa== ou ==empresa de pequeno porte== bem como o seu desenquadramento não implicarão alteração, denúncia ou qualquer restrição em relação a contratos por elas anteriormente firmados.
+
+§ 4º Não poderá se beneficiar do tratamento jurídico diferenciado previsto nesta Lei Complementar, incluído o regime de que trata o art. 12 desta Lei Complementar, para nenhum efeito legal, a ==pessoa jurídica==:
+
+I - de cujo capital participe outra ==pessoa jurídica==;
+
+II - que seja filial, sucursal, agência ou representação, no País, de ==pessoa jurídica== com sede no exterior;
+
+III - de cujo capital participe pessoa física que seja inscrita como empresário ou seja sócia de outra empresa que receba tratamento jurídico diferenciado nos termos desta Lei Complementar, desde que a ==receita bruta== global ultrapasse o limite de que trata o inciso II do caput deste artigo;
+
+IV - cujo titular ou sócio participe com mais de 10% (dez por cento) do capital de outra empresa não beneficiada por esta Lei Complementar, desde que a ==receita bruta== global ultrapasse o limite de que trata o inciso II do caput deste artigo;
+
+V - cujo sócio ou titular de fato ou de direito seja administrador ou equiparado de outra ==pessoa jurídica== com fins lucrativos, desde que a ==receita bruta== global ultrapasse o limite de que trata o inciso II do caput; (Inciso com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+VI - constituída sob a forma de cooperativas, salvo as de consumo;
+
+VII - que participe do capital de outra ==pessoa jurídica==;
+
+VIII - que exerça atividade de banco comercial, de investimentos e de desenvolvimento, de caixa econômica, de sociedade de crédito, financiamento e investimento ou de crédito imobiliário, de corretora ou de distribuidora de títulos, valores mobiliários e câmbio, de empresa de arrendamento mercantil, de seguros privados e de capitalização ou de previdência complementar;
+
+IX - resultante ou remanescente de cisão ou qualquer outra forma de desmembramento de ==pessoa jurídica== que tenha ocorrido em um dos 5 (cinco) anos-calendário anteriores;
+
+X - constituída sob a forma de sociedade por ações.
+
+XI - cujos titulares ou sócios guardem, cumulativamente, com o contratante do serviço, relação de pessoalidade, subordinação e habitualidade. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XII - que tenha filial, sucursal, agência ou representação no exterior. (Inciso acrescido pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 5º O disposto nos incisos IV e VII do § 4º deste artigo não se aplica à participação no capital de cooperativas de crédito, bem como em centrais de compras, bolsas de subcontratação, no consórcio referido no art. 50 desta Lei Complementar e na sociedade de propósito específico prevista no art. 56 desta Lei Complementar, e em associações assemelhadas, sociedades de interesse econômico, sociedades de garantia solidária e outros tipos de sociedade, que tenham como objetivo social a defesa exclusiva dos interesses econômicos das microempresas e empresas de pequeno porte.
+
+§ 6º Na hipótese de a ==microempresa== ou ==empresa de pequeno porte== incorrer em alguma das situações previstas nos incisos do § 4º, será excluída do tratamento jurídico diferenciado previsto nesta Lei Complementar, bem como do regime de que trata o art. 12, com efeitos a partir do mês seguinte ao que incorrida a situação impeditiva.
+
+§ 7º Observado o disposto no § 2º deste artigo, no caso de início de atividades, a ==microempresa== que, no ano-calendário, exceder o limite de ==receita bruta== anual previsto no inciso I do caput deste artigo passa, no ano-calendário seguinte, à condição de ==empresa de pequeno porte==.
+
+§ 8º Observado o disposto no § 2º deste artigo, no caso de início de atividades, a ==empresa de pequeno porte== que, no ano-calendário, não ultrapassar o limite de ==receita bruta== anual previsto no inciso I do caput deste artigo passa, no ano-calendário seguinte, à condição de ==microempresa==.
+
+§ 9º A ==empresa de pequeno porte== que, no ano-calendário, exceder o limite de ==receita bruta== anual previsto no inciso II do caput fica excluída, no mês subsequente à ocorrência do excesso, do tratamento jurídico diferenciado previsto nesta Lei Complementar, incluído o regime de que trata o art. 12, para todos os efeitos legais, ressalvado o disposto nos §§ 9º-A, 10 e 12.
+
+§ 9º-A. Os efeitos da ==exclusão== prevista no § 9º dar-se-ão no ano-calendário subsequente se o excesso verificado em relação à ==receita bruta== não for superior a 20% (vinte por cento) do limite referido no inciso II do caput.
+
+§ 10. A ==empresa de pequeno porte== que no decurso do ano-calendário de início de atividade ultrapassar o limite proporcional de ==receita bruta== de que trata o § 2º estará excluída do tratamento jurídico diferenciado previsto nesta Lei Complementar, bem como do regime de que trata o art. 12 desta Lei Complementar, com efeitos retroativos ao início de suas atividades.
+
+§ 11. Na hipótese de o Distrito Federal, os Estados e os respectivos Municípios adotarem um dos limites previstos nos incisos I e II do caput do art. 19 e no art. 20, caso a ==receita bruta== auferida pela empresa durante o ano-calendário de início de atividade ultrapasse 1/12 (um doze avos) do limite estabelecido multiplicado pelo número de meses de funcionamento nesse período, a empresa não poderá recolher o ICMS e o ISS na forma do ==Simples Nacional==, relativos ao estabelecimento localizado na unidade da federação que os houver adotado, com efeitos retroativos ao início de suas atividades. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 12. A ==exclusão== de que trata o § 10 não retroagirá ao início das atividades se o excesso verificado em relação à ==receita bruta== não for superior a 20% (vinte por cento) do respectivo limite referido naquele parágrafo, hipótese em que os efeitos da ==exclusão== dar-se-ão no ano-calendário subsequente.
+
+§ 13. O impedimento de que trata o § 11 não retroagirá ao início das atividades se o excesso verificado em relação à ==receita bruta== não for superior a 20% (vinte por cento) dos respectivos limites referidos naquele parágrafo, hipótese em que os efeitos do impedimento ocorrerão no ano-calendário subsequente. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 14. Para fins de enquadramento como ==microempresa== ou ==empresa de pequeno porte==, poderão ser auferidas receitas no mercado interno até o limite previsto no inciso II do caput ou no § 2º, conforme o caso, e, adicionalmente, receitas decorrentes da exportação de mercadorias ou serviços, inclusive quando realizada por meio de comercial exportadora ou da sociedade de propósito específico prevista no art. 56 desta Lei Complementar, desde que as receitas de exportação também não excedam os referidos limites de ==receita bruta== anual. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 15. Na hipótese do § 14, para fins de determinação da alíquota de que trata o § 1º do art. 18, da base de cálculo prevista em seu § 3º e das majorações de alíquotas previstas em seus §§ 16, 16-A, 17 e 17-A, serão consideradas separadamente as receitas brutas auferidas no mercado interno e aquelas decorrentes da exportação. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 16. O disposto neste artigo será regulamentado por resolução do CGSN. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 17. (VETADO na Lei Complementar nº 155, de 27/10/2016)
+
+§ 18. (VETADO na Lei Complementar nº 155, de 27/10/2016)
+
+§ 19. Para fins do disposto nesta Lei Complementar, devem ser consideradas todas as atividades econômicas exercidas, as receitas brutas auferidas e os débitos tributários das entidades de que trata o caput e o art. 18-A, ainda que em inscrições cadastrais distintas ou na qualidade de contribuinte individual, em um mesmo ano-calendário. (Parágrafo acrescido pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -20375,7 +24277,43 @@ II - Fórum Permanente das Microempresas e Empresas de Pequeno Porte, com a part
 
 III - Comitê para Integração das Administrações Tributárias e Gestão da Rede Nacional para Simplificação do Registro e da Legalização de Empresas e Negócios - CGSIM, vinculado ao Ministério da Fazenda, composto por representantes da União, Estados, Municípios e Distrito Federal e demais órgãos de apoio e de registro, na forma definida pelo Poder Executivo, para tratar dos atos cadastrais tributários e do processo de registro e de legalização de empresários e de pessoas jurídicas. (Inciso com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 1º Os Comitês de que tratam os incisos I e III do caput deste artigo serão presididos e coordenados por representantes da União.
+
+§ 2º Os representantes dos Estados e do Distrito Federal nos Comitês referidos nos incisos I e III do caput deste artigo serão indicados pelo Conselho Nacional de Política Fazendária - CONFAZ e os dos Municípios serão indicados, um pela entidade representativa das Secretarias de Finanças das Capitais e outro pelas entidades de representação nacional dos Municípios brasileiros.
+
+§ 3º As entidades de representação referidas no inciso III do caput e no § 2º deste artigo serão aquelas regularmente constituídas há pelo menos 1 (um) ano antes da publicação desta Lei Complementar.
+
+§ 4º Os comitês de que tratam os incisos I e III do caput deste artigo elaborarão seus regimentos internos mediante resolução, observado, quanto ao CGSN, o disposto nos §§ 4º-A e 4º-B deste artigo. (Parágrafo com redação dada pela Lei Complementar nº 188, de 31/12/2021)
+
+§ 4º-A. O quórum mínimo para a realização das reuniões do CGSN será de ¾ (três quartos) dos membros, dos quais um deles será necessariamente o Presidente ou seu substituto. (Parágrafo acrescido pela Lei Complementar nº 188, de 31/12/2021, e com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 4º-B. As deliberações do CGSN serão tomadas por 3/4 (três quartos) dos componentes presentes às reuniões, presenciais ou virtuais, ressalvadas as decisões que determinem a ==exclusão== de ocupações autorizadas a atuar na qualidade de Microempreendedor Individual (MEI), quando a deliberação deverá ser unânime. (Parágrafo acrescido pela Lei Complementar nº 188, de 31/12/2021)
+
+§ 5º O Fórum referido no inciso II do caput deste artigo tem por finalidade orientar e assessorar a formulação e coordenação da política nacional de desenvolvimento das microempresas e empresas de pequeno porte, bem como acompanhar e avaliar a sua implantação, sendo presidido e coordenado pela Secretaria da Micro e Pequena Empresa da Presidência da República. (Parágrafo com redação dada pela Lei nº 12.792, de 28/3/2013)
+
+§ 6º Ao Comitê de que trata o inciso I do caput deste artigo compete regulamentar a opção, ==exclusão==, tributação, fiscalização, arrecadação, cobrança, dívida ativa, recolhimento e demais itens relativos ao regime de que trata o art. 12 desta Lei Complementar, observadas as demais disposições desta Lei Complementar.
+
+§ 7º Ao Comitê de que trata o inciso III do caput deste artigo compete, na forma da lei, regulamentar a inscrição, cadastro, abertura, alvará, arquivamento, licenças, permissão, autorização, registros e demais itens relativos à abertura, legalização e funcionamento de empresários e de pessoas jurídicas de qualquer porte, atividade econômica ou composição societária.
+
+§ 8º Os membros do CGSN e do CGSIM serão designados pelo Ministro de Estado da Fazenda, mediante indicação dos órgãos e entidades vinculados. (Parágrafo com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 8º-A. Dos membros da União que compõem o CGSN, 3 (três) serão representantes da Secretaria Especial da Receita Federal do Brasil e 1 (um) do Ministério do Empreendedorismo, da ==Microempresa== e da ==Empresa de Pequeno Porte== ou do órgão que vier a substituí-lo. (Parágrafo acrescido pela Lei Complementar nº 188, de 31/12/2021, e com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 8º-B. A vaga das confederações nacionais de representação do segmento de microempresas e empresas de pequeno porte no comitê de que trata o inciso I do caput deste artigo será ocupada em regime de rodízio anual entre as confederações. (Parágrafo acrescido pela Lei Complementar nº 188, de 31/12/2021)
+
+§ 9º O CGSN poderá determinar, com relação à ==microempresa== e à ==empresa de pequeno porte== optante pelo ==Simples Nacional==, a forma, a periodicidade e o prazo:
+
+I - de entrega à Secretaria da Receita Federal do Brasil - RFB de uma única declaração com dados relacionados a fatos geradores, base de cálculo e valores da contribuição para a Seguridade Social devida sobre a remuneração do trabalho, inclusive a descontada dos trabalhadores a serviço da empresa, do Fundo de Garantia do Tempo de Serviço - FGTS e outras informações de interesse do Ministério do Trabalho e Emprego - MTE, do Instituto Nacional do Seguro Social - INSS e do Conselho Curador do FGTS, observado o disposto no § 7º deste artigo; e
+
+II - do recolhimento das contribuições descritas no inciso I e do FGTS. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 10. O recolhimento de que trata o inciso II do § 9º deste artigo poderá se dar de forma unificada relativamente aos tributos apurados na forma do ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 11. A entrega da declaração de que trata o inciso I do § 9º substituirá, na forma regulamentada pelo CGSN, a obrigatoriedade de entrega de todas as informações, formulários e declarações a que estão sujeitas as demais empresas ou equiparados que contratam trabalhadores, inclusive relativamente ao recolhimento do FGTS, à Relação Anual de Informações Sociais e ao Cadastro Geral de Empregados e Desempregados. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 12. Na hipótese de recolhimento do FGTS na forma do inciso II do § 9º deste artigo, deve-se assegurar a transferência dos recursos e dos elementos identificadores do recolhimento ao gestor desse fundo para crédito na conta vinculada do trabalhador. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 13. O documento de que trata o inciso I do § 9º tem caráter declaratório, constituindo instrumento hábil e suficiente para a exigência dos tributos, contribuições e dos débitos fundiários que não tenham sido recolhidos resultantes das informações nele prestadas. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
 
 
 > **Como já foi cobrado — CEBRASPE / 2022**
@@ -20425,7 +24363,21 @@ a) até o último dia útil do mês subsequente à ultrapassagem em mais de 20% 
 
 b) até o último dia útil do mês de janeiro do ano-calendário subsequente, na hipótese de não ter ultrapassado em mais de 20% (vinte por cento) o limite de ==receita bruta== previsto no inciso II do caput do art. 3º.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º A comunicação de que trata o caput deste artigo dar-se-á na forma a ser estabelecida pelo Comitê Gestor.
+
+§ 3º A alteração de dados no CNPJ, informada pela ME ou EPP à Secretaria da Receita Federal do Brasil, equivalerá à comunicação obrigatória de ==exclusão== do ==Simples Nacional== nas seguintes hipóteses:
+
+I - alteração de natureza jurídica para Sociedade Anônima, Sociedade Empresária em Comandita por Ações, Sociedade em Conta de Participação ou Estabelecimento, no Brasil, de Sociedade Estrangeira;
+
+II - inclusão de atividade econômica vedada à opção pelo ==Simples Nacional==;
+
+III - inclusão de sócio ==pessoa jurídica==;
+
+IV - inclusão de sócio domiciliado no exterior;
+
+V - cisão parcial; ou
+
+VI - extinção da empresa.
 
 
 > **Como já foi cobrado — FGV / 2023**
@@ -20475,7 +24427,291 @@ III - PD: parcela a deduzir constante dos Anexos I a V desta Lei Complementar, (
 
 § 1º-B. Os percentuais efetivos de cada tributo serão calculados a partir da alíquota efetiva, multiplicada pelo percentual de repartição constante dos Anexos I a V desta Lei Complementar, observando-se que:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - o percentual efetivo máximo destinado ao ISS será de 5% (cinco por cento), transferindo-se eventual diferença, de forma proporcional, aos tributos federais da mesma faixa de ==receita bruta== anual; (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+II - eventual diferença centesimal entre o total dos percentuais e a alíquota efetiva será transferida para o tributo com maior percentual de repartição na respectiva faixa de ==receita bruta==. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 1º-C. Na hipótese de transformação, extinção, fusão ou sucessão dos tributos referidos nos incisos IV e V do art. 13, serão mantidas as alíquotas nominais e efetivas previstas neste artigo e nos Anexos I a V desta Lei Complementar, e lei ordinária disporá sobre a repartição dos valores arrecadados para os tributos federais, sem alteração no total dos percentuais de repartição a eles devidos, e mantidos os percentuais de repartição destinados ao ICMS e ao ISS. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 2º Em caso de início de atividade, os valores de ==receita bruta== acumulada constantes dos Anexos I a V desta Lei Complementar devem ser proporcionalizados ao número de meses de atividade no período. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 3º Sobre a ==receita bruta== auferida no mês incidirá a alíquota efetiva determinada na forma do caput e dos §§ 1º, 1º-A e 2º deste artigo, podendo tal incidência se dar, à opção do contribuinte, na forma regulamentada pelo Comitê Gestor, sobre a receita recebida no mês, sendo essa opção irretratável para todo o ano-calendário. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 4º O contribuinte deverá considerar, destacadamente, para fim de pagamento, as receitas decorrentes da: (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 227, de 13/1/2026)
+
+I - revenda de mercadorias, que serão tributadas na forma do Anexo I desta Lei Complementar; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+II - venda de mercadorias industrializadas pelo contribuinte, que serão tributadas na forma do Anexo II desta Lei Complementar; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+III - prestação de serviços de que trata o § 5º-B deste artigo e dos serviços vinculados à locação de bens imóveis e corretagem de imóveis desde que observado o disposto no inciso XV do art. 17, que serão tributados na forma do Anexo III desta Lei Complementar; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+IV - prestação de serviços de que tratam os §§ 5º-C a 5º-F e 5º-I deste artigo, que serão tributadas na forma prevista naqueles parágrafos; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+V - locação de bens móveis, que serão tributadas na forma do Anexo III desta Lei Complementar, deduzida a parcela correspondente ao ISS; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+VI - atividade com incidência simultânea de IPI e de ISS, que serão tributadas na forma do Anexo II desta Lei Complementar, deduzida a parcela correspondente ao ICMS e acrescida a parcela correspondente ao ISS prevista no Anexo III desta Lei Complementar; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 227, de 13/1/2026)
+
+VII - comercialização de medicamentos e produtos magistrais produzidos por manipulação de fórmulas:
+
+a) sob encomenda para entrega posterior ao adquirente, em caráter pessoal, mediante prescrições de profissionais habilitados ou indicação pelo farmacêutico, produzidos no próprio estabelecimento após o atendimento inicial, que serão tributadas na forma do Anexo III desta Lei Complementar;
+
+b) nos demais casos, quando serão tributadas na forma do Anexo I desta Lei Complementar. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+VIII – (Vide Lei Complementar nº 227, de 13/1/2026)
+
+IX - (Vide Lei Complementar nº 227, de 13/1/2026)
+
+§ 4º-A. O contribuinte deverá segregar, também, as receitas:
+
+I - decorrentes de operações ou prestações sujeitas à tributação concentrada em uma única etapa (monofásica), bem como, em relação ao ICMS, que o imposto já tenha sido recolhido por substituto tributário ou por antecipação tributária com encerramento de tributação; (Vide Lei Complementar nº 214, de 16/1/2025)
+
+II - sobre as quais houve retenção de ISS na forma do § 6º deste artigo e § 4º do art. 21 desta Lei Complementar, ou, na hipótese do § 22-A deste artigo, seja devido em valor fixo ao respectivo município;
+
+III - sujeitas à tributação em valor fixo ou que tenham sido objeto de isenção ou redução de ISS ou de ICMS na forma prevista nesta Lei Complementar;
+
+IV - decorrentes da exportação para o exterior, inclusive as vendas realizadas por meio de comercial exportadora ou da sociedade de propósito específico prevista no art. 56 desta Lei Complementar;
+
+V - sobre as quais o ISS seja devido a Município diverso do estabelecimento prestador, quando será recolhido no ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 5º As atividades industriais serão tributadas na forma do Anexo II desta Lei Complementar. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+VI - (REVOGADO)
+
+VII - (REVOGADO)
+
+§ 5º-A (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 5º-B. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, serão tributadas na forma do Anexo III desta Lei Complementar as seguintes atividades de prestação de serviços:
+
+I - creche, pré-escola e estabelecimento de ensino fundamental, escolas técnicas, profissionais e de ensino médio, de línguas estrangeiras, de artes, cursos técnicos de pilotagem, preparatórios para concursos, gerenciais e escolas livres, exceto as previstas nos incisos II e III do § 5º-D deste artigo;
+
+II - agência terceirizada de correios;
+
+III - agência de viagem e turismo;
+
+IV - centro de formação de condutores de veículos automotores de transporte terrestre de passageiros e de carga;
+
+V - agência lotérica;
+
+VI - (REVOGADO)
+
+VII - (REVOGADO)
+
+VIII - (REVOGADO)
+
+IX - serviços de instalação, de reparos e de manutenção em geral, bem como de usinagem, solda, tratamento e revestimento em metais;
+
+X - (REVOGADO)
+
+XI - (REVOGADO)
+
+XII - (REVOGADO)
+
+XIII - transporte municipal de passageiros;
+
+XIV - escritórios de serviços contábeis, observado o disposto nos §§ 22-B e 22-C deste artigo;
+
+XV - produções cinematográficas, audiovisuais, artísticas e culturais, sua exibição ou apresentação, inclusive no caso de música, literatura, artes cênicas, artes visuais, cinematográficas e audiovisuais.
+
+XVI - fisioterapia; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XVII - corretagem de seguros. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XVIII - arquitetura e urbanismo; (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+XIX - medicina, inclusive laboratorial, e enfermagem; (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+XX - odontologia e prótese dentária; (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+XXI - psicologia, psicanálise, terapia ocupacional, acupuntura, podologia, fonoaudiologia, clínicas de nutrição e de vacinação e bancos de leite. (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-C Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as atividades de prestação de serviços seguintes serão tributadas na forma do Anexo IV desta Lei Complementar, hipótese em que não estará incluída no ==Simples Nacional== a contribuição prevista no inciso VI do caput do art. 13 desta Lei Complementar, devendo ela ser recolhida segundo a legislação prevista para os demais contribuintes ou responsáveis:
+
+I - construção de imóveis e obras de engenharia em geral, inclusive sob a forma de subempreitada, execução de projetos e serviços de paisagismo, bem como decoração de interiores;
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+VI - serviço de vigilância, limpeza ou conservação.
+
+VII - serviços advocatícios. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 5º-D. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as seguintes atividades de prestação de serviços serão tributadas na forma do Anexo III desta Lei Complementar: (“Caput” do parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+I - administração e locação de imóveis de terceiros; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+II - academias de dança, de capoeira, de ioga e de artes marciais;
+
+III - academias de atividades físicas, desportivas, de natação e escolas de esportes;
+
+IV - elaboração de programas de computadores, inclusive jogos eletrônicos, desde que desenvolvidos em estabelecimento do optante;
+
+V - licenciamento ou cessão de direito de uso de programas de computação;
+
+VI - planejamento, confecção, manutenção e atualização de páginas eletrônicas, desde que realizados em estabelecimento do optante;
+
+VII - (REVOGADO)
+
+VIII - (REVOGADO)
+
+IX - empresas montadoras de estandes para feiras;
+
+X - (REVOGADO)
+
+XI - (REVOGADO)
+
+XII - laboratórios de análises clínicas ou de patologia clínica;
+
+XIII - serviços de tomografia, diagnósticos médicos por imagem, registros gráficos e métodos óticos, bem como ressonância magnética;
+
+XIV - serviços de prótese em geral.
+
+§ 5º-E. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as atividades de prestação de serviços de comunicação e de transportes interestadual e intermunicipal de cargas, e de transportes autorizados no inciso VI do caput do art. 17, inclusive na modalidade fluvial, serão tributadas na forma do Anexo III, deduzida a parcela correspondente ao ISS e acrescida a parcela correspondente ao ICMS prevista no Anexo I. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 5º-F. As atividades de prestação de serviços referidas no § 2º do art. 17 desta Lei Complementar serão tributadas na forma do Anexo III desta Lei Complementar, salvo se, para alguma dessas atividades, houver previsão expressa de tributação na forma dos Anexos IV ou V desta Lei Complementar. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-G. (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 5º-H. A vedação de que trata o inciso XII do caput do art. 17 desta Lei Complementar não se aplica às atividades referidas no § 5º-C deste artigo.
+
+§ 5º-I. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as seguintes atividades de prestação de serviços serão tributadas na forma do Anexo V desta Lei Complementar: (“Caput” do parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+I - (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014 e revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+II - medicina veterinária; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+III - (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014 e revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+IV - (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014 e revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+V - serviços de comissaria, de despachantes, de tradução e de interpretação; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+VI - engenharia, medição, cartografia, topografia, geologia, geodésia, testes, suporte e análises técnicas e tecnológicas, pesquisa, design, desenho e agronomia; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014, com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+VII - representação comercial e demais atividades de intermediação de negócios e serviços de terceiros; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+VIII - perícia, leilão e avaliação; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+IX - auditoria, economia, consultoria, gestão, organização, controle e administração; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+X - jornalismo e publicidade; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XI - agenciamento, exceto de mão de obra; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XII - outras atividades do setor de serviços que tenham por finalidade a prestação de serviços decorrentes do exercício de atividade intelectual, de natureza técnica, científica, desportiva, artística ou cultural, que constitua profissão regulamentada ou não, desde que não sujeitas à tributação na forma dos Anexos III, IV ou V desta Lei Complementar. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014, com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-J. As atividades de prestação de serviços a que se refere o § 5º-I serão tributadas na forma do Anexo III desta Lei Complementar caso a razão entre a folha de salários e a ==receita bruta== da ==pessoa jurídica== seja igual ou superior a 28% (vinte e oito por cento). (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-K. Para o cálculo da razão a que se referem os §§ 5º-J e 5º-M, serão considerados, respectivamente, os montantes pagos e auferidos nos doze meses anteriores ao período de apuração para fins de enquadramento no regime tributário do ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 5º-L. (VETADO na Lei Complementar nº 155, de 27/10/2016)
+
+§ 5º-M. Quando a relação entre a folha de salários e a ==receita bruta== da ==microempresa== ou da ==empresa de pequeno porte== for inferior a 28% (vinte e oito por cento), serão tributadas na forma do Anexo V desta Lei Complementar as atividades previstas:
+
+I - nos incisos XVI, XVIII, XIX, XX e XXI do § 5º-B deste artigo;
+
+II - no § 5º-D deste artigo. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 6º No caso dos serviços previstos no § 2º do art. 6º da Lei Complementar nº 116, de 31 de julho de 2003, prestados pelas microempresas e pelas empresas de pequeno porte, o tomador do serviço deverá reter o montante correspondente na forma da legislação do município onde estiver localizado, observado o disposto no § 4º do art. 21 desta Lei Complementar.
+
+§ 7º A sociedade de propósito específico de que trata o art. 56 desta Lei Complementar que houver adquirido mercadorias de ==microempresa== ou ==empresa de pequeno porte== que seja sua sócia, bem como a empresa comercial exportadora que houver adquirido mercadorias ou serviços de empresa optante pelo ==Simples Nacional==, com o fim específico de exportação para o exterior, que, no prazo de 180 (cento e oitenta) dias, contado da data da emissão da nota fiscal pela vendedora, não comprovar o seu embarque para o exterior ficará sujeita ao pagamento de todos os impostos e contribuições que deixaram de ser pagos pela empresa vendedora, acrescidos de juros de mora e multa, de mora ou de ofício, calculados na forma da legislação relativa à cobrança do tributo não pago, aplicável à sociedade de propósito específico ou à própria comercial exportadora. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 8º Para efeito do disposto no § 7º deste artigo, considera-se vencido o prazo para o pagamento na data em que a empresa vendedora deveria fazê-lo, caso a venda houvesse sido efetuada para o mercado interno.
+
+§ 9º Relativamente à contribuição patronal previdenciária, devida pela vendedora, a sociedade de propósito específico de que trata o art. 56 desta Lei Complementar ou a comercial exportadora deverão recolher, no prazo previsto no § 8º deste artigo, o valor correspondente a 11% (onze por cento) do valor das mercadorias não exportadas nos termos do § 7º deste artigo.
+
+§ 10. Na hipótese do § 7º deste artigo, a sociedade de propósito específico de que trata o art. 56 desta Lei Complementar ou a empresa comercial exportadora não poderão deduzir do montante devido qualquer valor a título de crédito de Imposto sobre Produtos Industrializados - IPI da Contribuição para o PIS/PASEP ou da COFINS, decorrente da aquisição das mercadorias e serviços objeto da incidência. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 11. Na hipótese do § 7º deste artigo, a sociedade de propósito específico ou a empresa comercial exportadora deverão pagar, também, os impostos e contribuições devidos nas vendas para o mercado interno, caso, por qualquer forma, tenham alienado ou utilizado as mercadorias.
+
+§ 12. Na apuração do montante devido no mês relativo a cada tributo, para o contribuinte que apure receitas mencionadas nos incisos I a III e V do § 4º-A deste artigo, serão consideradas as reduções relativas aos tributos já recolhidos, ou sobre os quais tenha havido tributação monofásica, isenção, redução ou, no caso do ISS, que o valor tenha sido objeto de retenção ou seja devido diretamente ao Município. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 13. Para efeito de determinação da redução de que trata o § 12 deste artigo, as receitas serão discriminadas em comerciais, industriais ou de prestação de serviços, na forma dos Anexos I, II, III, IV e V desta Lei Complementar. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 14. A redução no montante a ser recolhido no ==Simples Nacional== relativo aos valores das receitas decorrentes da exportação de que trata o inciso IV do § 4º-A deste artigo corresponderá tão somente às alíquotas efetivas relativas à Cofins, à Contribuição para o PIS/Pasep, ao IPI, ao ICMS e ao ISS, apuradas com base nos Anexos I a V desta Lei Complementar. (“Caput’ do parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+I - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+II - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 14-A (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 15. Será disponibilizado sistema eletrônico para realização do cálculo simplificado do valor mensal devido referente ao ==Simples Nacional==.
+
+§ 15-A. As informações prestadas no sistema eletrônico de cálculo de que trata o § 15:
+
+I - têm caráter declaratório, constituindo confissão de dívida e instrumento hábil e suficiente para a exigência dos tributos e contribuições que não tenham sido recolhidos resultantes das informações nele prestadas; e
+
+II - deverão ser fornecidas à Secretaria da Receita Federal do Brasil até o vencimento do prazo para pagamento dos tributos devidos no ==Simples Nacional== em cada mês, relativamente aos fatos geradores ocorridos no mês anterior. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 16. Na hipótese do § 12 do art. 3º, a parcela de ==receita bruta== que exceder o montante determinado no § 10 daquele artigo estará sujeita às alíquotas máximas previstas nos Anexos I a V desta Lei Complementar, proporcionalmente, conforme o caso. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 16-A. O disposto no § 16 aplica-se, ainda, às hipóteses de que trata o § 9º do art. 3º, a partir do mês em que ocorrer o excesso do limite da ==receita bruta== anual e até o mês anterior aos efeitos da ==exclusão==.
+
+§ 17. Na hipótese do § 13 do art. 3º, a parcela de ==receita bruta== que exceder os montantes determinados no § 11 daquele artigo estará sujeita, em relação aos percentuais aplicáveis ao ICMS e ao ISS, às alíquotas máximas correspondentes a essas faixas previstas nos Anexos I a V desta Lei Complementar, proporcionalmente, conforme o caso. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 17-A. O disposto no § 17 aplica-se, ainda, à hipótese de que trata o § 1º do art. 20, a partir do mês em que ocorrer o excesso do limite da ==receita bruta== anual e até o mês anterior aos efeitos do impedimento. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 17-B (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 17-C (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 18. Os Estados, o Distrito Federal e os Municípios, no âmbito das respectivas competências, poderão estabelecer, na forma definida pelo Comitê Gestor, independentemente da ==receita bruta== recebida no mês pelo contribuinte, valores fixos mensais para o recolhimento do ICMS e do ISS devido por ==microempresa== que aufira ==receita bruta==, no ano-calendário anterior, de até o limite máximo previsto na segunda faixa de receitas brutas anuais constantes dos Anexos I a VI, ficando a microempresa sujeita a esses valores durante todo o ano-calendário, ressalvado o disposto no § 18-A. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 18-A. A ==microempresa== que, no ano-calendário, exceder o limite de ==receita bruta== previsto no § 18 fica impedida de recolher o ICMS ou o ISS pela sistemática de valor fixo, a partir do mês subsequente à ocorrência do excesso, sujeitando-se à apuração desses tributos na forma das demais empresas optantes pelo ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 19. Os valores estabelecidos no § 18 deste artigo não poderão exceder a 50% (cinquenta por cento) do maior recolhimento possível do tributo para a faixa de enquadramento prevista na tabela do caput deste artigo, respeitados os acréscimos decorrentes do tipo de atividade da empresa estabelecidos no § 5º deste artigo.
+
+§ 20. Na hipótese em que o Estado, o Município ou o Distrito Federal concedam isenção ou redução do ICMS ou do ISS devido por ==microempresa== ou ==empresa de pequeno porte==, ou ainda determine recolhimento de valor fixo para esses tributos, na forma do § 18 deste artigo, será realizada redução proporcional ou ajuste do valor a ser recolhido, na forma definida em resolução do Comitê Gestor.
+
+§ 20-A. A concessão dos benefícios de que trata o § 20 deste artigo poderá ser realizada:
+
+I - mediante deliberação exclusiva e unilateral do Estado, do Distrito Federal ou do Município concedente;
+
+II - de modo diferenciado para cada ramo de atividade.
+
+§ 20-B. A União, os Estados e o Distrito Federal poderão, em lei específica destinada à ME ou EPP optante pelo ==Simples Nacional==, estabelecer isenção ou redução de COFINS, Contribuição para o PIS/PASEP e ICMS para produtos da cesta básica, discriminando a abrangência da sua concessão. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 21. O valor a ser recolhido na forma do disposto no § 20 deste artigo, exclusivamente na hipótese de isenção, não integrará o montante a ser partilhado com o respectivo Município, Estado ou Distrito Federal.
+
+§ 22. (REVOGADO)
+
+§ 22-A. A atividade constante do inciso XIV do § 5º-B deste artigo recolherá o ISS em valor fixo, na forma da legislação municipal. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 22-B. Os escritórios de serviços contábeis, individualmente ou por meio de suas entidades representativas de classe, deverão:
+
+I - promover atendimento gratuito relativo à inscrição, à opção de que trata o art. 18-A desta Lei Complementar e à primeira declaração anual simplificada da ==microempresa== individual, podendo, para tanto, por meio de suas entidades representativas de classe, firmar convênios e acordos com a União, os Estados, o Distrito Federal e os Municípios, por intermédio dos seus órgãos vinculados;
+
+II - fornecer, na forma estabelecida pelo Comitê Gestor, resultados de pesquisas quantitativas e qualitativas relativas às microempresas e empresas de pequeno porte optantes pelo ==Simples Nacional== por eles atendidas;
+
+III - promover eventos de orientação fiscal, contábil e tributária para as microempresas e empresas de pequeno porte optantes pelo ==Simples Nacional== por eles atendidas.
+
+§ 22-C. Na hipótese de descumprimento das obrigações de que trata o § 22-B deste artigo, o escritório será excluído do ==Simples Nacional==, com efeitos a partir do mês subsequente ao do descumprimento, na forma regulamentada pelo Comitê Gestor.
+
+§ 23. Da base de cálculo do ISS será abatido o material fornecido pelo prestador dos serviços previstos nos itens 7.02 e 7.05 da lista de serviços anexa à Lei Complementar nº 116, de 31 de julho de 2003. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 24. Para efeito de aplicação do § 5º-K, considera-se folha de salários, incluídos encargos, o montante pago, nos doze meses anteriores ao período de apuração, a título de remunerações a pessoas físicas decorrentes do trabalho, acrescido do montante efetivamente recolhido a título de contribuição patronal previdenciária e FGTS, incluídas as retiradas de pró-labore. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 25. Para efeito do disposto no § 24 deste artigo, deverão ser consideradas tão somente as remunerações informadas na forma prevista no inciso IV do caput do art. 32 da Lei nº 8.212, de 24 de julho de 1991.
+
+§ 26. Não são considerados, para efeito do disposto no § 24, valores pagos a título de aluguéis e de distribuição de lucros, observado o disposto no § 1º do art. 14.
+
+§ 27. (VETADO na Lei Complementar nº 155, de 27/10/2016)
 
 
 > **Como já foi cobrado — FGV / 2022**
@@ -20535,7 +24771,93 @@ IX - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementa
 
 X - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 1º O recolhimento na forma deste artigo não exclui a incidência dos seguintes impostos ou contribuições, devidos na qualidade de contribuinte ou responsável, em relação aos quais será observada a legislação aplicável às demais pessoas jurídicas:
+
+I - Imposto sobre Operações de Crédito, Câmbio e Seguro, ou Relativas a Títulos ou Valores Mobiliários - IOF;
+
+II - Imposto sobre a Importação de Produtos Estrangeiros - II;
+
+III - Imposto sobre a Exportação, para o Exterior, de Produtos Nacionais ou Nacionalizados - IE;
+
+IV - Imposto sobre a Propriedade Territorial Rural - ITR;
+
+V - Imposto de Renda, relativo aos rendimentos ou ganhos líquidos auferidos em aplicações de renda fixa ou variável;
+
+VI - Imposto de Renda relativo aos ganhos de capital auferidos na alienação de bens do ativo permanente;
+
+VII - (Revogado pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+VIII - Contribuição para o Fundo de Garantia do Tempo de Serviço - FGTS;
+
+IX - Contribuição para manutenção da Seguridade Social, relativa ao trabalhador;
+
+X - Contribuição para a Seguridade Social, relativa à pessoa do empresário, na qualidade de contribuinte individual;
+
+XI - Imposto de Renda relativo aos pagamentos ou créditos efetuados pela ==pessoa jurídica== a pessoas físicas;
+
+XII - Contribuição para o PIS/PASEP, COFINS e IPI incidentes na importação de bens e serviços;
+
+XII-A (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+XII-B (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+XIII - ICMS devido: (Vide Lei Complementar nº 214, de 16/1/2025)
+
+a) nas operações sujeitas ao regime de substituição tributária, tributação concentrada em uma única etapa (monofásica) e sujeitas ao regime de antecipação do recolhimento do imposto com encerramento de tributação, envolvendo combustíveis e lubrificantes; energia elétrica; cigarros e outros produtos derivados do fumo; bebidas; óleos e azeites vegetais comestíveis; farinha de trigo e misturas de farinha de trigo; massas alimentícias; açúcares; produtos lácteos; carnes e suas preparações; preparações à base de cereais; chocolates; produtos de padaria e da indústria de bolachas e biscoitos; sorvetes e preparados para fabricação de sorvetes em máquinas; cafés e mates, seus extratos, essências e concentrados; preparações para molhos e molhos preparados; preparações de produtos vegetais; rações para animais domésticos; veículos automotivos e automotores, suas peças, componentes e acessórios; pneumáticos; câmaras de ar e protetores de borracha; medicamentos e outros produtos farmacêuticos para uso humano ou veterinário; cosméticos; produtos de perfumaria e de higiene pessoal; papéis; plásticos; canetas e malas; cimentos; cal e argamassas; produtos cerâmicos; vidros; obras de metal e plástico para construção; telhas e caixas d'água; tintas e vernizes; produtos eletrônicos, eletroeletrônicos e eletrodomésticos; fios; cabos e outros condutores; transformadores elétricos e reatores; disjuntores; interruptores e tomadas; isoladores; para-raios e lâmpadas; máquinas e aparelhos de ar-condicionado; centrifugadores de uso doméstico; aparelhos e instrumentos de pesagem de uso doméstico; extintores; aparelhos ou máquinas de barbear; máquinas de cortar o cabelo ou de tosquiar; aparelhos de depilar, com motor elétrico incorporado; aquecedores elétricos de água para uso doméstico e termômetros; ferramentas; álcool etílico; sabões em pó e líquidos para roupas; detergentes; alvejantes; esponjas; palhas de aço e amaciantes de roupas; venda de mercadorias pelo sistema porta a porta; nas operações sujeitas ao regime de substituição tributária pelas operações anteriores; e nas prestações de serviços sujeitas aos regimes de substituição tributária e de antecipação de recolhimento do imposto com encerramento de tributação; (Alínea com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação)
+
+b) por terceiro, a que o contribuinte se ache obrigado, por força da legislação estadual ou distrital vigente;
+
+c) na entrada, no território do Estado ou do Distrito Federal, de petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, bem como energia elétrica, quando não destinados à comercialização ou industrialização;
+
+d) por ocasião do desembaraço aduaneiro;
+
+e) na aquisição ou manutenção em estoque de mercadoria desacobertada de documento fiscal;
+
+f) na operação ou prestação desacobertada de documento fiscal;
+
+g) nas operações com bens ou mercadorias sujeitas ao regime de antecipação do recolhimento do imposto, nas aquisições em outros Estados e Distrito Federal:
+
+1. com encerramento da tributação, observado o disposto no inciso IV do § 4º do art. 18 desta Lei Complementar;
+
+2. sem encerramento da tributação, hipótese em que será cobrada a diferença entre a alíquota interna e a interestadual, sendo vedada a agregação de qualquer valor;
+
+h) nas aquisições em outros Estados e no Distrito Federal de bens ou mercadorias, não sujeitas ao regime de antecipação do recolhimento do imposto, relativo à diferença entre a alíquota interna e a interestadual;
+
+XIV - ISS devido: (Vide Lei Complementar nº 214, de 16/1/2025)
+
+a) em relação aos serviços sujeitos à substituição tributária ou retenção na fonte;
+
+b) na importação de serviços;
+
+XIV-A (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+XV - demais tributos de competência da União, dos Estados, do Distrito Federal ou dos Municípios, não relacionados nos incisos anteriores.
+
+§ 1º-A Os valores repassados aos profissionais de que trata a Lei nº 12.592, de 18 de janeiro de 2012, contratados por meio de parceria, nos termos da legislação civil, não integrarão a ==receita bruta== da empresa contratante para fins de tributação, cabendo ao contratante a retenção e o recolhimento dos tributos devidos pelo contratado. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 2º Observada a legislação aplicável, a incidência do imposto de renda na fonte, na hipótese do inciso V do § 1º deste artigo, será definitiva.
+
+§ 3º As microempresas e empresas de pequeno porte optantes pelo ==Simples Nacional== ficam dispensadas do pagamento das demais contribuições instituídas pela União, inclusive as contribuições para as entidades privadas de serviço social e de formação profissional vinculadas ao sistema sindical, de que trata o art. 240 da Constituição Federal, e demais entidades de serviço social autônomo.
+
+§ 4º (VETADO).
+
+§ 5º A diferença entre a alíquota interna e a interestadual de que tratam as alíneas g e h do inciso XIII do § 1º deste artigo será calculada tomando-se por base as alíquotas aplicáveis às pessoas jurídicas não optantes pelo ==Simples Nacional==.
+
+§ 6º O Comitê Gestor do ==Simples Nacional==:
+
+I - disciplinará a forma e as condições em que será atribuída à ==microempresa== ou ==empresa de pequeno porte== optante pelo ==Simples Nacional== a qualidade de substituta tributária; e
+
+II - poderá disciplinar a forma e as condições em que será estabelecido o regime de antecipação do ICMS previsto na alínea g do inciso XIII do § 1º deste artigo. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 7º O disposto na alínea a do inciso XIII do § 1º será disciplinado por convênio celebrado pelos Estados e pelo Distrito Federal, ouvidos o CGSN e os representantes dos segmentos econômicos envolvidos. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação)
+
+§ 8º Em relação às bebidas não alcóolicas, massas alimentícias, produtos lácteos, carnes e suas preparações, preparações à base de cereais, chocolates, produtos de padaria e da indústria de bolachas e biscoitos, preparações para molhos e molhos preparados, preparações de produtos vegetais, telhas e outros produtos cerâmicos para construção e detergentes, aplica-se o disposto na alínea a do inciso XIII do § 1º aos fabricados em escala industrial relevante em cada segmento, observado o disposto no § 7º. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação)
+
+§ 9º (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+§ 10. (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+§ 11. (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
 
 
 > **Como já foi cobrado — CEBRASPE / 2024**
@@ -20569,7 +24891,39 @@ X - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar
 
 > **Pegadinha provável:** Abrange impostos e contribuições, mas nunca taxas.
 
-- **Art. 31 · LC 123** — A exclusão das microempresas ou das empresas de pequeno porte do Simples Nacional produzirá efeitos: I - na hipótese do inciso I do caput do art. 30 d… (1 questão)
+**Art. 31 · LC 123**
+
+**Art. 31.** A ==exclusão== das microempresas ou das empresas de pequeno porte do ==Simples Nacional== produzirá efeitos:
+
+I - na hipótese do inciso I do caput do art. 30 desta Lei Complementar, a partir de 1º de janeiro do ano-calendário subsequente, ressalvado o disposto no § 4º deste artigo;
+
+II - na hipótese do inciso II do caput do art. 30 desta Lei Complementar, a partir do mês seguinte da ocorrência da situação impeditiva;
+
+III - na hipótese do inciso III do caput do art. 30 desta Lei Complementar:
+
+a) desde o início das atividades;
+
+b) a partir de 1º de janeiro do ano-calendário subsequente, na hipótese de não ter ultrapassado em mais de 20% (vinte por cento) o limite proporcional de que trata o § 10 do art. 3º;
+
+IV - na hipótese do inciso V do caput do art. 17 desta Lei Complementar, a partir do ano-calendário subsequente ao da ciência da comunicação da ==exclusão==;
+
+V - na hipótese do inciso IV do caput do art. 30:
+
+a) a partir do mês subsequente à ultrapassagem em mais de 20% (vinte por cento) do limite de ==receita bruta== previsto no inciso II do art. 3º;
+
+b) a partir de 1º de janeiro do ano-calendário subsequente, na hipótese de não ter ultrapassado em mais de 20% (vinte por cento) o limite de ==receita bruta== previsto no inciso II do art. 3º.
+
+§ 1º Na hipótese prevista no inciso III do caput do art. 30 desta Lei Complementar, a ==microempresa== ou ==empresa de pequeno porte== não poderá optar, no ano-calendário subsequente ao do início de atividades, pelo ==Simples Nacional==.
+
+§ 2º Na hipótese dos incisos V e XVI do caput do art. 17 desta Lei Complementar, será permitida a permanência da ==pessoa jurídica== como optante pelo ==Simples Nacional== mediante a comprovação da regularização do débito ou do cadastro fiscal no prazo de até 90 (noventa) dias contados a partir da ciência da comunicação da ==exclusão==. (Parágrafo com redação dada pela Lei Complementar nº 216, de 28/7/2025)
+
+§ 3º O CGSN regulamentará os procedimentos relativos ao impedimento de recolher o ICMS e o ISS na forma do ==Simples Nacional==, em face da ultrapassagem dos limites estabelecidos na forma dos incisos I ou II do art. 19 e do art. 20. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 4º No caso de a ==microempresa== ou a ==empresa de pequeno porte== ser excluída do ==Simples Nacional== no mês de janeiro, na hipótese do inciso I do caput do art. 30 desta Lei Complementar, os efeitos da exclusão dar-se-ão nesse mesmo ano. (Vide Lei Complementar nº 227, de 13/1/2026)
+
+§ 5º Na hipótese do inciso II do caput deste artigo, uma vez que o motivo da ==exclusão== deixe de existir, havendo a ==exclusão== retroativa de ofício no caso do inciso I do caput do art. 29 desta Lei Complementar, o efeito desta dar-se-á a partir do mês seguinte ao da ocorrência da situação impeditiva, limitado, porém, ao último dia do ano-calendário em que a referida situação deixou de existir.
+
+
 **Palavras-chave:** microempresa · simples nacional · empresa de pequeno porte · receita bruta · pessoa jurídica · exclusão · cooperativas de consumo · simples
 
 **O que a banca cobra**
@@ -20632,7 +24986,23 @@ II - prova de quitação, regularidade ou inexistência de débito referente a t
 
 § 3º (Revogado pela Lei Complementar nº 147, de 7/8/2014)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 4º A ==baixa== do empresário ou da pessoa jurídica não impede que, posteriormente, sejam lançados ou cobrados tributos, contribuições e respectivas penalidades, decorrentes da falta do cumprimento de obrigações ou da prática comprovada e apurada em processo administrativo ou judicial de outras irregularidades praticadas pelos empresários, pelas pessoas jurídicas ou por seus titulares, sócios ou administradores. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 5º A solicitação de ==baixa== do empresário ou da pessoa jurídica importa responsabilidade solidária dos empresários, dos titulares, dos sócios e dos administradores no período da ocorrência dos respectivos fatos geradores. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 6º Os órgãos referidos no caput deste artigo terão o prazo de 60 (sessenta) dias para efetivar a ==baixa== nos respectivos cadastros.
+
+§ 7º Ultrapassado o prazo previsto no § 6º deste artigo sem manifestação do órgão competente, presumir-se-á a ==baixa== dos registros das microempresas e a das empresas de pequeno porte.
+
+§ 8º (Revogado pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 9º (Revogado pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 10. (Revogado pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 11. (Revogado pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 12. (Revogado pela Lei Complementar nº 147, de 7/8/2014)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -20760,7 +25130,19 @@ II - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8
 
 § 2º (REVOGADO)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3º Ressalvado o disposto nesta Lei Complementar, ficam reduzidos a 0 (zero) todos os custos, inclusive prévios, relativos à abertura, à ==inscrição==, ao ==registro==, ao funcionamento, ao alvará, à licença, ao cadastro, às alterações e procedimentos de ==baixa== e encerramento e aos demais itens relativos ao Microempreendedor Individual, incluindo os valores referentes a taxas, a emolumentos e a demais contribuições relativas aos órgãos de registro, de licenciamento, sindicais, de regulamentação, de anotação de responsabilidade técnica, de vistoria e de fiscalização do exercício de profissões regulamentadas. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 3º-A. O agricultor familiar, definido conforme a Lei nº 11.326, de 24 de julho de 2006, e identificado pela Declaração de Aptidão ao Pronaf - DAP física ou jurídica, bem como o MEI e o empreendedor de economia solidária ficam isentos de taxas e outros valores relativos à fiscalização da vigilância sanitária. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 4º No caso do MEI, de que trata o art. 18-A desta Lei Complementar, a cobrança associativa ou oferta de serviços privados relativos aos atos de que trata o § 3º deste artigo somente poderá ser efetuada a partir de demanda prévia do próprio MEI, firmado por meio de contrato com assinatura autógrafa, observando-se que:
+
+I - para a emissão de boletos de cobrança, os bancos públicos e privados deverão exigir das instituições sindicais e associativas autorização prévia específica a ser emitida pelo CGSIM;
+
+II - o desrespeito ao disposto neste parágrafo configurará vantagem ilícita pelo induzimento ao erro em prejuízo do MEI, aplicando-se as sanções previstas em lei. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 5º (VETADO na Lei Complementar nº 147, de 7/8/2014)
+
+§ 6º Na ocorrência de fraude no ==registro== do Microempreendedor Individual - MEI feito por terceiros, o pedido de ==baixa== deve ser feito por meio exclusivamente eletrônico, com efeitos retroativos à data de ==registro==, na forma a ser regulamentada pelo CGSIM, não sendo aplicáveis os efeitos do § 1º do art. 29 desta Lei Complementar. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -20904,7 +25286,93 @@ IX - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementa
 
 X - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 1º O recolhimento na forma deste artigo ==não exclui a incidência== dos seguintes impostos ou contribuições, devidos na qualidade de contribuinte ou responsável, em relação aos quais será observada a legislação aplicável às demais pessoas jurídicas:
+
+I - Imposto sobre Operações de Crédito, Câmbio e Seguro, ou Relativas a Títulos ou Valores Mobiliários - IOF;
+
+II - Imposto sobre a Importação de Produtos Estrangeiros - II;
+
+III - Imposto sobre a Exportação, para o Exterior, de Produtos Nacionais ou Nacionalizados - IE;
+
+IV - Imposto sobre a Propriedade Territorial Rural - ITR;
+
+V - Imposto de Renda, relativo aos rendimentos ou ganhos líquidos auferidos em aplicações de renda fixa ou variável;
+
+VI - Imposto de Renda relativo aos ganhos de capital auferidos na alienação de bens do ativo permanente;
+
+VII - (Revogado pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+VIII - Contribuição para o Fundo de Garantia do Tempo de Serviço - FGTS;
+
+IX - Contribuição para manutenção da Seguridade Social, relativa ao trabalhador;
+
+X - Contribuição para a Seguridade Social, relativa à pessoa do empresário, na qualidade de contribuinte individual;
+
+XI - Imposto de Renda relativo aos pagamentos ou créditos efetuados pela pessoa jurídica a pessoas físicas;
+
+XII - Contribuição para o PIS/PASEP, COFINS e IPI incidentes na ==importação de bens e serviços==;
+
+XII-A (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+XII-B (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+XIII - ICMS devido: (Vide Lei Complementar nº 214, de 16/1/2025)
+
+a) nas operações sujeitas ao regime de substituição tributária, tributação concentrada em uma única etapa (monofásica) e sujeitas ao regime de antecipação do recolhimento do imposto com encerramento de tributação, envolvendo combustíveis e lubrificantes; energia elétrica; cigarros e outros produtos derivados do fumo; bebidas; óleos e azeites vegetais comestíveis; farinha de trigo e misturas de farinha de trigo; massas alimentícias; açúcares; produtos lácteos; carnes e suas preparações; preparações à base de cereais; chocolates; produtos de padaria e da indústria de bolachas e biscoitos; sorvetes e preparados para fabricação de sorvetes em máquinas; cafés e mates, seus extratos, essências e concentrados; preparações para molhos e molhos preparados; preparações de produtos vegetais; rações para animais domésticos; veículos automotivos e automotores, suas peças, componentes e acessórios; pneumáticos; câmaras de ar e protetores de borracha; medicamentos e outros produtos farmacêuticos para uso humano ou veterinário; cosméticos; produtos de perfumaria e de higiene pessoal; papéis; plásticos; canetas e malas; cimentos; cal e argamassas; produtos cerâmicos; vidros; obras de metal e plástico para construção; telhas e caixas d'água; tintas e vernizes; produtos eletrônicos, eletroeletrônicos e eletrodomésticos; fios; cabos e outros condutores; transformadores elétricos e reatores; disjuntores; interruptores e tomadas; isoladores; para-raios e lâmpadas; máquinas e aparelhos de ar-condicionado; centrifugadores de uso doméstico; aparelhos e instrumentos de pesagem de uso doméstico; extintores; aparelhos ou máquinas de barbear; máquinas de cortar o cabelo ou de tosquiar; aparelhos de depilar, com motor elétrico incorporado; aquecedores elétricos de água para uso doméstico e termômetros; ferramentas; álcool etílico; sabões em pó e líquidos para roupas; detergentes; alvejantes; esponjas; palhas de aço e amaciantes de roupas; venda de mercadorias pelo sistema porta a porta; nas operações sujeitas ao regime de substituição tributária pelas operações anteriores; e nas prestações de serviços sujeitas aos regimes de substituição tributária e de antecipação de recolhimento do imposto com encerramento de tributação; (Alínea com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação)
+
+b) por terceiro, a que o contribuinte se ache obrigado, por força da legislação estadual ou distrital vigente;
+
+c) na entrada, no território do Estado ou do Distrito Federal, de petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, bem como energia elétrica, quando não destinados à comercialização ou industrialização;
+
+d) por ocasião do desembaraço aduaneiro;
+
+e) na aquisição ou manutenção em estoque de mercadoria desacobertada de documento fiscal;
+
+f) na operação ou prestação desacobertada de documento fiscal;
+
+g) nas operações com bens ou mercadorias sujeitas ao regime de antecipação do recolhimento do imposto, nas aquisições em outros Estados e Distrito Federal:
+
+1. com encerramento da tributação, observado o disposto no inciso IV do § 4º do art. 18 desta Lei Complementar;
+
+2. sem encerramento da tributação, hipótese em que será cobrada a diferença entre a alíquota interna e a interestadual, sendo vedada a agregação de qualquer valor;
+
+h) nas aquisições em outros Estados e no Distrito Federal de bens ou mercadorias, não sujeitas ao regime de antecipação do recolhimento do imposto, relativo à diferença entre a alíquota interna e a interestadual;
+
+XIV - ISS devido: (Vide Lei Complementar nº 214, de 16/1/2025)
+
+a) em relação aos serviços sujeitos à substituição tributária ou retenção na fonte;
+
+b) na importação de serviços;
+
+XIV-A (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+XV - demais tributos de competência da União, dos Estados, do Distrito Federal ou dos Municípios, não relacionados nos incisos anteriores.
+
+§ 1º-A Os valores repassados aos profissionais de que trata a Lei nº 12.592, de 18 de janeiro de 2012, contratados por meio de parceria, nos termos da legislação civil, não integrarão a receita bruta da empresa contratante para fins de tributação, cabendo ao contratante a retenção e o recolhimento dos tributos devidos pelo contratado. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 2º Observada a legislação aplicável, a incidência do imposto de renda na fonte, na hipótese do inciso V do § 1º deste artigo, será definitiva.
+
+§ 3º As microempresas e empresas de pequeno porte optantes pelo ==Simples Nacional== ficam dispensadas do pagamento das demais contribuições instituídas pela União, inclusive as contribuições para as entidades privadas de serviço social e de formação profissional vinculadas ao sistema sindical, de que trata o art. 240 da Constituição Federal, e demais entidades de serviço social autônomo.
+
+§ 4º (VETADO).
+
+§ 5º A diferença entre a alíquota interna e a interestadual de que tratam as alíneas g e h do inciso XIII do § 1º deste artigo será calculada tomando-se por base as alíquotas aplicáveis às pessoas jurídicas não optantes pelo ==Simples Nacional==.
+
+§ 6º O Comitê Gestor do ==Simples Nacional==:
+
+I - disciplinará a forma e as condições em que será atribuída à microempresa ou empresa de pequeno porte optante pelo ==Simples Nacional== a qualidade de substituta tributária; e
+
+II - poderá disciplinar a forma e as condições em que será estabelecido o regime de antecipação do ICMS previsto na alínea g do inciso XIII do § 1º deste artigo. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 7º O disposto na alínea a do inciso XIII do § 1º será disciplinado por convênio celebrado pelos Estados e pelo Distrito Federal, ouvidos o CGSN e os representantes dos segmentos econômicos envolvidos. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação)
+
+§ 8º Em relação às bebidas não alcóolicas, massas alimentícias, produtos lácteos, carnes e suas preparações, preparações à base de cereais, chocolates, produtos de padaria e da indústria de bolachas e biscoitos, preparações para molhos e molhos preparados, preparações de produtos vegetais, telhas e outros produtos cerâmicos para construção e detergentes, aplica-se o disposto na alínea a do inciso XIII do § 1º aos fabricados em escala industrial relevante em cada segmento, observado o disposto no § 7º. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação)
+
+§ 9º (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+§ 10. (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+§ 11. (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
 
 
 > **Como já foi cobrado — CEBRASPE / 2023**
@@ -20940,7 +25408,291 @@ III - PD: parcela a deduzir constante dos Anexos I a V desta Lei Complementar, (
 
 § 1º-B. Os percentuais efetivos de cada tributo serão calculados a partir da alíquota efetiva, multiplicada pelo percentual de repartição constante dos Anexos I a V desta Lei Complementar, observando-se que:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - o percentual efetivo máximo destinado ao ISS será de 5% (cinco por cento), transferindo-se eventual diferença, de forma proporcional, aos tributos federais da mesma faixa de receita bruta anual; (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+II - eventual diferença centesimal entre o total dos percentuais e a alíquota efetiva será transferida para o tributo com maior percentual de repartição na respectiva faixa de receita bruta. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 1º-C. Na hipótese de transformação, extinção, fusão ou sucessão dos tributos referidos nos incisos IV e V do art. 13, serão mantidas as alíquotas nominais e efetivas previstas neste artigo e nos Anexos I a V desta Lei Complementar, e lei ordinária disporá sobre a repartição dos valores arrecadados para os tributos federais, sem alteração no total dos percentuais de repartição a eles devidos, e mantidos os percentuais de repartição destinados ao ICMS e ao ISS. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 2º Em caso de início de atividade, os valores de receita bruta acumulada constantes dos Anexos I a V desta Lei Complementar devem ser proporcionalizados ao número de meses de atividade no período. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 3º Sobre a receita bruta auferida no mês incidirá a alíquota efetiva determinada na forma do caput e dos §§ 1º, 1º-A e 2º deste artigo, podendo tal incidência se dar, à opção do contribuinte, na forma regulamentada pelo Comitê Gestor, sobre a receita recebida no mês, sendo essa opção irretratável para todo o ano-calendário. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 4º O contribuinte deverá considerar, destacadamente, para fim de pagamento, as receitas decorrentes da: (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 227, de 13/1/2026)
+
+I - revenda de mercadorias, que serão tributadas na forma do Anexo I desta Lei Complementar; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+II - venda de mercadorias industrializadas pelo contribuinte, que serão tributadas na forma do Anexo II desta Lei Complementar; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+III - prestação de serviços de que trata o § 5º-B deste artigo e dos serviços vinculados à locação de bens imóveis e corretagem de imóveis desde que observado o disposto no inciso XV do art. 17, que serão tributados na forma do Anexo III desta Lei Complementar; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+IV - prestação de serviços de que tratam os §§ 5º-C a 5º-F e 5º-I deste artigo, que serão tributadas na forma prevista naqueles parágrafos; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+V - locação de bens móveis, que serão tributadas na forma do Anexo III desta Lei Complementar, deduzida a parcela correspondente ao ISS; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+VI - atividade com incidência simultânea de IPI e de ISS, que serão tributadas na forma do Anexo II desta Lei Complementar, deduzida a parcela correspondente ao ICMS e acrescida a parcela correspondente ao ISS prevista no Anexo III desta Lei Complementar; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 227, de 13/1/2026)
+
+VII - comercialização de medicamentos e produtos magistrais produzidos por manipulação de fórmulas:
+
+a) sob encomenda para entrega posterior ao adquirente, em caráter pessoal, mediante prescrições de profissionais habilitados ou indicação pelo farmacêutico, produzidos no próprio estabelecimento após o atendimento inicial, que serão tributadas na forma do Anexo III desta Lei Complementar;
+
+b) nos demais casos, quando serão tributadas na forma do Anexo I desta Lei Complementar. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+VIII – (Vide Lei Complementar nº 227, de 13/1/2026)
+
+IX - (Vide Lei Complementar nº 227, de 13/1/2026)
+
+§ 4º-A. O contribuinte deverá segregar, também, as receitas:
+
+I - decorrentes de operações ou prestações sujeitas à tributação concentrada em uma única etapa (monofásica), bem como, em relação ao ICMS, que o imposto já tenha sido recolhido por substituto tributário ou por antecipação tributária com encerramento de tributação; (Vide Lei Complementar nº 214, de 16/1/2025)
+
+II - sobre as quais houve retenção de ISS na forma do § 6º deste artigo e § 4º do art. 21 desta Lei Complementar, ou, na hipótese do § 22-A deste artigo, seja devido em valor fixo ao respectivo município;
+
+III - sujeitas à tributação em valor fixo ou que tenham sido objeto de isenção ou redução de ISS ou de ICMS na forma prevista nesta Lei Complementar;
+
+IV - decorrentes da exportação para o exterior, inclusive as vendas realizadas por meio de comercial exportadora ou da sociedade de propósito específico prevista no art. 56 desta Lei Complementar;
+
+V - sobre as quais o ISS seja devido a Município diverso do estabelecimento prestador, quando será recolhido no ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 5º As atividades industriais serão tributadas na forma do Anexo II desta Lei Complementar. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+VI - (REVOGADO)
+
+VII - (REVOGADO)
+
+§ 5º-A (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 5º-B. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, serão tributadas na forma do Anexo III desta Lei Complementar as seguintes atividades de prestação de serviços:
+
+I - creche, pré-escola e estabelecimento de ensino fundamental, escolas técnicas, profissionais e de ensino médio, de línguas estrangeiras, de artes, cursos técnicos de pilotagem, preparatórios para concursos, gerenciais e escolas livres, exceto as previstas nos incisos II e III do § 5º-D deste artigo;
+
+II - agência terceirizada de correios;
+
+III - agência de viagem e turismo;
+
+IV - centro de formação de condutores de veículos automotores de transporte terrestre de passageiros e de carga;
+
+V - agência lotérica;
+
+VI - (REVOGADO)
+
+VII - (REVOGADO)
+
+VIII - (REVOGADO)
+
+IX - serviços de instalação, de reparos e de manutenção em geral, bem como de usinagem, solda, tratamento e revestimento em metais;
+
+X - (REVOGADO)
+
+XI - (REVOGADO)
+
+XII - (REVOGADO)
+
+XIII - transporte municipal de passageiros;
+
+XIV - escritórios de serviços contábeis, observado o disposto nos §§ 22-B e 22-C deste artigo;
+
+XV - produções cinematográficas, audiovisuais, artísticas e culturais, sua exibição ou apresentação, inclusive no caso de música, literatura, artes cênicas, artes visuais, cinematográficas e audiovisuais.
+
+XVI - fisioterapia; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XVII - corretagem de seguros. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XVIII - arquitetura e urbanismo; (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+XIX - medicina, inclusive laboratorial, e enfermagem; (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+XX - odontologia e prótese dentária; (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+XXI - psicologia, psicanálise, terapia ocupacional, acupuntura, podologia, fonoaudiologia, clínicas de nutrição e de vacinação e bancos de leite. (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-C Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as atividades de prestação de serviços seguintes serão tributadas na forma do Anexo IV desta Lei Complementar, hipótese em que não estará incluída no ==Simples Nacional== a contribuição prevista no inciso VI do caput do art. 13 desta Lei Complementar, devendo ela ser recolhida segundo a legislação prevista para os demais contribuintes ou responsáveis:
+
+I - construção de imóveis e obras de engenharia em geral, inclusive sob a forma de subempreitada, execução de projetos e serviços de paisagismo, bem como decoração de interiores;
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+VI - serviço de vigilância, limpeza ou conservação.
+
+VII - serviços advocatícios. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 5º-D. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as seguintes atividades de prestação de serviços serão tributadas na forma do Anexo III desta Lei Complementar: (“Caput” do parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+I - administração e locação de imóveis de terceiros; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+II - academias de dança, de capoeira, de ioga e de artes marciais;
+
+III - academias de atividades físicas, desportivas, de natação e escolas de esportes;
+
+IV - elaboração de programas de computadores, inclusive jogos eletrônicos, desde que desenvolvidos em estabelecimento do optante;
+
+V - licenciamento ou cessão de direito de uso de programas de computação;
+
+VI - planejamento, confecção, manutenção e atualização de páginas eletrônicas, desde que realizados em estabelecimento do optante;
+
+VII - (REVOGADO)
+
+VIII - (REVOGADO)
+
+IX - empresas montadoras de estandes para feiras;
+
+X - (REVOGADO)
+
+XI - (REVOGADO)
+
+XII - laboratórios de análises clínicas ou de patologia clínica;
+
+XIII - serviços de tomografia, diagnósticos médicos por imagem, registros gráficos e métodos óticos, bem como ressonância magnética;
+
+XIV - serviços de prótese em geral.
+
+§ 5º-E. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as atividades de prestação de serviços de comunicação e de transportes interestadual e intermunicipal de cargas, e de transportes autorizados no inciso VI do caput do art. 17, inclusive na modalidade fluvial, serão tributadas na forma do Anexo III, deduzida a parcela correspondente ao ISS e acrescida a parcela correspondente ao ICMS prevista no Anexo I. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 5º-F. As atividades de prestação de serviços referidas no § 2º do art. 17 desta Lei Complementar serão tributadas na forma do Anexo III desta Lei Complementar, salvo se, para alguma dessas atividades, houver previsão expressa de tributação na forma dos Anexos IV ou V desta Lei Complementar. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-G. (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 5º-H. A vedação de que trata o inciso XII do caput do art. 17 desta Lei Complementar não se aplica às atividades referidas no § 5º-C deste artigo.
+
+§ 5º-I. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as seguintes atividades de prestação de serviços serão tributadas na forma do Anexo V desta Lei Complementar: (“Caput” do parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+I - (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014 e revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+II - medicina veterinária; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+III - (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014 e revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+IV - (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014 e revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+V - serviços de comissaria, de despachantes, de tradução e de interpretação; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+VI - engenharia, medição, cartografia, topografia, geologia, geodésia, testes, suporte e análises técnicas e tecnológicas, pesquisa, design, desenho e agronomia; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014, com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+VII - representação comercial e demais atividades de intermediação de negócios e serviços de terceiros; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+VIII - perícia, leilão e avaliação; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+IX - auditoria, economia, consultoria, gestão, organização, controle e administração; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+X - jornalismo e publicidade; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XI - agenciamento, exceto de mão de obra; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XII - outras atividades do setor de serviços que tenham por finalidade a prestação de serviços decorrentes do exercício de atividade intelectual, de natureza técnica, científica, desportiva, artística ou cultural, que constitua profissão regulamentada ou não, desde que não sujeitas à tributação na forma dos Anexos III, IV ou V desta Lei Complementar. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014, com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-J. As atividades de prestação de serviços a que se refere o § 5º-I serão tributadas na forma do Anexo III desta Lei Complementar caso a razão entre a folha de salários e a receita bruta da pessoa jurídica seja igual ou superior a 28% (vinte e oito por cento). (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-K. Para o cálculo da razão a que se referem os §§ 5º-J e 5º-M, serão considerados, respectivamente, os montantes pagos e auferidos nos doze meses anteriores ao período de apuração para fins de enquadramento no regime tributário do ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 5º-L. (VETADO na Lei Complementar nº 155, de 27/10/2016)
+
+§ 5º-M. Quando a relação entre a folha de salários e a receita bruta da microempresa ou da empresa de pequeno porte for inferior a 28% (vinte e oito por cento), serão tributadas na forma do Anexo V desta Lei Complementar as atividades previstas:
+
+I - nos incisos XVI, XVIII, XIX, XX e XXI do § 5º-B deste artigo;
+
+II - no § 5º-D deste artigo. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 6º No caso dos serviços previstos no § 2º do art. 6º da Lei Complementar nº 116, de 31 de julho de 2003, prestados pelas microempresas e pelas empresas de pequeno porte, o tomador do serviço deverá reter o montante correspondente na forma da legislação do município onde estiver localizado, observado o disposto no § 4º do art. 21 desta Lei Complementar.
+
+§ 7º A sociedade de propósito específico de que trata o art. 56 desta Lei Complementar que houver adquirido mercadorias de microempresa ou empresa de pequeno porte que seja sua sócia, bem como a empresa comercial exportadora que houver adquirido mercadorias ou serviços de empresa optante pelo ==Simples Nacional==, com o fim específico de exportação para o exterior, que, no prazo de 180 (cento e oitenta) dias, contado da data da emissão da nota fiscal pela vendedora, não comprovar o seu embarque para o exterior ficará sujeita ao pagamento de todos os impostos e contribuições que deixaram de ser pagos pela empresa vendedora, acrescidos de juros de mora e multa, de mora ou de ofício, calculados na forma da legislação relativa à cobrança do tributo não pago, aplicável à sociedade de propósito específico ou à própria comercial exportadora. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 8º Para efeito do disposto no § 7º deste artigo, considera-se vencido o prazo para o pagamento na data em que a empresa vendedora deveria fazê-lo, caso a venda houvesse sido efetuada para o mercado interno.
+
+§ 9º Relativamente à contribuição patronal previdenciária, devida pela vendedora, a sociedade de propósito específico de que trata o art. 56 desta Lei Complementar ou a comercial exportadora deverão recolher, no prazo previsto no § 8º deste artigo, o valor correspondente a 11% (onze por cento) do valor das mercadorias não exportadas nos termos do § 7º deste artigo.
+
+§ 10. Na hipótese do § 7º deste artigo, a sociedade de propósito específico de que trata o art. 56 desta Lei Complementar ou a empresa comercial exportadora não poderão deduzir do montante devido qualquer valor a título de crédito de ==Imposto sobre Produtos Industrializados== - IPI da Contribuição para o PIS/PASEP ou da COFINS, decorrente da aquisição das mercadorias e serviços objeto da incidência. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 11. Na hipótese do § 7º deste artigo, a sociedade de propósito específico ou a empresa comercial exportadora deverão pagar, também, os impostos e contribuições devidos nas vendas para o mercado interno, caso, por qualquer forma, tenham alienado ou utilizado as mercadorias.
+
+§ 12. Na apuração do montante devido no mês relativo a cada tributo, para o contribuinte que apure receitas mencionadas nos incisos I a III e V do § 4º-A deste artigo, serão consideradas as reduções relativas aos tributos já recolhidos, ou sobre os quais tenha havido tributação monofásica, isenção, redução ou, no caso do ISS, que o valor tenha sido objeto de retenção ou seja devido diretamente ao Município. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 13. Para efeito de determinação da redução de que trata o § 12 deste artigo, as receitas serão discriminadas em comerciais, industriais ou de prestação de serviços, na forma dos Anexos I, II, III, IV e V desta Lei Complementar. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 14. A redução no montante a ser recolhido no ==Simples Nacional== relativo aos valores das receitas decorrentes da exportação de que trata o inciso IV do § 4º-A deste artigo corresponderá tão somente às alíquotas efetivas relativas à Cofins, à Contribuição para o PIS/Pasep, ao IPI, ao ICMS e ao ISS, apuradas com base nos Anexos I a V desta Lei Complementar. (“Caput’ do parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+I - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+II - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 14-A (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 15. Será disponibilizado sistema eletrônico para realização do cálculo simplificado do valor mensal devido referente ao ==Simples Nacional==.
+
+§ 15-A. As informações prestadas no sistema eletrônico de cálculo de que trata o § 15:
+
+I - têm caráter declaratório, constituindo confissão de dívida e instrumento hábil e suficiente para a exigência dos tributos e contribuições que não tenham sido recolhidos resultantes das informações nele prestadas; e
+
+II - deverão ser fornecidas à Secretaria da Receita Federal do Brasil até o vencimento do prazo para pagamento dos tributos devidos no ==Simples Nacional== em cada mês, relativamente aos fatos geradores ocorridos no mês anterior. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 16. Na hipótese do § 12 do art. 3º, a parcela de receita bruta que exceder o montante determinado no § 10 daquele artigo estará sujeita às alíquotas máximas previstas nos Anexos I a V desta Lei Complementar, proporcionalmente, conforme o caso. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 16-A. O disposto no § 16 aplica-se, ainda, às hipóteses de que trata o § 9º do art. 3º, a partir do mês em que ocorrer o excesso do limite da receita bruta anual e até o mês anterior aos efeitos da exclusão.
+
+§ 17. Na hipótese do § 13 do art. 3º, a parcela de receita bruta que exceder os montantes determinados no § 11 daquele artigo estará sujeita, em relação aos percentuais aplicáveis ao ICMS e ao ISS, às alíquotas máximas correspondentes a essas faixas previstas nos Anexos I a V desta Lei Complementar, proporcionalmente, conforme o caso. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 17-A. O disposto no § 17 aplica-se, ainda, à hipótese de que trata o § 1º do art. 20, a partir do mês em que ocorrer o excesso do limite da receita bruta anual e até o mês anterior aos efeitos do impedimento. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 17-B (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 17-C (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 18. Os Estados, o Distrito Federal e os Municípios, no âmbito das respectivas competências, poderão estabelecer, na forma definida pelo Comitê Gestor, independentemente da receita bruta recebida no mês pelo contribuinte, valores fixos mensais para o recolhimento do ICMS e do ISS devido por microempresa que aufira receita bruta, no ano-calendário anterior, de até o limite máximo previsto na segunda faixa de receitas brutas anuais constantes dos Anexos I a VI, ficando a microempresa sujeita a esses valores durante todo o ano-calendário, ressalvado o disposto no § 18-A. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 18-A. A microempresa que, no ano-calendário, exceder o limite de receita bruta previsto no § 18 fica impedida de recolher o ICMS ou o ISS pela sistemática de valor fixo, a partir do mês subsequente à ocorrência do excesso, sujeitando-se à apuração desses tributos na forma das demais empresas optantes pelo ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 19. Os valores estabelecidos no § 18 deste artigo não poderão exceder a 50% (cinquenta por cento) do maior recolhimento possível do tributo para a faixa de enquadramento prevista na tabela do caput deste artigo, respeitados os acréscimos decorrentes do tipo de atividade da empresa estabelecidos no § 5º deste artigo.
+
+§ 20. Na hipótese em que o Estado, o Município ou o Distrito Federal concedam isenção ou redução do ICMS ou do ISS devido por microempresa ou empresa de pequeno porte, ou ainda determine recolhimento de valor fixo para esses tributos, na forma do § 18 deste artigo, será realizada redução proporcional ou ajuste do valor a ser recolhido, na forma definida em resolução do Comitê Gestor.
+
+§ 20-A. A concessão dos benefícios de que trata o § 20 deste artigo poderá ser realizada:
+
+I - mediante deliberação exclusiva e unilateral do Estado, do Distrito Federal ou do Município concedente;
+
+II - de modo diferenciado para cada ramo de atividade.
+
+§ 20-B. A União, os Estados e o Distrito Federal poderão, em lei específica destinada à ME ou EPP optante pelo ==Simples Nacional==, estabelecer isenção ou redução de COFINS, Contribuição para o PIS/PASEP e ICMS para produtos da cesta básica, discriminando a abrangência da sua concessão. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 21. O valor a ser recolhido na forma do disposto no § 20 deste artigo, exclusivamente na hipótese de isenção, não integrará o montante a ser partilhado com o respectivo Município, Estado ou Distrito Federal.
+
+§ 22. (REVOGADO)
+
+§ 22-A. A atividade constante do inciso XIV do § 5º-B deste artigo recolherá o ISS em valor fixo, na forma da legislação municipal. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 22-B. Os escritórios de serviços contábeis, individualmente ou por meio de suas entidades representativas de classe, deverão:
+
+I - promover atendimento gratuito relativo à inscrição, à opção de que trata o art. 18-A desta Lei Complementar e à primeira declaração anual simplificada da microempresa individual, podendo, para tanto, por meio de suas entidades representativas de classe, firmar convênios e acordos com a União, os Estados, o Distrito Federal e os Municípios, por intermédio dos seus órgãos vinculados;
+
+II - fornecer, na forma estabelecida pelo Comitê Gestor, resultados de pesquisas quantitativas e qualitativas relativas às microempresas e empresas de pequeno porte optantes pelo ==Simples Nacional== por eles atendidas;
+
+III - promover eventos de orientação fiscal, contábil e tributária para as microempresas e empresas de pequeno porte optantes pelo ==Simples Nacional== por eles atendidas.
+
+§ 22-C. Na hipótese de descumprimento das obrigações de que trata o § 22-B deste artigo, o escritório será excluído do ==Simples Nacional==, com efeitos a partir do mês subsequente ao do descumprimento, na forma regulamentada pelo Comitê Gestor.
+
+§ 23. Da base de cálculo do ISS será abatido o material fornecido pelo prestador dos serviços previstos nos itens 7.02 e 7.05 da lista de serviços anexa à Lei Complementar nº 116, de 31 de julho de 2003. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 24. Para efeito de aplicação do § 5º-K, considera-se folha de salários, incluídos encargos, o montante pago, nos doze meses anteriores ao período de apuração, a título de remunerações a pessoas físicas decorrentes do trabalho, acrescido do montante efetivamente recolhido a título de contribuição patronal previdenciária e FGTS, incluídas as retiradas de pró-labore. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 25. Para efeito do disposto no § 24 deste artigo, deverão ser consideradas tão somente as remunerações informadas na forma prevista no inciso IV do caput do art. 32 da Lei nº 8.212, de 24 de julho de 1991.
+
+§ 26. Não são considerados, para efeito do disposto no § 24, valores pagos a título de aluguéis e de distribuição de lucros, observado o disposto no § 1º do art. 14.
+
+§ 27. (VETADO na Lei Complementar nº 155, de 27/10/2016)
 
 
 > **Como já foi cobrado — CEBRASPE / 2024**
@@ -20972,7 +25724,115 @@ IV - (REVOGADO)
 
 V - que possua débito com o Instituto Nacional do Seguro Social - INSS, ou com as Fazendas Públicas Federal, Estadual ou Municipal, cuja exigibilidade não esteja suspensa;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VI - que preste serviço de transporte intermunicipal e interestadual de passageiros, exceto quando na modalidade fluvial ou quando possuir características de transporte urbano ou metropolitano ou realizar-se sob fretamento contínuo em área metropolitana para o transporte de estudantes ou trabalhadores; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+VII - que seja geradora, transmissora, distribuidora ou comercializadora de energia elétrica;
+
+VIII - que exerça atividade de importação ou fabricação de automóveis e motocicletas;
+
+IX - que exerça atividade de importação de combustíveis;
+
+X - que exerça atividade de produção ou venda no atacado de:
+
+a) cigarros, cigarrilhas, charutos, filtros para cigarros, armas de fogo, munições e pólvoras, explosivos e detonantes;
+
+b) bebidas não alcoólicas a seguir descritas: (“Caput” da alínea com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+1 - (Revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+2 - (Revogado pela Lei Complementar nº 147, de 7/8/2014)
+
+3 - (Revogado pela Lei Complementar nº 147, de 7/8/2014)
+
+4 - cervejas sem álcool;
+
+c) bebidas alcoólicas, exceto aquelas produzidas ou vendidas no atacado por:
+
+1. micro e pequenas cervejarias;
+
+2. micro e pequenas vinícolas;
+
+3. produtores de licores;
+
+4. micro e pequenas destilarias; (Alínea acrescida pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+XI - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+XII - que realize cessão ou locação de mão-de-obra;
+
+XIII - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+XIV - que se dedique ao loteamento e à incorporação de imóveis;
+
+XV - que realize atividade de locação de imóveis próprios; (Inciso com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+XVI - com ausência de inscrição ou com irregularidade em cadastro fiscal federal, municipal ou estadual, quando exigível.
+
+§ 1º As vedações relativas a exercício de atividades previstas no caput deste artigo não se aplicam às pessoas jurídicas que se dediquem exclusivamente às atividades referidas nos §§ 5º-B a 5º-E do art. 18 desta Lei Complementar, ou as exerçam em conjunto com outras atividades que não tenham sido objeto de vedação no caput deste artigo.
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+VI - (REVOGADO)
+
+VII - (REVOGADO)
+
+VIII - (REVOGADO)
+
+IX - (REVOGADO)
+
+X - (REVOGADO)
+
+XI - (REVOGADO)
+
+XII - (REVOGADO)
+
+XIII - (REVOGADO)
+
+XIV - (REVOGADO)
+
+XV - (REVOGADO)
+
+XVI - (REVOGADO)
+
+XVII - (REVOGADO)
+
+XVIII - (REVOGADO)
+
+XIX - (REVOGADO)
+
+XX - (REVOGADO)
+
+XXI - (REVOGADO)
+
+XXII - (VETADO)
+
+XXIII - (REVOGADO)
+
+XXIV - (REVOGADO)
+
+XXV - (REVOGADO)
+
+XXVI - (REVOGADO)
+
+XXVII - (REVOGADO)
+
+XXVIII - (VETADO)
+
+§ 2º Também poderá optar pelo ==Simples Nacional== a microempresa ou empresa de pequeno porte que se dedique à prestação de outros serviços que não tenham sido objeto de vedação expressa neste artigo, desde que não incorra em nenhuma das hipóteses de vedação previstas nesta Lei Complementar.
+
+§ 3º (VETADO).
+
+§ 4º Na hipótese do inciso XVI do caput, deverá ser observado, para o MEI, o disposto no art. 4º desta Lei Complementar.
+
+§ 5º As empresas que exerçam as atividades previstas nos itens da alínea c do inciso X do caput deste artigo deverão obrigatoriamente ser registradas no Ministério da Agricultura, Pecuária e Abastecimento e obedecerão também à regulamentação da Agência Nacional de Vigilância Sanitária e da Secretaria da Receita Federal do Brasil quanto à produção e à comercialização de bebidas alcoólicas. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
 
 
 > **Como já foi cobrado — CEBRASPE / 2021**
@@ -21006,7 +25866,43 @@ II - Fórum Permanente das Microempresas e Empresas de Pequeno Porte, com a part
 
 III - Comitê para Integração das Administrações Tributárias e Gestão da Rede Nacional para Simplificação do Registro e da Legalização de Empresas e Negócios - CGSIM, vinculado ao Ministério da Fazenda, composto por representantes da União, Estados, Municípios e Distrito Federal e demais órgãos de apoio e de registro, na forma definida pelo Poder Executivo, para tratar dos atos cadastrais tributários e do processo de registro e de legalização de empresários e de pessoas jurídicas. (Inciso com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 1º Os Comitês de que tratam os incisos I e III do caput deste artigo serão presididos e coordenados por representantes da União.
+
+§ 2º Os representantes dos Estados e do Distrito Federal nos Comitês referidos nos incisos I e III do caput deste artigo serão indicados pelo Conselho Nacional de Política Fazendária - CONFAZ e os dos Municípios serão indicados, um pela entidade representativa das Secretarias de Finanças das Capitais e outro pelas entidades de representação nacional dos Municípios brasileiros.
+
+§ 3º As entidades de representação referidas no inciso III do caput e no § 2º deste artigo serão aquelas regularmente constituídas há pelo menos 1 (um) ano antes da publicação desta Lei Complementar.
+
+§ 4º Os comitês de que tratam os incisos I e III do caput deste artigo elaborarão seus regimentos internos mediante resolução, observado, quanto ao CGSN, o disposto nos §§ 4º-A e 4º-B deste artigo. (Parágrafo com redação dada pela Lei Complementar nº 188, de 31/12/2021)
+
+§ 4º-A. O quórum mínimo para a realização das reuniões do CGSN será de ¾ (três quartos) dos membros, dos quais um deles será necessariamente o Presidente ou seu substituto. (Parágrafo acrescido pela Lei Complementar nº 188, de 31/12/2021, e com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 4º-B. As deliberações do CGSN serão tomadas por 3/4 (três quartos) dos componentes presentes às reuniões, presenciais ou virtuais, ressalvadas as decisões que determinem a exclusão de ocupações autorizadas a atuar na qualidade de Microempreendedor Individual (MEI), quando a deliberação deverá ser unânime. (Parágrafo acrescido pela Lei Complementar nº 188, de 31/12/2021)
+
+§ 5º O Fórum referido no inciso II do caput deste artigo tem por finalidade orientar e assessorar a formulação e coordenação da política nacional de desenvolvimento das microempresas e empresas de pequeno porte, bem como acompanhar e avaliar a sua implantação, sendo presidido e coordenado pela Secretaria da Micro e Pequena Empresa da Presidência da República. (Parágrafo com redação dada pela Lei nº 12.792, de 28/3/2013)
+
+§ 6º Ao Comitê de que trata o inciso I do caput deste artigo compete regulamentar a opção, exclusão, tributação, fiscalização, arrecadação, cobrança, dívida ativa, recolhimento e demais itens relativos ao regime de que trata o art. 12 desta Lei Complementar, observadas as demais disposições desta Lei Complementar.
+
+§ 7º Ao Comitê de que trata o inciso III do caput deste artigo compete, na forma da lei, regulamentar a inscrição, cadastro, abertura, alvará, arquivamento, licenças, permissão, autorização, registros e demais itens relativos à abertura, legalização e funcionamento de empresários e de pessoas jurídicas de qualquer porte, atividade econômica ou composição societária.
+
+§ 8º Os membros do CGSN e do CGSIM serão designados pelo Ministro de Estado da Fazenda, mediante indicação dos órgãos e entidades vinculados. (Parágrafo com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 8º-A. Dos membros da União que compõem o CGSN, 3 (três) serão representantes da Secretaria Especial da Receita Federal do Brasil e 1 (um) do Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte ou do órgão que vier a substituí-lo. (Parágrafo acrescido pela Lei Complementar nº 188, de 31/12/2021, e com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 8º-B. A vaga das confederações nacionais de representação do segmento de microempresas e empresas de pequeno porte no comitê de que trata o inciso I do caput deste artigo será ocupada em regime de rodízio anual entre as confederações. (Parágrafo acrescido pela Lei Complementar nº 188, de 31/12/2021)
+
+§ 9º O CGSN poderá determinar, com relação à microempresa e à empresa de pequeno porte optante pelo ==Simples Nacional==, a forma, a periodicidade e o prazo:
+
+I - de entrega à Secretaria da Receita Federal do Brasil - RFB de uma única declaração com dados relacionados a fatos geradores, base de cálculo e valores da contribuição para a Seguridade Social devida sobre a remuneração do trabalho, inclusive a descontada dos trabalhadores a serviço da empresa, do Fundo de Garantia do Tempo de Serviço - FGTS e outras informações de interesse do Ministério do Trabalho e Emprego - MTE, do Instituto Nacional do Seguro Social - INSS e do Conselho Curador do FGTS, observado o disposto no § 7º deste artigo; e
+
+II - do recolhimento das contribuições descritas no inciso I e do FGTS. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 10. O recolhimento de que trata o inciso II do § 9º deste artigo poderá se dar de forma unificada relativamente aos tributos apurados na forma do ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 11. A entrega da declaração de que trata o inciso I do § 9º substituirá, na forma regulamentada pelo CGSN, a obrigatoriedade de entrega de todas as informações, formulários e declarações a que estão sujeitas as demais empresas ou equiparados que contratam trabalhadores, inclusive relativamente ao recolhimento do FGTS, à Relação Anual de Informações Sociais e ao Cadastro Geral de ==Empregados== e Desempregados. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 12. Na hipótese de recolhimento do FGTS na forma do inciso II do § 9º deste artigo, deve-se assegurar a transferência dos recursos e dos elementos identificadores do recolhimento ao gestor desse fundo para crédito na conta vinculada do trabalhador. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 13. O documento de que trata o inciso I do § 9º tem caráter declaratório, constituindo instrumento hábil e suficiente para a exigência dos tributos, contribuições e dos débitos fundiários que não tenham sido recolhidos resultantes das informações nele prestadas. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
 
 
 > **Como já foi cobrado — CEBRASPE / 2024**
@@ -21099,7 +25995,115 @@ IV - (REVOGADO)
 
 V - que possua ==débito== com o Instituto Nacional do Seguro Social - INSS, ou com as Fazendas Públicas Federal, Estadual ou Municipal, cuja exigibilidade não esteja suspensa;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VI - que preste serviço de transporte intermunicipal e interestadual de passageiros, exceto quando na modalidade fluvial ou quando possuir características de transporte urbano ou metropolitano ou realizar-se sob fretamento contínuo em área metropolitana para o transporte de estudantes ou trabalhadores; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+VII - que seja geradora, transmissora, distribuidora ou comercializadora de energia elétrica;
+
+VIII - que exerça atividade de importação ou fabricação de automóveis e motocicletas;
+
+IX - que exerça atividade de importação de combustíveis;
+
+X - que exerça atividade de produção ou venda no atacado de:
+
+a) cigarros, cigarrilhas, charutos, filtros para cigarros, armas de fogo, munições e pólvoras, explosivos e detonantes;
+
+b) bebidas não alcoólicas a seguir descritas: (“Caput” da alínea com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+1 - (Revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+2 - (Revogado pela Lei Complementar nº 147, de 7/8/2014)
+
+3 - (Revogado pela Lei Complementar nº 147, de 7/8/2014)
+
+4 - cervejas sem álcool;
+
+c) bebidas alcoólicas, exceto aquelas produzidas ou vendidas no atacado por:
+
+1. micro e pequenas cervejarias;
+
+2. micro e pequenas vinícolas;
+
+3. produtores de licores;
+
+4. micro e pequenas destilarias; (Alínea acrescida pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+XI - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+XII - que realize cessão ou locação de mão-de-obra;
+
+XIII - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+XIV - que se dedique ao loteamento e à incorporação de imóveis;
+
+XV - que realize atividade de locação de imóveis próprios; (Inciso com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+XVI - com ausência de inscrição ou com irregularidade em cadastro fiscal federal, municipal ou estadual, quando exigível.
+
+§ 1º As ==vedações== relativas a exercício de atividades previstas no caput deste artigo não se aplicam às pessoas jurídicas que se dediquem exclusivamente às atividades referidas nos §§ 5º-B a 5º-E do art. 18 desta Lei Complementar, ou as exerçam em conjunto com outras atividades que não tenham sido objeto de vedação no caput deste artigo.
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+VI - (REVOGADO)
+
+VII - (REVOGADO)
+
+VIII - (REVOGADO)
+
+IX - (REVOGADO)
+
+X - (REVOGADO)
+
+XI - (REVOGADO)
+
+XII - (REVOGADO)
+
+XIII - (REVOGADO)
+
+XIV - (REVOGADO)
+
+XV - (REVOGADO)
+
+XVI - (REVOGADO)
+
+XVII - (REVOGADO)
+
+XVIII - (REVOGADO)
+
+XIX - (REVOGADO)
+
+XX - (REVOGADO)
+
+XXI - (REVOGADO)
+
+XXII - (VETADO)
+
+XXIII - (REVOGADO)
+
+XXIV - (REVOGADO)
+
+XXV - (REVOGADO)
+
+XXVI - (REVOGADO)
+
+XXVII - (REVOGADO)
+
+XXVIII - (VETADO)
+
+§ 2º Também poderá optar pelo ==Simples Nacional== a microempresa ou empresa de pequeno porte que se dedique à prestação de outros serviços que não tenham sido objeto de vedação expressa neste artigo, desde que não incorra em nenhuma das hipóteses de vedação previstas nesta Lei Complementar.
+
+§ 3º (VETADO).
+
+§ 4º Na hipótese do inciso XVI do caput, deverá ser observado, para o MEI, o disposto no art. 4º desta Lei Complementar.
+
+§ 5º As empresas que exerçam as atividades previstas nos itens da alínea c do inciso X do caput deste artigo deverão obrigatoriamente ser registradas no Ministério da Agricultura, Pecuária e Abastecimento e obedecerão também à regulamentação da Agência Nacional de Vigilância Sanitária e da Secretaria da Receita Federal do Brasil quanto à produção e à comercialização de bebidas alcoólicas. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
 
 
 > **Como já foi cobrado — FGV / 2026**
@@ -21161,7 +26165,19 @@ IV - considerar-se-á realizada a comunicação no dia em que o sujeito passivo 
 
 V - na hipótese do inciso IV, nos casos em que a consulta se dê em dia não útil, a comunicação será considerada como realizada no primeiro dia útil seguinte.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 1º-C. A consulta referida nos incisos IV e V do § 1º-B deverá ser feita em até 45 (quarenta e cinco) dias contados da data da disponibilização da comunicação no portal a que se refere o inciso I do § 1º-B, ou em prazo superior estipulado pelo CGSN, sob pena de ser considerada automaticamente realizada na data do término desse prazo.
+
+§ 1º-D. Enquanto não editada a regulamentação de que trata o § 1º-B, os entes federativos poderão utilizar sistemas de comunicação eletrônica, com regras próprias, para as finalidades previstas no § 1º-A, podendo a referida regulamentação prever a adoção desses sistemas como meios complementares de comunicação.
+
+§ 2º A ==opção== de que trata o caput deste artigo deverá ser realizada no mês de janeiro, até o seu último dia útil, produzindo efeitos a partir do primeiro dia do ano-calendário da ==opção==, ressalvado o disposto no § 3º deste artigo. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 3º A ==opção== produzirá efeitos a partir da data do início de atividade, desde que exercida nos termos, prazo e condições a serem estabelecidos no ato do Comitê Gestor a que se refere o caput deste artigo.
+
+§ 4º Serão consideradas inscritas no ==Simples Nacional==, em 1º de julho de 2007, as microempresas e empresas de pequeno porte regularmente optantes pelo regime tributário de que trata a Lei nº 9.317, de 5 de dezembro de 1996, salvo as que estiverem impedidas de optar por alguma vedação imposta por esta Lei Complementar.
+
+§ 5º O Comitê Gestor regulamentará a ==opção== automática prevista no § 4º deste artigo.
+
+§ 6º O indeferimento da ==opção== pelo ==Simples Nacional== será formalizado mediante ato da Administração Tributária segundo regulamentação do Comitê Gestor.
 
 
 > **Como já foi cobrado — FGV / 2022**
@@ -21219,7 +26235,13 @@ b) a partir de 1º de janeiro do ano-calendário subsequente, na hipótese de n�
 
 § 1º Na hipótese prevista no inciso III do caput do art. 30 desta Lei Complementar, a microempresa ou empresa de pequeno porte não poderá optar, no ano-calendário subsequente ao do início de atividades, pelo ==Simples Nacional==.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º Na hipótese dos incisos V e XVI do caput do art. 17 desta Lei Complementar, será permitida a permanência da pessoa jurídica como optante pelo ==Simples Nacional== mediante a comprovação da regularização do ==débito== ou do cadastro fiscal no prazo de até 90 (noventa) dias contados a partir da ciência da comunicação da exclusão. (Parágrafo com redação dada pela Lei Complementar nº 216, de 28/7/2025)
+
+§ 3º O CGSN regulamentará os procedimentos relativos ao impedimento de recolher o ICMS e o ISS na forma do ==Simples Nacional==, em face da ultrapassagem dos limites estabelecidos na forma dos incisos I ou II do art. 19 e do art. 20. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 4º No caso de a microempresa ou a empresa de pequeno porte ser excluída do ==Simples Nacional== no mês de janeiro, na hipótese do inciso I do caput do art. 30 desta Lei Complementar, os efeitos da exclusão dar-se-ão nesse mesmo ano. (Vide Lei Complementar nº 227, de 13/1/2026)
+
+§ 5º Na hipótese do inciso II do caput deste artigo, uma vez que o motivo da exclusão deixe de existir, havendo a exclusão retroativa de ofício no caso do inciso I do caput do art. 29 desta Lei Complementar, o efeito desta dar-se-á a partir do mês seguinte ao da ocorrência da situação impeditiva, limitado, porém, ao último dia do ano-calendário em que a referida situação deixou de existir.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -21329,7 +26351,21 @@ a) até o último dia útil do mês subsequente à ultrapassagem em mais de 20% 
 
 b) até o último dia útil do mês de janeiro do ano-calendário subsequente, na hipótese de não ter ultrapassado em mais de 20% (vinte por cento) o limite de receita bruta previsto no inciso II do caput do art. 3º.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º A comunicação de que trata o caput deste artigo dar-se-á na forma a ser estabelecida pelo Comitê Gestor.
+
+§ 3º A alteração de dados no CNPJ, informada pela ME ou EPP à Secretaria da Receita Federal do Brasil, equivalerá à comunicação obrigatória de exclusão do ==Simples Nacional== nas seguintes hipóteses:
+
+I - alteração de natureza jurídica para Sociedade Anônima, Sociedade Empresária em Comandita por Ações, Sociedade em Conta de Participação ou Estabelecimento, no Brasil, de Sociedade Estrangeira;
+
+II - inclusão de atividade econômica vedada à ==opção== pelo ==Simples Nacional==;
+
+III - inclusão de sócio pessoa jurídica;
+
+IV - inclusão de ==sócio domiciliado no exterior==;
+
+V - cisão parcial; ou
+
+VI - extinção da empresa.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -21425,7 +26461,291 @@ III - PD: parcela a deduzir constante dos Anexos I a V desta Lei Complementar, (
 
 § 1º-B. Os percentuais efetivos de cada tributo serão calculados a partir da alíquota efetiva, multiplicada pelo percentual de ==repartição== constante dos Anexos I a V desta Lei Complementar, observando-se que:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - o percentual efetivo máximo destinado ao ISS será de 5% (cinco por cento), transferindo-se eventual diferença, de forma proporcional, aos tributos federais da mesma faixa de ==receita bruta== anual; (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+II - eventual diferença centesimal entre o total dos percentuais e a alíquota efetiva será transferida para o tributo com maior percentual de ==repartição== na respectiva faixa de ==receita bruta==. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 1º-C. Na hipótese de transformação, extinção, fusão ou sucessão dos tributos referidos nos incisos IV e V do art. 13, serão mantidas as alíquotas nominais e efetivas previstas neste artigo e nos Anexos I a V desta Lei Complementar, e lei ordinária disporá sobre a ==repartição== dos valores arrecadados para os tributos federais, sem alteração no total dos percentuais de ==repartição== a eles devidos, e mantidos os percentuais de ==repartição== destinados ao ICMS e ao ISS. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 2º Em caso de início de atividade, os valores de ==receita bruta== acumulada constantes dos Anexos I a V desta Lei Complementar devem ser proporcionalizados ao número de meses de atividade no período. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 3º Sobre a ==receita bruta== auferida no mês incidirá a alíquota efetiva determinada na forma do caput e dos §§ 1º, 1º-A e 2º deste artigo, podendo tal incidência se dar, à opção do contribuinte, na forma regulamentada pelo Comitê Gestor, sobre a receita recebida no mês, sendo essa opção irretratável para todo o ano-calendário. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 4º O contribuinte deverá considerar, destacadamente, para fim de pagamento, as receitas decorrentes da: (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 227, de 13/1/2026)
+
+I - revenda de mercadorias, que serão tributadas na forma do Anexo I desta Lei Complementar; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+II - venda de mercadorias industrializadas pelo contribuinte, que serão tributadas na forma do Anexo II desta Lei Complementar; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+III - prestação de serviços de que trata o § 5º-B deste artigo e dos serviços vinculados à locação de bens imóveis e corretagem de imóveis desde que observado o disposto no inciso XV do art. 17, que serão tributados na forma do Anexo III desta Lei Complementar; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+IV - prestação de serviços de que tratam os §§ 5º-C a 5º-F e 5º-I deste artigo, que serão tributadas na forma prevista naqueles parágrafos; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+V - locação de bens móveis, que serão tributadas na forma do Anexo III desta Lei Complementar, deduzida a parcela correspondente ao ISS; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+VI - atividade com incidência simultânea de IPI e de ISS, que serão tributadas na forma do Anexo II desta Lei Complementar, deduzida a parcela correspondente ao ICMS e acrescida a parcela correspondente ao ISS prevista no Anexo III desta Lei Complementar; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 227, de 13/1/2026)
+
+VII - comercialização de medicamentos e produtos magistrais produzidos por manipulação de fórmulas:
+
+a) sob encomenda para entrega posterior ao adquirente, em caráter pessoal, mediante prescrições de profissionais habilitados ou indicação pelo farmacêutico, produzidos no próprio estabelecimento após o atendimento inicial, que serão tributadas na forma do Anexo III desta Lei Complementar;
+
+b) nos demais casos, quando serão tributadas na forma do Anexo I desta Lei Complementar. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+VIII – (Vide Lei Complementar nº 227, de 13/1/2026)
+
+IX - (Vide Lei Complementar nº 227, de 13/1/2026)
+
+§ 4º-A. O contribuinte deverá segregar, também, as receitas:
+
+I - decorrentes de operações ou prestações sujeitas à tributação concentrada em uma única etapa (monofásica), bem como, em relação ao ICMS, que o imposto já tenha sido recolhido por substituto tributário ou por antecipação tributária com encerramento de tributação; (Vide Lei Complementar nº 214, de 16/1/2025)
+
+II - sobre as quais houve retenção de ISS na forma do § 6º deste artigo e § 4º do art. 21 desta Lei Complementar, ou, na hipótese do § 22-A deste artigo, seja devido em valor fixo ao respectivo município;
+
+III - sujeitas à tributação em valor fixo ou que tenham sido objeto de isenção ou redução de ISS ou de ICMS na forma prevista nesta Lei Complementar;
+
+IV - decorrentes da exportação para o exterior, inclusive as vendas realizadas por meio de comercial exportadora ou da sociedade de propósito específico prevista no art. 56 desta Lei Complementar;
+
+V - sobre as quais o ISS seja devido a Município diverso do estabelecimento prestador, quando será recolhido no ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 5º As atividades industriais serão tributadas na forma do Anexo II desta Lei Complementar. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+VI - (REVOGADO)
+
+VII - (REVOGADO)
+
+§ 5º-A (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 5º-B. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, serão tributadas na forma do Anexo III desta Lei Complementar as seguintes atividades de prestação de serviços:
+
+I - creche, pré-escola e estabelecimento de ensino fundamental, escolas técnicas, profissionais e de ensino médio, de línguas estrangeiras, de artes, cursos técnicos de pilotagem, preparatórios para concursos, gerenciais e escolas livres, exceto as previstas nos incisos II e III do § 5º-D deste artigo;
+
+II - agência terceirizada de correios;
+
+III - agência de viagem e turismo;
+
+IV - centro de formação de condutores de veículos automotores de transporte terrestre de passageiros e de carga;
+
+V - agência lotérica;
+
+VI - (REVOGADO)
+
+VII - (REVOGADO)
+
+VIII - (REVOGADO)
+
+IX - serviços de instalação, de reparos e de manutenção em geral, bem como de usinagem, solda, tratamento e revestimento em metais;
+
+X - (REVOGADO)
+
+XI - (REVOGADO)
+
+XII - (REVOGADO)
+
+XIII - transporte municipal de passageiros;
+
+XIV - escritórios de serviços contábeis, observado o disposto nos §§ 22-B e 22-C deste artigo;
+
+XV - produções cinematográficas, audiovisuais, artísticas e culturais, sua exibição ou apresentação, inclusive no caso de música, literatura, artes cênicas, artes visuais, cinematográficas e audiovisuais.
+
+XVI - fisioterapia; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XVII - corretagem de seguros. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XVIII - arquitetura e urbanismo; (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+XIX - medicina, inclusive laboratorial, e enfermagem; (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+XX - odontologia e prótese dentária; (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+XXI - psicologia, psicanálise, terapia ocupacional, acupuntura, podologia, fonoaudiologia, clínicas de nutrição e de vacinação e bancos de leite. (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-C Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as atividades de prestação de serviços seguintes serão tributadas na forma do Anexo IV desta Lei Complementar, hipótese em que não estará incluída no ==Simples Nacional== a contribuição prevista no inciso VI do caput do art. 13 desta Lei Complementar, devendo ela ser recolhida segundo a legislação prevista para os demais contribuintes ou responsáveis:
+
+I - construção de imóveis e obras de engenharia em geral, inclusive sob a forma de subempreitada, execução de projetos e serviços de paisagismo, bem como decoração de interiores;
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+VI - serviço de vigilância, limpeza ou conservação.
+
+VII - serviços advocatícios. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 5º-D. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as seguintes atividades de prestação de serviços serão tributadas na forma do Anexo III desta Lei Complementar: (“Caput” do parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+I - administração e locação de imóveis de terceiros; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+II - academias de dança, de capoeira, de ioga e de artes marciais;
+
+III - academias de atividades físicas, desportivas, de natação e escolas de esportes;
+
+IV - elaboração de programas de computadores, inclusive jogos eletrônicos, desde que desenvolvidos em estabelecimento do optante;
+
+V - licenciamento ou cessão de direito de uso de programas de computação;
+
+VI - planejamento, confecção, manutenção e atualização de páginas eletrônicas, desde que realizados em estabelecimento do optante;
+
+VII - (REVOGADO)
+
+VIII - (REVOGADO)
+
+IX - empresas montadoras de estandes para feiras;
+
+X - (REVOGADO)
+
+XI - (REVOGADO)
+
+XII - laboratórios de análises clínicas ou de patologia clínica;
+
+XIII - serviços de tomografia, diagnósticos médicos por imagem, registros gráficos e métodos óticos, bem como ressonância magnética;
+
+XIV - serviços de prótese em geral.
+
+§ 5º-E. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as atividades de prestação de serviços de comunicação e de transportes interestadual e intermunicipal de cargas, e de transportes autorizados no inciso VI do caput do art. 17, inclusive na modalidade fluvial, serão tributadas na forma do Anexo III, deduzida a parcela correspondente ao ISS e acrescida a parcela correspondente ao ICMS prevista no Anexo I. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 5º-F. As atividades de prestação de serviços referidas no § 2º do art. 17 desta Lei Complementar serão tributadas na forma do Anexo III desta Lei Complementar, salvo se, para alguma dessas atividades, houver previsão expressa de tributação na forma dos Anexos IV ou V desta Lei Complementar. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-G. (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 5º-H. A vedação de que trata o inciso XII do caput do art. 17 desta Lei Complementar não se aplica às atividades referidas no § 5º-C deste artigo.
+
+§ 5º-I. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as seguintes atividades de prestação de serviços serão tributadas na forma do Anexo V desta Lei Complementar: (“Caput” do parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+I - (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014 e revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+II - medicina veterinária; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+III - (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014 e revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+IV - (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014 e revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+V - serviços de comissaria, de despachantes, de tradução e de interpretação; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+VI - engenharia, medição, cartografia, topografia, geologia, geodésia, testes, suporte e análises técnicas e tecnológicas, pesquisa, design, desenho e agronomia; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014, com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+VII - representação comercial e demais atividades de intermediação de negócios e serviços de terceiros; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+VIII - perícia, leilão e avaliação; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+IX - auditoria, economia, consultoria, gestão, organização, controle e administração; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+X - jornalismo e publicidade; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XI - agenciamento, exceto de mão de obra; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XII - outras atividades do setor de serviços que tenham por finalidade a prestação de serviços decorrentes do exercício de atividade intelectual, de natureza técnica, científica, desportiva, artística ou cultural, que constitua profissão regulamentada ou não, desde que não sujeitas à tributação na forma dos Anexos III, IV ou V desta Lei Complementar. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014, com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-J. As atividades de prestação de serviços a que se refere o § 5º-I serão tributadas na forma do Anexo III desta Lei Complementar caso a razão entre a folha de salários e a ==receita bruta== da pessoa jurídica seja igual ou superior a 28% (vinte e oito por cento). (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-K. Para o cálculo da razão a que se referem os §§ 5º-J e 5º-M, serão considerados, respectivamente, os montantes pagos e auferidos nos doze meses anteriores ao período de apuração para fins de enquadramento no regime tributário do ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 5º-L. (VETADO na Lei Complementar nº 155, de 27/10/2016)
+
+§ 5º-M. Quando a relação entre a folha de salários e a ==receita bruta== da ==microempresa== ou da empresa de pequeno porte for inferior a 28% (vinte e oito por cento), serão tributadas na forma do Anexo V desta Lei Complementar as atividades previstas:
+
+I - nos incisos XVI, XVIII, XIX, XX e XXI do § 5º-B deste artigo;
+
+II - no § 5º-D deste artigo. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 6º No caso dos serviços previstos no § 2º do art. 6º da Lei Complementar nº 116, de 31 de julho de 2003, prestados pelas microempresas e pelas empresas de pequeno porte, o tomador do serviço deverá reter o montante correspondente na forma da legislação do município onde estiver localizado, observado o disposto no § 4º do art. 21 desta Lei Complementar.
+
+§ 7º A sociedade de propósito específico de que trata o art. 56 desta Lei Complementar que houver adquirido mercadorias de ==microempresa== ou empresa de pequeno porte que seja sua sócia, bem como a empresa comercial exportadora que houver adquirido mercadorias ou serviços de empresa optante pelo ==Simples Nacional==, com o fim específico de exportação para o exterior, que, no prazo de 180 (cento e oitenta) dias, contado da data da emissão da nota fiscal pela vendedora, não comprovar o seu embarque para o exterior ficará sujeita ao pagamento de todos os impostos e contribuições que deixaram de ser pagos pela empresa vendedora, acrescidos de juros de mora e multa, de mora ou de ofício, calculados na forma da legislação relativa à cobrança do tributo não pago, aplicável à sociedade de propósito específico ou à própria comercial exportadora. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 8º Para efeito do disposto no § 7º deste artigo, considera-se vencido o prazo para o pagamento na data em que a empresa vendedora deveria fazê-lo, caso a venda houvesse sido efetuada para o mercado interno.
+
+§ 9º Relativamente à contribuição patronal previdenciária, devida pela vendedora, a sociedade de propósito específico de que trata o art. 56 desta Lei Complementar ou a comercial exportadora deverão recolher, no prazo previsto no § 8º deste artigo, o valor correspondente a 11% (onze por cento) do valor das mercadorias não exportadas nos termos do § 7º deste artigo.
+
+§ 10. Na hipótese do § 7º deste artigo, a sociedade de propósito específico de que trata o art. 56 desta Lei Complementar ou a empresa comercial exportadora não poderão deduzir do montante devido qualquer valor a título de crédito de Imposto sobre Produtos Industrializados - IPI da Contribuição para o PIS/PASEP ou da COFINS, decorrente da aquisição das mercadorias e serviços objeto da incidência. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 11. Na hipótese do § 7º deste artigo, a sociedade de propósito específico ou a empresa comercial exportadora deverão pagar, também, os impostos e contribuições devidos nas vendas para o mercado interno, caso, por qualquer forma, tenham alienado ou utilizado as mercadorias.
+
+§ 12. Na apuração do montante devido no mês relativo a cada tributo, para o contribuinte que apure receitas mencionadas nos incisos I a III e V do § 4º-A deste artigo, serão consideradas as reduções relativas aos tributos já recolhidos, ou sobre os quais tenha havido tributação monofásica, isenção, redução ou, no caso do ISS, que o valor tenha sido objeto de retenção ou seja devido diretamente ao Município. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 13. Para efeito de determinação da redução de que trata o § 12 deste artigo, as receitas serão discriminadas em comerciais, industriais ou de prestação de serviços, na forma dos Anexos I, II, III, IV e V desta Lei Complementar. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 14. A redução no montante a ser recolhido no ==Simples Nacional== relativo aos valores das receitas decorrentes da exportação de que trata o inciso IV do § 4º-A deste artigo corresponderá tão somente às alíquotas efetivas relativas à Cofins, à Contribuição para o PIS/Pasep, ao IPI, ao ICMS e ao ISS, apuradas com base nos Anexos I a V desta Lei Complementar. (“Caput’ do parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+I - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+II - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 14-A (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 15. Será disponibilizado sistema eletrônico para realização do cálculo simplificado do valor mensal devido referente ao ==Simples Nacional==.
+
+§ 15-A. As informações prestadas no sistema eletrônico de cálculo de que trata o § 15:
+
+I - têm caráter declaratório, constituindo confissão de dívida e instrumento hábil e suficiente para a exigência dos tributos e contribuições que não tenham sido recolhidos resultantes das informações nele prestadas; e
+
+II - deverão ser fornecidas à Secretaria da Receita Federal do Brasil até o vencimento do prazo para pagamento dos tributos devidos no ==Simples Nacional== em cada mês, relativamente aos fatos geradores ocorridos no mês anterior. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 16. Na hipótese do § 12 do art. 3º, a parcela de ==receita bruta== que exceder o montante determinado no § 10 daquele artigo estará sujeita às alíquotas máximas previstas nos Anexos I a V desta Lei Complementar, proporcionalmente, conforme o caso. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 16-A. O disposto no § 16 aplica-se, ainda, às hipóteses de que trata o § 9º do art. 3º, a partir do mês em que ocorrer o excesso do limite da ==receita bruta== anual e até o mês anterior aos efeitos da exclusão.
+
+§ 17. Na hipótese do § 13 do art. 3º, a parcela de ==receita bruta== que exceder os montantes determinados no § 11 daquele artigo estará sujeita, em relação aos percentuais aplicáveis ao ICMS e ao ISS, às alíquotas máximas correspondentes a essas faixas previstas nos Anexos I a V desta Lei Complementar, proporcionalmente, conforme o caso. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 17-A. O disposto no § 17 aplica-se, ainda, à hipótese de que trata o § 1º do art. 20, a partir do mês em que ocorrer o excesso do limite da ==receita bruta== anual e até o mês anterior aos efeitos do impedimento. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 17-B (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 17-C (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 18. Os Estados, o Distrito Federal e os Municípios, no âmbito das respectivas competências, poderão estabelecer, na forma definida pelo Comitê Gestor, independentemente da ==receita bruta== recebida no mês pelo contribuinte, valores fixos mensais para o recolhimento do ICMS e do ISS devido por ==microempresa== que aufira ==receita bruta==, no ano-calendário anterior, de até o limite máximo previsto na segunda faixa de receitas brutas anuais constantes dos Anexos I a VI, ficando a microempresa sujeita a esses valores durante todo o ano-calendário, ressalvado o disposto no § 18-A. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 18-A. A ==microempresa== que, no ano-calendário, exceder o limite de ==receita bruta== previsto no § 18 fica impedida de recolher o ICMS ou o ISS pela sistemática de valor fixo, a partir do mês subsequente à ocorrência do excesso, sujeitando-se à apuração desses tributos na forma das demais empresas optantes pelo ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 19. Os valores estabelecidos no § 18 deste artigo não poderão exceder a 50% (cinquenta por cento) do maior recolhimento possível do tributo para a faixa de enquadramento prevista na tabela do caput deste artigo, respeitados os acréscimos decorrentes do tipo de atividade da empresa estabelecidos no § 5º deste artigo.
+
+§ 20. Na hipótese em que o Estado, o Município ou o Distrito Federal concedam isenção ou redução do ICMS ou do ISS devido por ==microempresa== ou empresa de pequeno porte, ou ainda determine recolhimento de valor fixo para esses tributos, na forma do § 18 deste artigo, será realizada redução proporcional ou ajuste do valor a ser recolhido, na forma definida em resolução do Comitê Gestor.
+
+§ 20-A. A concessão dos benefícios de que trata o § 20 deste artigo poderá ser realizada:
+
+I - mediante deliberação exclusiva e unilateral do Estado, do Distrito Federal ou do Município concedente;
+
+II - de modo diferenciado para cada ramo de atividade.
+
+§ 20-B. A União, os Estados e o Distrito Federal poderão, em lei específica destinada à ME ou EPP optante pelo ==Simples Nacional==, estabelecer isenção ou redução de COFINS, Contribuição para o PIS/PASEP e ICMS para produtos da cesta básica, discriminando a abrangência da sua concessão. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 21. O valor a ser recolhido na forma do disposto no § 20 deste artigo, exclusivamente na hipótese de isenção, não integrará o montante a ser partilhado com o respectivo Município, Estado ou Distrito Federal.
+
+§ 22. (REVOGADO)
+
+§ 22-A. A atividade constante do inciso XIV do § 5º-B deste artigo recolherá o ISS em valor fixo, na forma da legislação municipal. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 22-B. Os escritórios de serviços contábeis, individualmente ou por meio de suas entidades representativas de classe, deverão:
+
+I - promover atendimento gratuito relativo à inscrição, à opção de que trata o art. 18-A desta Lei Complementar e à primeira declaração anual simplificada da ==microempresa== individual, podendo, para tanto, por meio de suas entidades representativas de classe, firmar convênios e acordos com a União, os Estados, o Distrito Federal e os Municípios, por intermédio dos seus órgãos vinculados;
+
+II - fornecer, na forma estabelecida pelo Comitê Gestor, resultados de pesquisas quantitativas e qualitativas relativas às microempresas e empresas de pequeno porte optantes pelo ==Simples Nacional== por eles atendidas;
+
+III - promover eventos de orientação fiscal, contábil e tributária para as microempresas e empresas de pequeno porte optantes pelo ==Simples Nacional== por eles atendidas.
+
+§ 22-C. Na hipótese de descumprimento das obrigações de que trata o § 22-B deste artigo, o escritório será excluído do ==Simples Nacional==, com efeitos a partir do mês subsequente ao do descumprimento, na forma regulamentada pelo Comitê Gestor.
+
+§ 23. Da base de cálculo do ISS será abatido o material fornecido pelo prestador dos serviços previstos nos itens 7.02 e 7.05 da lista de serviços anexa à Lei Complementar nº 116, de 31 de julho de 2003. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 24. Para efeito de aplicação do § 5º-K, considera-se folha de salários, incluídos encargos, o montante pago, nos doze meses anteriores ao período de apuração, a título de remunerações a pessoas físicas decorrentes do trabalho, acrescido do montante efetivamente recolhido a título de contribuição patronal previdenciária e FGTS, incluídas as retiradas de pró-labore. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 25. Para efeito do disposto no § 24 deste artigo, deverão ser consideradas tão somente as remunerações informadas na forma prevista no inciso IV do caput do art. 32 da Lei nº 8.212, de 24 de julho de 1991.
+
+§ 26. Não são considerados, para efeito do disposto no § 24, valores pagos a título de aluguéis e de distribuição de lucros, observado o disposto no § 1º do art. 14.
+
+§ 27. (VETADO na Lei Complementar nº 155, de 27/10/2016)
 
 
 > **Como já foi cobrado — CEBRASPE / 2024**
@@ -21509,7 +26829,67 @@ II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, ==rec
 
 § 1º-A (Vide Lei Complementar nº 214, de 16/1/2025)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º No caso de início de atividade no próprio ano-calendário, o limite a que se refere o caput deste artigo será proporcional ao número de meses em que a ==microempresa== ou a empresa de pequeno porte houver exercido atividade, inclusive as frações de meses.
+
+§ 3º O enquadramento do empresário ou da sociedade simples ou empresária como ==microempresa== ou empresa de pequeno porte bem como o seu desenquadramento não implicarão alteração, denúncia ou qualquer restrição em relação a contratos por elas anteriormente firmados.
+
+§ 4º Não poderá se beneficiar do tratamento jurídico diferenciado previsto nesta Lei Complementar, incluído o regime de que trata o art. 12 desta Lei Complementar, para nenhum efeito legal, a pessoa jurídica:
+
+I - de cujo capital participe outra pessoa jurídica;
+
+II - que seja filial, sucursal, agência ou representação, no País, de pessoa jurídica com sede no exterior;
+
+III - de cujo capital participe pessoa física que seja inscrita como empresário ou seja sócia de outra empresa que receba tratamento jurídico diferenciado nos termos desta Lei Complementar, desde que a ==receita bruta== global ultrapasse o limite de que trata o inciso II do caput deste artigo;
+
+IV - cujo titular ou sócio participe com mais de 10% (dez por cento) do capital de outra empresa não beneficiada por esta Lei Complementar, desde que a ==receita bruta== global ultrapasse o limite de que trata o inciso II do caput deste artigo;
+
+V - cujo sócio ou titular de fato ou de direito seja administrador ou equiparado de outra pessoa jurídica com fins lucrativos, desde que a ==receita bruta== global ultrapasse o limite de que trata o inciso II do caput; (Inciso com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+VI - constituída sob a forma de cooperativas, salvo as de consumo;
+
+VII - que participe do capital de outra pessoa jurídica;
+
+VIII - que exerça atividade de banco comercial, de investimentos e de desenvolvimento, de caixa econômica, de sociedade de crédito, financiamento e investimento ou de crédito imobiliário, de corretora ou de distribuidora de títulos, valores mobiliários e câmbio, de empresa de arrendamento mercantil, de seguros privados e de capitalização ou de previdência complementar;
+
+IX - resultante ou remanescente de cisão ou qualquer outra forma de desmembramento de pessoa jurídica que tenha ocorrido em um dos 5 (cinco) anos-calendário anteriores;
+
+X - constituída sob a forma de sociedade por ações.
+
+XI - cujos titulares ou sócios guardem, cumulativamente, com o contratante do serviço, relação de pessoalidade, subordinação e habitualidade. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XII - que tenha filial, sucursal, agência ou representação no exterior. (Inciso acrescido pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 5º O disposto nos incisos IV e VII do § 4º deste artigo não se aplica à participação no capital de cooperativas de crédito, bem como em centrais de compras, bolsas de subcontratação, no consórcio referido no art. 50 desta Lei Complementar e na sociedade de propósito específico prevista no art. 56 desta Lei Complementar, e em associações assemelhadas, sociedades de interesse econômico, sociedades de garantia solidária e outros tipos de sociedade, que tenham como objetivo social a defesa exclusiva dos interesses econômicos das microempresas e empresas de pequeno porte.
+
+§ 6º Na hipótese de a ==microempresa== ou empresa de pequeno porte incorrer em alguma das situações previstas nos incisos do § 4º, será excluída do tratamento jurídico diferenciado previsto nesta Lei Complementar, bem como do regime de que trata o art. 12, com efeitos a partir do mês seguinte ao que incorrida a situação impeditiva.
+
+§ 7º Observado o disposto no § 2º deste artigo, no caso de início de atividades, a ==microempresa== que, no ano-calendário, exceder o limite de ==receita bruta== anual previsto no inciso I do caput deste artigo passa, no ano-calendário seguinte, à condição de empresa de pequeno porte.
+
+§ 8º Observado o disposto no § 2º deste artigo, no caso de início de atividades, a empresa de pequeno porte que, no ano-calendário, não ultrapassar o limite de ==receita bruta== anual previsto no inciso I do caput deste artigo passa, no ano-calendário seguinte, à condição de ==microempresa==.
+
+§ 9º A empresa de pequeno porte que, no ano-calendário, exceder o limite de ==receita bruta== anual previsto no inciso II do caput fica excluída, no mês subsequente à ocorrência do excesso, do tratamento jurídico diferenciado previsto nesta Lei Complementar, incluído o regime de que trata o art. 12, para todos os efeitos legais, ressalvado o disposto nos §§ 9º-A, 10 e 12.
+
+§ 9º-A. Os efeitos da exclusão prevista no § 9º dar-se-ão no ano-calendário subsequente se o excesso verificado em relação à ==receita bruta== não for superior a 20% (vinte por cento) do limite referido no inciso II do caput.
+
+§ 10. A empresa de pequeno porte que no decurso do ano-calendário de início de atividade ultrapassar o limite proporcional de ==receita bruta== de que trata o § 2º estará excluída do tratamento jurídico diferenciado previsto nesta Lei Complementar, bem como do regime de que trata o art. 12 desta Lei Complementar, com efeitos retroativos ao início de suas atividades.
+
+§ 11. Na hipótese de o Distrito Federal, os Estados e os respectivos Municípios adotarem um dos limites previstos nos incisos I e II do caput do art. 19 e no art. 20, caso a ==receita bruta== auferida pela empresa durante o ano-calendário de início de atividade ultrapasse 1/12 (um doze avos) do limite estabelecido multiplicado pelo número de meses de funcionamento nesse período, a empresa não poderá recolher o ICMS e o ISS na forma do ==Simples Nacional==, relativos ao estabelecimento localizado na unidade da federação que os houver adotado, com efeitos retroativos ao início de suas atividades. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 12. A exclusão de que trata o § 10 não retroagirá ao início das atividades se o excesso verificado em relação à ==receita bruta== não for superior a 20% (vinte por cento) do respectivo limite referido naquele parágrafo, hipótese em que os efeitos da exclusão dar-se-ão no ano-calendário subsequente.
+
+§ 13. O impedimento de que trata o § 11 não retroagirá ao início das atividades se o excesso verificado em relação à ==receita bruta== não for superior a 20% (vinte por cento) dos respectivos limites referidos naquele parágrafo, hipótese em que os efeitos do impedimento ocorrerão no ano-calendário subsequente. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 14. Para fins de enquadramento como ==microempresa== ou empresa de pequeno porte, poderão ser auferidas receitas no mercado interno até o limite previsto no inciso II do caput ou no § 2º, conforme o caso, e, adicionalmente, receitas decorrentes da exportação de mercadorias ou serviços, inclusive quando realizada por meio de comercial exportadora ou da sociedade de propósito específico prevista no art. 56 desta Lei Complementar, desde que as receitas de exportação também não excedam os referidos limites de ==receita bruta== anual. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 15. Na hipótese do § 14, para fins de determinação da alíquota de que trata o § 1º do art. 18, da base de cálculo prevista em seu § 3º e das majorações de alíquotas previstas em seus §§ 16, 16-A, 17 e 17-A, serão consideradas separadamente as receitas brutas auferidas no mercado interno e aquelas decorrentes da exportação. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 16. O disposto neste artigo será regulamentado por resolução do CGSN. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 17. (VETADO na Lei Complementar nº 155, de 27/10/2016)
+
+§ 18. (VETADO na Lei Complementar nº 155, de 27/10/2016)
+
+§ 19. Para fins do disposto nesta Lei Complementar, devem ser consideradas todas as atividades econômicas exercidas, as receitas brutas auferidas e os débitos tributários das entidades de que trata o caput e o art. 18-A, ainda que em inscrições cadastrais distintas ou na qualidade de contribuinte individual, em um mesmo ano-calendário. (Parágrafo acrescido pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -21619,7 +26999,93 @@ IX - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementa
 
 X - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 1º O recolhimento na forma deste artigo não exclui a incidência dos seguintes impostos ou contribuições, devidos na qualidade de contribuinte ou responsável, em relação aos quais será observada a legislação aplicável às demais pessoas jurídicas:
+
+I - Imposto sobre Operações de Crédito, Câmbio e Seguro, ou Relativas a Títulos ou Valores Mobiliários - IOF;
+
+II - Imposto sobre a Importação de Produtos Estrangeiros - II;
+
+III - Imposto sobre a Exportação, para o Exterior, de Produtos Nacionais ou Nacionalizados - IE;
+
+IV - Imposto sobre a Propriedade Territorial Rural - ITR;
+
+V - Imposto de Renda, relativo aos rendimentos ou ganhos líquidos auferidos em aplicações de renda fixa ou variável;
+
+VI - Imposto de Renda relativo aos ganhos de capital auferidos na alienação de bens do ativo permanente;
+
+VII - (Revogado pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+VIII - Contribuição para o Fundo de Garantia do Tempo de Serviço - FGTS;
+
+IX - Contribuição para manutenção da Seguridade Social, relativa ao trabalhador;
+
+X - Contribuição para a Seguridade Social, relativa à pessoa do empresário, na qualidade de contribuinte individual;
+
+XI - Imposto de Renda relativo aos pagamentos ou créditos efetuados pela pessoa jurídica a pessoas físicas;
+
+XII - Contribuição para o PIS/PASEP, COFINS e IPI incidentes na importação de bens e serviços;
+
+XII-A (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+XII-B (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+XIII - ICMS devido: (Vide Lei Complementar nº 214, de 16/1/2025)
+
+a) nas operações sujeitas ao regime de substituição tributária, tributação concentrada em uma única etapa (monofásica) e sujeitas ao regime de antecipação do recolhimento do imposto com encerramento de tributação, envolvendo combustíveis e lubrificantes; energia elétrica; cigarros e outros produtos derivados do fumo; bebidas; óleos e azeites vegetais comestíveis; farinha de trigo e misturas de farinha de trigo; massas alimentícias; açúcares; produtos lácteos; carnes e suas preparações; preparações à base de cereais; chocolates; produtos de padaria e da indústria de bolachas e biscoitos; sorvetes e preparados para fabricação de sorvetes em máquinas; cafés e mates, seus extratos, essências e concentrados; preparações para molhos e molhos preparados; preparações de produtos vegetais; rações para animais domésticos; veículos automotivos e automotores, suas peças, componentes e acessórios; pneumáticos; câmaras de ar e protetores de borracha; medicamentos e outros produtos farmacêuticos para uso humano ou veterinário; cosméticos; produtos de perfumaria e de higiene pessoal; papéis; plásticos; canetas e malas; cimentos; cal e argamassas; produtos cerâmicos; vidros; obras de metal e plástico para construção; telhas e caixas d'água; tintas e vernizes; produtos eletrônicos, eletroeletrônicos e eletrodomésticos; fios; cabos e outros condutores; transformadores elétricos e reatores; disjuntores; interruptores e tomadas; isoladores; para-raios e lâmpadas; máquinas e aparelhos de ar-condicionado; centrifugadores de uso doméstico; aparelhos e instrumentos de pesagem de uso doméstico; extintores; aparelhos ou máquinas de barbear; máquinas de cortar o cabelo ou de tosquiar; aparelhos de depilar, com motor elétrico incorporado; aquecedores elétricos de água para uso doméstico e termômetros; ferramentas; álcool etílico; sabões em pó e líquidos para roupas; detergentes; alvejantes; esponjas; palhas de aço e amaciantes de roupas; venda de mercadorias pelo sistema porta a porta; nas operações sujeitas ao regime de substituição tributária pelas operações anteriores; e nas prestações de serviços sujeitas aos regimes de substituição tributária e de antecipação de recolhimento do imposto com encerramento de tributação; (Alínea com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação)
+
+b) por terceiro, a que o contribuinte se ache obrigado, por força da legislação estadual ou distrital vigente;
+
+c) na entrada, no território do Estado ou do Distrito Federal, de petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, bem como energia elétrica, quando não destinados à comercialização ou industrialização;
+
+d) por ocasião do desembaraço aduaneiro;
+
+e) na aquisição ou manutenção em estoque de mercadoria desacobertada de documento fiscal;
+
+f) na operação ou prestação desacobertada de documento fiscal;
+
+g) nas operações com bens ou mercadorias sujeitas ao regime de antecipação do recolhimento do imposto, nas aquisições em outros Estados e Distrito Federal:
+
+1. com encerramento da tributação, observado o disposto no inciso IV do § 4º do art. 18 desta Lei Complementar;
+
+2. sem encerramento da tributação, hipótese em que será cobrada a diferença entre a alíquota interna e a interestadual, sendo vedada a agregação de qualquer valor;
+
+h) nas aquisições em outros Estados e no Distrito Federal de bens ou mercadorias, não sujeitas ao regime de antecipação do recolhimento do imposto, relativo à diferença entre a alíquota interna e a interestadual;
+
+XIV - ISS devido: (Vide Lei Complementar nº 214, de 16/1/2025)
+
+a) em relação aos serviços sujeitos à substituição tributária ou retenção na fonte;
+
+b) na importação de serviços;
+
+XIV-A (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+XV - demais tributos de competência da União, dos Estados, do Distrito Federal ou dos Municípios, não relacionados nos incisos anteriores.
+
+§ 1º-A Os valores repassados aos profissionais de que trata a Lei nº 12.592, de 18 de janeiro de 2012, contratados por meio de parceria, nos termos da legislação civil, não integrarão a ==receita bruta== da empresa contratante para fins de tributação, cabendo ao contratante a retenção e o recolhimento dos tributos devidos pelo contratado. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 2º Observada a legislação aplicável, a incidência do imposto de renda na fonte, na hipótese do inciso V do § 1º deste artigo, será definitiva.
+
+§ 3º As ==microempresas== e empresas de pequeno porte optantes pelo ==Simples Nacional== ficam dispensadas do pagamento das demais contribuições instituídas pela União, inclusive as contribuições para as entidades privadas de serviço social e de formação profissional vinculadas ao sistema sindical, de que trata o art. 240 da Constituição Federal, e demais entidades de serviço social autônomo.
+
+§ 4º (VETADO).
+
+§ 5º A diferença entre a alíquota interna e a interestadual de que tratam as alíneas g e h do inciso XIII do § 1º deste artigo será calculada tomando-se por base as alíquotas aplicáveis às pessoas jurídicas não optantes pelo ==Simples Nacional==.
+
+§ 6º O Comitê Gestor do ==Simples Nacional==:
+
+I - disciplinará a forma e as condições em que será atribuída à microempresa ou empresa de pequeno porte optante pelo ==Simples Nacional== a qualidade de substituta tributária; e
+
+II - poderá disciplinar a forma e as condições em que será estabelecido o regime de antecipação do ICMS previsto na alínea g do inciso XIII do § 1º deste artigo. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 7º O disposto na alínea a do inciso XIII do § 1º será disciplinado por convênio celebrado pelos Estados e pelo Distrito Federal, ouvidos o CGSN e os representantes dos segmentos econômicos envolvidos. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação)
+
+§ 8º Em relação às bebidas não alcóolicas, massas alimentícias, produtos lácteos, carnes e suas preparações, preparações à base de cereais, chocolates, produtos de padaria e da indústria de bolachas e biscoitos, preparações para molhos e molhos preparados, preparações de produtos vegetais, telhas e outros produtos cerâmicos para construção e detergentes, aplica-se o disposto na alínea a do inciso XIII do § 1º aos fabricados em escala industrial relevante em cada segmento, observado o disposto no § 7º. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação)
+
+§ 9º (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+§ 10. (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+§ 11. (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -21657,7 +27123,291 @@ III - PD: parcela a deduzir constante dos Anexos I a V desta Lei Complementar, (
 
 § 1º-B. Os percentuais efetivos de cada tributo serão calculados a partir da alíquota efetiva, multiplicada pelo percentual de repartição constante dos Anexos I a V desta Lei Complementar, observando-se que:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - o percentual efetivo máximo destinado ao ISS será de 5% (cinco por cento), transferindo-se eventual diferença, de forma proporcional, aos tributos federais da mesma faixa de ==receita bruta== anual; (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+II - eventual diferença centesimal entre o total dos percentuais e a alíquota efetiva será transferida para o tributo com maior percentual de repartição na respectiva faixa de ==receita bruta==. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 1º-C. Na hipótese de transformação, extinção, fusão ou sucessão dos tributos referidos nos incisos IV e V do art. 13, serão mantidas as alíquotas nominais e efetivas previstas neste artigo e nos Anexos I a V desta Lei Complementar, e lei ordinária disporá sobre a repartição dos valores arrecadados para os tributos federais, sem alteração no total dos percentuais de repartição a eles devidos, e mantidos os percentuais de repartição destinados ao ICMS e ao ISS. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 2º Em caso de início de atividade, os valores de ==receita bruta== acumulada constantes dos Anexos I a V desta Lei Complementar devem ser proporcionalizados ao número de meses de atividade no período. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 3º Sobre a ==receita bruta== auferida no mês incidirá a alíquota efetiva determinada na forma do caput e dos §§ 1º, 1º-A e 2º deste artigo, podendo tal incidência se dar, à opção do contribuinte, na forma regulamentada pelo Comitê Gestor, sobre a receita recebida no mês, sendo essa opção irretratável para todo o ano-calendário. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 4º O contribuinte deverá considerar, destacadamente, para fim de pagamento, as receitas decorrentes da: (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 227, de 13/1/2026)
+
+I - revenda de mercadorias, que serão tributadas na forma do Anexo I desta Lei Complementar; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+II - venda de mercadorias industrializadas pelo contribuinte, que serão tributadas na forma do Anexo II desta Lei Complementar; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+III - prestação de serviços de que trata o § 5º-B deste artigo e dos serviços vinculados à locação de bens imóveis e corretagem de imóveis desde que observado o disposto no inciso XV do art. 17, que serão tributados na forma do Anexo III desta Lei Complementar; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+IV - prestação de serviços de que tratam os §§ 5º-C a 5º-F e 5º-I deste artigo, que serão tributadas na forma prevista naqueles parágrafos; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+V - locação de bens móveis, que serão tributadas na forma do Anexo III desta Lei Complementar, deduzida a parcela correspondente ao ISS; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+VI - atividade com incidência simultânea de IPI e de ISS, que serão tributadas na forma do Anexo II desta Lei Complementar, deduzida a parcela correspondente ao ICMS e acrescida a parcela correspondente ao ISS prevista no Anexo III desta Lei Complementar; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 227, de 13/1/2026)
+
+VII - comercialização de medicamentos e produtos magistrais produzidos por manipulação de fórmulas:
+
+a) sob encomenda para entrega posterior ao adquirente, em caráter pessoal, mediante prescrições de profissionais habilitados ou indicação pelo farmacêutico, produzidos no próprio estabelecimento após o atendimento inicial, que serão tributadas na forma do Anexo III desta Lei Complementar;
+
+b) nos demais casos, quando serão tributadas na forma do Anexo I desta Lei Complementar. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+VIII – (Vide Lei Complementar nº 227, de 13/1/2026)
+
+IX - (Vide Lei Complementar nº 227, de 13/1/2026)
+
+§ 4º-A. O contribuinte deverá segregar, também, as receitas:
+
+I - decorrentes de operações ou prestações sujeitas à tributação concentrada em uma única etapa (monofásica), bem como, em relação ao ICMS, que o imposto já tenha sido recolhido por substituto tributário ou por antecipação tributária com encerramento de tributação; (Vide Lei Complementar nº 214, de 16/1/2025)
+
+II - sobre as quais houve retenção de ISS na forma do § 6º deste artigo e § 4º do art. 21 desta Lei Complementar, ou, na hipótese do § 22-A deste artigo, seja devido em valor fixo ao respectivo município;
+
+III - sujeitas à tributação em valor fixo ou que tenham sido objeto de isenção ou redução de ISS ou de ICMS na forma prevista nesta Lei Complementar;
+
+IV - decorrentes da exportação para o exterior, inclusive as vendas realizadas por meio de comercial exportadora ou da sociedade de propósito específico prevista no art. 56 desta Lei Complementar;
+
+V - sobre as quais o ISS seja devido a Município diverso do estabelecimento prestador, quando será recolhido no ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 5º As atividades industriais serão tributadas na forma do Anexo II desta Lei Complementar. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+VI - (REVOGADO)
+
+VII - (REVOGADO)
+
+§ 5º-A (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 5º-B. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, serão tributadas na forma do Anexo III desta Lei Complementar as seguintes atividades de prestação de serviços:
+
+I - creche, pré-escola e estabelecimento de ensino fundamental, escolas técnicas, profissionais e de ensino médio, de línguas estrangeiras, de artes, cursos técnicos de pilotagem, preparatórios para concursos, gerenciais e escolas livres, exceto as previstas nos incisos II e III do § 5º-D deste artigo;
+
+II - agência terceirizada de correios;
+
+III - agência de viagem e turismo;
+
+IV - centro de formação de condutores de veículos automotores de transporte terrestre de passageiros e de carga;
+
+V - agência lotérica;
+
+VI - (REVOGADO)
+
+VII - (REVOGADO)
+
+VIII - (REVOGADO)
+
+IX - serviços de instalação, de reparos e de manutenção em geral, bem como de usinagem, solda, tratamento e revestimento em metais;
+
+X - (REVOGADO)
+
+XI - (REVOGADO)
+
+XII - (REVOGADO)
+
+XIII - transporte municipal de passageiros;
+
+XIV - escritórios de serviços contábeis, observado o disposto nos §§ 22-B e 22-C deste artigo;
+
+XV - produções cinematográficas, audiovisuais, artísticas e culturais, sua exibição ou apresentação, inclusive no caso de música, literatura, artes cênicas, artes visuais, cinematográficas e audiovisuais.
+
+XVI - fisioterapia; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XVII - corretagem de seguros. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XVIII - arquitetura e urbanismo; (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+XIX - medicina, inclusive laboratorial, e enfermagem; (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+XX - odontologia e prótese dentária; (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+XXI - psicologia, psicanálise, terapia ocupacional, acupuntura, podologia, fonoaudiologia, clínicas de nutrição e de vacinação e bancos de leite. (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-C Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as atividades de prestação de serviços seguintes serão tributadas na forma do Anexo IV desta Lei Complementar, hipótese em que não estará incluída no ==Simples Nacional== a contribuição prevista no inciso VI do caput do art. 13 desta Lei Complementar, devendo ela ser recolhida segundo a legislação prevista para os demais contribuintes ou responsáveis:
+
+I - construção de imóveis e obras de engenharia em geral, inclusive sob a forma de subempreitada, execução de projetos e serviços de paisagismo, bem como decoração de interiores;
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+VI - serviço de vigilância, limpeza ou conservação.
+
+VII - serviços advocatícios. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 5º-D. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as seguintes atividades de prestação de serviços serão tributadas na forma do Anexo III desta Lei Complementar: (“Caput” do parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+I - administração e locação de imóveis de terceiros; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+II - academias de dança, de capoeira, de ioga e de artes marciais;
+
+III - academias de atividades físicas, desportivas, de natação e escolas de esportes;
+
+IV - elaboração de programas de computadores, inclusive jogos eletrônicos, desde que desenvolvidos em estabelecimento do optante;
+
+V - licenciamento ou cessão de direito de uso de programas de computação;
+
+VI - planejamento, confecção, manutenção e atualização de páginas eletrônicas, desde que realizados em estabelecimento do optante;
+
+VII - (REVOGADO)
+
+VIII - (REVOGADO)
+
+IX - empresas montadoras de estandes para feiras;
+
+X - (REVOGADO)
+
+XI - (REVOGADO)
+
+XII - laboratórios de análises clínicas ou de patologia clínica;
+
+XIII - serviços de tomografia, diagnósticos médicos por imagem, registros gráficos e métodos óticos, bem como ressonância magnética;
+
+XIV - serviços de prótese em geral.
+
+§ 5º-E. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as atividades de prestação de serviços de comunicação e de transportes interestadual e intermunicipal de cargas, e de transportes autorizados no inciso VI do caput do art. 17, inclusive na modalidade fluvial, serão tributadas na forma do Anexo III, deduzida a parcela correspondente ao ISS e acrescida a parcela correspondente ao ICMS prevista no Anexo I. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 5º-F. As atividades de prestação de serviços referidas no § 2º do art. 17 desta Lei Complementar serão tributadas na forma do Anexo III desta Lei Complementar, salvo se, para alguma dessas atividades, houver previsão expressa de tributação na forma dos Anexos IV ou V desta Lei Complementar. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-G. (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 5º-H. A vedação de que trata o inciso XII do caput do art. 17 desta Lei Complementar não se aplica às atividades referidas no § 5º-C deste artigo.
+
+§ 5º-I. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as seguintes atividades de prestação de serviços serão tributadas na forma do Anexo V desta Lei Complementar: (“Caput” do parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+I - (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014 e revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+II - medicina veterinária; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+III - (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014 e revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+IV - (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014 e revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+V - serviços de comissaria, de despachantes, de tradução e de interpretação; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+VI - engenharia, medição, cartografia, topografia, geologia, geodésia, testes, suporte e análises técnicas e tecnológicas, pesquisa, design, desenho e agronomia; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014, com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+VII - representação comercial e demais atividades de intermediação de negócios e serviços de terceiros; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+VIII - perícia, leilão e avaliação; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+IX - auditoria, economia, consultoria, gestão, organização, controle e administração; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+X - jornalismo e publicidade; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XI - agenciamento, exceto de mão de obra; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XII - outras atividades do setor de serviços que tenham por finalidade a prestação de serviços decorrentes do exercício de atividade intelectual, de natureza técnica, científica, desportiva, artística ou cultural, que constitua profissão regulamentada ou não, desde que não sujeitas à tributação na forma dos Anexos III, IV ou V desta Lei Complementar. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014, com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-J. As atividades de prestação de serviços a que se refere o § 5º-I serão tributadas na forma do Anexo III desta Lei Complementar caso a razão entre a folha de salários e a ==receita bruta== da pessoa jurídica seja igual ou superior a 28% (vinte e oito por cento). (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-K. Para o cálculo da razão a que se referem os §§ 5º-J e 5º-M, serão considerados, respectivamente, os montantes pagos e auferidos nos doze meses anteriores ao período de apuração para fins de enquadramento no regime tributário do ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 5º-L. (VETADO na Lei Complementar nº 155, de 27/10/2016)
+
+§ 5º-M. Quando a relação entre a folha de salários e a ==receita bruta== da microempresa ou da empresa de pequeno porte for inferior a 28% (vinte e oito por cento), serão tributadas na forma do Anexo V desta Lei Complementar as atividades previstas:
+
+I - nos incisos XVI, XVIII, XIX, XX e XXI do § 5º-B deste artigo;
+
+II - no § 5º-D deste artigo. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 6º No caso dos serviços previstos no § 2º do art. 6º da Lei Complementar nº 116, de 31 de julho de 2003, prestados pelas ==microempresas== e pelas empresas de pequeno porte, o tomador do serviço deverá reter o montante correspondente na forma da legislação do município onde estiver localizado, observado o disposto no § 4º do art. 21 desta Lei Complementar.
+
+§ 7º A sociedade de propósito específico de que trata o art. 56 desta Lei Complementar que houver adquirido mercadorias de microempresa ou empresa de pequeno porte que seja sua sócia, bem como a empresa comercial exportadora que houver adquirido mercadorias ou serviços de empresa optante pelo ==Simples Nacional==, com o fim específico de exportação para o exterior, que, no prazo de 180 (cento e oitenta) dias, contado da data da emissão da nota fiscal pela vendedora, não comprovar o seu embarque para o exterior ficará sujeita ao pagamento de todos os impostos e contribuições que deixaram de ser pagos pela empresa vendedora, acrescidos de juros de mora e multa, de mora ou de ofício, calculados na forma da legislação relativa à cobrança do tributo não pago, aplicável à sociedade de propósito específico ou à própria comercial exportadora. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 8º Para efeito do disposto no § 7º deste artigo, considera-se vencido o prazo para o pagamento na data em que a empresa vendedora deveria fazê-lo, caso a venda houvesse sido efetuada para o mercado interno.
+
+§ 9º Relativamente à contribuição patronal previdenciária, devida pela vendedora, a sociedade de propósito específico de que trata o art. 56 desta Lei Complementar ou a comercial exportadora deverão recolher, no prazo previsto no § 8º deste artigo, o valor correspondente a 11% (onze por cento) do valor das mercadorias não exportadas nos termos do § 7º deste artigo.
+
+§ 10. Na hipótese do § 7º deste artigo, a sociedade de propósito específico de que trata o art. 56 desta Lei Complementar ou a empresa comercial exportadora não poderão deduzir do montante devido qualquer valor a título de crédito de Imposto sobre Produtos Industrializados - IPI da Contribuição para o PIS/PASEP ou da COFINS, decorrente da aquisição das mercadorias e serviços objeto da incidência. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 11. Na hipótese do § 7º deste artigo, a sociedade de propósito específico ou a empresa comercial exportadora deverão pagar, também, os impostos e contribuições devidos nas vendas para o mercado interno, caso, por qualquer forma, tenham alienado ou utilizado as mercadorias.
+
+§ 12. Na apuração do montante devido no mês relativo a cada tributo, para o contribuinte que apure receitas mencionadas nos incisos I a III e V do § 4º-A deste artigo, serão consideradas as reduções relativas aos tributos já recolhidos, ou sobre os quais tenha havido tributação monofásica, isenção, redução ou, no caso do ISS, que o valor tenha sido objeto de retenção ou seja devido diretamente ao Município. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 13. Para efeito de determinação da redução de que trata o § 12 deste artigo, as receitas serão discriminadas em comerciais, industriais ou de prestação de serviços, na forma dos Anexos I, II, III, IV e V desta Lei Complementar. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 14. A redução no montante a ser recolhido no ==Simples Nacional== relativo aos valores das receitas decorrentes da exportação de que trata o inciso IV do § 4º-A deste artigo corresponderá tão somente às alíquotas efetivas relativas à Cofins, à Contribuição para o PIS/Pasep, ao IPI, ao ICMS e ao ISS, apuradas com base nos Anexos I a V desta Lei Complementar. (“Caput’ do parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+I - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+II - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 14-A (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 15. Será disponibilizado sistema eletrônico para realização do cálculo simplificado do valor mensal devido referente ao ==Simples Nacional==.
+
+§ 15-A. As informações prestadas no sistema eletrônico de cálculo de que trata o § 15:
+
+I - têm caráter declaratório, constituindo confissão de dívida e instrumento hábil e suficiente para a exigência dos tributos e contribuições que não tenham sido recolhidos resultantes das informações nele prestadas; e
+
+II - deverão ser fornecidas à Secretaria da Receita Federal do Brasil até o vencimento do prazo para pagamento dos tributos devidos no ==Simples Nacional== em cada mês, relativamente aos fatos geradores ocorridos no mês anterior. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 16. Na hipótese do § 12 do art. 3º, a parcela de ==receita bruta== que exceder o montante determinado no § 10 daquele artigo estará sujeita às alíquotas máximas previstas nos Anexos I a V desta Lei Complementar, proporcionalmente, conforme o caso. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 16-A. O disposto no § 16 aplica-se, ainda, às hipóteses de que trata o § 9º do art. 3º, a partir do mês em que ocorrer o excesso do limite da ==receita bruta== anual e até o mês anterior aos efeitos da exclusão.
+
+§ 17. Na hipótese do § 13 do art. 3º, a parcela de ==receita bruta== que exceder os montantes determinados no § 11 daquele artigo estará sujeita, em relação aos percentuais aplicáveis ao ICMS e ao ISS, às alíquotas máximas correspondentes a essas faixas previstas nos Anexos I a V desta Lei Complementar, proporcionalmente, conforme o caso. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 17-A. O disposto no § 17 aplica-se, ainda, à hipótese de que trata o § 1º do art. 20, a partir do mês em que ocorrer o excesso do limite da ==receita bruta== anual e até o mês anterior aos efeitos do impedimento. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 17-B (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 17-C (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 18. Os Estados, o Distrito Federal e os Municípios, no âmbito das respectivas competências, poderão estabelecer, na forma definida pelo Comitê Gestor, independentemente da ==receita bruta== recebida no mês pelo contribuinte, ==valores fixos mensais== para o recolhimento do ICMS e do ISS devido por microempresa que aufira ==receita bruta==, no ano-calendário anterior, de até o limite máximo previsto na segunda faixa de receitas brutas anuais constantes dos Anexos I a VI, ficando a microempresa sujeita a esses valores durante todo o ano-calendário, ressalvado o disposto no § 18-A. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 18-A. A microempresa que, no ano-calendário, exceder o limite de ==receita bruta== previsto no § 18 fica impedida de recolher o ICMS ou o ISS pela sistemática de valor fixo, a partir do mês subsequente à ocorrência do excesso, sujeitando-se à apuração desses tributos na forma das demais empresas optantes pelo ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 19. Os valores estabelecidos no § 18 deste artigo não poderão exceder a 50% (cinquenta por cento) do maior recolhimento possível do tributo para a faixa de enquadramento prevista na tabela do caput deste artigo, respeitados os acréscimos decorrentes do tipo de atividade da empresa estabelecidos no § 5º deste artigo.
+
+§ 20. Na hipótese em que o Estado, o Município ou o Distrito Federal concedam isenção ou redução do ICMS ou do ISS devido por microempresa ou empresa de pequeno porte, ou ainda determine recolhimento de valor fixo para esses tributos, na forma do § 18 deste artigo, será realizada redução proporcional ou ajuste do valor a ser recolhido, na forma definida em resolução do Comitê Gestor.
+
+§ 20-A. A concessão dos benefícios de que trata o § 20 deste artigo poderá ser realizada:
+
+I - mediante deliberação exclusiva e unilateral do Estado, do Distrito Federal ou do Município concedente;
+
+II - de modo diferenciado para cada ramo de atividade.
+
+§ 20-B. A União, os Estados e o Distrito Federal poderão, em lei específica destinada à ME ou EPP optante pelo ==Simples Nacional==, estabelecer isenção ou redução de COFINS, Contribuição para o PIS/PASEP e ICMS para produtos da cesta básica, discriminando a abrangência da sua concessão. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 21. O valor a ser recolhido na forma do disposto no § 20 deste artigo, exclusivamente na hipótese de isenção, não integrará o montante a ser partilhado com o respectivo Município, Estado ou Distrito Federal.
+
+§ 22. (REVOGADO)
+
+§ 22-A. A atividade constante do inciso XIV do § 5º-B deste artigo recolherá o ISS em valor fixo, na forma da legislação municipal. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 22-B. Os escritórios de serviços contábeis, individualmente ou por meio de suas entidades representativas de classe, deverão:
+
+I - promover atendimento gratuito relativo à inscrição, à opção de que trata o art. 18-A desta Lei Complementar e à primeira declaração anual simplificada da microempresa individual, podendo, para tanto, por meio de suas entidades representativas de classe, firmar convênios e acordos com a União, os Estados, o Distrito Federal e os Municípios, por intermédio dos seus órgãos vinculados;
+
+II - fornecer, na forma estabelecida pelo Comitê Gestor, resultados de pesquisas quantitativas e qualitativas relativas às ==microempresas== e empresas de pequeno porte optantes pelo ==Simples Nacional== por eles atendidas;
+
+III - promover eventos de orientação fiscal, contábil e tributária para as ==microempresas== e empresas de pequeno porte optantes pelo ==Simples Nacional== por eles atendidas.
+
+§ 22-C. Na hipótese de descumprimento das obrigações de que trata o § 22-B deste artigo, o escritório será excluído do ==Simples Nacional==, com efeitos a partir do mês subsequente ao do descumprimento, na forma regulamentada pelo Comitê Gestor.
+
+§ 23. Da base de cálculo do ISS será abatido o material fornecido pelo prestador dos serviços previstos nos itens 7.02 e 7.05 da lista de serviços anexa à Lei Complementar nº 116, de 31 de julho de 2003. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 24. Para efeito de aplicação do § 5º-K, considera-se folha de salários, incluídos encargos, o montante pago, nos doze meses anteriores ao período de apuração, a título de remunerações a pessoas físicas decorrentes do trabalho, acrescido do montante efetivamente recolhido a título de contribuição patronal previdenciária e FGTS, incluídas as retiradas de pró-labore. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 25. Para efeito do disposto no § 24 deste artigo, deverão ser consideradas tão somente as remunerações informadas na forma prevista no inciso IV do caput do art. 32 da Lei nº 8.212, de 24 de julho de 1991.
+
+§ 26. Não são considerados, para efeito do disposto no § 24, valores pagos a título de aluguéis e de distribuição de lucros, observado o disposto no § 1º do art. 14.
+
+§ 27. (VETADO na Lei Complementar nº 155, de 27/10/2016)
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -21691,7 +27441,115 @@ IV - (REVOGADO)
 
 V - que possua débito com o Instituto Nacional do Seguro Social - INSS, ou com as Fazendas Públicas Federal, Estadual ou Municipal, cuja exigibilidade não esteja suspensa;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VI - que preste serviço de transporte intermunicipal e interestadual de passageiros, exceto quando na modalidade fluvial ou quando possuir características de transporte urbano ou metropolitano ou realizar-se sob fretamento contínuo em área metropolitana para o transporte de estudantes ou trabalhadores; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+VII - que seja geradora, transmissora, distribuidora ou comercializadora de energia elétrica;
+
+VIII - que exerça atividade de importação ou fabricação de automóveis e motocicletas;
+
+IX - que exerça atividade de importação de combustíveis;
+
+X - que exerça atividade de produção ou venda no atacado de:
+
+a) cigarros, cigarrilhas, charutos, filtros para cigarros, armas de fogo, munições e pólvoras, explosivos e detonantes;
+
+b) bebidas não alcoólicas a seguir descritas: (“Caput” da alínea com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+1 - (Revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+2 - (Revogado pela Lei Complementar nº 147, de 7/8/2014)
+
+3 - (Revogado pela Lei Complementar nº 147, de 7/8/2014)
+
+4 - cervejas sem álcool;
+
+c) bebidas alcoólicas, exceto aquelas produzidas ou vendidas no atacado por:
+
+1. micro e pequenas cervejarias;
+
+2. micro e pequenas vinícolas;
+
+3. produtores de licores;
+
+4. micro e pequenas destilarias; (Alínea acrescida pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+XI - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+XII - que realize cessão ou locação de mão-de-obra;
+
+XIII - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+XIV - que se dedique ao loteamento e à incorporação de imóveis;
+
+XV - que realize atividade de locação de imóveis próprios; (Inciso com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+XVI - com ausência de inscrição ou com irregularidade em cadastro fiscal federal, municipal ou estadual, quando exigível.
+
+§ 1º As vedações relativas a exercício de atividades previstas no caput deste artigo não se aplicam às pessoas jurídicas que se dediquem exclusivamente às atividades referidas nos §§ 5º-B a 5º-E do art. 18 desta Lei Complementar, ou as exerçam em conjunto com outras atividades que não tenham sido objeto de vedação no caput deste artigo.
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+VI - (REVOGADO)
+
+VII - (REVOGADO)
+
+VIII - (REVOGADO)
+
+IX - (REVOGADO)
+
+X - (REVOGADO)
+
+XI - (REVOGADO)
+
+XII - (REVOGADO)
+
+XIII - (REVOGADO)
+
+XIV - (REVOGADO)
+
+XV - (REVOGADO)
+
+XVI - (REVOGADO)
+
+XVII - (REVOGADO)
+
+XVIII - (REVOGADO)
+
+XIX - (REVOGADO)
+
+XX - (REVOGADO)
+
+XXI - (REVOGADO)
+
+XXII - (VETADO)
+
+XXIII - (REVOGADO)
+
+XXIV - (REVOGADO)
+
+XXV - (REVOGADO)
+
+XXVI - (REVOGADO)
+
+XXVII - (REVOGADO)
+
+XXVIII - (VETADO)
+
+§ 2º Também poderá optar pelo ==Simples Nacional== a microempresa ou empresa de pequeno porte que se dedique à prestação de outros serviços que não tenham sido objeto de vedação expressa neste artigo, desde que não incorra em nenhuma das hipóteses de vedação previstas nesta Lei Complementar.
+
+§ 3º (VETADO).
+
+§ 4º Na hipótese do inciso XVI do caput, deverá ser observado, para o MEI, o disposto no art. 4º desta Lei Complementar.
+
+§ 5º As empresas que exerçam as atividades previstas nos itens da alínea c do inciso X do caput deste artigo deverão obrigatoriamente ser registradas no Ministério da Agricultura, Pecuária e Abastecimento e obedecerão também à regulamentação da Agência Nacional de Vigilância Sanitária e da Secretaria da Receita Federal do Brasil quanto à produção e à comercialização de bebidas alcoólicas. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
 
 
 > **Como já foi cobrado — FGV / 2024**
@@ -21739,7 +27597,67 @@ II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, ==rec
 
 § 1º-A (Vide Lei Complementar nº 214, de 16/1/2025)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º No caso de início de atividade no próprio ano-calendário, o limite a que se refere o caput deste artigo será proporcional ao número de meses em que a microempresa ou a empresa de pequeno porte houver exercido atividade, inclusive as frações de meses.
+
+§ 3º O enquadramento do empresário ou da sociedade simples ou empresária como microempresa ou empresa de pequeno porte bem como o seu desenquadramento não implicarão alteração, denúncia ou qualquer restrição em relação a contratos por elas anteriormente firmados.
+
+§ 4º Não poderá se beneficiar do tratamento jurídico diferenciado previsto nesta Lei Complementar, incluído o regime de que trata o art. 12 desta Lei Complementar, para nenhum efeito legal, a pessoa jurídica:
+
+I - de cujo capital participe outra pessoa jurídica;
+
+II - que seja filial, sucursal, agência ou representação, no País, de pessoa jurídica com sede no exterior;
+
+III - de cujo capital participe pessoa física que seja inscrita como empresário ou seja sócia de outra empresa que receba tratamento jurídico diferenciado nos termos desta Lei Complementar, desde que a ==receita bruta== global ultrapasse o limite de que trata o inciso II do caput deste artigo;
+
+IV - cujo titular ou sócio participe com mais de 10% (dez por cento) do capital de outra empresa não beneficiada por esta Lei Complementar, desde que a ==receita bruta== global ultrapasse o limite de que trata o inciso II do caput deste artigo;
+
+V - cujo sócio ou titular de fato ou de direito seja administrador ou equiparado de outra pessoa jurídica com fins lucrativos, desde que a ==receita bruta== global ultrapasse o limite de que trata o inciso II do caput; (Inciso com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+VI - constituída sob a forma de cooperativas, salvo as de consumo;
+
+VII - que participe do capital de outra pessoa jurídica;
+
+VIII - que exerça atividade de banco comercial, de investimentos e de desenvolvimento, de caixa econômica, de sociedade de crédito, financiamento e investimento ou de crédito imobiliário, de corretora ou de distribuidora de títulos, valores mobiliários e câmbio, de empresa de arrendamento mercantil, de seguros privados e de capitalização ou de previdência complementar;
+
+IX - resultante ou remanescente de cisão ou qualquer outra forma de desmembramento de pessoa jurídica que tenha ocorrido em um dos 5 (cinco) anos-calendário anteriores;
+
+X - constituída sob a forma de sociedade por ações.
+
+XI - cujos titulares ou sócios guardem, cumulativamente, com o contratante do serviço, relação de pessoalidade, subordinação e habitualidade. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XII - que tenha filial, sucursal, agência ou representação no exterior. (Inciso acrescido pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 5º O disposto nos incisos IV e VII do § 4º deste artigo não se aplica à participação no capital de cooperativas de crédito, bem como em centrais de compras, bolsas de subcontratação, no consórcio referido no art. 50 desta Lei Complementar e na sociedade de propósito específico prevista no art. 56 desta Lei Complementar, e em associações assemelhadas, sociedades de interesse econômico, sociedades de garantia solidária e outros tipos de sociedade, que tenham como objetivo social a defesa exclusiva dos interesses econômicos das ==microempresas== e empresas de pequeno porte.
+
+§ 6º Na hipótese de a microempresa ou empresa de pequeno porte incorrer em alguma das situações previstas nos incisos do § 4º, será excluída do tratamento jurídico diferenciado previsto nesta Lei Complementar, bem como do regime de que trata o art. 12, com efeitos a partir do mês seguinte ao que incorrida a situação impeditiva.
+
+§ 7º Observado o disposto no § 2º deste artigo, no caso de início de atividades, a microempresa que, no ano-calendário, exceder o limite de ==receita bruta== anual previsto no inciso I do caput deste artigo passa, no ano-calendário seguinte, à condição de empresa de pequeno porte.
+
+§ 8º Observado o disposto no § 2º deste artigo, no caso de início de atividades, a empresa de pequeno porte que, no ano-calendário, não ultrapassar o limite de ==receita bruta== anual previsto no inciso I do caput deste artigo passa, no ano-calendário seguinte, à condição de microempresa.
+
+§ 9º A empresa de pequeno porte que, no ano-calendário, exceder o limite de ==receita bruta== anual previsto no inciso II do caput fica excluída, no mês subsequente à ocorrência do excesso, do tratamento jurídico diferenciado previsto nesta Lei Complementar, incluído o regime de que trata o art. 12, para todos os efeitos legais, ressalvado o disposto nos §§ 9º-A, 10 e 12.
+
+§ 9º-A. Os efeitos da exclusão prevista no § 9º dar-se-ão no ano-calendário subsequente se o excesso verificado em relação à ==receita bruta== não for superior a 20% (vinte por cento) do limite referido no inciso II do caput.
+
+§ 10. A empresa de pequeno porte que no decurso do ano-calendário de início de atividade ultrapassar o limite proporcional de ==receita bruta== de que trata o § 2º estará excluída do tratamento jurídico diferenciado previsto nesta Lei Complementar, bem como do regime de que trata o art. 12 desta Lei Complementar, com efeitos retroativos ao início de suas atividades.
+
+§ 11. Na hipótese de o Distrito Federal, os Estados e os respectivos Municípios adotarem um dos limites previstos nos incisos I e II do caput do art. 19 e no art. 20, caso a ==receita bruta== auferida pela empresa durante o ano-calendário de início de atividade ultrapasse 1/12 (um doze avos) do limite estabelecido multiplicado pelo número de meses de funcionamento nesse período, a empresa não poderá recolher o ICMS e o ISS na forma do ==Simples Nacional==, relativos ao estabelecimento localizado na unidade da federação que os houver adotado, com efeitos retroativos ao início de suas atividades. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 12. A exclusão de que trata o § 10 não retroagirá ao início das atividades se o excesso verificado em relação à ==receita bruta== não for superior a 20% (vinte por cento) do respectivo limite referido naquele parágrafo, hipótese em que os efeitos da exclusão dar-se-ão no ano-calendário subsequente.
+
+§ 13. O impedimento de que trata o § 11 não retroagirá ao início das atividades se o excesso verificado em relação à ==receita bruta== não for superior a 20% (vinte por cento) dos respectivos limites referidos naquele parágrafo, hipótese em que os efeitos do impedimento ocorrerão no ano-calendário subsequente. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 14. Para fins de enquadramento como microempresa ou empresa de pequeno porte, poderão ser auferidas receitas no mercado interno até o limite previsto no inciso II do caput ou no § 2º, conforme o caso, e, adicionalmente, receitas decorrentes da exportação de mercadorias ou serviços, inclusive quando realizada por meio de comercial exportadora ou da sociedade de propósito específico prevista no art. 56 desta Lei Complementar, desde que as receitas de exportação também não excedam os referidos limites de ==receita bruta== anual. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 15. Na hipótese do § 14, para fins de determinação da alíquota de que trata o § 1º do art. 18, da base de cálculo prevista em seu § 3º e das majorações de alíquotas previstas em seus §§ 16, 16-A, 17 e 17-A, serão consideradas separadamente as receitas brutas auferidas no mercado interno e aquelas decorrentes da exportação. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 16. O disposto neste artigo será regulamentado por resolução do CGSN. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 17. (VETADO na Lei Complementar nº 155, de 27/10/2016)
+
+§ 18. (VETADO na Lei Complementar nº 155, de 27/10/2016)
+
+§ 19. Para fins do disposto nesta Lei Complementar, devem ser consideradas todas as atividades econômicas exercidas, as receitas brutas auferidas e os débitos tributários das entidades de que trata o caput e o art. 18-A, ainda que em inscrições cadastrais distintas ou na qualidade de contribuinte individual, em um mesmo ano-calendário. (Parágrafo acrescido pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -21815,11 +27733,177 @@ II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, ==rec
 
 > **Pegadinha provável:** A margem geral de empate é trocada pela do pregão.
 
-- **Art. 20 · LC 123** — A opção feita na forma do art. 19 desta Lei Complementar pelos Estados importará adoção do mesmo limite de receita bruta anual para efeito de recolhim… (1 questão)
-- **Art. 21 · LC 123** — Os tributos devidos, apurados na forma dos arts. 18 a 20 desta Lei Complementar, deverão ser pagos: I - por meio de documento único de arrecadação, in… (1 questão)
-- **Art. 42 · LC 123** — Nas licitações públicas, a comprovação de regularidade fiscal e trabalhista das microempresas e das empresas de pequeno porte somente será exigida par… (1 questão)
-- **Art. 19 · LC 123** — Sem prejuízo da possibilidade de adoção de todas as faixas de receita previstas nos Anexos I a V desta Lei Complementar, os Estados cuja participação … (1 questão)
-- **Art. 146 · CF** — Cabe à lei complementar: I - dispor sobre conflitos de competência, em matéria tributária, entre a União, os Estados, o Distrito Federal e os Municípi… (1 questão)
+**Art. 20 · LC 123**
+
+**Art. 20.** A opção feita na forma do art. 19 desta Lei Complementar pelos Estados importará adoção do mesmo limite de ==receita bruta== anual para efeito de recolhimento na forma do ISS dos Municípios nele localizados, bem como para o do ISS devido no Distrito Federal. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 1º A empresa de pequeno porte que ultrapassar os limites a que se referem o caput e o § 4º do art. 19 estará automaticamente impedida de recolher o ICMS e o ISS na forma do ==Simples Nacional==, a partir do mês subsequente àquele em que tiver ocorrido o excesso, relativamente aos seus estabelecimentos localizados na unidade da Federação que os houver adotado, ressalvado o disposto nos §§ 11 e 13 do art. 3º. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 1º-A Os efeitos do impedimento previsto no § 1º ocorrerão no ano-calendário subsequente se o excesso verificado não for superior a 20% (vinte por cento) dos limites referidos.
+
+§ 2º O disposto no § 1º deste artigo não se aplica na hipótese de o Estado ou de o Distrito Federal adotarem, compulsoriamente ou por opção, a aplicação de faixa de ==receita bruta== superior à que vinha sendo utilizada no ano-calendário em que ocorreu o excesso da ==receita bruta==.
+
+§ 3º Na hipótese em que o recolhimento do ICMS ou do ISS não esteja sendo efetuado por meio do ==Simples Nacional== por força do disposto neste artigo e no art. 19 desta Lei Complementar, as faixas de receita do ==Simples Nacional== superiores àquela que tenha sido objeto de opção pelos Estados ou pelo Distrito Federal sofrerão, para efeito de recolhimento do ==Simples Nacional==, redução da alíquota efetiva desses impostos, apurada de acordo com os Anexos I a V desta Lei Complementar, conforme o caso. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 4º O Comitê Gestor regulamentará o disposto neste artigo e no art. 19 desta Lei Complementar.
+
+
+**Art. 21 · LC 123**
+
+**Art. 21.** Os tributos devidos, apurados na forma dos arts. 18 a 20 desta Lei Complementar, deverão ser pagos:
+
+I - por meio de documento único de arrecadação, instituído pelo Comitê Gestor;
+
+II - (REVOGADO)
+
+III - enquanto não regulamentado pelo Comitê Gestor, até o último dia útil da primeira quinzena do mês subsequente àquele a que se referir;
+
+IV - em banco integrante da rede arrecadadora do ==Simples Nacional==, na forma regulamentada pelo Comitê Gestor.
+
+§ 1º Na hipótese de a microempresa ou a empresa de pequeno porte possuir filiais, o recolhimento dos tributos do ==Simples Nacional== dar-se-á por intermédio da matriz.
+
+§ 2º Poderá ser adotado sistema simplificado de arrecadação do ==Simples Nacional==, inclusive sem utilização da rede bancária, mediante requerimento do Estado, Distrito Federal ou Município ao Comitê Gestor.
+
+§ 3º O valor não pago até a data do vencimento sujeitar-se-á à incidência de encargos legais na forma prevista na legislação do imposto sobre a renda.
+
+§ 3º-A (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 4º A retenção na fonte de ISS das ==microempresas== ou das empresas de pequeno porte optantes pelo ==Simples Nacional== somente será permitida se observado o disposto no art. 3º da Lei Complementar nº 116, de 31 de julho de 2003, e deverá observar as seguintes normas: (Vide Lei Complementar nº 214, de 16/1/2025)
+
+I - a alíquota aplicável na retenção na fonte deverá ser informada no documento fiscal e corresponderá à alíquota efetiva de ISS a que a microempresa ou a empresa de pequeno porte estiver sujeita no mês anterior ao da prestação; (Inciso com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 227, de 13/1/2026)
+
+II - na hipótese de o serviço sujeito à retenção ser prestado no mês de início de atividades da microempresa ou da empresa de pequeno porte, deverá ser aplicada pelo tomador a alíquota efetiva de 2% (dois por cento); (Inciso com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+III - na hipótese do inciso II deste parágrafo, constatando-se que houve diferença entre a alíquota utilizada e a efetivamente apurada, caberá à microempresa ou empresa de pequeno porte prestadora dos serviços efetuar o recolhimento dessa diferença no mês subsequente ao do início de atividade em guia própria do Município;
+
+IV - na hipótese de a microempresa ou empresa de pequeno porte estar sujeita à tributação do ISS no ==Simples Nacional== por ==valores fixos mensais==, não caberá a retenção a que se refere o caput deste parágrafo;
+
+V - na hipótese de a microempresa ou a empresa de pequeno porte não informar a alíquota de que tratam os incisos I e II deste parágrafo no documento fiscal, aplicar-se-á a alíquota efetiva de 5% (cinco por cento); (Inciso com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+VI - não será eximida a responsabilidade do prestador de serviços quando a alíquota do ISS informada no documento fiscal for inferior à devida, hipótese em que o recolhimento dessa diferença será realizado em guia própria do Município;
+
+VII - o valor retido, devidamente recolhido, será definitivo, não sendo objeto de partilha com os municípios, e sobre a receita de prestação de serviços que sofreu a retenção não haverá incidência de ISS a ser recolhido no ==Simples Nacional==.
+
+§ 4º-A. Na hipótese de que tratam os incisos I e II do § 4º, a falsidade na prestação dessas informações sujeitará o responsável, o titular, os sócios ou os administradores da microempresa e da empresa de pequeno porte, juntamente com as demais pessoas que para ela concorrerem, às penalidades previstas na legislação criminal e tributária. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 5º O CGSN regulará a compensação e a restituição dos valores do ==Simples Nacional== recolhidos indevidamente ou em montante superior ao devido.
+
+§ 6º O valor a ser restituído ou compensado será acrescido de juros obtidos pela aplicação da taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic) para títulos federais, acumulada mensalmente, a partir do mês subsequente ao do pagamento indevido ou a maior que o devido até o mês anterior ao da compensação ou restituição, e de 1% (um por cento) relativamente ao mês em que estiver sendo efetuada.
+
+§ 7º Os valores compensados indevidamente serão exigidos com os acréscimos moratórios de que trata o art. 35.
+
+§ 8º Na hipótese de compensação indevida, quando se comprove falsidade de declaração apresentada pelo sujeito passivo, o contribuinte estará sujeito à multa isolada aplicada no percentual previsto no inciso I do caput do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996, aplicado em dobro, e terá como base de cálculo o valor total do débito indevidamente compensado.
+
+§ 9º É vedado o aproveitamento de créditos não apurados no ==Simples Nacional==, inclusive de natureza não tributária, para extinção de débitos do ==Simples Nacional==.
+
+§ 10. Os créditos apurados no ==Simples Nacional== não poderão ser utilizados para extinção de outros débitos para com as Fazendas Públicas, salvo por ocasião da compensação de ofício oriunda de deferimento em processo de restituição ou após a exclusão da empresa do ==Simples Nacional==.
+
+§ 11. No ==Simples Nacional==, é permitida a compensação tão somente de créditos para extinção de débitos para com o mesmo ente federado e relativos ao mesmo tributo.
+
+§ 12. Na restituição e compensação no ==Simples Nacional== serão observados os prazos de decadência e prescrição previstos na Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional).
+
+§ 13. É vedada a cessão de créditos para extinção de débitos no ==Simples Nacional==.
+
+§ 14. Aplica-se aos processos de restituição e de compensação o rito estabelecido pelo CGSN.
+
+§ 14-A. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 15. Compete ao CGSN fixar critérios, condições para rescisão, prazos, valores mínimos de amortização e demais procedimentos para parcelamento dos recolhimentos em atraso dos débitos tributários apurados no ==Simples Nacional==, observado o disposto no § 3º deste artigo e no art. 35 e ressalvado o disposto no § 19 deste artigo.
+
+§ 16. Os débitos de que trata o § 15 poderão ser parcelados em até 60 (sessenta) parcelas mensais, na forma e condições previstas pelo CGSN.
+
+§ 17. O valor de cada prestação mensal, por ocasião do pagamento, será acrescido de juros equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic) para títulos federais, acumulada mensalmente, calculados a partir do mês subsequente ao da consolidação até o mês anterior ao do pagamento, e de 1% (um por cento) relativamente ao mês em que o pagamento estiver sendo efetuado, na forma regulamentada pelo CGSN.
+
+§ 18. Será admitido reparcelamento de débitos constantes de parcelamento em curso ou que tenha sido rescindido, podendo ser incluídos novos débitos, na forma regulamentada pelo CGSN.
+
+§ 19. Os débitos constituídos de forma isolada por parte de Estado, do Distrito Federal ou de Município, em face de ausência de aplicativo para lançamento unificado, relativo a tributo de sua competência, que não estiverem inscritos em Dívida Ativa da União, poderão ser parcelados pelo ente responsável pelo lançamento de acordo com a respectiva legislação, na forma regulamentada pelo CGSN.
+
+§ 20. O pedido de parcelamento deferido importa confissão irretratável do débito e configura confissão extrajudicial.
+
+§ 21. Serão aplicadas na consolidação as reduções das multas de lançamento de ofício previstas na legislação federal, conforme regulamentação do CGSN.
+
+§ 22. O repasse para os entes federados dos valores pagos e da amortização dos débitos parcelados será efetuado proporcionalmente ao valor de cada tributo na composição da dívida consolidada.
+
+§ 23. No caso de parcelamento de débito inscrito em dívida ativa, o devedor pagará custas, emolumentos e demais encargos legais.
+
+§ 24. Implicará imediata rescisão do parcelamento e remessa do débito para inscrição em dívida ativa ou prosseguimento da execução, conforme o caso, até deliberação do CGSN, a falta de pagamento:
+
+I - de 3 (três) parcelas, consecutivas ou não; ou
+
+II - de 1 (uma) parcela, estando pagas todas as demais.
+
+§ 25. O documento previsto no inciso I do caput deste artigo deverá conter a partilha discriminada de cada um dos tributos abrangidos pelo ==Simples Nacional==, bem como os valores destinados a cada ente federado. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+
+**Art. 42 · LC 123**
+
+**Art. 42.** Nas licitações públicas, a comprovação de regularidade fiscal e trabalhista das ==microempresas== e das empresas de pequeno porte somente será exigida para efeito de assinatura do contrato. (Artigo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+
+**Art. 19 · LC 123**
+
+**Art. 19.** Sem prejuízo da possibilidade de adoção de todas as faixas de receita previstas nos Anexos I a V desta Lei Complementar, os Estados cuja participação no Produto Interno Bruto brasileiro seja de até 1% (um por cento) poderão optar pela aplicação de sublimite para efeito de recolhimento do ICMS na forma do ==Simples Nacional== nos respectivos territórios, para empresas com ==receita bruta== anual de até R$ 1.800.000,00 (um milhão e oitocentos mil reais). (“Caput” do artigo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+I - (Revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+II - (Revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+III - (Revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 1º A participação no Produto Interno Bruto brasileiro será apurada levando em conta o último resultado divulgado pelo Instituto Brasileiro de Geografia e Estatística ou outro órgão que o substitua.
+
+§ 2º A opção prevista no caput produzirá efeitos somente para o ano-calendário subsequente, salvo deliberação do CGSN. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 3º O disposto neste artigo aplica-se ao Distrito Federal.
+
+§ 4º Para os Estados que não tenham adotado sublimite na forma do caput e para aqueles cuja participação no Produto Interno Bruto brasileiro seja superior a 1% (um por cento), para efeito de recolhimento do ICMS e do ISS, observar-se-á obrigatoriamente o sublimite no valor de R$ 3.600.000,00 (três milhões e seiscentos mil reais). (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+
+**Art. 146 · CF**
+
+**Art. 146.** Cabe à lei complementar:
+
+I - dispor sobre conflitos de competência, em matéria tributária, entre a União, os Estados, o Distrito Federal e os Municípios;
+
+II - regular as limitações constitucionais ao poder de tributar;
+
+III - estabelecer normas gerais em matéria de legislação tributária, especialmente sobre:
+
+a) definição de tributos e de suas espécies, bem como, em relação aos impostos discriminados nesta Constituição, a dos respectivos fatos geradores, bases de cálculo e contribuintes;
+
+b) obrigação, lançamento, crédito, prescrição e decadência tributários;
+
+c) adequado tratamento tributário ao ato cooperativo praticado pelas sociedades cooperativas, inclusive em relação aos tributos previstos nos arts. 156-A e 195, V; (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+d) definição de tratamento diferenciado e favorecido para as ==microempresas== e para as empresas de pequeno porte, inclusive regimes especiais ou simplificados no caso dos impostos previstos nos arts. 155, II, e 156-A, das contribuições sociais previstas no art. 195, I e V, e § 12 e da contribuição a que se refere o art. 239. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+I - será opcional para o contribuinte; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+II - poderão ser estabelecidas condições de enquadramento diferenciadas por Estado; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+III - o recolhimento será unificado e centralizado e a distribuição da parcela de recursos pertencentes aos respectivos entes federados será imediata, vedada qualquer retenção ou condicionamento; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+IV - a arrecadação, a fiscalização e a cobrança poderão ser compartilhadas pelos entes federados, adotado cadastro nacional único de contribuintes. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+§ 1º A lei complementar de que trata o inciso III, d, também poderá instituir um regime único de arrecadação dos impostos e contribuições da União, dos Estados, do Distrito Federal e dos Municípios, observado que: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+I - será opcional para o contribuinte; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+II - poderão ser estabelecidas condições de enquadramento diferenciadas por Estado; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+III - o recolhimento será unificado e centralizado e a distribuição da parcela de recursos pertencentes aos respectivos entes federados será imediata, vedada qualquer retenção ou condicionamento; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+IV - a arrecadação, a fiscalização e a cobrança poderão ser compartilhadas pelos entes federados, adotado cadastro nacional único de contribuintes. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 2º É facultado ao optante pelo regime único de que trata o § 1º apurar e recolher os tributos previstos nos arts. 156-A e 195, V, nos termos estabelecidos nesses artigos, hipótese em que as parcelas a eles relativas não serão cobradas pelo regime único. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 3º Na hipótese de o recolhimento dos tributos previstos nos arts. 156-A e 195, V, ser realizado por meio do regime único de que trata o § 1º, enquanto perdurar a opção: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+I - não será permitida a apropriação de créditos dos tributos previstos nos arts. 156-A e 195, V, pelo contribuinte optante pelo regime único; e (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+II - será permitida a apropriação de créditos dos tributos previstos nos arts. 156-A e 195, V, pelo adquirente não optante pelo regime único de que trata o § 1º de bens materiais ou imateriais, inclusive direitos, e de serviços do optante, em montante equivalente ao cobrado por meio do regime único. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+
 **Palavras-chave:** simples nacional · csll · microempresas · receita bruta · valores fixos mensais · irpj · microempreendedor individual · transporte intermunicipal de passageiros
 
 **O que a banca cobra**
@@ -21942,7 +28026,69 @@ IV - em banco integrante da rede arrecadadora do Simples Nacional, na forma regu
 
 § 4º A retenção na fonte de ISS das microempresas ou das empresas de pequeno porte optantes pelo Simples Nacional somente será permitida se observado o disposto no art. 3º da Lei Complementar nº 116, de 31 de julho de 2003, e deverá observar as seguintes normas: (Vide Lei Complementar nº 214, de 16/1/2025)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - a alíquota aplicável na retenção na fonte deverá ser informada no documento fiscal e corresponderá à alíquota efetiva de ISS a que a microempresa ou a empresa de pequeno porte estiver sujeita no mês anterior ao da prestação; (Inciso com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 227, de 13/1/2026)
+
+II - na hipótese de o serviço sujeito à retenção ser prestado no mês de início de atividades da microempresa ou da empresa de pequeno porte, deverá ser aplicada pelo tomador a alíquota efetiva de 2% (dois por cento); (Inciso com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+III - na hipótese do inciso II deste parágrafo, constatando-se que houve diferença entre a alíquota utilizada e a efetivamente apurada, caberá à microempresa ou empresa de pequeno porte prestadora dos serviços efetuar o ==recolhimento== dessa diferença no mês subsequente ao do início de atividade em guia própria do Município;
+
+IV - na hipótese de a microempresa ou empresa de pequeno porte estar sujeita à tributação do ISS no Simples Nacional por valores fixos mensais, não caberá a retenção a que se refere o caput deste parágrafo;
+
+V - na hipótese de a microempresa ou a empresa de pequeno porte não informar a alíquota de que tratam os incisos I e II deste parágrafo no documento fiscal, aplicar-se-á a alíquota efetiva de 5% (cinco por cento); (Inciso com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+VI - não será eximida a responsabilidade do prestador de serviços quando a alíquota do ISS informada no documento fiscal for inferior à devida, hipótese em que o ==recolhimento== dessa diferença será realizado em guia própria do Município;
+
+VII - o valor retido, devidamente recolhido, será definitivo, não sendo objeto de partilha com os municípios, e sobre a receita de prestação de serviços que sofreu a retenção não haverá incidência de ISS a ser recolhido no Simples Nacional.
+
+§ 4º-A. Na hipótese de que tratam os incisos I e II do § 4º, a falsidade na prestação dessas informações sujeitará o responsável, o titular, os sócios ou os administradores da microempresa e da empresa de pequeno porte, juntamente com as demais pessoas que para ela concorrerem, às penalidades previstas na legislação criminal e tributária. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 5º O ==CGSN== regulará a compensação e a restituição dos valores do Simples Nacional recolhidos indevidamente ou em montante superior ao devido.
+
+§ 6º O valor a ser restituído ou compensado será acrescido de juros obtidos pela aplicação da taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic) para títulos federais, acumulada mensalmente, a partir do mês subsequente ao do pagamento indevido ou a maior que o devido até o mês anterior ao da compensação ou restituição, e de 1% (um por cento) relativamente ao mês em que estiver sendo efetuada.
+
+§ 7º Os valores compensados indevidamente serão exigidos com os acréscimos moratórios de que trata o art. 35.
+
+§ 8º Na hipótese de compensação indevida, quando se comprove falsidade de declaração apresentada pelo sujeito passivo, o contribuinte estará sujeito à multa isolada aplicada no percentual previsto no inciso I do caput do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996, aplicado em dobro, e terá como base de cálculo o valor total do débito indevidamente compensado.
+
+§ 9º É vedado o aproveitamento de créditos não apurados no Simples Nacional, inclusive de natureza não tributária, para extinção de débitos do Simples Nacional.
+
+§ 10. Os créditos apurados no Simples Nacional não poderão ser utilizados para extinção de outros débitos para com as Fazendas Públicas, salvo por ocasião da compensação de ofício oriunda de deferimento em processo de restituição ou após a exclusão da empresa do Simples Nacional.
+
+§ 11. No Simples Nacional, é permitida a compensação tão somente de créditos para extinção de débitos para com o mesmo ente federado e relativos ao mesmo tributo.
+
+§ 12. Na restituição e compensação no Simples Nacional serão observados os prazos de decadência e prescrição previstos na Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional).
+
+§ 13. É vedada a cessão de créditos para extinção de débitos no Simples Nacional.
+
+§ 14. Aplica-se aos processos de restituição e de compensação o rito estabelecido pelo ==CGSN==.
+
+§ 14-A. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 15. Compete ao ==CGSN== fixar critérios, condições para rescisão, prazos, valores mínimos de amortização e demais procedimentos para parcelamento dos recolhimentos em atraso dos débitos tributários apurados no Simples Nacional, observado o disposto no § 3º deste artigo e no art. 35 e ressalvado o disposto no § 19 deste artigo.
+
+§ 16. Os débitos de que trata o § 15 poderão ser parcelados em até 60 (sessenta) parcelas mensais, na forma e condições previstas pelo ==CGSN==.
+
+§ 17. O valor de cada prestação mensal, por ocasião do pagamento, será acrescido de juros equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic) para títulos federais, acumulada mensalmente, calculados a partir do mês subsequente ao da consolidação até o mês anterior ao do pagamento, e de 1% (um por cento) relativamente ao mês em que o pagamento estiver sendo efetuado, na forma regulamentada pelo ==CGSN==.
+
+§ 18. Será admitido reparcelamento de débitos constantes de parcelamento em curso ou que tenha sido rescindido, podendo ser incluídos novos débitos, na forma regulamentada pelo ==CGSN==.
+
+§ 19. Os débitos constituídos de forma isolada por parte de Estado, do Distrito Federal ou de Município, em face de ausência de aplicativo para lançamento unificado, relativo a tributo de sua competência, que não estiverem inscritos em Dívida Ativa da União, poderão ser parcelados pelo ente responsável pelo lançamento de acordo com a respectiva legislação, na forma regulamentada pelo ==CGSN==.
+
+§ 20. O pedido de parcelamento deferido importa confissão irretratável do débito e configura confissão extrajudicial.
+
+§ 21. Serão aplicadas na consolidação as reduções das multas de lançamento de ofício previstas na legislação federal, conforme regulamentação do ==CGSN==.
+
+§ 22. O ==repasse== para os ==entes federados== dos valores pagos e da amortização dos débitos parcelados será efetuado proporcionalmente ao valor de cada tributo na composição da dívida consolidada.
+
+§ 23. No caso de parcelamento de débito inscrito em dívida ativa, o devedor pagará custas, emolumentos e demais ==encargos legais==.
+
+§ 24. Implicará imediata rescisão do parcelamento e remessa do débito para inscrição em dívida ativa ou prosseguimento da execução, conforme o caso, até deliberação do ==CGSN==, a falta de pagamento:
+
+I - de 3 (três) parcelas, consecutivas ou não; ou
+
+II - de 1 (uma) parcela, estando pagas todas as demais.
+
+§ 25. O documento previsto no inciso I do caput deste artigo deverá conter a partilha discriminada de cada um dos tributos abrangidos pelo Simples Nacional, bem como os valores destinados a cada ente federado. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -21986,7 +28132,43 @@ II - Fórum Permanente das Microempresas e Empresas de Pequeno Porte, com a part
 
 III - Comitê para Integração das Administrações Tributárias e Gestão da Rede Nacional para Simplificação do Registro e da Legalização de Empresas e Negócios - CGSIM, vinculado ao Ministério da Fazenda, composto por representantes da União, Estados, Municípios e Distrito Federal e demais órgãos de apoio e de registro, na forma definida pelo Poder Executivo, para tratar dos atos cadastrais tributários e do processo de registro e de legalização de empresários e de pessoas jurídicas. (Inciso com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 1º Os Comitês de que tratam os incisos I e III do caput deste artigo serão presididos e coordenados por representantes da União.
+
+§ 2º Os representantes dos Estados e do Distrito Federal nos Comitês referidos nos incisos I e III do caput deste artigo serão indicados pelo Conselho Nacional de Política Fazendária - CONFAZ e os dos Municípios serão indicados, um pela entidade representativa das Secretarias de Finanças das Capitais e outro pelas entidades de representação nacional dos Municípios brasileiros.
+
+§ 3º As entidades de representação referidas no inciso III do caput e no § 2º deste artigo serão aquelas regularmente constituídas há pelo menos 1 (um) ano antes da publicação desta Lei Complementar.
+
+§ 4º Os comitês de que tratam os incisos I e III do caput deste artigo elaborarão seus regimentos internos mediante resolução, observado, quanto ao ==CGSN==, o disposto nos §§ 4º-A e 4º-B deste artigo. (Parágrafo com redação dada pela Lei Complementar nº 188, de 31/12/2021)
+
+§ 4º-A. O quórum mínimo para a realização das reuniões do ==CGSN== será de ¾ (três quartos) dos membros, dos quais um deles será necessariamente o Presidente ou seu substituto. (Parágrafo acrescido pela Lei Complementar nº 188, de 31/12/2021, e com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 4º-B. As deliberações do ==CGSN== serão tomadas por 3/4 (três quartos) dos componentes presentes às reuniões, presenciais ou virtuais, ressalvadas as decisões que determinem a exclusão de ocupações autorizadas a atuar na qualidade de Microempreendedor Individual (MEI), quando a deliberação deverá ser unânime. (Parágrafo acrescido pela Lei Complementar nº 188, de 31/12/2021)
+
+§ 5º O Fórum referido no inciso II do caput deste artigo tem por finalidade orientar e assessorar a formulação e coordenação da política nacional de desenvolvimento das microempresas e empresas de pequeno porte, bem como acompanhar e avaliar a sua implantação, sendo presidido e coordenado pela Secretaria da Micro e Pequena Empresa da Presidência da República. (Parágrafo com redação dada pela Lei nº 12.792, de 28/3/2013)
+
+§ 6º Ao Comitê de que trata o inciso I do caput deste artigo compete regulamentar a opção, exclusão, tributação, fiscalização, arrecadação, cobrança, dívida ativa, ==recolhimento== e demais itens relativos ao regime de que trata o art. 12 desta Lei Complementar, observadas as demais disposições desta Lei Complementar.
+
+§ 7º Ao Comitê de que trata o inciso III do caput deste artigo compete, na forma da lei, regulamentar a inscrição, cadastro, abertura, alvará, arquivamento, licenças, permissão, autorização, registros e demais itens relativos à abertura, legalização e funcionamento de empresários e de pessoas jurídicas de qualquer porte, atividade econômica ou composição societária.
+
+§ 8º Os membros do ==CGSN== e do CGSIM serão designados pelo Ministro de Estado da Fazenda, mediante indicação dos órgãos e entidades vinculados. (Parágrafo com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 8º-A. Dos membros da União que compõem o ==CGSN==, 3 (três) serão representantes da Secretaria Especial da Receita Federal do Brasil e 1 (um) do Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte ou do órgão que vier a substituí-lo. (Parágrafo acrescido pela Lei Complementar nº 188, de 31/12/2021, e com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 8º-B. A vaga das confederações nacionais de representação do segmento de microempresas e empresas de pequeno porte no comitê de que trata o inciso I do caput deste artigo será ocupada em regime de rodízio anual entre as confederações. (Parágrafo acrescido pela Lei Complementar nº 188, de 31/12/2021)
+
+§ 9º O ==CGSN== poderá determinar, com relação à microempresa e à empresa de pequeno porte optante pelo Simples Nacional, a forma, a periodicidade e o prazo:
+
+I - de entrega à Secretaria da Receita Federal do Brasil - RFB de uma única declaração com dados relacionados a fatos geradores, base de cálculo e valores da contribuição para a Seguridade Social devida sobre a remuneração do trabalho, inclusive a descontada dos trabalhadores a serviço da empresa, do Fundo de Garantia do Tempo de Serviço - FGTS e outras informações de interesse do Ministério do Trabalho e Emprego - MTE, do Instituto Nacional do Seguro Social - INSS e do Conselho Curador do FGTS, observado o disposto no § 7º deste artigo; e
+
+II - do ==recolhimento== das contribuições descritas no inciso I e do FGTS. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 10. O ==recolhimento== de que trata o inciso II do § 9º deste artigo poderá se dar de forma unificada relativamente aos tributos apurados na forma do Simples Nacional. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 11. A entrega da declaração de que trata o inciso I do § 9º substituirá, na forma regulamentada pelo ==CGSN==, a obrigatoriedade de entrega de todas as informações, formulários e declarações a que estão sujeitas as demais empresas ou equiparados que contratam trabalhadores, inclusive relativamente ao ==recolhimento== do FGTS, à Relação Anual de Informações Sociais e ao Cadastro Geral de Empregados e Desempregados. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 12. Na hipótese de ==recolhimento== do FGTS na forma do inciso II do § 9º deste artigo, deve-se assegurar a transferência dos recursos e dos elementos identificadores do ==recolhimento== ao gestor desse fundo para crédito na conta vinculada do trabalhador. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 13. O documento de que trata o inciso I do § 9º tem caráter declaratório, constituindo instrumento hábil e suficiente para a exigência dos tributos, contribuições e dos débitos fundiários que não tenham sido recolhidos resultantes das informações nele prestadas. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -22090,7 +28272,93 @@ IX - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementa
 
 X - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 1º O recolhimento na forma deste artigo não exclui a incidência dos seguintes impostos ou contribuições, devidos na qualidade de contribuinte ou responsável, em relação aos quais será observada a legislação aplicável às demais pessoas jurídicas:
+
+I - Imposto sobre Operações de Crédito, Câmbio e Seguro, ou Relativas a Títulos ou Valores Mobiliários - IOF;
+
+II - Imposto sobre a ==Importação== de Produtos Estrangeiros - II;
+
+III - Imposto sobre a Exportação, para o Exterior, de Produtos Nacionais ou Nacionalizados - IE;
+
+IV - Imposto sobre a Propriedade Territorial Rural - ITR;
+
+V - Imposto de Renda, relativo aos rendimentos ou ganhos líquidos auferidos em aplicações de renda fixa ou variável;
+
+VI - Imposto de Renda relativo aos ganhos de capital auferidos na alienação de bens do ativo permanente;
+
+VII - (Revogado pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+VIII - Contribuição para o Fundo de Garantia do Tempo de Serviço - FGTS;
+
+IX - Contribuição para manutenção da Seguridade Social, relativa ao trabalhador;
+
+X - Contribuição para a Seguridade Social, relativa à pessoa do empresário, na qualidade de contribuinte individual;
+
+XI - Imposto de Renda relativo aos pagamentos ou créditos efetuados pela pessoa jurídica a pessoas físicas;
+
+XII - Contribuição para o PIS/==PASEP==, COFINS e IPI incidentes na ==importação== de bens e serviços;
+
+XII-A (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+XII-B (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+XIII - ICMS devido: (Vide Lei Complementar nº 214, de 16/1/2025)
+
+a) nas operações sujeitas ao regime de substituição tributária, tributação concentrada em uma única etapa (monofásica) e sujeitas ao regime de antecipação do recolhimento do imposto com encerramento de tributação, envolvendo combustíveis e lubrificantes; energia elétrica; cigarros e outros produtos derivados do fumo; bebidas; óleos e azeites vegetais comestíveis; farinha de trigo e misturas de farinha de trigo; massas alimentícias; açúcares; produtos lácteos; carnes e suas preparações; preparações à base de cereais; chocolates; produtos de padaria e da indústria de bolachas e biscoitos; sorvetes e preparados para fabricação de sorvetes em máquinas; cafés e mates, seus extratos, essências e concentrados; preparações para molhos e molhos preparados; preparações de produtos vegetais; rações para animais domésticos; veículos automotivos e automotores, suas peças, componentes e acessórios; pneumáticos; câmaras de ar e protetores de borracha; medicamentos e outros produtos farmacêuticos para uso humano ou veterinário; cosméticos; produtos de perfumaria e de higiene pessoal; papéis; plásticos; canetas e malas; cimentos; cal e argamassas; produtos cerâmicos; vidros; obras de metal e plástico para construção; telhas e caixas d'água; tintas e vernizes; produtos eletrônicos, eletroeletrônicos e eletrodomésticos; fios; cabos e outros condutores; transformadores elétricos e reatores; disjuntores; interruptores e tomadas; isoladores; para-raios e lâmpadas; máquinas e aparelhos de ar-condicionado; centrifugadores de uso doméstico; aparelhos e instrumentos de pesagem de uso doméstico; extintores; aparelhos ou máquinas de barbear; máquinas de cortar o cabelo ou de tosquiar; aparelhos de depilar, com motor elétrico incorporado; aquecedores elétricos de água para uso doméstico e termômetros; ferramentas; álcool etílico; sabões em pó e líquidos para roupas; detergentes; alvejantes; esponjas; palhas de aço e amaciantes de roupas; venda de mercadorias pelo sistema porta a porta; nas operações sujeitas ao regime de substituição tributária pelas operações anteriores; e nas prestações de serviços sujeitas aos regimes de substituição tributária e de antecipação de recolhimento do imposto com encerramento de tributação; (Alínea com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação)
+
+b) por terceiro, a que o contribuinte se ache obrigado, por força da legislação estadual ou distrital vigente;
+
+c) na entrada, no território do Estado ou do Distrito Federal, de petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, bem como energia elétrica, quando não destinados à ==comercialização ou industrialização==;
+
+d) por ocasião do desembaraço aduaneiro;
+
+e) na aquisição ou manutenção em estoque de mercadoria desacobertada de documento fiscal;
+
+f) na operação ou prestação desacobertada de documento fiscal;
+
+g) nas operações com bens ou mercadorias sujeitas ao regime de antecipação do recolhimento do imposto, nas aquisições em outros Estados e Distrito Federal:
+
+1. com encerramento da tributação, observado o disposto no inciso IV do § 4º do art. 18 desta Lei Complementar;
+
+2. sem encerramento da tributação, hipótese em que será cobrada a diferença entre a alíquota interna e a interestadual, sendo vedada a agregação de qualquer valor;
+
+h) nas aquisições em outros Estados e no Distrito Federal de bens ou mercadorias, não sujeitas ao regime de antecipação do recolhimento do imposto, relativo à diferença entre a alíquota interna e a interestadual;
+
+XIV - ISS devido: (Vide Lei Complementar nº 214, de 16/1/2025)
+
+a) em relação aos serviços sujeitos à substituição tributária ou retenção na fonte;
+
+b) na ==importação== de serviços;
+
+XIV-A (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+XV - demais tributos de competência da União, dos Estados, do Distrito Federal ou dos Municípios, não relacionados nos incisos anteriores.
+
+§ 1º-A Os valores repassados aos profissionais de que trata a Lei nº 12.592, de 18 de janeiro de 2012, contratados por meio de parceria, nos termos da legislação civil, não integrarão a receita bruta da empresa contratante para fins de tributação, cabendo ao contratante a retenção e o recolhimento dos tributos devidos pelo contratado. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 2º Observada a legislação aplicável, a incidência do imposto de renda na fonte, na hipótese do inciso V do § 1º deste artigo, será definitiva.
+
+§ 3º As microempresas e empresas de pequeno porte optantes pelo ==Simples Nacional== ficam dispensadas do pagamento das demais contribuições instituídas pela União, inclusive as contribuições para as entidades privadas de serviço social e de formação profissional vinculadas ao sistema sindical, de que trata o art. 240 da Constituição Federal, e demais entidades de serviço social autônomo.
+
+§ 4º (VETADO).
+
+§ 5º A diferença entre a alíquota interna e a interestadual de que tratam as alíneas g e h do inciso XIII do § 1º deste artigo será calculada tomando-se por base as alíquotas aplicáveis às pessoas jurídicas não optantes pelo ==Simples Nacional==.
+
+§ 6º O Comitê Gestor do ==Simples Nacional==:
+
+I - disciplinará a forma e as condições em que será atribuída à microempresa ou empresa de pequeno porte optante pelo ==Simples Nacional== a qualidade de substituta tributária; e
+
+II - poderá disciplinar a forma e as condições em que será estabelecido o regime de antecipação do ICMS previsto na alínea g do inciso XIII do § 1º deste artigo. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 7º O disposto na alínea a do inciso XIII do § 1º será disciplinado por convênio celebrado pelos Estados e pelo Distrito Federal, ouvidos o CGSN e os representantes dos segmentos econômicos envolvidos. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação)
+
+§ 8º Em relação às bebidas não alcóolicas, massas alimentícias, produtos lácteos, carnes e suas preparações, preparações à base de cereais, chocolates, produtos de padaria e da indústria de bolachas e biscoitos, preparações para molhos e molhos preparados, preparações de produtos vegetais, telhas e outros produtos cerâmicos para construção e detergentes, aplica-se o disposto na alínea a do inciso XIII do § 1º aos fabricados em escala industrial relevante em cada segmento, observado o disposto no § 7º. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação)
+
+§ 9º (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+§ 10. (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+§ 11. (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
 
 
 > **Como já foi cobrado — CEBRASPE / 2023**
@@ -22132,7 +28400,23 @@ X - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar
 
 § 2º A alíquota aplicável ao cálculo do crédito de que trata o § 1º deste artigo deverá ser informada no documento fiscal e corresponderá ao percentual de ICMS previsto nos Anexos I ou II desta Lei Complementar para a faixa de receita bruta a que a microempresa ou a empresa de pequeno porte estiver sujeita no mês anterior ao da operação. (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3º Na hipótese de a operação ocorrer no mês de início de atividades da microempresa ou empresa de pequeno porte optante pelo ==Simples Nacional==, a alíquota aplicável ao cálculo do crédito de que trata o § 1º deste artigo corresponderá ao percentual de ICMS referente à menor alíquota prevista nos Anexos I ou II desta Lei Complementar. (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+§ 4º Não se aplica o disposto nos §§ 1º a 3º deste artigo quando:
+
+I - a microempresa ou empresa de pequeno porte estiver sujeita à tributação do ICMS no ==Simples Nacional== por valores fixos mensais; (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+II - a microempresa ou a empresa de pequeno porte não informar a alíquota de que trata o § 2º deste artigo no documento fiscal;
+
+III - houver isenção estabelecida pelo Estado ou Distrito Federal que abranja a faixa de receita bruta a que a microempresa ou a empresa de pequeno porte estiver sujeita no mês da operação;
+
+IV - o remetente da operação ou prestação considerar, por opção, que a alíquota determinada na forma do caput e dos §§ 1º e 2º do art. 18 desta Lei Complementar deverá incidir sobre a receita recebida no mês. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 5º Mediante deliberação exclusiva e unilateral dos Estados e do Distrito Federal, poderá ser concedido às pessoas jurídicas e àquelas a elas equiparadas pela legislação tributária não optantes pelo ==Simples Nacional== crédito correspondente ao ICMS incidente sobre os insumos utilizados nas mercadorias adquiridas de indústria optante pelo ==Simples Nacional==, sendo vedado o estabelecimento de diferenciação no valor do crédito em razão da procedência dessas mercadorias. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 6º O Comitê Gestor do ==Simples Nacional== disciplinará o disposto neste artigo.
+
+§ 7º Para os exercícios de 2025 e 2026, o disposto no caput deste artigo não se aplicará à hipótese de apuração de crédito realizada a título de devolução total ou parcial de resíduo tributário remanescente na cadeia de produção de bens exportados, na forma prevista nos arts. 21 a 29 da Lei nº 13.043, de 13 de novembro de 2014. (Parágrafo acrescido pela Lei Complementar nº 216, de 28/7/2025)
 
 
 > **Como já foi cobrado — FGV / 2022**
@@ -22180,7 +28464,11 @@ X - (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar
 
 § 1º-D. A competência para autuação por descumprimento de obrigação acessória é privativa da administração tributária perante a qual a obrigação deveria ter sido cumprida.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º Na hipótese de a microempresa ou empresa de pequeno porte exercer alguma das atividades de prestação de serviços previstas no § 5º-C do art. 18 desta Lei Complementar, caberá à Secretaria da Receita Federal do Brasil a fiscalização da Contribuição para a Seguridade Social, a cargo da empresa, de que trata o art. 22 da Lei nº 8.212, de 24 de julho de 1991.
+
+§ 3º O valor não pago, apurado em procedimento de fiscalização, será exigido em lançamento de ofício pela autoridade competente que realizou a fiscalização.
+
+§ 4º O Comitê Gestor disciplinará o disposto neste artigo.
 
 
 > **Como já foi cobrado — FGV / 2023**
@@ -22300,7 +28588,11 @@ III - a movimentação dos recursos deve ser realizada exclusivamente mediante d
 
 > **Pegadinha provável:** A liberdade de negociação parece incompatível com o teto por sócio, mas os dois convivem.
 
-- **Art. 57 · LC 123** — O Poder Executivo federal proporá, sempre que necessário, medidas no sentido de melhorar o acesso das microempresas e empresas de pequeno porte aos me… (1 questão)
+**Art. 57 · LC 123**
+
+**Art. 57.** O Poder Executivo federal proporá, sempre que necessário, medidas no sentido de melhorar o acesso das microempresas e empresas de pequeno porte aos mercados de crédito e de capitais, objetivando a redução do custo de transação, a elevação da eficiência alocativa, o incentivo ao ambiente concorrencial e a qualidade do conjunto informacional, em especial o acesso e portabilidade das informações cadastrais relativas ao crédito.
+
+
 **Palavras-chave:** simples nacional · comercialização ou industrialização · imposto sobre a renda da pessoa jurídica · contribuição social sobre o lucro líquido · abrange · documento único · pasep · importação
 
 **O que a banca cobra**
@@ -22369,7 +28661,291 @@ III - PD: parcela a deduzir constante dos Anexos I a V desta Lei Complementar, (
 
 § 1º-B. Os percentuais efetivos de cada tributo serão calculados a partir da alíquota efetiva, multiplicada pelo percentual de repartição constante dos Anexos I a V desta Lei Complementar, observando-se que:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - o percentual efetivo máximo destinado ao ISS será de 5% (cinco por cento), transferindo-se eventual diferença, de forma proporcional, aos tributos federais da mesma faixa de receita bruta anual; (Vide Lei Complementar nº 214, de 16/1/2025, alterada pela Lei Complementar nº 227, de 13/1/2026)
+
+II - eventual diferença centesimal entre o total dos percentuais e a alíquota efetiva será transferida para o tributo com maior percentual de repartição na respectiva faixa de receita bruta. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 1º-C. Na hipótese de transformação, extinção, fusão ou sucessão dos tributos referidos nos incisos IV e V do art. 13, serão mantidas as alíquotas nominais e efetivas previstas neste artigo e nos Anexos I a V desta Lei Complementar, e lei ordinária disporá sobre a repartição dos valores arrecadados para os tributos federais, sem alteração no total dos percentuais de repartição a eles devidos, e mantidos os percentuais de repartição destinados ao ICMS e ao ISS. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 2º Em caso de início de atividade, os valores de receita bruta acumulada constantes dos Anexos I a V desta Lei Complementar devem ser proporcionalizados ao número de meses de atividade no período. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 3º Sobre a receita bruta auferida no mês incidirá a alíquota efetiva determinada na forma do caput e dos §§ 1º, 1º-A e 2º deste artigo, podendo tal incidência se dar, à opção do contribuinte, na forma regulamentada pelo Comitê Gestor, sobre a receita recebida no mês, sendo essa opção irretratável para todo o ano-calendário. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 4º O contribuinte deverá considerar, destacadamente, para fim de pagamento, as receitas decorrentes da: (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 227, de 13/1/2026)
+
+I - revenda de mercadorias, que serão tributadas na forma do Anexo I desta Lei Complementar; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+II - venda de mercadorias industrializadas pelo contribuinte, que serão tributadas na forma do Anexo II desta Lei Complementar; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+III - prestação de serviços de que trata o § 5º-B deste artigo e dos serviços vinculados à locação de bens imóveis e corretagem de imóveis desde que observado o disposto no inciso XV do art. 17, que serão tributados na forma do Anexo III desta Lei Complementar; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+IV - prestação de serviços de que tratam os §§ 5º-C a 5º-F e 5º-I deste artigo, que serão tributadas na forma prevista naqueles parágrafos; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+V - locação de bens móveis, que serão tributadas na forma do Anexo III desta Lei Complementar, deduzida a parcela correspondente ao ISS; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+VI - atividade com incidência simultânea de IPI e de ISS, que serão tributadas na forma do Anexo II desta Lei Complementar, deduzida a parcela correspondente ao ICMS e acrescida a parcela correspondente ao ISS prevista no Anexo III desta Lei Complementar; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 227, de 13/1/2026)
+
+VII - comercialização de medicamentos e produtos magistrais produzidos por manipulação de fórmulas:
+
+a) sob encomenda para entrega posterior ao adquirente, em caráter pessoal, mediante prescrições de profissionais habilitados ou indicação pelo farmacêutico, produzidos no próprio estabelecimento após o atendimento inicial, que serão tributadas na forma do Anexo III desta Lei Complementar;
+
+b) nos demais casos, quando serão tributadas na forma do Anexo I desta Lei Complementar. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+VIII – (Vide Lei Complementar nº 227, de 13/1/2026)
+
+IX - (Vide Lei Complementar nº 227, de 13/1/2026)
+
+§ 4º-A. O contribuinte deverá segregar, também, as receitas:
+
+I - decorrentes de operações ou prestações sujeitas à tributação concentrada em uma única etapa (monofásica), bem como, em relação ao ICMS, que o imposto já tenha sido recolhido por substituto tributário ou por antecipação tributária com encerramento de tributação; (Vide Lei Complementar nº 214, de 16/1/2025)
+
+II - sobre as quais houve retenção de ISS na forma do § 6º deste artigo e § 4º do art. 21 desta Lei Complementar, ou, na hipótese do § 22-A deste artigo, seja devido em valor fixo ao respectivo município;
+
+III - sujeitas à tributação em valor fixo ou que tenham sido objeto de isenção ou redução de ISS ou de ICMS na forma prevista nesta Lei Complementar;
+
+IV - decorrentes da exportação para o exterior, inclusive as vendas realizadas por meio de comercial exportadora ou da sociedade de propósito específico prevista no art. 56 desta Lei Complementar;
+
+V - sobre as quais o ISS seja devido a Município diverso do estabelecimento prestador, quando será recolhido no ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 5º As atividades industriais serão tributadas na forma do Anexo II desta Lei Complementar. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+VI - (REVOGADO)
+
+VII - (REVOGADO)
+
+§ 5º-A (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 5º-B. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, serão tributadas na forma do Anexo III desta Lei Complementar as seguintes atividades de prestação de serviços:
+
+I - creche, pré-escola e estabelecimento de ensino fundamental, escolas técnicas, profissionais e de ensino médio, de línguas estrangeiras, de artes, cursos técnicos de pilotagem, preparatórios para concursos, gerenciais e escolas livres, exceto as previstas nos incisos II e III do § 5º-D deste artigo;
+
+II - agência terceirizada de correios;
+
+III - agência de viagem e turismo;
+
+IV - centro de formação de condutores de veículos automotores de transporte terrestre de passageiros e de carga;
+
+V - agência lotérica;
+
+VI - (REVOGADO)
+
+VII - (REVOGADO)
+
+VIII - (REVOGADO)
+
+IX - serviços de instalação, de reparos e de manutenção em geral, bem como de usinagem, solda, tratamento e revestimento em metais;
+
+X - (REVOGADO)
+
+XI - (REVOGADO)
+
+XII - (REVOGADO)
+
+XIII - transporte municipal de passageiros;
+
+XIV - escritórios de serviços contábeis, observado o disposto nos §§ 22-B e 22-C deste artigo;
+
+XV - produções cinematográficas, audiovisuais, artísticas e culturais, sua exibição ou apresentação, inclusive no caso de música, literatura, artes cênicas, artes visuais, cinematográficas e audiovisuais.
+
+XVI - fisioterapia; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XVII - corretagem de seguros. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XVIII - arquitetura e urbanismo; (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+XIX - medicina, inclusive laboratorial, e enfermagem; (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+XX - odontologia e prótese dentária; (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+XXI - psicologia, psicanálise, terapia ocupacional, acupuntura, podologia, fonoaudiologia, clínicas de nutrição e de vacinação e bancos de leite. (Inciso acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-C Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as atividades de prestação de serviços seguintes serão tributadas na forma do Anexo IV desta Lei Complementar, hipótese em que não estará incluída no ==Simples Nacional== a contribuição prevista no inciso VI do caput do art. 13 desta Lei Complementar, devendo ela ser recolhida segundo a legislação prevista para os demais contribuintes ou responsáveis:
+
+I - construção de imóveis e obras de engenharia em geral, inclusive sob a forma de subempreitada, execução de projetos e serviços de paisagismo, bem como decoração de interiores;
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+VI - serviço de vigilância, limpeza ou conservação.
+
+VII - serviços advocatícios. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 5º-D. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as seguintes atividades de prestação de serviços serão tributadas na forma do Anexo III desta Lei Complementar: (“Caput” do parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+I - administração e locação de imóveis de terceiros; (Inciso com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+II - academias de dança, de capoeira, de ioga e de artes marciais;
+
+III - academias de atividades físicas, desportivas, de natação e escolas de esportes;
+
+IV - elaboração de programas de computadores, inclusive jogos eletrônicos, desde que desenvolvidos em estabelecimento do optante;
+
+V - licenciamento ou cessão de direito de uso de programas de computação;
+
+VI - planejamento, confecção, manutenção e atualização de páginas eletrônicas, desde que realizados em estabelecimento do optante;
+
+VII - (REVOGADO)
+
+VIII - (REVOGADO)
+
+IX - empresas montadoras de estandes para feiras;
+
+X - (REVOGADO)
+
+XI - (REVOGADO)
+
+XII - laboratórios de análises clínicas ou de patologia clínica;
+
+XIII - serviços de tomografia, diagnósticos médicos por imagem, registros gráficos e métodos óticos, bem como ressonância magnética;
+
+XIV - serviços de prótese em geral.
+
+§ 5º-E. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as atividades de prestação de serviços de comunicação e de transportes interestadual e intermunicipal de cargas, e de transportes autorizados no inciso VI do caput do art. 17, inclusive na modalidade fluvial, serão tributadas na forma do Anexo III, deduzida a parcela correspondente ao ISS e acrescida a parcela correspondente ao ICMS prevista no Anexo I. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 5º-F. As atividades de prestação de serviços referidas no § 2º do art. 17 desta Lei Complementar serão tributadas na forma do Anexo III desta Lei Complementar, salvo se, para alguma dessas atividades, houver previsão expressa de tributação na forma dos Anexos IV ou V desta Lei Complementar. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-G. (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 5º-H. A vedação de que trata o inciso XII do caput do art. 17 desta Lei Complementar não se aplica às atividades referidas no § 5º-C deste artigo.
+
+§ 5º-I. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as seguintes atividades de prestação de serviços serão tributadas na forma do Anexo V desta Lei Complementar: (“Caput” do parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+I - (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014 e revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+II - medicina veterinária; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+III - (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014 e revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+IV - (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014 e revogado pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+V - serviços de comissaria, de despachantes, de tradução e de interpretação; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+VI - engenharia, medição, cartografia, topografia, geologia, geodésia, testes, suporte e análises técnicas e tecnológicas, pesquisa, design, desenho e agronomia; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014, com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+VII - representação comercial e demais atividades de intermediação de negócios e serviços de terceiros; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+VIII - perícia, leilão e avaliação; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+IX - auditoria, economia, consultoria, gestão, organização, controle e administração; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+X - jornalismo e publicidade; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XI - agenciamento, exceto de mão de obra; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XII - outras atividades do setor de serviços que tenham por finalidade a prestação de serviços decorrentes do exercício de atividade intelectual, de natureza técnica, científica, desportiva, artística ou cultural, que constitua profissão regulamentada ou não, desde que não sujeitas à tributação na forma dos Anexos III, IV ou V desta Lei Complementar. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014, com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-J. As atividades de prestação de serviços a que se refere o § 5º-I serão tributadas na forma do Anexo III desta Lei Complementar caso a razão entre a folha de salários e a receita bruta da pessoa jurídica seja igual ou superior a 28% (vinte e oito por cento). (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 5º-K. Para o cálculo da razão a que se referem os §§ 5º-J e 5º-M, serão considerados, respectivamente, os montantes pagos e auferidos nos doze meses anteriores ao período de apuração para fins de enquadramento no regime tributário do ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 5º-L. (VETADO na Lei Complementar nº 155, de 27/10/2016)
+
+§ 5º-M. Quando a relação entre a folha de salários e a receita bruta da microempresa ou da empresa de pequeno porte for inferior a 28% (vinte e oito por cento), serão tributadas na forma do Anexo V desta Lei Complementar as atividades previstas:
+
+I - nos incisos XVI, XVIII, XIX, XX e XXI do § 5º-B deste artigo;
+
+II - no § 5º-D deste artigo. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 6º No caso dos serviços previstos no § 2º do art. 6º da Lei Complementar nº 116, de 31 de julho de 2003, prestados pelas microempresas e pelas empresas de pequeno porte, o tomador do serviço deverá reter o montante correspondente na forma da legislação do município onde estiver localizado, observado o disposto no § 4º do art. 21 desta Lei Complementar.
+
+§ 7º A sociedade de propósito específico de que trata o art. 56 desta Lei Complementar que houver adquirido mercadorias de microempresa ou empresa de pequeno porte que seja sua sócia, bem como a empresa comercial exportadora que houver adquirido mercadorias ou serviços de empresa optante pelo ==Simples Nacional==, com o fim específico de exportação para o exterior, que, no prazo de 180 (cento e oitenta) dias, contado da data da emissão da nota fiscal pela vendedora, não comprovar o seu embarque para o exterior ficará sujeita ao pagamento de todos os impostos e contribuições que deixaram de ser pagos pela empresa vendedora, acrescidos de juros de mora e ==multa==, de mora ou de ofício, calculados na forma da legislação relativa à cobrança do tributo não pago, aplicável à sociedade de propósito específico ou à própria comercial exportadora. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 8º Para efeito do disposto no § 7º deste artigo, considera-se vencido o prazo para o pagamento na data em que a empresa vendedora deveria fazê-lo, caso a venda houvesse sido efetuada para o mercado interno.
+
+§ 9º Relativamente à contribuição patronal previdenciária, devida pela vendedora, a sociedade de propósito específico de que trata o art. 56 desta Lei Complementar ou a comercial exportadora deverão recolher, no prazo previsto no § 8º deste artigo, o valor correspondente a 11% (onze por cento) do valor das mercadorias não exportadas nos termos do § 7º deste artigo.
+
+§ 10. Na hipótese do § 7º deste artigo, a sociedade de propósito específico de que trata o art. 56 desta Lei Complementar ou a empresa comercial exportadora não poderão deduzir do montante devido qualquer valor a título de crédito de Imposto sobre Produtos Industrializados - IPI da Contribuição para o PIS/PASEP ou da COFINS, decorrente da aquisição das mercadorias e serviços objeto da incidência. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 11. Na hipótese do § 7º deste artigo, a sociedade de propósito específico ou a empresa comercial exportadora deverão pagar, também, os impostos e contribuições devidos nas vendas para o mercado interno, caso, por qualquer forma, tenham alienado ou utilizado as mercadorias.
+
+§ 12. Na apuração do montante devido no mês relativo a cada tributo, para o contribuinte que apure receitas mencionadas nos incisos I a III e V do § 4º-A deste artigo, serão consideradas as reduções relativas aos tributos já recolhidos, ou sobre os quais tenha havido tributação monofásica, isenção, redução ou, no caso do ISS, que o valor tenha sido objeto de retenção ou seja devido diretamente ao Município. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 13. Para efeito de determinação da redução de que trata o § 12 deste artigo, as receitas serão discriminadas em comerciais, industriais ou de prestação de serviços, na forma dos Anexos I, II, III, IV e V desta Lei Complementar. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 14. A redução no montante a ser recolhido no ==Simples Nacional== relativo aos valores das receitas decorrentes da exportação de que trata o inciso IV do § 4º-A deste artigo corresponderá tão somente às alíquotas efetivas relativas à Cofins, à Contribuição para o PIS/Pasep, ao IPI, ao ICMS e ao ISS, apuradas com base nos Anexos I a V desta Lei Complementar. (“Caput’ do parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+I - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+II - (Revogado pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 14-A (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 15. Será disponibilizado sistema eletrônico para realização do cálculo simplificado do valor mensal devido referente ao ==Simples Nacional==.
+
+§ 15-A. As informações prestadas no sistema eletrônico de cálculo de que trata o § 15:
+
+I - têm caráter declaratório, constituindo confissão de dívida e instrumento hábil e suficiente para a exigência dos tributos e contribuições que não tenham sido recolhidos resultantes das informações nele prestadas; e
+
+II - deverão ser fornecidas à Secretaria da Receita Federal do Brasil até o vencimento do prazo para pagamento dos tributos devidos no ==Simples Nacional== em cada mês, relativamente aos fatos geradores ocorridos no mês anterior. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 16. Na hipótese do § 12 do art. 3º, a parcela de receita bruta que exceder o montante determinado no § 10 daquele artigo estará sujeita às alíquotas máximas previstas nos Anexos I a V desta Lei Complementar, proporcionalmente, conforme o caso. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 16-A. O disposto no § 16 aplica-se, ainda, às hipóteses de que trata o § 9º do art. 3º, a partir do mês em que ocorrer o excesso do limite da receita bruta anual e até o mês anterior aos efeitos da exclusão.
+
+§ 17. Na hipótese do § 13 do art. 3º, a parcela de receita bruta que exceder os montantes determinados no § 11 daquele artigo estará sujeita, em relação aos percentuais aplicáveis ao ICMS e ao ISS, às alíquotas máximas correspondentes a essas faixas previstas nos Anexos I a V desta Lei Complementar, proporcionalmente, conforme o caso. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 17-A. O disposto no § 17 aplica-se, ainda, à hipótese de que trata o § 1º do art. 20, a partir do mês em que ocorrer o excesso do limite da receita bruta anual e até o mês anterior aos efeitos do impedimento. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 17-B (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 17-C (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 18. Os Estados, o Distrito Federal e os Municípios, no âmbito das respectivas competências, poderão estabelecer, na forma definida pelo Comitê Gestor, independentemente da receita bruta recebida no mês pelo contribuinte, valores fixos mensais para o recolhimento do ICMS e do ISS devido por microempresa que aufira receita bruta, no ano-calendário anterior, de até o limite máximo previsto na segunda faixa de receitas brutas anuais constantes dos Anexos I a VI, ficando a microempresa sujeita a esses valores durante todo o ano-calendário, ressalvado o disposto no § 18-A. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 18-A. A microempresa que, no ano-calendário, exceder o limite de receita bruta previsto no § 18 fica impedida de recolher o ICMS ou o ISS pela sistemática de valor fixo, a partir do mês subsequente à ocorrência do excesso, sujeitando-se à apuração desses tributos na forma das demais empresas optantes pelo ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 19. Os valores estabelecidos no § 18 deste artigo não poderão exceder a 50% (cinquenta por cento) do maior recolhimento possível do tributo para a faixa de enquadramento prevista na tabela do caput deste artigo, respeitados os acréscimos decorrentes do tipo de atividade da empresa estabelecidos no § 5º deste artigo.
+
+§ 20. Na hipótese em que o Estado, o Município ou o Distrito Federal concedam isenção ou redução do ICMS ou do ISS devido por microempresa ou empresa de pequeno porte, ou ainda determine recolhimento de valor fixo para esses tributos, na forma do § 18 deste artigo, será realizada redução proporcional ou ajuste do valor a ser recolhido, na forma definida em resolução do Comitê Gestor.
+
+§ 20-A. A concessão dos benefícios de que trata o § 20 deste artigo poderá ser realizada:
+
+I - mediante deliberação exclusiva e unilateral do Estado, do Distrito Federal ou do Município concedente;
+
+II - de modo diferenciado para cada ramo de atividade.
+
+§ 20-B. A União, os Estados e o Distrito Federal poderão, em lei específica destinada à ME ou EPP optante pelo ==Simples Nacional==, estabelecer isenção ou redução de COFINS, Contribuição para o PIS/PASEP e ICMS para produtos da cesta básica, discriminando a abrangência da sua concessão. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 21. O valor a ser recolhido na forma do disposto no § 20 deste artigo, exclusivamente na hipótese de isenção, não integrará o montante a ser partilhado com o respectivo Município, Estado ou Distrito Federal.
+
+§ 22. (REVOGADO)
+
+§ 22-A. A atividade constante do inciso XIV do § 5º-B deste artigo recolherá o ISS em valor fixo, na forma da legislação municipal. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 22-B. Os escritórios de serviços contábeis, individualmente ou por meio de suas entidades representativas de classe, deverão:
+
+I - promover atendimento gratuito relativo à inscrição, à opção de que trata o art. 18-A desta Lei Complementar e à primeira ==declaração== anual simplificada da microempresa individual, podendo, para tanto, por meio de suas entidades representativas de classe, firmar convênios e acordos com a União, os Estados, o Distrito Federal e os Municípios, por intermédio dos seus órgãos vinculados;
+
+II - fornecer, na forma estabelecida pelo Comitê Gestor, resultados de pesquisas quantitativas e qualitativas relativas às microempresas e empresas de pequeno porte optantes pelo ==Simples Nacional== por eles atendidas;
+
+III - promover eventos de orientação fiscal, contábil e tributária para as microempresas e empresas de pequeno porte optantes pelo ==Simples Nacional== por eles atendidas.
+
+§ 22-C. Na hipótese de descumprimento das obrigações de que trata o § 22-B deste artigo, o escritório será excluído do ==Simples Nacional==, com efeitos a partir do mês subsequente ao do descumprimento, na forma regulamentada pelo Comitê Gestor.
+
+§ 23. Da base de cálculo do ISS será abatido o material fornecido pelo prestador dos serviços previstos nos itens 7.02 e 7.05 da lista de serviços anexa à Lei Complementar nº 116, de 31 de julho de 2003. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 24. Para efeito de aplicação do § 5º-K, considera-se folha de salários, incluídos encargos, o montante pago, nos doze meses anteriores ao período de apuração, a título de remunerações a pessoas físicas decorrentes do trabalho, acrescido do montante efetivamente recolhido a título de contribuição patronal previdenciária e FGTS, incluídas as retiradas de pró-labore. (Parágrafo com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 25. Para efeito do disposto no § 24 deste artigo, deverão ser consideradas tão somente as remunerações informadas na forma prevista no inciso IV do caput do art. 32 da Lei nº 8.212, de 24 de julho de 1991.
+
+§ 26. Não são considerados, para efeito do disposto no § 24, valores pagos a título de aluguéis e de distribuição de lucros, observado o disposto no § 1º do art. 14.
+
+§ 27. (VETADO na Lei Complementar nº 155, de 27/10/2016)
 
 
 > **Como já foi cobrado — FGV / 2025**
@@ -22421,7 +28997,45 @@ III - (REVOGADO)
 
 § 3º A exigência das declarações a que se referem os arts. 25 e 25-B não desobriga a prestação de informações relativas a terceiros. (Parágrafo com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 4º É vedada a exigência de obrigações tributárias acessórias relativas aos tributos apurados na forma do ==Simples Nacional== além daquelas estipuladas pelo CGSN e atendidas por meio do Portal do ==Simples Nacional==, bem como, o estabelecimento de exigências adicionais e unilaterais pelos entes federativos, exceto os programas de cidadania fiscal. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 4º-A. A escrituração fiscal digital ou obrigação equivalente não poderá ser exigida da microempresa ou empresa de pequeno porte optante pelo ==Simples Nacional==, salvo se, cumulativamente, houver: (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+I - autorização específica do CGSN, que estabelecerá as condições para a obrigatoriedade; (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+II - disponibilização por parte da administração tributária estipulante de programa gratuito para uso da empresa optante. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014, e com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 4º-B. A exigência de apresentação de livros fiscais em meio eletrônico aplicar-se-á somente na hipótese de substituição da entrega em meio convencional, cuja obrigatoriedade tenha sido prévia e especificamente estabelecida pelo CGSN. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 4º-C. Até a implantação de sistema nacional uniforme estabelecido pelo CGSN com compartilhamento de informações com os entes federados, permanece válida norma publicada por ente federado até o primeiro trimestre de 2014 que tenha veiculado exigência vigente de a microempresa ou empresa de pequeno porte apresentar escrituração fiscal digital ou obrigação equivalente. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 5º As microempresas e empresas de pequeno porte ficam sujeitas à entrega de ==declaração== eletrônica que deva conter os dados referentes aos serviços prestados ou tomados de terceiros, na conformidade do que dispuser o Comitê Gestor.
+
+§ 6º Na hipótese do § 1º deste artigo:
+
+I - deverão ser anexados ao registro de vendas ou de prestação de serviços, na forma regulamentada pelo Comitê Gestor, os documentos fiscais comprobatórios das entradas de mercadorias e serviços tomados referentes ao período, bem como os documentos fiscais relativos às operações ou prestações realizadas eventualmente emitidos;
+
+II - será obrigatória a emissão de documento fiscal nas vendas e nas prestações de serviços realizadas pelo MEI para destinatário cadastrado no Cadastro Nacional da Pessoa Jurídica (CNPJ), ficando dispensado desta emissão para o consumidor final. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 7º Cabe ao CGSN dispor sobre a exigência da certificação digital para o cumprimento de obrigações principais e acessórias por parte da microempresa, inclusive o MEI, ou empresa de pequeno porte optante pelo ==Simples Nacional==, inclusive para o recolhimento do FGTS.
+
+§ 8º O CGSN poderá disciplinar sobre a disponibilização, no portal do ==SIMPLES Nacional==, de documento fiscal eletrônico de venda ou de prestação de serviço para o MEI, microempresa ou empresa de pequeno porte optante pelo ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 9º O desenvolvimento e a manutenção das soluções de tecnologia, capacitação e orientação aos usuários relativas ao disposto no § 8º, bem como as demais relativas ao ==Simples Nacional==, poderão ser apoiadas pelo Serviço Brasileiro de Apoio às Micro e Pequenas Empresas - SEBRAE. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 10. O ato de emissão ou de recepção de documento fiscal por meio eletrônico estabelecido pelas administrações tributárias, em qualquer modalidade, de entrada, de saída ou de prestação, na forma estabelecida pelo CGSN, representa sua própria escrituração fiscal e elemento suficiente para a fundamentação e a constituição do crédito tributário. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 11. Os dados dos documentos fiscais de qualquer espécie podem ser compartilhados entre as administrações tributárias da União, Estados, Distrito Federal e Municípios e, quando emitidos por meio eletrônico, na forma estabelecida pelo CGSN, a microempresa ou empresa de pequeno porte optante pelo ==Simples Nacional== fica desobrigada de transmitir seus dados às administrações tributárias. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 12. As informações a serem prestadas relativas ao ICMS devido na forma prevista nas alíneas a, g e h do inciso XIII do § 1º do art. 13 serão fornecidas por meio de aplicativo único. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 12-A. A escrituração fiscal, nos termos do § 4º-A, acarreta a dispensa de prestação da informação prevista no § 12. (Parágrafo acrescido pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 13. Fica estabelecida a obrigatoriedade de utilização de documentos fiscais eletrônicos estabelecidos pelo Confaz nas operações e prestações relativas ao ICMS efetuadas por microempresas e empresas de pequeno porte nas hipóteses previstas nas alíneas a, g e h do inciso XIII do § 1º do art. 13 (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 14. Os aplicativos necessários ao cumprimento do disposto nos §§ 12 e 13 deste artigo serão disponibilizados, de forma gratuita, no portal do ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 15. O CGSN regulamentará o disposto neste artigo. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
 
 
 > **Como já foi cobrado — CEBRASPE / 2022**
@@ -22459,7 +29073,13 @@ I - à metade, quando a ==declaração== for apresentada após o prazo, mas ante
 
 II - a 75% (setenta e cinco por cento), se houver a apresentação da ==declaração== no prazo fixado em intimação.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3º A ==multa== mínima a ser aplicada será de R$ 200,00 (duzentos reais). (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 4º Considerar-se-á não entregue a ==declaração== que não atender às especificações técnicas estabelecidas pelo Comitê Gestor.
+
+§ 5º Na hipótese do § 4º deste artigo, o sujeito passivo será intimado a apresentar nova ==declaração==, no prazo de 10 (dez) dias, contados da ciência da intimação, e sujeitar-se-á à ==multa== prevista no inciso I do caput deste artigo, observado o disposto nos §§ 1º a 3º deste artigo.
+
+§ 6º A ==multa== mínima de que trata o § 3º deste artigo a ser aplicada ao Microempreendedor Individual na vigência da opção de que trata o art. 18-A desta Lei Complementar será de R$ 50,00 (cinquenta reais). (Vide Lei Complementar nº 214, de 16/1/2025)
 
 
 > **Como já foi cobrado — FGV / 2023**
@@ -22529,7 +29149,15 @@ II - a 75% (setenta e cinco por cento), se houver a apresentação da ==declara�
 
 § 4º A ==declaração== de que trata o caput deste artigo, relativa ao MEI definido no art. 18-A desta Lei Complementar, conterá, para efeito do disposto no art. 3o da Lei Complementar nº 63, de 11 de janeiro de 1990, tão-somente as informações relativas à receita bruta total sujeita ao ICMS, sendo vedada a instituição de declarações adicionais em decorrência da referida Lei Complementar. (Vide Lei Complementar nº 214, de 16/1/2025)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 5º A ==declaração== de que trata o caput, a partir das informações relativas ao ano-calendário de 2012, poderá ser prestada por meio da ==declaração== de que trata o § 15-A do art. 18 desta Lei Complementar, na periodicidade e prazos definidos pelo CGSN. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 6º (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 7º (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 8º (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 9º (Vide Lei Complementar nº 214, de 16/1/2025)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -22639,7 +29267,19 @@ IV - considerar-se-á realizada a comunicação no dia em que o sujeito passivo 
 
 V - na hipótese do inciso IV, nos casos em que a consulta se dê em dia não útil, a comunicação será considerada como realizada no primeiro dia útil seguinte.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 1º-C. A consulta referida nos incisos IV e V do § 1º-B deverá ser feita em até 45 (quarenta e cinco) dias contados da data da disponibilização da comunicação no portal a que se refere o inciso I do § 1º-B, ou em prazo superior estipulado pelo CGSN, sob pena de ser considerada automaticamente realizada na data do término desse prazo.
+
+§ 1º-D. Enquanto não editada a regulamentação de que trata o § 1º-B, os entes federativos poderão utilizar sistemas de comunicação eletrônica, com regras próprias, para as finalidades previstas no § 1º-A, podendo a referida regulamentação prever a adoção desses sistemas como meios complementares de comunicação.
+
+§ 2º A opção de que trata o caput deste artigo deverá ser realizada no mês de janeiro, até o seu último dia útil, produzindo efeitos a partir do primeiro dia do ano-calendário da opção, ressalvado o disposto no § 3º deste artigo. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 3º A opção produzirá efeitos a partir da data do início de atividade, desde que exercida nos termos, prazo e condições a serem estabelecidos no ato do Comitê Gestor a que se refere o caput deste artigo.
+
+§ 4º Serão consideradas inscritas no ==Simples Nacional==, em 1º de julho de 2007, as microempresas e empresas de pequeno porte regularmente optantes pelo regime tributário de que trata a Lei nº 9.317, de 5 de dezembro de 1996, salvo as que estiverem impedidas de optar por alguma vedação imposta por esta Lei Complementar.
+
+§ 5º O Comitê Gestor regulamentará a opção automática prevista no § 4º deste artigo.
+
+§ 6º O indeferimento da opção pelo ==Simples Nacional== será formalizado mediante ato da Administração Tributária segundo regulamentação do Comitê Gestor.
 
 
 > **Como já foi cobrado — FGV / 2024**
@@ -22741,7 +29381,13 @@ b) a partir de 1º de janeiro do ano-calendário subsequente, na hipótese de n�
 
 § 1º Na hipótese prevista no inciso III do caput do art. 30 desta Lei Complementar, a microempresa ou empresa de pequeno porte não poderá optar, no ano-calendário subsequente ao do início de atividades, pelo ==Simples Nacional==.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º Na hipótese dos incisos V e XVI do caput do art. 17 desta Lei Complementar, será permitida a permanência da pessoa jurídica como optante pelo ==Simples Nacional== mediante a comprovação da regularização do débito ou do cadastro fiscal no prazo de até 90 (noventa) dias contados a partir da ciência da comunicação da ==exclusão==. (Parágrafo com redação dada pela Lei Complementar nº 216, de 28/7/2025)
+
+§ 3º O CGSN regulamentará os procedimentos relativos ao impedimento de recolher o ICMS e o ISS na forma do ==Simples Nacional==, em face da ultrapassagem dos limites estabelecidos na forma dos incisos I ou II do art. 19 e do art. 20. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 4º No caso de a microempresa ou a empresa de pequeno porte ser excluída do ==Simples Nacional== no mês de janeiro, na hipótese do inciso I do caput do art. 30 desta Lei Complementar, os efeitos da ==exclusão== dar-se-ão nesse mesmo ano. (Vide Lei Complementar nº 227, de 13/1/2026)
+
+§ 5º Na hipótese do inciso II do caput deste artigo, uma vez que o motivo da ==exclusão== deixe de existir, havendo a ==exclusão== retroativa de ofício no caso do inciso I do caput do art. 29 desta Lei Complementar, o efeito desta dar-se-á a partir do mês seguinte ao da ocorrência da situação impeditiva, limitado, porém, ao último dia do ano-calendário em que a referida situação deixou de existir.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -22847,11 +29493,189 @@ b) a partir de 1º de janeiro do ano-calendário subsequente, na hipótese de n�
 
 > **Pegadinha provável:** A dispensa de vínculo do preposto parece falsa, mas é regra específica para as pequenas empresas.
 
-- **Art. 3 · LC 123** — Para os efeitos desta Lei Complementar, consideram-se microempresas ou empresas de pequeno porte a sociedade empresária, a sociedade simples, a empres… (1 questão)
-- **Art. 28 · LC 123** — A exclusão do Simples Nacional será feita de ofício ou mediante comunicação das empresas optantes. Parágrafo único. As regras previstas nesta seção e … (1 questão)
-- **Art. 2 · LC 123** — O tratamento diferenciado e favorecido a ser dispensado às microempresas e empresas de pequeno porte de que trata o art. 1º desta Lei Complementar ser… (1 questão)
-- **Art. 30 · LC 123** — A exclusão do Simples Nacional, mediante comunicação das microempresas ou das empresas de pequeno porte, dar-se-á: I - por opção; II - obrigatoriament… (1 questão)
-- **Art. 36 · LC 123** — A falta de comunicação, quando obrigatória, da exclusão da pessoa jurídica do Simples Nacional, nos prazos determinados no § 1º do art. 30 desta Lei C… (1 questão)
+**Art. 3 · LC 123**
+
+**Art. 3º** Para os efeitos desta Lei Complementar, consideram-se microempresas ou empresas de pequeno porte a sociedade empresária, a sociedade simples, a empresa individual de responsabilidade limitada e o empresário a que se refere o art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), devidamente registrados no Registro de Empresas Mercantis ou no Registro Civil de Pessoas Jurídicas, conforme o caso, desde que:
+
+I - no caso da microempresa, aufira, em cada ano-calendário, receita bruta igual ou inferior a R$ 360.000,00 (trezentos e sessenta mil reais); e
+
+II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, receita bruta superior a R$ 360.000,00 (trezentos e sessenta mil reais) e igual ou inferior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais). (Inciso com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+§ 1º Considera-se receita bruta, para fins do disposto no caput, o produto da venda de bens e serviços nas operações de conta própria, o preço dos serviços prestados, o resultado nas operações em conta alheia e as demais receitas da atividade ou objeto principal das microempresas ou das empresas de pequeno porte, não incluídas as vendas canceladas e os descontos incondicionais concedidos. (Parágrafo com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 1º-A (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 2º No caso de início de atividade no próprio ano-calendário, o limite a que se refere o caput deste artigo será proporcional ao número de meses em que a microempresa ou a empresa de pequeno porte houver exercido atividade, inclusive as frações de meses.
+
+§ 3º O enquadramento do empresário ou da sociedade simples ou empresária como microempresa ou empresa de pequeno porte bem como o seu desenquadramento não implicarão alteração, denúncia ou qualquer restrição em relação a contratos por elas anteriormente firmados.
+
+§ 4º Não poderá se beneficiar do tratamento jurídico diferenciado previsto nesta Lei Complementar, incluído o regime de que trata o art. 12 desta Lei Complementar, para nenhum efeito legal, a pessoa jurídica:
+
+I - de cujo capital participe outra pessoa jurídica;
+
+II - que seja filial, sucursal, agência ou representação, no País, de pessoa jurídica com sede no exterior;
+
+III - de cujo capital participe pessoa física que seja inscrita como empresário ou seja sócia de outra empresa que receba tratamento jurídico diferenciado nos termos desta Lei Complementar, desde que a receita bruta global ultrapasse o limite de que trata o inciso II do caput deste artigo;
+
+IV - cujo titular ou sócio participe com mais de 10% (dez por cento) do capital de outra empresa não beneficiada por esta Lei Complementar, desde que a receita bruta global ultrapasse o limite de que trata o inciso II do caput deste artigo;
+
+V - cujo sócio ou titular de fato ou de direito seja administrador ou equiparado de outra pessoa jurídica com fins lucrativos, desde que a receita bruta global ultrapasse o limite de que trata o inciso II do caput; (Inciso com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+VI - constituída sob a forma de cooperativas, salvo as de consumo;
+
+VII - que participe do capital de outra pessoa jurídica;
+
+VIII - que exerça atividade de banco comercial, de investimentos e de desenvolvimento, de caixa econômica, de sociedade de crédito, financiamento e investimento ou de crédito imobiliário, de corretora ou de distribuidora de títulos, valores mobiliários e câmbio, de empresa de arrendamento mercantil, de seguros privados e de capitalização ou de previdência complementar;
+
+IX - resultante ou remanescente de cisão ou qualquer outra forma de desmembramento de pessoa jurídica que tenha ocorrido em um dos 5 (cinco) anos-calendário anteriores;
+
+X - constituída sob a forma de sociedade por ações.
+
+XI - cujos titulares ou sócios guardem, cumulativamente, com o contratante do serviço, relação de pessoalidade, subordinação e habitualidade. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XII - que tenha filial, sucursal, agência ou representação no exterior. (Inciso acrescido pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 5º O disposto nos incisos IV e VII do § 4º deste artigo não se aplica à participação no capital de cooperativas de crédito, bem como em centrais de compras, bolsas de subcontratação, no consórcio referido no art. 50 desta Lei Complementar e na sociedade de propósito específico prevista no art. 56 desta Lei Complementar, e em associações assemelhadas, sociedades de interesse econômico, sociedades de garantia solidária e outros tipos de sociedade, que tenham como objetivo social a defesa exclusiva dos interesses econômicos das microempresas e empresas de pequeno porte.
+
+§ 6º Na hipótese de a microempresa ou empresa de pequeno porte incorrer em alguma das situações previstas nos incisos do § 4º, será excluída do tratamento jurídico diferenciado previsto nesta Lei Complementar, bem como do regime de que trata o art. 12, com efeitos a partir do mês seguinte ao que incorrida a situação impeditiva.
+
+§ 7º Observado o disposto no § 2º deste artigo, no caso de início de atividades, a microempresa que, no ano-calendário, exceder o limite de receita bruta anual previsto no inciso I do caput deste artigo passa, no ano-calendário seguinte, à condição de empresa de pequeno porte.
+
+§ 8º Observado o disposto no § 2º deste artigo, no caso de início de atividades, a empresa de pequeno porte que, no ano-calendário, não ultrapassar o limite de receita bruta anual previsto no inciso I do caput deste artigo passa, no ano-calendário seguinte, à condição de microempresa.
+
+§ 9º A empresa de pequeno porte que, no ano-calendário, exceder o limite de receita bruta anual previsto no inciso II do caput fica excluída, no mês subsequente à ocorrência do excesso, do tratamento jurídico diferenciado previsto nesta Lei Complementar, incluído o regime de que trata o art. 12, para todos os ==efeitos legais==, ressalvado o disposto nos §§ 9º-A, 10 e 12.
+
+§ 9º-A. Os efeitos da ==exclusão== prevista no § 9º dar-se-ão no ano-calendário subsequente se o excesso verificado em relação à receita bruta não for superior a 20% (vinte por cento) do limite referido no inciso II do caput.
+
+§ 10. A empresa de pequeno porte que no decurso do ano-calendário de início de atividade ultrapassar o limite proporcional de receita bruta de que trata o § 2º estará excluída do tratamento jurídico diferenciado previsto nesta Lei Complementar, bem como do regime de que trata o art. 12 desta Lei Complementar, com efeitos retroativos ao início de suas atividades.
+
+§ 11. Na hipótese de o Distrito Federal, os Estados e os respectivos Municípios adotarem um dos limites previstos nos incisos I e II do caput do art. 19 e no art. 20, caso a receita bruta auferida pela empresa durante o ano-calendário de início de atividade ultrapasse 1/12 (um doze avos) do limite estabelecido multiplicado pelo número de meses de funcionamento nesse período, a empresa não poderá recolher o ICMS e o ISS na forma do ==Simples Nacional==, relativos ao estabelecimento localizado na unidade da federação que os houver adotado, com efeitos retroativos ao início de suas atividades. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 12. A ==exclusão== de que trata o § 10 não retroagirá ao início das atividades se o excesso verificado em relação à receita bruta não for superior a 20% (vinte por cento) do respectivo limite referido naquele parágrafo, hipótese em que os efeitos da ==exclusão== dar-se-ão no ano-calendário subsequente.
+
+§ 13. O impedimento de que trata o § 11 não retroagirá ao início das atividades se o excesso verificado em relação à receita bruta não for superior a 20% (vinte por cento) dos respectivos limites referidos naquele parágrafo, hipótese em que os efeitos do impedimento ocorrerão no ano-calendário subsequente. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 14. Para fins de enquadramento como microempresa ou empresa de pequeno porte, poderão ser auferidas receitas no mercado interno até o limite previsto no inciso II do caput ou no § 2º, conforme o caso, e, adicionalmente, receitas decorrentes da exportação de mercadorias ou serviços, inclusive quando realizada por meio de comercial exportadora ou da sociedade de propósito específico prevista no art. 56 desta Lei Complementar, desde que as receitas de exportação também não excedam os referidos limites de receita bruta anual. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 15. Na hipótese do § 14, para fins de determinação da alíquota de que trata o § 1º do art. 18, da base de cálculo prevista em seu § 3º e das majorações de alíquotas previstas em seus §§ 16, 16-A, 17 e 17-A, serão consideradas separadamente as receitas brutas auferidas no mercado interno e aquelas decorrentes da exportação. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 16. O disposto neste artigo será regulamentado por resolução do CGSN. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 17. (VETADO na Lei Complementar nº 155, de 27/10/2016)
+
+§ 18. (VETADO na Lei Complementar nº 155, de 27/10/2016)
+
+§ 19. Para fins do disposto nesta Lei Complementar, devem ser consideradas todas as atividades econômicas exercidas, as receitas brutas auferidas e os débitos tributários das entidades de que trata o caput e o art. 18-A, ainda que em inscrições cadastrais distintas ou na qualidade de contribuinte individual, em um mesmo ano-calendário. (Parágrafo acrescido pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+
+**Art. 28 · LC 123**
+
+**Art. 28.** A ==exclusão== do ==Simples Nacional== será feita de ofício ou mediante comunicação das empresas optantes.
+
+Parágrafo único. As regras previstas nesta seção e o modo de sua implementação serão regulamentados pelo Comitê Gestor.
+
+
+**Art. 2 · LC 123**
+
+**Art. 2º** O tratamento diferenciado e favorecido a ser dispensado às microempresas e empresas de pequeno porte de que trata o art. 1º desta Lei Complementar será gerido pelas instâncias a seguir especificadas:
+
+I - Comitê Gestor do ==Simples Nacional==, vinculado ao Ministério da Fazenda, composto de 4 (quatro) representantes da União, 2 (dois) dos Estados e do Distrito Federal, 2 (dois) dos Municípios, 1 (um) do Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (Sebrae) e 1 (um) das confederações nacionais de representação do segmento de microempresas e empresas de pequeno porte referidas no art. 11 da Lei Complementar nº 147, de 7 de agosto de 2014, para tratar dos aspectos tributários; (Inciso com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+II - Fórum Permanente das Microempresas e Empresas de Pequeno Porte, com a participação dos órgãos federais competentes e das entidades vinculadas ao setor, para tratar dos demais aspectos, ressalvado o disposto no inciso III do caput deste artigo;
+
+III - Comitê para Integração das Administrações Tributárias e Gestão da Rede Nacional para Simplificação do Registro e da Legalização de Empresas e Negócios - CGSIM, vinculado ao Ministério da Fazenda, composto por representantes da União, Estados, Municípios e Distrito Federal e demais órgãos de apoio e de registro, na forma definida pelo Poder Executivo, para tratar dos atos cadastrais tributários e do processo de registro e de legalização de empresários e de pessoas jurídicas. (Inciso com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 1º Os Comitês de que tratam os incisos I e III do caput deste artigo serão presididos e coordenados por representantes da União.
+
+§ 2º Os representantes dos Estados e do Distrito Federal nos Comitês referidos nos incisos I e III do caput deste artigo serão indicados pelo Conselho Nacional de Política Fazendária - CONFAZ e os dos Municípios serão indicados, um pela entidade representativa das Secretarias de Finanças das Capitais e outro pelas entidades de representação nacional dos Municípios brasileiros.
+
+§ 3º As entidades de representação referidas no inciso III do caput e no § 2º deste artigo serão aquelas regularmente constituídas há pelo menos 1 (um) ano antes da publicação desta Lei Complementar.
+
+§ 4º Os comitês de que tratam os incisos I e III do caput deste artigo elaborarão seus regimentos internos mediante resolução, observado, quanto ao CGSN, o disposto nos §§ 4º-A e 4º-B deste artigo. (Parágrafo com redação dada pela Lei Complementar nº 188, de 31/12/2021)
+
+§ 4º-A. O quórum mínimo para a realização das reuniões do CGSN será de ¾ (três quartos) dos membros, dos quais um deles será necessariamente o Presidente ou seu substituto. (Parágrafo acrescido pela Lei Complementar nº 188, de 31/12/2021, e com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 4º-B. As deliberações do CGSN serão tomadas por 3/4 (três quartos) dos componentes presentes às reuniões, presenciais ou virtuais, ressalvadas as decisões que determinem a ==exclusão== de ocupações autorizadas a atuar na qualidade de Microempreendedor Individual (MEI), quando a deliberação deverá ser unânime. (Parágrafo acrescido pela Lei Complementar nº 188, de 31/12/2021)
+
+§ 5º O Fórum referido no inciso II do caput deste artigo tem por finalidade orientar e assessorar a formulação e coordenação da política nacional de desenvolvimento das microempresas e empresas de pequeno porte, bem como acompanhar e avaliar a sua implantação, sendo presidido e coordenado pela Secretaria da Micro e Pequena Empresa da Presidência da República. (Parágrafo com redação dada pela Lei nº 12.792, de 28/3/2013)
+
+§ 6º Ao Comitê de que trata o inciso I do caput deste artigo compete regulamentar a opção, ==exclusão==, tributação, fiscalização, arrecadação, cobrança, dívida ativa, recolhimento e demais itens relativos ao regime de que trata o art. 12 desta Lei Complementar, observadas as demais disposições desta Lei Complementar.
+
+§ 7º Ao Comitê de que trata o inciso III do caput deste artigo compete, na forma da lei, regulamentar a inscrição, cadastro, abertura, alvará, arquivamento, licenças, permissão, autorização, registros e demais itens relativos à abertura, legalização e funcionamento de empresários e de pessoas jurídicas de qualquer porte, atividade econômica ou composição societária.
+
+§ 8º Os membros do CGSN e do CGSIM serão designados pelo Ministro de Estado da Fazenda, mediante indicação dos órgãos e entidades vinculados. (Parágrafo com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 8º-A. Dos membros da União que compõem o CGSN, 3 (três) serão representantes da Secretaria Especial da Receita Federal do Brasil e 1 (um) do Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte ou do órgão que vier a substituí-lo. (Parágrafo acrescido pela Lei Complementar nº 188, de 31/12/2021, e com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 8º-B. A vaga das confederações nacionais de representação do segmento de microempresas e empresas de pequeno porte no comitê de que trata o inciso I do caput deste artigo será ocupada em regime de rodízio anual entre as confederações. (Parágrafo acrescido pela Lei Complementar nº 188, de 31/12/2021)
+
+§ 9º O CGSN poderá determinar, com relação à microempresa e à empresa de pequeno porte optante pelo ==Simples Nacional==, a forma, a periodicidade e o prazo:
+
+I - de entrega à Secretaria da Receita Federal do Brasil - RFB de uma única declaração com dados relacionados a fatos geradores, base de cálculo e valores da contribuição para a Seguridade Social devida sobre a remuneração do trabalho, inclusive a descontada dos trabalhadores a serviço da empresa, do Fundo de Garantia do Tempo de Serviço - FGTS e outras informações de interesse do Ministério do Trabalho e Emprego - MTE, do Instituto Nacional do Seguro Social - INSS e do Conselho Curador do FGTS, observado o disposto no § 7º deste artigo; e
+
+II - do recolhimento das contribuições descritas no inciso I e do FGTS. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 10. O recolhimento de que trata o inciso II do § 9º deste artigo poderá se dar de forma unificada relativamente aos tributos apurados na forma do ==Simples Nacional==. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 11. A entrega da declaração de que trata o inciso I do § 9º substituirá, na forma regulamentada pelo CGSN, a obrigatoriedade de entrega de todas as informações, formulários e declarações a que estão sujeitas as demais empresas ou equiparados que contratam trabalhadores, inclusive relativamente ao recolhimento do FGTS, à Relação Anual de Informações Sociais e ao Cadastro Geral de Empregados e Desempregados. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 12. Na hipótese de recolhimento do FGTS na forma do inciso II do § 9º deste artigo, deve-se assegurar a transferência dos recursos e dos elementos identificadores do recolhimento ao gestor desse fundo para crédito na conta vinculada do trabalhador. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 13. O documento de que trata o inciso I do § 9º tem caráter declaratório, constituindo instrumento hábil e suficiente para a exigência dos tributos, contribuições e dos débitos fundiários que não tenham sido recolhidos resultantes das informações nele prestadas. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+
+**Art. 30 · LC 123**
+
+**Art. 30.** A ==exclusão== do ==Simples Nacional==, mediante comunicação das microempresas ou das empresas de pequeno porte, dar-se-á:
+
+I - por opção;
+
+II - obrigatoriamente, quando elas incorrerem em qualquer das situações de vedação previstas nesta Lei Complementar; ou
+
+III - obrigatoriamente, quando ultrapassado, no ano-calendário de início de atividade, o limite proporcional de receita bruta de que trata o § 2º do art. 3º;
+
+IV - obrigatoriamente, quando ultrapassado, no ano-calendário, o limite de receita bruta previsto no inciso II do caput do art. 3º, quando não estiver no ano-calendário de início de atividade.
+
+§ 1º A ==exclusão== deverá ser comunicada à Secretaria da Receita Federal:
+
+I - na hipótese do inciso I do caput deste artigo, até o último dia útil do mês de janeiro;
+
+II - na hipótese do inciso II do caput deste artigo, até o último dia útil do mês subsequente àquele em que ocorrida a situação de vedação;
+
+III - na hipótese do inciso III do caput:
+
+a) até o último dia útil do mês seguinte àquele em que tiver ultrapassado em mais de 20% (vinte por cento) o limite proporcional de que trata o § 10 do art. 3º; ou
+
+b) até o último dia útil do mês de janeiro do ano-calendário subsequente ao de início de atividades, caso o excesso seja inferior a 20% (vinte por cento) do respectivo limite;
+
+IV - na hipótese do inciso IV do caput:
+
+a) até o último dia útil do mês subsequente à ultrapassagem em mais de 20% (vinte por cento) do limite de receita bruta previsto no inciso II do caput do art. 3º; ou
+
+b) até o último dia útil do mês de janeiro do ano-calendário subsequente, na hipótese de não ter ultrapassado em mais de 20% (vinte por cento) o limite de receita bruta previsto no inciso II do caput do art. 3º.
+
+§ 2º A comunicação de que trata o caput deste artigo dar-se-á na forma a ser estabelecida pelo Comitê Gestor.
+
+§ 3º A alteração de dados no CNPJ, informada pela ME ou EPP à Secretaria da Receita Federal do Brasil, equivalerá à comunicação obrigatória de ==exclusão== do ==Simples Nacional== nas seguintes hipóteses:
+
+I - alteração de natureza jurídica para Sociedade Anônima, Sociedade Empresária em Comandita por Ações, Sociedade em Conta de Participação ou Estabelecimento, no Brasil, de Sociedade Estrangeira;
+
+II - inclusão de atividade econômica vedada à opção pelo ==Simples Nacional==;
+
+III - inclusão de sócio pessoa jurídica;
+
+IV - inclusão de sócio domiciliado no exterior;
+
+V - cisão parcial; ou
+
+VI - extinção da empresa.
+
+
+**Art. 36 · LC 123**
+
+**Art. 36.** A falta de comunicação, quando obrigatória, da ==exclusão== da pessoa jurídica do ==Simples Nacional==, nos prazos determinados no § 1º do art. 30 desta Lei Complementar, sujeitará a pessoa jurídica a multa correspondente a 10% (dez por cento) do total dos impostos e contribuições devidos de conformidade com o ==Simples Nacional== no mês que anteceder o início dos efeitos da exclusão, não inferior a R$ 200,00 (duzentos reais), insuscetível de redução.
+
+
 **Palavras-chave:** simples nacional · exclusão · sistema de comunicação eletrônica · pessoal · efeitos legais · acesso à justiça · justiça do trabalho · juizado especial
 
 **O que a banca cobra**
@@ -22911,7 +29735,11 @@ A ==fiscalização== do Simples Nacional compete à Secretaria Especial da Recei
 
 § 1º-D. A competência para autuação por descumprimento de obrigação acessória é privativa da administração tributária perante a qual a obrigação deveria ter sido cumprida.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º Na hipótese de a microempresa ou empresa de pequeno porte exercer alguma das atividades de prestação de serviços previstas no § 5º-C do art. 18 desta Lei Complementar, caberá à Secretaria da Receita Federal do Brasil a ==fiscalização== da Contribuição para a Seguridade Social, a cargo da empresa, de que trata o art. 22 da Lei nº 8.212, de 24 de julho de 1991.
+
+§ 3º O valor não pago, apurado em procedimento de ==fiscalização==, será exigido em lançamento de ofício pela autoridade competente que realizou a ==fiscalização==.
+
+§ 4º O Comitê Gestor disciplinará o disposto neste artigo.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -23011,7 +29839,9 @@ II - autonomia na definição das regras para comprovação do cumprimento de ex
 
 § 2º A identificação nacional ==cadastral única== substituirá para todos os efeitos as demais inscrições, sejam elas federais, estaduais ou municipais, após a implantação do sistema a que se refere o inciso II do caput, no prazo e na forma estabelecidos pelo CGSIM. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3º É vedado aos órgãos e entidades integrados ao sistema informatizado de que trata o inciso II do caput o estabelecimento de exigências não previstas em lei. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 4º A coordenação do desenvolvimento e da implantação do sistema de que trata o inciso II do caput ficará a cargo do CGSIM. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -23352,7 +30182,13 @@ I - à metade, quando a declaração for apresentada após o prazo, mas antes de
 
 II - a 75% (setenta e cinco por cento), se houver a apresentação da declaração no prazo fixado em intimação.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3º A multa mínima a ser aplicada será de R$ 200,00 (duzentos reais). (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 4º Considerar-se-á não entregue a declaração que não atender às especificações técnicas estabelecidas pelo Comitê Gestor.
+
+§ 5º Na hipótese do § 4º deste artigo, o sujeito passivo será intimado a apresentar nova declaração, no prazo de 10 (dez) dias, contados da ciência da intimação, e sujeitar-se-á à multa prevista no inciso I do caput deste artigo, observado o disposto nos §§ 1º a 3º deste artigo.
+
+§ 6º A multa mínima de que trata o § 3º deste artigo a ser aplicada ao Microempreendedor Individual na vigência da opção de que trata o art. 18-A desta Lei Complementar será de R$ 50,00 (cinquenta reais). (Vide Lei Complementar nº 214, de 16/1/2025)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -23408,7 +30244,69 @@ IV - em banco integrante da rede arrecadadora do ==Simples Nacional==, na forma 
 
 § 4º A retenção na fonte de ISS das microempresas ou das empresas de pequeno porte optantes pelo ==Simples Nacional== somente será permitida se observado o disposto no art. 3º da Lei Complementar nº 116, de 31 de julho de 2003, e deverá observar as seguintes normas: (Vide Lei Complementar nº 214, de 16/1/2025)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - a alíquota aplicável na retenção na fonte deverá ser informada no documento fiscal e corresponderá à alíquota efetiva de ISS a que a microempresa ou a empresa de pequeno porte estiver sujeita no mês anterior ao da prestação; (Inciso com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018) (Vide Lei Complementar nº 227, de 13/1/2026)
+
+II - na hipótese de o serviço sujeito à retenção ser prestado no mês de início de atividades da microempresa ou da empresa de pequeno porte, deverá ser aplicada pelo tomador a alíquota efetiva de 2% (dois por cento); (Inciso com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+III - na hipótese do inciso II deste parágrafo, constatando-se que houve diferença entre a alíquota utilizada e a efetivamente apurada, caberá à microempresa ou empresa de pequeno porte prestadora dos serviços efetuar o recolhimento dessa diferença no mês subsequente ao do início de atividade em guia própria do Município;
+
+IV - na hipótese de a microempresa ou empresa de pequeno porte estar sujeita à tributação do ISS no ==Simples Nacional== por valores fixos mensais, não caberá a retenção a que se refere o caput deste parágrafo;
+
+V - na hipótese de a microempresa ou a empresa de pequeno porte não informar a alíquota de que tratam os incisos I e II deste parágrafo no documento fiscal, aplicar-se-á a alíquota efetiva de 5% (cinco por cento); (Inciso com redação dada pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
+
+VI - não será eximida a responsabilidade do prestador de serviços quando a alíquota do ISS informada no documento fiscal for inferior à devida, hipótese em que o recolhimento dessa diferença será realizado em guia própria do Município;
+
+VII - o valor retido, devidamente recolhido, será definitivo, não sendo objeto de partilha com os municípios, e sobre a receita de prestação de serviços que sofreu a retenção não haverá incidência de ISS a ser recolhido no ==Simples Nacional==.
+
+§ 4º-A. Na hipótese de que tratam os incisos I e II do § 4º, a falsidade na prestação dessas informações sujeitará o responsável, o titular, os sócios ou os administradores da microempresa e da empresa de pequeno porte, juntamente com as demais pessoas que para ela concorrerem, às penalidades previstas na legislação criminal e tributária. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 5º O CGSN regulará a compensação e a restituição dos valores do ==Simples Nacional== recolhidos indevidamente ou em montante superior ao devido.
+
+§ 6º O valor a ser restituído ou compensado será acrescido de juros obtidos pela aplicação da taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic) para títulos federais, acumulada mensalmente, a partir do mês subsequente ao do pagamento indevido ou a maior que o devido até o mês anterior ao da compensação ou restituição, e de 1% (um por cento) relativamente ao mês em que estiver sendo efetuada.
+
+§ 7º Os valores compensados indevidamente serão exigidos com os acréscimos moratórios de que trata o art. 35.
+
+§ 8º Na hipótese de compensação indevida, quando se comprove falsidade de declaração apresentada pelo sujeito passivo, o contribuinte estará sujeito à multa isolada aplicada no percentual previsto no inciso I do caput do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996, aplicado em dobro, e terá como base de cálculo o valor total do débito indevidamente compensado.
+
+§ 9º É vedado o aproveitamento de créditos não apurados no ==Simples Nacional==, inclusive de natureza não tributária, para extinção de débitos do ==Simples Nacional==.
+
+§ 10. Os créditos apurados no ==Simples Nacional== não poderão ser utilizados para extinção de outros débitos para com as Fazendas Públicas, salvo por ocasião da compensação de ofício oriunda de deferimento em processo de restituição ou após a exclusão da empresa do ==Simples Nacional==.
+
+§ 11. No ==Simples Nacional==, é permitida a compensação tão somente de créditos para extinção de débitos para com o mesmo ente federado e relativos ao mesmo tributo.
+
+§ 12. Na restituição e compensação no ==Simples Nacional== serão observados os prazos de decadência e prescrição previstos na Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional).
+
+§ 13. É vedada a cessão de créditos para extinção de débitos no ==Simples Nacional==.
+
+§ 14. Aplica-se aos processos de restituição e de compensação o rito estabelecido pelo CGSN.
+
+§ 14-A. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 15. Compete ao CGSN fixar critérios, condições para rescisão, prazos, valores mínimos de amortização e demais procedimentos para ==parcelamento== dos recolhimentos em atraso dos débitos tributários apurados no ==Simples Nacional==, observado o disposto no § 3º deste artigo e no art. 35 e ressalvado o disposto no § 19 deste artigo.
+
+§ 16. Os débitos de que trata o § 15 poderão ser parcelados em até 60 (sessenta) parcelas mensais, na forma e condições previstas pelo CGSN.
+
+§ 17. O valor de cada prestação mensal, por ocasião do pagamento, será acrescido de juros equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic) para títulos federais, acumulada mensalmente, calculados a partir do mês subsequente ao da consolidação até o mês anterior ao do pagamento, e de 1% (um por cento) relativamente ao mês em que o pagamento estiver sendo efetuado, na forma regulamentada pelo CGSN.
+
+§ 18. Será admitido reparcelamento de débitos constantes de ==parcelamento== em curso ou que tenha sido rescindido, podendo ser incluídos novos débitos, na forma regulamentada pelo CGSN.
+
+§ 19. Os débitos constituídos de forma isolada por parte de Estado, do Distrito Federal ou de Município, em face de ausência de aplicativo para lançamento unificado, relativo a tributo de sua competência, que não estiverem inscritos em Dívida Ativa da União, poderão ser parcelados pelo ente responsável pelo lançamento de acordo com a respectiva legislação, na forma regulamentada pelo CGSN.
+
+§ 20. O pedido de ==parcelamento== deferido importa confissão irretratável do débito e configura confissão extrajudicial.
+
+§ 21. Serão aplicadas na consolidação as reduções das multas de lançamento de ofício previstas na legislação federal, conforme regulamentação do CGSN.
+
+§ 22. O repasse para os entes federados dos valores pagos e da amortização dos débitos parcelados será efetuado proporcionalmente ao valor de cada tributo na composição da dívida consolidada.
+
+§ 23. No caso de ==parcelamento== de débito inscrito em dívida ativa, o devedor pagará custas, emolumentos e demais encargos legais.
+
+§ 24. Implicará imediata rescisão do ==parcelamento== e remessa do débito para inscrição em dívida ativa ou prosseguimento da execução, conforme o caso, até deliberação do CGSN, a falta de pagamento:
+
+I - de 3 (três) parcelas, consecutivas ou não; ou
+
+II - de 1 (uma) parcela, estando pagas todas as demais.
+
+§ 25. O documento previsto no inciso I do caput deste artigo deverá conter a partilha discriminada de cada um dos tributos abrangidos pelo ==Simples Nacional==, bem como os valores destinados a cada ente federado. (Parágrafo acrescido pela Lei Complementar nº 155, de 27/10/2016, produzindo efeitos a partir de 1/1/2018)
 
 
 > **Como já foi cobrado — FGV / 2023**
@@ -23454,7 +30352,67 @@ II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, ==rec
 
 § 1º-A (Vide Lei Complementar nº 214, de 16/1/2025)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º No caso de início de atividade no próprio ano-calendário, o limite a que se refere o caput deste artigo será proporcional ao número de meses em que a microempresa ou a empresa de pequeno porte houver exercido atividade, inclusive as frações de meses.
+
+§ 3º O enquadramento do empresário ou da sociedade simples ou empresária como microempresa ou empresa de pequeno porte bem como o seu desenquadramento não implicarão alteração, denúncia ou qualquer restrição em relação a contratos por elas anteriormente firmados.
+
+§ 4º Não poderá se beneficiar do tratamento jurídico diferenciado previsto nesta Lei Complementar, incluído o regime de que trata o art. 12 desta Lei Complementar, para nenhum efeito legal, a pessoa jurídica:
+
+I - de cujo capital participe outra pessoa jurídica;
+
+II - que seja filial, sucursal, agência ou representação, no País, de pessoa jurídica com sede no exterior;
+
+III - de cujo capital participe pessoa física que seja inscrita como empresário ou seja sócia de outra empresa que receba tratamento jurídico diferenciado nos termos desta Lei Complementar, desde que a ==receita bruta== global ultrapasse o limite de que trata o inciso II do caput deste artigo;
+
+IV - cujo titular ou sócio participe com mais de 10% (dez por cento) do capital de outra empresa não beneficiada por esta Lei Complementar, desde que a ==receita bruta== global ultrapasse o limite de que trata o inciso II do caput deste artigo;
+
+V - cujo sócio ou titular de fato ou de direito seja administrador ou equiparado de outra pessoa jurídica com fins lucrativos, desde que a ==receita bruta== global ultrapasse o limite de que trata o inciso II do caput; (Inciso com redação dada pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+VI - constituída sob a forma de cooperativas, salvo as de consumo;
+
+VII - que participe do capital de outra pessoa jurídica;
+
+VIII - que exerça atividade de banco comercial, de investimentos e de desenvolvimento, de caixa econômica, de sociedade de crédito, financiamento e investimento ou de crédito imobiliário, de corretora ou de distribuidora de títulos, valores mobiliários e câmbio, de empresa de arrendamento mercantil, de seguros privados e de capitalização ou de previdência complementar;
+
+IX - resultante ou remanescente de cisão ou qualquer outra forma de desmembramento de pessoa jurídica que tenha ocorrido em um dos 5 (cinco) anos-calendário anteriores;
+
+X - constituída sob a forma de sociedade por ações.
+
+XI - cujos titulares ou sócios guardem, cumulativamente, com o contratante do serviço, relação de pessoalidade, subordinação e habitualidade. (Inciso acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+XII - que tenha filial, sucursal, agência ou representação no exterior. (Inciso acrescido pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
+
+§ 5º O disposto nos incisos IV e VII do § 4º deste artigo não se aplica à participação no capital de cooperativas de crédito, bem como em centrais de compras, bolsas de subcontratação, no consórcio referido no art. 50 desta Lei Complementar e na sociedade de propósito específico prevista no art. 56 desta Lei Complementar, e em associações assemelhadas, sociedades de interesse econômico, sociedades de garantia solidária e outros tipos de sociedade, que tenham como objetivo social a defesa exclusiva dos interesses econômicos das microempresas e empresas de pequeno porte.
+
+§ 6º Na hipótese de a microempresa ou empresa de pequeno porte incorrer em alguma das situações previstas nos incisos do § 4º, será excluída do tratamento jurídico diferenciado previsto nesta Lei Complementar, bem como do regime de que trata o art. 12, com efeitos a partir do mês seguinte ao que incorrida a situação impeditiva.
+
+§ 7º Observado o disposto no § 2º deste artigo, no caso de início de atividades, a microempresa que, no ano-calendário, exceder o limite de ==receita bruta== anual previsto no inciso I do caput deste artigo passa, no ano-calendário seguinte, à condição de empresa de pequeno porte.
+
+§ 8º Observado o disposto no § 2º deste artigo, no caso de início de atividades, a empresa de pequeno porte que, no ano-calendário, não ultrapassar o limite de ==receita bruta== anual previsto no inciso I do caput deste artigo passa, no ano-calendário seguinte, à condição de microempresa.
+
+§ 9º A empresa de pequeno porte que, no ano-calendário, exceder o limite de ==receita bruta== anual previsto no inciso II do caput fica excluída, no mês subsequente à ocorrência do excesso, do tratamento jurídico diferenciado previsto nesta Lei Complementar, incluído o regime de que trata o art. 12, para todos os efeitos legais, ressalvado o disposto nos §§ 9º-A, 10 e 12.
+
+§ 9º-A. Os efeitos da exclusão prevista no § 9º dar-se-ão no ano-calendário subsequente se o excesso verificado em relação à ==receita bruta== não for superior a 20% (vinte por cento) do limite referido no inciso II do caput.
+
+§ 10. A empresa de pequeno porte que no decurso do ano-calendário de início de atividade ultrapassar o limite proporcional de ==receita bruta== de que trata o § 2º estará excluída do tratamento jurídico diferenciado previsto nesta Lei Complementar, bem como do regime de que trata o art. 12 desta Lei Complementar, com efeitos retroativos ao início de suas atividades.
+
+§ 11. Na hipótese de o Distrito Federal, os Estados e os respectivos Municípios adotarem um dos limites previstos nos incisos I e II do caput do art. 19 e no art. 20, caso a ==receita bruta== auferida pela empresa durante o ano-calendário de início de atividade ultrapasse 1/12 (um doze avos) do limite estabelecido multiplicado pelo número de meses de funcionamento nesse período, a empresa não poderá recolher o ICMS e o ISS na forma do ==Simples Nacional==, relativos ao estabelecimento localizado na unidade da federação que os houver adotado, com efeitos retroativos ao início de suas atividades. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 12. A exclusão de que trata o § 10 não retroagirá ao início das atividades se o excesso verificado em relação à ==receita bruta== não for superior a 20% (vinte por cento) do respectivo limite referido naquele parágrafo, hipótese em que os efeitos da exclusão dar-se-ão no ano-calendário subsequente.
+
+§ 13. O impedimento de que trata o § 11 não retroagirá ao início das atividades se o excesso verificado em relação à ==receita bruta== não for superior a 20% (vinte por cento) dos respectivos limites referidos naquele parágrafo, hipótese em que os efeitos do impedimento ocorrerão no ano-calendário subsequente. (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 14. Para fins de enquadramento como microempresa ou empresa de pequeno porte, poderão ser auferidas receitas no mercado interno até o limite previsto no inciso II do caput ou no § 2º, conforme o caso, e, adicionalmente, receitas decorrentes da exportação de mercadorias ou serviços, inclusive quando realizada por meio de comercial exportadora ou da sociedade de propósito específico prevista no art. 56 desta Lei Complementar, desde que as receitas de exportação também não excedam os referidos limites de ==receita bruta== anual. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do primeiro ano subsequente ao da publicação)
+
+§ 15. Na hipótese do § 14, para fins de determinação da alíquota de que trata o § 1º do art. 18, da base de cálculo prevista em seu § 3º e das majorações de alíquotas previstas em seus §§ 16, 16-A, 17 e 17-A, serão consideradas separadamente as receitas brutas auferidas no mercado interno e aquelas decorrentes da exportação. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014, publicada no DOU de 8/8/2014, com produção de efeitos a partir de 1º de janeiro do segundo ano subsequente ao da publicação) (Vide Lei Complementar nº 214, de 16/1/2025)
+
+§ 16. O disposto neste artigo será regulamentado por resolução do CGSN. (Parágrafo acrescido pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 17. (VETADO na Lei Complementar nº 155, de 27/10/2016)
+
+§ 18. (VETADO na Lei Complementar nº 155, de 27/10/2016)
+
+§ 19. Para fins do disposto nesta Lei Complementar, devem ser consideradas todas as atividades econômicas exercidas, as receitas brutas auferidas e os débitos tributários das entidades de que trata o caput e o art. 18-A, ainda que em inscrições cadastrais distintas ou na qualidade de contribuinte individual, em um mesmo ano-calendário. (Parágrafo acrescido pela Lei Complementar nº 214, de 16/1/2025, produzindo efeitos a partir de 1º/1/2025)
 
 
 > **Como já foi cobrado — CEBRASPE / 2022**
@@ -23582,7 +30540,17 @@ III - dos órgãos julgadores integrantes da estrutura administrativa do Estado,
 
 § 1º No caso do inciso III do caput deste artigo, o Município poderá, mediante convênio, transferir a atribuição de julgamento exclusivamente ao respectivo Estado em que se localiza. (Parágrafo com redação dada pela Lei Complementar nº 227, de 13/1/2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º No caso em que o contribuinte do ==Simples Nacional== exerça atividades incluídas no campo de incidência do ICMS e do ISS e seja apurada omissão de receita de que não se consiga identificar a origem, a autuação será feita utilizando a maior alíquota prevista nesta Lei Complementar, e a parcela autuada que não seja correspondente aos tributos e contribuições federais será rateada entre Estados e Municípios ou Distrito Federal.
+
+§ 2º-A. No caso em que seja apurada omissão de receita, de que não se consiga identificar a origem em relação ao contribuinte do ==Simples Nacional==, a autuação utilizará a maior alíquota prevista nesta Lei Complementar. (Parágrafo acrescido pela Lei Complementar nº 227, de 13/1/2026)
+
+§ 3º Na hipótese referida no § 2º deste artigo, o julgamento caberá ao Estado ou ao Distrito Federal.
+
+§ 4º A intimação eletrônica dos atos do ==contencioso administrativo== observará o disposto nos §§ 1º-A a 1º-D do art. 16.
+
+§ 5º A impugnação relativa ao indeferimento da opção ou à exclusão poderá ser decidida em órgão diverso do previsto nos incisos I a III do caput deste artigo, na forma estabelecida pela respectiva administração tributária. (Parágrafo com redação dada pela Lei Complementar nº 227, de 13/1/2026)
+
+§ 6º Na hipótese prevista no § 5º, o CGSN poderá disciplinar procedimentos e prazos, bem como, no processo de exclusão, prever efeito suspensivo na hipótese de apresentação de impugnação, defesa ou recurso.
 
 
 > **Como já foi cobrado — CEBRASPE / 2022**
@@ -23616,7 +30584,23 @@ II - prova de quitação, regularidade ou inexistência de débito referente a t
 
 § 3º (Revogado pela Lei Complementar nº 147, de 7/8/2014)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 4º A ==baixa== do empresário ou da pessoa jurídica não impede que, posteriormente, sejam lançados ou cobrados tributos, contribuições e respectivas penalidades, decorrentes da falta do cumprimento de obrigações ou da prática comprovada e apurada em processo administrativo ou judicial de outras irregularidades praticadas pelos empresários, pelas pessoas jurídicas ou por seus titulares, sócios ou administradores. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 5º A solicitação de ==baixa== do empresário ou da pessoa jurídica importa responsabilidade solidária dos empresários, dos titulares, dos sócios e dos administradores no período da ocorrência dos respectivos fatos geradores. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 6º Os órgãos referidos no caput deste artigo terão o prazo de 60 (sessenta) dias para efetivar a ==baixa== nos respectivos cadastros.
+
+§ 7º Ultrapassado o prazo previsto no § 6º deste artigo sem manifestação do órgão competente, presumir-se-á a ==baixa== dos registros das microempresas e a das empresas de pequeno porte.
+
+§ 8º (Revogado pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 9º (Revogado pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 10. (Revogado pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 11. (Revogado pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 12. (Revogado pela Lei Complementar nº 147, de 7/8/2014)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -23788,7 +30772,23 @@ II - prova de quitação, regularidade ou inexistência de débito referente a t
 
 § 3º (Revogado pela Lei Complementar nº 147, de 7/8/2014)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 4º A ==baixa== do empresário ou da pessoa jurídica não impede que, posteriormente, sejam lançados ou cobrados tributos, contribuições e respectivas ==penalidades==, decorrentes da falta do cumprimento de obrigações ou da prática comprovada e apurada em processo administrativo ou judicial de outras irregularidades praticadas pelos empresários, pelas pessoas jurídicas ou por seus titulares, sócios ou administradores. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 5º A solicitação de ==baixa== do empresário ou da pessoa jurídica importa responsabilidade solidária dos empresários, dos titulares, dos sócios e dos administradores no período da ocorrência dos respectivos fatos geradores. (Parágrafo com redação dada pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 6º Os órgãos referidos no caput deste artigo terão o prazo de 60 (sessenta) dias para efetivar a ==baixa== nos respectivos cadastros.
+
+§ 7º Ultrapassado o prazo previsto no § 6º deste artigo sem manifestação do órgão competente, presumir-se-á a ==baixa== dos registros das microempresas e a das empresas de pequeno porte.
+
+§ 8º (Revogado pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 9º (Revogado pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 10. (Revogado pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 11. (Revogado pela Lei Complementar nº 147, de 7/8/2014)
+
+§ 12. (Revogado pela Lei Complementar nº 147, de 7/8/2014)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -23980,7 +30980,31 @@ IV - (Vide Lei Complementar nº 238, de 21/10/2026)
 
 > **Pegadinha provável:** Apresentar a contabilidade simplificada como obrigatória.
 
-- **Art. 79 · LC 123** — Será concedido, para ingresso no Simples Nacional, parcelamento, em até 100 (cem) parcelas mensais e sucessivas, dos débitos com o Instituto Nacional … (1 questão)
+**Art. 79 · LC 123**
+
+**Art. 79.** Será concedido, para ingresso no Simples Nacional, parcelamento, em até 100 (cem) parcelas mensais e sucessivas, dos débitos com o Instituto Nacional do Seguro Social - INSS, ou com as Fazendas Públicas federal, estadual ou municipal, de responsabilidade da microempresa ou empresa de pequeno porte e de seu titular ou sócio, com vencimento até 30 de junho de 2008.
+
+§ 1º O valor mínimo da parcela mensal será de R$ 100,00 (cem reais), considerados isoladamente os débitos para com a Fazenda Nacional, para com a Seguridade Social, para com a Fazenda dos Estados, dos Municípios ou do Distrito Federal.
+
+§ 2º Esse parcelamento alcança inclusive débitos inscritos em dívida ativa.
+
+§ 3º O parcelamento será requerido à respectiva Fazenda para com a qual o sujeito passivo esteja em débito.
+
+§ 3º-A O parcelamento deverá ser requerido no prazo estabelecido em regulamentação do Comitê Gestor.
+
+§ 4º Aplicam-se ao disposto neste artigo as demais regras vigentes para parcelamento de tributos e contribuições federais, na forma regulamentada pelo Comitê Gestor.
+
+§ 5º (VETADO)
+
+§ 6º (VETADO)
+
+§ 7º (VETADO)
+
+§ 8º (VETADO)
+
+§ 9º O parcelamento de que trata o caput deste artigo não se aplica na hipótese de reingresso de microempresa ou empresa de pequeno porte no Simples Nacional.
+
+
 **Palavras-chave:** baixa · justiça do trabalho · representação · terceiros · conhecimento dos fatos · lançamento posterior · penalidades · processo judicial
 
 **O que a banca cobra**
