@@ -198,41 +198,41 @@ const APOSTILAS = [
   "m": "Contabilidade Geral e Avançada",
   "t": "Contabilidade Geral e Avançada — apostila por itens do edital (RFB)",
   "id": "",
-  "kb": 1016,
+  "kb": 809,
   "url": "apostilas/contabilidade-geral-avancada-rfb/Contabilidade_Geral_Avancada_RFB_apostila.pdf",
   "local": true,
   "c": "rfb-2026-carreira-tributaria-aduaneira",
-  "rev": "202612231657"
+  "rev": "202612312152"
  },
  {
   "m": "Auditoria",
   "t": "Auditoria — apostila por itens do edital (RFB)",
   "id": "",
-  "kb": 675,
+  "kb": 611,
   "url": "apostilas/auditoria-rfb/Auditoria_RFB_apostila.pdf",
   "local": true,
   "c": "rfb-2026-carreira-tributaria-aduaneira",
-  "rev": "202612231820"
+  "rev": "202612312152"
  },
  {
   "m": "Direito Tributário",
   "t": "Direito Tributário — apostila por itens do edital (RFB)",
   "id": "",
-  "kb": 859,
+  "kb": 834,
   "url": "apostilas/direito-tributario-rfb/Direito_Tributario_RFB_apostila.pdf",
   "local": true,
   "c": "rfb-2026-carreira-tributaria-aduaneira",
-  "rev": "202612261755"
+  "rev": "202612312145"
  },
  {
   "m": "Direito Previdenciário",
   "t": "Direito Previdenciário — apostila por itens do edital (RFB)",
   "id": "",
-  "kb": 736,
+  "kb": 1035,
   "url": "apostilas/direito-previdenciario-rfb/Direito_Previdenciario_RFB_apostila.pdf",
   "local": true,
   "c": "rfb-2026-carreira-tributaria-aduaneira",
-  "rev": "202612262023"
+  "rev": "202612312145"
  },
  {
   "m": "Legislação Tributária",
